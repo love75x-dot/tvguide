@@ -1,44 +1,44 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-22 00:10 (한국 시간)
+갱신: 2026-12-22 01:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 38곳)
-   - 고속도로 없던 ‘육지 속 섬’… 맨발로 새 길 뚫어냈다 https://www.chosun.com/national/regional/2026/12/22/ABEMXUXAN5B3JPP2FTPB3JCKDQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - 장유여객터미널 28일 첫 운행…기존 노선 이전은 내년 2월 목표 https://www.mediaus.co.kr/news/articleView.html?idxno=319724
-   - [사설] 설계 시공 감리 모두 부실했던 GTX 삼성역, 나아진 게 없다 https://www.hankookilbo.com/news/article/A2026122112330004462?did=NA
+1. **도로·교통·철도 호재** (언론사 35곳)
+   - 국가 철도 공단, 기술·사람 잇는 '상생 철도 ' 구축 박차 http://www.ccnnews.co.kr/news/articleView.html?idxno=419875
+   - 장유여객터미널 28일 개장…해운대 1개 노선으로 '시동' http://www.gimhaenews.co.kr/news/articleView.html?idxno=54665
+   - IPARK현대산업개발, '숙대입구역세권 재개발 5,600억원 수주'…도심 교통... https://www.ppss.kr/news/articleView.html?idxno=327885
 2. **부동산 호재** (언론사 20곳)
+   - IPARK현대산업개발, '숙대입구역세권 재개발 5,600억원 수주'…도심 교통... https://www.ppss.kr/news/articleView.html?idxno=327885
+   - '용산 디벨로퍼' 존재감…IPARK현산, 5596억 숙대입구역세권도 품었다 https://www.apnews.kr/news/articleView.html?idxno=3054446
    - 분당보다 일산… 내년 1기 신도시 특별정비구역 물량 4배 늘려 https://www.kmib.co.kr/article/20261221502238
-   - 강릉 포남주공1단지 재건축 15년 만에 본궤도 https://www.kado.net/news/articleView.html?idxno=2092926
-   - 1기 신도시 ‘내년 물량’ 9.9만 가구…4배 이상 늘려 https://www.joongang.co.kr/article/25489587
 3. **정책브리핑** (언론사 1곳)
    - 내년 농식품 바우처 지원금 평균 25% 증액…18만 가구 지원 https://www.korea.kr/news/policyNewsView.do?newsId=148978417&call_from=naver_news
-4. **월급·생활 속 경제** (언론사 32곳)
+4. **월급·생활 속 경제** (언론사 30곳)
+   - 대구시, 내년 주거 급여 예산 444억 원 증액…지원 대상 확대 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296281&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
    - 선수 월급 석 달 밀린 디플러스 기아…국회도 실태 점검 나선다 https://www.jnilbo.com/news/articleView.html?idxno=90000095963
    - '5남매父' 정성호 "다둥이 가족 한 달 생활비 ? 어린이집 운영비 만큼 든... https://www.tvreport.co.kr/broadcast/article/1100401/
-   - "교통·양육·청년 지원"…수원특례시, 생애주기별 생활비 맞춤 지원 https://www.webeconomy.co.kr/news/articleView.html?idxno=2423984
-5. **GTX 삼성역** (언론사 10곳)
-   - [사설] 설계 시공 감리 모두 부실했던 GTX 삼성역, 나아진 게 없다 https://www.hankookilbo.com/news/article/A2026122112330004462?did=NA
-   - '철근 누락' GTX 삼성역 기둥 80개 보강…내년 무정차 통과 추진 https://news.jtbc.co.kr/article/NB12334147?influxDiv=NAVER
-   - [사설]GTX 삼성역 철근 누락… 모르고 완공했으면 어쩔 뻔했나 https://www.donga.com/news/Opinion/article/all/20261221/135242603/2
-6. **철근 누락** (언론사 8곳)
-   - '철근 누락' GTX 삼성역 기둥 80개 보강…내년 무정차 통과 추진 https://news.jtbc.co.kr/article/NB12334147?influxDiv=NAVER
-   - [사설]GTX 삼성역 철근 누락… 모르고 완공했으면 어쩔 뻔했나 https://www.donga.com/news/Opinion/article/all/20261221/135242603/2
-   - 기둥 80개 모두 철근 누락…수백억 손실보전 책임은? https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744591&ref=A
-7. **코레일 광역철** (언론사 7곳)
-   - 코레일 광역철도 , 개통 52년 만에 운송수입 1조 돌파...누적 이용객 369억... http://www.beyondpost.co.kr/view.php?ud=202612212316553720be44c0aacd_30
-   - 코레일 광역철도 , 52년 만에 '연 1조 원' 시대 연다 http://www.paxetv.com/news/articleView.html?idxno=289995
-   - 52년간 369억명 실어 나른 코레일 광역철도 …수입 1조원 시대 https://news.tf.co.kr/read/economy/2403963.htm
-8. **선택적 모병제** (언론사 7곳)
+5. **선택적 모병제** (언론사 12곳)
+   - 내년부터 기술집약 부사관 ‘선택적 모병제’ https://www.chosun.com/politics/diplomacy-defense/2026/12/22/PKQM43TINJHG7ML5MI56OHHJ5U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 이 대통령 ‘선택적 모병제’ 언급에…드론·위성 기술부사관 3000명 모... https://www.joongang.co.kr/article/25489604
    - [사설] 선택적 모병제… 전투력 유지 청사진이 먼저다 https://www.segye.com/newsView/20261221514953?OutUrl=naver
-   - 내년부터 ‘선택적 모병제’…3년 복무 ‘기술집약 부사관’ 신설 https://www.khan.co.kr/article/202612212115005
-9. **수주** (언론사 12곳)
-   - IPARK현대산업개발, 숙대입구역세권 재개발 5,596억 원 수주…도시정비... https://www.dailyt.co.kr/article/view/dlt202612210022
-   - GS건설, 올해 정비사업 수주 11조원 돌파…11년만 최대 실적 https://www.lawissue.co.kr/view.php?ud=20261221220512838267191f6c6e_12
-   - 대우건설, GTX 금정역 역세권1구역 수주… 도시정비 누적 8조원 돌파 http://www.biztribune.co.kr/news/articleView.html?idxno=364841
-10. **홍원식 남양유업** (언론사 6곳)
+6. **GTX** (언론사 17곳)
+   - GTX-A 내년 5~6월에 연결될 듯… 삼성역은 무정차 통과 https://www.chosun.com/national/transport-environment/2026/12/22/MXEJHMFQMBCK3OV6YVMKBQJQJU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+   - [사설] 설계 시공 감리 모두 부실했던 GTX 삼성역, 나아진 게 없다 https://www.hankookilbo.com/news/article/A2026122112330004462?did=NA
+   - '철근 누락' GTX 삼성역 기둥 80개 보강…내년 무정차 통과 추진 https://news.jtbc.co.kr/article/NB12334147?influxDiv=NAVER
+7. **철도** (언론사 12곳)
+   - 국가 철도 공단, 기술·사람 잇는 '상생 철도 ' 구축 박차 http://www.ccnnews.co.kr/news/articleView.html?idxno=419875
+   - 오늘 '수도권 홍천' 철도 시대 청사진 모색 https://www.kado.net/news/articleView.html?idxno=2092937
+   - 캘리포니아 고속 철도 , 연약한 땅에 5억 3,700만 달러 추가…궤도 설계 다... https://www.radiokorea.com/news/article.php?uid=513232
+8. **홍원식 남양유업** (언론사 6곳)
    - 홍원식 전 남양유업 회장 2심 징역 5년…법정구속 https://www.joongang.co.kr/article/25489598
    - ‘횡령·배임’ 홍원식 전 남양유업 회장 2심 징역 5년...법정 구속 https://www.chosun.com/national/court_law/2026/12/21/5MQDOTFKQBAWJJQFKA2ILEA7SA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 홍원식 전 남양유업 회장, 2심서 징역 5년… 법정구속 https://www.newscj.com/news/articleView.html?idxno=3459366
+9. **이전** (언론사 11곳)
+   - [사설] 공공기관 이전 갈등 최소화 방안을 https://www.kado.net/news/articleView.html?idxno=2093008
+   - 한은 흔드는 정부…지방 이전 이어 서민금융 출연 검토 https://www.joongang.co.kr/article/25489582
+   - "청와대도 세종으로" 못박은 李대통령…공공기관 이전 강행할 수 있을까 https://www.dailian.co.kr/news/view/1730100/?sc=Naver
+10. **수주** (언론사 10곳)
+   - IPARK현대산업개발, '숙대입구역세권 재개발 5,600억원 수주'…도심 교통... https://www.ppss.kr/news/articleView.html?idxno=327885
+   - IPARK현대산업개발, 숙대입구역세권 재개발 5,596억 원 수주…도시정비... https://www.dailyt.co.kr/article/view/dlt202612210022
+   - GS건설, 올해 정비사업 수주 11조원 돌파…11년만 최대 실적 https://www.lawissue.co.kr/view.php?ud=20261221220512838267191f6c6e_12
 
 ## 신청 마감 임박
 - 부여군, 에너지 취약계층 난방비 부담 덜어준다 (마감 2026-12-31) http://www.gocj.net/news/articleView.html?idxno=155637
@@ -51,6 +51,29 @@
 - 티메프 사태의 끝나지 않은 고통…피해업체에 돌아온 상환 청구서 (마감 2027-02-26) https://www.ppss.kr/news/articleView.html?idxno=327659
 
 ## 최근 24시간 소식
+- 다시 고개 드는 AI주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전... (hankyung.com) https://www.hankyung.com/article/202612224026i
+- 국가 철도 공단, 기술·사람 잇는 '상생 철도 ' 구축 박차 (ccnnews.co.kr) http://www.ccnnews.co.kr/news/articleView.html?idxno=419875
+- JW중외제약, '엠파가드' 출시…당뇨병 '3제 요법' 선택지 넓힌다 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054449
+- IPARK현대산업개발, '숙대입구역세권 재개발 5,600억원 수주'…도심 교통... (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=327885
+- [한 컷 만화로 보는 오늘의 띠별 운세] 2026년 12월 22일 화요일 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261222010003227
+- 미주 한인의 날 기념행사, 내년 1월 10·11일 개최 (koreatimes.com) https://www.koreatimes.com/article/11636247?utm_source=naver
+- [뉴욕증시 개장] 한국선 삼성전자 4% 올라 18만5600원…뉴욕선 대중 수출... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=98428
+- 기업 대출 10일에서 6일로...금융권 등장한 'AI 직원' (wowtv.co.kr) https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612210146&t=NNv
+- 현역 대신 '기술 부사관'‥"3년에 1억 저축" (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nw2500/article/10002198_36989.html
+- 백운규 前 산업장관, 한양대 총장 지원 (chosun.com) https://www.chosun.com/national/education/2026/12/22/ZI3R4B4WSFDEFKEAE2MJDV2WSA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- GTX-A 내년 5~6월에 연결될 듯… 삼성역은 무정차 통과 (chosun.com) https://www.chosun.com/national/transport-environment/2026/12/22/MXEJHMFQMBCK3OV6YVMKBQJQJU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 첫 권고안서 ‘공소취소’ 언급한 검찰미래위… “서해 피격, 수사 위법... (chosun.com) https://www.chosun.com/national/court_law/2026/12/22/6CS2HCBAYFHH3J5TUAZTVW6CBI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 내년부터 기술집약 부사관 ‘선택적 모병제’ (chosun.com) https://www.chosun.com/politics/diplomacy-defense/2026/12/22/PKQM43TINJHG7ML5MI56OHHJ5U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 내년 농식품바우처 지원금 월지급액 25% 상향⋯ 품목에 국산 수산물 추... (viva100.com) https://www.viva100.com/article/20261222500004
+- 뉴욕증시, 대형 기술주 강세에 상승…알파벳 4.6%↑·앤트로픽 11%↓ (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103597
+- 누가 챔피언 되나 투자해볼까… NBA ‘선물 상품’ 등장 (chosun.com) https://www.chosun.com/sports/sports_general/2026/12/22/R45EPN3CUNADHHQQXDQF7DCKWA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- '용산 디벨로퍼' 존재감…IPARK현산, 5596억 숙대입구역세권도 품었다 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054446
+- 대구시, 내년 주거 급여 예산 444억 원 증액…지원 대상 확대 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296281&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- [여의춘추] 일할 권리와 은퇴할 자유 (kmib.co.kr) https://www.kmib.co.kr/article/20261221502387
+- 대신증권, 주주 소통에 '숏폼'까지 활용한다…'클립'에 IR 채널 개설 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054444
+- [주식 매매 상위 종목 및 환율 ] 2026년 12월 21일자 (chosun.com) https://www.chosun.com/economy/stock-finance/2026/12/22/RZOMDNY6W5EB3ASWQIRAMFPBQY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 금리 뛰자...AA급은 은행으로, BBB급은 시장 밖으로[only 이데일리] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01170966645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 미국인 70% “1년내 AI가 중대 위기 초래 우려” (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/22/AFA5UZU2RNG4BKXJLXQQRUXGBU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - [기고] 새해엔 ‘희망’을 ‘확신’으로 (kmib.co.kr) https://www.kmib.co.kr/article/20261221502335
 - 회삿돈으로 하와이 250억 저택 사들이고 수십억대 수퍼카 구입해 개인적... (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/22/TY7JXONRVZC47CMB6QJLB3G5HM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - “한은 지방이전 신중”… 정부, 한달전 사실상 반대 (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/22/ALIQ7FZQVRGEXL63J4GIJH5YLY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -58,26 +81,3 @@
 - [신(新)인물탐구(82)] 한진그룹 조원태 회장⑤ 용인술 - 성과로 사람 발... (news2day.co.kr) https://www.news2day.co.kr/article/20261221500169
 - [단신]한투증권, 연금저축 투자일임 서비스 출시 外 (donga.com) https://www.donga.com/news/Economy/article/all/20261221/135241053/2
 - 1기 신도기 특별정비구역… 내년 물량 4.4배로 늘어 (donga.com) https://www.donga.com/news/Economy/article/all/20261221/135241624/2
-- [기고] 종량제봉투 가격인상과 신뢰 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=735295
-- 국고채 금리 일제히 하락…3년물 연 3.528% (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797866585695997276
-- “고가주택 보유세 인상분 전가… 내년 전세 수천만원 뛸 수도” (kmib.co.kr) https://www.kmib.co.kr/article/20261221502239
-- 코스피 2.72% 상승 5,290…현대차 17.4% 상승·삼성바이오로직스 0.5% 하락 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=638143
-- '심리적 지갑' 닫혔다…28개월만 소비 최대 감소 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008903592&plink=ORI&cooper=NAVER
-- 선수 월급 석 달 밀린 디플러스 기아…국회도 실태 점검 나선다 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000095963
-- "강남 아직 바닥 아니다"…전문가가 전망한 내년 상반기 집값 (newsis.com) https://www.newsis.com/view/NISX20261221_0003917693
-- "공고 전에 채용한 직원도 지원받나요" 2027 KATA 인바운드 지원사업 미... (traveltimes.co.kr) https://www.traveltimes.co.kr/news/articleView.html?idxno=500962
-- [2차 공공기관 이전 발표 임박] 정주 여건에 성패 (gjdream.com) http://www.gjdream.com/news/articleView.html?idxno=675305
-- [오늘의 띠별 운세] 2026년 12월 22일 화요일 (public25.com) https://www.public25.com/news/articleView.html?idxno=60641
-- [사진] ‘산타랠리 기대감’ 코스피 2.7% 반등 (joongang.co.kr) https://www.joongang.co.kr/article/25489608
-- 조선시대 말 키우던 외딴 섬, 21세기 우주항구로 탈바꿈 [최준호의 사이... (joongang.co.kr) https://www.joongang.co.kr/article/25489605
-- 이 대통령 ‘선택적 모병제’ 언급에…드론·위성 기술부사관 3000명 모... (joongang.co.kr) https://www.joongang.co.kr/article/25489604
-- 고향사랑기부, 모금보다 더 시급한 '신뢰 회복' (gjdream.com) http://www.gjdream.com/news/articleView.html?idxno=675319
-- [사설] 설계 시공 감리 모두 부실했던 GTX 삼성역, 나아진 게 없다 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122112330004462?did=NA
-- 한은, 2028년 하반기 물가 안정 전망… 강원 가계 금리 ·물가 부담 장기... (kado.net) https://www.kado.net/news/articleView.html?idxno=2093033
-- 전기요금 내년 1분기 동결…한숨 돌린 도내 가계·소상공인 (kado.net) https://www.kado.net/news/articleView.html?idxno=2093019
-- [사설] 상급병원 '병상수 감축'에 발목 잡히나 (kado.net) https://www.kado.net/news/articleView.html?idxno=2093009
-- 원주 반값 농자재 지원 사업 확대…12월21일부터 신청 접수 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261221500467
-- 은퇴 맞춤형이라더니…믿었던 TDF, 197개 모두 마이너스 (joongang.co.kr) https://www.joongang.co.kr/article/25489601
-- [태백시 민선9기 특집]2조원대 미래산업·고속철도·공공주택…태백의 ... (kwnews.co.kr) https://www.kwnews.co.kr/article/20261221500586
-- [인터뷰]이상호 태백시장 “산업 전환의 성과, 시민 일자리와 소득으로... (kwnews.co.kr) https://www.kwnews.co.kr/article/20261221500596
-- 영월군, 다자녀가정 양육비 지원 22일부터 사전 신청 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261221500888

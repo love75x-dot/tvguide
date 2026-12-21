@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T00:10:47.775702+09:00",
+ "updated": "2026-12-22T01:08:55.349433+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 41,
+   "count": 40,
    "angles": [
     "먹는 법",
     "부작용",
@@ -46,9 +46,17 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 12,
-   "angles": [],
+   "count": 13,
+   "angles": [
+    "에 좋은"
+   ],
    "items": [
+    {
+     "title": "[건강꿀팁] 독감 예방접종 후 정상적인 '이상반응' 7가지와 병원 가는 기...",
+     "link": "https://www.wikitree.co.kr/articles/1185183",
+     "t": "2026-12-22T00:40:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "[어린이 건강칼럼] 감기인 줄 알았던 독감 , 아이의 심장·폐까지 위협",
      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569046",
@@ -72,24 +80,24 @@
      "link": "https://www.kyeongin.com/article/1777286",
      "t": "2026-12-21T19:50:00+09:00",
      "by": "kyeongin.com"
-    },
-    {
-     "title": "한풀 꺾여도 여전히 '극성'…인천 독감 두달 새 3배",
-     "link": "https://news.ifm.kr/news/articleView.html?idxno=487949",
-     "t": "2026-12-21T16:32:00+09:00",
-     "by": "ifm.kr"
     }
    ]
   },
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 12,
+   "count": 13,
    "angles": [
-    "부작용",
-    "에 좋은"
+    "에 좋은",
+    "부작용"
    ],
    "items": [
+    {
+     "title": "동지 팥죽, 혈압 낮추고 부기 쏙 빼주는데…조심해야 하는 사람도 있다...",
+     "link": "https://kormedi.com/?p=2928763",
+     "t": "2026-12-22T01:06:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "\"엄마 뱃속에서 겪은 전쟁 공포…17세 혈압에도 영향 미쳤다\"",
      "link": "https://zdnet.co.kr/view/?no=20261221163138",
@@ -113,12 +121,6 @@
      "link": "https://kormedi.com/?p=2927893",
      "t": "2026-12-21T11:01:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "혈압 낮추려면 아침에 뭘 먹어야 할까…추천 식단 5가지",
-     "link": "https://www.radiokorea.com/news/article.php?uid=513197",
-     "t": "2026-12-20T23:56:00+09:00",
-     "by": "radiokorea.com"
     }
    ]
   },

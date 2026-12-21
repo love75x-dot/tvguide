@@ -1,7 +1,7 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-22 00:10 (한국 시간)
+갱신: 2026-12-22 01:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **현대차** (언론사 44곳)
+1. **현대차** (언론사 43곳)
    - 코스피 2.72% 상승 5,290…현대차 17.4% 상승·삼성바이오로직스 0.5% 하락 https://www.cbci.co.kr/news/articleView.html?idxno=638143
    - 현대차가 만들고 삼성이 채웠다⋯이재용 회장이 선택한 GV90 https://www.autodaily.co.kr/news/articleView.html?idxno=603175
    - 현대차 새만금 투자 본격화, 첫 단추 잘꿰야 https://www.domin.co.kr/news/articleView.html?idxno=1579434
@@ -9,7 +9,7 @@
    - 현대 차, 국내 첫 수소전기 저상 광역버스 출시 https://www.ulsanpress.net/news/articleView.html?idxno=589545
    - [비즈투데이] 현대 차, '일렉시티 수소전기 광역버스' 출시 https://www.obsnews.co.kr/news/articleView.html?idxno=1547857
    - 휠체어 승객 태우고 고속도로 달린다… 현대 차, 첫 ‘수소 저상 광역버스... https://www.khan.co.kr/article/202612212024005
-3. **로봇** (언론사 35곳)
+3. **로봇** (언론사 34곳)
    - 뉴빌리티, 美 로봇닷컴과 협력해 4개 주 대학서 로봇 배달 서비스 https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612212123494770303
    - LG이노텍, 로봇· 자율주행 핵심 기술 집약…피지컬 AI 경쟁력 뽐낸다 https://www.wikileaks-kr.org/news/articleView.html?idxno=196707
    - [제9회 대한민국 강소기업 대상] 이스온 로봇·드론 스마트 안전인프라... http://www.smedaily.co.kr/news/articleView.html?idxno=367842
@@ -21,10 +21,10 @@
    - [경기 119] 탱크 제조공장서 화재 …전시된 전기차 에서 불 https://www.obsnews.co.kr/news/articleView.html?idxno=1547906
    - 서울시, 전기차 화재 대응 강화…전용주차구역에 이동식 소화수조 도입... https://www.dailyt.co.kr/article/view/dlt202612210020
    - ‘2억대 車, 브레이크 밟으니 부러져’…전기차 2만5천대 리콜 하는 화웨... https://www.munhwa.com/article/11640319?ref=naver
-6. **장관 표창** (언론사 11곳)
-   - 한국국토정보공사, 2026년 ‘벤처창업진흥 유공’ 장관 표창 https://sjbnews.com/news/news.php?number=895996
-   - LX공사, 공간정보 창업생태계 조성 공로 장관 표창 https://www.newscj.com/news/articleView.html?idxno=3459329
-   - 한국국토정보공사, '벤처창업진흥 유공 포상' 중기부 장관 표창 받아 http://www.popcornnews.net/news/articleView.html?idxno=144992
+6. **CJ제일제당** (언론사 18곳)
+   - 스타트업 265곳 몰린 CJ제일제당 '프론티어랩스'…생태계 확장 가속 https://www.apnews.kr/news/articleView.html?idxno=3054448
+   - CJ제일제당, 스타트업 육성 '프론티어랩스' 6기 마무리..4개사 협업 성과... http://www.breaknews.com/1262473
+   - CJ제일제당, 스타트업과 푸드테크 혁신 속도…오픈 이노베이션 확대 https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065611712896117
 
 ## 지금 화제인 차
 - **사이버트럭** 기사 18건 · 중고차 시세
@@ -53,22 +53,22 @@
    - 아파트 배달 오토바이 출입 갈등…'로봇도 대안' https://view.asiae.co.kr/article/2026122012025369797
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 65곳)
+1. **해킹** (언론사 62곳)
    - 이민정책연구원, 더존비즈온 구형 그룹웨어 해킹 으로 정보 유출 가능성... https://www.globale.co.kr/news/articleView.html?idxno=42403
    - 방패로 만든 AI, 해킹 ‘창’ 됐다… 넉달 새 90배 폭증 https://www.kmib.co.kr/article/20261221502490
    - 한국수자원공사, 인사통합시스템 해킹 으로 임직원 8,429건 유출 건, 상세... https://www.globale.co.kr/news/articleView.html?idxno=42402
-2. **개인정보 유출** (언론사 29곳)
+2. **개인정보 유출** (언론사 28곳)
    - H&M, 외부 반품 업체 해킹 으로 개인정보 유출 ···이름·주소·주문 정보 ... https://www.globale.co.kr/news/articleView.html?idxno=42400
    - 도 9개 산하기관 시스템 해킹 ··· 개인정보 유출 가능성 https://jtv.co.kr/news/article.php?id=72794
    - 커플 앱 '비트윈' 해킹 …이용자 개인정보 유출 https://www.dailysecu.com/news/articleView.html?idxno=210410
 3. **반도체** (언론사 22곳)
+   - "미·중 리스크 최악은 지나… 반도체 소부장·태양광 눈여겨볼 때" https://www.newsis.com/view/NISX20261221_0003917127
    - 中, ' 반도체 ·군사 핵심소재' 갈륨 3년 5개월 만에 대미 수출 재개…11월... https://www.fnnews.com/news/202612212251265231
    - 젠슨황·트럼프 믿었다간 中에 털릴라… 반도체 수출통제법 일사천리 통... https://www.mk.co.kr/article/12239743
-   - 반도체 장비 중국 반입 문턱 높이고, 통제 목록 확대…한국 ‘불똥’ https://www.khan.co.kr/article/202612212057005
 4. **우리은행** (언론사 17곳)
    - [현장에서] 우리은행, 3년 내 ' AI 네이티브 뱅크' 구현…일하는 방식 바... http://www.bizwnews.com/news/articleView.html?idxno=156040
    - 우리은행, AI 네이티브 뱅크 전환…핵심 업무에 AI Agent 적용 https://www.gukjenews.com/news/articleView.html?idxno=3789027
-   - [현장] 우리은행, AI 에이전트로 은행 업무 속도 혁신…업무 생산성 30%... https://www.hanyangeconomy.com/news/articleView.html?idxno=80270
+   - [현장] 우리은행, AI 에이전트로 업무 속도 혁신…업무 생산성 30%↑ https://www.hanyangeconomy.com/news/articleView.html?idxno=80270
 5. **삼성전자** (언론사 17곳)
    - 삼성전자 올해 영업이익 70%는 범용 D램…HBM은 7% 전망 http://www.kjdaily.com/article.php?aid=1797866473695977276
    - 삼성전자 HBM 점유율 40% 역전 전망…SK하이닉스 동반 성장·파운드리 수... https://www.topstarnews.net/news/articleView.html?idxno=16306284
@@ -79,6 +79,12 @@
    - 네이버 " AI 에이전트 '버드' 친구 초대하면 최대 2만 포인트 드려요" http://www.breaknews.com/1262446
 
 ## 최근 자동차·오토바이 소식
+- 스타트업 265곳 몰린 CJ제일제당 '프론티어랩스'…생태계 확장 가속 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054448
+- 점프대도 직접 만들고 오토바이 도 직접 탄다! 모바일 인디게임 '8큐브' ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229398
+- 메트로 A라인 전 구간 운행 재개…숨진 오토바이 운전자 신원은 아직 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513234
+- BMW·벤츠 게 섰거라… 고가 수입차 시장까지 파고든 테슬라 (chosun.com) https://www.chosun.com/economy/auto/2026/12/22/VMO5WLR2UZDWNNXKML5OFGU63M/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 페달서 발 떼고 왼쪽 깜빡이 켜자, 車 스스로 차선 바꿔 (chosun.com) https://www.chosun.com/economy/auto/2026/12/22/3AHJVZETA5DTHDQ3LRKSUFT7WI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- "미·중 리스크 최악은 지나…반도체 소부장·태양광 눈여겨볼 때" (newsis.com) https://www.newsis.com/view/NISX20261221_0003917127
 - 코스피 2.72% 상승 5,290…현대차 17.4% 상승·삼성바이오로직스 0.5% 하락 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=638143
 - [영상] 어두운 도로서 불빛이 '번쩍번쩍'...대형 사고 막은 라이더 (dailian.co.kr) https://www.dailian.co.kr/news/view/1729999/?sc=Naver
 - 횡성 미래모빌리티, 국내 신차 평가 무대 ‘시동’ (kwnews.co.kr) https://www.kwnews.co.kr/article/20261221500775
@@ -93,14 +99,16 @@
 - 영광군, 반도체·미래차·에너지로 새 산업지도 그린다 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261221021226328
 - [지금 일본에선(964)] 중량 비례 자동차세로 개편, 테슬라 모델Y 자동차... (news2day.co.kr) https://www.news2day.co.kr/article/20261221500347
 - 현대차가 만들고 삼성이 채웠다⋯이재용 회장이 선택한 GV90 (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=603175
-- AI윤리교육실천위원회 최재용 위원장, AI윤리실천강사 대상 'AI 윤리 실... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=406468
-- '더 플레이-놀이전쟁' 프롤로그, 우주인 이소연 출전…궤도·장동민 신... (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/307020
-- [경기 119] 탱크 제조공장서 화재 …전시된 전기차 에서 불 (obsnews.co.kr) https://www.obsnews.co.kr/news/articleView.html?idxno=1547906
-- 할리데이비슨 코리아, 찾아가는 1대1 맞춤 상담 '할리 투 유' 운영 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2507013
-- 서울시, 전기차 화재 대응 강화…전용주차구역에 이동식 소화수조 도입... (dailyt.co.kr) https://www.dailyt.co.kr/article/view/dlt202612210020
-- 차기 미국 의회, 트럼프 관세 제동 나서나…소비재 면제·무역감독 제안 (tokenpost.kr) https://www.tokenpost.kr/news/economy/458129
 
 ## 최근 IT 소식
+- [GAM] 센티넬원 52주 신고가 ② 흑자 전환과 대기업 공략이 관건 (newspim.com) https://www.newspim.com/news/view/20261222000017
+- [GAM] 센티넬원 52주 신고가 ① AI가 연 '사이버 보안 황금기' (newspim.com) https://www.newspim.com/news/view/20261222000016
+- 다시 고개 드는 AI 주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전... (hankyung.com) https://www.hankyung.com/article/202612224026i
+- 점프대도 직접 만들고 오토바이도 직접 탄다! 모바일 인디게임 '8큐브' ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229398
+- 앤트로픽, 나스닥100 편입 첫날 11% 급락…'클로드 제한' 논란도 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01220166645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- Au10tix 침입은 합법적 인증 링크에서 시작…코인베이스 고객 정보 노출... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185182
+- 中 AI, 美와의 격차 다시 벌어져… 상위 10개 모델 중 중국산 1개뿐 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/22/N54Z4IRTMREX7APCU6B36SLCZE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- "미·중 리스크 최악은 지나… 반도체 소부장·태양광 눈여겨볼 때" (newsis.com) https://www.newsis.com/view/NISX20261221_0003917127
 - “2주면 설치”… 컨테이너형 데이터센터 뜬다 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/22/PXSRBO5375CDNGTPIBQC5VZ7S4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 이민정책연구원, 더존비즈온 구형 그룹웨어 해킹 으로 정보 유출 가능성... (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42403
 - “AI로 대출기간 절반 단축” 금융권도 활용 확대 (donga.com) https://www.donga.com/news/Economy/article/all/20261221/135241892/2
@@ -113,11 +121,3 @@
 - “쿠팡이츠 결합 판매 제재는 과도해” (joongang.co.kr) https://www.joongang.co.kr/article/25489575
 - 정유 업계 , 호황 뒤 내년엔 숨 고르기…"정제마진이 실적 방어" (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=38953
 - [심층분석] 외국인 순매도 완화·코스닥 순환매 점화…수급으로 본 폐장... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=98404
-- 스페이스X 스타십, 우주산업 판도 바꾸나…10년 뒤 영향력 주목 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=98390
-- 도서관의 지식자원, AI 도서 추천부터 역사 체험 게임까지 (ikoreanspirit.com) http://www.ikoreanspirit.com/news/articleView.html?idxno=88902
-- [바이오 브리프] GC메디아이·SK바이오사이언스·HLB제넥스·유유제약 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761776
-- LG전자 상업용 시스템에어컨 '멀티 브이 아이', 정부 AI 기술 검증 통과 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156010
-- 한국수자원공사, 인사통합시스템 해킹 으로 임직원 8,429건 유출 건, 상세... (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42402
-- [서학개미 레이더] 나델라 ‘영구 세금’ 경고…사고 대응 요청 3배 육박 (coinreaders.com) http://coinreaders.com/280288
-- 원, 원스토어 완전자회사 편입 (maniareport.com) https://www.maniareport.com/view.php?ud=202612212314323409cecffa9387_19
-- [반휘은의 이상한 노이즈] 모두의 AI , 그들의 도서관 (segye.com) https://www.segye.com/newsView/20261221513560?OutUrl=naver

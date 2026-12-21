@@ -1,9 +1,9 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-22 00:10 (한국 시간)
+갱신: 2026-12-22 01:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 41건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
-- **독감** (질환·증상, 기사 12건)
-- **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 에 좋은
+- **혈당** (질환·증상, 기사 40건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
+- **독감** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은
+- **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은, 부작용
 - **당뇨** (질환·증상, 기사 11건)
 - **다이어트** (운동·생활, 기사 10건) · 많이 다룬 방향: 부작용, 먹는 법, 효능
 - **감기** (질환·증상, 기사 9건)
@@ -18,6 +18,10 @@
 - **면역력** (질환·증상, 기사 2건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- 동지 팥죽, 혈압 낮추고 부기 쏙 빼주는데…조심해야 하는 사람도 있다... (kormedi.com) https://kormedi.com/?p=2928763
+- 술보다 흔한 간암 원인…'B형간염' 소리 없이 온다 (newsis.com) https://www.newsis.com/view/NISX20261221_0003918070
+- 공익법인 아름다운동행, 중랑구 취약계층 200가구에 난방키트 전달 (ibulgyo.com) http://www.ibulgyo.com/news/articleView.html?idxno=445361
+- [건강꿀팁] 독감 예방접종 후 정상적인 '이상반응' 7가지와 병원 가는 기... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185183
 - K라면-스낵업계, 건강기능식품 시장 영토 확장 (donga.com) https://www.donga.com/news/Economy/article/all/20261221/135241632/2
 - 목포시, 어업인 대상 작업 현장 안전재해 예방 교육 실시 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000095640
 - ‘19kg 감량’ 오은영, 운동 없이 ‘이 음식 ’만 줄였다는데? (kormedi.com) https://kormedi.com/?p=2928325
@@ -44,7 +48,3 @@
 - " 독감 사망 대부분 고령층".. 지금이라도 접종하세요! (mbcgn.kr) https://mbcgn.kr/01_new/new01_view.asp?idx=413081
 - 창원한마음병원 심뇌혈관 질환 센터 응급대응·치료·재활 협력 체계 구축 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1558083
 - [의료칼럼] 척추·관절 건강 을 위한 월동 준비 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1558082
-- [방사선 치료의 진화 ‘양성자 치료’] 방사선 癌 방어선 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1558085
-- “치료부터 일상 회복까지” 춘천경찰, 고위험 정신 질환 자에 300만원 지... (kwnews.co.kr) https://www.kwnews.co.kr/article/20261221501465
-- [뉴공 아카이브]백세위원회: 단순 건망증과 치매 초기 증상 구별법은? ... (ddanzi.com) http://www.ddanzi.com/902196464
-- JW중외제약 보팡글루타이드 국내 2형 당뇨병 임상 3상 승인… 투약 횟수... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3174499

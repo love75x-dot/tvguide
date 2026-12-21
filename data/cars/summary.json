@@ -1,17 +1,6 @@
 {
- "updated": "2026-12-21T15:10:50.443631+09:00",
+ "updated": "2026-12-21T16:10:50.662991+09:00",
  "hot": [
-  {
-   "name": "싼타페",
-   "count": 19,
-   "prev": 32,
-   "rise": 56,
-   "moto": false,
-   "why": [
-    "판매 1위",
-    "사전계약"
-   ]
-  },
   {
    "name": "사이버트럭",
    "count": 19,
@@ -24,6 +13,17 @@
    ]
   },
   {
+   "name": "싼타페",
+   "count": 16,
+   "prev": 34,
+   "rise": 56,
+   "moto": false,
+   "why": [
+    "판매 1위",
+    "사전계약"
+   ]
+  },
+  {
    "name": "스포티지",
    "count": 6,
    "prev": 0,
@@ -33,7 +33,7 @@
   },
   {
    "name": "GV90",
-   "count": 4,
+   "count": 5,
    "prev": 0,
    "rise": -4,
    "moto": false,
@@ -49,25 +49,9 @@
   },
   {
    "name": "모델 Y",
-   "count": 4,
-   "prev": 1,
+   "count": 3,
+   "prev": 2,
    "rise": -12,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "아이오닉 3",
-   "count": 3,
-   "prev": 15,
-   "rise": 10,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "셀토스",
-   "count": 3,
-   "prev": 12,
-   "rise": -6,
    "moto": false,
    "why": []
   },
@@ -88,6 +72,22 @@
    "why": [
     "출시"
    ]
+  },
+  {
+   "name": "할리데이비슨",
+   "count": 2,
+   "prev": 0,
+   "rise": 0,
+   "moto": true,
+   "why": []
+  },
+  {
+   "name": "셀토스",
+   "count": 2,
+   "prev": 13,
+   "rise": -6,
+   "moto": false,
+   "why": []
   }
  ],
  "calendar": [

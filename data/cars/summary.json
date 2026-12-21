@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-21T13:08:42.369760+09:00",
+ "updated": "2026-12-21T14:10:59.797487+09:00",
  "hot": [
+  {
+   "name": "싼타페",
+   "count": 19,
+   "prev": 31,
+   "rise": 56,
+   "moto": false,
+   "why": [
+    "판매 1위",
+    "사전계약"
+   ]
+  },
   {
    "name": "사이버트럭",
    "count": 19,
@@ -13,31 +24,26 @@
    ]
   },
   {
-   "name": "싼타페",
-   "count": 19,
-   "prev": 30,
-   "rise": 56,
-   "moto": false,
-   "why": [
-    "판매 1위",
-    "사전계약"
-   ]
-  },
-  {
-   "name": "GV90",
-   "count": 7,
-   "prev": 0,
-   "rise": -4,
-   "moto": false,
-   "why": [
-    "중고차 시세"
-   ]
-  },
-  {
    "name": "스포티지",
    "count": 6,
    "prev": 0,
    "rise": -6,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "쏘렌토",
+   "count": 4,
+   "prev": 1,
+   "rise": -1,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "GV90",
+   "count": 4,
+   "prev": 0,
+   "rise": -4,
    "moto": false,
    "why": []
   },
@@ -66,20 +72,14 @@
    "why": []
   },
   {
-   "name": "쏘렌토",
-   "count": 3,
-   "prev": 1,
-   "rise": -1,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "G90",
    "count": 2,
    "prev": 0,
    "rise": -36,
    "moto": false,
-   "why": []
+   "why": [
+    "출시"
+   ]
   },
   {
    "name": "S클래스",
@@ -113,6 +113,14 @@
    "date": "2026-12-18",
    "title": "카빌리지, 제네시스 G80 하이브리드 출시 기념 특판 기획전 진행",
    "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57676",
+   "moto": false
+  },
+  {
+   "name": "G90",
+   "status": "out",
+   "date": "2026-12-21",
+   "title": "[단독] 18인치 ‘말리는’ 화면 넣는다…제네시스 더 뉴 G90, 출시 한 달...",
+   "link": "https://www.mk.co.kr/article/12239155",
    "moto": false
   }
  ]

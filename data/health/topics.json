@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:08:42.369760+09:00",
+ "updated": "2026-12-21T14:10:59.797487+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -7,9 +7,16 @@
    "count": 29,
    "angles": [
     "먹는 법",
+    "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "[제약 이슈] ① 휴온스 '메리트씨주사', 혈당 측정 오류 위험에도 경고...",
+     "link": "https://www.cnbizm.com/news/articleView.html?idxno=325445",
+     "t": "2026-12-21T13:22:00+09:00",
+     "by": "cnbizm.com"
+    },
     {
      "title": "“남편 혈당 정상으로 되돌린 비결” 서인영이 가장 먼저 바꾼 ‘밥’",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/21/2026122101252.html",
@@ -33,12 +40,6 @@
      "link": "https://bravo.etoday.co.kr/view/atc_view/20783",
      "t": "2026-12-21T11:10:00+09:00",
      "by": "bravo.etoday.co.kr"
-    },
-    {
-     "title": "크리스마스 케이크, 혈당 걱정 없이 즐기려면…'3가지 원칙'",
-     "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541387",
-     "t": "2026-12-21T11:06:00+09:00",
-     "by": "apsk.co.kr"
     }
    ]
   },
@@ -127,7 +128,7 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 16,
+   "count": 14,
    "angles": [
     "부작용",
     "에 좋은",
@@ -207,12 +208,19 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 8,
+   "count": 9,
    "angles": [
+    "먹는 법",
     "효능",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "서울 쓰레기 하루 32t 줄였다…내년엔 기업도 '폐기물 다이어트 '",
+     "link": "https://www.fnnews.com/news/202612211039428656",
+     "t": "2026-12-21T14:01:00+09:00",
+     "by": "fnnews.com"
+    },
     {
      "title": "KT알파 쇼핑 \"미리 준비하는 새해 다이어트\"",
      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506488",
@@ -236,23 +244,23 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801765.html",
      "t": "2026-12-20T02:01:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "“44kg 쑥 빠졌다”… ‘손맛 짜릿한 운동’으로 다이어트 성공한 남성",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801490.html",
-     "t": "2026-12-20T00:02:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
   {
    "name": "걷기",
    "kind": "운동·생활",
-   "count": 7,
+   "count": 8,
    "angles": [
     "효능"
    ],
    "items": [
+    {
+     "title": "집 안에서 ‘이렇게’ 움직였더니… 걷기, 근력 운동 효과가?",
+     "link": "https://kormedi.com/?p=2928305",
+     "t": "2026-12-21T14:02:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "식후 바로 앉아 있으면 혈당 이 더 오른다, 10분 걷기의 힘",
      "link": "https://www.jemin.com/news/articleView.html?idxno=853749",
@@ -276,12 +284,6 @@
      "link": "https://view.asiae.co.kr/article/2026122010094107525",
      "t": "2026-12-20T11:15:00+09:00",
      "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "걷기 vs 달리기, 체중 감량에 더 효과 적인 운동은?",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71600",
-     "t": "2026-12-20T11:00:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -367,87 +369,6 @@
    ]
   },
   {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 5,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "주말에 몰아 자도 피곤한 이유, 수면은 '시간'보다 '규칙'이 먼저다",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853706",
-     "t": "2026-12-20T20:50:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "삼성전자, 갤럭시 워치 수면 무호흡 임상 결과 공개… 헬스케어 기능 확...",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364723",
-     "t": "2026-12-18T20:20:00+09:00",
-     "by": "biztribune.co.kr"
-    },
-    {
-     "title": "혈당부터 수면· 혈압 ·기분까지… 식후 걷기의 효과 9가지",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582191&class=27&grp=",
-     "t": "2026-12-18T19:31:00+09:00",
-     "by": "joseilbo.com"
-    },
-    {
-     "title": "삼성 갤럭시 워치, 수면 무호흡 감지 유효성 확인",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891248",
-     "t": "2026-12-18T14:32:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "삼성전자 갤럭시 워치, 스탠퍼드 의대 공동 연구 서 수면 무호흡 감지 일...",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=734888",
-     "t": "2026-12-18T13:14:00+09:00",
-     "by": "newstnt.com"
-    }
-   ]
-  },
-  {
-   "name": "우유",
-   "kind": "식품·제철",
-   "count": 5,
-   "angles": [
-    "효능",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "겨울철 수분 관리, 물만큼 우유도 주목…체내 수분 유지 효과 연구",
-     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72815",
-     "t": "2026-12-18T15:42:00+09:00",
-     "by": "youngnong.co.kr"
-    },
-    {
-     "title": "겨울철 수분·영양 보충에 우유 권장",
-     "link": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84352",
-     "t": "2026-12-18T15:24:00+09:00",
-     "by": "chukkyung.co.kr"
-    },
-    {
-     "title": "노년층 우유 섭취 … 연 2조원 편익 추산",
-     "link": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84371",
-     "t": "2026-12-18T15:24:00+09:00",
-     "by": "chukkyung.co.kr"
-    },
-    {
-     "title": "\"저지방 고집할 필요 없다”… 일반 우유, 체지방 증가 없이 필수 영양...",
-     "link": "https://www.fnnews.com/news/202612181334036331",
-     "t": "2026-12-18T14:16:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "우유, 체내 수분 유지·영양보충 돕는다",
-     "link": "https://www.agrinet.co.kr/news/articleView.html?idxno=409816",
-     "t": "2026-12-18T13:42:00+09:00",
-     "by": "agrinet.co.kr"
-    }
-   ]
-  },
-  {
    "name": "치매",
    "kind": "질환·증상",
    "count": 5,
@@ -525,12 +446,18 @@
   {
    "name": "두통",
    "kind": "질환·증상",
-   "count": 3,
+   "count": 4,
    "angles": [
     "부작용",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "[건강 365] 진통제 먹어도 지끈거리는 만성 두통, 뇌 아닌 '목과 신경'에...",
+     "link": "https://www.kyosu.net/news/articleView.html?idxno=214060",
+     "t": "2026-12-21T13:46:00+09:00",
+     "by": "kyosu.net"
+    },
     {
      "title": "스마트폰 하루 4시간 이상 사용, 허리 통증 39%·두통 위험 33%↑ [ 건강 팩...",
      "link": "https://www.donga.com/news/Health/article/all/20261221/135236991/2",
@@ -548,6 +475,75 @@
      "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215516",
      "t": "2026-12-18T17:04:00+09:00",
      "by": "100ssd.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 4,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "주말에 몰아 자도 피곤한 이유, 수면은 '시간'보다 '규칙'이 먼저다",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853706",
+     "t": "2026-12-20T20:50:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "삼성전자, 갤럭시 워치 수면 무호흡 임상 결과 공개… 헬스케어 기능 확...",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364723",
+     "t": "2026-12-18T20:20:00+09:00",
+     "by": "biztribune.co.kr"
+    },
+    {
+     "title": "혈당부터 수면· 혈압 ·기분까지… 식후 걷기의 효과 9가지",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582191&class=27&grp=",
+     "t": "2026-12-18T19:31:00+09:00",
+     "by": "joseilbo.com"
+    },
+    {
+     "title": "삼성 갤럭시 워치, 수면 무호흡 감지 유효성 확인",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891248",
+     "t": "2026-12-18T14:32:00+09:00",
+     "by": "getnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "우유",
+   "kind": "식품·제철",
+   "count": 4,
+   "angles": [
+    "효능",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "겨울철 수분 관리, 물만큼 우유도 주목…체내 수분 유지 효과 연구",
+     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72815",
+     "t": "2026-12-18T15:42:00+09:00",
+     "by": "youngnong.co.kr"
+    },
+    {
+     "title": "겨울철 수분·영양 보충에 우유 권장",
+     "link": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84352",
+     "t": "2026-12-18T15:24:00+09:00",
+     "by": "chukkyung.co.kr"
+    },
+    {
+     "title": "노년층 우유 섭취 … 연 2조원 편익 추산",
+     "link": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84371",
+     "t": "2026-12-18T15:24:00+09:00",
+     "by": "chukkyung.co.kr"
+    },
+    {
+     "title": "\"저지방 고집할 필요 없다”… 일반 우유, 체지방 증가 없이 필수 영양...",
+     "link": "https://www.fnnews.com/news/202612181334036331",
+     "t": "2026-12-18T14:16:00+09:00",
+     "by": "fnnews.com"
     }
    ]
   },
@@ -580,6 +576,35 @@
    ]
   },
   {
+   "name": "커피",
+   "kind": "식품·제철",
+   "count": 3,
+   "angles": [
+    "먹는 법",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "커피 마시면 심장이 '쿵쾅쿵쾅' 방망이질…'부정맥' 경고 신호",
+     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60502",
+     "t": "2026-12-21T13:58:00+09:00",
+     "by": "koreahealthlog.com"
+    },
+    {
+     "title": "\"커피 많이 마셨나?\" 두근거리는 심장, 부정맥 위험신호",
+     "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541386",
+     "t": "2026-12-21T11:02:00+09:00",
+     "by": "apsk.co.kr"
+    },
+    {
+     "title": "산미 강한 커피가 좋은 커피?… 건강 에도 더 좋을까",
+     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81300",
+     "t": "2026-12-19T09:00:00+09:00",
+     "by": "mkhealth.co.kr"
+    }
+   ]
+  },
+  {
    "name": "코로나",
    "kind": "질환·증상",
    "count": 3,
@@ -604,6 +629,28 @@
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891262",
      "t": "2026-12-18T15:40:00+09:00",
      "by": "getnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "면역력",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "비타민 가득해서 면역력에 좋다… 상추 말고 먹으면 좋은 '의외의 채소...",
+     "link": "https://www.wikitree.co.kr/articles/1184998",
+     "t": "2026-12-21T13:20:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "“면역력 확 끌어 올린다” 상추·깻잎 말고, 쌈 싸 먹어야 할 채소",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801663.html",
+     "t": "2026-12-20T05:01:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   },
@@ -666,28 +713,6 @@
      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372464",
      "t": "2026-12-21T08:20:00+09:00",
      "by": "ftoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "커피",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "\"커피 많이 마셨나?\" 두근거리는 심장, 부정맥 위험신호",
-     "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541386",
-     "t": "2026-12-21T11:02:00+09:00",
-     "by": "apsk.co.kr"
-    },
-    {
-     "title": "산미 강한 커피가 좋은 커피?… 건강 에도 더 좋을까",
-     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81300",
-     "t": "2026-12-19T09:00:00+09:00",
-     "by": "mkhealth.co.kr"
     }
    ]
   },
@@ -837,20 +862,6 @@
      "link": "http://aftertherain.kr/sub/contents/view.php?seq=98624",
      "t": "2026-12-19T00:00:00+09:00",
      "by": "aftertherain.kr"
-    }
-   ]
-  },
-  {
-   "name": "김치",
-   "kind": "식품·제철",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "겉절이 vs 묵은지… 혈당 걱정인 사람이 먹어야 할 김치는",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802212.html",
-     "t": "2026-12-19T11:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   }

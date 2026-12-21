@@ -1,83 +1,81 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-21 13:08 (한국 시간)
+갱신: 2026-12-21 14:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 35곳)
-   - 경기북부 도의원들, 중첩규제 해소· 교통망 확충 한목소리 https://www.asiatime.co.kr/article/20261221500216
-   - 성탄 휴전 앞둔 러시아-우크라 공방 '격화'…크림대교 철도 운행 중단 https://news.sbs.co.kr/news/endPage.do?news_id=N1008902668&plink=ORI&cooper=NAVER
-   - 성복임 경기도의원, 시흥~수원 고속화도로 전면 중단 요구 https://www.sentv.co.kr/article/view/sentv202612210068
-2. **부동산 호재** (언론사 11곳)
-   - 인천시청역 금호아파트 재건축 조합 추진위원회 정비사업전문관리업자 ... https://www.arunews.com/news/articleView.html?idxno=71051
-   - 역촌역세권(대조동) 장기전세주택 도시정비형 재개발 조합 감정평가 용역... https://www.arunews.com/news/articleView.html?idxno=71049
-   - GS건설 도시정비사업 11조원 돌파 https://www.naeil.com/news/read/613076?ref=naver
-3. **월급·생활 속 경제** (언론사 20곳)
-   - 산재손해배상, 복직 후 급여 줄었다면…장래 소득 감소도 배상받을까 [... https://www.mediafine.co.kr/news/articleView.html?idxno=97197
-   - 급여 만큼 절실한 의료사고 보호…병원의사들이 바라는 의협 https://www.medipana.com/news/articleView.html?idxno=424692
-   - 수원시, 교통·양육·취업 부담 줄이는 생활비 절감 정책 확대 https://www.asiatime.co.kr/article/20261221500224
-4. **조작기소 특검** (언론사 10곳)
-   - 조작기소 특검 수사 착수…이임성 "미리 정해둔 결론 없다" http://www.iminju.net/news/articleView.html?idxno=174419
-   - 조작기소 특검, 수사 개시…인력난·위헌 논란 여전 http://www.yonhapnewstv.co.kr/news/MYH202612211220127kA
-   - 조작기소 특검 '개문발차'…이임성 "정해 놓고 수사 안 한다" http://www.inews24.com/view/9990324
-5. **공공부문** (언론사 14곳)
-   - 퇴직금 안 주려고 ‘364일 꼼수계약’까지···공공부문 10곳 중 8곳서 ... https://www.khan.co.kr/article/202612211258001
-   - 퇴직금 떼먹고 '364일 계약' 꼼수…공공부문 10곳 중 8곳 노동법 위반 https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612210906255860098
-   - 노동부, 공공부문 비정규직 200곳 감독…162곳서 노동관계법 위반 적발 https://www.ajunews.com/view/20261221110743725
-6. **이전** (언론사 16곳)
-   - [전규열의 경제포커스] 한국은행 이전, 균형발전인가 금융 신뢰의 비용... https://www.polinews.co.kr/news/articleView.html?idxno=751286
-   - 靑 "한국은행 독립성과 지방 이전은 별개…이전 반대, 국민들 이해 못할... http://www.joseilbo.com/news/news_read.php?uid=582284&class=32&grp=
-   - 박수현 충남지사, 2027년 충남 도약 본격화…공공기관 이전·AI 혁신 총력 https://www.ajunews.com/view/20261221095017395
-7. **장외파생상품 투자매매업** (언론사 8곳)
-   - 토스뱅크, 인터넷은행 최초 장외파생상품 투자매매업 인가…금융 리스... https://www.public25.com/news/articleView.html?idxno=60586
-   - 토스뱅크, 장외파생상품 투자매매업 인가…자금운용 안정성 강화 https://www.inthenews.co.kr/news/article.html?no=96187
-   - 이은미의 토스뱅크, 인뱅 최초 장외파생상품 투자매매업 인가 획득 http://www.paxetv.com/news/articleView.html?idxno=289938
-8. **목사 징역** (언론사 7곳)
+1. **도로·교통·철도 호재** (언론사 39곳)
+   - 이강석의 대우건설, ' GTX 금정역 역세권1구역' 수주…올해 도시정비 8조... http://www.paxetv.com/news/articleView.html?idxno=289950
+   - 대우건설, ' GTX 금정역 역세권1구역 재개발사업' 수주 http://www.newsdream.kr/news/articleView.html?idxno=124861
+   - 파주시, 2027년 도시개발 청사진 공개…GTX 역세권 및 공공시설 확충 예... https://www.metroseoul.co.kr/article/20261221500361
+2. **부동산 호재** (언론사 29곳)
+   - [아유경제_ 재개발 ] 신림4구역 재개발 , 지상 최고 33층 공동주택 998가구... http://www.areyou.co.kr/news/articleView.html?idxno=100371
+   - 이강석의 대우건설, 'GTX 금정역 역세권1구역' 수주…올해 도시정비 8조... http://www.paxetv.com/news/articleView.html?idxno=289950
+   - 대우건설, 'GTX 금정역 역세권1구역 재개발 사업' 수주 http://www.newsdream.kr/news/articleView.html?idxno=124861
+3. **월급·생활 속 경제** (언론사 24곳)
+   - 홈플러스, 12월 급여도 지급 못해…노조 “간이대지급금 요건 확대해야... https://www.ddaily.co.kr/page/view/2026122114085367755
+   - 정부 "통폐합 공공기관 직원에 2년간 480만원 특별 수당 " http://www.seouleconews.com/news/articleView.html?idxno=95790
+   - 주택연금 가입하니 월수입 76만원 늘었다… 생활비 ·의료비 지출도 증가 https://www.edaily.co.kr/News/Read?newsId=02496086645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+4. **대우건설** (언론사 30곳)
+   - 대우건설, 올해 도시정비 8조1374억원 수주 … 창사 이래 최대 https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150262.html
+   - 대우건설, 도시정비 수주 8조원 돌파…창사 이래 최대 실적 http://www.issuenbiz.com/news/articleView.html?idxno=82865
+   - 대우건설, ' GTX 금정역 역세권1구역 재개발사업' 수주 http://www.newsdream.kr/news/articleView.html?idxno=124861
+5. **조작기소 특검** (언론사 11곳)
+   - 조작기소 특검, 검사 0명으로 수사 개시…“특별수사관 위주 운용” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744165&ref=A
+   - '조작기소 특검' 공식 출범…대북송금 등 위법 기소 여부 수사 https://www.obsnews.co.kr/news/articleView.html?idxno=1547798
+   - [단독] '조작기소 특검' 출범에 법률지원단도 가동 … 수사 대응 변호인... https://www.newdaily.co.kr/site/data/html/2026/12/21/2026122150248.html
+6. **국세청** (언론사 13곳)
+   - 국세청 역외탈세 조사 46명·2조8000억…배우·가수 등 유명인 4명 누구... https://www.topstarnews.net/news/articleView.html?idxno=16305951
+   - 회삿돈으로 350억짜리 뉴욕 '황제사택'까지…국세청, 2조8000억 역외탈세... https://www.newsian.co.kr/news/articleView.html?idxno=103564
+   - 회삿돈으로 뉴욕저택 사고 비자금 조성…국세청, 기업-개인 세무조사 https://www.donga.com/news/Economy/article/all/20261221/135237933/1
+7. **코스피** (언론사 12곳)
+   - 기관 1.3조 '사자'에 코스피 상승 폭 확대…5260선 돌파[장중시황] https://www.news1.kr/finance/market-exr/6393729
+   - [食전食후] 코스피 5200선 돌파…기관 1조원 폭풍 매수에 자동차·로봇 '... https://www.ajunews.com/view/20261221134403131
+   - SC제일은행 “내년 韓 경제 3%대 성장”…“코스피 6000 가까워지면 주... https://www.ddaily.co.kr/page/view/2026122113541378302
+8. **목사 징역** (언론사 6곳)
+   - 11세 쇠사슬 묶어 숨지게 한 목사 징역 12년·외조모 9년 선고 https://www.chosun.com/national/regional/chungcheong/2026/12/21/WQGSKGXVGJHLZI7AS23SB2XZEI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+   - 11세 장애아동 쇠사슬로 묶어 숨지게 한 목사 징역 12년 http://www.inews24.com/view/9990309
    - '천안 교회 장애아동 학대 사망'…목사 징역 12년·외조모 9년 https://www.tjb.co.kr/news05/bodo/view/id/107476
-   - 장애아동 학대해 숨지게 한 목사 징역 12년 https://www.goodnews1.com/news/articleView.html?idxno=467765
-   - 11살 장애아동 쇠사슬로 묶어 숨지게 한 목사 징역 12년, 외할머니 9년 https://weekly.chosun.com/news/articleView.html?idxno=60935
-9. **한은** (언론사 13곳)
-   - 한 달 전엔 재경부·국회 전문위원도 ‘한은 이전 신중론’ 폈다 https://www.hankyung.com/article/202612212561i
-   - 한은 30조원 저리대출, 녹색기업 비중 0.1% 미만 https://www.segye.com/newsView/20261221507682?OutUrl=naver
-   - 한은, 금융산업 발전 유공 기관 5곳·개인 177명 포상 https://www.news1.kr/economy/trend/6393543
+9. **토스뱅크** (언론사 9곳)
+   - 토스뱅크, 디지털 금융 넘어 리스크 관리 고도화…인터넷은행 최초 장외... https://www.e-science.co.kr/news/articleView.html?idxno=142722
+   - 토스뱅크, 인뱅 최초 장외파생상품 투자매매업 인가 획득 http://www.segyebiz.com/newsView/20261221509760?OutUrl=naver
+   - 토스뱅크, 인터넷전문은행 최초로 장외파생상품 투자매매업 나선다 https://www.ntoday.co.kr/news/articleView.html?idxno=131838
 
 ## 신청 마감 임박
 - 부여군, 에너지 취약계층 난방비 부담 덜어준다 (마감 2026-12-31) https://www.ggilbo.com/news/articleView.html?idxno=1200742
 - "최대 24만 원 여행 지원금 혜택" 2027년 반값여행 나도 대상일까? (마감 2027-01-03) https://www.gukjenews.com/news/articleView.html?idxno=3787498
 - [위클리오늘] 원주시, 반값 농자재 신청 1월 6일까지 (마감 2027-01-06) http://www.weeklytoday.com/news/articleView.html?idxno=806254
-- 수출 '산업 바우처 ' 한도 2배 늘린다…선정기간 50일→30일 단축 (마감 2027-01-08) https://www.mt.co.kr/economy/2026/12/21/2026122109442292303
 - 광주 서구, 홀몸 어르신 스마트밴드 지원 1000명으로 확대 (마감 2027-01-15) https://www.joongangenews.com/news/articleView.html?idxno=572490
 - 진주시 2027년 농업 기술 지원 보조사업 신청 접수 (마감 2027-01-15) http://www.gndomin.com/news/articleView.html?idxno=501884
+- 금융권, 청소년·아동·해양 보전 활동 확대 (마감 2027-01-31) https://www.pressman.kr/news/articleView.html?idxno=105057
 - 정읍시, 전 시민 민생 지원금 30만원…1월 11일부터 신청 (마감 2027-02-05) https://www.jjan.kr/article/20261221500060
-- [정읍 소식]전 시민에 민생 지원금 30만원 지급 (마감 2027-02-05) https://www.sidae.com/article/2026122109472058349
-- 정읍시민 1인당 30만원 지급…내년 1월 11일부터 신청 (마감 2027-02-05) http://www.jeollailbo.com/news/articleView.html?idxno=820375
-- [패트롤]경북교육청-국립백두대간수목원-안동시-영주시-예천박물관 (마감 2027-02-26) https://www.ekn.kr/web/view.php?key=20261221020105947
+- 티메프 사태의 끝나지 않은 고통…피해업체에 돌아온 상환 청구서 (마감 2027-02-26) https://www.ppss.kr/news/articleView.html?idxno=327659
 
 ## 최근 24시간 소식
-- '천안 교회 장애아동 학대 사망'…목사 징역 12년·외조모 9년 (tjb.co.kr) https://www.tjb.co.kr/news05/bodo/view/id/107476
-- 지정학적 긴장에 방산주 매수세…대형주부터 중소형주까지 러브콜 확산 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516261
-- 수도권 토허구역 6개월 연장…'임대차 시장 불안' 요소 지속 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5097310
-- [2027년 4대 주요시장 진출전략 ① 북미시장] 공장 건설에서 설비·가동... (naeil.com) https://www.naeil.com/news/read/613143?ref=naver
-- 월 1000만원 수익?…원금 갚기 시작하면 ‘반토막’ (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797825600806535006
-- 미래에셋생명, 건강보험으로 '미래 이익' 쌓는다…신계약 CSM 2년 새 2.3배 (mtn.co.kr) https://news.mtn.co.kr/article/2026122113003967823
-- 이주희 민주당 원내대변인, 민생 법안·외교·지방이전 현안 발표 (breaknews.com) http://www.breaknews.com/1262153
-- 성동구청서 권익위 현장조정회의 (naeil.com) https://www.naeil.com/news/read/613153?ref=naver
-- 지자체 돔구장 유치전 막판 경쟁 돌입 (naeil.com) https://www.naeil.com/news/read/613127?ref=naver
-- [청양소식] 통합돌봄·의료 급여 ·마을기업 등 3개 분야 잇단 수상 외 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1437482
-- [현장&쟁점] 성남시 예산 갈등, 청년 학원비까지 번지나 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7199857
-- 취득세, 성실신고확인제 도입 추진 (naeil.com) https://www.naeil.com/news/read/613141?ref=naver
-- [전규열의 경제포커스] 한국은행 이전, 균형발전인가 금융 신뢰의 비용... (polinews.co.kr) https://www.polinews.co.kr/news/articleView.html?idxno=751286
-- 삼전닉스 외국인 매도 왜?…11.5조원 중 76% 집중, 삼성전자 외국인 지분... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16305904
-- 마크로젠·큐리오시스 29%대 ↑…유전체·바이오 장비주 강세 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797825044695985276
-- [이번 주 증시 전망] 기술주 반등에 산타랠리 기대해도 될까…미국 물가... (naeil.com) https://www.naeil.com/news/read/613142?ref=naver
-- “객관적 증거와 법리에 따라 수사” (naeil.com) https://www.naeil.com/news/read/613134?ref=naver
-- 산재손해배상, 복직 후 급여 줄었다면…장래 소득 감소도 배상받을까 [... (mediafine.co.kr) https://www.mediafine.co.kr/news/articleView.html?idxno=97197
-- AI 검증 능력 갖춘 재무설계 전문가 양성 (naeil.com) https://www.naeil.com/news/read/613140?ref=naver
-- 교육부, 4650억 투입해 대학생 6만 명 '첫 경력' 지원…참여 대학 모집 (ajunews.com) https://www.ajunews.com/view/20261221130043019
-- 이준석 "李, 외교 성과 내세울 것 없으니 한국은행 도발해 덮으려 해" (jibs.co.kr) https://www.jibs.co.kr/news/articles/articlesDetail/68950?feed=na
-- [코인 이슈 예측] 비트코인(BTC) 사토시 이동 확률 26%, 하루 12%p 뛰었다... (coinreaders.com) http://coinreaders.com/280190
-- 미국의 압박·리더십 불안, 시진핑 '2027년 위기론' (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726261
-- 조작기소특검 수사 개시…최대 180일간 대북송금 등 12개 사건 수사 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261221.99099006775
-- 콤프월드, 인버터 스크류 콤프레샤 교체 상담…2027년 정부지원 사업 준... (siminilbo.co.kr) https://www.siminilbo.co.kr/news/newsview.php?ncode=1160280032296387
-- 아산시, 중소기업 노동자 복지 지원에 3년간 1인당 연 40만원 출연 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5097496
-- [손기호의 일본탐방] 금리 1.5% 시대…기업들 해외서 25조엔 조달 (theviewers.co.kr) https://theviewers.co.kr/View.aspx?No=4367176
-- "대만이 달라졌어요"…반도체 호황, 우리나라도 소비로 번질까 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450617
-- [표] 은행간 단기 금리 기준 -코리보(21일) (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450618
-- 반도체 수출은 100% 폭증한다는데 ‘소비자 지갑’은 닫혔다 (naeil.com) https://www.naeil.com/news/read/613049?ref=naver
+- 관악구,지난 18일 관악구의회 의결을 거쳐 2027년도 본예산 1조 1,765억 원... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=325509
+- "정읍시민 30만원 받는다" 1월 11일부터 신청 즉시 지급 (domin.co.kr) https://www.domin.co.kr/news/articleView.html?idxno=1579469
+- 국세청 역외탈세 조사 46명·2조8000억…배우·가수 등 유명인 4명 누구... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16305951
+- 비트코인 4만6천달러 박스권 갇혔다…반등 발목 잡는 악재는 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261221010008673
+- [피플H] ②"AI 투자로 현금 부족 시대…쏠림 포트폴리오 바꿔야" (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=896733
+- 기관 1.3조 '사자'에 코스피 상승 폭 확대…5260선 돌파[장중시황] (news1.kr) https://www.news1.kr/finance/market-exr/6393729
+- 나델라 MS CEO “AI가 해커에 유리…보안업계에 최신 모델 먼저 줘야” (mk.co.kr) https://www.mk.co.kr/article/12239190
+- 대우건설, 올해 도시정비 8조1374억원 수주 … 창사 이래 최대 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150262.html
+- 대우건설, 도시정비 수주 8조원 돌파…창사 이래 최대 실적 (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82865
+- 대우건설, ' GTX 금정역 역세권1구역 재개발사업' 수주 (newsdream.kr) http://www.newsdream.kr/news/articleView.html?idxno=124861
+- 이강석의 대우건설, ' GTX 금정역 역세권1구역' 수주…올해 도시정비 8조... (paxetv.com) http://www.paxetv.com/news/articleView.html?idxno=289950
+- [단독] 파인에코 대표, 60억원대 횡령 혐의 피소…경영권 분쟁 속 진실공... (hbnpress.com) https://hbnpress.com/news/view/1065585965519467
+- 미세먼지 예보, 응급의료 이용률 낮춰…연간 1000억원 절감 효과 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261221023526002
+- 인천의료원 일부 직원 상여금 50%만 지급··· "내년 1월 지급 예상" (incheontoday.com) https://www.incheontoday.com/news/articleView.html?idxno=328080
+- 공공부문 81%, 비정규직 처우 부실 … '364일 계약' 꼼수까지 (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248810
+- 의약품 부작용 피해구제 진료비 상한 3000만원→5000만원 상향 (fnnews.com) https://www.fnnews.com/news/202612211408181280
+- [제약+] 휴젤, 부패방지·규범준수 국제표준 인증 外 (dealsitetv.com) https://news.dealsitetv.com/articles/180307
+- [기고] 노사협의회 제도 (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=662913
+- 대구 달서구, 디지털 행정 3년 연속 최우수...대학생 아이디어로 골목상... (pressian.com) https://www.pressian.com/pages/articles/2026122112325505012?utm_source=naver&utm_medium=search
+- [클릭! 자치뉴스] 서초구, '2027년 농식품 바우처 사업' 신청 접수 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122109190000409?did=NA
+- 세종 이전 기관 정착 지원 본격화…한국은행 이전은 찬반 갈등 (tjb.co.kr) https://www.tjb.co.kr/news05/bodo/view/id/107479
+- [2026 취재後] 한화M&S 김동선, 새해 홀로서기에 치를 값 (newsdream.kr) http://www.newsdream.kr/news/articleView.html?idxno=124872
+- 전남광주 아파트 1월 입주 1630세대…전국 3위 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000095780
+- 다카이치 지지율 보합세... ‘감세 포퓰리즘’도 안먹혔다 (chosun.com) https://www.chosun.com/international/international_general/2026/12/21/BVNAIJOC75EI3ABKMZ2PTQ45OU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 토스뱅크, 디지털 금융 넘어 리스크 관리 고도화…인터넷은행 최초 장외... (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=142722
+- 회삿돈으로 뉴욕 600억 주택, 하와이 250억 저택…재벌·연예인 역외탈... (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60937
+- 토스뱅크, 인뱅 최초 장외파생상품 투자매매업 인가 획득 (segyebiz.com) http://www.segyebiz.com/newsView/20261221509760?OutUrl=naver
+- <이슈&인물> 그래도 장관 된 한준호 (ilyosisa.co.kr) https://www.ilyosisa.co.kr/news/article.html?no=259701
+- JW중외제약, 당뇨병 복합치료제 '엠파가드정' 출시 (womentimes.co.kr) https://www.womentimes.co.kr/news/articleView.html?idxno=109023
+- 30분 우박 폭탄에 쑥대밭된 서귀포… 지방비 63억·특별융자 875억원 긴... (kmib.co.kr) https://www.kmib.co.kr/article/20261221500805

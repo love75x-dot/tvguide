@@ -1,14 +1,20 @@
 {
- "updated": "2026-12-22T05:08:38.457829+09:00",
+ "updated": "2026-12-22T06:10:43.810216+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 120,
+   "count": 121,
    "angles": [
     "추천"
    ],
    "items": [
+    {
+     "title": "[헐크 이만수의 힘] \"앞으로 몇 번이나 더 김장 을 담글 수 있을까요\"…...",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029462",
+     "t": "2026-12-22T06:00:00+09:00",
+     "by": "nbntv.co.kr"
+    },
     {
      "title": "부산 지역 1만 포기 김장 에 전준우·박근서 떴다! 롯데, 청소년 자립에...",
      "link": "https://www.starnewskorea.com/sports/2026/12/22/2026122201515125236",
@@ -32,23 +38,23 @@
      "link": "http://www.gnmaeil.com/news/articleView.html?idxno=601417",
      "t": "2026-12-21T22:18:00+09:00",
      "by": "gnmaeil.com"
-    },
-    {
-     "title": "신천지 마산봉사단, 보훈단체 김장 전달",
-     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=601420",
-     "t": "2026-12-21T22:18:00+09:00",
-     "by": "gnmaeil.com"
     }
    ]
   },
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 111,
+   "count": 112,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "연료비 12.9원 반영해야 하는데 5원만… 전기요금 인상 압박 커진다",
+     "link": "https://www.newsis.com/view/NISX20261221_0003917577",
+     "t": "2026-12-22T06:00:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "[사설]한전 적자 쌓이는데 전기요금 또 동결",
      "link": "https://www.mt.co.kr/opinion/2026/12/22/2026122115473433705",
@@ -72,12 +78,6 @@
      "link": "https://www.joongang.co.kr/article/25489583",
      "t": "2026-12-22T00:03:00+09:00",
      "by": "joongang.co.kr"
-    },
-    {
-     "title": "내년 1분기 전기요금 동결…19분기 연속 연료비 조정단가 '+5원'",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890038",
-     "t": "2026-12-21T21:30:00+09:00",
-     "by": "gokorea.kr"
     }
    ]
   },
@@ -122,46 +122,6 @@
    ]
   },
   {
-   "name": "동파",
-   "kind": "계절 살림",
-   "count": 10,
-   "angles": [
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "사람 안 사는 집이 화재· 동파 더 위험…종로 곳곳 살피는 ‘빈집 안전...",
-     "link": "https://www.khan.co.kr/article/202612212044025",
-     "t": "2026-12-21T20:44:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "한파에 멈추는 수돗물 없도록…계룡시, 동파 예방 선제 대응",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033717",
-     "t": "2026-12-21T18:50:00+09:00",
-     "by": "m-i.kr"
-    },
-    {
-     "title": "부안군, 겨울철 상수도시설 동파 방지 대책 본격 추진",
-     "link": "https://sjbnews.com/news/news.php?number=896018",
-     "t": "2026-12-21T18:27:00+09:00",
-     "by": "sjbnews.com"
-    },
-    {
-     "title": "계룡시, '한파 대비 동파 예방 '... 주요 구경 예비계량기 각 30전 확보",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=520824",
-     "t": "2026-12-21T14:06:00+09:00",
-     "by": "newsworker.co.kr"
-    },
-    {
-     "title": "계룡시, 겨울철 수도계량기 동파 예방 총력 대응",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118873",
-     "t": "2026-12-21T14:00:00+09:00",
-     "by": "ccdn.co.kr"
-    }
-   ]
-  },
-  {
    "name": "곰팡이",
    "kind": "청소·세탁",
    "count": 9,
@@ -199,6 +159,46 @@
      "link": "https://www.sedaily.com/article/20128766?ref=naver",
      "t": "2026-12-19T17:58:00+09:00",
      "by": "sedaily.com"
+    }
+   ]
+  },
+  {
+   "name": "동파",
+   "kind": "계절 살림",
+   "count": 9,
+   "angles": [
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "사람 안 사는 집이 화재· 동파 더 위험…종로 곳곳 살피는 ‘빈집 안전...",
+     "link": "https://www.khan.co.kr/article/202612212044025",
+     "t": "2026-12-21T20:44:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "한파에 멈추는 수돗물 없도록…계룡시, 동파 예방 선제 대응",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033717",
+     "t": "2026-12-21T18:50:00+09:00",
+     "by": "m-i.kr"
+    },
+    {
+     "title": "부안군, 겨울철 상수도시설 동파 방지 대책 본격 추진",
+     "link": "https://sjbnews.com/news/news.php?number=896018",
+     "t": "2026-12-21T18:27:00+09:00",
+     "by": "sjbnews.com"
+    },
+    {
+     "title": "계룡시, '한파 대비 동파 예방 '... 주요 구경 예비계량기 각 30전 확보",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=520824",
+     "t": "2026-12-21T14:06:00+09:00",
+     "by": "newsworker.co.kr"
+    },
+    {
+     "title": "계룡시, 겨울철 수도계량기 동파 예방 총력 대응",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118873",
+     "t": "2026-12-21T14:00:00+09:00",
+     "by": "ccdn.co.kr"
     }
    ]
   },

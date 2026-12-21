@@ -1,44 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-22 05:08 (한국 시간)
+갱신: 2026-12-22 06:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 32곳)
+1. **도로·교통·철도 호재** (언론사 33곳)
+   - [오늘 부동산] GTX 삼성역 설계·시공·감리 모두 구멍…기둥 80개 보강 https://www.dailian.co.kr/news/view/1730072/?sc=Naver
+   - 왕십리역 GTX-C 대합실 지하화 갈등 증폭 https://www.segye.com/newsView/20261221518473?OutUrl=naver
    - GTX 삼성역 ‘철근 누락’ 철거 대신 전면 보강 https://www.seoul.co.kr/news/society/2026/12/22/20261222010004?wlog_tag3=naver
-   - KTX 내려서 단 30분…광주~강진 고속도로 이브날 개통 https://www.joongang.co.kr/article/25489658
-   - 광주∼강진, 고속도로 타고 30분대에 간다 https://www.donga.com/news/Society/article/all/20261221/135241775/2
-2. **부동산 호재** (언론사 19곳)
-   - 수성구 궁전맨션, ‘용적률 혜택’이 변수로 https://www.donga.com/news/Society/article/all/20261222/135241129/2
-   - 대우건설, 금정역 역세권1 수주…창사 첫 '도시정비 8조' 퍼즐 맞췄다 https://www.apnews.kr/news/articleView.html?idxno=3054456
-   - IPARK현대산업개발, '숙대입구역세권 재개발 5,600억원 수주'…도심 교통... https://www.ppss.kr/news/articleView.html?idxno=327885
-3. **정책브리핑** (언론사 1곳)
+2. **부동산 호재** (언론사 17곳)
+   - [사설] 수도권 택지 99% 경기… 지자체 참여 보장을 http://www.kgnews.co.kr/news/article.html?no=924531
+   - 2027년 1기 신도시 재건축 물량 10만가구 육박 https://www.segye.com/newsView/20261221515011?OutUrl=naver
+   - " 재건축 로또는 옛말"…은마·잠실주공5단지 수억씩 줄줄이 하락 https://www.newsis.com/view/NISX20261221_0003917856
+3. **정책브리핑** (언론사 3곳)
+   - 항공안전을 위한 약속, 현장의 실천으로 이어갑니다 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794815&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
+   - [12.22.화.석간] 제4차 국가 감염병 위기대응 기술개발 추진전략(2027~2031) 수립 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794814&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
    - 내년 농식품 바우처 지원금 평균 25% 증액…18만 가구 지원 https://www.korea.kr/news/policyNewsView.do?newsId=148978417&call_from=naver_news
-4. **월급·생활 속 경제** (언론사 24곳)
+4. **월급·생활 속 경제** (언론사 21곳)
    - 수원시, 최대 28만원 맞춤형 생활비 준다 https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/22/20261222016001?wlog_tag3=naver
    - 화순군, 고향사랑기부제 ' 연말정산 마무리 이벤트' 실시 https://www.jnilbo.com/news/articleView.html?idxno=90000095897
    - 대구시, 내년 주거 급여 예산 444억 원 증액…지원 대상 확대 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296281&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-5. **선택적 모병제** (언론사 13곳)
+5. **생산자 물가** (언론사 11곳)
+   - 11월 생산자 물가 0.4% 하락…4개월 만 하락 전환 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744785&ref=A
+   - 11월 생산자 물가 4개월 만에 하락…누적 비용 부담은 여전 https://www.ajunews.com/view/20261221211500422
+   - 11월 생산자 물가 0.4%↓…넉 달 만에 하락 전환 https://www.edaily.co.kr/News/Read?newsId=01820406645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+6. **선택적 모병제** (언론사 8곳)
    - ‘3년 복무, 최대 1억 목돈’ 선택적 모병제 내년 하반기 도입 https://www.donga.com/news/Politics/article/all/20261222/135242720/2
    - [사설]선택적 모병제, 처우개선이 관건이다 https://www.mt.co.kr/opinion/2026/12/22/2026122115010357128
    - 내년부터 기술집약 부사관 ‘선택적 모병제’ https://www.chosun.com/politics/diplomacy-defense/2026/12/22/PKQM43TINJHG7ML5MI56OHHJ5U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-6. **GTX** (언론사 14곳)
+7. **한은** (언론사 14곳)
+   - 생산자 물가 4개월 만에 하락…한은 "누적 비용 부담은 여전" https://www.news1.kr/economy/trend/6394064
+   - 생산자물가 4개월 만에 하락…한은 " 물가 상승 압력 여전" https://www.yna.co.kr/view/AKR20261221149700002?input=1195m
+   - 생산자 물가 0.4% 하락…한은 "소비자 물가 상방 압력 여전" https://www.mt.co.kr/economy/2026/12/22/2026122116191622017
+8. **전환** (언론사 12곳)
+   - 11월 생산자 물가 0.4% 하락…4개월 만 하락 전환 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744785&ref=A
+   - 11월 생산자 물가 0.4%↓…넉 달 만에 하락 전환 https://www.edaily.co.kr/News/Read?newsId=01820406645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 11월 생산자 물가 4개월 만에 하락 전환 … 전월比 0.4%↓ https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150366.html
+9. **GTX** (언론사 12곳)
+   - [오늘 부동산] GTX 삼성역 설계·시공·감리 모두 구멍…기둥 80개 보강 https://www.dailian.co.kr/news/view/1730072/?sc=Naver
+   - 왕십리역 GTX-C 대합실 지하화 갈등 증폭 https://www.segye.com/newsView/20261221518473?OutUrl=naver
    - GTX 삼성역 ‘철근 누락’ 철거 대신 전면 보강 https://www.seoul.co.kr/news/society/2026/12/22/20261222010004?wlog_tag3=naver
-   - 철근 2개를 1개로… GTX 삼성역 도면-시공 부실 https://www.donga.com/news/Economy/article/all/20261222/135243094/2
-   - GTX-A 내년 5~6월에 연결될 듯… 삼성역은 무정차 통과 https://www.chosun.com/national/transport-environment/2026/12/22/MXEJHMFQMBCK3OV6YVMKBQJQJU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-7. **한은** (언론사 12곳)
-   - 한은 이익금을 서민금융에 쓰겠다는 정부… 노조 “이전 논란 이어 독립... https://www.seoul.co.kr/news/economy/finance/2026/12/22/20261222029001?wlog_tag3=naver
-   - 한은 "내년 美 물가 오름세 둔화…연준 목표는 상당 기간 상회" https://news.einfomax.co.kr/news/articleView.html?idxno=4450681
-   - 과연 '내로남불'일까…한은에 대한 오해와 진실 https://www.nocutnews.co.kr/news/6625238?utm_source=naver&utm_medium=article&utm_campaign=20261222050048
-8. **공공기관 이전** (언론사 6곳)
+10. **공공기관 이전** (언론사 6곳)
+   - '2차 공공기관 이전' 발표 D-1, 농협중앙회·한국마사회 '중복 유치전' ... http://www.jbsori.com/news/articleView.html?idxno=18400
    - “공공기관 이전, 나눠 주기 안 돼… 거점도시에 집중 배치해야” https://www.seoul.co.kr/news/publicnews/policy_admin/2026/12/22/20261222008003?wlog_tag3=naver
    - [사설] 공공기관 이전 갈등 최소화 방안을 https://www.kado.net/news/articleView.html?idxno=2093008
-   - "청와대도 세종으로" 못박은 李대통령…공공기관 이전 강행할 수 있을까 https://www.dailian.co.kr/news/view/1730100/?sc=Naver
-9. **수주** (언론사 11곳)
-   - '작지만 알짜'…중견 건설사, 가로주택·모아타운 수주 꽂혔다 https://www.news1.kr/realestate/general/6394274
-   - 대우건설, 금정역 역세권1 수주…창사 첫 '도시정비 8조' 퍼즐 맞췄다 https://www.apnews.kr/news/articleView.html?idxno=3054456
-   - IPARK현대산업개발, '숙대입구역세권 재개발 5,600억원 수주'…도심 교통... https://www.ppss.kr/news/articleView.html?idxno=327885
-10. **코스피** (언론사 10곳)
-   - 코스피 폭락때 120% 번 고수 “고점에 팔고 이것 사 모은다” https://www.joongang.co.kr/article/25489648
-   - 코스피 2.72% 상승 5,290…현대차 17.4% 상승·삼성바이오로직스 0.5% 하락 https://www.cbci.co.kr/news/articleView.html?idxno=638143
-   - [사진] ‘산타랠리 기대감’ 코스피 2.7% 반등 https://www.joongang.co.kr/article/25489608
 
 ## 신청 마감 임박
 - 부여군, 에너지 취약계층 난방비 부담 덜어준다 (마감 2026-12-31) http://www.gocj.net/news/articleView.html?idxno=155637
@@ -51,33 +53,33 @@
 - 티메프 사태의 끝나지 않은 고통…피해업체에 돌아온 상환 청구서 (마감 2027-02-26) https://www.ppss.kr/news/articleView.html?idxno=327659
 
 ## 최근 24시간 소식
-- 몸집 키우는 글로벌 방산 메이커들… ‘체급 갖춘 파트너’ 찾는 美 (chosun.com) https://www.chosun.com/international/us/2026/12/22/TPHAH7RVMZCBPOG6H6J2LMBQVM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 닷새 6800억 몰린 IRP… 연말 ‘절세’ 골든타임 (seoul.co.kr) https://www.seoul.co.kr/news/economy/2026/12/22/20261222031005?wlog_tag3=naver
-- '작지만 알짜'…중견 건설사, 가로주택·모아타운 수주 꽂혔다 (news1.kr) https://www.news1.kr/realestate/general/6394274
-- 한은 이익금을 서민금융에 쓰겠다는 정부… 노조 “이전 논란 이어 독립... (seoul.co.kr) https://www.seoul.co.kr/news/economy/finance/2026/12/22/20261222029001?wlog_tag3=naver
-- “혼자 아닌 함께하는 즐거움”… 청년 고립 막고 일상에 활력 더하다 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/22/20261222017001?wlog_tag3=naver
-- AI 투자에 성장 버티는 미국…반도체·전력기기주 실적개선 기회 오나 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516499
-- 성동 “왕십리역 대합실 지하화하라” (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/seoul_local/news_seoul/2026/12/22/20261222019002?wlog_tag3=naver
-- 포스코그룹, 연말 이웃사랑 성금 100억 기탁 (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/22/20261222021003?wlog_tag3=naver
-- 대전 청년 결혼장려 300만원 ‘온통대전’으로 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/22/20261222016007?wlog_tag3=naver
-- “공공기관 이전, 나눠 주기 안 돼… 거점도시에 집중 배치해야” (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/policy_admin/2026/12/22/20261222008003?wlog_tag3=naver
-- GTX 삼성역 ‘철근 누락’ 철거 대신 전면 보강 (seoul.co.kr) https://www.seoul.co.kr/news/society/2026/12/22/20261222010004?wlog_tag3=naver
-- 한지붕 두가족 ‘공무원·공무직’… 투트랙 처우에 커지는 갈등 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/22/20261222016003?wlog_tag3=naver
-- [아주초대석] 김우철 한국재정학회장 "근로소득세 부담 급증 아냐…감세... (ajunews.com) https://www.ajunews.com/view/20261221082229996
-- '내년 규제 강화' 캐피털 사업 재편 기로…지방금융지주엔 비은행 경쟁... (g-enews.com) https://www.g-enews.com/view.php?ud=202612181556488421a6e8311f64_1
-- 한은 "내년 美 물가 오름세 둔화…연준 목표는 상당 기간 상회" (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450681
-- [공직자의 창] 줄어드는 학생, 길어지는 배움에 답하다 (seoul.co.kr) https://www.seoul.co.kr/news/editOpinion/opinion/government-official-story/2026/12/22/20261222025002?wlog_tag3=naver
-- 사고 친 AI, 독박 쓴 사람[人＆AI, 법 앞에 서다] (seoul.co.kr) https://www.seoul.co.kr/news/plan/human-AI-theLaw/2026/12/22/20261222001006?wlog_tag3=naver
-- [이코노 브리핑] 토스뱅크, 인뱅 첫 장외파생상품 인가 외 (segye.com) https://www.segye.com/newsView/20261221515148?OutUrl=naver
-- [목멱칼럼]퇴직연금 500조 시대, 국민연금 에 길을 열어주자 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01603926645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- “부도덕” 대통령 질타 1년 지났지만… 공공부문 ‘364일 쪼개기 계약... (seoul.co.kr) https://www.seoul.co.kr/news/economy/2026/12/22/20261222008001?wlog_tag3=naver
-- ‘4억 체불’에도 법적 구제 사각 “우린 AI 업계의 불법 체류자” (hani.co.kr) https://www.hani.co.kr/arti/society/society_general/1293053.html
-- [노트북 너머] 금융권 지방 이전, 정치논리가 아니라는 거짓말 (etoday.co.kr) https://www.etoday.co.kr/news/view/2663310
-- [단독] 내년 車보험료 1% 내리고, 실손보험료는 9% 올라 (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/22/7TUQA2KB5VB6BGL4ZPQQJ7EDAM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 과연 '내로남불'일까…한은에 대한 오해와 진실 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6625238?utm_source=naver&utm_medium=article&utm_campaign=20261222050048
-- [오세정 칼럼] 병오년(丙午年)을 보내며 (sedaily.com) https://www.sedaily.com/article/20129254?ref=naver
-- 韓 축구 아쉬운 소식! '국가대표 공격수' 오현규, 프리미어리그 입성 꿈... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1744734
-- 머니투데이 오프라인 헤드라인-22일 (mt.co.kr) https://www.mt.co.kr/society/2026/12/22/2026122121143336472
-- [오늘의 주요일정]전북(12월22일 화요일) (newsis.com) https://www.newsis.com/view/NISX20261221_0003918207
-- 불확실성 덜어낸 AI株…연말 기술주發 증시 반등 기대↑ [글로벌 레이더... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261221024276063
-- [사설] 국민 세금으로 인센티브까지 주면서 억지로 통폐합할 필요 있나 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122114574011183
+- 항공안전을 위한 약속, 현장의 실천으로 이어갑니다 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794815&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
+- [12.22.화.석간] 제4차 국가 감염병 위기대응 기술개발 추진전략(2027~2031) 수립 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794814&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
+- 에스엘 6%대 상승에 로봇주 반등…두산로보틱스 4%대, 하이젠알앤엠 7%대... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=638148
+- "서울 아파트값 3주째 하락했지만…아직 '하락장' 아냐"…왜? (newsis.com) https://www.newsis.com/view/NISX20261221_0003916863
+- [오늘 부동산] GTX 삼성역 설계·시공·감리 모두 구멍…기둥 80개 보강 (dailian.co.kr) https://www.dailian.co.kr/news/view/1730072/?sc=Naver
+- '배임' 홍원식 전 남양유업 회장 2심 징역 5년…법정구속 (womennews.co.kr) https://www.womennews.co.kr/news/articleView.html?idxno=285967
+- 매매 도 전월세도 줄었다…서울 아파트 주거이동 위축 우려[부동산360] (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10976577?ref=naver
+- [속보]美증시, 4일째 상승…빅테크 오르고 반도체 '주춤' (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01876166645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [일본성형외과학회] 로킷헬스케어 재생패치 쓴 일본 교수 “상처 아문 ... (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336927
+- 지지율 58% 다카이치 日 총리의 아슬아슬한 줄타기와 향후 전망 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122118265340530c8c1c064d_1
+- 두산에너빌리티·한국전력 3%대 강세…원전주 방향 갈려, 한전기술은 3%... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=638144
+- 40년 묵은 차량기지 떠난다…노원·도봉 ‘베드타운’ 탈출할까[집슐랭... (sedaily.com) https://www.sedaily.com/article/20129436?ref=naver
+- JW중외제약, 10년 만에 내놓은 당뇨 승부수…성장 기회 노린다 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424750
+- 11월 생산자 물가 0.4% 하락…4개월 만 하락 전환 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744785&ref=A
+- AI 오진 걸러낼 의사마저 AI에 흔들렸다… 의료현장의 ‘판단 역설’ [이... (segye.com) https://www.segye.com/newsView/20261221517009?OutUrl=naver
+- 듀셀, '인공혈소판 양산기술' 앞세워 IPO 본궤도 [바이오 IPO 해부] (mtn.co.kr) https://news.mtn.co.kr/article/2026122114532831677
+- 원주시, 청소년 바우처 중·고생까지 확대 (segye.com) https://www.segye.com/newsView/20261221517708?OutUrl=naver
+- 금리 올려도 전셋값 상승⋯李 정부 전세난, 당분간 꺾이기 어려운 이유 (etoday.co.kr) https://www.etoday.co.kr/news/view/2663447
+- 자재비·인건비·이자 ‘삼중고’⋯집 지어도 돈 안 남는다 [집 지을 사... (etoday.co.kr) https://www.etoday.co.kr/news/view/2661574
+- [논현논단-유병규 칼럼] 새해엔 반도체 온기 확산되길 (etoday.co.kr) https://www.etoday.co.kr/news/view/2663632
+- 서울 아파트 거래 한파… 매매 ·전월세 모두 두 자릿수 감소 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01830246645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 코인 넘어 일상으로, 디지털자산 원년 (magazine.hankyung.com) https://magazine.hankyung.com/money/article/202611168979c
+- 11월 생산자 물가 4개월 만에 하락…누적 비용 부담은 여전 (ajunews.com) https://www.ajunews.com/view/20261221211500422
+- 찬바람 부는 韓 증시에 산타 올까…“코스닥 주목” (kukinews.com) https://www.kukinews.com/article/view/kuk202612210170?mtm_campaign=naver
+- 11월 생산자 물가 0.4%↓…넉 달 만에 하락 전환 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01820406645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 11월 생산자 물가 4개월 만에 하락 전환 … 전월比 0.4%↓ (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150366.html
+- 11월 생산자 물가 넉 달만에 하락…"소비자 물가 상방 압력 여전" (mtn.co.kr) https://news.mtn.co.kr/article/2026122117062870707
+- (토마토칼럼)빚 연체는 혜택이 되고 성실은 호구가 됐다 (newstomato.com) http://www.newstomato.com/ReadNews.aspx?no=1324904&inflow=N
+- 제약바이오 IPO 공모액 '반토막'…대어 실종·공모 철회 속출 (dailypharm.com) https://www.dailypharm.com/user/news/345915?REFERER=NP
+- 생산자물가 넉달 만에 하락 반전…축산물 하락 영향 (hani.co.kr) https://www.hani.co.kr/arti/economy/economy_general/1293056.html

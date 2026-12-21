@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-22 05:08 (한국 시간)
+갱신: 2026-12-22 06:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 박유천 맞아? 확 줄어든 머리숱에 '팔 가득 문신'…충격의 일본 근황 (기사 1건) https://news.nate.com/view/20261221n33097
 - 박군♥한영, 2년간 시험관 시술만 20여 차례…결국 중단 "도저히 못... (기사 1건) https://news.nate.com/view/20261221n33510
@@ -7,7 +7,7 @@
 - [속보] 허경환, 비연예인 연인과 결혼·혼전 임신 깜짝 발표…"결혼 준... (기사 9건) https://news.nate.com/view/20261221n19540
 - 이세돌, 드디어 양복 벗었다…헤어 스타일 변신 후 ♥아내도 '대만족' ... (기사 1건) https://news.nate.com/view/20261221n35040
 - 전청조, 남현희 속이려 박서준까지 이용했다…"모델 바꾸는 건 일도 아냐" (기사 2건) https://news.nate.com/view/20261221n34846
-- '백지 대본 시끌' 설현, 알고보니 대사 NG 거의 없었다…"남에게 피해주기... (기사 2건) https://news.nate.com/view/20261221n34043
+- '백지 대본 시끌' 설현, 알고보니 대사 NG 거의 없었다…"남에게 피해주기... (기사 3건) https://news.nate.com/view/20261221n34043
 - 10기 영수, 여친 질투에 난처 "女동료에 DM"…서장훈 "그냥 아저씨" ('물... (기사 2건) https://news.nate.com/view/20261221n33896
 - "극성이다"·"부모 잘 만나서" 리센느 옆에 이지혜 딸?…결국 터질 게 터졌... (기사 3건) https://news.nate.com/view/20261221n30959
 - 유재석, 매주 반찬 50만원씩 주문한 이유…"폐업 위기 가게 살리고 후배들 ... (기사 1건) https://news.nate.com/view/20261221n25794
@@ -23,6 +23,10 @@
 - 박보검마저 '음주운전' 고경표 손절…단체 사진 속 흔적無 (기사 1건) https://news.nate.com/view/20261221n20405
 
 ## 최근 연예 기사
+- “결혼하면 하차해야” 허경환 '미우새' 하차 촉각 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lcTJLMmppMGdBcDhXUWt0Ql9qcUlPZlZtSWpJMGFIOHlCU2xSX1hqMm1VUURRWGt4cHBqeWpkcXNsTk50dWE5dWZFMTdrVzliaE5LS3dtTUxPem44X2hXR3hQUm0?oc=5
+- 엔플라잉, 드라마 ‘기프트’ OST 가창 참여···27일 ‘불꽃놀이’ 발매 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ITzQwbnc5U2U0SzF4Nk82MkxLSE9EZXBFc05CLTdjTTFUc3Uxc19walBlTklNWHduRFFVaHhWalNqY2I0QkNuVzVySG9fYWhacVU0emQwNVBEWDROLVHSAWNBVV95cUxQUFFEQkNoTkRodDJlTldDcUw4bHYwMUpkeV9jaXFrc0s2Nm9OM0EyWVk4X1lZaGwtelNhMEhoUWM2amdTM3J6NG83bmswUVRjZzBXdmItNXE0SVBXbTJMcy1VY0E?oc=5
+- 촬영 중 주연 배우 하차에도…톱스타만 7명, 넷플릭스가 530억 원 넘게 베팅한 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE81Y3E3TDZKamlBQlpXSV9kR2RlNm1EVXpPZVFwWmozeWZENzlwOTQ1NERETTZuanZMOFFlZVIwUWJ5NWxkYjVzYS1OUjdwU2FNNHhkSVpn?oc=5
+- 귀 빨개진 허경환...한 달 전 '결혼·임신' 들켰다? 무속인 예언 '소름' (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBMc0lrMUQtVnNiTTFxZlo0SkFVN0t3WndQN2duVkd5b0JQNVVLVTlLeWRLYlhlcEQ2QXUycmpwblBWN1d4RTY4WTF4VHlUUFBtb0dYU2YxNnZ0bFJjM1FiUW0xbExkQ3lvT0xGOFVfYy0zVlnSAXhBVV95cUxPR0F3Ull3em1yWFFKNHpmbVJsYjF3VVBWaW1qNTZKVExnUjdjSzZpWlBLQXFDZXhMcG9CTzdHRk5OS1FYQmlkaFZvVWJDUGZTMTd5WlRkUVM4V1JvYkJnRUFEUzlpY3kzZjZpM2VnN1RtV1pRNXBPR3k?oc=5
 - [KtN 포토] 오연서, 활짝 웃음 짓는 포토월…드라마 부문 최고연기상 영예 (케이트렌디뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE4xRmd3R003LU5yNWxQM2FmeHlMTXBTcWNfRF95UDJqbkR5Z216R2d5R0VJT2RPbTRaenhaOG1KYWp4cTFEMnBpWW5ES0FYYlJWQzlhUHRJSFd6Nzc2eWlvVUQzejZGNnRZZGJNU0Y0OA?oc=5
 - [KtN 현장] 박성훈, 드라마 부문 최고연기상…'미혼남녀의 효율적 만남'으로 안방 복귀 (케이트렌디뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTFBJNFNQYnV1bDlDZ2tuejdfNFRKNWV2TFZ1SThzSXBZT25fMUpGVmxzalVHaUxVMi11ZnlhN01iZ29VUkJqZWtZRGdaV3FVQVBmQkZjZEZTT195VkVYRlBFQTR0UHo2d09YRjFvY28xZw?oc=5
 - 19금에도 터졌다… 첫방 하루 만에 1위 오른 800억 ‘한국 드라마’ (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3ZDRnNEdzUFlXLVZ1cXMwSmp6WWJBcVBMVTg4XzJXSGc1d2VUNzVWMm1DcElFUWFmRlpTdVVKalNhMmhGVmJ3VmVKUkZiWUpMZmozSWh3?oc=5
@@ -32,8 +36,9 @@
 - 이지혜, '자녀 특혜 논란'에 연예대상 무대 포기…“아이 지키는 것이 우선” (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE51anVRTnBNTU5IX3BzemhhckdBZU9RcDNxbFozTzNNTFhURkFGdXJXUE5VVnd5dmhJbUtlcXRXcjVOZVZiaEd0bzc4ejl4VGpjR0t0cm9sLVBmcGhZSTc5Nklibi1OYzRtRkJlTWtn?oc=5
 - [연예리포트] 2026 연말 연기대상·연예대상, 올해의 주인공은 누구인가 (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE92TUsyeXB0VjRZczY3Y1dPaFBTT3FfV2VZb2xjRUxaSUZ6TlFoeFhCblc5ckEwRGxoZjBkSDY4SDR2YW1fWDZGeFJISC1mOFF2OFdjWFAteEhWMHR6T2p2UUtZaGdIdmZTaFdudVdtOA?oc=5
 - 1세대 ‘원조 요정’ 돌아왔다…핑클, 21년 만에 완전체 컴백 (JTBC) https://news.google.com/rss/articles/CBMiUkFVX3lxTE44LTdLSFl4eGxHSnhHMVYtVEczNFBPT1FNN3JyRm9pUlNGczFEcm1lTkd1aV9WRnFpc1psRTB2dzlFTkp3SjhrZVBrQUhhbTF1Y0E?oc=5
+- 18주 연속 동시간대 1위… '틈만 나면,' 배우 장나라·김혜윤 은평구 간 이유 (www.diarypoint.com) https://news.google.com/rss/articles/CBMia0FVX3lxTE9nX1JKMG5QVnRHUEFqU3EyUTE0dW93eVBVOXBjZGVEVEIxTDNtT1Rfc05aNllaLXRCZ0IyaTE1dFRQdnBLODdHUE9rWjJRTzlJMF9NcTdvUnJ0UV94LVNZVXNyTVhCSUVKbnBR?oc=5
 - 허경환, 결혼·2세 임신 소식 동시 발표 "늦은 만큼 잘 살겠다" (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE51YS1YZFJZcm1hRkZ6TmJqYl9zYTFmVXBLMy04c0Z3R1VJZFAyN2w5enBrbVZMckFfazVfVV83SEZGSE5RanZ4c3ZRb2ZGcXZkYnVEY2poeXYzMzF5WFo4VnZtQTJZMFM1SGdvenJB?oc=5
-- [공식] 이지혜, `특혜 논란`에 리센느와 합동무대 최종 고사…"8세 딸이 악플 노출" (전문) (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nR1RDcjhuRnR5aVc1WnpXYlJiLUUwQjZ3R2NFNkoxZXl0Z2NNSkZGLTV2VFFTSzlXd1Biak1WQUl2aWRZSG0ycHRGMGZiY08zMkZEdE1mMmkxWjlsdXVUTGhRaF9MZw?oc=5
+- [공식] 이지혜, `특혜 논란`에 리센느와 합동무대 최종 고사…"8세 딸이 악플 노출" (전문) (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VaXJPeVBROHBfbGN4bk5lajNTZ3Fla29xSUhoRGoyNnZqNWN5bnRlQWpFZldrVDFPNjFOajZpMEVUTF9rRGc5UEM1WVJOVkZxNDdUYjFPNWJXTDhkZXg5Rw?oc=5
 - 지창욱·성동일·최수영, 드라마 ‘당신이 소원을 말하면’ 출연 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HS2VrdVpSaC1kenh4OV9kWHJjN19HTHEwVm1DeDJydTA4QndjRXkxUGVsSjIzcjctZml5T3p3eWtoelQyaFdZcFZuYkxMc2hMMGhrUg?oc=5
 - [TOP이슈] 이지혜 딸 태리, 특혜 논란에 연예대상 출연 포기 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE9vc2NILWhVR2lzVGRPcTdYdHlUN1NtRS04Z2NHaEJ6SHdsYWx2WFB1a3BEYm9ISUc4eGtneG1kRFU2T0FqdkZVT0lqdnNwVGdTM3VFd3RrejBZWFZuMzBIWXBnaDlBOWFSTXhOQUdsdlBsUQ?oc=5
 - '딸 특혜 논란' 이지혜, 결국 '연예대상' 무대 취소…"마음 무겁다" [전문] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tODVlc2Z1TlpObldCRkE4Nk9UbjlaUERrZEUzVmk4Q2pZcXliWkwzMmdIZkVtWFlmUG4xcHgzMkhxLUNFQWNkMXFwdG9IaERqSnBNbA?oc=5
@@ -48,8 +53,3 @@
 - 전설의 사내 성리·장한별, 탑7 예능 훈련소 예고 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE54SkNnRWpZQTlTMkdsVUk0VHB2NE8wOXlUd05ISEpqeW01ajRKTHBYNUxmSWZlTlFwR0lNdUR3MlRjLUFkUWRPdTRtendaZVAwMXd5dlBibDd6Nlh3cUdZQ0VzVEc?oc=5
 - 유지안, 드라마 '을앗차차' 캐스팅 (아시아뉴스통신) https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SX3JZOVpndGtzQkZwTkp5Mm5xaTlpTXlWaEFDQ3JiZS1WVmowS2RobjRyNTlYSHRSVlpUUWFrN1ZYNnJaY29RLTVLVDM1MFdhOVpSZngyZzktUUE4?oc=5
 - 탄광예능 ‘광속탐험대’ 누적 140만8천뷰⋯2년 연속 흥행 (강원일보) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wemxhd2V4aVFXU1FINXJyWkVoeUtTMXp6QWx4QjF1SGJZLWk2eGh1OHR4bE56UDFXRjhxQ2F4MGdVX2xGYlFpYzRmNG8tWTBWTWppcTczN21MVkE?oc=5
-- 한영, 시험관 중단…8살 연하 남편 박군 "도저히 못 보겠더라" (뉴시스) https://news.google.com/rss/articles/CBMieEFVX3lxTFBhMXJqNGNxWlZiVERnSk9sLVNrc183OHZJQUlLaWRXRXhjYlRvM2Z4cG5wZ3NDTXJXcHRlRDM1UHJWNkh4aFNsQXA5WkVsZzRuaUVGOVNpODNPVjlGd3NZUVN2aGI4cUFrX3pHaUFWeXlnTlRydW5kUtIBeEFVX3lxTFBhMXJqNGNxWlZiVERnSk9sLVNrc183OHZJQUlLaWRXRXhjYlRvM2Z4cG5wZ3NDTXJXcHRlRDM1UHJWNkh4aFNsQXA5WkVsZzRuaUVGOVNpODNPVjlGd3NZUVN2aGI4cUFrX3pHaUFWeXlnTlRydW5kUg?oc=5
-- 신동엽에 덜미 잡힌 고소현, 깜짝 열애 공개 "응원해줬다" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vbFM1a2xpb1Z1TG5pcThhSmFvQ2FlZGtUVy05aU92YUVpeWZfMUtjSllzTEVtTjBpNTlrcmVrRFcwVGF4YVJfdGdHcGhrRnhJWEtYclRzMlMxNTBoZ1RJQdIBeEFVX3lxTE9JTHpwVDU1bjUzb1o5elFtMWcyY0xVWkFuWkI5VTAwRHY3ZllwTjRxSTVlVXk4cWRtcFZzWWhyNjJvUG1CLUpNLS1WSTJuQndvWTFLZmw3V0dacFlrZTdWaW5ETVVybnVZamQybFRDSmV4dy1rU21EWg?oc=5
-- 이현이, 송해나·백지훈 열애 의심 "둘 다 머리 젖은 채 와" (뉴시스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1PUnpwckh6STZTM0NmdmVPVmF3V1FMTl9UU2ZnaVpReTZWYjhjQXZYejAwTWZ3V2NyREdzdjl0LXpjSGJLbkRMQi1OOGs0RWM0OEt0OEhralRWYUJGaXNnMVJWZTNrZXRDdktSdlN6YUN4bGfSAXhBVV95cUxNeENYQ2I4cUZBNmtvVzd2ZER5T2VrdVgzT29lb3FELVFreHVNc0lLX0QyMzVtMlhXNmZST0RMMlFidnN5Qy01QkRiYTM0NUJJSUZqREhsNlZGeEF1Mm5NS1N0SUw0c3A5QzNRdDQ2V0tKZXRJeC1EZzU?oc=5
-- 조혜련, 김진경 ‘♥김승규’ 숙소서 자는데도 열애 모르고 “남자 소개해 줄까?” (짠한형) (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE13QlYxcU9XTXl3QTU1WThabTFwUFZvY1JUUWVBMHgwSGpBSmZpVnd3LWJZUU84aXp4WHh0eVRJQk1Qc0NaS3l3OFNqd18weEp0cm5iY0tpSUdveVU?oc=5
-- 배우 김소린, '제14회 한류힙합문화대상' 우수 아티스트상 수상...'한류 주역' 입증 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE4zQXNvTExzSDJJbVREN3h1OHRlOW1FLWE0azNNOG9fUmk0ZGpRQXNpaWRLelI2Y2l1SlNLcURrRlo4R0tYdDQ3Nk9Hd1p1Zk4yMDNTb3Mzd2VaTFJ0ZjhQSnY0c1VaWkdxMHo2Z3J3?oc=5

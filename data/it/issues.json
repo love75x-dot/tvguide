@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-22T05:08:38.457829+09:00",
+ "updated": "2026-12-22T06:10:43.810216+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 57,
+   "count": 45,
    "items": [
+    {
+     "title": "유럽 세무당국·은행 해킹 확산...\"하반기 공격 급증\"",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612220525507957",
+     "t": "2026-12-22T05:25:00+09:00",
+     "by": "ytn.co.kr"
+    },
     {
      "title": "줄줄이 해킹 에 뚫리는 유럽…ECB \"현금 챙겨놔야\"",
      "link": "https://biz.sbs.co.kr/article_hub/20000354205?division=NAVER",
@@ -28,18 +34,12 @@
      "link": "https://www.tfmedia.co.kr/news/article.html?no=209975",
      "t": "2026-12-22T01:40:00+09:00",
      "by": "tfmedia.co.kr"
-    },
-    {
-     "title": "이민정책연구원, 더존비즈온 구형 그룹웨어 해킹 으로 정보 유출 가능성...",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42403",
-     "t": "2026-12-22T00:32:00+09:00",
-     "by": "globale.co.kr"
     }
    ]
   },
   {
    "name": "개인정보 유출",
-   "count": 22,
+   "count": 16,
    "items": [
     {
      "title": "개인정보 유출 신고 1년새 3.4배… 공공 61%는 업무과실",
@@ -75,43 +75,79 @@
   },
   {
    "name": "반도체",
-   "count": 21,
+   "count": 23,
    "items": [
     {
-     "title": "800조 반도체 공장 물꼬 틀 광주상의 회장 누가 될까",
-     "link": "https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/22/20261222016005?wlog_tag3=naver",
-     "t": "2026-12-22T05:03:00+09:00",
-     "by": "seoul.co.kr"
+     "title": "반도체 끌고 가전·폰 버텼다…AI가 바꾼 전자산업 지형 [2026 산업 결산...",
+     "link": "https://www.kukinews.com/article/view/kuk202612210212?mtm_campaign=naver",
+     "t": "2026-12-22T06:02:00+09:00",
+     "by": "kukinews.com"
     },
     {
-     "title": "\"미·중 리스크 최악은 지나… 반도체 소부장·태양광 눈여겨볼 때\"",
-     "link": "https://www.newsis.com/view/NISX20261221_0003917127",
-     "t": "2026-12-22T00:38:00+09:00",
-     "by": "newsis.com"
+     "title": "美 반도체 수출통제, 용산 전자상가까지…무슨 일이",
+     "link": "http://www.inews24.com/view/9990607",
+     "t": "2026-12-22T06:01:00+09:00",
+     "by": "inews24.com"
     },
     {
-     "title": "中, ' 반도체 ·군사 핵심소재' 갈륨 3년 5개월 만에 대미 수출 재개…11월...",
-     "link": "https://www.fnnews.com/news/202612212251265231",
-     "t": "2026-12-21T22:57:00+09:00",
-     "by": "fnnews.com"
+     "title": "[美 반도체 공장, 사람이 없다 ②] 美 반도체 인력, 대학이 길러도 6만 ...",
+     "link": "https://www.g-enews.com/view.php?ud=202612211734577033fbbec65dfb_1",
+     "t": "2026-12-22T05:40:00+09:00",
+     "by": "g-enews.com"
     },
     {
-     "title": "젠슨황·트럼프 믿었다간 中에 털릴라… 반도체 수출통제법 일사천리 통...",
-     "link": "https://www.mk.co.kr/article/12239743",
-     "t": "2026-12-21T21:37:00+09:00",
-     "by": "mk.co.kr"
+     "title": "“AI 혁명 앞으로 9년 더 간다, 내년 주도주도 단연 반도체”",
+     "link": "https://www.chosun.com/economy/money/2026/12/22/BQZWCCTUKBDC5ITGBHHRGJAH7Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-22T05:31:00+09:00",
+     "by": "chosun.com"
     },
     {
-     "title": "반도체 장비 중국 반입 문턱 높이고, 통제 목록 확대…한국 ‘불똥’",
-     "link": "https://www.khan.co.kr/article/202612212057005",
-     "t": "2026-12-21T20:57:00+09:00",
-     "by": "khan.co.kr"
+     "title": "삼성, 동남아 AI·반도체 교육 확대…인재 경쟁 가열",
+     "link": "https://www.g-enews.com/view.php?ud=2026122205195329428c1ed9d56c_1",
+     "t": "2026-12-22T05:28:00+09:00",
+     "by": "g-enews.com"
+    }
+   ]
+  },
+  {
+   "name": "에이전트",
+   "count": 17,
+   "items": [
+    {
+     "title": "카카오·네이버페이, 에이전트 AI 결제 시장서도 치열한 주도권 경쟁......",
+     "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=770916",
+     "t": "2026-12-22T06:10:00+09:00",
+     "by": "consumernews.co.kr"
+    },
+    {
+     "title": "[ AI 프리즘] 같은 에이전트, 같은 답변, 비용은 큰 차이? AI 에이전트 예...",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196717",
+     "t": "2026-12-22T06:10:00+09:00",
+     "by": "wikileaks-kr.org"
+    },
+    {
+     "title": "\" AI 비서에 지갑은 못 맡겨\"…에이전트 시장 확대 '장벽'",
+     "link": "https://news.mtn.co.kr/article/2026122111472198137",
+     "t": "2026-12-22T06:02:00+09:00",
+     "by": "mtn.co.kr"
+    },
+    {
+     "title": "상품 탐색부터 혜택 비교·코디까지 AI 가 척척…유통가 ‘에이전트 커머...",
+     "link": "https://www.sportsseoul.com/news/read/1656728?ref=naver",
+     "t": "2026-12-22T06:00:00+09:00",
+     "by": "sportsseoul.com"
+    },
+    {
+     "title": "[미디어포커스] AI 에이전트 시장, 피클 독주에 뮤즈 가세…국내 서비스 ...",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569081",
+     "t": "2026-12-21T21:34:00+09:00",
+     "by": "idaegu.co.kr"
     }
    ]
   },
   {
    "name": "우리은행",
-   "count": 17,
+   "count": 16,
    "items": [
     {
      "title": "[현장에서] 우리은행, 3년 내 ' AI 네이티브 뱅크' 구현…일하는 방식 바...",
@@ -147,7 +183,7 @@
   },
   {
    "name": "삼성전자",
-   "count": 16,
+   "count": 15,
    "items": [
     {
      "title": "삼성전자 올해 영업이익 70%는 범용 D램…HBM은 7% 전망",
@@ -178,42 +214,6 @@
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=106077",
      "t": "2026-12-21T18:10:00+09:00",
      "by": "dailypop.kr"
-    }
-   ]
-  },
-  {
-   "name": "에이전트",
-   "count": 15,
-   "items": [
-    {
-     "title": "[미디어포커스] AI 에이전트 시장, 피클 독주에 뮤즈 가세…국내 서비스 ...",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569081",
-     "t": "2026-12-21T21:34:00+09:00",
-     "by": "idaegu.co.kr"
-    },
-    {
-     "title": "구글 제미나이 헬륨, 에이전트 프롬프트 주입 공격 성공률 3.7%→1.3%로 낮...",
-     "link": "https://www.wikitree.co.kr/articles/1185158",
-     "t": "2026-12-21T21:10:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "네이버 \" AI 에이전트 '버드' 친구 초대하면 최대 2만 포인트 드려요\"",
-     "link": "http://www.breaknews.com/1262446",
-     "t": "2026-12-21T20:42:00+09:00",
-     "by": "breaknews.com"
-    },
-    {
-     "title": "[비즈투데이] 네이버, AI 에이전트 '버드' 이용자 확보전",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547858",
-     "t": "2026-12-21T20:26:00+09:00",
-     "by": "obsnews.co.kr"
-    },
-    {
-     "title": "피클 ‘앱·에이전트 유통 플랫폼’으로",
-     "link": "https://www.khan.co.kr/article/202612212024025",
-     "t": "2026-12-21T20:24:00+09:00",
-     "by": "khan.co.kr"
     }
    ]
   }

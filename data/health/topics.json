@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T05:08:38.457829+09:00",
+ "updated": "2026-12-22T06:10:43.810216+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 42,
+   "count": 41,
    "angles": [
     "먹는 법",
     "부작용",
@@ -46,12 +46,18 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 16,
    "angles": [
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "고혈압 치료, 혈압 수치 넘어 '심혈관 위험도·동반 질환 ' 맞춤형으로",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551796",
+     "t": "2026-12-22T05:52:00+09:00",
+     "by": "kpanews.co.kr"
+    },
     {
      "title": "약 먹어도 안 듣는 ‘난치성 고 혈압 ’, 국내 최대 48만명",
      "link": "https://www.kmib.co.kr/article/20261221502332",
@@ -75,12 +81,6 @@
      "link": "https://zdnet.co.kr/view/?no=20261221163138",
      "t": "2026-12-21T16:49:00+09:00",
      "by": "zdnet.co.kr"
-    },
-    {
-     "title": "\"혈압·콜레스테롤보다 더 무섭잖아\"…노년 건강 좌우하는 뜻밖의 복병",
-     "link": "https://view.asiae.co.kr/article/2026122114185716841",
-     "t": "2026-12-21T14:22:00+09:00",
-     "by": "view.asiae.co.kr"
     }
    ]
   },
@@ -121,6 +121,46 @@
      "link": "https://www.nocutnews.co.kr/news/6625221?utm_source=naver&utm_medium=article&utm_campaign=20261221195841",
      "t": "2026-12-21T19:59:00+09:00",
      "by": "nocutnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 11,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "\"고위험군 목표혈압 도달률 35%, 난치성 고혈압 원인 평가해 치료해야\"",
+     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416531",
+     "t": "2026-12-22T05:56:00+09:00",
+     "by": "monews.co.kr"
+    },
+    {
+     "title": "고혈압 치료, 혈압 수치 넘어 '심혈관 위험도·동반 질환 ' 맞춤형으로",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551796",
+     "t": "2026-12-22T05:52:00+09:00",
+     "by": "kpanews.co.kr"
+    },
+    {
+     "title": "경산시, AI로 시민 건강 챙긴다..고혈압·당뇨병 관리 확대",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725441",
+     "t": "2026-12-21T16:56:00+09:00",
+     "by": "newsfreezone.co.kr"
+    },
+    {
+     "title": "경산시, AI 건강관리 대상 고혈압·당뇨병 환자까지 확대",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612211535366022c923548bdf_7",
+     "t": "2026-12-21T16:14:00+09:00",
+     "by": "thepowernews.co.kr"
+    },
+    {
+     "title": "경산시, 모바일 헬스케어 200명 모집…고혈압·당뇨병 환자도 참여",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095042",
+     "t": "2026-12-21T15:52:00+09:00",
+     "by": "kyongbuk.co.kr"
     }
    ]
   },
@@ -243,54 +283,20 @@
    ]
   },
   {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "경산시, AI로 시민 건강 챙긴다..고혈압·당뇨병 관리 확대",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725441",
-     "t": "2026-12-21T16:56:00+09:00",
-     "by": "newsfreezone.co.kr"
-    },
-    {
-     "title": "경산시, AI 건강관리 대상 고혈압·당뇨병 환자까지 확대",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612211535366022c923548bdf_7",
-     "t": "2026-12-21T16:14:00+09:00",
-     "by": "thepowernews.co.kr"
-    },
-    {
-     "title": "경산시, 모바일 헬스케어 200명 모집…고혈압·당뇨병 환자도 참여",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095042",
-     "t": "2026-12-21T15:52:00+09:00",
-     "by": "kyongbuk.co.kr"
-    },
-    {
-     "title": "부천시, 내년부터 고혈압·당뇨병 의료비 지원 개편…건강 관리 포인트로...",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=358143",
-     "t": "2026-12-21T15:39:00+09:00",
-     "by": "greened.kr"
-    },
-    {
-     "title": "부천시, 고혈압·당뇨병 환자 지원체계 개편...일차의료 중심 건강 관리 ...",
-     "link": "http://www.breaknews.com/1262091",
-     "t": "2026-12-21T11:24:00+09:00",
-     "by": "breaknews.com"
-    }
-   ]
-  },
-  {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 8,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "경도인지장애 환자, 돌봄 필요한 시기 늦추려면⋯치매 고위험군 골라 집...",
+     "link": "https://kormedi.com/?p=2928572",
+     "t": "2026-12-22T06:02:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "[뉴공 아카이브]백세위원회: 단순 건망증과 치매 초기 증상 구별법은? ...",
      "link": "http://www.ddanzi.com/902196464",
@@ -314,12 +320,6 @@
      "link": "https://view.asiae.co.kr/article/2026122114441198317",
      "t": "2026-12-21T14:44:00+09:00",
      "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "어르신 치매 예방·관리 나선다…양천구, 맞춤형 인지건강 프로그램 운...",
-     "link": "https://biz.heraldcorp.com/article/10974912?ref=naver",
-     "t": "2026-12-20T08:43:00+09:00",
-     "by": "biz.heraldcorp.com"
     }
    ]
   },
@@ -489,6 +489,32 @@
    ]
   },
   {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "7600억 유산균 시장…20년 된 제도에 균주 정보 ‘깜깜이’, 기술력도 묻...",
+     "link": "https://biz.chosun.com/science-chosun/bio/2026/12/22/5VHRFSRYBRGIVOLVFE6T6BJC2A/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-22T06:01:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "LG생건 ‘유산균 엑소좀’, 노화 세포 되돌린다",
+     "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/22/20261222023002?wlog_tag3=naver",
+     "t": "2026-12-22T05:05:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "KT알파쇼핑, '비에날씬 유산균' 자막 누락...방미심위 권고",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143099",
+     "t": "2026-12-21T17:44:00+09:00",
+     "by": "newslock.co.kr"
+    }
+   ]
+  },
+  {
    "name": "커피",
    "kind": "식품·제철",
    "count": 3,
@@ -604,6 +630,30 @@
    ]
   },
   {
+   "name": "위암",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "부작용",
+    "에 좋은",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "\"위암 재발 위험, 수술 전부터 낮추는 치료 전략 필요\"",
+     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416597",
+     "t": "2026-12-22T05:58:00+09:00",
+     "by": "monews.co.kr"
+    },
+    {
+     "title": "위암 유발 헬리코박터균, 면역항암제 효과 낮춘다",
+     "link": "https://sports.khan.co.kr/article/202612201647003?pt=nv",
+     "t": "2026-12-20T16:48:00+09:00",
+     "by": "sports.khan.co.kr"
+    }
+   ]
+  },
+  {
    "name": "유방암",
    "kind": "질환·증상",
    "count": 2,
@@ -620,26 +670,6 @@
      "link": "https://www.khan.co.kr/article/202612190900015",
      "t": "2026-12-19T09:00:00+09:00",
      "by": "khan.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "LG생건 ‘유산균 엑소좀’, 노화 세포 되돌린다",
-     "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/22/20261222023002?wlog_tag3=naver",
-     "t": "2026-12-22T05:05:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "KT알파쇼핑, '비에날씬 유산균' 자막 누락...방미심위 권고",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143099",
-     "t": "2026-12-21T17:44:00+09:00",
-     "by": "newslock.co.kr"
     }
    ]
   },
@@ -788,20 +818,6 @@
      "link": "https://kormedi.com/?p=2927870",
      "t": "2026-12-19T19:02:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "마그네슘",
-   "kind": "영양제",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "'우리동네 건강왕' 필수 미네랄 마그네슘, 부족하면 근육 경련·부정맥...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854036",
-     "t": "2026-12-21T19:40:00+09:00",
-     "by": "jemin.com"
     }
    ]
   }

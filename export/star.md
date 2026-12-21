@@ -1,11 +1,10 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-21 16:10 (한국 시간)
+갱신: 2026-12-21 17:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '39세' 스테파니♥'62세' 브래디 앤더슨, 공항서 입맞춤·포옹 '달달' (기사 8건) https://news.nate.com/view/20261220n14524
 - 연예인 자녀 벼슬이었네…이지혜 딸, 리센느와 합동무대 '갑론을박'[SC이... (기사 4건) https://news.nate.com/view/20261220n07448
-- 리센느 원이, '안원잘부' 장기 휴방 돌입 "스케줄 多…휴식 필요" 울컥 (기사 6건) https://news.nate.com/view/20261220n13449
 - 배우 한수아, '복면가왕' 아쉽게 탈락…"카리나·예나·류진과는 사우나 절... (기사 5건) https://news.nate.com/view/20261220n13404
-- 공효진, 10세 연하 남편 케빈오 품에 안겨…행복한 신혼 일상 [N샷] (기사 17건) https://news.nate.com/view/20261220n12575
+- 공효진, 10세 연하 남편 케빈오 품에 안겨…행복한 신혼 일상 [N샷] (기사 19건) https://news.nate.com/view/20261220n12575
 - 김남길·박보영도 울었다…윤경호, 핑계고 만장일치 대상에 '오열' [종합] (기사 3건) https://news.nate.com/view/20261220n05635
 - '천천히 강렬하게' 송혜교♥공유, 예상 밖 짙은 베드신…"당황스럽긴 했는... (기사 10건) https://news.nate.com/view/20261220n06965
 - 지드래곤 횡설수설했는데 우수상 받았다…수상 소감으로 "거제 야호" (핑계... (기사 2건) https://news.nate.com/view/20261220n04306
@@ -18,38 +17,39 @@
 - '김태희♥' 비, 9살 큰 딸과 홍콩 포착…여름 하와이여행 때보다 훌쩍 ... (기사 1건) https://news.nate.com/view/20261221n03018
 - 차승원 사고 쳤다…7년 만에 '시청률 3%' 뚫고 '히든카드' 대박 터뜨린... (기사 1건) https://news.nate.com/view/20261221n03015
 - "제가 더 버니까요"…이현이, S전자 부장 남편과 14년째 각자 통장 관리 (기사 1건) https://news.nate.com/view/20261221n03587
-- '두 아들 엄마' 홍영기, 자신 좋아하는 유부남 모임 제보에 경악…"거짓말 ... (기사 2건) https://news.nate.com/view/20261221n03886
 - [단독]'돌연 은퇴' 장동주, 경주 공사장서 막노동 근황 포착…"남은 채... (기사 1건) https://news.nate.com/view/20261221n08885
 - 퇴출 위기 '설현' 결국 터졌다…강간 당한 고백 '권민아' 시끌…걸그룹 왕... (기사 1건) https://news.nate.com/view/20261221n11425
+- 나나♥ 탑, 많이 피곤했나…몰라보게 야윈 근황 (기사 3건) https://news.nate.com/view/20261221n05921
+- 29기 정숙♥영철, 이혼설 진짜였나…팔로우 끊고 댓글창 폐쇄, 흔적 싹... (기사 1건) https://news.nate.com/view/20261221n15254
 
 ## 최근 연예 기사
+- “총각 이자뿌세요”…’45세’ 허경환, 혼전임신+결혼 발표에→축하 세례 터졌다 [MHN:피드] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTFBsdmkyLUJ6RE10cGhDOFZrSTlJdmR6cGRuYU9aWGNwTUduaVo1WGpaVDk1bVBkLWdYVEpnOFIwWkpzLUthRDdzUEw2dmlwdjVndzRhMksyMWpZaE1zWmJQODQzTQ?oc=5
+- 허경환, 결혼·임신 한꺼번에 발표…“늦은 만큼 예쁘게 살겠다” (서울뉴스통신) https://news.google.com/rss/articles/CBMia0FVX3lxTE5SV28yME5KWW4xMUdIclcySGNwczdTQkltNkxBYUZlYkJ4Qk1qeHpCR2p2UXp5YWNEVFdrZnhUV2VyNGJXNnZ4QmgxQUh3NlFTbUJQN2ZKbkxRZElqYzhPbnN0UjU4LUlqc1Fr?oc=5
+- 허경환, 자필 편지로 결혼·임신 동시 고백 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5pMy0xTjllM3N6YjZuSDRFRjJGcU5wT2tCWnh3ZTB3VElDLS1GY0hxb2NUd0xtVlJQQTNXUlNqbWFNckJUVVJLZnZUV2tNWEV0X2JITENwY3d5Z0xBRXhtdG1Ic3NWRkJvUEo2N3djeUYyeXM?oc=5
+- ‘신의 구슬’ 이성민, 번아웃 뒤 선택했다…몽골군 액션·호송대 케미 비하인드 공개 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LS1VFZVM3bmwyalctYkZLeGZlLVR5aC1mTXpMWUxxdktxa0o2UzBwUG1ESnJmczlMdDd0OVlIcXRlU2lBZ1lwZV83dlgtY2lGMGg1RXpB?oc=5
+- 허경환 결혼·2세 소식에 장도연·박성광 축하 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE04QXlvU2h4NDN2Q1BlMkIwOUNRY0JmUGxNaml1TkNkNW9YWHJLTnRJUERHYlk2LWZIa1lGdWxYbkdTVFBNWmZCOW5IY0hGd1c5Z2RLblgtelljb2pQaGtYdVJOdV8?oc=5
+- "총각 허경환 이자~~ 뿌세요"..45세 결혼 발표하더니 단톡방에 '공식 선언' (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tbWVGcDYxbmlYTjlJZmRvOThBRjMtdWVuZktfdUQ4Qk5HUUwydVpBcXp6MnJmZlZaSWZuNmpVaktBajNoYnJ5T0xLNTNiX2QtekpyTQ?oc=5
+- '신병' IP, 드라마 이어 영화까지⋯"익숙한 군 소재, 연기 진정성" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aR2tza1g2eGxNR2F4d1VtMDRxMzlLUWw0OWhuSTRpQjM2TEJuU3dwUmZmTGJ2YUpuOWVFYVRwdTZKSVBQd3J1UnUzeVJBQjA?oc=5
+- 청주 김수현드라마아트홀 ‘올해의 좋은 드라마’ 선정 (아이뉴스24) https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uUzRFd0pGekJwa0lNWnR5clhXNkJaRVFYSjdXdnBJWFFwUkttdHlUU2QwV0xieGpyX3U5MUt0eS1UNWY5RTBrenJsN3U?oc=5
+- 허경환 결혼·혼전임신 발표 속 장도연 예언 재조명…"내년엔 할 것 같아" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vQVJXekd4b3d6LWljUE9td2FiaWwtSWtUTDB3c2NBdXFjX0RkZDdCTmw5RlJSWkoyOHlSb3VfYjdlblg5NDlkRUVsVUxwS0V6TlVCSV92RkFWbWN1X2sxag?oc=5
+- 몬스타엑스, 캄보디아 프놈펜 '겐즈버그 슈퍼 아이돌' 출격 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE9aLWNWcVA2ckh0YVFldGY0ZTdhdEltaTNMQi0zeDM3ZkpJMHIxcl9FeHVEUkFiM29BN1ZRbTRkaUhWSEEtdnp0VmlfcDFuZE90ZC1CeVM3MmlfWFpreU5iZWVGc0JkbkJ4ajg5ZURn?oc=5
+- 허경환, 인생 잘 살았네…♥결혼·혼전임신 발표에 `파란 딱지` 수두룩 [MD이슈] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SSHFycG5iQkZkSzZ5MkdDQ0hXQ0RXT0JHTE5SckczVzhzTnBteU41SHBnRzdDMDl4UmZZWGdzYkhDeXRaREcwaDVmSGI3VlktUGttR3BBbWlFZ0N2ckZLYVpXRDlXdw?oc=5
+- 개그맨 허경환, '결혼·2세 임신' 깜짝 발표 (데일리메이커) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vWnpjQnB6ZlA3cGxabmx0bzZqcHREZjJVdW0yOVdGQVlXX3hwZ3VIUEljUGtHbTRvNGRVUzNSb2taSDZXVVFCbmxGYjlHMm1hVzY2Y1hCTlRiaTlXSnhsaW9faFpMUQ?oc=5
+- 허경환 결혼 소식에 22기 동기들도 들썩 "총각 이자뿌세요" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE82cWNBVElrMC02dm41UW1xTEZwZHg4TUs1cExvSEpYNFM3dkgtSlQtZWtkY1lJTmY0ZUo0OTFydjYyVUg3OHMwRnpoU2tUelYxYmhTVFp0eWNLVEI2MFNWVdIBeEFVX3lxTE16QktwSjFINVFGdDVra0Fuck5VU2dQZWxsc0o0RDg4Mm1MMEhNOWVpc2Q5NWhQWjh1ZlJWZWpKOU5YVGRsYTZ6RTN0bUdrUFRyalZ5ZUFVS0tnWUVkR0NJXzVwaHFXTDQtaW1oTk9OaWpMM3RjZ1YxUg?oc=5
+- [SC현장] "류경수·유정연도 세계관 합류"…'신병 더 무비', 드라마 이어 스크린도 흥행할까(종합) (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxNUDBUbWpXWkF2azZkX1Q5cmtqdzQwWHZhcDVkNTFEX3VLXzQwNTlwM21tdHZVdGZQQjMzSTZuRkF0UTdSeGFNOGMtYlBmcGV4aUZtbktwOV9JQjNIMGFDVHY2eGR0eW5yei0yeE5OMDNWX0NsQW9uMVowdVhrSjZVYktEd3Q?oc=5
+- '홍루몽'의 또 다른 미녀 배우가 세상을 떠났습니다. (Vietnam.vn) https://news.google.com/rss/articles/CBMid0FVX3lxTFBiS1YzejJMdU5Eank5eUZqSUJsRmU0TlQ2dlhFbWg2Y0wyc0prUnA4a3ZyYm5aNjVaekl0TTVhS1g0NUJEdXlVdFY1UlpWZ1FUaW5HdkgwYmtQMjR0RGZma19lUkdxUXVzWjFOR1B1U2dqU3A2UmJj?oc=5
+- 홍진영 돌아온다 "오늘도 잘했어요" (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5iQnZmTUhOU0cxSGZYX3RiOXBwS2NHOHVMcTl4MUhkYnhVUEh5MkxGLTRCUUlWMmRua0F6WE1WX2V3OWozYVE2MnBWejBKdkVhbUYzUk5vWGJBM0k1VVJuM1pwRkU2Ri1DeHBKRUR6bHFHZnNK?oc=5
+- “총각 허경환 이자~뿌세요”…결혼·임신 발표에 KBS 22기 축하 릴레이 (매일경제) https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzZU9fT0ZfWlA4Z3c0dnJyczJyMk5FR1FqSmpiUWtlS3F5MkhSXzNNZzRDMHk4aU5ha0VPRnVPZWZSRWhCWFFLeDJzX3ZPcWUtYkszSkJ5ako?oc=5
+- "담배는 안되고 술은 OK"...허경환, 결혼 발표 전 밝힌 진짜 이상형 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxNWjRwOGNWNVZ3eEZaaWFidzhCY1pWbmRyOTZRSURoeHpfRm5yTEVmR1oyblZiYWFSX184OWpxb0p1UmRfR2d3aTlFMkszT0pzaGRjWDZELTYyWWwxMkZWZHRXa3ZlQjN5cDQwSFIyRTROOFJ6YXBQQURJR0RRY3VIbm55N04?oc=5
+- ‘나나 열애’ 후폭풍 컸나... 탑, 수척해진 얼굴로 대만 팬들 앞에 섰다 (인사이트) https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LVk5KUFRFMVUxRzJXUmduSXdKVFhUVXdGS2FReGgwcURmblZwN2U1YmRZcmh0VWluOUhLTURsZFJJRURndTQ0TXBTYWlYZw?oc=5
+- ‘싱글은 이자~뿌쓰요’ 허경환, 아빠 된다…“신부는 비연예인” (한겨레) https://news.google.com/rss/articles/CBMickFVX3lxTE5xc0RacVAzazhleFdLNW55ZXprbXdPYl9Wd2JROWllaURWN0ZqeURDMmN2RjlzYzF4NDRwb29zWjE3RnJGT201cnhfTW82TnpGZzBMSkp6WG4xazFQVERmeVhwN0VHM3I2a1VQcXV0eEIzdw?oc=5
+- 허경환, 45세에 결혼·임신 깜짝 발표 “세 식구의 새로운 출발” (주간조선) https://news.google.com/rss/articles/CBMia0FVX3lxTE1vZU5qN2YzeGpKbFVXajFJSjJTUW1JUVBidGkzNkV6cUFDVE0ySUwyTDM1OEtHZmhnMld5aVZ1am1FY3QwQkZ0NXNlZXpUaUNlNWl2NklaMllNcFRLLTZScGNoanVia0UzR2xV?oc=5
+- 페이커·아이유 예능서 만난다…‘냉장고를 부탁해’ 나란히 출연 (전남일보|진일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE9ia3g3bDhjYU0wTnFDTFRUQnZNSTdLejd2dkdRR0V1VE9oLXZTeVYxTVdCbzV2Z1daX3JDWFZpNFdxaTBxZS1xOGh3VkowcXJCbTlULU1tejhzbW5xcllYdG05MGtOMzY3TEJYN080aw?oc=5
+- [S포토] 민진기, '군 드라마 전문가' (신병 더 무비) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE1SWTVNb2hQajdfTWZfTkUzNjJ3aXNScVV2VkZUWExHZXcyTUlLUDItTndmSWVYVFh1OTktdE4zQUtONjB2dGhiYW5fQ0dieVBwRUtYTmprV3pfMTY2MS1zenpxMG1yZzl4Z1VzVlJIU0pqYjNv?oc=5
+- 허경환 결혼·2세 발표 속..장도연 이미 알았나 "내년에 결혼할 듯" [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxNSWVkYVI4WUg4d1Y5b255amYwX3RoS2ZuaWxaSmNIM2p6OXI1NXpqUzdRWjZjaWFOSUc5VEU3SGc1dERNblJjV1BReDlaM2E5WTBCcWxDSDJXTDhRZFlDenZQc1lrbDQyYzVOY1lCZWQ0bWxTdHZFOGJ2R3hNZ0t3YQ?oc=5
+- [포토] '신병: 더 무비' 팀, 경례! (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5Na0llcE1fb0NoMWdOUUxIZnBOOTJSMElqcGoxMmU2QlFqQ2JnQk95MTlVcVN2cVBHdy1kSHI5M0ttbE1lY0lsTk9CUWJMN24wZWN6Y1Fabks4Q04zdFlEbTVuOHd3cldkV1ZTTGRTN1g4ODdX?oc=5
+- 이정현, 드라마 넘어 스크린까지 장악하는 압도적 카리스마 [포토엔HD] (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTFBaQXo2VDNNdDBsNUUydXNYZmNzNmdTZTJMQWdYNFk2eHpjRGVFS0NpY204UVZyemx2c1J1cnFRVHRKcXlNQmhYcVd2d2dTZDVYc1Z0ZTdEUnNlbjFVSlQxa1JjeWcyRVpNLVZEelhWSXlGZ2lMMnB2QTMyYw?oc=5
+- 이영숙, 연말 시상식서 잇따라 수상…인기배우상·위원장 표창 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE4zamhRZFdPZnl6VlFrdXpkcnJFWmhTUmdsa3ZuTVVSVnlNNkRFck5VdTBqUmZ2UThkOHk1eU9kR3hSTjllaW80S0pZbGdhSVBRczRSd0M3bmZRMFBiNktfSVliak1uU3Q3TzVqN2Zn?oc=5
+- 허경환, '결혼·혼전임신' 발표에 22기 동기 단톡방 터졌다…"총각은 이자뿌스요" (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE1XQ3U5ekdhSkM4TVlCaVREdnNHOUg2dVBHUkxCOTNGVnU2Rk1nMENmVm9kRTg1bXZvVk5qNUhGMWpfMnkxN3ItYkVCdEZielhlTnY3a0pOOUJnYWxxMXZDdExmU2ZfcWplRi03RFM0S1Q?oc=5
 - [단독] '혼전임신' 허경환, 결혼 발표 후 첫 행보는 '놀뭐'..유재석 앞 비하인드 풀까 (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxNNWVLSVBxcG9RUW5oUUdENV9iZ0djd1NPemJMVWJwOTdoYkhoYXBFTmpuRHNfajdXaGRSeUUyMmd3ZWdCbHJFQS1wbXVfcnF3ZC1JVGg5SkVQWWg0TDVlY3VjOHpWZWl2dFB0cDhOM21RcEtDVjdSSzZlT3lubUZxTw?oc=5
-- [포토] 이정현, 천천히 강렬하게 경례 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE40TjhkS0toa3NLZE1CSDRYUFNGX3p6S1VWWUliMFNOOGlVOWdtYzNncFAxcVE1cl9YOG5rYmEySzMtYVhScm11MkF3TEcwY1RzbGJfR1JKblJFVlo4ZGV3MndqbDBaT2FJWW94bVZmb2JmV1JJ?oc=5
 - 허경환 결혼 발표 46일 전 ‘새신랑’ 콕 집어낸 무속인... 당시 허경환 반응이 더 소름 (인사이트) https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KbkhLUU5LeV9fMmowejdScmNaRGRubmxENFpHbjc5TlVXSkRQd2xHOTg5UFFYZlVPVGdJZ0FrNkNUV2xjRm14b0hCbjlrdw?oc=5
-- 허경환, '결혼·임신 발표'에 무속인 만남 재조명…"새신랑·신혼 느껴져"[이슈S] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE9PWHQyajlYaHdTOG4yTDJpQ3B0WVprbVJZdTdTWkdOYkVTZUUxdlU4cXV4UHBqeGYzSTdxSHc5dGhKMmxna1Bab0lHdTNmSWZlNW1ybE5uZFcwVDhqZ0ZNUWk4RHhUcERQZ0pqZElOQUo?oc=5
-- "여자 있잖아" 장도연, 허경환 '결혼+혼전임신' 알고 있었나..'예상 적중'[Oh!쎈 이슈] (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxPTFBqd2RWemo2YnBNcmJFVWFUa3ZtTERieTN6RHlXSWx0TTJ1dF91YlZpSTQ3S1E1MmJlTkZVdEM3SExDbFFZaVdnLWhUZjFLaU40SVpiZDFCTmVab0ZldFlhallTMUtIWkRFVk9FNmM3dkQyTC13S192UmhFTDNFMGtISDl0ZWRMa2piV1JESVR5V03SAacBQVVfeXFMT1hSMW11Z19jUzFxNnJwZkRnd081dmJacy1pdGp1dW9IeTRCOUhUajVUV3oxYlBfSEdjd0haS291U3o5aDZrRnJIOXlEeFZTWm14Q3I5Q1ZldnJ3Ny1RbUItS3NLeXp5MWRMQTk1bXdZTVlFMUZ5LTI2c2RsVmFsY0N0anlNTmFQMjNjcGxkazZscjNDQVdsd2hUNFE2RGlBOFBrVjZiVEk?oc=5
-- 허경환, 깜짝 결혼·임신 발표에 박명수도 "대박"…연예계 축하 봇물(종합) (뉴스1) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VTlVLQjI4clAta1VtNW1zVzhKNE9vVTZWSGdqZ0ZUQUVhSlczQ3hwNktSVFNKbWd1N0hoeWhrSnFDT3dTQkNFS0tBOHBiMWN1QWxfdk51MHFRRWdfczROZzNEODM?oc=5
-- 허경환, 비연예인 연인과 결혼 발표…예비 아빠 됐다 (한국연예스포츠신문) https://news.google.com/rss/articles/CBMiakFVX3lxTE1NUV9MTmdHRl9Xc1E2ZjJvZktNOE5zcHZuYmx3aU9mb2FYejlSa21LX1RMWHJBc2FwQ2ppRmVRUGdBV1ZJaHV1eWhrTmRXTUJWTXFXYVJReW04Nmlwd1ZLUU03WWQwUlp6OXc?oc=5
-- 가수 리디아(Lydia), 오늘(21일) KBS1 ‘엄마가 미쳤어요’ OST ‘잘 안돼’ 발매…호소력 짙은 보이스로 전하는 이별의 아픔 (파이낸셜리더스) https://news.google.com/rss/articles/CBMiakFVX3lxTE9TX050Z004XzFNcUhmM3RRbWhLTGRLOWFGZTJ1WEJfRncxWGotSmRubnk1Z2gxRUVsUEpoeHhkTUZnVkVIOS1CVXdJbGpUR21Ia1dvSHVXeFBCRm5NSGFBV2tzRUdOLU5CSVE?oc=5
-- 허경환 결혼·2세 발표…4개월 전 “축가 부르겠다” 깜짝 제안한 여배우 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTVUxRQ2dwSWpoUE9ZdXJtZGVQT2d5Wm1DZXhkaXFGQTlyMHB4YnVMU1NuUUFPeG5KMVdtNHNDMll5WmxTNXRlTkNNTDFoUmdwRjdtYi1n?oc=5
-- 요즘 K-드라마가 악인을 응징하는 방식 (하퍼스 바자 코리아) https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xMUxZWFpzbG9wSTRmX2JYbUxaY3ZQMlB4QWNVMEVzakhlTmY3S0x3ZGpJWmxFNUYyRUhIUkk2bTkyUWtNUHpydC12YjNLNWIxdkZuZjVsRkxFUEk?oc=5
-- '결혼 발표' 허경환, 한 달 전 "여자 있잖아"에 얼굴만 빨개지더니…설운도 알고 말했나 [엑's 이슈] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KMHJZQTlHbEREVXI4Y2xTRnVqWHFjR3hUSFNRRzFnTEZkSTZjb2tpZlF1Rjl1R0NzRWNsby1pYkRrXzVtbms1OENucjh5LVFPRWRZSA?oc=5
-- 볼보자동차코리아, ‘굿파트너2’에 XC90·EX30 크로스컨트리 지원 (오토레이싱) https://news.google.com/rss/articles/CBMib0FVX3lxTFB5ZVRGWEdnNGtlbHFyX3JUZG5EVS0xQ3hCUl9EUlY1cWNaLUtxLXd1QXpsVVZEcFluN3VWU01DRnlQQk5MZTlMX0pIbjRyb2FvOWhlVWNOS21fenhOTThCRkJRUDNJNHo3V0R0c0VuVQ?oc=5
-- 3개 도시 4회 투어 마친 이종석…오사카 피날레 장식한 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kY0I3b0h0c3RiQ0VRUHBvaWhGeGVBSFQxQ2F5V0dSbktlVTNydGE3a3diYUFyaUFhM2NDYjRfUEh3dnBlb292U0tYaTdfNmtWTVdRcF9n?oc=5
-- 허경환, 결혼·혼전임신 동시 발표…상대는 일반인 여성 (아시아경제) https://news.google.com/rss/articles/CBMiYEFVX3lxTE44MGl4alVnTWFYcnFBTklqcDZHc1hSa2tvdEt4am8xRzlYbzN3UHRjNXVYUjFWdG9HWk8zR24zd25WeEpXZzNmNUtyUlVtZHdDdE01R2pQU1NPTW1XNDV3Qw?oc=5
-- 크래비티, ‘돌박이일’서 폭발한 예능감…파티 음식 걸고 치열한 팀 대결 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ucTVZMnBHMF8wU0thVUlPSW5fRmcyYTZfNTV6R2doQUhYSDF3cDVtLVF1dWdxNUk5ajdKZk53SU5OTHQ2NVlZdEp5Z0Z6RnNreWpnNVFsUnZpdWs?oc=5
-- 방탄소년단 정국·진, '2026iMGC' 양보 없는 맞대결 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFAxYjlEcnV6dGllS25sTFluQzE4QVczVEl2V3Z5RHcxdEtuR2tLV3RHeVRrLWE5SEdSRXY3ZjVfZ2tUajJ6R3VtbThtanVBc3cxem9qdy1KZ3p5bXhKaTlyaVNDdEI2SkhtS2ZZcWhKYkxwR0R4?oc=5
-- 허경환 측 "결혼·출산 모두 내년…구체적 시점 미정"[공식입장] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE5SNXhyVXBsUUFYM0NPdGtrRlJzZEdkbDZIX2VQb2NFZ1lEbUFTbGtWaGswZmFzMDJuY3pEX3RVMlRoOTQ0cURPX1RkTWVXS2ZoaTAxampFMm04WVZvbExjdklKQVpCbkNvb21Ka2dBblQ?oc=5
-- 허경환, 결혼·혼전임신 깜짝 발표…예비 신부는 비연예인 (파이낸셜뉴스) https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjcVdsZEN6NzdJLUJhVDIybGd2S00xc0hiMHkyTFBRSVMzUVpWMGNSUnBXSWVPd2toYjVGWUpiR2FJOGZMZXBJWHRROTRTSGlKVGY5eHBiWE1Ddw?oc=5
-- ‘화제성 압도’ 예능→‘가족계획2’·‘해리포터’…쿠팡플레이 역대급 풍성한 콘텐츠 (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zWEpzQlJhNHdWSDd2SURDOTdlUHMtT3dyMGhqZTlKVnJGRnk3OFB1Vm1JT2cxRk9IN0dRV1hLaXJDQkpWTHVZZmFqWUtSR1pRMHhMTHdGT1lTWDJQVFJmb2VB?oc=5
-- 개그맨 허경환 결혼·임신 동시 발표…예식 일정은 미정 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMT25rVHZINEZkTXVXSGlXaDRSQUdkSTJMVU9CNUk5aHFGYVZFc211S0pzdmlIRUZyUTZ4VHpCbE5PUTgzNFh5dXdzOA?oc=5
-- 허경환, 깜짝 결혼 발표에 2세까지 "결혼식 일정 미정"(종합) (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE55MlFsU2Z0TjU4ZUFQYjlyZVV3MjBwa0laMkdqZEpyVGxPbkpMb0hiT1JpckhfTTJhVm1lVFE2TVFZVWJuS0ptRnNDejhkUEhlUTVzakFfcXFNUi1nNm4zZNIBeEFVX3lxTFBDSXl6SURDRmNXcTJ1TkJMd2kySS16dzVtelB5Wi1wcTVUZUtwZlRVQVFUaFY1eGZZeHMwQ2pOM196OGltbU0ycmpzVWoyRDhYRzQzT3I5NlhmaGUtUUlsV1NfNU5fWlpwYVg4WjdzVml6TDBreGJrNA?oc=5
-- 허경환, 깜짝 결혼+혼전 임신 발표..."비연예인 예비신부와 차분히 준비" [전문] (뉴스컬처) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsZ3o5akJUemppWGxzTVlVdUFLS3pYU3RVWEY1Y0ZzclZoUHBEREEzSTEzcnVnYjN4VmFkb2ZfaHdsRUJRemgtRGc4SUZRNTRGTlZFaWU3eW56cVh0Vm1ZVGNrNnRkZw?oc=5
-- 허경환 결혼 발표에 무당 발언 재조명…"경환님 결혼하실 거냐" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE83dTVZczBkR1FJQ0pXakl6dHZnVGh3OGE4YzVMWnhWLUVrUmhEaXljeUd4M2dEXy0tWGpqNFJXWFBIRy1mYkJYaEJLd3drYjJKeEpiay1SNzdtOC1PanU0VNIBeEFVX3lxTE5xUllPeTUxRGRIQ2V4MTFzcUJ0VDBDWk1WUDdaMEtQNXpHVll5TVhzTDZsYmlOQjYtcEpMNDZoZDU0Z01XeXVmTmdQQTBzS0tYVGNnSXFGMEFRR1dmTDFNcUQtdG9BTTdQQ1MzR29Cd0dxUWpyT04tOQ?oc=5
-- 스타트렌드 영화·드라마 남자 투표 1위 변우석, 연말 배우 인기 경쟁 주도 (중앙이코노미뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE9IczdrVWZ2dF8yTjc2VDBxLURvYkJwdkxraE9LbnZlN2RoZDVQUmtaSkJxeVpEMnBhdEQydFFWdWVveXBMRk1iczdmOGhPWE5GS1lkUUY0akRZOEhqZmEzTlZiNzRfLVE1d2FmTjlfbFNfUQ?oc=5
-- 코미디언 이문재, 10세 연하 일본인 여성과 결혼 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE15SXZvYnNWOFM5TVh5OGJwTWJjakhjWW1wUlZ3NVZnbVZiNjQ5VXktZjgyWDQxTzhIa2hMd05TUk9rTTJLa1Q5dkNTMVUwWmQ2dV9penJBMVhrZGJZYkMyQjNMSWt4SWR0bUlYYW1Db09MMEM5?oc=5
-- 허경환, 결혼·임신 한 번에 발표…총각 시절은 이제 ‘이자~뿌쓰요~’ (경향신문) https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVMHV2eWJYQjIxSm9HcDA0MDdZa3pCRU0za2tvMUl3bGlZMDhFc1h1d0t6LVYwWC1wdjNnMFBUdG1hTXFlWHowS0tNWk9mWnpmVXkxS0FKWGRIZ9IBX0FVX3lxTE1RTTZFLWJvb2RMSXJscXVpVkVhaDQ4N1dzRmlVdm9iUEtsdlRscHBnNlJjdHFRQWwxN3J3ekJkRTNSdFBveGFYdGlFeW5KNy1zUlg5akZmaEZOeHNBY3U0?oc=5
-- 허경환, 결혼·임신 발표에 '이민정 소환'…4개월 전 축가 약속 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxQTGZ0MXV5dmpRbkt1OXVFQUNrYWxmMmZuVXZMcThqTHluV29BUktLZ3M3dHZXY0FOd1RQN3VaVk82UG5KVUtBVTZCWUdiTmhFbTRqckdXSXZVWkNHQlBMUDVKWGprT3FGNzlMcDhBbFBDaEpTTFdBMTg0YnJjd1F2Y0VidEc?oc=5
-- 허경환, 아빠 된다…깜짝 결혼발표 “신부는 비연예인” (한겨레) https://news.google.com/rss/articles/CBMickFVX3lxTE5xc0RacVAzazhleFdLNW55ZXprbXdPYl9Wd2JROWllaURWN0ZqeURDMmN2RjlzYzF4NDRwb29zWjE3RnJGT201cnhfTW82TnpGZzBMSkp6WG4xazFQVERmeVhwN0VHM3I2a1VQcXV0eEIzdw?oc=5
-- 크래비티, '돌박이일'서 크리스마스 파티 예능감 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFAwYW41N1R3emNiN0loMEZPX1RJT0wwa3VKazBQOUFJeVJqOGREWl9FY09BOVFmNWZQQ1JBTmFydE5sV0g3UEhfdjJibGtTUHpsMzc4WVdpeEhnMlBKYWhKUF8xY25JZnFwdEczblViWXRZQQ?oc=5
-- 드라마 ‘해리포터’, ‘문명특급’ 韓 단독 인터뷰 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NajRrTDBfMnZWYnlOSXFuckxqcVF5QjVwWDBjWkpRUDdqZFc5MUFRV3pvdmpIMmNmZVM1UFhyUktsQllUa25uVGxYMlNxY1BwSldfZk0zVHFBZ0Y2dmfSAWNBVV95cUxQenltakhJWmUxVDNUTk92ZkxOVEhEZ2N4Vmdzb0RYVVgtSG5xT0ZyR09WMVNrN3VuYnlwelo4UV9QNzlGRllFZjY1VEZwU1JYV2MyTjREai15T1BTRWk5b3BQWnc?oc=5

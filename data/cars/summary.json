@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:10:50.662991+09:00",
+ "updated": "2026-12-21T17:08:44.875182+09:00",
  "hot": [
   {
    "name": "사이버트럭",
@@ -14,28 +14,27 @@
   },
   {
    "name": "싼타페",
-   "count": 16,
-   "prev": 34,
+   "count": 11,
+   "prev": 37,
    "rise": 56,
    "moto": false,
    "why": [
-    "판매 1위",
     "사전계약"
    ]
+  },
+  {
+   "name": "GV90",
+   "count": 7,
+   "prev": 0,
+   "rise": -4,
+   "moto": false,
+   "why": []
   },
   {
    "name": "스포티지",
    "count": 6,
    "prev": 0,
    "rise": -6,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "GV90",
-   "count": 5,
-   "prev": 0,
-   "rise": -4,
    "moto": false,
    "why": []
   },
@@ -48,12 +47,14 @@
    "why": []
   },
   {
-   "name": "모델 Y",
-   "count": 3,
-   "prev": 2,
-   "rise": -12,
+   "name": "G80",
+   "count": 2,
+   "prev": 4,
+   "rise": 6,
    "moto": false,
-   "why": []
+   "why": [
+    "출시"
+   ]
   },
   {
    "name": "투싼",
@@ -110,9 +111,9 @@
   {
    "name": "G80",
    "status": "out",
-   "date": "2026-12-18",
-   "title": "카빌리지, 제네시스 G80 하이브리드 출시 기념 특판 기획전 진행",
-   "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57676",
+   "date": "2026-12-21",
+   "title": "카빌리지, 제네시스 G80 하이브리드 출시 맞아 특판 기획전",
+   "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=409835",
    "moto": false
   },
   {

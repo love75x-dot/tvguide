@@ -301,7 +301,7 @@
     }
    ],
    "first": "00:08",
-   "last": "22:10",
+   "last": "23:10",
    "best": 4,
    "hours": [
     "00:08",
@@ -318,15 +318,15 @@
     "10:06",
     "11:08",
     "12:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 12
+    "nate_int": 28
    },
    "count": 2,
    "inrank": true
@@ -453,7 +453,7 @@
     }
    ],
    "first": "00:08",
-   "last": "22:10",
+   "last": "23:10",
    "best": 2,
    "hours": [
     "00:08",
@@ -479,7 +479,8 @@
     "19:10",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
@@ -487,7 +488,7 @@
    ],
    "now": {
     "nate_pop": 7,
-    "nate_int": 5
+    "nate_int": 6
    },
    "count": 7,
    "inrank": true
@@ -674,7 +675,7 @@
     }
    ],
    "first": "00:08",
-   "last": "22:10",
+   "last": "23:10",
    "best": 1,
    "hours": [
     "00:08",
@@ -700,14 +701,15 @@
     "19:10",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 34
+    "nate_int": 35
    },
    "count": 5,
    "inrank": true
@@ -948,7 +950,9 @@
     "\"여자 있잖아\" 장도연, 허경환 '결혼+혼전임신' 알고 있었나…'예상 적중'...",
     "[공식] 허경환 측 \"내년 결혼·출산\" 겹경사…상대는 비연예인",
     "이민정, 허경환 '결혼·임신' 알고 있었나…4개월 전 \"축가 부르겠다\"...",
-    "'허경환 결혼' 설운도는 알고 있었다?…\"식만 안했지 여자 있다\""
+    "'허경환 결혼' 설운도는 알고 있었다?…\"식만 안했지 여자 있다\"",
+    "오나미·장도연·김지민과 썸 타더니…제짝 만난 허경환, 결혼+임신 '초고...",
+    "\"나만 몰랐어?\" 허경환 결혼+임신 측근 다 알았다?…알고보니 '떡밥' 한 가..."
    ],
    "links": [
     "https://news.nate.com/view/20261220n12575",
@@ -972,7 +976,9 @@
     "https://news.nate.com/view/20261221n24189",
     "https://news.nate.com/view/20261221n25694",
     "https://news.nate.com/view/20261221n30673",
-    "https://news.nate.com/view/20261221n24500"
+    "https://news.nate.com/view/20261221n24500",
+    "https://news.nate.com/view/20261221n33255",
+    "https://news.nate.com/view/20261221n32437"
    ],
    "articles": [
     {
@@ -1084,10 +1090,20 @@
      "title": "'허경환 결혼' 설운도는 알고 있었다?…\"식만 안했지 여자 있다\"",
      "link": "https://news.nate.com/view/20261221n24500",
      "media": "스포츠조선"
+    },
+    {
+     "title": "오나미·장도연·김지민과 썸 타더니…제짝 만난 허경환, 결혼+임신 '초고...",
+     "link": "https://news.nate.com/view/20261221n33255",
+     "media": "스포티비뉴스"
+    },
+    {
+     "title": "\"나만 몰랐어?\" 허경환 결혼+임신 측근 다 알았다?…알고보니 '떡밥' 한 가...",
+     "link": "https://news.nate.com/view/20261221n32437",
+     "media": "OSEN"
     }
    ],
    "first": "00:08",
-   "last": "22:10",
+   "last": "23:10",
    "best": 1,
    "hours": [
     "00:08",
@@ -1113,7 +1129,8 @@
     "19:10",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
@@ -1123,7 +1140,7 @@
     "nate_pop": 3,
     "nate_int": 1
    },
-   "count": 22,
+   "count": 24,
    "inrank": true
   },
   {
@@ -1345,7 +1362,7 @@
     }
    ],
    "first": "00:08",
-   "last": "22:10",
+   "last": "23:10",
    "best": 3,
    "hours": [
     "00:08",
@@ -1371,15 +1388,16 @@
     "19:10",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 25,
-    "nate_int": 25
+    "nate_pop": 27,
+    "nate_int": 24
    },
    "count": 10,
    "inrank": true
@@ -1615,7 +1633,8 @@
     "46세 남편 통금까지 정한 '이숙캠' 아내…알고 보니 노란봉투법 주역?",
     "집에선 남편 통금 단속→밖에선 노동자 편?…'이숙캠' 아내, '노란봉투법 ...",
     "'윤주모' 윤나라, 알고 보니 배우 김추월 딸이었다…동생은 '저스트 메이크...",
-    "'윤주모' 윤나라 셰프, 배우 김추월 딸이었다…\"아버지는 미술감독\""
+    "'윤주모' 윤나라 셰프, 배우 김추월 딸이었다…\"아버지는 미술감독\"",
+    "'결혼지옥' 카메라 앞 달라진 남편…아내 \"결혼하고 처음 본 모습\" 황당"
    ],
    "links": [
     "https://news.nate.com/view/20261220n05491",
@@ -1624,7 +1643,8 @@
     "https://news.nate.com/view/20261221n06448",
     "https://news.nate.com/view/20261221n10171",
     "https://news.nate.com/view/20261220n07748",
-    "https://news.nate.com/view/20261221n03727"
+    "https://news.nate.com/view/20261221n03727",
+    "https://news.nate.com/view/20261221n34068"
    ],
    "articles": [
     {
@@ -1661,10 +1681,15 @@
      "title": "'윤주모' 윤나라 셰프, 배우 김추월 딸이었다…\"아버지는 미술감독\"",
      "link": "https://news.nate.com/view/20261221n03727",
      "media": "머니투데이"
+    },
+    {
+     "title": "'결혼지옥' 카메라 앞 달라진 남편…아내 \"결혼하고 처음 본 모습\" 황당",
+     "link": "https://news.nate.com/view/20261221n34068",
+     "media": "엑스포츠뉴스"
     }
    ],
    "first": "00:08",
-   "last": "15:10",
+   "last": "23:10",
    "best": 17,
    "hours": [
     "00:08",
@@ -1680,15 +1705,19 @@
     "12:08",
     "13:08",
     "14:10",
-    "15:10"
+    "15:10",
+    "23:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
-   "now": {},
-   "count": 7,
-   "inrank": false
+   "now": {
+    "nate_pop": 19,
+    "nate_int": 19
+   },
+   "count": 8,
+   "inrank": true
   },
   {
    "id": "c27",
@@ -1824,7 +1853,7 @@
     }
    ],
    "first": "00:08",
-   "last": "22:10",
+   "last": "23:10",
    "best": 1,
    "hours": [
     "00:08",
@@ -1840,14 +1869,15 @@
     "19:10",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 24,
+    "nate_pop": 26,
     "nate_int": 27
    },
    "count": 2,
@@ -1978,7 +2008,7 @@
     }
    ],
    "first": "00:08",
-   "last": "22:10",
+   "last": "23:10",
    "best": 10,
    "hours": [
     "00:08",
@@ -2004,15 +2034,15 @@
     "19:10",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 24
+    "nate_int": 23
    },
    "count": 7,
    "inrank": true
@@ -2372,7 +2402,7 @@
     }
    ],
    "first": "03:08",
-   "last": "22:10",
+   "last": "23:10",
    "best": 1,
    "hours": [
     "03:08",
@@ -2384,7 +2414,8 @@
     "16:10",
     "17:08",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_int",
@@ -2488,7 +2519,7 @@
     }
    ],
    "first": "06:26",
-   "last": "22:10",
+   "last": "23:10",
    "best": 1,
    "hours": [
     "06:26",
@@ -2507,14 +2538,16 @@
     "19:10",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 26
+    "nate_pop": 29,
+    "nate_int": 22
    },
    "count": 2,
    "inrank": true
@@ -2721,7 +2754,7 @@
     }
    ],
    "first": "07:10",
-   "last": "22:10",
+   "last": "23:10",
    "best": 2,
    "hours": [
     "07:10",
@@ -2739,15 +2772,16 @@
     "19:10",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 9
+    "nate_pop": 11,
+    "nate_int": 11
    },
    "count": 2,
    "inrank": true
@@ -2869,7 +2903,7 @@
     }
    ],
    "first": "08:10",
-   "last": "22:10",
+   "last": "23:10",
    "best": 2,
    "hours": [
     "08:10",
@@ -2886,7 +2920,8 @@
     "19:10",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
@@ -3402,7 +3437,7 @@
     }
    ],
    "first": "11:08",
-   "last": "22:10",
+   "last": "23:10",
    "best": 1,
    "hours": [
     "11:08",
@@ -3416,14 +3451,15 @@
     "19:10",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 35
+    "nate_int": 36
    },
    "count": 1,
    "inrank": true
@@ -3432,20 +3468,34 @@
    "id": "c72",
    "title": "퇴출 위기 '설현' 결국 터졌다…강간 당한 고백 '권민아' 시끌…걸그룹 왕...",
    "titles": [
-    "퇴출 위기 '설현' 결국 터졌다…강간 당한 고백 '권민아' 시끌…걸그룹 왕..."
+    "퇴출 위기 '설현' 결국 터졌다…강간 당한 고백 '권민아' 시끌…걸그룹 왕...",
+    "'백지 대본 시끌' 설현, 알고보니 대사 NG 거의 없었다…\"남에게 피해주기...",
+    "설현 \"'천강' 짜장면 먹는 신 어려웠다…대사도 해야 하고 연결도 맞춰야\"..."
    ],
    "links": [
-    "https://news.nate.com/view/20261221n11425"
+    "https://news.nate.com/view/20261221n11425",
+    "https://news.nate.com/view/20261221n34043",
+    "https://news.nate.com/view/20261221n29886"
    ],
    "articles": [
     {
      "title": "퇴출 위기 '설현' 결국 터졌다…강간 당한 고백 '권민아' 시끌…걸그룹 왕...",
      "link": "https://news.nate.com/view/20261221n11425",
      "media": "헤럴드뮤즈"
+    },
+    {
+     "title": "'백지 대본 시끌' 설현, 알고보니 대사 NG 거의 없었다…\"남에게 피해주기...",
+     "link": "https://news.nate.com/view/20261221n34043",
+     "media": "스포츠조선"
+    },
+    {
+     "title": "설현 \"'천강' 짜장면 먹는 신 어려웠다…대사도 해야 하고 연결도 맞춰야\"...",
+     "link": "https://news.nate.com/view/20261221n29886",
+     "media": "TV리포트"
     }
    ],
    "first": "11:08",
-   "last": "22:10",
+   "last": "23:10",
    "best": 1,
    "hours": [
     "11:08",
@@ -3459,16 +3509,18 @@
     "19:10",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 32
+    "nate_pop": 14,
+    "nate_int": 9
    },
-   "count": 1,
+   "count": 3,
    "inrank": true
   },
   {
@@ -3726,7 +3778,7 @@
     }
    ],
    "first": "13:08",
-   "last": "22:10",
+   "last": "23:10",
    "best": 4,
    "hours": [
     "13:08",
@@ -3738,15 +3790,15 @@
     "19:10",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 30
+    "nate_int": 40
    },
    "count": 1,
    "inrank": true
@@ -3850,11 +3902,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 44
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c84",
@@ -3968,7 +4018,7 @@
     }
    ],
    "first": "14:10",
-   "last": "22:10",
+   "last": "23:10",
    "best": 2,
    "hours": [
     "14:10",
@@ -3979,15 +4029,16 @@
     "19:10",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 20
+    "nate_pop": 18,
+    "nate_int": 17
    },
    "count": 1,
    "inrank": true
@@ -4009,7 +4060,7 @@
     }
    ],
    "first": "14:10",
-   "last": "22:10",
+   "last": "23:10",
    "best": 2,
    "hours": [
     "14:10",
@@ -4020,15 +4071,16 @@
     "19:10",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 21
+    "nate_pop": 20,
+    "nate_int": 18
    },
    "count": 1,
    "inrank": true
@@ -4153,7 +4205,7 @@
     }
    ],
    "first": "15:10",
-   "last": "22:10",
+   "last": "23:10",
    "best": 4,
    "hours": [
     "15:10",
@@ -4163,15 +4215,16 @@
     "19:10",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 19,
-    "nate_int": 19
+    "nate_pop": 21,
+    "nate_int": 31
    },
    "count": 1,
    "inrank": true
@@ -4208,11 +4261,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 41
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c94",
@@ -4330,7 +4381,7 @@
     }
    ],
    "first": "17:08",
-   "last": "22:10",
+   "last": "23:10",
    "best": 2,
    "hours": [
     "17:08",
@@ -4338,14 +4389,15 @@
     "19:10",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
+    "nate_pop": 10,
     "nate_int": 4
    },
    "count": 1,
@@ -4368,7 +4420,7 @@
     }
    ],
    "first": "17:08",
-   "last": "22:10",
+   "last": "23:10",
    "best": 3,
    "hours": [
     "17:08",
@@ -4376,15 +4428,15 @@
     "19:10",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 23
+    "nate_int": 25
    },
    "count": 1,
    "inrank": true
@@ -4497,22 +4549,23 @@
     }
    ],
    "first": "18:10",
-   "last": "22:10",
+   "last": "23:10",
    "best": 2,
    "hours": [
     "18:10",
     "19:10",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 15
+    "nate_pop": 22,
+    "nate_int": 16
    },
    "count": 1,
    "inrank": true
@@ -4579,22 +4632,23 @@
     }
    ],
    "first": "18:10",
-   "last": "22:10",
+   "last": "23:10",
    "best": 14,
    "hours": [
     "18:10",
     "19:10",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 15,
-    "nate_int": 16
+    "nate_pop": 17,
+    "nate_int": 21
    },
    "count": 3,
    "inrank": true
@@ -4616,22 +4670,23 @@
     }
    ],
    "first": "18:10",
-   "last": "22:10",
+   "last": "23:10",
    "best": 17,
    "hours": [
     "18:10",
     "19:10",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 27,
-    "nate_int": 29
+    "nate_pop": 23,
+    "nate_int": 26
    },
    "count": 1,
    "inrank": true
@@ -4683,21 +4738,22 @@
     }
    ],
    "first": "19:10",
-   "last": "22:10",
+   "last": "23:10",
    "best": 3,
    "hours": [
     "19:10",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 17
+    "nate_pop": 25,
+    "nate_int": 30
    },
    "count": 1,
    "inrank": true
@@ -4719,21 +4775,22 @@
     }
    ],
    "first": "19:10",
-   "last": "22:10",
+   "last": "23:10",
    "best": 3,
    "hours": [
     "19:10",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 7
+    "nate_pop": 6,
+    "nate_int": 10
    },
    "count": 1,
    "inrank": true
@@ -4762,21 +4819,22 @@
     }
    ],
    "first": "19:10",
-   "last": "22:10",
+   "last": "23:10",
    "best": 8,
    "hours": [
     "19:10",
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 11
+    "nate_pop": 9,
+    "nate_int": 14
    },
    "count": 2,
    "inrank": true
@@ -4860,20 +4918,20 @@
     }
    ],
    "first": "20:10",
-   "last": "22:10",
+   "last": "23:10",
    "best": 1,
    "hours": [
     "20:10",
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 14
+    "nate_int": 29
    },
    "count": 1,
    "inrank": true
@@ -4955,19 +5013,20 @@
     }
    ],
    "first": "21:08",
-   "last": "22:10",
+   "last": "23:10",
    "best": 2,
    "hours": [
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 8
+    "nate_pop": 8,
+    "nate_int": 7
    },
    "count": 1,
    "inrank": true
@@ -4989,19 +5048,20 @@
     }
    ],
    "first": "21:08",
-   "last": "22:10",
+   "last": "23:10",
    "best": 5,
    "hours": [
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 13
+    "nate_pop": 15,
+    "nate_int": 15
    },
    "count": 1,
    "inrank": true
@@ -5033,11 +5093,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 40
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c118",
@@ -5056,19 +5114,20 @@
     }
    ],
    "first": "21:08",
-   "last": "22:10",
-   "best": 18,
+   "last": "23:10",
+   "best": 13,
    "hours": [
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 18,
-    "nate_int": 18
+    "nate_pop": 16,
+    "nate_int": 13
    },
    "count": 1,
    "inrank": true
@@ -5090,17 +5149,20 @@
     }
    ],
    "first": "21:08",
-   "last": "22:10",
-   "best": 39,
+   "last": "23:10",
+   "best": 24,
    "hours": [
     "21:08",
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
-    "nate_int"
+    "nate_int",
+    "nate_pop"
    ],
    "now": {
-    "nate_int": 39
+    "nate_pop": 24,
+    "nate_int": 43
    },
    "count": 1,
    "inrank": true
@@ -5209,10 +5271,11 @@
     }
    ],
    "first": "22:10",
-   "last": "22:10",
+   "last": "23:10",
    "best": 2,
    "hours": [
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
@@ -5249,18 +5312,19 @@
     }
    ],
    "first": "22:10",
-   "last": "22:10",
+   "last": "23:10",
    "best": 4,
    "hours": [
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 6
+    "nate_pop": 5,
+    "nate_int": 8
    },
    "count": 2,
    "inrank": true
@@ -5289,18 +5353,18 @@
     }
    ],
    "first": "22:10",
-   "last": "22:10",
+   "last": "23:10",
    "best": 30,
    "hours": [
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 30,
-    "nate_int": 38
+    "nate_int": 45
    },
    "count": 2,
    "inrank": true
@@ -5322,10 +5386,11 @@
     }
    ],
    "first": "22:10",
-   "last": "22:10",
+   "last": "23:10",
    "best": 42,
    "hours": [
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_int"
@@ -5353,16 +5418,112 @@
     }
    ],
    "first": "22:10",
-   "last": "22:10",
+   "last": "23:10",
    "best": 48,
    "hours": [
-    "22:10"
+    "22:10",
+    "23:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 48
+    "nate_int": 49
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c128",
+   "title": "허경환, 한 달 전 무속인 소름 예언 재조명…\"새신랑 느껴진다\" 말에 ...",
+   "titles": [
+    "허경환, 한 달 전 무속인 소름 예언 재조명…\"새신랑 느껴진다\" 말에 ..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261221n34507"
+   ],
+   "articles": [
+    {
+     "title": "허경환, 한 달 전 무속인 소름 예언 재조명…\"새신랑 느껴진다\" 말에 ...",
+     "link": "https://news.nate.com/view/20261221n34507",
+     "media": "TV리포트"
+    }
+   ],
+   "first": "23:10",
+   "last": "23:10",
+   "best": 4,
+   "hours": [
+    "23:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 4,
+    "nate_int": 5
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c129",
+   "title": "이시아, 사람들 밟는 황토를 얼굴에?…조윤희 경악 \"기안84, 긴장해야\" ('...",
+   "titles": [
+    "이시아, 사람들 밟는 황토를 얼굴에?…조윤희 경악 \"기안84, 긴장해야\" ('..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261221n34557"
+   ],
+   "articles": [
+    {
+     "title": "이시아, 사람들 밟는 황토를 얼굴에?…조윤희 경악 \"기안84, 긴장해야\" ('...",
+     "link": "https://news.nate.com/view/20261221n34557",
+     "media": "OSEN"
+    }
+   ],
+   "first": "23:10",
+   "last": "23:10",
+   "best": 13,
+   "hours": [
+    "23:10"
+   ],
+   "srcs": [
+    "nate_pop"
+   ],
+   "now": {
+    "nate_pop": 13
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c130",
+   "title": "김준호 '김지민 옷 입고왔나…충격적인 여장' [MK포토]",
+   "titles": [
+    "김준호 '김지민 옷 입고왔나…충격적인 여장' [MK포토]"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261221n32422"
+   ],
+   "articles": [
+    {
+     "title": "김준호 '김지민 옷 입고왔나…충격적인 여장' [MK포토]",
+     "link": "https://news.nate.com/view/20261221n32422",
+     "media": "MK스포츠"
+    }
+   ],
+   "first": "23:10",
+   "last": "23:10",
+   "best": 50,
+   "hours": [
+    "23:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 50
    },
    "count": 1,
    "inrank": true
@@ -5560,9 +5721,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "23:10",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-21T22:10:52.012358+09:00",
+ "updated": "2026-12-21T23:10:44.420902+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

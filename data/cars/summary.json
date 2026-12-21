@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:10:55.922233+09:00",
+ "updated": "2026-12-21T23:10:48.247955+09:00",
  "hot": [
   {
    "name": "사이버트럭",
@@ -10,6 +10,14 @@
    "why": [
     "중고차 시세"
    ]
+  },
+  {
+   "name": "GV90",
+   "count": 8,
+   "prev": 0,
+   "rise": -4,
+   "moto": false,
+   "why": []
   },
   {
    "name": "싼타페",
@@ -30,12 +38,14 @@
    "why": []
   },
   {
-   "name": "GV90",
-   "count": 7,
-   "prev": 0,
-   "rise": -4,
+   "name": "모델 Y",
+   "count": 4,
+   "prev": 2,
+   "rise": -12,
    "moto": false,
-   "why": []
+   "why": [
+    "판매 1위"
+   ]
   },
   {
    "name": "쏘렌토",
@@ -56,24 +66,6 @@
    ]
   },
   {
-   "name": "모델 Y",
-   "count": 3,
-   "prev": 2,
-   "rise": -12,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
-  },
-  {
-   "name": "셀토스",
-   "count": 3,
-   "prev": 13,
-   "rise": -6,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "G90",
    "count": 3,
    "prev": 0,
@@ -82,6 +74,14 @@
    "why": [
     "출시"
    ]
+  },
+  {
+   "name": "셀토스",
+   "count": 2,
+   "prev": 14,
+   "rise": -6,
+   "moto": false,
+   "why": []
   },
   {
    "name": "아반떼",

@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-21 22:10 (한국 시간)
+갱신: 2026-12-21 23:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 123건) · 많이 다룬 방향: 추천
+- **김장** (계절 살림, 기사 122건) · 많이 다룬 방향: 추천
 - **전기요금** (생활비·절약, 기사 107건) · 많이 다룬 방향: 절약
 - **난방** (계절 살림, 기사 60건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 10건) · 많이 다룬 방향: 주의
@@ -34,6 +34,9 @@
 - 할인행사: 블프(~2027-01-24), 넾다세일, 십일절
 
 ## 최근 리빙 소식
+- 부산시, 내년 2월까지 쪽방촌·전통시장 등 화재 취약시설 집중 점검 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726349
+- 창원 동읍농협, 사랑의 김장 나눔 실천 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601417
+- 신천지 마산봉사단, 보훈단체 김장 전달 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601420
 - [위키 꿀팁 ] 건조기에 '드라이어볼' 넣어 보세요…빨아도 베개 솜이 덜 뭉... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185168
 - [동두천 소식] '2026년 동두천시청소년수련관 자치기구 수료식 및 활동... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2506992
 - [르포] 7개월째 불 꺼진 포항 홈플러스… 시외터미널 상권도 초토화 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=734869
@@ -51,6 +54,3 @@
 - “감염 환자 10명 중 7명 사망”…뇌에 고름 만드는 ‘검은 곰팡이 ’ 美... (kormedi.com) https://kormedi.com/?p=2928130
 - 서귀포칠십리라이온스클럽, 중앙동 주거취약계층에 난방 비 300만원 기탁 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=430168
 - 울산 분산에너지 확대로 연간 전기 료 최대 4300억 절감 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075779
-- 세탁비 1만원(양복 한 벌) 시대… 5년 새 60% 올라 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1558047
-- 전기 료 1억 밀린 홈플러스 영주점…31일부터 단전 (news1.kr) https://www.news1.kr/local/daegu-gyeongbuk/6394336
-- [여기는 포항] 포항 주요 도심에 야간 경관 조명 점등 외 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744418&ref=A

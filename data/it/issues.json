@@ -1,46 +1,52 @@
 {
- "updated": "2026-12-21T22:10:55.922233+09:00",
+ "updated": "2026-12-21T23:10:48.247955+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 66,
+   "count": 67,
    "items": [
     {
-     "title": "사내식당 결제 '엘리가오더' 해킹 ···임직원 정보 ·키오스크 데이터 복...",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42399",
-     "t": "2026-12-21T22:10:00+09:00",
+     "title": "한국수자원공사 전자조달시스템 해킹 ···주민번호 포함 업체 정보 유출",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42401",
+     "t": "2026-12-21T23:16:00+09:00",
      "by": "globale.co.kr"
     },
     {
-     "title": "유럽 세무당국·은행 줄줄이 해킹 …ECB \"현금 챙겨라\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261221163751082?input=1195m",
-     "t": "2026-12-21T22:03:00+09:00",
-     "by": "yna.co.kr"
+     "title": "벨기에 국세청·포르투갈 최대 은행도 해킹 당해…“현금 챙겨두라”",
+     "link": "https://www.hani.co.kr/arti/international/international_general/1293046.html",
+     "t": "2026-12-21T23:06:00+09:00",
+     "by": "hani.co.kr"
     },
     {
-     "title": "도 9개 산하기관 시스템 해킹 ··· 개인정보 유출 가능성",
-     "link": "https://jtv.co.kr/news/article.php?id=72794",
-     "t": "2026-12-21T21:30:00+09:00",
-     "by": "jtv.co.kr"
+     "title": "H&M, 외부 반품 업체 해킹 으로 개인정보 유출 ···이름·주소·주문 정보 ...",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42400",
+     "t": "2026-12-21T23:04:00+09:00",
+     "by": "globale.co.kr"
     },
     {
-     "title": "외부 해킹 에 한수원 임직원 1만 7천여 명 개인 정보 유출",
-     "link": "https://www.tbc.co.kr/news/view?pno=20261221090549AE00444&id=214838",
-     "t": "2026-12-21T21:24:00+09:00",
-     "by": "tbc.co.kr"
+     "title": "이케아, 협력업체 해킹 으로 고객 정보 유출 …\"피해 규모 조사 중\"",
+     "link": "https://www.news1.kr/world/europe/6394399",
+     "t": "2026-12-21T22:58:00+09:00",
+     "by": "news1.kr"
     },
     {
-     "title": "업스테이지도 해킹 피해…고객 결제 내역·카드번호 일부 유출",
-     "link": "https://zdnet.co.kr/view/?no=20261221204251",
-     "t": "2026-12-21T20:46:00+09:00",
-     "by": "zdnet.co.kr"
+     "title": "현대차증권도 뚫렸다…금융권 연쇄 해킹 속수무책",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124633",
+     "t": "2026-12-21T22:58:00+09:00",
+     "by": "4th.kr"
     }
    ]
   },
   {
    "name": "개인정보 유출",
-   "count": 31,
+   "count": 30,
    "items": [
+    {
+     "title": "H&M, 외부 반품 업체 해킹 으로 개인정보 유출 ···이름·주소·주문 정보 ...",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42400",
+     "t": "2026-12-21T23:04:00+09:00",
+     "by": "globale.co.kr"
+    },
     {
      "title": "도 9개 산하기관 시스템 해킹 ··· 개인정보 유출 가능성",
      "link": "https://jtv.co.kr/news/article.php?id=72794",
@@ -64,18 +70,48 @@
      "link": "https://www.yna.co.kr/view/AKR20261221163700082?input=1195m",
      "t": "2026-12-21T19:48:00+09:00",
      "by": "yna.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 23,
+   "items": [
+    {
+     "title": "中, ' 반도체 ·군사 핵심소재' 갈륨 3년 5개월 만에 대미 수출 재개…11월...",
+     "link": "https://www.fnnews.com/news/202612212251265231",
+     "t": "2026-12-21T22:57:00+09:00",
+     "by": "fnnews.com"
     },
     {
-     "title": "[단독] '국가대표 AI'도 뚫렸다…업스테이지, 고객 개인정보 유출",
-     "link": "https://news.mtn.co.kr/article/2026122118533632423",
-     "t": "2026-12-21T18:58:00+09:00",
-     "by": "mtn.co.kr"
+     "title": "젠슨황·트럼프 믿었다간 中에 털릴라… 반도체 수출통제법 일사천리 통...",
+     "link": "https://www.mk.co.kr/article/12239743",
+     "t": "2026-12-21T21:37:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "반도체 장비 중국 반입 문턱 높이고, 통제 목록 확대…한국 ‘불똥’",
+     "link": "https://www.khan.co.kr/article/202612212057005",
+     "t": "2026-12-21T20:57:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "美 “中 반도체 봉쇄 동참하라”…삼전닉스 中공장까지 흔드나",
+     "link": "https://www.seoul.co.kr/news/economy/2026/12/22/20261222029002?wlog_tag3=naver",
+     "t": "2026-12-21T20:26:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "美 대중 반도체 통제망 확대 … 韓 소부장 中 사업 '먹구름'",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150406.html",
+     "t": "2026-12-21T18:36:00+09:00",
+     "by": "biz.newdaily.co.kr"
     }
    ]
   },
   {
    "name": "우리은행",
-   "count": 20,
+   "count": 17,
    "items": [
     {
      "title": "[현장에서] 우리은행, 3년 내 ' AI 네이티브 뱅크' 구현…일하는 방식 바...",
@@ -110,44 +146,44 @@
    ]
   },
   {
-   "name": "반도체",
-   "count": 23,
+   "name": "삼성전자",
+   "count": 17,
    "items": [
     {
-     "title": "젠슨황·트럼프 믿었다간 中에 털릴라… 반도체 수출통제법 일사천리 통...",
-     "link": "https://www.mk.co.kr/article/12239743",
-     "t": "2026-12-21T21:37:00+09:00",
-     "by": "mk.co.kr"
+     "title": "삼성전자 HBM 점유율 40% 역전 전망…SK하이닉스 동반 성장·파운드리 수...",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306284",
+     "t": "2026-12-21T22:20:00+09:00",
+     "by": "topstarnews.net"
     },
     {
-     "title": "반도체 장비 중국 반입 문턱 높이고, 통제 목록 확대…한국 ‘불똥’",
-     "link": "https://www.khan.co.kr/article/202612212057005",
-     "t": "2026-12-21T20:57:00+09:00",
-     "by": "khan.co.kr"
+     "title": "삼성전자, 더 퍼스트 룩 2027 예고 영상 공개… TV의 다음 시대 선언",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3174158",
+     "t": "2026-12-21T21:16:00+09:00",
+     "by": "ttlnews.com"
     },
     {
-     "title": "美 “中 반도체 봉쇄 동참하라”…삼전닉스 中공장까지 흔드나",
-     "link": "https://www.seoul.co.kr/news/economy/2026/12/22/20261222029002?wlog_tag3=naver",
-     "t": "2026-12-21T20:26:00+09:00",
-     "by": "seoul.co.kr"
+     "title": "[현장] 삼성전자 AI 안경 써보니… 스마트폰 없이 편하게 즐기는 실시간...",
+     "link": "https://www.mediawatch.kr/news/article.html?no=262215",
+     "t": "2026-12-21T18:42:00+09:00",
+     "by": "mediawatch.kr"
     },
     {
-     "title": "美 대중 반도체 통제망 확대 … 韓 소부장 中 사업 '먹구름'",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150406.html",
-     "t": "2026-12-21T18:36:00+09:00",
-     "by": "biz.newdaily.co.kr"
+     "title": "세탁기는 의류 관리까지, TV는 AI 일상 동반자로…삼성전자, CES 2027서 가...",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106077",
+     "t": "2026-12-21T18:10:00+09:00",
+     "by": "dailypop.kr"
     },
     {
-     "title": "[특별기고] 반도체에 보내는 박수, 삼성 DX에도 보내자",
-     "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63849",
-     "t": "2026-12-21T18:28:00+09:00",
-     "by": "the-pr.co.kr"
+     "title": "HBM4 시대, 메모리 판도 바뀐다..삼성전자 내년 출하량 1위 전망",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124620",
+     "t": "2026-12-21T17:50:00+09:00",
+     "by": "4th.kr"
     }
    ]
   },
   {
    "name": "에이전트",
-   "count": 17,
+   "count": 16,
    "items": [
     {
      "title": "[미디어포커스] AI 에이전트 시장, 피클 독주에 뮤즈 가세…국내 서비스 ...",
@@ -178,42 +214,6 @@
      "link": "https://www.khan.co.kr/article/202612212024025",
      "t": "2026-12-21T20:24:00+09:00",
      "by": "khan.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "삼성전자",
-   "count": 16,
-   "items": [
-    {
-     "title": "삼성전자, 더 퍼스트 룩 2027 예고 영상 공개… TV의 다음 시대 선언",
-     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3174158",
-     "t": "2026-12-21T21:16:00+09:00",
-     "by": "ttlnews.com"
-    },
-    {
-     "title": "[현장] 삼성전자 AI 안경 써보니… 스마트폰 없이 편하게 즐기는 실시간...",
-     "link": "https://www.mediawatch.kr/news/article.html?no=262215",
-     "t": "2026-12-21T18:42:00+09:00",
-     "by": "mediawatch.kr"
-    },
-    {
-     "title": "세탁기는 의류 관리까지, TV는 AI 일상 동반자로…삼성전자, CES 2027서 가...",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106077",
-     "t": "2026-12-21T18:10:00+09:00",
-     "by": "dailypop.kr"
-    },
-    {
-     "title": "HBM4 시대, 메모리 판도 바뀐다..삼성전자 내년 출하량 1위 전망",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124620",
-     "t": "2026-12-21T17:50:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "삼성전자, '더 퍼스트 룩'서 TV 신제품 공개",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199947",
-     "t": "2026-12-21T17:44:00+09:00",
-     "by": "weekly.hankooki.com"
     }
    ]
   }

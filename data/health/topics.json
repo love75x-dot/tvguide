@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:10:55.922233+09:00",
+ "updated": "2026-12-21T23:10:48.247955+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -123,6 +123,44 @@
    ]
   },
   {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 11,
+   "angles": [],
+   "items": [
+    {
+     "title": "JW중외제약, 2주 1회 GLP-1 '보팡글루타이드' 당뇨 임상 3상 승인",
+     "link": "https://www.insidevina.com/news/articleView.html?idxno=44804",
+     "t": "2026-12-21T23:02:00+09:00",
+     "by": "insidevina.com"
+    },
+    {
+     "title": "JW중외제약 보팡글루타이드 당뇨 3상 승인",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49869",
+     "t": "2026-12-21T20:38:00+09:00",
+     "by": "newstopkorea.com"
+    },
+    {
+     "title": "JW중외제약, '2주 1회' 당뇨 신약 국내 3상 승인…2027년 임상 착수",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231493",
+     "t": "2026-12-21T17:52:00+09:00",
+     "by": "youthdaily.co.kr"
+    },
+    {
+     "title": "'기적의 비만약' 등장에…당뇨 첫 치료제도 바꼈다",
+     "link": "https://www.hankyung.com/article/2026122136071",
+     "t": "2026-12-21T17:33:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "'기적의 비만약' 등장에…1순위 당뇨 치료제도 교체",
+     "link": "https://www.hankyung.com/article/2026122136071",
+     "t": "2026-12-21T17:33:00+09:00",
+     "by": "hankyung.com"
+    }
+   ]
+  },
+  {
    "name": "고혈압",
    "kind": "질환·증상",
    "count": 10,
@@ -163,40 +201,44 @@
    ]
   },
   {
-   "name": "당뇨",
-   "kind": "질환·증상",
+   "name": "다이어트",
+   "kind": "운동·생활",
    "count": 10,
-   "angles": [],
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "효능"
+   ],
    "items": [
     {
-     "title": "JW중외제약 보팡글루타이드 당뇨 3상 승인",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/49869",
-     "t": "2026-12-21T20:38:00+09:00",
-     "by": "newstopkorea.com"
+     "title": "“빨리 뺄수록 근육 더 빠진다” 초저열량 다이어트 주의",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/21/2026122102217.html",
+     "t": "2026-12-21T23:01:00+09:00",
+     "by": "health.chosun.com"
     },
     {
-     "title": "JW중외제약, '2주 1회' 당뇨 신약 국내 3상 승인…2027년 임상 착수",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231493",
-     "t": "2026-12-21T17:52:00+09:00",
-     "by": "youthdaily.co.kr"
+     "title": "연말연초 다이어트 수요 잡는다…KT알파 쇼핑, 비에날씬 단독 방송",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065612018268232",
+     "t": "2026-12-21T20:22:00+09:00",
+     "by": "megaeconomy.co.kr"
     },
     {
-     "title": "'기적의 비만약' 등장에…당뇨 첫 치료제도 바꼈다",
-     "link": "https://www.hankyung.com/article/2026122136071",
-     "t": "2026-12-21T17:33:00+09:00",
-     "by": "hankyung.com"
+     "title": "오은영 박사, 19kg 감량 다이어트 성공",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306089",
+     "t": "2026-12-21T17:14:00+09:00",
+     "by": "topstarnews.net"
     },
     {
-     "title": "'기적의 비만약' 등장에…1순위 당뇨 치료제도 교체",
-     "link": "https://www.hankyung.com/article/2026122136071",
-     "t": "2026-12-21T17:33:00+09:00",
-     "by": "hankyung.com"
+     "title": "아침 공복엔 '이것' 드세요…다이어트 전문의도 매일 먹는 음식 '3가지'...",
+     "link": "https://www.wikitree.co.kr/articles/1185052",
+     "t": "2026-12-21T15:14:00+09:00",
+     "by": "wikitree.co.kr"
     },
     {
-     "title": "JW중외제약, '보팡글루타이드' 당뇨 적응증 3상 IND 승인",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1437687",
-     "t": "2026-12-21T17:26:00+09:00",
-     "by": "daily.hankooki.com"
+     "title": "서울 쓰레기 하루 32t 줄였다…내년엔 기업도 '폐기물 다이어트 '",
+     "link": "https://www.fnnews.com/news/202612211039428656",
+     "t": "2026-12-21T14:01:00+09:00",
+     "by": "fnnews.com"
     }
    ]
   },
@@ -235,47 +277,6 @@
      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91860",
      "t": "2026-12-19T23:32:00+09:00",
      "by": "industrynews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 9,
-   "angles": [
-    "먹는 법",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "연말연초 다이어트 수요 잡는다…KT알파 쇼핑, 비에날씬 단독 방송",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065612018268232",
-     "t": "2026-12-21T20:22:00+09:00",
-     "by": "megaeconomy.co.kr"
-    },
-    {
-     "title": "오은영 박사, 19kg 감량 다이어트 성공",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306089",
-     "t": "2026-12-21T17:14:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "아침 공복엔 '이것' 드세요…다이어트 전문의도 매일 먹는 음식 '3가지'...",
-     "link": "https://www.wikitree.co.kr/articles/1185052",
-     "t": "2026-12-21T15:14:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "서울 쓰레기 하루 32t 줄였다…내년엔 기업도 '폐기물 다이어트 '",
-     "link": "https://www.fnnews.com/news/202612211039428656",
-     "t": "2026-12-21T14:01:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "KT알파 쇼핑 \"미리 준비하는 새해 다이어트\"",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506488",
-     "t": "2026-12-21T12:05:00+09:00",
-     "by": "enewstoday.co.kr"
     }
    ]
   },
@@ -402,32 +403,6 @@
    ]
   },
   {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "젊은 대장암의 경고, ‘배고픈 장’을 위한 식이섬유[정세연의 음식처방...",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234779/2",
-     "t": "2026-12-20T23:01:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "50세 미만 대장암 사망으로 71억달러 소득 손실…전체 손실의 38% 차지",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632726",
-     "t": "2026-12-19T13:56:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "AI가 50년간 대장암 연구에 쓰인 실험쥐의 비밀 밝혀냈다?",
-     "link": "https://weekly.khan.co.kr/article/202612182230011",
-     "t": "2026-12-18T22:30:00+09:00",
-     "by": "weekly.khan.co.kr"
-    }
-   ]
-  },
-  {
    "name": "두통",
    "kind": "질환·증상",
    "count": 3,
@@ -511,6 +486,26 @@
      "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81300",
      "t": "2026-12-19T09:00:00+09:00",
      "by": "mkhealth.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "젊은 대장암의 경고, ‘배고픈 장’을 위한 식이섬유[정세연의 음식처방...",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234779/2",
+     "t": "2026-12-20T23:01:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "50세 미만 대장암 사망으로 71억달러 소득 손실…전체 손실의 38% 차지",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632726",
+     "t": "2026-12-19T13:56:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },

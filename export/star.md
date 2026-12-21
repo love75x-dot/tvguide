@@ -1,11 +1,12 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-21 22:10 (한국 시간)
+갱신: 2026-12-21 23:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - "자꾸 벗는다" 유이, '체지방률 19%' 비키니 몸매 자신감 (기사 2건) https://news.nate.com/view/20261220n12564
 - 연예인 자녀 벼슬이었네…이지혜 딸, 리센느와 합동무대 '갑론을박'[SC이... (기사 7건) https://news.nate.com/view/20261220n07448
 - 배우 한수아, '복면가왕' 아쉽게 탈락…"카리나·예나·류진과는 사우나 절... (기사 5건) https://news.nate.com/view/20261220n13404
-- 공효진, 10세 연하 남편 케빈오 품에 안겨…행복한 신혼 일상 [N샷] (기사 22건) https://news.nate.com/view/20261220n12575
+- 공효진, 10세 연하 남편 케빈오 품에 안겨…행복한 신혼 일상 [N샷] (기사 24건) https://news.nate.com/view/20261220n12575
 - '천천히 강렬하게' 송혜교♥공유, 예상 밖 짙은 베드신…"당황스럽긴 했는... (기사 10건) https://news.nate.com/view/20261220n06965
+- 솔비♥이규한, '14년 봉사' 보육원에 구독자 이름으로 기부 선행 '따뜻'[... (기사 8건) https://news.nate.com/view/20261220n05491
 - 아옳이, 90% 할인 내걸었다가 거센 역풍…'택갈이' 의혹에 "미친 사람인가 ... (기사 2건) https://news.nate.com/view/20261220n00410
 - "이 조합 실화냐"…한지민, ♥박보영·한효주·정호연과 뭉친 시상식 비... (기사 7건) https://news.nate.com/view/20261220n13835
 - 허지웅 맞아? 흰머리 가득 반전 근황…'백발' 변영주 환갑잔치서 울었다[핫... (기사 3건) https://news.nate.com/view/20261220n02345
@@ -13,16 +14,23 @@
 - 22기 옥순 "임신 3개월에 전남편과 이별, 칼로 찔리는 느낌" 눈물 (기사 2건) https://news.nate.com/view/20261221n02495
 - 차승원 사고 쳤다…7년 만에 '시청률 3%' 뚫고 '히든카드' 대박 터뜨린... (기사 1건) https://news.nate.com/view/20261221n03015
 - [단독]'돌연 은퇴' 장동주, 경주 공사장서 막노동 근황 포착…"남은 채... (기사 1건) https://news.nate.com/view/20261221n08885
-- 퇴출 위기 '설현' 결국 터졌다…강간 당한 고백 '권민아' 시끌…걸그룹 왕... (기사 1건) https://news.nate.com/view/20261221n11425
+- 퇴출 위기 '설현' 결국 터졌다…강간 당한 고백 '권민아' 시끌…걸그룹 왕... (기사 3건) https://news.nate.com/view/20261221n11425
 - 29기 정숙♥영철, 이혼설 진짜였나…팔로우 끊고 댓글창 폐쇄, 흔적 싹... (기사 1건) https://news.nate.com/view/20261221n15254
-- 김고은, 뉴욕서 팔짱끼고…다정한 데이트 포착 [스타이슈] (기사 1건) https://news.nate.com/view/20261221n12383
 - 제니 '뱃살'이라고?…영상 실제로 보니, 마이크 내리자 '달라진 복부' (기사 1건) https://news.nate.com/view/20261221n16592
 - 오은영 맞아? 무려 19㎏ 뺀 근황 "눈 커지고 날씬해져" (버킷리스트) (기사 1건) https://news.nate.com/view/20261221n17819
 - 박보검마저 '음주운전' 고경표 손절…단체 사진 속 흔적無 (기사 1건) https://news.nate.com/view/20261221n20405
-- 예비아빠 된 허경환, '핑계고'서 티냈나…남창희에 얼떨결 육아 인사 (기사 1건) https://news.nate.com/view/20261221n20627
 - 유재석, 매주 반찬 50만원씩 주문한 이유…"폐업 위기 가게 살리고 후... (기사 1건) https://news.nate.com/view/20261221n25794
+- 서장훈, '싸구려 식당' 말실수에 결국 90도 사과…편집 노렸지만 실패(... (기사 1건) https://news.nate.com/view/20261221n24621
 
 ## 최근 연예 기사
+- 한 해의 끝, 소리로 물들인다...소리꾼 김준수, 연말 단독 콘서트 '출도'로 관객과 호흡 (www.gukjenews.com) https://news.google.com/rss/articles/CBMibkFVX3lxTE13c3pxRDRoNVlEdHEtNXY3SGhSVHppWWFLU2J4UG0zRGZPX0FkT3g5V2Ewd1duYzlzbDJNcXZtaVpOMjVIVnR4LWxQdzlIQjg0MnRTcGlmaXRJRDR5VmU0T004TUx2dHl3TG5SWU1B?oc=5
+- 이제훈, 건물 안에서 김보라 팔찌 발견해 절망..."이곳을 떠난겁니다" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4RDhCeVNpSzduNTNCT05CRzVwWkszUFpQQ0tfbmNxdmhyNGQ0WmNYUThZQjdCdWN0SVEzSWxPN19MTjRnbm9xM01Nc2NSZFVkWjVEaDhsT0NtbWNQek04Q3RUcHJ0Zw?oc=5
+- 김호영, 드라마 안 나오는 이유 “써주는 사람이 없어서 못해” (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTFA5X1psaWJzc3JmRkxiMzVhemQtR05fZTgwbDAxY015WF82OEtMNGF1WHc5NWFxdkV0TGkxWFB2TmdWMkVQRkI4YzRydWY4QlR3VDR2bDBXV0Flbk5RMU5zNjM1d013NlVWWWc4d2Nn?oc=5
+- 의심 싹 튼 원현주X조우진 사이...안재홍, "목걸이를 확인해보세요" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sMExDZzRYZFVKV2ROZ2l2MnJfeE9uVGhrQld0bE1wMFNvckJXU3NvT25VVjlfS0o0Q1Y5NVZob2dqTnVXdkQ0aWZfcjNTYy1TZDU3QVNSUm14eE15bnFOVXRuMEs3dw?oc=5
+- 조우진, 찾아간 안재홍...무전기 얘기했지만 "너 진짜 삼류구나" 무시 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE91X1hnOGhwQmlfN19rM0NtRGJtVFFONGpFMmFZS3ZNV2JGUFJfLUQzRzZEYlFURjYtOUNRZTNnbFBHaHdGUzBRSFFHaUVKa0VCUGdtWWp4Ul9DV0xlaURBcmxYZVVrUQ?oc=5
+- '예비 아빠' 허경환, 5일 전 발언 다시 보니…"결혼 빨리 해야겠다" [엑's 이슈] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqM09CTUZRSGZZNThQLVN3VGx3em5BUjlpYUZBUXNsMTZXbzJnX2xVcFQ1M2FiVVRpV2o1YV9mbjBMeDVBRXUyTUxxU0EweXRuVHNwWA?oc=5
+- ‘총각은 이자~뿌세요’ 허경환, 아빠 된다…“비연예인과 결혼” (한겨레) https://news.google.com/rss/articles/CBMickFVX3lxTE5xc0RacVAzazhleFdLNW55ZXprbXdPYl9Wd2JROWllaURWN0ZqeURDMmN2RjlzYzF4NDRwb29zWjE3RnJGT201cnhfTW82TnpGZzBMSkp6WG4xazFQVERmeVhwN0VHM3I2a1VQcXV0eEIzdw?oc=5
+- 안재홍, 조우진 막아달라는 조진웅에 "너희들이 했어야지" 울분 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TRUk5c3JrRWs1RXlzbTlWRTFOYjdtajlqN2RvZlJocnBVdDdBUVFNajQ2VlVUaTIzVlA4N2VlR0ZaajhvYU9zZF9MVmhiNVVPUTNXOC1BdnRiRzhsTWdkeVZSOEdTdw?oc=5
 - “새신랑” 무당 말에…’결혼 발표 전’ 허경환, 귀 빨개지며 ‘당황’ [MHN:픽] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VRHBUWk5MQ09GVmVrTEVEd2FORUdrdWRKYlJOVF8zV2NWTFN3akJSYjhzVmFpNndtd1NtanlTRURzVTI4Q3hWZC1wcGt3ZUpBT2dLNkgwZzdpM0dPU3g3R1lYRQ?oc=5
 - 모델 고소현, 신동엽 장난에 넘어갔다…“남자친구 있다” 열애 인정 (짠한형) (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZMmJBMHh4blFiUWxfaHNpUUxycDdlOFYyODRLSG1VX2hhVDVza1lVbm9XbU90ZWF3TkZCVTFDWlZXcFY5MmVFZzlVbGNNVUFYVi1vLTdHdU9uWXM?oc=5
 - ‘기프트’ 7회 앞두고 오픈카 탄 양동근 등장…차태훈 아버지, 왜 지금 나타났나 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tVWExbEFxVXotc2hlZzQwRWRBRWtGelFISlhhbmlvMzNKRFZOTVJCVkpMMmZRT2FXQXNPeVZ1T2c3SkVZaUt2R0JsM0NIV3lMcEFCV2pB?oc=5
@@ -30,6 +38,7 @@
 - 스테파니, 23세 연상 브래디 앤더슨과 6년 열애 공개 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XZ1EwWjVHMnljaFBDeVI5MUpqcXRLVm9zM1NWejYydXFoU0xhbTMwYmVlS21JYWlBWFRPeEw5dHVhTWRkeHVlazU3TQ?oc=5
 - 2026 SBS 연기대상 대상 후보 4인 공개! 소지섭 27.1% 시청률 앞세워 김지원·장나라·임지연과 격돌 (VOCO News) https://news.google.com/rss/articles/CBMie0FVX3lxTFAwOGNHSm80cjRJZTZ5VTBXMkdFaDJhLVI2WlJUSHhacUxmMXJhM054RGlGY1AwWXpYVWF5UjZUVmZZTG1HNWtab1hURVl4NGtQS2hjQm5ocDlpaC14Qjdfd2FnQTFleXFWUy1WX2VSX1kxQmd4Uk5QRWRXZw?oc=5
 - 이현이 "송해나·백지훈 열애 의심…'골때녀' 동반 지각→머리 젖어있어" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fTHpFTElZNkhjSi1RcVVqUnczUTRIYmV5TE9vZ1hxVVAyZFJ6SERHNkF5T0wzSm1oWk9xX3BuTjNWOGdhLVcwejNxQW9fMXVQdTlYWHNDUmZjcE5MNVo3MQ?oc=5
+- 핑클, 세월도 비껴간 상큼함..'WHITE' 챌린지 "진짜 주인들 등장" (스포탈코리아) https://news.google.com/rss/articles/CBMiggFBVV95cUxPbDJ6QXFHamhMSE9YNUxJRDZ6d2VWMVpzcDY1VFlPV3hvOFdsVlFNRkIzaFlrd2Fmb0V3RHllODd0TDB1bGNhYXcyYjNROEwxTmdtbXd4Y1RvYW9HM2FFYXB5TmItdEZ1bmNFV0dJd1dRT2N3Z213T29sTm1ZWjhZWVBn?oc=5
 - “남의 집에 살며 연애를?”…中 사로잡은 한국 남녀 ‘집 바꾸기’ 예능 [월드픽] (서울신문) https://news.google.com/rss/articles/CBMid0FVX3lxTE0tVlBhU0lHTXZ6czJSNktMcXNEQVBNNldEdGtRSmFhaG9fVThLXzNHY28zNThrVDVqRHBLVHpLNXlja0hsN0JPN2NxRUx0X3dYcnpyRjVHV01XVWdKcEpRYkUyeWpVaXVBVDczSEtWV3VNRVJ6ZlBv?oc=5
 - 허경환, 결혼·혼전임신 발표..4개월 전 이민정의 결혼식 축가 약속 화제 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wX0ZZNW9HX3JhaFppakdkczFUbVhHSDlxeFhUNkpOQmU0aUxrVU1JVjIzV2tMU0F5cXBmRzhzZ1BYWVFGbmlyQnd6Yw?oc=5
 - 정은지(JeongEunji), '드라마 속 드라마의 인연? 반가운 미소' [영상] (스타뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE5JUDZzc1pkRHNlNjRMT1hIbW1QV1hwX1plZll6SkpsWFgtVXNaSzVYd2JSVHh3cWhBWWNWNkN1czdZaUFkc1pIWU9hRm5nbU1LZXUtb3FVUzZ2M293ZE9BLVZRY0lrLWV0aXgzdGxGRDFndm5P?oc=5
@@ -38,18 +47,9 @@
 - 볼보 XC90·EX30 크로스컨트리, 드라마 ‘굿파트너 2’에서 만난다[재율 아빠 수입차 업계 소식] : 네이버 블로그 (Naver Blog) https://news.google.com/rss/articles/CBMiekFVX3lxTE1udFREX2MzcnBNc3N0RlpNclFDbWY1WEI2TDJ2Sm5mZ0ZXa0RQd3lXcEE1YjFEZUs0QWdJRGNRYXhTbXdBMURWdXNsZ3J6YzVkcFlsdnFIbmdMWE4xWTVjWllOSTZ1S3VPUVd2QUs5NzFGckdPQVRKNGhR?oc=5
 - 고소현, 열애 깜짝 발표 "남자친구가 예능 출연 응원해줘"('짠한형') (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE1sZzFNSVJsLXFUSU9KN2J0TEhfbHBYNzR0cGRwZ0R1c0N5RGZfVWhlS1B6Vm1iYmpsdWE4dVR1dDFTYUNTU1BsUEh0Q3RIUGFxbkxVVFIwVjlRWXhiR1IzUmZuX1dleU1wQzFFMWotTk8?oc=5
 - [포토] 최예나, 유정연 캐치캐치 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDR1gzQXhFclQyem5Hd25kN19BTFhuaTExYjA0Sk5IQldYc3FrcXJhYmF2WGpVYzRNX3VjNUUxSzAxSzdIU1pnWWY2MWRCWjVKbTBXNXo1T0d4MU1vTFhOdw?oc=5
-- ‘총각은 이자~뿌세요’ 허경환, 아빠 된다…“비연예인과 결혼” (한겨레) https://news.google.com/rss/articles/CBMickFVX3lxTE5xc0RacVAzazhleFdLNW55ZXprbXdPYl9Wd2JROWllaURWN0ZqeURDMmN2RjlzYzF4NDRwb29zWjE3RnJGT201cnhfTW82TnpGZzBMSkp6WG4xazFQVERmeVhwN0VHM3I2a1VQcXV0eEIzdw?oc=5
 - 이현이, 송해나-백지훈 열애 의심 "'골때녀' 당시 동반 지각..머리 젖어있어"('짠한형') (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE5JdWlkTU5BS2lvdHdXU3BOV2VocWJZeW9qZ01RczZqRGdGdUk2WnNSNDIyemE1YW5adl9mMjRWbVE0WjlWQWRsTEpqOWwtejlOemVIMnFLcjhTdkpBSXlPdUotNHQyY3lIOVgyNVFwU0Q?oc=5
 - 10년째 두드러기에 목 디스크까지…미소 되찾은 한승연 (스포탈코리아) https://news.google.com/rss/articles/CBMiggFBVV95cUxOZFhqbi1FRzhsbGc1RWdFYkl5cE9FREp3T1IzZTJTN3pGRWE2UnN3SUpUdW1sUFJadnhxZFVzd3g4cnNJc2lJSlpvZngtcVFGcVFBM2I4WmdpbHN2aUNRWlQ2NkYxcEZRZFBZMHpCdDhER0dGakdVQzJja2gzQjVpUFd3?oc=5
 - ‘런닝맨’ 김동준, 등촌동 마지막 녹화서 털어놨다…“쪽지 많이 받았는데” 광희는 지켜봤다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pQmdHMkQ2TGRTUFlvcVJ0Q2NaTHhYdEMzZ1BzbXJNSUkyYlFUakxSYUV5RVpWWDNzNU9CUTJXMEhZc1pDVjVGcUhEeEQtU0c0cWJkcEZR?oc=5
 - 이현이, '골때녀' 송해나·백지훈 열애 의심 "둘 다 머리 젖어 있어"[짠한형] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1NUFdCT3pabFo1TV9QLWo1VUhsRkdOZjBJNXRpMzBQQVlPZlY3TTJ0WU1zMVFrTDVzN0FCYlNzVzRRTkpFbDY1QXBVSnVfenIwa3pJeDNvMC00TDYtWE52VW1aYTFwSmQyR0RUekg3X0ZxNHM?oc=5
 - '결혼·임신 발표' 허경환, 남창희에 “육아한다고 고생” 착각하더니..하루만 예비아빠 됐다 [핫피플] (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qWkI2TnlYWDF6clhSWEl4WW1HdmVZYkZMTm5pX3dBbGRCUkV0V1lsVHZSNEZxT1dFT2tvSW1vZU9KOEJJQlNoVzFZOVNpU1VMdWNWSg?oc=5
 - '은퇴 스타들 예능행' FA만 올려주지 말고 코치들한테도 '균형' 맞춰라 [김인식의 한마디] (머니투데이) https://news.google.com/rss/articles/CBMiakFVX3lxTE1rbUNCQlFpZFBPTVVyZi1FQ3d4dTZ1UFYyUzFlMjhtb08xOGNubFpVeXEyQ1QtTFhTNmVhSHUxQzQzdEFQOWJiY0djSG9HM2VWUkVhMHJWcmdIM0dhdUlnenpCbTJJdXlJVkHSAW9BVV95cUxOTWdkZmJsYWhURmJHUmxLUFZrU2lTU01OSnIzMVM3cVB3NWRCWGs3eXFBaDhuQmIwcjNRbDVHQW5nRktZY3R1QmlNbEV6bm1jM0VmNXE5b0lVaERqRWktQUNEQWRxMWdmVldkUE53dlU?oc=5
-- 뮤직앤뉴, 2027년 라인업 공개…김건모 새 EP부터 DOC, BMK, 영화 ‘고딩형사’ 드라마 ‘골드 디거’ OST까지 (뉴스인) https://news.google.com/rss/articles/CBMia0FVX3lxTE1Xek1aV251NmtKMEVOd1Z2WXRLNHVNVTZwMXlCYzZBZzdrZE9Ic00zNHN3Q3dTcW1oLUtGVkJHeUFPSF9jYlVtMGxBZTFpX3pMSjgydUZZU2w5dU92OHJjVnVLdmdXaG11Z0Z3?oc=5
-- "나만 몰랐어?" 허경환 결혼+임신 측근 다 알았다?..알고보니 '떡밥' 한 가득 [핫피플] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxPYWV6bGoxQ2RjYV8zRndqNy1DT1BfV0J3MVQ3RXZXbmZlc2U4TlhxeWppSHVpT0hiNEtvZlc4LW5acGU1WXZRb3NlVU5NczNLS0ZzVzl3TVp1a19GdWh3N0NYSkJQR0d1VmdhSDg0WU9ZZTlrZ3NBOFNTdWFrS1ZTU19TU1BKNXFpaTlPeUNDUQ?oc=5
-- 비웃던 이승엽 성수동 빌딩…293억→1100억 추산 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE9fZ1d0T01YVW5RMExBbHVPOC1rZVBDcU13cGpCaFd5VXNCNUZ4aGV5a3Z1WGF5d1ZTUDZLeHhtUXFtUzh4NkJqODhMZC1LelpRSmpuX0RtWHlFamVHRlA1SUE2S2F2ZGp5UWc?oc=5
-- 장도연은 알고 있었나…허경환 ‘혼전임신 발표’ 한달 전부터 “조만간 갈 것” (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE82elFOWlRkQi16N2NoYUl1MkdtWnpyZEJ3RnRqbm9ZR2dId3ZZUERJRi1xNWNUZFNYWEdXekRXRTRZeUZ3a1NvekoxYUpNXy04SmZ6OWtwd2VhRFVHelBQTkRZTQ?oc=5
-- [포토] 정상훈, 유쾌한 포토타임 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CNnpzd2hDSVJHazRVZGhCakVZeWVXVzRmS3VEMnc1RHgxcDVKTkR2Q2VLVFFZYnRIdDRiUHZVTjJkMTI5N3BFa3ZPSkQ5bHJXZERKamc1NHRTTUk?oc=5
-- 며느리가 시아버지 이끌고 간 곳이 이혼 전문 로펌? (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFBsNjJ5VUpaa3JUREZkSWQ0Z1JaREE2ampvUWRBNVZMS3ZqNS1xZkU3RlVIOVFlQ21DcHJzOEQyWVEwQURyc05yQzRsSkxOSjYxR1BCU19Zc3lKcGNWVk4weHNtTFk2cDNuSWJOSzdB?oc=5
-- '기프트'→'문무' 자체 최고…주말 드라마 시청률 순위 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFBuVFdwSWg4Qll6VEJDNm54WmM5a3pwWlZKUFBQdG9NWk5QUGhQcWphTHBFMUpyLUVMTjZXQTNLTUJQQXJWekthVFZOZS1GVjNZcVozVk9ETk1oNExzVUFmaDY2bnZwaWlHcW9QbnF0UWpCdw?oc=5
-- '혼전임신' 허경환, '놀뭐'서 소감 밝힐까...24일 결혼 발표 후 첫 녹화 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxORDFDbk9sUXdiU1Y3NmpjM2FkWjZvRTAzMnVyckpfRE1jaERBSkdwdFhoOWUwTXpaMTdVVEhrYXBWNUU4MnNZUWZTU3JhREt0ZDVjNVY1SjJndl9UWmMtVm5Wb0U3RXA3VG5GNjgzM3NMeHV5OFJQa2ZYQTF1RTdTR0kzVm8?oc=5

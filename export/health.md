@@ -1,23 +1,32 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-21 22:10 (한국 시간)
+갱신: 2026-12-21 23:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 40건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **독감** (질환·증상, 기사 12건)
 - **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 에 좋은
+- **당뇨** (질환·증상, 기사 11건)
 - **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
-- **당뇨** (질환·증상, 기사 10건)
+- **다이어트** (운동·생활, 기사 10건) · 많이 다룬 방향: 부작용, 먹는 법, 효능
 - **감기** (질환·증상, 기사 9건)
-- **다이어트** (운동·생활, 기사 9건) · 많이 다룬 방향: 먹는 법, 효능
 - **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 - **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
 - **단백질** (영양제, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용
-- **대장암** (질환·증상, 기사 3건)
 - **두통** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 먹는 법
 - **수면** (운동·생활, 기사 3건) · 많이 다룬 방향: 부작용, 먹는 법
 - **커피** (식품·제철, 기사 3건) · 많이 다룬 방향: 먹는 법, 부작용
+- **대장암** (질환·증상, 기사 2건)
 - **면역력** (질환·증상, 기사 2건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- 안동시보건소 물리치료실 폐지 추진…“하루 1명, 무료 재활로 전환” (yeongnam.com) https://www.yeongnam.com/web/view.php?key=20261221021277789
+- 아침 사과는 금, 밤 사과는 독?⋯먹는 시간보다 ‘이것’ 더 중요 (kormedi.com) https://kormedi.com/?p=2927882
+- JW중외제약, 2주 1회 GLP-1 '보팡글루타이드' 당뇨 임상 3상 승인 (insidevina.com) https://www.insidevina.com/news/articleView.html?idxno=44804
+- “빨리 뺄수록 근육 더 빠진다” 초저열량 다이어트 주의 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/21/2026122102217.html
+- 영양꾸러미 배달 간 박완수 경남지사 "따뜻하고 행복한 겨울 보내길" (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122122281706632
+- 남자 몸이 진짜 좋은지 알려면, 어깨가 아니라 ‘이 부위’ 보면 된다 (gqkorea.co.kr) https://www.gqkorea.co.kr/2026/12/21/%eb%82%a8%ec%9e%90-%eb%aa%b8%ec%9d%b4-%ec%a7%84%ec%a7%9c-%ec%a2%8b%ec%9d%80%ec%a7%80-%ec%95%8c%eb%a0%a4%eb%a9%b4-%ec%96%b4%ea%b9%a8%ea%b0%80-%ec%95%84%eb%8b%88%eb%9d%bc-%ec%9d%b4-%eb%b6%80%ec%9c%84/?utm_source=naver&utm_medium=partnership
+- 살찌는 것도 암에 걸리는 것도 ‘유전자 빨’?…의학이 밝혀낸 진실은 (weekly.khan.co.kr) https://weekly.khan.co.kr/article/202612212252001
+- [건강칼럼] 열 내리고 콧물 멎었는데, 우리 아이 기침은 왜 안 멈출까 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=634120
+- 근골격계 넘어 재생의학으로…충격파 치료의 확장 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424760
 - “매일 챙겼는데” 영양제 먹고 손발 ‘저릿’⋯비타민 과다 복용 신호... (kormedi.com) https://kormedi.com/?p=2928628
 - 경기도, 겨울철 한랭질환·빙판길 사고 ‘기후보험’ 보장 (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=2026122115425032515f69d33b22_29
 - 남부발전, 안동 취약계층에 온열매트·종합 영양제 등 다각적 지원 (e-platform.net) http://www.e-platform.net/news/articleView.html?idxno=108114
@@ -39,12 +48,3 @@
 - 당뇨병으로 느려진 위 운동 …감각신경 활성화로 개선 가능성 열어 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103006
 - "하루 8시간 자도 안심 못 한다?"… 심장 건강 에 중요한 두 가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71626
 - 전남광주 영하권 추위에 독감 환자 ↑ (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6625221?utm_source=naver&utm_medium=article&utm_campaign=20261221195841
-- 돈 주고도 못 맞는 독감 백신… 무료접종 14세 확대에 ‘수급난’ (kyeongin.com) https://www.kyeongin.com/article/1777286
-- ‘37kg 감량’ 풍자, 잇몸 치료 끝났다..바로 술 먹방 “ 혈당 스파이크로... (osen.co.kr) http://www.osen.co.kr/article/G1112925866
-- [사설]노쇠 전단계 노인 건강 대응전략 있어야 (gnnews.co.kr) https://www.gnnews.co.kr/news/articleView.html?idxno=652057
-- '우리동네 건강왕' 필수 미네랄 마그네슘, 부족하면 근육 경련·부정맥... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854036
-- 中 우루무치서 메르스 3명 발생·1명 사망…질병청 “국내 위험도 낮음... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979108
-- 김경우 서울시의원 발의 구강건강·공공심야약국 조례안 2건 본회의 통... (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1110486
-- 춘천경찰, 정신 질환 치료·위기가정 지원…첫 대상자 2명 선정 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6625208?utm_source=naver&utm_medium=article&utm_campaign=20261221192441
-- 매일 죽어라 운동했는데 얼굴이 왜 늙지?…근육이 내보낸 '이것' 때문 [... (imaeil.com) https://www.imaeil.com/page/view/2026121812485216575
-- [제9회 대한민국 강소기업 대상] 동은 36년 식품 원료 기술…고객 맞춤 ... (smedaily.co.kr) http://www.smedaily.co.kr/news/articleView.html?idxno=367802

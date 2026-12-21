@@ -1,14 +1,26 @@
 {
- "updated": "2026-12-21T22:10:55.922233+09:00",
+ "updated": "2026-12-21T23:10:48.247955+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 123,
+   "count": 122,
    "angles": [
     "추천"
    ],
    "items": [
+    {
+     "title": "창원 동읍농협, 사랑의 김장 나눔 실천",
+     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=601417",
+     "t": "2026-12-21T22:18:00+09:00",
+     "by": "gnmaeil.com"
+    },
+    {
+     "title": "신천지 마산봉사단, 보훈단체 김장 전달",
+     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=601420",
+     "t": "2026-12-21T22:18:00+09:00",
+     "by": "gnmaeil.com"
+    },
     {
      "title": "평화발레오·대구적십자사, 김장 나눔 봉사활동",
      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569099",
@@ -26,18 +38,6 @@
      "link": "http://www.breaknews.com/1262488",
      "t": "2026-12-21T20:40:00+09:00",
      "by": "breaknews.com"
-    },
-    {
-     "title": "원광대병원·원누리후원회, 익산에 김장 김치 기탁",
-     "link": "https://sjbnews.com/news/news.php?number=896065",
-     "t": "2026-12-21T18:28:00+09:00",
-     "by": "sjbnews.com"
-    },
-    {
-     "title": "아너스클럽 제2회 김장 체험· 나눔 페스티벌",
-     "link": "https://sjbnews.com/news/news.php?number=896021",
-     "t": "2026-12-21T18:27:00+09:00",
-     "by": "sjbnews.com"
     }
    ]
   },
@@ -721,20 +721,6 @@
    ]
   },
   {
-   "name": "섬유유연제",
-   "kind": "청소·세탁",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "세탁 후 섬유유연제 남으면 투입구 캡부터 청소",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=425121",
-     "t": "2026-12-18T23:08:00+09:00",
-     "by": "vegannews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "에너지바우처",
    "kind": "생활비·절약",
    "count": 1,
@@ -759,6 +745,22 @@
      "link": "https://www.insight.co.kr/news/586938",
      "t": "2026-12-21T15:34:00+09:00",
      "by": "insight.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "장보기",
+   "kind": "생활비·절약",
+   "count": 1,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "우리카드, 커피·장보기·출퇴근에 캐시백… 생활비 아끼는 체크카드",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142758",
+     "t": "2026-12-21T15:12:00+09:00",
+     "by": "e-science.co.kr"
     }
    ]
   }

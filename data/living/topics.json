@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:10:43.810216+09:00",
+ "updated": "2026-12-22T07:08:39.743738+09:00",
  "topics": [
   {
    "name": "김장",
@@ -84,7 +84,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 60,
+   "count": 56,
    "angles": [
     "절약"
    ],
@@ -279,73 +279,6 @@
    ]
   },
   {
-   "name": "난방비",
-   "kind": "생활비·절약",
-   "count": 4,
-   "angles": [
-    "절약",
-    "추천"
-   ],
-   "items": [
-    {
-     "title": "4개에 단돈 1000원인데…난방비 확 줄이는 다이소 '꿀템' 정체",
-     "link": "https://www.wikitree.co.kr/articles/1184818",
-     "t": "2026-12-20T16:52:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "뽁뽁이는 창문에 '이렇게' 붙여야 되네요…난방비 아끼려면 알아두세요...",
-     "link": "https://www.wikitree.co.kr/articles/1183487",
-     "t": "2026-12-19T21:14:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "보일러 온도 올리기 전에 ‘이 버튼’ 누르세요… 난방비 금액이 달라집...",
-     "link": "https://www.wikitree.co.kr/articles/1183839",
-     "t": "2026-12-19T17:00:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "‘난방비 폭탄’ 피하려 추위를 견딘다?···따숩게 살면서 돈도 아끼...",
-     "link": "https://www.khan.co.kr/article/202612190700001",
-     "t": "2026-12-19T07:00:00+09:00",
-     "by": "khan.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "보일러",
-   "kind": "계절 살림",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "가스 없어도 집이 따뜻해진다고?... 경동나비엔이 만드는 미래형 보일러",
-     "link": "https://www.insight.co.kr/news/586687",
-     "t": "2026-12-20T08:04:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "보일러 온도 올리기 전에 ‘이 버튼’ 누르세요… 난방비 금액이 달라집...",
-     "link": "https://www.wikitree.co.kr/articles/1183839",
-     "t": "2026-12-19T17:00:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "겨울철 보일러 ‘몇 도’로 맞춰야 난방 비 아낄까",
-     "link": "https://www.khan.co.kr/article/202612190700001",
-     "t": "2026-12-19T07:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "외출할 땐 끌까, 낮출까··· 겨울철 보일러 ‘몇 도’로 맞춰야 난방 비...",
-     "link": "https://www.khan.co.kr/article/202612190700001",
-     "t": "2026-12-19T07:00:00+09:00",
-     "by": "khan.co.kr"
-    }
-   ]
-  },
-  {
    "name": "생활비",
    "kind": "생활비·절약",
    "count": 4,
@@ -403,6 +336,35 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787131",
      "t": "2026-12-19T13:52:00+09:00",
      "by": "gukjenews.com"
+    }
+   ]
+  },
+  {
+   "name": "난방비",
+   "kind": "생활비·절약",
+   "count": 3,
+   "angles": [
+    "절약",
+    "추천"
+   ],
+   "items": [
+    {
+     "title": "4개에 단돈 1000원인데…난방비 확 줄이는 다이소 '꿀템' 정체",
+     "link": "https://www.wikitree.co.kr/articles/1184818",
+     "t": "2026-12-20T16:52:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "뽁뽁이는 창문에 '이렇게' 붙여야 되네요…난방비 아끼려면 알아두세요...",
+     "link": "https://www.wikitree.co.kr/articles/1183487",
+     "t": "2026-12-19T21:14:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "보일러 온도 올리기 전에 ‘이 버튼’ 누르세요… 난방비 금액이 달라집...",
+     "link": "https://www.wikitree.co.kr/articles/1183839",
+     "t": "2026-12-19T17:00:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -530,6 +492,26 @@
      "link": "https://www.dongascience.com/news/view/81430",
      "t": "2026-12-19T08:01:00+09:00",
      "by": "dongascience.com"
+    }
+   ]
+  },
+  {
+   "name": "보일러",
+   "kind": "계절 살림",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "가스 없어도 집이 따뜻해진다고?... 경동나비엔이 만드는 미래형 보일러",
+     "link": "https://www.insight.co.kr/news/586687",
+     "t": "2026-12-20T08:04:00+09:00",
+     "by": "insight.co.kr"
+    },
+    {
+     "title": "보일러 온도 올리기 전에 ‘이 버튼’ 누르세요… 난방비 금액이 달라집...",
+     "link": "https://www.wikitree.co.kr/articles/1183839",
+     "t": "2026-12-19T17:00:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },

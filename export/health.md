@@ -1,24 +1,40 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-22 06:10 (한국 시간)
+갱신: 2026-12-22 07:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 41건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
-- **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 에 좋은
-- **독감** (질환·증상, 기사 14건) · 많이 다룬 방향: 에 좋은
+- **혈당** (질환·증상, 기사 42건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
+- **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 에 좋은
+- **독감** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은
+- **당뇨** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 에 좋은
 - **고혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용
-- **당뇨** (질환·증상, 기사 11건)
+- **감기** (질환·증상, 기사 10건)
 - **다이어트** (운동·생활, 기사 10건) · 많이 다룬 방향: 부작용, 먹는 법, 효능
-- **감기** (질환·증상, 기사 9건)
 - **치매** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 부작용
-- **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
+- **걷기** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능
 - **단백질** (영양제, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용
+- **염증** (질환·증상, 기사 4건)
 - **두통** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 먹는 법
 - **수면** (운동·생활, 기사 3건) · 많이 다룬 방향: 부작용, 먹는 법
-- **염증** (질환·증상, 기사 3건)
 - **유산균** (영양제, 기사 3건)
 - **커피** (식품·제철, 기사 3건) · 많이 다룬 방향: 먹는 법, 부작용
 
 ## 최근 24시간 건강 소식
+- [명약 인사이드][퍼고베리스②]난임 치료에 정답은 없다…'개별화 난소... (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=71023
+- “열량 걱정에 멀리했는데”⋯당뇨 위험 낮추고 장까지 지키는 ‘이 간... (kormedi.com) https://kormedi.com/?p=2928653
+- [비바100] ‘얼죽숏’ 패션에 허리는 비명⋯숏패딩 건강하게 입는법 (viva100.com) https://www.viva100.com/article/20261219500004
+- 푹 못 자고 중간중간 깨는 사람, 혈당 ·기분·통증 ‘3가지 문제’ 생긴... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/21/2026122102500.html
+- “우리 아이, 학교 갈 준비됐나요?”⋯입학 전 건강 체크리스트 8가지 (kormedi.com) https://kormedi.com/?p=2927923
+- 감기 호전되다 다시 열 나고 기침…이차적 세균성 폐렴 ‘의심’ (busan.com) https://www.busan.com/view/busan/view.php?code=2026122117521771644
+- "온몸에 전선이 주렁주렁"…이젠 패치 3개로 수면검사 끝낸다 (mt.co.kr) https://www.mt.co.kr/future/2026/12/22/2026120809075350021
+- "비만치료제가 지구도 살린다?"… 식습관 따라 온실가스 배출량 크게 줄... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71711
+- 식후 15분, 숲길 걷기의 효능 [한의사 박호연의 산행 처방] (san.chosun.com) http://san.chosun.com/news/articleView.html?idxno=26340
+- 계단 좀만 올라도 숨차다면? 심폐 기능 키우는 운동 부터 (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34351
+- "간암, 암 정책 우선순위로"…간암학회, 국제사회 대응 촉구 동참 (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045680
+- 판피린, 동아제약의 기술력으로 염증 감기까지 잡았다 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=260049
+- 애브비, 中 레이노벤트와 비만 치료제 라이선스 계약 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=260078
+- 화이자 아브리스보, 요양시설 입소 고령자에도 2년간 RSV 예방 효과 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=260075
+- JW중외제약, '보팡글루타이드' 2형 당뇨병 국내 3상 IND 승인 획득 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156031
 - AI백신·치료제 개발…감염병 대응체계 강화 (dailymedi.com) https://www.dailymedi.com/news/news_view.php?wr_id=943931
+- [정신건강] "체중은 줄었는데, 마음은 어떠십니까" (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81025
 - 철원은 '경기 의료권'이라는데…강원서 치료받는 '울진·영덕·제천' 주... (news1.kr) https://www.news1.kr/local/kangwon/6394265
 - 강한 멘털보다 건강한 멘털이 먼저다 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612220605006?pt=nv
 - 국내 노안 치료제 경쟁 불붙는다 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019452
@@ -32,19 +48,3 @@
 - 백신·치료제 신속개발 추진하고 기술주권 확보…AI로 감염병 대응 혁신 (newspim.com) https://www.newspim.com/news/view/20261221001100
 - 일은 여성에게 위험하다? (readersnews.com) https://www.readersnews.com/news/articleView.html?idxno=200988
 - "100일 백신·200일 치료제 신속개발 체계 구축" (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122118504418088
-- "위암 재발 위험, 수술 전부터 낮추는 치료 전략 필요" (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416597
-- 엑스코프리, 뇌전증 치료의 새로운 가능성 열어 (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416623
-- "고위험군 목표혈압 도달률 35%, 난치성 고혈압 원인 평가해 치료해야" (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416531
-- [송년특집] 2026 진료지침 개정···치료 기준 세분화·맞춤치료 강화 ... (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416527
-- 영양제 먹으면 '삶의 질' 높았지만…'이것' 고려하자 연관성 사라져 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551798
-- 고혈압 치료, 혈압 수치 넘어 '심혈관 위험도·동반 질환 ' 맞춤형으로 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551796
-- 몬테루카스트, 미취학 아동 수면장애 위험 40%↑…어릴수록 위험 커 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551795
-- GC녹십자, 희귀질환ㆍ차세대 백신 등 고부가 약물로 R&D 집중 (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=145812
-- LG생건 ‘유산균 엑소좀’, 노화 세포 되돌린다 (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/22/20261222023002?wlog_tag3=naver
-- 건강정보, '검증엔 한계·고지는 반짝'…심의 사례로 드러난 방송사의 ... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6625039?utm_source=naver&utm_medium=article&utm_campaign=20261222050046
-- “살던 곳에서 건강한 노후”…농촌 ‘1차 의료’ 강화해야, 해법은? (nongmin.com) https://www.nongmin.com/article/20261221500623
-- ‘무릎’ 시큰거리면 물리치료?…‘비약물’ 뜻밖의 효과 1위는 (nongmin.com) https://www.nongmin.com/article/20261221500149
-- “염증 삭제 음식”… ‘이 주스’ 매일 250mL 마시니, 산화 스트레스 줄... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/21/2026122102047.html
-- 사기꾼이지만 좋은 엄마… 한 사람의 모든 것을 보는 건 가능할까 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122023260001665?did=NA
-- “ 혈당 급등도 막아줘”… 김경호가 집에서 하는 ‘하체 운동’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/21/2026122102414.html
-- “나를 살찌운 음식 ” 오은영, 19kg 빼면서 가장 먼저 끊은 것… 뭘까? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/21/2026122102319.html

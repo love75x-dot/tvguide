@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-22T06:10:43.810216+09:00",
+ "updated": "2026-12-22T07:08:39.743738+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 41,
+   "count": 42,
    "angles": [
     "먹는 법",
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "푹 못 자고 중간중간 깨는 사람, 혈당 ·기분·통증 ‘3가지 문제’ 생긴...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/21/2026122102500.html",
+     "t": "2026-12-22T07:01:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "“ 혈당 급등도 막아줘”… 김경호가 집에서 하는 ‘하체 운동’",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/21/2026122102414.html",
@@ -34,19 +40,13 @@
      "link": "http://www.osen.co.kr/article/G1112925866",
      "t": "2026-12-21T19:48:00+09:00",
      "by": "osen.co.kr"
-    },
-    {
-     "title": "“100번 재면 40번 틀리기도”… 혈당 측정기 4개사 제품 회수",
-     "link": "https://www.joongang.co.kr/article/25489501",
-     "t": "2026-12-21T17:30:00+09:00",
-     "by": "joongang.co.kr"
     }
    ]
   },
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 16,
+   "count": 15,
    "angles": [
     "부작용",
     "에 좋은"
@@ -87,7 +87,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 14,
+   "count": 13,
    "angles": [
     "에 좋은"
    ],
@@ -121,6 +121,47 @@
      "link": "https://www.nocutnews.co.kr/news/6625221?utm_source=naver&utm_medium=article&utm_campaign=20261221195841",
      "t": "2026-12-21T19:59:00+09:00",
      "by": "nocutnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 12,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "“열량 걱정에 멀리했는데”⋯당뇨 위험 낮추고 장까지 지키는 ‘이 간...",
+     "link": "https://kormedi.com/?p=2928653",
+     "t": "2026-12-22T07:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "JW중외제약, 2주 1회 GLP-1 '보팡글루타이드' 당뇨 임상 3상 승인",
+     "link": "https://www.insidevina.com/news/articleView.html?idxno=44804",
+     "t": "2026-12-21T23:02:00+09:00",
+     "by": "insidevina.com"
+    },
+    {
+     "title": "JW중외제약 보팡글루타이드 당뇨 3상 승인",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49869",
+     "t": "2026-12-21T20:38:00+09:00",
+     "by": "newstopkorea.com"
+    },
+    {
+     "title": "JW중외제약, '2주 1회' 당뇨 신약 국내 3상 승인…2027년 임상 착수",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231493",
+     "t": "2026-12-21T17:52:00+09:00",
+     "by": "youthdaily.co.kr"
+    },
+    {
+     "title": "'기적의 비만약' 등장에…당뇨 첫 치료제도 바꼈다",
+     "link": "https://www.hankyung.com/article/2026122136071",
+     "t": "2026-12-21T17:33:00+09:00",
+     "by": "hankyung.com"
     }
    ]
   },
@@ -165,40 +206,40 @@
    ]
   },
   {
-   "name": "당뇨",
+   "name": "감기",
    "kind": "질환·증상",
-   "count": 11,
+   "count": 10,
    "angles": [],
    "items": [
     {
-     "title": "JW중외제약, 2주 1회 GLP-1 '보팡글루타이드' 당뇨 임상 3상 승인",
-     "link": "https://www.insidevina.com/news/articleView.html?idxno=44804",
-     "t": "2026-12-21T23:02:00+09:00",
-     "by": "insidevina.com"
+     "title": "감기 호전되다 다시 열 나고 기침…이차적 세균성 폐렴 ‘의심’",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026122117521771644",
+     "t": "2026-12-22T07:00:00+09:00",
+     "by": "busan.com"
     },
     {
-     "title": "JW중외제약 보팡글루타이드 당뇨 3상 승인",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/49869",
-     "t": "2026-12-21T20:38:00+09:00",
-     "by": "newstopkorea.com"
+     "title": "[슬미로운 치아백서] 널뛰는 겨울 기온, 감기 시럽과 비타민제로 치아가...",
+     "link": "https://www.ajunews.com/view/20261221175925278",
+     "t": "2026-12-21T18:04:00+09:00",
+     "by": "ajunews.com"
     },
     {
-     "title": "JW중외제약, '2주 1회' 당뇨 신약 국내 3상 승인…2027년 임상 착수",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231493",
-     "t": "2026-12-21T17:52:00+09:00",
-     "by": "youthdaily.co.kr"
+     "title": "SK바이오사이언스, 영아 감기 ·폐렴 막는 항체약 글로벌 임상 돌입",
+     "link": "https://economist.co.kr/article/view/ecn202612210038",
+     "t": "2026-12-21T16:48:00+09:00",
+     "by": "economist.co.kr"
     },
     {
-     "title": "'기적의 비만약' 등장에…당뇨 첫 치료제도 바꼈다",
-     "link": "https://www.hankyung.com/article/2026122136071",
-     "t": "2026-12-21T17:33:00+09:00",
-     "by": "hankyung.com"
+     "title": "머리 젖은 채 나가면 감기 걸릴까? 바이러스 없으면 '찬바람'만으론 안...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853888",
+     "t": "2026-12-21T11:50:00+09:00",
+     "by": "jemin.com"
     },
     {
-     "title": "'기적의 비만약' 등장에…1순위 당뇨 치료제도 교체",
-     "link": "https://www.hankyung.com/article/2026122136071",
-     "t": "2026-12-21T17:33:00+09:00",
-     "by": "hankyung.com"
+     "title": "“감기 독감엔 비타민 C 한 움큼?”⋯고용량 메가도스, 신장엔 ‘독’?",
+     "link": "https://kormedi.com/?p=2927503",
+     "t": "2026-12-20T22:02:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -241,44 +282,6 @@
      "link": "https://www.fnnews.com/news/202612211039428656",
      "t": "2026-12-21T14:01:00+09:00",
      "by": "fnnews.com"
-    }
-   ]
-  },
-  {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [],
-   "items": [
-    {
-     "title": "[슬미로운 치아백서] 널뛰는 겨울 기온, 감기 시럽과 비타민제로 치아가...",
-     "link": "https://www.ajunews.com/view/20261221175925278",
-     "t": "2026-12-21T18:04:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "SK바이오사이언스, 영아 감기 ·폐렴 막는 항체약 글로벌 임상 돌입",
-     "link": "https://economist.co.kr/article/view/ecn202612210038",
-     "t": "2026-12-21T16:48:00+09:00",
-     "by": "economist.co.kr"
-    },
-    {
-     "title": "머리 젖은 채 나가면 감기 걸릴까? 바이러스 없으면 '찬바람'만으론 안...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853888",
-     "t": "2026-12-21T11:50:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "“감기 독감엔 비타민 C 한 움큼?”⋯고용량 메가도스, 신장엔 ‘독’?",
-     "link": "https://kormedi.com/?p=2927503",
-     "t": "2026-12-20T22:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "감기 는 나았는데 멈추지 않는 아이 기침…4주 넘으면 원인 찾아야",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91860",
-     "t": "2026-12-19T23:32:00+09:00",
-     "by": "industrynews.co.kr"
     }
    ]
   },
@@ -326,11 +329,17 @@
   {
    "name": "걷기",
    "kind": "운동·생활",
-   "count": 6,
+   "count": 7,
    "angles": [
     "효능"
    ],
    "items": [
+    {
+     "title": "식후 15분, 숲길 걷기의 효능 [한의사 박호연의 산행 처방]",
+     "link": "http://san.chosun.com/news/articleView.html?idxno=26340",
+     "t": "2026-12-22T06:55:00+09:00",
+     "by": "san.chosun.com"
+    },
     {
      "title": "집 안에서 ‘이렇게’ 움직였더니… 걷기, 근력 운동 효과가?",
      "link": "https://kormedi.com/?p=2928305",
@@ -354,12 +363,6 @@
      "link": "https://view.asiae.co.kr/article/2026122010094107525",
      "t": "2026-12-20T11:15:00+09:00",
      "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "걷기 vs 달리기, 체중 감량에 더 효과 적인 운동은?",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71600",
-     "t": "2026-12-20T11:00:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -401,6 +404,38 @@
      "link": "https://kormedi.com/?p=2927866",
      "t": "2026-12-19T18:02:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "판피린, 동아제약의 기술력으로 염증 감기까지 잡았다",
+     "link": "http://www.newsmp.com/news/articleView.html?idxno=260049",
+     "t": "2026-12-22T06:36:00+09:00",
+     "by": "newsmp.com"
+    },
+    {
+     "title": "“염증 삭제 음식”… ‘이 주스’ 매일 250mL 마시니, 산화 스트레스 줄...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/21/2026122102047.html",
+     "t": "2026-12-22T04:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "몸속 염증, 알츠하이머병 진행 가속…녹차 속 ‘이 성분’이 억제? [노화...",
+     "link": "https://www.donga.com/news/Health/article/all/20261221/135238432/2",
+     "t": "2026-12-21T17:24:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "임플란트 주위염, 염증 치료 후에도 잇몸뼈 손실 여부 확인해야",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142742",
+     "t": "2026-12-21T14:08:00+09:00",
+     "by": "e-science.co.kr"
     }
    ]
   },
@@ -459,32 +494,6 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=853706",
      "t": "2026-12-20T20:50:00+09:00",
      "by": "jemin.com"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "“염증 삭제 음식”… ‘이 주스’ 매일 250mL 마시니, 산화 스트레스 줄...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/21/2026122102047.html",
-     "t": "2026-12-22T04:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "몸속 염증, 알츠하이머병 진행 가속…녹차 속 ‘이 성분’이 억제? [노화...",
-     "link": "https://www.donga.com/news/Health/article/all/20261221/135238432/2",
-     "t": "2026-12-21T17:24:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "임플란트 주위염, 염증 치료 후에도 잇몸뼈 손실 여부 확인해야",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142742",
-     "t": "2026-12-21T14:08:00+09:00",
-     "by": "e-science.co.kr"
     }
    ]
   },
@@ -608,28 +617,6 @@
    ]
   },
   {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "평소 즐겨 먹는 단백질 식품은? 우울증 위험 더 낮은 사람들의 식습관",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60873",
-     "t": "2026-12-19T19:26:00+09:00",
-     "by": "weekly.chosun.com"
-    },
-    {
-     "title": "죽다 살아난 '우울증 치료 표적'… 임상 3상서 가능성 첫 확인",
-     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81820",
-     "t": "2026-12-19T06:12:00+09:00",
-     "by": "hitnews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "위암",
    "kind": "질환·증상",
    "count": 2,
@@ -712,6 +699,42 @@
      "link": "https://www.cnbnews.com/news/articleView.html?idxno=1029451",
      "t": "2026-12-21T11:50:00+09:00",
      "by": "cnbnews.com"
+    }
+   ]
+  },
+  {
+   "name": "폐렴",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "감기 호전되다 다시 열 나고 기침…이차적 세균성 폐렴 ‘의심’",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026122117521771644",
+     "t": "2026-12-22T07:00:00+09:00",
+     "by": "busan.com"
+    },
+    {
+     "title": "SK바이오사이언스, 영아 감기 ·폐렴 막는 항체약 글로벌 임상 돌입",
+     "link": "https://economist.co.kr/article/view/ecn202612210038",
+     "t": "2026-12-21T16:48:00+09:00",
+     "by": "economist.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "걷기의",
+   "kind": "기타",
+   "count": 1,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "식후 15분, 숲길 걷기의 효능 [한의사 박호연의 산행 처방]",
+     "link": "http://san.chosun.com/news/articleView.html?idxno=26340",
+     "t": "2026-12-22T06:55:00+09:00",
+     "by": "san.chosun.com"
     }
    ]
   },
@@ -804,20 +827,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632908",
      "t": "2026-12-21T13:02:00+09:00",
      "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "두부",
-   "kind": "식품·제철",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "공복에 순두부, 두부 꾸준히 먹었더니...혈당, 체중에 어떤 변화가?",
-     "link": "https://kormedi.com/?p=2927870",
-     "t": "2026-12-19T19:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   }

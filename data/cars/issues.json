@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-21T12:08:54.214726+09:00",
+ "updated": "2026-12-21T13:08:42.369760+09:00",
  "car": [
   {
    "name": "광역버스",
-   "count": 68,
+   "count": 70,
    "items": [
+    {
+     "title": "현대 차, 국내 최초 수소전기 저상 광역버스 '일렉시티 수소전기 광역버...",
+     "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51618",
+     "t": "2026-12-21T12:42:00+09:00",
+     "by": "smarttimes.co.kr"
+    },
+    {
+     "title": "현대 차, 국내 첫 수소전기 광역버스 '일렉시티' 출시 …1회 충전 최대 11...",
+     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149837",
+     "t": "2026-12-21T12:12:00+09:00",
+     "by": "gpkorea.com"
+    },
     {
      "title": "현대차, 국내 첫 '수소전기 저상 광역버스' 출시 ...\"1회 충전으로 1130km...",
      "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148646",
@@ -22,24 +34,12 @@
      "link": "https://www.sportsworldi.com/newsView/20261221507299",
      "t": "2026-12-21T11:35:00+09:00",
      "by": "sportsworldi.com"
-    },
-    {
-     "title": "현대 차, 국내 최초 저상 '일렉시티 수소전기 광역버스' 출시",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=127146",
-     "t": "2026-12-21T11:28:00+09:00",
-     "by": "delighti.co.kr"
-    },
-    {
-     "title": "광역버스도 저상 의무화…수소버스 시장 열린다",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124566",
-     "t": "2026-12-21T11:28:00+09:00",
-     "by": "4th.kr"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 60,
+   "count": 58,
    "items": [
     {
      "title": "현대차, 장중 13% 폭등하며 30만원 돌파…새만금 AI 투자 13조원대 확대",
@@ -75,8 +75,20 @@
   },
   {
    "name": "가트너 피지컬",
-   "count": 24,
+   "count": 26,
    "items": [
+    {
+     "title": "LG CNS, 가트너 피지컬 AI 서비스 평가서 '스페셜리스트'",
+     "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324192",
+     "t": "2026-12-21T12:56:00+09:00",
+     "by": "klnews.co.kr"
+    },
+    {
+     "title": "LG CNS, 가트너 피지컬 AI 보고서 등재…\"피지컬웍스로 RX 가속\"",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143064",
+     "t": "2026-12-21T12:40:00+09:00",
+     "by": "newslock.co.kr"
+    },
     {
      "title": "LG CNS, 가트너 선정 ‘피지컬 AI 전문기업’에…한국 기업 유일",
      "link": "https://www.mk.co.kr/article/12239120",
@@ -94,25 +106,19 @@
      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454921",
      "t": "2026-12-21T11:04:00+09:00",
      "by": "businesspost.co.kr"
-    },
-    {
-     "title": "LG CNS, 가트너 ‘피지컬 AI 서비스’ 보고서 韓 기업 유일 등재",
-     "link": "https://www.inthenews.co.kr/news/article.html?no=96179",
-     "t": "2026-12-21T10:54:00+09:00",
-     "by": "inthenews.co.kr"
-    },
-    {
-     "title": "LG CNS, 가트너 '피지컬 AI 서비스' 보고서 국내 기업 유일 등재",
-     "link": "https://www.mtnews.net/news/articleView.html?idxno=26890",
-     "t": "2026-12-21T10:52:00+09:00",
-     "by": "mtnews.net"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 37,
+   "count": 34,
    "items": [
+    {
+     "title": "시속 100㎞서 브레이크 밟자 '뚝'…2억짜리 中 화웨이 전기차의 굴욕",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60923",
+     "t": "2026-12-21T12:25:00+09:00",
+     "by": "weekly.chosun.com"
+    },
     {
      "title": "서울시 전기차 전용주차구역에 이동식 소화수조 설치 근거 마련 추진",
      "link": "https://www.onews.tv/news/articleView.html?idxno=294370",
@@ -136,19 +142,19 @@
      "link": "https://www.theguru.co.kr/news/article.html?no=111311",
      "t": "2026-12-21T11:30:00+09:00",
      "by": "theguru.co.kr"
-    },
-    {
-     "title": "“브레이크 밟았더니 부러졌다”…화웨이 '2억대' 고급 전기차 결함에 ...",
-     "link": "https://www.etnews.com/20261221000193",
-     "t": "2026-12-21T11:22:00+09:00",
-     "by": "etnews.com"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 31,
+   "count": 32,
    "items": [
+    {
+     "title": "뉴빌리티, 미국 대학 4곳서 로봇 배달 상용화…K-현장 기반 공간지능, 미...",
+     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411515",
+     "t": "2026-12-21T12:20:00+09:00",
+     "by": "epnc.co.kr"
+    },
     {
      "title": "기아 , CES 2027 '아틀라스' 물류 진출…새 로봇·PBV 콘셉트카 4종 공개",
      "link": "https://www.gpkorea.com/news/articleView.html?idxno=149838",
@@ -172,19 +178,19 @@
      "link": "https://www.irobotnews.com/news/articleView.html?idxno=50212",
      "t": "2026-12-21T11:38:00+09:00",
      "by": "irobotnews.com"
-    },
-    {
-     "title": "기아 , CES서 '새 로봇' 공개한다…아틀라스는 물류 진출",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612210079&t=NN",
-     "t": "2026-12-21T11:37:00+09:00",
-     "by": "wowtv.co.kr"
     }
    ]
   },
   {
-   "name": "수출",
+   "name": "반도체",
    "count": 29,
    "items": [
+    {
+     "title": "[스페셜 인터뷰] 박상인①\"반도체 호황이 경제정책 성과인가… 양극화 ...",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751269",
+     "t": "2026-12-21T12:15:00+09:00",
+     "by": "polinews.co.kr"
+    },
     {
      "title": "12월 중순 수출은 789억 달러 역대 최대…수출의 49.8%가 반도체, 무역흑...",
      "link": "https://www.jemin.com/news/articleView.html?idxno=853896",
@@ -192,28 +198,22 @@
      "by": "jemin.com"
     },
     {
+     "title": "[2027 중국전망] AI 반도체 승부처 '피지컬 AI'... 딥엑스, 현대차· 바이...",
+     "link": "https://www.newspim.com/news/view/20261221000646",
+     "t": "2026-12-21T12:00:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "2026년 수출입 성적표…반도체 독주, 車·가전 역성장",
+     "link": "https://dealsite.co.kr/articles/175032",
+     "t": "2026-12-21T11:48:00+09:00",
+     "by": "dealsite.co.kr"
+    },
+    {
      "title": "한국 수출 신기록 행진…반도체 393억 달러 돌파, 전체 교역 성장 견인",
      "link": "https://www.jemin.com/news/articleView.html?idxno=853887",
      "t": "2026-12-21T11:46:00+09:00",
      "by": "jemin.com"
-    },
-    {
-     "title": "반도체 수출에 12월 중순 수출 '역대 최대'… 무역흑자도 최대 경신",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459145",
-     "t": "2026-12-21T11:16:00+09:00",
-     "by": "newscj.com"
-    },
-    {
-     "title": "중국차 수출 1000만대 시대…글로벌 공세에 한국 자동차 업계도 '경고등...",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=157746",
-     "t": "2026-12-21T11:14:00+09:00",
-     "by": "ziksir.com"
-    },
-    {
-     "title": "12월 수출 789억弗 또 ‘역대 최대’",
-     "link": "https://biz.heraldcorp.com/article/10975800?ref=naver",
-     "t": "2026-12-21T11:13:00+09:00",
-     "by": "biz.heraldcorp.com"
     }
    ]
   }
@@ -221,19 +221,13 @@
  "moto": [
   {
    "name": "배달 오토바",
-   "count": 12,
+   "count": 11,
    "items": [
     {
      "title": "'배달 오토바이 금지' 아파트 갈등…국토부·플랫폼 21일 해법 논의",
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=889915",
      "t": "2026-12-21T07:26:00+09:00",
      "by": "gokorea.kr"
-    },
-    {
-     "title": "[아파트 로봇배송 시대] (2) ‘로봇배송’ 배달 오토바이 갈등 해결사",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612201044301220046",
-     "t": "2026-12-21T06:22:00+09:00",
-     "by": "dnews.co.kr"
     },
     {
      "title": "배달 오토바이 막아선 ‘천룡인 아파트’···5년째 반복된 출입 갈등...",
@@ -252,6 +246,12 @@
      "link": "https://www.asiatime.co.kr/article/20261220500040",
      "t": "2026-12-20T13:18:00+09:00",
      "by": "asiatime.co.kr"
+    },
+    {
+     "title": "아파트 배달 오토바이 출입 갈등…'로봇도 대안'",
+     "link": "https://view.asiae.co.kr/article/2026122012025369797",
+     "t": "2026-12-20T12:13:00+09:00",
+     "by": "view.asiae.co.kr"
     }
    ]
   },

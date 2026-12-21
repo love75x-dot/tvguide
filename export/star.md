@@ -1,55 +1,55 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-21 12:08 (한국 시간)
+갱신: 2026-12-21 13:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '39세' 스테파니♥'62세' 브래디 앤더슨, 공항서 입맞춤·포옹 '달달' (기사 8건) https://news.nate.com/view/20261220n14524
 - '아가씨' 히데코 아역, 이렇게 컸다고? 중단발·몽환미 장착한 21살 근... (기사 1건) https://news.nate.com/view/20261220n14746
 - 손태영, 딸 리호 얼굴 최초 공개…"머리 기른 권상우인 줄" 붕어빵 ... (기사 6건) https://news.nate.com/view/20261220n13528
-- "자꾸 벗는다" 유이, '체지방률 19%' 비키니 몸매 자신감 (기사 1건) https://news.nate.com/view/20261220n12564
 - 연예인 자녀 벼슬이었네…이지혜 딸, 리센느와 합동무대 '갑론을박'[SC이... (기사 4건) https://news.nate.com/view/20261220n07448
-- 리센느 원이, '안원잘부' 장기 휴방 돌입 "스케줄 多…휴식 필요" 울컥 (기사 5건) https://news.nate.com/view/20261220n13449
+- 리센느 원이, '안원잘부' 장기 휴방 돌입 "스케줄 多…휴식 필요" 울컥 (기사 6건) https://news.nate.com/view/20261220n13449
 - 배우 한수아, '복면가왕' 아쉽게 탈락…"카리나·예나·류진과는 사우나 절... (기사 4건) https://news.nate.com/view/20261220n13404
-- '개아빠' 조승우, 개 유치원 학비 질문에 "옷 좀 덜 사 입으면 돼. 일하는 ... (기사 1건) https://news.nate.com/view/20261220n13137
-- 전청조와 똑같이 생긴 쌍둥이 동생 전창조 누구?…"사기 수법 중 하나" (기사 2건) https://news.nate.com/view/20261220n07178
 - 공효진, 10세 연하 남편 케빈오 품에 안겨…행복한 신혼 일상 [N샷] (기사 5건) https://news.nate.com/view/20261220n12575
 - '천천히 강렬하게' 송혜교♥공유, 예상 밖 짙은 베드신…"당황스럽긴 했는... (기사 5건) https://news.nate.com/view/20261220n06965
 - 결국 돈자랑이네 '이상화♥'강남 50배 뛴→7억 포켓몬 카드 공개 "목숨 걸... (기사 3건) https://news.nate.com/view/20261220n08700
-- 솔비♥이규한, '14년 봉사' 보육원에 구독자 이름으로 기부 선행 '따뜻'[... (기사 6건) https://news.nate.com/view/20261220n05491
+- 솔비♥이규한, '14년 봉사' 보육원에 구독자 이름으로 기부 선행 '따뜻'[... (기사 7건) https://news.nate.com/view/20261220n05491
 - 배우 김윤식 팬미팅서 난투극 벌어져…객석 '아수라장' (기사 2건) https://news.nate.com/view/20261220n01802
 - 아옳이, 90% 할인 내걸었다가 거센 역풍…'택갈이' 의혹에 "미친 사람인가 ... (기사 2건) https://news.nate.com/view/20261220n00410
 - "이 조합 실화냐"…한지민, ♥박보영·한효주·정호연과 뭉친 시상식 비... (기사 4건) https://news.nate.com/view/20261220n13835
-- 정영주, 과거 외국인에 '다이아반지' 프러포즈 받아…"한국와서 거절 후회"... (기사 2건) https://news.nate.com/view/20261220n14596
 - 전청조, 남현희 마음 얻으려 박서준까지 동원…뒤늦게 드러난 진실 (기사 2건) https://news.nate.com/view/20261221n01221
 - '방관 논란' 31기 영자, ♥미스터나와 열애 고백 "어쩌다보니 11살 연상 만... (기사 1건) https://news.nate.com/view/20261221n02198
-- 장윤정, 120억 펜트하우스에 냉장고만 5대…없는 게 없자 재료 쟁탈전까지(... (기사 1건) https://news.nate.com/view/20261220n15386
+- '혼전순결' 강균성, 결혼 두 달 만에 전한 근황…♥유하진과 제주서 달달한... (기사 1건) https://news.nate.com/view/20261221n02553
+- 22기 옥순 "임신 3개월에 전남편과 이별, 칼로 찔리는 느낌" 눈물 (기사 1건) https://news.nate.com/view/20261221n02495
+- '김태희♥' 비, 9살 큰 딸과 홍콩 포착…여름 하와이여행 때보다 훌쩍 ... (기사 1건) https://news.nate.com/view/20261221n03018
+- 차승원 사고 쳤다…7년 만에 '시청률 3%' 뚫고 '히든카드' 대박 터뜨린... (기사 1건) https://news.nate.com/view/20261221n03015
+- "제가 더 버니까요"…이현이, S전자 부장 남편과 14년째 각자 통장 관리 (기사 1건) https://news.nate.com/view/20261221n03587
 
 ## 최근 연예 기사
-- `나나♥` 탑, 20년 팬과 갈등 후 몰라보게 야윈 얼굴…"아파 보여" (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQOW9UX0owMUtaQzgwT0ZqWVMzTUhXQmx0bW5MQ3hFak5VMG90RXV0eVYwTHc0TnJrMGs1b3VMUl8xWTBDc1dJZjY0SmxTY3lWLXEwQTlrTlhVWVdoODBxTkJtaDQ2Zw?oc=5
+- “장나라는 XC90, 김혜윤은 전기 SUV”… 볼보, 굿파트너2 등장 차량 4종 (오토트리뷴) https://news.google.com/rss/articles/CBMicEFVX3lxTE44RjZNLUJWeWJuVlMtMG1ENTlwR3FhdFNlWWptRGQyaWEwOTU1Q0E4LThsRGEtWExyWTlZWmhFS2xKZEkxM1NyRGI1RlNTLXdfMHVpS2Y4QURPMXl0c1FZYU5MU0dVYTMwT1ZjNDRDOVU?oc=5
+- '나는 솔로' 31기 영자♥'나솔사계' 미스터 나, 11세 차 열애 인정…나이·직업 재조명 (키즈맘) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iYjY5RTlvUWcwbmNDaHIyal9Xb1I5RGppSkowT2xnT2tHNHM3QlBTRk43ZEpuVmItVU9hM2o5VEVEa1h5YnlYZkNyY05oQjByTXo3TVpDLVdqQ3hmWUprYjRxY2RzdEt4?oc=5
+- [2026 SBS 연기대상] 1차 티저 공개! 시청률 1위X글로벌 1위 독주한 ‘SBS 드라마 유니버스’ 총결산! (경기뉴스원) https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FNVZ6S3lyMzFpZk12YmROTUNKM3FLSG5FZE5wbTFJaUFrYUJJZG0xaHh5YndaRncwWVpEdkJhenZTclZxaHo2eDV1T1VKdjM1SjBqM3ZxZTQwNkZTcmE5ZmNJaw?oc=5
+- 리센느와 연말 시상식 무대? 이지혜 딸 '연예인 자녀 특혜' 시끌 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XekVhTkppREFFU191YWVWSFJMemMyMlhseEJKV1JxYkdxSGlZcWlDeFFGTWtoeFktZ3cyWVJBLUFCLWVKSGxiWDRiWG50a3RDcE9iZE1VbWp1QTRzWVRHTtIBeEFVX3lxTFB1RTAxQXJvcjhnTzNyOWhINExDamx5VkJHTWNGLTd1ZXBlbk9TbEVMU0VwN1R4bFBBa1YwS3R2cE15Vm9TalZ2bHo2aGIzazQ3b2dMMEhkc2VENDlDWEF6MWViQkp6ZlFvZGFnV2pUa1hkTjlHQ3hqXw?oc=5
+- 90년대 명곡 통했다…'놀면 뭐하니?' 3주 연속 예능 정상 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxNUUU2QTNyM2p1VnhrRzV2QVBrdFFrYXhlaWVGVnVnUGdydnNhVEphdjVleldqd2JmNjJSWHpyS0FZVVoxeU1ncUFTWDdablE5TFJGTFJKY3N1a1U5ZGlpdkZUSkFoWkUyeGRQd1QwX2NpUXRYX0Nza3pQVHU4Y1RZZjN4dVQ?oc=5
+- 생활의달인 스카프→은둔식달 맛집·빵집 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE80dXFXNlctSk9DalRQNWNOSjRCRXVuS0UxU0xheGdYZDZhYWJGdzVoS0JMRnEwWjhmbng3UERKVlNfOVJmVktNYzJFNEVUNnhkSTBDcmVJS2M5ZTlQRkFweEhJY2Q?oc=5
+- 박시우부터 채종협까지, '베스트 남배우' 막판 총력전(2026iMGC) (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBfaDFkR3lfSmFhODJ3U3RCN3NRQVNXckozZllsQUpuUDltY3J4YUtnYkJjbnAzUG5CMl8tRFBuQzdJZ2VLQjFVekgtRkNOc3FLVklRTjR5UkFBOEczRGo5STBWQlVxLXV3N1h4eXA4UHNmNmdy?oc=5
+- 윤균상, 수현 향한 끔찍한 집착…시청률 5.6%(신의 구슬) (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtd242Szk1WUVIdDRxVkNyd0lDX0hPOGFpaGh4Y0F1VXZ2Z3ZLQmpmRU5vS050U3R4VUsxWFA5U0dCMGN3d201NnhpeTVzQ3dXZGNHN0Q2Nm41RndfSHNPZ2lqeFVqNVg2?oc=5
+- 공효진, 뉴욕서 케빈오와 다정한 모습 공개 (한국사회복지저널) https://news.google.com/rss/articles/CBMibEFVX3lxTE11clRiYmpYLXhxLTJVeGRpS2JoUTBIaThHV1R4cGw5OW1tOXRnYjNla0I0MzZJNnVJSFN0Q2toSFVsN1NUMUt1d0Jic1prYjFmdzkyZGJpTVVsRTZZTnVVaDhwOGVBYzJYT01PUg?oc=5
+- 이이경, 드라마 같이 찍은 여배우 실체 폭로…"가식 1도 없어" [솔로라서2] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NamN2SGpLcnRuRXVTMndlV0tmcy1xcUt1WHMtTkdCMEM2cExWOEI3RmtiVzV3NTFxR2NJSG5TTEFUOGF1cDJVWF82bWhJbF9PVkpVVFU5RzBySFUybVZkRGhRdnhJQQ?oc=5
+- 권영찬 교수, '2026 대한민국 시민행정대상' 시상식 MC·특별강연 (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTE1kY0VsTE5FZEN5cGxFZUpMaVpLeTl1X2tpeW1KeXJZTGswLVVXdzdIVTJzemdMNXRRUGVIT2tFR0RiQWhVVXVub0tiaGdoYWwzZExKZXlzOVBJWmc3b05QdXZTN2ltTDc5YTNv0gFvQVVfeXFMTUFYbkJFV2tpQ2pxUGUtbEpxUDNvOERYWHZWRWhBYnFKQVNDaXRLSS1tbW5wYnBhS2g1U0Q0T2pQYWVCRjZXTGRHWC1fMXdhSjFvVUtZYzRuU01mVGgwU0VxTTV0dUVMcmw4cUstRGFJ?oc=5
+- 인기 모델 박재이, 월드인플루언서협회에 전격 합류 (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTFBkeFRjdWVOSnNwNnhfRGRLUFVGcVpoV2lpeWhrVkI0cHVGeERITGtxT25PTkZBdlJpRHYzeVV2bkhOLTA1MFVGU3MwMEZ3SnhVSzdOdnVqRUV5THVqYTU0S1o4Tmkzdk04VzNn0gFvQVVfeXFMT2V2bDZ4cFUwTS1OX2dmcUwxMWd2QVRNQ1JzbnBEMVl2X2MzV3pwWHFObVhMekZHZjIwVDNSRGh3X1RRRGktUzYxanU1MVJ6VUFtYWNKbk91RHhnb253UmYtY3gzb0dsajFZTXBjRzBz?oc=5
+- 김해준 “김경욱 눈웃음에 푹 빠졌다”…‘낭만부부’ 캐스팅 비화 공개 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE55UVh1cUFCWFpjbWFLX3REd0JCZm1SR1loSDgyazRQUFNSWDhlRnBySmF6VmpVSjZ2S0MtZjkyYzhaeWstTHNhLWM2Z0t2X2lfb0Nkc1o2elIzRkVCazl6RkRlY2dMWkxGeVlicg?oc=5
+- 임영웅VS정동원, '2026iMGC' 트롯 황제는 누구 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE1iMVRyRFgtQXNxaVI3WWJySUlxSS1MYjBCT3A3ZEJORThzTU96X3BzNkhHaXROZ1VZcnJoS2ZUak43MkJYM3dvUDZ4VmgtQmtjX2lXVFBNY0t6Wmk3SUdFV2xDcFZib3BxTUphcThrY3VuSl9t?oc=5
+- `나나♥` 탑, 20년 팬과 갈등 후 몰라보게 야윈 얼굴…"아파 보여" (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vUW5QY0F6OHI1el9TVWEwVzlEVUtENVpvUjNyWnhFRUxYQW4wMVpTdmV0S0U4MVVleTBtSWZzUFJuUFVkY3M1bjg3Z3lNQzVJUjBxRnJXR193ZmVZd05vMg?oc=5
 - 페이커·아이유, '냉장고를 부탁해' 첫 출격…내년 1월 방송 (청년일보) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45UEhzWWI2ZDNnWHljMTVTZzVPT0pqMmlMdDI3VnZ3anZOR0pPcHVoUGlQb0FVZlpQWWpPQkJCaTJRSm12UVJ0elFVaElnbldFcHdIaWZRQTNjYmVBc2xkaVhaZ1MyRUk?oc=5
 - 차오루, 중국서 번 돈 한국 예능에 쏟아붓는다…母 “그만하면 안 되니?” (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE5iNGM5WnA5OWtUZlJnYmZrVUVLc1V3bF8taW5IS3d3ZUNITklzTlhWQTNHc3Y3WGxFQXZsd25oR0NuQmkyTHVxSm0tSDFnLVczc2dJbUhkNDRnTmRtTzAxZDVkazRScEswbW5RMzhB?oc=5
 - ‘나솔’ 24기 옥순 플러팅에 넘어갔던 미스터 나…현실 연애는 ‘11살 어린’ 31기 영자♥ (앳스타일) https://news.google.com/rss/articles/CBMiakFVX3lxTE1ERlAweWZZNGYyYzZJWnBTamQ2OFNWbzNIWllJaHQtLWlJSEx5WTVLakJCOHl2dkk2dXdYRG9lNnFTMkJUMHliSkc1d0NIbUZ1bDJmTnpwOVQ3NENkZnNDOERiT2NRcUFSeEHSAW5BVV95cUxQRDk4bm01QlAteGpINGhWalVQZEhLRmRObURxU0QzZHVfb1lRZ18wdHNjRHVkOWloZDdwZ0hVYkVieDFpeXlfNFRFWHV4VXVza0Z1TnFqZnRWaENmLUJIQ1h1U1NiNXFiblVDNktRUQ?oc=5
 - KBS 드라마 문무 12회 소숙비 견제하는 왕 황후 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFBlNzlOX2lwcEg1WGlvUjcteUNia3JlZXhXdzFja20yU0lyelhnMjVfWkVWbjQ0RHFydzcwdzZxS0JZY011YTdNQllHV1BpUGlud0tkUHVlZm5WZU82d2g2Ny12My01ZDZZQkU0VmF6bjE4QQ?oc=5
 - '하늘은 맨유를 어디까지 버릴 셈인가' 크리스마스 최하위에 핵심 에이스 음뵈모 부상 악재..."다리 절뚝거려" (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE1jNkhCLW03YzNONlJ6MTAxRXo5WEZvdHRMaDhKS0FqWDR4Nl9jZ2FsazdqbGZtd2dhd05GNzdrY1FwTkREbDBJb05Bc0R1UENWWnVybTBXUVlLSGtnU2JvaWhpNkw4cW5yRVB2NGhZQTc?oc=5
+- "아이돌 되고 싶다더니" 이지혜 딸, 리센느와 지상파 합동 무대...연예인 세습 논란 [어떻게 생각하세요] (파이낸셜뉴스) https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rMTk0Y0h1TnBPMWs1cmItaThvOGoxakxaMldVcURWb29CQi13WEVTamJDbmExZl82NWlBQzl5NlR4SXpyZUdEcndSQTlBNTMtd2pVR1dHRWxNQQ?oc=5
 - 임영웅·성시경, 감성 보컬의 만남…2027년 첫날 특별한 하모니 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE4xTExjYXBTV0JRRHcyVkVPZU9zWEw3aGN4WC1CVGFnVl80Y1NyMzRHQWFQbzYwOTAwUjBNY1F2TUQ3R1hHMUNrd0NxQjRCVnFxTWUtYVk2NWZYX0x6U094M3R2SUU1WjFsSzUtRA?oc=5
 - ‘천강’ 차승원, 석길여 빙의했나…파트2 씹어먹은 연기 차력쇼 (앳스타일) https://news.google.com/rss/articles/CBMiakFVX3lxTE1Wa3c1bEluT2ZwMDdnd2d5S1E2NS1TaUN2Vkh3QjlyRV9LZFpMVFJzX1lnOHhJUmFtMVdvaW9OMzJYZ2xOb0xQVjEyZkJTYmZ0N3BRWjg0UnhvdTRTTV9DbUh5c2FMaVlNZnfSAW5BVV95cUxPb1g1dU1LSGRnXzhzZzl4a3l0aEEwZno1SHNKWGZ4VFBYLWlzalhxYjVNQUY2bkhsY21xQkd5VzVxNjJCUy1POTNsSEJVdnJnYnhybFVqdnB2M3l4XzllZWhGX3FEMWgwQXU0NGlkdw?oc=5
 - 페이커·아이유, 내달 JTBC '냉장고를 부탁해' 출연 (연합뉴스) https://news.google.com/rss/articles/CBMiW0FVX3lxTE40cVFuUDlRcVVNZHoySVlKM21xdUpfNld6WFhVakZ3cExlbzAzUWlpU3R1eVZ4NjhCbGFaYk9LZDJjVHRGTzY0WmlWN1VjaE9XWm9JOUt2MjdWTFXSAWBBVV95cUxNdjZFZWVPYzZ2dkpzQ29NcnBiX0dETDhhQUR6YmdwSWhaSXlYT1dwR1JfN2djX1lnR2tsckpKXzFjazNyd0RKZWNldWhSZ0FUc0hQYU1MTFRrS096SS1hTUs?oc=5
 - ‘미스트롯’ 김소유, 비연예인과 결혼…송가인·박구윤 축가 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTFBuNnlDakI0RDVrMDFkR2dDT2lGNXBmVGdsMVQzZVI4d0dWUmdkUkF1ZGRUWGNBTnUwcTFPUDZkVjF4dnlzQ1ZTbkpobHFYMS1KUnp3d2ZRMWFnRktaNEIwMGdJSVRyVVVNRklGVQ?oc=5
-- '문무' 이현욱, 신라 위해 던진 승부수…시청률 자체 최고 경신 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vTjZWSTRDUHJXcGVTOWNFZjltTnQxbkt4QkRuNG9sOV9HNDlBVl82djhac291R3RVQ2ZGWUJvT09pQlY1ZHZJN25SNGpkb3pEZVJUbTZKaUxYRzMy0gFXQVVfeXFMTm9yYVR2YzlXOVJ2d1kzRHMtOXRuc1Jicjg5b3pYcVlRbGhMMW12WndVU0lpNWZjSk9VY0xDdFcxeE0xQllUWTN3SllKeUI5SFV5bVNkNER3?oc=5
 - 나는 솔로 31기 영자♥미스터나 열애 고백 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE92cTZaZURnQ2hGVk1qT2NkOFRLUGZwSDdNenJFaUlKc1hRaEpQem11RkRiQXhoNmVKY0tDUlRXS2EwbjJaM0ttMjdZMkpobUhMTWFoMXlVc2Fqc3dCT0trYnBqUDg?oc=5
 - 이종석, '재혼 황후'→아시아 팬미팅 투어…글로벌 영향력 입증 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XbTBYUUE5Z2U3eUg1QlprV09Oa19UdzNGaWd5TERMeGRqSFY2cFVobEluNXFRMWxRcm5sQXk0UjY1d3BPbzBTVHdYTzhUclB5VnlzdzE1RXhuc2920gFXQVVfeXFMTlBBMTlDVVR0NElrNXNIeFJGUFZiWVB6Vl9ibFhuMGFEQnA2M0R2dUZoTHV2Z3ZGb19JOFgwYkg2QkNYWHNSZ0l4enBOUWlUNnBxYlRyZ3Nv?oc=5
+- MC몽은 깜짝 결혼 발표…’300억 사기 혐의’ 차가원, 오늘(21일) 5차 공판 (TV리포트) https://news.google.com/rss/articles/CBMiY0FVX3lxTFBuYnFsTjh2MlZERE1LMnR6SkVOTWdpS3lKcHFpQlpvTHJxLWItQ3BUc1pOektDMkhXWXJNQ2haVHdvM0U1QlZOLTZFcDVwdFJQQm8wTVB0b2FfdlIxUnlrd2hPTdIBaEFVX3lxTE5sRzNiNHRhWk5McU9sbGx5d2duTzZoRlh1Y2J4NEJJSW9TaTRfWTMyakNseFpBTU5sbl8ySktkNlh4RTdBNjU4aktrV2xGU3AzOGh0d0paYVF3VjFXRThUaFVzYi1iZmZ2?oc=5
 - 3.8%로 시작해 두 배 가까이…넷플릭스 비영어 4위까지 오른 김우빈 드라마 (‘기프트’) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE5CS0NWdEtKSHNWYjVIRzlVX01YU3hEdVp0NE5Ea3YyZl96cTdMSEhoWXczcEgxRE1KNVIxRzZpaEpZLXZBbFhZcGJMcklTcTNzeWstZTBqZnZELVlwOFcwYTRmSQ?oc=5
 - ‘임지연과 결별’ 이도현, 꽁꽁 싸매고 환한 미소…여전한 남신 미모 [MHN:피드] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xU1JFbERLUkVVRTRjOGV0Ui1OdVVhYnR1NUpZVmpoalhNdFNIZWlMZFlUVF9ZU3hqMW5uOVBkWUNfaElSWWQ4V1YxZ3FlckJwZEstMnAyZVFHd0dJRHBEaFdoTQ?oc=5
-- [오피셜] 두산 KT 전격 트레이드! 그런데 FA 계약까지 곁들인…배정대 사인&트레이드로 두산행 (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFBURVREMmdZRDM3RUtVRW5fdWFrNFpseUtkc2x0cDFIdnM4Q1NwOVdSV0duVW91OHp5akZ4SkRFZFU5S0F0MTV1YWZ0allmSU02QmNkaXQtdVdFTDh2aThiQ0xoTU0zN21YN1VYNlhUV1o?oc=5
-- 제대로 차려진 SBS 잔칫상…소지섭·김지원·임지연·장나라, 역대급 '연기대상' 4파전 (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vSDNlRzRBMk9vSmFBT2hwRmxLOUlRTlV6dzhla0lrc0lYXy1wU0F0ZDVyckFxMWRQOE1sU0ZKdlJIeTZDMG9nWV9WWkNQaFlLMzFVRg?oc=5
-- [강일홍의 오늘연예] '추락'...2026년 연예계 뒤흔든 '논란 주인공' TOP5 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE14VDJwZFdxVEloVTNZUGUxMFptVHZ2SzA1QWxuckV6dDZvNEg2RVdSUldoOE9tWVctMUtTaTZZMExXaHRfWUhtSWdaZjNjTUFkNXIyQ0FNdVJHT2pl0gFXQVVfeXFMTmxOWUtNSEtNRUc3WEFoWTRRSEhBc0dxUzdrUjZZOHo4bk9vWHVtOW04OHFpR2xxTFoyY1dPZE9GYWVKZlc3SjJVOEttZHFiTjZuYkxsTmlZ?oc=5
-- 유스피어, 전소연 곡 '사랑타령'으로 컴백…오늘(21일) '기안가요제'서 첫 무대 (노컷뉴스) https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qaV9kSlI2bGs1OFE4N0I3amFWcFpiSmo3WXFIRXNKZVIxWnE0b2NRRkkzWVEtMERUSkhJeUpOWUFDd1FOaW9wRGEycl9xMmVuVEE?oc=5
-- 6회 만에 전국 19.5%…SBS 역대 금토극 TOP5에 오른 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRbTl6LVBWSW5ISlgxVWNkTUJjWDlPNDVZSVpBOXZCZDd3Z1dfZkVFYnpMbEV3ZXpTdGx4ajR5eDlmRU14TGUxRHZYUmpOZ2FqenFldVB3?oc=5
-- 국제엔젤봉사단,국민참여드라마 '꿈' 3편 '사이다귀신' 촬영 마치고 편집 돌입 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE9mY1ZnMlBvcGxzQTZUN1FKZWIyY0RqMzVVemRnOERoNE5SOHBWNEZMSFRpSnE4Q1NxeG1wNHFSLVRsYXV0ek95VVdOeEZzM0R2c3NjRnpKdHR3RFRFemZ4eExWSFFwOENPUXhGZ2RR?oc=5
-- 황광희, 박명수 예쁨받더니 초고속 승진…인턴 떼고 팀장 됐다 (앳스타일) https://news.google.com/rss/articles/CBMiakFVX3lxTE9fOEhoSkVwNEhrV1B0ZXRydEJmVHNJVEJvR0xQd2cwTXhfQkZMU29kVFhoS2MtWTBHRDBXTEhwTnY5MmZOTzgzZWRhT0xfRE9FQXZ5Yzl5d25BVFBNTXFrQkNaM0FJTEJ5ZUHSAW5BVV95cUxNVWVWazJRRDItOUN3eFNzQk9tNHh2bFowSHlNamdsZnlqcVVTZzF6RWNjOVozaFRmbllVOU5SUDZxQ3ktN3ZzX2Fyc1gxUW4xODdWTHJ0Z21CbVQ0Z0hUeUh4RlVUVjZYaXlGbktqdw?oc=5
-- '천천히 강렬하게' 공유, 눈빛과 말투로 그린 거친 남자의 성장통 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MYkQ2VWo0ZWgydTlSb2lKUDN2QUN3NmNEQm8xVjZoa0ZUaHJPMTNpbE5QRjhzTzlNYkczSVJLRDZvbzFoZUl5LTBUTDB5NTllUTh0b3pxMUlUTkg4eUp1emh6dWFXUQ?oc=5
-- 보는 드라마에서 만드는 드라마로…비비드, AI 활용 숏폼드라마 창작 지원 (녹색경제신문) https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BeWNDZW5DaEdYQU9CeVp3Tk5QNU9XUVZrSW4tRFptUHBuSlJyWU5rbW1PZFB0NU5rdHFXSWFRNkRJV0J1Ry1OZVJ5dTFHellPUU9GRFEyMUhmUEFDb0dfdDhJQjJQakgw?oc=5
-- ‘미스트롯’ 김소유, 비연예인과 결혼… 절친 송가인이 축가 불렀다 (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxQTDhJUGp1dFZRSGRydTNhRjVjdzBGNWU4SWNYWEg0OGlfWjhHTjBMRE5Zbjh0SlZIZ0R1Ml9NUmNOU0NRUTlHR0ZtcVh0aDJYbl85MWlCQjJiVVJtdVBtektkckdOa05PeG1BbGE5MGRUdVZfQVhxVU5aZzh2aVJMYjdjZm9zVjdPczVRMUNqOGVLWjTSAacBQVVfeXFMTVpval9ZTFVjZ1NkMjkxUWJoekh3OWlvcks0dmkwOWdYN3hnQXhMUGw3OGg5WDdIbWNfa1AxT2loeS0xd19jM0VmN2NublhSWHhlMEttMjVVZXJ6NHNpVWZnWklHRVlLemFmZ2xXU21GYzBTcksxVms4WHVoYXEzbTIzRktFd2lsc1RjemNSX0FlRzlMVzYwSWhXTlZnTkhsbHR4TUwzS1k?oc=5
-- `미스트롯` 김소유, 20일 결혼…절친 송가인 축가 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvWnhFdlBVODFOdy1ENktGZ0Fud09adVBWTlFoUDBOcTc5eUdraTJTQmdMcHhNeFBNaERvVmNOWDBsWUdab3VtM1U4blpteDQ3ZGgzYWZoRlNoX1pfV2c0OXJYYllOUQ?oc=5
-- 유재석 가요제 지겹다고? 또 대박난 ‘놀뭐’ 3주 연속 예능 1위 (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LYVNZV3JicG90SHdIMkJjRTFqUS13OERHc2FvdnhlaVR1eFpNeFRoc195cUpCUUYzdkcwRUJOejZzdE8zRE1UZFJiQmk2aTc2TVMwLWVQRV96c0NpVDdweUFxZTRPWlVY?oc=5
-- 드라마 ‘가족계획2’의 배우 배두나 박병은 로몬 이수현과 함께한 1월호 화보 촬영 현장 공개! (Marie Claire Korea) https://news.google.com/rss/articles/CBMifkFVX3lxTE5vNWNTMlpad3pMVV9ZUy1uM1ZzblNCSjMxbWJLTm8xR1RVV1B2V2dPangzbGxfUjR0T2N6ZEhmaTBySHd3NFJpMWp1eG52cElQcGZMXzZRUFZ5R3Rid1UxNVVvUDc2MUhEaGtGUHU5TlU4aGExMk5OOVFOLVZsZw?oc=5
-- 장재인, 前남친 남태현 ‘양다리 폭로’ 소환에…”회복하는데 몇 년 걸려” [MHN:픽] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBN0hGOUJLNWNTaHF4MXlPU1E4eFp2WGZyNDJneTk4YlI2TGFPaFNpbmc1QXMyd3hHRkFENnNMZVk5ZFd2UjhWbnZyUHk4VHduRjk5UlpCOWp0T0F2UTI1MmF3QQ?oc=5
-- “연예인 자녀 재롱잔치냐” 이지혜 딸 연예대상 출연에 엇갈린 반응 (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZYXpXelk0a2t4NWxHSzUwNzFDM1ZWaUlnaWozU01US0V4TjhnNU5IaUVXTEZ0eUxrMDYzbzZLaGtOSGMzXzhoX3E5VkhyYWdIMURIOVg1RGkydGRJd1o3V2hVNnlsbEtR?oc=5

@@ -1,15 +1,27 @@
 {
- "updated": "2026-12-21T12:08:54.214726+09:00",
+ "updated": "2026-12-21T13:08:42.369760+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 28,
+   "count": 29,
    "angles": [
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "“남편 혈당 정상으로 되돌린 비결” 서인영이 가장 먼저 바꾼 ‘밥’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/21/2026122101252.html",
+     "t": "2026-12-21T13:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "크리스마스 케이크, 섭취량·식사 순서 조절하면 혈당 부담 줄일 수 있...",
+     "link": "https://www.lawissue.co.kr/view.php?ud=20261221125041613204ead0791_12",
+     "t": "2026-12-21T12:52:00+09:00",
+     "by": "lawissue.co.kr"
+    },
     {
      "title": "케이크 한 조각도 혈당 '쑥' … 먹는 시간·순서·양 따져야",
      "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215542",
@@ -27,60 +39,6 @@
      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541387",
      "t": "2026-12-21T11:06:00+09:00",
      "by": "apsk.co.kr"
-    },
-    {
-     "title": "\"크리스마스 케이크는 못참지\"…혈당 걱정 없이 먹으려면",
-     "link": "https://www.mt.co.kr/thebio/2026/12/21/2026122108523159198",
-     "t": "2026-12-21T09:54:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "크리스마스 케이크 한 조각, 혈당 걱정 줄이려면 ‘먹는 법’부터 바꿔...",
-     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/21/20261221500036?wlog_tag3=naver",
-     "t": "2026-12-21T09:37:00+09:00",
-     "by": "seoul.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "독감",
-   "kind": "질환·증상",
-   "count": 17,
-   "angles": [
-    "에 좋은",
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "독감 유행에 겨울철 건강 관리 관심…생활가전업계 맞춤형 제품 주목",
-     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134387",
-     "t": "2026-12-21T10:56:00+09:00",
-     "by": "dailysmart.co.kr"
-    },
-    {
-     "title": "독감 치료, 증상 발생 48시간 이내 권장…시간 지나도 진료 필요",
-     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=37104",
-     "t": "2026-12-21T09:00:00+09:00",
-     "by": "biotimes.co.kr"
-    },
-    {
-     "title": "'독감' 유행 장기화에 입원환자 증가… 고위험군 예방 접종 필요",
-     "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94474",
-     "t": "2026-12-21T00:02:00+09:00",
-     "by": "insnews.co.kr"
-    },
-    {
-     "title": "독감 한풀 꺾였지만… ‘취약’ 고령층 방심은 금물",
-     "link": "https://www.segye.com/newsView/20261220507592?OutUrl=naver",
-     "t": "2026-12-20T20:58:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "독감 중환자 치료의 새로운 논쟁…타미플루, 언제 써야 하나",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424614",
-     "t": "2026-12-20T08:36:00+09:00",
-     "by": "medipana.com"
     }
    ]
   },
@@ -121,6 +79,48 @@
      "link": "https://www.segye.com/newsView/20261221503217?OutUrl=naver",
      "t": "2026-12-21T09:24:00+09:00",
      "by": "segye.com"
+    }
+   ]
+  },
+  {
+   "name": "독감",
+   "kind": "질환·증상",
+   "count": 16,
+   "angles": [
+    "에 좋은",
+    "부작용",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "독감 유행에 겨울철 건강 관리 관심…생활가전업계 맞춤형 제품 주목",
+     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134387",
+     "t": "2026-12-21T10:56:00+09:00",
+     "by": "dailysmart.co.kr"
+    },
+    {
+     "title": "독감 치료, 증상 발생 48시간 이내 권장…시간 지나도 진료 필요",
+     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=37104",
+     "t": "2026-12-21T09:00:00+09:00",
+     "by": "biotimes.co.kr"
+    },
+    {
+     "title": "'독감' 유행 장기화에 입원환자 증가… 고위험군 예방 접종 필요",
+     "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94474",
+     "t": "2026-12-21T00:02:00+09:00",
+     "by": "insnews.co.kr"
+    },
+    {
+     "title": "독감 한풀 꺾였지만… ‘취약’ 고령층 방심은 금물",
+     "link": "https://www.segye.com/newsView/20261220507592?OutUrl=naver",
+     "t": "2026-12-20T20:58:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "독감 중환자 치료의 새로운 논쟁…타미플루, 언제 써야 하나",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424614",
+     "t": "2026-12-20T08:36:00+09:00",
+     "by": "medipana.com"
     }
    ]
   },
@@ -246,46 +246,6 @@
    ]
   },
   {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "[제약·바이오 Pick] 당뇨 치료제 공급·의료기기 해외 인증 추진",
-     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213419",
-     "t": "2026-12-21T11:44:00+09:00",
-     "by": "lcnews.co.kr"
-    },
-    {
-     "title": "[분당제생병원과 건강상식] 당뇨, 소아도 예외는 아닙니다",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=924532",
-     "t": "2026-12-21T09:34:00+09:00",
-     "by": "kgnews.co.kr"
-    },
-    {
-     "title": "목둘레 굵을수록 당뇨·고혈압 위험 높아…비만 가늠하는 지표 주목",
-     "link": "https://www.segye.com/newsView/20261221503217?OutUrl=naver",
-     "t": "2026-12-21T09:24:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "당뇨 신약 늘어도 '메트포르민부터' 급여…이대로 괜찮나",
-     "link": "https://www.dailypharm.com/user/news/345923?REFERER=NP",
-     "t": "2026-12-21T06:02:00+09:00",
-     "by": "dailypharm.com"
-    },
-    {
-     "title": "경희대병원 이상열 교수, 생활습관부터 디지털 헬스케어까지 담은 당뇨...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216906",
-     "t": "2026-12-21T01:28:00+09:00",
-     "by": "thefirstmedia.net"
-    }
-   ]
-  },
-  {
    "name": "걷기",
    "kind": "운동·생활",
    "count": 7,
@@ -326,9 +286,90 @@
    ]
   },
   {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "[제약·바이오 Pick] 당뇨 치료제 공급·의료기기 해외 인증 추진",
+     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213419",
+     "t": "2026-12-21T11:44:00+09:00",
+     "by": "lcnews.co.kr"
+    },
+    {
+     "title": "[분당제생병원과 건강상식] 당뇨, 소아도 예외는 아닙니다",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=924532",
+     "t": "2026-12-21T09:34:00+09:00",
+     "by": "kgnews.co.kr"
+    },
+    {
+     "title": "목둘레 굵을수록 당뇨·고혈압 위험 높아…비만 가늠하는 지표 주목",
+     "link": "https://www.segye.com/newsView/20261221503217?OutUrl=naver",
+     "t": "2026-12-21T09:24:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "당뇨 신약 늘어도 '메트포르민부터' 급여…이대로 괜찮나",
+     "link": "https://www.dailypharm.com/user/news/345923?REFERER=NP",
+     "t": "2026-12-21T06:02:00+09:00",
+     "by": "dailypharm.com"
+    },
+    {
+     "title": "경희대병원 이상열 교수, 생활습관부터 디지털 헬스케어까지 담은 당뇨...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216906",
+     "t": "2026-12-21T01:28:00+09:00",
+     "by": "thefirstmedia.net"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 5,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "크리스마스 케이크, 채소·단백질 먼저 먹고 한 조각만",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02348486645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-21T13:09:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "“바쁘고 비싸서 단백질 못 먹는다고?”…가성비 좋고 몸에 좋은 냉동 ...",
+     "link": "https://kormedi.com/?p=2926890",
+     "t": "2026-12-20T16:03:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "평소 즐겨 먹는 단백질 식품은? 우울증 위험 더 낮은 사람들의 식습관",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60873",
+     "t": "2026-12-19T19:26:00+09:00",
+     "by": "weekly.chosun.com"
+    },
+    {
+     "title": "고단백만 찾다 근육 놓칠라…중장년 필수 ‘단백질 선택 기준’ 2가지",
+     "link": "https://kormedi.com/?p=2927866",
+     "t": "2026-12-19T18:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "코로나19 완치 후에도 수년간 혈관에 남는 스파이크 단백질…롱코비드...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632593",
+     "t": "2026-12-18T16:52:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
-   "count": 6,
+   "count": 5,
    "angles": [
     "효능"
    ],
@@ -448,41 +489,6 @@
    ]
   },
   {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 4,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "“바쁘고 비싸서 단백질 못 먹는다고?”…가성비 좋고 몸에 좋은 냉동 ...",
-     "link": "https://kormedi.com/?p=2926890",
-     "t": "2026-12-20T16:03:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "평소 즐겨 먹는 단백질 식품은? 우울증 위험 더 낮은 사람들의 식습관",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=60873",
-     "t": "2026-12-19T19:26:00+09:00",
-     "by": "weekly.chosun.com"
-    },
-    {
-     "title": "고단백만 찾다 근육 놓칠라…중장년 필수 ‘단백질 선택 기준’ 2가지",
-     "link": "https://kormedi.com/?p=2927866",
-     "t": "2026-12-19T18:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "코로나19 완치 후에도 수년간 혈관에 남는 스파이크 단백질…롱코비드...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632593",
-     "t": "2026-12-18T16:52:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 4,
@@ -598,26 +604,6 @@
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891262",
      "t": "2026-12-18T15:40:00+09:00",
      "by": "getnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "노로바이러스",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "노로바이러스 막는 손씻기, 소독제보다 비누로[톡톡 30초 건강 학]",
-     "link": "https://www.khan.co.kr/article/202612190900005",
-     "t": "2026-12-19T09:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "겨울철 노로바이러스 기승... 구토ㆍ설사 반복된다면 수액치료를 통한 ...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145734",
-     "t": "2026-12-18T13:08:00+09:00",
-     "by": "medisobizanews.com"
     }
    ]
   },
@@ -851,6 +837,20 @@
      "link": "http://aftertherain.kr/sub/contents/view.php?seq=98624",
      "t": "2026-12-19T00:00:00+09:00",
      "by": "aftertherain.kr"
+    }
+   ]
+  },
+  {
+   "name": "김치",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "겉절이 vs 묵은지… 혈당 걱정인 사람이 먹어야 할 김치는",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802212.html",
+     "t": "2026-12-19T11:01:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   }

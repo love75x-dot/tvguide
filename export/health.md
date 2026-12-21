@@ -1,23 +1,30 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-21 20:10 (한국 시간)
+갱신: 2026-12-21 21:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 41건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
+- **혈당** (질환·증상, 기사 40건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 에 좋은
-- **감기** (질환·증상, 기사 11건)
-- **독감** (질환·증상, 기사 11건) · 많이 다룬 방향: 에 좋은
+- **감기** (질환·증상, 기사 10건)
 - **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
+- **당뇨** (질환·증상, 기사 10건)
+- **독감** (질환·증상, 기사 10건)
 - **다이어트** (운동·생활, 기사 9건) · 많이 다룬 방향: 먹는 법, 효능
-- **당뇨** (질환·증상, 기사 9건)
+- **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 - **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
-- **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
 - **단백질** (영양제, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용
-- **수면** (운동·생활, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법
 - **대장암** (질환·증상, 기사 3건)
 - **두통** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 먹는 법
+- **수면** (운동·생활, 기사 3건) · 많이 다룬 방향: 부작용, 먹는 법
 - **커피** (식품·제철, 기사 3건) · 많이 다룬 방향: 먹는 법, 부작용
 - **면역력** (질환·증상, 기사 2건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- “치료부터 일상 회복까지” 춘천경찰, 고위험 정신 질환 자에 300만원 지... (kwnews.co.kr) https://www.kwnews.co.kr/article/20261221501465
+- [뉴공 아카이브]백세위원회: 단순 건망증과 치매 초기 증상 구별법은? ... (ddanzi.com) http://www.ddanzi.com/902196464
+- JW중외제약 보팡글루타이드 국내 2형 당뇨병 임상 3상 승인… 투약 횟수... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3174499
+- 동래구 하하마을건강센터, 부산시 평가 '대상' 수상 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3789032
+- JW중외제약 보팡글루타이드 당뇨 3상 승인 (newstopkorea.com) https://www.newstopkorea.com/ko-kr/articles/49869
+- 비싼돈 들여 마운자로 맞았는데…실제 감량 효과 는 임상시험 '절반', 왜... (imaeil.com) https://www.imaeil.com/page/view/2026121812491450981
+- 연말연초 다이어트 수요 잡는다…KT알파 쇼핑, 비에날씬 단독 방송 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065612018268232
 - 우리 아이 건강 무엇이든 물어보세요 / 서울대 보라매병원 소아청소년과... (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98635
 - 피부 건강 무엇이든 물어보세요 / 서울대병원 피부과 정진호 [정진호쇼... (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98636
 - 삼성서울병원, 미세먼지 예보 응급의료 이용 영향 연구 자마 헬스 포럼... (medigatenews.com) https://www.medigatenews.com/news/2325729125
@@ -41,10 +48,3 @@
 - 영남대, G-LAMP 선정…5년간 최대 250억원 들여 AI 헬스케어 연구 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03788406645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 같은 병인데 치료비 6배 차이…류마티스 산정특례 손보나 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172652&ref=naverpc
 - 검진으로 찾는 초기 신장암 증가, '신장 기능 보존' 부분절제술 확대 (sportschosun.com) https://www.sportschosun.com/life/2026-12-21/202612210100124550009402
-- 충북개발공사, 동절기 재해 예방 합동 캠페인 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119138
-- “속 편한 단백질 한 끼”… ‘이것’ 넣은 달걀찜, 국가암지식정보센... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/21/2026122102155.html
-- 동짓날, 국산 팥으로 맛과 영양 모두 챙기세요 (sjbnews.com) https://sjbnews.com/news/news.php?number=896020
-- 코스맥스엔비티·바이오, 농 식품 부 'K푸드 플러스 수출탑' 최우수상 (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=91974
-- 차바이오F&C, 동물자유연대에 영양제 후원…올 들어 두 번째 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1437708
-- 기온 급하강… 겨울철 건강관리 '빨간불' (jjn.co.kr) http://www.jjn.co.kr/news/articleView.html?idxno=1060750
-- 액운은 쫓고 건강 은 채우고…동짓날 즐기는 팥죽 한 그릇 [이슈픽] (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744310&ref=A

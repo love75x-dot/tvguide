@@ -1,14 +1,23 @@
 {
- "updated": "2026-12-21T20:10:49.370178+09:00",
+ "updated": "2026-12-21T21:08:47.138922+09:00",
  "hot": [
   {
    "name": "사이버트럭",
-   "count": 19,
+   "count": 18,
    "prev": 0,
    "rise": 17,
    "moto": false,
    "why": [
-    "중고차 시세",
+    "중고차 시세"
+   ]
+  },
+  {
+   "name": "싼타페",
+   "count": 9,
+   "prev": 41,
+   "rise": 56,
+   "moto": false,
+   "why": [
     "판매 1위"
    ]
   },
@@ -17,14 +26,6 @@
    "count": 8,
    "prev": 0,
    "rise": -6,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "싼타페",
-   "count": 8,
-   "prev": 41,
-   "rise": 56,
    "moto": false,
    "why": []
   },

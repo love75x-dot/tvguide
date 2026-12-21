@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T20:10:49.370178+09:00",
+ "updated": "2026-12-21T21:08:47.138922+09:00",
  "car": [
   {
    "name": "현대차",
-   "count": 47,
+   "count": 46,
    "items": [
     {
      "title": "현대차 새만금 투자 본격화, 첫 단추 잘꿰야",
@@ -39,8 +39,20 @@
   },
   {
    "name": "광역버스",
-   "count": 31,
+   "count": 33,
    "items": [
+    {
+     "title": "[비즈투데이] 현대 차, '일렉시티 수소전기 광역버스' 출시",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547857",
+     "t": "2026-12-21T20:26:00+09:00",
+     "by": "obsnews.co.kr"
+    },
+    {
+     "title": "휠체어 승객 태우고 고속도로 달린다… 현대 차, 첫 ‘수소 저상 광역버스...",
+     "link": "https://www.khan.co.kr/article/202612212024005",
+     "t": "2026-12-21T20:24:00+09:00",
+     "by": "khan.co.kr"
+    },
     {
      "title": "한 번 충전에 1130㎞.. 저상 수소 광역버스 출격",
      "link": "https://www.fnnews.com/news/202612211818077304",
@@ -58,18 +70,6 @@
      "link": "https://www.hankyung.com/article/2026122136841",
      "t": "2026-12-21T18:00:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "현대차, 국내 첫 수소 광역버스 출시 …한 번 충전에 1000㎞ '거뜬'",
-     "link": "https://www.ngetnews.com/news/articleView.html?idxno=557292",
-     "t": "2026-12-21T17:42:00+09:00",
-     "by": "ngetnews.com"
-    },
-    {
-     "title": "한 번 충전에 1130㎞…현대차, 수소전기 저상 광역버스 첫선",
-     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071887",
-     "t": "2026-12-21T17:30:00+09:00",
-     "by": "iusm.co.kr"
     }
    ]
   },
@@ -146,42 +146,6 @@
    ]
   },
   {
-   "name": "전기차",
-   "count": 23,
-   "items": [
-    {
-     "title": "“다른 것도 아니고 브레이크인데” 2억원짜리 中 전기차의 설계 결함…...",
-     "link": "https://www.sedaily.com/article/20129414?ref=naver",
-     "t": "2026-12-21T18:12:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "“2억원인데 무서워서 타겠나” 中 고급 전기차 브레이크 결함…2만5000...",
-     "link": "https://www.sedaily.com/article/20129414?ref=naver",
-     "t": "2026-12-21T18:12:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "이영실 서울시의원 발의 전기차 화재 예방 조례 개정안 상임위 통과",
-     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1110473",
-     "t": "2026-12-21T16:16:00+09:00",
-     "by": "discoverynews.kr"
-    },
-    {
-     "title": "의왕 자동차 전시장에서 불나 4명 대피...\" 전기차 화재 추정\"",
-     "link": "https://www.ytn.co.kr/_ln/0103_202612211610176622",
-     "t": "2026-12-21T16:10:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "현대차, 中서 2000만원 전기차 선봬…국내선 왜 못 만드나",
-     "link": "https://www.bloter.net/news/articleView.html?idxno=681971",
-     "t": "2026-12-21T15:24:00+09:00",
-     "by": "bloter.net"
-    }
-   ]
-  },
-  {
    "name": "장관 표창",
    "count": 11,
    "items": [
@@ -214,6 +178,42 @@
      "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/21/2026122190238.html",
      "t": "2026-12-21T17:47:00+09:00",
      "by": "tvchosun.com"
+    }
+   ]
+  },
+  {
+   "name": "전기차",
+   "count": 21,
+   "items": [
+    {
+     "title": "“다른 것도 아니고 브레이크인데” 2억원짜리 中 전기차의 설계 결함…...",
+     "link": "https://www.sedaily.com/article/20129414?ref=naver",
+     "t": "2026-12-21T18:12:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "“2억원인데 무서워서 타겠나” 中 고급 전기차 브레이크 결함…2만5000...",
+     "link": "https://www.sedaily.com/article/20129414?ref=naver",
+     "t": "2026-12-21T18:12:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "이영실 서울시의원 발의 전기차 화재 예방 조례 개정안 상임위 통과",
+     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1110473",
+     "t": "2026-12-21T16:16:00+09:00",
+     "by": "discoverynews.kr"
+    },
+    {
+     "title": "의왕 자동차 전시장에서 불나 4명 대피...\" 전기차 화재 추정\"",
+     "link": "https://www.ytn.co.kr/_ln/0103_202612211610176622",
+     "t": "2026-12-21T16:10:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "현대차, 中서 2000만원 전기차 선봬…국내선 왜 못 만드나",
+     "link": "https://www.bloter.net/news/articleView.html?idxno=681971",
+     "t": "2026-12-21T15:24:00+09:00",
+     "by": "bloter.net"
     }
    ]
   }

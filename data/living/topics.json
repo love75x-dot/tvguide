@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:10:49.370178+09:00",
+ "updated": "2026-12-21T21:08:47.138922+09:00",
  "topics": [
   {
    "name": "김장",
@@ -9,6 +9,18 @@
     "추천"
    ],
    "items": [
+    {
+     "title": "울릉중학생들 김장 체험 교육",
+     "link": "https://www.ksmnews.co.kr/news/view.php?idx=634047",
+     "t": "2026-12-21T20:56:00+09:00",
+     "by": "ksmnews.co.kr"
+    },
+    {
+     "title": "한국부동산원, 대구 독립유공자·후손 250가구에 김장 김치 전달",
+     "link": "http://www.breaknews.com/1262488",
+     "t": "2026-12-21T20:40:00+09:00",
+     "by": "breaknews.com"
+    },
     {
      "title": "원광대병원·원누리후원회, 익산에 김장 김치 기탁",
      "link": "https://sjbnews.com/news/news.php?number=896065",
@@ -26,18 +38,6 @@
      "link": "http://www.gndomin.com/news/articleView.html?idxno=501901",
      "t": "2026-12-21T18:20:00+09:00",
      "by": "gndomin.com"
-    },
-    {
-     "title": "진주교육지원청 학생 지원 김장 담그기 봉사",
-     "link": "http://www.gndomin.com/news/articleView.html?idxno=501906",
-     "t": "2026-12-21T18:19:00+09:00",
-     "by": "gndomin.com"
-    },
-    {
-     "title": "제주외국어고 젤코바4-H 동아리 학생일동, 이웃사랑 김장 김치 나눔",
-     "link": "https://www.newsjeju.net/news/articleView.html?idxno=430157",
-     "t": "2026-12-21T18:02:00+09:00",
-     "by": "newsjeju.net"
     }
    ]
   },
@@ -84,11 +84,17 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 59,
+   "count": 60,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "난방 비 아끼려다 혈압 오를라… 실내 ‘18도 이상’ 유지하세요",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/22/20261222015001?wlog_tag3=naver",
+     "t": "2026-12-21T20:21:00+09:00",
+     "by": "seoul.co.kr"
+    },
     {
      "title": "서귀포칠십리라이온스클럽, 중앙동 주거취약계층에 난방 비 300만원 기탁",
      "link": "https://www.newsjeju.net/news/articleView.html?idxno=430168",
@@ -112,12 +118,46 @@
      "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751315",
      "t": "2026-12-21T17:59:00+09:00",
      "by": "polinews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "동파",
+   "kind": "계절 살림",
+   "count": 10,
+   "angles": [
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "사람 안 사는 집이 화재· 동파 더 위험…종로 곳곳 살피는 ‘빈집 안전...",
+     "link": "https://www.khan.co.kr/article/202612212044025",
+     "t": "2026-12-21T20:44:00+09:00",
+     "by": "khan.co.kr"
     },
     {
-     "title": "파마리서치, 난방 취약계층에 연탄 1만 장 성금 2000만 원 전달",
-     "link": "https://www.munhwa.com/article/11640298?ref=naver",
-     "t": "2026-12-21T17:58:00+09:00",
-     "by": "munhwa.com"
+     "title": "한파에 멈추는 수돗물 없도록…계룡시, 동파 예방 선제 대응",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033717",
+     "t": "2026-12-21T18:50:00+09:00",
+     "by": "m-i.kr"
+    },
+    {
+     "title": "부안군, 겨울철 상수도시설 동파 방지 대책 본격 추진",
+     "link": "https://sjbnews.com/news/news.php?number=896018",
+     "t": "2026-12-21T18:27:00+09:00",
+     "by": "sjbnews.com"
+    },
+    {
+     "title": "계룡시, '한파 대비 동파 예방 '... 주요 구경 예비계량기 각 30전 확보",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=520824",
+     "t": "2026-12-21T14:06:00+09:00",
+     "by": "newsworker.co.kr"
+    },
+    {
+     "title": "계룡시, 겨울철 수도계량기 동파 예방 총력 대응",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118873",
+     "t": "2026-12-21T14:00:00+09:00",
+     "by": "ccdn.co.kr"
     }
    ]
   },
@@ -163,44 +203,6 @@
    ]
   },
   {
-   "name": "동파",
-   "kind": "계절 살림",
-   "count": 9,
-   "angles": [],
-   "items": [
-    {
-     "title": "한파에 멈추는 수돗물 없도록…계룡시, 동파 예방 선제 대응",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033717",
-     "t": "2026-12-21T18:50:00+09:00",
-     "by": "m-i.kr"
-    },
-    {
-     "title": "부안군, 겨울철 상수도시설 동파 방지 대책 본격 추진",
-     "link": "https://sjbnews.com/news/news.php?number=896018",
-     "t": "2026-12-21T18:27:00+09:00",
-     "by": "sjbnews.com"
-    },
-    {
-     "title": "계룡시, '한파 대비 동파 예방 '... 주요 구경 예비계량기 각 30전 확보",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=520824",
-     "t": "2026-12-21T14:06:00+09:00",
-     "by": "newsworker.co.kr"
-    },
-    {
-     "title": "계룡시, 겨울철 수도계량기 동파 예방 총력 대응",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118873",
-     "t": "2026-12-21T14:00:00+09:00",
-     "by": "ccdn.co.kr"
-    },
-    {
-     "title": "계룡시, 수도계량기 동파 예방 총력 대응",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200796",
-     "t": "2026-12-21T13:12:00+09:00",
-     "by": "ggilbo.com"
-    }
-   ]
-  },
-  {
    "name": "트리",
    "kind": "인테리어·가구",
    "count": 7,
@@ -241,7 +243,7 @@
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 6,
+   "count": 5,
    "angles": [],
    "items": [
     {
@@ -488,6 +490,28 @@
    ]
   },
   {
+   "name": "벽지",
+   "kind": "인테리어·가구",
+   "count": 2,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "울진군, 벽지 마을 소규모 수도시설 전기 ·통신 요금 지원",
+     "link": "http://www.phmbc.co.kr/www/news/desk_news?idx=206006&mode=view",
+     "t": "2026-12-21T20:42:00+09:00",
+     "by": "phmbc.co.kr"
+    },
+    {
+     "title": "더위 잡는 지붕, 습기 먹는 벽지…알아서 쾌적해지는 '집'",
+     "link": "https://www.dongascience.com/news/view/81430",
+     "t": "2026-12-19T08:01:00+09:00",
+     "by": "dongascience.com"
+    }
+   ]
+  },
+  {
    "name": "인테리어",
    "kind": "인테리어·가구",
    "count": 2,
@@ -581,20 +605,6 @@
    ]
   },
   {
-   "name": "대청소",
-   "kind": "청소·세탁",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "“미안하다, 버릴게요” 츄, 연말 대청소 중 냉동실서 발견한 3년전 식...",
-     "link": "https://www.sportsseoul.com/news/read/1657577?ref=naver",
-     "t": "2026-12-18T20:28:00+09:00",
-     "by": "sportsseoul.com"
-    }
-   ]
-  },
-  {
    "name": "매트리스",
    "kind": "인테리어·가구",
    "count": 1,
@@ -671,20 +681,6 @@
    ]
   },
   {
-   "name": "벽지",
-   "kind": "인테리어·가구",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "더위 잡는 지붕, 습기 먹는 벽지…알아서 쾌적해지는 '집'",
-     "link": "https://www.dongascience.com/news/view/81430",
-     "t": "2026-12-19T08:01:00+09:00",
-     "by": "dongascience.com"
-    }
-   ]
-  },
-  {
    "name": "뽁뽁이",
    "kind": "계절 살림",
    "count": 1,
@@ -741,6 +737,20 @@
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097504",
      "t": "2026-12-21T13:34:00+09:00",
      "by": "shinailbo.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "이사",
+   "kind": "정리·수납",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "박경혜, 이사 간 성북구 집 하자에 비판 쏟아지자... \"집주인 너무 좋으...",
+     "link": "https://www.insight.co.kr/news/586938",
+     "t": "2026-12-21T15:34:00+09:00",
+     "by": "insight.co.kr"
     }
    ]
   }

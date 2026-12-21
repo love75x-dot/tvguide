@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T20:10:49.370178+09:00",
+ "updated": "2026-12-21T21:08:47.138922+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 41,
+   "count": 40,
    "angles": [
     "먹는 법",
     "부작용",
@@ -87,7 +87,7 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 11,
+   "count": 10,
    "angles": [],
    "items": [
     {
@@ -119,46 +119,6 @@
      "link": "https://kormedi.com/?p=2927503",
      "t": "2026-12-20T22:02:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "독감",
-   "kind": "질환·증상",
-   "count": 11,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "전남광주 영하권 추위에 독감 환자 ↑",
-     "link": "https://www.nocutnews.co.kr/news/6625221?utm_source=naver&utm_medium=article&utm_campaign=20261221195841",
-     "t": "2026-12-21T19:59:00+09:00",
-     "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "돈 주고도 못 맞는 독감 백신… 무료접종 14세 확대에 ‘수급난’",
-     "link": "https://www.kyeongin.com/article/1777286",
-     "t": "2026-12-21T19:50:00+09:00",
-     "by": "kyeongin.com"
-    },
-    {
-     "title": "한풀 꺾여도 여전히 '극성'…인천 독감 두달 새 3배",
-     "link": "https://news.ifm.kr/news/articleView.html?idxno=487949",
-     "t": "2026-12-21T16:32:00+09:00",
-     "by": "ifm.kr"
-    },
-    {
-     "title": "[가전 트렌드] 독감 유행에 겨울철 건강 관리 관심… 건강 한 하루 여는 ...",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=158635",
-     "t": "2026-12-21T14:48:00+09:00",
-     "by": "ibabynews.com"
-    },
-    {
-     "title": "독감 유행에 겨울철 건강 관리 관심…생활가전업계 맞춤형 제품 주목",
-     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134387",
-     "t": "2026-12-21T10:56:00+09:00",
-     "by": "dailysmart.co.kr"
     }
    ]
   },
@@ -203,52 +163,17 @@
    ]
   },
   {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 9,
-   "angles": [
-    "먹는 법",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "오은영 박사, 19kg 감량 다이어트 성공",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306089",
-     "t": "2026-12-21T17:14:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "아침 공복엔 '이것' 드세요…다이어트 전문의도 매일 먹는 음식 '3가지'...",
-     "link": "https://www.wikitree.co.kr/articles/1185052",
-     "t": "2026-12-21T15:14:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "서울 쓰레기 하루 32t 줄였다…내년엔 기업도 '폐기물 다이어트 '",
-     "link": "https://www.fnnews.com/news/202612211039428656",
-     "t": "2026-12-21T14:01:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "KT알파 쇼핑 \"미리 준비하는 새해 다이어트\"",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506488",
-     "t": "2026-12-21T12:05:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "술 안 팔리는데 돈은 더 벌었네…○○○ 다이어트 때문? [주末머니]",
-     "link": "https://view.asiae.co.kr/article/2026121718124099648",
-     "t": "2026-12-20T08:37:00+09:00",
-     "by": "view.asiae.co.kr"
-    }
-   ]
-  },
-  {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 9,
+   "count": 10,
    "angles": [],
    "items": [
+    {
+     "title": "JW중외제약 보팡글루타이드 당뇨 3상 승인",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49869",
+     "t": "2026-12-21T20:38:00+09:00",
+     "by": "newstopkorea.com"
+    },
     {
      "title": "JW중외제약, '2주 1회' 당뇨 신약 국내 3상 승인…2027년 임상 착수",
      "link": "https://www.youthdaily.co.kr/news/article.html?no=231493",
@@ -272,12 +197,126 @@
      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1437687",
      "t": "2026-12-21T17:26:00+09:00",
      "by": "daily.hankooki.com"
+    }
+   ]
+  },
+  {
+   "name": "독감",
+   "kind": "질환·증상",
+   "count": 10,
+   "angles": [],
+   "items": [
+    {
+     "title": "전남광주 영하권 추위에 독감 환자 ↑",
+     "link": "https://www.nocutnews.co.kr/news/6625221?utm_source=naver&utm_medium=article&utm_campaign=20261221195841",
+     "t": "2026-12-21T19:59:00+09:00",
+     "by": "nocutnews.co.kr"
     },
     {
-     "title": "JW중외제약, 보팡글루타이드 당뇨·비만 아우르는 대사질환 신약 개발 ...",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=735190",
-     "t": "2026-12-21T16:56:00+09:00",
-     "by": "newstnt.com"
+     "title": "돈 주고도 못 맞는 독감 백신… 무료접종 14세 확대에 ‘수급난’",
+     "link": "https://www.kyeongin.com/article/1777286",
+     "t": "2026-12-21T19:50:00+09:00",
+     "by": "kyeongin.com"
+    },
+    {
+     "title": "한풀 꺾여도 여전히 '극성'…인천 독감 두달 새 3배",
+     "link": "https://news.ifm.kr/news/articleView.html?idxno=487949",
+     "t": "2026-12-21T16:32:00+09:00",
+     "by": "ifm.kr"
+    },
+    {
+     "title": "[가전 트렌드] 독감 유행에 겨울철 건강 관리 관심… 건강 한 하루 여는 ...",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=158635",
+     "t": "2026-12-21T14:48:00+09:00",
+     "by": "ibabynews.com"
+    },
+    {
+     "title": "독감 유행에 겨울철 건강 관리 관심…생활가전업계 맞춤형 제품 주목",
+     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134387",
+     "t": "2026-12-21T10:56:00+09:00",
+     "by": "dailysmart.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 9,
+   "angles": [
+    "먹는 법",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "연말연초 다이어트 수요 잡는다…KT알파 쇼핑, 비에날씬 단독 방송",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065612018268232",
+     "t": "2026-12-21T20:22:00+09:00",
+     "by": "megaeconomy.co.kr"
+    },
+    {
+     "title": "오은영 박사, 19kg 감량 다이어트 성공",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306089",
+     "t": "2026-12-21T17:14:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "아침 공복엔 '이것' 드세요…다이어트 전문의도 매일 먹는 음식 '3가지'...",
+     "link": "https://www.wikitree.co.kr/articles/1185052",
+     "t": "2026-12-21T15:14:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "서울 쓰레기 하루 32t 줄였다…내년엔 기업도 '폐기물 다이어트 '",
+     "link": "https://www.fnnews.com/news/202612211039428656",
+     "t": "2026-12-21T14:01:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "KT알파 쇼핑 \"미리 준비하는 새해 다이어트\"",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506488",
+     "t": "2026-12-21T12:05:00+09:00",
+     "by": "enewstoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "[뉴공 아카이브]백세위원회: 단순 건망증과 치매 초기 증상 구별법은? ...",
+     "link": "http://www.ddanzi.com/902196464",
+     "t": "2026-12-21T20:50:00+09:00",
+     "by": "ddanzi.com"
+    },
+    {
+     "title": "타임X AI, 혈액 진단에 AI 인프라 접목…'치매 예방 플랫폼' 사업 검토",
+     "link": "https://www.hinews.co.kr/view.php?ud=2026122116561984954860f00ac1_48",
+     "t": "2026-12-21T16:58:00+09:00",
+     "by": "hinews.co.kr"
+    },
+    {
+     "title": "타임X AI, 혈액 진단에 AI 접목 치매 예방 플랫폼 검토",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896820",
+     "t": "2026-12-21T15:44:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
+    {
+     "title": "타임X AI, 혈액 진단 기술에 AI 접목…치매 예방 플랫폼 사업 검토",
+     "link": "https://view.asiae.co.kr/article/2026122114441198317",
+     "t": "2026-12-21T14:44:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "어르신 치매 예방·관리 나선다…양천구, 맞춤형 인지건강 프로그램 운...",
+     "link": "https://biz.heraldcorp.com/article/10974912?ref=naver",
+     "t": "2026-12-20T08:43:00+09:00",
+     "by": "biz.heraldcorp.com"
     }
    ]
   },
@@ -322,47 +361,6 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "타임X AI, 혈액 진단에 AI 인프라 접목…'치매 예방 플랫폼' 사업 검토",
-     "link": "https://www.hinews.co.kr/view.php?ud=2026122116561984954860f00ac1_48",
-     "t": "2026-12-21T16:58:00+09:00",
-     "by": "hinews.co.kr"
-    },
-    {
-     "title": "타임X AI, 혈액 진단에 AI 접목 치매 예방 플랫폼 검토",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896820",
-     "t": "2026-12-21T15:44:00+09:00",
-     "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "타임X AI, 혈액 진단 기술에 AI 접목…치매 예방 플랫폼 사업 검토",
-     "link": "https://view.asiae.co.kr/article/2026122114441198317",
-     "t": "2026-12-21T14:44:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "어르신 치매 예방·관리 나선다…양천구, 맞춤형 인지건강 프로그램 운...",
-     "link": "https://biz.heraldcorp.com/article/10974912?ref=naver",
-     "t": "2026-12-20T08:43:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "인지기능만 챙기다 콩팥 놓친다…치매 환자가 꼭 경계할 급성 질환 [헬...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/17/20261217500292?wlog_tag3=naver",
-     "t": "2026-12-19T21:41:00+09:00",
-     "by": "seoul.co.kr"
-    }
-   ]
-  },
-  {
    "name": "단백질",
    "kind": "영양제",
    "count": 5,
@@ -400,41 +398,6 @@
      "link": "https://kormedi.com/?p=2927866",
      "t": "2026-12-19T18:02:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 4,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "첨가당 많이 먹으면, 수면의 질 떨어진다… ‘노인 남성’ 주의",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/21/2026122101672.html",
-     "t": "2026-12-21T15:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "쉬어도 피곤한 직장인, 수면 습관·복용약부터 살펴야",
-     "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88890",
-     "t": "2026-12-21T14:18:00+09:00",
-     "by": "ikoreanspirit.com"
-    },
-    {
-     "title": "주말에 몰아 자도 피곤한 이유, 수면은 '시간'보다 '규칙'이 먼저다",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853706",
-     "t": "2026-12-20T20:50:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "삼성전자, 갤럭시 워치 수면 무호흡 임상 결과 공개… 헬스케어 기능 확...",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364723",
-     "t": "2026-12-18T20:20:00+09:00",
-     "by": "biztribune.co.kr"
     }
    ]
   },
@@ -490,6 +453,35 @@
      "link": "https://www.sportschosun.com/life/2026-12-19/202612190100110400008481",
      "t": "2026-12-19T09:27:00+09:00",
      "by": "sportschosun.com"
+    }
+   ]
+  },
+  {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 3,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "첨가당 많이 먹으면, 수면의 질 떨어진다… ‘노인 남성’ 주의",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/21/2026122101672.html",
+     "t": "2026-12-21T15:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "쉬어도 피곤한 직장인, 수면 습관·복용약부터 살펴야",
+     "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88890",
+     "t": "2026-12-21T14:18:00+09:00",
+     "by": "ikoreanspirit.com"
+    },
+    {
+     "title": "주말에 몰아 자도 피곤한 이유, 수면은 '시간'보다 '규칙'이 먼저다",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853706",
+     "t": "2026-12-20T20:50:00+09:00",
+     "by": "jemin.com"
     }
    ]
   },

@@ -1,13 +1,13 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-21 20:10 (한국 시간)
+갱신: 2026-12-21 21:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 122건) · 많이 다룬 방향: 추천
 - **전기요금** (생활비·절약, 기사 106건) · 많이 다룬 방향: 절약
-- **난방** (계절 살림, 기사 59건) · 많이 다룬 방향: 절약
+- **난방** (계절 살림, 기사 60건) · 많이 다룬 방향: 절약
+- **동파** (계절 살림, 기사 10건) · 많이 다룬 방향: 주의
 - **곰팡이** (청소·세탁, 기사 9건) · 많이 다룬 방향: 방법, 주의
-- **동파** (계절 살림, 기사 9건)
 - **트리** (인테리어·가구, 기사 7건)
-- **관리비** (생활비·절약, 기사 6건)
+- **관리비** (생활비·절약, 기사 5건)
 - **난방비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 추천
 - **보일러** (계절 살림, 기사 4건)
 - **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 방법
@@ -15,7 +15,7 @@
 - **단열** (계절 살림, 기사 3건) · 많이 다룬 방향: 절약
 - **정리** (정리·수납, 기사 3건)
 - **커튼** (인테리어·가구, 기사 3건) · 많이 다룬 방향: 방법, 주의
-- **인테리어** (인테리어·가구, 기사 2건)
+- **벽지** (인테리어·가구, 기사 2건) · 많이 다룬 방향: 절약
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **여행상품** (여가·생활편의) 클릭 ▲300% · 블로그 후기 4858507
@@ -34,6 +34,15 @@
 - 할인행사: 블프(~2027-01-24), 넾다세일, 십일절
 
 ## 최근 리빙 소식
+- 울릉중학생들 김장 체험 교육 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=634047
+- 사람 안 사는 집이 화재· 동파 더 위험…종로 곳곳 살피는 ‘빈집 안전... (khan.co.kr) https://www.khan.co.kr/article/202612212044025
+- 에너지 공기업, 전력망·기술·안전 기반 확충…지역사회 상생도 과제 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7199961
+- 울진군, 벽지 마을 소규모 수도시설 전기 ·통신 요금 지원 (phmbc.co.kr) http://www.phmbc.co.kr/www/news/desk_news?idx=206006&mode=view
+- [위키 꿀팁 ] 세탁기 호스 5년 넘었다면 바꾸세요…한겨울 물난리 막아요 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185155
+- '2026 홈·테이블데코페어' 폐막..국내외 500여개 브랜드 참가 (breaknews.com) http://www.breaknews.com/1262491
+- 한국부동산원, 대구 독립유공자·후손 250가구에 김장 김치 전달 (breaknews.com) http://www.breaknews.com/1262488
+- 홈앤쇼핑, 고객 불편 잡고 AI로 서비스 혁신…소비자중심경영 강화 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065612433767685
+- 난방 비 아끼려다 혈압 오를라… 실내 ‘18도 이상’ 유지하세요 (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/22/20261222015001?wlog_tag3=naver
 - “감염 환자 10명 중 7명 사망”…뇌에 고름 만드는 ‘검은 곰팡이 ’ 美... (kormedi.com) https://kormedi.com/?p=2928130
 - 서귀포칠십리라이온스클럽, 중앙동 주거취약계층에 난방 비 300만원 기탁 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=430168
 - 울산 분산에너지 확대로 연간 전기 료 최대 4300억 절감 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075779
@@ -45,12 +54,3 @@
 - 한파에 멈추는 수돗물 없도록…계룡시, 동파 예방 선제 대응 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2033717
 - [분석②] 테슬라, 에너지 이익이 영업이익 넘었다…로보택시는 웨이모에... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=98422
 - [더밸류 브리핑] 오늘의 키움증권 소식...대학생 앰버서더 모집·자립준... (thevaluenews.co.kr) http://www.thevaluenews.co.kr/news/view.php?idx=204633
-- 전기요금 내년 1분기도 동결…한전 부채 209조원 ‘빨간불’ (donga.com) https://www.donga.com/news/Economy/article/all/20261221/135241105/1
-- "밀린 수술비 해결로 희망 느껴"… 복지 빈틈 채운 '기아대책' (fnnews.com) https://www.fnnews.com/news/202612211830535783
-- 원광대병원·원누리후원회, 익산에 김장 김치 기탁 (sjbnews.com) https://sjbnews.com/news/news.php?number=896065
-- 부안군, 겨울철 상수도시설 동파 방지 대책 본격 추진 (sjbnews.com) https://sjbnews.com/news/news.php?number=896018
-- 아너스클럽 제2회 김장 체험· 나눔 페스티벌 (sjbnews.com) https://sjbnews.com/news/news.php?number=896021
-- “ 겨울철 난방 비 부담 완화”…남부발전, 안동 저소득 모자가정에 온열... (mk.co.kr) https://www.mk.co.kr/article/12239610
-- 전기요금 현실화 또 멈췄다…한전 부채 210조·전력망 투자 '비상' (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376335
-- 통영교육지원청, 이주배경 학생들과 함께하는 ' 김장 그리고 어울림' 개... (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=501901
-- 한전, 내년 1분기 전기요금 동결…연료비 상승 부담 지속 (ntoday.co.kr) https://www.ntoday.co.kr/news/articleView.html?idxno=131849

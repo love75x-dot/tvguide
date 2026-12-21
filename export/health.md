@@ -1,23 +1,40 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-21 19:10 (한국 시간)
+갱신: 2026-12-21 20:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 40건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
-- **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
+- **혈당** (질환·증상, 기사 41건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
+- **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 에 좋은
 - **감기** (질환·증상, 기사 11건)
+- **독감** (질환·증상, 기사 11건) · 많이 다룬 방향: 에 좋은
 - **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 9건) · 많이 다룬 방향: 먹는 법, 효능
 - **당뇨** (질환·증상, 기사 9건)
-- **독감** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은
-- **걷기** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능
+- **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
 - **단백질** (영양제, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용
-- **수면** (운동·생활, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법, 효능
+- **수면** (운동·생활, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법
 - **대장암** (질환·증상, 기사 3건)
 - **두통** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 먹는 법
 - **커피** (식품·제철, 기사 3건) · 많이 다룬 방향: 먹는 법, 부작용
 - **면역력** (질환·증상, 기사 2건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- 우리 아이 건강 무엇이든 물어보세요 / 서울대 보라매병원 소아청소년과... (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98635
+- 피부 건강 무엇이든 물어보세요 / 서울대병원 피부과 정진호 [정진호쇼... (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98636
+- 삼성서울병원, 미세먼지 예보 응급의료 이용 영향 연구 자마 헬스 포럼... (medigatenews.com) https://www.medigatenews.com/news/2325729125
+- 당뇨병으로 느려진 위 운동 …감각신경 활성화로 개선 가능성 열어 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103006
+- "하루 8시간 자도 안심 못 한다?"… 심장 건강 에 중요한 두 가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71626
+- 전남광주 영하권 추위에 독감 환자 ↑ (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6625221?utm_source=naver&utm_medium=article&utm_campaign=20261221195841
+- 돈 주고도 못 맞는 독감 백신… 무료접종 14세 확대에 ‘수급난’ (kyeongin.com) https://www.kyeongin.com/article/1777286
+- ‘37kg 감량’ 풍자, 잇몸 치료 끝났다..바로 술 먹방 “ 혈당 스파이크로... (osen.co.kr) http://www.osen.co.kr/article/G1112925866
+- [사설]노쇠 전단계 노인 건강 대응전략 있어야 (gnnews.co.kr) https://www.gnnews.co.kr/news/articleView.html?idxno=652057
+- '우리동네 건강왕' 필수 미네랄 마그네슘, 부족하면 근육 경련·부정맥... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854036
+- 中 우루무치서 메르스 3명 발생·1명 사망…질병청 “국내 위험도 낮음... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979108
+- 김경우 서울시의원 발의 구강건강·공공심야약국 조례안 2건 본회의 통... (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1110486
+- 춘천경찰, 정신 질환 치료·위기가정 지원…첫 대상자 2명 선정 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6625208?utm_source=naver&utm_medium=article&utm_campaign=20261221192441
+- 매일 죽어라 운동했는데 얼굴이 왜 늙지?…근육이 내보낸 '이것' 때문 [... (imaeil.com) https://www.imaeil.com/page/view/2026121812485216575
+- [제9회 대한민국 강소기업 대상] 동은 36년 식품 원료 기술…고객 맞춤 ... (smedaily.co.kr) http://www.smedaily.co.kr/news/articleView.html?idxno=367802
+- [제9회 대한민국 강소기업 대상] 씨에이치 좋은푸드 붕어빵·호떡 등 전... (smedaily.co.kr) http://www.smedaily.co.kr/news/articleView.html?idxno=367799
+- 전남 65세 이상 ‘노쇠’ 위험…“선제적 건강관리 중요” (jndn.com) http://www.jndn.com/article.php?aid=1797848049445393014
 - 경기도, 한랭질환 진단비 15만원 지급… 빙판길 사고도 보상 (safetynews.co.kr) https://www.safetynews.co.kr/news/articleView.html?idxno=252245
 - 건강검진은 증상 없을 때가 적기…연말에 꼭 체크해야 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0700&key=20261222.22014005764
 - 초가공식품이라고 다 해로울까?…"관건은 전체 식단의 질" (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71712
@@ -31,20 +48,3 @@
 - 차바이오F&C, 동물자유연대에 영양제 후원…올 들어 두 번째 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1437708
 - 기온 급하강… 겨울철 건강관리 '빨간불' (jjn.co.kr) http://www.jjn.co.kr/news/articleView.html?idxno=1060750
 - 액운은 쫓고 건강 은 채우고…동짓날 즐기는 팥죽 한 그릇 [이슈픽] (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744310&ref=A
-- 한미약품, 5800만달러 면역항암제 도입 계약 상대 변경 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124622
-- 전재수 시장, 쪽방촌·전통시장 찾아 겨울철 화재 예방 현장 점검 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3788235
-- 닥스메디, DENTEX 통해 맞춤형 예방 진료 솔루션 제안 (dentalnews.or.kr) https://www.dentalnews.or.kr/news/article.html?no=49026
-- 강원랜드, 영월의료원과 맞손…"임직원 건강복지 증진 앞장" (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761758
-- [이지은 칼럼] 식품안전에는 연말 휴가가 없다 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=327665
-- ‘17kg 감량’ 김민하, 여전한 뼈말라 몸매…유지 비결은 ‘이 운동’? (kormedi.com) https://kormedi.com/?p=2928492
-- [슬미로운 치아백서] 널뛰는 겨울 기온, 감기 시럽과 비타민제로 치아가... (ajunews.com) https://www.ajunews.com/view/20261221175925278
-- 삼성 갤럭시 워치, 수면무호흡 조기 발견 가능성···의료기기 활용은... (polinews.co.kr) https://www.polinews.co.kr/news/articleView.html?idxno=751297
-- 목포시, 해양사고 예방 어업인 안전교육 (jndn.com) http://www.jndn.com/article.php?aid=1797843443445360109
-- 서울대 조경디자인성능연구실·랩디에이치, 미국 LAF 연구팀 선정 (lak.co.kr) http://www.lak.co.kr/news/boardview.php?id=24595
-- 가톨릭대 김혜령 교수, 온라인 게시글 분석해 당뇨병 아동 돌봄 어려움... (kyosu.net) https://www.kyosu.net/news/articleView.html?idxno=214056
-- 순천시 원도심건강생활지원센터 시범운영…내년 1월 4일 정식 개소 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6625150?utm_source=naver&utm_medium=article&utm_campaign=20261221175340
-- 2026 동지 날짜 언제?... 이날 먹으면 복 나간다는 음식 정체 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1200908
-- JW중외제약, '2주 1회' 당뇨 신약 국내 3상 승인…2027년 임상 착수 (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231493
-- 겨울만 되면 무기력하고 단 음식만 당긴다면, 게으름이 아니라 '계절성... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854009
-- “알아서 스스로 보호했다”…‘미세먼지 예보’ 의외의 효과 (nongmin.com) https://www.nongmin.com/article/20261221500345
-- [질병과 건강 이야기] 겨울감기 나을 틈을 줘야 한다 (busan.com) https://www.busan.com/view/busan/view.php?code=2026122117495048047

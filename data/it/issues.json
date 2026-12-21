@@ -1,46 +1,64 @@
 {
- "updated": "2026-12-21T19:10:54.826182+09:00",
+ "updated": "2026-12-21T20:10:49.370178+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 63,
+   "count": 64,
    "items": [
     {
-     "title": "현대차증권, 해킹 사고 발생…고객 1만9225명 정보 유출",
-     "link": "https://dealsite.co.kr/articles/175075",
-     "t": "2026-12-21T18:48:00+09:00",
-     "by": "dealsite.co.kr"
+     "title": "커플 앱 '비트윈' 해킹 …이용자 개인정보 유출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210410",
+     "t": "2026-12-21T19:52:00+09:00",
+     "by": "dailysecu.com"
     },
     {
-     "title": "'도 산하기관 9곳 해킹 '… 사이버 보안 비상",
-     "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1060772",
-     "t": "2026-12-21T18:40:00+09:00",
-     "by": "jjn.co.kr"
+     "title": "여행 플랫폼 '노는법' 해킹 …주민등록번호·환불계좌 등 개인정보 유출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210409",
+     "t": "2026-12-21T19:48:00+09:00",
+     "by": "dailysecu.com"
     },
     {
-     "title": "화이트해커 품는 기업들…AI발 해킹 공포에 보안 인재 ‘쟁탈전’ [엣지...",
-     "link": "https://biz.heraldcorp.com/article/10975570?ref=naver",
-     "t": "2026-12-21T18:40:00+09:00",
-     "by": "biz.heraldcorp.com"
+     "title": "벨기에 세무당국도 해킹 피해…60만명 개인정보 유출",
+     "link": "https://www.yna.co.kr/view/AKR20261221163700082?input=1195m",
+     "t": "2026-12-21T19:48:00+09:00",
+     "by": "yna.co.kr"
     },
     {
-     "title": "AI발 해킹 공포에 ‘화이트해커’ 쟁탈전",
-     "link": "https://biz.heraldcorp.com/article/10975863?ref=naver",
-     "t": "2026-12-21T18:40:00+09:00",
-     "by": "biz.heraldcorp.com"
+     "title": "현대차증권 해킹 발생…\"1만9225명 고객 정보 유출 \"",
+     "link": "https://www.fntimes.com/html/view.php?ud=2026122115422618270f4390e77d_18",
+     "t": "2026-12-21T19:32:00+09:00",
+     "by": "fntimes.com"
     },
     {
-     "title": "[MTN NOW] 정진완 우리은행장, 해킹 사고 사과…\"원인 철저히 규명\"",
-     "link": "https://news.mtn.co.kr/article/2026122115324836447",
-     "t": "2026-12-21T18:34:00+09:00",
-     "by": "mtn.co.kr"
+     "title": "전북도 산하 기관 업무시스템 해킹 돼…“피해 파악중”",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744392&ref=A",
+     "t": "2026-12-21T19:22:00+09:00",
+     "by": "kbs.co.kr"
     }
    ]
   },
   {
    "name": "개인정보 유출",
-   "count": 29,
+   "count": 30,
    "items": [
+    {
+     "title": "커플 앱 '비트윈' 해킹 …이용자 개인정보 유출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210410",
+     "t": "2026-12-21T19:52:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "여행 플랫폼 '노는법' 해킹 …주민등록번호·환불계좌 등 개인정보 유출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210409",
+     "t": "2026-12-21T19:48:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "벨기에 세무당국도 해킹 피해…60만명 개인정보 유출",
+     "link": "https://www.yna.co.kr/view/AKR20261221163700082?input=1195m",
+     "t": "2026-12-21T19:48:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "[단독] '국가대표 AI'도 뚫렸다…업스테이지, 고객 개인정보 유출",
      "link": "https://news.mtn.co.kr/article/2026122118533632423",
@@ -52,30 +70,48 @@
      "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63420",
      "t": "2026-12-21T18:16:00+09:00",
      "by": "gamevu.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "우리은행",
+   "count": 18,
+   "items": [
+    {
+     "title": "우리은행, 25개 부서장과 사고 발생 전주에 긴급 대응책 논의하나마나…...",
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246927",
+     "t": "2026-12-21T19:38:00+09:00",
+     "by": "job-post.co.kr"
     },
     {
-     "title": "현대차증권, 고객 1만9225명 개인정보 유출 …홈페이지 긴급 점검 지속",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142801",
-     "t": "2026-12-21T18:04:00+09:00",
-     "by": "e-science.co.kr"
+     "title": "우리은행 \"3년 내 AI 네이티브 뱅크\"...핵심 업무에 에이전트 250개 투입",
+     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=109032",
+     "t": "2026-12-21T19:18:00+09:00",
+     "by": "womentimes.co.kr"
     },
     {
-     "title": "증권사 개인정보 유출 잇따라…재발 방지 대책에도 사고는 계속",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065603128842454",
-     "t": "2026-12-21T18:04:00+09:00",
-     "by": "megaeconomy.co.kr"
+     "title": "[더밸류 브리핑] 오늘의 우리금융 소식...우리은행·우리카드",
+     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204636",
+     "t": "2026-12-21T18:40:00+09:00",
+     "by": "thevaluenews.co.kr"
     },
     {
-     "title": "한수원, 전·현직 임직원 1만6993명 개인정보 유출 …닷새 만에 인지",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632926",
-     "t": "2026-12-21T17:48:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "우리은행, 전문가 '암묵지'까지 AI 에 담았다…'잘못된 판단' 책임은",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199948",
+     "t": "2026-12-21T18:24:00+09:00",
+     "by": "weekly.hankooki.com"
+    },
+    {
+     "title": "옥일진 우리은행 부행장 \" AI 에이전트로 기업대출 10→6일로 단축\"",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907582",
+     "t": "2026-12-21T18:16:00+09:00",
+     "by": "newsworks.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 23,
+   "count": 21,
    "items": [
     {
      "title": "美 대중 반도체 통제망 확대 … 韓 소부장 中 사업 '먹구름'",
@@ -110,44 +146,8 @@
    ]
   },
   {
-   "name": "우리은행",
-   "count": 18,
-   "items": [
-    {
-     "title": "[더밸류 브리핑] 오늘의 우리금융 소식...우리은행·우리카드",
-     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204636",
-     "t": "2026-12-21T18:40:00+09:00",
-     "by": "thevaluenews.co.kr"
-    },
-    {
-     "title": "우리은행, 전문가 '암묵지'까지 AI 에 담았다…'잘못된 판단' 책임은",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199948",
-     "t": "2026-12-21T18:24:00+09:00",
-     "by": "weekly.hankooki.com"
-    },
-    {
-     "title": "옥일진 우리은행 부행장 \" AI 에이전트로 기업대출 10→6일로 단축\"",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907582",
-     "t": "2026-12-21T18:16:00+09:00",
-     "by": "newsworks.co.kr"
-    },
-    {
-     "title": "우리은행, AI로 기업대출 기간 4일 단축…연간 70만 시간 절감 목표",
-     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/21/2026122180164.html",
-     "t": "2026-12-21T18:00:00+09:00",
-     "by": "digitalchosun.dizzo.com"
-    },
-    {
-     "title": "우리은행, 내년부터 임원 평가에 AI 활용 성과 반영…3년 내 AI 은행 전환...",
-     "link": "https://www.dailian.co.kr/news/view/1730080/?sc=Naver",
-     "t": "2026-12-21T17:42:00+09:00",
-     "by": "dailian.co.kr"
-    }
-   ]
-  },
-  {
    "name": "삼성전자",
-   "count": 18,
+   "count": 17,
    "items": [
     {
      "title": "[현장] 삼성전자 AI 안경 써보니… 스마트폰 없이 편하게 즐기는 실시간...",
@@ -183,8 +183,14 @@
   },
   {
    "name": "보안",
-   "count": 17,
+   "count": 18,
    "items": [
+    {
+     "title": "앤앤에스피, IT·OT 통합 보안 플랫폼 '앤넷' 공급 확대",
+     "link": "https://www.thelec.kr/news/articleView.html?idxno=67168",
+     "t": "2026-12-21T19:18:00+09:00",
+     "by": "thelec.kr"
+    },
     {
      "title": "'도 산하기관 9곳 해킹 '… 사이버 보안 비상",
      "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1060772",
@@ -208,12 +214,6 @@
      "link": "https://www.newsis.com/view/NISX20261221_0003918001",
      "t": "2026-12-21T18:22:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "아동 정보 도 샜다… 교육기업 보안 역량 '시험대'",
-     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239661",
-     "t": "2026-12-21T18:16:00+09:00",
-     "by": "sisaweek.com"
     }
    ]
   }

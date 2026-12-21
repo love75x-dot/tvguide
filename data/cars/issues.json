@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:10:54.826182+09:00",
+ "updated": "2026-12-21T20:10:49.370178+09:00",
  "car": [
   {
    "name": "현대차",
@@ -39,7 +39,7 @@
   },
   {
    "name": "광역버스",
-   "count": 33,
+   "count": 31,
    "items": [
     {
      "title": "한 번 충전에 1130㎞.. 저상 수소 광역버스 출격",
@@ -78,6 +78,18 @@
    "count": 36,
    "items": [
     {
+     "title": "LG이노텍, 로봇· 자율주행 핵심 기술 집약…피지컬 AI 경쟁력 뽐낸다",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196707",
+     "t": "2026-12-21T19:20:00+09:00",
+     "by": "wikileaks-kr.org"
+    },
+    {
+     "title": "[제9회 대한민국 강소기업 대상] 이스온 로봇·드론 스마트 안전인프라...",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367842",
+     "t": "2026-12-21T19:18:00+09:00",
+     "by": "smedaily.co.kr"
+    },
+    {
      "title": "뉴빌리티, 미국 대학 4곳서 로봇 배달 상용화",
      "link": "https://byline.network/?p=9004111222632897",
      "t": "2026-12-21T18:36:00+09:00",
@@ -94,25 +106,19 @@
      "link": "https://www.sentv.co.kr/article/view/sentv202612210102",
      "t": "2026-12-21T18:14:00+09:00",
      "by": "sentv.co.kr"
-    },
-    {
-     "title": "현대차그룹, CES서 신형 물류 로봇 내놓는다",
-     "link": "https://www.hankyung.com/article/2026122136861",
-     "t": "2026-12-21T18:00:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "기아 , CES서 새 로봇 첫선…아틀라스 물류산업 진출 전략 공개",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903354&plink=ORI&cooper=NAVER",
-     "t": "2026-12-21T18:00:00+09:00",
-     "by": "sbs.co.kr"
     }
    ]
   },
   {
    "name": "피지컬",
-   "count": 35,
+   "count": 34,
    "items": [
+    {
+     "title": "LG이노텍, 로봇· 자율주행 핵심 기술 집약…피지컬 AI 경쟁력 뽐낸다",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196707",
+     "t": "2026-12-21T19:20:00+09:00",
+     "by": "wikileaks-kr.org"
+    },
     {
      "title": "LG CNS, 가트너 '피지컬 AI 서비스' 보고서 등재…국내 기업 유일",
      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308000",
@@ -136,12 +142,6 @@
      "link": "https://www.mk.co.kr/article/12239530",
      "t": "2026-12-21T17:33:00+09:00",
      "by": "mk.co.kr"
-    },
-    {
-     "title": "LG CNS, 美가트너 ‘피지컬 AI 보고서’에 한국 기업 최초 등재",
-     "link": "https://www.kmib.co.kr/article/20261221501598",
-     "t": "2026-12-21T17:04:00+09:00",
-     "by": "kmib.co.kr"
     }
    ]
   },

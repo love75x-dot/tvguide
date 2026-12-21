@@ -1,45 +1,44 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-21 19:10 (한국 시간)
+갱신: 2026-12-21 20:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 44곳)
-   - GTX 삼성역 현장, 추락방지·낙하물방지 관리 미흡 사안 시정조치 https://www.safetynews.co.kr/news/articleView.html?idxno=252246
-   - ‘철근 누락’ GTX-A, 내년 상반기 삼성역 무정차 전구간 연결 https://www.kmib.co.kr/article/20261221502084
-   - "오송역 기능 훼손" 오송 주민들,세종연결선 국가 철도 망 제외 촉구 https://www.ccdn.co.kr/news/articleView.html?idxno=1119180
-2. **부동산 호재** (언론사 24곳)
-   - 이장섭 청주시장 "CTX 연계 교통체계· 역세권 개발 선제 대응" https://www.ccdn.co.kr/news/articleView.html?idxno=1119164
-   - IPARK현대산업개발, 숙대입구역세권 재개발 수주...공사비 5,596억원 https://www.ppss.kr/news/articleView.html?idxno=327874
-   - CTX 청주 도심 통과, 역세권 개발 까지… 이장섭 시장 "선제 대응" https://www.thepublic.kr/news/articleView.html?idxno=332522
-3. **정책브리핑** (언론사 2곳)
+1. **도로·교통·철도 호재** (언론사 40곳)
+   - 상주시, 동서횡단 철도 신규 반영·문경~상주~김천 구간 교량화 건의 https://www.gukjenews.com/news/articleView.html?idxno=3788999
+   - 12조 원대 전북 도로 망 확충…남은 관문은? https://news.skbroadband.com/news/articleView.html?idxno=246613
+   - “지하 5층 기둥 전체 보강”…내년 상반기 GTX -A 삼성역 무정차 통과 http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5237550
+2. **부동산 호재** (언론사 21곳)
+   - 1기 신도시 특별구역 9만9천가구로 확대 https://www.kyeongin.com/article/1777292
+   - 83% 꺾인 대구, 1.7% 늘어난 경북…거점 호재가 갈랐다 https://www.hidomin.com/news/articleView.html?idxno=734865
+   - 1기 신도시 정비구역 빗장 해제…9만9000호 속도전 https://www.incheonilbo.com/news/articleView.html?idxno=1339922
+3. **정책브리핑** (언론사 1곳)
    - 내년 농식품 바우처 지원금 평균 25% 증액…18만 가구 지원 https://www.korea.kr/news/policyNewsView.do?newsId=148978417&call_from=naver_news
-   - 대학생 6만 명, 월 230만 원 지원받고 첫 경력 쌓는다 https://www.korea.kr/news/policyNewsView.do?newsId=148978416&call_from=naver_news
-4. **월급·생활 속 경제** (언론사 29곳)
-   - "우리 급여는 언제 주나요?"…홈플러스 임금 체불에 노조 불만 최고조 https://www.dynews.co.kr/news/articleView.html?idxno=879511
-   - 월급 250만원 받던 직장인이 50억 모았다…25년간 남들과 달랐던 재테크... http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612210089&t=NN
-   - 여수광양항만공사 노사, 15년 연속 무분규 임금협약 https://www.pinpointnews.co.kr/news/articleView.html?idxno=516484
+4. **월급·생활 속 경제** (언론사 30곳)
+   - 정읍시, 내년 1월 11일부터 전 시민 1인당 30만원 민생지원금 신청 접수 https://www.pressian.com/pages/articles/2026122118223569149?utm_source=naver&utm_medium=search
+   - 국민연금 공제· 연말정산 혜택 https://www.bntnews.co.kr/article/view/bnt202612210303
+   - ‘싱글맘’ 지연수, 子에 용돈 받고 뭉클 “ 생활비 보태라고”(연수롭다... http://www.osen.co.kr/article/G1112925860
 5. **코레일 광역철** (언론사 11곳)
    - 52년간 369억명 실어 나른 코레일 광역철도 …수입 1조원 시대 https://news.tf.co.kr/read/economy/2403963.htm
    - 코레일 광역철도 , 52년 만에 운송수입 1조원 돌파 https://biz.sbs.co.kr/article_hub/20000354192?division=NAVER
    - 코레일 광역철도 , 개통 52년 만에 연간 운송수입 1조원 돌파 전망 http://www.popcornnews.net/news/articleView.html?idxno=145000
 6. **GTX** (언론사 21곳)
-   - GTX 삼성역 현장, 추락방지·낙하물방지 관리 미흡 사안 시정조치 https://www.safetynews.co.kr/news/articleView.html?idxno=252246
-   - ‘철근 누락’ GTX-A, 내년 상반기 삼성역 무정차 전구간 연결 https://www.kmib.co.kr/article/20261221502084
-   - 대우건설, 도시정비 수주액 8조 돌파 '역대 최대'…GTX 금정역 역세권1구... https://www.consumernews.co.kr/news/articleView.html?idxno=770993
-7. **재개발 수주** (언론사 9곳)
+   - “지하 5층 기둥 전체 보강”…내년 상반기 GTX -A 삼성역 무정차 통과 http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5237550
+   - 동대문구의회, GTX 청량리역 동측 출입구 국가사업 반영 촉구 https://www.shinailbo.co.kr/news/articleView.html?idxno=5097795
+   - GTX-A 삼성역, 철근 누락 기둥 80개 보강 https://www.segye.com/newsView/20261221514738?OutUrl=naver
+7. **한은** (언론사 14곳)
+   - 지방이전 발표 D-2…한은 노조, 정부 압박에 여론전·금융권서도 반론 https://www.newsian.co.kr/news/articleView.html?idxno=103590
+   - "누가 먼저 선 넘었나"…한은 노조, 강추위 속 700명 거리 집회 https://www.edaily.co.kr/News/Read?newsId=03965526645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 靑 "이전과 신인도 무슨 관련"…한은 노조 "금융 응급실 옮겨도 되나"[Q... https://www.news1.kr/economy/trend/6394311
+8. **코스피** (언론사 14곳)
+   - 코스피 , 2%대 강세…CES 앞두고 자동차주 급등 http://www.yonhapnewstv.co.kr/news/MYH202612212008310WZ
+   - 코스피 2.7% 급등…기관 1.3조원 순매수 https://www.koreareport.co.kr/news/articleView.html?idxno=56251
+   - 코스피 2.7% 상승 …로봇 기대감에 현대차그룹주 급등 https://www.sidae.com/article/2026122115422643260
+9. **홍원식 남양유업** (언론사 7곳)
+   - 홍원식 전 남양유업 회장, 항소심서 징역 5년...보석 취소로 재구속 https://www.financialpost.co.kr/news/articleView.html?idxno=308022
+   - 홍원식 전 남양유업 회장, 2심서 징역 3년→5년…법정 구속 https://www.gokorea.kr/news/articleView.html?idxno=890035
+   - '200억 횡령' 홍원식 전 남양유업 회장 법정구속 http://www.hansbiz.co.kr/news/articleView.html?idxno=896913
+10. **재개발 수주** (언론사 7곳)
+   - [도시정비시장 풍향계] IPARK현대산업개발, 숙대입구역세권 재개발 수주... https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211903566340297
    - IPARK현대산업개발, 숙대입구역세권 재개발 수주...공사비 5,596억원 https://www.ppss.kr/news/articleView.html?idxno=327874
    - IPARK현대산업개발, 용산 숙대입구역세권 재개발 수주 … 연간 6조원 돌... https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150341.html
-   - IPARK현대산업개발, 5,596억 원 숙대입구역세권 재개발 수주 https://www.gokorea.kr/news/articleView.html?idxno=890023
-8. **코스피** (언론사 16곳)
-   - 코스피 2.7% 상승 …로봇 기대감에 현대차그룹주 급등 https://www.sidae.com/article/2026122115422643260
-   - 코스피 , 반도체 매도세 진정에 5,290선 회복 https://www.goodnews1.com/news/articleView.html?idxno=467800
-   - 코스피 , 2.7% 상승한 5,290 마감…삼전 4%, 현대차 15%↑ http://www.whitepaper.co.kr/news/articleView.html?idxno=269948
-9. **이전** (언론사 16곳)
-   - 한은 지방 이전 갈등 격화…당정 압박에 노조 총파업 언급 https://www.kukinews.com/article/view/kuk202612210175?mtm_campaign=naver
-   - 한은 노조, 靑 이전 압박에 "금융회사 응급실 멀리 옮겨도 되나" https://www.news1.kr/economy/trend/6394270
-   - 대전교도소 이전 사업 예비타당성 조사 대상 선정 https://www.ggilbo.com/news/articleView.html?idxno=1200913
-10. **대우건설** (언론사 12곳)
-   - 대우건설, 도시정비 수주액 8조 돌파 '역대 최대'…GTX 금정역 역세권1구... https://www.consumernews.co.kr/news/articleView.html?idxno=770993
-   - GS건설·대우건설 '도시정비' 날았다... 서울 핵심지 품고 창사이래 최대... https://www.fnnews.com/news/202612211826222925
-   - 대우건설, 올해 도시정비 수주 8조 원 돌파…금정역역세권1구역 시공사... https://www.gokorea.kr/news/articleView.html?idxno=890025
 
 ## 신청 마감 임박
 - 부여군, 에너지 취약계층 난방비 부담 덜어준다 (마감 2026-12-31) http://www.gocj.net/news/articleView.html?idxno=155637
@@ -48,37 +47,37 @@
 - 진주시 2027년 농업 기술 지원 보조사업 신청 접수 (마감 2027-01-15) http://www.gndomin.com/news/articleView.html?idxno=501884
 - 정읍시, 내년 1월11일부터 전 시민 1인당 30만 원 민생 지원금 신청 (마감 2027-02-05) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516458
 - 정읍시 "민생회복 지원금 신청 하세요" (마감 2027-02-05) http://www.jjn.co.kr/news/articleView.html?idxno=1060675
-- 경북교육청, 교육급여 바우처 방문 접수…고교생 연간 86만원 지원 (마감 2027-02-26) https://www.eroun.net/news/articleView.html?idxno=99804
+- 전북교육청, 교육급여 바우처 방문 신청 운영 (마감 2027-02-26) https://news.skbroadband.com/news/articleView.html?idxno=246514
 - 티메프 사태의 끝나지 않은 고통…피해업체에 돌아온 상환 청구서 (마감 2027-02-26) https://www.ppss.kr/news/articleView.html?idxno=327659
 
 ## 최근 24시간 소식
-- "우리 급여는 언제 주나요?"…홈플러스 임금 체불에 노조 불만 최고조 (dynews.co.kr) https://www.dynews.co.kr/news/articleView.html?idxno=879511
-- 전승 우승 달성, 서든어택 챔피언십 시즌2 승자는 '나이트' (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1786089
-- 키움증권, 자립준비청년 위한 무료 법률상담 진행...11월 '법률' 관심도... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612211525096109d0a8833aad_23
-- 토스뱅크, 인뱅 첫 장외파생상품 투자매매업 인가...11월 관심도 2배 급... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612211523459681d0a8833aad_23
-- 윤상현 "청년 정치인 15%는 돼야 청년 목소리 정책에 담을 수 있어" (goodkyung.com) https://www.goodkyung.com/news/articleView.html?idxno=294708
-- GTX 삼성역 현장, 추락방지·낙하물방지 관리 미흡 사안 시정조치 (safetynews.co.kr) https://www.safetynews.co.kr/news/articleView.html?idxno=252246
-- JW중외제약, 당뇨병 치료 개량신약 '엠파가드' 공식 출시...11월 '당뇨' 관... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612211524072680d0a8833aad_23
-- ‘철근 누락’ GTX-A, 내년 상반기 삼성역 무정차 전구간 연결 (kmib.co.kr) https://www.kmib.co.kr/article/20261221502084
-- [위클리오늘] 영천시의회 주택화재 지원조례, 무허가 건축물까지 지원…... (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=806426
-- [인천e음, 이대로 괜찮은가] 上. 세금 으로 버티고 처방은 제자리 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044861
-- "오송역 기능 훼손" 오송 주민들,세종연결선 국가 철도 망 제외 촉구 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119180
-- '200억 횡령' 홍원식 전 남양유업 회장 법정구속 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=896913
-- [2026년 결산-게임] 넥슨·크래프톤 최대 실적…'붉은사막' 700만장 (kfenews.co.kr) https://www.kfenews.co.kr/news/articleView.html?idxno=670414
-- ‘평당 1억’ 깨지는 강남… 10억 낮춰도 안 팔린다 (dt.co.kr) https://www.dt.co.kr/article/12101796?ref=naver
-- 신한은행 베트남법인, 내부통제 강화 약속 한 달도 안 돼 또 횡령…지점... (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=327925
-- 정용채 경북도의원, '2027년 본예산안 심사 우수의원' 수상 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=569039
-- [사설] 캄코시티 매각, 부산저축 피해자 구제 서둘러라 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261222.22019006856
-- 중부포럼 송년의 밤… 새해 'AI동행분과' 신설 새 도약 (jbnews.com) https://www.jbnews.com/news/articleView.html?idxno=1518726
-- 박주민 "법관, 법 위에 서있는가? 조희대 대법원장 탄핵 인용될 것" (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6625197?utm_source=naver&utm_medium=article&utm_campaign=20261221190241
-- 이장섭 청주시장 "CTX 연계 교통체계·역세권 개발 선제 대응" (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119164
-- 55년 전 시민 성금으로 체육관 세운 대구…이젠 남부권 문화·스포츠 돔... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03837606645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 경남도 '하반기 우수부서 10곳, 이달의 우수공무원 3명' 시상 (newsis.com) https://www.newsis.com/view/NISX20261221_0003918285
-- "보수에선 왜 소년공이 못 나오나"…38세 교수의 질문 [인터뷰] (hankyung.com) https://www.hankyung.com/article/202612212837H
-- 한은 지방 이전 갈등 격화…당정 압박에 노조 총파업 언급 (kukinews.com) https://www.kukinews.com/article/view/kuk202612210175?mtm_campaign=naver
-- 고점서 6% 빠진 美증시…크리스마스 이틀 전 날아올 ‘물가 성적표’에... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10976138?ref=naver
-- “내년 1월 연준 금리 인상 없다”…매파 총재들 투표권 상실과 ‘구두... (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612210194&t=NN
-- IPARK현대산업개발, 숙대입구역세권 재개발 수주...공사비 5,596억원 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=327874
-- CTX 청주 도심 통과, 역세권 개발까지… 이장섭 시장 "선제 대응" (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=332522
-- 현대·삼성·GS '10조 클럽' 동반 입성…서울 핵심지에 몰리는 건설사들 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=332533
-- 내년 주담대 더 어려워진다, 고 금리 충격은 이제 시작 [집중진단] (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000354080?division=NAVER
+- '세 낀 집' 유예 넓혔지만 신청 반토막···토허제 6개월 연장에 특례 ... (greenpostkorea.co.kr) https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308426
+- [ 이슈 ] 반도체 호황에 대미 무역흑자 급증…美 추가 관세 압박 변수 (sisafocus.co.kr) http://www.sisafocus.co.kr/news/articleView.html?idxno=369323
+- [인사] 국세청 외 (segye.com) https://www.segye.com/newsView/20261221514927?OutUrl=naver
+- 코스피 , 2%대 강세…CES 앞두고 자동차주 급등 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH202612212008310WZ
+- SK하이닉스, 해외 ‘무기한 선물’ 11월 한달 98조…본주 거래액 맞먹어 (segye.com) https://www.segye.com/newsView/20261221516906?OutUrl=naver
+- "3년 복무하면 최대 1억"…내년 '선택적 모병제' 윤곽 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12334106?influxDiv=NAVER
+- 매매거래 ‘한파’·입주물량 급감…내년 대구 주택분 취득세 2020년 이... (yeongnam.com) https://www.yeongnam.com/web/view.php?key=20261221029317577
+- 삼성서울병원, 미세먼지 예보 응급의료 이용 영향 연구 자마 헬스 포럼... (medigatenews.com) https://www.medigatenews.com/news/2325729125
+- [하승우의 풀뿌리]지자체 재정은 누구의 돈인가 (khan.co.kr) https://www.khan.co.kr/article/202612212004015
+- 삼성화재, 간·폐·신장질환 보장 배타적사용권 획득 기념 고객 감사제 (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103595
+- 삼전닉스 보유 한국이 경제성과 2위…1위는 짐작도 못한 ‘이 나라’ (mk.co.kr) https://www.mk.co.kr/article/12239667
+- 정채웅 위원장 "조선대 국립대학법인 전환, 설립 정신 완성하는 과정"[... (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202612210083
+- ‘금감원 2인자’ 농협금융 도전… 이찬진, 개입설 일축 (segye.com) https://www.segye.com/newsView/20261221515171?OutUrl=naver
+- 닻 올린 조작기소 특검 "1호 사건 없다… 수사 절차 위반 엄격하게 볼 것... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122111520003546?did=NA
+- 의령군민이 뽑은 올해 최고 뉴스는 '버스 완전공영제' (kpinews.kr) https://www.kpinews.kr/newsView/1065591915555500
+- "S&P 500, 내년말 8300 가겠지만…" [레버리지셰어즈 인사이트] (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612210030&t=NN
+- 이찬진 "금융지주 승계 절차 검증"…농협금융 인선 관여설엔 "끝나고 말... (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7199955
+- 1기 신도시 특별구역 9만9천가구로 확대 (kyeongin.com) https://www.kyeongin.com/article/1777292
+- 인제군, 영농자재 반값 지원 3,971농가 혜택…역대 최대 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726230
+- 83% 꺾인 대구, 1.7% 늘어난 경북…거점 호재 가 갈랐다 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=734865
+- '인천의 명동' 신포동의 시간이 다시 흐른다… 복합도시 재편 전환점 맞... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436978
+- GS건설, 필리핀 도로공사 3146억원 수주…라구나 호수 일대 10.05㎞ 건설 (betanews.net) https://www.betanews.net/article/view/beta202612210148
+- 식당은 많은데…1만 원으로 갈 수 있는 곳? (ichannela.com) https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000565563
+- 분당 재건축 곧 이주할텐데…바로 옆 경기광주는 공공택지 반발에 '시끌... (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5237538
+- 상주시, 동서횡단 철도 신규 반영·문경~상주~김천 구간 교량화 건의 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3788999
+- 12조 원대 전북 도로 망 확충…남은 관문은? (skbroadband.com) https://news.skbroadband.com/news/articleView.html?idxno=246613
+- “자식 다 키웠으니 편하게 살자” 했다가 ‘빚만 1억’…5060 노후 파산... (sedaily.com) https://www.sedaily.com/article/20129458?ref=naver
+- “지하 5층 기둥 전체 보강”…내년 상반기 GTX -A 삼성역 무정차 통과 (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5237550
+- 배석자부터 허 찔린 회담…투자 확대에도 "더 내놔" (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12334095?influxDiv=NAVER
+- 겨울 바다에 갇힌 '섬 학생 학습권'...울릉 교육계, 전천후 여객선·공영... (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=891509

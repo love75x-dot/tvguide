@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-22 03:10 (한국 시간)
+갱신: 2026-12-22 04:08 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 36곳)
    - 폭 4m 제방 도로 로 우회하던 파주 주민들… 지방도 360호선 단절구간 잇... https://www.thereport.co.kr/news/articleView.html?idxno=94585
@@ -11,22 +11,22 @@
    - '용산 디벨로퍼' 존재감…IPARK현산, 5596억 숙대입구역세권도 품었다 https://www.apnews.kr/news/articleView.html?idxno=3054446
 3. **정책브리핑** (언론사 1곳)
    - 내년 농식품 바우처 지원금 평균 25% 증액…18만 가구 지원 https://www.korea.kr/news/policyNewsView.do?newsId=148978417&call_from=naver_news
-4. **월급·생활 속 경제** (언론사 29곳)
+4. **월급·생활 속 경제** (언론사 28곳)
    - 대구시, 내년 주거 급여 예산 444억 원 증액…지원 대상 확대 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296281&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
    - 선수 월급 석 달 밀린 디플러스 기아…국회도 실태 점검 나선다 https://www.jnilbo.com/news/articleView.html?idxno=90000095963
    - '5남매父' 정성호 "다둥이 가족 한 달 생활비 ? 어린이집 운영비 만큼 든... https://www.tvreport.co.kr/broadcast/article/1100401/
-5. **선택적 모병제** (언론사 12곳)
+5. **선택적 모병제** (언론사 13곳)
+   - [사설]선택적 모병제, 처우개선이 관건이다 https://www.mt.co.kr/opinion/2026/12/22/2026122115010357128
    - 내년부터 기술집약 부사관 ‘선택적 모병제’ https://www.chosun.com/politics/diplomacy-defense/2026/12/22/PKQM43TINJHG7ML5MI56OHHJ5U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 이 대통령 ‘선택적 모병제’ 언급에…드론·위성 기술부사관 3000명 모... https://www.joongang.co.kr/article/25489604
-   - [사설] 선택적 모병제… 전투력 유지 청사진이 먼저다 https://www.segye.com/newsView/20261221514953?OutUrl=naver
 6. **GTX** (언론사 16곳)
    - GTX-A 내년 5~6월에 연결될 듯… 삼성역은 무정차 통과 https://www.chosun.com/national/transport-environment/2026/12/22/MXEJHMFQMBCK3OV6YVMKBQJQJU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - [사설] 설계 시공 감리 모두 부실했던 GTX 삼성역, 나아진 게 없다 https://www.hankookilbo.com/news/article/A2026122112330004462?did=NA
    - '철근 누락' GTX 삼성역 기둥 80개 보강…내년 무정차 통과 추진 https://news.jtbc.co.kr/article/NB12334147?influxDiv=NAVER
 7. **철도** (언론사 12곳)
+   - 우크라이나 공격으로 크림대교 철도 운행 전면 중단 https://www.voakorea.com/a/us-russia-ukraine/8238487.html
    - 국가 철도 공단, 기술·사람 잇는 '상생 철도 ' 구축 박차 http://www.ccnnews.co.kr/news/articleView.html?idxno=419875
    - 오늘 '수도권 홍천' 철도 시대 청사진 모색 https://www.kado.net/news/articleView.html?idxno=2092937
-   - 캘리포니아 고속 철도 , 연약한 땅에 5억 3,700만 달러 추가…궤도 설계 다... https://www.radiokorea.com/news/article.php?uid=513232
 8. **홍원식 남양유업** (언론사 6곳)
    - 홍원식 전 남양유업 회장 2심 징역 5년…법정구속 https://www.joongang.co.kr/article/25489598
    - ‘횡령·배임’ 홍원식 전 남양유업 회장 2심 징역 5년...법정 구속 https://www.chosun.com/national/court_law/2026/12/21/5MQDOTFKQBAWJJQFKA2ILEA7SA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -51,6 +51,19 @@
 - 티메프 사태의 끝나지 않은 고통…피해업체에 돌아온 상환 청구서 (마감 2027-02-26) https://www.ppss.kr/news/articleView.html?idxno=327659
 
 ## 최근 24시간 소식
+- "임신중지약 마침내 허가됐지만, 너무 오래 걸렸다" (sidae.com) https://www.sidae.com/article/2026122113254129725
+- [사설]선택적 모병제, 처우개선이 관건이다 (mt.co.kr) https://www.mt.co.kr/opinion/2026/12/22/2026122115010357128
+- 월 300만원 버는 외국인 근로자 늘었다...상주 외국인 180만명 시대 (mt.co.kr) https://www.mt.co.kr/economy/2026/12/22/2026122119552335445
+- 뉴욕증시 저점 예측해 27배 수익 올린 '고래', "내년 3월 S&P500 급등" 베... (fnnews.com) https://www.fnnews.com/news/202612220327536702
+- 국민연금 출자펀드 보유분, 장부와 532억 차이… 공시는 '깜깜이' (mt.co.kr) https://www.mt.co.kr/stock/2026/12/22/2026122119511173335
+- 집에서 자녀 돌보면 지원금 …트럼프 새 정책에 이민자 가정 혜택 축소 ... (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513336
+- 한은 "내년 美물가 오름세 둔화…연준 목표치 상당기간 웃돌 것" (yna.co.kr) https://www.yna.co.kr/view/AKR20261222005100072?input=1195m
+- 이제 혈우병 환자도 병원보다 먼저 AI에게 물어본다 (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46391
+- 킨텍스에 생태자원 더한 고양시… 국제회의 유치 전략 통했다 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94586
+- LA한인상의 송년회 … 한 해 성과 돌아보고 화합 다져 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513333
+- [박근종 칼럼] 공공부문 부채 2,000조 시대 코앞, '재정 중독' 끊고 미래... (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=773406
+- 유럽증시, 산타 랠리 기대감 속에 일제히 상승… 방산 3.5%↑, 자동차 2.... (newspim.com) https://www.newspim.com/news/view/20261222000026
+- 우크라이나 공격으로 크림대교 철도 운행 전면 중단 (voakorea.com) https://www.voakorea.com/a/us-russia-ukraine/8238487.html
 - [사설] 검단에서 1조 번 LH와 iH…공공기여는 쥐꼬리 (kyeonggi.com) https://www.kyeonggi.com/article/20261221580613
 - [지지대] 한국은행 이전? 중앙은행 독립성은 어디에 두나 (kyeonggi.com) https://www.kyeonggi.com/article/20261221580356
 - 한은 "내년 美경제, AI 투자로 잠재성장률 웃돌 것…연준 1Q 두차례 인상... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01292326645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
@@ -68,16 +81,3 @@
 - 미국 SR3, 새끼 물범에 ‘물고기 학교’ 운영 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=427389
 - 일부 복막암, 종양 감축술+하이펙 효과 인정… 환자 5%만 본인 부담 (kmib.co.kr) https://www.kmib.co.kr/article/20261221502409
 - 그야말로 '충격 통계' 맨체스터 유나이티드 강등 확률 무려 88%...90년 만... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1744691
-- 신한銀, 퇴직연금 RA 일임서비스로 '관리받는 연금투자' 확대한다 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054452
-- 트럼프 "이란, 합의하길 간절히 원해…민주당 방해에도 승리할 것" (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450677
-- "드러누워서라도"…레버리지 ETF 어쩌다 상폐 논의까지 (thescoop.co.kr) https://www.thescoop.co.kr/news/articleView.html?idxno=312719
-- 240만 대구시민의 염원 이룬다…추경호 대구시장, '복합형 돔구장 유치... (ajunews.com) https://www.ajunews.com/view/20261221223119475
-- AI 시대 청년들이 부르짖는 건 '고용 보장'… "이익도 소수에게 집중" (pressian.com) https://www.pressian.com/pages/articles/2026122117502770151?utm_source=naver&utm_medium=search
-- [데스크 칼럼] 대출절벽 첫줄에 서는 사람들 (hankyung.com) https://www.hankyung.com/article/2026122135441
-- 상주 외국인 180만명 돌파 ‘역대 최다’… 농림어업 부문↑ (kmib.co.kr) https://www.kmib.co.kr/article/20261221502144
-- ‘올 경제 성적’ 韓 2위, 슬로베니아 깜짝 1위 (kmib.co.kr) https://www.kmib.co.kr/article/20261221502146
-- 혈액검사만으로 진단하기 어려운 ‘류마티스’…학회 “전문의 확진도... (medigatenews.com) https://www.medigatenews.com/news/935766451
-- 비트코인 전망가 잇따라 하향…최악의 경우 1만 달러 경고 (tokenpost.kr) https://www.tokenpost.kr/news/cryptocurrency/458218
-- 다시 고개 드는 AI주 강세론…월가, 일제히 랠리 베팅[박신영의 개장전... (hankyung.com) https://www.hankyung.com/article/202612224026i
-- 국가 철도 공단, 기술·사람 잇는 '상생 철도 ' 구축 박차 (ccnnews.co.kr) http://www.ccnnews.co.kr/news/articleView.html?idxno=419875
-- JW중외제약, '엠파가드' 출시…당뇨병 '3제 요법' 선택지 넓힌다 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054449

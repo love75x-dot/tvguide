@@ -1,10 +1,10 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-22 03:10 (한국 시간)
+갱신: 2026-12-22 04:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **현대차** (언론사 43곳)
+1. **현대차** (언론사 44곳)
+   - '공급망 TF' 띄운 현대차, 원가 다이어트 https://www.mt.co.kr/industry/2026/12/22/2026122119384852970
+   - 튀르키예, '메이드 인 유럽' 제외 반발…현대차 공장도 영향권(종합) https://www.yna.co.kr/view/AKR20261222002351108?input=1195m
    - 튀르키예, '메이드 인 유럽' 제외 반발…현대차 공장도 영향권 https://www.yna.co.kr/view/AKR20261222002300108?input=1195m
-   - 코스피 2.72% 상승 5,290…현대차 17.4% 상승·삼성바이오로직스 0.5% 하락 https://www.cbci.co.kr/news/articleView.html?idxno=638143
-   - 현대차가 만들고 삼성이 채웠다⋯이재용 회장이 선택한 GV90 https://www.autodaily.co.kr/news/articleView.html?idxno=603175
 2. **광역버스** (언론사 32곳)
    - 현대 차, 국내 첫 수소전기 저상 광역버스 출시 https://www.ulsanpress.net/news/articleView.html?idxno=589545
    - [비즈투데이] 현대 차, '일렉시티 수소전기 광역버스' 출시 https://www.obsnews.co.kr/news/articleView.html?idxno=1547857
@@ -17,10 +17,10 @@
    - LG CNS, 가트너 '피지컬 AI 서비스' 보고서 등재…국내 기업 유일 https://www.financialpost.co.kr/news/articleView.html?idxno=308000
    - LG CNS, 가트너 피지컬 AI 보고서에 국내 유일 등재…LG전자 '멀티 브이... https://www.sisaon.co.kr/news/articleView.html?idxno=207165
    - LG CNS, 가트너 '피지컬 AI’ 보고서 등재 https://www.mk.co.kr/article/12239530
-5. **전기차** (언론사 22곳)
+5. **전기차** (언론사 23곳)
+   - 〔배터리 인사이드〕 중국 전기차 배터리 불만 60% 급증…품질·보증 경... https://www.g-enews.com/view.php?ud=2026122122054091942bd56fbc3c_1
+   - 〔칩 파는 완성차〕 샤오펑도 AI칩 분사 검토…중국 전기차 3사, 완성차... https://www.g-enews.com/view.php?ud=2026122119545782732bd56fbc3c_1
    - EU·영국, 전기차 관세 부과 2년 추가 연기…中업체와 경쟁 부담 고려 https://www.news1.kr/world/europe/6394423
-   - [경기 119] 탱크 제조공장서 화재 …전시된 전기차 에서 불 https://www.obsnews.co.kr/news/articleView.html?idxno=1547906
-   - 서울시, 전기차 화재 대응 강화…전용주차구역에 이동식 소화수조 도입... https://www.dailyt.co.kr/article/view/dlt202612210020
 6. **CJ제일제당** (언론사 18곳)
    - 스타트업 265곳 몰린 CJ제일제당 '프론티어랩스'…생태계 확장 가속 https://www.apnews.kr/news/articleView.html?idxno=3054448
    - CJ제일제당, 스타트업 육성 '프론티어랩스' 6기 마무리..4개사 협업 성과... http://www.breaknews.com/1262473
@@ -53,14 +53,14 @@
    - 아파트 배달 오토바이 출입 갈등…'로봇도 대안' https://view.asiae.co.kr/article/2026122012025369797
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 60곳)
+1. **해킹** (언론사 58곳)
    - 유럽 고속철도 유로스타 해킹 …승객 개인정보 ·여행 예약 정보 유출 가능... https://www.dailysecu.com/news/articleView.html?idxno=210412
    - 메가존 호스팅케이알 해킹 …고객 이름·이메일·도메인 정보 유출 https://www.dailysecu.com/news/articleView.html?idxno=210411
    - 유럽 세무당국·은행 줄줄이 해킹 당해…ECB "현금 챙겨라" https://www.tfmedia.co.kr/news/article.html?no=209975
-2. **개인정보 유출** (언론사 26곳)
+2. **개인정보 유출** (언론사 24곳)
+   - 개인정보 유출 신고 1년새 3.4배… 공공 61%는 업무과실 https://www.mt.co.kr/tech/2026/12/22/2026122119452293598
    - H&M, 외부 반품 업체 해킹 으로 개인정보 유출 ···이름·주소·주문 정보 ... https://www.globale.co.kr/news/articleView.html?idxno=42400
    - 도 9개 산하기관 시스템 해킹 ··· 개인정보 유출 가능성 https://jtv.co.kr/news/article.php?id=72794
-   - 커플 앱 '비트윈' 해킹 …이용자 개인정보 유출 https://www.dailysecu.com/news/articleView.html?idxno=210410
 3. **반도체** (언론사 21곳)
    - "미·중 리스크 최악은 지나… 반도체 소부장·태양광 눈여겨볼 때" https://www.newsis.com/view/NISX20261221_0003917127
    - 中, ' 반도체 ·군사 핵심소재' 갈륨 3년 5개월 만에 대미 수출 재개…11월... https://www.fnnews.com/news/202612212251265231
@@ -68,7 +68,7 @@
 4. **우리은행** (언론사 17곳)
    - [현장에서] 우리은행, 3년 내 ' AI 네이티브 뱅크' 구현…일하는 방식 바... http://www.bizwnews.com/news/articleView.html?idxno=156040
    - 우리은행, AI 네이티브 뱅크 전환…핵심 업무에 AI Agent 적용 https://www.gukjenews.com/news/articleView.html?idxno=3789027
-   - [현장] 우리은행, AI 에이전트로 은행 업무 속도 혁신…업무 생산성 30%... https://www.hanyangeconomy.com/news/articleView.html?idxno=80270
+   - [현장] 우리은행, AI 에이전트로 업무 속도 혁신…업무 생산성 30%↑ https://www.hanyangeconomy.com/news/articleView.html?idxno=80270
 5. **삼성전자** (언론사 17곳)
    - 삼성전자 올해 영업이익 70%는 범용 D램…HBM은 7% 전망 http://www.kjdaily.com/article.php?aid=1797866473695977276
    - 삼성전자 HBM 점유율 40% 역전 전망…SK하이닉스 동반 성장·파운드리 수... https://www.topstarnews.net/news/articleView.html?idxno=16306284
@@ -79,6 +79,13 @@
    - 네이버 " AI 에이전트 '버드' 친구 초대하면 최대 2만 포인트 드려요" http://www.breaknews.com/1262446
 
 ## 최근 자동차·오토바이 소식
+- 〔배터리 인사이드〕 중국 전기차 배터리 불만 60% 급증…품질·보증 경... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122122054091942bd56fbc3c_1
+- 테슬라 사이버캡, 주인 내리면 혼자 귀가…앱에 담긴 개인용 무인차 이... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122119144942289a1f309431_1
+- [글로벌 모빌리티 전쟁] 지리차 로보택시 ‘에바캡’ 실차 포착…2027년... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122120571630172bd56fbc3c_1
+- '공급망 TF' 띄운 현대차, 원가 다이어트 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/22/2026122119384852970
+- 〔칩 파는 완성차〕 샤오펑도 AI칩 분사 검토…중국 전기차 3사, 완성차... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122119545782732bd56fbc3c_1
+- 튀르키예, '메이드 인 유럽' 제외 반발…현대차 공장도 영향권(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261222002351108?input=1195m
+- 에르도안, '메이드 인 유럽'서 튀르키예 제외에 반발…"새로운 문제 초... (news1.kr) https://www.news1.kr/world/europe/6394438
 - 이재용, 정의선과 '깐부' 맞네…현대 야심작 GV90 계약, 출고 기다린다 (news1.kr) https://www.news1.kr/society/general-society/6393710
 - 울산시, 여행업계 손잡고 관광상품 발굴…정원박람회 연계 상품도 겨냥 (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=150947
 - 테슬라 사이버트럭 생산 종료에 차주들은 추모회로 맞서는데, 중고가는... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185188
@@ -92,15 +99,19 @@
 - 페달서 발 떼고 왼쪽 깜빡이 켜자, 車 스스로 차선 바꿔 (chosun.com) https://www.chosun.com/economy/auto/2026/12/22/3AHJVZETA5DTHDQ3LRKSUFT7WI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - "미·중 리스크 최악은 지나…반도체 소부장·태양광 눈여겨볼 때" (newsis.com) https://www.newsis.com/view/NISX20261221_0003917127
 - 코스피 2.72% 상승 5,290…현대차 17.4% 상승·삼성바이오로직스 0.5% 하락 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=638143
-- [영상] 어두운 도로서 불빛이 '번쩍번쩍'...대형 사고 막은 라이더 (dailian.co.kr) https://www.dailian.co.kr/news/view/1729999/?sc=Naver
-- 횡성 미래모빌리티, 국내 신차 평가 무대 ‘시동’ (kwnews.co.kr) https://www.kwnews.co.kr/article/20261221500775
-- 횡성서 '대한민국 올해의 차' 평가 무대 열려 (kado.net) https://www.kado.net/news/articleView.html?idxno=2092936
-- EU 이사회, '메이드 인 유럽' 협상 연내 타결 끝내 불발… 회원국 간 이... (newspim.com) https://www.newspim.com/news/view/20261222000001
-- 정유업계, 호황 뒤 내년엔 숨 고르기…"정제마진이 실적 방어" (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=38953
-- "10년 걸릴 줄 알았는데 벌써 왔다"…내년 주식시장 뒤흔들 '피지컬 AI' (newsis.com) https://www.newsis.com/view/NISX20261221_0003916874
-- [직썰 2026 결산] K조선의 질주, K철강의 고전…미국서 찾는 새 성장축 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=157754
 
 ## 최근 IT 소식
+- NIA, 국내 최초 엔비디아 ARC-PRO 적용 연구실증망 가동 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732829
+- 개인정보 유출 신고 1년새 3.4배… 공공 61%는 업무과실 (mt.co.kr) https://www.mt.co.kr/tech/2026/12/22/2026122119452293598
+- 코오롱베니트 "제조 AX 표준 플랫폼 만들 것" (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01466166645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- K-뷰티 매장, 여행지가 된다···몽클로스 한남, 일본 방송서 주목 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612220353003?pt=nv
+- [글로벌 모빌리티 전쟁] 지리차 로보택시 ‘에바캡’ 실차 포착…2027년... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122120571630172bd56fbc3c_1
+- 중국발 메모리 수요둔화… 삼전닉스, 빅테크 의존도 커진다 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/22/2026122119461985998
+- '공급망 TF' 띄운 현대차, 원가 다이어트 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/22/2026122119384852970
+- [기획 메모리 호황의 수명을 묻다 ②] SK하이닉스·삼성 중국 공장, 미국... (g-enews.com) https://www.g-enews.com/view.php?ud=202612211751281615fbbec65dfb_1
+- 중국 AI 특수 누리다…엔비디아, 고객사에 ‘중국인 퇴출’ 요구 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744769&ref=A
+- 〔칩 파는 완성차〕 샤오펑도 AI칩 분사 검토…중국 전기차 3사, 완성차... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122119545782732bd56fbc3c_1
+- 같은 카드라도 누가 사용하느냐가 중요하다! 턴제 카드 RPG '트링킷!' 출... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229403
 - [美 반도체 공장, 사람이 없다 ①] 삼성·SK하이닉스 美 공장, 돈보다 사... (g-enews.com) https://www.g-enews.com/view.php?ud=202612211728263756fbbec65dfb_1
 - [인터뷰] 송정은 고고골프 대표, 피팅 신뢰를 골프여행으로 잇다 (financialreview.co.kr) http://www.financialreview.co.kr/news/articleView.html?idxno=47370
 - LA 연쇄 주택 침입 절도 비상…한인사회도 방범 강화 필요 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513326
@@ -110,14 +121,3 @@
 - 유럽 고속철도 유로스타 해킹 …승객 개인정보 ·여행 예약 정보 유출 가능... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210412
 - 메가존 호스팅케이알 해킹 …고객 이름·이메일·도메인 정보 유출 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210411
 - 기업대출 10일→6일…우리銀, AI 에 일 맡기고 직원은 고객에 집중한다 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054453
-- 검증없이 中호객하더니…엔비디아, 고객사에 '중국인 퇴출' 요구 (yna.co.kr) https://www.yna.co.kr/view/AKR20261222001900072?input=1195m
-- “대화하듯 노래 찾고 차트 확인” 플로(FLO), 챗GPT(ChatGPT) 플러그인 ... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612220210003?pt=nv
-- 뉴빌리티, 美 대학 4곳서 로봇 배달 상용화 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612220204003?pt=nv
-- AI 순환금융, 25년 전의 데자뷔[투데이窓/임진] (mt.co.kr) https://www.mt.co.kr/opinion/2026/12/22/2026122110201520016
-- "20% 얇아진 OLED 편광필름"…효성 신화인터텍, 中 시장 공략 '박차' (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054451
-- 유럽 세무당국·은행 줄줄이 해킹 당해…ECB "현금 챙겨라" (tfmedia.co.kr) https://www.tfmedia.co.kr/news/article.html?no=209975
-- 이코마와 무메이가 돌아온다! '갑철성의 카바네리 강철의 맹세', 첫 PV 공... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229399
-- 세이프웨이 김동호 대표, 바퀴를 다시 설계하는 이유 (venturesquare.net) https://www.venturesquare.net/1139085/
-- [데스크 칼럼] 대출절벽 첫줄에 서는 사람들 (hankyung.com) https://www.hankyung.com/article/2026122135441
-- [취재수첩] 팔이 안으로만 굽는 '모두의 AI' (hankyung.com) https://www.hankyung.com/article/2026122135471
-- [GAM] 센티넬원 52주 신고가 ② 흑자 전환과 대기업 공략이 관건 (newspim.com) https://www.newspim.com/news/view/20261222000017

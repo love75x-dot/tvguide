@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-22 03:10 (한국 시간)
+갱신: 2026-12-22 04:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 박유천 맞아? 확 줄어든 머리숱에 '팔 가득 문신'…충격의 일본 근황 (기사 1건) https://news.nate.com/view/20261221n33097
 - 박군♥한영, 2년간 시험관 시술만 20여 차례…결국 중단 "도저히 못... (기사 1건) https://news.nate.com/view/20261221n33510
@@ -23,17 +23,23 @@
 - 박보검마저 '음주운전' 고경표 손절…단체 사진 속 흔적無 (기사 1건) https://news.nate.com/view/20261221n20405
 
 ## 최근 연예 기사
+- [연예리포트] 크리스마스에 뭐 볼까…극장·OTT·연말 가요제 완전정복 (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE5KaGs2TmxIS2tEbC1wZk9DV1NUeV9YWm1QTGlTTWNOcFBTUTFzMDc3Q3E4OFcxMmExUnJ3Nnk3WktBLXdLM3RzVzhwTGxHeS1QaERsUTNIR05uSkNEQkJjUnlXYUZXSFVZNG14VTBZTQ?oc=5
+- [연예리포트] SBS 가요대전 44팀 총출동…크리스마스 달굴 K팝의 향연 (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE5mRC0yREVzSVFSc1d2MHd4Z0dSdXU5WGZZSGY4RlpWZzZvY1dXYnd0T256Q3RtZ19EaE9pajNfenhYQ0lwbFEzX1gyRm1ZcjlRYm1DaGNhQ19BcVc1WWhKeEEtZWhOdmRmQktnTDEwTQ?oc=5
+- 이지혜, '자녀 특혜 논란'에 연예대상 무대 포기…“아이 지키는 것이 우선” (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE51anVRTnBNTU5IX3BzemhhckdBZU9RcDNxbFozTzNNTFhURkFGdXJXUE5VVnd5dmhJbUtlcXRXcjVOZVZiaEd0bzc4ejl4VGpjR0t0cm9sLVBmcGhZSTc5Nklibi1OYzRtRkJlTWtn?oc=5
 - [연예리포트] 2026 연말 연기대상·연예대상, 올해의 주인공은 누구인가 (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE92TUsyeXB0VjRZczY3Y1dPaFBTT3FfV2VZb2xjRUxaSUZ6TlFoeFhCblc5ckEwRGxoZjBkSDY4SDR2YW1fWDZGeFJISC1mOFF2OFdjWFAteEhWMHR6T2p2UUtZaGdIdmZTaFdudVdtOA?oc=5
 - 허경환, 결혼·2세 임신 소식 동시 발표 "늦은 만큼 잘 살겠다" (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE51YS1YZFJZcm1hRkZ6TmJqYl9zYTFmVXBLMy04c0Z3R1VJZFAyN2w5enBrbVZMckFfazVfVV83SEZGSE5RanZ4c3ZRb2ZGcXZkYnVEY2poeXYzMzF5WFo4VnZtQTJZMFM1SGdvenJB?oc=5
+- [공식] 이지혜, `특혜 논란`에 리센느와 합동무대 최종 고사…"8세 딸이 악플 노출" (전문) (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nR1RDcjhuRnR5aVc1WnpXYlJiLUUwQjZ3R2NFNkoxZXl0Z2NNSkZGLTV2VFFTSzlXd1Biak1WQUl2aWRZSG0ycHRGMGZiY08zMkZEdE1mMmkxWjlsdXVUTGhRaF9MZw?oc=5
 - 지창욱·성동일·최수영, 드라마 ‘당신이 소원을 말하면’ 출연 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HS2VrdVpSaC1kenh4OV9kWHJjN19HTHEwVm1DeDJydTA4QndjRXkxUGVsSjIzcjctZml5T3p3eWtoelQyaFdZcFZuYkxMc2hMMGhrUg?oc=5
 - [TOP이슈] 이지혜 딸 태리, 특혜 논란에 연예대상 출연 포기 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE9vc2NILWhVR2lzVGRPcTdYdHlUN1NtRS04Z2NHaEJ6SHdsYWx2WFB1a3BEYm9ISUc4eGtneG1kRFU2T0FqdkZVT0lqdnNwVGdTM3VFd3RrejBZWFZuMzBIWXBnaDlBOWFSTXhOQUdsdlBsUQ?oc=5
 - '딸 특혜 논란' 이지혜, 결국 '연예대상' 무대 취소…"마음 무겁다" [전문] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tODVlc2Z1TlpObldCRkE4Nk9UbjlaUERrZEUzVmk4Q2pZcXliWkwzMmdIZkVtWFlmUG4xcHgzMkhxLUNFQWNkMXFwdG9IaERqSnBNbA?oc=5
 - 드라마 '홍루몽'에 출연했던 아름다운 여배우가 58세의 나이로 세상을 떠났다. (Vietnam.vn) https://news.google.com/rss/articles/CBMic0FVX3lxTFBNd09PSDV6dVNDdV9QRVV5eTVlYTVOUG1VT2tDWkRaT1NWN3ZzM1RuNngzVjlZbUxQbE5abnJlc0g5bXRMaF9TMlVHRXlObl9iVTZmOHlFbGhZWVZDN2FNdkRiMm1WclNBdm9EaE5qLU1scEE?oc=5
-- 이지혜, '연예인 자녀 특혜 논란'에 결국 무대 취소 “아이 이용한 것 같아 마음 무거워”[전문] (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxPeXRwTFJfd0d2YXgtLWtEY0NFWHppQUdzLW5nRDcwRkJZYmFrcG5lWEdNQjIwVlFPdzJ2RUdKaVA3VVZMcW5aYzBYREpSYnpIMXAtbVF0NlBUandrZUw0TEVpSkNDZ0VIQUUxSzNORjVoV09URENtTC1pZHJLZFE1ZmF6cDlnVjVJUzFMZVFfd2ZRTDTSAacBQVVfeXFMTW43RWxqZXFqNDhORzRISDI3NFJuZVYzT2EwMDBXdFZMNTJtakZTSFI3V1M5TlNocmF1SnlMbzR1dm5MWFpGdGREUFJIZEZtb0sxM2Z2cHdBV3I2YnN3UzZjY2hRa284VHBNbmtQd2tlR3RtVFE4SXd6d3B0dVUzdWpWbTVVMmxtYk94TzdxZVJYWjhLZno5Q1E3aHJHYmVLMi1PSEp1Unc?oc=5
+- 이지혜, '연예인 자녀 특혜 논란'에 결국 무대 취소 "아이 이용한 것 같아 마음 무거워"[전문] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxNeno0cUhyeWV5anFpRkZPZ0tqWkoxT3hPNlZoVnRuX1VEdEpURmZrMEs2VERaS00tWjk0VDVkY1c5cVpLVWh0a2NuUXpoTWN5a0p2dzRFLVI0ZHJJQXNwUlJrRGNQVS1SNi0xbEZJU01wUjBOWURxY29LelpjYXp3R1F3LUtCRHFzMEs0d1FJbw?oc=5
 - 몸값 높은 배우들 틈에서 빛 발하는 ‘신선한 얼굴’ (조선일보) https://news.google.com/rss/articles/CBMijAFBVV95cUxNcmpZdWsxd0lTM25peVBVZmYzd2laUmU3RTBZNnZDMW41UmpLTGdUclVqT1dUWG5Xb0FTWE54X2N6aDYybkJ3ZHFWdVd6aWsyOVBNUmwwSnJoOHBFNC13ZU1rdGx5eVdFdkhBano5Z05wZlZyMC1ZWGxLMFkweGJBMEhIdjd2d2tDN2xNaQ?oc=5
+- "과도한 노출은 자제中"…대만까지 사로잡은 K-치어리더 목나경 현지매체 인터뷰 "벌써 광고모델 발탁→대만 예능도 하고 싶다" (스포츠조선) https://news.google.com/rss/articles/CBMifkFVX3lxTFBiRlNBTEFqd3F6M0ZyLXVfQUNxM1dhdE9WYU9yQ0g4RlE4b3RUME9KYlJ4ZlVvUHpDRXZoNnpObERXekFFWFJCMnhXdloyeWw3UkY4b3YyTUVSbWhhcFd0dGRGeDBLdDlGRGRKMV90aEstTEtiTXVoRVgxMEc2Zw?oc=5
 - 이현이 “둘 다 머리 젖어있었다”…송해나 ‘골때녀’ 감독과 열애 의심 (짠한형) (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoT1M5WkJuYTJjXzkxZlRjS3Z1TnZTM0tEUXJyaFVVUXdwcGxpSHk0NS1leVJaLTRTZW91NTFFZVliOGQ3UzEtakgxaGpYUzZMNTRkN1FQazk0QXc?oc=5
 - 치어리더 강지은·SSG 투수 정동윤, SNS로 열애 공개 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BRDdrNm04SVo5dDZUekQ4X216SGRMVGJuM00zNEh2NFJJSkc3S2hCR2ZXYWRweUNraE5URHVSOFVLNWhuLVY5NHVvcw?oc=5
 - 프로야구 끝나 심심하시죠? 한겨울엔 드라마로 플레이볼 (중앙일보) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UTkRaZW5qWlI5V0RvSldLeFhuWC1wa3I0WjdJd2VZWXM2TXRBbjhYUWFYUHFTaWsyMlk1dGU3LV9JN0xUN2ZhTUt5cEE5Mk56ay0wVVN3?oc=5
+- 허경환, 결혼·임신 발표...예비신부는 비연예인 (아시아뉴스통신) https://news.google.com/rss/articles/CBMiYkFVX3lxTE5weFZyWjdfRWp0SVJVaEJUZmozV0Z6SHJCM19zQ3Q1QWFpY2NseWdjTWJDS2ZELThYeGJmVDhXcjNJT2w5OWtUTVNNX1NLU2pCb3VXSERvdTBBd05Zal93VVdR?oc=5
 - 전설의 사내 성리·장한별, 탑7 예능 훈련소 예고 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE54SkNnRWpZQTlTMkdsVUk0VHB2NE8wOXlUd05ISEpqeW01ajRKTHBYNUxmSWZlTlFwR0lNdUR3MlRjLUFkUWRPdTRtendaZVAwMXd5dlBibDd6Nlh3cUdZQ0VzVEc?oc=5
 - 유지안, 드라마 '을앗차차' 캐스팅 (아시아뉴스통신) https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SX3JZOVpndGtzQkZwTkp5Mm5xaTlpTXlWaEFDQ3JiZS1WVmowS2RobjRyNTlYSHRSVlpUUWFrN1ZYNnJaY29RLTVLVDM1MFdhOVpSZngyZzktUUE4?oc=5
 - 탄광예능 ‘광속탐험대’ 누적 140만8천뷰⋯2년 연속 흥행 (강원일보) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wemxhd2V4aVFXU1FINXJyWkVoeUtTMXp6QWx4QjF1SGJZLWk2eGh1OHR4bE56UDFXRjhxQ2F4MGdVX2xGYlFpYzRmNG8tWTBWTWppcTczN21MVkE?oc=5
@@ -47,9 +53,3 @@
 - '남겨서' 박군, 시험관 시술 포기 "♥한영만 있으면 충분" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aT1V2YV9rbWdOU0ZrOEVLR0ZNU2FSV2VQOVBCWllmMnJqdU5ndGlNeDVWNzlCdndiRllmUjA0MWtZTHF6OHVqanltNnV1TWwyV19wOW5oM2txQ3RPSnJVNQ?oc=5
 - '두번째 시그널' 김혜수, 박성일 찾아가 "내 선에서 덮겠습니다" 제안 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE45YXpnVFQySUxSZHhEdkhHckQ4NEM3U0lxRWVSOVUyNjRoQlQxRGYyYWJTb1M0bWs0NlNoUzYxWXJZOHozY3JRblhlQkphb1lYWlRvZWlNYVZ5NTkxSVNZMHBQWG5ldw?oc=5
 - ‘욕망의 덫’ 82회, 장서희 “설정환 조심하라”…숨 막히는 한집살이 속 경계령 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YQnRsRVB5amdzUjI5WUROSDV2VU93OEhrTTRWT3UxWndkdU4tcmVaWk1sdUhXeUZrU0JBdFdzZTh2Q1ZhS3JBMm04OF8tdFJDUjNBTjNR?oc=5
-- 한 해의 끝, 소리로 물들인다...소리꾼 김준수, 연말 단독 콘서트 '출도'로 관객과 호흡 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE13c3pxRDRoNVlEdHEtNXY3SGhSVHppWWFLU2J4UG0zRGZPX0FkT3g5V2Ewd1duYzlzbDJNcXZtaVpOMjVIVnR4LWxQdzlIQjg0MnRTcGlmaXRJRDR5VmU0T004TUx2dHl3TG5SWU1B?oc=5
-- 이제훈, 건물 안에서 김보라 팔찌 발견해 절망..."이곳을 떠난겁니다" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4RDhCeVNpSzduNTNCT05CRzVwWkszUFpQQ0tfbmNxdmhyNGQ0WmNYUThZQjdCdWN0SVEzSWxPN19MTjRnbm9xM01Nc2NSZFVkWjVEaDhsT0NtbWNQek04Q3RUcHJ0Zw?oc=5
-- 김호영, 드라마 안 나오는 이유 “써주는 사람이 없어서 못해” (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTFA5X1psaWJzc3JmRkxiMzVhemQtR05fZTgwbDAxY015WF82OEtMNGF1WHc5NWFxdkV0TGkxWFB2TmdWMkVQRkI4YzRydWY4QlR3VDR2bDBXV0Flbk5RMU5zNjM1d013NlVWWWc4d2Nn?oc=5
-- 조우진, 찾아간 안재홍...무전기 얘기했지만 "너 진짜 삼류구나" 무시 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE91X1hnOGhwQmlfN19rM0NtRGJtVFFONGpFMmFZS3ZNV2JGUFJfLUQzRzZEYlFURjYtOUNRZTNnbFBHaHdGUzBRSFFHaUVKa0VCUGdtWWp4Ul9DV0xlaURBcmxYZVVrUQ?oc=5
-- '예비 아빠' 허경환, 5일 전 발언 다시 보니…"결혼 빨리 해야겠다" [엑's 이슈] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqM09CTUZRSGZZNThQLVN3VGx3em5BUjlpYUZBUXNsMTZXbzJnX2xVcFQ1M2FiVVRpV2o1YV9mbjBMeDVBRXUyTUxxU0EweXRuVHNwWA?oc=5
-- ‘총각은 이자~뿌세요’ 허경환, 아빠 된다…“비연예인과 결혼” (한겨레) https://news.google.com/rss/articles/CBMickFVX3lxTE5xc0RacVAzazhleFdLNW55ZXprbXdPYl9Wd2JROWllaURWN0ZqeURDMmN2RjlzYzF4NDRwb29zWjE3RnJGT201cnhfTW82TnpGZzBMSkp6WG4xazFQVERmeVhwN0VHM3I2a1VQcXV0eEIzdw?oc=5

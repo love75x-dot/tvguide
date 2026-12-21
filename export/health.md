@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-22 03:10 (한국 시간)
+갱신: 2026-12-22 04:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 41건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
+- **혈당** (질환·증상, 기사 42건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 에 좋은
 - **독감** (질환·증상, 기사 14건) · 많이 다룬 방향: 에 좋은
 - **당뇨** (질환·증상, 기사 11건)
@@ -18,6 +18,8 @@
 - **면역력** (질환·증상, 기사 2건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- “ 혈당 급등도 막아줘”… 김경호가 집에서 하는 ‘하체 운동’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/21/2026122102414.html
+- “나를 살찌운 음식 ” 오은영, 19kg 빼면서 가장 먼저 끊은 것… 뭘까? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/21/2026122102319.html
 - 약 먹어도 안 듣는 ‘난치성 고 혈압 ’, 국내 최대 48만명 (kmib.co.kr) https://www.kmib.co.kr/article/20261221502332
 - 크리스마스 케이크, 혈당 부담 줄이려면…먹는 시간·순서·양이 중요? (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217033
 - 분당서울대병원 연구 팀, 심전도·흉부 X선 AI 분석으로 노쇠 위험 예측... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217055
@@ -46,5 +48,3 @@
 - JW중외제약, 2주 1회 GLP-1 '보팡글루타이드' 당뇨 임상 3상 승인 (insidevina.com) https://www.insidevina.com/news/articleView.html?idxno=44804
 - “빨리 뺄수록 근육 더 빠진다” 초저열량 다이어트 주의 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/21/2026122102217.html
 - 영양꾸러미 배달 간 박완수 경남지사 "따뜻하고 행복한 겨울 보내길" (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122122281706632
-- 남자 몸이 진짜 좋은지 알려면, 어깨가 아니라 ‘이 부위’ 보면 된다 (gqkorea.co.kr) https://www.gqkorea.co.kr/2026/12/21/%eb%82%a8%ec%9e%90-%eb%aa%b8%ec%9d%b4-%ec%a7%84%ec%a7%9c-%ec%a2%8b%ec%9d%80%ec%a7%80-%ec%95%8c%eb%a0%a4%eb%a9%b4-%ec%96%b4%ea%b9%a8%ea%b0%80-%ec%95%84%eb%8b%88%eb%9d%bc-%ec%9d%b4-%eb%b6%80%ec%9c%84/?utm_source=naver&utm_medium=partnership
-- 살찌는 것도 암에 걸리는 것도 ‘유전자 빨’?…의학이 밝혀낸 진실은 (weekly.khan.co.kr) https://weekly.khan.co.kr/article/202612212252001

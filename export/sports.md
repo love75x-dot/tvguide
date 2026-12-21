@@ -1,9 +1,9 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-22 03:10 (한국 시간)
+갱신: 2026-12-22 04:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 68건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **손흥민** (축구, 기사 69건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **김민재** (축구, 기사 46건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **이강인** (축구, 기사 45건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **이강인** (축구, 기사 46건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **K리그** (축구, 기사 41건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
 - **KBL** (농구, 기사 19건) · 많이 다룬 방향: 경기 결과
 - **김연경** (배구, 기사 18건) · 많이 다룬 방향: 대표팀, 경기 결과
@@ -44,6 +44,9 @@
    - 'LG 우승 포수' 박동원, 4년 50억 충격 두산행 http://www.hansbiz.co.kr/news/articleView.html?idxno=896925
 
 ## 최근 24시간 스포츠 소식
+- 개명까지 했는데 한화서 충격 방출! 대반전 서사 쓰다…극적 시민구단 ... (osen.co.kr) http://www.osen.co.kr/article/G1112925936
+- 일본에는 이강인 없는 이유 파격 진단...스페인은 실패의 무대, 유력 기... (sportschosun.com) https://www.sportschosun.com/football/2026-12-22/202612220100125510009454
+- [오피셜]충격 '공식발표', '손흥민 스승' 포체티노 떠나자마자 달려갔나... (sportschosun.com) https://www.sportschosun.com/football/2026-12-22/202612220100125780009470
 - 김민재 (30, 맨체스터 유나이티드), 韓 16호 프리미어리거 탄생으로 강등... (sportschosun.com) https://www.sportschosun.com/football/2026-12-21/202612220100125330009443
 - '2경기 연속 트리플더블 괴력' 아셈 마레이, 창원 LG의 부산 KCC전 90-86 승... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436990
 - 268만 표가 뽑은 올해의 다섯 얼굴···‘2026 비스테이지 어워즈’ 대... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612220251003?pt=nv
@@ -71,6 +74,3 @@
 - 지금 만나기 그랬나… 한준호, 李 귀국 때 공항 마중 안 나가 (chosun.com) https://www.chosun.com/politics/politics_general/2026/12/22/LPLCXKEBPBF6POWET23YEGVM3Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 꿈 찾아 미국으로… 방망이가 불타오르네 (chosun.com) https://www.chosun.com/sports/world-baseball/2026/12/22/VYSGFHG65JDGBOMHYMGGHLX5K4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 포수 박동원 두산行 (chosun.com) https://www.chosun.com/sports/baseball/2026/12/22/AVMN4UGWDREV5G624SOWLA5BWY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- '류현진 前 동료' 마에다, 아직 안 끝났다! 美서 ERA 7.88 찍고 방출→日... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553803595
-- [일사일언] “우리 그냥 자랑하게 해 주세요!” (chosun.com) https://www.chosun.com/culture-life/culture_general/2026/12/22/EY7ENR6J4BCCLKVVCY6ZCKYJCM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 김우진이 힘 못쓰면 이우진이 힘 쓴다…‘2년차 신형엔진’ 성능 굿~ (sports.khan.co.kr) https://sports.khan.co.kr/article/202612220035006?pt=nv

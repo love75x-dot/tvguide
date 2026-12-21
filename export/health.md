@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-22 07:08 (한국 시간)
+갱신: 2026-12-22 08:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 42건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 에 좋은
@@ -13,11 +13,22 @@
 - **단백질** (영양제, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용
 - **염증** (질환·증상, 기사 4건)
 - **두통** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 먹는 법
+- **면역력** (질환·증상, 기사 3건) · 많이 다룬 방향: 먹는 법
 - **수면** (운동·생활, 기사 3건) · 많이 다룬 방향: 부작용, 먹는 법
 - **유산균** (영양제, 기사 3건)
-- **커피** (식품·제철, 기사 3건) · 많이 다룬 방향: 먹는 법, 부작용
 
 ## 최근 24시간 건강 소식
+- "아이고 허리야!" 주범 척추관협착증 수술 없이 효과 보는 법 (ikunkang.com) https://www.ikunkang.com/news/articleView.html?idxno=51888
+- 중국서 메르스 환자 3명 발생·1명 사망…질병청 "국내 위험도 낮음" (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632982
+- 일본 온천에 건강관리 앱을 공급하다…김수민 시니어바이브 대표의 세 ... (venturesquare.net) https://www.venturesquare.net/1124018/
+- 미세먼지 예보, 연간 응급의료비 1000억원 절감 효과 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632980
+- 심전도·흉부 X선 검사로 노쇠 위험 예측… AI 활용 가능성 확인 (ikunkang.com) https://www.ikunkang.com/news/articleView.html?idxno=52037
+- [이수찬 원장의 생활 속 관절건강] 아이의 면역력은 세상과 만나며 자란... (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102985
+- 질랜드파마, 소아 희귀 질환 신약 美 허가 재도전 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424765
+- 동짓날, 국산 팥으로 맛과 영양 모두 챙기세요 (newsam.co.kr) https://www.newsam.co.kr/news/article.html?no=44765
+- '염증성 감기약' 세분화…해열·진통·소염 추가된 '판피린' (bizwatch.co.kr) https://news.bizwatch.co.kr/article/healthcare/2026/12/21/0026
+- 피부 노화의 비밀…콜라겐 양보다 중요한 건 분자 구조 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612220029
+- 침착맨·김간지 “영양제 소비 금지!”…룩삼과 뜻밖의 30·40 세대 갈등 (sportsseoul.com) https://www.sportsseoul.com/news/read/1658015?ref=naver
 - [명약 인사이드][퍼고베리스②]난임 치료에 정답은 없다…'개별화 난소... (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=71023
 - “열량 걱정에 멀리했는데”⋯당뇨 위험 낮추고 장까지 지키는 ‘이 간... (kormedi.com) https://kormedi.com/?p=2928653
 - [비바100] ‘얼죽숏’ 패션에 허리는 비명⋯숏패딩 건강하게 입는법 (viva100.com) https://www.viva100.com/article/20261219500004
@@ -37,14 +48,3 @@
 - [정신건강] "체중은 줄었는데, 마음은 어떠십니까" (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81025
 - 철원은 '경기 의료권'이라는데…강원서 치료받는 '울진·영덕·제천' 주... (news1.kr) https://www.news1.kr/local/kangwon/6394265
 - 강한 멘털보다 건강한 멘털이 먼저다 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612220605006?pt=nv
-- 국내 노안 치료제 경쟁 불붙는다 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019452
-- 경도인지장애 환자, 돌봄 필요한 시기 늦추려면⋯치매 고위험군 골라 집... (kormedi.com) https://kormedi.com/?p=2928572
-- 정부, 감염병 백신·치료제 개발에 AI 도입…100일 신속대응 체계 구축 (biz.chosun.com) https://biz.chosun.com/science-chosun/medicine-health/2026/12/22/WICAK6AS4RC7FNSZHOJHDYRFNE/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 7600억 유산균 시장…20년 된 제도에 균주 정보 ‘깜깜이’, 기술력도 묻... (biz.chosun.com) https://biz.chosun.com/science-chosun/bio/2026/12/22/5VHRFSRYBRGIVOLVFE6T6BJC2A/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 다음 팬데믹엔 국산 백신·치료제 100·200일 내 확보 목표 (dailian.co.kr) https://www.dailian.co.kr/news/view/1730105/?sc=Naver
-- [통합돌봄 현장] “관악건강돌봄이음센터 5개소로 확대 운영할 계획” (bravo.etoday.co.kr) https://bravo.etoday.co.kr/view/atc_view/20739
-- [통합돌봄 현장] 박준희 관악구청장 “통합돌봄 재정, 독거·건강도 고... (bravo.etoday.co.kr) https://bravo.etoday.co.kr/view/atc_view/20741
-- AI로 감염병 백신·치료제 신속 개발…정부, 5년간 기술주권 확보 (news1.kr) https://www.news1.kr/bio/general/6394230
-- 백신·치료제 신속개발 추진하고 기술주권 확보…AI로 감염병 대응 혁신 (newspim.com) https://www.newspim.com/news/view/20261221001100
-- 일은 여성에게 위험하다? (readersnews.com) https://www.readersnews.com/news/articleView.html?idxno=200988
-- "100일 백신·200일 치료제 신속개발 체계 구축" (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122118504418088

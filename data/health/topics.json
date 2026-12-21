@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:08:39.743738+09:00",
+ "updated": "2026-12-22T08:10:45.401583+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -469,6 +469,34 @@
    ]
   },
   {
+   "name": "면역력",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "[이수찬 원장의 생활 속 관절건강] 아이의 면역력은 세상과 만나며 자란...",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=102985",
+     "t": "2026-12-22T08:04:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "비타민 가득해서 면역력에 좋다… 상추 말고 먹으면 좋은 '의외의 채소...",
+     "link": "https://www.wikitree.co.kr/articles/1184998",
+     "t": "2026-12-21T13:20:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "“면역력 확 끌어 올린다” 상추·깻잎 말고, 쌈 싸 먹어야 할 채소",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801663.html",
+     "t": "2026-12-20T05:01:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 3,
@@ -553,6 +581,32 @@
    ]
   },
   {
+   "name": "콜라겐",
+   "kind": "영양제",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "피부 노화의 비밀…콜라겐 양보다 중요한 건 분자 구조",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612220029",
+     "t": "2026-12-22T07:30:00+09:00",
+     "by": "bntnews.co.kr"
+    },
+    {
+     "title": "농심, 라면 넘어 건강기능식품 까지…6조원 규모 중국 콜라겐 시장 공략",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217005",
+     "t": "2026-12-21T17:28:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "농심, 中 건강기능식품 시장 본격 공략···라이필 콜라겐 현지 출시",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1029451",
+     "t": "2026-12-21T11:50:00+09:00",
+     "by": "cnbnews.com"
+    }
+   ]
+  },
+  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 2,
@@ -569,28 +623,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632726",
      "t": "2026-12-19T13:56:00+09:00",
      "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "면역력",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "비타민 가득해서 면역력에 좋다… 상추 말고 먹으면 좋은 '의외의 채소...",
-     "link": "https://www.wikitree.co.kr/articles/1184998",
-     "t": "2026-12-21T13:20:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "“면역력 확 끌어 올린다” 상추·깻잎 말고, 쌈 싸 먹어야 할 채소",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801663.html",
-     "t": "2026-12-20T05:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -679,26 +711,6 @@
      "link": "https://www.medipana.com/news/articleView.html?idxno=424625",
      "t": "2026-12-20T12:30:00+09:00",
      "by": "medipana.com"
-    }
-   ]
-  },
-  {
-   "name": "콜라겐",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "농심, 라면 넘어 건강기능식품 까지…6조원 규모 중국 콜라겐 시장 공략",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217005",
-     "t": "2026-12-21T17:28:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "농심, 中 건강기능식품 시장 본격 공략···라이필 콜라겐 현지 출시",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1029451",
-     "t": "2026-12-21T11:50:00+09:00",
-     "by": "cnbnews.com"
     }
    ]
   },

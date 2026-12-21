@@ -1,10 +1,10 @@
 {
- "at": "2026-12-22T07:08:36.188952+09:00",
+ "at": "2026-12-22T08:10:41.919631+09:00",
  "sample": {
   "1": {
    "success": true,
    "tab": "terrestrial-daily",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "market": "전국",
    "ch_group": 1,
    "precision": 1,
@@ -15,26 +15,26 @@
    "data": [
     {
      "rank": 1,
-     "channel": "KBS2",
-     "program": "KBS2주말드라마(사랑이온다)",
-     "value": 17.1
+     "channel": "KBS1",
+     "program": "KBS1일일드라마(엄마가미쳤어요)",
+     "value": 11.6
     },
     {
      "rank": 2,
-     "channel": "SBS",
-     "program": "미운우리새끼다시쓰는육아일기",
-     "value": 7.5
+     "channel": "KBS2",
+     "program": "KBS2일일드라마(욕망의덫)",
+     "value": 9.4
     }
    ],
-   "latest_daily": "2026-12-20",
+   "latest_daily": "2026-12-21",
    "latest_weekly": "2026-12-14 ~ 2026-12-20",
-   "latest_daily_raw": "20261220",
+   "latest_daily_raw": "20261221",
    "latest_weekly_raw": "20261214-20261220"
   },
   "2": {
    "success": true,
    "tab": "general-daily",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "market": "전국",
    "ch_group": 2,
    "precision": 3,
@@ -46,25 +46,25 @@
     {
      "rank": 1,
      "channel": "JTBC",
-     "program": "JTBC토일드라마(신의구슬)",
-     "value": 5.595
+     "program": "JTBC뉴스룸",
+     "value": 3.163
     },
     {
      "rank": 2,
-     "channel": "TV CHOSUN",
-     "program": "TV조선뉴스7",
-     "value": 2.522
+     "channel": "채널A",
+     "program": "뉴스A",
+     "value": 2.667
     }
    ],
-   "latest_daily": "2026-12-20",
+   "latest_daily": "2026-12-21",
    "latest_weekly": "2026-12-14 ~ 2026-12-20",
-   "latest_daily_raw": "20261220",
+   "latest_daily_raw": "20261221",
    "latest_weekly_raw": "20261214-20261220"
   },
   "3": {
    "success": true,
    "tab": "cable-daily",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "market": "전국",
    "ch_group": 3,
    "precision": 3,
@@ -76,19 +76,19 @@
     {
      "rank": 1,
      "channel": "tvN",
-     "program": "TVN토일드라마(기프트<본>)",
-     "value": 7.391
+     "program": "두번째시그널<본>",
+     "value": 4.862
     },
     {
      "rank": 2,
-     "channel": "YTN",
-     "program": "뉴스와이드(07:50)",
-     "value": 2.132
+     "channel": "ENA",
+     "program": "크래시2<본>",
+     "value": 4.073
     }
    ],
-   "latest_daily": "2026-12-20",
+   "latest_daily": "2026-12-21",
    "latest_weekly": "2026-12-14 ~ 2026-12-20",
-   "latest_daily_raw": "20261220",
+   "latest_daily_raw": "20261221",
    "latest_weekly_raw": "20261214-20261220"
   }
  }

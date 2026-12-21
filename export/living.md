@@ -1,11 +1,11 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-22 07:08 (한국 시간)
+갱신: 2026-12-22 08:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 121건) · 많이 다룬 방향: 추천
-- **전기요금** (생활비·절약, 기사 112건) · 많이 다룬 방향: 절약
-- **난방** (계절 살림, 기사 56건) · 많이 다룬 방향: 절약
-- **곰팡이** (청소·세탁, 기사 9건) · 많이 다룬 방향: 방법, 주의
+- **전기요금** (생활비·절약, 기사 113건) · 많이 다룬 방향: 절약
+- **난방** (계절 살림, 기사 59건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 9건) · 많이 다룬 방향: 주의
+- **곰팡이** (청소·세탁, 기사 8건) · 많이 다룬 방향: 방법
 - **트리** (인테리어·가구, 기사 7건)
 - **관리비** (생활비·절약, 기사 5건)
 - **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 방법
@@ -15,7 +15,7 @@
 - **정리** (정리·수납, 기사 3건)
 - **커튼** (인테리어·가구, 기사 3건) · 많이 다룬 방향: 방법, 주의
 - **건조기** (청소·세탁, 기사 2건) · 많이 다룬 방향: 방법
-- **벽지** (인테리어·가구, 기사 2건) · 많이 다룬 방향: 절약
+- **보일러** (계절 살림, 기사 2건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **여행상품** (여가·생활편의) 클릭 ▲300% · 블로그 후기 4863044
@@ -30,10 +30,13 @@
 - **텐트** (스포츠·레저) 클릭 ▲74% · 블로그 후기 1688043
 
 ## 대형마트소식
-- 트레이더스 많이 언급된 품목: 전참시 강주, 대형마트, CJ제일제당
 - 할인행사: 블프(~2027-01-24), 넾다세일, 십일절
 
 ## 최근 리빙 소식
+- 내년 1분기 전기요금 동결…19분기 연속 상한선 적용 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612220004
+- [김지은의 셀프미용] 겨울 두피건조와 정전기는 난방 탓만이 아니다 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=885555
+- 쿠팡·스타벅스, 임직원 봉사··· 난방 키트 200가구·아동 150명 초청 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42406
+- 손빈아 팬덤, 스타투 투표로 전한 온정...독거노인 난방 지원 (nc.press) https://www.nc.press/news/articleView.html?idxno=633778
 - [데스크칼럼] 불 꺼진 김밥집과 광장의 목소리, 그리고 겸손 (news1.kr) https://www.news1.kr/society/general-society/6394414
 - 금리 안 떨어졌는데 집 팔린다고? 월가의 대담한 전망 (fortunekorea.co.kr) https://www.fortunekorea.co.kr/news/articleView.html?idxno=55197
 - [신동립 잡기노트]이불이 가벼우면 잠이 안 온다? (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94532
@@ -50,7 +53,3 @@
 - [사진] 한전, 내년 1분기 전기요금 동결 (joongang.co.kr) https://www.joongang.co.kr/article/25489583
 - 가스 배관 설비 갖추고도, 기름보일러 때는 부전동 왜? (joongang.co.kr) https://www.joongang.co.kr/article/25489564
 - 김장 철 식재료 안전관리 허점 드러나 (fsnews.co.kr) http://www.fsnews.co.kr/news/articleView.html?idxno=62992
-- 부산시, 내년 2월까지 쪽방촌·전통시장 등 화재 취약시설 집중 점검 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726349
-- 창원 동읍농협, 사랑의 김장 나눔 실천 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601417
-- 신천지 마산봉사단, 보훈단체 김장 전달 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601420
-- [위키 꿀팁 ] 건조기에 '드라이어볼' 넣어 보세요…빨아도 베개 솜이 덜 뭉... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185168

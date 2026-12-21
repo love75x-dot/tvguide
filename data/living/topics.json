@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:08:39.743738+09:00",
+ "updated": "2026-12-22T08:10:45.401583+09:00",
  "topics": [
   {
    "name": "김장",
@@ -44,11 +44,17 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 112,
+   "count": 113,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "내년 1분기 전기요금 동결…19분기 연속 상한선 적용",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612220004",
+     "t": "2026-12-22T08:12:00+09:00",
+     "by": "sentv.co.kr"
+    },
     {
      "title": "연료비 12.9원 반영해야 하는데 5원만… 전기요금 인상 압박 커진다",
      "link": "https://www.newsis.com/view/NISX20261221_0003917577",
@@ -72,23 +78,35 @@
      "link": "https://www.kado.net/news/articleView.html?idxno=2093019",
      "t": "2026-12-22T00:09:00+09:00",
      "by": "kado.net"
-    },
-    {
-     "title": "[사진] 한전, 내년 1분기 전기요금 동결",
-     "link": "https://www.joongang.co.kr/article/25489583",
-     "t": "2026-12-22T00:03:00+09:00",
-     "by": "joongang.co.kr"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 56,
+   "count": 59,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "[김지은의 셀프미용] 겨울 두피건조와 정전기는 난방 탓만이 아니다",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=885555",
+     "t": "2026-12-22T08:00:00+09:00",
+     "by": "gokorea.kr"
+    },
+    {
+     "title": "쿠팡·스타벅스, 임직원 봉사··· 난방 키트 200가구·아동 150명 초청",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42406",
+     "t": "2026-12-22T07:50:00+09:00",
+     "by": "globale.co.kr"
+    },
+    {
+     "title": "손빈아 팬덤, 스타투 투표로 전한 온정...독거노인 난방 지원",
+     "link": "https://www.nc.press/news/articleView.html?idxno=633778",
+     "t": "2026-12-22T07:49:00+09:00",
+     "by": "nc.press"
+    },
     {
      "title": "연탄값 올라 시설농가 난방 비 부담 ‘허덕’",
      "link": "https://www.nongmin.com/article/20261221500637",
@@ -100,65 +118,6 @@
      "link": "http://www.ibulgyo.com/news/articleView.html?idxno=445361",
      "t": "2026-12-22T00:42:00+09:00",
      "by": "ibulgyo.com"
-    },
-    {
-     "title": "난방 비 아끼려다 혈압 오를라… 실내 ‘18도 이상’ 유지하세요",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/22/20261222015001?wlog_tag3=naver",
-     "t": "2026-12-21T20:21:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "서귀포칠십리라이온스클럽, 중앙동 주거취약계층에 난방 비 300만원 기탁",
-     "link": "https://www.newsjeju.net/news/articleView.html?idxno=430168",
-     "t": "2026-12-21T19:48:00+09:00",
-     "by": "newsjeju.net"
-    },
-    {
-     "title": "“ 겨울철 난방 비 부담 완화”…남부발전, 안동 저소득 모자가정에 온열...",
-     "link": "https://www.mk.co.kr/article/12239610",
-     "t": "2026-12-21T18:24:00+09:00",
-     "by": "mk.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "곰팡이",
-   "kind": "청소·세탁",
-   "count": 9,
-   "angles": [
-    "방법",
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "“감염 환자 10명 중 7명 사망”…뇌에 고름 만드는 ‘검은 곰팡이 ’ 美...",
-     "link": "https://kormedi.com/?p=2928130",
-     "t": "2026-12-21T20:03:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "' 곰팡이 핀 빵, 그 부분만 잘라 내고 먹어도 괜찮을까?'",
-     "link": "https://www.wikitree.co.kr/articles/1185111",
-     "t": "2026-12-21T16:50:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "“귀가 미치게 가려워”…귓구멍 속이 ‘ 곰팡이 핀 빵’처럼, ‘이 습관...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/21/20261221500013?wlog_tag3=naver",
-     "t": "2026-12-21T08:04:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "[위키꿀팁] 옷장 뒤 벽에 '휴지' 대 보세요… 곰팡이 전에 젖은 곳이 보입...",
-     "link": "https://www.wikitree.co.kr/articles/1184858",
-     "t": "2026-12-20T22:10:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "“너무 아까워” 곰팡이 핀 딸기만 빼고 먹었는데…구토·복통까지 부를...",
-     "link": "https://www.sedaily.com/article/20128766?ref=naver",
-     "t": "2026-12-19T17:58:00+09:00",
-     "by": "sedaily.com"
     }
    ]
   },
@@ -199,6 +158,46 @@
      "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118873",
      "t": "2026-12-21T14:00:00+09:00",
      "by": "ccdn.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "곰팡이",
+   "kind": "청소·세탁",
+   "count": 8,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "“감염 환자 10명 중 7명 사망”…뇌에 고름 만드는 ‘검은 곰팡이 ’ 美...",
+     "link": "https://kormedi.com/?p=2928130",
+     "t": "2026-12-21T20:03:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "' 곰팡이 핀 빵, 그 부분만 잘라 내고 먹어도 괜찮을까?'",
+     "link": "https://www.wikitree.co.kr/articles/1185111",
+     "t": "2026-12-21T16:50:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "“귀가 미치게 가려워”…귓구멍 속이 ‘ 곰팡이 핀 빵’처럼, ‘이 습관...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/21/20261221500013?wlog_tag3=naver",
+     "t": "2026-12-21T08:04:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "[위키꿀팁] 옷장 뒤 벽에 '휴지' 대 보세요… 곰팡이 전에 젖은 곳이 보입...",
+     "link": "https://www.wikitree.co.kr/articles/1184858",
+     "t": "2026-12-20T22:10:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "“너무 아까워” 곰팡이 핀 딸기만 빼고 먹었는데…구토·복통까지 부를...",
+     "link": "https://www.sedaily.com/article/20128766?ref=naver",
+     "t": "2026-12-19T17:58:00+09:00",
+     "by": "sedaily.com"
     }
    ]
   },
@@ -474,28 +473,6 @@
    ]
   },
   {
-   "name": "벽지",
-   "kind": "인테리어·가구",
-   "count": 2,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "울진군, 벽지 마을 소규모 수도시설 전기 ·통신 요금 지원",
-     "link": "http://www.phmbc.co.kr/www/news/desk_news?idx=206006&mode=view",
-     "t": "2026-12-21T20:42:00+09:00",
-     "by": "phmbc.co.kr"
-    },
-    {
-     "title": "더위 잡는 지붕, 습기 먹는 벽지…알아서 쾌적해지는 '집'",
-     "link": "https://www.dongascience.com/news/view/81430",
-     "t": "2026-12-19T08:01:00+09:00",
-     "by": "dongascience.com"
-    }
-   ]
-  },
-  {
    "name": "보일러",
    "kind": "계절 살림",
    "count": 2,
@@ -657,16 +634,18 @@
    ]
   },
   {
-   "name": "버리기",
-   "kind": "정리·수납",
+   "name": "벽지",
+   "kind": "인테리어·가구",
    "count": 1,
-   "angles": [],
+   "angles": [
+    "절약"
+   ],
    "items": [
     {
-     "title": "낡은 행주 버리기 전 '여기에' 써보세요…살림 고수도 놓치기 쉬운 노하...",
-     "link": "https://www.wikitree.co.kr/articles/1183469",
-     "t": "2026-12-19T07:50:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "울진군, 벽지 마을 소규모 수도시설 전기 ·통신 요금 지원",
+     "link": "http://www.phmbc.co.kr/www/news/desk_news?idx=206006&mode=view",
+     "t": "2026-12-21T20:42:00+09:00",
+     "by": "phmbc.co.kr"
     }
    ]
   },
@@ -743,6 +722,22 @@
      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142758",
      "t": "2026-12-21T15:12:00+09:00",
      "by": "e-science.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "침대",
+   "kind": "인테리어·가구",
+   "count": 1,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "침대 매트리스 ‘이 방향’으로 돌려보세요… 돈이 저절로 굳는 방법입...",
+     "link": "https://www.wikitree.co.kr/articles/1183510",
+     "t": "2026-12-19T21:00:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   }

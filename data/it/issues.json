@@ -1,10 +1,28 @@
 {
- "updated": "2026-12-22T07:08:39.743738+09:00",
+ "updated": "2026-12-22T08:10:45.401583+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 42,
+   "count": 34,
    "items": [
+    {
+     "title": "\"해킹 실패하자 다른 경로 탐색\"…공격 악용되는 'AI 에이전트'",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02555126645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-22T08:00:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "[단독]' 개인정보 유출 ' 경희대 \"첨단 AI 해킹 추정\"…총학, 법적 대응 추...",
+     "link": "https://www.news1.kr/society/incident-accident/6394214",
+     "t": "2026-12-22T07:52:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "[핀테크핫이슈] 금융권 해킹 어디까지 번지나…전자금융업 규제 강화",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724268",
+     "t": "2026-12-22T07:30:00+09:00",
+     "by": "digitaltoday.co.kr"
+    },
     {
      "title": "유럽 세무당국·은행 줄줄이 해킹 …ECB “현금 챙겨라”",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744797&ref=A",
@@ -16,31 +34,91 @@
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903683&plink=ORI&cooper=NAVER",
      "t": "2026-12-22T06:23:00+09:00",
      "by": "sbs.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 31,
+   "items": [
+    {
+     "title": "메모리 반도체 슈퍼사이클 2028년 꺾이나? 옴디아·SK 곽노정 사장 엇갈...",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603177",
+     "t": "2026-12-22T08:02:00+09:00",
+     "by": "autodaily.co.kr"
     },
     {
-     "title": "유럽 세무당국·은행 해킹 확산...\"하반기 공격 급증\"",
-     "link": "https://www.ytn.co.kr/_ln/0104_202612220525507957",
-     "t": "2026-12-22T05:25:00+09:00",
-     "by": "ytn.co.kr"
+     "title": "美상원, 반도체 수출통제 강화…韓 기업도 영향권 [1분 브리프]",
+     "link": "https://view.asiae.co.kr/article/2026122121484766824",
+     "t": "2026-12-22T08:00:00+09:00",
+     "by": "view.asiae.co.kr"
     },
     {
-     "title": "줄줄이 해킹 에 뚫리는 유럽…ECB \"현금 챙겨놔야\"",
-     "link": "https://biz.sbs.co.kr/article_hub/20000354205?division=NAVER",
-     "t": "2026-12-22T04:23:00+09:00",
-     "by": "biz.sbs.co.kr"
+     "title": "대중국 반도체 수출통제 옥죄는 美… 반도체 지수 '약세'[뉴스새벽배송]",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02551846645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-22T08:00:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "유럽 고속철도 유로스타 해킹 …승객 개인정보 ·여행 예약 정보 유출 가능...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210412",
-     "t": "2026-12-22T02:34:00+09:00",
-     "by": "dailysecu.com"
+     "title": "삼성, 국산 AI 반도체 딥엑스를 '파운드리 성공사례'로 전면에 세웠다",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69984",
+     "t": "2026-12-22T07:50:00+09:00",
+     "by": "newsroad.co.kr"
+    },
+    {
+     "title": "삼성전자, 딥엑스와 AI 반도체 협력 강화...2나노 파운드리 생태계 확대",
+     "link": "https://www.m-economynews.com/news/article.html?no=74680",
+     "t": "2026-12-22T07:50:00+09:00",
+     "by": "m-economynews.com"
+    }
+   ]
+  },
+  {
+   "name": "에이전트",
+   "count": 20,
+   "items": [
+    {
+     "title": "[중국 비즈니스 트렌드&동향] 매출 1조 위안 앞둔 화웨이, 에이전트 플랫...",
+     "link": "https://platum.kr/archives/301683",
+     "t": "2026-12-22T08:06:00+09:00",
+     "by": "platum.kr"
+    },
+    {
+     "title": "\"해킹 실패하자 다른 경로 탐색\"…공격 악용되는 'AI 에이전트'",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02555126645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-22T08:00:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "구글도 AI 비서…韓에 '제미나이 에이전트' 출시",
+     "link": "https://www.news1.kr/it-science/internet-platform/6394479",
+     "t": "2026-12-22T07:48:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "AI 에이전트의 일탈…스스로 목표 만들고 업무 미뤄",
+     "link": "https://www.datanet.co.kr/news/articleView.html?idxno=301513",
+     "t": "2026-12-22T07:46:00+09:00",
+     "by": "datanet.co.kr"
+    },
+    {
+     "title": "[ AI 시프트] 4조 루나 신화와 악몽 김서준…카카오와 AI 에이전트 혈맹",
+     "link": "https://dealsite.co.kr/articles/174988",
+     "t": "2026-12-22T07:32:00+09:00",
+     "by": "dealsite.co.kr"
     }
    ]
   },
   {
    "name": "개인정보 유출",
-   "count": 15,
+   "count": 11,
    "items": [
+    {
+     "title": "[단독]' 개인정보 유출 ' 경희대 \"첨단 AI 해킹 추정\"…총학, 법적 대응 추...",
+     "link": "https://www.news1.kr/society/incident-accident/6394214",
+     "t": "2026-12-22T07:52:00+09:00",
+     "by": "news1.kr"
+    },
     {
      "title": "개인정보 유출 신고 3.4배 폭증…관계부처 정책협의회",
      "link": "https://www.kbsm.net/news/view.php?idx=546929",
@@ -64,156 +142,78 @@
      "link": "https://jtv.co.kr/news/article.php?id=72794",
      "t": "2026-12-21T21:30:00+09:00",
      "by": "jtv.co.kr"
-    },
-    {
-     "title": "커플 앱 '비트윈' 해킹 …이용자 개인정보 유출",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210410",
-     "t": "2026-12-21T19:52:00+09:00",
-     "by": "dailysecu.com"
     }
    ]
   },
   {
-   "name": "반도체",
-   "count": 26,
+   "name": "김정 핵무력",
+   "count": 9,
    "items": [
     {
-     "title": "[더벨][ 보안 경영 리포트] 삼성전자, 투자액 '최대'·반도체 팹 특화체계...",
-     "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612211117269040104317",
-     "t": "2026-12-22T07:02:00+09:00",
-     "by": "thebell.co.kr"
+     "title": "北김정은 “핵무력 강화노선 견지하고 관철…일방적 현상변경시도 용납...",
+     "link": "https://www.kukinews.com/article/view/kuk202612220012?mtm_campaign=naver",
+     "t": "2026-12-22T08:02:00+09:00",
+     "by": "kukinews.com"
     },
     {
-     "title": "[더벨][2027 SK 프리뷰] 호황의 정점서 다음 사이클 본다… 반도체 ·정유...",
-     "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612171713045960109451",
-     "t": "2026-12-22T07:02:00+09:00",
-     "by": "thebell.co.kr"
+     "title": "김정은 \"핵무력 강화 노선 견지\"…북 전원회의 마무리",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1325001&inflow=N",
+     "t": "2026-12-22T07:40:00+09:00",
+     "by": "newstomato.com"
     },
     {
-     "title": "삼성·SK, 반도체 장비 3600억 발주…평택·용인 신규 팹 가동 속도전",
-     "link": "https://www.news1.kr/industry/general-industry/6394180",
-     "t": "2026-12-22T07:00:00+09:00",
-     "by": "news1.kr"
+     "title": "김정은 “핵무력 강화노선 견지”, 군사력 최종 목표치 접근에도 핵태세...",
+     "link": "https://www.wikitree.co.kr/articles/1185205",
+     "t": "2026-12-22T07:40:00+09:00",
+     "by": "wikitree.co.kr"
     },
     {
-     "title": "[2027 산업 대전망-① 반도체] AI 반도체 호황의 이면…삼성·SK, 증설보...",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103591",
-     "t": "2026-12-22T06:56:00+09:00",
-     "by": "newsian.co.kr"
+     "title": "김정은 “핵무력 강화 노선 견지… 일방적 현상변경 시도 용납하지 않아...",
+     "link": "https://www.segye.com/newsView/20261222502411?OutUrl=naver",
+     "t": "2026-12-22T07:34:00+09:00",
+     "by": "segye.com"
     },
     {
-     "title": "TSMC도 웨이퍼값 20% 올린다..AI발 반도체 원가 쇼크",
-     "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63521",
-     "t": "2026-12-22T06:54:00+09:00",
-     "by": "dailycar.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "우리은행",
-   "count": 14,
-   "items": [
-    {
-     "title": "[현장에서] 우리은행, 3년 내 ' AI 네이티브 뱅크' 구현…일하는 방식 바...",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156040",
-     "t": "2026-12-21T20:52:00+09:00",
-     "by": "bizwnews.com"
-    },
-    {
-     "title": "우리은행, AI 네이티브 뱅크 전환…핵심 업무에 AI Agent 적용",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3789027",
-     "t": "2026-12-21T20:30:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "[현장] 우리은행, AI 에이전트로 은행 업무 속도 혁신…업무 생산성 30%...",
-     "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80270",
-     "t": "2026-12-21T20:20:00+09:00",
-     "by": "hanyangeconomy.com"
-    },
-    {
-     "title": "[현장] 우리은행, AI 에이전트로 업무 속도 혁신…업무 생산성 30%↑",
-     "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80270",
-     "t": "2026-12-21T20:20:00+09:00",
-     "by": "hanyangeconomy.com"
-    },
-    {
-     "title": "[S-현장] 해킹 악재에도 'AI 네이티브 뱅크'로 대전환… 우리은행 \"연 7...",
-     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46620",
-     "t": "2026-12-21T20:14:00+09:00",
-     "by": "s-journal.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "에이전트",
-   "count": 14,
-   "items": [
-    {
-     "title": "카카오·네이버페이, 에이전트 AI 결제 시장서도 치열한 주도권 경쟁......",
-     "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=770916",
-     "t": "2026-12-22T06:10:00+09:00",
-     "by": "consumernews.co.kr"
-    },
-    {
-     "title": "[ AI 프리즘] 같은 에이전트, 같은 답변, 비용은 큰 차이? AI 에이전트 예...",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196717",
-     "t": "2026-12-22T06:10:00+09:00",
-     "by": "wikileaks-kr.org"
-    },
-    {
-     "title": "\" AI 비서에 지갑은 못 맡겨\"…에이전트 시장 확대 '장벽'",
-     "link": "https://news.mtn.co.kr/article/2026122111472198137",
-     "t": "2026-12-22T06:02:00+09:00",
-     "by": "mtn.co.kr"
-    },
-    {
-     "title": "상품 탐색부터 혜택 비교·코디까지 AI 가 척척…유통가 ‘에이전트 커머...",
-     "link": "https://www.sportsseoul.com/news/read/1656728?ref=naver",
-     "t": "2026-12-22T06:00:00+09:00",
-     "by": "sportsseoul.com"
-    },
-    {
-     "title": "[미디어포커스] AI 에이전트 시장, 피클 독주에 뮤즈 가세…국내 서비스 ...",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569081",
-     "t": "2026-12-21T21:34:00+09:00",
-     "by": "idaegu.co.kr"
+     "title": "김정은 “핵무력 강화노선 견지…현상변경시도 용납 안해”",
+     "link": "https://www.donga.com/news/Politics/article/all/20261222/135243484/1",
+     "t": "2026-12-22T07:16:00+09:00",
+     "by": "donga.com"
     }
    ]
   },
   {
    "name": "삼성전자",
-   "count": 13,
+   "count": 14,
    "items": [
     {
-     "title": "[더벨][ 보안 경영 리포트] 삼성전자, 투자액 '최대'·반도체 팹 특화체계...",
-     "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612211117269040104317",
-     "t": "2026-12-22T07:02:00+09:00",
-     "by": "thebell.co.kr"
+     "title": "위아래·앞뒤 완벽히 감싼다…삼성전자, CES 2027서 '3단 입체음향' 사운...",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98434",
+     "t": "2026-12-22T08:06:00+09:00",
+     "by": "thefairnews.co.kr"
     },
     {
-     "title": "[직장금고 열전] 삼성전자 직원은 빚 갚고, SK하이닉스 직원은 집 샀다",
-     "link": "https://dealsite.co.kr/articles/174860",
-     "t": "2026-12-22T07:02:00+09:00",
-     "by": "dealsite.co.kr"
+     "title": "NH투자증권 \"CES 2027 주인공은 '피지컬 AI '…삼성전자 '로봇손'·LG전자...",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145018",
+     "t": "2026-12-22T07:50:00+09:00",
+     "by": "popcornnews.net"
     },
     {
-     "title": "국산 AI 반도체 딥엑스와 협업 내세운 삼성전자…'성공사례' 소개",
-     "link": "https://www.yna.co.kr/view/AKR20261221120000017?input=1195m",
-     "t": "2026-12-22T06:30:00+09:00",
-     "by": "yna.co.kr"
+     "title": "삼성전자, 딥엑스와 AI 반도체 협력 강화...2나노 파운드리 생태계 확대",
+     "link": "https://www.m-economynews.com/news/article.html?no=74680",
+     "t": "2026-12-22T07:50:00+09:00",
+     "by": "m-economynews.com"
     },
     {
-     "title": "[심층분석] \" 반도체 의 질주\"…삼성전자, 내년 메모리 시장서 선두 잡을...",
-     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294697",
-     "t": "2026-12-22T06:30:00+09:00",
-     "by": "goodkyung.com"
+     "title": "삼성전자 반도체 , 소프트웨어 2대 최적화 해법 제시…CPU 최대 55% 절감",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308048",
+     "t": "2026-12-22T07:32:00+09:00",
+     "by": "financialpost.co.kr"
     },
     {
-     "title": "삼성전자 올해 영업이익 70%는 범용 D램…HBM은 7% 전망",
-     "link": "http://www.kjdaily.com/article.php?aid=1797866473695977276",
-     "t": "2026-12-22T00:24:00+09:00",
-     "by": "kjdaily.com"
+     "title": "삼성전자, 인도 전자레인지 판매 중단…5월 OEM 전환 방침 첫 적용",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=95548",
+     "t": "2026-12-22T07:16:00+09:00",
+     "by": "the-today.com"
     }
    ]
   }

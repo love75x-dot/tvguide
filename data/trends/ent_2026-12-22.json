@@ -25,7 +25,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 1,
    "hours": [
     "00:10",
@@ -36,15 +36,16 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 6
+    "nate_pop": 10,
+    "nate_int": 9
    },
    "count": 2,
    "inrank": true
@@ -73,7 +74,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 2,
    "hours": [
     "00:10",
@@ -84,7 +85,8 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
@@ -92,7 +94,7 @@
    ],
    "now": {
     "nate_pop": 3,
-    "nate_int": 2
+    "nate_int": 3
    },
    "count": 2,
    "inrank": true
@@ -128,7 +130,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 2,
    "hours": [
     "00:10",
@@ -139,15 +141,16 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 8
+    "nate_pop": 17,
+    "nate_int": 17
    },
    "count": 3,
    "inrank": true
@@ -232,7 +235,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 2,
    "hours": [
     "00:10",
@@ -243,15 +246,16 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 3
+    "nate_pop": 6,
+    "nate_int": 6
    },
    "count": 10,
    "inrank": true
@@ -273,7 +277,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 1,
    "hours": [
     "00:10",
@@ -284,15 +288,16 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 7
+    "nate_pop": 9,
+    "nate_int": 14
    },
    "count": 1,
    "inrank": true
@@ -351,7 +356,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 6,
    "hours": [
     "00:10",
@@ -362,15 +367,15 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 22
+    "nate_int": 46
    },
    "count": 2,
    "inrank": true
@@ -406,7 +411,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 7,
    "hours": [
     "00:10",
@@ -417,15 +422,16 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 12
+    "nate_pop": 27,
+    "nate_int": 32
    },
    "count": 3,
    "inrank": true
@@ -454,7 +460,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 8,
    "hours": [
     "00:10",
@@ -465,15 +471,16 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 17
+    "nate_pop": 26,
+    "nate_int": 31
    },
    "count": 2,
    "inrank": true
@@ -509,7 +516,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 1,
    "hours": [
     "00:10",
@@ -520,15 +527,16 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 1,
-    "nate_int": 1
+    "nate_pop": 5,
+    "nate_int": 5
    },
    "count": 3,
    "inrank": true
@@ -550,7 +558,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 11,
    "hours": [
     "00:10",
@@ -561,14 +569,15 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 36
+    "nate_int": 39
    },
    "count": 1,
    "inrank": true
@@ -607,11 +616,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 39
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c13",
@@ -630,7 +637,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 12,
    "hours": [
     "00:10",
@@ -641,14 +648,15 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 37
+    "nate_int": 41
    },
    "count": 1,
    "inrank": true
@@ -677,7 +685,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 7,
    "hours": [
     "00:10",
@@ -688,15 +696,16 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 14
+    "nate_pop": 20,
+    "nate_int": 21
    },
    "count": 2,
    "inrank": true
@@ -718,7 +727,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 13,
    "hours": [
     "00:10",
@@ -729,15 +738,16 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 26
+    "nate_pop": 21,
+    "nate_int": 22
    },
    "count": 1,
    "inrank": true
@@ -759,7 +769,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 16,
    "hours": [
     "00:10",
@@ -770,14 +780,15 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 31
+    "nate_int": 42
    },
    "count": 1,
    "inrank": true
@@ -799,7 +810,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 12,
    "hours": [
     "00:10",
@@ -810,15 +821,16 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 20
+    "nate_pop": 30,
+    "nate_int": 27
    },
    "count": 1,
    "inrank": true
@@ -840,7 +852,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 11,
    "hours": [
     "00:10",
@@ -851,15 +863,16 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 18
+    "nate_pop": 18,
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -888,7 +901,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 19,
    "hours": [
     "00:10",
@@ -899,15 +912,15 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 19,
-    "nate_int": 30
+    "nate_int": 34
    },
    "count": 2,
    "inrank": true
@@ -929,7 +942,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 15,
    "hours": [
     "00:10",
@@ -940,15 +953,15 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 25,
-    "nate_int": 27
+    "nate_int": 35
    },
    "count": 1,
    "inrank": true
@@ -987,31 +1000,36 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 34
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c22",
    "title": "정대세♥명서현, 셋째 임신 발표 한 달만 유산…\"정말 행복했는데, 잘 가 ...",
    "titles": [
-    "정대세♥명서현, 셋째 임신 발표 한 달만 유산…\"정말 행복했는데, 잘 가 ..."
+    "정대세♥명서현, 셋째 임신 발표 한 달만 유산…\"정말 행복했는데, 잘 가 ...",
+    "정대세♥명서현, 임신 발표 한 달만 안타까운 비보 \"심장 소리 담고 싶었어..."
    ],
    "links": [
-    "https://news.nate.com/view/20261221n28577"
+    "https://news.nate.com/view/20261221n28577",
+    "https://news.nate.com/view/20261222n03399"
    ],
    "articles": [
     {
      "title": "정대세♥명서현, 셋째 임신 발표 한 달만 유산…\"정말 행복했는데, 잘 가 ...",
      "link": "https://news.nate.com/view/20261221n28577",
      "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "정대세♥명서현, 임신 발표 한 달만 안타까운 비보 \"심장 소리 담고 싶었어...",
+     "link": "https://news.nate.com/view/20261222n03399",
+     "media": "뉴스엔"
     }
    ],
    "first": "00:10",
-   "last": "07:08",
-   "best": 16,
+   "last": "08:10",
+   "best": 13,
    "hours": [
     "00:10",
     "01:08",
@@ -1021,16 +1039,18 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 42
+    "nate_pop": 15,
+    "nate_int": 13
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -1050,7 +1070,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 13,
    "hours": [
     "00:10",
@@ -1061,15 +1081,16 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 16
+    "nate_pop": 19,
+    "nate_int": 19
    },
    "count": 1,
    "inrank": true
@@ -1091,7 +1112,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 14,
    "hours": [
     "00:10",
@@ -1102,15 +1123,15 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 29
+    "nate_int": 36
    },
    "count": 1,
    "inrank": true
@@ -1132,7 +1153,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 21,
    "hours": [
     "00:10",
@@ -1143,15 +1164,15 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 30,
-    "nate_int": 32
+    "nate_int": 40
    },
    "count": 1,
    "inrank": true
@@ -1173,7 +1194,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 7,
    "hours": [
     "00:10",
@@ -1184,15 +1205,16 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 10
+    "nate_pop": 16,
+    "nate_int": 16
    },
    "count": 1,
    "inrank": true
@@ -1325,21 +1347,28 @@
    "id": "c31",
    "title": "'천천히 강렬하게' 김설현 또 연기력 논란, 이제는 배우로 증명해야 할 때 ...",
    "titles": [
-    "'천천히 강렬하게' 김설현 또 연기력 논란, 이제는 배우로 증명해야 할 때 ..."
+    "'천천히 강렬하게' 김설현 또 연기력 논란, 이제는 배우로 증명해야 할 때 ...",
+    "'천천히 강렬하게' 제인킴, 아이유 옆 '그 사람'이었어?…'폭싹 속았수다' ..."
    ],
    "links": [
-    "https://news.nate.com/view/20261221n16380"
+    "https://news.nate.com/view/20261221n16380",
+    "https://news.nate.com/view/20261222n02431"
    ],
    "articles": [
     {
      "title": "'천천히 강렬하게' 김설현 또 연기력 논란, 이제는 배우로 증명해야 할 때 ...",
      "link": "https://news.nate.com/view/20261221n16380",
      "media": "티브이데일리"
+    },
+    {
+     "title": "'천천히 강렬하게' 제인킴, 아이유 옆 '그 사람'이었어?…'폭싹 속았수다' ...",
+     "link": "https://news.nate.com/view/20261222n02431",
+     "media": "TV리포트"
     }
    ],
    "first": "00:10",
-   "last": "05:08",
-   "best": 27,
+   "last": "08:10",
+   "best": 12,
    "hours": [
     "00:10",
     "01:08",
@@ -1347,15 +1376,19 @@
     "02:52",
     "03:10",
     "04:08",
-    "05:08"
+    "05:08",
+    "08:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
-   "now": {},
-   "count": 1,
-   "inrank": false
+   "now": {
+    "nate_pop": 14,
+    "nate_int": 12
+   },
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c32",
@@ -1374,7 +1407,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 22,
    "hours": [
     "00:10",
@@ -1385,14 +1418,15 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 35
+    "nate_int": 37
    },
    "count": 1,
    "inrank": true
@@ -1430,11 +1464,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 38
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c34",
@@ -1577,7 +1609,7 @@
     }
    ],
    "first": "00:10",
-   "last": "07:08",
+   "last": "08:10",
    "best": 11,
    "hours": [
     "00:10",
@@ -1588,15 +1620,16 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 18,
-    "nate_int": 28
+    "nate_pop": 29,
+    "nate_int": 33
    },
    "count": 1,
    "inrank": true
@@ -1641,11 +1674,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 43
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c40",
@@ -1678,7 +1709,7 @@
     }
    ],
    "first": "01:08",
-   "last": "07:08",
+   "last": "08:10",
    "best": 2,
    "hours": [
     "01:08",
@@ -1688,15 +1719,16 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 5
+    "nate_pop": 11,
+    "nate_int": 15
    },
    "count": 3,
    "inrank": true
@@ -1718,20 +1750,23 @@
     }
    ],
    "first": "01:08",
-   "last": "07:08",
-   "best": 41,
+   "last": "08:10",
+   "best": 24,
    "hours": [
     "01:08",
     "02:52",
     "03:10",
     "05:08",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
-    "nate_int"
+    "nate_int",
+    "nate_pop"
    ],
    "now": {
-    "nate_int": 41
+    "nate_pop": 24,
+    "nate_int": 24
    },
    "count": 1,
    "inrank": true
@@ -1753,7 +1788,7 @@
     }
    ],
    "first": "01:08",
-   "last": "07:08",
+   "last": "08:10",
    "best": 24,
    "hours": [
     "01:08",
@@ -1763,15 +1798,15 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 24
+    "nate_int": 29
    },
    "count": 1,
    "inrank": true
@@ -1793,7 +1828,7 @@
     }
    ],
    "first": "02:08",
-   "last": "07:08",
+   "last": "08:10",
    "best": 14,
    "hours": [
     "02:08",
@@ -1802,15 +1837,16 @@
     "04:08",
     "05:08",
     "06:10",
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 15,
-    "nate_int": 19
+    "nate_pop": 23,
+    "nate_int": 18
    },
    "count": 1,
    "inrank": true
@@ -2100,18 +2136,19 @@
     }
    ],
    "first": "07:08",
-   "last": "07:08",
-   "best": 4,
+   "last": "08:10",
+   "best": 2,
    "hours": [
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 4
+    "nate_pop": 2,
+    "nate_int": 2
    },
    "count": 1,
    "inrank": true
@@ -2133,18 +2170,19 @@
     }
    ],
    "first": "07:08",
-   "last": "07:08",
+   "last": "08:10",
    "best": 7,
    "hours": [
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 13
+    "nate_pop": 13,
+    "nate_int": 11
    },
    "count": 1,
    "inrank": true
@@ -2166,18 +2204,19 @@
     }
    ],
    "first": "07:08",
-   "last": "07:08",
-   "best": 14,
+   "last": "08:10",
+   "best": 10,
    "hours": [
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 21
+    "nate_pop": 12,
+    "nate_int": 10
    },
    "count": 1,
    "inrank": true
@@ -2199,16 +2238,282 @@
     }
    ],
    "first": "07:08",
-   "last": "07:08",
+   "last": "08:10",
    "best": 46,
    "hours": [
-    "07:08"
+    "07:08",
+    "08:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 46
+    "nate_int": 48
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c57",
+   "title": "\"너무 티 난다\"…톱모델 고소현, 결국 공개열애 인정 \"남친이 응원해줬...",
+   "titles": [
+    "\"너무 티 난다\"…톱모델 고소현, 결국 공개열애 인정 \"남친이 응원해줬..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261222n03039"
+   ],
+   "articles": [
+    {
+     "title": "\"너무 티 난다\"…톱모델 고소현, 결국 공개열애 인정 \"남친이 응원해줬...",
+     "link": "https://news.nate.com/view/20261222n03039",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "08:10",
+   "last": "08:10",
+   "best": 1,
+   "hours": [
+    "08:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 1,
+    "nate_int": 1
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c58",
+   "title": "'속옷 패션' 리사에 넋 놓고 \"반했어요\"…김광규, 이서진한테 또 한 소...",
+   "titles": [
+    "'속옷 패션' 리사에 넋 놓고 \"반했어요\"…김광규, 이서진한테 또 한 소..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261222n03755"
+   ],
+   "articles": [
+    {
+     "title": "'속옷 패션' 리사에 넋 놓고 \"반했어요\"…김광규, 이서진한테 또 한 소...",
+     "link": "https://news.nate.com/view/20261222n03755",
+     "media": "MK스포츠"
+    }
+   ],
+   "first": "08:10",
+   "last": "08:10",
+   "best": 4,
+   "hours": [
+    "08:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 4,
+    "nate_int": 4
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c59",
+   "title": "챤미나 \"애쉬 아일랜드와 이혼 협의…7개월째 딸 못 만나\"",
+   "titles": [
+    "챤미나 \"애쉬 아일랜드와 이혼 협의…7개월째 딸 못 만나\"",
+    "챤미나 \"애쉬 아일랜드 외도로 이혼 협의 중, 딸 7개월째 못 봐\" 폭로"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261222n03269",
+    "https://news.nate.com/view/20261222n03165"
+   ],
+   "articles": [
+    {
+     "title": "챤미나 \"애쉬 아일랜드와 이혼 협의…7개월째 딸 못 만나\"",
+     "link": "https://news.nate.com/view/20261222n03269",
+     "media": "뉴시스"
+    },
+    {
+     "title": "챤미나 \"애쉬 아일랜드 외도로 이혼 협의 중, 딸 7개월째 못 봐\" 폭로",
+     "link": "https://news.nate.com/view/20261222n03165",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "08:10",
+   "last": "08:10",
+   "best": 7,
+   "hours": [
+    "08:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 7,
+    "nate_int": 7
+   },
+   "count": 2,
+   "inrank": true
+  },
+  {
+   "id": "c60",
+   "title": "같은 달 득녀 소식→뒤늦은 결혼식→불륜 의혹까지…양홍원 이어 애쉬 아...",
+   "titles": [
+    "같은 달 득녀 소식→뒤늦은 결혼식→불륜 의혹까지…양홍원 이어 애쉬 아..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261222n02613"
+   ],
+   "articles": [
+    {
+     "title": "같은 달 득녀 소식→뒤늦은 결혼식→불륜 의혹까지…양홍원 이어 애쉬 아...",
+     "link": "https://news.nate.com/view/20261222n02613",
+     "media": "OSEN"
+    }
+   ],
+   "first": "08:10",
+   "last": "08:10",
+   "best": 8,
+   "hours": [
+    "08:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 8,
+    "nate_int": 8
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c61",
+   "title": "신동엽 \"♥아내, 전 연인 이소라 프로 몰래 보다 들켜…황급히 TV 끄더라\"",
+   "titles": [
+    "신동엽 \"♥아내, 전 연인 이소라 프로 몰래 보다 들켜…황급히 TV 끄더라\""
+   ],
+   "links": [
+    "https://news.nate.com/view/20261222n02610"
+   ],
+   "articles": [
+    {
+     "title": "신동엽 \"♥아내, 전 연인 이소라 프로 몰래 보다 들켜…황급히 TV 끄더라\"",
+     "link": "https://news.nate.com/view/20261222n02610",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "08:10",
+   "last": "08:10",
+   "best": 25,
+   "hours": [
+    "08:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 25,
+    "nate_int": 25
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c62",
+   "title": "\"마음만은 아일릿\" 안은진, 10kg 감량 후 미모 리즈 찍더니…배우 체면 내...",
+   "titles": [
+    "\"마음만은 아일릿\" 안은진, 10kg 감량 후 미모 리즈 찍더니…배우 체면 내..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261222n02039"
+   ],
+   "articles": [
+    {
+     "title": "\"마음만은 아일릿\" 안은진, 10kg 감량 후 미모 리즈 찍더니…배우 체면 내...",
+     "link": "https://news.nate.com/view/20261222n02039",
+     "media": "헤럴드뮤즈"
+    }
+   ],
+   "first": "08:10",
+   "last": "08:10",
+   "best": 43,
+   "hours": [
+    "08:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 43
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c63",
+   "title": "38세 유이, '꿀벅지' 시절 뛰어넘었네…체지방률 19% \"자꾸 벗게 돼\" (솔로...",
+   "titles": [
+    "38세 유이, '꿀벅지' 시절 뛰어넘었네…체지방률 19% \"자꾸 벗게 돼\" (솔로..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261222n00249"
+   ],
+   "articles": [
+    {
+     "title": "38세 유이, '꿀벅지' 시절 뛰어넘었네…체지방률 19% \"자꾸 벗게 돼\" (솔로...",
+     "link": "https://news.nate.com/view/20261222n00249",
+     "media": "엑스포츠뉴스"
+    }
+   ],
+   "first": "08:10",
+   "last": "08:10",
+   "best": 44,
+   "hours": [
+    "08:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 44
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c64",
+   "title": "정가은, '뱃살 관리' 전후 사진 당당 공개 \"50세 안 믿겨\" 감탄",
+   "titles": [
+    "정가은, '뱃살 관리' 전후 사진 당당 공개 \"50세 안 믿겨\" 감탄"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261222n00010"
+   ],
+   "articles": [
+    {
+     "title": "정가은, '뱃살 관리' 전후 사진 당당 공개 \"50세 안 믿겨\" 감탄",
+     "link": "https://news.nate.com/view/20261222n00010",
+     "media": "OSEN"
+    }
+   ],
+   "first": "08:10",
+   "last": "08:10",
+   "best": 47,
+   "hours": [
+    "08:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 47
    },
    "count": 1,
    "inrank": true
@@ -2286,9 +2591,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "08:10",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-22T07:08:36.188952+09:00",
+ "updated": "2026-12-22T08:10:41.919631+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

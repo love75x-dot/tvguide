@@ -1,15 +1,27 @@
 {
- "updated": "2026-12-21T11:08:41.689021+09:00",
+ "updated": "2026-12-21T12:08:54.214726+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 26,
+   "count": 28,
    "angles": [
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "케이크 한 조각도 혈당 '쑥' … 먹는 시간·순서·양 따져야",
+     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215542",
+     "t": "2026-12-21T11:52:00+09:00",
+     "by": "100ssd.co.kr"
+    },
+    {
+     "title": "혈당 걱정 덜고 크리스마스 케이크 즐기는 법",
+     "link": "https://bravo.etoday.co.kr/view/atc_view/20783",
+     "t": "2026-12-21T11:10:00+09:00",
+     "by": "bravo.etoday.co.kr"
+    },
     {
      "title": "크리스마스 케이크, 혈당 걱정 없이 즐기려면…'3가지 원칙'",
      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541387",
@@ -27,25 +39,13 @@
      "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/21/20261221500036?wlog_tag3=naver",
      "t": "2026-12-21T09:37:00+09:00",
      "by": "seoul.co.kr"
-    },
-    {
-     "title": "동지 팥죽, 설탕 안 넣어도 혈당 올라요… “쌀·새알심 줄여라”",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802088.html",
-     "t": "2026-12-21T05:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "식후 바로 앉아 있으면 혈당 이 더 오른다, 10분 걷기의 힘",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853749",
-     "t": "2026-12-21T00:34:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 19,
+   "count": 17,
    "angles": [
     "에 좋은",
     "부작용",
@@ -85,9 +85,49 @@
    ]
   },
   {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 16,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "부천시, 고혈압·당뇨병 환자 지원체계 개편...일차의료 중심 건강 관리 ...",
+     "link": "http://www.breaknews.com/1262091",
+     "t": "2026-12-21T11:24:00+09:00",
+     "by": "breaknews.com"
+    },
+    {
+     "title": "부천시, 고혈압·당뇨병 지원체계 개편…2027년부터 전환",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033440",
+     "t": "2026-12-21T11:06:00+09:00",
+     "by": "m-i.kr"
+    },
+    {
+     "title": "부천시, 2027년부터 고혈압·당뇨병 지원체계 개편",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3788153",
+     "t": "2026-12-21T10:40:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "스마트폰으로 혈압 관리 했더니..당진 어르신 고혈압 조절률 44.87%→79.06...",
+     "link": "https://www.idjnews.kr/news/articleView.html?idxno=304749",
+     "t": "2026-12-21T09:34:00+09:00",
+     "by": "idjnews.kr"
+    },
+    {
+     "title": "목둘레 굵을수록 당뇨·고혈압 위험 높아…비만 가늠하는 지표 주목",
+     "link": "https://www.segye.com/newsView/20261221503217?OutUrl=naver",
+     "t": "2026-12-21T09:24:00+09:00",
+     "by": "segye.com"
+    }
+   ]
+  },
+  {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 17,
+   "count": 16,
    "angles": [
     "부작용",
     "에 좋은",
@@ -127,51 +167,17 @@
    ]
   },
   {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 15,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "부천시, 고혈압·당뇨병 지원체계 개편…2027년부터 전환",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033440",
-     "t": "2026-12-21T11:06:00+09:00",
-     "by": "m-i.kr"
-    },
-    {
-     "title": "부천시, 2027년부터 고혈압·당뇨병 지원체계 개편",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3788153",
-     "t": "2026-12-21T10:40:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "스마트폰으로 혈압 관리 했더니..당진 어르신 고혈압 조절률 44.87%→79.06...",
-     "link": "https://www.idjnews.kr/news/articleView.html?idxno=304749",
-     "t": "2026-12-21T09:34:00+09:00",
-     "by": "idjnews.kr"
-    },
-    {
-     "title": "목둘레 굵을수록 당뇨·고혈압 위험 높아…비만 가늠하는 지표 주목",
-     "link": "https://www.segye.com/newsView/20261221503217?OutUrl=naver",
-     "t": "2026-12-21T09:24:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "부천시, 내년 고혈압·당뇨병 환자 지원체계 개편",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097351",
-     "t": "2026-12-21T09:10:00+09:00",
-     "by": "shinailbo.co.kr"
-    }
-   ]
-  },
-  {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 9,
+   "count": 10,
    "angles": [],
    "items": [
+    {
+     "title": "머리 젖은 채 나가면 감기 걸릴까? 바이러스 없으면 '찬바람'만으론 안...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853888",
+     "t": "2026-12-21T11:50:00+09:00",
+     "by": "jemin.com"
+    },
     {
      "title": "겨울철 잦은 감기 와 비염, 아이 호흡기 건강 지키기 위한 면역 관리는?",
      "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145732",
@@ -195,12 +201,6 @@
      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91860",
      "t": "2026-12-19T23:32:00+09:00",
      "by": "industrynews.co.kr"
-    },
-    {
-     "title": "감기 걸렸던 아이가 열 내리고 콧물 멎어도 기침 계속하면 '감염 후 기침...",
-     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60494",
-     "t": "2026-12-19T16:42:00+09:00",
-     "by": "koreahealthlog.com"
     }
    ]
   },
@@ -213,6 +213,12 @@
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "KT알파 쇼핑 \"미리 준비하는 새해 다이어트\"",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506488",
+     "t": "2026-12-21T12:05:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
     {
      "title": "KT알파 쇼핑, '비에날씬 다이어트 유산균' 단독구성 특집방송… 350세트...",
      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372464",
@@ -236,12 +242,46 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801490.html",
      "t": "2026-12-20T00:02:00+09:00",
      "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "[제약·바이오 Pick] 당뇨 치료제 공급·의료기기 해외 인증 추진",
+     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213419",
+     "t": "2026-12-21T11:44:00+09:00",
+     "by": "lcnews.co.kr"
     },
     {
-     "title": "한고은 6개월째 먹는 '-3㎏' 식단…오이·파프리카의 다이어트 효과 는",
-     "link": "https://www.newsis.com/view/NISX20261219_0003916005",
-     "t": "2026-12-19T18:49:00+09:00",
-     "by": "newsis.com"
+     "title": "[분당제생병원과 건강상식] 당뇨, 소아도 예외는 아닙니다",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=924532",
+     "t": "2026-12-21T09:34:00+09:00",
+     "by": "kgnews.co.kr"
+    },
+    {
+     "title": "목둘레 굵을수록 당뇨·고혈압 위험 높아…비만 가늠하는 지표 주목",
+     "link": "https://www.segye.com/newsView/20261221503217?OutUrl=naver",
+     "t": "2026-12-21T09:24:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "당뇨 신약 늘어도 '메트포르민부터' 급여…이대로 괜찮나",
+     "link": "https://www.dailypharm.com/user/news/345923?REFERER=NP",
+     "t": "2026-12-21T06:02:00+09:00",
+     "by": "dailypharm.com"
+    },
+    {
+     "title": "경희대병원 이상열 교수, 생활습관부터 디지털 헬스케어까지 담은 당뇨...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216906",
+     "t": "2026-12-21T01:28:00+09:00",
+     "by": "thefirstmedia.net"
     }
    ]
   },
@@ -286,49 +326,9 @@
    ]
   },
   {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "[분당제생병원과 건강상식] 당뇨, 소아도 예외는 아닙니다",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=924532",
-     "t": "2026-12-21T09:34:00+09:00",
-     "by": "kgnews.co.kr"
-    },
-    {
-     "title": "목둘레 굵을수록 당뇨·고혈압 위험 높아…비만 가늠하는 지표 주목",
-     "link": "https://www.segye.com/newsView/20261221503217?OutUrl=naver",
-     "t": "2026-12-21T09:24:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "당뇨 신약 늘어도 '메트포르민부터' 급여…이대로 괜찮나",
-     "link": "https://www.dailypharm.com/user/news/345923?REFERER=NP",
-     "t": "2026-12-21T06:02:00+09:00",
-     "by": "dailypharm.com"
-    },
-    {
-     "title": "경희대병원 이상열 교수, 생활습관부터 디지털 헬스케어까지 담은 당뇨...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216906",
-     "t": "2026-12-21T01:28:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "고혈압·당뇨 관리 센터 20곳 신설 추진···경주·포항은 2028년 전환",
-     "link": "https://dgmbc.com/NewsArticle/878992",
-     "t": "2026-12-18T17:10:00+09:00",
-     "by": "dgmbc.com"
-    }
-   ]
-  },
-  {
    "name": "수면",
    "kind": "운동·생활",
-   "count": 7,
+   "count": 6,
    "angles": [
     "효능"
    ],
@@ -368,10 +368,10 @@
   {
    "name": "우유",
    "kind": "식품·제철",
-   "count": 7,
+   "count": 5,
    "angles": [
-    "먹는 법",
-    "효능"
+    "효능",
+    "먹는 법"
    ],
    "items": [
     {
@@ -517,36 +517,31 @@
    ]
   },
   {
-   "name": "코로나",
+   "name": "두통",
    "kind": "질환·증상",
-   "count": 4,
+   "count": 3,
    "angles": [
-    "에 좋은"
+    "부작용",
+    "먹는 법"
    ],
    "items": [
     {
-     "title": "코로나19 이후 실손 가입자 입원 반등…증가 두드러진 건 중증질환",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424625",
-     "t": "2026-12-20T12:30:00+09:00",
-     "by": "medipana.com"
+     "title": "스마트폰 하루 4시간 이상 사용, 허리 통증 39%·두통 위험 33%↑ [ 건강 팩...",
+     "link": "https://www.donga.com/news/Health/article/all/20261221/135236991/2",
+     "t": "2026-12-21T12:03:00+09:00",
+     "by": "donga.com"
     },
     {
-     "title": "코로나19 완치 후에도 수년간 혈관에 남는 스파이크 단백질…롱코비드...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632593",
-     "t": "2026-12-18T16:52:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "\" 감기 몸살인 줄…\" 겨울철 '난방 두통', 뇌혈관 질환 증상과 구별해야",
+     "link": "https://www.sportschosun.com/life/2026-12-19/202612190100110400008481",
+     "t": "2026-12-19T09:27:00+09:00",
+     "by": "sportschosun.com"
     },
     {
-     "title": "이달희 의원, 코로나19 예방 접종 피해보상위원 정원 2배 확대 법안 발의",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891262",
-     "t": "2026-12-18T15:40:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "野이달희, 코로나19 예방 접종 피해보상 특별법 개정안 발의",
-     "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=252208",
-     "t": "2026-12-18T11:30:00+09:00",
-     "by": "safetynews.co.kr"
+     "title": "갑자기 찾아오는 극심한 두통… 뇌 질환 신호일 수도",
+     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215516",
+     "t": "2026-12-18T17:04:00+09:00",
+     "by": "100ssd.co.kr"
     }
    ]
   },
@@ -579,78 +574,30 @@
    ]
   },
   {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "대원제약, 관절 건강 까지 유산균 영역 넓힌다…'엑시바이옴' 출범",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632872",
-     "t": "2026-12-21T10:04:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "KT알파 쇼핑, '비에날씬 다이어트 유산균' 단독구성 특집방송… 350세트...",
-     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372464",
-     "t": "2026-12-21T08:20:00+09:00",
-     "by": "ftoday.co.kr"
-    },
-    {
-     "title": "[한스푼 똑똑] hy가 만든 화장품, 유산균 기술은 어떻게 담겼나",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895922",
-     "t": "2026-12-18T11:32:00+09:00",
-     "by": "hansbiz.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "콜레스테롤",
+   "name": "코로나",
    "kind": "질환·증상",
    "count": 3,
    "angles": [
-    "에 좋은",
-    "부작용",
-    "먹는 법"
+    "에 좋은"
    ],
    "items": [
     {
-     "title": "“콜레스테롤 높으면 꼭 드세요”…혈관 건강에 좋은 음식 5가지",
-     "link": "https://kormedi.com/?p=2927639",
-     "t": "2026-12-21T07:06:00+09:00",
-     "by": "kormedi.com"
+     "title": "코로나19 이후 실손 가입자 입원 반등…증가 두드러진 건 중증질환",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424625",
+     "t": "2026-12-20T12:30:00+09:00",
+     "by": "medipana.com"
     },
     {
-     "title": "[Health&] ‘좋은 콜레스테롤’ HDL 수치 높으면 고혈압 발병 위험 더 낮...",
-     "link": "https://www.joongang.co.kr/article/25489307",
-     "t": "2026-12-21T05:30:00+09:00",
-     "by": "joongang.co.kr"
+     "title": "코로나19 완치 후에도 수년간 혈관에 남는 스파이크 단백질…롱코비드...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632593",
+     "t": "2026-12-18T16:52:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "토론토대 연구 팀 \"일반 우유 매일 섭취 해도 체중·콜레스테롤 유의한 증...",
-     "link": "https://www.hankyung.com/article/202612188405O",
-     "t": "2026-12-18T11:54:00+09:00",
-     "by": "hankyung.com"
-    }
-   ]
-  },
-  {
-   "name": "갱년기",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "“남성 갱년기 놔두면 사회에서도 위축… 자신감 되찾는 치료를”",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802236.html",
-     "t": "2026-12-21T08:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "갱년기 콤부차 등 ‘기능성 식품’ 시장 키운다",
-     "link": "https://biz.heraldcorp.com/article/10973862?ref=naver",
-     "t": "2026-12-18T11:29:00+09:00",
-     "by": "biz.heraldcorp.com"
+     "title": "이달희 의원, 코로나19 예방 접종 피해보상위원 정원 2배 확대 법안 발의",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891262",
+     "t": "2026-12-18T15:40:00+09:00",
+     "by": "getnews.co.kr"
     }
    ]
   },
@@ -671,26 +618,6 @@
      "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145734",
      "t": "2026-12-18T13:08:00+09:00",
      "by": "medisobizanews.com"
-    }
-   ]
-  },
-  {
-   "name": "두통",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "\" 감기 몸살인 줄…\" 겨울철 '난방 두통', 뇌혈관 질환 증상과 구별해야",
-     "link": "https://www.sportschosun.com/life/2026-12-19/202612190100110400008481",
-     "t": "2026-12-19T09:27:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "갑자기 찾아오는 극심한 두통… 뇌 질환 신호일 수도",
-     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215516",
-     "t": "2026-12-18T17:04:00+09:00",
-     "by": "100ssd.co.kr"
     }
    ]
   },
@@ -737,6 +664,26 @@
    ]
   },
   {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "대원제약, 관절 건강 까지 유산균 영역 넓힌다…'엑시바이옴' 출범",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632872",
+     "t": "2026-12-21T10:04:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "KT알파 쇼핑, '비에날씬 다이어트 유산균' 단독구성 특집방송… 350세트...",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372464",
+     "t": "2026-12-21T08:20:00+09:00",
+     "by": "ftoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "커피",
    "kind": "식품·제철",
    "count": 2,
@@ -755,6 +702,29 @@
      "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81300",
      "t": "2026-12-19T09:00:00+09:00",
      "by": "mkhealth.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "“콜레스테롤 높으면 꼭 드세요”…혈관 건강에 좋은 음식 5가지",
+     "link": "https://kormedi.com/?p=2927639",
+     "t": "2026-12-21T07:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "[Health&] ‘좋은 콜레스테롤’ HDL 수치 높으면 고혈압 발병 위험 더 낮...",
+     "link": "https://www.joongang.co.kr/article/25489307",
+     "t": "2026-12-21T05:30:00+09:00",
+     "by": "joongang.co.kr"
     }
    ]
   },
@@ -795,6 +765,20 @@
    ]
   },
   {
+   "name": "갱년기",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "“남성 갱년기 놔두면 사회에서도 위축… 자신감 되찾는 치료를”",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802236.html",
+     "t": "2026-12-21T08:01:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "견과류",
    "kind": "식품·제철",
    "count": 1,
@@ -809,6 +793,22 @@
      "link": "https://www.nongmin.com/article/20261216500136",
      "t": "2026-12-19T10:36:00+09:00",
      "by": "nongmin.com"
+    }
+   ]
+  },
+  {
+   "name": "계피",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "크리스마스 대표 음료 ‘뱅쇼’ 속 한약재...계피·생강 등 효능 은",
+     "link": "https://www.news2day.co.kr/article/20261221500131",
+     "t": "2026-12-21T11:16:00+09:00",
+     "by": "news2day.co.kr"
     }
    ]
   },
@@ -851,20 +851,6 @@
      "link": "http://aftertherain.kr/sub/contents/view.php?seq=98624",
      "t": "2026-12-19T00:00:00+09:00",
      "by": "aftertherain.kr"
-    }
-   ]
-  },
-  {
-   "name": "관절염",
-   "kind": "질환·증상",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "연세사랑병원, 무릎 관절염 치료에 관절 기능 평가 강조",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=270436",
-     "t": "2026-12-18T12:08:00+09:00",
-     "by": "finomy.com"
     }
    ]
   }

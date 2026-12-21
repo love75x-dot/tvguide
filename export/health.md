@@ -1,50 +1,50 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-21 11:08 (한국 시간)
+갱신: 2026-12-21 12:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 26건) · 많이 다룬 방향: 먹는 법, 에 좋은
-- **독감** (질환·증상, 기사 19건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
-- **고혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용
-- **감기** (질환·증상, 기사 9건)
+- **혈당** (질환·증상, 기사 28건) · 많이 다룬 방향: 먹는 법, 에 좋은
+- **독감** (질환·증상, 기사 17건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **고혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용
+- **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
+- **감기** (질환·증상, 기사 10건)
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능, 에 좋은
+- **당뇨** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
 - **걷기** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능
-- **당뇨** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
-- **수면** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능
-- **우유** (식품·제철, 기사 7건) · 많이 다룬 방향: 먹는 법, 효능
+- **수면** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
+- **우유** (식품·제철, 기사 5건) · 많이 다룬 방향: 효능, 먹는 법
 - **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용
 - **단백질** (영양제, 기사 4건) · 많이 다룬 방향: 에 좋은, 부작용
 - **대장암** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
-- **코로나** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은
+- **두통** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 먹는 법
 - **우울증** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
-- 같은 70세라도 다른 건강 회복력… AI로 알아본다 (bravo.etoday.co.kr) https://bravo.etoday.co.kr/view/atc_view/20784
-- 김교흥 의원, 정신의료기관도 자살위험자 정보 연계… 예방 사각지대 해... (viva100.com) https://www.viva100.com/article/20261221500513
-- 뇌졸중 치료는 빨라졌지만 병원 도착은 여전히 늦다 (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=398204
-- 전남광주산림연구원, 나주 덕룡산서 특산·희귀식물 23종 확보 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=572487
-- 크리스마스 케이크, 혈당 걱정 없이 즐기려면…'3가지 원칙' (apsk.co.kr) https://www.apsk.co.kr/news/articleView.html?idxno=541387
-- 나이를 잘 먹는다는 건⋯ 늙어가는 것이 아니라 한 살 한 살 익어가는 ... (kbiznews.co.kr) https://www.kbiznews.co.kr/news/articleView.html?idxno=200085
-- 부천시, 고혈압·당뇨병 지원체계 개편…2027년부터 전환 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2033440
-- ADHD 아동, 사고로 입원할 위험 39% 높아…충동성 외에 또 다른 이유는 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632883
-- 신앙촌 식품 ‘요구르트 런’, 런앰버서더 3기 50명 모집 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=2026122111022991896cf2d78c68_7
-- "커피 많이 마셨나?" 두근거리는 심장, 부정맥 위험신호 (apsk.co.kr) https://www.apsk.co.kr/news/articleView.html?idxno=541386
-- “고 혈압 오래 앓았더니 심장이 커졌다?”…겨울이 더 위험한 ‘고 혈압 ... (kormedi.com) https://kormedi.com/?p=2927893
-- 경기도, 한랭질환·빙판길 사고 최대 30만 원 보상 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261221500217
-- SK바이오사이언스, RSV 예방항체 영아 임상 1b상 진입…남아공서 개발 착... (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=37122
-- 연말 2배 가까이 늘어난 화재 위험…전북소방, 특별경계근무 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6624731?utm_source=naver&utm_medium=article&utm_campaign=20261221105537
-- 독감 유행에 겨울철 건강 관리 관심…생활가전업계 맞춤형 제품 주목 (dailysmart.co.kr) http://www.dailysmart.co.kr/news/articleView.html?idxno=134387
-- 초록우산· 건강기능식품 협회, 14억원 규모 '건강 산타' 나눔 실천 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=246618
-- 제천소방서, 겨울철 한파 피해 예방 위한 안전수칙 준수 당부 (inews365.com) https://www.inews365.com/news/article.html?no=948857
-- SK바이오사이언스, RSV 예방 항체 영아 임상 나선다⋯남아공서 1b상 승인 (kormedi.com) https://kormedi.com/?p=2928272
-- '임신 성공' 식품 부당광고 적발 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289012
-- [기고] 태권도 수련을 통한 비만 예방 과 신체활동 증진의 가능성 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213412
-- 구미보건소·선산보건소, 어르신 건강 관리 성과 잇단 수상...송정맛길은... (pressian.com) https://www.pressian.com/pages/articles/2026122109502805395?utm_source=naver&utm_medium=search
-- 성주군, 환경·공중위생 관리 전국 수준 입증...군민 건강 지키는 현장... (pressian.com) https://www.pressian.com/pages/articles/2026122110461471076?utm_source=naver&utm_medium=search
-- 경기도 겨울철 한랭질환·빙판길 사고 피해 기후보험 활용 당부 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3087800
-- [제약+] SK바이오사이언스, 남아공서 RSV 예방항체 임상 1b상 승인 外 (dealsite.co.kr) https://dealsite.co.kr/articles/175029
-- "엎친 데 덮친 격" 뼈는 약해지고 뇌는 노화되고... (whosaeng.com) http://www.whosaeng.com/176369
-- KGC, 적십자사에 정관장 건강기능식품 6250개 기부 (fnnews.com) https://www.fnnews.com/news/202612211037113006
-- 내분비학회 제주지회, 제5회 당뇨병 아카데미 무료 공개강좌 개최 (whosaeng.com) http://www.whosaeng.com/176368
-- “열량 낮은 과일” 8kg 뺀 박지윤이 먹는 것… 뭐야? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/21/2026122101028.html
-- 조용철, 농심 건강기능식품 ‘라이필’ 중국 진출 직접 살펴 (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211018432630130
-- 부천시, 2027년부터 고혈압·당뇨병 지원체계 개편 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3788153
+- 박영실 교수 "혈우병 유전자치료제, 예방 요법의 미충족 수요 해결할 새... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46372
+- 노보 노디스크 '글렘웨이' FDA 승인…체중 감량용 첫 아밀린 병용 치료... (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551785
+- JW중외, 2주 1회 GLP-1 신약 개발 속도…당뇨병 3상 승인 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172638&ref=naverpc
+- 중년 때 5년 복용한 스타틴, 30년 뒤에도 심혈관 사망 위험 낮춰 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551789
+- 발 신경 이상 3가지 이상인 노인, 사망 위험 89% 높아 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551787
+- KT알파 쇼핑 "미리 준비하는 새해 다이어트" (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2506488
+- 스마트폰 하루 4시간 이상 사용, 허리 통증 39%·두통 위험 33%↑ [ 건강 팩... (donga.com) https://www.donga.com/news/Health/article/all/20261221/135236991/2
+- 주 1회로 A형 혈우병 출혈 예방 …'알투비오' 급여는 언제쯤 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424639
+- 김경우 보건복지위원장, 구강건강 증진·공공심야약국 운영 개선 조례 ... (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330727
+- 추운 날씨에 심해지는 허리 통증, 겨울철 척추 건강 관리 중요 (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=37124
+- 글로오리진, 전국 34개 약국 입점… 건강 식품 7종 판매 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=896671
+- 농심, 중국서 건강기능식품 브랜드 '라이필' 2종 출시 (yna.co.kr) https://www.yna.co.kr/view/AKR20261221037200030?input=1195m
+- 케이크 한 조각도 혈당 '쑥' … 먹는 시간·순서·양 따져야 (100ssd.co.kr) https://www.100ssd.co.kr/news/articleView.html?idxno=215542
+- 엔비디아, 이스라엘 셰바의료센터와 맞손…1만명 건강정보 기반 의료 A... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853890
+- 농심, 中 건강기능식품 시장 본격 공략···라이필 콜라겐 현지 출시 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1029451
+- 머리 젖은 채 나가면 감기 걸릴까? 바이러스 없으면 '찬바람'만으론 안... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853888
+- K-제약사 RSV 예방약 시장 도전… 효능 입증이 관건 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124571
+- 불교 마음교육 연구 41편…초·중·고교 현장 연구 는 단 1편 (bulkyo21.com) http://www.bulkyo21.com/news/articleView.html?idxno=65935
+- 로슈 혈우병 A 유전자치료 SPK-8011QQ, 미국 6개 기관서 5명 모집 중 (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46363
+- 서울시의회 김경우 보건복지위원장, '구강건강 증진부터 심야 의약품 접... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=325479
+- [제약·바이오 Pick] 당뇨 치료제 공급·의료기기 해외 인증 추진 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213419
+- 강북구, 겨울철 한파로 인한 노숙인의 안전사고를 예방하고 건강 을 보호... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=325472
+- 운동 하는 도시서 건강 설계 도시로…화성특례시, 한국스포츠과학원과 ... (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7199785
+- FVIII를 우회하는 유전자치료…GeneVentiv, 활성 제5인자 전략 공개 (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46364
+- 올해 건강검진 아직이라면...위·대장내시경까지 고려해야 하는 이유 (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211057155980153
+- 고난도 신장암도 부분절제로 신장 지킨다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02177926645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- “살 빼면서 스트레스 푼다” 박세리가 하고 싶다는 운동 … 뭐지? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/21/2026122101221.html
+- 미세먼지 예보, 연간 응급 의료비 1000억원 절감 효과 입증 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019380
+- “혈관 건강 챙기려”… 아일릿 민주, 연습생 때부터 아침마다 먹은 ‘... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/21/2026122101196.html
+- 부천시, 고혈압·당뇨병 환자 지원체계 개편...일차의료 중심 건강 관리 ... (breaknews.com) http://www.breaknews.com/1262091

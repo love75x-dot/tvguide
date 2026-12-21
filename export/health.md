@@ -1,13 +1,13 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-21 23:10 (한국 시간)
+갱신: 2026-12-22 00:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 40건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
+- **혈당** (질환·증상, 기사 41건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **독감** (질환·증상, 기사 12건)
 - **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 에 좋은
 - **당뇨** (질환·증상, 기사 11건)
-- **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 10건) · 많이 다룬 방향: 부작용, 먹는 법, 효능
 - **감기** (질환·증상, 기사 9건)
+- **고혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 - **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
 - **단백질** (영양제, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용
@@ -18,6 +18,16 @@
 - **면역력** (질환·증상, 기사 2건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- K라면-스낵업계, 건강기능식품 시장 영토 확장 (donga.com) https://www.donga.com/news/Economy/article/all/20261221/135241632/2
+- 목포시, 어업인 대상 작업 현장 안전재해 예방 교육 실시 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000095640
+- ‘19kg 감량’ 오은영, 운동 없이 ‘이 음식 ’만 줄였다는데? (kormedi.com) https://kormedi.com/?p=2928325
+- '아침 최저 -7도·낮 최고 10도' 큰 일교차…절기 동지 '팥죽' 효능 과 만... (dailian.co.kr) https://www.dailian.co.kr/news/view/1730153/?sc=Naver
+- 추울 때 양말 두 겹 신으면 “오히려 동상 위험”… 왜? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/21/2026122102097.html
+- 직장인 내년 자기계발에 월 28만8000원 쓴다…지출 1순위는 '운동' (newsis.com) https://www.newsis.com/view/NISX20261221_0003916820
+- 식약처, 에스디바이오센서·오상헬스케어 등 개인용 혈당 측정시스템 '정... (paxetv.com) http://www.paxetv.com/news/articleView.html?idxno=290006
+- 동짓날 국산 팥으로 맛과 영양 챙긴다 (fsnews.co.kr) http://www.fsnews.co.kr/news/articleView.html?idxno=63010
+- 농심, 광저우서 '라이필' 출시…중국 건강기능식품 시장 진출 (thedailypost.kr) https://www.thedailypost.kr/news/articleView.html?idxno=118148
+- 매일 1만보 걸어도 부족하다? 주 2회 '근력운동'이 갈랐다 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854072
 - 안동시보건소 물리치료실 폐지 추진…“하루 1명, 무료 재활로 전환” (yeongnam.com) https://www.yeongnam.com/web/view.php?key=20261221021277789
 - 아침 사과는 금, 밤 사과는 독?⋯먹는 시간보다 ‘이것’ 더 중요 (kormedi.com) https://kormedi.com/?p=2927882
 - JW중외제약, 2주 1회 GLP-1 '보팡글루타이드' 당뇨 임상 3상 승인 (insidevina.com) https://www.insidevina.com/news/articleView.html?idxno=44804
@@ -38,13 +48,3 @@
 - “치료부터 일상 회복까지” 춘천경찰, 고위험 정신 질환 자에 300만원 지... (kwnews.co.kr) https://www.kwnews.co.kr/article/20261221501465
 - [뉴공 아카이브]백세위원회: 단순 건망증과 치매 초기 증상 구별법은? ... (ddanzi.com) http://www.ddanzi.com/902196464
 - JW중외제약 보팡글루타이드 국내 2형 당뇨병 임상 3상 승인… 투약 횟수... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3174499
-- 동래구 하하마을건강센터, 부산시 평가 '대상' 수상 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3789032
-- JW중외제약 보팡글루타이드 당뇨 3상 승인 (newstopkorea.com) https://www.newstopkorea.com/ko-kr/articles/49869
-- 비싼돈 들여 마운자로 맞았는데…실제 감량 효과 는 임상시험 '절반', 왜... (imaeil.com) https://www.imaeil.com/page/view/2026121812491450981
-- 연말연초 다이어트 수요 잡는다…KT알파 쇼핑, 비에날씬 단독 방송 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065612018268232
-- 우리 아이 건강 무엇이든 물어보세요 / 서울대 보라매병원 소아청소년과... (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98635
-- 피부 건강 무엇이든 물어보세요 / 서울대병원 피부과 정진호 [정진호쇼... (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98636
-- 삼성서울병원, 미세먼지 예보 응급의료 이용 영향 연구 자마 헬스 포럼... (medigatenews.com) https://www.medigatenews.com/news/2325729125
-- 당뇨병으로 느려진 위 운동 …감각신경 활성화로 개선 가능성 열어 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103006
-- "하루 8시간 자도 안심 못 한다?"… 심장 건강 에 중요한 두 가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71626
-- 전남광주 영하권 추위에 독감 환자 ↑ (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6625221?utm_source=naver&utm_medium=article&utm_campaign=20261221195841

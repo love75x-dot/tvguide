@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-21T23:10:48.247955+09:00",
+ "updated": "2026-12-22T00:10:47.775702+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 40,
+   "count": 41,
    "angles": [
     "먹는 법",
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "식약처, 에스디바이오센서·오상헬스케어 등 개인용 혈당 측정시스템 '정...",
+     "link": "http://www.paxetv.com/news/articleView.html?idxno=290006",
+     "t": "2026-12-21T23:34:00+09:00",
+     "by": "paxetv.com"
+    },
     {
      "title": "‘37kg 감량’ 풍자, 잇몸 치료 끝났다..바로 술 먹방 “ 혈당 스파이크로...",
      "link": "http://www.osen.co.kr/article/G1112925866",
@@ -34,12 +40,6 @@
      "link": "https://www.medipana.com/news/articleView.html?idxno=424727",
      "t": "2026-12-21T17:24:00+09:00",
      "by": "medipana.com"
-    },
-    {
-     "title": "혈당 측정기 4개 업체 제품 회수...100번 측정에 최대 40번 부정확",
-     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=773378",
-     "t": "2026-12-21T17:16:00+09:00",
-     "by": "mhns.co.kr"
     }
    ]
   },
@@ -161,46 +161,6 @@
    ]
   },
   {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 10,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "경산시, AI로 시민 건강 챙긴다..고혈압·당뇨병 관리 확대",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725441",
-     "t": "2026-12-21T16:56:00+09:00",
-     "by": "newsfreezone.co.kr"
-    },
-    {
-     "title": "경산시, AI 건강관리 대상 고혈압·당뇨병 환자까지 확대",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612211535366022c923548bdf_7",
-     "t": "2026-12-21T16:14:00+09:00",
-     "by": "thepowernews.co.kr"
-    },
-    {
-     "title": "경산시, 모바일 헬스케어 200명 모집…고혈압·당뇨병 환자도 참여",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095042",
-     "t": "2026-12-21T15:52:00+09:00",
-     "by": "kyongbuk.co.kr"
-    },
-    {
-     "title": "부천시, 내년부터 고혈압·당뇨병 의료비 지원 개편…건강 관리 포인트로...",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=358143",
-     "t": "2026-12-21T15:39:00+09:00",
-     "by": "greened.kr"
-    },
-    {
-     "title": "부천시, 고혈압·당뇨병 환자 지원체계 개편...일차의료 중심 건강 관리 ...",
-     "link": "http://www.breaknews.com/1262091",
-     "t": "2026-12-21T11:24:00+09:00",
-     "by": "breaknews.com"
-    }
-   ]
-  },
-  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 10,
@@ -277,6 +237,46 @@
      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91860",
      "t": "2026-12-19T23:32:00+09:00",
      "by": "industrynews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "경산시, AI로 시민 건강 챙긴다..고혈압·당뇨병 관리 확대",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725441",
+     "t": "2026-12-21T16:56:00+09:00",
+     "by": "newsfreezone.co.kr"
+    },
+    {
+     "title": "경산시, AI 건강관리 대상 고혈압·당뇨병 환자까지 확대",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612211535366022c923548bdf_7",
+     "t": "2026-12-21T16:14:00+09:00",
+     "by": "thepowernews.co.kr"
+    },
+    {
+     "title": "경산시, 모바일 헬스케어 200명 모집…고혈압·당뇨병 환자도 참여",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095042",
+     "t": "2026-12-21T15:52:00+09:00",
+     "by": "kyongbuk.co.kr"
+    },
+    {
+     "title": "부천시, 내년부터 고혈압·당뇨병 의료비 지원 개편…건강 관리 포인트로...",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=358143",
+     "t": "2026-12-21T15:39:00+09:00",
+     "by": "greened.kr"
+    },
+    {
+     "title": "부천시, 고혈압·당뇨병 환자 지원체계 개편...일차의료 중심 건강 관리 ...",
+     "link": "http://www.breaknews.com/1262091",
+     "t": "2026-12-21T11:24:00+09:00",
+     "by": "breaknews.com"
     }
    ]
   },
@@ -714,20 +714,6 @@
    ]
   },
   {
-   "name": "고지혈증",
-   "kind": "질환·증상",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "고혈압과 고지혈증, 우리가 알고 있는 건강 상식은 과연 맞을까? / 삼성...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98624",
-     "t": "2026-12-19T00:00:00+09:00",
-     "by": "aftertherain.kr"
-    }
-   ]
-  },
-  {
    "name": "김치",
    "kind": "식품·제철",
    "count": 1,
@@ -796,6 +782,20 @@
      "link": "https://kormedi.com/?p=2927870",
      "t": "2026-12-19T19:02:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "마그네슘",
+   "kind": "영양제",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "'우리동네 건강왕' 필수 미네랄 마그네슘, 부족하면 근육 경련·부정맥...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854036",
+     "t": "2026-12-21T19:40:00+09:00",
+     "by": "jemin.com"
     }
    ]
   }

@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-21 23:10 (한국 시간)
+갱신: 2026-12-22 00:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 122건) · 많이 다룬 방향: 추천
-- **전기요금** (생활비·절약, 기사 107건) · 많이 다룬 방향: 절약
+- **김장** (계절 살림, 기사 121건) · 많이 다룬 방향: 추천
+- **전기요금** (생활비·절약, 기사 110건) · 많이 다룬 방향: 절약
 - **난방** (계절 살림, 기사 60건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 10건) · 많이 다룬 방향: 주의
 - **곰팡이** (청소·세탁, 기사 9건) · 많이 다룬 방향: 방법, 주의
@@ -18,22 +18,28 @@
 - **건조기** (청소·세탁, 기사 2건) · 많이 다룬 방향: 방법
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
-- **여행상품** (여가·생활편의) 클릭 ▲300% · 블로그 후기 4858507
-- **수납장** (가구·인테리어) 클릭 ▲53% · 블로그 후기 1555835
-- **닭가슴살** (식품) 클릭 ▲49% · 블로그 후기 1830504
-- **앰플** (화장품·미용) 클릭 ▲111% · 블로그 후기 1646598
-- **핸드크림** (화장품·미용) 클릭 ▲35% · 블로그 후기 1374950
-- **렌터카** (여가·생활편의) 클릭 ▲208% · 블로그 후기 829498
-- **립밤** (화장품·미용) 클릭 ▲41% · 블로그 후기 559272
-- **견과류** (식품) 클릭 ▲40% · 블로그 후기 1607359
-- **텐트** (스포츠·레저) 클릭 ▲74% · 블로그 후기 1687381
-- **클렌징폼** (화장품·미용) 클릭 ▲57% · 블로그 후기 795029
+- **여행상품** (여가·생활편의) 클릭 ▲300% · 블로그 후기 4863044
+- **수납장** (가구·인테리어) 클릭 ▲53% · 블로그 후기 1557570
+- **닭가슴살** (식품) 클릭 ▲49% · 블로그 후기 1831061
+- **앰플** (화장품·미용) 클릭 ▲111% · 블로그 후기 1647300
+- **핸드크림** (화장품·미용) 클릭 ▲35% · 블로그 후기 1374899
+- **렌터카** (여가·생활편의) 클릭 ▲208% · 블로그 후기 829375
+- **립밤** (화장품·미용) 클릭 ▲41% · 블로그 후기 559602
+- **견과류** (식품) 클릭 ▲40% · 블로그 후기 1608418
+- **경량패딩** (패션의류) 클릭 ▲28% · 블로그 후기 294389
+- **텐트** (스포츠·레저) 클릭 ▲74% · 블로그 후기 1688043
 
 ## 대형마트소식
 - 트레이더스 많이 언급된 품목: 전참시 강주, 대형마트, CJ제일제당
 - 할인행사: 블프(~2027-01-24), 넾다세일, 십일절
 
 ## 최근 리빙 소식
+- 내년 1분기 전기요금 동결… ‘부채 209조’ 한전 부담 (donga.com) https://www.donga.com/news/Economy/article/all/20261221/135241885/2
+- 한국부동산원 후원으로 대구독립운동가 후손에 김장 나눔 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296280&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- 전기요금 내년 1분기 동결…한숨 돌린 도내 가계·소상공인 (kado.net) https://www.kado.net/news/articleView.html?idxno=2093019
+- [사진] 한전, 내년 1분기 전기요금 동결 (joongang.co.kr) https://www.joongang.co.kr/article/25489583
+- 가스 배관 설비 갖추고도, 기름보일러 때는 부전동 왜? (joongang.co.kr) https://www.joongang.co.kr/article/25489564
+- 김장 철 식재료 안전관리 허점 드러나 (fsnews.co.kr) http://www.fsnews.co.kr/news/articleView.html?idxno=62992
 - 부산시, 내년 2월까지 쪽방촌·전통시장 등 화재 취약시설 집중 점검 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726349
 - 창원 동읍농협, 사랑의 김장 나눔 실천 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601417
 - 신천지 마산봉사단, 보훈단체 김장 전달 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601420
@@ -48,9 +54,3 @@
 - 울진군, 벽지 마을 소규모 수도시설 전기 ·통신 요금 지원 (phmbc.co.kr) http://www.phmbc.co.kr/www/news/desk_news?idx=206006&mode=view
 - [위키 꿀팁 ] 세탁기 호스 5년 넘었다면 바꾸세요…한겨울 물난리 막아요 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185155
 - '2026 홈·테이블데코페어' 폐막..국내외 500여개 브랜드 참가 (breaknews.com) http://www.breaknews.com/1262491
-- 한국부동산원, 대구 독립유공자·후손 250가구에 김장 김치 전달 (breaknews.com) http://www.breaknews.com/1262488
-- 홈앤쇼핑, 고객 불편 잡고 AI로 서비스 혁신…소비자중심경영 강화 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065612433767685
-- 난방 비 아끼려다 혈압 오를라… 실내 ‘18도 이상’ 유지하세요 (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/22/20261222015001?wlog_tag3=naver
-- “감염 환자 10명 중 7명 사망”…뇌에 고름 만드는 ‘검은 곰팡이 ’ 美... (kormedi.com) https://kormedi.com/?p=2928130
-- 서귀포칠십리라이온스클럽, 중앙동 주거취약계층에 난방 비 300만원 기탁 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=430168
-- 울산 분산에너지 확대로 연간 전기 료 최대 4300억 절감 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075779

@@ -1,15 +1,15 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-21 09:08 (한국 시간)
+갱신: 2026-12-21 10:06 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 109건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **이강인** (축구, 기사 98건) · 많이 다룬 방향: 경기 결과, 부상, 이적·계약, 대표팀
+- **손흥민** (축구, 기사 110건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **이강인** (축구, 기사 105건) · 많이 다룬 방향: 경기 결과, 부상, 이적·계약, 대표팀
 - **김민재** (축구, 기사 52건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **K리그** (축구, 기사 46건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
+- **K리그** (축구, 기사 47건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
 - **김연경** (배구, 기사 34건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
+- **황희찬** (축구, 기사 24건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **V리그** (배구, 기사 21건) · 많이 다룬 방향: 경기 결과
-- **황희찬** (축구, 기사 21건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **KBL** (농구, 기사 17건) · 많이 다룬 방향: 경기 결과
 - **축구 대표팀** (축구, 기사 17건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상
-- **KBL** (농구, 기사 16건) · 많이 다룬 방향: 경기 결과
 - **안세영** (기타 종목, 기사 12건) · 많이 다룬 방향: 경기 결과
 - **이정현** (농구, 기사 12건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **KLPGA** (골프, 기사 9건) · 많이 다룬 방향: 경기 결과
@@ -18,59 +18,59 @@
 - **구자욱** (야구, 기사 7건) · 많이 다룬 방향: 이적·계약
 
 ## 지금 스포츠 이슈
-1. **마치고 귀국** (언론사 19곳)
-   - 이 대통령, 5박 9일 미·페루 순방 마치고 귀국…국내 현안 산적 http://www.yonhapnewstv.co.kr/news/AKR20261221090302ivC
-   - 李대통령, G20·한미회담 등 마치고 귀국...후속 협의·국내 현안 과제 https://www.joongangenews.com/news/articleView.html?idxno=572427
-   - 李대통령, 순방 마치고 귀국…공항엔 한준호 대신 행안차관 https://www.joongang.co.kr/article/25489335
-2. **이강인** (언론사 35곳)
-   - '69분간 기회 창출 3회' 이강인 , 아틀레티코 승리 뒷받침…3위 수성 https://www.mdtoday.co.kr/news/articleView.html?idxno=632852
-   - '리그 꼴찌 맨유 탈출 결심, 행선지가 하필 이강인 팀?' 아틀레티코, 아... https://www.interfootball.co.kr/news/articleView.html?idxno=701119
-   - 이강인 선발 출전 아틀레티코, 셀타 비고 꺾고 리그 4경기 만에 승리 https://www.jnilbo.com/news/articleView.html?idxno=90000095544
-3. **삼성화재 OK저축은행** (언론사 12곳)
-   - [게임노트] '왕빈 21점 돋보인 활약' 삼성화재, OK저축은행 3-0 완파하며... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378537
-   - 삼성화재, OK저축은행 범실에 웃었다…정관장, SOOP 잡고 3연승 http://www.yonhapnewstv.co.kr/news/MYH20261221055726h57
-   - 프로배구 삼성화재, OK저축은행 꺾고 3위 도약 http://www.hansbiz.co.kr/news/articleView.html?idxno=896376
-4. **골프존 차이나** (언론사 12곳)
+1. **마치고 귀국** (언론사 24곳)
+   - 이 대통령, 5박 9일 미국·페루 순방 마치고 귀국… 공항엔 한준호 대신... https://www.daejonilbo.com/news/articleView.html?idxno=2322031
+   - 이 대통령 미국·페루 순방 마치고 귀국…공항에 한준호 안 나와 https://news.jtbc.co.kr/article/NB12333974?influxDiv=NAVER
+   - 이 대통령, 순방 마치고 귀국…도착 행사에 한준호 '불참' http://www.newstomato.com/ReadNews.aspx?no=1324875&inflow=N
+2. **이강인** (언론사 40곳)
+   - ‘키 패스·드리블 돌파 3회씩’ 69분간 활약한 ‘제로톱’ 이강인 , 시메... https://www.goal.com/kr/뉴스/a/bltcc7b6b305a7929ba
+   - ' 이강인 드리블 성공률 100%'…아틀레티코, 셀티 비고 제압 https://www.edaily.co.kr/News/Read?newsId=01790886645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - ‘ 이강인 69분’ 아틀레티코, 셀타 완파⋯리그 4경기 만에 승리 https://www.etoday.co.kr/news/view/2663293
+3. **황희찬** (언론사 23곳)
+   - 황희찬, 2 경기 연속골 폭발…샬케, 시즌 첫 2연승으로 강등권 탈출 시동 https://www.jnilbo.com/news/articleView.html?idxno=90000095561
+   - 황희찬, 옌스 앞에서 2경기 연속골…샬케 2연승 견인 https://www.news1.kr/sports/overseas-soccer/6393245
+   - 황희찬 2 경기 연속골…샬케, 묀헨글라트바흐 2-1 제압 https://www.kyeonggi.com/article/20261221580027
+4. **한준호** (언론사 22곳)
+   - 李 대통령 귀국…공항엔 한준호 대신 행안차관이 마중 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261221.99099006708
+   - 이 대통령, 5박 9일 미국·페루 순방 마치고 귀국… 공항엔 한준호 대신... https://www.daejonilbo.com/news/articleView.html?idxno=2322031
+   - 이 대통령 미국·페루 순방 마치고 귀국…공항에 한준호 안 나와 https://news.jtbc.co.kr/article/NB12333974?influxDiv=NAVER
+5. **정관장** (언론사 22곳)
+   - [ KBL ] 가스공사, 정관장 잡고 5연승 신바람..4위 도약 https://www.hg-times.com/news/articleView.html?idxno=308046
+   - [게임노트] '부키리치 36점 위력' 정관장, SOOP에 3-2 승리로 3연승...4위... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378538
+   - '꼴찌 추락' 걱정하던 정관장의 상승세 https://www.newdaily.co.kr/site/data/html/2026/12/21/2026122150022.html
+6. **골프존 차이나** (언론사 11곳)
    - 홍현지, ‘우승상금 10억원’ 골프존 차이나 오픈 우승…스크린에선 임... https://sports.khan.co.kr/article/202612210902003?pt=nv
    - 임성재·황유민 제친 홍현지, 골프존 차이나 오픈 제패…10억 '잭폿' https://www.news1.kr/sports/golf/6393101
    - 스크린골프서 10억원 잭팟… 홍현지, 골프존 차이나 오픈 정상 https://www.sportsworldi.com/newsView/20261221501695
-5. **정관장** (언론사 23곳)
-   - [게임노트] '부키리치 36점 위력' 정관장, SOOP에 3-2 승리로 3연승...4위... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378538
-   - '꼴찌 추락' 걱정하던 정관장의 상승세 https://www.newdaily.co.kr/site/data/html/2026/12/21/2026122150022.html
-   - 삼성화재, OK저축은행 범실에 웃었다…정관장, SOOP 잡고 3연승 http://www.yonhapnewstv.co.kr/news/MYH20261221055726h57
-6. **황희찬** (언론사 20곳)
-   - '황희찬 2 경기 연속골' 샬케, 묀헨글라드바흐에 2-1 극장승…카스트로프... https://www.mydaily.co.kr/page/view/2026122109074098120
-   - '2경기 연속골' 샬케 황희찬, 옌스와의 코리안 더비 승리… 'MOM' 선정 https://www.newspim.com/news/view/20261221000146
-   - 황희찬이 깨운 '침묵의 샬케'…2 경기 연속골로 '코리안더비' 승리 https://news.tf.co.kr/read/soccer/2403374.htm
 
 ## 최근 24시간 스포츠 소식
-- '황희찬 2 경기 연속골' 샬케, 묀헨글라드바흐에 2-1 극장승…카스트로프... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122109074098120
-- '69분간 기회 창출 3회' 이강인 , 아틀레티코 승리 뒷받침…3위 수성 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632852
-- 유지나, '2026 타이완 모바일 레이디스 오픈' 우승 (geconomy.co.kr) https://www.geconomy.co.kr/news/article.html?no=327087
-- 제천서 '제80회 전국남녀종합탁구선수권대회', 23일 '개막' (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2457664
-- '2경기 연속골' 샬케 황희찬, 옌스와의 코리안 더비 승리… 'MOM' 선정 (newspim.com) https://www.newspim.com/news/view/20261221000146
-- “ 이정후 제한된 타격능력과 부정적인 수비력, 강력한 SF 외야진 약화”... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122108534471329
-- 황희찬이 깨운 '침묵의 샬케'…2 경기 연속골로 '코리안더비' 승리 (tf.co.kr) https://news.tf.co.kr/read/soccer/2403374.htm
-- [코트 위 힙합] ‘남아있어’ 짧았던 동행, 깊었던 진심...눈물로 작별한... (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065557976322936
-- [격변 2026] 야구는 티빙, 축구는 쿠팡…공짜로 보던 스포츠는 옛말 (dailian.co.kr) https://www.dailian.co.kr/news/view/1729404/?sc=Naver
-- 이상일 용인시장 "시민과 함께 용인FC 응원하며 애향심 다질 것" (fieldnews.kr) http://www.fieldnews.kr/news/articleView.html?idxno=34075
-- 이 대통령, 5박 9일 미·페루 순방 마치고 귀국…국내 현안 산적 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261221090302ivC
-- 홍현지, ‘우승상금 10억원’ 골프존 차이나 오픈 우승…스크린에선 임... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612210902003?pt=nv
-- ‘황소’ 황희찬, 2년 만에 리그 2 경기 연속골…시즌 첫 MOM 선정 (kukinews.com) https://www.kukinews.com/article/view/kuk202612210020?mtm_campaign=naver
-- '평창 1000m 동메달' 서이라, 두 번째 현역 은퇴…"이제 정말 선수 생활... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=853831
-- 조원태 한진그룹 회장, 위기 넘어 '통합 대한항공' 메가 캐리어 하늘길... (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=56219
-- '리그 꼴찌 맨유 탈출 결심, 행선지가 하필 이강인 팀?' 아틀레티코, 아... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701119
-- [if.column] '리그 7위→ K리그 1 승격!' 최성용 감독은 어떻게 대구FC를 승... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102568
-- [AI프리뷰] 21일 KBL 부산 KCC-LG전, '수비 불안' KCC, '4연승 질주' LG 막... (newspim.com) https://www.newspim.com/news/view/20261220000092
-- 천재에서 여제로, 여제에서 전설이 된 안세영 [2026 올해의 스포츠 인물... (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=397705
-- 이강인 선발 출전 아틀레티코, 셀타 비고 꺾고 리그 4경기 만에 승리 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000095544
-- 李대통령, G20·한미회담 등 마치고 귀국...후속 협의·국내 현안 과제 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=572427
-- '신인감독 김연경2' 김보빈 블로킹에 김연경도 웃었다…시청률 4.6% (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16305672
-- [라리가] ' 이강인 69분 활약' AT 마드리드, 셀타 비고 2-0 제압… 3경기... (newspim.com) https://www.newspim.com/news/view/20261221000128
-- 프로야구 FA, 여전히 원 소속구단 선호… 이적 생은 3명 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122108555156173
-- "드리블 100%·패스 89% 완벽 조율" 이강인 69분 맹활약… 아틀레티코, ... (fnnews.com) https://www.fnnews.com/news/202612210852044459
-- 용인FC 2027년 시즌권 21일부터 판매 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787949
-- 황희찬 2 경기 연속 골 폭발…샬케, 홈 무득점 끊고 시즌 첫 2연승 질주 (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436923
-- 신간『우리는 당신의 퇴근을 지키는 안전관리자입니다』출간, 산업현장... (abcn.kr) https://www.abcn.kr/news/articleView.html?idxno=95847
-- "日 주장 출신 완벽 제압→분데스 첫 MOM!" 황희찬, 2년 만의 연속골 폭... (fnnews.com) https://www.fnnews.com/news/202612210848155039
-- 李대통령, 순방 마치고 귀국…공항엔 한준호 대신 행안차관 (joongang.co.kr) https://www.joongang.co.kr/article/25489335
+- 모두가 고개 숙였을 때 나 홀로 '끼끼 포즈' 박재현…KIA, 김호령 없는 ... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1743682
+- 음주 운전이 뒤바꿔 놓은 야구 인생…국가대표 출신 '1차 지명' 단 1이닝... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1743729
+- 이 대통령, 순방 마고 귀국…지지율 최저, 국내 현안 산적 (cpbc.co.kr) https://news.cpbc.co.kr/article/1177840?division=NAVER
+- '종신 두산맨' 정수빈, 은퇴 전 마지막 꿈은 우승…"새로운 잠실야구장... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1743727
+- 李 대통령 귀국…공항엔 한준호 대신 행안차관이 마중 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261221.99099006708
+- 이 대통령, 5박 9일 미국·페루 순방 마치고 귀국… 공항엔 한준호 대신... (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2322031
+- 대구, ‘원클럽맨’ 장성원과 2028년까지 재계약…10번째 시즌 함께한다 (isplus.com) https://isplus.com/article/view/isp202612210026
+- 신유빈 ·임종훈 제천 온다... 국내 최고 권위 탁구대회 23일 개막 (chungnamilbo.co.kr) http://www.chungnamilbo.co.kr/news/articleView.html?idxno=927951
+- ‘키 패스·드리블 돌파 3회씩’ 69분간 활약한 ‘제로톱’ 이강인 , 시메... (goal.com) https://www.goal.com/kr/뉴스/a/bltcc7b6b305a7929ba
+- "저 때문에 졌다는 생각" 이해란, 각성 끝에 연패 탈출 이끌었다 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295939&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- [공식발표] 안산, ' K리그 현직 최연소' 박천광 단장 선임 (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218114
+- '호령존' 사라진 KIA...외야 세 자리 어떻게 채울까 (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202612210024
+- [아듀 2026 스포츠 결산]④ 안세영부터 김민주까지…전남광주 저력 세계... (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=932836
+- 이 대통령 미국·페루 순방 마치고 귀국…공항에 한준호 안 나와 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12333974?influxDiv=NAVER
+- GS칼텍스-도로공사·현대캐피탈-한국전력, 프로배구 1·2위 세 번째 격돌 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16305745
+- ' 이강인 드리블 성공률 100%'…아틀레티코, 셀티 비고 제압 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01790886645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [ KBL ] 가스공사, 정관장 잡고 5연승 신바람..4위 도약 (hg-times.com) https://www.hg-times.com/news/articleView.html?idxno=308046
+- 미국에 남았어야 했다…포체티노 대굴욕, 맨유 역대 감독 최초 '부임 이... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102590
+- [STN 특집기획_스포츠가 나라의 미래다]① 대한민국 최초의 아시안게임... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326826
+- 모레노, '손흥민 시대' 연장 선포 (newdaily.co.kr) https://www.newdaily.co.kr/site/data/html/2026/12/21/2026122150087.html
+- [더벨][i-point] FSN 자회사 애드쿠아, 웹어워드코리아 2026 2개 부문 대... (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612210802439940109596
+- 이 대통령, 순방 마치고 귀국…도착 행사에 한준호 '불참' (newstomato.com) http://www.newstomato.com/ReadNews.aspx?no=1324875&inflow=N
+- '자리가 없다' 송성문 도대체 어쩌다가…美 트레이드 주장 "성적 고려하... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026008
+- '차범근 며느리' 한채아, '8살' 딸 아침밥이 피자…"엄마가 만든 게 제일... (xportsnews.com) https://www.xportsnews.com/article/2230681
+- 10대 야구·50대 주식·60대 이상 정치…올해 '다음' 세대별 관심사 보니 (newsis.com) https://www.newsis.com/view/NISX20261221_0003916923
+- KT, 장기고객 100가족 초청 '초대드림 스키캠프' 진행 (etnews.com) https://www.etnews.com/20261221000078
+- 李대통령, 5박 9일 순방 마치고 귀국…외교 성과 후속 조치 주목 (jeonmae.co.kr) https://www.jeonmae.co.kr/news/articleView.html?idxno=1324443
+- 마르카 “상당히 흥미로운 활약” 평점 7 vs AS “공 오래 끌기도”…이... (isplus.com) https://isplus.com/article/view/isp202612210023
+- GS-도공·현대-한전, 프로 배구 1, 2위 세 번째 대결 후끈 (yna.co.kr) https://www.yna.co.kr/view/AKR20261220033900007?input=1195m
+- ‘ 이강인 69분’ 아틀레티코, 셀타 완파⋯리그 4경기 만에 승리 (etoday.co.kr) https://www.etoday.co.kr/news/view/2663293

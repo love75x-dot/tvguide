@@ -1,11 +1,13 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-21 09:08 (한국 시간)
+갱신: 2026-12-21 10:06 (한국 시간)
 ## 지금 뜨는 요리
 - **대파소고기덮밥** (알토란)
 - **고추장석쇠구이** (알토란)
 - **고추장돼지구이** (알토란)
 
 ## 최근 방송·유튜브 레시피 기사
+- 아이유, 정규 6집 트랙리스트 공개 …타이틀 '굿 걸 레시피 ' (newsis.com) https://www.newsis.com/view/NISX20261221_0003916918
+- 아이유, 정규 6집 전곡 단독 작사…타이틀곡은 '굿 걸 레시피 ' (dispatch.co.kr) http://www.dispatch.co.kr/2352427
 - 인스타 싹 비웠던 아이유, '굿 걸 레시피 ' 공개 예고 (tenasia.co.kr) https://www.tenasia.co.kr/article/2026122117524
 - 아이유, 12곡 꽉채운 정규 6집 트랙리스트 공개 …타이틀곡 '굿 걸 레시피 ... (stoo.com) http://www.stoo.com/article.php?aid=110457288060
 - 알토란 성리, 대파소고기덮밥→고추장석쇠구이 맛집 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612200063

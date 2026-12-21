@@ -1,21 +1,22 @@
 {
- "updated": "2026-12-21T09:08:40.403766+09:00",
+ "updated": "2026-12-21T10:06:20.216740+09:00",
  "hot": [
   {
    "name": "싼타페",
-   "count": 18,
+   "count": 20,
    "prev": 28,
-   "rise": 22,
+   "rise": 56,
    "moto": false,
    "why": [
+    "판매 1위",
     "사전계약"
    ]
   },
   {
    "name": "사이버트럭",
-   "count": 17,
+   "count": 18,
    "prev": 0,
-   "rise": -26,
+   "rise": 17,
    "moto": false,
    "why": [
     "중고차 시세"
@@ -25,7 +26,7 @@
    "name": "GV90",
    "count": 7,
    "prev": 0,
-   "rise": -37,
+   "rise": -4,
    "moto": false,
    "why": [
     "중고차 시세"
@@ -35,7 +36,15 @@
    "name": "스포티지",
    "count": 7,
    "prev": 0,
-   "rise": -38,
+   "rise": -6,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "아이오닉 3",
+   "count": 3,
+   "prev": 15,
+   "rise": 10,
    "moto": false,
    "why": []
   },
@@ -43,7 +52,7 @@
    "name": "팰리세이드",
    "count": 3,
    "prev": 0,
-   "rise": -32,
+   "rise": 2,
    "moto": false,
    "why": [
     "중고차 시세",
@@ -54,7 +63,7 @@
    "name": "셀토스",
    "count": 3,
    "prev": 12,
-   "rise": -37,
+   "rise": -6,
    "moto": false,
    "why": []
   },
@@ -62,7 +71,7 @@
    "name": "쏘렌토",
    "count": 3,
    "prev": 1,
-   "rise": -33,
+   "rise": -1,
    "moto": false,
    "why": []
   },
@@ -70,29 +79,18 @@
    "name": "모델 Y",
    "count": 3,
    "prev": 1,
-   "rise": -40,
+   "rise": -12,
    "moto": false,
    "why": []
   },
   {
-   "name": "G80",
+   "name": "렉스턴",
    "count": 2,
-   "prev": 3,
-   "rise": -26,
+   "prev": 2,
+   "rise": -13,
    "moto": false,
    "why": [
-    "출시"
-   ]
-  },
-  {
-   "name": "캐스퍼",
-   "count": 2,
-   "prev": 0,
-   "rise": -37,
-   "moto": false,
-   "why": [
-    "판매 1위",
-    "중고차 시세"
+    "보조금"
    ]
   }
  ],

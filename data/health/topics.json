@@ -1,15 +1,27 @@
 {
- "updated": "2026-12-21T09:08:40.403766+09:00",
+ "updated": "2026-12-21T10:06:20.216740+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 25,
+   "count": 26,
    "angles": [
-    "에 좋은",
-    "먹는 법"
+    "먹는 법",
+    "에 좋은"
    ],
    "items": [
+    {
+     "title": "\"크리스마스 케이크는 못참지\"…혈당 걱정 없이 먹으려면",
+     "link": "https://www.mt.co.kr/thebio/2026/12/21/2026122108523159198",
+     "t": "2026-12-21T09:54:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "크리스마스 케이크 한 조각, 혈당 걱정 줄이려면 ‘먹는 법’부터 바꿔...",
+     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/21/20261221500036?wlog_tag3=naver",
+     "t": "2026-12-21T09:37:00+09:00",
+     "by": "seoul.co.kr"
+    },
     {
      "title": "동지 팥죽, 설탕 안 넣어도 혈당 올라요… “쌀·새알심 줄여라”",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121802088.html",
@@ -27,18 +39,6 @@
      "link": "https://kormedi.com/?p=2926287",
      "t": "2026-12-20T18:02:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "혈당 만 잡으면 충분할까?…심장·신장까지 지키는 당뇨병 관리",
-     "link": "https://sports.khan.co.kr/article/202612201649003?pt=nv",
-     "t": "2026-12-20T16:50:00+09:00",
-     "by": "sports.khan.co.kr"
-    },
-    {
-     "title": "겨울이라 건조하고 가려운 줄 알았는데…피부 문제 아닌 혈당 신호?",
-     "link": "https://www.segye.com/newsView/20261202511048?OutUrl=naver",
-     "t": "2026-12-20T14:28:00+09:00",
-     "by": "segye.com"
     }
    ]
   },
@@ -85,9 +85,91 @@
    ]
   },
   {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 17,
+   "angles": [
+    "에 좋은",
+    "부작용",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "스마트폰으로 혈압 관리 했더니..당진 어르신 고혈압 조절률 44.87%→79.06...",
+     "link": "https://www.idjnews.kr/news/articleView.html?idxno=304749",
+     "t": "2026-12-21T09:34:00+09:00",
+     "by": "idjnews.kr"
+    },
+    {
+     "title": "겨울 아침 혈압이 더 오르는 이유, 외출 전 '목과 손'부터 감싸세요",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853810",
+     "t": "2026-12-21T07:10:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "으슬으슬 추워지면 혈압도 오른다? 겨울철 혈압 관리법",
+     "link": "https://www.ytn.co.kr/_ln/0103_202612210648244060",
+     "t": "2026-12-21T06:48:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "혈압 낮추려면 아침에 뭘 먹어야 할까…추천 식단 5가지",
+     "link": "https://www.radiokorea.com/news/article.php?uid=513197",
+     "t": "2026-12-20T23:56:00+09:00",
+     "by": "radiokorea.com"
+    },
+    {
+     "title": "어제 술 마셨다면 오늘 사우나는 금물…혈압 뚝·심장 부담 [헬스픽]",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/20/20261220500074?wlog_tag3=naver",
+     "t": "2026-12-20T16:26:00+09:00",
+     "by": "seoul.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 13,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "스마트폰으로 혈압 관리 했더니..당진 어르신 고혈압 조절률 44.87%→79.06...",
+     "link": "https://www.idjnews.kr/news/articleView.html?idxno=304749",
+     "t": "2026-12-21T09:34:00+09:00",
+     "by": "idjnews.kr"
+    },
+    {
+     "title": "목둘레 굵을수록 당뇨·고혈압 위험 높아…비만 가늠하는 지표 주목",
+     "link": "https://www.segye.com/newsView/20261221503217?OutUrl=naver",
+     "t": "2026-12-21T09:24:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "부천시, 내년 고혈압·당뇨병 환자 지원체계 개편",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097351",
+     "t": "2026-12-21T09:10:00+09:00",
+     "by": "shinailbo.co.kr"
+    },
+    {
+     "title": "약으로도 안 잡히는 '난치성 고혈압', 심혈관 사망 위험 더 높다",
+     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34337",
+     "t": "2026-12-21T09:00:00+09:00",
+     "by": "jhealthmedia.joins.com"
+    },
+    {
+     "title": "\"침묵의 살인자 고혈압, 방치하면 심뇌혈관질환 위험\"",
+     "link": "https://dailymedi.com/news/news_view.php?wr_id=943878",
+     "t": "2026-12-21T05:48:00+09:00",
+     "by": "dailymedi.com"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
-   "count": 17,
+   "count": 10,
    "angles": [
     "효능"
    ],
@@ -125,93 +207,17 @@
    ]
   },
   {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 17,
-   "angles": [
-    "에 좋은",
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "겨울 아침 혈압이 더 오르는 이유, 외출 전 '목과 손'부터 감싸세요",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853810",
-     "t": "2026-12-21T07:10:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "으슬으슬 추워지면 혈압도 오른다? 겨울철 혈압 관리법",
-     "link": "https://www.ytn.co.kr/_ln/0103_202612210648244060",
-     "t": "2026-12-21T06:48:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "혈압 낮추려면 아침에 뭘 먹어야 할까…추천 식단 5가지",
-     "link": "https://www.radiokorea.com/news/article.php?uid=513197",
-     "t": "2026-12-20T23:56:00+09:00",
-     "by": "radiokorea.com"
-    },
-    {
-     "title": "어제 술 마셨다면 오늘 사우나는 금물…혈압 뚝·심장 부담 [헬스픽]",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/20/20261220500074?wlog_tag3=naver",
-     "t": "2026-12-20T16:26:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "겨울철 혈압 변동 주의…고혈압·고령자는 추위에 특히 조심",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01236566645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-20T09:09:00+09:00",
-     "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 11,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "부천시, 내년 고혈압·당뇨병 환자 지원체계 개편",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097351",
-     "t": "2026-12-21T09:10:00+09:00",
-     "by": "shinailbo.co.kr"
-    },
-    {
-     "title": "약으로도 안 잡히는 '난치성 고혈압', 심혈관 사망 위험 더 높다",
-     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34337",
-     "t": "2026-12-21T09:00:00+09:00",
-     "by": "jhealthmedia.joins.com"
-    },
-    {
-     "title": "\"침묵의 살인자 고혈압, 방치하면 심뇌혈관질환 위험\"",
-     "link": "https://dailymedi.com/news/news_view.php?wr_id=943878",
-     "t": "2026-12-21T05:48:00+09:00",
-     "by": "dailymedi.com"
-    },
-    {
-     "title": "[Health&] ‘좋은 콜레스테롤’ HDL 수치 높으면 고혈압 발병 위험 더 낮...",
-     "link": "https://www.joongang.co.kr/article/25489307",
-     "t": "2026-12-21T05:30:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "강원도민 ‘비만·폭음·고혈압’ 전국 최고⋯건강생활실천율도 꼴찌",
-     "link": "https://www.kwnews.co.kr/article/20261220501068",
-     "t": "2026-12-21T00:19:00+09:00",
-     "by": "kwnews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 8,
+   "count": 9,
    "angles": [],
    "items": [
+    {
+     "title": "겨울철 잦은 감기 와 비염, 아이 호흡기 건강 지키기 위한 면역 관리는?",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145732",
+     "t": "2026-12-21T10:00:00+09:00",
+     "by": "medisobizanews.com"
+    },
     {
      "title": "겨울 감기, 손만 씻어도 줄어든다…핵심은 '20초'다",
      "link": "https://www.jemin.com/news/articleView.html?idxno=853776",
@@ -235,12 +241,6 @@
      "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60494",
      "t": "2026-12-19T16:42:00+09:00",
      "by": "koreahealthlog.com"
-    },
-    {
-     "title": "\" 감기 몸살인 줄…\" 겨울철 '난방 두통', 뇌혈관 질환 증상과 구별해야",
-     "link": "https://www.sportschosun.com/life/2026-12-19/202612190100110400008481",
-     "t": "2026-12-19T09:27:00+09:00",
-     "by": "sportschosun.com"
     }
    ]
   },
@@ -367,6 +367,46 @@
    ]
   },
   {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "[분당제생병원과 건강상식] 당뇨, 소아도 예외는 아닙니다",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=924532",
+     "t": "2026-12-21T09:34:00+09:00",
+     "by": "kgnews.co.kr"
+    },
+    {
+     "title": "목둘레 굵을수록 당뇨·고혈압 위험 높아…비만 가늠하는 지표 주목",
+     "link": "https://www.segye.com/newsView/20261221503217?OutUrl=naver",
+     "t": "2026-12-21T09:24:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "당뇨 신약 늘어도 '메트포르민부터' 급여…이대로 괜찮나",
+     "link": "https://www.dailypharm.com/user/news/345923?REFERER=NP",
+     "t": "2026-12-21T06:02:00+09:00",
+     "by": "dailypharm.com"
+    },
+    {
+     "title": "경희대병원 이상열 교수, 생활습관부터 디지털 헬스케어까지 담은 당뇨...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216906",
+     "t": "2026-12-21T01:28:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "고혈압·당뇨 관리 센터 20곳 신설 추진···경주·포항은 2028년 전환",
+     "link": "https://dgmbc.com/NewsArticle/878992",
+     "t": "2026-12-18T17:10:00+09:00",
+     "by": "dgmbc.com"
+    }
+   ]
+  },
+  {
    "name": "치매",
    "kind": "질환·증상",
    "count": 6,
@@ -450,42 +490,36 @@
    ]
   },
   {
-   "name": "당뇨",
+   "name": "대장암",
    "kind": "질환·증상",
-   "count": 5,
+   "count": 4,
    "angles": [
     "부작용"
    ],
    "items": [
     {
-     "title": "당뇨 신약 늘어도 '메트포르민부터' 급여…이대로 괜찮나",
-     "link": "https://www.dailypharm.com/user/news/345923?REFERER=NP",
-     "t": "2026-12-21T06:02:00+09:00",
-     "by": "dailypharm.com"
+     "title": "운동 , 대장암 환자 사망 위험 37% 낮춰⋯꾸준히 하려면 ‘첫 1년’ 중요",
+     "link": "https://kormedi.com/?p=2928182",
+     "t": "2026-12-21T09:16:00+09:00",
+     "by": "kormedi.com"
     },
     {
-     "title": "경희대병원 이상열 교수, 생활습관부터 디지털 헬스케어까지 담은 당뇨...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216906",
-     "t": "2026-12-21T01:28:00+09:00",
-     "by": "thefirstmedia.net"
+     "title": "젊은 대장암의 경고, ‘배고픈 장’을 위한 식이섬유[정세연의 음식처방...",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234779/2",
+     "t": "2026-12-20T23:01:00+09:00",
+     "by": "donga.com"
     },
     {
-     "title": "고혈압·당뇨 관리 센터 20곳 신설 추진···경주·포항은 2028년 전환",
-     "link": "https://dgmbc.com/NewsArticle/878992",
-     "t": "2026-12-18T17:10:00+09:00",
-     "by": "dgmbc.com"
+     "title": "50세 미만 대장암 사망으로 71억달러 소득 손실…전체 손실의 38% 차지",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632726",
+     "t": "2026-12-19T13:56:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "연속 혈당 측정기를 이용한 실생활에서의 활용법 / 제주대학교병원 당뇨...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98606",
-     "t": "2026-12-18T12:40:00+09:00",
-     "by": "aftertherain.kr"
-    },
-    {
-     "title": "당뇨병의 기본개념과 최신 트렌드 / 제주의대 내분비내과 고관표 (당뇨...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98603",
-     "t": "2026-12-18T12:38:00+09:00",
-     "by": "aftertherain.kr"
+     "title": "AI가 50년간 대장암 연구에 쓰인 실험쥐의 비밀 밝혀냈다?",
+     "link": "https://weekly.khan.co.kr/article/202612182230011",
+     "t": "2026-12-18T22:30:00+09:00",
+     "by": "weekly.khan.co.kr"
     }
    ]
   },
@@ -595,28 +629,28 @@
    ]
   },
   {
-   "name": "대장암",
-   "kind": "질환·증상",
+   "name": "유산균",
+   "kind": "영양제",
    "count": 3,
    "angles": [],
    "items": [
     {
-     "title": "젊은 대장암의 경고, ‘배고픈 장’을 위한 식이섬유[정세연의 음식처방...",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234779/2",
-     "t": "2026-12-20T23:01:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "50세 미만 대장암 사망으로 71억달러 소득 손실…전체 손실의 38% 차지",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632726",
-     "t": "2026-12-19T13:56:00+09:00",
+     "title": "대원제약, 관절 건강 까지 유산균 영역 넓힌다…'엑시바이옴' 출범",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632872",
+     "t": "2026-12-21T10:04:00+09:00",
      "by": "mdtoday.co.kr"
     },
     {
-     "title": "AI가 50년간 대장암 연구에 쓰인 실험쥐의 비밀 밝혀냈다?",
-     "link": "https://weekly.khan.co.kr/article/202612182230011",
-     "t": "2026-12-18T22:30:00+09:00",
-     "by": "weekly.khan.co.kr"
+     "title": "KT알파 쇼핑, '비에날씬 다이어트 유산균' 단독구성 특집방송… 350세트...",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372464",
+     "t": "2026-12-21T08:20:00+09:00",
+     "by": "ftoday.co.kr"
+    },
+    {
+     "title": "[한스푼 똑똑] hy가 만든 화장품, 유산균 기술은 어떻게 담겼나",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895922",
+     "t": "2026-12-18T11:32:00+09:00",
+     "by": "hansbiz.co.kr"
     }
    ]
   },
@@ -742,26 +776,6 @@
      "link": "https://www.khan.co.kr/article/202612190900015",
      "t": "2026-12-19T09:00:00+09:00",
      "by": "khan.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "KT알파 쇼핑, '비에날씬 다이어트 유산균' 단독구성 특집방송… 350세트...",
-     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372464",
-     "t": "2026-12-21T08:20:00+09:00",
-     "by": "ftoday.co.kr"
-    },
-    {
-     "title": "[한스푼 똑똑] hy가 만든 화장품, 유산균 기술은 어떻게 담겼나",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895922",
-     "t": "2026-12-18T11:32:00+09:00",
-     "by": "hansbiz.co.kr"
     }
    ]
   },

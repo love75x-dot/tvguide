@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-22 09:25 (한국 시간)
+갱신: 2026-12-22 10:08 (한국 시간)
 ## 지금 뜨는 요리
 - **대파소고기덮밥** (알토란)
 - **고추장석쇠구이** (알토란)
@@ -8,6 +8,7 @@
 - **쪽파라면**
 
 ## 최근 방송·유튜브 레시피 기사
+- 정지선이 '흑 요리 사'라고?…넷플릭스 '흑백 요리 사 3' 공식 예고 (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=322520
 - 밥반찬 넘어 요리 식재료로…광천별맛김, 윤남노 셰프와 이색 레시피 공... (dailian.co.kr) https://www.dailian.co.kr/news/view/1729970/?sc=Naver
 - 젼언니 '쪽파라면' 레시피 SNS서 확산 (etoday.co.kr) https://www.etoday.co.kr/news/view/2663433
 - 부대찌개 황금레시피 …'이렇게' 하니 절대 사 먹을 필요 없습니다 [위키... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185012

@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-22 09:25 (한국 시간)
+갱신: 2026-12-22 10:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 46곳)
-   - 대통령 집무실·국회 들어설 세종…주택·교통망 재정비 논의 https://news.tf.co.kr/read/economy/2404034.htm
-   - 대구시 도심 광역철도 망 촘촘해진다… 원대역 내년 본격 착공 https://www.mhns.co.kr/news/articleView.html?idxno=773421
-   - 공연장 넘어 호텔· 철도 ·산업까지…광명시, 미래형 돔시티로 조성 https://www.sedaily.com/article/20129538?ref=naver
-2. **부동산 호재** (언론사 21곳)
-   - 인천 내항 재개발 앞두고 악취 실태조사…"전반적 낮은 수준" https://www.newsis.com/view/NISX20261222_0003918683
-   - 시흥시, '월곶동 복합개발사업 민간사업자 선정 공모' 재추진 https://www.m-i.kr/news/articleView.html?idxno=2033835
-   - 강남구, 논현동현 재건축 조합 4일 만에 인가…법정 기한은 30일 https://view.asiae.co.kr/article/2026122209144348157
-3. **정책브리핑** (언론사 32곳)
+1. **도로·교통·철도 호재** (언론사 38곳)
+   - 121년 만에 구미 교통지도 바뀐다… 철도 ·도로망 대대적 확충 https://www.kbmaeil.com/article/20261222500110
+   - 구미시, 6조 규모 광역 교통 대역사 '본궤도' https://www.mt.co.kr/policy/2026/12/22/2026122209234073553
+   - 한화포레나 지제역, 잔여가구 선착순 분양…교통·직주근접 강점 https://www.tfmedia.co.kr/news/article.html?no=209988
+2. **부동산 호재** (언론사 26곳)
+   - 3억 미만으로 진입 가능한 은평구 역세권 재개발 …시공사 입찰은 두 번... https://realty.chosun.com/site/data/html_dir/2026/12/22/2026122200986.html
+   - 멈췄던 인천 제물포역 정비사업, 3497가구로 부활…정부, 5만1000호 착공... https://www.newsian.co.kr/news/articleView.html?idxno=103628
+   - 인천내항 1·8부두 재개발 23일 착공식...20년 숙원사업 첫발 https://www.joongboo.com/news/articleView.html?idxno=363745911
+3. **정책브리핑** (언론사 41곳)
+   - [12.22.보도참고자료] 의료관련감염병 관리 우수기관 26개소 선정, 지역별 감염관리 우수사례 공유 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794870&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
    - 인공지능(AI) 학습용 농작물 병해충 데이터 10만 건 개방… 민간 병해충 진단 서비스 개발 앞당긴다 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794839&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
    - 국산 인공지능 반도체와 기기로 우리 산업과 일상을 혁신한다 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794836&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
-   - "택배 배송 민원, 2년 새 60% 넘게 증가해"… 연말연시 택배 관련 '민원주의보' 발령 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794834&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 21곳)
-   - 대전 농가 공익 수당 내년 첫 도입 https://www.nocutnews.co.kr/news/6625281?utm_source=naver&utm_medium=article&utm_campaign=20261222091548
-   - [연말정산 체크업] ③ 초등생 저학년 태권도 학원비도 공제···월 15만... https://www.womaneconomy.co.kr/news/articleView.html?idxno=262604
-   - 대전시, 2027년 '농업인 공익 수당 ' 첫 도입…5200농가 연 50만 원 https://www.shinailbo.co.kr/news/articleView.html?idxno=5097854
-5. **코스피** (언론사 33곳)
-   - 코스피 , 美 반도체 수출규제에 약보합…외국인·기관 동반 '팔자' https://www.ebn.co.kr/news/articleView.html?idxno=1734975
-   - [개장시황] 코스피 , 美 대중국 반도체 수출 규제에 하락 출발…코스닥은... http://www.segyebiz.com/newsView/20261222504032?OutUrl=naver
-   - 코스피 , 약보합세...삼전닉스 2% 하락 https://www.cstimes.com/news/articleView.html?idxno=732886
-6. **생산자 물가** (언론사 12곳)
-   - 11월 생산자 물가 0.4% 하락...한은 “누적 비용 상승 압력 여전” https://www.m-economynews.com/news/article.html?no=74688
-   - 11월 생산자 물가 0.4% 하락…4개월 만에 내림세 전환 https://www.industrynews.co.kr/news/articleView.html?idxno=91994
-   - 11월 생산자 물가 0.4% 하락… 상승 률 둔화에도 전년比 6.6% 올라 http://www.newsroad.co.kr/news/articleView.html?idxno=69997
-7. **현대건설** (언론사 18곳)
-   - 현대건설, 임직원 '사랑나눔기금' 2억2400만원 기부…누적 47억원 https://www.news1.kr/realestate/general/6394678
-   - 현대건설, 사랑나눔기금 약 2억2400만원 기부…임직원 참여 사회공헌 지... https://www.inthenews.co.kr/news/article.html?no=96224
-   - 현대건설, 올해 3090명 봉사 참여…사랑나눔기금 2억2400만원 기부 https://www.sportsseoul.com/news/read/1658036?ref=naver
-8. **반도체** (언론사 21곳)
-   - 코스피 , 美 반도체 수출규제에 약보합…외국인·기관 동반 '팔자' https://www.ebn.co.kr/news/articleView.html?idxno=1734975
-   - [개장시황] 코스피 , 美 대중국 반도체 수출 규제에 하락 출발…코스닥은... http://www.segyebiz.com/newsView/20261222504032?OutUrl=naver
-   - [특징주] 삼전닉스, 美반도체 수출통제법 가결에 장초반 약세 https://www.yna.co.kr/view/AKR20261222044500008?input=1195m
-9. **아파트** (언론사 15곳)
-   - 11월 서울 아파트 매매 3287건…전월 대비 26.7% 감소 https://news.tf.co.kr/read/economy/2404029.htm
-   - [이슈체크] 11월 서울 아파트 거래 27% 급감…전·월세도 줄어 https://www.tfmedia.co.kr/news/article.html?no=209986
-   - 성남시, 아파트 토허구역 6개월 연장에 "유감" https://www.yna.co.kr/view/AKR20261222038900061?input=1195m
-10. **성장** (언론사 15곳)
-   - 미래에셋자산운용, AI 메모리 성장 수혜 다각화..5개국 제조사 담은 ETF... https://kpenews.com/View.aspx?No=4369145
-   - 수원시, 올 한해 지역 곳곳 ‘경제 성장’ 기반 마련 https://www.sportsseoul.com/news/read/1658030?ref=naver
-   - 소노바그룹, 상반기 매출 7.5%↑…보청기 사업 성장 견인 http://www.thevaluenews.co.kr/news/view.php?idx=204642
+4. **월급·생활 속 경제** (언론사 23곳)
+   - 삼양그룹 수당 재단, 가족돌봄 청소년에 4억5000만원 지원 https://www.sentv.co.kr/article/view/sentv202612220055
+   - 대전시, '농업인 공익 수당 신설' 내년부터 농가당 50만 원 지급 http://www.breaknews.com/1262588
+   - 서울시구청장협의회·공무직지부, 2026년 임금·단체협약 체결 https://www.jeonmae.co.kr/news/articleView.html?idxno=1324991
+5. **코스피** (언론사 44곳)
+   - 코스피 , 美반도체법에 1%대 약세...삼전닉스 2%대 하락 http://www.seouleconews.com/news/articleView.html?idxno=95802
+   - 코스피 , 美 반도체 수출통제 여파에 5200선 턱밑…하이닉스 3%대 하락 https://www.hidomin.com/news/articleView.html?idxno=734888
+   - 美 반도체 수출통제법 통과에 코스피 1%대 하락…외국인 13거래일째 '팔... https://www.ppss.kr/news/articleView.html?idxno=327995
+6. **현대건설** (언론사 19곳)
+   - 현대건설, 임직원 '사랑나눔기금' 누적 47억 기부 https://www.cnbnews.com/news/articleView.html?idxno=1029725
+   - 현대건설, 사랑나눔기금 2.2억 기부…17년째 나눔 실천 https://www.newspost.kr/news/articleView.html?idxno=228705
+   - 현대건설, 17년 이어온 '나눔'…올해도 온기 전해 https://www.econovill.com/news/articleView.html?idxno=761828
+7. **물가** (언론사 20곳)
+   - 사모펀드 인수 후 싸이버거 1800원 올랐다… 외식 물가 인상 압박 논란 https://biz.chosun.com/distribution/food/2026/12/22/CMFKNMB2TZHXPFQLPFZ2H4XZNY/?utm_source=naver&utm_medium=original&utm_campaign=biz
+   - 내년 1월 채권시장 심리 호전…"유가 하락·물가 안정 기대" https://www.yna.co.kr/view/AKR20261222057200008?input=1195m
+   - 한은 "2027년 미국 물가 둔화에도 연준 목표 2% 웃돌 것"…금리 인상 전... https://www.fntoday.co.kr/news/articleView.html?idxno=410072
+8. **아파트** (언론사 16곳)
+   - 11월 서울 아파트 매매 26.7% 급감…동북권은 집값 상승률 1위 https://www.delighti.co.kr/news/articleView.html?idxno=127197
+   - 11월 서울 아파트 매매 ·전월세 동반 위축…동북권 강세 속 동남권 둔화 https://www.pointe.co.kr/news/articleView.html?idxno=89643
+   - 서울 아파트 '거래 절벽' 현실화… 강남 주춤한 사이 동북권 1.59% 상승 https://www.pinpointnews.co.kr/news/articleView.html?idxno=516626
+9. **금리** (언론사 14곳)
+   - 반전세 청년, 전·월세 대출 모두 보증 가능… 금리 낮아진다 https://biz.chosun.com/stock/finance/2026/12/22/EPDVH6NXJNCGHDIBUOW2HTDUPY/?utm_source=naver&utm_medium=original&utm_campaign=biz
+   - HUG, '리코본드' 첫 발행…임대리츠 금리 65bp 이상 낮춰 https://news.einfomax.co.kr/news/articleView.html?idxno=4450752
+   - 한은 "2027년 미국 물가 둔화에도 연준 목표 2% 웃돌 것"…금리 인상 전... https://www.fntoday.co.kr/news/articleView.html?idxno=410072
+10. **채권시장 심리** (언론사 7곳)
+   - 국제유가 하락에 새해 채권시장 심리 개선… 환율 우려는 커져 http://www.the-biz.co.kr/news/articleView.html?idxno=733858
+   - 내년 1월 채권시장 심리 호전…"유가 하락·물가 안정 기대" https://www.yna.co.kr/view/AKR20261222057200008?input=1195m
+   - 금투협 “내년 1월 채권시장 심리 호전”…유가 하락·물가 안정 기대 https://biz.heraldcorp.com/article/10976838?ref=naver
 
 ## 신청 마감 임박
 - 부여군, 에너지 취약계층 난방비 부담 덜어준다 (마감 2026-12-31) http://www.gocj.net/news/articleView.html?idxno=155637
@@ -50,37 +50,38 @@
 - 익산시·한전, 농촌 재생에너지 사업 협력 [글로컬소식] (마감 2027-02-05) http://www.jmbc.co.kr/news/view/70785
 - 정읍시, 내년 1월11일부터 전 시민 1인당 30만 원 민생 지원금 신청 (마감 2027-02-05) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516458
 - 정읍시 "민생회복 지원금 신청 하세요" (마감 2027-02-05) http://www.jjn.co.kr/news/articleView.html?idxno=1060675
+- 경북교육청, 교육급여 바우처 미 신청 자 방문 신청 기간 운영…내년 2월... (마감 2027-02-26) https://www.ibabynews.com/news/articleView.html?idxno=158665
 - 전북교육청, 교육급여 바우처 방문 신청 운영 (마감 2027-02-26) https://news.skbroadband.com/news/articleView.html?idxno=246514
 - 티메프 사태의 끝나지 않은 고통…피해업체에 돌아온 상환 청구서 (마감 2027-02-26) https://www.ppss.kr/news/articleView.html?idxno=327659
 
 ## 최근 24시간 소식
-- 서울 아파트값 3주째 하락인데… 토허제 6개월 연장, 왜 안 풀었을까 (rcast.co.kr) https://www.rcast.co.kr/news/articleView.html?idxno=32381
-- 내년 1월 채권시장 심리 개선⋯국제유가 하락ㆍ물가 안정 기대 (etoday.co.kr) https://www.etoday.co.kr/news/view/2663821
-- 조달 금리 1년새 1%p 뛰었는데...중저신용자 카드론 금리 하락 (newsroad.co.kr) http://www.newsroad.co.kr/news/articleView.html?idxno=69991
-- 한은 "내년 미국 물가 2%대 중반…금리 인상 기조 이어질 것" (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4126370
-- 우리은행, 기업 대출 에 AI 에이전트 투입··· 대출 실행 10일서 6일로 단... (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=806418
-- 코스피 , 美 반도체 수출규제에 약보합…외국인·기관 동반 '팔자' (ebn.co.kr) https://www.ebn.co.kr/news/articleView.html?idxno=1734975
-- [개장시황] 코스피 , 美 대중국 반도체 수출 규제에 하락 출발…코스닥은... (segyebiz.com) http://www.segyebiz.com/newsView/20261222504032?OutUrl=naver
-- [오늘의 채권ㆍ외환 메모] (12월22일) (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450736
-- 최보윤 " 국민연금 , 내는 돈과 받는 돈 공개해야" (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3789288
-- 대구시 도심 광역철도 망 촘촘해진다… 원대역 내년 본격 착공 (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=773421
-- 공연장 넘어 호텔· 철도 ·산업까지…광명시, 미래형 돔시티로 조성 (sedaily.com) https://www.sedaily.com/article/20129538?ref=naver
-- 대통령 집무실·국회 들어설 세종…주택·교통망 재정비 논의 (tf.co.kr) https://news.tf.co.kr/read/economy/2404034.htm
-- 소비자단체 "2조6000억원 건보재정 누수 방치 안 돼"…특사경법 통과 촉... (dailian.co.kr) https://www.dailian.co.kr/news/view/1730266/?sc=Naver
-- 현대건설, 임직원 '사랑나눔기금' 2억2400만원 기부…누적 47억원 (news1.kr) https://www.news1.kr/realestate/general/6394678
-- 충남도, 경제자유구역 토지거래허가구역 지정 (sedaily.com) https://www.sedaily.com/article/20129537?ref=naver
-- 11월 서울 아파트 매매 3287건…전월 대비 26.7% 감소 (tf.co.kr) https://news.tf.co.kr/read/economy/2404029.htm
-- 법무법인 태평양, ALB ‘2026 아시아 혁신 로펌’ 선정 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10976741?ref=naver
-- 국장 심리 점수 하루 만에 9점 급등… 54점 '중립' (tokenpost.kr) https://www.tokenpost.kr/news/economy/458413
-- 코스피 , 약보합세...삼전닉스 2% 하락 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732886
-- [서울데이터랩] 코스닥, 장초반 750.99까지 밀려 약세…외국인·기관 동... (seoul.co.kr) https://www.seoul.co.kr/news/economy/securities/2026/12/22/20261222500031?wlog_tag3=naver
-- [오늘의 원화] 달러-원 1,333.5원 출발…전 거래일 마감보다 1.1원 높게 (tokenpost.kr) https://www.tokenpost.kr/news/insights/458412
-- [주간 브랜드 빅데이터] 쿠팡, 12월 셋째 주 브랜드 관심도 1위...대한항... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612220858589920d0a8833aad_23
-- 대구권 광역철도 원대역 내년 9월 착공…2029년 준공 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1437824
-- ㈜한화 건설부문 '한화포레나' 2026년 디자인 혁신으로 브랜드 성장기반... (wsobi.com) https://www.wsobi.com/news/articleView.html?idxno=400734
-- 자동차보험료는 내리고 실손보험료는 오른다…엇갈린 보험료, 가계 부담... (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=327966
-- 현대건설, 사랑나눔기금 약 2억2400만원 기부…임직원 참여 사회공헌 지... (inthenews.co.kr) https://www.inthenews.co.kr/news/article.html?no=96224
-- [격변 2026] 고 금리 후폭풍…제도권 밖 떠밀린 취약차주 (dailian.co.kr) https://www.dailian.co.kr/news/view/1730006/?sc=Naver
-- 10억 달러 아부다비 개관 뒤…뉴욕 구겐하임 직원 14% 감원 (newsis.com) https://www.newsis.com/view/NISX20261222_0003918721
-- [특징주] 삼전닉스, 美반도체 수출통제법 가결에 장초반 약세 (yna.co.kr) https://www.yna.co.kr/view/AKR20261222044500008?input=1195m
-- 美 증시 강세에도 반도체 규제 ‘찬물’… 코스피 , 약세 출발 [마켓시그... (sedaily.com) https://www.sedaily.com/article/20129534?ref=naver
+- [12.22.보도참고자료] 의료관련감염병 관리 우수기관 26개소 선정, 지역별 감염관리 우수사례 공유 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794870&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
+- 3억 미만으로 진입 가능한 은평구 역세권 재개발…시공사 입찰은 두 번... (realty.chosun.com) https://realty.chosun.com/site/data/html_dir/2026/12/22/2026122200986.html
+- 11월 서울 아파트 매매 26.7% 급감…동북권은 집값 상승률 1위 (delighti.co.kr) https://www.delighti.co.kr/news/articleView.html?idxno=127197
+- iM증권, 신규·휴면 고객 대상 연 5% 국고채 특판 (press9.kr) https://www.press9.kr/news/articleView.html?idxno=90706
+- 김한슬 경기도의원, 한국청년의정 대상 의정최우수상 수상 (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=662994
+- 121년 만에 구미 교통지도 바뀐다… 철도 ·도로망 대대적 확충 (kbmaeil.com) https://www.kbmaeil.com/article/20261222500110
+- 양주시 덕정·옥정 거점지역 개발 문턱 낮춘다...민간투자 촉진 (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=662995
+- 멈췄던 인천 제물포역 정비사업, 3497가구로 부활…정부, 5만1000호 착공... (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103628
+- [단독] “한은이 심장”이라는 주장에 세종 공무원 발끈…“우린 뇌사냐... (wemakenews.co.kr) http://wemakenews.co.kr/news/view.php?no=27150
+- 1위 탈환한 셀트리온, 2위는 알테오젠…K-브랜드지수 공개 (financialreview.co.kr) http://www.financialreview.co.kr/news/articleView.html?idxno=47381
+- 구미시, 6조 규모 광역 교통 대역사 '본궤도' (mt.co.kr) https://www.mt.co.kr/policy/2026/12/22/2026122209234073553
+- 김정관 “알래스카 LNG 합리성 美와 협의중…석유최고가격제 가능한 빨... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10976864?ref=naver
+- 11월 서울 아파트 매매 ·전월세 동반 위축…동북권 강세 속 동남권 둔화 (pointe.co.kr) https://www.pointe.co.kr/news/articleView.html?idxno=89643
+- 서울 아파트 '거래 절벽' 현실화… 강남 주춤한 사이 동북권 1.59% 상승 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516626
+- NH농협은행, 연 2% 파킹통장 출시…최대 1억원 예치 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1110509
+- 국제유가 하락에 새해 채권시장 심리 개선… 환율 우려는 커져 (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=733858
+- 코스피 , 美반도체법에 1%대 약세...삼전닉스 2%대 하락 (seouleconews.com) http://www.seouleconews.com/news/articleView.html?idxno=95802
+- 한화포레나 지제역, 잔여가구 선착순 분양…교통·직주근접 강점 (tfmedia.co.kr) https://www.tfmedia.co.kr/news/article.html?no=209988
+- 한의협, 건보공단 요양기관 방문확인 결과통지서 즉시 제공에 ‘환영’ (akomnews.com) https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=69371
+- 한국투자증권, MTS 개편…AI 투자정보 서비스 강화 (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=56272
+- [ 이슈 ] LG, 올해도 연말 성금 120억 전달…누적 2600억 넘어 (startuptoday.co.kr) https://www.startuptoday.co.kr/news/articleView.html?idxno=822666
+- 2026 대한민국 도시·주거 컨퍼런스 개최…AI 시대 주거 안정 논의 (mbn.co.kr) http://www.mbn.co.kr/pages/vod/programContents.php?progCode=683&menuCode=4385&bcastSeqNo=1436660
+- 원주시, 상반기 직접일자리 54명 모집…시급 1만700원 (newsis.com) https://www.newsis.com/view/NISX20261222_0003918473
+- 【데일리 ESG 정책 브리핑】육상풍력 300MW 경쟁입찰·폐플라스틱 재활... (impacton.net) https://www.impacton.net/news/articleView.html?idxno=31220
+- 국토부 토지거래허가구역 6개월 연장 … 성남시 "지역 현실 반영 안 돼... (siminsori.com) https://www.siminsori.com/news/articleView.html?idxno=402925
+- [노현우의 채권분석] 백투백투백 인상 우려와 휴가 간 외국인 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450755
+- 코스피 , 美 반도체 수출통제 여파에 5200선 턱밑…하이닉스 3%대 하락 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=734888
+- 연말 배당 시즌의 역설…고배당株 줄줄이 '찬바람' (imaeil.com) https://www.imaeil.com/page/view/2026122209442228944
+- 원/달러 매매기준율 1,334.50원…1,337원→1,334원, 3거래일째 내렸다 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=638231
+- 필리핀 인프라 투자 확대..K건설 수주전 본격화 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124650

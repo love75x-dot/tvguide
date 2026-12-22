@@ -1,15 +1,57 @@
 {
- "updated": "2026-12-22T09:08:35.024960+09:00",
+ "updated": "2026-12-22T09:25:45.080024+09:00",
  "all": [
   {
+   "name": "KB금융 오픈AI",
+   "count": 19,
+   "items": [
+    {
+     "title": "KB금융, 오픈AI와 협력 확대… 보안 부터 금융 업무 혁신까지",
+     "link": "https://www.etoday.co.kr/news/view/2663812",
+     "t": "2026-12-22T09:28:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "KB금융, 오픈AI 사이버 보안 특화 모델 도입… 취약점 탐지·검증 강화",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724401",
+     "t": "2026-12-22T09:26:00+09:00",
+     "by": "digitaltoday.co.kr"
+    },
+    {
+     "title": "KB금융, 오픈AI와 AI 전환·사이버 보안 협력 강화",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=270659",
+     "t": "2026-12-22T09:24:00+09:00",
+     "by": "finomy.com"
+    },
+    {
+     "title": "KB금융·오픈AI, 금융 AX 협력 확대…사이버 보안 강화 속도",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065572580741009",
+     "t": "2026-12-22T09:24:00+09:00",
+     "by": "megaeconomy.co.kr"
+    },
+    {
+     "title": "KB금융, 오픈AI와 그룹 AI 전환· 보안 강화 협력 논의",
+     "link": "https://www.yna.co.kr/view/AKR20261222044400002?input=1195m",
+     "t": "2026-12-22T09:24:00+09:00",
+     "by": "yna.co.kr"
+    }
+   ]
+  },
+  {
    "name": "삼성전자",
-   "count": 28,
+   "count": 29,
    "items": [
     {
      "title": "삼성전자, CES 2027서 ‘3단 입체음향’ 사운드바 공개… 오디오 생태계...",
      "link": "https://www.mediapen.com/news/view/1146366",
      "t": "2026-12-22T09:14:00+09:00",
      "by": "mediapen.com"
+    },
+    {
+     "title": "삼성전자 노태문 \"에이전틱 AI, 배경처럼 있다 필요할 때 돕는 존재여야...",
+     "link": "https://www.seoultimes.news/news/article.html?no=2000103838",
+     "t": "2026-12-22T09:13:00+09:00",
+     "by": "seoultimes.news"
     },
     {
      "title": "삼성전자, 발밑 소리까지 담았다…CES서 '3단 입체음향' 사운드바 공개",
@@ -28,186 +70,144 @@
      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308073",
      "t": "2026-12-22T09:04:00+09:00",
      "by": "financialpost.co.kr"
-    },
-    {
-     "title": "SK하이닉스, 삼성전자에 HBM 1위 내주나…점유율 하락에도 출하량 늘어...",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306649",
-     "t": "2026-12-22T09:04:00+09:00",
-     "by": "topstarnews.net"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 33,
+   "count": 32,
    "items": [
+    {
+     "title": "미 의회, 대중 AI 반도체 수출통제법 가결…삼성·SK 영향 주목",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97242",
+     "t": "2026-12-22T09:26:00+09:00",
+     "by": "mediafine.co.kr"
+    },
+    {
+     "title": "미 의회 대중 반도체 규제 만장일치 통과…韓 반도체 에 불똥 튀나",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516597",
+     "t": "2026-12-22T09:26:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
+     "title": "[특징주] 삼전닉스, 美 반도체 수출통제법 가결에 장초반 약세",
+     "link": "https://www.yna.co.kr/view/AKR20261222044500008?input=1195m",
+     "t": "2026-12-22T09:21:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "美 대중 반도체 수출 규제에 코스피 하락…외인 13거래일 연속 '팔자'",
+     "link": "https://www.mt.co.kr/stock/2026/12/22/2026122209165827091",
+     "t": "2026-12-22T09:20:00+09:00",
+     "by": "mt.co.kr"
+    },
     {
      "title": "美 의회, 중국 겨냥 반도체 통제 강화···韓 기업 영향은",
      "link": "https://www.smartbizn.com/news/articleView.html?idxno=163116",
      "t": "2026-12-22T09:12:00+09:00",
      "by": "smartbizn.com"
+    }
+   ]
+  },
+  {
+   "name": "보안",
+   "count": 31,
+   "items": [
+    {
+     "title": "KB금융, 오픈AI와 협력 확대… 보안 부터 금융 업무 혁신까지",
+     "link": "https://www.etoday.co.kr/news/view/2663812",
+     "t": "2026-12-22T09:28:00+09:00",
+     "by": "etoday.co.kr"
     },
     {
-     "title": "겨울 보너스만 3700만원.. 반도체 깎아 대박 난 日 '이 회사'",
-     "link": "https://www.fnnews.com/news/202612220853413798",
-     "t": "2026-12-22T09:11:00+09:00",
-     "by": "fnnews.com"
+     "title": "KB금융, 오픈AI 사이버 보안 특화 모델 도입… 취약점 탐지·검증 강화",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724401",
+     "t": "2026-12-22T09:26:00+09:00",
+     "by": "digitaltoday.co.kr"
     },
     {
-     "title": "미 의회, 대중 반도체 수출통제 3법 만장일치 통과",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124641",
-     "t": "2026-12-22T09:08:00+09:00",
-     "by": "4th.kr"
+     "title": "그룹아이비, AI 기반 보안 대응 보안 위협 '사이버 대응준비 플랫폼' 출...",
+     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411572",
+     "t": "2026-12-22T09:24:00+09:00",
+     "by": "epnc.co.kr"
     },
     {
-     "title": "美하원도 반도체 수출통제법 만장일치 가결…트럼프 서명만 남아",
-     "link": "https://zdnet.co.kr/view/?no=20261222083728",
-     "t": "2026-12-22T09:04:00+09:00",
-     "by": "zdnet.co.kr"
+     "title": "에스투더블유, 한국마이크로소프트와 금융권 AI 보안 협력",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897026",
+     "t": "2026-12-22T09:24:00+09:00",
+     "by": "hansbiz.co.kr"
     },
     {
-     "title": "美 의회, 대중 반도체 수출통제 강화 법안 통과....韓 업계 영향 주목",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572713",
-     "t": "2026-12-22T08:54:00+09:00",
-     "by": "joongangenews.com"
+     "title": "KB금융, 오픈AI와 AI 전환·사이버 보안 협력 강화",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=270659",
+     "t": "2026-12-22T09:24:00+09:00",
+     "by": "finomy.com"
     }
    ]
   },
   {
    "name": "무너폰3",
-   "count": 21,
+   "count": 25,
    "items": [
+    {
+     "title": "아이 첫 폰 고민 덜었다…LG유플러스 'U+키즈폰 무너폰3' 출시",
+     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89634",
+     "t": "2026-12-22T09:26:00+09:00",
+     "by": "pointe.co.kr"
+    },
+    {
+     "title": "LGU+, AI가 유해사진 찾는 ‘무너폰3’ 출시",
+     "link": "https://zdnet.co.kr/view/?no=20261222092500",
+     "t": "2026-12-22T09:25:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "LG유플러스, AI 안전관리·학습 기능 강화한 키즈폰 '무너폰3' 출시",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94234",
+     "t": "2026-12-22T09:20:00+09:00",
+     "by": "worktoday.co.kr"
+    },
+    {
+     "title": "LGU+, AI 안심 기능 담은 어린이용 무너폰3 출시",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612220036",
+     "t": "2026-12-22T09:20:00+09:00",
+     "by": "sentv.co.kr"
+    },
     {
      "title": "LG유플러스, 자녀 첫 스마트폰에 AI 관리 기능…'무너폰3' 출시",
      "link": "http://www.kdfnews.com/news/articleView.html?idxno=192608",
      "t": "2026-12-22T09:14:00+09:00",
      "by": "kdfnews.com"
-    },
-    {
-     "title": "LGU+, 키즈폰 '무너폰3' 23일 출시 …출고가 약 35만 원",
-     "link": "https://www.itdaily.kr/news/articleView.html?idxno=243842",
-     "t": "2026-12-22T09:12:00+09:00",
-     "by": "itdaily.kr"
-    },
-    {
-     "title": "LG유플러스, 키즈폰 ‘무너폰3’ 출시",
-     "link": "https://www.lawissue.co.kr/view.php?ud=2026122208445927709817d053b9_12",
-     "t": "2026-12-22T09:12:00+09:00",
-     "by": "lawissue.co.kr"
-    },
-    {
-     "title": "홍범식의 LG유플러스, AI 안심 기능 탑재한 '무너폰3' 출시",
-     "link": "http://www.paxetv.com/news/articleView.html?idxno=290016",
-     "t": "2026-12-22T09:12:00+09:00",
-     "by": "paxetv.com"
-    },
-    {
-     "title": "LG유플러스, 키즈폰 '무너폰3' 출시 …AI 안심∙교육 콘텐츠 제공",
-     "link": "https://www.it-b.co.kr/news/articleView.html?idxno=91231",
-     "t": "2026-12-22T09:12:00+09:00",
-     "by": "it-b.co.kr"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 25,
+   "count": 24,
    "items": [
+    {
+     "title": "업스테이지, 외부 해킹 에 고객 정보 노출…신용카드 끝 네 자리도 조회",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572737",
+     "t": "2026-12-22T09:22:00+09:00",
+     "by": "joongangenews.com"
+    },
+    {
+     "title": "업스테이지 개발자 포털 해킹 … 개인정보 및 일부 카드번호 유출",
+     "link": "https://www.news1.kr/it-science/internet-platform/6394641",
+     "t": "2026-12-22T09:21:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "업스테이지 해킹 에 일부 고객 정보 유출 …\"민감 정보 는 없어\"",
+     "link": "https://www.yna.co.kr/view/AKR20261222040700017?input=1195m",
+     "t": "2026-12-22T09:18:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "현대차증권도 해킹 피해…1.9만명 개인정보 유출",
      "link": "https://theviewers.co.kr/View.aspx?No=4369110",
      "t": "2026-12-22T08:58:00+09:00",
      "by": "theviewers.co.kr"
-    },
-    {
-     "title": "\"해킹 실패하자 다른 경로 탐색\"…공격 악용되는 'AI 에이전트'",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02555126645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-22T08:00:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "[단독]' 개인정보 유출 ' 경희대 \"첨단 AI 해킹 추정\"…총학, 법적 대응 추...",
-     "link": "https://www.news1.kr/society/incident-accident/6394214",
-     "t": "2026-12-22T07:52:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "한수원 해킹 …임직원 만 7천 명 개인정보 유출",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744877&ref=A",
-     "t": "2026-12-22T07:47:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "[핀테크핫이슈] 금융권 해킹 어디까지 번지나…전자금융업 규제 강화",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724268",
-     "t": "2026-12-22T07:30:00+09:00",
-     "by": "digitaltoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "김정 핵무력",
-   "count": 12,
-   "items": [
-    {
-     "title": "김정은 \"핵무력 강화노선 철저 관철\"…대남·대미 메시지는 생략",
-     "link": "https://www.hg-times.com/news/articleView.html?idxno=308068",
-     "t": "2026-12-22T08:54:00+09:00",
-     "by": "hg-times.com"
-    },
-    {
-     "title": "김정은 “핵무력 강화노선 견지할 것…핵태세 강화 추가 조치도 취해”",
-     "link": "https://www.hani.co.kr/arti/politics/defense/1293069.html",
-     "t": "2026-12-22T08:24:00+09:00",
-     "by": "hani.co.kr"
-    },
-    {
-     "title": "北 전원회의 마무리…김정은 \"핵무력 강화 노선 견지\"",
-     "link": "https://news.tf.co.kr/read/ptoday/2403998.htm",
-     "t": "2026-12-22T08:20:00+09:00",
-     "by": "tf.co.kr"
-    },
-    {
-     "title": "北김정은 “핵무력 강화노선 견지하고 관철…일방적 현상변경시도 용납...",
-     "link": "https://www.kukinews.com/article/view/kuk202612220012?mtm_campaign=naver",
-     "t": "2026-12-22T08:02:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "김정은 \"핵무력 강화 노선 견지\"…북 전원회의 마무리",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1325001&inflow=N",
-     "t": "2026-12-22T07:40:00+09:00",
-     "by": "newstomato.com"
-    }
-   ]
-  },
-  {
-   "name": "에이전트",
-   "count": 19,
-   "items": [
-    {
-     "title": "웹케시, AI 경리 에이전트 '경리365' 첫선…체험단 운영",
-     "link": "http://www.paxetv.com/news/articleView.html?idxno=290013",
-     "t": "2026-12-22T09:06:00+09:00",
-     "by": "paxetv.com"
-    },
-    {
-     "title": "제논, 제나 연계 퍼스널 AI 에이전트 공개…내년 2월 출시 목표",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612220859386747204ead0791_12",
-     "t": "2026-12-22T09:02:00+09:00",
-     "by": "lawissue.co.kr"
-    },
-    {
-     "title": "유라클, 'AI 에이전트 보안 신제품 2종' 내년 1월 출시…금융·공공시장...",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=760195",
-     "t": "2026-12-22T09:02:00+09:00",
-     "by": "newsprime.co.kr"
-    },
-    {
-     "title": "[중국 비즈니스 트렌드&동향] 매출 1조 위안 앞둔 화웨이, 에이전트 플랫...",
-     "link": "https://platum.kr/archives/301683",
-     "t": "2026-12-22T08:06:00+09:00",
-     "by": "platum.kr"
     },
     {
      "title": "\"해킹 실패하자 다른 경로 탐색\"…공격 악용되는 'AI 에이전트'",

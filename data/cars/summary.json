@@ -1,19 +1,9 @@
 {
- "updated": "2026-12-22T09:08:35.024960+09:00",
+ "updated": "2026-12-22T09:25:45.080024+09:00",
  "hot": [
   {
-   "name": "사이버트럭",
-   "count": 20,
-   "prev": 0,
-   "rise": -17,
-   "moto": false,
-   "why": [
-    "중고차 시세"
-   ]
-  },
-  {
    "name": "PV5",
-   "count": 19,
+   "count": 24,
    "prev": 1,
    "rise": -8,
    "moto": false,
@@ -22,10 +12,20 @@
    ]
   },
   {
+   "name": "사이버트럭",
+   "count": 20,
+   "prev": 0,
+   "rise": 25,
+   "moto": false,
+   "why": [
+    "중고차 시세"
+   ]
+  },
+  {
    "name": "GV90",
    "count": 10,
    "prev": 0,
-   "rise": -37,
+   "rise": 57,
    "moto": false,
    "why": []
   },
@@ -33,15 +33,15 @@
    "name": "스포티지",
    "count": 8,
    "prev": 0,
-   "rise": -37,
+   "rise": -5,
    "moto": false,
    "why": []
   },
   {
    "name": "싼타페",
-   "count": 7,
-   "prev": 43,
-   "rise": -37,
+   "count": 6,
+   "prev": 44,
+   "rise": -9,
    "moto": false,
    "why": [
     "판매 1위"
@@ -51,7 +51,7 @@
    "name": "모델 Y",
    "count": 5,
    "prev": 2,
-   "rise": -44,
+   "rise": -10,
    "moto": false,
    "why": [
     "판매 1위"
@@ -61,7 +61,7 @@
    "name": "G80",
    "count": 3,
    "prev": 4,
-   "rise": -37,
+   "rise": -5,
    "moto": false,
    "why": [
     "출시"
@@ -71,7 +71,7 @@
    "name": "G90",
    "count": 3,
    "prev": 0,
-   "rise": -53,
+   "rise": -21,
    "moto": false,
    "why": [
     "출시"
@@ -81,7 +81,7 @@
    "name": "쏘렌토",
    "count": 3,
    "prev": 2,
-   "rise": -36,
+   "rise": -4,
    "moto": false,
    "why": []
   },
@@ -89,7 +89,7 @@
    "name": "셀토스",
    "count": 2,
    "prev": 11,
-   "rise": -38,
+   "rise": -7,
    "moto": false,
    "why": []
   }
@@ -131,8 +131,8 @@
    "name": "PV5",
    "status": "out",
    "date": "2026-12-22",
-   "title": "기아, 적재 공간 키운 'PV5 카고 하이루프' 출시 …PBV 라인업 11종",
-   "link": "https://www.ajunews.com/view/20261222090323886",
+   "title": "차 안에서도 허리 펴고 작업… 기아 ‘PV5 하이루프’ 출시",
+   "link": "https://biz.chosun.com/industry/car/2026/12/22/NMINMOQPNZDMLDK6A7HGDEQUS4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
    "moto": false
   }
  ]

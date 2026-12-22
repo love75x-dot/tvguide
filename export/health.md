@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-22 09:08 (한국 시간)
+갱신: 2026-12-22 09:25 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 41건) · 많이 다룬 방향: 먹는 법, 부작용
+- **혈당** (질환·증상, 기사 42건) · 많이 다룬 방향: 먹는 법, 부작용
 - **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 에 좋은
 - **독감** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은
 - **고혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용
@@ -18,6 +18,17 @@
 - **위암** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
 
 ## 최근 24시간 건강 소식
+- 정부, 팬데믹 대비 백신·치료제 국산화 추진…AI로 개발기간 단축 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=157920
+- 귀뚜라미그룹, 글로벌 위생 분야 진출... '혁신형 화장실' 연구 착수 (gasnews.com) https://www.gasnews.com/news/articleView.html?idxno=128315
+- 대원제약, 생명연과 맞손⋯체지방 감소·혈당 조절 균주 기술 도입 (viva100.com) https://www.viva100.com/article/20261222500207
+- 건강한 식습관으로 '영아 산통' 줄인다 (whosaeng.com) http://www.whosaeng.com/176388
+- 경산시, AI 활용 맞춤형 건강관리 사업 추진…참여자 200명 모집 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=734878
+- [반려동물 건강 이야기] 하얀 각질·가려움증... 겨울철 강아지 피부건조... (k-health.com) https://www.k-health.com/news/articleView.html?idxno=102999
+- 심한 발목 변형도 인공관절 치료 가능성 확인 (kmedinfo.co.kr) http://www.kmedinfo.co.kr/news/articleView.html?idxno=99671
+- 사회적 고립·정신질환 등 겹치면 수술 후 합병증 발생 가능성 최대 80%... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633023
+- 일반 식품인데 ‘ 영양제 ’로 판매…식약처, 부당광고·불법유통 334건 적... (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744977&ref=A
+- 심플랫폼, 기업용 AI 게이트웨이 자체 개발…"내부 데이터 유출 위험 낮... (paxetv.com) http://www.paxetv.com/news/articleView.html?idxno=290020
+- "65세부터 체력 꺾인다"… 노년기 운동, 젊을 때처럼 하면 안 되는 이유... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71740
 - 술 대신 단백질 음료, 선물은 비타민…美 크리스마스 분위기 달라졌다 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261222090348
 - 부천시, 2027년부터 고혈압·당뇨병 지원체계 전면 개편…의료비 지원 ... (viva100.com) https://www.viva100.com/article/20261222500108
 - 안산시, 중국 메르스 확진에 해외여행객 감염 예방 수칙 준수 당부 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2033819
@@ -37,14 +48,3 @@
 - 해외직구 영양제 무턱대고 샀다간…식약처, 위해식품 판매 게시물 165건... (kizmom.com) https://www.kizmom.com/news/articleView.html?idxno=114812
 - 약 여러 종 먹어도 혈압 이 잘 안 내려간다면?⋯美, 호르몬 생성 억제 신... (kormedi.com) https://kormedi.com/?p=2928917
 - 몸속 독소 빼준다는 '디톡스 다이어트 '…과학적 근거 부족 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633008
-- [ 건강 포커스] "영유아 뇌 반응서 중증 자폐 위험 조기 식별 단서 찾았다... (yna.co.kr) https://www.yna.co.kr/view/AKR20261221172400009?input=1195m
-- "비염 예방·집중력 향상"…온라인 식품 부당광고 무더기 적발 (news1.kr) https://www.news1.kr/bio/general/6394557
-- 겨울철 건조한 환경, 사마귀 등 바이러스성 피부 질환 재발 주의 (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=20261221094824972937600e7ec7_23
-- 치매 위험 낮추는 식사법 있다 ‘폴리페놀’ 주목하라 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/21/2026122101081.html
-- 백신·치료제 국산화에서 신속개발·상용화로 정책 전환 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81920
-- 제천소방서, 겨울철 한랭 질환 ·시설 동파 예방 당부 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5097832
-- 젊은 유방암 환자, 파트너 유무 따라 성 건강 고민 달라 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632999
-- 외상후스트레스장애 생기면 신체 노화도 빨라진다 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632994
-- 신경내분비종양, 방사성의약품 치료 후 진행해도 표적 대부분 남아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632990
-- 케이크 한 조각, 뱅쇼 한 잔…' 건강 '까지 챙기는 크리스마스 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103014
-- HK이노엔 케이캡, 위장관 출혈 예방 임상 3364명 등록 완료 (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=71033

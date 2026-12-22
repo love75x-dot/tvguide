@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:08:35.024960+09:00",
+ "updated": "2026-12-22T09:25:45.080024+09:00",
  "topics": [
   {
    "name": "김장",
@@ -9,6 +9,12 @@
     "추천"
    ],
    "items": [
+    {
+     "title": "㈜송도에스이·인천YMCA, 북한이탈주민과 김장 나눔 봉사",
+     "link": "https://www.incheontoday.com/news/articleView.html?idxno=328134",
+     "t": "2026-12-22T09:22:00+09:00",
+     "by": "incheontoday.com"
+    },
     {
      "title": "[헐크 이만수의 힘] \"앞으로 몇 번이나 더 김장 을 담글 수 있을까요\"…...",
      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029462",
@@ -32,12 +38,6 @@
      "link": "http://www.fsnews.co.kr/news/articleView.html?idxno=62992",
      "t": "2026-12-21T23:16:00+09:00",
      "by": "fsnews.co.kr"
-    },
-    {
-     "title": "창원 동읍농협, 사랑의 김장 나눔 실천",
-     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=601417",
-     "t": "2026-12-21T22:18:00+09:00",
-     "by": "gnmaeil.com"
     }
    ]
   },
@@ -396,6 +396,32 @@
    ]
   },
   {
+   "name": "인테리어",
+   "kind": "인테리어·가구",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "올 크리스마스·연말 인테리어 특별 공간, ‘LX Z:IN 플래그십’",
+     "link": "https://www.g-enews.com/view.php?ud=202612220922562159a96f092d0c_1",
+     "t": "2026-12-22T09:26:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "이동휘, 싱글 하우스 공개…반려묘 위한 세심한 인테리어 눈길",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468266",
+     "t": "2026-12-21T11:06:00+09:00",
+     "by": "queen.co.kr"
+    },
+    {
+     "title": "연말 인테리어 도 합리적으로 ‘작게, 오래’…트리 장식에 지갑 안 연다",
+     "link": "https://www.khan.co.kr/article/202612191000001",
+     "t": "2026-12-19T10:00:00+09:00",
+     "by": "khan.co.kr"
+    }
+   ]
+  },
+  {
    "name": "정리",
    "kind": "정리·수납",
    "count": 3,
@@ -489,26 +515,6 @@
      "link": "https://www.wikitree.co.kr/articles/1183839",
      "t": "2026-12-19T17:00:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "인테리어",
-   "kind": "인테리어·가구",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "이동휘, 싱글 하우스 공개…반려묘 위한 세심한 인테리어 눈길",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468266",
-     "t": "2026-12-21T11:06:00+09:00",
-     "by": "queen.co.kr"
-    },
-    {
-     "title": "연말 인테리어 도 합리적으로 ‘작게, 오래’…트리 장식에 지갑 안 연다",
-     "link": "https://www.khan.co.kr/article/202612191000001",
-     "t": "2026-12-19T10:00:00+09:00",
-     "by": "khan.co.kr"
     }
    ]
   },

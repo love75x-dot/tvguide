@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T17:11:03.471308+09:00",
+ "updated": "2026-12-22T18:08:45.338881+09:00",
  "car": [
   {
    "name": "카고 하이루프",
-   "count": 24,
+   "count": 23,
    "items": [
     {
      "title": "[오토 뉴스브리핑] 기아 , ‘더 기아 PV5 카고 하이루프’ 계약 개시",
@@ -30,17 +30,35 @@
      "by": "enewstoday.co.kr"
     },
     {
-     "title": "“허리 안 굽히고 짐 실을 수 있네” 기아 , PV5 카고 하이루프 출시",
-     "link": "https://www.mk.co.kr/article/12240354",
-     "t": "2026-12-22T15:25:00+09:00",
-     "by": "mk.co.kr"
+     "title": "기아 , PV5 카고 하이루프 계약 개시…4790만원",
+     "link": "https://www.sportschosun.com/life/2026-12-22/202612220100126800009536",
+     "t": "2026-12-22T15:32:00+09:00",
+     "by": "sportschosun.com"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 32,
+   "count": 33,
    "items": [
+    {
+     "title": "EU, 車 부품도 '역내 생산' 압박… 현대차·기아, 공급망 시험대",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261223010009401",
+     "t": "2026-12-22T17:58:00+09:00",
+     "by": "asiatoday.co.kr"
+    },
+    {
+     "title": "관세 격변기, 다시 그리는 자동차 생산지도[현대차, 세계공장의 변신 ①...",
+     "link": "https://news.mtn.co.kr/article/2026122216023211963",
+     "t": "2026-12-22T17:42:00+09:00",
+     "by": "mtn.co.kr"
+    },
+    {
+     "title": "현대차 울산공장 물류타워 외벽, 미디어아트 공간으로 바뀐다",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207956",
+     "t": "2026-12-22T17:24:00+09:00",
+     "by": "livebiz.today"
+    },
     {
      "title": "현대차 울산공장, 물류타워 외벽에 미디어파사드 구축",
      "link": "https://www.yna.co.kr/view/AKR20261222055600057?input=1195m",
@@ -52,67 +70,25 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=04933126645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-22T17:00:00+09:00",
      "by": "edaily.co.kr"
-    },
-    {
-     "title": "현대차 , 유럽 판매 20% 급감…기아는 10% 늘며 '희비'",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70049",
-     "t": "2026-12-22T16:54:00+09:00",
-     "by": "newsroad.co.kr"
-    },
-    {
-     "title": "현대차·기아 달구는 휴머노이드 열풍…로봇 수혜주도 '꿈틀'",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516847",
-     "t": "2026-12-22T16:50:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "현대차 11월 유럽 판매 19.9%↓, 기아 9.9%↑…희비 엇갈려",
-     "link": "https://www.news1.kr/industry/auto-industry/6395472",
-     "t": "2026-12-22T16:33:00+09:00",
-     "by": "news1.kr"
-    }
-   ]
-  },
-  {
-   "name": "SK온 현대글로비스",
-   "count": 14,
-   "items": [
-    {
-     "title": "SK온, 현대글로비스와 북미 배터리 물류 협력…ESS 사업 경쟁력 강화",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145144",
-     "t": "2026-12-22T16:04:00+09:00",
-     "by": "popcornnews.net"
-    },
-    {
-     "title": "ESS로 북미 공략 넓히는 SK온, 현대글로비스와 '맞손'",
-     "link": "https://www.economytalk.kr/news/articleView.html?idxno=426044",
-     "t": "2026-12-22T16:00:00+09:00",
-     "by": "economytalk.kr"
-    },
-    {
-     "title": "SK온·현대글로비스, 북미 ESS 물류 MOU",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/49882",
-     "t": "2026-12-22T14:38:00+09:00",
-     "by": "newstopkorea.com"
-    },
-    {
-     "title": "SK온, 현대글로비스와 美 ESS 공급망 구축… 현지 시장 공략 속도",
-     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46641",
-     "t": "2026-12-22T14:28:00+09:00",
-     "by": "s-journal.co.kr"
-    },
-    {
-     "title": "SK온-현대글로비스, 북미 ESS· 전기차 배터리 물류 사업 '맞손'",
-     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411596",
-     "t": "2026-12-22T14:20:00+09:00",
-     "by": "epnc.co.kr"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 22,
+   "count": 23,
    "items": [
+    {
+     "title": "[기자24시] 中 자율주행 질주, 韓은 이제 시동",
+     "link": "https://www.mk.co.kr/article/12240530",
+     "t": "2026-12-22T17:24:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "운전을 모방하는 AI에서 미래를 예측하는 AI로… 자율주행 , 월드모델과 ...",
+     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43360",
+     "t": "2026-12-22T17:14:00+09:00",
+     "by": "aitimes.kr"
+    },
     {
      "title": "中지리, 韓서 'GEEHEV' 상표출원…전기·하이브리드부터 자율주행 車까지...",
      "link": "https://www.newsis.com/view/NISX20261221_0003917251",
@@ -130,25 +106,31 @@
      "link": "http://news.lghellovision.net/news/articleView.html?idxno=567036",
      "t": "2026-12-22T16:32:00+09:00",
      "by": "lghellovision.net"
-    },
-    {
-     "title": "''수원대 컴퓨터학부, 2026 제3회 수원대 자율주행 경진대회 개최''",
-     "link": "https://www.veritas-a.com/news/articleView.html?idxno=644518",
-     "t": "2026-12-22T16:18:00+09:00",
-     "by": "veritas-a.com"
-    },
-    {
-     "title": "레고랜드~강원대 무료 자율주행 버스···내년 1월 4일 달린다",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2507393",
-     "t": "2026-12-22T16:16:00+09:00",
-     "by": "enewstoday.co.kr"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 26,
+   "count": 24,
    "items": [
+    {
+     "title": "[최기자 시승기] \"평일엔 전기차, 주말엔 1,000km 여행\"...127년 뷰익의 ...",
+     "link": "https://www.g-enews.com/view.php?ud=20261222172247577431a5c2dd38_1",
+     "t": "2026-12-22T18:06:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "렉서스, 전기차 가격 경쟁력 강화…3년 후 잔존가치 최대 60% 보장",
+     "link": "https://www.ajunews.com/view/20261222091044930",
+     "t": "2026-12-22T18:00:00+09:00",
+     "by": "ajunews.com"
+    },
+    {
+     "title": "EU·英, 전기차 10% 상호관세 연기",
+     "link": "https://www.mk.co.kr/article/12240526",
+     "t": "2026-12-22T17:21:00+09:00",
+     "by": "mk.co.kr"
+    },
     {
      "title": "[시승기] 뷰익 첫타자, PHEV 엘렉트라 E7…전기차 승차감에 주행거리 넉...",
      "link": "https://www.yna.co.kr/view/AKR20261222143900003?input=1195m",
@@ -160,31 +142,25 @@
      "link": "https://www.g-enews.com/view.php?ud=202612221504247409112616b072_1",
      "t": "2026-12-22T17:00:00+09:00",
      "by": "g-enews.com"
-    },
-    {
-     "title": "하이브리드도 제쳤다…유럽서 전기차 첫 월간 판매 1위",
-     "link": "https://www.chosun.com/economy/auto/2026/12/22/QP7UN2LVYJFDJDMHKB2KFDPDSQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-22T16:48:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "글로벌 신차 4대 중 1대가 전기차 …사상 첫 점유율 25% 돌파",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724545",
-     "t": "2026-12-22T16:06:00+09:00",
-     "by": "digitaltoday.co.kr"
-    },
-    {
-     "title": "콘티넨탈타이어, 폭스바겐 'ID. 크로스'에 OE 공급·소형 전기차 적용 확...",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891627",
-     "t": "2026-12-22T16:04:00+09:00",
-     "by": "getnews.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 25,
+   "count": 24,
    "items": [
+    {
+     "title": "호남권 반도체 국가산단 7월 지정…미래기술에는 4조 푼다 [2027 경제정책...",
+     "link": "https://www.fnnews.com/news/202612221808577293",
+     "t": "2026-12-22T18:09:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "'피지컬 AI 반도체 솔루션' 랜서세미컨덕터, 스타트업 분야 '기업대상'",
+     "link": "https://www.mt.co.kr/industry/2026/12/22/2026122217063849133",
+     "t": "2026-12-22T17:13:00+09:00",
+     "by": "mt.co.kr"
+    },
     {
      "title": "[2027 경제정책] 반도체·IT·조선·자동차·항공, 업종별로 무엇이 달라...",
      "link": "https://www.inthenews.co.kr/news/article.html?no=96277",
@@ -202,18 +178,42 @@
      "link": "https://www.mt.co.kr/industry/2026/12/22/2026122210572067199",
      "t": "2026-12-22T16:00:00+09:00",
      "by": "mt.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "SK온 현대글로비스",
+   "count": 12,
+   "items": [
+    {
+     "title": "SK온, 현대글로비스와 '동맹' …\"북미 ESS 시장 공략 가속도\"",
+     "link": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308436",
+     "t": "2026-12-22T18:02:00+09:00",
+     "by": "greenpostkorea.co.kr"
     },
     {
-     "title": "\"수소차부터 반도체까지\"…경총, 산업현장 '낡은 규제' 개선 성과",
-     "link": "https://www.newsis.com/view/NISX20261222_0003918660",
+     "title": "SK온, 현대글로비스와 손잡고 美 ESS 사업 경쟁력 강화",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=92061",
+     "t": "2026-12-22T17:42:00+09:00",
+     "by": "industrynews.co.kr"
+    },
+    {
+     "title": "SK온, 현대글로비스와 북미 배터리 물류 협력…ESS 사업 경쟁력 강화",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145144",
+     "t": "2026-12-22T16:04:00+09:00",
+     "by": "popcornnews.net"
+    },
+    {
+     "title": "ESS로 북미 공략 넓히는 SK온, 현대글로비스와 '맞손'",
+     "link": "https://www.economytalk.kr/news/articleView.html?idxno=426044",
      "t": "2026-12-22T16:00:00+09:00",
-     "by": "newsis.com"
+     "by": "economytalk.kr"
     },
     {
-     "title": "정부, 내년 경제성장률 3.9%…반도체 훈풍 내수로 잇는다",
-     "link": "https://www.newstree.kr/article/view/ntr202612220015",
-     "t": "2026-12-22T15:56:00+09:00",
-     "by": "newstree.kr"
+     "title": "SK온·현대글로비스, 북미 ESS 물류 MOU",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49882",
+     "t": "2026-12-22T14:38:00+09:00",
+     "by": "newstopkorea.com"
     }
    ]
   }

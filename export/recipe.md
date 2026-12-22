@@ -1,15 +1,18 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-22 17:11 (한국 시간)
+갱신: 2026-12-22 18:08 (한국 시간)
 ## 지금 뜨는 요리
 - **대파소고기덮밥** (알토란)
-- **고추장석쇠구이** (알토란)
 - **파닭소스**
+- **고추장석쇠구이** (알토란)
 - **고추장돼지구이** (알토란)
 - **부대찌개**
 - **쪽파라면**
 - **재도전** (흑백요리사)
 
 ## 최근 방송·유튜브 레시피 기사
+- “‘흑백 요리 사3’ 제일 문제는 심사위원 2人” 이연복 여경래 나오는데... (newsen.com) https://www.newsen.com/news_view.php?uid=202612221739056710
+- “안성탕면에 이것 넣으면 꿀맛”…대만서 난리난 레시피 [식탐] (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10976813?ref=naver
+- 네네치킨, ‘오리엔탈 파닭소스’ 활용 레시피 콘텐츠 공개 (idsn.co.kr) https://idsn.co.kr/news/view/1065600810985387
 - 정지선, 계급장 떼고 흑수저로…'흑백 요리 사3' 재도전 (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-22/202612220100128430009641
 - 흑백 요리 사 시즌3 공식 예고편 공개 됐다... 40개 식당·160명 요리 사들의... (insight.co.kr) https://www.insight.co.kr/news/587083
 - 네네치킨 오리엔탈 파닭소스 레시피 이벤트 진행 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217067

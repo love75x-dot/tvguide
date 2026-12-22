@@ -1,46 +1,45 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-22 17:11 (한국 시간)
+갱신: 2026-12-22 18:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 38곳)
-   - 올해 창원 10대 뉴스 1위는 '핵심 철도 3개 사업 국가계획안 반영' http://www.enewstoday.co.kr/news/articleView.html?idxno=2507418
-   - 대구경북 광역 교통망 대전환…7조원 규모 도로· 철도 확충 https://www.kbmaeil.com/article/20261222500723
-   - 전국 광역 교통 178개 사업에 149兆 투입…지방권 투자·사업 수↑ https://www.bizwork.co.kr/news/articleView.html?idxno=422039
-2. **부동산 호재** (언론사 24곳)
-   - 성북구 '미아리텍사스' 17년 만에 재개발 착공…47층·2200세대 복합단지... https://www.job-post.co.kr/news/articleView.html?idxno=247220
-   - ﻿대구 궁전맨션 재건축 , 내년 3월 시공사 선정 앞두고 서울 H사 '사전 ... https://www.eroun.net/news/articleView.html?idxno=100087
-   - 평촌·산본 정비 물량 7배 확대… 재건축 '탄력' https://news.skbroadband.com/news/articleView.html?idxno=246745
-3. **정책브리핑** (언론사 3곳)
+1. **도로·교통·철도 호재** (언론사 50곳)
+   - 대도시권 대중교통 시간 단축한다··· 광역 교통망에 149조원 투자 https://www.koscaj.com/news/articleView.html?idxno=328171
+   - 담양군, 821억원 규모 기본소득 사업 추진… 광역 도로망 확충·국비 확보 https://www.betanews.net/article/view/beta202612220073
+   - 청주 동남-세종 BRT, 간선급행버스 신설 반영 http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261222&SEQUENCE=0122
+2. **부동산 호재** (언론사 21곳)
+   - 창원시, 마산 해양 신도시 개발 밑그림 새로 그린다 http://www.gndomin.com/news/articleView.html?idxno=502121
+   - [말말말] 한대희 군포시장 "산본신도시 정비 물량 확대...이제 중요한 것... https://www.kmaeil.com/news/articleView.html?idxno=663150
+   - 창원시, 마산해양 신도시 개발 새 판 짠다…내달 타당성 용역 착수 https://www.cnbnews.com/news/articleView.html?idxno=1029971
+3. **정책브리핑** (언론사 2곳)
    - [보도자료] 한성숙 국무총리 주재 규제합리화위원회 제3차 전체회의 겸 민관합동 전략회의 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795001&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
-   - 내년 일자리·훈련기회 239만 명+α…공공일자리 150만 명으로 확대 https://www.korea.kr/news/policyNewsView.do?newsId=148978474&call_from=naver_news
    - 내년 농식품 바우처 지원금 평균 25% 증액…18만 가구 지원 https://www.korea.kr/news/policyNewsView.do?newsId=148978417&call_from=naver_news
-4. **월급·생활 속 경제** (언론사 32곳)
-   - 내년부터 농업인 공익 수당 50만원 지급 http://www.gocj.net/news/articleView.html?idxno=155695
-   - MTA·항만청‘고액 연봉 잔치’도마 https://www.koreatimes.com/article/11636320?utm_source=naver
-   - 연말정산 전, 연금계좌 세액공제 다시 보기 http://www.jndn.com/article.php?aid=1797926086445419130
-5. **코스피** (언론사 48곳)
-   - 코스피 , 미 반도체 수출통제 강화에 2.2% 하락 https://www.koreareport.co.kr/news/articleView.html?idxno=56310
-   - '100분 토론' 2027년 한국 증시 전망 짚는다… 코스피 반등 가능성은? http://enews.imbc.com/News/RetrieveNewsInfo/529001
-   - [증시 오늘] 반도체주 급락… 코스피 2.2% 내려 5170선 https://www.bigtanews.co.kr/article/view/big202612220021
-6. **일산대교 통행료** (언론사 11곳)
-   - ‘일산대교 통행료 더 낮출까’…국비 5억 들여 ‘무료화·매입’ 검토 https://www.seoul.co.kr/news/publicnews/2026/12/22/20261222500230?wlog_tag3=naver
-   - 일산대교 통행료 인하 논의 본격화…국토부·경기도· 국민연금 협의체 ... https://biz.sbs.co.kr/article_hub/20000354445?division=NAVER
-   - 일산대교 통행료 부담 낮춘다…매입·대납 등 내년 말까지 방안 검토 https://www.news1.kr/realestate/general/6395474
-7. **외국인** (언론사 20곳)
-   - [KDF 시황] 코스피 , 미 반도체 규제법 여파에 2%대 하락… 외국인 13거래... http://www.kdfnews.com/news/articleView.html?idxno=192657
-   - [마감시황] 코스피 , 대중 반도체 수출규제 여파에 2.21% 하락…외국인·... https://www.hanyangeconomy.com/news/articleView.html?idxno=80278
-   - '18만전자·120만닉스' 무너졌다…외국인 1조 매도에 코스피 5100선 후퇴... https://www.fnnews.com/news/202612221634564611
-8. **성장** (언론사 16곳)
-   - [2026 결산] 숫자는 커졌고 판은 바뀌었다…K-바이오, '양적 성장' 넘어... https://www.biotimes.co.kr/news/articleView.html?idxno=37177
-   - 올해 성장률 3.8%로 올렸지만 취업자 전망은 하향…"성장 온기 고용으로... https://news.tvchosun.com/site/data/html_dir/2026/12/22/2026122290242.html
-   - 중소기업계, 2027년 경제정책방향 환영…"위기 대응·성장 기반 강화 기... https://www.news1.kr/industry/sb-founded/6395530
-9. **한화생명** (언론사 12곳)
-   - 한화생명, 국군 장병 금융사기 예방·자산관리 교육 지원 https://www.g-enews.com/view.php?ud=202612221618475571cd0bfacc1c_1
-   - 한화생명, 군 장병 경제교육 콘텐츠 제작 나서 http://www.srtimes.kr/news/articleView.html?idxno=221086
-   - 한화생명, 군 장병 금융사기 예방 돕는다…경제 콘텐츠 제작 협약 http://www.ftoday.co.kr/news/articleView.html?idxno=372653
-10. **철도** (언론사 14곳)
-   - 올해 창원 10대 뉴스 1위는 '핵심 철도 3개 사업 국가계획안 반영' http://www.enewstoday.co.kr/news/articleView.html?idxno=2507418
-   - 대구경북 광역 교통망 대전환…7조원 규모 도로· 철도 확충 https://www.kbmaeil.com/article/20261222500723
-   - 광주역 일대 2.1㎞ 철도 지하화 확정…'16만㎡ 상부부지' AI 혁신거점으... https://www.pressian.com/pages/articles/2026122217062886087?utm_source=naver&utm_medium=search
+4. **월급·생활 속 경제** (언론사 22곳)
+   - [2027 경제정책] '중대재해 예방' 포상금 도입···건설업 임금구분 지급 ... https://www.koscaj.com/news/articleView.html?idxno=328159
+   - 노인일자리 130만개로 늘린다…청년구직 수당 은 월 65만원 지급 https://www.hankyung.com/article/2026122261801
+   - 전공의 당직 섰더니 임금 동결?…중앙보훈병원 '전문의 집단 사직' 위기 https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045720
+5. **반영** (언론사 25곳)
+   - 청주 동남-세종 BRT, 간선급행버스 신설 반영 http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261222&SEQUENCE=0122
+   - 국가 철도 공단, '주민 의견 반영' 대경선 원대역사 기본설계 완료 https://daily.hankooki.com/news/articleView.html?idxno=1438144
+   - 전남광주통합특별시 광역 교통 5개 사업 확정…2조8713억원 반영 https://www.gukjenews.com/news/articleView.html?idxno=3790043
+6. **반도체** (언론사 24곳)
+   - 반도체 호황에도 팍팍한 민생…정부, 내년 3.9% 성장 전망 https://dealsite.co.kr/articles/175151
+   - 반도체 업고 '4% 성장' 넘보지만…소비·건설투자 회복이 변수 https://www.hankyung.com/article/2026122261861
+   - 인터지스, 반도체·이차전지 맞춤 물류센터 개소… “중부권 첨단 산업... https://biz.chosun.com/industry/company/2026/12/22/SWVNYTO4XNDQRLXCAFBN6NZNCQ/?utm_source=naver&utm_medium=original&utm_campaign=biz
+7. **코스피** (언론사 23곳)
+   - 삼전닉스 휘청… 코스피 5100선 '도돌이표' https://biz.sbs.co.kr/article_hub/20000354462?division=NAVER
+   - 원·달러 환율, 코스피 급락에 반등해 1339.3원 마감...6.9원↑ https://www.betanews.net/article/view/beta202612220104
+   - '반토막 코스피 ' 싸도 안 산다는 외국인…내년 반도체 이익 '의심' https://www.news1.kr/finance/general-stock/6395568
+8. **철도** (언론사 19곳)
+   - 국가 철도 공단, '주민 의견 반영' 대경선 원대역사 기본설계 완료 https://daily.hankooki.com/news/articleView.html?idxno=1438144
+   - 철도 ·고속도로·국지도 뚫린 화순 ‘국가계획 3관왕’ 달성…호남 내륙... https://www.kmib.co.kr/article/20261222501822
+   - 추미애, 철도 망 확충 속도 낸다…29일 국가 철도 망 도민설명회 http://www.beyondpost.co.kr/view.php?ud=2026122217401182894c878f8fa1_30
+9. **투자** (언론사 17곳)
+   - 대도시권 대중교통 시간 단축한다··· 광역 교통망에 149조원 투자 https://www.koscaj.com/news/articleView.html?idxno=328171
+   - CJ대한통운, AI·로봇에 투자…매출 15조 도전 http://www.4th.kr/news/articleView.html?idxno=2124722
+   - 한화생명, 장병 월급 관리·투자 교육 나선다…삼프로TV에도 콘텐츠 공... http://www.sisacast.kr/news/articleView.html?idxno=103529
+10. **철수 언급** (언론사 7곳)
+   - 청와대 “트럼프 ‘주한미군 철수’ 언급, 에피소드로 봐야” https://www.hani.co.kr/arti/politics/bluehouse/1293185.html
+   - 靑 "주한미군 철수 언급은 에피소드…韓美협의, 큰 흐름서 진전"(종합) https://www.yna.co.kr/view/AKR20261222146651001?input=1195m
+   - 靑 “트럼프 ‘주한미군 철수’ 언급은 에피소드…거래적 사고서 나온 ... https://www.seoul.co.kr/news/politics/2026/12/22/20261222500249?wlog_tag3=naver
 
 ## 신청 마감 임박
 - 부여군, 에너지 취약계층 난방비 부담 덜어준다 (마감 2026-12-31) http://www.gocj.net/news/articleView.html?idxno=155637
@@ -52,35 +51,36 @@
 - 전북교육청, 교육급여 바우처 방문 신청 운영 (마감 2027-02-26) https://news.skbroadband.com/news/articleView.html?idxno=246514
 - 티메프 사태의 끝나지 않은 고통…피해업체에 돌아온 상환 청구서 (마감 2027-02-26) https://www.ppss.kr/news/articleView.html?idxno=327659
 - 충남대·공주대 통합 신청 연내 못내면 1000억대 국비 날아간다 (마감 2027-02-28) https://www.cctoday.co.kr/news/articleView.html?idxno=2242657
+- 충남대·공주대 통합 신청 연내 불발시 1000억대 국비 날아간다 (마감 2027-02-28) https://www.cctoday.co.kr/news/articleView.html?idxno=2242657
 
 ## 최근 24시간 소식
-- [2027 경제정책] 서민금융 31조원 공급…약 207만명 혜택 (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=760360
-- 3대 민생 프로젝트, '언 발' 녹이기만 (newstomato.com) http://www.newstomato.com/ReadNews.aspx?no=1325102&inflow=N
-- 코스피 , 미 반도체 수출통제 강화에 2.2% 하락 (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=56310
-- '일할 기회' 239만명…'일자리의 질'은 빠졌다 (newstomato.com) http://www.newstomato.com/ReadNews.aspx?no=1325075&inflow=N
-- 올해 창원 10대 뉴스 1위는 '핵심 철도 3개 사업 국가계획안 반영' (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2507418
-- 경북도, 올해 13조 투자 유치…국립의대·원전 2기 따냈다 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=735007
-- 위험직무순직 공무원 유족연금 최대 67% 상향…조위금도↑ (lec.co.kr) http://www.lec.co.kr/news/articleView.html?idxno=753243
-- [2027 경제정책방향] 중견기업 졸업 5년 유예...소상공인, 실업 급여 수급... (ajunews.com) https://www.ajunews.com/view/20261222150649615
-- 추미애 지사 지방재정 분권 강화 제안 본격화…민주당 경기도당 '재정혁... (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=449043
-- 제주 달빛어린이병원, 야간·휴일이용부담 낮춘다 (headlinejeju.co.kr) https://www.headlinejeju.co.kr/news/articleView.html?idxno=604264
-- 2026 환경 이슈 '초광역특구법·AI센터·원전·낙동강하구 어디로...' (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4126587
-- [상가 공실의 역설] 건물주가 빈 점포를 택한 이유 (sisaweek.com) https://www.sisaweek.com/news/articleView.html?idxno=239676
-- 서울 거주자 타지역 아파트 매수 5년 만에 최다···증가분 84% 경기 집... (sisajournal-e.com) https://www.sisajournal-e.com/news/articleView.html?idxno=425951
-- 국내주식 장기투자땐 세제혜택 커진다…배당소득 분리과세 검토 (donga.com) https://www.donga.com/news/Economy/article/all/20261222/135247292/1
-- 공공기관 2차 이전 23일 발표... 전북 산업지형 변화 '분수령' (jeollailbo.com) http://www.jeollailbo.com/news/articleView.html?idxno=820633
-- 전북창조센터 빅데이터센터 통해 "'인재·창업' 두 마리 토끼 잡았다" (jeonmin.co.kr) http://www.jeonmin.co.kr/news/articleView.html?idxno=452758
-- 대구경북 광역 교통망 대전환…7조원 규모 도로· 철도 확충 (kbmaeil.com) https://www.kbmaeil.com/article/20261222500723
-- 전국 광역 교통 178개 사업에 149兆 투입…지방권 투자·사업 수↑ (bizwork.co.kr) https://www.bizwork.co.kr/news/articleView.html?idxno=422039
-- 광주역 일대 2.1㎞ 철도 지하화 확정…'16만㎡ 상부부지' AI 혁신거점으... (pressian.com) https://www.pressian.com/pages/articles/2026122217062886087?utm_source=naver&utm_medium=search
-- [보험사 풍향계] 교보생명, 청각장애 아동에 ‘희망의 오르골’ 선물 外 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261222023286883
-- 민주당 경기도당 '재정혁신 TF' 출범…지방재정 분권 4대 과제 추진 (ifm.kr) https://news.ifm.kr/news/articleView.html?idxno=488074
-- 삼성전자 4분기 실적 기대치 ‘뚝’…중국발 공급과잉 우려 커졌다 (dt.co.kr) https://www.dt.co.kr/article/12102002?ref=naver
-- 靑 "주한미군 철수 언급, 트럼프 특유의 화법…한미관계 진전" (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000096368
-- '100분 토론' 2027년 한국 증시 전망 짚는다… 코스피 반등 가능성은? (enews.imbc.com) http://enews.imbc.com/News/RetrieveNewsInfo/529001
-- ‘일산대교 통행료 더 낮출까’…국비 5억 들여 ‘무료화·매입’ 검토 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/2026/12/22/20261222500230?wlog_tag3=naver
-- 목표는 초과 달성, 효과는 미확인…'생산성' 빠진 생산적 금융 (dailian.co.kr) https://www.dailian.co.kr/news/view/1730498/?sc=Naver
-- 정부, 35조원 투입해 251만가구 주거 지원⋯"입지·품질·재정 부담이 성... (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=603192
-- 호실적에 곳간 채운 기업들…“ 금리 올라도 예금 이자로 부담 상쇄” (donga.com) https://www.donga.com/news/Economy/article/all/20261222/135246059/1
-- 금감원, 증권사 '스몰캡' 분석 독려...모험자본 공급실적 5% 가산 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065594445195129
-- 국채 금리 일제히 하락…3년물 4거래일 만에 3.5% 밑으로 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000354447?division=NAVER
+- 이재명 정부, 2027년 청년 지원 확대 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16307066
+- 삼전닉스 휘청… 코스피 5100선 '도돌이표' (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000354462?division=NAVER
+- 대도시권 대중교통 시간 단축한다··· 광역 교통망에 149조원 투자 (koscaj.com) https://www.koscaj.com/news/articleView.html?idxno=328171
+- 청주 동남-세종 BRT, 간선급행버스 신설 반영 (mbccb.co.kr) http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261222&SEQUENCE=0122
+- 담양군, 821억원 규모 기본소득 사업 추진… 광역 도로망 확충·국비 확보 (betanews.net) https://www.betanews.net/article/view/beta202612220073
+- 부천시, 내년 예산 2조7천242억원 확정…사회복지에만 1조3천238억원 (kyeonggi.com) https://www.kyeonggi.com/article/20261222580454
+- 군포시의회, 출범 6개월간 의안 179건 처리… 의원 발의 조례 54건 (siminilbo.co.kr) https://www.siminilbo.co.kr/news/newsview.php?ncode=1160270096236048
+- 부담 커진 실손보험료…"갈아타지 않고도 줄인다" (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=760381
+- 현대건설, 임직원 사랑나눔기금 2.2억 원 기부 (sedaily.com) https://www.sedaily.com/article/20129930?ref=naver
+- 내년 공적주택 22만가구 공급… 중산층에 '최대 20년' 임대 [2027 경제정... (fnnews.com) https://www.fnnews.com/news/202612221807376076
+- 경남대 소년소녀가정후원회, 창원지역 저소득 청소년에 성금 전달 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1029976
+- [2027 경제정책] '중대재해 예방' 포상금 도입···건설업 임금구분지급... (koscaj.com) https://www.koscaj.com/news/articleView.html?idxno=328159
+- 저신용자 '月 1만원 갚는 대출' 나온다 (hankyung.com) https://www.hankyung.com/article/2026122261831
+- 윤상현 “6조원대 손실 부른 레버리지 ETF…도입 책임자 문책해야” (dt.co.kr) https://www.dt.co.kr/article/12102031?ref=naver
+- [기획특집] 경제는 성장하는데 국민의 살림살이는 왜 나아지지 않는가 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=328133
+- 대동 회생절차 신청에 진주 협력업체 피해 확산 우려 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502238
+- 다시 늘어난 코스닥 빚투… 로봇주 사고 보안주 팔았다 (fnnews.com) https://www.fnnews.com/news/202612221806264353
+- 2026 창원 10대 뉴스…숙원사업 진전, 현안 해결 빛났다 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502140
+- 창녕군, 2026년 복지행정 분야 '7관왕' 달성 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502125
+- 테크젠, 연말 맞아 지역사회에 따뜻한 나눔 실천 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502157
+- 함양군, 2027년부터 출산가정에 산후조리비 200만원 지원 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502174
+- 반도체 호황에도 팍팍한 민생…정부, 내년 3.9% 성장 전망 (dealsite.co.kr) https://dealsite.co.kr/articles/175151
+- 만 39세도 청년 버팀목대출…수도권 전셋집 4억까지 가능 (hankyung.com) https://www.hankyung.com/article/2026122261081
+- 반도체 업고 '4% 성장' 넘보지만…소비·건설투자 회복이 변수 (hankyung.com) https://www.hankyung.com/article/2026122261861
+- 정부, 내년 성장률 전망치 3.9%로 상향…경제정책 무게중심 ‘민생’으... (kidd.co.kr) https://kidd.co.kr/news/248582
+- “드러누워서 막았어야 했나”…후회 남긴 단일종목 레버리지 존폐기로... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10977665?ref=naver
+- 창원시, 마산해양 신도시 개발 새 판 짠다…내달 타당성 용역 착수 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1029971
+- 혼자 살아도 비좁은 원룸…최대 19㎡로 넓어진다 (hankyung.com) https://www.hankyung.com/article/2026122261091
+- 포항시, 내년 복지예산 1조1537억 편성, 시민 체감형 복지 대폭 확대 (segye.com) https://www.segye.com/newsView/20261222517702?OutUrl=naver
+- 현대건설, 임직원과 지역사회 나눔 실천…올해 2억 2,400만원 기부 (100ssd.co.kr) https://www.100ssd.co.kr/news/articleView.html?idxno=215582

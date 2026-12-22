@@ -1,15 +1,34 @@
 {
- "updated": "2026-12-22T17:11:03.471308+09:00",
+ "updated": "2026-12-22T18:08:45.338881+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 48,
+   "count": 50,
    "angles": [
     "먹는 법",
+    "효능",
     "부작용"
    ],
    "items": [
+    {
+     "title": "밥부터 먹었다면 혈당 은 이미 치솟았다…순서만 바꿔 37% 낮춘 실험",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854303",
+     "t": "2026-12-22T18:10:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "연속 혈당 측정기부터 인공췌장·AI까지... 달라지는 당뇨병 관리 의 현재...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71772",
+     "t": "2026-12-22T18:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "액운 쫓던 동지 '팥죽', 건강 효능 살펴보니… \"부종부터 혈당 관리까지...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71785",
+     "t": "2026-12-22T17:30:00+09:00",
+     "by": "hidoc.co.kr"
+    },
     {
      "title": "대원제약, 프로바이오틱스 균주 기술 확보…체지방·혈당 조절 연구 본...",
      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142869",
@@ -21,24 +40,44 @@
      "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145850",
      "t": "2026-12-22T10:22:00+09:00",
      "by": "medisobizanews.com"
+    }
+   ]
+  },
+  {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 18,
+   "angles": [],
+   "items": [
+    {
+     "title": "'흡연의 끝은 폐암'…답뱃갑 경고문구 더 강해졌다",
+     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978516&call_from=naver_news",
+     "t": "2026-12-22T17:55:00+09:00",
+     "by": "korea.kr"
     },
     {
-     "title": "대원제약, 체지방· 혈당 관리 프로바이오틱스 원료 개발 추진",
-     "link": "https://www.sedaily.com/article/20129581?ref=naver",
-     "t": "2026-12-22T10:15:00+09:00",
-     "by": "sedaily.com"
+     "title": "‘폐암으로 가는 길’→‘흡연의 끝은 폐암’…더 섬뜩해진 담뱃갑 경고...",
+     "link": "https://www.segye.com/newsView/20261222514858?OutUrl=naver",
+     "t": "2026-12-22T17:50:00+09:00",
+     "by": "segye.com"
     },
     {
-     "title": "대원제약, 체지방·혈당 관리 기능 성 원료 개발…외부 균주 기술 첫 도...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633079",
-     "t": "2026-12-22T10:00:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "‘흡연의 끝은 폐암’… 담뱃갑 건강경고 문구·사진 변경",
+     "link": "https://www.viva100.com/article/20261222501236",
+     "t": "2026-12-22T17:06:00+09:00",
+     "by": "viva100.com"
     },
     {
-     "title": "대원제약, 생명연과 체지방·혈당 프로바이오틱스 기술 이전 협약",
-     "link": "https://www.pharmnews.com/news/articleView.html?idxno=309158",
-     "t": "2026-12-22T09:52:00+09:00",
-     "by": "pharmnews.com"
+     "title": "\"흡연의 끝은 폐암\"…담뱃갑 건강경고 한층 강해진다",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=103031",
+     "t": "2026-12-22T14:04:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "“흡연의 끝은 폐암”…담뱃갑 경고 문구 ‘직접 경고’로 변경",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745263&ref=A",
+     "t": "2026-12-22T13:56:00+09:00",
+     "by": "kbs.co.kr"
     }
    ]
   },
@@ -85,44 +124,6 @@
    ]
   },
   {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 16,
-   "angles": [],
-   "items": [
-    {
-     "title": "‘흡연의 끝은 폐암’… 담뱃갑 건강경고 문구·사진 변경",
-     "link": "https://www.viva100.com/article/20261222501236",
-     "t": "2026-12-22T17:06:00+09:00",
-     "by": "viva100.com"
-    },
-    {
-     "title": "\"흡연의 끝은 폐암\"…담뱃갑 건강경고 한층 강해진다",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=103031",
-     "t": "2026-12-22T14:04:00+09:00",
-     "by": "k-health.com"
-    },
-    {
-     "title": "“흡연의 끝은 폐암”…담뱃갑 경고 문구 ‘직접 경고’로 변경",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745263&ref=A",
-     "t": "2026-12-22T13:56:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "\"흡연의 끝은 폐암\"…23일부터 담뱃갑 경고 그림·문구 바뀐다",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=791679",
-     "t": "2026-12-22T13:00:00+09:00",
-     "by": "slist.kr"
-    },
-    {
-     "title": "담뱃갑 경고문구 '흡연의 끝은 폐암'으로…새 건강경고 23일부터 적용",
-     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46409",
-     "t": "2026-12-22T12:50:00+09:00",
-     "by": "hemophilia.co.kr"
-    }
-   ]
-  },
-  {
    "name": "유산균",
    "kind": "영양제",
    "count": 15,
@@ -165,11 +166,8 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 14,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
+   "count": 13,
+   "angles": [],
    "items": [
     {
      "title": "한미약품, 당뇨 인식개선 '블루트리 캠페인' 동참",
@@ -184,12 +182,6 @@
      "by": "ezyeconomy.com"
     },
     {
-     "title": "“열량 걱정에 멀리했는데”⋯당뇨 위험 낮추고 장까지 지키는 ‘이 간...",
-     "link": "https://kormedi.com/?p=2928653",
-     "t": "2026-12-22T07:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
      "title": "JW중외제약, 2주 1회 GLP-1 '보팡글루타이드' 당뇨 임상 3상 승인",
      "link": "https://www.insidevina.com/news/articleView.html?idxno=44804",
      "t": "2026-12-21T23:02:00+09:00",
@@ -200,6 +192,12 @@
      "link": "https://www.newstopkorea.com/ko-kr/articles/49869",
      "t": "2026-12-21T20:38:00+09:00",
      "by": "newstopkorea.com"
+    },
+    {
+     "title": "JW중외제약, '2주 1회' 당뇨 신약 국내 3상 승인…2027년 임상 착수",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231493",
+     "t": "2026-12-21T17:52:00+09:00",
+     "by": "youthdaily.co.kr"
     }
    ]
   },
@@ -410,6 +408,12 @@
    ],
    "items": [
     {
+     "title": "[MBN] 나이 들수록 챙겨야 할 단백질의 힘",
+     "link": "https://www.mk.co.kr/article/12240504",
+     "t": "2026-12-22T17:18:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
      "title": "아동엔 유산균·노인엔 단백질…제약사 기부도 '맞춤형'",
      "link": "http://www.4th.kr/news/articleView.html?idxno=2124672",
      "t": "2026-12-22T14:56:00+09:00",
@@ -432,12 +436,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/21/2026122102155.html",
      "t": "2026-12-21T18:31:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "크리스마스 케이크, 채소·단백질 먼저 먹고 한 조각만",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02348486645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-21T13:09:00+09:00",
-     "by": "edaily.co.kr"
     }
    ]
   },
@@ -489,16 +487,16 @@
    "angles": [],
    "items": [
     {
+     "title": "건강칼럼-몸살과 감기, 과연 같은 병일까?",
+     "link": "http://www.gndomin.com/news/articleView.html?idxno=502201",
+     "t": "2026-12-22T18:06:00+09:00",
+     "by": "gndomin.com"
+    },
+    {
      "title": "[르포] 감기로 무거웠던 몸이 한결 가벼워졌다…효소찜질의 매력",
      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70041",
      "t": "2026-12-22T16:34:00+09:00",
      "by": "newsroad.co.kr"
-    },
-    {
-     "title": "감기 호전되다 다시 열 나고 기침…이차적 세균성 폐렴 ‘의심’",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026122117521771644",
-     "t": "2026-12-22T07:00:00+09:00",
-     "by": "busan.com"
     },
     {
      "title": "[슬미로운 치아백서] 널뛰는 겨울 기온, 감기 시럽과 비타민제로 치아가...",
@@ -517,46 +515,6 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=853888",
      "t": "2026-12-21T11:50:00+09:00",
      "by": "jemin.com"
-    }
-   ]
-  },
-  {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 7,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "식후 15분, 숲길 걷기의 효능 [한의사 박호연의 산행 처방]",
-     "link": "http://san.chosun.com/news/articleView.html?idxno=26340",
-     "t": "2026-12-22T06:55:00+09:00",
-     "by": "san.chosun.com"
-    },
-    {
-     "title": "집 안에서 ‘이렇게’ 움직였더니… 걷기, 근력 운동 효과가?",
-     "link": "https://kormedi.com/?p=2928305",
-     "t": "2026-12-21T14:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "서울시민 걷기·건강생활실천율 10년 연속 1위",
-     "link": "https://www.sedaily.com/article/20128954?ref=naver",
-     "t": "2026-12-20T18:13:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "서울시민 걷기·건강생활실천율 10년 연속 1위...손목닥터 9988 효과",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125935",
-     "t": "2026-12-20T11:16:00+09:00",
-     "by": "bbsi.co.kr"
-    },
-    {
-     "title": "서울시민 건강생활실천율 10년 연속 1위… '금연·절주·걷기' 개선",
-     "link": "https://view.asiae.co.kr/article/2026122010094107525",
-     "t": "2026-12-20T11:15:00+09:00",
-     "by": "view.asiae.co.kr"
     }
    ]
   },
@@ -601,9 +559,49 @@
    ]
   },
   {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 6,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "집 안에서 ‘이렇게’ 움직였더니… 걷기, 근력 운동 효과가?",
+     "link": "https://kormedi.com/?p=2928305",
+     "t": "2026-12-21T14:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "서울시민 걷기·건강생활실천율 10년 연속 1위",
+     "link": "https://www.sedaily.com/article/20128954?ref=naver",
+     "t": "2026-12-20T18:13:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "서울시민 걷기·건강생활실천율 10년 연속 1위...손목닥터 9988 효과",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125935",
+     "t": "2026-12-20T11:16:00+09:00",
+     "by": "bbsi.co.kr"
+    },
+    {
+     "title": "서울시민 건강생활실천율 10년 연속 1위… '금연·절주·걷기' 개선",
+     "link": "https://view.asiae.co.kr/article/2026122010094107525",
+     "t": "2026-12-20T11:15:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "걷기 vs 달리기, 체중 감량에 더 효과 적인 운동은?",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71600",
+     "t": "2026-12-20T11:00:00+09:00",
+     "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
    "name": "유방암",
    "kind": "질환·증상",
-   "count": 6,
+   "count": 5,
    "angles": [
     "부작용"
    ],
@@ -641,9 +639,44 @@
    ]
   },
   {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 4,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "'뇌 노화' 앞당기는 주범, 3가지 수면 습관은? ( 연구 )",
+     "link": "https://www.insight.co.kr/news/587158",
+     "t": "2026-12-22T18:06:00+09:00",
+     "by": "insight.co.kr"
+    },
+    {
+     "title": "첨가당 많이 먹으면, 수면의 질 떨어진다… ‘노인 남성’ 주의",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/21/2026122101672.html",
+     "t": "2026-12-21T15:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "쉬어도 피곤한 직장인, 수면 습관·복용약부터 살펴야",
+     "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88890",
+     "t": "2026-12-21T14:18:00+09:00",
+     "by": "ikoreanspirit.com"
+    },
+    {
+     "title": "주말에 몰아 자도 피곤한 이유, 수면은 '시간'보다 '규칙'이 먼저다",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853706",
+     "t": "2026-12-20T20:50:00+09:00",
+     "by": "jemin.com"
+    }
+   ]
+  },
+  {
    "name": "염증",
    "kind": "질환·증상",
-   "count": 5,
+   "count": 4,
    "angles": [
     "먹는 법"
    ],
@@ -659,12 +692,6 @@
      "link": "https://www.wikitree.co.kr/articles/1185284",
      "t": "2026-12-22T10:52:00+09:00",
      "by": "wikitree.co.kr"
-    },
-    {
-     "title": "판피린, 동아제약의 기술력으로 염증 감기까지 잡았다",
-     "link": "http://www.newsmp.com/news/articleView.html?idxno=260049",
-     "t": "2026-12-22T06:36:00+09:00",
-     "by": "newsmp.com"
     },
     {
      "title": "몸속 염증, 알츠하이머병 진행 가속…녹차 속 ‘이 성분’이 억제? [노화...",
@@ -719,19 +746,13 @@
   {
    "name": "콜라겐",
    "kind": "영양제",
-   "count": 4,
+   "count": 3,
    "angles": [],
    "items": [
     {
      "title": "먹는 콜라겐, 피부 노화 해법 아냐…자외선 차단제·레티노이드가 핵심",
      "link": "https://www.bntnews.co.kr/article/view/bnt202612220160",
      "t": "2026-12-22T10:06:00+09:00",
-     "by": "bntnews.co.kr"
-    },
-    {
-     "title": "피부 노화의 비밀…콜라겐 양보다 중요한 건 분자 구조",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612220029",
-     "t": "2026-12-22T07:30:00+09:00",
      "by": "bntnews.co.kr"
     },
     {
@@ -745,63 +766,6 @@
      "link": "https://www.cnbnews.com/news/articleView.html?idxno=1029451",
      "t": "2026-12-21T11:50:00+09:00",
      "by": "cnbnews.com"
-    }
-   ]
-  },
-  {
-   "name": "면역력",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "[이수찬 원장의 생활 속 관절건강] 아이의 면역력은 세상과 만나며 자란...",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=102985",
-     "t": "2026-12-22T08:04:00+09:00",
-     "by": "k-health.com"
-    },
-    {
-     "title": "비타민 가득해서 면역력에 좋다… 상추 말고 먹으면 좋은 '의외의 채소...",
-     "link": "https://www.wikitree.co.kr/articles/1184998",
-     "t": "2026-12-21T13:20:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "“면역력 확 끌어 올린다” 상추·깻잎 말고, 쌈 싸 먹어야 할 채소",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801663.html",
-     "t": "2026-12-20T05:01:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 3,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "첨가당 많이 먹으면, 수면의 질 떨어진다… ‘노인 남성’ 주의",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/21/2026122101672.html",
-     "t": "2026-12-21T15:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "쉬어도 피곤한 직장인, 수면 습관·복용약부터 살펴야",
-     "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88890",
-     "t": "2026-12-21T14:18:00+09:00",
-     "by": "ikoreanspirit.com"
-    },
-    {
-     "title": "주말에 몰아 자도 피곤한 이유, 수면은 '시간'보다 '규칙'이 먼저다",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853706",
-     "t": "2026-12-20T20:50:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },
@@ -847,6 +811,28 @@
      "link": "https://www.donga.com/news/Health/article/all/20261221/135236991/2",
      "t": "2026-12-21T12:03:00+09:00",
      "by": "donga.com"
+    }
+   ]
+  },
+  {
+   "name": "면역력",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "비타민 가득해서 면역력에 좋다… 상추 말고 먹으면 좋은 '의외의 채소...",
+     "link": "https://www.wikitree.co.kr/articles/1184998",
+     "t": "2026-12-21T13:20:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "“면역력 확 끌어 올린다” 상추·깻잎 말고, 쌈 싸 먹어야 할 채소",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801663.html",
+     "t": "2026-12-20T05:01:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   },
@@ -981,22 +967,18 @@
    ]
   },
   {
-   "name": "폐렴",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
+   "name": "계피",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [
+    "효능"
+   ],
    "items": [
     {
-     "title": "감기 호전되다 다시 열 나고 기침…이차적 세균성 폐렴 ‘의심’",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026122117521771644",
-     "t": "2026-12-22T07:00:00+09:00",
-     "by": "busan.com"
-    },
-    {
-     "title": "SK바이오사이언스, 영아 감기 ·폐렴 막는 항체약 글로벌 임상 돌입",
-     "link": "https://economist.co.kr/article/view/ecn202612210038",
-     "t": "2026-12-21T16:48:00+09:00",
-     "by": "economist.co.kr"
+     "title": "크리스마스 대표 음료 ‘뱅쇼’ 속 한약재...계피·생강 등 효능 은",
+     "link": "https://www.news2day.co.kr/article/20261221500131",
+     "t": "2026-12-21T11:16:00+09:00",
+     "by": "news2day.co.kr"
     }
    ]
   }

@@ -1,33 +1,33 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-22 17:11 (한국 시간)
+갱신: 2026-12-22 18:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **카고 하이루프** (언론사 24곳)
+1. **카고 하이루프** (언론사 23곳)
    - [오토 뉴스브리핑] 기아 , ‘더 기아 PV5 카고 하이루프’ 계약 개시 https://www.asiatime.co.kr/article/20261222500450
    - 기아 , 적재용량 5165ℓ 'PV5 카고 하이루프' 출시 … 4790만원 http://www.biztribune.co.kr/news/articleView.html?idxno=364884
    - 기아 , 전고↑ · 적재 용량 늘린 ‘PV5 카고 하이루프’ 계약 개시 https://www.siminilbo.co.kr/news/newsview.php?ncode=1160289036179162
-2. **현대차** (언론사 32곳)
-   - 현대차 울산공장, 물류타워 외벽에 미디어파사드 구축 https://www.yna.co.kr/view/AKR20261222055600057?input=1195m
-   - CES 앞두고 15% 뛴 현대차…올 1월 ‘아틀라스 랠리’ 재현될까 https://www.edaily.co.kr/News/Read?newsId=04933126645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 현대차 , 유럽 판매 20% 급감…기아는 10% 늘며 '희비' http://www.newsroad.co.kr/news/articleView.html?idxno=70049
-3. **SK온 현대글로비스** (언론사 14곳)
-   - SK온, 현대글로비스와 북미 배터리 물류 협력…ESS 사업 경쟁력 강화 http://www.popcornnews.net/news/articleView.html?idxno=145144
-   - ESS로 북미 공략 넓히는 SK온, 현대글로비스와 '맞손' https://www.economytalk.kr/news/articleView.html?idxno=426044
-   - SK온·현대글로비스, 북미 ESS 물류 MOU https://www.newstopkorea.com/ko-kr/articles/49882
-4. **자율주행** (언론사 22곳)
+2. **현대차** (언론사 33곳)
+   - EU, 車 부품도 '역내 생산' 압박… 현대차·기아, 공급망 시험대 https://www.asiatoday.co.kr/kn/view.php?key=20261223010009401
+   - 관세 격변기, 다시 그리는 자동차 생산지도[현대차, 세계공장의 변신 ①... https://news.mtn.co.kr/article/2026122216023211963
+   - 현대차 울산공장 물류타워 외벽, 미디어아트 공간으로 바뀐다 https://www.livebiz.today/news/articleView.html?idxno=207956
+3. **자율주행** (언론사 23곳)
+   - [기자24시] 中 자율주행 질주, 韓은 이제 시동 https://www.mk.co.kr/article/12240530
+   - 운전을 모방하는 AI에서 미래를 예측하는 AI로… 자율주행 , 월드모델과 ... https://www.aitimes.kr/news/articleView.html?idxno=43360
    - 中지리, 韓서 'GEEHEV' 상표출원…전기·하이브리드부터 자율주행 車까지... https://www.newsis.com/view/NISX20261221_0003917251
-   - 레고랜드~강원대 자율주행 버스 내년 1월 4일부터 정식 운행 https://www.news1.kr/local/kangwon/6395484
-   - 부천시, 자율주행 기본계획 수립 용역 중간보고회 개최 http://news.lghellovision.net/news/articleView.html?idxno=567036
-5. **전기차** (언론사 26곳)
-   - [시승기] 뷰익 첫타자, PHEV 엘렉트라 E7…전기차 승차감에 주행거리 넉... https://www.yna.co.kr/view/AKR20261222143900003?input=1195m
-   - EU·英, 전기차 10% 관세 리스크 완화…기아 유럽 생산 전략 탄력 https://www.g-enews.com/view.php?ud=202612221504247409112616b072_1
-   - 하이브리드도 제쳤다…유럽서 전기차 첫 월간 판매 1위 https://www.chosun.com/economy/auto/2026/12/22/QP7UN2LVYJFDJDMHKB2KFDPDSQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-6. **반도체** (언론사 25곳)
+4. **전기차** (언론사 24곳)
+   - [최기자 시승기] "평일엔 전기차, 주말엔 1,000km 여행"...127년 뷰익의 ... https://www.g-enews.com/view.php?ud=20261222172247577431a5c2dd38_1
+   - 렉서스, 전기차 가격 경쟁력 강화…3년 후 잔존가치 최대 60% 보장 https://www.ajunews.com/view/20261222091044930
+   - EU·英, 전기차 10% 상호관세 연기 https://www.mk.co.kr/article/12240526
+5. **반도체** (언론사 24곳)
+   - 호남권 반도체 국가산단 7월 지정…미래기술에는 4조 푼다 [2027 경제정책... https://www.fnnews.com/news/202612221808577293
+   - '피지컬 AI 반도체 솔루션' 랜서세미컨덕터, 스타트업 분야 '기업대상' https://www.mt.co.kr/industry/2026/12/22/2026122217063849133
    - [2027 경제정책] 반도체·IT·조선·자동차·항공, 업종별로 무엇이 달라... https://www.inthenews.co.kr/news/article.html?no=96277
-   - 정부, 반도체 전력망 예타 면제·2.5조 보증..SK하이닉스 용인 1호 1분기... https://kpenews.com/View.aspx?No=4370232
-   - AI발 반도체 쟁탈전 車 업계 로 불똥…내년 1대 생산에 53만원 더 든다 https://www.mt.co.kr/industry/2026/12/22/2026122210572067199
+6. **SK온 현대글로비스** (언론사 12곳)
+   - SK온, 현대글로비스와 '동맹' …"북미 ESS 시장 공략 가속도" https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308436
+   - SK온, 현대글로비스와 손잡고 美 ESS 사업 경쟁력 강화 https://www.industrynews.co.kr/news/articleView.html?idxno=92061
+   - SK온, 현대글로비스와 북미 배터리 물류 협력…ESS 사업 경쟁력 강화 http://www.popcornnews.net/news/articleView.html?idxno=145144
 
 ## 지금 화제인 차
-- **PV5** 기사 27건 · 출시, 가격 공개
+- **PV5** 기사 25건 · 출시, 가격 공개
 - **사이버트럭** 기사 19건 · 중고차 시세
 - **GV90** 기사 8건
 - **스포티지** 기사 8건
@@ -51,70 +51,70 @@
 
 ## 지금 IT 이슈
 1. **해킹** (언론사 45곳)
-   - 비트코인 오지급에서 대형 해킹까지…흔들린 디지털자산업 신뢰[2026 가... https://www.newsway.co.kr/news/view?ud=2026122215140533183
-   - 업스테이지도 해킹 피해...고객 정보 유출 "재발 방지 최선" https://www.aitimes.com/news/articleView.html?idxno=218762
-   - GS건설·포스코이앤씨 해킹 · 유출 …보안 투자·인력 확충 '제자리' https://www.insightkorea.co.kr/news/articleView.html?idxno=261992
-2. **반도체** (언론사 35곳)
-   - 반도체 수출 237% 뛰었는데…삼성·SK하이닉스, 메모리 고점론 넘어설까 https://www.socialvalue.kr/news/view/1065600422049472
-   - 코스피, 미 반도체 수출통제 강화에 2.2% 하락 https://www.koreareport.co.kr/news/articleView.html?idxno=56310
-   - 美 의회 만장일치로 반도체 수출통제 강화 의결했지만...고개드는 '현실... https://www.hankyung.com/article/202612226009i
-3. **투자** (언론사 29곳)
-   - GS건설·포스코이앤씨 해킹 · 유출 …보안 투자·인력 확충 '제자리' https://www.insightkorea.co.kr/news/articleView.html?idxno=261992
-   - 파운드리 반격나선 이재용, 180조 투자로 TSMC 추격 성공할까 http://www.srtimes.kr/news/articleView.html?idxno=221085
-   - 피클, 알토스·홍샨 등서 980억원 규모 투자 유치 https://www.digitaltoday.co.kr/news/articleView.html?idxno=724607
-4. **피클** (언론사 28곳)
-   - 1000억원 규모 실탄 확보한 '피클'...AI 에이전트 대중화 넘어 글로벌 시... https://www.techm.kr/news/articleView.html?idxno=158611
-   - AI 에이전트 '피클', 알토스벤처스 등서 1000억 유치 https://www.newsworks.co.kr/news/articleView.html?idxno=907729
-   - 피클, 알토스·홍샨 등서 980억원 규모 투자 유치 https://www.digitaltoday.co.kr/news/articleView.html?idxno=724607
-5. **보안** (언론사 28곳)
-   - 홍콩 증선위, 24일까지 보안 패치 지시…미래에셋·한투·삼성증권 등 현... https://sateconomy.co.kr/news/view/1065600408387146
-   - 안양시, 경기도 시군 정보 보안 관리실태 평가 1위…통산 11번째 우수기관 https://www.eroun.net/news/articleView.html?idxno=100090
-   - GS건설·포스코이앤씨 해킹 · 유출 …보안 투자·인력 확충 '제자리' https://www.insightkorea.co.kr/news/articleView.html?idxno=261992
-6. **삼성전자** (언론사 20곳)
-   - "같은 회사인데 누군 400만원, 누구는 50만원"…삼성전자 성과급 '희비' https://www.hankyung.com/article/202612225816g
-   - 삼성전자 4분기 실적 기대치 ‘뚝’…중국발 공급과잉 우려 커졌다 https://www.dt.co.kr/article/12102002?ref=naver
-   - 삼성전자, 북미 맞춤 AI 주방가전 앞세워 반등 노린다…TV·가전 수익성... https://www.polinews.co.kr/news/articleView.html?idxno=751441
+   - "보고 또 봤는데 부족했다"…현대카드 정태영 해킹 사과 https://www.sidae.com/article/2026122215411258935
+   - 다크에덴 이어 아이닉스소프트도 해킹 ··· 유출 여부 조사 中 https://www.nbntv.co.kr/news/articleView.html?idxno=4029546
+   - "저희가 부족했다"…정태영 현대카드 부회장, 해킹 사고 16일 만에 사과 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612220157&t=NN
+2. **반도체** (언론사 32곳)
+   - 美 반도체 수출통제 강화... 산업부, 업계 와 대응책 점검 https://www.viva100.com/article/20261222501292
+   - 美·中 패권경쟁에 낀 K- 반도체 … 고심 깊어진 삼전닉스 전략 https://www.asiatoday.co.kr/kn/view.php?key=20261223010009391
+   - 미국, 대중 반도체 수출 ‘더 어렵게’…국내 ‘소부장’ 기업에 악영향... https://www.hani.co.kr/arti/economy/marketing/1293188.html
+3. **개인정보 유출** (언론사 16곳)
+   - [사설] 개인정보 유출 사고 잇따르는데, 개보위는 도대체 뭐하나 https://www.dt.co.kr/article/12102032?ref=naver
+   - 코웨이 이어 '스마트카라'도 개인정보 유출…이번엔 AS 고객 정보 https://www.kpinews.kr/newsView/1065596528887228
+   - 개인정보 유출 의 약한 고리 '수탁사'…정부가 직접 점검 https://www.bloter.net/news/articleView.html?idxno=682138
+4. **피클** (언론사 26곳)
+   - 전화부터 식당 예약·쇼핑까지 대신하는 AI ‘피클’, 알토스벤처스 등... https://www.venturesquare.net/1139258/
+   - 고객센터 전화는 막아놓고 사업은 같이…KT·LGU+ '피클 견제' 태세 전환 http://www.newskr.kr/news/articleView.html?idxno=109170
+   - 피클 7300만달러, 국내선 '초고속' 세계선 '출발선' https://www.bloter.net/news/articleView.html?idxno=682137
+5. **보안** (언론사 26곳)
+   - “알아서 취약점 찾고 검증까지” 고려대가 만든 AI 보안 도구 ‘벌파인... https://byline.network/?p=9004111222633065
+   - KB금융, 오픈AI 손잡고 그룹 내 AI 전환· 보안 강화 추진 https://www.businesspost.co.kr/BP?command=article_view&num=455113
+   - 송경희 "개인정보 보호는 핵심 경영과제…기본 보안 철저히" https://www.news1.kr/it-science/security-hacking/6395623
+6. **삼성전자** (언론사 19곳)
+   - 삼성전자, CES서 2027년형 사운드바 신제품 선보인다…AI 음향 제어·기... https://www.consumernews.co.kr/news/articleView.html?idxno=771161
+   - 최원준 삼성전자 사장, 임직원에 서한… “다음 갤럭시 기대하게 만들자... https://biz.chosun.com/it-science/ict/2026/12/22/LKVWBOSHXJETRJBHWQHGC6IQIE/?utm_source=naver&utm_medium=original&utm_campaign=biz
+   - 최원준 삼성전자 사장 "다음 갤럭시 기대하게 만들 것…모바일의 새로운... https://www.m-i.kr/news/articleView.html?idxno=2034284
 
 ## 최근 자동차·오토바이 소식
-- [신년 글로벌 인터뷰] 애런 프리드버그 프린스턴대 명예교수가 말하는 ... (monthly.chosun.com) https://monthly.chosun.com/news/articleView.html?idxno=72398
-- 유럽서 커지는 中 자동차 영향력, 점유율 14% 육박 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000003965
-- 고무패드 공방에서 옵티머스의 다리까지, 43년의 변신 : 퉈푸그룹(Tuopu)... (fntimes.com) https://www.fntimes.com/html/view.php?ud=202612221654258369c1c16452b0_18
-- 한 총리 "적극 규제개선 공무원 감사 면책…일상불편도 해결"(종합) (newsis.com) https://www.newsis.com/view/NISX20261222_0003919820
-- [TOP's Pick] [중후장대] 포스코퓨처엠, 국내 첫 LFP 양극재 양산 출하 外 (topdaily.kr) https://www.topdaily.kr/articles/113589
-- [시승기]뷰익 엘렉트라 E7, 포천서 강남까지 연비 99.9km/h 달성한 비결... (asiatime.co.kr) https://www.asiatime.co.kr/article/20261222500339
-- 내년 재생에너지 누적보급 목표 50GW…RPS도 폐지 (newstree.kr) https://www.newstree.kr/article/view/ntr202612220016
-- [포토뉴스] 대전대 HRD사업단, '온디바이스 피지컬AI 응용시스템 개발자... (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1438109
-- 뷰익이 말하는 프리미엄과 기대 사이…엘렉트라 E7 [시승로그] (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122208541013886
-- 금호미쓰이화학, MDI 10만톤 증설분 내년 1분기 가동…연산 71만톤 확보 (etnews.com) https://www.etnews.com/20261222000320
-- [시승기] 충전 부담 없는 패밀리 전기차라 불러다오…뷰익 엘렉트라 E7 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261222010009242
-- 현대차 울산공장, 물류타워 외벽에 미디어파사드 구축 (yna.co.kr) https://www.yna.co.kr/view/AKR20261222055600057?input=1195m
-- [시승기] 뷰익 첫타자, PHEV 엘렉트라 E7…전기차 승차감에 주행거리 넉... (yna.co.kr) https://www.yna.co.kr/view/AKR20261222143900003?input=1195m
-- [타보니]한번에 1000km 넘게 달린다…싼타페·쏘렌토 정조준, 뷰익 엘렉... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122214495001574
-- EU·英, 전기차 10% 관세 리스크 완화…기아 유럽 생산 전략 탄력 (g-enews.com) https://www.g-enews.com/view.php?ud=202612221504247409112616b072_1
-- CES 앞두고 15% 뛴 현대차…올 1월 ‘아틀라스 랠리’ 재현될까 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04933126645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- '국내 생산' 르노·KGM vs '수입 의존' GM… 엇갈린 전략 (sisaweek.com) https://www.sisaweek.com/news/articleView.html?idxno=239671
-- 민주당 메가성장특위 전북분과 출범 새만금·피지컬AI 성장전략 구체화 (jeollailbo.com) http://www.jeollailbo.com/news/articleView.html?idxno=820623
-- 한화자산운용, ‘PLUS 미국나스닥100’ ETF 신규 상장 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597016763385
-- ﻿㈜라지, '제2회 중소기업기술마켓 우수기술 경진대회' 우수상 수상 (nextdaily.co.kr) https://www.nextdaily.co.kr/news/articleView.html?idxno=256289
+- 1~11월 누적 판매 92만5979대… 전년 동기 대비 3.4%↓ (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000003973
+- 호남권 반도체 국가산단 7월 지정…미래기술에는 4조 푼다 [2027 경제정책... (fnnews.com) https://www.fnnews.com/news/202612221808577293
+- [최기자 시승기] "평일엔 전기차, 주말엔 1,000km 여행"...127년 뷰익의 ... (g-enews.com) https://www.g-enews.com/view.php?ud=20261222172247577431a5c2dd38_1
+- 정부, 내년 성장률 전망치 3.9%로 상향…경제정책 무게중심 ‘민생’으... (kidd.co.kr) https://kidd.co.kr/news/248582
+- [2026 울산 경제 결산 ③ 자동차 ] 관세 장벽 버틴 한 해…친환경차로 돌... (iusm.co.kr) https://www.iusm.co.kr/news/articleView.html?idxno=1071934
+- 대기업 R&D 거점 인근 주거지...복정역 '힐스테이트 송파더그리드' 주목 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=572976
+- SK온, 현대글로비스와 '동맹' …"북미 ESS 시장 공략 가속도" (greenpostkorea.co.kr) https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308436
+- 정부, 내년 3.9% 성장 전망…'K자 양극화' 해소에 50조 원 투입 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095310
+- 렉서스, 전기차 가격 경쟁력 강화…3년 후 잔존가치 최대 60% 보장 (ajunews.com) https://www.ajunews.com/view/20261222091044930
+- [헬로스톡] 12/22 주목할 종목 : 인텔리안테크·글로벌텍스프리·LG유플... (hellot.net) https://www.hellot.net/news/article.html?no=117349
+- EU, 車 부품도 '역내 생산' 압박… 현대차·기아, 공급망 시험대 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261223010009401
+- 국산 첫 핸즈오프차 나온다는데…한국선 무용지물? (wowtv.co.kr) https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612220063&t=NNv
+- [미리보는 CES2027]④ "아침엔 승객, 밤엔 화물"…기아 '이지스왑' 실물... (hanyangeconomy.com) https://www.hanyangeconomy.com/news/articleView.html?idxno=80281
+- 농촌진흥청, 2026년 국가연구개발 우수성과 100선 4건 선정 (newsam.co.kr) https://www.newsam.co.kr/news/article.html?no=44775
+- [시승기] 연비·정숙성 돋보인 뷰익 '엘렉트라 E7'…조작 편의성은 글쎄 (newspim.com) https://www.newspim.com/news/view/20261221001091
+- "허리 안굽히고 짐 실으세요" (mk.co.kr) https://www.mk.co.kr/article/12240650
+- [단독] BYD에 밀린 기아의 '대반격'…브라질 첫 공장 승부수 (hankyung.com) https://www.hankyung.com/article/2026122262161
+- 넥센타이어, AI로 공장 물류 통합… 내년 창녕공장 적용 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000003971
+- 돼지 임신 3초 만에 판별…농진청 AI 진단 기술, 국가 우수성과 뽑혀 (dailian.co.kr) https://www.dailian.co.kr/news/view/1730736/?sc=Naver
+- 조 단위 매각 제안도 뿌리쳤는데…‘농슬라’ 대동 회생신청, 어쩌다가... (ilyo.co.kr) https://ilyo.co.kr/?ac=article_view&entry_id=514187
 
 ## 최근 IT 소식
-- 웍스피어 새 대표에 송미선 전 하나투어 대표 내정 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04995446645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- [잘먹잘살+]이마트·신세계百·매일유업·빙그레·현대홈쇼핑·롯데칠성... (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=121907
-- 이노그리드, 양자 클라우드 사업 확대…공공 연구기관 공략 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04988886645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 1000억원 규모 실탄 확보한 '피클'...AI 에이전트 대중화 넘어 글로벌 시... (techm.kr) https://www.techm.kr/news/articleView.html?idxno=158611
-- 홍콩 증선위, 24일까지 보안 패치 지시…미래에셋·한투·삼성증권 등 현... (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065600408387146
-- 반도체 수출 237% 뛰었는데…삼성·SK하이닉스, 메모리 고점론 넘어설까 (socialvalue.kr) https://www.socialvalue.kr/news/view/1065600422049472
-- [석호익 IT칼럼] AI 시대의 국가 경쟁력, 데이터센터에서 시작된다 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3459644
-- AI 에이전트 '피클', 알토스벤처스 등서 1000억 유치 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=907729
-- 카카오 게임 즈 자회사 신작 ‘갓 세이브 버밍엄’, 출시 석 달 앞두고 디... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185482
-- 펄어비스, 북미 게임 시상식 5관왕… '붉은사막' 올해의 RPG 선정 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364904
-- SK호라이즌 출범 초읽기…정부 인허가 절차 마무리 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026122216500411961
-- '80만건 정보유출 ' 현대카드 … 정태영 부회장 공개 사과 (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248868
-- 비트코인 오지급에서 대형 해킹까지…흔들린 디지털자산업 신뢰[2026 가... (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026122215140533183
-- 안양시, 경기도 시군 정보 보안 관리실태 평가 1위…통산 11번째 우수기관 (eroun.net) https://www.eroun.net/news/articleView.html?idxno=100090
-- 코스피, 미 반도체 수출통제 강화에 2.2% 하락 (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=56310
-- 올해도 역대급, 내년은 그 이상…삼전닉스에 쏠리는 기대 (ntoday.co.kr) https://www.ntoday.co.kr/news/articleView.html?idxno=131891
-- "같은 회사인데 누군 400만원, 누구는 50만원"…삼성전자 성과급 '희비' (hankyung.com) https://www.hankyung.com/article/202612225816g
-- "침대를 따뜻하게"…시몬스, 쿠션형 프레임 출시 (newsis.com) https://www.newsis.com/view/NISX20261222_0003919922
-- 젠슨 황 "내년 AI 인프라, 우주로 확장" (thelec.kr) https://www.thelec.kr/news/articleView.html?idxno=67235
-- 통신 3사 5G 가입자 비중 80% 넘어 : AI 구독 혜택으로 요금제 차별화 나... (huffingtonpost.kr) https://www.huffingtonpost.kr/article/263163
+- AI칩 수출통제법, 트럼프 서명만 남아… 中 "단호히 반대" (fnnews.com) https://www.fnnews.com/news/202612221811142779
+- 수자원공사, 고객·임직원 개인정보 잇따라 유출 (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2322551
+- [클릭 e종목]"LG디스플레이, OLED 성장 둔화…목표가↓" (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122216185713974
+- 새 성장축 서비스업, R&D 稅혜택 늘린다 (hankyung.com) https://www.hankyung.com/article/2026122261871
+- 전화부터 식당 예약·쇼핑까지 대신하는 AI ‘피클’, 알토스벤처스 등... (venturesquare.net) https://www.venturesquare.net/1139258/
+- 잠옷 차림으로 실종됐던 10대…3년 만에 부산에서 찾았다 (munhwa.com) https://www.munhwa.com/article/11640579?ref=naver
+- [사설] 개인정보 유출 사고 잇따르는데, 개보위는 도대체 뭐하나 (dt.co.kr) https://www.dt.co.kr/article/12102032?ref=naver
+- 삼전닉스 휘청…코스피 5100선 '도돌이표' (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000354462?division=NAVER
+- ['황' 기자의 헬로스타트업] 돈은 늘었는데 투자 건수는 줄었다 (hellot.net) https://www.hellot.net/news/article.html?no=117351
+- 모빌테크, 인도네시아 국가기본도 만든다 (sedaily.com) https://www.sedaily.com/article/20129925?ref=naver
+- 왜 증분형 게임 이 쏟아지는가? (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver&gid=1786179
+- 체육기자 선정 올해 톱뉴스는 한국 축구 월드컵 조별리그 탈락 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502086
+- “드러누워서 막았어야 했나”…후회 남긴 단일종목 레버리지 존폐기로... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10977665?ref=naver
+- 노인일자리 130만개로 늘린다…청년구직수당은 월 65만원 지급 (hankyung.com) https://www.hankyung.com/article/2026122261801
+- 한컴, 잉여현금 45% 주주환원…2030년 매출 1조원 도전 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=318342
+- 2027년 AI 공격 속도·활용 범위 확대…시큐아이, "기업, 자율방어 체계... (epnc.co.kr) https://www.epnc.co.kr/news/articleView.html?idxno=411626
+- “180만원짜리 최신폰? 필요 없어요”…‘6만원대 아이폰 ’에 푹 빠진 ... (sedaily.com) https://www.sedaily.com/article/20129920?ref=naver
+- "보고 또 봤는데 부족했다"…현대카드 정태영 해킹 사과 (sidae.com) https://www.sidae.com/article/2026122215411258935
+- 삼성전자, CES서 2027년형 사운드바 신제품 선보인다…AI 음향 제어·기... (consumernews.co.kr) https://www.consumernews.co.kr/news/articleView.html?idxno=771161
+- 한컴, 잉여현금 45% 이상 주주환원…2030년 매출 1조 AI 기업 도약 (byline.network) https://byline.network/?p=9004111222633106

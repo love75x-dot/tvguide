@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:29:10.509154+09:00",
+ "updated": "2026-12-22T17:11:03.471308+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -85,51 +85,17 @@
    ]
   },
   {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 16,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "휴온스엔, 김치 유래 기능 성 원료로 유산균 제품군 확대",
-     "link": "https://www.press9.kr/news/articleView.html?idxno=90750",
-     "t": "2026-12-22T14:56:00+09:00",
-     "by": "press9.kr"
-    },
-    {
-     "title": "아동엔 유산균·노인엔 단백질…제약사 기부도 '맞춤형'",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124672",
-     "t": "2026-12-22T14:56:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "휴온스엔, 김치 유래 유산균 활용한 면역·장 건강 제품 출시",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142873",
-     "t": "2026-12-22T14:56:00+09:00",
-     "by": "e-science.co.kr"
-    },
-    {
-     "title": "휴온스엔, 김치 유래 유산균 신제품 'K-면역 유산균' 출시",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=157989",
-     "t": "2026-12-22T13:56:00+09:00",
-     "by": "ziksir.com"
-    },
-    {
-     "title": "휴온스엔, 김치 유래 면역 기능 성 유산균 제품 선보여",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612221329406900204ead0791_12",
-     "t": "2026-12-22T13:32:00+09:00",
-     "by": "lawissue.co.kr"
-    }
-   ]
-  },
-  {
    "name": "폐암",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 16,
    "angles": [],
    "items": [
+    {
+     "title": "‘흡연의 끝은 폐암’… 담뱃갑 건강경고 문구·사진 변경",
+     "link": "https://www.viva100.com/article/20261222501236",
+     "t": "2026-12-22T17:06:00+09:00",
+     "by": "viva100.com"
+    },
     {
      "title": "\"흡연의 끝은 폐암\"…담뱃갑 건강경고 한층 강해진다",
      "link": "https://www.k-health.com/news/articleView.html?idxno=103031",
@@ -153,12 +119,46 @@
      "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46409",
      "t": "2026-12-22T12:50:00+09:00",
      "by": "hemophilia.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 15,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "김치에서 찾은 기능 성 원료…휴온스엔, 'K-면역 유산균' 출시",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516870",
+     "t": "2026-12-22T16:58:00+09:00",
+     "by": "pinpointnews.co.kr"
     },
     {
-     "title": "담뱃갑에 '흡연의 끝은 폐암' 표기 된다",
-     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019493",
-     "t": "2026-12-22T12:08:00+09:00",
-     "by": "bosa.co.kr"
+     "title": "휴온스엔, 김치 유래 기능 성 원료로 유산균 제품군 확대",
+     "link": "https://www.press9.kr/news/articleView.html?idxno=90750",
+     "t": "2026-12-22T14:56:00+09:00",
+     "by": "press9.kr"
+    },
+    {
+     "title": "아동엔 유산균·노인엔 단백질…제약사 기부도 '맞춤형'",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124672",
+     "t": "2026-12-22T14:56:00+09:00",
+     "by": "4th.kr"
+    },
+    {
+     "title": "휴온스엔, 김치 유래 유산균 활용한 면역·장 건강 제품 출시",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142873",
+     "t": "2026-12-22T14:56:00+09:00",
+     "by": "e-science.co.kr"
+    },
+    {
+     "title": "휴온스엔, 김치 유래 유산균 신제품 'K-면역 유산균' 출시",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157989",
+     "t": "2026-12-22T13:56:00+09:00",
+     "by": "ziksir.com"
     }
    ]
   },
@@ -204,9 +204,49 @@
    ]
   },
   {
+   "name": "독감",
+   "kind": "질환·증상",
+   "count": 13,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "독감 유행 주춤하는데… 입원환자 보고는 지난해 2.6배",
+     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=928471",
+     "t": "2026-12-22T16:38:00+09:00",
+     "by": "chungnamilbo.co.kr"
+    },
+    {
+     "title": "12월 말에 독감 주사 맞아도 늦지 않았다, 항체까지 딱 '2주' 걸린다",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854256",
+     "t": "2026-12-22T16:16:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "독감 후 중이염, 축농증 주의보…누런 콧물ㆍ귀 통증 계속된다면?",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145881",
+     "t": "2026-12-22T15:28:00+09:00",
+     "by": "medisobizanews.com"
+    },
+    {
+     "title": "[어린이 건강칼럼] 감기인 줄 알았던 독감 , 아이의 심장·폐까지 위협",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569046",
+     "t": "2026-12-21T21:24:00+09:00",
+     "by": "idaegu.co.kr"
+    },
+    {
+     "title": "\" 독감 사망 대부분 고령층\".. 지금이라도 접종하세요!",
+     "link": "https://mbcgn.kr/01_new/new01_view.asp?idx=413081",
+     "t": "2026-12-21T21:16:00+09:00",
+     "by": "mbcgn.kr"
+    }
+   ]
+  },
+  {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 14,
+   "count": 12,
    "angles": [
     "부작용",
     "에 좋은"
@@ -247,7 +287,7 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 13,
+   "count": 11,
    "angles": [
     "부작용"
    ],
@@ -271,65 +311,31 @@
      "by": "viva100.com"
     },
     {
-     "title": "\"고위험군 목표혈압 도달률 35%, 난치성 고혈압 원인 평가해 치료해야\"",
-     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416531",
-     "t": "2026-12-22T05:56:00+09:00",
-     "by": "monews.co.kr"
+     "title": "경산시, AI로 시민 건강 챙긴다..고혈압·당뇨병 관리 확대",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725441",
+     "t": "2026-12-21T16:56:00+09:00",
+     "by": "newsfreezone.co.kr"
     },
     {
-     "title": "고혈압 치료, 혈압 수치 넘어 '심혈관 위험도·동반 질환 ' 맞춤형으로",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551796",
-     "t": "2026-12-22T05:52:00+09:00",
-     "by": "kpanews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "독감",
-   "kind": "질환·증상",
-   "count": 12,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "12월 말에 독감 주사 맞아도 늦지 않았다, 항체까지 딱 '2주' 걸린다",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854256",
-     "t": "2026-12-22T16:16:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "독감 후 중이염, 축농증 주의보…누런 콧물ㆍ귀 통증 계속된다면?",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145881",
-     "t": "2026-12-22T15:28:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "[어린이 건강칼럼] 감기인 줄 알았던 독감 , 아이의 심장·폐까지 위협",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569046",
-     "t": "2026-12-21T21:24:00+09:00",
-     "by": "idaegu.co.kr"
-    },
-    {
-     "title": "\" 독감 사망 대부분 고령층\".. 지금이라도 접종하세요!",
-     "link": "https://mbcgn.kr/01_new/new01_view.asp?idx=413081",
-     "t": "2026-12-21T21:16:00+09:00",
-     "by": "mbcgn.kr"
-    },
-    {
-     "title": "전남광주 영하권 추위에 독감 환자 ↑",
-     "link": "https://www.nocutnews.co.kr/news/6625221?utm_source=naver&utm_medium=article&utm_campaign=20261221195841",
-     "t": "2026-12-21T19:59:00+09:00",
-     "by": "nocutnews.co.kr"
+     "title": "경산시, AI 건강관리 대상 고혈압·당뇨병 환자까지 확대",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612211535366022c923548bdf_7",
+     "t": "2026-12-21T16:14:00+09:00",
+     "by": "thepowernews.co.kr"
     }
    ]
   },
   {
    "name": "김치",
    "kind": "식품·제철",
-   "count": 10,
+   "count": 11,
    "angles": [],
    "items": [
+    {
+     "title": "김치에서 찾은 기능 성 원료…휴온스엔, 'K-면역 유산균' 출시",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516870",
+     "t": "2026-12-22T16:58:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
     {
      "title": "휴온스엔, 김치 유래 기능 성 원료로 유산균 제품군 확대",
      "link": "https://www.press9.kr/news/articleView.html?idxno=90750",
@@ -353,53 +359,6 @@
      "link": "https://www.lawissue.co.kr/view.php?ud=202612221329406900204ead0791_12",
      "t": "2026-12-22T13:32:00+09:00",
      "by": "lawissue.co.kr"
-    },
-    {
-     "title": "휴온스엔, 김치 유래 유산균으로 면역 기능 성 시장 진입",
-     "link": "https://www.datasom.co.kr/news/articleView.html?idxno=211404",
-     "t": "2026-12-22T12:12:00+09:00",
-     "by": "datasom.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "나이 들수록 근육 빠진다면…치매 위험도 살펴봐야",
-     "link": "https://zdnet.co.kr/view/?no=20261222101944",
-     "t": "2026-12-22T10:33:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "치매 위험 낮추는 식사법 있다 ‘폴리페놀’ 주목하라",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/21/2026122101081.html",
-     "t": "2026-12-22T08:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "경도인지장애 환자, 돌봄 필요한 시기 늦추려면⋯치매 고위험군 골라 집...",
-     "link": "https://kormedi.com/?p=2928572",
-     "t": "2026-12-22T06:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "[뉴공 아카이브]백세위원회: 단순 건망증과 치매 초기 증상 구별법은? ...",
-     "link": "http://www.ddanzi.com/902196464",
-     "t": "2026-12-21T20:50:00+09:00",
-     "by": "ddanzi.com"
-    },
-    {
-     "title": "타임X AI, 혈액 진단에 AI 인프라 접목…'치매 예방 플랫폼' 사업 검토",
-     "link": "https://www.hinews.co.kr/view.php?ud=2026122116561984954860f00ac1_48",
-     "t": "2026-12-21T16:58:00+09:00",
-     "by": "hinews.co.kr"
     }
    ]
   },
@@ -483,11 +442,58 @@
    ]
   },
   {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "나이 들수록 근육 빠진다면…치매 위험도 살펴봐야",
+     "link": "https://zdnet.co.kr/view/?no=20261222101944",
+     "t": "2026-12-22T10:33:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "치매 위험 낮추는 식사법 있다 ‘폴리페놀’ 주목하라",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/21/2026122101081.html",
+     "t": "2026-12-22T08:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "[뉴공 아카이브]백세위원회: 단순 건망증과 치매 초기 증상 구별법은? ...",
+     "link": "http://www.ddanzi.com/902196464",
+     "t": "2026-12-21T20:50:00+09:00",
+     "by": "ddanzi.com"
+    },
+    {
+     "title": "타임X AI, 혈액 진단에 AI 인프라 접목…'치매 예방 플랫폼' 사업 검토",
+     "link": "https://www.hinews.co.kr/view.php?ud=2026122116561984954860f00ac1_48",
+     "t": "2026-12-21T16:58:00+09:00",
+     "by": "hinews.co.kr"
+    },
+    {
+     "title": "타임X AI, 혈액 진단에 AI 접목 치매 예방 플랫폼 검토",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896820",
+     "t": "2026-12-21T15:44:00+09:00",
+     "by": "hansbiz.co.kr"
+    }
+   ]
+  },
+  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 7,
    "angles": [],
    "items": [
+    {
+     "title": "[르포] 감기로 무거웠던 몸이 한결 가벼워졌다…효소찜질의 매력",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70041",
+     "t": "2026-12-22T16:34:00+09:00",
+     "by": "newsroad.co.kr"
+    },
     {
      "title": "감기 호전되다 다시 열 나고 기침…이차적 세균성 폐렴 ‘의심’",
      "link": "https://www.busan.com/view/busan/view.php?code=2026122117521771644",
@@ -511,12 +517,6 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=853888",
      "t": "2026-12-21T11:50:00+09:00",
      "by": "jemin.com"
-    },
-    {
-     "title": "“감기 독감엔 비타민 C 한 움큼?”⋯고용량 메가도스, 신장엔 ‘독’?",
-     "link": "https://kormedi.com/?p=2927503",
-     "t": "2026-12-20T22:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -806,36 +806,6 @@
    ]
   },
   {
-   "name": "위암",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용",
-    "에 좋은",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "[칼럼] 위암의 완치를 향한 새로운 도전…'수술 전후 면역항암치료'",
-     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60525",
-     "t": "2026-12-22T08:54:00+09:00",
-     "by": "koreahealthlog.com"
-    },
-    {
-     "title": "\"위암 재발 위험, 수술 전부터 낮추는 치료 전략 필요\"",
-     "link": "https://www.monews.co.kr/news/articleView.html?idxno=416597",
-     "t": "2026-12-22T05:58:00+09:00",
-     "by": "monews.co.kr"
-    },
-    {
-     "title": "위암 유발 헬리코박터균, 면역항암제 효과 낮춘다",
-     "link": "https://sports.khan.co.kr/article/202612201647003?pt=nv",
-     "t": "2026-12-20T16:48:00+09:00",
-     "by": "sports.khan.co.kr"
-    }
-   ]
-  },
-  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 2,
@@ -943,6 +913,28 @@
      "link": "https://weekly.chosun.com/news/articleView.html?idxno=60873",
      "t": "2026-12-19T19:26:00+09:00",
      "by": "weekly.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "위암",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "[칼럼] 위암의 완치를 향한 새로운 도전…'수술 전후 면역항암치료'",
+     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60525",
+     "t": "2026-12-22T08:54:00+09:00",
+     "by": "koreahealthlog.com"
+    },
+    {
+     "title": "위암 유발 헬리코박터균, 면역항암제 효과 낮춘다",
+     "link": "https://sports.khan.co.kr/article/202612201647003?pt=nv",
+     "t": "2026-12-20T16:48:00+09:00",
+     "by": "sports.khan.co.kr"
     }
    ]
   },

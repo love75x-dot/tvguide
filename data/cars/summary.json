@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T16:29:10.509154+09:00",
+ "updated": "2026-12-22T17:11:03.471308+09:00",
  "hot": [
   {
    "name": "PV5",
-   "count": 40,
+   "count": 27,
    "prev": 1,
    "rise": -8,
    "moto": false,
@@ -39,6 +39,16 @@
    "why": []
   },
   {
+   "name": "싼타페",
+   "count": 6,
+   "prev": 45,
+   "rise": -9,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
+  },
+  {
    "name": "모델 Y",
    "count": 6,
    "prev": 2,
@@ -49,38 +59,28 @@
    ]
   },
   {
-   "name": "싼타페",
-   "count": 6,
-   "prev": 44,
-   "rise": -9,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
-  },
-  {
    "name": "쏘렌토",
-   "count": 4,
+   "count": 5,
    "prev": 2,
    "rise": -4,
    "moto": false,
    "why": []
   },
   {
-   "name": "G80",
-   "count": 3,
-   "prev": 4,
-   "rise": -5,
+   "name": "G90",
+   "count": 4,
+   "prev": 0,
+   "rise": -21,
    "moto": false,
    "why": [
     "출시"
    ]
   },
   {
-   "name": "G90",
+   "name": "G80",
    "count": 3,
-   "prev": 0,
-   "rise": -21,
+   "prev": 4,
+   "rise": -5,
    "moto": false,
    "why": [
     "출시"

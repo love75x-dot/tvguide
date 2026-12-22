@@ -1,7 +1,7 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-23 06:26 (한국 시간)
+갱신: 2026-12-23 07:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- 에일리·최시훈, 이혼 배경…"더는 사랑하지 않아, 이혼 과정 놀랍도록... (기사 12건) https://news.nate.com/view/20261222n33737
+- 에일리·최시훈, 이혼 배경…"더는 사랑하지 않아, 이혼 과정 놀랍도록... (기사 16건) https://news.nate.com/view/20261222n33737
 - '결혼 18년 차' 타블로, ♥강혜정과 각방 고백…"꽤 오래됐다, 난 괜찮... (기사 1건) https://news.nate.com/view/20261222n35679
 - 55살 이혜영, 생일 선물이 이상민의 "미안합니다"…속 뒤집고 '마이웨... (기사 1건) https://news.nate.com/view/20261222n35622
 - '4월 결혼' 솔비, ♥이규한 프러포즈에 침묵…"아직 대답 못했다"[동상... (기사 4건) https://news.nate.com/view/20261222n36639
@@ -9,30 +9,36 @@
 - "다 제 짝이 있구나" 송혜교, 이혼 7년만 결혼식에서 '눈물'…'덜덜' 떨기... (기사 1건) https://news.nate.com/view/20261222n23047
 - '김구라 아들' 그리, 팬 소통 앱에 단 5명…"팬 없어, SNS도 900명이라 ... (기사 1건) https://news.nate.com/view/20261222n36545
 - 피자스쿨인 줄 알고 1년간 伊 '피자 학교'에 메일…英 밴드, 오해 풀고 본... (기사 1건) https://news.nate.com/view/20261222n32398
-- 허경환, 깜짝 결혼 후폭풍…"'미우새'는 연기였어?" 1달 전 母발언까지 도... (기사 3건) https://news.nate.com/view/20261222n29174
+- 허경환, 깜짝 결혼 후폭풍…"'미우새'는 연기였어?" 1달 전 母발언까지 도... (기사 4건) https://news.nate.com/view/20261222n29174
 - 유진박, 제천 떡갈비집에서 지내는 근황…27만원짜리 바이올린 연주 (또모) (기사 1건) https://news.nate.com/view/20261222n21777
-- 윤정수♥원진서, 파산 직전 만났었다…"좋은 사람인 건 알았는데" (황보라 ... (기사 1건) https://news.nate.com/view/20261222n35110
+- 윤정수♥원진서, 파산 직전 만났었다…"좋은 사람인 건 알았는데" (황보라 ... (기사 2건) https://news.nate.com/view/20261222n35110
 - '조유민♥' 소연, 출산 앞두고 돌연 일주일 입원…"절대 안정" [RE:스타] (기사 1건) https://news.nate.com/view/20261222n36590
 - [ST포토] 수지-이진욱, '아직도 어색해' (기사 1건) https://news.nate.com/view/20261222n27412
 - 송선미, 사별 후 10년 홀로 키운 딸 "재혼황후 이세영 좋아해" 뭉클한 근황... (기사 1건) https://news.nate.com/view/20261222n33324
 - 유연석, '46세' 장나라 동안 외모에 깜짝…"저보다 3살 누나" (틈만나면) (기사 2건) https://news.nate.com/view/20261222n35784
-- [단독] 뉴진스 민지, 연기 활동은 탈하이브? 배우 소속사와 연기 도전 (기사 1건) https://news.nate.com/view/20261222n32936
 - '48kg까지 뺀' 54세 고소영, 깡마른 수영복 자태…"이렇게 나가도 되나" (기사 1건) https://news.nate.com/view/20261222n33409
-- 김지민, 수많은 男중 ♥김준호 선택한 이유…"코로나 때 선택지 적었다" ('... (기사 2건) https://news.nate.com/view/20261222n35442
+- 김지민, 수많은 男중 ♥김준호 선택한 이유…"코로나 때 선택지 적었다" ('... (기사 3건) https://news.nate.com/view/20261222n35442
 - "유흥업소 중독 남편, 연애 시절 양다리→폰에 女 나체 사진"(이호선 상담... (기사 2건) https://news.nate.com/view/20261222n35259
 - 넷플 제대로 일냈다…韓 1위 찍고 글로벌 톱10까지→송혜교·공유 앞세운 7... (기사 1건) https://news.nate.com/view/20261222n22133
+- 쌈디, 초2 조카 채채 위해 결심했다…"19금 가사, 이번 앨범까지만" (기사 1건) https://news.nate.com/view/20261222n17948
 
 ## 최근 연예 기사
+- 차은우, 연예 활동 불가능 문구 해명-세금 문제 진실은? (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTE91MTFLbm5CMlFaeWZmblY0WWJaTENwTEdtN3I1cnpWc3kyV0wyZURxcFJQdThpdW5fU01IRXFuNWIyRFVqelNmbFl1dkRVRk9NTnN0bHMyNTNpbUpUdHFDcUhKdXd5S3dDVWxRaUpB?oc=5
+- [S영상] MBC 새 금토드라마 ‘너의 그라운드’ 제작발표회 포토콜 현장 (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE1Fd0g0d0Y0Ukl3c2oxRjhUUEpfbXpZcFZxWnZQdmNhczBteXFlMFRSSHNQU0ZkZHNxUk1WczhVY0RLbEZJU0RILVZBS0dfcVBWWndXT0s1Z1FOUVFBcE1aemRRdnBFcGoySXRmdTFtUGtmVWVO?oc=5
 - "정자 2억 마리 있다"…김종국, 내년 2세 계획 전격 공개에 스튜디오 발칵 [옥문아] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BVkdNcURYdzVBV2tDVXpJWFd2eFNlekQ4aWVDZWJ1VWtVN2xmY2x5anR0YXJkZUZRSXdEdUVOMUxTRjJoTEV5X2QzQkNMRTA0elBENnZUX3NWRHFTODl1WVpJUkZlQQ?oc=5
 - 귀 빨개진 허경환...한 달 전 '결혼·임신' 들켰다? 무속인 예언 '소름' (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBMc0lrMUQtVnNiTTFxZlo0SkFVN0t3WndQN2duVkd5b0JQNVVLVTlLeWRLYlhlcEQ2QXUycmpwblBWN1d4RTY4WTF4VHlUUFBtb0dYU2YxNnZ0bFJjM1FiUW0xbExkQ3lvT0xGOFVfYy0zVlnSAXhBVV95cUxPR0F3Ull3em1yWFFKNHpmbVJsYjF3VVBWaW1qNTZKVExnUjdjSzZpWlBLQXFDZXhMcG9CTzdHRk5OS1FYQmlkaFZvVWJDUGZTMTd5WlRkUVM4V1JvYkJnRUFEUzlpY3kzZjZpM2VnN1RtV1pRNXBPR3k?oc=5
 - SBS 또 일낼까…캐스팅만으로 첫방 전 대작 기대감 끌어모은 '한국 드라마' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE16TlJpMW9WNzhHRk9wMFJleE5hZ1R2R2NZTXM0SlhrQ1V1ZExVUDdEVzZ0X0tkeWZqMjFhUl9ILUFPZ0M4dHVycmJUV2VqZEk5SEJYSG53?oc=5
 - 김우빈 해냈다…송혜교·공유 800억원 대작 제치고 글로벌 4위 (앳스타일) https://news.google.com/rss/articles/CBMia0FVX3lxTE1NMkJ3WjJpRWdJdFkteGp3Q25ESVBzaDU3V2xPWlBnSWlWalB6aTEtWDBZUmEtTm1NSHUwU2VzeVlvV3RiRTdfUlU0a25Ub3pwVHU3TjZCWks3V3NCa2Y0MTBXbUxDWk1EZGZJ0gFuQVVfeXFMTXJjZjR2cWdJMk5PeGtnVTJUUURNbzZ5VjlwdGcxNjMwenFPR3Q0WVFGR29iZ3VaMFp1bjF4RW5ITXlDczctaC10bHJWVFRVYnVseHZvVWJOdVp6YWhKdEJ4VWQ4ejEyRHVQNW9VM2c?oc=5
+- 소주연, 보건복지부 응급의료 홍보대사 위촉 (내외뉴스통신) https://news.google.com/rss/articles/CBMibEFVX3lxTE9zaHlpVkRGVXVEeTVWNUVqQkhlTTRHb3ZPTWVCekNCUVFYdEdvYWlfMEZ1ekdMay1PWkJGTmtlTERMVjdveEs3dy1jMEhaR3FVazJVOU5UanE3MC1waUhLM0ZZTnJkVXZGaVlGWdIBcEFVX3lxTFBJd1RmVVMwQWUyU3BYQmR2YVRtRnFoMlhxSENlQVhPVjhBV3piZTYzQU1qUVB2R1poUmdENzZNREoxQnRwUlppQXRoRmxUejNwb21mUHpIekI3MGpkN1NiWFlqVHd3ZXFlS0N5Q3R3eXE?oc=5
+- 배우 욜란다 라모스, 예능에서 한 번도 우승 못 한 카바레 출신 코미디언이 진행을 맡다 (Martin Cid Magazine) https://news.google.com/rss/articles/CBMitwJBVV95cUxPZmhKYjZuOGE0cjR5T1J1MFI2a0JKVm1fNnNuVHJYc2dqa19iZXBvRjRBVlZjWEVIdTBBMWM5NEdPSS1YM3ZIR25WREpoaEFjd20wekVvT0U2R2I0TXhzZG1IVXU3YzFDQklTanZoLUdhMHZMTFBQWkFpNkNHY2RrRlF1TzdUZmNnZXVPcjVTRmx2WUpIbWVjQjRmMjhucnZTbHNfaXdqRjJqQnE0VGgzNlRfbmRwS1dUWE53c09WSld5eGNROUhETlpJMDlaejg1RjVUOWVlazFZb1ozOTdmT1RBZlpOZDFkRGhMYWFENkc5c0hfcXZEVFhDYzMzb1ZZUDZWbnQ3YnpZUl84MWNESWU4MnFaWENtX3FsREVqMmxGWF9RUFV2ZEk2LTlXRFBNU0hLVmVpbw?oc=5
 - K-드라마 인기, 굿즈로…해외 팬도 지갑 열었다 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2aWlVTzdTdTBaWFNWbXlHTDdrQVljZ0t1TTRXRzM0VlZWdzl2TTBxQ2Z6dmtMSzBJVllZQ09GeE9RZHhRRC02bXA4b0xXR25wWExXa21fMlZQNXpjUFBoYtIBeEFVX3lxTE9NcEJDWkNHSWRYeG55eV9OZHRHVEFBcDZIaHM0cDFSQzY3UFRJbXdEOXZscDJ2X3c2Zm9udHBPb21BR0tzclBwazk4Y2pUZXNCQ21YRFY5WmdSUzMxS1ZCWWhtMWY2dHhRRHhDelJYSGZuNzJES1BCaQ?oc=5
-- 수지, 얼굴 꽁꽁 가리고 여의도 떴다…김선호와 드라마 밖에서도 인연 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hcXdSUDJ2Y05BZjR0M0RlN3hQUGU2akNwYW9pVmRNOFhmcE9kdGcwLXBiZF8tb2JidUptanlVMWZUamlHaVhZVVktQm5XaTlYb0hLbFZBelNDRk9PQzA5SlZNRFp3QQ?oc=5
+- 수지, 얼굴 꽁꽁 가리고 여의도 떴다…김선호와 드라마 밖에서도 인연 (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE02ZEUySFIxLXZJUFVCbE1YNnVFaFdjOHVzTktRYmtvUUFwakpYbjRLNnRxcmlzSlp6dWsyQ0Z0MkNVTTNna2dMVUEtOUlXNjVyRUhxWmV4YU0tOC1WWVR4Tg?oc=5
 - '자! 울어' 느낌 없는 '천천히 강렬하게'… 쓰린 과거 그리는 새 길 보여줬다 (한국일보) https://news.google.com/rss/articles/CBMibkFVX3lxTE9wV0xoaWRIQmVtZGNlZUhaSmJLX1lSLXBDdVBZbURnSXA2UFVpeGVWcGlUcms5UzViMVRmX0ZIbk50ZFFRbTNfY3Q2dEdpNXJGNk9vWWdMNHRhRWhCZ1kyT2tYSERvMDhZN3ZDdlJn0gFzQVVfeXFMUHZsUTdKLThmMGNRZUx0cWpQQXhPVU1JaTlTdkRZVHgzeEFBSFcwRUtMU1NSWDhlU1dRcVJQc1NuN2duSXNkR2R5UW5oQThydUgzOThLa0ozTmYxNGlaZkwwdEY4MlF2U0FhSEk4ZVNXMmQwZw?oc=5
 - 소지섭이 세 명의 미녀와 대결을 펼친다. (Vietnam.vn) https://news.google.com/rss/articles/CBMiY0FVX3lxTE5meTVEb3N5ZVZ0ek92a1lUaEhUSG0zU1lRNTRVbVlHZmhnQ29JVzlMYWVYY1hhZGJVSE81bGk2MzFiOHFBMkV2SXhadTRJSnU0NGFFNG1xYlpFYURvNXhyTlMxNA?oc=5
+- 정지선·김희은·조서형, SBS 새 예능 '쓰리셰프' 포스터 공개, 내년 1월 11일 첫 방송 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE56NEdiLU5XaFN0TlNydWhTdTF3MkRLd1Z1by1ZQ1J2cTF1SVpKTGRaTHNfVGhIWENiTmNQWWcxMXdITHZQQ1YyWGxUVmdZOF81TjA1bEtpdkdTTjAwb1hsWlhNRldqaU03cDFOeVZ3?oc=5
 - [피플] ‘더 시즌즈’ 부흥 이끈 성시경, ‘연예대상’ 유력 후보 되기까지 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kbXNITWJtUTZ2Wm40Nndlc1NQZTVHYUtZV2t1QlFkWmFsbWt6d3lqTTJFMF9iMUlzYXU4dnJUVnpIUGlsTU5vTWlrRHViQmxSdGdxaA?oc=5
 - '동상이몽2' 차경은, 결혼식장 '전 남친' 등장에 발칵 (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE1EN0FFTUFMSmphOUYzcl9WbVd3VE9sb2lqeVF2Ri1STTNqZ3pXLTdlX2JPYV9JdzZaZTBQcl9rcEV3UjdmWTBmY2QxQUp6TFhmemFnVkU5UmhQdTRoYWhVZllnUU9naXh3Vm0yam9Zcw?oc=5
+- '전설의 사내' 성리→장한별, 예능 훈련소 입소 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fVmNJVFV1WHluUm01cmdEWDFWREdKdEFTdG9NX1BhQXJyeXRBNThCb3ZGUkZSOVp0a0RrNGNzc1hyUlN1M20wR3JoZUQ2Q28taUN5RER3?oc=5
 - 고소영 "사우나서 엉덩이 때리는 분들도 있어" (서플 뉴스) https://news.google.com/rss/articles/CBMiXEFVX3lxTE81cXprdzN0MnlZUFRwWEhOZWJMNmVzcjBub3dLeEFEMkQzS3Fzb1EzYWdHTmhRSkhOQ0tua1Q0R3Y0MFlFTHh5ZkVXbVhSR3drRVVQR3VaUFl0ZFJq?oc=5
 - 이지혜, SBS '연예대상' 리센느와 특별 무대 불참 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTE03ZHdwS2Z4cDhuQUpvOE5YaUZFY2lkc1FfZUJUZnlHRXFfcjZRM0MyTGo2YjRiS2hVbV9qb2hUaWRYV05aT2pDOVBBNy1yWkpySzViN0F3?oc=5
 - [신간 안내] 『예수님께 배우는 선교적 드라마 작법』, (뉴스N연합) https://news.google.com/rss/articles/CBMiSkFVX3lxTE9YNEpON0o4MFdTamdlTW9xMTVqZ0ZrdzZ5VG1pVFIzT2xWb3JydTg5NFp2ck1TMlpWanRZZi1OLThDek44M2drMkdn?oc=5
@@ -41,15 +47,9 @@
 - 8세 딸에 쏟아진 악플…이지혜, ‘특혜 논란’ 연예대상 무대 결국 취소 (제민일보) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ITEt5THlrUmNHUGRJQVB2N1ZCME43eGdEQnBoVVQweGctVEJ3SVN0NWxYaldScGpYd19VTWk2aDV2TklYZGdRazIzbHpZSE04SXV3b2JpdHUySEZhcGFhQWZXeVdDVUk?oc=5
 - [TF프리즘] 2026년 크리스마스 시즌, 지역별 공연 추천 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEV3RHYlJITG9JMnBBU1gzTTdnbllUUUptTE55ODhwdlRmWVYxbFY0N3ltanlub0NlSmcxbHBGc1djV245QzJsSlZZV1l2NzUwN1FXb0pONnZ0YlhM0gFXQVVfeXFMUEg4cTI3Rk5lNVNpZmZqTmdMdURJOFlVU0Jfb1JNUlB5a1VlVHBrd2tqNHVOb25neExGNkl1RDhuYUNCLWx0X3RBeXBuRFpUTGNlYVJodkIw?oc=5
 - [해외 크리에이티브] “너 아직 그 좀비 드라마 안 봤어?” 카날플러스, 드라마를 놓치는 불안감을 공포영화로 (매드타임스) https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ob19GTUdiLWo1enM5aFhKRUhFRkRtM0NoRGFaSFBTQzViNkdHY3FNNzU3Q3AtVjZNQWdQQ2ljWkNMdjJfaWJtRGlnY3ZzRE9IR1p2X21id1dya2ZETnRDMlpBTVlHVDZoNXFIYw?oc=5
+- 김준호, 7년 만에 KBS 예능 복귀…"방송정지 된 줄 알았다" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1udXZkTmZXUGVJSXVtZ1Z4LUhpdkhJYURYWkJ5VGNqSmF3dzFsTURhNGxkeWpQQUFkTXlaenR3dHJxakV5TTV1UlF3S1ZiM0tiWkRRdWR4THk3YnlRMWNRcdIBeEFVX3lxTE44QVNpQzh5RTZJOXFpY1lPREQ5RDk2UkFwY29rSFFKX2ZsMHRPZ0l4LVZ5TVF3YWNpYm5wMEZmd25QOS1COHZ5YkpuZ0RHakYwZXdoM1Nrc1F6T3FaR2c0czdOaDFLUGhFVGFxWWhxZUdDaFBOUWtkbg?oc=5
 - 서현숙 치어리더, 금발 산타걸[O! SPORTS 숏폼] (네이트) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nN3hXQ2x4THFDZjZuN2Y3WDFNSXZwcWhDNFd5MlIxbXpQWkZhS1g1cE5vSE9MZ3A2dzBxVm5aLUdubWVXdDNPMzgzQVdTcno0SWJuSmVB?oc=5
 - '동상이몽2' 솔비, 김구라 결혼식 초대하고파…축의금 기대 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tQ2U1cF92NDJyRVVDQVZndlY4UEtuMnI5c3lQMEoxcGFUcTBRTDZRWm5oOThRUzRyVW53eE1YOFV5SVRXZW4wOTVwQTczRHhfSERYNEtTcjdjZHU3elRLZVRHcUxldw?oc=5
 - 이유진♥차경은, 결혼 전 동거‥아침부터 초밀착 스킨십 “드라마 같아” (동상이몽2) (뉴스엔) https://news.google.com/rss/articles/CBMia0FVX3lxTFAzWXEzSTVTOGRBT3B1c3g3Qmx0R21DWFdEQ3h2cWdrT0hGcTZOc2tRTnpZRTlhUjVqaDFxZVdfUUF1TmhfSE5qV0h2aTNtd0w5UzNHUEMxcURSeklwWGhxZUpiQjMzZlRiZTE4?oc=5
 - 에일리·최시훈, 충격 이혼 발표에도…결혼 사진은 여전히 '상단 고정', 럽스타도 가득 가득 그대로 (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LSWhWZXdTVnpYTm5PME90ZFd5bTVMbHFYcmczOXBmUFdGcW12eHlTUFptaW5KY2V4bUJ3MU5nVlhUOWpsODBMN3JrMkMycUx1M3drLQ?oc=5
 - '평화롭고 합리적 이혼' 에일리·최시훈, 이혼 발표 후에도 SNS 맞팔·결혼 사진도 안지운다 (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFB2TU9FN3hEZnlIQWFJWEp3YV9DcjlrQzhNWTZvODVueTJDVDFVUHdUWGJ2VHRfYXBHS1NpUENVNnhuT2J6TC1Ca202d2JMZE5CUzdtTDFLLWFzNnUzVU1oNm5mQzBLLTdMbHc1YUo0ckE?oc=5
-- 허경환 결혼 발표 하루 만에 에일리 이혼이라니..온탕과 냉탕 오간 연예계 [Oh!쎈 이슈] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxOS2dKMEhBSUd5RjVEZ2VfTWJrTlZxcjFJcHlVcm9RdExGQldVM2RvS3hobC13VjZkWTRxNml1a3VEdUQ1Y0x5ZmdMMDlOWEFDeGlkd0FDR0xhQzlmVWlWYVdoT00tdy1sOGtqMUdkSGNxUnNUWXlMY0JHdnNkcHBIZk1XSGpyVm84YWpONU9nZw?oc=5
-- '언프리티 랩스타3' 나다, ♥비연예인과 깜짝 결혼 발표.."평생 가족 되기로"[스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5XcUhDUGhBb2NoVXV5VWgxam05dDFEbVE0WWhMbi0zYjZUQmZwY1laODJSdE5DN0tEOW1Pd210VlhVRERreTk1OVVBSF9ubGNaOUt5ZzhFM1cxWTN6d2tfVk95X1BhUmdSUjZzWnMtZlV5R0U?oc=5
-- tvN ‘기프트’, 재능의 불평등과 인간의 성장 [드라마 인사이트] (케이트렌디뉴스) https://news.google.com/rss/articles/CBMicEFVX3lxTFBrV3Juc3pVNE9mOTcxMnVCUHk4YmVyaExtajZ4OEZYQmVUMXhqSll0VkZJcVAzY2pJcW5Jd2kySDNlTlBLN3BublYtTm1VVnRSeFh6ckdXVUpSTk8wdHhxVXJPdXhEZjdZMjNhNUw3T3I?oc=5
-- ‘걸그룹 출신’ 또 결혼 경사… 데뷔 14년 차 나다, 5년 열애 끝 1월 결실 (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oQndUNlFlVnRBTXFvUWZQRnRDWWJDdWRSZnhIbXZTN3RiLXFBRDY0QTZ5Y0RJTjVhVzZfOVprRmpOSEdnOUZYMnNBSy00NVBoNDlHMUI0aE0?oc=5
-- '문무' 김강우, 일촉즉발 화살 위기 엔딩...자체 최고 5.6% [종합] (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE5sdEVwLUNMSFZLU1c3Ukpnd2YwVTZ1Tk9zWHRuUVhwWnNaODBxaEhleWpfUXQ5UmVJRW9vclp3dnNGNG9wTWtqazZSclBseVpMMkxTX1p1Q1dSWEVDWEQ5QTdLeURCSEV3b05vYkk2Z1VGNjTSAXhBVV95cUxQcFlKM2dPYUJNbGY3eVlYX0tJa3hnU0s0cUJKN2UtUnEyMDgzVFNhTHhjRk9qRHFFeVJFZUdrT216Yk9qYVFiTVZiY1lnNzFDOGJpaEZGNERpUkc4Mm8tdmZDdmJZRWx2Skw5Z011STNKaEdqaW9PVjg?oc=5
-- 김재경, 첫 日드라마 성공적 마무리 “새로운 도전 됐다” (JTBC) https://news.google.com/rss/articles/CBMiakFVX3lxTFB2T2VBb2V4OG5UUWNrWThjTHUtZ05sMWlodmZTT1RJQTlVa0tOU2pKd3loRWJiVGdnQ1RQYjNIS1pyOExwS250cFJ2Zi1fRnZaY0M0UHBzRW5xaEc4S3NtakpEeHZJTlJEQmc?oc=5
-- ‘굿파트너2’ 장나라가 귀띔한 후반부, 새 인물이 큰 갈등 부른다…혜성 활약은? (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5COUUyaG5RdC05dlNuaHNEZEVMakUzVEVyT3VDbFVwYjJ2V3BwTGJMWFY4UlVyanNvNDB0ZkJJeWM4LW5iaFBkS3VvaVNDaGFrbXVmbGd3?oc=5

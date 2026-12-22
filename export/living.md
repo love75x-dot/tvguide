@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-23 06:26 (한국 시간)
+갱신: 2026-12-23 07:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **전기요금** (생활비·절약, 기사 205건) · 많이 다룬 방향: 절약
-- **김장** (계절 살림, 기사 154건) · 많이 다룬 방향: 추천
-- **난방** (계절 살림, 기사 98건) · 많이 다룬 방향: 절약
+- **김장** (계절 살림, 기사 155건) · 많이 다룬 방향: 추천
+- **난방** (계절 살림, 기사 99건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 22건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의
 - **인테리어** (인테리어·가구, 기사 12건) · 많이 다룬 방향: 추천
@@ -34,6 +34,11 @@
 - 할인행사: 블프(~2027-01-24), 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 추미애 경기도지사, 에너지부터 의료돌봄까지…사회연대경제 현장 점검 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156231
+- [위키 꿀팁 ] '택배 상자' 잘라 선반에 깔아 보세요…병이 미끄러지지 않... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185571
+- [행복한 동행⑱] " 김장 김치에 담긴 따뜻한 마음에 감동"… 영웅들 마음... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3459354
+- [Who Is ?] 양경훈 코미팜 각자대표이사 회장 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=454607
+- 겨울 자외선에 난방 건조까지… 푸석해진 피부, GPH콜라겐 주목 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202347.html
 - [산업용 전기요금 지방시대](3) 비수도권 전력값 낮아지는 구조… “민... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221038482960362
 - [산업용 전기요금 지방시대](2) “年수백억 원가 절감”… 철강ㆍ시멘트... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221216340180389
 - [산업용 전기요금 지방시대](1) 서울과 멀수록 전기料 싸진다…내년 4월... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221213336680388
@@ -49,8 +54,3 @@
 - [출근길포인트]정부, 2030년까지 공적주택 119만가구 공급…재정 지원 강... (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330962
 - 전기차 폐배터리의 변신, 제주에선 집 난방 에 쓴다 (donga.com) https://www.donga.com/news/Society/article/all/20261222/135249901/2
 - 가정용 전기요금 , 내년 상반기 인상 추진 (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/23/SRYTNXGK25ALVIT3VXHBN6BMNQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- "설치비 60% 지원받고 전기요금 연 3000만원 절감"… 시흥 아파트에 115k... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93370
-- 공장 전기요금 , 수도권에서 멀어질수록 더 깎아준다 (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/23/ZIDKTD33F5E6DAWHQ3CKRPMLXQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- “코트 깃 파운데이션 얼룩”… 세탁 소에 위치·처리 내역 알리세요 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=428083
-- MG태화새마을금고, 김장 담가 취약계층에 전달 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075930
-- 우리요양병원, 복산동행정복지센터에 김장 100포기 전달 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075934

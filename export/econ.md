@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-23 06:26 (한국 시간)
+갱신: 2026-12-23 07:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 43곳)
-   - 서울역~금천구청·온수~인천 등 철도 지하화 https://www.segye.com/newsView/20261222516210?OutUrl=naver
-   - 도시경쟁력 세계 5위 서울…'삶의 질 특별시' 향해 주거·환경·교통 혁... https://www.dailian.co.kr/news/view/1730471/?sc=Naver
-   - [오늘의 주요일정]국토교통부(12월23일 수요일) https://www.newsis.com/view/NISX20261222_0003920116
-2. **부동산 호재** (언론사 14곳)
-   - 건설사 10곳 정비사업 77조 원 잔치…'8년 연속' 1위 현대건설 https://www.news1.kr/realestate/general/6395512
-   - 대전·충남 혁 신도시 운명의 날…2차 공공기관 이전에 쏠린 눈 https://www.cctoday.co.kr/news/articleView.html?idxno=2242653
-   - 재개발 로 흩어진 금은방 품는다… 종로 귀금속지구 2.8배로 확대 추진 https://biz.chosun.com/real_estate/real_estate_general/2026/12/23/5VQJIWMZ65EUNFAF3FEP7J7KCQ/?utm_source=naver&utm_medium=original&utm_campaign=biz
+1. **도로·교통·철도 호재** (언론사 42곳)
+   - 대구·경북 광역철도 망 확충 본격화…8개 사업 4조9000억원 반영 https://daily.hankooki.com/news/articleView.html?idxno=1438186
+   - SOC 숙원사업 첫 삽 뜬 강원…교통 오지 벗을 '격자망' 구축 https://www.yna.co.kr/view/AKR20261222167600062?input=1195m
+   - '의정부역 펠리스타워 양우내안애', 8호선 연장·GTX-C 품은 경기 북부 ... https://www.ksilbo.co.kr/news/articleView.html?idxno=1075908
+2. **부동산 호재** (언론사 18곳)
+   - 낡은 창원 마천일반산업단지, 친환경·첨단 공간으로 탈바꿈 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261223.99099007573
+   - [더벨][2027 HD현대 프리뷰] 미국 조선소 착공 원년…시험대 선 '정기선... https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612211414084520103690
+   - 24억이면 둔촌 신축도, 송파 재건축 도…깊어진 매수자 고민 [주간이집] https://www.hankyung.com/article/2026122254256
 3. **정책브리핑** (언론사 8곳)
    - 물 채움 없는 백제문화제, 금빛 모래톱 되찾아 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795067&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=
    - 노후 산업단지 재생사업 신규 대상지 3곳 선정 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795066&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=
    - 충남 서천에서 규모 3.6 지진 발생 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795065&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 22곳)
-   - " 월급 200만원 주제에"…숙소 환불 안 되자 직원 학력 비하한 제주 신혼... https://www.newsis.com/view/NISX20261222_0003918631
-   - [단독] '감봉 처분' 병사 월급 더 깎이나…군, 감봉 비율 상향 검토 https://www.news1.kr/diplomacy/defense-diplomacy/6395489
-   - 美 연말 쇼핑 지출 5% 증가…고물가에도 소비 증가율 작년 두 배 https://www.news1.kr/world/international-economy/6395814
-5. **반도체** (언론사 16곳)
-   - [뉴욕증시] 美 반도체 규제 속 엔비디아 신용 강등…필리 4.6% 급락 https://news.einfomax.co.kr/news/articleView.html?idxno=4450911
-   - 반도체 온기 내수로… 2027년 민간소비 2.3% 성장 전망 [2027 경제정책 방... https://www.segye.com/newsView/20261222516409?OutUrl=naver
-   - 미장은 산타랠리 국장은 사탄랠리?…반도체 쏠림에 웃지 못하는 증시 https://www.news1.kr/finance/general-stock/6395640
-6. **1인당 GDP** (언론사 8곳)
+4. **월급·생활 속 경제** (언론사 25곳)
+   - 현금 바닥난 에싸, 직원은 연봉 동결·오너는 배당 https://dealsite.co.kr/articles/174872
+   - "공무원 월급 3개월 치 빠졌다?"…경기도 42조 예산안 새벽 통과 https://www.edaily.co.kr/News/Read?newsId=02397686645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 양다리 남편, 유흥업소 중독‥폰에 나체 사진 도박게임, 월급 속이고 영... https://www.newsen.com/news_view.php?uid=202612230631171710
+5. **반도체** (언론사 23곳)
+   - 美증시, 대중 반도체 규제에 기술주 '와르르'…나스닥 1.08% 하락 https://www.dailian.co.kr/news/view/1730795/?sc=Naver
+   - 美 반도체 수출 규제에 엔비디아 신용등급 강등까지… 뉴욕증시 닷새 만... https://www.chosun.com/economy/int_economy/2026/12/23/PJV5CLST2RA4HOGJWGABHE4L3U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+   - [뉴욕증시] 반도체가 끊은 나흘 랠리…나스닥 1.08% 하락 https://www.financialpost.co.kr/news/articleView.html?idxno=308273
+6. **코스피** (언론사 12곳)
+   - 시총 격차 불과 1조 원대…삼성물산·KB금융·셀트리온, 코스피 ‘톱10’... https://www.sedaily.com/article/20129847?ref=naver
+   - 대형 증권사 8곳, 내년 코스피 상단 7500∼9000 제시 https://www.slist.kr/news/articleView.html?idxno=791785
+   - 美 반도체주 급락에 코스피 하방 압력…5100선 방어 관건 https://www.ebn.co.kr/news/articleView.html?idxno=1735032
+7. **1인당 GDP** (언론사 6곳)
+   - 일본 1인당 GDP 한국 재역전…불과 6달러 차이, 올해 전망은? https://www.topstarnews.net/news/articleView.html?idxno=16307312
+   - 1인당 GDP 5만달러 가시권…가계소득 확산은 과제 https://www.straightnews.co.kr/news/articleView.html?idxno=318346
    - 1인당 GDP 5만달러 고지… 환율 1388.7원이 관건 https://biz.sbs.co.kr/article_hub/20000354510?division=NAVER
-   - 내년 1인당 GDP 5만달러 보인다… 환율 1,388.7원 밑돌면 달성 https://www.yna.co.kr/view/AKR20261222163900002?input=1195m
-   - 日 1인당 GDP, 3년만에 韓추월 https://www.hankyung.com/article/2026122365241
-7. **코스피** (언론사 12곳)
-   - 내년 코스피 전망은…증권사들, 코스피 상단 7500∼9000 제시 https://biz.sbs.co.kr/article_hub/20000354527?division=NAVER
-   - "1월엔 탐욕 12월엔 공포"… 코스피 22% 올랐는데 투자심리 '꽁꽁' https://www.news1.kr/finance/general-stock/6395659
-   - 내년 증시 전망은…증권사들, 코스피 상단 '7,500∼9,000' 제시 https://www.yna.co.kr/view/AKR20261222137600008?input=1195m
-8. **민생** (언론사 12곳)
-   - ‘曺탄핵’에 멈춰선 민생 입법…일몰법 9건 오늘 처리 전망 https://www.sedaily.com/article/20129896?ref=naver
-   - "내 삶은 팍팍" 성장률 4% 온기 안 퍼진다...정부 '민생' 내세운 이유 https://www.mt.co.kr/economy/2026/12/23/2026122218415776554
-   - 내년 우리 경제 화두는 ‘양극화 완화’...민생 프로젝트 50조 푼다 [Pic... https://www.sedaily.com/article/20129888?ref=naver
-9. **광역철** (언론사 12곳)
-   - 국가철도공단,'대구권 광역철도 설계'부터 '나눔'까지 http://www.ccnnews.co.kr/news/articleView.html?idxno=419949
-   - 홍천군·양평군, 용문~홍천 광역철도 예타 통과 1주년 맞아 새로운 100년... https://www.kukinews.com/article/view/kuk202612230001?mtm_campaign=naver
-   - 홍천·양평, “용문~홍천 광역철도 적기 착공 위해 협력” https://www.kwnews.co.kr/article/20261222500883
-10. **1유 1달러** (언론사 5곳)
-   - 유로화, 올해 9% 급락해 11년 만에 최대 낙폭…“내년 ‘1유로=1달러’ ... https://www.hani.co.kr/arti/international/international_general/1293258.html
-   - 유로화 올해 9％↓…내년 '1유로=1달러' 붕괴 전망 https://www.slist.kr/news/articleView.html?idxno=791781
-   - 유로화 올해 9％↓…내년 '1유로=1달러' 붕괴 전망 https://biz.sbs.co.kr/article_hub/20000354488?division=NAVER
+8. **조희대 탄핵** (언론사 5곳)
+   - 민주당 김민석·한병도, 조희대 탄핵 소통과 일몰 민생법안 처리 촉구 http://www.breaknews.com/1263060
+   - [천지일보 이슈 종합] 조희대 탄핵 규탄 대학생 총궐기·연세대 중앙대 ... https://www.newscj.com/news/articleView.html?idxno=3459771
+   - 하룻밤 새 5개 대학 '조희대 탄핵 규탄' 가결…7개 대학 총회에 총궐기... https://www.newsworks.co.kr/news/articleView.html?idxno=907762
+9. **1위** (언론사 6곳)
+   - 미래에셋자산운용, ETF 브랜드평판 1위…삼성자산운용 2위 https://www.pinpointnews.co.kr/news/articleView.html?idxno=516973
+   - DK아시아, 시행사 브랜드평판 1위…호반건설 11% 상승 https://www.pinpointnews.co.kr/news/articleView.html?idxno=516972
+   - 서울사이버대 12월 브랜드평판 1위…서울디지털대 19% 상승 https://www.pinpointnews.co.kr/news/articleView.html?idxno=516970
+10. **100만원** (언론사 5곳)
+   - 100만원 빌리고 월 1만원씩 갚는다…정부, 서민 대출 신설 https://www.thescoop.co.kr/news/articleView.html?idxno=312737
+   - 100만원 빌려 월 1만원씩 상환… ‘금융 사다리’ 놓는다 https://www.seoul.co.kr/news/economy/finance/2026/12/23/20261223029002?wlog_tag3=naver
+   - 100만원 저리 대출·일자리 등에 50조 쏟겠다는데… 민생 처방, 실효성 ... https://www.hankookilbo.com/news/article/A2026122213390000217?did=NA
 
 ## 신청 마감 임박
 - 통합 신청 서 연내 제출해야 하는데…충남대 통합 재심의는 내년? (마감 2026-12-31) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745563&ref=A
@@ -51,33 +51,33 @@
 - 전북교육청, 교육급여 바우처 방문 신청 운영 (마감 2027-02-26) https://news.skbroadband.com/news/articleView.html?idxno=246514
 
 ## 최근 24시간 소식
-- 물 채움 없는 백제문화제, 금빛 모래톱 되찾아 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795067&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=
-- [뉴욕증시] 美 반도체 규제 속 엔비디아 신용 강등…필리 4.6% 급락 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450911
-- [논객 단상] 전문경영인은 '파리목숨'...총수는? (nongaek.com) http://www.nongaek.com/news/articleView.html?idxno=97937
-- 서민 저 금리 대출 확대…임대주택 문턱도 낮춘다 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008905646&plink=ORI&cooper=NAVER
-- "활동 사실상 불가능"...전역 앞둔 차은우에 소속사가 내린 판단, 무슨 ... (fnnews.com) https://www.fnnews.com/news/202612230611373502
-- [2027 경제정책방향] ② 일자리 6할이 ‘노인 공공’…연체 폭탄엔 31조... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221604387650469
-- [2026 대한경제 건설대상] 건설금융대상-신용보증기금 (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211603072420260
-- [2026 대한경제 건설대상] 엔지니어링대상-동명기술공단 (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211711221060282
-- [2026 대한경제 건설대상] 민간투자대상-한국종합기술 (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211729287500285
-- [2026 대한경제 건설대상] <국토교통부 장관상> 프롭테크 부문 - 이제이... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211251357500176
-- [2026년을 빛낸 건축사사무소] 행림종합건축사사무소 (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211710344440281
-- 공공공사 예정가격 뿌리 '노임ㆍ자재단가' 손본다 (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221458331830448
-- 양천구, 내년 ‘농식품 바우처’ 25% 인상·수산물까지 확대…4인 가구... (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065561174111003
-- 강남 급매물 늘어도 '그림의 떡'…"강남불패 무너졌다 보긴 일러" (newsis.com) https://www.newsis.com/view/NISX20261222_0003918867
-- [2026 결산-건설] 하자 보수 거절 불만 가장 많아…분양 조건 변경·계약... (consumernews.co.kr) https://www.consumernews.co.kr/news/articleView.html?idxno=771111
-- 대한광통신 5%대 하락…광통신주 약세 속 우리넷 홀로 올라 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=638463
-- 내년 코스피 전망은…증권사들, 코스피 상단 7500∼9000 제시 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000354527?division=NAVER
-- 하룻밤 새 5개 대학 '조희대 탄핵 규탄' 가결…7개 대학 총회에 총궐기... (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=907762
-- 내년엔 美中 ‘관리 모드’ 전망…미북대화 성사 가능성은 낮아 (sedaily.com) https://www.sedaily.com/article/20129933?ref=naver
-- CXL주 전반 약세…SK하이닉스 6%대, 오킨스전자 8%대 하락 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=638462
-- EU, ‘유제품 보복 관세’ 中 WTO에 제소… “11.7% 부과는 규칙 위반” (g-enews.com) https://www.g-enews.com/view.php?ud=2026122218211216730c8c1c064d_1
-- 심상록 도의원, 교육행정위원회 우수위원상 수상 (joygm.com) http://www.joygm.com/news/articleView.html?idxno=215701
-- 명함 뚜껑을 덮자, 시가 열렸다…황현주 시집 『구름을 신은 발』 (abcn.kr) https://www.abcn.kr/news/articleView.html?idxno=95932
-- [오늘 부동산 ] 李대통령 “전월세 씨 안 말랐다”지만…매물 절반은 '강... (dailian.co.kr) https://www.dailian.co.kr/news/view/1730744/?sc=Naver
-- 효과 좋은 유방암약, 비급여 장벽에 막혀... "해답은 선별급여" (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81940
-- 신약 약가협상에 '국내시험성적서' 돌발 변수… 제약사 '당혹' (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81941
-- 국민은 글로벌 제약사에 "신약, 그 이상을 원한다" (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81926
-- 차기 식약처장 하마평… 서경원 전 평가원장·박실비아 연구위원 물망 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81949
-- 서울 전세 매물 늘지만 2년전 대비 30%↓…세입자 체감 전세 난 여전[집... (sedaily.com) https://www.sedaily.com/article/20129875?ref=naver
-- 보험사 배타적사용권 40건, 생보 늘고 손보 '뒷걸음'…삼성생명·한화손... (consumernews.co.kr) https://www.consumernews.co.kr/news/articleView.html?idxno=771131
+- [판세] 공부상 등재현황 실제와 다를 때 종부세 합산과세 판단기준 (sejungilbo.com) https://www.sejungilbo.com/news/articleView.html?idxno=61335
+- 산타 떠난 자리, 로봇이 꿰찰까…증시 순환매 기대감 (dailian.co.kr) https://www.dailian.co.kr/news/view/1730703/?sc=Naver
+- [2026 증시 결산·下] 500조 시대 열고도 주춤한 ETF…레버리지·채권혼... (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261221500704
+- 대구·경북 광역철도 망 확충 본격화…8개 사업 4조9000억원 반영 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1438186
+- LG화학 아베오 신장암약 '포티브다', 유럽 제네릭 경쟁 예고 (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=71050
+- SK바이오팜 세노바메이트, 美 전신발작 허가 신청…유럽은 미신청 방침 (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=71045
+- XRP 589달러면 시총 37조달러…리플 전 CTO 게시물에 술렁 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516976
+- 자본규제, 부동산 은 조이고 기업금융은 풀어야 [서지용의 금융 톡톡] (dailian.co.kr) https://www.dailian.co.kr/news/view/1730286/?sc=Naver
+- [격변 2026] 허리띠 졸라맨 1년…한은 ‘긴축’이 남긴 것은 (dailian.co.kr) https://www.dailian.co.kr/news/view/1730491/?sc=Naver
+- [전날 애프터마켓] 삼성전자·SK하이닉스 낙폭 확대…데스틴파워 상승폭... (etoday.co.kr) https://www.etoday.co.kr/news/view/2664256
+- 민주당 김민석·한병도, 조희대 탄핵 소통과 일몰 민생법안 처리 촉구 (breaknews.com) http://www.breaknews.com/1263060
+- 국민의힘 장동혁·정점식, 대법원장 탄핵 철회·한준호 사퇴 촉구 (breaknews.com) http://www.breaknews.com/1263058
+- [글로컬] '만보기로 100원씩 모아…한달 식비 3만원' (yna.co.kr) https://www.yna.co.kr/view/AKR20261222174400546?input=1195m
+- 100만원 빌리고 월 1만원씩 갚는다…정부, 서민 대출 신설 (thescoop.co.kr) https://www.thescoop.co.kr/news/articleView.html?idxno=312737
+- 개미 빠진 곱버스 잔치…증시 급락에 외국인·기관은 웃었다 (dailian.co.kr) https://www.dailian.co.kr/news/view/1730630/?sc=Naver
+- [2026 유통 결산㊤] 개인정보 유출부터 담합까지…논란으로 얼룩진 유통... (socialvalue.kr) https://www.socialvalue.kr/news/view/1065577123939508
+- 이중근 부영그룹 회장의 남다른 사회공헌...기업 울타리 넘어 국가적 과... (asiaa.co.kr) https://www.asiaa.co.kr/news/articleView.html?idxno=277301
+- 美증시, 대중 반도체 규제에 기술주 '와르르'…나스닥 1.08% 하락 (dailian.co.kr) https://www.dailian.co.kr/news/view/1730795/?sc=Naver
+- [무신사 대 올리브영] [무신사] 뷰티 안착 '산 넘어 산'…소싱·수익성·... (dealsite.co.kr) https://dealsite.co.kr/articles/175060
+- [인뱅 출범 10년] [케이뱅크] 몸집 커졌지만…주가는 반토막, 수익성도... (dealsite.co.kr) https://dealsite.co.kr/articles/174992
+- 유가 급등에도..뉴욕에선 주요국 환율 '관망', 美국채금리는 '혼조' (choicenews.co.kr) http://www.choicenews.co.kr/news/articleView.html?idxno=174261
+- [테일러메이드 이후 F&F] 높아진 ‘본전’ 문턱에 투자금 회수 택했다 (dealsite.co.kr) https://dealsite.co.kr/articles/175059
+- [이나인페이 IPO 재점검] ②줄어든 이익, 늘어날 해킹 청구서 (theviewers.co.kr) https://theviewers.co.kr/View.aspx?No=4367282
+- [오늘의 주요일정·23일] 한성숙 총리 제2차 공공기관 지방이전 계획 발... (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248836
+- [워크아웃 졸업반 태영건설] 허리띠 졸라맨 3년…판관비 25%·인력 23% 줄... (dealsite.co.kr) https://dealsite.co.kr/articles/174989
+- [KBS 열린토론] 김종인 “또 비대위원장? 민주당 살릴 방안은 있지만…... (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745956&ref=A
+- SOC 숙원사업 첫 삽 뜬 강원…교통 오지 벗을 '격자망' 구축 (yna.co.kr) https://www.yna.co.kr/view/AKR20261222167600062?input=1195m
+- 李 “내년 국민 삶 대반전의 해”…청년 10명 중 1명만 ‘자가’ [한강... (segye.com) https://www.segye.com/newsView/20261222518530?OutUrl=naver
+- [더벨][2027 포스코 프리뷰] 관세 장벽·중국 과잉 '이중 역풍'…신산업... (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612211436133240104750
+- [데스크칼럼] "이재명 정부에 기대 높았던 게 아니라, 그냥 못하는 정부... (jasm.co.kr) https://www.jasm.co.kr/news/view/328867/?sc=Naver

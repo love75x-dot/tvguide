@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-23T00:10:53.525486+09:00",
+ "updated": "2026-12-23T00:46:29.583078+09:00",
  "car": [
   {
    "name": "현대차",
-   "count": 40,
+   "count": 41,
    "items": [
+    {
+     "title": "‘메이드 인 유럽’ 지위 빼앗길라… 현대차 비상등",
+     "link": "https://www.joongang.co.kr/article/25490019",
+     "t": "2026-12-23T00:30:00+09:00",
+     "by": "joongang.co.kr"
+    },
     {
      "title": "현대차 사내 물류타워 외벽에 880㎡ 규모 미디어아트 점등",
      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075951",
@@ -28,19 +34,19 @@
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745717&ref=A",
      "t": "2026-12-22T21:40:00+09:00",
      "by": "kbs.co.kr"
-    },
-    {
-     "title": "박민우 현대차·기아 AVP본부장 사장, '2026 자동차인' 산업부문 혁신상",
-     "link": "http://www.inews24.com/view/9991043",
-     "t": "2026-12-22T20:46:00+09:00",
-     "by": "inews24.com"
     }
    ]
   },
   {
    "name": "카고 하이루프",
-   "count": 16,
+   "count": 17,
    "items": [
+    {
+     "title": "\"차 안에서 허리 펴고 일한다\"… 4790만원 ' 기아 PV5 카고 하이루프' 계...",
+     "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93373",
+     "t": "2026-12-23T00:44:00+09:00",
+     "by": "woodkorea.co.kr"
+    },
     {
      "title": "기아 , PV5 카고 하이루프 사전계약…270만원 인상된 4790만원",
      "link": "https://www.gpkorea.com/news/articleView.html?idxno=149887",
@@ -64,12 +70,6 @@
      "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160289036179162",
      "t": "2026-12-22T15:40:00+09:00",
      "by": "siminilbo.co.kr"
-    },
-    {
-     "title": "기아 , 지붕 295㎜ 높인 'PV5 카고 하이루프' 22일 계약 개시",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2507283",
-     "t": "2026-12-22T15:40:00+09:00",
-     "by": "enewstoday.co.kr"
     }
    ]
   },
@@ -183,8 +183,14 @@
   },
   {
    "name": "반도체",
-   "count": 19,
+   "count": 20,
    "items": [
+    {
+     "title": "이창용 전 총재 \"반도체 호황, 구조개혁 기회로 활용해야\"…2027 경제 전...",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790353",
+     "t": "2026-12-23T00:42:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "머스크, 반도체에 80억 달러 투자…테슬라 AI 기술 내재화 속도",
      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98508",
@@ -208,12 +214,6 @@
      "link": "https://www.inthenews.co.kr/news/article.html?no=96277",
      "t": "2026-12-22T16:52:00+09:00",
      "by": "inthenews.co.kr"
-    },
-    {
-     "title": "정부, 반도체 전력망 예타 면제·2.5조 보증..SK하이닉스 용인 1호 1분기...",
-     "link": "https://kpenews.com/View.aspx?No=4370232",
-     "t": "2026-12-22T16:20:00+09:00",
-     "by": "kpenews.com"
     }
    ]
   }

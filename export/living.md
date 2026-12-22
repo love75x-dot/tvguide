@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-23 00:10 (한국 시간)
+갱신: 2026-12-23 00:46 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **전기요금** (생활비·절약, 기사 198건) · 많이 다룬 방향: 절약
+- **전기요금** (생활비·절약, 기사 201건) · 많이 다룬 방향: 절약
 - **김장** (계절 살림, 기사 152건) · 많이 다룬 방향: 추천
 - **난방** (계절 살림, 기사 98건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 22건) · 많이 다룬 방향: 절약
@@ -34,6 +34,9 @@
 - 할인행사: 블프(~2027-01-24), 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 가정용 전기요금 , 내년 상반기 인상 추진 (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/23/SRYTNXGK25ALVIT3VXHBN6BMNQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- "설치비 60% 지원받고 전기요금 연 3000만원 절감"… 시흥 아파트에 115k... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93370
+- 공장 전기요금 , 수도권에서 멀어질수록 더 깎아준다 (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/23/ZIDKTD33F5E6DAWHQ3CKRPMLXQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - “코트 깃 파운데이션 얼룩”… 세탁 소에 위치·처리 내역 알리세요 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=428083
 - MG태화새마을금고, 김장 담가 취약계층에 전달 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075930
 - 우리요양병원, 복산동행정복지센터에 김장 100포기 전달 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075934
@@ -51,6 +54,3 @@
 - 공릉동 비선어린이집 아이들 김장 ·바자회로 모은 118만5000원 노원문화... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10977729?ref=naver
 - 아유미, 남편도 비싸다고 욕한 고가 주방용품 … “칼 한 자루에 30만원·... (isplus.com) https://isplus.com/article/view/isp202612220189
 - 동대문구, 난방 비 부담 큰 이웃에 겨울이불 470채 지원 (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=325750
-- 박희정 용인특례시의원, 공무국외출장 사무 관리비 1억 7786만 원 증빙 요... (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726501
-- '지산지소' 내세운 산업용 지역 요금 제인데… 울산, 높은 자급률에도 홀... (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=397447
-- 울산 역차별 지역 요금 제 전면 보완해야 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589600

@@ -1,22 +1,34 @@
 {
- "updated": "2026-12-23T00:10:53.525486+09:00",
+ "updated": "2026-12-23T00:46:29.583078+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 56,
+   "count": 58,
    "pinned": true,
    "items": [
     {
-     "title": "홍천·양평, “용문~홍천 광역철도 적기 착공 위해 협력”",
-     "link": "https://www.kwnews.co.kr/article/20261222500883",
-     "t": "2026-12-23T00:22:00+09:00",
-     "by": "kwnews.co.kr"
+     "title": "국가철도공단,'대구권 광역철도 설계'부터 '나눔'까지",
+     "link": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419949",
+     "t": "2026-12-23T00:42:00+09:00",
+     "by": "ccnnews.co.kr"
+    },
+    {
+     "title": "담양군, 세일즈 행정 통했다…기본소득·도로망 등 확보",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000096193",
+     "t": "2026-12-23T00:30:00+09:00",
+     "by": "jnilbo.com"
     },
     {
      "title": "홍천군·양평군, 용문~홍천 광역철도 예타 통과 1주년 맞아 새로운 100년...",
      "link": "https://www.kukinews.com/article/view/kuk202612230001?mtm_campaign=naver",
      "t": "2026-12-23T00:22:00+09:00",
      "by": "kukinews.com"
+    },
+    {
+     "title": "홍천·양평, “용문~홍천 광역철도 적기 착공 위해 협력”",
+     "link": "https://www.kwnews.co.kr/article/20261222500883",
+     "t": "2026-12-23T00:22:00+09:00",
+     "by": "kwnews.co.kr"
     },
     {
      "title": "서울역∼금천구청역 등 전국 12개 철도 지하화 추진",
@@ -41,26 +53,20 @@
      "link": "https://www.geconomy.co.kr/news/article.html?no=327119",
      "t": "2026-12-22T23:28:00+09:00",
      "by": "geconomy.co.kr"
-    },
-    {
-     "title": "전남광주시, 광역철도 2개·도로 3개 국비 지원 길 열렸다",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=521284",
-     "t": "2026-12-22T23:16:00+09:00",
-     "by": "newsworker.co.kr"
-    },
-    {
-     "title": "광주~화순·나주 철도 잇고 장성·나주 도로 넓힌다…2조8713억 반영",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891682",
-     "t": "2026-12-22T23:04:00+09:00",
-     "by": "getnews.co.kr"
     }
    ]
   },
   {
    "name": "부동산 호재",
-   "count": 17,
+   "count": 18,
    "pinned": true,
    "items": [
+    {
+     "title": "인천항 내항 1·8부두 재개발 착공…20년 시민 숙원사업 본격화",
+     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2427542",
+     "t": "2026-12-23T00:34:00+09:00",
+     "by": "webeconomy.co.kr"
+    },
     {
      "title": "\"홍천 역세권 종착역 넘어 수요창출형 복합자산 개발 해야\"",
      "link": "https://www.kado.net/news/articleView.html?idxno=2093304",
@@ -102,12 +108,6 @@
      "link": "https://www.mhns.co.kr/news/articleView.html?idxno=773553",
      "t": "2026-12-22T21:44:00+09:00",
      "by": "mhns.co.kr"
-    },
-    {
-     "title": "인천 내항 1·8부두 재개발 본격화, 19년 숙원사업 첫 삽",
-     "link": "https://www.livesnews.com/news/article.html?no=67379",
-     "t": "2026-12-22T21:42:00+09:00",
-     "by": "livesnews.com"
     }
    ]
   },
@@ -193,8 +193,14 @@
   },
   {
    "name": "반도체",
-   "count": 20,
+   "count": 18,
    "items": [
+    {
+     "title": "이창용 전 총재 \"반도체 호황, 구조개혁 기회로 활용해야\"…2027 경제 전...",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790353",
+     "t": "2026-12-23T00:42:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "반도체 인버스 ETF·ETN 급등…최대 12%↑",
      "link": "http://www.kjdaily.com/article.php?aid=1797952944696201276",
@@ -218,12 +224,6 @@
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=638452",
      "t": "2026-12-23T00:06:00+09:00",
      "by": "cbci.co.kr"
-    },
-    {
-     "title": "“반도체 호황, 내년까지 간다”…한국 경제 성장률 3.9% 전망",
-     "link": "https://www.joongang.co.kr/article/25489971",
-     "t": "2026-12-23T00:01:00+09:00",
-     "by": "joongang.co.kr"
     }
    ]
   },
@@ -264,42 +264,6 @@
    ]
   },
   {
-   "name": "반영",
-   "count": 15,
-   "items": [
-    {
-     "title": "경기도 철도지하화 4개 사업 국가계획 반영…7조 7,000억원 투입 전망",
-     "link": "http://www.inews24.com/view/9991049",
-     "t": "2026-12-23T00:11:00+09:00",
-     "by": "inews24.com"
-    },
-    {
-     "title": "광주~화순·나주 철도 잇고 장성·나주 도로 넓힌다…2조8713억 반영",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891682",
-     "t": "2026-12-22T23:04:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "대구·경북 7조 규모 광역철도 ·도로 사업 반영",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745789&ref=A",
-     "t": "2026-12-22T22:01:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "경기도 철도지하화 4개 사업 국가계획 반영… 7조7000억 규모",
-     "link": "https://gg.newdaily.co.kr/site/data/html/2026/12/22/2026122250341.html",
-     "t": "2026-12-22T21:16:00+09:00",
-     "by": "gg.newdaily.co.kr"
-    },
-    {
-     "title": "대구권 광역 교통 신규 6건 · 계속 11건, 국가계획 반영",
-     "link": "https://www.tbc.co.kr/news/view?pno=20261222164530AE00561&id=214891",
-     "t": "2026-12-22T21:12:00+09:00",
-     "by": "tbc.co.kr"
-    }
-   ]
-  },
-  {
    "name": "철도",
    "count": 14,
    "items": [
@@ -336,9 +300,51 @@
    ]
   },
   {
+   "name": "반영",
+   "count": 14,
+   "items": [
+    {
+     "title": "경기도 철도지하화 4개 사업 국가계획 반영…7조 7,000억원 투입 전망",
+     "link": "http://www.inews24.com/view/9991049",
+     "t": "2026-12-23T00:11:00+09:00",
+     "by": "inews24.com"
+    },
+    {
+     "title": "광주~화순·나주 철도 잇고 장성·나주 도로 넓힌다…2조8713억 반영",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891682",
+     "t": "2026-12-22T23:04:00+09:00",
+     "by": "getnews.co.kr"
+    },
+    {
+     "title": "대구·경북 7조 규모 광역철도 ·도로 사업 반영",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745789&ref=A",
+     "t": "2026-12-22T22:01:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "경기도 철도지하화 4개 사업 국가계획 반영… 7조7000억 규모",
+     "link": "https://gg.newdaily.co.kr/site/data/html/2026/12/22/2026122250341.html",
+     "t": "2026-12-22T21:16:00+09:00",
+     "by": "gg.newdaily.co.kr"
+    },
+    {
+     "title": "대구권 광역 교통 신규 6건 · 계속 11건, 국가계획 반영",
+     "link": "https://www.tbc.co.kr/news/view?pno=20261222164530AE00561&id=214891",
+     "t": "2026-12-22T21:12:00+09:00",
+     "by": "tbc.co.kr"
+    }
+   ]
+  },
+  {
    "name": "광역철",
    "count": 14,
    "items": [
+    {
+     "title": "국가철도공단,'대구권 광역철도 설계'부터 '나눔'까지",
+     "link": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419949",
+     "t": "2026-12-23T00:42:00+09:00",
+     "by": "ccnnews.co.kr"
+    },
     {
      "title": "홍천군·양평군, 용문~홍천 광역철도 예타 통과 1주년 맞아 새로운 100년...",
      "link": "https://www.kukinews.com/article/view/kuk202612230001?mtm_campaign=naver",
@@ -362,19 +368,19 @@
      "link": "https://www.globalepic.co.kr/view.php?ud=2026122216581957775f69d33b22_29",
      "t": "2026-12-22T22:36:00+09:00",
      "by": "globalepic.co.kr"
-    },
-    {
-     "title": "김병내 광주 남구청장, 광주~나주 광역철도 효천역 경유 확정 성과 이끌...",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891676",
-     "t": "2026-12-22T22:12:00+09:00",
-     "by": "getnews.co.kr"
     }
    ]
   },
   {
    "name": "1인당 GDP",
-   "count": 6,
+   "count": 7,
    "items": [
+    {
+     "title": "일본 1인당 GDP, 3년 만에 한국 추월…격차는 단 6달러",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000096506",
+     "t": "2026-12-23T00:27:00+09:00",
+     "by": "jnilbo.com"
+    },
     {
      "title": "韓 추월한 일본…\"작년 1인당 GDP 6달러차 역전\"",
      "link": "https://www.slist.kr/news/articleView.html?idxno=791779",
@@ -398,12 +404,6 @@
      "link": "https://www.khan.co.kr/article/202612222243001",
      "t": "2026-12-22T22:43:00+09:00",
      "by": "khan.co.kr"
-    },
-    {
-     "title": "日 1인당 GDP, 3년 만에 한국 추월…불과 6달러 차이",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=06179526645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-22T22:34:00+09:00",
-     "by": "edaily.co.kr"
     }
    ]
   }

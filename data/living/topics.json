@@ -1,14 +1,32 @@
 {
- "updated": "2026-12-23T00:10:53.525486+09:00",
+ "updated": "2026-12-23T00:46:29.583078+09:00",
  "topics": [
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 198,
+   "count": 201,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "가정용 전기요금 , 내년 상반기 인상 추진",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/SRYTNXGK25ALVIT3VXHBN6BMNQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-23T00:46:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "\"설치비 60% 지원받고 전기요금 연 3000만원 절감\"… 시흥 아파트에 115k...",
+     "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93370",
+     "t": "2026-12-23T00:34:00+09:00",
+     "by": "woodkorea.co.kr"
+    },
+    {
+     "title": "공장 전기요금 , 수도권에서 멀어질수록 더 깎아준다",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/ZIDKTD33F5E6DAWHQ3CKRPMLXQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-23T00:33:00+09:00",
+     "by": "chosun.com"
+    },
     {
      "title": "'지산지소' 취지 무색해진 전기요금 차등제",
      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075974",
@@ -20,24 +38,6 @@
      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075941",
      "t": "2026-12-23T00:04:00+09:00",
      "by": "ksilbo.co.kr"
-    },
-    {
-     "title": "산업용 지역 전기요금 , 내년 4월부터 11개 지역 차등 적용",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=428076",
-     "t": "2026-12-23T00:04:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "눈 뜨면 이자만 126억원… 전기요금 동결에 한전 '첩첩산중'",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612220218&t=NN",
-     "t": "2026-12-22T22:45:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "대구·경북 제조업체 전기요금 부담 던다",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569210",
-     "t": "2026-12-22T21:34:00+09:00",
-     "by": "idaegu.co.kr"
     }
    ]
   },
@@ -699,22 +699,6 @@
    ]
   },
   {
-   "name": "밀폐용기",
-   "kind": "주방·생활용품",
-   "count": 1,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "[위키꿀팁] 두부 개봉 후 냉장 보관 며칠, 물은 매일 갈고 '밀폐용기'에...",
-     "link": "https://www.wikitree.co.kr/articles/1184702",
-     "t": "2026-12-20T00:42:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
    "name": "배수구",
    "kind": "청소·세탁",
    "count": 1,
@@ -799,6 +783,20 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=428083",
      "t": "2026-12-23T00:10:00+09:00",
      "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "에너지바우처",
+   "kind": "생활비·절약",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "부여군, 에너지바우처 신청 31일까지 접수",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097504",
+     "t": "2026-12-21T13:34:00+09:00",
+     "by": "shinailbo.co.kr"
     }
    ]
   }

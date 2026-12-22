@@ -1,14 +1,14 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-23 00:10 (한국 시간)
+갱신: 2026-12-23 00:46 (한국 시간)
 ## 지금 자동차 이슈
-1. **현대차** (언론사 40곳)
+1. **현대차** (언론사 41곳)
+   - ‘메이드 인 유럽’ 지위 빼앗길라… 현대차 비상등 https://www.joongang.co.kr/article/25490019
    - 현대차 사내 물류타워 외벽에 880㎡ 규모 미디어아트 점등 https://www.ksilbo.co.kr/news/articleView.html?idxno=1075951
    - 현대차 울산공장 미디어아트 보러 오세요! http://www.ujeil.com/news/articleView.html?idxno=397449
-   - 현대차 울산공장 물류타워 미디어아트로 수놓아 https://www.ulsanpress.net/news/articleView.html?idxno=589651
-2. **카고 하이루프** (언론사 16곳)
+2. **카고 하이루프** (언론사 17곳)
+   - "차 안에서 허리 펴고 일한다"… 4790만원 ' 기아 PV5 카고 하이루프' 계... https://www.woodkorea.co.kr/news/articleView.html?idxno=93373
    - 기아 , PV5 카고 하이루프 사전계약…270만원 인상된 4790만원 https://www.gpkorea.com/news/articleView.html?idxno=149887
    - [오토 뉴스브리핑] 기아 , ‘더 기아 PV5 카고 하이루프’ 계약 개시 https://www.asiatime.co.kr/article/20261222500450
-   - 기아 , 적재용량 5165ℓ 'PV5 카고 하이루프' 출시 … 4790만원 http://www.biztribune.co.kr/news/articleView.html?idxno=364884
 3. **자율주행** (언론사 21곳)
    - 산악 급경사·급커브가 강점으로… 자율주행 검증 메카 된 강원 https://www.fnnews.com/news/202612221815330135
    - 강원도·강원TP, 자율주행 거점 도약…도심·산악 한곳서 검증 https://www.fnnews.com/news/202612221009324385
@@ -21,14 +21,14 @@
    - “수입 전기차 시장 3위로 도약”..볼보, ‘EX90’·‘ES90’ 전기차 포... https://www.dailycar.co.kr/content/news.html?type=view&autoId=63472
    - 출고 4년 만에 냉각수 ‘줄줄’…현대차 전기차 에 무슨 일? https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745717&ref=A
    - K-배터리·소재 신·증설 잇단 제동… 전기차 캐즘 장기화에 '급브레이크... https://sateconomy.co.kr/news/view/1065615029899076
-6. **반도체** (언론사 19곳)
+6. **반도체** (언론사 20곳)
+   - 이창용 전 총재 "반도체 호황, 구조개혁 기회로 활용해야"…2027 경제 전... https://www.gukjenews.com/news/articleView.html?idxno=3790353
    - 머스크, 반도체에 80억 달러 투자…테슬라 AI 기술 내재화 속도 https://www.thefairnews.co.kr/news/articleView.html?idxno=98508
    - 호남권 반도체 국가산단 7월 지정…미래기술에는 4조 푼다 [2027 경제정책... https://www.fnnews.com/news/202612221808577293
-   - '피지컬 AI 반도체 솔루션' 랜서세미컨덕터, 스타트업 분야 '기업대상' https://www.mt.co.kr/industry/2026/12/22/2026122217063849133
 
 ## 지금 화제인 차
 - **사이버트럭** 기사 19건 · 중고차 시세
-- **PV5** 기사 17건 · 출시, 사전계약
+- **PV5** 기사 18건 · 출시, 사전계약
 - **GV90** 기사 10건
 - **스포티지** 기사 8건
 - **모델 Y** 기사 7건 · 판매 1위
@@ -54,10 +54,10 @@
    - 5만원→34만원대… AI 해킹 공포에 몸값 '껑충'[종목e슈] https://www.edaily.co.kr/News/Read?newsId=01082406645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
    - 나인뷰, 나주다 스쿨 해킹 ···회원 7017명 개인정보 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4029552
    - [W 언박싱] 집에 현금 챙겨둬라?… 해킹 공포에 떠는 유럽 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745861&ref=A
-2. **반도체** (언론사 27곳)
+2. **반도체** (언론사 26곳)
+   - 삼성전자, 딥엑스와 AI 반도체 협력…파운드리 생태계 확대 http://www.kjdaily.com/article.php?aid=1797953313696085276
    - SK하이닉스, 美 실리콘밸리에 AI 반도체 테스트베드 구축 http://www.kjdaily.com/article.php?aid=1797952837696203276
    - “중국 추격 늦출 수 있지만, K 반도체 설 자리 좁아질 수도” https://www.joongang.co.kr/article/25490010
-   - 거래소, 반도체 ·방산·원전 기업 코스닥 상장 지원 http://www.kjdaily.com/article.php?aid=1797952348696090276
 3. **유출** (언론사 25곳)
    - 나인뷰, 나주다 스쿨 해킹 ···회원 7017명 개인정보 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4029552
    - [단독] 한전 해킹 에 ‘비공개 군사자료’ 무더기 유출 …“안보 위협 가... https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745859&ref=A
@@ -66,16 +66,20 @@
    - 투어비스도 뚫렸다…올 하반기 여행업계 보안 사고 잇따라 https://www.traveltimes.co.kr/news/articleView.html?idxno=500980
    - 금융권 AI 보안 외부 협력 https://www.newsclaim.co.kr/news/articleView.html?idxno=3088077
    - 안양시, 올해 경기도 시군 정보 보안 관리 실태 평가 1위 https://www.getnews.co.kr/news/articleView.html?idxno=891675
-5. **삼성전자** (언론사 17곳)
+5. **삼성전자** (언론사 18곳)
+   - 삼성전자, 딥엑스와 AI 반도체 협력…파운드리 생태계 확대 http://www.kjdaily.com/article.php?aid=1797953313696085276
    - 삼성전자 노태문, 내년 TV·가전·폰에 에이전틱 AI 탑재…맡길 범위는... https://www.wikitree.co.kr/articles/1185541
    - [마켓인사이드] 미국 반도체 수출규제 파장…엔비디아 타격, 삼성전자·... https://www.news2day.co.kr/article/20261222500370
-   - 스마트폰 AP 2년 연속 한파 전망...삼성전자 '엑시노스2700, 새 돌파구될... https://sateconomy.co.kr/news/view/1065616689041153
 6. **SK하이닉스 실리콘밸리** (언론사 10곳)
    - SK하이닉스, 美 실리콘밸리에 AI 반도체 테스트베드 구축 http://www.kjdaily.com/article.php?aid=1797952837696203276
    - SK하이닉스, 美 실리콘밸리에 AI 데이터센터 구축…엔비디아·AMD와 메모... https://www.joongangenews.com/news/articleView.html?idxno=572986
    - SK하이닉스, 美 실리콘밸리에 AI 테스트베드 구축…차세대 메모리 검증 https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612222050344940506
 
 ## 최근 자동차·오토바이 소식
+- "차 안에서 허리 펴고 일한다"… 4790만원 ' 기아 PV5 카고 하이루프' 계... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93373
+- 이창용 전 총재 "반도체 호황, 구조개혁 기회로 활용해야"…2027 경제 전... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3790353
+- ‘유럽산’ 범위 놓고 회원국 이견… EU 산업가속화법 합의 불발 (chosun.com) https://www.chosun.com/economy/industry-company/2026/12/23/BNEHEBNA75GSJBZDCSZT4H5R3I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- ‘메이드 인 유럽’ 지위 빼앗길라… 현대차 비상등 (joongang.co.kr) https://www.joongang.co.kr/article/25490019
 - 김제시, 미래 산업 재편 시동... '청사진'을 '성장동력'으로 만들 실행력... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=735506
 - AP위성 상한가·한컴위드 25.9%↑…우주항공·보안주 강세 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797952770696198276
 - [중앙시평] 대신할 수 없는 시행착오 (joongang.co.kr) https://www.joongang.co.kr/article/25490005
@@ -92,12 +96,18 @@
 - [The초점] 포스트 ITS 강릉, ‘유산’을 ‘실질적 부(富)’로 바꾸는 실... (kwnews.co.kr) https://www.kwnews.co.kr/article/20261221500429
 - [특집]미래차 산업 기반 다진 강원, 이제는 기업 성장과 산업 도약으로 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261222500145
 - 산악 급경사·급커브가 강점으로… 자율주행 검증 메카 된 강원 (fnnews.com) https://www.fnnews.com/news/202612221815330135
-- 강원도·강원TP, 자율주행 거점 도약…도심·산악 한곳서 검증 (fnnews.com) https://www.fnnews.com/news/202612221009324385
-- 머스크, 반도체에 80억 달러 투자…테슬라 AI 기술 내재화 속도 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=98508
-- EU 제품안전 규제 강화…"수출기업, 리스크평가 문서화해야" (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=39000
-- [사설]내년 공공 일자리 150만 개… 구조 개혁 없인 ‘일회성 진통제’ (donga.com) https://www.donga.com/news/Opinion/article/all/20261222/135250959/2
 
 ## 최근 IT 소식
+- 수천억 낸 특권층에만 미공개 첨단 AI 서비스 … ‘ AI 계급 사회’ 열린... (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/23/GAWACRNKYJGA5A7ZVSMB4U3PVI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 일 시켰더니 ‘딸’ 만들고 결혼식… AI 에이전트 ‘섬뜩한 딴짓’ (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/23/SFV37CAB3FAMZJY4NCXP5HNWRY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- AI 가 굴려준다… 뜨거워지는 증권사 ‘로보 연금’ 경쟁 (chosun.com) https://www.chosun.com/economy/money/2026/12/23/FSU4MPCMLNB7PA46VEQTGETAXM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 요리하려는데 식재료가 반격한다! 4인 협동 게임 '헌트 미 어 밀' 공개 (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229472
+- 단일종목 레버리지 7개월 만에 퇴출 위기…거래대금 98% 급감 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797953585696100276
+- 앤스로픽 ‘클로드 오퍼스 5.6’… 성능 높이고 가격 유지 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/23/XSR2JMDN4ZGUJLC6QSQXF52BXQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 말로 지시하니… AI 가 인터넷 접속해 세제 주문 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/23/LAPKBHL32JBMHEGEPNOZF4HJ74/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 공공 일자리 150만개 중 130만개가 고령자 몫 (chosun.com) https://www.chosun.com/national/labor/2026/12/23/KW5OJ7GL5VH6FJ63BCG5ZZAF4M/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- ‘안전’ 외치면서도… 오픈AI-앤스로픽, 멈추지 않는 신모델 경쟁 (donga.com) https://www.donga.com/news/Economy/article/all/20261222/135250015/2
+- 삼성전자, 딥엑스와 AI 반도체 협력…파운드리 생태계 확대 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797953313696085276
 - AI 성장 둔화 우려에 기술주 급락…"수요는 공급 크게 웃돌아" (tokenpost.kr) https://www.tokenpost.kr/news/cryptocurrency/458855
 - SK하이닉스, 美 실리콘밸리에 AI 반도체 테스트베드 구축 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797952837696203276
 - “중국 추격 늦출 수 있지만, K 반도체 설 자리 좁아질 수도” (joongang.co.kr) https://www.joongang.co.kr/article/25490010
@@ -108,13 +118,3 @@
 - 거래소, 반도체 ·방산·원전 기업 코스닥 상장 지원 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797952348696090276
 - 딥시크, 무료 챗봇에 쓴 만큼 내는 종량제 도입 준비 보도…경쟁사 월정... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185547
 - 투어비스도 뚫렸다…올 하반기 여행업계 보안 사고 잇따라 (traveltimes.co.kr) https://www.traveltimes.co.kr/news/articleView.html?idxno=500980
-- 이번에는 내가 출근길 승객을 태운다! 지하철 대전 퍼즐 '모닝러시', 29일... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229468
-- 신제품 살 이유 만들라…삼성의 화두 ‘스며든 AI’ (joongang.co.kr) https://www.joongang.co.kr/article/25489988
-- 5만원→34만원대… AI 해킹 공포에 몸값 '껑충'[종목e슈] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01082406645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- [Biz & Now] KB금융, 오픈AI와 ‘AI 전환’방안 논의 (joongang.co.kr) https://www.joongang.co.kr/article/25489978
-- 빅테크들, 최신 AI 사용 문턱 높인다 (joongang.co.kr) https://www.joongang.co.kr/article/25489979
-- 中 연구진, 美 AI로 암호 해독 돌파구 찾았다…글로벌 안보 비상 (dailian.co.kr) https://www.dailian.co.kr/news/view/1730619/?sc=Naver
-- [직썰 2026 결산] 편의점은 신선식품, 배달앱은 화장품…'경계' 허문 유... (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=158006
-- 붉은사막부터 레데리2까지… 스팀 겨울 할인, 최대 90% 할인 게임 은? (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1200371
-- [김대호 진단] 인공지능 위기 경보! "비상식량 비축령" (g-enews.com) https://www.g-enews.com/view.php?ud=202612221534215423906806b77b_1
-- 나인뷰, 나주다 스쿨 해킹 ···회원 7017명 개인정보 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029552

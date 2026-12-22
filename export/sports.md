@@ -1,5 +1,5 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-23 00:10 (한국 시간)
+갱신: 2026-12-23 00:46 (한국 시간)
 ## 지금 화제인 선수·팀
 - **손흥민** (축구, 기사 68건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **이강인** (축구, 기사 60건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
@@ -7,9 +7,9 @@
 - **김민재** (축구, 기사 31건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
 - **강소휘** (배구, 기사 17건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
 - **김연경** (배구, 기사 16건) · 많이 다룬 방향: 대표팀, 경기 결과
-- **안세영** (기타 종목, 기사 12건) · 많이 다룬 방향: 경기 결과
+- **안세영** (기타 종목, 기사 13건) · 많이 다룬 방향: 경기 결과
+- **황희찬** (축구, 기사 13건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **양의지** (야구, 기사 12건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
-- **황희찬** (축구, 기사 12건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **KBL** (농구, 기사 11건) · 많이 다룬 방향: 경기 결과
 - **KBO** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 부상
 - **V리그** (배구, 기사 11건) · 많이 다룬 방향: 경기 결과, 대표팀
@@ -44,6 +44,12 @@
    - '기성용· 손흥민 이어 역대 3번째' 이강인 "더 좋은 선수가 되기 위해 노... https://www.mydaily.co.kr/page/view/2026122223285575454
 
 ## 최근 24시간 스포츠 소식
+- ML도 궁금하다, 20억 韓 유망주 '유격수-투수' 이도류 가능할까…본인 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122216510417881
+- "KIA 우승 폭죽도 싫었다, 그래서 더 이기고 싶었다" 임기영의 고백…2년... (xportsnews.com) https://www.xportsnews.com/article/2231320
+- 최가온, 가디언 선정 '올해 빛낸 10대 스타' 한국인 유일 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854376
+- "일본 국가대표 망신이다!" 황희찬에게 뚫리고 실점까지 허용한 이타쿠... (osen.co.kr) http://www.osen.co.kr/article/G1112926248
+- [오피셜] 안세영 새해 부산행! 깜짝 '공식발표'…2027 코리아오픈 부산... (xportsnews.com) https://www.xportsnews.com/article/2231323
+- 한국에 0-1 무너진 뒤 대혼란…눈 뜨고 코 베인 카타르, 유럽 명장 선임... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102667
 - “2026년은 나의 해”…입이 귀에 걸린 김기동, K리그 이어 KFA까지 ‘감... (segye.com) https://www.segye.com/newsView/20261223500234?OutUrl=naver
 - ‘스파이크 대신 키스’ 실바, 남편과 함께한 달콤한 MVP 시상식[지형준... (osen.co.kr) http://www.osen.co.kr/article/G1112926389
 - 美'뉴스위크'도 놀랐다! '이런 방법도 있구나'...로렌젠, KT계약 시즌중... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-22/202612230100132190009903
@@ -68,9 +74,3 @@
 - "서브+리시브 아예 안 됐다" 완패 돌아본 1위팀 감독, 그래서 더 아쉬운... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/23/2026122217515565900
 - 최정민 배구 1등 인기녀 등극! → 올스타전 실바 vs 타나차 내전도 성사 (sportschosun.com) https://www.sportschosun.com/volleyball/2026-12-22/202612220100129400009704
 - 문수 야외 빙상장 24일 개장, 대형지붕 설치로 휴장 최소화 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075965
-- "이러면 앞으로 누가 배구를 하겠나" 현역도 입 열었다, '최고연봉자' 강... (sportschosun.com) https://www.sportschosun.com/volleyball/2026-12-22/202612220100132050009897
-- GS칼텍스전 6연패 끊어내고 함박웃음 지은 도로공사 김영래 감독 “마음... (segye.com) https://www.segye.com/newsView/20261222519597?OutUrl=naver
-- '허탈' 2세트 12-6에서 역전패, 접전 극복 못하며 선두 탈환 실패..."0-3으... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122221460124450
-- '친정팀 상대 펄펄' 강소휘 반등 비결? 김영래 감독 "지도자보다 동료 ... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/23/2026122220250090351
-- 이강인, 축구협회 선정 올해의 선수 2연패 (joongang.co.kr) https://www.joongang.co.kr/article/25489969
-- [오피셜] 충격 '공식발표', 손흥민 우승 꿈 박살내고 MLS 떠난다..."재계... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1746281

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-23 06:08 (한국 시간)
+갱신: 2026-12-23 06:26 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 45건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
 - **폐암** (질환·증상, 기사 20건)
@@ -36,6 +36,7 @@
 - 한림대의료원, '마이티 한림 4.0 비전' 2026년 연구성과 발표 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733027
 - 패션도 식품 도 화장품으로…K뷰티 열풍에 업종 경계 허물었다[2026년 유... (news1.kr) https://www.news1.kr/industry/distribution/6395393
 - 모닝커피 마셔야 화장실 가는데…두 잔 마시면 오히려 변비? (segye.com) https://www.segye.com/newsView/20261223501062?OutUrl=naver
+- 모닝커피 마셔야 화장실 가는데…두 잔 마시면 효과 없다고? (segye.com) https://www.segye.com/newsView/20261223501062?OutUrl=naver
 - 미 제약사 암젠의 9조 원대 승부수…RNA 신약 개발의 승부처가 바뀐다 (g-enews.com) https://www.g-enews.com/view.php?ud=202612221932145947fda4f5ab74_1
 - “귀만 봐도 치매 압니다” 30년 명의가 경고한 위험 신호 5 (joongang.co.kr) https://www.joongang.co.kr/article/25490036
 - 비만학생 ‘학교에서 발견-병원서 치료’ 시스템 구축해야 (donga.com) https://www.donga.com/news/Health/article/all/20261222/135241487/2
@@ -47,4 +48,3 @@
 - “17kg 감량 후에도 늘씬”… 김민하가 푹 빠진 ‘이 운동’, 뭐지? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202743.html
 - 매일 사과식초 마시면 8㎏ 빠진다던 연구, 결국 철회됐다…남은 건 치아... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854384
 - 휴온스엔, 김치 유래 유산균 담은 'K-면역 유산균' 적용한 건강기능식품 ... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217160
-- [메디컬 live] 30대 혈압 경계 비율 37.6%…젊다고 안심할 수 없다 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217159

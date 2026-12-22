@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-23 06:08 (한국 시간)
+갱신: 2026-12-23 06:26 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차** (언론사 42곳)
    - [2027 모빌리티 전망] 현대차·대한항공이 여는 미래 이동…육·공 영토... https://www.financialpost.co.kr/news/articleView.html?idxno=308151
@@ -50,14 +50,14 @@
    - 배달 오토바이 는 아파트가 막고…비용은 플랫폼이 내라? https://daily.hankooki.com/news/articleView.html?idxno=1437636
 
 ## 지금 IT 이슈
-1. **반도체** (언론사 33곳)
+1. **반도체** (언론사 34곳)
+   - 美 반도체 지수 4.57% 급락…대중 수출 규제·엔비디아 신용등급 강등 https://www.news1.kr/world/international-economy/6395820
+   - 트럼프, 반도체 수출통제 대폭 강화 법안에 '침묵' https://www.jnilbo.com/news/articleView.html?idxno=90000096585
    - 美 반도체 수출통제에 中·동맹국 동시 반발…中 보복 예고·EU는 '주권... https://www.newspim.com/news/view/20261223000044
-   - [2027 전자·전기 전망] AI가 가른 명암…반도체 독주, 세트· 부품 돌파... https://www.financialpost.co.kr/news/articleView.html?idxno=308180
-   - 중국 반도체 업계 2028년 내다보며 기술자립 총력···“한국과의 협력... https://www.khan.co.kr/article/202612230600121
-2. **보안** (언론사 27곳)
+2. **보안** (언론사 28곳)
+   - 에스투더블유, 한국마이크로소프트와 AI 보안 협력 https://sports.khan.co.kr/article/202612230624003?pt=nv
+   - 국내외 보안 사고 9건 동시다발···규모 미공개·관리 취약점 노출 잇... https://www.globale.co.kr/news/articleView.html?idxno=42429
    - S2W, MS 손잡고 금융권 AI 보안 사업 키운다 https://www.sedaily.com/article/20129831?ref=naver
-   - KB금융, 오픈AI와 손잡고 AX· 보안 강화 https://www.seoul.co.kr/news/economy/finance/2026/12/23/20261223031006?wlog_tag3=naver
-   - [이코노 브리핑] KB금융, 오픈AI와 보안 강화 등 협력 외 https://www.segye.com/newsView/20261222515961?OutUrl=naver
 3. **해킹** (언론사 26곳)
    - 해킹 후폭풍 딛고 AI에 베팅…통신 3사, 신뢰 회복 관건 [2026 산업 결산... https://www.kukinews.com/article/view/kuk202612220205?mtm_campaign=naver
    - [2026결산/금융지주·은행] '순익 20조' 눈앞에도 AI 해킹·연체율 이중... https://www.smartbizn.com/news/articleView.html?idxno=162976
@@ -76,6 +76,7 @@
    - SK하이닉스, 美 실리콘밸리에 AI 테스트베드 구축…차세대 메모리 검증 https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612222050344940506
 
 ## 최근 자동차·오토바이 소식
+- EU, ‘유제품 보복 관세’ 中 WTO에 제소… “11.7% 부과는 규칙 위반” (g-enews.com) https://www.g-enews.com/view.php?ud=2026122218211216730c8c1c064d_1
 - 이엘일렉트릭, 충전 핵심부품 국산화로 환경공단 이사장상 수상 (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376450
 - 국내 전기차 가격 3년 새 885만원 낮아져 (segye.com) https://www.segye.com/newsView/20261222516234?OutUrl=naver
 - 한·에콰도르 SECA 28일 조기 발효…5일 만에 관세 두 차례 인하 (ajunews.com) https://www.ajunews.com/view/20261222173957499
@@ -95,9 +96,18 @@
 - 내수 급감 위기, ‘해외 전용 픽업’ 역수입으로 뚫는다… BYD의 생존 전... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122217580555480c8c1c064d_1
 - [미래차 인사이드] "LG전자 인도 전장, 세부시장 20% 쥔다"…증권가 수익... (g-enews.com) https://www.g-enews.com/view.php?ud=202612230443022602bd56fbc3c_1
 - [오늘의 주요일정]국토교통부(12월23일 수요일) (newsis.com) https://www.newsis.com/view/NISX20261222_0003920116
-- 번호판 없는 차 75대, 야밤에 北으로…中, 제재 어기고 차량 수출 정황 (news1.kr) https://www.news1.kr/nk/politics-diplomacy/6395545
 
 ## 최근 IT 소식
+- 美, 자국 데이터센터 中 원격접속도 차단 [외신 헤드라인] (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000354520?division=NAVER
+- 미라네트워크(MIRA), 스털링 투표 마감일 20%대 급등…선물 정산 단축·... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854409
+- 에스투더블유, 한국마이크로소프트와 AI 보안 협력 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612230624003?pt=nv
+- 美 반도체 지수 4.57% 급락…대중 수출 규제·엔비디아 신용등급 강등 (news1.kr) https://www.news1.kr/world/international-economy/6395820
+- [2026 결산-카드] "모르는 새 매달 빠져나갔다"…유료 부가서비스 도둑... (consumernews.co.kr) https://www.consumernews.co.kr/news/articleView.html?idxno=771147
+- 내년 코스피 전망은…증권사들, 코스피 상단 7500∼9000 제시 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000354527?division=NAVER
+- 사내 베타도 건너뛴 네이버… AI 비서 '버드' 7주 만에 내놨다 (news1.kr) https://www.news1.kr/it-science/internet-platform/6395233
+- 국내외 보안 사고 9건 동시다발···규모 미공개·관리 취약점 노출 잇... (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42429
+- 현금 없는 세상 된다더니…“집에 비상용 현금 챙겨둬야” 유럽의 심상... (seoul.co.kr) https://www.seoul.co.kr/news/economy/2026/12/23/20261223500006?wlog_tag3=naver
+- 트럼프, 반도체 수출통제 대폭 강화 법안에 '침묵' (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000096585
 - “집에 현금 꼭 챙겨두세요”…유럽서 날아온 섬뜩한 경고, 왜 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02148406645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 美 호텔에 전화하고 친구와 약속도 잡고…해시드 AI 비서 ‘부이’ 써보... (sedaily.com) https://www.sedaily.com/article/20129946?ref=naver
 - '김택진 원톱' 복귀한 엔씨…연고점 반토막·신작 줄연기 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=897137
@@ -108,13 +118,3 @@
 - [진단] 비대면진료 24일 개막…제도와 임상 사이 '안전의 간극' (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424830
 - 손님은 이미 카톡에 있었다...카카오가 채팅방에 '쇼핑몰'을 차려준 이... (insight.co.kr) https://www.insight.co.kr/news/587155
 - 2026년 글로벌 화장품 업계 10대 뉴스 (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336989
-- 가전 업계 AI 달고 ‘집 안의 비서’ 승부수… 새 성장동력 박차 (segye.com) https://www.segye.com/newsView/20261222516214?OutUrl=naver
-- [2026 식음료·유통 10대 뉴스] 개인정보 유출에 조단위 과징금까지…내... (news2day.co.kr) https://www.news2day.co.kr/article/20261221500284
-- [2026 게임 결산] 글로벌 흥행작은 웃고, 부진작은 생존 기로 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261222500412
-- 해킹 후폭풍 딛고 AI에 베팅…통신 3사, 신뢰 회복 관건 [2026 산업 결산... (kukinews.com) https://www.kukinews.com/article/view/kuk202612220205?mtm_campaign=naver
-- AI 공조 격돌…삼성 'M&A' vs. LG '자력 승부' (newstopkorea.com) https://www.newstopkorea.com/ko-kr/articles/49710
-- 삼성전자, 12년 만에 헤드폰 출시 준비… 클립형·귀걸이형 이어폰까지... (biz.chosun.com) https://biz.chosun.com/it-science/ict/2026/12/23/PTMX3XK7O5EEDHU2QLZKBLZ3ZU/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- [비즈톡톡] 스마트폰 안 바꾸는 소비자들… 삼성·애플·구글, ‘갈아타... (biz.chosun.com) https://biz.chosun.com/it-science/ict/2026/12/23/TBEMBUNEABBUNJXLHY5PWSRSLE/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 韓 이어 대만서도 메타와 거리 둔 쿠팡… AI 쇼핑 독자노선 걷나 (inews24.com) http://www.inews24.com/view/9990918
-- 中 AI 사용량 34주 연속 美 제쳐…딥시크만 홀로 56% 점유 [정다은의 차이... (sedaily.com) https://www.sedaily.com/article/20129782?ref=naver
-- 올해 ‘턴어라운드’ 성공한 엔씨, ‘글로벌·장르 다각화’로 승부수 ... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122214225033693

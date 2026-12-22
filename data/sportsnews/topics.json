@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-23T06:08:52.357155+09:00",
+ "updated": "2026-12-23T06:26:07.269755+09:00",
  "topics": [
   {
    "name": "손흥민",
    "kind": "축구",
-   "count": 73,
+   "count": 74,
    "angles": [
     "경기 결과",
     "이적·계약",
     "대표팀"
    ],
    "items": [
+    {
+     "title": "비피셜 떴다! 축구 못하는데 동료 복은 많다...히샬리송, 손흥민 이어 1...",
+     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701269",
+     "t": "2026-12-23T06:20:00+09:00",
+     "by": "interfootball.co.kr"
+    },
     {
      "title": "손흥민 발끝에도 못 미치는데 신뢰 굳건하다...데 제르비, '2골' 솔란케...",
      "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701266",
@@ -33,12 +39,6 @@
      "title": "[오피셜] MLS '공식발표', 손흥민 시즌 첫 우승 기회 참가 불발...북중미...",
      "link": "https://www.sportschosun.com/football/2026-12-23/202612230100132430009915",
      "t": "2026-12-23T03:35:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "[공식발표]' 손흥민 의 LA FC' 메시의 인터 마이애미 제쳤다…북중미 클럽...",
-     "link": "https://www.sportschosun.com/football/2026-12-22/202612230100131090009829",
-     "t": "2026-12-23T01:40:00+09:00",
      "by": "sportschosun.com"
     }
    ]
@@ -297,6 +297,47 @@
    ]
   },
   {
+   "name": "KBO",
+   "kind": "야구",
+   "count": 13,
+   "angles": [
+    "이적·계약",
+    "부상"
+   ],
+   "items": [
+    {
+     "title": "‘2억 원 남았다’ 가장 뜨거운 KBO 오프 시즌→‘총액 1000억 원 임박’",
+     "link": "https://sports.donga.com/sports/article/all/20261223/135251715/1",
+     "t": "2026-12-23T06:27:00+09:00",
+     "by": "sports.donga.com"
+    },
+    {
+     "title": "메이저리거 ' KBO 대거 이적' 현실화?…美 매체, KT 로렌젠 '시즌 중 MLB 복...",
+     "link": "https://www.xportsnews.com/article/2231328",
+     "t": "2026-12-23T01:20:00+09:00",
+     "by": "xportsnews.com"
+    },
+    {
+     "title": "'2년 계약' 2027년 끝나고 은퇴? \"박수칠 때 떠나기 싫다\"… KBO 역사 바꿀...",
+     "link": "https://www.sportschosun.com/baseball/2026-12-22/202612230100132150009901",
+     "t": "2026-12-23T00:09:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "'24억→1000억' KBO FA 시장... 거품일까 성장일까?",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296485&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "t": "2026-12-22T19:12:00+09:00",
+     "by": "ohmynews.com"
+    },
+    {
+     "title": "두산은 '포수력 풍성', LG는 '포수 구인난'…확 달라진 포수 지형도, KBO ...",
+     "link": "http://www.spochoo.com/news/articleView.html?idxno=133208",
+     "t": "2026-12-22T18:10:00+09:00",
+     "by": "spochoo.com"
+    }
+   ]
+  },
+  {
    "name": "안세영",
    "kind": "기타 종목",
    "count": 13,
@@ -333,47 +374,6 @@
      "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025932",
      "t": "2026-12-21T22:05:00+09:00",
      "by": "spotvnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "KBO",
-   "kind": "야구",
-   "count": 12,
-   "angles": [
-    "이적·계약",
-    "부상"
-   ],
-   "items": [
-    {
-     "title": "메이저리거 ' KBO 대거 이적' 현실화?…美 매체, KT 로렌젠 '시즌 중 MLB 복...",
-     "link": "https://www.xportsnews.com/article/2231328",
-     "t": "2026-12-23T01:20:00+09:00",
-     "by": "xportsnews.com"
-    },
-    {
-     "title": "'2년 계약' 2027년 끝나고 은퇴? \"박수칠 때 떠나기 싫다\"… KBO 역사 바꿀...",
-     "link": "https://www.sportschosun.com/baseball/2026-12-22/202612230100132150009901",
-     "t": "2026-12-23T00:09:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "'24억→1000억' KBO FA 시장... 거품일까 성장일까?",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296485&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-22T19:12:00+09:00",
-     "by": "ohmynews.com"
-    },
-    {
-     "title": "두산은 '포수력 풍성', LG는 '포수 구인난'…확 달라진 포수 지형도, KBO ...",
-     "link": "http://www.spochoo.com/news/articleView.html?idxno=133208",
-     "t": "2026-12-22T18:10:00+09:00",
-     "by": "spochoo.com"
-    },
-    {
-     "title": "이정후 등 빅리거 4인방 키움 복귀설, KBO 입장은",
-     "link": "https://www.ftimes.kr/news/articleView.html?idxno=41805",
-     "t": "2026-12-22T17:58:00+09:00",
-     "by": "ftimes.kr"
     }
    ]
   },

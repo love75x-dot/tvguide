@@ -1,14 +1,32 @@
 {
- "updated": "2026-12-23T06:08:52.357155+09:00",
+ "updated": "2026-12-23T06:26:07.269755+09:00",
  "topics": [
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 203,
+   "count": 205,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "[산업용 전기요금 지방시대](3) 비수도권 전력값 낮아지는 구조… “민...",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221038482960362",
+     "t": "2026-12-23T06:22:00+09:00",
+     "by": "dnews.co.kr"
+    },
+    {
+     "title": "[산업용 전기요금 지방시대](2) “年수백억 원가 절감”… 철강ㆍ시멘트...",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221216340180389",
+     "t": "2026-12-23T06:22:00+09:00",
+     "by": "dnews.co.kr"
+    },
+    {
+     "title": "[산업용 전기요금 지방시대](1) 서울과 멀수록 전기料 싸진다…내년 4월...",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221213336680388",
+     "t": "2026-12-23T06:22:00+09:00",
+     "by": "dnews.co.kr"
+    },
     {
      "title": "내년 4월부터 산업용 전기요금 지역별 차등",
      "link": "https://biz.sbs.co.kr/article_hub/20000354514?division=NAVER",
@@ -20,24 +38,6 @@
      "link": "http://www.jbsori.com/news/articleView.html?idxno=18402",
      "t": "2026-12-23T05:16:00+09:00",
      "by": "jbsori.com"
-    },
-    {
-     "title": "가정용 전기요금 , 내년 상반기 인상 추진",
-     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/SRYTNXGK25ALVIT3VXHBN6BMNQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-23T00:46:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "\"설치비 60% 지원받고 전기요금 연 3000만원 절감\"… 시흥 아파트에 115k...",
-     "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93370",
-     "t": "2026-12-23T00:34:00+09:00",
-     "by": "woodkorea.co.kr"
-    },
-    {
-     "title": "공장 전기요금 , 수도권에서 멀어질수록 더 깎아준다",
-     "link": "https://www.chosun.com/economy/economy_general/2026/12/23/ZIDKTD33F5E6DAWHQ3CKRPMLXQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-23T00:33:00+09:00",
-     "by": "chosun.com"
     }
    ]
   },
@@ -242,48 +242,6 @@
    ]
   },
   {
-   "name": "생활비",
-   "kind": "생활비·절약",
-   "count": 5,
-   "angles": [
-    "절약",
-    "추천",
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "고물가에 생활비 할인카드 '인기'…맞춤형 혜택도 주목",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=760263",
-     "t": "2026-12-22T10:50:00+09:00",
-     "by": "newsprime.co.kr"
-    },
-    {
-     "title": "[복지뉴스] 수원특례시, 생애주기별 생활비 맞춤형 지원… 교통·양육·...",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=158642",
-     "t": "2026-12-21T17:18:00+09:00",
-     "by": "ibabynews.com"
-    },
-    {
-     "title": "수원시, 교통·양육·교육비 지원 확대…생활비 부담 낮춘다",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907533",
-     "t": "2026-12-21T16:16:00+09:00",
-     "by": "newsworks.co.kr"
-    },
-    {
-     "title": "우리카드, 커피·장보기·출퇴근에 캐시백… 생활비 아끼는 체크카드",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142758",
-     "t": "2026-12-21T15:12:00+09:00",
-     "by": "e-science.co.kr"
-    },
-    {
-     "title": "“월급 끊기면 어떻게 살지”…은퇴 후 생활비 관리하는 법 [퇴직금 들...",
-     "link": "https://www.mk.co.kr/article/12238467",
-     "t": "2026-12-20T06:16:00+09:00",
-     "by": "mk.co.kr"
-    }
-   ]
-  },
-  {
    "name": "수납",
    "kind": "정리·수납",
    "count": 5,
@@ -384,6 +342,41 @@
      "link": "https://www.wikitree.co.kr/articles/1184858",
      "t": "2026-12-20T22:10:00+09:00",
      "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "생활비",
+   "kind": "생활비·절약",
+   "count": 4,
+   "angles": [
+    "절약",
+    "추천"
+   ],
+   "items": [
+    {
+     "title": "고물가에 생활비 할인카드 '인기'…맞춤형 혜택도 주목",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=760263",
+     "t": "2026-12-22T10:50:00+09:00",
+     "by": "newsprime.co.kr"
+    },
+    {
+     "title": "[복지뉴스] 수원특례시, 생애주기별 생활비 맞춤형 지원… 교통·양육·...",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=158642",
+     "t": "2026-12-21T17:18:00+09:00",
+     "by": "ibabynews.com"
+    },
+    {
+     "title": "수원시, 교통·양육·교육비 지원 확대…생활비 부담 낮춘다",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907533",
+     "t": "2026-12-21T16:16:00+09:00",
+     "by": "newsworks.co.kr"
+    },
+    {
+     "title": "우리카드, 커피·장보기·출퇴근에 캐시백… 생활비 아끼는 체크카드",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142758",
+     "t": "2026-12-21T15:12:00+09:00",
+     "by": "e-science.co.kr"
     }
    ]
   },

@@ -1,16 +1,16 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-23 06:08 (한국 시간)
+갱신: 2026-12-23 06:26 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **전기요금** (생활비·절약, 기사 203건) · 많이 다룬 방향: 절약
+- **전기요금** (생활비·절약, 기사 205건) · 많이 다룬 방향: 절약
 - **김장** (계절 살림, 기사 154건) · 많이 다룬 방향: 추천
 - **난방** (계절 살림, 기사 98건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 22건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의
 - **인테리어** (인테리어·가구, 기사 12건) · 많이 다룬 방향: 추천
-- **생활비** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약, 추천, 방법
 - **수납** (정리·수납, 기사 5건)
 - **가습기** (계절 살림, 기사 4건)
 - **곰팡이** (청소·세탁, 기사 4건) · 많이 다룬 방향: 방법
+- **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 추천
 - **생활용품** (주방·생활용품, 기사 4건) · 많이 다룬 방향: 절약
 - **트리** (인테리어·가구, 기사 4건)
 - **할인** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
@@ -34,6 +34,9 @@
 - 할인행사: 블프(~2027-01-24), 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- [산업용 전기요금 지방시대](3) 비수도권 전력값 낮아지는 구조… “민... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221038482960362
+- [산업용 전기요금 지방시대](2) “年수백억 원가 절감”… 철강ㆍ시멘트... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221216340180389
+- [산업용 전기요금 지방시대](1) 서울과 멀수록 전기料 싸진다…내년 4월... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221213336680388
 - [노컷영상] 김장 하려고 산 절임배추, 누렇게 변색되고 걸레 빤 듯한 악... (consumernews.co.kr) https://www.consumernews.co.kr/news/articleView.html?idxno=771108
 - 공소시효 늘려 가습기 살균제 참사 막겠다더니…올해도 ‘공염불’ (khan.co.kr) https://www.khan.co.kr/article/202612230600161
 - 내년 4월부터 산업용 전기요금 지역별 차등 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000354514?division=NAVER
@@ -51,6 +54,3 @@
 - “코트 깃 파운데이션 얼룩”… 세탁 소에 위치·처리 내역 알리세요 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=428083
 - MG태화새마을금고, 김장 담가 취약계층에 전달 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075930
 - 우리요양병원, 복산동행정복지센터에 김장 100포기 전달 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075934
-- '지산지소' 취지 무색해진 전기요금 차등제 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075974
-- [사설]발전지 부담 외면한 전기요금 제, 지산지소는 어디에 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075941
-- 산업용 지역 전기요금 , 내년 4월부터 11개 지역 차등 적용 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=428076

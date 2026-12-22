@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-23T03:10:59.336200+09:00",
+ "updated": "2026-12-23T04:08:42.846442+09:00",
  "car": [
   {
    "name": "현대차",
-   "count": 41,
+   "count": 42,
    "items": [
+    {
+     "title": "[유럽 점유율 비상] 현대차 11월 유럽 등록 19.9% 감소, BYD는 기아 183대...",
+     "link": "https://www.g-enews.com/view.php?ud=2026122220461416902bd56fbc3c_1",
+     "t": "2026-12-23T03:50:00+09:00",
+     "by": "g-enews.com"
+    },
     {
      "title": "‘메이드 인 유럽’ 지위 빼앗길라… 현대차 비상등",
      "link": "https://www.joongang.co.kr/article/25490019",
@@ -28,12 +34,6 @@
      "link": "https://www.ulsanpress.net/news/articleView.html?idxno=589651",
      "t": "2026-12-22T21:43:00+09:00",
      "by": "ulsanpress.net"
-    },
-    {
-     "title": "출고 4년 만에 냉각수 ‘줄줄’…현대차 전기차 에 무슨 일?",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745717&ref=A",
-     "t": "2026-12-22T21:40:00+09:00",
-     "by": "kbs.co.kr"
     }
    ]
   },
@@ -75,8 +75,14 @@
   },
   {
    "name": "자율주행",
-   "count": 21,
+   "count": 22,
    "items": [
+    {
+     "title": "부천에도 자율주행 차가 달린다…내년 기본계획 확정",
+     "link": "https://www.cwn.kr/news/articleView.html?idxno=64872",
+     "t": "2026-12-23T03:38:00+09:00",
+     "by": "cwn.kr"
+    },
     {
      "title": "산악 급경사·급커브가 강점으로… 자율주행 검증 메카 된 강원",
      "link": "https://www.fnnews.com/news/202612221815330135",
@@ -100,12 +106,6 @@
      "link": "https://www.mbceg.co.kr/post/143229",
      "t": "2026-12-22T20:40:00+09:00",
      "by": "mbceg.co.kr"
-    },
-    {
-     "title": "춘천도 ‘ 자율주행 시대’…자율버스 첫 공개",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745581&ref=A",
-     "t": "2026-12-22T19:41:00+09:00",
-     "by": "kbs.co.kr"
     }
    ]
   },
@@ -147,7 +147,7 @@
   },
   {
    "name": "전기차",
-   "count": 24,
+   "count": 23,
    "items": [
     {
      "title": "“수입 전기차 시장 3위로 도약”..볼보, ‘EX90’·‘ES90’ 전기차 포...",

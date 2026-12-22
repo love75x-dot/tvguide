@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-23 03:10 (한국 시간)
+갱신: 2026-12-23 04:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 46건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
 - **폐암** (질환·증상, 기사 20건)
@@ -18,6 +18,8 @@
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- “17kg 감량 후에도 늘씬”… 김민하가 푹 빠진 ‘이 운동’, 뭐지? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202743.html
+- 매일 사과식초 마시면 8㎏ 빠진다던 연구, 결국 철회됐다…남은 건 치아... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854384
 - 휴온스엔, 김치 유래 유산균 담은 'K-면역 유산균' 적용한 건강기능식품 ... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217160
 - [메디컬 live] 30대 혈압 경계 비율 37.6%…젊다고 안심할 수 없다 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217159
 - “인생에서 가장 후회하는 일” 당뇨병 방치했던 30대 여성, 결국 ‘심... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202305.html
@@ -46,5 +48,3 @@
 - 감기 걸리자마자 비타민 C 1000㎎ 털어 넣었다면, 이미 늦었다… 효과 는 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854335
 - 진료실에서 시작된 연구…한림대의료원, 미래의료 기술로 꽃피우다 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103039
 - [원호영 박사의 건강이야기] 독감 예방을 위한 면역 강화 보약 (gnnews.co.kr) https://www.gnnews.co.kr/news/articleView.html?idxno=652155
-- " 혈당 쟀냐고 묻지 마세요"… 가족도 알아야 할 당뇨병 스트레스 신호 ... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71520
-- 임신 초기 일반 혈액검사로 '전자간증' 위험 예측 가능성 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633084

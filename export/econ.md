@@ -1,87 +1,83 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-22 13:10 (한국 시간)
+갱신: 2026-12-22 14:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 49곳)
-   - GS건설·포스코이앤씨 필리핀 도로공사 수주 https://www.naeil.com/news/read/613215?ref=naver
-   - GTX 삼성역 내년 통과…비용 부담은 누가 https://www.naeil.com/news/read/613300?ref=naver
-   - 추미애 경기도지사, 공무원·현장업체 협력으로 차선 시인성 개선…교통... http://www.fieldnews.kr/news/articleView.html?idxno=34121
-2. **부동산 호재** (언론사 20곳)
-   - 12월 재개발 ·재건축 시공자 선정 동향(2026.12.7.~2027.1.3.) https://www.housingherald.co.kr/news/articleView.html?idxno=63811
-   - 신길동 3922번지 일대 재개발 조합 추진위원회 법무사 선정 입찰공고 https://www.arunews.com/news/articleView.html?idxno=71120
-   - 인천항 내항 재개발 앞두고 악취 실태 조사 https://www.ngetnews.com/news/articleView.html?idxno=557310
-3. **정책브리핑** (언론사 3곳)
-   - 제3차 외교부-중기부 정책협의회 개최 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794923&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
-   - [12.22.보도참고자료] 의료관련감염병 관리 우수기관 26개소 선정, 지역별 감염관리 우수사례 공유 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794870&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
+1. **도로·교통·철도 호재** (언론사 56곳)
+   - "정치공세 소재로 활용"…서울시, GTX 삼성역 합동점검 결과 비판 https://news.tvchosun.com/site/data/html_dir/2026/12/22/2026122290149.html
+   - 도로 공사, 경부선 5개 휴게소에 '전기상용차 충전소' 운영 http://www.biztribune.co.kr/news/articleView.html?idxno=364861
+   - [그래픽] 강진~광주 고속도로 https://www.yna.co.kr/view/GYH20261222000700044?input=1363m
+2. **부동산 호재** (언론사 23곳)
+   - 인천내항 재개발 23일 착공···2029년 해양공간 '재탄생' https://www.incheontoday.com/news/articleView.html?idxno=328155
+   - 성남시, 분당 재건축 2년 연속 '물량 역차별' 반발…국토부에 유감 https://www.eroun.net/news/articleView.html?idxno=100031
+   - [현장] 창원시 조성민 국장,"마산해양 신도시 , 백지에서 다시 검토" http://www.hansbiz.co.kr/news/articleView.html?idxno=897155
+3. **정책브리핑** (언론사 1곳)
    - 내년 농식품 바우처 지원금 평균 25% 증액…18만 가구 지원 https://www.korea.kr/news/policyNewsView.do?newsId=148978417&call_from=naver_news
-4. **월급·생활 속 경제** (언론사 23곳)
-   - 대전시, 내년부터 농업인 수당 지급 ...농가당 50만 원 https://www.newspim.com/news/view/20261222000724
-   - 물가 잡힐 거란 월가, 가격 올리겠단 기업들 https://www.fortunekorea.co.kr/news/articleView.html?idxno=55204
-   - 실업급여 신청 조건·기간·금액? https://www.bntnews.co.kr/article/view/bnt202612220205
-5. **금리** (언론사 24곳)
-   - 반도체 호황이 바꾼 고금리 공식…금리 올라도 투자 늘리는 기업 http://www.joseilbo.com/news/news_read.php?uid=582388&class=18&grp=
-   - 주요국 긴축 지속에도 내년 1월 물가· 금리 채권시장 심리 호전 https://www.naeil.com/news/read/613259?ref=naver
-   - 미 국채 10년물 금리 내년 말에도 5% 안팎 https://www.naeil.com/news/read/613247?ref=naver
-6. **반도체 호황** (언론사 12곳)
-   - 반도체 호황이 바꾼 고금리 공식…금리 올라도 투자 늘리는 기업 http://www.joseilbo.com/news/news_read.php?uid=582388&class=18&grp=
-   - 반도체 호황에도 민생은 온기 부족…정부, 50조원 풀어 양극화 돌파 https://www.newsian.co.kr/news/articleView.html?idxno=103637
-   - [2027 경제정책] 반도체 호황 잇는다…20조 국부펀드 가동·서민금융 강... https://www.shinailbo.co.kr/news/articleView.html?idxno=5098060
-7. **민생** (언론사 16곳)
-   - 3대 민생 프로젝트 50조원 투입…70%는 주거, 대부분 기존 공적주택 재원 http://www.inews24.com/view/9990851
-   - [2027 경제 정책 방향] 내년 3.9% 성장 전망…경제 정책 축 '민생'으로 https://www.asiatime.co.kr/article/20261222500276
-   - 3.9% 성장목표에도 ‘민생’ 최우선…양극화 완화·민생안정 총력 https://www.naeil.com/news/read/613205?ref=naver
-8. **공급** (언론사 14곳)
-   - 신한투자증권, 발행어음 모험자본 2450억 공급…현대해상, 자원봉사대상... https://www.sisaon.co.kr/news/articleView.html?idxno=207190
-   - [2027 경제 정책 방향]내년 공적주택 22만가구 공급…서민금융 207만명·주... http://www.inews24.com/view/9990831
-   - 공공주택 공급을 확대하고, 청년 주거비 부담을 낮춘다 https://www.junggi.co.kr/news/articleView.html?idxno=39009
-9. **계약** (언론사 14곳)
-   - 李대통령, 공공기관 '364일 계약' 전수조사 주문… "허위 보고 문책" https://www.newsworks.co.kr/news/articleView.html?idxno=907671
-   - 이 대통령 "퇴직금 안 주려고 11개월 계약...아직도 그러나" https://www.ytn.co.kr/_ln/0101_202612221206180551
-   - 李대통령, 공공부문 '364일 계약' 질타…"1년 반 지났는데 아직도" https://www.hankyung.com/article/2026122251087
-10. **한은** (언론사 13곳)
-   - 안도걸 국회의원, 한은 적립금·본점 이전 논의 신중 촉구 https://www.jeonmae.co.kr/news/articleView.html?idxno=1325228
-   - 한은 " 금리 상승시 이자수익 증가로 이자부담 절반 완충" https://www.nocutnews.co.kr/news/6625484?utm_source=naver&utm_medium=article&utm_campaign=20261222125950
-   - 한은 “ 금리 1%p 오르면 기업 이자부담 절반은 이자수익으로 상쇄” https://www.dailian.co.kr/news/view/1730357/?sc=Naver
+4. **월급·생활 속 경제** (언론사 29곳)
+   - '직원 월급 못 줄 판' 인천교통공사, 재정난에 250억원 차입 https://www.incheontoday.com/news/articleView.html?idxno=328156
+   - 내년 결혼하는 부부에 혼인지원금 100만원…하반기부터 지급 https://www.busan.com/view/busan/view.php?code=2026122213544471076
+   - 삼양그룹 수당 재단, 가족돌봄 청소년 장학금 4.5억원으로 확대 https://www.shinailbo.co.kr/news/articleView.html?idxno=5098135
+5. **서울시** (언론사 22곳)
+   - "정치공세 소재로 활용"…서울시, GTX 삼성역 합동점검 결과 비판 https://news.tvchosun.com/site/data/html_dir/2026/12/22/2026122290149.html
+   - 서울시 "정부·여당이 국민 혈세로 수백억 원짜리 선거운동" http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612220114&t=NN
+   - 'GTX 철근 누락' 발표에 반격 나선 서울시 "반년 시간 끌어 시민들 고통... https://news.sbs.co.kr/news/endPage.do?news_id=N1008904693&plink=ORI&cooper=NAVER
+6. **금리** (언론사 19곳)
+   - 금리 1%p 오르면 기업 이자부담 0.99%…예금 이자로 절반 상쇄돼 '순부담... https://www.cbci.co.kr/news/articleView.html?idxno=638354
+   - 3%대 금리 로 3억2000만원까지… ‘청년 빌라 대출’ 1월 출시 https://biz.chosun.com/stock/finance/2026/12/22/S5UPMQBYQFCBHFPDGNE5MMHIZQ/?utm_source=naver&utm_medium=original&utm_campaign=biz
+   - 금리 1%P 오르면 기업 이자부담 절반 상쇄…중소기업은 ‘빚 폭탄’ [머... https://biz.heraldcorp.com/article/10977260?ref=naver
+7. **개발** (언론사 16곳)
+   - 한투증권, 홈플러스 점포 개발 3000억 투자 의향 철회…더와이즈 자금 ... https://www.peoplewatch.co.kr/article/view/ppw202612220013
+   - 하남시 2027년, 개발 청사진보다 실행 능력 검증 https://www.joongdo.co.kr/web/view.php?key=20261222010007814
+   - 수원시, 첨단기업 30곳 유치…도시 개발 ·미래산업 성장 기반 확충 https://www.metroseoul.co.kr/article/20261222500154
+8. **반도체** (언론사 15곳)
+   - 성장보단 '양극화 해소' 방점…반도체 호조 내수로 파급 전망 https://www.m-i.kr/news/articleView.html?idxno=2034094
+   - 미국 반도체 수출 규제 강화에 코스피 등 아시아 증시 대체로 하락 http://www.babytimes.co.kr/news/articleView.html?idxno=75148
+   - 반도체 약세에 코스피 다시 20일선 접근…비반도체 순환매가 버팀목 http://www.joseilbo.com/news/news_read.php?uid=582391&class=53&grp=
+9. **철도** (언론사 12곳)
+   - 대구시, 대경선 원대역 신설… 중·북구 주민 철도 접근성 개선 https://www.chosun.com/national/regional/2026/12/22/YOJUM3WSMZBK7JCTHYDZIPLTDU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+   - 철도 공단, 주민이 직접 그린 대구 원대역 기본설계 완성 https://www.businesskorea.co.kr/news/articleView.html?idxno=284398
+   - 화순군, 철도 ·고속도로·국지도 국가계획 반영… 광역 교통망 확충 https://www.thefairnews.co.kr/news/articleView.html?idxno=98545
+10. **민생** (언론사 12곳)
+   - 정부, 내년 민생에 50兆 투입…일자리·금융·주거 지원 https://www.bizwork.co.kr/news/articleView.html?idxno=422027
+   - 내년 경제정책 키워드는 '민생'…정부, 3대 프로젝트 추진 http://www.hansbiz.co.kr/news/articleView.html?idxno=897180
+   - 이형일 "경제정책, 민생 중심 전환…격차의 대물림 끊어낼 것" https://www.news1.kr/economy/trend/6395133
 
 ## 신청 마감 임박
 - 부여군, 에너지 취약계층 난방비 부담 덜어준다 (마감 2026-12-31) http://www.gocj.net/news/articleView.html?idxno=155637
 - 기아 초록여행, 설 귀성 떠날 장애인 30가정 모집..차량· 지원금 30만원... (마감 2027-01-03) http://www.breaknews.com/1262486
 - "최대 24만 원 여행 지원금 혜택" 2027년 반값여행 나도 대상일까? (마감 2027-01-03) https://www.gukjenews.com/news/articleView.html?idxno=3787498
 - 진주시 2027년 농업 기술 지원 보조사업 신청 접수 (마감 2027-01-15) http://www.gndomin.com/news/articleView.html?idxno=501884
-- 완주소방서, 공장 화재 예방 자동확산소화기 설치 지원 (마감 2027-01-31) http://www.jeollailbo.com/news/articleView.html?idxno=820549
 - 정읍시, 내년 1월11일부터 전 시민 1인당 30만 원 민생 지원금 신청 (마감 2027-02-05) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516458
 - 정읍시 "민생회복 지원금 신청 하세요" (마감 2027-02-05) http://www.jjn.co.kr/news/articleView.html?idxno=1060675
-- 경북교육청, 교육급여 바우처 미 신청 자 방문 신청 접수…내년 2월 26일까... (마감 2027-02-26) https://www.metroseoul.co.kr/article/20261221501325
 - 전북교육청, 교육급여 바우처 방문 신청 운영 (마감 2027-02-26) https://news.skbroadband.com/news/articleView.html?idxno=246514
 - 티메프 사태의 끝나지 않은 고통…피해업체에 돌아온 상환 청구서 (마감 2027-02-26) https://www.ppss.kr/news/articleView.html?idxno=327659
 
 ## 최근 24시간 소식
-- 3대 민생 프로젝트 50조원 투입…70%는 주거, 대부분 기존 공적주택 재원 (inews24.com) http://www.inews24.com/view/9990851
-- 12월 재개발·재건축 시공자 선정 동향(2026.12.7.~2027.1.3.) (housingherald.co.kr) https://www.housingherald.co.kr/news/articleView.html?idxno=63811
-- [나눔 트렌드] 한화비전, 중증 장애 영유아 위한 세 번째 '비전지대' 조... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158703
-- [금융계 동향] 토스증권·신한투자증권·한국투자증권 (iminju.net) http://www.iminju.net/news/articleView.html?idxno=174507
-- 신한투자증권, 발행어음 모험자본 2450억 공급…현대해상, 자원봉사대상... (sisaon.co.kr) https://www.sisaon.co.kr/news/articleView.html?idxno=207190
-- 요소수 테마 다시 달아올랐다…유니온머티리얼 두 자릿수 상승 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516719
-- 김정관 산업 장관 "알래스카LNG, 상업성 충족해야 참여" (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=907673
-- 사비 털어 바다 누비는 섬 주민들…옹진군 수난구호 지원금 4년째 '0원' (joongboo.com) https://www.joongboo.com/news/articleView.html?idxno=363745930
-- [2027 경제 정책 방향] 내년 3.9% 성장 전망…경제 정책 축 '민생'으로 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261222500276
-- [2027 경제 정책 방향] 3%대 성장에도 가계소득 뒷걸음…깊어진 양극화 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261222500281
-- [2027 경제 정책 방향] 가계부채 '2030년 80%' 목표 다시 짠다 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261222500285
-- 아파트 가격 오를까…수도권 주택 소유자 절반 '상승 전망' (asiatime.co.kr) https://www.asiatime.co.kr/article/20261222500280
-- DB CSI 손해사정, 임직원 참여형 사회공헌으로 연말 온기 전해 (sisunnews.co.kr) http://www.sisunnews.co.kr/news/articleView.html?idxno=252076
-- 창녕군, 복지행정 7관왕 달성 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=725601
-- [민주 부동산] 롯데건설·IPARK현대산업개발·현대건설 (iminju.net) http://www.iminju.net/news/articleView.html?idxno=174499
-- 대구 달성군, 본예산 2년 연속 1조 원 돌파 (viva100.com) https://www.viva100.com/article/20261222500715
-- 영등포구, 보편적 사교육·헌법주택 본격화…‘교육혁신팀’ ‘헌법주... (munhwa.com) https://www.munhwa.com/article/11640527?ref=naver
-- [기고] ‘모두의 AI’가 국민의 신뢰를 얻으려면 (naeil.com) https://www.naeil.com/news/read/613325?ref=naver
-- 토스인컴, 소진공과 소상공인 정책지원 협력 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330916
-- 반도체 호황이 바꾼 고금리 공식…금리 올라도 투자 늘리는 기업 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=582388&class=18&grp=
-- “내년은 국민 삶의 대반전 실현하는 해” (naeil.com) https://www.naeil.com/news/read/613318?ref=naver
-- 수조원 쏟아붓는 글로벌 빅파마, 특허절벽 넘을 수 있나 (naeil.com) https://www.naeil.com/news/read/613223?ref=naver
-- 위험직무 순직 유족연금 민간 산재보험 수준으로 (naeil.com) https://www.naeil.com/news/read/613321?ref=naver
-- [경제읽기] 美 대중국 반도체 수출규제 강화…내년 증시 전망은 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261222130346G3t
-- 정부, 내년 첫째 출산 시 1000만원 지급…저소득 노인 기초연금 확대 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5098066
-- 전문건설업 3년 침체 벗어나 회복 국면 기대 (naeil.com) https://www.naeil.com/news/read/613218?ref=naver
-- [2026 결산] '대도약' 외친 李…수출 1조달러 시대 열고도 지지율은 20%대 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1437648
-- 주요국 긴축 지속에도 내년 1월 물가· 금리 채권시장 심리 호전 (naeil.com) https://www.naeil.com/news/read/613259?ref=naver
-- 미 국채 10년물 금리 내년 말에도 5% 안팎 (naeil.com) https://www.naeil.com/news/read/613247?ref=naver
-- [2027 경제정책방향] 정부, 서민금융 30.8조원 지원…금융 양극화 해소 ... (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=157990
+- [2027 경제방향] 월세→전세 돌리면 세액 50% 감면…청년 주거대출 만 3... (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261222010009076
+- 성장보단 '양극화 해소' 방점…반도체 호조 내수로 파급 전망 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2034094
+- iM증권, 연 5% 국고채 특판…300억원 한도 (dailian.co.kr) https://www.dailian.co.kr/news/view/1730504/?sc=Naver
+- 현대건설, 임직원 사랑나눔기금 2억 2,400만 원 전달…17년째 나눔 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=890133
+- 충남 홍성군, 복지행정 '6관왕' 금자탑 의료 급여 까지 휩쓸었다. (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119205
+- 부동산 분석학회, 연구자 대상 ‘AI 에이전트’ 교육…22~23일 이틀간 (hankyung.com) https://www.hankyung.com/article/202612225378i
+- 美 데이터센터, 삽도 못 뜨나…오픈AI 계획 84%가 '규제 위험' 지역 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04073766645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 李대통령 “전월세 씨 안 말랐다…물량 오히려 늘고 있어” (joongang.co.kr) https://www.joongang.co.kr/article/25489817
+- 아워홈, 블루리본 프로젝트·온더고 리브랜딩으로 브랜드 어워드 3관왕 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364871
+- 정부, 내년 민생에 50兆 투입…일자리·금융·주거 지원 (bizwork.co.kr) https://www.bizwork.co.kr/news/articleView.html?idxno=422027
+- KB금융, 증시 호황 걷어내도 강한 이익 체력 (press9.kr) https://www.press9.kr/news/articleView.html?idxno=90743
+- NH투자증권 "HD현대일렉트릭, 성장성·밸류에이션 매력 겸비…업종 최선... (widedaily.com) https://www.widedaily.com/news/articleView.html?idxno=306775
+- 한투, 별도 개발사업 투자 의향 철회…홈플러스 자금 조달 과제와 MBK 책... (kyeonggi.com) https://www.kyeonggi.com/article/20261222580192
+- 대형 건설사, 도시정비 수주 경쟁 격화… 현대건설 15조원으로 선두 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364862
+- "정치공세 소재로 활용"…서울시, GTX 삼성역 합동점검 결과 비판 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/22/2026122290149.html
+- 도로 공사, 경부선 5개 휴게소에 '전기상용차 충전소' 운영 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364861
+- 광산구, 빈 임대주택 활용 맞춤형 돌봄…주거복지대상 국무총리 표창 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=98549
+- 제물포구, 예산안 부결 후폭풍…노인일자리 등 구정 업무 '올스톱' 위기 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=246781
+- [푸드·다이닝 트렌드] 고물가에 식품 지출 줄이고 생활용품·퍼스널케... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158717
+- 11월 생산자 물가 4개월 만에 하락…한은 “중간재 비용 압력 여전” (etnews.com) https://www.etnews.com/20261222000288
+- 내년 중소기업 정책자금 5.25조…이자 지원 확대 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6625502?utm_source=naver&utm_medium=article&utm_campaign=20261222140650
+- [게시판] 대전성모병원, 장애인복지사업 유공 복지부장관 표창 (yna.co.kr) https://www.yna.co.kr/view/AKR20261222115000063?input=1195m
+- [그래픽] 강진~광주 고속도로 (yna.co.kr) https://www.yna.co.kr/view/GYH20261222000700044?input=1363m
+- 홍지선 국토부장관 "내년 공적주택 119만가구 공급 등 주거안정플랜 본... (newspim.com) https://www.newspim.com/news/view/20261222000813
+- 내년 결혼하는 부부에 혼인 지원금 100만원…하반기부터 지급 (busan.com) https://www.busan.com/view/busan/view.php?code=2026122213544471076
+- 코웨이·선진FS 등, 일·가정 양립 기업문화로 가족친화인증 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364867
+- 이상일 용인시장, 어르신 버스비 지원 조례 통과 “만시지탄…민주당 정... (cfnews.kr) https://www.cfnews.kr/news/article.html?no=114559
+- 121년 만에 바뀌는 구미 교통지도…6조 원 규모 교통망 확충 (idaegu.com) https://www.idaegu.com/news/articleView.html?idxno=667889
+- 서울시 "정부·여당이 국민 혈세로 수백억 원짜리 선거운동" (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612220114&t=NN
+- 현대건설 15조·대우건설 8조, 도시정비 수주 신기록 썼다 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=202612221356237889205868f676_30

@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-22T13:10:59.632042+09:00",
+ "updated": "2026-12-22T14:10:52.512104+09:00",
  "car": [
   {
    "name": "카고 하이루프",
-   "count": 57,
+   "count": 59,
    "items": [
+    {
+     "title": "기아, '더 기아 PV5 카고 하이루프' 계약 개시",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=270682",
+     "t": "2026-12-22T13:50:00+09:00",
+     "by": "finomy.com"
+    },
+    {
+     "title": "기아 , 밴형 전기 화물차 'PV5 카고 하이루프' 출시 …\"적재 공간 5165리터...",
+     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/22/2026122280122.html",
+     "t": "2026-12-22T13:34:00+09:00",
+     "by": "digitalchosun.dizzo.com"
+    },
     {
      "title": "기아, 적재 공간 확대한 'PV5 카고 하이루프' 계약 시작",
      "link": "https://www.cnbizm.com/news/articleView.html?idxno=325626",
@@ -22,24 +34,12 @@
      "link": "https://www.lawissue.co.kr/view.php?ud=20261222114109687667191f6c6e_12",
      "t": "2026-12-22T11:42:00+09:00",
      "by": "lawissue.co.kr"
-    },
-    {
-     "title": "기아 , 적재공간 키운 'PV5 카고 하이루프' 계약 개시...4790만원부터",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572722",
-     "t": "2026-12-22T11:36:00+09:00",
-     "by": "joongangenews.com"
-    },
-    {
-     "title": "기아 , PV5 카고 하이루프 계약 개시…상용 전기차 시장 공략 확대",
-     "link": "https://www.kukinews.com/article/view/kuk202612220078?mtm_campaign=naver",
-     "t": "2026-12-22T11:24:00+09:00",
-     "by": "kukinews.com"
     }
    ]
   },
   {
    "name": "SK온 현대글로비스",
-   "count": 38,
+   "count": 30,
    "items": [
     {
      "title": "SK온, 현대글로비스와 美 ESS· 전기차 배터리 물류 협력 MOU...현지 운송...",
@@ -74,45 +74,21 @@
    ]
   },
   {
-   "name": "전기차",
-   "count": 36,
-   "items": [
-    {
-     "title": "SK온, 현대글로비스와 美 ESS· 전기차 배터리 물류 협력 MOU...현지 운송...",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56294",
-     "t": "2026-12-22T12:38:00+09:00",
-     "by": "koreareport.co.kr"
-    },
-    {
-     "title": "韓 전기차 EU 보조금 제외?…‘유럽산 인정’ 논의 결국 내년으로",
-     "link": "https://www.newstree.kr/article/view/ntr202612220007",
-     "t": "2026-12-22T11:56:00+09:00",
-     "by": "newstree.kr"
-    },
-    {
-     "title": "SK온·현대글로비스 ‘맞손’... 전기차 배터리 공급망 강화",
-     "link": "https://biz.heraldcorp.com/article/10977124?ref=naver",
-     "t": "2026-12-22T11:31:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "기아 , PV5 카고 하이루프 계약 개시…상용 전기차 시장 공략 확대",
-     "link": "https://www.kukinews.com/article/view/kuk202612220078?mtm_campaign=naver",
-     "t": "2026-12-22T11:24:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "EU·英, 전기차 관세 장벽 완화...K- 자동차 ·배터리 '숨통' 트일듯",
-     "link": "https://sateconomy.co.kr/news/view/1065557047134313",
-     "t": "2026-12-22T11:20:00+09:00",
-     "by": "sateconomy.co.kr"
-    }
-   ]
-  },
-  {
    "name": "물류",
    "count": 35,
    "items": [
+    {
+     "title": "넥센타이어, 공장 물류에 피지컬 AI 적용...2027년 창녕공장 실증",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572747",
+     "t": "2026-12-22T13:36:00+09:00",
+     "by": "joongangenews.com"
+    },
+    {
+     "title": "넥센타이어, 피지컬 AI 국산 운영체계 개발...물류 혁신 더욱 빨라져",
+     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=109054",
+     "t": "2026-12-22T13:32:00+09:00",
+     "by": "womentimes.co.kr"
+    },
     {
      "title": "SK온, 현대글로비스와 美 ESS· 전기차 배터리 물류 협력 MOU...현지 운송...",
      "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56294",
@@ -130,25 +106,67 @@
      "link": "http://www.popcornnews.net/news/articleView.html?idxno=145109",
      "t": "2026-12-22T11:14:00+09:00",
      "by": "popcornnews.net"
+    }
+   ]
+  },
+  {
+   "name": "전기차",
+   "count": 33,
+   "items": [
+    {
+     "title": "中 전기차 업체들, 반도체 사업 독립 추진… 자체 칩 판매 나선다",
+     "link": "https://biz.chosun.com/international/international_general/2026/12/22/YXQUWP6DSNC2XP26GMOKSMTULU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-22T14:11:00+09:00",
+     "by": "biz.chosun.com"
     },
     {
-     "title": "SK온, 현대글로비스와 북미 ESS· 전기차 배터리 물류 협력 확대",
-     "link": "https://www.mtnews.net/news/articleView.html?idxno=26903",
-     "t": "2026-12-22T11:12:00+09:00",
-     "by": "mtnews.net"
+     "title": "콘티넨탈타이어, 폭스바겐 전기차 'ID. 크로스'에 신차 용 타이어 공급",
+     "link": "http://www.breaknews.com/1262700",
+     "t": "2026-12-22T13:40:00+09:00",
+     "by": "breaknews.com"
     },
     {
-     "title": "넥센타이어, 피지컬 AI 물류 시스템 개발…내년 창녕공장 적용",
-     "link": "https://www.metroseoul.co.kr/article/20261222500272",
-     "t": "2026-12-22T11:04:00+09:00",
-     "by": "metroseoul.co.kr"
+     "title": "SK온, 현대글로비스와 美 ESS· 전기차 배터리 물류 협력 MOU...현지 운송...",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56294",
+     "t": "2026-12-22T12:38:00+09:00",
+     "by": "koreareport.co.kr"
+    },
+    {
+     "title": "韓 전기차 EU 보조금 제외?…‘유럽산 인정’ 논의 결국 내년으로",
+     "link": "https://www.newstree.kr/article/view/ntr202612220007",
+     "t": "2026-12-22T11:56:00+09:00",
+     "by": "newstree.kr"
+    },
+    {
+     "title": "SK온·현대글로비스 ‘맞손’... 전기차 배터리 공급망 강화",
+     "link": "https://biz.heraldcorp.com/article/10977124?ref=naver",
+     "t": "2026-12-22T11:31:00+09:00",
+     "by": "biz.heraldcorp.com"
     }
    ]
   },
   {
    "name": "피지컬",
-   "count": 26,
+   "count": 28,
    "items": [
+    {
+     "title": "로봇 만드는 LG전자, 가르치는 LG CNS…피지컬 AI로 뭉친 LG그룹",
+     "link": "https://www.socialvalue.kr/news/view/1065581160935739",
+     "t": "2026-12-22T14:00:00+09:00",
+     "by": "socialvalue.kr"
+    },
+    {
+     "title": "넥센타이어, 공장 물류에 피지컬 AI 적용...2027년 창녕공장 실증",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572747",
+     "t": "2026-12-22T13:36:00+09:00",
+     "by": "joongangenews.com"
+    },
+    {
+     "title": "넥센타이어, 피지컬 AI 국산 운영체계 개발...물류 혁신 더욱 빨라져",
+     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=109054",
+     "t": "2026-12-22T13:32:00+09:00",
+     "by": "womentimes.co.kr"
+    },
     {
      "title": "‘에이전트 AI·피지컬 AI’…2027년 AX 핵심 화두",
      "link": "http://www.segyebiz.com/newsView/20261222508398?OutUrl=naver",
@@ -160,31 +178,31 @@
      "link": "http://www.popcornnews.net/news/articleView.html?idxno=145109",
      "t": "2026-12-22T11:14:00+09:00",
      "by": "popcornnews.net"
-    },
-    {
-     "title": "넥센타이어, 피지컬 AI 물류 시스템 개발…내년 창녕공장 적용",
-     "link": "https://www.metroseoul.co.kr/article/20261222500272",
-     "t": "2026-12-22T11:04:00+09:00",
-     "by": "metroseoul.co.kr"
-    },
-    {
-     "title": "넥센타이어, 공장 물류에 피지컬 AI 도입 … 2027년 창녕공장 적용",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250121.html",
-     "t": "2026-12-22T10:52:00+09:00",
-     "by": "biz.newdaily.co.kr"
-    },
-    {
-     "title": "대전대 HRD사업단 '온디바이스 피지컬 AI 응용시스템' 과정 수료식",
-     "link": "https://www.news1.kr/local/daejeon-chungnam/6394906",
-     "t": "2026-12-22T10:48:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 21,
+   "count": 23,
    "items": [
+    {
+     "title": "\"두 발로 걷는 로봇개\"…현대차 보스턴다이내믹스 '스팟', 깜짝 이족보행...",
+     "link": "https://www.theguru.co.kr/news/article.html?no=111368",
+     "t": "2026-12-22T13:44:00+09:00",
+     "by": "theguru.co.kr"
+    },
+    {
+     "title": "EU ‘메이드 인 유럽’ 협상 결렬…현대차·부품업계 초비상",
+     "link": "https://magazine.hankyung.com/business/article/202612225275b",
+     "t": "2026-12-22T13:42:00+09:00",
+     "by": "magazine.hankyung.com"
+    },
+    {
+     "title": "[재계 포커스] 4조원 현대차 울산공장 재건축···내년 9월 철거 전 인...",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751419",
+     "t": "2026-12-22T13:34:00+09:00",
+     "by": "polinews.co.kr"
+    },
     {
      "title": "현대차 , 유럽 전동화 선도…체코 생산차 절반이 친환경차",
      "link": "https://www.asiatime.co.kr/article/20261222500159",
@@ -196,24 +214,6 @@
      "link": "https://www.greened.kr/news/articleView.html?idxno=358261",
      "t": "2026-12-22T12:28:00+09:00",
      "by": "greened.kr"
-    },
-    {
-     "title": "'세계 2위' 폭스바겐 중국과 경쟁에 밀려 악화일로, 현대차 기아에 교훈...",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455049",
-     "t": "2026-12-22T12:06:00+09:00",
-     "by": "businesspost.co.kr"
-    },
-    {
-     "title": "'자동차 세계 2위' 폴크스바겐 중국과 경쟁에 밀려 악화일로, 현대차 기...",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455049",
-     "t": "2026-12-22T12:06:00+09:00",
-     "by": "businesspost.co.kr"
-    },
-    {
-     "title": "현대차 15% 급등…로봇·삼성 협력 기대에 31만원 돌파",
-     "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200868",
-     "t": "2026-12-22T11:48:00+09:00",
-     "by": "mstoday.co.kr"
     }
    ]
   }
@@ -221,7 +221,7 @@
  "moto": [
   {
    "name": "배달 오토바",
-   "count": 8,
+   "count": 7,
    "items": [
     {
      "title": "배달 오토바이 막은 아파트, 추가 비용은 누가 내나…상생안 마련 절실",

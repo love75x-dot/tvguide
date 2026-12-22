@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-22 13:10 (한국 시간)
+갱신: 2026-12-22 14:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 77건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **김민재** (축구, 기사 61건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
+- **손흥민** (축구, 기사 72건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **김민재** (축구, 기사 58건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
 - **이강인** (축구, 기사 52건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **K리그** (축구, 기사 48건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **KBL** (농구, 기사 25건) · 많이 다룬 방향: 경기 결과
-- **축구 대표팀** (축구, 기사 20건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상
+- **KBL** (농구, 기사 24건) · 많이 다룬 방향: 경기 결과
+- **축구 대표팀** (축구, 기사 18건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상
 - **김연경** (배구, 기사 17건) · 많이 다룬 방향: 대표팀, 경기 결과
-- **V리그** (배구, 기사 15건) · 많이 다룬 방향: 경기 결과
-- **KBO** (야구, 기사 14건) · 많이 다룬 방향: 이적·계약, 부상, 대표팀
+- **KBO** (야구, 기사 15건) · 많이 다룬 방향: 이적·계약, 부상, 대표팀
 - **김하성** (야구, 기사 14건) · 많이 다룬 방향: 부상, 이적·계약, 경기 결과
-- **안세영** (기타 종목, 기사 14건) · 많이 다룬 방향: 경기 결과
+- **안세영** (기타 종목, 기사 13건) · 많이 다룬 방향: 경기 결과
 - **양의지** (야구, 기사 13건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
 - **이정후** (야구, 기사 13건) · 많이 다룬 방향: 부상
-- **황희찬** (축구, 기사 11건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
+- **V리그** (배구, 기사 12건) · 많이 다룬 방향: 경기 결과
+- **황희찬** (축구, 기사 10건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **LPGA** (골프, 기사 9건) · 많이 다룬 방향: 경기 결과
 
 ## 지금 스포츠 이슈
-1. **축구** (언론사 24곳)
-   - 넥슨, "2030년까지 축구 국가 대표팀 IP 사용"…대한 축구 협회와 파트너십... http://www.bizwnews.com/news/articleView.html?idxno=156122
-   - 올해 스포츠 최대 뉴스는 '한국 축구 월드컵 조별리그 탈락'… 체육기자... https://www.newscj.com/news/articleView.html?idxno=3459514
-   - '축구에 분노했고, 야구에 열광했다'… 한국체육기자들이 뽑은 올해 스... https://www.smartbizn.com/news/articleView.html?idxno=163160
-2. **마르티네스** (언론사 20곳)
-   - [오피셜] 포체티노 후임 정해졌다! '공식발표' 마르티네스 미국 축구대... https://www.mydaily.co.kr/page/view/2026122209084529953
-   - 마르티네스 전 포르투갈 감독, 미국 축구 대표팀 새 사령탑으로 https://www.donga.com/news/Sports/article/all/20261222/135244608/1
-   - 미국, 포르투갈 이끌었던 마르티네스 감독 선임…2030 월드컵까지 지휘 https://www.edaily.co.kr/News/Read?newsId=03571926645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-3. **김민재** (언론사 23곳)
+1. **로렌젠 영입** (언론사 12곳)
+   - KT위즈, 빅리그 57승·올스타 출신 로렌젠 영입…노히터 기록도 https://www.sidae.com/article/2026122213495964399
+   - KT, MLB 올스타 경력 통산 57승 투수 로렌젠 영입 https://www.dailian.co.kr/news/view/1730476/?sc=Naver
+   - kt, MLB 올스타 출신 우완 투수 로렌젠 영입 https://www.ytn.co.kr/_ln/0107_202612221213054044
+2. **김민재** (언론사 23곳)
    - ‘제2의 김민재’ 이한범, 시련 딛고 일어서나?···3개월 만의 리그 선... https://sports.khan.co.kr/article/202612221311003?pt=nv
    - " 김민재 69분 만에 퇴장"…독일 매체도 '내분인가' 놀랐는데…X-마스 파... https://www.xportsnews.com/article/2231129
    - 김민재 , 더프레젠트컴퍼니와 전속계약…안효섭·신세경과 한솥밥 https://enter.etoday.co.kr/news/view/307043
-4. **영입** (언론사 20곳)
+3. **축구** (언론사 21곳)
+   - 이강인 이 대단한 거였다…일본 축구 스타들도 줄줄이 실패한 라리가, 1... https://www.interfootball.co.kr/news/articleView.html?idxno=701220
+   - 축구 협회, 내년 예산안 1,157억 원 규모 확정…전체 87% 자체 수입 마련 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745262&ref=A
+   - 韓 축구 대형 악재! ' 대표팀 중원 핵심' 황인범, 2도움 맹활약에도 또 사... https://www.interfootball.co.kr/news/articleView.html?idxno=701218
+4. **MLB** (언론사 21곳)
+   - KT, MLB 올스타 경력 통산 57승 투수 로렌젠 영입 https://www.dailian.co.kr/news/view/1730476/?sc=Naver
    - KT가 초대형 선수를 영입했다... 무려 'MLB 올스타' 출신이다 https://www.wikitree.co.kr/articles/1185356
    - kt, MLB 올스타 출신 우완 투수 로렌젠 영입 https://www.ytn.co.kr/_ln/0107_202612221213054044
-   - 프로야구 kt, 노히터 달성 경력 로렌젠 영입 https://www.joongangenews.com/news/articleView.html?idxno=572812
-5. **MLB** (언론사 20곳)
-   - KT가 초대형 선수를 영입했다... 무려 'MLB 올스타' 출신이다 https://www.wikitree.co.kr/articles/1185356
-   - kt, MLB 올스타 출신 우완 투수 로렌젠 영입 https://www.ytn.co.kr/_ln/0107_202612221213054044
-   - 오타니 멕시코에서 뛸 가능성? 멕시코리그, 장기 폐쇄 접어든 MLB의 선수... https://sports.khan.co.kr/article/202612221154003?pt=nv
-6. **정하원 덴마크** (언론사 8곳)
-   - FC서울 유망주 정하원, 덴마크 미트윌란행…18세 되는 내년 4월 유럽 진... https://www.mdtoday.co.kr/news/articleView.html?idxno=633141
-   - ‘17세 축구 샛별’ 정하원, 덴마크 리그 미트윌란 이적 https://www.kyeonggi.com/article/20261222580071
-   - "조규성·홍현석과 한솥밥" U-17 주장 정하원, 덴마크 1위 미트윌란 전격... https://www.fnnews.com/news/202612220816417940
+5. **마르티네스** (언론사 17곳)
+   - [오피셜] 포체티노 후임 정해졌다! '공식발표' 마르티네스 미국 축구대... https://www.mydaily.co.kr/page/view/2026122209084529953
+   - 마르티네스 전 포르투갈 감독, 미국 축구 대표팀 새 사령탑으로 https://www.donga.com/news/Sports/article/all/20261222/135244608/1
+   - 미국, 포르투갈 이끌었던 마르티네스 감독 선임…2030 월드컵까지 지휘 https://www.edaily.co.kr/News/Read?newsId=03571926645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+6. **넥슨** (언론사 17곳)
+   - 넥슨, 자사 서비스 게임 20종 대상 크리스마스 이벤트 진행 https://gamefocus.co.kr/detail.php?number=181483
+   - 넥슨 게임 20종, 크리스마스 이벤트 https://www.metroseoul.co.kr/article/20261222500495
+   - 넥슨, PC·모바일 게임 20종서 크리스마스 이벤트 총공세 https://www.globale.co.kr/news/articleView.html?idxno=42414
 
 ## 최근 24시간 스포츠 소식
-- ‘제2의 김민재’ 이한범, 시련 딛고 일어서나?···3개월 만의 리그 선... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612221311003?pt=nv
-- FC서울 유망주 정하원, 덴마크 미트윌란행…18세 되는 내년 4월 유럽 진... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633141
-- “그럼 김기연은?” 이 한 마디에 판은 커졌고…일주일 전 시작된 부산... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612221309013?pt=nv
-- '양육비 미지급' 김동성 아들 "진정서 내가 안 썼다…아빠 선처해달라" (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60968
-- [위클리오늘] 화성시, AI 행정으로 특교세 2억 확보 (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=806491
-- 강원 모재현, 팬 투표 3위에도 11월 이달의 선수상…기술위 표 앞세워 1... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185376
-- " 김민재 69분 만에 퇴장"…독일 매체도 '내분인가' 놀랐는데…X-마스 파... (xportsnews.com) https://www.xportsnews.com/article/2231129
-- KB금융, AI로 금융의 벽 낮추고 스포츠로 장벽 허문다... ESG 경영의 진화 (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326889
-- 보령시, 스포츠대회·전지훈련 유치로 약 93억원 지역경제 활력 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=943704
-- "그리즈만 축구화나 닦을 수준" 이어 또 충격 혹평... 이강인 향한 西 맹... (osen.co.kr) http://www.osen.co.kr/article/G1112925993
-- 김민재 , 더프레젠트컴퍼니와 전속계약…안효섭·신세경과 한솥밥 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/307043
-- 대변·외도·스파이·사기까지…英 언론이 뽑은 2026 스포츠계 최악의 악... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1745669
-- 이한범에서 정하원까지, FC서울 육성의 결실 [K리그] (newsq.co.kr) https://www.newsq.co.kr/news/articleView.html?idxno=501443
-- 넥슨, PC·모바일 게임 20종서 크리스마스 이벤트 총공세 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42414
-- 대한전문건설협회, 대구FC에 300만원 후원 (imaeil.com) https://www.imaeil.com/page/view/2026122212450531627
-- 넥슨, "2030년까지 축구 국가 대표팀 IP 사용"…대한 축구 협회와 파트너십... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156122
-- [공식발표] '최악 시즌' 손흥민 뛸 수조차 없다, 북중미 최고 대회 출전... (sportschosun.com) https://www.sportschosun.com/football/2026-12-22/202612220100128010009613
-- K리그 2 용인FC, GA KOREA로부터 기부금 5천 만 원 받아 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044904
-- '답하는 AI' 넘어 '일하는 AI'로... 하나금융, 디지털 혁신·스포츠 ESG 두... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326887
-- "KIA에서 보낸 7년, 정말 소중했다"…'100억 FA 보상선수' 1R 내야수의 작... (xportsnews.com) https://www.xportsnews.com/article/2231127
-- [클로즈UP] ‘제대로 신난’ 두 치어리더...정관장 이주희 팀장과 마서... (sportsseoul.com) https://www.sportsseoul.com/news/read/1658103?ref=naver
-- 필드 밖에서도 빛난 임진희의 고향 사랑…제주 취약계층에 1000만 원 기... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1745657
-- 산타로 변신한 QWER, V - 리그 코트 뜬다..시구부터 미니 콘서트까지 (breaknews.com) http://www.breaknews.com/1262663
-- [오피셜] 손흥민 만 쏙 빠졌다...메시도, 뮐러도 '우승 도전' 북중미 챔피... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102642
-- 넥슨, 게임 20종서 성탄절 한정 콘텐츠·아이템 제공 (khgames.co.kr) https://www.khgames.co.kr/news/articleView.html?idxno=311614
-- '과잉 의전' 말 나온 한준호 논란의 장면 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185350
-- ' 김민재 사생활, 안전은 괜찮나' 뮌헨 훈련장 소동+스토킹 사건 발생…... (sportschosun.com) https://www.sportschosun.com/football/2026-12-22/202612220100127750009599
-- 클린스만과 다르다…모레노 감독, 한국 정식 부임 후 '가장 먼저' 한 일 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185348
-- 김민재 결국 증명했다...'방출 후보→뮌헨 전반기 최고의 선수 5인' 쾌거... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102641
-- [오피셜] 맨유, 90년 만에 리그 꼴찌→2부리그 강등 사실상 확정…포체... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1745606
+- ‘데뷔전 임팩트’ 신한은행 케이시 델라로사, 큰 부상은 피했다 … 25일... (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065589849891662
+- 152억 포수의 A급 백업→3옵션 전락, 결국 트레이드로 새출발…이번엔 ... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553804287
+- KT위즈, 빅리그 57승·올스타 출신 로렌젠 영입…노히터 기록도 (sidae.com) https://www.sidae.com/article/2026122213495964399
+- 기업은행 최정민·OK저축은행 페이즈, 프로배구 올스타전 팬 투표 1위 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745275&ref=A
+- 충남 보령시, 스포츠대회·전지훈련 유치로 약 93억 원 지역경제 활력 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119235
+- 이강인 이 대단한 거였다…일본 축구 스타들도 줄줄이 실패한 라리가, 1... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701220
+- 붙박이 중견수 김호령 떠난 KIA…박재현이 빈자리 메우나 (newsis.com) https://www.newsis.com/view/NISX20261222_0003919124
+- 충남 서산시 겨울 테마파크, 25일부터 개장 '즐거운 체험 선사' (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119213
+- 축구협회 시상식 참석한 모레노 감독 (newsis.com) https://www.newsis.com/view/NISI20261222_0021577150
+- 모레노 감독과 인사하는 이용수 회장 직무대행 (newsis.com) https://www.newsis.com/view/NISI20261222_0021577146
+- 김기동 감독과 대화하는 모레노 감독 (newsis.com) https://www.newsis.com/view/NISI20261222_0021577144
+- 김기동 감독과 악수하는 모레노 감독 (newsis.com) https://www.newsis.com/view/NISI20261222_0021577142
+- 김기동 감독, '어깨가 무거운 모레노 감독님' (newsis.com) https://www.newsis.com/view/NISI20261222_0021577145
+- 페이즈-최정민, V리그 올스타 남녀부 투표 1위…한선수-신영석 15번째 별... (osen.co.kr) http://www.osen.co.kr/article/G1112926092
+- 축구협회 예산 1157억으로…전년 대비 230억 감소 (sedaily.com) https://www.sedaily.com/article/20129709?ref=naver
+- 이강인, 2년 연속 KFA 올해의 선수 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16306877
+- KFA 시상식 참석한 모레노 감독 (yna.co.kr) https://www.yna.co.kr/view/PYH20261222149400013?input=1196m
+- '와' 10분 만에 매진→"이런 속도는 창단 후 최초" 대구에 제대로 농구 ... (rookie.co.kr) http://www.rookie.co.kr/news/articleView.html?idxno=132943
+- 축구협회, 올해보다 230억 감소한 내년도 예산 확정 (seoul.co.kr) https://www.seoul.co.kr/news/sport/soccer/2026/12/22/20261222500128?wlog_tag3=naver
+- "손흥민 동상 세우자" 외쳤던 그 선수, 충격의 EPL 명단 제외→결국 토... (xportsnews.com) https://www.xportsnews.com/article/2231128
+- KIA, 2027시즌 코칭스태프 확정…퓨처스 육성에 힘 싣는다 (sportsseoul.com) https://www.sportsseoul.com/news/read/1658130?ref=naver
+- 넥슨, 자사 서비스 게임 20종 대상 크리스마스 이벤트 진행 (gamefocus.co.kr) https://gamefocus.co.kr/detail.php?number=181483
+- 이강인 동료 요렌테, 경기장 야유에도 담담한 반응… 무슨 일? (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1201130
+- "금메달은 지도자한테 안 줘 아쉬웠는데…" 여자농구 '亞 정상' 이끈 박... (xportsnews.com) https://www.xportsnews.com/article/2231132
+- 대화나누는 모레노 감독과 김기동 감독 (yna.co.kr) https://www.yna.co.kr/view/PYH20261222146200013?input=1196m
+- [오피셜] KIA에 日 국가 대표팀 지도자 정식 합류한다…송원국-김남형-이... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026210
+- KFA 시상식서 만난 모레노 감독과 김기동 감독 (yna.co.kr) https://www.yna.co.kr/view/PYH20261222145700013?input=1196m
+- 오현규·블라호비치 아니다 … 토트넘이 원하는 공격수는 '왓킨스' (newdaily.co.kr) https://www.newdaily.co.kr/site/data/html/2026/12/22/2026122250086.html
+- 대전하나시티즌, 준우승 주역 디오고와 동행 이어간다 (chungnamilbo.co.kr) http://www.chungnamilbo.co.kr/news/articleView.html?idxno=928393
+- ‘선두 추격 나선 삼성, 6연승 도전하는 가스공사’… 프로 토 승부식 151... (isplus.com) https://isplus.com/article/view/isp202612220086

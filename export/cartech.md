@@ -1,120 +1,120 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-22 15:08 (한국 시간)
+갱신: 2026-12-22 16:11 (한국 시간)
 ## 지금 자동차 이슈
-1. **카고 하이루프** (언론사 47곳)
-   - 기아, 적재공간 키운 'PV5 카고 하이루프' 출시 https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065593336419373
-   - 기아 , '더 기아 PV5 카고 하이루프' 계약 시작 https://news.bbsi.co.kr/news/articleView.html?idxno=4126491
-   - 기아 , 'PV5 카고 하이루프' 계약 시작…적재용량 5165ℓ http://www.beyondpost.co.kr/view.php?ud=202612221010407538be44c0aacd_30
-2. **SK온 현대글로비스** (언론사 24곳)
+1. **카고 하이루프** (언론사 38곳)
+   - [오토 뉴스브리핑] 기아 , ‘더 기아 PV5 카고 하이루프’ 계약 개시 https://www.asiatime.co.kr/article/20261222500450
+   - 기아 , 적재용량 5165ℓ 'PV5 카고 하이루프' 출시 … 4790만원 http://www.biztribune.co.kr/news/articleView.html?idxno=364884
+   - 기아 , 전고↑ · 적재 용량 늘린 ‘PV5 카고 하이루프’ 계약 개시 https://www.siminilbo.co.kr/news/newsview.php?ncode=1160289036179162
+2. **SK온 현대글로비스** (언론사 20곳)
+   - SK온, 현대글로비스와 북미 배터리 물류 협력…ESS 사업 경쟁력 강화 http://www.popcornnews.net/news/articleView.html?idxno=145144
+   - ESS로 북미 공략 넓히는 SK온, 현대글로비스와 '맞손' https://www.economytalk.kr/news/articleView.html?idxno=426044
    - SK온·현대글로비스, 북미 ESS 물류 MOU https://www.newstopkorea.com/ko-kr/articles/49882
-   - SK온, 현대글로비스와 美 ESS 공급망 구축… 현지 시장 공략 속도 https://www.s-journal.co.kr/news/articleView.html?idxno=46641
-   - SK온-현대글로비스, 북미 ESS· 전기차 배터리 물류 사업 '맞손' https://www.epnc.co.kr/news/articleView.html?idxno=411596
-3. **전기차** (언론사 35곳)
-   - 전기차 호황에도 못 웃는 부품업계… 가동률 하락·수익 지연 ‘이중고... https://biz.chosun.com/industry/car/2026/12/22/QUILIBH5TBFHFIYJQJXGDEFD4E/?utm_source=naver&utm_medium=original&utm_campaign=biz
-   - 유럽도 녹색전환 후퇴…전기차·수소·CCS 정책까지 '흔들' https://www.esgeconomy.com/news/articleView.html?idxno=17845
-   - 전기차 생산세액공제·철강 저탄소·방산 수출금융…정부, 주력산업 체... https://www.ddaily.co.kr/page/view/2026122214424161711
-4. **물류** (언론사 30곳)
-   - 넥센타이어 “피지컬 AI로 물류 혁신”... 내년 창녕공장 적용 https://www.sportsworldi.com/newsView/20261222512771
-   - SK온·현대글로비스, 북미 ESS 물류 MOU https://www.newstopkorea.com/ko-kr/articles/49882
-   - SK온-현대글로비스, 북미 ESS· 전기차 배터리 물류 사업 '맞손' https://www.epnc.co.kr/news/articleView.html?idxno=411596
-5. **피지컬** (언론사 26곳)
-   - 대전대 HRD사업단 '온디바이스 피지컬 AI 응용시스템 개발자' 과정 수료... https://www.ggilbo.com/news/articleView.html?idxno=1201149
-   - 넥센타이어 “피지컬 AI로 물류 혁신”... 내년 창녕공장 적용 https://www.sportsworldi.com/newsView/20261222512771
-   - 정부, 피지컬 AI에 내년 5,080억 원 투입…'로봇이 배울 데이터'부터 만... https://platum.kr/archives/301884
-6. **현대차** (언론사 23곳)
-   - 기아 9.9% 늘었지만 현대차 19.9% 감소…11월 유럽 점유율 6.5% https://www.fnnews.com/news/202612221441585759
-   - 현대차, 美 메타플랜트 제2공장 구축 시동…현지 생산 확대 속도 https://www.dt.co.kr/article/12101924?ref=naver
-   - EU 보호무역에 튀르키예 반발…현대차도 영향권 https://www.econovill.com/news/articleView.html?idxno=761869
+3. **전기차** (언론사 31곳)
+   - 글로벌 신차 4대 중 1대가 전기차 …사상 첫 점유율 25% 돌파 https://www.digitaltoday.co.kr/news/articleView.html?idxno=724545
+   - 콘티넨탈타이어, 폭스바겐 'ID. 크로스'에 OE 공급·소형 전기차 적용 확... https://www.getnews.co.kr/news/articleView.html?idxno=891627
+   - 수입 전기차 1829만원 내릴 때 국산은 528만원 인하 그쳐 https://www.hani.co.kr/arti/economy/car/1293146.html
+4. **현대차** (언론사 27곳)
+   - 현대차, 수소 저상 광역버스 출시 ···상용차 전환 속도는 충전 인프라... https://www.polinews.co.kr/news/articleView.html?idxno=751384
+   - 현대차 글로벌 경영 더 잘게 쪼갠다, 무뇨스 '현지 밀착' 전략 더 촘촘하... https://www.businesspost.co.kr/BP?command=article_view&num=455075
+   - [거래소 기관] 삼성전자·현대차·기아 집중 매수…삼성SDI는 매도 봇물 https://www.pinpointnews.co.kr/news/articleView.html?idxno=516793
+5. **반도체** (언론사 24곳)
+   - AI발 반도체 쟁탈전 車 업계 로 불똥…내년 1대 생산에 53만원 더 든다 https://www.mt.co.kr/industry/2026/12/22/2026122210572067199
+   - "수소차부터 반도체까지"…경총, 산업현장 '낡은 규제' 개선 성과 https://www.newsis.com/view/NISX20261222_0003918660
+   - 정부, 내년 경제성장률 3.9%…반도체 훈풍 내수로 잇는다 https://www.newstree.kr/article/view/ntr202612220015
+6. **자율주행** (언론사 18곳)
+   - [AI와 디지털전환] 자율주행 차 3000대, 운전석을 비우기 전에 https://www.etnews.com/20261222000211
+   - 춘천 도심 누비는 자율주행 버스 타보니…내년 1월 정식 운행 https://www.yna.co.kr/view/AKR20261222141400062?input=1195m
+   - 실시간 교통상황 파악하는 자율주행 버스 https://www.yna.co.kr/view/PYH20261222194300062?input=1196m
 
 ## 지금 화제인 차
-- **PV5** 기사 53건 · 출시, 가격 공개
+- **PV5** 기사 43건 · 출시, 가격 공개
 - **사이버트럭** 기사 19건 · 중고차 시세
 - **GV90** 기사 8건
 - **스포티지** 기사 8건
-- **모델 Y** 기사 6건 · 판매 1위
+- **모델 Y** 기사 7건 · 판매 1위
 - **싼타페** 기사 6건 · 판매 1위
+- **쏘렌토** 기사 4건
 - **G80** 기사 3건 · 출시
-- **G90** 기사 3건 · 출시
 
 ## 출시 달력
 - 싼타페: presale 2026-12-18 — 현대 차 더 뉴 싼타페, 18일 사전계약 돌입
 - 셀토스: out 2026-12-17 — 기아 디 올 뉴 셀토스, '2027 인도 올해의 차'… 출시 후 12만5천대 판매
 - G80: out 2026-12-21 — [ 신차 공개] 제네시스 ‘G80 하이브리드’·렉서스 ‘뉴 RZ 500e’ 출시
 - G90: out 2026-12-21 — '더 뉴 G90' 출시 한달 늦춘다
-- PV5: out 2026-12-22 — 기아, 적재공간 키운 'PV5 카고 하이루프' 출시
+- PV5: out 2026-12-22 — 기아 , 적재용량 5165ℓ 'PV5 카고 하이루프' 출시 … 4790만원
 
 ## 지금 오토바이 이슈
-1. **배달 오토바** (언론사 6곳)
+1. **배달 오토바** (언론사 5곳)
    - 배달 오토바이 막은 아파트, 추가 비용은 누가 내나…상생안 마련 절실 https://www.etnews.com/20261221000387
    - 배달 오토바이 막은 아파트…추가 비용은 누구 몫 http://www.inews24.com/view/9990529
    - 배달 오토바이 는 아파트가 막고…비용은 플랫폼이 내라? https://daily.hankooki.com/news/articleView.html?idxno=1437636
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 48곳)
-   - ‘독파모’ 참여사 업스테이지, 해킹 으로 고객 이메일·결제 기록 유출 https://biz.chosun.com/it-science/ict/2026/12/22/CLPFK4PG55E7XCMKW4WV36WL3E/?utm_source=naver&utm_medium=original&utm_campaign=biz
-   - 정태영 현대카드 부회장, 해킹 사과… “저희가 부족했다” https://www.kukinews.com/article/view/kuk202612220124?mtm_campaign=naver
-   - 정태영 현대카드 부회장, 해킹 사고에 고개 숙여…보안 체계 재정비 http://www.newsprime.co.kr/news/article.html?no=760331
-2. **보안** (언론사 34곳)
-   - 안랩, '프로스트 레이더 2026' 엔드포인트 보안 부문 첫 등재 https://www.pinpointnews.co.kr/news/articleView.html?idxno=516678
-   - 정태영 현대카드 부회장, 해킹 사고에 고개 숙여…보안 체계 재정비 http://www.newsprime.co.kr/news/article.html?no=760331
-   - KB금융, 오픈AI와 기술 협력 모색… 보안 역량 강화 https://www.nocutnews.co.kr/news/6625585?utm_source=naver&utm_medium=article&utm_campaign=20261222151051
-3. **조건부 인가** (언론사 11곳)
-   - 과기정통부, SKB 분할 조건부 인가…AI 인프라 기업 'SK호라이즌' 내년 ... http://www.inews24.com/view/9990935
-   - 과기정통부, SKB 분할 조건부 인가…5년간 4.17조원 망 투자 조건 https://www.digitaltoday.co.kr/news/articleView.html?idxno=724556
-   - 과기정통부, SK브로드밴드 분할 조건부 인가… 통신 망에 4조 투자해야 https://www.etnews.com/20261222000347
-4. **반도체** (언론사 21곳)
-   - 미 하원, 반도체 대중 수출통제 ‘만장일치’…K 반도체 공장 ‘예외’ http://www.newstomato.com/ReadNews.aspx?no=1325048&inflow=N
-   - 미국 반도체 수출통제법에…정부- 업계 대응전략 논의 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745307&ref=A
-   - AI 반도체 공정용 ‘일체형 유리기판’ 기술 상용화 https://biz.heraldcorp.com/article/10977396?ref=naver
-5. **개인정보** (언론사 17곳)
-   - 개인정보위, APEC 아동·청소년 개인정보 보호 정책 비교 보고서 발간 https://byline.network/?p=9004111222633003
-   - 수자원공사, 고객·직원 1만6602명 개인정보 유출 …85명 주민번호도 http://www.iminju.net/news/articleView.html?idxno=174522
-   - 개인정보 유출에 커지는 소비자 불안⋯삼성, 갤럭시 워치 '데이터 완전... https://www.autodaily.co.kr/news/articleView.html?idxno=603190
-6. **에이전트** (언론사 14곳)
-   - [단독] 금융 보안 원, 금융권 해킹 감시에 AI 에이전트 투입 https://it.chosun.com/news/articleView.html?idxno=3000000003930
-   - 카카오 , AI 에이전트 '하츠' 브랜드 공개…29일 시범 서비스 https://www.etnews.com/20261222000326
-   - [모두의 AI ⑤] 하루 203만명 찾은 '대국민 AI ', 국내외 에이전트 경쟁 본... https://www.epnc.co.kr/news/articleView.html?idxno=411557
+1. **해킹** (언론사 53곳)
+   - 명품 시계 롤렉스 해킹 , 한국 고객도 영향권…생년월일·주소까지 유출 ... https://www.peoplewatch.co.kr/article/view/ppw202612220016
+   - 정태영 현대카드 부회장, 해킹 2주 만에 사과 https://it.chosun.com/news/articleView.html?idxno=3000000003953
+   - 일본 스미토모미쓰이신탁은행 해킹 …연금·계좌 377만 건 유출 우려 https://www.jemin.com/news/articleView.html?idxno=854257
+2. **보안** (언론사 35곳)
+   - [정순채 칼럼] 2026년 사이버 위협의 경고, 대한민국의 보안은 안전한가 https://www.asiatime.co.kr/article/20261222500459
+   - KB금융, 오픈AI와 그룹 AI 전환 협력… 보안 특화 모델 '데이브레이크' 도... https://www.cnbizm.com/news/articleView.html?idxno=325686
+   - KB금융, 오픈AI와 손잡고 그룹 AI 전환· 보안 체계 강화 https://www.updownnews.co.kr/news/articleView.html?idxno=320142
+3. **조건부 인가** (언론사 15곳)
+   - 정부, SKB 분할 조건부 인가…5년간 통신 망에 4.17조원 투자해야 https://www.ebn.co.kr/news/articleView.html?idxno=1735021
+   - SK브로드밴드 분할 조건부 인가…5년간 통신 망 투자 4조1700억 의무화 https://dealsite.co.kr/articles/175126
+   - 정부, SKB 분할 조건부 인가… 통신 망 4조 투자해야 http://www.newsprime.co.kr/news/article.html?no=760346
+4. **반도체** (언론사 27곳)
+   - 코스피, 美 대중 반도체 규제법 통과에 5100선 마감 https://www.industrynews.co.kr/news/articleView.html?idxno=92048
+   - 코스피, 전날 상승분 반납…美 반도체 규제에 5170선 추락 https://www.newsian.co.kr/news/articleView.html?idxno=103665
+   - 美 반도체 규제에 中 당국, CXMT·YMTC 불러 핵심 장비 부품 점검 https://www.newspim.com/news/view/20261222001012
+5. **삼성전자** (언론사 21곳)
+   - 삼성전자, '역대급 영업익' 반도체 부문 성과급 100% 책정…'적자' 모바일... https://www.newsis.com/view/NISX20261222_0003919725
+   - [재계 인사이드] 삼성전자, 로봇에 쏠린 뜨거운 관심 부담? https://www.news2day.co.kr/article/20261222500171
+   - [거래소 기관] 삼성전자·현대차·기아 집중 매수…삼성SDI는 매도 봇물 https://www.pinpointnews.co.kr/news/articleView.html?idxno=516793
+6. **투자** (언론사 21곳)
+   - 100만 쓰는 ‘ AI 비서’로 성장한 피클, 1000억원 투자 유치 https://biz.heraldcorp.com/article/10977536?ref=naver
+   - 피클, 알토스벤처스 등서 누적 1000억원 투자 유치 https://www.newspim.com/news/view/20261222001011
+   - 피클, 알토스 등서 누적 7300만달러 투자 유치 http://www.inews24.com/view/9990985
 
 ## 최근 자동차·오토바이 소식
-- 손때 묻은 옛 도면 위에 '3D 디지털 광산' 그린다 (m-joongang.com) https://www.m-joongang.com/news/articleView.html?idxno=403459
-- 기아, 적재공간 키운 'PV5 카고 하이루프' 출시 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065593336419373
-- [SV 유통 단신] 한화리조트, 거제에 아워홈 뷔페 ‘다이브’ 오픈…빙그... (socialvalue.kr) https://www.socialvalue.kr/news/view/1065593326455459
-- [신간] AI시대, 인터넷 패러다임의 전환 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122215083137028
-- 기아 9.9% 늘었지만 현대차 19.9% 감소…11월 유럽 점유율 6.5% (fnnews.com) https://www.fnnews.com/news/202612221441585759
-- 대전대 HRD사업단 '온디바이스 피지컬 AI 응용시스템 개발자' 과정 수료... (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1201149
-- 넥센타이어 “피지컬 AI로 물류 혁신”... 내년 창녕공장 적용 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261222512771
-- 춘천 자율주행 버스 내달 4일 운행…레고랜드~강원대 무료 탑승 (fnnews.com) https://www.fnnews.com/news/202612221504218519
-- 무료라더니 30분 만에 먹통…대한항공 스타링크의 불편한 진실 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612220115&t=NN
-- 대구경북 산업용 전기료 ㎾h당 12.4~16.4원 내린다 (kbmaeil.com) https://www.kbmaeil.com/article/20261222500576
-- 페스카로, 로봇·AI 보안으로 사업 확대 (byline.network) https://byline.network/?p=9004111222633017
-- 전기차 호황에도 못 웃는 부품업계… 가동률 하락·수익 지연 ‘이중고... (biz.chosun.com) https://biz.chosun.com/industry/car/2026/12/22/QUILIBH5TBFHFIYJQJXGDEFD4E/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 유럽도 녹색전환 후퇴…전기차·수소·CCS 정책까지 '흔들' (esgeconomy.com) https://www.esgeconomy.com/news/articleView.html?idxno=17845
-- 기아 , '더 기아 PV5 카고 하이루프' 계약 시작 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4126491
-- 성장률 3.9% 내건 정부…일자리·주거 지원 확대 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=924818
-- "무역적자 900억달러" 꺼낸 트럼프…핵추진잠수함 길 열어주고 기업에 ... (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=106082
-- 안호영 의원, 민주당 메가성장특위 전북분과 발대식 주재…전북 미래산... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=100039
-- “사유지는 어려워” 기대했던 정부마저 선긋기…아파트 배달 갈등 장기... (etnews.com) https://www.etnews.com/20261222000355
-- [증권UP+] 금투업계, 사회공헌 확대하고 글로벌 투자상품 라인업 강화 (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=163187
-- [CES 2027] "AI 기업 2배로"…휴머노이드·스마트글래스 '시선집중' (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761883
+- 너도나도 ‘美 ESS’…상용 전고체 베일 벗는다 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261221173246
+- [초점] 정의선의 '수소 드림'…새만금에 미래를 그린다 (newswatch.kr) http://www.newswatch.kr/news/articleView.html?idxno=82443
+- 타이어주 바닥은 밸류에이션이 지킨다…2027년 하반기 반전 기대 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516800
+- K-배터리, 4분기도 ESS로 실적 방어…내년 수익성 확보가 과제 [배터리레... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122215594771803
+- [기자수첩] 쏘렌토 제친 테슬라 모델 Y, 숫자보다 무서운 '인식의 격차' (g-enews.com) https://www.g-enews.com/view.php?ud=20261222154723563731a5c2dd38_1
+- 현대차, 수소 저상 광역버스 출시 ···상용차 전환 속도는 충전 인프라... (polinews.co.kr) https://www.polinews.co.kr/news/articleView.html?idxno=751384
+- 대대적 중국車 공습에도…기아 11월 유럽 판매 10% 뛰며 선방, 비결은 (newsis.com) https://www.newsis.com/view/NISX20261222_0003919477
+- 기아 , PBV에 AI·로봇 결합해 물류시장 진출···차량 제조 넘어 운영 솔... (polinews.co.kr) https://www.polinews.co.kr/news/articleView.html?idxno=751379
+- " 오토바이 접촉사고에 격분" 10대 소녀 무차별 폭행한 여성…베트남 '발... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122216062363163
+- 현대차 글로벌 경영 더 잘게 쪼갠다, 무뇨스 '현지 밀착' 전략 더 촘촘하... (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455075
+- 글로벌 신차 4대 중 1대가 전기차 …사상 첫 점유율 25% 돌파 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=724545
+- LG이노텍, CES서 로봇 ‘눈·손’ 공개…피지컬 AI 공략 나선다 (kukinews.com) https://www.kukinews.com/article/view/kuk202612220165?mtm_campaign=naver
+- 콘티넨탈타이어, 폭스바겐 'ID. 크로스'에 OE 공급·소형 전기차 적용 확... (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=891627
+- [2027 경제정책] 3.9% 성장 로드맵...첨단산업·민생 투트랙 (00news.co.kr) http://www.00news.co.kr/news/articleView.html?idxno=109031
+- SK온, 현대글로비스와 북미 배터리 물류 협력…ESS 사업 경쟁력 강화 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=145144
+- [거래소 기관] 삼성전자·현대차·기아 집중 매수…삼성SDI는 매도 봇물 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516793
+- [AI와 디지털전환] 자율주행 차 3000대, 운전석을 비우기 전에 (etnews.com) https://www.etnews.com/20261222000211
+- 춘천 도심 누비는 자율주행 버스 타보니…내년 1월 정식 운행 (yna.co.kr) https://www.yna.co.kr/view/AKR20261222141400062?input=1195m
+- 12만장 팔린 '이 옷'···벤츠 공식 파트너사 단체복 됐다 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2507367
+- AI발 반도체 쟁탈전 車 업계 로 불똥…내년 1대 생산에 53만원 더 든다 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/22/2026122210572067199
 
 ## 최근 IT 소식
-- 과기정통부, SKB 분할 조건부 인가…AI 인프라 기업 'SK호라이즌' 내년 ... (inews24.com) http://www.inews24.com/view/9990935
-- ‘독파모’ 참여사 업스테이지, 해킹 으로 고객 이메일·결제 기록 유출 (biz.chosun.com) https://biz.chosun.com/it-science/ict/2026/12/22/CLPFK4PG55E7XCMKW4WV36WL3E/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- [산업 브리핑] 한컴·HD현대중공업·LS일렉트릭·효성중공업 (niceeconomy.co.kr) https://www.niceeconomy.co.kr/news/articleView.html?idxno=92449
-- 안랩, '프로스트 레이더 2026' 엔드포인트 보안 부문 첫 등재 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516678
-- 과기정통부, 정보 보호 공시 고시 개정 추진…공공기관 검증 예외 근거 ... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210437
-- 정태영 현대카드 부회장, 해킹 사과… “저희가 부족했다” (kukinews.com) https://www.kukinews.com/article/view/kuk202612220124?mtm_campaign=naver
-- K-전력기기 이번엔 '내수 특수'…한전, 5년 뒤 쓸 변압기까지 발주 (news1.kr) https://www.news1.kr/industry/general-industry/6395242
-- AI 팩트체크 플랫폼 내년 하반기 가동…정부·재단 개입 막는다 (news1.kr) https://www.news1.kr/it-science/cc-newmedia/6395126
-- 강태영 농협은행장 연임 여부 이번 주 판가름…'2027년 AI 뱅크' 완주 달... (greened.kr) https://www.greened.kr/news/articleView.html?idxno=358299
-- 포켓페어 "팰월드 브랜드의 가치, 희석하고 싶지 않다" (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1786124
-- 한컴, 밸류업 계획 공시…FCF 45% 이상 주주환원·2030년 매출 1조 목표 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732954
-- [신간] AI 시대, 인터넷 패러다임의 전환 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122215083137028
-- K리그, 팬 참여 확대·관람 장벽 완화…2026년 마케팅·사회공헌 결산 (news1.kr) https://www.news1.kr/sports/soccer/6395295
-- 잠옷 차림으로 실종된 10대 소녀…3년10개월 만에 발견된 곳이 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122215110371026
-- 정태영 현대카드 부회장, 해킹 사고에 고개 숙여…보안 체계 재정비 (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=760331
-- [삼성전자 굴기] 평택 P5 팹1·2 동시 구축…메모리 증설 공백 줄인다 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=358303
-- 밥반찬서 세계인의 간식으로…'K-김'의 진화 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124697
-- KB금융, 오픈AI와 기술 협력 모색… 보안 역량 강화 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6625585?utm_source=naver&utm_medium=article&utm_campaign=20261222151051
-- LG유플러스, AI 기반 안심 기능 탑재한 ‘무너폰3’ 출시 (munhwa.com) https://www.munhwa.com/article/11640543?ref=naver
-- [취재.txt] '모두의 AI ', 쓴소리가 무관심으로 바뀌기 전에 (itdaily.kr) https://www.itdaily.kr/news/articleView.html?idxno=243867
+- 쿠션으로 침실 감싼다…시몬스, 신제품 프레임 '세딜' 출시 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=572873
+- 에이피알, CES 2027서 미용 의료기기 '메디큐브 맥스트리' 첫 공개 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185266
+- 매장 안으로, 플랫폼 밖으로…컬리·오아시스의 접점 전략 (iminju.net) http://www.iminju.net/news/articleView.html?idxno=174525
+- 구글 메시지, 이제 SMS로 못 바꾼다?…편리한 기능 삭제 예고 (kbench.com) https://kbench.com/?q=node/284371
+- SK텔레콤, 고객 신뢰 회복 사례 한국고객만족경영학회서 소개 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1438078
+- 명품 시계 롤렉스 해킹 , 한국 고객도 영향권…생년월일·주소까지 유출 ... (peoplewatch.co.kr) https://www.peoplewatch.co.kr/article/view/ppw202612220016
+- 코스피, 美 대중 반도체 규제법 통과에 5100선 마감 (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=92048
+- '타인 명의로 생활' 장기 실종 여성…46개월 만에 찾았다 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612220164&t=NN
+- 외국인 13거래일째 '팔자'…코스피 2.21% 하락한 5173.41 마감 (kado.net) https://www.kado.net/news/articleView.html?idxno=2093155
+- [이통3사 벤처투자] KT인베스트, 800억 벤처펀드 조성한다…모회사 KT 30... (topdaily.kr) https://www.topdaily.kr/articles/113570
+- KT·LGU+, 피클과 맞손… AI 협력 확대 (bizwatch.co.kr) https://news.bizwatch.co.kr/article/mobile/2026/12/22/0025
+- [정순채 칼럼] 2026년 사이버 위협의 경고, 대한민국의 보안은 안전한가 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261222500459
+- 정태영 현대카드 부회장, 해킹 2주 만에 사과 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000003953
+- 서울은 그대로, 남부권은 최대 16.4원 인하…내년 4월 산업용 지역 전기... (khan.co.kr) https://www.khan.co.kr/article/202612221614001
+- 100만 쓰는 ‘ AI 비서’로 성장한 피클, 1000억원 투자 유치 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10977536?ref=naver
+- 피클, 알토스벤처스 등서 누적 1000억원 투자 유치 (newspim.com) https://www.newspim.com/news/view/20261222001011
+- 너도나도 ‘美 ESS’…상용 전고체 베일 벗는다 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261221173246
+- CJ온스타일, 폴더블폰 특화 UI·UX 도입…'듀얼 스크린 쇼핑' 첫선 (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=92047
+- [ESG 트렌드] 환경재단·S-OIL, 철원 두루미 월동지에 먹이 600kg 공급… ... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158719
+- AI 비서 피클, 시리즈A로 약 970억원 유치 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122216105579863

@@ -1,21 +1,21 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-22 15:08 (한국 시간)
+갱신: 2026-12-22 16:11 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **전기요금** (생활비·절약, 기사 160건) · 많이 다룬 방향: 절약
-- **김장** (계절 살림, 기사 130건) · 많이 다룬 방향: 추천
-- **난방** (계절 살림, 기사 84건) · 많이 다룬 방향: 절약
-- **관리비** (생활비·절약, 기사 17건) · 많이 다룬 방향: 절약
+- **전기요금** (생활비·절약, 기사 172건) · 많이 다룬 방향: 절약
+- **김장** (계절 살림, 기사 129건) · 많이 다룬 방향: 추천
+- **난방** (계절 살림, 기사 85건) · 많이 다룬 방향: 절약
+- **관리비** (생활비·절약, 기사 18건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의
 - **인테리어** (인테리어·가구, 기사 12건) · 많이 다룬 방향: 추천
-- **곰팡이** (청소·세탁, 기사 8건) · 많이 다룬 방향: 방법
-- **트리** (인테리어·가구, 기사 7건)
+- **곰팡이** (청소·세탁, 기사 6건) · 많이 다룬 방향: 방법
+- **트리** (인테리어·가구, 기사 6건)
 - **난방비** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약, 추천
 - **생활비** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약, 추천, 방법
 - **수납** (정리·수납, 기사 5건)
 - **생활용품** (주방·생활용품, 기사 4건) · 많이 다룬 방향: 절약
 - **가습기** (계절 살림, 기사 3건)
+- **고물가** (생활비·절약, 기사 3건) · 많이 다룬 방향: 추천, 절약
 - **정리** (정리·수납, 기사 3건)
-- **조명** (인테리어·가구, 기사 3건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **휴지** (생활·건강) 클릭 ▲50% · 블로그 후기 1858907
@@ -34,23 +34,23 @@
 - 할인행사: 블프(~2027-01-24), 넾다세일, 십일절
 
 ## 최근 리빙 소식
-- 산후조리원 체형·피부 관리 등 항목별 요금 공개 추진 (cpbc.co.kr) https://news.cpbc.co.kr/article/1177921?division=NAVER
-- [SV 유통 단신] 한화리조트, 거제에 아워홈 뷔페 ‘다이브’ 오픈…빙그... (socialvalue.kr) https://www.socialvalue.kr/news/view/1065593326455459
-- 안산시 동파 기동반, 한파·신고 따라 단계 대응 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=427804
-- 내년 4월부터 산업용 전기요금 지역별 차등 적용…남부권 최대 16.4원 인... (delighti.co.kr) https://www.delighti.co.kr/news/articleView.html?idxno=127234
-- 산업용 전기 지역 요금 제 시행되면…여수산단 연 2000억 비용 절감 (news1.kr) https://www.news1.kr/local/gwangju-jeonnam/6395294
-- 관리비 빼도 1년 월세만 1140만원…'서울서 못 살겠다 ㅜㅜ' (hankyung.com) https://www.hankyung.com/article/2026122255487
-- 산업용 전기요금 , 내년 4월부터 수도권에서 멀수록 인하 (korea.kr) https://www.korea.kr/news/policyNewsView.do?newsId=148978497&call_from=naver_news
-- 대구 수성구, 청소년 성장부터 이웃사랑까지...연말 지역사회 온정 이어... (pressian.com) https://www.pressian.com/pages/articles/2026122212413693800?utm_source=naver&utm_medium=search
-- 대구교통공사, 직원들의 정성으로 담근 김장 김치…이웃에 따뜻한 겨울 ... (inews24.com) http://www.inews24.com/view/9990915
-- 산업용 전기요금 , '지역별 차등' 적용…내년 4월 최대 17.4원 인하 (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231524
-- 정부, 전기요금 연료비조정단가 상·하한 확대 검토 공식화 (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376393
-- 내년 4월 산업용 전기요금 비수도권 최대 9% 인하 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4126490
-- 성남시, 노후 주택 23세대 에너지 효율 개선… 냉- 난방 비 절감 기대 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1029674
-- 서초구의회, 취약계층 7가구에 연탄 2,200장 지원…현장 나눔·문화 소통... (dailyt.co.kr) https://www.dailyt.co.kr/article/view/dlt202612220012
-- [그래픽] 산업용 전기 지역 차등 요금 제 개요 (yna.co.kr) https://www.yna.co.kr/view/GYH20261222001000044?input=1363m
-- AIA생명, 에너지 취약계층 지원 공로 감사패 수상 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4126487
-- 내년 4월부터 ‘산업용 전기요금 ’ 지역 차등화…남부권 16.4원↓ (newstree.kr) https://www.newstree.kr/article/view/ntr202612220014
-- 포천시, '찾아가는 공동주택관리 업무 컨설팅' 참여 희망 단지 모집 (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=663062
-- 원전 옆에 공장 지으면 뭐하나…산업용 전기요금 , 인구감소지역이 더 싸... (dailian.co.kr) https://www.dailian.co.kr/news/view/1730503/?sc=Naver
-- [인터뷰] 심재국 평창군수 "소득기반 성장·행복생활 실현…모두 잘사는... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=735320
+- 산업용 전기요금 차등제, 내년 4월부터 제주 뺀 전국서 시행 (jejunews.com) http://www.jejunews.com/news/articleView.html?idxno=2229619
+- 여수산단 산업용 전기요금 내년 4월 인하…연 2천억 절감 기대 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6625679?utm_source=naver&utm_medium=article&utm_campaign=20261222160851
+- ▲ 서귀포시 스타트업타운 제3기 입주기업 모집 알림 (jejudomin.co.kr) https://www.jejudomin.co.kr/news/articleView.html?idxno=403635
+- AIA생명, 에너지 취약계층에 3500만원 기부…서울시장상·감사패 받아 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1438073
+- 영·호남 산업용 전기요금 최대 9% 내려간다… 한전 부담 2.5조는 숙제 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122214100005676?did=NA
+- 건물 노후화·장수명화 해법 모색…집합건물법학회 학술대회 (hapt.co.kr) https://www.hapt.co.kr/news/articleView.html?idxno=170337
+- [거래소 외국인] 삼성전자·SK하이닉스 팔고 셀트리온·바이오주 집중 ... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516791
+- 신한카드 Mr.Life, 3년 연속 인기 1위…고물가에 '생활밀착형 소비' 대세 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=142897
+- 산업용 전기요금 , 내년 4월부터 수도권서 멀수록 낮아진다 (kidd.co.kr) https://kidd.co.kr/news/248578
+- 내년 4월 산업용 전기요금 지역 차등…남부권 최대 16.4원↓ (whitepaper.co.kr) http://www.whitepaper.co.kr/news/articleView.html?idxno=269986
+- " 전기요금 도 밀린 전주리싸이클링타운…사모펀드엔 12% 이자" (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6625652?utm_source=naver&utm_medium=article&utm_campaign=20261222154851
+- 내년 4월부터 산업용 전기요금 지역별 차등…평균 4.9% 인하 효과 (sedaily.com) https://www.sedaily.com/article/20129786?ref=naver
+- 여수산단 전기요금 14.4원 인하…연간 2000억 절감 기대 (womennews.co.kr) https://www.womennews.co.kr/news/articleView.html?idxno=286001
+- AIA생명, 에너지 취약계층 겨울나기에 3500만원 기부 (g-enews.com) https://www.g-enews.com/view.php?ud=20261222153538286cd0bfacc1c_1
+- 광주시회, 사랑의 김장 나눔 봉사 (koscaj.com) https://www.koscaj.com/news/articleView.html?idxno=328160
+- 전월세 물량 증가부터 산업용 전기 지역 요금 제까지 이시각 주요뉴스 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450858
+- 아이티아이즈, 에너지 취약계층에 연탄 1000장 전달 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=20261222153724108046a9e4dd7f_30
+- 산업용 전기요금 내년 4월 지역별 차등…남부권 16.4원·석탄폐지지역 ... (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=890152
+- '한국 안 가요!' 월급 248만원 캐나다 독립구단 충격 이적 택했다…생활... (xportsnews.com) https://www.xportsnews.com/article/2231196
+- 포항시 바르게살기 기계면위원회, 취약계층에 이불 15채 전달 (kbsm.net) https://www.kbsm.net/news/view.php?idx=547138

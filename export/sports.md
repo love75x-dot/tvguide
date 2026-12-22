@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-22 15:08 (한국 시간)
+갱신: 2026-12-22 16:11 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 68건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **K리그** (축구, 기사 53건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **이강인** (축구, 기사 50건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
-- **김민재** (축구, 기사 49건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
+- **이강인** (축구, 기사 77건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
+- **손흥민** (축구, 기사 75건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **K리그** (축구, 기사 51건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **김민재** (축구, 기사 40건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **KBL** (농구, 기사 22건) · 많이 다룬 방향: 경기 결과
-- **김연경** (배구, 기사 17건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **V리그** (배구, 기사 16건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **김연경** (배구, 기사 16건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **안세영** (기타 종목, 기사 14건) · 많이 다룬 방향: 경기 결과
-- **KBO** (야구, 기사 12건) · 많이 다룬 방향: 이적·계약, 부상
-- **김하성** (야구, 기사 12건) · 많이 다룬 방향: 부상, 이적·계약, 경기 결과
 - **양의지** (야구, 기사 12건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
-- **축구 대표팀** (축구, 기사 11건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상
-- **이정후** (야구, 기사 10건) · 많이 다룬 방향: 부상
+- **김하성** (야구, 기사 10건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상
+- **쇼트트랙** (기타 종목, 기사 10건) · 많이 다룬 방향: 경기 결과
+- **축구 대표팀** (축구, 기사 10건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상
 - **황희찬** (축구, 기사 10건) · 많이 다룬 방향: 경기 결과, 대표팀
-- **김길리** (기타 종목, 기사 8건) · 많이 다룬 방향: 경기 결과
+- **KBO** (야구, 기사 9건) · 많이 다룬 방향: 부상, 이적·계약
+- **KLPGA** (골프, 기사 9건) · 많이 다룬 방향: 경기 결과, 이적·계약
 
 ## 지금 스포츠 이슈
-1. **로렌젠 영입** (언론사 14곳)
-   - [오피셜]KT, ML 올스타 로렌젠 영입…그런데 시즌 중 빅리그 복귀 허용 ... https://mhnse.com/news/articleView.html?idxno=1745913
-   - KT 위즈, MLB 올스타 출신 통산 57승 투수 로렌젠 영입 https://www.kgnews.co.kr/news/article.html?no=924745
-   - KT위즈, 빅리그 57승·올스타 출신 로렌젠 영입…노히터 기록도 https://www.sidae.com/article/2026122213495964399
-2. **MLB** (언론사 25곳)
-   - 오타니·저지 멕시코리그서 본다?…LMB, MLB 선수 영입 가능 공식 발표 https://sports.donga.com/sports/article/all/20261222/135246871/1
-   - MLB 직장폐쇄 나비효과…시린 겨울 보내는 코리안 빅 리거 https://www.busan.com/view/busan/view.php?code=2026122211051995482
-   - MLB 직장폐쇄 수혜? KT, ‘올스타 투수’ 영입 https://www.hankookilbo.com/news/article/A2026122214280003769?did=NA
-3. **올스타** (언론사 21곳)
-   - [오피셜]KT, ML 올스타 로렌젠 영입…그런데 시즌 중 빅리그 복귀 허용 ... https://mhnse.com/news/articleView.html?idxno=1745913
-   - OK 페이즈·IBK 최정민, 프로 배구 올스타 투표 남녀 1위 https://news.sbs.co.kr/news/endPage.do?news_id=N1008904845&plink=ORI&cooper=NAVER
-   - ‘바야흐로 최정민의 시대?’ IBK 최정민, 2026∼2027 V리그 올스타 팬 투... https://www.segye.com/newsView/20261222512178?OutUrl=naver
-4. **김민재** (언론사 19곳)
-   - 뮌헨은 내줄 생각없는데? 김민재 , 맨유가 노린다…1월 이적시장 '430억'... https://news.jtbc.co.kr/article/NB12334253?influxDiv=NAVER
-   - ‘제2의 김민재’ 이한범, 시련 딛고 일어서나?···3개월 만의 리그 선... https://sports.khan.co.kr/article/202612221311003?pt=nv
-   - " 김민재 69분 만에 퇴장"…독일 매체도 '내분인가' 놀랐는데…X-마스 파... https://www.xportsnews.com/article/2231129
-5. **K리그** (언론사 18곳)
-   - K리그 , 팬 참여 확대·관람 장벽 완화…2026년 마케팅·사회공헌 결산 https://www.news1.kr/sports/soccer/6395295
-   - [KFA 어워즈] 서울 K리그 1 우승 이끈 김기동, 올해의 남자 감독상 수상!... https://www.interfootball.co.kr/news/articleView.html?idxno=701223
-   - ' K리그 29개 구단 팬이 함께 달린 10km부터 시각장애인 위한 AI 중계까지... https://www.besteleven.com/news/articleView.html?idxno=315100
-6. **축구** (언론사 16곳)
-   - [kfa awards] 이용수 직무대행, "2027년은 한국 축구가 새롭게 출발해야... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102648
-   - 산청군, 380억 원 투입 유소년 축구 특화도시 조성 https://pk.newdaily.co.kr/site/data/html/2026/12/22/2026122250237.html
-   - 손흥민 이후 준비하는 한국 축구… 유럽서 성장하는 새 얼굴 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296373&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+1. **이강인** (언론사 36곳)
+   - 이강인, 2년 연속 대한축구협회 올해의 선수 수상 https://www.kukinews.com/article/view/kuk202612220169?mtm_campaign=naver
+   - 이강인, 2년 연속 KFA '올해의 선수상' 수상 https://news.sbs.co.kr/news/endPage.do?news_id=N1008905053&plink=ORI&cooper=NAVER
+   - 이강인·김혜리, 2026 KFA 올해의 선수 선정.이강인 2년 연속 수상 https://www.polinews.co.kr/news/articleView.html?idxno=751438
+2. **축구** (언론사 26곳)
+   - 마르티네스에게 거는 미국 축구의 기대 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296421&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+   - 마르티네스, 후보 20명 중 낙점돼 미국 축구 대표팀 사령탑에…2030년 월... https://www.wikitree.co.kr/articles/1185458
+   - 이강인, 2년 연속 한국 축구 '올해의 선수'…여자부 김혜리 첫 수상 https://news.tvchosun.com/site/data/html_dir/2026/12/22/2026122290214.html
+3. **올스타** (언론사 24곳)
+   - '최다득표' IBK기업은행 최정민, 1R MVP 이어 올스타 으뜸별까지... 한선... https://www.starnewskorea.com/sports/2026/12/22/2026122214581491750
+   - OK저축 페이즈·IBK 최정민, 프로 배구 올스타 투표 남녀 1위 https://www.newsis.com/view/NISX20261222_0003919438
+   - 화성 IBK기업은행 최정민, 프로배구 올스타 팬 투표 남녀 전체 1위 https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044950
+4. **김동성** (언론사 22곳)
+   - 양육비 미지급 ‘ 쇼트트랙 ’ 김동성, 항소심서 집유로 감형 https://www.donga.com/news/Society/article/all/20261222/135247786/2
+   - 양육비 8000만원 갚은 김동성, 2심서 실형 면해… 아들도 선처 호소 https://biz.chosun.com/topics/law_firm/2026/12/22/3IXSRE2HT5ADBIC4REE4P4P37I/?utm_source=naver&utm_medium=original&utm_campaign=biz
+   - 양육비 1.1억 안준 김동성, 실형 피했다…항소심서 감형, 왜 https://www.joongang.co.kr/article/25489864
+5. **손흥민** (언론사 20곳)
+   - '차범근 넘은' 손흥민도 못 막았다! 이젠 확실히 '이강인 천하'... KFA 올... https://www.starnewskorea.com/sports/2026/12/22/2026122215541690791
+   - 이제는 ‘이강인 시대’…기성용·손흥민 이어 역대 3번째 2년 연속 ‘K... https://sports.khan.co.kr/article/202612221602003?pt=nv
+   - '흥민이 형 나 토트넘 떠나'...'HERE WE GO 컨펌' 손흥민 동상 건립 주장... https://www.mydaily.co.kr/page/view/2026122211451928614
+6. **KFA** (언론사 20곳)
+   - "다시 시작한다" 축구협회 환골탈태 의지 '이런 시상식은 처음' [KFA 어워... https://www.starnewskorea.com/sports/2026/12/22/2026122213152446264
+   - 이강인, 2년 연속 KFA '올해의 선수상' 수상 https://news.sbs.co.kr/news/endPage.do?news_id=N1008905053&plink=ORI&cooper=NAVER
+   - 이강인·김혜리, 2026 KFA 올해의 선수 선정.이강인 2년 연속 수상 https://www.polinews.co.kr/news/articleView.html?idxno=751438
 
 ## 최근 24시간 스포츠 소식
-- 오타니·저지 멕시코리그서 본다?…LMB, MLB 선수 영입 가능 공식 발표 (sports.donga.com) https://sports.donga.com/sports/article/all/20261222/135246871/1
-- [속보] '양육비 미지급' 김동성, 1심 징역 6개월 실형→2심 집행유예 감... (imaeil.com) https://www.imaeil.com/page/view/2026122215102502943
-- [공식발표] '제2의 이한범' 탄생! 서울이 키운 '유망주' 정하원 미트윌... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122214143196148
-- 신상우 감독 '올해의 지도자상 수상' (dailian.co.kr) https://www.dailian.co.kr/news/view/1730606/?sc=Naver
-- 신상우 감독 '수상 소감' (dailian.co.kr) https://www.dailian.co.kr/news/view/1730608/?sc=Naver
-- [IS 현장] ‘서울의 봄’ 이끈 김기동 감독, 통산 2번째 올해의 지도자... (isplus.com) https://isplus.com/article/view/isp202612220074
-- 밥반찬서 세계인의 간식으로…'K-김'의 진화 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124697
-- K리그 , 팬 참여 확대·관람 장벽 완화…2026년 마케팅·사회공헌 결산 (news1.kr) https://www.news1.kr/sports/soccer/6395295
-- [공식발표] '준우승 넘어 정상 노린다' 대전, 194cm 장신 공격수 디오고... (osen.co.kr) http://www.osen.co.kr/article/G1112926138
-- [오피셜]KT, ML 올스타 로렌젠 영입…그런데 시즌 중 빅리그 복귀 허용 ... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1745913
-- [kfa.awards] '올해의 지도자' 김기동 감독, "2026년은 최고의 한해였다" (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102650
-- [KFA 어워즈] 서울 K리그 1 우승 이끈 김기동, 올해의 남자 감독상 수상!... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701223
-- '양육비 1억여원 미지급' 김동성, 항소심서 집행유예로 감형 (yna.co.kr) https://www.yna.co.kr/view/AKR20261222127900061?input=1195m
-- [속보] '양육비 1억 미지급' 김동성, 항소심서 집행유예 감형…"8900만원... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122215000628215
-- "폰세처럼 재기에 성공할 수도…" ML 30홈런→한국행, 13억 외인 향한 美... (xportsnews.com) https://www.xportsnews.com/article/2231133
-- ‘3박자 갖춘’ 산청군, 유소년축구 성지로 뜨나…380억짜리 문체부 공... (dailian.co.kr) https://www.dailian.co.kr/news/view/1730477/?sc=Naver
-- 임진희, 고향 제주에 1000만원 기부…4년째 이어온 선행 (kmib.co.kr) https://www.kmib.co.kr/article/20261222500947
-- 이강인, KFA 올해의 선수 2년 연속…손흥민 제치고 '아시아 3관왕' (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854248
-- [오피셜]NPB 골든글러브 출신 소요기 코치 KIA 정식 합류…팀 숙원 사업... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1745870
-- '9골 5도움' 디오고, 대전하나시티즌과 동행 이어간다 (jbnews.com) https://www.jbnews.com/news/articleView.html?idxno=1518754
-- '암 투병' 전이경, 항암 치료로 한 달간 공백→빅토르 안 제대로 칼 빼 ... (tvreport.co.kr) https://www.tvreport.co.kr/entertainment/article/1100557/
-- 일본 WBC 대표팀 코치가 KIA로⋯2027시즌 코치진 확정 (etoday.co.kr) https://www.etoday.co.kr/news/view/2664085
-- " 대표팀 을 이끌기 전, 먼저 이 나라를 이해해야"… 전쟁기념관 찾아 선... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315101
-- 21 희망재단, 제8회 장학생 명단 발표…15명에 각 2500불 수여 (koreadaily.com) https://www.koreadaily.com/article/20261221215813038
-- MLB 직장폐쇄 나비효과…시린 겨울 보내는 코리안 빅 리거 (busan.com) https://www.busan.com/view/busan/view.php?code=2026122211051995482
-- 손흥민 넘었으나 뮐러에 우승 좌절된 정상빈, 세인트루이스와 결별 (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218166
-- '12억 투자' 삼성의 도박? 혹은 대박? 마타 부상 이력 화려하지만…"ML ... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026239
-- 거창국제학교, 데브레첸 의대 진학부터 현지 학업까지 지원하는 의학기... (abcn.kr) https://www.abcn.kr/news/articleView.html?idxno=95929
-- 대전, 리그 2위 힘 보탠 디오고와 동행 이어간다 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3789722
-- 페이히어, ‘ T1 베이스캠프’ 강남·부산점에 맞춤형 결제 솔루션 구축 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261222145741
+- KBL 터줏대감들의 ‘트리플더블’ 러시···8년 만에 두 자릿수 돌파 유... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612221613023?pt=nv
+- "다시 시작한다" 축구협회 환골탈태 의지 '이런 시상식은 처음' [KFA 어워... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/22/2026122213152446264
+- 양육비 미지급 ‘ 쇼트트랙 ’ 김동성, 항소심서 집유로 감형 (donga.com) https://www.donga.com/news/Society/article/all/20261222/135247786/2
+- 마르티네스에게 거는 미국 축구의 기대 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296421&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- 이강인, 2년 연속 대한축구협회 올해의 선수 수상 (kukinews.com) https://www.kukinews.com/article/view/kuk202612220169?mtm_campaign=naver
+- [2027 경제정책방향] K콘텐츠 투자, '메가 IP·해외자본'으로 판 키운다 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=158052
+- 이강인, 2년 연속 KFA '올해의 선수상' 수상 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008905053&plink=ORI&cooper=NAVER
+- 마르티네스, 후보 20명 중 낙점돼 미국 축구 대표팀 사령탑에…2030년 월... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185458
+- 'MLB 애리조나 입단' 엄준상의 각오…"4년 안에 메이저리거!" (yna.co.kr) https://www.yna.co.kr/view/AKR20261222146200007?input=1195m
+- [B11 현장] 2026년 빛낸 女 축구계 별들… '올해의 지도자' 신상우 감독... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315107
+- [KFA 어워즈] '올해의 감독상' 김기동 "서울과 재계약 여부? 의견 차이 ... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701231
+- 양육비 8000만원 갚은 김동성, 2심서 실형 면해… 아들도 선처 호소 (biz.chosun.com) https://biz.chosun.com/topics/law_firm/2026/12/22/3IXSRE2HT5ADBIC4REE4P4P37I/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- '포체티노 후임 정해졌다' 마르티네스 전 포르투갈 대표팀 감독, 2030 월... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378565
+- 이강인·김혜리, 2026 KFA 올해의 선수 선정.이강인 2년 연속 수상 (polinews.co.kr) https://www.polinews.co.kr/news/articleView.html?idxno=751438
+- [오피셜] FC서울 정하원, 덴마크 명문 미트윌란 이적…“수호신의 사랑... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1745874
+- 전이경 감독, 항암치료로 '스피드퀸' 잠시 떠난다 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122215380000835?did=NA
+- '차범근 넘은' 손흥민도 못 막았다! 이젠 확실히 '이강인 천하'... KFA 올... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/22/2026122215541690791
+- 이제는 ‘이강인 시대’…기성용·손흥민 이어 역대 3번째 2년 연속 ‘K... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612221602003?pt=nv
+- 2026 한국체육기자연맹 시상식 성료, 이길용 체육기자상 배진남 기자·올... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/22/2026122215541566931
+- KFA 영플레이어상까지 차지, 손정범 “모레노 감독께서 상을 주셔서 더... (sportsseoul.com) https://www.sportsseoul.com/news/read/1658173?ref=naver
+- 이강인, 2년 연속 한국 축구 '올해의 선수'…여자부 김혜리 첫 수상 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/22/2026122290214.html
+- 이현중, 3점포 침묵 아쉬운 쇼케이스...NBA 기회는 남았다 (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612221602037166
+- 내년 3월 사회연대경제기본법 시행…범정부 지원체계 구축 (viva100.com) https://www.viva100.com/article/20261222500033
+- '흥민이 형 나 토트넘 떠나'...'HERE WE GO 컨펌' 손흥민 동상 건립 주장... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122211451928614
+- 사회적기업·마을기업 육성…정부, 첫 5개년 계획 짠다 (fnnews.com) https://www.fnnews.com/news/202612221523514125
+- 2026 KFA 어워즈 수상자들 (newsis.com) https://www.newsis.com/view/NISI20261222_0021577526
+- '아시아 선수 최초 UCL 2연패' 이강인, 2년 연속 KFA 올해의 선수(종합) (news1.kr) https://www.news1.kr/sports/soccer/6395405
+- KFA 어워즈 수상자들 (newsis.com) https://www.newsis.com/view/NISI20261222_0021577527
+- 행안부, 사회연대경제 146개 과제 점검…2027년 범정부 지원체계 본격 가... (public25.com) https://www.public25.com/news/articleView.html?idxno=60696
+- 사회연대경제기본법 내년 3월 시행…정부, 146개 과제 점검 (mt.co.kr) https://www.mt.co.kr/policy/2026/12/22/2026122209490493751

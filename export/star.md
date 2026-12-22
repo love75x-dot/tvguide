@@ -1,55 +1,55 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-22 15:08 (한국 시간)
+갱신: 2026-12-22 16:11 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 박군♥한영, 2년간 시험관 시술만 20여 차례…결국 중단 "도저히 못... (기사 21건) https://news.nate.com/view/20261221n33510
 - "임신 중 검은 피 토하고 15kg 빠져" 아내 사투에도 게임만 한 남편, ... (기사 5건) https://news.nate.com/view/20261221n34725
 - [속보] 허경환, 비연예인 연인과 결혼·혼전 임신 깜짝 발표…"결혼 준... (기사 12건) https://news.nate.com/view/20261221n19540
+- 이세돌, 드디어 양복 벗었다…헤어 스타일 변신 후 ♥아내도 '대만족' ... (기사 2건) https://news.nate.com/view/20261221n35040
 - '백지 대본 시끌' 설현, 알고보니 대사 NG 거의 없었다…"남에게 피해주기... (기사 4건) https://news.nate.com/view/20261221n34043
 - "극성이다"·"부모 잘 만나서" 리센느 옆에 이지혜 딸?…결국 터질 게 터졌... (기사 4건) https://news.nate.com/view/20261221n30959
 - '故구하라' 키워준 친할머니 별세…"손녀와 재회하셨길" (기사 2건) https://news.nate.com/view/20261221n33114
 - '한의사♥' 아옳이, '백화점 의류 택갈이' 논란에 결국 사과…"마음 많이 ... (기사 3건) https://news.nate.com/view/20261221n11789
-- 소유, 10년전 하이닉스 1억 투자 진실 밝혔다…"10년 전 매수 아냐" (기사 2건) https://news.nate.com/view/20261221n32836
 - 최예나 '어딘가 달라진 분위기' [MK포토] (기사 3건) https://news.nate.com/view/20261221n32788
 - '천천히 강렬하게' 김설현 또 연기력 논란, 이제는 배우로 증명해야 할 때 ... (기사 2건) https://news.nate.com/view/20261221n16380
 - 제니, 리허설 영상 공개했다가 "몸매 관리해라" 악플 '눈살' (기사 2건) https://news.nate.com/view/20261221n12677
 - '한의사' 34기 영자, 쌍수+잇몸 성형 후 자신감 ↑…물오른 비주얼 (기사 1건) https://news.nate.com/view/20261222n01536
-- "너무 티 난다"…톱모델 고소현, 결국 공개열애 인정 "남친이 응원해줬... (기사 1건) https://news.nate.com/view/20261222n03039
 - '속옷 패션' 리사에 넋 놓고 "반했어요"…김광규, 이서진한테 또 한 소... (기사 1건) https://news.nate.com/view/20261222n03755
 - 챤미나 "애쉬 아일랜드와 이혼 협의…7개월째 딸 못 만나" (기사 5건) https://news.nate.com/view/20261222n03269
 - 윤경호, 새벽에 올린 장문의 손편지 무슨 일?…"밤새 뒤척여" [전문] (기사 1건) https://news.nate.com/view/20261222n00551
 - 함소원, 진화와 이혼 4년째 맞아?…"주물럭 비비고 뽀뽀하고" 주말 풍... (기사 1건) https://news.nate.com/view/20261222n06901
 - '생활고 고백' 가희, 댄스학원마저 폐업…배윤정도 "진짜 고생했다" (기사 1건) https://news.nate.com/view/20261222n06562
 - "이혼할 때도 사랑했다"던 LJ, 전처 이선정 공개 저격…"자기 무덤 파" [... (기사 1건) https://news.nate.com/view/20261222n11666
+- "정지선이 흑수저일 수밖에" "문제는 심사위원" 역대급 판 벌인 '흑백요리... (기사 2건) https://news.nate.com/view/20261222n09617
 - '故최진실 딸' 최준희, 결국 96kg 시절 튼살 제거…"말벌이 쏘는 느낌" [... (기사 1건) https://news.nate.com/view/20261222n07747
 
 ## 최근 연예 기사
-- ‘너의 그라운드’ 한효주·공명, 야구에 ♥한 스푼…시청률 홈런 예고 (종합)[DA현장] (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTFBsd2F4TmZyRkR4TE5LZFZ2MVJIT1FmT21ZcWNtNzNhNlYzbGJMelZhSWo1WWpVZmhYMjZyTldqaWJxd3YyQ2RYNVpISzM3bU1jM3FlV1BKQnJWcUdEeHBXTWVzN3VQMlc4cnVKb2R3?oc=5
-- 한효준·공명, 설레는 눈빛 교환 (스포츠한국) https://news.google.com/rss/articles/CBMicEFVX3lxTE1hRkUxSzlYaHNBQnJZYzAxTlVxRnBrRGVSOWw2MVJoTFA4VWRZbXpxNDNCblJmRGdCdmVoNFNyNTd0X25ERGRHazFGTXNtTHZwbUtjbVRwcURjVUNlbWVEMVBVbmw2Q2pBMEpwV3lFaWLSAXRBVV95cUxQZnJCN3pUR1RwQlpVbmV1QzNEZUhyTG1EVERySmx6VVRVOFhVd3l0QmtRbFlQTHhIWm16NDdjZ1I2eUtwV2IzNkppYy1rS251YmhPRXdFalVHOVFKZDFYbFJhMGZYMVdHUWlDQkNaS3pMUjJPYQ?oc=5
-- 김우빈 ‘기프트’ 정조준…한효주 공명 “‘너의 그라운드’, 야구 드라마 중 1등하길” (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTFBxRzVEN2w3SzZuRm1mLUR5WWRzbFZjZ3Uyb3lveE45Mk5qeVFCTGc1WnhJanZ6QkhQMndETlAzRjVuWVhuclRHOTl5bTVxYlF4S1ZhWG1iMmdGX0pwSm1lY2xLTjZOek13ZDdoQnFHZDJTMUo1bXpZaXdOZw?oc=5
-- '너의 그라운드' 공명 "에이스 투수 역할, 김도영·곽빈·임찬규 따라하려고" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxOR0t1U0phLTRJX1ZNZC1yQjdlU0lER3ZCYlVGUG9Fb0Q4dWFQNkRZSXJ4d2FhNDlMN2ROZnFFc1hGNXRiVmVBeHA4Z3Q2ZUtOUmhRMklGdUU0SHRCbzExdWs4Yk5ucXFERFJnMHROSWJMQ1F2NHU1bmdpOExib0J1Wmp2MGw?oc=5
-- [사진]한효주, 드라마 '너의 그라운드'에서 만나요 (OSEN) https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kUENkaGVmMjhJZlhKeTBTZ3ZCZlkxbzRTMGxtUzhUTTd5MENzdW9HTXdENG1lYUlsUFhob1B4bUp4ai1TZEpFbHd6QUVhaDREMUhR?oc=5
-- [포토] '너의 그라운드' 한효주, 야알못 에이전트 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3STRvNFFBQk1LWnJURXNiU2R2Ql83Nm5lbWtWUFBTVnlGem5SVVNlajJzNHc1Y1N5RkpDSEp1dnJ2NEpfdFJSVUpOQlFNN2c?oc=5
-- 에이전트 된 한효주 “‘너의 그라운드’, 로맨스 성장 힐링까지…가치 느껴” (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTFA2dWRjNkxaZ2t2SEEyTFd4YzU2RmhmcFZGXzJCNk9CTk9WUG8zR2dtNDhMN1BtVGI3QWg0Y2RoRDNJdnRiOHVpQzladEpMNUZrMTJ2LVBQTTlJTXAtRWhZaWx4TnNBYkZ0THR6bTlYMkFnakhXTkdJVEFlVQ?oc=5
-- '너의 그라운드' 김신록 "오타니 영입하고파…글로벌로 가기 위해" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPS2hPQi1MZkV0Q2tMSVFHZE8yZTBubkVkSmowRmItamJYOVJXQy1vZThickhKcnJmQU54enNqckxFR1VmNkVpa2VXTlZYVkY1Ulk4Zm9HQ0syNmk2aGhkS3ByaHRiRXJNRDZmSlh5REhFaWRUaG45OFhvN05yS1lRMldFOXY?oc=5
-- [포토] 야구 드라마 열풍!⋯'기프트' 이어 2번 타자 '너의 그라운드' (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE14SXNoVmpGYzFuMlRzakFCT2JCSzhFamRDR3MxYkJLMDBmNjhLT2xMZW5WY002Mkdtek55em5jLW03QlJCSTFWUlptYnJaVE0?oc=5
-- 한효주X공명X성준X김신록, '시청률? 야구 드라마 중 1등 하고 싶어요' [영상] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE15cDZ6SzlWckNmS0lIcGNBclpzOXpETGxER2czS2JDTkRIOUNST0JfMWVPa1ZXTFBHdldUSmVrSF9tdXBkNWQxYW8zUVk5Q0d3ZktpWnpheXQ4SFo5MVQxdzdNQ2c1QjhzMnRyYWxnR2hLSXc?oc=5
-- 한효주·공명의 `너의 그라운드`, 또 야구 드라마냐 묻는 이들에게… (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE03QXVCUUJTaWtBX3dqckJiUXRHTjlJNWZka1NjS3Z1UWQwUlVIeEtvbmMwTU1jd0RCWGJOTXdTWHVNTkhHQWx4bm5teEgwOWQ3SWdHaFZUSDU4X0dCSzBVYUJLYkp5dw?oc=5
-- 이지혜, '딸 특혜 논란'에 결국…연예대상 특별 무대 취소 [투데이픽] (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBmejBjYXY2UHJMQTJQVk1jQm44aWk4N3M4T0hWMHJpZlQwV3R0TDhzTl94anVjdXExaFkzYTEyVWhsSTVNbU1WUGMwcTgtY0NTLWEtZndVWl9jSHl2dlZVNWpoajh2T2E3aURrNjlWUlViOUhi?oc=5
-- ‘총각은 이자~뿌세요’ 허경환, 아빠 된다…“비연예인과 결혼” (한겨레) https://news.google.com/rss/articles/CBMickFVX3lxTE5xc0RacVAzazhleFdLNW55ZXprbXdPYl9Wd2JROWllaURWN0ZqeURDMmN2RjlzYzF4NDRwb29zWjE3RnJGT201cnhfTW82TnpGZzBMSkp6WG4xazFQVERmeVhwN0VHM3I2a1VQcXV0eEIzdw?oc=5
-- 한효주X공명, '야구 드라마 기프트와 차별점?' [영상] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZQzIxV3o5WjZCQ0Fkb0dDQUJVbXYxT2NVa2ZfbWpTY0FZTzViNlNZQS1WS012dVA3SVVva2R1NUpwQUtBcTYwOEJ0ZUd5eTBWaV83SFNfNVNLaE5JdnBaY1NaRkh5TXVpaURqYm5LQUVQZlE?oc=5
-- [사진]드라마 '너의 그라운드' 연출하는 이상엽 감독 (OSEN) https://news.google.com/rss/articles/CBMiU0FVX3lxTFAweXdXajdXbVhhdm5ocTZON0NEQndfQnB0VW15czNOaFFtVEZJTi1wLWVES2NoWURMZldaNWV1QnJFRlBlU2xlWW5ZdkxlX2xwcktn?oc=5
-- ‘너의 그라운드’ 공명 “‘기프트’ 재밌게 보고 있어…차별점은 로맨스” (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE11TC1TR2ZoUi0yV080WmRuLUxZUWJCZkdBdlJpWEFLR05Sb1R5Z2o5cDdPY2NfaHZVMVh2QmFwMGI2cHlCaHpIUVpnZzdHdEJIZHI4eGhBY09OV0JtR3JlTTk4dzhmcXV0bVlZX1BB?oc=5
-- 이지혜, 딸과 리센느 SBS 연예대상 합동 무대 불발…"연예인 자녀 특혜 지적에 결정" (Queen 이코노미퀸) https://news.google.com/rss/articles/CBMiakFVX3lxTE1DYVlzalp1UnJ6UHBUTTlvYkhjWUNNSFpJc252VGJZT0RmYkhRdzdmOEtkUl9Mc1FWVF9UVGY1VFhXRU9jcldsZHFRdTdfTXBTaG5adWhkMS1faVdQOTJGSWgyUTU1aFVyWHc?oc=5
-- ‘결혼·임신 동시 발표’ 허경환, ‘있는데’로 축하무대 꾸민다 (‘MBC 연예대상’) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE01M1BHNzZPeEhGOE9pbXdPY0QxcXJvZjdlbjE5NnJQZ0V3c3B5RXV3OW1uelQ0Vm0tWWt1Wmlnc0hmVERISUNFeWswSGVoVENrd3BpMDNoM05WRHhhYjQ0THJwUQ?oc=5
-- ‘국민 MC’ 유재석, 사고 쳤다…’시청률 4.8%→주말 1위’ 민심 꽉 쥔 韓 예능 (TV리포트) https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1ODlLQ05pUzRnR1d0eEFCemVSR2dRUkZlaWZCVm9KQ1Y2Zkd1VUdLRnVURWZsUkw1ODg1MnRkZ1Z4MGRvRHVLaUFnQ3hHcE00cEdtWTBzVHByaTBv0gFiQVVfeXFMT3pMQTdqUWViX2Y0Sm1rMXlOY05BcWdXNHRSOGU1ajRONWZrTGwwdXJwTWhWT2VUdUxwSnh2M2hHeDhrMVIwaGh1YjJXdFJaUUNVLXlJVzRLSWV5NDYyRTRVT3c?oc=5
-- [포토]한효주-김신록, 드라마 호흡 (매일경제) https://news.google.com/rss/articles/CBMiU0FVX3lxTE96T3ZHSFZaYVJMZC1lTjhMbHZacU5oYTZiYlh5RXJxNDQwZnR4ZU0tbnFNNWx3bzRHOTVqNHJiR3ZPZXNSMzA0djRRdDIyZkJhTXlR?oc=5
-- 김영철, 절친 허경환 결혼에 섭섭함 폭발…“베프가 결혼한다니” (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ka2NIXzlJMHdKdXc0ZmRoc3ZMckc3WTdZdmtZX3VSZU9KRDRmTWNsUk1mdENhQ3JjdmROWnNvYVJtUHdBalBxVmpwZE80dkFmQnExUUZEazFGRGRhT2dUWVR3?oc=5
-- '결혼 발표' 허경환, MBC 방송연예대상 축하 무대 출격 (이투데이) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aN29RRUxUSldjVG5rRE5pMk90Zk5YYUp3Q2xWVmZxclYyRlA2NHFoVk14VW9UR3JySGtxclpzRzhIRVU4ekdrTGhPNmVhdENOTERGdw?oc=5
-- 에일리·최시훈, 결혼 2년여 만에 이혼 (대구신문) https://news.google.com/rss/articles/CBMia0FVX3lxTFBXZUgxMndEQjMtY01ldjJ4MEJpU3hVdVZQODlYX3puXzFYRXVaUElrSDVNWHpTcXFsaXlDMUhhRnBHNU0zVXpCdGpSa19VekFxbFlNcDRlNVpnUGM4cTVOZzZwb0FjWHN5V1U4?oc=5
-- 윤계상·최대훈, SBS 새 드라마 '피라밋' 출연…내년 방송 (대구신문) https://news.google.com/rss/articles/CBMia0FVX3lxTE9pOXpIc19zSDZ2YWgzdkkwN2NONlVTMUNIOTl0ZUJjc0ZKaWFmZ3p3TkhfRWRVeFMxNENTSjNNZnU0Mk5udmVqb2VhaEJTODRFa25lV0RiTUlNQTBUQmhHUnEzNTdpQ0V2N1dv?oc=5
-- 박민영 육성재 통했나? 시청률 3%대 ‘나인 투 식스’ OTT선 대박 (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE5kSWprMTM5Wlh6bFRyVUlBVGhBbUp3QlFXcFFhWktJRVN4SkNQLTNxLTZuWW5MTVg4SF9zN0JXckQySjBtbi0zYkI1Nk1Ed3VfYWRXVXB5cjJEb2JQMHRXY1pPNGRhamxidVR0c1psQi1MNDVsVXUzZnZMdw?oc=5
-- 배우 에일리와 그녀의 남편 최시훈은 결혼 2년도 채 되지 않아 각자의 길을 가게 되었다. (Vietnam.vn) https://news.google.com/rss/articles/CBMioAFBVV95cUxNekZuUzJNRm9qNS1nMmtQUzdOMkxKdGl3QnZpaHpuWTFudVVnakdGXzJNZ2w3cEh0VzBFRWRnTDAwQjFIZzhOVWhpM0tQaEtSSTlLSjFkSzJ5RVlfYkw4Y2YzX3hBWkdLQnM2d1dPZTB2UHZ2NEFlTTIzV29VX0NrYVBidFAtdUM0MHJ1M2lqN2JzbWZrYUZMUTZoTDJSMVE0?oc=5
-- [포토]공명, 시청률 요정 (매일경제) https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RNmR4TWNhU0tuZ0pzYXhZNFJ5UklIc2JWazc0X3Rvdi1aNC1mc2FxZm4ySEZyVmpzTHFLX3RwQXQ3NUNOc0lIVVBqdUVDZjNRaWVV?oc=5
-- 티빙 구독기여 3주 연속 1위 이어 전체 1위…구독자 사로잡은 한국 예능 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fVjkwZlhWLUFyY0QzbGZUMmVPNE90UXEzd3p6NzZqTFZRMld0aWRTNXJucjRuaG1rYUdHYWIza19YSEtIazhkeUV3WHRmYkkyQnJFbi13?oc=5
-- 이준혁 tvN 파티 참석…2027년 드라마 라인업 공개 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE56ZXN5OXVUZ19BeVZ5bDA3Nk9pRVFuaVJRMEs0Q21tSnFmQlcxa0pGTXBRX2dfbDBBRDFEcklmeXhuU0dOQzcyQzIzVQ?oc=5
-- '천천히 강렬하게' 최종화 공개시간 (금강일보) https://news.google.com/rss/articles/CBMiakFVX3lxTE9VSk9HSmd2WmlUSmwyS3Q3RXhHaXhRenU4UTdTRjJ1TXhYSHdtM181NkhKOFNqXzN4MHdvb3RNY2lMR1NWV2RncE5wR2M5Y0RNSy1neE0yVmdkOUQ1eENRNmxiMXhybm5rS1E?oc=5
+- SBS ‘각성’ 오예주, 시골 전교 1등서 욕망의 전학생으로…첫 스틸·티저 공개 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE01Rm9EUHFsTzRXaUlLOXZONVp6dU1rYjlETlhuSWg2cTVKVG1SZ0NjcHVONS1BaFh6YzlTcnkzVjFtNmctN2dVbU8wVDZNMldzSGU5akFB?oc=5
+- "역시 화이트는 '핑클'이었다" 화이트 챌린지 15시간 만에 250만 뷰·좋아요 7만 개 돌파 (포커스타임즈) https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WeV9XSnhFUkpVYXQ4OFdSOXdGVDR4X282a0dHeERydXJGVHVZT2hhbUFvaHppeTNRclhRTGdHeUZGejZReG9jRWlOeW95ckdGYmRsMi00LWo?oc=5
+- '결혼·임신' 허경환, 임영웅 축가도 성사될까…"형 결혼식 무조건 간다" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxOaDI4MVN3Mjg4bzBjVTlrRElnRUZ3WW9CSng2MVNLdUo1YVM2VnlZQ3NMRVFNdHR1UGFZNzdZLVR3UnpMbWtpQmVsUERLQzQ4dlVnaWRyZWhxMHoxNGROZ3paV1lLNFFEUm1uTF9wcVZtekVQV0JwYk9rd3FsdWlnSDA2NzE?oc=5
+- 1010만 유튜버 허진우, 이번엔 드라마 악역 도전 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fd2cwQ0RsY3RkUktUcmQ1NThXdkgxWWN5R2JtcjVrdFhJSW5KblhrSXZkMUNob1liMW9aYkxYNDY2c2RIMzBNY2NvMXdBdUpOS3RyWFNiNy1SSHEzR0NlcnFyekE?oc=5
+- 아홉 차웅기, 오늘(22일) '귀묘한 이야기2' 출격…예능 치트키 활약 (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lamZ0X1BCU1daX2FhaU1SWlRnYjlXSWtOX2h2NDJhdDZCUkVwTGctU29FQWI5RDZUQllHVGZ1YkZoUEsyTjVXTzRLVmtmX2xobGFueg?oc=5
+- 해리포터 드라마 12월 25일 공개…OTT? (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFA4ZUFEcjBvWktFT3NsaUkzdXExc2E5YkZsbmpseXQ3ZWFaRzd5UTRCVndra0RLaFR3M1lHNFNuWkQyR3VtMTNzc3N5ZnZvQUV1RE44bS1ZRmpCSEVkd2gwcTBYYzJlVzJHbXpkbTh4SFRydw?oc=5
+- '너의 그라운드' 한효주, '기프트'·'풀카운트' 야구 드라마 경쟁에…"1등 놓친 적 없는데" (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxQNnllUHVaX2FIM1lqVEs2QjVmZF9YY085TnJackstRENIQ0stc0dmUE05SWNhYm9OX0Y2UWk5dmhfYjljb09HWjFzSkhGNXUtSUhVRXhrRGRyWHRCS2JSZ2NONy1XdFN4TWNQdzE2RHVCNGU1cGp5dkFXT0YwUGdyYWZxdVFGV2pZRi1GSlZMUQ?oc=5
+- 야알못 에이전트 한효주♥사연 있는 천재 투수 공명…성장 로맨스 ‘너의 그라운드’[종합] (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE1IWUJDQkd5THMwMGhsWWdkbERTcXhHb2tkT0JlUkJaRDVYTXRIbG5XNHJpMEJMMEM2bnA4RWxLVE9TMXFVXzVFOVlpM21kbEYyZkFUaVJCaEJ3VHdMUnJUQjBrLVIyQXMzRkJzVWNfWGdwYzdiWUNZaGRwOA?oc=5
+- MBC '희극왕 오디세이', 웃음기 뺀 3인…내달 10일 베일 벗는다 (씨네플레이) https://news.google.com/rss/articles/CBMiW0FVX3lxTE84ZlFPbFZQTkNVX2pfcWlDRUNsSXJvX0UyR0xqbFpSZVRDcVc2eXRVd293VXVHUFlHdjc5RlB2T01zYVNmVncyUWJSYm9mck9sd2xxd1ZlMzFpdGM?oc=5
+- 배우 진선규 '범죄도시' 넘고, 22일 경남경찰청 홍보 나선 까닭 (씨네플레이) https://news.google.com/rss/articles/CBMiW0FVX3lxTE96QjZOcWFKVUhvOHMwY1hWQlZ0U05xMmRfcHMyWGlvZ3JuSVdzekRRQ1l2dFZfWTRVM2VNMFo4U1FkSG41c3JaVUo2RHI4ODFkTjktNjM3a3RpZms?oc=5
+- 안재현 3년여 만에 드라마 복귀…판타지 로맨스 ‘터치 미 낫’ (전남일보|진일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE1kVnBrRUdYTjZsVF9xYzdqVnptdnZ2aklKcEktbDlHR2c5U2pSNTdlbTd4SzBkb3dUT0Fsdjk0LXdiSXR4VmdINk5DZGJPZDFIdzlDRFotbnpXb1lvWTBtZFRYQTVfcFpnY3Y3SWdzZw?oc=5
+- 애쉬 아일랜드 외도 주장 반박 속 챤미나와 불화설 재조명 (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE5zQm1kSG9wX0ExUGdoa3o3eFEwQ0w4RGk1MlRLNk1OZy1DTWg5eGVTbWpEMGNQbWZzVDBVem9iQktScmJ2YUFweTZqVllsV3JVT3BEYThLbmVmMU10TUhqTl8xdnlNcmRYUEZSM0lBYVhLeXYtc09kaERPSQ?oc=5
+- 한효주♥공명, 야구 드라마 흥행 경쟁 뛰어든다⋯"1등 아니면 안 해" [종합] (이투데이) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YLXZ0bTFDQjZISXpvQWJpQWtYOWkxV2N1cEctczI2V1ZKUlc3aFk2cGFtT3VYUm9GSzhzdTVvSlFweHluRHFfQldGVVJpOU5TNnpxRw?oc=5
+- 에일리 이혼, 진짜 이유는?…최시훈 “누구의 잘못도 아닌 결정” (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE8wRkczYzFSSmNzaW80RW4yUmxqZm5kSlFiWG9MYmRNeTJ3RGNQdjh3MERSUk9Pb05fRVE2NFJ2SjFHRko0RFFSNENrTHVHQWMtMVBrcm1wWXNBbmx1UERnLXJ3X3NqVV9WYXc?oc=5
+- "이혼이나 당하고"…이승환, 윤서인 상대 손배소 패소 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE9WMWpZMU9OalVFUVQ2LWg2eVN1X1BtY3JxZUxqdWdNYkRyeGdvNkhtVktuejhpU0FaTS1aV2F6VlQ2UmJPU2JobEVDbmtOSWpkY1dkekxhbG84Skp3eXV4MGgzeVM3YUxRQm5rOXE4M1NYRUpo?oc=5
+- '너의 그라운드', 야구·로맨스·워맨스 뭉쳤다 "야구 드라마 중 1등 목표" [종합] (티브이데일리) https://news.google.com/rss/articles/CBMia0FVX3lxTE1FTnZmOUloR2xWTUk1Z1RKRW9PbDZ2cU9IYUZzYXFGVU5oMC0xVTZVYV85cXNOM3U4eHpSdmRyb3h0X1lTZExNS1F4MUJTREtTdHF3OGpDeDR5YWhKcXd0ZzhFcm9hZW5sOUFV?oc=5
+- 31기 영자, 알고보니 '나솔사계' 남성 출연자와 ♥열애 중이었다…"11살 연상, 가을부터 만나" (텐아시아) https://news.google.com/rss/articles/CBMiW0FVX3lxTE12RWhVaWQ4LXZlX1lMcHFHREN5VUFPSmswaE5KTjBOMDcwQ2pibk1mU2haM0JXRGJHMEp3VXZ0YU9tQUxoNnI1NlQ0ZzdyRzVVejV0TFdHdFp1WmM?oc=5
+- [SC현장]야구 드라마 삼파전 열린다…한효주♥공명 '너의 그라운드', 로맨스로 승부수(종합) (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxQRUxmRlNjcXFaNXlsMGdwSVZMREtKMG1Pakd2bDVqbFI3Rm1NT3FXSlNWT05EX09wZXp6cG5jUi1pSW1qa0ZpdnpSVHhIbTVlNGE1SlAtaEtqOUV1RWJPSHc1TUE3b1VjQWZzZnI5WHBfc3FyWURXWWNrbXd6ME1yeVBfU3M?oc=5
+- 인기 日드라마 ‘고독한 미식가’ 성우 노다 게이이치 별세 (중앙일보) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjUUxINlY1T1VqTUtzT1I0c0VVLXhacThQNjU0S1RZdmtZYWp1UDlyT2QwQlVaNmdwNDVQeFkyMVIzSWI3emtjLUlNTEVoYzBJTUtnNGF3?oc=5
+- “야구 드라마 중 1등”…‘너의 그라운드’ 한효주·공명, 크리스마스 출격 [현장 LIVE] (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wS0VQWWMxaFRwZUQ4YnFpd21aYWlqaXBMQmViWmNyWlM2WHdwZTVFUFo5TlB4T0FCOXQ3Z2p4TU42YXJfRU1IY0FKVXFtNlByNE1HNHRZaE9oVVFPZUtpVjN0QS1WZw?oc=5
+- [영상] ‘너의 그라운드’ 한효주X공명, 경쟁작 ‘기프트’ 보다 로맨스와 휴먼에 집중…“야구 드라마 중 시청률 1등 했으면!” (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EaWtCNjFIeW5FLU1PNzZCN1dIV0lSTE5VYVZYOUJMc3c1b1doX2JNcnZqcFBxTTc1Y0p1eE5UWlZUMjJRZzU3ajJON0V2d2duU2VoaEFvWGw1QUE?oc=5
+- ‘연애남매2’·‘무한상사-하와수’→신작 드라마…웨이브의 풍성한 연말 (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fbml4TjJlbW52V0txRmhiMkVuRDRVTDItX3lsZ09laEV0ZTJOb01RTVcxY2pSRk03SS16NEZuYTBNc1BLbFZDNTRzQjdod0EzLTFONUJwR0pFWmZMdGNHemln?oc=5
+- 디즈니+, 2027년 K콘텐츠 공세…시대극·첩보물·예능 총출동 (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTE50cHpHbTdvbW8tcDBZWUpmaU85OU03QjZFVDl1Q2I2NG1nY29fNk8yT05NaF8tQ0hPZmZCVTZzRkozeTZzdXVMcTlTRkVqcXpQaXVPdDBWLUxBZVNhZEV5Z3dR?oc=5
+- 김우빈 '기프트'와 경쟁..공명 "'너의 그라운드', 야구 드라마 중 1등" [스타현장] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9GclJMa2xrVzd3UkMtQ0R1NFpZeGRiOTFBcE8wQ08yR19zODFvaEtVaDlXNDBNMUJPTVVvN2U3Y29qX3dJVGhMTVF0YlBMMHB4QTMzRTg5aTFDQ3paUk0xZ0ZTZ3NTTnkteWZnMWpKdDhUSE0?oc=5
+- ‘너의 그라운드’ 공명, 김우빈 ‘기프트’에 도전장…“야구 드라마 중 1등 하고파” (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE85dm9XX0xfMHcwVUREbC1pWXdTakdkM3hpcV9ZbDVqTlZKWUxwTVNRZ19jNWx5b09OQ0xnOFBSd0JDOVFRQldRcUt0RkNKNjFzMmFiWkdlUGl6U0Q1M3fSAWNBVV95cUxOemhMWVlnbVFtY1A1LTFGMDlNclBpcHFlcmpHdVBQd1hNZUJmeDJpaDRMcXctd1dOX1FaOGlhYnlLdENfV2ZDOXA0SmFUdmVCOFc0MFlOaDM5TWRXMkRsU2VyNVk?oc=5
+- [줌인] 시청률 16% 찍은 ‘굿파트너2’, 이혼 소송 ‘한 방 역전’은 허구 (글로벌이코노믹) https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNURlRVozQ2E0X0RaY3Y3UFh0TUE1M0J5MTNIOFlobkVlQVpyYkR2N2s4Z1FSNDM2Mko1SnBwV3BaRkR1ZG44em5ZalpWWXBzS0F2czN2S0l4SFdXNE5LdDZVdEhsaWpiUW1JTGhzbVhZZXFOT1YxbjdFZ2tJVW9tb3ozeUd5Z0xk?oc=5
+- “존박이 힙합계 위협, 쌈디는 발라드 도전” (앳스타일) https://news.google.com/rss/articles/CBMiakFVX3lxTE5JVTlMZE5vZk56QmtVdkRTc19Wb3F3dTdOMjUyTWs2ZGplZjZ3OGtFNEc4MTNWSGhtcEsyQTRBWWhDMFZHV0xpUUpfMUtDanA0TVVjMlFiYUxqQzFNakZyZG8xenZ1bk5USUHSAW5BVV95cUxNTEUyazZhTmJCLVJ2UE13QWxMamFCZXNUbEpGc3UxLUtxYjAzVXRCRldUS28xNHBCdnlOMlhYQk9VZWpVWGg1NmllVTlDQVNWM1RxSENDM2lvNTQzNnhkSkU3TExEM1lnM3I0eFFsdw?oc=5
+- ‘대리수능’ 배현성, 큰 소리 대신 낮은 목소리로 완성한 결핍형 악역 남재엽 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMSFJoaFBuRElKbHZoaW1uUlV2Vk5HRnRHVFNsaldBdVlJalp1V1pfS2hOMzl3LVczN09iQnh6TXdHRFp2LWlMV1Ridll5X25YXzhLQ1R3?oc=5
+- '너의 그라운드' 감독 "야구 드라마 많지만 우린 로맨스에 초점" [N현장] (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hZXRaVUFFOUJFMzd0RDV4dEVIaWs1Mk82SFBWaERHOTlkbnNtVEFQY1pHbDk0Y25vb3VmR196U082eGdBYUZkTmVmaUt2RmxIaVdTekI3cHVuUXdEcFBybA?oc=5
+- "시청률 10% 원한다"…'너의 그라운드', '라이어' 이어 MBC 금토극 부활 이끌까[종합] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE1FLXhhSzlsWlhrRlIyLXlNeE5DdWZUbDhaQ0RGaWlzWm1jTHc3Z3cxN1FnaElJTndaYWZsX0ltVE96Xzc1QU84NnVyWjJXMzRvYkNvRkZxUkFxQjRFdEUwWGl4M3BuTnByS0xTTW1OLTI?oc=5

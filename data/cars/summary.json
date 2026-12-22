@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T15:08:50.007861+09:00",
+ "updated": "2026-12-22T16:11:00.385029+09:00",
  "hot": [
   {
    "name": "PV5",
-   "count": 53,
+   "count": 43,
    "prev": 1,
    "rise": -8,
    "moto": false,
@@ -40,7 +40,7 @@
   },
   {
    "name": "모델 Y",
-   "count": 6,
+   "count": 7,
    "prev": 2,
    "rise": -10,
    "moto": false,
@@ -57,6 +57,14 @@
    "why": [
     "판매 1위"
    ]
+  },
+  {
+   "name": "쏘렌토",
+   "count": 4,
+   "prev": 2,
+   "rise": -4,
+   "moto": false,
+   "why": []
   },
   {
    "name": "G80",
@@ -77,14 +85,6 @@
    "why": [
     "출시"
    ]
-  },
-  {
-   "name": "쏘렌토",
-   "count": 3,
-   "prev": 2,
-   "rise": -4,
-   "moto": false,
-   "why": []
   },
   {
    "name": "할리데이비슨",
@@ -132,8 +132,8 @@
    "name": "PV5",
    "status": "out",
    "date": "2026-12-22",
-   "title": "기아, 적재공간 키운 'PV5 카고 하이루프' 출시",
-   "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065593336419373",
+   "title": "기아 , 적재용량 5165ℓ 'PV5 카고 하이루프' 출시 … 4790만원",
+   "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364884",
    "moto": false
   }
  ]

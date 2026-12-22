@@ -1,85 +1,86 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-22 08:10 (한국 시간)
+갱신: 2026-12-22 09:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 34곳)
-   - 현대건설, 시공상세도 없이 GTX 기둥 80개 순살 시공, 믿을 수 있나?(1부... https://www.the-today.com/news/articleView.html?idxno=95553
-   - GTX -A 삼성역 기둥 80개 '철근 절반 누락' 총체적 부실…내년 5월 무정차... https://news.tvchosun.com/site/data/html_dir/2026/12/22/2026122290025.html
-   - 도로 는 넓히고 차선은 밝히고... 경기도, 교통안전 혁신 나선다 https://www.pointdaily.co.kr/news/articleView.html?idxno=330842
-2. **부동산 호재** (언론사 19곳)
-   - 논현동현아파트 재건축 조합 설립…최고 35층·905가구 추진 https://www.edaily.co.kr/News/Read?newsId=02591206645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 강남구, 논현동현아파트 재건축 조합설립 인가 http://www.enewstoday.co.kr/news/articleView.html?idxno=2507025
-   - 양주시 옥정2동 행정복지센터 착공… 주민 복합공간 조성 https://www.munhwa.com/article/11640360?ref=naver
-3. **정책브리핑** (언론사 12곳)
-   - 화장품 업계 대상 식약처 사칭 위조 공문 주의 당부 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794825&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
-   - 식약처, 화장품 안전성 평가 부담은 낮추고, 글로벌 경쟁력 높였다! https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794824&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
-   - 식약처, 민·관 협업으로 온라인 식품 부당광고·불법유통 게시물 334건 적발 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794823&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 21곳)
-   - 신안군, 국가보훈대상자 보훈 수당 월 5만 원에서 15만 원으로 https://gj.newdaily.co.kr/site/data/html/2026/12/21/2026122150439.html
-   - 대전시, 5200농가에 연 50만원…'농업인 공익 수당 ' 첫 지급 https://www.bzeronews.com/news/articleView.html?idxno=827058
-   - “집에서 애 보는 것도 노동”...‘밴스표 육아 수당 ’ 年 9000달러 띄웠... https://www.joongang.co.kr/article/25489732
-5. **생산자 물가** (언론사 15곳)
-   - 4개월 만에 하락 전환 생산자 물가 …11월 0.4% ↓, 전년비 6.6% ↑ https://www.financialpost.co.kr/news/articleView.html?idxno=308050
-   - 생산자 물가 4개월 만에 하락 전환…전월 대비 0.4%↓ https://www.dt.co.kr/article/12101819?ref=naver
-   - 생산자 물가 0.4% 하락…대한항공·LG화학·CJ제일제당 눈여겨 봐라 https://www.pinpointnews.co.kr/news/articleView.html?idxno=516508
-6. **아파트** (언론사 22곳)
-   - [ 부동산 시그널] 서울 아파트 거래 26.7% 감소…지역별 온도차 속 토허제... https://www.moneystorm.kr/news/articleView.html?idxno=9875
-   - 11월 서울 아파트 거래 26.7% 급감…강남보다 노도강 상승세 더 거셌다 https://www.ngonews.kr/news/articleView.html?idxno=246716
-   - 성남시, 아파트 거래 규제 20개월로 늘어…'재산권 제약' 반발 https://www.bzeronews.com/news/articleView.html?idxno=827057
-7. **뉴욕증시** (언론사 17곳)
-   - 뉴욕증시, 대형 기술주 강세에 상승⋯WTI, 공급불안에 0.85%↑ [글로벌마... https://www.etoday.co.kr/news/view/2663711
-   - 뉴욕증시 나스닥100 '상승'..GM·포티넷 '급등', AI & 반도체주 '뚝' http://www.choicenews.co.kr/news/articleView.html?idxno=174225
-   - [데일리 머니마켓] 뉴욕증시 일제히 상승 https://www.bigtanews.co.kr/article/view/big202612220002
-8. **금리** (언론사 19곳)
-   - [잠든 사이 월가] 미국 10년물 국채 금리 5.01%…2주 만에 5% 다시 넘어 https://www.junggi.co.kr/news/articleView.html?idxno=39003
-   - 미국 금리 뛰고 한국 금리 내렸다…국내 증시 업종별 희비 갈리나 https://www.pinpointnews.co.kr/news/articleView.html?idxno=516534
-   - 국제 금값, 美 금리 인상 전망에 하락⋯금 선물 1.14%↓ https://www.etoday.co.kr/news/view/2663705
-9. **코스피** (언론사 18곳)
-   - 코스피 반등에 엇갈린 전망···저평가 매력 vs 경기 둔화 우려 https://www.smartbizn.com/news/articleView.html?idxno=163111
-   - " 코스피 1만이요? 5만도 갑니다"...존 리가 한국 증시 낙관하며 내건 '특... https://www.insight.co.kr/news/586998
-   - [ 코스피 ·코스닥, 한화에어로스페이스 지엠비코리아 셀트리온제약 유니... https://www.public25.com/news/articleView.html?idxno=60647
-10. **강세** (언론사 18곳)
-   - 뉴욕증시, 대형 기술주 강세에 상승⋯WTI, 공급불안에 0.85%↑ [글로벌마... https://www.etoday.co.kr/news/view/2663711
-   - 하나증권 "LX인터내셔널, 석탄 가격 강세에도 수익성 불확실"…목표가↓ http://www.popcornnews.net/news/articleView.html?idxno=145021
-   - [3분증시] 뉴욕증시, 기술주 강세에 나흘 연속 상승…반도체주는 하락 http://www.yonhapnewstv.co.kr/news/MYH20261222074904XVY
+1. **도로·교통·철도 호재** (언론사 38곳)
+   - 행복도시 착공 20년…시민이 그리는 행정수도는 https://www.ccdailynews.com/news/articleView.html?idxno=2457897
+   - 1974년 3개 노선서 출발한 코레일 광역철도 …52년 만에 16개 노선 https://www.newsis.com/view/NISX20261222_0003918649
+   - 경주~울산 7번 국도 확장 등 광역 교통망 확충 http://news.lghellovision.net/news/articleView.html?idxno=566918
+2. **부동산 호재** (언론사 15곳)
+   - 인천시 "내항 재개발 주변지역 악취 전반적으로 낮은 수준" https://www.news1.kr/local/incheon/6394619
+   - 영등포1-2구역 재개발 상가주택, 내년 1월 2차 경매 https://www.sentv.co.kr/article/view/sentv202612210152
+   - 영등포구, 민선9기 첫 조직개편…재건축·돌봄 지원 강화 https://www.fntimes.com/html/view.php?ud=202612220855084516048b718333_18
+3. **정책브리핑** (언론사 22곳)
+   - 인공지능(AI) 학습용 농작물 병해충 데이터 10만 건 개방… 민간 병해충 진단 서비스 개발 앞당긴다 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794839&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
+   - 국산 인공지능 반도체와 기기로 우리 산업과 일상을 혁신한다 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794836&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
+   - "택배 배송 민원, 2년 새 60% 넘게 증가해"… 연말연시 택배 관련 '민원주의보' 발령 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794834&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
+4. **월급·생활 속 경제** (언론사 24곳)
+   - [연말정산 체크업] ③ 초등생 저학년 태권도 학원비도 공제···월 15만... https://www.womaneconomy.co.kr/news/articleView.html?idxno=262604
+   - 대전시, 2027년 '농업인 공익 수당 ' 첫 도입…5200농가 연 50만 원 https://www.shinailbo.co.kr/news/articleView.html?idxno=5097854
+   - 대전 농업인, 내년부터 공익 수당 받는다…연간 50만원 http://www.yonhapnewstv.co.kr/news/AKR202612220853525Lq
+5. **코스피** (언론사 28곳)
+   - [속보] 코스피 , 28.71포인트 내린 5261.63 출발 https://www.todaykorea.co.kr/news/articleView.html?idxno=410769
+   - 코스피 , 개장초 약보합 출발…코스닥도 약세 https://www.yna.co.kr/view/AKR20261222040600008?input=1195m
+   - 코스피 , 0.54% 내린 5260선 출발 https://www.sentv.co.kr/article/view/sentv202612220027
+6. **현대건설** (언론사 17곳)
+   - 현대건설, 임직원 사랑나눔기금 2억2400만원 기부 https://hbnpress.com/news/view/1065571292664825
+   - 삼성물산, 3년간 도시정비 수주 증가율 '퀀텀점프'...1위 현대건설 맹추... https://www.thebigdata.co.kr/view.php?ud=202612211624406990a47484cf8_23
+   - 현대건설, 임직원 기부금 2억2400만원 전달…지역아동·청소년 지원 https://www.fntimes.com/html/view.php?ud=202612220857321722b372994c95_18
+7. **생산자 물가** (언론사 9곳)
+   - 11월 생산자 물가 지수 0.4% 내려 4개월 만에 하락, 축산물·공산품 가격 ... https://www.businesspost.co.kr/BP?command=article_view&num=455006
+   - 11월 생산자 물가 4개월 만에 하락…축산물·공산품·서비스 동반 약세 https://www.ziksir.com/news/articleView.html?idxno=157913
+   - 생산자 물가 4개월 만에 하락 전환…전월比 0.4%↓ https://www.news2day.co.kr/article/20261222500017
+8. **아파트** (언론사 17곳)
+   - 성남시, 아파트 토허구역 6개월 연장에 "유감" https://www.yna.co.kr/view/AKR20261222038900061?input=1195m
+   - 도쿄 핵심 6구 중고 아파트 호가 인하폭 8.5%, 리먼 사태 직후 8.1%도 넘... https://www.wikitree.co.kr/articles/1185249
+   - 신동아건설, 아파트 리모델링 시장 진출…연간 5000억원 수주 목표 https://www.pinpointnews.co.kr/news/articleView.html?idxno=516575
+9. **반도체** (언론사 17곳)
+   - [속보]美 대중 반도체 수출통제 강화… 코스피 , 약보합 https://www.edaily.co.kr/News/Read?newsId=02807686645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 코스피 5261.63 출발…반도체 대형주 일제히 약세 출발 https://www.wikitree.co.kr/articles/1185246
+   - 코스피 상승할까?…美 반도체 수출통제가 변수 https://www.straightnews.co.kr/news/articleView.html?idxno=318263
+10. **금리** (언론사 16곳)
+   - 조달 금리 1%p 상승에도 중저신용자 카드론 금리 하락 https://www.sentv.co.kr/article/view/sentv202612220018
+   - 고·저신용자 카드론 금리 뛰었는데…중 금리 대출 확대에 중신용자는 오... https://www.chosun.com/economy/economy_general/2026/12/22/QL7YSMIMOFDP7PXREMRYLPMTZY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+   - 세계 기술기업 AI 차입 내년 1조달러 육박…미 금리 상승 ·데이터센터 과... https://www.asiatoday.co.kr/kn/view.php?key=20261222010008967
 
 ## 신청 마감 임박
 - 부여군, 에너지 취약계층 난방비 부담 덜어준다 (마감 2026-12-31) http://www.gocj.net/news/articleView.html?idxno=155637
 - 기아 초록여행, 설 귀성 떠날 장애인 30가정 모집..차량· 지원금 30만원... (마감 2027-01-03) http://www.breaknews.com/1262486
 - "최대 24만 원 여행 지원금 혜택" 2027년 반값여행 나도 대상일까? (마감 2027-01-03) https://www.gukjenews.com/news/articleView.html?idxno=3787498
 - 진주시 2027년 농업 기술 지원 보조사업 신청 접수 (마감 2027-01-15) http://www.gndomin.com/news/articleView.html?idxno=501884
+- 익산시·한전, 농촌 재생에너지 사업 협력 [글로컬소식] (마감 2027-02-05) http://www.jmbc.co.kr/news/view/70785
 - 정읍시, 내년 1월11일부터 전 시민 1인당 30만 원 민생 지원금 신청 (마감 2027-02-05) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516458
 - 정읍시 "민생회복 지원금 신청 하세요" (마감 2027-02-05) http://www.jjn.co.kr/news/articleView.html?idxno=1060675
 - 전북교육청, 교육급여 바우처 방문 신청 운영 (마감 2027-02-26) https://news.skbroadband.com/news/articleView.html?idxno=246514
 - 티메프 사태의 끝나지 않은 고통…피해업체에 돌아온 상환 청구서 (마감 2027-02-26) https://www.ppss.kr/news/articleView.html?idxno=327659
 
 ## 최근 24시간 소식
-- 화장품 업계 대상 식약처 사칭 위조 공문 주의 당부 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794825&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
-- 식약처, 화장품 안전성 평가 부담은 낮추고, 글로벌 경쟁력 높였다! (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794824&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
-- 식약처, 민·관 협업으로 온라인 식품 부당광고·불법유통 게시물 334건 적발 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794823&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
-- 식약처, 사랑의 연탄 나눔 자원봉사 실시 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794820&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
-- [보도참고] 개인용혈당측정시스템 부적합 제품 회수 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794819&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
-- 소방청, 겨울철 화재취약시설 집중 안전관리… 국민 생활 속 화재안전 강화 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794822&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
-- [잠든 사이 월가] 미국 10년물 국채 금리 5.01%…2주 만에 5% 다시 넘어 (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=39003
-- 코스피 반등에 엇갈린 전망···저평가 매력 vs 경기 둔화 우려 (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=163111
-- " 코스피 1만이요? 5만도 갑니다"...존 리가 한국 증시 낙관하며 내건 '특... (insight.co.kr) https://www.insight.co.kr/news/586998
-- [증시키워드] 현대차 15% 폭등 '로봇 랠리'…반도체 수출 237% 급증에 ‘... (etoday.co.kr) https://www.etoday.co.kr/news/view/2663719
-- 밸류엑스, 연 매출 1800억원 인니 유통기업 AI 전환 기반 구축 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516539
-- 현대건설, 시공상세도 없이 GTX 기둥 80개 순살 시공, 믿을 수 있나?(1부... (the-today.com) https://www.the-today.com/news/articleView.html?idxno=95553
-- 실손보험료 내년 8~9% 인상 전망…5년 누적 적자 '10조' 육박 (thevaluenews.co.kr) http://www.thevaluenews.co.kr/news/view.php?idx=204617
-- [회생과 파산 사이] 2027년 최저생계비 인상, 개인회생 변제금 얼마나 줄... (ntoday.co.kr) https://www.ntoday.co.kr/news/articleView.html?idxno=131492
-- 고려신용정보, 채권추심 브랜드평판 2026년 12월...1위 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=20261222080532387146a9e4dd7f_30
-- 한 돈 110만원 넘던 금값의 추락…13년 만에 금 쓸어담은 한은 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02581366645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- [키워드 NOW] 선택적 모병제 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/22/2026122290031.html
-- [단독] 복지부 상대 상대가치점수 연계 고시 취소소송…"수가 결정 법적... (medigatenews.com) https://www.medigatenews.com/news/713218778
-- 유만희 서울시의원, 자연보호단체 지원 제도화…조례안 본회의 통과 (ilyoseoul.co.kr) https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526822
-- 중동 군사작전에 490억 달러 넘어…美 국방예산 확충 요구 (tokenpost.kr) https://www.tokenpost.kr/news/economy/458380
-- 회삿돈으로 미국에 '350억 황제사택'…배우·가수 등 4명도 세무 조사 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/22/2026122290027.html
-- HD현대일렉트릭, 초고압 변압기 증설로 성장동력 확보-NH證 (press9.kr) https://www.press9.kr/news/articleView.html?idxno=90676
-- 미세먼지 예보, 연간 응급의료비 1000억원 절감 효과 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632980
-- 미세먼지 예보의 재발견… 응급의료비 연간 1,000억 원 절감 추정 (ikunkang.com) https://www.ikunkang.com/news/articleView.html?idxno=52038
-- 페로타임즈 손바닥뉴스 12월22일(화) (ferrotimes.com) http://www.ferrotimes.com/news/articleView.html?idxno=52211
-- 충남도, 아산·서산·당진 3개 지구 토지거래허가구역 지정 (news1.kr) https://www.news1.kr/local/daejeon-chungnam/6394491
-- AI 반등세 '흔들'…韓·日·대만 기술주 하방 압력 커졌다 (ebn.co.kr) https://www.ebn.co.kr/news/articleView.html?idxno=1734968
-- 초콜릿 원료 코코아 급등…롯데웰푸드·오리온 수익성 시험대 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516536
-- 지하철 '남성칸·여성칸' 분리해 달라는 시민…서울교통공사가 내놓은 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185206
-- “AI가 장애 원인 찾고, 지원은 최대 5년” 레드햇, 오픈시프트 5 전략 ... (itworld.co.kr) https://www.itworld.co.kr/article/4264113/ai가-장애-원인-찾고-지원은-최대-5년-레드햇-오픈시프.html
+- 신한은행, '퇴직연금 로보어드바이저' 일임서비스 출시…"효율적인 연금... (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=332568
+- 트럼프, 수입 무연탄에 100% 관세…한국은 15% 상한 유지 (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231503
+- 행복도시 착공 20년…시민이 그리는 행정수도는 (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2457897
+- 대덕구의회 “대덕사랑상품권 등 3개 사업 10억 8800만 원 감액…사업 축... (cc.newdaily.co.kr) https://cc.newdaily.co.kr/site/data/html/2026/12/21/2026122150440.html
+- "25년간 쌓아온 세무콘텐츠, 이제 AI와 결합해 새로운 길을 열겠습니다... (taxtimes.co.kr) https://www.taxtimes.co.kr/news/article.html?no=278363
+- 유진투자증권 "코스모로보틱스, 美 진출 기대.. 2028년 흑전" (g-enews.com) https://www.g-enews.com/view.php?ud=20261222085906853044093b5d4e_1
+- 유니시티코리아, 연말 맞아 아동복지센터 봉사활동 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2033834
+- 포스코, 특수학급 교육환경 개선…내년 중학교까지 확대 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261222500067
+- JW중외제약, 당뇨 복합 개량신약 '엠파가드' 출시…건보 급여 적용 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=332569
+- 법무법인 태평양, ALB '2026 아시아 혁신 로펌' 국내 유일 선정 (mt.co.kr) https://www.mt.co.kr/society/2026/12/22/2026122208505780250
+- [금융 이슈 ] KDB생명 매각은 난항, 퇴직연금 고객정보는 유출...산업은행... (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=332289
+- 성남시, 아파트 토허구역 6개월 연장에 "유감" (yna.co.kr) https://www.yna.co.kr/view/AKR20261222038900061?input=1195m
+- 소진공, 토스인컴과 업무협약…소상공인 경영안정 바우처 신청 연계 (etoday.co.kr) https://www.etoday.co.kr/news/view/2663785
+- 메타바이오메드 공개매수 오늘 마감…주주협의회 “지투지, 6900원까지 ... (hankyung.com) https://www.hankyung.com/article/202612224437i
+- 도쿄 핵심 6구 중고 아파트 호가 인하폭 8.5%, 리먼 사태 직후 8.1%도 넘... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185249
+- 종량제봉투 가격인상과 신뢰 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=246714
+- 11월 생산자 물가 지수 0.4% 내려 4개월 만에 하락, 축산물·공산품 가격 ... (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455006
+- [속보] 코스피 , 28.71포인트 내린 5261.63 출발 (todaykorea.co.kr) https://www.todaykorea.co.kr/news/articleView.html?idxno=410769
+- 코스피 , 개장초 약보합 출발…코스닥도 약세 (yna.co.kr) https://www.yna.co.kr/view/AKR20261222040600008?input=1195m
+- 코스피 , 0.54% 내린 5260선 출발 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612220027
+- [개장시황] 코스피 , 기관 매도에 5280선 약세…코스닥도 하락 전환 (viva100.com) https://www.viva100.com/article/20261222500140
+- 신동아건설, 리모델링 시장 도전...도시정비 일감 확보 후 사업 다각화 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122209023440992aa6f4cdad_1
+- 소진공, 7년 연속 지역사회공헌 최고등급…보건복지부 장관 표창 (cc.newdaily.co.kr) https://cc.newdaily.co.kr/site/data/html/2026/12/21/2026122150430.html
+- 실손·차보험료 또 인상?!…도수치료·'8주룰' 효과 나오기 전 "시기상조... (kdpress.co.kr) https://www.kdpress.co.kr/news/articleView.html?idxno=210441
+- 코스피 , 장초반 0.01% 하락한 5289.79…코스닥 0.66%↓(2보) (news1.kr) https://www.news1.kr/finance/market-exr/6394642
+- 1974년 3개 노선서 출발한 코레일 광역철도 …52년 만에 16개 노선 (newsis.com) https://www.newsis.com/view/NISX20261222_0003918649
+- [시세] 이더리움(ETH) 반등분 48% 반납…1,359달러 지킬까 (coinreaders.com) http://coinreaders.com/280367
+- 박진규 회장 “중소병원 살릴 3대 과제 추진” (whosaeng.com) http://www.whosaeng.com/176385
+- 인기 신용카드 톱10→'신한카드 Mr.Life' 3년째 1위 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=791576
+- 코스피 5261.63 출발…반도체 대형주 일제히 약세 출발 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185246

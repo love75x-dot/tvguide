@@ -25,7 +25,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:10",
+   "last": "09:08",
    "best": 1,
    "hours": [
     "00:10",
@@ -37,15 +37,16 @@
     "05:08",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 9
+    "nate_pop": 16,
+    "nate_int": 18
    },
    "count": 2,
    "inrank": true
@@ -55,11 +56,29 @@
    "title": "박군♥한영, 2년간 시험관 시술만 20여 차례…결국 중단 \"도저히 못...",
    "titles": [
     "박군♥한영, 2년간 시험관 시술만 20여 차례…결국 중단 \"도저히 못...",
-    "박군, ♥한영 시험관 시술 27차례 끝에 중단…\"아내는 지금도 하자고\"..."
+    "박군, ♥한영 시험관 시술 27차례 끝에 중단…\"아내는 지금도 하자고\"...",
+    "에일리·최시훈 결혼 2년만 이혼, 시험관 시술 과정 공유하더니 [전문]",
+    "[공식] 에일리, '솔로지옥' 최시훈과 이혼…\"합의 하에 절차 마무리\" (전문...",
+    "'2년 만에 파경' 에일리·최시훈, 커플 유튜브도 싹 지웠다…영상 전면 '비...",
+    "에일리·최시훈, 결혼 1년 8개월 만에 이혼…\"서로의 앞날 응원\" [전문]",
+    "에일리·최시훈, 결혼 1년 8개월 만에 파경…\"합의 이혼\"",
+    "[단독] '2년만에 이혼' 에일리 \"최시훈과 충분히 대화…원만하게 마무...",
+    "'에일리와 이혼' 최시훈, 3개월 전만 해도 \"자랑스러운 남편 되고파\" [엑'...",
+    "에일리·최시훈, 둘 다 이혼했는데 왜…\"러브스토리 영원히 진행\" 결혼식 ...",
+    "에일리, '솔로지옥' 최시훈과 결혼 1년 8개월 만에 이혼"
    ],
    "links": [
     "https://news.nate.com/view/20261221n33510",
-    "https://news.nate.com/view/20261222n02440"
+    "https://news.nate.com/view/20261222n02440",
+    "https://news.nate.com/view/20261222n04811",
+    "https://news.nate.com/view/20261222n04203",
+    "https://news.nate.com/view/20261222n05102",
+    "https://news.nate.com/view/20261222n04303",
+    "https://news.nate.com/view/20261222n04190",
+    "https://news.nate.com/view/20261222n04666",
+    "https://news.nate.com/view/20261222n04867",
+    "https://news.nate.com/view/20261222n05124",
+    "https://news.nate.com/view/20261222n04210"
    ],
    "articles": [
     {
@@ -71,11 +90,56 @@
      "title": "박군, ♥한영 시험관 시술 27차례 끝에 중단…\"아내는 지금도 하자고\"...",
      "link": "https://news.nate.com/view/20261222n02440",
      "media": "스타뉴스"
+    },
+    {
+     "title": "에일리·최시훈 결혼 2년만 이혼, 시험관 시술 과정 공유하더니 [전문]",
+     "link": "https://news.nate.com/view/20261222n04811",
+     "media": "뉴스엔"
+    },
+    {
+     "title": "[공식] 에일리, '솔로지옥' 최시훈과 이혼…\"합의 하에 절차 마무리\" (전문...",
+     "link": "https://news.nate.com/view/20261222n04203",
+     "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "'2년 만에 파경' 에일리·최시훈, 커플 유튜브도 싹 지웠다…영상 전면 '비...",
+     "link": "https://news.nate.com/view/20261222n05102",
+     "media": "스포티비뉴스"
+    },
+    {
+     "title": "에일리·최시훈, 결혼 1년 8개월 만에 이혼…\"서로의 앞날 응원\" [전문]",
+     "link": "https://news.nate.com/view/20261222n04303",
+     "media": "MK스포츠"
+    },
+    {
+     "title": "에일리·최시훈, 결혼 1년 8개월 만에 파경…\"합의 이혼\"",
+     "link": "https://news.nate.com/view/20261222n04190",
+     "media": "JTBC"
+    },
+    {
+     "title": "[단독] '2년만에 이혼' 에일리 \"최시훈과 충분히 대화…원만하게 마무...",
+     "link": "https://news.nate.com/view/20261222n04666",
+     "media": "OSEN"
+    },
+    {
+     "title": "'에일리와 이혼' 최시훈, 3개월 전만 해도 \"자랑스러운 남편 되고파\" [엑'...",
+     "link": "https://news.nate.com/view/20261222n04867",
+     "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "에일리·최시훈, 둘 다 이혼했는데 왜…\"러브스토리 영원히 진행\" 결혼식 ...",
+     "link": "https://news.nate.com/view/20261222n05124",
+     "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "에일리, '솔로지옥' 최시훈과 결혼 1년 8개월 만에 이혼",
+     "link": "https://news.nate.com/view/20261222n04210",
+     "media": "매일경제"
     }
    ],
    "first": "00:10",
-   "last": "08:10",
-   "best": 2,
+   "last": "09:08",
+   "best": 1,
    "hours": [
     "00:10",
     "01:08",
@@ -86,17 +150,18 @@
     "05:08",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
-    "nate_int": 3
+    "nate_pop": 11,
+    "nate_int": 1
    },
-   "count": 2,
+   "count": 11,
    "inrank": true
   },
   {
@@ -130,7 +195,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:10",
+   "last": "09:08",
    "best": 2,
    "hours": [
     "00:10",
@@ -142,15 +207,16 @@
     "05:08",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 17
+    "nate_pop": 23,
+    "nate_int": 26
    },
    "count": 3,
    "inrank": true
@@ -235,7 +301,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:10",
+   "last": "09:08",
    "best": 2,
    "hours": [
     "00:10",
@@ -247,15 +313,16 @@
     "05:08",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 6
+    "nate_pop": 12,
+    "nate_int": 13
    },
    "count": 10,
    "inrank": true
@@ -277,7 +344,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:10",
+   "last": "09:08",
    "best": 1,
    "hours": [
     "00:10",
@@ -289,15 +356,16 @@
     "05:08",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 14
+    "nate_pop": 20,
+    "nate_int": 24
    },
    "count": 1,
    "inrank": true
@@ -374,11 +442,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 46
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c8",
@@ -411,7 +477,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:10",
+   "last": "09:08",
    "best": 7,
    "hours": [
     "00:10",
@@ -423,15 +489,15 @@
     "05:08",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 27,
-    "nate_int": 32
+    "nate_int": 49
    },
    "count": 3,
    "inrank": true
@@ -460,7 +526,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:10",
+   "last": "09:08",
    "best": 8,
    "hours": [
     "00:10",
@@ -472,15 +538,15 @@
     "05:08",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 31
+    "nate_int": 44
    },
    "count": 2,
    "inrank": true
@@ -491,12 +557,14 @@
    "titles": [
     "\"극성이다\"·\"부모 잘 만나서\" 리센느 옆에 이지혜 딸?…결국 터질 게 터졌...",
     "이지혜, '딸 특혜 논란'에 리센느와 합동 무대 취소 \"8세 딸 악플 노출 안 ...",
-    "이지혜, '연예인 자녀 특혜 논란'에 결국 무대 취소 \"아이 이용한 것 같아 ..."
+    "이지혜, '연예인 자녀 특혜 논란'에 결국 무대 취소 \"아이 이용한 것 같아 ...",
+    "이지혜, 딸 태리와 리센느 합동 무대 결국 취소…\"엄마로서 마음 무겁다\""
    ],
    "links": [
     "https://news.nate.com/view/20261221n30959",
     "https://news.nate.com/view/20261222n00527",
-    "https://news.nate.com/view/20261222n00514"
+    "https://news.nate.com/view/20261222n00514",
+    "https://news.nate.com/view/20261222n03242"
    ],
    "articles": [
     {
@@ -513,10 +581,15 @@
      "title": "이지혜, '연예인 자녀 특혜 논란'에 결국 무대 취소 \"아이 이용한 것 같아 ...",
      "link": "https://news.nate.com/view/20261222n00514",
      "media": "OSEN"
+    },
+    {
+     "title": "이지혜, 딸 태리와 리센느 합동 무대 결국 취소…\"엄마로서 마음 무겁다\"",
+     "link": "https://news.nate.com/view/20261222n03242",
+     "media": "일간스포츠"
     }
    ],
    "first": "00:10",
-   "last": "08:10",
+   "last": "09:08",
    "best": 1,
    "hours": [
     "00:10",
@@ -528,17 +601,18 @@
     "05:08",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 5
+    "nate_pop": 8,
+    "nate_int": 12
    },
-   "count": 3,
+   "count": 4,
    "inrank": true
   },
   {
@@ -558,7 +632,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:10",
+   "last": "09:08",
    "best": 11,
    "hours": [
     "00:10",
@@ -570,14 +644,15 @@
     "05:08",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 39
+    "nate_int": 50
    },
    "count": 1,
    "inrank": true
@@ -655,11 +730,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 41
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c14",
@@ -685,7 +758,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:10",
+   "last": "09:08",
    "best": 7,
    "hours": [
     "00:10",
@@ -697,15 +770,16 @@
     "05:08",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 21
+    "nate_pop": 28,
+    "nate_int": 31
    },
    "count": 2,
    "inrank": true
@@ -727,7 +801,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:10",
+   "last": "09:08",
    "best": 13,
    "hours": [
     "00:10",
@@ -739,15 +813,16 @@
     "05:08",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 22
+    "nate_pop": 29,
+    "nate_int": 32
    },
    "count": 1,
    "inrank": true
@@ -787,11 +862,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 42
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c17",
@@ -810,7 +883,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:10",
+   "last": "09:08",
    "best": 12,
    "hours": [
     "00:10",
@@ -822,15 +895,15 @@
     "05:08",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 30,
-    "nate_int": 27
+    "nate_int": 48
    },
    "count": 1,
    "inrank": true
@@ -852,7 +925,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:10",
+   "last": "09:08",
    "best": 11,
    "hours": [
     "00:10",
@@ -864,15 +937,15 @@
     "05:08",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 18,
-    "nate_int": 20
+    "nate_int": 33
    },
    "count": 1,
    "inrank": true
@@ -901,7 +974,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:10",
+   "last": "09:08",
    "best": 19,
    "hours": [
     "00:10",
@@ -913,14 +986,15 @@
     "05:08",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 34
+    "nate_int": 45
    },
    "count": 2,
    "inrank": true
@@ -942,7 +1016,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:10",
+   "last": "09:08",
    "best": 15,
    "hours": [
     "00:10",
@@ -954,14 +1028,15 @@
     "05:08",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 35
+    "nate_int": 42
    },
    "count": 1,
    "inrank": true
@@ -1028,8 +1103,8 @@
     }
    ],
    "first": "00:10",
-   "last": "08:10",
-   "best": 13,
+   "last": "09:08",
+   "best": 11,
    "hours": [
     "00:10",
     "01:08",
@@ -1040,15 +1115,16 @@
     "05:08",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 15,
-    "nate_int": 13
+    "nate_pop": 17,
+    "nate_int": 11
    },
    "count": 2,
    "inrank": true
@@ -1070,7 +1146,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:10",
+   "last": "09:08",
    "best": 13,
    "hours": [
     "00:10",
@@ -1082,15 +1158,16 @@
     "05:08",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 19,
-    "nate_int": 19
+    "nate_pop": 27,
+    "nate_int": 29
    },
    "count": 1,
    "inrank": true
@@ -1112,7 +1189,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:10",
+   "last": "09:08",
    "best": 14,
    "hours": [
     "00:10",
@@ -1124,14 +1201,15 @@
     "05:08",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 36
+    "nate_int": 43
    },
    "count": 1,
    "inrank": true
@@ -1171,11 +1249,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 40
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c26",
@@ -1194,7 +1270,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:10",
+   "last": "09:08",
    "best": 7,
    "hours": [
     "00:10",
@@ -1206,15 +1282,16 @@
     "05:08",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 16
+    "nate_pop": 26,
+    "nate_int": 23
    },
    "count": 1,
    "inrank": true
@@ -1236,20 +1313,23 @@
     }
    ],
    "first": "00:10",
-   "last": "02:08",
+   "last": "09:08",
    "best": 28,
    "hours": [
     "00:10",
     "01:08",
-    "02:08"
+    "02:08",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
+   "now": {
+    "nate_int": 47
+   },
    "count": 1,
-   "inrank": false
+   "inrank": true
   },
   {
    "id": "c28",
@@ -1367,8 +1447,8 @@
     }
    ],
    "first": "00:10",
-   "last": "08:10",
-   "best": 12,
+   "last": "09:08",
+   "best": 10,
    "hours": [
     "00:10",
     "01:08",
@@ -1377,15 +1457,16 @@
     "03:10",
     "04:08",
     "05:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 12
+    "nate_pop": 10,
+    "nate_int": 10
    },
    "count": 2,
    "inrank": true
@@ -1425,11 +1506,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 37
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c33",
@@ -1609,7 +1688,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:10",
+   "last": "09:08",
    "best": 11,
    "hours": [
     "00:10",
@@ -1621,15 +1700,15 @@
     "05:08",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 33
+    "nate_int": 41
    },
    "count": 1,
    "inrank": true
@@ -1709,7 +1788,7 @@
     }
    ],
    "first": "01:08",
-   "last": "08:10",
+   "last": "09:08",
    "best": 2,
    "hours": [
     "01:08",
@@ -1720,15 +1799,16 @@
     "05:08",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 15
+    "nate_pop": 21,
+    "nate_int": 22
    },
    "count": 3,
    "inrank": true
@@ -1750,7 +1830,7 @@
     }
    ],
    "first": "01:08",
-   "last": "08:10",
+   "last": "09:08",
    "best": 24,
    "hours": [
     "01:08",
@@ -1758,15 +1838,15 @@
     "03:10",
     "05:08",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 24
+    "nate_int": 30
    },
    "count": 1,
    "inrank": true
@@ -1788,7 +1868,7 @@
     }
    ],
    "first": "01:08",
-   "last": "08:10",
+   "last": "09:08",
    "best": 24,
    "hours": [
     "01:08",
@@ -1799,14 +1879,15 @@
     "05:08",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 29
+    "nate_int": 39
    },
    "count": 1,
    "inrank": true
@@ -1828,7 +1909,7 @@
     }
    ],
    "first": "02:08",
-   "last": "08:10",
+   "last": "09:08",
    "best": 14,
    "hours": [
     "02:08",
@@ -1838,15 +1919,16 @@
     "05:08",
     "06:10",
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 18
+    "nate_pop": 22,
+    "nate_int": 21
    },
    "count": 1,
    "inrank": true
@@ -2136,19 +2218,20 @@
     }
    ],
    "first": "07:08",
-   "last": "08:10",
+   "last": "09:08",
    "best": 2,
    "hours": [
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 2
+    "nate_pop": 4,
+    "nate_int": 5
    },
    "count": 1,
    "inrank": true
@@ -2170,19 +2253,20 @@
     }
    ],
    "first": "07:08",
-   "last": "08:10",
+   "last": "09:08",
    "best": 7,
    "hours": [
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 11
+    "nate_pop": 24,
+    "nate_int": 17
    },
    "count": 1,
    "inrank": true
@@ -2204,19 +2288,20 @@
     }
    ],
    "first": "07:08",
-   "last": "08:10",
+   "last": "09:08",
    "best": 10,
    "hours": [
     "07:08",
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 10
+    "nate_pop": 25,
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -2247,11 +2332,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 48
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c57",
@@ -2270,18 +2353,19 @@
     }
    ],
    "first": "08:10",
-   "last": "08:10",
+   "last": "09:08",
    "best": 1,
    "hours": [
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 1,
-    "nate_int": 1
+    "nate_pop": 2,
+    "nate_int": 2
    },
    "count": 1,
    "inrank": true
@@ -2303,18 +2387,19 @@
     }
    ],
    "first": "08:10",
-   "last": "08:10",
-   "best": 4,
+   "last": "09:08",
+   "best": 3,
    "hours": [
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 4
+    "nate_pop": 5,
+    "nate_int": 3
    },
    "count": 1,
    "inrank": true
@@ -2343,17 +2428,18 @@
     }
    ],
    "first": "08:10",
-   "last": "08:10",
-   "best": 7,
+   "last": "09:08",
+   "best": 6,
    "hours": [
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
+    "nate_pop": 6,
     "nate_int": 7
    },
    "count": 2,
@@ -2376,18 +2462,19 @@
     }
    ],
    "first": "08:10",
-   "last": "08:10",
+   "last": "09:08",
    "best": 8,
    "hours": [
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 8
+    "nate_pop": 19,
+    "nate_int": 16
    },
    "count": 1,
    "inrank": true
@@ -2409,18 +2496,18 @@
     }
    ],
    "first": "08:10",
-   "last": "08:10",
+   "last": "09:08",
    "best": 25,
    "hours": [
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 25,
-    "nate_int": 25
+    "nate_int": 37
    },
    "count": 1,
    "inrank": true
@@ -2442,16 +2529,17 @@
     }
    ],
    "first": "08:10",
-   "last": "08:10",
-   "best": 43,
+   "last": "09:08",
+   "best": 28,
    "hours": [
-    "08:10"
+    "08:10",
+    "09:08"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 43
+    "nate_int": 28
    },
    "count": 1,
    "inrank": true
@@ -2481,11 +2569,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 44
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c64",
@@ -2512,8 +2598,91 @@
    "srcs": [
     "nate_int"
    ],
+   "now": {},
+   "count": 1,
+   "inrank": false
+  },
+  {
+   "id": "c65",
+   "title": "에일리·최시훈, 결혼 1년 8개월 만에 파경…\"합의 이혼\"",
+   "titles": [
+    "에일리·최시훈, 결혼 1년 8개월 만에 파경…\"합의 이혼\"",
+    "[단독] '2년만에 이혼' 에일리 \"최시훈과 충분히 대화…원만하게 마무...",
+    "에일리·최시훈, 둘 다 이혼했는데 왜…\"러브스토리 영원히 진행\" 결혼식 ...",
+    "'에일리와 이혼' 최시훈, 3개월 전만 해도 \"자랑스러운 남편 되고파\" [엑'..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261222n04190",
+    "https://news.nate.com/view/20261222n04666",
+    "https://news.nate.com/view/20261222n05124",
+    "https://news.nate.com/view/20261222n04867"
+   ],
+   "articles": [
+    {
+     "title": "에일리·최시훈, 결혼 1년 8개월 만에 파경…\"합의 이혼\"",
+     "link": "https://news.nate.com/view/20261222n04190",
+     "media": "JTBC"
+    },
+    {
+     "title": "[단독] '2년만에 이혼' 에일리 \"최시훈과 충분히 대화…원만하게 마무...",
+     "link": "https://news.nate.com/view/20261222n04666",
+     "media": "OSEN"
+    },
+    {
+     "title": "에일리·최시훈, 둘 다 이혼했는데 왜…\"러브스토리 영원히 진행\" 결혼식 ...",
+     "link": "https://news.nate.com/view/20261222n05124",
+     "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "'에일리와 이혼' 최시훈, 3개월 전만 해도 \"자랑스러운 남편 되고파\" [엑'...",
+     "link": "https://news.nate.com/view/20261222n04867",
+     "media": "엑스포츠뉴스"
+    }
+   ],
+   "first": "09:08",
+   "last": "09:08",
+   "best": 1,
+   "hours": [
+    "09:08"
+   ],
+   "srcs": [
+    "nate_pop"
+   ],
    "now": {
-    "nate_int": 47
+    "nate_pop": 1
+   },
+   "count": 4,
+   "inrank": true
+  },
+  {
+   "id": "c66",
+   "title": "윤경호, 새벽에 올린 장문의 손편지 무슨 일?…\"밤새 뒤척여\" [전문]",
+   "titles": [
+    "윤경호, 새벽에 올린 장문의 손편지 무슨 일?…\"밤새 뒤척여\" [전문]"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261222n00551"
+   ],
+   "articles": [
+    {
+     "title": "윤경호, 새벽에 올린 장문의 손편지 무슨 일?…\"밤새 뒤척여\" [전문]",
+     "link": "https://news.nate.com/view/20261222n00551",
+     "media": "OSEN"
+    }
+   ],
+   "first": "09:08",
+   "last": "09:08",
+   "best": 13,
+   "hours": [
+    "09:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 13,
+    "nate_int": 27
    },
    "count": 1,
    "inrank": true
@@ -2599,9 +2768,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "09:08",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-22T08:10:41.919631+09:00",
+ "updated": "2026-12-22T09:08:31.315124+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

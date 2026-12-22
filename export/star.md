@@ -1,55 +1,55 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-22 08:10 (한국 시간)
+갱신: 2026-12-22 09:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 박유천 맞아? 확 줄어든 머리숱에 '팔 가득 문신'…충격의 일본 근황 (기사 2건) https://news.nate.com/view/20261221n33097
-- 박군♥한영, 2년간 시험관 시술만 20여 차례…결국 중단 "도저히 못... (기사 2건) https://news.nate.com/view/20261221n33510
+- 박군♥한영, 2년간 시험관 시술만 20여 차례…결국 중단 "도저히 못... (기사 11건) https://news.nate.com/view/20261221n33510
 - "임신 중 검은 피 토하고 15kg 빠져" 아내 사투에도 게임만 한 남편, ... (기사 3건) https://news.nate.com/view/20261221n34725
 - [속보] 허경환, 비연예인 연인과 결혼·혼전 임신 깜짝 발표…"결혼 준... (기사 10건) https://news.nate.com/view/20261221n19540
 - 이세돌, 드디어 양복 벗었다…헤어 스타일 변신 후 ♥아내도 '대만족' ... (기사 1건) https://news.nate.com/view/20261221n35040
-- 전청조, 남현희 속이려 박서준까지 이용했다…"모델 바꾸는 건 일도 아냐" (기사 2건) https://news.nate.com/view/20261221n34846
 - '백지 대본 시끌' 설현, 알고보니 대사 NG 거의 없었다…"남에게 피해주기... (기사 3건) https://news.nate.com/view/20261221n34043
 - 10기 영수, 여친 질투에 난처 "女동료에 DM"…서장훈 "그냥 아저씨" ('물... (기사 2건) https://news.nate.com/view/20261221n33896
-- "극성이다"·"부모 잘 만나서" 리센느 옆에 이지혜 딸?…결국 터질 게 터졌... (기사 3건) https://news.nate.com/view/20261221n30959
+- "극성이다"·"부모 잘 만나서" 리센느 옆에 이지혜 딸?…결국 터질 게 터졌... (기사 4건) https://news.nate.com/view/20261221n30959
 - 유재석, 매주 반찬 50만원씩 주문한 이유…"폐업 위기 가게 살리고 후배들 ... (기사 1건) https://news.nate.com/view/20261221n25794
-- 김재우♥조유리, 생후 2주만 子 떠나보낸 뒤 "비자발적 딩크 부부" (기사 1건) https://news.nate.com/view/20261221n31073
 - 이현이, T팬티 안 입었다고 속옷 차림으로 1시간 혼났다…모델계 군기 '심... (기사 2건) https://news.nate.com/view/20261221n32719
 - 22기 옥순, 공무원 퇴사 후 달라진 삶에 만족 "나란 여자, 성공했다" (기사 1건) https://news.nate.com/view/20261221n32408
-- 오은영 맞아? 무려 19㎏ 뺀 근황 "눈 커지고 날씬해져" (버킷리스트) (기사 1건) https://news.nate.com/view/20261221n17819
 - 이시아, 사람들 밟는 황토를 얼굴에?…조윤희 경악 "기안84, 긴장해야" ('... (기사 1건) https://news.nate.com/view/20261221n34557
 - 주지훈, 안색 논란까지 나왔는데…'핑계고'서 제대로 회춘했다 [엑's 이슈... (기사 1건) https://news.nate.com/view/20261221n30791
 - 산타 카리나 이어 '산타 채원' 떴다…르세라핌 김채원, 미모 올킬 (기사 2건) https://news.nate.com/view/20261221n20745
 - 제니 '뱃살'이라고?…영상 실제로 보니, 마이크 내리자 '달라진 복부' (기사 1건) https://news.nate.com/view/20261221n16592
 - 정대세♥명서현, 셋째 임신 발표 한 달만 유산…"정말 행복했는데, 잘 가 ... (기사 2건) https://news.nate.com/view/20261221n28577
 - 수지, 대놓고 돌아다니는데 아무도 못알아봤다…인파 속 여유롭게 전시 감... (기사 1건) https://news.nate.com/view/20261221n22934
+- '한의사♥' 아옳이, '백화점 의류 택갈이' 논란에 결국 사과…"마음 많이 ... (기사 1건) https://news.nate.com/view/20261221n11789
+- 최예나 '어딘가 달라진 분위기' [MK포토] (기사 1건) https://news.nate.com/view/20261221n32788
+- 서장훈, '싸구려 식당' 말실수에 결국 90도 사과…편집 노렸지만 실패('아... (기사 1건) https://news.nate.com/view/20261221n24621
 
 ## 최근 연예 기사
-- 윤계상·최대훈·강한나·추자현, SBS ‘피라밋’ 출연 확정...박경수 작가 신작 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OdHREcEpPSEFsUmVtT1pmdVJQMEQ2bnYwZjhLZkFuV1FkQlNzaGZwcC1IU2oySVB5c0F4ajAxdEN5QVg2TjVlWFZJN3ZzVWdMREpVX3ByZktEWDBmSi1QZTE4SzduQQ?oc=5
-- 드라마의 원작 사용법…'취사병 전설이 되다'·'재혼 황후'·'닥터X' [콘텐츠 연말결산] (이투데이) https://news.google.com/rss/articles/CBMidEFVX3lxTE1zTmdHUjdZTzY2UkkxRjI4Rmo1ck5VQlAwTVVYWi1fX2JKUmdiYUZ5bWktNWt3VmVxeld3d0JFLWp5RWU2Ul9DSGRVYkNqdzRJVTU4bjZ1SE4xYnVTcnI0WFhjSENpaEpIaDV0Q1NIeHd4dm05?oc=5
-- 드라마 《양경십오일》, 대만 내 ‘명나라 역사 열풍’ 일으켜 (www.cn-insight.kr) https://news.google.com/rss/articles/CBMiakFVX3lxTFBTVEp4MnZlbmxGTXptbklQdlhTTFA5TTAzdGNJV0M0blpvekRGUGFjeXRyazBtVFpNd3hWTWVVYjhLQXYyQUhaUHBiTnlKM1lacnpVZ3MyUDZ1YjljSGZfUFc4M05POGd4X0E?oc=5
-- 16차 시험 비행하는 스페이스X 스타십 (뉴시스) https://news.google.com/rss/articles/CBMibEFVX3lxTE5aeXAwWjUtaWFsXzdfZjhJWjVIbXZObXNlZmVkRnNkR1EyVUpXZ0tMMURkMGFDMTVsRVBCcGVUV01XN1czek5XNUhmRElVNVEtYnh2QU5JdzRDM3lvYm5KR0hfb0tPdE82YjB5Uw?oc=5
-- "둘 다 머리 젖어 있어"…송해나·백지훈 열애 의심한 이현이 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBmNloxTlZmMUUxSzE0dzZrZGNZOENrX21tZ0JCUWNSWERmM3J2MXpUck45OXZBcGJfbWNqS3lNeEZBSndTMWZ6WWRPTDRFdWdJQTFsbm5jVU5CSk02VkUtNDdEdVdKVTlQZmdzWU12Njg4a03SAXhBVV95cUxNN2RYbTliTU84T0pHWkJGcDVIaC1oMXJlM3VMWWZYYzJzaWhvWV9NdHl5Tm1DUlJsQ2lxWWRaSlUyOXdwTEpJWEpDWVVXMVQtRWhmSElHX1NNLW5vbEx5TTRDQ0JWdHkwMS05RUt6TGZIU1pxeFlsWmI?oc=5
-- 발사대로 복귀하는 스타십 1단 추진체 (뉴시스) https://news.google.com/rss/articles/CBMibEFVX3lxTFBPR2xjUVRxQ2xwdF8zb3BqU25JMWo0Mk5zZktzSm9IUkJuRnlFYzFzNFhBOGhCQ2NkSEVwN1Z3ZVlDV3pNWlBPVGdCdTVqVFdmTmtUV2NEQTYtbVBZX0pLVkhDOW1GREpNSkpoaQ?oc=5
-- '시고르 아모르' 김지훈, '갑질왕' 조재윤에 손가락질…명산시장 대치 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tV2VmVlZ1MzhsZndRYkZmam5yWkZneTU0V2pWODdiQzZUd1p2MGZUZUVZOHl6ZjZnVzNCYWlramE2SVB6Vk9lSmhQdUItTDNwUmhwTm02d2pUeDJLNTJZWktpVW4tZw?oc=5
-- ‘겨울연가’ 오디오 드라마·공연으로 재탄생…“한류 저변 확대” (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ncndHaWFKMnllWk5wZWszUk1DN0Q3VHR4bzZhSjZpOF96WTR3dzFKRS0ydTljeU1yQlVvaWozNGZrdVlDRFhXaUkzMA?oc=5
-- ‘크래시2’ 허성태, 아내 뺑소니범 앞에서 총 내렸다 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LNjhGR0VBaHY1QU80MmdLdXRwWFRtLXV2ZzdUVFJuZVRqMTIzNTBwZnFrMmpRa210bVJqX1hqLVNEZnhobzBhSnR5R2FVYmlqXzE4T09JYmhfVFdYc3hGQktKZlZRdw?oc=5
-- 아이들, '롤라팔루자' 메인 무대부터 솔로 앨범·영화 주연까지 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBc2xtUmhTZUdFd253UktueGxkcmhkVktDTkpScVRpb3l6ak5SUlhMSVNMN21iQXBWUzdudFlRTjc4NHd0aFBPVnd2WWhYLURHcUtQeDZncG94ODNwVTdlVm9hdEw2UQ?oc=5
-- 허경환 결혼 임신 발표, 소름 돋는 4대 복선 (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTFBCV0NHTFA4OVpWb0NySTFLcTBmQU5vVVVjQ2hGdmpLVFlkaENTRk50U0JmMWt3ZWxZeUpRZEROQ3B6NXNQUTZGT01KMWVlWkhDdFJDdDZ6eXV2U2NtbHRqY3hOOThZTzFCWnNkbjc5OA?oc=5
-- 이태빈, 신작 로맨스 부문 1위…전작 ‘비 마이 게스트’ 4개월째 롱런 (‘왕따, 모두의 최애가 되다’) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9uV29FaFY2N0NwU0RvT0pRUVV3ZmhjN08yLVAyU01GbkxOQTdUYTBCdDdfODBZYTZzcVdCZ0pZalJkMFFNODFOejVELUxFbWt3ZVNOaFNPdzdyME40NEJpVEVyZw?oc=5
-- 이지혜, 딸 태리 '연예대상' 무대 결국 취소…"특혜 인정?"vs"억까" [엑's 이슈] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE82SjhTLWVPbWdjTUswYUEzRXZONFBGOHdxbXJwWGpEcjhEVHZlbjVCZ0hoeFNWOTY4RG5XNW14cGM0OGdiQjhmZlRHOC00XzdsTmRPag?oc=5
-- 모델 고소현, 깜짝 열애 발표 "남친이 응원해 줘" (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE92MTdZUXhxSGN0TTRrZHZKYUh0T2ZRZ3U4aVBobi1WYy1fdHJtbzV2UzFWYUp5MFZCTnNOS1pZczNHR0FfRmRrYWxqeEZsR1FEb0hlQ3Yycm9VUFlYR1I5VGRkcEVKQ2FLb0R6eDRudmhpSlZw?oc=5
-- '인간극장' 우경성 씨 가족의 여주 온실 정원…시청률 6.8% 전체 3위 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE9tN1ljcDZDRzVyLTVWLXVScmFiMWVHbjJyZW5xZ3V3ZG0xeHBMejJyaDF1OVd1NUU5UGxZNUNhOTAyY3pKcnloeWk5NVVUQ0ZCQ1JveFBHNWZVTnAtM19VTUNXWnQ1TWpsanhmcEZKYzM3QQ?oc=5
-- 아이덴티티, 8인 조합으로 日 첫 오브젝트 이벤트 개최 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VREZ5WEdHbWxFbmVSbGZKNm1xb2hNYjgwUm5aZ2JfUk9xX3kzbXZmeDlwcjdhTF9RTWFnMXBWN19KSkdva0Z1X01XWnFtMk5nRjZXMHY1Z2k3eWdNOEdZWUx0NHJodw?oc=5
-- 이태빈, 숏폼 드라마 일·주·월간 1위 석권 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBURUdVVXhfSXQwTzVqRUk5NGE1X1E0WUJNUXpXX1dxS0lXRUh2Q2RsYW0weXB0Qk9zTlQzb0duYmNPYUpSOGdicXA0aG4xdTJGNXRFdGhsRjZZY1dOTVFlTE1nMFk?oc=5
-- 아이들, 완전체 월드투어부터 솔로 앨범·영화 주연까지 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qZ2dnbVctRVJBM2ZKeGt5Q3VZei1QdXAzZ0dEWG1zMGcwVzVidmU5SHFtVWdOLVpDWW9BZVhpcGtCaGtrOVlpTV83eXJiU3FSSzJQLWhvMEdaNzQzQTZkdjRMcWlMQQ?oc=5
-- 제로베이스원, 오감자극 미니 7집 프로모션 스케줄러 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE15aTM4SVF6Uy1HMXRnZi1JRkgtdFBfTkg4QmlZMHRrbkZtRXZHbHJSQU5xbTNQNWVBamtrNTE4LXVuNXZsN0RJamdvSndham9nQ0YzNnFON3lQZUVVR0FYQ3dseFBrQQ?oc=5
-- 8살 딸에 악플…‘연예인 자녀 특혜논란’ 이지혜, 결국 태리와 리센느 합동무대 취소[Oh!쎈 이슈] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ0ZHZG5HM09fVE52bTJJSGR3V3c1TTNOX0xGb2FEdUsweTVaWjdGMnZEbEh0SkNnS2FLSXFIaWF4VWJIelBob1VocWhwYUtSckl3dUpYT2JSUnFFd0JjR1pxS2EzcFpITXRhYWljWGdnRjBrbXRVNDYtQWN0d3pKaUFFWE01b0x2bjRJLTk5dw?oc=5
-- 심은경, ‘핑계고’ 축하무대 센터…“예능 울렁증 극복” (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnQW8zUkEwbnkxanpmS00wU1lrZXUyOXE2aXF0YndyT0ZVdW5RU0tPVFEzY2NDQ1JyYzVXc0x0OTJmS2VwSHliT2dvUQ?oc=5
-- 허경환 비연예인과 결혼 발표…새 생명 찾아와 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGbWxSdlFmNmxXVDY4QWxQdXV4ckdHRjFmWW1OM0dBRmtTN3RjQkJXTjMwR1llNDJKYnVUZXdMNHhQOWhoNU84eDMtdw?oc=5
-- 누에라, 'TOAST' 첫 콘셉트 포토 공개…복고풍 스트리트 패션 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CaGIwVXF2bEpCNmpqTEZROHRreXlyY3VwY184U1gwbmFfSTRvZFJOYWx5b21fNEZPQUYyNm5zS0R0VWVmeFZtTXNkV0ZobmcxcVBQNHNsVGhwaHpkd2o2all4OXhxQQ?oc=5
-- 로꼬, 데뷔 첫 연말 콘서트 'EASY!' 전석 매진 속 마무리 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FOHpkb2wtTkpiUkp0QTE2TmNCUFNndXdpVTk2bThQY1JNWkZqZEJZN180RjVsRGFlMjJ1b0h0aWdEeDJ5cXRDOFZQRXR2NGkxOWlrczdGcWlCRUdCQ3N1NUdET1FLUQ?oc=5
-- 이지혜, '딸 특혜 논란'에 리센느 함께할 SBS 연예대상 특별 무대 취소 (노컷뉴스) https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XdmpRQkpWZ1FiWnpfZ2NkYVdlN1NLWVhacmRzZ21KRjV0YnphYWx5TFZpcVZ1QzA5cWtUOGtaLTFpM3poaGZBV3hLb0JFS3JFNkE?oc=5
-- 버추얼 보이그룹 윙스, 데뷔곡 'HALO' 퍼포먼스 비디오 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aeHlpLWJiS1pudmZsYTk3WGN4cTlJRGpZLXJ2aTFXQVF0ck8yZVNzeW5DQkdOcVRTbDFZQldHbnN2TUlTZVlvX29HMGxWdS14ZEhYZGZvMF9UNmJNbHRVMmQtdktiZw?oc=5
-- 시청률 16.2%에서 17.1%로 반등…주말 1위 지킨 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tMDNDMm9saUN1a0oxOVNrVFZQOVFPa1lVYktLNy1TbVBYd0RSX3Z1bXhwdjliSGJUcjJKOERIdC03RzU4am5hMWRFX0RCWUJhWjV5d1lR?oc=5
-- 원더어택, 데뷔곡 '가까운 미래에서 만나' 개인 콘셉트 포토 추가 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VWm9hWndBQ2RmX1pKT2E3RDNVNERSc2JYT1FWdlpZNWZvRDhiWktuNzFHSk9NekNxM1VKc1c3ZGpjLUVvcm45Nm01b05YWGRrUlRvdmozc1VyWktpaENGMnVNUUpHZw?oc=5
-- [문화연예 플러스] 리센느 알린 일등 공신 채널 휴방‥'토사구팽' 논란 (MBC 뉴스) https://news.google.com/rss/articles/CBMie0FVX3lxTE53bHJlVW8xcGZvSUxaUS0tdlVpQkR0TTlCZEp1WmxpVWFvYzNBX3BhdTFsT0dMUEpfQWVURjlPM2hqSWRHVlRPYUxfSTlHcGcteUZZV09LUGlnZGoyYmx5WXZaMEVfNndoMElwV0h1bGZvcnRaeC1LcUM4RdIBe0FVX3lxTE42dWRjYlFOTVU1ZnFqWDJWLVhzRGxnU1lNbXpGMnRjWGJjMTl1dXZpT05Sek1MR29TZUlNRzZEZlNmaEVIUlR0LXFNRkZCeU4zZzdFQlBrUmNXelozYXlNN3VESF9MSHh6c0VFOEtWYndtdmlCUFBLcjZFNA?oc=5
-- "연예인 특혜, 인지" 이지혜, 8살 딸 리센느와 연예대상 무대 안선다..SBS에 전달 [스타이슈][전문] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE0taFZwcjllMHNYYzBRdWs5SzZHaGZReVhOUkt6QlFaTnNTY1ZhSkg0X2dmZUNJQjNBR0swLUpJN1FWeHEzUmVPbEFhdXZZLW1zS0pXejA5MENnakQ5Qk5TSUZSVUJyRUdDTDU1SkxZLTEwNXc?oc=5
+- 유이, 공개 열애 2번 한 시기…"우울함에 결혼 급해, 조건 따져" (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE80VjhkWVZjaU5fYWpHUXR2NXJMN09PUURWVGJzcUp1clMteEx1SXJsb29UUGVtUVU0TnZtcTQtOGIwTEZCWE00VEYwcVdRRFVZalFKTnZFU21TemJDdm40QUhjWHc2Z1Q5Z1czZ3ZzbFJRMGfSAXhBVV95cUxNa0RlUFZDOU5FTk5mei10WnRpcVdWTm84MjhJVlV5eFhlQ2E1UDdQWEk0S1hoMlBMUEpEUWxudEg5YXlXVjBGRV9iYVVTZFJhcnJ4M01sczF4VWhpZlQwaFlCZUNtZUp2WGlYNkVkV2NVQVNHVGFyMFc?oc=5
+- 시청률 14.3% 찍더니…김유정·전도연 제친 '12월 배우 브랜드평판' 1위는 '이 사람' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TaTdOaXFKLVoyTW1PR2J3UWR3VjBlSUt5amdFbmRzc3h5T01rWE9CQUFBUGpMN19OSkxJMnFYd0JVQ3RyLVFNTnN2bUo5S2Noa0Z6Mkx3?oc=5
+- 캄보디아에서 송환된 초국가범죄 피의자들 (뉴시스) https://news.google.com/rss/articles/CBMibEFVX3lxTE9vek1xRlJtQjRmcGMyRGJfMUozWWVYYXFRak9pbzdodzlIcHJTNDQ4QmNiamVZUmJLeVNuOUhtVmdwWExBWlAyTWN3SGJwZXNPMWlObHRYZlRmTzhOWTI3eWZ3aHBUbVRMNW9ERQ?oc=5
+- 물살 가르는 다산정약용함 (뉴시스) https://news.google.com/rss/articles/CBMibEFVX3lxTE9TSG1nWW5qREIwWHNwd3pQNEZsejdic3JqTS1FZTBwR0ttRFZsQWxFdmJUQ25xV0I4MWpiam83VkJqU2ZDTXNINkZjLVlkZE5GWmV0LVdZalF6cXBkMU1oRDNXblRDUjg3Mnc3UQ?oc=5
+- 에일리·최시훈, 결혼 1년 8개월 만에 이혼 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4YmdXSTI4UWNaVEtSTmN5QmtQbTQtUGJpRm1vcFVSVld2T1l2ZGMzQkE1cVZOcjF0dzhCVFBuT0pPSlZ0QnJsdkJYY3JLNFA5QUNOOFZYYlU3Mmp60gFXQVVfeXFMTm5yWGZ1WnVWb0R2NEdSSG8yaENpXzFLdndtVEd4SGZVZTUyLWVVeEtjbTEwZEkxR0dZYmE3ZWNxdE1Ub2xkNEMxRk55YVhsUlBnbXBib1pZ?oc=5
+- 최시훈과 이혼 발표 하루 전…에일리가 팬들에게 직접 남긴 글 (전문) (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wMlpKN2prdUpheXU1QzhCdXVKaW53NGxLM3hHRG1FS1pNSnpROWtGcHpUMjhqTkhEUFEydkxiTzZMLWd1NHAyVGtRQWxLUFlYMzhmczVB?oc=5
+- 정유미, ♥강타도 이 취향 알아야겠네…크리스마스 선물에 "싸랑해" (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE90dzBpUW5saDNpZmdCOXVEVlZVQjlET3JtVjhvT2pGMUUtZER4Wm9CenNDRlhoWmJJeGdrTDhwSU1aWUliZk5iWkJZX1BBTHp0TndtT2lvUUpjNU5OUWdzYw?oc=5
+- 임하룡부터 ‘봉숭아 학당’까지…‘2026 KBS 연예대상’, 40년 코미디 역사 되짚는다 (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE9EM3pYNE5rUWJ5MC1BQi0tQndoMXBzVXBsNlpxWlhoQThHRzBObVFRMm9fYnJVVDVnT2hkamY5alBnR19vNHZJZjNOOUNlMkNqTU5CUXBPMXkzaFA4LVlVaTdNLWd0cTRJS1RMMGxUTHVuUjRv?oc=5
+- 새 예능 ‘언더독’, 25일 첫 방송…정재형·장도연·설채현 MC (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE1PMnd1WTZQcUdiRUxKaTRmY245bWM5RXZCUm1OYU1MVVloZmZJZjVFdTBzWXlrMkxBY05BLWVmWGlOQ3dEWm5lM0JsSkEzSTJVYi04QTJXSHFpM0VDdlEzQ1FSVFBvaWZnNk0tdmhfT1FrbGtw?oc=5
+- 볼보자동차코리아, SBS 금토드라마 '굿파트너2'에 XC90, EX30 크로스컨트리 등 주요 모델 지원 (Naver Blog) https://news.google.com/rss/articles/CBMijwFBVV95cUxOWDRtVDl4Y1lORVBGbU9TNHpPZWh5Ry11YWlCdnZVZ2dnSUZSSkRXM0pSc3NldTJsWXBfZ1VHdV9XbXhERmkxcGwzYWdfSVNFeGVXR2p1dWFWUzkxNGIxa2M5U0xGQ2xHWmktTWE1bV9YSnN0c3NST28tLVYtWHJycTVENWQ0c0xJYXZzb01HNA?oc=5
+- 이민정, 4개월 전 허경환에 "결혼식 축가 해주겠다" (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5MeHZ3b1Uyc0duZUlaQU0yUElqN3l1WHRBVFdsS25lZ1Z1Z0NaVFJGS0VIcHZLdjk2Ul9iUDA5aGJXeXpLUl9NUmt5MTJzbXhFcUt6Qlg4eUM2Sk01N25jcXlsWWU5a1Z2eFNvTzhNUGxod2w5?oc=5
+- ‘홈즈’ 포레스텔라 조민규, 솔비·이규한 결혼 축가?...즉석 섭외 시도 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzSVZJZHYybWZTdjV6T2otM25VSjhDS0piSFBEdjRxTEZ1UlFlRTVicEU5Wk5SV0ZGSFFNSWlzUXp2Q2ZnRDVlSmNJVWFQRV9uU0JLWWlSTXJMN2cyY242UC1wYXVfdw?oc=5
+- 윤계상→추자현, SBS 새 금토드라마 '피라밋' 화려한 캐스팅 라인업 완성 (m.ctnews.kr) https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtXzBNb1FXek0weURUV0R0Sjhpa3JkTkIyaU9HMXVKbHZLSzdQQVpkRENNZTRKbE1rcWtNY3k3Q2R3V1hlSDYyMU1uU0tRSVdr?oc=5
+- 아홉 차웅기, 예능 대세 행보 잇는다…오늘(22일) ‘귀묘한 이야기2’ 출격 (매일경제) https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kMVNGSnFQMnBuX3FJb3hGcXpYVTU5aFNPWEVIaXhRazNGd1hUNXFSVlNJX285b3B3cVFrUnF4RkhFdXJHNXQzbVN2MjQ1YWNudkprZFhkUQ?oc=5
+- [단독] A2O 라이트, '2026 MBC 방송연예대상' 출격…축하 무대 꾸민다 (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBaUUgwbC13LWVHWV8xOGFxMXR6cVJzMmcwV2NMQlkzYkkzODJOTmhBMkhDR1MzM2NEdHlKV2duMklUOHR5OE42czhFQzRVLUc1S0xTalNueF9QS01rcjRCeQ?oc=5
+- 영탁, 인천 '탁쇼' 성료…캐럴 메들리로 물들인 크리스마스 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxMU9qNTBDUko3bDZVTkZFVWlFUFVKLTNXc2pVY1hEYXlaR3VhdVVBMWxoRDhManBJNklsSk45c3BuSF9JSFpiS0pPQzlRU2ZVUEF1d0x5RGpwWU1VZjBuRmRwMVoxQQ?oc=5
+- 설렘 너머 깊이로…공유가 넓혀가는 연기의 세계 [D:PICK] (데일리안) https://news.google.com/rss/articles/CBMilwJBVV95cUxOeG0xbWVmeEx5Vm9vNXBfUjNrZXYxU3BGMHJhQmFuUGxwaVduTWFBeDFkem8xWWFRMDNvdnNSdXR3Tm1XRUxfT0Z4WTM4dkxmMW14ZnBjcXB5ekdPS2R4d3o1akt2Q1lFU2FyUVM1allQelVkLU9JMmVjS0stLUJBTWxLbWdXNjZ4eFFXYVh4Y0F4eXd2ZmF4UVhuMkpYalh2dmIydUo3SXl1Z2VOSFY3c0VFLUNUM3I5RmFzRVNTMmNsSHRmRlZUWUhkSFM5VlJnX3FaLTdZcEx4YXFMQ1dtOXBRSnpQTFBKTDNVbFl1R3JOZWgzdno0UTQyTVAtcFN5SnBqY0M4bWJpZXVGQ2E3SmluZHo2ejQ?oc=5
+- 허경환 결혼·혼전임신, 설운도는 알고 있었나…"여자 있잖아" 재조명 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE1GWjBEWnFBeXhlVXA5VnJkbTJ2bWRzN01UWm9fczlKLXhaTXR3SHJEOUIzRkRNSndSeWR5Tm83aEVkZ0lERF8xV3ppRTV2VGpVcS1SRllJWFVBUWw3bUIybGNxYmEwVzMwMm1YZFNBcDgwZTTSAXhBVV95cUxOd1Y0UXdGVVVjTmpXRF9CdlhHRFZlZVg3UFdneWpiVUZtYk9oenJ2TVplQWcyUzhNMTRjSlFzTk80eGFKbGlobktvYW9CelZneTlhaEhEOHZSc0RrRFdDVlpFVFFPZ25scm1LMkZCNnh1TjNKZmlZRVI?oc=5
+- 장동주 건설 현장 막노동-부친 회사 연관 '속사정은?' (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTFBNNnJPRERRNmxMMTFvNV93OTVRQWRVTWFOeVhjdm1FM0FHU210c3V2b25PbUZ6TDJmbWdDQWszSVN6cUE1aU84YzhkQ2tkR3VOYjlWRGpqNzBqQTE4ZzMzc2dNWjBlc25wVFg4c3hR?oc=5
+- 2026 KBS 연예대상, ‘봉숭아 학당’ 부활 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFB6ZDNDemJKa1VybURaVGNtZTJYRFNraDM2ODhxSTBuR1dwSnIydmRucWNMUFhkN1h1MUFSMlZ1YjZTUUE0cV83QTd0ZGhqemJhRVZYUTdWd0kwSmRjQkE3MjktOU1pelUySVk4bk54N3hWUQ?oc=5
+- 윤경호, 장문의 ‘핑계고’ 대상 소감…“2절은 내일” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JVlZKbjNuemdIZHdvMElpZDYwb1A0Z3Blam9MM3UwX25sNnlSelV0ak56aU5VYnkzaXNxQmFkUU9DZEY0X1haWHVjaV9jWHg4Q0cwLXdFQW5Fa3ZwZW9IZ1d4cVlmUQ?oc=5
+- KBS 연예대상, 봉숭아 학당 부활 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kQW9kSmlieEJUZUlrV3JsYVZGS25CSGhSc2dzTzUtcHdyWi1RM3JZYnhFbXd6QmxVdHdURmtoTFFsNW5nU3N4dkJkQWpLMzNoSDQ4QTd6bXFtWWE3MXFOWUVmV2s?oc=5
+- 재하, ‘가요무대’서 조용필 명곡 ‘허공’ 열창 (천지일보) https://news.google.com/rss/articles/CBMiakFVX3lxTE9obml0ZUtQcUVHQVBtV2J4NU1lQlVuTHNYUHJfbFh4WFh1alZXYUJOZGp6UUxyWGNQdlZnSEtUZERYaUxRX2ZDZDIydnU1Y0VmOVkxV2VIa0FvcHUtWHdMTHNZN2VKTjY1TlE?oc=5
+- 이지혜, 연예인 자녀 특혜 논란에 "딸과 연예대상 무대 안서기로…마음 무거워" (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wX20xdW5nV2dXRGJlanZQQ25veGNCaG50OVBmdkZUcVhFaUVWN0FJZno2SnU5czVLWWxWLWdUN1BjeC1BRDV6b19JMVNnbFVQUk5Za3BwNFEycDhtLXdERQ?oc=5
+- '딸 특혜 논란' 이지혜, 리센느와 연말 특별 무대 안 선다 (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kZFpPckgzdzRlVjI2dWV2U0RyQnZITW9UVmc3RUtIbHpvcHhnZTVLM3NYd2tvRkE5MDVsMDlBZHJGekFyblZBSmVLeHlHWXl6dzlrSVJleXU1Zw?oc=5
+- ‘KBS 연예대상’ 40주년, 임하룡부터 ‘봉숭아 학당’까지…코미디 역사 한자리에 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE50a2lTbS1ELVhqOW9ueGtGa2lZYlhDaExRNFhXVW5oSXZzalBEc2h2bXNTYnlxaUJ5eVhubzFUdEZ2bnZ1N3kxbjRNWGYyUndXX2lpVXZhaVNGbkh1Y0ZTQ19TaVRUdw?oc=5
+- 추억의 ‘봉숭아 학당’ 부활… 올해 ‘KBS 연예대상’ 특별 무대 꾸민다 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE16YXNvMlQyWlpQX2xETHFuQUZaV1RMMm0ycjk2RTBHWmF6OW0wUWZrZGt4N3lOZm9LNC1yeC03cnpYNjE0d19HRTJEX0J6Z2stLVdDRS1TcWRtSG8?oc=5
+- ‘특혜 논란’ 이지혜, 결국 백기 들었다…“딸X리센느 합동무대 취소” (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE43YkppMUs2SmlZZklzd3k5ZE9SQ1hGT0Q4OEpyVlBQRUxnam5maVVKbE9zbkEtdTFISGVpSU04WDJYN2NRNXFvRUFQZjJlNW84UFpCNVlwcWx6eWVVNGfSAWNBVV95cUxOU1FsaFJwd1ZTZV9BRkVtYXprSFVYbXN3R2FCVlRzYks0QXg1YUVGUEt1SnRySENXektBempTdGVaYUx2Rng5cFdrLTJXMzREd24ydWlSbzNBWlhRRjBqRl9fMFE?oc=5
+- 이지혜, 딸·리센느 합동 무대 결국 취소…"특혜 비칠 점 인지" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aN3B6cUd4ZnhMWGVSSHdxaE1OOElFa05BMHNMR2tLeHV3R2Y2VkxjMVUxRTBCZ3FsNm5pUVpRWjFVempjaWk3WVhUNmhrWDZlTnoyTUV4dW5FTXhBUmFGONIBeEFVX3lxTE9OMlFENjFxV0FRbThBV0EwVkN5VW0wMS1LVWd5ZlVXVkZ4WFVEbm9mYk1ScDF2X1dOUDI5UEEzak9sZ2VwRzQ3eDFCY1dqMlFLUWNBSDVuWV96THFBeVdYd3R6c2EzXzRyeHBheXRYTlhkdWxTdk1vYQ?oc=5
+- 김구라, 아들 그리 결혼설 직접 입 열었다 (동상이몽2) (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE92cE9lS1BvR1JueEZURWhhTkxUMHZIeDQtQWFfX2F4em9NNzZfQS1UVGxtQjZEWkxSdGhiazhORXRBOVp0UjR3aVItVkxUdjVJT1ZUbWQ5eGFFeUZrci1YdEN2cHdack5wZjhpekdB?oc=5

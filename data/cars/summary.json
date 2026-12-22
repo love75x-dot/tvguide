@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:10:45.401583+09:00",
+ "updated": "2026-12-22T09:08:35.024960+09:00",
  "hot": [
   {
    "name": "사이버트럭",
@@ -12,22 +12,22 @@
    ]
   },
   {
+   "name": "PV5",
+   "count": 19,
+   "prev": 1,
+   "rise": -8,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
+  },
+  {
    "name": "GV90",
    "count": 10,
    "prev": 0,
    "rise": -37,
    "moto": false,
    "why": []
-  },
-  {
-   "name": "싼타페",
-   "count": 8,
-   "prev": 42,
-   "rise": -37,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
   },
   {
    "name": "스포티지",
@@ -38,6 +38,16 @@
    "why": []
   },
   {
+   "name": "싼타페",
+   "count": 7,
+   "prev": 43,
+   "rise": -37,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
+  },
+  {
    "name": "모델 Y",
    "count": 5,
    "prev": 2,
@@ -46,14 +56,6 @@
    "why": [
     "판매 1위"
    ]
-  },
-  {
-   "name": "쏘렌토",
-   "count": 4,
-   "prev": 1,
-   "rise": -36,
-   "moto": false,
-   "why": []
   },
   {
    "name": "G80",
@@ -76,18 +78,18 @@
    ]
   },
   {
-   "name": "셀토스",
-   "count": 2,
-   "prev": 11,
-   "rise": -38,
+   "name": "쏘렌토",
+   "count": 3,
+   "prev": 2,
+   "rise": -36,
    "moto": false,
    "why": []
   },
   {
-   "name": "아반떼",
+   "name": "셀토스",
    "count": 2,
-   "prev": 2,
-   "rise": -37,
+   "prev": 11,
+   "rise": -38,
    "moto": false,
    "why": []
   }
@@ -123,6 +125,14 @@
    "date": "2026-12-21",
    "title": "'더 뉴 G90' 출시 한달 늦춘다",
    "link": "https://www.mk.co.kr/article/12239531",
+   "moto": false
+  },
+  {
+   "name": "PV5",
+   "status": "out",
+   "date": "2026-12-22",
+   "title": "기아, 적재 공간 키운 'PV5 카고 하이루프' 출시 …PBV 라인업 11종",
+   "link": "https://www.ajunews.com/view/20261222090323886",
    "moto": false
   }
  ]

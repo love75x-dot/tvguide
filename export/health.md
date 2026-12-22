@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-22 23:11 (한국 시간)
+갱신: 2026-12-23 00:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 46건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
 - **폐암** (질환·증상, 기사 19건)
@@ -10,7 +10,7 @@
 - **혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
 - **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
 - **김치** (식품·제철, 기사 10건)
-- **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 효능
+- **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 효능
 - **프로바이오틱스** (영양제, 기사 7건)
 - **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
 - **단백질** (영양제, 기사 6건) · 많이 다룬 방향: 에 좋은
@@ -18,6 +18,12 @@
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- 오렌지카운티 정신건강 상담전화, 24시간에서 12시간으로 줄었다 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513405
+- ‘45세’ 소유진, 출산 후에도 팔뚝살 없는 비결… ‘1kg 운동 ’ 덕분? (kormedi.com) https://kormedi.com/?p=2929763
+- [김양호 칼럼]암 예방 , 건강한 습관을 일상의 루틴으로 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075942
+- 구성환, 영화 촬영 중 아침부터 관리…다이어트 식단은 (newsis.com) https://www.newsis.com/view/NISX20261222_0003919096
+- 경로당 문 열고 외로움 진단까지…서울, 777억 들여 ‘고립 예방 도시’... (sedaily.com) https://www.sedaily.com/article/20129986?ref=naver
+- 서천군의회 정책 연구 회, 스마트마을 조성모델 도출 (ccnnews.co.kr) http://www.ccnnews.co.kr/news/articleView.html?idxno=419940
 - [인천대학교 사회적기업 창업지원사업] 과학적 근거 기반 지역사회 운동 ... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612226482d
 - 무안군, '2026년 청정전남 으뜸마을'... 조암동마을 방한용품 전달 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=521281
 - 엘리베이터 대신 하루 50계단, 심장병·뇌졸중 위험 20% 갈랐다 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854355
@@ -42,9 +48,3 @@
 - 서천군의회 '스마트마을·정주환경 연구 회', '스마트마을 조성을 통한 ... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=735481
 - “전립선 건강에 최악” 절대 하지 말아야 할 ‘세 가지 행동’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202804.html
 - 일반식품을 '영양제'로…온라인 식품 부당광고·불법유통 334건 적발 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551932
-- 침실 먼지 속 세균의 '반전'…男은 폐기능 좋고 女는 염증 심했다, 왜? ... (imaeil.com) https://www.imaeil.com/page/view/2026122214194996086
-- "2040년 간암 환자 55% 늘 수도" … 각국 정부에 던진 경고 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250361.html
-- '몸신의 탄생', 뱃살 겨냥 다이어트 프로젝트 공개 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3790125
-- ‘비염 예방’ 영양제·반입차단 직구식품…온라인 위반 334건 적발 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979135
-- 18세 이전 전기경련치료 경험자 90% "기억력 손상"…英 연구 진, 미성년자... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633058
-- [한 손 뉴스] 담뱃갑에 ‘흡연의 끝은 폐암’…더 섬뜩한 경고 문구 싣... (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261223.22002007427

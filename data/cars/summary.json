@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T23:11:10.034006+09:00",
+ "updated": "2026-12-23T00:10:53.525486+09:00",
  "hot": [
   {
    "name": "사이버트럭",
    "count": 19,
    "prev": 0,
-   "rise": 25,
+   "rise": -15,
    "moto": false,
    "why": [
     "중고차 시세"
@@ -15,7 +15,7 @@
    "name": "PV5",
    "count": 17,
    "prev": 1,
-   "rise": -8,
+   "rise": -37,
    "moto": false,
    "why": [
     "출시",
@@ -26,7 +26,7 @@
    "name": "GV90",
    "count": 10,
    "prev": 0,
-   "rise": 57,
+   "rise": 30,
    "moto": false,
    "why": []
   },
@@ -34,15 +34,15 @@
    "name": "스포티지",
    "count": 8,
    "prev": 0,
-   "rise": -5,
+   "rise": -36,
    "moto": false,
    "why": []
   },
   {
    "name": "모델 Y",
    "count": 7,
-   "prev": 2,
-   "rise": -10,
+   "prev": 1,
+   "rise": -37,
    "moto": false,
    "why": [
     "판매 1위"
@@ -51,8 +51,8 @@
   {
    "name": "싼타페",
    "count": 6,
-   "prev": 45,
-   "rise": -9,
+   "prev": 19,
+   "rise": -48,
    "moto": false,
    "why": [
     "판매 1위"
@@ -62,7 +62,7 @@
    "name": "쏘렌토",
    "count": 5,
    "prev": 2,
-   "rise": -4,
+   "rise": -36,
    "moto": false,
    "why": []
   },
@@ -70,7 +70,7 @@
    "name": "G90",
    "count": 4,
    "prev": 0,
-   "rise": -21,
+   "rise": -42,
    "moto": false,
    "why": [
     "출시"
@@ -80,7 +80,7 @@
    "name": "G80",
    "count": 3,
    "prev": 4,
-   "rise": -5,
+   "rise": -38,
    "moto": false,
    "why": [
     "출시"
@@ -90,7 +90,7 @@
    "name": "셀토스",
    "count": 2,
    "prev": 11,
-   "rise": -7,
+   "rise": -37,
    "moto": false,
    "why": []
   }

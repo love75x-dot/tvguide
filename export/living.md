@@ -1,10 +1,10 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-22 20:08 (한국 시간)
+갱신: 2026-12-22 21:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **전기요금** (생활비·절약, 기사 194건) · 많이 다룬 방향: 절약
+- **전기요금** (생활비·절약, 기사 195건) · 많이 다룬 방향: 절약
 - **김장** (계절 살림, 기사 146건) · 많이 다룬 방향: 추천
 - **난방** (계절 살림, 기사 93건) · 많이 다룬 방향: 절약
-- **관리비** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약
+- **관리비** (생활비·절약, 기사 22건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의
 - **인테리어** (인테리어·가구, 기사 12건) · 많이 다룬 방향: 추천
 - **트리** (인테리어·가구, 기사 6건)
@@ -34,6 +34,13 @@
 - 할인행사: 블프(~2027-01-24), 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 4월부터 전기 요금 차등제 시행...16개군 kWh당 16.4원↓ (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202612220087
+- 산업용 전기 지역 요금 제..부산 1kWh당 최대 14.4원↓ (busanmbc.co.kr) https://busanmbc.co.kr/01_new/new01_view.asp?idx=292231
+- 열사들 잠든 곳에… 관리비 청구서 붙인 세상 [국가 외면 ‘민주화성지... (kyeongin.com) https://www.kyeongin.com/article/1777407
+- 서울에서 멀수록 산업용 전기 싸진다‥한전 부담에 요금 인상 압박? (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nwdesk/article/10002465_37004.html
+- 바싹 마른 물티슈, 제발 창틀로 가져가세요… 이렇게 쉬운 방법을 의외... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185443
+- 용인시의회 박희정 의원, 시장 공무국외출장 예산 집행·증빙 관리 투명... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3790205
+- 산업용 전기요금 차등제, 수도권 찔끔 인하… 역차별에 ‘허탈’ (kyeongin.com) https://www.kyeongin.com/article/1777395
 - 전력 도매가격 차등제…전남광주 재생에너지 산업 변수 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797937800806594277
 - 원전지역 찔끔 혜택…변질된 차등 요금 제(종합) (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261223.22001007569
 - 빨래망 찢어졌다면 손상 부위 따라 수선해야 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=427952
@@ -47,10 +54,3 @@
 - 겨울 추위 녹이는 보훈 나눔… 대구보훈요양원 이불 후원 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122217530083674
 - 내년 4월 산업용 전기요금 지역 차등제 시행… 남부권 최대 16.4원 인하 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3459585
 - 이란, 에너지 부족으로 한 달 만에 3번째 '공공부문 셧다운' 조치 돌입 (bbc.com) https://www.bbc.com/korean/articles/cm9qqvj7j9e7o?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D
-- 산후조리원 깜깜이 요금 손질…항목별 가격공개 의무화 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1201217
-- 쿠팡, 한파 앞서 따뜻한 나눔…에너지 취약 200가구에 난방 키트 지원 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=332630
-- 틈새만 막아도 난방 비 줄어, 시설원예 에너지 절감 요령 (sjbnews.com) https://sjbnews.com/news/news.php?number=896182
-- 산업용 지역 요금 제 최종안 확정…울산, 3권역 조정 불발 (iusm.co.kr) https://www.iusm.co.kr/news/articleView.html?idxno=1071939
-- 팔정회, 연말연시 맞아 어려운 이웃에 김장 김치 나눔 실천 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=430211
-- 대구·경북 산업용 전기요금 , 내년 4월부터 ㎾h당 최대 16.4원 인하 추진 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095338
-- 한경라이온스클럽, 사랑의 김장 김치 300포기 나눔 봉사 실천 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=430209

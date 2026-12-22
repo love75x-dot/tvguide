@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:08:46.690552+09:00",
+ "updated": "2026-12-22T21:08:45.351561+09:00",
  "hot": [
   {
    "name": "사이버트럭",
@@ -13,17 +13,18 @@
   },
   {
    "name": "PV5",
-   "count": 16,
+   "count": 17,
    "prev": 1,
    "rise": -8,
    "moto": false,
    "why": [
-    "출시"
+    "출시",
+    "사전계약"
    ]
   },
   {
    "name": "GV90",
-   "count": 9,
+   "count": 10,
    "prev": 0,
    "rise": 57,
    "moto": false,
@@ -104,6 +105,14 @@
    "moto": false
   },
   {
+   "name": "PV5",
+   "status": "presale",
+   "date": "2026-12-22",
+   "title": "기아 , PV5 카고 하이루프 사전계약…270만원 인상된 4790만원",
+   "link": "https://www.gpkorea.com/news/articleView.html?idxno=149887",
+   "moto": false
+  },
+  {
    "name": "셀토스",
    "status": "out",
    "date": "2026-12-17",
@@ -125,14 +134,6 @@
    "date": "2026-12-21",
    "title": "'더 뉴 G90' 출시 한달 늦춘다",
    "link": "https://www.mk.co.kr/article/12239531",
-   "moto": false
-  },
-  {
-   "name": "PV5",
-   "status": "out",
-   "date": "2026-12-22",
-   "title": "기아 , 적재용량 5165ℓ 'PV5 카고 하이루프' 출시 … 4790만원",
-   "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364884",
    "moto": false
   }
  ]

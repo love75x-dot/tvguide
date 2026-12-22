@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:08:46.690552+09:00",
+ "updated": "2026-12-22T21:08:45.351561+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -11,6 +11,12 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "\"와인 마시면 혈당 떨어진다고?\"... 연말 와인 한잔에 숨은 비밀",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71703",
+     "t": "2026-12-22T21:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
     {
      "title": "\" 혈당 쟀냐고 묻지 마세요\"… 가족도 알아야 할 당뇨병 스트레스 신호 ...",
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71520",
@@ -34,19 +40,13 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71772",
      "t": "2026-12-22T18:00:00+09:00",
      "by": "hidoc.co.kr"
-    },
-    {
-     "title": "액운 쫓던 동지 '팥죽', 건강 효능 살펴보니… \"부종부터 혈당 관리까지...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71785",
-     "t": "2026-12-22T17:30:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },
   {
    "name": "폐암",
    "kind": "질환·증상",
-   "count": 20,
+   "count": 19,
    "angles": [],
    "items": [
     {
@@ -206,7 +206,7 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 13,
+   "count": 12,
    "angles": [],
    "items": [
     {
@@ -214,12 +214,6 @@
      "link": "http://www.sisacast.kr/news/articleView.html?idxno=103488",
      "t": "2026-12-22T10:50:00+09:00",
      "by": "sisacast.kr"
-    },
-    {
-     "title": "JW중외제약, 2주에 한 번 맞는 당뇨 신약…국내 3상 진입",
-     "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=243113",
-     "t": "2026-12-22T09:32:00+09:00",
-     "by": "ezyeconomy.com"
     },
     {
      "title": "JW중외제약, 2주 1회 GLP-1 '보팡글루타이드' 당뇨 임상 3상 승인",
@@ -238,6 +232,12 @@
      "link": "https://www.youthdaily.co.kr/news/article.html?no=231493",
      "t": "2026-12-21T17:52:00+09:00",
      "by": "youthdaily.co.kr"
+    },
+    {
+     "title": "'기적의 비만약' 등장에…당뇨 첫 치료제도 바꼈다",
+     "link": "https://www.hankyung.com/article/2026122136071",
+     "t": "2026-12-21T17:33:00+09:00",
+     "by": "hankyung.com"
     }
    ]
   },
@@ -363,9 +363,17 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 7,
-   "angles": [],
+   "count": 8,
+   "angles": [
+    "효능"
+   ],
    "items": [
+    {
+     "title": "감기 걸리자마자 비타민 C 1000㎎ 털어 넣었다면, 이미 늦었다… 효과 는 ...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854335",
+     "t": "2026-12-22T20:16:00+09:00",
+     "by": "jemin.com"
+    },
     {
      "title": "건강칼럼-몸살과 감기, 과연 같은 병일까?",
      "link": "http://www.gndomin.com/news/articleView.html?idxno=502201",
@@ -389,12 +397,6 @@
      "link": "https://economist.co.kr/article/view/ecn202612210038",
      "t": "2026-12-21T16:48:00+09:00",
      "by": "economist.co.kr"
-    },
-    {
-     "title": "머리 젖은 채 나가면 감기 걸릴까? 바이러스 없으면 '찬바람'만으론 안...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853888",
-     "t": "2026-12-21T11:50:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },

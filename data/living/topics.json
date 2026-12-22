@@ -1,14 +1,20 @@
 {
- "updated": "2026-12-22T20:08:46.690552+09:00",
+ "updated": "2026-12-22T21:08:45.351561+09:00",
  "topics": [
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 194,
+   "count": 195,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "산업용 전기요금 차등제, 수도권 찔끔 인하… 역차별에 ‘허탈’",
+     "link": "https://www.kyeongin.com/article/1777395",
+     "t": "2026-12-22T20:24:00+09:00",
+     "by": "kyeongin.com"
+    },
     {
      "title": "내년 4월부터 강원 산업용 전기요금 9.5~13.5원 인하",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745597&ref=A",
@@ -32,12 +38,6 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=05500566645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-22T19:06:00+09:00",
      "by": "edaily.co.kr"
-    },
-    {
-     "title": "내년 4월 산업용 전기요금 지역 차등제 시행… 남부권 최대 16.4원 인하",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459585",
-     "t": "2026-12-22T19:02:00+09:00",
-     "by": "newscj.com"
     }
    ]
   },
@@ -124,11 +124,17 @@
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 21,
+   "count": 22,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "열사들 잠든 곳에… 관리비 청구서 붙인 세상 [국가 외면 ‘민주화성지...",
+     "link": "https://www.kyeongin.com/article/1777407",
+     "t": "2026-12-22T20:46:00+09:00",
+     "by": "kyeongin.com"
+    },
     {
      "title": "아파트단지 클수록 공용 관리비 부담줄어",
      "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1060870",
@@ -152,12 +158,6 @@
      "link": "https://www.fnnews.com/news/202612221508191429",
      "t": "2026-12-22T15:38:00+09:00",
      "by": "fnnews.com"
-    },
-    {
-     "title": "관리비 빼도 1년 월세만 1140만원…'서울서 못 살겠다 ㅜㅜ'",
-     "link": "https://www.hankyung.com/article/2026122255487",
-     "t": "2026-12-22T15:07:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },
@@ -570,63 +570,6 @@
    ]
   },
   {
-   "name": "침대",
-   "kind": "인테리어·가구",
-   "count": 3,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "천연 라텍스 칩 반려견 침대, 커버와 충전재 나눠 세탁",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=427767",
-     "t": "2026-12-22T14:06:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "시몬스, 쿠션감 살린 침대 프레임 '세딜' 선봬… 침실 인테리어 수요 공...",
-     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160424",
-     "t": "2026-12-22T11:50:00+09:00",
-     "by": "koreaittimes.com"
-    },
-    {
-     "title": "침대 매트리스 ‘이 방향’으로 돌려보세요… 돈이 저절로 굳는 방법입...",
-     "link": "https://www.wikitree.co.kr/articles/1183510",
-     "t": "2026-12-19T21:00:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "커튼",
-   "kind": "인테리어·가구",
-   "count": 3,
-   "angles": [
-    "방법",
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "샤워 커튼 밑단 무게추로 욕조 안쪽에 고정",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=426132",
-     "t": "2026-12-20T09:24:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "[위키 꿀팁 ] 커튼 걷고 난방기 앞 비우세요, 화재 위험 줄어요",
-     "link": "https://www.wikitree.co.kr/articles/1184689",
-     "t": "2026-12-19T22:10:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[위키 꿀팁 ] 커튼 짜지 말고 '손으로 눌러' 보세요…밑단 솔기가 안 틀어...",
-     "link": "https://www.wikitree.co.kr/articles/1184677",
-     "t": "2026-12-19T20:42:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
    "name": "할인",
    "kind": "생활비·절약",
    "count": 3,
@@ -697,6 +640,49 @@
    ]
   },
   {
+   "name": "침대",
+   "kind": "인테리어·가구",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "천연 라텍스 칩 반려견 침대, 커버와 충전재 나눠 세탁",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=427767",
+     "t": "2026-12-22T14:06:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "시몬스, 쿠션감 살린 침대 프레임 '세딜' 선봬… 침실 인테리어 수요 공...",
+     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160424",
+     "t": "2026-12-22T11:50:00+09:00",
+     "by": "koreaittimes.com"
+    }
+   ]
+  },
+  {
+   "name": "커튼",
+   "kind": "인테리어·가구",
+   "count": 2,
+   "angles": [
+    "방법",
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "샤워 커튼 밑단 무게추로 욕조 안쪽에 고정",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=426132",
+     "t": "2026-12-20T09:24:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "[위키 꿀팁 ] 커튼 걷고 난방기 앞 비우세요, 화재 위험 줄어요",
+     "link": "https://www.wikitree.co.kr/articles/1184689",
+     "t": "2026-12-19T22:10:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
    "name": "다이소",
    "kind": "주방·생활용품",
    "count": 1,
@@ -724,22 +710,6 @@
      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331006",
      "t": "2026-12-22T19:30:00+09:00",
      "by": "pointdaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "매트리스",
-   "kind": "인테리어·가구",
-   "count": 1,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "침대 매트리스 ‘이 방향’으로 돌려보세요… 돈이 저절로 굳는 방법입...",
-     "link": "https://www.wikitree.co.kr/articles/1183510",
-     "t": "2026-12-19T21:00:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -832,6 +802,20 @@
      "link": "https://www.wikitree.co.kr/articles/1183487",
      "t": "2026-12-19T21:14:00+09:00",
      "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "소파",
+   "kind": "인테리어·가구",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "새 진청 청바지, 밝은 소파에 이염될까…첫 세탁 전 확인할 점",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=427875",
+     "t": "2026-12-22T17:24:00+09:00",
+     "by": "vegannews.co.kr"
     }
    ]
   }

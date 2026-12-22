@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T20:08:46.690552+09:00",
+ "updated": "2026-12-22T21:08:45.351561+09:00",
  "topics": [
   {
    "name": "이강인",
    "kind": "축구",
-   "count": 86,
+   "count": 77,
    "angles": [
     "이적·계약",
     "경기 결과",
@@ -13,47 +13,53 @@
    ],
    "items": [
     {
-     "title": "이제는 ‘이강인 시대’…2년 연속 한국축구 최고 선수 선정",
-     "link": "https://www.khan.co.kr/article/202612222004015",
-     "t": "2026-12-22T20:04:00+09:00",
-     "by": "khan.co.kr"
+     "title": "이제 '이강인 시대'…2년 연속 '올해의 선수'",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905370&plink=ORI&cooper=NAVER",
+     "t": "2026-12-22T21:04:00+09:00",
+     "by": "sbs.co.kr"
     },
     {
-     "title": "[오피셜] 이제는 이강인의 시대! 손흥민도 못 해낸 AFC 국제선수상 2연패...",
-     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026288",
-     "t": "2026-12-22T19:27:00+09:00",
-     "by": "spotvnews.co.kr"
+     "title": "이강인, 2년 연속 韓축구 ‘최고의 별’",
+     "link": "https://www.segye.com/newsView/20261222516077?OutUrl=naver",
+     "t": "2026-12-22T21:02:00+09:00",
+     "by": "segye.com"
     },
     {
-     "title": "[KFA 어워즈] '韓 축구 미래→현재로'...이강인, 2회 연속 올해의 남자 ...",
-     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701249",
-     "t": "2026-12-22T19:15:00+09:00",
-     "by": "interfootball.co.kr"
+     "title": "'올해의 선수 2연패' 이강인의 시대…K-축구 빛낸 활약상",
+     "link": "https://news.jtbc.co.kr/article/NB12334340?influxDiv=NAVER",
+     "t": "2026-12-22T20:58:00+09:00",
+     "by": "jtbc.co.kr"
     },
     {
-     "title": "'손흥민-기성용 이어 역대 3번째' 이강인, 2년 연속 KFA 올해의 선수 선...",
-     "link": "http://www.osen.co.kr/article/G1112926153",
-     "t": "2026-12-22T19:01:00+09:00",
-     "by": "osen.co.kr"
+     "title": "이강인, 2년 연속 올해의 선수‥모레노 감독 도 '방긋'",
+     "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10002468_37004.html",
+     "t": "2026-12-22T20:41:00+09:00",
+     "by": "imnews.imbc.com"
     },
     {
-     "title": "이강인, 손흥민 ·엄지성 제치고 2년 연속 대한축구협회 '올해의 男선수...",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065606630506324",
-     "t": "2026-12-22T18:56:00+09:00",
-     "by": "swtvnews.com"
+     "title": "이강인, KFA 올해의 선수…손흥민 제치고 또 정상",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261222202521aFE",
+     "t": "2026-12-22T20:26:00+09:00",
+     "by": "yonhapnewstv.co.kr"
     }
    ]
   },
   {
    "name": "손흥민",
    "kind": "축구",
-   "count": 81,
+   "count": 76,
    "angles": [
     "경기 결과",
     "이적·계약",
     "대표팀"
    ],
    "items": [
+    {
+     "title": "이강인, KFA 올해의 선수…손흥민 제치고 또 정상",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261222202521aFE",
+     "t": "2026-12-22T20:26:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
     {
      "title": "[오피셜] 이제는 이강인의 시대! 손흥민도 못 해낸 AFC 국제선수상 2연패...",
      "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026288",
@@ -77,19 +83,13 @@
      "link": "http://www.yonhapnewstv.co.kr/news/AKR20261222183428lcx",
      "t": "2026-12-22T18:35:00+09:00",
      "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "'손흥민 있는 MLS 대신 친정 잔류' 네이마르, 산투스와 2027년까지 재계...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854301",
-     "t": "2026-12-22T17:50:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },
   {
    "name": "K리그",
    "kind": "축구",
-   "count": 48,
+   "count": 46,
    "angles": [
     "경기 결과",
     "대표팀",
@@ -132,10 +132,10 @@
   {
    "name": "김민재",
    "kind": "축구",
-   "count": 27,
+   "count": 26,
    "angles": [
-    "경기 결과",
     "이적·계약",
+    "경기 결과",
     "대표팀",
     "부상"
    ],
@@ -216,7 +216,7 @@
   {
    "name": "KBL",
    "kind": "농구",
-   "count": 15,
+   "count": 14,
    "angles": [
     "경기 결과"
    ],
@@ -298,7 +298,7 @@
   {
    "name": "엄지성",
    "kind": "축구",
-   "count": 12,
+   "count": 11,
    "angles": [
     "경기 결과",
     "이적·계약"
@@ -419,44 +419,84 @@
    ]
   },
   {
-   "name": "김하성",
-   "kind": "야구",
+   "name": "V리그",
+   "kind": "배구",
    "count": 10,
    "angles": [
-    "부상",
-    "경기 결과",
-    "이적·계약"
+    "대표팀",
+    "경기 결과"
    ],
    "items": [
     {
-     "title": "日 언론도 주목한 이정후 ·김하성·김혜성·송성문 복귀설…중남미는 빅...",
-     "link": "http://www.osen.co.kr/article/G1112926099",
-     "t": "2026-12-22T17:11:00+09:00",
+     "title": "[ V리그 ] 기업은행 최정민, 여자프로배구 올스타 투표 1위",
+     "link": "https://swtvnews.com/news/newsview.php?ncode=1065613906060167",
+     "t": "2026-12-22T21:04:00+09:00",
+     "by": "swtvnews.com"
+    },
+    {
+     "title": "'모마 26점' 도로공사, GS칼텍스 3-0 완파… V리그 선두 질주",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307192",
+     "t": "2026-12-22T21:04:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "SOOP 이즈쉬에·박수빈, V리그 올스타전 출격",
+     "link": "http://www.jndn.com/article.php?aid=1797932308445478189",
+     "t": "2026-12-22T18:42:00+09:00",
+     "by": "jndn.com"
+    },
+    {
+     "title": "팬투표 1위 최정민, 총점 1위 페이즈… V리그 올스타 40명 확정",
+     "link": "https://www.hani.co.kr/arti/sports/volleyball/1293197.html",
+     "t": "2026-12-22T18:02:00+09:00",
+     "by": "hani.co.kr"
+    },
+    {
+     "title": "V리그 올스타 명단 발표...페이즈·최정민 투표 1위-한선수·신영석 15회...",
+     "link": "https://www.mk.co.kr/article/12240605",
+     "t": "2026-12-22T17:44:00+09:00",
+     "by": "mk.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "강소휘",
+   "kind": "배구",
+   "count": 10,
+   "angles": [
+    "대표팀",
+    "경기 결과"
+   ],
+   "items": [
+    {
+     "title": "모마·강소휘 '쌍포' 명예 회복...한국도로공사, 리그 GS칼텍스전 6연패...",
+     "link": "https://isplus.com/article/view/isp202612220177",
+     "t": "2026-12-22T21:10:00+09:00",
+     "by": "isplus.com"
+    },
+    {
+     "title": "[사진]김영래 감독,'강소휘, 최고'",
+     "link": "http://www.osen.co.kr/article/G1112926314",
+     "t": "2026-12-22T20:56:00+09:00",
      "by": "osen.co.kr"
     },
     {
-     "title": "김하성· 이정후 ·김혜성·송성문 돌아온다고? 뜬소문에 놀랐나, 이례적...",
-     "link": "https://www.mydaily.co.kr/page/view/2026122211461567024",
-     "t": "2026-12-22T15:41:00+09:00",
-     "by": "mydaily.co.kr"
+     "title": "[사진]강소휘, 포효",
+     "link": "http://www.osen.co.kr/article/G1112926297",
+     "t": "2026-12-22T20:19:00+09:00",
+     "by": "osen.co.kr"
     },
     {
-     "title": "' 김하성 백업 경쟁자' 디트로이트, 멀티맨 파블로 레예스 마이너 계약…...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854079",
-     "t": "2026-12-21T23:50:00+09:00",
-     "by": "jemin.com"
+     "title": "[사진]강소휘, 'GS칼텍스 반드시 잡자'",
+     "link": "http://www.osen.co.kr/article/G1112926299",
+     "t": "2026-12-22T20:19:00+09:00",
+     "by": "osen.co.kr"
     },
     {
-     "title": "' 이정후 ·김하성 복귀 없다' 키움, MLB 직장폐쇄 임시 복귀설 일축…KBO...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854069",
-     "t": "2026-12-21T22:32:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "“(김하성· 이정후 ·김혜성·송성문 키움 스캠)같이 해준다면 좋다, 대환...",
-     "link": "https://www.mydaily.co.kr/page/view/2026122114112919562",
-     "t": "2026-12-21T22:00:00+09:00",
-     "by": "mydaily.co.kr"
+     "title": "[사진]강소휘-김세빈, 신난다",
+     "link": "http://www.osen.co.kr/article/G1112926298",
+     "t": "2026-12-22T20:19:00+09:00",
+     "by": "osen.co.kr"
     }
    ]
   },
@@ -501,9 +541,51 @@
    ]
   },
   {
+   "name": "김하성",
+   "kind": "야구",
+   "count": 9,
+   "angles": [
+    "부상",
+    "경기 결과",
+    "이적·계약"
+   ],
+   "items": [
+    {
+     "title": "日 언론도 주목한 이정후 ·김하성·김혜성·송성문 복귀설…중남미는 빅...",
+     "link": "http://www.osen.co.kr/article/G1112926099",
+     "t": "2026-12-22T17:11:00+09:00",
+     "by": "osen.co.kr"
+    },
+    {
+     "title": "' 김하성 백업 경쟁자' 디트로이트, 멀티맨 파블로 레예스 마이너 계약…...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854079",
+     "t": "2026-12-21T23:50:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "' 이정후 ·김하성 복귀 없다' 키움, MLB 직장폐쇄 임시 복귀설 일축…KBO...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854069",
+     "t": "2026-12-21T22:32:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "“(김하성· 이정후 ·김혜성·송성문 키움 스캠)같이 해준다면 좋다, 대환...",
+     "link": "https://www.mydaily.co.kr/page/view/2026122114112919562",
+     "t": "2026-12-21T22:00:00+09:00",
+     "by": "mydaily.co.kr"
+    },
+    {
+     "title": "[오피셜] 전격 공식발표, ' 김하성 동료 된다!' 디트로이트 'ML 5개 구단 ...",
+     "link": "https://www.xportsnews.com/article/2230706",
+     "t": "2026-12-21T18:59:00+09:00",
+     "by": "xportsnews.com"
+    }
+   ]
+  },
+  {
    "name": "이정후",
    "kind": "야구",
-   "count": 10,
+   "count": 9,
    "angles": [
     "부상"
    ],
@@ -521,12 +603,6 @@
      "by": "osen.co.kr"
     },
     {
-     "title": "김하성· 이정후 ·김혜성·송성문 돌아온다고? 뜬소문에 놀랐나, 이례적...",
-     "link": "https://www.mydaily.co.kr/page/view/2026122211461567024",
-     "t": "2026-12-22T15:41:00+09:00",
-     "by": "mydaily.co.kr"
-    },
-    {
      "title": "' 이정후 ·김하성 복귀 없다' 키움, MLB 직장폐쇄 임시 복귀설 일축…KBO...",
      "link": "https://www.jemin.com/news/articleView.html?idxno=854069",
      "t": "2026-12-21T22:32:00+09:00",
@@ -537,88 +613,12 @@
      "link": "https://www.news1.kr/sports/baseball/6394386",
      "t": "2026-12-21T22:04:00+09:00",
      "by": "news1.kr"
-    }
-   ]
-  },
-  {
-   "name": "KLPGA",
-   "kind": "골프",
-   "count": 9,
-   "angles": [
-    "경기 결과",
-    "이적·계약"
-   ],
-   "items": [
-    {
-     "title": "KLPGA 홍정민ㆍ서지은, 팜스프링스와 후원 계약 체결",
-     "link": "https://www.thegolftimes.co.kr/news/articleView.html?idxno=82484",
-     "t": "2026-12-22T16:36:00+09:00",
-     "by": "thegolftimes.co.kr"
     },
     {
-     "title": "KLPGA 작년 상금왕 홍정민, 3년 연속 팜스프링스 골프웨어 입고 뛴다",
-     "link": "https://www.seoul.co.kr/news/sport/golf/2026/12/22/20261222500191?wlog_tag3=naver",
-     "t": "2026-12-22T15:47:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "KLPGA TV, 2026년 유튜브·인스타 인기 콘텐츠 톱5 공개",
-     "link": "https://www.hankyung.com/article/202612225696i",
-     "t": "2026-12-22T15:42:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "팜스프링스, KLPGA 홍정민·서지은과 의류 후원 계약 연장",
-     "link": "https://www.news1.kr/sports/golf/6395342",
-     "t": "2026-12-22T15:32:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "265만 뷰 찍고 ‘실버 버튼’ 품었다… KLPGA TV 흥행 1위는 ‘타구음 ASM...",
-     "link": "https://www.kmib.co.kr/article/20261222500995",
-     "t": "2026-12-22T15:19:00+09:00",
-     "by": "kmib.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "V리그",
-   "kind": "배구",
-   "count": 9,
-   "angles": [
-    "경기 결과",
-    "대표팀"
-   ],
-   "items": [
-    {
-     "title": "SOOP 이즈쉬에·박수빈, V리그 올스타전 출격",
-     "link": "http://www.jndn.com/article.php?aid=1797932308445478189",
-     "t": "2026-12-22T18:42:00+09:00",
-     "by": "jndn.com"
-    },
-    {
-     "title": "팬투표 1위 최정민, 총점 1위 페이즈… V리그 올스타 40명 확정",
-     "link": "https://www.hani.co.kr/arti/sports/volleyball/1293197.html",
-     "t": "2026-12-22T18:02:00+09:00",
-     "by": "hani.co.kr"
-    },
-    {
-     "title": "V리그 올스타 명단 발표...페이즈·최정민 투표 1위-한선수·신영석 15회...",
-     "link": "https://www.mk.co.kr/article/12240605",
-     "t": "2026-12-22T17:44:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "[프로배구] OK저축 페이즈·IBK 최정민, V리그 올스타전 투표 남녀 1위",
-     "link": "https://www.newspim.com/news/view/20261222001086",
-     "t": "2026-12-22T17:41:00+09:00",
-     "by": "newspim.com"
-    },
-    {
-     "title": "[이슈+] V리그 달구는 아시아쿼터의 명과 암",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897264",
-     "t": "2026-12-22T15:56:00+09:00",
-     "by": "hansbiz.co.kr"
+     "title": "“(김하성· 이정후 ·김혜성·송성문 키움 스캠)같이 해준다면 좋다, 대환...",
+     "link": "https://www.mydaily.co.kr/page/view/2026122114112919562",
+     "t": "2026-12-21T22:00:00+09:00",
+     "by": "mydaily.co.kr"
     }
    ]
   },
@@ -746,6 +746,47 @@
    ]
   },
   {
+   "name": "KLPGA",
+   "kind": "골프",
+   "count": 6,
+   "angles": [
+    "경기 결과",
+    "이적·계약"
+   ],
+   "items": [
+    {
+     "title": "KLPGA 홍정민ㆍ서지은, 팜스프링스와 후원 계약 체결",
+     "link": "https://www.thegolftimes.co.kr/news/articleView.html?idxno=82484",
+     "t": "2026-12-22T16:36:00+09:00",
+     "by": "thegolftimes.co.kr"
+    },
+    {
+     "title": "KLPGA 작년 상금왕 홍정민, 3년 연속 팜스프링스 골프웨어 입고 뛴다",
+     "link": "https://www.seoul.co.kr/news/sport/golf/2026/12/22/20261222500191?wlog_tag3=naver",
+     "t": "2026-12-22T15:47:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "KLPGA 유현조, 디딤돌재단에 2000만 원 기부 \"골프 꿈나무 육성을\"",
+     "link": "https://www.hankookilbo.com/news/article/A2026122117000002128?did=NA",
+     "t": "2026-12-21T17:16:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
+     "title": "홍현지 KLPGA 85개 대회서 5.8억 벌었는데…골프존 차이나 오픈 한 번 우...",
+     "link": "https://www.golfdigest.co.kr/news/articleView.html?idxno=47109",
+     "t": "2026-12-20T21:05:00+09:00",
+     "by": "golfdigest.co.kr"
+    },
+    {
+     "title": "이번 시즌 KLPGA 투어에서 2억원 번 홍현지, 스크린 골프대회 골프존 차이...",
+     "link": "https://www.seoul.co.kr/news/sport/golf/2026/12/20/20261220500098?wlog_tag3=naver",
+     "t": "2026-12-20T18:46:00+09:00",
+     "by": "seoul.co.kr"
+    }
+   ]
+  },
+  {
    "name": "김도영",
    "kind": "야구",
    "count": 6,
@@ -782,46 +823,6 @@
      "link": "https://www.sportsseoul.com/news/read/1657768?ref=naver",
      "t": "2026-12-20T17:35:00+09:00",
      "by": "sportsseoul.com"
-    }
-   ]
-  },
-  {
-   "name": "김혜성",
-   "kind": "야구",
-   "count": 6,
-   "angles": [
-    "부상"
-   ],
-   "items": [
-    {
-     "title": "日 언론도 주목한 이정후 ·김하성·김혜성·송성문 복귀설…중남미는 빅...",
-     "link": "http://www.osen.co.kr/article/G1112926099",
-     "t": "2026-12-22T17:11:00+09:00",
-     "by": "osen.co.kr"
-    },
-    {
-     "title": "김하성· 이정후 ·김혜성·송성문 돌아온다고? 뜬소문에 놀랐나, 이례적...",
-     "link": "https://www.mydaily.co.kr/page/view/2026122211461567024",
-     "t": "2026-12-22T15:41:00+09:00",
-     "by": "mydaily.co.kr"
-    },
-    {
-     "title": "키움, 이정후 ·김혜성 등 현역 빅리거 복귀설 일축…\"검토 안 했다\"",
-     "link": "https://www.news1.kr/sports/baseball/6394386",
-     "t": "2026-12-21T22:04:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "“(김하성· 이정후 ·김혜성·송성문 키움 스캠)같이 해준다면 좋다, 대환...",
-     "link": "https://www.mydaily.co.kr/page/view/2026122114112919562",
-     "t": "2026-12-21T22:00:00+09:00",
-     "by": "mydaily.co.kr"
-    },
-    {
-     "title": "김혜성·송성문이 락아웃 기간 키움에서 뛴다고? 꿈같은 이야기지만 실...",
-     "link": "https://www.sportschosun.com/baseball/2026-12-21/202612210100122760009315",
-     "t": "2026-12-21T15:47:00+09:00",
-     "by": "sportschosun.com"
     }
    ]
   },
@@ -906,42 +907,42 @@
    ]
   },
   {
-   "name": "오현규",
-   "kind": "축구",
+   "name": "김혜성",
+   "kind": "야구",
    "count": 5,
    "angles": [
-    "이적·계약"
+    "부상"
    ],
    "items": [
     {
-     "title": "손흥민 추천도 무의미! 오현규(25, 토트넘) 韓 역대 16호 프리미어리거...",
-     "link": "https://www.sportschosun.com/football/2026-12-22/202612220100127210009559",
-     "t": "2026-12-22T16:36:00+09:00",
+     "title": "日 언론도 주목한 이정후 ·김하성·김혜성·송성문 복귀설…중남미는 빅...",
+     "link": "http://www.osen.co.kr/article/G1112926099",
+     "t": "2026-12-22T17:11:00+09:00",
+     "by": "osen.co.kr"
+    },
+    {
+     "title": "키움, 이정후 ·김혜성 등 현역 빅리거 복귀설 일축…\"검토 안 했다\"",
+     "link": "https://www.news1.kr/sports/baseball/6394386",
+     "t": "2026-12-21T22:04:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "“(김하성· 이정후 ·김혜성·송성문 키움 스캠)같이 해준다면 좋다, 대환...",
+     "link": "https://www.mydaily.co.kr/page/view/2026122114112919562",
+     "t": "2026-12-21T22:00:00+09:00",
+     "by": "mydaily.co.kr"
+    },
+    {
+     "title": "김혜성·송성문이 락아웃 기간 키움에서 뛴다고? 꿈같은 이야기지만 실...",
+     "link": "https://www.sportschosun.com/baseball/2026-12-21/202612210100122760009315",
+     "t": "2026-12-21T15:47:00+09:00",
      "by": "sportschosun.com"
     },
     {
-     "title": "\" 손흥민 적극 추천\" 오현규 날벼락, 韓 역대 16호 프리미어리거 무산되...",
-     "link": "https://www.sportschosun.com/football/2026-12-22/202612220100127360009570",
-     "t": "2026-12-22T15:35:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "토트넘 파격 결단! ' 손흥민 픽' 오현규 영입 아닌 블라호비치 검토?…바...",
-     "link": "https://www.sportschosun.com/football/2026-12-20/202612200100118060009052",
-     "t": "2026-12-20T20:15:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "\"토트넘 동료들과 마지막 저녁\"... '오현규와 맞대결 가능성' 히샬리송...",
-     "link": "https://www.starnewskorea.com/sports/2026/12/20/2026122015462630242",
-     "t": "2026-12-20T16:39:00+09:00",
-     "by": "starnewskorea.com"
-    },
-    {
-     "title": "'손흥민 이적 관여' 무시한 충격 대가 무섭다! '특급 조커' 오현규와 극...",
-     "link": "https://www.sportschosun.com/football/2026-12-20/202612200100115010008849",
-     "t": "2026-12-20T13:27:00+09:00",
-     "by": "sportschosun.com"
+     "title": "MLB 직장폐쇄→ 이정후 김하성 김혜성 송성문 전부 키움 온다면…그게 가...",
+     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025951",
+     "t": "2026-12-20T16:21:00+09:00",
+     "by": "spotvnews.co.kr"
     }
    ]
   },
@@ -986,40 +987,6 @@
    ]
   },
   {
-   "name": "강소휘",
-   "kind": "배구",
-   "count": 4,
-   "angles": [
-    "경기 결과"
-   ],
-   "items": [
-    {
-     "title": "[사진]강소휘, 서브 가자",
-     "link": "http://www.osen.co.kr/article/G1112926286",
-     "t": "2026-12-22T20:13:00+09:00",
-     "by": "osen.co.kr"
-    },
-    {
-     "title": "[사진]강소휘, 범실이야",
-     "link": "http://www.osen.co.kr/article/G1112926276",
-     "t": "2026-12-22T20:00:00+09:00",
-     "by": "osen.co.kr"
-    },
-    {
-     "title": "[사진]강소휘, 나이스 득점",
-     "link": "http://www.osen.co.kr/article/G1112926270",
-     "t": "2026-12-22T19:59:00+09:00",
-     "by": "osen.co.kr"
-    },
-    {
-     "title": "[사진]강소휘, 강타",
-     "link": "http://www.osen.co.kr/article/G1112926268",
-     "t": "2026-12-22T19:59:00+09:00",
-     "by": "osen.co.kr"
-    }
-   ]
-  },
-  {
    "name": "구자욱",
    "kind": "야구",
    "count": 4,
@@ -1050,6 +1017,40 @@
      "link": "https://www.dailian.co.kr/news/view/1729411/?sc=Naver",
      "t": "2026-12-20T14:28:00+09:00",
      "by": "dailian.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "오현규",
+   "kind": "축구",
+   "count": 4,
+   "angles": [
+    "이적·계약"
+   ],
+   "items": [
+    {
+     "title": "손흥민 추천도 무의미! 오현규(25, 토트넘) 韓 역대 16호 프리미어리거...",
+     "link": "https://www.sportschosun.com/football/2026-12-22/202612220100127210009559",
+     "t": "2026-12-22T16:36:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "토트넘 파격 결단! ' 손흥민 픽' 오현규 영입 아닌 블라호비치 검토?…바...",
+     "link": "https://www.sportschosun.com/football/2026-12-20/202612200100118060009052",
+     "t": "2026-12-20T20:15:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "\"토트넘 동료들과 마지막 저녁\"... '오현규와 맞대결 가능성' 히샬리송...",
+     "link": "https://www.starnewskorea.com/sports/2026/12/20/2026122015462630242",
+     "t": "2026-12-20T16:39:00+09:00",
+     "by": "starnewskorea.com"
+    },
+    {
+     "title": "'손흥민 이적 관여' 무시한 충격 대가 무섭다! '특급 조커' 오현규와 극...",
+     "link": "https://www.sportschosun.com/football/2026-12-20/202612200100115010008849",
+     "t": "2026-12-20T13:27:00+09:00",
+     "by": "sportschosun.com"
     }
    ]
   },

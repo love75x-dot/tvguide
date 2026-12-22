@@ -1,16 +1,16 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-22 20:08 (한국 시간)
+갱신: 2026-12-22 21:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 48건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
-- **폐암** (질환·증상, 기사 20건)
+- **폐암** (질환·증상, 기사 19건)
 - **다이어트** (운동·생활, 기사 15건) · 많이 다룬 방향: 부작용, 먹는 법
 - **유산균** (영양제, 기사 15건) · 많이 다룬 방향: 먹는 법
 - **독감** (질환·증상, 기사 14건) · 많이 다룬 방향: 에 좋은, 부작용
-- **당뇨** (질환·증상, 기사 13건)
+- **당뇨** (질환·증상, 기사 12건)
 - **김치** (식품·제철, 기사 11건)
 - **혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
 - **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
-- **감기** (질환·증상, 기사 7건)
+- **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 효능
 - **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 - **프로바이오틱스** (영양제, 기사 7건)
 - **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
@@ -18,6 +18,14 @@
 - **비염** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은
 
 ## 최근 24시간 건강 소식
+- 혈액암 이겨낸 허지웅, 흰머리 가득한 근황⋯환갑잔치서 눈물까지? (kormedi.com) https://kormedi.com/?p=2929419
+- "와인 마시면 혈당 떨어진다고?"... 연말 와인 한잔에 숨은 비밀 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71703
+- 한미약품, 당뇨병 인식 개선 위한 '블루트리 캠페인' 동참 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156182
+- 유민상, 과학자들에 간절한 영상편지 "더 좋은 비만 주사 빨리 나와주길... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1746448
+- 비만치료제 후발주자 애브비…44억달러의 승부수 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424855
+- 김용성 경기도의원, 청년 건강 권 보장 제도화 추진 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1110601
+- 식단에 딱 3개 바꿨더니…영양 10% 늘고 식비 34% 뚝, 비결은 [매일비타... (imaeil.com) https://www.imaeil.com/page/view/2026122214191802896
+- 감기 걸리자마자 비타민 C 1000㎎ 털어 넣었다면, 이미 늦었다… 효과 는 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854335
 - 진료실에서 시작된 연구…한림대의료원, 미래의료 기술로 꽃피우다 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103039
 - [원호영 박사의 건강이야기] 독감 예방을 위한 면역 강화 보약 (gnnews.co.kr) https://www.gnnews.co.kr/news/articleView.html?idxno=652155
 - " 혈당 쟀냐고 묻지 마세요"… 가족도 알아야 할 당뇨병 스트레스 신호 ... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71520
@@ -40,11 +48,3 @@
 - 심방세동 치료 전 생활습관 개선했더니…회복 빨라지고 추가 시술 절반... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633055
 - “공복에 뭘 먹었길래”… 건강 식인데, 혈당 빠르게 치솟은 이유가? (kormedi.com) https://kormedi.com/?p=2929347
 - 유방암 생존자 심혈관 질환 위험, 기존 예측치보다 2배 높아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633053
-- 수십만 원짜리 '역노화 영양 제', 알고 보니 1만원대 화장품 성분 과 같은... (fnnews.com) https://www.fnnews.com/news/202612221434478320
-- 자율수술 로봇·암 조기진단 등 보건의료 유망기술 30개 집중 육성 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122210471880150
-- 중국, 비응고인자 혈우병 치료제 3종 국가의료보험 편입…2027년 1월 1일... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46410
-- '폐암으로 가는 길' 대신 '흡연의 끝은 폐암'…담뱃갑 경고 강화 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633209
-- [시인 최원준의 음식문화 잡학사전] <89> 음식의 완성, 삼합(三合) (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0500&key=20261223.22014006802
-- 대원제약, 건강기능식품 원료 개발 추진 (biz.chosun.com) https://biz.chosun.com/science-chosun/bio/2026/12/22/3NNGMT4VJNEBRBM4SMLTXE7KV4/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 충남대병원 연구 팀, PET-CT 간 기준 수치 영향 요인 규명 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=735455
-- "혈우병 치료의 미래, 신약 개발 넘어 환자별 맞춤치료로"…미국 혈액학... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46426

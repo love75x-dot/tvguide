@@ -1,16 +1,14 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-22 20:08 (한국 시간)
+갱신: 2026-12-22 21:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 박군♥한영, 2년간 시험관 시술만 20여 차례…결국 중단 "도저히 못... (기사 27건) https://news.nate.com/view/20261221n33510
 - "임신 중 검은 피 토하고 15kg 빠져" 아내 사투에도 게임만 한 남편, ... (기사 5건) https://news.nate.com/view/20261221n34725
 - [속보] 허경환, 비연예인 연인과 결혼·혼전 임신 깜짝 발표…"결혼 준... (기사 13건) https://news.nate.com/view/20261221n19540
 - 이세돌, 드디어 양복 벗었다…헤어 스타일 변신 후 ♥아내도 '대만족' ... (기사 4건) https://news.nate.com/view/20261221n35040
 - "극성이다"·"부모 잘 만나서" 리센느 옆에 이지혜 딸?…결국 터질 게 터졌... (기사 4건) https://news.nate.com/view/20261221n30959
-- '한의사♥' 아옳이, '백화점 의류 택갈이' 논란에 결국 사과…"마음 많이 ... (기사 3건) https://news.nate.com/view/20261221n11789
 - 최예나 '어딘가 달라진 분위기' [MK포토] (기사 3건) https://news.nate.com/view/20261221n32788
 - 김진경, ♥김승규가 '우결' 보고 반했다 "스캔들 터져 포기했다 만나"[짠한... (기사 2건) https://news.nate.com/view/20261221n32508
 - 윤경호, 새벽에 올린 장문의 손편지 무슨 일?…"밤새 뒤척여" [전문] (기사 1건) https://news.nate.com/view/20261222n00551
-- 함소원, 진화와 이혼 4년째 맞아?…"주물럭 비비고 뽀뽀하고" 주말 풍... (기사 1건) https://news.nate.com/view/20261222n06901
 - '생활고 고백' 가희, 댄스학원마저 폐업…배윤정도 "진짜 고생했다" (기사 1건) https://news.nate.com/view/20261222n06562
 - '불륜설·이혼' 양홍원 "너네가 뭘 안다고 날 떠나고 XX"…팔로워 줄어들... (기사 3건) https://news.nate.com/view/20261222n13013
 - '최동석과 분쟁' 박지윤, 돈 없는 연하와 데이트 포착…"돈도 내가 다 ... (기사 1건) https://news.nate.com/view/20261222n18164
@@ -20,10 +18,28 @@
 - [포토S] 한효주, '극세사 각선미' (기사 1건) https://news.nate.com/view/20261222n19902
 - "다 제 짝이 있구나" 송혜교, 이혼 7년만 결혼식에서 '눈물'…'덜덜' ... (기사 1건) https://news.nate.com/view/20261222n23047
 - 이범학, 고액 상습체납자 명단 포함…2억5800만원 안냈다[스타이슈] (기사 1건) https://news.nate.com/view/20261222n25210
-- 20기 정숙, 2년째 '뽀뽀녀' 신분 세탁 실패…"스마트폰 없는 남자 소개 좀"... (기사 2건) https://news.nate.com/view/20261222n23250
+- 이승환, '이혼 비하' 윤서인 상대 손배소 1심 패소…모욕 인정 안돼 (기사 1건) https://news.nate.com/view/20261222n23455
+- 유진박, 제천 떡갈비집에서 지내는 근황…27만원짜리 바이올린 연주 (... (기사 1건) https://news.nate.com/view/20261222n21777
+- [단독] 차은우는 "활동 불가능" 김선호는 "정상"···판타지오 엇갈린... (기사 3건) https://news.nate.com/view/20261222n27418
 
 ## 최근 연예 기사
+- 뉴진스 민지 배우 활동 위탁 논의...결국 각자도생? (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE9fdzAtMXVzNEFDQU1QcUxqRDdZeG5TZnJMTlpOUzhGQnNfYlh5bDJ1cElUMkw5WUxxZTlhSk40TG9ZZjRDWDNyazlTdFJ0cmxReUY1WXdmVjljOHc1Z3Z2UWpxMk4tbVRfdVFES2FPZw?oc=5
+- 박유천 은퇴 번복 드라마 주연 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1QZXN3MVpoYlJURmd6Q3U1Zi11QmZFQVF0R3JKV1QxdndQVXF3THZ4cGN6ajhlMVltSEZ6c0RvVWJGaG45d3JHQXpZSXMzMGxVYTVLNHkxQlZNeEdYMnFUb0hWdndRUzAwdTRySXF6bnpEQQ?oc=5
+- 단 2회 남았는데, 시즌1 최저 시청률 못 넘어...김혜수 사라진 '두 번째 시그널', 조진웅 리스크 딛고 7회서 뒤집을까 (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE40ODBnQnpxWEY1OFNJS2xwV2JnY1lPTVR4VF9kc3Z6NEkweGRHdlBSdlFKczdsSjk4NFIxR3dlMy1waFZjdjFzMmRoZ216d0c0MzY5QWNnWDRHUkstakcwMFh3OA?oc=5
+- 차은우 연예활동 불가 판단 논란…판타지오 "향후 활동과 무관" (글로벌이코노믹) https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3ZYTEFlRE5UOGd5aG5xX0JsNldkUUNxT3A3OXpyT0RmbGlFRzNsQUU4d0lmVjdtb3N0QjdYRTVaTGFqTUFzSE80R3BPelZaSkYxSHpjU1lPakxieTNJV2Jtd056Rk55NE40MWttRDVJaGdRME9xeDlxNmR0S0NpbDlVUjh2dHl3U3hBQg?oc=5
+- 핑클, 화이트 챌린지 터졌다 15시간 만에 250만뷰 돌파 (동방일보) https://news.google.com/rss/articles/CBMic0FVX3lxTE1veDV5V1BzNnFZSHFtT1ZCYVJVUXc0SXdXNldTRG53aVdGSzVNU2l4bXRpQzRWZ3JuX2REeFc5cW0zYUIzZGFsNU94YVpaMVEtdmhhRVA4b01INExzZElyS1hwMlk1U3M4VTV4M1NUaVVCNXc?oc=5
+- 허경환 결혼·2세 발표 하루 만에…에일리·최시훈 이혼, 엇갈린 연말 희비 [엑's 이슈] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tNm80T1FtSG1hSVczWHlnZDNESDRlZGgydkVoaTVCYmlfUzdmODVQN1BlSFNiUV9CR2tXbURmbTRwbkk1VlFqUEV1Z0l1MDA1Y1ViSw?oc=5
+- 뉴진스 민지, 배우전문 매니지먼트사에 위탁...연기 활동 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxTjBJWjdSRVZSUUJkSklxOEs5RTN5bk52XzBWV2Z6dnktTk5wMkl4U0ZRelo0MHhyaldHQm84Rk9MVV9YVDRIdXpyRGdMX2xDNk9yWjVURGVJb2V6ZHJvMVJWWFIxUQ?oc=5
+- 차은우 연예 활동 불가능?…판타지오 “회계적 판단, 향후 활동과 별개” (매일경제) https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuMTZBeF9NWFotT0RJZGJZczF6aFRMdm16TUg2RWdYTUdDOUQ0Vk9EbUpmQ2x5VmZXZjlSSkFsbTV5eDl6QU5VRWZlODZSSm5kVndrdGJMR1E?oc=5
+- 전혜원, 장서희에 돌직구 "우리 엄마 죽던 날 어디 있었어요?" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hX0VXYkZlbWtjbWdNNVRkR29TNVdqR08zc19LcFpNNmxwd09GUjdKWGpuNUhNVUFTVnlsSXJ5UFZFajdiMFB1TVJfaFJNLWRmeHJPT3M3bzFxZ2p1X3dDNncwVFpPZw?oc=5
+- 전혜원, 주새벽 장학사업 비리 포착…"내 후배되고 싶어" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE50eE8yZHBycUhxUVhsYU9oVTRGQjhhNVR4UWc2cV9lbWl1S2pJNzVvUl8tQzdnMVAzT0RRU0pkMEd5cWNjNzJnYnFlYTRzSHJvbC1KMGpGVUx5cV9LTDlLOUNMSUMzUQ?oc=5
+- '고독한 미식가' 오프닝 목소리 노다 게이이치 별세…향년 83세 (머니투데이) https://news.google.com/rss/articles/CBMiaEFVX3lxTE51eV9HMnRkcmNQVGcxOGUwdWc0LXdHSnlUU3hKenRMQXp0dDBhVFRqT3hpc3YtQ0pkZElYVnNEaGIyMkZmY3ZSdmtHMlJyZzJCanhiWlMyWkRYZDlFUXI2SHN3Z3BGbnha0gFuQVVfeXFMT2E0U210VGx4TnQ5Z09UNGU2SHNTUGYxcFg1enNOWFpTb0ZQMFNtV0lDNllmNWduQkU5VEU3dC1sRk9tTjRHa2pLTTh0YVFhVUVIb1IweG5uVW5WWG9uQktsZFZ4eXVNX2tXWXZqckE?oc=5
+- 공모전 성료한 비비드, 이번엔 숏폼드라마다!···AI 영상 공모전 ‘RE:PLAY’ VOL.2.5 개최 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPWjlvWS1tYjJYTTBZdWc0OWE5NU9BSmhoTURUWVhsbk5XX3d1dkxQVm9aUDVoRDFUcHpEV0p5a0ZDNi1SdTJWMXdpcW5pX3ctd3BCTURIUGdpMUVIclHSAWNBVV95cUxPRzBocDZyVFpLZWRwb3E3RmRmdzdFLXVpbS1MaEJuUXhvSnRad2F0VW8yWlFzYnVtc3FYU0tkb2p4VWNLNUVpUW1XZzNaRFZWSjVUR1RyZkxKMXRGNFRUV1BDekU?oc=5
+- '욕망의 덫' 윤해영, 장서희 감싸는 유태웅에 이혼 통보 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjVm5FeFlROEhzVlNKNi01cUZNOC1oc2xMc3dabWdZX0xFSW5XTk9UOTRUV3lHblY3elN5ektPX1BiTGZkTnpwNjRLMWRSR0FFWURZU3UyM29WRWFnTk9FcktYY1FhZw?oc=5
+- 김호영 드라마서 못 보는 이유 “써주는 사람 없어!” 대중 픽 이미지와 선택·집중 고백 (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE11NHhWMGJxTmJCM2txVm1SeHFRVU1KLUFJdkFyQVZyYXAtcDRpV2hGUzZMM3kzNG5jWktJRTJEMkNXbTlSYkJpSzBTc1EwVFJaZ3lPVFZwbzlqaDNPc2ZlajBNbmlxQi11THRBMHdkZk5kNkVGNjJRckpmUQ?oc=5
 - 허경환 ♥열애, 공공연한 사실이었나…무당·장도연·주우재 입 모은 "결혼" [MD이슈] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFAweXFwLXBVQ1o5d0Z2M0diUzFNWTdjZVZIZFNjNWhjZGRUWUl3Ni0zVmpfUVhaaWUyN0hQT2VhalZBRmZUaHU0ZS1hTWRYU1VZWkZsSnNiTi01Q2JDOFBuZEoyLUxUdw?oc=5
+- ‘쓰리셰프’ 조리복 벗고 슈트 입은 정지선·김희은·조서형, 이번엔 매출로 붙는다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SdWZNb29fcm1pX0R5UFp4WEpxaDczS21LWTlBbkx2ckFXMEVxREJUWGJNX2Zwa0ZqUVlLenR1RHpBQTVKb09rbDdTNnlYVnFuUFRwMkdB?oc=5
+- `전역 코앞` 차은우, 연예계 복귀 어렵다?…소속사 결국 해명 "경영적 판단 아냐" [공식] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEZDEwNzJMdTYwamJHNVpuc3J6TjVxNVR2YzBkUEQ5OUFPT1l0NHFpMFg1d3dUYlBiVnU5NTVfZkhCeUJieVpENDltaVVlTXVMOG1aU1RzT0QtQWZUNHJ0d0JfSE9TQQ?oc=5
 - “선 넘지 마시죠”… 장나라, ‘굿파트너2’서 권해효와 대립 (www.diarypoint.com) https://news.google.com/rss/articles/CBMia0FVX3lxTE1aU1FxQURjWE1feVc0dGVRdV9USm9EU0F5bWR3WmxfX1FHWTV0QWFrLXlXRUJ3d1RIN2FUV3BiWlh5c25ySTM5bUtwM3o4ZllrNmJkWE5Sb0dvenY1enBXYUFqLTlENHpLbVJn?oc=5
 - “어머니도 연기했나” 허경환, 결혼 발표했다가 ‘미우새’ 하차 요구까지 (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tQlVYNHA1UnVrX19lUlVJWW5NTGtzLUJjcVdaUGNqZUtsdW9vSjVHVXlmNXJpdUkydG5GTG1JYm5UczdMek1XS1R1NGY2eVhucHl0ZEFWNWs?oc=5
 - [ET포토] MBC 새 야구 드라마 너의 그라운드 (전자신문) https://news.google.com/rss/articles/CBMiTkFVX3lxTE54MUN3X2p1TXNjZ2JYR0FLaXExbTN1SlJFYnhwQkl4bUNoQXlXQUlnaE1GZHdwa25JcUkwOVAzQTBrTE5rVnpZTGJyZFZVZw?oc=5
@@ -37,19 +53,3 @@
 - 허경환 결혼 후폭풍…미우새는 깜찍한 연기? (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE9MQUNDQnBLenl2c255bFpQMzBxSXNqWEsxQnB2aXh1YVg3ZS1JMEZLb1NPaUVtYkU1TTAxT2ZzUFljTkZQZ1hKcVMwdXhJNnBmWjlfOVlSNXd4OG5GRVVoR3ZjSHhoeWJFQUE?oc=5
 - '천천히 강렬하게'가 재밌다면, 노희경 작가의 드라마 6 (에스콰이어 코리아) https://news.google.com/rss/articles/CBMiWkFVX3lxTE05TXZTdDNaYTA4MzkyQUdnYVI1UHk0ZE5IVzFsM3AxQmlVZlJyTXcxNEVPUnZOS25vM0hxSmhBVHJzYTFienNyT0VPZnVfNWVxT0MtODRGM2ZHZw?oc=5
 - '이혼' 에일리는 '이사'·최시훈은 '폐업' [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5yMS1ZS29MRl9qUE5RUGxXS2w1RnNPZ1Z4V3ZPeFBqZUVueVU4MWxyUzJFMHU5SjloTGFyaDY0aUVXWldQUUhQWDQxRm9KVklKcXZDR0hjYmJIc2FLNnRfX0NmcWU2MlRnVDY2QXdFckZETDQ?oc=5
-- '다음 달 전역' 차은우 복귀, 소속사도 비관적 "정상적인 연예 활동 어려워"[이슈S] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFBlUDNDUWlKWEZyUDVtbnNSNTNJMHBvRXQtaVRtQ0pfZGRINjdpNnVYbFVxT3FNSUpNM28wcWh5WXVOdlllOEItczJINWpQVEtCamdEdVVORm1lNWdxaWdGREdsN3htSDJ2cC1BR0ZISVo?oc=5
-- 허경환 결혼 깜짝 발표…비연예인 예비 신부와 2세 소식까지 (글로벌이코노믹) https://news.google.com/rss/articles/CBMijAFBVV95cUxOSnFseVVDbmVKaldoTnpYOGxPcUZuNUhuOHJnQmJpNG00S2hweEM1N3NEcVZGMkE0SWZhWFdBaGZyaGxPU0p0bDRMeHZkTkNwSVlJckdYMjR0SVRnbGstVTBFVXgxVjBsN2hmQWhKdjkyd2xkUEgzenI3MnlsVlhmQUM5UnNIb2hkUG91LQ?oc=5
-- "한 잔 하실까요?" 고소현, '짠한형'서 깜짝 열애 고백..남친 응원까지[스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1BdlBVaWd6N0tLQnU4LThCcFhLOHdJOTJ3RGFCREVTV2pZSkhyc3MwOGhZbFd5bUlQZUp0SGQzSEdlM0htNUhKZHM4VERQTFlLM3Q2T1llVm1SMFhxX2NWUlhIM240b1ZzN2pXdFQxWS1nX0k?oc=5
-- 차은우, 전역 한 달 앞두고…소속사 "연예 활동 사실상 불가능" (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhRFFLOGFEN2hyZjZtMmt4Q0tvTHV2ekNIV3FGdDVvYWc1REswOUJnQjI0WndmZkFIUmRPeTc3MFJ6b2dKUm83RXdFcDhDZl8wbXl6dG8xT1haeXdPcHNUZEg3bw?oc=5
-- 조진웅은 은퇴·시청률은 고전→’시그널 2′ 김혜수, 나홀로 ‘고군분투’ 홍보 中 [MHN:피드] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE5QRDA1VHAzb1p1S2ZpVk5tYzRzZnFFc2tCNE1YcVdSNXRpMEp5MDVabEdvTWowZjY5SjJmWWx6RkE4SWxfcHFWMmxqUmtPQ3ZuUlU0SkVkaVVHT0ZuTzVmanZJWQ?oc=5
-- `130억 추징금` 차은우, 전역해도 복귀 어렵나…소속사마저 "연예 활동 사실상 불가능" (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EODA1eVMyd0FqOWdOa1FyR19uZG40MWVpcHMyUDk3UFlKVTktQ20tWjlRNDk4ZmRXYUd0Q05zX1VlbkFxS1dYT1Y0b1c4aEVubFNmSTNWWTRaOFNaQ0ZFZW5pNDM0QQ?oc=5
-- 김지원·임지연·장나라, '걸스파워' 거셌다…SBS 이끈 여주인공 [엑's 이슈] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXNnozY2tFX1piSk42RU9feEw0R3VVMXZtWEtBTnlrRFdPNk5rNnJvRXZzXzBYaUU1OExza0JzdFdpdzNfbEp5Rjk5NGlOUkFyUVRRMA?oc=5
-- 민수현·김중연, '트롯황제' 타이틀 이대로 뺏기나(2026iMGC) (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5rZ28zVlRjYll5MDZ1allfUDhlY3VVanRLNWZxa1pHMXkwN3Jpa1V5eHY2RmM2aE5sbDBhb21DQWVySFU0cVJLWndiN1M1ODBRTFJoRk40Z3NfZ0lhNktYd0lxUUJCYmVPOVN0aEU3OEwzQ212?oc=5
-- [MBC연예대상⑥] '대세 3인방' 김원훈·김민경·윤남노, '전착시'로 베스트 커플까지? (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OX2lkQllMdUwxWnhUc0ctcjBud3JKU1JjN2l6STRCTHlOMkhlTUJRWUs2R0MwaEtHcmRMY0VtMWlnR3JFbTlneGNKRlNUam1UZmpwRUhaWDZZRHpyUHM5Sg?oc=5
-- [단독]가수 임영웅, 누적 스트리밍 151억 1,800만 돌파 (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTE12bS1ueTZJR0dvY2k4SGlNWkRRMmYwdE14aTVoUGlXZ000cFNid3Q2dFlEUE5VRkR2SHRPWUVOT0ZMRFl3M3FLNEFwU3JFUlJxbVMxbmg2M1Y1ZGdKVUNieEMwc25XcFpCc01V0gFvQVVfeXFMUHhwQS1jXzRFZkFMbUI5eE9ud21ORzZNVVZKZ1FXLWliQ2ZKdC00R3Q5QzljdWpHME5oVlBuRDAwWFBXaGxkM0ttOXJ0QktnZ2R2ZHV4UEt0RExGZXZQbENaQTFNZTYyUWlndzVyLUNz?oc=5
-- [단독]가수 김호중, 누적 스트리밍 53억 1,800만 돌파 (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTFBUYUpWNTk1WkFYbUxubW5vYWRfcHk2R1V0dG1ZWjNoVlpnSzQyWU4wRWJObUhOc3ZCbHdzM2NKSXJZVEVtclUyZG5DRjBuMU9WYm1yc09MSVZQNWJ0aTE1Undjdk5sM0FKWTUw0gFvQVVfeXFMUEVvM2l4YTZKeklhc1NHMk9KeEpTNEg5b1FXcWV5dU9Zd1pzZTg1MmMwRVpaNUJXUi1LSy0zT2xCQ2E0WTRHQXVscjhjcm5nQWZ1U09vZ2ZXRjgxUU9UUmI2SWR2c1I4SWRIY3NkQ0E0?oc=5
-- 정동원, '트롯황제' 왕좌 향한 최후의 승부(2026iMGC) (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5jem1pRUdIOG1ZX3B6b2RYTk84Z3VPUW1lTktfZFdwVVJkTVVWVjliMWZhd2Z2RVB2aWZUekJLV3dPTFR1Z0JjN2k4Uk5OSkM2bVNaRkNjaUdRamFtUlhiTi1Pb1NRSU5uVUpxVzdfMzRxalBl?oc=5
-- 엔싸인·아홉, 'iMGC' 대역전극 쓸까…막판 화력 총집결 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE1OMHVIV0FmWld5SklpOF8zRWJvbmpOdFBqRXNxUjhWN0w3bW9MQ3hoci13dHlXQm5xM1JuMWp0VnJMX0pqbkk4WnNBOFVNVDJ6S0x1UkRyTHEwSklVZG1oQ2tKd0Z6eDFubUFzR3V5ZWpoUFdV?oc=5
-- 차은우, 전역 한 달 앞두고 ‘연예활동 불가’ 우려…소속사 “회계적 판단, 향후 활동과 무관” (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hcmx4ZUtKYTZjZlRhVGZjRm4zVF95V0dyd1BmbkdyTXRxaXRvYTJ4WUVjakFLTUU3bkppQXdRcVFfT1JFOVJqSGxMWTg5UnVjN1NIaVBqM2w?oc=5
-- 고소현, 결국 열애 인정…기습 질문에 ‘들통’ [MHN:픽] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EWHZEZVVHYlpXZHQzLVBRcjlyUDRpTGtiME1ZQTVfdDBQSDZ0Q3RaclJSODdmanMzbmdtV0NqNGdsdXRXV2ZOcTVYVkNveTBPclRPSTg2d1JRNzljdldjMFFhSQ?oc=5
-- “결혼 준비 중 새 생명 찾아와” 허경환 이유진 양지원, 겹경사 발표한 ★[종합] (뉴스엔) https://news.google.com/rss/articles/CBMia0FVX3lxTFBjUExiYlVjbGREUU8xV3dvMk5vNVpqMFBTTTVWd2tXWi1NY0F5UmJaTnFKRUVqOVU4V0VWZV91SHp5QzM5V00ySGpMMVh4NTVEUGZzTGpCUkpzbFhUZHVZMlg0OFNqOFpJQmRN?oc=5

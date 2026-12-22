@@ -1,23 +1,37 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-22 19:10 (한국 시간)
+갱신: 2026-12-22 20:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 50건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
+- **혈당** (질환·증상, 기사 48건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
 - **폐암** (질환·증상, 기사 20건)
+- **다이어트** (운동·생활, 기사 15건) · 많이 다룬 방향: 부작용, 먹는 법
 - **유산균** (영양제, 기사 15건) · 많이 다룬 방향: 먹는 법
-- **다이어트** (운동·생활, 기사 14건) · 많이 다룬 방향: 부작용, 먹는 법
+- **독감** (질환·증상, 기사 14건) · 많이 다룬 방향: 에 좋은, 부작용
 - **당뇨** (질환·증상, 기사 13건)
-- **독감** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용
 - **김치** (식품·제철, 기사 11건)
 - **혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
 - **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
-- **프로바이오틱스** (영양제, 기사 9건)
-- **단백질** (영양제, 기사 8건) · 많이 다룬 방향: 에 좋은, 부작용
 - **감기** (질환·증상, 기사 7건)
 - **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
+- **프로바이오틱스** (영양제, 기사 7건)
 - **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
+- **단백질** (영양제, 기사 6건) · 많이 다룬 방향: 에 좋은
 - **비염** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은
 
 ## 최근 24시간 건강 소식
+- 진료실에서 시작된 연구…한림대의료원, 미래의료 기술로 꽃피우다 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103039
+- [원호영 박사의 건강이야기] 독감 예방을 위한 면역 강화 보약 (gnnews.co.kr) https://www.gnnews.co.kr/news/articleView.html?idxno=652155
+- " 혈당 쟀냐고 묻지 마세요"… 가족도 알아야 할 당뇨병 스트레스 신호 ... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71520
+- 임신 초기 일반 혈액검사로 '전자간증' 위험 예측 가능성 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633084
+- 자율수술 로봇·치료 반응 예측 AI…정부가 꼽은 미래 의료기술 (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045718
+- 대구시, 4분기 산업안전보건위 열어…동절기 현장 위험요인 선제 점검 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=634498
+- 마라톤 풀코스 31회 완주한 정형외과 의사가 알려주는 ‘러닝 부상 예방 ... (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=427940
+- 다발성경화증 발병 비밀 풀리나…바이러스에 과민반응하는 면역세포 발... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633167
+- 서천군의회 '스마트마을·정주환경 연구 회', '스마트마을 조성을 통한 ... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=735481
+- “전립선 건강에 최악” 절대 하지 말아야 할 ‘세 가지 행동’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202804.html
+- 일반식품을 '영양제'로…온라인 식품 부당광고·불법유통 334건 적발 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551932
+- 침실 먼지 속 세균의 '반전'…男은 폐기능 좋고 女는 염증 심했다, 왜? ... (imaeil.com) https://www.imaeil.com/page/view/2026122214194996086
+- "2040년 간암 환자 55% 늘 수도" … 각국 정부에 던진 경고 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250361.html
+- '몸신의 탄생', 뱃살 겨냥 다이어트 프로젝트 공개 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3790125
 - ‘비염 예방’ 영양제·반입차단 직구식품…온라인 위반 334건 적발 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979135
 - 18세 이전 전기경련치료 경험자 90% "기억력 손상"…英 연구 진, 미성년자... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633058
 - [한 손 뉴스] 담뱃갑에 ‘흡연의 끝은 폐암’…더 섬뜩한 경고 문구 싣... (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261223.22002007427
@@ -34,17 +48,3 @@
 - 대원제약, 건강기능식품 원료 개발 추진 (biz.chosun.com) https://biz.chosun.com/science-chosun/bio/2026/12/22/3NNGMT4VJNEBRBM4SMLTXE7KV4/?utm_source=naver&utm_medium=original&utm_campaign=biz
 - 충남대병원 연구 팀, PET-CT 간 기준 수치 영향 요인 규명 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=735455
 - "혈우병 치료의 미래, 신약 개발 넘어 환자별 맞춤치료로"…미국 혈액학... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46426
-- 희귀 질환 진단부터 AI 병원까지…정부 유망기술 30개 육성 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172659&ref=naverpc
-- 충남환경 운동 연합 '경제자유구역' 지정 '반대' (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1201230
-- 부안군보건소, 전북자치도 심뇌혈관 질환 예방 관리사업 우수기관 선정 (sjbnews.com) https://sjbnews.com/news/news.php?number=896160
-- 한미약품 '블루트리 캠페인' 참여…당뇨병 바로 알리기 나서 (consumuch.com) https://www.consumuch.com/news/articleView.html?idxno=79900
-- 메스꺼움 없이 식욕 '뚝', 체지방 '쏙'…차세대 비만치료 '천연 물질' 찾... (imaeil.com) https://www.imaeil.com/page/view/2026122214194747097
-- 강원랜드, 영월의료원과 응급환자 이송·임직원 건강관리 협력 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=188104
-- 30대 건강검진 수검자 37.6% 혈압관리 필요…40대보다 높아 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095328
-- 경기도 청년 건강 검진비 지원 확대되나… 도의회, 상시사업 전환 논의 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94623
-- 난치질환 극복·의료 AI 경쟁력 확보…유망기술 30개 육성 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261222010009337
-- 치킨보다 저렴…이마트서 딱 내일까지 할인하는 '특가 식품 ' (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185450
-- 난치 질환 치료부터 AI 맞춤의료까지…정부, 유망기술 30개 키운다 (news1.kr) https://www.news1.kr/bio/welfare-medical/6395217
-- 강동경희대병원 김지윤 교수, '당뇨병·대사질환 연구 성과' 보건복지부... (sportschosun.com) https://www.sportschosun.com/life/2026-12-22/202612220100130920009819
-- 밥부터 먹었다면 혈당 은 이미 치솟았다…순서만 바꿔 37% 낮춘 실험 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854303
-- 연말 놓치기 쉬운 건강보험 스케일링… 치석 제거로 잇몸 질환 예방 해야 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633214

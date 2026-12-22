@@ -1,34 +1,34 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-22 19:10 (한국 시간)
+갱신: 2026-12-22 20:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **현대차** (언론사 36곳)
+1. **현대차** (언론사 37곳)
+   - 박민우 현대차 AVP본부 사장, '2026 자동차인' 혁신상 수상 https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250368.html
    - '2026 자동차인' 혁신상 박민우 현대차 AVP본부장…공로상 정대진 KAMA 회... https://www.ajunews.com/view/20261222152312725
    - '2026 자동차인' 산업부문 혁신상에 현대차 박민우 사장 https://www.nocutnews.co.kr/news/6625570?utm_source=naver&utm_medium=article&utm_campaign=20261222190053
-   - 車기자협회, ‘2026 자동차 인’ 혁신상에 박민우 현대차 사장 선정 https://biz.chosun.com/industry/car/2026/12/22/C63HCMSIQREPPPXJZPGSCNCLVU/?utm_source=naver&utm_medium=original&utm_campaign=biz
-2. **카고 하이루프** (언론사 16곳)
+2. **카고 하이루프** (언론사 15곳)
    - [오토 뉴스브리핑] 기아 , ‘더 기아 PV5 카고 하이루프’ 계약 개시 https://www.asiatime.co.kr/article/20261222500450
    - 기아 , 적재용량 5165ℓ 'PV5 카고 하이루프' 출시 … 4790만원 http://www.biztribune.co.kr/news/articleView.html?idxno=364884
    - 기아 , 전고↑ · 적재 용량 늘린 ‘PV5 카고 하이루프’ 계약 개시 https://www.siminilbo.co.kr/news/newsview.php?ncode=1160289036179162
 3. **자율주행** (언론사 21곳)
+   - 춘천도 ‘ 자율주행 시대’…자율버스 첫 공개 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745581&ref=A
    - [기자24시] 中 자율주행 질주, 韓은 이제 시동 https://www.mk.co.kr/article/12240530
    - 운전을 모방하는 AI에서 미래를 예측하는 AI로… 자율주행 , 월드모델과 ... https://www.aitimes.kr/news/articleView.html?idxno=43360
-   - 中지리, 韓서 'GEEHEV' 상표출원…전기·하이브리드부터 자율주행 車까지... https://www.newsis.com/view/NISX20261221_0003917251
-4. **전기차** (언론사 22곳)
+4. **박민우** (언론사 24곳)
+   - 박민우 현대차 AVP본부 사장, '2026 자동차인' 혁신상 수상 https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250368.html
+   - '2026 자동차인'에 박민우·정대진 등 4명 선정 https://www.busan.com/view/busan/view.php?code=2026122216044484796
+   - 박민우 현대차그룹 사장 "플레오스 커넥트 시작에 불과…혁신 속도 높일... https://www.hankyung.com/article/202612226347g
+5. **전기차** (언론사 21곳)
    - 전기차 취득세, 내년 최대 50만원 늘어나 https://www.sidae.com/article/2026122210341650770
    - [최기자 시승기] "평일엔 전기차, 주말엔 1,000km 여행"...127년 뷰익의 ... https://www.g-enews.com/view.php?ud=20261222172247577431a5c2dd38_1
    - 렉서스, 전기차 가격 경쟁력 강화…3년 후 잔존가치 최대 60% 보장 https://www.ajunews.com/view/20261222091044930
-5. **반도체** (언론사 21곳)
+6. **반도체** (언론사 21곳)
    - 호남권 반도체 국가산단 7월 지정…미래기술에는 4조 푼다 [2027 경제정책... https://www.fnnews.com/news/202612221808577293
    - '피지컬 AI 반도체 솔루션' 랜서세미컨덕터, 스타트업 분야 '기업대상' https://www.mt.co.kr/industry/2026/12/22/2026122217063849133
    - [2027 경제정책] 반도체·IT·조선·자동차·항공, 업종별로 무엇이 달라... https://www.inthenews.co.kr/news/article.html?no=96277
-6. **박민우** (언론사 21곳)
-   - 한국자동차기자협회, '2026 자동차인' 혁신상에 박민우·공로상에 정대... https://www.etnews.com/20261222000234
-   - 자동차기자협회 올해의 자동차인에 박민우·정대진 https://www.edaily.co.kr/News/Read?newsId=05487446645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 한국자동차기자협회, 박민우·정대진 등 ‘2026 자동차인’ 선정 https://www.metroseoul.co.kr/article/20261222500665
 
 ## 지금 화제인 차
 - **사이버트럭** 기사 19건 · 중고차 시세
-- **PV5** 기사 17건 · 출시
+- **PV5** 기사 16건 · 출시
 - **GV90** 기사 9건
 - **스포티지** 기사 8건
 - **모델 Y** 기사 7건 · 판매 1위
@@ -50,32 +50,41 @@
    - 배달 오토바이 는 아파트가 막고…비용은 플랫폼이 내라? https://daily.hankooki.com/news/articleView.html?idxno=1437636
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 46곳)
-   - [단독] 한전 해킹 에 ‘비공개 군사 자료’ 400여 건 탈취…부대 도면 포... https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745474&ref=A
-   - 롤렉스 스위스 본사 해킹 에 韓 고객 정보 도 유출 …주소·생년월일까지 https://daily.hankooki.com/news/articleView.html?idxno=1438170
-   - 글로벌 운용사도 해킹 …“韓 고객도 영향 가능성” https://biz.heraldcorp.com/article/10977678?ref=naver
-2. **개인정보 유출** (언론사 16곳)
-   - [사설] 개인정보 유출 사고 잇따르는데, 개보위는 도대체 뭐하나 https://www.dt.co.kr/article/12102032?ref=naver
-   - 코웨이 이어 '스마트카라'도 개인정보 유출…이번엔 AS 고객 정보 https://www.kpinews.kr/newsView/1065596528887228
-   - 개인정보 유출 의 약한 고리 '수탁사'…정부가 직접 점검 https://www.bloter.net/news/articleView.html?idxno=682138
-3. **반도체** (언론사 27곳)
-   - 美 대중 반도체 수출통제법 통과되자…中 AI 기업들 ‘가성비’ 승부수... https://biz.heraldcorp.com/article/10977409?ref=naver
-   - 코스피, 2.2% 내린 5,173 마감…미 반도체 규제·금리 부담 http://www.whitepaper.co.kr/news/articleView.html?idxno=269994
-   - 반도체 부터 녹색산업·첨단바이오까지…충청권 경제 파급효과는 https://www.daejonilbo.com/news/articleView.html?idxno=2322571
-4. **보안** (언론사 23곳)
-   - 에스투더블유, 마이크로소프트와 에이전틱 AI 보안 협력…금융권 사이버... https://www.aitimes.kr/news/articleView.html?idxno=43367
-   - [단독] 5300억 '독파모' 보안 지침은?…정예팀 "정부 가이드 없어" https://www.bloter.net/news/articleView.html?idxno=682139
-   - KB금융, 오픈AI 손잡고 'AI 기반 보안 ' 강화 https://www.fnnews.com/news/202612221822151459
-5. **삼성전자** (언론사 19곳)
+1. **해킹** (언론사 47곳)
+   - 글로벌 사모펀드 운용사 아디안 해킹 …한국 고객 개인정보 유출 가능성 https://www.dailysecu.com/news/articleView.html?idxno=210442
+   - [뉴스분석] ‘대 해킹 시대’ 연 AI… 방어수단 전략도 AI 뿐 https://www.kyeongin.com/article/1777382
+   - 스위스 롤렉스 본사 해킹 …한국 고객도 개인정보 유출 피해 https://www.dailysecu.com/news/articleView.html?idxno=210441
+2. **반도체** (언론사 29곳)
+   - 엔비디아부터 ASML까지…반도체 주도주 골라 담는 ETF 나왔다 https://www.pinpointnews.co.kr/news/articleView.html?idxno=516935
+   - 미 의회, 만장일치 대중 반도체 수출통제 강화…삼전닉스 영향권 http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5237721
+   - 정부, “미 ‘대중 반도체 수출 통제’ 면밀히 대응” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745504&ref=A
+3. **유출** (언론사 26곳)
+   - SPC 계열 섹타나인, 개인정보 추가 유출 확인…주민등록번호·계좌번호... https://www.dailysecu.com/news/articleView.html?idxno=210444
+   - AI 기업 업스테이지, 개발자 콘솔 이용자 개인정보 ·결제 정보 유출 https://www.dailysecu.com/news/articleView.html?idxno=210443
+   - 섹타나인, 개인정보 추가 유출 확인…주민번호·카드번호 포함 http://www.yonhapnewstv.co.kr/news/AKR20261222194519ezT
+4. **삼성전자** (언론사 19곳)
+   - 삼성전자 메모리 TAI 100%…내년 1월 OPI·3월 자사주 성과급 추가 https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221927366070504
    - 내년부터 공장 팔아도 영업이익…삼성전자·현대차 실적 비교법 바뀐다 https://sateconomy.co.kr/news/view/1065605227224670
    - 삼성전자, 협력사 가족들과 영화관 나들이 https://www.fnnews.com/news/202612221821117775
-   - 삼성전자, CES서 2027년형 사운드바 신제품 선보인다…AI 음향 제어·기... https://www.consumernews.co.kr/news/articleView.html?idxno=771161
-6. **피클** (언론사 20곳)
+5. **보안** (언론사 21곳)
+   - 대구·경북, AI 로봇에 보안 을 입히다…정보보호 산업 신성장 거점으로... https://www.etnews.com/20261221000216
+   - 에스투더블유, 마이크로소프트와 에이전틱 AI 보안 협력…금융권 사이버... https://www.aitimes.kr/news/articleView.html?idxno=43367
+   - [단독] 5300억 '독파모' 보안 지침은?…정예팀 "정부 가이드 없어" https://www.bloter.net/news/articleView.html?idxno=682139
+6. **피클** (언론사 19곳)
+   - LGU+·피클, AI 에이전트 전선 확대 http://www.00news.co.kr/news/articleView.html?idxno=109038
    - KT, 이용자 1위 피클과 손잡았다 https://biz.heraldcorp.com/article/10977122?ref=naver
    - ‘ AI 비서’ 피클 상한가…통신사는 손 내밀고, 7300만달러 투자유치 https://www.hani.co.kr/arti/economy/it/1293218.html
-   - 전화부터 식당 예약·쇼핑까지 대신하는 AI ‘피클’, 알토스벤처스 등... https://www.venturesquare.net/1139258/
 
 ## 최근 자동차·오토바이 소식
+- 박민우 현대차 AVP본부 사장, '2026 자동차인' 혁신상 수상 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250368.html
+- 국내 농업 기계화 시대 연 대동, 경영 악화 끝에 회생절차 신청 (gnnews.co.kr) https://www.gnnews.co.kr/news/articleView.html?idxno=652171
+- 발산역 인근서 화물차가 오토바이 들이받아…2명 경상 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745591&ref=A
+- '2026 자동차인'에 박민우·정대진 등 4명 선정 (busan.com) https://www.busan.com/view/busan/view.php?code=2026122216044484796
+- 춘천도 ‘ 자율주행 시대’…자율버스 첫 공개 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745581&ref=A
+- “내년 정부 경제정책, 성장·민생 동시 도모 기대…현장애로 해소해야... (dt.co.kr) https://www.dt.co.kr/article/12102055?ref=naver
+- 박민우 현대차그룹 사장 "플레오스 커넥트 시작에 불과…혁신 속도 높일... (hankyung.com) https://www.hankyung.com/article/202612226347g
+- [퇴임 인터뷰] 이철훈 대구세관장, 28년 관세행정 외길…“결국 남는 건... (tfmedia.co.kr) https://www.tfmedia.co.kr/news/article.html?no=210015
+- 자동차기자협회, 올해의 혁신상에 박민우 현대차그룹 AVP본부 사장 선정 (hankyung.com) https://www.hankyung.com/article/202612225484g
 - 한국자동차기자협회, '2026 자동차인' 혁신상에 박민우·공로상에 정대... (etnews.com) https://www.etnews.com/20261222000234
 - 자동차기자협회 올해의 자동차인에 박민우·정대진 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=05487446645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 한국자동차기자협회, 박민우·정대진 등 ‘2026 자동차인’ 선정 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261222500665
@@ -87,34 +96,25 @@
 - “산업 혁신상, 박민우 현대차그룹 사장”…‘2026 자동차인’ 4명은 (mk.co.kr) https://www.mk.co.kr/article/12239999
 - '2026 자동차인' 산업부문 혁신상에 현대차 박민우 사장 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6625570?utm_source=naver&utm_medium=article&utm_campaign=20261222190053
 - 車기자협회, ‘2026 자동차 인’ 혁신상에 박민우 현대차 사장 선정 (biz.chosun.com) https://biz.chosun.com/industry/car/2026/12/22/C63HCMSIQREPPPXJZPGSCNCLVU/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 현대차 박민우 사장, ‘2026 자동차 인’ 산업부문 혁신상 (sedaily.com) https://www.sedaily.com/article/20129840?ref=naver
-- 박민우 현대차그룹 사장, 자동차기자협회 '2026 자동차인' 혁신상 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261222182548
-- 박민우 현대차그룹 사장·정대진 자동차협회장, '2026 자동차인' 선정 (fnnews.com) https://www.fnnews.com/news/202612220959195661
-- 박민우 현대차그룹 사장·정대진 KAMA 회장, ‘2026 자동차인’ 수상 (khan.co.kr) https://www.khan.co.kr/article/202612221900001
-- 자동차 기자협회 선정 '올해의 자동차 인'에 박민우 사장, 정대진 회장 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/22/2026122214365060116
-- 車기자협회 '2026 자동차 인' 시상…산업혁신상에 박민우 현대차그룹 사... (news1.kr) https://www.news1.kr/industry/auto-industry/6395561
-- 박민우 현대차 사장, 올해의 자동차 인 혁신상 수상 (sidae.com) https://www.sidae.com/article/2026122215432996890
-- 2026 자동차인 혁신상에 현대차그룹 박민우 사장 (yna.co.kr) https://www.yna.co.kr/view/AKR20261222149400003?input=1195m
-- 박민우 사장·정대진 회장…한국자동차기자협회 '2026 자동차인' 수상 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122213515816606
 
 ## 최근 IT 소식
-- 제주 교통약자 맞춤형 전기차 충전기, 10대 중 1대만 이용 가능 (headlinejeju.co.kr) https://www.headlinejeju.co.kr/news/articleView.html?idxno=604272
-- 노태문 “모든 완제품에 AI 에이전트 적용”…위기 돌파 승부수 (sedaily.com) https://www.sedaily.com/article/20129959?ref=naver
-- 사각 패널, 원형 웨이퍼보다 칩 3배 더 얹어…삼성, 기흥에 PLP 생산라인... (sedaily.com) https://www.sedaily.com/article/20129960?ref=naver
-- 개보위, 내년 예산 1099억원⋯ 유출 예방체계 137% 증액 (inews24.com) http://www.inews24.com/view/9991026
-- 中, 美 AI칩 통제법 가결에 보복 예고… 韓에 “美 압력 단호히 대응하... (kmib.co.kr) https://www.kmib.co.kr/article/20261222501974
-- [단독] 한전 해킹 에 ‘비공개 군사 자료’ 400여 건 탈취…부대 도면 포... (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745474&ref=A
-- SK하이닉스, 미국 실리콘밸리에 AI 칩 테스트베드 구축 진행 (livebiz.today) https://www.livebiz.today/news/articleView.html?idxno=207961
-- 한국자동차기자협회, '2026 자동차인' 혁신상에 박민우·공로상에 정대... (etnews.com) https://www.etnews.com/20261222000234
-- 서울시의회 환수위, '전국 최고 높이' 관악산 대기환경측정소 현장 시찰... (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1438165
-- 롤렉스 스위스 본사 해킹 에 韓 고객 정보 도 유출 …주소·생년월일까지 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1438170
-- 자동차기자협회 올해의 자동차인에 박민우·정대진 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=05487446645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 글로벌 운용사도 해킹 …“韓 고객도 영향 가능성” (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10977678?ref=naver
-- 라이프엑스, 육아 AI '톡톡이' 출시 8개월 만에 누적 질문 70만건 돌파 (aitimes.kr) https://www.aitimes.kr/news/articleView.html?idxno=43369
-- AI 친구들과 산타가 만난 날의 화두···"AI가 AI 만드는 초현실 시대에... (hellodd.com) http://www.hellodd.com/news/articleView.html?idxno=114331
-- 美 대중 반도체 수출통제법 통과되자…中 AI 기업들 ‘가성비’ 승부수... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10977409?ref=naver
-- 끝까지 막는다…美, 자국 내 中의 AI 원격 이용도 차단 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10977475?ref=naver
-- 출시 전에도 꾸준한 담금질! 엔씨 '아스오라' 비주얼 개선 미리보기 (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229442
-- 한 곡을 17개 트랙으로 분리하는 AI …마인드로직, 음성 AI 플랫폼 '듀에... (aitimes.kr) https://www.aitimes.kr/news/articleView.html?idxno=43368
-- 증권사, 연금 유치에 운용까지···장기 고객 확보 '경쟁' (finomy.com) http://www.finomy.com/news/articleView.html?idxno=270775
-- 혈액검사로 췌장암 조기 발견…AI로 내게 맞는 치료법 찾는다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=05464486645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- “8700만원, 연봉인줄 알았더니 보너스”…30세 연봉 1억4700만원 찍은 반... (etnews.com) https://www.etnews.com/20261222000415
+- [그래픽] SK하이닉스, 미국 실리콘밸리에 테스트용 데이터센터 구축 (yna.co.kr) https://www.yna.co.kr/view/GYH20261222001400044?input=1363m
+- “HBM, 내년엔 삼전 > 닉스” (khan.co.kr) https://www.khan.co.kr/article/202612222009005
+- SPC 계열 섹타나인, 개인정보 추가 유출 확인…주민등록번호·계좌번호... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210444
+- SK하이닉스, 美 실리콘밸리에 AI 칩 테스트 베드 구축 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250367.html
+- 中 하이곤, 3000W AI 가속기 공개…엔비디아 B300 넘기엔 역부족 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=724535
+- 산업용 전기료 차등제 내년 4월 시행…대구·경북 참단산업 유치 새 기... (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=634514
+- [코인 시황] 비트코인 4만5500달러 횡보…기업들 잇단 매각에 '토큰 투기... (newspim.com) https://www.newspim.com/news/view/20261222001115
+- 대구·경북, AI 로봇에 보안 을 입히다…정보보호 산업 신성장 거점으로... (etnews.com) https://www.etnews.com/20261221000216
+- 하나증권, '하나증권V' 출시 이벤트 성료…8만9000명 참여 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=332774
+- 스마트폰·노트북, 지금이 제일 싸다?…내년에도 ‘이만큼’이나 오른다... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10977413?ref=naver
+- AI로 떼돈 벌어 ‘세계종말’ 대비…올트먼이 400억 들여 짓는 요새형 별... (mk.co.kr) https://www.mk.co.kr/article/12240682
+- 다단계 일당 검거 경찰관 등… 66명에 ‘대한민국 공무원상’ (segye.com) https://www.segye.com/newsView/20261222516371?OutUrl=naver
+- AI 기업 업스테이지, 개발자 콘솔 이용자 개인정보 ·결제 정보 유출 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210443
+- '코스피 약세'에 국고채 금리 하락...3년물 4거래일 만에 3.5% 밑으로 (betanews.net) https://www.betanews.net/article/view/beta202612220109
+- SK하이닉스 미국 실리콘밸리에 'AI 테스트베드' 구축, 고객사 칩과 조합... (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455118
+- 카드로 삼국지 전장을 지휘한다! 'KIT 군영대전', 1월 15일 첫 테스트 (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229450
+- LGU+·피클, AI 에이전트 전선 확대 (00news.co.kr) http://www.00news.co.kr/news/articleView.html?idxno=109038
+- 공무원이 만든 AI, 행정망 들어간다… 330억 'AI 정부 실험실' 설계 착수 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122217473350339
+- 섹타나인, 개인정보 추가 유출 확인…주민번호·카드번호 포함 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261222194519ezT

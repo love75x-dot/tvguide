@@ -1,14 +1,26 @@
 {
- "updated": "2026-12-22T19:10:26.985235+09:00",
+ "updated": "2026-12-22T20:08:46.690552+09:00",
  "topics": [
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 192,
+   "count": 194,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "내년 4월부터 강원 산업용 전기요금 9.5~13.5원 인하",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745597&ref=A",
+     "t": "2026-12-22T19:46:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "내년 4월부터 산업용 전기요금 최대 14.4원 인하",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745572&ref=A",
+     "t": "2026-12-22T19:37:00+09:00",
+     "by": "kbs.co.kr"
+    },
     {
      "title": "전기요금 체납한 리싸이클링타운 운영사…“사모펀드엔 9년간 이자 93억...",
      "link": "https://www.segye.com/newsView/20261222518119?OutUrl=naver",
@@ -26,29 +38,23 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3459585",
      "t": "2026-12-22T19:02:00+09:00",
      "by": "newscj.com"
-    },
-    {
-     "title": "대구·경북 산업용 전기요금 , 내년 4월부터 ㎾h당 최대 16.4원 인하 추진",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095338",
-     "t": "2026-12-22T18:36:00+09:00",
-     "by": "kyongbuk.co.kr"
-    },
-    {
-     "title": "충북 산업용 전기요금 내년 4월부터 인하",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119430",
-     "t": "2026-12-22T18:16:00+09:00",
-     "by": "ccdn.co.kr"
     }
    ]
   },
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 145,
+   "count": 146,
    "angles": [
     "추천"
    ],
    "items": [
+    {
+     "title": "박지현 팬덤의 남다른 선행…자립청년 위해 김장 김치 500㎏으로 전한 ‘...",
+     "link": "https://www.sportsseoul.com/news/read/1658211?ref=naver",
+     "t": "2026-12-22T19:37:00+09:00",
+     "by": "sportsseoul.com"
+    },
     {
      "title": "팔정회, 연말연시 맞아 어려운 이웃에 김장 김치 나눔 실천",
      "link": "https://www.newsjeju.net/news/articleView.html?idxno=430211",
@@ -72,12 +78,6 @@
      "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095336",
      "t": "2026-12-22T18:28:00+09:00",
      "by": "kyongbuk.co.kr"
-    },
-    {
-     "title": "김장 봉사로 느낀 이웃사랑, 연말을 따뜻하게 할 나눔의 현장",
-     "link": "https://www.korea.kr/news/reporterView.do?newsId=148977836&call_from=naver_news",
-     "t": "2026-12-22T18:22:00+09:00",
-     "by": "korea.kr"
     }
    ]
   },
@@ -714,6 +714,20 @@
    ]
   },
   {
+   "name": "도마",
+   "kind": "주방·생활용품",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "박희정 용인특례시의원, 시장 해외 출장비 집행 투명성 도마 위에",
+     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331006",
+     "t": "2026-12-22T19:30:00+09:00",
+     "by": "pointdaily.co.kr"
+    }
+   ]
+  },
+  {
    "name": "매트리스",
    "kind": "인테리어·가구",
    "count": 1,
@@ -818,20 +832,6 @@
      "link": "https://www.wikitree.co.kr/articles/1183487",
      "t": "2026-12-19T21:14:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "소파",
-   "kind": "인테리어·가구",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "새 진청 청바지, 밝은 소파에 이염될까…첫 세탁 전 확인할 점",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=427875",
-     "t": "2026-12-22T17:24:00+09:00",
-     "by": "vegannews.co.kr"
     }
    ]
   }

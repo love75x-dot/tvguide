@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-22 19:10 (한국 시간)
+갱신: 2026-12-22 20:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **전기요금** (생활비·절약, 기사 192건) · 많이 다룬 방향: 절약
-- **김장** (계절 살림, 기사 145건) · 많이 다룬 방향: 추천
+- **전기요금** (생활비·절약, 기사 194건) · 많이 다룬 방향: 절약
+- **김장** (계절 살림, 기사 146건) · 많이 다룬 방향: 추천
 - **난방** (계절 살림, 기사 93건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의
@@ -34,7 +34,15 @@
 - 할인행사: 블프(~2027-01-24), 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 전력 도매가격 차등제…전남광주 재생에너지 산업 변수 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797937800806594277
+- 원전지역 찔끔 혜택…변질된 차등 요금 제(종합) (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261223.22001007569
+- 빨래망 찢어졌다면 손상 부위 따라 수선해야 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=427952
+- 내년 4월부터 강원 산업용 전기요금 9.5~13.5원 인하 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745597&ref=A
+- 박지현 팬덤의 남다른 선행…자립청년 위해 김장 김치 500㎏으로 전한 ‘... (sportsseoul.com) https://www.sportsseoul.com/news/read/1658211?ref=naver
+- 내년 4월부터 산업용 전기요금 최대 14.4원 인하 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745572&ref=A
+- 박희정 용인특례시의원, 시장 해외 출장비 집행 투명성 도마 위에 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=331006
 - 전기요금 체납한 리싸이클링타운 운영사…“사모펀드엔 9년간 이자 93억... (segye.com) https://www.segye.com/newsView/20261222518119?OutUrl=naver
+- [위키꿀팁] '우산 커버'를 잘라 접어 보세요…장바구니 밑에 물자국이 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185505
 - 내년 4월부터 지방공장 전기요금 싸진다…포스코 연 416억 절감 기대 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=05500566645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 겨울 추위 녹이는 보훈 나눔… 대구보훈요양원 이불 후원 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122217530083674
 - 내년 4월 산업용 전기요금 지역 차등제 시행… 남부권 최대 16.4원 인하 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3459585
@@ -46,11 +54,3 @@
 - 팔정회, 연말연시 맞아 어려운 이웃에 김장 김치 나눔 실천 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=430211
 - 대구·경북 산업용 전기요금 , 내년 4월부터 ㎾h당 최대 16.4원 인하 추진 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095338
 - 한경라이온스클럽, 사랑의 김장 김치 300포기 나눔 봉사 실천 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=430209
-- 해남군, 농업시설 30곳 찾아 전기설비· 난방 기 안전 점검 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=188101
-- 김해시, 위기청소년 14명에 식료품 꾸러미 전달 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=188107
-- 하동군 횡천면 여성단체협의회, 김장 130상자 나눠…어르신 안부도 확인 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=188114
-- 정부, 지역서 재생에너지 직접 생산 공급…분산에너지특구 14곳 지정 (livebiz.today) https://www.livebiz.today/news/articleView.html?idxno=207958
-- 아파트단지 클수록 공용 관리비 부담줄어 (jjn.co.kr) http://www.jjn.co.kr/news/articleView.html?idxno=1060870
-- 김장 김치로 채운 어르신의 겨울, 선물로 밝힌 아이들의 크리스마스…칠... (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095336
-- 산업용 지역 요금 제 내년 4월 1일 시행 (todayenergy.kr) https://www.todayenergy.kr/news/articleView.html?idxno=307410
-- 용인특례시의회, 용인시장 공무국외 출장비 집행의 투명성 확보를 위한... (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1340004

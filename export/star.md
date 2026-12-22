@@ -1,7 +1,7 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-22 19:10 (한국 시간)
+갱신: 2026-12-22 20:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- 박군♥한영, 2년간 시험관 시술만 20여 차례…결국 중단 "도저히 못... (기사 25건) https://news.nate.com/view/20261221n33510
+- 박군♥한영, 2년간 시험관 시술만 20여 차례…결국 중단 "도저히 못... (기사 27건) https://news.nate.com/view/20261221n33510
 - "임신 중 검은 피 토하고 15kg 빠져" 아내 사투에도 게임만 한 남편, ... (기사 5건) https://news.nate.com/view/20261221n34725
 - [속보] 허경환, 비연예인 연인과 결혼·혼전 임신 깜짝 발표…"결혼 준... (기사 13건) https://news.nate.com/view/20261221n19540
 - 이세돌, 드디어 양복 벗었다…헤어 스타일 변신 후 ♥아내도 '대만족' ... (기사 4건) https://news.nate.com/view/20261221n35040
@@ -13,20 +13,30 @@
 - 함소원, 진화와 이혼 4년째 맞아?…"주물럭 비비고 뽀뽀하고" 주말 풍... (기사 1건) https://news.nate.com/view/20261222n06901
 - '생활고 고백' 가희, 댄스학원마저 폐업…배윤정도 "진짜 고생했다" (기사 1건) https://news.nate.com/view/20261222n06562
 - '불륜설·이혼' 양홍원 "너네가 뭘 안다고 날 떠나고 XX"…팔로워 줄어들... (기사 3건) https://news.nate.com/view/20261222n13013
-- 칸예 웨스트♥비앙카, 혼인 서약식도 파격…시스루 입은 신부에 맨몸 ... (기사 1건) https://news.nate.com/view/20261222n13137
 - '최동석과 분쟁' 박지윤, 돈 없는 연하와 데이트 포착…"돈도 내가 다 ... (기사 1건) https://news.nate.com/view/20261222n18164
 - '43세' 침착맨, '시체 색' 낯빛 이유 있었나…건강 이상 고백 "유해균... (기사 1건) https://news.nate.com/view/20261222n20233
 - 쌈디, 초2 조카 채채 위해 결심했다…"19금 가사, 이번 앨범까지만" (기사 1건) https://news.nate.com/view/20261222n17948
 - 넷플 제대로 일냈다…韓 1위 찍고 글로벌 톱10까지→송혜교·공유 앞세운 7... (기사 1건) https://news.nate.com/view/20261222n22133
-- 슈퍼주니어 동해 "20대 시절 대인기피증, 피부과 6개 동시에 다녔다" (기사 2건) https://news.nate.com/view/20261222n19083
 - [포토S] 한효주, '극세사 각선미' (기사 1건) https://news.nate.com/view/20261222n19902
 - "다 제 짝이 있구나" 송혜교, 이혼 7년만 결혼식에서 '눈물'…'덜덜' ... (기사 1건) https://news.nate.com/view/20261222n23047
+- 이범학, 고액 상습체납자 명단 포함…2억5800만원 안냈다[스타이슈] (기사 1건) https://news.nate.com/view/20261222n25210
+- 20기 정숙, 2년째 '뽀뽀녀' 신분 세탁 실패…"스마트폰 없는 남자 소개 좀"... (기사 2건) https://news.nate.com/view/20261222n23250
 
 ## 최근 연예 기사
+- 허경환 ♥열애, 공공연한 사실이었나…무당·장도연·주우재 입 모은 "결혼" [MD이슈] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFAweXFwLXBVQ1o5d0Z2M0diUzFNWTdjZVZIZFNjNWhjZGRUWUl3Ni0zVmpfUVhaaWUyN0hQT2VhalZBRmZUaHU0ZS1hTWRYU1VZWkZsSnNiTi01Q2JDOFBuZEoyLUxUdw?oc=5
+- “선 넘지 마시죠”… 장나라, ‘굿파트너2’서 권해효와 대립 (www.diarypoint.com) https://news.google.com/rss/articles/CBMia0FVX3lxTE1aU1FxQURjWE1feVc0dGVRdV9USm9EU0F5bWR3WmxfX1FHWTV0QWFrLXlXRUJ3d1RIN2FUV3BiWlh5c25ySTM5bUtwM3o4ZllrNmJkWE5Sb0dvenY1enBXYUFqLTlENHpLbVJn?oc=5
+- “어머니도 연기했나” 허경환, 결혼 발표했다가 ‘미우새’ 하차 요구까지 (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTE1tQlVYNHA1UnVrX19lUlVJWW5NTGtzLUJjcVdaUGNqZUtsdW9vSjVHVXlmNXJpdUkydG5GTG1JYm5UczdMek1XS1R1NGY2eVhucHl0ZEFWNWs?oc=5
+- [ET포토] MBC 새 야구 드라마 너의 그라운드 (전자신문) https://news.google.com/rss/articles/CBMiTkFVX3lxTE54MUN3X2p1TXNjZ2JYR0FLaXExbTN1SlJFYnhwQkl4bUNoQXlXQUlnaE1GZHdwa25JcUkwOVAzQTBrTE5rVnpZTGJyZFZVZw?oc=5
+- 이지혜, 딸 특혜 논란에 연예대상 무대 취소…“마음 너무 무겁다” (중앙일보) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFVkVhQ1E5NmJuVTM1SnRRWkxYZXZ4cVZ6NTVUMUZOZDBnbk03V1hjUzJNamRvMVFSWnhzN25qUHhkX1M0VkFqT05hUTNfMThzMzhjSXRn?oc=5
+- [ET포토] 너의 그라운드, '경기 장면이 많이 나오는 야구 로맨스 드라마' (전자신문) https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTUmV1TnB1ajNpMmZQYmt4MDk3X3p6eDk1SmVTdDdsa2FQTVJqOTJfZUt5RnlWR25xZjdiREJwZmp5MHpBZ3djaTF5TUNndw?oc=5
+- ‘은퇴요원+관리팀’ 천만 유튜버 허진우, 바라던 악역 현실로…불량배 우두머리 변신 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJczBsVFFPMFVtM3RadWc5S2xTbGpfS2pET0lYQVJnZGt2OG1hUWM2UkJvVnpIZUdjRTFTNnJLZUdOOEtPVS1VREFBekVoZWNsVFlUeW93?oc=5
+- 에일리 남친이 ‘일반인’이라고? ‘솔로지옥’ 최시훈인 줄 오랜 팬은 진작 알았네 (매일경제) https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Wb3RFMERudndBWjdNZjRxMGctQ1FaZkVCMmZSXzZla1pEekl2dXZOalhVTnUyc2VrREs3ZlJ6SHl4bUJ4cVc5SlFkYlZrUS1TUDhwZFdLcw?oc=5
+- 겨울 안방극장, 야구와 열애 중 (세계일보) https://news.google.com/rss/articles/CBMia0FVX3lxTFA0eDdHLURrdXUyMVFoakxmNl9WVzB1cURFR0NlVF9hWjhfcEJiNW5PUW1HU2ZqWVBGQTlSblhycGw0MmFNb1VBcHBabS1nUnBnYklNd2JuRlhoV195QVRreGpSZXVoakdfdTJn?oc=5
 - 판타지오 측 "차은우 향후 연예 활동 어렵다? 회계적 판단일 뿐 경영적 판단 아냐"[공식] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE1PdWxuT1hYU0NSWDhaMnlackN5am8yNzhqZERSWHplamxkQk4xaE5RTzgzWXg2bm1sWmJ6NTdKSFE5emx5S2ZHTUc0MkZpTnBiYTlVRl9INEprMV85U3N5c1hBZ2hZYVpyc3BYaGNrdmc?oc=5
 - [공식] 차은우, 사실상 연예 활동 불가능?..판타지오 "경영적 판단 아냐" 해명 (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9Wd2tDYzk4NVphYzF3U1l4MWtfbG1LYUVDLTNTSUttZG1weEVCVTJFd0FRUldhczZ1WlMxZ3c1SmVPY2ZONDJCNFNVYjZGWGw0bDI1T2RoQzd5c24yNi1rbFhjcmp2SE1IV05FWFRnblJrYTg?oc=5
 - 허경환 결혼 후폭풍…미우새는 깜찍한 연기? (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE9MQUNDQnBLenl2c255bFpQMzBxSXNqWEsxQnB2aXh1YVg3ZS1JMEZLb1NPaUVtYkU1TTAxT2ZzUFljTkZQZ1hKcVMwdXhJNnBmWjlfOVlSNXd4OG5GRVVoR3ZjSHhoeWJFQUE?oc=5
 - '천천히 강렬하게'가 재밌다면, 노희경 작가의 드라마 6 (에스콰이어 코리아) https://news.google.com/rss/articles/CBMiWkFVX3lxTE05TXZTdDNaYTA4MzkyQUdnYVI1UHk0ZE5IVzFsM3AxQmlVZlJyTXcxNEVPUnZOS25vM0hxSmhBVHJzYTFienNyT0VPZnVfNWVxT0MtODRGM2ZHZw?oc=5
+- '이혼' 에일리는 '이사'·최시훈은 '폐업' [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5yMS1ZS29MRl9qUE5RUGxXS2w1RnNPZ1Z4V3ZPeFBqZUVueVU4MWxyUzJFMHU5SjloTGFyaDY0aUVXWldQUUhQWDQxRm9KVklKcXZDR0hjYmJIc2FLNnRfX0NmcWU2MlRnVDY2QXdFckZETDQ?oc=5
 - '다음 달 전역' 차은우 복귀, 소속사도 비관적 "정상적인 연예 활동 어려워"[이슈S] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFBlUDNDUWlKWEZyUDVtbnNSNTNJMHBvRXQtaVRtQ0pfZGRINjdpNnVYbFVxT3FNSUpNM28wcWh5WXVOdlllOEItczJINWpQVEtCamdEdVVORm1lNWdxaWdGREdsN3htSDJ2cC1BR0ZISVo?oc=5
 - 허경환 결혼 깜짝 발표…비연예인 예비 신부와 2세 소식까지 (글로벌이코노믹) https://news.google.com/rss/articles/CBMijAFBVV95cUxOSnFseVVDbmVKaldoTnpYOGxPcUZuNUhuOHJnQmJpNG00S2hweEM1N3NEcVZGMkE0SWZhWFdBaGZyaGxPU0p0bDRMeHZkTkNwSVlJckdYMjR0SVRnbGstVTBFVXgxVjBsN2hmQWhKdjkyd2xkUEgzenI3MnlsVlhmQUM5UnNIb2hkUG91LQ?oc=5
 - "한 잔 하실까요?" 고소현, '짠한형'서 깜짝 열애 고백..남친 응원까지[스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1BdlBVaWd6N0tLQnU4LThCcFhLOHdJOTJ3RGFCREVTV2pZSkhyc3MwOGhZbFd5bUlQZUp0SGQzSEdlM0htNUhKZHM4VERQTFlLM3Q2T1llVm1SMFhxX2NWUlhIM240b1ZzN2pXdFQxWS1nX0k?oc=5
@@ -40,16 +50,6 @@
 - [단독]가수 김호중, 누적 스트리밍 53억 1,800만 돌파 (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTFBUYUpWNTk1WkFYbUxubW5vYWRfcHk2R1V0dG1ZWjNoVlpnSzQyWU4wRWJObUhOc3ZCbHdzM2NKSXJZVEVtclUyZG5DRjBuMU9WYm1yc09MSVZQNWJ0aTE1Undjdk5sM0FKWTUw0gFvQVVfeXFMUEVvM2l4YTZKeklhc1NHMk9KeEpTNEg5b1FXcWV5dU9Zd1pzZTg1MmMwRVpaNUJXUi1LSy0zT2xCQ2E0WTRHQXVscjhjcm5nQWZ1U09vZ2ZXRjgxUU9UUmI2SWR2c1I4SWRIY3NkQ0E0?oc=5
 - 정동원, '트롯황제' 왕좌 향한 최후의 승부(2026iMGC) (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5jem1pRUdIOG1ZX3B6b2RYTk84Z3VPUW1lTktfZFdwVVJkTVVWVjliMWZhd2Z2RVB2aWZUekJLV3dPTFR1Z0JjN2k4Uk5OSkM2bVNaRkNjaUdRamFtUlhiTi1Pb1NRSU5uVUpxVzdfMzRxalBl?oc=5
 - 엔싸인·아홉, 'iMGC' 대역전극 쓸까…막판 화력 총집결 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE1OMHVIV0FmWld5SklpOF8zRWJvbmpOdFBqRXNxUjhWN0w3bW9MQ3hoci13dHlXQm5xM1JuMWp0VnJMX0pqbkk4WnNBOFVNVDJ6S0x1UkRyTHEwSklVZG1oQ2tKd0Z6eDFubUFzR3V5ZWpoUFdV?oc=5
-- 차은우, 전역 한 달 남았는데 어쩌나…소속사마저 “연예활동 사실상 불가능” (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hcmx4ZUtKYTZjZlRhVGZjRm4zVF95V0dyd1BmbkdyTXRxaXRvYTJ4WUVjakFLTUU3bkppQXdRcVFfT1JFOVJqSGxMWTg5UnVjN1NIaVBqM2w?oc=5
+- 차은우, 전역 한 달 앞두고 ‘연예활동 불가’ 우려…소속사 “회계적 판단, 향후 활동과 무관” (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hcmx4ZUtKYTZjZlRhVGZjRm4zVF95V0dyd1BmbkdyTXRxaXRvYTJ4WUVjakFLTUU3bkppQXdRcVFfT1JFOVJqSGxMWTg5UnVjN1NIaVBqM2w?oc=5
 - 고소현, 결국 열애 인정…기습 질문에 ‘들통’ [MHN:픽] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EWHZEZVVHYlpXZHQzLVBRcjlyUDRpTGtiME1ZQTVfdDBQSDZ0Q3RaclJSODdmanMzbmdtV0NqNGdsdXRXV2ZOcTVYVkNveTBPclRPSTg2d1JRNzljdldjMFFhSQ?oc=5
 - “결혼 준비 중 새 생명 찾아와” 허경환 이유진 양지원, 겹경사 발표한 ★[종합] (뉴스엔) https://news.google.com/rss/articles/CBMia0FVX3lxTFBjUExiYlVjbGREUU8xV3dvMk5vNVpqMFBTTTVWd2tXWi1NY0F5UmJaTnFKRUVqOVU4V0VWZV91SHp5QzM5V00ySGpMMVh4NTVEUGZzTGpCUkpzbFhUZHVZMlg0OFNqOFpJQmRN?oc=5
-- “새신랑 기운 느껴져, 누가 있냐” 허경환 결혼 발표 한 달 전 무당 발언 관심 폭발... 성지순례도 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VWEtUcUd4UTNSVjNFTkQ0MDVPalVITG96Z1ZiaVZxOXZWT3BxNjJkTWlHZ28zd3ZMa19vRFN2U2k0VjV6bGtNM2U5M1dySTRfcWV3V3Z3?oc=5
-- “활동 사실상 불가능”…차은우 복귀 앞두고 소속사가 꺼낸 냉정한 '한마디' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE80TXlvTHIwN1I1a25DOEI4VnM3RFV6dXN6RTNUc21DSExKNHE1OGgyOVo1aEJudnZpel93cjMxbU94ckhkV3RPTklRaVFBT3NzNk81OHB3?oc=5
-- ‘결혼+혼전 임신 발표’ 허경환, 올해 여자 운 최고 맞았다…‘미우새’ 하차? (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE51N0NmbXpVQUdlWFNhNjRyMnJQQWpyZmNBOEQ2V2JwaHZLOWVKemRLNV80ZmNFTVM3UEFuRFhoanJJdFJmZlplaFQ5NUhZQ3ZvQm4tekk1OV9xd0NLbVlvcFFGbldtc0JBVk1iZFViNjNBclg3cVE5NTc2Zw?oc=5
-- 한효주·공명, 마운드 복귀 그린 ‘너의 그라운드’ (스페셜경제) https://news.google.com/rss/articles/CBMibEFVX3lxTE1xcWhtWlZ1dG16R3J3dDJ3SVFOcDdYN2RkcWtXNjlrcHFzUy00SjBfc1V6YWdZbGxaWnZ2WDkxT2dtdnc0WVVNeTM5cTBGd2EtOGo1NG42b1JTbkFWYk9SZ3VNODZUOC10dXJtOA?oc=5
-- ‘스피드퀸’ 전이경 항암 치료→빅토르 안(안현수) 韓 예능 출격 (뉴스엔) https://news.google.com/rss/articles/CBMia0FVX3lxTE9sTDE1a2szV0FSOGl2NmRTMy03bHpXTTBrXzd5allmQkJ3WVY4S2VaV0xILTk1TWtZR2k0OG5IWTFLWDRkSVVCTXdSM29JSUhlQVUyNXJqYlQ4N0h2SVNJZW15VFROcjVIWm44?oc=5
-- "이 조합, 반칙 아닌가요?" MLB 스타와 女 축구스타 3년 열애 끝 백년가약…종목과 국적 초월한 찐사랑→2세에 대한 기대감 'UP' (스포츠조선) https://news.google.com/rss/articles/CBMifkFVX3lxTE1CRlF3dVd3YjNDQ0U3dlc2eTR2d3ptU2VqXzR3TWNHY3hURmU4M1VXbERsUFFLV01mVUlQU0ZFSWt3ZTJjOGg1NUdMaTN2cnFpR3gxclhrRmM4cmFjNHRaVHlNcmxPd2F1M093RTNmWjIzdFJsUWwxM1NTWXM3Zw?oc=5
-- [피플] 공명, 김우빈에 직구 승부…야구드라마로 주말극 맞대결 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IT3NvUS1zOC1sOUhTNnllM2lnbkhFaEIxc2J2RTV0cGg2WTZJaXR4aXgwTU9nRk16VTJ5d0NOMHR5UEhnOXl2Sk1DRXVkbVdrRFlMbA?oc=5
-- 온앤오프, 1월 11일 미니 10집 ‘녹턴’ 컴백 확정…”운명을 깨뜨릴 수 있다면” (이뉴스코리아) https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5V1dmZmtRM3RxXzdieU81LXM0R1UxYUxZVUw3cXpfRUVKanhVSzFFZDZjMWRaQ19tVGZPdXJwNm1FTjloMDV0LTZlZkM1bkE?oc=5
-- 이지혜와 리씬의 '2026 SBS 연예대상' 공연이 취소되었습니다. (Vietnam.vn) https://news.google.com/rss/articles/CBMipwFBVV95cUxQMjBhQXVldHlTSmgwUmlqYVg4UldZeUJkUm94aHd2ZFBtV19jZnExS25FaDFHM0xJMmdhU1RIYVhKUjVuQi1WNFVFc2xhNW44Q3lWaFV3Ulh2VzEyengyeGFGc2dyTzNwRnloendDRUZHVWE3dEpTcXp6dEZ0aldKNmhoZktCdFJKcEVZbTZ2eDlMaXQ2MUxBdEl4VVpLNkZxV1ZwZjJxNA?oc=5
-- 팡스타엔터테인먼트, ‘무명전설’ 우승 성리와 전속계약 (한스경제) https://news.google.com/rss/articles/CBMia0FVX3lxTE5wclE4VjNRSGlMc2RESU5ZUTF5NlZBTlVPQmNndENVZVlQT0hhQkF5d0pEUGdnVVkyQ1NqQzhlUW52X19VY3pmTWVMTUJLTTNQTjFtbzVraDkyVnRudWlXTzNrYk9pNEI0dmxV0gFvQVVfeXFMUHFUWjJfc3c4M2lrT3lUTFZIMXE5NjI1aks5cnRPSnY1RUc4bXFSbTNyX0RMQjdIbV9YM0JRVlZPeUZwMGNYWkpPUHNOcE9KcXd5S081NDBCNDZVcThFMkZ0X3UwbUJJcy1pZG5Gb1BV?oc=5

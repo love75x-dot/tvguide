@@ -1,50 +1,50 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-22 10:08 (한국 시간)
+갱신: 2026-12-22 11:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 49건) · 많이 다룬 방향: 먹는 법, 부작용
+- **혈당** (질환·증상, 기사 50건) · 많이 다룬 방향: 먹는 법, 부작용
 - **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 에 좋은
-- **당뇨** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 에 좋은
-- **독감** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은
-- **고혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용
-- **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 부작용, 먹는 법, 효능
-- **치매** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은, 부작용
+- **당뇨** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은
+- **다이어트** (운동·생활, 기사 12건) · 많이 다룬 방향: 부작용, 먹는 법, 효능
+- **독감** (질환·증상, 기사 12건) · 많이 다룬 방향: 에 좋은
+- **고혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용
+- **유산균** (영양제, 기사 10건)
+- **치매** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 부작용
 - **감기** (질환·증상, 기사 7건)
 - **걷기** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능
 - **단백질** (영양제, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
-- **유산균** (영양제, 기사 6건)
-- **염증** (질환·증상, 기사 4건)
-- **콜라겐** (영양제, 기사 4건)
-- **김치** (식품·제철, 기사 3건)
-- **면역력** (질환·증상, 기사 3건) · 많이 다룬 방향: 먹는 법
+- **염증** (질환·증상, 기사 6건) · 많이 다룬 방향: 먹는 법
+- **프로바이오틱스** (영양제, 기사 6건)
+- **김치** (식품·제철, 기사 5건)
+- **비염** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은
 
 ## 최근 24시간 건강 소식
-- [최신과학뉴스] 당뇨약이 혈전까지 막는다…소타글리플로진, 혈소판 '과... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=98352
-- 한미약품, 대한당뇨병학회 '블루트리 캠페인' 참여 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309163
-- 먹는 콜라겐, 피부 노화 해법 아냐…자외선 차단제·레티노이드가 핵심 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612220160
-- 온라인 식품광고 절반 이상이 '불법·부당광고' (foodnews.co.kr) http://www.foodnews.co.kr/news/articleView.html?idxno=121519
-- 보라색·검은색 식품에 풍부한 안토시아닌…우리 몸에 어떤 변화가? (kormedi.com) https://kormedi.com/?p=2928935
-- 한미약품, '블루트리 캠페인' 동참…당뇨병 인식 개선 나서 (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=145845
-- [리얼푸드] “ 건강 선물하세요”…제스프리, 연말 먹거리 선물 제안 (realfoods.co.kr) https://www.realfoods.co.kr/article/10976860?ref=naver
-- 일반식품을 '영양제'로 둔갑…식약처, 온라인 불법 게시물 334건 적발 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=732896
-- 휴온스엔, 김치 유래 유산균 함유 'K-면역 유산균' 출시 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309162
-- 게이츠 재단과 손잡은 귀뚜라미…개도국용 '혁신형 화장실' 연구 한다 (mt.co.kr) https://www.mt.co.kr/future/2026/12/22/2026122209232225345
-- 대원제약, 체지방·혈당 관리 기능 성 원료 개발…외부 균주 기술 첫 도... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633079
-- LG생활건강, 더마 화장품 경쟁력 높인다…피지오겔 학술 자문단 출범 (economist.co.kr) https://economist.co.kr/article/view/ecn202612220005
-- 건강 검진 '정상'에 안심했나요? 30대 10명 중 4명 혈압 관리 필요 (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34361
-- 건강검진 받은 4명 중 3명 ' 관리 필요' (kmedinfo.co.kr) http://www.kmedinfo.co.kr/news/articleView.html?idxno=99684
-- 논문·특허 넘어 기술 사업화로…한림대의료원, 연구 경쟁력 강화 (dailian.co.kr) https://www.dailian.co.kr/news/view/1730322/?sc=Naver
-- 귀뚜라미그룹, 개도국 위생환경 개선 나선다…‘혁신형 화장실’ 연구 ... (theviewers.co.kr) https://theviewers.co.kr/View.aspx?No=4369227
-- 대원제약, 생명연과 체지방·혈당 프로바이오틱스 기술 이전 협약 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309158
-- 2026년 동지 팥죽, 그냥 넣으면 다 퍼진다…먹는 시간부터 새알심 만들... (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=327981
-- 일반식품 부당광고 334건 적발…직구 위해식품도 무더기 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4126386
-- [카드] 대원제약, 외부 연구기관 균주 첫 도입 "건기식 소재 개발 확대... (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=760237
-- 비아트리스 코리아, AI 기반 심혈관 질환 관리 포럼 후원 (etoday.co.kr) https://www.etoday.co.kr/news/view/2663855
-- 코에 뿌리는 우울증 치료제 첫 복제약 美 허가⋯약값 부담 줄어들까 (kormedi.com) https://kormedi.com/?p=2928978
-- 한림대의료원, '마이티 한림 4.0 비전 연구성과' 발표 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=725521
-- LG생활건강 피지오겔, 피부과학 연구 강화… 더마 경쟁력 높인다 (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=733850
-- 이너뷰티 업계, 뮤신·레티놀·PDRN 활용한 섭취형 제품 확대 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612220944001634204ead0791_12
-- 일반식품을 ‘영양제’로 둔갑⋯ 식약처, 민·관 합동점검서 위반 334건... (viva100.com) https://www.viva100.com/article/20261222500224
-- 식약처, 온라인 식품 부당광고·불법유통 334건 적발 (idsn.co.kr) https://idsn.co.kr/news/view/1065573771123698
-- 대원제약, 체지방·혈당 관리 건기식 원료 개발 나선다 (inews24.com) http://www.inews24.com/view/9990686
-- 분당서울대병원, 질환별 치료 성적 담은 '아웃컴북' 발간…올해로 9번째 (dailian.co.kr) https://www.dailian.co.kr/news/view/1730310/?sc=Naver
-- 신개념 폐 표적 mRNA 전달체, 급성 폐 손상 치료 효과 확인 (whosaeng.com) http://www.whosaeng.com/176393
+- SK바이오사이언스, '1회 주사' RSV 예방항체 RSM01 글로벌 임상 본격화 (fieldnews.kr) http://www.fieldnews.kr/news/articleView.html?idxno=34100
+- 비아트리스 코리아, 심혈관 질환 AI 활용 포럼 후원 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424813
+- 건강검진 받은 10명 중 7명이 '경계'…'혈압 관리 ' 소견 가장 많아 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612220087
+- "김치에서 찾은 면역의 힘"… 휴온스엔, 유산균 시장 차별화 공략 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289106
+- 제약업계, 덴탈케어 치약 2종 출시·건강 취약계층에 맞춤형 영양제 지... (wsobi.com) https://www.wsobi.com/news/articleView.html?idxno=400747
+- 온코크로스, 더더블유의원과 연구용역계약 체결…최대 5억원 규모 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/22/2026122211041660436
+- LG생활건강 피지오겔, 피부과 전문의와 민감성 피부·노화 원인 연구 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065575298715905
+- [인터뷰] 김법민 범부처의료기기 연구 개발사업단장 “국가 R&D, 10년은 지... (biz.chosun.com) https://biz.chosun.com/science-chosun/medicine-health/2026/12/22/5MRTACAGUVDSXFGUI7YR6OSHHY/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- 심혈관 고위험 젊은 성인, 스타틴 복용 시 첫 심혈관 사건 위험 낮아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633028
+- 경산시, 모바일 건강관리 대상자 200명 모집 (kbmaeil.com) https://www.kbmaeil.com/article/20261222500240
+- 침실 세균 다양성 높을수록 남성 폐 기능 향상…여성은 기도 염증 증가 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633025
+- 셀트리온, 세계 최초 4중 작용 비만치료제 개발 속도…내년 1월 FDA 임상... (kizmom.com) https://www.kizmom.com/news/articleView.html?idxno=114824
+- "AI·IoT로 어르신 건강 챙긴다" 서해구보건소, 전국 우수기관 영예 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185270
+- 휴온스엔, 김치 유래 유산균 담은 'K-면역 유산균' 선봬 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=145098
+- " 식품 으로 비염 예방?"…식약처, 온라인 부당광고·불법유통 334건 적발 (widedaily.com) https://www.widedaily.com/news/articleView.html?idxno=306756
+- 편평사마귀ㆍ쥐젖ㆍ비립종, 발생 원인과 치료 방법은? (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=145857
+- 한미약품, 본사에 '블루트리' 설치...사내 당뇨병 인식 캠페인 가동 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=145095
+- 염증 완화에 특히 좋다… 겨울에 챙겨 먹으면 좋은 '뜻밖의 음식 ' (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185284
+- 식욕 낮추는 GLP-1, 과음도 줄일까?⋯美, 알코올 사용 장애 ‘혁신치료... (kormedi.com) https://kormedi.com/?p=2929088
+- 동지의 지혜 ‘팥죽’…겨울철 혈관·대사 건강 챙기는 한 그릇 (etoday.co.kr) https://www.etoday.co.kr/news/view/2663929
+- 한미약품, 당뇨 인식개선 '블루트리 캠페인' 동참 (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=103488
+- “내돈내산인 줄 알았지?”…식약처가 싹 잡아낸 비염 치료제 ‘체험기... (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/22/20261222500071?wlog_tag3=naver
+- 양구군 건강문화 경쟁력 전국 1위 쾌거…환경안전 부문도 3위 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261222500233
+- GC녹십자, 혈액제제·희귀질환 치료제로 신흥시장 공략 (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=733865
+- 한미약품, 당뇨병 인식 높이는 '블루트리 캠페인' 동참 (nextdaily.co.kr) https://www.nextdaily.co.kr/news/articleView.html?idxno=256271
+- 복지부·건강증진개발원, '16차 미래 건강전략 포럼' 개최 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7200024
+- '몸신의 탄생' 복부지방 다이어트 프로젝트 공개 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16306775
+- 대구시 서구, 돔구장 유치 서명 운동 총력...구청·동 행정복지센터에 서... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3789477
+- 김치속 유산균이 면역·장 건강 동시에 챙긴다…휴온스엔, 'K-면역 유산... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=98488
+- 피지오겔, 피부과 전문의와 민감성 피부 연구 강화…학술 자문단 출범 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=142835

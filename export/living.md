@@ -1,55 +1,55 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-22 10:08 (한국 시간)
+갱신: 2026-12-22 11:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 120건) · 많이 다룬 방향: 추천
-- **전기요금** (생활비·절약, 기사 115건) · 많이 다룬 방향: 절약
-- **난방** (계절 살림, 기사 63건) · 많이 다룬 방향: 절약
+- **김장** (계절 살림, 기사 125건) · 많이 다룬 방향: 추천
+- **전기요금** (생활비·절약, 기사 119건) · 많이 다룬 방향: 절약
+- **난방** (계절 살림, 기사 68건) · 많이 다룬 방향: 절약
+- **관리비** (생활비·절약, 기사 11건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 11건) · 많이 다룬 방향: 주의
 - **곰팡이** (청소·세탁, 기사 8건) · 많이 다룬 방향: 방법
-- **관리비** (생활비·절약, 기사 7건)
-- **인테리어** (인테리어·가구, 기사 6건) · 많이 다룬 방향: 추천
+- **인테리어** (인테리어·가구, 기사 8건) · 많이 다룬 방향: 추천
 - **트리** (인테리어·가구, 기사 6건)
-- **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 방법
+- **생활비** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약, 추천, 방법
+- **난방비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 추천
 - **가습기** (계절 살림, 기사 3건)
-- **난방비** (생활비·절약, 기사 3건) · 많이 다룬 방향: 절약, 추천
 - **단열** (계절 살림, 기사 3건) · 많이 다룬 방향: 절약
+- **수납** (정리·수납, 기사 3건)
 - **정리** (정리·수납, 기사 3건)
 - **커튼** (인테리어·가구, 기사 3건) · 많이 다룬 방향: 방법, 주의
-- **건조기** (청소·세탁, 기사 2건) · 많이 다룬 방향: 방법
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
-- **여행상품** (여가·생활편의) 클릭 ▲300% · 블로그 후기 4863044
-- **수납장** (가구·인테리어) 클릭 ▲53% · 블로그 후기 1557570
-- **닭가슴살** (식품) 클릭 ▲49% · 블로그 후기 1831061
-- **앰플** (화장품·미용) 클릭 ▲111% · 블로그 후기 1647300
-- **핸드크림** (화장품·미용) 클릭 ▲35% · 블로그 후기 1374899
-- **렌터카** (여가·생활편의) 클릭 ▲208% · 블로그 후기 829375
-- **립밤** (화장품·미용) 클릭 ▲41% · 블로그 후기 559602
-- **견과류** (식품) 클릭 ▲40% · 블로그 후기 1608418
-- **경량패딩** (패션의류) 클릭 ▲28% · 블로그 후기 294389
-- **텐트** (스포츠·레저) 클릭 ▲74% · 블로그 후기 1688043
+- **휴지** (생활·건강) 클릭 ▲50% · 블로그 후기 1858907
+- **꽃배달** (여가·생활편의) 클릭 ▲26% · 블로그 후기 342491
+- **젖병** (출산·육아) 클릭 ▲85% · 블로그 후기 707390
+- **물티슈** (출산·육아) 클릭 ▲23% · 블로그 후기 2565307
+- **암막커튼** (가구·인테리어) 클릭 ▲27% · 블로그 후기 663484
+- **핸드크림** (화장품·미용) 클릭 ▲18% · 블로그 후기 1374105
+- **마스크** (생활·건강) 클릭 ▲21% · 블로그 후기 3802783
+- **등산화** (스포츠·레저) 클릭 ▲18% · 블로그 후기 733293
+- **세제** (생활·건강) 클릭 ▲77% · 블로그 후기 2950727
+- **닭가슴살** (식품) 클릭 ▲19% · 블로그 후기 1831326
 
 ## 대형마트소식
 - 할인행사: 블프(~2027-01-24), 넾다세일, 십일절
 
 ## 최근 리빙 소식
-- " 난방 줄이지 않고 건물에너지 비용 낮추려면 이렇게 하세요" (kmecnews.co.kr) https://www.kmecnews.co.kr/news/articleView.html?idxno=53378
-- 그때는 맞고 지금은 틀리다, 10년 전 숫자로 싸우는 한국의 에너지 논쟁... (slownews.kr) https://slownews.kr/171548
-- 성동구 왕십리제2동 지역사회보장협의체, '사랑의 김장 나눔' 열어 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3789285
-- 겨울 집순이·집돌이 취향 저격... 시몬스, 쿠션형 프레임 '세딜' 출시 (insight.co.kr) https://www.insight.co.kr/news/587033
-- AIA생명, 에너지 취약계층 겨울나기 지원… 임직원 봉사활동 공로로 서... (ilyoseoul.co.kr) https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526836
-- 시몬스, 침실 가구도 '쿠션 경쟁'…신제품 프레임 '세딜' 선봬 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574372917669
-- LX하우시스, 논현 플래그십서 연말 인테리어 체험 행사 (news1.kr) https://www.news1.kr/industry/general-industry/6394739
-- 횡성군, 한파 취약 어르신 1천여명에 방한용품 지원 (yna.co.kr) https://www.yna.co.kr/view/AKR20261222045800062?input=1195m
-- 희귀질환 환자 치료· 관리비 로 가계수입의 22.3% 지출 (datasom.co.kr) https://www.datasom.co.kr/news/articleView.html?idxno=211378
-- LX하우시스, 'LX Z:IN 플래그십' 인기...연말 인테리어 층 공략 (newspim.com) https://www.newspim.com/news/view/20261222000283
-- 한국지역 난방 공사, 2027년 취약계층 난방 비 지원 이어간다 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=145066
-- 코치도어 열고 시트 돌리니 집무실…국산 럭셔리 SUV 정점 ‘GV90 네오룬... (etoday.co.kr) https://www.etoday.co.kr/news/view/2663565
-- AIA생명, '서울에너지플러스' 나눔 동참…3500만원 기부·감사패 수상 (ftoday.co.kr) http://www.ftoday.co.kr/news/articleView.html?idxno=372598
-- 취약계층 난방 비 지원금 한달 더 빨리 푼다…한국지역 난방 공사, 내년에... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=98464
-- 겨울철 화재 연평균 1만885건·사망 110명…노후주택·산업시설 집중 관... (idsn.co.kr) https://idsn.co.kr/news/view/1065572388668844
-- 한샘, 거실 서재 겨냥한 '샘키즈 레이어드' 출시···성장 따라 수납 확... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=163124
-- LX하우시스, 논현동 전시장서 연말 행사… 인테리어 체험부터 견적까지 (newsquest.co.kr) https://www.newsquest.co.kr/news/articleView.html?idxno=307564
-- 인테리어 전시장도 연말 마케팅 경쟁…LX하우시스, 체험형 공간으로 승... (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065572483260109
-- 쪽방 난방 기부터 시장 소화장치까지…부산시, 동절기 화재 점검 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=157900
-- 한강뷰 말고 여의도뷰 집 자랑…사계절 변화 만끽한다 (atstar1.com) http://www.atstar1.com/news/articleView.html?idxno=6042211
+- 울주 중부청소년수련관, 청소년 참여페스타 '2026 JB AWARDS' 개최 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075875
+- [이슈체크] 값싼 전기 기대했던 포항의 좌절…지역별 전기요금 제 '무산... (idaegu.com) https://www.idaegu.com/news/articleView.html?idxno=667872
+- 한샘, 아이 성장에 맞춰 확장하는 모듈형 수납 '샘키즈 레이어드' 출시 (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3174651
+- LX하우시스, 크리스마스·연말 맞아 인테리어 체험 행사 운영 (sisafocus.co.kr) http://www.sisafocus.co.kr/news/articleView.html?idxno=369348
+- 산후조리원 '깜깜이 요금·예약금 먹튀' 막는다…복지부·공정위, 불공정... (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103632
+- 울산수호로타리클럽, 시각장애인 겨울나기 위한 김장 김치 나눔 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075867
+- 남지여중, 직접 재배한 배추로 김장 김치 담가 이웃사랑 실천 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122210541820858
+- 김해 여성의용소방북부지역대, 김장 김치 70박스 기탁…따뜻한 이웃사랑 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2507200
+- 경비·청소비는 작은 단지가 더 냈다…난방비는 대단지가 비싸 (mk.co.kr) https://www.mk.co.kr/article/12240105
+- 중산층도 공공임대 입주…월소득 1300만원 4인 가구까지 문턱 낮춘다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516670
+- 면세등유 1월보다 약 20% 올라…농진청, 온실 난방 비 절감법 제시 (dailian.co.kr) https://www.dailian.co.kr/news/view/1730283/?sc=Naver
+- 대구교통공사, 직원 기금 300만 원 들여 김장 152박스 나눔 (pennmike.com) https://www.pennmike.com/news/articleView.html?idxno=134984
+- [위클리오늘] 내년 1분기 전기요금 동결…한전 부채 209조원, 전력산업... (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=806471
+- 민주당 기후행동의원모임 ‘비상’, 에너지 전환 현장 점검 (naeil.com) https://www.naeil.com/news/read/613314?ref=naver
+- 강릉교회, 초당동 취약가구에 난방 비 200만 원 지원 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6625411?utm_source=naver&utm_medium=article&utm_campaign=20261222105949
+- 오가닉티코스메틱, 인도네시아서 70억 규모 신발 추가 수주… 생활용품 ... (widedaily.com) https://www.widedaily.com/news/articleView.html?idxno=306755
+- 아산시, 연말 지역 기업 3곳서 생활 용품 ·밀가루·목도리 후원 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=521044
+- 영원폐업, 603곳 폐업 철거 기록 집계… 음식점·카페 52.1% 차지 (gosiweek.com) https://www.gosiweek.com/article/1065577838503324
+- 고물가에 생활비 할인카드 '인기'…맞춤형 혜택도 주목 (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=760263
+- 한난, 취약계층 난방 비 지원 내년에도 이어간다 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1110526

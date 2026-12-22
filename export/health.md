@@ -1,15 +1,15 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-23 02:08 (한국 시간)
+갱신: 2026-12-23 03:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 46건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
-- **폐암** (질환·증상, 기사 19건)
+- **폐암** (질환·증상, 기사 20건)
 - **다이어트** (운동·생활, 기사 15건) · 많이 다룬 방향: 부작용, 먹는 법
 - **독감** (질환·증상, 기사 14건) · 많이 다룬 방향: 에 좋은, 부작용
-- **유산균** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법
+- **유산균** (영양제, 기사 14건) · 많이 다룬 방향: 먹는 법
 - **당뇨** (질환·증상, 기사 12건)
-- **혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
+- **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 에 좋은
+- **김치** (식품·제철, 기사 11건)
 - **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
-- **김치** (식품·제철, 기사 10건)
 - **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 효능
 - **프로바이오틱스** (영양제, 기사 7건)
 - **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
@@ -18,6 +18,11 @@
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- 휴온스엔, 김치 유래 유산균 담은 'K-면역 유산균' 적용한 건강기능식품 ... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217160
+- [메디컬 live] 30대 혈압 경계 비율 37.6%…젊다고 안심할 수 없다 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217159
+- “인생에서 가장 후회하는 일” 당뇨병 방치했던 30대 여성, 결국 ‘심... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202305.html
+- "흡연의 끝은 폐암" 담뱃갑 건강경고 강화해 새로 적용 (kbsm.net) https://www.kbsm.net/news/view.php?idx=547158
+- 매일 콜라겐 마셨는데 주름은 그대로? 23개 연구가 뒤집은 '후원'의 비밀 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854381
 - 산업재해 예방 , 근본 원인부터 살핀다 (fsnews.co.kr) http://www.fsnews.co.kr/news/articleView.html?idxno=63021
 - “2주 만에 3.5kg 빠졌다”… 김해준이 실천한 ‘의외의 다이어트 비법... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202279.html
 - 오렌지카운티 정신건강 상담전화, 24시간에서 12시간으로 줄었다 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513405
@@ -43,8 +48,3 @@
 - [원호영 박사의 건강이야기] 독감 예방을 위한 면역 강화 보약 (gnnews.co.kr) https://www.gnnews.co.kr/news/articleView.html?idxno=652155
 - " 혈당 쟀냐고 묻지 마세요"… 가족도 알아야 할 당뇨병 스트레스 신호 ... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71520
 - 임신 초기 일반 혈액검사로 '전자간증' 위험 예측 가능성 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633084
-- 자율수술 로봇·치료 반응 예측 AI…정부가 꼽은 미래 의료기술 (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045718
-- 대구시, 4분기 산업안전보건위 열어…동절기 현장 위험요인 선제 점검 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=634498
-- 마라톤 풀코스 31회 완주한 정형외과 의사가 알려주는 ‘러닝 부상 예방 ... (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=427940
-- 다발성경화증 발병 비밀 풀리나…바이러스에 과민반응하는 면역세포 발... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633167
-- 서천군의회 '스마트마을·정주환경 연구 회', '스마트마을 조성을 통한 ... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=735481

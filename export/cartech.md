@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-23 02:08 (한국 시간)
+갱신: 2026-12-23 03:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차** (언론사 41곳)
    - ‘메이드 인 유럽’ 지위 빼앗길라… 현대차 비상등 https://www.joongang.co.kr/article/25490019
@@ -54,10 +54,10 @@
    - 전 세계 해킹 공포‥"현금 챙겨라" 대재앙 오나? https://imnews.imbc.com/replay/2026/nw2500/article/10002486_36989.html
    - 외국어 학습 플랫폼 '마이풀' 해킹 …회원 개인정보 ·비밀번호·로그인 ... https://www.dailysecu.com/news/articleView.html?idxno=210447
    - 5만원→34만원대… AI 해킹 공포에 몸값 '껑충'[종목e슈] https://www.edaily.co.kr/News/Read?newsId=01082406645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-2. **반도체** (언론사 28곳)
+2. **반도체** (언론사 27곳)
+   - [사설] 美, 중국 봉쇄 '칩 3법' 의결…K 반도체 에 불똥 최소화해야 https://www.hankyung.com/article/2026122261671
    - 박인성 의원, 반도체 기술보호 촉구…협력업체 보안 도 과제 https://www.newsfreezone.co.kr/news/articleView.html?idxno=725696
    - ' 반도체 수출통제법' 악재?‥삼전닉스 급락 https://imnews.imbc.com/replay/2026/nw2500/article/10002483_36989.html
-   - 삼성전자, 딥엑스와 AI 반도체 협력…파운드리 생태계 확대 http://www.kjdaily.com/article.php?aid=1797953313696085276
 3. **보안** (언론사 25곳)
    - 박인성 의원, 반도체 기술보호 촉구…협력업체 보안 도 과제 https://www.newsfreezone.co.kr/news/articleView.html?idxno=725696
    - KB금융·오픈AI, AI 전환· 보안 강화 협력 https://www.kmib.co.kr/article/20261222502022
@@ -76,6 +76,9 @@
    - SK하이닉스, 美 실리콘밸리에 AI 테스트베드 구축…차세대 메모리 검증 https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612222050344940506
 
 ## 최근 자동차·오토바이 소식
+- GM 온스타 제미나이 비서, 구독료는 없지만 통신 끊기면 클라우드 기능... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185560
+- 테슬라 EU 판매 141% 급증…영국·EFTA 시장은 9% 감소 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122221411786739a1f309431_1
+- 미, 중국산 자동차 2042년까지 금지…소비자 반발 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513474
 - 테슬라 11월 유럽 등록 70.7% 급증했지만…EU 밖 시장은 오히려 줄었다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185554
 - "빨간색 SUV 뒤에 주차해 줘"… 보쉬·MS, CES 2027서 'AI 정의 차량' 시연 (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93376
 - "차 안에서 허리 펴고 일한다"… 4790만원 ' 기아 PV5 카고 하이루프' 계... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93373
@@ -93,11 +96,15 @@
 - [글로벌 특징주] 유럽 車 판매 10개월 연속 증가…中 업체 점유율 14% 육... (newspim.com) https://www.newspim.com/news/view/20261223000005
 - [한병화의 마켓 나우] 2027년 배터리 투자, 상처 넘어 희망을 본다 (joongang.co.kr) https://www.joongang.co.kr/article/25489991
 - 현대차 사내 물류타워 외벽에 880㎡ 규모 미디어아트 점등 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075951
-- 조선 '호실적' 자동차 '고전'…울산 양대 주력산업 희비교차 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075964
-- [르포] 비켜 가고, 멈춰 서고⋯춘천 최초 자율주행버스 타보니 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261222501879
-- [The초점] 포스트 ITS 강릉, ‘유산’을 ‘실질적 부(富)’로 바꾸는 실... (kwnews.co.kr) https://www.kwnews.co.kr/article/20261221500429
 
 ## 최근 IT 소식
+- 2026 스포츠 10대뉴스…1위 '축구 월드컵 조별리그 탈락' (kbsm.net) https://www.kbsm.net/news/view.php?idx=547192
+- GM 온스타 제미나이 비서, 구독료는 없지만 통신 끊기면 클라우드 기능... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185560
+- TV 자막, 리모컨으로 끄는 폐쇄자막과 개방자막 차이 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=428171
+- 비트코인 개발자들, 양자컴 이어 AI 암호 위협 대비 (khgames.co.kr) https://www.khgames.co.kr/news/articleView.html?idxno=311629
+- 흥행 실패해도 게임 제작비 10% 공제… 출시 무산 땐 제외 (kmib.co.kr) https://www.kmib.co.kr/article/20261222502026
+- [데스크 칼럼] 통신사 전철 밟는 네카오 (hankyung.com) https://www.hankyung.com/article/2026122261371
+- [사설] 美, 중국 봉쇄 '칩 3법' 의결…K 반도체 에 불똥 최소화해야 (hankyung.com) https://www.hankyung.com/article/2026122261671
 - 박인성 의원, 반도체 기술보호 촉구…협력업체 보안 도 과제 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=725696
 - 전 세계 해킹 공포‥"현금 챙겨라" 대재앙 오나? (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nw2500/article/10002486_36989.html
 - 외국어 학습 플랫폼 '마이풀' 해킹 …회원 개인정보 ·비밀번호·로그인 ... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210447
@@ -111,10 +118,3 @@
 - 요리하려는데 식재료가 반격한다! 4인 협동 게임 '헌트 미 어 밀' 공개 (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229472
 - 단일종목 레버리지 7개월 만에 퇴출 위기…거래대금 98% 급감 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797953585696100276
 - 앤스로픽 ‘클로드 오퍼스 5.6’… 성능 높이고 가격 유지 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/23/XSR2JMDN4ZGUJLC6QSQXF52BXQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 말로 지시하니… AI 가 인터넷 접속해 세제 주문 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/23/LAPKBHL32JBMHEGEPNOZF4HJ74/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 공공 일자리 150만개 중 130만개가 고령자 몫 (chosun.com) https://www.chosun.com/national/labor/2026/12/23/KW5OJ7GL5VH6FJ63BCG5ZZAF4M/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- ‘안전’ 외치면서도… 오픈AI-앤스로픽, 멈추지 않는 신모델 경쟁 (donga.com) https://www.donga.com/news/Economy/article/all/20261222/135250015/2
-- 삼성전자, 딥엑스와 AI 반도체 협력…파운드리 생태계 확대 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797953313696085276
-- 미 의회, 인공지능 반도체 등 수출통제 강화법 통과…한국 기업도 영향 (voakorea.com) https://www.voakorea.com/a/8238807.html
-- AI 성장 둔화 우려에 기술주 급락…"수요는 공급 크게 웃돌아" (tokenpost.kr) https://www.tokenpost.kr/news/cryptocurrency/458855
-- SK하이닉스, 美 실리콘밸리에 AI 반도체 테스트베드 구축 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797952837696203276

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-23 02:08 (한국 시간)
+갱신: 2026-12-23 03:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 에일리·최시훈, 이혼 배경…"더는 사랑하지 않아, 이혼 과정 놀랍도록... (기사 11건) https://news.nate.com/view/20261222n33737
 - '결혼 18년 차' 타블로, ♥강혜정과 각방 고백…"꽤 오래됐다, 난 괜찮... (기사 1건) https://news.nate.com/view/20261222n35679
@@ -23,8 +23,12 @@
 - 넷플 제대로 일냈다…韓 1위 찍고 글로벌 톱10까지→송혜교·공유 앞세운 7... (기사 1건) https://news.nate.com/view/20261222n22133
 
 ## 최근 연예 기사
+- 귀 빨개진 허경환...한 달 전 '결혼·임신' 들켰다? 무속인 예언 '소름' (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBMc0lrMUQtVnNiTTFxZlo0SkFVN0t3WndQN2duVkd5b0JQNVVLVTlLeWRLYlhlcEQ2QXUycmpwblBWN1d4RTY4WTF4VHlUUFBtb0dYU2YxNnZ0bFJjM1FiUW0xbExkQ3lvT0xGOFVfYy0zVlnSAXhBVV95cUxPR0F3Ull3em1yWFFKNHpmbVJsYjF3VVBWaW1qNTZKVExnUjdjSzZpWlBLQXFDZXhMcG9CTzdHRk5OS1FYQmlkaFZvVWJDUGZTMTd5WlRkUVM4V1JvYkJnRUFEUzlpY3kzZjZpM2VnN1RtV1pRNXBPR3k?oc=5
+- 정지선·김희은·조서형, SBS 새 예능 '쓰리셰프' 포스터 공개, 내년 1월 11일 첫 방송 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE56NEdiLU5XaFN0TlNydWhTdTF3MkRLd1Z1by1ZQ1J2cTF1SVpKTGRaTHNfVGhIWENiTmNQWWcxMXdITHZQQ1YyWGxUVmdZOF81TjA1bEtpdkdTTjAwb1hsWlhNRldqaU03cDFOeVZ3?oc=5
+- '동상이몽2' 차경은, 결혼식장 '전 남친' 등장에 발칵 (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE1EN0FFTUFMSmphOUYzcl9WbVd3VE9sb2lqeVF2Ri1STTNqZ3pXLTdlX2JPYV9JdzZaZTBQcl9rcEV3UjdmWTBmY2QxQUp6TFhmemFnVkU5UmhQdTRoYWhVZllnUU9naXh3Vm0yam9Zcw?oc=5
 - '전설의 사내' 성리→장한별, 예능 훈련소 입소 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fVmNJVFV1WHluUm01cmdEWDFWREdKdEFTdG9NX1BhQXJyeXRBNThCb3ZGUkZSOVp0a0RrNGNzc1hyUlN1M20wR3JoZUQ2Q28taUN5RER3?oc=5
 - 이지혜, SBS '연예대상' 리센느와 특별 무대 불참 (비즈엔터) https://news.google.com/rss/articles/CBMicEFVX3lxTE5kZ1hIaE1IajNrenpDeHdWazFXUjE3M2hhbkJqR0l6dUxUckE4ZThmeERBZ0NWQXplcHZjb2lXRlJhLUxtXzN4Mzd3LTVzc1E2Tks1cFhqM1h3dF9XUTBfV1pBcnljTTZHRVVveGRMTnk?oc=5
+- '옥문아' 김지민 "♥김준호와 각방…코골이 때문에 자는 내내 미워" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1amdkYXIwQ2p4djB3dk9QOVhKTEhQRVlfb0d3dVRVemRvcHViZ05PTGgxdVhWWnMwSk9HVWpfaW9hOHgxZEk5RVFfQXpvNktWWS1RdmNuMVNVLUNFMHd1Mw?oc=5
 - ‘검사♥’ 한지혜, 드라마 한 장면인 줄..쿠킹클래스에서 뽐낸 미모 “요리 배우는 여자 어때” (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0OTBrYVRIZEdZVldfZTlqVlpwaEI5czY3NFRuTHVxUE16ZlFEZzQ0b2hZekQ4VXNNeFN5eHBGZ2ZwQ0ZOOHNwMVRadWRBX2VyOXdRag?oc=5
 - 8세 딸에 쏟아진 악플…이지혜, ‘특혜 논란’ 연예대상 무대 결국 취소 (제민일보) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ITEt5THlrUmNHUGRJQVB2N1ZCME43eGdEQnBoVVQweGctVEJ3SVN0NWxYaldScGpYd19VTWk2aDV2TklYZGdRazIzbHpZSE04SXV3b2JpdHUySEZhcGFhQWZXeVdDVUk?oc=5
 - [TF프리즘] 2026년 크리스마스 시즌, 지역별 공연 추천 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEV3RHYlJITG9JMnBBU1gzTTdnbllUUUptTE55ODhwdlRmWVYxbFY0N3ltanlub0NlSmcxbHBGc1djV245QzJsSlZZV1l2NzUwN1FXb0pONnZ0YlhM0gFXQVVfeXFMUEg4cTI3Rk5lNVNpZmZqTmdMdURJOFlVU0Jfb1JNUlB5a1VlVHBrd2tqNHVOb25neExGNkl1RDhuYUNCLWx0X3RBeXBuRFpUTGNlYVJodkIw?oc=5
@@ -49,7 +53,3 @@
 - "김준호에 사랑해 어색해. 펑생 선배여서" 김지민, 결혼하고 임신까지 했는데...('옥문아') (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE81ZTBmTlhlcGZRVTFRbHl6MTBWRnpNUzNBQlZhQW5LUy1XaEM0bTgtbDBRTWYwQXhTcW1TeGtpV2NrZTJIc3pRbkJ0SWh5SnBFQjNZSUNzMHNVSmhINnNHVGhzbmJqY21aQ2p0VDkxX2s?oc=5
 - 판타지오 "차은우 활동 가능성 부정?…지원 최선 다할 것" 해명 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFA3b0VvRWRfeEhlUHdHRUtFWENRTFFLNkQxSGU4Y1NieXVYaGhsd3R5NTVBNzJhcVdyRVA1RVlDUFB4MlM4el9IU0hYX1pjYk16dmZmazRrWkZCeVpDLWFMYWRMS2lqcXRsZjNiNGt6NVViZTTSAXhBVV95cUxOYm5fVGI2SWJDN0FoVFpLMUFHUTRrVkZrZ1l4YWRqLVp6dXlHdG16MERUaDNpTVlvSkFGYnhsV1JDX0twZ19kN3ZKTU9fZ180bi1UZHBwRGRXdnVhS3JTWkdIc0kxc2k4RjZhMlFncFJlLWt4SlNSbTY?oc=5
 - 가족＆추격, 법정＆악연, 무전＆의혹…기발한 변주로 안방 채우는 시즌제 드라마 (서울신문) https://news.google.com/rss/articles/CBMifEFVX3lxTE1Bc0NTRi12aXZ0WWdUdXlUdUNXU3dBajdyTmJqVnVoX3ZKVi12M01QcUtmYU0xa3BodGYzX3pKNVJZblVaV1hndEJmYjZ4OUg3WEdLMC1sUTNpbUJsTkx4SFNHeHZZR0I3amZDcmZRbmpFdDBvLWw1NVByQkc?oc=5
-- ‘언프리티 랩스타3’ 나다, 결혼 발표…“평생의 가족 되기로” (매일경제) https://news.google.com/rss/articles/CBMiRkFVX3lxTE5sOU9LWGtRRmU3bk13Y1g0aXpra2ZUUmU3RW01ZFdVd3FpbTdKWDJ0ZHFSWDI3a0htZjZCZDJhZXlIVF9ROUE?oc=5
-- ‘너의 그라운드’ 천주안, 공명 전담 포수 됐다…운동 했던 배우의 야구 도전 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JZV9PVWtYclUzd1NxU05GVnNncVZRXzUybTZodDFnYXZyUUdDYUVTNGRuUFlTbk1MRHMxX3N5TlA0Q2dJdjc5TVRtQWxhM1lWV2U2MWpB?oc=5
-- 허경환 결혼 비밀 지킨 김영철, 라디오서 뒷이야기 공개 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9EZk16MzExc1dnX1I5TmhIM2c1czBmTkJoeEZCcmtWSEExOVBzQnZRSTYxbEJEOFBfVm5iT2cwMEhleE9QOE5lZGJfVQ?oc=5
-- [IS 승장] “어렵다”…15점 뒤집은 드라마에도 웃지 못한 김상식 삼성 감독 “턴오버 이렇게 많은데 상위권, 말이 안 돼” (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EVUg5eW5GdlpvLUlBd2tTNmNWSC12ZVNzeWpfNFNWSHV0UVBMTU9RaDdjS2JoTFVaUmRsVXRDamRuckIxMHoxNDdGU3YycGNvOFNidmxYZ2paRzA?oc=5

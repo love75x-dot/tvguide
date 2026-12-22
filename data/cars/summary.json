@@ -1,17 +1,6 @@
 {
- "updated": "2026-12-22T18:08:45.338881+09:00",
+ "updated": "2026-12-22T19:10:26.985235+09:00",
  "hot": [
-  {
-   "name": "PV5",
-   "count": 25,
-   "prev": 1,
-   "rise": -8,
-   "moto": false,
-   "why": [
-    "출시",
-    "가격 공개"
-   ]
-  },
   {
    "name": "사이버트럭",
    "count": 19,
@@ -23,8 +12,18 @@
    ]
   },
   {
+   "name": "PV5",
+   "count": 17,
+   "prev": 1,
+   "rise": -8,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
+  },
+  {
    "name": "GV90",
-   "count": 8,
+   "count": 9,
    "prev": 0,
    "rise": 57,
    "moto": false,
@@ -39,20 +38,20 @@
    "why": []
   },
   {
-   "name": "싼타페",
-   "count": 6,
-   "prev": 45,
-   "rise": -9,
+   "name": "모델 Y",
+   "count": 7,
+   "prev": 2,
+   "rise": -10,
    "moto": false,
    "why": [
     "판매 1위"
    ]
   },
   {
-   "name": "모델 Y",
+   "name": "싼타페",
    "count": 6,
-   "prev": 2,
-   "rise": -10,
+   "prev": 45,
+   "rise": -9,
    "moto": false,
    "why": [
     "판매 1위"

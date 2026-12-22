@@ -1,10 +1,10 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-23 00:46 (한국 시간)
+갱신: 2026-12-23 01:08 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 58곳)
    - 국가철도공단,'대구권 광역철도 설계'부터 '나눔'까지 http://www.ccnnews.co.kr/news/articleView.html?idxno=419949
    - 담양군, 세일즈 행정 통했다…기본소득·도로망 등 확보 https://www.jnilbo.com/news/articleView.html?idxno=90000096193
-   - 홍천군·양평군, 용문~홍천 광역철도 예타 통과 1주년 맞아 새로운 100년... https://www.kukinews.com/article/view/kuk202612230001?mtm_campaign=naver
+   - 홍천·양평, “용문~홍천 광역철도 적기 착공 위해 협력” https://www.kwnews.co.kr/article/20261222500883
 2. **부동산 호재** (언론사 18곳)
    - 인천항 내항 1·8부두 재개발 착공…20년 시민 숙원사업 본격화 https://www.webeconomy.co.kr/news/articleView.html?idxno=2427542
    - "홍천 역세권 종착역 넘어 수요창출형 복합자산 개발 해야" https://www.kado.net/news/articleView.html?idxno=2093304
@@ -14,9 +14,9 @@
    - 이 대통령 "새해 국정, '체감 민생' 중심으로 전면 전환해야" https://www.korea.kr/news/policyNewsView.do?newsId=148978530&call_from=naver_news
    - 내년 농식품 바우처 지원금 평균 25% 증액…18만 가구 지원 https://www.korea.kr/news/policyNewsView.do?newsId=148978417&call_from=naver_news
 4. **월급·생활 속 경제** (언론사 23곳)
+   - 내년부터 혼인 신고하면 '혼인 지원금' 100만 원 https://news.sbs.co.kr/news/endPage.do?news_id=N1008905543&plink=ORI&cooper=NAVER
    - 동구, 내년 생활 임금 시간당 1만2천732원 고시… 4.04% 인상 http://www.ujeil.com/news/articleView.html?idxno=397419
    - 李, 공공부문 364일 계약 질타...적정 임금 주문도 "정부가 모범" https://www.ulsanpress.net/news/articleView.html?idxno=589646
-   - R]"임금 체불에 부당노동행위"‥농협 노사 갈등 고발 사태로 http://andongmbc.co.kr/adboard/NewsView86396
 5. **반도체** (언론사 18곳)
    - 이창용 전 총재 "반도체 호황, 구조개혁 기회로 활용해야"…2027 경제 전... https://www.gukjenews.com/news/articleView.html?idxno=3790353
    - 반도체 인버스 ETF·ETN 급등…최대 12%↑ http://www.kjdaily.com/article.php?aid=1797952944696201276
@@ -51,6 +51,11 @@
 - 전북교육청, 교육급여 바우처 방문 신청 운영 (마감 2027-02-26) https://news.skbroadband.com/news/articleView.html?idxno=246514
 
 ## 최근 24시간 소식
+- 김인성·유주숙 서구의원... 일자리·경로당 복지 개선 촉구 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=521301
+- '설마 우리가 강등되겠어?' 맨유의 안일함이 부른 대참사 위기...2부 추... (osen.co.kr) http://www.osen.co.kr/article/G1112926174
+- 광양시, 창업 지원 참여 청년들 새출발…상권 활력 키운다 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000096109
+- '로아'부터 '던파'까지…겨울 대형 업데이트 공통 키워드는 '피로도 낮... (xportsnews.com) https://www.xportsnews.com/article/2231064
+- 금융·주거 대책에 60조 쓴다는데…서민 부담 줄어들까 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008905541&plink=ORI&cooper=NAVER
 - 순방·전월세·AI·태양광 언급했지만… 李, 대학가 탄핵 규탄엔 침묵 (chosun.com) https://www.chosun.com/politics/blue_house/2026/12/23/X2YF4X4PNJGRDLMESPBLJMYLDQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 사장님은 연말마저 고달프다 (chosun.com) https://www.chosun.com/national/national_general/2026/12/23/SHOCUZF7XFGHDKB74OMQYBP6YY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 이창용 전 총재 "반도체 호황, 구조개혁 기회로 활용해야"…2027 경제 전... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3790353
@@ -76,8 +81,3 @@
 - AP위성 상한가·한컴위드 25.9%↑…우주항공·보안주 강세 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797952770696198276
 - 홍천군·양평군, 용문~홍천 광역철도 예타 통과 1주년 맞아 새로운 100년... (kukinews.com) https://www.kukinews.com/article/view/kuk202612230001?mtm_campaign=naver
 - 홍천·양평, “용문~홍천 광역철도 적기 착공 위해 협력” (kwnews.co.kr) https://www.kwnews.co.kr/article/20261222500883
-- 인구감소지역 지정 동두천, 지방소멸대응기금 확대에 개발·분양 기대감 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=331022
-- 데스틴파워 회전율 562.75%…하나에어로 137.45% (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797952623696199276
-- 서울역∼금천구청역 등 전국 12개 철도 지하화 추진 (kmib.co.kr) https://www.kmib.co.kr/article/20261222502004
-- 미국 의회, AI칩 중국 수출 통제 강화…산타랠리 조기 종료 우려[박신영... (hankyung.com) https://www.hankyung.com/article/202612236515i
-- 이 대통령 “전월세 씨 안 말라, 되레 는다…가격은 별도 문제” (joongang.co.kr) https://www.joongang.co.kr/article/25490003

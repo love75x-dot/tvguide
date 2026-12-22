@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-23 00:46 (한국 시간)
+갱신: 2026-12-23 01:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차** (언론사 41곳)
    - ‘메이드 인 유럽’ 지위 빼앗길라… 현대차 비상등 https://www.joongang.co.kr/article/25490019
@@ -50,7 +50,7 @@
    - 배달 오토바이 는 아파트가 막고…비용은 플랫폼이 내라? https://daily.hankooki.com/news/articleView.html?idxno=1437636
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 42곳)
+1. **해킹** (언론사 41곳)
    - 5만원→34만원대… AI 해킹 공포에 몸값 '껑충'[종목e슈] https://www.edaily.co.kr/News/Read?newsId=01082406645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
    - 나인뷰, 나주다 스쿨 해킹 ···회원 7017명 개인정보 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4029552
    - [W 언박싱] 집에 현금 챙겨둬라?… 해킹 공포에 떠는 유럽 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745861&ref=A
@@ -62,10 +62,10 @@
    - 나인뷰, 나주다 스쿨 해킹 ···회원 7017명 개인정보 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4029552
    - [단독] 한전 해킹 에 ‘비공개 군사자료’ 무더기 유출 …“안보 위협 가... https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745859&ref=A
    - 섹타나인 또 정보 유출…주민번호·계좌번호까지 http://www.4th.kr/news/articleView.html?idxno=2124730
-4. **보안** (언론사 23곳)
+4. **보안** (언론사 24곳)
+   - KB금융·오픈AI, AI 전환· 보안 강화 협력 https://www.kmib.co.kr/article/20261222502022
    - 투어비스도 뚫렸다…올 하반기 여행업계 보안 사고 잇따라 https://www.traveltimes.co.kr/news/articleView.html?idxno=500980
    - 금융권 AI 보안 외부 협력 https://www.newsclaim.co.kr/news/articleView.html?idxno=3088077
-   - 안양시, 올해 경기도 시군 정보 보안 관리 실태 평가 1위 https://www.getnews.co.kr/news/articleView.html?idxno=891675
 5. **삼성전자** (언론사 18곳)
    - 삼성전자, 딥엑스와 AI 반도체 협력…파운드리 생태계 확대 http://www.kjdaily.com/article.php?aid=1797953313696085276
    - 삼성전자 노태문, 내년 TV·가전·폰에 에이전틱 AI 탑재…맡길 범위는... https://www.wikitree.co.kr/articles/1185541
@@ -76,6 +76,8 @@
    - SK하이닉스, 美 실리콘밸리에 AI 테스트베드 구축…차세대 메모리 검증 https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612222050344940506
 
 ## 최근 자동차·오토바이 소식
+- 테슬라 11월 유럽 등록 70.7% 급증했지만…EU 밖 시장은 오히려 줄었다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185554
+- "빨간색 SUV 뒤에 주차해 줘"… 보쉬·MS, CES 2027서 'AI 정의 차량' 시연 (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93376
 - "차 안에서 허리 펴고 일한다"… 4790만원 ' 기아 PV5 카고 하이루프' 계... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93373
 - 이창용 전 총재 "반도체 호황, 구조개혁 기회로 활용해야"…2027 경제 전... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3790353
 - ‘유럽산’ 범위 놓고 회원국 이견… EU 산업가속화법 합의 불발 (chosun.com) https://www.chosun.com/economy/industry-company/2026/12/23/BNEHEBNA75GSJBZDCSZT4H5R3I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -94,10 +96,9 @@
 - 조선 '호실적' 자동차 '고전'…울산 양대 주력산업 희비교차 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075964
 - [르포] 비켜 가고, 멈춰 서고⋯춘천 최초 자율주행버스 타보니 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261222501879
 - [The초점] 포스트 ITS 강릉, ‘유산’을 ‘실질적 부(富)’로 바꾸는 실... (kwnews.co.kr) https://www.kwnews.co.kr/article/20261221500429
-- [특집]미래차 산업 기반 다진 강원, 이제는 기업 성장과 산업 도약으로 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261222500145
-- 산악 급경사·급커브가 강점으로… 자율주행 검증 메카 된 강원 (fnnews.com) https://www.fnnews.com/news/202612221815330135
 
 ## 최근 IT 소식
+- KB금융·오픈AI, AI 전환· 보안 강화 협력 (kmib.co.kr) https://www.kmib.co.kr/article/20261222502022
 - 수천억 낸 특권층에만 미공개 첨단 AI 서비스 … ‘ AI 계급 사회’ 열린... (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/23/GAWACRNKYJGA5A7ZVSMB4U3PVI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 일 시켰더니 ‘딸’ 만들고 결혼식… AI 에이전트 ‘섬뜩한 딴짓’ (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/23/SFV37CAB3FAMZJY4NCXP5HNWRY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - AI 가 굴려준다… 뜨거워지는 증권사 ‘로보 연금’ 경쟁 (chosun.com) https://www.chosun.com/economy/money/2026/12/23/FSU4MPCMLNB7PA46VEQTGETAXM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -117,4 +118,3 @@
 - 출퇴근길 한복판에서 골프를 친다고? 이색 골프 퍼즐 '트래픽 골프' 출... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229467
 - 거래소, 반도체 ·방산·원전 기업 코스닥 상장 지원 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797952348696090276
 - 딥시크, 무료 챗봇에 쓴 만큼 내는 종량제 도입 준비 보도…경쟁사 월정... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185547
-- 투어비스도 뚫렸다…올 하반기 여행업계 보안 사고 잇따라 (traveltimes.co.kr) https://www.traveltimes.co.kr/news/articleView.html?idxno=500980

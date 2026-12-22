@@ -1,5 +1,5 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-23 00:46 (한국 시간)
+갱신: 2026-12-23 01:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **손흥민** (축구, 기사 68건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **이강인** (축구, 기사 60건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
@@ -44,6 +44,11 @@
    - '기성용· 손흥민 이어 역대 3번째' 이강인 "더 좋은 선수가 되기 위해 노... https://www.mydaily.co.kr/page/view/2026122223285575454
 
 ## 최근 24시간 스포츠 소식
+- [오피셜] 초유의 중징계 공식 발표! 5개 구단 강등 위기+10개 구단 벌금... (xportsnews.com) https://www.xportsnews.com/article/2231274
+- '4연승 질주' 1위 현대캐피탈과 승점 2점 차! 헤난 감독 "승리하는 것은... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122222331160766
+- 우린 6명인데 한국은 2명밖에 없네? 日 매체, 벌어진 한·일 몸값 격차 ... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701260
+- 김기동에겐, 붙잡고 싶은 2026년…FC서울이, 붙잡고 싶은 건 김기동 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612230100006?pt=nv
+- [오피셜] 연봉 70% 충격 삭감! 그런데 팀 내 최다금액 공동 2위라니…41... (xportsnews.com) https://www.xportsnews.com/article/2231331
 - ML도 궁금하다, 20억 韓 유망주 '유격수-투수' 이도류 가능할까…본인 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122216510417881
 - "KIA 우승 폭죽도 싫었다, 그래서 더 이기고 싶었다" 임기영의 고백…2년... (xportsnews.com) https://www.xportsnews.com/article/2231320
 - 최가온, 가디언 선정 '올해 빛낸 10대 스타' 한국인 유일 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854376
@@ -69,8 +74,3 @@
 - "강한원팀으로 일군 값진 성과…더 성장한 모습 보여줄 것" (kado.net) https://www.kado.net/news/articleView.html?idxno=2093316
 - “너희들의 꿈을 응원해” 제13회 강원학생 꿈★장학금 전달식 개최 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261222501201
 - ' 안세영 이 말춤을 춘다고? 이거 합성 아닙니다!' 배드민턴 세계 1위의 반... (osen.co.kr) http://www.osen.co.kr/article/G1112926382
-- 'LG 재계약 불가 통보' ML 112승 투수 대만행 아직 확정 아니다, 대체 왜... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-22/202612230100131840009885
-- [오피셜]LA FC 대격변! 손흥민 , 밀러와 호흡 맞춘다 '새 얼굴들 공개'…... (sportschosun.com) https://www.sportschosun.com/football/2026-12-22/202612230100131080009828
-- "서브+리시브 아예 안 됐다" 완패 돌아본 1위팀 감독, 그래서 더 아쉬운... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/23/2026122217515565900
-- 최정민 배구 1등 인기녀 등극! → 올스타전 실바 vs 타나차 내전도 성사 (sportschosun.com) https://www.sportschosun.com/volleyball/2026-12-22/202612220100129400009704
-- 문수 야외 빙상장 24일 개장, 대형지붕 설치로 휴장 최소화 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075965

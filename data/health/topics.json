@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:08:42.846442+09:00",
+ "updated": "2026-12-23T05:10:54.356487+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -84,12 +84,18 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 15,
+   "count": 16,
    "angles": [
     "부작용",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "‘45세’ 소유진, 아침에 즐겨 먹는 다이어트 음식… 뭐지?",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202989.html",
+     "t": "2026-12-23T04:31:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "“2주 만에 3.5kg 빠졌다”… 김해준이 실천한 ‘의외의 다이어트 비법...",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202279.html",
@@ -113,12 +119,6 @@
      "link": "https://www.thegolftimes.co.kr/news/articleView.html?idxno=82483",
      "t": "2026-12-22T12:58:00+09:00",
      "by": "thegolftimes.co.kr"
-    },
-    {
-     "title": "86㎏→102㎏→95㎏→?, \"안먹는게 가장 쉬운 다이어트 \" 오타니 얼마나 빼...",
-     "link": "https://www.sportschosun.com/baseball/2026-12-22/202612220100127800009601",
-     "t": "2026-12-22T12:43:00+09:00",
-     "by": "sportschosun.com"
     }
    ]
   },
@@ -401,6 +401,47 @@
    ]
   },
   {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "“귀만 봐도 치매 압니다” 30년 명의가 경고한 위험 신호 5",
+     "link": "https://www.joongang.co.kr/article/25490036",
+     "t": "2026-12-23T04:56:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "나이 들수록 근육 빠진다면…치매 위험도 살펴봐야",
+     "link": "https://zdnet.co.kr/view/?no=20261222101944",
+     "t": "2026-12-22T10:33:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "[뉴공 아카이브]백세위원회: 단순 건망증과 치매 초기 증상 구별법은? ...",
+     "link": "http://www.ddanzi.com/902196464",
+     "t": "2026-12-21T20:50:00+09:00",
+     "by": "ddanzi.com"
+    },
+    {
+     "title": "타임X AI, 혈액 진단에 AI 인프라 접목…'치매 예방 플랫폼' 사업 검토",
+     "link": "https://www.hinews.co.kr/view.php?ud=2026122116561984954860f00ac1_48",
+     "t": "2026-12-21T16:58:00+09:00",
+     "by": "hinews.co.kr"
+    },
+    {
+     "title": "타임X AI, 혈액 진단에 AI 접목 치매 예방 플랫폼 검토",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896820",
+     "t": "2026-12-21T15:44:00+09:00",
+     "by": "hansbiz.co.kr"
+    }
+   ]
+  },
+  {
    "name": "프로바이오틱스",
    "kind": "영양제",
    "count": 7,
@@ -555,47 +596,6 @@
      "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/22/20261222500071?wlog_tag3=naver",
      "t": "2026-12-22T10:49:00+09:00",
      "by": "seoul.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "나이 들수록 근육 빠진다면…치매 위험도 살펴봐야",
-     "link": "https://zdnet.co.kr/view/?no=20261222101944",
-     "t": "2026-12-22T10:33:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "[뉴공 아카이브]백세위원회: 단순 건망증과 치매 초기 증상 구별법은? ...",
-     "link": "http://www.ddanzi.com/902196464",
-     "t": "2026-12-21T20:50:00+09:00",
-     "by": "ddanzi.com"
-    },
-    {
-     "title": "타임X AI, 혈액 진단에 AI 인프라 접목…'치매 예방 플랫폼' 사업 검토",
-     "link": "https://www.hinews.co.kr/view.php?ud=2026122116561984954860f00ac1_48",
-     "t": "2026-12-21T16:58:00+09:00",
-     "by": "hinews.co.kr"
-    },
-    {
-     "title": "타임X AI, 혈액 진단에 AI 접목 치매 예방 플랫폼 검토",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896820",
-     "t": "2026-12-21T15:44:00+09:00",
-     "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "타임X AI, 혈액 진단 기술에 AI 접목…치매 예방 플랫폼 사업 검토",
-     "link": "https://view.asiae.co.kr/article/2026122114441198317",
-     "t": "2026-12-21T14:44:00+09:00",
-     "by": "view.asiae.co.kr"
     }
    ]
   },
@@ -828,24 +828,25 @@
    ]
   },
   {
-   "name": "면역력",
+   "name": "변비",
    "kind": "질환·증상",
    "count": 2,
    "angles": [
-    "먹는 법"
+    "먹는 법",
+    "부작용"
    ],
    "items": [
     {
-     "title": "비타민 가득해서 면역력에 좋다… 상추 말고 먹으면 좋은 '의외의 채소...",
-     "link": "https://www.wikitree.co.kr/articles/1184998",
-     "t": "2026-12-21T13:20:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "모닝커피 마셔야 화장실 가는데…두 잔 마시면 오히려 변비?",
+     "link": "https://www.segye.com/newsView/20261223501062?OutUrl=naver",
+     "t": "2026-12-23T05:02:00+09:00",
+     "by": "segye.com"
     },
     {
-     "title": "“면역력 확 끌어 올린다” 상추·깻잎 말고, 쌈 싸 먹어야 할 채소",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801663.html",
-     "t": "2026-12-20T05:01:00+09:00",
-     "by": "health.chosun.com"
+     "title": "\"배변할 때 힘 주다가 심장에 무리\"... 변비 있으면 심부전 위험 높아",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71672",
+     "t": "2026-12-20T12:00:00+09:00",
+     "by": "hidoc.co.kr"
     }
    ]
   },

@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-23T04:08:42.846442+09:00",
+ "updated": "2026-12-23T05:10:54.356487+09:00",
  "car": [
   {
    "name": "현대차",
    "count": 42,
    "items": [
+    {
+     "title": "로보틱스 넘어 우주까지…현대차그룹, 미래 먹거리 영토 넓힌다 [현대차...",
+     "link": "https://www.etoday.co.kr/news/view/2663896",
+     "t": "2026-12-23T05:00:00+09:00",
+     "by": "etoday.co.kr"
+    },
     {
      "title": "[유럽 점유율 비상] 현대차 11월 유럽 등록 19.9% 감소, BYD는 기아 183대...",
      "link": "https://www.g-enews.com/view.php?ud=2026122220461416902bd56fbc3c_1",
@@ -28,12 +34,6 @@
      "link": "http://www.ujeil.com/news/articleView.html?idxno=397449",
      "t": "2026-12-22T21:50:00+09:00",
      "by": "ujeil.com"
-    },
-    {
-     "title": "현대차 울산공장 물류타워 미디어아트로 수놓아",
-     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=589651",
-     "t": "2026-12-22T21:43:00+09:00",
-     "by": "ulsanpress.net"
     }
    ]
   },
@@ -75,7 +75,7 @@
   },
   {
    "name": "자율주행",
-   "count": 22,
+   "count": 21,
    "items": [
     {
      "title": "부천에도 자율주행 차가 달린다…내년 기본계획 확정",
@@ -147,8 +147,20 @@
   },
   {
    "name": "전기차",
-   "count": 23,
+   "count": 24,
    "items": [
+    {
+     "title": "전기차 전환 뒤쳐진 독일 자동차 ‘휘청’…“6년 채 1천명 퇴직”",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293256.html",
+     "t": "2026-12-23T05:02:00+09:00",
+     "by": "hani.co.kr"
+    },
+    {
+     "title": "전기차 폐배터리의 변신, 제주에선 집 난방에 쓴다",
+     "link": "https://www.donga.com/news/Society/article/all/20261222/135249901/2",
+     "t": "2026-12-23T04:32:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "“수입 전기차 시장 3위로 도약”..볼보, ‘EX90’·‘ES90’ 전기차 포...",
      "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63472",
@@ -166,24 +178,12 @@
      "link": "https://sateconomy.co.kr/news/view/1065615029899076",
      "t": "2026-12-22T21:20:00+09:00",
      "by": "sateconomy.co.kr"
-    },
-    {
-     "title": "[월드 e-브리핑] EU·영국, 전기차 10% 관세 부과 2년 유예",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548028",
-     "t": "2026-12-22T20:52:00+09:00",
-     "by": "obsnews.co.kr"
-    },
-    {
-     "title": "EU·영국, 전기차 관세 부과 2028년 말까지 연기",
-     "link": "https://www.mt.co.kr/world/2026/12/22/2026122219224327120",
-     "t": "2026-12-22T20:20:00+09:00",
-     "by": "mt.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 20,
+   "count": 19,
    "items": [
     {
      "title": "이창용 전 총재 \"반도체 호황, 구조개혁 기회로 활용해야\"…2027 경제 전...",

@@ -1,10 +1,10 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-23 04:08 (한국 시간)
+갱신: 2026-12-23 05:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 에일리·최시훈, 이혼 배경…"더는 사랑하지 않아, 이혼 과정 놀랍도록... (기사 11건) https://news.nate.com/view/20261222n33737
 - '결혼 18년 차' 타블로, ♥강혜정과 각방 고백…"꽤 오래됐다, 난 괜찮... (기사 1건) https://news.nate.com/view/20261222n35679
 - 55살 이혜영, 생일 선물이 이상민의 "미안합니다"…속 뒤집고 '마이웨... (기사 1건) https://news.nate.com/view/20261222n35622
-- '4월 결혼' 솔비, ♥이규한 프러포즈에 침묵…"아직 대답 못했다"[동상... (기사 2건) https://news.nate.com/view/20261222n36639
+- '4월 결혼' 솔비, ♥이규한 프러포즈에 침묵…"아직 대답 못했다"[동상... (기사 3건) https://news.nate.com/view/20261222n36639
 - [공식] 차은우, 사실상 연예 활동 불가능?…판타지오 "경영적 판단 아냐" ... (기사 3건) https://news.nate.com/view/20261222n33347
 - "다 제 짝이 있구나" 송혜교, 이혼 7년만 결혼식에서 '눈물'…'덜덜' 떨기... (기사 1건) https://news.nate.com/view/20261222n23047
 - '김구라 아들' 그리, 팬 소통 앱에 단 5명…"팬 없어, SNS도 900명이라 ... (기사 1건) https://news.nate.com/view/20261222n36545
@@ -23,12 +23,17 @@
 - 넷플 제대로 일냈다…韓 1위 찍고 글로벌 톱10까지→송혜교·공유 앞세운 7... (기사 1건) https://news.nate.com/view/20261222n22133
 
 ## 최근 연예 기사
+- K-드라마 인기, 굿즈로…해외 팬도 지갑 열었다 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2aWlVTzdTdTBaWFNWbXlHTDdrQVljZ0t1TTRXRzM0VlZWdzl2TTBxQ2Z6dmtMSzBJVllZQ09GeE9RZHhRRC02bXA4b0xXR25wWExXa21fMlZQNXpjUFBoYtIBeEFVX3lxTE9NcEJDWkNHSWRYeG55eV9OZHRHVEFBcDZIaHM0cDFSQzY3UFRJbXdEOXZscDJ2X3c2Zm9udHBPb21BR0tzclBwazk4Y2pUZXNCQ21YRFY5WmdSUzMxS1ZCWWhtMWY2dHhRRHhDelJYSGZuNzJES1BCaQ?oc=5
+- 수지, 얼굴 꽁꽁 가리고 여의도 떴다…김선호와 드라마 밖에서도 인연 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hcXdSUDJ2Y05BZjR0M0RlN3hQUGU2akNwYW9pVmRNOFhmcE9kdGcwLXBiZF8tb2JidUptanlVMWZUamlHaVhZVVktQm5XaTlYb0hLbFZBelNDRk9PQzA5SlZNRFp3QQ?oc=5
+- '자! 울어' 느낌 없는 '천천히 강렬하게'… 쓰린 과거 그리는 새 길 보여줬다 (한국일보) https://news.google.com/rss/articles/CBMibkFVX3lxTE9wV0xoaWRIQmVtZGNlZUhaSmJLX1lSLXBDdVBZbURnSXA2UFVpeGVWcGlUcms5UzViMVRmX0ZIbk50ZFFRbTNfY3Q2dEdpNXJGNk9vWWdMNHRhRWhCZ1kyT2tYSERvMDhZN3ZDdlJn0gFzQVVfeXFMUHZsUTdKLThmMGNRZUx0cWpQQXhPVU1JaTlTdkRZVHgzeEFBSFcwRUtMU1NSWDhlU1dRcVJQc1NuN2duSXNkR2R5UW5oQThydUgzOThLa0ozTmYxNGlaZkwwdEY4MlF2U0FhSEk4ZVNXMmQwZw?oc=5
 - 소지섭이 세 명의 미녀와 대결을 펼친다. (Vietnam.vn) https://news.google.com/rss/articles/CBMiY0FVX3lxTE5meTVEb3N5ZVZ0ek92a1lUaEhUSG0zU1lRNTRVbVlHZmhnQ29JVzlMYWVYY1hhZGJVSE81bGk2MzFiOHFBMkV2SXhadTRJSnU0NGFFNG1xYlpFYURvNXhyTlMxNA?oc=5
 - 귀 빨개진 허경환...한 달 전 '결혼·임신' 들켰다? 무속인 예언 '소름' (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBMc0lrMUQtVnNiTTFxZlo0SkFVN0t3WndQN2duVkd5b0JQNVVLVTlLeWRLYlhlcEQ2QXUycmpwblBWN1d4RTY4WTF4VHlUUFBtb0dYU2YxNnZ0bFJjM1FiUW0xbExkQ3lvT0xGOFVfYy0zVlnSAXhBVV95cUxPR0F3Ull3em1yWFFKNHpmbVJsYjF3VVBWaW1qNTZKVExnUjdjSzZpWlBLQXFDZXhMcG9CTzdHRk5OS1FYQmlkaFZvVWJDUGZTMTd5WlRkUVM4V1JvYkJnRUFEUzlpY3kzZjZpM2VnN1RtV1pRNXBPR3k?oc=5
 - 정지선·김희은·조서형, SBS 새 예능 '쓰리셰프' 포스터 공개, 내년 1월 11일 첫 방송 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE56NEdiLU5XaFN0TlNydWhTdTF3MkRLd1Z1by1ZQ1J2cTF1SVpKTGRaTHNfVGhIWENiTmNQWWcxMXdITHZQQ1YyWGxUVmdZOF81TjA1bEtpdkdTTjAwb1hsWlhNRldqaU03cDFOeVZ3?oc=5
+- [피플] ‘더 시즌즈’ 부흥 이끈 성시경, ‘연예대상’ 유력 후보 되기까지 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kbXNITWJtUTZ2Wm40Nndlc1NQZTVHYUtZV2t1QlFkWmFsbWt6d3lqTTJFMF9iMUlzYXU4dnJUVnpIUGlsTU5vTWlrRHViQmxSdGdxaA?oc=5
 - '동상이몽2' 차경은, 결혼식장 '전 남친' 등장에 발칵 (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE1EN0FFTUFMSmphOUYzcl9WbVd3VE9sb2lqeVF2Ri1STTNqZ3pXLTdlX2JPYV9JdzZaZTBQcl9rcEV3UjdmWTBmY2QxQUp6TFhmemFnVkU5UmhQdTRoYWhVZllnUU9naXh3Vm0yam9Zcw?oc=5
 - '전설의 사내' 성리→장한별, 예능 훈련소 입소 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fVmNJVFV1WHluUm01cmdEWDFWREdKdEFTdG9NX1BhQXJyeXRBNThCb3ZGUkZSOVp0a0RrNGNzc1hyUlN1M20wR3JoZUQ2Q28taUN5RER3?oc=5
-- 이지혜, SBS '연예대상' 리센느와 특별 무대 불참 (비즈엔터) https://news.google.com/rss/articles/CBMicEFVX3lxTE5kZ1hIaE1IajNrenpDeHdWazFXUjE3M2hhbkJqR0l6dUxUckE4ZThmeERBZ0NWQXplcHZjb2lXRlJhLUxtXzN4Mzd3LTVzc1E2Tks1cFhqM1h3dF9XUTBfV1pBcnljTTZHRVVveGRMTnk?oc=5
+- 고소영 "사우나서 엉덩이 때리는 분들도 있어" (서플 뉴스) https://news.google.com/rss/articles/CBMiXEFVX3lxTE81cXprdzN0MnlZUFRwWEhOZWJMNmVzcjBub3dLeEFEMkQzS3Fzb1EzYWdHTmhRSkhOQ0tua1Q0R3Y0MFlFTHh5ZkVXbVhSR3drRVVQR3VaUFl0ZFJq?oc=5
+- 이지혜, SBS '연예대상' 리센느와 특별 무대 불참 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTE03ZHdwS2Z4cDhuQUpvOE5YaUZFY2lkc1FfZUJUZnlHRXFfcjZRM0MyTGo2YjRiS2hVbV9qb2hUaWRYV05aT2pDOVBBNy1yWkpySzViN0F3?oc=5
 - '옥문아' 김지민 "♥김준호와 각방…코골이 때문에 자는 내내 미워" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1amdkYXIwQ2p4djB3dk9QOVhKTEhQRVlfb0d3dVRVemRvcHViZ05PTGgxdVhWWnMwSk9HVWpfaW9hOHgxZEk5RVFfQXpvNktWWS1RdmNuMVNVLUNFMHd1Mw?oc=5
 - ‘검사♥’ 한지혜, 드라마 한 장면인 줄..쿠킹클래스에서 뽐낸 미모 “요리 배우는 여자 어때” (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0OTBrYVRIZEdZVldfZTlqVlpwaEI5czY3NFRuTHVxUE16ZlFEZzQ0b2hZekQ4VXNNeFN5eHBGZ2ZwQ0ZOOHNwMVRadWRBX2VyOXdRag?oc=5
 - 8세 딸에 쏟아진 악플…이지혜, ‘특혜 논란’ 연예대상 무대 결국 취소 (제민일보) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ITEt5THlrUmNHUGRJQVB2N1ZCME43eGdEQnBoVVQweGctVEJ3SVN0NWxYaldScGpYd19VTWk2aDV2TklYZGdRazIzbHpZSE04SXV3b2JpdHUySEZhcGFhQWZXeVdDVUk?oc=5
@@ -36,6 +41,7 @@
 - [해외 크리에이티브] “너 아직 그 좀비 드라마 안 봤어?” 카날플러스, 드라마를 놓치는 불안감을 공포영화로 (매드타임스) https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ob19GTUdiLWo1enM5aFhKRUhFRkRtM0NoRGFaSFBTQzViNkdHY3FNNzU3Q3AtVjZNQWdQQ2ljWkNMdjJfaWJtRGlnY3ZzRE9IR1p2X21id1dya2ZETnRDMlpBTVlHVDZoNXFIYw?oc=5
 - 김준호, 7년 만에 KBS 예능 복귀…"방송정지 된 줄 알았다" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1udXZkTmZXUGVJSXVtZ1Z4LUhpdkhJYURYWkJ5VGNqSmF3dzFsTURhNGxkeWpQQUFkTXlaenR3dHJxakV5TTV1UlF3S1ZiM0tiWkRRdWR4THk3YnlRMWNRcdIBeEFVX3lxTE44QVNpQzh5RTZJOXFpY1lPREQ5RDk2UkFwY29rSFFKX2ZsMHRPZ0l4LVZ5TVF3YWNpYm5wMEZmd25QOS1COHZ5YkpuZ0RHakYwZXdoM1Nrc1F6T3FaR2c0czdOaDFLUGhFVGFxWWhxZUdDaFBOUWtkbg?oc=5
 - [신간 안내] 『예수님께 배우는 선교적 드라마 작법』, (뉴스N연합) https://news.google.com/rss/articles/CBMiSkFVX3lxTE9YNEpON0o4MFdTamdlTW9xMTVqZ0ZrdzZ5VG1pVFIzT2xWb3JydTg5NFp2ck1TMlpWanRZZi1OLThDek44M2drMkdn?oc=5
+- 서현숙 치어리더, 금발 산타걸[O! SPORTS 숏폼] (네이트) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nN3hXQ2x4THFDZjZuN2Y3WDFNSXZwcWhDNFd5MlIxbXpQWkZhS1g1cE5vSE9MZ3A2dzBxVm5aLUdubWVXdDNPMzgzQVdTcno0SWJuSmVB?oc=5
 - '동상이몽2' 솔비, 김구라 결혼식 초대하고파…축의금 기대 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tQ2U1cF92NDJyRVVDQVZndlY4UEtuMnI5c3lQMEoxcGFUcTBRTDZRWm5oOThRUzRyVW53eE1YOFV5SVRXZW4wOTVwQTczRHhfSERYNEtTcjdjZHU3elRLZVRHcUxldw?oc=5
 - 이유진♥차경은, 결혼 전 동거‥아침부터 초밀착 스킨십 “드라마 같아” (동상이몽2) (뉴스엔) https://news.google.com/rss/articles/CBMia0FVX3lxTFAzWXEzSTVTOGRBT3B1c3g3Qmx0R21DWFdEQ3h2cWdrT0hGcTZOc2tRTnpZRTlhUjVqaDFxZVdfUUF1TmhfSE5qV0h2aTNtd0w5UzNHUEMxcURSeklwWGhxZUpiQjMzZlRiZTE4?oc=5
 - 에일리·최시훈, 충격 이혼 발표에도…결혼 사진은 여전히 '상단 고정', 럽스타도 가득 가득 그대로 (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LSWhWZXdTVnpYTm5PME90ZFd5bTVMbHFYcmczOXBmUFdGcW12eHlTUFptaW5KY2V4bUJ3MU5nVlhUOWpsODBMN3JrMkMycUx1M3drLQ?oc=5
@@ -47,9 +53,3 @@
 - '문무' 김강우, 일촉즉발 화살 위기 엔딩...자체 최고 5.6% [종합] (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE5sdEVwLUNMSFZLU1c3Ukpnd2YwVTZ1Tk9zWHRuUVhwWnNaODBxaEhleWpfUXQ5UmVJRW9vclp3dnNGNG9wTWtqazZSclBseVpMMkxTX1p1Q1dSWEVDWEQ5QTdLeURCSEV3b05vYkk2Z1VGNjTSAXhBVV95cUxQcFlKM2dPYUJNbGY3eVlYX0tJa3hnU0s0cUJKN2UtUnEyMDgzVFNhTHhjRk9qRHFFeVJFZUdrT216Yk9qYVFiTVZiY1lnNzFDOGJpaEZGNERpUkc4Mm8tdmZDdmJZRWx2Skw5Z011STNKaEdqaW9PVjg?oc=5
 - 김재경, 첫 日드라마 성공적 마무리 “새로운 도전 됐다” (JTBC) https://news.google.com/rss/articles/CBMiakFVX3lxTFB2T2VBb2V4OG5UUWNrWThjTHUtZ05sMWlodmZTT1RJQTlVa0tOU2pKd3loRWJiVGdnQ1RQYjNIS1pyOExwS250cFJ2Zi1fRnZaY0M0UHBzRW5xaEc4S3NtakpEeHZJTlJEQmc?oc=5
 - ‘굿파트너2’ 장나라가 귀띔한 후반부, 새 인물이 큰 갈등 부른다…혜성 활약은? (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5COUUyaG5RdC05dlNuaHNEZEVMakUzVEVyT3VDbFVwYjJ2V3BwTGJMWFY4UlVyanNvNDB0ZkJJeWM4LW5iaFBkS3VvaVNDaGFrbXVmbGd3?oc=5
-- 조진웅, 김혜수 죽음 막기 위해 무전기 되찾아..."꼭 살아남아" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iRll1QkZfdE1PcmhrVXB5V3lPUXNaVVJVZ2FNWGJkZ2ROelpBRl9HcTM3ZWEtZDk0Rm1jNldJeFE2eUxUYXlEYjhBWEtka1dqY181X2pId1JiUnJaSEZMdmZLUHoyZw?oc=5
-- 에픽하이 "매니저 구인 공고에 4명 지원…현재 매니저만 와" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lY1pDdjRzN2FHTTV2aUYwVzRSVFdPY1FTd0ZGeW1SVkFOcWlicWE2ci1KcjZEWHFEei1IbU1SVFhMNDRBaUpkRzZ4VF9fc2l0b01lbGh4d2ZEekhDekNSRg?oc=5
-- '언프리티 랩스타3' 나다, 깜짝 결혼 발표·데뷔 13년 만…♥비연예인 예비 신랑과 웨딩 화보 (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DR3lmQTRpVXM1bEFQR2lfZndzZXdtZTdzdlNJeXNJRmNZMjhwRF9DX3NCSlNWSjNBaklYNGk3ZnFCMDQwaUlHSkFOMkZUdjNwSHJQNg?oc=5
-- '두번째 시그널' 김혜수, 조우진 잡기 위해 검찰 내부 접근 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wSlQtM25ZUW5OMVg0M25NeW03OWpCSElDdG5JVlR5RmNHV3otUGt0OG9scU5ZZG9PdjU1R2FJbGU4Ymp0ZURtX3lKdkRlcGE0aTdYeUpNZzk0NDFpZFdXZW1CSWtfZw?oc=5
-- "김준호에 사랑해 어색해. 펑생 선배여서" 김지민, 결혼하고 임신까지 했는데...('옥문아') (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE81ZTBmTlhlcGZRVTFRbHl6MTBWRnpNUzNBQlZhQW5LUy1XaEM0bTgtbDBRTWYwQXhTcW1TeGtpV2NrZTJIc3pRbkJ0SWh5SnBFQjNZSUNzMHNVSmhINnNHVGhzbmJqY21aQ2p0VDkxX2s?oc=5
-- 판타지오 "차은우 활동 가능성 부정?…지원 최선 다할 것" 해명 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFA3b0VvRWRfeEhlUHdHRUtFWENRTFFLNkQxSGU4Y1NieXVYaGhsd3R5NTVBNzJhcVdyRVA1RVlDUFB4MlM4el9IU0hYX1pjYk16dmZmazRrWkZCeVpDLWFMYWRMS2lqcXRsZjNiNGt6NVViZTTSAXhBVV95cUxOYm5fVGI2SWJDN0FoVFpLMUFHUTRrVkZrZ1l4YWRqLVp6dXlHdG16MERUaDNpTVlvSkFGYnhsV1JDX0twZ19kN3ZKTU9fZ180bi1UZHBwRGRXdnVhS3JTWkdIc0kxc2k4RjZhMlFncFJlLWt4SlNSbTY?oc=5

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:08:42.846442+09:00",
+ "updated": "2026-12-23T05:10:54.356487+09:00",
  "topics": [
   {
    "name": "전기요금",
@@ -44,11 +44,17 @@
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 152,
+   "count": 153,
    "angles": [
     "추천"
    ],
    "items": [
+    {
+     "title": "영암 삼호농협, ‘사랑의 김장 나눔행사’ 열어",
+     "link": "https://www.nongmin.com/article/20261221500492",
+     "t": "2026-12-23T05:02:00+09:00",
+     "by": "nongmin.com"
+    },
     {
      "title": "MG태화새마을금고, 김장 담가 취약계층에 전달",
      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075930",
@@ -72,23 +78,23 @@
      "link": "https://biz.heraldcorp.com/article/10977729?ref=naver",
      "t": "2026-12-22T22:31:00+09:00",
      "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "광복회 대구지부, 독립유공자 후손 250명에 김장 김치 전달",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569193",
-     "t": "2026-12-22T21:34:00+09:00",
-     "by": "idaegu.co.kr"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 97,
+   "count": 98,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "전기차 폐배터리의 변신, 제주에선 집 난방 에 쓴다",
+     "link": "https://www.donga.com/news/Society/article/all/20261222/135249901/2",
+     "t": "2026-12-23T04:32:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "한난, 2027년 취약계층 난방 비 지원 지속…4월부터 순차 지급",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790342",
@@ -112,12 +118,6 @@
      "link": "https://www.cnbizm.com/news/articleView.html?idxno=325750",
      "t": "2026-12-22T22:08:00+09:00",
      "by": "cnbizm.com"
-    },
-    {
-     "title": "한난, 내년에도 취약계층 난방 비 지원… 월 최대 7만3000원",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364899",
-     "t": "2026-12-22T21:28:00+09:00",
-     "by": "biztribune.co.kr"
     }
    ]
   },

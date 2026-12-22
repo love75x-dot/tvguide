@@ -1,9 +1,9 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-23 04:08 (한국 시간)
+갱신: 2026-12-23 05:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 46건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
 - **폐암** (질환·증상, 기사 20건)
-- **다이어트** (운동·생활, 기사 15건) · 많이 다룬 방향: 부작용, 먹는 법
+- **다이어트** (운동·생활, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법
 - **독감** (질환·증상, 기사 14건) · 많이 다룬 방향: 에 좋은, 부작용
 - **유산균** (영양제, 기사 14건) · 많이 다룬 방향: 먹는 법
 - **당뇨** (질환·증상, 기사 12건)
@@ -11,13 +11,22 @@
 - **김치** (식품·제철, 기사 11건)
 - **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
 - **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 효능
+- **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 - **프로바이오틱스** (영양제, 기사 7건)
 - **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
 - **단백질** (영양제, 기사 6건) · 많이 다룬 방향: 에 좋은
 - **비염** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은
-- **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- 모닝커피 마셔야 화장실 가는데…두 잔 마시면 오히려 변비? (segye.com) https://www.segye.com/newsView/20261223501062?OutUrl=naver
+- 미 제약사 암젠의 9조 원대 승부수…RNA 신약 개발의 승부처가 바뀐다 (g-enews.com) https://www.g-enews.com/view.php?ud=202612221932145947fda4f5ab74_1
+- “귀만 봐도 치매 압니다” 30년 명의가 경고한 위험 신호 5 (joongang.co.kr) https://www.joongang.co.kr/article/25490036
+- 비만학생 ‘학교에서 발견-병원서 치료’ 시스템 구축해야 (donga.com) https://www.donga.com/news/Health/article/all/20261222/135241487/2
+- 억대 신약의 시대, 건강보험은 어디까지 책임져야 하나[홍은심 기자와 ... (donga.com) https://www.donga.com/news/Health/article/all/20261222/135241467/2
+- 연구실서 싹튼 아토피 기술… 日 제약사와 신약 개발 (donga.com) https://www.donga.com/news/Health/article/all/20261222/135242147/2
+- ‘45세’ 소유진, 아침에 즐겨 먹는 다이어트 음식… 뭐지? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202989.html
+- 눈 아닌 뇌 훈련해 시야 회복… 디지털 치료 새 길 열다 (donga.com) https://www.donga.com/news/Health/article/all/20261222/135242151/2
+- 천연물 골 건강 소재 뜬다…숙명여대·에코프라임 산학협력 맞손 (cwn.kr) https://www.cwn.kr/news/articleView.html?idxno=64876
 - “17kg 감량 후에도 늘씬”… 김민하가 푹 빠진 ‘이 운동’, 뭐지? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202743.html
 - 매일 사과식초 마시면 8㎏ 빠진다던 연구, 결국 철회됐다…남은 건 치아... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854384
 - 휴온스엔, 김치 유래 유산균 담은 'K-면역 유산균' 적용한 건강기능식품 ... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217160
@@ -39,12 +48,3 @@
 - 자율수술 로봇부터 노화 제어까지…복지부, 보건의료 유망기술 30개 육... (sedaily.com) https://www.sedaily.com/article/20129981?ref=naver
 - 셀트리온, 4중 작용 비만치료제 美 임상신청 1월로 앞당겨 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364915
 - 혈액암 이겨낸 허지웅, 흰머리 가득한 근황⋯환갑잔치서 눈물까지? (kormedi.com) https://kormedi.com/?p=2929419
-- "와인 마시면 혈당 떨어진다고?"... 연말 와인 한잔에 숨은 비밀 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71703
-- 한미약품, 당뇨병 인식 개선 위한 '블루트리 캠페인' 동참 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156182
-- 유민상, 과학자들에 간절한 영상편지 "더 좋은 비만 주사 빨리 나와주길... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1746448
-- 비만치료제 후발주자 애브비…44억달러의 승부수 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424855
-- 김용성 경기도의원, 청년 건강 권 보장 제도화 추진 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1110601
-- 식단에 딱 3개 바꿨더니…영양 10% 늘고 식비 34% 뚝, 비결은 [매일비타... (imaeil.com) https://www.imaeil.com/page/view/2026122214191802896
-- 감기 걸리자마자 비타민 C 1000㎎ 털어 넣었다면, 이미 늦었다… 효과 는 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854335
-- 진료실에서 시작된 연구…한림대의료원, 미래의료 기술로 꽃피우다 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103039
-- [원호영 박사의 건강이야기] 독감 예방을 위한 면역 강화 보약 (gnnews.co.kr) https://www.gnnews.co.kr/news/articleView.html?idxno=652155

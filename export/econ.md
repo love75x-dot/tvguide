@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-23 04:08 (한국 시간)
+갱신: 2026-12-23 05:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 54곳)
+1. **도로·교통·철도 호재** (언론사 49곳)
+   - 양평군 민심 1위는 ‘서울-양평 고속도로 재추진’…숙원사업 향한 열망... https://www.sentv.co.kr/article/view/sentv202612230002
    - 강진~광주 고속도로 개통 맞이 상권 손님맞이 '활력' https://www.jnilbo.com/news/articleView.html?idxno=90000096347
    - 광주~영암 고속도로 개통 기념 행사…몸도 마음도 가깝게 https://www.jnilbo.com/news/articleView.html?idxno=90000096138
-   - 광역 교통망에 149조 투입…2030년 출퇴근 9분 단축, 국비 75%는 수도권 집... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437050
 2. **부동산 호재** (언론사 18곳)
-   - 산불에 전각 21동 잃은 고운사, 도청 신도시 에 포교당 개원 https://www.dailian.co.kr/news/view/1730789/?sc=Naver
-   - 인천항 내항 1·8부두 재개발 착공…20년 시민 숙원사업 본격화 https://www.webeconomy.co.kr/news/articleView.html?idxno=2427542
-   - "홍천 역세권 종착역 넘어 수요창출형 복합자산 개발 해야" https://www.kado.net/news/articleView.html?idxno=2093304
+   - 재건축 조합인가 나흘만에 처리 https://www.seoul.co.kr/news/publicnews/seoul_local/news_seoul/2026/12/23/20261223020001?wlog_tag3=naver
+   - 전남광주에 ‘반도체 신도시 ’ 짓는다 https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/23/20261223019003?wlog_tag3=naver
+   - 성남시 "분당 재건축 물량 턱없이 부족"…2년 연속 차별 유감 https://www.cstimes.com/news/articleView.html?idxno=733033
 3. **정책브리핑** (언론사 6곳)
    - 충남 서천에서 규모 3.6 지진 발생 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795065&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=
    - 충청남도 서천군, 규모 3.6(최대진도 Ⅴ) 지진 발생(2보) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795064&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=
    - 충청남도 서천군, 규모 3.6 (최대진도 Ⅴ) 지진 발생(1보) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795062&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 24곳)
-   - 美 12월 소비심리 다시 위축…고물가·고용둔화·금리 부담 반영 https://www.bloter.net/news/articleView.html?idxno=682157
-   - 내년 결혼하는 부부에 혼인지원금 100만원 https://www.kbsm.net/news/view.php?idx=547178
-   - 내년부터 혼인 신고하면 '혼인 지원금' 100만 원 https://news.sbs.co.kr/news/endPage.do?news_id=N1008905543&plink=ORI&cooper=NAVER
-5. **반도체** (언론사 16곳)
-   - 이창용 전 총재 "반도체 호황, 구조개혁 기회로 활용해야"…2027 경제 전... https://www.gukjenews.com/news/articleView.html?idxno=3790353
-   - 반도체 인버스 ETF·ETN 급등…최대 12%↑ http://www.kjdaily.com/article.php?aid=1797952944696201276
-   - [뉴욕증시]반도체 수출통제 법안 통과…3대 지수 하락 https://view.asiae.co.kr/article/2026122300144608542
+4. **월급·생활 속 경제** (언론사 21곳)
+   - [짧은생각] 국민의 가계부를 외면한 정치, 제 월급 은 잊지 않았다 https://www.newswhoplus.com/news/articleView.html?idxno=77578
+   - “연봉 9000에 월 400만원 탄다” 진급 밀린 전역 군인의 무기 https://www.joongang.co.kr/article/25490038
+   - 정읍, 내달 시민 1인당 30만 원 ‘민생지원금’ https://www.donga.com/news/Society/article/all/20261222/135249898/2
+5. **반도체** (언론사 18곳)
+   - 전남광주에 ‘반도체 신도시 ’ 짓는다 https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/23/20261223019003?wlog_tag3=naver
+   - 반도체 호황에도 내수 한파… 정부 “격차 대물림 끊겠다” [2027 경제정... https://www.seoul.co.kr/news/economy/2026/12/23/20261223006005?wlog_tag3=naver
+   - [2026년 금융결산①] 삼전닉스 반도체 호황이 성장률·경상수지 밀어올... https://www.g-enews.com/view.php?ud=20261222141835979bb91c46fcd_1
 6. **1인당 GDP** (언론사 8곳)
    - 日 1인당 GDP, 3년만에 韓추월 https://www.hankyung.com/article/2026122365241
    - 일본 1인당 GDP, 3년 만에 한국 추월…격차는 단 6달러 https://www.jnilbo.com/news/articleView.html?idxno=90000096506
    - 韓 추월한 일본…"작년 1인당 GDP 6달러차 역전" https://www.slist.kr/news/articleView.html?idxno=791779
-7. **민생** (언론사 14곳)
-   - "경북이 대한민국 '알파십' 된다"…이철우 지사, AI·민생·세계화 승부... https://www.gukjenews.com/news/articleView.html?idxno=3790346
-   - [사설] 민생에 50조 투입…개혁 없이 양극화 해소 가능한가 https://www.sedaily.com/article/20129916?ref=naver
-   - 전남광주통합특별시, “시민의 하루와 함께”…23일 ‘교통·민생·의료... https://www.geconomy.co.kr/news/article.html?no=327119
-8. **철도** (언론사 13곳)
-   - 서울역∼금천구청역 등 전국 12개 철도 지하화 추진 https://www.kmib.co.kr/article/20261222502004
-   - 광주~화순·나주 철도 잇고 장성·나주 도로 넓힌다…2조8713억 반영 https://www.getnews.co.kr/news/articleView.html?idxno=891682
-   - 창원시, 2026년 시정 10대 뉴스 발표… 핵심 철도 3개 사업 국가계획안 ... https://www.mhns.co.kr/news/articleView.html?idxno=773550
-9. **반영** (언론사 13곳)
-   - 美 12월 소비심리 다시 위축…고물가·고용둔화· 금리 부담 반영 https://www.bloter.net/news/articleView.html?idxno=682157
-   - 경기도 철도지하화 4개 사업 국가계획 반영…7조 7,000억원 투입 전망 http://www.inews24.com/view/9991049
-   - 광주~화순·나주 철도 잇고 장성·나주 도로 넓힌다…2조8713억 반영 https://www.getnews.co.kr/news/articleView.html?idxno=891682
-10. **광역철** (언론사 13곳)
+7. **민생** (언론사 15곳)
+   - 내년 3.9% 성장… 50조 민생 드라이브 https://www.seoul.co.kr/news/economy/2026/12/23/20261223001001?wlog_tag3=naver
+   - 정읍, 내달 시민 1인당 30만 원 ‘민생 지원금 ’ https://www.donga.com/news/Society/article/all/20261222/135249898/2
+   - 100만원 저리 대출·일자리 등에 50조 쏟겠다는데… 민생 처방, 실효성 ... https://www.hankookilbo.com/news/article/A2026122213390000217?did=NA
+8. **광역철** (언론사 12곳)
    - 국가철도공단,'대구권 광역철도 설계'부터 '나눔'까지 http://www.ccnnews.co.kr/news/articleView.html?idxno=419949
    - 홍천군·양평군, 용문~홍천 광역철도 예타 통과 1주년 맞아 새로운 100년... https://www.kukinews.com/article/view/kuk202612230001?mtm_campaign=naver
    - 홍천·양평, “용문~홍천 광역철도 적기 착공 위해 협력” https://www.kwnews.co.kr/article/20261222500883
+9. **코스피** (언론사 11곳)
+   - 연말 ‘산타랠리’ 주인공은… 코스피 아닌 코스닥 [경제 레이더] https://www.segye.com/newsView/20261222515957?OutUrl=naver
+   - 코스피 43% 폭락했는데…존 리가 꺼낸 ‘5만’, 몇 년 걸릴까? https://www.segye.com/newsView/20261223501053?OutUrl=naver
+   - 코스피 2.21% 하락 5,173…SK하이닉스 6.2% 하락·안랩 6.5% 상승 https://www.cbci.co.kr/news/articleView.html?idxno=638453
+10. **취약계층 난방비** (언론사 4곳)
+   - 한난, 2027년 취약계층 난방비 지원 지속…4월부터 순차 지급 https://www.gukjenews.com/news/articleView.html?idxno=3790342
+   - 하동근의 한국지역난방공사, 취약계층 난방비 지원금 내년 4월부터 지급 http://www.paxetv.com/news/articleView.html?idxno=290116
+   - 한난, 내년에도 ‘동절기 취약계층 난방비 지원’ 이어간다…‘특별요... https://www.busan.com/view/busan/view.php?code=2026122222360497605
 
 ## 신청 마감 임박
 - 통합 신청 서 연내 제출해야 하는데…충남대 통합 재심의는 내년? (마감 2026-12-31) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745563&ref=A
@@ -51,33 +51,33 @@
 - 전북교육청, 교육급여 바우처 방문 신청 운영 (마감 2027-02-26) https://news.skbroadband.com/news/articleView.html?idxno=246514
 
 ## 최근 24시간 소식
-- 충남 서천에서 규모 3.6 지진 발생 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795065&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=
-- 충청남도 서천군, 규모 3.6(최대진도 Ⅴ) 지진 발생(2보) (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795064&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=
-- 비트코인 수수료 2020년 4월 이후 최저…활성 주소는 66만 개인데 지갑만... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185561
-- 강진~광주 고속도로 개통 맞이 상권 손님맞이 '활력' (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000096347
-- 흔들리는 휴전 시계, 번지는 전선… 만 5년 문턱의 우크라전과 2027년 방... (g-enews.com) https://www.g-enews.com/view.php?ud=20261222195001217fbbec65dfb_1
-- AI 투자 꺾여도 금리 못 내리나…세계 중앙은행의 2027년 딜레마 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122222145452929a1f309431_1
-- “센터 방문 어렵다면”…읍면동에 복지상담 전화 요청 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=428165
-- [패트롤] 군포시의회-안산시의회-안양시의회-양평군의회 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261223021137033
-- 美 12월 소비심리 다시 위축…고물가·고용둔화· 금리 부담 반영 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=682157
-- 내년 결혼하는 부부에 혼인 지원금 100만원 (kbsm.net) https://www.kbsm.net/news/view.php?idx=547178
-- "혼인신고하면 100만 원"…결혼·육아 현금 지원 대폭 는다 (pressian.com) https://www.pressian.com/pages/articles/2026122216305819988?utm_source=naver&utm_medium=search
-- 포항시 내년 복지예산 1조 1537억원…위기가구·통합돌봄 강화 (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=151011
-- AI 악재에… 게임사, 뜨거운 실적에도 차디찬 주가 (kmib.co.kr) https://www.kmib.co.kr/article/20261222502031
-- 친일행적·허위공적 등 확인된 독립유공자 24명 정부포상 취소 (kbsm.net) https://www.kbsm.net/news/view.php?idx=547165
-- [취재수첩] 초가삼간 다 태우는 의료기기법 (hankyung.com) https://www.hankyung.com/article/2026122261391
-- [시론] 한국은행과 정부 사이의 거리 (hankyung.com) https://www.hankyung.com/article/2026122261691
-- 종말론과 버블론… AI 앞에 선 두 가지 고뇌 (kmib.co.kr) https://www.kmib.co.kr/article/20261222501739
-- “국민연금 원칙 깨 개미 최대 피해… 내년 AI 주도주 바뀐다” (kmib.co.kr) https://www.kmib.co.kr/article/20261222501742
-- 충청남도 서천군, 규모 3.6 (최대진도 Ⅴ) 지진 발생(1보) (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795062&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=
-- 미국 경제 회복에 드리운 세 가지 위험…AI 거품·국채·지정학 (tokenpost.kr) https://www.tokenpost.kr/news/economy/458911
-- 한국은행마저 서울 떠난다면… 부동산 전문가가 내다본 집값 변화 (newsis.com) https://www.newsis.com/view/NISX20261222_0003919071
-- 나스닥 5.75% 오를 때 2% 하락한 비트코인 '이유는' (khgames.co.kr) https://www.khgames.co.kr/news/articleView.html?idxno=311627
-- [강기택의 딥포인트]유럽의 길, 한국의 길 (mt.co.kr) https://www.mt.co.kr/opinion/2026/12/23/2026122209595253395
-- 광주~영암 고속도로 개통 기념 행사…몸도 마음도 가깝게 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000096138
-- 日 1인당 GDP, 3년만에 韓추월 (hankyung.com) https://www.hankyung.com/article/2026122365241
-- '동상이몽2' 이유진♥차경은, 신혼집·결혼식 공개 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16307277
-- 권칠승 의원, 더불어민주당 국감 우수의원 3년 연속 선정 (weeklytrade.co.kr) https://weeklytrade.co.kr/news/view.html?section=1&category=160&item=&no=102878
-- 식품산업 정보, 한곳에서 이용한다 (fsnews.co.kr) http://www.fsnews.co.kr/news/articleView.html?idxno=63020
-- 전 세계 해킹 공포‥"현금 챙겨라" 대재앙 오나? (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nw2500/article/10002486_36989.html
-- 농지 특별조치법 법사위 통과…관행적 임대차·휴경 처분 3년 중지 (farminsight.net) https://www.farminsight.net/news/articleView.html?idxno=17417
+- [마켓인]기회 널렸는데 엔저까지...'바이 재팬' 나선 韓 투자자 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01866326645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 고 금리 에 웃는 현금 부자 기업들…차입금 많은 中企는 이자에 허덕 (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/23/20261223031003?wlog_tag3=naver
+- 100만원 빌려 월 1만원씩 상환… ‘금융 사다리’ 놓는다 (seoul.co.kr) https://www.seoul.co.kr/news/economy/finance/2026/12/23/20261223029002?wlog_tag3=naver
+- LNG 공급망 다시 부각…쉘·토탈에너지스 강세에 국내 관련주 '촉각' (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516949
+- 돈에 깨진 20년 동행…나이키, 듀랜트와 종신계약 해지 (seoul.co.kr) https://www.seoul.co.kr/news/sport/basketball/2026/12/23/20261223035002?wlog_tag3=naver
+- 서울역~금천구청역 등 12곳 지하화 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/23/20261223019010?wlog_tag3=naver
+- 지자체 장부 뒤졌더니 잠자고 있던 공유재산 수두룩 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/23/20261223019007?wlog_tag3=naver
+- 영등포, 미래전략국·교육가족국 신설 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/seoul_local/news_seoul/2026/12/23/20261223021002?wlog_tag3=naver
+- 전남광주에 ‘반도체 신도시 ’ 짓는다 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/23/20261223019003?wlog_tag3=naver
+- 기업 이자 부담 절반은 상쇄…중소기업은 여전히 취약 (sidae.com) https://www.sidae.com/article/2026122213243783387
+- 내년 3.9% 성장… 50조 민생 드라이브 (seoul.co.kr) https://www.seoul.co.kr/news/economy/2026/12/23/20261223001001?wlog_tag3=naver
+- 연말 ‘산타랠리’ 주인공은… 코스피 아닌 코스닥 [경제 레이더] (segye.com) https://www.segye.com/newsView/20261222515957?OutUrl=naver
+- 반도체 호황에도 내수 한파… 정부 “격차 대물림 끊겠다” [2027 경제정... (seoul.co.kr) https://www.seoul.co.kr/news/economy/2026/12/23/20261223006005?wlog_tag3=naver
+- 내년 장기요양보험료 월평균 2만원 돌파… 고령화 가속에 3년 새 흑자 8... (seoul.co.kr) https://www.seoul.co.kr/news/society/health-welfare/2026/12/23/20261223008001?wlog_tag3=naver
+- 2027년의 민주당, 만약에[기자수첩] (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6625844?utm_source=naver&utm_medium=article&utm_campaign=20261223050101
+- [2026년 금융결산①] 삼전닉스 반도체 호황이 성장률·경상수지 밀어올... (g-enews.com) https://www.g-enews.com/view.php?ud=20261222141835979bb91c46fcd_1
+- 코스피 43% 폭락했는데…존 리가 꺼낸 ‘5만’, 몇 년 걸릴까? (segye.com) https://www.segye.com/newsView/20261223501053?OutUrl=naver
+- 미국 희토류주 다시 뛰었다…유니온머티리얼즈·노바텍도 움직일까 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=516948
+- "양자·바이오·피지컬AI가 승부처…미래기금 10년 이상 집중 투자하자... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01807286645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 독일선 임금 양보에 업종 전환까지…한국 자동차 노동자들의 미래는 (hani.co.kr) https://www.hani.co.kr/arti/economy/economy_general/1293253.html
+- [Around the Bar] 외상으로 종이 사고, 선풍기로 PC 식히고 (lawtimes.co.kr) https://www.lawtimes.co.kr/news/articleView.html?idxno=231526
+- “트럼프의 주한미군 철수 언급은 에피소드”…靑 고위관계자의 말 (munhwa.com) https://www.munhwa.com/article/11640608?ref=naver
+- [농촌의 벌이] 도시서 온 아이들의 ‘제2의 부모’…누구보다 인연 많은... (nongmin.com) https://www.nongmin.com/article/20261221500535
+- [오늘의 주요일정]전북(12월23일 수요일) (newsis.com) https://www.newsis.com/view/NISX20261222_0003919994
+- 새해 대출 한도 리셋이라지만⋯은행권 ‘총량 페널티’ 변수 (etoday.co.kr) https://www.etoday.co.kr/news/view/2664136
+- [2026결산/금융지주·은행] '순익 20조' 눈앞에도 AI 해킹·연체율 이중... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=162976
+- [출근길포인트]정부, 2030년까지 공적주택 119만가구 공급…재정 지원 강... (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330962
+- 돈 몰린 은행권 'AI 퇴직연금'…하락장에 원금 밑돌아 (etoday.co.kr) https://www.etoday.co.kr/news/view/2664125
+- 애널리스트 3분의 1 감소…금융당국, 스몰캡 리포트 의무화 추진 [코스... (etoday.co.kr) https://www.etoday.co.kr/news/view/2664088
+- 중소형주 리서치 의무화 실효성은?⋯“한 장짜리 리포트만 늘어날라”... (etoday.co.kr) https://www.etoday.co.kr/news/view/2664145

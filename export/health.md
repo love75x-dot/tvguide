@@ -1,15 +1,15 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-23 05:10 (한국 시간)
+갱신: 2026-12-23 06:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 46건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
+- **혈당** (질환·증상, 기사 45건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
 - **폐암** (질환·증상, 기사 20건)
-- **다이어트** (운동·생활, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법
+- **다이어트** (운동·생활, 기사 17건) · 많이 다룬 방향: 먹는 법, 부작용
 - **독감** (질환·증상, 기사 14건) · 많이 다룬 방향: 에 좋은, 부작용
 - **유산균** (영양제, 기사 14건) · 많이 다룬 방향: 먹는 법
 - **당뇨** (질환·증상, 기사 12건)
 - **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 에 좋은
+- **고혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용
 - **김치** (식품·제철, 기사 11건)
-- **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
 - **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 효능
 - **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 - **프로바이오틱스** (영양제, 기사 7건)
@@ -18,6 +18,23 @@
 - **비염** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은
 
 ## 최근 24시간 건강 소식
+- 빅타비, 국내 HIV 치료 데이터 확보… 48주 바이러스 억제율 97% (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81946
+- 국내 ADT 받은 전립선암 환자 CKM 관리 빈틈 드러나 (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416583
+- 여드름 치료, 병변 개선 넘어 '흉터 예방 '까지 고려해야 (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336992
+- [송년특집] 국내 연구 성과, 전 세계 진료지침 핵심 근거로 자리매김 - ... (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416549
+- 신약 개발 무대 넓힌다…제약·바이오기업, 우주 연구 나선 이유는 (kukinews.com) https://www.kukinews.com/article/view/kuk202612220181?mtm_campaign=naver
+- “그저 안 먹으면 됩니다” 오타니 부활 프로젝트 가동…다이어트 선언... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122304513518021
+- "러닝 대신 '이 운동 ' 할까"…심폐 강화에 도움 (newsis.com) https://www.newsis.com/view/NISX20261222_0003919989
+- 암 환자를 위한 홈카페…'오곡연두부셰이크'와 '레몬젤리' [암환자의 식... (dailian.co.kr) https://www.dailian.co.kr/news/view/1730348/?sc=Naver
+- [WHY]왜 하필 Site IV일까…엔플론시아가 선택한 RSV 예방 전략은? (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3018868
+- 새해 운동 계획 짜는 중이라면?…"하루 딱 3분부터" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261222103522BLp
+- "같은 질환에 쓰는 두 약, 무엇이 다를까"…5년 만에 돌아온 '약대약' (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551917
+- 2027년 돈값 하는 영양제 는? (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551898
+- '천연 색소'라 안심했는데…많이 먹은 사람 고혈압 위험 높았다 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551916
+- 담도암 신약 임상 마친 에이비엘바이오, 600만 달러 기술료 받는다 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122305323154028c1ed9d56c_1
+- 거리의 정신 질환 자 지원 자금난, 개빈 뉴섬 주지사 발의안 탓 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513522
+- 한림대의료원, '마이티 한림 4.0 비전' 2026년 연구성과 발표 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733027
+- 패션도 식품 도 화장품으로…K뷰티 열풍에 업종 경계 허물었다[2026년 유... (news1.kr) https://www.news1.kr/industry/distribution/6395393
 - 모닝커피 마셔야 화장실 가는데…두 잔 마시면 오히려 변비? (segye.com) https://www.segye.com/newsView/20261223501062?OutUrl=naver
 - 미 제약사 암젠의 9조 원대 승부수…RNA 신약 개발의 승부처가 바뀐다 (g-enews.com) https://www.g-enews.com/view.php?ud=202612221932145947fda4f5ab74_1
 - “귀만 봐도 치매 압니다” 30년 명의가 경고한 위험 신호 5 (joongang.co.kr) https://www.joongang.co.kr/article/25490036
@@ -31,20 +48,3 @@
 - 매일 사과식초 마시면 8㎏ 빠진다던 연구, 결국 철회됐다…남은 건 치아... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854384
 - 휴온스엔, 김치 유래 유산균 담은 'K-면역 유산균' 적용한 건강기능식품 ... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217160
 - [메디컬 live] 30대 혈압 경계 비율 37.6%…젊다고 안심할 수 없다 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217159
-- “인생에서 가장 후회하는 일” 당뇨병 방치했던 30대 여성, 결국 ‘심... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202305.html
-- "흡연의 끝은 폐암" 담뱃갑 건강경고 강화해 새로 적용 (kbsm.net) https://www.kbsm.net/news/view.php?idx=547158
-- 매일 콜라겐 마셨는데 주름은 그대로? 23개 연구가 뒤집은 '후원'의 비밀 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854381
-- 산업재해 예방 , 근본 원인부터 살핀다 (fsnews.co.kr) http://www.fsnews.co.kr/news/articleView.html?idxno=63021
-- “2주 만에 3.5kg 빠졌다”… 김해준이 실천한 ‘의외의 다이어트 비법... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202279.html
-- 오렌지카운티 정신건강 상담전화, 24시간에서 12시간으로 줄었다 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513405
-- ‘45세’ 소유진, 출산 후에도 팔뚝살 없는 비결… ‘1kg 운동 ’ 덕분? (kormedi.com) https://kormedi.com/?p=2929763
-- [김양호 칼럼]암 예방 , 건강한 습관을 일상의 루틴으로 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075942
-- 구성환, 영화 촬영 중 아침부터 관리…다이어트 식단은 (newsis.com) https://www.newsis.com/view/NISX20261222_0003919096
-- 경로당 문 열고 외로움 진단까지…서울, 777억 들여 ‘고립 예방 도시’... (sedaily.com) https://www.sedaily.com/article/20129986?ref=naver
-- 서천군의회 정책 연구 회, 스마트마을 조성모델 도출 (ccnnews.co.kr) http://www.ccnnews.co.kr/news/articleView.html?idxno=419940
-- [인천대학교 사회적기업 창업지원사업] 과학적 근거 기반 지역사회 운동 ... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612226482d
-- 무안군, '2026년 청정전남 으뜸마을'... 조암동마을 방한용품 전달 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=521281
-- 엘리베이터 대신 하루 50계단, 심장병·뇌졸중 위험 20% 갈랐다 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854355
-- 자율수술 로봇부터 노화 제어까지…복지부, 보건의료 유망기술 30개 육... (sedaily.com) https://www.sedaily.com/article/20129981?ref=naver
-- 셀트리온, 4중 작용 비만치료제 美 임상신청 1월로 앞당겨 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364915
-- 혈액암 이겨낸 허지웅, 흰머리 가득한 근황⋯환갑잔치서 눈물까지? (kormedi.com) https://kormedi.com/?p=2929419

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23T05:10:54.356487+09:00",
+ "updated": "2026-12-23T06:08:52.357155+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 46,
+   "count": 45,
    "angles": [
     "먹는 법",
     "효능",
@@ -84,12 +84,18 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 16,
+   "count": 17,
    "angles": [
-    "부작용",
-    "먹는 법"
+    "먹는 법",
+    "부작용"
    ],
    "items": [
+    {
+     "title": "“그저 안 먹으면 됩니다” 오타니 부활 프로젝트 가동…다이어트 선언...",
+     "link": "https://www.mydaily.co.kr/page/view/2026122304513518021",
+     "t": "2026-12-23T06:01:00+09:00",
+     "by": "mydaily.co.kr"
+    },
     {
      "title": "‘45세’ 소유진, 아침에 즐겨 먹는 다이어트 음식… 뭐지?",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202989.html",
@@ -113,12 +119,6 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790125",
      "t": "2026-12-22T19:16:00+09:00",
      "by": "gukjenews.com"
-    },
-    {
-     "title": "[건강라이프] 비대면 약 처방 후 부작용ㆍ금전 피해 호소… 다이어트 전...",
-     "link": "https://www.thegolftimes.co.kr/news/articleView.html?idxno=82483",
-     "t": "2026-12-22T12:58:00+09:00",
-     "by": "thegolftimes.co.kr"
     }
    ]
   },
@@ -283,6 +283,46 @@
    ]
   },
   {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 11,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "'천연 색소'라 안심했는데…많이 먹은 사람 고혈압 위험 높았다",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551916",
+     "t": "2026-12-23T05:52:00+09:00",
+     "by": "kpanews.co.kr"
+    },
+    {
+     "title": "건강 검진에서 ‘고혈압’ 나왔다면, ‘가정 혈압 측정’ 시작을",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202103.html",
+     "t": "2026-12-22T15:04:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "당도 12~3월에 가장 높은 ‘이 과일’⋯고혈압·고지혈증·부정맥 환자엔...",
+     "link": "https://kormedi.com/?p=2929250",
+     "t": "2026-12-22T15:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "경산시, AI로 시민 건강 챙긴다..고혈압·당뇨병 관리 확대",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725441",
+     "t": "2026-12-21T16:56:00+09:00",
+     "by": "newsfreezone.co.kr"
+    },
+    {
+     "title": "경산시, AI 건강관리 대상 고혈압·당뇨병 환자까지 확대",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612211535366022c923548bdf_7",
+     "t": "2026-12-21T16:14:00+09:00",
+     "by": "thepowernews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "김치",
    "kind": "식품·제철",
    "count": 11,
@@ -317,46 +357,6 @@
      "link": "https://www.ziksir.com/news/articleView.html?idxno=157989",
      "t": "2026-12-22T13:56:00+09:00",
      "by": "ziksir.com"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 10,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "건강 검진에서 ‘고혈압’ 나왔다면, ‘가정 혈압 측정’ 시작을",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202103.html",
-     "t": "2026-12-22T15:04:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "당도 12~3월에 가장 높은 ‘이 과일’⋯고혈압·고지혈증·부정맥 환자엔...",
-     "link": "https://kormedi.com/?p=2929250",
-     "t": "2026-12-22T15:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "경산시, AI로 시민 건강 챙긴다..고혈압·당뇨병 관리 확대",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725441",
-     "t": "2026-12-21T16:56:00+09:00",
-     "by": "newsfreezone.co.kr"
-    },
-    {
-     "title": "경산시, AI 건강관리 대상 고혈압·당뇨병 환자까지 확대",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612211535366022c923548bdf_7",
-     "t": "2026-12-21T16:14:00+09:00",
-     "by": "thepowernews.co.kr"
-    },
-    {
-     "title": "경산시, 모바일 헬스케어 200명 모집…고혈압·당뇨병 환자도 참여",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095042",
-     "t": "2026-12-21T15:52:00+09:00",
-     "by": "kyongbuk.co.kr"
     }
    ]
   },
@@ -828,6 +828,28 @@
    ]
   },
   {
+   "name": "러닝",
+   "kind": "운동·생활",
+   "count": 2,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "\"러닝 대신 '이 운동 ' 할까\"…심폐 강화에 도움",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919989",
+     "t": "2026-12-23T06:01:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "마라톤 풀코스 31회 완주한 정형외과 의사가 알려주는 ‘러닝 부상 예방 ...",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=427940",
+     "t": "2026-12-22T19:32:00+09:00",
+     "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "변비",
    "kind": "질환·증상",
    "count": 2,
@@ -963,22 +985,6 @@
      "link": "https://kormedi.com/?p=2929250",
      "t": "2026-12-22T15:02:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "골다공증",
-   "kind": "질환·증상",
-   "count": 1,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "‘노쇠’한 韓 노년층…근육 키우면 질병 억제·골다공증 예방",
-     "link": "https://www.ekn.kr/web/view.php?key=20261222022126501",
-     "t": "2026-12-22T17:20:00+09:00",
-     "by": "ekn.kr"
     }
    ]
   }

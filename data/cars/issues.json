@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-23T05:10:54.356487+09:00",
+ "updated": "2026-12-23T06:08:52.357155+09:00",
  "car": [
   {
    "name": "현대차",
    "count": 42,
    "items": [
+    {
+     "title": "[2027 모빌리티 전망] 현대차·대한항공이 여는 미래 이동…육·공 영토...",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308151",
+     "t": "2026-12-23T06:00:00+09:00",
+     "by": "financialpost.co.kr"
+    },
+    {
+     "title": "\"車 넘어 물류시장 노리는 '아틀라스'... 현대차 부품사도 기대감\"DB證",
+     "link": "https://www.fnnews.com/news/202612221110374735",
+     "t": "2026-12-23T05:29:00+09:00",
+     "by": "fnnews.com"
+    },
     {
      "title": "로보틱스 넘어 우주까지…현대차그룹, 미래 먹거리 영토 넓힌다 [현대차...",
      "link": "https://www.etoday.co.kr/news/view/2663896",
@@ -22,18 +34,6 @@
      "link": "https://www.joongang.co.kr/article/25490019",
      "t": "2026-12-23T00:30:00+09:00",
      "by": "joongang.co.kr"
-    },
-    {
-     "title": "현대차 사내 물류타워 외벽에 880㎡ 규모 미디어아트 점등",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075951",
-     "t": "2026-12-23T00:04:00+09:00",
-     "by": "ksilbo.co.kr"
-    },
-    {
-     "title": "현대차 울산공장 미디어아트 보러 오세요!",
-     "link": "http://www.ujeil.com/news/articleView.html?idxno=397449",
-     "t": "2026-12-22T21:50:00+09:00",
-     "by": "ujeil.com"
     }
    ]
   },
@@ -74,38 +74,38 @@
    ]
   },
   {
-   "name": "자율주행",
-   "count": 21,
+   "name": "전기차",
+   "count": 25,
    "items": [
     {
-     "title": "부천에도 자율주행 차가 달린다…내년 기본계획 확정",
-     "link": "https://www.cwn.kr/news/articleView.html?idxno=64872",
-     "t": "2026-12-23T03:38:00+09:00",
-     "by": "cwn.kr"
+     "title": "국내 전기차 가격 3년 새 885만원 낮아져",
+     "link": "https://www.segye.com/newsView/20261222516234?OutUrl=naver",
+     "t": "2026-12-23T06:02:00+09:00",
+     "by": "segye.com"
     },
     {
-     "title": "산악 급경사·급커브가 강점으로… 자율주행 검증 메카 된 강원",
-     "link": "https://www.fnnews.com/news/202612221815330135",
-     "t": "2026-12-23T00:01:00+09:00",
-     "by": "fnnews.com"
+     "title": "전기차 전환 뒤쳐진 독일 자동차 ‘휘청’…“6년 채 1천명 퇴직”",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293256.html",
+     "t": "2026-12-23T05:02:00+09:00",
+     "by": "hani.co.kr"
     },
     {
-     "title": "강원도·강원TP, 자율주행 거점 도약…도심·산악 한곳서 검증",
-     "link": "https://www.fnnews.com/news/202612221009324385",
-     "t": "2026-12-23T00:00:00+09:00",
-     "by": "fnnews.com"
+     "title": "전기차 폐배터리의 변신, 제주에선 집 난방에 쓴다",
+     "link": "https://www.donga.com/news/Society/article/all/20261222/135249901/2",
+     "t": "2026-12-23T04:32:00+09:00",
+     "by": "donga.com"
     },
     {
-     "title": "춘천 도심 누빌 자율주행 버스…내년 1월 4일 첫 운행",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62506",
-     "t": "2026-12-22T22:12:00+09:00",
-     "by": "starnewsk.com"
+     "title": "“수입 전기차 시장 3위로 도약”..볼보, ‘EX90’·‘ES90’ 전기차 포...",
+     "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63472",
+     "t": "2026-12-23T00:14:00+09:00",
+     "by": "dailycar.co.kr"
     },
     {
-     "title": "춘천 자율주행 버스 내년 1월 4일 정식 운행",
-     "link": "https://www.mbceg.co.kr/post/143229",
-     "t": "2026-12-22T20:40:00+09:00",
-     "by": "mbceg.co.kr"
+     "title": "출고 4년 만에 냉각수 ‘줄줄’…현대차 전기차 에 무슨 일?",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745717&ref=A",
+     "t": "2026-12-22T21:40:00+09:00",
+     "by": "kbs.co.kr"
     }
    ]
   },
@@ -146,45 +146,51 @@
    ]
   },
   {
-   "name": "전기차",
-   "count": 24,
+   "name": "자율주행",
+   "count": 19,
    "items": [
     {
-     "title": "전기차 전환 뒤쳐진 독일 자동차 ‘휘청’…“6년 채 1천명 퇴직”",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293256.html",
-     "t": "2026-12-23T05:02:00+09:00",
-     "by": "hani.co.kr"
+     "title": "부천에도 자율주행 차가 달린다…내년 기본계획 확정",
+     "link": "https://www.cwn.kr/news/articleView.html?idxno=64872",
+     "t": "2026-12-23T03:38:00+09:00",
+     "by": "cwn.kr"
     },
     {
-     "title": "전기차 폐배터리의 변신, 제주에선 집 난방에 쓴다",
-     "link": "https://www.donga.com/news/Society/article/all/20261222/135249901/2",
-     "t": "2026-12-23T04:32:00+09:00",
-     "by": "donga.com"
+     "title": "산악 급경사·급커브가 강점으로… 자율주행 검증 메카 된 강원",
+     "link": "https://www.fnnews.com/news/202612221815330135",
+     "t": "2026-12-23T00:01:00+09:00",
+     "by": "fnnews.com"
     },
     {
-     "title": "“수입 전기차 시장 3위로 도약”..볼보, ‘EX90’·‘ES90’ 전기차 포...",
-     "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63472",
-     "t": "2026-12-23T00:14:00+09:00",
-     "by": "dailycar.co.kr"
+     "title": "강원도·강원TP, 자율주행 거점 도약…도심·산악 한곳서 검증",
+     "link": "https://www.fnnews.com/news/202612221009324385",
+     "t": "2026-12-23T00:00:00+09:00",
+     "by": "fnnews.com"
     },
     {
-     "title": "출고 4년 만에 냉각수 ‘줄줄’…현대차 전기차 에 무슨 일?",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745717&ref=A",
-     "t": "2026-12-22T21:40:00+09:00",
-     "by": "kbs.co.kr"
+     "title": "춘천 도심 누빌 자율주행 버스…내년 1월 4일 첫 운행",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62506",
+     "t": "2026-12-22T22:12:00+09:00",
+     "by": "starnewsk.com"
     },
     {
-     "title": "K-배터리·소재 신·증설 잇단 제동… 전기차 캐즘 장기화에 '급브레이크...",
-     "link": "https://sateconomy.co.kr/news/view/1065615029899076",
-     "t": "2026-12-22T21:20:00+09:00",
-     "by": "sateconomy.co.kr"
+     "title": "춘천 자율주행 버스 내년 1월 4일 정식 운행",
+     "link": "https://www.mbceg.co.kr/post/143229",
+     "t": "2026-12-22T20:40:00+09:00",
+     "by": "mbceg.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 19,
+   "count": 17,
    "items": [
+    {
+     "title": "[2027 전자·전기 전망] AI가 가른 명암…반도체 독주, 세트·부품 돌파...",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308180",
+     "t": "2026-12-23T06:00:00+09:00",
+     "by": "financialpost.co.kr"
+    },
     {
      "title": "이창용 전 총재 \"반도체 호황, 구조개혁 기회로 활용해야\"…2027 경제 전...",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790353",
@@ -208,12 +214,6 @@
      "link": "https://www.mt.co.kr/industry/2026/12/22/2026122217063849133",
      "t": "2026-12-22T17:13:00+09:00",
      "by": "mt.co.kr"
-    },
-    {
-     "title": "[2027 경제정책] 반도체·IT·조선·자동차·항공, 업종별로 무엇이 달라...",
-     "link": "https://www.inthenews.co.kr/news/article.html?no=96277",
-     "t": "2026-12-22T16:52:00+09:00",
-     "by": "inthenews.co.kr"
     }
    ]
   }

@@ -1,19 +1,19 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-23 05:10 (한국 시간)
+갱신: 2026-12-23 06:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **전기요금** (생활비·절약, 기사 201건) · 많이 다룬 방향: 절약
-- **김장** (계절 살림, 기사 153건) · 많이 다룬 방향: 추천
+- **전기요금** (생활비·절약, 기사 203건) · 많이 다룬 방향: 절약
+- **김장** (계절 살림, 기사 154건) · 많이 다룬 방향: 추천
 - **난방** (계절 살림, 기사 98건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 22건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의
 - **인테리어** (인테리어·가구, 기사 12건) · 많이 다룬 방향: 추천
 - **생활비** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약, 추천, 방법
 - **수납** (정리·수납, 기사 5건)
+- **가습기** (계절 살림, 기사 4건)
 - **곰팡이** (청소·세탁, 기사 4건) · 많이 다룬 방향: 방법
 - **생활용품** (주방·생활용품, 기사 4건) · 많이 다룬 방향: 절약
 - **트리** (인테리어·가구, 기사 4건)
 - **할인** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
-- **가습기** (계절 살림, 기사 3건)
 - **고물가** (생활비·절약, 기사 3건) · 많이 다룬 방향: 추천, 절약
 - **난방비** (생활비·절약, 기사 3건) · 많이 다룬 방향: 절약, 추천
 
@@ -34,6 +34,11 @@
 - 할인행사: 블프(~2027-01-24), 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- [노컷영상] 김장 하려고 산 절임배추, 누렇게 변색되고 걸레 빤 듯한 악... (consumernews.co.kr) https://www.consumernews.co.kr/news/articleView.html?idxno=771108
+- 공소시효 늘려 가습기 살균제 참사 막겠다더니…올해도 ‘공염불’ (khan.co.kr) https://www.khan.co.kr/article/202612230600161
+- 내년 4월부터 산업용 전기요금 지역별 차등 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000354514?division=NAVER
+- 전기요금 도 못 내면서 사모펀드에 12% '고금리' 이자?... 바람 잘 날 없... (jbsori.com) http://www.jbsori.com/news/articleView.html?idxno=18402
+- [사설] 전기 료 동결·지역 요금 인하… 한전, AI 전력망 재원 어쩌나 (seoul.co.kr) https://www.seoul.co.kr/news/editOpinion/editorial/2026/12/23/20261223027006?wlog_tag3=naver
 - 산업용 전기 지역 요금 제…남부권 최대 9% 싸진다 (seoul.co.kr) https://www.seoul.co.kr/news/economy/2026/12/23/20261223001003?wlog_tag3=naver
 - 영암 삼호농협, ‘사랑의 김장 나눔행사’ 열어 (nongmin.com) https://www.nongmin.com/article/20261221500492
 - 보증금 1000만원에 월세 61만원…박경혜, 성북구 집 하자 논란 해명 (fnnews.com) https://www.fnnews.com/news/202612222009194376
@@ -49,8 +54,3 @@
 - '지산지소' 취지 무색해진 전기요금 차등제 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075974
 - [사설]발전지 부담 외면한 전기요금 제, 지산지소는 어디에 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075941
 - 산업용 지역 전기요금 , 내년 4월부터 11개 지역 차등 적용 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=428076
-- 明과 暗…2026년 월요신문 편집국 기자들의 '시선' (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=322464
-- 울주군시설관리공단, 한파·해맞이 행사 대비 이사장 현장 안전점검 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075984
-- 함월노인복지관·울산테크노파크, 사랑의 김장 김치 전달 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075978
-- 이유진 신혼집 공개, 혼자 살던 집 그대로 ♥차경은 몸만 들어와 (동상... (newsen.com) https://www.newsen.com/news_view.php?uid=202612222339421710
-- 한난, 2027년 취약계층 난방 비 지원 지속…4월부터 순차 지급 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3790342

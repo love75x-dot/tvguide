@@ -1,14 +1,26 @@
 {
- "updated": "2026-12-23T05:10:54.356487+09:00",
+ "updated": "2026-12-23T06:08:52.357155+09:00",
  "topics": [
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 201,
+   "count": 203,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "내년 4월부터 산업용 전기요금 지역별 차등",
+     "link": "https://biz.sbs.co.kr/article_hub/20000354514?division=NAVER",
+     "t": "2026-12-23T05:47:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "전기요금 도 못 내면서 사모펀드에 12% '고금리' 이자?... 바람 잘 날 없...",
+     "link": "http://www.jbsori.com/news/articleView.html?idxno=18402",
+     "t": "2026-12-23T05:16:00+09:00",
+     "by": "jbsori.com"
+    },
     {
      "title": "가정용 전기요금 , 내년 상반기 인상 추진",
      "link": "https://www.chosun.com/economy/economy_general/2026/12/23/SRYTNXGK25ALVIT3VXHBN6BMNQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
@@ -26,29 +38,23 @@
      "link": "https://www.chosun.com/economy/economy_general/2026/12/23/ZIDKTD33F5E6DAWHQ3CKRPMLXQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "t": "2026-12-23T00:33:00+09:00",
      "by": "chosun.com"
-    },
-    {
-     "title": "'지산지소' 취지 무색해진 전기요금 차등제",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075974",
-     "t": "2026-12-23T00:04:00+09:00",
-     "by": "ksilbo.co.kr"
-    },
-    {
-     "title": "[사설]발전지 부담 외면한 전기요금 제, 지산지소는 어디에",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075941",
-     "t": "2026-12-23T00:04:00+09:00",
-     "by": "ksilbo.co.kr"
     }
    ]
   },
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 153,
+   "count": 154,
    "angles": [
     "추천"
    ],
    "items": [
+    {
+     "title": "[노컷영상] 김장 하려고 산 절임배추, 누렇게 변색되고 걸레 빤 듯한 악...",
+     "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=771108",
+     "t": "2026-12-23T06:10:00+09:00",
+     "by": "consumernews.co.kr"
+    },
     {
      "title": "영암 삼호농협, ‘사랑의 김장 나눔행사’ 열어",
      "link": "https://www.nongmin.com/article/20261221500492",
@@ -72,12 +78,6 @@
      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075978",
      "t": "2026-12-22T23:48:00+09:00",
      "by": "ksilbo.co.kr"
-    },
-    {
-     "title": "공릉동 비선어린이집 아이들 김장 ·바자회로 모은 118만5000원 노원문화...",
-     "link": "https://biz.heraldcorp.com/article/10977729?ref=naver",
-     "t": "2026-12-22T22:31:00+09:00",
-     "by": "biz.heraldcorp.com"
     }
    ]
   },
@@ -322,6 +322,38 @@
    ]
   },
   {
+   "name": "가습기",
+   "kind": "계절 살림",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "공소시효 늘려 가습기 살균제 참사 막겠다더니…올해도 ‘공염불’",
+     "link": "https://www.khan.co.kr/article/202612230600161",
+     "t": "2026-12-23T06:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "가습기 물만 보충했다면 세균까지 뿜었다…기준은 '매일 비우기·3일마...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854239",
+     "t": "2026-12-22T14:16:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "“산 사람마다 별점 5개”…목 칼칼해지는 요즘 가습기 ‘불티’",
+     "link": "https://www.mk.co.kr/article/12239238",
+     "t": "2026-12-21T14:53:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "\"겨울 되니 호흡기 질환 걱정\" 가습기 경쟁 돌입한 중견가전",
+     "link": "https://www.fnnews.com/news/202612210903442472",
+     "t": "2026-12-21T13:50:00+09:00",
+     "by": "fnnews.com"
+    }
+   ]
+  },
+  {
    "name": "곰팡이",
    "kind": "청소·세탁",
    "count": 4,
@@ -452,32 +484,6 @@
      "link": "https://www.yna.co.kr/view/AKR20261221017500030?input=1195m",
      "t": "2026-12-21T09:20:00+09:00",
      "by": "yna.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "가습기",
-   "kind": "계절 살림",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "가습기 물만 보충했다면 세균까지 뿜었다…기준은 '매일 비우기·3일마...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854239",
-     "t": "2026-12-22T14:16:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "“산 사람마다 별점 5개”…목 칼칼해지는 요즘 가습기 ‘불티’",
-     "link": "https://www.mk.co.kr/article/12239238",
-     "t": "2026-12-21T14:53:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "\"겨울 되니 호흡기 질환 걱정\" 가습기 경쟁 돌입한 중견가전",
-     "link": "https://www.fnnews.com/news/202612210903442472",
-     "t": "2026-12-21T13:50:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },

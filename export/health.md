@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-22 21:08 (한국 시간)
+갱신: 2026-12-22 22:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 48건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
 - **폐암** (질환·증상, 기사 19건)
@@ -11,13 +11,15 @@
 - **혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
 - **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 효능
-- **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
 - **프로바이오틱스** (영양제, 기사 7건)
 - **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
 - **단백질** (영양제, 기사 6건) · 많이 다룬 방향: 에 좋은
 - **비염** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은
+- **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- 자율수술 로봇부터 노화 제어까지…복지부, 보건의료 유망기술 30개 육... (sedaily.com) https://www.sedaily.com/article/20129981?ref=naver
+- 셀트리온, 4중 작용 비만치료제 美 임상신청 1월로 앞당겨 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364915
 - 혈액암 이겨낸 허지웅, 흰머리 가득한 근황⋯환갑잔치서 눈물까지? (kormedi.com) https://kormedi.com/?p=2929419
 - "와인 마시면 혈당 떨어진다고?"... 연말 와인 한잔에 숨은 비밀 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71703
 - 한미약품, 당뇨병 인식 개선 위한 '블루트리 캠페인' 동참 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156182
@@ -46,5 +48,3 @@
 - ' 좋은 음식 ·나쁜 음식 ' 구분하는 습관, 오히려 건강 해칠 수도 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633056
 - AI 건강위협 대응 범부처위원회 신설 '제안' (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248872
 - 심방세동 치료 전 생활습관 개선했더니…회복 빨라지고 추가 시술 절반... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633055
-- “공복에 뭘 먹었길래”… 건강 식인데, 혈당 빠르게 치솟은 이유가? (kormedi.com) https://kormedi.com/?p=2929347
-- 유방암 생존자 심혈관 질환 위험, 기존 예측치보다 2배 높아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633053

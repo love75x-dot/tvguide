@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-22 21:08 (한국 시간)
+갱신: 2026-12-22 22:08 (한국 시간)
 ## 지금 뜨는 요리
 - **대파소고기덮밥** (알토란)
 - **파닭소스**
@@ -10,6 +10,8 @@
 - **재도전** (흑백요리사)
 
 ## 최근 방송·유튜브 레시피 기사
+- ‘미쉐린 스타만 2곳’ 강민철 셰프, ‘흑백 요리 사3’ 백수저 출격…“... (sportsseoul.com) https://www.sportsseoul.com/news/read/1658219?ref=naver
+- 흑백요리사3 백종원, 복귀 근황 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612220335
 - '흑백요리사3' 백종원 복귀 논쟁 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16307194
 - “‘흑백 요리 사3’ 제일 문제는 심사위원 2人” 이연복 여경래 나오는데... (newsen.com) https://www.newsen.com/news_view.php?uid=202612221739056710
 - “안성탕면에 이것 넣으면 꿀맛”…대만서 난리난 레시피 [식탐] (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10976813?ref=naver

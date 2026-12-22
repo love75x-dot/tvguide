@@ -1,13 +1,14 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-22 21:08 (한국 시간)
+갱신: 2026-12-22 22:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
+- 박유천 맞아? 확 줄어든 머리숱에 '팔 가득 문신'…충격의 일본 근황 (기사 3건) https://news.nate.com/view/20261221n33097
 - 박군♥한영, 2년간 시험관 시술만 20여 차례…결국 중단 "도저히 못... (기사 27건) https://news.nate.com/view/20261221n33510
 - "임신 중 검은 피 토하고 15kg 빠져" 아내 사투에도 게임만 한 남편, ... (기사 5건) https://news.nate.com/view/20261221n34725
 - [속보] 허경환, 비연예인 연인과 결혼·혼전 임신 깜짝 발표…"결혼 준... (기사 13건) https://news.nate.com/view/20261221n19540
 - 이세돌, 드디어 양복 벗었다…헤어 스타일 변신 후 ♥아내도 '대만족' ... (기사 4건) https://news.nate.com/view/20261221n35040
 - "극성이다"·"부모 잘 만나서" 리센느 옆에 이지혜 딸?…결국 터질 게 터졌... (기사 4건) https://news.nate.com/view/20261221n30959
+- 제니 '뱃살'이라고?…영상 실제로 보니, 마이크 내리자 '달라진 복부' (기사 2건) https://news.nate.com/view/20261221n16592
 - 최예나 '어딘가 달라진 분위기' [MK포토] (기사 3건) https://news.nate.com/view/20261221n32788
-- 김진경, ♥김승규가 '우결' 보고 반했다 "스캔들 터져 포기했다 만나"[짠한... (기사 2건) https://news.nate.com/view/20261221n32508
 - 윤경호, 새벽에 올린 장문의 손편지 무슨 일?…"밤새 뒤척여" [전문] (기사 1건) https://news.nate.com/view/20261222n00551
 - '생활고 고백' 가희, 댄스학원마저 폐업…배윤정도 "진짜 고생했다" (기사 1건) https://news.nate.com/view/20261222n06562
 - '불륜설·이혼' 양홍원 "너네가 뭘 안다고 날 떠나고 XX"…팔로워 줄어들... (기사 3건) https://news.nate.com/view/20261222n13013
@@ -20,16 +21,22 @@
 - 이범학, 고액 상습체납자 명단 포함…2억5800만원 안냈다[스타이슈] (기사 1건) https://news.nate.com/view/20261222n25210
 - 이승환, '이혼 비하' 윤서인 상대 손배소 1심 패소…모욕 인정 안돼 (기사 1건) https://news.nate.com/view/20261222n23455
 - 유진박, 제천 떡갈비집에서 지내는 근황…27만원짜리 바이올린 연주 (... (기사 1건) https://news.nate.com/view/20261222n21777
-- [단독] 차은우는 "활동 불가능" 김선호는 "정상"···판타지오 엇갈린... (기사 3건) https://news.nate.com/view/20261222n27418
 
 ## 최근 연예 기사
-- 뉴진스 민지 배우 활동 위탁 논의...결국 각자도생? (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE9fdzAtMXVzNEFDQU1QcUxqRDdZeG5TZnJMTlpOUzhGQnNfYlh5bDJ1cElUMkw5WUxxZTlhSk40TG9ZZjRDWDNyazlTdFJ0cmxReUY1WXdmVjljOHc1Z3Z2UWpxMk4tbVRfdVFES2FPZw?oc=5
+- ‘은퇴 번복’ 박유천, 드라마 ‘주연’ 자리 꿰찼다→SNS 속 야윈 근황·타투 눈길 (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mY0FqTVFhc0ZuRWt5cklOSTExcW1YdWpOdldubjdKVHczeUhuRWhQUXJnNHhfT2FSOENlaTJfdnpUODNZWWJJTGlxeGRNYXVZOUxUVHV6NkVvcDFBUnR1RWZWbw?oc=5
+- `35세` 나다, 신곡 대신 깜짝 결혼 발표…♥연하 사업가와 5년 열애 결실 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hYnlNZzJ6bU1GRk5vQmlYSk4tTXVZV1NOQ0p5WXBDU0xUUnZUMk1PWUtEZGdZdkhCcTVOeHpoaE4yNmoyNDNFbXYyY2ZnOWtUUHJuLVlvd2EzaE54UzhnSXpmaVF2Zw?oc=5
+- ‘연애남매2’부터 ‘무한상사’까지…웨이브, 크리스마스·연말 추천작 공개 (매일경제) https://news.google.com/rss/articles/CBMiWEFVX3lxTE51YnNPRWhzS3hpSTJ4OWJUVHNBbjZwaDNKSW41TGVNck9HT21DVzVtWDhXdWZQcV9WcFVlZVBsSGFmUkZDM2tDaWlPbW5WeTdqM3l3ZVpJekg?oc=5
+- 이지혜, 8세 딸·리센느 ‘SBS 연예대상’ 합동 무대 불참…”특혜로 비칠 수 있어” (이뉴스코리아) https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkVGNUdFpfdmlRWVlmNVhUaGlLVkxGaE00aGc5djlwS1NDSFp6NkNMMVEzQUUxR0JMWFMwaXdwWmRGYk81ZTlCOE95RGpUZW8?oc=5
+- 연이은 이혼·파경 소식 속 '품절녀' 탄생…'언프리티 랩스타' 나다, 웨딩화보 공개 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPclkzSjZGSjAzX1EweFpacXBZTW8zWks5VkpBQVBrOGU3S0pDd2JJRldtOFBmYktJcnJvOGNJRlhYSWNwRzZCazRCdmxmM2tnWFJqSkZsUG9IaHhodGp2VEh0QnVJb0Nsa1ktRlVsRERGcVRuTUxqUkJLRV8wZVFuYXVSYkE?oc=5
+- 유재석, 장나라에 '굿파트너2' 스포 요청…"시청률 20% 기대" (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4ZnBNM2VIMGYwVTlfcFRzX0tqN2hYQ080UkRXMEgzeUtuaEdTdEpqaUdxcGxnTnUzNTdyZW5CdDdva3g3LXNRR1lPenJ4Ny1OZDI5ZGNlRmVYek1jeTVTRA?oc=5
+- 차은우, 정상 연예활동 사실상 불가능?…판타지오 "회계적 판단, 향후 활동과 별개" [공식] (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zVGVoUS1oYk9BcmZFUnloLW8zTXZsXzRCMXlvTVc0RzR0eHFuYnk4WnZoQTYxSS1xemVlbmh3RFNtenV3TVVYMG5nMlBCZlZ4bGdQXw?oc=5
+- 릴리 콜린스는 드라마 "에밀리 인 파리" 덕분에 유럽으로 이주했습니다. (Vietnam.vn) https://news.google.com/rss/articles/CBMijwFBVV95cUxOMmRjM1l5Mms5UjRudnpDZ05kN1czYTFiVnRRLTRVS3RrdDBsbmxmallIcElaYU53eGM2OVpNUTZWbEV3LVJsLWJLb2JqR0JvdmpqMDhQMFFLeXNjV056bGhNYUxIZmlhcS1LRXNQTHlYd2pwMFpNMnZyREVsUEZET0JEVk55VEd6dlZic1RCaw?oc=5
+- 판타지오 측 "차은우 연예 활동 어렵다? 외부감사인 판단일 뿐" 해명 (뉴스1) https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IVlYtMzhrVDlaTk5TM19oQTcwOW9xMlZRWExWalRva2VPcWpFRThJVEJFS09zOUMtRDljcTlGRmZyQUZnWDNGUVNsR0cyX0U4Z0tYcVEyUEszSHZDLTlYTFZxZHY?oc=5
 - 박유천 은퇴 번복 드라마 주연 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1QZXN3MVpoYlJURmd6Q3U1Zi11QmZFQVF0R3JKV1QxdndQVXF3THZ4cGN6ajhlMVltSEZ6c0RvVWJGaG45d3JHQXpZSXMzMGxVYTVLNHkxQlZNeEdYMnFUb0hWdndRUzAwdTRySXF6bnpEQQ?oc=5
 - 단 2회 남았는데, 시즌1 최저 시청률 못 넘어...김혜수 사라진 '두 번째 시그널', 조진웅 리스크 딛고 7회서 뒤집을까 (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE40ODBnQnpxWEY1OFNJS2xwV2JnY1lPTVR4VF9kc3Z6NEkweGRHdlBSdlFKczdsSjk4NFIxR3dlMy1waFZjdjFzMmRoZ216d0c0MzY5QWNnWDRHUkstakcwMFh3OA?oc=5
 - 차은우 연예활동 불가 판단 논란…판타지오 "향후 활동과 무관" (글로벌이코노믹) https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3ZYTEFlRE5UOGd5aG5xX0JsNldkUUNxT3A3OXpyT0RmbGlFRzNsQUU4d0lmVjdtb3N0QjdYRTVaTGFqTUFzSE80R3BPelZaSkYxSHpjU1lPakxieTNJV2Jtd056Rk55NE40MWttRDVJaGdRME9xeDlxNmR0S0NpbDlVUjh2dHl3U3hBQg?oc=5
 - 핑클, 화이트 챌린지 터졌다 15시간 만에 250만뷰 돌파 (동방일보) https://news.google.com/rss/articles/CBMic0FVX3lxTE1veDV5V1BzNnFZSHFtT1ZCYVJVUXc0SXdXNldTRG53aVdGSzVNU2l4bXRpQzRWZ3JuX2REeFc5cW0zYUIzZGFsNU94YVpaMVEtdmhhRVA4b01INExzZElyS1hwMlk1U3M4VTV4M1NUaVVCNXc?oc=5
 - 허경환 결혼·2세 발표 하루 만에…에일리·최시훈 이혼, 엇갈린 연말 희비 [엑's 이슈] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1tNm80T1FtSG1hSVczWHlnZDNESDRlZGgydkVoaTVCYmlfUzdmODVQN1BlSFNiUV9CR2tXbURmbTRwbkk1VlFqUEV1Z0l1MDA1Y1ViSw?oc=5
-- 뉴진스 민지, 배우전문 매니지먼트사에 위탁...연기 활동 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxTjBJWjdSRVZSUUJkSklxOEs5RTN5bk52XzBWV2Z6dnktTk5wMkl4U0ZRelo0MHhyaldHQm84Rk9MVV9YVDRIdXpyRGdMX2xDNk9yWjVURGVJb2V6ZHJvMVJWWFIxUQ?oc=5
 - 차은우 연예 활동 불가능?…판타지오 “회계적 판단, 향후 활동과 별개” (매일경제) https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuMTZBeF9NWFotT0RJZGJZczF6aFRMdm16TUg2RWdYTUdDOUQ0Vk9EbUpmQ2x5VmZXZjlSSkFsbTV5eDl6QU5VRWZlODZSSm5kVndrdGJMR1E?oc=5
 - 전혜원, 장서희에 돌직구 "우리 엄마 죽던 날 어디 있었어요?" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hX0VXYkZlbWtjbWdNNVRkR29TNVdqR08zc19LcFpNNmxwd09GUjdKWGpuNUhNVUFTVnlsSXJ5UFZFajdiMFB1TVJfaFJNLWRmeHJPT3M3bzFxZ2p1X3dDNncwVFpPZw?oc=5
 - 전혜원, 주새벽 장학사업 비리 포착…"내 후배되고 싶어" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE50eE8yZHBycUhxUVhsYU9oVTRGQjhhNVR4UWc2cV9lbWl1S2pJNzVvUl8tQzdnMVAzT0RRU0pkMEd5cWNjNzJnYnFlYTRzSHJvbC1KMGpGVUx5cV9LTDlLOUNMSUMzUQ?oc=5
@@ -46,10 +53,3 @@
 - 이지혜, 딸 특혜 논란에 연예대상 무대 취소…“마음 너무 무겁다” (중앙일보) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFVkVhQ1E5NmJuVTM1SnRRWkxYZXZ4cVZ6NTVUMUZOZDBnbk03V1hjUzJNamRvMVFSWnhzN25qUHhkX1M0VkFqT05hUTNfMThzMzhjSXRn?oc=5
 - [ET포토] 너의 그라운드, '경기 장면이 많이 나오는 야구 로맨스 드라마' (전자신문) https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTUmV1TnB1ajNpMmZQYmt4MDk3X3p6eDk1SmVTdDdsa2FQTVJqOTJfZUt5RnlWR25xZjdiREJwZmp5MHpBZ3djaTF5TUNndw?oc=5
 - ‘은퇴요원+관리팀’ 천만 유튜버 허진우, 바라던 악역 현실로…불량배 우두머리 변신 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJczBsVFFPMFVtM3RadWc5S2xTbGpfS2pET0lYQVJnZGt2OG1hUWM2UkJvVnpIZUdjRTFTNnJLZUdOOEtPVS1VREFBekVoZWNsVFlUeW93?oc=5
-- 에일리 남친이 ‘일반인’이라고? ‘솔로지옥’ 최시훈인 줄 오랜 팬은 진작 알았네 (매일경제) https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Wb3RFMERudndBWjdNZjRxMGctQ1FaZkVCMmZSXzZla1pEekl2dXZOalhVTnUyc2VrREs3ZlJ6SHl4bUJ4cVc5SlFkYlZrUS1TUDhwZFdLcw?oc=5
-- 겨울 안방극장, 야구와 열애 중 (세계일보) https://news.google.com/rss/articles/CBMia0FVX3lxTFA0eDdHLURrdXUyMVFoakxmNl9WVzB1cURFR0NlVF9hWjhfcEJiNW5PUW1HU2ZqWVBGQTlSblhycGw0MmFNb1VBcHBabS1nUnBnYklNd2JuRlhoV195QVRreGpSZXVoakdfdTJn?oc=5
-- 판타지오 측 "차은우 향후 연예 활동 어렵다? 회계적 판단일 뿐 경영적 판단 아냐"[공식] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE1PdWxuT1hYU0NSWDhaMnlackN5am8yNzhqZERSWHplamxkQk4xaE5RTzgzWXg2bm1sWmJ6NTdKSFE5emx5S2ZHTUc0MkZpTnBiYTlVRl9INEprMV85U3N5c1hBZ2hZYVpyc3BYaGNrdmc?oc=5
-- [공식] 차은우, 사실상 연예 활동 불가능?..판타지오 "경영적 판단 아냐" 해명 (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9Wd2tDYzk4NVphYzF3U1l4MWtfbG1LYUVDLTNTSUttZG1weEVCVTJFd0FRUldhczZ1WlMxZ3c1SmVPY2ZONDJCNFNVYjZGWGw0bDI1T2RoQzd5c24yNi1rbFhjcmp2SE1IV05FWFRnblJrYTg?oc=5
-- 허경환 결혼 후폭풍…미우새는 깜찍한 연기? (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE9MQUNDQnBLenl2c255bFpQMzBxSXNqWEsxQnB2aXh1YVg3ZS1JMEZLb1NPaUVtYkU1TTAxT2ZzUFljTkZQZ1hKcVMwdXhJNnBmWjlfOVlSNXd4OG5GRVVoR3ZjSHhoeWJFQUE?oc=5
-- '천천히 강렬하게'가 재밌다면, 노희경 작가의 드라마 6 (에스콰이어 코리아) https://news.google.com/rss/articles/CBMiWkFVX3lxTE05TXZTdDNaYTA4MzkyQUdnYVI1UHk0ZE5IVzFsM3AxQmlVZlJyTXcxNEVPUnZOS25vM0hxSmhBVHJzYTFienNyT0VPZnVfNWVxT0MtODRGM2ZHZw?oc=5
-- '이혼' 에일리는 '이사'·최시훈은 '폐업' [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5yMS1ZS29MRl9qUE5RUGxXS2w1RnNPZ1Z4V3ZPeFBqZUVueVU4MWxyUzJFMHU5SjloTGFyaDY0aUVXWldQUUhQWDQxRm9KVklKcXZDR0hjYmJIc2FLNnRfX0NmcWU2MlRnVDY2QXdFckZETDQ?oc=5

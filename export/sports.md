@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-22 11:08 (한국 시간)
+갱신: 2026-12-22 12:11 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 86건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **김민재** (축구, 기사 64건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **이강인** (축구, 기사 54건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **손흥민** (축구, 기사 81건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **김민재** (축구, 기사 61건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
+- **이강인** (축구, 기사 52건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **K리그** (축구, 기사 48건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **KBL** (농구, 기사 24건) · 많이 다룬 방향: 경기 결과
+- **KBL** (농구, 기사 25건) · 많이 다룬 방향: 경기 결과
 - **축구 대표팀** (축구, 기사 22건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상
 - **V리그** (배구, 기사 19건) · 많이 다룬 방향: 경기 결과
-- **안세영** (기타 종목, 기사 18건) · 많이 다룬 방향: 경기 결과
 - **김연경** (배구, 기사 17건) · 많이 다룬 방향: 대표팀, 경기 결과
-- **KBO** (야구, 기사 16건) · 많이 다룬 방향: 이적·계약, 부상, 대표팀
-- **김하성** (야구, 기사 16건) · 많이 다룬 방향: 부상, 이적·계약, 경기 결과
-- **이정후** (야구, 기사 15건) · 많이 다룬 방향: 부상
+- **안세영** (기타 종목, 기사 16건) · 많이 다룬 방향: 경기 결과
+- **KBO** (야구, 기사 15건) · 많이 다룬 방향: 이적·계약, 부상, 대표팀
+- **김하성** (야구, 기사 14건) · 많이 다룬 방향: 부상, 이적·계약, 경기 결과
 - **양의지** (야구, 기사 13건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
-- **황희찬** (축구, 기사 13건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
-- **LPGA** (골프, 기사 9건) · 많이 다룬 방향: 경기 결과
+- **이정후** (야구, 기사 13건) · 많이 다룬 방향: 부상
+- **황희찬** (축구, 기사 11건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
+- **LPGA** (골프, 기사 10건) · 많이 다룬 방향: 경기 결과
 
 ## 지금 스포츠 이슈
-1. **마르티네스** (언론사 22곳)
-   - [공식발표] 포체티노 떠난 미국, 카타르 가려던 마르티네스 붙잡기 성공... http://www.footballist.co.kr/news/articleView.html?idxno=218153
-   - 포르투갈 이끌던 마르티네스 감독, 포체티노 떠난 ‘미국 감독에 선임’ https://sports.donga.com/sports/article/all/20261222/135244909/1
-   - '목표는 주요 대회 우승' 미국, 벨기에·포르투갈 이끈 마르티네스에 2... https://www.maniareport.com/view.php?ud=2026122210224265506cf2d78c68_19
+1. **마르티네스** (언론사 24곳)
+   - [오피셜] 포체티노 후임 정해졌다! '공식발표' 마르티네스 미국 축구대... https://www.mydaily.co.kr/page/view/2026122209084529953
+   - 마르티네스 전 포르투갈 감독, 미국 축구 대표팀 새 사령탑으로 https://www.donga.com/news/Sports/article/all/20261222/135244608/1
+   - 미국, 포르투갈 이끌었던 마르티네스 감독 선임…2030 월드컵까지 지휘 https://www.edaily.co.kr/News/Read?newsId=03571926645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 2. **축구** (언론사 24곳)
-   - 넥슨ㆍ대한 축구 협회 동행 이어간다⋯국가 대표팀 IP 2030년까지 활용 https://www.etoday.co.kr/news/view/2663961
-   - ‘17세 축구 샛별’ 정하원, 덴마크 리그 미트윌란 이적 https://www.kyeonggi.com/article/20261222580071
-   - 올해 스포츠 톱뉴스는 한국 축구 월드컵 조별리그 탈락 https://www.kyeonggi.com/article/20261222580073
-3. **김민재** (언론사 18곳)
-   - ‘김사부’ 김민재 , 새 둥지 찾았다…안효섭·김설현과 한솥밥 https://www.mk.co.kr/article/12240112
-   - 김민재 , 소속사 옮기고 새 출발…안효섭·설현과 한솥밥 https://www.news1.kr/entertain/celebrity-topic/6394723
-   - 김민재 , 안효섭·신세경과 한솥밥…더프레젠트컴퍼니 전속계약 https://www.viva100.com/article/20261222500469
-4. **영입** (언론사 17곳)
+   - 올해 스포츠 최대 뉴스는 '한국 축구 월드컵 조별리그 탈락'… 체육기자... https://www.newscj.com/news/articleView.html?idxno=3459514
+   - '축구에 분노했고, 야구에 열광했다'… 한국체육기자들이 뽑은 올해 스... https://www.smartbizn.com/news/articleView.html?idxno=163160
+   - 마르티네스 전 포르투갈 감독, 미국 축구 대표팀 새 사령탑으로 https://www.donga.com/news/Sports/article/all/20261222/135244608/1
+3. **김민재** (언론사 21곳)
+   - 충격 또 충격! '김민재 동료'에게 대체 무슨 일이…26세 스토킹男, 정신... https://www.spotvnews.co.kr/news/articleView.html?idxno=1026201
+   - 경악! '정신병원 탈출' 스토커, 집앞까지 찾아가 초인종 눌러…' 김민재 ... https://www.xportsnews.com/article/2231109
+   - 김민재 차관, '26년 4분기 민원처리 우수부서·직원 시상식 https://www.yna.co.kr/view/PYH20261222115500013?input=1196m
+4. **영입** (언론사 19곳)
+   - 프로야구 kt, 노히터 달성 경력 로렌젠 영입 https://www.joongangenews.com/news/articleView.html?idxno=572812
+   - 프로야구 kt 위즈, 새 외국인 투수 마이클 로렌젠 영입 https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044887
    - [ 야구 ] kt, MLB 통산 57승 우완 투수 로렌젠 영입 https://www.newscj.com/news/articleView.html?idxno=3459506
-   - 프로야구 kt, MLB 올스타 출신 우완 투수 로렌젠 영입 https://imnews.imbc.com/news/2026/sports/article/10002307_36946.html
-   - KT, MLB 통산 57승 투수 로렌젠 영입…총액 100만 달러 https://www.edaily.co.kr/News/Read?newsId=03430886645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-5. **손흥민** (언론사 17곳)
-   - 'HERE WE GO' 떴다! “손흥민 동상 세워달라” 외쳤던 히샬리송도 토트넘... https://www.spotvnews.co.kr/news/articleView.html?idxno=1026133
-   - 손흥민·이강인 ‘올해의 선수’ 경쟁⋯KFA 어워즈 22일 개최 https://www.etoday.co.kr/news/view/2663908
-   - 손흥민 날벼락, 우승 도전 대형 악재 발생...리오넬 메시 '오피셜' 폭탄... https://www.sportschosun.com/football/2026-12-22/202612220100125940009479
-6. **MLB** (언론사 17곳)
+5. **로렌젠** (언론사 18곳)
+   - 프로야구 kt, 노히터 달성 경력 로렌젠 영입 https://www.joongangenews.com/news/articleView.html?idxno=572812
+   - 프로야구 kt 위즈, 새 외국인 투수 마이클 로렌젠 영입 https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044887
    - [ 야구 ] kt, MLB 통산 57승 우완 투수 로렌젠 영입 https://www.newscj.com/news/articleView.html?idxno=3459506
-   - 프로야구 kt, MLB 올스타 출신 우완 투수 로렌젠 영입 https://imnews.imbc.com/news/2026/sports/article/10002307_36946.html
-   - kt wiz, 'MLB 통산 57승 거둔' 마이클 로렌젠 총액 100만 달러에 영입하며... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378563
+6. **MLB** (언론사 18곳)
+   - 오타니 멕시코에서 뛸 가능성? 멕시코리그, 장기 폐쇄 접어든 MLB의 선수... https://sports.khan.co.kr/article/202612221154003?pt=nv
+   - [공식발표] 와 미쳤다! '보급형 오타니' 이 선수가 한국 오다니…'MLB 57... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553805122
+   - [ 야구 ] kt, MLB 통산 57승 우완 투수 로렌젠 영입 https://www.newscj.com/news/articleView.html?idxno=3459506
 
 ## 최근 24시간 스포츠 소식
-- 넥슨ㆍ대한 축구 협회 동행 이어간다⋯국가 대표팀 IP 2030년까지 활용 (etoday.co.kr) https://www.etoday.co.kr/news/view/2663961
-- [ 야구 ] kt, MLB 통산 57승 우완 투수 로렌젠 영입 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3459506
-- 프로야구 kt, MLB 올스타 출신 우완 투수 로렌젠 영입 (imnews.imbc.com) https://imnews.imbc.com/news/2026/sports/article/10002307_36946.html
-- 교육부, ‘2026 대한민국 인재상 시상식’ 개최… 분야별 청년인재 100명... (edu.chosun.com) https://edu.chosun.com/site/data/html_dir/2026/12/22/2026122280080.html
-- K리그 의무 세미나 개최…프로축구연맹, 의료 지원·부상 데이터 강화 ... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16306800
-- [SW비하인드] 800만불 받던 로렌젠이 왜 한국에… KT는 집까지 찾아갔다 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261222507559
-- 추경호 대구시장 “복합 돔구장 5만 석보다 2만 석이 적합…시비 투입 ... (ilyo.co.kr) https://ilyo.co.kr/?ac=article_view&entry_id=514177
-- ‘17세 축구 샛별’ 정하원, 덴마크 리그 미트윌란 이적 (kyeonggi.com) https://www.kyeonggi.com/article/20261222580071
-- 보령시, 스포츠 마케팅으로 '93억 원' 활력…2027년 동계 시즌도 '청신호... (pressian.com) https://www.pressian.com/pages/articles/2026122210393547168?utm_source=naver&utm_medium=search
-- 30년 수학원장이 제안하는 자기주도학습, 『아이의 공부를 바꾸는 구조... (abcn.kr) https://www.abcn.kr/news/articleView.html?idxno=95919
-- [공식발표] 대전, '194cm 핵심 ST' 디오고와 재계약 체결 "앞으로 함께 ... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218155
-- [공식발표] ‘와 미쳤다’ ML 57승+노히터 괴물 KBO 입성! 단돈 13억에 K... (osen.co.kr) http://www.osen.co.kr/article/G1112926005
-- '양육비 미지급' 실형 김동성…법정에 나선 아들의 '뜻밖의 행동' (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612220041&t=NN
-- 보령시, 스포츠대회·전지훈련 유치로 지역경제 활력…93억 경제효과 (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2457935
-- ‘직장폐쇄 효과?’ ML 노히터 투수가 KBO로 ‘KT, 로렌젠과 1년 계약’ (sports.donga.com) https://sports.donga.com/sports/article/all/20261222/135245241/1
-- ‘김사부’ 김민재 , 새 둥지 찾았다…안효섭·김설현과 한솥밥 (mk.co.kr) https://www.mk.co.kr/article/12240112
-- [ 야구 ] 두산 베어스, FA 포수 박동원과 4년 최대 50억원 계약 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3459500
-- [ KBL ] '마레이 트리플더블' LG, KCC 꺾고 5연승 질주 (hg-times.com) https://www.hg-times.com/news/articleView.html?idxno=308079
-- 한준호, 국무회의서 李와 첫 공식 대면…임웅순·홍익표도 참석 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/22/2026122290121.html
-- [오피셜] 대전, 주민규-이창근 이어 디오고와 재계약..."대전이 더 큰 목... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701209
-- 키움, 올해는 탈꼴찌 이상의 목표를 세울 수 있을까 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612221106003?pt=nv
-- kt wiz, 'MLB 통산 57승 거둔' 마이클 로렌젠 총액 100만 달러에 영입하며... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378563
-- 솔직 고백! "내 결정에 확신 있었고, 지금이 적절했던 시기" 아르헨티나... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553804964
-- 한준호, 李대통령 순방 복귀 후 첫 국무회의서 대면… 임웅순 홍익표도... (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612221102569170b3279dfb36_12
-- KT의 '기발한 묘수'인가, KBO 의 '단기 환승역' 전락인가…로렌젠 계약이... (maniareport.com) https://www.maniareport.com/view.php?ud=20261222110429395391b55a0d56_19
-- 제주 출신 임진희 선수 , 서귀포 이웃돕기 성금 1000만원 기탁 (headlinejeju.co.kr) https://www.headlinejeju.co.kr/news/articleView.html?idxno=604224
-- 넥슨 게임 20종 크리스마스 이벤트, 1골드 상자부터 눈 쌓이는 의자까지 (thisisgame.com) https://www.thisisgame.com/articles/434626
-- ‘ 한국 골프 전설’ 최경주 “슈페리어와 31년 만에 다시 손잡아…2027시... (mk.co.kr) https://www.mk.co.kr/article/12240103
-- 오늘부터 PL 대표 알리송은 바로 나! 2006년생 브라질 윙어, 첼시 수비 ... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218154
-- 커리어 첫 4G 연속 두 자릿수 득점...정관장 반등 주역→토종 에이스로... (isplus.com) https://isplus.com/article/view/isp202612220048
+- 충격 또 충격! '김민재 동료'에게 대체 무슨 일이…26세 스토킹男, 정신... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026201
+- " 이강인 이 공을 오래 소유해 공격 템포 늦췄다" 혹평 쏟아졌는데…제자... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701212
+- 경악! '정신병원 탈출' 스토커, 집앞까지 찾아가 초인종 눌러…' 김민재 ... (xportsnews.com) https://www.xportsnews.com/article/2231109
+- 임진희 고향 제주에 성금 1000만원 기부 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10977180?ref=naver
+- 올해 스포츠 최대 뉴스는 '한국 축구 월드컵 조별리그 탈락'… 체육기자... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3459514
+- [오피셜] 포체티노 후임 정해졌다! '공식발표' 마르티네스 미국 축구대... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122209084529953
+- 15년간 아들을 간병한 어머니의 삶과 희망, 『숨은 꿈』 출간 (abcn.kr) https://www.abcn.kr/news/articleView.html?idxno=95921
+- "9m에서 추락해 척추 골절과 뇌출혈...다시 걷지도 못할 수 있었는데" 돈... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553805315
+- '박동원 3780⅔이닝, 그 외 8명 1309이닝' LG 안방 구멍 생각보다 크다…... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553803855
+- ‘샐러리캡 압박’ 홍창기·박동원 놓친 LG, 비자발적 세대교체 시험대 (dailian.co.kr) https://www.dailian.co.kr/news/view/1730218/?sc=Naver
+- '그리즈만 후계자' 이강인 , 아쉬움 남긴 전반기…꾸준함이 과제 (news1.kr) https://www.news1.kr/sports/overseas-soccer/6395005
+- '26년 4분기 민원처리 우수부서·직원 시상식 (yna.co.kr) https://www.yna.co.kr/view/PYH20261222115400013?input=1196m
+- 김민재 차관, '26년 4분기 민원처리 우수부서·직원 시상식 (yna.co.kr) https://www.yna.co.kr/view/PYH20261222115500013?input=1196m
+- [ 프로야구 ] '두산 이적 ' 박동원, LG 팬들에 자필 편지…"지난 4년간 감사... (newspim.com) https://www.newspim.com/news/view/20261222000359
+- 프로야구 kt, 노히터 달성 경력 로렌젠 영입 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=572812
+- 프로농구 오늘(22일) 경기 일정…삼성 VS 현대모비스 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16306413
+- 대구FC의 스토브 리그 과제 "황재원·고재현을 잡아라" (imaeil.com) https://www.imaeil.com/page/view/2026122211582338904
+- 바르셀로나, '조지아 특급 2호기' 흐비차 동생 노린다… 2010년생 토르니... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315096
+- 선두 턱밑 쫓는 삼성·5연승 질주 가스공사… 프로 토 승부식 151회차, KBL ... (mk.co.kr) https://www.mk.co.kr/article/12240183
+- '굿윈 보내고 올루조비' 5연승 LG, 골밑 보강 승부수 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854207
+- 오타니 멕시코에서 뛸 가능성? 멕시코리그, 장기 폐쇄 접어든 MLB의 선수... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612221154003?pt=nv
+- '전격 이적' LG 우승 포수 두산행, 효자 외인도 아쉬워했다…"많이 보고... (xportsnews.com) https://www.xportsnews.com/article/2231104
+- “손흥민 동상 세워달라”던 전 동료 히샬리송, 토트넘 떠나 튀르키예로 (sports.donga.com) https://sports.donga.com/sports/article/all/20261222/135245598/1
+- [단독] '막노동 화제' 김동성, 양육비 8000만원 마련! 처가 대출 받았다... (xportsnews.com) https://www.xportsnews.com/article/2231101
+- '국가대표 은퇴' 메시 "아쉽지만 옳은 결정…동료들과 함께한 시간 그리... (stoo.com) http://www.stoo.com/article.php?aid=110473275111
+- [오피셜] 또 다른 외국인 감독 K리그 입성…충북청주, 제5대 사령탑으로... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102640
+- 핵심 공격수 디오고, 내년도 대전과 함께 간다 (dtnews24.com) http://www.dtnews24.com/news/articleView.html?idxno=818829
+- '韓 역사상 최고 CB' 김민재 너무 잘했다…선발 자리 내준 '독일 국가대... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701210
+- 황원영 안양시의원, FC안양 선수단 인프라 개선 로드맵 촉구 (breaknews.com) http://www.breaknews.com/1262648
+- 프로야구 kt 위즈, 새 외국인 투수 마이클 로렌젠 영입 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044887

@@ -1,11 +1,11 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-23 07:10 (한국 시간)
+갱신: 2026-12-23 08:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 45건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
+- **혈당** (질환·증상, 기사 46건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
 - **폐암** (질환·증상, 기사 20건)
 - **다이어트** (운동·생활, 기사 17건) · 많이 다룬 방향: 먹는 법, 부작용
-- **독감** (질환·증상, 기사 14건) · 많이 다룬 방향: 에 좋은, 부작용
-- **유산균** (영양제, 기사 14건) · 많이 다룬 방향: 먹는 법
+- **유산균** (영양제, 기사 15건) · 많이 다룬 방향: 먹는 법
+- **독감** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은, 부작용
 - **당뇨** (질환·증상, 기사 12건)
 - **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 에 좋은
 - **고혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용
@@ -18,6 +18,18 @@
 - **비염** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은
 
 ## 최근 24시간 건강 소식
+- 젤리에서 팝핑 분말까지…건기식, '먹는 즐거움'도 경쟁력 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424868
+- 동네 약국서 당뇨병 관리 교육받았더니… 혈당 낮아지고 삶의 질 개선 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633230
+- 청소년 운동 선수 도핑 인식, 유명 선수보다 친구 영향 더 크다 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633229
+- 아침밥 거르는 아이들…비만뿐 아니라 ‘이 위험’도 높아 (kormedi.com) https://kormedi.com/?p=2929369
+- 美 FDA, 머크·모더나 맞춤형 암 백신 우선심사 지정…내년 6월 승인 여... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633225
+- 오태광의 바이오 산책 <139> 산소(O2)와 암 예방 및 치료 (ifs.or.kr) http://www.ifs.or.kr/bbs/board.php?bo_table=News&wr_id=56091
+- 佛 제약사 입센, 1조 원대 혈액암 승부수…차세대 ADC 선점 나섰다 (g-enews.com) https://www.g-enews.com/view.php?ud=202612230750484145fda4f5ab74_1
+- 대원제약, 외부 연구기관 균주 기술 도입…건기식 원료 개발 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261223021036729
+- 군포시, '2026년 지역사회건강조사 홍보' 질병 관리 청장 표창 수상 (eroun.net) https://www.eroun.net/news/articleView.html?idxno=100124
+- 대원제약, 관절 이어 수면ㆍ체지방ㆍ질 건강 으로 유산균 사업 확대 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=260101
+- 北 과일군 연구원들 " 효능 높은 농약 개발 완성" (news1.kr) https://www.news1.kr/photos/8277167
+- [인터뷰] 변화하는 폐렴구균 혈청형…성인 예방 접종이 나아갈 방향은 (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=71043
 - 에이비엘바이오 담도암 신약…美 파트너, 내년 상반기 허가 신청 저울질 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026122210525668500
 - 항암치료 중 극심한 갈증과 잦은 소변⋯빠른 대응이 매우 중요한 까닭 (kormedi.com) https://kormedi.com/?p=2929608
 - “날씬한데 고지혈증?”⋯콜레스테롤 수치 확 높이는 습관 3가지 (kormedi.com) https://kormedi.com/?p=2929474
@@ -36,15 +48,3 @@
 - 새해 운동 계획 짜는 중이라면?…"하루 딱 3분부터" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261222103522BLp
 - "같은 질환에 쓰는 두 약, 무엇이 다를까"…5년 만에 돌아온 '약대약' (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551917
 - 2027년 돈값 하는 영양제 는? (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551898
-- '천연 색소'라 안심했는데…많이 먹은 사람 고혈압 위험 높았다 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551916
-- 담도암 신약 임상 마친 에이비엘바이오, 600만 달러 기술료 받는다 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122305323154028c1ed9d56c_1
-- 거리의 정신 질환 자 지원 자금난, 개빈 뉴섬 주지사 발의안 탓 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513522
-- 한림대의료원, '마이티 한림 4.0 비전' 2026년 연구성과 발표 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733027
-- 패션도 식품 도 화장품으로…K뷰티 열풍에 업종 경계 허물었다[2026년 유... (news1.kr) https://www.news1.kr/industry/distribution/6395393
-- 모닝커피 마셔야 화장실 가는데…두 잔 마시면 오히려 변비? (segye.com) https://www.segye.com/newsView/20261223501062?OutUrl=naver
-- 모닝커피 마셔야 화장실 가는데…두 잔 마시면 효과 없다고? (segye.com) https://www.segye.com/newsView/20261223501062?OutUrl=naver
-- 미 제약사 암젠의 9조 원대 승부수…RNA 신약 개발의 승부처가 바뀐다 (g-enews.com) https://www.g-enews.com/view.php?ud=202612221932145947fda4f5ab74_1
-- “귀만 봐도 치매 압니다” 30년 명의가 경고한 위험 신호 5 (joongang.co.kr) https://www.joongang.co.kr/article/25490036
-- 비만학생 ‘학교에서 발견-병원서 치료’ 시스템 구축해야 (donga.com) https://www.donga.com/news/Health/article/all/20261222/135241487/2
-- 억대 신약의 시대, 건강보험은 어디까지 책임져야 하나[홍은심 기자와 ... (donga.com) https://www.donga.com/news/Health/article/all/20261222/135241467/2
-- 연구실서 싹튼 아토피 기술… 日 제약사와 신약 개발 (donga.com) https://www.donga.com/news/Health/article/all/20261222/135242147/2

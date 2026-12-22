@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-23T07:10:58.512370+09:00",
+ "updated": "2026-12-23T08:10:54.041077+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 45,
+   "count": 46,
    "angles": [
     "먹는 법",
     "효능",
     "부작용"
    ],
    "items": [
+    {
+     "title": "동네 약국서 당뇨병 관리 교육받았더니… 혈당 낮아지고 삶의 질 개선",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633230",
+     "t": "2026-12-23T08:06:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "\"와인 마시면 혈당 떨어진다고?\"... 연말 와인 한잔에 숨은 비밀",
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71703",
@@ -34,12 +40,6 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=854303",
      "t": "2026-12-22T18:10:00+09:00",
      "by": "jemin.com"
-    },
-    {
-     "title": "연속 혈당 측정기부터 인공췌장·AI까지... 달라지는 당뇨병 관리 의 현재...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71772",
-     "t": "2026-12-22T18:00:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -123,9 +123,49 @@
    ]
   },
   {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 15,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "대원제약, 관절 이어 수면ㆍ체지방ㆍ질 건강 으로 유산균 사업 확대",
+     "link": "http://www.newsmp.com/news/articleView.html?idxno=260101",
+     "t": "2026-12-23T07:50:00+09:00",
+     "by": "newsmp.com"
+    },
+    {
+     "title": "휴온스엔, 김치 유래 유산균 담은 'K-면역 유산균' 적용한 건강기능식품 ...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217160",
+     "t": "2026-12-23T02:42:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "김치에서 찾은 기능 성 원료…휴온스엔, 'K-면역 유산균' 출시",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516870",
+     "t": "2026-12-22T16:58:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
+     "title": "휴온스엔, 김치 유래 기능 성 원료로 유산균 제품군 확대",
+     "link": "https://www.press9.kr/news/articleView.html?idxno=90750",
+     "t": "2026-12-22T14:56:00+09:00",
+     "by": "press9.kr"
+    },
+    {
+     "title": "아동엔 유산균·노인엔 단백질…제약사 기부도 '맞춤형'",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124672",
+     "t": "2026-12-22T14:56:00+09:00",
+     "by": "4th.kr"
+    }
+   ]
+  },
+  {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 14,
+   "count": 13,
    "angles": [
     "에 좋은",
     "부작용"
@@ -160,46 +200,6 @@
      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569046",
      "t": "2026-12-21T21:24:00+09:00",
      "by": "idaegu.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 14,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "휴온스엔, 김치 유래 유산균 담은 'K-면역 유산균' 적용한 건강기능식품 ...",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217160",
-     "t": "2026-12-23T02:42:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "김치에서 찾은 기능 성 원료…휴온스엔, 'K-면역 유산균' 출시",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516870",
-     "t": "2026-12-22T16:58:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "휴온스엔, 김치 유래 기능 성 원료로 유산균 제품군 확대",
-     "link": "https://www.press9.kr/news/articleView.html?idxno=90750",
-     "t": "2026-12-22T14:56:00+09:00",
-     "by": "press9.kr"
-    },
-    {
-     "title": "아동엔 유산균·노인엔 단백질…제약사 기부도 '맞춤형'",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124672",
-     "t": "2026-12-22T14:56:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "휴온스엔, 김치 유래 유산균 활용한 면역·장 건강 제품 출시",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142873",
-     "t": "2026-12-22T14:56:00+09:00",
-     "by": "e-science.co.kr"
     }
    ]
   },
@@ -600,6 +600,47 @@
    ]
   },
   {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 5,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "대원제약, 관절 이어 수면ㆍ체지방ㆍ질 건강 으로 유산균 사업 확대",
+     "link": "http://www.newsmp.com/news/articleView.html?idxno=260101",
+     "t": "2026-12-23T07:50:00+09:00",
+     "by": "newsmp.com"
+    },
+    {
+     "title": "'뇌 노화' 앞당기는 주범, 3가지 수면 습관은? ( 연구 )",
+     "link": "https://www.insight.co.kr/news/587158",
+     "t": "2026-12-22T18:06:00+09:00",
+     "by": "insight.co.kr"
+    },
+    {
+     "title": "첨가당 많이 먹으면, 수면의 질 떨어진다… ‘노인 남성’ 주의",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/21/2026122101672.html",
+     "t": "2026-12-21T15:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "쉬어도 피곤한 직장인, 수면 습관·복용약부터 살펴야",
+     "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88890",
+     "t": "2026-12-21T14:18:00+09:00",
+     "by": "ikoreanspirit.com"
+    },
+    {
+     "title": "주말에 몰아 자도 피곤한 이유, 수면은 '시간'보다 '규칙'이 먼저다",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853706",
+     "t": "2026-12-20T20:50:00+09:00",
+     "by": "jemin.com"
+    }
+   ]
+  },
+  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 5,
@@ -676,41 +717,6 @@
      "link": "http://www.whosaeng.com/176410",
      "t": "2026-12-22T12:22:00+09:00",
      "by": "whosaeng.com"
-    }
-   ]
-  },
-  {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 4,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "'뇌 노화' 앞당기는 주범, 3가지 수면 습관은? ( 연구 )",
-     "link": "https://www.insight.co.kr/news/587158",
-     "t": "2026-12-22T18:06:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "첨가당 많이 먹으면, 수면의 질 떨어진다… ‘노인 남성’ 주의",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/21/2026122101672.html",
-     "t": "2026-12-21T15:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "쉬어도 피곤한 직장인, 수면 습관·복용약부터 살펴야",
-     "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88890",
-     "t": "2026-12-21T14:18:00+09:00",
-     "by": "ikoreanspirit.com"
-    },
-    {
-     "title": "주말에 몰아 자도 피곤한 이유, 수면은 '시간'보다 '규칙'이 먼저다",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853706",
-     "t": "2026-12-20T20:50:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },

@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-23 07:10 (한국 시간)
+갱신: 2026-12-23 08:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **전기요금** (생활비·절약, 기사 205건) · 많이 다룬 방향: 절약
 - **김장** (계절 살림, 기사 155건) · 많이 다룬 방향: 추천
-- **난방** (계절 살림, 기사 99건) · 많이 다룬 방향: 절약
+- **난방** (계절 살림, 기사 101건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 22건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의
 - **인테리어** (인테리어·가구, 기사 12건) · 많이 다룬 방향: 추천
@@ -30,10 +30,16 @@
 - **닭가슴살** (식품) 클릭 ▲19% · 블로그 후기 1831917
 
 ## 대형마트소식
-- 트레이더스 많이 언급된 품목: 통밀빵 차이, 대형마트, CJ제일제당
 - 할인행사: 블프(~2027-01-24), 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- GS칼텍스 연말 난방 비 부담 큰 이웃 겨울나기 지원 (e-platform.net) http://www.e-platform.net/news/articleView.html?idxno=108164
+- GS칼텍스, 임직원 참여 ‘에너지효율 개선’ 연말 봉사 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10977825?ref=naver
+- "화이트 크리스마스 올까요" 아침 최저 -4도·수도권 밤 빗방울…보일러... (dailian.co.kr) https://www.dailian.co.kr/news/view/1730799/?sc=Naver
+- 동서발전, 울산 도심에 분산에너지 거점 조성…재생에너지로 공공시설... (g-enews.com) https://www.g-enews.com/view.php?ud=202612230729075531ea13369bfa_1
+- 산업용 전기 요금 최대 14.4원↓…부담 완화 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745973&ref=A
+- 가정용 전기 요금 오를까…"단계적 인상 검토 중" (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008905603&plink=ORI&cooper=NAVER
+- 틈새만 막아도 난방 비 줄어, 시설원예 에너지 절감 요령 (newsam.co.kr) https://www.newsam.co.kr/news/article.html?no=44777
 - 추미애 경기도지사, 에너지부터 의료돌봄까지…사회연대경제 현장 점검 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156231
 - [위키 꿀팁 ] '택배 상자' 잘라 선반에 깔아 보세요…병이 미끄러지지 않... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185571
 - [행복한 동행⑱] " 김장 김치에 담긴 따뜻한 마음에 감동"… 영웅들 마음... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3459354
@@ -47,10 +53,3 @@
 - 내년 4월부터 산업용 전기요금 지역별 차등 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000354514?division=NAVER
 - 전기요금 도 못 내면서 사모펀드에 12% '고금리' 이자?... 바람 잘 날 없... (jbsori.com) http://www.jbsori.com/news/articleView.html?idxno=18402
 - [사설] 전기 료 동결·지역 요금 인하… 한전, AI 전력망 재원 어쩌나 (seoul.co.kr) https://www.seoul.co.kr/news/editOpinion/editorial/2026/12/23/20261223027006?wlog_tag3=naver
-- 산업용 전기 지역 요금 제…남부권 최대 9% 싸진다 (seoul.co.kr) https://www.seoul.co.kr/news/economy/2026/12/23/20261223001003?wlog_tag3=naver
-- 영암 삼호농협, ‘사랑의 김장 나눔행사’ 열어 (nongmin.com) https://www.nongmin.com/article/20261221500492
-- 보증금 1000만원에 월세 61만원…박경혜, 성북구 집 하자 논란 해명 (fnnews.com) https://www.fnnews.com/news/202612222009194376
-- 전기 는 지방서, 투자는 수도권에⋯차등 요금 해법 될까[대한민국 전기 국... (etoday.co.kr) https://www.etoday.co.kr/news/view/2664011
-- [출근길포인트]정부, 2030년까지 공적주택 119만가구 공급…재정 지원 강... (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=330962
-- 전기차 폐배터리의 변신, 제주에선 집 난방 에 쓴다 (donga.com) https://www.donga.com/news/Society/article/all/20261222/135249901/2
-- 가정용 전기요금 , 내년 상반기 인상 추진 (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/23/SRYTNXGK25ALVIT3VXHBN6BMNQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-22 22:08 (한국 시간)
+갱신: 2026-12-22 23:11 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차** (언론사 40곳)
    - 현대차 울산공장 미디어아트 보러 오세요! http://www.ujeil.com/news/articleView.html?idxno=397449
@@ -9,10 +9,10 @@
    - 기아 , PV5 카고 하이루프 사전계약…270만원 인상된 4790만원 https://www.gpkorea.com/news/articleView.html?idxno=149887
    - [오토 뉴스브리핑] 기아 , ‘더 기아 PV5 카고 하이루프’ 계약 개시 https://www.asiatime.co.kr/article/20261222500450
    - 기아 , 적재용량 5165ℓ 'PV5 카고 하이루프' 출시 … 4790만원 http://www.biztribune.co.kr/news/articleView.html?idxno=364884
-3. **자율주행** (언론사 21곳)
+3. **자율주행** (언론사 22곳)
+   - 춘천 도심 누빌 자율주행 버스…내년 1월 4일 첫 운행 http://www.starnewsk.com/news/articleView.html?idxno=62506
    - 춘천 자율주행 버스 내년 1월 4일 정식 운행 https://www.mbceg.co.kr/post/143229
    - 춘천도 ‘ 자율주행 시대’…자율버스 첫 공개 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745581&ref=A
-   - [기자24시] 中 자율주행 질주, 韓은 이제 시동 https://www.mk.co.kr/article/12240530
 4. **박민우** (언론사 25곳)
    - 박민우 현대차·기아 AVP본부장 사장, '2026 자동차인' 산업부문 혁신상 http://www.inews24.com/view/9991043
    - 박민우 현대차 AVP본부 사장, '2026 자동차인' 혁신상 수상 https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250368.html
@@ -21,10 +21,10 @@
    - 출고 4년 만에 냉각수 ‘줄줄’…현대차 전기차 에 무슨 일? https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745717&ref=A
    - K-배터리·소재 신·증설 잇단 제동… 전기차 캐즘 장기화에 '급브레이크... https://sateconomy.co.kr/news/view/1065615029899076
    - [월드 e-브리핑] EU·영국, 전기차 10% 관세 부과 2년 유예 https://www.obsnews.co.kr/news/articleView.html?idxno=1548028
-6. **반도체** (언론사 20곳)
-   - 호남권 반도체 국가산단 7월 지정…미래기술에는 4조 푼다 [2027 경제정책... https://www.fnnews.com/news/202612221808577293
-   - '피지컬 AI 반도체 솔루션' 랜서세미컨덕터, 스타트업 분야 '기업대상' https://www.mt.co.kr/industry/2026/12/22/2026122217063849133
-   - [2027 경제정책] 반도체·IT·조선·자동차·항공, 업종별로 무엇이 달라... https://www.inthenews.co.kr/news/article.html?no=96277
+6. **로봇** (언론사 20곳)
+   - "AI가 물류 로봇 진두지휘"…넥센타이어, 내년 창녕공장에 도입 https://www.gpkorea.com/news/articleView.html?idxno=149891
+   - '로봇으로 세계에 도전하고 배움은 지역에 나누고'…광덕고 학생 2명 '대... https://www.ikbc.co.kr/article/view/kbc202612220073
+   - 넥센타이어 “AI 로봇 오케스트레이터가 공장 라인 지휘” https://www.busan.com/view/busan/view.php?code=2026122217335979579
 
 ## 지금 화제인 차
 - **사이버트럭** 기사 19건 · 중고차 시세
@@ -54,28 +54,33 @@
    - "현금 챙기고 가족 암호 정하세요"‥AI 해킹 공포 https://imnews.imbc.com/replay/2026/nwdesk/article/10002462_37004.html
    - 글로벌 사모펀드 운용사 아디안 해킹 …한국 고객 개인정보 유출 가능성 https://www.dailysecu.com/news/articleView.html?idxno=210442
    - [뉴스분석] ‘대 해킹 시대’ 연 AI… 방어수단 전략도 AI 뿐 https://www.kyeongin.com/article/1777382
-2. **유출** (언론사 26곳)
+2. **유출** (언론사 27곳)
+   - 섹타나인 또 정보 유출…주민번호·계좌번호까지 http://www.4th.kr/news/articleView.html?idxno=2124730
+   - 명품 시계 롤렉스도 뚫렸다…국내 고객 개인정보 유출 https://www.news1.kr/industry/distribution/6395762
    - 통지 늦어 제재받았던 SPC 섹타나인…한 달 지나 드러난 주민번호 유출 https://www.greened.kr/news/articleView.html?idxno=358349
-   - 섹타나인, 개인정보 추가 유출 확인 … 주민번호·계좌번호까지 노출 http://www.worktoday.co.kr/news/articleView.html?idxno=94295
-   - SPC 계열 섹타나인, 개인정보 추가 유출 확인…주민등록번호·계좌번호... https://www.dailysecu.com/news/articleView.html?idxno=210444
 3. **반도체** (언론사 25곳)
+   - 유럽, 미국 매치법 통과에 반발…ASML " 반도체 공급망 교란"(종합) https://www.yna.co.kr/view/AKR20261222174151082?input=1195m
+   - [마켓인사이드] 미국 반도체 수출규제 파장…엔비디아 타격, 삼성전자·... https://www.news2day.co.kr/article/20261222500370
    - 미, 중국 반도체 본격 ‘통제’나섰다…중국도 강력 대응 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745737&ref=A
-   - [아주경제 오늘의 뉴스 종합] 반도체 가 이끄는 고성장…내년 경상흑자 ... https://www.ajunews.com/view/20261222212335786
-   - 산업부, 美 반도체 수출통제 강화에 업계 와 대응방안 점검 https://www.m-i.kr/news/articleView.html?idxno=2034332
 4. **보안** (언론사 22곳)
    - 안양시, 올해 경기도 시군 정보 보안 관리 실태 평가 1위 https://www.getnews.co.kr/news/articleView.html?idxno=891675
    - 안양시, 경기도 31개 시군 정보 보안 평가 1위 http://www.newstown.co.kr/news/articleView.html?idxno=726486
    - [단독] 한전에 이어 수자원공사까지…공기업 조달망 보안 비상 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745683&ref=A
-5. **삼성전자** (언론사 16곳)
+5. **삼성전자** (언론사 17곳)
+   - 삼성전자 노태문, 내년 TV·가전·폰에 에이전틱 AI 탑재…맡길 범위는... https://www.wikitree.co.kr/articles/1185541
+   - [마켓인사이드] 미국 반도체 수출규제 파장…엔비디아 타격, 삼성전자·... https://www.news2day.co.kr/article/20261222500370
    - 스마트폰 AP 2년 연속 한파 전망...삼성전자 '엑시노스2700, 새 돌파구될... https://sateconomy.co.kr/news/view/1065616689041153
-   - 삼성전자 메모리 TAI 100%…내년 1월 OPI·3월 자사주 성과급 추가 https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221927366070504
-   - 삼성전자 메모리 TAI 100%…내년 OPI 이어 DS 자사주 성과급 별도 지급 https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221927366070504
 6. **에이전트** (언론사 15곳)
    - LGU+·피클, AI 에이전트 전선 확대 http://www.00news.co.kr/news/articleView.html?idxno=109038
    - 노태문 “모든 완제품에 AI 에이전트 적용”…위기 돌파 승부수 https://www.sedaily.com/article/20129959?ref=naver
    - 다른 에이전트보다 왜 부족한가 했더니…‘모두의 AI ’, 플랫폼 편향성... https://biz.heraldcorp.com/article/10976837?ref=naver
 
 ## 최근 자동차·오토바이 소식
+- 정부가 공짜 AI 나눠 주는 시대… 국민에게 필요한 건 ‘골라 쓸 자유’... (donga.com) https://www.donga.com/news/Opinion/article/all/20261222/135250807/2
+- CES 2027, 피지컬 AI의 진짜 실력은 어디서 드러날까 (betanews.net) https://www.betanews.net/article/view/beta202612220118
+- 패딩도 자동차도 B/W…한국인은 왜 색깔을 잃어버렸을까 (weekly.khan.co.kr) https://weekly.khan.co.kr/article/202612222243011
+- "차값 얼마까지 깎아줄래?"…이젠 AI가 자동차 값 깎는다 (newsis.com) https://www.newsis.com/view/NISX20261222_0003920150
+- 춘천 도심 누빌 자율주행 버스…내년 1월 4일 첫 운행 (starnewsk.com) http://www.starnewsk.com/news/articleView.html?idxno=62506
 - [포커스] '중고차 구매대출 3년' 카카오뱅크, 다음 승부처는 할부금융 (startuptoday.co.kr) https://www.startuptoday.co.kr/news/articleView.html?idxno=822765
 - 현대차 울산공장 미디어아트 보러 오세요! (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=397449
 - 현대차 울산공장 물류타워 미디어아트로 수놓아 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589651
@@ -91,13 +96,21 @@
 - AI 열풍에 전력 인프라 新강자 ‘우뚝’ (mk.co.kr) https://www.mk.co.kr/article/12237726
 - “미국의 알래스카 투자 압박…상업적 합리성 여부 따질 것” (khan.co.kr) https://www.khan.co.kr/article/202612222055005
 - 정부, 내년 성장률 3.9% 전망…민생·첨단산업에 50조원 투입 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3790228
-- [월드 e-브리핑] EU·영국, 전기차 10% 관세 부과 2년 유예 (obsnews.co.kr) https://www.obsnews.co.kr/news/articleView.html?idxno=1548028
-- "AI가 물류 로봇 진두지휘"…넥센타이어, 내년 창녕공장에 도입 (gpkorea.com) https://www.gpkorea.com/news/articleView.html?idxno=149891
-- [미리보는 이데일리 신문] ‘닥치고 AI투자’ 부메랑 맞은 농슬라 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=05874486645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 잠든 사이 AI가 머리 위치 조절…텐마인즈 ‘AI 슬립봇 프로’, 임상연... (venturesquare.net) https://www.venturesquare.net/1139409/
-- 박민우 현대차·기아 AVP본부장 사장, '2026 자동차인' 산업부문 혁신상 (inews24.com) http://www.inews24.com/view/9991043
 
 ## 최근 IT 소식
+- 삼성전자 노태문, 내년 TV·가전·폰에 에이전틱 AI 탑재…맡길 범위는... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185541
+- 취약 비트코인 동결하는 체인에 투자자 몰릴 것…샤울로프 “보유 코인... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185542
+- 섹타나인 또 정보 유출…주민번호·계좌번호까지 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124730
+- [증권가H] 증권사 모험자본 투자 인정 폭 넓힌다…벤처 회수시장 지원 ... (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=897439
+- 바다에 버려진 쓰레기만 400만 개! 해양 청소 자동화 게임 '딥 스윕' 첫... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229463
+- 정부가 공짜 AI 나눠 주는 시대… 국민에게 필요한 건 ‘골라 쓸 자유’... (donga.com) https://www.donga.com/news/Opinion/article/all/20261222/135250807/2
+- 유럽, 미국 매치법 통과에 반발…ASML " 반도체 공급망 교란"(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261222174151082?input=1195m
+- [미국 특징주] 인텔, 中서 AI 칩 200만개 구매 약정 확보…엔비디아 빈자... (newspim.com) https://www.newspim.com/news/view/20261222001195
+- “집에 비상용 현금 꼭 챙겨둬라” 심상찮은 경고…60만명 정보 털리자... (sedaily.com) https://www.sedaily.com/article/20129982?ref=naver
+- 우주에서 AI 가 신약 개발 실험한다…스페이스린텍, 중기부 DCP 선정으로... (venturesquare.net) https://www.venturesquare.net/1139490/
+- [마켓인사이드] 미국 반도체 수출규제 파장…엔비디아 타격, 삼성전자·... (news2day.co.kr) https://www.news2day.co.kr/article/20261222500370
+- 홈 콘솔 지정 안 했다면 GTA 6도 실행 불가…Xbox 로그인 먹통에 게임패... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185537
+- 명품 시계 롤렉스도 뚫렸다…국내 고객 개인정보 유출 (news1.kr) https://www.news1.kr/industry/distribution/6395762
 - 애플, 표적 공격에 악용된 아이폰 제로데이 올해 세 번째 차단…hotd0g는... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185535
 - 서울시의회 환경수자원위원회, 관악산 대기환경측정소 방문해 주요시설... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=325761
 - 이니시아 INIT, 바이낸스 마진 퇴출 앞두고 35% 급락…현물 거래는 계속... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185534
@@ -105,16 +118,3 @@
 - 통지 늦어 제재받았던 SPC 섹타나인…한 달 지나 드러난 주민번호 유출 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=358349
 - 안양시, 올해 경기도 시군 정보 보안 관리 실태 평가 1위 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=891675
 - SK하이닉스, 美 실리콘밸리에 AI 데이터센터 구축…엔비디아·AMD와 메모... (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=572986
-- 적을 너무 잘 잡아도 문제다! '슬라임즈: 모어 파이어파워!', 한국어 데... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229456
-- 코스피 2.21% 하락 5천173선 마감…외국인 13일 연속 '팔자' (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=890200
-- 스마트폰 AP 2년 연속 한파 전망...삼성전자 '엑시노스2700, 새 돌파구될... (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065616689041153
-- 미, 중국 반도체 본격 ‘통제’나섰다…중국도 강력 대응 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745737&ref=A
-- [아주경제 오늘의 뉴스 종합] 반도체 가 이끄는 고성장…내년 경상흑자 ... (ajunews.com) https://www.ajunews.com/view/20261222212335786
-- 고려아연, 희소금속 앞세워 도약 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589593
-- 中 샤오펑, 광저우서 레벨4 로보택시 일반인 서비스 개시 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50234
-- “최고 성능 쓰고 싶으면 1억달러 내라”...본색 드러낸 오픈AI·앤트로... (mk.co.kr) https://www.mk.co.kr/article/12240736
-- 한국어 지원 스팀 게임 이 신작 매출 89% 차지… 게임 센서 “인과 아닌 상... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185524
-- 산업부, 美 반도체 수출통제 강화에 업계 와 대응방안 점검 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2034332
-- 안양시, 경기도 31개 시군 정보 보안 평가 1위 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726486
-- 웍스피어, 송미선 체제서 잡코리아·알바몬 AI 매칭 강화 (thedailypost.kr) https://www.thedailypost.kr/news/articleView.html?idxno=118207
-- LG유플러스, 'AI 안심'부터 교육 혜택까지…무너폰3로 키즈폰 시장 공략 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156109

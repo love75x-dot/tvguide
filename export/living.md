@@ -1,10 +1,10 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-22 22:08 (한국 시간)
+갱신: 2026-12-22 23:11 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **전기요금** (생활비·절약, 기사 196건) · 많이 다룬 방향: 절약
-- **김장** (계절 살림, 기사 148건) · 많이 다룬 방향: 추천
-- **난방** (계절 살림, 기사 95건) · 많이 다룬 방향: 절약
-- **관리비** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약
+- **전기요금** (생활비·절약, 기사 197건) · 많이 다룬 방향: 절약
+- **김장** (계절 살림, 기사 149건) · 많이 다룬 방향: 추천
+- **난방** (계절 살림, 기사 96건) · 많이 다룬 방향: 절약
+- **관리비** (생활비·절약, 기사 22건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의
 - **인테리어** (인테리어·가구, 기사 12건) · 많이 다룬 방향: 추천
 - **생활비** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약, 추천, 방법
@@ -34,7 +34,12 @@
 - 할인행사: 블프(~2027-01-24), 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 무안군, '따뜻한 겨울나기'... 난방 용품 2,500만 원과 이불 30채 기탁 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=521282
+- 눈 뜨면 이자만 126억원… 전기요금 동결에 한전 '첩첩산중' (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612220218&t=NN
+- 공릉동 비선어린이집 아이들 김장 ·바자회로 모은 118만5000원 노원문화... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10977729?ref=naver
+- 아유미, 남편도 비싸다고 욕한 고가 주방용품 … “칼 한 자루에 30만원·... (isplus.com) https://isplus.com/article/view/isp202612220189
 - 동대문구, 난방 비 부담 큰 이웃에 겨울이불 470채 지원 (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=325750
+- 박희정 용인특례시의원, 공무국외출장 사무 관리비 1억 7786만 원 증빙 요... (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726501
 - '지산지소' 내세운 산업용 지역 요금 제인데… 울산, 높은 자급률에도 홀... (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=397447
 - 울산 역차별 지역 요금 제 전면 보완해야 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589600
 - 홈플러스 영주·문경점, 단전 위기..영주시 "유예 요청" (andongmbc.co.kr) http://andongmbc.co.kr/adboard/NewsView86399
@@ -49,8 +54,3 @@
 - 산업용 전기 지역 요금 제..부산 1kWh당 최대 14.4원↓ (busanmbc.co.kr) https://busanmbc.co.kr/01_new/new01_view.asp?idx=292231
 - 열사들 잠든 곳에… 관리비 청구서 붙인 세상 [국가 외면 ‘민주화성지... (kyeongin.com) https://www.kyeongin.com/article/1777407
 - 서울에서 멀수록 산업용 전기 싸진다‥한전 부담에 요금 인상 압박? (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nwdesk/article/10002465_37004.html
-- 바싹 마른 물티슈, 제발 창틀로 가져가세요… 이렇게 쉬운 방법을 의외... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185443
-- 용인시의회 박희정 의원, 시장 공무국외출장 예산 집행·증빙 관리 투명... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3790205
-- 산업용 전기요금 차등제, 수도권 찔끔 인하… 역차별에 ‘허탈’ (kyeongin.com) https://www.kyeongin.com/article/1777395
-- 전력 도매가격 차등제…전남광주 재생에너지 산업 변수 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797937800806594277
-- 원전지역 찔끔 혜택…변질된 차등 요금 제(종합) (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261223.22001007569

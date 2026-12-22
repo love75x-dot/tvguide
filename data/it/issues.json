@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:08:39.519556+09:00",
+ "updated": "2026-12-22T23:11:10.034006+09:00",
  "all": [
   {
    "name": "해킹",
@@ -39,8 +39,20 @@
   },
   {
    "name": "유출",
-   "count": 26,
+   "count": 27,
    "items": [
+    {
+     "title": "섹타나인 또 정보 유출…주민번호·계좌번호까지",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124730",
+     "t": "2026-12-22T23:04:00+09:00",
+     "by": "4th.kr"
+    },
+    {
+     "title": "명품 시계 롤렉스도 뚫렸다…국내 고객 개인정보 유출",
+     "link": "https://www.news1.kr/industry/distribution/6395762",
+     "t": "2026-12-22T22:18:00+09:00",
+     "by": "news1.kr"
+    },
     {
      "title": "통지 늦어 제재받았던 SPC 섹타나인…한 달 지나 드러난 주민번호 유출",
      "link": "https://www.greened.kr/news/articleView.html?idxno=358349",
@@ -58,18 +70,6 @@
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210444",
      "t": "2026-12-22T20:08:00+09:00",
      "by": "dailysecu.com"
-    },
-    {
-     "title": "AI 기업 업스테이지, 개발자 콘솔 이용자 개인정보 ·결제 정보 유출",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210443",
-     "t": "2026-12-22T19:54:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "섹타나인, 개인정보 추가 유출 확인…주민번호·카드번호 포함",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261222194519ezT",
-     "t": "2026-12-22T19:46:00+09:00",
-     "by": "yonhapnewstv.co.kr"
     }
    ]
   },
@@ -77,6 +77,18 @@
    "name": "반도체",
    "count": 25,
    "items": [
+    {
+     "title": "유럽, 미국 매치법 통과에 반발…ASML \" 반도체 공급망 교란\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261222174151082?input=1195m",
+     "t": "2026-12-22T22:52:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "[마켓인사이드] 미국 반도체 수출규제 파장…엔비디아 타격, 삼성전자·...",
+     "link": "https://www.news2day.co.kr/article/20261222500370",
+     "t": "2026-12-22T22:26:00+09:00",
+     "by": "news2day.co.kr"
+    },
     {
      "title": "미, 중국 반도체 본격 ‘통제’나섰다…중국도 강력 대응",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745737&ref=A",
@@ -94,18 +106,6 @@
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2034332",
      "t": "2026-12-22T21:26:00+09:00",
      "by": "m-i.kr"
-    },
-    {
-     "title": "수출 1조달러 시대 연 반도체 투톱",
-     "link": "https://www.mk.co.kr/article/12237735",
-     "t": "2026-12-22T21:01:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "달걀 수거부터 화재 진압 로봇까지…국산 AI 반도체 실증 성과 공개",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890188",
-     "t": "2026-12-22T20:34:00+09:00",
-     "by": "gokorea.kr"
     }
    ]
   },
@@ -147,8 +147,20 @@
   },
   {
    "name": "삼성전자",
-   "count": 16,
+   "count": 17,
    "items": [
+    {
+     "title": "삼성전자 노태문, 내년 TV·가전·폰에 에이전틱 AI 탑재…맡길 범위는...",
+     "link": "https://www.wikitree.co.kr/articles/1185541",
+     "t": "2026-12-22T23:10:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[마켓인사이드] 미국 반도체 수출규제 파장…엔비디아 타격, 삼성전자·...",
+     "link": "https://www.news2day.co.kr/article/20261222500370",
+     "t": "2026-12-22T22:26:00+09:00",
+     "by": "news2day.co.kr"
+    },
     {
      "title": "스마트폰 AP 2년 연속 한파 전망...삼성전자 '엑시노스2700, 새 돌파구될...",
      "link": "https://sateconomy.co.kr/news/view/1065616689041153",
@@ -166,18 +178,6 @@
      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221927366070504",
      "t": "2026-12-22T19:40:00+09:00",
      "by": "dnews.co.kr"
-    },
-    {
-     "title": "내년부터 공장 팔아도 영업이익…삼성전자·현대차 실적 비교법 바뀐다",
-     "link": "https://sateconomy.co.kr/news/view/1065605227224670",
-     "t": "2026-12-22T18:36:00+09:00",
-     "by": "sateconomy.co.kr"
-    },
-    {
-     "title": "삼성전자, 협력사 가족들과 영화관 나들이",
-     "link": "https://www.fnnews.com/news/202612221821117775",
-     "t": "2026-12-22T18:22:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },

@@ -1,15 +1,15 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-22 22:08 (한국 시간)
+갱신: 2026-12-22 23:11 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 48건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
+- **혈당** (질환·증상, 기사 46건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
 - **폐암** (질환·증상, 기사 19건)
 - **다이어트** (운동·생활, 기사 15건) · 많이 다룬 방향: 부작용, 먹는 법
-- **유산균** (영양제, 기사 15건) · 많이 다룬 방향: 먹는 법
 - **독감** (질환·증상, 기사 14건) · 많이 다룬 방향: 에 좋은, 부작용
+- **유산균** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법
 - **당뇨** (질환·증상, 기사 12건)
-- **김치** (식품·제철, 기사 11건)
 - **혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
 - **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
+- **김치** (식품·제철, 기사 10건)
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 효능
 - **프로바이오틱스** (영양제, 기사 7건)
 - **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
@@ -18,6 +18,9 @@
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- [인천대학교 사회적기업 창업지원사업] 과학적 근거 기반 지역사회 운동 ... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612226482d
+- 무안군, '2026년 청정전남 으뜸마을'... 조암동마을 방한용품 전달 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=521281
+- 엘리베이터 대신 하루 50계단, 심장병·뇌졸중 위험 20% 갈랐다 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854355
 - 자율수술 로봇부터 노화 제어까지…복지부, 보건의료 유망기술 30개 육... (sedaily.com) https://www.sedaily.com/article/20129981?ref=naver
 - 셀트리온, 4중 작용 비만치료제 美 임상신청 1월로 앞당겨 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364915
 - 혈액암 이겨낸 허지웅, 흰머리 가득한 근황⋯환갑잔치서 눈물까지? (kormedi.com) https://kormedi.com/?p=2929419
@@ -45,6 +48,3 @@
 - ‘비염 예방’ 영양제·반입차단 직구식품…온라인 위반 334건 적발 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979135
 - 18세 이전 전기경련치료 경험자 90% "기억력 손상"…英 연구 진, 미성년자... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633058
 - [한 손 뉴스] 담뱃갑에 ‘흡연의 끝은 폐암’…더 섬뜩한 경고 문구 싣... (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261223.22002007427
-- ' 좋은 음식 ·나쁜 음식 ' 구분하는 습관, 오히려 건강 해칠 수도 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633056
-- AI 건강위협 대응 범부처위원회 신설 '제안' (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248872
-- 심방세동 치료 전 생활습관 개선했더니…회복 빨라지고 추가 시술 절반... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633055

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T22:08:39.519556+09:00",
+ "updated": "2026-12-22T23:11:10.034006+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 48,
+   "count": 46,
    "angles": [
     "먹는 법",
     "효능",
@@ -123,46 +123,6 @@
    ]
   },
   {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 15,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "김치에서 찾은 기능 성 원료…휴온스엔, 'K-면역 유산균' 출시",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516870",
-     "t": "2026-12-22T16:58:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "휴온스엔, 김치 유래 기능 성 원료로 유산균 제품군 확대",
-     "link": "https://www.press9.kr/news/articleView.html?idxno=90750",
-     "t": "2026-12-22T14:56:00+09:00",
-     "by": "press9.kr"
-    },
-    {
-     "title": "아동엔 유산균·노인엔 단백질…제약사 기부도 '맞춤형'",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124672",
-     "t": "2026-12-22T14:56:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "휴온스엔, 김치 유래 유산균 활용한 면역·장 건강 제품 출시",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142873",
-     "t": "2026-12-22T14:56:00+09:00",
-     "by": "e-science.co.kr"
-    },
-    {
-     "title": "휴온스엔, 김치 유래 유산균 신제품 'K-면역 유산균' 출시",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=157989",
-     "t": "2026-12-22T13:56:00+09:00",
-     "by": "ziksir.com"
-    }
-   ]
-  },
-  {
    "name": "독감",
    "kind": "질환·증상",
    "count": 14,
@@ -204,6 +164,46 @@
    ]
   },
   {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 13,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "김치에서 찾은 기능 성 원료…휴온스엔, 'K-면역 유산균' 출시",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516870",
+     "t": "2026-12-22T16:58:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
+     "title": "휴온스엔, 김치 유래 기능 성 원료로 유산균 제품군 확대",
+     "link": "https://www.press9.kr/news/articleView.html?idxno=90750",
+     "t": "2026-12-22T14:56:00+09:00",
+     "by": "press9.kr"
+    },
+    {
+     "title": "아동엔 유산균·노인엔 단백질…제약사 기부도 '맞춤형'",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124672",
+     "t": "2026-12-22T14:56:00+09:00",
+     "by": "4th.kr"
+    },
+    {
+     "title": "휴온스엔, 김치 유래 유산균 활용한 면역·장 건강 제품 출시",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142873",
+     "t": "2026-12-22T14:56:00+09:00",
+     "by": "e-science.co.kr"
+    },
+    {
+     "title": "휴온스엔, 김치 유래 유산균 신제품 'K-면역 유산균' 출시",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157989",
+     "t": "2026-12-22T13:56:00+09:00",
+     "by": "ziksir.com"
+    }
+   ]
+  },
+  {
    "name": "당뇨",
    "kind": "질환·증상",
    "count": 12,
@@ -238,44 +238,6 @@
      "link": "https://www.hankyung.com/article/2026122136071",
      "t": "2026-12-21T17:33:00+09:00",
      "by": "hankyung.com"
-    }
-   ]
-  },
-  {
-   "name": "김치",
-   "kind": "식품·제철",
-   "count": 11,
-   "angles": [],
-   "items": [
-    {
-     "title": "김치에서 찾은 기능 성 원료…휴온스엔, 'K-면역 유산균' 출시",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516870",
-     "t": "2026-12-22T16:58:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "휴온스엔, 김치 유래 기능 성 원료로 유산균 제품군 확대",
-     "link": "https://www.press9.kr/news/articleView.html?idxno=90750",
-     "t": "2026-12-22T14:56:00+09:00",
-     "by": "press9.kr"
-    },
-    {
-     "title": "휴온스엔, 김치 유래 유산균 활용한 면역·장 건강 제품 출시",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142873",
-     "t": "2026-12-22T14:56:00+09:00",
-     "by": "e-science.co.kr"
-    },
-    {
-     "title": "휴온스엔, 김치 유래 유산균 신제품 'K-면역 유산균' 출시",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=157989",
-     "t": "2026-12-22T13:56:00+09:00",
-     "by": "ziksir.com"
-    },
-    {
-     "title": "휴온스엔, 김치 유래 면역 기능 성 유산균 제품 선보여",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612221329406900204ead0791_12",
-     "t": "2026-12-22T13:32:00+09:00",
-     "by": "lawissue.co.kr"
     }
    ]
   },
@@ -357,6 +319,44 @@
      "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095042",
      "t": "2026-12-21T15:52:00+09:00",
      "by": "kyongbuk.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "김치",
+   "kind": "식품·제철",
+   "count": 10,
+   "angles": [],
+   "items": [
+    {
+     "title": "김치에서 찾은 기능 성 원료…휴온스엔, 'K-면역 유산균' 출시",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516870",
+     "t": "2026-12-22T16:58:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
+     "title": "휴온스엔, 김치 유래 기능 성 원료로 유산균 제품군 확대",
+     "link": "https://www.press9.kr/news/articleView.html?idxno=90750",
+     "t": "2026-12-22T14:56:00+09:00",
+     "by": "press9.kr"
+    },
+    {
+     "title": "휴온스엔, 김치 유래 유산균 활용한 면역·장 건강 제품 출시",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142873",
+     "t": "2026-12-22T14:56:00+09:00",
+     "by": "e-science.co.kr"
+    },
+    {
+     "title": "휴온스엔, 김치 유래 유산균 신제품 'K-면역 유산균' 출시",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157989",
+     "t": "2026-12-22T13:56:00+09:00",
+     "by": "ziksir.com"
+    },
+    {
+     "title": "휴온스엔, 김치 유래 면역 기능 성 유산균 제품 선보여",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612221329406900204ead0791_12",
+     "t": "2026-12-22T13:32:00+09:00",
+     "by": "lawissue.co.kr"
     }
    ]
   },

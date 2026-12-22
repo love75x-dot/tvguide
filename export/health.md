@@ -1,12 +1,12 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-22 16:11 (한국 시간)
+갱신: 2026-12-22 16:29 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 50건) · 많이 다룬 방향: 먹는 법, 부작용
+- **혈당** (질환·증상, 기사 48건) · 많이 다룬 방향: 먹는 법, 부작용
 - **다이어트** (운동·생활, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법, 효능
 - **유산균** (영양제, 기사 16건) · 많이 다룬 방향: 먹는 법
-- **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 에 좋은
 - **폐암** (질환·증상, 기사 15건)
 - **당뇨** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은
+- **혈압** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은
 - **고혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용
 - **독감** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용
 - **김치** (식품·제철, 기사 10건)
@@ -18,7 +18,20 @@
 - **비염** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은
 
 ## 최근 24시간 건강 소식
+- 손동민 안산대 교수, 심뇌혈관 질환 예방 관리 공로 복지부장관 표창 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5098280
+- 광주웰니스내과의원 개원 2주년, "검진을 넘어 미래 건강까지 함께하는... (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=37170
+- [춘추세평] 추위를 이기는 가장 좋은 방법은 '움직임'이다 (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1339977
+- 한림대의료원, 원내 연구비 30억…창업·의료기기 임상으로 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261222010009304
+- 중국 신장서 메르스 3명…입국 여행객 23일부터 건강상태 신고 의무화 (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158727
+- 청소년 AI 중독·기후위기까지… '미래 건강위험' 선제 대응 방향 논의 (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158728
+- ‘몸신의 탄생’ 체중보다 중요한 건 허리둘레?…생명을 위협하는 복부... (ichannela.com) https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000565683
+- LG생활건강 피지오겔, 피부과 전문의들과 '학술 자문단' 가동 (hbnpress.com) https://hbnpress.com/news/view/1065597462539219
+- 참여자치지역 운동 연대 "3대 메가프로젝트 검증자료 없다"…공공투자 '깜... (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=246756
+- 농심, 美 냉동김밥 열풍 이끈 식품 업체 ‘올곧’에 150억 투자 (viva100.com) https://www.viva100.com/article/20261222501083
+- 한미약품, 대한당뇨병학회 '블루트리 캠페인' 참여…임직원 인식 개선 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=332681
+- 12월 말에 독감 주사 맞아도 늦지 않았다, 항체까지 딱 '2주' 걸린다 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854256
 - 올리브유, 볶기보다 저온 조리가 건강 에 유리…항산화 성분 더 많이 보... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633034
+- 동지엔 팥죽만 먹는 줄 알았는데... 동짓날 주고받는다는 '뜻밖의 선물... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185460
 - 순천시, 한파 대비 한랭 질환 예방 수칙 홍보...응급실 감시체계 운영 (hg-times.com) https://www.hg-times.com/news/articleView.html?idxno=308092
 - K푸드 넘어 ' 건강기능식품 ' 정조준…韓 식품기업, 해외서 새 성장축 키... (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=92045
 - 중장년층, 노안·백내장 동시 발생 예방 하려면 눈 관리 제때해야 (newstomato.com) http://www.newstomato.com/ReadNews.aspx?no=1325093&inflow=N
@@ -35,16 +48,3 @@
 - 한미약품, 대한당뇨병학회 ‘블루트리 캠페인’ 동참… 질환 인식 개선 ... (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612221543197843de3f0aa1be_7
 - 고령화·기후변화부터 AI 중독까지…미래 건강위험 대응 모색 (newsis.com) https://www.newsis.com/view/NISX20261222_0003919221
 - 한미약품, '블루트리 캠페인' 동참...당뇨병 예방 ·관리 인식 확산 (newspost.kr) https://www.newspost.kr/news/articleView.html?idxno=228735
-- "늘 건강 하세요" 대전 덕암동 복지만두레, 동지 팥죽 나눔 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119338
-- 전자레인지로 완성하는 당뇨환자용 한끼…풀무원 ‘211 당케어식단’ 먹... (news2day.co.kr) https://www.news2day.co.kr/article/20261222500252
-- 두 달에 한 번 염색하는 중년여성, 대장암 위험 2배였다 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103035
-- 허리디스크 양방향척추내시경, 절개 범위보다 중요한 정확한 진단 [ 건강 ... (sports.donga.com) https://sports.donga.com/life/article/all/20261222/135247313/1
-- 양평군, 비대면 건강 관리 프로그램 '스마트 경로당' 마무리 (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=663085
-- 암 치료 성적 높아졌지만 진단 시기가 관건… 정기검진·조기 관리 필요 (livesnews.com) https://www.livesnews.com/news/article.html?no=67360
-- [메디톡] 추운 날씨에 늘어나는 낙상사고, 척추압박골절 예방 과 관리 중... (kyosu.net) https://www.kyosu.net/news/articleView.html?idxno=214099
-- [제약 레이더] JW이종호재단·대원제약·한미약품, 건강 증진…영양제 ... (thevaluenews.co.kr) http://www.thevaluenews.co.kr/news/view.php?idx=204658
-- 서울시간호사회, '서울간호학술대회' 성료...우수 간호 연구 성과 공유 (rapportian.com) https://www.rapportian.com/news/articleView.html?idxno=243986
-- 독감 후 중이염, 축농증 주의보…누런 콧물ㆍ귀 통증 계속된다면? (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=145881
-- 안성시 명목보건진료소, 농촌 건강관리 ‘성과 인정받아’ (sports.donga.com) https://sports.donga.com/region/article/all/20261222/135247074/1
-- 양구군, 지방자치 경쟁력 '건강문화' 전국 군 1위 (newsis.com) https://www.newsis.com/view/NISX20261222_0003918816
-- 영양제 넘어 일상 먹거리로… 식품 업계 '웰니스' 승부수 (g-enews.com) https://www.g-enews.com/view.php?ud=202612221459488863740eacf404_1

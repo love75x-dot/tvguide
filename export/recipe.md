@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-22 16:11 (한국 시간)
+갱신: 2026-12-22 16:29 (한국 시간)
 ## 지금 뜨는 요리
 - **대파소고기덮밥** (알토란)
 - **고추장석쇠구이** (알토란)
@@ -23,5 +23,5 @@
 - 아이유, 정규 6집 트랙리스트 공개 …타이틀곡은 '굿 걸 레시피 ' (tvdaily.co.kr) http://www.tvdaily.co.kr/read.php3?aid=17978161921814140010
 - 아이유, 정규 6집 트랙리스트 공개 …타이틀 '굿 걸 레시피 ' (newsis.com) https://www.newsis.com/view/NISX20261221_0003916918
 - 알토란 성리, 대파소고기덮밥→고추장석쇠구이 맛집 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612200063
-- '알토란' 성리 대파소고기덮밥→상주 고추장석쇠구이 맛집 소개 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/306945
-- '알토란' 성리 '대파소고기덮밥'부터 '고추장돼지구이' 레시피 까지 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787622
+- ' 알토란 ' 성리 대파소고기덮밥→상주 고추장석쇠구이 맛집 소개 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/306945
+- ' 알토란 ' 성리 '대파소고기덮밥'부터 '고추장돼지구이' 레시피 까지 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3787622

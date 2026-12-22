@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T16:11:00.385029+09:00",
+ "updated": "2026-12-22T16:29:10.509154+09:00",
  "topics": [
   {
    "name": "이강인",
    "kind": "축구",
-   "count": 77,
+   "count": 78,
    "angles": [
     "이적·계약",
     "경기 결과",
@@ -12,6 +12,18 @@
     "부상"
    ],
    "items": [
+    {
+     "title": "아틀레티코 수뇌부 '오피셜' 공식 입장, '韓 에이스' 이강인 감독 교체...",
+     "link": "https://www.sportschosun.com/football/2026-12-22/202612220100127870009606",
+     "t": "2026-12-22T16:25:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "이강인, 2년 연속 KFA 올해의 선수상 선정…여자부 김혜리 첫 수상",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97275",
+     "t": "2026-12-22T16:20:00+09:00",
+     "by": "mediafine.co.kr"
+    },
     {
      "title": "이강인, 2년 연속 대한축구협회 올해의 선수 수상",
      "link": "https://www.kukinews.com/article/view/kuk202612220169?mtm_campaign=naver",
@@ -29,18 +41,6 @@
      "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751438",
      "t": "2026-12-22T16:05:00+09:00",
      "by": "polinews.co.kr"
-    },
-    {
-     "title": "'차범근 넘은' 손흥민도 못 막았다! 이젠 확실히 '이강인 천하'... KFA 올...",
-     "link": "https://www.starnewskorea.com/sports/2026/12/22/2026122215541690791",
-     "t": "2026-12-22T16:03:00+09:00",
-     "by": "starnewskorea.com"
-    },
-    {
-     "title": "이제는 ‘이강인 시대’…기성용·손흥민 이어 역대 3번째 2년 연속 ‘K...",
-     "link": "https://sports.khan.co.kr/article/202612221602003?pt=nv",
-     "t": "2026-12-22T16:03:00+09:00",
-     "by": "sports.khan.co.kr"
     }
    ]
   },
@@ -89,14 +89,19 @@
   {
    "name": "K리그",
    "kind": "축구",
-   "count": 51,
+   "count": 50,
    "angles": [
     "경기 결과",
     "대표팀",
-    "이적·계약",
-    "부상"
+    "이적·계약"
    ],
    "items": [
+    {
+     "title": "K리그 이어 KFA 감독상까지 품은 김기동 “2026년 나의 해로 기억될 것,...",
+     "link": "https://www.sportsseoul.com/news/read/1658181?ref=naver",
+     "t": "2026-12-22T16:25:00+09:00",
+     "by": "sportsseoul.com"
+    },
     {
      "title": "' 손흥민 울렸던' 정상빈, 세인트루이스와 결별…MLS FA 시장행, K리그 복...",
      "link": "https://www.jemin.com/news/articleView.html?idxno=854254",
@@ -120,19 +125,13 @@
      "link": "https://www.besteleven.com/news/articleView.html?idxno=315100",
      "t": "2026-12-22T14:40:00+09:00",
      "by": "besteleven.com"
-    },
-    {
-     "title": "[오피셜]우승 도전하는 대전, ' K리그 적응 완료' 9골-5도움 FW 디오고와...",
-     "link": "https://www.sportschosun.com/football/2026-12-22/202612220100128690009666",
-     "t": "2026-12-22T14:30:00+09:00",
-     "by": "sportschosun.com"
     }
    ]
   },
   {
    "name": "김민재",
    "kind": "축구",
-   "count": 40,
+   "count": 35,
    "angles": [
     "경기 결과",
     "이적·계약",
@@ -175,11 +174,17 @@
   {
    "name": "KBL",
    "kind": "농구",
-   "count": 22,
+   "count": 23,
    "angles": [
     "경기 결과"
    ],
    "items": [
+    {
+     "title": "KBL 2경기 대상... 프로 토 승부식 151회차 발매",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897280",
+     "t": "2026-12-22T16:22:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
     {
      "title": "KBL 터줏대감들의 ‘트리플더블’ 러시···8년 만에 두 자릿수 돌파 유...",
      "link": "https://sports.khan.co.kr/article/202612221613023?pt=nv",
@@ -203,12 +208,6 @@
      "link": "https://www.sportschosun.com/basketball/2026-12-21/202612210100124890009418",
      "t": "2026-12-21T21:12:00+09:00",
      "by": "sportschosun.com"
-    },
-    {
-     "title": "한기범 농구 교실 이형주 단장, NBA부터 KBL 까지...국내외 농구 워밍업·재...",
-     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46390",
-     "t": "2026-12-21T19:52:00+09:00",
-     "by": "hemophilia.co.kr"
     }
    ]
   },
@@ -297,7 +296,7 @@
   {
    "name": "안세영",
    "kind": "기타 종목",
-   "count": 14,
+   "count": 13,
    "angles": [
     "경기 결과"
    ],
@@ -459,48 +458,6 @@
    ]
   },
   {
-   "name": "축구 대표팀",
-   "kind": "축구",
-   "count": 10,
-   "angles": [
-    "대표팀",
-    "경기 결과",
-    "부상"
-   ],
-   "items": [
-    {
-     "title": "마르티네스, 후보 20명 중 낙점돼 미국 축구 대표팀 사령탑에…2030년 월...",
-     "link": "https://www.wikitree.co.kr/articles/1185458",
-     "t": "2026-12-22T16:08:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "마르티네스 전 포르투갈 감독, 미국 축구 대표팀 새 사령탑으로",
-     "link": "https://www.donga.com/news/Sports/article/all/20261222/135244608/1",
-     "t": "2026-12-22T11:22:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "넥슨, 한국 축구 대표팀 라이선스 2030년까지 확보…'FC 온라인'·'FC 모바...",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307983",
-     "t": "2026-12-21T16:20:00+09:00",
-     "by": "financialpost.co.kr"
-    },
-    {
-     "title": "축구 대표팀 모레노 감독, 전쟁기념관 방문…\"먼저 이 나라를 이해해야\"",
-     "link": "https://www.newspim.com/news/view/20261221000940",
-     "t": "2026-12-21T15:42:00+09:00",
-     "by": "newspim.com"
-    },
-    {
-     "title": "일본에 3-1로 이기고도… 한국 U18 축구 대표팀 , SBS컵 준우승",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01879446645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-20T18:12:00+09:00",
-     "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
    "name": "황희찬",
    "kind": "축구",
    "count": 10,
@@ -583,9 +540,51 @@
    ]
   },
   {
+   "name": "축구 대표팀",
+   "kind": "축구",
+   "count": 9,
+   "angles": [
+    "대표팀",
+    "경기 결과",
+    "부상"
+   ],
+   "items": [
+    {
+     "title": "마르티네스, 후보 20명 중 낙점돼 미국 축구 대표팀 사령탑에…2030년 월...",
+     "link": "https://www.wikitree.co.kr/articles/1185458",
+     "t": "2026-12-22T16:08:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "넥슨, 한국 축구 대표팀 라이선스 2030년까지 확보…'FC 온라인'·'FC 모바...",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307983",
+     "t": "2026-12-21T16:20:00+09:00",
+     "by": "financialpost.co.kr"
+    },
+    {
+     "title": "축구 대표팀 모레노 감독, 전쟁기념관 방문…\"먼저 이 나라를 이해해야\"",
+     "link": "https://www.newspim.com/news/view/20261221000940",
+     "t": "2026-12-21T15:42:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "일본에 3-1로 이기고도… 한국 U18 축구 대표팀 , SBS컵 준우승",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01879446645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-20T18:12:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "U-18 축구 대표팀 , 日 시즈오카에 종료 직전 실점…SBS컵 준우승",
+     "link": "https://www.newspim.com/news/view/20261220000125",
+     "t": "2026-12-20T17:48:00+09:00",
+     "by": "newspim.com"
+    }
+   ]
+  },
+  {
    "name": "KLPGA",
    "kind": "골프",
-   "count": 9,
+   "count": 8,
    "angles": [
     "경기 결과",
     "이적·계약"
@@ -616,10 +615,10 @@
      "by": "kmib.co.kr"
     },
     {
-     "title": "'실버 버튼' 품에 안은 KLPGA TV, 2026 최고의 콘텐츠 톱5는?",
-     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=928329",
-     "t": "2026-12-22T11:26:00+09:00",
-     "by": "chungnamilbo.co.kr"
+     "title": "KLPGA 유현조, 디딤돌재단에 2000만 원 기부 \"골프 꿈나무 육성을\"",
+     "link": "https://www.hankookilbo.com/news/article/A2026122117000002128?did=NA",
+     "t": "2026-12-21T17:16:00+09:00",
+     "by": "hankookilbo.com"
     }
    ]
   },
@@ -906,46 +905,6 @@
    ]
   },
   {
-   "name": "LPGA",
-   "kind": "골프",
-   "count": 5,
-   "angles": [
-    "경기 결과"
-   ],
-   "items": [
-    {
-     "title": "LPGA 임진희 선수 의 고향 서귀포 사랑",
-     "link": "https://www.samdailbo.com/news/articleView.html?idxno=300230",
-     "t": "2026-12-22T13:46:00+09:00",
-     "by": "samdailbo.com"
-    },
-    {
-     "title": "LPGA '샷의 빅6' 중 코르다와 티띠꾼 뺀 4명 韓 선수 …'1위 유해란' '4위...",
-     "link": "https://www.golfdigest.co.kr/news/articleView.html?idxno=47112",
-     "t": "2026-12-22T11:36:00+09:00",
-     "by": "golfdigest.co.kr"
-    },
-    {
-     "title": "LPGA 투어 뛰는 임진희, 고향 제주에 1000만 원 기부…4년 연속 나눔 실...",
-     "link": "https://www.viva100.com/article/20261222500621",
-     "t": "2026-12-22T11:20:00+09:00",
-     "by": "viva100.com"
-    },
-    {
-     "title": "LPGA 한국 이 미국 일본을 압도한 '100만 달러 돌파'…역대 최다 기록 韓...",
-     "link": "https://www.golfdigest.co.kr/news/articleView.html?idxno=47110",
-     "t": "2026-12-21T22:22:00+09:00",
-     "by": "golfdigest.co.kr"
-    },
-    {
-     "title": "'상금만 224억' 한국 계 골프 스타 장가간다!…' LPGA 메이저 3승' 이민지 ...",
-     "link": "https://www.xportsnews.com/article/2230717",
-     "t": "2026-12-21T18:30:00+09:00",
-     "by": "xportsnews.com"
-    }
-   ]
-  },
-  {
    "name": "김혜성",
    "kind": "야구",
    "count": 5,
@@ -1022,6 +981,40 @@
      "link": "https://www.newspim.com/news/view/20261221001110",
      "t": "2026-12-21T17:17:00+09:00",
      "by": "newspim.com"
+    }
+   ]
+  },
+  {
+   "name": "LPGA",
+   "kind": "골프",
+   "count": 4,
+   "angles": [
+    "경기 결과"
+   ],
+   "items": [
+    {
+     "title": "LPGA 임진희 선수 의 고향 서귀포 사랑",
+     "link": "https://www.samdailbo.com/news/articleView.html?idxno=300230",
+     "t": "2026-12-22T13:46:00+09:00",
+     "by": "samdailbo.com"
+    },
+    {
+     "title": "LPGA '샷의 빅6' 중 코르다와 티띠꾼 뺀 4명 韓 선수 …'1위 유해란' '4위...",
+     "link": "https://www.golfdigest.co.kr/news/articleView.html?idxno=47112",
+     "t": "2026-12-22T11:36:00+09:00",
+     "by": "golfdigest.co.kr"
+    },
+    {
+     "title": "LPGA 한국 이 미국 일본을 압도한 '100만 달러 돌파'…역대 최다 기록 韓...",
+     "link": "https://www.golfdigest.co.kr/news/articleView.html?idxno=47110",
+     "t": "2026-12-21T22:22:00+09:00",
+     "by": "golfdigest.co.kr"
+    },
+    {
+     "title": "'상금만 224억' 한국 계 골프 스타 장가간다!…' LPGA 메이저 3승' 이민지 ...",
+     "link": "https://www.xportsnews.com/article/2230717",
+     "t": "2026-12-21T18:30:00+09:00",
+     "by": "xportsnews.com"
     }
    ]
   },

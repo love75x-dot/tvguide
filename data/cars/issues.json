@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T16:11:00.385029+09:00",
+ "updated": "2026-12-22T16:29:10.509154+09:00",
  "car": [
   {
    "name": "카고 하이루프",
-   "count": 38,
+   "count": 35,
    "items": [
     {
      "title": "[오토 뉴스브리핑] 기아 , ‘더 기아 PV5 카고 하이루프’ 계약 개시",
@@ -39,7 +39,7 @@
   },
   {
    "name": "SK온 현대글로비스",
-   "count": 20,
+   "count": 18,
    "items": [
     {
      "title": "SK온, 현대글로비스와 북미 배터리 물류 협력…ESS 사업 경쟁력 강화",
@@ -75,7 +75,7 @@
   },
   {
    "name": "전기차",
-   "count": 31,
+   "count": 30,
    "items": [
     {
      "title": "글로벌 신차 4대 중 1대가 전기차 …사상 첫 점유율 25% 돌파",
@@ -111,8 +111,20 @@
   },
   {
    "name": "현대차",
-   "count": 27,
+   "count": 29,
    "items": [
+    {
+     "title": "유럽 자동차 시장 성장했지만… 현대차 ·기아 11월 판매 5.4% 감소",
+     "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/22/2026122280182.html",
+     "t": "2026-12-22T16:24:00+09:00",
+     "by": "dizzotv.com"
+    },
+    {
+     "title": "현대차 ·기아, 11월 유럽 판매 5.4% 감소…기아는 9.9% 성장",
+     "link": "https://www.sportsseoul.com/news/read/1658177?ref=naver",
+     "t": "2026-12-22T16:20:00+09:00",
+     "by": "sportsseoul.com"
+    },
     {
      "title": "현대차, 수소 저상 광역버스 출시 ···상용차 전환 속도는 충전 인프라...",
      "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751384",
@@ -130,25 +142,55 @@
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516793",
      "t": "2026-12-22T16:02:00+09:00",
      "by": "pinpointnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "자율주행",
+   "count": 21,
+   "items": [
+    {
+     "title": "''수원대 컴퓨터학부, 2026 제3회 수원대 자율주행 경진대회 개최''",
+     "link": "https://www.veritas-a.com/news/articleView.html?idxno=644518",
+     "t": "2026-12-22T16:18:00+09:00",
+     "by": "veritas-a.com"
     },
     {
-     "title": "현대차, 11월 유럽 판매 전년비 20% 감소… 기아 는 10%↑",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450853",
-     "t": "2026-12-22T15:34:00+09:00",
-     "by": "einfomax.co.kr"
+     "title": "레고랜드~강원대 무료 자율주행 버스···내년 1월 4일 달린다",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2507393",
+     "t": "2026-12-22T16:16:00+09:00",
+     "by": "enewstoday.co.kr"
     },
     {
-     "title": "유럽서 현대차 판매 20% 급감…BYD·체리·상하이차에 줄줄이 밀렸다",
-     "link": "https://www.khan.co.kr/article/202612221533001",
-     "t": "2026-12-22T15:33:00+09:00",
-     "by": "khan.co.kr"
+     "title": "[르포] '사람보다 교통법규 준수' 춘천 첫 자율주행 버스 타보니",
+     "link": "https://www.kado.net/news/articleView.html?idxno=2093158",
+     "t": "2026-12-22T16:15:00+09:00",
+     "by": "kado.net"
+    },
+    {
+     "title": "[AI와 디지털전환] 자율주행 차 3000대, 운전석을 비우기 전에",
+     "link": "https://www.etnews.com/20261222000211",
+     "t": "2026-12-22T16:01:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "춘천 도심 누비는 자율주행 버스 타보니…내년 1월 정식 운행",
+     "link": "https://www.yna.co.kr/view/AKR20261222141400062?input=1195m",
+     "t": "2026-12-22T16:01:00+09:00",
+     "by": "yna.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 24,
+   "count": 25,
    "items": [
+    {
+     "title": "정부, 반도체 전력망 예타 면제·2.5조 보증..SK하이닉스 용인 1호 1분기...",
+     "link": "https://kpenews.com/View.aspx?No=4370232",
+     "t": "2026-12-22T16:20:00+09:00",
+     "by": "kpenews.com"
+    },
     {
      "title": "AI발 반도체 쟁탈전 車 업계 로 불똥…내년 1대 생산에 53만원 더 든다",
      "link": "https://www.mt.co.kr/industry/2026/12/22/2026122210572067199",
@@ -172,48 +214,6 @@
      "link": "https://www.thepowernews.co.kr/view.php?ud=202612221514273831de3f0aa1be_7",
      "t": "2026-12-22T15:44:00+09:00",
      "by": "thepowernews.co.kr"
-    },
-    {
-     "title": "[2027년 경제정책] 7월 호남 반도체 산단 지정… 7대 시드에 4조 투입",
-     "link": "https://www.viva100.com/article/20261222500885",
-     "t": "2026-12-22T14:38:00+09:00",
-     "by": "viva100.com"
-    }
-   ]
-  },
-  {
-   "name": "자율주행",
-   "count": 18,
-   "items": [
-    {
-     "title": "[AI와 디지털전환] 자율주행 차 3000대, 운전석을 비우기 전에",
-     "link": "https://www.etnews.com/20261222000211",
-     "t": "2026-12-22T16:01:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "춘천 도심 누비는 자율주행 버스 타보니…내년 1월 정식 운행",
-     "link": "https://www.yna.co.kr/view/AKR20261222141400062?input=1195m",
-     "t": "2026-12-22T16:01:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "실시간 교통상황 파악하는 자율주행 버스",
-     "link": "https://www.yna.co.kr/view/PYH20261222194300062?input=1196m",
-     "t": "2026-12-22T15:58:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "운전대 조작 없이 달리는 자율주행 버스",
-     "link": "https://www.yna.co.kr/view/PYH20261222192500062?input=1196m",
-     "t": "2026-12-22T15:58:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "자율주행 버스 시승 나선 육동한 시장",
-     "link": "https://www.yna.co.kr/view/PYH20261222192600062?input=1196m",
-     "t": "2026-12-22T15:58:00+09:00",
-     "by": "yna.co.kr"
     }
    ]
   }

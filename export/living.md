@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-22 16:11 (한국 시간)
+갱신: 2026-12-22 16:29 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **전기요금** (생활비·절약, 기사 172건) · 많이 다룬 방향: 절약
+- **전기요금** (생활비·절약, 기사 173건) · 많이 다룬 방향: 절약
 - **김장** (계절 살림, 기사 129건) · 많이 다룬 방향: 추천
 - **난방** (계절 살림, 기사 85건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 18건) · 많이 다룬 방향: 절약
@@ -34,6 +34,9 @@
 - 할인행사: 블프(~2027-01-24), 넾다세일, 십일절
 
 ## 최근 리빙 소식
+- 송재도 에경원장 “재생에너지 늘리고 전력망 유연성 높여야…정책은 ... (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261221500568
+- 원주소방서, 화재 취약주거시설 3곳에 안전·방한용품 지원 (yna.co.kr) https://www.yna.co.kr/view/AKR20261222150200062?input=1195m
+- 산업용 전기요금 , 내년 4월 지역차등제 시행…kWh당 최대 17.4원 인하 (energy-news.co.kr) https://www.energy-news.co.kr/news/articleView.html?idxno=230828
 - 산업용 전기요금 차등제, 내년 4월부터 제주 뺀 전국서 시행 (jejunews.com) http://www.jejunews.com/news/articleView.html?idxno=2229619
 - 여수산단 산업용 전기요금 내년 4월 인하…연 2천억 절감 기대 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6625679?utm_source=naver&utm_medium=article&utm_campaign=20261222160851
 - ▲ 서귀포시 스타트업타운 제3기 입주기업 모집 알림 (jejudomin.co.kr) https://www.jejudomin.co.kr/news/articleView.html?idxno=403635
@@ -51,6 +54,3 @@
 - 광주시회, 사랑의 김장 나눔 봉사 (koscaj.com) https://www.koscaj.com/news/articleView.html?idxno=328160
 - 전월세 물량 증가부터 산업용 전기 지역 요금 제까지 이시각 주요뉴스 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450858
 - 아이티아이즈, 에너지 취약계층에 연탄 1000장 전달 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=20261222153724108046a9e4dd7f_30
-- 산업용 전기요금 내년 4월 지역별 차등…남부권 16.4원·석탄폐지지역 ... (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=890152
-- '한국 안 가요!' 월급 248만원 캐나다 독립구단 충격 이적 택했다…생활... (xportsnews.com) https://www.xportsnews.com/article/2231196
-- 포항시 바르게살기 기계면위원회, 취약계층에 이불 15채 전달 (kbsm.net) https://www.kbsm.net/news/view.php?idx=547138

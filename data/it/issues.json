@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-23T01:08:42.930804+09:00",
+ "updated": "2026-12-23T02:08:37.418915+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 41,
+   "count": 38,
    "items": [
+    {
+     "title": "전 세계 해킹 공포‥\"현금 챙겨라\" 대재앙 오나?",
+     "link": "https://imnews.imbc.com/replay/2026/nw2500/article/10002486_36989.html",
+     "t": "2026-12-23T01:39:00+09:00",
+     "by": "imnews.imbc.com"
+    },
+    {
+     "title": "외국어 학습 플랫폼 '마이풀' 해킹 …회원 개인정보 ·비밀번호·로그인 ...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210447",
+     "t": "2026-12-23T01:36:00+09:00",
+     "by": "dailysecu.com"
+    },
     {
      "title": "5만원→34만원대… AI 해킹 공포에 몸값 '껑충'[종목e슈]",
      "link": "https://www.edaily.co.kr/News/Read?newsId=01082406645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -22,25 +34,25 @@
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745861&ref=A",
      "t": "2026-12-22T23:24:00+09:00",
      "by": "kbs.co.kr"
-    },
-    {
-     "title": "[단독] 한전 해킹 에 ‘비공개 군사자료’ 무더기 유출 …“안보 위협 가...",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745859&ref=A",
-     "t": "2026-12-22T23:20:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "\"현금 챙기고 가족 암호 정하세요\"‥AI 해킹 공포",
-     "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10002462_37004.html",
-     "t": "2026-12-22T20:31:00+09:00",
-     "by": "imnews.imbc.com"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 26,
+   "count": 28,
    "items": [
+    {
+     "title": "박인성 의원, 반도체 기술보호 촉구…협력업체 보안 도 과제",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725696",
+     "t": "2026-12-23T02:00:00+09:00",
+     "by": "newsfreezone.co.kr"
+    },
+    {
+     "title": "' 반도체 수출통제법' 악재?‥삼전닉스 급락",
+     "link": "https://imnews.imbc.com/replay/2026/nw2500/article/10002483_36989.html",
+     "t": "2026-12-23T01:28:00+09:00",
+     "by": "imnews.imbc.com"
+    },
     {
      "title": "삼성전자, 딥엑스와 AI 반도체 협력…파운드리 생태계 확대",
      "link": "http://www.kjdaily.com/article.php?aid=1797953313696085276",
@@ -48,34 +60,58 @@
      "by": "kjdaily.com"
     },
     {
+     "title": "미 의회, 인공지능 반도체 등 수출통제 강화법 통과…한국 기업도 영향",
+     "link": "https://www.voakorea.com/a/8238807.html",
+     "t": "2026-12-23T00:29:00+09:00",
+     "by": "voakorea.com"
+    },
+    {
      "title": "SK하이닉스, 美 실리콘밸리에 AI 반도체 테스트베드 구축",
      "link": "http://www.kjdaily.com/article.php?aid=1797952837696203276",
      "t": "2026-12-23T00:24:00+09:00",
      "by": "kjdaily.com"
+    }
+   ]
+  },
+  {
+   "name": "보안",
+   "count": 25,
+   "items": [
+    {
+     "title": "박인성 의원, 반도체 기술보호 촉구…협력업체 보안 도 과제",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725696",
+     "t": "2026-12-23T02:00:00+09:00",
+     "by": "newsfreezone.co.kr"
     },
     {
-     "title": "“중국 추격 늦출 수 있지만, K 반도체 설 자리 좁아질 수도”",
-     "link": "https://www.joongang.co.kr/article/25490010",
-     "t": "2026-12-23T00:23:00+09:00",
-     "by": "joongang.co.kr"
+     "title": "KB금융·오픈AI, AI 전환· 보안 강화 협력",
+     "link": "https://www.kmib.co.kr/article/20261222502022",
+     "t": "2026-12-23T00:50:00+09:00",
+     "by": "kmib.co.kr"
     },
     {
-     "title": "거래소, 반도체 ·방산·원전 기업 코스닥 상장 지원",
-     "link": "http://www.kjdaily.com/article.php?aid=1797952348696090276",
-     "t": "2026-12-23T00:14:00+09:00",
-     "by": "kjdaily.com"
+     "title": "투어비스도 뚫렸다…올 하반기 여행업계 보안 사고 잇따라",
+     "link": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500980",
+     "t": "2026-12-23T00:10:00+09:00",
+     "by": "traveltimes.co.kr"
     },
     {
-     "title": "美 반도체 '매치법' 통과에 韓·日·유럽 비상…EU \"모든 선택지 열어둬...",
-     "link": "https://www.fnnews.com/news/202612222310469943",
-     "t": "2026-12-22T23:27:00+09:00",
-     "by": "fnnews.com"
+     "title": "금융권 AI 보안 외부 협력",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088077",
+     "t": "2026-12-23T00:00:00+09:00",
+     "by": "newsclaim.co.kr"
+    },
+    {
+     "title": "안양시, 올해 경기도 시군 정보 보안 관리 실태 평가 1위",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891675",
+     "t": "2026-12-22T22:02:00+09:00",
+     "by": "getnews.co.kr"
     }
    ]
   },
   {
    "name": "유출",
-   "count": 25,
+   "count": 24,
    "items": [
     {
      "title": "나인뷰, 나주다 스쿨 해킹 ···회원 7017명 개인정보 유출",
@@ -106,42 +142,6 @@
      "link": "https://www.greened.kr/news/articleView.html?idxno=358349",
      "t": "2026-12-22T22:03:00+09:00",
      "by": "greened.kr"
-    }
-   ]
-  },
-  {
-   "name": "보안",
-   "count": 24,
-   "items": [
-    {
-     "title": "KB금융·오픈AI, AI 전환· 보안 강화 협력",
-     "link": "https://www.kmib.co.kr/article/20261222502022",
-     "t": "2026-12-23T00:50:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "투어비스도 뚫렸다…올 하반기 여행업계 보안 사고 잇따라",
-     "link": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500980",
-     "t": "2026-12-23T00:10:00+09:00",
-     "by": "traveltimes.co.kr"
-    },
-    {
-     "title": "금융권 AI 보안 외부 협력",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088077",
-     "t": "2026-12-23T00:00:00+09:00",
-     "by": "newsclaim.co.kr"
-    },
-    {
-     "title": "안양시, 올해 경기도 시군 정보 보안 관리 실태 평가 1위",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891675",
-     "t": "2026-12-22T22:02:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "안양시, 경기도 31개 시군 정보 보안 평가 1위",
-     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726486",
-     "t": "2026-12-22T21:25:00+09:00",
-     "by": "newstown.co.kr"
     }
    ]
   },

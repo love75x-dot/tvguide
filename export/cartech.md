@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-23 01:08 (한국 시간)
+갱신: 2026-12-23 02:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **현대차** (언론사 41곳)
    - ‘메이드 인 유럽’ 지위 빼앗길라… 현대차 비상등 https://www.joongang.co.kr/article/25490019
@@ -50,22 +50,22 @@
    - 배달 오토바이 는 아파트가 막고…비용은 플랫폼이 내라? https://daily.hankooki.com/news/articleView.html?idxno=1437636
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 41곳)
+1. **해킹** (언론사 38곳)
+   - 전 세계 해킹 공포‥"현금 챙겨라" 대재앙 오나? https://imnews.imbc.com/replay/2026/nw2500/article/10002486_36989.html
+   - 외국어 학습 플랫폼 '마이풀' 해킹 …회원 개인정보 ·비밀번호·로그인 ... https://www.dailysecu.com/news/articleView.html?idxno=210447
    - 5만원→34만원대… AI 해킹 공포에 몸값 '껑충'[종목e슈] https://www.edaily.co.kr/News/Read?newsId=01082406645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 나인뷰, 나주다 스쿨 해킹 ···회원 7017명 개인정보 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4029552
-   - [W 언박싱] 집에 현금 챙겨둬라?… 해킹 공포에 떠는 유럽 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745861&ref=A
-2. **반도체** (언론사 26곳)
+2. **반도체** (언론사 28곳)
+   - 박인성 의원, 반도체 기술보호 촉구…협력업체 보안 도 과제 https://www.newsfreezone.co.kr/news/articleView.html?idxno=725696
+   - ' 반도체 수출통제법' 악재?‥삼전닉스 급락 https://imnews.imbc.com/replay/2026/nw2500/article/10002483_36989.html
    - 삼성전자, 딥엑스와 AI 반도체 협력…파운드리 생태계 확대 http://www.kjdaily.com/article.php?aid=1797953313696085276
-   - SK하이닉스, 美 실리콘밸리에 AI 반도체 테스트베드 구축 http://www.kjdaily.com/article.php?aid=1797952837696203276
-   - “중국 추격 늦출 수 있지만, K 반도체 설 자리 좁아질 수도” https://www.joongang.co.kr/article/25490010
-3. **유출** (언론사 25곳)
+3. **보안** (언론사 25곳)
+   - 박인성 의원, 반도체 기술보호 촉구…협력업체 보안 도 과제 https://www.newsfreezone.co.kr/news/articleView.html?idxno=725696
+   - KB금융·오픈AI, AI 전환· 보안 강화 협력 https://www.kmib.co.kr/article/20261222502022
+   - 투어비스도 뚫렸다…올 하반기 여행업계 보안 사고 잇따라 https://www.traveltimes.co.kr/news/articleView.html?idxno=500980
+4. **유출** (언론사 24곳)
    - 나인뷰, 나주다 스쿨 해킹 ···회원 7017명 개인정보 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4029552
    - [단독] 한전 해킹 에 ‘비공개 군사자료’ 무더기 유출 …“안보 위협 가... https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745859&ref=A
    - 섹타나인 또 정보 유출…주민번호·계좌번호까지 http://www.4th.kr/news/articleView.html?idxno=2124730
-4. **보안** (언론사 24곳)
-   - KB금융·오픈AI, AI 전환· 보안 강화 협력 https://www.kmib.co.kr/article/20261222502022
-   - 투어비스도 뚫렸다…올 하반기 여행업계 보안 사고 잇따라 https://www.traveltimes.co.kr/news/articleView.html?idxno=500980
-   - 금융권 AI 보안 외부 협력 https://www.newsclaim.co.kr/news/articleView.html?idxno=3088077
 5. **삼성전자** (언론사 18곳)
    - 삼성전자, 딥엑스와 AI 반도체 협력…파운드리 생태계 확대 http://www.kjdaily.com/article.php?aid=1797953313696085276
    - 삼성전자 노태문, 내년 TV·가전·폰에 에이전틱 AI 탑재…맡길 범위는... https://www.wikitree.co.kr/articles/1185541
@@ -98,6 +98,12 @@
 - [The초점] 포스트 ITS 강릉, ‘유산’을 ‘실질적 부(富)’로 바꾸는 실... (kwnews.co.kr) https://www.kwnews.co.kr/article/20261221500429
 
 ## 최근 IT 소식
+- 박인성 의원, 반도체 기술보호 촉구…협력업체 보안 도 과제 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=725696
+- 전 세계 해킹 공포‥"현금 챙겨라" 대재앙 오나? (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nw2500/article/10002486_36989.html
+- 외국어 학습 플랫폼 '마이풀' 해킹 …회원 개인정보 ·비밀번호·로그인 ... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210447
+- [뉴스이슈&비즈] SK온·현대글로비스, 미국 ESS 운송까지 손잡았다 (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82922
+- "인텔, 中서 대규모 AI 칩 구매 약정 확보"…엔비디아 공백 공략하나 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=682156
+- ' 반도체 수출통제법' 악재?‥삼전닉스 급락 (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nw2500/article/10002483_36989.html
 - KB금융·오픈AI, AI 전환· 보안 강화 협력 (kmib.co.kr) https://www.kmib.co.kr/article/20261222502022
 - 수천억 낸 특권층에만 미공개 첨단 AI 서비스 … ‘ AI 계급 사회’ 열린... (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/23/GAWACRNKYJGA5A7ZVSMB4U3PVI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 일 시켰더니 ‘딸’ 만들고 결혼식… AI 에이전트 ‘섬뜩한 딴짓’ (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/23/SFV37CAB3FAMZJY4NCXP5HNWRY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -109,12 +115,6 @@
 - 공공 일자리 150만개 중 130만개가 고령자 몫 (chosun.com) https://www.chosun.com/national/labor/2026/12/23/KW5OJ7GL5VH6FJ63BCG5ZZAF4M/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - ‘안전’ 외치면서도… 오픈AI-앤스로픽, 멈추지 않는 신모델 경쟁 (donga.com) https://www.donga.com/news/Economy/article/all/20261222/135250015/2
 - 삼성전자, 딥엑스와 AI 반도체 협력…파운드리 생태계 확대 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797953313696085276
+- 미 의회, 인공지능 반도체 등 수출통제 강화법 통과…한국 기업도 영향 (voakorea.com) https://www.voakorea.com/a/8238807.html
 - AI 성장 둔화 우려에 기술주 급락…"수요는 공급 크게 웃돌아" (tokenpost.kr) https://www.tokenpost.kr/news/cryptocurrency/458855
 - SK하이닉스, 美 실리콘밸리에 AI 반도체 테스트베드 구축 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797952837696203276
-- “중국 추격 늦출 수 있지만, K 반도체 설 자리 좁아질 수도” (joongang.co.kr) https://www.joongang.co.kr/article/25490010
-- AP위성 상한가·한컴위드 25.9%↑…우주항공·보안주 강세 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797952770696198276
-- 데스틴파워 회전율 562.75%…하나에어로 137.45% (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797952623696199276
-- 미국 의회, AI칩 중국 수출 통제 강화…산타랠리 조기 종료 우려[박신영... (hankyung.com) https://www.hankyung.com/article/202612236515i
-- 출퇴근길 한복판에서 골프를 친다고? 이색 골프 퍼즐 '트래픽 골프' 출... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229467
-- 거래소, 반도체 ·방산·원전 기업 코스닥 상장 지원 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1797952348696090276
-- 딥시크, 무료 챗봇에 쓴 만큼 내는 종량제 도입 준비 보도…경쟁사 월정... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185547

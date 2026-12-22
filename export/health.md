@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-23 01:08 (한국 시간)
+갱신: 2026-12-23 02:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 46건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
 - **폐암** (질환·증상, 기사 19건)
@@ -18,6 +18,8 @@
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은, 부작용
 
 ## 최근 24시간 건강 소식
+- 산업재해 예방 , 근본 원인부터 살핀다 (fsnews.co.kr) http://www.fsnews.co.kr/news/articleView.html?idxno=63021
+- “2주 만에 3.5kg 빠졌다”… 김해준이 실천한 ‘의외의 다이어트 비법... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202279.html
 - 오렌지카운티 정신건강 상담전화, 24시간에서 12시간으로 줄었다 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513405
 - ‘45세’ 소유진, 출산 후에도 팔뚝살 없는 비결… ‘1kg 운동 ’ 덕분? (kormedi.com) https://kormedi.com/?p=2929763
 - [김양호 칼럼]암 예방 , 건강한 습관을 일상의 루틴으로 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1075942
@@ -46,5 +48,3 @@
 - 마라톤 풀코스 31회 완주한 정형외과 의사가 알려주는 ‘러닝 부상 예방 ... (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=427940
 - 다발성경화증 발병 비밀 풀리나…바이러스에 과민반응하는 면역세포 발... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633167
 - 서천군의회 '스마트마을·정주환경 연구 회', '스마트마을 조성을 통한 ... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=735481
-- “전립선 건강에 최악” 절대 하지 말아야 할 ‘세 가지 행동’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202804.html
-- 일반식품을 '영양제'로…온라인 식품 부당광고·불법유통 334건 적발 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551932

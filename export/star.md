@@ -1,7 +1,7 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-23 01:08 (한국 시간)
+갱신: 2026-12-23 02:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- 에일리·최시훈, 이혼 배경…"더는 사랑하지 않아, 이혼 과정 놀랍도록... (기사 9건) https://news.nate.com/view/20261222n33737
+- 에일리·최시훈, 이혼 배경…"더는 사랑하지 않아, 이혼 과정 놀랍도록... (기사 11건) https://news.nate.com/view/20261222n33737
 - '결혼 18년 차' 타블로, ♥강혜정과 각방 고백…"꽤 오래됐다, 난 괜찮... (기사 1건) https://news.nate.com/view/20261222n35679
 - 55살 이혜영, 생일 선물이 이상민의 "미안합니다"…속 뒤집고 '마이웨... (기사 1건) https://news.nate.com/view/20261222n35622
 - '4월 결혼' 솔비, ♥이규한 프러포즈에 침묵…"아직 대답 못했다"[동상... (기사 2건) https://news.nate.com/view/20261222n36639
@@ -23,6 +23,8 @@
 - 넷플 제대로 일냈다…韓 1위 찍고 글로벌 톱10까지→송혜교·공유 앞세운 7... (기사 1건) https://news.nate.com/view/20261222n22133
 
 ## 최근 연예 기사
+- '전설의 사내' 성리→장한별, 예능 훈련소 입소 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fVmNJVFV1WHluUm01cmdEWDFWREdKdEFTdG9NX1BhQXJyeXRBNThCb3ZGUkZSOVp0a0RrNGNzc1hyUlN1M20wR3JoZUQ2Q28taUN5RER3?oc=5
+- 이지혜, SBS '연예대상' 리센느와 특별 무대 불참 (비즈엔터) https://news.google.com/rss/articles/CBMicEFVX3lxTE5kZ1hIaE1IajNrenpDeHdWazFXUjE3M2hhbkJqR0l6dUxUckE4ZThmeERBZ0NWQXplcHZjb2lXRlJhLUxtXzN4Mzd3LTVzc1E2Tks1cFhqM1h3dF9XUTBfV1pBcnljTTZHRVVveGRMTnk?oc=5
 - ‘검사♥’ 한지혜, 드라마 한 장면인 줄..쿠킹클래스에서 뽐낸 미모 “요리 배우는 여자 어때” (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0OTBrYVRIZEdZVldfZTlqVlpwaEI5czY3NFRuTHVxUE16ZlFEZzQ0b2hZekQ4VXNNeFN5eHBGZ2ZwQ0ZOOHNwMVRadWRBX2VyOXdRag?oc=5
 - 8세 딸에 쏟아진 악플…이지혜, ‘특혜 논란’ 연예대상 무대 결국 취소 (제민일보) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ITEt5THlrUmNHUGRJQVB2N1ZCME43eGdEQnBoVVQweGctVEJ3SVN0NWxYaldScGpYd19VTWk2aDV2TklYZGdRazIzbHpZSE04SXV3b2JpdHUySEZhcGFhQWZXeVdDVUk?oc=5
 - [TF프리즘] 2026년 크리스마스 시즌, 지역별 공연 추천 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEV3RHYlJITG9JMnBBU1gzTTdnbllUUUptTE55ODhwdlRmWVYxbFY0N3ltanlub0NlSmcxbHBGc1djV245QzJsSlZZV1l2NzUwN1FXb0pONnZ0YlhM0gFXQVVfeXFMUEg4cTI3Rk5lNVNpZmZqTmdMdURJOFlVU0Jfb1JNUlB5a1VlVHBrd2tqNHVOb25neExGNkl1RDhuYUNCLWx0X3RBeXBuRFpUTGNlYVJodkIw?oc=5
@@ -37,6 +39,8 @@
 - '언프리티 랩스타3' 나다, ♥비연예인과 깜짝 결혼 발표.."평생 가족 되기로"[스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5XcUhDUGhBb2NoVXV5VWgxam05dDFEbVE0WWhMbi0zYjZUQmZwY1laODJSdE5DN0tEOW1Pd210VlhVRERreTk1OVVBSF9ubGNaOUt5ZzhFM1cxWTN6d2tfVk95X1BhUmdSUjZzWnMtZlV5R0U?oc=5
 - tvN ‘기프트’, 재능의 불평등과 인간의 성장 [드라마 인사이트] (케이트렌디뉴스) https://news.google.com/rss/articles/CBMicEFVX3lxTFBrV3Juc3pVNE9mOTcxMnVCUHk4YmVyaExtajZ4OEZYQmVUMXhqSll0VkZJcVAzY2pJcW5Jd2kySDNlTlBLN3BublYtTm1VVnRSeFh6ckdXVUpSTk8wdHhxVXJPdXhEZjdZMjNhNUw3T3I?oc=5
 - ‘걸그룹 출신’ 또 결혼 경사… 데뷔 14년 차 나다, 5년 열애 끝 1월 결실 (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oQndUNlFlVnRBTXFvUWZQRnRDWWJDdWRSZnhIbXZTN3RiLXFBRDY0QTZ5Y0RJTjVhVzZfOVprRmpOSEdnOUZYMnNBSy00NVBoNDlHMUI0aE0?oc=5
+- '문무' 김강우, 일촉즉발 화살 위기 엔딩...자체 최고 5.6% [종합] (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE5sdEVwLUNMSFZLU1c3Ukpnd2YwVTZ1Tk9zWHRuUVhwWnNaODBxaEhleWpfUXQ5UmVJRW9vclp3dnNGNG9wTWtqazZSclBseVpMMkxTX1p1Q1dSWEVDWEQ5QTdLeURCSEV3b05vYkk2Z1VGNjTSAXhBVV95cUxQcFlKM2dPYUJNbGY3eVlYX0tJa3hnU0s0cUJKN2UtUnEyMDgzVFNhTHhjRk9qRHFFeVJFZUdrT216Yk9qYVFiTVZiY1lnNzFDOGJpaEZGNERpUkc4Mm8tdmZDdmJZRWx2Skw5Z011STNKaEdqaW9PVjg?oc=5
+- 김재경, 첫 日드라마 성공적 마무리 “새로운 도전 됐다” (JTBC) https://news.google.com/rss/articles/CBMiakFVX3lxTFB2T2VBb2V4OG5UUWNrWThjTHUtZ05sMWlodmZTT1RJQTlVa0tOU2pKd3loRWJiVGdnQ1RQYjNIS1pyOExwS250cFJ2Zi1fRnZaY0M0UHBzRW5xaEc4S3NtakpEeHZJTlJEQmc?oc=5
 - ‘굿파트너2’ 장나라가 귀띔한 후반부, 새 인물이 큰 갈등 부른다…혜성 활약은? (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5COUUyaG5RdC05dlNuaHNEZEVMakUzVEVyT3VDbFVwYjJ2V3BwTGJMWFY4UlVyanNvNDB0ZkJJeWM4LW5iaFBkS3VvaVNDaGFrbXVmbGd3?oc=5
 - 조진웅, 김혜수 죽음 막기 위해 무전기 되찾아..."꼭 살아남아" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iRll1QkZfdE1PcmhrVXB5V3lPUXNaVVJVZ2FNWGJkZ2ROelpBRl9HcTM3ZWEtZDk0Rm1jNldJeFE2eUxUYXlEYjhBWEtka1dqY181X2pId1JiUnJaSEZMdmZLUHoyZw?oc=5
 - 에픽하이 "매니저 구인 공고에 4명 지원…현재 매니저만 와" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lY1pDdjRzN2FHTTV2aUYwVzRSVFdPY1FTd0ZGeW1SVkFOcWlicWE2ci1KcjZEWHFEei1IbU1SVFhMNDRBaUpkRzZ4VF9fc2l0b01lbGh4d2ZEekhDekNSRg?oc=5
@@ -49,7 +53,3 @@
 - ‘너의 그라운드’ 천주안, 공명 전담 포수 됐다…운동 했던 배우의 야구 도전 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JZV9PVWtYclUzd1NxU05GVnNncVZRXzUybTZodDFnYXZyUUdDYUVTNGRuUFlTbk1MRHMxX3N5TlA0Q2dJdjc5TVRtQWxhM1lWV2U2MWpB?oc=5
 - 허경환 결혼 비밀 지킨 김영철, 라디오서 뒷이야기 공개 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9EZk16MzExc1dnX1I5TmhIM2c1czBmTkJoeEZCcmtWSEExOVBzQnZRSTYxbEJEOFBfVm5iT2cwMEhleE9QOE5lZGJfVQ?oc=5
 - [IS 승장] “어렵다”…15점 뒤집은 드라마에도 웃지 못한 김상식 삼성 감독 “턴오버 이렇게 많은데 상위권, 말이 안 돼” (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EVUg5eW5GdlpvLUlBd2tTNmNWSC12ZVNzeWpfNFNWSHV0UVBMTU9RaDdjS2JoTFVaUmRsVXRDamRuckIxMHoxNDdGU3YycGNvOFNidmxYZ2paRzA?oc=5
-- ‘은퇴 번복’ 박유천, 드라마 ‘주연’ 자리 꿰찼다→SNS 속 야윈 근황·타투 눈길 (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mY0FqTVFhc0ZuRWt5cklOSTExcW1YdWpOdldubjdKVHczeUhuRWhQUXJnNHhfT2FSOENlaTJfdnpUODNZWWJJTGlxeGRNYXVZOUxUVHV6NkVvcDFBUnR1RWZWbw?oc=5
-- `35세` 나다, 신곡 대신 깜짝 결혼 발표…♥연하 사업가와 5년 열애 결실 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hYnlNZzJ6bU1GRk5vQmlYSk4tTXVZV1NOQ0p5WXBDU0xUUnZUMk1PWUtEZGdZdkhCcTVOeHpoaE4yNmoyNDNFbXYyY2ZnOWtUUHJuLVlvd2EzaE54UzhnSXpmaVF2Zw?oc=5
-- ‘연애남매2’부터 ‘무한상사’까지…웨이브, 크리스마스·연말 추천작 공개 (매일경제) https://news.google.com/rss/articles/CBMiRkFVX3lxTE5IT2szTFphcUs0UmRleFcyU0lfel9ZZWNRYUYtMU1CTFJWTTd2TzZSZzdMR09Gc0QxVGVDdUdFenZyQUdJSmc?oc=5
-- 에일리·최시훈, 이혼 발표날까지 언팔 안 했다…SNS 결혼사진도 그대로 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxNb2tsWnduOHYyaXJHdHV3VkN2UjQxT3FDRlcxUjVZb1ljMzdHT1ZhR0VsZ2txQUxCcm9IVXpvQkRyZ1VwYWlUcnhYX1U4MDNqcExtR2ZwZlZuMkxEd21rQzRkTW5uX3ExbzFRUlFiVHVtaThyQ1NzSjZaTE9mbUxpYW5XVi0?oc=5

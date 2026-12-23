@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-23T17:44:59.472286+09:00",
+ "updated": "2026-12-23T18:08:41.083229+09:00",
  "topics": [
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 225,
+   "count": 226,
    "angles": [
     "절약",
     "주의"
    ],
    "items": [
+    {
+     "title": "인천 무의도, '분산에너지 특화지역' 최종 지정… 전기요금 20% 낮추는 ...",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=151063",
+     "t": "2026-12-23T18:04:00+09:00",
+     "by": "tournews21.com"
+    },
     {
      "title": "충남도, 산업용 전기요금 내년 4월부터 인하…",
      "link": "http://www.breaknews.com/1263389",
@@ -33,23 +39,29 @@
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098755",
      "t": "2026-12-23T15:14:00+09:00",
      "by": "shinailbo.co.kr"
-    },
-    {
-     "title": "서왕진 \"산업용 전기요금 인하, 한전·지역 발전사업자에 떠넘겨선 안 ...",
-     "link": "https://www.electimes.com/news/articleView.html?idxno=376519",
-     "t": "2026-12-23T14:38:00+09:00",
-     "by": "electimes.com"
     }
    ]
   },
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 147,
+   "count": 141,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "창원 봉곡민속체험시장 상인회, 김장 김치 70박스 기탁",
+     "link": "http://www.gndomin.com/news/articleView.html?idxno=502474",
+     "t": "2026-12-23T18:05:00+09:00",
+     "by": "gndomin.com"
+    },
+    {
+     "title": "창녕 영산중 사랑의 김장 김치 30상자 기탁",
+     "link": "http://www.gndomin.com/news/articleView.html?idxno=502284",
+     "t": "2026-12-23T18:05:00+09:00",
+     "by": "gndomin.com"
+    },
     {
      "title": "대구중구,경북여고교직원·학생들 남산1동 행정복지센터 김장 김치10kg10...",
      "link": "https://www.dkilbo.com/news/articleView.html?idxno=565770",
@@ -67,18 +79,6 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791378",
      "t": "2026-12-23T17:10:00+09:00",
      "by": "gukjenews.com"
-    },
-    {
-     "title": "제주축협 한우부녀회, 김장 김치 2000㎏ 나눔",
-     "link": "https://www.nongmin.com/article/20261223500192",
-     "t": "2026-12-23T17:08:00+09:00",
-     "by": "nongmin.com"
-    },
-    {
-     "title": "국립순천대, 외국인 유학생과 함께 ‘사랑의 김장 나눔’",
-     "link": "https://dhnews.co.kr/news/view/1065599712841671",
-     "t": "2026-12-23T16:58:00+09:00",
-     "by": "dhnews.co.kr"
     }
    ]
   },
@@ -402,9 +402,15 @@
   {
    "name": "정리",
    "kind": "정리·수납",
-   "count": 5,
+   "count": 6,
    "angles": [],
    "items": [
+    {
+     "title": "“손님 온다고? 얼른 짐 숨겨”... 한국인 정리 습관 어떻길래",
+     "link": "https://www.chosun.com/economy/2026/12/23/CKEJHXYMQZELPCBJKWNDJSAORE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-23T14:02:00+09:00",
+     "by": "chosun.com"
+    },
     {
      "title": "물건 찾는 데만 하루 40분…한국인 정리 습관 어떻길래",
      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230071&t=NN",
@@ -428,12 +434,44 @@
      "link": "https://www.mt.co.kr/entertainment/2026/12/21/2026122109272590712",
      "t": "2026-12-21T09:47:00+09:00",
      "by": "mt.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "트리",
+   "kind": "인테리어·가구",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "장윤정, '♥도경완' 가난 코스프레 논란에도…트리 앞 변함없는 미소",
+     "link": "https://www.tenasia.co.kr/article/2026122385964",
+     "t": "2026-12-23T18:01:00+09:00",
+     "by": "tenasia.co.kr"
     },
     {
-     "title": "우리의 뇌는 정리 를 싫어할까요?",
-     "link": "https://www.abcn.kr/news/articleView.html?idxno=95824",
-     "t": "2026-12-21T06:00:00+09:00",
-     "by": "abcn.kr"
+     "title": "“6평 원룸에 트리 못 놓죠” 고물가 속 달라진 성탄절 풍경",
+     "link": "https://biz.heraldcorp.com/article/10978192?ref=naver",
+     "t": "2026-12-23T11:11:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "'삼전 부장급' 남편 연봉 얼마길래...'228만원' 트리 고른 이현이에 누리...",
+     "link": "https://economist.co.kr/article/view/ecn202612210013",
+     "t": "2026-12-23T09:08:00+09:00",
+     "by": "economist.co.kr"
+    },
+    {
+     "title": "LX하우시스, '디아망 트리' 보고 3층서 주방 고르고…연말 인테리어 저...",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308113",
+     "t": "2026-12-22T12:18:00+09:00",
+     "by": "financialpost.co.kr"
+    },
+    {
+     "title": "이현이, 'S전자 부장'♥남편보다 수입 많아도…228만원 트리는 부담 ('워...",
+     "link": "https://www.tenasia.co.kr/article/2026122014154",
+     "t": "2026-12-21T06:31:00+09:00",
+     "by": "tenasia.co.kr"
     }
    ]
   },
@@ -616,38 +654,6 @@
    ]
   },
   {
-   "name": "트리",
-   "kind": "인테리어·가구",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "“6평 원룸에 트리 못 놓죠” 고물가 속 달라진 성탄절 풍경",
-     "link": "https://biz.heraldcorp.com/article/10978192?ref=naver",
-     "t": "2026-12-23T11:11:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "'삼전 부장급' 남편 연봉 얼마길래...'228만원' 트리 고른 이현이에 누리...",
-     "link": "https://economist.co.kr/article/view/ecn202612210013",
-     "t": "2026-12-23T09:08:00+09:00",
-     "by": "economist.co.kr"
-    },
-    {
-     "title": "LX하우시스, '디아망 트리' 보고 3층서 주방 고르고…연말 인테리어 저...",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308113",
-     "t": "2026-12-22T12:18:00+09:00",
-     "by": "financialpost.co.kr"
-    },
-    {
-     "title": "이현이, 'S전자 부장'♥남편보다 수입 많아도…228만원 트리는 부담 ('워...",
-     "link": "https://www.tenasia.co.kr/article/2026122014154",
-     "t": "2026-12-21T06:31:00+09:00",
-     "by": "tenasia.co.kr"
-    }
-   ]
-  },
-  {
    "name": "조명",
    "kind": "인테리어·가구",
    "count": 3,
@@ -696,6 +702,26 @@
      "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160424",
      "t": "2026-12-22T11:50:00+09:00",
      "by": "koreaittimes.com"
+    }
+   ]
+  },
+  {
+   "name": "보일러",
+   "kind": "계절 살림",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "연탄 배달하고 보일러 고치고…한수원 한강수력본부, 춘천서 온정 나눔",
+     "link": "https://www.news1.kr/local/kangwon/6397065",
+     "t": "2026-12-23T17:56:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "\"화이트 크리스마스 올까요\" 아침 최저 -4도·수도권 밤 빗방울…보일러...",
+     "link": "https://www.dailian.co.kr/news/view/1730799/?sc=Naver",
+     "t": "2026-12-23T07:38:00+09:00",
+     "by": "dailian.co.kr"
     }
    ]
   },
@@ -796,20 +822,6 @@
      "link": "http://www.phmbc.co.kr/www/news/desk_news?idx=206006&mode=view",
      "t": "2026-12-21T20:42:00+09:00",
      "by": "phmbc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "보일러",
-   "kind": "계절 살림",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "\"화이트 크리스마스 올까요\" 아침 최저 -4도·수도권 밤 빗방울…보일러...",
-     "link": "https://www.dailian.co.kr/news/view/1730799/?sc=Naver",
-     "t": "2026-12-23T07:38:00+09:00",
-     "by": "dailian.co.kr"
     }
    ]
   },

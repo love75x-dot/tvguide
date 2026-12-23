@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-23 17:44 (한국 시간)
+갱신: 2026-12-23 18:08 (한국 시간)
 ## 지금 뜨는 요리
 - **부대찌개**
 - **쪽파라면**
@@ -7,6 +7,7 @@
 - **제육볶음** (편스토랑)
 
 ## 최근 방송·유튜브 레시피 기사
+- '흑백 요리 사' 출신 장호준 셰프, 15살 연하 여친 얼굴·이름 공개 하며 "... (insight.co.kr) https://www.insight.co.kr/news/587251
 - 대만에서 난리난 '안성탕면 꿀조합' 레시피 …안성탕면 대만 수출 23.6% 증... (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12334475?influxDiv=NAVER
 - 감자 얇게 썰어 머핀 틀에 넣었더니…435만명이 본 레시피 의 정체 (ajunews.com) https://www.ajunews.com/view/20261223133136297
 - [CINE 레시피 ] 연말 함께할 OTT 시리즈들 : '랜드맨' '디 에이전시' '언내... (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455162

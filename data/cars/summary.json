@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T17:44:59.472286+09:00",
+ "updated": "2026-12-23T18:08:41.083229+09:00",
  "hot": [
   {
    "name": "렉스턴",
-   "count": 82,
+   "count": 86,
    "prev": 2,
    "rise": -1,
    "moto": false,
@@ -15,13 +15,13 @@
   },
   {
    "name": "PV5",
-   "count": 31,
+   "count": 28,
    "prev": 1,
    "rise": 1,
    "moto": false,
    "why": [
-    "판매 1위",
     "출시",
+    "판매 1위",
     "사전계약"
    ]
   },
@@ -39,7 +39,7 @@
   },
   {
    "name": "GV90",
-   "count": 10,
+   "count": 11,
    "prev": 2,
    "rise": 117,
    "moto": false,
@@ -56,16 +56,6 @@
    ]
   },
   {
-   "name": "아반떼",
-   "count": 4,
-   "prev": 1,
-   "rise": -3,
-   "moto": false,
-   "why": [
-    "가격 인하"
-   ]
-  },
-  {
    "name": "G90",
    "count": 4,
    "prev": 0,
@@ -73,6 +63,24 @@
    "moto": false,
    "why": [
     "출시"
+   ]
+  },
+  {
+   "name": "필랑트",
+   "count": 3,
+   "prev": 0,
+   "rise": -2,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "아반떼",
+   "count": 3,
+   "prev": 1,
+   "rise": -3,
+   "moto": false,
+   "why": [
+    "가격 인하"
    ]
   },
   {
@@ -92,14 +100,6 @@
    "why": [
     "출시"
    ]
-  },
-  {
-   "name": "필랑트",
-   "count": 2,
-   "prev": 0,
-   "rise": -2,
-   "moto": false,
-   "why": []
   }
  ],
  "calendar": [

@@ -1,21 +1,21 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-23 14:10 (한국 시간)
+갱신: 2026-12-23 15:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **전기요금** (생활비·절약, 기사 221건) · 많이 다룬 방향: 절약, 주의
-- **김장** (계절 살림, 기사 148건) · 많이 다룬 방향: 추천, 절약
-- **난방** (계절 살림, 기사 112건) · 많이 다룬 방향: 절약
+- **전기요금** (생활비·절약, 기사 223건) · 많이 다룬 방향: 절약, 주의
+- **김장** (계절 살림, 기사 147건) · 많이 다룬 방향: 절약, 추천
+- **난방** (계절 살림, 기사 114건) · 많이 다룬 방향: 절약, 주의
 - **관리비** (생활비·절약, 기사 24건) · 많이 다룬 방향: 절약
-- **동파** (계절 살림, 기사 13건) · 많이 다룬 방향: 주의
+- **동파** (계절 살림, 기사 14건) · 많이 다룬 방향: 주의
 - **인테리어** (인테리어·가구, 기사 12건) · 많이 다룬 방향: 추천
 - **수납** (정리·수납, 기사 7건)
+- **가습기** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의
 - **곰팡이** (청소·세탁, 기사 6건) · 많이 다룬 방향: 방법
 - **트리** (인테리어·가구, 기사 6건)
-- **가습기** (계절 살림, 기사 5건)
 - **난방비** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약, 추천
+- **단열** (계절 살림, 기사 5건)
 - **정리** (정리·수납, 기사 5건)
 - **할인** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약
 - **고물가** (생활비·절약, 기사 4건) · 많이 다룬 방향: 추천, 절약
-- **단열** (계절 살림, 기사 4건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **단백질쉐이크** (식품) 클릭 ▲77% · 블로그 후기 473117
@@ -34,23 +34,23 @@
 - 할인행사: 블프(~2027-01-24), 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
-- GS칼텍스, 난방 비 부담 이웃 겨울나기 지원…임직원 에너지효율 개선 봉... (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261223500554
-- GS칼텍스, 에너지 취약계층 난방 비 부담 줄인다… 7000가구 지원 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=364972
-- 여수시, '산업용 전기 지역 요금 제'... kWh당 15.4원 인하 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=521409
-- [혼삶지수] '셀프빨래방' 언급 1위는 크린토피아…순호감도는 워시엔조... (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=105870
-- 인천 홈플러스 인하점 28일 단전… 한전, 나머지 점포들도 단전 예고 (kyeongin.com) https://www.kyeongin.com/article/1777450
-- 대형마트 주춤한 사이…몸집 키우는 창고형 할인점 (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=760499
-- 한국남부발전 부산빛드림, ‘온기밥상 나눔’으로 따뜻한 에너지 전달 (busan.com) https://www.busan.com/view/busan/view.php?code=2026122314055343701
-- 여수시, 산업용 전기 지역 요금 제 환영…"산단 재도약 기대" (yna.co.kr) https://www.yna.co.kr/view/AKR20261223107200054?input=1195m
-- 테일러메이드, 취약계층 겨울철 난방 지원…연탄 나눔 봉사 전개 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029622
-- GS칼텍스, 연말 맞이 에너지효율 개선 봉사활동 실시 (mediapen.com) https://www.mediapen.com/news/view/1146670
-- 한국인 절반, 집에 손님 오면 정돈부터 한다…31국 중 최고 (chosun.com) https://www.chosun.com/economy/2026/12/23/CKEJHXYMQZELPCBJKWNDJSAORE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- “50년 된 아파트로 이사했다”며 윤진이가 걱정한 ‘ 곰팡이 ’ 폐해 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301683.html
-- “더우면 또 꺼진다”…아르헨, 무더위 시작부터 5만7000가구 정전 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261223010009514
-- 해진공, HMM과 '사랑의 연탄 나눔' 봉사 … 에너지 취약계층에 연탄 3만... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350209.html
-- "지방이전, 노사 따로 있을 수 없다"…이사장까지 공개 반발 (mt.co.kr) https://www.mt.co.kr/estate/2026/12/23/2026122313083578090
-- [호주 청정에너지 경제를 가다③] 로렌스 벤 남호주 부장관 “한국은 지... (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261223500481
-- 올리브영 할인에 김장 체험도…'코리아그랜드세일' 열렸다 (hankyung.com) https://www.hankyung.com/article/202612237386i
-- 환경부 분산에너지 특화지역 지정 전북서 군산시 선정 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261223010008218
-- “오븐에 물건 넣고, 하루 40분 물건 찾고”…한국인만의 수납 습관 있... (lady.khan.co.kr) https://lady.khan.co.kr/khlady.html?mode=view&artid=202612231334001&code=8
-- 이케아 "집에 손님 오면 어질러진 물건 다 숨기시죠? 한국, 31개국 중 1위... (breaknews.com) http://www.breaknews.com/1263211
+- 난방 24도로 틀고 잤다면 이미 늦었다…꿀잠 기준은 '18도'였다 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854532
+- 충남 산업용 전기요금 , 내년 4월부터 최대 13.5원 내린다 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5098755
+- 단열 필름 붙이고 AI 바둑로봇 선물… GS칼텍스 22년째 온정 (kmib.co.kr) https://www.kmib.co.kr/article/20261223500865
+- 전북대병원, 에너지 취약계층 위해 '사랑의 연탄나눔' 봉사활동 (rapportian.com) https://www.rapportian.com/news/articleView.html?idxno=244028
+- "스마트빌딩 앱서 전기 ·수도 요금 도 결제" 삼성물산, 토스페이먼츠와 '... (catchnews.kr) https://www.catchnews.kr/news/articleView.html?idxno=131945
+- 한국인 절반, 손님이 집에 오면 어질러진 물건 숨긴다 (segye.com) https://www.segye.com/newsView/20261223509037?OutUrl=naver
+- 광주상의 "산업용 지역 요금 제 환영"…남부권 전력비 인하, 투자 전환이... (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=760513
+- 1인가구의 음식물 쓰레기 고민…미생물형 음식물처리기가 대안 될까 (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=106211
+- 전북 군산 나포면 '분산에너지 특화지역' 최종 지정…1월 사업 개시 (news1.kr) https://www.news1.kr/local/jeonbuk/6396660
+- 광주상의·여수시, 산업용 전기 지역 요금 제 환영(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261223107201054?input=1195m
+- 충남도, 산업용 전기 요금 내년 4월부터 최대 13.5원 인하 (lghellovision.net) http://news.lghellovision.net/news/articleView.html?idxno=567188
+- 가습기 살균제 피해자들 "참사 배상 미흡…특별법 재개정 촉구" (yna.co.kr) https://www.yna.co.kr/view/AKR20261223114500004?input=1195m
+- 포항남부소방서, 겨울철 소방시설 동파· 난방 기기 화재 주의 당부 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=735133
+- 더치트, 개인정보 유출에 따른 2차 피해 예방법…'전화 받을 때, 송금 직... (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=2026122314350515539a8c8bf58f_12
+- 서왕진 "산업용 전기요금 인하, 한전·지역 발전사업자에 떠넘겨선 안 ... (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376519
+- 군산 나포면 '분산에너지특화지역'…태양광 전력 직거래 (newsis.com) https://www.newsis.com/view/NISX20261223_0003921297
+- 박희정 용인특례시의원, “용인시장 공무국외출장 예산 집행·증빙 관리... (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=2026122217184380525f69d33b22_29
+- 제주시농협 여성조직, 사랑의 김장 김치 나눔행사 개최 (jejudomin.co.kr) https://www.jejudomin.co.kr/news/articleView.html?idxno=403678
+- [2026 결산] 에너지 안보 흔들, 전력 수요 급증…AI 시대 ‘전력 전쟁’... (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261222500713
+- GS칼텍스, 연말 맞아 에너지효율 개선 봉사…AI바둑로봇도 기부 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733127

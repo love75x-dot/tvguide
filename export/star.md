@@ -1,12 +1,11 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-23 14:10 (한국 시간)
+갱신: 2026-12-23 15:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- 에일리·최시훈, 이혼 배경…"더는 사랑하지 않아, 이혼 과정 놀랍도록... (기사 22건) https://news.nate.com/view/20261222n33737
+- 에일리·최시훈, 이혼 배경…"더는 사랑하지 않아, 이혼 과정 놀랍도록... (기사 24건) https://news.nate.com/view/20261222n33737
 - "다 제 짝이 있구나" 송혜교, 이혼 7년만 결혼식에서 '눈물'…'덜덜' 떨기... (기사 2건) https://news.nate.com/view/20261222n23047
 - 허경환, 깜짝 결혼 후폭풍…"'미우새'는 연기였어?" 1달 전 母발언까지 도... (기사 8건) https://news.nate.com/view/20261222n29174
-- [단독] 뉴진스 민지, 연기 활동은 탈하이브? 배우 소속사와 연기 도전 (기사 2건) https://news.nate.com/view/20261222n32936
 - 김지민, 수많은 男중 ♥김준호 선택한 이유…"코로나 때 선택지 적었다" ('... (기사 4건) https://news.nate.com/view/20261222n35442
-- 제니, 억지 뱃살 논란…다른 각도에서 보니 달랐다 [MD이슈] (기사 2건) https://news.nate.com/view/20261222n32060
+- 제니, 억지 뱃살 논란…다른 각도에서 보니 달랐다 [MD이슈] (기사 3건) https://news.nate.com/view/20261222n32060
 - 김혜수 희생도 안 통했나…조우진, 대통령 후보됐다 "충격" ('두번째 시그... (기사 2건) https://news.nate.com/view/20261222n36725
 - 삭발했던 송혜교 아역, 머리 이만큼 자랐어? 이하늬도 "숙녀 됐네" 뭉클 (... (기사 3건) https://news.nate.com/view/20261222n31805
 - 유재석이 무서운 이유…아침엔 시상식·오후엔 지예은 결혼식, 그 와... (기사 1건) https://news.nate.com/view/20261223n01865
@@ -14,42 +13,43 @@
 - 45세 장나라 "20세 전성기 인기, 훅 치고 가는 운" 25년 롱런 비결 (틈만... (기사 1건) https://news.nate.com/view/20261223n02014
 - 이하늘, 새벽 3시 밥 먹다 '오열'…"여자친구 먼저 떠날까" [MHN:픽] (기사 1건) https://news.nate.com/view/20261223n02213
 - '40kg 감량 후 요요' 홍윤화, 얼마나 찐거야…"주차차단기 앞 지나가... (기사 1건) https://news.nate.com/view/20261223n02503
-- 빈티지 샤넬 입고 사우나 간 고소영 "이건 19금이다" (기사 1건) https://news.nate.com/view/20261223n02699
+- 장영란 "인기 연예인에 갑질 당해…촬영 내내 눈치 봐"(이호선 상담소) [텔... (기사 2건) https://news.nate.com/view/20261223n02593
 - 이하늬, 처음 공개한 집, 그리고 딸 사진…"하루의 고단함이 토닥여지는 기... (기사 1건) https://news.nate.com/view/20261223n03132
+- '데프콘과 열애설 부인' 송해나, 백지훈과 열애 의혹 받은 이유 "둘다 ... (기사 1건) https://news.nate.com/view/20261223n03419
 - 유재석, 또 역대급 미담…폐업 직전 반찬가게서 매주 50만원씩 결제 (기사 1건) https://news.nate.com/view/20261223n04270
-- "방화 협박" 31기 순자, 북클럽 취소 사유 '충격' [소셜in] (기사 2건) https://news.nate.com/view/20261223n05573
 - "제발 연출이길"…브라이언, '눈썹하거상술' 결심 속 팬들 '반대' 목소리 (... (기사 1건) https://news.nate.com/view/20261223n02870
 - 표인봉 아내, 이혼 결심 후 딸과 美로 떠났다 "떨어지고 나니 매일 울어" (... (기사 3건) https://news.nate.com/view/20261223n05274
 - [단독] 정우성 이어 박해진도…'이정재 소속사' 아티스트컴퍼니 떠났다 (기사 1건) https://news.nate.com/view/20261223n07450
+- '11살 차' 스타 커플 탄생…31기 영자♥미스터 나, 결혼식 떡밥 진짜였다→... (기사 1건) https://news.nate.com/view/20261223n02205
 
 ## 최근 연예 기사
+- 이경규 딸 이예림, 시드니서 입은 레오파드 수영복‥더 예뻐진 근황 (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTFB2bTlfbi1IWGNROVUxOFJFWk9xeUlMM2xwNjdFYjhfRVhHRmVwYnpkOGVmV0NJT2VmRFdkeVRkN01hNFd5UXBoR1RWakdDdzg1dXAtWXJCSDhqb2xYdGhwSUtFMlEyN2VBUHQ1U0dzQzhFd2dpWjNmeWdpSQ?oc=5
+- 한석규, '수능' 드라마에 조언했다…배현성 "진지하게 촬영하라고, 좋은 얘기 해주셔" (대리수능)[엑's 인터뷰] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ud1ZKQjRlUkJaUDhOUlUtdDd6ZDZsTkU5ZXBxcDZudURBSVg5M1ZpaTVYXy1iUHBJQ09icGpUS1FBbEpId09GYjNnVkVsNEpFSnBLbA?oc=5
+- 차은우 ‘연예 활동 불가능’ 손절설에…소속사 “우리 판단 아니다” (주간조선) https://news.google.com/rss/articles/CBMia0FVX3lxTE1iUGU0bDBWSTRkSVB0RVlBUklXRS1KRTBkT0lXSDlPb3lkX0x1VlFud0lqb2pUQ1JVOUk3SHBaanBpMWRaTnp4WEV2NzhmbFF3Ty1HLWZ4Tmwzc2lZdmR5MGF1V284N0RyQTRj?oc=5
+- ‘꽃분이’ 떠나보낸 구성환…펫로스 증후군 견뎌낸 울림 (앳스타일) https://news.google.com/rss/articles/CBMiakFVX3lxTE1Nb1lhZnkwRDJkTnFCSFV6QUdLeFFFRlc4MU13dlBueThGb1JZM2VUYmpTREJrZ3hyXzFkN2NWSzRPV0YyYmw4M0Jfd3NJRUxROS1fN3lRWGttZVl1YkxFUlo3eUdiZ19fbFHSAW5BVV95cUxNbFo0b2xsTUJJWkpOWExCVEpMekJVblJuRjlCMlpaVk5ZWlY2ODdjTGl1N2NqUWYtYWtzUlZSUUxvRlhSaHNoTzNYd3YySFFSWVZTZDVNN29jYjNCWVBPSno2YXdaU19TMDBHS1ZZUQ?oc=5
+- ‘100일의 거짓말’, 美타임 '올해 최고의 K드라마' 1위…박지훈 '취사병'→송강·이준영 '포핸즈' 등 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rdVNNa1lKS0YtQ3VYQXFTb3M2alR2TDBGUVZ1dFNhbjdzVjRHOHUxS2tPYWdUNmcwNUdzbHdCeGVwUkdLUU9Ga19Ubng2b3oyZmNCUk9Lam1zaDZ1c2lyUERWSDJ5Zw?oc=5
+- ‘100일의 거짓말’, 1위…타임 ‘2026 최고의 K드라마’ 최다 배출한 CJ ENM (entersia.net) https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DN29HMGNDZzNISVpKV0tvaUFxMTEzYTAwampIaE5uMDZnU3liQmhEb3NzX0M5ZGhuMGp3WnJWaGlSeDl4ekUzWHh6OEg3NjIxUzdF?oc=5
+- TV 드라마 화제성 1위! 2막 돌입, 마지막까지 주목해야 할 후반부 관전 포인트! : 포토갤러리 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMikgFBVV95cUxQVGJYazQ5d3ZTbWlVN0E5SHB2bE1SaDdZZXVtZkRGQ1A5TVJMbHc1dG1XTnd4U2RiZkNQQmxLeXRlRWxKMFVJMVBpT0Q4S0Jrci1HVVJvNWVITUdJRUVwS2NiRDd4M1FSU1c0bE5veEpISV9vU3kzSWs5TnhLaG9USmNCV3lteUt3eFp6RmdrMTFwQQ?oc=5
+- '김우석과 결별' 강나언, '이채민♥' 류다인이 위로..'일타스캔들' 우정 (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVc01XeklRZ1ZROFRHa2dwVDF6Mnd1UlF1MEVlbG82Y1g0WGJ6TVJOajNKS3FmXzNFUng2WFdGSHNtcG5QeWxOZGhFQ2xGWkpGcUNLbw?oc=5
+- ‘골드디거’ 2차 티저 공개, 김희애 거울 속 공허함 깨운 노상현의 등장 담겼다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BMGhLUG8teVdLMFd3Y3NvS1NHaTlLclBQY1djTGNydkU0c29keGdZOXotekV4Mkl4TkJubnBVeFNxb0YtT2xHVEhaMkpyTXliTjd5dVV3?oc=5
+- 이상진, 군복 벗고 교단 선다…SBS '각성'서 화학 교사 연기 (YTN star) https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwOEtWaUFKbFlGZjZLczl6NjI4NFBSNmFkSnJDQ0J3ZEV3MjE4b3RsUjdvSmd5TUF3ZmhYaWtHRGxPQnM3Y08walZXdUNmMjNoaWthY3VKam1PQ2o1SUJ3?oc=5
+- 장남 명문대 보낸 장신영, 방학맞이 놀이동산 나들이‥바쁜 두아들맘 근황 (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZaFA4NVdWVE5iRkREWlF2c3dKbUR0b3pkdnlubDBLSUxQWjJLd0gwczZQYTFjTmFyeC1mZlFrVG9GV3FoVEdkclh6R2c0Z2MzZ2EwV3ZoWmVHZldHSkEwUE43M2hjQ1ZkU2puN2g5U2VndEk0MU1pWE45WQ?oc=5
+- "대한독립만세"...'100일의 거짓말', TIME 선정 '2026 최고의 K드라마' (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE1od1VrQnVxTUhwVVJiWUtETmVHRFk4Q1RkSHdJOHdxMVpHTzV6OXBDeFlDa2tUS01xWkg2WjdaNTlyalVodWxxV1JWNXpSd0JwbG5PRDM2M0VBQTdOT0dRTkhGS1R6cHhPUG1KaDQ3MzR1bm_SAXhBVV95cUxNTkhhMWcya1ZhZkpKUk1YWmtjSzNxSnV6ZXp3Q2FMUEtsTWtDZ3dBMWtBbTU1TEJpenpEMG93d1ZGU3pFdmxsWnNfSmpoWGQ2MEdWR1FlMmpDdnZ4NXh5bWIwd25aV1RFWVRmd0E5NWczUWRWSGtMYjU?oc=5
+- "총각 허경환 이자∼뿌세요"…허경환, 결혼·혼전임신 발표에 KBS 동기방 발칵 (SBS 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE1LNll6Q20yeGdZcWFGU3hvbmRWTzNIcDFrWkVzUm9ZZU5YVXRod0hpRHJuYVJ2UDNvZ1Y3eE1aNllQMnl6NXFpTkpMcVBYY2lEeTZxWjNPWGg3em9rc3htZVhYN3UyTmZyQ3c?oc=5
+- 전편을 보고 갈까, 영화부터 볼까…‘신병 더 무비’ 관람 전 알아둘 것 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Cc0VhMG5Pei1DSF9uZHUxT3p2TW4tUGlQT3V5amJIRkhjRzFTR2Nqem9zWDNDWkZvNHJmUnhIMUVkUWFYOXdlU1JuWk9DaTVRenRXRlVB?oc=5
+- KBS 핑클 예능 '핑클컴퍼니', 내년 1월 15일 첫방송 (이데일리) https://news.google.com/rss/articles/CBMigAFBVV95cUxOckZ1MWI4VVBTeF9hTzdSWk1mdG0yR0hUb0txckNxYTRLTTFuSE1VUS1kbHFSWnd6UzQyRDRvUVNaNHZjTWF5XzcyVXU0WnZ1ZVNtdHhoWVdCYmpMdkk0VjBvc0loVGhKd2tib2tBSzItUTZBUnJ1Z3MwMXBKYnU2Sw?oc=5
+- 「세자의 밤」 흥행 발판 삼은 주식회사 필름뉴웨이브, 대형 방송사·영화사와 실사·AI 하이브리드 작품 확대 (유스연합) https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fU3NMT3RndG9fMDY0WUUxSkY2NGxHSFpHRjZ3Nm93WUs5ODBFd04tckhsVDBYX1MtV0RZUEg4bzZfeDZjSTZaYkxpYXNDVHBfa1Bv?oc=5
+- 에일리, 최시훈과 이혼 발표 직전에도 '라이브 방송' (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE9EVnBkeU84RXIwaVNueXZ2cWotWVRkQ0x2d3E2d0dscDQtTllFT0FtejQzODVkQnR0U3NMbjBwaDhxWHpUTW5TaDZXNl9DcUViWmRXU1BraXBvNmRfR0s1ME1MRDR1N2NXdUZFOWZGWU5vWk1L?oc=5
+- AI로 만든 사극 숏폼드라마 「세자의 밤」, 아이치이 2주 연속 1위·넷숏 3억 뷰… 주식회사 필름뉴웨이브 흥행 (유스연합) https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wWGNyOHVXbGNBeG8zQVZUNkVSNGVQR0ZkRXcyci1GV0xxUGlPRVo3eFJ1MzZFLURGSGlKV0hsTEpmaVEtUnpfVS1Yb1VKMElHcUZJ?oc=5
+- SBS ‘각성’ 안토니오 신부와 공하랑, 성령고 입시 지옥서 마주한 서로 다른 위험 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDNC1CXzlwZlAwLVlsWGcxaFViMFdNTmkxMGVfQlVvd2hqdGZvcEpPYTZ1NHNXdW1ZM09JcFhLZC1EeG1PaFVOemQwLXVIcVl3ai1VYkR3?oc=5
+- '가능한 사랑' 오스카 향해 성큼 뉴멕시코비평가상도 4관왕 (동방일보) https://news.google.com/rss/articles/CBMic0FVX3lxTFBCc2RJeDIwSWhuLTVkNzBoQkl0WXJ2VDlOZXhGbEl1eGxEbFpIVmVlLTE4LUN6T01QQnJ1VUdVR2JWZmFLNXFic0V5RzlpQk9CZk00QTJsdS1ETlk2QUllRVZUTlUtZmt4dUFoUmFaU1k1dUk?oc=5
+- 김혜윤, 스타트렌드 영화·드라마 여자 투표 1위…이세영·박은빈 뒤이어 (중앙이코노미뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1kMmNVVEtBVjFFLV92RnlFbldiT0NabXdjeks4MjFvUG1NX2hfbERWZnVKZV9sM0FidHJ3bF8zcWo3YWdNUFVDbkJxSHlUcmplOThVeVBLYllLUlpBcGhBdU5RTkp5RFp4dVZhWDl3WklrZw?oc=5
+- 원콘텐츠·카이버스, 전략적 MOU 체결..표민수·정윤철 감독 신작 등 라인업 공개 (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHWFR3NDFmWGV3dUptdEE0ZHlncFdTSmNELWFIU19DSjdGU1NMMDRJNTg0TENMREwzMkhUUl9sTWJzbGdnUkNoNzZOOHhCZkZISlgyNQ?oc=5
+- 스트레이 키즈·아이들, CNN 새해맞이 특집 출격…트레저 생방송 인터뷰 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lNjBKTldseENBRHFuVk5wZ0NibkFPN0MtZHRUZWVaQkxTaUxjTE1ZTHh1MUp4UmVtM1dLbldZWVlGZ0VyUmxFSXNLeFRRUEhUaFc4Nzh2VFRUR1JXYWl3ZjVDQlZOUQ?oc=5
 - ‘구해줘! 홈즈’ 윤한 집 침실 속 비밀의 방…아이들도 모른다는 공간의 정체는? (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mTWZBc0NNSkZWQWtaa2l5dGxSWmRsZHYwdmdCb2JGbWNmSmJjcGFIYXZuNE91T0FLT0pLdDF6UzVCME1FYWloUTBfVmt0LUg0SlJuWEpB?oc=5
 - ‘100일의 거짓말’ 일냈다, 美타임 선정 ‘올해 최고의 K드라마’ 1위 (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTFA1ZlprZ2Z2SlJYV2NMWWRVSnpDMjlxLWhxa3pjdkhvMjlXZW9rTzQ3MTh2TzczdGhobjR3N3o1d0tMY2VQRUFSWmtjTmVLVUg5V3g4R2VyZEZacTlvSFowUjVCXzl5TGJ0UEJqTEx3?oc=5
+- 김유정·박진영 ‘100일의 거짓말’, 美 타임 선정 올해 최고 K드라마 (매일경제) https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BY1RtWW52MzIyRmJiUU41eTFrZEZiekE4RnFJR044ZEVpb1ZZejhMbHp5Wmp0WHR6YXlsdlhfeVBNOTFfNVg5RFZiMjlURkJERlQ1dWp2Mzk?oc=5
 - 美 타임지 선정 ‘올해 최고의 K-드라마’는 ‘100일의 거짓말’ (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE4wV0FfNjV1NWV2cGoxcm1MN01zcWlEODFYTjdVLWVvSi1XRHQxTTF1VWZZSnl2Y1lNTWtPbFFBbFZ4UlNyZU8zRGJPcHhnX0ZtcHdXYzRJU1JWTjdrX1RJLUg1aFc1ckZrLXVBa2VB?oc=5
+- [단독]V.O.S 리더 박지헌, 사랑나눔 위해 창원까지 달려갔다 (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTE5RdmthVjQ2UGtmUjd4UVhRQkdKT1dWYzlYTlFSN1BmSHFFckxYbHpyREtfalQwMHFYazRFYWJoNFhyM2NLbWR1bTg4UThNZExzeEdhYUlpaEhlMXhGUFd1MzRZQTF3MDhNQlNJ0gFvQVVfeXFMT0EzQlRqRTZVRHVrTmQxYVVTbjRmb212dHZJdThzeW9WaHZyNGZkS21ZaDktdHRzeWpjQkY3OHI5WXlJeTduN2FLMmxBODFsT3FKTks3QjJWa2FGb09RZzNoVjdUaWFQeGJHYk0zMDIw?oc=5
 - 'SBS 연예대상', 전현무·주우재·차태현 '김부장' 패러디 티저 공개 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HVXBFdU01c1ZWMHF0alJYOWJ6Wk9aNnlWTmxlbW9WZTZxNll2VzNVLURNdUdMbXprS1RqNzlRaDF3azRoNUxlOTdEVGNlQU43dnBHUmU1TTI2Y2pq0gFXQVVfeXFMUDZSMlF1dDBuY2dxZklNTHhyZ2RpQ3lVaE9yYmFCVEhjdjBOTmlaNEQ5dXBxUEc1c0t0OERJaTR3TXY1V0tZLXl0eU43MFUwRVF5a19fMm1z?oc=5
-- '100일의 거짓말', 美 타임 선정 '2026 최고의 K드라마' 1위 (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kNzFmNW1sQjFOYVMzNm1wQndjVEx4M2hyVEJZUVF1OG5NZ2RJVFJkaUxZMEpKbm5nSGI3ZHpGdDF2eEVnMUlLS3I2MmdJX0tkOEtLVW1TMUJTSExyQVoxOQ?oc=5
-- ‘세계 챔피언 커플’ 강동윤ㆍ오유진 9단, 4년 열애 끝에 내년 2월 결혼 (이투데이) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yQklTVWQtRFQ2ZjJPMjRkT0FLSjBua0RvdDRUcXVnUk9XNE5KMkJzMl9QbGU4UG5xUUNiRGwyRFJ1SzFLcWVHZkcyUWptUXJBdGY4Sg?oc=5
-- 스트레이 키즈·아이들, CNN 무대 선다 (스포츠한국) https://news.google.com/rss/articles/CBMicEFVX3lxTFBZMkZ2VUFuSzZnZUxJWUFwekl2LWhuSlNmRkFYZlNaMHVsRDdUSGNSdEo4emlKd1NweTBpX1YyMEZrMTQxTG9kUlZXd0ZCV0lKTEYxZnJxWUtnWE5vTnc1UFBFQlRNLWRqUllSY0RJUmTSAXRBVV95cUxPN1dNRzlHTlMwdEZIY0dXNXlERVdaQ0dGVWNMS0E0NjNHcUtXblNmMHRNNHlRUVA1M3JlRThCTWNRQkJoekZzbzhuVElXcTd1SUJUcU5kWGE0ZnZsUENEMGIzZG1Gd2VfdlAxUWEzOGZSWkVDVg?oc=5
-- 시청률 2.7%로 0.1%p 상승…결혼 2년 차 김준호·김지민의 한국 예능 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xVDVuazV6U09sUHc5OEpWZm4zUFRhOTduS3RtSVBZRGZFYjN5NmtVYjRCUVRnSWhNd2tOYmhhLTJnYW1LUWUtalFxbEdxS0hqcVFJaDBR?oc=5
-- `故 최진실 딸` 최준희, 96kg→41kg 감량하더니…이번엔 일주일 만에 2.5kg 뺐다 (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzWENqUVoycE50MDVaYlpjSTlyaUZyRVVOd0pTWURhYXExVnpkOFhvZlI1NXZXT0NjSnJHbjk0RGQ0RXdDUFhMM2EyYU9RMXd4Q0Y3UkMxd0JoOVdYR0E1Zw?oc=5
-- 2026년 K드라마 통틀어 대상은 누구?…‘에이판 스타 어워즈’ 오늘(23일) 개최 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yZFAyUjR4X19GSlhHSDRmZHVha241QmxZWUdKaUFMeVl2TDJiZlNwMThZdVQ0TUtOTUZmaUc0TXpweE1NcXZfQnRJLTU3MExEZjFkU04taTZOQUk?oc=5
-- '100일의 거짓말', 美 타임 '2026 최고의 K드라마' 1위…'취사병' 등 이름 올려 (아주경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wbGNYX09IdWg3Wm5hdWdCa1VSQ0VjbW5STFRRempVTk1icFVnWUE5dVVBQzYxWE1YeHVkZWxTV09aOTFJaDJLWkN2c2cxejljZTVPTVZQY1B5QQ?oc=5
-- 김무열, 딸 앞에선 서툰 아빠...'미스터 바코드' 캐스팅 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE1ETGZKUnQwdjNsZGp5WV8zOFV3aEE4d2NFbXJma0Jhc1ZjZ2doRlJ1ZHc0VldHdmIwRXBDdEExakpyYWFBMFdtOUZHaVYxODM3U0wwNHZJQWxSeTRyUktwdzNtb2VNVmZwczJJaUtn?oc=5
-- 이효리·옥주현·이진·성유리, 핑클 22년 만에 완전체 컴백…KBS `핑클컴퍼니` 1월 첫 방송 (매일신문) https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4ZUtfNWtKTzFxVnpnOTJfbG1RQVNVd2ZWNXJ6ekJrbzAwNEx6aGhienk3eThYVjJYeEtycmVIQ0paa1JsQ0RPZmthVmdXQmNnbFZ0SExzazdsTXVIY0sxaUpn?oc=5
-- 김유정ㆍ박진영 통했다⋯‘100일의 거짓말’, 美 타임 선정 올해 K드라마 1위 (이투데이) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZZ3NHWVZzMjkwc0phNFM0emRWWWFGRElBVHB2SmczQ0NPcW12UE5rbDFNRnhOQ2dYQnRmMl9jS1EzM3luanRpQi00OEdKTkM2Sm1UaQ?oc=5
-- [연예] 풍년인 SBS·속 타는 MBC·흉년인 KBS…연기대상 앞둔 지상파 3사 희비 (인벤) https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tSWZNSUd3cjNNeGQxWVB1RXRsMEFSQkxFaTJhdXZOVTltcHlCQUVYQ3JjQ2wxdDZMSDV0OG5DT25sSXVzcjR3UW5yNEdwQ3doN210UWFxbWQ2UjhjdUtr?oc=5
-- 김선호, 디즈니플러스 새 드라마 1월 6일 예고 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE9sN2liNTBibGRVamhDOHgweEFwbXktZkdzekFKZnpUQVc1Nml6QXIzYjhfS3Z5V05oU3VueFVEYWtBdGF6OV9pWVRzZUgyVjZ5WWg3THprTFhfTDE4S0h3UUN0VHlhVlo2RVM3ZEhSa0Zwdw?oc=5
-- 한국 바둑계 첫 `세계 챔피언 부부` 탄생…강동윤·오유진 4년 열애 끝 결혼 (매일신문) https://news.google.com/rss/articles/CBMiYkFVX3lxTE03QlFCaUN6WTRLY1VHQWhBaVkybGk2RmE1Y2RGaEFWWEVEYk1Sbk5fN1JsOGJXN2UzaHVyQlJxdXdQLV9PakhqNmg2TndUNmpaZmRKSlFCcS14UTZwc2hOLXhR?oc=5
-- 강동윤·오유진 9단, 내년 2월 결혼…바둑 첫 ‘세계 챔피언’ 부부 탄생 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE04MXEwT2c4UUlZMU1CdnVRTjhUSkp1M1NVakF1RV82bnhndzhDclVwd1YxaGI0NWFkTUFwekZKSFVwZmR4ZVJnN1FEWUdsRmZ2NlhTSkRsY09xSkRuOUhSRHdRbUl1eU4zS21FQU1hSjc5UQ?oc=5
-- 김유정·박진영, 美타임도 사로잡았다…`100일의 거짓말` 올해 K드라마 1위 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vSWNBekxxOG85cExHVW5za3VLRFZiYWlaaE9RdV9yaXNCYndzenNDbmZ4cVBTT2EzTWhyUkwta1FVNjkyYWVERmxQamJiMzBQQ1F5djdQU2lqU1R3TVU0UlVVaFJaUQ?oc=5
-- '100일의 거짓말', 美 타임 선정 올해의 K-드라마 1위 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sd09QMkkta3c4Yzgzc0xCRldfdEgzTy1kLUl4a0lfRW9aLUE4bVl4RGQxdTBpOEo2Ym56YXZXeW4xbVIwOHdBMGRoZ0pxUUNSVkVPVm12QlRWanpRUzBlSXR4Y00?oc=5
-- 오상진, 할리우드 거장 클린트 이스트우드 추모…“편히 잠드시길” (한국연예스포츠신문) https://news.google.com/rss/articles/CBMiakFVX3lxTE9nVXBJdGpicTZlVXFBVFpldHY2RThPekFRUm5lcXdYV1RpSFpMRjRyQ3hGYWVDZ1BIUkZrek9iOWZ4WFhOTmF0OVhWai1xOGc0cGE0aU80VEdNaHB6M1lfYUFVWmxNNDdKSWc?oc=5
-- 강동윤·오유진 9단 백년가약…바둑 '세계 챔피언' 부부 탄생 (연합뉴스) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvdnhsTWsyQlBIcElRclVNdU5qb19MZmxEWVUxeE0zLXRWMTI0MF9fUXpJM1BaSXlVeHBCcXl3b19ndzJrekhKbEJTYS1QdExZSkMwTnMtT3E3eDDSAWBBVV95cUxNczJQLVRxd0tuODdKNEtiSDhvWTM2RV85TXotRUp6bmJNaUoyZWZmaEFuS282ekgwejhpRkZMT0hNa3lxX3hUc0RKYUFISzNDUUZkWkdrdzlmUjJPOXhZTTc?oc=5
-- 에이판 스타 어워즈', 드디어 개최⋯ (https://www.ohnews.co.kr/) https://news.google.com/rss/articles/CBMiakFVX3lxTE1Oa2gtSlk3YWthOTZLNjZWcUdOUHc0MUlzUk1IZGdPT1NScW9kczZtNk1YZTNfRHF2XzRlRDFQTWRmUUZjV1I2YWFZczVNX3kwOWYyRGJ0VXJWUXNPTlNfeThDa1lycjg1NUE?oc=5
-- 최종회 4.0%로 끝난 곽선영…시즌1 6.6% 못 넘은 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjemtlR1Fydk1HeElaNDZJazV3TW4yVm9MeWVKam1ManR4UXRKUk5xOG5ma0xZNjhmeVlTTENhOEoxX0w4eEM0SVdVRFJiZFpsX2FoUy1n?oc=5
-- [SBS 나인 투 식스] 아마존 프라임 TV쇼 부문 글로벌 5위! 자체 최고 시청률 경신! 상승기세 美쳤다! (누리일보) https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wd3Y4MTN4QXJyekdqWkktdVI1VmxhMWVKN1RtaGV1NlROQzdQcG1KM0RBZGRCS0FQSFA1Q09jU2RONm5mUnNTRXQ5Sk5tcjhha2NmLUcyQkFnaDJm?oc=5
-- 영화 개봉 ‘신병’, 노 제대로 젓는다…시즌 1·2, ENA 특별편성 확정 [공식] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JbV9XM08zWGt3OEREWFloa042RTZ0eFBJZ28wcGZRM0hrOXEwbVBSZnVSQXBRbnVidFRuTFE5UTNnWEpZNC1rS3hqV0lnMFhpSDRTSFdrYmlEMVk?oc=5
-- 할리우드의 영원한 카우보이…클린트 이스트우드 별세 (대구신문) https://news.google.com/rss/articles/CBMia0FVX3lxTE4tanVLVFh3cG1pM3hMQ0djNG1xTHNhZXcxdUJnYU9FOHpGSWZINk92RWlDOFAtV3NnaS13UGs1bHcxNGZGREV2dXJHY19hLWVVV0Q1dHVEd3plb0lEeVpqWUdpeVRiTUpJdzdZ?oc=5
-- ‘냉부’ 2주년·‘한블리’ 200회…검증된 예능 IP에 신규 기대작 더한다 (JTBC) https://news.google.com/rss/articles/CBMiakFVX3lxTE9kU3VyN1NUZC02UV9DRE5ncy16QW9sOURhNDdpZFhMZ1lJc014NG9XUUxuZHJUQkdpdzBKdmYxRy1mUDlWSnFuaWhLbWZILWNTYXdUdURwandBc19CeGZLZUxsTWczT0RLcnc?oc=5
-- ‘결혼 발표’ 26세 女가수, 생일 라이브서 돌연 눈물…”안 올 사람 많을 줄” [MHN:글로벌] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NNnotd0FBbzFOMlhIV0R5dEE3OTFJWXVaTHVkdUJUcFBRZGw4SzhzQkktMmRMdnQ4ckhUR2ZHejE4RFNuQnRreGdVYWVqNThfMElWaU5nQmsxak1yVVpCbHJtOA?oc=5
-- 핑클, 22년 만의 완전체 컴백…첫 행보는 KBS 신규 예능 ‘핑클컴퍼니’ (SWTV) https://news.google.com/rss/articles/CBMia0FVX3lxTFB1OF81NWZlY2ttbVV1QmlYeE5GNzhlSWlrRm5kcUNQZkRBQ0d5NEJTZ2lRQjNQQlp6NVdmckRlZWpmZlV3VDBQSDJTTFd3anQ0RWpnOURXX21Wc3dsTWZEM05kS2dRdFRvOFFR0gFrQVVfeXFMUHU4XzU1ZmVja21tVXVCaVh4TkY3OGVJaWtGbmRxQ1BmREFDR3k0QlNnaVFCM1BCWno1V2ZyRGVlamZmVXdUMFBIMlNMV3dqdDRFamc5RFdfbVZzd2xNZkQzTmRLZ1F0VG84UVE?oc=5
+- ‘100일의 거짓말’, 美 타임 선정 ‘2026 최고의 K드라마’ 1위 (동아일보) https://news.google.com/rss/articles/CBMifkFVX3lxTE44RVBmZGtkemdHVlptT2lxVVZYNUFvVEdKZXBKOWVzWlFDR0tPd0tnd0tmaV96QXpwSHZYTlVOT3FnQ3lwemtCVjhuVVI3Nzd3NEN0Q0pRdDE4Q1QxTTZmek8zVWxNTkdDMVcxUWlCc0VMVktMVHNIZENzaDgyZw?oc=5

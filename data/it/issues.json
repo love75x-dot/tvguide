@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-23T14:10:43.153669+09:00",
+ "updated": "2026-12-23T15:08:39.716529+09:00",
  "all": [
   {
    "name": "반도체",
-   "count": 37,
+   "count": 30,
    "items": [
+    {
+     "title": "HBM 1위 찍고 파운드리 반전까지…삼성, AI 반도체 승부수",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230097&t=NN",
+     "t": "2026-12-23T15:07:00+09:00",
+     "by": "wowtv.co.kr"
+    },
+    {
+     "title": "삼성전자, 반도체 전략회의 돌입…HBM 왕좌 탈환·파운드리 반등 과제 [...",
+     "link": "https://www.ddaily.co.kr/page/view/2026122313481658666",
+     "t": "2026-12-23T14:28:00+09:00",
+     "by": "ddaily.co.kr"
+    },
     {
      "title": "美 반도체 수출통제 강화에 중국 강력 반발...희토류 보복·기술 자립 카...",
      "link": "https://www.m-economynews.com/news/article.html?no=74750",
@@ -22,25 +34,31 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=854523",
      "t": "2026-12-23T14:06:00+09:00",
      "by": "jemin.com"
-    },
-    {
-     "title": "반도체 넘어 가전·배터리까지…정부 AI 성장전략, 제조업 판도 바꿀까",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331129",
-     "t": "2026-12-23T14:02:00+09:00",
-     "by": "pointdaily.co.kr"
-    },
-    {
-     "title": "美 반도체 中 수출규제에 동맹국도 반발… 日·네덜란드 “주권 침해”",
-     "link": "https://biz.chosun.com/international/international_general/2026/12/23/XPWI24QQLRA67PEPJTDIDVXJNY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-23T13:52:00+09:00",
-     "by": "biz.chosun.com"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 22,
+   "count": 20,
    "items": [
+    {
+     "title": "갓루트, 오펜시브 보안 사업 강화하고 해외 협력 확대",
+     "link": "https://byline.network/?p=9004111222633181",
+     "t": "2026-12-23T14:50:00+09:00",
+     "by": "byline.network"
+    },
+    {
+     "title": "[IT업계 11월 동향] SK하이닉스, 메모리 기술 고도화...안전· 보안 라인...",
+     "link": "https://www.wsobi.com/news/articleView.html?idxno=400810",
+     "t": "2026-12-23T14:36:00+09:00",
+     "by": "wsobi.com"
+    },
+    {
+     "title": "타이거팀, AI 소스코드 보안 점검 'VARO_CODE v4' 성능 개선… 취약점 탐...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210463",
+     "t": "2026-12-23T14:34:00+09:00",
+     "by": "dailysecu.com"
+    },
     {
      "title": "YH트리니티·시큐리티플랫폼·제이비, 금융·에너지 정보 보안 사업 협력",
      "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256335",
@@ -52,103 +70,31 @@
      "link": "http://coinreaders.com/280715",
      "t": "2026-12-23T14:04:00+09:00",
      "by": "coinreaders.com"
-    },
-    {
-     "title": "시큐리티플랫폼·YH트리니티·제이비주식회사, 금융·에너지 보안 협력",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612230130",
-     "t": "2026-12-23T14:04:00+09:00",
-     "by": "sentv.co.kr"
-    },
-    {
-     "title": "래블업, 'CES 2027'서 AI 인프라 기반 에이전트 보안 기술 공개",
-     "link": "https://www.the-stock.kr/news/articleView.html?idxno=34164",
-     "t": "2026-12-23T14:02:00+09:00",
-     "by": "the-stock.kr"
-    },
-    {
-     "title": "한은 “AI 해킹, 금융권 공동 대응해야” … 개별 보안 넘어 시스템 리...",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350215.html",
-     "t": "2026-12-23T14:02:00+09:00",
-     "by": "biz.newdaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "해킹",
-   "count": 20,
-   "items": [
-    {
-     "title": "섹타나인, 해킹 한 달여 만에 추가 피해 확인…주민번호도 털렸다",
-     "link": "https://www.newspim.com/news/view/20261223000841",
-     "t": "2026-12-23T14:14:00+09:00",
-     "by": "newspim.com"
-    },
-    {
-     "title": "한은 “AI 해킹, 금융권 공동 대응해야” … 개별 보안 넘어 시스템 리...",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350215.html",
-     "t": "2026-12-23T14:02:00+09:00",
-     "by": "biz.newdaily.co.kr"
-    },
-    {
-     "title": "월가가 꼽은 내년 최대 위험은 'AI 사이버 공격'…금융시장 덮친 해킹 공...",
-     "link": "https://www.hankyung.com/article/202612237019i",
-     "t": "2026-12-23T13:56:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "﻿'명품 시계' 롤렉스도 뚫렸다…스위스 본사 해킹 에 韓고객 개인정보 ...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633381",
-     "t": "2026-12-23T13:04:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "한전 해킹 에 ‘비공개 군사자료’ 무더기 유출 …“안보 위협 가능성”",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746360&ref=A",
-     "t": "2026-12-23T12:25:00+09:00",
-     "by": "kbs.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "넥슨 오버워치",
-   "count": 9,
-   "items": [
-    {
-     "title": "넥슨, 오버워치 신규 영웅 '허드슨' 테마 이벤트 개최…네오위즈, 스팀...",
-     "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=207235",
-     "t": "2026-12-23T14:10:00+09:00",
-     "by": "sisaon.co.kr"
-    },
-    {
-     "title": "넥슨, 오버워치 신규 영웅 허드슨 테마 이벤트 진행",
-     "link": "https://m.skyedaily.com/news_view.html?ID=316678",
-     "t": "2026-12-23T13:34:00+09:00",
-     "by": "skyedaily.com"
-    },
-    {
-     "title": "넥슨 '오버워치' 신규 영웅 '허드슨' 테마 이벤트 실시",
-     "link": "http://www.newskr.kr/news/articleView.html?idxno=109195",
-     "t": "2026-12-23T13:22:00+09:00",
-     "by": "newskr.kr"
-    },
-    {
-     "title": "넥슨, '오버워치' PC방·e스포츠 연계해 이용자 접점 확대",
-     "link": "https://www.sportschosun.com/entertainment/2026-12-23/202612230100135280010082",
-     "t": "2026-12-23T12:15:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "신규 영웅 '허드슨'으로 문 연 시즌6···넥슨, 오버워치 韓 시장 접점...",
-     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262676",
-     "t": "2026-12-23T11:26:00+09:00",
-     "by": "womaneconomy.co.kr"
     }
    ]
   },
   {
    "name": "에이전트",
-   "count": 14,
+   "count": 15,
    "items": [
+    {
+     "title": "'결제창이 사라진다'…국내 PG, AI 에이전트 인프라 전환 시험대",
+     "link": "https://zdnet.co.kr/view/?no=20261223145303",
+     "t": "2026-12-23T15:06:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "삼성운용, AI 에이전트 ETF에 메타·앤트로픽 42.55% 편입",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=270893",
+     "t": "2026-12-23T15:00:00+09:00",
+     "by": "finomy.com"
+    },
+    {
+     "title": "은행권 AI 에이전트 경쟁 본격화… 우리은행, 전방위 업무 혁신 속도",
+     "link": "https://www.economytalk.kr/news/articleView.html?idxno=426060",
+     "t": "2026-12-23T14:38:00+09:00",
+     "by": "economytalk.kr"
+    },
     {
      "title": "LG유플러스, 차량용 AI 에이전트 '익시 드라이빙' 출시",
      "link": "https://www.betanews.net/article/view/beta202612230017",
@@ -160,36 +106,66 @@
      "link": "https://www.the-stock.kr/news/articleView.html?idxno=34164",
      "t": "2026-12-23T14:02:00+09:00",
      "by": "the-stock.kr"
-    },
-    {
-     "title": "LG유플러스, 차량용 AI 에이전트 ‘익시 드라이빙’ 공개…완성차 시장...",
-     "link": "https://www.metroseoul.co.kr/article/20261223500307",
-     "t": "2026-12-23T13:42:00+09:00",
-     "by": "metroseoul.co.kr"
-    },
-    {
-     "title": "LG유플러스, 차량용 AI 에이전트 출시 …모빌리티 시장 공략",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612231306223518de3f0aa1be_7",
-     "t": "2026-12-23T13:08:00+09:00",
-     "by": "thepowernews.co.kr"
-    },
-    {
-     "title": "AI 에이전트에 어디까지 권한을 줄 것인가…래블업, CES 2027서 보안 기술...",
-     "link": "https://www.venturesquare.net/1139619/",
-     "t": "2026-12-23T13:06:00+09:00",
-     "by": "venturesquare.net"
     }
    ]
   },
   {
-   "name": "삼성전자",
-   "count": 14,
+   "name": "해킹",
+   "count": 17,
    "items": [
     {
-     "title": "스마트TV서 에이전틱 AI 까지…삼성전자 'TV 혁신' 16년",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2034624",
-     "t": "2026-12-23T13:58:00+09:00",
-     "by": "m-i.kr"
+     "title": "AI발 해킹 위협에…홍콩, 아태 금융당국과 정보 공유 추진",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04234486645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-23T15:15:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "\"홍콩, 아태 5개국과 '금융망 해킹' 첩보 공유 추진\"",
+     "link": "https://www.newspim.com/news/view/20261223000985",
+     "t": "2026-12-23T15:00:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "비트코인 양자 방패 해킹, 무차별 대입 수준…클로드 검증에 시장 안도",
+     "link": "https://www.g-enews.com/view.php?ud=202612231430425155e250e8e188_1",
+     "t": "2026-12-23T14:44:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "' 해킹 시대' 계좌 연동 부정결제 잇따르는데…금융감독 사각지대",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1325207&inflow=N",
+     "t": "2026-12-23T14:32:00+09:00",
+     "by": "newstomato.com"
+    },
+    {
+     "title": "크리스마스 덮친 AI 해킹 공포…각국 정부, 결국 시스템 차단",
+     "link": "http://coinreaders.com/280728",
+     "t": "2026-12-23T14:26:00+09:00",
+     "by": "coinreaders.com"
+    }
+   ]
+  },
+  {
+   "name": "SK하이닉스",
+   "count": 13,
+   "items": [
+    {
+     "title": "SK하이닉스, 美 실리콘밸리에 AI 메모리 연구 시설 구축",
+     "link": "https://www.nocutnews.co.kr/news/6626213?utm_source=naver&utm_medium=article&utm_campaign=20261223150503",
+     "t": "2026-12-23T15:06:00+09:00",
+     "by": "nocutnews.co.kr"
+    },
+    {
+     "title": "삼성·SK하이닉스에 몰리는 글로벌 자금…아시아는 월가 새 돈줄",
+     "link": "https://www.newsis.com/view/NISX20261223_0003921189",
+     "t": "2026-12-23T15:01:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "[IT업계 11월 동향] SK하이닉스, 메모리 기술 고도화...안전· 보안 라인...",
+     "link": "https://www.wsobi.com/news/articleView.html?idxno=400810",
+     "t": "2026-12-23T14:36:00+09:00",
+     "by": "wsobi.com"
     },
     {
      "title": "삼성전자 거래대금 21.9%↑…SK하이닉스와 격차 확대",
@@ -198,22 +174,46 @@
      "by": "kjdaily.com"
     },
     {
-     "title": "'Z 플렉스' 상표 출원한 삼성전자, 차세대 폼팩터로 초격차 이어갈까",
-     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372644",
-     "t": "2026-12-23T11:56:00+09:00",
-     "by": "ftoday.co.kr"
+     "title": "엔비디아 코앞으로 간 SK하이닉스…왜?",
+     "link": "https://biz.sbs.co.kr/article_hub/20000354619?division=NAVER",
+     "t": "2026-12-23T11:51:00+09:00",
+     "by": "biz.sbs.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "익시 드라이빙",
+   "count": 8,
+   "items": [
+    {
+     "title": "LG유플러스, 차 안의 AI 비서 '익시 드라이빙' 출시",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891760",
+     "t": "2026-12-23T15:14:00+09:00",
+     "by": "getnews.co.kr"
     },
     {
-     "title": "삼성전자, CES 앞두고 TV 혁신사 조명…'에이전틱 AI ' 띄운다",
-     "link": "https://www.ddaily.co.kr/page/view/2026122308514155076",
-     "t": "2026-12-23T11:48:00+09:00",
-     "by": "ddaily.co.kr"
+     "title": "LG유플러스, 차량용 AI '익시 드라이빙' 출시 …모빌리티 시장 공략",
+     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134507",
+     "t": "2026-12-23T15:12:00+09:00",
+     "by": "dailysmart.co.kr"
     },
     {
-     "title": "삼성전자, 카메라로 시청자 인식하는 AI TV 준비…전용 카메라 인증",
-     "link": "https://www.newspim.com/news/view/20261223000662",
-     "t": "2026-12-23T11:43:00+09:00",
-     "by": "newspim.com"
+     "title": "LG유플러스, 차량용 AI 에이전트 '익시 드라이빙' 출시",
+     "link": "https://www.betanews.net/article/view/beta202612230017",
+     "t": "2026-12-23T14:12:00+09:00",
+     "by": "betanews.net"
+    },
+    {
+     "title": "LG유플러스, 차량용 AI 에이전트 ‘익시 드라이빙’ 공개…완성차 시장...",
+     "link": "https://www.metroseoul.co.kr/article/20261223500307",
+     "t": "2026-12-23T13:42:00+09:00",
+     "by": "metroseoul.co.kr"
+    },
+    {
+     "title": "LG유플러스, 차량용 AI 에이전시 ‘익시 드라이빙’ 출시",
+     "link": "https://m.skyedaily.com/news_view.html?ID=316674",
+     "t": "2026-12-23T12:44:00+09:00",
+     "by": "skyedaily.com"
     }
    ]
   }

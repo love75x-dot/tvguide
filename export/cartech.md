@@ -1,37 +1,37 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-23 14:10 (한국 시간)
+갱신: 2026-12-23 15:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **PV5 글로벌** (언론사 35곳)
+1. **PV5 글로벌** (언론사 25곳)
    - PV5, 글로벌 판매 7만대 돌파… 유럽 전기 밴 시장 점유율 1위 https://m.skyedaily.com/news_view.html?ID=316681
+   - 기아 PV5, 글로벌 누적 판매 7만대 돌파…유럽 전기 밴 시장 1위 https://www.thepowernews.co.kr/view.php?ud=202612231311392847de3f0aa1be_7
    - 기아 PV5, 글로벌 판매 7만대 돌파... 유럽서 점유율 1위 질주 https://www.sportsworldi.com/newsView/20261223509366
-   - 기아 PV5 글로벌 판매 목표 조기 달성...유럽서도 돌풍 https://sateconomy.co.kr/news/view/1065578035873061
-2. **현대차그룹** (언론사 39곳)
+2. **현대차그룹** (언론사 37곳)
+   - 아틀라스가 로보택시 문 닫고 배웅…현대차그룹, CES 2027 앞두고 모셔널... https://www.digitaltoday.co.kr/news/articleView.html?idxno=724981
+   - 현대차그룹, 내년 2월 SDV· 자율주행 기술 개발 성과 공개 https://www.getnews.co.kr/news/articleView.html?idxno=891745
    - 아틀라스가 배웅한 모셔널 로보택시…현대차그룹, CES 2027 티저 공개 http://www.smarttimes.co.kr/news/articleView.html?idxno=51687
-   - 현대차그룹, 아틀라스·모셔널 로보택시 티저 공개…CES 2027 캠페인 예고 https://www.ezyeconomy.com/news/articleView.html?idxno=243197
-   - 현대차그룹, 모셔널 마케팅 티저 영상 공개···아틀라스·로보택시의... http://www.finomy.com/news/articleView.html?idxno=270870
-3. **익시 드라이빙** (언론사 20곳)
-   - LG유플러스, 차량용 AI 에이전트 ‘익시 드라이빙’ 공개…완성차 시장... https://www.metroseoul.co.kr/article/20261223500307
-   - 말 한마디로 차량 복합 제어…LG유플러스, AI '익시 드라이빙' 출시 https://www.bizwork.co.kr/news/articleView.html?idxno=422065
-   - LG유플러스, 차량용 AI 에이전시 ‘익시 드라이빙’ 출시 https://m.skyedaily.com/news_view.html?ID=316674
-4. **유럽** (언론사 30곳)
-   - PV5, 글로벌 판매 7만대 돌파… 유럽 전기 밴 시장 점유율 1위 https://m.skyedaily.com/news_view.html?ID=316681
-   - [2027년 4대 주요시장 진출전략 ③ 유럽] 유럽 산업재편이 곧 수출·투자... https://www.naeil.com/news/read/613417?ref=naver
-   - 기아 PV5, 글로벌 누적 7만대 돌파…유럽 C세그먼트 전기 밴 1위 http://www.sisafocus.co.kr/news/articleView.html?idxno=369407
-5. **박민우** (언론사 26곳)
-   - 한국자동차기자협회, '2026 자동차인' 시상…박민우·정대진 등 4명 수상 https://www.pinpointnews.co.kr/news/articleView.html?idxno=517071
+3. **박민우** (언론사 25곳)
    - 박민우 현대차·기아 AVP본부장 사장, '2026 자동차인' 산업부문 혁신상 http://www.inews24.com/view/9991043
    - 박민우 현대차 AVP본부 사장, '2026 자동차인' 혁신상 수상 https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250368.html
-6. **에이전트** (언론사 21곳)
+   - '2026 자동차인'에 박민우·정대진 등 4명 선정 https://www.busan.com/view/busan/view.php?code=2026122216044484796
+4. **유럽** (언론사 24곳)
+   - 유럽 소형 전기밴 3대 중 1대는 기아 PV5…내년 대형 시장도 노린다 https://www.kgnews.co.kr/news/article.html?no=924924
+   - 기아 PV5 누적 판매 7만대…유럽 C세그먼트 전기 밴 1위 https://sports.donga.com/economy/article/all/20261223/135254634/1
+   - PV5, 글로벌 판매 7만대 돌파… 유럽 전기 밴 시장 점유율 1위 https://m.skyedaily.com/news_view.html?ID=316681
+5. **차량용 에이전트** (언론사 12곳)
+   - LG유플러스, 차량용 AI 에이전트 출시 …신형 렉스턴 첫 탑재 https://www.m-i.kr/news/articleView.html?idxno=2034627
+   - LG유플러스, 차량용 AI 에이전트 출시 …KGM 신형 렉스턴에 첫 탑재 http://www.kdfnews.com/news/articleView.html?idxno=192692
    - LG유플러스, 차량용 AI 에이전트 ‘익시 드라이빙’ 공개…완성차 시장... https://www.metroseoul.co.kr/article/20261223500307
-   - LG유플러스, 차량용 AI 에이전트 출시 …모빌리티 시장 공략 https://www.thepowernews.co.kr/view.php?ud=202612231306223518de3f0aa1be_7
-   - LG유플러스, AI 에이전트로 모빌리티 시장 공략 http://www.datanews.co.kr/news/article.html?no=148333
+6. **익시 드라이빙** (언론사 12곳)
+   - 대화 기억하는 AI…LG유플러스 '익시 드라이빙', 렉스턴 첫 탑재 https://www.financialpost.co.kr/news/articleView.html?idxno=308425
+   - [뉴스워커_LG유플러스] 차량용 AI '익시 드라이빙' 출시 …KGM 렉스턴 PHEV... https://www.newsworker.co.kr/news/articleView.html?idxno=521444
+   - LG유플러스, 차량용 AI 에이전트 ‘익시 드라이빙’ 공개…완성차 시장... https://www.metroseoul.co.kr/article/20261223500307
 
 ## 지금 화제인 차
-- **PV5** 기사 71건 · 판매 1위, 출시, 사전계약
-- **렉스턴** 기사 10건 · 출시
+- **PV5** 기사 57건 · 판매 1위, 출시, 사전계약
 - **GV90** 기사 10건
+- **싼타페** 기사 9건 · 출시, 판매 1위
+- **렉스턴** 기사 9건 · 출시
 - **모델 Y** 기사 6건 · 판매 1위
-- **싼타페** 기사 6건 · 판매 1위
 - **사이버트럭** 기사 5건 · 중고차 시세
 - **아반떼** 기사 4건 · 가격 인하
 - **G90** 기사 4건 · 출시
@@ -42,84 +42,84 @@
 - 셀토스: out 2026-12-17 — 기아 디 올 뉴 셀토스, '2027 인도 올해의 차'… 출시 후 12만5천대 판매
 - G80: out 2026-12-21 — [ 신차 공개] 제네시스 ‘G80 하이브리드’·렉서스 ‘뉴 RZ 500e’ 출시
 - G90: out 2026-12-21 — '더 뉴 G90' 출시 한달 늦춘다
-- 렉스턴: out 2026-12-23 — LG유플러스, 차량용 AI 에이전트 출시 …KGM 신형 렉스턴 첫 탑재
+- 렉스턴: out 2026-12-23 — LG유플러스, 차량용 AI 에이전트 출시 …신형 렉스턴 첫 탑재
 
 ## 지금 오토바이 이슈
-1. **오토바** (언론사 22곳)
+1. **오토바** (언론사 17곳)
    - 이제야 여성에게 오토바이 면허 내주는 이란…단, 조건이 있다 https://weekly.chosun.com/news/articleView.html?idxno=60996
    - 이란 경찰청장 “교통사고 사망 2만 명 중 48%가 오토바이 ”…여성 면허... https://www.wikitree.co.kr/articles/1185745
    - 이란 여성, 합법적으로 오토바이 탄다…사상 첫 면허 발급 http://www.yonhapnewstv.co.kr/news/AKR20261223131612Slj
-2. **바이크 직거래** (언론사 9곳)
+2. **바이크 직거래** (언론사 4곳)
    - 자동차 넘어 이륜차까지…케이카, 개인간 바이크 직거래 서비스 오픈 https://www.epnc.co.kr/news/articleView.html?idxno=411665
    - 케이카, 바이크 직거래 시장 진출…모빌리티 영역 확장 https://www.edaily.co.kr/News/Read?newsId=03516166645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
    - 케이카, 개인 간 중고 바이크 직거래 서비스 출시… 이륜차 로 확대 http://www.newsdream.kr/news/articleView.html?idxno=125062
 
 ## 지금 IT 이슈
-1. **반도체** (언론사 37곳)
+1. **반도체** (언론사 30곳)
+   - HBM 1위 찍고 파운드리 반전까지…삼성, AI 반도체 승부수 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230097&t=NN
+   - 삼성전자, 반도체 전략회의 돌입…HBM 왕좌 탈환·파운드리 반등 과제 [... https://www.ddaily.co.kr/page/view/2026122313481658666
    - 美 반도체 수출통제 강화에 중국 강력 반발...희토류 보복·기술 자립 카... https://www.m-economynews.com/news/article.html?no=74750
-   - 中 문샷, 자국산 반도체 구동 AI 모델 공개…美 통제 맞서 https://www.newsis.com/view/NISX20261223_0003920833
-   - AMD, 서버 반도체 성장에 힘 실린다…미즈호 목표가 620달러 제시 https://www.jemin.com/news/articleView.html?idxno=854523
-2. **보안** (언론사 22곳)
-   - YH트리니티·시큐리티플랫폼·제이비, 금융·에너지 정보 보안 사업 협력 https://www.nextdaily.co.kr/news/articleView.html?idxno=256335
-   - 아베 V3.8 이전 보안 지원 종료 추진…자산 이동은 없다 http://coinreaders.com/280715
-   - 시큐리티플랫폼·YH트리니티·제이비주식회사, 금융·에너지 보안 협력 https://www.sentv.co.kr/article/view/sentv202612230130
-3. **해킹** (언론사 20곳)
-   - 섹타나인, 해킹 한 달여 만에 추가 피해 확인…주민번호도 털렸다 https://www.newspim.com/news/view/20261223000841
-   - 한은 “AI 해킹, 금융권 공동 대응해야” … 개별 보안 넘어 시스템 리... https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350215.html
-   - 월가가 꼽은 내년 최대 위험은 'AI 사이버 공격'…금융시장 덮친 해킹 공... https://www.hankyung.com/article/202612237019i
-4. **넥슨 오버워치** (언론사 9곳)
-   - 넥슨, 오버워치 신규 영웅 '허드슨' 테마 이벤트 개최…네오위즈, 스팀... https://www.sisaon.co.kr/news/articleView.html?idxno=207235
-   - 넥슨, 오버워치 신규 영웅 허드슨 테마 이벤트 진행 https://m.skyedaily.com/news_view.html?ID=316678
-   - 넥슨 '오버워치' 신규 영웅 '허드슨' 테마 이벤트 실시 http://www.newskr.kr/news/articleView.html?idxno=109195
-5. **에이전트** (언론사 14곳)
+2. **보안** (언론사 20곳)
+   - 갓루트, 오펜시브 보안 사업 강화하고 해외 협력 확대 https://byline.network/?p=9004111222633181
+   - [IT업계 11월 동향] SK하이닉스, 메모리 기술 고도화...안전· 보안 라인... https://www.wsobi.com/news/articleView.html?idxno=400810
+   - 타이거팀, AI 소스코드 보안 점검 'VARO_CODE v4' 성능 개선… 취약점 탐... https://www.dailysecu.com/news/articleView.html?idxno=210463
+3. **에이전트** (언론사 15곳)
+   - '결제창이 사라진다'…국내 PG, AI 에이전트 인프라 전환 시험대 https://zdnet.co.kr/view/?no=20261223145303
+   - 삼성운용, AI 에이전트 ETF에 메타·앤트로픽 42.55% 편입 http://www.finomy.com/news/articleView.html?idxno=270893
+   - 은행권 AI 에이전트 경쟁 본격화… 우리은행, 전방위 업무 혁신 속도 https://www.economytalk.kr/news/articleView.html?idxno=426060
+4. **해킹** (언론사 17곳)
+   - AI발 해킹 위협에…홍콩, 아태 금융당국과 정보 공유 추진 https://www.edaily.co.kr/News/Read?newsId=04234486645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - "홍콩, 아태 5개국과 '금융망 해킹' 첩보 공유 추진" https://www.newspim.com/news/view/20261223000985
+   - 비트코인 양자 방패 해킹, 무차별 대입 수준…클로드 검증에 시장 안도 https://www.g-enews.com/view.php?ud=202612231430425155e250e8e188_1
+5. **SK하이닉스** (언론사 13곳)
+   - SK하이닉스, 美 실리콘밸리에 AI 메모리 연구 시설 구축 https://www.nocutnews.co.kr/news/6626213?utm_source=naver&utm_medium=article&utm_campaign=20261223150503
+   - 삼성·SK하이닉스에 몰리는 글로벌 자금…아시아는 월가 새 돈줄 https://www.newsis.com/view/NISX20261223_0003921189
+   - [IT업계 11월 동향] SK하이닉스, 메모리 기술 고도화...안전· 보안 라인... https://www.wsobi.com/news/articleView.html?idxno=400810
+6. **익시 드라이빙** (언론사 8곳)
+   - LG유플러스, 차 안의 AI 비서 '익시 드라이빙' 출시 https://www.getnews.co.kr/news/articleView.html?idxno=891760
+   - LG유플러스, 차량용 AI '익시 드라이빙' 출시 …모빌리티 시장 공략 http://www.dailysmart.co.kr/news/articleView.html?idxno=134507
    - LG유플러스, 차량용 AI 에이전트 '익시 드라이빙' 출시 https://www.betanews.net/article/view/beta202612230017
-   - 래블업, 'CES 2027'서 AI 인프라 기반 에이전트 보안 기술 공개 https://www.the-stock.kr/news/articleView.html?idxno=34164
-   - LG유플러스, 차량용 AI 에이전트 ‘익시 드라이빙’ 공개…완성차 시장... https://www.metroseoul.co.kr/article/20261223500307
-6. **삼성전자** (언론사 14곳)
-   - 스마트TV서 에이전틱 AI 까지…삼성전자 'TV 혁신' 16년 https://www.m-i.kr/news/articleView.html?idxno=2034624
-   - 삼성전자 거래대금 21.9%↑…SK하이닉스와 격차 확대 http://www.kjdaily.com/article.php?aid=1797996849696214276
-   - 'Z 플렉스' 상표 출원한 삼성전자, 차세대 폼팩터로 초격차 이어갈까 http://www.ftoday.co.kr/news/articleView.html?idxno=372644
 
 ## 최근 자동차·오토바이 소식
-- 전남광주, 8조1000억 투자 수요 발굴…4대 성장산업 육성 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000096924
-- 아틀라스가 배웅한 모셔널 로보택시…현대차그룹, CES 2027 티저 공개 (smarttimes.co.kr) http://www.smarttimes.co.kr/news/articleView.html?idxno=51687
-- 갈라지는 세계 : 북유럽의 각자도생법 (ddanzi.com) http://www.ddanzi.com/902267429
-- 1차 공공기관 이전이 '씨앗'이었다면…2차 이전은 전북 산업생태계 완성... (pressian.com) https://www.pressian.com/pages/articles/2026122313325020671?utm_source=naver&utm_medium=search
-- 현대차그룹, 아틀라스·모셔널 로보택시 티저 공개…CES 2027 캠페인 예고 (ezyeconomy.com) https://www.ezyeconomy.com/news/articleView.html?idxno=243197
-- 이제야 여성에게 오토바이 면허 내주는 이란…단, 조건이 있다 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=60996
-- 내년도 가시밭길…글로벌 車 업계 , 긴축경영 가속 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2034644
-- 外人 vs 개인, 삼전·닉스 정반대 베팅…수급 '손바뀜' 뚜렷 (g-enews.com) https://www.g-enews.com/view.php?ud=20261223132248418923c501012_1
-- 상 30개 휩쓴 기아 PV5, 7만대 팔렸다 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000096922
-- 현대차그룹, 모셔널 마케팅 티저 영상 공개···아틀라스·로보택시의... (finomy.com) http://www.finomy.com/news/articleView.html?idxno=270870
-- 브릴스, '2026 올해의 대한민국 로봇기업' 선정…3년 연속 수상 (the-stock.kr) https://www.the-stock.kr/news/articleView.html?idxno=34166
-- 아틀라스 배웅 받으며 출발 ‘로보택시’…현대차, CES 2027 주역 공개 (hani.co.kr) https://www.hani.co.kr/arti/economy/marketing/1293328.html
-- 폭스바겐 '골프', 올해 판매 87% 증가…GTI 역대 최대 실적 (etnews.com) https://www.etnews.com/20261223000316
-- 두코시, 무선 BMS 기술 전기차 넘어 ESS로 확대 (thelec.kr) https://www.thelec.kr/news/articleView.html?idxno=67308
-- "의대 갈 필요 없다"더니…의사 구하는 머스크의 뉴럴링크 (fortunekorea.co.kr) https://www.fortunekorea.co.kr/news/articleView.html?idxno=55217
-- 현대모비스, 현지 R&D 앞세워 글로벌 수주전…북미 '빅3' 공략 (press9.kr) https://www.press9.kr/news/articleView.html?idxno=90848
-- 서울 39배 면적 AI로 지도 그린다…모빌테크, 인도네시아 사업 수주 (mt.co.kr) https://www.mt.co.kr/future/2026/12/23/2026122308422060762
-- 코스포, 정부에 스타트업 규제 과제 100건 개선 건의 (datanet.co.kr) https://www.datanet.co.kr/news/articleView.html?idxno=301591
-- LG이노텍, 12g 카메라로 지구 포착…LG 3사 부품 우주에 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2034643
-- 로보택시 배웅하는 아틀라스 티저 영상 공개 (skyedaily.com) https://m.skyedaily.com/news_view.html?ID=316687
+- 스트라드비젼, CES서 레벨2+ 자율주행 기술 시연…앱티브와 협력 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122310180842993
+- 포스코DX, '사장 직속' AI 조직 신설···피지컬·에이전틱 역량 집중 (whitepaper.co.kr) http://www.whitepaper.co.kr/news/articleView.html?idxno=270022
+- 테슬라 오토파일럿 안전성 도마 위…미국서 사망 사고 손배소 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854535
+- 구자열 원주시장 “공공기관 2차 이전은 강원혁신도시 완성” (kwnews.co.kr) https://www.kwnews.co.kr/article/20261223501052
+- [기획특집] 철도 지하화로 도시의 미래 열고 AI로 시민 안전 지킨 안양... (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=151046
+- 중고차 광고에 수수료 포함 '총비용' 표시 의무화 추진…"매도비 대신 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185795
+- 자동차 보험 손해율 석 달째 개선…내년 보험료 인하 여력 커지나 (tf.co.kr) https://news.tf.co.kr/read/economy/2404856.htm
+- 테슬라 오토파일럿 켜고 주행 중 트럭 충돌 사망…유족 소송 (kado.net) https://www.kado.net/news/articleView.html?idxno=2093443
+- 경기도, 2027년 예산 42조 2,562억 확정 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261223500702
+- '공공기관 12곳' 이전에 경북 '물류·항공·산림·말산업' 성장 기대 (news1.kr) https://www.news1.kr/local/daegu-gyeongbuk/6396732
+- 아틀라스가 로보택시 문 닫고 배웅…현대차그룹, CES 2027 앞두고 모셔널... (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=724981
+- 車보험 손해율 '83%대' 개선…보험료 인하론 고개 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026122314121572464
+- SK렌터카 '세컨카 전용관'…생애주기별 4대 전용관 구축 (consumuch.com) https://www.consumuch.com/news/articleView.html?idxno=79911
+- 구동계 부품 사업 변화 기대…유니온머티리얼·유라테크 거래 뜨겁다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517288
+- 내년 실손보험료 평균 9.2% 인상된다…세대별 8~9%대 (newsis.com) https://www.newsis.com/view/NISX20261223_0003921419
+- 기아, 브라질에 첫 공장… 남미 약진 中 전기차에 반격 '돌파구' (greenpostkorea.co.kr) https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308453
+- "말 한마디로 여러 기능 움직이는 차량용AI 완성차에 판다" LG유플러스 ... (catchnews.kr) https://www.catchnews.kr/news/articleView.html?idxno=131939
+- [포토] 헤드램프 모양 바뀐 '더 뉴 싼타페' (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2507820
+- [단독] 정의선 2년 연속 CES 간다... 4대그룹 총수 중 유일 (mk.co.kr) https://www.mk.co.kr/article/12241245
+- 취업률 82.8% ‘한기대’ 2027 정시서 150명 전원 자율 전공 선발 (munhwa.com) https://www.munhwa.com/article/11640846?ref=naver
 
 ## 최근 IT 소식
-- 기아 PV5, 글로벌 누적 판매 7만대 돌파…유럽 전기 밴 1위 (smarttimes.co.kr) http://www.smarttimes.co.kr/news/articleView.html?idxno=51689
-- SK텔링크, 한전 전력연구원과 스타링크 기반 안전관제 사업 추진 (koit.co.kr) https://www.koit.co.kr/news/articleView.html?idxno=210630
-- SK텔링크, 한전과 스타링크로 산업현장 안전 지킨다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03949126645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- YH트리니티·시큐리티플랫폼·제이비, 금융·에너지 정보 보안 사업 협력 (nextdaily.co.kr) https://www.nextdaily.co.kr/news/articleView.html?idxno=256335
-- 청주대, SW역량강화 경진대회 개최…온라인 평가·오프라인 본선 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3791003
-- [2026 IT결산⑩] 타 게임 출시 일정까지 바꿔···'GTA6'가 뒤흔든 게임... (sisajournal-e.com) https://www.sisajournal-e.com/news/articleView.html?idxno=425971
-- 섹타나인, 해킹 한 달여 만에 추가 피해 확인…주민번호도 털렸다 (newspim.com) https://www.newspim.com/news/view/20261223000841
-- ‘모두의 AI ’, 아프리카 관련 답변 10건 중 3건이 오답 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/23/IHYNTLUB7VABXEUMARZDQ454JI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 네이버, CP 등급 3년 연속 AA···IT플랫폼 최초 (finomy.com) http://www.finomy.com/news/articleView.html?idxno=270895
-- LG유플러스, 차량용 AI 에이전트 '익시 드라이빙' 출시 (betanews.net) https://www.betanews.net/article/view/beta202612230017
-- 탄소감축 '선언' 시대 끝났다…글로벌 넷제로 기준 '대수술' (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=897700
-- IMM홀딩스, 내년 1월 전주사무소 개소…연기금·공제회 접점 확대 (etoday.co.kr) https://www.etoday.co.kr/news/view/2664598
-- "수년간 만든 제품, 오픈 AI 가 죽였다"…스타트업 덮친 ' AI 공포' (hankyung.com) https://www.hankyung.com/article/202612237871i
-- 넥슨, 오버워치 신규 영웅 '허드슨' 테마 이벤트 개최…네오위즈, 스팀... (sisaon.co.kr) https://www.sisaon.co.kr/news/articleView.html?idxno=207235
-- 젠슨 황 "CEO 공백 대비 비상경영체제 마련…세계최대 반복매출 구상" (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000004024
-- 美 반도체 수출통제 강화에 중국 강력 반발...희토류 보복·기술 자립 카... (m-economynews.com) https://www.m-economynews.com/news/article.html?no=74750
-- 엑시노스 2700, 양산 중인데 LPDDR6는 빠졌다… 갤럭시 S27 램은 LPDDR5X까... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185757
-- 삼성물산, 토스페이먼츠와 스마트빌딩 플랫폼 '바인드'에 결제 기능 도... (moneystorm.kr) https://www.moneystorm.kr/news/articleView.html?idxno=9949
-- 매달 돈 내는 AI, 얼마나 쓸 수 있을까...AI 기업들 이용량 산정 방식 도... (ekoreanews.co.kr) https://www.ekoreanews.co.kr/news/articleView.html?idxno=89844
-- 中 문샷, 자국산 반도체 구동 AI 모델 공개…美 통제 맞서 (newsis.com) https://www.newsis.com/view/NISX20261223_0003920833
+- AI발 해킹 위협에…홍콩, 아태 금융당국과 정보 공유 추진 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04234486645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- LGU+, 말 한마디로 음악·화면 조절하는 車 AI 출시 (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122315130044647
+- LG유플러스, 차 안의 AI 비서 '익시 드라이빙' 출시 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=891760
+- [유통 레이더] 아워홈·롯데렌탈·CJ제일제당, 소비자 공략… 어묵탕 출... (thevaluenews.co.kr) http://www.thevaluenews.co.kr/news/view.php?idx=204706
+- [EZ 클릭] "다시 달린다" 카트라이더 부활 시동…넥슨, 원작 영광 되찾을... (ezyeconomy.com) https://www.ezyeconomy.com/news/articleView.html?idxno=243205
+- 엔씨 '아스오라', 오프라인 흥행···내년 1분기 서브컬처 판도 흔든다 (whitepaper.co.kr) http://www.whitepaper.co.kr/news/articleView.html?idxno=270023
+- [지분View] 삼성자산운용, 숲(SOOP) 지분 1.7% 매각 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=897734
+- 국립국제교육원, 한국유학종합시스템 일부 회원 개인정보 유출 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=428538
+- 칠리즈(CHZ) 업비트서 29% 급등…입출금 막혀 해외가와 25% 격차 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854534
+- 초광역특구 52시간 특례, ‘보호 재설계 vs 격차 확대’ (asiatime.co.kr) https://www.asiatime.co.kr/article/20261223500387
+- 제품은 검증됐는데 브랜딩 고민?…5일만에 매출 1억원·판매량 80배 비결... (mt.co.kr) https://www.mt.co.kr/economy/2026/12/23/2026122314002116825
+- 출입부터 공과금 납부까지…삼성물산 '바인드'에 토스페이 도입 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6626241?utm_source=naver&utm_medium=article&utm_campaign=20261223151103
+- 겨울철 자기 전에 딱...다이소가 5000원에 출시 한 신상, 벌써 품절 떴다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185707
+- LG유플러스, 차량용 AI '익시 드라이빙' 출시 …모빌리티 시장 공략 (dailysmart.co.kr) http://www.dailysmart.co.kr/news/articleView.html?idxno=134507
+- 카카오, AI 비서 '하츠' 29일 시범 운영…사내 업무·광고 분야도 AI 확대 (epnc.co.kr) https://www.epnc.co.kr/news/articleView.html?idxno=411671
+- 카카오뱅크, 제휴 증권사 상품 연 판매 1조원 돌파… 주식·금까지 투자... (s-journal.co.kr) https://www.s-journal.co.kr/news/articleView.html?idxno=46699
+- [유통24시] 롯데百, 명동거리 새해 카운트다운 개최 外 (dealsitetv.com) https://news.dealsitetv.com/articles/180431
+- 네이버, IT 플랫폼 기업 최초 공정거래 자율준수 등급 3년 연속 AA 획득 (epnc.co.kr) https://www.epnc.co.kr/news/articleView.html?idxno=411673
+- 정밀화학주에 매수세 유입…에스제이켐·와이엠티 '폭풍 매수' (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517292
+- "스타링크로 산업 현장 위험 예방"…SK텔링크, 전력연구원과 '원격 안전... (newsis.com) https://www.newsis.com/view/NISX20261223_0003921424

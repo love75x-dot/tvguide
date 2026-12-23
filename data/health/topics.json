@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23T14:10:43.153669+09:00",
+ "updated": "2026-12-23T15:08:39.716529+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 48,
+   "count": 47,
    "angles": [
     "먹는 법",
     "에 좋은",
@@ -126,11 +126,17 @@
   {
    "name": "유산균",
    "kind": "영양제",
-   "count": 16,
+   "count": 17,
    "angles": [
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "옵티젠, 100억 유산균을 3가지 캡슐에 담은 '마스터컬렉션 프로바이오틱...",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70141",
+     "t": "2026-12-23T14:38:00+09:00",
+     "by": "newsroad.co.kr"
+    },
     {
      "title": "쎌바이오텍, 팝핑 분말 적용 '듀오락 얌얌 팝핑 유산균' 선보여",
      "link": "https://www.pharmnews.com/news/articleView.html?idxno=309188",
@@ -154,12 +160,6 @@
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516870",
      "t": "2026-12-22T16:58:00+09:00",
      "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "휴온스엔, 김치 유래 기능 성 원료로 유산균 제품군 확대",
-     "link": "https://www.press9.kr/news/articleView.html?idxno=90750",
-     "t": "2026-12-22T14:56:00+09:00",
-     "by": "press9.kr"
     }
    ]
   },
@@ -248,9 +248,15 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 12,
+   "count": 13,
    "angles": [],
    "items": [
+    {
+     "title": "대웅제약, ‘제6회 4D 심포지엄’ 개최…GLP-1RA·디지털 당뇨 치료 논의",
+     "link": "https://www.etoday.co.kr/news/view/2664608",
+     "t": "2026-12-23T14:36:00+09:00",
+     "by": "etoday.co.kr"
+    },
     {
      "title": "한미약품, 당뇨 인식개선 '블루트리 캠페인' 동참",
      "link": "http://www.sisacast.kr/news/articleView.html?idxno=103488",
@@ -274,12 +280,6 @@
      "link": "https://www.youthdaily.co.kr/news/article.html?no=231493",
      "t": "2026-12-21T17:52:00+09:00",
      "by": "youthdaily.co.kr"
-    },
-    {
-     "title": "'기적의 비만약' 등장에…당뇨 첫 치료제도 바꼈다",
-     "link": "https://www.hankyung.com/article/2026122136071",
-     "t": "2026-12-21T17:33:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },
@@ -605,6 +605,46 @@
    ]
   },
   {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "동아ST, 美 인테론과 면역·염증 질환 치료제 공동연구…휴엠앤씨, 화장...",
+     "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=207227",
+     "t": "2026-12-23T14:26:00+09:00",
+     "by": "sisaon.co.kr"
+    },
+    {
+     "title": "침실 먼지 속 세균의 '반전'…男은 폐기능 좋고 女는 염증 심했다, 왜? ...",
+     "link": "https://www.imaeil.com/page/view/2026122214194996086",
+     "t": "2026-12-22T19:25:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "침실 세균 다양성 높을수록 남성 폐 기능 향상…여성은 기도 염증 증가",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633025",
+     "t": "2026-12-22T11:06:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "염증 완화에 특히 좋다… 겨울에 챙겨 먹으면 좋은 '뜻밖의 음식 '",
+     "link": "https://www.wikitree.co.kr/articles/1185284",
+     "t": "2026-12-22T10:52:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "몸속 염증, 알츠하이머병 진행 가속…녹차 속 ‘이 성분’이 억제? [노화...",
+     "link": "https://www.donga.com/news/Health/article/all/20261221/135238432/2",
+     "t": "2026-12-21T17:24:00+09:00",
+     "by": "donga.com"
+    }
+   ]
+  },
+  {
    "name": "유방암",
    "kind": "질환·증상",
    "count": 6,
@@ -645,42 +685,72 @@
    ]
   },
   {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 5,
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 4,
    "angles": [
-    "먹는 법"
+    "부작용",
+    "효능"
    ],
    "items": [
     {
-     "title": "침실 먼지 속 세균의 '반전'…男은 폐기능 좋고 女는 염증 심했다, 왜? ...",
-     "link": "https://www.imaeil.com/page/view/2026122214194996086",
-     "t": "2026-12-22T19:25:00+09:00",
-     "by": "imaeil.com"
+     "title": "평택시, '1530 걷기·근력운동 챌린지' 1기 참가자 모집",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468430",
+     "t": "2026-12-23T14:30:00+09:00",
+     "by": "queen.co.kr"
     },
     {
-     "title": "침실 세균 다양성 높을수록 남성 폐 기능 향상…여성은 기도 염증 증가",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633025",
-     "t": "2026-12-22T11:06:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "구성환, 걷기 후 ‘햄버거 세 개’ 주문… 운동 후 보상심리의 위험성",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301133.html",
+     "t": "2026-12-23T10:58:00+09:00",
+     "by": "health.chosun.com"
     },
     {
-     "title": "염증 완화에 특히 좋다… 겨울에 챙겨 먹으면 좋은 '뜻밖의 음식 '",
-     "link": "https://www.wikitree.co.kr/articles/1185284",
-     "t": "2026-12-22T10:52:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "집 안에서 ‘이렇게’ 움직였더니… 걷기, 근력 운동 효과가?",
+     "link": "https://kormedi.com/?p=2928305",
+     "t": "2026-12-21T14:02:00+09:00",
+     "by": "kormedi.com"
     },
     {
-     "title": "몸속 염증, 알츠하이머병 진행 가속…녹차 속 ‘이 성분’이 억제? [노화...",
-     "link": "https://www.donga.com/news/Health/article/all/20261221/135238432/2",
-     "t": "2026-12-21T17:24:00+09:00",
-     "by": "donga.com"
+     "title": "서울시민 걷기·건강생활실천율 10년 연속 1위",
+     "link": "https://www.sedaily.com/article/20128954?ref=naver",
+     "t": "2026-12-20T18:13:00+09:00",
+     "by": "sedaily.com"
+    }
+   ]
+  },
+  {
+   "name": "골다공증",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "초경 늦고 폐경 빠를수록 골다공증 위험 높다",
+     "link": "http://www.whosaeng.com/176444",
+     "t": "2026-12-23T14:38:00+09:00",
+     "by": "whosaeng.com"
     },
     {
-     "title": "임플란트 주위염, 염증 치료 후에도 잇몸뼈 손실 여부 확인해야",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142742",
-     "t": "2026-12-21T14:08:00+09:00",
-     "by": "e-science.co.kr"
+     "title": "늦은 초경 · 빠른 폐경, 골다공증 위험 높인다",
+     "link": "http://www.medical-tribune.co.kr/news/articleView.html?idxno=216494",
+     "t": "2026-12-23T14:32:00+09:00",
+     "by": "medical-tribune.co.kr"
+    },
+    {
+     "title": "초경 늦고 폐경 이를수록 골다공증 위험 상승",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424942",
+     "t": "2026-12-23T14:30:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "‘노쇠’한 韓 노년층…근육 키우면 질병 억제·골다공증 예방",
+     "link": "https://www.ekn.kr/web/view.php?key=20261222022126501",
+     "t": "2026-12-22T17:20:00+09:00",
+     "by": "ekn.kr"
     }
    ]
   },
@@ -753,35 +823,6 @@
    ]
   },
   {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 3,
-   "angles": [
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "구성환, 걷기 후 ‘햄버거 세 개’ 주문… 운동 후 보상심리의 위험성",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301133.html",
-     "t": "2026-12-23T10:58:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "집 안에서 ‘이렇게’ 움직였더니… 걷기, 근력 운동 효과가?",
-     "link": "https://kormedi.com/?p=2928305",
-     "t": "2026-12-21T14:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "서울시민 걷기·건강생활실천율 10년 연속 1위",
-     "link": "https://www.sedaily.com/article/20128954?ref=naver",
-     "t": "2026-12-20T18:13:00+09:00",
-     "by": "sedaily.com"
-    }
-   ]
-  },
-  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 3,
@@ -806,6 +847,34 @@
      "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234779/2",
      "t": "2026-12-20T23:01:00+09:00",
      "by": "donga.com"
+    }
+   ]
+  },
+  {
+   "name": "러닝",
+   "kind": "운동·생활",
+   "count": 3,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "유한양행, 러닝 특화 건강 식품 시장 공략⋯ 겨울철 야간 운동족 겨냥",
+     "link": "https://kormedi.com/?p=2930069",
+     "t": "2026-12-23T14:33:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "\"러닝 대신 '이 운동 ' 할까\"…심폐 강화에 도움",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919989",
+     "t": "2026-12-23T06:01:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "마라톤 풀코스 31회 완주한 정형외과 의사가 알려주는 ‘러닝 부상 예방 ...",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=427940",
+     "t": "2026-12-22T19:32:00+09:00",
+     "by": "vegannews.co.kr"
     }
    ]
   },
@@ -920,28 +989,6 @@
    ]
   },
   {
-   "name": "러닝",
-   "kind": "운동·생활",
-   "count": 2,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "\"러닝 대신 '이 운동 ' 할까\"…심폐 강화에 도움",
-     "link": "https://www.newsis.com/view/NISX20261222_0003919989",
-     "t": "2026-12-23T06:01:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "마라톤 풀코스 31회 완주한 정형외과 의사가 알려주는 ‘러닝 부상 예방 ...",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=427940",
-     "t": "2026-12-22T19:32:00+09:00",
-     "by": "vegannews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "변비",
    "kind": "질환·증상",
    "count": 2,
@@ -983,28 +1030,6 @@
      "link": "https://kormedi.com/?p=2924839",
      "t": "2026-12-22T10:27:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "사우나",
-   "kind": "운동·생활",
-   "count": 2,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "“주말인데 목욕탕 가볼까”…‘사우나 30분’의 효과",
-     "link": "https://www.newsis.com/view/NISX20261218_0003915570",
-     "t": "2026-12-20T18:01:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "어제 술 마셨다면 오늘 사우나는 금물…혈압 뚝·심장 부담 [헬스픽]",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/20/20261220500074?wlog_tag3=naver",
-     "t": "2026-12-20T16:26:00+09:00",
-     "by": "seoul.co.kr"
     }
    ]
   }

@@ -1,7 +1,24 @@
 {
  "date": "2026-12-23",
- "updated": "2026-12-23T23:08:36.853846+09:00",
+ "updated": "2026-12-24T00:08:49.338856+09:00",
  "articles": [
+  {
+   "title": "[비즈+]KGM, 첫 플러그인 하이브리드 '렉스턴 PHEV' 공개…4390만원부터",
+   "link": "https://www.businessplus.kr/news/articleView.html?idxno=122008",
+   "t": "2026-12-23T23:44:00+09:00",
+   "by": "businessplus.kr",
+   "tags": [
+    "신차",
+    "KGM·르노·GM",
+    "전기차",
+    "판매·순위"
+   ],
+   "cars": [
+    "렉스턴"
+   ],
+   "flags": [],
+   "moto": false
+  },
   {
    "title": "사천서 좌회전 SUV와 직진 오토바이 충돌…1명 심정지",
    "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261223.99099008080",
@@ -57,8 +74,8 @@
    "by": "sedaily.com",
    "tags": [
     "신차",
-    "전기차",
-    "업계 이슈"
+    "업계 이슈",
+    "전기차"
    ],
    "cars": [],
    "flags": [],
@@ -70,9 +87,9 @@
    "t": "2026-12-23T22:18:00+09:00",
    "by": "webeconomy.co.kr",
    "tags": [
-    "현대",
     "기아",
-    "업계 이슈"
+    "업계 이슈",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -2837,6 +2854,22 @@
    "moto": false
   },
   {
+   "title": "LG유플러스 차량 AI 에이전트 '익시 드라이빙' 출시, '렉스턴 PHEV'에 첫...",
+   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455204",
+   "t": "2026-12-23T16:54:00+09:00",
+   "by": "businesspost.co.kr",
+   "tags": [
+    "KGM·르노·GM"
+   ],
+   "cars": [
+    "렉스턴"
+   ],
+   "flags": [
+    "출시"
+   ],
+   "moto": false
+  },
+  {
    "title": "中 휴머노이드 1만대 만들 때 韓 140대뿐…대구에 1.2조 투자",
    "link": "https://www.seoul.co.kr/news/economy/2026/12/23/20261223500227?wlog_tag3=naver",
    "t": "2026-12-23T16:53:00+09:00",
@@ -5319,32 +5352,6 @@
    "cars": [],
    "flags": [],
    "moto": true
-  },
-  {
-   "title": "LGU+, 차량용 AI 에이전트 '익시 드라이빙' 출시",
-   "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=270024",
-   "t": "2026-12-23T15:14:00+09:00",
-   "by": "whitepaper.co.kr",
-   "tags": [
-    "신차"
-   ],
-   "cars": [],
-   "flags": [
-    "출시"
-   ],
-   "moto": false
-  },
-  {
-   "title": "자동차 보험 손해율 석 달째 개선…내년 보험료 인하 여력 커지나",
-   "link": "https://news.tf.co.kr/read/economy/2404856.htm",
-   "t": "2026-12-23T15:13:00+09:00",
-   "by": "tf.co.kr",
-   "tags": [
-    "업계 이슈"
-   ],
-   "cars": [],
-   "flags": [],
-   "moto": false
   }
  ]
 }

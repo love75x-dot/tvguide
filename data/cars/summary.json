@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T23:08:36.853846+09:00",
+ "updated": "2026-12-24T00:08:49.338856+09:00",
  "hot": [
   {
    "name": "렉스턴",
-   "count": 89,
-   "prev": 2,
-   "rise": -1,
+   "count": 91,
+   "prev": 1,
+   "rise": -27,
    "moto": false,
    "why": [
     "출시",
@@ -17,7 +17,7 @@
    "name": "PV5",
    "count": 27,
    "prev": 1,
-   "rise": 1,
+   "rise": -27,
    "moto": false,
    "why": [
     "출시",
@@ -28,8 +28,8 @@
   {
    "name": "싼타페",
    "count": 14,
-   "prev": 20,
-   "rise": -27,
+   "prev": 18,
+   "rise": -55,
    "moto": false,
    "why": [
     "사전계약",
@@ -41,7 +41,7 @@
    "name": "GV90",
    "count": 11,
    "prev": 2,
-   "rise": 117,
+   "rise": 83,
    "moto": false,
    "why": []
   },
@@ -49,7 +49,7 @@
    "name": "모델 Y",
    "count": 5,
    "prev": 3,
-   "rise": 1,
+   "rise": -27,
    "moto": false,
    "why": [
     "판매 1위"
@@ -59,7 +59,7 @@
    "name": "G90",
    "count": 4,
    "prev": 0,
-   "rise": -11,
+   "rise": -32,
    "moto": false,
    "why": [
     "출시"
@@ -69,15 +69,15 @@
    "name": "필랑트",
    "count": 3,
    "prev": 0,
-   "rise": -2,
+   "rise": -32,
    "moto": false,
    "why": []
   },
   {
    "name": "쏘렌토",
    "count": 3,
-   "prev": 4,
-   "rise": -4,
+   "prev": 3,
+   "rise": -37,
    "moto": false,
    "why": []
   },
@@ -85,7 +85,7 @@
    "name": "사이버트럭",
    "count": 2,
    "prev": 17,
-   "rise": 20,
+   "rise": -25,
    "moto": false,
    "why": [
     "중고차 시세"
@@ -95,7 +95,7 @@
    "name": "스포티지",
    "count": 2,
    "prev": 6,
-   "rise": -4,
+   "rise": -36,
    "moto": false,
    "why": []
   }
@@ -123,14 +123,6 @@
    "date": "2026-12-23",
    "title": "렉스턴 PHEV 4390만원부터 사전계약… 전기 141㎞ 모델은 4710만원",
    "link": "http://www.kdfnews.com/news/articleView.html?idxno=192718",
-   "moto": false
-  },
-  {
-   "name": "셀토스",
-   "status": "out",
-   "date": "2026-12-17",
-   "title": "기아 디 올 뉴 셀토스, '2027 인도 올해의 차'… 출시 후 12만5천대 판매",
-   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637129",
    "moto": false
   },
   {

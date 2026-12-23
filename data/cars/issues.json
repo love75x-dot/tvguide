@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-23T23:08:36.853846+09:00",
+ "updated": "2026-12-24T00:08:49.338856+09:00",
  "car": [
   {
    "name": "렉스턴 PHEV",
-   "count": 58,
+   "count": 59,
    "items": [
+    {
+     "title": "[비즈+]KGM, 첫 플러그인 하이브리드 '렉스턴 PHEV' 공개…4390만원부터",
+     "link": "https://www.businessplus.kr/news/articleView.html?idxno=122008",
+     "t": "2026-12-23T23:44:00+09:00",
+     "by": "businessplus.kr"
+    },
     {
      "title": "KGM, '렉스턴 PHEV' 첫 공개…연간 8만대 도전 승부수",
      "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9980",
@@ -28,12 +34,6 @@
      "link": "https://www.econovill.com/news/articleView.html?idxno=762069",
      "t": "2026-12-23T18:58:00+09:00",
      "by": "econovill.com"
-    },
-    {
-     "title": "곽재선 회장 \"렉스턴 PHEV, 우리가 만든 우리 차\"…연 8만대 목표",
-     "link": "https://www.topdaily.kr/articles/113619",
-     "t": "2026-12-23T18:55:00+09:00",
-     "by": "topdaily.kr"
     }
    ]
   },
@@ -111,7 +111,7 @@
   },
   {
    "name": "익시 드라이빙",
-   "count": 13,
+   "count": 12,
    "items": [
     {
      "title": "LG유플러스, 차량용 AI '익시 드라이빙' 출시 …KGM 렉스턴 첫 탑재",
@@ -138,10 +138,10 @@
      "by": "businesspost.co.kr"
     },
     {
-     "title": "LG U+, 차량용 AI 에이전트 '익시 드라이빙' 출시 …KGM 신형 렉스턴 PHEV ...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=638733",
-     "t": "2026-12-23T16:38:00+09:00",
-     "by": "cbci.co.kr"
+     "title": "LG유플러스 차량 AI 에이전트 '익시 드라이빙' 출시, '렉스턴 PHEV'에 첫...",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455204",
+     "t": "2026-12-23T16:54:00+09:00",
+     "by": "businesspost.co.kr"
     }
    ]
   },
@@ -221,8 +221,26 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 15,
+   "count": 17,
    "items": [
+    {
+     "title": "이란, 여성에 첫 오토바이 면허 발급… 이동의 자유 확대",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3460176",
+     "t": "2026-12-24T00:16:00+09:00",
+     "by": "newscj.com"
+    },
+    {
+     "title": "배달 오토바이 막은 청담르엘, 배달로봇도 찬성 '0표'…만장일치 부결",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61024",
+     "t": "2026-12-24T00:10:00+09:00",
+     "by": "weekly.chosun.com"
+    },
+    {
+     "title": "정선 오토바이 ·트럭 충돌 70대 사망",
+     "link": "https://www.kado.net/news/articleView.html?idxno=2093645",
+     "t": "2026-12-24T00:09:00+09:00",
+     "by": "kado.net"
+    },
     {
      "title": "사천서 좌회전 SUV와 직진 오토바이 충돌…1명 심정지",
      "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261223.99099008080",
@@ -234,31 +252,19 @@
      "link": "https://www.yna.co.kr/view/AKR20261223181800052?input=1195m",
      "t": "2026-12-23T22:30:00+09:00",
      "by": "yna.co.kr"
-    },
-    {
-     "title": "배달 오토바이 막은 청담동 고급 아파트…배달로봇 도입도 '반대'",
-     "link": "https://view.asiae.co.kr/article/2026122320525434812",
-     "t": "2026-12-23T21:03:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "아무도 '찬성'하지 않았다…배달 오토바이 막은 청담동 고급 아파트, 배...",
-     "link": "https://view.asiae.co.kr/article/2026122320525434812",
-     "t": "2026-12-23T21:03:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "철원 야산서 60대 등산객 숨진 채 발견⋯정선서 오토바이 운전자 심정지",
-     "link": "https://www.kwnews.co.kr/article/20261223501645",
-     "t": "2026-12-23T21:02:00+09:00",
-     "by": "kwnews.co.kr"
     }
    ]
   },
   {
    "name": "배달로봇",
-   "count": 4,
+   "count": 5,
    "items": [
+    {
+     "title": "배달 오토바이 막은 청담르엘, 배달로봇도 찬성 '0표'…만장일치 부결",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61024",
+     "t": "2026-12-24T00:10:00+09:00",
+     "by": "weekly.chosun.com"
+    },
     {
      "title": "'라이더 갑질 논란' 청담아파트, 배달로봇 도입도 부결…갈등 장기화",
      "link": "https://www.ajunews.com/view/20261223210328949",

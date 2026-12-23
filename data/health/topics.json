@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:08:36.853846+09:00",
+ "updated": "2026-12-24T00:08:49.338856+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -205,47 +205,6 @@
    ]
   },
   {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 15,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "약 대신 과일·채소 처방?…고혈압 환자 혈압 개선 가능성",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633458",
-     "t": "2026-12-23T19:18:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "건강검진 '경계' 소견 방치 금물…30대도 혈압 관리 적신호",
-     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019645",
-     "t": "2026-12-23T18:26:00+09:00",
-     "by": "bosa.co.kr"
-    },
-    {
-     "title": "건강검진 수검자 3명 중 1명 혈압 관리 필요… 30대 경계 비율 가장 높아",
-     "link": "https://www.livesnews.com/news/article.html?no=67434",
-     "t": "2026-12-23T18:18:00+09:00",
-     "by": "livesnews.com"
-    },
-    {
-     "title": "뱃살·혈압 미리 잡은 강북구, 대사증후군 관리 3년 연속 표창",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790690",
-     "t": "2026-12-23T10:34:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "'벽 기대 앉기' 주 3회 혈압 감소, 이후 주 1회로도 유지",
-     "link": "http://www.medical-tribune.co.kr/news/articleView.html?idxno=216477",
-     "t": "2026-12-23T09:24:00+09:00",
-     "by": "medical-tribune.co.kr"
-    }
-   ]
-  },
-  {
    "name": "당뇨",
    "kind": "질환·증상",
    "count": 14,
@@ -280,6 +239,47 @@
      "link": "https://www.newstopkorea.com/ko-kr/articles/49869",
      "t": "2026-12-21T20:38:00+09:00",
      "by": "newstopkorea.com"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 14,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "약 대신 과일·채소 처방?…고혈압 환자 혈압 개선 가능성",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633458",
+     "t": "2026-12-23T19:18:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "건강검진 '경계' 소견 방치 금물…30대도 혈압 관리 적신호",
+     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019645",
+     "t": "2026-12-23T18:26:00+09:00",
+     "by": "bosa.co.kr"
+    },
+    {
+     "title": "건강검진 수검자 3명 중 1명 혈압 관리 필요… 30대 경계 비율 가장 높아",
+     "link": "https://www.livesnews.com/news/article.html?no=67434",
+     "t": "2026-12-23T18:18:00+09:00",
+     "by": "livesnews.com"
+    },
+    {
+     "title": "뱃살·혈압 미리 잡은 강북구, 대사증후군 관리 3년 연속 표창",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790690",
+     "t": "2026-12-23T10:34:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "'벽 기대 앉기' 주 3회 혈압 감소, 이후 주 1회로도 유지",
+     "link": "http://www.medical-tribune.co.kr/news/articleView.html?idxno=216477",
+     "t": "2026-12-23T09:24:00+09:00",
+     "by": "medical-tribune.co.kr"
     }
    ]
   },

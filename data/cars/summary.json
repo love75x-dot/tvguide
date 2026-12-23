@@ -1,11 +1,21 @@
 {
- "updated": "2026-12-23T15:08:39.716529+09:00",
+ "updated": "2026-12-23T16:10:49.163985+09:00",
  "hot": [
   {
+   "name": "렉스턴",
+   "count": 43,
+   "prev": 2,
+   "rise": null,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
+  },
+  {
    "name": "PV5",
-   "count": 57,
+   "count": 41,
    "prev": 1,
-   "rise": 1,
+   "rise": null,
    "moto": false,
    "why": [
     "판매 1위",
@@ -14,18 +24,10 @@
    ]
   },
   {
-   "name": "GV90",
-   "count": 10,
-   "prev": 0,
-   "rise": 117,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "싼타페",
-   "count": 9,
+   "count": 14,
    "prev": 19,
-   "rise": -27,
+   "rise": null,
    "moto": false,
    "why": [
     "출시",
@@ -33,40 +35,28 @@
    ]
   },
   {
-   "name": "렉스턴",
-   "count": 9,
-   "prev": 2,
-   "rise": -1,
+   "name": "GV90",
+   "count": 10,
+   "prev": 0,
+   "rise": null,
    "moto": false,
-   "why": [
-    "출시"
-   ]
+   "why": []
   },
   {
    "name": "모델 Y",
-   "count": 6,
+   "count": 5,
    "prev": 3,
-   "rise": 1,
+   "rise": null,
    "moto": false,
    "why": [
     "판매 1위"
    ]
   },
   {
-   "name": "사이버트럭",
-   "count": 5,
-   "prev": 14,
-   "rise": 20,
-   "moto": false,
-   "why": [
-    "중고차 시세"
-   ]
-  },
-  {
    "name": "아반떼",
    "count": 4,
    "prev": 1,
-   "rise": -3,
+   "rise": null,
    "moto": false,
    "why": [
     "가격 인하"
@@ -76,27 +66,37 @@
    "name": "G90",
    "count": 4,
    "prev": 0,
-   "rise": -11,
+   "rise": null,
    "moto": false,
    "why": [
     "출시"
    ]
   },
   {
-   "name": "아이오닉 5",
+   "name": "쏘렌토",
    "count": 3,
-   "prev": 1,
-   "rise": -1,
+   "prev": 4,
+   "rise": null,
    "moto": false,
    "why": []
   },
   {
-   "name": "쏘렌토",
+   "name": "스포티지",
    "count": 3,
-   "prev": 4,
-   "rise": -4,
+   "prev": 5,
+   "rise": null,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "G80",
+   "count": 3,
+   "prev": 4,
+   "rise": null,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
   }
  ],
  "calendar": [
@@ -144,8 +144,8 @@
    "name": "렉스턴",
    "status": "out",
    "date": "2026-12-23",
-   "title": "LG유플러스, 차량용 AI 에이전트 출시 …신형 렉스턴 첫 탑재",
-   "link": "https://www.m-i.kr/news/articleView.html?idxno=2034627",
+   "title": "25년 만에 변신한 렉스턴…KGM '렉스턴 PHEV' 출시",
+   "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213583",
    "moto": false
   }
  ]

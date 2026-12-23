@@ -1,50 +1,50 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-23 15:08 (한국 시간)
+갱신: 2026-12-23 16:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 47건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능, 부작용
-- **폐암** (질환·증상, 기사 23건)
+- **혈당** (질환·증상, 기사 49건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능, 부작용
+- **폐암** (질환·증상, 기사 24건)
 - **다이어트** (운동·생활, 기사 17건) · 많이 다룬 방향: 먹는 법, 부작용
 - **유산균** (영양제, 기사 17건) · 많이 다룬 방향: 먹는 법
-- **독감** (질환·증상, 기사 15건) · 많이 다룬 방향: 에 좋은, 부작용
+- **독감** (질환·증상, 기사 16건) · 많이 다룬 방향: 에 좋은, 부작용
+- **당뇨** (질환·증상, 기사 14건)
 - **혈압** (질환·증상, 기사 14건) · 많이 다룬 방향: 에 좋은, 부작용
-- **당뇨** (질환·증상, 기사 13건)
 - **고혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용
 - **김치** (식품·제철, 기사 11건)
 - **비염** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **감기** (질환·증상, 기사 9건) · 많이 다룬 방향: 효능
-- **단백질** (영양제, 기사 9건) · 많이 다룬 방향: 부작용, 에 좋은
+- **단백질** (영양제, 기사 8건) · 많이 다룬 방향: 부작용
+- **골다공증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 에 좋은
+- **염증** (질환·증상, 기사 7건) · 많이 다룬 방향: 먹는 법
 - **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **프로바이오틱스** (영양제, 기사 7건)
-- **수면** (운동·생활, 기사 6건) · 많이 다룬 방향: 부작용, 먹는 법
 
 ## 최근 24시간 건강 소식
-- 대웅제약, 당뇨병 치료의 최신 지견 공유…약물·디지털 기술 접목 모색 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633413
-- 질병청 “신장위구르 방문 유증상자도 메르스 가능성 고려해 진료” 필... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979124
-- [제약+] 삼진제약·아리바, 알츠하이머 치료제 3상 결과 外 (dealsitetv.com) https://news.dealsitetv.com/articles/180417
-- 홍성군, '건강생활지원센터' 알리기 캠페인 펼쳐...내포 중심상가 일원... (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2458201
-- 동아ST, 美 인테론과 손잡고 면역·염증질환 신약 개발 나선다 (newsroad.co.kr) http://www.newsroad.co.kr/news/articleView.html?idxno=70136
-- 김용성 경기도의회 여성가족평생교육위원장, 「경기도 청년 건강 권 증진... (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/23/20261223500153?wlog_tag3=naver
-- 대웅제약, '4D 심포지엄'…최신 치료 전략 공유 (dailypharm.com) https://dailypharm.com/user/news/346046?REFERER=NP
-- 입속 유해균, 혈관 타고 심장까지… 전신 건강을 위한 구강 관리법은? (edu.donga.com) https://edu.donga.com/news/articleView.html?idxno=114599
-- 경기도, 아파트 소나무재선충병 피해 예방 나선다… 28일 설명회 (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=2026122311244975515f69d33b22_29
-- 대웅제약, 당뇨병 치료의 새로운 방향 모색…약물∙디지털 기술 융합 (kdfnews.com) http://www.kdfnews.com/news/articleView.html?idxno=192695
-- 복지부·건강증진개발원, 제16차 미래 건강전략 포럼 개최 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979158
-- 옵티젠, 100억 유산균을 3가지 캡슐에 담은 '마스터컬렉션 프로바이오틱... (newsroad.co.kr) http://www.newsroad.co.kr/news/articleView.html?idxno=70141
-- 초경 늦고 폐경 빠를수록 골다공증 위험 높다 (whosaeng.com) http://www.whosaeng.com/176444
-- 대웅제약, ‘제6회 4D 심포지엄’ 개최…GLP-1RA·디지털 당뇨 치료 논의 (etoday.co.kr) https://www.etoday.co.kr/news/view/2664608
-- 하이트진로, 쪽방촌 주민 1500명 겨울나기 지원···화재 예방 활동도 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1030020
-- 아동 정신건강 진료 4년 새 두 배…교육부 조직개편 속 전문성 확보 관... (newspim.com) https://www.newspim.com/news/view/20261223000913
-- 유한양행, 러닝 특화 건강 식품 시장 공략⋯ 겨울철 야간 운동족 겨냥 (kormedi.com) https://kormedi.com/?p=2930069
-- 늦은 초경 · 빠른 폐경, 골다공증 위험 높인다 (medical-tribune.co.kr) http://www.medical-tribune.co.kr/news/articleView.html?idxno=216494
-- 초경 늦고 폐경 이를수록 골다공증 위험 상승 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424942
-- 평택시, '1530 걷기·근력운동 챌린지' 1기 참가자 모집 (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=468430
-- 인천대 서명지 교수 연구팀, 희귀 C30 카로티노이드 4종 선택 생산 플랫... (unn.net) https://news.unn.net/news/articleView.html?idxno=603197
-- 대웅제약, 당뇨병 치료 전략 논의 '제6회 4D 심포지엄' 개최 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309224
-- 동아ST, 美 인테론과 면역·염증 질환 치료제 공동연구…휴엠앤씨, 화장... (sisaon.co.kr) https://www.sisaon.co.kr/news/articleView.html?idxno=207227
-- 대웅제약, 당뇨병 치료 임상 동향ㆍ맞춤형 처방 전략 논의 (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=145931
-- 비살균 액란 사용 시 가열살균 의무화…세포배양가공식품·장 질환 자용 ... (foodnews.co.kr) http://www.foodnews.co.kr/news/articleView.html?idxno=121561
-- 대웅제약, 4D 심포지엄서 당뇨병 맞춤형 치료 전략 논의 (press9.kr) https://www.press9.kr/news/articleView.html?idxno=90873
-- [건강뉴스] 산타 할아버지에게 직업병이 있다면? 外 (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158838
-- [유아동브랜드 트렌드] "패딩 입고 벨트 차면 위험?"... 뉴나가 알려주... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158840
-- 이십삼 '하이픽', 풋살대회 선수 영양관리 측면 지원 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=762045
-- 하나증권, 미취업 청년 130명 건강검진 지원…4년째 사회공헌 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=158187
+- 연말 국가건강검진 대상자, 검진 일정 확인과 사후 관리 중요 (livesnews.com) https://www.livesnews.com/news/article.html?no=67415
+- [백세인생] 살던 곳에서 건강한 노후…정부, '고령친화도시' 접수 (1conomynews.co.kr) https://www.1conomynews.co.kr/news/articleView.html?idxno=52297
+- 삼진제약·아리바이오, 알츠하이머 경구 치료제 임상 3상 결과 공개 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213592
+- 동아에스티, 美 인테론과 면역·염증 신약 공동개발…하버드·MIT 기술 결... (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=573119
+- [제약·바이오 Pick] 사업 다변화…제품 유통·신약 연구·준법경영 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213591
+- 충북대 김양훈 교수, 국가 연구 개발 우수성과 100선 선정 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3791257
+- 한국건강 관리 협회, 건강검진 ‘경계’ 소견 생활습관 관리 필요성 강조 (busan.com) https://www.busan.com/view/busan/view.php?code=2026122316015756432
+- “밥 먹고 10분 ‘이것’ 해보세요”… 혈당 걱정 줄이는 습관 4가지 (kormedi.com) https://kormedi.com/?p=2929927
+- 초경 늦고 폐경 빠르면 골다공증 위험 높아 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04464086645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 하나증권, 미취업 청년 130명 '건강검진' 지원… 4년째 동행 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261223500425
+- [제약뷰티]﻿동아ST·인테론, 면역신약 공동연구·개발 계약 체결 外 ﻿... (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=891777
+- [제약 레이더] 동아ST·가톨릭중앙의료원·대웅제약, 연구·학술 강화…... (thevaluenews.co.kr) http://www.thevaluenews.co.kr/news/view.php?idx=204726
+- 하나증권, 서울시 미취업 청년 130명에 건강검진 지원 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=638728
+- 초경 늦고 폐경 빠르면 골다공증 위험↑ (doctorsnews.co.kr) https://www.doctorsnews.co.kr/news/articleView.html?idxno=200732
+- 강북구, 대사증후군 관리 사업 3년 연속 표창… 주민 만성질환 예방 강화 (dailyt.co.kr) https://www.dailyt.co.kr/article/view/dlt202612230016
+- 힘찬병원, 무릎 관절염 재발 환자 PRP 치료 효과 입증 (finomy.com) http://www.finomy.com/news/articleView.html?idxno=270931
+- 초경 늦거나 폐경 빠르면 골다공증 위험 높아 (rapportian.com) https://www.rapportian.com/news/articleView.html?idxno=244033
+- 대웅제약, 당뇨병 최신 치료 지견 공유…'GLP-1 치료제부터 디지털기기... (100ssd.co.kr) https://www.100ssd.co.kr/news/articleView.html?idxno=215613
+- 대웅제약, '4D 심포지엄'서 최신 당뇨병 치료 전략 공유 (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=71064
+- 작다고 안심한 용종, 방치하면 치료 시기 놓친다…담낭·대장 용종 관리... (seoul.co.kr) https://www.seoul.co.kr/news/society/health-medical/2026/12/23/20261223500184?wlog_tag3=naver
+- 대웅제약, '4D 심포지엄' 성료...당뇨병 최신 치료전략 공유 (updownnews.co.kr) https://www.updownnews.co.kr/news/articleView.html?idxno=320169
+- 담양군, 감염병 예방 관리 평가 2년 연속 우수기관 선정 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=573164
+- 갑상선암, 반절제 수술만 받아도 될까… 의사의 조언 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302094.html
+- [매일건강] 칼로 찌르는 듯한 통증, 대상포진이 남긴 후유증 (iusm.co.kr) https://www.iusm.co.kr/news/articleView.html?idxno=1071965
+- 대웅제약, 제6회 4D 심포지엄 개최…당뇨병 치료 전략 논의 (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=325857
+- “흡연의 끝은 폐암”…담뱃갑 경고 23일부터 더 강화 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979160
+- 총을 쏘면 왜 몸이 뒤로 밀릴까, 반동에 숨겨진 운동 량 보존 법칙 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=142992
+- 오산시, 심뇌혈관질환 예방 관리 사업 우수기관 선정 (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=663270
+- 흑색종 넘어 방광암까지…모더나 mRNA 암백신 美 허가 심사 (joongang.co.kr) https://www.joongang.co.kr/article/25490221
+- 대웅제약, 당뇨병 치료 최신 트렌드 공유 (businesskorea.co.kr) https://www.businesskorea.co.kr/news/articleView.html?idxno=284543

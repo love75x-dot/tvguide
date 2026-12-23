@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-24 00:08 (한국 시간)
+갱신: 2026-12-24 01:08 (한국 시간)
 ## 지금 뜨는 요리
 - **부대찌개**
 - **쪽파라면**
@@ -20,7 +20,7 @@
 - 정지선, 계급장 떼고 흑수저로…'흑백 요리 사3' 재도전 (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-22/202612220100128430009641
 - 네네치킨, SNS 통해 소통 늘린다...이색 레시피 공개 ·참여 이벤트도 진... (sisunnews.co.kr) http://www.sisunnews.co.kr/news/articleView.html?idxno=252081
 - 밥반찬 넘어 요리 식재료로…광천별맛김, 윤남노 셰프와 이색 레시피 공... (dailian.co.kr) https://www.dailian.co.kr/news/view/1729970/?sc=Naver
-- 젼언니 '쪽파라면' 레시피 SNS서 확산 (etoday.co.kr) https://www.etoday.co.kr/news/view/2663433
+- 젼언니 '쪽파라면' 레시피 SNS 서 확산 (etoday.co.kr) https://www.etoday.co.kr/news/view/2663433
 - 부대찌개 황금레시피 …'이렇게' 하니 절대 사 먹을 필요 없습니다 [위키... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185012
 - 아이유, 정규 6집 트랙리스트 공개 …타이틀곡은 '굿 걸 레시피 ' (tvdaily.co.kr) http://www.tvdaily.co.kr/read.php3?aid=17978161921814140010
 - 아이유, 정규 6집 트랙리스트 공개 …타이틀 '굿 걸 레시피 ' (newsis.com) https://www.newsis.com/view/NISX20261221_0003916918

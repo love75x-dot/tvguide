@@ -1,28 +1,32 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-24 00:08 (한국 시간)
+갱신: 2026-12-24 01:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- '최초 공개' 심형탁♥사야 "쌍둥이 임신"···하루 동생 생겼다('슈돌... (기사 2건) https://news.nate.com/view/20261223n36347
+- '최초 공개' 심형탁♥사야 "쌍둥이 임신"···하루 동생 생겼다('슈돌... (기사 3건) https://news.nate.com/view/20261223n36347
 - '7년 열애' 정유미, ♥강타와 커플링 끼고 플리마켓 알바 "나 잘하냐?"... (기사 1건) https://news.nate.com/view/20261223n37419
 - [포토] 오나라 '어딘가 달라진 외모' (기사 4건) https://news.nate.com/view/20261223n33084
-- 수지, 송혜교에 먼저 다가가고 제니에겐 러브콜 받았다…황금 인맥 ... (기사 2건) https://news.nate.com/view/20261223n37769
+- 수지, 송혜교에 먼저 다가가고 제니에겐 러브콜 받았다…황금 인맥 ... (기사 5건) https://news.nate.com/view/20261223n37769
 - [포토] 손나은, 손나 마른 몸매 (기사 1건) https://news.nate.com/view/20261223n32844
 - 9살 나은이 아빠 유재석, 싸늘한 엄마 눈빛에 공감 "내 아이 의젓했으면"(... (기사 1건) https://news.nate.com/view/20261223n36518
 - 고은아 월세 훔쳐간 여배우 4년만 소환…실명 추측 난무 "러블리하게 활동 ... (기사 3건) https://news.nate.com/view/20261223n27439
 - 이솔이♥박성광, 20억대 펜트하우스도 2년 만에 안녕…이번엔 사무실까지 ... (기사 1건) https://news.nate.com/view/20261223n36790
 - [TVis] 수지 "연예인=꿈 아니었지만, JYP 명함 받고 화장실 앞 춤춰" (... (기사 1건) https://news.nate.com/view/20261223n37517
 - 쌈디 "집에서 시계 도둑맞고 전여친 의심해 전화, 범인 잡고보니" 범행 방... (기사 1건) https://news.nate.com/view/20261223n38598
-- 공유, 송혜교 진짜 여친처럼 챙기네…추울까봐 난로도 샀다 '스윗' [핫피플... (기사 2건) https://news.nate.com/view/20261223n33786
-- 쌈디 "조카 채채 초2 됐다…'19금' 가사 이번까지만" (기사 1건) https://news.nate.com/view/20261223n38377
+- 쌈디 "조카 채채 초2 됐다…'19금' 가사 이번까지만" (기사 2건) https://news.nate.com/view/20261223n38377
 - [포토] 클라라, 아찔한 노출 드레스 (기사 1건) https://news.nate.com/view/20261223n32045
 - 연예인 특혜 논란 터졌는데 '父 후광' 부담 토로한 윤후, 윤민수 콘서트 게... (기사 1건) https://news.nate.com/view/20261223n38523
 - 이혜정 "♥이희준, 아기 가지려 하면 부담스러워해…갑자기 체하거나 고열" (기사 1건) https://news.nate.com/view/20261223n38105
 - 서인영, 재혼 앞두고 자신감 "남편이 초혼이라 손해? 오히려 내가 아까워" ... (기사 1건) https://news.nate.com/view/20261223n33951
-- 아이유, '선결제 강요' 댓글 테러…"대학생들 추위에 떠는데 뭐하냐" 황당... (기사 1건) https://news.nate.com/view/20261223n21105
+- 아이유, '선결제 강요' 댓글 테러…"대학생들 추위에 떠는데 뭐하냐" 황당... (기사 2건) https://news.nate.com/view/20261223n21105
 - "사고 쳐서 애 생긴 뒤 귀농…" 기안84, 웹툰 그리고 빈지노에게 사과 ('인... (기사 1건) https://news.nate.com/view/20261223n35578
 - [사진]함은정, '오프숄더 드레스로 우아하게' (기사 1건) https://news.nate.com/view/20261223n33116
 - "AI 아냐?" 예비신부 누구길래…허경환, 드디어 '사진' 공개→자필 청첩장... (기사 1건) https://news.nate.com/view/20261223n30075
+- 황정민, 급 노화? '사생활 논란' 5개월만 공식석상…"살 더 빠졌다" [MD이... (기사 1건) https://news.nate.com/view/20261223n26769
 
 ## 최근 연예 기사
+- '노빠꾸' 김하영, 전 남친과 10년 간 애정 연기⋯"밥줄이 그것 뿐이라" (이투데이) https://news.google.com/rss/articles/CBMidEFVX3lxTE44RUJnVmVYbGpQc3N0eTk1WXRYZ1ZScGItci1QRmZjX3l2UEFvMVBrSjItbXhZdFYycjJ4YVI4X1NTXzlZVjhDcDQ5N21Fc0ljdFRoaVlWZ2k1eTJFbXlsd1M0OHJYb3NyRTU4ZUYyZ09qYVgy?oc=5
+- 이연복, '흑백요리사 3' 티저 공개 전해…목란팀 응원 부탁 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFBraU94bDE3VW15Z2xiWllBb3EtR05paGtYMHNLNjZvaXZKTDFBSUVycjNWRmh2RUQ0UklsU3RRQWVPTVZUNkZwYzFicFhKblJtQmgwVG1nNElmNmxJa2VvdFBieWR4S1JSUVA2N2N3?oc=5
+- '라디오스타' 쌈디, 존박의 힙합씬 장악에 맞불…"발라드신 먹겠다" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZamljaGtSWU8tVUVMRWFPUm1icXZpNkxwVEdaYUIyNTZqbUEwR19ETjB4ZGxpN19nVWphNkRwcWlBd1BzQjQ5SHluNFZXbi1YeXRHeVpKM1VFZmVWMGZpUkJwWWhsZw?oc=5
+- 김하영 "전 남친과 결별 후 10년 넘게 '서프라이즈' 동반 출연" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wb1l4TVdXaWt0T192bWpFVjc5WVBlMmV5N19heE5ZeWhZVlZzblZNZ3hCeDd4eFo1OUNQQ3ZocVEwVlBPbWZjZzAxRlJfcWhQMWVOamNpd0J4c2RHaVJRMdIBeEFVX3lxTE53Q0ZMR0Q1NTBaUlpDMU5CRXVLbEhPY3dKZFF0Nkxxek5PMDhvbG83Vk40bnRYZFZQWUhvOFJOY19QVUlYcG95QU1Yb3RDU0JxUWF6M0p5RTBaOUdXWTdSTXpMT3NOU1ZlNm0yR2RHOVFTcTA5UndJNw?oc=5
 - 최홍만, 쌈디 위해 '인간 샌드백' 자처…펀치에도 "시원해" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE16ZnVpYkg3RzhlVkFuYXZkeUNhZk04dnBMLW41N3lXYURqQjJ6X3ZpNGJxRklQTEhVLW1ZSjdwUlZWZFhNMXNyNTJmQlhQQnFtVWszNkl4YWFNRThfZFZwaDZnSUE0Zw?oc=5
 - '스피드퀸' 전패에 결국 방출 위기…안현수, 마지막 팀 미션 제시 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMYkxMakw3RlNvMjFvWTlzbUdVd2p6UnN4R3ZXWXpBdlFXQ3RqdUVaUC1KUzNSdW0wWTR1VDhFM2FXRFNjOUR4Y2g1cm1QbV9qM1VsYTRIWHVWTk5kZzJuY09zM1Z4Zw?oc=5
 - 군 복무 중에도 이어온 사랑… 김우석·강나언, 2년 만에 결별 (금강일보) https://news.google.com/rss/articles/CBMiakFVX3lxTFBDR09BU2g4WkN2OXlCZUUxQjdpXzFrcGZHZDRpODRHSVZHRTQ3SDZmcDJRbWFJRnhoYmk2eWI5OWI1R1VMRWVTOTFPb19HVTVhOFY4V0RReDFhSVRQZEt1WFl5Rmw3U3Y4Z0E?oc=5
@@ -33,23 +37,19 @@
 - 뮤직뱅크는 방송이 없어도 순위가 발표돼요! 연말에는 컴백하는 아이돌이 없기 때문에 음원 성적이 좋은 | SpinSpin 리퀘박스 (Howl.link) https://news.google.com/rss/articles/CBMiO0FVX3lxTFBpRzlhZHNkdG9iX1pJYXF3cDJQenNRS1kyRm1zaWttN1VjRGZZSDlJYkUzMlZaaGpwdHhj?oc=5
 - 조혜련 "여자 연예인 싸움 1위? 노사연…나는 3위" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE95YUlOaFlsbzNuOEFPTUVPVlJzOFQ3ZUJFaEktZFdkaFh4bEJUQ05DSHhiTGQ2ZEJFSElGbGtndUwzZ21ObUR0UUxWSzVsZTduR0JKZmZsZHBXLW9FTm82cw?oc=5
 - [영상] 전소영, '심쿵 유발 손키스'(APAN 스타 어워즈) (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE55RV9rY0xWaG9SRE5fZDBUNEVCMlYyMjEtVVBEbFlRcVh6eEQ4NkxacV9OUms4bHNPTFJSdG1LRjI3QUVKLVNVWmpzZXZOaGdWX1A3RGgzOGdSd1FFd2dpYV9ycjhUcnlwUU1qM1BqRVE1d3R0?oc=5
+- '전설의 마녀' 한지혜 "시청률 욕심 버리고 역할에 몰입" (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KQVE3NnRtQmxIWE1iWElsWFlmRHJmOE9sbHE1MDdIUVFiR0JuWHRtTG0wQ3pvSG9jZ2NfYUtNVXpwbGtDM3hWNnE3bm1TZmJhdDJVQg?oc=5
 - [영상] 클라라, 시상식 참석 근황 '한 마리 백조같은 우아한 포즈'(APAN 스타 어워즈) (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5oQjRyUk1NTGR2VTE2VXpTRXBsR1FkTVcyMl84S2kxTUV3cWtUQjRMM1B4dXppYjlIb0cxRmJjRUNKLWFrZUVyZ1NFeG43ZkMwdVZCcnotMm1UMTJUXy1QQjRiTkVscmhVc09pc2RlTkVWSG05?oc=5
 - 황윤성, 트로트 경연 넘어 댄스·예능 무대까지 (제주교통복지신문) https://news.google.com/rss/articles/CBMiYEFVX3lxTE05YmVwZHVjQXFIdU5YTWJsTVRPeW0wZkVFV0NRRk55S3VIQVVacTRaTU1LeHZac0daT0haUjE2a1RWYV9wb2F4NHIybklBenJtd001LXcwdDB0U3F5Vjc3MQ?oc=5
 - '유퀴즈' 수지, '국민 첫사랑' 수식어에 애정…"시간이 흐를수록 좋아" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aTUhGS0xfNUxtZmlTWkNHZVNmSmhNYWZaR3ZKb2RiMkZlZml3Ukg0OTVSUk9XMFFmRHpORnZyOWlfWFoySWNDY2EwRXNkYXlFWTRBZDZQNGM4NFFZaGdnbWl4a0JCZw?oc=5
+- [영상] 박시우, 김윤식과 커플상 후보 노미네이트 '비주얼은 대상급'(APAN 스타 어워즈) (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5RZGl6eU53cTJxalB0Y3dOcjZQczFHd2dPYTJPRmU1WFFMcnhqQmQ2eDItVFRRVVNnYkJvakh1QlRzNmpCcTRGa3AwRW9ENU40TmFoSE04dWZaWUxwLXhBN2JVTmwzTHMwY1lHRlQ0eXBJT2RR?oc=5
 - 유이, 공개 열애 2번 한 시기…"우울함에 결혼 급해, 조건 따져" (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE80VjhkWVZjaU5fYWpHUXR2NXJMN09PUURWVGJzcUp1clMteEx1SXJsb29UUGVtUVU0TnZtcTQtOGIwTEZCWE00VEYwcVdRRFVZalFKTnZFU21TemJDdm40QUhjWHc2Z1Q5Z1czZ3ZzbFJRMGfSAXhBVV95cUxNa0RlUFZDOU5FTk5mei10WnRpcVdWTm84MjhJVlV5eFhlQ2E1UDdQWEk0S1hoMlBMUEpEUWxudEg5YXlXVjBGRV9iYVVTZFJhcnJ4M01sczF4VWhpZlQwaFlCZUNtZUp2WGlYNkVkV2NVQVNHVGFyMFc?oc=5
 - 새해가 기다려지는 2027 디즈니 플러스 한국 오리지널 드라마 라인업 (Marie Claire Korea) https://news.google.com/rss/articles/CBMic0FVX3lxTE5FcmlwMzlPbXo4b0p1NVM1NGRWeG5icDMtcHBDdWcwU0NtVDYySXdlODNnTXQ2ajFkYkRMU2lzUDdpYUJrT3ZQMF9hVVByRC1oZ1Z1eU9lYjJMdlZTbVRHa3FLT0pqOE5hdzhQel9aUmxLVlU?oc=5
 - '라디오스타' 2AM 창민, 가수 은퇴 고민한 이유 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFAyZ1JEWkpZRGRGWWN1T1RvN3VMeDF3cTNVbllmb0I5MkR3YTVGaWhGcC1mN2wtSWQ2bFBCT01hWDFaZ1FzdTkyaUpNaHd6SnpMV0VSemdoSEJUV05PTDRFNUJyY2FRMThEQ2I1SVd3?oc=5
 - '7년 열애' 정유미, ♥강타와 커플링 끼고 플리마켓 알바 "나 잘하냐?" [핫피플] (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NeE14YVVfdFE4MmdTVE5Pc0FOWDN5emd1eEx5X2hGd1pyeGoxSlZYc0dPVWtiRV9pSW54b1p3eTJ2N21UZTF3cFdhN01KdHRVdG5Fcg?oc=5
+- 서인영 "재혼 많고 이혼한 사람 많아 부케 받는 사람 없어" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PdjdrQXpfLUhNZkRzekZ4QzVWa0pkazR4X0UzbjdrRWR1YjV2SzRrLTVELTk3c1NzUDl0QWJhRENkRV9MRWJTYW9fbnVHQmZ1SmdnQktiUERRdXRhamVLdg?oc=5
 - 김우빈·서은수 vs 한효주·공명, 같지만 다른 두 야구 드라마로 맞붙는다 [엑's 이슈] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CTWtGLWxzckVObVNsbGNBYnlNMzBGTzJ4SVlrTzRybGdlbnlmSlZMQXdtZ253QjJHMkdwdkxtSVFhalBYV2hmTW1KMDQ3cVZtRjVIUQ?oc=5
 - '심형탁♥' 사야, 쌍둥이 임신 직접 고백 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE5mMXlYcVk0Rm1kQjFYbFhSZHRQOTVzb19aR05mRGZrbUpSMk5vOXVmZU5UZVl6Zi1NcnZldXEzcjR0TlNZRDNaTkx3Uy1XV2JjTmVaT3VkcnEzdXczaFBGVXV5dzc5dHA1bzFGMUl3?oc=5
 - 채시라, 한국 드라마 여정 돌아보더니 환한 미소 담은 근황 [MHN:피드] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZSDBDMFl3MnVfY0VsQVpLa2hudHJQaVA1YjUxbGNaWkVaNVVZMUNEU1VFeFFZUEZlTVdvSGhhQUJieEpJcUVzcVZJWFYwcDhybGxmcGNIamNHQ042cjBQR3k3WQ?oc=5
 - ‘문무’ 이현욱, 피 묻은 얼굴에 왕좌 실루엣까지…결방 달랠 스페셜 포스터 공개 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jdHI4SFpNS2FUYU8yV3J2RFdlTXFLV0E2RlcwMW1WX0ZxVWVpdHg0REs2aUszZWZtZnNxbEZ4WDhMMlEzOUV6aWdVV0R3UDE3cG1feEhR?oc=5
 - '영재발굴단' 최초의 '개미 영재' 유채아 등장 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE5EYXlDVDNULV9aaWdxVlNlLUZYN3o0cWwyMzVPOVlIcXdUQ3hyNVlhS3VzRTlLNWFNVmt4aG9Pb0Z2NlZuaGEtbWVmSVlIejJmNGRxVlp2Yjg4LWpXM3ZCSlpzUE9QcTJtdHM4VWZR?oc=5
 - '생로병사의 비밀' 어깨 통증, 방치하면 봉합 불가까지? (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE9DdGREdk5IRmtpX2xTaHA2enk1VHhzUjZPME9Ybkx6bmh5dWNsSzM2a2FiM3R1ZDJFd3oyZmJkZVVhTDdtYV9yWW9KblBMNmdNZ2VWcGVtcm9NUV9JcEpvQ3BZUHg5ZHV2eUt5elVR?oc=5
-- 김연경 ‘신인감독 김연경2’ MBC 예능 부문 수상 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QQzZJbXlVblNfMXZHdXdKQnBmTHlnTURPSTBleW9wYlpMV2FIaDBQZ05xazh0MFNySDZQTndZVGxhS1EwS1pNYm9TSQ?oc=5
-- ‘신의 구슬’ 이성민, 정진영 명령 거역했다…양수척 둘러싼 충돌 7회 26일 방송 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RNXJFTGJMbnhONFAyR2FHcnBrRGdBd01obGZDTnJEdlE3V3RHem03dGtXZjNpNzVhenlvenJwUXYta1V3SWx1RVpBUUk2M2RkUE51ZFBR?oc=5
-- '결혼·임신 발표 ' 허경환, ♥아내 사진 공개..AI 합성 의심 등장 "존재하는 사람이야?" (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTFBBT0JOUVpEcDhLZ1BlS3Q1V0stNGJ2NzJ3RHJKd01hOUNRelJ1RjJJMkRmZFhHRi1Qb0ZycXdIaERFTk1nc3k0aGxaN3VXM2dPUDlHOFZvTXdyc2toeXhYYkJ1Yl9Nd3Y4UkVMbWptTlliQU0?oc=5
-- 가수 황윤성, 트로트부터 댄스·예능까지 섭렵한 매력 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE5vbjZ4SWlzam1HaVdCV1FQTm92Rmtzd3Z6SXpkQzgtRHRfVFZ2SlpNTVJuYzlleHV0aHQtN0ZjR24yM3B3VDRhZjRSeWYxWnZQSmdzMGZEbHNNeHBkZG5fTWRNdXVCS010Z3FSU0pR?oc=5
-- 구더기 들끓는 '불로유'의 실체…'악인취재기' 허경영 편 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE1STHVwTmJTR2g3YUVTcURxaHVqc094VFFtOTM4d1JuaVdMU0VxYXNpcDZPMEVvSENoS1ZqMlhHT3hXZzBtS1RaZU5jUmJQcVVFTUljUEZsalhuLTIyTVlMSXR0dUcybXduMnNWY3NB?oc=5
-- 귀 빨개진 허경환...한 달 전 '결혼·임신' 들켰다? 무속인 예언 '소름' (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBMc0lrMUQtVnNiTTFxZlo0SkFVN0t3WndQN2duVkd5b0JQNVVLVTlLeWRLYlhlcEQ2QXUycmpwblBWN1d4RTY4WTF4VHlUUFBtb0dYU2YxNnZ0bFJjM1FiUW0xbExkQ3lvT0xGOFVfYy0zVlnSAXhBVV95cUxPR0F3Ull3em1yWFFKNHpmbVJsYjF3VVBWaW1qNTZKVExnUjdjSzZpWlBLQXFDZXhMcG9CTzdHRk5OS1FYQmlkaFZvVWJDUGZTMTd5WlRkUVM4V1JvYkJnRUFEUzlpY3kzZjZpM2VnN1RtV1pRNXBPR3k?oc=5
-- “너 하나는 내가 책임질 수 있다”…원진서, 윤정수와 결혼 결심한 이유 (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTE9yUjYwUkE5YkViLTdFMGs4MVlxbENQNmN4VlgzNndfWW50X1VEODMwN1FQNTZHczd3aWNNeTZ6T25fR0FJT2t6X0cxN1hTYnNabHh5WEwyd3hFNG5fYmxtRy1aWkw2NkNLclc0?oc=5

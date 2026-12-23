@@ -1,17 +1,17 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-24 00:08 (한국 시간)
+갱신: 2026-12-24 01:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **이강인** (축구, 기사 55건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
 - **K리그** (축구, 기사 49건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **손흥민** (축구, 기사 39건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
-- **김민재** (축구, 기사 26건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
+- **손흥민** (축구, 기사 40건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
+- **김민재** (축구, 기사 27건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **이정현** (농구, 기사 22건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **KBO** (야구, 기사 20건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과
 - **강소휘** (배구, 기사 17건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **V리그** (배구, 기사 12건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **구자욱** (야구, 기사 12건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **이정후** (야구, 기사 12건) · 많이 다룬 방향: 부상, 대표팀
 - **KBL** (농구, 기사 11건) · 많이 다룬 방향: 경기 결과, 대표팀
-- **구자욱** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **양의지** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
 - **황희찬** (축구, 기사 11건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **안세영** (기타 종목, 기사 9건)
@@ -44,6 +44,17 @@
    - 조던, 개인 최다 30점…현대건설, 기업은행 제압 http://www.yonhapnewstv.co.kr/news/MYH20261223233551PcK
 
 ## 최근 24시간 스포츠 소식
+- 이탈리아 삼키는 무패행진 라치오 (kmib.co.kr) https://www.kmib.co.kr/article/20261223502015
+- [패트롤] 인천시 계양구-남동구-부평구-연수구 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261224024167634
+- 구자욱 넘은 김주원 (kmib.co.kr) https://www.kmib.co.kr/article/20261223502017
+- "CPBL서 뛸 뻔했는데…" 韓 상대 홈런 친 대만계 호타준족 '한화행', 현지... (xportsnews.com) https://www.xportsnews.com/article/2231446
+- 오현규(25, 토트넘 홋스퍼) 기대했는데...'韓 16호 프리미어리거' 등극 ... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1748033
+- 日 축구, 또또 '월드컵 4강 타령' 시작했다! 왜 이러나?…스페인·아르헨... (xportsnews.com) https://www.xportsnews.com/article/2231665
+- '바이에른 뮌헨에 월클 센터백이 있다'… 김민재 동료, 분데스리가 최고... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122321130492256
+- "반경쟁적 권한 총동원"…듀랜트 변호인, 나이키 해지 정면 반박 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854681
+- 2할6푼 타자한테 310억원… 프로야구 몸값 인플레이션 (chosun.com) https://www.chosun.com/sports/baseball/2026/12/24/DLWCUDXXCBDQHEHC47YLLKZ3JI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 배구 토종 거포들, 왜 스파이크 안 때려? (chosun.com) https://www.chosun.com/sports/volleyball/2026/12/24/JJKMXMVUJZAYHCLBVN4TCFIS5Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- '스토킹설까지 터진' 히샬리송, 손흥민 과 결별 후 몸값 6분의 1로 추락…... (osen.co.kr) http://www.osen.co.kr/article/G1112926787
 - 日 사령탑 작심 쓴소리 "韓 리그 서 이기려면 범실 줄여야"... 적장도 짚... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/24/2026122318243724042
 - '맨유보다 1계단 위' 입스위치, 감독 경질 사흘 만에 투헬 오른팔 빼온... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701354
 - '최강' 안세영 , 악재 또 겹쳤나? 15점제 이어 '비디오 챌린지 폐지+AI 판... (xportsnews.com) https://www.xportsnews.com/article/2231616
@@ -63,14 +74,3 @@
 - 풀세트 진땀승으로 1위...석진욱 "비예나 못 막았고, 방강호 잘했다. 그... (sportschosun.com) https://www.sportschosun.com/volleyball/2026-12-23/202612230100138810010355
 - [공식발표] '대충격' A매치 50 경기 前 국가대표, 축구 역사상 최악의 범... (sportschosun.com) https://www.sportschosun.com/football/2026-12-23/202612230100139120010374
 - 원태인 영입 실패→김주원 다년계약? 순서가 달랐다 "10월부터 협의, 오... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026445
-- '김연아 라이벌의 현재' 미혼모 안도 미키, 어느덧 39세... 스페인 남자... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/24/2026122323103245291
-- [오피셜]MLS 흥행 대격변! ' 손흥민 없어도 된다' 충격 공식발표…메시 ... (sportschosun.com) https://www.sportschosun.com/football/2026-12-23/202612240100138260010326
-- 덜 뛰어도 더 빛났다… 김민재 ‘반전 활약상’ (sports.khan.co.kr) https://sports.khan.co.kr/article/202612240005006?pt=nv
-- '대박이다' 이강인 2년 연속 'KFA 올해의 선수' 선정, 아틀레티코 전문 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122314060269016
-- 쏠퀴즈 정답 12월 24일 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612230298
-- 조인식까지 했는데 계약서는 없었다…KPGA 잘못된 관행에 피해 입은 선... (mk.co.kr) https://www.mk.co.kr/article/12241755
-- 마라도나 죽음 방치한 의료진 6명 전원 유죄…주치의 징역 10년 (isplus.com) https://isplus.com/article/view/isp202612230107
-- 잔류는 했지만...광주FC의 19억원 순이익 목표와 사라진 이적료 [이영규... (tf.co.kr) https://news.tf.co.kr/read/soccer/2404827.htm
-- 두 번의 ‘우승’과 두 번의 ‘좌절’ 겪은 LG…홍창기 박동원 이적 은 ... (tf.co.kr) https://news.tf.co.kr/read/baseball/2404932.htm
-- 눈썰매장부터 영어캠프까지…겨울방학 프로그램 '고르는 재미' (tf.co.kr) https://news.tf.co.kr/read/life/2403614.htm
-- [단독] ‘설기현 감독 체제 새로운 시즌 준비 박차’ 김해, 전북 출신 2... (goal.com) https://www.goal.com/kr/뉴스/a/bltcd28b1996e6cfdb6

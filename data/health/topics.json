@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:08:49.338856+09:00",
+ "updated": "2026-12-24T01:08:42.700513+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -894,6 +894,34 @@
    ]
   },
   {
+   "name": "대상포진",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "대상포진 앓은 노인, 1년 내 암 진단율 높았다… 미뤄둔 검진 꼭 받아라",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302794.html",
+     "t": "2026-12-24T01:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "[매일건강] 칼로 찌르는 듯한 통증, 대상포진이 남긴 후유증",
+     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071965",
+     "t": "2026-12-23T15:44:00+09:00",
+     "by": "iusm.co.kr"
+    },
+    {
+     "title": "﻿대상포진 예방 접종, 중장년층이 미리 챙겨야 하는 이유",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632908",
+     "t": "2026-12-21T13:02:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "콜라겐",
    "kind": "영양제",
    "count": 3,
@@ -983,28 +1011,6 @@
      "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145883",
      "t": "2026-12-22T15:48:00+09:00",
      "by": "medisobizanews.com"
-    }
-   ]
-  },
-  {
-   "name": "대상포진",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "[매일건강] 칼로 찌르는 듯한 통증, 대상포진이 남긴 후유증",
-     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071965",
-     "t": "2026-12-23T15:44:00+09:00",
-     "by": "iusm.co.kr"
-    },
-    {
-     "title": "﻿대상포진 예방 접종, 중장년층이 미리 챙겨야 하는 이유",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632908",
-     "t": "2026-12-21T13:02:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },

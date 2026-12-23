@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-24 00:08 (한국 시간)
+갱신: 2026-12-24 01:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 50건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능, 부작용
 - **독감** (질환·증상, 기사 41건) · 많이 다룬 방향: 에 좋은, 부작용
@@ -18,6 +18,12 @@
 - **프로바이오틱스** (영양제, 기사 7건)
 
 ## 최근 24시간 건강 소식
+- 대상포진 앓은 노인, 1년 내 암 진단율 높았다… 미뤄둔 검진 꼭 받아라 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302794.html
+- 치매안심센터 등록했더니… 치료는 꾸준히, 돌봄 기회도 확대 (kmib.co.kr) https://www.kmib.co.kr/article/20261223501894
+- “아침 공복에 먹으면, 위장 췌장 공격”… 건강에 좋은 ‘이 음식 ’의... (kormedi.com) https://kormedi.com/?p=2930651
+- 기상·식사·운동·취침… 4개만큼은 ‘시간 말뚝’ 박자 (chosun.com) https://www.chosun.com/medical/2026/12/24/37WYMO4BWJFP5D7KIQPCEMVPTQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 2030 통풍 환자, 신장·방광암 위험 높아 (chosun.com) https://www.chosun.com/medical/2026/12/24/OYNHIEMKONGWFAOKDRMXCGNSDQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- [Dr.이은봉의 의학 연구 다이제스트] 운동 하면 부정맥 악화된다? 꾸준히... (chosun.com) https://www.chosun.com/medical/2026/12/24/6PLC7IAJI5EXFAFO2PUC33UCKQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 환자마다 다른 항암제를 만든다…맞춤형 mRNA 암 백신 시대 눈앞 (g-enews.com) https://www.g-enews.com/view.php?ud=202612232332292331fda4f5ab74_1
 - 계룡시, 한국국방연구원 500여 명 유치로 7만 자족도시 시험대 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=521612
 - 운동 끝나자마자 단백질 안 마시면 근육 다 날아간다? '30분 골든타임'의... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854668
@@ -42,9 +48,3 @@
 - 염색약 쓴 중년 여성, 대장암 위험 1.42배 높았다 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71752
 - [생로병사의 비밀] 일상 무너뜨리는 어깨 통증...증상과 원인, 어깨 치료... (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=773605
 - [건강K] 간이 보내는 경고 ‘지방간’…발견부터 치료까지 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746697&ref=A
-- 임핀지, LS-SCLC 급여확대 암질심 통과…위암·방광암은 '자료보완' (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=552014
-- 대원제약, 체지방 감소·혈당 조절 건기식 원료 개발 나선다 (kormedi.com) https://kormedi.com/?p=2930592
-- 반복적인 짐 운반, 허리·어깨·무릎 근골격계 질환 위험 높여 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612231943275811204ead0791_12
-- 국제성모병원·인천서부교육지원청, 학생 건강증진 사업 성과 공유 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612231634468842f34b3b3f63_12
-- “멍 잘 든 이유, 비타민K 때문” 삼겹살에 ‘이것’ 곁들여라 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302300.html
-- 한국인들 ‘이것’ 제대로 안 먹는데 “담배 피는 것과 똑같아”…무서... (sedaily.com) https://www.sedaily.com/article/20130474?ref=naver

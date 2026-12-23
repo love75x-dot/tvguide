@@ -1,7 +1,1423 @@
 {
  "date": "2026-12-23",
- "updated": "2026-12-23T09:10:58.022973+09:00",
+ "updated": "2026-12-23T10:08:33.213461+09:00",
  "articles": [
+  {
+   "title": "케이카, 자동차 넘어 이륜차까지…통합 모빌리티 사업 확대",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098463",
+   "t": "2026-12-23T10:08:00+09:00",
+   "by": "shinailbo.co.kr",
+   "tags": [
+    "신차",
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "통신업계 'AI 전선' 확장…SKT는 6G 동맹, LGU+는 차량 에이전트 낙점",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=145253",
+   "t": "2026-12-23T10:08:00+09:00",
+   "by": "popcornnews.net",
+   "tags": [
+    "신차",
+    "KGM·르노·GM",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "“유럽에서도 통했다”… 기아 PV5, 글로벌 누적 판매 7만대 돌파",
+   "link": "https://www.dailian.co.kr/news/view/1730949/?sc=Naver",
+   "t": "2026-12-23T10:08:00+09:00",
+   "by": "dailian.co.kr",
+   "tags": [
+    "기아"
+   ],
+   "cars": [
+    "PV5"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "SK렌터카, 생애주기별 장기렌터카 전용관 확대…세컨카 수요 공략",
+   "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945761",
+   "t": "2026-12-23T10:08:00+09:00",
+   "by": "sports.hankooki.com",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "경기도, 내년 예산 42조2562억 확정…지방채·기금 7562억 끌어와 ‘민생...",
+   "link": "https://view.asiae.co.kr/article/2026122310081955881",
+   "t": "2026-12-23T10:08:00+09:00",
+   "by": "view.asiae.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[속보] 한국은행 세종으로…174개 공공기관 지방 이전 확정",
+   "link": "https://www.nocutnews.co.kr/news/6625941?utm_source=naver&utm_medium=article&utm_campaign=20261223100800",
+   "t": "2026-12-23T10:08:00+09:00",
+   "by": "nocutnews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[영상] 아이오닉 5 운전석엔 인형, 배웅은 로봇 아틀라스가",
+   "link": "https://economist.co.kr/article/view/ecn202612230008",
+   "t": "2026-12-23T10:08:00+09:00",
+   "by": "economist.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [
+    "아이오닉 5"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "경기도, 2027년도 본예산 42조2562억원 확정…재정난에도 민생사업 우선",
+   "link": "http://www.econonews.co.kr/news/articleView.html?idxno=449092",
+   "t": "2026-12-23T10:08:00+09:00",
+   "by": "econonews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "스마트폰 넘어 우주까지…LG이노텍 카메라, 우주서 지구 담았다",
+   "link": "http://www.newsprime.co.kr/news/article.html?no=760440",
+   "t": "2026-12-23T10:08:00+09:00",
+   "by": "newsprime.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"내년 철강 내수 1%대 소폭 증가…수출은 2.0% 감소 전망\"",
+   "link": "http://www.snmnews.com/news/articleView.html?idxno=579121",
+   "t": "2026-12-23T10:08:00+09:00",
+   "by": "snmnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "美·EU, 세이프가드 빗장 높인다…한국 수출기업도 무역장벽 경계령",
+   "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103709",
+   "t": "2026-12-23T10:08:00+09:00",
+   "by": "newsian.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "PBV 시장 개척자… 기아 PV5 누적 7만대 판매",
+   "link": "https://daily.hankooki.com/news/articleView.html?idxno=1438307",
+   "t": "2026-12-23T10:06:00+09:00",
+   "by": "daily.hankooki.com",
+   "tags": [
+    "기아"
+   ],
+   "cars": [
+    "PV5"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "SK렌터카, '세컨카 전용관' 오픈…생애주기 맞춤형 상품 확대",
+   "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=262045",
+   "t": "2026-12-23T10:06:00+09:00",
+   "by": "insightkorea.co.kr",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "여성에겐 금기였던 오토바이 …이란, 사상 첫 여성 운전면허 발급",
+   "link": "https://www.dailian.co.kr/news/view/1730935/?sc=Naver",
+   "t": "2026-12-23T10:06:00+09:00",
+   "by": "dailian.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "젠슨 황의 독특한 승계 구상…후계자 대신 만든 조직은?",
+   "link": "https://news.jtbc.co.kr/article/NB12334426?influxDiv=NAVER",
+   "t": "2026-12-23T10:06:00+09:00",
+   "by": "jtbc.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "조기 이전하면 월 최대 50만원…공공기관 이전 종사자 지원 확대",
+   "link": "https://www.news1.kr/realestate/general/6396172",
+   "t": "2026-12-23T10:06:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "기아 PV5, 글로벌 누적 판매 7만대 돌파…유럽 점유율 1위",
+   "link": "https://www.etnews.com/20261223000142",
+   "t": "2026-12-23T10:05:00+09:00",
+   "by": "etnews.com",
+   "tags": [
+    "기아"
+   ],
+   "cars": [
+    "PV5"
+   ],
+   "flags": [
+    "판매 1위"
+   ],
+   "moto": false
+  },
+  {
+   "title": "창원시, 공공언어 개선하고 지역어 가치 높였다",
+   "link": "https://www.newsis.com/view/NISX20261223_0003920661",
+   "t": "2026-12-23T10:05:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG유플러스, 대화형 차량 AI '익시 드라이빙' 출격",
+   "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256301",
+   "t": "2026-12-23T10:04:00+09:00",
+   "by": "nextdaily.co.kr",
+   "tags": [
+    "신차",
+    "KGM·르노·GM"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "오토바이 거래도 OK…케이카, 중고 이륜차 시장 진출",
+   "link": "https://biz.heraldcorp.com/article/10978102?ref=naver",
+   "t": "2026-12-23T10:04:00+09:00",
+   "by": "biz.heraldcorp.com",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [
+    "중고차 시세"
+   ],
+   "moto": true
+  },
+  {
+   "title": "지방 이전 공공기관에 ‘조기·원거리 이전수당’도 지급… 자녀 전입학...",
+   "link": "https://www.seoul.co.kr/news/economy/2026/12/23/20261223500035?wlog_tag3=naver",
+   "t": "2026-12-23T10:04:00+09:00",
+   "by": "seoul.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"성냥갑만 한 카메라로 지구를\"⋯LG이노텍, 우주까지 '찰칵'",
+   "link": "http://www.inews24.com/view/9991157",
+   "t": "2026-12-23T10:04:00+09:00",
+   "by": "inews24.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"AI통신망 6G는 업링크 성능 강화가 경쟁력\" SKT, 싱텔과 6G 백서 발간",
+   "link": "https://www.fnnews.com/news/202612230943272355",
+   "t": "2026-12-23T10:04:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "한국은행 세종으로…대전·세종·충남에 공공기관 58곳",
+   "link": "https://www.tjb.co.kr/news05/bodo/view/id/107576",
+   "t": "2026-12-23T10:04:00+09:00",
+   "by": "tjb.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차그룹, ‘아틀라스·로보택시’ 모셔널 티저 공개",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612230052",
+   "t": "2026-12-23T10:04:00+09:00",
+   "by": "sentv.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG이노텍, 12g 초소형 카메라로 우주서 첫 지구 촬영 성공",
+   "link": "https://www.sedaily.com/article/20130079?ref=naver",
+   "t": "2026-12-23T10:03:00+09:00",
+   "by": "sedaily.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "‘미군 공격’ 이란 드론에 엔비디아 칩이…“중국·동남아서 밀수”",
+   "link": "https://www.joongang.co.kr/article/25490092",
+   "t": "2026-12-23T10:03:00+09:00",
+   "by": "joongang.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"두 번째 차, 취득세·보험료 부담 줄인다\"…SK렌터카, 세컨카 시장 공략",
+   "link": "https://www.fnnews.com/news/202612230959541735",
+   "t": "2026-12-23T10:02:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[카드뉴스] 쿵푸에 쓰러진 거인",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098412",
+   "t": "2026-12-23T10:02:00+09:00",
+   "by": "shinailbo.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차그룹, 아틀라스가 배웅하는 모셔널 로보택시 티저 공개",
+   "link": "http://www.newstomato.com/ReadNews.aspx?no=1325167&inflow=N",
+   "t": "2026-12-23T10:02:00+09:00",
+   "by": "newstomato.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "SKT·싱텔, 6G 청사진 함께 그렸다…2029년까지 동맹 연장",
+   "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256298",
+   "t": "2026-12-23T10:02:00+09:00",
+   "by": "nextdaily.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[위클리오늘] 현대차그룹, 아틀라스·모셔널 로보택시 만난 티저 영상 ...",
+   "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806629",
+   "t": "2026-12-23T10:02:00+09:00",
+   "by": "weeklytoday.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "현대차그룹, SDV 개발 성과 공개…외부 개발자 생태계 넓힌다",
+   "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318380",
+   "t": "2026-12-23T10:02:00+09:00",
+   "by": "straightnews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "한국은행 결국 '세종 이전' 강행 … 고급 인력 엑소더스 '제2 국민연금'...",
+   "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350077.html",
+   "t": "2026-12-23T10:02:00+09:00",
+   "by": "biz.newdaily.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "KT인베스트, 800억 펀드 결성…AI 밸류체인 '정조준'",
+   "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256299",
+   "t": "2026-12-23T10:02:00+09:00",
+   "by": "nextdaily.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG이노텍, 12g 카메라로 우주서 첫 지구 촬영 성공",
+   "link": "https://www.smarttoday.co.kr/ko-kr/articles/114855",
+   "t": "2026-12-23T10:02:00+09:00",
+   "by": "smarttoday.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "한은 세종·농협 전북·공항공사 충북…금감원·산은 여의도 남아",
+   "link": "https://www.ekn.kr/web/view.php?key=20261223029567176",
+   "t": "2026-12-23T10:02:00+09:00",
+   "by": "ekn.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[위클리오늘] 이동통신 소식_LG유플러스, KT인베스트먼트(12.23)",
+   "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806618",
+   "t": "2026-12-23T10:00:00+09:00",
+   "by": "weeklytoday.com",
+   "tags": [
+    "신차",
+    "KGM·르노·GM"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "폴스타, 겨울철 EV 주행거리 유지율 1위…영하 7도서 83% 기록",
+   "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7200202",
+   "t": "2026-12-23T10:00:00+09:00",
+   "by": "weekly.hankooki.com",
+   "tags": [
+    "수입차"
+   ],
+   "cars": [],
+   "flags": [
+    "판매 1위"
+   ],
+   "moto": false
+  },
+  {
+   "title": "이란, 사상 첫 여성 오토바이 면허 발급…\"히잡은 쓰고 타라\"",
+   "link": "https://www.news1.kr/world/middleeast-africa/6396032",
+   "t": "2026-12-23T10:00:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "현대차그룹, 연말 이웃사랑 성금 250억 기탁…삼성·LG·롯데는?",
+   "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174272",
+   "t": "2026-12-23T10:00:00+09:00",
+   "by": "choicenews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "전남광주 4대 성장산업 전략 수립…8조1천억원 투자수요 발굴",
+   "link": "https://www.yna.co.kr/view/AKR20261223049100054?input=1195m",
+   "t": "2026-12-23T10:00:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "한은→세종, 농협→전북, 코트라→부산…공공기관 174개 지방이전",
+   "link": "https://www.yna.co.kr/view/AKR20261223050600001?input=1195m",
+   "t": "2026-12-23T10:00:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG이노텍 카메라, 우주서 ‘푸른 지구’ 담았다…성냥갑 크기로 첫 성능...",
+   "link": "https://www.ekn.kr/web/view.php?key=20261223023137093",
+   "t": "2026-12-23T10:00:00+09:00",
+   "by": "ekn.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "스타트업 성장 가로막는 규제 가장 많은 분야는 AI",
+   "link": "https://view.asiae.co.kr/article/2026122309592792271",
+   "t": "2026-12-23T09:59:00+09:00",
+   "by": "view.asiae.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[디지털포스트 모닝픽] LG이노텍, 美서 피소… 애플 공급 모듈 특허 분쟁",
+   "link": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61753",
+   "t": "2026-12-23T09:58:00+09:00",
+   "by": "ilovepc.co.kr",
+   "tags": [
+    "기아"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "기아 PV5, 글로벌 누적 판매 7만 대 돌파…유럽 동급 전기 밴 1위",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517088",
+   "t": "2026-12-23T09:58:00+09:00",
+   "by": "pinpointnews.co.kr",
+   "tags": [
+    "기아"
+   ],
+   "cars": [
+    "PV5"
+   ],
+   "flags": [
+    "판매 1위"
+   ],
+   "moto": false
+  },
+  {
+   "title": "이란, 여성에 오토바이 운전면허 첫 발급..\"출력은 제한\"",
+   "link": "https://www.ikbc.co.kr/article/view/kbc202612230020",
+   "t": "2026-12-23T09:58:00+09:00",
+   "by": "ikbc.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "누리호에 탑재된 LG이노텍 카메라...지구 촬영 성공",
+   "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143238",
+   "t": "2026-12-23T09:58:00+09:00",
+   "by": "newslock.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "피지컬 AI 기술력 세계로…현대차그룹, 아틀라스·로보택시 티저 공개",
+   "link": "https://www.ziksir.com/news/articleView.html?idxno=158128",
+   "t": "2026-12-23T09:58:00+09:00",
+   "by": "ziksir.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "'해치백 무덤' 한국서 질주한 폭스바겐 골프…올해 판매 87% 껑충",
+   "link": "https://www.fnnews.com/news/202612230948146315",
+   "t": "2026-12-23T09:57:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "신차",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "케이카, 개인 간 중고 이륜차 직거래 서비스 'K Car 바이크' 출시",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=791905",
+   "t": "2026-12-23T09:56:00+09:00",
+   "by": "slist.kr",
+   "tags": [
+    "신차",
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [
+    "출시",
+    "중고차 시세"
+   ],
+   "moto": true
+  },
+  {
+   "title": "폭스바겐 골프, 韓서 해치백 불황 뚫었다⋯ 판매 87% 급증",
+   "link": "https://www.viva100.com/article/20261223500330",
+   "t": "2026-12-23T09:56:00+09:00",
+   "by": "viva100.com",
+   "tags": [
+    "신차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "케이카, 개인 간 중고 바이크 직거래 서비스 오픈",
+   "link": "http://www.breaknews.com/1263080",
+   "t": "2026-12-23T09:56:00+09:00",
+   "by": "breaknews.com",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [
+    "중고차 시세"
+   ],
+   "moto": true
+  },
+  {
+   "title": "LG유플러스, 차량용 AI '익시 드라이빙' 출시 …모빌리티 시장 공략",
+   "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=243177",
+   "t": "2026-12-23T09:54:00+09:00",
+   "by": "ezyeconomy.com",
+   "tags": [
+    "신차",
+    "KGM·르노·GM"
+   ],
+   "cars": [],
+   "flags": [
+    "출시"
+   ],
+   "moto": false
+  },
+  {
+   "title": "이란, 사상 처음 여성 오토바이 운전면허 발급",
+   "link": "https://biz.sbs.co.kr/article_hub/20000354575?division=NAVER",
+   "t": "2026-12-23T09:54:00+09:00",
+   "by": "biz.sbs.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "“중고 오토바이 도 직거래로”… 케이카, 개인 간 바이크 직거래 서비스...",
+   "link": "https://biz.chosun.com/industry/company/2026/12/23/YQUBFZ27URDWFPT7OERLVR45NM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "t": "2026-12-23T09:52:00+09:00",
+   "by": "biz.chosun.com",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [
+    "중고차 시세"
+   ],
+   "moto": true
+  },
+  {
+   "title": "\"익시 드라이빙, 아기가 자\" LG유플러스, 대화로 차량 제어…AX 모빌리티...",
+   "link": "https://www.greened.kr/news/articleView.html?idxno=358363",
+   "t": "2026-12-23T09:50:00+09:00",
+   "by": "greened.kr",
+   "tags": [
+    "신차",
+    "KGM·르노·GM"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "기아 PV5, 글로벌 누적 판매 7만대 돌파…내년 PV7 출시 로 시장 확대",
+   "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97300",
+   "t": "2026-12-23T09:50:00+09:00",
+   "by": "mediafine.co.kr",
+   "tags": [
+    "기아"
+   ],
+   "cars": [
+    "PV5"
+   ],
+   "flags": [
+    "출시"
+   ],
+   "moto": false
+  },
+  {
+   "title": "송호성 야심작 통했다… 기아 PV5 누적 7만대 돌파, 라인업 확장 속도",
+   "link": "https://www.asiatime.co.kr/article/20261223500095",
+   "t": "2026-12-23T09:50:00+09:00",
+   "by": "asiatime.co.kr",
+   "tags": [
+    "기아"
+   ],
+   "cars": [
+    "PV5"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "이란, 사상 처음으로 여성 오토바이 운전면허 발급",
+   "link": "https://www.ytn.co.kr/_ln/0104_202612230950165775",
+   "t": "2026-12-23T09:50:00+09:00",
+   "by": "ytn.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "LG유플러스, KGM 신형 렉스턴에 AI 에이전트 공급",
+   "link": "https://www.seoultimes.news/news/article.html?no=2000103910",
+   "t": "2026-12-23T09:49:00+09:00",
+   "by": "seoultimes.news",
+   "tags": [
+    "신차",
+    "KGM·르노·GM"
+   ],
+   "cars": [
+    "렉스턴"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG유플러스, 차량용 AI 에이전트 '익시 드라이빙' 출시 …모빌리티 시장...",
+   "link": "https://www.eroun.net/news/articleView.html?idxno=100152",
+   "t": "2026-12-23T09:48:00+09:00",
+   "by": "eroun.net",
+   "tags": [
+    "신차",
+    "KGM·르노·GM"
+   ],
+   "cars": [],
+   "flags": [
+    "출시"
+   ],
+   "moto": false
+  },
+  {
+   "title": "\"불과 16분 만에 팔렸다\"…올해 중고차 시장 휩쓴 카니발",
+   "link": "https://www.fnnews.com/news/202612230946165026",
+   "t": "2026-12-23T09:48:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "현대",
+    "기아",
+    "제네시스",
+    "전기차"
+   ],
+   "cars": [
+    "카니발"
+   ],
+   "flags": [
+    "중고차 시세"
+   ],
+   "moto": false
+  },
+  {
+   "title": "SK렌터카, ‘세컨카 전용관’ 개설 생애주기별 맞춤형 서비스 확대",
+   "link": "https://vop.co.kr/A00001698242.html",
+   "t": "2026-12-23T09:48:00+09:00",
+   "by": "vop.co.kr",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "중국, 오토바이 와 차량 간 교통사고 과실 비율은?",
+   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746132&ref=A",
+   "t": "2026-12-23T09:48:00+09:00",
+   "by": "kbs.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "[CES 2027] 스트라드비젼, 앱티브와 레벨2+ 자율주행 기술 공개",
+   "link": "http://autotimes.co.kr/detail.php?number=690488&thread=27",
+   "t": "2026-12-23T09:46:00+09:00",
+   "by": "autotimes.co.kr",
+   "tags": [
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "기아 PV5, 글로벌 누적 판매 7만대 돌파…유럽 전기 밴 점유율 1위",
+   "link": "https://www.nocutnews.co.kr/news/6625925?utm_source=naver&utm_medium=article&utm_campaign=20261223094300",
+   "t": "2026-12-23T09:43:00+09:00",
+   "by": "nocutnews.co.kr",
+   "tags": [
+    "기아"
+   ],
+   "cars": [
+    "PV5"
+   ],
+   "flags": [
+    "판매 1위"
+   ],
+   "moto": false
+  },
+  {
+   "title": "‘車 넘어 바이크까지’⋯ 케이카, 중고 바이크 직거래 서비스 출시",
+   "link": "https://www.viva100.com/article/20261223500279",
+   "t": "2026-12-23T09:42:00+09:00",
+   "by": "viva100.com",
+   "tags": [
+    "신차",
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [
+    "출시",
+    "중고차 시세"
+   ],
+   "moto": true
+  },
+  {
+   "title": "SK렌터카, 생애주기별 맞춤형 장기렌터카 서비스 확대",
+   "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230841",
+   "t": "2026-12-23T09:42:00+09:00",
+   "by": "energy-news.co.kr",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"말 한마디로 차량 제어부터 일정 관리까지\"…LGU+, 車 AI 시장 공략",
+   "link": "https://www.fnnews.com/news/202612230931079472",
+   "t": "2026-12-23T09:40:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "신차",
+    "KGM·르노·GM"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "기아 PV5, 글로벌 누적 7만대 돌파…유럽 전기 밴 1위",
+   "link": "https://biz.sbs.co.kr/article_hub/20000354555?division=NAVER",
+   "t": "2026-12-23T09:40:00+09:00",
+   "by": "biz.sbs.co.kr",
+   "tags": [
+    "기아"
+   ],
+   "cars": [
+    "PV5"
+   ],
+   "flags": [
+    "판매 1위"
+   ],
+   "moto": false
+  },
+  {
+   "title": "기아 PV5, 글로벌 누적 판매 7만대 돌파…고객 인도 1년 4개월만",
+   "link": "https://www.news1.kr/industry/auto-industry/6395993",
+   "t": "2026-12-23T09:39:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "기아"
+   ],
+   "cars": [
+    "PV5"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "워싱데이, 현대자동차 오사카 팝업서 일본 첫선...현지 시장 진출 모색",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=332822",
+   "t": "2026-12-23T09:38:00+09:00",
+   "by": "thepublic.kr",
+   "tags": [
+    "현대"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG유플러스, 운전자 맞춤 차량용 AI 에이전트 '익시 드라이빙' 출시",
+   "link": "https://www.thebigdata.co.kr/view.php?ud=202612230924413050a47484cf8_23",
+   "t": "2026-12-23T09:36:00+09:00",
+   "by": "thebigdata.co.kr",
+   "tags": [
+    "신차",
+    "KGM·르노·GM"
+   ],
+   "cars": [],
+   "flags": [
+    "출시"
+   ],
+   "moto": false
+  },
+  {
+   "title": "오토바이 면허 받은 이란 여성, 히잡 쓰고 도로 주행",
+   "link": "https://biz.sbs.co.kr/article_hub/20000354565?division=NAVER",
+   "t": "2026-12-23T09:35:00+09:00",
+   "by": "biz.sbs.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "\"역시 다큐 명가 MBC\"…'아메리카 쇼크' 진정한 다큐 존재 의미 보여줬다",
+   "link": "http://enews.imbc.com/News/RetrieveNewsInfo/529046",
+   "t": "2026-12-23T09:35:00+09:00",
+   "by": "enews.imbc.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "SK렌터카, 생애주기별 장기렌터카 상품 확대…세컨카 전용관 신설",
+   "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318369",
+   "t": "2026-12-23T09:34:00+09:00",
+   "by": "straightnews.co.kr",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[글로벌 마켓 리포트 12월 23일]",
+   "link": "https://www.newspim.com/news/view/20261223000265",
+   "t": "2026-12-23T09:34:00+09:00",
+   "by": "newspim.com",
+   "tags": [
+    "리콜·결함"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "케이카, 개인 간 중고 바이크 직거래 서비스 출시",
+   "link": "https://www.yna.co.kr/view/AKR20261223042400003?input=1195m",
+   "t": "2026-12-23T09:32:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "신차",
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [
+    "출시",
+    "중고차 시세"
+   ],
+   "moto": true
+  },
+  {
+   "title": "전 좌석 목소리 구분·일정 브리핑…LGU+ 차량용 AI 렉스턴 첫 탑재",
+   "link": "https://view.asiae.co.kr/article/2026122309324432924",
+   "t": "2026-12-23T09:32:00+09:00",
+   "by": "view.asiae.co.kr",
+   "tags": [
+    "신차",
+    "KGM·르노·GM"
+   ],
+   "cars": [
+    "렉스턴"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "기아 PV5, 글로벌 판매 7만대 돌파…유럽 전기 밴 시장 1위",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=03004486645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-12-23T09:32:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "기아"
+   ],
+   "cars": [
+    "PV5"
+   ],
+   "flags": [
+    "판매 1위"
+   ],
+   "moto": false
+  },
+  {
+   "title": "출산하면 위약금 없이 더 큰 차로…SK렌터카, 맞춤형 상품 확대",
+   "link": "https://biz.heraldcorp.com/article/10978023?ref=naver",
+   "t": "2026-12-23T09:32:00+09:00",
+   "by": "biz.heraldcorp.com",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LGU+, 차량용 AI '익시 드라이빙' 출시 …렉스턴에 첫 탑재",
+   "link": "https://zdnet.co.kr/view/?no=20261223092638",
+   "t": "2026-12-23T09:30:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "신차",
+    "KGM·르노·GM"
+   ],
+   "cars": [
+    "렉스턴"
+   ],
+   "flags": [
+    "출시"
+   ],
+   "moto": false
+  },
+  {
+   "title": "한국자동차기자협회, '2026 자동차인' 시상…박민우·정대진 등 4명 수상",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517071",
+   "t": "2026-12-23T09:30:00+09:00",
+   "by": "pinpointnews.co.kr",
+   "tags": [
+    "신차",
+    "현대",
+    "KGM·르노·GM",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "기아 PV5 글로벌 누적 판매 7만 대 돌파 : 2026년 1~10월 5만5천 대 팔아",
+   "link": "https://www.huffingtonpost.kr/article/263175",
+   "t": "2026-12-23T09:30:00+09:00",
+   "by": "huffingtonpost.kr",
+   "tags": [
+    "기아"
+   ],
+   "cars": [
+    "PV5"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "SK렌터카, 장기렌터카 생애주기 맞춤 ‘세컨카 전용관’ 열어",
+   "link": "https://www.viva100.com/article/20261223500236",
+   "t": "2026-12-23T09:30:00+09:00",
+   "by": "viva100.com",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"어쩐지 많이 보이더라\".. 기아 PV5, 누적 판매 7만대 돌파",
+   "link": "https://www.mt.co.kr/industry/2026/12/23/2026122309233655960",
+   "t": "2026-12-23T09:29:00+09:00",
+   "by": "mt.co.kr",
+   "tags": [
+    "기아"
+   ],
+   "cars": [
+    "PV5"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG유플러스 차량용 AI 에이전트 '익시 드라이빙' 출시 , 내년 1월 신형 렉...",
+   "link": "https://www.huffingtonpost.kr/article/263174",
+   "t": "2026-12-23T09:26:00+09:00",
+   "by": "huffingtonpost.kr",
+   "tags": [
+    "신차"
+   ],
+   "cars": [],
+   "flags": [
+    "출시"
+   ],
+   "moto": false
+  },
+  {
+   "title": "다나와, 11월 작업복 매출 3% 증가…발열조끼 인기",
+   "link": "https://www.fntimes.com/html/view.php?ud=202612230923332075b5b890e35c_18",
+   "t": "2026-12-23T09:26:00+09:00",
+   "by": "fntimes.com",
+   "tags": [
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "유럽 준중형 전기 밴 3대 중 1대는 기아 PV5...누적 판매 7만대 넘어",
+   "link": "https://www.livebiz.today/news/articleView.html?idxno=207968",
+   "t": "2026-12-23T09:24:00+09:00",
+   "by": "livebiz.today",
+   "tags": [
+    "기아"
+   ],
+   "cars": [
+    "PV5"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "국토부, '2026년 주차장법령 민원 사례집' 발간",
+   "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113568",
+   "t": "2026-12-23T09:24:00+09:00",
+   "by": "aptn.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "The trial and error no one can do for us (KOR)",
+   "link": "https://www.koreajoongangdaily.com/bilingual-news/the-trial-and-error-no-one-can-do-for-us-kor/13036676",
+   "t": "2026-12-23T09:23:00+09:00",
+   "by": "koreajoongangdaily.com",
+   "tags": [
+    "리콜·결함"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LGU+, 차량용 AI 에이전트 '익시 드라이빙' 출시 ·장기고객 대상 '듄: 파...",
+   "link": "https://www.wsobi.com/news/articleView.html?idxno=400780",
+   "t": "2026-12-23T09:22:00+09:00",
+   "by": "wsobi.com",
+   "tags": [
+    "신차",
+    "KGM·르노·GM"
+   ],
+   "cars": [],
+   "flags": [
+    "출시"
+   ],
+   "moto": false
+  },
+  {
+   "title": "전기차 화재 우려에…경기도, 아파트 소방 자문 강화",
+   "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113549",
+   "t": "2026-12-23T09:22:00+09:00",
+   "by": "aptn.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG유플러스, 차량용 AI 에이전트 '익시 드라이빙' 출시",
+   "link": "http://www.newscape.co.kr/news/articleView.html?idxno=126715",
+   "t": "2026-12-23T09:18:00+09:00",
+   "by": "newscape.co.kr",
+   "tags": [
+    "신차",
+    "KGM·르노·GM"
+   ],
+   "cars": [],
+   "flags": [
+    "출시"
+   ],
+   "moto": false
+  },
+  {
+   "title": "기아 , 화물 작업 편의성 높인 PV5 하이루프 출시 …22일부터 계약",
+   "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324234",
+   "t": "2026-12-23T09:18:00+09:00",
+   "by": "klnews.co.kr",
+   "tags": [
+    "기아"
+   ],
+   "cars": [
+    "PV5"
+   ],
+   "flags": [
+    "출시"
+   ],
+   "moto": false
+  },
+  {
+   "title": "“유럽 동급 전기 밴 시장 1위”… 기아 PV5, 글로벌 누적판매 7만대 돌파",
+   "link": "https://www.mk.co.kr/article/12240977",
+   "t": "2026-12-23T09:18:00+09:00",
+   "by": "mk.co.kr",
+   "tags": [
+    "기아"
+   ],
+   "cars": [
+    "PV5"
+   ],
+   "flags": [
+    "판매 1위"
+   ],
+   "moto": false
+  },
+  {
+   "title": "하노이시, 내년부터 '저배출구역(LEZ)' 확대…화석연료 차량호출 이륜차 ...",
+   "link": "https://www.insidevina.com/news/articleView.html?idxno=44814",
+   "t": "2026-12-23T09:18:00+09:00",
+   "by": "insidevina.com",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "'네모난 차' 누가 타나 했는데 1등 찍었다…역대급 돌풍",
+   "link": "https://www.hankyung.com/article/202612236873g",
+   "t": "2026-12-23T09:17:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "신차",
+    "기아",
+    "전기차",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "유럽 중형 전기 밴 3대 중 1대가 'PV5'... 세계 시장서 돌풍 일으킨 기아",
+   "link": "https://www.insight.co.kr/news/587188",
+   "t": "2026-12-23T09:16:00+09:00",
+   "by": "insight.co.kr",
+   "tags": [
+    "기아"
+   ],
+   "cars": [
+    "PV5"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "기아 PV5, 유럽 전기 밴 판매 '1위'…글로벌 누적 7만 대 돌파",
+   "link": "http://www.newsdream.kr/news/articleView.html?idxno=125029",
+   "t": "2026-12-23T09:16:00+09:00",
+   "by": "newsdream.kr",
+   "tags": [
+    "기아"
+   ],
+   "cars": [
+    "PV5"
+   ],
+   "flags": [
+    "판매 1위"
+   ],
+   "moto": false
+  },
+  {
+   "title": "[철강탈탄소진단③] 한국 고로 끄면 누가 웃나…빈자리 채울 中·日 고로...",
+   "link": "http://www.snmnews.com/news/articleView.html?idxno=579106",
+   "t": "2026-12-23T09:16:00+09:00",
+   "by": "snmnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG유플러스, 차량용 AI비서 출시 …\"완성차 시장 공략\"",
+   "link": "https://news.bizwatch.co.kr/article/mobile/2026/12/23/0004",
+   "t": "2026-12-23T09:15:00+09:00",
+   "by": "bizwatch.co.kr",
+   "tags": [
+    "신차",
+    "KGM·르노·GM"
+   ],
+   "cars": [],
+   "flags": [
+    "출시"
+   ],
+   "moto": false
+  },
+  {
+   "title": "한-에콰도르 SECA 28일 발효…車·화장품 관세 장벽 낮아진다",
+   "link": "https://www.dailian.co.kr/news/view/1730877/?sc=Naver",
+   "t": "2026-12-23T09:15:00+09:00",
+   "by": "dailian.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[통신 풍향계] LG헬로비전 '마음나눔 더블기부'·밀리 '점자동화책 기증...",
+   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907769",
+   "t": "2026-12-23T09:14:00+09:00",
+   "by": "newsworks.co.kr",
+   "tags": [
+    "신차",
+    "KGM·르노·GM"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG유플, 차량용 AI 에이전트 ‘익시 드라이빙’ 출시 …신형 렉스턴 첫 탑...",
+   "link": "https://www.etoday.co.kr/news/view/2664354",
+   "t": "2026-12-23T09:14:00+09:00",
+   "by": "etoday.co.kr",
+   "tags": [
+    "신차",
+    "KGM·르노·GM"
+   ],
+   "cars": [
+    "렉스턴"
+   ],
+   "flags": [
+    "출시"
+   ],
+   "moto": false
+  },
   {
    "title": "\"휴머노이드와 로보택시의 만남\"…현대차그룹, 아틀라스·모셔널 티저 ...",
    "link": "https://view.asiae.co.kr/article/2026122309110387568",
@@ -15,13 +1431,31 @@
    "moto": false
   },
   {
+   "title": "LGU+, 차량용 AI 에이전트 출시 …신형 렉스턴에 첫 탑재",
+   "link": "https://www.newsis.com/view/NISX20261223_0003920488",
+   "t": "2026-12-23T09:11:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "신차",
+    "KGM·르노·GM",
+    "수입차"
+   ],
+   "cars": [
+    "렉스턴"
+   ],
+   "flags": [
+    "출시"
+   ],
+   "moto": false
+  },
+  {
    "title": "LGU+, 차량용 AI 에이전트 '익시 드라이빙' 출시 …신형 렉스턴에 탑재",
    "link": "https://www.etnews.com/20261223000058",
    "t": "2026-12-23T09:10:00+09:00",
    "by": "etnews.com",
    "tags": [
-    "신차",
-    "KGM·르노·GM"
+    "KGM·르노·GM",
+    "신차"
    ],
    "cars": [
     "렉스턴"
@@ -129,9 +1563,9 @@
    "t": "2026-12-23T09:09:00+09:00",
    "by": "fnnews.com",
    "tags": [
-    "현대",
     "기아",
-    "제네시스"
+    "제네시스",
+    "현대"
    ],
    "cars": [
     "아반떼"
@@ -163,8 +1597,8 @@
    "t": "2026-12-23T09:08:00+09:00",
    "by": "edaily.co.kr",
    "tags": [
-    "신차",
-    "KGM·르노·GM"
+    "KGM·르노·GM",
+    "신차"
    ],
    "cars": [
     "렉스턴"
@@ -180,8 +1614,8 @@
    "t": "2026-12-23T09:08:00+09:00",
    "by": "daily.hankooki.com",
    "tags": [
-    "신차",
-    "KGM·르노·GM"
+    "KGM·르노·GM",
+    "신차"
    ],
    "cars": [],
    "flags": [
@@ -195,8 +1629,8 @@
    "t": "2026-12-23T09:08:00+09:00",
    "by": "viva100.com",
    "tags": [
-    "신차",
     "KGM·르노·GM",
+    "신차",
     "업계 이슈"
    ],
    "cars": [],
@@ -293,8 +1727,8 @@
    "t": "2026-12-23T09:04:00+09:00",
    "by": "kpenews.com",
    "tags": [
-    "신차",
-    "KGM·르노·GM"
+    "KGM·르노·GM",
+    "신차"
    ],
    "cars": [],
    "flags": [
@@ -308,8 +1742,8 @@
    "t": "2026-12-23T09:04:00+09:00",
    "by": "thefairnews.co.kr",
    "tags": [
-    "신차",
-    "KGM·르노·GM"
+    "KGM·르노·GM",
+    "신차"
    ],
    "cars": [
     "렉스턴"
@@ -323,10 +1757,10 @@
    "t": "2026-12-23T09:04:00+09:00",
    "by": "newscape.co.kr",
    "tags": [
-    "현대",
     "기아",
     "전기차",
-    "판매·순위"
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -400,8 +1834,8 @@
    "t": "2026-12-23T09:02:00+09:00",
    "by": "news1.kr",
    "tags": [
-    "신차",
-    "KGM·르노·GM"
+    "KGM·르노·GM",
+    "신차"
    ],
    "cars": [],
    "flags": [],
@@ -465,8 +1899,8 @@
    "t": "2026-12-23T09:00:00+09:00",
    "by": "newsdream.kr",
    "tags": [
-    "신차",
-    "KGM·르노·GM"
+    "KGM·르노·GM",
+    "신차"
    ],
    "cars": [
     "렉스턴"
@@ -482,8 +1916,8 @@
    "t": "2026-12-23T09:00:00+09:00",
    "by": "cstimes.com",
    "tags": [
-    "신차",
-    "KGM·르노·GM"
+    "KGM·르노·GM",
+    "신차"
    ],
    "cars": [
     "렉스턴"
@@ -497,9 +1931,9 @@
    "t": "2026-12-23T09:00:00+09:00",
    "by": "dailian.co.kr",
    "tags": [
-    "신차",
     "KGM·르노·GM",
-    "수입차"
+    "수입차",
+    "신차"
    ],
    "cars": [
     "렉스턴"
@@ -541,8 +1975,8 @@
    "t": "2026-12-23T09:00:00+09:00",
    "by": "gpkorea.com",
    "tags": [
-    "오토바이",
-    "리콜·결함"
+    "리콜·결함",
+    "오토바이"
    ],
    "cars": [],
    "flags": [
@@ -616,10 +2050,10 @@
    "t": "2026-12-23T08:58:00+09:00",
    "by": "koreareport.co.kr",
    "tags": [
-    "신차",
-    "현대",
     "기아",
-    "업계 이슈"
+    "신차",
+    "업계 이슈",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -944,11 +2378,11 @@
    "t": "2026-12-23T08:38:00+09:00",
    "by": "srtimes.kr",
    "tags": [
-    "현대",
     "기아",
-    "전기차",
     "업계 이슈",
-    "판매·순위"
+    "전기차",
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -974,9 +2408,9 @@
    "t": "2026-12-23T08:36:00+09:00",
    "by": "bizwnews.com",
    "tags": [
-    "신차",
     "기아",
     "수입차",
+    "신차",
     "전기차"
    ],
    "cars": [],
@@ -989,9 +2423,9 @@
    "t": "2026-12-23T08:36:00+09:00",
    "by": "mk.co.kr",
    "tags": [
-    "현대",
+    "KGM·르노·GM",
     "기아",
-    "KGM·르노·GM"
+    "현대"
    ],
    "cars": [],
    "flags": [
@@ -1017,8 +2451,8 @@
    "t": "2026-12-23T08:36:00+09:00",
    "by": "gpkorea.com",
    "tags": [
-    "오토바이",
-    "리콜·결함"
+    "리콜·결함",
+    "오토바이"
    ],
    "cars": [
     "할리데이비슨"
@@ -1058,8 +2492,8 @@
    "t": "2026-12-23T08:32:00+09:00",
    "by": "tokenpost.kr",
    "tags": [
-    "업계 이슈",
-    "리콜·결함"
+    "리콜·결함",
+    "업계 이슈"
    ],
    "cars": [],
    "flags": [],

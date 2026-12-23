@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-23 09:10 (한국 시간)
+갱신: 2026-12-23 10:08 (한국 시간)
 ## 지금 뜨는 요리
 - **대파소고기덮밥** (알토란)
 - **고추장석쇠구이** (알토란)
@@ -8,8 +8,10 @@
 - **쪽파라면**
 - **재도전** (흑백요리사)
 - **파닭소스**
+- **제육볶음** (편스토랑)
 
 ## 최근 방송·유튜브 레시피 기사
+- '편스토랑' 차승원·김설현, 제육볶음 집밥 케미 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16307514
 - ‘미쉐린 스타만 2곳’ 강민철 셰프, ‘흑백 요리 사3’ 백수저 출격…“... (sportsseoul.com) https://www.sportsseoul.com/news/read/1658219?ref=naver
 - 흑백요리사3 백종원, 복귀 근황 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612220335
 - '흑백요리사3' 백종원 복귀 논쟁 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16307194

@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-23 09:10 (한국 시간)
+갱신: 2026-12-23 10:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 37곳)
-   - 세계유산 등재부터 11조 철도 망까지…서산시, 2026년 시정 성과 10선 https://www.g-enews.com/view.php?ud=20261223090229375920ae620e86_1
-   - 수원시, 오산~용인 고속도로 민자사업 심의 통과…수원~서울 30분 시대 ... http://www.beyondpost.co.kr/view.php?ud=2026122308554364104c878f8fa1_30
-   - 당진시, 송산303호선 농어촌 도로 개통 …주민 숙원 해결 https://cc.newdaily.co.kr/site/data/html/2026/12/23/2026122350011.html
-2. **부동산 호재** (언론사 20곳)
-   - [단독] 평택 고덕 신도시 7413가구 늘어난 구역…大路 계획은 그대로 https://www.viva100.com/article/20261223500007
-   - 강남구, 재건축 신속 추진 성과 인정…'대한민국 도시행정 대상' 수상 https://www.public25.com/news/articleView.html?idxno=60738
-   - 인천 내항 143년 만에 시민 품으로 …인천시, 23일 내항 1∙8부두 재개발 ... https://ic.newdaily.co.kr/site/data/html/2026/12/23/2026122350044.html
-3. **정책브리핑** (언론사 16곳)
+1. **도로·교통·철도 호재** (언론사 31곳)
+   - 충남 광역 교통사업 2건 정부계획 반영 https://www.daejonilbo.com/news/articleView.html?idxno=2322620
+   - 에코델타시티 산업·교통 인프라 확충…'반도아이비플래닛' 등 기업 업... https://www.newsway.co.kr/news/view?ud=2026122309254828359
+   - 오산~용인 고속도로 민간투자사업 심의 통과…2028년 착공 https://www.m-i.kr/news/articleView.html?idxno=2034429
+2. **부동산 호재** (언론사 23곳)
+   - 전남광주 서구, 재개발 건축물 342개 동 무사고 해체 https://www.sentv.co.kr/article/view/sentv202612230065
+   - 방학역 도심복합사업, 내년 하반기 착공 https://www.arunews.com/news/articleView.html?idxno=71132
+   - 수서 역세권 10만㎡ 오피스 매물로…대기업 사옥 수요 겨냥 https://www.hankyung.com/article/202612213248r
+3. **정책브리핑** (언론사 31곳)
+   - 한-에콰도르 SECA, 12.28일 발효 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795085&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=
    - [12.23.보도참고자료] 인공지능 기반 질병관리 청사진 마련 제3차 질병관리 인공지능 전환(AX) 위원회 개최 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795075&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=
    - [보도참고] 식약처, 정형용 이식용 뼈·치과용 골이식재 의료기기 심사 가이드라인 2종 마련 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795074&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=
-   - [보도참고] 식약처, 첨단 바이오 기술 발전에 발맞춰 규제 가이드라인 16종 공개 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795073&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 30곳)
-   - '삼전 부장급' 남편 연봉 얼마길래...'228만원' 트리 고른 이현이에 누리... https://economist.co.kr/article/view/ecn202612210013
-   - 양천구, '농식품 바우처' 지원금 25% 인상 …품목에 수산물 추가 https://www.jeonmae.co.kr/news/articleView.html?idxno=1325451
-   - 울산 동구, 2027년 생활 임금 1만 2,732원 고시…전년보다 494원 인상 https://www.gukjenews.com/news/articleView.html?idxno=3790519
-5. **반도체** (언론사 29곳)
-   - 코스피 반등 시험대…美 반도체 규제 우려 https://www.straightnews.co.kr/news/articleView.html?idxno=318362
-   - “내년 코스피 하단 높아질 것…반도체 업황이 변수”<신한투자證> https://www.news2day.co.kr/article/20261223500062
-   - [구리 시황] 미국 반도체 수출 규제에 1만2,000달러 붕괴…알루미늄도 ... https://kidd.co.kr/news/248584
-6. **1인당 GDP** (언론사 15곳)
-   - 내년 1인당 GDP 5만달러 가시권…연평균 환율 1388.7원 관건 https://www.news1.kr/economy/trend/6395900
-   - 한국 1인당 GDP 5만달러 눈앞… 환율 이 관건 http://www.hansbiz.co.kr/news/articleView.html?idxno=897475
-   - 日 1인당 GDP 한국 추월…英 격차 줄고 6위 추락 전망 https://www.g-enews.com/view.php?ud=202612230845263000e7e8286d56_1
-7. **코스피** (언론사 26곳)
-   - 코스피 , 0.53% 오른 5,200.64 개장…코스닥 0.19% 상승 출발 http://www.yonhapnewstv.co.kr/news/AKR20261223090800kKh
-   - 코스피 반등 시험대…美 반도체 규제 우려 https://www.straightnews.co.kr/news/articleView.html?idxno=318362
-   - [개장시황] 코스피 , 27.23포인트(+0.53%) 오른 5200.64 출발 https://www.lcnews.co.kr/news/articleView.html?idxno=213532
-8. **엔비디아** (언론사 14곳)
-   - [해외시황] 뉴욕증시, 반도체 수출통제·엔비디아 강등에 '하락'…나스... http://www.newsprime.co.kr/news/article.html?no=760395
-   - 뉴욕증시, 반도체통제법·엔비디아 강등에 하락 [굿모닝 마켓] https://biz.sbs.co.kr/article_hub/20000354535?division=NAVER
-   - [서학개미 레이더] 엔비디아 주가 4.6% 털렸다…비트코인은 8.5% 급등 http://coinreaders.com/280620
-9. **급락** (언론사 16곳)
-   - [속보]美 반도체주 급락에도 코스피 0.5% 상승 출발 https://www.edaily.co.kr/News/Read?newsId=02889686645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 뉴욕증시, 반도체주 급락에 일제히 하락 http://www.issuenbiz.com/news/articleView.html?idxno=82929
-   - [AI MY 증시전망] 코스피, 美 반도체주 급락에 약세 전망 https://www.newspim.com/news/view/20261223000077
-10. **양천구 농식품** (언론사 8곳)
-   - 양천구, '농식품 바우처' 지원금 25% 인상…품목에 수산물 추가 https://www.jeonmae.co.kr/news/articleView.html?idxno=1325451
-   - 양천구, 내년 농식품 바우처 지원 확대…수산물도 구매 가능 https://www.shinailbo.co.kr/news/articleView.html?idxno=5098342
-   - 양천구, 농식품 바우처 25% 인상··· 구매 품목도 확대 http://news.lghellovision.net/news/articleView.html?idxno=567110
+4. **월급·생활 속 경제** (언론사 21곳)
+   - 공공기관 내년 임금 3.9%↑…저임금기관 추가 인상·무기계약직 복지 확... https://www.nocutnews.co.kr/news/6625942?utm_source=naver&utm_medium=article&utm_campaign=20261223100900
+   - 지방 이전 공공기관에 ‘조기·원거리 이전 수당 ’도 지급 … 자녀 전입학... https://www.seoul.co.kr/news/economy/2026/12/23/20261223500035?wlog_tag3=naver
+   - 양천구, 농식품 바우처 지원금 25% 인상 http://www.sisafocus.co.kr/news/articleView.html?idxno=369390
+5. **코스피** (언론사 38곳)
+   - 외국인 13거래일 만에 ‘사자’ 전환… 코스피 2.45% 급등, 5300선 탈환 [투... https://biz.heraldcorp.com/article/10978105?ref=naver
+   - 코스피 , 美반도체 급락 딛고 2%대↑…5300선 탈환 https://www.newsian.co.kr/news/articleView.html?idxno=103707
+   - 코스피 , 외국인·기관 동반 매수에 2%대 상승…5300선 돌파 https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612230945122660540
+6. **공공기관** (언론사 21곳)
+   - [속보] 한국은행 세종으로…174개 공공기관 지방 이전 확정 https://www.nocutnews.co.kr/news/6625941?utm_source=naver&utm_medium=article&utm_campaign=20261223100800
+   - 파크골프 예약 돕고 공공기관 사칭 잡고…국민이 만든 AI 서비스 4325건 https://www.ajunews.com/view/20261223100235568
+   - 드디어 명단 나왔다…수도권 떠나 지방으로 옮기는 공공기관은 어디? https://www.wikitree.co.kr/articles/1185623
+7. **한은** (언론사 20곳)
+   - 정부 " 경제 수도 서울엔 금감원·산은 잔류⋯한은은 재경부·금융위 옆으... https://www.etoday.co.kr/news/view/2664422
+   - 한은 세종 가고 산은 남는다…공공기관 174곳 지방 이전(종합) https://www.news1.kr/realestate/general/6396147
+   - [Invest]한은은 세종으로, 3대 국책은행은 서울에…KIC·9대 공제회 전북... https://www.investchosun.com/site/data/html_dir/2026/12/23/2026122380045.html
+8. **소상공인 금융** (언론사 9곳)
+   - 카카오뱅크·케이뱅크, 청년 아이디어로 소상공인 금융 혁신 모색 https://daily.hankooki.com/news/articleView.html?idxno=1438318
+   - 카카오뱅크·케이뱅크, 소상공인 금융 아이디어 공모전 시상식 개최 https://www.pinpointnews.co.kr/news/articleView.html?idxno=517086
+   - 케이뱅크·카카오뱅크, 소상공인 금융 아이디어 공모전 개최 http://www.sisafocus.co.kr/news/articleView.html?idxno=369386
+9. **KB국민은행 청년** (언론사 8곳)
+   - KB국민은행, 청년 전용 서민금융 대출 선…최대 500만원 지원 https://www.pointdaily.co.kr/news/articleView.html?idxno=331039
+   - KB국민은행, 청년 전용 서민금융 상품 '새희망홀씨Ⅱ' 출시 https://www.redian.org/news/articleView.html?idxno=257887
+   - KB국민은행, 청년 전용 서민금융 'KB 청년 새희망홀씨Ⅱ' 출시 https://www.newspost.kr/news/articleView.html?idxno=228761
+10. **10대 성과** (언론사 8곳)
+   - 서산시, 2026년 10대 성과 발표…세계자연유산 등재· 철도 시대 기반 마련 https://www.thefairnews.co.kr/news/articleView.html?idxno=98611
+   - 서산시, 2026년 시정 빛낸 10대 성과 선정… 철도 ·관광·교통복지 도약 https://www.m-i.kr/news/articleView.html?idxno=2034417
+   - 서산시, 올해 '10대 성과' https://www.shinailbo.co.kr/news/articleView.html?idxno=5098398
 
 ## 신청 마감 임박
 - 통합 신청 서 연내 제출해야 하는데…충남대 통합 재심의는 내년? (마감 2026-12-31) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745996&ref=A
@@ -52,33 +52,33 @@
 - 전북교육청, 교육급여 바우처 방문 신청 운영 (마감 2027-02-26) https://news.skbroadband.com/news/articleView.html?idxno=246514
 
 ## 최근 24시간 소식
-- 토스인사이트 "금융 중개 플랫폼, 자체 AI 에이전트 구축해야" (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=573024
-- 고려아연 6%대 강세…귀금속주, 원자재 시세와 따로 움직인다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517054
-- [단독] 평택 고덕 신도시 7413가구 늘어난 구역…大路 계획은 그대로 (viva100.com) https://www.viva100.com/article/20261223500007
-- 한화생명, 국군 장병 금융역량 강화 지원 (kfenews.co.kr) https://www.kfenews.co.kr/news/articleView.html?idxno=670546
-- [아듀2026!/유통①]홈플러스 추락에 '3강 체제 균열'…기로에 선 대형마... (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=121938
-- 증평군, 적극행정 공무원 무죄 확정 때 소송비 최대 2000만원 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=332800
-- [2027 경제 정책 ] 정책 금융 678조원으로 늘린다…국민성장펀드 승인액 40... (inthenews.co.kr) https://www.inthenews.co.kr/news/article.html?no=96282
-- 서민금융 재원에 ‘한은 발권력’ 동원 검토…통화정책 엇박자 우려 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612230034
-- [LCR의 덫-①] 은행채 260조 '만기 폭탄'…빚 늘리는 은행권 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450952
-- [LCR의 덫-②] '10년 고정 금리 '로는 해결 어려워…'부내 유동화' 주목 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450953
-- 코스피 , 0.53% 오른 5,200.64 개장…코스닥 0.19% 상승 출발 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261223090800kKh
-- 키움증권, 퇴직연금 전용 ELS 첫 출시…투자상품 다변화 (srtimes.kr) http://www.srtimes.kr/news/articleView.html?idxno=221126
-- 코스피 반등 시험대…美 반도체 규제 우려 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=318362
-- [개장시황] 코스피 , 27.23포인트(+0.53%) 오른 5200.64 출발 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213532
-- 코스피 , 0.53% 오른 5200선 출발 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612230045
-- “내년 코스피 하단 높아질 것…반도체 업황이 변수”<신한투자證> (news2day.co.kr) https://www.news2day.co.kr/article/20261223500062
-- 세계유산 등재부터 11조 철도 망까지…서산시, 2026년 시정 성과 10선 (g-enews.com) https://www.g-enews.com/view.php?ud=20261223090229375920ae620e86_1
-- '삼전 부장급' 남편 연봉 얼마길래...'228만원' 트리 고른 이현이에 누리... (economist.co.kr) https://economist.co.kr/article/view/ecn202612210013
-- [2026 K-산업 결산 ② 정유·석화] 꺾인 수출, 5.6조 청구서…'최고가·담... (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103700
-- 유로화 올해 9% 하락…2015년 이후 최대 낙폭 전망 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612230038
-- [속보] 코스피 , 0.53% 오른 5200.64 출발 (mtn.co.kr) https://news.mtn.co.kr/article/2026122309043554897
-- [속보] 코스피 , 27.23p(0.53%) 상승한 5200.64 출발 (ajunews.com) https://www.ajunews.com/view/20261223090338336
-- [속보] 코스피 , 27.23포인트 오른 5200.64 출발 (todaykorea.co.kr) https://www.todaykorea.co.kr/news/articleView.html?idxno=410834
-- 코스피 5200.64 출발…장 초반 시총 톱5 상승률 1위 주인공은? (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185611
-- 수원시, 오산~용인 고속도로 민자사업 심의 통과…수원~서울 30분 시대 ... (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=2026122308554364104c878f8fa1_30
-- 1등 원전의 안락사 [손현덕칼럼] (mk.co.kr) https://www.mk.co.kr/article/12240955
-- AI 사이버 공격, 美 30여 개 주 확산, 캔자스주 결국 '비상사태' 선포 (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111436
-- 미국 기술주 하락에도… 코스피 ·코스닥 강보합 출발 (dailian.co.kr) https://www.dailian.co.kr/news/view/1730866/?sc=Naver
-- 코스피 , 장초반 1.23% 상승한 5236.99…코스닥 0.34%↓(2보) (news1.kr) https://www.news1.kr/finance/market-exr/6395984
-- 코스피 , 개장초 1%대 상승 출발…코스닥은 약보합세 (yna.co.kr) https://www.yna.co.kr/view/AKR20261223035300008?input=1195m
+- 한-에콰도르 SECA, 12.28일 발효 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795085&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=
+- [톺아보기]지지율 하락에도 여전한 李마이웨이 행보 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=332835
+- 경기도, 2027년도 본예산 42조2562억원 확정…재정난에도 민생사업 우선 (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=449092
+- [뉴욕 증시] 美 반도체 수출규제·엔비디아 신용등급 강등에 하락...반도... (hanyangeconomy.com) https://www.hanyangeconomy.com/news/articleView.html?idxno=80288
+- [속보] 한국은행 세종으로…174개 공공기관 지방 이전 확정 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6625941?utm_source=naver&utm_medium=article&utm_campaign=20261223100800
+- 홍지선 국토장관 “한국은행 등 174개 기관 지방 이전⋯내년 하반기 착... (etoday.co.kr) https://www.etoday.co.kr/news/view/2664418
+- 1호선 사고 복구에도 출근길 지연…지연증명서 발급법 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16307501
+- 부천시, 민간 건축 전문가 손잡고 도시경관·공공건축 품격 높인다 (eroun.net) https://www.eroun.net/news/articleView.html?idxno=100166
+- 공주시, 시민이 뽑은 올해의 10대 뉴스…'축제도시 도약' 1위 (cc.newdaily.co.kr) https://cc.newdaily.co.kr/site/data/html/2026/12/23/2026122350086.html
+- 정부 " 경제 수도 서울엔 금감원·산은 잔류⋯한은은 재경부·금융위 옆으... (etoday.co.kr) https://www.etoday.co.kr/news/view/2664422
+- 경인선 지하화 막바지…인천시, 지상부 개발 구상 '잰걸음' (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=398481
+- 파크골프 예약 돕고 공공기관 사칭 잡고…국민이 만든 AI 서비스 4325건 (ajunews.com) https://www.ajunews.com/view/20261223100235568
+- 드디어 명단 나왔다…수도권 떠나 지방으로 옮기는 공공기관은 어디? (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185623
+- 유로화, 11년 만에 최대 낙폭...프랑스발 재정 불안에 내년 1달러선 붕괴... (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=332840
+- 트럼프 “그린란드·베네수엘라 얻었다”…NYT 외교 혹평에 정면 반박 (g-enews.com) https://www.g-enews.com/view.php?ud=20261223095851705820ae620e86_1
+- 기업 사회공헌, CSR 아닌 총무·인사 부서 주관 최다 (futurechosun.com) https://futurechosun.com/?p=170515
+- 키움증권, 퇴직연금 전용 ELS 시장 가세…NH증권과 경쟁 체제 돌입 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065572202938963
+- 미래에셋운용, LLM ETF 한 달 32% 수익…앤트로픽이 견인 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=573063
+- 한국은행은 세종, 농협·공제회는 전북으로, 공공기관 174곳 지방 이전에... (huffingtonpost.kr) https://www.huffingtonpost.kr/article/263178
+- 조기 이전하면 월 최대 50만원…공공기관 이전 종사자 지원 확대 (news1.kr) https://www.news1.kr/realestate/general/6396172
+- 10대 건설사, 올해 도시정비 수주 69조 돌파…전년比 42% 증가 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122309551546952aa6f4cdad_1
+- KIST 품는 대전…국가 R&D 중추로 도약 (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2322630
+- 퇴직 급여 사외적립 단계적 의무화…노동부, 퇴직 급여 법 전부개정안 입법... (biz.chosun.com) https://biz.chosun.com/topics/topics_social/2026/12/23/UQKQQDC6Y5BSXBOEDPW6EE6RAU/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- 금호건설, 청주 아동·어르신 겨울나기 지원…크리스마스 앞두고 온정의... (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574937215631
+- 삼성물산 패션, 내년 시장 키워드 '선택적 성장·목적 소비' (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5098436
+- K팝 넘어 농구·e스포츠·드라마까지..다채로운 '팬덤' 이야기 ‘호평’... (osen.co.kr) http://www.osen.co.kr/article/G1112926441
+- 외국인 가족도 가족관계증명서 인터넷 무료 발급 가능해졌다 (newsis.com) https://www.newsis.com/view/NISX20261223_0003920687
+- 한은 세종 가고 산은 남는다…공공기관 174곳 지방 이전(종합) (news1.kr) https://www.news1.kr/realestate/general/6396147
+- 대교협·전문대교협 세종으로…교직원공제회는 전북 이전 (news1.kr) https://www.news1.kr/society/education/6396179
+- 충남 광역 교통사업 2건 정부계획 반영 (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2322620

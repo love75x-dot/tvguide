@@ -1,55 +1,55 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-23 09:10 (한국 시간)
+갱신: 2026-12-23 10:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 에일리·최시훈, 이혼 배경…"더는 사랑하지 않아, 이혼 과정 놀랍도록... (기사 18건) https://news.nate.com/view/20261222n33737
 - '결혼 18년 차' 타블로, ♥강혜정과 각방 고백…"꽤 오래됐다, 난 괜찮... (기사 1건) https://news.nate.com/view/20261222n35679
 - 55살 이혜영, 생일 선물이 이상민의 "미안합니다"…속 뒤집고 '마이웨... (기사 1건) https://news.nate.com/view/20261222n35622
-- '4월 결혼' 솔비, ♥이규한 프러포즈에 침묵…"아직 대답 못했다"[동상... (기사 4건) https://news.nate.com/view/20261222n36639
 - "다 제 짝이 있구나" 송혜교, 이혼 7년만 결혼식에서 '눈물'…'덜덜' 떨기... (기사 1건) https://news.nate.com/view/20261222n23047
-- '김구라 아들' 그리, 팬 소통 앱에 단 5명…"팬 없어, SNS도 900명이라 ... (기사 1건) https://news.nate.com/view/20261222n36545
 - 허경환, 깜짝 결혼 후폭풍…"'미우새'는 연기였어?" 1달 전 母발언까지 도... (기사 4건) https://news.nate.com/view/20261222n29174
-- 유진박, 제천 떡갈비집에서 지내는 근황…27만원짜리 바이올린 연주 (또모) (기사 1건) https://news.nate.com/view/20261222n21777
 - 윤정수♥원진서, 파산 직전 만났었다…"좋은 사람인 건 알았는데" (황보라 ... (기사 2건) https://news.nate.com/view/20261222n35110
 - [ST포토] 수지-이진욱, '아직도 어색해' (기사 1건) https://news.nate.com/view/20261222n27412
 - 송선미, 사별 후 10년 홀로 키운 딸 "재혼황후 이세영 좋아해" 뭉클한 근황... (기사 1건) https://news.nate.com/view/20261222n33324
-- 유연석, '46세' 장나라 동안 외모에 깜짝…"저보다 3살 누나" (틈만나면) (기사 2건) https://news.nate.com/view/20261222n35784
-- '48kg까지 뺀' 54세 고소영, 깡마른 수영복 자태…"이렇게 나가도 되나" (기사 1건) https://news.nate.com/view/20261222n33409
-- 김지민, 수많은 男중 ♥김준호 선택한 이유…"코로나 때 선택지 적었다" ('... (기사 3건) https://news.nate.com/view/20261222n35442
-- "유흥업소 중독 남편, 연애 시절 양다리→폰에 女 나체 사진"(이호선 상담... (기사 2건) https://news.nate.com/view/20261222n35259
-- 넷플 제대로 일냈다…韓 1위 찍고 글로벌 톱10까지→송혜교·공유 앞세운 7... (기사 1건) https://news.nate.com/view/20261222n22133
+- [단독] 뉴진스 민지, 연기 활동은 탈하이브? 배우 소속사와 연기 도전 (기사 2건) https://news.nate.com/view/20261222n32936
 - 쌈디, 초2 조카 채채 위해 결심했다…"19금 가사, 이번 앨범까지만" (기사 1건) https://news.nate.com/view/20261222n17948
 - '차경은♥' 이유진, 초호화 결혼식 전부 공개…협찬 알아봤다더니→스케일... (기사 9건) https://news.nate.com/view/20261222n31925
-- '임신' 박은영, 하루에 몇 끼를 먹는 거야…입덧 제로 근황(밥은영) (기사 1건) https://news.nate.com/view/20261222n36201
 - '122억대 매출 재벌 2세' 인교진, 초대형 명품백 눈길…♥소이현과 연말 데... (기사 1건) https://news.nate.com/view/20261222n36260
+- 제니, 억지 뱃살 논란…다른 각도에서 보니 달랐다 [MD이슈] (기사 1건) https://news.nate.com/view/20261222n32060
+- 김혜수 희생도 안 통했나…조우진, 대통령 후보됐다 "충격" ('두번째 시그... (기사 2건) https://news.nate.com/view/20261222n36725
+- '61세' 오은영, 무려 19kg 감량…몰라보게 달라진 모습에 김성은도 '깜짝... (기사 3건) https://news.nate.com/view/20261222n13707
+- 쇄골에 물 담기겠다…'조재현 딸' 조혜정, 살 쏙 빠진 근황 (기사 1건) https://news.nate.com/view/20261223n00521
+- 유재석이 무서운 이유…아침엔 시상식·오후엔 지예은 결혼식, 그 와... (기사 1건) https://news.nate.com/view/20261223n01865
+- 에픽하이, 독립 후 수익률 95%…투컷 "전 소속사에선 돈 밝힌다고 욕 먹어... (기사 1건) https://news.nate.com/view/20261223n00289
+- '헨리♥' 백진희, 1월 결혼 앞두고 면사포 썼다…"잘 살게" 울컥한 예... (기사 2건) https://news.nate.com/view/20261223n00847
+- '이병헌♥' 이민정, 여배우 체면 내려놨다…떨어진 곱창도 집어먹는 털털함 (기사 1건) https://news.nate.com/view/20261223n02363
 
 ## 최근 연예 기사
-- 핑클, 완전체 예능 '핑클컴퍼니' 출격 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QT2lsNFVnRWh6Q20zWW9pYmpXQVdhamJPa2tRdWVYdlZsR3AwQmwtbFpKbUdmU0RpOWtSeW12a3lYQTZyYWpvdUI3cmlLbzNUaEEyc1pncHlsMjN1RG8wVm54dDM?oc=5
-- [공식] 핑클, 22년 만 완전체 예능 `핑클컴퍼니` 론칭…1월 15일 편성 확정 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9STmZ5Y0JNd19JSXJmNE00bjN4N2ttcF81VkZLMVY3dmtfSXJEOE40dkpDd016YzdCUW50NDg2NGdHZXZjWDNRQ1d5TlZ5YWYxWVdGdkgyekZiZmNVaXNrcnJnQjFUdw?oc=5
-- 2049 전 회차 동시간대 1위→누적 5.6억 뷰…새 멤버 합류하며 시즌2로 돌아온 韓 예능 ('구기동 프렌즈2') (mhnse.com) https://news.google.com/rss/articles/CBMiY0FVX3lxTFBobGVtdEJlOE00dndpcVpkQXJvRWdjMGotT1poZ1QyRW9hU1U0RGpVcmtyQndVcUx4cmRnckRwOFpKSmRYVGlhcDFqenE0WHhjc2dzQmxUcEY4X3Z3ZDNXWjkzSQ?oc=5
-- '35세' 나다, 비연예인 연하♥와 결혼 깜짝 발표…"인생은 예상대로 안 흘러가" (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE5KY0Y5X3lUenBHaDhsZVBSTUdQLTNpTksyTVJiUkp0QmpCV1FNeEk4Q29MZUZVVGVldGFMVklXRmtmU0F0TU44cy1tV2c4d3N2SUkteUdRNjkxMTBETjVFTE1XTkpRMFdFOVJIcFMydFU?oc=5
-- 귀 빨개진 허경환...한 달 전 '결혼·임신' 들켰다? 무속인 예언 '소름' (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBMc0lrMUQtVnNiTTFxZlo0SkFVN0t3WndQN2duVkd5b0JQNVVLVTlLeWRLYlhlcEQ2QXUycmpwblBWN1d4RTY4WTF4VHlUUFBtb0dYU2YxNnZ0bFJjM1FiUW0xbExkQ3lvT0xGOFVfYy0zVlnSAXhBVV95cUxPR0F3Ull3em1yWFFKNHpmbVJsYjF3VVBWaW1qNTZKVExnUjdjSzZpWlBLQXFDZXhMcG9CTzdHRk5OS1FYQmlkaFZvVWJDUGZTMTd5WlRkUVM4V1JvYkJnRUFEUzlpY3kzZjZpM2VnN1RtV1pRNXBPR3k?oc=5
-- [단독]김선호, 도박판으로… 드라마 `도박사들` 주인공 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fdWF3UEk0S2tjaG9XRkRaLUxUNFpEVUxNbU5vU1dzQ2ExSlUza0pZQmpfQnFlOW9CUFB2V0swOXppZnpDamNpQm5WZ2UtUm9rbEthT25tRkV2djhZekdqSk1CYXNWZw?oc=5
-- 배우 정유미, 약지 반지로 강타와의 결혼설 또 스멀스멀 (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTE5oaTZnSmk0emhmMkpzXzZBdzVPMDA4NUtYWE5kVEs0OFR2WjBOODFNcW1aN2w4eW9OWmlicC1NRk1OQWZDNUtCNDBubTVmUXJCT2p2TF81MV9SQWJtR05NU1FVSWtJZjFTMzdPMFF3?oc=5
-- 차강윤, 범죄 스릴러까지 접수…‘대리수능’ 통해 주연 배우 도약 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pM0k4dWdma0NwREs5bXpIUjJ5Ym8ycTZESlFmVlpub1JIZHNpWHA4MzNJOTBkN1EzX0RlUC05YUVrcGt0ZExOQWxaaVdZN3pJcnYxa3ctRVhXYU1jeldYZ19zU2dyQQ?oc=5
-- 허경환 결혼 발표 후…"또 가짜 예능?" 일부 시청자가 불편한 이유 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE53a19fczdETXhldHk1eFJ1Z3NKTFRFanZRTW9KallWSmYwY25qMDNZRE9KX0Z3c2ljLVJBZlVoV0FVdjFaWXZxbWh4RlRRSkhlQjQ0Z0ZsbktmWU1WQ2laUXNvNDZBNC1kcXZpWGJERnkzR0HSAXhBVV95cUxQSkhsREl0aF9xOUU5SnFXakl6Mkw0VkZJcllwWlBnM1pOVXA5R1QyZDA1RUJ4dFExVXl1Rkt1M2M5UVZRT2U2bEdBY2JnVmhHTFpfbng2Z2FJOVlqREVLZ3AzSnlZUEdWdWRnMENWbUlUR0kxanJLU3M?oc=5
-- 10년간의 비리 소탕한 이민기…'크래시2' 4.0% 종영 (연합뉴스) https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2dzR2V2dCVUhYQ2ZkVTdZUUJ0WHFlOFZVUVc5ZVNvYXJ4N3FrLXBTSVlmcVNBZUVHRHFrQzdpV3dKQUc0cXp6OUNVWHUtdko5U2x1S1A5dUc0ajDSAWBBVV95cUxNbk5zSjU3QkRDZjJ3M2lmM0hsYmFwTXl1UjU3bU9GdDVoSHlUMkkxNmZzVlZpLXh4SDRnaGFGMGgtRlhieV9kVUcxWDJSTWNLNm5fbjJEbWQ1ekNWSjVSOGI?oc=5
-- 곽선영, ‘크래시 2’ 종영 소감… “좋은 작품으로 기억되길 진심으로 바라” (‘크래시 2’) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE84Zi00WW1uM09USjZEVGFhQmZyZ1ZPclRBUVJIRlB1NHRSVTlBOEFDWW9yUUVLTzZDQ1lYSk82amtxZG8wTGFjT0xDbmNVY3ZNZmhvbEZuVGJtUUVzdmpTTmxNdw?oc=5
-- ‘두번째 시그널’ 김혜수, 임화영 사망 진실 추적…죄책감과 집념 사이 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwelVRa0htMHdLSEpDYkUzTTVYN3p4bzR6aVhsTnhMV2xvTnREb3NINFJHUl8xZ2p4SnZ0R3VlSUZ0V2Fua2hxSHQ4a0R2N1NvcGlOZEp4MWd5N2YyUFliSDBJRi13QQ?oc=5
-- 백진희, 예비신랑 헨리 누구 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5Ic2ZGaDJ5NHhrNVl0UUlUWDVtWU5jMUlGRXh0SURheGVFUnRQMmt2bTh6Rll1T2ZRTXVsajdSMldhUzBzVUhmb2owMzNERy1LT096eVdFaUZhWXZEcktTbFRSQ1JoTzNWTDZtV3lJOTU5Zw?oc=5
-- 투어스, ‘연애의 조건’ 커버 영상 천만뷰…숏폼 챌린지 확산 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE44Y3NYR3BpSmQtZWhXa3ZLWl9aczJLbkhBS2VtVzJ0LW1OQVFFVW83dkU2TGJTMEVjVmd5QWJTZ1M5WmtoZFlYV19VYjV5d2NwLVRhM2tIYUpDNmQ5Nmp3aU1mcVJiQQ?oc=5
-- 정경호, 조기 갱년기 앵커 변신…전여빈과 로맨스 (혹하는 로맨스) (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE9peXh6RlM0X05UYWlNWHN0VGpET2tBUmFtckdIMkh1MkdoQ3I0QWF3S0NkOF9iWUJnNkJQYjcxM3ZPQXVPMmlZbEUtYXR1SmdIUnZEZ2E0NzI0bTkwNVV3Y1dPSkZMMDN2dlZZODZB?oc=5
-- ‘풀하우스’ 표민수 감독 참여…원콘텐츠·카이버스 맞손, 신작 라인업 공개 (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mV1VzSWJoVTIzSnhjV2FqZURNOGc5UGFCUTVWWjBNeV96NVJndzFadFg2TTdPbkllUTJ3b001ZkQwcFVCUlVvc3dXS2hqUElIRjFtN1ZfaDUzam4zRUJ5bGhB?oc=5
-- 이지혜 딸 연예대상 무대 취소..."특혜 논란에 딸 이용한 셈 돼" (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTFB4UWg1VnhwbzIycUxtZnU1eFlfOWRLMVo3eHZScVlVQzA5TTZSMG5mbGxWbTRiMjBSS2lacjVWYThwMF80ZTBNQXU5MFFBb0NDR21HdHp6RG5FeXViUmhEY2FqVEVxQTlnbThGMkZYUQ?oc=5
-- 송해나, 2살 연상 '골때녀' 감독과 열애 의심받았다…동반 지각에 "둘 다 머리 젖어" (짠한형) (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9EVk9xVWFCamtteW1oM0hKNXZCSFNrQ3lTVGtoSmdlQ2tqVWVsVEVTdEdzUzNEOERrNmRXZDNsUFZKNWhQZkxNa2JPX2NsbGJ4U3o0LQ?oc=5
-- 루시 최상엽, ‘우쥬레코드’ 크리스마스 특집서 라이브 무대 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XTjhyWHpwNTM1T3VPYnB6dDk1alRZVnRoaXdtdFRUYWFoOWlvOHBpTGJDazN3SVVkeTRaZ0c3ZFV2aXcyb2tyVUk2QkRCdmIwRno3WVlqUkhFekRjZW1TM012bjN0Zw?oc=5
-- 채시라, 58세 맞아? 핑크 힐 포인트로 세월 비껴간 각선미 (픽콘) https://news.google.com/rss/articles/CBMiekFVX3lxTFBoNDZnVEktRWJmRXpJZGJFLTlicEc3MkE3RTBmSmRYTTdOOURLOExueXhRekRIblE0NGJkWm5YbVY5NmlmbHc2WmNiVEFmT3dfRGtHZnpHNjNmbGlMUE9HTUZvc0ZVT0d0OFByREdiZjBrOHJKcC1YTmpB?oc=5
-- '라스' 최홍만, 성대모사 1인자로 고우림 지목…딘딘에겐 경고 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fSmJ0cUZaMFdQOXpySE1Hc1hhY3BtcFVrd2VwSGR3N0NUNzJqUFF4a1FZWnVaSS1IVWFTZFRNa2VUeXhTaGhaSWhrS0J0ZXVLak9TbEtHa0NLTTlyOFJzUHI0OE9CQQ?oc=5
-- SBS드라마 '피라밋'.. 윤계상-최대훈-강한나-추자현 캐스팅 (KBS연예) https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2cEpnM0JSU19rMk9MZkh3bWJ0cEVkNTBoYTJ3cnlnNzJOVFNLcW41UjM2T0x5RkZoZy1fNW1xTHVrbmc2MmZEc3IwVy1CSkplak9rTWRPR3NMdGxlMkE?oc=5
-- 두번째 시그널 조진웅 사망…몇부작? (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sZTVYVThqRG5TWlI3b293LTJRdWhHN3JBUV95RzAwRVo4Q1I4bVJSRk5vM2J6RzdDUk10RlczSUphVUdPNGtQUi1DcFJBVnMwbEJnR2RVWExUVmNPU2h0ZlZSalA?oc=5
-- 아일릿, 'Pop' 홀리데이 버전 스페셜 필름 공개…모카 합류 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE81bTV4bzA5LWlOME0tSGgzUVVzMkM4eGlCLUpSUUQ2azhLYTJ2SVdYak43T2VSNm14UnRnZ3doZXc2bTlpeWhQdFJITGFWQXBBMkdCaWRvanJVYUdZZXloWnhNMTM5dw?oc=5
-- 스트레이 키즈 한, 에스콰이어 표지 장식…음악과 패션 이야기 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE03aURkWWI3S2NtVVVTZ1REQ2Fja1lMUUtrZmxKSktNdE9IWDU1YVVFTXJwRWVPNjh2aWxxNmpmUm5fa2JHRUZydnpGcFl5dS0zZ0VmazduLWx6Ym50Sk9vWmpnZnREZw?oc=5
-- 씨엔블루, ‘라스트 크리스마스’ 밴드 라이브 커버 영상 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jS2Vwelp0SEJOeXJETzVzcmdOVHY5aGNYcUxHMGhCc0F1V01YekJyRFluc0MxM21hdFF2Tno4eEZVNi05UVNUZlRaQ2ZRcklZQzBxcklacHNsaXp4eDFFSVJOMmxKdw?oc=5
-- 수지·김선호 ‘현혹’, 1935년 경성 완벽 구현…프로덕션 스틸 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ONGpuM0J2eG9vdGJxcWZGMHlnQkwzOVFFb0dBQXFuQVBhR1dvc0VIV3pMdkR0cjAxMWZjRERzRFNPaGt4VXJJUEkzZHlXQzFHWVJ0MEhMcnU1MlBOZVVJamduT2sydw?oc=5
-- 스트레이 키즈 리노, 첫 솔로 앨범 'KNOW' 발매…한가인 '깜짝 출연' (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lNUxLejZ1UktETDV2QWlZRkZucjFheWNJQlVUalVQUkUtRDNFNk9oZEstZ25ZX2dCeDYzTUpjbzhIUFp0WXpzSXdvQUV2ck1LcGViODNuZk5mMHZjaENubHB4ZlJ4Zw?oc=5
-- 이지혜, 8세 딸 '연예대상' 무대 출연 취소 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE16UVlYazJabHZJbVBHc2RneW1PdW12UU9ZeklaaHo1czJURWJhUEw5M3BnaTJlWWZNNGhLUnhaQVpBUnpqM184TXVJYw?oc=5
-- "코로나 때 남자 선택지 적었다"…김지민, 김준호와 결혼한 뼈 때리는 이유 `폭탄` 고백 [옥문아] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IQzJPZmowN3RtNUtJVmM5UUlRNE1xb2luaFFGb1pGSllhblVkV3p1cUhtM1pJR1Jnem9NdTcyZWdRX0QzcGhWTHYxYmpKVXJOZ1hBWDhndEdHd01IREdULXBCbWpDQQ?oc=5
+- 핑클, 22년 만에 다시 뭉쳤다…‘핑클컴퍼니’ 1월 15일 첫 방송 (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE1mOENUYzl6Rk93YjNGb3RwVkhDa0Q3dDVIeUhrdEFhR044dGFUTzV0Xy1sYi1WYU92RW9qOHZoYy1BeGxnbEJPUlVHeHc0N2p5c21OWm1uWXIzdGRVRTA4UWpOamtQVHpVS21wUzhR?oc=5
+- [TF초점] 흥행작 부재…난감한 'KBS 연기대상' (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfblFxaTRGTG5JZnZWQkg1V3hSRUFKMUk3N2QxbllPSU9rQ3dORHRKY0tWZ1dfeUJseEtlX2NxRWVKd1NEcUMzM3JvcmdQZmJjM0hXMklRNWFQalp20gFXQVVfeXFMTllsQktyTGV2UlRfb3R0YktJOXljR3J5UHgxUTczcmlYSDNDX3RnN3NEeWZyMEdIa1J2S1BaNHNZRWhveWZyWDM0aGU1UlA2R0tSZ1MwUjVB?oc=5
+- 이효리·옥주현·이진·성유리 다시 뭉쳤다…‘핑클컴퍼니’ 내년 1월 15일 첫 방송 (동아일보) https://news.google.com/rss/articles/CBMifkFVX3lxTE1BSG55eGs2SF8wcjFiVXVraVVGVkNPTXV5UUhtTl9iMXJQdm9adXM4clJvcEhjTElUN25xZVJLRHRBTGYtQnVmSmtCTzV2S1kzajNMQmNCZHhQdEc1R01GUkdwMGtEdUd0VXZGbk1YOXJZUGxtSEc3d29FcVljUdIBZkFVX3lxTE5tc1ZfenRIYVh1NlZhM0oyYkVrS0NPT1JuTGtpV0k0ZzdObU5WRGx2cDVFMlNLYVA4eHBYckdfU2E1Wk4zOFdWSzFZQVlnWGZaaUZCZmNCQUJEV0xoNWtQVUlhTmIzUQ?oc=5
+- 나다, 비연예인 연인과 결혼 발표 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zWURGRDlhSFFQMXpzYTZPME5zdGg4VEQ3RjV3S29UUXUzdHBMLTd4UExfZ2tETWJmT2twYjBTMlFZV1hFTXZhZ19iYzA4S1dPZUFWT0VrVXVsRkM3WC1rSER2WXo?oc=5
+- 김선경, 47세부터 72세까지 소화···숏 드라마 ‘잊어도 살아지는 날들’서 25년 관통하는 현실 연기 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyT0VQc1BtSHEzUmlDVWlOTkh1azhtZjh3eU9VdjQtQmlNMHRjTTZwMUpKUDZaaDFxRi1uTFVJVGYzTHIzUXdVUEJqWmVBTWFRWHBfcTk2dHZEbXhJWmfSAWNBVV95cUxPRTlkSDY0VDZacVJ3NmlURHJueTYtd1pTWmhwb1ZSN0lvNGdlSW9Jc1dqelgtY09vQkZWXzNySnQyQ2xGOExIbnFuOFl0UXlFZjNyNEVYR09kcGJMQ2xrN2hRZ2M?oc=5
+- 차은우 ‘연예 활동 불가능’ 논란..판타지오 “부정적 판단 내린 것 아냐” (브레이크뉴스) https://news.google.com/rss/articles/CBMiR0FVX3lxTE5rN3l0OEdkOUJMTHdLX2ZEbFZMVjY0cVVSSnlYU0ZVTFJJX3hXNE05dlF2TTB2WXhSTkpYbjV1dEExd21BYmU4?oc=5
+- 10년 비리 카르텔 무너뜨린 이민기…'크래시2' 4.0% 종영 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoUE9QOXBicDVyOXptTmZCOHlsTlJuRTd6ZHk4UnlHeGxRODY3WER6eko3WVlZakFRdXF5OU1tZWlvYTVBQzkxS08tZHlLMUFzVWlEX2JBRk1JcnViR3BKetIBeEFVX3lxTFAwSnZEcUthUV9oR3UzbThGcXQtSW5QaWZmR0VudmpRMjB1X2F1cEI3aFR0TjhSM0p4S0dROHVHalptWi1vMXVTVWdIMnZuTGlsMWt4THBlZnRaVFdxN08zc3FneGJmTGFJV2ZLLXh0M2ZkdkI5ZGVrUQ?oc=5
+- 베스티 '연애의 조건', 빌보드 '글로벌 200' 첫 100위권…84위 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Daldnc1R1QmxCeWZoOFI4VzNPbTF2RUYwZ1BqVmJfZ3ZPWU5kYW9LSE5nMXkwWllEckdpWHc2bkczUFJpVWhBMC04Mjd1MzBNVjRkWVIwZ3o1dTBzb3EzbktSdmx2QQ?oc=5
+- 카카오엔터, 스토리 사업 물적분할…카카오픽코마 인수 추진 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWR1RHXzdWS3U0SXhSd1hQUUJaR3dCZ1Y3SEFvTTRYMXU5ZGRBdTFwaUVVX1lrUDdBWXEtazA3RHRvQUxmLW9LX1lWMlZ5aFhTX1ZtYnZjZnlLbEhvb1FzSWxHTFZRZw?oc=5
+- 플랫폼 경계 넘은 드라마 축제 '2026 다날 에이판 스타 어워즈' 오늘(23일) 막 오른다 (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTFBuM3FjX1hBOExZMG9lVlFMTU9rQkdyVjBWWFktR1Q4eTVFcHVpcnAyaWY0eHNFano2ZmNBWE12dE9WcndLRi1qMHNCb1VNOFBmVVR1WUtRSHRJbmxOeEM0VFNCemlhRFBuOGtiMGlRMmFnaW9t?oc=5
+- SBS 큰 거 온다…2년 연속 ‘글로벌 1위’→최초 대상 주역 총출동해 난리 난 韓 예능 (TV리포트) https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LM0lhc2tCMElSajJPNnhrc1RHazRhT3YtV3RjX0FmNnJhQnVHTkZrV2RiX1RSOGFFWHFFejBadjl0U3NOS2VSWnoxOVdJeEtYbkVSZ3dMNVJJajQ0YUHSAWNBVV95cUxOQ204Y0hLV0tqeHdZS05zZFRCQ1FvYkpjVmRqQjNyMEtHUFVrXzdfVi0tVVhuOUV6OUxGSWxsaDJKX2I0ZWttYzZWS3N4ZlBnQU9HNzc1Rk9nMWtuczRDZlVsMjQ?oc=5
+- “미모가 그대로잖아” 핑클 22년만 완전체 컴백 리얼리티 나온다(핑클컴퍼니) (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTFBrcF9ydkdzSy16MXNEblZoN192LU5QSGpYX1pNOXVYOEp2TDhKOTQ3T2M0UG9tcUotR3lfbm92X1RxWFM4SXdRME43bU0tWmZGemdXS2c5ZkpyaTlyV2QyVUpKOVQ5Q0pUcEkwRFl1cnhSaERlYmtzVWFMVQ?oc=5
+- 누에라, 내년 4월 유럽 5개 도시 투어 돌입 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TUUJ3QzNUREJfTGhudTVlZ3BpcGVfVmdDLUZnbjhVa0ZrOThtZVBWNDBIMkxVbVVBWHFSTHE2NlhOSWFCRDVUdHZjUEdXdmp6TGpHaXpHNVprVTRN0gFXQVVfeXFMTUx0aXZVVG82akF1MmdWVWFjSHZodnVXdUlLSkpNUm9UcE40VkNjUUpvQlI0dDRoY3RCTjl2blh2V2N3R2lJaDVGUE5RcWRqbEwwRFNUZThZ?oc=5
+- 고윤정 vs 김유정 맞붙는다…올해 ‘에이판 스타 어워즈’ 주인공은? (앳스타일) https://news.google.com/rss/articles/CBMiakFVX3lxTE5RQ1dQY1VLRm42dXp1eVdrb3ZYRFRicjV6YWdlVkg1dmFiVk93eEhkQldkbWlocGk4T2hCTHRPZHZIRlV6dElPWXozalNhbl80cFRJRG9QVVUxNnpvNklWdzZNVTkxTl9aeWfSAW5BVV95cUxQSUUtQlpjMnNLWHRCNlV3ZWJBWERhZUNYQXc3Z0JrZFhVZnQzd0ZZc2s5OElYY1pMVXhERkc3MzdhT29xMm8wWUtobDFrdVNjNWV6VEhGaGFUb3lPNS1zQ3hETExDdUU1WGZVV1d1dw?oc=5
+- 윤정수 아내 원진서 "남편 첫 만남 때 파산 직전" (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBiYkh1eGVMeWlPc3NVeUVwenRTc0NPaGlkZFVGUkNOeE12Ri1Ya0NxQ0c3ZFNYU0FncUJjUUNPTzF5SDNtR1ZMMXE3aHc2X2h5Vk9hS3hDaVZpYzlreEJSbU9Cd3FsZ05lWGczTFNRd1lLc2dL?oc=5
+- 장한별, 우즈 ‘드라이닝’ 커버 유튜브 하이프 차트 4위…조회수 25만 돌파 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRaVlycDdkQm9UcXlsV1U5MWpaNnRjSzhTN2JHQVExcTBBVDFELXhnWlhicDRYZHNTbWQ4RHd4d0ZzdWRGNTF0VUk1WlczUnBlWFB3V0JET1ZUNUY3Tm1XNjFmMFB3QQ?oc=5
+- “여친 없다” 말 못 했던 허경환, 母도 정말 몰랐나? 또 터진 ‘미우새’ 진정성 논란 (뉴스엔) https://news.google.com/rss/articles/CBMia0FVX3lxTE43ZllGUmVJY2dSUE9NcU0tdnhkS1l5OFc4OUhVdjFiSGhjNjNuemtyYnFsTVFUVzdMd0hlSHd0S2lSZ1lfNnpuWXdzbHRtaW5BbkRrWjEzZDJFQmc5Y3pmQmhDUXM3SERFOE1J?oc=5
+- 핑클, 22년 만의 컴백 준비 과정 공개…KBS '핑클컴퍼니' 1월 첫 방송 (YTN star) https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pUmlnVlhGU2hsZ1RoSFBmcEN2YVYzeFd4OWY0TDNCT2ROZzhMRllEYXRmZ0g0UjJ4U0p0Ym15dXlvaEhTblprQXp3SmttRXlXUFZtU29xN0wxRHV4amVV?oc=5
+- 나다, 비연예인과 깜짝 결혼 발표…13년 응원한 팬들에게 미안한 마음 전했다 (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE91RnY4SFk5cWJ1VGNHbDBFT1pEdFQtSFFlX3czeGpHZnNMWXBKdVhfUDFjQ1ZRRGVjel9XUXJkTUM5NmszcmN2OTFrUnNOMTFpYjRadA?oc=5
+- ‘문무’ 이현욱, 청년에서 군주로… “피로 쓴 마지막 전쟁” 스페셜 포스터 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE40dnVaTVdPakl1dEc2RXVfbnRqb0I1SHEtLXlYemx1em1MaVhtWE5oVEkzbnU4QmljYl9qalJ0bkNjUlRDb3dLVHFDVFYxQ2ZQN2kyVnF5TUZhaUtqd3lCR3dZbFFIZw?oc=5
+- '20세기 아이돌' 핑클, 21세기 컴백 대작전..'핑클컴퍼니' 내년 1월 첫 방송 [공식] (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EZE00MHhvR28td0xISGNxdm1iM2hhV3dSUElBNW5STDE4LXlMOEt2X2JGUEgxMUFfQnRhc1NYYW44RGZmWHo5Ml83V09CU2FvZXdUbg?oc=5
+- 니키, 기획부터 스타일링까지 참여한 첫 단독 화보 공개 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9WRVJIc3ZYOEZYdmFncDJFdVZ6UEp0UnJ1dG5kSEVWVGR4ekhFNWFuU3dDd0VWaE1JN25oYU0xUjBvWWlKWDROdEcwWUNvdVc2MEVqaUNsanpIeFpYZVdSbmV2TndjUEg4dFFRZE9Mb0xOUFE?oc=5
+- [단독]가수 하루, 29일 부천 '김성기 노래교실' 공연 출격 (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTFA4ZWp1QTZMY2Y2MVgzMFQ0U294SWszdlpUdWNvYnVndXNoV3ozdU5uV0FfRlh3UUcxTkZxRWpCYkR6RnYtdzJURmxsQnFNOFNoSFRrQk1SRG5MQ3J1VW5mZWpQdGNseUpjZzJF0gFvQVVfeXFMTXhITzRlcjM5LVVaNkhRWmFfNFY2eHBaazUtZU9YbndvY0tybHhBR1VnYVlfMVpZdEFRbm9vTzZhZnRMYTZZMVpKLVctUnNOLUxOUlA4R2Z1UGEyZEFpcWlPclVYVVp3ZUw1VFZCSzNR?oc=5
+- [방송소식] 티빙 '환승연애5' 내달 27일 첫 공개 (연합뉴스) https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rSW1zbzBVeHBmWGhmU3FnVUVjejE2RzNrT2hzNGs5QWVBNE5hV2pobzdsWFNBTHROeGQyZkluOG4ycGJwQm5KX19kSnQtM2Zpd2ljVGVGTFlpSEHSAWBBVV95cUxPZ2ZoejdWMnVjQUx1TFZfWklOWUxzMkM4M0llOEw2THliNF9PdDJkZXZFckh6NFdBeVVnUzAwZWxMQ2FwQ3R3aHZKR01CeUFNRmIzb3diTE16TDd6cllTMk8?oc=5
+- '언프리티 랩스타3' 나다, 깜짝 결혼 발표…예비 신랑은 비연예인 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE15NFZUMkRqai1OOHpjODVfcEFjM0hrMG9ENllfbjVXNXQyY2ctaEgzZVNuVDJBcmxnc1diUEdmOV9wZ0JSd3RFUl9HRGVXaHdQSDVMSER3ME1qRkdpSHBlYg?oc=5
+- 핑클, 22년 만에 완전체…‘핑클컴퍼니’로 돌아온다 (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTFAxU2o1Q1c5aXFIQkM4UDh2eUtTcElqSFdIX3RHUzRsZVBZS3dYTVNYaF8wdG8xUEZTMEtKeDNyTS15cVNEd0FMQVVDM2w1N1lWUDhuZC1MSnJkSzNSUzdYRy13?oc=5
+- '두번째 시그널' 김혜수, 두 얼굴의 압도적 감정 연기...시청률 5.0% (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE9CTG5NajZGd2c5SW4yQV9DV09fbHpwQzFmMm1UQjFLbHhrYl9NM1pRdWlIREhVQjZDWWx6cktDQ1VYRC15elpKWURIYmVCeXF2VDY2d1B5QTc4MHBxVm4zZktKcXhYTXdBdEdjbkVHdFg2UEHSAXhBVV95cUxNb1NzOWJnQ1lyRm53cDMyMmpPQXhTcU9xZTRobzEyZDc4eVJ3cDhGSkpQc2F0UDBSMEVGQ0d3UVUwb3FVZzVETWlPa1R4TnptbFJiakx5bHVXaTc5OXJsWDBzVnZ0SlgwcDNHdG8zREE1WVEtS1A1QUQ?oc=5
+- 예능에서만 보이더니…3년여 만에 본업 복귀하는 남자 배우 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wUHd3UnlRbXpvSkxNdnpNTEJzRkQ1V05oVHRycnRTRnI5UExiemRNNWw1a0hxTnVBQmNHRE1QVU1FVzQ1SDRpeXN1TTdYeEoyc0R3WHJn?oc=5
+- [막 시청률] '크래시2' 10년 묻힌 진실 캔 이민기… 최종회 4.0% 완주 (씨네플레이) https://news.google.com/rss/articles/CBMiW0FVX3lxTE83T2NEMFc2MUY3REc5Q2pZX09aWVZGNEV2clhVUnkxRklKWFBoTzNqOGYxT0JOamFCYm9BYTg2MXhoNm9EREpIMDdnTVFmRTFxUGVrTVZyVXA2OG8?oc=5
+- 20세기 아이돌, 21세기 컴백 대작전⋯'핑클컴퍼니' 22년만 완전체 예능 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yOXliQkJ2eXZfWFFsWENCTHVQamRTbXJPZ1NQRklVQ2ZCRWMyMTI3bXVwTGtmNll2VHBhOU16YWo4eHNxTmFsWXBfV2tNWWM?oc=5

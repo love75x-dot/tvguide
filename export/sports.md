@@ -1,9 +1,9 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-24 06:10 (한국 시간)
+갱신: 2026-12-24 06:53 (한국 시간)
 ## 지금 화제인 선수·팀
-- **이강인** (축구, 기사 61건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
+- **이강인** (축구, 기사 62건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
 - **K리그** (축구, 기사 51건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **손흥민** (축구, 기사 44건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **손흥민** (축구, 기사 46건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **김민재** (축구, 기사 32건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
 - **KBO** (야구, 기사 22건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과
 - **이정현** (농구, 기사 22건) · 많이 다룬 방향: 대표팀, 경기 결과
@@ -18,22 +18,22 @@
 - **안세영** (기타 종목, 기사 10건)
 
 ## 지금 스포츠 이슈
-1. **김기동 재계약** (언론사 28곳)
+1. **김기동 재계약** (언론사 26곳)
    - 10년 만에 정상 오른 FC서울, 김기동 감독과 재계약…왕조 건설 시동 https://www.dailian.co.kr/news/view/1731437/?sc=Naver
    - FC서울, ‘10년만의 우승’ 김기동 감독과 재계약 https://www.segye.com/newsView/20261223519548?OutUrl=naver
    - '우승 사령탑' 김기동 감독, 서울과 재계약 https://news.sbs.co.kr/news/endPage.do?news_id=N1008907334&plink=ORI&cooper=NAVER
-2. **FC서울** (언론사 38곳)
+2. **FC서울** (언론사 36곳)
    - FC서울 팬들이 커다란 'X-마스 선물' 받았다…'10년 만의 우승' 김기동 ... https://www.xportsnews.com/article/2231656
    - 이강인 “한국 축구 향한 응원에 감사”…월드컵 충격부터 FC서울 우승... https://mhnse.com/news/articleView.html?idxno=1748448
    - '안티콜' 폭발→'전통의 명가' 부활…김기동 FC서울 감독 재계약, 왕조 ... https://www.sportschosun.com/football/2026-12-23/202612230100137390010237
-3. **김주원 310억** (언론사 15곳)
+3. **김주원 310억** (언론사 16곳)
+   - 김주원에 '310억' 안긴 NC " FA 2번으로 생각하면 크지 않은 금액" https://www.news1.kr/sports/baseball/6397038
    - 김주원 NC 310억 계약… KBO 역대 최고액 https://www.bntnews.co.kr/article/view/bnt202612240004
    - '韓 사상 최대규모' 김주원 310억 계약, 日 열도 깜짝! 도대체 왜? "일본... https://www.spotvnews.co.kr/news/articleView.html?idxno=1026378
-   - 김주원 310억… ‘최고의 성탄 선물’ https://www.segye.com/newsView/20261223516032?OutUrl=naver
 4. **신인감독 김연경2** (언론사 12곳)
    - 신세계백화점 센텀시티, ‘신인감독 김연경2’ 팝업…부산서 첫선 https://www.viva100.com/article/20261223501124
    - 신세계 센텀시티, '신인감독 김연경2' 팝업 연다 http://www.inews24.com/view/9991513
-   - 신세계百 센텀시티, '신인감독 김연경2' 팝업…원더독스 라커룸 재현 https://www.e-science.co.kr/news/articleView.html?idxno=143024
+   - 신세계百 센텀시티서 '신인감독 김연경2' 팝업…라커룸 재현 https://www.yna.co.kr/view/AKR20261223148500030?input=1195m
 5. **우리카드** (언론사 16곳)
    - "2년 반 동안 하루도 안 쉬어"…'주전 세터 부상' 우리카드, 이유빈 활약... https://sports.hankooki.com/news/articleView.html?idxno=6945816
    - 한국전력, 쇼 26점·방강호 17점 폭발... 우리카드 3-2 격파하고 선두 탈... https://www.stnsports.co.kr/news/articleView.html?idxno=326946
@@ -44,6 +44,19 @@
    - 현대건설, 기업은행에 시즌 첫 승…정지윤·조던 "팀으로서 이겨낸 승리... http://www.stoo.com/article.php?aid=110512350303
 
 ## 최근 24시간 스포츠 소식
+- [오피셜] 손흥민 등 '한국 국가대표' 선수들 수없이 지도한 '친한파' 감... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102730
+- '수원FC 승격 수문장' 양한빈 "지금까지 경기 다 뛰면서 뭔가를 이뤄본... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218209
+- '16골 6도움' 수원 FC 승격 선봉장 프리조, "완전 이적 협상 중, 브라질... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315151
+- 한화 류지현의 페어한 판단?...페라자 버리고 페어차일드 선택한 진짜 ... (maniareport.com) https://www.maniareport.com/view.php?ud=20261224065115524891b55a0d56_19
+- '특혜 논란' 태리는 취소, 윤후는 정식 게스트…엇갈린 2세 무대 (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-24/202612240100139280010382
+- '꿈의 1000골' 진짜 코앞! 호날두 '무려' 992호골 대기록... 사우디 슈퍼... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/24/2026122405575791898
+- '韓 올해의 선수' 이강인 이적하자마자 불명예 역사 쓰였다…"아틀레티... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701357
+- '오현규 VS 히샬리송 전격 성사됐다!' 히샬리송, 튀르키예리그 진출…3... (osen.co.kr) http://www.osen.co.kr/article/G1112926829
+- 초대박! 라민 야말과 어깨 나란히, 韓 선수 유일 쾌거...최가온, 2026년 ... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553809716
+- 충격! 손흥민 과 MLS 누비더니 맨유로 향하나..."마테타로는 부족해! 레반... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102728
+- 김주원에 '310억' 안긴 NC " FA 2번으로 생각하면 크지 않은 금액" (news1.kr) https://www.news1.kr/sports/baseball/6397038
+- '310억 김주원'만 화제인줄 알았는데…NC팬들 최고 화두인 '이 논란'[초... (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945820
+- ◇내일의 경기(25일) (yna.co.kr) https://www.yna.co.kr/view/AKR20261223091600007?input=1195m
 - 고우석, 이종범 딸 이가현과 사귄 당일 오빠 이정후 에 전화 “아무렇지... (newsen.com) https://www.newsen.com/news_view.php?uid=202612240301566110
 - 이 보다 먹먹한 이별 없다...LG팬 울컥하게 만든 잠실구장 마지막 인사... (osen.co.kr) http://www.osen.co.kr/article/G1112926968
 - 김민재 가 독일 국가대표 밀어내자 우파메카노도 입 열었다…"빅클럽이... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701356
@@ -61,16 +74,3 @@
 - [헐크 이만수의 힘] 야구 는 끝나도 인생의 야구 는 끝나지 않는다… 은퇴... (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029466
 - 신세계百 센텀시티, '신인감독 김연경2' 팝업…원더독스 라커룸 재현 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=143024
 - 신세계백화점, 센텀시티서 부산 첫 ‘신인감독 김연경’ 팝업 연다 (etoday.co.kr) https://www.etoday.co.kr/news/view/2664782
-- 신세계백화점 센텀시티, ‘신인감독 김연경2’ 부산 첫 팝업 운영 (inthenews.co.kr) https://www.inthenews.co.kr/news/article.html?no=96339
-- 신세계百, 부산지역 첫 '신인감독 김연경2' 팝업 선봬 (news1.kr) https://www.news1.kr/industry/distribution/6396966
-- 신세계 센텀시티, 김연경 '원더독스' 팝업…26일부터 내년 1월 3일까지 (newsquest.co.kr) https://www.newsquest.co.kr/news/articleView.html?idxno=307701
-- 신세계百 센텀시티서 '신인감독 김연경2' 팝업…라커룸 재현 (yna.co.kr) https://www.yna.co.kr/view/AKR20261223148500030?input=1195m
-- 신세계 센텀시티, '신인감독 김연경2' 팝업스토어 부산 첫선 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4126864
-- 신세계백화점, '신인감독 김연경2' 팝업… 스포츠 팬덤 공략 (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=734022
-- [유통소식] 신세계백화점, 부산서 첫 '신인감독 김연경2' 팝업 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124796
-- 신세계 센텀시티, 김연경 '원더독스' 팝업 연다...부산서 첫 선 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=145348
-- 김연경·원더독스 열기 부산으로…신세계百, 배구 예능 팝업 연다 (newsis.com) https://www.newsis.com/view/NISX20261223_0003921834
-- 신세계 센텀시티에 김연경 '원더독스' 뜬다…부산 첫 팝업 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122322271652527
-- [2026년 10대 뉴스] 여성의 정치적 대표성은 ‘진전’…안전망은 여전히... (womennews.co.kr) https://www.womennews.co.kr/news/articleView.html?idxno=285983
-- 박세영, 누나 박승희에 “평소 행실을 바르게 하든가” 현실남매 티격태... (newsen.com) https://www.newsen.com/news_view.php?uid=202612240553111710
-- 박승희 동생 박세영 “안현수 선수 전적 밀리지만 코치로 이기고 싶어”... (newsen.com) https://www.newsen.com/news_view.php?uid=202612240552181710

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-24 06:10 (한국 시간)
+갱신: 2026-12-24 06:53 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 50건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능, 부작용
 - **독감** (질환·증상, 기사 41건) · 많이 다룬 방향: 에 좋은, 부작용
@@ -18,6 +18,11 @@
 - **프로바이오틱스** (영양제, 기사 7건)
 
 ## 최근 24시간 건강 소식
+- 담백한 맛에 필수아미노산 듬뿍…지금 먹기 좋은 참조기 (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34384
+- KT&G, 건강기능식품 브랜드평판 1위…LG생활건강·HK이노엔 順 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517479
+- 매일 먹거나 석 달에 한 번 맞거나…편두통 맞춤 치료 시대 열린다 (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=71063
+- [브랜드평판] KT&G, 건강기능식품 상장기업 12월 1위... LG생활건강, HK이... (enetnews.co.kr) https://www.enetnews.co.kr/news/articleView.html?idxno=57787
+- 술 한 잔에 얼굴 새빨개졌다면, 동아시아인 36%가 보내는 암 경고였다 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854732
 - 당뇨병에서도 'GLP-1 천하' 재확인…인슐린보다 우선 권고 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81992
 - [2026 히트상품] hy, 50년 유산균 연구 피부 과학으로 확장…웰니스 뷰티... (sportsseoul.com) https://www.sportsseoul.com/news/read/1658392?ref=naver
 - 20년 만에 나온 고혈압신약, 판도 흔드나…파트너사 주목 (dailypharm.com) https://www.dailypharm.com/user/news/346067?REFERER=NP
@@ -43,8 +48,3 @@
 - 환자마다 다른 항암제를 만든다…맞춤형 mRNA 암 백신 시대 눈앞 (g-enews.com) https://www.g-enews.com/view.php?ud=202612232332292331fda4f5ab74_1
 - 계룡시, 한국국방연구원 500여 명 유치로 7만 자족도시 시험대 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=521612
 - 운동 끝나자마자 단백질 안 마시면 근육 다 날아간다? '30분 골든타임'의... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854668
-- 길리어드의 10조 원대 승부수…J&J 혈액암 치료제 카빅티에 도전장 (g-enews.com) https://www.g-enews.com/view.php?ud=202612231953174009fda4f5ab74_1
-- 리만코리아·뉴트리, 건기식 신상…식물성 단백질부터 여성 요로 건강 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792051
-- 가정혈압 측정은 고혈압 관리의 시작 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601660
-- 경상북도개발공사, 청도 건설현장 동절기 안전점검... 한파 예방 집중 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3791660
-- 5년 공들인 계룡시의 뚝심, 한국국방연구원 품었다 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=246939

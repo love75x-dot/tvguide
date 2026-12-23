@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-24 06:10 (한국 시간)
+갱신: 2026-12-24 06:53 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **전기요금** (생활비·절약, 기사 235건) · 많이 다룬 방향: 절약, 주의
 - **김장** (계절 살림, 기사 143건) · 많이 다룬 방향: 절약
@@ -12,10 +12,10 @@
 - **곰팡이** (청소·세탁, 기사 6건)
 - **단열** (계절 살림, 기사 6건)
 - **정리** (정리·수납, 기사 6건)
-- **트리** (인테리어·가구, 기사 5건)
 - **할인** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약
 - **고물가** (생활비·절약, 기사 4건) · 많이 다룬 방향: 추천, 절약
 - **난방비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
+- **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 추천
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **단백질쉐이크** (식품) 클릭 ▲77% · 블로그 후기 473085
@@ -33,6 +33,10 @@
 - 할인행사: 블프, 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 김성환 "석기시대 끝낸 건 기술…에너지 전환도 효율로 승부" [팩트앤뷰... (news1.kr) https://www.news1.kr/economy/trend/6396855
+- 청소기부터 주방 가전까지…샤크닌자 강세에 국내 가전주 어디로 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517481
+- 서울시, 겨울철 취약계층 보호 강화…가구당 10만 원 특별지원 추진 (munhwa.com) https://www.munhwa.com/article/11640955?ref=naver
+- 세탁 라벨 네모 안 가로선 하나는 ‘뉘어서 건조’ (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=428994
 - 서울시, 성탄절 강추위 예고에 취약계층 보호 강화… 난방 비 10만원 지원... (etoday.co.kr) https://www.etoday.co.kr/news/view/2664815
 - 집에서 즐기는 레스토랑…연말 홈파티에 고급 식기 판매 쑥 (newsis.com) https://www.newsis.com/view/NISX20261223_0003921729
 - 서울시, 성탄절 강추위에 취약계층 보호 강화... 난방 비 특별지원 (newspim.com) https://www.newspim.com/news/view/20261223001315
@@ -49,7 +53,3 @@
 - 부산관광공사, 연탄 3,000장으로 에너지 취약계층에 온기 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726610
 - 홈플러스 센텀점 ‘단전’…입점 상인 피해 호소 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746912&ref=A
 - [위키 꿀팁 ] 오븐 문 기름때엔 '카드'를 눕혀 보세요…스크레이퍼 안 사... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185906
-- 미추홀노인복지관, 취약계층 어르신 20명에 김장 김치 지원 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=725843
-- 병영새마을금고 '행복나눔 & 김장 담그기' 행사 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589728
-- 내년 산업용 전기요금 ㎾h당 안동 16.5원 인하 (andongmbc.co.kr) http://andongmbc.co.kr/adboard/NewsView86429
-- 겨울철 난방 의 불청객 '화목보일러 화재'... 김제소방서, 예방 활동 강화 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=735711

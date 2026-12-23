@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-24 06:10 (한국 시간)
+갱신: 2026-12-24 06:53 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 40곳)
+1. **도로·교통·철도 호재** (언론사 39곳)
    - 철도 상부부지에 복합공간 확보… 생활권 잇고 AI산업 육성 기대 https://www.segye.com/newsView/20261223515765?OutUrl=naver
    - [연무대] 안성 시민에게 약속 아닌 탈 수 있는 철도 를 http://www.kgnews.co.kr/news/article.html?no=923972
    - 서소문로, 6~7차로 평면 도로 로…2028년 고가차도 재설치 검토 https://www.edaily.co.kr/News/Read?newsId=01813846645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-2. **부동산 호재** (언론사 14곳)
+2. **부동산 호재** (언론사 11곳)
+   - 고시촌 1번지, 천지개벽 시작됐다…21년만에 재개발 첫 삽 뜬 신림 https://www.mk.co.kr/article/12241853
    - 최대 700% 용적률 내건 민간도심복합개발…세부 기준에 사업지 촉각 https://www.newspim.com/news/view/20261223001145
    - 인천 내항 1·8부두 재개발 착공…문화·관광 중심 해양공간 조성 https://www.hdhy.co.kr/news/articleView.html?idxno=35913
-   - 광명시, 보건소·장애인복지관 친환경 개조…내년 3월 착공 https://www.cwn.kr/news/articleView.html?idxno=64995
 3. **정책브리핑** (언론사 7곳)
    - 제6기('27~'29) 상급종합병원 47개소 지정 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795291&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=
    - 철도안전 강화 종합대책 발표 "사후 대응에서 선제적 예방으로 전환" https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795290&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=
    - '26년 3분기 건설공사 계약액 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795289&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 19곳)
-   - 미국 11월 PCE 물가는 3.8% 올라…근원 물가 3.4%로 '3년 만에 최고' https://www.jemin.com/news/articleView.html?idxno=854731
-   - 괴롭힘 가해자에 퇴직 수당 … 시의회, 서울연구원 감사 청구 https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/24/20261224018002?wlog_tag3=naver
-   - 월급 은 그대로인데…직장인 ‘급전창구’ 마통 금리는 8% 턱밑 https://www.segye.com/newsView/20261223503585?OutUrl=naver
-5. **공공기관** (언론사 31곳)
+4. **월급·생활 속 경제** (언론사 20곳)
+   - 연봉 4억 거절하고 시골 보건소 간 의사..."돈 없는데 행복" https://www.mt.co.kr/entertainment/2026/12/24/2026122406194017498
+   - 적게 주면 형사처벌인데, 법 규정 없는 '통상임금' https://www.labortoday.co.kr/news/articleView.html?idxno=238414
+   - 증시 흔들리자 얼어붙는 소비심리…금리·근원물가 불안 커졌다 http://www.joseilbo.com/news/news_read.php?uid=582523&class=18&grp=
+5. **공공기관** (언론사 24곳)
+   - 중곡동 공공기관 5곳 모두 지방으로…광진구 “주민과의 약속 존중해야... https://www.munhwa.com/article/11640952?ref=naver
+   - [오늘 부동산] 공공기관 174곳 지방 이전…한국은행은 세종으로 https://www.dailian.co.kr/news/view/1731312/?sc=Naver
    - [ 이슈 앤 이슈 ] 2차 공공기관 12곳 품은 울산시…달라지는 산업지도와 남... https://www.ajunews.com/view/20261223172958520
-   - 1차 땐 '짓고' 이번엔 '고치고'…공공기관 이전이 바꾼 수주시장 http://www.inews24.com/view/9991478
-   - [사설] 174개 공공기관 이전 발표… 한국은행까지 '조건부 세종행', 중앙... https://www.gokorea.kr/news/articleView.html?idxno=890285
-6. **금리 인상** (언론사 17곳)
-   - “소득 60%가 이자로 빠져”…집값 낮추는 금리 인상, 취약 자영업자는 ... https://www.mk.co.kr/article/12241817
-   - 美 근원 PCE 3년만 최고치…연준 추가 금리 인상 힘 실려 https://biz.heraldcorp.com/article/10979132?ref=naver
-   - [금/유가] 트럼프발 긴장 완화에 유가 3%대 급락…美 금리 인상 우려에... https://www.newspim.com/news/view/20261224000013
-7. **PCE 물가** (언론사 17곳)
-   - 미국 11월 PCE 물가는 3.8% 올라…근원 물가 3.4%로 '3년 만에 최고' https://www.jemin.com/news/articleView.html?idxno=854731
-   - 美 국채수익률 상승…PCE 물가 예상 상회에 10년물 5.03% https://www.news1.kr/world/international-economy/6397293
-   - 미국 11월 PCE 물가 3.8%·근원 3.4% 상승…연준, 내년 추가 금리 인상 시... https://www.asiatoday.co.kr/kn/view.php?key=20261224010009953
-8. **소비심리** (언론사 18곳)
-   - 소비심리 석달째 위축…“증시 악화·반도체 불확실성 영향” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747022&ref=A
-   - 증시 조정·반도체 불안에…소비심리 8개월 만에 최저 http://www.segyebiz.com/newsView/20261223520760?OutUrl=naver
-   - 연말 소비심리 싸늘…지수 석달 연속 하락 https://www.hani.co.kr/arti/economy/economy_general/1293459.html
-9. **한은** (언론사 19곳)
-   - 한은은 ‘경제수도 서울’ 떠나고…금감원·무보는 잔류 후폭풍[집슐랭... https://www.sedaily.com/article/20130458?ref=naver
-   - 한은 지방이전, 무엇을 얻고 무엇을 잃나 https://www.kukinews.com/article/view/kuk202612230187?mtm_campaign=naver
-   - 한은 재원 투입해도…고비용에 발목 잡힌 서민금융 https://www.sedaily.com/article/20130504?ref=naver
-10. **근원 PCE** (언론사 7곳)
-   - 美 근원 PCE 3년만 최고치…연준 추가 금리 인상 힘 실려 https://biz.heraldcorp.com/article/10979132?ref=naver
-   - 반도체 수출 규제에 기술주 흔들…근원 PCE·중국 보복 주시 https://www.tokenpost.kr/news/cryptocurrency/459728
-   - 美 근원 PCE 물가 3.4% ↑…3년 만에 최고, 추가 긴축에 무게 https://view.asiae.co.kr/article/2026122401203937462
+6. **소비심리** (언론사 23곳)
+   - 소비심리 3개월 연속 하락…집값 상승 기대, 9개월 만에 최대폭 감소 https://view.asiae.co.kr/article/2026122406293804351
+   - 증시 조정·반도체 불확실성에 소비심리 3개월째 하락…8개월 만에 최저 https://www.mk.co.kr/article/12241839
+   - "주식에 물려서" 소비심리 석달째 후퇴...집값 기대도 꺾였다 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612240005&t=NN
+7. **금리 인상** (언론사 14곳)
+   - 美 근원 PCE 3년 만에 최고…금리 인상 우려에도 뉴욕증시 반등 https://www.econovill.com/news/articleView.html?idxno=762118
+   - 미 PCE물가 3.8% 상승…내년 1월 금리 인상에 무게 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747034&ref=A
+   - 미 물가 3년 만에 최고…내년 금리 인상 '무게' https://news.sbs.co.kr/news/endPage.do?news_id=N1008907628&plink=ORI&cooper=NAVER
+8. **이전** (언론사 24곳)
+   - [단독]前 일본은행 금통위원 "한은 이전 강행, 대외신인도 훼손 위험…... https://www.news1.kr/economy/trend/6397045
+   - [오늘 부동산] 공공기관 174곳 지방 이전…한국은행은 세종으로 https://www.dailian.co.kr/news/view/1731312/?sc=Naver
+   - 1차땐 7년 더 걸려…2차 174곳 신속 이전 가능할까[공공기관 이전] https://www.newsis.com/view/NISX20261223_0003921759
+9. **물가** (언론사 24곳)
+   - 다우 5만 탈환…물가 3년래 최고에도 엔비디아 4%↑[월스트리트in] https://www.edaily.co.kr/News/Read?newsId=02177926645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 뉴욕증시, 물가 우려에도 기술주 강세… 나스닥 1.1% 상승 https://it.chosun.com/news/articleView.html?idxno=3000000004072
+   - 물가 우려 딛고 기술·우주항공주 강세 [ 미증시 특징주 ] http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612240009&t=NN
+10. **증시** (언론사 16곳)
+   - 미·중 무역 휴전에 엔비디아 4% 급등… 뉴욕 증시 다우지수 5만선 탈환 https://www.chosun.com/economy/int_economy/2026/12/24/HKCZE5GETRD3DCSDPO3NNT4RXU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+   - "피지컬 AI 이제 시작…로봇發 메모리 수요 폭발한다" [2027 증시를 묻다... https://www.hankyung.com/article/2026121142246
+   - 증시 조정·반도체 불확실성에 소비심리 3개월째 하락…8개월 만에 최저 https://www.mk.co.kr/article/12241839
 
 ## 신청 마감 임박
 - 통합 신청 서 연내 제출해야 하는데…충남대 통합 재심의는 내년? (마감 2026-12-31) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745563&ref=A
@@ -53,33 +53,33 @@
 - 컴투스, AI 게임 개발 인재 발굴 나선다…공모전 상금 4000만원 (마감 2027-02-25) https://www.dizzotv.com/site/data/html_dir/2026/12/23/2026122380186.html
 
 ## 최근 24시간 소식
-- 제6기('27~'29) 상급종합병원 47개소 지정 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795291&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=
-- 철도안전 강화 종합대책 발표 "사후 대응에서 선제적 예방으로 전환" (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795290&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=
-- '26년 3분기 건설공사 계약액 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795289&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=
-- 해양수산부, 연안 여객 항로 안정화 지원으로 섬 주민의 일상을 지킨다 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795288&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=
-- 1차땐 7년 더 걸려…2차 174곳 신속 이전 가능할까[공공기관 이전] (newsis.com) https://www.newsis.com/view/NISX20261223_0003921759
-- 서울 전세 부족 체감 11년 만에 최악…매수심리는 연초 절반 아래로 (news1.kr) https://www.news1.kr/realestate/general/6396936
-- 뉴욕증시, 반도체주 반등에 일제히 상승 …나스닥 2만 5,000선 회복 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854733
-- [노컷영상] 반려견용 유산균서 잇따라 유리조각 발견…포장재 뚫고 나와 (consumernews.co.kr) https://www.consumernews.co.kr/news/articleView.html?idxno=771089
-- [2026 결산-보험] 도수치료·하지정맥류 등 보험금 부지급 민원 다발...불... (consumernews.co.kr) https://www.consumernews.co.kr/news/articleView.html?idxno=771013
-- 미국 11월 PCE 물가는 3.8% 올라…근원 물가 3.4%로 '3년 만에 최고' (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854731
-- “소득 60%가 이자로 빠져”…집값 낮추는 금리 인상, 취약 자영업자는 ... (mk.co.kr) https://www.mk.co.kr/article/12241817
-- [속보] 뉴욕증시, 물가 상승 우려에도 동반 상승…나스닥 1.14%↑ (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000354777?division=NAVER
-- 호주 외국인 주택 매입 금지 연장·고금리 이중고… 中 투자액 36% 급감 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122318363829180c8c1c064d_1
-- 한은은 ‘경제수도 서울’ 떠나고…금감원·무보는 잔류 후폭풍[집슐랭... (sedaily.com) https://www.sedaily.com/article/20130458?ref=naver
-- [초점] 셀트리온, 해마다 매출 앞자리 바꿔…원천은 신제품 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424955
-- [ 이슈 앤 이슈 ] 부산·경남은행 합병론…울산시 지역금융의 향방은 (ajunews.com) https://www.ajunews.com/view/20261223183732752
-- 美 근원 PCE 3년만 최고치…연준 추가 금리 인상 힘 실려 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10979132?ref=naver
-- [2026년 결산] 국산 신약 42~45호 탄생…첨단 모달리티 확장 (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336604
-- [정책 이슈 알려줘] 산재 은폐 신고 포상금 최소 5만원부터 (segye.com) https://www.segye.com/newsView/20261223514890?OutUrl=naver
-- 소비심리 석달째 위축…“증시 악화·반도체 불확실성 영향” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747022&ref=A
-- 철도 상부부지에 복합공간 확보… 생활권 잇고 AI산업 육성 기대 (segye.com) https://www.segye.com/newsView/20261223515765?OutUrl=naver
-- 수도권 규제지역 등록임대아파트 88% 2028년까지 만기 [기로에 선 임대차... (etoday.co.kr) https://www.etoday.co.kr/news/view/2664025
-- '11만 회원' 중개사협회장 "생존 임계점…실수요자 거래 막는 규제 완화... (realty.chosun.com) https://realty.chosun.com/site/data/html_dir/2026/12/23/2026122301761.html
-- 매매 매물 늘리려다⋯저렴한 전셋집 줄어들 우려 [기로에 선 임대차시장... (etoday.co.kr) https://www.etoday.co.kr/news/view/2664627
-- 한은 지방이전, 무엇을 얻고 무엇을 잃나 (kukinews.com) https://www.kukinews.com/article/view/kuk202612230187?mtm_campaign=naver
-- 전셋값이 매매 가보다 3000만원 비싼 곳도… 서울 오피스텔 ‘깡통 전세 ’... (biz.chosun.com) https://biz.chosun.com/real_estate/real_estate_general/2026/12/24/SNWWSHC4YND5ZFQS5N57ZFQEWY/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 집값 기대 9개월 만에 최대폭 하락…소비심리 석 달째 위축 (ajunews.com) https://www.ajunews.com/view/20261223160935120
-- 증시 조정·반도체 불확실성에 소비심리 석 달째 하락 … 주택가격 전망... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350300.html
-- '증시조정' 여파 소비심리 석달째 위축…집값 전망도 '뚝' (asiatime.co.kr) https://www.asiatime.co.kr/article/20261223500430
-- 1부 오늘의 주요뉴스 (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nwtoday/article/10002816_37012.html
+- 美 근원 PCE 3년 만에 최고…금리 인상 우려에도 뉴욕증시 반등 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=762118
+- 미국증시 반등, 나스닥 2만5000선 회복…엔비디아 급등에도 남은 위험은 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16308213
+- LS에코에너지 29%대 도약…전선주 대부분 상승, LS 6%대·대한전선 2%대 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=638875
+- 신용보증기금, 12월 보증보험 브랜드평판 1위…기술보증기금 2위 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517480
+- [뉴욕증시]미·중 무역 휴전 6개월 연장…나스닥 1.1% ↑ (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122405334778537
+- [뉴욕증시] 美-中 무역휴전·산타랠리 기대…다우 5만선 회복 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=308542
+- 연봉 4억 거절하고 시골 보건소 간 의사..."돈 없는데 행복" (mt.co.kr) https://www.mt.co.kr/entertainment/2026/12/24/2026122406194017498
+- 일리노이주 재무관실, 미청구 자산 찾아주기 캠페인 (koreadaily.com) https://www.koreadaily.com/article/20261223135344018
+- KT&G, 건강기능식품 브랜드평판 1위…LG생활건강·HK이노엔 順 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517479
+- 다우 5만 탈환…물가 3년래 최고에도 엔비디아 4%↑[월스트리트in] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02177926645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 뉴욕증시, 연말 랠리 재개…나스닥 1.14%↑ (newsis.com) https://www.newsis.com/view/NISX20261224_0003922137
+- [아듀 2026-유통②대형마트] 홈플러스發 지각변동…'장보기 주도권' 쟁탈... (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103684
+- 청담 아파트 분신 시도 라이더가 일주일 만에 꺼낸 첫 마디 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296777&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- 美 반도체지수 1.75% 반등…미중 무역휴전 연장·엔비디아 4.4% 상승 (news1.kr) https://www.news1.kr/world/international-economy/6397311
+- 원전주 강세…한전기술 15%대, 두산에너빌리티 10%대, 모비스만 내려 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=638874
+- 장한별, 에이티즈·아일릿 제치고 12월 라이징 가수 평판 1위 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517476
+- 유로화 빠지자 달러 독주…더 힘겨워진 日 엔저 방어[마켓무버] (sedaily.com) https://www.sedaily.com/article/20130456?ref=naver
+- " 금리 0.75%p 오르면 서울 아파트값 11% 하락" (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nwtoday/article/10002839_37012.html
+- HJ중공업 4%대 선두…조선주 일제히 올라, HD현대중공업 1%대 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=638873
+- [N2 포커스] 면세가 버팀목인데…호텔신라, 매출 뒷걸음에 성장 동력 안... (news2day.co.kr) https://www.news2day.co.kr/article/20261223500251
+- 급하다고 꺼내 썼다간 '이자 폭탄'...마이너스통장 이제 5%도 옛말 (jibs.co.kr) https://www.jibs.co.kr/news/articles/articlesDetail/69077?feed=na
+- 뉴욕증시, 물가 우려에도 기술주 강세… 나스닥 1.1% 상승 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000004072
+- 연휴 앞둔 코스피, 반도체株 반등에 상승 무게…차익실현 경계 (ebn.co.kr) https://www.ebn.co.kr/news/articleView.html?idxno=1735109
+- 시카고 주택시장, 전미 최고 셀러 마켓 (koreadaily.com) https://www.koreadaily.com/article/20261223134353971
+- 코스피 ·코스닥 전 거래일(23일) 주요공시는...씨메스로보틱스, 50억원 ... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517471
+- 물가 우려 딛고 기술·우주항공주 강세 [ 미증시 특징주 ] (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612240009&t=NN
+- 퇴직금제도 15년 만에 대수술…기금형 도입해 운용체계 개편 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=762117
+- 2026 대한민국 지방재정대상' 오산시·목포시·울산 남구'…오산은 경기... (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=725850
+- [뉴욕증시] 미·중 무역 휴전 연장·엔비디아 반등에 나스닥 1.1% 상승 (g-enews.com) https://www.g-enews.com/view.php?ud=202612240636349325e250e8e188_1
+- [美증시] 인플레 악화에도 엔비디아 급등에 3대지수 상승...반도체 강세 (mediapen.com) https://www.mediapen.com/news/view/1146874

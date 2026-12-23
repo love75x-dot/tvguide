@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T12:08:46.277482+09:00",
+ "updated": "2026-12-23T13:08:45.346211+09:00",
  "hot": [
   {
    "name": "PV5",
-   "count": 74,
+   "count": 75,
    "prev": 1,
-   "rise": 1,
+   "rise": null,
    "moto": false,
    "why": [
     "판매 1위",
@@ -17,7 +17,7 @@
    "name": "렉스턴",
    "count": 15,
    "prev": 2,
-   "rise": -1,
+   "rise": null,
    "moto": false,
    "why": [
     "출시"
@@ -25,27 +25,17 @@
   },
   {
    "name": "GV90",
-   "count": 11,
+   "count": 10,
    "prev": 0,
-   "rise": 117,
+   "rise": null,
    "moto": false,
    "why": []
-  },
-  {
-   "name": "사이버트럭",
-   "count": 8,
-   "prev": 11,
-   "rise": 20,
-   "moto": false,
-   "why": [
-    "중고차 시세"
-   ]
   },
   {
    "name": "모델 Y",
    "count": 6,
    "prev": 3,
-   "rise": 1,
+   "rise": null,
    "moto": false,
    "why": [
     "판매 1위"
@@ -55,45 +45,58 @@
    "name": "싼타페",
    "count": 6,
    "prev": 19,
-   "rise": -27,
+   "rise": null,
    "moto": false,
    "why": [
     "판매 1위"
    ]
   },
   {
-   "name": "G90",
-   "count": 4,
-   "prev": 0,
-   "rise": -11,
+   "name": "사이버트럭",
+   "count": 6,
+   "prev": 13,
+   "rise": null,
    "moto": false,
    "why": [
-    "출시"
+    "중고차 시세"
    ]
   },
   {
-   "name": "아이오닉 5",
-   "count": 3,
-   "prev": 1,
-   "rise": -1,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "아반떼",
-   "count": 3,
+   "count": 4,
    "prev": 1,
-   "rise": -3,
+   "rise": null,
    "moto": false,
    "why": [
     "가격 인하"
    ]
   },
   {
-   "name": "셀토스",
+   "name": "G90",
+   "count": 4,
+   "prev": 0,
+   "rise": null,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
+  },
+  {
+   "name": "카니발",
    "count": 3,
-   "prev": 11,
-   "rise": -7,
+   "prev": 0,
+   "rise": null,
+   "moto": false,
+   "why": [
+    "중고차 시세",
+    "판매 1위"
+   ]
+  },
+  {
+   "name": "아이오닉 5",
+   "count": 3,
+   "prev": 1,
+   "rise": null,
    "moto": false,
    "why": []
   }

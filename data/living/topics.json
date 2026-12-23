@@ -1,14 +1,27 @@
 {
- "updated": "2026-12-23T12:08:46.277482+09:00",
+ "updated": "2026-12-23T13:08:45.346211+09:00",
  "topics": [
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 219,
+   "count": 221,
    "angles": [
-    "절약"
+    "절약",
+    "주의"
    ],
    "items": [
+    {
+     "title": "전기요금 차등제, 비수도권 발전사에 '비용 전가' 논란",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026122311230621329",
+     "t": "2026-12-23T13:02:00+09:00",
+     "by": "newsway.co.kr"
+    },
+    {
+     "title": "\"수십년 발전소 피해 인천시민 우롱, 산업용 전기요금 안 수정하라\"",
+     "link": "https://www.incheontoday.com/news/articleView.html?idxno=328227",
+     "t": "2026-12-23T12:58:00+09:00",
+     "by": "incheontoday.com"
+    },
     {
      "title": "충남 산업용 전기요금 , 내년 4월 최대 13.5원 인하",
      "link": "https://www.dynews.co.kr/news/articleView.html?idxno=879769",
@@ -26,25 +39,13 @@
      "link": "https://kpenews.com/View.aspx?No=4371230",
      "t": "2026-12-23T11:10:00+09:00",
      "by": "kpenews.com"
-    },
-    {
-     "title": "충남도, 내년 4월 산업용 지역별 차등 전기요금 제 시행... 최대 4648억 절...",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=521382",
-     "t": "2026-12-23T11:06:00+09:00",
-     "by": "newsworker.co.kr"
-    },
-    {
-     "title": "충남 기업들, 내년 4월부터 전기요금 연 최대 4648억 원 아낀다",
-     "link": "https://www.pressian.com/pages/articles/2026122308441439928?utm_source=naver&utm_medium=search",
-     "t": "2026-12-23T11:00:00+09:00",
-     "by": "pressian.com"
     }
    ]
   },
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 154,
+   "count": 152,
    "angles": [
     "추천"
    ],
@@ -84,11 +85,29 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 106,
+   "count": 109,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "인천장애인종합복지관, 엠씨넥스 후원금으로 취약계층 난방 용품 지원",
+     "link": "https://www.kmaeil.com/news/articleView.html?idxno=663230",
+     "t": "2026-12-23T12:56:00+09:00",
+     "by": "kmaeil.com"
+    },
+    {
+     "title": "겨울철 찬 바람과 난방 에 더 붉어지는 얼굴 ‘지루성피부염’ 신호",
+     "link": "http://www.cancerline.co.kr/html/27475.html",
+     "t": "2026-12-23T12:42:00+09:00",
+     "by": "cancerline.co.kr"
+    },
+    {
+     "title": "거창소방서, 겨울철 난방 용품 안전 사용 당부",
+     "link": "http://fpn119.co.kr/261334",
+     "t": "2026-12-23T12:26:00+09:00",
+     "by": "fpn119.co.kr"
+    },
     {
      "title": "GS칼텍스, 연말 에너지효율 개선 봉사…취약계층 난방 비 부담 완화",
      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331112",
@@ -100,35 +119,23 @@
      "link": "https://www.todayenergy.kr/news/articleView.html?idxno=307417",
      "t": "2026-12-23T11:36:00+09:00",
      "by": "todayenergy.kr"
-    },
-    {
-     "title": "GS칼텍스, 복지시설 난방 비 절감 지원…연말 봉사",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026122309570943553",
-     "t": "2026-12-23T09:58:00+09:00",
-     "by": "busan.com"
-    },
-    {
-     "title": "[ESG] GS칼텍스, 취약계층 난방 비 부담 낮춘다…에너지효율 개선 봉사활...",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=573054",
-     "t": "2026-12-23T09:40:00+09:00",
-     "by": "joongangenews.com"
-    },
-    {
-     "title": "난방 비 부담 낮추고 따뜻함 더하고…GS칼텍스 연말 봉사",
-     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230839",
-     "t": "2026-12-23T09:32:00+09:00",
-     "by": "energy-news.co.kr"
     }
    ]
   },
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 23,
+   "count": 24,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "18년째 표류하는 인천 계양 문화부지...관리비 갈등에 안전관리도 비상",
+     "link": "https://www.kmaeil.com/news/articleView.html?idxno=663199",
+     "t": "2026-12-23T12:34:00+09:00",
+     "by": "kmaeil.com"
+    },
     {
      "title": "18년째 멈춰 선 인천 계산동 문화부지… 매달 3000만원 관리비 에 안전 책...",
      "link": "https://www.viva100.com/article/20261223500400",
@@ -152,12 +159,6 @@
      "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1060870",
      "t": "2026-12-22T18:30:00+09:00",
      "by": "jjn.co.kr"
-    },
-    {
-     "title": "경남은행, 교통비·아파트 관리비 부담 덜어주는 카드 행사",
-     "link": "https://www.idomin.com/news/articleView.html?idxno=2022878",
-     "t": "2026-12-22T17:46:00+09:00",
-     "by": "idomin.com"
     }
    ]
   },
@@ -437,6 +438,44 @@
    ]
   },
   {
+   "name": "정리",
+   "kind": "정리·수납",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "물건 찾는 데만 하루 40분…한국인 정리 습관 어떻길래",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230071&t=NN",
+     "t": "2026-12-23T12:33:00+09:00",
+     "by": "wowtv.co.kr"
+    },
+    {
+     "title": "손님 온다고? 일단 숨겨!…오븐도 수납장으로 활용 한국인 ‘ 정리 기술...",
+     "link": "https://www.khan.co.kr/article/202612231003001",
+     "t": "2026-12-23T10:03:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "한국자격증협회, 정리 수납전문가 자격증 무료 수강 지원",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69952",
+     "t": "2026-12-21T15:10:00+09:00",
+     "by": "newsroad.co.kr"
+    },
+    {
+     "title": "'120억 펜트하우스' 장윤정, 냉장고 만 5대…\"도서관처럼 정리 \"",
+     "link": "https://www.mt.co.kr/entertainment/2026/12/21/2026122109272590712",
+     "t": "2026-12-21T09:47:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "우리의 뇌는 정리 를 싫어할까요?",
+     "link": "https://www.abcn.kr/news/articleView.html?idxno=95824",
+     "t": "2026-12-21T06:00:00+09:00",
+     "by": "abcn.kr"
+    }
+   ]
+  },
+  {
    "name": "고물가",
    "kind": "생활비·절약",
    "count": 4,
@@ -569,38 +608,6 @@
      "link": "https://www.yna.co.kr/view/AKR20261221017500030?input=1195m",
      "t": "2026-12-21T09:20:00+09:00",
      "by": "yna.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "정리",
-   "kind": "정리·수납",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "손님 온다고? 일단 숨겨!…오븐도 수납장으로 활용 한국인 ‘ 정리 기술...",
-     "link": "https://www.khan.co.kr/article/202612231003001",
-     "t": "2026-12-23T10:03:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "한국자격증협회, 정리 수납전문가 자격증 무료 수강 지원",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69952",
-     "t": "2026-12-21T15:10:00+09:00",
-     "by": "newsroad.co.kr"
-    },
-    {
-     "title": "'120억 펜트하우스' 장윤정, 냉장고 만 5대…\"도서관처럼 정리 \"",
-     "link": "https://www.mt.co.kr/entertainment/2026/12/21/2026122109272590712",
-     "t": "2026-12-21T09:47:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "우리의 뇌는 정리 를 싫어할까요?",
-     "link": "https://www.abcn.kr/news/articleView.html?idxno=95824",
-     "t": "2026-12-21T06:00:00+09:00",
-     "by": "abcn.kr"
     }
    ]
   },
@@ -766,22 +773,6 @@
    ]
   },
   {
-   "name": "배수구",
-   "kind": "청소·세탁",
-   "count": 1,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "욕실 배수구에 지퍼백 1장만 올려보세요…살림꾼들이 써먹는 비법이래...",
-     "link": "https://www.wikitree.co.kr/articles/1184439",
-     "t": "2026-12-20T13:00:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
    "name": "벽지",
    "kind": "인테리어·가구",
    "count": 1,
@@ -850,6 +841,20 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=428083",
      "t": "2026-12-23T00:10:00+09:00",
      "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "에너지바우처",
+   "kind": "생활비·절약",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "부여군, 에너지바우처 신청 31일까지 접수",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097504",
+     "t": "2026-12-21T13:34:00+09:00",
+     "by": "shinailbo.co.kr"
     }
    ]
   }

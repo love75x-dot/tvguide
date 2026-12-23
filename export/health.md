@@ -1,9 +1,9 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-24 07:10 (한국 시간)
+갱신: 2026-12-24 08:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 50건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능, 부작용
 - **독감** (질환·증상, 기사 41건) · 많이 다룬 방향: 에 좋은, 부작용
-- **폐암** (질환·증상, 기사 23건)
+- **폐암** (질환·증상, 기사 24건)
 - **유산균** (영양제, 기사 17건) · 많이 다룬 방향: 먹는 법
 - **다이어트** (운동·생활, 기사 15건) · 많이 다룬 방향: 먹는 법, 부작용
 - **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 에 좋은, 부작용
@@ -15,9 +15,17 @@
 - **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법, 부작용
 - **비염** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **염증** (질환·증상, 기사 8건) · 많이 다룬 방향: 먹는 법
-- **프로바이오틱스** (영양제, 기사 7건)
+- **유방암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- [2026 웰에이징 트렌드] 젊어 보이기보다 건강 하게…잘 늙는 법이 달라... (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103086
+- 성남시, 한파 취약계층 9000명 건강 챙긴다 (news1.kr) https://www.news1.kr/local/gyeonggi/6397343
+- 겨울철 배뇨장애, 남성은 전립선·여성은 방광 건강 살펴야 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02643686645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 혼자 산다고 외로운 건 아니다… 건강 좌우하는 건 '거주 형태'보다 '외로... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633489
+- [헬스로그 명의] 재발 위험 높은 뇌종양 '신경교종', 초기 적극적 치료... (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60423
+- 순천시, 응급의료기관 6곳과 한랭 질환 감시체계 운영 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=188162
+- 구로구시설 관리 공단, AI 기반 '스마트 임신 사전 건강 관리 프로젝트' 성... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2034931
+- 폐암·유방암 치료비 부담 완화 기대…항암요법 2건 급여기준 설정 (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2458357
 - [건강꿀팁] 겨울엔 '이것'의 색을 기록해 보세요…병원에 갈 때를 알려... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185948
 - 미세먼지 경보 효과 있다?… "실제 응급실 방문 줄어" (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71777
 - 담백한 맛에 필수아미노산 듬뿍…지금 먹기 좋은 참조기 (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34384
@@ -40,11 +48,3 @@
 - “매일 먹다간 심장 망가진다”… 당장 끊어야 하는 ‘의외의 음식’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302570.html
 - “밤에 먹으면 최악”… 15kg 감량한 김소영이 ‘꾹 참은 음식’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302710.html
 - 내일부터 마약류 처방 전 ‘DUR 확인’ 의무화…수면내시경·미용성형도... (medigatenews.com) https://www.medigatenews.com/news/2021874299
-- [2027 해외 유망주] 앨커미스 ① 수면장애 신약 2상 성공에 재평가 (newspim.com) https://www.newspim.com/news/view/20261224000006
-- 대상포진 앓은 노인, 1년 내 암 진단율 높았다… 미뤄둔 검진 꼭 받아라 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302794.html
-- 치매안심센터 등록했더니… 치료는 꾸준히, 돌봄 기회도 확대 (kmib.co.kr) https://www.kmib.co.kr/article/20261223501894
-- “아침 공복에 먹으면, 위장 췌장 공격”… 건강에 좋은 ‘이 음식 ’의... (kormedi.com) https://kormedi.com/?p=2930651
-- 기상·식사·운동·취침… 4개만큼은 ‘시간 말뚝’ 박자 (chosun.com) https://www.chosun.com/medical/2026/12/24/37WYMO4BWJFP5D7KIQPCEMVPTQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 2030 통풍 환자, 신장·방광암 위험 높아 (chosun.com) https://www.chosun.com/medical/2026/12/24/OYNHIEMKONGWFAOKDRMXCGNSDQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- [Dr.이은봉의 의학 연구 다이제스트] 운동 하면 부정맥 악화된다? 꾸준히... (chosun.com) https://www.chosun.com/medical/2026/12/24/6PLC7IAJI5EXFAFO2PUC33UCKQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 환자마다 다른 항암제를 만든다…맞춤형 mRNA 암 백신 시대 눈앞 (g-enews.com) https://www.g-enews.com/view.php?ud=202612232332292331fda4f5ab74_1

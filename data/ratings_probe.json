@@ -1,10 +1,10 @@
 {
- "at": "2026-12-24T07:10:44.272595+09:00",
+ "at": "2026-12-24T08:08:32.961754+09:00",
  "sample": {
   "1": {
    "success": true,
    "tab": "terrestrial-daily",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "market": "전국",
    "ch_group": 1,
    "precision": 1,
@@ -17,24 +17,24 @@
      "rank": 1,
      "channel": "KBS1",
      "program": "KBS1일일드라마(엄마가미쳤어요)",
-     "value": 11.3
+     "value": 11.7
     },
     {
      "rank": 2,
      "channel": "KBS2",
      "program": "KBS2일일드라마(욕망의덫)",
-     "value": 9.0
+     "value": 9.3
     }
    ],
-   "latest_daily": "2026-12-22",
+   "latest_daily": "2026-12-23",
    "latest_weekly": "2026-12-14 ~ 2026-12-20",
-   "latest_daily_raw": "20261222",
+   "latest_daily_raw": "20261223",
    "latest_weekly_raw": "20261214-20261220"
   },
   "2": {
    "success": true,
    "tab": "general-daily",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "market": "전국",
    "ch_group": 2,
    "precision": 3,
@@ -45,26 +45,26 @@
    "data": [
     {
      "rank": 1,
-     "channel": "TV CHOSUN",
-     "program": "TV조선뉴스9",
-     "value": 2.856
+     "channel": "채널A",
+     "program": "뉴스A",
+     "value": 3.123
     },
     {
      "rank": 2,
-     "channel": "JTBC",
-     "program": "JTBC뉴스룸",
-     "value": 2.814
+     "channel": "TV CHOSUN",
+     "program": "TV조선뉴스9",
+     "value": 2.868
     }
    ],
-   "latest_daily": "2026-12-22",
+   "latest_daily": "2026-12-23",
    "latest_weekly": "2026-12-14 ~ 2026-12-20",
-   "latest_daily_raw": "20261222",
+   "latest_daily_raw": "20261223",
    "latest_weekly_raw": "20261214-20261220"
   },
   "3": {
    "success": true,
    "tab": "cable-daily",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "market": "전국",
    "ch_group": 3,
    "precision": 3,
@@ -76,19 +76,19 @@
     {
      "rank": 1,
      "channel": "tvN",
-     "program": "두번째시그널<본>",
-     "value": 4.976
+     "program": "유퀴즈온더블럭<본>",
+     "value": 3.969
     },
     {
      "rank": 2,
-     "channel": "ENA",
-     "program": "크래시2<본>",
-     "value": 3.956
+     "channel": "YTN",
+     "program": "YTN뉴스특보",
+     "value": 2.864
     }
    ],
-   "latest_daily": "2026-12-22",
+   "latest_daily": "2026-12-23",
    "latest_weekly": "2026-12-14 ~ 2026-12-20",
-   "latest_daily_raw": "20261222",
+   "latest_daily_raw": "20261223",
    "latest_weekly_raw": "20261214-20261220"
   }
  }

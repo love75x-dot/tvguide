@@ -1,10 +1,10 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-24 07:10 (한국 시간)
+갱신: 2026-12-24 08:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **전기요금** (생활비·절약, 기사 235건) · 많이 다룬 방향: 절약, 주의
+- **전기요금** (생활비·절약, 기사 234건) · 많이 다룬 방향: 절약, 주의
 - **김장** (계절 살림, 기사 143건) · 많이 다룬 방향: 절약
 - **난방** (계절 살림, 기사 114건) · 많이 다룬 방향: 절약, 주의
-- **관리비** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약
+- **관리비** (생활비·절약, 기사 27건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 16건) · 많이 다룬 방향: 주의, 추천
 - **인테리어** (인테리어·가구, 기사 12건) · 많이 다룬 방향: 추천
 - **수납** (정리·수납, 기사 7건)
@@ -12,10 +12,10 @@
 - **곰팡이** (청소·세탁, 기사 6건)
 - **단열** (계절 살림, 기사 6건)
 - **정리** (정리·수납, 기사 6건)
+- **트리** (인테리어·가구, 기사 6건)
 - **할인** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약
 - **고물가** (생활비·절약, 기사 4건) · 많이 다룬 방향: 추천, 절약
 - **난방비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
-- **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 추천
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **단백질쉐이크** (식품) 클릭 ▲77% · 블로그 후기 473085
@@ -30,9 +30,18 @@
 - **호텔** (여가·생활편의) 클릭 ▲100% · 블로그 후기 13048673
 
 ## 대형마트소식
+- 트레이더스 많이 언급된 품목: 연말 홈파티, 롯데마트, 대형마트, CJ제일제당
 - 할인행사: 블프, 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 크리스마스 트리 켜자마자 재채기 폭발…14일 만에 곰팡이 포자 6배 뛰었... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854765
+- HD현대오일뱅크 임직원, 청소년 위한 산타 봉사 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=725863
+- 전기 남을 때 열로 저장해 난방에 활용…모닥불에너지·KAIST, 히트펌프 ... (venturesquare.net) https://www.venturesquare.net/1139757/
+- 광주상의 "산업용 전기요금 차등 적용..환영" (kjmbc.co.kr) https://kjmbc.co.kr/NewsArticle/1551788
+- 내년 4월 산업용 지역 요금 제 시행…서왕진 "한전·지역 발전사에 떠넘겨... (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=318477
+- [특집] 2026년 조경계 10대 뉴스 (lak.co.kr) http://www.lak.co.kr/news/boardview.php?id=24618
+- [심양섭의 정론직격] 블루 크리스마스: 화려한 트리, 닫힌 지갑, 텅 빈 ... (pennmike.com) https://www.pennmike.com/news/articleView.html?idxno=135167
+- 중국 특정 없는 안보 심사…미 에너지부, 전력망 규정안 제안 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122407011338608c1ed9d56c_1
 - [건강꿀팁] 겨울엔 '이것'의 색을 기록해 보세요…병원에 갈 때를 알려... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185948
 - 김성환 "석기시대 끝낸 건 기술…에너지 전환도 효율로 승부" [팩트앤뷰... (news1.kr) https://www.news1.kr/economy/trend/6396855
 - 청소기부터 주방 가전까지…샤크닌자 강세에 국내 가전주 어디로 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517481
@@ -45,11 +54,3 @@
 - 대한노인회 대전 서구지회, 한밭새마을금고서 32개 경로당에 난방 비 160... (100ssd.co.kr) https://www.100ssd.co.kr/news/articleView.html?idxno=215571
 - 써모스, 크리스마스 홈파티 ‘프라이팬’…"크고 작게, 메뉴따라" (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261208500393
 - 전기요금 새해에도 동결... 연료비 12.9원 인상 요인 반영 안 된 이유는... (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1200679
-- 인천시, 무의도 '분산에너지 특화지역' 지정 및 서해·검단구 상생 협약 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733256
-- [위키꿀팁] 남은 '밥' 냉동 소분 방법과 냉장 보관 하루 기준, 데우는 법 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185923
-- 농어업 가공·수산시설로 전기요금 지원 확대 제안…중간요금제도 논의 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=73073
-- 병영새마을금고, 적십자에 1000만원 상당 김장 기탁 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1076049
-- 옥동서 만든 전기 옥동서 쓴다…분산에너지(커뮤니티 마이크로그리드형... (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1076082
-- AI로 전기요금 낭비 잡은 논산시, 지방재정대상 대통령상 수상 (breaknews.com) http://www.breaknews.com/1263520
-- 부산관광공사, 연탄 3,000장으로 에너지 취약계층에 온기 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726610
-- 홈플러스 센텀점 ‘단전’…입점 상인 피해 호소 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746912&ref=A

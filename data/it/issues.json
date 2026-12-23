@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T07:10:47.916626+09:00",
+ "updated": "2026-12-24T08:08:37.232001+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 39,
+   "count": 37,
    "items": [
     {
      "title": "외교부 영사안전콜센터 해킹 ...전·현직 상담관 정보 유출",
@@ -38,8 +38,44 @@
    ]
   },
   {
+   "name": "개인정보 유출",
+   "count": 14,
+   "items": [
+    {
+     "title": "홈플러스, 임직원 8700명 개인정보 유출 …긴급 보안 조치",
+     "link": "https://www.dailian.co.kr/news/view/1731473/?sc=Naver",
+     "t": "2026-12-24T08:10:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "홈플러스, 직원 8700여명 개인정보 유출 …고객 피해 정황 없어",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103779",
+     "t": "2026-12-24T06:52:00+09:00",
+     "by": "newsian.co.kr"
+    },
+    {
+     "title": "홈플러스, 이번엔 해킹 악재…직원 8700여 명 개인정보 유출",
+     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2322944",
+     "t": "2026-12-23T22:23:00+09:00",
+     "by": "daejonilbo.com"
+    },
+    {
+     "title": "홈플러스 해킹 에 임직원 8700명 개인정보 유출 …고객 피해 정황 없어",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=06182806645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-23T22:12:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "홈플러스, 사내 정보 시스템 뚫렸다…임직원 개인정보 유출 에 사과",
+     "link": "https://www.news1.kr/industry/distribution/6397218",
+     "t": "2026-12-23T21:37:00+09:00",
+     "by": "news1.kr"
+    }
+   ]
+  },
+  {
    "name": "렉스턴 PHEV",
-   "count": 15,
+   "count": 12,
    "items": [
     {
      "title": "[비즈+]KGM, 첫 플러그인 하이브리드 '렉스턴 PHEV' 공개…4390만원부터",
@@ -74,45 +110,27 @@
    ]
   },
   {
-   "name": "개인정보 유출",
-   "count": 14,
-   "items": [
-    {
-     "title": "홈플러스, 직원 8700여명 개인정보 유출 …고객 피해 정황 없어",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103779",
-     "t": "2026-12-24T06:52:00+09:00",
-     "by": "newsian.co.kr"
-    },
-    {
-     "title": "홈플러스, 이번엔 해킹 악재…직원 8700여 명 개인정보 유출",
-     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2322944",
-     "t": "2026-12-23T22:23:00+09:00",
-     "by": "daejonilbo.com"
-    },
-    {
-     "title": "홈플러스 해킹 에 임직원 8700명 개인정보 유출 …고객 피해 정황 없어",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=06182806645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-23T22:12:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "홈플러스, 사내 정보 시스템 뚫렸다…임직원 개인정보 유출 에 사과",
-     "link": "https://www.news1.kr/industry/distribution/6397218",
-     "t": "2026-12-23T21:37:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "외교부 영사안전콜센터 해킹 …상담관 등 직원 210명 개인정보 유출",
-     "link": "https://www.donga.com/news/Politics/article/all/20261223/135257733/1",
-     "t": "2026-12-23T20:25:00+09:00",
-     "by": "donga.com"
-    }
-   ]
-  },
-  {
    "name": "반도체",
-   "count": 19,
+   "count": 20,
    "items": [
+    {
+     "title": "대중 반도체 규제법 버텨낸 코스피…동맹국 반발 확산 [마켓 프리뷰]",
+     "link": "https://biz.sbs.co.kr/article_hub/20000354783?division=NAVER",
+     "t": "2026-12-24T07:31:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "고객사 자금으로 짓는 반도체 기판 공장…삼성전기·LG이노텍, 증설 확...",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724960",
+     "t": "2026-12-24T07:30:00+09:00",
+     "by": "digitaltoday.co.kr"
+    },
+    {
+     "title": "[투자 체크 포인트] PCE 3.4% 3년래 최고... 반도체 수출통제법 향방",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308543",
+     "t": "2026-12-24T07:24:00+09:00",
+     "by": "financialpost.co.kr"
+    },
     {
      "title": "AI 반도체 판도 바뀐다…내년 맞춤형 칩 출하량 GPU 추월, 구글 HBM 수요...",
      "link": "https://www.edaily.co.kr/News/Read?newsId=02151686645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -124,24 +142,42 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=854740",
      "t": "2026-12-24T06:30:00+09:00",
      "by": "jemin.com"
+    }
+   ]
+  },
+  {
+   "name": "보안",
+   "count": 14,
+   "items": [
+    {
+     "title": "홈플러스, 임직원 8700명 개인정보 유출 …긴급 보안 조치",
+     "link": "https://www.dailian.co.kr/news/view/1731473/?sc=Naver",
+     "t": "2026-12-24T08:10:00+09:00",
+     "by": "dailian.co.kr"
     },
     {
-     "title": "中, 희토류 수출 전면 금지까지 검토…美 반도체 법에 맞불",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01938486645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-24T06:16:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "AI혁신과 보안 인재 양성의 동행[MT시평/장항배]",
+     "link": "https://www.mt.co.kr/opinion/2026/12/24/2026122110524158866",
+     "t": "2026-12-24T07:29:00+09:00",
+     "by": "mt.co.kr"
     },
     {
-     "title": "반도체 타고 살아난 건설 수주⋯중견·지방 건설사는 여전히 한파",
-     "link": "https://www.etoday.co.kr/news/view/2664700",
-     "t": "2026-12-24T06:02:00+09:00",
-     "by": "etoday.co.kr"
+     "title": "[이나인페이 IPO 재점검] ④이사회도 공모자금도 '보안은 뒷전'",
+     "link": "https://theviewers.co.kr/View.aspx?No=4370303",
+     "t": "2026-12-24T07:02:00+09:00",
+     "by": "theviewers.co.kr"
     },
     {
-     "title": "반도체 가 먹여 살린 건설 업계 …3분기 건설공사 계약액 77조원",
-     "link": "https://biz.heraldcorp.com/article/10978833?ref=naver",
-     "t": "2026-12-24T06:01:00+09:00",
-     "by": "biz.heraldcorp.com"
+     "title": "AI로 해킹 빨라지는데…韓, 보안 패치 기한·책임 명문화 시급",
+     "link": "https://www.etnews.com/20261223000326",
+     "t": "2026-12-24T05:02:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "연말 금융사기 주의…가족과 함께 보안 점검하세요",
+     "link": "https://www.radiokorea.com/news/article.php?uid=513564",
+     "t": "2026-12-24T00:46:00+09:00",
+     "by": "radiokorea.com"
     }
    ]
   },
@@ -149,6 +185,12 @@
    "name": "에이전트",
    "count": 11,
    "items": [
+    {
+     "title": "[평가와전망: 에이전틱 네트워킹] \"네트워크 운영 인터페이스, 에이전트...",
+     "link": "https://www.datanet.co.kr/news/articleView.html?idxno=301605",
+     "t": "2026-12-24T08:00:00+09:00",
+     "by": "datanet.co.kr"
+    },
     {
      "title": "[AI 비서 ①] 한 달 새 17배…챗GPT보다 빠른 AI 에이전트 확산",
      "link": "https://www.ddaily.co.kr/page/view/2026122217064977652",
@@ -172,48 +214,6 @@
      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2507923",
      "t": "2026-12-23T19:59:00+09:00",
      "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "[1분영상] '코스닥 입성' 제논, AI 에이전트 마켓플레이스 추진…내년엔...",
-     "link": "http://www.paxetv.com/news/articleView.html?idxno=290230",
-     "t": "2026-12-23T18:44:00+09:00",
-     "by": "paxetv.com"
-    }
-   ]
-  },
-  {
-   "name": "보안",
-   "count": 13,
-   "items": [
-    {
-     "title": "[이나인페이 IPO 재점검] ④이사회도 공모자금도 '보안은 뒷전'",
-     "link": "https://theviewers.co.kr/View.aspx?No=4370303",
-     "t": "2026-12-24T07:02:00+09:00",
-     "by": "theviewers.co.kr"
-    },
-    {
-     "title": "AI로 해킹 빨라지는데…韓, 보안 패치 기한·책임 명문화 시급",
-     "link": "https://www.etnews.com/20261223000326",
-     "t": "2026-12-24T05:02:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "연말 금융사기 주의…가족과 함께 보안 점검하세요",
-     "link": "https://www.radiokorea.com/news/article.php?uid=513564",
-     "t": "2026-12-24T00:46:00+09:00",
-     "by": "radiokorea.com"
-    },
-    {
-     "title": "스타크래프트2, 악성코드 유포 정황… 게임 콘텐츠 유통망 보안 비상",
-     "link": "https://www.gameshot.net/common/con_view.php?code=GA6b2bda6a54ae7",
-     "t": "2026-12-23T23:30:00+09:00",
-     "by": "gameshot.net"
-    },
-    {
-     "title": "[기고] 양자·AI 위협 앞에 선 비트코인과 이더리움, 보안 과제는",
-     "link": "https://byline.network/?p=9004111222633203",
-     "t": "2026-12-23T21:48:00+09:00",
-     "by": "byline.network"
     }
    ]
   }

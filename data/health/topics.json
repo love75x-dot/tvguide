@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:10:47.916626+09:00",
+ "updated": "2026-12-24T08:08:37.232001+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -88,9 +88,15 @@
   {
    "name": "폐암",
    "kind": "질환·증상",
-   "count": 23,
+   "count": 24,
    "angles": [],
    "items": [
+    {
+     "title": "폐암·유방암 치료비 부담 완화 기대…항암요법 2건 급여기준 설정",
+     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2458357",
+     "t": "2026-12-24T07:20:00+09:00",
+     "by": "ccdailynews.com"
+    },
     {
      "title": "“흡연의 끝은 폐암”…담뱃갑 경고 23일부터 더 강화",
      "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979160",
@@ -114,12 +120,6 @@
      "link": "https://www.ikunkang.com/news/articleView.html?idxno=52051",
      "t": "2026-12-23T08:16:00+09:00",
      "by": "ikunkang.com"
-    },
-    {
-     "title": "[한 손 뉴스] 담뱃갑에 ‘흡연의 끝은 폐암’…더 섬뜩한 경고 문구 싣...",
-     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261223.22002007427",
-     "t": "2026-12-22T19:07:00+09:00",
-     "by": "kookje.co.kr"
     }
    ]
   },
@@ -565,6 +565,46 @@
    ]
   },
   {
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "폐암·유방암 치료비 부담 완화 기대…항암요법 2건 급여기준 설정",
+     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2458357",
+     "t": "2026-12-24T07:20:00+09:00",
+     "by": "ccdailynews.com"
+    },
+    {
+     "title": "유방암 치료 뒤 안심했는데⋯심장병·뇌졸중 위험 예상의 2배",
+     "link": "https://kormedi.com/?p=2930025",
+     "t": "2026-12-23T11:26:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "유방암 생존자 심혈관 질환 위험, 기존 예측치보다 2배 높아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633053",
+     "t": "2026-12-22T19:02:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "꾸준한 유방암 검진…진단 후 5년 내 사망 위험 53% 낮아",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424828",
+     "t": "2026-12-22T14:56:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "유방암 검진, 한 번보다 꾸준히…5년 사망 위험 최대 53% 낮아",
+     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/22/20261222500152?wlog_tag3=naver",
+     "t": "2026-12-22T14:46:00+09:00",
+     "by": "seoul.co.kr"
+    }
+   ]
+  },
+  {
    "name": "프로바이오틱스",
    "kind": "영양제",
    "count": 7,
@@ -599,46 +639,6 @@
      "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145850",
      "t": "2026-12-22T10:22:00+09:00",
      "by": "medisobizanews.com"
-    }
-   ]
-  },
-  {
-   "name": "유방암",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "유방암 치료 뒤 안심했는데⋯심장병·뇌졸중 위험 예상의 2배",
-     "link": "https://kormedi.com/?p=2930025",
-     "t": "2026-12-23T11:26:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "유방암 생존자 심혈관 질환 위험, 기존 예측치보다 2배 높아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633053",
-     "t": "2026-12-22T19:02:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "꾸준한 유방암 검진…진단 후 5년 내 사망 위험 53% 낮아",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424828",
-     "t": "2026-12-22T14:56:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "유방암 검진, 한 번보다 꾸준히…5년 사망 위험 최대 53% 낮아",
-     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/22/20261222500152?wlog_tag3=naver",
-     "t": "2026-12-22T14:46:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "정기적 유방암 검진 사망률 낮춘다 ...최대 57%까지 낮춰",
-     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172660&ref=naverpc",
-     "t": "2026-12-22T12:40:00+09:00",
-     "by": "medicaltimes.com"
     }
    ]
   },

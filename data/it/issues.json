@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-23T22:10:47.864654+09:00",
+ "updated": "2026-12-23T23:08:36.853846+09:00",
  "all": [
+  {
+   "name": "해킹",
+   "count": 35,
+   "items": [
+    {
+     "title": "한전 \"지난달 해킹 사건때 비공개 군사 정보 6건 유출 \"",
+     "link": "https://news.jtbc.co.kr/article/NB12334565?influxDiv=NAVER",
+     "t": "2026-12-23T23:14:00+09:00",
+     "by": "jtbc.co.kr"
+    },
+    {
+     "title": "한전 해킹 , 軍 비공개 자료까지 털렸다… 한 달 만에 사과",
+     "link": "https://biz.chosun.com/industry/company/2026/12/23/T6FTBSHWHNEAJBLIYHEOF2EWSU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-23T22:56:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "한전 \"지난달 해킹 으로 비공개 군사 정보 6건 유출 \"",
+     "link": "https://www.yna.co.kr/view/AKR20261223181400003?input=1195m",
+     "t": "2026-12-23T22:30:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "홈플러스, 이번엔 해킹 악재…직원 8700여 명 개인정보 유출",
+     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2322944",
+     "t": "2026-12-23T22:23:00+09:00",
+     "by": "daejonilbo.com"
+    },
+    {
+     "title": "홈플러스 해킹 에 임직원 8700명 개인정보 유출 …고객 피해 정황 없어",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=06182806645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-23T22:12:00+09:00",
+     "by": "edaily.co.kr"
+    }
+   ]
+  },
   {
    "name": "렉스턴 PHEV",
    "count": 18,
@@ -38,45 +74,15 @@
    ]
   },
   {
-   "name": "해킹",
-   "count": 34,
-   "items": [
-    {
-     "title": "홈플러스 해킹 에 임직원 8700명 개인정보 유출 …고객 피해 정황 없어",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=06182806645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-23T22:12:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "바다 위 선박도 해킹 공격 표적..대책은?",
-     "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=293284",
-     "t": "2026-12-23T21:52:00+09:00",
-     "by": "busanmbc.co.kr"
-    },
-    {
-     "title": "한전 \"지난달 해킹 당시 비공개 군사자료도 유출 \"",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612232059380580",
-     "t": "2026-12-23T20:59:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "한국신용카드결제 해킹 … 암호화된 카드번호 유출",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248915",
-     "t": "2026-12-23T20:54:00+09:00",
-     "by": "safetimes.co.kr"
-    },
-    {
-     "title": "외교부 영사안전콜센터 해킹 …상담관 등 직원 210명 개인정보 유출",
-     "link": "https://www.donga.com/news/Politics/article/all/20261223/135257733/1",
-     "t": "2026-12-23T20:25:00+09:00",
-     "by": "donga.com"
-    }
-   ]
-  },
-  {
    "name": "개인정보 유출",
-   "count": 17,
+   "count": 15,
    "items": [
+    {
+     "title": "홈플러스, 이번엔 해킹 악재…직원 8700여 명 개인정보 유출",
+     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2322944",
+     "t": "2026-12-23T22:23:00+09:00",
+     "by": "daejonilbo.com"
+    },
     {
      "title": "홈플러스 해킹 에 임직원 8700명 개인정보 유출 …고객 피해 정황 없어",
      "link": "https://www.edaily.co.kr/News/Read?newsId=06182806645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -100,12 +106,6 @@
      "link": "https://www.globale.co.kr/news/articleView.html?idxno=42459",
      "t": "2026-12-23T20:12:00+09:00",
      "by": "globale.co.kr"
-    },
-    {
-     "title": "홈플러스 덮친 해킹 사고…임직원 8700여 명 개인정보 유출",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=174617",
-     "t": "2026-12-23T20:02:00+09:00",
-     "by": "iminju.net"
     }
    ]
   },
@@ -147,7 +147,7 @@
   },
   {
    "name": "보안",
-   "count": 17,
+   "count": 16,
    "items": [
     {
      "title": "[기고] 양자·AI 위협 앞에 선 비트코인과 이더리움, 보안 과제는",

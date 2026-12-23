@@ -1,15 +1,13 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-23 22:10 (한국 시간)
+갱신: 2026-12-23 23:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 에일리·최시훈, 이혼 배경…"더는 사랑하지 않아, 이혼 과정 놀랍도록... (기사 28건) https://news.nate.com/view/20261222n33737
 - "다 제 짝이 있구나" 송혜교, 이혼 7년만 결혼식에서 '눈물'…'덜덜' 떨기... (기사 3건) https://news.nate.com/view/20261222n23047
+- 유연석, '46세' 장나라 동안 외모에 깜짝…"저보다 3살 누나" (틈만나면) (기사 3건) https://news.nate.com/view/20261222n35784
 - 넷플 제대로 일냈다…韓 1위 찍고 글로벌 톱10까지→송혜교·공유 앞세운 7... (기사 3건) https://news.nate.com/view/20261222n22133
-- '임신' 박은영, 하루에 몇 끼를 먹는 거야…입덧 제로 근황(밥은영) (기사 2건) https://news.nate.com/view/20261222n36201
-- 박군, ♥한영 시험관 시술 27차례 끝에 중단…"아내는 지금도 하자고" [남... (기사 2건) https://news.nate.com/view/20261222n02440
-- 김혜수 희생도 안 통했나…조우진, 대통령 후보됐다 "충격" ('두번째 시그... (기사 2건) https://news.nate.com/view/20261222n36725
+- '임신' 박은영, 하루에 몇 끼를 먹는 거야…입덧 제로 근황(밥은영) (기사 3건) https://news.nate.com/view/20261222n36201
 - 삭발했던 송혜교 아역, 머리 이만큼 자랐어? 이하늬도 "숙녀 됐네" 뭉클 (... (기사 3건) https://news.nate.com/view/20261222n31805
 - 유재석이 무서운 이유…아침엔 시상식·오후엔 지예은 결혼식, 그 와... (기사 1건) https://news.nate.com/view/20261223n01865
-- 표인봉 아내, 이혼 결심 후 딸과 美로 떠났다 "떨어지고 나니 매일 울어" (... (기사 4건) https://news.nate.com/view/20261223n05274
 - '르세라핌' 사쿠라, 산타 의상에 엇갈린 시선…"귀엽다" vs "속옷 ... (기사 2건) https://news.nate.com/view/20261223n11757
 - "미모가 그대로잖아" 핑클 22년만 완전체 컴백 리얼리티 나온다(핑클컴퍼니... (기사 1건) https://news.nate.com/view/20261223n07696
 - 고은아 월세 훔친 여배우 누구? 추측 난무…김영옥도 "도둑X" 분노 (기사 4건) https://news.nate.com/view/20261223n16295
@@ -18,38 +16,40 @@
 - 아이유에 카드 맡겨놨나? 억지 강요 악플 눈살 [이슈&톡] (기사 2건) https://news.nate.com/view/20261223n15921
 - '사생활 논란' 황정민, "살 더 빠졌다"더니…수척해진 얼굴 [엑's 이슈] (기사 2건) https://news.nate.com/view/20261223n15457
 - '나솔' 34기 한의사 영자, 공무원 영철 아직 못 잊었다…"1% 정도 안 잊어" (기사 1건) https://news.nate.com/view/20261223n18446
-- 샤이니 키, 뭐하고 사나 했더니…열기구 가득한 하늘 아래 포착 (기사 1건) https://news.nate.com/view/20261223n15255
 - 김유정·박진영, 美타임도 사로잡았다…'100일의 거짓말' 올해 K드라마 1... (기사 1건) https://news.nate.com/view/20261223n17455
 - 2AM 창민, 잘나가던 가수가 어쩌다…'방문 판매'까지 뛰어든 사연 (기사 1건) https://news.nate.com/view/20261223n18797
+- '국민 첫사랑' 수지도 집에선 무서운 누나…남동생 정수리를 숟가락으... (기사 1건) https://news.nate.com/view/20261223n19681
+- 백종원X안성재, 이번에도 입 안 연다…'흑백요리사' 제작발표회 두 시즌 ... (기사 2건) https://news.nate.com/view/20261223n23649
+- 이경규 딸 이예림, 시드니서 입은 레오파드 수영복…더 예뻐진 근황 (기사 4건) https://news.nate.com/view/20261223n22165
 
 ## 최근 연예 기사
+- tvN, '에이판 스타 어워즈' 편성…후보 2026년 방영 드라마 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4Vk9XOGFOMEtTd1ZSV3U2NmNHNkszN3ViLWF3REpjcmRMdHNsdXRGckU1Zk1FbHpNZnV3RkpDbGdsc1VxRVpxLWNaMnZOMHhXaFcyOGhR?oc=5
+- 뮤직뱅크는 방송이 없어도 순위가 발표돼요! 연말에는 컴백하는 아이돌이 없기 때문에 음원 성적이 좋은 | SpinSpin 리퀘박스 (Howl.link) https://news.google.com/rss/articles/CBMiO0FVX3lxTFBpRzlhZHNkdG9iX1pJYXF3cDJQenNRS1kyRm1zaWttN1VjRGZZSDlJYkUzMlZaaGpwdHhj?oc=5
+- 조혜련 "여자 연예인 싸움 1위? 노사연…나는 3위" (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE1WX3l1YjFVaFZoVE5lYnZiU0k3UHRsbTBmNHRVemxTOGszRV9KRDVuNGhWNmlfSW5aak43MUwwam05YVoxMGoydnktY0xzdXcycXFPVG9SVDJDZFRyZldiSFNlYzhoc2pwTzVVX3luZERBQ1VS?oc=5
+- [영상] 전소영, '심쿵 유발 손키스'(APAN 스타 어워즈) (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE55RV9rY0xWaG9SRE5fZDBUNEVCMlYyMjEtVVBEbFlRcVh6eEQ4NkxacV9OUms4bHNPTFJSdG1LRjI3QUVKLVNVWmpzZXZOaGdWX1A3RGgzOGdSd1FFd2dpYV9ycjhUcnlwUU1qM1BqRVE1d3R0?oc=5
+- 황윤성, 트로트 경연 넘어 댄스·예능 무대까지 (제주교통복지신문) https://news.google.com/rss/articles/CBMiYEFVX3lxTE05YmVwZHVjQXFIdU5YTWJsTVRPeW0wZkVFV0NRRk55S3VIQVVacTRaTU1LeHZac0daT0haUjE2a1RWYV9wb2F4NHIybklBenJtd001LXcwdDB0U3F5Vjc3MQ?oc=5
+- '유퀴즈' 수지, '국민 첫사랑' 수식어에 애정…"시간이 흐를수록 좋아" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aTUhGS0xfNUxtZmlTWkNHZVNmSmhNYWZaR3ZKb2RiMkZlZml3Ukg0OTVSUk9XMFFmRHpORnZyOWlfWFoySWNDY2EwRXNkYXlFWTRBZDZQNGM4NFFZaGdnbWl4a0JCZw?oc=5
+- 새해가 기다려지는 2027 디즈니 플러스 한국 오리지널 드라마 라인업 (Marie Claire Korea) https://news.google.com/rss/articles/CBMic0FVX3lxTE5FcmlwMzlPbXo4b0p1NVM1NGRWeG5icDMtcHBDdWcwU0NtVDYySXdlODNnTXQ2ajFkYkRMU2lzUDdpYUJrT3ZQMF9hVVByRC1oZ1Z1eU9lYjJMdlZTbVRHa3FLT0pqOE5hdzhQel9aUmxLVlU?oc=5
+- '라디오스타' 2AM 창민, 가수 은퇴 고민한 이유 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFAyZ1JEWkpZRGRGWWN1T1RvN3VMeDF3cTNVbllmb0I5MkR3YTVGaWhGcC1mN2wtSWQ2bFBCT01hWDFaZ1FzdTkyaUpNaHd6SnpMV0VSemdoSEJUV05PTDRFNUJyY2FRMThEQ2I1SVd3?oc=5
+- '7년 열애' 정유미, ♥강타와 커플링 끼고 플리마켓 알바 "나 잘하냐?" [핫피플] (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NeE14YVVfdFE4MmdTVE5Pc0FOWDN5emd1eEx5X2hGd1pyeGoxSlZYc0dPVWtiRV9pSW54b1p3eTJ2N21UZTF3cFdhN01KdHRVdG5Fcg?oc=5
+- 김우빈·서은수 vs 한효주·공명, 같지만 다른 두 야구 드라마로 맞붙는다 [엑's 이슈] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CTWtGLWxzckVObVNsbGNBYnlNMzBGTzJ4SVlrTzRybGdlbnlmSlZMQXdtZ253QjJHMkdwdkxtSVFhalBYV2hmTW1KMDQ3cVZtRjVIUQ?oc=5
+- '심형탁♥' 사야, 쌍둥이 임신 직접 고백 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE5mMXlYcVk0Rm1kQjFYbFhSZHRQOTVzb19aR05mRGZrbUpSMk5vOXVmZU5UZVl6Zi1NcnZldXEzcjR0TlNZRDNaTkx3Uy1XV2JjTmVaT3VkcnEzdXczaFBGVXV5dzc5dHA1bzFGMUl3?oc=5
+- 채시라, 한국 드라마 여정 돌아보더니 환한 미소 담은 근황 [MHN:피드] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZSDBDMFl3MnVfY0VsQVpLa2hudHJQaVA1YjUxbGNaWkVaNVVZMUNEU1VFeFFZUEZlTVdvSGhhQUJieEpJcUVzcVZJWFYwcDhybGxmcGNIamNHQ042cjBQR3k3WQ?oc=5
 - ‘문무’ 이현욱, 피 묻은 얼굴에 왕좌 실루엣까지…결방 달랠 스페셜 포스터 공개 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jdHI4SFpNS2FUYU8yV3J2RFdlTXFLV0E2RlcwMW1WX0ZxVWVpdHg0REs2aUszZWZtZnNxbEZ4WDhMMlEzOUV6aWdVV0R3UDE3cG1feEhR?oc=5
 - '영재발굴단' 최초의 '개미 영재' 유채아 등장 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE5EYXlDVDNULV9aaWdxVlNlLUZYN3o0cWwyMzVPOVlIcXdUQ3hyNVlhS3VzRTlLNWFNVmt4aG9Pb0Z2NlZuaGEtbWVmSVlIejJmNGRxVlp2Yjg4LWpXM3ZCSlpzUE9QcTJtdHM4VWZR?oc=5
+- '생로병사의 비밀' 어깨 통증, 방치하면 봉합 불가까지? (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE9DdGREdk5IRmtpX2xTaHA2enk1VHhzUjZPME9Ybkx6bmh5dWNsSzM2a2FiM3R1ZDJFd3oyZmJkZVVhTDdtYV9yWW9KblBMNmdNZ2VWcGVtcm9NUV9JcEpvQ3BZUHg5ZHV2eUt5elVR?oc=5
 - 김연경 ‘신인감독 김연경2’ MBC 예능 부문 수상 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QQzZJbXlVblNfMXZHdXdKQnBmTHlnTURPSTBleW9wYlpMV2FIaDBQZ05xazh0MFNySDZQTndZVGxhS1EwS1pNYm9TSQ?oc=5
 - ‘신의 구슬’ 이성민, 정진영 명령 거역했다…양수척 둘러싼 충돌 7회 26일 방송 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RNXJFTGJMbnhONFAyR2FHcnBrRGdBd01obGZDTnJEdlE3V3RHem03dGtXZjNpNzVhenlvenJwUXYta1V3SWx1RVpBUUk2M2RkUE51ZFBR?oc=5
 - '결혼·임신 발표 ' 허경환, ♥아내 사진 공개..AI 합성 의심 등장 "존재하는 사람이야?" (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTFBBT0JOUVpEcDhLZ1BlS3Q1V0stNGJ2NzJ3RHJKd01hOUNRelJ1RjJJMkRmZFhHRi1Qb0ZycXdIaERFTk1nc3k0aGxaN3VXM2dPUDlHOFZvTXdyc2toeXhYYkJ1Yl9Nd3Y4UkVMbWptTlliQU0?oc=5
-- 채시라, 한국 드라마 여정 돌아보더니 환한 미소 담은 근황 [MHN:피드] (mhnse.com) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZSDBDMFl3MnVfY0VsQVpLa2hudHJQaVA1YjUxbGNaWkVaNVVZMUNEU1VFeFFZUEZlTVdvSGhhQUJieEpJcUVzcVZJWFYwcDhybGxmcGNIamNHQ042cjBQR3k3WQ?oc=5
 - 최상문, 이재시·이승훈 연이은 하이파이브에..."가장 질투 많이 나는 날" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wZVpzZmNlN25ONVd1QzNXLVhDeXg3MXlZYkRGOXU2bXlmRFgyOGNqbXg0UTBlSWRXTkV4YXNIU3VObXduc2h5eHFNank4MXhmN215R25oMkNSUEt2am5IOWZFYzhDQQ?oc=5
 - 가수 황윤성, 트로트부터 댄스·예능까지 섭렵한 매력 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE5vbjZ4SWlzam1HaVdCV1FQTm92Rmtzd3Z6SXpkQzgtRHRfVFZ2SlpNTVJuYzlleHV0aHQtN0ZjR24yM3B3VDRhZjRSeWYxWnZQSmdzMGZEbHNNeHBkZG5fTWRNdXVCS010Z3FSU0pR?oc=5
 - 구더기 들끓는 '불로유'의 실체…'악인취재기' 허경영 편 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE1STHVwTmJTR2g3YUVTcURxaHVqc094VFFtOTM4d1JuaVdMU0VxYXNpcDZPMEVvSENoS1ZqMlhHT3hXZzBtS1RaZU5jUmJQcVVFTUljUEZsalhuLTIyTVlMSXR0dUcybXduMnNWY3NB?oc=5
 - 귀 빨개진 허경환...한 달 전 '결혼·임신' 들켰다? 무속인 예언 '소름' (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBMc0lrMUQtVnNiTTFxZlo0SkFVN0t3WndQN2duVkd5b0JQNVVLVTlLeWRLYlhlcEQ2QXUycmpwblBWN1d4RTY4WTF4VHlUUFBtb0dYU2YxNnZ0bFJjM1FiUW0xbExkQ3lvT0xGOFVfYy0zVlnSAXhBVV95cUxPR0F3Ull3em1yWFFKNHpmbVJsYjF3VVBWaW1qNTZKVExnUjdjSzZpWlBLQXFDZXhMcG9CTzdHRk5OS1FYQmlkaFZvVWJDUGZTMTd5WlRkUVM4V1JvYkJnRUFEUzlpY3kzZjZpM2VnN1RtV1pRNXBPR3k?oc=5
-- '내 새끼의 연애3' 이승훈, 몰표 받고 이재시 지목…예상 밖 선택 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zWU9ZQjVjQWhpcmhHVGZJZXExNTg2dWs5cl83ak0yWmNiY3VPQlpjcWZfVHV5UjhqX0VjMzhCNXpJZm91MTRDYXpvSTZnSmNGWl9kdk9tNDdmc1FsTE45ZFFac0kwdw?oc=5
-- '내 새끼의 연애3' 정민재, 이재아·이재시 동시 선택…아빠들 당황 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE50MWlJTjN0czVZU21qY2FxV0lHTjFZSTBsVjJ0dFJ3MnFlcGlMMGNla1ZGSWhMb251X290T0ZSMzdndlBEckRHamZ0UUFjUzJfa0ZjOThYZ2phREF3XzV0VVoyRTR3Zw?oc=5
+- “너 하나는 내가 책임질 수 있다”…원진서, 윤정수와 결혼 결심한 이유 (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTE9yUjYwUkE5YkViLTdFMGs4MVlxbENQNmN4VlgzNndfWW50X1VEODMwN1FQNTZHczd3aWNNeTZ6T25fR0FJT2t6X0cxN1hTYnNabHh5WEwyd3hFNG5fYmxtRy1aWkw2NkNLclc0?oc=5
 - 안재현, ‘터치 미 낫’ 출연 확정…3년여 만에 드라마 복귀 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qQ0VvdVlfaTJVNkNmbXJhNHEybnBSUHZmOTQ4azVhSXh6cWJoaVRzVU51ZzdlcnNsVW1LVmNpTnNvZ1lBMVdtWXZxQQ?oc=5
 - ‘결혼 발표’ 허경환, 예비 신부 미모 어떻길래…서장훈 “AI 아냐?” (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HTWFiMVRmYV9pa0JqamYtcDdVcGs1VnBsb2djS1hrS1d0N1BmX08td0FOUTN2YUR0VTJ2T21HSjZaTi1wbzd0a0JvcG9BdVV5cXZHRjNUeTdMa25ESmsydEh3dzNXdw?oc=5
 - [연예리포트] 2026 대한민국 연예계를 뒤흔든 10대 뉴스 (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE5vX2hWaGtxckFmbkphc2VndzJSNjJzLU8zS0l3QWwweGZxMHJfdVpSMVNTQ245eHVoall0ME1VYzNTY0RLVU5MYmRGVl9hTGdmOGtfUDhwcHl0OUpCM2REQk9EZUp0WmU5RzFBT0FoQQ?oc=5
-- 장서희, 대행직 내려놓은 주새벽에 따귀…설정환과 파혼 종용 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZQzNqZ0dxUUtISGtKbklZdUpwcklYZEJndEJYNGdoZ0xzT1dMcUJnRzdDLUxBbkNnSEp6VXM5U0d1T1BwQ3RTWmV4amFwazIzUU8zMXVyVDRUT1dNbnFIc1RZWFVhZw?oc=5
-- 주새벽, 장학사업 가짜 대상자 들킬까 겁나 대행직 내려놔 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IaTIwMU9TT2RtSUVrOHFpVDl1dkpXVHE2ZXRnRG5ocWlETW1TSUxiX0FVV3B1YUVjRnNQTjdqeTRVRG5Fd1BTUE9LUGtyYk1LYmFZZ1RaakpteVBvU0RDTDMtMnY0Zw?oc=5
 - 이동국 딸 재시 두고 엇갈린 러브라인…임혁필 딸까지 사각관계 돌입 [내새연3] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxORXNxQmIwUjNpbnUzN3cxVTZCUXVFcDhqa0Y3ZG9oWGdxaFpMdjlRZ1hrX254ZTVfU20zUE5ndTc1dEFBMkt3dmZLWF9CQXhjYUVxVVQydUVjUm14Tlg4bk9TN2hIRzlEdmpYZ2NmOElrTDNFY3dPTVVqZU9pdVFRMg?oc=5
 - 수지, 송혜교·제니·이제훈과 얽힌 비하인드 대방출 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE9MakZvcmNpek5RajBrbUw5aC15eHBNN0FzSDlDcmZVdjcybVZhdVVvZWhxYkdvSkZEbjF0ODFTZXJXWXhyaVdSSVIyaVlrYXltOFRKWWhHUWpuSGVUZWZ6OE9yU1pYcW5oQXBacW1n?oc=5
 - 황윤성, ‘전설의 사내’→‘편스토랑’까지···종횡무진 예능 활약 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jWWJsaFVDcjMyUHdQaUNyeWQ5RnF5RzJSWEZLQ0RVZ3dpSmtDU1RZMXNyeEVhYjhyQ3dMODVaSzBrTTNGVEVfdE1VYzBpVnFQb0FieFdoMUwyb0dORlHSAWNBVV95cUxNV3o4VkY5QW5Qb2p1VDRIQTd6dzZFV2VXbzJqb3lENmJUSUsxZ2pOMzJWOVc3SlJiZjgzN1Zuc3k1Slg5SVlnWTFNQko4NDlXd3d0bjVLSDJncWw4ZWczWEpMT0U?oc=5
 - 허경환, 신혼여행지는 유럽인가…"이탈리아·프랑스 와인농장 가고파" [엑's 이슈] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9INTFqSklPbUdtcjZiVHNMcm44UFpMbnJmelA0cEw0RlZ6VmVJVFQxeTFkcHp2SS1RUUI2UzBqSXAtc2VqS1g3czVnZURQbjdBamtOVw?oc=5
-- [포토] '김부장' 소지섭, APAN 대상 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE1WZl9uVlRKV3p3WThGUUh6QWFWTTdqR0NSZDJnUTZpN1ZnTDNSMlk2MDZNczJRLTN6enRQbkNYVXNKWnpQVlFObEF1amNWN1pCZFFHZ0tpeW1aeXpYdWhyZjRwMGh2cXhzUlBCOEhoQXV5dGR1?oc=5
-- 바둑 강동윤·오유진 9단, 4년 열애 끝 결혼…세계대회 우승컵 합쳐 4개 (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTE0wTWh0dFd2cGJGMWFFVVFLbGl4cUxaTU9IVUJ3aVAtekxVMFc4UlF0Ulp2OEtZcjFQaVNEWFhmZnlfVzEtNndoV05yZDlnaHlfeHNNODRieGRjaDVoeEhFOEl4bmJ1MDZVTGFr?oc=5
-- 엄마 집 담보로 사채까지…‘가족관계증명서’ 파국, 시청률 6.0% 다시 폭발 (제민일보) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ScmtGMzR6ekZFeUNJeHlXX29NRXhacnA4a2NJNVVqTjZzMHk0MFZKSXVSLWNublZnWUlNdGhkeGxxci12OFhNVmxQZldHUGRJdHNOcHEtV19ON2pjVEJtTDZwSHlwd3c?oc=5
-- 심형탁 "딸 낳고 싶어"·기욤 "둘째는 아들" (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE4zUUUtMzRwMVN1Ynk5WXN6MzY3Q2RxdnJ5THptbC0yVkVMV2UxOFBjTmEyQThKOEFyTUhLRjRHVm1KcWJpd1hET0ZsTTRTR05TdzhfeVZYbm5wX25ScDJpM1FXOFZtUjZpei1kMGV3?oc=5
-- 이경규 딸 이예림, 군살 하나 없는 수영복 자태…더 예뻐졌네 (뉴시스) https://news.google.com/rss/articles/CBMieEFVX3lxTE1hUnlkUVhfVnN5V09mZ2V5amxPN3BYX25zQm5pU2ZCa05MZHNrSWxIQXFBaC0xYUxpdWpWYXQtd3l5cGZNUzJqaTFweUU4c2c3eFExZ2tTVngybGZWUjJuX1FEb0p1alhzU1NYVGhsSHQ3azZxSEx2S9IBeEFVX3lxTE1hUnlkUVhfVnN5V09mZ2V5amxPN3BYX25zQm5pU2ZCa05MZHNrSWxIQXFBaC0xYUxpdWpWYXQtd3l5cGZNUzJqaTFweUU4c2c3eFExZ2tTVngybGZWUjJuX1FEb0p1alhzU1NYVGhsSHQ3azZxSEx2Sw?oc=5
-- ‘왕사남’ 만든 쇼박스, 숏폼 드라마 레이블 쇼바이트 론칭 (JTBC) https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hdXpydGdCUklmRUpwOENpM1FDZGh1eXUyUk53MWlEU3lRcmQ3QkZySWY1VThvc2VXT2VFdnlwNzR4UjgxQkpscVlYVFFXem83OW9fMHZEZncxWUdBWHBtREVLSm9LLXBO?oc=5
-- [포토] 함은정, APAN 장편 여자최우수연기상 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rZGxiTzlEWWZ1MWFZYzBHekZkTHpWXzBQdjF0Q1JaQXVUclZXVjk3WlJaaENBY0FNTGs3ekxvMGhueHBZaWt5RnlBa1VLUkFoRlhMM3kxSThlLTBEUHg4Rw?oc=5
-- KBS 연예대상 대상 후보 7인 공개… 박서진·김영희·성시경 첫 대상 도전 (금강일보) https://news.google.com/rss/articles/CBMiakFVX3lxTE5RenZKcUtKdGpBaUViLW1sMlVyNXpwZTNzbk8zeXZWbklrM1EybW9mTV9PdWI1MUdxcXNVMnVfa1lqVDRkd09jc2ZPSHNsRFp2blNkbzNyeE1HRkVzNUtELTJiT3BsOVNiQUE?oc=5
-- 조혜련 “여자 연예인 싸움 1위는 노사연”…2위 이영자·3위는 자신 (한국연예스포츠신문) https://news.google.com/rss/articles/CBMiakFVX3lxTE9LSktFaGlHano5WEw2a2RhRlp3ZnhFLWhiLWxtZ0lmQ2xhcXEzSUxYM0NMVDA0bkFnN1Nmclg2emgxU1dFQ3FGRjFSTGRoOUxpbC1ZLWh3eThCaTF1eGtkRFJ4aWNqQ2JnTUE?oc=5

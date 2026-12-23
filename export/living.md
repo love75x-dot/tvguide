@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-23 22:10 (한국 시간)
+갱신: 2026-12-23 23:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **전기요금** (생활비·절약, 기사 233건) · 많이 다룬 방향: 절약, 주의
 - **김장** (계절 살림, 기사 144건) · 많이 다룬 방향: 절약
-- **난방** (계절 살림, 기사 115건) · 많이 다룬 방향: 절약, 주의
+- **난방** (계절 살림, 기사 113건) · 많이 다룬 방향: 절약, 주의
 - **관리비** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 16건) · 많이 다룬 방향: 주의, 추천
 - **인테리어** (인테리어·가구, 기사 12건) · 많이 다룬 방향: 추천
@@ -33,6 +33,8 @@
 - 할인행사: 블프, 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 부산관광공사, 연탄 3,000장으로 에너지 취약계층에 온기 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726610
+- 홈플러스 센텀점 ‘단전’…입점 상인 피해 호소 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746912&ref=A
 - [위키 꿀팁 ] 오븐 문 기름때엔 '카드'를 눕혀 보세요…스크레이퍼 안 사... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185906
 - 미추홀노인복지관, 취약계층 어르신 20명에 김장 김치 지원 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=725843
 - 병영새마을금고 '행복나눔 & 김장 담그기' 행사 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589728
@@ -51,5 +53,3 @@
 - 경기도 '에너지 기본사회' 실현 방안 제시 (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1340108
 - ‘ 전기 료 미납’ 홈플러스 인하점 28일부터 단전… 임대매장들 폐업 위... (kyeongin.com) https://www.kyeongin.com/article/1777510
 - [2026년 울산시의회 결산] 생활입법·성장동력 발굴… 지역현안 해결 '역... (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=397515
-- 'THE돌봄 봉사단', 5년째 사랑의 김장 나눔... 검단구 취약계층에 온기 ... (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=151067
-- 인천 무의도 200가구 에너지 자립 추진…분산에너지 특화지역 지정 (betanews.net) https://www.betanews.net/article/view/beta202612230167

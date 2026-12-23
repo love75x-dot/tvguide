@@ -1,23 +1,32 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-23 22:10 (한국 시간)
+갱신: 2026-12-23 23:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 50건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능, 부작용
-- **독감** (질환·증상, 기사 40건) · 많이 다룬 방향: 에 좋은, 부작용
+- **독감** (질환·증상, 기사 41건) · 많이 다룬 방향: 에 좋은, 부작용
 - **폐암** (질환·증상, 기사 23건)
-- **다이어트** (운동·생활, 기사 16건) · 많이 다룬 방향: 먹는 법, 부작용
 - **유산균** (영양제, 기사 16건) · 많이 다룬 방향: 먹는 법
+- **다이어트** (운동·생활, 기사 15건) · 많이 다룬 방향: 먹는 법, 부작용
 - **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 에 좋은, 부작용
 - **당뇨** (질환·증상, 기사 14건)
-- **고혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용
+- **고혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용
 - **골다공증** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용, 에 좋은
 - **김치** (식품·제철, 기사 10건)
+- **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법, 부작용
 - **비염** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **감기** (질환·증상, 기사 9건) · 많이 다룬 방향: 효능
-- **단백질** (영양제, 기사 9건) · 많이 다룬 방향: 부작용
 - **염증** (질환·증상, 기사 8건) · 많이 다룬 방향: 먹는 법
-- **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **프로바이오틱스** (영양제, 기사 7건)
 
 ## 최근 24시간 건강 소식
+- 계룡시, 한국국방연구원 500여 명 유치로 7만 자족도시 시험대 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=521612
+- 운동 끝나자마자 단백질 안 마시면 근육 다 날아간다? '30분 골든타임'의... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854668
+- 길리어드의 10조 원대 승부수…J&J 혈액암 치료제 카빅티에 도전장 (g-enews.com) https://www.g-enews.com/view.php?ud=202612231953174009fda4f5ab74_1
+- 리만코리아·뉴트리, 건기식 신상…식물성 단백질부터 여성 요로 건강 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792051
+- 가정혈압 측정은 고혈압 관리의 시작 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601660
+- 경상북도개발공사, 청도 건설현장 동절기 안전점검... 한파 예방 집중 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3791660
+- 5년 공들인 계룡시의 뚝심, 한국국방연구원 품었다 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=246939
+- 젊은 대장암 증가…20대부터 예방과 관리 필요 (kor.theasian.asia) http://kor.theasian.asia/archives/426282
+- 스트레이 키즈 필릭스, A형 독감 비상…‘성시경의 고막남친’ 녹화 불... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261223520270
 - 매번 실패하는 다이어트 , 내탓이 아닌 이유…원인은 ‘항상성’ 때문 (segye.com) https://www.segye.com/newsView/20261223510692?OutUrl=naver
 - "언제 어디서나 간편하게 건강 챙기자" 리만코리아, 라이프닝 '핏 쉐이... (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=569361
 - 권역형 환경보건센터, 시민 건강 강화를 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589689
@@ -39,12 +48,3 @@
 - “멍 잘 든 이유, 비타민K 때문” 삼겹살에 ‘이것’ 곁들여라 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302300.html
 - 한국인들 ‘이것’ 제대로 안 먹는데 “담배 피는 것과 똑같아”…무서... (sedaily.com) https://www.sedaily.com/article/20130474?ref=naver
 - 심장 질환 유전자 검사도 소득 따라 정확도 달라…저소득층 위험 과소평... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633464
-- 스트레이 키즈 필릭스 A형 독감 확진 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6626483?utm_source=naver&utm_medium=article&utm_campaign=20261223192205
-- 약 대신 과일·채소 처방?…고혈압 환자 혈압 개선 가능성 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633458
-- [생의한가운데]어깨 건강을 위한 운동 가이드 (sjbnews.com) https://sjbnews.com/news/news.php?number=896314
-- [우리들생각]노화에 따른 세포 변화.. 질병으로 이어진다. 어떻게 대처... (sjbnews.com) https://sjbnews.com/news/news.php?number=896284
-- 전북대병원 의생명연구원 혁신신약 개발 전략 세미나 개최...AI 활용 신... (domin.co.kr) https://www.domin.co.kr/news/articleView.html?idxno=1579843
-- 중장년 사로잡은 셔플댄스…숨찬 만큼 운동 되지만 발목은 '조심' (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103075
-- "뇌졸중 회복 빨라질까?"… 재활 효과 높인 '이 치료' 주목 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71824
-- 웰니스 시장 커지자 건강 관리주 꿈틀…코스맥스비티아이 폭등랠리 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517432
-- 박용갑 의원, 충남대병원 암병원 건립 토론회 개최 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119733

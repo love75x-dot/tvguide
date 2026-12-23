@@ -1,23 +1,26 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-23 21:08 (한국 시간)
+갱신: 2026-12-23 22:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 50건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능, 부작용
 - **독감** (질환·증상, 기사 40건) · 많이 다룬 방향: 에 좋은, 부작용
 - **폐암** (질환·증상, 기사 23건)
+- **다이어트** (운동·생활, 기사 16건) · 많이 다룬 방향: 먹는 법, 부작용
 - **유산균** (영양제, 기사 16건) · 많이 다룬 방향: 먹는 법
-- **다이어트** (운동·생활, 기사 15건) · 많이 다룬 방향: 먹는 법, 부작용
 - **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 에 좋은, 부작용
 - **당뇨** (질환·증상, 기사 14건)
 - **고혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용
-- **감기** (질환·증상, 기사 10건) · 많이 다룬 방향: 효능
 - **골다공증** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용, 에 좋은
 - **김치** (식품·제철, 기사 10건)
 - **비염** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
+- **감기** (질환·증상, 기사 9건) · 많이 다룬 방향: 효능
 - **단백질** (영양제, 기사 9건) · 많이 다룬 방향: 부작용
 - **염증** (질환·증상, 기사 8건) · 많이 다룬 방향: 먹는 법
 - **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 
 ## 최근 24시간 건강 소식
+- 매번 실패하는 다이어트 , 내탓이 아닌 이유…원인은 ‘항상성’ 때문 (segye.com) https://www.segye.com/newsView/20261223510692?OutUrl=naver
+- "언제 어디서나 간편하게 건강 챙기자" 리만코리아, 라이프닝 '핏 쉐이... (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=569361
+- 권역형 환경보건센터, 시민 건강 강화를 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589689
 - 요로결석 치료, 모세 레이저·흡입형 내시경으로 정밀도 높인다 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261223519839
 - 자궁근종 줄여준다는 식품 …임신 준비 중이라면 '더' 주의하세요 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103077
 - [12월 23일 병원계 이모저모①]국립암센터, 강원대, 대구동산, 보라매병... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979164
@@ -45,6 +48,3 @@
 - "뇌졸중 회복 빨라질까?"… 재활 효과 높인 '이 치료' 주목 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71824
 - 웰니스 시장 커지자 건강 관리주 꿈틀…코스맥스비티아이 폭등랠리 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517432
 - 박용갑 의원, 충남대병원 암병원 건립 토론회 개최 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119733
-- [2026 식품 결산] K푸드 수출 성장세 잇나…내수 회복·원가 부담 과제 (ftoday.co.kr) http://www.ftoday.co.kr/news/articleView.html?idxno=372633
-- 2027년 뷰티 시장, 성분 넘어 피부 전달 기술과 효능 검증 주목 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=20261223183456546204ead0791_12
-- 케이메디허브, 뇌질환 치료제 개발 지원 확대...뇌 표적 미세투여 서비... (pressian.com) https://www.pressian.com/pages/articles/2026122317010263540?utm_source=naver&utm_medium=search

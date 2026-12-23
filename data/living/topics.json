@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:07:01.762020+09:00",
+ "updated": "2026-12-23T12:08:46.277482+09:00",
  "topics": [
   {
    "name": "전기요금",
@@ -9,6 +9,18 @@
     "절약"
    ],
    "items": [
+    {
+     "title": "충남 산업용 전기요금 , 내년 4월 최대 13.5원 인하",
+     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=879769",
+     "t": "2026-12-23T11:42:00+09:00",
+     "by": "dynews.co.kr"
+    },
+    {
+     "title": "충남 산업용 전기요금 , 내년 4월부터.... 최대 kwh당13.5원 인하",
+     "link": "https://view.asiae.co.kr/article/2026122311173605997",
+     "t": "2026-12-23T11:17:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
     {
      "title": "연간 최대 2000억 절감..여수상의 \"산업용 지역 전기요금 제 시행 환영\"",
      "link": "https://kpenews.com/View.aspx?No=4371230",
@@ -26,29 +38,23 @@
      "link": "https://www.pressian.com/pages/articles/2026122308441439928?utm_source=naver&utm_medium=search",
      "t": "2026-12-23T11:00:00+09:00",
      "by": "pressian.com"
-    },
-    {
-     "title": "여수산단 전기요금 kWh당 15.4원 인하…연간 최대 2천억 절감 기대",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=933050",
-     "t": "2026-12-23T10:56:00+09:00",
-     "by": "namdonews.com"
-    },
-    {
-     "title": "[통하는 충남] 충남 기업 전기요금 부담 던다…연 최대 4648억 절감",
-     "link": "https://www.kukinews.com/article/view/kuk202612230051?mtm_campaign=naver",
-     "t": "2026-12-23T10:50:00+09:00",
-     "by": "kukinews.com"
     }
    ]
   },
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 153,
+   "count": 154,
    "angles": [
     "추천"
    ],
    "items": [
+    {
+     "title": "가을배추·무 생산량, 각각 26.3%·16.4%↑… 김장 물가 안정 기대",
+     "link": "https://www.nocutnews.co.kr/news/6626007?utm_source=naver&utm_medium=article&utm_campaign=20261223120102",
+     "t": "2026-12-23T12:02:00+09:00",
+     "by": "nocutnews.co.kr"
+    },
     {
      "title": "전국공무원노조 남해군지부, 김장 나눔",
      "link": "https://www.idomin.com/news/articleView.html?idxno=2022905",
@@ -72,23 +78,29 @@
      "link": "https://www.nongmin.com/article/20261222500582",
      "t": "2026-12-23T09:08:00+09:00",
      "by": "nongmin.com"
-    },
-    {
-     "title": "[행복한 동행⑱] \" 김장 김치에 담긴 따뜻한 마음에 감동\"… 영웅들 마음...",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459354",
-     "t": "2026-12-23T07:02:00+09:00",
-     "by": "newscj.com"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 104,
+   "count": 106,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "GS칼텍스, 연말 에너지효율 개선 봉사…취약계층 난방 비 부담 완화",
+     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331112",
+     "t": "2026-12-23T11:56:00+09:00",
+     "by": "pointdaily.co.kr"
+    },
+    {
+     "title": "\" 난방비 '급격한 가격 변동 완충과 난방 전환 촉진'으로 전환해야\"",
+     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=307417",
+     "t": "2026-12-23T11:36:00+09:00",
+     "by": "todayenergy.kr"
+    },
     {
      "title": "GS칼텍스, 복지시설 난방 비 절감 지원…연말 봉사",
      "link": "https://www.busan.com/view/busan/view.php?code=2026122309570943553",
@@ -106,18 +118,6 @@
      "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230839",
      "t": "2026-12-23T09:32:00+09:00",
      "by": "energy-news.co.kr"
-    },
-    {
-     "title": "쿠팡, 서울 중랑구 200가구에 ' 난방 키트' 전달…임직원 봉사로 겨울 추...",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156145",
-     "t": "2026-12-23T09:28:00+09:00",
-     "by": "bizwnews.com"
-    },
-    {
-     "title": "지역 난방 공사, 취약계층 난방 비 최대 29만2000원 지원",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897501",
-     "t": "2026-12-23T09:28:00+09:00",
-     "by": "hansbiz.co.kr"
     }
    ]
   },
@@ -396,6 +396,47 @@
    ]
   },
   {
+   "name": "난방비",
+   "kind": "생활비·절약",
+   "count": 5,
+   "angles": [
+    "절약",
+    "추천"
+   ],
+   "items": [
+    {
+     "title": "\" 난방비 '급격한 가격 변동 완충과 난방 전환 촉진'으로 전환해야\"",
+     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=307417",
+     "t": "2026-12-23T11:36:00+09:00",
+     "by": "todayenergy.kr"
+    },
+    {
+     "title": "GS칼텍스, 연말 '에너지효율 개선' 봉사…이웃 난방비 부담 던다",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098384",
+     "t": "2026-12-23T10:08:00+09:00",
+     "by": "shinailbo.co.kr"
+    },
+    {
+     "title": "등유값 20% 껑충…온실 난방비 아끼는 '특급 처방전'",
+     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76322",
+     "t": "2026-12-22T14:20:00+09:00",
+     "by": "amnews.co.kr"
+    },
+    {
+     "title": "경비·청소비는 작은 단지가 더 냈다…난방비는 대단지가 비싸",
+     "link": "https://www.mk.co.kr/article/12240105",
+     "t": "2026-12-22T11:04:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "4개에 단돈 1000원인데…난방비 확 줄이는 다이소 '꿀템' 정체",
+     "link": "https://www.wikitree.co.kr/articles/1184818",
+     "t": "2026-12-20T16:52:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
    "name": "고물가",
    "kind": "생활비·절약",
    "count": 4,
@@ -427,41 +468,6 @@
      "link": "http://www.newsprime.co.kr/news/article.html?no=760263",
      "t": "2026-12-22T10:50:00+09:00",
      "by": "newsprime.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "난방비",
-   "kind": "생활비·절약",
-   "count": 4,
-   "angles": [
-    "절약",
-    "추천"
-   ],
-   "items": [
-    {
-     "title": "GS칼텍스, 연말 '에너지효율 개선' 봉사…이웃 난방비 부담 던다",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098384",
-     "t": "2026-12-23T10:08:00+09:00",
-     "by": "shinailbo.co.kr"
-    },
-    {
-     "title": "등유값 20% 껑충…온실 난방비 아끼는 '특급 처방전'",
-     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76322",
-     "t": "2026-12-22T14:20:00+09:00",
-     "by": "amnews.co.kr"
-    },
-    {
-     "title": "경비·청소비는 작은 단지가 더 냈다…난방비는 대단지가 비싸",
-     "link": "https://www.mk.co.kr/article/12240105",
-     "t": "2026-12-22T11:04:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "4개에 단돈 1000원인데…난방비 확 줄이는 다이소 '꿀템' 정체",
-     "link": "https://www.wikitree.co.kr/articles/1184818",
-     "t": "2026-12-20T16:52:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },

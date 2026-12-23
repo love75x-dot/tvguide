@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T11:07:01.762020+09:00",
+ "updated": "2026-12-23T12:08:46.277482+09:00",
  "hot": [
   {
    "name": "PV5",
-   "count": 66,
+   "count": 74,
    "prev": 1,
    "rise": 1,
    "moto": false,
@@ -15,7 +15,7 @@
   },
   {
    "name": "렉스턴",
-   "count": 14,
+   "count": 15,
    "prev": 2,
    "rise": -1,
    "moto": false,
@@ -33,8 +33,8 @@
   },
   {
    "name": "사이버트럭",
-   "count": 10,
-   "prev": 10,
+   "count": 8,
+   "prev": 11,
    "rise": 20,
    "moto": false,
    "why": [
@@ -62,14 +62,6 @@
    ]
   },
   {
-   "name": "스포티지",
-   "count": 5,
-   "prev": 3,
-   "rise": -4,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "G90",
    "count": 4,
    "prev": 0,
@@ -78,6 +70,14 @@
    "why": [
     "출시"
    ]
+  },
+  {
+   "name": "아이오닉 5",
+   "count": 3,
+   "prev": 1,
+   "rise": -1,
+   "moto": false,
+   "why": []
   },
   {
    "name": "아반떼",
@@ -143,8 +143,8 @@
    "name": "렉스턴",
    "status": "out",
    "date": "2026-12-23",
-   "title": "LG U+, 차량용 AI 비서 '익시 드라이빙' 출시 …렉스턴 첫 탑재",
-   "link": "https://www.thelec.kr/news/articleView.html?idxno=67291",
+   "title": "LG유플러스, 차량용 AI 에이전트 출시 …KGM 신형 렉스턴 첫 탑재",
+   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/23/2026122390115.html",
    "moto": false
   }
  ]

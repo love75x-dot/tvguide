@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23T11:07:01.762020+09:00",
+ "updated": "2026-12-23T12:08:46.277482+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 48,
+   "count": 47,
    "angles": [
     "먹는 법",
     "에 좋은",
@@ -12,6 +12,12 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "대원제약, 체지방 감소·혈당 조절 '균주 기술' 도입",
+     "link": "https://www.dailymedi.com/news/news_view.php?wr_id=943982",
+     "t": "2026-12-23T11:58:00+09:00",
+     "by": "dailymedi.com"
+    },
     {
      "title": "변비 예방은 기본, 혈당과 콜레스테롤까지…식이 섬유 풍부한 식품은?",
      "link": "https://kormedi.com/?p=2929807",
@@ -35,21 +41,21 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71703",
      "t": "2026-12-22T21:00:00+09:00",
      "by": "hidoc.co.kr"
-    },
-    {
-     "title": "\" 혈당 쟀냐고 묻지 마세요\"… 가족도 알아야 할 당뇨병 스트레스 신호 ...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71520",
-     "t": "2026-12-22T20:00:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },
   {
    "name": "폐암",
    "kind": "질환·증상",
-   "count": 22,
+   "count": 23,
    "angles": [],
    "items": [
+    {
+     "title": "폐암, 조기 발견만큼 중요한 것은… 환자별 맞춤 치료 전략",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301242.html",
+     "t": "2026-12-23T11:20:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "“흡연의 끝은 폐암”…‘담뱃갑 경고문구’ 직관적이고 강하게 변경",
      "link": "https://www.nongmin.com/article/20261223500093",
@@ -73,12 +79,6 @@
      "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261223.22002007427",
      "t": "2026-12-22T19:07:00+09:00",
      "by": "kookje.co.kr"
-    },
-    {
-     "title": "'폐암으로 가는 길' 대신 '흡연의 끝은 폐암'…담뱃갑 경고 강화",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633209",
-     "t": "2026-12-22T18:56:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -164,6 +164,47 @@
    ]
   },
   {
+   "name": "독감",
+   "kind": "질환·증상",
+   "count": 14,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "강원 독감 의심환자 1000명당 66.1명…강릉 39.2명·전국 48.6명, 유행 지...",
+     "link": "https://www.kukinews.com/article/view/kuk202612230071?mtm_campaign=naver",
+     "t": "2026-12-23T11:30:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "독감 의사환자 유행 기준 3.8배…강릉시 예방접종 당부",
+     "link": "https://www.yna.co.kr/view/AKR20261223050700062?input=1195m",
+     "t": "2026-12-23T10:39:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "[원호영 박사의 건강이야기] 독감 예방을 위한 면역 강화 보약",
+     "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=652155",
+     "t": "2026-12-22T20:06:00+09:00",
+     "by": "gnnews.co.kr"
+    },
+    {
+     "title": "독감 유행 주춤하는데… 입원환자 보고는 지난해 2.6배",
+     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=928471",
+     "t": "2026-12-22T16:38:00+09:00",
+     "by": "chungnamilbo.co.kr"
+    },
+    {
+     "title": "12월 말에 독감 주사 맞아도 늦지 않았다, 항체까지 딱 '2주' 걸린다",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854256",
+     "t": "2026-12-22T16:16:00+09:00",
+     "by": "jemin.com"
+    }
+   ]
+  },
+  {
    "name": "혈압",
    "kind": "질환·증상",
    "count": 14,
@@ -201,47 +242,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202103.html",
      "t": "2026-12-22T15:04:00+09:00",
      "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "독감",
-   "kind": "질환·증상",
-   "count": 13,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "독감 의사환자 유행 기준 3.8배…강릉시 예방접종 당부",
-     "link": "https://www.yna.co.kr/view/AKR20261223050700062?input=1195m",
-     "t": "2026-12-23T10:39:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "[원호영 박사의 건강이야기] 독감 예방을 위한 면역 강화 보약",
-     "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=652155",
-     "t": "2026-12-22T20:06:00+09:00",
-     "by": "gnnews.co.kr"
-    },
-    {
-     "title": "독감 유행 주춤하는데… 입원환자 보고는 지난해 2.6배",
-     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=928471",
-     "t": "2026-12-22T16:38:00+09:00",
-     "by": "chungnamilbo.co.kr"
-    },
-    {
-     "title": "12월 말에 독감 주사 맞아도 늦지 않았다, 항체까지 딱 '2주' 걸린다",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854256",
-     "t": "2026-12-22T16:16:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "독감 후 중이염, 축농증 주의보…누런 콧물ㆍ귀 통증 계속된다면?",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145881",
-     "t": "2026-12-22T15:28:00+09:00",
-     "by": "medisobizanews.com"
     }
    ]
   },
@@ -284,6 +284,46 @@
    ]
   },
   {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 11,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "조절되지 않는 고혈압 치료제 ‘로힙토’ FDA 승인",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=16&nid=337025",
+     "t": "2026-12-23T11:28:00+09:00",
+     "by": "yakup.com"
+    },
+    {
+     "title": "'천연 색소'라 안심했는데…많이 먹은 사람 고혈압 위험 높았다",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551916",
+     "t": "2026-12-23T05:52:00+09:00",
+     "by": "kpanews.co.kr"
+    },
+    {
+     "title": "건강 검진에서 ‘고혈압’ 나왔다면, ‘가정 혈압 측정’ 시작을",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202103.html",
+     "t": "2026-12-22T15:04:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "당도 12~3월에 가장 높은 ‘이 과일’⋯고혈압·고지혈증·부정맥 환자엔...",
+     "link": "https://kormedi.com/?p=2929250",
+     "t": "2026-12-22T15:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "경산시, AI로 시민 건강 챙긴다..고혈압·당뇨병 관리 확대",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725441",
+     "t": "2026-12-21T16:56:00+09:00",
+     "by": "newsfreezone.co.kr"
+    }
+   ]
+  },
+  {
    "name": "김치",
    "kind": "식품·제철",
    "count": 11,
@@ -318,46 +358,6 @@
      "link": "https://www.ziksir.com/news/articleView.html?idxno=157989",
      "t": "2026-12-22T13:56:00+09:00",
      "by": "ziksir.com"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 10,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "'천연 색소'라 안심했는데…많이 먹은 사람 고혈압 위험 높았다",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551916",
-     "t": "2026-12-23T05:52:00+09:00",
-     "by": "kpanews.co.kr"
-    },
-    {
-     "title": "건강 검진에서 ‘고혈압’ 나왔다면, ‘가정 혈압 측정’ 시작을",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202103.html",
-     "t": "2026-12-22T15:04:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "당도 12~3월에 가장 높은 ‘이 과일’⋯고혈압·고지혈증·부정맥 환자엔...",
-     "link": "https://kormedi.com/?p=2929250",
-     "t": "2026-12-22T15:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "경산시, AI로 시민 건강 챙긴다..고혈압·당뇨병 관리 확대",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725441",
-     "t": "2026-12-21T16:56:00+09:00",
-     "by": "newsfreezone.co.kr"
-    },
-    {
-     "title": "경산시, AI 건강관리 대상 고혈압·당뇨병 환자까지 확대",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612211535366022c923548bdf_7",
-     "t": "2026-12-21T16:14:00+09:00",
-     "by": "thepowernews.co.kr"
     }
    ]
   },
@@ -605,43 +605,42 @@
    ]
   },
   {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 5,
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 6,
    "angles": [
-    "효능",
     "부작용"
    ],
    "items": [
     {
-     "title": "구성환, 걷기 후 ‘햄버거 세 개’ 주문… 운동 후 보상심리의 위험성",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301133.html",
-     "t": "2026-12-23T10:58:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "집 안에서 ‘이렇게’ 움직였더니… 걷기, 근력 운동 효과가?",
-     "link": "https://kormedi.com/?p=2928305",
-     "t": "2026-12-21T14:02:00+09:00",
+     "title": "유방암 치료 뒤 안심했는데⋯심장병·뇌졸중 위험 예상의 2배",
+     "link": "https://kormedi.com/?p=2930025",
+     "t": "2026-12-23T11:26:00+09:00",
      "by": "kormedi.com"
     },
     {
-     "title": "서울시민 걷기·건강생활실천율 10년 연속 1위",
-     "link": "https://www.sedaily.com/article/20128954?ref=naver",
-     "t": "2026-12-20T18:13:00+09:00",
-     "by": "sedaily.com"
+     "title": "유방암 생존자 심혈관 질환 위험, 기존 예측치보다 2배 높아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633053",
+     "t": "2026-12-22T19:02:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "서울시민 걷기·건강생활실천율 10년 연속 1위...손목닥터 9988 효과",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125935",
-     "t": "2026-12-20T11:16:00+09:00",
-     "by": "bbsi.co.kr"
+     "title": "꾸준한 유방암 검진…진단 후 5년 내 사망 위험 53% 낮아",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424828",
+     "t": "2026-12-22T14:56:00+09:00",
+     "by": "medipana.com"
     },
     {
-     "title": "서울시민 건강생활실천율 10년 연속 1위… '금연·절주·걷기' 개선",
-     "link": "https://view.asiae.co.kr/article/2026122010094107525",
-     "t": "2026-12-20T11:15:00+09:00",
-     "by": "view.asiae.co.kr"
+     "title": "유방암 검진, 한 번보다 꾸준히…5년 사망 위험 최대 53% 낮아",
+     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/22/20261222500152?wlog_tag3=naver",
+     "t": "2026-12-22T14:46:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "정기적 유방암 검진 사망률 낮춘다 ...최대 57%까지 낮춰",
+     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172660&ref=naverpc",
+     "t": "2026-12-22T12:40:00+09:00",
+     "by": "medicaltimes.com"
     }
    ]
   },
@@ -682,46 +681,6 @@
      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142742",
      "t": "2026-12-21T14:08:00+09:00",
      "by": "e-science.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "유방암",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "유방암 생존자 심혈관 질환 위험, 기존 예측치보다 2배 높아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633053",
-     "t": "2026-12-22T19:02:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "꾸준한 유방암 검진…진단 후 5년 내 사망 위험 53% 낮아",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424828",
-     "t": "2026-12-22T14:56:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "유방암 검진, 한 번보다 꾸준히…5년 사망 위험 최대 53% 낮아",
-     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/22/20261222500152?wlog_tag3=naver",
-     "t": "2026-12-22T14:46:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "정기적 유방암 검진 사망률 낮춘다 ...최대 57%까지 낮춰",
-     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172660&ref=naverpc",
-     "t": "2026-12-22T12:40:00+09:00",
-     "by": "medicaltimes.com"
-    },
-    {
-     "title": "국립암센터, 장기간 걸친 유방암 검진 중요",
-     "link": "http://www.whosaeng.com/176410",
-     "t": "2026-12-22T12:22:00+09:00",
-     "by": "whosaeng.com"
     }
    ]
   },
@@ -819,36 +778,6 @@
      "link": "https://www.sedaily.com/article/20128954?ref=naver",
      "t": "2026-12-20T18:13:00+09:00",
      "by": "sedaily.com"
-    }
-   ]
-  },
-  {
-   "name": "변비",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "에 좋은",
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "변비 예방은 기본, 혈당과 콜레스테롤까지…식이 섬유 풍부한 식품은?",
-     "link": "https://kormedi.com/?p=2929807",
-     "t": "2026-12-23T10:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "모닝커피 마셔야 화장실 가는데…두 잔 마시면 오히려 변비?",
-     "link": "https://www.segye.com/newsView/20261223501062?OutUrl=naver",
-     "t": "2026-12-23T05:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "\"배변할 때 힘 주다가 심장에 무리\"... 변비 있으면 심부전 위험 높아",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71672",
-     "t": "2026-12-20T12:00:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -980,6 +909,29 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=427940",
      "t": "2026-12-22T19:32:00+09:00",
      "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "변비",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "에 좋은",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "변비 예방은 기본, 혈당과 콜레스테롤까지…식이 섬유 풍부한 식품은?",
+     "link": "https://kormedi.com/?p=2929807",
+     "t": "2026-12-23T10:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "모닝커피 마셔야 화장실 가는데…두 잔 마시면 오히려 변비?",
+     "link": "https://www.segye.com/newsView/20261223501062?OutUrl=naver",
+     "t": "2026-12-23T05:02:00+09:00",
+     "by": "segye.com"
     }
    ]
   },

@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-23 08:10 (한국 시간)
+갱신: 2026-12-23 09:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 79건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **이강인** (축구, 기사 74건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
-- **K리그** (축구, 기사 46건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **김민재** (축구, 기사 39건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
-- **강소휘** (배구, 기사 21건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
-- **김연경** (배구, 기사 16건) · 많이 다룬 방향: 대표팀, 경기 결과
+- **손흥민** (축구, 기사 80건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **이강인** (축구, 기사 75건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
+- **K리그** (축구, 기사 48건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **김민재** (축구, 기사 42건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
+- **강소휘** (배구, 기사 22건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
+- **김연경** (배구, 기사 17건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과
+- **이정후** (야구, 기사 15건) · 많이 다룬 방향: 부상
 - **황희찬** (축구, 기사 14건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **KBL** (농구, 기사 13건) · 많이 다룬 방향: 경기 결과
 - **KBO** (야구, 기사 13건) · 많이 다룬 방향: 이적·계약, 부상
 - **안세영** (기타 종목, 기사 13건) · 많이 다룬 방향: 경기 결과
-- **KBL** (농구, 기사 12건) · 많이 다룬 방향: 경기 결과
 - **양의지** (야구, 기사 12건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
 - **V리그** (배구, 기사 11건) · 많이 다룬 방향: 경기 결과, 대표팀
-- **이정후** (야구, 기사 11건) · 많이 다룬 방향: 부상
 - **김하성** (야구, 기사 10건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과
 - **엄지성** (축구, 기사 10건) · 많이 다룬 방향: 경기 결과, 이적·계약
 
 ## 지금 스포츠 이슈
-1. **창립 33주년** (언론사 15곳)
+1. **창립 33주년** (언론사 16곳)
+   - 이마트, 창립 33주년 2차 할인전…소고기도 반값에 https://biz.heraldcorp.com/article/10977947?ref=naver
    - 이마트, 창립 33주년 2차 행사…연말 먹거리·완구 할인 https://www.lawissue.co.kr/view.php?ud=202612221816551946204ead0791_12
    - 이마트, 창립 33주년 2차 할인전… 연말 홈파티 수요 공략 https://www.viva100.com/article/20261222501213
-   - 이마트 창립 33주년 2차 할인 행사… 연말 먹거리·완구 최대 50% https://www.newsclaim.co.kr/news/articleView.html?idxno=3088090
-2. **이강인** (언론사 22곳)
-   - 이강인 이 이렇게 대단한 팀이랑 경쟁한다...바르셀로나, 2026년 5대 리그... https://www.interfootball.co.kr/news/articleView.html?idxno=701274
-   - 이제 '이강인 시대'…2년 연속 '올해의 선수' https://news.sbs.co.kr/news/endPage.do?news_id=N1008905739&plink=ORI&cooper=NAVER
-   - '아모림의 황태자' 디알로, 이강인 동료 되나? 밀란에 이어 ATM도 '이적 ... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102677
-3. **선두** (언론사 22곳)
+2. **선두** (언론사 22곳)
+   - 꼴찌 추락 맨유, 사우디 득점 선두 아이반 토니 영입 추진 https://www.jnilbo.com/news/articleView.html?idxno=90000096653
    - 'EPL 꼴찌' 추락한 맨유…사우디 리그 득점 선두 노린다 https://www.newsis.com/view/NISX20261223_0003920283
    - '꼴찌' 맨유, '사우디 리그 득점 선두' 토니 영입 검토 https://news.sbs.co.kr/news/endPage.do?news_id=N1008905798&plink=ORI&cooper=NAVER
-   - 강등권 탈출 급한 꼴찌 맨유, 겨울 이적시장서 사우디 득점 선두 토니 ... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437053
+3. **이강인** (언론사 20곳)
+   - KFA '올해의 선수' 2년 연속 이강인 수상 https://www.jasm.co.kr/news/view/328945/?sc=Naver
+   - 이강인 이 이렇게 대단한 팀이랑 경쟁한다...바르셀로나, 2026년 5대 리그... https://www.interfootball.co.kr/news/articleView.html?idxno=701274
+   - 이제 '이강인 시대'…2년 연속 '올해의 선수' https://news.sbs.co.kr/news/endPage.do?news_id=N1008905739&plink=ORI&cooper=NAVER
 4. **대한항공** (언론사 14곳)
    - [게임노트] '굳어지는 케트진스키 아포짓스파이커 체제' 대한항공, 현대... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378599
    - '4연승' 대한항공, 정지석 '날개'단다…남자부 순위 싸움 '태풍의 눈'으... https://www.news1.kr/sports/volleyball/6395772
    - 대한항공, 선두 현대캐피탈 3-1 제압…케트진스키 28점·4연승으로 3위 ... https://www.jemin.com/news/articleView.html?idxno=854405
 5. **축구** (언론사 16곳)
-   - "충분히 살릴 수 있었다"…'축구 전설' 마라도나 의료진 전원 유죄 https://www.sidae.com/article/2026122307373798509
-   - 파주 축구 미래 지켜야 한다…해체 아닌 정상화가 답이다 [최순호 기고... https://www.sportsseoul.com/news/read/1658251?ref=naver
-   - [오피셜] KFA, 내년도 예산 1157억 확정…축구 대표팀 경쟁력 강화 예산 ... https://www.goal.com/kr/뉴스/a/blt05969c0bbedf0af8
-6. **GS칼텍스** (언론사 12곳)
-   - GS칼텍스만 만나면 꼬였는데 마침내 웃었다…12득점 강소휘의 달라진 마... http://www.osen.co.kr/article/G1112926397
-   - 도로공사, GS칼텍스 꺾고 선두 수성…3-0 셧아웃 승리 https://sports.khan.co.kr/article/202612222242003?pt=nv
-   - '모마 26점·후위 1,400' 도로공사, GS칼텍스 3-0 꺾고 선두 질주 https://www.jemin.com/news/articleView.html?idxno=854353
+   - 韓 축구 희소식! '한국 국가대표' 김민재, UCL 우승 도전 문제없다..."'2... https://www.interfootball.co.kr/news/articleView.html?idxno=701275
+   - "새 공격수 필요 없다" 파격 선언! 韓 축구 대형 이적 날아가나…'손흥... https://www.sportschosun.com/football/2026-12-23/202612230100133030009954
+   - ‘강제 입맞춤’ 전 스페인 축구 협회장, 대법원서 성폭력 유죄 확정 https://sports.khan.co.kr/article/202612230832013?pt=nv
+6. **GS칼텍스전 6연패** (언론사 7곳)
+   - 'GS칼텍스전 6연패' 끊었다…도로공사 3연승 https://news.sbs.co.kr/news/endPage.do?news_id=N1008905741&plink=ORI&cooper=NAVER
+   - 김영래 감독 도로공사, GS칼텍스전 6연패 탈출…3-0 셧아웃으로 선두 질... https://www.jemin.com/news/articleView.html?idxno=854400
+   - GS칼텍스전 6연패 끊어내고 함박웃음 지은 도로공사 김영래 감독 “마음... https://www.segye.com/newsView/20261222519597?OutUrl=naver
 
 ## 최근 24시간 스포츠 소식
-- 정상빈, MLS서 새 팀 찾는다…세인트루이스와 동행 마침표 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633287
-- '미스코리아 일본 진 출신' 노윤주 아나운서, SM C&C 입성 [공식] (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122308093265586
-- 한성FI· KLPGA 따뜻한 나눔.. "장애 아동에 희망 전했다" (incheonin.com) http://www.incheonin.com/news/articleView.html?idxno=123248
-- 고태현, 이정후 에게 송구 지도… "여기에다 던져야지" ('슈돌') (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1746774
-- 스포츠 아나운서 노윤주, 강호동·전현무와 한솥밥 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12334403?influxDiv=NAVER
-- “내년 야구 못 한다에 걸겠다” ESPN 충격 전망…‘ML 57승+노히터’ 올... (osen.co.kr) http://www.osen.co.kr/article/G1112926405
-- 고우석 子 태현, 삼촌 이정후 잡도리…이종범 카리스마 쏙 빼닮았네 (슈... (sports.donga.com) https://sports.donga.com/ent/article/all/20261223/135251903/1
-- [오피셜] ‘2위!’ 손흥민 의 LAFC 美 MLS 대표 클럽 위상 입증→CONCACAF 발... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612230808003?pt=nv
-- 이강인 이 이렇게 대단한 팀이랑 경쟁한다...바르셀로나, 2026년 5대 리그... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701274
-- 이마트 할인, 크리스마스 장보기 찬스…한우 30%·호주산 소고기 반값 (kizmom.com) https://www.kizmom.com/news/articleView.html?idxno=114836
-- 아나운서 노윤주, SM C&C와 전속계약 체결…강호동과 한솥밥 [공식] (tvdaily.co.kr) http://www.tvdaily.co.kr/read.php3?aid=17979805451814385002
-- [게임 리포트] ‘기다림 끝에 터진 세 방’ 이근휘, “아침부터 슈팅 감... (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065546687524333
-- 슈퍼맨이돌아왔다, 야구 본능 #슈돌 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612230039
-- 동굴에서 탈출한 ‘연봉퀸’ 강소휘의 책임감...“연경 언니 덕에 용기... (segye.com) https://www.segye.com/newsView/20261223500472?OutUrl=naver
-- 'EPL 꼴찌' 추락한 맨유…사우디 리그 득점 선두 노린다 (newsis.com) https://www.newsis.com/view/NISX20261223_0003920283
-- “집까지 찾아와 케이크에 초까지 꽂아줬어요” 8번이나 올해의 선수상... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026294
-- 'FC서울과 재계약' 김기동 감독이 던진 힌트…"계속 좁혀가는 중, 곧 어... (xportsnews.com) https://www.xportsnews.com/article/2231231
-- '메이플스토리'부터 '템빨: 오버기어드'까지…넥슨 게임 20종 성탄 이벤... (xportsnews.com) https://www.xportsnews.com/article/2231278
-- KIA 8푼 외야수 대반전에도 방심 없다…"허투루 준비하면 한 번에 망가질... (xportsnews.com) https://www.xportsnews.com/article/2231341
-- 일본 증류 문화 온전히 담은 한정판 '타케츠루 퓨어 몰트 에센셜 2026' 국... (abcn.kr) https://www.abcn.kr/news/articleView.html?idxno=95923
-- 오크밸리, 24일 스키장 개장…새로운 슬로프와 풍성한 연말 이벤트 (dailian.co.kr) https://www.dailian.co.kr/news/view/1730808/?sc=Naver
-- 수비 붕괴 ‘꼴찌’ 맨유의 이상한 해법… 사우디 득점 1위 토니 영입설 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261223502512
-- 2008년생인데 충성심 말도 안 된다...'리버풀 신예' 은구모하, 뮌헨 관심... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701273
-- ‘1만 6513표’ IBK 최정민, 남녀배구 ‘통합 인기짱’ (sedaily.com) https://www.sedaily.com/article/20130004?ref=naver
-- "충분히 살릴 수 있었다"…'축구 전설' 마라도나 의료진 전원 유죄 (sidae.com) https://www.sidae.com/article/2026122307373798509
-- '꼴찌' 맨유, '사우디 리그 득점 선두' 토니 영입 검토 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008905798&plink=ORI&cooper=NAVER
-- [442.interview] 모레노 감독에게 '영플레이어 상' 받은 손정범, "남다른... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102679
-- [게임노트] '굳어지는 케트진스키 아포짓스파이커 체제' 대한항공, 현대... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378599
-- 'GS칼텍스전 6연패' 끊었다…도로공사 3연승 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008905741&plink=ORI&cooper=NAVER
-- 데뷔 첫 타이틀 획득과 우승에도 “100점 만점에 60~70점” 혹평 왜? 58억... (osen.co.kr) http://www.osen.co.kr/article/G1112926400
+- [오피셜] 포항의 승부수, 17년 만에 외국인 감독 택했다…멜빈 불 체제... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1746849
+- 리그 꼴찌인데 유소년 육성도 망했다...'맨유 차기 공격수' 치도 오비, ... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701276
+- 말 그대로 '파격' 결단...'강등 위기' 맨체스터 유나이티드 '알 아흘리 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122306444656620
+- [코트 위 힙합] ‘38 Flexing’ 38세에도 건재한 승부사 이관희 (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065544070297394
+- [AI프리뷰] 23일 KBL 고양 소노-한국가스공사전, 이주영-이정현 연세대 ... (newspim.com) https://www.newspim.com/news/view/20261222001157
+- 프로야구 KT, MLB 57승 투수 로렌젠 영입… 외인 구성 끝 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=897480
+- [AI프리뷰] 23일 KOVO 장충 우리카드-한국전력전, '부상' 한태준·신영석... (newspim.com) https://www.newspim.com/news/view/20261222001117
+- [AI프리뷰] 23일 KOVO 수원 현대건설-IBK기은전, 살아난 육서영 IBK 4연승... (newspim.com) https://www.newspim.com/news/view/20261222001125
+- [대학축구] '호남의 강호' 광주대, 구례서 2027시즌 전국대회 정상 탈환... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3790481
+- 연봉 2억5000만원→8억3000만원, 한해 터졌는데 MVP 두 번 김도영보다 많... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-23/202612230100133060009956
+- 마라도나 사망 6년 만에 의료진 6명 유죄…주치의는 징역 10년 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612230855003?pt=nv
+- 김해FC, 올시즌 K리그 2 진출 첫해 자생적 기틀 마련 (imaeil.com) https://www.imaeil.com/page/view/2026122218220259240
+- 메이저리거 이정후 는 육아도 야구장에서…조카 사랑에 꿀 뚝뚝 (atstar1.com) http://www.atstar1.com/news/articleView.html?idxno=6042263
+- '97패' 이정후 의 샌프란시스코, MLB 팬 불만 지수 4위 불명예 (news1.kr) https://www.news1.kr/sports/overseas-baseball/6395940
+- 꼴찌 추락 맨유, 사우디 득점 선두 아이반 토니 영입 추진 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000096653
+- [민기식 칼럼 10호] 책 너머 '교육'을 찾아서, 윤편의 수레바퀴 (edupress.kr) https://www.edupress.kr/news/articleView.html?idxno=30777
+- '사별' 송선미, 홀로 키운 딸이 좋아하는 배우 만났다…'재혼황후' 이세... (xportsnews.com) https://www.xportsnews.com/article/2231359
+- 이마트, 창립 33주년 2차 할인전…소고기도 반값에 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10977947?ref=naver
+- 나이키·듀랜트 ‘종신계약’ 3년 만에 파기…결별 진짜 이유는 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10977937?ref=naver
+- 손흥민 +메시의 미국, 호날두의 사우디가 뭐 어때서! 맨유 레전드 논란 ... (sportschosun.com) https://www.sportschosun.com/football/2026-12-23/202612230100132910009945
+- 우승 때 다짐 지킨 유현조, 골프 꿈나무 위해 디딤돌재단에 2000만원 기... (dailian.co.kr) https://www.dailian.co.kr/news/view/1730824/?sc=Naver
+- 김연경 이어 강소휘도 반발… 여자배구 FA 규정 논란 (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41833
+- 문제는 돈! '90년만의 크리스마스 꼴찌' 맨유, 강등 탈출 승부수로 사우... (sportschosun.com) https://www.sportschosun.com/football/2026-12-23/202612230100133150009961
+- ⑨ 유스와 1군 사이에 ‘계단’을 놓는다[강경훈의 스페인 터치라인] (sports.khan.co.kr) https://sports.khan.co.kr/article/202612230839003?pt=nv
+- '스피드퀸' 빅토르 안, 박세영과 12년 만의 리턴매치 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16307408
+- "미쳤다!" 韓 16호 프리미어리거 탄생 가능성 관심 폭발…맨유, '괴물 수... (sportschosun.com) https://www.sportschosun.com/football/2026-12-23/202612230100133070009957
+- SPOTV ‘안방마님’ 노윤주, 프리 선언 후 SM C&C와 전속계약 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612230838003?pt=nv
+- 韓 축구 희소식! '한국 국가대표' 김민재, UCL 우승 도전 문제없다..."'2... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701275
+- '4년 안에 메이저리거' 엄준상, 애리조나서 유격수 집중 선언…이만수 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854436
+- '바람의 증손자' 고우석子 태현, 태어난 지 36개월 만에 야구 배트 잡았... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-23/202612230100133020009953

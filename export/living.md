@@ -1,18 +1,18 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-23 08:10 (한국 시간)
+갱신: 2026-12-23 09:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **전기요금** (생활비·절약, 기사 205건) · 많이 다룬 방향: 절약
-- **김장** (계절 살림, 기사 155건) · 많이 다룬 방향: 추천
-- **난방** (계절 살림, 기사 101건) · 많이 다룬 방향: 절약
+- **전기요금** (생활비·절약, 기사 211건) · 많이 다룬 방향: 절약
+- **김장** (계절 살림, 기사 156건) · 많이 다룬 방향: 추천
+- **난방** (계절 살림, 기사 100건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 22건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의
 - **인테리어** (인테리어·가구, 기사 12건) · 많이 다룬 방향: 추천
 - **수납** (정리·수납, 기사 5건)
+- **트리** (인테리어·가구, 기사 5건)
 - **가습기** (계절 살림, 기사 4건)
 - **곰팡이** (청소·세탁, 기사 4건) · 많이 다룬 방향: 방법
 - **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 추천
 - **생활용품** (주방·생활용품, 기사 4건) · 많이 다룬 방향: 절약
-- **트리** (인테리어·가구, 기사 4건)
 - **할인** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
 - **고물가** (생활비·절약, 기사 3건) · 많이 다룬 방향: 추천, 절약
 - **난방비** (생활비·절약, 기사 3건) · 많이 다룬 방향: 절약, 추천
@@ -33,23 +33,23 @@
 - 할인행사: 블프(~2027-01-24), 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
-- GS칼텍스 연말 난방 비 부담 큰 이웃 겨울나기 지원 (e-platform.net) http://www.e-platform.net/news/articleView.html?idxno=108164
-- GS칼텍스, 임직원 참여 ‘에너지효율 개선’ 연말 봉사 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10977825?ref=naver
-- "화이트 크리스마스 올까요" 아침 최저 -4도·수도권 밤 빗방울…보일러... (dailian.co.kr) https://www.dailian.co.kr/news/view/1730799/?sc=Naver
-- 동서발전, 울산 도심에 분산에너지 거점 조성…재생에너지로 공공시설... (g-enews.com) https://www.g-enews.com/view.php?ud=202612230729075531ea13369bfa_1
-- 산업용 전기 요금 최대 14.4원↓…부담 완화 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745973&ref=A
-- 가정용 전기 요금 오를까…"단계적 인상 검토 중" (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008905603&plink=ORI&cooper=NAVER
-- 틈새만 막아도 난방 비 줄어, 시설원예 에너지 절감 요령 (newsam.co.kr) https://www.newsam.co.kr/news/article.html?no=44777
-- 추미애 경기도지사, 에너지부터 의료돌봄까지…사회연대경제 현장 점검 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156231
-- [위키 꿀팁 ] '택배 상자' 잘라 선반에 깔아 보세요…병이 미끄러지지 않... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185571
-- [행복한 동행⑱] " 김장 김치에 담긴 따뜻한 마음에 감동"… 영웅들 마음... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3459354
-- [Who Is ?] 양경훈 코미팜 각자대표이사 회장 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=454607
-- 겨울 자외선에 난방 건조까지… 푸석해진 피부, GPH콜라겐 주목 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202347.html
-- [산업용 전기요금 지방시대](3) 비수도권 전력값 낮아지는 구조… “민... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221038482960362
-- [산업용 전기요금 지방시대](2) “年수백억 원가 절감”… 철강ㆍ시멘트... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221216340180389
-- [산업용 전기요금 지방시대](1) 서울과 멀수록 전기料 싸진다…내년 4월... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221213336680388
-- [노컷영상] 김장 하려고 산 절임배추, 누렇게 변색되고 걸레 빤 듯한 악... (consumernews.co.kr) https://www.consumernews.co.kr/news/articleView.html?idxno=771108
-- 공소시효 늘려 가습기 살균제 참사 막겠다더니…올해도 ‘공염불’ (khan.co.kr) https://www.khan.co.kr/article/202612230600161
-- 내년 4월부터 산업용 전기요금 지역별 차등 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000354514?division=NAVER
-- 전기요금 도 못 내면서 사모펀드에 12% '고금리' 이자?... 바람 잘 날 없... (jbsori.com) http://www.jbsori.com/news/articleView.html?idxno=18402
-- [사설] 전기 료 동결·지역 요금 인하… 한전, AI 전력망 재원 어쩌나 (seoul.co.kr) https://www.seoul.co.kr/news/editOpinion/editorial/2026/12/23/20261223027006?wlog_tag3=naver
+- [정책브리핑] 지역생산 재생에너지 직접 공급…분산에너지특구 14곳 지... (esgeconomy.com) https://www.esgeconomy.com/news/articleView.html?idxno=17882
+- 경남 밀양 부북농협, 김장 김치 나눔행사 (nongmin.com) https://www.nongmin.com/article/20261222500588
+- 새해 살림 목표, 거창할 필요 없다...작은 생활 변화로 시작하는 '해봄... (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=145226
+- '삼전 부장급' 남편 연봉 얼마길래...'228만원' 트리 고른 이현이에 누리... (economist.co.kr) https://economist.co.kr/article/view/ecn202612210013
+- 경남 창원 동읍농협, ‘2026 사랑의 김장 나눔’ 실시 (nongmin.com) https://www.nongmin.com/article/20261222500582
+- [게시판] GS칼텍스, 에너지효율 개선 연말 봉사활동 (yna.co.kr) https://www.yna.co.kr/view/AKR20261223031700003?input=1195m
+- 호빵부터 화재예방용품까지…식음료업계, 연말 맞아 '온기 나눔' 릴레이 (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231554
+- 여수상의, 산업용 전기요금 인하 환영…인상분 91.1% 상쇄 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3790419
+- 산업용 전기요금 인하, 인천 역차별 현실화··· 자급률 172% 외면 (incheontoday.com) https://www.incheontoday.com/news/articleView.html?idxno=328197
+- 충남 산업용 전기요금 내년 4월부터 최대 13.5원 인하 (cc.newdaily.co.kr) https://cc.newdaily.co.kr/site/data/html/2026/12/23/2026122350005.html
+- “지역 생산 지역 소비”…동서발전, 울산 도심형 분산에너지 특화지역... (mk.co.kr) https://www.mk.co.kr/article/12240938
+- 충남 산업용 전기요금 내년 4월부터 인하…kWh당 최대 13.5원 (yna.co.kr) https://www.yna.co.kr/view/AKR20261223030800063?input=1195m
+- 지방일수록 산업용 전기요금 저렴…내년 4월 시행 (koit.co.kr) https://www.koit.co.kr/news/articleView.html?idxno=210609
+- 울산 도심형 분산에너지 특화지역 지정…동서발전 138억 투입 (newsis.com) https://www.newsis.com/view/NISX20261223_0003920444
+- "좁은 골목길 따라 이어진 따뜻한 온기"… 인하대, 미추홀구 25가구에 연... (dailysmart.co.kr) http://www.dailysmart.co.kr/news/articleView.html?idxno=134484
+- GS칼텍스, 난방 비 부담 줄인다…에너지효율 개선 봉사 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1438247
+- GS칼텍스, 연말 맞아 에너지효율 개선 봉사 (dailian.co.kr) https://www.dailian.co.kr/news/view/1730841/?sc=Naver
+- "단계적으로 현실화"…정부, 가정용 전기요금 인상 검토 (sidae.com) https://www.sidae.com/article/2026122307582814613
+- 2027년 소비 트렌드 ‘해봄경제’…작은 변화로 시작하는 새해 살림 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=20261223084200635746a9e4dd7f_30
+- GS칼텍스, 복지관 창호 단열·절전 봉사 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=897474

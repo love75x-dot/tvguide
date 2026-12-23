@@ -1,32 +1,33 @@
 {
- "updated": "2026-12-23T08:10:54.041077+09:00",
+ "updated": "2026-12-23T09:10:58.022973+09:00",
  "hot": [
   {
-   "name": "사이버트럭",
-   "count": 19,
+   "name": "PV5",
+   "count": 31,
    "prev": 1,
-   "rise": null,
+   "rise": -37,
+   "moto": false,
+   "why": [
+    "출시",
+    "판매 1위",
+    "사전계약"
+   ]
+  },
+  {
+   "name": "사이버트럭",
+   "count": 16,
+   "prev": 4,
+   "rise": -15,
    "moto": false,
    "why": [
     "중고차 시세"
    ]
   },
   {
-   "name": "PV5",
-   "count": 18,
-   "prev": 1,
-   "rise": null,
-   "moto": false,
-   "why": [
-    "출시",
-    "사전계약"
-   ]
-  },
-  {
    "name": "GV90",
    "count": 11,
    "prev": 0,
-   "rise": null,
+   "rise": 30,
    "moto": false,
    "why": []
   },
@@ -34,65 +35,67 @@
    "name": "스포티지",
    "count": 8,
    "prev": 0,
-   "rise": null,
+   "rise": -36,
    "moto": false,
    "why": []
   },
   {
-   "name": "모델 Y",
+   "name": "렉스턴",
    "count": 7,
-   "prev": 1,
-   "rise": null,
+   "prev": 2,
+   "rise": -1,
    "moto": false,
    "why": [
-    "판매 1위"
+    "출시"
    ]
   },
   {
    "name": "싼타페",
    "count": 6,
    "prev": 19,
-   "rise": null,
+   "rise": -27,
    "moto": false,
    "why": [
     "판매 1위"
    ]
   },
   {
-   "name": "쏘렌토",
+   "name": "모델 Y",
    "count": 5,
-   "prev": 2,
-   "rise": null,
+   "prev": 3,
+   "rise": -37,
    "moto": false,
-   "why": []
+   "why": [
+    "판매 1위"
+   ]
   },
   {
    "name": "G90",
    "count": 4,
    "prev": 0,
-   "rise": null,
+   "rise": -11,
    "moto": false,
    "why": [
     "출시"
+   ]
+  },
+  {
+   "name": "아반떼",
+   "count": 3,
+   "prev": 1,
+   "rise": -3,
+   "moto": false,
+   "why": [
+    "가격 인하"
    ]
   },
   {
    "name": "셀토스",
    "count": 3,
    "prev": 11,
-   "rise": null,
+   "rise": -7,
    "moto": false,
    "why": []
-  },
-  {
-   "name": "G80",
-   "count": 3,
-   "prev": 4,
-   "rise": null,
-   "moto": false,
-   "why": [
-    "출시"
-   ]
   }
  ],
  "calendar": [
@@ -134,6 +137,14 @@
    "date": "2026-12-21",
    "title": "'더 뉴 G90' 출시 한달 늦춘다",
    "link": "https://www.mk.co.kr/article/12239531",
+   "moto": false
+  },
+  {
+   "name": "렉스턴",
+   "status": "out",
+   "date": "2026-12-23",
+   "title": "LGU+, 차량용 AI 에이전트 '익시 드라이빙' 출시 …신형 렉스턴에 탑재",
+   "link": "https://www.etnews.com/20261223000058",
    "moto": false
   }
  ]

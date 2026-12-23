@@ -1,48 +1,49 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-23 08:10 (한국 시간)
+갱신: 2026-12-23 09:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 42곳)
-   - [건설 레이더] GS건설·IPARK현대산업개발, 영역 확장… 필리핀 도로·Hu... http://www.thevaluenews.co.kr/news/view.php?idx=204675
-   - 일상 체감 정책부터 미래 철도 망까지…광명시민이 뽑은 '2026년 10대 뉴스... https://www.eroun.net/news/articleView.html?idxno=100125
-   - 안동 경제·시민사회단체, 세종~경북도청~안동 고속 철도 국가계획 반영... https://biz.heraldcorp.com/article/10977859?ref=naver
-2. **부동산 호재** (언론사 16곳)
-   - 한화 건설부문, 정비사업 역대급 2.5조 수주…브랜드 신뢰도 강화 https://www.bloter.net/news/articleView.html?idxno=682089
-   - 노원 상계한신1·2차 재건축 속도…최고 35층·1140가구 추진 https://www.edaily.co.kr/News/Read?newsId=02640406645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 강남구, ‘2026 대한민국 도시행정 대상’ 수상…“ 재건축 인허가 최대... https://www.munhwa.com/article/11640635?ref=naver
-3. **정책브리핑** (언론사 10곳)
-   - 소방청, 초고층·지하연계 복합건축물 안전관리 실무교육 신설 추진 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795069&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=
-   - 중앙소방학교,「전국 소방드론 교수요원 공동 연수(워크숍)」 개최 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795068&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=
-   - 물 채움 없는 백제문화제, 금빛 모래톱 되찾아 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795067&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 28곳)
-   - 2027년 월급 300만 원 직장인 연 3만6000원 더 낸다고? https://www.gukjenews.com/news/articleView.html?idxno=3790456
-   - 양천구, 내년도 ‘농식품 바우처’ 지원금 25% 인상 …“취약계층 먹거리... https://www.munhwa.com/article/11640641?ref=naver
-   - 양천구, 농식품 바우처 지원금 25% 인상 …4인 가구 월 12만5000원 지원 https://biz.heraldcorp.com/article/10977839?ref=naver
-5. **반도체** (언론사 32곳)
-   - 뉴욕증시, 반도체 수출통제ㆍ엔비디아 신용등급 강등에 하락 [글로벌마... https://www.etoday.co.kr/news/view/2664279
-   - [증시전망대] 美 반도체 수출통제에 글로벌 '산타랠리' 멈칫… 코스피 , ... http://www.newsroad.co.kr/news/articleView.html?idxno=70090
-   - [속보] 삼전닉스, 美 반도체 4.6% 급락에도 프리마켓서 보합권 등락 https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350022.html
-6. **엔비디아** (언론사 20곳)
-   - 뉴욕증시, 반도체 수출통제ㆍ엔비디아 신용등급 강등에 하락 [글로벌마... https://www.etoday.co.kr/news/view/2664279
-   - S&P, 엔비디아 신용등급 'AA-'로 강등…"국가안보 리스크 식별 능력 의문... http://www.newsroad.co.kr/news/articleView.html?idxno=70088
-   - 뉴욕증시, 반도체 규제·엔비디아 강등에 하락[뉴스새벽배송] https://www.edaily.co.kr/News/Read?newsId=02669926645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-7. **급락** (언론사 21곳)
-   - [속보] 삼전닉스, 美 반도체 4.6% 급락에도 프리마켓서 보합권 등락 https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350022.html
-   - 미 칩통제법에 중국·EU·일본 반발…세계 반도체주 급락 https://www.asiatoday.co.kr/kn/view.php?key=20261223010009441
-   - 美 반도체지수 4.57% 급락… 코스피 하락 출발 전망, 삼성전자·SK하이닉... https://www.slist.kr/news/articleView.html?idxno=791817
-8. **1인당 GDP** (언론사 9곳)
-   - 日, 1인당 GDP 韓 앞섰지만...세계 경제 비중은 20년 새 3분의 1 https://www.newspim.com/news/view/20261223000080
-   - [경제 직썰] 일본, 3년 만에 한국 재역전…1인당 GDP 격차 6달러 https://www.ziksir.com/news/articleView.html?idxno=158099
-   - 내년 1인당 GDP 5만달러 '성큼'… 환율 1,388.7원이 마지노선 http://www.newsroad.co.kr/news/articleView.html?idxno=70087
-9. **코스피** (언론사 17곳)
-   - [증시전망대] 美 반도체 수출통제에 글로벌 '산타랠리' 멈칫… 코스피 , ... http://www.newsroad.co.kr/news/articleView.html?idxno=70090
-   - 코스피 산타랠리 쉽지 않네…“연말까지 등락 장세 전망” https://www.edaily.co.kr/News/Read?newsId=02679766645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - [ 코스피 ·코스닥, KB국민은행 동부건설 SK이노베이션 에코프로비엠 현대... https://www.public25.com/news/articleView.html?idxno=60733
-10. **증시** (언론사 10곳)
-   - 美증시 나스닥100 '뚝'..MSTR·GILD '활짝', 반도체주 '출렁' http://www.choicenews.co.kr/news/articleView.html?idxno=174263
-   - [굿모닝 증시]美 반도체주 급락…"韓 증시, 악재 선반영에 낙폭 제한" https://view.asiae.co.kr/article/2026122307553587442
-   - [채권/외환] 유가 급등·증시 약세에 국채 금리 혼조…달러는 PCE 앞두고... https://www.newspim.com/news/view/20261223000067
+1. **도로·교통·철도 호재** (언론사 37곳)
+   - 세계유산 등재부터 11조 철도 망까지…서산시, 2026년 시정 성과 10선 https://www.g-enews.com/view.php?ud=20261223090229375920ae620e86_1
+   - 수원시, 오산~용인 고속도로 민자사업 심의 통과…수원~서울 30분 시대 ... http://www.beyondpost.co.kr/view.php?ud=2026122308554364104c878f8fa1_30
+   - 당진시, 송산303호선 농어촌 도로 개통 …주민 숙원 해결 https://cc.newdaily.co.kr/site/data/html/2026/12/23/2026122350011.html
+2. **부동산 호재** (언론사 20곳)
+   - [단독] 평택 고덕 신도시 7413가구 늘어난 구역…大路 계획은 그대로 https://www.viva100.com/article/20261223500007
+   - 강남구, 재건축 신속 추진 성과 인정…'대한민국 도시행정 대상' 수상 https://www.public25.com/news/articleView.html?idxno=60738
+   - 인천 내항 143년 만에 시민 품으로 …인천시, 23일 내항 1∙8부두 재개발 ... https://ic.newdaily.co.kr/site/data/html/2026/12/23/2026122350044.html
+3. **정책브리핑** (언론사 16곳)
+   - [12.23.보도참고자료] 인공지능 기반 질병관리 청사진 마련 제3차 질병관리 인공지능 전환(AX) 위원회 개최 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795075&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=
+   - [보도참고] 식약처, 정형용 이식용 뼈·치과용 골이식재 의료기기 심사 가이드라인 2종 마련 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795074&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=
+   - [보도참고] 식약처, 첨단 바이오 기술 발전에 발맞춰 규제 가이드라인 16종 공개 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795073&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=
+4. **월급·생활 속 경제** (언론사 30곳)
+   - '삼전 부장급' 남편 연봉 얼마길래...'228만원' 트리 고른 이현이에 누리... https://economist.co.kr/article/view/ecn202612210013
+   - 양천구, '농식품 바우처' 지원금 25% 인상 …품목에 수산물 추가 https://www.jeonmae.co.kr/news/articleView.html?idxno=1325451
+   - 울산 동구, 2027년 생활 임금 1만 2,732원 고시…전년보다 494원 인상 https://www.gukjenews.com/news/articleView.html?idxno=3790519
+5. **반도체** (언론사 29곳)
+   - 코스피 반등 시험대…美 반도체 규제 우려 https://www.straightnews.co.kr/news/articleView.html?idxno=318362
+   - “내년 코스피 하단 높아질 것…반도체 업황이 변수”<신한투자證> https://www.news2day.co.kr/article/20261223500062
+   - [구리 시황] 미국 반도체 수출 규제에 1만2,000달러 붕괴…알루미늄도 ... https://kidd.co.kr/news/248584
+6. **1인당 GDP** (언론사 15곳)
+   - 내년 1인당 GDP 5만달러 가시권…연평균 환율 1388.7원 관건 https://www.news1.kr/economy/trend/6395900
+   - 한국 1인당 GDP 5만달러 눈앞… 환율 이 관건 http://www.hansbiz.co.kr/news/articleView.html?idxno=897475
+   - 日 1인당 GDP 한국 추월…英 격차 줄고 6위 추락 전망 https://www.g-enews.com/view.php?ud=202612230845263000e7e8286d56_1
+7. **코스피** (언론사 26곳)
+   - 코스피 , 0.53% 오른 5,200.64 개장…코스닥 0.19% 상승 출발 http://www.yonhapnewstv.co.kr/news/AKR20261223090800kKh
+   - 코스피 반등 시험대…美 반도체 규제 우려 https://www.straightnews.co.kr/news/articleView.html?idxno=318362
+   - [개장시황] 코스피 , 27.23포인트(+0.53%) 오른 5200.64 출발 https://www.lcnews.co.kr/news/articleView.html?idxno=213532
+8. **엔비디아** (언론사 14곳)
+   - [해외시황] 뉴욕증시, 반도체 수출통제·엔비디아 강등에 '하락'…나스... http://www.newsprime.co.kr/news/article.html?no=760395
+   - 뉴욕증시, 반도체통제법·엔비디아 강등에 하락 [굿모닝 마켓] https://biz.sbs.co.kr/article_hub/20000354535?division=NAVER
+   - [서학개미 레이더] 엔비디아 주가 4.6% 털렸다…비트코인은 8.5% 급등 http://coinreaders.com/280620
+9. **급락** (언론사 16곳)
+   - [속보]美 반도체주 급락에도 코스피 0.5% 상승 출발 https://www.edaily.co.kr/News/Read?newsId=02889686645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 뉴욕증시, 반도체주 급락에 일제히 하락 http://www.issuenbiz.com/news/articleView.html?idxno=82929
+   - [AI MY 증시전망] 코스피, 美 반도체주 급락에 약세 전망 https://www.newspim.com/news/view/20261223000077
+10. **양천구 농식품** (언론사 8곳)
+   - 양천구, '농식품 바우처' 지원금 25% 인상…품목에 수산물 추가 https://www.jeonmae.co.kr/news/articleView.html?idxno=1325451
+   - 양천구, 내년 농식품 바우처 지원 확대…수산물도 구매 가능 https://www.shinailbo.co.kr/news/articleView.html?idxno=5098342
+   - 양천구, 농식품 바우처 25% 인상··· 구매 품목도 확대 http://news.lghellovision.net/news/articleView.html?idxno=567110
 
 ## 신청 마감 임박
+- 통합 신청 서 연내 제출해야 하는데…충남대 통합 재심의는 내년? (마감 2026-12-31) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745996&ref=A
 - 통합 신청 서 연내 제출해야 하는데…충남대 통합 재심의는 내년? (마감 2026-12-31) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745563&ref=A
 - 부여군, 에너지 취약계층 난방비 부담 덜어준다 (마감 2026-12-31) http://www.gocj.net/news/articleView.html?idxno=155637
 - 기아 초록여행, 설 귀성 떠날 장애인 30가정 모집..차량· 지원금 30만원... (마감 2027-01-03) http://www.breaknews.com/1262486
@@ -51,33 +52,33 @@
 - 전북교육청, 교육급여 바우처 방문 신청 운영 (마감 2027-02-26) https://news.skbroadband.com/news/articleView.html?idxno=246514
 
 ## 최근 24시간 소식
-- 정부, 한은 발권력 동원한 서민금융 지원 타진…한은은 난색 (etnews.com) https://www.etnews.com/20261223000020
-- 소방청, 초고층·지하연계 복합건축물 안전관리 실무교육 신설 추진 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795069&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=
-- 중앙소방학교,「전국 소방드론 교수요원 공동 연수(워크숍)」 개최 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795068&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-23&endDate=2026-12-23&srchWord=&period=
-- 뉴욕증시, 반도체 수출통제ㆍ엔비디아 신용등급 강등에 하락 [글로벌마... (etoday.co.kr) https://www.etoday.co.kr/news/view/2664279
-- [증시전망대] 美 반도체 수출통제에 글로벌 '산타랠리' 멈칫… 코스피 , ... (newsroad.co.kr) http://www.newsroad.co.kr/news/articleView.html?idxno=70090
-- [패트롤] 인천시 연수구-영종구-제물포구-강화군 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261223025157086
-- [속보] 삼전닉스, 美 반도체 4.6% 급락에도 프리마켓서 보합권 등락 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350022.html
-- 반도체 수출통제 법안에 발목…뉴욕증시 5거래일 만에 하락-[글로벌 마... (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230008&t=NN
-- 미 칩통제법에 중국·EU·일본 반발…세계 반도체주 급락 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261223010009441
-- 집주인 동의 없이 월세도 카드로 낸다…다방, 주거비 결제 시장 공략 (venturesquare.net) https://www.venturesquare.net/1139549/
-- 美 하원, 반도체 수출통제법 가결...외교적 반발 불러와-[굿모닝 글로벌... (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230009&t=NN
-- 부산시, 1조5천억원 벤처펀드 조성…2030년까지 2조원 목표 (yna.co.kr) https://www.yna.co.kr/view/AKR20261223021300051?input=1195m
-- [패트롤] 용인시-이천시-경기광주시-성남시-여주시 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261223028517078
-- 동네 약국서 당뇨병 관리 교육받았더니…혈당 낮아지고 삶의 질 개선 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633230
-- 한화 건설부문, 정비사업 역대급 2.5조 수주…브랜드 신뢰도 강화 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=682089
-- 육아휴직 급여 첫 3개월 월 최대 250만 원, 휴직 끝나고 12개월 안에 신청 (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158760
-- 美증시 나스닥100 '뚝'..MSTR·GILD '활짝', 반도체주 '출렁' (choicenews.co.kr) http://www.choicenews.co.kr/news/articleView.html?idxno=174263
-- 국제 금값, 연준 금리 인상 전망 강화에 3거래일째 하락⋯선물 0.8%↓ (etoday.co.kr) https://www.etoday.co.kr/news/view/2664269
-- [쇼츠뉴스] 산타랠리 별것 없네? (bigtanews.co.kr) https://www.bigtanews.co.kr/article/view/big202612220015
-- 영업익 149% 뛰는 삼성전기···AI 타고 이익 체급 달라졌다 (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=163253
-- [아주증시포커스] 금감원, 증권사 모험자본 인정 범위 확대…스몰캡 리... (ajunews.com) https://www.ajunews.com/view/20261223075823104
-- 일상 체감 정책부터 미래 철도 망까지…광명시민이 뽑은 '2026년 10대 뉴스... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=100125
-- 2027년 월급 300만 원 직장인 연 3만6000원 더 낸다고? (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3790456
-- 삼성 품에 안기는 美 모덱서스, '황금낙하산 선제 대응' 성과급 앞당긴... (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111403
-- AI로 숙제 잘하는 학생들… 정작 혼자 문제 풀 능력은 약해진다 [이귀전... (segye.com) https://www.segye.com/newsView/20261219503229?OutUrl=naver
-- SK리츠, 리츠 브랜드평판 2026년 12월...1위 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=20261223080004709846a9e4dd7f_30
-- 쇼츠 2000만뷰 시대…유튜브 수익화 문턱 두 배로 [IT클로즈업] (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122217391102295
-- 코스피 산타랠리 쉽지 않네…“연말까지 등락 장세 전망” (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02679766645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- "삼전닉스만 바라봤는데…" 연말에 웃던 곳은 따로 있었다 [분석+] (hankyung.com) https://www.hankyung.com/article/2026122258486
-- 日, 1인당 GDP 韓 앞섰지만...세계 경제 비중은 20년 새 3분의 1 (newspim.com) https://www.newspim.com/news/view/20261223000080
+- 토스인사이트 "금융 중개 플랫폼, 자체 AI 에이전트 구축해야" (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=573024
+- 고려아연 6%대 강세…귀금속주, 원자재 시세와 따로 움직인다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517054
+- [단독] 평택 고덕 신도시 7413가구 늘어난 구역…大路 계획은 그대로 (viva100.com) https://www.viva100.com/article/20261223500007
+- 한화생명, 국군 장병 금융역량 강화 지원 (kfenews.co.kr) https://www.kfenews.co.kr/news/articleView.html?idxno=670546
+- [아듀2026!/유통①]홈플러스 추락에 '3강 체제 균열'…기로에 선 대형마... (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=121938
+- 증평군, 적극행정 공무원 무죄 확정 때 소송비 최대 2000만원 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=332800
+- [2027 경제 정책 ] 정책 금융 678조원으로 늘린다…국민성장펀드 승인액 40... (inthenews.co.kr) https://www.inthenews.co.kr/news/article.html?no=96282
+- 서민금융 재원에 ‘한은 발권력’ 동원 검토…통화정책 엇박자 우려 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612230034
+- [LCR의 덫-①] 은행채 260조 '만기 폭탄'…빚 늘리는 은행권 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450952
+- [LCR의 덫-②] '10년 고정 금리 '로는 해결 어려워…'부내 유동화' 주목 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4450953
+- 코스피 , 0.53% 오른 5,200.64 개장…코스닥 0.19% 상승 출발 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261223090800kKh
+- 키움증권, 퇴직연금 전용 ELS 첫 출시…투자상품 다변화 (srtimes.kr) http://www.srtimes.kr/news/articleView.html?idxno=221126
+- 코스피 반등 시험대…美 반도체 규제 우려 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=318362
+- [개장시황] 코스피 , 27.23포인트(+0.53%) 오른 5200.64 출발 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213532
+- 코스피 , 0.53% 오른 5200선 출발 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612230045
+- “내년 코스피 하단 높아질 것…반도체 업황이 변수”<신한투자證> (news2day.co.kr) https://www.news2day.co.kr/article/20261223500062
+- 세계유산 등재부터 11조 철도 망까지…서산시, 2026년 시정 성과 10선 (g-enews.com) https://www.g-enews.com/view.php?ud=20261223090229375920ae620e86_1
+- '삼전 부장급' 남편 연봉 얼마길래...'228만원' 트리 고른 이현이에 누리... (economist.co.kr) https://economist.co.kr/article/view/ecn202612210013
+- [2026 K-산업 결산 ② 정유·석화] 꺾인 수출, 5.6조 청구서…'최고가·담... (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103700
+- 유로화 올해 9% 하락…2015년 이후 최대 낙폭 전망 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612230038
+- [속보] 코스피 , 0.53% 오른 5200.64 출발 (mtn.co.kr) https://news.mtn.co.kr/article/2026122309043554897
+- [속보] 코스피 , 27.23p(0.53%) 상승한 5200.64 출발 (ajunews.com) https://www.ajunews.com/view/20261223090338336
+- [속보] 코스피 , 27.23포인트 오른 5200.64 출발 (todaykorea.co.kr) https://www.todaykorea.co.kr/news/articleView.html?idxno=410834
+- 코스피 5200.64 출발…장 초반 시총 톱5 상승률 1위 주인공은? (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185611
+- 수원시, 오산~용인 고속도로 민자사업 심의 통과…수원~서울 30분 시대 ... (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=2026122308554364104c878f8fa1_30
+- 1등 원전의 안락사 [손현덕칼럼] (mk.co.kr) https://www.mk.co.kr/article/12240955
+- AI 사이버 공격, 美 30여 개 주 확산, 캔자스주 결국 '비상사태' 선포 (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111436
+- 미국 기술주 하락에도… 코스피 ·코스닥 강보합 출발 (dailian.co.kr) https://www.dailian.co.kr/news/view/1730866/?sc=Naver
+- 코스피 , 장초반 1.23% 상승한 5236.99…코스닥 0.34%↓(2보) (news1.kr) https://www.news1.kr/finance/market-exr/6395984
+- 코스피 , 개장초 1%대 상승 출발…코스닥은 약보합세 (yna.co.kr) https://www.yna.co.kr/view/AKR20261223035300008?input=1195m

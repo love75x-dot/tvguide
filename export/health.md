@@ -1,50 +1,50 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-23 08:10 (한국 시간)
+갱신: 2026-12-23 09:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 46건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
-- **폐암** (질환·증상, 기사 20건)
-- **다이어트** (운동·생활, 기사 17건) · 많이 다룬 방향: 먹는 법, 부작용
-- **유산균** (영양제, 기사 15건) · 많이 다룬 방향: 먹는 법
-- **독감** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은, 부작용
+- **혈당** (질환·증상, 기사 47건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능, 부작용
+- **폐암** (질환·증상, 기사 21건)
+- **다이어트** (운동·생활, 기사 16건) · 많이 다룬 방향: 먹는 법, 부작용
+- **유산균** (영양제, 기사 16건) · 많이 다룬 방향: 먹는 법
 - **당뇨** (질환·증상, 기사 12건)
-- **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 에 좋은
-- **고혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용
+- **독감** (질환·증상, 기사 12건) · 많이 다룬 방향: 에 좋은, 부작용
+- **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 에 좋은, 부작용
 - **김치** (식품·제철, 기사 11건)
+- **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
+- **단백질** (영양제, 기사 8건) · 많이 다룬 방향: 부작용, 에 좋은
 - **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 효능
-- **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용
+- **비염** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 먹는 법
+- **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **프로바이오틱스** (영양제, 기사 7건)
 - **걷기** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
-- **단백질** (영양제, 기사 6건) · 많이 다룬 방향: 에 좋은
-- **비염** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은
 
 ## 최근 24시간 건강 소식
-- 젤리에서 팝핑 분말까지…건기식, '먹는 즐거움'도 경쟁력 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424868
-- 동네 약국서 당뇨병 관리 교육받았더니… 혈당 낮아지고 삶의 질 개선 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633230
-- 청소년 운동 선수 도핑 인식, 유명 선수보다 친구 영향 더 크다 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633229
-- 아침밥 거르는 아이들…비만뿐 아니라 ‘이 위험’도 높아 (kormedi.com) https://kormedi.com/?p=2929369
-- 美 FDA, 머크·모더나 맞춤형 암 백신 우선심사 지정…내년 6월 승인 여... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633225
-- 오태광의 바이오 산책 <139> 산소(O2)와 암 예방 및 치료 (ifs.or.kr) http://www.ifs.or.kr/bbs/board.php?bo_table=News&wr_id=56091
-- 佛 제약사 입센, 1조 원대 혈액암 승부수…차세대 ADC 선점 나섰다 (g-enews.com) https://www.g-enews.com/view.php?ud=202612230750484145fda4f5ab74_1
-- 대원제약, 외부 연구기관 균주 기술 도입…건기식 원료 개발 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261223021036729
-- 군포시, '2026년 지역사회건강조사 홍보' 질병 관리 청장 표창 수상 (eroun.net) https://www.eroun.net/news/articleView.html?idxno=100124
-- 대원제약, 관절 이어 수면ㆍ체지방ㆍ질 건강 으로 유산균 사업 확대 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=260101
-- 北 과일군 연구원들 " 효능 높은 농약 개발 완성" (news1.kr) https://www.news1.kr/photos/8277167
-- [인터뷰] 변화하는 폐렴구균 혈청형…성인 예방 접종이 나아갈 방향은 (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=71043
-- 에이비엘바이오 담도암 신약…美 파트너, 내년 상반기 허가 신청 저울질 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026122210525668500
-- 항암치료 중 극심한 갈증과 잦은 소변⋯빠른 대응이 매우 중요한 까닭 (kormedi.com) https://kormedi.com/?p=2929608
-- “날씬한데 고지혈증?”⋯콜레스테롤 수치 확 높이는 습관 3가지 (kormedi.com) https://kormedi.com/?p=2929474
-- [2027 해외 유망주] 비원메디신① 브루킨사 흥행 넘어 글로벌 항암제 강... (newspim.com) https://www.newspim.com/news/view/20261222000995
-- "스트레스엔 역시 단짠?"… 마음 안정에 도움 되는 영양 소 5가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71708
-- 면역억제 없는 췌도이식, '한 명의 가능성' 넘어 임상 시험대에 (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045736
-- 빅타비, 국내 HIV 치료 데이터 확보… 48주 바이러스 억제율 97% (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81946
-- 국내 ADT 받은 전립선암 환자 CKM 관리 빈틈 드러나 (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416583
-- 여드름 치료, 병변 개선 넘어 '흉터 예방 '까지 고려해야 (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=336992
-- [송년특집] 국내 연구 성과, 전 세계 진료지침 핵심 근거로 자리매김 - ... (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416549
-- 신약 개발 무대 넓힌다…제약·바이오기업, 우주 연구 나선 이유는 (kukinews.com) https://www.kukinews.com/article/view/kuk202612220181?mtm_campaign=naver
-- “그저 안 먹으면 됩니다” 오타니 부활 프로젝트 가동…다이어트 선언... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122304513518021
-- "러닝 대신 '이 운동 ' 할까"…심폐 강화에 도움 (newsis.com) https://www.newsis.com/view/NISX20261222_0003919989
-- 암 환자를 위한 홈카페…'오곡연두부셰이크'와 '레몬젤리' [암환자의 식... (dailian.co.kr) https://www.dailian.co.kr/news/view/1730348/?sc=Naver
-- [WHY]왜 하필 Site IV일까…엔플론시아가 선택한 RSV 예방 전략은? (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3018868
-- 새해 운동 계획 짜는 중이라면?…"하루 딱 3분부터" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261222103522BLp
-- "같은 질환에 쓰는 두 약, 무엇이 다를까"…5년 만에 돌아온 '약대약' (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551917
-- 2027년 돈값 하는 영양제 는? (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551898
+- 대학생이 직접 나서자 식품 지원 신청률 29%서 43%로 증가 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633270
+- 쎌바이오텍, 팝핑 분말 적용 '듀오락 얌얌 팝핑 유산균' 선보여 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309188
+- 생리 주기 추적 앱, 여성 건강 관리엔 도움…배란일 예측은 한계 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633268
+- 혈액 속 단백질 10종으로 폐고혈압 발병 위험 예측 가능성 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633269
+- 하나증권, 서울시 미취업 청년 130명 종합건강검진 지원 마무리…응답자... (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065571498577201
+- 충주시건강생활지원센터, 비만관리 운동 교실 수료자 96% 체력 개선 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=332810
+- 인삼을 먹으면 열이 난다고? (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1797984000806601127
+- 위가 약해졌다면 챙겨 먹어야…위 건강에 좋은 식품 8가지 (kormedi.com) https://kormedi.com/?p=2929791
+- 하나증권, 서울시 미취업 청년 130명 건강검진 완료 (newsdream.kr) http://www.newsdream.kr/news/articleView.html?idxno=125024
+- 호빵부터 화재예방용품까지…식음료업계, 연말 맞아 '온기 나눔' 릴레이 (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231554
+- 울산대병원, 권역형 환경보건센터 재지정…"건강 거점" (newsis.com) https://www.newsis.com/view/NISX20261222_0003920097
+- 국립암센터, 소아청소년암생존자 '사회복귀 준비 프로그램' 운영 (rapportian.com) https://www.rapportian.com/news/articleView.html?idxno=244001
+- 영동군보건소, 생애주기별 건강사업 추진…취약지 의료 재원 확보 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3790467
+- “부인암 수술 후 찾아온 폐경, 무조건 감수할 때가 아냐” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/21/2026122102280.html
+- "혈당·혈압만 잘 관리하면 될까?"… 만성질환자가 놓치기 쉬운 예방 접... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71720
+- [기고] 겨울철 급성 심근경색 예방 을 위해서는 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2034382
+- 펩트론, '월 1회 비만치료제' 개발 본궤…임상 1상 첫 투여 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=897478
+- 나이 들어서일까? '노화'와 '병의 신호' 구분법 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=582437&class=27&grp=
+- 뇌졸중 후 운동 에 RNA 치료 병행하면 신경 회복 촉진 가능성 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633250
+- 경기도의회 ‘여성가족평생교육 연구 회’, ‘청년 메디케어 플러스’ 상... (hbnpress.com) https://hbnpress.com/news/view/1065624406837827
+- 자궁경부암 예방 위한 HPV 자가검사, 장기적으로 비용 대비 효과 높아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633248
+- 경기도교육청 ‘폰프리 스쿨’ 효과 입증 “친구와 노는 시간 늘고 집중... (hbnpress.com) https://hbnpress.com/news/view/1065539062347691
+- [기고] 음식 , 그 이상의 가치 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2034375
+- 폐경기 안면홍조 치료도 맞춤형으로…개인별 최적 치료법 찾는 도구 개... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633246
+- 시흥시, 심뇌혈관 질환 예방 관리 우수기관 선정 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5098354
+- 여성, 남성보다 뇌 노화에 강하다…알츠하이머병 조기 진단엔 걸림돌 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633244
+- 암 가족력 있는 여성, 만성 스트레스 신체적 부담 인종 따라 달라 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633242
+- 당뇨병 위험 낮추는 견과류? 호두 꾸준히 먹었더니 나타난 변화 (kizmom.com) https://www.kizmom.com/news/articleView.html?idxno=114841
+- '영양제'로 둔갑한 일반식품 100건… 온라인 식품 부당광고 334건 적발 (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158812
+- 초가공식품, 무엇이 들어갔는지만큼 어떻게 만들었는지도 따져야 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633240

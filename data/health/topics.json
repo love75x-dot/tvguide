@@ -1,16 +1,23 @@
 {
- "updated": "2026-12-23T08:10:54.041077+09:00",
+ "updated": "2026-12-23T09:10:58.022973+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 46,
+   "count": 47,
    "angles": [
     "먹는 법",
+    "에 좋은",
     "효능",
     "부작용"
    ],
    "items": [
+    {
+     "title": "\"혈당·혈압만 잘 관리하면 될까?\"… 만성질환자가 놓치기 쉬운 예방 접...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71720",
+     "t": "2026-12-23T09:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
     {
      "title": "동네 약국서 당뇨병 관리 교육받았더니… 혈당 낮아지고 삶의 질 개선",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633230",
@@ -34,21 +41,21 @@
      "link": "https://kormedi.com/?p=2929347",
      "t": "2026-12-22T19:02:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "밥부터 먹었다면 혈당 은 이미 치솟았다…순서만 바꿔 37% 낮춘 실험",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854303",
-     "t": "2026-12-22T18:10:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },
   {
    "name": "폐암",
    "kind": "질환·증상",
-   "count": 20,
+   "count": 21,
    "angles": [],
    "items": [
+    {
+     "title": "\"흡연의 끝은 폐암\"…담뱃갑 건강경고 강화, 신장암 경고그림 추가",
+     "link": "https://www.ikunkang.com/news/articleView.html?idxno=52051",
+     "t": "2026-12-23T08:16:00+09:00",
+     "by": "ikunkang.com"
+    },
     {
      "title": "\"흡연의 끝은 폐암\" 담뱃갑 건강경고 강화해 새로 적용",
      "link": "https://www.kbsm.net/news/view.php?idx=547158",
@@ -72,19 +79,13 @@
      "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978516&call_from=naver_news",
      "t": "2026-12-22T17:55:00+09:00",
      "by": "korea.kr"
-    },
-    {
-     "title": "‘폐암으로 가는 길’→‘흡연의 끝은 폐암’…더 섬뜩해진 담뱃갑 경고...",
-     "link": "https://www.segye.com/newsView/20261222514858?OutUrl=naver",
-     "t": "2026-12-22T17:50:00+09:00",
-     "by": "segye.com"
     }
    ]
   },
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 17,
+   "count": 16,
    "angles": [
     "먹는 법",
     "부작용"
@@ -125,11 +126,17 @@
   {
    "name": "유산균",
    "kind": "영양제",
-   "count": 15,
+   "count": 16,
    "angles": [
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "쎌바이오텍, 팝핑 분말 적용 '듀오락 얌얌 팝핑 유산균' 선보여",
+     "link": "https://www.pharmnews.com/news/articleView.html?idxno=309188",
+     "t": "2026-12-23T09:10:00+09:00",
+     "by": "pharmnews.com"
+    },
     {
      "title": "대원제약, 관절 이어 수면ㆍ체지방ㆍ질 건강 으로 유산균 사업 확대",
      "link": "http://www.newsmp.com/news/articleView.html?idxno=260101",
@@ -153,53 +160,6 @@
      "link": "https://www.press9.kr/news/articleView.html?idxno=90750",
      "t": "2026-12-22T14:56:00+09:00",
      "by": "press9.kr"
-    },
-    {
-     "title": "아동엔 유산균·노인엔 단백질…제약사 기부도 '맞춤형'",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124672",
-     "t": "2026-12-22T14:56:00+09:00",
-     "by": "4th.kr"
-    }
-   ]
-  },
-  {
-   "name": "독감",
-   "kind": "질환·증상",
-   "count": 13,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "[원호영 박사의 건강이야기] 독감 예방을 위한 면역 강화 보약",
-     "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=652155",
-     "t": "2026-12-22T20:06:00+09:00",
-     "by": "gnnews.co.kr"
-    },
-    {
-     "title": "독감 유행 주춤하는데… 입원환자 보고는 지난해 2.6배",
-     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=928471",
-     "t": "2026-12-22T16:38:00+09:00",
-     "by": "chungnamilbo.co.kr"
-    },
-    {
-     "title": "12월 말에 독감 주사 맞아도 늦지 않았다, 항체까지 딱 '2주' 걸린다",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854256",
-     "t": "2026-12-22T16:16:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "독감 후 중이염, 축농증 주의보…누런 콧물ㆍ귀 통증 계속된다면?",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145881",
-     "t": "2026-12-22T15:28:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "[어린이 건강칼럼] 감기인 줄 알았던 독감 , 아이의 심장·폐까지 위협",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569046",
-     "t": "2026-12-21T21:24:00+09:00",
-     "by": "idaegu.co.kr"
     }
    ]
   },
@@ -242,14 +202,61 @@
    ]
   },
   {
+   "name": "독감",
+   "kind": "질환·증상",
+   "count": 12,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "[원호영 박사의 건강이야기] 독감 예방을 위한 면역 강화 보약",
+     "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=652155",
+     "t": "2026-12-22T20:06:00+09:00",
+     "by": "gnnews.co.kr"
+    },
+    {
+     "title": "독감 유행 주춤하는데… 입원환자 보고는 지난해 2.6배",
+     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=928471",
+     "t": "2026-12-22T16:38:00+09:00",
+     "by": "chungnamilbo.co.kr"
+    },
+    {
+     "title": "12월 말에 독감 주사 맞아도 늦지 않았다, 항체까지 딱 '2주' 걸린다",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854256",
+     "t": "2026-12-22T16:16:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "독감 후 중이염, 축농증 주의보…누런 콧물ㆍ귀 통증 계속된다면?",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145881",
+     "t": "2026-12-22T15:28:00+09:00",
+     "by": "medisobizanews.com"
+    },
+    {
+     "title": "[어린이 건강칼럼] 감기인 줄 알았던 독감 , 아이의 심장·폐까지 위협",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569046",
+     "t": "2026-12-21T21:24:00+09:00",
+     "by": "idaegu.co.kr"
+    }
+   ]
+  },
+  {
    "name": "혈압",
    "kind": "질환·증상",
    "count": 12,
    "angles": [
-    "부작용",
-    "에 좋은"
+    "에 좋은",
+    "부작용"
    ],
    "items": [
+    {
+     "title": "\"혈당·혈압만 잘 관리하면 될까?\"… 만성질환자가 놓치기 쉬운 예방 접...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71720",
+     "t": "2026-12-23T09:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
     {
      "title": "[메디컬 live] 30대 혈압 경계 비율 37.6%…젊다고 안심할 수 없다",
      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217159",
@@ -273,52 +280,6 @@
      "link": "https://www.sentv.co.kr/article/view/sentv202612220087",
      "t": "2026-12-22T11:14:00+09:00",
      "by": "sentv.co.kr"
-    },
-    {
-     "title": "건강 검진 '정상'에 안심했나요? 30대 10명 중 4명 혈압 관리 필요",
-     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34361",
-     "t": "2026-12-22T09:58:00+09:00",
-     "by": "jhealthmedia.joins.com"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 11,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "'천연 색소'라 안심했는데…많이 먹은 사람 고혈압 위험 높았다",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551916",
-     "t": "2026-12-23T05:52:00+09:00",
-     "by": "kpanews.co.kr"
-    },
-    {
-     "title": "건강 검진에서 ‘고혈압’ 나왔다면, ‘가정 혈압 측정’ 시작을",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202103.html",
-     "t": "2026-12-22T15:04:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "당도 12~3월에 가장 높은 ‘이 과일’⋯고혈압·고지혈증·부정맥 환자엔...",
-     "link": "https://kormedi.com/?p=2929250",
-     "t": "2026-12-22T15:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "경산시, AI로 시민 건강 챙긴다..고혈압·당뇨병 관리 확대",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725441",
-     "t": "2026-12-21T16:56:00+09:00",
-     "by": "newsfreezone.co.kr"
-    },
-    {
-     "title": "경산시, AI 건강관리 대상 고혈압·당뇨병 환자까지 확대",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612211535366022c923548bdf_7",
-     "t": "2026-12-21T16:14:00+09:00",
-     "by": "thepowernews.co.kr"
     }
    ]
   },
@@ -357,6 +318,87 @@
      "link": "https://www.ziksir.com/news/articleView.html?idxno=157989",
      "t": "2026-12-22T13:56:00+09:00",
      "by": "ziksir.com"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 10,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "'천연 색소'라 안심했는데…많이 먹은 사람 고혈압 위험 높았다",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551916",
+     "t": "2026-12-23T05:52:00+09:00",
+     "by": "kpanews.co.kr"
+    },
+    {
+     "title": "건강 검진에서 ‘고혈압’ 나왔다면, ‘가정 혈압 측정’ 시작을",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202103.html",
+     "t": "2026-12-22T15:04:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "당도 12~3월에 가장 높은 ‘이 과일’⋯고혈압·고지혈증·부정맥 환자엔...",
+     "link": "https://kormedi.com/?p=2929250",
+     "t": "2026-12-22T15:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "경산시, AI로 시민 건강 챙긴다..고혈압·당뇨병 관리 확대",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725441",
+     "t": "2026-12-21T16:56:00+09:00",
+     "by": "newsfreezone.co.kr"
+    },
+    {
+     "title": "경산시, AI 건강관리 대상 고혈압·당뇨병 환자까지 확대",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612211535366022c923548bdf_7",
+     "t": "2026-12-21T16:14:00+09:00",
+     "by": "thepowernews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 8,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "혈액 속 단백질 10종으로 폐고혈압 발병 위험 예측 가능성",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633269",
+     "t": "2026-12-23T09:10:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "[약식동원] 단백질과 비타민 B1을 담은 자라",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=337001",
+     "t": "2026-12-23T08:38:00+09:00",
+     "by": "yakup.com"
+    },
+    {
+     "title": "[MBN] 나이 들수록 챙겨야 할 단백질의 힘",
+     "link": "https://www.mk.co.kr/article/12240504",
+     "t": "2026-12-22T17:18:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "아동엔 유산균·노인엔 단백질…제약사 기부도 '맞춤형'",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124672",
+     "t": "2026-12-22T14:56:00+09:00",
+     "by": "4th.kr"
+    },
+    {
+     "title": "주사제로 타우 단백질 최대 85% 감소…알츠하이머병 치료 새 희망 [노화...",
+     "link": "https://www.donga.com/news/Health/article/all/20261222/135245485/2",
+     "t": "2026-12-22T13:52:00+09:00",
+     "by": "donga.com"
     }
    ]
   },
@@ -401,14 +443,62 @@
    ]
   },
   {
+   "name": "비염",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "에 좋은",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "[굿모닝경제] 치킨도 영양성분 표시 / 먹으면 비염 예방? / 산타 된 머스...",
+     "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5237809",
+     "t": "2026-12-23T08:27:00+09:00",
+     "by": "mbn.co.kr"
+    },
+    {
+     "title": "‘비염 예방’ 영양제·반입차단 직구식품…온라인 위반 334건 적발",
+     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979135",
+     "t": "2026-12-22T19:10:00+09:00",
+     "by": "medicalworldnews.co.kr"
+    },
+    {
+     "title": "식품에 '비염 예방·집중력 향상' 광고…부당광고·불법유통 334건 적발",
+     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46402",
+     "t": "2026-12-22T11:48:00+09:00",
+     "by": "hemophilia.co.kr"
+    },
+    {
+     "title": "‘환절기 비염 예방약’ 샀더니 ‘일반식품’…불법 광고·판매 334건 적...",
+     "link": "https://www.hani.co.kr/arti/society/health/1293097.html",
+     "t": "2026-12-22T11:24:00+09:00",
+     "by": "hani.co.kr"
+    },
+    {
+     "title": "\" 식품 으로 비염 예방?\"…식약처, 온라인 부당광고·불법유통 334건 적발",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=306756",
+     "t": "2026-12-22T10:56:00+09:00",
+     "by": "widedaily.com"
+    }
+   ]
+  },
+  {
    "name": "치매",
    "kind": "질환·증상",
    "count": 7,
    "angles": [
     "에 좋은",
-    "부작용"
+    "부작용",
+    "효능"
    ],
    "items": [
+    {
+     "title": "폐경 전후 호르몬치료 시작해도 치매 예방 효과 뚜렷하지 않아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633237",
+     "t": "2026-12-23T08:36:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "“귀만 봐도 치매 압니다” 30년 명의가 경고한 위험 신호 5",
      "link": "https://www.joongang.co.kr/article/25490036",
@@ -432,12 +522,6 @@
      "link": "https://www.hinews.co.kr/view.php?ud=2026122116561984954860f00ac1_48",
      "t": "2026-12-21T16:58:00+09:00",
      "by": "hinews.co.kr"
-    },
-    {
-     "title": "타임X AI, 혈액 진단에 AI 접목 치매 예방 플랫폼 검토",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896820",
-     "t": "2026-12-21T15:44:00+09:00",
-     "by": "hansbiz.co.kr"
     }
    ]
   },
@@ -516,86 +600,6 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71600",
      "t": "2026-12-20T11:00:00+09:00",
      "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 6,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "[MBN] 나이 들수록 챙겨야 할 단백질의 힘",
-     "link": "https://www.mk.co.kr/article/12240504",
-     "t": "2026-12-22T17:18:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "아동엔 유산균·노인엔 단백질…제약사 기부도 '맞춤형'",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124672",
-     "t": "2026-12-22T14:56:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "주사제로 타우 단백질 최대 85% 감소…알츠하이머병 치료 새 희망 [노화...",
-     "link": "https://www.donga.com/news/Health/article/all/20261222/135245485/2",
-     "t": "2026-12-22T13:52:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "“속 편한 단백질 한 끼”… ‘이것’ 넣은 달걀찜, 국가암지식정보센...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/21/2026122102155.html",
-     "t": "2026-12-21T18:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "크리스마스 케이크, 채소·단백질 먼저 먹고 한 조각만",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02348486645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-21T13:09:00+09:00",
-     "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "비염",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "‘비염 예방’ 영양제·반입차단 직구식품…온라인 위반 334건 적발",
-     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979135",
-     "t": "2026-12-22T19:10:00+09:00",
-     "by": "medicalworldnews.co.kr"
-    },
-    {
-     "title": "식품에 '비염 예방·집중력 향상' 광고…부당광고·불법유통 334건 적발",
-     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46402",
-     "t": "2026-12-22T11:48:00+09:00",
-     "by": "hemophilia.co.kr"
-    },
-    {
-     "title": "‘환절기 비염 예방약’ 샀더니 ‘일반식품’…불법 광고·판매 334건 적...",
-     "link": "https://www.hani.co.kr/arti/society/health/1293097.html",
-     "t": "2026-12-22T11:24:00+09:00",
-     "by": "hani.co.kr"
-    },
-    {
-     "title": "\" 식품 으로 비염 예방?\"…식약처, 온라인 부당광고·불법유통 334건 적발",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=306756",
-     "t": "2026-12-22T10:56:00+09:00",
-     "by": "widedaily.com"
-    },
-    {
-     "title": "“내돈내산인 줄 알았지?”…식약처가 싹 잡아낸 비염 치료제 ‘체험기...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/22/20261222500071?wlog_tag3=naver",
-     "t": "2026-12-22T10:49:00+09:00",
-     "by": "seoul.co.kr"
     }
    ]
   },
@@ -945,6 +949,26 @@
    ]
   },
   {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "코오롱제약, 약물 없이 우울증 치료 '전자약' 시장 진출",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82930",
+     "t": "2026-12-23T08:26:00+09:00",
+     "by": "issuenbiz.com"
+    },
+    {
+     "title": "코에 뿌리는 우울증 치료제 첫 복제약 美 허가⋯약값 부담 줄어들까",
+     "link": "https://kormedi.com/?p=2928978",
+     "t": "2026-12-22T09:50:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "장염",
    "kind": "질환·증상",
    "count": 2,
@@ -983,22 +1007,6 @@
      "link": "https://www.medipana.com/news/articleView.html?idxno=424625",
      "t": "2026-12-20T12:30:00+09:00",
      "by": "medipana.com"
-    }
-   ]
-  },
-  {
-   "name": "계피",
-   "kind": "식품·제철",
-   "count": 1,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "크리스마스 대표 음료 ‘뱅쇼’ 속 한약재...계피·생강 등 효능 은",
-     "link": "https://www.news2day.co.kr/article/20261221500131",
-     "t": "2026-12-21T11:16:00+09:00",
-     "by": "news2day.co.kr"
     }
    ]
   }

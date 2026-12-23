@@ -1,13 +1,13 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-23 08:10 (한국 시간)
+갱신: 2026-12-23 09:10 (한국 시간)
 ## 지금 뜨는 요리
 - **대파소고기덮밥** (알토란)
-- **파닭소스**
 - **고추장석쇠구이** (알토란)
 - **고추장돼지구이** (알토란)
 - **부대찌개**
 - **쪽파라면**
 - **재도전** (흑백요리사)
+- **파닭소스**
 
 ## 최근 방송·유튜브 레시피 기사
 - ‘미쉐린 스타만 2곳’ 강민철 셰프, ‘흑백 요리 사3’ 백수저 출격…“... (sportsseoul.com) https://www.sportsseoul.com/news/read/1658219?ref=naver
@@ -17,9 +17,6 @@
 - “안성탕면에 이것 넣으면 꿀맛”…대만서 난리난 레시피 [식탐] (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10976813?ref=naver
 - 네네치킨, ‘오리엔탈 파닭소스’ 활용 레시피 콘텐츠 공개 (idsn.co.kr) https://idsn.co.kr/news/view/1065600810985387
 - 정지선, 계급장 떼고 흑수저로…'흑백 요리 사3' 재도전 (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-22/202612220100128430009641
-- 흑백 요리 사 시즌3 공식 예고편 공개 됐다... 40개 식당·160명 요리 사들의... (insight.co.kr) https://www.insight.co.kr/news/587083
-- 네네치킨 오리엔탈 파닭소스 레시피 이벤트 진행 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217067
-- 네네치킨, '오리엔탈 파닭소스' 활용 레시피 공개 …댓글 참여 이벤트 진... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=410217
 - 네네치킨, SNS 통해 소통 늘린다...이색 레시피 공개 ·참여 이벤트도 진... (sisunnews.co.kr) http://www.sisunnews.co.kr/news/articleView.html?idxno=252081
 - 밥반찬 넘어 요리 식재료로…광천별맛김, 윤남노 셰프와 이색 레시피 공... (dailian.co.kr) https://www.dailian.co.kr/news/view/1729970/?sc=Naver
 - 젼언니 '쪽파라면' 레시피 SNS서 확산 (etoday.co.kr) https://www.etoday.co.kr/news/view/2663433

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-24 02:08 (한국 시간)
+갱신: 2026-12-24 03:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **렉스턴 PHEV** (언론사 60곳)
    - KGM, 中 체리차와 만든 4000만원대 ‘렉스턴 PHEV’ 공개 https://www.chosun.com/economy/auto/2026/12/24/YQVYKXGPK5AGPODHYYIVCXDO2A/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -44,10 +44,10 @@
 - G90: out 2026-12-21 — '더 뉴 G90' 출시 한달 늦춘다
 
 ## 지금 오토바이 이슈
-1. **오토바** (언론사 16곳)
+1. **오토바** (언론사 17곳)
+   - 코팡안 오토바이 절도 용의자 바다 500m 수영 도주, 구조보트에 붙잡혔... https://www.jemin.com/news/articleView.html?idxno=854691
    - 이란, 여성에 첫 오토바이 면허 발급… 이동의 자유 확대 https://www.newscj.com/news/articleView.html?idxno=3460176
    - 배달 오토바이 막은 청담르엘, 배달로봇도 찬성 '0표'…만장일치 부결 https://weekly.chosun.com/news/articleView.html?idxno=61024
-   - 정선 오토바이 ·트럭 충돌 70대 사망 https://www.kado.net/news/articleView.html?idxno=2093645
 2. **배달로봇** (언론사 5곳)
    - 배달 오토바이 막은 청담르엘, 배달로봇도 찬성 '0표'…만장일치 부결 https://weekly.chosun.com/news/articleView.html?idxno=61024
    - '라이더 갑질 논란' 청담아파트, 배달로봇 도입도 부결…갈등 장기화 https://www.ajunews.com/view/20261223210328949
@@ -67,9 +67,9 @@
    - 홈플러스 해킹 에 임직원 8700명 개인정보 유출 …고객 피해 정황 없어 https://www.edaily.co.kr/News/Read?newsId=06182806645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
    - 홈플러스, 사내 정보 시스템 뚫렸다…임직원 개인정보 유출 에 사과 https://www.news1.kr/industry/distribution/6397218
 4. **반도체** (언론사 22곳)
+   - 반도체 수출 규제에 기술주 흔들…근원 PCE·중국 보복 주시 https://www.tokenpost.kr/news/cryptocurrency/459728
    - 美 반도체 수출통제 강화… 中은 보복 경고, EU·日도 반발 https://www.chosun.com/economy/tech_it/2026/12/24/D4BLU7GYOJBGNO3I7I5CVU2O2Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 미중 반도체 패권전쟁, 다시 격랑 속으로...트럼프는 진퇴양난 https://www.dongponews.net/news/articleView.html?idxno=62493
-   - " 반도체 ·데이터센터로 원자력 중요성 증대…국민 공론화 과정에도 반영... http://www.e-platform.net/news/articleView.html?idxno=108195
 5. **보안** (언론사 17곳)
    - 연말 금융사기 주의…가족과 함께 보안 점검하세요 https://www.radiokorea.com/news/article.php?uid=513564
    - 스타크래프트2, 악성코드 유포 정황… 게임 콘텐츠 유통망 보안 비상 https://www.gameshot.net/common/con_view.php?code=GA6b2bda6a54ae7
@@ -80,6 +80,7 @@
    - LG유플러스, 차량용 AI 에이전트 '익시 드라이빙' 출시 https://www.ziksir.com/news/articleView.html?idxno=158200
 
 ## 최근 자동차·오토바이 소식
+- 코팡안 오토바이 절도 용의자 바다 500m 수영 도주, 구조보트에 붙잡혔... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854691
 - ‘바가지’ 오명 벗고 맛집으로… 휴게소 한 상 달라질까 (kmib.co.kr) https://www.kmib.co.kr/article/20261223502139
 - 독일서 풀린 테슬라 주행보조…돈 먼저 낸 구형 차주는 대기 (g-enews.com) https://www.g-enews.com/view.php?ud=202612231757188619a1f309431_1
 - 황운하 의원, '자율주행 자동차 의 국내 안전기준 마련 및 제도화 로드맵... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=735725
@@ -99,9 +100,13 @@
 - 배달 오토바이 막은 청담르엘, 배달로봇도 찬성 '0표'…만장일치 부결 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61024
 - 정선 오토바이 ·트럭 충돌 70대 사망 (kado.net) https://www.kado.net/news/articleView.html?idxno=2093645
 - PIIE 최다 조회 분석은 인도 성장률 추정 오류…트럼프 관세 ·중국 무역... (tokenpost.kr) https://www.tokenpost.kr/news/economy/459624
-- 기업이 찾아오는 강원, 미래모빌리티 산업 거점 도약 (kado.net) https://www.kado.net/news/articleView.html?idxno=2093538
 
 ## 최근 IT 소식
+- '다크소드'에 뚫린 아이폰 가상자산 지갑…해외 뉴스 9곳서 악성코드 적... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854696
+- 반도체 수출 규제에 기술주 흔들…근원 PCE·중국 보복 주시 (tokenpost.kr) https://www.tokenpost.kr/news/cryptocurrency/459728
+- 첫 크리스마스 맞이한 넷마블 '솔: 인챈트', 눈사람 폴리와 함께하는 겨... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229520
+- [오버워치] 허드슨 앞세워 PC방부터 온라인까지 이벤트 펼친다 (gametoc.co.kr) https://www.gametoc.co.kr/news/articleView.html?idxno=114277
+- '키보드 없는 AI' 말로 다 처리한다…문제는 '토큰' (fnnews.com) https://www.fnnews.com/news/202612240121462112
 - 이란 드론서 엔비디아 로봇용 칩 발견…수출통제법 331대 0 통과에도 적... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185930
 - 내일부터 마약류 처방 전 ‘DUR 확인’ 의무화…수면내시경·미용성형도... (medigatenews.com) https://www.medigatenews.com/news/2021874299
 - 독일서 풀린 테슬라 주행보조…돈 먼저 낸 구형 차주는 대기 (g-enews.com) https://www.g-enews.com/view.php?ud=202612231757188619a1f309431_1
@@ -117,8 +122,3 @@
 - 연말 금융사기 주의…가족과 함께 보안 점검하세요 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513564
 - 나만의 드래곤 혈통을 이어간다, 인디 신작 '드래곤 이볼브' iOS 출시 (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229507
 - “ AI 비서와의 거래 규칙 마련”… 표준 경쟁 뜨겁다 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/24/7CSHP5WQMVAURPO3ZPFGYQYD2M/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 예전만 못해진 MMORPG 위상… 리니지로 큰 엔씨마저 총 들었네 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/24/R6NL5IYG7FDGPLSGU2NDDMQWKM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- “로봇 만들어줘” 말만 하면… AI가 하루 만에 만들어준다 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/24/ARCGOVY43ZG6HM3XOBSXNHCX6E/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 전자책에서 마트 가격표로… e페이퍼 영토 확장 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/24/QC5DFEDBMRAHXMUQ2AYJSUW7WE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 중국, '갈륨 불법 수출' 일본계 기업 2곳에 5억1855만 위안 벌금…공급망... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854679
-- 시장 “D램 내년부터 남아” 업계 “수년간 공급난” (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/24/CWP2KHH7BZGIXCKQXCMWBOXHKU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news

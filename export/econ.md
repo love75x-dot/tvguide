@@ -1,14 +1,14 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-24 02:08 (한국 시간)
+갱신: 2026-12-24 03:10 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 38곳)
    - 남양주시, 제5차 광역 교통시행계획 철도 5개·도로 1개 노선 확정…송파... http://www.newstown.co.kr/news/articleView.html?idxno=726635
    - 오늘 오전 10시 강진~광주 고속도로 개통 …"새로운 도약 전환점" https://www.jnilbo.com/news/articleView.html?idxno=90000096966
    - "원인 제공자가" vs "적반하장"…정부·서울시, 'GTX 삼성역' 1500억 공방 https://news.tf.co.kr/read/life/2405106.htm
 2. **부동산 호재** (언론사 19곳)
+   - 광명시, 보건소·장애인복지관 친환경 개조…내년 3월 착공 https://www.cwn.kr/news/articleView.html?idxno=64995
    - 대전시, '20년 숙원 혁신도시 완성 시동'... 19개 기관 2027년 입주 지원 https://www.newsworker.co.kr/news/articleView.html?idxno=521620
    - [사설] '원주혁 신도시 '를 '강원혁 신도시 '로 https://www.kado.net/news/articleView.html?idxno=2093599
-   - 강원혁 신도시 자생력 갖춘 미니 신도시 급 성장 기대감 https://www.kwnews.co.kr/article/20261223500994
 3. **정책브리핑** (언론사 3곳)
    - 중소기업 취업 청년, 5년 간 소득세 90% 감면…연 200만 원 한도 https://www.korea.kr/news/policyNewsView.do?newsId=148978646&call_from=naver_news
    - 외교부, 2026년도 하반기 여행경보 정기 조정 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795060&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
@@ -52,6 +52,10 @@
 - 컴투스, AI 게임 개발 인재 발굴 나선다…공모전 상금 4000만원 (마감 2027-02-25) https://www.dizzotv.com/site/data/html_dir/2026/12/23/2026122380186.html
 
 ## 최근 24시간 소식
+- “도착”과 “출발” 사이엔 뭐가 있을까…역마다 다른 정차 시간 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=428909
+- 부천시, 민간 건축 전문가 활용…도시·공공건축 품질 제고 (cwn.kr) https://www.cwn.kr/news/articleView.html?idxno=64998
+- ‘70년 안보 보루’ 김포시,‘평화경제특구’유치 한발 앞으로 (kmib.co.kr) https://www.kmib.co.kr/article/20261223501817
+- 美 신규주택 판매 26% 급감…2028년이나 회복 (fnnews.com) https://www.fnnews.com/news/202612240218327319
 - 美 11월 PCE 근원 물가, 3년만에 최고… 금리 인상 전망 지속 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=682303
 - [데스크칼럼] 病 주고 毒 주는 '국민배당금' (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517413
 - 서울을 비운다고 균형발전이 될까[정철근칼럼/정철근] (mt.co.kr) https://www.mt.co.kr/opinion/2026/12/24/2026122209414570715
@@ -60,6 +64,7 @@
 - 비트파이넥스, "비트코인 새 최고가 경신은 2028년 이후" (khgames.co.kr) https://www.khgames.co.kr/news/articleView.html?idxno=311663
 - 국민연금 공단, 지역 주민들과 함께하는 'NPS 송년음악회' 개최 (jbsori.com) http://www.jbsori.com/news/articleView.html?idxno=18412
 - 딸기모종·땅콩·비트·콜라비에 농작물재해 '준보험' 첫 도입 (ikpnews.net) http://www.ikpnews.net/news/articleView.html?idxno=72360
+- 미 119대 의회 마무리…한반도 법안 줄줄이 사실상 폐기 (voakorea.com) https://www.voakorea.com/a/us-congress-korea-bills-web-122326-jel/8239270.html
 - 국민도 정책도 '밥상 물가 ' 허상 떨쳐내야 (ikpnews.net) http://www.ikpnews.net/news/articleView.html?idxno=72361
 - 남양주시, 시민주권시대 비전 담은 민선 9기 100대 공약 확정 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726638
 - 금리 올려도 가계대출 다시 증가...자영업자 이자 부담 '껑충' (ytn.co.kr) https://www.ytn.co.kr/_ln/0102_202612240131257811
@@ -77,8 +82,3 @@
 - [패트롤] 용인시의회 강영웅-박병민-변유선-신현녀-이상욱-조강현 의원 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261224027067648
 - [패트롤] 용인시-여주시-성남시-경기광주시-이천시 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261224028517628
 - 日 내년 예산안 151조엔…신규 국채로 26% 조달 (g-enews.com) https://www.g-enews.com/view.php?ud=202612231800202409a1f309431_1
-- 크리스마스이브 증시, '산타랠리' 이어질까… 코스피 5200선 안착 주목 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000097148
-- 미국 11월 PCE 물가 3.8%…연준 1월 금리 인상 가능성 커져 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=98737
-- 땅값 ‘0원’ 파격 조건 내건 대구, 돔구장 유치에 사활 (kmib.co.kr) https://www.kmib.co.kr/article/20261223501892
-- 내년 서울 집값 '상저하고'…전셋값은 3.7%↑ (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261224004951B1p
-- 美 근원물가 상승률 3년 만에 최고… 연준, 내년 1월 또 금리 올리나 (chosun.com) https://www.chosun.com/economy/int_economy/2026/12/24/4DOJUNC6JRFVRG76AIOFDDZE74/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news

@@ -1,10 +1,10 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-24 02:08 (한국 시간)
+갱신: 2026-12-24 03:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **이강인** (축구, 기사 57건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
+- **이강인** (축구, 기사 58건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
 - **K리그** (축구, 기사 49건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **손흥민** (축구, 기사 41건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **김민재** (축구, 기사 28건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
+- **손흥민** (축구, 기사 44건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **김민재** (축구, 기사 29건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **이정현** (농구, 기사 22건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **KBO** (야구, 기사 20건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과
 - **강소휘** (배구, 기사 17건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
@@ -34,7 +34,7 @@
    - 한국전력, 쇼 26점·방강호 17점 폭발... 우리카드 3-2 격파하고 선두 탈... https://www.stnsports.co.kr/news/articleView.html?idxno=326946
    - [AI상보] '쇼 26점' 한국전력, 우리카드와 풀세트 접전 승리...선두 탈환 https://www.newspim.com/news/view/20261223001350
    - "우리카드 제일 무섭다"…'승장' 석진욱 감독의 솔직한 평가 https://sports.hankooki.com/news/articleView.html?idxno=6945818
-5. **선두** (언론사 19곳)
+5. **선두** (언론사 18곳)
    - 한국전력, 쇼 26점·방강호 17점 폭발... 우리카드 3-2 격파하고 선두 탈... https://www.stnsports.co.kr/news/articleView.html?idxno=326946
    - 이탈리아 3회 연속 월드컵 탈락 후 쫓겨났는데...16 경기 무패 선두→우... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102711
    - [AI상보] '쇼 26점' 한국전력, 우리카드와 풀세트 접전 승리...선두 탈환 https://www.newspim.com/news/view/20261223001350
@@ -44,6 +44,14 @@
    - 조던, 개인 최다 30점…현대건설, 기업은행 제압 http://www.yonhapnewstv.co.kr/news/MYH20261223233551PcK
 
 ## 최근 24시간 스포츠 소식
+- 누가 뭐라 해도 '韓 축구 에이스'…이강인 KFA 올해의 선수 수상 소식에... (goal.com) https://www.goal.com/kr/뉴스/a/bltb97063a57d9ad489
+- '슈퍼 코리안' 오현규 초대박! EPL 입성 기대→"환상적인 4인방" 포함…... (sportschosun.com) https://www.sportschosun.com/football/2026-12-23/202612240100138270010327
+- [오피셜] 손흥민 과 LAFC가 없다…북중미축구연맹 챔피언스컵 대진 확정 (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122321510227852
+- '이럴 수가' 손흥민 10년 쌓은 대기록인데, 벌써 무너트리네…'괴물' 홀... (xportsnews.com) https://www.xportsnews.com/article/2231667
+- 손흥민 이을 '韓 축구 에이스' 오현규, 토트넘 이적→PL 무대 입성 끝내... (goal.com) https://www.goal.com/kr/뉴스/a/blt414532c56c32c8da
+- "한국 축구 거칠어", "일본의 먹잇감일 뿐"…日 축구팬들 강력 도발 왜?... (xportsnews.com) https://www.xportsnews.com/article/2231640
+- 한국에 금메달 내준 日 특급 신성 날벼락..."키 작은 건 부정 못 해" 172... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102716
+- 김민재 초대박! 맨유-아스널-토트넘 등 유럽 9개 구단 러브콜 쏟아졌다... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026492
 - "초대박!" ' 이강인 스승' 아틀레티코 마드리드 지휘 15주년…'스페인 축... (sportschosun.com) https://www.sportschosun.com/football/2026-12-24/202612240100139220010378
 - 추격포에 동점포까지… ‘최준용 12점’ 나가사키, EASL 6강 안착 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261224500532
 - 김도연, 발목·어깨 부상으로 '스피드퀸' 하차 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16308158
@@ -66,11 +74,3 @@
 - 오현규(25, 토트넘 홋스퍼) 기대했는데...'韓 16호 프리미어리거' 등극 ... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1748033
 - 日 축구, 또또 '월드컵 4강 타령' 시작했다! 왜 이러나?…스페인·아르헨... (xportsnews.com) https://www.xportsnews.com/article/2231665
 - '바이에른 뮌헨에 월클 센터백이 있다'… 김민재 동료, 분데스리가 최고... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122321130492256
-- "반경쟁적 권한 총동원"…듀랜트 변호인, 나이키 해지 정면 반박 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854681
-- 2할6푼 타자한테 310억원… 프로야구 몸값 인플레이션 (chosun.com) https://www.chosun.com/sports/baseball/2026/12/24/DLWCUDXXCBDQHEHC47YLLKZ3JI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 배구 토종 거포들, 왜 스파이크 안 때려? (chosun.com) https://www.chosun.com/sports/volleyball/2026/12/24/JJKMXMVUJZAYHCLBVN4TCFIS5Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- '스토킹설까지 터진' 히샬리송, 손흥민 과 결별 후 몸값 6분의 1로 추락…... (osen.co.kr) http://www.osen.co.kr/article/G1112926787
-- 日 사령탑 작심 쓴소리 "韓 리그 서 이기려면 범실 줄여야"... 적장도 짚... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/24/2026122318243724042
-- '맨유보다 1계단 위' 입스위치, 감독 경질 사흘 만에 투헬 오른팔 빼온... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701354
-- '최강' 안세영 , 악재 또 겹쳤나? 15점제 이어 '비디오 챌린지 폐지+AI 판... (xportsnews.com) https://www.xportsnews.com/article/2231616
-- 亞컵 준비한다더니...우즈벡 날벼락, 모레노호에 0-2로 무너졌던 칸나바... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102713

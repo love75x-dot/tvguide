@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-24 02:08 (한국 시간)
+갱신: 2026-12-24 03:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 50건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능, 부작용
 - **독감** (질환·증상, 기사 41건) · 많이 다룬 방향: 에 좋은, 부작용
@@ -18,6 +18,8 @@
 - **프로바이오틱스** (영양제, 기사 7건)
 
 ## 최근 24시간 건강 소식
+- “매일 먹다간 심장 망가진다”… 당장 끊어야 하는 ‘의외의 음식’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302570.html
+- “밤에 먹으면 최악”… 15kg 감량한 김소영이 ‘꾹 참은 음식’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302710.html
 - 내일부터 마약류 처방 전 ‘DUR 확인’ 의무화…수면내시경·미용성형도... (medigatenews.com) https://www.medigatenews.com/news/2021874299
 - [2027 해외 유망주] 앨커미스 ① 수면장애 신약 2상 성공에 재평가 (newspim.com) https://www.newspim.com/news/view/20261224000006
 - 대상포진 앓은 노인, 1년 내 암 진단율 높았다… 미뤄둔 검진 꼭 받아라 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302794.html
@@ -46,5 +48,3 @@
 - 하나증권, 미취업 청년 130명 건강검진 지원 (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=325891
 - 대웅제약, 당뇨병 치료 심포지엄서 GLP-1·디지털 헬스케어 논의 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612232030333734204ead0791_12
 - 스키즈 필릭스, A형 독감 진단…'고막남친' 녹화 불참 (newsis.com) https://www.newsis.com/view/NISX20261223_0003922014
-- 리만코리아, 식물성 단백질 제품 ‘핏 쉐이크’ 스틱형으로 개편 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612231958346627204ead0791_12
-- 염색약 쓴 중년 여성, 대장암 위험 1.42배 높았다 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71752

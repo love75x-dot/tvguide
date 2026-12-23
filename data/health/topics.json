@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:08:41.083229+09:00",
+ "updated": "2026-12-23T19:10:47.732850+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -47,12 +47,24 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 37,
+   "count": 39,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "스트레이 키즈 필릭스, 독감 걸린 근황",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612230294",
+     "t": "2026-12-23T18:24:00+09:00",
+     "by": "bntnews.co.kr"
+    },
+    {
+     "title": "스트레이키즈 필릭스, A형 독감 진단",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307929",
+     "t": "2026-12-23T18:14:00+09:00",
+     "by": "topstarnews.net"
+    },
     {
      "title": "'스키즈' 필릭스, A형 독감 진단⋯'성시경의 고막 남자친구' 녹화 불참",
      "link": "https://www.etoday.co.kr/news/view/2664799",
@@ -70,18 +82,6 @@
      "link": "https://www.tvreport.co.kr/star/article/1100843/",
      "t": "2026-12-23T17:44:00+09:00",
      "by": "tvreport.co.kr"
-    },
-    {
-     "title": "스키즈 필릭스, A형 독감 진단…“조속한 회복 위해 최선 다할 것” [전...",
-     "link": "https://isplus.com/article/view/isp202612230103",
-     "t": "2026-12-23T17:38:00+09:00",
-     "by": "isplus.com"
-    },
-    {
-     "title": "스키즈 필릭스, A형 독감 으로 방송 녹화 불참",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612230272",
-     "t": "2026-12-23T17:38:00+09:00",
-     "by": "bntnews.co.kr"
     }
    ]
   },
@@ -205,6 +205,47 @@
    ]
   },
   {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 15,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "건강검진 '경계' 소견 방치 금물…30대도 혈압 관리 적신호",
+     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019645",
+     "t": "2026-12-23T18:26:00+09:00",
+     "by": "bosa.co.kr"
+    },
+    {
+     "title": "건강검진 수검자 3명 중 1명 혈압 관리 필요… 30대 경계 비율 가장 높아",
+     "link": "https://www.livesnews.com/news/article.html?no=67434",
+     "t": "2026-12-23T18:18:00+09:00",
+     "by": "livesnews.com"
+    },
+    {
+     "title": "뱃살·혈압 미리 잡은 강북구, 대사증후군 관리 3년 연속 표창",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790690",
+     "t": "2026-12-23T10:34:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "'벽 기대 앉기' 주 3회 혈압 감소, 이후 주 1회로도 유지",
+     "link": "http://www.medical-tribune.co.kr/news/articleView.html?idxno=216477",
+     "t": "2026-12-23T09:24:00+09:00",
+     "by": "medical-tribune.co.kr"
+    },
+    {
+     "title": "\"혈당·혈압만 잘 관리하면 될까?\"… 만성질환자가 놓치기 쉬운 예방 접...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71720",
+     "t": "2026-12-23T09:00:00+09:00",
+     "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
    "name": "당뇨",
    "kind": "질환·증상",
    "count": 14,
@@ -239,47 +280,6 @@
      "link": "https://www.newstopkorea.com/ko-kr/articles/49869",
      "t": "2026-12-21T20:38:00+09:00",
      "by": "newstopkorea.com"
-    }
-   ]
-  },
-  {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 13,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "뱃살·혈압 미리 잡은 강북구, 대사증후군 관리 3년 연속 표창",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790690",
-     "t": "2026-12-23T10:34:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "'벽 기대 앉기' 주 3회 혈압 감소, 이후 주 1회로도 유지",
-     "link": "http://www.medical-tribune.co.kr/news/articleView.html?idxno=216477",
-     "t": "2026-12-23T09:24:00+09:00",
-     "by": "medical-tribune.co.kr"
-    },
-    {
-     "title": "\"혈당·혈압만 잘 관리하면 될까?\"… 만성질환자가 놓치기 쉬운 예방 접...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71720",
-     "t": "2026-12-23T09:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "[메디컬 live] 30대 혈압 경계 비율 37.6%…젊다고 안심할 수 없다",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217159",
-     "t": "2026-12-23T02:42:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "건강 검진에서 ‘고혈압’ 나왔다면, ‘가정 혈압 측정’ 시작을",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202103.html",
-     "t": "2026-12-22T15:04:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -725,41 +725,6 @@
    ]
   },
   {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 4,
-   "angles": [
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "평택시, '1530 걷기·근력운동 챌린지' 1기 참가자 모집",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468430",
-     "t": "2026-12-23T14:30:00+09:00",
-     "by": "queen.co.kr"
-    },
-    {
-     "title": "구성환, 걷기 후 ‘햄버거 세 개’ 주문… 운동 후 보상심리의 위험성",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301133.html",
-     "t": "2026-12-23T10:58:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "집 안에서 ‘이렇게’ 움직였더니… 걷기, 근력 운동 효과가?",
-     "link": "https://kormedi.com/?p=2928305",
-     "t": "2026-12-21T14:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "서울시민 걷기·건강생활실천율 10년 연속 1위",
-     "link": "https://www.sedaily.com/article/20128954?ref=naver",
-     "t": "2026-12-20T18:13:00+09:00",
-     "by": "sedaily.com"
-    }
-   ]
-  },
-  {
    "name": "관절염",
    "kind": "질환·증상",
    "count": 4,
@@ -892,6 +857,35 @@
      "link": "https://www.cnbnews.com/news/articleView.html?idxno=1029451",
      "t": "2026-12-21T11:50:00+09:00",
      "by": "cnbnews.com"
+    }
+   ]
+  },
+  {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 3,
+   "angles": [
+    "부작용",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "평택시, '1530 걷기·근력운동 챌린지' 1기 참가자 모집",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468430",
+     "t": "2026-12-23T14:30:00+09:00",
+     "by": "queen.co.kr"
+    },
+    {
+     "title": "구성환, 걷기 후 ‘햄버거 세 개’ 주문… 운동 후 보상심리의 위험성",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301133.html",
+     "t": "2026-12-23T10:58:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "집 안에서 ‘이렇게’ 움직였더니… 걷기, 근력 운동 효과가?",
+     "link": "https://kormedi.com/?p=2928305",
+     "t": "2026-12-21T14:02:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },

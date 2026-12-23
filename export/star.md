@@ -1,35 +1,45 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-23 18:08 (한국 시간)
+갱신: 2026-12-23 19:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 에일리·최시훈, 이혼 배경…"더는 사랑하지 않아, 이혼 과정 놀랍도록... (기사 28건) https://news.nate.com/view/20261222n33737
 - "다 제 짝이 있구나" 송혜교, 이혼 7년만 결혼식에서 '눈물'…'덜덜' 떨기... (기사 3건) https://news.nate.com/view/20261222n23047
 - 허경환, 깜짝 결혼 후폭풍…"'미우새'는 연기였어?" 1달 전 母발언까지 도... (기사 9건) https://news.nate.com/view/20261222n29174
 - 김지민, 수많은 男중 ♥김준호 선택한 이유…"코로나 때 선택지 적었다" ('... (기사 4건) https://news.nate.com/view/20261222n35442
 - '차경은♥' 이유진, 초호화 결혼식 전부 공개…협찬 알아봤다더니→스케일... (기사 11건) https://news.nate.com/view/20261222n31925
-- 제니, 억지 뱃살 논란…다른 각도에서 보니 달랐다 [MD이슈] (기사 3건) https://news.nate.com/view/20261222n32060
 - 박군, ♥한영 시험관 시술 27차례 끝에 중단…"아내는 지금도 하자고" [남... (기사 2건) https://news.nate.com/view/20261222n02440
 - 김혜수 희생도 안 통했나…조우진, 대통령 후보됐다 "충격" ('두번째 시그... (기사 2건) https://news.nate.com/view/20261222n36725
 - 삭발했던 송혜교 아역, 머리 이만큼 자랐어? 이하늬도 "숙녀 됐네" 뭉클 (... (기사 3건) https://news.nate.com/view/20261222n31805
 - 유재석이 무서운 이유…아침엔 시상식·오후엔 지예은 결혼식, 그 와... (기사 1건) https://news.nate.com/view/20261223n01865
-- 이하늘, 새벽 3시 밥 먹다 '오열'…"여자친구 먼저 떠날까" [MHN:픽] (기사 1건) https://news.nate.com/view/20261223n02213
-- 장영란 "인기 연예인에 갑질 당해…촬영 내내 눈치 봐"(이호선 상담소) [텔... (기사 2건) https://news.nate.com/view/20261223n02593
 - 이하늬, 처음 공개한 집, 그리고 딸 사진…"하루의 고단함이 토닥여지는 기... (기사 1건) https://news.nate.com/view/20261223n03132
-- 유재석, 또 역대급 미담…폐업 직전 반찬가게서 매주 50만원씩 결제 (기사 1건) https://news.nate.com/view/20261223n04270
 - '르세라핌' 사쿠라, 산타 의상에 엇갈린 시선…"귀엽다" vs "속옷 ... (기사 2건) https://news.nate.com/view/20261223n11757
 - "악마냐!" 욕먹던 이상민, 설마 했는데 진짜였다…1년 전 예언 적중에 에일... (기사 1건) https://news.nate.com/view/20261223n09656
 - [속보] '더티 해리' 클린트 이스트우드 별세…아카데미 4관왕 할리우드 전... (기사 2건) https://news.nate.com/view/20261223n12328
 - "미모가 그대로잖아" 핑클 22년만 완전체 컴백 리얼리티 나온다(핑클컴퍼니... (기사 1건) https://news.nate.com/view/20261223n07696
-- 고은아 월세 훔친 여배우 누구? 추측 난무…김영옥도 "도둑X" 분노 (기사 2건) https://news.nate.com/view/20261223n16295
+- 고은아 월세 훔친 여배우 누구? 추측 난무…김영옥도 "도둑X" 분노 (기사 4건) https://news.nate.com/view/20261223n16295
 - BTS 정국, 싱가포르 명품 매장 통째로 빌렸다…셔터 내리고 홀로 쇼... (기사 2건) https://news.nate.com/view/20261223n15380
+- 1,108만 명이 본 '실미도'…제작사, 개봉 23년 만에 유족에 고개 숙였다 "... (기사 1건) https://news.nate.com/view/20261223n16417
+- 아이유에 카드 맡겨놨나? 억지 강요 악플 눈살 [이슈&톡] (기사 2건) https://news.nate.com/view/20261223n15921
+- 송중기, 10년 전 대상 안겨준 KBS 연기대상 시상자로 귀환[공식] (기사 1건) https://news.nate.com/view/20261223n18305
+- '사생활 논란' 황정민, "살 더 빠졌다"더니…수척해진 얼굴 [엑's 이슈] (기사 2건) https://news.nate.com/view/20261223n15457
 
 ## 최근 연예 기사
-- 장호준, 결혼 계획 발표…상대는 ♥15살 연하 여친 [MHN:픽] (mhnse.com) https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvV1RrdG9sNGRqUWt4UkpoampQeVpHcmtzX2Njajl2LVBZa0NkWWh6UkxYeDNIRzFPMFB3cnVrS2tnZ09CS0d6ZG00TTJKbWxwNmJZTnVGOWhlYlY1REJLVzhldw?oc=5
+- ‘100일의 거짓말’… 타임 선정 올해 최고의 K-드라마 1위 (KNEWSLA) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01M1VKdG5CbTd3ajYxeTBQQ3JWd1RxcXZLWGlTVk9YNl81NG5hZlh2WlJFOEV4Y3ZBT3VOcmMtVWt4aDRpVHA5NUpkMXFUSTVHODlobzBjellmTDd5NXpBMXU1WTJUUmM?oc=5
+- [포토] 클라라, APAN 아이콘상 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE9XVkp0UVZVVVZSMUVHYmU2MUlod2U2WnNvV2NYNVlfOERHVWxuSzdLWVN1eExVREdSZ3JvSksxWmRYR0VReVV0RW9rMGxkZVEwQmt5T3Y0NTZENURUU2Y5ajkwZDJHeXlQbmkyMXFwdjhWMlF6?oc=5
+- '넷플릭스' 드라마 추천, 크리스마스 연휴에 정주행하기 좋은 화제작 7 (에스콰이어 코리아) https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QZElnYXFZUU54aVl1c2tQYkxNNWY3MnhYZTJCLXdTb1E3R1VkTENiVmNsUkxjWjdqbzhHQUpDbGJMM0k2a1hoVHlFNmozYS1XV0tKNEZybDB2QQ?oc=5
+- 김윤석·전도연·한소희… tvN, 내년 안방극장 꽉 채운다 (이데일리) https://news.google.com/rss/articles/CBMigAFBVV95cUxNVEVPazlTVUxNNGhyVEFDRlk3ZFRLZE91OXowMllJbExrRGdzNW0yZEhRWEt2ODBYSGJRQWZ4a0llZFJPTEpTQ09yTzZkUkdqcEdncEtyS2pwdWhzSUktaXdLVGJQdUYzazZQeHhvZDJQWkMwVUpnNjhKTEZUNkwwVw?oc=5
+- '43세' 장호준 셰프, 내년 결혼..♥15세 연하 여친 최초 공개 "우리 김태희 양" (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9FUnpFNWtmZXVRWXFxX0ZUMU1nMVZyaGlZeXN1TWhIdHZqSFBUUGw5VVFKSHV2NENJemh3TXAwRVRpSnllN3NyREowU0hHTUJjMTh0bUJlSlU3Z1NETDBqaFdZdFAwTXg4a3dsRUdjLVNmbFk?oc=5
+- 1277만 관중 효과인가…야구가 드라마까지 점령, 김우빈→공명·오정세 '줄줄이 출격' [엑's 이슈] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9pVFVBQXVFSm1QYi05emV2NjZLUkh2Rldsc0hnVnE3T2dtUHMtcnM5NEVRMEdsb1ZyaDFCVF9nT2JoRTZoVExud2ttUFFCNDBXczZvZA?oc=5
+- 귀 빨개진 허경환...한 달 전 '결혼·임신' 들켰다? 무속인 예언 '소름' (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBMc0lrMUQtVnNiTTFxZlo0SkFVN0t3WndQN2duVkd5b0JQNVVLVTlLeWRLYlhlcEQ2QXUycmpwblBWN1d4RTY4WTF4VHlUUFBtb0dYU2YxNnZ0bFJjM1FiUW0xbExkQ3lvT0xGOFVfYy0zVlnSAXhBVV95cUxPR0F3Ull3em1yWFFKNHpmbVJsYjF3VVBWaW1qNTZKVExnUjdjSzZpWlBLQXFDZXhMcG9CTzdHRk5OS1FYQmlkaFZvVWJDUGZTMTd5WlRkUVM4V1JvYkJnRUFEUzlpY3kzZjZpM2VnN1RtV1pRNXBPR3k?oc=5
+- [포토] 이현균, APAN 남자연기상 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE1ET1lQM2VocDc3dTBUSDYwdXVQTmU5SUQxNGlBQkZsRFJxZmRqbFBHM2JoV2lTN0RDMFlySmotVWhRX0NIQlM5VzFaQkRjbldTSzY3eTdiS1BiZ01IdHhlaDdXT19ycjZqWGYxMkVLN09NYklr?oc=5
+- 장호준, 결혼 계획 발표…상대는 ♥15살 연하 여친 [MHN:픽] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvV1RrdG9sNGRqUWt4UkpoampQeVpHcmtzX2Njajl2LVBZa0NkWWh6UkxYeDNIRzFPMFB3cnVrS2tnZ09CS0d6ZG00TTJKbWxwNmJZTnVGOWhlYlY1REJLVzhldw?oc=5
+- 이규한♥솔비, 공개 열애 중에 괜한 걱정 “뽀뽀 안 한다고 생각할까봐” (앳스타일) https://news.google.com/rss/articles/CBMia0FVX3lxTE5KTXBnaDNRVHM0ZEVFZmN3U1VWMnM4VjJLdkptMXRvd0VWZ3M5cml3YXJYejBIZGk2MlZoNmRDZXlzUDFPSmxJdkJMdmU5VWxKR2ZJdmFQNGVoTDYzVzlxOS1GdVNFRElwUUNF0gFuQVVfeXFMTTdqXzNoMWRPZXZ5VnZaeW9jRTdtRmpFbUE2R2NiT3lZb0lqclBzZWJRTW8xSF9uRHdQZGtQajRRTWM5cW5tVmxSc0RPSV8wUmNZdmNNQmJPWXdKZG5TTTdFSlNvVUZBVHBMOUtUNVE?oc=5
 - tvN, 내년 라인업 공개…김윤석 복귀작부터 '취사병' 예능까지 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kYTIzLUZDQ2RaSWtIY3UzWlNJN2Rwb2lEVG10TUJFcG8zWWtGWE5LSGNVZ2g5dE1tNVYyTU8zTFpXTHFoM1FzYS1KMUJmRXVfVW50TlBZZ25TNTdpNFk0SdIBeEFVX3lxTE5Fby1JNWVHQmdOM3hILWdGcnJLUFR2NnpRamt2VjE1MV9QN19JeUoya2FXRXZ2eksxbzQ2MHhueHJmNFpUWU01MzVWX1VMaTU2R2tlQkl2RHhnTDNwX0tWdDBuUWZfRDlOakZaV05LY0haaTBvRzFUQw?oc=5
 - 42세 산다라박, 윤희정 크리스마스 재즈 공연 깜짝 출연 (스페셜경제) https://news.google.com/rss/articles/CBMibEFVX3lxTE81b1pmOVowdmdfeFVoV3A3c1I2OWd6SzFneTEwaE95N3owS3hNNm5lQVg2WUFWOUI1Tm8yZm0wcVNDdzZVaUUzd1JEbkZFaTZMeXhFS1dUY2hlYUhaY3liZk5xMlAwZmktWUhScQ?oc=5
 - [포토] 박선영 아나운서, 2026 APAN MC (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE1zOE0tWWl2VjVYV3pPRjk4bG1sVHFnSDJBd3NHNWRLWUdldnRPR2I0V1pyQlZfZk9HcFpQSU12LVRlaHYzLTNSMXByekVYYld0LTZoQzlUbENMSzVhNTJBQkdmYjlsbU5xOUdLdHFJdDdybzVX?oc=5
 - 전도연·차승원 신작부터 인기 예능까지…tvN 내년 편성 공개 (전남일보|진일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE4wSnRCSnpRV1JqcDMxTUllbVZfRFdfbmhmNWxTdllrTWdGWEtUVDQ3cWw0RTgxa1hVQ2lSa0VIWG1vdS1mbUJyWWFPVUFUSVpRZVhDNEliTUVhczFMOVZXRlZCM2U4WjZVbkI3eS1LTQ?oc=5
 - '결혼 발표' 허경환, 3주 전 '예비 아빠' 티 냈다…다시 주목된 '이 발언' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwbHRnZkd1WXF4MDZLV0VGa050SEgyM0YwcTNEdG9FRzgtNm9tZFUzYjZONEhxQjFfNFdWNEFaRXl5cjRIRy1MUmJCdU1lUV9YenpVLTZn?oc=5
 - 美 타임 '최고의 K드라마' 1위에 '100일의 거짓말'…CJ ENM 4편 최다 선정 (뉴스핌) https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vVHEybEFPQUtJam1YTm1IOE9kU1pyVVQ0aXNjanY0VERHV0lMTTNmTGREd0xLWEljVmY4dXVTZE5jaWhncnNZTUVoWldxUG9oSWNhU1dUdm9CLTFx?oc=5
+- 공효진, 10세 연하 ♥케빈오와 스키장 데이트…“내가 좋아하는 아침 얼굴” (한국연예스포츠신문) https://news.google.com/rss/articles/CBMiakFVX3lxTE5oRl9rc1l0UkNWUnVzYmo3dUxybTJhZGVMbENqYXVhX0NUNWxGSmtxUFBMWUFURXZmZDRjal9xdnFaMkEtOWozRFZyc3MtYnB5czh3Y3o2MTZCQWxDdG1MaWcyaHRhR0M2SlE?oc=5
 - 美 타임 ‘100일의 거짓말’ 최고의 K드라마 선정 “올해 전세계서 가장 감동적” (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE55NkNjbjMtcDBaRTVVNURVc2hqYk5tSkZuWWtaSEc5M0JNYmpZeEpMUGdoWnVtMEpGUlJMX2l5bkRCSzMybnYxZEtqdXI3aVpFbGtmWEl1NXZZYWJJeFlPay05NW5UMVZ2R190eC1tZkxDRnBuYVNtdHBDNA?oc=5
 - ‘예비 아빠’ 허경환, 청첩장 직접 만들었다…’결혼·예비 신부’ 비하인드 최초 공개 (‘미우새’) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2NzZYS2xoQVV0TllLV18yRmRyeE1yWlRHbkdBNERzSUdXYl9ZdjZjTFdYbklNbE53eDdBUzljak53YjJISjVJcU9PdENPZEVFRGQzaGdrdXNWeS1Eb0tpYUZtVQ?oc=5
 - 안재현 주연 드라마 ‘터치 미 낫’, 양유진·정희태·김경일·이정헌 합류 (중앙일보) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NRDhsVmlPcTV2QkVqbWx5aG90RlBodTEtZ2pIRUIxcjExYV9ZeFhxZkhUSFo2YTgwMXJ5T2pDa0RVV1ZOelQ2VHNRUDdUaTdaQmpWWGNR?oc=5
@@ -37,19 +47,9 @@
 - “검사 결과 정자 2억 마리”…김종국 ‘2세 계획’ 밝혔다 (TWIG) https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT2lkeXZPSEh6d3FuQ0VXRnNtb3VjY29Bb2RNbERWMEY0dGJzTjlRUVo3eXlaMTZXRjNSajY3QU90a3ZXM2gxWGxDUC1ZY3lWeXR0S1dWUmdsLXdVa2ZZZF9VU3RPNTBXYjZBaTY5WXFFRUdzMERET2RFYVdSdHpoUS1IRWdlX051?oc=5
 - SBS 연예대상, 차태현·전현무·주우재 '차부장' 패러디 티저 공개 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5BSzZkU1M1aEp1Qm00SEhNdzhwcGUtN1RzamhHTEZGYUszeW10d2tfb0pyMGMzSV9ZYWpUU3Q1djlZOFUyZ3F6Y0pUZUk1UXliX2RZcFVXU2xMYnBiOWw5WWl3UzFZbkp2QkxwTHNiOE9CUDA?oc=5
 - 일레븐 영은, ENA 서바이벌 ‘미스틱’ 최종 우승...음악적 역량 입증 (한강타임즈) https://news.google.com/rss/articles/CBMia0FVX3lxTE4teFlVQXc1b1B5SGpmS01yZDBZa2dJOHZDY09lbkNJZ1VHRzd4eXBEZC01aE0wYVpmbDZwdFd1N0RtZFhFWnpZdzVIWDRxcm4weEtvYk5zSWpONF9wOXVDaWxpWTM2SWdhZDY4?oc=5
-- 최시훈, 에일리보다 튀었던 결혼식 패션..이혼 후 파묘된 예복 스타일링 [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9RQ2ZHSWdLTElnaXhuc01VVHFPd2VVNnFCZ1NqWnFWZWV2RGVfVy1idC1jRjlWSElHa2Q5SmRwbXR4U3NJSVowNko3LWt4c2JVaC1iQVlPTHVuOTNjWWJySWRqNzdkY1E1bEdKenQ4cGVCQTQ?oc=5
 - “AI 아니었어?” 김희애, 너무 예쁜 ‘20대 사진’ 드라마에 그대로 썼다 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HTEtraE01OVhRMzJuSzR6MzJUUy1TWmdBVjBxWTVoR0FCRmc5cC1iSmUyVUxuR1NTSjJUQlBSUVJUSmRMQzhmRF9vMnpWWERISjE2bklSOXJXWE5ZTEHSAWNBVV95cUxNckp3MUFPeUxiYlA4dzRFYXpVR01sckNhcWpGQjNuRVJXNlk3RGpHYmpyMWplQ0pWamhjampKWWUtaDM0WVpOdjAzekhTaHgtSHBGYzN0aFd1bGI3dW1sckNXRHc?oc=5
 - 수지, 데뷔 16년 만에 첫 알바…웹 예능 ‘워크맨’ 출연 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ldVdYY2FlTU90R3NmVWowclNxWFBUSGVVR1RMRWs2MUJaUVdoXzlvODBOUENmaktaekJJOEJJajRmVlc3YnFzOGtyX1NCZ1BnU2c2ZHhlUENFUDktQUHSAWNBVV95cUxOZ28zeFhvb3dpYnRSV21odXdobm1xc29ZWFltU3JiZWg1cmxGVVF2dTVFMlU0b2pwTVJqLXpPekpabklaUDRVMUloSEQ2b2d5dDExR3NHQzhjeUNjcjliQ01sTzg?oc=5
+- 허경환, 손글씨 청첩장 공개...♥예비 신부 사진에 AI 의심 "합성 아니냐" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxOQkNpU0FMd1B3dXZqRFloM0JrXzItdGlzcUhBQkdCWHJIajduSWxFV25vQUR3STgxdFFCTl8xTTVDS0Q4TG9vTndvZlVGZE9UMnQxY3c0anFSaHZVS2YxVFBnMkZHVkgzVUQ5cVFmcVhEckFGa21nbnBFLW9VMEYwYW1lUE4?oc=5
 - 국기원, 신임 연수부원장에 황인식 사범 선임 (코리아방송) https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFUTlrZ1FCcFhVUnFWcldsR20tbkRsY1RFMHRfVVZxOFNZQnRraGhrRlkycDktZDRLY1U5dnVRZ2JTeHJZeUZSdENNaG5BX1dqS2ZETW9EV0pXRUtWVWRmYVJ5M0paUGM?oc=5
+- '혼전임신' 허경환, 알고 보니 대놓고 티 냈다…결혼 발표도 전에 "아기 용품 갖고 있어라" (텐아시아) https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3WUw2LW9WSlYwWFB4Qk1EMVlPa3FYYnlaTlM1U081cmwzd29DODNld3F0NVl5SHlXTWU4QXlBdlVoZC1qcFliWTVPM3ZUMnVERk9WQVNDNkpoT0U?oc=5
 - 올포유, 드라마 협찬 겨울 아우터 제품군 공개 (로이슈) https://news.google.com/rss/articles/CBMiekFVX3lxTE9tMVFIMndMRFhLcG52cFRab1dNOHAxdUU3Y1BZRWFSNHl4bDdxSmRyOHd4ejFCUE5Ka19QQWJvLVlBb05SaERJTnFEa0VEZ0VXa1ZfdnpHVUIyRkp2YnhnNnVJVWxFdVFvZy1oUUJGMl9vb0xjbUV0b2t3?oc=5
-- 예원, 명산시장 아침을 에어로빅 여신으로 뒤흔든다 (스페셜타임스) https://news.google.com/rss/articles/CBMickFVX3lxTE1CRWg4SnMyaTFJM1JXLXpYNVA2NzdrTEl0TkNYMU5rMk9mV01XTE1DbnJOUGRVUnRMNVIwcVRYbUhraThraU1zWEdKYWVwdzFLWlZwNnlIU1BYTlVDTVVXVV8yTkN0VVMzOXdJb0pUZzExZw?oc=5
-- [영상] ‘젠플루언서’ 배윤경, “AI가 인간 고유의 개성과 가치 대체할 수 없어”…SNS 속 나와 현실의 진짜 나를 돌아보는 계기 되길! (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vRmNDYm9yVFd6MnlyWEFtVDBSQThwZnVOTjc2UzhEM0hialdsdXljaFI2MzFZeTNfS3F6LVA2NThoekZucEtmY1ZqTHJyTkxNRmlRQjRvZHZfQ2M?oc=5
-- 프로야구 시즌 끝인데⋯막 올린 '야구 드라마 대전', 승자는? [엔터로그] (이투데이) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VbDZOX0k0b0ViVjJVLUdHUE44c056QnFvc19PZlJlUTdHdzdOeTExVFhrY3dUOEZpaHFld1AzQ1ZJREJjUHAtUFZld3czdk9jdFcyaQ?oc=5
-- 'SBS 연예대상' 차태현·전현무·주우재, '김부장' 패러디…주방도구 액션 폭발 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE1uODVIRk5WaGNycGl4U3ZHaHdDdmVtRkpqVWVRdkh5MDZaaGVRTk5WajhLSHgwZTZLVFE5UnViNFlvRHNoT1duOGplV1JjQ0k?oc=5
-- 100일의 거짓말 결말…미국 1위 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE95eE44Ykg2dFREYzJzc3o0Q2FyZHRpdl9FcVdsdUFFemk4YlhLNUZfZ3RaR2tQTmsycWRjZ1JWdWhrTGpES0pQMnN2c2ZOeHdoS1gzVG0yTkxFNjJTdVRCeGZSMXY?oc=5
-- 장근석, 새 동거인 맞는다…내년 2월 ‘구기동 프렌즈2’ 출격 (앳스타일) https://news.google.com/rss/articles/CBMia0FVX3lxTE15bi1VZFpmOVRKWGlxZ3dUZDlLUlhwVVVZbmZFeVhKX0lDVjlMX3JqZmdoVXFHYkFhV2w5NjU5OWZsbjJCZlVyV1FUaU8yUzRSVy04ZDIyWWpmUUJkODA1eWJBaHBOYWEyUEhz0gFuQVVfeXFMUFVVWG1xU0RUTWZLTnNLcld6ZlNZRU1jWUIzUG1JQ1daRU1OYmd3eGJaT0o5ZUhteTFiVXM4UmRtVWJrTDNDV2hLWXliLXNCMHgyV3hycWl6NkhLSHRfdkV6MEFIWnVuT290U2ZJUGc?oc=5
-- '정경호와 결별' 수영, 14년 열애 끝내고 맞은 첫 연말…"행복해져라" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxQelhkMnhQUHZva3dqSFFlbjQ4LW1vU3JMT1pxZVJsSndjY1c2QVY3WXgzOEpKcEZLOFVYOGRTYXlrMGJhQ2pxdEtLdzFSNTFRMWtTOXdMWWlkU3VsdlpBcWpDY1dUVnJPODFxREk0T1BpTEt1LS02SklQN1dkSmpZNUFhWmc?oc=5
-- 스키즈 필릭스, A형 독감 확진…‘더 시즌즈’ 녹화 불참 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE51TjN4TFZGcTRPQlAybWowNWE3ZkxDRWRIeUdkRmttYUhqR3VGUzVSeTNHdGpHRXNWQkFnNk8tSmJ1SVdCV0xpXzZXNW4xT01janhCNGFhRjlUTXZBb3loQkhxU2xvdw?oc=5
-- 금호석유화학, 한국백혈병어린이재단에 끝전성금과 헌혈증 전달·MBC 예능 프로그램서 창호제품 선보여 (여성소비자신문) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5uX05JczVOOWlSa2laaVBUMjNUVW5LczBsOW9USGtZcmpnVmtpZURNcWpsY2pFb0ZrU2tmV3ZMdTJKNFFqb2VCN1dDbmJ4ZnVBak00U3A1M3hpYkpUSkREcEx0YmFJclE?oc=5
-- `피부과 의사♥` 맹승지, 결혼 앞두고 안타까운 근황…입술 필러 녹였더니 반전 ‘명란젓’ 왜? (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yenk0cm5iQTRPZGZjYkUyZmg5YjBNem5DanRHTzhJTEhGbGxac1dQaXloRjlEOElSejZDTEpsdzZNc2V1bk1Jdi1jXzY3a0NHbEZyQW9HeGxvZHZpdHp1bg?oc=5
-- 세계대회 우승 경험 강동윤·오유진 9단 결혼…‘챔피언 부부’ 탄생 (한겨레) https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXclRCTmlhaUNpbmVtdjNhQ0JoQ3puQ2Frd25SQzhMSE1IOEpHcWJfUkFBeXJWbFVhLXN4WmhxblNTQnZKS1RxTnV4VEJwVXhRZk5NMjEydVBKT1YyNVhTZEJDSQ?oc=5

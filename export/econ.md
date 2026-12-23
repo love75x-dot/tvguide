@@ -1,45 +1,45 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-23 18:08 (한국 시간)
+갱신: 2026-12-23 19:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 33곳)
-   - 경남도, 국회 찾아 ' 철도 3대 핵심 현안' 해결 총력전 http://www.gndomin.com/news/articleView.html?idxno=502357
-   - 의령군, 고속도로 시대 개막 선포 '새로운 의령의 지도' http://www.gndomin.com/news/articleView.html?idxno=502411
-   - 김해시, 2030년 도시교통 청사진 제시··· 광역 교통망 확충·생활교통 ... https://www.smartbizn.com/news/articleView.html?idxno=163401
-2. **부동산 호재** (언론사 19곳)
-   - 창원시 진해 대야구역 재개발 인근 주민 "생활권·안전 보장하라" http://www.gndomin.com/news/articleView.html?idxno=502389
-   - LH, 수도권 민간택지 미분양 매입확약 공고 https://www.cnbnews.com/news/articleView.html?idxno=1030140
-   - 가구당 수억 환급…알짜 빌라 재건축 에 건설사 눈독 https://www.sedaily.com/article/20130423?ref=naver
+1. **도로·교통·철도 호재** (언론사 34곳)
+   - 대전권 출퇴근 10분 단축… 광역철도 ·BRT 5년 로드맵 https://www.ggilbo.com/news/articleView.html?idxno=1201503
+   - 환영 현수막은 걸렸는데...고양 철도 3개 노선 착공은 언제 http://www.mygoyang.com/news/articleView.html?idxno=91832
+   - [인사]대구 광역 시, 2027년 상반기 승진 내정자(5급 이상) https://www.gukjenews.com/news/articleView.html?idxno=3791500
+2. **부동산 호재** (언론사 24곳)
+   - 포항시, 노후 주거지 정비 속도… 재개발 기준 손질 https://www.ksmnews.co.kr/news/view.php?idx=634741
+   - 환영 현수막은 걸렸는데...고양 철도 3개 노선 착공은 언제 http://www.mygoyang.com/news/articleView.html?idxno=91832
+   - 용산 원효로3가 2-3구역 단독 개발에 일부 소유자 반발…"통합 재개발 해... https://www.betanews.net/article/view/beta202612230135
 3. **정책브리핑** (언론사 2곳)
    - 외교부, 2026년도 하반기 여행경보 정기 조정 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795060&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
    - 이 대통령 "새해 국정, '체감 민생' 중심으로 전면 전환해야" https://www.korea.kr/news/policyNewsView.do?newsId=148978530&call_from=naver_news
-4. **월급·생활 속 경제** (언론사 25곳)
-   - 울주병원, 군 지원금 21억 원 돌려준다…재정 자립 '속도' https://www.industrynews.co.kr/news/articleView.html?idxno=92153
-   - 소득 기준 높이고 지급액도 인상 … 내년 근로장려금, 어떻게 달라지나? https://www.ggilbo.com/news/articleView.html?idxno=1200387
-   - 사회 초년생 연말정산 ‘절세 혜택’ 놓치지 마세요 http://www.jndn.com/article.php?aid=1798015948445550004
-5. **공공기관** (언론사 37곳)
-   - 전북·대구 "환영" 제주 "참담"… 공공기관 이전 희비 교차 https://www.fnnews.com/news/202612231803525898
-   - 전북도 '농협중앙회 유치 꿈' 이뤘지만, '공공기관 이전' 목표 대비 '저... http://www.jbsori.com/news/articleView.html?idxno=18410
-   - [사설] 공공기관 이전, 전북의 미래 성장동력으로 https://www.jjan.kr/article/20261223500127
-6. **코스피** (언론사 19곳)
-   - 코스피 , 글로벌 반도체 악재 뚫고 5,220선 상승 마감 https://www.goodnews1.com/news/articleView.html?idxno=467910
-   - '미래기금 투자' 코스피 선방…외인 14일 만의 '사자' https://biz.sbs.co.kr/article_hub/20000354704?division=NAVER
-   - [마감시황] 코스피 , 기관 9596억 순매수에 0.97% 반등···5223.44 마감 http://www.weeklytoday.com/news/articleView.html?idxno=806763
-7. **한은** (언론사 14곳)
-   - [사설] 서민금융 재원, 한은 발권력까지 동원할 일 아니다 https://www.fnnews.com/news/202612231803030491
-   - [사설] 정부 "한은 세종 이전"…산은 부산 이전은 빠졌는데 https://www.sidae.com/article/2026122316022330787
-   - 나경원 "한은 짐 싸게 하지 말고, 경제 망친 李가 방 빼라" https://www.newsis.com/view/NISX20261223_0003921335
-8. **반영** (언론사 14곳)
-   - 철도망 ·경인전철 지하화 반영 이어 환경공단·극지연 지킨 인천…박찬... https://www.joongboo.com/news/articleView.html?idxno=363746121
-   - 대구·경북 광역철도 8개 사업 4조9천억원 반영…신공항 교통망 확충 속... https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612231011069510545
-   - 경기 광주·용인시, 경강선 연장 국가 철도 망 신규 반영 공동 건의 https://daily.hankooki.com/news/articleView.html?idxno=1438589
-9. **전북** (언론사 12곳)
-   - 전북, 제3금융중심지 도약 가능성 기대 http://news.lghellovision.net/news/articleView.html?idxno=567281
-   - 전북·대구 "환영" 제주 "참담"… 공공기관 이전 희비 교차 https://www.fnnews.com/news/202612231803525898
-   - 전북도 '농협중앙회 유치 꿈' 이뤘지만, '공공기관 이전' 목표 대비 '저... http://www.jbsori.com/news/articleView.html?idxno=18410
-10. **인상** (언론사 12곳)
-   - 소득 기준 높이고 지급액도 인상… 내년 근로장려금, 어떻게 달라지나? https://www.ggilbo.com/news/articleView.html?idxno=1200387
-   - 2027년 실손의료보험 평균 9.2% 인상…2~4세대 9%대 https://www.nspna.com/news/?mode=view&newsid=842158
-   - 내년 실손보험료 9.2% 인상 전망…5세대도? https://www.topstarnews.net/news/articleView.html?idxno=16307889
+4. **월급·생활 속 경제** (언론사 26곳)
+   - 15년 만의 퇴직급여법 전부개정…퇴직연금 일원화·기금형 도입, 2028년부... https://www.cbci.co.kr/news/articleView.html?idxno=638788
+   - 이전 노력 경영평가 반영… 통폐합 기관엔 임금 인센티브 https://www.kmib.co.kr/article/20261223501974
+   - HD현대중공업, 외국인 근로자에 최대 660만원…임금체계도 손질 https://www.iusm.co.kr/news/articleView.html?idxno=1071996
+5. **공공기관** (언론사 35곳)
+   - 대전시의회, 2차 공공기관 지방이전 발표 환영... "6년간 포기 않은 시민... https://www.newsworker.co.kr/news/articleView.html?idxno=521569
+   - 농협중앙회 등 공공기관 15곳 전북 온다 https://www.domin.co.kr/news/articleView.html?idxno=1579839
+   - [충청 대도약 발판 마련] 확보한 공공기관 지역 경제 연계 구상 시작 https://www.ggilbo.com/news/articleView.html?idxno=1201499
+6. **이전** (언론사 33곳)
+   - 김영훈 “지방 이전 공공부문 노동자 희생 강요 못해…노정 대화에 최선... https://www.hani.co.kr/arti/society/labor/1293416.html
+   - 2차 공공기관 이전 확정…전북자치도 대학가, '취업·산학 도약' 기대감... https://www.domin.co.kr/news/articleView.html?idxno=1579827
+   - 공공기관 2차 이전 42.5% 충청행…행정·산업 성장축 강화 https://www.ggilbo.com/news/articleView.html?idxno=1201498
+7. **코스피** (언론사 19곳)
+   - 뉴욕 반도체 급락에도 코스피 상승 마감…산타랠리 기대감 살아나나 https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437089
+   - [마감시황] 코스피 , 기관 매수세에 1% 반등…5,223.44 마감 https://www.namdonews.com/news/articleView.html?idxno=933132
+   - 코스피 , 기관 매수에 0.97% 반등…5,223.44 마감 https://www.jemin.com/news/articleView.html?idxno=854614
+8. **전북** (언론사 17곳)
+   - 농협-한국투자공사등 15개기관 배정 "전북 웃었다" http://www.jjn.co.kr/news/articleView.html?idxno=1061013
+   - 농협중앙회 등 공공기관 15곳 전북 온다 https://www.domin.co.kr/news/articleView.html?idxno=1579839
+   - 농생명-금융 날개 단 전북, 산업-경제 대변혁 예고 http://www.jjn.co.kr/news/articleView.html?idxno=1061011
+9. **유치** (언론사 15곳)
+   - 추미애, 수원·광명 돔구장 동반 유치 총력…문화·스포츠 강국 이끈다 http://www.beyondpost.co.kr/view.php?ud=2026122318295225014c878f8fa1_30
+   - 공공기관 174곳 지방이전…울산 12곳 유치 성과 놓고 여야 '온도차' https://www.iusm.co.kr/news/articleView.html?idxno=1071997
+   - 수원·광명 ‘돔구장’ 선정될까… 경기도민들 유치 응원전 https://www.kyeongin.com/article/1777483
+10. **한은** (언론사 14곳)
+   - 한은 “금리 0.75%p 인상하면 1년 뒤 서울 아파트값 10.2% 하락 효과” https://www.segye.com/newsView/20261223515072?OutUrl=naver
+   - 한은 “ 금리 0.75%P 인상, 2년 뒤 서울 집값 11.3% 하락 효과” https://www.segye.com/newsView/20261223516057?OutUrl=naver
+   - 정책효율 우려에도 한은 이전 강행...노조 반발·인력이탈 과제 https://www.asiatoday.co.kr/kn/view.php?key=20261223010009746
 
 ## 신청 마감 임박
 - 통합 신청 서 연내 제출해야 하는데…충남대 통합 재심의는 내년? (마감 2026-12-31) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745563&ref=A
@@ -54,33 +54,33 @@
 - 컴투스, AI 게임 개발 인재 발굴 나선다…공모전 상금 4000만원 (마감 2027-02-25) https://www.dizzotv.com/site/data/html_dir/2026/12/23/2026122380186.html
 
 ## 최근 24시간 소식
-- S&P “중앙은행 경영 독립성은 국가신용등급 핵심 지표” (sedaily.com) https://www.sedaily.com/article/20130437?ref=naver
-- 코스피 , 글로벌 반도체 악재 뚫고 5,220선 상승 마감 (goodnews1.com) https://www.goodnews1.com/news/articleView.html?idxno=467910
-- ['클릭' 증시] 엔비디아 신용 강등 한파 속 '미래기금' 첫 운용 (00news.co.kr) http://www.00news.co.kr/news/articleView.html?idxno=109070
-- 에이티넘인베스트먼트, 김제욱 사장 승진 인사 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000354719?division=NAVER
-- 전북, 제3금융중심지 도약 가능성 기대 (lghellovision.net) http://news.lghellovision.net/news/articleView.html?idxno=567281
-- 경인선 전구간, 서울역~금천구청역 지하화 확정…수도권 철도 '대전환' (dongponews.net) https://www.dongponews.net/news/articleView.html?idxno=62486
-- 스토킹 피해로 퇴사…실업 급여 받을 수 있을까 (hankyung.com) https://www.hankyung.com/article/2026122388171
-- 울주병원, 군 지원금 21억 원 돌려준다…재정 자립 '속도' (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=92153
-- 금호석유화학, 소아암 환아에 끝전성금 3300만원·헌혈증 1004장 전달 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=331198
-- 식품산업 통계·지원사업 '식품산업통계정보' 홈페이지서 다 본다 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3460071
-- 20년 넘은 구축 전월세가 더 올랐다…“매도 늘어 수급 불균형” (sedaily.com) https://www.sedaily.com/article/20130436?ref=naver
-- '미래기금 투자' 코스피 선방…외인 14일 만의 '사자' (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000354704?division=NAVER
-- [논설실의 서가] FT가 전망한 2027년 10대 글로벌 트렌드 (dt.co.kr) https://www.dt.co.kr/article/12102254?ref=naver
-- 오산시, 고유가 지원금 평가서 경기도 시군 유일 ‘가’ 등급…특교세 ... (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/2026/12/23/20261223500274?wlog_tag3=naver
-- 양산시 2027년부터 출산장려금 지원 확대 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502460
-- [시사용어]한국은행과 '시뇨리지' (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261223010009848
-- 뉴욕증시, 반도체 수출 규제 충격 지속… 물가 지표 발표 앞두고 긴장감 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854601
-- 국민연금 , 별도 청구 없이 자동으로 받는다…내년 본사업 추진 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633397
-- 가톨릭대, 학생·중장년 전문가 협력해 지역기업 경영현안 해결 지원 (kyosu.net) https://www.kyosu.net/news/articleView.html?idxno=214146
-- 국힘 '전건 필리버스터' 선회, 연말 민생법안 처리 안갯속 (ntoday.co.kr) https://www.ntoday.co.kr/news/articleView.html?idxno=131933
-- 소득 기준 높이고 지급액도 인상… 내년 근로장려금, 어떻게 달라지나? (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1200387
-- 금융 경쟁력도 국가적 과제다 [기자의 눈] (sedaily.com) https://www.sedaily.com/article/20130434?ref=naver
-- 국세청, 청년 지갑 지키는 알짜 세금 혜택 총정리 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502470
-- 전북·대구 "환영" 제주 "참담"… 공공기관 이전 희비 교차 (fnnews.com) https://www.fnnews.com/news/202612231803525898
-- 경남도, 국회 찾아 ' 철도 3대 핵심 현안' 해결 총력전 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502357
-- 창원시 '2026년 핵심지도자 워크숍 및 새마을지도자대회' 성료 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502426
-- 의령군, 고속도로 시대 개막 선포 '새로운 의령의 지도' (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502411
-- 보그워너창녕(유), 창녕군에 이웃돕기 성금 2000만원 기탁 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502377
-- 컴투스, 게임개발 공모전 ‘컴:온’ 개최…AI 게임 부문 신설 (byline.network) https://byline.network/?p=9004111222633275
-- 정부, 내년 고준위 방폐장 부지 공모…2038년 이전 최종 부지 확정 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261223024217439
+- 경기도의회 안전행정위 김회철 의원 "도민 안심하고 생활하는 환경 만들... (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045100
+- 농협-한국투자공사등 15개기관 배정 "전북 웃었다" (jjn.co.kr) http://www.jjn.co.kr/news/articleView.html?idxno=1061013
+- 대전시의회, 2차 공공기관 지방이전 발표 환영... "6년간 포기 않은 시민... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=521569
+- 이민근 안산시장, 정은경 복지부 장관 만나 정신응급 대응체계 개선·국... (fieldnews.kr) http://www.fieldnews.kr/news/articleView.html?idxno=34183
+- 감귤밭 덮친 우박에…李대통령, 서귀포 3곳 특별재난지역 선포 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000354737?division=NAVER
+- “수도권 집값, 내년 하반기 6.5% 하락”…세 차례 금리 인상 효과 (joongang.co.kr) https://www.joongang.co.kr/article/25490308
+- 국가 중추 기능 품는 충청권, 달라질 성장지도 (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2322917
+- 주민단체 기자회견실 사용 불허한 인천시···'승낙 하루 만에 번복' (incheontoday.com) https://www.incheontoday.com/news/articleView.html?idxno=328266
+- 박범계 의원 사립학교교직원 연금 법 개정안 대표 발의 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1201505
+- 김영훈 “지방 이전 공공부문 노동자 희생 강요 못해…노정 대화에 최선... (hani.co.kr) https://www.hani.co.kr/arti/society/labor/1293416.html
+- 농협중앙회 등 공공기관 15곳 전북 온다 (domin.co.kr) https://www.domin.co.kr/news/articleView.html?idxno=1579839
+- 대전권 출퇴근 10분 단축… 광역철도 ·BRT 5년 로드맵 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1201503
+- [2차 공공기관 지방 이전] 균형발전 새 추동력 확보 충청권 배치 고민 시... (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1201501
+- 추미애, 수원·광명 돔구장 동반 유치 총력…문화·스포츠 강국 이끈다 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=2026122318295225014c878f8fa1_30
+- 포항시, 노후 주거지 정비 속도… 재개발 기준 손질 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=634741
+- [충청 대도약 발판 마련] 확보한 공공기관 지역 경제 연계 구상 시작 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1201499
+- 15년 만의 퇴직급여법 전부개정…퇴직연금 일원화·기금형 도입, 2028년부... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=638788
+- [심층분석] 총선 공천권에서 차기 대권까지…여야 주도권 경쟁 본격화 (iusm.co.kr) https://www.iusm.co.kr/news/articleView.html?idxno=1071998
+- ‘4억달러 자산가’ 이스트우드 별세…배우로 명성, 감독으로 오스카 (kukinews.com) https://www.kukinews.com/article/view/kuk202612230201?mtm_campaign=naver
+- 농생명-금융 날개 단 전북, 산업-경제 대변혁 예고 (jjn.co.kr) http://www.jjn.co.kr/news/articleView.html?idxno=1061011
+- 환영 현수막은 걸렸는데...고양 철도 3개 노선 착공은 언제 (mygoyang.com) http://www.mygoyang.com/news/articleView.html?idxno=91832
+- 청주 오송연결선 건설 후속 대응 논의 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119761
+- "광명·수원에 돔구장 추진을" 1400만 경기도민 힘 보탠다 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045126
+- 도, 지역자율형 사회서비스 투자사업시도 성과평가 '대상' (jjn.co.kr) http://www.jjn.co.kr/news/articleView.html?idxno=1061014
+- [EBS 보도특집] AI 발전 이렇게나 빠른데…10년 뒤 남을 AI 실력은? (ebs.co.kr) http://news.ebs.co.kr/ebsnews/allView/60803403/N
+- 오산시, 경기도 유일 고유가 지원금 지급 평가 '최고 등급' (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=05356246645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 한은 “금리 0.75%p 인상하면 1년 뒤 서울 아파트값 10.2% 하락 효과” (segye.com) https://www.segye.com/newsView/20261223515072?OutUrl=naver
+- 1표 차 극적 승부…이장수, 민선 3기 오산시체육회장 재입성 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=925060
+- 중국 희토류 수출 제한 우려에 전기장비주 강세…LS에코에너지 상한가 ... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517433
+- 헌정곡 만들고 폐점까지 막았다…동네 프랜차이즈 '덕질'하는 사람들 [... (hankyung.com) https://www.hankyung.com/article/202612237385H

@@ -1,10 +1,10 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-24 05:08 (한국 시간)
+갱신: 2026-12-24 06:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 50건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능, 부작용
 - **독감** (질환·증상, 기사 41건) · 많이 다룬 방향: 에 좋은, 부작용
 - **폐암** (질환·증상, 기사 23건)
-- **유산균** (영양제, 기사 16건) · 많이 다룬 방향: 먹는 법
+- **유산균** (영양제, 기사 17건) · 많이 다룬 방향: 먹는 법
 - **다이어트** (운동·생활, 기사 15건) · 많이 다룬 방향: 먹는 법, 부작용
 - **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 에 좋은, 부작용
 - **당뇨** (질환·증상, 기사 14건)
@@ -18,6 +18,14 @@
 - **프로바이오틱스** (영양제, 기사 7건)
 
 ## 최근 24시간 건강 소식
+- 당뇨병에서도 'GLP-1 천하' 재확인…인슐린보다 우선 권고 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81992
+- [2026 히트상품] hy, 50년 유산균 연구 피부 과학으로 확장…웰니스 뷰티... (sportsseoul.com) https://www.sportsseoul.com/news/read/1658392?ref=naver
+- 20년 만에 나온 고혈압신약, 판도 흔드나…파트너사 주목 (dailypharm.com) https://www.dailypharm.com/user/news/346067?REFERER=NP
+- "실수로 만든 빵이 크리스마스 명물로?"… 세계의 성탄절 음식 6가지, 건... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71832
+- 실리마린 급여 삭제 진통에 건기식 시장 급팽창… 식품 업체들 반사이익 (apsk.co.kr) https://www.apsk.co.kr/news/articleView.html?idxno=541418
+- 키트루다 피하주사 급여기준 확대 추진…항암요법 4개 신설·25개 변경 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=552018
+- [칼럼] 폴리코사놀: 또 하나의 기능 성, 혈압조절 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309242
+- 우울증, 생선 많이 먹으면 낮아져...그럼 고기는? (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551918
 - 3제 요법에도 안 잡히는 혈압…신약 박스펜디 구원투수 될까 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172697&ref=naverpc
 - 토마토 말고도… ‘중장년 남성’ 건강 지키는 의외의 식품 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301946.html
 - 겨울이면 괴롭히는 코·목 불청객…감기 증상 과 대처법은? (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81366
@@ -40,11 +48,3 @@
 - 가정혈압 측정은 고혈압 관리의 시작 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601660
 - 경상북도개발공사, 청도 건설현장 동절기 안전점검... 한파 예방 집중 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3791660
 - 5년 공들인 계룡시의 뚝심, 한국국방연구원 품었다 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=246939
-- 젊은 대장암 증가…20대부터 예방과 관리 필요 (kor.theasian.asia) http://kor.theasian.asia/archives/426282
-- 스트레이 키즈 필릭스, A형 독감 비상…‘성시경의 고막남친’ 녹화 불... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261223520270
-- 매번 실패하는 다이어트 , 내탓이 아닌 이유…원인은 ‘항상성’ 때문 (segye.com) https://www.segye.com/newsView/20261223510692?OutUrl=naver
-- "언제 어디서나 간편하게 건강 챙기자" 리만코리아, 라이프닝 '핏 쉐이... (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=569361
-- 권역형 환경보건센터, 시민 건강 강화를 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589689
-- 요로결석 치료, 모세 레이저·흡입형 내시경으로 정밀도 높인다 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261223519839
-- 자궁근종 줄여준다는 식품 …임신 준비 중이라면 '더' 주의하세요 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103077
-- [12월 23일 병원계 이모저모①]국립암센터, 강원대, 대구동산, 보라매병... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979164

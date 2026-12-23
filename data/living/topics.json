@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:08:43.953281+09:00",
+ "updated": "2026-12-24T06:10:55.896989+09:00",
  "topics": [
   {
    "name": "전기요금",
@@ -85,12 +85,24 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 112,
+   "count": 114,
    "angles": [
     "절약",
     "주의"
    ],
    "items": [
+    {
+     "title": "서울시, 성탄절 강추위 예고에 취약계층 보호 강화… 난방 비 10만원 지원...",
+     "link": "https://www.etoday.co.kr/news/view/2664815",
+     "t": "2026-12-24T06:02:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "서울시, 성탄절 강추위에 취약계층 보호 강화... 난방 비 특별지원",
+     "link": "https://www.newspim.com/news/view/20261223001315",
+     "t": "2026-12-24T06:00:00+09:00",
+     "by": "newspim.com"
+    },
     {
      "title": "대한노인회 대전 서구지회, 한밭새마을금고서 32개 경로당에 난방 비 160...",
      "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215571",
@@ -108,18 +120,6 @@
      "link": "https://www.dkilbo.com/news/articleView.html?idxno=565722",
      "t": "2026-12-23T17:42:00+09:00",
      "by": "dkilbo.com"
-    },
-    {
-     "title": "\"GS칼텍스, 에너지효율 개선으로 난방 비 부담 줄인다\"",
-     "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=206487",
-     "t": "2026-12-23T16:38:00+09:00",
-     "by": "energydaily.co.kr"
-    },
-    {
-     "title": "무안군, 난방 용품·이불 기탁 잇따라",
-     "link": "http://www.jndn.com/article.php?aid=1798009741445518109",
-     "t": "2026-12-23T16:12:00+09:00",
-     "by": "jndn.com"
     }
    ]
   },
@@ -283,44 +283,6 @@
    ]
   },
   {
-   "name": "정리",
-   "kind": "정리·수납",
-   "count": 7,
-   "angles": [],
-   "items": [
-    {
-     "title": "유품 정리 하다 나온 25년 전 포켓몬 카드…상자 하나에 7500만원 ‘대박...",
-     "link": "https://www.segye.com/newsView/20261223510808?OutUrl=naver",
-     "t": "2026-12-23T21:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "“손님 온다고? 얼른 짐 숨겨”... 한국인 정리 습관 어떻길래",
-     "link": "https://www.chosun.com/economy/2026/12/23/CKEJHXYMQZELPCBJKWNDJSAORE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-23T14:02:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "물건 찾는 데만 하루 40분…한국인 정리 습관 어떻길래",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230071&t=NN",
-     "t": "2026-12-23T12:33:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "손님 온다고? 일단 숨겨!…오븐도 수납장으로 활용 한국인 ‘ 정리 기술...",
-     "link": "https://www.khan.co.kr/article/202612231003001",
-     "t": "2026-12-23T10:03:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "한국자격증협회, 정리 수납전문가 자격증 무료 수강 지원",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69952",
-     "t": "2026-12-21T15:10:00+09:00",
-     "by": "newsroad.co.kr"
-    }
-   ]
-  },
-  {
    "name": "가습기",
    "kind": "계절 살림",
    "count": 6,
@@ -433,6 +395,44 @@
      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142779",
      "t": "2026-12-21T16:04:00+09:00",
      "by": "e-science.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "정리",
+   "kind": "정리·수납",
+   "count": 6,
+   "angles": [],
+   "items": [
+    {
+     "title": "유품 정리 하다 나온 25년 전 포켓몬 카드…상자 하나에 7500만원 ‘대박...",
+     "link": "https://www.segye.com/newsView/20261223510808?OutUrl=naver",
+     "t": "2026-12-23T21:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "“손님 온다고? 얼른 짐 숨겨”... 한국인 정리 습관 어떻길래",
+     "link": "https://www.chosun.com/economy/2026/12/23/CKEJHXYMQZELPCBJKWNDJSAORE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-23T14:02:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "물건 찾는 데만 하루 40분…한국인 정리 습관 어떻길래",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230071&t=NN",
+     "t": "2026-12-23T12:33:00+09:00",
+     "by": "wowtv.co.kr"
+    },
+    {
+     "title": "손님 온다고? 일단 숨겨!…오븐도 수납장으로 활용 한국인 ‘ 정리 기술...",
+     "link": "https://www.khan.co.kr/article/202612231003001",
+     "t": "2026-12-23T10:03:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "한국자격증협회, 정리 수납전문가 자격증 무료 수강 지원",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69952",
+     "t": "2026-12-21T15:10:00+09:00",
+     "by": "newsroad.co.kr"
     }
    ]
   },

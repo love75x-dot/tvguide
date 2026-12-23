@@ -1,17 +1,17 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-24 05:08 (한국 시간)
+갱신: 2026-12-24 06:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **전기요금** (생활비·절약, 기사 235건) · 많이 다룬 방향: 절약, 주의
 - **김장** (계절 살림, 기사 143건) · 많이 다룬 방향: 절약
-- **난방** (계절 살림, 기사 112건) · 많이 다룬 방향: 절약, 주의
+- **난방** (계절 살림, 기사 114건) · 많이 다룬 방향: 절약, 주의
 - **관리비** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 16건) · 많이 다룬 방향: 주의, 추천
 - **인테리어** (인테리어·가구, 기사 12건) · 많이 다룬 방향: 추천
 - **수납** (정리·수납, 기사 7건)
-- **정리** (정리·수납, 기사 7건)
 - **가습기** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의
 - **곰팡이** (청소·세탁, 기사 6건)
 - **단열** (계절 살림, 기사 6건)
+- **정리** (정리·수납, 기사 6건)
 - **트리** (인테리어·가구, 기사 5건)
 - **할인** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약
 - **고물가** (생활비·절약, 기사 4건) · 많이 다룬 방향: 추천, 절약
@@ -33,6 +33,10 @@
 - 할인행사: 블프, 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 서울시, 성탄절 강추위 예고에 취약계층 보호 강화… 난방 비 10만원 지원... (etoday.co.kr) https://www.etoday.co.kr/news/view/2664815
+- 집에서 즐기는 레스토랑…연말 홈파티에 고급 식기 판매 쑥 (newsis.com) https://www.newsis.com/view/NISX20261223_0003921729
+- 서울시, 성탄절 강추위에 취약계층 보호 강화... 난방 비 특별지원 (newspim.com) https://www.newspim.com/news/view/20261223001315
+- 핀란드 주방 에 젖은 접시를 넣는 건조장이 있는 까닭 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=428966
 - 대한노인회 대전 서구지회, 한밭새마을금고서 32개 경로당에 난방 비 160... (100ssd.co.kr) https://www.100ssd.co.kr/news/articleView.html?idxno=215571
 - 써모스, 크리스마스 홈파티 ‘프라이팬’…"크고 작게, 메뉴따라" (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261208500393
 - 전기요금 새해에도 동결... 연료비 12.9원 인상 요인 반영 안 된 이유는... (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1200679
@@ -49,7 +53,3 @@
 - 병영새마을금고 '행복나눔 & 김장 담그기' 행사 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589728
 - 내년 산업용 전기요금 ㎾h당 안동 16.5원 인하 (andongmbc.co.kr) http://andongmbc.co.kr/adboard/NewsView86429
 - 겨울철 난방 의 불청객 '화목보일러 화재'... 김제소방서, 예방 활동 강화 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=735711
-- [기고 농촌 경제] 김장 문화의 붕괴, 농업의 미래가 흔들린다 (bzeronews.com) https://www.bzeronews.com/news/articleView.html?idxno=827148
-- 논산시, ' 전기요금 새는 구멍' 찾아 6억3000만원 아낀다 (bzeronews.com) https://www.bzeronews.com/news/articleView.html?idxno=827171
-- 정부 에너지 자립 주택마을에 인천 무의도 선정 (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1340124
-- 유품 정리 하다 나온 25년 전 포켓몬 카드…상자 하나에 7500만원 ‘대박... (segye.com) https://www.segye.com/newsView/20261223510808?OutUrl=naver

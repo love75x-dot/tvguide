@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:08:43.953281+09:00",
+ "updated": "2026-12-24T06:10:55.896989+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -126,11 +126,17 @@
   {
    "name": "유산균",
    "kind": "영양제",
-   "count": 16,
+   "count": 17,
    "angles": [
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "[2026 히트상품] hy, 50년 유산균 연구 피부 과학으로 확장…웰니스 뷰티...",
+     "link": "https://www.sportsseoul.com/news/read/1658392?ref=naver",
+     "t": "2026-12-24T06:11:00+09:00",
+     "by": "sportsseoul.com"
+    },
     {
      "title": "옵티젠, 100억 유산균을 3가지 캡슐에 담은 '마스터컬렉션 프로바이오틱...",
      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70141",
@@ -154,12 +160,6 @@
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516870",
      "t": "2026-12-22T16:58:00+09:00",
      "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "휴온스엔, 김치 유래 기능 성 원료로 유산균 제품군 확대",
-     "link": "https://www.press9.kr/news/articleView.html?idxno=90750",
-     "t": "2026-12-22T14:56:00+09:00",
-     "by": "press9.kr"
     }
    ]
   },
@@ -922,6 +922,34 @@
    ]
   },
   {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "우울증, 생선 많이 먹으면 낮아져...그럼 고기는?",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551918",
+     "t": "2026-12-24T05:52:00+09:00",
+     "by": "kpanews.co.kr"
+    },
+    {
+     "title": "코오롱제약, 약물 없이 우울증 치료 '전자약' 시장 진출",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82930",
+     "t": "2026-12-23T08:26:00+09:00",
+     "by": "issuenbiz.com"
+    },
+    {
+     "title": "코에 뿌리는 우울증 치료제 첫 복제약 美 허가⋯약값 부담 줄어들까",
+     "link": "https://kormedi.com/?p=2928978",
+     "t": "2026-12-22T09:50:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "콜라겐",
    "kind": "영양제",
    "count": 3,
@@ -1034,28 +1062,6 @@
      "link": "https://www.donga.com/news/Health/article/all/20261221/135236991/2",
      "t": "2026-12-21T12:03:00+09:00",
      "by": "donga.com"
-    }
-   ]
-  },
-  {
-   "name": "비타민C",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "겨울 향기, 제철 유자의 효능 3가지 / 비타민C에 칼슘까지 들어있다는데",
-     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37231",
-     "t": "2026-12-23T18:32:00+09:00",
-     "by": "topclass.chosun.com"
-    },
-    {
-     "title": "에버오리진, 겨울맞이 기획전 진행…그린아세로라 비타민C 등 주요 제품...",
-     "link": "https://www.itbiznews.com/news/articleView.html?idxno=235681",
-     "t": "2026-12-23T13:44:00+09:00",
-     "by": "itbiznews.com"
     }
    ]
   }

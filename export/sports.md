@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-24 05:08 (한국 시간)
+갱신: 2026-12-24 06:10 (한국 시간)
 ## 지금 화제인 선수·팀
 - **이강인** (축구, 기사 61건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
-- **K리그** (축구, 기사 50건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **K리그** (축구, 기사 51건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **손흥민** (축구, 기사 44건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **김민재** (축구, 기사 30건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
+- **김민재** (축구, 기사 32건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
+- **KBO** (야구, 기사 22건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과
 - **이정현** (농구, 기사 22건) · 많이 다룬 방향: 대표팀, 경기 결과
-- **KBO** (야구, 기사 21건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과
+- **김연경** (배구, 기사 21건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과
 - **강소휘** (배구, 기사 17건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **이정후** (야구, 기사 14건) · 많이 다룬 방향: 부상, 대표팀
 - **구자욱** (야구, 기사 13건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **V리그** (배구, 기사 12건) · 많이 다룬 방향: 경기 결과, 대표팀
-- **이정후** (야구, 기사 12건) · 많이 다룬 방향: 부상, 대표팀
+- **황희찬** (축구, 기사 12건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **KBL** (농구, 기사 11건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **양의지** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
-- **황희찬** (축구, 기사 11건) · 많이 다룬 방향: 경기 결과, 대표팀
-- **안세영** (기타 종목, 기사 9건)
-- **김도영** (야구, 기사 7건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과
+- **안세영** (기타 종목, 기사 10건)
 
 ## 지금 스포츠 이슈
 1. **김기동 재계약** (언론사 28곳)
    - 10년 만에 정상 오른 FC서울, 김기동 감독과 재계약…왕조 건설 시동 https://www.dailian.co.kr/news/view/1731437/?sc=Naver
    - FC서울, ‘10년만의 우승’ 김기동 감독과 재계약 https://www.segye.com/newsView/20261223519548?OutUrl=naver
    - '우승 사령탑' 김기동 감독, 서울과 재계약 https://news.sbs.co.kr/news/endPage.do?news_id=N1008907334&plink=ORI&cooper=NAVER
-2. **FC서울** (언론사 40곳)
+2. **FC서울** (언론사 38곳)
    - FC서울 팬들이 커다란 'X-마스 선물' 받았다…'10년 만의 우승' 김기동 ... https://www.xportsnews.com/article/2231656
    - 이강인 “한국 축구 향한 응원에 감사”…월드컵 충격부터 FC서울 우승... https://mhnse.com/news/articleView.html?idxno=1748448
    - '안티콜' 폭발→'전통의 명가' 부활…김기동 FC서울 감독 재계약, 왕조 ... https://www.sportschosun.com/football/2026-12-23/202612230100137390010237
 3. **김주원 310억** (언론사 15곳)
+   - 김주원 NC 310억 계약… KBO 역대 최고액 https://www.bntnews.co.kr/article/view/bnt202612240004
+   - '韓 사상 최대규모' 김주원 310억 계약, 日 열도 깜짝! 도대체 왜? "일본... https://www.spotvnews.co.kr/news/articleView.html?idxno=1026378
    - 김주원 310억… ‘최고의 성탄 선물’ https://www.segye.com/newsView/20261223516032?OutUrl=naver
-   - “310억이라니! 일본에서는 있을 수 없는 일” 24세 김주원 10년 310억 초... http://www.osen.co.kr/article/G1112926709
-   - "일본에선 있을 수 없는 일"…김주원 10년 310억에 ML 포스팅 허용까지→... https://www.sportschosun.com/baseball/2026-12-23/202612240100138480010337
-4. **우리카드** (언론사 16곳)
+4. **신인감독 김연경2** (언론사 12곳)
+   - 신세계백화점 센텀시티, ‘신인감독 김연경2’ 팝업…부산서 첫선 https://www.viva100.com/article/20261223501124
+   - 신세계 센텀시티, '신인감독 김연경2' 팝업 연다 http://www.inews24.com/view/9991513
+   - 신세계百 센텀시티, '신인감독 김연경2' 팝업…원더독스 라커룸 재현 https://www.e-science.co.kr/news/articleView.html?idxno=143024
+5. **우리카드** (언론사 16곳)
+   - "2년 반 동안 하루도 안 쉬어"…'주전 세터 부상' 우리카드, 이유빈 활약... https://sports.hankooki.com/news/articleView.html?idxno=6945816
    - 한국전력, 쇼 26점·방강호 17점 폭발... 우리카드 3-2 격파하고 선두 탈... https://www.stnsports.co.kr/news/articleView.html?idxno=326946
    - [AI상보] '쇼 26점' 한국전력, 우리카드와 풀세트 접전 승리...선두 탈환 https://www.newspim.com/news/view/20261223001350
-   - "우리카드 제일 무섭다"…'승장' 석진욱 감독의 솔직한 평가 https://sports.hankooki.com/news/articleView.html?idxno=6945818
-5. **현대건설** (언론사 14곳)
+6. **현대건설** (언론사 14곳)
    - '결국' 메가 교체한다, 현대건설 "다음주 새 AQ 발표 예상"... OP-OH 아닌 ... https://www.starnewskorea.com/sports/2026/12/24/2026122318244232896
    - '조던 30점' 현대건설, IBK기업은행 3-1 제압…2연패 탈출·4위 도약 https://www.jemin.com/news/articleView.html?idxno=854674
    - 현대건설, 기업은행에 시즌 첫 승…정지윤·조던 "팀으로서 이겨낸 승리... http://www.stoo.com/article.php?aid=110512350303
-6. **선두** (언론사 16곳)
-   - 한국전력, 쇼 26점·방강호 17점 폭발... 우리카드 3-2 격파하고 선두 탈... https://www.stnsports.co.kr/news/articleView.html?idxno=326946
-   - 이탈리아 3회 연속 월드컵 탈락 후 쫓겨났는데...16 경기 무패 선두→우... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102711
-   - [AI상보] '쇼 26점' 한국전력, 우리카드와 풀세트 접전 승리...선두 탈환 https://www.newspim.com/news/view/20261223001350
 
 ## 최근 24시간 스포츠 소식
-- '축구천재 야말과 어깨를 나란히' 스노보드 최가온, 세계적인 스포츠 천... (osen.co.kr) http://www.osen.co.kr/article/G1112926950
-- 전북·포항 이어 울산까지… K리그 외국인 감독 전성시대 (seoul.co.kr) https://www.seoul.co.kr/news/sport/soccer/2026/12/24/20261224034002?wlog_tag3=naver
-- 1조 6000억원 가치·시청자 42만명… 필드 골프 넘보는 ‘스크린’ [권훈... (seoul.co.kr) https://www.seoul.co.kr/news/plan/kh-golf/2026/12/24/20261224035001?wlog_tag3=naver
-- [단독] 유승민 체육회장 추가 고발돼…중수청, 경찰 이첩 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6626441?utm_source=naver&utm_medium=article&utm_campaign=20261224050010
-- 이럴 수가! '韓 16호 프리미어리거' 탄생 또 불발 위기... 김민재 , 맨유·... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1748174
-- 삼겹살 먹는 ‘러시아인 홀란’…한국 축구, 순혈주의 깼다 (joongang.co.kr) https://www.joongang.co.kr/article/25490424
-- 307억→308억→310억→다음은 누구?…모기업들의 자존심 건 '쩐의 전쟁'... (maniareport.com) https://www.maniareport.com/view.php?ud=2026122404305466291b55a0d56_19
-- 'ML 2라운드 출신' 대만계 한화 입성, 日 언론 부러웠나? "韓 건너오는 ... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026477
-- 한준호, 본인 사건 직무회피 신청… 보고받거나 지시 못해 (donga.com) https://www.donga.com/news/Society/article/all/20261224/135258879/2
-- 이강인 프로 데뷔 클럽, 아틀레티코에 임대 제안했지만 거절당했다…'코... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122322330761270
-- 매번 축하 건네다 이번엔 축하 받다 (donga.com) https://www.donga.com/news/Sports/article/all/20261224/135258554/2
-- 작은 마을에서 세계 무대로… 축구가 열어 준 ‘꿈의 길’ (donga.com) https://www.donga.com/news/Society/article/all/20261223/135249343/2
-- "비주얼이 너무 좋은 것 아니냐" 日 열도 사로잡은 20세 미녀 배구 스타... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026497
-- 시메오네 감독 재계약 불발? 이강인 과 충격 결별 현실화…지휘봉 잡은 ... (sportschosun.com) https://www.sportschosun.com/football/2026-12-23/202612240100138280010328
-- 빅리거 152명 자리 깔아준 중남미 vs '0명' 한국 야구…KBO, 이 '남는 장... (maniareport.com) https://www.maniareport.com/view.php?ud=20261224041722566891b55a0d56_19
-- '결국' 메가 교체한다, 현대건설 "다음주 새 AQ 발표 예상"... OP-OH 아닌 ... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/24/2026122318244232896
-- "1월 더욱 큰 역할 맡을 것" 이강인 西 혹평 뒤집을 절호의 기회! '그리... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1748118
-- [오피셜] 깜짝 공식발표!…"한국 107억 내놔" 또 그럴까→'메시 없는' 아... (xportsnews.com) https://www.xportsnews.com/article/2231636
-- 'WBC 강타' 미모의 부인도 대전 온다!…'한화의 80만 달러' 대만 국대 페... (xportsnews.com) https://www.xportsnews.com/article/2231657
-- 15세에 평창 제패→김연아 이후 첫 그랜드슬램→17세에 돌연 활동 중단... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026496
-- [핌 포커스] 어긋난 토스·짜증 늘어난 빅토리아…총체적 난국의 IBK기은 (newspim.com) https://www.newspim.com/news/view/20261224000011
-- 日 축구계 충격 보도! "일본, AFC 탈퇴 검토"…카타르 특혜·부패 의혹에... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026494
-- “제게 고난을 허락해 주소서” 롤드컵 3연패 T1 살림꾼의 기도 (kmib.co.kr) https://www.kmib.co.kr/article/20261223501959
-- 누가 뭐라 해도 '韓 축구 에이스'…이강인 KFA 올해의 선수 수상 소식에... (goal.com) https://www.goal.com/kr/뉴스/a/bltb97063a57d9ad489
-- '슈퍼 코리안' 오현규 초대박! EPL 입성 기대→"환상적인 4인방" 포함…... (sportschosun.com) https://www.sportschosun.com/football/2026-12-23/202612240100138270010327
-- [오피셜] 손흥민 과 LAFC가 없다…북중미축구연맹 챔피언스컵 대진 확정 (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122321510227852
-- '이럴 수가' 손흥민 10년 쌓은 대기록인데, 벌써 무너트리네…'괴물' 홀... (xportsnews.com) https://www.xportsnews.com/article/2231667
-- 손흥민 이을 '韓 축구 에이스' 오현규, 토트넘 이적→PL 무대 입성 끝내... (goal.com) https://www.goal.com/kr/뉴스/a/blt414532c56c32c8da
-- "한국 축구 거칠어", "일본의 먹잇감일 뿐"…日 축구팬들 강력 도발 왜?... (xportsnews.com) https://www.xportsnews.com/article/2231640
-- 한국에 금메달 내준 日 특급 신성 날벼락..."키 작은 건 부정 못 해" 172... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102716
+- 고우석, 이종범 딸 이가현과 사귄 당일 오빠 이정후 에 전화 “아무렇지... (newsen.com) https://www.newsen.com/news_view.php?uid=202612240301566110
+- 이 보다 먹먹한 이별 없다...LG팬 울컥하게 만든 잠실구장 마지막 인사... (osen.co.kr) http://www.osen.co.kr/article/G1112926968
+- 김민재 가 독일 국가대표 밀어내자 우파메카노도 입 열었다…"빅클럽이... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701356
+- 김도영 400~500억원 초장기계약? ML 1억달러↑찜 했으니 즐거운 상상에 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122403480419069
+- 김주원 NC 310억 계약… KBO 역대 최고액 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612240004
+- 야구 관심 없던 고우석 아들, 몸값 1610억 삼촌 이정후 레슨에 흥미 UP‥... (newsen.com) https://www.newsen.com/news_view.php?uid=202612232001156110
+- '韓 사상 최대규모' 김주원 310억 계약, 日 열도 깜짝! 도대체 왜? "일본... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026378
+- '성탄 선물 받으러 농구장으로' 크리스마스 빅매치에 이벤트도 풍성…소... (sportschosun.com) https://www.sportschosun.com/basketball/2026-12-23/202612240100137960010307
+- 신세계백화점 센텀시티, ‘신인감독 김연경2’ 팝업…부산서 첫선 (viva100.com) https://www.viva100.com/article/20261223501124
+- 29팀 중 17팀이 선택한 태국, K리그 동계전지훈련지로 여전한 인기…현... (sports.donga.com) https://sports.donga.com/sports/article/all/20261223/135256996/1
+- '현역 빅리거→ERA 5.15' 한화 팬들에 실망 안긴 MLB 22승 우완, 이적 후... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553810224
+- 신세계 센텀시티, '신인감독 김연경2' 팝업 연다 (inews24.com) http://www.inews24.com/view/9991513
+- 황희찬 은사 경질하더니 英 수석코치 선임 임박… EPL 19위 입스위치 타... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315147
+- [여성신문 선정 2026년 올해의 인물] 배드민턴 전설 안세영 (womennews.co.kr) https://www.womennews.co.kr/news/articleView.html?idxno=285966
+- [헐크 이만수의 힘] 야구 는 끝나도 인생의 야구 는 끝나지 않는다… 은퇴... (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029466
+- 신세계百 센텀시티, '신인감독 김연경2' 팝업…원더독스 라커룸 재현 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=143024
+- 신세계백화점, 센텀시티서 부산 첫 ‘신인감독 김연경’ 팝업 연다 (etoday.co.kr) https://www.etoday.co.kr/news/view/2664782
+- 신세계백화점 센텀시티, ‘신인감독 김연경2’ 부산 첫 팝업 운영 (inthenews.co.kr) https://www.inthenews.co.kr/news/article.html?no=96339
+- 신세계百, 부산지역 첫 '신인감독 김연경2' 팝업 선봬 (news1.kr) https://www.news1.kr/industry/distribution/6396966
+- 신세계 센텀시티, 김연경 '원더독스' 팝업…26일부터 내년 1월 3일까지 (newsquest.co.kr) https://www.newsquest.co.kr/news/articleView.html?idxno=307701
+- 신세계百 센텀시티서 '신인감독 김연경2' 팝업…라커룸 재현 (yna.co.kr) https://www.yna.co.kr/view/AKR20261223148500030?input=1195m
+- 신세계 센텀시티, '신인감독 김연경2' 팝업스토어 부산 첫선 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4126864
+- 신세계백화점, '신인감독 김연경2' 팝업… 스포츠 팬덤 공략 (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=734022
+- [유통소식] 신세계백화점, 부산서 첫 '신인감독 김연경2' 팝업 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124796
+- 신세계 센텀시티, 김연경 '원더독스' 팝업 연다...부산서 첫 선 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=145348
+- 김연경·원더독스 열기 부산으로…신세계百, 배구 예능 팝업 연다 (newsis.com) https://www.newsis.com/view/NISX20261223_0003921834
+- 신세계 센텀시티에 김연경 '원더독스' 뜬다…부산 첫 팝업 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122322271652527
+- [2026년 10대 뉴스] 여성의 정치적 대표성은 ‘진전’…안전망은 여전히... (womennews.co.kr) https://www.womennews.co.kr/news/articleView.html?idxno=285983
+- 박세영, 누나 박승희에 “평소 행실을 바르게 하든가” 현실남매 티격태... (newsen.com) https://www.newsen.com/news_view.php?uid=202612240553111710
+- 박승희 동생 박세영 “안현수 선수 전적 밀리지만 코치로 이기고 싶어”... (newsen.com) https://www.newsen.com/news_view.php?uid=202612240552181710

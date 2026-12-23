@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23T19:10:47.732850+09:00",
+ "updated": "2026-12-23T20:08:43.641013+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 49,
+   "count": 50,
    "angles": [
     "먹는 법",
     "에 좋은",
@@ -12,6 +12,12 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "대원제약, 체지방 감소·혈당 조절 건기식 원료 개발 나선다",
+     "link": "https://kormedi.com/?p=2930592",
+     "t": "2026-12-23T19:45:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "“혈당 관리 때 먹는 빵”… 20kg 감량 제이제이, 뭐 먹나 봤더니?",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301819.html",
@@ -35,24 +41,24 @@
      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045771",
      "t": "2026-12-23T15:28:00+09:00",
      "by": "docdocdoc.co.kr"
-    },
-    {
-     "title": "올메디쿠스 등 4곳 업체 혈당 검사지 '정확도 미달'",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248897",
-     "t": "2026-12-23T14:08:00+09:00",
-     "by": "safetimes.co.kr"
     }
    ]
   },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 39,
+   "count": 40,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "스트레이 키즈 필릭스 A형 독감 확진",
+     "link": "https://www.nocutnews.co.kr/news/6626483?utm_source=naver&utm_medium=article&utm_campaign=20261223192205",
+     "t": "2026-12-23T19:23:00+09:00",
+     "by": "nocutnews.co.kr"
+    },
     {
      "title": "스트레이 키즈 필릭스, 독감 걸린 근황",
      "link": "https://www.bntnews.co.kr/article/view/bnt202612230294",
@@ -76,12 +82,6 @@
      "link": "https://www.k-health.com/news/articleView.html?idxno=103073",
      "t": "2026-12-23T17:58:00+09:00",
      "by": "k-health.com"
-    },
-    {
-     "title": "스키즈 필릭스, A형 독감 으로 '고막남친' 녹화 불참 \"의료 조치 후 휴식...",
-     "link": "https://www.tvreport.co.kr/star/article/1100843/",
-     "t": "2026-12-23T17:44:00+09:00",
-     "by": "tvreport.co.kr"
     }
    ]
   },
@@ -120,47 +120,6 @@
      "link": "https://www.kbsm.net/news/view.php?idx=547158",
      "t": "2026-12-23T02:22:00+09:00",
      "by": "kbsm.net"
-    }
-   ]
-  },
-  {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 17,
-   "angles": [
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "매년 다이어트 실패했다면… 체중보다 먼저 바꿔야 할 습관 4가지",
-     "link": "https://kormedi.com/?p=2929385",
-     "t": "2026-12-23T13:07:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“그저 안 먹으면 됩니다” 오타니 부활 프로젝트 가동…다이어트 선언...",
-     "link": "https://www.mydaily.co.kr/page/view/2026122304513518021",
-     "t": "2026-12-23T06:01:00+09:00",
-     "by": "mydaily.co.kr"
-    },
-    {
-     "title": "‘45세’ 소유진, 아침에 즐겨 먹는 다이어트 음식… 뭐지?",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202989.html",
-     "t": "2026-12-23T04:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“2주 만에 3.5kg 빠졌다”… 김해준이 실천한 ‘의외의 다이어트 비법...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202279.html",
-     "t": "2026-12-23T01:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "구성환, 영화 촬영 중 아침부터 관리…다이어트 식단은",
-     "link": "https://www.newsis.com/view/NISX20261222_0003919096",
-     "t": "2026-12-23T00:00:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -207,12 +166,18 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 16,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "약 대신 과일·채소 처방?…고혈압 환자 혈압 개선 가능성",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633458",
+     "t": "2026-12-23T19:18:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "건강검진 '경계' 소견 방치 금물…30대도 혈압 관리 적신호",
      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019645",
@@ -236,12 +201,47 @@
      "link": "http://www.medical-tribune.co.kr/news/articleView.html?idxno=216477",
      "t": "2026-12-23T09:24:00+09:00",
      "by": "medical-tribune.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 15,
+   "angles": [
+    "먹는 법",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "매년 다이어트 실패했다면… 체중보다 먼저 바꿔야 할 습관 4가지",
+     "link": "https://kormedi.com/?p=2929385",
+     "t": "2026-12-23T13:07:00+09:00",
+     "by": "kormedi.com"
     },
     {
-     "title": "\"혈당·혈압만 잘 관리하면 될까?\"… 만성질환자가 놓치기 쉬운 예방 접...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71720",
-     "t": "2026-12-23T09:00:00+09:00",
-     "by": "hidoc.co.kr"
+     "title": "“그저 안 먹으면 됩니다” 오타니 부활 프로젝트 가동…다이어트 선언...",
+     "link": "https://www.mydaily.co.kr/page/view/2026122304513518021",
+     "t": "2026-12-23T06:01:00+09:00",
+     "by": "mydaily.co.kr"
+    },
+    {
+     "title": "‘45세’ 소유진, 아침에 즐겨 먹는 다이어트 음식… 뭐지?",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202989.html",
+     "t": "2026-12-23T04:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "'몸신의 탄생', 뱃살 겨냥 다이어트 프로젝트 공개",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790125",
+     "t": "2026-12-22T19:16:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "[건강라이프] 비대면 약 처방 후 부작용ㆍ금전 피해 호소… 다이어트 전...",
+     "link": "https://www.thegolftimes.co.kr/news/articleView.html?idxno=82483",
+     "t": "2026-12-22T12:58:00+09:00",
+     "by": "thegolftimes.co.kr"
     }
    ]
   },
@@ -286,11 +286,17 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 11,
+   "count": 12,
    "angles": [
     "부작용"
    ],
    "items": [
+    {
+     "title": "약 대신 과일·채소 처방?…고혈압 환자 혈압 개선 가능성",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633458",
+     "t": "2026-12-23T19:18:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "조절되지 않는 고혈압 치료제 ‘로힙토’ FDA 승인",
      "link": "https://www.yakup.com/news/index.html?mode=view&cat=16&nid=337025",
@@ -314,12 +320,6 @@
      "link": "https://kormedi.com/?p=2929250",
      "t": "2026-12-22T15:02:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "경산시, AI로 시민 건강 챙긴다..고혈압·당뇨병 관리 확대",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725441",
-     "t": "2026-12-21T16:56:00+09:00",
-     "by": "newsfreezone.co.kr"
     }
    ]
   },
@@ -486,11 +486,17 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 8,
+   "count": 9,
    "angles": [
     "부작용"
    ],
    "items": [
+    {
+     "title": "리만코리아, 식물성 단백질 제품 ‘핏 쉐이크’ 스틱형으로 개편",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612231958346627204ead0791_12",
+     "t": "2026-12-23T20:00:00+09:00",
+     "by": "lawissue.co.kr"
+    },
     {
      "title": "50세 넘었다면 꼭 먹어라… 단백질 말고, 근육 키우는 영양소",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301365.html",
@@ -514,12 +520,6 @@
      "link": "https://www.mk.co.kr/article/12240504",
      "t": "2026-12-22T17:18:00+09:00",
      "by": "mk.co.kr"
-    },
-    {
-     "title": "아동엔 유산균·노인엔 단백질…제약사 기부도 '맞춤형'",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124672",
-     "t": "2026-12-22T14:56:00+09:00",
-     "by": "4th.kr"
     }
    ]
   },
@@ -759,6 +759,40 @@
    ]
   },
   {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "염색약 쓴 중년 여성, 대장암 위험 1.42배 높았다",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71752",
+     "t": "2026-12-23T20:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "‘두 달에 한 번 염색하는’ 중년 여성, 대장암 위험 두 배로 높아",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301585.html",
+     "t": "2026-12-23T13:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "두 달에 한 번 염색하는 중년여성, 대장암 위험 2배였다",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=103035",
+     "t": "2026-12-22T15:40:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "젊은 대장암의 경고, ‘배고픈 장’을 위한 식이섬유[정세연의 음식처방...",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234779/2",
+     "t": "2026-12-20T23:01:00+09:00",
+     "by": "donga.com"
+    }
+   ]
+  },
+  {
    "name": "러닝",
    "kind": "운동·생활",
    "count": 4,
@@ -886,34 +920,6 @@
      "link": "https://kormedi.com/?p=2928305",
      "t": "2026-12-21T14:02:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "‘두 달에 한 번 염색하는’ 중년 여성, 대장암 위험 두 배로 높아",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301585.html",
-     "t": "2026-12-23T13:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "두 달에 한 번 염색하는 중년여성, 대장암 위험 2배였다",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=103035",
-     "t": "2026-12-22T15:40:00+09:00",
-     "by": "k-health.com"
-    },
-    {
-     "title": "젊은 대장암의 경고, ‘배고픈 장’을 위한 식이섬유[정세연의 음식처방...",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234779/2",
-     "t": "2026-12-20T23:01:00+09:00",
-     "by": "donga.com"
     }
    ]
   },

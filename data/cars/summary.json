@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T19:10:47.732850+09:00",
+ "updated": "2026-12-23T20:08:43.641013+09:00",
  "hot": [
   {
    "name": "렉스턴",
-   "count": 89,
+   "count": 90,
    "prev": 2,
    "rise": -1,
    "moto": false,
@@ -27,8 +27,8 @@
   },
   {
    "name": "싼타페",
-   "count": 18,
-   "prev": 19,
+   "count": 17,
+   "prev": 20,
    "rise": -27,
    "moto": false,
    "why": [
@@ -74,16 +74,6 @@
    "why": []
   },
   {
-   "name": "아반떼",
-   "count": 3,
-   "prev": 1,
-   "rise": -3,
-   "moto": false,
-   "why": [
-    "가격 인하"
-   ]
-  },
-  {
    "name": "쏘렌토",
    "count": 3,
    "prev": 4,
@@ -100,6 +90,14 @@
    "why": [
     "중고차 시세"
    ]
+  },
+  {
+   "name": "스포티지",
+   "count": 2,
+   "prev": 6,
+   "rise": -4,
+   "moto": false,
+   "why": []
   }
  ],
  "calendar": [

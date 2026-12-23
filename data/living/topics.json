@@ -1,15 +1,27 @@
 {
- "updated": "2026-12-23T19:10:47.732850+09:00",
+ "updated": "2026-12-23T20:08:43.641013+09:00",
  "topics": [
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 229,
+   "count": 231,
    "angles": [
     "절약",
     "주의"
    ],
    "items": [
+    {
+     "title": "무의도 전기요금 저렴해진다… 정부 ‘분산에너지 특구’ 지정",
+     "link": "https://www.kyeongin.com/article/1777497",
+     "t": "2026-12-23T19:20:00+09:00",
+     "by": "kyeongin.com"
+    },
+    {
+     "title": "[뉴스분석] ‘지방우대지수’ 첫 적용한 전기요금 차등제",
+     "link": "https://www.kyeongin.com/article/1777496",
+     "t": "2026-12-23T19:16:00+09:00",
+     "by": "kyeongin.com"
+    },
     {
      "title": "[사설] 원전지역 홀대하는 차등 전기요금 제, 안 하느니 못하다",
      "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261224.22019007743",
@@ -27,29 +39,35 @@
      "link": "http://www.e-platform.net/news/articleView.html?idxno=108194",
      "t": "2026-12-23T18:32:00+09:00",
      "by": "e-platform.net"
-    },
-    {
-     "title": "홈플러스 전기요금 체납에 결국 불 꺼진 센텀시티점",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026122318254363729",
-     "t": "2026-12-23T18:26:00+09:00",
-     "by": "busan.com"
-    },
-    {
-     "title": "인천 무의도, '분산에너지 특화지역' 최종 지정… 전기요금 20% 낮추는 ...",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=151063",
-     "t": "2026-12-23T18:04:00+09:00",
-     "by": "tournews21.com"
     }
    ]
   },
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 139,
+   "count": 141,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "'THE돌봄 봉사단', 5년째 사랑의 김장 나눔... 검단구 취약계층에 온기 ...",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=151067",
+     "t": "2026-12-23T20:02:00+09:00",
+     "by": "tournews21.com"
+    },
+    {
+     "title": "검단구에 전한 겨울 온정…THE돌봄 봉사단, 5년째 김장 나눔",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=328357",
+     "t": "2026-12-23T19:39:00+09:00",
+     "by": "ppss.kr"
+    },
+    {
+     "title": "홍천군장애인복지관, 재가장애인 어르신 20명에 김장 김치 전달",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126745",
+     "t": "2026-12-23T19:30:00+09:00",
+     "by": "bbsi.co.kr"
+    },
     {
      "title": "창원 봉곡민속체험시장 상인회, 김장 김치 70박스 기탁",
      "link": "http://www.gndomin.com/news/articleView.html?idxno=502474",
@@ -61,24 +79,6 @@
      "link": "http://www.gndomin.com/news/articleView.html?idxno=502284",
      "t": "2026-12-23T18:05:00+09:00",
      "by": "gndomin.com"
-    },
-    {
-     "title": "대구중구,경북여고교직원·학생들 남산1동 행정복지센터 김장 김치10kg10...",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=565770",
-     "t": "2026-12-23T17:42:00+09:00",
-     "by": "dkilbo.com"
-    },
-    {
-     "title": "동작구시설관리공단, 홀몸 어르신 45가정에 김장 김치 후원",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791396",
-     "t": "2026-12-23T17:18:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "스마일코리아 임직원 100여 명 김장 봉사…350가정에 전달",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791378",
-     "t": "2026-12-23T17:10:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   },
@@ -166,11 +166,18 @@
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 15,
+   "count": 16,
    "angles": [
-    "주의"
+    "주의",
+    "추천"
    ],
    "items": [
+    {
+     "title": "겨울철 스마트팜 설비 동파 주의…에어포그 배관 잔수 제거 필수",
+     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=73061",
+     "t": "2026-12-23T19:50:00+09:00",
+     "by": "youngnong.co.kr"
+    },
     {
      "title": "이앤에스텍·미래이텍, 소방배관 동파 방지 솔루션 국제 안전성 평가 통...",
      "link": "https://www.etoday.co.kr/news/view/2664663",
@@ -194,12 +201,6 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=427804",
      "t": "2026-12-22T15:10:00+09:00",
      "by": "vegannews.co.kr"
-    },
-    {
-     "title": "안산시, 겨울철 상수도 급수시설 동파 예방 대책 추진",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033818",
-     "t": "2026-12-22T09:04:00+09:00",
-     "by": "m-i.kr"
     }
    ]
   },

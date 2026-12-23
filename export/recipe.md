@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-23 13:08 (한국 시간)
+갱신: 2026-12-23 14:10 (한국 시간)
 ## 지금 뜨는 요리
 - **대파소고기덮밥** (알토란)
 - **고추장석쇠구이** (알토란)
@@ -10,6 +10,8 @@
 - **제육볶음** (편스토랑)
 
 ## 최근 방송·유튜브 레시피 기사
+- 감자 얇게 썰어 머핀 틀에 넣었더니…435만명이 본 레시피 의 정체 (ajunews.com) https://www.ajunews.com/view/20261223133136297
+- [CINE 레시피 ] 연말 함께할 OTT 시리즈들 : '랜드맨' '디 에이전시' '언내... (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455162
 - 배우 아니고 셰프였나…차승원, 제육-김찌-김볶 동시 완성 ' 레시피 공개 ... (atstar1.com) http://www.atstar1.com/news/articleView.html?idxno=6042289
 - ‘흑백 요리 사’ 장호준, 15살 연하 여친 얼굴 최초 공개 …母앞에서 “내... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-23/202612230100133980010008
 - 김설현, 차승원 3가지 요리 레시피 메모… "집에 가서도 만들어 먹을 수... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1746955
@@ -18,7 +20,6 @@
 - ‘미쉐린 스타만 2곳’ 강민철 셰프, ‘흑백 요리 사3’ 백수저 출격…“... (sportsseoul.com) https://www.sportsseoul.com/news/read/1658219?ref=naver
 - 흑백 요리 사3 백종원, 복귀 근황 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612220335
 - '흑백 요리 사3' 백종원 복귀 논쟁 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16307194
-- “안성탕면에 이것 넣으면 꿀맛”…대만서 난리난 레시피 [식탐] (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10976813?ref=naver
 - 정지선, 계급장 떼고 흑수저로…'흑백 요리 사3' 재도전 (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-22/202612220100128430009641
 - 네네치킨, SNS 통해 소통 늘린다...이색 레시피 공개 ·참여 이벤트도 진... (sisunnews.co.kr) http://www.sisunnews.co.kr/news/articleView.html?idxno=252081
 - 밥반찬 넘어 요리 식재료로…광천별맛김, 윤남노 셰프와 이색 레시피 공... (dailian.co.kr) https://www.dailian.co.kr/news/view/1729970/?sc=Naver

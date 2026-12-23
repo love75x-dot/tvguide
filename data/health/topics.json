@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23T13:08:45.346211+09:00",
+ "updated": "2026-12-23T14:10:43.153669+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 46,
+   "count": 48,
    "angles": [
     "먹는 법",
     "에 좋은",
@@ -12,6 +12,18 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "올메디쿠스 등 4곳 업체 혈당 검사지 '정확도 미달'",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248897",
+     "t": "2026-12-23T14:08:00+09:00",
+     "by": "safetimes.co.kr"
+    },
+    {
+     "title": "새해에 꼭 먹는 떡국, 혈당 걱정된다면 몇 개 넣어야 할까?",
+     "link": "https://kormedi.com/?p=2926546",
+     "t": "2026-12-23T14:02:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "대원제약, 체지방 감소·혈당 조절 '균주 기술' 도입",
      "link": "https://www.dailymedi.com/news/news_view.php?wr_id=943982",
@@ -28,18 +40,6 @@
      "title": "\"혈당·혈압만 잘 관리하면 될까?\"… 만성질환자가 놓치기 쉬운 예방 접...",
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71720",
      "t": "2026-12-23T09:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "동네 약국서 당뇨병 관리 교육받았더니… 혈당 낮아지고 삶의 질 개선",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633230",
-     "t": "2026-12-23T08:06:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "\"와인 마시면 혈당 떨어진다고?\"... 연말 와인 한잔에 숨은 비밀",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71703",
-     "t": "2026-12-22T21:00:00+09:00",
      "by": "hidoc.co.kr"
     }
    ]
@@ -166,12 +166,18 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 14,
+   "count": 15,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "구로구, 인플루엔자( 독감 ) 유행 지속에 구민에게 조속한 예방접종 권고",
+     "link": "https://www.cnbizm.com/news/articleView.html?idxno=325818",
+     "t": "2026-12-23T14:04:00+09:00",
+     "by": "cnbizm.com"
+    },
     {
      "title": "강원 독감 의심환자 1000명당 66.1명…강릉 39.2명·전국 48.6명, 유행 지...",
      "link": "https://www.kukinews.com/article/view/kuk202612230071?mtm_campaign=naver",
@@ -195,12 +201,6 @@
      "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=928471",
      "t": "2026-12-22T16:38:00+09:00",
      "by": "chungnamilbo.co.kr"
-    },
-    {
-     "title": "12월 말에 독감 주사 맞아도 늦지 않았다, 항체까지 딱 '2주' 걸린다",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854256",
-     "t": "2026-12-22T16:16:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },
@@ -782,6 +782,57 @@
    ]
   },
   {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "‘두 달에 한 번 염색하는’ 중년 여성, 대장암 위험 두 배로 높아",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301585.html",
+     "t": "2026-12-23T13:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "두 달에 한 번 염색하는 중년여성, 대장암 위험 2배였다",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=103035",
+     "t": "2026-12-22T15:40:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "젊은 대장암의 경고, ‘배고픈 장’을 위한 식이섬유[정세연의 음식처방...",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234779/2",
+     "t": "2026-12-20T23:01:00+09:00",
+     "by": "donga.com"
+    }
+   ]
+  },
+  {
+   "name": "견과류",
+   "kind": "식품·제철",
+   "count": 2,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "견과류가 당뇨병 위험 낮추는 이유…장내 미생물에 단서 있었다 [노화설...",
+     "link": "https://www.donga.com/news/Health/article/all/20261223/135253866/2",
+     "t": "2026-12-23T13:53:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "당뇨병 위험 낮추는 견과류? 호두 꾸준히 먹었더니 나타난 변화",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114841",
+     "t": "2026-12-23T08:43:00+09:00",
+     "by": "kizmom.com"
+    }
+   ]
+  },
+  {
    "name": "고지혈증",
    "kind": "질환·증상",
    "count": 2,
@@ -842,28 +893,6 @@
      "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145883",
      "t": "2026-12-22T15:48:00+09:00",
      "by": "medisobizanews.com"
-    }
-   ]
-  },
-  {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "두 달에 한 번 염색하는 중년여성, 대장암 위험 2배였다",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=103035",
-     "t": "2026-12-22T15:40:00+09:00",
-     "by": "k-health.com"
-    },
-    {
-     "title": "젊은 대장암의 경고, ‘배고픈 장’을 위한 식이섬유[정세연의 음식처방...",
-     "link": "https://www.donga.com/news/Opinion/article/all/20261220/135234779/2",
-     "t": "2026-12-20T23:01:00+09:00",
-     "by": "donga.com"
     }
    ]
   },
@@ -976,26 +1005,6 @@
      "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/20/20261220500074?wlog_tag3=naver",
      "t": "2026-12-20T16:26:00+09:00",
      "by": "seoul.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "코오롱제약, 약물 없이 우울증 치료 '전자약' 시장 진출",
-     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82930",
-     "t": "2026-12-23T08:26:00+09:00",
-     "by": "issuenbiz.com"
-    },
-    {
-     "title": "코에 뿌리는 우울증 치료제 첫 복제약 美 허가⋯약값 부담 줄어들까",
-     "link": "https://kormedi.com/?p=2928978",
-     "t": "2026-12-22T09:50:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   }

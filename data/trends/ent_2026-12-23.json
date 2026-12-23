@@ -230,7 +230,7 @@
     "nate_int": 43
    },
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c3",
@@ -249,7 +249,7 @@
     }
    ],
    "first": "00:10",
-   "last": "10:08",
+   "last": "11:20",
    "best": 3,
    "hours": [
     "00:10",
@@ -264,7 +264,8 @@
     "07:10",
     "08:10",
     "09:10",
-    "10:08"
+    "10:08",
+    "11:20"
    ],
    "srcs": [
     "nate_pop",
@@ -1905,16 +1906,23 @@
    "id": "c41",
    "title": "쇄골에 물 담기겠다…'조재현 딸' 조혜정, 살 쏙 빠진 근황",
    "titles": [
-    "쇄골에 물 담기겠다…'조재현 딸' 조혜정, 살 쏙 빠진 근황"
+    "쇄골에 물 담기겠다…'조재현 딸' 조혜정, 살 쏙 빠진 근황",
+    "'조재현 딸' 조혜정, 팔뚝이 이 정도로 가늘다니…헐렁한 옷 핏에 '깜짝' [..."
    ],
    "links": [
-    "https://news.nate.com/view/20261223n00521"
+    "https://news.nate.com/view/20261223n00521",
+    "https://news.nate.com/view/20261223n07433"
    ],
    "articles": [
     {
      "title": "쇄골에 물 담기겠다…'조재현 딸' 조혜정, 살 쏙 빠진 근황",
      "link": "https://news.nate.com/view/20261223n00521",
      "media": "OSEN"
+    },
+    {
+     "title": "'조재현 딸' 조혜정, 팔뚝이 이 정도로 가늘다니…헐렁한 옷 핏에 '깜짝' [...",
+     "link": "https://news.nate.com/view/20261223n07433",
+     "media": "엑스포츠뉴스"
     }
    ],
    "first": "03:10",
@@ -1939,7 +1947,7 @@
    "now": {
     "nate_int": 29
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -2229,11 +2237,13 @@
    "title": "'헨리♥' 백진희, 1월 결혼 앞두고 면사포 썼다…\"잘 살게\" 울컥한 예...",
    "titles": [
     "'헨리♥' 백진희, 1월 결혼 앞두고 면사포 썼다…\"잘 살게\" 울컥한 예...",
-    "\"가슴·허벅지 드러낸 파격 웨딩드레스\"…'1월 결혼' 와썹 나다, 타투..."
+    "\"가슴·허벅지 드러낸 파격 웨딩드레스\"…'1월 결혼' 와썹 나다, 타투...",
+    "'헨리♥' 백진희, 면사포만 썼는데 벌써 신부네…청초한 미모로 \"품절\" 인..."
    ],
    "links": [
     "https://news.nate.com/view/20261223n00847",
-    "https://news.nate.com/view/20261223n07359"
+    "https://news.nate.com/view/20261223n07359",
+    "https://news.nate.com/view/20261223n04551"
    ],
    "articles": [
     {
@@ -2245,6 +2255,11 @@
      "title": "\"가슴·허벅지 드러낸 파격 웨딩드레스\"…'1월 결혼' 와썹 나다, 타투...",
      "link": "https://news.nate.com/view/20261223n07359",
      "media": "헤럴드뮤즈"
+    },
+    {
+     "title": "'헨리♥' 백진희, 면사포만 썼는데 벌써 신부네…청초한 미모로 \"품절\" 인...",
+     "link": "https://news.nate.com/view/20261223n04551",
+     "media": "엑스포츠뉴스"
     }
    ],
    "first": "07:10",
@@ -2265,7 +2280,7 @@
     "nate_pop": 1,
     "nate_int": 1
    },
-   "count": 2,
+   "count": 3,
    "inrank": true
   },
   {
@@ -2302,7 +2317,7 @@
     "nate_int": 50
    },
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c53",
@@ -3207,7 +3222,200 @@
     "nate_int"
    ],
    "now": {
-    "nate_int": 44
+    "nate_pop": 1,
+    "nate_int": 6
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c74",
+   "title": "이채영 \"생방 중 치마 벗겨져\", 서인영도 \"상의 내려가\" 사고 경험",
+   "titles": [
+    "이채영 \"생방 중 치마 벗겨져\", 서인영도 \"상의 내려가\" 사고 경험"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261223n06475"
+   ],
+   "articles": [
+    {
+     "title": "이채영 \"생방 중 치마 벗겨져\", 서인영도 \"상의 내려가\" 사고 경험",
+     "link": "https://news.nate.com/view/20261223n06475",
+     "media": "스포츠동아"
+    }
+   ],
+   "first": "11:20",
+   "last": "11:20",
+   "best": 3,
+   "hours": [
+    "11:20"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 3,
+    "nate_int": 8
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c75",
+   "title": "\"악마냐!\" 욕먹던 이상민, 설마 했는데 진짜였다…1년 전 예언 적중에 에일...",
+   "titles": [
+    "\"악마냐!\" 욕먹던 이상민, 설마 했는데 진짜였다…1년 전 예언 적중에 에일..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261223n09656"
+   ],
+   "articles": [
+    {
+     "title": "\"악마냐!\" 욕먹던 이상민, 설마 했는데 진짜였다…1년 전 예언 적중에 에일...",
+     "link": "https://news.nate.com/view/20261223n09656",
+     "media": "헤럴드뮤즈"
+    }
+   ],
+   "first": "11:20",
+   "last": "11:20",
+   "best": 9,
+   "hours": [
+    "11:20"
+   ],
+   "srcs": [
+    "nate_pop"
+   ],
+   "now": {
+    "nate_pop": 9
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c76",
+   "title": "\"아역 스타 출신 여배우 어쩌다가…\" 길가에서 가스 흡입 모습 충격",
+   "titles": [
+    "\"아역 스타 출신 여배우 어쩌다가…\" 길가에서 가스 흡입 모습 충격"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261223n04750"
+   ],
+   "articles": [
+    {
+     "title": "\"아역 스타 출신 여배우 어쩌다가…\" 길가에서 가스 흡입 모습 충격",
+     "link": "https://news.nate.com/view/20261223n04750",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "11:20",
+   "last": "11:20",
+   "best": 16,
+   "hours": [
+    "11:20"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 16,
+    "nate_int": 17
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c77",
+   "title": "전 로코퀸, 나체로 거리 활보하더니 아산화질소 흡입 \"충격\" [할리웃통신]",
+   "titles": [
+    "전 로코퀸, 나체로 거리 활보하더니 아산화질소 흡입 \"충격\" [할리웃통신]"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261223n00670"
+   ],
+   "articles": [
+    {
+     "title": "전 로코퀸, 나체로 거리 활보하더니 아산화질소 흡입 \"충격\" [할리웃통신]",
+     "link": "https://news.nate.com/view/20261223n00670",
+     "media": "TV리포트"
+    }
+   ],
+   "first": "11:20",
+   "last": "11:20",
+   "best": 25,
+   "hours": [
+    "11:20"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 25,
+    "nate_int": 29
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c78",
+   "title": "'가능한 사랑', 뉴멕시코비평가협회 4관왕…해외 시상식 휩쓸며 오스카로 ...",
+   "titles": [
+    "'가능한 사랑', 뉴멕시코비평가협회 4관왕…해외 시상식 휩쓸며 오스카로 ..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261223n07442"
+   ],
+   "articles": [
+    {
+     "title": "'가능한 사랑', 뉴멕시코비평가협회 4관왕…해외 시상식 휩쓸며 오스카로 ...",
+     "link": "https://news.nate.com/view/20261223n07442",
+     "media": "YTN"
+    }
+   ],
+   "first": "11:20",
+   "last": "11:20",
+   "best": 30,
+   "hours": [
+    "11:20"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 30
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c79",
+   "title": "'안색 논란' 주지훈, 1년 7개월만 SNS…밝아진 안색 \"덕분에 올해도 즐겁...",
+   "titles": [
+    "'안색 논란' 주지훈, 1년 7개월만 SNS…밝아진 안색 \"덕분에 올해도 즐겁..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261223n02491"
+   ],
+   "articles": [
+    {
+     "title": "'안색 논란' 주지훈, 1년 7개월만 SNS…밝아진 안색 \"덕분에 올해도 즐겁...",
+     "link": "https://news.nate.com/view/20261223n02491",
+     "media": "엑스포츠뉴스"
+    }
+   ],
+   "first": "11:20",
+   "last": "11:20",
+   "best": 42,
+   "hours": [
+    "11:20"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 42
    },
    "count": 1,
    "inrank": true

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-24 01:08 (한국 시간)
+갱신: 2026-12-24 01:31 (한국 시간)
 ## 지금 자동차 이슈
 1. **렉스턴 PHEV** (언론사 60곳)
    - KGM, 中 체리차와 만든 4000만원대 ‘렉스턴 PHEV’ 공개 https://www.chosun.com/economy/auto/2026/12/24/YQVYKXGPK5AGPODHYYIVCXDO2A/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -17,14 +17,14 @@
    - LG유플러스, 차량용 AI '익시 드라이빙' 출시 …KGM 렉스턴 첫 탑재 http://www.newslock.co.kr/news/articleView.html?idxno=143241
    - LG유플러스, 차량용 AI '익시 드라이빙' 출시 …KGM 신형 렉스턴에 첫 탑... https://www.joongangenews.com/news/articleView.html?idxno=573031
    - LG유플러스, 차량용 AI '익시 드라이빙' 출시 https://www.smartbizn.com/news/articleView.html?idxno=163384
-5. **로보택시** (언론사 17곳)
-   - 현대차 로보택시 배웅하는 ‘아틀라스’ https://www.donga.com/news/Economy/article/all/20261223/135257744/2
-   - [ 현대 기아차] 모셔널 로보택시·아틀라스 영상 공개…내년 2월 개발자 콘... https://www.webeconomy.co.kr/news/articleView.html?idxno=2428821
-   - 현대차그룹, 아틀라스·모셔널 로보택시 티저 공개..마케팅 캠페인 기대... https://www.dailycar.co.kr/content/news.html?type=view&autoId=63554
-6. **자율주행** (언론사 16곳)
+5. **자율주행** (언론사 17곳)
+   - 황운하 의원, '자율주행 자동차 의 국내 안전기준 마련 및 제도화 로드맵... https://www.newstnt.com/news/articleView.html?idxno=735725
    - 에스오에스랩, CES 2027 참가… 엔비디아 연동 자율주행 •피지컬 AI 경쟁... https://www.irobotnews.com/news/articleView.html?idxno=50257
    - 현대차그룹, 내년 '플레오스 27'서 자율주행 현주소 공개 https://www.m-i.kr/news/articleView.html?idxno=2034900
-   - 테슬라, 장전 390달러선 약세… 자율주행 소송에 투자심리 위축 https://www.jemin.com/news/articleView.html?idxno=854649
+6. **공공기관** (언론사 16곳)
+   - 원주에 공공기관 18곳 이전 확정…보건·의료산업 집적화 속도 https://www.ekn.kr/web/view.php?key=20261223028397560
+   - 정부, 수도권 공공기관 174곳 지방 이전…내년 하반기 본격 추진 https://www.gukjenews.com/news/articleView.html?idxno=3791582
+   - 이원택 전북지사 “공공기관 이전 발판, 韓 최고 금융·농생명타운 조성... https://biz.chosun.com/topics/topics_social/2026/12/23/BUCXGQVIS5CF3LCWITR3HZGKVY/?utm_source=naver&utm_medium=original&utm_campaign=biz
 
 ## 지금 화제인 차
 - **렉스턴** 기사 92건 · 출시, 사전계약, 가격 공개
@@ -44,7 +44,7 @@
 - G90: out 2026-12-21 — '더 뉴 G90' 출시 한달 늦춘다
 
 ## 지금 오토바이 이슈
-1. **오토바** (언론사 17곳)
+1. **오토바** (언론사 16곳)
    - 이란, 여성에 첫 오토바이 면허 발급… 이동의 자유 확대 https://www.newscj.com/news/articleView.html?idxno=3460176
    - 배달 오토바이 막은 청담르엘, 배달로봇도 찬성 '0표'…만장일치 부결 https://weekly.chosun.com/news/articleView.html?idxno=61024
    - 정선 오토바이 ·트럭 충돌 70대 사망 https://www.kado.net/news/articleView.html?idxno=2093645
@@ -54,10 +54,10 @@
    - 배달 오토바이 막은 청담동 고급 아파트…배달로봇 도입도 '반대' https://view.asiae.co.kr/article/2026122320525434812
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 36곳)
+1. **해킹** (언론사 37곳)
+   - 한국신용카드결제 해킹 …카드번호 유출 에 병원 환자 정보 까지 https://www.ppss.kr/news/articleView.html?idxno=328374
    - 한전 " 해킹 으로 비공개 군사자료 6건 유출 " https://weekly.hankooki.com/news/articleView.html?idxno=7200422
    - 한전 "지난달 해킹 사건때 비공개 군사 정보 6건 유출 " https://news.jtbc.co.kr/article/NB12334565?influxDiv=NAVER
-   - 한전 해킹 , 軍 비공개 자료까지 털렸다… 한 달 만에 사과 https://biz.chosun.com/industry/company/2026/12/23/T6FTBSHWHNEAJBLIYHEOF2EWSU/?utm_source=naver&utm_medium=original&utm_campaign=biz
 2. **렉스턴 PHEV** (언론사 18곳)
    - [비즈+]KGM, 첫 플러그인 하이브리드 '렉스턴 PHEV' 공개…4390만원부터 https://www.businessplus.kr/news/articleView.html?idxno=122008
    - KGM, '렉스턴 PHEV' 공개..사전 계약 4390만원부터 http://www.breaknews.com/1263519
@@ -80,6 +80,7 @@
    - LG유플러스, 차량용 AI 에이전트 '익시 드라이빙' 출시 https://www.ziksir.com/news/articleView.html?idxno=158200
 
 ## 최근 자동차·오토바이 소식
+- 황운하 의원, '자율주행 자동차 의 국내 안전기준 마련 및 제도화 로드맵... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=735725
 - 안양시, 시민 투표로 선정한 2026년 10대 뉴스 발표 (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2427584
 - 에스오에스랩, CES 2027 참가… 엔비디아 연동 자율주행 •피지컬 AI 경쟁... (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50257
 - 신안군, 군비 추가 편성해 전기차 대기자 지원 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000097024
@@ -89,6 +90,7 @@
 - ‘해치백 무덤’ 한국서 20년 만에 최다 판매 골프 GTI (donga.com) https://www.donga.com/news/Economy/article/all/20261223/135257028/2
 - 적재함 천장 올린 ‘PV5 카고 하이루프’ 판매 시작 (donga.com) https://www.donga.com/news/Economy/article/all/20261223/135257025/2
 - 현대차 로보택시 배웅하는 ‘아틀라스’ (donga.com) https://www.donga.com/news/Economy/article/all/20261223/135257744/2
+- 미 의회, 중국·북한 등 겨냥 '차량 규제법' 채택…한국 업계도 '공급망... (voakorea.com) https://www.voakorea.com/a/us-connected-vehicle-security-act-south-korea/8239236.html
 - [인사] 한국도로교통공단 (public25.com) https://www.public25.com/news/articleView.html?idxno=60827
 - 이란, 여성에 첫 오토바이 면허 발급… 이동의 자유 확대 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3460176
 - 국제e모빌리티엑스포, 31일까지 혁신기술상 공모…5개 분야 대상 (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376589
@@ -98,10 +100,10 @@
 - 기업이 찾아오는 강원, 미래모빌리티 산업 거점 도약 (kado.net) https://www.kado.net/news/articleView.html?idxno=2093538
 - 현대차 개발자 콘퍼런스 'Pleos 27' 참여 모집 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1076090
 - SK렌터카, 두 번째 차 고객 겨냥한 ‘세컨카 전용관’ 개설 (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612232354039990704
-- 모빌테크, AI로 인도네시아 자바섬 도시지역 지도 만든다 (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612232343209710701
-- ['26 격랑] 관세·고유가에 울고 AI에 웃고…격동의 산 업계 (tf.co.kr) https://news.tf.co.kr/read/economy/2404491.htm
 
 ## 최근 IT 소식
+- [뉴스이슈&비즈] 한은·농협 등 174곳 지방으로…노조 "선정 기준 뭐냐"... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82971
+- 한국신용카드결제 해킹 …카드번호 유출 에 병원 환자 정보 까지 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=328374
 - 갤럭시 S27 기본형, 긱벤치 멀티 1만745점…프로와 격차는 2%에 그쳤다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185926
 - 움막 몇 채에서 핵전쟁과 AI 반란까지! 1인 개발 문명 시뮬레이션 '어스... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229514
 - 스팀 어워드 2026, 한국 게임 은 붉은사막과 서브노티카 2 후보에 올라 (gamevu.co.kr) https://www.gamevu.co.kr/news/articleView.html?idxno=63409
@@ -118,7 +120,5 @@
 - 시장 “D램 내년부터 남아” 업계 “수년간 공급난” (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/24/CWP2KHH7BZGIXCKQXCMWBOXHKU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 美 반도체 수출통제 강화… 中은 보복 경고, EU·日도 반발 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/24/D4BLU7GYOJBGNO3I7I5CVU2O2Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - “운영비 필요하니 일감 주세요”… 자기주권형 AI 로 진화 가능성 (donga.com) https://www.donga.com/news/Economy/article/all/20261223/135257688/2
+- 미 의회, 중국·북한 등 겨냥 '차량 규제법' 채택…한국 업계도 '공급망... (voakorea.com) https://www.voakorea.com/a/us-connected-vehicle-security-act-south-korea/8239236.html
 - 창끝이 닿는 곳이 곧 타격 지점! 물리 기반 마상 창 시합 게임 '브레이크... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229504
-- 닷새 걸리던 충전기 복구를 3분 만에…채비, 원격 재가동 특허 (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376591
-- 증권가, 내년 코스피 4,3천∼9천 전망 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1798039365696207276
-- 삼성-오우라 스마트링 특허분쟁, 1차결론 발표 1월로 연기 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261224000445

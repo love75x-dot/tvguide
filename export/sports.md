@@ -1,15 +1,15 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-24 01:08 (한국 시간)
+갱신: 2026-12-24 01:31 (한국 시간)
 ## 지금 화제인 선수·팀
-- **이강인** (축구, 기사 55건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
+- **이강인** (축구, 기사 56건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
 - **K리그** (축구, 기사 49건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **손흥민** (축구, 기사 40건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
+- **손흥민** (축구, 기사 41건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **김민재** (축구, 기사 27건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **이정현** (농구, 기사 22건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **KBO** (야구, 기사 20건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과
 - **강소휘** (배구, 기사 17건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **구자욱** (야구, 기사 13건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **V리그** (배구, 기사 12건) · 많이 다룬 방향: 경기 결과, 대표팀
-- **구자욱** (야구, 기사 12건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **이정후** (야구, 기사 12건) · 많이 다룬 방향: 부상, 대표팀
 - **KBL** (농구, 기사 11건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **양의지** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
@@ -30,20 +30,29 @@
    - 김주원 310억… ‘최고의 성탄 선물’ https://www.segye.com/newsView/20261223516032?OutUrl=naver
    - “310억이라니! 일본에서는 있을 수 없는 일” 24세 김주원 10년 310억 초... http://www.osen.co.kr/article/G1112926709
    - "일본에선 있을 수 없는 일"…김주원 10년 310억에 ML 포스팅 허용까지→... https://www.sportschosun.com/baseball/2026-12-23/202612240100138480010337
-4. **우리카드** (언론사 15곳)
+4. **우리카드** (언론사 16곳)
+   - 한국전력, 쇼 26점·방강호 17점 폭발... 우리카드 3-2 격파하고 선두 탈... https://www.stnsports.co.kr/news/articleView.html?idxno=326946
    - [AI상보] '쇼 26점' 한국전력, 우리카드와 풀세트 접전 승리...선두 탈환 https://www.newspim.com/news/view/20261223001350
    - "우리카드 제일 무섭다"…'승장' 석진욱 감독의 솔직한 평가 https://sports.hankooki.com/news/articleView.html?idxno=6945818
-   - [AI그래픽] 23일 KOVO 우리카드-한국전력전, 한국전력 블로킹 득점 17-3 압... https://www.newspim.com/news/view/20261223001351
-5. **선두** (언론사 18곳)
+5. **선두** (언론사 19곳)
+   - 한국전력, 쇼 26점·방강호 17점 폭발... 우리카드 3-2 격파하고 선두 탈... https://www.stnsports.co.kr/news/articleView.html?idxno=326946
    - 이탈리아 3회 연속 월드컵 탈락 후 쫓겨났는데...16 경기 무패 선두→우... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102711
    - [AI상보] '쇼 26점' 한국전력, 우리카드와 풀세트 접전 승리...선두 탈환 https://www.newspim.com/news/view/20261223001350
-   - 한국전력, 블로킹 17개 '통곡의 벽' 앞세워 우리카드 꺾고 선두 도약…... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437101
 6. **현대건설** (언론사 14곳)
    - '조던 30점' 현대건설, IBK기업은행 3-1 제압…2연패 탈출·4위 도약 https://www.jemin.com/news/articleView.html?idxno=854674
    - 현대건설, 기업은행에 시즌 첫 승…정지윤·조던 "팀으로서 이겨낸 승리... http://www.stoo.com/article.php?aid=110512350303
    - 조던, 개인 최다 30점…현대건설, 기업은행 제압 http://www.yonhapnewstv.co.kr/news/MYH20261223233551PcK
 
 ## 최근 24시간 스포츠 소식
+- ' 이강인 날벼락' 합류 반년만 대변혁! 아틀레티코 '물갈이 시작'…르 노... (sportschosun.com) https://www.sportschosun.com/football/2026-12-23/202612240100138290010329
+- 손흥민 얼마나 대단했는지 이제 알겠나…'15경기 2골' 공격수 감싼 토트... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102714
+- '무조건 계약 파기' KIA, 500억설 대응할 생각 있을까…'미친 시장가' 슈... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-23/202612240100138790010354
+- 대한민국 유스 미래가 밝다! 울산 HD U-18, '2026 J 리그 인터내셔널 유스... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102721
+- 한국전력, 쇼 26점·방강호 17점 폭발... 우리카드 3-2 격파하고 선두 탈... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326946
+- [오피셜] "내년엔 반드시 PO 진출하겠습니다" 충북청주FC, 측면 공격수 ... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102719
+- "다른 팀 갈 생각 전혀 없었다" 310억 잭팟 계약 김주원, NC 향한 진심 "... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/24/2026122320114950925
+- [오피셜] "가장 빛나는 전성기 함께하고 파" 대구FC, 승격 주역 부주장 ... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102718
+- 진짜 미쳤다! ‘307억’ 노시환이 벌써 3위라니…‘308억’ 구자욱도 20... (osen.co.kr) http://www.osen.co.kr/article/G1112926632
 - 이탈리아 삼키는 무패행진 라치오 (kmib.co.kr) https://www.kmib.co.kr/article/20261223502015
 - [패트롤] 인천시 계양구-남동구-부평구-연수구 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261224024167634
 - 구자욱 넘은 김주원 (kmib.co.kr) https://www.kmib.co.kr/article/20261223502017
@@ -65,12 +74,3 @@
 - [IS 포커스] 3주 만에 역대 최고 계약 재경신...선수 몸값 '뉴노멀' 도래 (isplus.com) https://isplus.com/article/view/isp202612230070
 - "몸값 정상화" vs "FA 자격도 못 얻는다" 연봉 삭감에 갈라진 배구계 (osen.co.kr) http://www.osen.co.kr/article/G1112926534
 - '이용규 이후 최악' 한화 잔혹사, '절반의 탈출'로는 만족 못 했나…'검... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553808078
-- '눈물 펑펑' 전격 은퇴! 김연아 이후 최초…'15세 평창 金' 러시아 피겨 ... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553810890
-- '감독 퇴장 7회, 시즌 97패' 이정후 의 샌프란시스코, 팬 불만 지수 4위…... (osen.co.kr) http://www.osen.co.kr/article/G1112926488
-- [오피셜] 한국 축구 역대급 빅매치 성사되나...아르헨티나, 2027년 아시아... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102712
-- 르브론, 필라델피아 아닌 마이애미 갔어야? 끝없는 부진에 결과론적인 ... () https://m.sports.naver.com/basketball/article/065/0000306722
-- MLB 직장폐쇄 반사이익? '히어로즈 어셈블' 기대 UP (isplus.com) https://isplus.com/article/view/isp202612230059
-- 동북아 3개국 지속가능 올림픽 레거시 협력 공감대 (kado.net) https://www.kado.net/news/articleView.html?idxno=2093625
-- 풀세트 진땀승으로 1위...석진욱 "비예나 못 막았고, 방강호 잘했다. 그... (sportschosun.com) https://www.sportschosun.com/volleyball/2026-12-23/202612230100138810010355
-- [공식발표] '대충격' A매치 50 경기 前 국가대표, 축구 역사상 최악의 범... (sportschosun.com) https://www.sportschosun.com/football/2026-12-23/202612230100139120010374
-- 원태인 영입 실패→김주원 다년계약? 순서가 달랐다 "10월부터 협의, 오... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026445

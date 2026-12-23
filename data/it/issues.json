@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-24T04:10:53.749347+09:00",
+ "updated": "2026-12-24T05:08:43.953281+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 36,
+   "count": 37,
    "items": [
+    {
+     "title": "AI로 해킹 빨라지는데…韓, 보안 패치 기한·책임 명문화 시급",
+     "link": "https://www.etnews.com/20261223000326",
+     "t": "2026-12-24T05:02:00+09:00",
+     "by": "etnews.com"
+    },
     {
      "title": "한전 \"11월 해킹 에 비공개 군사 정보 6건 유출 \"",
      "link": "https://biz.sbs.co.kr/article_hub/20000354749?division=NAVER",
@@ -28,12 +34,6 @@
      "link": "https://news.jtbc.co.kr/article/NB12334565?influxDiv=NAVER",
      "t": "2026-12-23T23:14:00+09:00",
      "by": "jtbc.co.kr"
-    },
-    {
-     "title": "한전 해킹 , 軍 비공개 자료까지 털렸다… 한 달 만에 사과",
-     "link": "https://biz.chosun.com/industry/company/2026/12/23/T6FTBSHWHNEAJBLIYHEOF2EWSU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-23T22:56:00+09:00",
-     "by": "biz.chosun.com"
     }
    ]
   },
@@ -111,8 +111,20 @@
   },
   {
    "name": "반도체",
-   "count": 22,
+   "count": 21,
    "items": [
+    {
+     "title": "[사설]1등 반도체 , 부품은 1년 대기…소부장 자립 갈 길 멀다",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01577686645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-24T05:02:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "반도체 담보로 1000조 빌린다…美테크기업 빚, 한국 덮치나 [팩플]",
+     "link": "https://www.joongang.co.kr/article/25490425",
+     "t": "2026-12-24T05:00:00+09:00",
+     "by": "joongang.co.kr"
+    },
     {
      "title": "인텔, AI 반도체 연간 100만 개 생산 추진…엔비디아 독주에 도전장",
      "link": "https://www.jemin.com/news/articleView.html?idxno=854707",
@@ -130,25 +142,19 @@
      "link": "https://www.chosun.com/economy/tech_it/2026/12/24/D4BLU7GYOJBGNO3I7I5CVU2O2Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "t": "2026-12-24T00:32:00+09:00",
      "by": "chosun.com"
-    },
-    {
-     "title": "미중 반도체 패권전쟁, 다시 격랑 속으로...트럼프는 진퇴양난",
-     "link": "https://www.dongponews.net/news/articleView.html?idxno=62493",
-     "t": "2026-12-23T20:44:00+09:00",
-     "by": "dongponews.net"
-    },
-    {
-     "title": "\" 반도체 ·데이터센터로 원자력 중요성 증대…국민 공론화 과정에도 반영...",
-     "link": "http://www.e-platform.net/news/articleView.html?idxno=108195",
-     "t": "2026-12-23T19:32:00+09:00",
-     "by": "e-platform.net"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 17,
+   "count": 14,
    "items": [
+    {
+     "title": "AI로 해킹 빨라지는데…韓, 보안 패치 기한·책임 명문화 시급",
+     "link": "https://www.etnews.com/20261223000326",
+     "t": "2026-12-24T05:02:00+09:00",
+     "by": "etnews.com"
+    },
     {
      "title": "연말 금융사기 주의…가족과 함께 보안 점검하세요",
      "link": "https://www.radiokorea.com/news/article.php?uid=513564",
@@ -172,12 +178,6 @@
      "link": "https://www.tokenpost.kr/news/cryptocurrency/459526",
      "t": "2026-12-23T21:18:00+09:00",
      "by": "tokenpost.kr"
-    },
-    {
-     "title": "빗썸, 해킹 보안 사고 8일 만에 ‘DGAI’ 상장 뒷말…심사기준 어땠나",
-     "link": "https://www.mydaily.co.kr/page/view/2026122320212242334",
-     "t": "2026-12-23T20:24:00+09:00",
-     "by": "mydaily.co.kr"
     }
    ]
   },

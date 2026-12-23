@@ -1,7 +1,132 @@
 {
  "date": "2026-12-24",
- "updated": "2026-12-24T04:10:53.749347+09:00",
+ "updated": "2026-12-24T05:08:43.953281+09:00",
  "articles": [
+  {
+   "title": "‘전고체 배터리’ 한중일 경쟁 격화",
+   "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/24/20261224030003?wlog_tag3=naver",
+   "t": "2026-12-24T05:05:00+09:00",
+   "by": "seoul.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG이노텍, 12g 초경량 ‘우주 눈’으로 지구 찍었다",
+   "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/24/20261224029004?wlog_tag3=naver",
+   "t": "2026-12-24T05:05:00+09:00",
+   "by": "seoul.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "베트남으로 뻗은 “사악한 단가 전쟁”…공급망 ‘동반 파산’",
+   "link": "https://www.hani.co.kr/arti/society/society_general/1293455.html",
+   "t": "2026-12-24T05:02:00+09:00",
+   "by": "hani.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "가족과 함께 조기 이주하면 이사비·수당 최대 2510만원 준다",
+   "link": "https://www.seoul.co.kr/news/economy/2026/12/24/20261224009002?wlog_tag3=naver",
+   "t": "2026-12-24T05:02:00+09:00",
+   "by": "seoul.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[2026결산-④자동차] 현대차 ·기아, 수출 지형 '바꿨다'…친환경차 비중...",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098313",
+   "t": "2026-12-24T05:00:00+09:00",
+   "by": "shinailbo.co.kr",
+   "tags": [
+    "현대",
+    "기아",
+    "KGM·르노·GM",
+    "전기차",
+    "업계 이슈",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[긴급진단] 제2차 공공기관 지방이전 174곳 확정, 한국은행 이전비 최소...",
+   "link": "https://www.newswhoplus.com/news/articleView.html?idxno=77941",
+   "t": "2026-12-24T05:00:00+09:00",
+   "by": "newswhoplus.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[오늘의 주요일정]제주(12월24일 목요일)",
+   "link": "https://www.newsis.com/view/NISX20261223_0003921708",
+   "t": "2026-12-24T05:00:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "테슬라, 자율주행 사업 확장에 주목…사이버캡 상용화 기대감 부각",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=854718",
+   "t": "2026-12-24T04:58:00+09:00",
+   "by": "jemin.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "유럽 장벽 높아지나…한국차 공급망 재편 압박",
+   "link": "https://www.nocutnews.co.kr/news/6626481?utm_source=naver&utm_medium=article&utm_campaign=20261224045010",
+   "t": "2026-12-24T04:51:00+09:00",
+   "by": "nocutnews.co.kr",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "광통신 27년 집념… 광센서-데이터센터로 제2 도약",
+   "link": "https://www.donga.com/news/Economy/article/all/20261223/135249388/2",
+   "t": "2026-12-24T04:33:00+09:00",
+   "by": "donga.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
   {
    "title": "中 지리 캐나다 상륙… 기아 EV3가 세운 가격 장벽",
    "link": "https://www.g-enews.com/view.php?ud=2026122317545246429a1f309431_1",
@@ -9,8 +134,8 @@
    "by": "g-enews.com",
    "tags": [
     "기아",
-    "전기차",
-    "업계 이슈"
+    "업계 이슈",
+    "전기차"
    ],
    "cars": [
     "EV3"
@@ -60,11 +185,11 @@
    "t": "2026-12-24T03:25:00+09:00",
    "by": "mt.co.kr",
    "tags": [
-    "신차",
-    "현대",
     "기아",
+    "신차",
     "전기차",
-    "판매·순위"
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],

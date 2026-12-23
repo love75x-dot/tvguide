@@ -1,12 +1,12 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-24 04:10 (한국 시간)
+갱신: 2026-12-24 05:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **이강인** (축구, 기사 59건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
-- **K리그** (축구, 기사 49건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **이강인** (축구, 기사 61건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
+- **K리그** (축구, 기사 50건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **손흥민** (축구, 기사 44건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **김민재** (축구, 기사 29건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
+- **김민재** (축구, 기사 30건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **이정현** (농구, 기사 22건) · 많이 다룬 방향: 대표팀, 경기 결과
-- **KBO** (야구, 기사 20건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과
+- **KBO** (야구, 기사 21건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과
 - **강소휘** (배구, 기사 17건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **구자욱** (야구, 기사 13건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **V리그** (배구, 기사 12건) · 많이 다룬 방향: 경기 결과, 대표팀
@@ -34,16 +34,31 @@
    - 한국전력, 쇼 26점·방강호 17점 폭발... 우리카드 3-2 격파하고 선두 탈... https://www.stnsports.co.kr/news/articleView.html?idxno=326946
    - [AI상보] '쇼 26점' 한국전력, 우리카드와 풀세트 접전 승리...선두 탈환 https://www.newspim.com/news/view/20261223001350
    - "우리카드 제일 무섭다"…'승장' 석진욱 감독의 솔직한 평가 https://sports.hankooki.com/news/articleView.html?idxno=6945818
-5. **선두** (언론사 17곳)
-   - 한국전력, 쇼 26점·방강호 17점 폭발... 우리카드 3-2 격파하고 선두 탈... https://www.stnsports.co.kr/news/articleView.html?idxno=326946
-   - 이탈리아 3회 연속 월드컵 탈락 후 쫓겨났는데...16 경기 무패 선두→우... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102711
-   - [AI상보] '쇼 26점' 한국전력, 우리카드와 풀세트 접전 승리...선두 탈환 https://www.newspim.com/news/view/20261223001350
-6. **현대건설** (언론사 14곳)
+5. **현대건설** (언론사 14곳)
    - '결국' 메가 교체한다, 현대건설 "다음주 새 AQ 발표 예상"... OP-OH 아닌 ... https://www.starnewskorea.com/sports/2026/12/24/2026122318244232896
    - '조던 30점' 현대건설, IBK기업은행 3-1 제압…2연패 탈출·4위 도약 https://www.jemin.com/news/articleView.html?idxno=854674
    - 현대건설, 기업은행에 시즌 첫 승…정지윤·조던 "팀으로서 이겨낸 승리... http://www.stoo.com/article.php?aid=110512350303
+6. **선두** (언론사 16곳)
+   - 한국전력, 쇼 26점·방강호 17점 폭발... 우리카드 3-2 격파하고 선두 탈... https://www.stnsports.co.kr/news/articleView.html?idxno=326946
+   - 이탈리아 3회 연속 월드컵 탈락 후 쫓겨났는데...16 경기 무패 선두→우... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102711
+   - [AI상보] '쇼 26점' 한국전력, 우리카드와 풀세트 접전 승리...선두 탈환 https://www.newspim.com/news/view/20261223001350
 
 ## 최근 24시간 스포츠 소식
+- '축구천재 야말과 어깨를 나란히' 스노보드 최가온, 세계적인 스포츠 천... (osen.co.kr) http://www.osen.co.kr/article/G1112926950
+- 전북·포항 이어 울산까지… K리그 외국인 감독 전성시대 (seoul.co.kr) https://www.seoul.co.kr/news/sport/soccer/2026/12/24/20261224034002?wlog_tag3=naver
+- 1조 6000억원 가치·시청자 42만명… 필드 골프 넘보는 ‘스크린’ [권훈... (seoul.co.kr) https://www.seoul.co.kr/news/plan/kh-golf/2026/12/24/20261224035001?wlog_tag3=naver
+- [단독] 유승민 체육회장 추가 고발돼…중수청, 경찰 이첩 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6626441?utm_source=naver&utm_medium=article&utm_campaign=20261224050010
+- 이럴 수가! '韓 16호 프리미어리거' 탄생 또 불발 위기... 김민재 , 맨유·... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1748174
+- 삼겹살 먹는 ‘러시아인 홀란’…한국 축구, 순혈주의 깼다 (joongang.co.kr) https://www.joongang.co.kr/article/25490424
+- 307억→308억→310억→다음은 누구?…모기업들의 자존심 건 '쩐의 전쟁'... (maniareport.com) https://www.maniareport.com/view.php?ud=2026122404305466291b55a0d56_19
+- 'ML 2라운드 출신' 대만계 한화 입성, 日 언론 부러웠나? "韓 건너오는 ... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026477
+- 한준호, 본인 사건 직무회피 신청… 보고받거나 지시 못해 (donga.com) https://www.donga.com/news/Society/article/all/20261224/135258879/2
+- 이강인 프로 데뷔 클럽, 아틀레티코에 임대 제안했지만 거절당했다…'코... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122322330761270
+- 매번 축하 건네다 이번엔 축하 받다 (donga.com) https://www.donga.com/news/Sports/article/all/20261224/135258554/2
+- 작은 마을에서 세계 무대로… 축구가 열어 준 ‘꿈의 길’ (donga.com) https://www.donga.com/news/Society/article/all/20261223/135249343/2
+- "비주얼이 너무 좋은 것 아니냐" 日 열도 사로잡은 20세 미녀 배구 스타... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026497
+- 시메오네 감독 재계약 불발? 이강인 과 충격 결별 현실화…지휘봉 잡은 ... (sportschosun.com) https://www.sportschosun.com/football/2026-12-23/202612240100138280010328
+- 빅리거 152명 자리 깔아준 중남미 vs '0명' 한국 야구…KBO, 이 '남는 장... (maniareport.com) https://www.maniareport.com/view.php?ud=20261224041722566891b55a0d56_19
 - '결국' 메가 교체한다, 현대건설 "다음주 새 AQ 발표 예상"... OP-OH 아닌 ... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/24/2026122318244232896
 - "1월 더욱 큰 역할 맡을 것" 이강인 西 혹평 뒤집을 절호의 기회! '그리... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1748118
 - [오피셜] 깜짝 공식발표!…"한국 107억 내놔" 또 그럴까→'메시 없는' 아... (xportsnews.com) https://www.xportsnews.com/article/2231636
@@ -59,18 +74,3 @@
 - 손흥민 이을 '韓 축구 에이스' 오현규, 토트넘 이적→PL 무대 입성 끝내... (goal.com) https://www.goal.com/kr/뉴스/a/blt414532c56c32c8da
 - "한국 축구 거칠어", "일본의 먹잇감일 뿐"…日 축구팬들 강력 도발 왜?... (xportsnews.com) https://www.xportsnews.com/article/2231640
 - 한국에 금메달 내준 日 특급 신성 날벼락..."키 작은 건 부정 못 해" 172... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102716
-- 김민재 초대박! 맨유-아스널-토트넘 등 유럽 9개 구단 러브콜 쏟아졌다... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026492
-- "초대박!" ' 이강인 스승' 아틀레티코 마드리드 지휘 15주년…'스페인 축... (sportschosun.com) https://www.sportschosun.com/football/2026-12-24/202612240100139220010378
-- 추격포에 동점포까지… ‘최준용 12점’ 나가사키, EASL 6강 안착 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261224500532
-- 김도연, 발목·어깨 부상으로 '스피드퀸' 하차 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16308158
-- [오피셜] 전격 은퇴 '공식발표' '195cm·137kg' 엄청난 뱃살→그런데 세... (xportsnews.com) https://www.xportsnews.com/article/2231500
-- " 김민재 중요한 순간 더 신뢰받는 선수"...'獨 매체도 인정했다' KIM 바이... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122314064854048
-- “ 김하성 성적이 충분하지 않을 경우 DET는 대안을 찾을 겁니다” 풀타... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122401114870505
-- ' 이강인 날벼락' 합류 반년만 대변혁! 아틀레티코 '물갈이 시작'…르 노... (sportschosun.com) https://www.sportschosun.com/football/2026-12-23/202612240100138290010329
-- 손흥민 얼마나 대단했는지 이제 알겠나…'15경기 2골' 공격수 감싼 토트... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102714
-- '무조건 계약 파기' KIA, 500억설 대응할 생각 있을까…'미친 시장가' 슈... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-23/202612240100138790010354
-- 대한민국 유스 미래가 밝다! 울산 HD U-18, '2026 J 리그 인터내셔널 유스... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102721
-- 한국전력, 쇼 26점·방강호 17점 폭발... 우리카드 3-2 격파하고 선두 탈... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326946
-- [오피셜] "내년엔 반드시 PO 진출하겠습니다" 충북청주FC, 측면 공격수 ... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102719
-- "다른 팀 갈 생각 전혀 없었다" 310억 잭팟 계약 김주원, NC 향한 진심 "... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/24/2026122320114950925
-- [오피셜] "가장 빛나는 전성기 함께하고 파" 대구FC, 승격 주역 부주장 ... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102718

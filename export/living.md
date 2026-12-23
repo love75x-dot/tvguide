@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-24 04:10 (한국 시간)
+갱신: 2026-12-24 05:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **전기요금** (생활비·절약, 기사 234건) · 많이 다룬 방향: 절약, 주의
-- **김장** (계절 살림, 기사 145건) · 많이 다룬 방향: 절약
-- **난방** (계절 살림, 기사 111건) · 많이 다룬 방향: 절약, 주의
+- **전기요금** (생활비·절약, 기사 235건) · 많이 다룬 방향: 절약, 주의
+- **김장** (계절 살림, 기사 143건) · 많이 다룬 방향: 절약
+- **난방** (계절 살림, 기사 112건) · 많이 다룬 방향: 절약, 주의
 - **관리비** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 16건) · 많이 다룬 방향: 주의, 추천
 - **인테리어** (인테리어·가구, 기사 12건) · 많이 다룬 방향: 추천
@@ -33,6 +33,9 @@
 - 할인행사: 블프, 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 대한노인회 대전 서구지회, 한밭새마을금고서 32개 경로당에 난방 비 160... (100ssd.co.kr) https://www.100ssd.co.kr/news/articleView.html?idxno=215571
+- 써모스, 크리스마스 홈파티 ‘프라이팬’…"크고 작게, 메뉴따라" (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261208500393
+- 전기요금 새해에도 동결... 연료비 12.9원 인상 요인 반영 안 된 이유는... (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1200679
 - 인천시, 무의도 '분산에너지 특화지역' 지정 및 서해·검단구 상생 협약 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733256
 - [위키꿀팁] 남은 '밥' 냉동 소분 방법과 냉장 보관 하루 기준, 데우는 법 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185923
 - 농어업 가공·수산시설로 전기요금 지원 확대 제안…중간요금제도 논의 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=73073
@@ -50,6 +53,3 @@
 - 논산시, ' 전기요금 새는 구멍' 찾아 6억3000만원 아낀다 (bzeronews.com) https://www.bzeronews.com/news/articleView.html?idxno=827171
 - 정부 에너지 자립 주택마을에 인천 무의도 선정 (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1340124
 - 유품 정리 하다 나온 25년 전 포켓몬 카드…상자 하나에 7500만원 ‘대박... (segye.com) https://www.segye.com/newsView/20261223510808?OutUrl=naver
-- 두루마리 휴지 제발 손으로 뜯지 마세요…평생 써먹을 기막힌 방법이 있... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185860
-- 분산에너지 특화지역 4곳 지정‥" 전기 직거래" (jejumbc.com) https://jejumbc.com/NewsArticle/880672
-- 두루마리 휴지 봉지에 ’이 글자’ 제발 찾아보세요…살림이 훨 쉬워졌... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185860

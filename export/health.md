@@ -1,23 +1,27 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-24 04:10 (한국 시간)
+갱신: 2026-12-24 05:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 50건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능, 부작용
 - **독감** (질환·증상, 기사 41건) · 많이 다룬 방향: 에 좋은, 부작용
 - **폐암** (질환·증상, 기사 23건)
 - **유산균** (영양제, 기사 16건) · 많이 다룬 방향: 먹는 법
 - **다이어트** (운동·생활, 기사 15건) · 많이 다룬 방향: 먹는 법, 부작용
+- **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 에 좋은, 부작용
 - **당뇨** (질환·증상, 기사 14건)
-- **혈압** (질환·증상, 기사 14건) · 많이 다룬 방향: 에 좋은, 부작용
 - **고혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용
+- **감기** (질환·증상, 기사 10건) · 많이 다룬 방향: 효능
 - **골다공증** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용, 에 좋은
 - **김치** (식품·제철, 기사 10건)
 - **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법, 부작용
 - **비염** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **감기** (질환·증상, 기사 9건) · 많이 다룬 방향: 효능
 - **염증** (질환·증상, 기사 8건) · 많이 다룬 방향: 먹는 법
 - **프로바이오틱스** (영양제, 기사 7건)
 
 ## 최근 24시간 건강 소식
+- 3제 요법에도 안 잡히는 혈압…신약 박스펜디 구원투수 될까 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172697&ref=naverpc
+- 토마토 말고도… ‘중장년 남성’ 건강 지키는 의외의 식품 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301946.html
+- 겨울이면 괴롭히는 코·목 불청객…감기 증상 과 대처법은? (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81366
+- 이응우 계룡시장, 23년 숙원 풀었다… 한국국방연구원 품고 '국방수도 ... (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=151086
 - “매일 먹다간 심장 망가진다”… 당장 끊어야 하는 ‘의외의 음식’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302570.html
 - “밤에 먹으면 최악”… 15kg 감량한 김소영이 ‘꾹 참은 음식’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302710.html
 - 내일부터 마약류 처방 전 ‘DUR 확인’ 의무화…수면내시경·미용성형도... (medigatenews.com) https://www.medigatenews.com/news/2021874299
@@ -44,7 +48,3 @@
 - 요로결석 치료, 모세 레이저·흡입형 내시경으로 정밀도 높인다 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261223519839
 - 자궁근종 줄여준다는 식품 …임신 준비 중이라면 '더' 주의하세요 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103077
 - [12월 23일 병원계 이모저모①]국립암센터, 강원대, 대구동산, 보라매병... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979164
-- [리포트] 기존 혁신도시 공공기관 연계 효과 고려 (chmbc.co.kr) https://chmbc.co.kr/article/14200949
-- 하나증권, 미취업 청년 130명 건강검진 지원 (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=325891
-- 대웅제약, 당뇨병 치료 심포지엄서 GLP-1·디지털 헬스케어 논의 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612232030333734204ead0791_12
-- 스키즈 필릭스, A형 독감 진단…'고막남친' 녹화 불참 (newsis.com) https://www.newsis.com/view/NISX20261223_0003922014

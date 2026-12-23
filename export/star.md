@@ -1,7 +1,7 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-24 04:10 (한국 시간)
+갱신: 2026-12-24 05:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- '최초 공개' 심형탁♥사야 "쌍둥이 임신"···하루 동생 생겼다('슈돌... (기사 3건) https://news.nate.com/view/20261223n36347
+- '최초 공개' 심형탁♥사야 "쌍둥이 임신"···하루 동생 생겼다('슈돌... (기사 4건) https://news.nate.com/view/20261223n36347
 - '7년 열애' 정유미, ♥강타와 커플링 끼고 플리마켓 알바 "나 잘하냐?"... (기사 1건) https://news.nate.com/view/20261223n37419
 - [포토] 오나라 '어딘가 달라진 외모' (기사 4건) https://news.nate.com/view/20261223n33084
 - 수지, 송혜교에 먼저 다가가고 제니에겐 러브콜 받았다…황금 인맥 ... (기사 5건) https://news.nate.com/view/20261223n37769
@@ -23,6 +23,7 @@
 - 김희선, 무릎 덮은 담요마저 200만원대 명품…데뷔 초부터 톱스타는 다르네 (기사 1건) https://news.nate.com/view/20261223n30265
 
 ## 최근 연예 기사
+- 연예계 자녀들의 특권: '그들은 유명해지기 위해 줄을 설 필요가 없다' (Vietnam.vn) https://news.google.com/rss/articles/CBMimgFBVV95cUxQc0RVVzhnNWpHSG4yaUZLMmFHRS1VVmdzaFJ3TU5CRmtNSkVwT1hldzR3OTRObFdMOWVZXzg5cE9ScUR1UEpGVHdyVUZrWndiZTBMTDhFem92S1NNSlNMZ3VBT1c1YTlQRC1JNmo1bUoybVZpampTaGl1OXY0RUlBdUllLWZZV3hTSU9CQ2ZqZFQxMEtLT0dQMUVR?oc=5
 - 채시라, 한국 드라마 여정 돌아보더니 환한 미소 담은 근황 [MHN:피드] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZSDBDMFl3MnVfY0VsQVpLa2hudHJQaVA1YjUxbGNaWkVaNVVZMUNEU1VFeFFZUEZlTVdvSGhhQUJieEpJcUVzcVZJWFYwcDhybGxmcGNIamNHQ042cjBQR3k3WQ?oc=5
 - 허경환, 비연예인과 결혼·임신 발표…예비 신부? (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFB1TnhPUW9JUFZpNzA5VF9xSFRwRE1nSW9ZcV9fMkhOWWlQY0s1U3ZadUc1WTc5dFU1Y042eWFZMGVicXZnVHRjeUJZZkE4U0wwcGdmYTdaak9zMWxUTks5cXlKX1E1eHNCTFlRYXNEdlVmdw?oc=5
 - 소이현 인교진 열애, 과거 ‘해피엔딩’서는 임신까지! (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9STkppd0ZJcFlxZjc4X0tWbXFtWGhuWWh3UmE3Nm10ckx5SXRZRmg5bnZpVjlMdTYtYi0zWnNYUkRZSmhvc0ZhdGNjcDVITURuS29ZWg?oc=5
@@ -39,17 +40,16 @@
 - “하루 동생이 한 명이 아니었다”…심형탁·사야, 다섯 식구 된다 (뉴스와) https://news.google.com/rss/articles/CBMikAFBVV95cUxPQktJYzJQS3JuT0lwWTI5X3RkUEZNVjBIQS04UVJrTjk2TXpVYXJPRTBnczlqTW5La0Ria2htZ25xNVNVdkk4cllXTWxZcXdSYTVrN1hGUFdBbFJsOU9mVThYOWpyOGdfRTZiWV9iZ3V0dWV6eTdwV0lxR3lHUjgwWm1wYUFINy0wTXJHUmZ1a0Q?oc=5
 - 최홍만, 쌈디 위해 '인간 샌드백' 자처…펀치에도 "시원해" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE16ZnVpYkg3RzhlVkFuYXZkeUNhZk04dnBMLW41N3lXYURqQjJ6X3ZpNGJxRklQTEhVLW1ZSjdwUlZWZFhNMXNyNTJmQlhQQnFtVWszNkl4YWFNRThfZFZwaDZnSUE0Zw?oc=5
 - 군 복무 중에도 이어온 사랑… 김우석·강나언, 2년 만에 결별 (금강일보) https://news.google.com/rss/articles/CBMiakFVX3lxTFBDR09BU2g4WkN2OXlCZUUxQjdpXzFrcGZHZDRpODRHSVZHRTQ3SDZmcDJRbWFJRnhoYmk2eWI5OWI1R1VMRWVTOTFPb19HVTVhOFY4V0RReDFhSVRQZEt1WFl5Rmw3U3Y4Z0E?oc=5
+- '스피드퀸' 화성시청에 전 경기 패배…안현수, 김찬서에 "정신이 없어" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRcVpwekREVW1UODZPcFBDMFFIUVVDVWg4aU9ITUkyb3lVWDhEaDV3RmRhUkt6M29ldGMwbU9adWxqdW4xTFVEUVRFTE1ZbXhBSkxJSGZ0em84T3RscHpLbTNITUh2QQ?oc=5
 - 소지섭·최대훈·손나은·서수민, `최고 시청률 23.1%` 김부장 주역들이 한 자리에 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HS1BGeDZFUlFJUjFXbEFNLXkxaEZaeDdmdjg0OTRtQ0xZWWJXUTFldURtX01xWm9VLVpDYmZXMGwxbjVzNVlBRWtyRU0xV214RXdHSDdROGtVWEVmc09BV2hNay1ldw?oc=5
-- “송혜교·블핑 제니까지”…수지, 연예계 마당발 인맥 (유퀴즈) [종합] (티브이데일리) https://news.google.com/rss/articles/CBMia0FVX3lxTE5Ic3ZWS1FxOGUxc1lPUkdJWFlURDB6U2lVVU9LUVZrRFU2ck5JbGFEazdlVGxZdnBVeXR2TFRlekh0RlZVT2Q5bWJHTTZ0bC1NM1RfZ3dpVERDQjBHYWpQUGsxdXJQQ2s0NzRj?oc=5
+- “송혜교·블핑 제니까지”…수지, 연예계 마당발 인맥 (유퀴즈) [종합] (티브이데일리) https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZcnRwWjctUmg4eFJJQVhkYk5PN3NnZ1lqazFPd0RCSVJjTnVxcm1pS3dBZGFjTVFhMlJOV3RhNlZHVEN2TEpWV283XzZlOWsxM0lNcDdtbmFTeDFzT05nQS1VSU1nOHU0Unpv?oc=5
 - ‘100일의 거짓말’ 美 타임이 뽑았다…올해 최고의 K드라마 1위, 이유 있었다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fckRIQ2xNc0p1ZEZvZTlxVzlvWkxZNjl2azRzQjFtWEVlNU1uMFYwWDhLZWl2RDk2aE9hamwzVUxnNy1ZSWxGWkd5ektFbGk5SmVMdzN3?oc=5
+- '슈돌' 심형탁, 쌍둥이 부모 된다 "임신 5개월 지나" (서플 뉴스) https://news.google.com/rss/articles/CBMiXEFVX3lxTE40RGd5cmRJVWdNTDBPX2FlUjZSXzRrbGk3RV9FZnJ4cUMtTGJqNFAzU082dDlVQkVvcVI3WE9aMDBaemV6WXRCZ2hDbkxRZmpMblpwTlZpamFXdkJB?oc=5
 - 와썹 나다, 비연예인과 깜짝 결혼 발표 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5nYTVVVVRvOERPUHYzcllJWmhTYV9BZDJtQ1ZRRkM2SzI4ZkN5clpDWTU4OXEyX09mNDF3OWNRbGJtVjQ0OUtURGw4anhwNmQ5Mm1rR3dGZWRnblJYYlZIMFBVbUFOVkh1c3B6OTRlNDlFUQ?oc=5
 - tvN, '에이판 스타 어워즈' 편성…후보 2026년 방영 드라마 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4Vk9XOGFOMEtTd1ZSV3U2NmNHNkszN3ViLWF3REpjcmRMdHNsdXRGckU1Zk1FbHpNZnV3RkpDbGdsc1VxRVpxLWNaMnZOMHhXaFcyOGhR?oc=5
 - 뮤직뱅크는 방송이 없어도 순위가 발표돼요! 연말에는 컴백하는 아이돌이 없기 때문에 음원 성적이 좋은 | SpinSpin 리퀘박스 (Howl.link) https://news.google.com/rss/articles/CBMiO0FVX3lxTFBpRzlhZHNkdG9iX1pJYXF3cDJQenNRS1kyRm1zaWttN1VjRGZZSDlJYkUzMlZaaGpwdHhj?oc=5
+- [단독] 기안84, ‘나혼산’ 전 PD와 세계일주 MBC 新예능 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE56WFh4LUlYbmdSckpCM0tFOEZtQndwSks0ckduSmQ4NUFXUG5mRzIwTnI2ODdVd1c3TXd3aUh4UEZfbFBaUndyc0pNdjdsbkVBX0VIRA?oc=5
 - 조혜련 "여자 연예인 싸움 1위? 노사연…나는 3위" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE95YUlOaFlsbzNuOEFPTUVPVlJzOFQ3ZUJFaEktZFdkaFh4bEJUQ05DSHhiTGQ2ZEJFSElGbGtndUwzZ21ObUR0UUxWSzVsZTduR0JKZmZsZHBXLW9FTm82cw?oc=5
 - [영상] 전소영, '심쿵 유발 손키스'(APAN 스타 어워즈) (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE55RV9rY0xWaG9SRE5fZDBUNEVCMlYyMjEtVVBEbFlRcVh6eEQ4NkxacV9OUms4bHNPTFJSdG1LRjI3QUVKLVNVWmpzZXZOaGdWX1A3RGgzOGdSd1FFd2dpYV9ycjhUcnlwUU1qM1BqRVE1d3R0?oc=5
 - [영상] 클라라, 시상식 참석 근황 '한 마리 백조같은 우아한 포즈'(APAN 스타 어워즈) (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5oQjRyUk1NTGR2VTE2VXpTRXBsR1FkTVcyMl84S2kxTUV3cWtUQjRMM1B4dXppYjlIb0cxRmJjRUNKLWFrZUVyZ1NFeG43ZkMwdVZCcnotMm1UMTJUXy1QQjRiTkVscmhVc09pc2RlTkVWSG05?oc=5
 - 황윤성, 트로트 경연 넘어 댄스·예능 무대까지 (제주교통복지신문) https://news.google.com/rss/articles/CBMiYEFVX3lxTE05YmVwZHVjQXFIdU5YTWJsTVRPeW0wZkVFV0NRRk55S3VIQVVacTRaTU1LeHZac0daT0haUjE2a1RWYV9wb2F4NHIybklBenJtd001LXcwdDB0U3F5Vjc3MQ?oc=5
-- '유퀴즈' 수지, '국민 첫사랑' 수식어에 애정…"시간이 흐를수록 좋아" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aTUhGS0xfNUxtZmlTWkNHZVNmSmhNYWZaR3ZKb2RiMkZlZml3Ukg0OTVSUk9XMFFmRHpORnZyOWlfWFoySWNDY2EwRXNkYXlFWTRBZDZQNGM4NFFZaGdnbWl4a0JCZw?oc=5
-- [영상] 박시우, 김윤식과 커플상 후보 노미네이트 '비주얼은 대상급'(APAN 스타 어워즈) (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5RZGl6eU53cTJxalB0Y3dOcjZQczFHd2dPYTJPRmU1WFFMcnhqQmQ2eDItVFRRVVNnYkJvakh1QlRzNmpCcTRGa3AwRW9ENU40TmFoSE04dWZaWUxwLXhBN2JVTmwzTHMwY1lHRlQ0eXBJT2RR?oc=5
-- 유이, 공개 열애 2번 한 시기…"우울함에 결혼 급해, 조건 따져" (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE80VjhkWVZjaU5fYWpHUXR2NXJMN09PUURWVGJzcUp1clMteEx1SXJsb29UUGVtUVU0TnZtcTQtOGIwTEZCWE00VEYwcVdRRFVZalFKTnZFU21TemJDdm40QUhjWHc2Z1Q5Z1czZ3ZzbFJRMGfSAXhBVV95cUxNa0RlUFZDOU5FTk5mei10WnRpcVdWTm84MjhJVlV5eFhlQ2E1UDdQWEk0S1hoMlBMUEpEUWxudEg5YXlXVjBGRV9iYVVTZFJhcnJ4M01sczF4VWhpZlQwaFlCZUNtZUp2WGlYNkVkV2NVQVNHVGFyMFc?oc=5
-- 새해가 기다려지는 이유! 2027 디즈니 플러스 드라마 라인업 공개 (Marie Claire Korea) https://news.google.com/rss/articles/CBMic0FVX3lxTE5FcmlwMzlPbXo4b0p1NVM1NGRWeG5icDMtcHBDdWcwU0NtVDYySXdlODNnTXQ2ajFkYkRMU2lzUDdpYUJrT3ZQMF9hVVByRC1oZ1Z1eU9lYjJMdlZTbVRHa3FLT0pqOE5hdzhQel9aUmxLVlU?oc=5

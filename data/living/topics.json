@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-23T20:08:43.641013+09:00",
+ "updated": "2026-12-23T21:08:40.956306+09:00",
  "topics": [
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 231,
+   "count": 232,
    "angles": [
     "절약",
     "주의"
    ],
    "items": [
+    {
+     "title": "논산시, ' 전기요금 새는 구멍' 찾아 6억3000만원 아낀다",
+     "link": "https://www.bzeronews.com/news/articleView.html?idxno=827171",
+     "t": "2026-12-23T21:06:00+09:00",
+     "by": "bzeronews.com"
+    },
     {
      "title": "무의도 전기요금 저렴해진다… 정부 ‘분산에너지 특구’ 지정",
      "link": "https://www.kyeongin.com/article/1777497",
@@ -33,23 +39,23 @@
      "link": "https://www.ajunews.com/view/20261223182924737",
      "t": "2026-12-23T18:38:00+09:00",
      "by": "ajunews.com"
-    },
-    {
-     "title": "서왕진 의원, \"산업용 전기요금 인하 재원, 한전·지역 민간 발전사 전...",
-     "link": "http://www.e-platform.net/news/articleView.html?idxno=108194",
-     "t": "2026-12-23T18:32:00+09:00",
-     "by": "e-platform.net"
     }
    ]
   },
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 141,
+   "count": 142,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "'한무영♥' 김강우, 150포기 처갓집 김장 하는 사위..뿌듯한 장모 \"나보다...",
+     "link": "http://www.osen.co.kr/article/G1112926730",
+     "t": "2026-12-23T20:32:00+09:00",
+     "by": "osen.co.kr"
+    },
     {
      "title": "'THE돌봄 봉사단', 5년째 사랑의 김장 나눔... 검단구 취약계층에 온기 ...",
      "link": "https://www.tournews21.com/news/articleView.html?idxno=151067",
@@ -73,19 +79,13 @@
      "link": "http://www.gndomin.com/news/articleView.html?idxno=502474",
      "t": "2026-12-23T18:05:00+09:00",
      "by": "gndomin.com"
-    },
-    {
-     "title": "창녕 영산중 사랑의 김장 김치 30상자 기탁",
-     "link": "http://www.gndomin.com/news/articleView.html?idxno=502284",
-     "t": "2026-12-23T18:05:00+09:00",
-     "by": "gndomin.com"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 115,
+   "count": 114,
    "angles": [
     "절약",
     "주의"
@@ -323,6 +323,44 @@
    ]
   },
   {
+   "name": "정리",
+   "kind": "정리·수납",
+   "count": 7,
+   "angles": [],
+   "items": [
+    {
+     "title": "유품 정리 하다 나온 25년 전 포켓몬 카드…상자 하나에 7500만원 ‘대박...",
+     "link": "https://www.segye.com/newsView/20261223510808?OutUrl=naver",
+     "t": "2026-12-23T21:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "“손님 온다고? 얼른 짐 숨겨”... 한국인 정리 습관 어떻길래",
+     "link": "https://www.chosun.com/economy/2026/12/23/CKEJHXYMQZELPCBJKWNDJSAORE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-23T14:02:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "물건 찾는 데만 하루 40분…한국인 정리 습관 어떻길래",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230071&t=NN",
+     "t": "2026-12-23T12:33:00+09:00",
+     "by": "wowtv.co.kr"
+    },
+    {
+     "title": "손님 온다고? 일단 숨겨!…오븐도 수납장으로 활용 한국인 ‘ 정리 기술...",
+     "link": "https://www.khan.co.kr/article/202612231003001",
+     "t": "2026-12-23T10:03:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "한국자격증협회, 정리 수납전문가 자격증 무료 수강 지원",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69952",
+     "t": "2026-12-21T15:10:00+09:00",
+     "by": "newsroad.co.kr"
+    }
+   ]
+  },
+  {
    "name": "가습기",
    "kind": "계절 살림",
    "count": 6,
@@ -397,44 +435,6 @@
      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142779",
      "t": "2026-12-21T16:04:00+09:00",
      "by": "e-science.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "정리",
-   "kind": "정리·수납",
-   "count": 6,
-   "angles": [],
-   "items": [
-    {
-     "title": "“손님 온다고? 얼른 짐 숨겨”... 한국인 정리 습관 어떻길래",
-     "link": "https://www.chosun.com/economy/2026/12/23/CKEJHXYMQZELPCBJKWNDJSAORE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-23T14:02:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "물건 찾는 데만 하루 40분…한국인 정리 습관 어떻길래",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230071&t=NN",
-     "t": "2026-12-23T12:33:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "손님 온다고? 일단 숨겨!…오븐도 수납장으로 활용 한국인 ‘ 정리 기술...",
-     "link": "https://www.khan.co.kr/article/202612231003001",
-     "t": "2026-12-23T10:03:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "한국자격증협회, 정리 수납전문가 자격증 무료 수강 지원",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69952",
-     "t": "2026-12-21T15:10:00+09:00",
-     "by": "newsroad.co.kr"
-    },
-    {
-     "title": "'120억 펜트하우스' 장윤정, 냉장고 만 5대…\"도서관처럼 정리 \"",
-     "link": "https://www.mt.co.kr/entertainment/2026/12/21/2026122109272590712",
-     "t": "2026-12-21T09:47:00+09:00",
-     "by": "mt.co.kr"
     }
    ]
   },
@@ -817,6 +817,40 @@
    ]
   },
   {
+   "name": "락스",
+   "kind": "청소·세탁",
+   "count": 1,
+   "angles": [
+    "방법",
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "[위키 꿀팁 ] '베이킹소다'를 락스 쓴 자리에 뿌리지 마세요, 섞이면 위험...",
+     "link": "https://www.wikitree.co.kr/articles/1185883",
+     "t": "2026-12-23T20:38:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "베이킹소다",
+   "kind": "청소·세탁",
+   "count": 1,
+   "angles": [
+    "방법",
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "[위키 꿀팁 ] '베이킹소다'를 락스 쓴 자리에 뿌리지 마세요, 섞이면 위험...",
+     "link": "https://www.wikitree.co.kr/articles/1185883",
+     "t": "2026-12-23T20:38:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
    "name": "벽지",
    "kind": "인테리어·가구",
    "count": 1,
@@ -856,34 +890,6 @@
      "title": "새 진청 청바지, 밝은 소파에 이염될까…첫 세탁 전 확인할 점",
      "link": "https://www.vegannews.co.kr/news/article.html?no=427875",
      "t": "2026-12-22T17:24:00+09:00",
-     "by": "vegannews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "신혼집",
-   "kind": "인테리어·가구",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "이유진 신혼집 공개, 혼자 살던 집 그대로 ♥차경은 몸만 들어와 (동상...",
-     "link": "https://www.newsen.com/news_view.php?uid=202612222339421710",
-     "t": "2026-12-22T23:41:00+09:00",
-     "by": "newsen.com"
-    }
-   ]
-  },
-  {
-   "name": "얼룩",
-   "kind": "청소·세탁",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "“코트 깃 파운데이션 얼룩”… 세탁 소에 위치·처리 내역 알리세요",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=428083",
-     "t": "2026-12-23T00:10:00+09:00",
      "by": "vegannews.co.kr"
     }
    ]

@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-23T20:08:43.641013+09:00",
+ "updated": "2026-12-23T21:08:40.956306+09:00",
  "car": [
   {
    "name": "렉스턴 PHEV",
    "count": 58,
    "items": [
+    {
+     "title": "KGM, '렉스턴 PHEV' 첫 공개…연간 8만대 도전 승부수",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9980",
+     "t": "2026-12-23T20:15:00+09:00",
+     "by": "moneystorm.kr"
+    },
     {
      "title": "한 번 충전·주유로 1191㎞ 달린다…KGM, '렉스턴 PHEV' 공개",
      "link": "https://www.thepublic.kr/news/articleView.html?idxno=332995",
@@ -28,19 +34,19 @@
      "link": "https://www.topdaily.kr/articles/113619",
      "t": "2026-12-23T18:55:00+09:00",
      "by": "topdaily.kr"
-    },
-    {
-     "title": "렉스턴 PHEV 4390만원부터 사전계약… 전기 141㎞ 모델은 4710만원",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=192718",
-     "t": "2026-12-23T18:24:00+09:00",
-     "by": "kdfnews.com"
     }
    ]
   },
   {
    "name": "현대차그룹",
-   "count": 26,
+   "count": 27,
    "items": [
+    {
+     "title": "\"아틀라스가 로보택시 배웅\"… 현대차그룹, CES 앞두고 티저 공개",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004069",
+     "t": "2026-12-23T20:28:00+09:00",
+     "by": "it.chosun.com"
+    },
     {
      "title": "현대차그룹, '아틀라스·로보택시' 티저 공개···CES 2027 예고",
      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508148",
@@ -64,48 +70,6 @@
      "link": "https://www.hankyung.com/article/2026122387531",
      "t": "2026-12-23T17:33:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "현대차그룹 개발자 콘퍼런스 '플레오스 27' 참가자 모집, SDV 성과 공유한...",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455217",
-     "t": "2026-12-23T17:30:00+09:00",
-     "by": "businesspost.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "익시 드라이빙",
-   "count": 15,
-   "items": [
-    {
-     "title": "LG유플러스, 차량용 AI '익시 드라이빙' 출시 …KGM 렉스턴 첫 탑재",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143241",
-     "t": "2026-12-23T17:38:00+09:00",
-     "by": "newslock.co.kr"
-    },
-    {
-     "title": "LG유플러스, 차량용 AI '익시 드라이빙' 출시 …KGM 신형 렉스턴에 첫 탑...",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=573031",
-     "t": "2026-12-23T17:00:00+09:00",
-     "by": "joongangenews.com"
-    },
-    {
-     "title": "LG유플러스, 차량용 AI '익시 드라이빙' 출시",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163384",
-     "t": "2026-12-23T16:58:00+09:00",
-     "by": "smartbizn.com"
-    },
-    {
-     "title": "LG유플러스 차량용 AI 에이전트 '익시 드라이빙' 출시 , '렉스턴 PHEV' 첫...",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455204",
-     "t": "2026-12-23T16:54:00+09:00",
-     "by": "businesspost.co.kr"
-    },
-    {
-     "title": "LG U+, 차량용 AI 에이전트 '익시 드라이빙' 출시 …KGM 신형 렉스턴 PHEV ...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=638733",
-     "t": "2026-12-23T16:38:00+09:00",
-     "by": "cbci.co.kr"
     }
    ]
   },
@@ -146,9 +110,51 @@
    ]
   },
   {
+   "name": "익시 드라이빙",
+   "count": 13,
+   "items": [
+    {
+     "title": "LG유플러스, 차량용 AI '익시 드라이빙' 출시 …KGM 렉스턴 첫 탑재",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143241",
+     "t": "2026-12-23T17:38:00+09:00",
+     "by": "newslock.co.kr"
+    },
+    {
+     "title": "LG유플러스, 차량용 AI '익시 드라이빙' 출시 …KGM 신형 렉스턴에 첫 탑...",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=573031",
+     "t": "2026-12-23T17:00:00+09:00",
+     "by": "joongangenews.com"
+    },
+    {
+     "title": "LG유플러스, 차량용 AI '익시 드라이빙' 출시",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163384",
+     "t": "2026-12-23T16:58:00+09:00",
+     "by": "smartbizn.com"
+    },
+    {
+     "title": "LG유플러스 차량용 AI 에이전트 '익시 드라이빙' 출시 , '렉스턴 PHEV' 첫...",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455204",
+     "t": "2026-12-23T16:54:00+09:00",
+     "by": "businesspost.co.kr"
+    },
+    {
+     "title": "LG U+, 차량용 AI 에이전트 '익시 드라이빙' 출시 …KGM 신형 렉스턴 PHEV ...",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=638733",
+     "t": "2026-12-23T16:38:00+09:00",
+     "by": "cbci.co.kr"
+    }
+   ]
+  },
+  {
    "name": "공공기관",
    "count": 17,
    "items": [
+    {
+     "title": "정부, 수도권 공공기관 174곳 지방 이전…내년 하반기 본격 추진",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791582",
+     "t": "2026-12-23T20:54:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "이원택 전북지사 “공공기관 이전 발판, 韓 최고 금융·농생명타운 조성...",
      "link": "https://biz.chosun.com/topics/topics_social/2026/12/23/BUCXGQVIS5CF3LCWITR3HZGKVY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
@@ -172,48 +178,42 @@
      "link": "https://futurechosun.com/?p=170583",
      "t": "2026-12-23T18:28:00+09:00",
      "by": "futurechosun.com"
-    },
-    {
-     "title": "KIST 등 공공기관 19곳 대전행… '과학수도' 위상 굳힌다",
-     "link": "https://www.jbnews.com/news/articleView.html?idxno=1518872",
-     "t": "2026-12-23T18:02:00+09:00",
-     "by": "jbnews.com"
     }
    ]
   },
   {
-   "name": "전기차",
-   "count": 17,
+   "name": "자율주행",
+   "count": 14,
    "items": [
     {
-     "title": "[현장에서] \"충전하면 전기차, 안 해도 하이브리드\"…KGM, 25년 자존심 건...",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156348",
-     "t": "2026-12-23T17:44:00+09:00",
-     "by": "bizwnews.com"
+     "title": "테슬라, 장전 390달러선 약세… 자율주행 소송에 투자심리 위축",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854649",
+     "t": "2026-12-23T21:04:00+09:00",
+     "by": "jemin.com"
     },
     {
-     "title": "기아, 캐나다서 4년 연속 최다 판매 도전…전기차 점유율 10% 육박",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261223010009791",
-     "t": "2026-12-23T17:18:00+09:00",
-     "by": "asiatoday.co.kr"
+     "title": "정의경 국토부 2차관, \" 자율주행 상용화, 안전 확보가 최우선\"",
+     "link": "http://www.ikld.kr/news/articleView.html?idxno=346383",
+     "t": "2026-12-23T20:34:00+09:00",
+     "by": "ikld.kr"
     },
     {
-     "title": "[2026 리와인드] 산업② 관세·전기차 둔화에 달라진 K 자동차 …현지화부...",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318451",
-     "t": "2026-12-23T16:18:00+09:00",
-     "by": "straightnews.co.kr"
+     "title": "현대 차, 아이오닉5 자율주행 선봉장으로…국내외 로보택시 공급 확대",
+     "link": "https://www.ajunews.com/view/20261223140505412",
+     "t": "2026-12-23T18:02:00+09:00",
+     "by": "ajunews.com"
     },
     {
-     "title": "전기차와 하이브리드 사이…한·미·중 ‘PHEV 삼국지’ 막 오른다",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1325205&inflow=N",
-     "t": "2026-12-23T16:02:00+09:00",
-     "by": "newstomato.com"
+     "title": "황운하 의원, 자율주행 차 안전기준 마련 위한 국회 토론회 개최",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119716",
+     "t": "2026-12-23T18:02:00+09:00",
+     "by": "ccdn.co.kr"
     },
     {
-     "title": "\" 전기차 보급 넘어 안전･충전인프라 관리 강화해야\"",
-     "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170365",
-     "t": "2026-12-23T16:00:00+09:00",
-     "by": "hapt.co.kr"
+     "title": "테슬라 자율주행 '사망사고' … 유족 소송 제기",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248909",
+     "t": "2026-12-23T17:52:00+09:00",
+     "by": "safetimes.co.kr"
     }
    ]
   }
@@ -221,8 +221,26 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 12,
+   "count": 14,
    "items": [
+    {
+     "title": "배달 오토바이 막은 청담동 고급 아파트…배달로봇 도입도 '반대'",
+     "link": "https://view.asiae.co.kr/article/2026122320525434812",
+     "t": "2026-12-23T21:03:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "철원 야산서 60대 등산객 숨진 채 발견⋯정선서 오토바이 운전자 심정지",
+     "link": "https://www.kwnews.co.kr/article/20261223501645",
+     "t": "2026-12-23T21:02:00+09:00",
+     "by": "kwnews.co.kr"
+    },
+    {
+     "title": "정선서 택배 탑차· 오토바이 충돌…79세 운전자 심정지 이송",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791589",
+     "t": "2026-12-23T21:00:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "중국, 오토바이 와 차량 간 교통사고 과실 비율은?",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746632&ref=A",
@@ -234,6 +252,24 @@
      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230167&t=NN",
      "t": "2026-12-23T18:36:00+09:00",
      "by": "wowtv.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "배달로봇",
+   "count": 4,
+   "items": [
+    {
+     "title": "'라이더 갑질 논란' 청담아파트, 배달로봇 도입도 부결…갈등 장기화",
+     "link": "https://www.ajunews.com/view/20261223210328949",
+     "t": "2026-12-23T21:08:00+09:00",
+     "by": "ajunews.com"
+    },
+    {
+     "title": "배달 오토바이 막은 청담동 고급 아파트…배달로봇 도입도 '반대'",
+     "link": "https://view.asiae.co.kr/article/2026122320525434812",
+     "t": "2026-12-23T21:03:00+09:00",
+     "by": "view.asiae.co.kr"
     },
     {
      "title": "“우리 아파트는 오토바이 는 물론 배달로봇도 불허, 라이더유니온 ‘주...",
@@ -242,16 +278,10 @@
      "by": "biz.heraldcorp.com"
     },
     {
-     "title": "정선 택배차- 오토바이 충돌 70대 숨져, 벌목사고도 잇따라",
-     "link": "https://chmbc.co.kr/article/14201253",
-     "t": "2026-12-23T18:06:00+09:00",
-     "by": "chmbc.co.kr"
-    },
-    {
-     "title": "\"히잡은 쓰고 타야\" 이란, 최초로 여성들에 오토바이 면허 발급",
-     "link": "https://www.hankyung.com/article/2026122388817",
-     "t": "2026-12-23T17:54:00+09:00",
-     "by": "hankyung.com"
+     "title": "'라이더에 갑질 논란' 청담아파트, 대안 거론된 배달로봇도 부결",
+     "link": "https://www.yna.co.kr/view/AKR20261223164300004?input=1195m",
+     "t": "2026-12-23T18:16:00+09:00",
+     "by": "yna.co.kr"
     }
    ]
   }

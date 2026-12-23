@@ -1,17 +1,17 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-23 20:08 (한국 시간)
+갱신: 2026-12-23 21:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **전기요금** (생활비·절약, 기사 231건) · 많이 다룬 방향: 절약, 주의
-- **김장** (계절 살림, 기사 141건) · 많이 다룬 방향: 절약
-- **난방** (계절 살림, 기사 115건) · 많이 다룬 방향: 절약, 주의
+- **전기요금** (생활비·절약, 기사 232건) · 많이 다룬 방향: 절약, 주의
+- **김장** (계절 살림, 기사 142건) · 많이 다룬 방향: 절약
+- **난방** (계절 살림, 기사 114건) · 많이 다룬 방향: 절약, 주의
 - **관리비** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 16건) · 많이 다룬 방향: 주의, 추천
 - **인테리어** (인테리어·가구, 기사 12건) · 많이 다룬 방향: 추천
 - **곰팡이** (청소·세탁, 기사 7건) · 많이 다룬 방향: 방법
 - **수납** (정리·수납, 기사 7건)
+- **정리** (정리·수납, 기사 7건)
 - **가습기** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의
 - **단열** (계절 살림, 기사 6건)
-- **정리** (정리·수납, 기사 6건)
 - **트리** (인테리어·가구, 기사 5건)
 - **할인** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약
 - **고물가** (생활비·절약, 기사 4건) · 많이 다룬 방향: 추천, 절약
@@ -33,6 +33,16 @@
 - 할인행사: 블프, 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 논산시, ' 전기요금 새는 구멍' 찾아 6억3000만원 아낀다 (bzeronews.com) https://www.bzeronews.com/news/articleView.html?idxno=827171
+- 정부 에너지 자립 주택마을에 인천 무의도 선정 (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1340124
+- 유품 정리 하다 나온 25년 전 포켓몬 카드…상자 하나에 7500만원 ‘대박... (segye.com) https://www.segye.com/newsView/20261223510808?OutUrl=naver
+- 두루마리 휴지 제발 손으로 뜯지 마세요…평생 써먹을 기막힌 방법이 있... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185860
+- 분산에너지 특화지역 4곳 지정‥" 전기 직거래" (jejumbc.com) https://jejumbc.com/NewsArticle/880672
+- [위키 꿀팁 ] '베이킹소다'를 락스 쓴 자리에 뿌리지 마세요, 섞이면 위험... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185883
+- '한무영♥' 김강우, 150포기 처갓집 김장 하는 사위..뿌듯한 장모 "나보다... (osen.co.kr) http://www.osen.co.kr/article/G1112926730
+- 산업용 전기 지역 요금 제 내년 4월 시행 추진 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746751&ref=A
+- 경기도 '에너지 기본사회' 실현 방안 제시 (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1340108
+- ‘ 전기 료 미납’ 홈플러스 인하점 28일부터 단전… 임대매장들 폐업 위... (kyeongin.com) https://www.kyeongin.com/article/1777510
 - [2026년 울산시의회 결산] 생활입법·성장동력 발굴… 지역현안 해결 '역... (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=397515
 - 'THE돌봄 봉사단', 5년째 사랑의 김장 나눔... 검단구 취약계층에 온기 ... (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=151067
 - 인천 무의도 200가구 에너지 자립 추진…분산에너지 특화지역 지정 (betanews.net) https://www.betanews.net/article/view/beta202612230167
@@ -43,13 +53,3 @@
 - 군산시 나포면, 분산에너지 특화지역으로 지정 (sjbnews.com) https://sjbnews.com/news/news.php?number=896315
 - [뉴스분석] ‘지방우대지수’ 첫 적용한 전기요금 차등제 (kyeongin.com) https://www.kyeongin.com/article/1777496
 - [사설] 원전지역 홀대하는 차등 전기요금 제, 안 하느니 못하다 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20261224.22019007743
-- 전북대병원, 에너지 취약계층 겨울나기 지원 위한 연탄봉사 나서 (jeollailbo.com) http://www.jeollailbo.com/news/articleView.html?idxno=820791
-- 논산시, AI로 전기요금 연 1억 2644만 원 절감…지방재정대상 대통령상 (ajunews.com) https://www.ajunews.com/view/20261223182924737
-- '재생에너지 지산지소 모델 구축' 전북자치도, 군산 나포면 분산에너지... (domin.co.kr) https://www.domin.co.kr/news/articleView.html?idxno=1579852
-- 인천시, 겨울철 생활안전 현장 점검… 한파 취약계층 보호·제설 대응 강... (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612231426561493d94aa4ada6_12
-- 서왕진 의원, "산업용 전기요금 인하 재원, 한전·지역 민간 발전사 전... (e-platform.net) http://www.e-platform.net/news/articleView.html?idxno=108194
-- 홈플러스 전기요금 체납에 결국 불 꺼진 센텀시티점 (busan.com) https://www.busan.com/view/busan/view.php?code=2026122318254363729
-- 충남도, 공동주택 관리 편람 발간.. 관리비 통계·법령 해석 담아 (idjnews.kr) https://www.idjnews.kr/news/articleView.html?idxno=304872
-- [현장 인터뷰] 펌프로 물 데우는 보일러 개발한 오금봉 대표…“전기 사... (cfnews.kr) https://www.cfnews.kr/news/article.html?no=114582
-- 작은 물줄기 수도계량기 오차, 집에서 가늠하는 법 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=428642
-- KAIST 녹색성장지속가능대학원-모닥불에너지, 히트펌프 에너지 AI 산학협... (magazine.hankyung.com) https://magazine.hankyung.com/business/article/202612238950b

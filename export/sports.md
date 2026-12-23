@@ -1,7 +1,7 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-24 03:10 (한국 시간)
+갱신: 2026-12-24 04:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **이강인** (축구, 기사 58건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
+- **이강인** (축구, 기사 59건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
 - **K리그** (축구, 기사 49건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **손흥민** (축구, 기사 44건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **김민재** (축구, 기사 29건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
@@ -34,16 +34,24 @@
    - 한국전력, 쇼 26점·방강호 17점 폭발... 우리카드 3-2 격파하고 선두 탈... https://www.stnsports.co.kr/news/articleView.html?idxno=326946
    - [AI상보] '쇼 26점' 한국전력, 우리카드와 풀세트 접전 승리...선두 탈환 https://www.newspim.com/news/view/20261223001350
    - "우리카드 제일 무섭다"…'승장' 석진욱 감독의 솔직한 평가 https://sports.hankooki.com/news/articleView.html?idxno=6945818
-5. **선두** (언론사 18곳)
+5. **선두** (언론사 17곳)
    - 한국전력, 쇼 26점·방강호 17점 폭발... 우리카드 3-2 격파하고 선두 탈... https://www.stnsports.co.kr/news/articleView.html?idxno=326946
    - 이탈리아 3회 연속 월드컵 탈락 후 쫓겨났는데...16 경기 무패 선두→우... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102711
    - [AI상보] '쇼 26점' 한국전력, 우리카드와 풀세트 접전 승리...선두 탈환 https://www.newspim.com/news/view/20261223001350
 6. **현대건설** (언론사 14곳)
+   - '결국' 메가 교체한다, 현대건설 "다음주 새 AQ 발표 예상"... OP-OH 아닌 ... https://www.starnewskorea.com/sports/2026/12/24/2026122318244232896
    - '조던 30점' 현대건설, IBK기업은행 3-1 제압…2연패 탈출·4위 도약 https://www.jemin.com/news/articleView.html?idxno=854674
    - 현대건설, 기업은행에 시즌 첫 승…정지윤·조던 "팀으로서 이겨낸 승리... http://www.stoo.com/article.php?aid=110512350303
-   - 조던, 개인 최다 30점…현대건설, 기업은행 제압 http://www.yonhapnewstv.co.kr/news/MYH20261223233551PcK
 
 ## 최근 24시간 스포츠 소식
+- '결국' 메가 교체한다, 현대건설 "다음주 새 AQ 발표 예상"... OP-OH 아닌 ... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/24/2026122318244232896
+- "1월 더욱 큰 역할 맡을 것" 이강인 西 혹평 뒤집을 절호의 기회! '그리... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1748118
+- [오피셜] 깜짝 공식발표!…"한국 107억 내놔" 또 그럴까→'메시 없는' 아... (xportsnews.com) https://www.xportsnews.com/article/2231636
+- 'WBC 강타' 미모의 부인도 대전 온다!…'한화의 80만 달러' 대만 국대 페... (xportsnews.com) https://www.xportsnews.com/article/2231657
+- 15세에 평창 제패→김연아 이후 첫 그랜드슬램→17세에 돌연 활동 중단... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026496
+- [핌 포커스] 어긋난 토스·짜증 늘어난 빅토리아…총체적 난국의 IBK기은 (newspim.com) https://www.newspim.com/news/view/20261224000011
+- 日 축구계 충격 보도! "일본, AFC 탈퇴 검토"…카타르 특혜·부패 의혹에... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026494
+- “제게 고난을 허락해 주소서” 롤드컵 3연패 T1 살림꾼의 기도 (kmib.co.kr) https://www.kmib.co.kr/article/20261223501959
 - 누가 뭐라 해도 '韓 축구 에이스'…이강인 KFA 올해의 선수 수상 소식에... (goal.com) https://www.goal.com/kr/뉴스/a/bltb97063a57d9ad489
 - '슈퍼 코리안' 오현규 초대박! EPL 입성 기대→"환상적인 4인방" 포함…... (sportschosun.com) https://www.sportschosun.com/football/2026-12-23/202612240100138270010327
 - [오피셜] 손흥민 과 LAFC가 없다…북중미축구연맹 챔피언스컵 대진 확정 (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122321510227852
@@ -66,11 +74,3 @@
 - [오피셜] "내년엔 반드시 PO 진출하겠습니다" 충북청주FC, 측면 공격수 ... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102719
 - "다른 팀 갈 생각 전혀 없었다" 310억 잭팟 계약 김주원, NC 향한 진심 "... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/24/2026122320114950925
 - [오피셜] "가장 빛나는 전성기 함께하고 파" 대구FC, 승격 주역 부주장 ... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102718
-- 진짜 미쳤다! ‘307억’ 노시환이 벌써 3위라니…‘308억’ 구자욱도 20... (osen.co.kr) http://www.osen.co.kr/article/G1112926632
-- 이탈리아 삼키는 무패행진 라치오 (kmib.co.kr) https://www.kmib.co.kr/article/20261223502015
-- [패트롤] 인천시 계양구-남동구-부평구-연수구 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261224024167634
-- 구자욱 넘은 김주원 (kmib.co.kr) https://www.kmib.co.kr/article/20261223502017
-- "CPBL서 뛸 뻔했는데…" 韓 상대 홈런 친 대만계 호타준족 '한화행', 현지... (xportsnews.com) https://www.xportsnews.com/article/2231446
-- 오현규(25, 토트넘 홋스퍼) 기대했는데...'韓 16호 프리미어리거' 등극 ... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1748033
-- 日 축구, 또또 '월드컵 4강 타령' 시작했다! 왜 이러나?…스페인·아르헨... (xportsnews.com) https://www.xportsnews.com/article/2231665
-- '바이에른 뮌헨에 월클 센터백이 있다'… 김민재 동료, 분데스리가 최고... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122321130492256

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-24 03:10 (한국 시간)
+갱신: 2026-12-24 04:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **렉스턴 PHEV** (언론사 60곳)
    - KGM, 中 체리차와 만든 4000만원대 ‘렉스턴 PHEV’ 공개 https://www.chosun.com/economy/auto/2026/12/24/YQVYKXGPK5AGPODHYYIVCXDO2A/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -18,9 +18,9 @@
    - LG유플러스, 차량용 AI '익시 드라이빙' 출시 …KGM 신형 렉스턴에 첫 탑... https://www.joongangenews.com/news/articleView.html?idxno=573031
    - LG유플러스, 차량용 AI '익시 드라이빙' 출시 https://www.smartbizn.com/news/articleView.html?idxno=163384
 5. **자율주행** (언론사 17곳)
+   - 테슬라, 사이버캡 첫 개인 판매 성사…무인 자율주행 차 시대 개막 https://www.jemin.com/news/articleView.html?idxno=854699
    - 황운하 의원, '자율주행 자동차 의 국내 안전기준 마련 및 제도화 로드맵... https://www.newstnt.com/news/articleView.html?idxno=735725
    - 에스오에스랩, CES 2027 참가… 엔비디아 연동 자율주행 •피지컬 AI 경쟁... https://www.irobotnews.com/news/articleView.html?idxno=50257
-   - 현대차그룹, 내년 '플레오스 27'서 자율주행 현주소 공개 https://www.m-i.kr/news/articleView.html?idxno=2034900
 6. **공공기관** (언론사 16곳)
    - 원주에 공공기관 18곳 이전 확정…보건·의료산업 집적화 속도 https://www.ekn.kr/web/view.php?key=20261223028397560
    - 정부, 수도권 공공기관 174곳 지방 이전…내년 하반기 본격 추진 https://www.gukjenews.com/news/articleView.html?idxno=3791582
@@ -55,9 +55,9 @@
 
 ## 지금 IT 이슈
 1. **해킹** (언론사 36곳)
+   - 한전 "11월 해킹 에 비공개 군사 정보 6건 유출 " https://biz.sbs.co.kr/article_hub/20000354749?division=NAVER
    - 한국신용카드결제 해킹 …카드번호 유출 에 병원 환자 정보 까지 https://www.ppss.kr/news/articleView.html?idxno=328374
    - 한전 " 해킹 으로 비공개 군사자료 6건 유출 " https://weekly.hankooki.com/news/articleView.html?idxno=7200422
-   - 한전 "지난달 해킹 사건때 비공개 군사 정보 6건 유출 " https://news.jtbc.co.kr/article/NB12334565?influxDiv=NAVER
 2. **렉스턴 PHEV** (언론사 18곳)
    - [비즈+]KGM, 첫 플러그인 하이브리드 '렉스턴 PHEV' 공개…4390만원부터 https://www.businessplus.kr/news/articleView.html?idxno=122008
    - KGM, '렉스턴 PHEV' 공개..사전 계약 4390만원부터 http://www.breaknews.com/1263519
@@ -67,9 +67,9 @@
    - 홈플러스 해킹 에 임직원 8700명 개인정보 유출 …고객 피해 정황 없어 https://www.edaily.co.kr/News/Read?newsId=06182806645681472&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
    - 홈플러스, 사내 정보 시스템 뚫렸다…임직원 개인정보 유출 에 사과 https://www.news1.kr/industry/distribution/6397218
 4. **반도체** (언론사 22곳)
+   - 인텔, AI 반도체 연간 100만 개 생산 추진…엔비디아 독주에 도전장 https://www.jemin.com/news/articleView.html?idxno=854707
    - 반도체 수출 규제에 기술주 흔들…근원 PCE·중국 보복 주시 https://www.tokenpost.kr/news/cryptocurrency/459728
    - 美 반도체 수출통제 강화… 中은 보복 경고, EU·日도 반발 https://www.chosun.com/economy/tech_it/2026/12/24/D4BLU7GYOJBGNO3I7I5CVU2O2Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - 미중 반도체 패권전쟁, 다시 격랑 속으로...트럼프는 진퇴양난 https://www.dongponews.net/news/articleView.html?idxno=62493
 5. **보안** (언론사 17곳)
    - 연말 금융사기 주의…가족과 함께 보안 점검하세요 https://www.radiokorea.com/news/article.php?uid=513564
    - 스타크래프트2, 악성코드 유포 정황… 게임 콘텐츠 유통망 보안 비상 https://www.gameshot.net/common/con_view.php?code=GA6b2bda6a54ae7
@@ -80,6 +80,12 @@
    - LG유플러스, 차량용 AI 에이전트 '익시 드라이빙' 출시 https://www.ziksir.com/news/articleView.html?idxno=158200
 
 ## 최근 자동차·오토바이 소식
+- 中 지리 캐나다 상륙… 기아 EV3가 세운 가격 장벽 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122317545246429a1f309431_1
+- 美 자동차 ·獨 가전 구매 심리 위축…韓 수출 촉각 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122317525733059a1f309431_1
+- 테슬라, 사이버캡 첫 개인 판매 성사…무인 자율주행 차 시대 개막 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854699
+- 〔자동차인사이드〕 토요타·닛산 하이브리드 공급 논의 보도…일본 완... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122320203195662bd56fbc3c_1
+- BYD '추월'… 현대차·기아 '반격' 시동 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/24/2026122319063464943
+- 누가 더 쓸만할까… 삼성·LG 로봇, CES서 맞대결 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/24/2026122319020226412
 - 코팡안 오토바이 절도 용의자 바다 500m 수영 도주, 구조보트에 붙잡혔... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854691
 - ‘바가지’ 오명 벗고 맛집으로… 휴게소 한 상 달라질까 (kmib.co.kr) https://www.kmib.co.kr/article/20261223502139
 - 독일서 풀린 테슬라 주행보조…돈 먼저 낸 구형 차주는 대기 (g-enews.com) https://www.g-enews.com/view.php?ud=202612231757188619a1f309431_1
@@ -94,14 +100,15 @@
 - 적재함 천장 올린 ‘PV5 카고 하이루프’ 판매 시작 (donga.com) https://www.donga.com/news/Economy/article/all/20261223/135257025/2
 - 현대차 로보택시 배웅하는 ‘아틀라스’ (donga.com) https://www.donga.com/news/Economy/article/all/20261223/135257744/2
 - 미 의회, 중국·북한 등 겨냥 '차량 규제법' 채택…한국 업계도 '공급망... (voakorea.com) https://www.voakorea.com/a/us-connected-vehicle-security-act-south-korea/8239236.html
-- [인사] 한국도로교통공단 (public25.com) https://www.public25.com/news/articleView.html?idxno=60827
-- 이란, 여성에 첫 오토바이 면허 발급… 이동의 자유 확대 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3460176
-- 국제e모빌리티엑스포, 31일까지 혁신기술상 공모…5개 분야 대상 (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376589
-- 배달 오토바이 막은 청담르엘, 배달로봇도 찬성 '0표'…만장일치 부결 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61024
-- 정선 오토바이 ·트럭 충돌 70대 사망 (kado.net) https://www.kado.net/news/articleView.html?idxno=2093645
-- PIIE 최다 조회 분석은 인도 성장률 추정 오류…트럼프 관세 ·중국 무역... (tokenpost.kr) https://www.tokenpost.kr/news/economy/459624
 
 ## 최근 IT 소식
+- 인텔, AI 반도체 연간 100만 개 생산 추진…엔비디아 독주에 도전장 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854707
+- 그레이스케일 리서치 "2027년 토큰화 본격화…암호화폐 투자 기회 확대... (tokenpost.kr) https://www.tokenpost.kr/news/blockchain/459763
+- 한전 "11월 해킹 에 비공개 군사 정보 6건 유출 " (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000354749?division=NAVER
+- 메타 AI 안경, 사생활 침해 논란에 제동…세계 각국 규제 움직임 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854697
+- 아이패드 에어 OLED 패널 750만 장 주문 전망…BOE 몫은 200만~250만 장 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185934
+- 미국, 사우디에 약 16조 원 규모 미사일 경보 위성 판매 추진 (g-enews.com) https://www.g-enews.com/view.php?ud=20261224033010937720990b2dc5_1
+- [기획 시리즈] 세계 무기의 발전 현황… 시계는 얼마나 빨라지고 있는가... (g-enews.com) https://www.g-enews.com/view.php?ud=20261224031130239020990b2dc5_1
 - '다크소드'에 뚫린 아이폰 가상자산 지갑…해외 뉴스 9곳서 악성코드 적... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854696
 - 반도체 수출 규제에 기술주 흔들…근원 PCE·중국 보복 주시 (tokenpost.kr) https://www.tokenpost.kr/news/cryptocurrency/459728
 - 첫 크리스마스 맞이한 넷마블 '솔: 인챈트', 눈사람 폴리와 함께하는 겨... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229520
@@ -115,10 +122,3 @@
 - 한국신용카드결제 해킹 …카드번호 유출 에 병원 환자 정보 까지 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=328374
 - 갤럭시 S27 기본형, 긱벤치 멀티 1만745점…프로와 격차는 2%에 그쳤다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185926
 - 움막 몇 채에서 핵전쟁과 AI 반란까지! 1인 개발 문명 시뮬레이션 '어스... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229514
-- 스팀 어워드 2026, 한국 게임 은 붉은사막과 서브노티카 2 후보에 올라 (gamevu.co.kr) https://www.gamevu.co.kr/news/articleView.html?idxno=63409
-- 전국 PC방에 탐정 사무소가 열린다! 넥슨 '오버워치' 온·오프라인 이벤... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229500
-- [패트롤] 용인시-여주시-성남시-경기광주시-이천시 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261224028517628
-- AI가 직접 예약할 수 있는데, 왜 제휴가 필요할까 (byline.network) https://byline.network/?p=9004111222633286
-- 연말 금융사기 주의…가족과 함께 보안 점검하세요 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513564
-- 나만의 드래곤 혈통을 이어간다, 인디 신작 '드래곤 이볼브' iOS 출시 (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229507
-- “ AI 비서와의 거래 규칙 마련”… 표준 경쟁 뜨겁다 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/24/7CSHP5WQMVAURPO3ZPFGYQYD2M/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news

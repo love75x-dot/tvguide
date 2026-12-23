@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-24 03:10 (한국 시간)
+갱신: 2026-12-24 04:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '최초 공개' 심형탁♥사야 "쌍둥이 임신"···하루 동생 생겼다('슈돌... (기사 3건) https://news.nate.com/view/20261223n36347
 - '7년 열애' 정유미, ♥강타와 커플링 끼고 플리마켓 알바 "나 잘하냐?"... (기사 1건) https://news.nate.com/view/20261223n37419
@@ -23,7 +23,10 @@
 - 김희선, 무릎 덮은 담요마저 200만원대 명품…데뷔 초부터 톱스타는 다르네 (기사 1건) https://news.nate.com/view/20261223n30265
 
 ## 최근 연예 기사
+- 채시라, 한국 드라마 여정 돌아보더니 환한 미소 담은 근황 [MHN:피드] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZSDBDMFl3MnVfY0VsQVpLa2hudHJQaVA1YjUxbGNaWkVaNVVZMUNEU1VFeFFZUEZlTVdvSGhhQUJieEpJcUVzcVZJWFYwcDhybGxmcGNIamNHQ042cjBQR3k3WQ?oc=5
 - 허경환, 비연예인과 결혼·임신 발표…예비 신부? (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFB1TnhPUW9JUFZpNzA5VF9xSFRwRE1nSW9ZcV9fMkhOWWlQY0s1U3ZadUc1WTc5dFU1Y042eWFZMGVicXZnVHRjeUJZZkE4U0wwcGdmYTdaak9zMWxUTks5cXlKX1E1eHNCTFlRYXNEdlVmdw?oc=5
+- 소이현 인교진 열애, 과거 ‘해피엔딩’서는 임신까지! (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9STkppd0ZJcFlxZjc4X0tWbXFtWGhuWWh3UmE3Nm10ckx5SXRZRmg5bnZpVjlMdTYtYi0zWnNYUkRZSmhvc0ZhdGNjcDVITURuS29ZWg?oc=5
+- 소지섭 “‘김부장’ 시청률 23% 돌파, ‘깜짝카메라’인 줄” (JTBC) https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBYmY4TXdTUEg0ZXBqSWE2RW5GZVBwUk05NmozQW1pR2xVZTJDUlVtdk5na09RbERDZ1ZZQUhCNHZUdkNYejJyeDRiZk9NQmFyZE5uY3hNdUJUUnFJaEh4aU1hMlZTbzJI?oc=5
 - ‘황신혜 딸’ 이진이, 드라마 ‘그래, 이혼하자’ 출연 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE80ZjNkd2lGS1BjbzR3OWhLRjB3NEJienV6MmJlX1R6TUNPdVpkbVhPNjhMak9hQjlQd3laMnoxQlpES2lNVUt3RXo3ckFreVhsVERhZQ?oc=5
 - '노빠꾸' 김하영, 전 남친과 10년 간 애정 연기⋯"밥줄이 그것 뿐이라" (이투데이) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pM1VoVS1FNTM4a3VTcnFUN1BiU0JGclQtZkF5ZHZMRGlGM05Pc0hfREhOdDFYWnhlcENtMFdoQjlpUTJ0TDh2eURTQXpMeVNCUWxsTg?oc=5
 - '라스' 쌈디 "명품 시계 도난…로꼬·전 여친·친동생까지 의심" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qVWpfdzdESHBtc09ZUkVGNWhKdzNod2F0M0VOYmdDbmFEMVpEME5jemVGSFFSal8zd2puN2NTQ2xfaE13QW9LbWxWd3AyczZKUUZOSEY2SlAxVTJCRnNwVA?oc=5
@@ -50,6 +53,3 @@
 - [영상] 박시우, 김윤식과 커플상 후보 노미네이트 '비주얼은 대상급'(APAN 스타 어워즈) (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5RZGl6eU53cTJxalB0Y3dOcjZQczFHd2dPYTJPRmU1WFFMcnhqQmQ2eDItVFRRVVNnYkJvakh1QlRzNmpCcTRGa3AwRW9ENU40TmFoSE04dWZaWUxwLXhBN2JVTmwzTHMwY1lHRlQ0eXBJT2RR?oc=5
 - 유이, 공개 열애 2번 한 시기…"우울함에 결혼 급해, 조건 따져" (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE80VjhkWVZjaU5fYWpHUXR2NXJMN09PUURWVGJzcUp1clMteEx1SXJsb29UUGVtUVU0TnZtcTQtOGIwTEZCWE00VEYwcVdRRFVZalFKTnZFU21TemJDdm40QUhjWHc2Z1Q5Z1czZ3ZzbFJRMGfSAXhBVV95cUxNa0RlUFZDOU5FTk5mei10WnRpcVdWTm84MjhJVlV5eFhlQ2E1UDdQWEk0S1hoMlBMUEpEUWxudEg5YXlXVjBGRV9iYVVTZFJhcnJ4M01sczF4VWhpZlQwaFlCZUNtZUp2WGlYNkVkV2NVQVNHVGFyMFc?oc=5
 - 새해가 기다려지는 이유! 2027 디즈니 플러스 드라마 라인업 공개 (Marie Claire Korea) https://news.google.com/rss/articles/CBMic0FVX3lxTE5FcmlwMzlPbXo4b0p1NVM1NGRWeG5icDMtcHBDdWcwU0NtVDYySXdlODNnTXQ2ajFkYkRMU2lzUDdpYUJrT3ZQMF9hVVByRC1oZ1Z1eU9lYjJMdlZTbVRHa3FLT0pqOE5hdzhQel9aUmxLVlU?oc=5
-- '라디오스타' 2AM 창민, 가수 은퇴 고민한 이유 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFAyZ1JEWkpZRGRGWWN1T1RvN3VMeDF3cTNVbllmb0I5MkR3YTVGaWhGcC1mN2wtSWQ2bFBCT01hWDFaZ1FzdTkyaUpNaHd6SnpMV0VSemdoSEJUV05PTDRFNUJyY2FRMThEQ2I1SVd3?oc=5
-- '7년 열애' 정유미, ♥강타와 커플링 끼고 플리마켓 알바 "나 잘하냐?" [핫피플] (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NeE14YVVfdFE4MmdTVE5Pc0FOWDN5emd1eEx5X2hGd1pyeGoxSlZYc0dPVWtiRV9pSW54b1p3eTJ2N21UZTF3cFdhN01KdHRVdG5Fcg?oc=5
-- 서인영 "재혼 많고 이혼한 사람 많아 부케 받는 사람 없어" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PdjdrQXpfLUhNZkRzekZ4QzVWa0pkazR4X0UzbjdrRWR1YjV2SzRrLTVELTk3c1NzUDl0QWJhRENkRV9MRWJTYW9fbnVHQmZ1SmdnQktiUERRdXRhamVLdg?oc=5

@@ -1,13 +1,13 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-23 10:08 (한국 시간)
+갱신: 2026-12-23 11:07 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 48건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능, 부작용
-- **폐암** (질환·증상, 기사 21건)
+- **폐암** (질환·증상, 기사 22건)
 - **다이어트** (운동·생활, 기사 16건) · 많이 다룬 방향: 먹는 법, 부작용
 - **유산균** (영양제, 기사 16건) · 많이 다룬 방향: 먹는 법
-- **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은, 부작용
+- **혈압** (질환·증상, 기사 14건) · 많이 다룬 방향: 에 좋은, 부작용
+- **독감** (질환·증상, 기사 13건) · 많이 다룬 방향: 에 좋은, 부작용
 - **당뇨** (질환·증상, 기사 12건)
-- **독감** (질환·증상, 기사 12건) · 많이 다룬 방향: 에 좋은, 부작용
 - **김치** (식품·제철, 기사 11건)
 - **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
 - **비염** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
@@ -18,33 +18,33 @@
 - **수면** (운동·생활, 기사 6건) · 많이 다룬 방향: 부작용, 먹는 법
 
 ## 최근 24시간 건강 소식
-- 전통건강식품 브랜드 '구록원', 저당 제품 찾는 5060세대 겨냥 '경익보 ... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156254
-- 삼진제약·아리바이오, 알츠하이머 치료제 임상 3상 성과 국내 공개 (news1.kr) https://www.news1.kr/bio/pharmaceutical-bio/6396187
-- 변비 예방은 기본, 혈당과 콜레스테롤까지…식이 섬유 풍부한 식품은? (kormedi.com) https://kormedi.com/?p=2929807
-- [ 건강 칼럼] 크림을 덧발라도 당기는 피부… 겨울철 스킨부스터 선택 기준... (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=428362
-- 식약처, 희귀 세포∙유전자치료제 대안 설계 6종 제시∙∙∙허가 문턱은... (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=37192
-- 경기도, 공동주택 재선충병 예방 강화…28일 설명회 개최 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261223500099
-- 보건의료연구원은 원주, 의약품안전관리원은 청주로 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=81965
-- K2 Safety, 겨울 현장 한랭 질환 예방 보호구 라인업 확대 (joongang.co.kr) https://www.joongang.co.kr/article/25490090
-- [의사 엄융의의 K- 건강 법] 내 몸의 보이지 않는 지휘자, 호르몬 (yna.co.kr) https://www.yna.co.kr/view/AKR20261223026300371?input=1195m
-- 세 건의 계약 세 개의 질환 세 개의 기술… '한국형 R&D' 넘어 '퍼스트 ... (m-joongang.com) https://www.m-joongang.com/news/articleView.html?idxno=403446
-- [100세 건강 ] 넘어질까 봐 안 걷다 더 넘어진다…노년기 낙상 악순환 (news1.kr) https://www.news1.kr/bio/welfare-medical/6395414
-- 겨울마다 콧물·코막힘 반복되는 아이, 감기 아닌 소아 비염 의심해야 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=632976
-- 경기도, 아파트 소나무재선충병 예방 설명회 개최 (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=663159
-- [메디톡] 겨울마다 콧물·코막힘 반복되는 아이, 감기 아닌 소아 비염 의... (kyosu.net) https://www.kyosu.net/news/articleView.html?idxno=214063
-- 아침마다 코 훌쩍이는 우리 아이, 겨울철 소아 비염 증상과 관리법은? (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=37133
-- 한국보건의료연구원·사회복지공동모금회 등 18개 기관 원주로⋯ “강원... (kwnews.co.kr) https://www.kwnews.co.kr/article/20261223500150
-- 천식약 먹는 미취학 아동, 불면·몽유병 위험 높아... "기대 효과 따져봐... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71742
-- 하헌기 "탄핵 철회도 저울질해볼만, 민주당은 진보 아닌 보수"[뉴스연구... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6625933?utm_source=naver&utm_medium=article&utm_campaign=20261223095900
-- 고인슐린혈증 치료제 허가신청 FDA 마침내 접수 (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=16&nid=337016
-- 하나증권, 미취업 청년 130명에 종합건강검진 지원 (etnews.com) https://www.etnews.com/20261223000125
-- 경기도, 아파트 단지 맞춤형 설명회 “치료제 없는 소나무재선충병, 겨... (hbnpress.com) https://hbnpress.com/news/view/1065567239246553
-- 하나증권, 서울시 미취업 청년 130명 건강검진 지원 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122309505506609
-- 갑자기 아플 때 응급실 가야 할까…놓쳐선 안 되는 위험 신호는? (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633298
-- 부도ㆍ파산 건강기능식품 영업자, 1년 영업 제한 푼다…'자진 회수' 명칭... (foodnews.co.kr) http://www.foodnews.co.kr/news/articleView.html?idxno=121548
-- 임플란트, 치료 방식보다 중요한 것은? 사전검사와 사후관리 살펴야 (dhnews.co.kr) https://dhnews.co.kr/news/view/1065573368782779
-- 연말연시 하루 와인 한 잔 더 마신다…숙취 심해지고 수면·집중력 저하 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633273
-- 서울간호학술대회, 간호 연구 ·글로벌 경험 공유 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289145
-- 경기도, 공동주택 소나무재선충병 예방관리 강화…28일 설명회 (newsis.com) https://www.newsis.com/view/NISX20261223_0003920574
-- AI로 감염병 대유행 위험 감지…선제적 대응 강화 (newsis.com) https://www.newsis.com/view/NISX20261223_0003920467
-- '롯데캐슬 르웨스트' 100% 분양 마감… 아파트보다 살기 좋은 특화 설계... (ikld.kr) http://www.ikld.kr/news/articleView.html?idxno=346251
+- 겨울 건설현장 방한 보호구가 산업재해 사전 예방 기본 중의 기본 (ikld.kr) http://www.ikld.kr/news/articleView.html?idxno=346362
+- 갑상선암, 목에 나타나는 이상 신호와 수술 후 호르몬·대사 관리 (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=37201
+- [시니어 마음건강 처방전] 시니어의 '관계 근력' 만드는 법 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309197
+- “흡연의 끝은 폐암”…‘담뱃갑 경고문구’ 직관적이고 강하게 변경 (nongmin.com) https://www.nongmin.com/article/20261223500093
+- 하나증권, 9만 보 걷기부터 건강검진까지…청년 건강습관 만든다 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=142948
+- 울산대학교병원, 시민 건강 지킴이 역할 계속한다 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10978263?ref=naver
+- 구성환, 걷기 후 ‘햄버거 세 개’ 주문… 운동 후 보상심리의 위험성 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301133.html
+- 군포시, 겨울철 한파 피해 예방 위한 야외 한파쉼터 '군포따숩' 운영 (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=663184
+- 치료 이후 홀로서기…국립암센터, 소아암생존자 자립 지원 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=424906
+- 군포시, '지역사회건강조사 결과발표 콘퍼런스' 질병 관리 청장 표창 수상 (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=663182
+- 비아트리스코리아, 심혈관 질환 관리 AI 활용 포럼 후원 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172684&ref=naverpc
+- "몸과 마음 돌보며 미래 준비"…하나증권, 미취업 청년 130명 건강검진 ... (ntoday.co.kr) https://www.ntoday.co.kr/news/articleView.html?idxno=131910
+- [비즈 인사이트] 현대바이오 항암 후보물질, 임상기관 밖 상급종합병원... (moneystorm.kr) https://www.moneystorm.kr/news/articleView.html?idxno=9942
+- 숙명여대, 에코프라임과 ‘뼈 건강 기능성 소재’ 공동 개발 (joongang.co.kr) https://www.joongang.co.kr/article/25490109
+- 의료 빅데이터 연구 올바른 해석 위한 5단계 평가 지침 제시 (whosaeng.com) http://www.whosaeng.com/176427
+- 제주한의약연구원, '가치이룸 기업지원 사업' 결과교류회 성료 (jejudomin.co.kr) https://www.jejudomin.co.kr/news/articleView.html?idxno=403653
+- 박언휘 원장, 건강수명 연장 해법 제시 (doctorsnews.co.kr) https://www.doctorsnews.co.kr/news/articleView.html?idxno=200713
+- 힘찬병원, 무릎 관절염 후속 PRP 치료 연구…통증 점수 48% 감소 (kdfnews.com) http://www.kdfnews.com/news/articleView.html?idxno=192684
+- 유원대, 지역 돌봄 종사자 치매예방 아카데미 운영 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3790704
+- 하나증권, 4년째 취준생 건강검진 지원…"98.9% 긍정적" 강성묵 체제 사... (pointe.co.kr) https://www.pointe.co.kr/news/articleView.html?idxno=89707
+- [ 건강 라이프] 겨울철 하지정맥류 주의, 일상생활 관리 어떻게 해야 할까... (thegolftimes.co.kr) https://www.thegolftimes.co.kr/news/articleView.html?idxno=82493
+- 독감 의사환자 유행 기준 3.8배…강릉시 예방접종 당부 (yna.co.kr) https://www.yna.co.kr/view/AKR20261223050700062?input=1195m
+- [함께가자 우리ESG] 하나증권, 서울 미취업 청년 건강검진 4년째 지원 (newslock.co.kr) http://www.newslock.co.kr/news/articleView.html?idxno=143258
+- 민주당 전략가의 한탄 "학생 운동 을 부활시켰다" (pennmike.com) https://www.pennmike.com/news/articleView.html?idxno=135084
+- 군포시, 지역사회건강조사 홍보 우수기관 선정…질병 관리 청장 표창 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3790695
+- 뱃살·혈압 미리 잡은 강북구, 대사증후군 관리 3년 연속 표창 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3790690
+- 서천군의회 스마트마을·정주환경 연구 회, 최종보고회 개최 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1201275
+- JW생활 건강 , 음료형 수분 보충 식품 '아쿠아톡' 출시…트레이더스 매장... (etnews.com) https://www.etnews.com/20261223000176
+- [위클리오늘] 횡성군, 학교 주변 노로바이러스 예방 점검 (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=806640
+- "먹는 알츠하이머 치료제 가능성 확인" (kmedinfo.co.kr) http://www.kmedinfo.co.kr/news/articleView.html?idxno=99709

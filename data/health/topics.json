@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:08:33.213461+09:00",
+ "updated": "2026-12-23T11:07:01.762020+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -47,9 +47,15 @@
   {
    "name": "폐암",
    "kind": "질환·증상",
-   "count": 21,
+   "count": 22,
    "angles": [],
    "items": [
+    {
+     "title": "“흡연의 끝은 폐암”…‘담뱃갑 경고문구’ 직관적이고 강하게 변경",
+     "link": "https://www.nongmin.com/article/20261223500093",
+     "t": "2026-12-23T11:00:00+09:00",
+     "by": "nongmin.com"
+    },
     {
      "title": "\"흡연의 끝은 폐암\"…담뱃갑 건강경고 강화, 신장암 경고그림 추가",
      "link": "https://www.ikunkang.com/news/articleView.html?idxno=52051",
@@ -73,12 +79,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633209",
      "t": "2026-12-22T18:56:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "'흡연의 끝은 폐암'…답뱃갑 경고문구 더 강해졌다",
-     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978516&call_from=naver_news",
-     "t": "2026-12-22T17:55:00+09:00",
-     "by": "korea.kr"
     }
    ]
   },
@@ -166,12 +166,18 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 13,
+   "count": 14,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "뱃살·혈압 미리 잡은 강북구, 대사증후군 관리 3년 연속 표창",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790690",
+     "t": "2026-12-23T10:34:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "'벽 기대 앉기' 주 3회 혈압 감소, 이후 주 1회로도 유지",
      "link": "http://www.medical-tribune.co.kr/news/articleView.html?idxno=216477",
@@ -195,12 +201,47 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202103.html",
      "t": "2026-12-22T15:04:00+09:00",
      "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "독감",
+   "kind": "질환·증상",
+   "count": 13,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "독감 의사환자 유행 기준 3.8배…강릉시 예방접종 당부",
+     "link": "https://www.yna.co.kr/view/AKR20261223050700062?input=1195m",
+     "t": "2026-12-23T10:39:00+09:00",
+     "by": "yna.co.kr"
     },
     {
-     "title": "[이준민 박사의 건강 운동 가이드] 추운 날 아침 운동, 혈압이 높은 사람...",
-     "link": "https://www.metroseoul.co.kr/article/20261221501074",
-     "t": "2026-12-22T14:36:00+09:00",
-     "by": "metroseoul.co.kr"
+     "title": "[원호영 박사의 건강이야기] 독감 예방을 위한 면역 강화 보약",
+     "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=652155",
+     "t": "2026-12-22T20:06:00+09:00",
+     "by": "gnnews.co.kr"
+    },
+    {
+     "title": "독감 유행 주춤하는데… 입원환자 보고는 지난해 2.6배",
+     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=928471",
+     "t": "2026-12-22T16:38:00+09:00",
+     "by": "chungnamilbo.co.kr"
+    },
+    {
+     "title": "12월 말에 독감 주사 맞아도 늦지 않았다, 항체까지 딱 '2주' 걸린다",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854256",
+     "t": "2026-12-22T16:16:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "독감 후 중이염, 축농증 주의보…누런 콧물ㆍ귀 통증 계속된다면?",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145881",
+     "t": "2026-12-22T15:28:00+09:00",
+     "by": "medisobizanews.com"
     }
    ]
   },
@@ -239,47 +280,6 @@
      "link": "https://www.hankyung.com/article/2026122136071",
      "t": "2026-12-21T17:33:00+09:00",
      "by": "hankyung.com"
-    }
-   ]
-  },
-  {
-   "name": "독감",
-   "kind": "질환·증상",
-   "count": 12,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "[원호영 박사의 건강이야기] 독감 예방을 위한 면역 강화 보약",
-     "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=652155",
-     "t": "2026-12-22T20:06:00+09:00",
-     "by": "gnnews.co.kr"
-    },
-    {
-     "title": "독감 유행 주춤하는데… 입원환자 보고는 지난해 2.6배",
-     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=928471",
-     "t": "2026-12-22T16:38:00+09:00",
-     "by": "chungnamilbo.co.kr"
-    },
-    {
-     "title": "12월 말에 독감 주사 맞아도 늦지 않았다, 항체까지 딱 '2주' 걸린다",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854256",
-     "t": "2026-12-22T16:16:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "독감 후 중이염, 축농증 주의보…누런 콧물ㆍ귀 통증 계속된다면?",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145881",
-     "t": "2026-12-22T15:28:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "[어린이 건강칼럼] 감기인 줄 알았던 독감 , 아이의 심장·폐까지 위협",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569046",
-     "t": "2026-12-21T21:24:00+09:00",
-     "by": "idaegu.co.kr"
     }
    ]
   },
@@ -609,9 +609,16 @@
    "kind": "운동·생활",
    "count": 5,
    "angles": [
-    "효능"
+    "효능",
+    "부작용"
    ],
    "items": [
+    {
+     "title": "구성환, 걷기 후 ‘햄버거 세 개’ 주문… 운동 후 보상심리의 위험성",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301133.html",
+     "t": "2026-12-23T10:58:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "집 안에서 ‘이렇게’ 움직였더니… 걷기, 근력 운동 효과가?",
      "link": "https://kormedi.com/?p=2928305",
@@ -635,12 +642,6 @@
      "link": "https://view.asiae.co.kr/article/2026122010094107525",
      "t": "2026-12-20T11:15:00+09:00",
      "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "걷기 vs 달리기, 체중 감량에 더 효과 적인 운동은?",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71600",
-     "t": "2026-12-20T11:00:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -845,6 +846,48 @@
    ]
   },
   {
+   "name": "관절염",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "힘찬병원, 무릎 관절염 후속 PRP 치료 연구…통증 점수 48% 감소",
+     "link": "http://www.kdfnews.com/news/articleView.html?idxno=192684",
+     "t": "2026-12-23T10:44:00+09:00",
+     "by": "kdfnews.com"
+    },
+    {
+     "title": "심하게 휜 발목도 인공관절로…말기 관절염 치료 선택지 확대",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424823",
+     "t": "2026-12-22T14:48:00+09:00",
+     "by": "medipana.com"
+    }
+   ]
+  },
+  {
+   "name": "노로바이러스",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "[위클리오늘] 횡성군, 학교 주변 노로바이러스 예방 점검",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806640",
+     "t": "2026-12-23T10:28:00+09:00",
+     "by": "weeklytoday.com"
+    },
+    {
+     "title": "겨울철 노로바이러스 증상… 구토·설사, 장염 지속된다면 빠른 진료 필...",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145883",
+     "t": "2026-12-22T15:48:00+09:00",
+     "by": "medisobizanews.com"
+    }
+   ]
+  },
+  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 2,
@@ -972,48 +1015,6 @@
      "link": "https://kormedi.com/?p=2928978",
      "t": "2026-12-22T09:50:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "장염",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "겨울철 노로바이러스 증상… 구토·설사, 장염 지속된다면 빠른 진료 필...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145883",
-     "t": "2026-12-22T15:48:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "\"체한 줄 알았는데…\" 맹장염 초기 증상, 소화불량·장염과 비슷",
-     "link": "https://www.sportschosun.com/life/2026-12-20/202612200100115430008887",
-     "t": "2026-12-20T14:10:00+09:00",
-     "by": "sportschosun.com"
-    }
-   ]
-  },
-  {
-   "name": "코로나",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "캐나다, 롱코비드 예방 ·관리 지침 발표…\"코로나19 감염 예방 이 최우선...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632935",
-     "t": "2026-12-21T15:10:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "코로나19 이후 실손 가입자 입원 반등…증가 두드러진 건 중증질환",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424625",
-     "t": "2026-12-20T12:30:00+09:00",
-     "by": "medipana.com"
     }
    ]
   }

@@ -1,55 +1,55 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-23 10:08 (한국 시간)
+갱신: 2026-12-23 11:07 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **전기요금** (생활비·절약, 기사 214건) · 많이 다룬 방향: 절약
+- **전기요금** (생활비·절약, 기사 219건) · 많이 다룬 방향: 절약
 - **김장** (계절 살림, 기사 154건) · 많이 다룬 방향: 추천
 - **난방** (계절 살림, 기사 104건) · 많이 다룬 방향: 절약
-- **관리비** (생활비·절약, 기사 22건) · 많이 다룬 방향: 절약
+- **관리비** (생활비·절약, 기사 23건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 13건) · 많이 다룬 방향: 주의
 - **인테리어** (인테리어·가구, 기사 12건) · 많이 다룬 방향: 추천
+- **수납** (정리·수납, 기사 6건)
+- **트리** (인테리어·가구, 기사 6건)
 - **가습기** (계절 살림, 기사 5건)
 - **곰팡이** (청소·세탁, 기사 5건) · 많이 다룬 방향: 방법
-- **수납** (정리·수납, 기사 5건)
-- **트리** (인테리어·가구, 기사 5건)
+- **고물가** (생활비·절약, 기사 4건) · 많이 다룬 방향: 추천, 절약
 - **난방비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 추천
 - **단열** (계절 살림, 기사 4건)
 - **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 추천
 - **생활용품** (주방·생활용품, 기사 4건) · 많이 다룬 방향: 절약
-- **할인** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
-- **휴지** (생활·건강) 클릭 ▲50% · 블로그 후기 1859715
-- **꽃배달** (여가·생활편의) 클릭 ▲26% · 블로그 후기 342622
-- **젖병** (출산·육아) 클릭 ▲85% · 블로그 후기 707790
-- **물티슈** (출산·육아) 클릭 ▲23% · 블로그 후기 2566432
-- **암막커튼** (가구·인테리어) 클릭 ▲27% · 블로그 후기 663792
-- **핸드크림** (화장품·미용) 클릭 ▲18% · 블로그 후기 1374329
-- **마스크** (생활·건강) 클릭 ▲21% · 블로그 후기 3803911
-- **등산화** (스포츠·레저) 클릭 ▲18% · 블로그 후기 733653
-- **세제** (생활·건강) 클릭 ▲77% · 블로그 후기 2952066
-- **닭가슴살** (식품) 클릭 ▲19% · 블로그 후기 1831917
+- **단백질쉐이크** (식품) 클릭 ▲77% · 블로그 후기 473117
+- **선크림** (화장품·미용) 클릭 ▲63% · 블로그 후기 1390564
+- **사과** (식품) 클릭 ▲30% · 블로그 후기 3705552
+- **니트** (패션의류) 클릭 ▲40% · 블로그 후기 1820414
+- **오늘의집** (가구·인테리어) 클릭 ▲70% · 블로그 후기 49136378
+- **청바지** (패션의류) 클릭 ▲42% · 블로그 후기 1004038
+- **칫솔** (생활·건강) 클릭 ▲19% · 블로그 후기 1753820
+- **무선이어폰** (디지털·가전) 클릭 ▲30% · 블로그 후기 448016
+- **앰플** (화장품·미용) 클릭 ▲27% · 블로그 후기 1648414
+- **호텔** (여가·생활편의) 클릭 ▲100% · 블로그 후기 13037462
 
 ## 대형마트소식
 - 할인행사: 블프(~2027-01-24), 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
-- GS칼텍스, 연말 '에너지효율 개선' 봉사…이웃 난방비 부담 던다 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5098384
-- 충남지역 산업용 전기요금 내년 4월 인하 (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2322619
-- 손님 오면 물건 숨기고, 오븐까지 수납공간으로···한국인, 31개국 중... (khan.co.kr) https://www.khan.co.kr/article/202612231003001
-- 하이트진로, 쪽방촌 1500명 겨울나기 지원…화재 예방·방한용품 전달 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=142922
-- GS칼텍스, 성모자애복지관서 '에너지효율 개선 봉사 활동' 진행 (newsdream.kr) http://www.newsdream.kr/news/articleView.html?idxno=125056
-- 급수 수고, 남은 물기 걱정 줄인 가습기 ... 공기청정까지 한 번에 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122211050000804?did=NA
-- GS칼텍스, 복지시설 난방 비 절감 지원…연말 봉사 (busan.com) https://www.busan.com/view/busan/view.php?code=2026122309570943553
-- 하이트진로, 14년째 쪽방촌에 온기… '화재예방·방한용품' 전달 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122309293887240
-- 동서발전, 울산 도심에 분산에너지 특화지역 조성 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1030014
-- 현산농협, '사랑의 김장 기치 나눔 봉사'로 따뜻한 이웃사랑 실천 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=334273
-- 내년 4월부터 충남 산업용 전기요금 kWh당 최대 13.5원↓ (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261223094952phR
-- GS칼텍스, 단열필름 붙이고 콘센트 교체…이웃 겨울나기 지원 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/23/2026122309305075606
-- 집에서 쓰고 남은 태양광 전기 , 동네 카페에 판다… 제주 4곳 분산특구... (fnnews.com) https://www.fnnews.com/news/202612230931415007
-- 충남 산업용 전기요금 내년 4월부터 인하…시·군별 차등 (goodmorningcc.com) https://www.goodmorningcc.com/news/articleView.html?idxno=458215
-- [에너지 리포트] 철강·석유화학 전기요금 인하 효과 산업용 지역요금제 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1438269
-- [ESG] GS칼텍스, 취약계층 난방 비 부담 낮춘다…에너지효율 개선 봉사활... (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=573054
-- 하이트진로, 쪽방촌 주민 1500명에 안전한 겨울나기…화재예방용품·방... (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=890206
-- GS칼텍스, 에너지효율 개선으로 이웃에 온기···연말 나눔 실천 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2507655
-- [양삼열의 생활 속 풍수이야기·253] 봉안(奉安)시설과 자연장지 (kbsm.net) https://www.kbsm.net/news/view.php?idx=547200
-- 난방 비 부담 낮추고 따뜻함 더하고…GS칼텍스 연말 봉사 (energy-news.co.kr) https://www.energy-news.co.kr/news/articleView.html?idxno=230839
+- 하이트진로, 3개 도시 쪽방촌에 소방·방한용품 등 '안전한 겨울' 선물 (nextdaily.co.kr) https://www.nextdaily.co.kr/news/articleView.html?idxno=256318
+- [뉴스워커_CJ] 연말 이웃사랑 성금 20억원 기탁…아동·청소년 등 지원 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=521363
+- “6평 원룸에 트리 못 놓죠” 고물가 속 달라진 성탄절 풍경 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10978192?ref=naver
+- LG전자 플래그십 D5, 새해 입주·이사 고객 대상 리빙페어 개최 (donga.com) https://www.donga.com/news/Economy/article/all/20261223/135253289/1
+- 연간 최대 2000억 절감..여수상의 "산업용 지역 전기요금 제 시행 환영" (kpenews.com) https://kpenews.com/View.aspx?No=4371230
+- 낡은 집 고치니 삶이 달라졌다…'헌집에서 새 보금자리로' 농촌의 변신 (kukinews.com) https://www.kukinews.com/article/view/kuk202612230058?mtm_campaign=naver
+- 생활 용품 업계, 2027년 '해봄경제' 주목…실용적 살림 용품 눈길 (dailysmart.co.kr) http://www.dailysmart.co.kr/news/articleView.html?idxno=134491
+- [119기고] 화목보일러, 안전하십니까? (fpn119.co.kr) http://fpn119.co.kr/261328
+- 충남도, 내년 4월 산업용 지역별 차등 전기요금 제 시행... 최대 4648억 절... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=521382
+- 한국인 수납가구 사용법…손님 오면 어질러진 물건 숨기기 (imwood.co.kr) https://www.imwood.co.kr/news/articleView.html?idxno=42785
+- 충남 기업들, 내년 4월부터 전기요금 연 최대 4648억 원 아낀다 (pressian.com) https://www.pressian.com/pages/articles/2026122308441439928?utm_source=naver&utm_medium=search
+- 대구보훈청, 보훈가족에 겨울 이불 세트 전달...대구·경북에 배부 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3790730
+- 여수산단 전기요금 kWh당 15.4원 인하…연간 최대 2천억 절감 기대 (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=933050
+- [통하는 충남] 충남 기업 전기요금 부담 던다…연 최대 4648억 절감 (kukinews.com) https://www.kukinews.com/article/view/kuk202612230051?mtm_campaign=naver
+- 비수도권 발전사에 비용 전가 우려… 전기요금 차등제 보전책 논란 (dailian.co.kr) https://www.dailian.co.kr/news/view/1731002/?sc=Naver
+- GS칼텍스, 임직원 참여 '에너지효율 개선' 연말 봉사활동 (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=121956
+- 전국공무원노조 남해군지부, 김장 나눔 (idomin.com) https://www.idomin.com/news/articleView.html?idxno=2022905
+- [건강라이프] 겨울철 하지정맥류 주의, 일상생활 관리 어떻게 해야 할까... (thegolftimes.co.kr) https://www.thegolftimes.co.kr/news/articleView.html?idxno=82493
+- 피죤, '해봄경제' 주목…작은 변화로 시작하는 새해 살림 (kdfnews.com) http://www.kdfnews.com/news/articleView.html?idxno=192682
+- 베스트슬립, '2026 수원가구엑스포'서 맞춤형 수면 솔루션 제안 (hortitimes.com) http://www.hortitimes.com/news/articleView.html?idxno=34575

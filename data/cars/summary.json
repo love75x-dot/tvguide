@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T10:08:33.213461+09:00",
+ "updated": "2026-12-23T11:07:01.762020+09:00",
  "hot": [
   {
    "name": "PV5",
-   "count": 48,
+   "count": 66,
    "prev": 1,
    "rise": 1,
    "moto": false,
@@ -15,22 +15,12 @@
   },
   {
    "name": "렉스턴",
-   "count": 12,
+   "count": 14,
    "prev": 2,
    "rise": -1,
    "moto": false,
    "why": [
     "출시"
-   ]
-  },
-  {
-   "name": "사이버트럭",
-   "count": 12,
-   "prev": 8,
-   "rise": 20,
-   "moto": false,
-   "why": [
-    "중고차 시세"
    ]
   },
   {
@@ -40,6 +30,26 @@
    "rise": 117,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "사이버트럭",
+   "count": 10,
+   "prev": 10,
+   "rise": 20,
+   "moto": false,
+   "why": [
+    "중고차 시세"
+   ]
+  },
+  {
+   "name": "모델 Y",
+   "count": 6,
+   "prev": 3,
+   "rise": 1,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
   },
   {
    "name": "싼타페",
@@ -53,21 +63,11 @@
   },
   {
    "name": "스포티지",
-   "count": 6,
-   "prev": 2,
+   "count": 5,
+   "prev": 3,
    "rise": -4,
    "moto": false,
    "why": []
-  },
-  {
-   "name": "모델 Y",
-   "count": 5,
-   "prev": 3,
-   "rise": 1,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
   },
   {
    "name": "G90",
@@ -143,8 +143,8 @@
    "name": "렉스턴",
    "status": "out",
    "date": "2026-12-23",
-   "title": "LGU+, 차량용 AI '익시 드라이빙' 출시 …렉스턴에 첫 탑재",
-   "link": "https://zdnet.co.kr/view/?no=20261223092638",
+   "title": "LG U+, 차량용 AI 비서 '익시 드라이빙' 출시 …렉스턴 첫 탑재",
+   "link": "https://www.thelec.kr/news/articleView.html?idxno=67291",
    "moto": false
   }
  ]

@@ -1,10 +1,10 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-24 06:53 (한국 시간)
+갱신: 2026-12-24 07:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '최초 공개' 심형탁♥사야 "쌍둥이 임신"···하루 동생 생겼다('슈돌... (기사 4건) https://news.nate.com/view/20261223n36347
 - '7년 열애' 정유미, ♥강타와 커플링 끼고 플리마켓 알바 "나 잘하냐?"... (기사 1건) https://news.nate.com/view/20261223n37419
 - [포토] 오나라 '어딘가 달라진 외모' (기사 4건) https://news.nate.com/view/20261223n33084
-- 수지, 송혜교에 먼저 다가가고 제니에겐 러브콜 받았다…황금 인맥 ... (기사 5건) https://news.nate.com/view/20261223n37769
+- 수지, 송혜교에 먼저 다가가고 제니에겐 러브콜 받았다…황금 인맥 ... (기사 6건) https://news.nate.com/view/20261223n37769
 - 9살 나은이 아빠 유재석, 싸늘한 엄마 눈빛에 공감 "내 아이 의젓했으면"(... (기사 1건) https://news.nate.com/view/20261223n36518
 - 고은아 월세 훔쳐간 여배우 4년만 소환…실명 추측 난무 "러블리하게 활동 ... (기사 3건) https://news.nate.com/view/20261223n27439
 - 이솔이♥박성광, 20억대 펜트하우스도 2년 만에 안녕…이번엔 사무실까지 ... (기사 1건) https://news.nate.com/view/20261223n36790
@@ -20,12 +20,16 @@
 - [사진]함은정, '오프숄더 드레스로 우아하게' (기사 1건) https://news.nate.com/view/20261223n33116
 - "AI 아냐?" 예비신부 누구길래…허경환, 드디어 '사진' 공개→자필 청첩장... (기사 1건) https://news.nate.com/view/20261223n30075
 - 황정민, 급 노화? '사생활 논란' 5개월만 공식석상…"살 더 빠졌다" [MD이... (기사 1건) https://news.nate.com/view/20261223n26769
-- 김희선, 무릎 덮은 담요마저 200만원대 명품…데뷔 초부터 톱스타는 다르네 (기사 1건) https://news.nate.com/view/20261223n30265
+- 개리, 서울 집값에 소신 발언 "젊은 친구들 어떻게 꿈을 갖나" (기사 2건) https://news.nate.com/view/20261223n30442
 
 ## 최근 연예 기사
+- 스키즈, 美CNN 새해 전야 특집방송서 스페셜 퍼포먼스 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qZTBCYmhveVNtTEt6WXE2QzgzODFYWHh2YzZlQWs0aVFpSmROdkZ4b3lDTERPcVFabWc2ZTh1LWFCN2RZaVFURjJmY1MwNnFNMVNYNVB0Uzh6aGthTVB2LUxxTUwzUQ?oc=5
+- '김부장' 소지섭, ‘2026 에이판 스타 어워즈’ 대상…변우석 글로벌 스타상 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hRkZIQW5qOTItZjdBdDFHOEpCa21RcmoyU2VVdVM3LTBucjR5eC1oX1VLRUhMY3Z4OUsweXRGLXFYWEo5YUNkbExFcVV3WnJMTEpOc05lMThLMjNha3YwRDc2UG5VQQ?oc=5
+- 심형탁 사야, 쌍둥이 임신 “2인분 영양 챙겨 먹어” (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTE9saTRKaS0teklkekVYeWswbXZlWHZxODRBSXRpbW52TVZ1ek83NmJzdzNlMFNjazlWNFQ2NlpMMkZ1WnB0NzhBU3FWc0FCdVZZRl9veHF4Q1U0eWYwWVZlUnIyNkMxSFZnRGVMZUxB?oc=5
+- 장항선 식당 폐업, 일 매출 8천에서 코로나에 '와르르' (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTFB6V29kSkZfUW9tbHlSbE9mc05RdDdSejNGQmdYZmM0Q0lUUmJsZTU3WnlEMW1VTE5DS3BUSGlWclJGc3ExVG9BZUtqaUM5ci1mdEdWaklqMjdXSzhVOFNZZFVZcko4TFBURlVVMzVn?oc=5
 - 안방은 이제 개막…스토브리그에 ‘흥행 안타’ 노리는 야구 드라마 [쿡찍어봄] (쿠키뉴스) https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HeXRzbWZNY1lCbVhoWTZ5YWR3VjdXNzQwU2VSVXNvWUFsRk5LenBYRFVBczlnWkZqVnk1Rk9NVlN2QjBsa1czQ0wxSHRGZkc3N2dSdFZvcUVYNlZXVDc0YU5KMA?oc=5
 - [단독] ‘멋진’ 임지연이 연 신세계, 그다음은…“내 아껴 둔 ‘치트키’” [2026 결산인터뷰] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE05OUVUcE9jaC1wSXBnOWRiRC0xWlBlaEFTU1ZKc19OT2VBc293N1NHWE5WX0VUNVVMbkpXTEZiZ3k2bGR5QnNIOFBlWEVySTBYWFMzLVQzNmE4eUk?oc=5
-- 김연경·원더독스 열기 부산으로…신세계百, 배구 예능 팝업 연다 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxYU9zd0tnS3hOa1Zwci1veVZoVUFzTnJUSGpqT0VkREJVcWJ0eHcwOERPa0R1bGRXMEJicUV0S0djMGdyOXdQMzBORmprY0s3RG1KcTJBWFA2RVJ3Sl9Lcg?oc=5
+- 김연경·원더독스 열기 부산으로…신세계百, 배구 예능 팝업 연다 (뉴시스) https://news.google.com/rss/articles/CBMic0FVX3lxTFBKcjVtTXhFc0NEOXhrVjF3dHlXSnh3MmQ3VGxjTzNMTWtYT283U1VYWDNKVXZYRDB6RXZ0Y1V1Q0NyXzdRSEo5NWNOY1BJNllHYWFzTDdteGNQbWZQMldNbjFoNDFDazVPZmw4c1pDWENrS03SAXhBVV95cUxQcWI4aUNqNjFwQktkRGFsMUZ0RW9adGdTUzdKTW5hdVA3Tm5vR3ZhSGJwVzVGU1NzcE0zejVpVWh1LXgzRjlHdDNrSm1GWXBNZjhYQzVBWE9yZGIySURkRExEN0lQTzIwaWdiNEQ2UGctdTE4SzBpVDk?oc=5
 - 피프티피프티, ‘크리스마스 메들리’ 공개 (내외뉴스통신) https://news.google.com/rss/articles/CBMibEFVX3lxTE1pYmRCYlA1b0dHWjZnbS1fRjBFWldSWDc1QmtBUGxOOTBDZHVlWVpkNGNjZTNsQ0M1emIyVnZmR0tKQ1lnWVNDSm1PREgzaVRZbVlnQmUyVDQ2ZEVsbk9fdDh4Tm82VkhucHdMcNIBcEFVX3lxTE00WEtNX0h6d2N3TlZkSkpNQ1RKY1FUSDhlQ2RKem0ydHZCbUxaRTBtaG5PeEZvSVVVOHFPTDJMRU91eWVHa2VDY2JDbDBsR0hjVEZzczB5emNnLU01MnI4NEVicmUwRmU0VFNIY0Jqek8?oc=5
 - 유지연, 드라마 '시고르 아모르' 출연 (내외뉴스통신) https://news.google.com/rss/articles/CBMibEFVX3lxTE9FZUJWT0xSTVhjSFZKbllpeWRrZUx4MHhXQnJkYk8yUzA3TW1IbmRfT3ZUajl3djBFekxQQmZfVloxU1lsV3ZNbkFhcGk1aW9CclRFRkNsSWFKeG5LSW90eHkxNnUybWRJUUhkTdIBcEFVX3lxTFBtcG5rR3V5ODdlLWllNzdwTXZ0WVl0Z2QtNHdCSTB5blZYcjZvTVZRT19tNnlaVWs5WHhVVW95UWhXQ1RWck44QU1raWYxNk9qV1A0V29BTUpjU2Z2cjFsbjRyQ0h0clRfSnh2LTR5cDE?oc=5
 - 김무열, 드라마‘미스터 바코드’ 주연 캐스팅 (내외뉴스통신) https://news.google.com/rss/articles/CBMibEFVX3lxTE0zTFg3Ykh3SHotaGdGNFZwc0w0OGpQZEktem1CYXdOMFRITy04ekRDV2JNUGY3Q3BhNGJydVcwUjhBZ2FaeU5LejN3eTFuajZNRHpHeTI4a092cWYtTG4tWnNQd19DTmxUaUFFX9IBcEFVX3lxTE1vcVY2X0hTc1I4OUVFVmowVXR2SGw4QUFoeVluOW56cVpVNEJJR0lQQ1g4dGwycHR5b2Nxel8yeTNpaXJ1Q2dBeWQ0T0F4eHFXZFRyWlhGY3FPMkl3QlNyYTZXak81dnJMamtnemRxdXI?oc=5
@@ -49,7 +53,3 @@
 - '유퀴즈' 수지 "국민 첫사랑 수식어 시간이 흐를수록 좋아" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE04MkFycnhXTENOVDd4dE1fclFIeXpKanNXOVRWMjlzT3RTc3Blakw1bjNLeVJ2N19wVjUtczhSRHFmVnZFeXpFNHc4WXlkcnlmdmF4QWdQWk9lc3N5bnl6OA?oc=5
 - 차태현·전현무·주우재, '김부장' 패러디로 뭉쳤다… 12월 30일 생방송 (저스트 이코노믹스) https://news.google.com/rss/articles/CBMiX0FVX3lxTE51WWsyaWtlOGNGNGp3OXdrVEllaUx6V0hiSm8tY0M0LXQxbU1GQ3BwbFN4Rkw0WWFzSng2OHJqSHg4UXItdkExaEgyWjBkX3N5NzlVazNnQnUtLTZpMWdj?oc=5
 - 김하영 "전 남친과 결별 후 10년 넘게 '서프라이즈' 동반 출연" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wb1l4TVdXaWt0T192bWpFVjc5WVBlMmV5N19heE5ZeWhZVlZzblZNZ3hCeDd4eFo1OUNQQ3ZocVEwVlBPbWZjZzAxRlJfcWhQMWVOamNpd0J4c2RHaVJRMdIBeEFVX3lxTE53Q0ZMR0Q1NTBaUlpDMU5CRXVLbEhPY3dKZFF0Nkxxek5PMDhvbG83Vk40bnRYZFZQWUhvOFJOY19QVUlYcG95QU1Yb3RDU0JxUWF6M0p5RTBaOUdXWTdSTXpMT3NOU1ZlNm0yR2RHOVFTcTA5UndJNw?oc=5
-- “하루 동생이 한 명이 아니었다”…심형탁·사야, 다섯 식구 된다 (뉴스와) https://news.google.com/rss/articles/CBMikAFBVV95cUxPQktJYzJQS3JuT0lwWTI5X3RkUEZNVjBIQS04UVJrTjk2TXpVYXJPRTBnczlqTW5La0Ria2htZ25xNVNVdkk4cllXTWxZcXdSYTVrN1hGUFdBbFJsOU9mVThYOWpyOGdfRTZiWV9iZ3V0dWV6eTdwV0lxR3lHUjgwWm1wYUFINy0wTXJHUmZ1a0Q?oc=5
-- 최홍만, 쌈디 위해 '인간 샌드백' 자처…펀치에도 "시원해" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE16ZnVpYkg3RzhlVkFuYXZkeUNhZk04dnBMLW41N3lXYURqQjJ6X3ZpNGJxRklQTEhVLW1ZSjdwUlZWZFhNMXNyNTJmQlhQQnFtVWszNkl4YWFNRThfZFZwaDZnSUE0Zw?oc=5
-- 군 복무 중에도 이어온 사랑… 김우석·강나언, 2년 만에 결별 (금강일보) https://news.google.com/rss/articles/CBMiakFVX3lxTFBDR09BU2g4WkN2OXlCZUUxQjdpXzFrcGZHZDRpODRHSVZHRTQ3SDZmcDJRbWFJRnhoYmk2eWI5OWI1R1VMRWVTOTFPb19HVTVhOFY4V0RReDFhSVRQZEt1WFl5Rmw3U3Y4Z0E?oc=5
-- 소지섭·최대훈·손나은·서수민, `최고 시청률 23.1%` 김부장 주역들이 한 자리에 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HS1BGeDZFUlFJUjFXbEFNLXkxaEZaeDdmdjg0OTRtQ0xZWWJXUTFldURtX01xWm9VLVpDYmZXMGwxbjVzNVlBRWtyRU0xV214RXdHSDdROGtVWEVmc09BV2hNay1ldw?oc=5

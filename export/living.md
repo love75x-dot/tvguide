@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-24 06:53 (한국 시간)
+갱신: 2026-12-24 07:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **전기요금** (생활비·절약, 기사 235건) · 많이 다룬 방향: 절약, 주의
 - **김장** (계절 살림, 기사 143건) · 많이 다룬 방향: 절약
@@ -33,6 +33,7 @@
 - 할인행사: 블프, 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- [건강꿀팁] 겨울엔 '이것'의 색을 기록해 보세요…병원에 갈 때를 알려... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185948
 - 김성환 "석기시대 끝낸 건 기술…에너지 전환도 효율로 승부" [팩트앤뷰... (news1.kr) https://www.news1.kr/economy/trend/6396855
 - 청소기부터 주방 가전까지…샤크닌자 강세에 국내 가전주 어디로 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517481
 - 서울시, 겨울철 취약계층 보호 강화…가구당 10만 원 특별지원 추진 (munhwa.com) https://www.munhwa.com/article/11640955?ref=naver
@@ -52,4 +53,3 @@
 - AI로 전기요금 낭비 잡은 논산시, 지방재정대상 대통령상 수상 (breaknews.com) http://www.breaknews.com/1263520
 - 부산관광공사, 연탄 3,000장으로 에너지 취약계층에 온기 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726610
 - 홈플러스 센텀점 ‘단전’…입점 상인 피해 호소 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746912&ref=A
-- [위키 꿀팁 ] 오븐 문 기름때엔 '카드'를 눕혀 보세요…스크레이퍼 안 사... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185906

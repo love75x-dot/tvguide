@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-24T06:53:55.491969+09:00",
+ "updated": "2026-12-24T07:10:47.916626+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 40,
+   "count": 39,
    "items": [
+    {
+     "title": "외교부 영사안전콜센터 해킹 ...전·현직 상담관 정보 유출",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725152",
+     "t": "2026-12-24T07:10:00+09:00",
+     "by": "digitaltoday.co.kr"
+    },
+    {
+     "title": "[격변 2026] 카드사까지 번진 해킹 … 정보 유출 피해, 보상은 누가",
+     "link": "https://www.dailian.co.kr/news/view/1731245/?sc=Naver",
+     "t": "2026-12-24T07:07:00+09:00",
+     "by": "dailian.co.kr"
+    },
     {
      "title": "[2026 키워드- 정보 보안] 은행부터 제조업까지…전방위로 확산된 해킹",
      "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315867",
@@ -22,24 +34,12 @@
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261224063305Xvu",
      "t": "2026-12-24T06:34:00+09:00",
      "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "팔로알토네트웍스, AI 모의 해킹 스타트업 테라 시큐리티 품는다",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725145",
-     "t": "2026-12-24T06:32:00+09:00",
-     "by": "digitaltoday.co.kr"
-    },
-    {
-     "title": "' 해킹 쇼크' 증권사들 해외 IP 빗장 꽁꽁… 한투·대신증권 등 웹 접속 ...",
-     "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=771221",
-     "t": "2026-12-24T06:10:00+09:00",
-     "by": "consumernews.co.kr"
     }
    ]
   },
   {
    "name": "렉스턴 PHEV",
-   "count": 16,
+   "count": 15,
    "items": [
     {
      "title": "[비즈+]KGM, 첫 플러그인 하이브리드 '렉스턴 PHEV' 공개…4390만원부터",
@@ -75,7 +75,7 @@
   },
   {
    "name": "개인정보 유출",
-   "count": 15,
+   "count": 14,
    "items": [
     {
      "title": "홈플러스, 직원 8700여명 개인정보 유출 …고객 피해 정황 없어",
@@ -183,8 +183,14 @@
   },
   {
    "name": "보안",
-   "count": 12,
+   "count": 13,
    "items": [
+    {
+     "title": "[이나인페이 IPO 재점검] ④이사회도 공모자금도 '보안은 뒷전'",
+     "link": "https://theviewers.co.kr/View.aspx?No=4370303",
+     "t": "2026-12-24T07:02:00+09:00",
+     "by": "theviewers.co.kr"
+    },
     {
      "title": "AI로 해킹 빨라지는데…韓, 보안 패치 기한·책임 명문화 시급",
      "link": "https://www.etnews.com/20261223000326",
@@ -208,12 +214,6 @@
      "link": "https://byline.network/?p=9004111222633203",
      "t": "2026-12-23T21:48:00+09:00",
      "by": "byline.network"
-    },
-    {
-     "title": "크라켄 공동 CEO \"거래소 보안 은 시스템 넘어 사람과 운영까지 살펴야\"",
-     "link": "https://www.tokenpost.kr/news/cryptocurrency/459526",
-     "t": "2026-12-23T21:18:00+09:00",
-     "by": "tokenpost.kr"
     }
    ]
   }

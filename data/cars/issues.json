@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:53:55.491969+09:00",
+ "updated": "2026-12-24T07:10:47.916626+09:00",
  "car": [
   {
    "name": "렉스턴 PHEV",
@@ -39,8 +39,14 @@
   },
   {
    "name": "현대차그룹",
-   "count": 29,
+   "count": 22,
    "items": [
+    {
+     "title": "[보스턴다이내믹스 리스크] 현대차그룹이 품은 로봇기업… 작동 오류에...",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088208",
+     "t": "2026-12-24T07:06:00+09:00",
+     "by": "newsclaim.co.kr"
+    },
     {
      "title": "현대차그룹, 완성차 생산기지 재편에…현대글로비스 '中 수출·종합물류...",
      "link": "https://www.newsis.com/view/NISX20261223_0003921591",
@@ -64,12 +70,6 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3460124",
      "t": "2026-12-23T21:34:00+09:00",
      "by": "newscj.com"
-    },
-    {
-     "title": "\"아틀라스가 로보택시 배웅\"… 현대차그룹, CES 앞두고 티저 공개",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004069",
-     "t": "2026-12-23T20:28:00+09:00",
-     "by": "it.chosun.com"
     }
    ]
   },
@@ -106,42 +106,6 @@
      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455204",
      "t": "2026-12-23T16:54:00+09:00",
      "by": "businesspost.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "박민우",
-   "count": 23,
-   "items": [
-    {
-     "title": "박민우 현대차·기아 AVP본부장 사장, '2026 자동차인' 산업부문 혁신상",
-     "link": "http://www.inews24.com/view/9991043",
-     "t": "2026-12-22T20:46:00+09:00",
-     "by": "inews24.com"
-    },
-    {
-     "title": "박민우 현대차 AVP본부 사장, '2026 자동차인' 혁신상 수상",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250368.html",
-     "t": "2026-12-22T20:06:00+09:00",
-     "by": "biz.newdaily.co.kr"
-    },
-    {
-     "title": "'2026 자동차인'에 박민우·정대진 등 4명 선정",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026122216044484796",
-     "t": "2026-12-22T19:42:00+09:00",
-     "by": "busan.com"
-    },
-    {
-     "title": "박민우 현대차그룹 사장 \"플레오스 커넥트 시작에 불과…혁신 속도 높일...",
-     "link": "https://www.hankyung.com/article/202612226347g",
-     "t": "2026-12-22T19:28:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "자동차기자협회, 올해의 혁신상에 박민우 현대차그룹 AVP본부 사장 선정",
-     "link": "https://www.hankyung.com/article/202612225484g",
-     "t": "2026-12-22T19:17:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },
@@ -214,6 +178,42 @@
      "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2428821",
      "t": "2026-12-23T22:18:00+09:00",
      "by": "webeconomy.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "공공기관",
+   "count": 17,
+   "items": [
+    {
+     "title": "[긴급진단] 제2차 공공기관 지방이전 174곳 확정, 한국은행 이전비 최소...",
+     "link": "https://www.newswhoplus.com/news/articleView.html?idxno=77941",
+     "t": "2026-12-24T05:00:00+09:00",
+     "by": "newswhoplus.com"
+    },
+    {
+     "title": "원주에 공공기관 18곳 이전 확정…보건·의료산업 집적화 속도",
+     "link": "https://www.ekn.kr/web/view.php?key=20261223028397560",
+     "t": "2026-12-23T22:38:00+09:00",
+     "by": "ekn.kr"
+    },
+    {
+     "title": "정부, 수도권 공공기관 174곳 지방 이전…내년 하반기 본격 추진",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791582",
+     "t": "2026-12-23T20:54:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "이원택 전북지사 “공공기관 이전 발판, 韓 최고 금융·농생명타운 조성...",
+     "link": "https://biz.chosun.com/topics/topics_social/2026/12/23/BUCXGQVIS5CF3LCWITR3HZGKVY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-23T18:45:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "구자열 원주시장 \"공공기관 18곳 원주 이전 확정\"…임직원 약 2300명",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791456",
+     "t": "2026-12-23T18:32:00+09:00",
+     "by": "gukjenews.com"
     }
    ]
   }

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-24 06:53 (한국 시간)
+갱신: 2026-12-24 07:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 50건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능, 부작용
 - **독감** (질환·증상, 기사 41건) · 많이 다룬 방향: 에 좋은, 부작용
@@ -18,6 +18,8 @@
 - **프로바이오틱스** (영양제, 기사 7건)
 
 ## 최근 24시간 건강 소식
+- [건강꿀팁] 겨울엔 '이것'의 색을 기록해 보세요…병원에 갈 때를 알려... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185948
+- 미세먼지 경보 효과 있다?… "실제 응급실 방문 줄어" (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71777
 - 담백한 맛에 필수아미노산 듬뿍…지금 먹기 좋은 참조기 (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34384
 - KT&G, 건강기능식품 브랜드평판 1위…LG생활건강·HK이노엔 順 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517479
 - 매일 먹거나 석 달에 한 번 맞거나…편두통 맞춤 치료 시대 열린다 (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=71063
@@ -46,5 +48,3 @@
 - 2030 통풍 환자, 신장·방광암 위험 높아 (chosun.com) https://www.chosun.com/medical/2026/12/24/OYNHIEMKONGWFAOKDRMXCGNSDQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - [Dr.이은봉의 의학 연구 다이제스트] 운동 하면 부정맥 악화된다? 꾸준히... (chosun.com) https://www.chosun.com/medical/2026/12/24/6PLC7IAJI5EXFAFO2PUC33UCKQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 환자마다 다른 항암제를 만든다…맞춤형 mRNA 암 백신 시대 눈앞 (g-enews.com) https://www.g-enews.com/view.php?ud=202612232332292331fda4f5ab74_1
-- 계룡시, 한국국방연구원 500여 명 유치로 7만 자족도시 시험대 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=521612
-- 운동 끝나자마자 단백질 안 마시면 근육 다 날아간다? '30분 골든타임'의... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854668

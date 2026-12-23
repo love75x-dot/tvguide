@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-24 01:31 (한국 시간)
+갱신: 2026-12-24 02:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **렉스턴 PHEV** (언론사 60곳)
    - KGM, 中 체리차와 만든 4000만원대 ‘렉스턴 PHEV’ 공개 https://www.chosun.com/economy/auto/2026/12/24/YQVYKXGPK5AGPODHYYIVCXDO2A/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -54,7 +54,7 @@
    - 배달 오토바이 막은 청담동 고급 아파트…배달로봇 도입도 '반대' https://view.asiae.co.kr/article/2026122320525434812
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 37곳)
+1. **해킹** (언론사 36곳)
    - 한국신용카드결제 해킹 …카드번호 유출 에 병원 환자 정보 까지 https://www.ppss.kr/news/articleView.html?idxno=328374
    - 한전 " 해킹 으로 비공개 군사자료 6건 유출 " https://weekly.hankooki.com/news/articleView.html?idxno=7200422
    - 한전 "지난달 해킹 사건때 비공개 군사 정보 6건 유출 " https://news.jtbc.co.kr/article/NB12334565?influxDiv=NAVER
@@ -70,7 +70,7 @@
    - 美 반도체 수출통제 강화… 中은 보복 경고, EU·日도 반발 https://www.chosun.com/economy/tech_it/2026/12/24/D4BLU7GYOJBGNO3I7I5CVU2O2Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 미중 반도체 패권전쟁, 다시 격랑 속으로...트럼프는 진퇴양난 https://www.dongponews.net/news/articleView.html?idxno=62493
    - " 반도체 ·데이터센터로 원자력 중요성 증대…국민 공론화 과정에도 반영... http://www.e-platform.net/news/articleView.html?idxno=108195
-5. **보안** (언론사 18곳)
+5. **보안** (언론사 17곳)
    - 연말 금융사기 주의…가족과 함께 보안 점검하세요 https://www.radiokorea.com/news/article.php?uid=513564
    - 스타크래프트2, 악성코드 유포 정황… 게임 콘텐츠 유통망 보안 비상 https://www.gameshot.net/common/con_view.php?code=GA6b2bda6a54ae7
    - [기고] 양자·AI 위협 앞에 선 비트코인과 이더리움, 보안 과제는 https://byline.network/?p=9004111222633203
@@ -80,6 +80,8 @@
    - LG유플러스, 차량용 AI 에이전트 '익시 드라이빙' 출시 https://www.ziksir.com/news/articleView.html?idxno=158200
 
 ## 최근 자동차·오토바이 소식
+- ‘바가지’ 오명 벗고 맛집으로… 휴게소 한 상 달라질까 (kmib.co.kr) https://www.kmib.co.kr/article/20261223502139
+- 독일서 풀린 테슬라 주행보조…돈 먼저 낸 구형 차주는 대기 (g-enews.com) https://www.g-enews.com/view.php?ud=202612231757188619a1f309431_1
 - 황운하 의원, '자율주행 자동차 의 국내 안전기준 마련 및 제도화 로드맵... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=735725
 - 안양시, 시민 투표로 선정한 2026년 10대 뉴스 발표 (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2427584
 - 에스오에스랩, CES 2027 참가… 엔비디아 연동 자율주행 •피지컬 AI 경쟁... (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50257
@@ -98,10 +100,12 @@
 - 정선 오토바이 ·트럭 충돌 70대 사망 (kado.net) https://www.kado.net/news/articleView.html?idxno=2093645
 - PIIE 최다 조회 분석은 인도 성장률 추정 오류…트럼프 관세 ·중국 무역... (tokenpost.kr) https://www.tokenpost.kr/news/economy/459624
 - 기업이 찾아오는 강원, 미래모빌리티 산업 거점 도약 (kado.net) https://www.kado.net/news/articleView.html?idxno=2093538
-- 현대차 개발자 콘퍼런스 'Pleos 27' 참여 모집 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1076090
-- SK렌터카, 두 번째 차 고객 겨냥한 ‘세컨카 전용관’ 개설 (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612232354039990704
 
 ## 최근 IT 소식
+- 이란 드론서 엔비디아 로봇용 칩 발견…수출통제법 331대 0 통과에도 적... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185930
+- 내일부터 마약류 처방 전 ‘DUR 확인’ 의무화…수면내시경·미용성형도... (medigatenews.com) https://www.medigatenews.com/news/2021874299
+- 독일서 풀린 테슬라 주행보조…돈 먼저 낸 구형 차주는 대기 (g-enews.com) https://www.g-enews.com/view.php?ud=202612231757188619a1f309431_1
+- 웹젠, 뮤 온라인·썬 클래식도 공격 당해···국내·글로벌 대응 온도차 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029645
 - [뉴스이슈&비즈] 한은·농협 등 174곳 지방으로…노조 "선정 기준 뭐냐"... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82971
 - 한국신용카드결제 해킹 …카드번호 유출 에 병원 환자 정보 까지 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=328374
 - 갤럭시 S27 기본형, 긱벤치 멀티 1만745점…프로와 격차는 2%에 그쳤다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185926
@@ -118,7 +122,3 @@
 - 전자책에서 마트 가격표로… e페이퍼 영토 확장 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/24/QC5DFEDBMRAHXMUQ2AYJSUW7WE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 중국, '갈륨 불법 수출' 일본계 기업 2곳에 5억1855만 위안 벌금…공급망... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854679
 - 시장 “D램 내년부터 남아” 업계 “수년간 공급난” (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/24/CWP2KHH7BZGIXCKQXCMWBOXHKU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 美 반도체 수출통제 강화… 中은 보복 경고, EU·日도 반발 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/24/D4BLU7GYOJBGNO3I7I5CVU2O2Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- “운영비 필요하니 일감 주세요”… 자기주권형 AI 로 진화 가능성 (donga.com) https://www.donga.com/news/Economy/article/all/20261223/135257688/2
-- 미 의회, 중국·북한 등 겨냥 '차량 규제법' 채택…한국 업계도 '공급망... (voakorea.com) https://www.voakorea.com/a/us-connected-vehicle-security-act-south-korea/8239236.html
-- 창끝이 닿는 곳이 곧 타격 지점! 물리 기반 마상 창 시합 게임 '브레이크... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229504

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-24 01:31 (한국 시간)
+갱신: 2026-12-24 02:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '최초 공개' 심형탁♥사야 "쌍둥이 임신"···하루 동생 생겼다('슈돌... (기사 3건) https://news.nate.com/view/20261223n36347
 - '7년 열애' 정유미, ♥강타와 커플링 끼고 플리마켓 알바 "나 잘하냐?"... (기사 1건) https://news.nate.com/view/20261223n37419
@@ -25,17 +25,19 @@
 ## 최근 연예 기사
 - '노빠꾸' 김하영, 전 남친과 10년 간 애정 연기⋯"밥줄이 그것 뿐이라" (이투데이) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pM1VoVS1FNTM4a3VTcnFUN1BiU0JGclQtZkF5ZHZMRGlGM05Pc0hfREhOdDFYWnhlcENtMFdoQjlpUTJ0TDh2eURTQXpMeVNCUWxsTg?oc=5
 - 이연복, '흑백요리사 3' 티저 공개 전해…목란팀 응원 부탁 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFBraU94bDE3VW15Z2xiWllBb3EtR05paGtYMHNLNjZvaXZKTDFBSUVycjNWRmh2RUQ0UklsU3RRQWVPTVZUNkZwYzFicFhKblJtQmgwVG1nNElmNmxJa2VvdFBieWR4S1JSUVA2N2N3?oc=5
+- “아기 용품 버리지 마”…‘혼전임신’ 허경환, 결혼 발표 전 육아 암시 발언 ‘재조명’ (서울경제) https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuWmFiR1ZSRGx3Mk52bWNSbGktNW5GREZOSTBXMGI1ekpDTE1rWm53NktPSHBaUU81SHZsX1FjZkdvcjlMdW9Cc1BjZ2RWcXg5eUHSAVNBVV95cUxOVmZiZnBDTUdPQnN2eGlQclZjTUJkZWFiVHVVMVdiaTdzdDJxM0dwWVc4dXJFUEZjWXN2NUZHSkt4U3BIaHFvV1dnTk9GM2R2U1hkTQ?oc=5
 - '라디오스타' 쌈디, 존박의 힙합씬 장악에 맞불…"발라드신 먹겠다" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZamljaGtSWU8tVUVMRWFPUm1icXZpNkxwVEdaYUIyNTZqbUEwR19ETjB4ZGxpN19nVWphNkRwcWlBd1BzQjQ5SHluNFZXbi1YeXRHeVpKM1VFZmVWMGZpUkJwWWhsZw?oc=5
 - 김하영 "전 남친과 결별 후 10년 넘게 '서프라이즈' 동반 출연" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wb1l4TVdXaWt0T192bWpFVjc5WVBlMmV5N19heE5ZeWhZVlZzblZNZ3hCeDd4eFo1OUNQQ3ZocVEwVlBPbWZjZzAxRlJfcWhQMWVOamNpd0J4c2RHaVJRMdIBeEFVX3lxTE53Q0ZMR0Q1NTBaUlpDMU5CRXVLbEhPY3dKZFF0Nkxxek5PMDhvbG83Vk40bnRYZFZQWUhvOFJOY19QVUlYcG95QU1Yb3RDU0JxUWF6M0p5RTBaOUdXWTdSTXpMT3NOU1ZlNm0yR2RHOVFTcTA5UndJNw?oc=5
+- “하루 동생이 한 명이 아니었다”…심형탁·사야, 다섯 식구 된다 (뉴스와) https://news.google.com/rss/articles/CBMikAFBVV95cUxPQktJYzJQS3JuT0lwWTI5X3RkUEZNVjBIQS04UVJrTjk2TXpVYXJPRTBnczlqTW5La0Ria2htZ25xNVNVdkk4cllXTWxZcXdSYTVrN1hGUFdBbFJsOU9mVThYOWpyOGdfRTZiWV9iZ3V0dWV6eTdwV0lxR3lHUjgwWm1wYUFINy0wTXJHUmZ1a0Q?oc=5
 - 최홍만, 쌈디 위해 '인간 샌드백' 자처…펀치에도 "시원해" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE16ZnVpYkg3RzhlVkFuYXZkeUNhZk04dnBMLW41N3lXYURqQjJ6X3ZpNGJxRklQTEhVLW1ZSjdwUlZWZFhNMXNyNTJmQlhQQnFtVWszNkl4YWFNRThfZFZwaDZnSUE0Zw?oc=5
 - '스피드퀸' 전패에 결국 방출 위기…안현수, 마지막 팀 미션 제시 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMYkxMakw3RlNvMjFvWTlzbUdVd2p6UnN4R3ZXWXpBdlFXQ3RqdUVaUC1KUzNSdW0wWTR1VDhFM2FXRFNjOUR4Y2g1cm1QbV9qM1VsYTRIWHVWTk5kZzJuY09zM1Z4Zw?oc=5
 - 군 복무 중에도 이어온 사랑… 김우석·강나언, 2년 만에 결별 (금강일보) https://news.google.com/rss/articles/CBMiakFVX3lxTFBDR09BU2g4WkN2OXlCZUUxQjdpXzFrcGZHZDRpODRHSVZHRTQ3SDZmcDJRbWFJRnhoYmk2eWI5OWI1R1VMRWVTOTFPb19HVTVhOFY4V0RReDFhSVRQZEt1WFl5Rmw3U3Y4Z0E?oc=5
 - 소지섭·최대훈·손나은·서수민, `최고 시청률 23.1%` 김부장 주역들이 한 자리에 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HS1BGeDZFUlFJUjFXbEFNLXkxaEZaeDdmdjg0OTRtQ0xZWWJXUTFldURtX01xWm9VLVpDYmZXMGwxbjVzNVlBRWtyRU0xV214RXdHSDdROGtVWEVmc09BV2hNay1ldw?oc=5
 - “송혜교·블핑 제니까지”…수지, 연예계 마당발 인맥 (유퀴즈) [종합] (티브이데일리) https://news.google.com/rss/articles/CBMia0FVX3lxTE5Ic3ZWS1FxOGUxc1lPUkdJWFlURDB6U2lVVU9LUVZrRFU2ck5JbGFEazdlVGxZdnBVeXR2TFRlekh0RlZVT2Q5bWJHTTZ0bC1NM1RfZ3dpVERDQjBHYWpQUGsxdXJQQ2s0NzRj?oc=5
-- 6회 만 자체 최고 경신…유료 가입 25% ‘껑충’→첫회 풀버전 ‘무료’ 공개로 승부수 던진 韓 예능 (TV리포트) https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Ed1BPVDBKQ0U0T2c5bTZlbGNkcERQVGduN1c5U3g4RjBwZ29heVVKcEhiS2F2VG9iWXZBQm5iUnhvQV82MTF3ejl2QmtuRi1fWkg4OFJVUEdqSTl2bGJILWVpa9IBY0FVX3lxTE1Ed1BPVDBKQ0U0T2c5bTZlbGNkcERQVGduN1c5U3g4RjBwZ29heVVKcEhiS2F2VG9iWXZBQm5iUnhvQV82MTF3ejl2QmtuRi1fWkg4OFJVUEdqSTl2bGJILWVpaw?oc=5
 - ‘100일의 거짓말’ 美 타임이 뽑았다…올해 최고의 K드라마 1위, 이유 있었다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fckRIQ2xNc0p1ZEZvZTlxVzlvWkxZNjl2azRzQjFtWEVlNU1uMFYwWDhLZWl2RDk2aE9hamwzVUxnNy1ZSWxGWkd5ektFbGk5SmVMdzN3?oc=5
 - 와썹 나다, 비연예인과 깜짝 결혼 발표 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5nYTVVVVRvOERPUHYzcllJWmhTYV9BZDJtQ1ZRRkM2SzI4ZkN5clpDWTU4OXEyX09mNDF3OWNRbGJtVjQ0OUtURGw4anhwNmQ5Mm1rR3dGZWRnblJYYlZIMFBVbUFOVkh1c3B6OTRlNDlFUQ?oc=5
 - tvN, '에이판 스타 어워즈' 편성…후보 2026년 방영 드라마 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4Vk9XOGFOMEtTd1ZSV3U2NmNHNkszN3ViLWF3REpjcmRMdHNsdXRGckU1Zk1FbHpNZnV3RkpDbGdsc1VxRVpxLWNaMnZOMHhXaFcyOGhR?oc=5
+- 뮤직뱅크는 방송이 없어도 순위가 발표돼요! 연말에는 컴백하는 아이돌이 없기 때문에 음원 성적이 좋은 | SpinSpin 리퀘박스 (Howl.link) https://news.google.com/rss/articles/CBMiO0FVX3lxTFBpRzlhZHNkdG9iX1pJYXF3cDJQenNRS1kyRm1zaWttN1VjRGZZSDlJYkUzMlZaaGpwdHhj?oc=5
 - 조혜련 "여자 연예인 싸움 1위? 노사연…나는 3위" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE95YUlOaFlsbzNuOEFPTUVPVlJzOFQ3ZUJFaEktZFdkaFh4bEJUQ05DSHhiTGQ2ZEJFSElGbGtndUwzZ21ObUR0UUxWSzVsZTduR0JKZmZsZHBXLW9FTm82cw?oc=5
 - [영상] 전소영, '심쿵 유발 손키스'(APAN 스타 어워즈) (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE55RV9rY0xWaG9SRE5fZDBUNEVCMlYyMjEtVVBEbFlRcVh6eEQ4NkxacV9OUms4bHNPTFJSdG1LRjI3QUVKLVNVWmpzZXZOaGdWX1A3RGgzOGdSd1FFd2dpYV9ycjhUcnlwUU1qM1BqRVE1d3R0?oc=5
 - [영상] 클라라, 시상식 참석 근황 '한 마리 백조같은 우아한 포즈'(APAN 스타 어워즈) (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5oQjRyUk1NTGR2VTE2VXpTRXBsR1FkTVcyMl84S2kxTUV3cWtUQjRMM1B4dXppYjlIb0cxRmJjRUNKLWFrZUVyZ1NFeG43ZkMwdVZCcnotMm1UMTJUXy1QQjRiTkVscmhVc09pc2RlTkVWSG05?oc=5
@@ -51,5 +53,3 @@
 - '심형탁♥' 사야, 쌍둥이 임신 직접 고백 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE5mMXlYcVk0Rm1kQjFYbFhSZHRQOTVzb19aR05mRGZrbUpSMk5vOXVmZU5UZVl6Zi1NcnZldXEzcjR0TlNZRDNaTkx3Uy1XV2JjTmVaT3VkcnEzdXczaFBGVXV5dzc5dHA1bzFGMUl3?oc=5
 - 채시라, 한국 드라마 여정 돌아보더니 환한 미소 담은 근황 [MHN:피드] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZSDBDMFl3MnVfY0VsQVpLa2hudHJQaVA1YjUxbGNaWkVaNVVZMUNEU1VFeFFZUEZlTVdvSGhhQUJieEpJcUVzcVZJWFYwcDhybGxmcGNIamNHQ042cjBQR3k3WQ?oc=5
 - ‘문무’ 이현욱, 피 묻은 얼굴에 왕좌 실루엣까지…결방 달랠 스페셜 포스터 공개 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jdHI4SFpNS2FUYU8yV3J2RFdlTXFLV0E2RlcwMW1WX0ZxVWVpdHg0REs2aUszZWZtZnNxbEZ4WDhMMlEzOUV6aWdVV0R3UDE3cG1feEhR?oc=5
-- '영재발굴단' 최초의 '개미 영재' 유채아 등장 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE5EYXlDVDNULV9aaWdxVlNlLUZYN3o0cWwyMzVPOVlIcXdUQ3hyNVlhS3VzRTlLNWFNVmt4aG9Pb0Z2NlZuaGEtbWVmSVlIejJmNGRxVlp2Yjg4LWpXM3ZCSlpzUE9QcTJtdHM4VWZR?oc=5
-- '생로병사의 비밀' 어깨 통증, 방치하면 봉합 불가까지? (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE9DdGREdk5IRmtpX2xTaHA2enk1VHhzUjZPME9Ybkx6bmh5dWNsSzM2a2FiM3R1ZDJFd3oyZmJkZVVhTDdtYV9yWW9KblBMNmdNZ2VWcGVtcm9NUV9JcEpvQ3BZUHg5ZHV2eUt5elVR?oc=5

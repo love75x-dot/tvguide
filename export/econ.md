@@ -1,10 +1,10 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-24 01:31 (한국 시간)
+갱신: 2026-12-24 02:08 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 38곳)
+   - 남양주시, 제5차 광역 교통시행계획 철도 5개·도로 1개 노선 확정…송파... http://www.newstown.co.kr/news/articleView.html?idxno=726635
    - 오늘 오전 10시 강진~광주 고속도로 개통 …"새로운 도약 전환점" https://www.jnilbo.com/news/articleView.html?idxno=90000096966
    - "원인 제공자가" vs "적반하장"…정부·서울시, 'GTX 삼성역' 1500억 공방 https://news.tf.co.kr/read/life/2405106.htm
-   - 부산시의회, ' 철도 르네상스' 시대 연다…대중교통체계 대전환 모색 https://www.industrynews.co.kr/news/articleView.html?idxno=92158
 2. **부동산 호재** (언론사 19곳)
    - 대전시, '20년 숙원 혁신도시 완성 시동'... 19개 기관 2027년 입주 지원 https://www.newsworker.co.kr/news/articleView.html?idxno=521620
    - [사설] '원주혁 신도시 '를 '강원혁 신도시 '로 https://www.kado.net/news/articleView.html?idxno=2093599
@@ -25,22 +25,22 @@
    - 美 근원 PCE 물가 3.4% ↑…3년 만에 최고, 추가 긴축에 무게 https://view.asiae.co.kr/article/2026122401203937462
    - 미국 11월 PCE 물가 3.8%…연준 1월 금리 인상 가능성 커져 https://www.thefairnews.co.kr/news/articleView.html?idxno=98737
    - 미국 11월 PCE 물가 전년 대비 3.8%↑…근원 물가 는 3.4%↑ https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746964&ref=A
-7. **유지** (언론사 26곳)
+7. **금리 인상** (언론사 14곳)
+   - 美 11월 PCE 근원 물가, 3년만에 최고… 금리 인상 전망 지속 https://www.bloter.net/news/articleView.html?idxno=682303
+   - 3년 만에 최고 찍은 美 근원 물가…내년 추가 금리 인상 힘 실린다 https://www.mt.co.kr/world/2026/12/24/2026122401570697644
+   - 미국 11월 PCE 물가 3.8%…연준 1월 금리 인상 가능성 커져 https://www.thefairnews.co.kr/news/articleView.html?idxno=98737
+8. **유지** (언론사 26곳)
    - 경기도, 42조 2562억 원 본예산 확정…시군 보조율 대부분 유지 http://www.newstown.co.kr/news/articleView.html?idxno=726627
    - 피치, 한국 신용등급 'AA-' 유지…등급 전망 '안정적' 유지 http://www.yonhapnewstv.co.kr/news/AKR20261224003549gDU
    - 피치, 한국 신용등급 ‘AA-’ 유지…“AI 수출 호황에 내년 3.7% 성장” https://www.globalepic.co.kr/view.php?ud=2026122323012334647cc35ccc5c_29
-8. **금리 인상** (언론사 12곳)
-   - 미국 11월 PCE 물가 3.8%…연준 1월 금리 인상 가능성 커져 https://www.thefairnews.co.kr/news/articleView.html?idxno=98737
-   - 미 11월 PCE 물가 3.8%↑ 3년 만에 최고치‥ 금리 인상 전망 커져 https://imnews.imbc.com/news/2026/world/article/10002786_36925.html
-   - 미 달러화 강세…美 PCE 발표 앞두고 금리 인상 경계 https://news.einfomax.co.kr/news/articleView.html?idxno=4451106
-9. **고속도 개통** (언론사 11곳)
-   - 오늘 오전 10시 강진~광주 고속도로 개통 …"새로운 도약 전환점" https://www.jnilbo.com/news/articleView.html?idxno=90000096966
-   - 강진~광주 고속도로 24일 개통 …남도 30분 생활권 https://www.ekn.kr/web/view.php?key=20261223020487426
-   - 강진-광주 고속도로 개통 식..내일(24) 오전 10시부터 통행 https://mpmbc.co.kr/NewsArticle/1551680
-10. **한은** (언론사 20곳)
+9. **한은** (언론사 20곳)
    - [뉴스 이슈 &비즈] 한은·농협 등 174곳 지방으로…노조 "선정 기준 뭐냐"... http://www.issuenbiz.com/news/articleView.html?idxno=82971
    - 한은 “올해 금리인상으로 2년뒤 서울 집값 11.3% 하락 효과” https://www.donga.com/news/Economy/article/all/20261223/135257673/2
    - [사설] 금감원·국책은행 서울 남고, 한은만 세종 가는 기준 뭔가 https://www.hankookilbo.com/news/article/A2026122312220003827?did=NA
+10. **고속도 개통** (언론사 10곳)
+   - 오늘 오전 10시 강진~광주 고속도로 개통 …"새로운 도약 전환점" https://www.jnilbo.com/news/articleView.html?idxno=90000096966
+   - 강진~광주 고속도로 24일 개통 …남도 30분 생활권 https://www.ekn.kr/web/view.php?key=20261223020487426
+   - 강진-광주 고속도로 개통 식..내일(24) 오전 10시부터 통행 https://mpmbc.co.kr/NewsArticle/1551680
 
 ## 신청 마감 임박
 - 통합 신청 서 연내 제출해야 하는데…충남대 통합 재심의는 내년? (마감 2026-12-31) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745563&ref=A
@@ -52,6 +52,18 @@
 - 컴투스, AI 게임 개발 인재 발굴 나선다…공모전 상금 4000만원 (마감 2027-02-25) https://www.dizzotv.com/site/data/html_dir/2026/12/23/2026122380186.html
 
 ## 최근 24시간 소식
+- 美 11월 PCE 근원 물가, 3년만에 최고… 금리 인상 전망 지속 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=682303
+- [데스크칼럼] 病 주고 毒 주는 '국민배당금' (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517413
+- 서울을 비운다고 균형발전이 될까[정철근칼럼/정철근] (mt.co.kr) https://www.mt.co.kr/opinion/2026/12/24/2026122209414570715
+- 3년 만에 최고 찍은 美 근원 물가…내년 추가 금리 인상 힘 실린다 (mt.co.kr) https://www.mt.co.kr/world/2026/12/24/2026122401570697644
+- 임핀지, 제한 병기 소세포폐암 급여 확대 첫 관문 통과…플루빅토는 불... (medigatenews.com) https://www.medigatenews.com/news/3097452925
+- 비트파이넥스, "비트코인 새 최고가 경신은 2028년 이후" (khgames.co.kr) https://www.khgames.co.kr/news/articleView.html?idxno=311663
+- 국민연금 공단, 지역 주민들과 함께하는 'NPS 송년음악회' 개최 (jbsori.com) http://www.jbsori.com/news/articleView.html?idxno=18412
+- 딸기모종·땅콩·비트·콜라비에 농작물재해 '준보험' 첫 도입 (ikpnews.net) http://www.ikpnews.net/news/articleView.html?idxno=72360
+- 국민도 정책도 '밥상 물가 ' 허상 떨쳐내야 (ikpnews.net) http://www.ikpnews.net/news/articleView.html?idxno=72361
+- 남양주시, 시민주권시대 비전 담은 민선 9기 100대 공약 확정 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726638
+- 금리 올려도 가계대출 다시 증가...자영업자 이자 부담 '껑충' (ytn.co.kr) https://www.ytn.co.kr/_ln/0102_202612240131257811
+- 남양주시, 제5차 광역 교통시행계획 철도 5개·도로 1개 노선 확정…송파... (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726635
 - 오늘 오전 10시 강진~광주 고속도로 개통 …"새로운 도약 전환점" (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000096966
 - [뉴스 이슈 &비즈] 한은·농협 등 174곳 지방으로…노조 "선정 기준 뭐냐"... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=82971
 - 포항제철소, 장애인 체육·자립·예술 지원…지역사회와 따뜻한 동행 (ajunews.com) https://www.ajunews.com/view/20261222151449655
@@ -70,15 +82,3 @@
 - 땅값 ‘0원’ 파격 조건 내건 대구, 돔구장 유치에 사활 (kmib.co.kr) https://www.kmib.co.kr/article/20261223501892
 - 내년 서울 집값 '상저하고'…전셋값은 3.7%↑ (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261224004951B1p
 - 美 근원물가 상승률 3년 만에 최고… 연준, 내년 1월 또 금리 올리나 (chosun.com) https://www.chosun.com/economy/int_economy/2026/12/24/4DOJUNC6JRFVRG76AIOFDDZE74/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 경기도, 수원·광명 돔구장 동반 유치 나섰다 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726626
-- 인구 1년 새 1만 3,000명 줄어 (koreatimes.com) https://www.koreatimes.com/article/11636548?utm_source=naver
-- 韓銀 세종, 농협 전북… 174개 기관 지방 보낸다 (chosun.com) https://www.chosun.com/economy/real_estate/2026/12/24/P7W7XV46NJFTNNZE6FVFWL43X4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 부산 간다던 産銀은 서울 남고… 느닷없이 韓銀 세종행 (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/24/JEC6EWNUL5EGDDLQG3JXWT7DLI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 기준도 없고 협의도 안해… 정치 논리로 흩뿌리는 공공기관 이전 (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/24/2O3F2L3QVBEB7D7TR3AZTEM4HQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- '검 키우기'에서 시작된 70만 장의 성과, 대학생 1인 개발작 '포지택스'... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229508
-- “우린 공공기관도 아닌데 왜 이전하나” 농협·수협·새마을금고 일제... (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/24/EKVQ373M6JDFLCM2WY4RWDK33U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 경기도, 42조 2562억 원 본예산 확정…시군 보조율 대부분 유지 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726627
-- 경기도, 민선 9기 첫 조직개편 맞춰 실·국장급 18명 인사 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94674
-- 주름 깊어지는 택시… 기사 절반이 65세 이상 (chosun.com) https://www.chosun.com/national/transport-environment/2026/12/24/WQERQY3PRBA6NDQIEIV7OJIHTQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 교회는 공간 내주고 지자체는 비용 대고… 서울수정교회의 지역 섬김 새... (kmib.co.kr) https://www.kmib.co.kr/article/20261224500012
-- 온타리오 푸드뱅크 찾는 노인 56%가 여성… (koreadaily.com) https://www.koreadaily.com/article/20261223073447768

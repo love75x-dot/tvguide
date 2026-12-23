@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-24T01:31:33.521354+09:00",
+ "updated": "2026-12-24T02:08:34.899174+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
    "count": 38,
    "pinned": true,
    "items": [
+    {
+     "title": "남양주시, 제5차 광역 교통시행계획 철도 5개·도로 1개 노선 확정…송파...",
+     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726635",
+     "t": "2026-12-24T01:31:00+09:00",
+     "by": "newstown.co.kr"
+    },
     {
      "title": "오늘 오전 10시 강진~광주 고속도로 개통 …\"새로운 도약 전환점\"",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000096966",
@@ -46,12 +52,6 @@
      "title": "이상일 용인특례시장, 경강선 연장 5년 전 노선 제시에 국토부 설명 요...",
      "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726622",
      "t": "2026-12-23T23:33:00+09:00",
-     "by": "newstown.co.kr"
-    },
-    {
-     "title": "용인특례시, 1조 9091억 원 도로 사업 정부 심의 통과…이상일, 제2용서고...",
-     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726620",
-     "t": "2026-12-23T23:32:00+09:00",
      "by": "newstown.co.kr"
     }
    ]
@@ -264,6 +264,42 @@
    ]
   },
   {
+   "name": "금리 인상",
+   "count": 14,
+   "items": [
+    {
+     "title": "美 11월 PCE 근원 물가, 3년만에 최고… 금리 인상 전망 지속",
+     "link": "https://www.bloter.net/news/articleView.html?idxno=682303",
+     "t": "2026-12-24T02:08:00+09:00",
+     "by": "bloter.net"
+    },
+    {
+     "title": "3년 만에 최고 찍은 美 근원 물가…내년 추가 금리 인상 힘 실린다",
+     "link": "https://www.mt.co.kr/world/2026/12/24/2026122401570697644",
+     "t": "2026-12-24T01:58:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "미국 11월 PCE 물가 3.8%…연준 1월 금리 인상 가능성 커져",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98737",
+     "t": "2026-12-24T00:58:00+09:00",
+     "by": "thefairnews.co.kr"
+    },
+    {
+     "title": "미 11월 PCE 물가 3.8%↑ 3년 만에 최고치‥ 금리 인상 전망 커져",
+     "link": "https://imnews.imbc.com/news/2026/world/article/10002786_36925.html",
+     "t": "2026-12-24T00:12:00+09:00",
+     "by": "imnews.imbc.com"
+    },
+    {
+     "title": "미 달러화 강세…美 PCE 발표 앞두고 금리 인상 경계",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451106",
+     "t": "2026-12-24T00:12:00+09:00",
+     "by": "einfomax.co.kr"
+    }
+   ]
+  },
+  {
    "name": "유지",
    "count": 26,
    "items": [
@@ -300,78 +336,6 @@
    ]
   },
   {
-   "name": "금리 인상",
-   "count": 12,
-   "items": [
-    {
-     "title": "미국 11월 PCE 물가 3.8%…연준 1월 금리 인상 가능성 커져",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98737",
-     "t": "2026-12-24T00:58:00+09:00",
-     "by": "thefairnews.co.kr"
-    },
-    {
-     "title": "미 11월 PCE 물가 3.8%↑ 3년 만에 최고치‥ 금리 인상 전망 커져",
-     "link": "https://imnews.imbc.com/news/2026/world/article/10002786_36925.html",
-     "t": "2026-12-24T00:12:00+09:00",
-     "by": "imnews.imbc.com"
-    },
-    {
-     "title": "미 달러화 강세…美 PCE 발표 앞두고 금리 인상 경계",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451106",
-     "t": "2026-12-24T00:12:00+09:00",
-     "by": "einfomax.co.kr"
-    },
-    {
-     "title": "세 차례 금리 인상 효과로 내년 집값 6.5% 하락 전망",
-     "link": "https://www.joongang.co.kr/article/25490347",
-     "t": "2026-12-24T00:01:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "美 11월 근원 물가 3년 만에 최고…추가 금리 인상 압박(종합)",
-     "link": "https://www.news1.kr/world/usa-canada/6397262",
-     "t": "2026-12-23T23:43:00+09:00",
-     "by": "news1.kr"
-    }
-   ]
-  },
-  {
-   "name": "고속도 개통",
-   "count": 11,
-   "items": [
-    {
-     "title": "오늘 오전 10시 강진~광주 고속도로 개통 …\"새로운 도약 전환점\"",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000096966",
-     "t": "2026-12-24T01:30:00+09:00",
-     "by": "jnilbo.com"
-    },
-    {
-     "title": "강진~광주 고속도로 24일 개통 …남도 30분 생활권",
-     "link": "https://www.ekn.kr/web/view.php?key=20261223020487426",
-     "t": "2026-12-23T22:38:00+09:00",
-     "by": "ekn.kr"
-    },
-    {
-     "title": "강진-광주 고속도로 개통 식..내일(24) 오전 10시부터 통행",
-     "link": "https://mpmbc.co.kr/NewsArticle/1551680",
-     "t": "2026-12-23T22:02:00+09:00",
-     "by": "mpmbc.co.kr"
-    },
-    {
-     "title": "고속도로 개통 의 두 얼굴..기대와 빨대 효과",
-     "link": "https://mpmbc.co.kr/NewsArticle/1551681",
-     "t": "2026-12-23T22:00:00+09:00",
-     "by": "mpmbc.co.kr"
-    },
-    {
-     "title": "강진~광주 고속도로 24일 개통 …이동시간 절반 단축",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897972",
-     "t": "2026-12-23T21:44:00+09:00",
-     "by": "hansbiz.co.kr"
-    }
-   ]
-  },
-  {
    "name": "한은",
    "count": 20,
    "items": [
@@ -404,6 +368,42 @@
      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322612",
      "t": "2026-12-24T00:00:00+09:00",
      "by": "wolyo.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "고속도 개통",
+   "count": 10,
+   "items": [
+    {
+     "title": "오늘 오전 10시 강진~광주 고속도로 개통 …\"새로운 도약 전환점\"",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000096966",
+     "t": "2026-12-24T01:30:00+09:00",
+     "by": "jnilbo.com"
+    },
+    {
+     "title": "강진~광주 고속도로 24일 개통 …남도 30분 생활권",
+     "link": "https://www.ekn.kr/web/view.php?key=20261223020487426",
+     "t": "2026-12-23T22:38:00+09:00",
+     "by": "ekn.kr"
+    },
+    {
+     "title": "강진-광주 고속도로 개통 식..내일(24) 오전 10시부터 통행",
+     "link": "https://mpmbc.co.kr/NewsArticle/1551680",
+     "t": "2026-12-23T22:02:00+09:00",
+     "by": "mpmbc.co.kr"
+    },
+    {
+     "title": "고속도로 개통 의 두 얼굴..기대와 빨대 효과",
+     "link": "https://mpmbc.co.kr/NewsArticle/1551681",
+     "t": "2026-12-23T22:00:00+09:00",
+     "by": "mpmbc.co.kr"
+    },
+    {
+     "title": "강진~광주 고속도로 24일 개통 …이동시간 절반 단축",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897972",
+     "t": "2026-12-23T21:44:00+09:00",
+     "by": "hansbiz.co.kr"
     }
    ]
   }

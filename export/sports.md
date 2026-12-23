@@ -1,10 +1,10 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-24 01:31 (한국 시간)
+갱신: 2026-12-24 02:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **이강인** (축구, 기사 56건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
+- **이강인** (축구, 기사 57건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
 - **K리그** (축구, 기사 49건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **손흥민** (축구, 기사 41건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **김민재** (축구, 기사 27건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
+- **김민재** (축구, 기사 28건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **이정현** (농구, 기사 22건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **KBO** (야구, 기사 20건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과
 - **강소휘** (배구, 기사 17건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
@@ -44,6 +44,12 @@
    - 조던, 개인 최다 30점…현대건설, 기업은행 제압 http://www.yonhapnewstv.co.kr/news/MYH20261223233551PcK
 
 ## 최근 24시간 스포츠 소식
+- "초대박!" ' 이강인 스승' 아틀레티코 마드리드 지휘 15주년…'스페인 축... (sportschosun.com) https://www.sportschosun.com/football/2026-12-24/202612240100139220010378
+- 추격포에 동점포까지… ‘최준용 12점’ 나가사키, EASL 6강 안착 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261224500532
+- 김도연, 발목·어깨 부상으로 '스피드퀸' 하차 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16308158
+- [오피셜] 전격 은퇴 '공식발표' '195cm·137kg' 엄청난 뱃살→그런데 세... (xportsnews.com) https://www.xportsnews.com/article/2231500
+- " 김민재 중요한 순간 더 신뢰받는 선수"...'獨 매체도 인정했다' KIM 바이... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122314064854048
+- “ 김하성 성적이 충분하지 않을 경우 DET는 대안을 찾을 겁니다” 풀타... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122401114870505
 - ' 이강인 날벼락' 합류 반년만 대변혁! 아틀레티코 '물갈이 시작'…르 노... (sportschosun.com) https://www.sportschosun.com/football/2026-12-23/202612240100138290010329
 - 손흥민 얼마나 대단했는지 이제 알겠나…'15경기 2골' 공격수 감싼 토트... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102714
 - '무조건 계약 파기' KIA, 500억설 대응할 생각 있을까…'미친 시장가' 슈... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-23/202612240100138790010354
@@ -68,9 +74,3 @@
 - '맨유보다 1계단 위' 입스위치, 감독 경질 사흘 만에 투헬 오른팔 빼온... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701354
 - '최강' 안세영 , 악재 또 겹쳤나? 15점제 이어 '비디오 챌린지 폐지+AI 판... (xportsnews.com) https://www.xportsnews.com/article/2231616
 - 亞컵 준비한다더니...우즈벡 날벼락, 모레노호에 0-2로 무너졌던 칸나바... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102713
-- "日서 '김도영' 모르는 코치 없다"…이승엽 말 맞았다→이대호 소뱅 레... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-23/202612240100138490010338
-- “안 울 줄 알았는데…” 진짜 마지막 작별인사 홍창기, 잠실구장 외야... (osen.co.kr) http://www.osen.co.kr/article/G1112926958
-- '김주원은 우리 NC 선수'...1년 만에 무효될 수 있는 '10년 310억' 계약, ... (osen.co.kr) http://www.osen.co.kr/article/G1112926942
-- [IS 포커스] 3주 만에 역대 최고 계약 재경신...선수 몸값 '뉴노멀' 도래 (isplus.com) https://isplus.com/article/view/isp202612230070
-- "몸값 정상화" vs "FA 자격도 못 얻는다" 연봉 삭감에 갈라진 배구계 (osen.co.kr) http://www.osen.co.kr/article/G1112926534
-- '이용규 이후 최악' 한화 잔혹사, '절반의 탈출'로는 만족 못 했나…'검... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553808078

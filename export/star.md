@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-25 02:08 (한국 시간)
+갱신: 2026-12-25 03:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '혼전임신' 가비, ♥로브와 '커플사진' 최초공개 "잘 살겠다" 당당 '럽... (기사 7건) https://news.nate.com/view/20261224n31747
 - '성형 의혹' 오나라, 시상식 직후 올린 영상 보니…비빔밥 먹방 "처묵... (기사 6건) https://news.nate.com/view/20261224n29511
@@ -7,12 +7,12 @@
 - 160만 원 의자에 1억 그림이 툭…'BTS' 뷔가 공개한 142억 '그사세' ... (기사 1건) https://news.nate.com/view/20261224n32322
 - [속보] 이상민, "40억 빚 대위변제" 이혜영 주장 정면 반박…"모두 사... (기사 2건) https://news.nate.com/view/20261224n27293
 - 서태지, 안타까운 근황 "부모님 기억 잃어 직접 돌봄 중"…은퇴설엔 선 그... (기사 1건) https://news.nate.com/view/20261224n28405
-- '막영애' 김현숙, 조희대 대법원장 탄핵소추 반발 대학생 공개 응원…"정신... (기사 1건) https://news.nate.com/view/20261224n04286
 - 신민아, 연말 맞아 2억 6천만 원 기부…17년째 이어온 변함없는 선행 (기사 1건) https://news.nate.com/view/20261224n22923
 - 차승원, '발연기 논란' 겪었던 설현 극찬…"이번 작품 최대 수혜자" (편스... (기사 1건) https://news.nate.com/view/20261224n31300
 - "눈치챈 분들 있을 것"…가비 영상에 나오던 그 남자, 예비 신랑이었다 (기사 1건) https://news.nate.com/view/20261224n29466
 - "돈이 원수다" "이제 쉬셨으면" '경도인지장애 고백' 전원주, 또 우려 쏟아... (기사 1건) https://news.nate.com/view/20261224n31122
 - [ST포토] 아이브 장원영, 얇아도 너무 얇은 허리 (기사 1건) https://news.nate.com/view/20261224n18438
+- 솔비♥이규한, 결혼 전부터 벌써 2세 압박…母 "결혼은 기정사실, 이제 손... (기사 3건) https://news.nate.com/view/20261224n31827
 - 송재희♥지소연, 4년 산 '한강뷰 집' 떠나는 속사정…"집값 엄청 올라, 70... (기사 1건) https://news.nate.com/view/20261224n31490
 - [속보] '나솔' 32기 옥순♥광수, 오늘(24일) 재혼…"또 실패할 순 없기에" (기사 1건) https://news.nate.com/view/20261224n11695
 - '전진♥' 류이서, '아시아나' 언급에 눈물 왈칵…승무원 지망생과 대화하다... (기사 2건) https://news.nate.com/view/20261224n30349
@@ -24,12 +24,14 @@
 
 ## 최근 연예 기사
 - 댄서 가비, 3세 연하 예비신랑과 결혼·임신 발표 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBcjRma2s2dkR4WmFaMmJYS0ZHZUxTM0dwb0gxYm9IWFRwRi1vRlpnMEt5Q2k0WjAyVG5oT1BuNXNOSXhOWTVLUXRnR1F5VElKQ1NvQ0xR?oc=5
+- ‘해리 포터’ 드라마로 재탄생⋯ 영화에 없던 이야기 담겨 (국민일보) https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HaWVOd0J3enl4NjJqbE9NdUxSaGtXQ3BUUHZ5U1Q2a0Z1RGUwd3hNbmZ2SlQ0OVpzX09hZ21SdWp5aHMxN1JoUFBKazM3NzljazQtalQ3UE0?oc=5
 - '그 누구보다도 2026년 KBS에서 맹활약했던 무적의 예능왕' 이찬원, 40주년 KBS 연예대상 시상식 참석 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFBaNWp5NWNvbWdmOUNTT096Q25HeF8xbkRpRzZvMHo4SHk5bG5VcXpfVHozaHZaVGJ5Z2p6Vy1nVHhVRWFIcG44RURad1l1QUUtcUVyczZxS1ZUdXZvTmRVWVByQXh3V1d0Z2FuQ0ZaZ0lGUQ?oc=5
 - '개코와 이혼' 김수미, 이혼 후 맞은 첫 연말…"올해도 우리 모두 수고 많았어요" (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxQUVNzVXdQWW50U3RGbjZJNno5RDh2REVyOUV0YjVpeE1GMmNlZW80ZGtHb0Vvd0pnQklsSkhUTkROdGpIWFhYYjJJODhDN0xhT3I4VTBzWjk3b214V2NfVXQ0TmN6N3I3LWtCazY3V25GUEU3aWlwV2h5cVlOTFg0bWtrWnNnTHJWbVpLNUt1SQ?oc=5
 - 손태진 트로트 합동 무대, 26일 KBS 연예대상서 공개 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE90bkgwVFVjTmxoTjRWU0E1TjZMSXV2ODBGWkIzbEFaQVYyQ2tDU2F3TVYyN3dKM2gxU3ZmdmxxSGh0MkRDSHlkSnZ0cw?oc=5
 - [연예계 PICK] 일제강점기 그린 김유정의 드라마, 美 타임도 반했다…올해 최고의 K드라마 1위 (데일리25) https://news.google.com/rss/articles/CBMibkFVX3lxTE9PVVhhTkdxYXJfb0RaNzFYTC01N250OEpCV1haZW8wTnhrclJYeTdCQzBqb25MRTVpaXdHbERXampDQWZfT251NVRldE94Vk1jUnItaVhreFI1QldVUlNXQmtwNmRpSy1lVjRMLWp3?oc=5
 - 美 타임 선정 ‘2026년 최고의 K-드라마’ TOP 10…김유정·박진영 ‘100일의 거짓말’ 1위 (와우투데이) https://news.google.com/rss/articles/CBMiVkFVX3lxTE05eHdSVTE1NkJSZnNYaHJLQzZYeG9JMjhLNUxkcFBWUC1YTjdzSGM1cWg0VHA3Sk84QjRabV9xTVRJcTEtM3EyenZERXR6a2V6YUtoZjhR?oc=5
 - 박지후, 뼈아픈 가사 실수로 14하트…박선주 “임영웅 보였다” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UYUN0ejdwNExBU1RHUnBYa2ZnNVVKU2szUU0xZU1hb2FhR3p3TWlmU0JPalVLRGUwVjVBWW1RcExlZ25fdXZxZnFhMVNwbHBLaUM1Q1hRalBRcW1uSlRNNml4Vm12QQ?oc=5
+- 울룰루카타 양털 어그 퍼 부츠 천연소가죽 클래식 겨울 윈터 부츠 (판다랭크) https://news.google.com/rss/articles/CBMiR0FVX3lxTE9hZ2tnTHU2ek5Sc1RqN01vcXd3VHp6b2pjYjAtdlVWV19PRms0OVpIRHpKcUFOT0VNdDd1eTBYLXVRSUd3ODhZ?oc=5
 - 고현정, 김원훈과 크리스마스 이브 데이트? 어깨 감싸고 `활짝` [MD★스타] (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BZGs2QkhzU0pLV2t5Q0trb2VGREtfNHF2REZ0V2RWMG1aNEp3dXZZRmo1cnZJX1lfMGY0Q29zam9PemozR1JrS1JmUU01NzFmaHNfU2ZvZW9SanZUUUMzcQ?oc=5
 - '옆에서 옷도 벗네' 20세 치어리더와 열애·동거설까지! 상대는 오타니에 홈런 맞은 같은 팀 대만 국대 투수 (머니투데이) https://news.google.com/rss/articles/CBMiakFVX3lxTE1Rd2NCWFRhRWlCWGxHRlg0bzdhOFpwdFpaRnczWEpQOV9IN1dWMzR2Y0JaNkFna1Y5OHBHMko5RWdtZlNZNmpsR19jcjNTS29GWjdYY0tBT01QbmdvVnMybHhGc1RLUllCT1HSAW9BVV95cUxQY3JoUElHY1ZmRjBQdVFUNE9jdjNZX05iNDBPSnlkSDdUb05EbVVfaVd2aHdHZDRJSzBDZVl5TFYyY2JxWEluZHJ4YkRhVmk0VE9xVm9MM1d0RVYycTdOZlc1MHd6VjFfVHkzUzF2bHM?oc=5
 - 가비, 혼전임신+결혼 발표하자마자 럽스타그램 “뜨거운 응원+관심 감사” [종합] (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE9nT1pDVkVkZFlFeHI2dzctZ3dDRjJUaDF2WWRXOFRLTW1ZTGJXOWNmc2hrMHZWZzlPbTJqeVoyekJVbzJhZU16U3dhQk8yLVM1YmhvT0p3di1NQ20xVVEtZ1pKUVQ1VE9Xd1A5XzZn?oc=5
@@ -40,7 +42,7 @@
 - '이규한♥' 솔비, 결혼식 축가 라인업 벌써 화려…포레스텔라에 러브콜 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxNMjV5RllLby1iamJZQzRMSTdONE1WZmdwZXFRS0txVjFQNzUtYUhKS0lMUXNMMU9YTjNCWkg5cG5tWUd3NFZpU0FOUkxVS2lBV09wNXRKaU1hZTVRUC1hU0wzSnE3d18wdWFkcUFwSGFEVnlxVkR6U0p5aWhzQzZ5dEFWMzI?oc=5
 - '로브♥' 가비, '결혼+임신' 발표하더니 바로 럽스타 시작...달달 커플샷 대방출 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hYWZ3WVVWckZoUXF1ZDJPMGw0MEdDLWlJckdZUnI0WHE5T3ZZeGtiZjV2X1BERDVDNm5kM05QdVpLLTFvaTFmRFBKdjJXdHc?oc=5
 - 조애나 가르시아 스위셔, 주연작 대신 선택된 새 드라마를 직접 찾은 배우 (Martin Cid Magazine) https://news.google.com/rss/articles/CBMitAJBVV95cUxNamk1Vm9tRTdDaEJzVFBmZUF6WmREU3NLc1dteko3SkxrQVlyUWZxc3AweGNJa0ZXVnJGN3lpMVBOcnNOeWR6eGJWVzBFS0lSaEZHTUNXcGNRd2FQdUZJZHpuc3pkX1laRnhZamxCN2RObkoxZTVkYS1Xdk9wc0lCeU9DSF9hLW9qd292NmdaR1JPSi1USjRSZlBlWmVSdDFVOEROX0JRd1hMZFR1YzY3NzA2RFlFbno3MndIcmY1S0dYTVBieDB1WTRUZHlQb0xHZnk0Zk95RW52VG1zOFFkWVlvV3VXLVZTWGFxOUswR0pjbmt5SzcyYWdvaUFGaFotZVFaRFdpN1MzRHlLX3dWc2VTMl9WVE01MGFlSktMZVlDVmNtN3huNUZ4OFBCT3JZUTVTaw?oc=5
-- ‘나솔’ 29기 상철 “女, 위로 6~7세 나이 차이까지 괜찮아” (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE84cllNdkVnZVF2R0N0R0w2bUVDVU1RMDkySG54UDVfSWJBU0RLYTBURC10RFlmLVZKSlg1dWtIVGtPeGRjTFlENG85bXRxM3JXOEo4OHBXTVgyQ0NTd0twQQ?oc=5
+- [단독] ‘대세’ 김생민, 이영자·전현무와 MBC 新예능 MC 발탁 (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lRXRodEN0V0VMVVpjblg2VWExQjlCVnBRUnRZOXBpT0U4VFlESDhrR1RHMVZtaE5UT1FwdEZnRWtmVE5OWFo0VE1DcWRRelhXSEtHdA?oc=5
 - 가비 로브 결혼 임신 발표…2년 넘게 만난 싱어송라이터와 내년 5월 출산 (CBC뉴스) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UZ0VscnYtX1A3QkEwcTlPbFgxNF9PZkRQQmd4X3hqVnkxQjFDaEgtXzJCT2tieTE3WFhtbWFqa1BqV0NlQWFhQkZRWmNpQXZXMXRNR19zYjQ4aFFHSHFSTG1vU1VYVFho?oc=5
 - 가비, 임신·결혼 발표 소감…“어느 때보다 행복, 육아로 활동 방향 틀 생각 없다” (매일경제) https://news.google.com/rss/articles/CBMiRkFVX3lxTE9TLVRJTGIzdWpnTGp6MzZKYlJYQTRtRG96VDQwVnBad1EzU1pmQkEtTzgxSnlwX1g5WTBVYVVZU3R5dDhfaGc?oc=5
 - [연예리포트] 크리스마스 극장가 승자는 누구인가…어벤져스와 듄의 흥행 대결 (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE1YMktkQThHeEtFNGRIMldETHZ4NnI2QVlXZm5YaWtFWjQxamJueXg2QjEya3otMEVqekVkLUhObWs3TzB0T0tBc0syRzdKUDZNUTZoMFhVdlJsLTI4dTg5cnRHejI0WEFXNXkyQm5yQQ?oc=5
@@ -51,5 +53,3 @@
 - 가비, 로브와 커플사진 공개…결혼·임신 발표 뒤 달달한 일상 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9rc24wTUhudnlNeDg4ZkRYMjZ5WW5NenBxU1V0RS1IcUJWUjR2Q0UzUnVhVDh2UWZCOXZPMGMtT2JEU3Q5ZkNnODdlMEhCdWsxRW1kLWQxV1ItLWN6MWlPbnBCWjJuVjdZelg1V2lPTnY0MUk?oc=5
 - 가비, ♥로브와 럽스타…임신·결혼 발표 후 "뜨거운 응원 감사" (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE04YkpHRjlDOGhkSnpqZE1SdnpmY1oyNERpOWNRX25zckE4VXZKa3ZSeXNkNjNKRkYzbU5JeVUxQzRPdDJlWVU3QUJXUktGSVRZVXRZR3BPRXBzNVVWWVE4TA?oc=5
 - '혼전임신·결혼 발표' 가비 심경…"가족에 안좋은 말 아껴달라" (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFB1ajVvYzl3Y2h5TW9VcXkzNW9HdHRKdUJYT0FfaFVNMl9lSDdPb1B3cGM4RkpQSUlCOHZ2MF9Ic3NGVWl4Q0IwSG9UaEpCODltNE51WVZXVncxT1RJSEtuT3oxRHJFWi1BdWNHZUxOcDcwRW_SAXhBVV95cUxOSGRfdUlKeWpORTUzbFFOaW1hWlRTQTB5WklOenFpZzRZODJoMjVaT01vUlBtWGFsR0Rwa2dQR3ZJSzBETDdEMTJZRmJLVWp3cVVNY0pDVmRqbUtqSHZhTGY0bWJWNXVibm1ybFhKTmhqRkdNc1Q4NTA?oc=5
-- '굿파트너2' 2막 돌입, 장나라와 권해효의 악연 향방에 쏠리는 관심 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFA5bV8wUjNzQXE0REprLUg5b21rVDZIVllPWDJhYVlzTnJ1QzVCV1M2RWNPUzduSFlad200eWhQbE5ab3QwWVpsRHBYbUtqZjNuaWVaTy1pOEFZNDduM0wwOGtRWTFFVlp6X3FNRzYydHFCZGvSAXhBVV95cUxQdUYxdHNJZktEWWh3b093SjAydmkxdUZYMGNOMVRiQmFrckI1MGNLRmpHU1RSTEVmWmlGNEt5cG9FeTJmSk02VUhuYXl3NjR6MFdYM0hBZjdZWkllOG5NYWJUNUNmUFk2QTdOd2tSRTBNVWNXbU9tRWk?oc=5
-- ‘100일의 거짓말’, 美 타임 선정 올해 최고의 K드라마 (글로벌이코노믹) https://news.google.com/rss/articles/CBMijAFBVV95cUxNYUFmY2hINm9EQkR4bzFUc01UeFFrMEw1ZXZTOVpSVzRzWDBQM2Z6VVlSbDJNLThKX1l2NVhNSDZNLW1GbldNUE84dVpWQnJHNWRrb3FyeDBfR1ZWMTRYM3RXTmFvdU9BUEZhREtMeHR0akdMNlkxVVdkeXAtVFNwY1ZXUC0zQ3UwWGo4Wg?oc=5

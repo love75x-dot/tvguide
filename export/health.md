@@ -1,8 +1,8 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-25 02:08 (한국 시간)
+갱신: 2026-12-25 03:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 47건) · 많이 다룬 방향: 에 좋은, 부작용
-- **혈당** (질환·증상, 기사 29건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
+- **혈당** (질환·증상, 기사 30건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
 - **폐암** (질환·증상, 기사 24건)
 - **유산균** (영양제, 기사 17건) · 많이 다룬 방향: 먹는 법
 - **혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 에 좋은
@@ -18,6 +18,7 @@
 - **프로바이오틱스** (영양제, 기사 7건)
 
 ## 최근 24시간 건강 소식
+- “하루 종일 혈당 안정적” 11kg 감량 안선영, 눈 뜨자마자 먹은 것… 뭐... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402165.html
 - “염증 쌓이고, 당뇨병 위험 급등”… 약사가 꼽은 ‘설탕 폭탄 음식’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302912.html
 - [기획] 독감 치료제 페라미플루, 1회 주사와 경구제 차이는 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=429589
 - 빵 좋아하는데 혈당이 걱정?…‘이렇게’ 먹으면 혈당 반응 최대 40% 줄... (kormedi.com) https://kormedi.com/?p=2931503
@@ -47,4 +48,3 @@
 - 고강도 운동, 남성 심방세동 위험 높이지 않아…운동선수가 증상 더 잘... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633605
 - 좋은 주치의 어떻게 찾을까…전문가들이 꼽은 선택 기준 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633540
 - 65세 이상 암 환자, 치료 결과 '최선·최악' 비교하니 의사결정 참여 높... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633542
-- 환자 몸속에서 직접 치료제 만든다…차세대 '체내 세포치료' 시대 성큼 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633546

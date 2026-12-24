@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T02:08:46.027484+09:00",
+ "updated": "2026-12-25T03:10:51.980860+09:00",
  "car": [
   {
    "name": "자율주행",
-   "count": 36,
+   "count": 35,
    "items": [
     {
      "title": "쏘카, 제주도·현대차 등과 손잡고 제주 자율주행 상용화 추진",
@@ -75,8 +75,14 @@
   },
   {
    "name": "반도체",
-   "count": 30,
+   "count": 31,
    "items": [
+    {
+     "title": "트럼프 \"반도체 수출통제법안에 곧 서명할 것\"",
+     "link": "https://www.newspim.com/news/view/20261225000007",
+     "t": "2026-12-25T02:58:00+09:00",
+     "by": "newspim.com"
+    },
     {
      "title": "반도체로 번 돈 AI에 푼다… SK하이닉스, 내년 13.4조 펀드 출자",
      "link": "https://www.kmib.co.kr/article/20261224501833",
@@ -100,18 +106,12 @@
      "link": "https://www.wikitree.co.kr/articles/1186256",
      "t": "2026-12-24T21:10:00+09:00",
      "by": "wikitree.co.kr"
-    },
-    {
-     "title": "최상엽 교수, 반도체 부가가치 576조 원… \"체감 경기는 달랐다\" ('이슈...",
-     "link": "https://mhnse.com/news/articleView.html?idxno=1750134",
-     "t": "2026-12-24T18:49:00+09:00",
-     "by": "mhnse.com"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 24,
+   "count": 25,
    "items": [
     {
      "title": "中 전기차 공세에… 日 ‘70년 맞수’ 도요타-닛산 손잡나",

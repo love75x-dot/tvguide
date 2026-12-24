@@ -1,5 +1,5 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-25 02:08 (한국 시간)
+갱신: 2026-12-25 03:10 (한국 시간)
 ## 지금 화제인 선수·팀
 - **손흥민** (축구, 기사 55건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **이강인** (축구, 기사 52건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
@@ -19,9 +19,9 @@
 
 ## 지금 스포츠 이슈
 1. **2연패 탈출** (언론사 9곳)
+   - '킨델란 27점·서채현 교체 적중' 흥국생명, SOOP 3-1 제압…2연패 탈출... https://www.jemin.com/news/articleView.html?idxno=855012
    - '세터 교체 카드 적중' 흥국생명 2연패 탈출! 요시하라 감독, 서채현 활... https://www.mydaily.co.kr/page/view/2026122422001885936
    - 흥국생명 2연패 탈출 5위 도약... SOOP에 3-1 역전승 https://www.mediafine.co.kr/news/articleView.html?idxno=97388
-   - 흥국생명 2연패 탈출+5위 도약!…킨델란 27점 폭발→최하위 SOOP 3-1 제압... https://www.xportsnews.com/article/2232050
 2. **연봉** (언론사 16곳)
    - 연봉 228% 뛰다… 두산 곽빈, 내년 시즌 10억 https://www.donga.com/news/Sports/article/all/20261225/135264728/2
    - 파격 넘어 충격, MVP가 8억인데...시장 질서 뒤흔든 10억 연봉, 도대체 ... https://www.sportschosun.com/baseball/2026-12-24/202612250100143810010780
@@ -30,10 +30,10 @@
    - '초대박' 韓 축구 드디어 손흥민 이을 에이스 나왔다! '2006년생' 김민수... https://mhnse.com/news/articleView.html?idxno=1750012
    - '대한민국 캡틴' 손흥민 새삼 대단하다...월드컵 우승하고 대표팀 은퇴... https://www.interfootball.co.kr/news/articleView.html?idxno=701428
    - [공식발표] 손흥민과 우승도 했었는데...'방출 명단' 히샬리송, 결국 토... http://www.osen.co.kr/article/G1112927538
-4. **흥국생명** (언론사 12곳)
+4. **흥국생명** (언론사 13곳)
+   - '킨델란 27점·서채현 교체 적중' 흥국생명, SOOP 3-1 제압…2연패 탈출... https://www.jemin.com/news/articleView.html?idxno=855012
    - "무슨 일인가 싶었다" 최하위에 일격 당한 흥국생명, 발 빠른 변화로 승... https://www.xportsnews.com/article/2232086
    - '세터 교체 카드 적중' 흥국생명 2연패 탈출! 요시하라 감독, 서채현 활... https://www.mydaily.co.kr/page/view/2026122422001885936
-   - [AI그래픽] 24일 KOVO 흥국생명-SOOP전 기록, 흥국생명 상대 범실 25-9 https://www.newspim.com/news/view/20261224001101
 5. **4연패 탈출** (언론사 7곳)
    - KB손해보험, 삼성화재 잡고 4연패 탈출 http://www.yonhapnewstv.co.kr/news/MYH20261224233739EHO
    - KB손해보험, '아히 트리플크라운' 앞세워 삼성화재 꺾고 4연패 탈출… 여... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437129
@@ -44,6 +44,9 @@
    - [사진]꽃사슴 황연주, 크리스마스 이브 루돌프 http://www.osen.co.kr/article/G1112927513
 
 ## 최근 24시간 스포츠 소식
+- '킨델란 27점·서채현 교체 적중' 흥국생명, SOOP 3-1 제압…2연패 탈출... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855012
+- '아시아축구 수준 떨어진다, 이름도 없는 팀과 경기 할 수 없어'…AFC 편... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122416021534919
+- ‘김주원이 310억이면 곽빈은 400억도 아깝지 않다’…토종 '에이스'에 ... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1750571
 - '초대박' 韓 축구 드디어 손흥민 이을 에이스 나왔다! '2006년생' 김민수... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1750012
 - "여신처럼 아름답다" 김연아의 영원한 라이벌 아사다 마오, 36세에도 여... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026706
 - 연봉 228% 뛰다… 두산 곽빈, 내년 시즌 10억 (donga.com) https://www.donga.com/news/Sports/article/all/20261225/135264728/2
@@ -71,6 +74,3 @@
 - [오피셜] 김민재 상대로 아무것도 못했지만 리그 최고 공격수…분데스... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122419555232608
 - 김민혁 1순위? 내부 FA 4명 아직 미계약→2027년 장기전 넘어가나…"사인... (xportsnews.com) https://www.xportsnews.com/article/2231871
 - 코미디언 닉 프로스트는 ‘이렇게’ 새로운 해그리드가 되었다 (gqkorea.co.kr) https://www.gqkorea.co.kr/2026/12/25/%ec%bd%94%eb%af%b8%eb%94%94%ec%96%b8-%eb%8b%89-%ed%94%84%eb%a1%9c%ec%8a%a4%ed%8a%b8%eb%8a%94-%ec%9d%b4%eb%a0%87%ea%b2%8c-%ec%83%88%eb%a1%9c%ec%9a%b4-%ed%95%b4%ea%b7%b8%eb%a6%ac%eb%93%9c%ea%b0%80/?utm_source=naver&utm_medium=partnership
-- 中 관영매체도 인정! '73승 2패·승률 97.3%' 안세영, 세계 배드민턴의 ... (osen.co.kr) http://www.osen.co.kr/article/G1112927444
-- '한화에서 5홈런' 이 선수가 '우승 청부사' 된다고? '소크라테스·나바로... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553814089
-- 김연아와 경쟁했던 日 피겨 스타, 빙판 위에서 보던 모습과 다르네... '... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/25/2026122420535130404

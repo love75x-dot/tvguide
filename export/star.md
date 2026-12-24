@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-25 07:44 (한국 시간)
+갱신: 2026-12-25 08:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '혼전임신' 가비, ♥로브와 '커플사진' 최초공개 "잘 살겠다" 당당 '럽... (기사 8건) https://news.nate.com/view/20261224n31747
 - '성형 의혹' 오나라, 시상식 직후 올린 영상 보니…비빔밥 먹방 "처묵... (기사 6건) https://news.nate.com/view/20261224n29511
@@ -12,7 +12,6 @@
 - "눈치챈 분들 있을 것"…가비 영상에 나오던 그 남자, 예비 신랑이었다 (기사 1건) https://news.nate.com/view/20261224n29466
 - "돈이 원수다" "이제 쉬셨으면" '경도인지장애 고백' 전원주, 또 우려 쏟아... (기사 1건) https://news.nate.com/view/20261224n31122
 - [ST포토] 아이브 장원영, 얇아도 너무 얇은 허리 (기사 1건) https://news.nate.com/view/20261224n18438
-- 솔비♥이규한, 결혼 전부터 벌써 2세 압박…母 "결혼은 기정사실, 이제 손... (기사 5건) https://news.nate.com/view/20261224n31827
 - 송재희♥지소연, 4년 산 '한강뷰 집' 떠나는 속사정…"집값 엄청 올라, 70... (기사 1건) https://news.nate.com/view/20261224n31490
 - '전진♥' 류이서, '아시아나' 언급에 눈물 왈칵…승무원 지망생과 대화하다... (기사 2건) https://news.nate.com/view/20261224n30349
 - '양재웅과 결혼 연기' 하니, 前남친 김준수와 10년 만에 재회하나 [MD이슈... (기사 1건) https://news.nate.com/view/20261224n26149
@@ -21,16 +20,27 @@
 - 고경표, 음주운전하다 청소차 들이받았지만 법정 안 서고 벌금형 (기사 1건) https://news.nate.com/view/20261224n28149
 - '강원래♥' 김송, 9시간 거상 수술 후 얼굴 공개…붕대도 없이 "생존신고" ... (기사 1건) https://news.nate.com/view/20261224n08784
 - 연예계 '주먹 서열' 나왔다…3위 조혜련, 2위 이영자, 대망의 1위는? (기사 1건) https://news.nate.com/view/20261224n19721
+- "내 자신 너무 싫어" 이지아, 눈물 고백 '결국'…48세 돌싱 삶 뭐길래 (기사 1건) https://news.nate.com/view/20261224n28648
 
 ## 최근 연예 기사
+- 대상은 4명 중 하나…’27.1%’ 소지섭→’상승세’ 장나라까지 볼거리 넘치는 ‘2026 SBS 연기대상’ (mhnse.com) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DRC1jNDNyTWxUY08tYklsSWRKSFZTNU10LUVvUXJ2RkNnRW5PZ0gzZ0NYWHA0THZBQWp6eXhmS2ViOE9ZWlF0dDU2S3hQMC1nYmt0LVdFMnItMl9RLVFzbXBpWQ?oc=5
+- 연말특선예능담합대회, 은지원·수호·에스쿱스·이수근 만장일치 여행 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFBvODQxSThLVC1kRUh5YWFzTTNYZGpQODlXWW9BOFllc1VGRElSLUVRTWpkMkRNR2tpLUU4R0wyWm1NWWlDZFNnQ0NKUjVDbzRMMHJiZWpYUGl0ZTJNTkZOcFVtMFNUeHVwY1RDWHBNLW1QQQ?oc=5
+- 김우빈 ‘기프트’와 야구 드라마 맞대결…한효주·공명 ‘너의 그라운드’ 오늘(25일) 첫방 [돌파구] (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZN0g3Q3ZBQWwwd2Jxc3dKdVRUQjhKaHBjcUkzeXpHeDhCODNPRUdjWUR2VHVQME45Z2h0SjFLcXZrVHVSellCbjJmY3ZBZEVGZzBFeHRRbHdhakt0MVdaaldzd3ItQQ?oc=5
+- '신민아♥' 김우빈, 드라마 촬영 중..'이선빈♥' 이광수 버블에 댓글 '포착' [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE8yMkFGM1lTTlVoSkdScXVXN1J3Z04xdzczbkdwMHJzRlZjU1BxT20tbGwza0p1ZDVkUVVQYkoybUxpT3BFSm5DR096S2xlYTM4MHBPOW1jOS1ibmF5Q0pLRGVGSmNEZUlScHdyT3lJRFpPQ0E?oc=5
+- [TOP리뷰] '너의 그라운드', 오늘 첫 방송…인물관계도→OTT 관심 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5ZZy1uRXUzSnJxaWliLXRya2ZSMlVxYjFINVZUcng4NTFDeVEyVklqUnZhNkotWFJMWUNOam9CNHhPSldTNFFiWDlxYTExTkNuRWRzcENLb3VLXzhKX2xjMVU1anhZbnBGOEQyaklqZ29FQQ?oc=5
+- '결혼 발표' 가비, ♥로브와 오작교는 라치카 피넛이었다…"내 인생 최고의 남자" (가비걸) (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qTmlIOVU0ak9RQ3VlQWtPS1U1UnMwWHZJcDNacEtlLUxzTE1LTW5SVFYtTWdfZ0FiOXAwZ1hfdFBEd056VVFrdUVnc1FDT0kwQzk0Zw?oc=5
 - 이게 크리스마스 특집에 뜨다니… 시청률 35.7% 찍고 대박 친 ‘한국 드라마’ (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zbk9UZWk5YlVhbjBqUWp4NExxMUxzazNZYTdueG5lUnBpOGhENTVzdk9PZE52NFFtYlZZZDY1ZzdWTVVSSlEyM2JuOUw4T2hMRzY2V1Zn?oc=5
+- '나인 투 식스' 육성재, 박민영 지킬 결심→교통사고 충격 엔딩...시청률 하락 3.6% [종합] (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFAwVjF3S3dfOUtmMHFMTVpyLVFuX29hSElsYTFHRUxQTFQzRGFIeURIRHBSSDdaLV9kU09sNFpvUnZkVUl4S2R2Y3p2NlhjMzFiV2ViTGhLOWJ0UU5VcmZodGVqSkVQOEFJeTFVTlBiWmRNVkHSAXhBVV95cUxNQkcteFY2M0hPa2pFeFdYdFdaZzRIN1Bfa1NISHdaX2xOenVWWnNrU19qOGNkaklIVmRUWmxBdTY0LWRmRFF2QVl4REUyYVhlSnlINloxMTZHM3RXOTlOcHUwUXFjTlJIUjdfYkVCUWs0eGdoNGNEd3M?oc=5
 - 신동엽·김숙·전현무 아성에 김영희·성시경 도전장…'KBS 연예대상' 주인공은 (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFNzlxcjBTVTF5QlNxUVoyb09DM3BGWVY4QjZKMlpicVB1Y28yb2pYdXE1WFJ1TXR5MkVzaG9SYUNzcEJqdnpsaXFtQkFyNFBDY2RHNTZmc1pzZy1XbWdFcg?oc=5
-- [Pocus 대중문화 해설] 해리포터 드라마 시즌1 8부작… 캐스팅·원작 복원·논쟁 총정리 (유스연합) https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tcENhYndXdHZ6b3pDUEdCdzFuaHFxeHFJODZreGNoLTZYMXBFUVA5YnJXX2Vpc3FhR3NKNXdMU1RBY0gxbFhUMzFZbGF1ME1Ja3BB?oc=5
+- 2026년을 즐겁게 한 드라마│'김부장'·'참교육', 전세계 신드롬 이끈 K-불주먹 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE5QU2lvMHlwaHk3ekx2RVhuMDA2T3lRdVhKTUlPc3hab2Q3c2ZSTDNJSFZYQTFraTFFalVsemJFSGZhZkxZcmc4WWpkVkJIcmdyQVpPOXZKMkRBTjM5MWowOW5zb2lLZ3lhcUprNEs1d0ZIazTSAXhBVV95cUxNQUVJQXBZVVJCbWV0VVlUZWV3TTJMQWJIOUZ0U0liM0NwVUhLXzlSNWJmWHB6eWJzdk9sN2ZnRk4tLVlhcXVsYjNoV0NFQ0VMN0loVjRWWXZxTUdRcENvNFhIdzhpSGZ1dTI2elJ2TV9VSl9sQ3RKSWo?oc=5
+- [Pocus 대중문화 해설] 해리포터 드라마 시즌1 8부작… 캐스팅·원작 복원·논쟁 총정리 (한국IT산업뉴스) https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jc2VsMTdlWElDTGJkLVdUeFZmRU8tN2J2QklsS0xUaGdVOF9xTm5KTm9FNlF0dU40OU4yRFZLalZMRTQ1UVVybmZRSXhtdw?oc=5
 - ‘엄마가 미쳤어요’ 크리스마스에 두 편 몰아본다…64·65회 오늘 저녁 8시 연속 방송 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lUm80Mk5keWk3R0c1al9WMTdFeGlGVVdzUExFV19wbGJaVXJLN0x3X0pHUnRjblNDOEJUbGJmZ1N0WFl2RjVna2s4RmNwR0dKWjhjVzFR?oc=5
+- 코르티스, 데뷔 2년 차에 해외 평단 사로잡았다 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfZFhTRXRlcWk0VmlSNzdVcVpxUW11MzZnMDJDZ0F1Ump4bEVJX25IVXUyN2hWYXBXQm5uN2dvcHZSaGVjeWVmUU4zbW9ESWlsWmNqSjlid1RpSDFoZHfSAWNBVV95cUxPNFB4dHR5bGcxVEJhUktGaFR1bnRoNjh5NmRJaGgyLTh2Znlkek1EQTlHaUxXcnFuMkd5QjVlc0QxTTdBemlZODFURURyZXpJblNKTDRrT3dyS3pWMVp6VUhsZnc?oc=5
+- 임실엔TV ‘수상한 공무원’ 최단기간 100만 뷰 이어 200만뷰 돌파…공직사회 화제작 (국민기자뉴스) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qelFqdHlBbENCQy1jR2RhcmdaaUs3Tm1pbGlNWVJJVkRRNmlRNDc3bGRwNHE3aWVQQ0FlV2w3LVBELW1EUEtxZVhnVUNmNWZWWWlVaVRDczB2Z2lES2dyYkY2LXowWUXSAWdBVV95cUxPanpRanR5QWxDQkMtY0dkYXJnWmlLN05taWxpTVlSSVZEUTZpUTQ3N2xkcDRxN2llUENBZVdsNy1QRC1tRFBLcWVYZ1VDZjVmVllpVWlUQ3MwdmdpREtncmJGNi16MFlF?oc=5
 - 예능부터 음악 공연까지...건설사 콘텐츠 마케팅 활발 (글로벌이코노믹) https://news.google.com/rss/articles/CBMihAFBVV95cUxQMU5JTy1wUFZ3bnhlWmhNcnRIWVYtMVJ4OWd6WWRiQkl0WDdTUUdHMUlmXzNabmtNVFBHSUV0TTdkVzV6bzBLUlBuYnhYWXFvV1FqRmJPbWk5NTlLQ0VZOTQxRlBmeC1OZHQyY3FiQS1lVTVydWY2d2I5YUFhOF92TXVteW0?oc=5
 - ‘보검 매직컬2’ 박보검, 출연자 화제성 첫 1위…4주 연속 동시간대 정상 (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTE1iMm9mMWdXV1VvTG9EODZhVlEwZHpwd3ZUR0ViU0hZVGJaYmF1OW1MVDhUTUlzakJxWTl2VXJPdVlkUWpSc0hUbFdrZ1g3Wkt1VmVpanp0OWxlYmZwaUJPUTJobXJDVU5USFJV?oc=5
 - 김영희, 2026년 KBS 연예대상 받을까[김현덕의 코미디] (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2U2VhSnZTOW9Eckp0YXpKUVBpcjBHa2ZwTVhxZzE4ZFdTWUNBS2tmekZSbGZUWmZDSm9aYjVJVHhSRzdaclI3X2s4em80ZU1OU2E2WTV6SEM?oc=5
-- 드디어 오늘 결말 뜬다…800억 쏟더니 1위 휩쓴 넷플릭스 ‘한국 드라마’ (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmLU5GMm9xR282YzVlTGszUDdJdk1pZkFiZlFRYUhrOFVaa242YnlKMUJKQl9jeWdvOXBNQmZOTnE3T0VHSkJCWHVWVUlublM2OUpHT2pn?oc=5
+- 드디어 오늘 결말 뜬다…800억 쏟더니 1위 휩쓴 넷플릭스 ‘한국 드라마’ (위키트리) https://news.google.com/rss/articles/CBMipgFBVV95cUxOVWZWVTRyTHNMcmd6THRzNVktSWZQTmVUOEl6Yjd6UEUxY0lwM0dqcmp1OW5JSGlJZzdwRnV6a3gwSzhMYklqLTFXN1poTjhINkc5aHJSdGhjcVZFMnluRHFsM01IQ1VyV1VDZVU4Tnh5WkRqZ1JCNmVTRnlWMFJNWGZqOTJCbmNJNi1KMktMRVZydW9CcXhIMndOWGRkMTNzOV83UVV3?oc=5
 - [2026 연말｜스타의 안부, 윤시내] 그 시절, 내 노래를 듣던 당신은 잘 지내시나요 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yaXhqdXFJT043OVdPckFhQnBFeGk3YTNIZ2ZoejEwREZwRWpYUXRndWcxQXd4bWRsMHZkN2N0TndSWW90WWdJU1psTk1yam9NT1RMakpmcUNGVGR1b1hXUFJpSkQ?oc=5
 - 가비, 결혼·임신 깜짝 발표…예비 신랑은 3세 연하 가수 (파이낸셜뉴스) https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwMUVveHRIYzVCUzRpcmFNM0dPM1lQZDB4WWtYekpkTjVlS1ZxaGFKY191MDRGZUY2bXp3SEx4Qk5yaXRPd2F3TEVlSjhaZW54U0xCYm1IdFlpQQ?oc=5
 - 오나라 에이판 참석 뒤 2027년 드라마로 활동 잇는다 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wTmpRY3RCMU9UOWlHWHA5Y2RkWllHRUtoa0d1MHAzMWs0aFJrZXpFQUFBR2ZBcHJtV21CSHpMbnhtOU43LUdfeW1MQQ?oc=5
@@ -43,13 +53,3 @@
 - '그 누구보다도 2026년 KBS에서 맹활약했던 무적의 예능왕' 이찬원, 40주년 KBS 연예대상 시상식 참석 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFBaNWp5NWNvbWdmOUNTT096Q25HeF8xbkRpRzZvMHo4SHk5bG5VcXpfVHozaHZaVGJ5Z2p6Vy1nVHhVRWFIcG44RURad1l1QUUtcUVyczZxS1ZUdXZvTmRVWVByQXh3V1d0Z2FuQ0ZaZ0lGUQ?oc=5
 - '개코와 이혼' 김수미, 이혼 후 맞은 첫 연말…"올해도 우리 모두 수고 많았어요" (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxQUVNzVXdQWW50U3RGbjZJNno5RDh2REVyOUV0YjVpeE1GMmNlZW80ZGtHb0Vvd0pnQklsSkhUTkROdGpIWFhYYjJJODhDN0xhT3I4VTBzWjk3b214V2NfVXQ0TmN6N3I3LWtCazY3V25GUEU3aWlwV2h5cVlOTFg0bWtrWnNnTHJWbVpLNUt1SQ?oc=5
 - 손태진 트로트 합동 무대, 26일 KBS 연예대상서 공개 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE90bkgwVFVjTmxoTjRWU0E1TjZMSXV2ODBGWkIzbEFaQVYyQ2tDU2F3TVYyN3dKM2gxU3ZmdmxxSGh0MkRDSHlkSnZ0cw?oc=5
-- [연예계 PICK] 일제강점기 그린 김유정의 드라마, 美 타임도 반했다…올해 최고의 K드라마 1위 (데일리25) https://news.google.com/rss/articles/CBMibkFVX3lxTE9PVVhhTkdxYXJfb0RaNzFYTC01N250OEpCV1haZW8wTnhrclJYeTdCQzBqb25MRTVpaXdHbERXampDQWZfT251NVRldE94Vk1jUnItaVhreFI1QldVUlNXQmtwNmRpSy1lVjRMLWp3?oc=5
-- 美 타임 선정 ‘2026년 최고의 K-드라마’ TOP 10…김유정·박진영 ‘100일의 거짓말’ 1위 (와우투데이) https://news.google.com/rss/articles/CBMiVkFVX3lxTE05eHdSVTE1NkJSZnNYaHJLQzZYeG9JMjhLNUxkcFBWUC1YTjdzSGM1cWg0VHA3Sk84QjRabV9xTVRJcTEtM3EyenZERXR6a2V6YUtoZjhR?oc=5
-- 박지후, 뼈아픈 가사 실수로 14하트…박선주 “임영웅 보였다” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UYUN0ejdwNExBU1RHUnBYa2ZnNVVKU2szUU0xZU1hb2FhR3p3TWlmU0JPalVLRGUwVjVBWW1RcExlZ25fdXZxZnFhMVNwbHBLaUM1Q1hRalBRcW1uSlRNNml4Vm12QQ?oc=5
-- 고현정, 김원훈과 크리스마스 이브 데이트? 어깨 감싸고 `활짝` [MD★스타] (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BZGs2QkhzU0pLV2t5Q0trb2VGREtfNHF2REZ0V2RWMG1aNEp3dXZZRmo1cnZJX1lfMGY0Q29zam9PemozR1JrS1JmUU01NzFmaHNfU2ZvZW9SanZUUUMzcQ?oc=5
-- '옆에서 옷도 벗네' 20세 치어리더와 열애·동거설까지! 상대는 오타니에 홈런 맞은 같은 팀 대만 국대 투수 (머니투데이) https://news.google.com/rss/articles/CBMiakFVX3lxTE1Rd2NCWFRhRWlCWGxHRlg0bzdhOFpwdFpaRnczWEpQOV9IN1dWMzR2Y0JaNkFna1Y5OHBHMko5RWdtZlNZNmpsR19jcjNTS29GWjdYY0tBT01QbmdvVnMybHhGc1RLUllCT1HSAW9BVV95cUxQY3JoUElHY1ZmRjBQdVFUNE9jdjNZX05iNDBPSnlkSDdUb05EbVVfaVd2aHdHZDRJSzBDZVl5TFYyY2JxWEluZHJ4YkRhVmk0VE9xVm9MM1d0RVYycTdOZlc1MHd6VjFfVHkzUzF2bHM?oc=5
-- 연예인 빌딩 투자 승률 높은 뜻밖의 이유…"체면이 최고의 필터" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yblhzWGUtZlJnZG8yQ01IU3VjZ1V3eFZpR3ZaRWRBT3BRMmp3VXFYODl2aTJUMUxGbkJTNHpDOHhyVW9YUjR2MFlWV1JnLUl4eUp0MmtOMEE3RUpYNkFFTdIBeEFVX3lxTE1oc1FyYVp6Nzg0dmQ2ajl6V25LZUxnZ1hWYy1oTWhrWmNLWjVjTXBaYk1QQ05RUUROOFI5eWxzVzdTTEFsMmNqS0xyQ0lmUUxjNjhUSGtRSGhrM0docHVXSmlhMFN5Wk9tWlROUHZUdmRwXzBZMXhZWA?oc=5
-- 가비, 혼전임신+결혼 발표하자마자 럽스타그램 “뜨거운 응원+관심 감사” [종합] (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE9nT1pDVkVkZFlFeHI2dzctZ3dDRjJUaDF2WWRXOFRLTW1ZTGJXOWNmc2hrMHZWZzlPbTJqeVoyekJVbzJhZU16U3dhQk8yLVM1YmhvT0p3di1NQ20xVVEtZ1pKUVQ1VE9Xd1A5XzZn?oc=5
-- ‘사랑이 온다’ 박유나, 생일에 첫 연기상 품었다…데뷔 11년 만의 반전 선물 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KaEpiaGd2OFNzWm9ocDE3UGVxbzBSUnl1MzMyTjh0RUR4VFhRVjdyYkhiM1NtTHVYQWcyX3JJYng5X1NBcDlUSk96TW5GY0Y2cHIwZ1VB?oc=5
-- 백일하에 드러나 버린 백일의 거짓말 이야기 (브런치) https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aRklmOXRFNTNxN3EyS1BSeDU0RlB4U1ZkZzRuRUt1QnA3NnJab1dkNGN6OFhHend0Z2EzdVNzMWxfVVdjSlI4S1E1cEw2Zms?oc=5
-- ‘혹하는 로맨스’ 앙숙이라더니…정경호·전여빈 손하트에 최대훈·강말금 반쪽 하트 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE42NW9VaFBUUW5OclQza1YxRS1MNC1seFkwZEtURzhkQVl6QTFWOEJXRlNsNGh5ZzEyNUpFQmZXcVpmSzVpanZVTVdhUmJIYngzekNlYm1n?oc=5

@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-25T07:44:31.655903+09:00",
+ "updated": "2026-12-25T08:08:45.243399+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 29,
+   "count": 28,
    "pinned": true,
    "items": [
+    {
+     "title": "'토목 강자' 두산건설, 철도 ·도로 등 교통 인프라 사업 확대",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1438608",
+     "t": "2026-12-25T08:00:00+09:00",
+     "by": "daily.hankooki.com"
+    },
     {
      "title": "정명근 시장, 서남부권 교통난 정조준…‘마도~송산 고속 화 도로 ’ 시동",
      "link": "https://view.asiae.co.kr/article/2026122507370898470",
@@ -47,20 +53,20 @@
      "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726759",
      "t": "2026-12-25T00:09:00+09:00",
      "by": "newstown.co.kr"
-    },
-    {
-     "title": "경기 광주시, 국도 3호선 진출입 램프 개통 …태전 교통혼잡 해소 기대",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030298",
-     "t": "2026-12-24T23:58:00+09:00",
-     "by": "cnbnews.com"
     }
    ]
   },
   {
    "name": "부동산 호재",
-   "count": 10,
+   "count": 9,
    "pinned": true,
    "items": [
+    {
+     "title": "강변강서 재건축 , 한강 보이는 39층을 입주민 라운지로…자이S＆D의 ‘...",
+     "link": "https://www.seoul.co.kr/news/economy/2026/12/24/20261224500263?wlog_tag3=naver",
+     "t": "2026-12-25T08:02:00+09:00",
+     "by": "seoul.co.kr"
+    },
     {
      "title": "“새 아파트 못 들어가요”…분담금·갈등에 ‘ 재개발 취소’",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748113&ref=A",
@@ -72,18 +78,6 @@
      "link": "https://www.segye.com/newsView/20261224515225?OutUrl=naver",
      "t": "2026-12-25T06:04:00+09:00",
      "by": "segye.com"
-    },
-    {
-     "title": "현대건설, 반포 재건축 '디에이치 반포124' 분양 시작",
-     "link": "https://www.seoultimes.news/news/article.html?no=2000103994",
-     "t": "2026-12-25T06:00:00+09:00",
-     "by": "seoultimes.news"
-    },
-    {
-     "title": "재건축 대장주가 더 빠졌다…은마 30억, 잠실주공5단지 40억 붕괴[ 재건축 ...",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923098",
-     "t": "2026-12-25T06:00:00+09:00",
-     "by": "newsis.com"
     },
     {
      "title": "한대희 군포시장·이학영 의원, 산본 재건축·철도지하화 공조",
@@ -108,6 +102,12 @@
      "link": "https://www.fnnews.com/news/202612241722047091",
      "t": "2026-12-24T17:53:00+09:00",
      "by": "fnnews.com"
+    },
+    {
+     "title": "“혁신도시로” “창평지구로” 울산 구·군 벌써 유치전",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026122417422517739",
+     "t": "2026-12-24T17:43:00+09:00",
+     "by": "busan.com"
     }
    ]
   },
@@ -138,9 +138,33 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 25,
+   "count": 27,
    "pinned": true,
    "items": [
+    {
+     "title": "봉화 기본소득 월 20만원·성주 출산지원금 최대 5240만원",
+     "link": "https://www.news1.kr/local/daegu-gyeongbuk/6396366",
+     "t": "2026-12-25T08:03:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "\"아직 늦지 않았다\"…최대 198만원 돌려받는 연말정산 꿀팁[연말 절세 막...",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923632",
+     "t": "2026-12-25T08:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "\"없어서 못 구해요\"…연봉 9억 뚫은 '이 직업'",
+     "link": "https://www.hankyung.com/article/2026122517847",
+     "t": "2026-12-25T07:57:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "올해 사랑받은 카드 살펴보니…고물가 속 ' 생활비 ·맞춤형 혜택' 인기",
+     "link": "https://www.dailian.co.kr/news/view/1731617/?sc=Naver",
+     "t": "2026-12-25T07:52:00+09:00",
+     "by": "dailian.co.kr"
+    },
     {
      "title": "밀양시, 행안부 주관 물가평가에서 3년 연속 최고 등급 선정",
      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331369",
@@ -164,37 +188,19 @@
      "link": "https://www.seoul.co.kr/news/economy/2026/12/24/20261224500275?wlog_tag3=naver",
      "t": "2026-12-25T06:00:00+09:00",
      "by": "seoul.co.kr"
-    },
-    {
-     "title": "당직지원금 임금 동결 '부메랑' 보훈병원 전문의 집단사직 경고",
-     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019788",
-     "t": "2026-12-25T03:22:00+09:00",
-     "by": "bosa.co.kr"
-    },
-    {
-     "title": "'父 빚 11억' 강예원, 결국 살던 집 떠난다…\" 생활비 아껴야\" 24년 만에 ...",
-     "link": "https://www.xportsnews.com/article/2232110",
-     "t": "2026-12-25T00:13:00+09:00",
-     "by": "xportsnews.com"
-    },
-    {
-     "title": "남양주시, 보훈 수당 인상…내년 1월부터 최대 12만 원",
-     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726765",
-     "t": "2026-12-25T00:02:00+09:00",
-     "by": "newstown.co.kr"
-    },
-    {
-     "title": "\"12월 31일 지나면 늦는다\"… 연말정산 앞두고 챙길 13만원",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612240170&t=NN",
-     "t": "2026-12-24T21:51:00+09:00",
-     "by": "wowtv.co.kr"
     }
    ]
   },
   {
    "name": "국민연금 국내주식",
-   "count": 29,
+   "count": 24,
    "items": [
+    {
+     "title": "국민연금 내년 국내주식 비중 상한 24.8%…한시적 환헤지 1년 연장",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890529",
+     "t": "2026-12-25T07:54:00+09:00",
+     "by": "gokorea.kr"
+    },
     {
      "title": "국민연금 , 국내주식 비중 허용범위 확대 연장 검토",
      "link": "http://www.segyebiz.com/newsView/20261224515110?OutUrl=naver",
@@ -218,19 +224,19 @@
      "link": "https://www.viva100.com/article/20261225500003",
      "t": "2026-12-25T00:46:00+09:00",
      "by": "viva100.com"
-    },
-    {
-     "title": "국민연금, 내년 국내주식 비중 26.8% → 24.8%로 축소",
-     "link": "https://www.kmib.co.kr/article/20261224501969",
-     "t": "2026-12-25T00:31:00+09:00",
-     "by": "kmib.co.kr"
     }
    ]
   },
   {
    "name": "연장",
-   "count": 19,
+   "count": 20,
    "items": [
+    {
+     "title": "국민연금 내년 국내주식 비중 상한 24.8%…한시적 환헤지 1년 연장",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890529",
+     "t": "2026-12-25T07:54:00+09:00",
+     "by": "gokorea.kr"
+    },
     {
      "title": "국민연금 , 국내주식 비중 허용범위 확대 연장 검토",
      "link": "http://www.segyebiz.com/newsView/20261224515110?OutUrl=naver",
@@ -254,19 +260,31 @@
      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98862",
      "t": "2026-12-25T03:46:00+09:00",
      "by": "thefairnews.co.kr"
-    },
-    {
-     "title": "뉴욕증시, 산타랠리 첫날 상승 마감…미중 무역휴전 연장에 투자심리 회...",
-     "link": "https://www.newspim.com/news/view/20261225000006",
-     "t": "2026-12-25T03:14:00+09:00",
-     "by": "newspim.com"
     }
    ]
   },
   {
    "name": "코스피",
-   "count": 16,
+   "count": 18,
    "items": [
+    {
+     "title": "증권사 올해 코스피 전망치 성적표는 \"낙제점\"",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891994",
+     "t": "2026-12-25T07:58:00+09:00",
+     "by": "getnews.co.kr"
+    },
+    {
+     "title": "\"올해 5500도 못 맞혔는데\"…내년 코스피 9000 전망에 싸늘한 개미들",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612250007&t=NN",
+     "t": "2026-12-25T07:44:00+09:00",
+     "by": "wowtv.co.kr"
+    },
+    {
+     "title": "[주末머니]연말 배당수익률 2배 뛴 코스피 …배당락 이후 주목할 섹터는",
+     "link": "https://view.asiae.co.kr/article/2026122411512256377",
+     "t": "2026-12-25T07:43:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
     {
      "title": "코스피 1만 시대 다시 거론…삼성전자·SK하이닉스 상승 이어갈까",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517889",
@@ -278,31 +296,19 @@
      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103881",
      "t": "2026-12-25T07:08:00+09:00",
      "by": "newsian.co.kr"
-    },
-    {
-     "title": "최고 5,500 예상했지만…'올해 코스피 전망치' 성적표는 \"낙제점\"",
-     "link": "https://www.yna.co.kr/view/AKR20261224134200008?input=1195m",
-     "t": "2026-12-25T07:00:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "[2026 키워드-지수 변동성] 롤러코스터 탄 코스피 , 실적도 '상고하저'",
-     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315944",
-     "t": "2026-12-25T07:00:00+09:00",
-     "by": "fetv.co.kr"
-    },
-    {
-     "title": "한 주에 한 번씩은 '출렁'…개미들 멀미 유발한 올해 코스피",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923464",
-     "t": "2026-12-25T06:00:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
   {
    "name": "공공기관",
-   "count": 12,
+   "count": 11,
    "items": [
+    {
+     "title": "'집값 해법'으로 꺼낸 공공기관 이전…수도권·30대 체감이 관건",
+     "link": "https://www.dailian.co.kr/news/view/1731926/?sc=Naver",
+     "t": "2026-12-25T08:01:00+09:00",
+     "by": "dailian.co.kr"
+    },
     {
      "title": "더 많은 공공기관 이전 요구하는 지역신문, \"TK 웃을 수만은 없다\"",
      "link": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339323",
@@ -326,19 +332,31 @@
      "link": "https://economist.co.kr/article/view/ecn202612230027",
      "t": "2026-12-25T06:01:00+09:00",
      "by": "economist.co.kr"
-    },
-    {
-     "title": "“7.5만명 지방으로”…공공기관 대이동, 집값 들썩일 곳은? [이슈파이...",
-     "link": "https://news.mtn.co.kr/article/2026122418065359994",
-     "t": "2026-12-25T05:02:00+09:00",
-     "by": "mtn.co.kr"
     }
    ]
   },
   {
    "name": "연말",
-   "count": 12,
+   "count": 13,
    "items": [
+    {
+     "title": "성탄 케이크 '60만원 vs 1만원'··· 연말 유통가 \"소비위축과 양극화\"",
+     "link": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308482",
+     "t": "2026-12-25T08:00:00+09:00",
+     "by": "greenpostkorea.co.kr"
+    },
+    {
+     "title": "\"아직 늦지 않았다\"…최대 198만원 돌려받는 연말정산 꿀팁[연말 절세 막...",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923632",
+     "t": "2026-12-25T08:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "[주末머니]연말 배당수익률 2배 뛴 코스피 …배당락 이후 주목할 섹터는",
+     "link": "https://view.asiae.co.kr/article/2026122411512256377",
+     "t": "2026-12-25T07:43:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
     {
      "title": "연말 배당 막차 타볼까…7% 배당 종목도[주末머니]",
      "link": "https://view.asiae.co.kr/article/2026122414375235833",
@@ -350,24 +368,6 @@
      "link": "https://www.news2day.co.kr/article/20261224500228",
      "t": "2026-12-25T07:02:00+09:00",
      "by": "news2day.co.kr"
-    },
-    {
-     "title": "크리스마스·연말 '셀프 보상'은 금으로?…10만명 차곡차곡 모았다",
-     "link": "https://www.news1.kr/finance/general-finance/6397989",
-     "t": "2026-12-25T07:00:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "[다음주 환율전망] 연말 달러 매도에 1330원대 등락…美 긴축 전망은 변...",
-     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294839",
-     "t": "2026-12-25T07:00:00+09:00",
-     "by": "goodkyung.com"
-    },
-    {
-     "title": "\"산타랠리 현실화할까\"···연말 수급 변화에 코스닥 주목",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163528",
-     "t": "2026-12-25T07:00:00+09:00",
-     "by": "smartbizn.com"
     }
    ]
   },

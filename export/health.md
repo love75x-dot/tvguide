@@ -1,23 +1,30 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-25 07:44 (한국 시간)
+갱신: 2026-12-25 08:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 49건) · 많이 다룬 방향: 에 좋은, 부작용
-- **혈당** (질환·증상, 기사 30건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
+- **혈당** (질환·증상, 기사 32건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
 - **폐암** (질환·증상, 기사 24건)
 - **유산균** (영양제, 기사 17건) · 많이 다룬 방향: 먹는 법
 - **혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 에 좋은
-- **다이어트** (운동·생활, 기사 15건) · 많이 다룬 방향: 먹는 법, 부작용
+- **다이어트** (운동·생활, 기사 16건) · 많이 다룬 방향: 먹는 법, 부작용
 - **염증** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 효능, 먹는 법
-- **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법, 부작용
+- **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 먹는 법, 부작용
 - **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
 - **김치** (식품·제철, 기사 10건)
 - **비염** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 효능
+- **감기** (질환·증상, 기사 9건) · 많이 다룬 방향: 효능
 - **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **유방암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **프로바이오틱스** (영양제, 기사 7건)
 
 ## 최근 24시간 건강 소식
+- “크리스마스 케이크 먹고 싶은데 혈당 걱정?”…살 덜 찌게 먹는 방법... (kormedi.com) https://kormedi.com/?p=2930801
+- 감기 는 나았는데 기침만 남았다면…아이 상태와 기침 경과 살펴야 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01374326645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- “혈관 챙기는 다이어트 메뉴” 김나영, 김밥에 ‘이 과일’ 넣는다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401773.html
+- 우울증 환자 뇌, 단백질 '양' 아닌 '결합 방식' 달랐다 (dongascience.com) https://www.dongascience.com/news/view/81584
+- 갓 지은 밥 vs 냉장 후 데운 밥, 혈당 덜 올리는 쪽은? (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71814
+- [카드뉴스] 엄마가 믿는 만능 건강상식? (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261224000953505
+- 성탄절 저녁 강추위 덮친다…음주 후 한랭 질환 주의[콕!건강] (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122409442001680
 - 유합술 주로 고려된 심한 발목 변형…인공관절로도 비슷한 치료 결과 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01361206645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - [ 건강 꿀팁] 가습기에 '오일·소독제' 넣지 마세요, 기도를 자극할 수 있... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186295
 - [잇슈 컬처] 스트레이 키즈·에이티즈… 독감 으로 일정 ‘줄취소’ (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748124&ref=A
@@ -41,10 +48,3 @@
 - 생명 위험한데도 "병원 싫다" 고집하면 "안 가도 된다"… 환자 비위 맞추... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122411500004454?did=NA
 - “겨울 기력 찾아준다”… 88세 김영옥이 추천한 ‘복국’ 효능 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402189.html
 - “하루 종일 혈당 안정적” 11kg 감량 안선영, 눈 뜨자마자 먹은 것… 뭐... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402165.html
-- “염증 쌓이고, 당뇨병 위험 급등”… 약사가 꼽은 ‘설탕 폭탄 음식’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302912.html
-- [기획] 독감 치료제 페라미플루, 1회 주사와 경구제 차이는 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=429589
-- 빵 좋아하는데 혈당이 걱정?…‘이렇게’ 먹으면 혈당 반응 최대 40% 줄... (kormedi.com) https://kormedi.com/?p=2931503
-- “이맘때 위험하다”… 여성들 주의해야 할 ‘방광염’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302924.html
-- ‘침묵의 살인자’ 췌장암 의심 신호… 50세 넘었다면 특히 주의 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402660.html
-- “당장 테이블서 치워야”… 매일 먹은 ‘이 영양제’, 염증 키우고 있... (kormedi.com) https://kormedi.com/?p=2931526
-- 군포시, 시민 909명 건강조사 완료…질병 관리 청장 표창 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726774

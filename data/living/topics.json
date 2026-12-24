@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:44:31.655903+09:00",
+ "updated": "2026-12-25T08:08:45.243399+09:00",
  "topics": [
   {
    "name": "전기요금",
@@ -85,7 +85,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 95,
+   "count": 92,
    "angles": [
     "주의",
     "절약"
@@ -362,6 +362,47 @@
    ]
   },
   {
+   "name": "고물가",
+   "kind": "생활비·절약",
+   "count": 5,
+   "angles": [
+    "추천",
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "올해 사랑받은 카드 살펴보니…고물가 속 '생활비·맞춤형 혜택' 인기",
+     "link": "https://www.dailian.co.kr/news/view/1731617/?sc=Naver",
+     "t": "2026-12-25T07:52:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "“6평 원룸에 트리 못 놓죠” 고물가 속 달라진 성탄절 풍경",
+     "link": "https://biz.heraldcorp.com/article/10978192?ref=naver",
+     "t": "2026-12-23T11:11:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "신한카드 Mr.Life, 3년 연속 인기 1위…고물가에 '생활밀착형 소비' 대세",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142897",
+     "t": "2026-12-22T15:54:00+09:00",
+     "by": "e-science.co.kr"
+    },
+    {
+     "title": "[푸드·다이닝 트렌드 ] 고물가에 식품 지출 줄이고 생활용품·퍼스널케...",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=158717",
+     "t": "2026-12-22T14:08:00+09:00",
+     "by": "ibabynews.com"
+    },
+    {
+     "title": "고물가에 생활비 할인카드 '인기'…맞춤형 혜택도 주목",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=760263",
+     "t": "2026-12-22T10:50:00+09:00",
+     "by": "newsprime.co.kr"
+    }
+   ]
+  },
+  {
    "name": "단열",
    "kind": "계절 살림",
    "count": 5,
@@ -436,41 +477,6 @@
      "link": "https://www.widedaily.com/news/articleView.html?idxno=306755",
      "t": "2026-12-22T10:56:00+09:00",
      "by": "widedaily.com"
-    }
-   ]
-  },
-  {
-   "name": "고물가",
-   "kind": "생활비·절약",
-   "count": 4,
-   "angles": [
-    "추천",
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "“6평 원룸에 트리 못 놓죠” 고물가 속 달라진 성탄절 풍경",
-     "link": "https://biz.heraldcorp.com/article/10978192?ref=naver",
-     "t": "2026-12-23T11:11:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "신한카드 Mr.Life, 3년 연속 인기 1위…고물가에 '생활밀착형 소비' 대세",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142897",
-     "t": "2026-12-22T15:54:00+09:00",
-     "by": "e-science.co.kr"
-    },
-    {
-     "title": "[푸드·다이닝 트렌드 ] 고물가에 식품 지출 줄이고 생활용품·퍼스널케...",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=158717",
-     "t": "2026-12-22T14:08:00+09:00",
-     "by": "ibabynews.com"
-    },
-    {
-     "title": "고물가에 생활비 할인카드 '인기'…맞춤형 혜택도 주목",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=760263",
-     "t": "2026-12-22T10:50:00+09:00",
-     "by": "newsprime.co.kr"
     }
    ]
   },
@@ -633,6 +639,35 @@
    ]
   },
   {
+   "name": "생활비",
+   "kind": "생활비·절약",
+   "count": 3,
+   "angles": [
+    "추천",
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "올해 사랑받은 카드 살펴보니…고물가 속 '생활비·맞춤형 혜택' 인기",
+     "link": "https://www.dailian.co.kr/news/view/1731617/?sc=Naver",
+     "t": "2026-12-25T07:52:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "\" 생활비 아끼고 연금 모아…1억 기부 꿈 이뤘어요\"",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922977",
+     "t": "2026-12-24T13:46:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "고물가에 생활비 할인카드 '인기'…맞춤형 혜택도 주목",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=760263",
+     "t": "2026-12-22T10:50:00+09:00",
+     "by": "newsprime.co.kr"
+    }
+   ]
+  },
+  {
    "name": "섬유유연제",
    "kind": "청소·세탁",
    "count": 3,
@@ -753,29 +788,6 @@
      "link": "https://www.wikitree.co.kr/articles/1185883",
      "t": "2026-12-23T20:38:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "생활비",
-   "kind": "생활비·절약",
-   "count": 2,
-   "angles": [
-    "절약",
-    "추천"
-   ],
-   "items": [
-    {
-     "title": "\" 생활비 아끼고 연금 모아…1억 기부 꿈 이뤘어요\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922977",
-     "t": "2026-12-24T13:46:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "고물가에 생활비 할인카드 '인기'…맞춤형 혜택도 주목",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=760263",
-     "t": "2026-12-22T10:50:00+09:00",
-     "by": "newsprime.co.kr"
     }
    ]
   },

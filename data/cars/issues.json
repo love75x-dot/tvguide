@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-25T07:44:31.655903+09:00",
+ "updated": "2026-12-25T08:08:45.243399+09:00",
  "car": [
   {
    "name": "자율주행",
-   "count": 36,
+   "count": 37,
    "items": [
+    {
+     "title": "[영상]테슬라, 500억원 규모 텍사스 보조금 확보… 자율주행 ·AI 칩 개발 ...",
+     "link": "https://www.theguru.co.kr/news/article.html?no=111413",
+     "t": "2026-12-25T08:02:00+09:00",
+     "by": "theguru.co.kr"
+    },
     {
      "title": "4대 그룹 중 홀로 CES…정의선·젠슨 황, 5개월 만의 ' 자율주행 밀회' 성...",
      "link": "https://www.newsway.co.kr/news/view?ud=2026122410051742092",
@@ -28,12 +34,6 @@
      "link": "https://www.hankyung.com/article/2026122413461",
      "t": "2026-12-24T17:58:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "안양시, 운전석 없는 자율주행 셔틀 안양예술공원 운행",
-     "link": "https://siminilbo.co.kr/news/newsview.php?ncode=1160272609138904",
-     "t": "2026-12-24T17:50:00+09:00",
-     "by": "siminilbo.co.kr"
     }
    ]
   },
@@ -41,6 +41,12 @@
    "name": "현대차",
    "count": 37,
    "items": [
+    {
+     "title": "현대차 그룹, 올해 美 판매 190만대 첫 돌파 전망…4년 연속 최다 경신",
+     "link": "https://www.etnews.com/20261225000011",
+     "t": "2026-12-25T07:53:00+09:00",
+     "by": "etnews.com"
+    },
     {
      "title": "[주末머니]\"운전대 잡을 일 없겠네\" CES 2027 휩쓸 로보택시, 현대차 성...",
      "link": "https://view.asiae.co.kr/article/2026122318534741476",
@@ -63,12 +69,6 @@
      "title": "[2026 현대차그룹 결산]③ 기아, 현대차 주춤할 때 질주…판매·매출 성...",
      "link": "https://www.asiatime.co.kr/article/20261224500379",
      "t": "2026-12-25T02:02:00+09:00",
-     "by": "asiatime.co.kr"
-    },
-    {
-     "title": "[2026 현대차그룹 결산]② 현대차, 신차 100종으로 반격…SDV·하이브리드...",
-     "link": "https://www.asiatime.co.kr/article/20261224500360",
-     "t": "2026-12-25T01:02:00+09:00",
      "by": "asiatime.co.kr"
     }
    ]
@@ -146,6 +146,42 @@
    ]
   },
   {
+   "name": "로보택시",
+   "count": 16,
+   "items": [
+    {
+     "title": "[2027 해외 유망주] 우버 ①\"로보택시 공포가 만든 바겐세일\"",
+     "link": "https://www.newspim.com/news/view/20261224000779",
+     "t": "2026-12-25T08:00:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "[주末머니]\"운전대 잡을 일 없겠네\" CES 2027 휩쓸 로보택시, 현대차 성...",
+     "link": "https://view.asiae.co.kr/article/2026122318534741476",
+     "t": "2026-12-25T07:07:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "모셔널 로보택시, 빈 운전석으로 라스베이거스 달린다…아틀라스가 CES...",
+     "link": "https://www.wikitree.co.kr/articles/1186273",
+     "t": "2026-12-25T00:30:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "“타이어 없어도 그냥 달린다” 불꽃 튀기며 질주하는 테슬라 로보택시",
+     "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065598369751753",
+     "t": "2026-12-24T16:40:00+09:00",
+     "by": "thedrive.co.kr"
+    },
+    {
+     "title": "[NQ기자의 쓴소리] 8240억 쏘아올린 로보택시…9180만㎞ 달린 테슬라 FSD...",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307748",
+     "t": "2026-12-24T15:58:00+09:00",
+     "by": "newsquest.co.kr"
+    }
+   ]
+  },
+  {
    "name": "로봇",
    "count": 19,
    "items": [
@@ -178,42 +214,6 @@
      "link": "https://www.wikitree.co.kr/articles/1186256",
      "t": "2026-12-24T21:10:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "로보택시",
-   "count": 15,
-   "items": [
-    {
-     "title": "[주末머니]\"운전대 잡을 일 없겠네\" CES 2027 휩쓸 로보택시, 현대차 성...",
-     "link": "https://view.asiae.co.kr/article/2026122318534741476",
-     "t": "2026-12-25T07:07:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "모셔널 로보택시, 빈 운전석으로 라스베이거스 달린다…아틀라스가 CES...",
-     "link": "https://www.wikitree.co.kr/articles/1186273",
-     "t": "2026-12-25T00:30:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "“타이어 없어도 그냥 달린다” 불꽃 튀기며 질주하는 테슬라 로보택시",
-     "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065598369751753",
-     "t": "2026-12-24T16:40:00+09:00",
-     "by": "thedrive.co.kr"
-    },
-    {
-     "title": "[NQ기자의 쓴소리] 8240억 쏘아올린 로보택시…9180만㎞ 달린 테슬라 FSD...",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307748",
-     "t": "2026-12-24T15:58:00+09:00",
-     "by": "newsquest.co.kr"
-    },
-    {
-     "title": "[특징주] 현대오토에버, 아틀라스·로보택시 영상으로 기대…8%대 상승",
-     "link": "https://www.ajunews.com/view/20261224140537164",
-     "t": "2026-12-24T14:12:00+09:00",
-     "by": "ajunews.com"
     }
    ]
   }

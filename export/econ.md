@@ -23,14 +23,14 @@
    - KB금융 이재근號 본격 출항…60년대생 부행장 3분의 2 교체 https://weekly.hankooki.com/news/articleView.html?idxno=7200652
    - KB금융, 7개 사업부문총괄 신설…‘ONE KB’ 조직개편 단행 https://www.kukinews.com/article/view/kuk202612240181?mtm_campaign=naver
    - 이재근의 KB금융, 7개 사업부문총괄 신설…AI·디지털자산 사업 강화 http://www.paxetv.com/news/articleView.html?idxno=290337
-7. **코스피** (언론사 17곳)
-   - 산타랠리는 없다?… 저평가에도 외국인 실종, 기관이 떠받치는 코스피 https://www.kmib.co.kr/article/20261224501843
-   - 코스피 0.44% 상승 5,246…현대차 3.0% 상승·LG에너지솔루션 3.3% 하락 https://www.cbci.co.kr/news/articleView.html?idxno=639111
-   - 코스피 200 ETF 5종 거래 위축…2배 인버스 거래대금 24%↑ http://www.kjdaily.com/article.php?aid=1798125080696343276
-8. **허용범위** (언론사 14곳)
+7. **허용범위** (언론사 14곳)
    - 국민연금, 내년 국내주식 비중 상한 24.8%…SAA 허용범위 확대 '종료' http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612240192&t=NN
    - 국민연금 , 내년 국내주식 허용범위 축소…상한 24.8% https://www.daejonilbo.com/news/articleView.html?idxno=2323055
    - 국민연금, 국내주식 SAA 허용범위 ±4%p로 조정 http://www.ftoday.co.kr/news/articleView.html?idxno=372859
+8. **코스피** (언론사 16곳)
+   - 산타랠리는 없다?… 저평가에도 외국인 실종, 기관이 떠받치는 코스피 https://www.kmib.co.kr/article/20261224501843
+   - 코스피 0.44% 상승 5,246…현대차 3.0% 상승·LG에너지솔루션 3.3% 하락 https://www.cbci.co.kr/news/articleView.html?idxno=639111
+   - 코스피 200 ETF 5종 거래 위축…2배 인버스 거래대금 24%↑ http://www.kjdaily.com/article.php?aid=1798125080696343276
 9. **연장** (언론사 16곳)
    - 용인·광주시, 경강선 연장 '제5차 국가 철도 망' 신규사업 반영 촉구 https://www.etnews.com/20261225000001
    - 미중 무역휴전 연장에 뉴욕증시 상승 …앤트로픽 4%대↑ https://www.newsian.co.kr/news/articleView.html?idxno=103878

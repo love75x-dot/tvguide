@@ -428,7 +428,7 @@
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
+    "nate_pop": 10,
     "nate_int": 11
    },
    "count": 1,
@@ -546,31 +546,41 @@
    "id": "c14",
    "title": "솔비♥이규한, 결혼 전부터 벌써 2세 압박…母 \"결혼은 기정사실, 이제 손...",
    "titles": [
-    "솔비♥이규한, 결혼 전부터 벌써 2세 압박…母 \"결혼은 기정사실, 이제 손..."
+    "솔비♥이규한, 결혼 전부터 벌써 2세 압박…母 \"결혼은 기정사실, 이제 손...",
+    "'4월 결혼' 솔비♥이규한, 이렇게 달라도 돼?…새벽 5시부터 '극과 극' (끼..."
    ],
    "links": [
-    "https://news.nate.com/view/20261224n31827"
+    "https://news.nate.com/view/20261224n31827",
+    "https://news.nate.com/view/20261224n31825"
    ],
    "articles": [
     {
      "title": "솔비♥이규한, 결혼 전부터 벌써 2세 압박…母 \"결혼은 기정사실, 이제 손...",
      "link": "https://news.nate.com/view/20261224n31827",
      "media": "OSEN"
+    },
+    {
+     "title": "'4월 결혼' 솔비♥이규한, 이렇게 달라도 돼?…새벽 5시부터 '극과 극' (끼...",
+     "link": "https://news.nate.com/view/20261224n31825",
+     "media": "엑스포츠뉴스"
     }
    ],
    "first": "00:10",
-   "last": "00:10",
+   "last": "02:13",
    "best": 13,
    "hours": [
-    "00:10"
+    "00:10",
+    "02:13"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 1,
-   "inrank": false
+   "now": {
+    "nate_int": 50
+   },
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c15",

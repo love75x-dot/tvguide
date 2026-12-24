@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-25 07:10 (한국 시간)
+갱신: 2026-12-25 07:44 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 48건) · 많이 다룬 방향: 에 좋은, 부작용
+- **독감** (질환·증상, 기사 49건) · 많이 다룬 방향: 에 좋은, 부작용
 - **혈당** (질환·증상, 기사 30건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
 - **폐암** (질환·증상, 기사 24건)
 - **유산균** (영양제, 기사 17건) · 많이 다룬 방향: 먹는 법
@@ -18,10 +18,13 @@
 - **프로바이오틱스** (영양제, 기사 7건)
 
 ## 최근 24시간 건강 소식
+- 유합술 주로 고려된 심한 발목 변형…인공관절로도 비슷한 치료 결과 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01361206645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - [ 건강 꿀팁] 가습기에 '오일·소독제' 넣지 마세요, 기도를 자극할 수 있... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186295
+- [잇슈 컬처] 스트레이 키즈·에이티즈… 독감 으로 일정 ‘줄취소’ (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748124&ref=A
 - "100세 넘어 120세까지 건강하게"...서산의료원장, 어르신들과 나눈 '든... (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=247094
 - 항암치료 중 연말 모임 나간다면 감염 예방 신경써야[이지현의 생생헬스... (hankyung.com) https://www.hankyung.com/article/202612241569i
 - "혈액 염증 수치 높거나 빨리 늘면 인지기능 저하 가속" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261224112039hnh
+- "항암치료 중인데 송년회 모임 가도 될까요?"…전문가의 조언 [이지현의... (hankyung.com) https://www.hankyung.com/article/202612241569i
 - 얼마나 맛있으면… 영양 까지 풍부해 '바다의 보약'이라 불리는 해산물 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186118
 - "같은 뇌 손상에도 남녀 기억력은 다르다?"… 알츠하이머 연구 서 뜻밖의... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71834
 - 아프지 않은 발 상처, 당뇨병 환자에겐 위험 신호 (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34399
@@ -45,6 +48,3 @@
 - ‘침묵의 살인자’ 췌장암 의심 신호… 50세 넘었다면 특히 주의 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402660.html
 - “당장 테이블서 치워야”… 매일 먹은 ‘이 영양제’, 염증 키우고 있... (kormedi.com) https://kormedi.com/?p=2931526
 - 군포시, 시민 909명 건강조사 완료…질병 관리 청장 표창 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726774
-- 건강에 좋다고 식이섬유 섭취 늘렸더니…‘이런’ 민망한 문제가 (kormedi.com) https://kormedi.com/?p=2930552
-- 아침 공복에 두부구이 vs 삶은 달걀… 혈당 잡고 뱃살 빼려면? (kormedi.com) https://kormedi.com/?p=2931518
-- 은평구 응암1동 응암교회, 도움이 필요한 이웃을 위한 '사랑의 꾸러미'... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=326055

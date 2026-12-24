@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-25 07:10 (한국 시간)
+갱신: 2026-12-25 07:44 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **전기요금** (생활비·절약, 기사 153건) · 많이 다룬 방향: 절약, 주의
 - **김장** (계절 살림, 기사 137건) · 많이 다룬 방향: 절약
@@ -33,6 +33,7 @@
 - 할인행사: 블프, 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 창녕군, 지적측량 전문성 입증∙∙∙상하수도 요금 단계적 현실화 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=726043
 - [건강꿀팁] 가습기 에 '오일·소독제' 넣지 마세요, 기도를 자극할 수 있... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186295
 - 김강우, 처갓집서 펼친 유쾌한 김장 대장정 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612250709003?pt=nv
 - 인천 무의도, 에너지자립 마을로…태양광으로 전기요금 20% 절감 추진 (newswhoplus.com) https://www.newswhoplus.com/news/articleView.html?idxno=78035
@@ -52,4 +53,3 @@
 - 부산 홈플러스 단전 위기에 입점 업주들 대책 호소 (knn.co.kr) https://news.knn.co.kr/news/article/196278
 - [뷰티 꿀팁 ] '고무장갑'을 적셔 니트를 쓸어보세요…보풀 되기 전 먼지가... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186251
 - 서울시, 원산지 속인 김장 재료 판매업소 등 6곳 적발 (breaknews.com) http://www.breaknews.com/1264001
-- 서울시, 성탄절 한파 대비 취약계층 보호 대책 가동… 난방 비 특별지원... (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1110863

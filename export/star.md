@@ -1,9 +1,9 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-25 07:10 (한국 시간)
+갱신: 2026-12-25 07:44 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- '혼전임신' 가비, ♥로브와 '커플사진' 최초공개 "잘 살겠다" 당당 '럽... (기사 7건) https://news.nate.com/view/20261224n31747
+- '혼전임신' 가비, ♥로브와 '커플사진' 최초공개 "잘 살겠다" 당당 '럽... (기사 8건) https://news.nate.com/view/20261224n31747
 - '성형 의혹' 오나라, 시상식 직후 올린 영상 보니…비빔밥 먹방 "처묵... (기사 6건) https://news.nate.com/view/20261224n29511
-- 보아, 무대 제대로 찢었다…2002년 그 노래 'No.1'으로 '2026 SBS ... (기사 1건) https://news.nate.com/view/20261224n30080
+- 보아, 무대 제대로 찢었다…2002년 그 노래 'No.1'으로 '2026 SBS ... (기사 2건) https://news.nate.com/view/20261224n30080
 - 160만 원 의자에 1억 그림이 툭…'BTS' 뷔가 공개한 142억 '그사세' ... (기사 1건) https://news.nate.com/view/20261224n32322
 - [속보] 이상민, "40억 빚 대위변제" 이혜영 주장 정면 반박…"모두 사... (기사 2건) https://news.nate.com/view/20261224n27293
 - 서태지, 안타까운 근황 "부모님 기억 잃어 직접 돌봄 중"…은퇴설엔 선 그... (기사 1건) https://news.nate.com/view/20261224n28405
@@ -14,17 +14,23 @@
 - [ST포토] 아이브 장원영, 얇아도 너무 얇은 허리 (기사 1건) https://news.nate.com/view/20261224n18438
 - 솔비♥이규한, 결혼 전부터 벌써 2세 압박…母 "결혼은 기정사실, 이제 손... (기사 5건) https://news.nate.com/view/20261224n31827
 - 송재희♥지소연, 4년 산 '한강뷰 집' 떠나는 속사정…"집값 엄청 올라, 70... (기사 1건) https://news.nate.com/view/20261224n31490
-- [속보] '나솔' 32기 옥순♥광수, 오늘(24일) 재혼…"또 실패할 순 없기에" (기사 1건) https://news.nate.com/view/20261224n11695
 - '전진♥' 류이서, '아시아나' 언급에 눈물 왈칵…승무원 지망생과 대화하다... (기사 2건) https://news.nate.com/view/20261224n30349
 - '양재웅과 결혼 연기' 하니, 前남친 김준수와 10년 만에 재회하나 [MD이슈... (기사 1건) https://news.nate.com/view/20261224n26149
 - "에일리, 돈 관리 못 해·게임 현질"…이혼 후 재조명된 최시훈의 경제관 ... (기사 2건) https://news.nate.com/view/20261224n03082
 - 34기 영숙, 알고 보니 성형미녀였다…"에라 모르겠다" 사진 공개 (기사 1건) https://news.nate.com/view/20261224n18695
 - 고경표, 음주운전하다 청소차 들이받았지만 법정 안 서고 벌금형 (기사 1건) https://news.nate.com/view/20261224n28149
 - '강원래♥' 김송, 9시간 거상 수술 후 얼굴 공개…붕대도 없이 "생존신고" ... (기사 1건) https://news.nate.com/view/20261224n08784
+- 연예계 '주먹 서열' 나왔다…3위 조혜련, 2위 이영자, 대망의 1위는? (기사 1건) https://news.nate.com/view/20261224n19721
 
 ## 최근 연예 기사
+- 이게 크리스마스 특집에 뜨다니… 시청률 35.7% 찍고 대박 친 ‘한국 드라마’ (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zbk9UZWk5YlVhbjBqUWp4NExxMUxzazNZYTdueG5lUnBpOGhENTVzdk9PZE52NFFtYlZZZDY1ZzdWTVVSSlEyM2JuOUw4T2hMRzY2V1Zn?oc=5
+- 신동엽·김숙·전현무 아성에 김영희·성시경 도전장…'KBS 연예대상' 주인공은 (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFNzlxcjBTVTF5QlNxUVoyb09DM3BGWVY4QjZKMlpicVB1Y28yb2pYdXE1WFJ1TXR5MkVzaG9SYUNzcEJqdnpsaXFtQkFyNFBDY2RHNTZmc1pzZy1XbWdFcg?oc=5
+- [Pocus 대중문화 해설] 해리포터 드라마 시즌1 8부작… 캐스팅·원작 복원·논쟁 총정리 (유스연합) https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tcENhYndXdHZ6b3pDUEdCdzFuaHFxeHFJODZreGNoLTZYMXBFUVA5YnJXX2Vpc3FhR3NKNXdMU1RBY0gxbFhUMzFZbGF1ME1Ja3BB?oc=5
+- ‘엄마가 미쳤어요’ 크리스마스에 두 편 몰아본다…64·65회 오늘 저녁 8시 연속 방송 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lUm80Mk5keWk3R0c1al9WMTdFeGlGVVdzUExFV19wbGJaVXJLN0x3X0pHUnRjblNDOEJUbGJmZ1N0WFl2RjVna2s4RmNwR0dKWjhjVzFR?oc=5
 - 예능부터 음악 공연까지...건설사 콘텐츠 마케팅 활발 (글로벌이코노믹) https://news.google.com/rss/articles/CBMihAFBVV95cUxQMU5JTy1wUFZ3bnhlWmhNcnRIWVYtMVJ4OWd6WWRiQkl0WDdTUUdHMUlmXzNabmtNVFBHSUV0TTdkVzV6bzBLUlBuYnhYWXFvV1FqRmJPbWk5NTlLQ0VZOTQxRlBmeC1OZHQyY3FiQS1lVTVydWY2d2I5YUFhOF92TXVteW0?oc=5
+- ‘보검 매직컬2’ 박보검, 출연자 화제성 첫 1위…4주 연속 동시간대 정상 (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTE1iMm9mMWdXV1VvTG9EODZhVlEwZHpwd3ZUR0ViU0hZVGJaYmF1OW1MVDhUTUlzakJxWTl2VXJPdVlkUWpSc0hUbFdrZ1g3Wkt1VmVpanp0OWxlYmZwaUJPUTJobXJDVU5USFJV?oc=5
 - 김영희, 2026년 KBS 연예대상 받을까[김현덕의 코미디] (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2U2VhSnZTOW9Eckp0YXpKUVBpcjBHa2ZwTVhxZzE4ZFdTWUNBS2tmekZSbGZUWmZDSm9aYjVJVHhSRzdaclI3X2s4em80ZU1OU2E2WTV6SEM?oc=5
+- 드디어 오늘 결말 뜬다…800억 쏟더니 1위 휩쓴 넷플릭스 ‘한국 드라마’ (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmLU5GMm9xR282YzVlTGszUDdJdk1pZkFiZlFRYUhrOFVaa242YnlKMUJKQl9jeWdvOXBNQmZOTnE3T0VHSkJCWHVWVUlublM2OUpHT2pn?oc=5
 - [2026 연말｜스타의 안부, 윤시내] 그 시절, 내 노래를 듣던 당신은 잘 지내시나요 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yaXhqdXFJT043OVdPckFhQnBFeGk3YTNIZ2ZoejEwREZwRWpYUXRndWcxQXd4bWRsMHZkN2N0TndSWW90WWdJU1psTk1yam9NT1RMakpmcUNGVGR1b1hXUFJpSkQ?oc=5
 - 가비, 결혼·임신 깜짝 발표…예비 신랑은 3세 연하 가수 (파이낸셜뉴스) https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwMUVveHRIYzVCUzRpcmFNM0dPM1lQZDB4WWtYekpkTjVlS1ZxaGFKY191MDRGZUY2bXp3SEx4Qk5yaXRPd2F3TEVlSjhaZW54U0xCYm1IdFlpQQ?oc=5
 - 오나라 에이판 참석 뒤 2027년 드라마로 활동 잇는다 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wTmpRY3RCMU9UOWlHWHA5Y2RkWllHRUtoa0d1MHAzMWs0aFJrZXpFQUFBR2ZBcHJtV21CSHpMbnhtOU43LUdfeW1MQQ?oc=5
@@ -47,9 +53,3 @@
 - ‘사랑이 온다’ 박유나, 생일에 첫 연기상 품었다…데뷔 11년 만의 반전 선물 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KaEpiaGd2OFNzWm9ocDE3UGVxbzBSUnl1MzMyTjh0RUR4VFhRVjdyYkhiM1NtTHVYQWcyX3JJYng5X1NBcDlUSk96TW5GY0Y2cHIwZ1VB?oc=5
 - 백일하에 드러나 버린 백일의 거짓말 이야기 (브런치) https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aRklmOXRFNTNxN3EyS1BSeDU0RlB4U1ZkZzRuRUt1QnA3NnJab1dkNGN6OFhHend0Z2EzdVNzMWxfVVdjSlI4S1E1cEw2Zms?oc=5
 - ‘혹하는 로맨스’ 앙숙이라더니…정경호·전여빈 손하트에 최대훈·강말금 반쪽 하트 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE42NW9VaFBUUW5OclQza1YxRS1MNC1seFkwZEtURzhkQVl6QTFWOEJXRlNsNGh5ZzEyNUpFQmZXcVpmSzVpanZVTVdhUmJIYngzekNlYm1n?oc=5
-- '로브♥' 가비, '결혼+임신' 발표 후 심경 "예비 신랑·아이에게 안 좋은 말은 아껴달라" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE13QU1QeURLems5c0JQWEcxM2RabUtteFA4c0d3WmUxQlA5WmlSOUNYMmlVVzdTNW9BbHRRTjVYemZoaTFpV3BIcmpVVjExem8?oc=5
-- '이규한♥' 솔비, 결혼식 축가 라인업 벌써 화려…포레스텔라에 러브콜 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxNMjV5RllLby1iamJZQzRMSTdONE1WZmdwZXFRS0txVjFQNzUtYUhKS0lMUXNMMU9YTjNCWkg5cG5tWUd3NFZpU0FOUkxVS2lBV09wNXRKaU1hZTVRUC1hU0wzSnE3d18wdWFkcUFwSGFEVnlxVkR6U0p5aWhzQzZ5dEFWMzI?oc=5
-- '로브♥' 가비, '결혼+임신' 발표하더니 바로 럽스타 시작...달달 커플샷 대방출 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hYWZ3WVVWckZoUXF1ZDJPMGw0MEdDLWlJckdZUnI0WHE5T3ZZeGtiZjV2X1BERDVDNm5kM05QdVpLLTFvaTFmRFBKdjJXdHc?oc=5
-- 조애나 가르시아 스위셔, 주연작 대신 선택된 새 드라마를 직접 찾은 배우 (Martin Cid Magazine) https://news.google.com/rss/articles/CBMitAJBVV95cUxNamk1Vm9tRTdDaEJzVFBmZUF6WmREU3NLc1dteko3SkxrQVlyUWZxc3AweGNJa0ZXVnJGN3lpMVBOcnNOeWR6eGJWVzBFS0lSaEZHTUNXcGNRd2FQdUZJZHpuc3pkX1laRnhZamxCN2RObkoxZTVkYS1Xdk9wc0lCeU9DSF9hLW9qd292NmdaR1JPSi1USjRSZlBlWmVSdDFVOEROX0JRd1hMZFR1YzY3NzA2RFlFbno3MndIcmY1S0dYTVBieDB1WTRUZHlQb0xHZnk0Zk95RW52VG1zOFFkWVlvV3VXLVZTWGFxOUswR0pjbmt5SzcyYWdvaUFGaFotZVFaRFdpN1MzRHlLX3dWc2VTMl9WVE01MGFlSktMZVlDVmNtN3huNUZ4OFBCT3JZUTVTaw?oc=5
-- ‘나솔’ 29기 상철 “女, 위로 6~7세 나이 차이까지 괜찮아” (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE84cllNdkVnZVF2R0N0R0w2bUVDVU1RMDkySG54UDVfSWJBU0RLYTBURC10RFlmLVZKSlg1dWtIVGtPeGRjTFlENG85bXRxM3JXOEo4OHBXTVgyQ0NTd0twQQ?oc=5
-- 가비 로브 결혼 임신 발표…2년 넘게 만난 싱어송라이터와 내년 5월 출산 (CBC뉴스) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UZ0VscnYtX1A3QkEwcTlPbFgxNF9PZkRQQmd4X3hqVnkxQjFDaEgtXzJCT2tieTE3WFhtbWFqa1BqV0NlQWFhQkZRWmNpQXZXMXRNR19zYjQ4aFFHSHFSTG1vU1VYVFho?oc=5

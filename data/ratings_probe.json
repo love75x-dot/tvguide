@@ -1,10 +1,10 @@
 {
- "at": "2026-12-25T07:10:53.355752+09:00",
+ "at": "2026-12-25T07:44:27.020436+09:00",
  "sample": {
   "1": {
    "success": true,
    "tab": "terrestrial-daily",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "market": "전국",
    "ch_group": 1,
    "precision": 1,
@@ -17,24 +17,24 @@
      "rank": 1,
      "channel": "KBS1",
      "program": "KBS1일일드라마(엄마가미쳤어요)",
-     "value": 11.7
+     "value": 11.3
     },
     {
      "rank": 2,
      "channel": "KBS2",
      "program": "KBS2일일드라마(욕망의덫)",
-     "value": 9.3
+     "value": 9.0
     }
    ],
-   "latest_daily": "2026-12-23",
+   "latest_daily": "2026-12-24",
    "latest_weekly": "2026-12-14 ~ 2026-12-20",
-   "latest_daily_raw": "20261223",
+   "latest_daily_raw": "20261224",
    "latest_weekly_raw": "20261214-20261220"
   },
   "2": {
    "success": true,
    "tab": "general-daily",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "market": "전국",
    "ch_group": 2,
    "precision": 3,
@@ -45,26 +45,26 @@
    "data": [
     {
      "rank": 1,
-     "channel": "채널A",
-     "program": "뉴스A",
-     "value": 3.123
+     "channel": "TV CHOSUN",
+     "program": "미스터트롯4-2부",
+     "value": 11.93
     },
     {
      "rank": 2,
      "channel": "TV CHOSUN",
-     "program": "TV조선뉴스9",
-     "value": 2.868
+     "program": "미스터트롯4-3부",
+     "value": 11.06
     }
    ],
-   "latest_daily": "2026-12-23",
+   "latest_daily": "2026-12-24",
    "latest_weekly": "2026-12-14 ~ 2026-12-20",
-   "latest_daily_raw": "20261223",
+   "latest_daily_raw": "20261224",
    "latest_weekly_raw": "20261214-20261220"
   },
   "3": {
    "success": true,
    "tab": "cable-daily",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "market": "전국",
    "ch_group": 3,
    "precision": 3,
@@ -76,19 +76,19 @@
     {
      "rank": 1,
      "channel": "tvN",
-     "program": "유퀴즈온더블럭<본>",
-     "value": 3.969
+     "program": "피땀눈물쇼트트랙도전기무쇠소녀단3<본>",
+     "value": 2.149
     },
     {
      "rank": 2,
      "channel": "YTN",
-     "program": "YTN뉴스특보",
-     "value": 2.864
+     "program": "뉴스START3부",
+     "value": 1.639
     }
    ],
-   "latest_daily": "2026-12-23",
+   "latest_daily": "2026-12-24",
    "latest_weekly": "2026-12-14 ~ 2026-12-20",
-   "latest_daily_raw": "20261223",
+   "latest_daily_raw": "20261224",
    "latest_weekly_raw": "20261214-20261220"
   }
  }

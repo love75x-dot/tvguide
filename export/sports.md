@@ -1,7 +1,7 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-25 07:10 (한국 시간)
+갱신: 2026-12-25 07:44 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 60건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **손흥민** (축구, 기사 61건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **이강인** (축구, 기사 52건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
 - **K리그** (축구, 기사 39건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과, 부상
 - **김민재** (축구, 기사 34건) · 많이 다룬 방향: 이적·계약, 대표팀
@@ -12,38 +12,44 @@
 - **김도영** (야구, 기사 9건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
 - **이정후** (야구, 기사 9건) · 많이 다룬 방향: 부상
 - **구자욱** (야구, 기사 8건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **피겨** (기타 종목, 기사 8건) · 많이 다룬 방향: 부상, 경기 결과
 - **허훈** (농구, 기사 8건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
 - **KBL** (농구, 기사 7건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **김연경** (배구, 기사 7건) · 많이 다룬 방향: 대표팀, 이적·계약
-- **안세영** (기타 종목, 기사 7건)
 
 ## 지금 스포츠 이슈
 1. **탈출** (언론사 19곳)
    - [게임노트] '4연패 탈출했다' KB손해보험, 삼성화재에 3-1 승리...아히 3... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378642
    - 프로배구 KB손해보험, 삼성화재 잡고 4연패 탈출… 흥국생명 승리 http://www.hansbiz.co.kr/news/articleView.html?idxno=898397
    - '킨델란 27점·서채현 교체 적중' 흥국생명, SOOP 3-1 제압…2연패 탈출... https://www.jemin.com/news/articleView.html?idxno=855012
-2. **연봉 10억** (언론사 9곳)
+2. **흥국생명** (언론사 15곳)
+   - [게임노트] '킨델란 활약에 범실까지 줄인' 흥국생명, SOOP에 3-1 역전승... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378643
+   - '포지션 변경→27점 폭발' 흥국생명 킨델란의 특별한 크리스마스…"어머... https://www.xportsnews.com/article/2232116
+   - [핌in인천] 흥국생명 킨델란 아포짓 전환 성공...요시하라 감독 "오른쪽... https://www.newspim.com/news/view/20261224001109
+3. **연봉 10억** (언론사 9곳)
    - '227.9％ 올랐다' 두산, KBO 리그 대표하는 선발투수 곽빈과 연봉 10억 원... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378639
    - 두산 비FA '역대 최고액'‥곽빈, 내년 연봉 10억 원에 계약 https://imnews.imbc.com/replay/2026/nwdesk/article/10003078_37004.html
    - 두산 베어스, 곽빈과 연봉 10억 원 계약…구단 역대 비FA 최고액 https://www.g-enews.com/view.php?ud=20261224183155572724debea800_1
-3. **흥국생명** (언론사 14곳)
-   - '포지션 변경→27점 폭발' 흥국생명 킨델란의 특별한 크리스마스…"어머... https://www.xportsnews.com/article/2232116
-   - [핌in인천] 흥국생명 킨델란 아포짓 전환 성공...요시하라 감독 "오른쪽... https://www.newspim.com/news/view/20261224001109
-   - 프로배구 KB손해보험, 삼성화재 잡고 4연패 탈출… 흥국생명 승리 http://www.hansbiz.co.kr/news/articleView.html?idxno=898397
 4. **크리스마스** (언론사 14곳)
    - [N2 포커스] 크리스마스에도 이용자 잡아라…게임사 연말 이벤트 총력전 https://www.news2day.co.kr/article/20261224500125
    - 크리스마스 이브 희비, KCC 최다 6연승과 DB 12년 만에 패배 https://m.sports.naver.com/basketball/article/065/0000306788
    - 엄마에게 생일+크리스마스 선물 제대로 줬다!…'쿠바 특급' 27득점 미친... https://www.mydaily.co.kr/page/view/2026122423084658702
 5. **손흥민** (언론사 16곳)
+   - ' 손흥민 주장' 때가 마지막이었다! 英 BBC "토트넘, 577일째 리그 PK 0개... http://www.osen.co.kr/article/G1112927525
    - [오피셜] 손흥민 떠나자 2군 강등 수모 '그 이후'... '1032억' 히샬리송... https://www.starnewskorea.com/sports/2026/12/25/2026122505562835150
    - 손흥민 보다 나이 많은 공격수를 영입하자고? 맨유 레전드의 '파격' 주장... https://www.interfootball.co.kr/news/articleView.html?idxno=701434
-   - [오피셜]깜짝 '공식발표', ' 손흥민 절친' 히샬리송 마침내 토트넘 유니... https://www.sportschosun.com/football/2026-12-25/202612250100144020010794
 6. **KB손해보험** (언론사 13곳)
    - [게임노트] '4연패 탈출했다' KB손해보험, 삼성화재에 3-1 승리...아히 3... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378642
    - 프로배구 KB손해보험, 삼성화재 잡고 4연패 탈출… 흥국생명 승리 http://www.hansbiz.co.kr/news/articleView.html?idxno=898397
    - KB손해보험, 삼성화재 잡고 4연패 탈출 http://www.yonhapnewstv.co.kr/news/MYH20261224233739EHO
 
 ## 최근 24시간 스포츠 소식
+- '김연아 시대'에도 없었던 일, 일본이 해내나…日 여자 피겨 사상 최초... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026725
+- [게임노트] '킨델란 활약에 범실까지 줄인' 흥국생명, SOOP에 3-1 역전승... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378643
+- 프로 선수 맞아? 황당 플레이에 김세진도 한숨 “리시브가 안 된다…훈... (seoul.co.kr) https://www.seoul.co.kr/news/sport/volleyball/2026/12/25/20261225500006?wlog_tag3=naver
+- ' 손흥민 주장' 때가 마지막이었다! 英 BBC "토트넘, 577일째 리그 PK 0개... (osen.co.kr) http://www.osen.co.kr/article/G1112927525
+- "위력과 정확성 겸비한 완벽한 서브" 이탈리아도 반했다! 日 여자배구 간... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026724
+- ‘NO.1 유격수’ 박성한, ‘유도영’과의 경쟁이 반갑다! (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748132&ref=A
 - 일본은 잡았다! 한국 축구도 가능할까…'오피셜' 공식발표 임박! 아르헨... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026720
 - '차명석 기다려라'…재계약한 우승 단장 이종열, 삼성 '장기 집권 체제... (maniareport.com) https://www.maniareport.com/view.php?ud=20261223084342966591b55a0d56_19
 - 18승 10무 4패, 15 경기 무패…수원FC, 기록 쓴 박건하 감독과 동행 이어... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186292
@@ -68,9 +74,3 @@
 - 가짜 백수오·고추장 굴비·인육 캡슐…DNA가 밝혀낸 진실 (news1.kr) https://www.news1.kr/society/court-prosecution/6398553
 - '20년 지기 K리그 1 사령탑'…이영민-유병훈의 2027년이 기대되는 이유[초... (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945931
 - [오피셜] 결승서 김민수 패스 받아 환상 골 '쾅'…레인저스에 3년 만의 ... (goal.com) https://www.goal.com/kr/뉴스/a/bltacde5771bc07f87c
-- ◇오늘의 경기(25일) (yna.co.kr) https://www.yna.co.kr/view/AKR20261224060000007?input=1195m
-- ◇내일의 경기(26·27일) (yna.co.kr) https://www.yna.co.kr/view/AKR20261224060400007?input=1195m
-- '227.9％ 올랐다' 두산, KBO 리그 대표하는 선발투수 곽빈과 연봉 10억 원... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378639
-- 엄마에게 생일+크리스마스 선물 제대로 줬다!…'쿠바 특급' 27득점 미친... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122423084658702
-- [ FA 머니게임①] 1000억 시대 눈앞…마냥 웃을 수만은 없다 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261224514807
-- [정대균기자가 만난 사람] 아버지 빈자리 딛고 KLPGA 정규투어 ‘원샷원... (kmib.co.kr) https://www.kmib.co.kr/article/20261222501979

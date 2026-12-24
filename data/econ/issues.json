@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-25T00:10:52.637547+09:00",
+ "updated": "2026-12-25T01:11:06.804823+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 27,
+   "count": 28,
    "pinned": true,
    "items": [
+    {
+     "title": "용인·광주시, 경강선 연장 '제5차 국가 철도 망' 신규사업 반영 촉구",
+     "link": "https://www.etnews.com/20261225000001",
+     "t": "2026-12-25T01:04:00+09:00",
+     "by": "etnews.com"
+    },
     {
      "title": "수원 도심 8.3㎞ 터널로 잇는다…오산~용인 고속도로 민자심의 통과",
      "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726759",
@@ -47,12 +53,6 @@
      "link": "https://mpmbc.co.kr/NewsArticle/1551885",
      "t": "2026-12-24T21:48:00+09:00",
      "by": "mpmbc.co.kr"
-    },
-    {
-     "title": "강릉시, 해맞이 기간 '정동삼거리~정동교' 180m 구간 임시 개통",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508454",
-     "t": "2026-12-24T21:23:00+09:00",
-     "by": "enewstoday.co.kr"
     }
    ]
   },
@@ -126,7 +126,7 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 30,
+   "count": 29,
    "pinned": true,
    "items": [
     {
@@ -181,8 +181,20 @@
   },
   {
    "name": "국민연금 국내주식",
-   "count": 26,
+   "count": 28,
    "items": [
+    {
+     "title": "국민연금, 국내주식 상·하한 ±3→4%p로 조정… 환헤지 내년까지 연장",
+     "link": "https://www.viva100.com/article/20261225500003",
+     "t": "2026-12-25T00:46:00+09:00",
+     "by": "viva100.com"
+    },
+    {
+     "title": "국민연금, 내년 국내주식 비중 26.8% → 24.8%로 축소",
+     "link": "https://www.kmib.co.kr/article/20261224501969",
+     "t": "2026-12-25T00:31:00+09:00",
+     "by": "kmib.co.kr"
+    },
     {
      "title": "국민연금, 국내주식 비중 ‘24.8%’로 빗장 다시 채운다…외환스와프는...",
      "link": "https://www.globalepic.co.kr/view.php?ud=2026122423353113977cc35ccc5c_29",
@@ -200,24 +212,12 @@
      "link": "https://www.nocutnews.co.kr/news/6627149?utm_source=naver&utm_medium=article&utm_campaign=20261224222019",
      "t": "2026-12-24T22:21:00+09:00",
      "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "국민연금, 내년 국내주식 비중 상한 24.8%…SAA 허용범위 확대 '종료'",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612240192&t=NN",
-     "t": "2026-12-24T22:16:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "국민연금 , 내년 국내주식 허용범위 축소…상한 24.8%",
-     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2323055",
-     "t": "2026-12-24T22:07:00+09:00",
-     "by": "daejonilbo.com"
     }
    ]
   },
   {
    "name": "KB금융",
-   "count": 29,
+   "count": 25,
    "items": [
     {
      "title": "KB금융 이재근號 본격 출항…60년대생 부행장 3분의 2 교체",
@@ -248,6 +248,42 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3460499",
      "t": "2026-12-24T21:12:00+09:00",
      "by": "newscj.com"
+    }
+   ]
+  },
+  {
+   "name": "코스피",
+   "count": 17,
+   "items": [
+    {
+     "title": "산타랠리는 없다?… 저평가에도 외국인 실종, 기관이 떠받치는 코스피",
+     "link": "https://www.kmib.co.kr/article/20261224501843",
+     "t": "2026-12-25T00:54:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "코스피 0.44% 상승 5,246…현대차 3.0% 상승·LG에너지솔루션 3.3% 하락",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639111",
+     "t": "2026-12-25T00:26:00+09:00",
+     "by": "cbci.co.kr"
+    },
+    {
+     "title": "코스피 200 ETF 5종 거래 위축…2배 인버스 거래대금 24%↑",
+     "link": "http://www.kjdaily.com/article.php?aid=1798125080696343276",
+     "t": "2026-12-25T00:14:00+09:00",
+     "by": "kjdaily.com"
+    },
+    {
+     "title": "미·중 무역휴전 연장에 코스피 이틀째 상승…두산에너빌리티는 약세",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639108",
+     "t": "2026-12-25T00:06:00+09:00",
+     "by": "cbci.co.kr"
+    },
+    {
+     "title": "[더페어 돋보기] PBR 0.8배 구간까지 밀린 코스피 …이익·수출 개선에도...",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98698",
+     "t": "2026-12-25T00:02:00+09:00",
+     "by": "thefairnews.co.kr"
     }
    ]
   },
@@ -288,38 +324,38 @@
    ]
   },
   {
-   "name": "코스피",
+   "name": "연장",
    "count": 16,
    "items": [
     {
-     "title": "코스피 200 ETF 5종 거래 위축…2배 인버스 거래대금 24%↑",
-     "link": "http://www.kjdaily.com/article.php?aid=1798125080696343276",
-     "t": "2026-12-25T00:14:00+09:00",
-     "by": "kjdaily.com"
+     "title": "용인·광주시, 경강선 연장 '제5차 국가 철도 망' 신규사업 반영 촉구",
+     "link": "https://www.etnews.com/20261225000001",
+     "t": "2026-12-25T01:04:00+09:00",
+     "by": "etnews.com"
     },
     {
-     "title": "미·중 무역휴전 연장에 코스피 이틀째 상승…두산에너빌리티는 약세",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639108",
-     "t": "2026-12-25T00:06:00+09:00",
-     "by": "cbci.co.kr"
+     "title": "미중 무역휴전 연장에 뉴욕증시 상승 …앤트로픽 4%대↑",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103878",
+     "t": "2026-12-25T00:52:00+09:00",
+     "by": "newsian.co.kr"
     },
     {
-     "title": "[더페어 돋보기] PBR 0.8배 구간까지 밀린 코스피 …이익·수출 개선에도...",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98698",
-     "t": "2026-12-25T00:02:00+09:00",
-     "by": "thefairnews.co.kr"
+     "title": "기획처, 부탄 판매부과금 면제 내년 2월까지 연장",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3792811",
+     "t": "2026-12-25T00:48:00+09:00",
+     "by": "gukjenews.com"
     },
     {
-     "title": "[포인트뉴스] 외국인 매도에 발목…산타랠리 기대 못 미친 코스피 外",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261224232649OAU",
-     "t": "2026-12-24T23:28:00+09:00",
-     "by": "yonhapnewstv.co.kr"
+     "title": "국민연금, 국내주식 상·하한 ±3→4%p로 조정… 환헤지 내년까지 연장",
+     "link": "https://www.viva100.com/article/20261225500003",
+     "t": "2026-12-25T00:46:00+09:00",
+     "by": "viva100.com"
     },
     {
-     "title": "코스피 5293.32 출발 뒤 5246.43 마감",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=429480",
-     "t": "2026-12-24T22:00:00+09:00",
-     "by": "vegannews.co.kr"
+     "title": "미 달러화 약세…美中 무역휴전 연장에 위험 선호",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451298",
+     "t": "2026-12-25T00:20:00+09:00",
+     "by": "einfomax.co.kr"
     }
    ]
   },
@@ -356,42 +392,6 @@
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747827&ref=A",
      "t": "2026-12-24T20:30:00+09:00",
      "by": "kbs.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "연장",
-   "count": 13,
-   "items": [
-    {
-     "title": "미 달러화 약세…美中 무역휴전 연장에 위험 선호",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451298",
-     "t": "2026-12-25T00:20:00+09:00",
-     "by": "einfomax.co.kr"
-    },
-    {
-     "title": "미·중 무역휴전 연장에 코스피 이틀째 상승…두산에너빌리티는 약세",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639108",
-     "t": "2026-12-25T00:06:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "미국증시 선물 상승 …미중 무역휴전 연장에도 반도체 수출규제·금리 변...",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16308962",
-     "t": "2026-12-24T22:42:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "국민연금 , 국내주식 투자 허용 폭 다시 축소…환헤지 1년 연장",
-     "link": "https://www.nocutnews.co.kr/news/6627149?utm_source=naver&utm_medium=article&utm_campaign=20261224222019",
-     "t": "2026-12-24T22:21:00+09:00",
-     "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "뉴욕증시 프리뷰, 미중 무역 휴전 6개월 연장에 주가지수 선물 '일제 상...",
-     "link": "https://www.newspim.com/news/view/20261224001086",
-     "t": "2026-12-24T21:56:00+09:00",
-     "by": "newspim.com"
     }
    ]
   }

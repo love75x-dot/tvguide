@@ -1,8 +1,8 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-25 00:10 (한국 시간)
+갱신: 2026-12-25 01:11 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 46건) · 많이 다룬 방향: 에 좋은, 부작용
-- **혈당** (질환·증상, 기사 28건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
+- **혈당** (질환·증상, 기사 29건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
 - **폐암** (질환·증상, 기사 24건)
 - **유산균** (영양제, 기사 17건) · 많이 다룬 방향: 먹는 법
 - **혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 에 좋은
@@ -18,6 +18,9 @@
 - **프로바이오틱스** (영양제, 기사 7건)
 
 ## 최근 24시간 건강 소식
+- 빵 좋아하는데 혈당이 걱정?…‘이렇게’ 먹으면 혈당 반응 최대 40% 줄... (kormedi.com) https://kormedi.com/?p=2931503
+- “이맘때 위험하다”… 여성들 주의해야 할 ‘방광염’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302924.html
+- ‘침묵의 살인자’ 췌장암 의심 신호… 50세 넘었다면 특히 주의 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402660.html
 - “당장 테이블서 치워야”… 매일 먹은 ‘이 영양제’, 염증 키우고 있... (kormedi.com) https://kormedi.com/?p=2931526
 - 건강에 좋다고 식이섬유 섭취 늘렸더니…‘이런’ 민망한 문제가 (kormedi.com) https://kormedi.com/?p=2930552
 - 아침 공복에 두부구이 vs 삶은 달걀… 혈당 잡고 뱃살 빼려면? (kormedi.com) https://kormedi.com/?p=2931518
@@ -45,6 +48,3 @@
 - 값싼 '봉지 술' 판매 금지했더니 소형 병 술로 대체…규제 효과 오래 못... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633547
 - 어린 시절 맹장수술 받으면 염증성 장질환 위험 85% 높아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633555
 - 나이·건강 상태에 비해 약 많이 먹으면 사망률 47% 높아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633557
-- 지방간 환자, GLP-1 치료제 사용 시 심혈관질환 위험 28% 낮아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633556
-- 췌장암 세포 '재활용 시스템' 차단하자 항암제 효과 높아져 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633561
-- 혈중 염증 수치 높을수록 기억력·인지기능 더 빨리 떨어진다 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633563

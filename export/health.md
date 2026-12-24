@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-25 06:08 (한국 시간)
+갱신: 2026-12-25 07:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 48건) · 많이 다룬 방향: 에 좋은, 부작용
 - **혈당** (질환·증상, 기사 30건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
@@ -7,7 +7,7 @@
 - **유산균** (영양제, 기사 17건) · 많이 다룬 방향: 먹는 법
 - **혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 에 좋은
 - **다이어트** (운동·생활, 기사 15건) · 많이 다룬 방향: 먹는 법, 부작용
-- **염증** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 효능, 먹는 법
+- **염증** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 효능, 먹는 법
 - **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법, 부작용
 - **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
 - **김치** (식품·제철, 기사 10건)
@@ -18,6 +18,13 @@
 - **프로바이오틱스** (영양제, 기사 7건)
 
 ## 최근 24시간 건강 소식
+- [ 건강 꿀팁] 가습기에 '오일·소독제' 넣지 마세요, 기도를 자극할 수 있... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186295
+- "100세 넘어 120세까지 건강하게"...서산의료원장, 어르신들과 나눈 '든... (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=247094
+- 항암치료 중 연말 모임 나간다면 감염 예방 신경써야[이지현의 생생헬스... (hankyung.com) https://www.hankyung.com/article/202612241569i
+- "혈액 염증 수치 높거나 빨리 늘면 인지기능 저하 가속" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261224112039hnh
+- 얼마나 맛있으면… 영양 까지 풍부해 '바다의 보약'이라 불리는 해산물 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186118
+- "같은 뇌 손상에도 남녀 기억력은 다르다?"… 알츠하이머 연구 서 뜻밖의... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71834
+- 아프지 않은 발 상처, 당뇨병 환자에겐 위험 신호 (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34399
 - 올해 미국 독감 환자 1000만명...연말 또 다른 바이러스도 기승 (koreadaily.com) https://www.koreadaily.com/article/20261224130107524
 - 크리스마스에 더 쓸쓸한 이유… ‘홀리데이 블루스’ 대처법 [kuki 건강... (kukinews.com) https://www.kukinews.com/article/view/kuk202612230128?mtm_campaign=naver
 - "얼굴색이 시체 색이었다" 43세 침착맨, 장 건강 문제로 식습관 바꿔 [헬... (fnnews.com) https://www.fnnews.com/news/202612241930568824
@@ -41,10 +48,3 @@
 - 건강에 좋다고 식이섬유 섭취 늘렸더니…‘이런’ 민망한 문제가 (kormedi.com) https://kormedi.com/?p=2930552
 - 아침 공복에 두부구이 vs 삶은 달걀… 혈당 잡고 뱃살 빼려면? (kormedi.com) https://kormedi.com/?p=2931518
 - 은평구 응암1동 응암교회, 도움이 필요한 이웃을 위한 '사랑의 꾸러미'... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=326055
-- 어른은 감기 , 아기는 폐렴? 두 돌 전 거의 모든 아이가 걸리는 RSV, 아기... (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045669
-- 신장이식 환자의 호소…비만치료비 부담, 건강보험으로 덜어줘야 (kor.theasian.asia) http://kor.theasian.asia/archives/426686
-- 포항제철소, 겨울철 근로자 건강 보호·설비 동파 예방 강화 (kbsm.net) https://www.kbsm.net/news/view.php?idx=547418
-- 포항세명기독병원, 췌장암·담낭 질환 조기 발견 건강강좌 (kbsm.net) https://www.kbsm.net/news/view.php?idx=547407
-- 임핀지 제한 병기 소세포폐암 급여기준 설정…플루빅토·다잘렉스는 미... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979178
-- 비타민C 매일 먹은 사람 뇌의 놀라운 변화... 혈중 농도 200배의 비밀 (insight.co.kr) https://www.insight.co.kr/news/587428
-- 초미세 먼지 많은 바깥과 향 피운 실내 중, 공기 더 나쁜 곳은? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401184.html

@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-25T06:08:38.187978+09:00",
+ "updated": "2026-12-25T07:10:57.545838+09:00",
  "topics": [
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 152,
+   "count": 153,
    "angles": [
     "절약",
     "주의"
    ],
    "items": [
+    {
+     "title": "인천 무의도, 에너지자립 마을로…태양광으로 전기요금 20% 절감 추진",
+     "link": "https://www.newswhoplus.com/news/articleView.html?idxno=78035",
+     "t": "2026-12-25T07:00:00+09:00",
+     "by": "newswhoplus.com"
+    },
     {
      "title": "[공감경제] 수도권에서 멀수록 전기요금 저렴...산업용 지역요금제 내년...",
      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127078",
@@ -33,23 +39,23 @@
      "link": "https://kpenews.com/View.aspx?No=4372531",
      "t": "2026-12-24T13:16:00+09:00",
      "by": "kpenews.com"
-    },
-    {
-     "title": "전기요금 묶어놓고 세금으로 메운다…210조 빚더미 한전",
-     "link": "https://www.sisajournal.com/news/articleView.html?idxno=398691",
-     "t": "2026-12-24T10:29:00+09:00",
-     "by": "sisajournal.com"
     }
    ]
   },
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 136,
+   "count": 137,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "김강우, 처갓집서 펼친 유쾌한 김장 대장정",
+     "link": "https://sports.khan.co.kr/article/202612250709003?pt=nv",
+     "t": "2026-12-25T07:10:00+09:00",
+     "by": "sports.khan.co.kr"
+    },
     {
      "title": "DN솔루션즈, 16년째 김장 나눔…취약계층 300가구에 온기 전했다",
      "link": "https://www.apnews.kr/news/articleView.html?idxno=3054586",
@@ -73,12 +79,6 @@
      "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=334393",
      "t": "2026-12-24T18:18:00+09:00",
      "by": "aflnews.co.kr"
-    },
-    {
-     "title": "김장 수요 살리기 나선 도매법인···3억5000만원 쾌척",
-     "link": "http://www.newsfarm.co.kr/news/articleView.html?idxno=103406",
-     "t": "2026-12-24T18:12:00+09:00",
-     "by": "newsfarm.co.kr"
     }
    ]
   },
@@ -321,6 +321,47 @@
    ]
   },
   {
+   "name": "가습기",
+   "kind": "계절 살림",
+   "count": 5,
+   "angles": [
+    "방법",
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "[건강꿀팁] 가습기 에 '오일·소독제' 넣지 마세요, 기도를 자극할 수 있...",
+     "link": "https://www.wikitree.co.kr/articles/1186295",
+     "t": "2026-12-25T07:12:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "가습기 살균제 피해자들 \"참사 배상 미흡…특별법 재개정 촉구\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223114500004?input=1195m",
+     "t": "2026-12-23T14:41:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "급수 수고, 남은 물기 걱정 줄인 가습기 ... 공기청정까지 한 번에",
+     "link": "https://www.hankookilbo.com/news/article/A2026122211050000804?did=NA",
+     "t": "2026-12-23T10:00:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
+     "title": "공소시효 늘려 가습기 살균제 참사 막겠다더니…올해도 ‘공염불’",
+     "link": "https://www.khan.co.kr/article/202612230600161",
+     "t": "2026-12-23T06:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "가습기 물만 보충했다면 세균까지 뿜었다…기준은 '매일 비우기·3일마...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854239",
+     "t": "2026-12-22T14:16:00+09:00",
+     "by": "jemin.com"
+    }
+   ]
+  },
+  {
    "name": "단열",
    "kind": "계절 살림",
    "count": 5,
@@ -395,40 +436,6 @@
      "link": "https://www.widedaily.com/news/articleView.html?idxno=306755",
      "t": "2026-12-22T10:56:00+09:00",
      "by": "widedaily.com"
-    }
-   ]
-  },
-  {
-   "name": "가습기",
-   "kind": "계절 살림",
-   "count": 4,
-   "angles": [
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "가습기 살균제 피해자들 \"참사 배상 미흡…특별법 재개정 촉구\"",
-     "link": "https://www.yna.co.kr/view/AKR20261223114500004?input=1195m",
-     "t": "2026-12-23T14:41:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "급수 수고, 남은 물기 걱정 줄인 가습기 ... 공기청정까지 한 번에",
-     "link": "https://www.hankookilbo.com/news/article/A2026122211050000804?did=NA",
-     "t": "2026-12-23T10:00:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "공소시효 늘려 가습기 살균제 참사 막겠다더니…올해도 ‘공염불’",
-     "link": "https://www.khan.co.kr/article/202612230600161",
-     "t": "2026-12-23T06:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "가습기 물만 보충했다면 세균까지 뿜었다…기준은 '매일 비우기·3일마...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854239",
-     "t": "2026-12-22T14:16:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },

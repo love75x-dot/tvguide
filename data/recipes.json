@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-25T06:08:38.187978+09:00",
+ "updated": "2026-12-25T07:10:57.545838+09:00",
  "ended": [
-  "생생정보"
+  "생생정보",
+  "오늘N"
  ],
  "articles": [
   {
@@ -47,11 +48,39 @@
    "by": "enter.etoday.co.kr"
   },
   {
+   "title": "오늘N 맛집 소개, 게장 곁들인 40여 가지 한식 뷔페와 제철 굴 요리 한 ...",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639076",
+   "t": "2026-12-24T18:00:00+09:00",
+   "show": "오늘N",
+   "by": "cbci.co.kr"
+  },
+  {
+   "title": "' 오늘N ' 위대한 일터, 온 가족이 함께 만드는 제철 굴 요리 한 상",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=573386",
+   "t": "2026-12-24T15:06:00+09:00",
+   "show": "오늘N",
+   "by": "joongangenews.com"
+  },
+  {
    "title": "편스토랑 이정현, 아일릿 위해 관리식 요리",
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16308620",
    "t": "2026-12-24T15:04:00+09:00",
    "show": "편스토랑",
    "by": "topstarnews.net"
+  },
+  {
+   "title": "오늘N 게장 한식뷔페·굴 칼국수 맛집",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612240204",
+   "t": "2026-12-24T12:52:00+09:00",
+   "show": "오늘N",
+   "by": "bntnews.co.kr"
+  },
+  {
+   "title": "' 오늘N ' 우리동네 반찬장인, 연말 모임을 위한 한식 케이터링 전문점",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=573187",
+   "t": "2026-12-23T17:12:00+09:00",
+   "show": "오늘N",
+   "by": "joongangenews.com"
   },
   {
    "title": "감자 얇게 썰어 머핀 틀에 넣었더니…435만명이 본 레시피 의 정체",
@@ -129,6 +158,16 @@
    "link": "https://www.sportschosun.com/entertainment/2026-12-22/202612220100128430009641",
    "title": "정지선, 계급장 떼고 흑수저로…'흑백 요리 사3' 재도전",
    "t": "2026-12-22T14:36:00+09:00"
+  },
+  {
+   "name": "칼국수",
+   "count": 1,
+   "shows": [
+    "오늘N"
+   ],
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612240204",
+   "title": "오늘N 게장 한식뷔페·굴 칼국수 맛집",
+   "t": "2026-12-24T12:52:00+09:00"
   },
   {
    "name": "갈비찜",

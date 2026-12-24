@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-25 06:08 (한국 시간)
+갱신: 2026-12-25 07:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '혼전임신' 가비, ♥로브와 '커플사진' 최초공개 "잘 살겠다" 당당 '럽... (기사 7건) https://news.nate.com/view/20261224n31747
 - '성형 의혹' 오나라, 시상식 직후 올린 영상 보니…비빔밥 먹방 "처묵... (기사 6건) https://news.nate.com/view/20261224n29511
@@ -7,9 +7,8 @@
 - 160만 원 의자에 1억 그림이 툭…'BTS' 뷔가 공개한 142억 '그사세' ... (기사 1건) https://news.nate.com/view/20261224n32322
 - [속보] 이상민, "40억 빚 대위변제" 이혜영 주장 정면 반박…"모두 사... (기사 2건) https://news.nate.com/view/20261224n27293
 - 서태지, 안타까운 근황 "부모님 기억 잃어 직접 돌봄 중"…은퇴설엔 선 그... (기사 1건) https://news.nate.com/view/20261224n28405
-- '막영애' 김현숙, 조희대 대법원장 탄핵소추 반발 대학생 공개 응원…"정신... (기사 1건) https://news.nate.com/view/20261224n04286
 - 신민아, 연말 맞아 2억 6천만 원 기부…17년째 이어온 변함없는 선행 (기사 1건) https://news.nate.com/view/20261224n22923
-- 차승원, '발연기 논란' 겪었던 설현 극찬…"이번 작품 최대 수혜자" (편스... (기사 1건) https://news.nate.com/view/20261224n31300
+- 차승원, '발연기 논란' 겪었던 설현 극찬…"이번 작품 최대 수혜자" (편스... (기사 2건) https://news.nate.com/view/20261224n31300
 - "눈치챈 분들 있을 것"…가비 영상에 나오던 그 남자, 예비 신랑이었다 (기사 1건) https://news.nate.com/view/20261224n29466
 - "돈이 원수다" "이제 쉬셨으면" '경도인지장애 고백' 전원주, 또 우려 쏟아... (기사 1건) https://news.nate.com/view/20261224n31122
 - [ST포토] 아이브 장원영, 얇아도 너무 얇은 허리 (기사 1건) https://news.nate.com/view/20261224n18438
@@ -21,8 +20,14 @@
 - "에일리, 돈 관리 못 해·게임 현질"…이혼 후 재조명된 최시훈의 경제관 ... (기사 2건) https://news.nate.com/view/20261224n03082
 - 34기 영숙, 알고 보니 성형미녀였다…"에라 모르겠다" 사진 공개 (기사 1건) https://news.nate.com/view/20261224n18695
 - 고경표, 음주운전하다 청소차 들이받았지만 법정 안 서고 벌금형 (기사 1건) https://news.nate.com/view/20261224n28149
+- '강원래♥' 김송, 9시간 거상 수술 후 얼굴 공개…붕대도 없이 "생존신고" ... (기사 1건) https://news.nate.com/view/20261224n08784
 
 ## 최근 연예 기사
+- 예능부터 음악 공연까지...건설사 콘텐츠 마케팅 활발 (글로벌이코노믹) https://news.google.com/rss/articles/CBMihAFBVV95cUxQMU5JTy1wUFZ3bnhlWmhNcnRIWVYtMVJ4OWd6WWRiQkl0WDdTUUdHMUlmXzNabmtNVFBHSUV0TTdkVzV6bzBLUlBuYnhYWXFvV1FqRmJPbWk5NTlLQ0VZOTQxRlBmeC1OZHQyY3FiQS1lVTVydWY2d2I5YUFhOF92TXVteW0?oc=5
+- 김영희, 2026년 KBS 연예대상 받을까[김현덕의 코미디] (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2U2VhSnZTOW9Eckp0YXpKUVBpcjBHa2ZwTVhxZzE4ZFdTWUNBS2tmekZSbGZUWmZDSm9aYjVJVHhSRzdaclI3X2s4em80ZU1OU2E2WTV6SEM?oc=5
+- [2026 연말｜스타의 안부, 윤시내] 그 시절, 내 노래를 듣던 당신은 잘 지내시나요 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yaXhqdXFJT043OVdPckFhQnBFeGk3YTNIZ2ZoejEwREZwRWpYUXRndWcxQXd4bWRsMHZkN2N0TndSWW90WWdJU1psTk1yam9NT1RMakpmcUNGVGR1b1hXUFJpSkQ?oc=5
+- 가비, 결혼·임신 깜짝 발표…예비 신랑은 3세 연하 가수 (파이낸셜뉴스) https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwMUVveHRIYzVCUzRpcmFNM0dPM1lQZDB4WWtYekpkTjVlS1ZxaGFKY191MDRGZUY2bXp3SEx4Qk5yaXRPd2F3TEVlSjhaZW54U0xCYm1IdFlpQQ?oc=5
+- 오나라 에이판 참석 뒤 2027년 드라마로 활동 잇는다 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wTmpRY3RCMU9UOWlHWHA5Y2RkWllHRUtoa0d1MHAzMWs0aFJrZXpFQUFBR2ZBcHJtV21CSHpMbnhtOU43LUdfeW1MQQ?oc=5
 - 10년만 MBC 돌아온 최연소 대상 배우…마침내 오늘(25일) 첫방송하는 '한국 드라마' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXMkFiQnV2ajRLSzlDU0FNNDhYbjZESkNJSmM1azg0Y1EzWXZFblFoYlNSekQxSEpUXzdjUll6X09aRDllYmVlU0xCQVBmVzI0ZkJ3Z1dB?oc=5
 - 디즈니+ 진짜 일낼 듯… 첫방도 전에 반응 터진 ‘초호화’ 캐스팅 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NVGxXUFNENTRhaDR6a2Q1cUp4ZnhUVDNwOUNST19MSUM0SjBfN0Q4dlQtMVJPMDhkbkF2MklkX3Y1VU83QXIya2ViNzdrOHR3Wjh2QzNB?oc=5
 - 가비, 결혼·임신 동시 발표, 2년 넘게 교제한 3세 연하 연인과 내년 5월 출산 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE10RXByQ3loQzhoLVJ3MUdQelJ2N1FValNRay1QZU1KV3pnZHRvOG4xV0Qyam5kbXNHTy12TlBJNzBnVkZscFBXZms2VE5fbjFIMWZiYkZERlJMMkI0MkU3ZG0weVhUanFSU05zRDhB?oc=5
@@ -46,10 +51,5 @@
 - '이규한♥' 솔비, 결혼식 축가 라인업 벌써 화려…포레스텔라에 러브콜 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxNMjV5RllLby1iamJZQzRMSTdONE1WZmdwZXFRS0txVjFQNzUtYUhKS0lMUXNMMU9YTjNCWkg5cG5tWUd3NFZpU0FOUkxVS2lBV09wNXRKaU1hZTVRUC1hU0wzSnE3d18wdWFkcUFwSGFEVnlxVkR6U0p5aWhzQzZ5dEFWMzI?oc=5
 - '로브♥' 가비, '결혼+임신' 발표하더니 바로 럽스타 시작...달달 커플샷 대방출 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hYWZ3WVVWckZoUXF1ZDJPMGw0MEdDLWlJckdZUnI0WHE5T3ZZeGtiZjV2X1BERDVDNm5kM05QdVpLLTFvaTFmRFBKdjJXdHc?oc=5
 - 조애나 가르시아 스위셔, 주연작 대신 선택된 새 드라마를 직접 찾은 배우 (Martin Cid Magazine) https://news.google.com/rss/articles/CBMitAJBVV95cUxNamk1Vm9tRTdDaEJzVFBmZUF6WmREU3NLc1dteko3SkxrQVlyUWZxc3AweGNJa0ZXVnJGN3lpMVBOcnNOeWR6eGJWVzBFS0lSaEZHTUNXcGNRd2FQdUZJZHpuc3pkX1laRnhZamxCN2RObkoxZTVkYS1Xdk9wc0lCeU9DSF9hLW9qd292NmdaR1JPSi1USjRSZlBlWmVSdDFVOEROX0JRd1hMZFR1YzY3NzA2RFlFbno3MndIcmY1S0dYTVBieDB1WTRUZHlQb0xHZnk0Zk95RW52VG1zOFFkWVlvV3VXLVZTWGFxOUswR0pjbmt5SzcyYWdvaUFGaFotZVFaRFdpN1MzRHlLX3dWc2VTMl9WVE01MGFlSktMZVlDVmNtN3huNUZ4OFBCT3JZUTVTaw?oc=5
+- ‘나솔’ 29기 상철 “女, 위로 6~7세 나이 차이까지 괜찮아” (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE84cllNdkVnZVF2R0N0R0w2bUVDVU1RMDkySG54UDVfSWJBU0RLYTBURC10RFlmLVZKSlg1dWtIVGtPeGRjTFlENG85bXRxM3JXOEo4OHBXTVgyQ0NTd0twQQ?oc=5
 - 가비 로브 결혼 임신 발표…2년 넘게 만난 싱어송라이터와 내년 5월 출산 (CBC뉴스) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UZ0VscnYtX1A3QkEwcTlPbFgxNF9PZkRQQmd4X3hqVnkxQjFDaEgtXzJCT2tieTE3WFhtbWFqa1BqV0NlQWFhQkZRWmNpQXZXMXRNR19zYjQ4aFFHSHFSTG1vU1VYVFho?oc=5
-- 가비, 임신·결혼 발표 소감…“어느 때보다 행복, 육아로 활동 방향 틀 생각 없다” (매일경제) https://news.google.com/rss/articles/CBMiRkFVX3lxTE9TLVRJTGIzdWpnTGp6MzZKYlJYQTRtRG96VDQwVnBad1EzU1pmQkEtTzgxSnlwX1g5WTBVYVVZU3R5dDhfaGc?oc=5
-- [연예리포트] 크리스마스 극장가 승자는 누구인가…어벤져스와 듄의 흥행 대결 (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE1YMktkQThHeEtFNGRIMldETHZ4NnI2QVlXZm5YaWtFWjQxamJueXg2QjEya3otMEVqekVkLUhObWs3TzB0T0tBc0syRzdKUDZNUTZoMFhVdlJsLTI4dTg5cnRHejI0WEFXNXkyQm5yQQ?oc=5
-- 케플러, 日 라이버 아이돌 'vα-liv'와 스페셜 콜라보 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kUjlwakZxZWgyenc4QTNqZHlzUE0zZjlHci1yOFBqWXhwdTR5QzJHdGd6Y1RyVmpCczdMM1BPTVJSOTlDTmM3QWxLeXFiMVNyd1JNbVh5Zmt4cENuLUVsR2cxeGFVdw?oc=5
-- 로브 만나고 이상형 바뀌었나..♥가비 "마초남 다신 안 만나" 발언 재조명[핫피플] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxNQlZxa3NRb1VheTM3SXF6bVFCZXQwbFJpRjFSU2N0TlE1TjZka0l3aEstQXZJYWZPYkpjM2tvV2NpbGxFbG40eHh2Y2FFcHViaS1KMElSS25tUnBmZ2NvNEhMVHR4bWVOem5sajRKMmZ0MXRyOG9yRlVDaHZ1cXhXTDlnaUJtYWhNMlgyYThVbw?oc=5
-- tvN, 20년의 성취를 새로운 출발선으로! 2027년 또 한 번 즐거움의 경계를 넘다! 콘텐츠 트렌드 이끌 2027 tvN 드라마·예능 라인업 대공개! (CJ ENM) https://news.google.com/rss/articles/CBMikAVBVV95cUxQY3ZrWWFaWkJLTWU1bTVnT2liWXo4RHF6WU9ILVJPOEhWTElSQUc1ckxwY0tEeEhtV3NzRUQ3VXg5MG8tSzBISnB4T2pRRXBrVUowOHdGeW5nRUtyMll2WEtKN2ZQdEg0NmU0YW9zdUtqZ1c4WnlzaVE5ZWtZNmc3NHpJSXNMVktGNVJJQ1pEand0d21uY0RjaEJYR1NhOTFMVVBqeGVSWXJ1RlJ1MlJRMzZJVHNudldjQ19Ka296U2tOTzFOQWN4U0NRaDBrRTY1bW83Z0NzRjNDOUwxZmZyd3pUOHlISUhjOE9QMk1wT2drNXlCUTdHYUdWQy1pYWZmRE5zVWFYaFpVNVpSSjJGazhzd2lPdm5BSG5IX0ktaVpuY05GNDdlNTV5MFJGdk1wVXRjM1pUODJUeGM3OWcwVnlyeUgzRVV3RDlfejkxMmlDRzMyMzVZcW5VMXJaYTVfM0IzMFlKRFcxMVZQMmVLTUFHSmx6Q3ppUTZ6SnpuQmJFVXhmUHJpNzlsMnQ5VHhKdDV6V0dSc2RYamhVMFN6aDEtbGxkM3dndnV1RnIzdVNtOGQwOUxBTUhUd2FNa2RQQWtxRkgyelhVbVZVZnBLUnZvLUFSNm1QU3BQVld2M1dadU93cWdVcXR5ZWNqWEZhWkNHT184cVFHZHI1OEdES3lFY0I3b2lIVl9Hcm1BNmZBNmV1TzRpRE5kbEZ0Z3RQMmpGRGNweUNGX2tTc3hJMkVuZURJRnpKZ2dTRHkxbUVrYkppX1lwc0YtSC1LZk1uM3JfTWxNTnlKRklhYW9xbmR5UzNQVzRvQXZYb3YtSmZ3LXFIZFNXVFFoQmlrck1sQUhBb2I5Sk9vQVlWUEtfaA?oc=5
-- 오로라, 인도 파워리프터 키야 한국 초청… 김종국 만남 (한스경제) https://news.google.com/rss/articles/CBMia0FVX3lxTE9PODJaMVRvMEp5dFZndmZNSTNET005X0hpdHBPM1NIX054Y1VHSHpja29kbG9zVVROTm1HbkN4eVhReTVRSGtIZW80WWVaWEJFNzJXOUtKblZSN1lHMGlKa045X3piUzJsVDVV0gFvQVVfeXFMTl9LbXZMVFlJd2Q4bXhfdlhmS3FDQjQtUnU5cXlWOHZycnVJUXJGLVNsSE04elE1allSNWRiVk96TUZ2WkU2M1BRM19DNzlPU2FGdDdiZEJXaUlzVkFEcTZXXzV2VFBPREFkeVU2X0Nv?oc=5

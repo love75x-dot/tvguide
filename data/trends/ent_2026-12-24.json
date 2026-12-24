@@ -53,7 +53,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -73,15 +73,16 @@
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 16
+    "nate_pop": 22,
+    "nate_int": 21
    },
    "count": 6,
    "inrank": true
@@ -197,7 +198,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 2,
    "hours": [
     "00:08",
@@ -217,15 +218,16 @@
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 17
+    "nate_pop": 30,
+    "nate_int": 22
    },
    "count": 8,
    "inrank": true
@@ -239,7 +241,8 @@
     "공유, 송혜교 진짜 여친처럼 챙기네…추울까봐 난로도 샀다 '스윗' [핫피플...",
     "송혜교♥공유, 첫 키스신 비하인드 직접 보니…박력 포옹 일사천리(넷플릭...",
     "수지♥제니, 알고 보니 연결고리는 따로 있었다…\"먼저 친해지고 싶다고\"",
-    "수지, 남다른 인맥…송혜교·제니와 친해진 계기는"
+    "수지, 남다른 인맥…송혜교·제니와 친해진 계기는",
+    "\"고소해도 할 말 없다\" \"어디까지 하는 거냐\" 송혜교·공유 파격 영상..."
    ],
    "links": [
     "https://news.nate.com/view/20261223n37769",
@@ -247,7 +250,8 @@
     "https://news.nate.com/view/20261223n33786",
     "https://news.nate.com/view/20261223n34322",
     "https://news.nate.com/view/20261223n37990",
-    "https://news.nate.com/view/20261224n01459"
+    "https://news.nate.com/view/20261224n01459",
+    "https://news.nate.com/view/20261224n17612"
    ],
    "articles": [
     {
@@ -279,11 +283,16 @@
      "title": "수지, 남다른 인맥…송혜교·제니와 친해진 계기는",
      "link": "https://news.nate.com/view/20261224n01459",
      "media": "뉴시스"
+    },
+    {
+     "title": "\"고소해도 할 말 없다\" \"어디까지 하는 거냐\" 송혜교·공유 파격 영상...",
+     "link": "https://news.nate.com/view/20261224n17612",
+     "media": "헤럴드뮤즈"
     }
    ],
    "first": "00:08",
-   "last": "12:08",
-   "best": 4,
+   "last": "15:08",
+   "best": 3,
    "hours": [
     "00:08",
     "01:08",
@@ -300,15 +309,18 @@
     "10:08",
     "11:08",
     "11:24",
-    "12:08"
+    "12:08",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 6,
-   "inrank": false
+   "now": {
+    "nate_pop": 3
+   },
+   "count": 7,
+   "inrank": true
   },
   {
    "id": "c5",
@@ -422,7 +434,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 6,
    "hours": [
     "00:08",
@@ -442,15 +454,16 @@
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 30,
-    "nate_int": 24
+    "nate_pop": 26,
+    "nate_int": 26
    },
    "count": 4,
    "inrank": true
@@ -479,7 +492,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 6,
    "hours": [
     "00:08",
@@ -499,14 +512,15 @@
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 39
+    "nate_int": 40
    },
    "count": 2,
    "inrank": true
@@ -790,7 +804,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 14,
    "hours": [
     "00:08",
@@ -807,14 +821,15 @@
     "09:10",
     "10:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 40
+    "nate_int": 50
    },
    "count": 1,
    "inrank": true
@@ -823,20 +838,27 @@
    "id": "c16",
    "title": "서인영, 재혼 앞두고 자신감 \"남편이 초혼이라 손해? 오히려 내가 아까워\" ...",
    "titles": [
-    "서인영, 재혼 앞두고 자신감 \"남편이 초혼이라 손해? 오히려 내가 아까워\" ..."
+    "서인영, 재혼 앞두고 자신감 \"남편이 초혼이라 손해? 오히려 내가 아까워\" ...",
+    "서인영, 이혼 경험=1차 결혼식 표현 \"1억 꽃장식 후회, 재혼은 한 송이도 ..."
    ],
    "links": [
-    "https://news.nate.com/view/20261223n33951"
+    "https://news.nate.com/view/20261223n33951",
+    "https://news.nate.com/view/20261224n15372"
    ],
    "articles": [
     {
      "title": "서인영, 재혼 앞두고 자신감 \"남편이 초혼이라 손해? 오히려 내가 아까워\" ...",
      "link": "https://news.nate.com/view/20261223n33951",
      "media": "스포츠투데이"
+    },
+    {
+     "title": "서인영, 이혼 경험=1차 결혼식 표현 \"1억 꽃장식 후회, 재혼은 한 송이도 ...",
+     "link": "https://news.nate.com/view/20261224n15372",
+     "media": "뉴스엔"
     }
    ],
    "first": "00:08",
-   "last": "08:08",
+   "last": "15:08",
    "best": 10,
    "hours": [
     "00:08",
@@ -849,15 +871,18 @@
     "06:10",
     "06:53",
     "07:10",
-    "08:08"
+    "08:08",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 1,
-   "inrank": false
+   "now": {
+    "nate_int": 48
+   },
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c17",
@@ -904,7 +929,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -924,15 +949,16 @@
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 6
+    "nate_pop": 12,
+    "nate_int": 4
    },
    "count": 5,
    "inrank": true
@@ -1715,7 +1741,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -1728,15 +1754,16 @@
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 1,
-    "nate_int": 2
+    "nate_pop": 7,
+    "nate_int": 9
    },
    "count": 4,
    "inrank": true
@@ -1892,7 +1919,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -1910,15 +1937,16 @@
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 18
+    "nate_pop": 21,
+    "nate_int": 20
    },
    "count": 5,
    "inrank": true
@@ -2011,11 +2039,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 50
-   },
+   "now": {},
    "count": 3,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c45",
@@ -2066,11 +2092,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 46
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c46",
@@ -2338,7 +2362,7 @@
     }
    ],
    "first": "06:53",
-   "last": "14:10",
+   "last": "15:08",
    "best": 4,
    "hours": [
     "06:53",
@@ -2350,14 +2374,16 @@
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 27
+    "nate_pop": 28,
+    "nate_int": 28
    },
    "count": 1,
    "inrank": true
@@ -2400,7 +2426,7 @@
     }
    ],
    "first": "08:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 1,
    "hours": [
     "08:08",
@@ -2410,15 +2436,16 @@
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 11
+    "nate_pop": 17,
+    "nate_int": 14
    },
    "count": 4,
    "inrank": true
@@ -2440,7 +2467,7 @@
     }
    ],
    "first": "08:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 6,
    "hours": [
     "08:08",
@@ -2450,15 +2477,15 @@
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 30
+    "nate_int": 41
    },
    "count": 1,
    "inrank": true
@@ -2480,7 +2507,7 @@
     }
    ],
    "first": "08:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 5,
    "hours": [
     "08:08",
@@ -2490,15 +2517,15 @@
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 27,
-    "nate_int": 33
+    "nate_int": 35
    },
    "count": 1,
    "inrank": true
@@ -2520,7 +2547,7 @@
     }
    ],
    "first": "08:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 9,
    "hours": [
     "08:08",
@@ -2530,7 +2557,8 @@
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
@@ -2559,7 +2587,7 @@
     }
    ],
    "first": "08:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 8,
    "hours": [
     "08:08",
@@ -2569,15 +2597,16 @@
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 15,
-    "nate_int": 20
+    "nate_pop": 20,
+    "nate_int": 16
    },
    "count": 1,
    "inrank": true
@@ -2606,7 +2635,7 @@
     }
    ],
    "first": "08:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 10,
    "hours": [
     "08:08",
@@ -2616,14 +2645,15 @@
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 28
+    "nate_int": 30
    },
    "count": 2,
    "inrank": true
@@ -2681,7 +2711,7 @@
     }
    ],
    "first": "09:10",
-   "last": "14:10",
+   "last": "15:08",
    "best": 2,
    "hours": [
     "09:10",
@@ -2690,15 +2720,16 @@
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 23
+    "nate_pop": 23,
+    "nate_int": 25
    },
    "count": 1,
    "inrank": true
@@ -2707,20 +2738,27 @@
    "id": "c62",
    "title": "타이거JK♥윤미래, 크리스마스 이브에 전한 기쁜 소식…\"새롭게 탄생\" 새 ...",
    "titles": [
-    "타이거JK♥윤미래, 크리스마스 이브에 전한 기쁜 소식…\"새롭게 탄생\" 새 ..."
+    "타이거JK♥윤미래, 크리스마스 이브에 전한 기쁜 소식…\"새롭게 탄생\" 새 ...",
+    "암투병 이겨낸 김우빈, 소아병동에 전한 ♥크리스마스 기적 \"꼭 건강하길\""
    ],
    "links": [
-    "https://news.nate.com/view/20261224n03968"
+    "https://news.nate.com/view/20261224n03968",
+    "https://news.nate.com/view/20261224n16116"
    ],
    "articles": [
     {
      "title": "타이거JK♥윤미래, 크리스마스 이브에 전한 기쁜 소식…\"새롭게 탄생\" 새 ...",
      "link": "https://news.nate.com/view/20261224n03968",
      "media": "OSEN"
+    },
+    {
+     "title": "암투병 이겨낸 김우빈, 소아병동에 전한 ♥크리스마스 기적 \"꼭 건강하길\"",
+     "link": "https://news.nate.com/view/20261224n16116",
+     "media": "스포츠조선"
     }
    ],
    "first": "09:10",
-   "last": "14:10",
+   "last": "15:08",
    "best": 6,
    "hours": [
     "09:10",
@@ -2729,17 +2767,18 @@
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 21
+    "nate_pop": 14,
+    "nate_int": 13
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -2759,7 +2798,7 @@
     }
    ],
    "first": "09:10",
-   "last": "14:10",
+   "last": "15:08",
    "best": 16,
    "hours": [
     "09:10",
@@ -2768,14 +2807,15 @@
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 35
+    "nate_int": 39
    },
    "count": 1,
    "inrank": true
@@ -2797,7 +2837,7 @@
     }
    ],
    "first": "09:10",
-   "last": "14:10",
+   "last": "15:08",
    "best": 15,
    "hours": [
     "09:10",
@@ -2806,15 +2846,16 @@
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 25
+    "nate_pop": 27,
+    "nate_int": 34
    },
    "count": 1,
    "inrank": true
@@ -2880,7 +2921,7 @@
     }
    ],
    "first": "09:10",
-   "last": "14:10",
+   "last": "15:08",
    "best": 2,
    "hours": [
     "09:10",
@@ -2889,15 +2930,16 @@
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 4
+    "nate_pop": 6,
+    "nate_int": 10
    },
    "count": 3,
    "inrank": true
@@ -2919,7 +2961,7 @@
     }
    ],
    "first": "10:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 1,
    "hours": [
     "10:08",
@@ -2927,7 +2969,8 @@
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
@@ -3015,22 +3058,23 @@
     }
    ],
    "first": "11:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 1,
    "hours": [
     "11:08",
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 5
+    "nate_pop": 10,
+    "nate_int": 7
    },
    "count": 1,
    "inrank": true
@@ -3052,22 +3096,22 @@
     }
    ],
    "first": "11:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 4,
    "hours": [
     "11:08",
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 18,
-    "nate_int": 22
+    "nate_int": 31
    },
    "count": 1,
    "inrank": true
@@ -3089,22 +3133,23 @@
     }
    ],
    "first": "11:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 12,
    "hours": [
     "11:08",
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 14
+    "nate_pop": 18,
+    "nate_int": 19
    },
    "count": 1,
    "inrank": true
@@ -3172,11 +3217,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 48
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c75",
@@ -3226,20 +3269,21 @@
     }
    ],
    "first": "11:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 26,
    "hours": [
     "11:08",
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 26
+    "nate_int": 29
    },
    "count": 1,
    "inrank": true
@@ -3268,19 +3312,20 @@
     }
    ],
    "first": "12:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 1,
    "hours": [
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
+    "nate_pop": 2,
     "nate_int": 3
    },
    "count": 2,
@@ -3303,20 +3348,21 @@
     }
    ],
    "first": "12:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 6,
    "hours": [
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 12
+    "nate_pop": 15,
+    "nate_int": 17
    },
    "count": 1,
    "inrank": true
@@ -3338,20 +3384,21 @@
     }
    ],
    "first": "12:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 5,
    "hours": [
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 13
+    "nate_pop": 19,
+    "nate_int": 18
    },
    "count": 1,
    "inrank": true
@@ -3373,19 +3420,19 @@
     }
    ],
    "first": "12:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 23,
    "hours": [
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
     "nate_int": 32
    },
    "count": 1,
@@ -3408,19 +3455,20 @@
     }
    ],
    "first": "13:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 4,
    "hours": [
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 9
+    "nate_pop": 11,
+    "nate_int": 11
    },
    "count": 1,
    "inrank": true
@@ -3442,19 +3490,20 @@
     }
    ],
    "first": "13:08",
-   "last": "14:10",
+   "last": "15:08",
    "best": 8,
    "hours": [
     "13:08",
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 10
+    "nate_pop": 13,
+    "nate_int": 15
    },
    "count": 1,
    "inrank": true
@@ -3485,11 +3534,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 45
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c84",
@@ -3522,18 +3569,19 @@
     }
    ],
    "first": "14:10",
-   "last": "14:10",
+   "last": "15:08",
    "best": 5,
    "hours": [
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 8
+    "nate_pop": 9,
+    "nate_int": 6
    },
    "count": 3,
    "inrank": true
@@ -3555,16 +3603,17 @@
     }
    ],
    "first": "14:10",
-   "last": "14:10",
+   "last": "15:08",
    "best": 41,
    "hours": [
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 41
+    "nate_int": 45
    },
    "count": 1,
    "inrank": true
@@ -3586,16 +3635,209 @@
     }
    ],
    "first": "14:10",
-   "last": "14:10",
+   "last": "15:08",
    "best": 43,
    "hours": [
-    "14:10"
+    "14:10",
+    "15:08"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
     "nate_int": 43
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c87",
+   "title": "[공식] '소시 유리 사촌' 비비엔, 아들 임신 발표…♥쿠시와 결혼 1년 ...",
+   "titles": [
+    "[공식] '소시 유리 사촌' 비비엔, 아들 임신 발표…♥쿠시와 결혼 1년 ..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261224n17582"
+   ],
+   "articles": [
+    {
+     "title": "[공식] '소시 유리 사촌' 비비엔, 아들 임신 발표…♥쿠시와 결혼 1년 ...",
+     "link": "https://news.nate.com/view/20261224n17582",
+     "media": "마이데일리"
+    }
+   ],
+   "first": "15:08",
+   "last": "15:08",
+   "best": 1,
+   "hours": [
+    "15:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 1,
+    "nate_int": 2
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c88",
+   "title": "사이비 종교 탈출한 강지섭 \"'몇 명 전도 했냐'·'돈 얼마나 갖다 받쳤...",
+   "titles": [
+    "사이비 종교 탈출한 강지섭 \"'몇 명 전도 했냐'·'돈 얼마나 갖다 받쳤..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261224n16631"
+   ],
+   "articles": [
+    {
+     "title": "사이비 종교 탈출한 강지섭 \"'몇 명 전도 했냐'·'돈 얼마나 갖다 받쳤...",
+     "link": "https://news.nate.com/view/20261224n16631",
+     "media": "마이데일리"
+    }
+   ],
+   "first": "15:08",
+   "last": "15:08",
+   "best": 5,
+   "hours": [
+    "15:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 5,
+    "nate_int": 5
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c89",
+   "title": "'졸혼' 82세 백일섭, 공허함 토로…\"집 2채 정리하고파, 내 소유물 없애고 ...",
+   "titles": [
+    "'졸혼' 82세 백일섭, 공허함 토로…\"집 2채 정리하고파, 내 소유물 없애고 ..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261224n16656"
+   ],
+   "articles": [
+    {
+     "title": "'졸혼' 82세 백일섭, 공허함 토로…\"집 2채 정리하고파, 내 소유물 없애고 ...",
+     "link": "https://news.nate.com/view/20261224n16656",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "15:08",
+   "last": "15:08",
+   "best": 8,
+   "hours": [
+    "15:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 8,
+    "nate_int": 12
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c90",
+   "title": "[MD포토] 엔믹스 설윤 '마차 타고 온 패션'",
+   "titles": [
+    "[MD포토] 엔믹스 설윤 '마차 타고 온 패션'"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261224n17737"
+   ],
+   "articles": [
+    {
+     "title": "[MD포토] 엔믹스 설윤 '마차 타고 온 패션'",
+     "link": "https://news.nate.com/view/20261224n17737",
+     "media": "마이데일리"
+    }
+   ],
+   "first": "15:08",
+   "last": "15:08",
+   "best": 42,
+   "hours": [
+    "15:08"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 42
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c91",
+   "title": "[현장포토] \"미모로 앞장서\"…미나미, 공주님 워킹",
+   "titles": [
+    "[현장포토] \"미모로 앞장서\"…미나미, 공주님 워킹"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261224n17894"
+   ],
+   "articles": [
+    {
+     "title": "[현장포토] \"미모로 앞장서\"…미나미, 공주님 워킹",
+     "link": "https://news.nate.com/view/20261224n17894",
+     "media": "디스패치"
+    }
+   ],
+   "first": "15:08",
+   "last": "15:08",
+   "best": 44,
+   "hours": [
+    "15:08"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 44
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c92",
+   "title": "강지섭, JMS 신도 논란에 배우 은퇴 고민…\"아직 상처 아물지 않아\"[언더...",
+   "titles": [
+    "강지섭, JMS 신도 논란에 배우 은퇴 고민…\"아직 상처 아물지 않아\"[언더..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261224n17134"
+   ],
+   "articles": [
+    {
+     "title": "강지섭, JMS 신도 논란에 배우 은퇴 고민…\"아직 상처 아물지 않아\"[언더...",
+     "link": "https://news.nate.com/view/20261224n17134",
+     "media": "스타뉴스"
+    }
+   ],
+   "first": "15:08",
+   "last": "15:08",
+   "best": 46,
+   "hours": [
+    "15:08"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 46
    },
    "count": 1,
    "inrank": true
@@ -3745,9 +3987,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "15:08",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-24T14:10:48.274443+09:00",
+ "updated": "2026-12-24T15:08:45.537372+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

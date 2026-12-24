@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T14:10:52.090015+09:00",
+ "updated": "2026-12-24T15:08:49.142543+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 47,
+   "count": 45,
    "angles": [
     "먹는 법",
     "에 좋은",
@@ -46,7 +46,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 43,
+   "count": 42,
    "angles": [
     "에 좋은",
     "부작용"
@@ -119,46 +119,6 @@
      "link": "https://www.ikunkang.com/news/articleView.html?idxno=52051",
      "t": "2026-12-23T08:16:00+09:00",
      "by": "ikunkang.com"
-    }
-   ]
-  },
-  {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 20,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "건강검진 수검자 76.2% ‘경계’ 소견…혈압 관리 가 가장 많아",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03827766645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-24T14:10:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "아스트라제네카 고 혈압 치료제 '박스펜디' 국내 허가…알도스테론 생성...",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=244054",
-     "t": "2026-12-24T10:44:00+09:00",
-     "by": "rapportian.com"
-    },
-    {
-     "title": "“혈압· 혈당 손쉽게 관리 ” 황제성이 쓰는 방법… 뭐야?",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401132.html",
-     "t": "2026-12-24T10:38:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "박스펜디, 조절되지 않는 고 혈압 치료제로 국내 허가",
-     "link": "http://www.whosaeng.com/176465",
-     "t": "2026-12-24T10:12:00+09:00",
-     "by": "whosaeng.com"
-    },
-    {
-     "title": "한국아스트라제네카 '박스펜디', 국내 첫 ASI 계열 고 혈압 약 허가",
-     "link": "http://www.bokuennews.com/news/article.html?no=289194",
-     "t": "2026-12-24T09:28:00+09:00",
-     "by": "bokuennews.com"
     }
    ]
   },
@@ -244,9 +204,49 @@
    ]
   },
   {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 18,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "건강검진 수검자 76.2% ‘경계’ 소견…혈압 관리 가 가장 많아",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03827766645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-24T14:10:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "아스트라제네카 고 혈압 치료제 '박스펜디' 국내 허가…알도스테론 생성...",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=244054",
+     "t": "2026-12-24T10:44:00+09:00",
+     "by": "rapportian.com"
+    },
+    {
+     "title": "“혈압· 혈당 손쉽게 관리 ” 황제성이 쓰는 방법… 뭐야?",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401132.html",
+     "t": "2026-12-24T10:38:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "박스펜디, 조절되지 않는 고 혈압 치료제로 국내 허가",
+     "link": "http://www.whosaeng.com/176465",
+     "t": "2026-12-24T10:12:00+09:00",
+     "by": "whosaeng.com"
+    },
+    {
+     "title": "한국아스트라제네카 '박스펜디', 국내 첫 ASI 계열 고 혈압 약 허가",
+     "link": "http://www.bokuennews.com/news/article.html?no=289194",
+     "t": "2026-12-24T09:28:00+09:00",
+     "by": "bokuennews.com"
+    }
+   ]
+  },
+  {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 14,
+   "count": 13,
    "angles": [],
    "items": [
     {
@@ -683,50 +683,9 @@
    ]
   },
   {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 6,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "[2026 웰에이징 트렌드] 꾸준한 근력 운동·꼼꼼한 수면 질 체크…빈큼...",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=103063",
-     "t": "2026-12-24T08:12:00+09:00",
-     "by": "k-health.com"
-    },
-    {
-     "title": "연말연시 하루 와인 한 잔 더 마신다…숙취 심해지고 수면·집중력 저하",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633273",
-     "t": "2026-12-23T09:42:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "대원제약, 관절 이어 수면ㆍ체지방ㆍ질 건강 으로 유산균 사업 확대",
-     "link": "http://www.newsmp.com/news/articleView.html?idxno=260101",
-     "t": "2026-12-23T07:50:00+09:00",
-     "by": "newsmp.com"
-    },
-    {
-     "title": "'뇌 노화' 앞당기는 주범, 3가지 수면 습관은? ( 연구 )",
-     "link": "https://www.insight.co.kr/news/587158",
-     "t": "2026-12-22T18:06:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "첨가당 많이 먹으면, 수면의 질 떨어진다… ‘노인 남성’ 주의",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/21/2026122101672.html",
-     "t": "2026-12-21T15:01:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 6,
+   "count": 5,
    "angles": [
     "에 좋은",
     "효능",
@@ -830,6 +789,38 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=427940",
      "t": "2026-12-22T19:32:00+09:00",
      "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "[2026 웰에이징 트렌드] 꾸준한 근력 운동·꼼꼼한 수면 질 체크…빈큼...",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=103063",
+     "t": "2026-12-24T08:12:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "연말연시 하루 와인 한 잔 더 마신다…숙취 심해지고 수면·집중력 저하",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633273",
+     "t": "2026-12-23T09:42:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "대원제약, 관절 이어 수면ㆍ체지방ㆍ질 건강 으로 유산균 사업 확대",
+     "link": "http://www.newsmp.com/news/articleView.html?idxno=260101",
+     "t": "2026-12-23T07:50:00+09:00",
+     "by": "newsmp.com"
+    },
+    {
+     "title": "'뇌 노화' 앞당기는 주범, 3가지 수면 습관은? ( 연구 )",
+     "link": "https://www.insight.co.kr/news/587158",
+     "t": "2026-12-22T18:06:00+09:00",
+     "by": "insight.co.kr"
     }
    ]
   },

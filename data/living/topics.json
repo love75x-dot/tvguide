@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T14:10:52.090015+09:00",
+ "updated": "2026-12-24T15:08:49.142543+09:00",
  "topics": [
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 177,
+   "count": 174,
    "angles": [
     "절약",
     "주의"
@@ -45,52 +45,64 @@
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 163,
+   "count": 162,
    "angles": [
     "절약"
    ],
    "items": [
     {
-     "title": "수락노인복지관, 취약 어르신 20명에 김장 김치 전달",
-     "link": "http://www.bulkyo21.com/news/articleView.html?idxno=66004",
-     "t": "2026-12-24T14:10:00+09:00",
-     "by": "bulkyo21.com"
+     "title": "서울시, 김장 재료 불법 유통 적발… 엄정 조치",
+     "link": "https://news.skbroadband.com/news/articleView.html?idxno=246969",
+     "t": "2026-12-24T15:12:00+09:00",
+     "by": "skbroadband.com"
     },
     {
-     "title": "DN솔루션즈, 16년째 김장 나눔…취약계층 300가구 지원",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065588657967810",
-     "t": "2026-12-24T13:56:00+09:00",
-     "by": "megaeconomy.co.kr"
+     "title": "DN솔루션즈, 16년째 ‘사랑의 김장 나눔’…경남 300가구에 김치 지원",
+     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204765",
+     "t": "2026-12-24T15:00:00+09:00",
+     "by": "thevaluenews.co.kr"
     },
     {
-     "title": "순천광양축협, 김장 나눔에 동참",
-     "link": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84421",
-     "t": "2026-12-24T13:54:00+09:00",
-     "by": "chukkyung.co.kr"
+     "title": "“따뜻한 겨울나기”… DN솔루션즈, 16년째 이어진 김장 나눔",
+     "link": "https://www.mk.co.kr/article/12242250",
+     "t": "2026-12-24T14:49:00+09:00",
+     "by": "mk.co.kr"
     },
     {
-     "title": "서울시, 원산지 거짓 표시·미표시한 김장 재료 제조·판매업소 적발",
-     "link": "https://www.dailian.co.kr/news/view/1731651/?sc=Naver",
-     "t": "2026-12-24T13:43:00+09:00",
-     "by": "dailian.co.kr"
+     "title": "김강우, 아내·두 아들과 처가行…배추 150포기 김장",
+     "link": "https://www.newsen.com/news_view.php?uid=202612241412432410",
+     "t": "2026-12-24T14:39:00+09:00",
+     "by": "newsen.com"
     },
     {
-     "title": "DN솔루션즈, 경남 지역 취약계층 300가구에 김장 김치 전달",
-     "link": "https://www.mfgkr.com/news/articleView.html?idxno=28642",
-     "t": "2026-12-24T13:36:00+09:00",
-     "by": "mfgkr.com"
+     "title": "[서울] 김장 철 김장 재료 원산지 표시 위반한 업소 적발",
+     "link": "https://www.ytn.co.kr/_ln/0115_202612241438571366",
+     "t": "2026-12-24T14:38:00+09:00",
+     "by": "ytn.co.kr"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 108,
+   "count": 103,
    "angles": [
     "절약",
     "주의"
    ],
    "items": [
+    {
+     "title": "포스코 포항제철소, 한파 대비 안전관리 강화… 난방 쉼터 마련",
+     "link": "https://www.kmib.co.kr/article/20261224500802",
+     "t": "2026-12-24T14:46:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "농촌진흥청, 시설원예 난방 비 절감 기술 제시",
+     "link": "https://www.farmnmarket.com/news/article.html?no=29209",
+     "t": "2026-12-24T14:42:00+09:00",
+     "by": "farmnmarket.com"
+    },
     {
      "title": "겨울철 난방 용품 사용 시 화상 주의…응급처치부터 흉터 관리까지",
      "link": "https://www.eroun.net/news/articleView.html?idxno=100450",
@@ -108,25 +120,13 @@
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891898",
      "t": "2026-12-24T13:30:00+09:00",
      "by": "getnews.co.kr"
-    },
-    {
-     "title": "\"어르신·장애인들, 냉·난방 관리 걱정마세요\"...클린쿱이 주목한 '이것...",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=100155",
-     "t": "2026-12-24T13:00:00+09:00",
-     "by": "eroun.net"
-    },
-    {
-     "title": "포스코 포항제철소, 한파 대비 난방 쉼터 설치·설비 동파 예방 총력 대...",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=100436",
-     "t": "2026-12-24T12:24:00+09:00",
-     "by": "eroun.net"
     }
    ]
   },
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 27,
+   "count": 26,
    "angles": [
     "절약"
    ],
@@ -359,46 +359,6 @@
    ]
   },
   {
-   "name": "가습기",
-   "kind": "계절 살림",
-   "count": 5,
-   "angles": [
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "가습기 살균제 피해자들 \"참사 배상 미흡…특별법 재개정 촉구\"",
-     "link": "https://www.yna.co.kr/view/AKR20261223114500004?input=1195m",
-     "t": "2026-12-23T14:41:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "급수 수고, 남은 물기 걱정 줄인 가습기 ... 공기청정까지 한 번에",
-     "link": "https://www.hankookilbo.com/news/article/A2026122211050000804?did=NA",
-     "t": "2026-12-23T10:00:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "공소시효 늘려 가습기 살균제 참사 막겠다더니…올해도 ‘공염불’",
-     "link": "https://www.khan.co.kr/article/202612230600161",
-     "t": "2026-12-23T06:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "가습기 물만 보충했다면 세균까지 뿜었다…기준은 '매일 비우기·3일마...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854239",
-     "t": "2026-12-22T14:16:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "“산 사람마다 별점 5개”…목 칼칼해지는 요즘 가습기 ‘불티’",
-     "link": "https://www.mk.co.kr/article/12239238",
-     "t": "2026-12-21T14:53:00+09:00",
-     "by": "mk.co.kr"
-    }
-   ]
-  },
-  {
    "name": "단열",
    "kind": "계절 살림",
    "count": 5,
@@ -478,6 +438,46 @@
    ]
   },
   {
+   "name": "생활용품",
+   "kind": "주방·생활용품",
+   "count": 5,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "롯데백화점 대전점, 크리스마스 선물·겨울철 생활용품 할인전",
+     "link": "http://www.dtnews24.com/news/articleView.html?idxno=818963",
+     "t": "2026-12-24T14:34:00+09:00",
+     "by": "dtnews24.com"
+    },
+    {
+     "title": "[경영전략] 애경산업, K-뷰티 넘어 생활용품 까지…글로벌 시장 공략",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308648",
+     "t": "2026-12-24T13:18:00+09:00",
+     "by": "financialpost.co.kr"
+    },
+    {
+     "title": "[푸드·다이닝 트렌드 ] 고물가에 식품 지출 줄이고 생활용품·퍼스널케...",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=158717",
+     "t": "2026-12-22T14:08:00+09:00",
+     "by": "ibabynews.com"
+    },
+    {
+     "title": "창녕군, 곳곳서 장학금·성금·생활용품 기탁 잇따른다",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919275",
+     "t": "2026-12-22T13:11:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "오가닉티코스메틱, 인도네시아서 70억 규모 신발 추가 수주… 생활용품 ...",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=306755",
+     "t": "2026-12-22T10:56:00+09:00",
+     "by": "widedaily.com"
+    }
+   ]
+  },
+  {
    "name": "정리",
    "kind": "정리·수납",
    "count": 5,
@@ -512,6 +512,40 @@
      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69952",
      "t": "2026-12-21T15:10:00+09:00",
      "by": "newsroad.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "가습기",
+   "kind": "계절 살림",
+   "count": 4,
+   "angles": [
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "가습기 살균제 피해자들 \"참사 배상 미흡…특별법 재개정 촉구\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223114500004?input=1195m",
+     "t": "2026-12-23T14:41:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "급수 수고, 남은 물기 걱정 줄인 가습기 ... 공기청정까지 한 번에",
+     "link": "https://www.hankookilbo.com/news/article/A2026122211050000804?did=NA",
+     "t": "2026-12-23T10:00:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
+     "title": "공소시효 늘려 가습기 살균제 참사 막겠다더니…올해도 ‘공염불’",
+     "link": "https://www.khan.co.kr/article/202612230600161",
+     "t": "2026-12-23T06:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "가습기 물만 보충했다면 세균까지 뿜었다…기준은 '매일 비우기·3일마...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854239",
+     "t": "2026-12-22T14:16:00+09:00",
+     "by": "jemin.com"
     }
    ]
   },
@@ -585,40 +619,6 @@
    ]
   },
   {
-   "name": "생활용품",
-   "kind": "주방·생활용품",
-   "count": 4,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "[경영전략] 애경산업, K-뷰티 넘어 생활용품 까지…글로벌 시장 공략",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308648",
-     "t": "2026-12-24T13:18:00+09:00",
-     "by": "financialpost.co.kr"
-    },
-    {
-     "title": "[푸드·다이닝 트렌드 ] 고물가에 식품 지출 줄이고 생활용품·퍼스널케...",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=158717",
-     "t": "2026-12-22T14:08:00+09:00",
-     "by": "ibabynews.com"
-    },
-    {
-     "title": "창녕군, 곳곳서 장학금·성금·생활용품 기탁 잇따른다",
-     "link": "https://www.newsis.com/view/NISX20261222_0003919275",
-     "t": "2026-12-22T13:11:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "오가닉티코스메틱, 인도네시아서 70억 규모 신발 추가 수주… 생활용품 ...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=306755",
-     "t": "2026-12-22T10:56:00+09:00",
-     "by": "widedaily.com"
-    }
-   ]
-  },
-  {
    "name": "할인",
    "kind": "생활비·절약",
    "count": 4,
@@ -675,6 +675,32 @@
      "link": "https://www.dailian.co.kr/news/view/1730799/?sc=Naver",
      "t": "2026-12-23T07:38:00+09:00",
      "by": "dailian.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "세제",
+   "kind": "청소·세탁",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "세스코, '마이랩 섬유유연제 프리미엄' 출시...세제 잔여물 제거·탈취 ...",
+     "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92481",
+     "t": "2026-12-24T15:10:00+09:00",
+     "by": "niceeconomy.co.kr"
+    },
+    {
+     "title": "푸드뱅크, 세탁 ·주방 세제도 받는다…비누는 문의",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=428574",
+     "t": "2026-12-23T16:12:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "구글, 8000만달러 세제 혜택 포기…美 데이터센터 주민 반발에 빅테크 ...",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=521525",
+     "t": "2026-12-23T16:04:00+09:00",
+     "by": "newsworker.co.kr"
     }
    ]
   },
@@ -777,22 +803,22 @@
    ]
   },
   {
-   "name": "세제",
+   "name": "섬유유연제",
    "kind": "청소·세탁",
    "count": 2,
    "angles": [],
    "items": [
     {
-     "title": "푸드뱅크, 세탁 ·주방 세제도 받는다…비누는 문의",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=428574",
-     "t": "2026-12-23T16:12:00+09:00",
-     "by": "vegannews.co.kr"
+     "title": "세스코, '마이랩 섬유유연제 프리미엄' 출시...세제 잔여물 제거·탈취 ...",
+     "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92481",
+     "t": "2026-12-24T15:10:00+09:00",
+     "by": "niceeconomy.co.kr"
     },
     {
-     "title": "구글, 8000만달러 세제 혜택 포기…美 데이터센터 주민 반발에 빅테크 ...",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=521525",
-     "t": "2026-12-23T16:04:00+09:00",
-     "by": "newsworker.co.kr"
+     "title": "세스코, '마이랩'으로 넓히는 생활위생 사업…섬유유연제로 제품군 다변...",
+     "link": "http://www.lkp.news/news/articleView.html?idxno=87549",
+     "t": "2026-12-23T16:58:00+09:00",
+     "by": "lkp.news"
     }
    ]
   },
@@ -873,20 +899,6 @@
      "link": "http://www.phmbc.co.kr/www/news/desk_news?idx=206006&mode=view",
      "t": "2026-12-21T20:42:00+09:00",
      "by": "phmbc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "섬유유연제",
-   "kind": "청소·세탁",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "세스코, '마이랩'으로 넓히는 생활위생 사업…섬유유연제로 제품군 다변...",
-     "link": "http://www.lkp.news/news/articleView.html?idxno=87549",
-     "t": "2026-12-23T16:58:00+09:00",
-     "by": "lkp.news"
     }
    ]
   },

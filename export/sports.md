@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-24 14:10 (한국 시간)
+갱신: 2026-12-24 15:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 74건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과, 부상
-- **이강인** (축구, 기사 63건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
-- **손흥민** (축구, 기사 47건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **KBO** (야구, 기사 29건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과
-- **김민재** (축구, 기사 29건) · 많이 다룬 방향: 이적·계약, 대표팀
-- **이정현** (농구, 기사 26건) · 많이 다룬 방향: 경기 결과, 대표팀
-- **김연경** (배구, 기사 21건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과
+- **K리그** (축구, 기사 77건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과, 부상
+- **이강인** (축구, 기사 62건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
+- **손흥민** (축구, 기사 45건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **김민재** (축구, 기사 31건) · 많이 다룬 방향: 이적·계약, 대표팀
+- **KBO** (야구, 기사 30건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과
+- **이정현** (농구, 기사 24건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **KBL** (농구, 기사 18건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **이정후** (야구, 기사 18건) · 많이 다룬 방향: 부상, 이적·계약
+- **김연경** (배구, 기사 18건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과
 - **강소휘** (배구, 기사 17건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **구자욱** (야구, 기사 13건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **이정후** (야구, 기사 14건) · 많이 다룬 방향: 부상, 이적·계약
+- **황희찬** (축구, 기사 13건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **V리그** (배구, 기사 12건) · 많이 다룬 방향: 경기 결과, 대표팀
-- **황희찬** (축구, 기사 12건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **구자욱** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **김도영** (야구, 기사 11건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **양의지** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
 
 ## 지금 스포츠 이슈
-1. **슈퍼컵 우승** (언론사 19곳)
+1. **박건하 재계약** (언론사 23곳)
+   - [오피셜] 수원FC K리그 1 승격 이끈 박건하 감독, 재계약 합의 "상대가 누... https://www.interfootball.co.kr/news/articleView.html?idxno=701402
+   - 수원FC, ' K리그 1 승격' 이끈 박건하 감독과 재계약…내년 1부 도전 https://www.jemin.com/news/articleView.html?idxno=854886
+   - [오피셜] 수원FC, K리그 1 승격 이끈 박건하 감독과 재계약…"매 경기 도... https://www.goal.com/kr/뉴스/a/blt2bf162deb3183383
+2. **곽빈 연봉** (언론사 15곳)
+   - 두산 또 파격 투자…곽빈 연봉 10억, 구단 새 역사 https://www.ftimes.kr/news/articleView.html?idxno=41864
+   - 두산 곽빈, 2027 연봉 10억원 계약…'비FA' 최고액 경신 https://www.youthdaily.co.kr/news/article.html?no=231647
+   - ‘투수 2관왕’ 곽빈, 연봉 10억 원 받는다… 두산 비 FA 최고액 https://www.hankookilbo.com/news/article/A2026122413360002601?did=NA
+3. **두산** (언론사 27곳)
+   - 두산 또 파격 투자…곽빈 연봉 10억, 구단 새 역사 https://www.ftimes.kr/news/articleView.html?idxno=41864
+   - '투수 2관왕' 곽빈, 두산과 연봉 10억 계약…구단 비 FA 역대 최고 https://www.jemin.com/news/articleView.html?idxno=854894
+   - 두산 곽빈, 2027 연봉 10억원 계약…'비FA' 최고액 경신 https://www.youthdaily.co.kr/news/article.html?no=231647
+4. **슈퍼컵 우승** (언론사 14곳)
    - 호날두, 통산 992호 골 터뜨리며 알나스르에 사우디 슈퍼컵 우승 안겨 https://www.donga.com/news/Sports/article/all/20261224/135261112/1
    - 호날두, 역전골 기록하며 슈퍼컵 우승 견인... '1000골 고지 눈 앞' https://www.ggilbo.com/news/articleView.html?idxno=1201572
    - 호날두, 공식전 1천골까지 8골…992호 넣고 슈퍼컵 우승 https://www.hani.co.kr/arti/sports/soccer/1293513.html
-2. **박건하 재계약** (언론사 19곳)
-   - '1부 리그 승격' 수원FC, 박건하 감독과 재계약 https://www.news1.kr/sports/soccer/6397975
-   - 수원FC, ' K리그 1' 복귀 이끈 박건하 감독과 재계약…"도전자의 마음" http://www.yonhapnewstv.co.kr/news/AKR20261224140810L29
-   - [오피셜] 수원을 1부 리그 복귀시킨 사령탑 박건하 감독, 재계약 “팬들... https://sports.khan.co.kr/article/202612241400003?pt=nv
-3. **호날두** (언론사 31곳)
+5. **호날두** (언론사 25곳)
+   - 전인미답 1,000골까지 '-8'... 호날두 대기록 달성 본격 카운트다운 https://www.hankookilbo.com/news/article/A2026122414480001440?did=NA
    - 손흥민과 우승하고도 경질됐는데…포스테코글루, 이번엔 호날두와 정상... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102744
    - 호날두, 통산 992호 골 터뜨리며 알나스르에 사우디 슈퍼컵 우승 안겨 https://www.donga.com/news/Sports/article/all/20261224/135261112/1
-   - 호날두, 역전골 기록하며 슈퍼컵 우승 견인... '1000골 고지 눈 앞' https://www.ggilbo.com/news/articleView.html?idxno=1201572
-4. **신인감독 김연경2** (언론사 11곳)
-   - 신세계百, 센텀시티에 ‘신인감독 김연경2’ 팝업…종영 아쉬움 달랜다 http://www.segyebiz.com/newsView/20261224505648?OutUrl=naver
-   - 신세계 센텀시티, '신인감독 김연경2' 팝업스토어 https://www.shinailbo.co.kr/news/articleView.html?idxno=5098973
-   - [유통갤러리] 신세계百, 부산지역 첫 '신인감독 김연경2' 팝업 선봬 外 https://theviewers.co.kr/View.aspx?No=4372706
-5. **곽빈 연봉** (언론사 11곳)
-   - 'MVP 김도영이 8억인데' 파격적인 곽빈 연봉 10억, 왜 이런 결정했을까 https://www.sportschosun.com/baseball/2026-12-24/202612240100141210010500
-   - 두산 에이스 곽빈, 내년 연봉 '10억원' 사인…구단 비FA 역대 최고 https://www.sidae.com/article/2026122413264956886
-   - 두산 곽빈, 연봉 10억 원 계약…구단 역대 비FA 최고액 https://www.etoday.co.kr/news/view/2665096
-6. **두산** (언론사 20곳)
-   - 두산 에이스 곽빈, 2027시즌 '연봉 10억 원' 계약 https://www.insight.co.kr/news/587422
-   - 두산 에이스 곽빈, 내년 연봉 '10억원' 사인…구단 비FA 역대 최고 https://www.sidae.com/article/2026122413264956886
-   - 두산 곽빈, 연봉 10억 원 계약…구단 역대 비FA 최고액 https://www.etoday.co.kr/news/view/2665096
+6. **K리그** (언론사 22곳)
+   - 전북, K리그 구단 관심도 1위… 벤투 감독 선임 효과 http://www.hansbiz.co.kr/news/articleView.html?idxno=898141
+   - [오피셜] 수원FC K리그 1 승격 이끈 박건하 감독, 재계약 합의 "상대가 누... https://www.interfootball.co.kr/news/articleView.html?idxno=701402
+   - 수원FC, ' K리그 1 승격' 이끈 박건하 감독과 재계약…내년 1부 도전 https://www.jemin.com/news/articleView.html?idxno=854886
 
 ## 최근 24시간 스포츠 소식
-- [오피셜] "내 축구 인생의 전부"… 서울 이랜드, U-12부터 U-18까지 거친... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315172
-- 'MVP 김도영이 8억인데' 파격적인 곽빈 연봉 10억, 왜 이런 결정했을까 (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-24/202612240100141210010500
-- 주요 게임사 연말연시 이벤트 톺아보기 (ekoreanews.co.kr) https://www.ekoreanews.co.kr/news/articleView.html?idxno=89859
-- 여자 월드컵 마지막 3개국, 내년 2월 26일 결정…한국 상대도 확정 (etoday.co.kr) https://www.etoday.co.kr/news/view/2665132
-- 더클라세움, 헤어케어 브랜드 '디플란타' 샴푸 리뉴얼 출시 (abcn.kr) https://www.abcn.kr/news/articleView.html?idxno=95993
-- [공식발표] "서울E는 축구 인생의 전부… 승격 보답하겠다!" '성골 유스... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218232
-- 8억5천만 뷰 '흔한 빙의물인 줄 알았다' 日 애니메이션화[웹툰소식] (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6626838?utm_source=naver&utm_medium=article&utm_campaign=20261224141215
-- [오피셜] 대전 팬들 위한 크리스마스 선물...'대전의 왕+낭만 상징' 마사... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701398
-- [공식발표] "피, 땀, 눈물 바치겠다" 충북청주, '187cm 득점왕 출신 수비... (osen.co.kr) http://www.osen.co.kr/article/G1112927128
-- 스포츠부터 일상 속 소비까지…유통업계, 함께하는 나눔으로 연말 온기... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217299
-- '1부 리그 승격' 수원FC, 박건하 감독과 재계약 (news1.kr) https://www.news1.kr/sports/soccer/6397975
-- ' 피겨 왕자' 차준환, 첫 MC 진행 잘하네..'만능 엔터테이너' 새 출발 (starnewskorea.com) https://www.starnewskorea.com/star/2026/12/24/2026122414034075990
-- 수원FC, ' K리그 1' 복귀 이끈 박건하 감독과 재계약…"도전자의 마음" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261224140810L29
-- 두산 에이스 곽빈, 2027시즌 '연봉 10억 원' 계약 (insight.co.kr) https://www.insight.co.kr/news/587422
-- 손흥민과 우승하고도 경질됐는데…포스테코글루, 이번엔 호날두와 정상... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102744
-- '누가 보면 같은 팀인 줄 알겠네' 상대 팀 감독과 어깨동무한 선수, 휘슬... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122413562573390
-- [공식발표] U-12부터 프로까지 키워냈다! 서울E, '성골 유스' 손혁찬과 ... (osen.co.kr) http://www.osen.co.kr/article/G1112927123
-- ‘韓 국대’ 오현규, 英 프리미어리그 입성 끝내 어려울 것, 소속팀 이별... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612241402003?pt=nv
-- 'ML 78승' 역시 韓 레전드! 류현진, 메이저리그 '평생 입장권' 선물 받았... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026581
-- [오피셜] '32경기 단 4패' 승격 약속 지켰다! 수원FC, 박건하 감독과 재... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026578
-- [오피셜] 수원을 1부 리그 복귀시킨 사령탑 박건하 감독, 재계약 “팬들... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612241400003?pt=nv
-- '메가 대체' 현대건설, 새 아시아쿼터 미들블로커로 가닥…호주 워커 후... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854877
-- 현대모비스 김건하, 몽골리그 진출 (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065589079961792
-- 트랙맨 레인지, 분당·판교권 첫 도입…JB골프클럽 서현에 자리 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2035179
-- 설인아, 초등학생과 쇼트트랙 맞대결…1번 주자 출격 (무쇠소녀단3) (sports.donga.com) https://sports.donga.com/ent/article/all/20261224/135261920/1
-- "저 이런 거 처음 봅니다!" KBL 올 시즌 최고의 명승부…끝날 때마다 터... (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12334661?influxDiv=NAVER
-- 日 축구, 아시아 떠나 유럽으로 간다? '카타르 편애·부패 의혹' AFC 탈퇴... (osen.co.kr) http://www.osen.co.kr/article/G1112927061
-- 조던·정지윤 쌍포 나란히 폭발한 현대건설, IBK 기업은행 꺾었다(종합... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553812633
-- 일화, 맥콜 존 적립금 3000만원 기부…문화소외계층에 희망 전달 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=318527
-- [공식발표] ' KBL 역대 최연소 더블더블' 현대모비스 김건하, 몽골리그 진... (osen.co.kr) http://www.osen.co.kr/article/G1112927117
+- “이전의 나를 뛰어넘고 싶다” 포히트 범실 딛고 연속 백어택 꽂은 조... (monsterzym.com) https://news.monsterzym.com/index.php?mid=sports_asia&type=main&document_srl=10456689
+- 국내 4대 프로스포츠 연봉 비교, 여자배구는 왜 / 2년새 개인 보수 상한... (topclass.chosun.com) http://topclass.chosun.com/news/articleView.html?idxno=37235
+- 차준환, 빙판 밖 새로운 도전…‘THE WAY : 함께 걷는 길’ 첫 MC 데뷔 (mk.co.kr) https://www.mk.co.kr/article/12242294
+- 오현규 특급 희소식! '대표 친한파 클럽' 토트넘이 돕다니...'최악' 솔란... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701404
+- 프로야구 몸값 300억 원 시대…“ FA 1년 앞둔 다년 계약 큰 의미 없다” (ilyo.co.kr) https://ilyo.co.kr/?ac=article_view&entry_id=514246
+- IBK기업은행, 서민에겐 금융 사다리, 스포츠 유망주에겐 디딤돌... 스포... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326964
+- 국내농구 관심도 100점 돌파…선두 해외축구와 격차 좁혀 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898147
+- 두산 또 파격 투자…곽빈 연봉 10억, 구단 새 역사 (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41864
+- 겨울철에 진가 발휘하는 KLPGA 유튜브 채널 '켈피 티비' … 실버 버튼 넘... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=163507
+- 월드컵도 놓치고 이번 시즌 출전도 '0경기'… 7개월간 못 뛰었던 日 스타... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315175
+- 현대모비스 가드 김건하, 몽골 MBL TLG 바가나 합류…플레이오프 후 복귀... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16308622
+- 두산건설 ‘위브’ 25년… 문화·스포츠로 고객과 더 가까이 (segye.com) https://www.segye.com/newsView/20261224510631?OutUrl=naver
+- 치열한 시즌 끝나자 덴마크까지 날아간 안세영 ... 외신도 주목한 여제의... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/24/2026122413205613584
+- 전인미답 1,000골까지 '-8'... 호날두 대기록 달성 본격 카운트다운 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122414480001440?did=NA
+- MLB '10시즌' 뛴 류현진, '황금 카드' 받았다…"평생 직관 가능" (news1.kr) https://www.news1.kr/sports/overseas-baseball/6398083
+- 깜짝 몽골행, 현대모비스는 왜 유망주를 보냈을까? “돈보다 경기를 뛰... () https://m.sports.naver.com/basketball/article/065/0000306741
+- 소고기 반값·폭립 1만 원대, 이마트 2차 할인전 (cooknchefnews.com) https://cooknchefnews.com/news/view/1065619989301685
+- "누가 뭐라 해도 자기 길 가는 주원이 형" 19세 특급 신인이 바라본 2002... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/24/2026122414082845762
+- ' 김민재 상대 힘겨운 주전 경쟁' 바이에른 뮌헨 센터백, 클럽 경영진 공... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122414151681169
+- 파리올림픽 동메달 이준환, KH 블루스포츠단 입단 (newskr.kr) http://www.newskr.kr/news/articleView.html?idxno=109242
+- 전북, K리그 구단 관심도 1위… 벤투 감독 선임 효과 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898141
+- 여자야구 국가대표 김현아, 꿈나무 119명에 타격장갑 선물 (newsis.com) https://www.newsis.com/view/NISX20261224_0003923029
+- [포토S] 아이딧 김민재 , '깔끔한 패션' (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026632
+- '투수 2관왕' 곽빈, 두산과 연봉 10억 계약…구단 비 FA 역대 최고 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854894
+- 황희찬·김호령·엄지성, 12월 셋째 주 체육계 관심 인물 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898138
+- [오피셜] 수원FC K리그 1 승격 이끈 박건하 감독, 재계약 합의 "상대가 누... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701402
+- 축구 전설 카카와의 만남부터 자작곡까지? 아이돌들의 홀리데이 선물 (marieclairekorea.com) https://www.marieclairekorea.com/culture/2026/12/merrichrik/?utm_source=naver&utm_medium=partnership
+- [오피셜] '득점왕 출신→수비의 핵심' 충북청주, 이창훈과 재계약 발표... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315173
+- ' 야구 계 비보' 2차 세계 대전 참전했던 ML 전설, 101세로 별세 (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026592
+- [ 프로농구 ] '최연소 더블더블' 현대모비스 김건하, 몽골리그 진출..."많... (newspim.com) https://www.newspim.com/news/view/20261224000759

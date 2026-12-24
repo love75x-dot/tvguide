@@ -1,14 +1,14 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-25 05:08 (한국 시간)
+갱신: 2026-12-25 06:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 47건) · 많이 다룬 방향: 에 좋은, 부작용
+- **독감** (질환·증상, 기사 48건) · 많이 다룬 방향: 에 좋은, 부작용
 - **혈당** (질환·증상, 기사 30건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
 - **폐암** (질환·증상, 기사 24건)
 - **유산균** (영양제, 기사 17건) · 많이 다룬 방향: 먹는 법
 - **혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 에 좋은
 - **다이어트** (운동·생활, 기사 15건) · 많이 다룬 방향: 먹는 법, 부작용
 - **염증** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 효능, 먹는 법
-- **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법, 부작용
+- **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법, 부작용
 - **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
 - **김치** (식품·제철, 기사 10건)
 - **비염** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
@@ -18,8 +18,13 @@
 - **프로바이오틱스** (영양제, 기사 7건)
 
 ## 최근 24시간 건강 소식
+- 올해 미국 독감 환자 1000만명...연말 또 다른 바이러스도 기승 (koreadaily.com) https://www.koreadaily.com/article/20261224130107524
+- 크리스마스에 더 쓸쓸한 이유… ‘홀리데이 블루스’ 대처법 [kuki 건강... (kukinews.com) https://www.kukinews.com/article/view/kuk202612230128?mtm_campaign=naver
+- "얼굴색이 시체 색이었다" 43세 침착맨, 장 건강 문제로 식습관 바꿔 [헬... (fnnews.com) https://www.fnnews.com/news/202612241930568824
+- ‘167㎝·47㎏’ 설현도 푹 빠진 맥반석 달걀…쫀득한 식감에 영양 은 그... (segye.com) https://www.segye.com/newsView/20261221511729?OutUrl=naver
 - 아침마다 삶은 달걀 2개 먹었는데…단백질 부족하다고? (segye.com) https://www.segye.com/newsView/20261225500650?OutUrl=naver
 - 포항제철소, 한파 대응체계 가동…작업 전 건강 확인부터 설비 동파 예... (ajunews.com) https://www.ajunews.com/view/20261225020408275
+- 아침마다 삶은 달걀 2개 먹었는데…단백질 63%만 채웠다 (segye.com) https://www.segye.com/newsView/20261225500650?OutUrl=naver
 - “췌장암 사망 위험 낮춘다”… 일주일에 세 번 먹으면 좋은 ‘달달한 ... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402277.html
 - 동상부터 독감까지···겨울철 건강 지키는 생활밀착형 보험 (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=163533
 - "정치적 효능 감 느끼면 사회적 영향력 커질 것"… 전문가들이 본 대학생... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122413510003938?did=NA
@@ -43,8 +48,3 @@
 - 임핀지 제한 병기 소세포폐암 급여기준 설정…플루빅토·다잘렉스는 미... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979178
 - 비타민C 매일 먹은 사람 뇌의 놀라운 변화... 혈중 농도 200배의 비밀 (insight.co.kr) https://www.insight.co.kr/news/587428
 - 초미세 먼지 많은 바깥과 향 피운 실내 중, 공기 더 나쁜 곳은? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401184.html
-- 발 감각 둔해진 노인, 그냥 넘기면 큰일… “사망 위험과 연관” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402726.html
-- 녹지 많고 생활 편리한 동네 살면 노년기 뇌 건강 에 도움 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633696
-- 폐동맥 좁아지는 원인 찾았다…기존 B형간염 치료제로 폐고혈압 개선 가... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633695
-- ‘성탄 한파’ 예고…한랭 질환 자 급증에 연말 술자리 주의보 (nongmin.com) https://www.nongmin.com/article/20261224500201
-- 소아 위마비 환자 절반, 삶의 질 현저히 낮아…학교생활·정서 건강까지... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633693

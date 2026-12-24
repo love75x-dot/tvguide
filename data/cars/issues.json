@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:08:32.984332+09:00",
+ "updated": "2026-12-25T06:08:38.187978+09:00",
  "car": [
   {
    "name": "자율주행",
@@ -75,8 +75,14 @@
   },
   {
    "name": "반도체",
-   "count": 31,
+   "count": 32,
    "items": [
+    {
+     "title": "반도체 비상했지만, 자동차·배터리·석유화학은 주춤…주요 그룹 ‘202...",
+     "link": "https://www.ekn.kr/web/view.php?key=20261224025577505",
+     "t": "2026-12-25T06:00:00+09:00",
+     "by": "ekn.kr"
+    },
     {
      "title": "AI·반도체 펀드 13조 4000억원… SK하이닉스, 생태계 구축 나서",
      "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/25/20261225030002?wlog_tag3=naver",
@@ -100,19 +106,25 @@
      "link": "https://www.kmib.co.kr/article/20261224501833",
      "t": "2026-12-25T00:43:00+09:00",
      "by": "kmib.co.kr"
-    },
-    {
-     "title": "SK하이닉스, AI·반도체 펀드에 13조4천억원 출자",
-     "link": "http://www.kjdaily.com/article.php?aid=1798125868696324276",
-     "t": "2026-12-25T00:26:00+09:00",
-     "by": "kjdaily.com"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 25,
+   "count": 26,
    "items": [
+    {
+     "title": "中 순수 전기차 점유율 사상 첫 50% 돌파… 11월 신차 판매 54.4%",
+     "link": "https://www.g-enews.com/view.php?ud=2026122419075331990c8c1c064d_1",
+     "t": "2026-12-25T06:06:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "하이브리드 감면 끝, 전기차도 깎인다…친환경차 ‘세제 혜택’ 새해부...",
+     "link": "https://www.khan.co.kr/article/202612250600001",
+     "t": "2026-12-25T06:00:00+09:00",
+     "by": "khan.co.kr"
+    },
     {
      "title": "中 전기차 공세에… 日 ‘70년 맞수’ 도요타-닛산 손잡나",
      "link": "https://www.donga.com/news/Inter/article/all/20261225/135264795/2",
@@ -130,60 +142,12 @@
      "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=206533",
      "t": "2026-12-24T20:10:00+09:00",
      "by": "energydaily.co.kr"
-    },
-    {
-     "title": "정비업체 3만여곳 중 ' 전기차 정비 가능' 8.3%⋯황운하 \"맡길 정비소 찾...",
-     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294854",
-     "t": "2026-12-24T19:42:00+09:00",
-     "by": "goodkyung.com"
-    },
-    {
-     "title": "전기차 정비, 작업 난이도 따라 장비·인력 기준 달라지나",
-     "link": "https://kidd.co.kr/news/248617",
-     "t": "2026-12-24T18:56:00+09:00",
-     "by": "kidd.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "렉스턴 PHEV",
-   "count": 10,
-   "items": [
-    {
-     "title": "[카수다] '렉스턴 PHEV' 내수 목표 5만대…자신감과 현실 사이",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=760788",
-     "t": "2026-12-24T17:44:00+09:00",
-     "by": "newsprime.co.kr"
-    },
-    {
-     "title": "[리포트] KG모빌리티, 新 개발체계 첫 결실 '렉스턴 PHEV'…\"만드는 법부...",
-     "link": "http://www.paxetv.com/news/articleView.html?idxno=290294",
-     "t": "2026-12-24T15:16:00+09:00",
-     "by": "paxetv.com"
-    },
-    {
-     "title": "'내수 점유율 2%대' KGM이 렉스턴 PHEV에 거는 기대",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=358552",
-     "t": "2026-12-24T11:33:00+09:00",
-     "by": "greened.kr"
-    },
-    {
-     "title": "[비즈+]KGM, 첫 플러그인 하이브리드 '렉스턴 PHEV' 공개…4390만원부터",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=122008",
-     "t": "2026-12-23T23:44:00+09:00",
-     "by": "businessplus.kr"
-    },
-    {
-     "title": "KGM, '렉스턴 PHEV' 첫 공개…연간 8만대 도전 승부수",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9980",
-     "t": "2026-12-23T20:15:00+09:00",
-     "by": "moneystorm.kr"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 19,
+   "count": 18,
    "items": [
     {
      "title": "［CES 2027 인사이드②］LG, 초경량 그램부터 로봇 눈·손까지…AI 사업...",
@@ -214,6 +178,42 @@
      "link": "https://www.dongponews.net/news/articleView.html?idxno=62525",
      "t": "2026-12-24T19:44:00+09:00",
      "by": "dongponews.net"
+    }
+   ]
+  },
+  {
+   "name": "로보택시",
+   "count": 15,
+   "items": [
+    {
+     "title": "모셔널 로보택시, 빈 운전석으로 라스베이거스 달린다…아틀라스가 CES...",
+     "link": "https://www.wikitree.co.kr/articles/1186273",
+     "t": "2026-12-25T00:30:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "“타이어 없어도 그냥 달린다” 불꽃 튀기며 질주하는 테슬라 로보택시",
+     "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065598369751753",
+     "t": "2026-12-24T16:40:00+09:00",
+     "by": "thedrive.co.kr"
+    },
+    {
+     "title": "[NQ기자의 쓴소리] 8240억 쏘아올린 로보택시…9180만㎞ 달린 테슬라 FSD...",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307748",
+     "t": "2026-12-24T15:58:00+09:00",
+     "by": "newsquest.co.kr"
+    },
+    {
+     "title": "[특징주] 현대오토에버, 아틀라스·로보택시 영상으로 기대…8%대 상승",
+     "link": "https://www.ajunews.com/view/20261224140537164",
+     "t": "2026-12-24T14:12:00+09:00",
+     "by": "ajunews.com"
+    },
+    {
+     "title": "고점 대비 60% 빠진 현대차, 로봇·로보택시로 반등할까…CES 2027이 분수...",
+     "link": "https://www.kdpress.co.kr/news/articleView.html?idxno=210507",
+     "t": "2026-12-24T13:30:00+09:00",
+     "by": "kdpress.co.kr"
     }
    ]
   }

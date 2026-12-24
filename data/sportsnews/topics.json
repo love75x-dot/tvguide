@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-25T05:08:32.984332+09:00",
+ "updated": "2026-12-25T06:08:38.187978+09:00",
  "topics": [
   {
    "name": "손흥민",
    "kind": "축구",
-   "count": 57,
+   "count": 59,
    "angles": [
     "경기 결과",
     "이적·계약",
     "대표팀"
    ],
    "items": [
+    {
+     "title": "손흥민 보다 나이 많은 공격수를 영입하자고? 맨유 레전드의 '파격' 주장...",
+     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701434",
+     "t": "2026-12-25T05:53:00+09:00",
+     "by": "interfootball.co.kr"
+    },
+    {
+     "title": "[오피셜]깜짝 '공식발표', ' 손흥민 절친' 히샬리송 마침내 토트넘 유니...",
+     "link": "https://www.sportschosun.com/football/2026-12-25/202612250100144020010794",
+     "t": "2026-12-25T05:35:00+09:00",
+     "by": "sportschosun.com"
+    },
     {
      "title": "[오피셜] 결국 '공식발표', ' 손흥민 동상 세워라' 외쳤던 절친마저 토트...",
      "link": "https://mhnse.com/news/articleView.html?idxno=1750569",
@@ -28,18 +40,6 @@
      "link": "https://mhnse.com/news/articleView.html?idxno=1750012",
      "t": "2026-12-25T02:01:00+09:00",
      "by": "mhnse.com"
-    },
-    {
-     "title": "'대한민국 캡틴' 손흥민 새삼 대단하다...월드컵 우승하고 대표팀 은퇴...",
-     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701428",
-     "t": "2026-12-25T00:30:00+09:00",
-     "by": "interfootball.co.kr"
-    },
-    {
-     "title": "[공식발표] 손흥민과 우승도 했었는데...'방출 명단' 히샬리송, 결국 토...",
-     "link": "http://www.osen.co.kr/article/G1112927538",
-     "t": "2026-12-25T00:01:00+09:00",
-     "by": "osen.co.kr"
     }
    ]
   },
@@ -173,7 +173,7 @@
   {
    "name": "KBO",
    "kind": "야구",
-   "count": 19,
+   "count": 20,
    "angles": [
     "이적·계약",
     "경기 결과",
@@ -181,6 +181,12 @@
     "부상"
    ],
    "items": [
+    {
+     "title": "'227.9％ 올랐다' 두산, KBO 리그 대표하는 선발투수 곽빈과 연봉 10억 원...",
+     "link": "https://www.thesportstimes.co.kr/news/articleView.html?idxno=378639",
+     "t": "2026-12-25T06:10:00+09:00",
+     "by": "thesportstimes.co.kr"
+    },
     {
      "title": "MLB 직장폐쇄, KBO 구단엔 ‘기회이자 제약’ [송용준 기자의 엑스트라...",
      "link": "https://www.segye.com/newsView/20261224512213?OutUrl=naver",
@@ -204,12 +210,6 @@
      "link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553809875",
      "t": "2026-12-23T19:36:00+09:00",
      "by": "sportalkorea.com"
-    },
-    {
-     "title": "NC, 김주원과 10년 310억 비 FA 다년 계약… KBO 역대 최대",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261223183133KEv",
-     "t": "2026-12-23T18:32:00+09:00",
-     "by": "yonhapnewstv.co.kr"
     }
    ]
   },
@@ -824,6 +824,47 @@
    ]
   },
   {
+   "name": "KLPGA",
+   "kind": "골프",
+   "count": 5,
+   "angles": [
+    "경기 결과",
+    "이적·계약"
+   ],
+   "items": [
+    {
+     "title": "[정대균기자가 만난 사람] 아버지 빈자리 딛고 KLPGA 정규투어 ‘원샷원...",
+     "link": "https://www.kmib.co.kr/article/20261222501979",
+     "t": "2026-12-25T06:02:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "\"김민솔, 약점이 없다\" KLPGA 챔피언도 엄지척",
+     "link": "https://www.mk.co.kr/article/12242477",
+     "t": "2026-12-24T17:32:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "겨울철에 진가 발휘하는 KLPGA 유튜브 채널 '켈피 티비' … 실버 버튼 넘...",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163507",
+     "t": "2026-12-24T15:08:00+09:00",
+     "by": "smartbizn.com"
+    },
+    {
+     "title": "팜스프링스 골프웨어, KLPGA 투어 홍정민-서지은 의류 후원 계약",
+     "link": "https://www.g-enews.com/view.php?ud=202612231629379380622b34b6cc_1",
+     "t": "2026-12-23T16:34:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "'구독자 17만 돌파' KLPGA TV, 올해 최고 인기 콘텐츠 공개…릴스 누적 ...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854368",
+     "t": "2026-12-22T23:10:00+09:00",
+     "by": "jemin.com"
+    }
+   ]
+  },
+  {
    "name": "고우석",
    "kind": "야구",
    "count": 5,
@@ -937,41 +978,6 @@
      "link": "http://www.osen.co.kr/article/G1112926241",
      "t": "2026-12-22T19:44:00+09:00",
      "by": "osen.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "KLPGA",
-   "kind": "골프",
-   "count": 4,
-   "angles": [
-    "경기 결과",
-    "이적·계약"
-   ],
-   "items": [
-    {
-     "title": "\"김민솔, 약점이 없다\" KLPGA 챔피언도 엄지척",
-     "link": "https://www.mk.co.kr/article/12242477",
-     "t": "2026-12-24T17:32:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "겨울철에 진가 발휘하는 KLPGA 유튜브 채널 '켈피 티비' … 실버 버튼 넘...",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163507",
-     "t": "2026-12-24T15:08:00+09:00",
-     "by": "smartbizn.com"
-    },
-    {
-     "title": "팜스프링스 골프웨어, KLPGA 투어 홍정민-서지은 의류 후원 계약",
-     "link": "https://www.g-enews.com/view.php?ud=202612231629379380622b34b6cc_1",
-     "t": "2026-12-23T16:34:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "'구독자 17만 돌파' KLPGA TV, 올해 최고 인기 콘텐츠 공개…릴스 누적 ...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854368",
-     "t": "2026-12-22T23:10:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },

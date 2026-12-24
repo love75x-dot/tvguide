@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T05:08:32.984332+09:00",
+ "updated": "2026-12-25T06:08:38.187978+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 32,
+   "count": 31,
    "items": [
     {
      "title": "11월 개인정보 유출 신고만 지난해 전체 건수 웃돌아…다크웹 유통에 ‘...",
@@ -39,8 +39,14 @@
   },
   {
    "name": "해킹",
-   "count": 40,
+   "count": 39,
    "items": [
+    {
+     "title": "서울대병원 카드결제 위탁업체 해킹 …환자 개인정보 일부 유출",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855033",
+     "t": "2026-12-25T05:28:00+09:00",
+     "by": "jemin.com"
+    },
     {
      "title": "[2026 통신사 성적표/③]AIDC 성장세지만 매출은 '제자리'…'해킹 수사'...",
      "link": "https://www.businessplus.kr/news/articleView.html?idxno=122091",
@@ -64,19 +70,25 @@
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210494",
      "t": "2026-12-25T03:06:00+09:00",
      "by": "dailysecu.com"
-    },
-    {
-     "title": "테라(LUNA), 해킹 노출 '2,659개 지갑' 출금 6개월 잠근다…웹3오스 복구...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855010",
-     "t": "2026-12-25T02:26:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 19,
+   "count": 21,
    "items": [
+    {
+     "title": "SK하이닉스, AI· 반도체 펀드에 13.4조 푼다",
+     "link": "https://www.segye.com/newsView/20261224512245?OutUrl=naver",
+     "t": "2026-12-25T06:04:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "동맹국에도 수출 통제...셈법 복잡해진 K- 반도체",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612250550000688",
+     "t": "2026-12-25T05:50:00+09:00",
+     "by": "ytn.co.kr"
+    },
     {
      "title": "AI· 반도체 펀드 13조 4000억원… SK하이닉스, 생태계 구축 나서",
      "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/25/20261225030002?wlog_tag3=naver",
@@ -94,25 +106,19 @@
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451302",
      "t": "2026-12-25T03:20:00+09:00",
      "by": "einfomax.co.kr"
-    },
-    {
-     "title": "트럼프 \" 반도체 수출통제법안에 곧 서명할 것\"",
-     "link": "https://www.newspim.com/news/view/20261225000007",
-     "t": "2026-12-25T02:58:00+09:00",
-     "by": "newspim.com"
-    },
-    {
-     "title": "SK하이닉스, AI· 반도체 펀드에 13조4천억원 출자",
-     "link": "http://www.kjdaily.com/article.php?aid=1798125868696324276",
-     "t": "2026-12-25T00:26:00+09:00",
-     "by": "kjdaily.com"
     }
    ]
   },
   {
    "name": "SK하이닉스",
-   "count": 15,
+   "count": 16,
    "items": [
+    {
+     "title": "SK하이닉스, AI· 반도체 펀드에 13.4조 푼다",
+     "link": "https://www.segye.com/newsView/20261224512245?OutUrl=naver",
+     "t": "2026-12-25T06:04:00+09:00",
+     "by": "segye.com"
+    },
     {
      "title": "AI· 반도체 펀드 13조 4000억원… SK하이닉스, 생태계 구축 나서",
      "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/25/20261225030002?wlog_tag3=naver",
@@ -136,12 +142,6 @@
      "link": "http://www.kjdaily.com/article.php?aid=1798125868696324276",
      "t": "2026-12-25T00:26:00+09:00",
      "by": "kjdaily.com"
-    },
-    {
-     "title": "SK하이닉스, 산호세에 AI 테스트베드 구축 시동",
-     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=114259",
-     "t": "2026-12-24T22:50:00+09:00",
-     "by": "gametoc.co.kr"
     }
    ]
   },

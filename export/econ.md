@@ -1,45 +1,45 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-25 05:08 (한국 시간)
+갱신: 2026-12-25 06:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 27곳)
+1. **도로·교통·철도 호재** (언론사 28곳)
+   - 전 구간 연결 GTX-A, 운정 10대 출발할 때 동탄은 4대뿐 https://realty.chosun.com/site/data/html_dir/2026/12/24/2026122401590.html
    - 물길은 위로, 도로 는 아래로…네덜란드 간척지의 수로교 https://www.vegannews.co.kr/news/article.html?no=429621
    - 용인·광주시, 경강선 연장 '제5차 국가 철도 망' 신규사업 반영 촉구 https://www.etnews.com/20261225000001
-   - 수원 도심 8.3㎞ 터널로 잇는다…오산~용인 고속도로 민자심의 통과 http://www.newstown.co.kr/news/articleView.html?idxno=726759
-2. **부동산 호재** (언론사 12곳)
-   - 서울 “올해 3만 1188호 착공… 목표치 넘어” https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/25/20261225019006?wlog_tag3=naver
-   - 우성진 동구청장 “대구 K2 부지에 AI·물류·관광 신도시 … 민간이 판 ... https://www.seoul.co.kr/news/publicnews/local_govern/today_local/2026/12/25/20261225022002?wlog_tag3=naver
-   - 부천 중동신도시 재건축 판 커진다 https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/25/20261225019001?wlog_tag3=naver
+2. **부동산 호재** (언론사 14곳)
+   - 일산 재건축 물량 6배 확대… 정비사업 ‘탄력’ https://www.segye.com/newsView/20261224515225?OutUrl=naver
+   - 현대건설, 반포 재건축 '디에이치 반포124' 분양 시작 https://www.seoultimes.news/news/article.html?no=2000103994
+   - 재건축 대장주가 더 빠졌다…은마 30억, 잠실주공5단지 40억 붕괴[ 재건축 ... https://www.newsis.com/view/NISX20261224_0003923098
 3. **정책브리핑** (언론사 2곳)
    - 부탄 판매부과금 면제, 내년 2월까지 연장…"물가부담 완화" https://www.korea.kr/news/policyNewsView.do?newsId=148978753&call_from=naver_news
    - 중소기업 취업 청년, 5년 간 소득세 90% 감면…연 200만 원 한도 https://www.korea.kr/news/policyNewsView.do?newsId=148978646&call_from=naver_news
-4. **월급·생활 속 경제** (언론사 29곳)
+4. **월급·생활 속 경제** (언론사 26곳)
+   - 의사단체, 비 급여 상한 초과액 반환법에 반발 확산 http://www.newsmp.com/news/articleView.html?idxno=260157
+   - 월급 250만원 받던 남편…아내는 어떻게 50억을 모았나 [나만없어] https://www.seoul.co.kr/news/economy/2026/12/24/20261224500275?wlog_tag3=naver
    - 당직지원금 임금 동결 '부메랑' 보훈병원 전문의 집단사직 경고 https://www.bosa.co.kr/news/articleView.html?idxno=3019788
-   - '父 빚 11억' 강예원, 결국 살던 집 떠난다…" 생활비 아껴야" 24년 만에 ... https://www.xportsnews.com/article/2232110
-   - 남양주시, 보훈 수당 인상…내년 1월부터 최대 12만 원 http://www.newstown.co.kr/news/articleView.html?idxno=726765
-5. **국민연금 국내주식** (언론사 29곳)
+5. **국민연금 국내주식** (언론사 30곳)
+   - 국민연금 국내주식 투자 허용범위 축소… 증시 등락에 자산배분 원칙 ‘... https://www.segye.com/newsView/20261224516105?OutUrl=naver
    - 국민연금, 국내주식 허용범위 내년부터 ±4.0%p…비중 상한 24.8%·환헤지... https://www.jemin.com/news/articleView.html?idxno=855026
    - 국민연금, 국내주식 상·하한 ±3→4%p로 조정… 환헤지 내년까지 연장 https://www.viva100.com/article/20261225500003
-   - 국민연금, 내년 국내주식 비중 26.8% → 24.8%로 축소 https://www.kmib.co.kr/article/20261224501969
 6. **연장** (언론사 19곳)
+   - [오늘의 신문] 美中 무역휴전 6개월 연장·대학생 공동행동 정치권 면담... http://kor.theasian.asia/archives/427121
    - [뉴욕증시] 미·중 무역휴전 6개월 연장 상승 마감…2주 연속 상승 https://www.thefairnews.co.kr/news/articleView.html?idxno=98862
    - 뉴욕증시, 산타랠리 첫날 상승 마감…미중 무역휴전 연장에 투자심리 회... https://www.newspim.com/news/view/20261225000006
-   - [속보]'산타랠리' 첫날 웃었다…미중 무역휴전 연장에 다우 0.86%↑ https://www.edaily.co.kr/News/Read?newsId=01295606645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-7. **이전** (언론사 17곳)
+7. **코스피** (언론사 17곳)
+   - 한 주에 한 번씩은 '출렁'…개미들 멀미 유발한 올해 코스피 https://www.newsis.com/view/NISX20261224_0003923464
+   - [시선집중] 고점 대비 42% 빠진 코스피 , 지난해 말보다는 25% 위…CNBC "한... https://www.the-today.com/news/articleView.html?idxno=95702
+   - 산타랠리는 없다?… 저평가에도 외국인 실종, 기관이 떠받치는 코스피 https://www.kmib.co.kr/article/20261224501843
+8. **공공기관** (언론사 13곳)
+   - 공공기관 174곳 지방으로…이번엔 지역에 뿌리내릴까 https://economist.co.kr/article/view/ecn202612230027
+   - “7.5만명 지방으로”…공공기관 대이동, 집값 들썩일 곳은? [이슈파이... https://news.mtn.co.kr/article/2026122418065359994
+   - 창원시의회 "창원 배제한 공공기관 이전계획 재검토돼야" https://view.asiae.co.kr/article/2026122423412477696
+9. **이전** (언론사 15곳)
    - 체육단체·기관 4곳 충북 이전..."IOC 승인 사항" 반발 https://www.ytn.co.kr/_ln/0107_202612250130147716
    - 정부 , 한국은행 세종시 이전 결정 …법·절차 흠결 많고 독립성 위협[홍... https://biz.heraldcorp.com/article/10980181?ref=naver
    - 한은 "충분한 소통 아냐"…예보 노조, 이전 철회 안건 의결 요구 https://weekly.hankooki.com/news/articleView.html?idxno=7200661
-8. **공공기관** (언론사 14곳)
-   - “7.5만명 지방으로”…공공기관 대이동, 집값 들썩일 곳은? [이슈파이... https://news.mtn.co.kr/article/2026122418065359994
-   - 창원시의회 "창원 배제한 공공기관 이전계획 재검토돼야" https://view.asiae.co.kr/article/2026122423412477696
-   - 박준 경남도의회 의장, 공공기관 이전계획 규탄 시위 … " 정부 , 경남 무... https://view.asiae.co.kr/article/2026122423245970789
-9. **코스피** (언론사 15곳)
-   - 산타랠리는 없다?… 저평가에도 외국인 실종, 기관이 떠받치는 코스피 https://www.kmib.co.kr/article/20261224501843
-   - 코스피 0.44% 상승 5,246…현대차 3.0% 상승·LG에너지솔루션 3.3% 하락 https://www.cbci.co.kr/news/articleView.html?idxno=639111
-   - 코스피 200 ETF 5종 거래 위축…2배 인버스 거래대금 24%↑ http://www.kjdaily.com/article.php?aid=1798125080696343276
-10. **KB금융** (언론사 12곳)
-   - KB금융 이재근號 본격 출항…60년대생 부행장 3분의 2 교체 https://weekly.hankooki.com/news/articleView.html?idxno=7200652
-   - KB금융, 7개 사업부문총괄 신설…‘ONE KB’ 조직개편 단행 https://www.kukinews.com/article/view/kuk202612240181?mtm_campaign=naver
-   - 이재근의 KB금융, 7개 사업부문총괄 신설…AI·디지털자산 사업 강화 http://www.paxetv.com/news/articleView.html?idxno=290337
+10. **국민연금 주식** (언론사 7곳)
+   - 국민연금, 내년 1월부터 국내 주식 보유 한도 조정 https://www.donga.com/news/Society/article/all/20261224/135264660/1
+   - 국민연금, 국내 주식 얼마나 담을까…내년 투자 기준 바뀐다 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612240190&t=NN
+   - 국민연금 국내 주식 투자 비중 허용범위 ±4%p로 축소, 환 헤지는 내년 ... https://www.imaeil.com/page/view/2026122420395946866
 
 ## 신청 마감 임박
 - [2금융 뉴스브리핑] 서민금융진흥원, 청년미래적금 기여금 소급 신청 (마감 2027-01-08) https://www.asiatime.co.kr/article/20261223500480
@@ -50,33 +50,33 @@
 - 컴투스, AI 게임 개발 인재 발굴 나선다…공모전 상금 4000만원 (마감 2027-02-25) https://www.dizzotv.com/site/data/html_dir/2026/12/23/2026122380186.html
 
 ## 최근 24시간 소식
-- 서울 아파트 값 하락 ‘자치구 절반’으로 확산… 낙폭도 커졌다 (seoul.co.kr) https://www.seoul.co.kr/news/economy/estate/2026/12/25/20261225031001?wlog_tag3=naver
-- 더 내고 늦게 받으면 이득?… ‘ 국민연금 재테크’의 함정 (seoul.co.kr) https://www.seoul.co.kr/news/economy/2026/12/25/20261225031004?wlog_tag3=naver
-- [인사] (seoul.co.kr) https://www.seoul.co.kr/news/peoples/movement/2026/12/25/20261225023003?wlog_tag3=naver
-- 팔공산·금호강 어우러진 대구 동구… 미래도시·머무는 관광벨트로 비... (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/25/20261225022001?wlog_tag3=naver
-- 우성진 동구청장 “대구 K2 부지에 AI·물류·관광 신도시 … 민간이 판 ... (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/today_local/2026/12/25/20261225022002?wlog_tag3=naver
-- 구두 장인 땀 맺힌 ‘붉은 골목’… 이젠 글로벌 트렌드의 성지[서울 로... (seoul.co.kr) https://www.seoul.co.kr/news/plan/seoul-road/2026/12/25/20261225021001?wlog_tag3=naver
-- 부천 중동 신도시 재건축 판 커진다 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/25/20261225019001?wlog_tag3=naver
-- “7.5만명 지방으로”…공공기관 대이동, 집값 들썩일 곳은? [이슈파이... (mtn.co.kr) https://news.mtn.co.kr/article/2026122418065359994
-- 탄핵 후폭풍에 민심 수습 과제 안은 李…신년회견 분수령 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261224010010129
-- 강남 4구 올해 상승분 다 날렸는데…동탄은 왜 24%나 올랐나 (segye.com) https://www.segye.com/newsView/20261225500667?OutUrl=naver
-- [마강래의 도시 톡] 아이들은 줄어드는데 학교는 왜 늘어날까 (seoul.co.kr) https://www.seoul.co.kr/news/editOpinion/opinion/city-talk/2026/12/25/20261225026002?wlog_tag3=naver
-- 거짓말이라는 첨단산업 [이상헌의 바깥길] ﻿ (hani.co.kr) https://www.hani.co.kr/arti/opinion/column/1293633.html
-- 국내 증시 거래대금 연중 최저 수준…'산타랠리' 멀어져 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6627058?utm_source=naver&utm_medium=article&utm_campaign=20261225050024
-- [단독] 그간 지하철 CCTV 못 본 경찰…실시간 열람은 언제? (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6627129?utm_source=naver&utm_medium=article&utm_campaign=20261225050024
-- [사설] 경제정책 넘치는데, 내년 살림살이 나아질 기대조차 없다 (imaeil.com) https://www.imaeil.com/page/view/2026122417133037227
-- [르포] '먼가 작고 귀여운' 게 뭐길래?…새벽잠 깨운 2030의 덕심 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6626839?utm_source=naver&utm_medium=article&utm_campaign=20261225050022
-- 올해도 '솔크' 보내는 겜돌이, 레벨업 하다 '기부천사' 돼봤다 [박상준... (dailian.co.kr) https://www.dailian.co.kr/news/view/1731669/?sc=Naver
-- "넌 커봤자 사회악, 교육 짧은 티 난다" 10대 여학생에 막말한 카페 사장 (news1.kr) https://www.news1.kr/society/general-society/6398227
-- '이숙캠' 규칙부부 아내, 빚내서 어학연수·유럽 여행…"자기반성 했다... (tvdaily.co.kr) http://www.tvdaily.co.kr/read.php3?aid=17982099001814729019
-- 국민연금, 국내주식 허용범위 내년부터 ±4.0%p…비중 상한 24.8%·환헤지... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855026
-- '조희대 탄핵'과 '윤석열 계엄' 동일선상에 놓은 조선일보 (mediatoday.co.kr) https://www.mediatoday.co.kr/news/articleView.html?idxno=339321
-- 출시 독려하더니 이젠 상폐 거론… 단일종목 ETF 7개월 만에 퇴출 위기 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122315590003506?did=NA
-- 인천 검단구, ‘푸른도시 인천 미래숲 조성’ 나무심기 평가 최우수기관... (kpenews.com) https://kpenews.com/View.aspx?No=4374286
-- 이식용 간·심장 돈 주고 사는 시대 올까… 미국선 '이종 장기 공장' 도 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122410380001066?did=NA
-- “도심 위를 네모나게 도는 열차”…시카고 ‘루프’의 정체 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=429676
-- "콩팥 이상 땐 콜라색 소변… 치료 미루다 30대에 투석 받기도" [Weekend ... (fnnews.com) https://www.fnnews.com/news/202612241856264789
-- [김대호 진단] 산타랠리와 비트코인 4년 주기설 (g-enews.com) https://www.g-enews.com/view.php?ud=202612240834244271906806b77b_1
-- [뉴욕증시] 미·중 무역휴전 6개월 연장 상승 마감…2주 연속 상승 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=98862
-- LA에서 인천까지, 같은 비행기 옆자리인데 왜 가격이 다를까 -- 항공권 ... (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513784
-- 당직 지원금 임금 동결 '부메랑' 보훈병원 전문의 집단사직 경고 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019788
+- 내년 입주 '0'인데 1만7000명 온다…세종 전셋값 상승률 1위 (news1.kr) https://www.news1.kr/realestate/general/6398418
+- 수도권 집주인 절반 “내년 집값 오른다”…상승 전망 1년 새 두 배로 (dailian.co.kr) https://www.dailian.co.kr/news/view/1731856/?sc=Naver
+- 국민연금 국내주식 투자 허용범위 축소… 증시 등락에 자산배분 원칙 ‘... (segye.com) https://www.segye.com/newsView/20261224516105?OutUrl=naver
+- “연구업적 탁월” 국가과학기술자 17명 첫 선정 (segye.com) https://www.segye.com/newsView/20261224512218?OutUrl=naver
+- FDA, 컴퍼스 환각제 기반 우울증 치료제 우선심사 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=260163
+- 주담대 금리 , 14년 8개월 만에 5%대 진입할까[한은 미리보기] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01321846645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 삼성전자 주주들 ‘새해 선물’ 받나…75조 주주환원에 쏠리는 눈 [줍줍... (sedaily.com) https://www.sedaily.com/article/20130999?ref=naver
+- IPO, 문턱 높이자 대어급 실종…‘공모주 불패’도 옛말 [2026 자본시장 ... (kukinews.com) https://www.kukinews.com/article/view/kuk202612240138?mtm_campaign=naver
+- 성탄절 직전 5년 연속 거래대금 줄었다⋯연말 증시 향방은 (etoday.co.kr) https://www.etoday.co.kr/news/view/2665218
+- 4대 은행 트래블카드 요즘 '찬밥' 된 사연, '마라자로' 중국행 늘며 간편... (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455294
+- 전 구간 연결 GTX-A, 운정 10대 출발할 때 동탄은 4대뿐 (realty.chosun.com) https://realty.chosun.com/site/data/html_dir/2026/12/24/2026122401590.html
+- 나주·여수·목포 “수협 최적지”… 익산 “농협이 와야 균형 발전” (segye.com) https://www.segye.com/newsView/20261224511323?OutUrl=naver
+- 디지털치료기기 허가 3년…건보 문턱에 상용화 난항 (mtn.co.kr) https://news.mtn.co.kr/article/2026122416485355510
+- 의사단체, 비 급여 상한 초과액 반환법에 반발 확산 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=260157
+- '찜질방'으로 8000억 자산가 된 경매의 신, 사기범으로 감옥살이 (realty.chosun.com) https://realty.chosun.com/site/data/html_dir/2026/12/24/2026122401682.html
+- 비대면진료, 진찰료는 재진이라도 처방은 초진 기준 적용 가능 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=260162
+- 이커머스는 충성고객, 백화점은 외국인…달라진 유통가 성장 공식 [2026 ... (kukinews.com) https://www.kukinews.com/article/view/kuk202612210141?mtm_campaign=naver
+- 공공기관 174곳 지방으로…이번엔 지역에 뿌리내릴까 (economist.co.kr) https://economist.co.kr/article/view/ecn202612230027
+- 서울 아파트 평균 매매 수급, 수요·공급 동등 수준 근접 (yna.co.kr) https://www.yna.co.kr/view/AKR20261224133300003?input=1195m
+- TSMC 리스크에…대만, ‘방파제’ 증안기금 한국 4배로 늘린다 (sedaily.com) https://www.sedaily.com/article/20130958?ref=naver
+- [새만금 새도약] ② 피지컬AI가 그릴 새 미래…'하늘길' 숙제 (yna.co.kr) https://www.yna.co.kr/view/AKR20261223142700055?input=1195m
+- “10억 계좌 반토막 났어도 월 배당 770만원”…퇴사 후 93년생 배당 파... (etnews.com) https://www.etnews.com/20261224000304
+- 월 55만원 벌겠다고 줄 섰다…노인들 몰린 '이 일자리' (hankyung.com) https://www.hankyung.com/article/2026122413751
+- 고분양가·대출 부담에 청약시장 양극화…수도권 소규모 단지 '외면' (newspim.com) https://www.newspim.com/news/view/20261224000819
+- [경제와 세상] 미래의 불안이 오늘을 힘들게 한다 (yeongnam.com) https://www.yeongnam.com/web/view.php?key=20261224022462357
+- [기고] 국민연금 고갈에 대한 청년층의 오해 풀기(4) (newspim.com) https://www.newspim.com/news/view/20261224001057
+- 산타도 지갑 열기 겁난다…5년 새 케이크 31%·초콜릿 63%↑ (newsis.com) https://www.newsis.com/view/NISX20261224_0003923443
+- [청년창업, 금융사다리] ①"아이디어만 있으면 된다"…금융지원 1조원 ... (newspim.com) https://www.newspim.com/news/view/20261223001264
+- 한 주에 한 번씩은 '출렁'…개미들 멀미 유발한 올해 코스피 (newsis.com) https://www.newsis.com/view/NISX20261224_0003923464
+- 광통신주 방향 엇갈려…RFHIC 5%대 강세, 우리넷은 3%대 약세 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=639158

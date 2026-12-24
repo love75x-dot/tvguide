@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-25 05:08 (한국 시간)
+갱신: 2026-12-25 06:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **전기요금** (생활비·절약, 기사 153건) · 많이 다룬 방향: 절약, 주의
-- **김장** (계절 살림, 기사 137건) · 많이 다룬 방향: 절약
+- **전기요금** (생활비·절약, 기사 152건) · 많이 다룬 방향: 절약, 주의
+- **김장** (계절 살림, 기사 136건) · 많이 다룬 방향: 절약
 - **난방** (계절 살림, 기사 95건) · 많이 다룬 방향: 주의, 절약
 - **관리비** (생활비·절약, 기사 25건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 13건) · 많이 다룬 방향: 주의, 추천
@@ -33,6 +33,8 @@
 - 할인행사: 블프, 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 대구·경북 개발공사 신공항 편입지역 주민에 방한용품 전달 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3088477
+- 세탁 기 섬유유연제 칸 물이 차올랐다 한꺼번에 빠지는 원리 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=429711
 - 포항제철소, 한파 대응체계 가동…작업 전 건강 확인부터 설비 동파 예... (ajunews.com) https://www.ajunews.com/view/20261225020408275
 - 15억 넘게 올랐는데…이준기, 14년째 안 판 건대 집은 버팀목이었다 (segye.com) https://www.segye.com/newsView/20261207509928?OutUrl=naver
 - 여주 가남읍 '분산에너지특구'…전력수요 83% 재생에너지 공급 목표 (etnews.com) https://www.etnews.com/20261225000007
@@ -51,5 +53,3 @@
 - [단독] 한전 이사회, 산업용 할인 의결하며 ' 요금 정상화' 명시… 연료비... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122415010005739?did=NA
 - [나눔 트렌드] 지파운데이션-동국산업, 연말 위기노인 100가구에 전통장... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158935
 - [위키꿀팁] '휴지심'을 서랍에 세워 보세요…양말·장갑 칸막이를 살 필... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186238
-- 서울 미세먼지 집중관리도로 하루 4회 이상 청소 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=429395
-- [공감경제] 수도권에서 멀수록 전기요금 저렴...산업용 지역요금제 내년... (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4127078

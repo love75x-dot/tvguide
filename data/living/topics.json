@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T05:08:32.984332+09:00",
+ "updated": "2026-12-25T06:08:38.187978+09:00",
  "topics": [
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 153,
+   "count": 152,
    "angles": [
     "절약",
     "주의"
@@ -45,7 +45,7 @@
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 137,
+   "count": 136,
    "angles": [
     "절약"
    ],
@@ -626,6 +626,32 @@
    ]
   },
   {
+   "name": "섬유유연제",
+   "kind": "청소·세탁",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "세탁 기 섬유유연제 칸 물이 차올랐다 한꺼번에 빠지는 원리",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=429711",
+     "t": "2026-12-25T05:26:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "세스코, '마이랩 섬유유연제 프리미엄' 출시...세제 잔여물 제거·탈취 ...",
+     "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92481",
+     "t": "2026-12-24T15:10:00+09:00",
+     "by": "niceeconomy.co.kr"
+    },
+    {
+     "title": "세스코, '마이랩'으로 넓히는 생활위생 사업…섬유유연제로 제품군 다변...",
+     "link": "http://www.lkp.news/news/articleView.html?idxno=87549",
+     "t": "2026-12-23T16:58:00+09:00",
+     "by": "lkp.news"
+    }
+   ]
+  },
+  {
    "name": "세제",
    "kind": "청소·세탁",
    "count": 3,
@@ -743,26 +769,6 @@
      "link": "http://www.newsprime.co.kr/news/article.html?no=760263",
      "t": "2026-12-22T10:50:00+09:00",
      "by": "newsprime.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "섬유유연제",
-   "kind": "청소·세탁",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "세스코, '마이랩 섬유유연제 프리미엄' 출시...세제 잔여물 제거·탈취 ...",
-     "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92481",
-     "t": "2026-12-24T15:10:00+09:00",
-     "by": "niceeconomy.co.kr"
-    },
-    {
-     "title": "세스코, '마이랩'으로 넓히는 생활위생 사업…섬유유연제로 제품군 다변...",
-     "link": "http://www.lkp.news/news/articleView.html?idxno=87549",
-     "t": "2026-12-23T16:58:00+09:00",
-     "by": "lkp.news"
     }
    ]
   },

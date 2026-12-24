@@ -1,50 +1,50 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-24 10:08 (한국 시간)
+갱신: 2026-12-24 11:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 51건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능, 부작용
-- **독감** (질환·증상, 기사 42건) · 많이 다룬 방향: 에 좋은, 부작용
+- **독감** (질환·증상, 기사 41건) · 많이 다룬 방향: 에 좋은, 부작용
 - **폐암** (질환·증상, 기사 24건)
-- **다이어트** (운동·생활, 기사 18건) · 많이 다룬 방향: 먹는 법, 부작용
-- **혈압** (질환·증상, 기사 18건) · 많이 다룬 방향: 에 좋은, 부작용
+- **다이어트** (운동·생활, 기사 19건) · 많이 다룬 방향: 먹는 법, 부작용
+- **혈압** (질환·증상, 기사 19건) · 많이 다룬 방향: 에 좋은
 - **유산균** (영양제, 기사 17건) · 많이 다룬 방향: 먹는 법
-- **당뇨** (질환·증상, 기사 14건)
-- **고혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용
+- **당뇨** (질환·증상, 기사 15건)
+- **고혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용
+- **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
+- **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법, 부작용
 - **염증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 먹는 법
 - **감기** (질환·증상, 기사 10건) · 많이 다룬 방향: 효능
-- **골다공증** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용, 에 좋은
 - **김치** (식품·제철, 기사 10건)
-- **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법, 부작용
 - **비염** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **유방암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
-- 구강건강에 관심 높은 한국인…잇몸·시린이 등 상태별 맞춤 관리 중요 (tfmedia.co.kr) https://www.tfmedia.co.kr/news/article.html?no=210075
-- 공황장애·미주신경성실신·강박증…유사 증상 구분해 치료해야 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633545
-- 척추압박골절, 통증뿐 아니라 척추 변형·합병증 위험도 살펴야 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633537
-- 박스펜디, 조절되지 않는 고 혈압 치료제로 국내 허가 (whosaeng.com) http://www.whosaeng.com/176465
-- 강동구, 비만예방 2년 연속 '1위' 보건복지부장관 표창 (jeonmae.co.kr) https://www.jeonmae.co.kr/news/articleView.html?idxno=1325947
-- 추우면 자꾸 찌는 살…겨울철 다이어트 돕는 식품 6가지 (kormedi.com) https://kormedi.com/?p=2930678
-- 연말연시 강추위에 한랭 질환 주의보…"저체온증·동상 주의" (yna.co.kr) https://www.yna.co.kr/view/AKR20261224046000530?input=1195m
-- 성남시, 한파 취약계층 9천명 보호 나선다…겨울철 건강안전망 강화 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261224010010010
-- 식품·뷰티·의료기기까지…전통에 ‘새로운 성장 동력’을 더하다 [건... (hani.co.kr) https://www.hani.co.kr/arti/hanihealth/pharm/1293479.html
-- 약국처럼 기타 식품 판매업자도 건기식 영업신고 면제 추진 (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=145972
-- 논이 자연 생태계를 살리듯, 밥은 우리 몸의 생태계를 지킨다 [건강한겨... (hani.co.kr) https://www.hani.co.kr/arti/hanihealth/healthcolumn/1293475.html
-- "찬바람에 찌릿한 치아…시린 증상 그냥 넘기지 말아야" (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289218
-- “저요! 저요!” 번쩍 든 손…질문하는 기자의 눈으로 ‘눈 건강’을 보... (hani.co.kr) https://www.hani.co.kr/arti/hanihealth/healthlife/1293480.html
-- 성탄절 '강추위' 온다…12월 한랭 질환 자 56% 일주일새 집중 (newsis.com) https://www.newsis.com/view/NISX20261224_0003922324
-- “더 빨라진 근시, 더 일찍 살펴야”…아이의 키만큼 눈도 자란다 [건강... (hani.co.kr) https://www.hani.co.kr/arti/hanihealth/medical/1293473.html
-- 심었다고 끝 아니다…'침묵의 염증' 임플란트 주위염 주의보 [고상훈 원... (mediafine.co.kr) https://www.mediafine.co.kr/news/articleView.html?idxno=97326
-- 소비자 10명 중 6명 이상 선물용 건강기능식품 구매 경험 (foodnews.co.kr) http://www.foodnews.co.kr/news/articleView.html?idxno=121565
-- 한랭 질환 자 최근 급증…연말연시 강추위 대비 건강관리 비상 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425022
-- 링크인사이트, 실험 데이터 기반 연구 의사결정 플랫폼 상용화 (hankyung.com) https://www.hankyung.com/article/202612240021O
-- [인터뷰]차은철 전북환경청장 “ 건강 한 일상 지키는 깨끗한 공기” (kukinews.com) https://www.kukinews.com/article/view/kuk202612240037?mtm_campaign=naver
-- 성남시, 내년 2월까지 한랭 질환 감시체계 운영⋯취약계층 건강관리 (viva100.com) https://www.viva100.com/article/20261224500117
-- 노보·릴리 양강 비만치료제 시장, 글로벌 빅파마 추격 본격화 (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416666
-- 스트레이키즈 필릭스, 성시경 못 만났다…'고막남친' 불참 "A형 독감 " (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026515
-- 한랭 질환 자 절반 이상 최근 일주일새 발생…10명 중 6명 고령층 [헬시타... (sedaily.com) https://www.sedaily.com/article/20130604?ref=naver
-- 부산시, 중국 메르스 발생에 따른 감시 강화… 예방 수칙 준수 당부 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6626647?utm_source=naver&utm_medium=article&utm_campaign=20261224095012
-- "숨은 뇌종양 치료"…분당서울대, 감마나이프 강화 (newsis.com) https://www.newsis.com/view/NISX20261224_0003922435
-- [초점] 고 위험 업종 200명부터 안전관리 전담 추진…풍력 작업·화재 대... (energydaily.co.kr) https://www.energydaily.co.kr/news/articleView.html?idxno=206504
-- 위고비ㆍ마운자로 시력 상실 논란 … 비만치료제와 실명 위험, 정확한 ... (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=145966
-- 비만치료제 사용 중 백내장 수술, 언제 어떻게 받아야 할까 (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34385
-- 연말 모임 앞둔 암환자, 외식·음주보다 먼저 챙길 치료별 주의사항 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03037286645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 팜올로지글로벌, 바이오 신소재 '미넥신' 피부 침투 연구 성과 국제학술... (etnews.com) https://www.etnews.com/20261224000067
+- 한국인 밥상에 자주 올라가는 건데… 식이섬유 풍부해 장에 특히 좋은 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186026
+- 아이오테드, CES 2027서 어르신 원격 건강 관리 'WellBuddy' 공개… 북미 ... (kr.aving.net) https://kr.aving.net/news/articleView.html?idxno=1818520
+- 술자리 뒤 피로감, 숙취로 넘기다간 간 건강 놓친다 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289229
+- 성탄절 강추위 예보 속 한랭 질환 자 급증…12월 환자의 절반 이상 최근 ... (widedaily.com) https://www.widedaily.com/news/articleView.html?idxno=306869
+- 르무통, 한국소아암재단에 3천만 원 기부…2년 연속 환아 치료비 지원 (dailysmart.co.kr) http://www.dailysmart.co.kr/news/articleView.html?idxno=134587
+- 정신과 약 복용 중 입이 자꾸 마른다면? "타석증 위험 최대 50% 높아" (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71837
+- 유전성 탈모는 숙명?…가늘어진 모발 다시 굵어지게 할 수 있다 [건강팩... (donga.com) https://www.donga.com/news/Health/article/all/20261224/135259944/2
+- "항암치료하는데 송년회 가도 되나요"…의사 답변은 (newsis.com) https://www.newsis.com/view/NISX20261224_0003922483
+- 임핀지·AC요법 암질심 통과…플루빅토 고배 (dailymedi.com) https://www.dailymedi.com/news/news_view.php?wr_id=944029
+- '화교설' 여에스더, 족보 팠더니→이병철 인연·독립운동 후원 '남다른... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-24/202612240100140370010444
+- 성탄절 오후부터 강추위…한랭 질환 자 66명 중 절반 이상 최근 일주일 새... (gosiweek.com) https://www.gosiweek.com/article/1065577905758912
+- 최고점과 최저점 사이…혈우병 B 예방 요법을 2분 45초로 설명한 소비의... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46468
+- [성남시 정책 브리핑]성남시, 내년 2월까지 한랭질환 응급실 감시체계 ... (nspna.com) https://www.nspna.com/news/?mode=view&newsid=842225
+- 성동구, 건강 동행 지킴이 하반기 역량교육…걷기·세라밴드 체조 실습 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3791874
+- 포항세명기독병원, '췌장·담낭 질환 조기 발견' 강좌 성료 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019715
+- [위클리오늘] 포천 어르신 100여 명, 건강관리 실천 다짐 (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=806821
+- ‘입맛’을 바꿔야 다이어트 성공한다… 그런데 어떻게 바꿔? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401168.html
+- 서대문구, 서울시 건강증진·서울체력장 평가서 모두 우수구 선정 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574650806843
+- 아스트라제네카 고 혈압 치료제 '박스펜디' 국내 허가…알도스테론 생성... (rapportian.com) https://www.rapportian.com/news/articleView.html?idxno=244054
+- 전북도, 고부가가치 'K-푸드' 육성…AI 식품 제조 혁신 본격화 (newspim.com) https://www.newspim.com/news/view/20261224000386
+- 당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할... (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=145977
+- [식품업계 상생의 겨울] 나눔으로 채운 따뜻한 연말 (00news.co.kr) http://www.00news.co.kr/news/articleView.html?idxno=109074
+- 정읍시, 한파·폭설 대비 축산재해 예방 나서…축사 47곳 사전점검 (eroun.net) https://www.eroun.net/news/articleView.html?idxno=100407
+- 카페에서 자주 먹는 건데... 열량 높아 심혈관에 좋지 않은 '이것' (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185991
+- 건강기능식품 상장기업 브랜드평판 2026년 12월 빅데이터…1위 KT&G·2위 ... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=638938
+- “혈압· 혈당 손쉽게 관리 ” 황제성이 쓰는 방법… 뭐야? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401132.html
+- 집에 있다가 저체온증까지…성탄절 강추위 앞두고 한랭 질환 비상 (hankyung.com) https://www.hankyung.com/article/202612240237i
+- 비아트리스 코리아, AI 기반 심혈관 질환 관리 포럼 후원 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=552057
+- [ 건강 365]-대장암 (knn.co.kr) https://news.knn.co.kr/news/article/196249

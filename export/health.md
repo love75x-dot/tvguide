@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-24 12:08 (한국 시간)
+갱신: 2026-12-24 13:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 49건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능, 부작용
+- **혈당** (질환·증상, 기사 48건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능, 부작용
 - **독감** (질환·증상, 기사 42건) · 많이 다룬 방향: 에 좋은, 부작용
 - **폐암** (질환·증상, 기사 24건)
 - **다이어트** (운동·생활, 기사 19건) · 많이 다룬 방향: 먹는 법, 부작용
@@ -18,6 +18,20 @@
 - **유방암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 혼자 산다고 건강 나빠지는 건 아니다… 진짜 문제는 '얼마나 외로운가... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71851
+- 서부발전, 연말 정비현장 위험요인 점검…교대근무자 의견 청취 (bizwork.co.kr) https://www.bizwork.co.kr/news/articleView.html?idxno=422122
+- 심평원, 제10차 암질환심의위원회 심의 결과 공개 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309262
+- "무릎 주사 맞고 좋아졌는데 다시 아프다면?"…추가 치료 후 통증 48% 감... (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81362
+- “ 건강 하려다 무릎 건강 잃을 수도”… 국가대표 축구선수 출신 조성환... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1749384
+- 보건연구원, 국내 개발 메르스 치료항체 2029년 임상시험 목표 (yna.co.kr) https://www.yna.co.kr/view/AKR20261224082700530?input=1195m
+- 건강기능식품 상장기업 2026년 12월 브랜드평판...KT&G, LG생활건강, HK이... (energy-news.co.kr) https://www.energy-news.co.kr/news/articleView.html?idxno=230877
+- 성탄절 오후부터 강추위…한랭 질환 자 절반 이상 최근 일주일 발생 (factin.co.kr) https://www.factin.co.kr/news/articleView.html?idxno=7617
+- 마운자로 일본 원정 구매 관심... 비만치료, 가격보다 정확한 진단이 우... (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=2026122412323247916cf2d78c68_7
+- 고양시, 겨울철 감염병 확산 차단…예방·대응체계 강화 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261224500018
+- "휠체어 타고 왔던 아이가 걸었다"…트리니다드토바고, 예방 치료가 바꾼... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46473
+- 포스코 포항제철소, 한파 대비 난방 쉼터 설치·설비 동파 예방 총력 대... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=100436
+- 혈당 부담 없이 크리스마스 케이크 즐기는 법 (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=398685
+- 서울송도병원, 대장암 4기 면역세포 임상 연구 본격화…말기 대장암 치료... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46490
 - 북, 비타민나무 열매 이용한 건강음료 개발.. 피로회복과 질병예방 (tongilnews.com) http://www.tongilnews.com/news/articleView.html?idxno=218678
 - 통영시, 겨울철 안전사고 예방 캠페인 실시 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261223501134
 - 연말연시 강추위에 한랭 질환 주의보…"저체온증·동상 주의"(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261224053000530?input=1195m
@@ -34,17 +48,3 @@
 - 성탄절 오후부터 기습 한파…"집콕 안심 금물" 한랭 질환 주의 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/24/2026122411254128483
 - 고양특례시, 겨울철 감염병 차단 총력… 예방부터 현장 대응까지 강화 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=725926
 - 농촌진흥청 연구진 4명 대한민국 공무원상 (farmnmarket.com) https://www.farmnmarket.com/news/article.html?no=29207
-- 암 환자, 항암치료 중 연말 모임·외식 참석해도 될까? (rapportian.com) https://www.rapportian.com/news/articleView.html?idxno=244062
-- AI 비용 6배로 불어난 맥킨지…‘토큰 다이어트 ’ 돌입 (hankyung.com) https://www.hankyung.com/article/202612240310i
-- 중남미·동남아 뎅기열 확산…질병청, 해외여행객에 예방수칙 강조 (hg-times.com) https://www.hg-times.com/news/articleView.html?idxno=308155
-- 유산균·콩·참치로 화장품 만든다…식품업계, 'K-뷰티'서 돌파구 찾기 (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=106134
-- [이색 운동 체험기] 우아함에 속았다…온몸의 근육 깨우는 '바레' (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103103
-- 팜올로지글로벌, 바이오 신소재 '미넥신' 피부 침투 연구 성과 국제학술... (etnews.com) https://www.etnews.com/20261224000067
-- 한국인 밥상에 자주 올라가는 건데… 식이섬유 풍부해 장에 특히 좋은 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186026
-- 아이오테드, CES 2027서 어르신 원격 건강 관리 'WellBuddy' 공개… 북미 ... (kr.aving.net) https://kr.aving.net/news/articleView.html?idxno=1818520
-- 술자리 뒤 피로감, 숙취로 넘기다간 간 건강 놓친다 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289229
-- 성탄절 강추위 예보 속 한랭 질환 자 급증…12월 환자의 절반 이상 최근 ... (widedaily.com) https://www.widedaily.com/news/articleView.html?idxno=306869
-- 르무통, 한국소아암재단에 3천만 원 기부…2년 연속 환아 치료비 지원 (dailysmart.co.kr) http://www.dailysmart.co.kr/news/articleView.html?idxno=134587
-- 정신과 약 복용 중 입이 자꾸 마른다면? "타석증 위험 최대 50% 높아" (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71837
-- 유전성 탈모는 숙명?…가늘어진 모발 다시 굵어지게 할 수 있다 [건강팩... (donga.com) https://www.donga.com/news/Health/article/all/20261224/135259944/2
-- "항암치료하는데 송년회 가도 되나요"…의사 답변은 (newsis.com) https://www.newsis.com/view/NISX20261224_0003922483

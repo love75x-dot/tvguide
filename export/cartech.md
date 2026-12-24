@@ -1,30 +1,30 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-24 12:08 (한국 시간)
+갱신: 2026-12-24 13:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **렉스턴 PHEV** (언론사 28곳)
+1. **반도체 펀드** (언론사 24곳)
+   - SK하이닉스, AI·반도체 펀드에 13.4조…유망기업에 투자 https://www.busan.com/view/busan/view.php?code=2026122412540198496
+   - SK하닉, AI·반도체 펀드에 13조 출자 https://www.munhwa.com/article/11641096?ref=naver
+   - SK하이닉스, 잉여현금 13조 4000억 AI·반도체 펀드에… https://www.globalepic.co.kr/view.php?ud=20261224112717813348439a4874_29
+2. **렉스턴 PHEV** (언론사 23곳)
    - '내수 점유율 2%대' KGM이 렉스턴 PHEV에 거는 기대 https://www.greened.kr/news/articleView.html?idxno=358552
    - KGM '렉스턴 PHEV' 공개…"다정한 패밀리 SUV" [현장] https://www.ngetnews.com/news/articleView.html?idxno=557388
    - KGM '렉스턴 PHEV', 출퇴근은 전기차로~ 장거리 여행은 하이브리드로~ http://www.issuenbiz.com/news/articleView.html?idxno=82980
-2. **반도체 펀드** (언론사 23곳)
-   - SK하닉, AI·반도체 펀드에 13조 출자 https://www.munhwa.com/article/11641096?ref=naver
-   - SK하이닉스, 잉여현금 13조 4000억 AI·반도체 펀드에… https://www.globalepic.co.kr/view.php?ud=20261224112717813348439a4874_29
-   - SK하이닉스, AI·반도체 펀드에 13.4조 출자…"장기 성장 기대" https://www.ntoday.co.kr/news/articleView.html?idxno=131955
-3. **자율주행** (언론사 24곳)
+3. **자율주행** (언론사 25곳)
+   - 파주시, 자율주행 버스 '파주로' 개통 준비·지능형 교통시스템 점검 http://www.queen.co.kr/news/articleView.html?idxno=468503
+   - [녹색] 농진청, 토마토 수확·출하 돕는 자율주행 로봇 개발 https://www.ytn.co.kr/_ln/0115_202612241247416575
    - [사업 진행 리포트]파주시, 자율주행 버스 ‘파주로’ 안전·환승 점검…... https://www.nspna.com/news/?mode=view&newsid=842224
-   - 파주시, 자율주행 버스 '파주로' 29일 개통···미래 교통체계 전환 시동 https://www.kmaeil.com/news/articleView.html?idxno=663357
-   - 유기훈 서울시의원 대표발의 ' 자율주행 자동차 시범운행지구 운영·지원... https://www.discoverynews.kr/news/articleView.html?idxno=1110792
-4. **현대차** (언론사 25곳)
+4. **현대차** (언론사 26곳)
+   - 건축 허가로 속도내는 현대차 AI 거점…10조 프로젝트 본궤도 https://www.asiatoday.co.kr/kn/view.php?key=20261224010010087
    - 현대차, 인도법인 CFO 등 핵심 경영진 물갈이…'수익성 개선' 특명 https://www.newsis.com/view/NISX20261223_0003922101
    - 현대차 울산공장, 밤이면 야경 명소 된다 https://biz.heraldcorp.com/article/10979577?ref=naver
-   - [기자수첩] 현대차 자율주행, '3년'은 너무 길다 https://www.ebn.co.kr/news/articleView.html?idxno=1735130
-5. **로보택시** (언론사 18곳)
+5. **로보택시** (언론사 17곳)
+   - 테슬라 3000대 vs 웨이모 7000대…로보택시 격차 뚜렷 https://www.digitaltoday.co.kr/news/articleView.html?idxno=725247
    - 웨이모, 미성년자 로보택시 무단 탑승 논란…미 캘리포니아주 250만 달러... http://www.worktoday.co.kr/news/articleView.html?idxno=94401
    - 현대차그룹, 아이오닉5 로보택시-휴머노이드 로봇 아틀라스 티저 영상 ... https://www.cnbnews.com/news/articleView.html?idxno=1030214
-   - 테슬라 로보택시, 자가용으로 쓴다…'사이버캡' 첫 개인 판매 https://www.news1.kr/world/international-economy/6397701
-6. **피지컬** (언론사 17곳)
+6. **로봇** (언론사 19곳)
+   - 피지컬 AI 모델 개발부터 실제 로봇 구현까지… 이젠아카데미, 실무 중... https://edu.donga.com/news/articleView.html?idxno=114608
+   - [녹색] 농진청, 토마토 수확·출하 돕는 자율주행 로봇 개발 https://www.ytn.co.kr/_ln/0115_202612241247416575
    - CES 2027 내달 6일 개막…60주년 화두는 피지컬 AI·로봇 http://www.opinionnews.co.kr/news/articleView.html?idxno=148839
-   - 추경호, 2조원 피지컬 AI 프로젝트 띄웠다…대구, 휴머노이드 생산거점... http://www.inews24.com/view/9991659
-   - [경제인사이드] CES 2027 '피지컬 AI' 양산·수익성 검증대에 오르다 https://www.newscj.com/news/articleView.html?idxno=3459935
 
 ## 지금 화제인 차
 - **렉스턴** 기사 100건 · 출시, 사전계약, 가격 공개
@@ -33,8 +33,8 @@
 - **GV90** 기사 12건
 - **모델 Y** 기사 5건 · 판매 1위
 - **필랑트** 기사 4건
-- **G90** 기사 4건 · 출시
 - **아반떼** 기사 3건
+- **사이버트럭** 기사 3건 · 중고차 시세
 
 ## 출시 달력
 - PV5: presale 2026-12-22 — 기아 , PV5 카고 하이루프 사전계약…270만원 인상된 4790만원
@@ -45,76 +45,76 @@
 
 ## 지금 오토바이 이슈
 1. **오토바** (언론사 29곳)
+   - 사천 정동면서 SUV· 오토바이 충돌… 20대 운전자 심정지 이송 https://view.asiae.co.kr/article/2026122412400431643
    - 삼거리에서 SUV와 오토바이 충돌... 오토바이 운전자 중상 https://www.ytn.co.kr/_ln/0115_202612241121482529
    - 사천 삼거리서 승용차· 오토바이 충돌해 20대 중상 https://www.knnews.co.kr/news/articleView.php?idxno=1558304
-   - 배달 오토바이 막고 해결책 요구한 청담르엘, '로봇배달' 보류 https://zdnet.co.kr/view/?no=20261224104025
 
 ## 지금 IT 이슈
-1. **개인정보 유출** (언론사 38곳)
-   - 은행연합회 대출모집인 조회망 뚫렸다…5만9천명 개인정보 유출 https://news.einfomax.co.kr/news/articleView.html?idxno=4451224
-   - 은행연합회 해킹 에 대출모집인 5만9000명 개인정보 유출 https://www.ajunews.com/view/20261224115134917
-   - 은행 뚫리더니 은행연합회마저…5만9000명 개인정보 유출 http://www.joseilbo.com/news/news_read.php?uid=582561&class=18&grp=
-2. **대출모집인** (언론사 50곳)
-   - 은행연합회 해킹 으로 5만9천명 노출…대출모집인 신원 정보 직격 https://www.globalepic.co.kr/view.php?ud=2026122412055470717cc35ccc5c_29
-   - 은행연합회 대출모집인 조회망 뚫렸다…5만9천명 개인정보 유출 https://news.einfomax.co.kr/news/articleView.html?idxno=4451224
-   - 은행연합회 해킹 에 5만9천 대출모집인 정보 유출 …주민번호·휴대전화번... https://www.livebiz.today/news/articleView.html?idxno=208029
-3. **해킹** (언론사 55곳)
-   - 은행연합회 해킹 으로 5만9천명 노출…대출모집인 신원 정보 직격 https://www.globalepic.co.kr/view.php?ud=2026122412055470717cc35ccc5c_29
-   - 은행연합회 해킹 에 5만9천 대출모집인 정보 유출 …주민번호·휴대전화번... https://www.livebiz.today/news/articleView.html?idxno=208029
-   - 은행연합회도 해킹 당했다… 대출모집인 5만9000명 정보유출 https://www.munhwa.com/article/11641121?ref=naver
-4. **반도체** (언론사 24곳)
+1. **개인정보 유출** (언론사 45곳)
+   - 은행연합회 해킹 에 '5만9천명' 개인정보 유출 https://www.safetimes.co.kr/news/articleView.html?idxno=248942
+   - 델인터내셔널, 1만6000명 개인정보 유출 https://www.naeil.com/news/read/613593?ref=naver
+   - 은행연합회도 해킹 …대출모집인 5만9000명 개인정보 유출 https://www.mediapen.com/news/view/1146991
+2. **은행연합회 해킹** (언론사 39곳)
+   - 은행연합회 해킹 에 '5만9천명' 개인정보 유출 https://www.safetimes.co.kr/news/articleView.html?idxno=248942
+   - 은행연합회도 해킹 …대출모집인 5만9000명 개인정보 유출 https://www.mediapen.com/news/view/1146991
+   - 은행연합회, 해킹 으로 대출모집인 5만 9000여명 개인정보 유출 https://www.ngonews.kr/news/articleView.html?idxno=247032
+3. **반도체** (언론사 21곳)
+   - 브로드컴, 삼성전기 반도체 유리기판에 첫 합격점 '신뢰성 인정' https://www.thelec.kr/news/articleView.html?idxno=67378
+   - 中관영지, 美 반도체 규제법에 "고통받는 건 세계 반도체 산업" https://www.newsis.com/view/NISX20261224_0003922849
    - 최태원 SK회장, 기나긴 소송전 마무리…AIDC· 반도체 투자 '본업' 전념 [... https://www.wikileaks-kr.org/news/articleView.html?idxno=196891
-   - SK스퀘어, 반도체 투자 축 키운다..일본 소부장 품고 물류 지분 정리 https://kpenews.com/View.aspx?No=4373333
-   - 관세휴전 했지만… 美·中 ‘ 반도체 ·희토류’ 기술전쟁 확전 https://www.munhwa.com/article/11641106?ref=naver
-5. **보안** (언론사 21곳)
+4. **제논 코스닥** (언론사 10곳)
+   - 제논, 코스닥 입성⋯ AI 플랫폼 사업 확대·수익성 강화 http://www.inews24.com/view/9991762
+   - 제논, '코스닥' 입성 ··· " AI 플랫폼 사업 확대·수익성 강화 본격화... https://www.datanet.co.kr/news/articleView.html?idxno=301636
+   - 제논, 코스닥 시장 상장 https://byline.network/?p=9004111222633329
+5. **보안** (언론사 19곳)
+   - [AI 보안 정책진단 ①] 성능이냐 소버린이냐…1월 조기 등판 ' 보안 특화 ... https://www.ddaily.co.kr/page/view/2026122411251383497
    - 래블업, CES 2027서 AI 에이전트 실행·보안 기술 공개한다 https://www.epnc.co.kr/news/articleView.html?idxno=411732
    - 금융 보안 원, AI 해킹 위협에 보안 진단체계 손질 http://www.fins.co.kr/news/articleView.html?idxno=111110
-   - 은행연합회 보안 망 뚫렸다…대출모집인 5만9000여명 정보 유출 https://sports.hankooki.com/news/articleView.html?idxno=6945860
-6. **SK하이닉스** (언론사 13곳)
-   - 올해 D램·내년 HBM…삼성, SK하이닉스 제치고 '메모리 왕좌' 노린다 https://www.insightkorea.co.kr/news/articleView.html?idxno=261977
-   - SK하이닉스, ‘제2의 키옥시아’ 찾는다…13조 풀어 AI에 전방위 투자 https://biz.heraldcorp.com/article/10979587?ref=naver
-   - SK하이닉스, 강남에 신사옥 짓는다…옛 르메르디앙호텔 부지 매입 https://www.news1.kr/industry/general-industry/6397785
+6. **홈플러스** (언론사 13곳)
+   - '기업회생' 홈플러스, 해킹 피해…임직원 8800명 정보 유출 https://www.jasm.co.kr/news/view/329111/?sc=Naver
+   - 기업회생 중인 홈플러스, 외부 해킹 으로 임직원 8800명 정보 유출 https://www.jnilbo.com/news/articleView.html?idxno=90000097578
+   - 홈플러스 임직원 8800명 개인정보 유출 …외부 공격 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261224.99099008188
 
 ## 최근 자동차·오토바이 소식
-- 법인차·택시·화물차로 넓어지는 전동화 지원…전기차 B2B 시장 선점 경... (g-enews.com) https://www.g-enews.com/view.php?ud=202612241054016109112616b072_1
-- [브라질 시장 재편] 세단 접고 바이욘·현금 깎은 니로… 현대 차·기아의... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122411540691502bd56fbc3c_1
-- 뚫리는 게 일상 된 K클라우드…KT클라우드, 제휴사 뒤에 못 숨는다 (dealsite.co.kr) https://dealsite.co.kr/articles/175240
-- [사업 진행 리포트]파주시, 자율주행 버스 ‘파주로’ 안전·환승 점검…... (nspna.com) https://www.nspna.com/news/?mode=view&newsid=842224
-- 페스카로 “Physical부터 AI까지” 통합 보안 기업 도약 선언 (hellot.net) https://www.hellot.net/news/article.html?no=117387
-- SK하닉, AI·반도체 펀드에 13조 출자 (munhwa.com) https://www.munhwa.com/article/11641096?ref=naver
-- 12월 3주차 해외 ESG 핫클립 (impacton.net) https://www.impacton.net/news/articleView.html?idxno=31263
-- 12월 3주차 국내 ESG 핫클립 (impacton.net) https://www.impacton.net/news/articleView.html?idxno=31261
-- 반도체로 번 돈, AI에 쓴다…SK하이닉스 100억달러 베팅 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61040
-- [심층] 경북 청도 철도 사고 뒤 부쩍 늦어진 대경선···정부, 관제와 ... (dgmbc.com) https://dgmbc.com/NewsArticle/880795
-- LG엔솔, LMR 안정성↑·항공우주용 확보…"차세대 배터리 최고 성과 창출... (news1.kr) https://www.news1.kr/industry/general-industry/6397775
-- 관제-현장 실시간 연결…차량 수요-공급 엇박자 해소 [철도안전강화대... (redaily.co.kr) https://www.redaily.co.kr/news/articleView.html?idxno=18641
-- 웨이모, 미성년자 로보택시 무단 탑승 논란…미 캘리포니아주 250만 달러... (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=94401
-- 공정위, 벤츠코리아 고발 불기소 처분 내린 공소청 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10979634?ref=naver
-- '내수 점유율 2%대' KGM이 렉스턴 PHEV에 거는 기대 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=358552
-- SK하이닉스, 잉여현금 13조 4000억 AI·반도체 펀드에… (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=20261224112717813348439a4874_29
-- CES 2027 내달 6일 개막…60주년 화두는 피지컬 AI·로봇 (opinionnews.co.kr) http://www.opinionnews.co.kr/news/articleView.html?idxno=148839
-- 현대차, 인도법인 CFO 등 핵심 경영진 물갈이…'수익성 개선' 특명 (newsis.com) https://www.newsis.com/view/NISX20261223_0003922101
-- 남부발전, 고양창릉복합 건설사업 EPC 착수회의 개최 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3792112
-- 신안군, 전기자동차 구매 보조금 군비 추가 투입 (mt.co.kr) https://www.mt.co.kr/policy/2026/12/24/2026122411100283319
+- 테슬라 3000대 vs 웨이모 7000대…로보택시 격차 뚜렷 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=725247
+- 남부발전, 고양창릉복합 발전소 건설 착수 준비…2029년 상업운전 목표 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612241143216961f34b3b3f63_12
+- [2027년 주요시장 진출전략 | ④ 동남아시아]인공지능·공급망 재편 요충... (naeil.com) https://www.naeil.com/news/read/613575?ref=naver
+- 닛산, 혼다 통합협상 재개 (naeil.com) https://www.naeil.com/news/read/613576?ref=naver
+- 피지컬 AI 모델 개발부터 실제 로봇 구현까지… 이젠아카데미, 실무 중... (edu.donga.com) https://edu.donga.com/news/articleView.html?idxno=114608
+- [격변 2026] 관세 장벽에 흔들린 수출전선…1조 달러 달성에도 美 통상압... (dailian.co.kr) https://www.dailian.co.kr/news/view/1731508/?sc=Naver
+- SK하이닉스, AI·반도체 펀드에 13.4조…유망기업에 투자 (busan.com) https://www.busan.com/view/busan/view.php?code=2026122412540198496
+- 인터엑스 회전율 100.5%…엔키화이트햇 52.3% (kjdaily.com) http://www.kjdaily.com/article.php?aid=1798084401696330276
+- 파주시, 자율주행 버스 '파주로' 개통 준비·지능형 교통시스템 점검 (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=468503
+- ‘IEVE 2027 혁신기술상’ 5개 분야 공모…전기차부터 (socialvalue.kr) https://www.socialvalue.kr/news/view/1065584685899992
+- 인천대 교수 10명, 세계 상위 2% 연구자 선정돼 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1110818
+- 큰 투자 받고 10년 버틴 스타트업도 문 닫았다, 올해 폐업 258곳 (platum.kr) https://platum.kr/archives/302179
+- 인천대, ‘글로벌 연구 경쟁력’ 세계가 주목…공과대학 교수 10명 상위... (sports.donga.com) https://sports.donga.com/region/article/all/20261224/135261308/1
+- 제논 157.5%↑…비에이치 23.26% 급등 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1798084031696329276
+- [녹색] 농진청, 토마토 수확·출하 돕는 자율주행 로봇 개발 (ytn.co.kr) https://www.ytn.co.kr/_ln/0115_202612241247416575
+- 제주도 내년 미래산업 육성에 1022억원 투입 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854853
+- 삼성전자 거래 급감…SK하이닉스와 격차 409억원 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1798083758696328276
+- 남양주 AI 산업 육성 추진…'별내자이 더 스타 이그제큐티브' 선착순 계... (bizwork.co.kr) https://www.bizwork.co.kr/news/articleView.html?idxno=422119
+- 사천 정동면서 SUV· 오토바이 충돌… 20대 운전자 심정지 이송 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122412400431643
+- 남부발전, 고양창릉복합발전소 건설 본격화…하동화력 4호기 대체 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122412074094301d2373fc0f_1
 
 ## 최근 IT 소식
-- 새마을금고, 금융취약계층 전용 'MG해피안심창구' 운영 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5099091
-- 은행연합회 해킹 으로 5만9천명 노출…대출모집인 신원 정보 직격 (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=2026122412055470717cc35ccc5c_29
-- 최태원 SK회장, 기나긴 소송전 마무리…AIDC· 반도체 투자 '본업' 전념 [... (wikileaks-kr.org) https://www.wikileaks-kr.org/news/articleView.html?idxno=196891
-- 자사주 100억 매입 시노펙스 "신성장동력 추진, 주주와 성과 나눌 것" (fnnews.com) https://www.fnnews.com/news/202612241206224925
-- 신작 애니메이션에 게임 까지, CTW '일기당천' 새로운 프로젝트 본격 시... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229531
-- 은행연합회 대출모집인 조회망 뚫렸다…5만9천명 개인정보 유출 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451224
-- 시노펙스, 2030년 매출 5,500억 원 목표…자사주 100억 원 매입 추진 (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=37240
-- “이 정도 뺐으면 레깅스 입어도 되겠지?”…마운자로 맞은 사람들 옷부... (sedaily.com) https://www.sedaily.com/article/20130701?ref=naver
-- 홈플러스 사내 시스템 외부공격…임직원 8800명 정보 유출 (busan.com) https://www.busan.com/view/busan/view.php?code=2026122412035969513
-- GC녹십자, 희귀질환자 지원·재난 구호에 2억 원 전달…임직원 연 4억 원... (onews.tv) https://www.onews.tv/news/articleView.html?idxno=294661
-- SK스퀘어, 반도체 투자 축 키운다..일본 소부장 품고 물류 지분 정리 (kpenews.com) https://kpenews.com/View.aspx?No=4373333
-- 뚫리는 게 일상 된 K클라우드…KT클라우드, 제휴사 뒤에 못 숨는다 (dealsite.co.kr) https://dealsite.co.kr/articles/175240
-- 슈퍼스트럭처, 혁신성장유형 벤처 인증…3D 굿즈 플랫폼 준비 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=890392
-- 은행연합회 해킹 에 5만9천 대출모집인 정보 유출 …주민번호·휴대전화번... (livebiz.today) https://www.livebiz.today/news/articleView.html?idxno=208029
-- 상위 10% 부자와의 순자산 불평등, 지난해 역대 최악이었다 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6626780?utm_source=naver&utm_medium=article&utm_campaign=20261224120014
-- 홈플러스, 사내 시스템 뚫려…임직원 8천800명 정보 유출 (yna.co.kr) https://www.yna.co.kr/view/AKR20261224079100030?input=1195m
-- 홈플러스 설상가상 유출 까지…임직원 정보 만? (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000354874?division=NAVER
-- 제논, 코스닥 시장 상장 (byline.network) https://byline.network/?p=9004111222633329
-- 제논, 실적 기반 수익성 앞세워 코스닥 입성…"플랫폼 사업 확대·수익... (thedailypost.kr) https://www.thedailypost.kr/news/articleView.html?idxno=118253
-- 래블업, CES 2027서 AI 에이전트 실행·보안 기술 공개한다 (epnc.co.kr) https://www.epnc.co.kr/news/articleView.html?idxno=411732
+- 제도화 넘어 산업화로…韓 디지털자산 시장 '골든타임' (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261216163649
+- AI 비서 경쟁 속 순조로운 출발⋯네이버 '버드' 구글 앱마켓서 인기 1위 (inews24.com) http://www.inews24.com/view/9991790
+- 제논, 코스닥 입성⋯ AI 플랫폼 사업 확대·수익성 강화 (inews24.com) http://www.inews24.com/view/9991762
+- 흥행 IP 콘솔 확장부터 글로벌 신작 계약까지...네오위즈, 2026년 결산 공... (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=202612241239432399aeda69934_30
+- 네오위즈, 기존 흥행작 장기화·신규 IP 발굴 병행 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=2026122412405712519aeda69934_7
+- 과기정통부, SK브로드밴드 분할 조건부 인가…AI 인프라 전문기업 'SK호... (epnc.co.kr) https://www.epnc.co.kr/news/articleView.html?idxno=411742
+- '연말 쇼핑'도 소용 없었다…스마트폰 판매량 뚝 떨어진 '이곳' (hankyung.com) https://www.hankyung.com/article/202612240564g
+- 잇단 해킹 , 정부는 어떻게 대응했나…과방위, 29일 현안질의 추진 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122411424424228
+- 은행연합회 해킹 에 '5만9천명' 개인정보 유출 (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248942
+- 네오위즈, 기존 IP 확장·글로벌 파트너십 강화…2027년 신작 출시 본격... (stardailynews.co.kr) https://www.stardailynews.co.kr/news/articleView.html?idxno=605163
+- 델인터내셔널, 1만6000명 개인정보 유출 (naeil.com) https://www.naeil.com/news/read/613593?ref=naver
+- 별자리 더한 정리 시뮬, 솔티드 인 더 스타즈 내년 출시 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1786292
+- 은행연합회도 뚫렸다…대출모집인 5만9000명 주민번호 등 유출 (kmib.co.kr) https://www.kmib.co.kr/article/20261224500511
+- 은행연합회도 해킹 …대출모집인 5만9000명 개인정보 유출 (mediapen.com) https://www.mediapen.com/news/view/1146991
+- “현대카드 유출 가맹점주 DB, 암호화 풀려” (naeil.com) https://www.naeil.com/news/read/613592?ref=naver
+- '기업회생' 홈플러스, 해킹 피해…임직원 8800명 정보 유출 (jasm.co.kr) https://www.jasm.co.kr/news/view/329111/?sc=Naver
+- 서비스나우 제로데이 취약점 공격 포착 (thelec.kr) https://www.thelec.kr/news/articleView.html?idxno=67376
+- 삼성, 차세대 CXL 메모리 국내 출하 착수…SK와 상용화 경쟁 (newspim.com) https://www.newspim.com/news/view/20261224000573
+- NHN KCP, 블록체인 기반 쿠폰 토큰화 기술 확보…STO 시장 겨냥 플랫폼 ... (epnc.co.kr) https://www.epnc.co.kr/news/articleView.html?idxno=411745
+- 日 중의원 비례 31석 감축‥줄어드는 건 '소수의 목소리' (imnews.imbc.com) https://imnews.imbc.com/news/2026/world/article/10002935_36925.html

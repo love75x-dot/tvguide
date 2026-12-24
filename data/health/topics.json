@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T12:08:38.482565+09:00",
+ "updated": "2026-12-24T13:08:44.912613+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 49,
+   "count": 48,
    "angles": [
     "먹는 법",
     "에 좋은",
@@ -12,6 +12,12 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "혈당 부담 없이 크리스마스 케이크 즐기는 법",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=398685",
+     "t": "2026-12-24T12:20:00+09:00",
+     "by": "sisajournal.com"
+    },
     {
      "title": "“혈압· 혈당 손쉽게 관리 ” 황제성이 쓰는 방법… 뭐야?",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401132.html",
@@ -35,12 +41,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301819.html",
      "t": "2026-12-23T18:01:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "대원제약, 체지방 감소·혈당 조절 건기식 도전 [뉴스큐]",
-     "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501481",
-     "t": "2026-12-23T17:26:00+09:00",
-     "by": "newsq.co.kr"
     }
    ]
   },
@@ -643,6 +643,47 @@
    ]
   },
   {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "서울송도병원, 대장암 4기 면역세포 임상 연구 본격화…말기 대장암 치료...",
+     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46490",
+     "t": "2026-12-24T12:12:00+09:00",
+     "by": "hemophilia.co.kr"
+    },
+    {
+     "title": "[ 건강 365]-대장암",
+     "link": "https://news.knn.co.kr/news/article/196249",
+     "t": "2026-12-24T10:34:00+09:00",
+     "by": "knn.co.kr"
+    },
+    {
+     "title": "젊은 대장암 증가…20대부터 예방과 관리 필요",
+     "link": "http://kor.theasian.asia/archives/426282",
+     "t": "2026-12-23T22:28:00+09:00",
+     "by": "kor.theasian.asia"
+    },
+    {
+     "title": "염색약 쓴 중년 여성, 대장암 위험 1.42배 높았다",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71752",
+     "t": "2026-12-23T20:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "‘두 달에 한 번 염색하는’ 중년 여성, 대장암 위험 두 배로 높아",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301585.html",
+     "t": "2026-12-23T13:31:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 6,
@@ -722,47 +763,6 @@
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896820",
      "t": "2026-12-21T15:44:00+09:00",
      "by": "hansbiz.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "[ 건강 365]-대장암",
-     "link": "https://news.knn.co.kr/news/article/196249",
-     "t": "2026-12-24T10:34:00+09:00",
-     "by": "knn.co.kr"
-    },
-    {
-     "title": "젊은 대장암 증가…20대부터 예방과 관리 필요",
-     "link": "http://kor.theasian.asia/archives/426282",
-     "t": "2026-12-23T22:28:00+09:00",
-     "by": "kor.theasian.asia"
-    },
-    {
-     "title": "염색약 쓴 중년 여성, 대장암 위험 1.42배 높았다",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71752",
-     "t": "2026-12-23T20:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "‘두 달에 한 번 염색하는’ 중년 여성, 대장암 위험 두 배로 높아",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301585.html",
-     "t": "2026-12-23T13:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "두 달에 한 번 염색하는 중년여성, 대장암 위험 2배였다",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=103035",
-     "t": "2026-12-22T15:40:00+09:00",
-     "by": "k-health.com"
     }
    ]
   },
@@ -904,34 +904,6 @@
    ]
   },
   {
-   "name": "대상포진",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "대상포진 앓은 노인, 1년 내 암 진단율 높았다… 미뤄둔 검진 꼭 받아라",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302794.html",
-     "t": "2026-12-24T01:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "[매일건강] 칼로 찌르는 듯한 통증, 대상포진이 남긴 후유증",
-     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071965",
-     "t": "2026-12-23T15:44:00+09:00",
-     "by": "iusm.co.kr"
-    },
-    {
-     "title": "﻿대상포진 예방 접종, 중장년층이 미리 챙겨야 하는 이유",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632908",
-     "t": "2026-12-21T13:02:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "커피",
    "kind": "식품·제철",
    "count": 3,
@@ -1024,6 +996,26 @@
      "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145883",
      "t": "2026-12-22T15:48:00+09:00",
      "by": "medisobizanews.com"
+    }
+   ]
+  },
+  {
+   "name": "대상포진",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "대상포진 앓은 노인, 1년 내 암 진단율 높았다… 미뤄둔 검진 꼭 받아라",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302794.html",
+     "t": "2026-12-24T01:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "[매일건강] 칼로 찌르는 듯한 통증, 대상포진이 남긴 후유증",
+     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071965",
+     "t": "2026-12-23T15:44:00+09:00",
+     "by": "iusm.co.kr"
     }
    ]
   },

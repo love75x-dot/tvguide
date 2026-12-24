@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:08:38.482565+09:00",
+ "updated": "2026-12-24T13:08:44.912613+09:00",
  "hot": [
   {
    "name": "렉스턴",
@@ -64,16 +64,6 @@
    "why": []
   },
   {
-   "name": "G90",
-   "count": 4,
-   "prev": 0,
-   "rise": -4,
-   "moto": false,
-   "why": [
-    "출시"
-   ]
-  },
-  {
    "name": "아반떼",
    "count": 3,
    "prev": 1,
@@ -98,6 +88,16 @@
    "rise": -6,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "G90",
+   "count": 3,
+   "prev": 1,
+   "rise": -4,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
   }
  ],
  "calendar": [

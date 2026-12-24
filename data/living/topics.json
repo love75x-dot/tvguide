@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T03:10:51.980860+09:00",
+ "updated": "2026-12-25T04:08:57.012616+09:00",
  "topics": [
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 154,
+   "count": 153,
    "angles": [
     "절약",
     "주의"
@@ -85,12 +85,18 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 95,
+   "count": 96,
    "angles": [
     "주의",
     "절약"
    ],
    "items": [
+    {
+     "title": "“겨울엔 마룻바닥 틈이 왜 보일까?”… 난방 철 습도 관리",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=429653",
+     "t": "2026-12-25T03:30:00+09:00",
+     "by": "vegannews.co.kr"
+    },
     {
      "title": "포스코 포항제철소, 수리 현장에 난방 쉼터 마련·한파 대비 주요 설비...",
      "link": "https://www.segye.com/newsView/20261224515599?OutUrl=naver",
@@ -114,12 +120,6 @@
      "link": "https://www.metroseoul.co.kr/article/20261224500472",
      "t": "2026-12-24T18:04:00+09:00",
      "by": "metroseoul.co.kr"
-    },
-    {
-     "title": "남동소방서, 겨울철 난방 기구 화재 예방 안전수칙 준수 당부",
-     "link": "http://fpn119.co.kr/261430",
-     "t": "2026-12-24T17:02:00+09:00",
-     "by": "fpn119.co.kr"
     }
    ]
   },

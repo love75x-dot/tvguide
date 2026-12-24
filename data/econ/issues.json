@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:10:51.980860+09:00",
+ "updated": "2026-12-25T04:08:57.012616+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
@@ -126,9 +126,15 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 29,
+   "count": 30,
    "pinned": true,
    "items": [
+    {
+     "title": "당직지원금 임금 동결 '부메랑' 보훈병원 전문의 집단사직 경고",
+     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019788",
+     "t": "2026-12-25T03:22:00+09:00",
+     "by": "bosa.co.kr"
+    },
     {
      "title": "'父 빚 11억' 강예원, 결국 살던 집 떠난다…\" 생활비 아껴야\" 24년 만에 ...",
      "link": "https://www.xportsnews.com/article/2232110",
@@ -170,12 +176,6 @@
      "link": "https://newstapa.org/article/77Ig_",
      "t": "2026-12-24T19:50:00+09:00",
      "by": "newstapa.org"
-    },
-    {
-     "title": "﻿삼성SDS 노조, 창사 이래 첫 임금교섭 요구…쟁점은 '성과급 투명성'",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633675",
-     "t": "2026-12-24T19:38:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -217,7 +217,7 @@
   },
   {
    "name": "KB금융",
-   "count": 19,
+   "count": 16,
    "items": [
     {
      "title": "KB금융 이재근號 본격 출항…60년대생 부행장 3분의 2 교체",
@@ -253,8 +253,20 @@
   },
   {
    "name": "연장",
-   "count": 17,
+   "count": 19,
    "items": [
+    {
+     "title": "[뉴욕증시] 미·중 무역휴전 6개월 연장 상승 마감…2주 연속 상승",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98862",
+     "t": "2026-12-25T03:46:00+09:00",
+     "by": "thefairnews.co.kr"
+    },
+    {
+     "title": "뉴욕증시, 산타랠리 첫날 상승 마감…미중 무역휴전 연장에 투자심리 회...",
+     "link": "https://www.newspim.com/news/view/20261225000006",
+     "t": "2026-12-25T03:14:00+09:00",
+     "by": "newspim.com"
+    },
     {
      "title": "[속보]'산타랠리' 첫날 웃었다…미중 무역휴전 연장에 다우 0.86%↑",
      "link": "https://www.edaily.co.kr/News/Read?newsId=01295606645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -272,24 +284,84 @@
      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103878",
      "t": "2026-12-25T00:52:00+09:00",
      "by": "newsian.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "이전",
+   "count": 18,
+   "items": [
+    {
+     "title": "체육단체·기관 4곳 충북 이전...\"IOC 승인 사항\" 반발",
+     "link": "https://www.ytn.co.kr/_ln/0107_202612250130147716",
+     "t": "2026-12-25T01:30:00+09:00",
+     "by": "ytn.co.kr"
     },
     {
-     "title": "기획처, 부탄 판매부과금 면제 내년 2월까지 연장",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3792811",
-     "t": "2026-12-25T00:48:00+09:00",
-     "by": "gukjenews.com"
+     "title": "정부 , 한국은행 세종시 이전 결정 …법·절차 흠결 많고 독립성 위협[홍...",
+     "link": "https://biz.heraldcorp.com/article/10980181?ref=naver",
+     "t": "2026-12-25T00:05:00+09:00",
+     "by": "biz.heraldcorp.com"
     },
     {
-     "title": "국민연금, 국내주식 상·하한 ±3→4%p로 조정… 환헤지 내년까지 연장",
-     "link": "https://www.viva100.com/article/20261225500003",
-     "t": "2026-12-25T00:46:00+09:00",
-     "by": "viva100.com"
+     "title": "한은 \"충분한 소통 아냐\"…예보 노조, 이전 철회 안건 의결 요구",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7200661",
+     "t": "2026-12-24T23:46:00+09:00",
+     "by": "weekly.hankooki.com"
+    },
+    {
+     "title": "농협중앙회 전북 이전 놓고 농업계 반발 확산 … 퇴직 임직원도 철회 촉...",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94431",
+     "t": "2026-12-24T22:36:00+09:00",
+     "by": "worktoday.co.kr"
+    },
+    {
+     "title": "부산시, 공공기관 14곳 이전 준비 본격화…청사 34곳 확보",
+     "link": "http://www.inews24.com/view/9991824",
+     "t": "2026-12-24T21:51:00+09:00",
+     "by": "inews24.com"
+    }
+   ]
+  },
+  {
+   "name": "공공기관",
+   "count": 13,
+   "items": [
+    {
+     "title": "창원시의회 \"창원 배제한 공공기관 이전계획 재검토돼야\"",
+     "link": "https://view.asiae.co.kr/article/2026122423412477696",
+     "t": "2026-12-24T23:42:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "박준 경남도의회 의장, 공공기관 이전계획 규탄 시위 … \" 정부 , 경남 무...",
+     "link": "https://view.asiae.co.kr/article/2026122423245970789",
+     "t": "2026-12-24T23:27:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "부산시, 공공기관 14곳 이전 준비 본격화…청사 34곳 확보",
+     "link": "http://www.inews24.com/view/9991824",
+     "t": "2026-12-24T21:51:00+09:00",
+     "by": "inews24.com"
+    },
+    {
+     "title": "공공기관 174곳 지방 대이동…이전 기준 놓고 곳곳서 충돌",
+     "link": "https://www.dongponews.net/news/articleView.html?idxno=62529",
+     "t": "2026-12-24T21:28:00+09:00",
+     "by": "dongponews.net"
+    },
+    {
+     "title": "여당서도 “공공기관 이전, 군사작전하듯 밀어붙여선 안 돼”",
+     "link": "https://www.khan.co.kr/article/202612242122015",
+     "t": "2026-12-24T21:22:00+09:00",
+     "by": "khan.co.kr"
     }
    ]
   },
   {
    "name": "코스피",
-   "count": 16,
+   "count": 15,
    "items": [
     {
      "title": "산타랠리는 없다?… 저평가에도 외국인 실종, 기관이 떠받치는 코스피",
@@ -320,78 +392,6 @@
      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98698",
      "t": "2026-12-25T00:02:00+09:00",
      "by": "thefairnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "국민연금 주식",
-   "count": 7,
-   "items": [
-    {
-     "title": "국민연금, 내년 1월부터 국내 주식 보유 한도 조정",
-     "link": "https://www.donga.com/news/Society/article/all/20261224/135264660/1",
-     "t": "2026-12-24T21:35:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "국민연금, 국내 주식 얼마나 담을까…내년 투자 기준 바뀐다",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612240190&t=NN",
-     "t": "2026-12-24T21:31:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "국민연금 국내 주식 투자 비중 허용범위 ±4%p로 축소, 환 헤지는 내년 ...",
-     "link": "https://www.imaeil.com/page/view/2026122420395946866",
-     "t": "2026-12-24T21:07:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "국민연금, 주식 투자 허용범위 축소…환헤지는 내년까지",
-     "link": "https://www.etoday.co.kr/news/view/2665319",
-     "t": "2026-12-24T21:02:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "국민연금 국내 주식 비중 상한선 줄인다…적극 운용 기조는 유지",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747827&ref=A",
-     "t": "2026-12-24T20:30:00+09:00",
-     "by": "kbs.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "조직개편",
-   "count": 10,
-   "items": [
-    {
-     "title": "KB금융, 7개 사업부문총괄 신설…‘ONE KB’ 조직개편 단행",
-     "link": "https://www.kukinews.com/article/view/kuk202612240181?mtm_campaign=naver",
-     "t": "2026-12-24T22:32:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "KB금융그룹, 2027년 조직개편…AI·디지털 전환 및 포용금융 강화",
-     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2430960",
-     "t": "2026-12-24T22:02:00+09:00",
-     "by": "webeconomy.co.kr"
-    },
-    {
-     "title": "KB금융, '리딩 플랫폼' 도약·'One KB' 실현 조직개편 실시",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1439004",
-     "t": "2026-12-24T20:00:00+09:00",
-     "by": "daily.hankooki.com"
-    },
-    {
-     "title": "심평원, AX혁신본부 출범 등 조직개편·1급 인사",
-     "link": "https://www.medicaltimes.com/Main/News/InformView.html?ID=11838&ref=naverpc",
-     "t": "2026-12-24T19:20:00+09:00",
-     "by": "medicaltimes.com"
-    },
-    {
-     "title": "KB금융·KB국민은행·KB손해보험 '조직개편·임원인사'..미래전략 강화",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174332",
-     "t": "2026-12-24T18:56:00+09:00",
-     "by": "choicenews.co.kr"
     }
    ]
   }

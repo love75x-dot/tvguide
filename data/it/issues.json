@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:10:51.980860+09:00",
+ "updated": "2026-12-25T04:08:57.012616+09:00",
  "all": [
   {
    "name": "개인정보 유출",
@@ -39,8 +39,14 @@
   },
   {
    "name": "해킹",
-   "count": 40,
+   "count": 39,
    "items": [
+    {
+     "title": "\"AI 해킹, 선제 차단한다…증권업계, 해외 IP 봉쇄·2단계 인증 도입 등...",
+     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331299",
+     "t": "2026-12-25T04:00:00+09:00",
+     "by": "pointdaily.co.kr"
+    },
     {
      "title": "[단독 후속] 랜섬웨어 조직 건라 해킹 주장 커리어넷, 개인정보 유출 공...",
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210494",
@@ -64,19 +70,25 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3792820",
      "t": "2026-12-25T01:10:00+09:00",
      "by": "gukjenews.com"
-    },
-    {
-     "title": "서울대병원 결제 위탁업체 해킹 …환자번호·카드번호 일부 유출",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3792816",
-     "t": "2026-12-25T01:06:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 17,
+   "count": 18,
    "items": [
+    {
+     "title": "트럼프 \"대중 반도체 수출통제법 곧 서명…거부권 행사 안 할 것\"",
+     "link": "https://news.mtn.co.kr/article/2026122503434721538",
+     "t": "2026-12-25T03:44:00+09:00",
+     "by": "mtn.co.kr"
+    },
+    {
+     "title": "트럼프, 대중 반도체 수출통제법 서명키로…\"거부권 행사 안해\"(상보)",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451302",
+     "t": "2026-12-25T03:20:00+09:00",
+     "by": "einfomax.co.kr"
+    },
     {
      "title": "트럼프 \" 반도체 수출통제법안에 곧 서명할 것\"",
      "link": "https://www.newspim.com/news/view/20261225000007",
@@ -94,25 +106,19 @@
      "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98842",
      "t": "2026-12-24T21:16:00+09:00",
      "by": "thefairnews.co.kr"
-    },
-    {
-     "title": "최태원의 '선제적 인재 투자'…SK하이닉스, 서울대에 반도체 계약학과 ...",
-     "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80306",
-     "t": "2026-12-24T18:20:00+09:00",
-     "by": "hanyangeconomy.com"
-    },
-    {
-     "title": "미중, 무역휴전 6개월 연장…' 반도체 -희토류' 전면전시 붕괴 가능성도",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923356",
-     "t": "2026-12-24T18:01:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
   {
    "name": "SK하이닉스",
-   "count": 13,
+   "count": 14,
    "items": [
+    {
+     "title": "SK하이닉스, 660억 원 건물에 엔비디아·AMD 칩 돌려보는 AI 시험 데이터...",
+     "link": "https://www.wikitree.co.kr/articles/1186287",
+     "t": "2026-12-25T03:40:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "[뉴스이슈&비즈] SK하이닉스, 반도체만으론…AI·반도체펀드에 13.4조 베...",
      "link": "http://www.issuenbiz.com/news/articleView.html?idxno=83014",
@@ -135,12 +141,6 @@
      "title": "[주간 거래소 기관] 삼성전자·SK하이닉스 쓸어 담았다…2차전지주는 줄...",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517874",
      "t": "2026-12-24T18:48:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "[주간 거래소 외국인] 삼성전자·SK하이닉스 팔았다…LG씨엔에스·셀트...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517873",
-     "t": "2026-12-24T18:46:00+09:00",
      "by": "pinpointnews.co.kr"
     }
    ]

@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-25 03:10 (한국 시간)
+갱신: 2026-12-25 04:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **전기요금** (생활비·절약, 기사 154건) · 많이 다룬 방향: 절약, 주의
+- **전기요금** (생활비·절약, 기사 153건) · 많이 다룬 방향: 절약, 주의
 - **김장** (계절 살림, 기사 137건) · 많이 다룬 방향: 절약
-- **난방** (계절 살림, 기사 95건) · 많이 다룬 방향: 주의, 절약
+- **난방** (계절 살림, 기사 96건) · 많이 다룬 방향: 주의, 절약
 - **관리비** (생활비·절약, 기사 25건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의, 추천
 - **인테리어** (인테리어·가구, 기사 11건) · 많이 다룬 방향: 추천
@@ -33,6 +33,7 @@
 - 할인행사: 블프, 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- “겨울엔 마룻바닥 틈이 왜 보일까?”… 난방 철 습도 관리 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=429653
 - 구례군, 동절기 위기가구 집중 점검·지원 추진 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000096807
 - 포스코 포항제철소, 수리 현장에 난방 쉼터 마련·한파 대비 주요 설비... (segye.com) https://www.segye.com/newsView/20261224515599?OutUrl=naver
 - “커튼 주름 골이 비뚤어요”… 세로선을 고르게 맞추려면 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=429508
@@ -52,4 +53,3 @@
 - 춥다고 난방 기구 펑펑 사용? 겨울철 에도 기후행동 실천해요 (korea.kr) https://www.korea.kr/news/reporterView.do?newsId=148977006&call_from=naver_news
 - 농수산물도매시장법인, 이웃 김장 나눔에 3억5000만원 지원 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=334393
 - ㈜경농, 한파 대비 스마트팜 동파 예방 중요 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=334363
-- 김장 수요 살리기 나선 도매법인···3억5000만원 쾌척 (newsfarm.co.kr) http://www.newsfarm.co.kr/news/articleView.html?idxno=103406

@@ -1,12 +1,12 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-24 20:08 (한국 시간)
+갱신: 2026-12-24 21:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 48건) · 많이 다룬 방향: 에 좋은, 부작용
 - **혈당** (질환·증상, 기사 28건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
 - **폐암** (질환·증상, 기사 24건)
-- **다이어트** (운동·생활, 기사 17건) · 많이 다룬 방향: 부작용, 먹는 법
 - **유산균** (영양제, 기사 17건) · 많이 다룬 방향: 먹는 법
 - **혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 에 좋은
+- **다이어트** (운동·생활, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법
 - **염증** (질환·증상, 기사 12건) · 많이 다룬 방향: 효능, 부작용, 먹는 법
 - **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법, 부작용
@@ -14,10 +14,14 @@
 - **비염** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 효능
 - **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
-- **당뇨** (질환·증상, 기사 7건)
 - **유방암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
+- **프로바이오틱스** (영양제, 기사 7건)
 
 ## 최근 24시간 건강 소식
+- 임핀지 제한 병기 소세포폐암 급여기준 설정…플루빅토·다잘렉스는 미... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979178
+- 비타민C 매일 먹은 사람 뇌의 놀라운 변화... 혈중 농도 200배의 비밀 (insight.co.kr) https://www.insight.co.kr/news/587428
+- 초미세 먼지 많은 바깥과 향 피운 실내 중, 공기 더 나쁜 곳은? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401184.html
+- 발 감각 둔해진 노인, 그냥 넘기면 큰일… “사망 위험과 연관” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402726.html
 - 녹지 많고 생활 편리한 동네 살면 노년기 뇌 건강 에 도움 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633696
 - 폐동맥 좁아지는 원인 찾았다…기존 B형간염 치료제로 폐고혈압 개선 가... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633695
 - ‘성탄 한파’ 예고…한랭 질환 자 급증에 연말 술자리 주의보 (nongmin.com) https://www.nongmin.com/article/20261224500201
@@ -44,7 +48,3 @@
 - 연말 술자리, 우유 수분·영양 가치 주목 (ikpnews.net) http://www.ikpnews.net/news/articleView.html?idxno=72375
 - ‘11kg 감량’ 신봉선, 제철 ‘이 음식’ 앞에서 활짝⋯다이어트 중 먹... (kormedi.com) https://kormedi.com/?p=2930953
 - “단백질·식이섬유 한번에 충족” 양희경이 끓여 먹은 찌개, 뭐야? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401360.html
-- “동안 결정짓는 피부, 겨울철 관리가 핵심”… 성분 좋은 화장품 3가지 (kormedi.com) https://kormedi.com/?p=2931440
-- 건보공단, 비대면진료 지원 서비스 개시…대상자 확인·건강정보 제공 (akomnews.com) https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=69402
-- 군포시 산본보건지소, 심뇌혈관 예방 우수기관·AI 선도보건소 선정 (siminilbo.co.kr) https://siminilbo.co.kr/news/newsview.php?ncode=1160262284456625
-- 나주시, 공산면 화산마을서 건강·생활 서비스 한자리 제공 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=188238

@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-24T20:08:31.324227+09:00",
+ "updated": "2026-12-24T21:10:51.215857+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 27,
+   "count": 28,
    "items": [
+    {
+     "title": "서울대병원 환자 개인정보 유출 …카드 결제 위탁업체 뚫렸다",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261224205909Rs0",
+     "t": "2026-12-24T21:00:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "서울대병원 환자 개인정보 유출 …카드결제 위탁업체 해킹",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747830&ref=A",
+     "t": "2026-12-24T20:42:00+09:00",
+     "by": "kbs.co.kr"
+    },
     {
      "title": "은행연합회도 뚫렸다…대출모집인 5만9000여명 개인정보 유출",
      "link": "https://www.mt.co.kr/finance/2026/12/24/2026122418590063844",
@@ -22,25 +34,31 @@
      "link": "https://dealsite.co.kr/articles/175332",
      "t": "2026-12-24T17:58:00+09:00",
      "by": "dealsite.co.kr"
-    },
-    {
-     "title": "해킹 에 개인정보 유출 ‘속수무책’… 정부는 ‘수수방관’",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026122417531972021",
-     "t": "2026-12-24T17:54:00+09:00",
-     "by": "busan.com"
-    },
-    {
-     "title": "홈플러스, 사내 시스템 해킹 …임직원 8,800명 개인정보 유출",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005991573",
-     "t": "2026-12-24T17:54:00+09:00",
-     "by": "mbnmoney.mbn.co.kr"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 36,
+   "count": 37,
    "items": [
+    {
+     "title": "서울대병원, 결제 위탁업체 해킹 …환자번호·카드 정보 유출",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1439016",
+     "t": "2026-12-24T21:04:00+09:00",
+     "by": "daily.hankooki.com"
+    },
+    {
+     "title": "서울대병원 환자 개인정보 유출 …카드결제 위탁업체 해킹",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747830&ref=A",
+     "t": "2026-12-24T20:42:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "은행연합회도 해킹 …대출모집인 5만9천명 정보 유출",
+     "link": "https://www.khan.co.kr/article/202612242030005",
+     "t": "2026-12-24T20:30:00+09:00",
+     "by": "khan.co.kr"
+    },
     {
      "title": "한국신용카드결제 해킹 …신한카드 재발급 안내",
      "link": "http://www.4th.kr/news/articleView.html?idxno=2124933",
@@ -48,34 +66,16 @@
      "by": "4th.kr"
     },
     {
-     "title": "홈플러스 사내 시스템 해킹 …임직원 약 8800명 개인정보 유출",
-     "link": "https://www.ddaily.co.kr/page/view/2026122417210656856",
-     "t": "2026-12-24T18:58:00+09:00",
-     "by": "ddaily.co.kr"
-    },
-    {
-     "title": "은행聯도 해킹 … 대출모집인 5만9000명 정보 유출",
-     "link": "https://www.fnnews.com/news/202612241814515650",
-     "t": "2026-12-24T18:16:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "밤 6시 이후 웹 셧다운… AI 해킹 후폭풍 덮친 증권가",
-     "link": "https://www.fnnews.com/news/202612241813039298",
-     "t": "2026-12-24T18:14:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "은행연합회·홈플러스 등 해킹 사건 잇따라",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747593&ref=A",
-     "t": "2026-12-24T18:06:00+09:00",
-     "by": "kbs.co.kr"
+     "title": "한국신용카드결제 해킹 …카드 재발급 소동",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124933",
+     "t": "2026-12-24T20:02:00+09:00",
+     "by": "4th.kr"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 18,
+   "count": 17,
    "items": [
     {
      "title": "보안 위험관리체계 구축 총력전...업계 복잡해진 셈법",
@@ -114,6 +114,12 @@
    "count": 17,
    "items": [
     {
+     "title": "‘타래 언바운드’, 시연 4시간 대기에 기자단 최다 득표… 게임 오브 지...",
+     "link": "https://www.wikitree.co.kr/articles/1186254",
+     "t": "2026-12-24T21:08:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
      "title": "컴투스, 글로벌 게임 사업 재편 속도···장기 흥행작·외부 IP로 성장...",
      "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751622",
      "t": "2026-12-24T19:27:00+09:00",
@@ -136,12 +142,6 @@
      "link": "https://www.yna.co.kr/view/AKR20261224069800797?input=1195m",
      "t": "2026-12-24T17:30:00+09:00",
      "by": "yna.co.kr"
-    },
-    {
-     "title": "2026 韓 게임 산업 성장 공식은 \"수익화 강화·글로벌 시장 확장\"",
-     "link": "http://game.dailyesports.com/view.php?ud=20261224155334449621ad998911_26",
-     "t": "2026-12-24T17:23:00+09:00",
-     "by": "game.dailyesports.com"
     }
    ]
   },
@@ -183,7 +183,7 @@
   },
   {
    "name": "SK하이닉스",
-   "count": 13,
+   "count": 12,
    "items": [
     {
      "title": "[주간 거래소 기관] 삼성전자·SK하이닉스 쓸어 담았다…2차전지주는 줄...",

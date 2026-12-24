@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T20:08:31.324227+09:00",
+ "updated": "2026-12-24T21:10:51.215857+09:00",
  "car": [
   {
    "name": "자율주행",
-   "count": 41,
+   "count": 40,
    "items": [
     {
      "title": "현대차, 로봇· 자율주행 양대축으로 미래 승부수…CES서 사업화 시험대",
@@ -39,7 +39,7 @@
   },
   {
    "name": "현대차",
-   "count": 35,
+   "count": 34,
    "items": [
     {
      "title": "현대차, 로봇· 자율주행 양대축으로 미래 승부수…CES서 사업화 시험대",
@@ -74,45 +74,15 @@
    ]
   },
   {
-   "name": "SK하이닉스",
-   "count": 25,
-   "items": [
-    {
-     "title": "[주간 거래소 기관] 삼성전자·SK하이닉스 쓸어 담았다…2차전지주는 줄...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517874",
-     "t": "2026-12-24T18:48:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "[주간 거래소 외국인] 삼성전자·SK하이닉스 팔았다…LG씨엔에스·셀트...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517873",
-     "t": "2026-12-24T18:46:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…‘제2 키옥시아’ 키운다",
-     "link": "https://www.sedaily.com/article/20130920?ref=naver",
-     "t": "2026-12-24T17:47:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "SK하이닉스, AI·반도체 기업에 27조 출자…‘제2 키옥시아’ 키운다",
-     "link": "https://www.sedaily.com/article/20130920?ref=naver",
-     "t": "2026-12-24T17:47:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "현금 114조 쌓은 SK하이닉스… AI 생태계에 내년 13.4조 푼다",
-     "link": "https://www.kmib.co.kr/article/20261224501239",
-     "t": "2026-12-24T17:27:00+09:00",
-     "by": "kmib.co.kr"
-    }
-   ]
-  },
-  {
    "name": "반도체",
-   "count": 29,
+   "count": 30,
    "items": [
+    {
+     "title": "르네사스, 아톰과 휴머노이드 칩 공동 개발…자사 반도체 공장에 로봇 ...",
+     "link": "https://www.wikitree.co.kr/articles/1186256",
+     "t": "2026-12-24T21:10:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "최상엽 교수, 반도체 부가가치 576조 원… \"체감 경기는 달랐다\" ('이슈...",
      "link": "https://mhnse.com/news/articleView.html?idxno=1750134",
@@ -136,18 +106,12 @@
      "link": "https://www.sedaily.com/article/20130920?ref=naver",
      "t": "2026-12-24T17:47:00+09:00",
      "by": "sedaily.com"
-    },
-    {
-     "title": "[유미의 시선] 6000억 확보한 SK스퀘어, AI 반도체 소부장 사냥 본격화",
-     "link": "https://www.bloter.net/news/articleView.html?idxno=682407",
-     "t": "2026-12-24T17:18:00+09:00",
-     "by": "bloter.net"
     }
    ]
   },
   {
    "name": "렉스턴 PHEV",
-   "count": 13,
+   "count": 12,
    "items": [
     {
      "title": "[카수다] '렉스턴 PHEV' 내수 목표 5만대…자신감과 현실 사이",
@@ -168,23 +132,29 @@
      "by": "greened.kr"
     },
     {
-     "title": "KGM '렉스턴 PHEV' 공개…\"다정한 패밀리 SUV\" [현장]",
-     "link": "https://www.ngetnews.com/news/articleView.html?idxno=557388",
-     "t": "2026-12-24T10:10:00+09:00",
-     "by": "ngetnews.com"
-    },
-    {
      "title": "[비즈+]KGM, 첫 플러그인 하이브리드 '렉스턴 PHEV' 공개…4390만원부터",
      "link": "https://www.businessplus.kr/news/articleView.html?idxno=122008",
      "t": "2026-12-23T23:44:00+09:00",
      "by": "businessplus.kr"
+    },
+    {
+     "title": "KGM, '렉스턴 PHEV' 첫 공개…연간 8만대 도전 승부수",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9980",
+     "t": "2026-12-23T20:15:00+09:00",
+     "by": "moneystorm.kr"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 22,
+   "count": 23,
    "items": [
+    {
+     "title": "[기고]전기차의 탄생 200년, 이제 대한민국 e-Mobility의 미래를 열자",
+     "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=206533",
+     "t": "2026-12-24T20:10:00+09:00",
+     "by": "energydaily.co.kr"
+    },
     {
      "title": "정비업체 3만여곳 중 ' 전기차 정비 가능' 8.3%⋯황운하 \"맡길 정비소 찾...",
      "link": "https://www.goodkyung.com/news/articleView.html?idxno=294854",
@@ -208,12 +178,42 @@
      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065602584649941",
      "t": "2026-12-24T17:48:00+09:00",
      "by": "megaeconomy.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "로보택시",
+   "count": 16,
+   "items": [
+    {
+     "title": "“타이어 없어도 그냥 달린다” 불꽃 튀기며 질주하는 테슬라 로보택시",
+     "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065598369751753",
+     "t": "2026-12-24T16:40:00+09:00",
+     "by": "thedrive.co.kr"
     },
     {
-     "title": "시흥도시공사, 공영주차장 전기차 충전구역에 AI 화재 감지 시스템 도입",
-     "link": "https://siminilbo.co.kr/news/newsview.php?ncode=1160265416357043",
-     "t": "2026-12-24T17:44:00+09:00",
-     "by": "siminilbo.co.kr"
+     "title": "[NQ기자의 쓴소리] 8240억 쏘아올린 로보택시…9180만㎞ 달린 테슬라 FSD...",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307748",
+     "t": "2026-12-24T15:58:00+09:00",
+     "by": "newsquest.co.kr"
+    },
+    {
+     "title": "[특징주] 현대오토에버, 아틀라스·로보택시 영상으로 기대…8%대 상승",
+     "link": "https://www.ajunews.com/view/20261224140537164",
+     "t": "2026-12-24T14:12:00+09:00",
+     "by": "ajunews.com"
+    },
+    {
+     "title": "고점 대비 60% 빠진 현대차, 로봇·로보택시로 반등할까…CES 2027이 분수...",
+     "link": "https://www.kdpress.co.kr/news/articleView.html?idxno=210507",
+     "t": "2026-12-24T13:30:00+09:00",
+     "by": "kdpress.co.kr"
+    },
+    {
+     "title": "테슬라 3000대 vs 웨이모 7000대…로보택시 격차 뚜렷",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725247",
+     "t": "2026-12-24T13:06:00+09:00",
+     "by": "digitaltoday.co.kr"
     }
    ]
   }
@@ -221,8 +221,14 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 22,
+   "count": 20,
    "items": [
+    {
+     "title": "배달 오토바이 막더니 “배달로봇도 절대 안 돼”…청담르엘 배달기사...",
+     "link": "https://www.sedaily.com/article/20130980?ref=naver",
+     "t": "2026-12-24T20:42:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "전주 한 도로서 승용차와 오토바이 충돌, 1명 부상",
      "link": "https://www.domin.co.kr/news/articleView.html?idxno=1579880",
@@ -246,19 +252,19 @@
      "link": "https://www.newsis.com/view/NISX20261224_0003923489",
      "t": "2026-12-24T16:33:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "사천서 오토바이 ·승용차 충돌…20대 운전자 심정지",
-     "link": "https://www.idomin.com/news/articleView.html?idxno=2023044",
-     "t": "2026-12-24T13:20:00+09:00",
-     "by": "idomin.com"
     }
    ]
   },
   {
    "name": "배달로봇",
-   "count": 4,
+   "count": 5,
    "items": [
+    {
+     "title": "배달 오토바이 막더니 “배달로봇도 절대 안 돼”…청담르엘 배달기사...",
+     "link": "https://www.sedaily.com/article/20130980?ref=naver",
+     "t": "2026-12-24T20:42:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "'라이더 갑질 논란' 청담아파트, 배달로봇 도입도 부결…갈등 장기화",
      "link": "https://www.ajunews.com/view/20261223210328949",

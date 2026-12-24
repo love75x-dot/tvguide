@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-24 21:10 (한국 시간)
+갱신: 2026-12-24 22:09 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **전기요금** (생활비·절약, 기사 156건) · 많이 다룬 방향: 절약, 주의
+- **전기요금** (생활비·절약, 기사 155건) · 많이 다룬 방향: 절약, 주의
 - **김장** (계절 살림, 기사 142건) · 많이 다룬 방향: 절약
 - **난방** (계절 살림, 기사 95건) · 많이 다룬 방향: 주의, 절약
 - **관리비** (생활비·절약, 기사 25건) · 많이 다룬 방향: 절약
@@ -33,6 +33,8 @@
 - 할인행사: 블프, 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- [위키 꿀팁 ] '변기솔' 받침을 뒤집어 말려 보세요…고인 물 냄새가 끊깁... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186263
+- DN솔루션즈, 16년째 김장 나눔…취약계층 300가구에 온기 전했다 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054586
 - '한혜진 형부' 김강우, 배추 150포기 김장 하는 1등 사윗감…장모도 극찬... (tenasia.co.kr) https://www.tenasia.co.kr/article/2026122403824
 - 부산 홈플러스 단전 위기에 입점 업주들 대책 호소 (knn.co.kr) https://news.knn.co.kr/news/article/196278
 - [뷰티 꿀팁 ] '고무장갑'을 적셔 니트를 쓸어보세요…보풀 되기 전 먼지가... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186251
@@ -51,5 +53,3 @@
 - 포스코 포항제철소, 한파 대비 수리 현장에 난방 쉼터 설치…주요 설비... (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261224500472
 - 창녕군, 내년 7월부터 상하수도 요금 단계 인상 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261224500429
 - 창틀에 두루마리 휴지를 가져갔더니… 겨울이 행복해졌습니다 [위키 꿀팁 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185495
-- 도시가스사 JB, 에너지 취약계층에 '따뜻한 보금자리' 선물 (e2news.com) http://www.e2news.com/news/articleView.html?idxno=337513
-- 전북자치도, 군산 나포면서 전력 자립형 마을 구축…104가구 수익 기대 (newsmaker.or.kr) http://www.newsmaker.or.kr/news/articleView.html?idxno=188270

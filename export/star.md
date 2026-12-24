@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-24 21:10 (한국 시간)
+갱신: 2026-12-24 22:09 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '최초 공개' 심형탁♥사야 "쌍둥이 임신"···하루 동생 생겼다('슈돌... (기사 6건) https://news.nate.com/view/20261223n36347
 - [포토] 오나라 '어딘가 달라진 외모' (기사 8건) https://news.nate.com/view/20261223n33084
@@ -9,47 +9,47 @@
 - 유재석이 무서운 이유…아침엔 시상식·오후엔 지예은 결혼식, 그 와중에 ... (기사 11건) https://news.nate.com/view/20261223n01865
 - "뭔 개소리야" 장항선, 하루 8천만원 매출 식당 코로나 폐업…"건강악화 거... (기사 5건) https://news.nate.com/view/20261223n36806
 - "너무 무서웠다…" 수지, '미쓰에이' 데뷔 겁났구나 (기사 5건) https://news.nate.com/view/20261223n37973
+- "발연기 지적받던 설현 맞아?" 송혜교와 호흡 맞추더니 확 달라졌다…... (기사 2건) https://news.nate.com/view/20261224n01515
 - "에일리, 돈 관리 못 해·게임 현질"…이혼 후 재조명된 최시훈의 경제... (기사 7건) https://news.nate.com/view/20261224n03082
 - "옆집 '핑계고'는 잘하던데…" 눈총받는 방송3사 시상식, 올해라고 다를까... (기사 1건) https://news.nate.com/view/20261224n03072
 - 타이거JK♥윤미래, 크리스마스 이브에 전한 기쁜 소식…"새롭게 탄생" 새 ... (기사 2건) https://news.nate.com/view/20261224n03968
-- 신세경, 10개월 만에 근황 공개…"정신없이 촬영하다 보니" (기사 3건) https://news.nate.com/view/20261224n04544
 - '막영애' 김현숙, 조희대 대법원장 탄핵소추 반발 대학생 공개 응원…"... (기사 1건) https://news.nate.com/view/20261224n04286
 - '강원래♥' 김송, 9시간 거상 수술 후 얼굴 공개…붕대도 없이 "생존신... (기사 1건) https://news.nate.com/view/20261224n08784
-- 건강 이상설까지 돌았던 문근영, "다이어트 중"이라더니…몰라보게 반쪽 된... (기사 1건) https://news.nate.com/view/20261224n08181
 - 문근영, 얼굴 이렇게 그대로라니…세월 비껴간 동안 미모 [★해시태그] (기사 2건) https://news.nate.com/view/20261224n04495
 - [속보] '나솔' 32기 옥순♥광수, 오늘(24일) 재혼…"또 실패할 순 없기... (기사 2건) https://news.nate.com/view/20261224n11695
 - '나솔' 25기 영숙, 동갑내기 승무원과 내년 결혼한다…"4개월 만에 식장 잡... (기사 1건) https://news.nate.com/view/20261224n10073
 - GD도 놀라겠네…빅뱅 대성, 소속사와 '2억 원' 통 큰 기부→팬들에게 받은... (기사 2건) https://news.nate.com/view/20261224n11520
 - 김수현 소속사, 홈플러스 상대 10억 모델료 청구 소송…법정 공방 (기사 3건) https://news.nate.com/view/20261224n14952
+- '세븐♥' 이다해, 출산 3주 만에 딸에 사과…"숫자 관념 없는 엄마 ... (기사 1건) https://news.nate.com/view/20261224n18197
 
 ## 최근 연예 기사
+- 가비, 로브와 커플사진 공개…결혼·임신 발표 뒤 달달한 일상 (스페셜타임스) https://news.google.com/rss/articles/CBMickFVX3lxTE9oak52TzJadTdZdHY2Nnp2cW1vUFlhSUotMEVSVWFVOEtkNU91UDFQelBSalA2ZFFxMjVxbFBSdGFZb0ZqNXZIdmhxTFhQVnV6cUpmX0tBRzRfYWV1cWVuak5yOUFOVWVaTFF5cFlrUFhaUQ?oc=5
+- 가비, ♥로브와 럽스타…임신·결혼 발표 후 "뜨거운 응원 감사" (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE04YkpHRjlDOGhkSnpqZE1SdnpmY1oyNERpOWNRX25zckE4VXZKa3ZSeXNkNjNKRkYzbU5JeVUxQzRPdDJlWVU3QUJXUktGSVRZVXRZR3BPRXBzNVVWWVE4TA?oc=5
+- '혼전임신·결혼 발표' 가비 심경…"가족에 안좋은 말 아껴달라" (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFB1ajVvYzl3Y2h5TW9VcXkzNW9HdHRKdUJYT0FfaFVNMl9lSDdPb1B3cGM4RkpQSUlCOHZ2MF9Ic3NGVWl4Q0IwSG9UaEpCODltNE51WVZXVncxT1RJSEtuT3oxRHJFWi1BdWNHZUxOcDcwRW_SAXhBVV95cUxOSGRfdUlKeWpORTUzbFFOaW1hWlRTQTB5WklOenFpZzRZODJoMjVaT01vUlBtWGFsR0Rwa2dQR3ZJSzBETDdEMTJZRmJLVWp3cVVNY0pDVmRqbUtqSHZhTGY0bWJWNXVibm1ybFhKTmhqRkdNc1Q4NTA?oc=5
+- ‘100일의 거짓말’, 美 타임 선정 올해 최고의 K드라마 (글로벌이코노믹) https://news.google.com/rss/articles/CBMijAFBVV95cUxNYUFmY2hINm9EQkR4bzFUc01UeFFrMEw1ZXZTOVpSVzRzWDBQM2Z6VVlSbDJNLThKX1l2NVhNSDZNLW1GbldNUE84dVpWQnJHNWRrb3FyeDBfR1ZWMTRYM3RXTmFvdU9BUEZhREtMeHR0akdMNlkxVVdkeXAtVFNwY1ZXUC0zQ3UwWGo4Wg?oc=5
+- '꼬꼬무' 크리스마스 특집 '바보 의사' 장기려 박사 인생 조명 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE1wbjJ3ZUpYRDNBVHVaMDhfenI3TVM5UHR6OGhZNVZWVkwzam1WRFlqSFcyZ1dyMWlEb0k1b2JxbVRPbng5VTBJbFUtaGc0dkN6Y2VDd3FiOUtYdllFbmp3R0FpT1Fnd1VvR2diN2JB?oc=5
+- “대한독립만세”에 세계가 울었다…‘100일의 거짓말’, 美 타임 올해의 K-드라마 1위 (헤럴드경제) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xWGRPNFVlRGVIUTc3YU42bnNKRTlmRGpHVG81di1DTFQzWm9fSjlvSGJWVzRmcC00WHA3dGFyd081X3ZBbnc4dmJhMVJGeWFCajIxbzZR?oc=5
+- [움짤] 아이브 장원영, 좌중압도 복근+잘록 허리라인 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE44UHk2M21KemJ5QVQtbm1RUXprdHFjamhucW15QzdNbGZNZ3J2bncySmlQUHJmY213QWp6VlhfcG8tS2lwVTUwTFVITU04MUNhVU9DR0o0YUsxV1ljUUozaWZoNnpCSTdkaVJRMDNYVFBHa3Rk?oc=5
+- 피아니스트 윤한, 서래마을 대저택 '비밀의 방' 정체는? (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFBtdDRjejUwNXVZWGdkVlUyYkFjd3E1Q2NrNEVkTmFQajJ0R2t5akVBZlhTdVZXakJOYlZnMklTM21Damdab0pXSzIyVmdwNHY1TVJvcU5CQUdXQXN4VFpsZEctY1AwaWQxLWU2MGhn?oc=5
+- 로빈♥김서연, 10년 열애 결혼 후 득남.."드디어 세 식구 됐다"[핫피플] (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nU29LbXliaDJrYV9CVDZvSlNJXzY2eElGczdtOWdjd3V1TWc5VlRQWlRqYTZtV2g4ZFVZRDNiMTBERUZCMU1uWjhoak52VE5sejVEeg?oc=5
+- 가비, 결혼+임신 발표에 난리 난 '예비남편 ♥로브'..MV서도 '핫'한 호흡[Oh!쎈 이슈] (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxQU2tRTFNTUlNlMFk1ZDlUb3llZGVmQnNlNXg0Rld3Z3RNcEtwcUEtNXJkUUtwUFYxOFFmME1JN0FkUG1LY3g0cGFtajZtd2NNVWJpVlZCaVJiRTN4MnFTWHBTbFg0WWxUbHdabFpsUHdGYlFwRUNINTZOaTk0LWtTYmpseEpyblAwUHhCRXNxY0Y3c2PSAacBQVVfeXFMT2JFa3BlSl96dDNUanJFUzgxRWEtajJ3OWJwbXp5UmdCNTFlWG03c25MeTFDN3RpbnNfd2p1dllrb2s3TXVGcGFJVTQ0Vi1wRTFqOUs0amJleEFkWTViZHotUlJYUlZwN3gxX0U1cE5YTDcxUjdDRG1sbWllRjZuOXpPaHRCbVFkMUtkeVdFZlZLNEpQMmI3cGN0UlpCb01jM21hRUF0bDA?oc=5
+- [움짤] 아이브 안유진, 맑눈 댕댕 블랙스완 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBXRjV1dDJfRDAyTWQ4dU41SGdIVDNhbE1fV2RTQTJzUzN0NEpPc3BhbFduQzRETHVRSEtvX1ZlSmlZWTE3MXF6ZzVQeXg5U0lHdk92Ym5TU0ZGR1FKT3pJOTI4N1k4d3QtYlpsNkpUM3ZxZ1Vk?oc=5
+- '기획사 대표' 장윤정, 설립 1년째 영입 연예인 없다…"너무 부담스러워서" (장공장) (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE41S01pejlsMzZhb0dSYkRDZnJMSE5tdllQVXlTQ29nM2ZqNEstVTB1Q1hCdm5rQ0Jfc0ZTTWNsQ2J0djJkVk51bF9TMjdHZ0FsOEdOdg?oc=5
 - 가비 로브 결혼 임신 발표 (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTFBSUElEaS11S2pmQ2k1UDYtUVhZWjB1Q1pibmJDUmdTODlSSGowN2VOeTlNTlpJVHI5ZU40elFweFpVb05peGJTSVIyMGRXaXdfY2ZWckczd2ZZNEJOWmJ0Qk4zSU1wNlVGV09lX2lQUQ?oc=5
+- 포항·영덕 바다 담은 기대작 ‘골드디거’, 방영 전부터 관심 (경북매일) https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aLVdYTHdLeV9jUjR0dWV4VHpEZjVjNlFrUjQySmljdi1hczBFWlB2VHRuaEo0XzlnUVgzbjU3ZHUxTTd4ZkN3bHU2bUF1NUYwbmVFdU1MMjhYQQ?oc=5
 - `10년 열애` 김서연♥로빈, 결혼 1년 7개월만 득남…"세 식구 됐다" (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmbzJDeTFXd2ZXMnU3cHZWRjZLeDVpVENQY0lRTlJGTmlCZllYa3JDTmUzSEtuVTBaR1FueDBXXy1reHphSmt4Q0FzV2ZFYXI5MDBxVlp2TTl0Wk5aNFI1NmlwLUVrdw?oc=5
 - '결혼+임신 발표' 가비의 3살 연하 예비신랑 로브는 누구? (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE10MzYzSFRmQjY5MDNXU2FLRFdCWjBUYWxfSmdrZzdnZHNOR1MtLU1YdVRZTlh6WlZHNEhmWUhwMG5wZktGV29kWGJrdHJqZ2c?oc=5
 - '결혼' 가비, ♥로브와 열애 흔적 곳곳에 있었네…1년 전 뮤비까지 '성지순례' [엑's 이슈] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XQl9OUEhzbHZtblBxdm5BZTFNdlk3NzlIOEM5QmN5eWFqSzk1T0RWaC1QVXdwVnFrRkhMNVNCX0g5YzM4Z1BibGh1MjZiNUI1SVloMg?oc=5
 - '엄마가 미쳤어요' 남성진, 강경헌 수상한 행적 포착…뒷조사 지시 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrYTBXUFRTVXNzLVp3OU1TeTlLNnREdjE5VWRSaHU0NE5HYUk0SGwxQm9qZzRudzRkN0F5NnY1YkZlNUR4UHRYUGVCQkxIMzlGbjRXMHk4Y21HdVU1cXdOcld1SEV0Zw?oc=5
 - "김종완은 예술하는데 나는 예능 나가"… 타블로, 20년 지기 앞에서 폭로한 눈물의 과거 [MHN:픽] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE00dGI4c3RaS0VkVEpZNFpLNF9hNTR4SzJEYzVkbUVaenpNaTZKLWRhWUJEVHlfQkxHd0sxWTd4TmVSYnJ5dWpBRFpLb0llQXlMWllyX2RBdGxGckFoTEhQNnh0dw?oc=5
-- 배우 곽현준, 갑자기 무속인 된 이유 뭘까? (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE8zbTdsZmUyZk9VdmFXRkRKOENMLW5VdVU3NGhJTUlpRU5JdUxZVEV6Uy1qQ3phNW1aUTU3anA0SmxrZThWQVpLVnVHaDM3cG9RTktWX1g2TDFWQ3cxQjFFYm45aDd4SWNIWEs1bnhR?oc=5
 - '예비 아빠' 허경환. 벌써 분윳값 아낀다..명품숍 앞 '구경' 만 (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxQQW5nYnh6UG80cTFTSVdvODhoX3hhYkdtQ0U4ZkNHZ251TEhwUktwdGRTUV9uX1htN3QxTkJaLVhzVHFBZjc0N0wxN2VpRi1LSFY1M0JRX2x4TFlJTDZ4YkxhZUp4QkxGOGlRNC1xX0Q1QzVvTzhTbFFHMnNfR2lubG9LVjhWMHg3V0ZZZUV6VQ?oc=5
-- '결혼 발표 전' 티 팍팍 냈네..허경환 "혼자 오지 않는다, 함께 온다" (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNU2lZc3o2b0U3eERRcXJhdURFbzFwVmxhN1paa3pVaFFVeDEwZ3NCVEloQ3VEbWF4VFRkUjBoamc1ZjIxMlVoY3lXT2xsZ0I5Y2NDOQ?oc=5
+- '결혼 발표 전' 티 팍팍 냈네..허경환 "혼자 오지 않는다, 함께 온다" (Chosunbiz) https://news.google.com/rss/articles/CBMipwFBVV95cUxORHNtZ3N1SlJsSEZTb0lGYnRQYXlvSEdmTXBvZkJJc2hRVnJUN2h2dGJiMC1XYkpES2w5YzA0cGFVakhzYjZJXzM2TnhKRkJsM3FoUm9fNXpEVWNXdTZrbXFpOS1PMmNUMDhNNkxXOWpDdEt4ZDZFTVNBOEpYUjc1enpBcVpLU0hmNkVkTnp3dXZZeWk1aF9rOFpQYzdrUE1YTXB6X1U4WdIBpwFBVV95cUxORHNtZ3N1SlJsSEZTb0lGYnRQYXlvSEdmTXBvZkJJc2hRVnJUN2h2dGJiMC1XYkpES2w5YzA0cGFVakhzYjZJXzM2TnhKRkJsM3FoUm9fNXpEVWNXdTZrbXFpOS1PMmNUMDhNNkxXOWpDdEt4ZDZFTVNBOEpYUjc1enpBcVpLU0hmNkVkTnp3dXZZeWk1aF9rOFpQYzdrUE1YTXB6X1U4WQ?oc=5
 - 가비 로브와 결혼 임신 발표 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE16NmlMZHVKY0VFWVdCSXRTMzlfcVNQdGl5RHRKSzdWcG9tcXVlTmtnZTlvQXZmNXlSai1fNlRrWDNpTXVhU0JMd2pHZTA4aG0xZ0pjOHBkdkgyaGVnbXBZZzBrMzdtUHVuU1BxUFJ2TFZkdw?oc=5
 - 가비, 결혼·임신 동시 발표…예비 신랑은 3세 연하 싱어송라이터 로브 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQS3NrUmVNZ2NnVVFBVkxPWmJPTWVjajl3V0gxN1hpcmlSTk1ia0c5aTFKUE85UlMwSzRzLW4zNllLQ3FCT0lUdWsyWk5QOGlzc2hrX1NEdEVfXzg?oc=5
-- 댄서 가비, 3세 연하 가수 로브와 결혼·임신 발표…내년 5월 출산 (미주중앙일보) https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPZ1Q4bS1HbnV6LXQ3VTduWEd0UWhLUm1YUWFaWk1xazJsTDZrZHFJRjhCd0JoTkZBcmowTXlYc2JhQklJajZiUDdUWVVlOWtaem9qaWtiVlFmQ0Z4RGZZUHFR?oc=5
+- “내년 5월 출산” 댄서 가비, 결혼·임신 발표…예비신랑은 누구 (중앙일보) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ydVN4Qm1oZkxoMHM1aDZEWWotQ1U2TF9lTEJVX1VxYkVJMWRjTnpqYUJ0MFJTbTdYZEtIenRKendzWUhtdHRYTHBRd0RBSExIUFpLb1dn?oc=5
 - 윤경호 전성기는 지금…본업도 예능도 다 터진 2026년 [1인N역] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FM3JKMDhURlZ4UFFjNHo3OHowUEpoXzJsa0diYVEyYllsQTNJcGZzd1EyUTJsY2dHSnlycV96N0RUdEZkWVF0dlkyNWdMbDItc1lZRg?oc=5
 - 입헌군주제·타임슬립·로판…올해 ‘말도 안 되는 이야기’ 인기 비결 있었네 (한겨레) https://news.google.com/rss/articles/CBMickFVX3lxTE05X2JLcDZNMTgxMk5aZndhMlJrbllKQVQwSUYzdVFEX3N3UlZsa3VjMVNNQVBXY3Zqb2x6SEJVY3RRNFhaUk1VMG45eWlaVXpKcHMzdmlOOHNCQTdqSVVrMlN1al85OTk0SlZzYTVQNXhxdw?oc=5
 - “놀랍게도 아이가 찾아왔다”… 댄서 가비, 3살 연하 로브와 결혼 발표 (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTE5qWWpmVGZwa1BHNVg2VFlSQjRDcElvS2ZxeTdfbGtEQ084RWlnbXRNWnc2WEZwTkU0T21KTHVEVUgwb3piZnJwbXpCQ1VPQlJ1eHVsekNvU1BheHZVSnFreW93T3VSTHRVLTFj?oc=5
 - 가비, 결혼+임신 발표…예비 남편 누구? [투데이픽] (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFA0cWdWVWtXaWtHQ25xU3N3bHl3UGN2U0J1aUVFb3FVd3Y3UkhFUFBFT3owNERBSVJDT3kydGxpcDliZjRrMmhPRHI4X1NlVTFRZnV0X2dHWUFtVlhEWUFJaUNUeEs1ZlB4eG9idFh4UU5ueEp1?oc=5
 - 허경환 이어 가비도 '결혼·임신' 동시 발표…연예계 '겹경사'[이슈S] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE9laTEwY0xNN0FqZG1rQmVHMng4QTBRMElObHMzb005Y2UwRWQ1ODNmd01YTWlKakRBTGNHRHdHVXZvUU4xT1E0ckpCVUtfMjQtMTlfdWtQcGN0UGxvWTEtSHF6bjZjWHBMMXpEV0hZMzc?oc=5
 - 피처 | [2027 라인업] 더뮤지컬의 2027년 뮤지컬·연극 리스트 (더뮤지컬) https://news.google.com/rss/articles/CBMiY0FVX3lxTE8xcXdYX3FaR3VPOGhUUFRuRUFpOXYxLWpBazJONzJIY2VXY2tEMThjcFFnMk5nYklHOTFreXZ4Um9DeGpBYUtyVk5MNng1blJHR2xiLWQ5ZlB4VnU4ZGc2OVdyZw?oc=5
-- 가비 로브 결혼 임신 발표, 세살 차 예비부부…“그 어느 때보다 행복” (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE91akdUZWNkUzJIR1p1bF9YMTFkd1ZCSlY2Rl9Kd1pEb2xpTE56cFdNZXVoZWZ2a3BBS2F2N2tvRk9fZC1UVkVrWXB6VQ?oc=5
-- 은하·신비·엄지, '비비지' 팀명으로 활동 이어간다 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmZHI2eWR3emFqYTlmNG5Bb2gweEVlS3J0SkhybVhZYlllY0VzeEFtMF8temx2Rk93a2Rhbjc5Ykl3YXZyWDYzVHFfZzNwQTNGZmc1NTRCb3ZabXhNaFVJdVMyZEtzZw?oc=5
-- ‘미스터 션샤인’ 도미 고우림, ‘너의 그라운드’서 당돌한 고교 야구선수로 변신 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE8ySVNkVndTSE1oS1NZcjlidjdQTkxueDVYTHNseDR5ZW1ZWXlJcDdmb2QxN3pkbjhmdkhQdlFGWmZZeTdKYXhIQm9RUnhSZ3h1eHdlVklB?oc=5
-- '로브♥' 가비, 혼전임신·결혼 발표에 심경 고백 "안 좋은 말은 아껴주시길" [전문] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1pT2tKbE9JUHJUMTAwS1NkOWpOU1BDaGdRUkxGMEtxcmJ6dkNRVWk5cmxyNi14TFNPaXpfVi1rbFlOd3pqZjkzY0ZNUTNjd3ZCN3hmOTZrZDl4alhYcWg2MTVNSi03bTdFcjlpcXBkT2lpM0E?oc=5
-- 댄서 가비, 3세 연하 가수 로브와 결혼...임신 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yVGRDNmdjdmFRNlA5d2VBc2xyb0NpSTZ0dWxzS0pzUzRZSm10S2F2dUJrbDBaemJ4NWN3Q1VsbTlCT2VvSVRNZlVHVEFmOGNVT2RxYjFDZkVyMngzQ2ozV19FQmdzZw?oc=5
-- 댄서 가비, 결혼·임신 깜짝 발표…"그 어느 때보다 행복해" (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsdkZpa0F5QmVSaWhtdEFLWl9YRFpJMGktanlqY3pCanNNTE1RMG02ajUzU2t4a2xjZ216QUdsVWEybW5DbHRyMGNraGZONk9sbWFWeUo0MnZaV05q0gFXQVVfeXFMTjdsM2tHczNJaTIySTYxOHdZa3hzWkpXVTBsTVdYbXluVHpDSXhvM2Q5dGJkdE1jSHI2V1hMOGVCVTBKUTlHcUFld2NIcS1mU05mY0dtSFlB?oc=5
-- 댄서 가비, 임신과 결혼 발표…“예비신랑과 2년 만나” [자막뉴스] (채널A) https://news.google.com/rss/articles/CBMiXkFVX3lxTE50emN4Z3I4VHR1ZDRMbkVVTzljTTJ4VGJFTEo5N2FCNEdNVDZ0ZnJsZGtUSnlnV0MwMU1GR19acWtOMS1HWm04aVFGMjlrYnZWMnhURjFfQ1hzZ0RYemfSAWNBVV95cUxOdk40eVVFbDIza2g0Ym5XaW8yZzVCaTkzS1ZrUXlpUEVNazM4dXdBbDROWlpGVktqekowdzNUdHRQeXpTSG8xQ1BXR1M2UEFrS1RBTDJMekx4elZFYlNvNXNvSFU?oc=5
-- 스튜디오슬램, 2027년 대형 예능 라인업 잇따라 선보인다! (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BWTNkalBGV0JrY25Qd0wxZWxldVhmdHlZeFVmdXRHRDlQbnRXa01JVjNmWXd3MUlUVzB0SWxfZjV5STAwWmZxYUd4eEpoSW9QTTB2Wg?oc=5
-- “마초 안 만나” 혼전임신 가비, 이상형 밝힐 때도 열애…예비아빠는 ‘3세 연하’ 로브 (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rRE83UGFLX3lBZ0hjQkFkZmduX1Q5MzRpN1hrYXl4SmVsZEl1VlllYmZxT2tQcl9fQm93bGN6ZDE4NS1XRTh2RGdCTHZSSjdpLUxzeW4zc3c?oc=5
-- 더우바오 워크, 단편드라마·마케팅 작업대 확장 (토큰포스트) https://news.google.com/rss/articles/CBMiUEFVX3lxTE54LWZzaGc1RlAxWEQ2dTg1RWlZaXhfT2hTSm15VU9PcjlIMjZoT25WLVo0ckdUTWV5eGcyQ0wzdEk5TEl1YllOZHQwN3llNFly0gFWQVVfeXFMTXJ3dUdDRnotQW9RTWhaajl5YWxOOTh1cWhmLUxsVlFRcDZQeVUzZDZlaG9wMGFZd21ZcnNzVnlnS1FzTTJJS3pka1pLUTVlenNSLXpPYXc?oc=5
-- '결혼·임신 동시발표' 가비, ♥예비신랑=3살 연하 장태인 "내 인생 최고의 남자"[종합] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE9TenJxcC01dHU2ZEd5MUJGcTBIMjRBbjY0LWpGT1dSS3d2U3dpeXdmdWJqRzhvQjBsYnFUekIzR21Kc1hXV3BfaVJ5XzBjdHJoZ3l0Zy16UXRjMEp3dFJ5YUxGdEIzRTNxVHkwUjRQemE?oc=5
-- [전문] 가비, 혼전임신·결혼 발표 후 간곡한 부탁…"♥예비 남편·아이에게 안 좋은 말 아껴주시길" (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aZXpfR1RMM1VhYUM5QnJ6U2Z4TkNlZXZDUk5la3dlTmM5UFpyRTExTWpWRktxNFM0MjR1d21adjNBVDk3a01RR1J1bHZMTFhfZ3FLVQ?oc=5

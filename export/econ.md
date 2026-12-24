@@ -1,45 +1,44 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-24 21:10 (한국 시간)
+갱신: 2026-12-24 22:09 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 26곳)
+1. **도로·교통·철도 호재** (언론사 25곳)
+   - 강진까지 뚫린 고속도로 ..완도 연결은 언제? https://mpmbc.co.kr/NewsArticle/1551885
+   - 강릉시, 해맞이 기간 '정동삼거리~정동교' 180m 구간 임시 개통 http://www.enewstoday.co.kr/news/articleView.html?idxno=2508454
+   - 광주∼강진 고속도로 개통 ...'사통팔달' 광주·전남 기대 https://www.ytn.co.kr/_ln/0115_202612242118011093
+2. **부동산 호재** (언론사 12곳)
+   - “새 아파트 못 들어가요”…분담금·갈등에 ‘ 재개발 취소’ https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747888&ref=A
+   - 개포현대2차 재건축 , 조합 사무실 외벽 광고물 논란…설계자 선정 갈등... http://www.babytimes.co.kr/news/articleView.html?idxno=75185
    - '우주센터·고속도로' 잇단 호재..."조기 착공 에 역점" https://ysmbc.co.kr/NewsArticle/1551929
-   - 강진~광주 고속도로 주요 나들목 간 통행료 1,100~1,400원 https://ysmbc.co.kr/NewsArticle/1551930
-   - 부산교통공사, 부산·양산 잇는 양산선 31일 개통 https://www.getnews.co.kr/news/articleView.html?idxno=891962
-2. **부동산 호재** (언론사 15곳)
-   - '우주센터·고속도로' 잇단 호재..."조기 착공 에 역점" https://ysmbc.co.kr/NewsArticle/1551929
-   - 대구 공공기관 유치전 '후끈'…경북도청 신도시 는 '빈손' https://www.news1.kr/local/daegu-gyeongbuk/6398550
-   - 오지연 하남시의원 “5성급 호텔 넘어 원도심까지, 용적률 완화 길 열렸... https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/24/20261224500323?wlog_tag3=naver
-3. **정책브리핑** (언론사 2곳)
+3. **정책브리핑** (언론사 1곳)
    - 중소기업 취업 청년, 5년 간 소득세 90% 감면…연 200만 원 한도 https://www.korea.kr/news/policyNewsView.do?newsId=148978646&call_from=naver_news
-   - 외교부, 2026년도 하반기 여행경보 정기 조정 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795060&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 27곳)
+4. **월급·생활 속 경제** (언론사 29곳)
+   - "12월 31일 지나면 늦는다"… 연말정산 앞두고 챙길 13만원 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612240170&t=NN
+   - “ 월급 200만원 간호사, 4년 만에 ‘27억 자산가’ 변신”…그가 공개한... https://biz.heraldcorp.com/article/10980151?ref=naver
    - “ 월급 230으로 출발…지금은 월배당만 770” 93년생의 비법 https://www.munhwa.com/article/11641197?ref=naver
-   - [주간 뉴스타파] 2026 뉴스타파 연말정산 , 꿈꾸던 기자가 되었나요 https://newstapa.org/article/77Ig_
-   - ﻿삼성SDS 노조, 창사 이래 첫 임금교섭 요구…쟁점은 '성과급 투명성' https://www.mdtoday.co.kr/news/articleView.html?idxno=633675
-5. **KB금융** (언론사 31곳)
-   - [금융 HOT 뉴스] KB금융, 새해 AI 기반 '리딩 플랫폼' 도약…One KB 실현 http://www.bizwnews.com/news/articleView.html?idxno=156528
-   - KB금융, '리딩 플랫폼' 도약·'One KB' 실현 조직개편 실시 https://daily.hankooki.com/news/articleView.html?idxno=1439004
-   - KB금융, 2027년 '대전환의 원년' 선포 https://www.businesskorea.co.kr/news/articleView.html?idxno=284678
-6. **국민연금 국내주식** (언론사 15곳)
-   - 국민연금 , 국내주식 투자 비중 허용범위 축소… 환헤지는 1년 연장 https://biz.chosun.com/stock/stock_general/2026/12/24/LPQBMX426JCKTPWB3TP3JEASOE/?utm_source=naver&utm_medium=original&utm_campaign=biz
-   - 국민연금, 국내주식 투자 허용 범위 줄인다…환헤지 1년 연장 https://www.seoul.co.kr/news/economy/2026/12/24/20261224500340?wlog_tag3=naver
-   - 국민연금 , 국내주식 투자비중 허용범위 축소…내년 1월부터 http://www.inews24.com/view/9992034
-7. **코스피** (언론사 20곳)
+5. **국민연금 국내주식** (언론사 22곳)
+   - 국민연금 , 내년 국내주식 허용범위 축소…상한 24.8% https://www.daejonilbo.com/news/articleView.html?idxno=2323055
+   - 국민연금, 내년 국내주식 운용 재량 축소…최대 26.8%까지 보유 가능 http://www.joseilbo.com/news/news_read.php?uid=582600&class=18&grp=
+   - 국민연금, 국내주식 SAA 허용범위 ±4%p로 조정 http://www.ftoday.co.kr/news/articleView.html?idxno=372859
+6. **KB금융** (언론사 30곳)
+   - 이재근의 KB금융, 7개 사업부문총괄 신설…AI·디지털자산 사업 강화 http://www.paxetv.com/news/articleView.html?idxno=290337
+   - KB금융, 지주에 7개 사업부문총괄 신설 … AI·포용금융 중심 '리딩 플랫... http://www.worktoday.co.kr/news/articleView.html?idxno=94424
+   - [인사] KB금융·KB국민은행 https://www.newscj.com/news/articleView.html?idxno=3460499
+7. **코스피** (언론사 19곳)
+   - 코스피 5293.32 출발 뒤 5246.43 마감 https://www.vegannews.co.kr/news/article.html?no=429480
+   - 코스피 , 강보합에 5200선 유지...현대차, SK스퀘어 등 상승 http://www.econonews.co.kr/news/articleView.html?idxno=449196
    - ['클릭' 증시] 크리스마스이브 차분한 마감... 코스피 소폭 상승 http://www.00news.co.kr/news/articleView.html?idxno=109083
-   - [주간 증권가] 코스피 한 주간 1.86% 올라 5,240선...현대차 19.8% 급등, 삼... https://www.thebigdata.co.kr/view.php?ud=202612241920473136d0a8833aad_23
-   - 코스피 '봄 배당' 대세 굳어졌다...삼성생명·증권도 올해 첫 합류 https://www.womentimes.co.kr/news/articleView.html?idxno=109137
-8. **이전** (언론사 15곳)
-   - 이춘우 경북도의회 부의장 “한국 마사회 경북 이전, 대한민국 말산업 ... https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/24/20261224500315?wlog_tag3=naver
-   - 공공기관 58곳 이전…지역별 입지와 이전 일정은? https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747659&ref=A
-   - "2차 공공기관 이전 '흩뿌리기?' 아냐"…전북 정치권 "단면이 아닌 전체... https://www.pressian.com/pages/articles/2026122418425805596?utm_source=naver&utm_medium=search
-9. **연말** (언론사 13곳)
-   - 연말에도 얼어붙은 지갑…소비심리 8개월 만에 ‘최저’ https://www.khan.co.kr/article/202612242037005
-   - [나눔 트렌드] 지파운데이션-동국 산업 , 연말 위기노인 100가구에 전통장... https://www.ibabynews.com/news/articleView.html?idxno=158935
-   - [청경체] 수출은 호황, 연말 특수는 실종…왜? http://news.ebs.co.kr/ebsnews/allView/60803713/N
-10. **연장** (언론사 12곳)
-   - 국민연금 , 국내주식 투자 비중 허용범위 축소… 환헤지는 1년 연장 https://biz.chosun.com/stock/stock_general/2026/12/24/LPQBMX426JCKTPWB3TP3JEASOE/?utm_source=naver&utm_medium=original&utm_campaign=biz
-   - 국민연금, 국내주식 투자 허용 범위 줄인다…환헤지 1년 연장 https://www.seoul.co.kr/news/economy/2026/12/24/20261224500340?wlog_tag3=naver
-   - 국민연금, 국내주식 투자비중 허용범위 축소…환헤지 1년 연장 https://www.yna.co.kr/view/AKR20261224170800530?input=1195m
+8. **이전** (언론사 16곳)
+   - 부산시, 공공기관 14곳 이전 준비 본격화…청사 34곳 확보 http://www.inews24.com/view/9991824
+   - 공공기관 174곳 지방 대이동…이전 기준 놓고 곳곳서 충돌 https://www.dongponews.net/news/articleView.html?idxno=62529
+   - 여당서도 “공공기관 이전, 군사작전하듯 밀어붙여선 안 돼” https://www.khan.co.kr/article/202612242122015
+9. **허용범위** (언론사 13곳)
+   - 국민연금 , 내년 국내주식 허용범위 축소…상한 24.8% https://www.daejonilbo.com/news/articleView.html?idxno=2323055
+   - 국민연금, 국내주식 SAA 허용범위 ±4%p로 조정 http://www.ftoday.co.kr/news/articleView.html?idxno=372859
+   - 국민연금, 국내주식 투자 허용범위 축소…환헤지 내년 말까지 연장 https://www.ajunews.com/view/20261224211510231
+10. **국민연금 주식** (언론사 7곳)
+   - 국민연금, 내년 1월부터 국내 주식 보유 한도 조정 https://www.donga.com/news/Society/article/all/20261224/135264660/1
+   - 국민연금, 국내 주식 얼마나 담을까…내년 투자 기준 바뀐다 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612240190&t=NN
+   - 국민연금 국내 주식 투자 비중 허용범위 ±4%p로 축소, 환 헤지는 내년 ... https://www.imaeil.com/page/view/2026122420395946866
 
 ## 신청 마감 임박
 - 통합 신청 서 연내 제출해야 하는데…충남대 통합 재심의는 내년? (마감 2026-12-31) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745563&ref=A
@@ -51,33 +50,33 @@
 - 컴투스, AI 게임 개발 인재 발굴 나선다…공모전 상금 4000만원 (마감 2027-02-25) https://www.dizzotv.com/site/data/html_dir/2026/12/23/2026122380186.html
 
 ## 최근 24시간 소식
-- 임핀지 제한 병기 소세포폐암 급여 기준 설정…플루빅토·다잘렉스는 미... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979178
-- 국민연금 , 국내주식 투자 비중 허용범위 축소… 환헤지는 1년 연장 (biz.chosun.com) https://biz.chosun.com/stock/stock_general/2026/12/24/LPQBMX426JCKTPWB3TP3JEASOE/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 의성군, 거동 불편 주민에 '찾아가는 재활·간호' 지원 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095574
-- ['클릭' 증시] 크리스마스이브 차분한 마감... 코스피 소폭 상승 (00news.co.kr) http://www.00news.co.kr/news/articleView.html?idxno=109083
-- 국민연금, 국내주식 투자 허용 범위 줄인다…환헤지 1년 연장 (seoul.co.kr) https://www.seoul.co.kr/news/economy/2026/12/24/20261224500340?wlog_tag3=naver
-- [인사]우리금융지주·우리은행 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=05343126645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- [인사]우리은행 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026122421061921937
-- '우주센터·고속도로' 잇단 호재..."조기 착공에 역점" (ysmbc.co.kr) https://ysmbc.co.kr/NewsArticle/1551929
-- 국민연금 국내 주식 투자 비중 허용범위 ±4%p로 축소, 환 헤지는 내년 ... (imaeil.com) https://www.imaeil.com/page/view/2026122420395946866
-- 국민연금 , 국내주식 투자비중 허용범위 축소…내년 1월부터 (inews24.com) http://www.inews24.com/view/9992034
-- 국민연금, 증시 오를 때 늘린 국내주식 허용범위 축소 (tf.co.kr) https://news.tf.co.kr/read/life/2405579.htm
-- 공공기관 12개 어디로?‥구·군 유치전 '점화' (usmbc.co.kr) https://www.usmbc.co.kr/NewsArticle/880933
-- [인사] 우리금융그룹 (yna.co.kr) https://www.yna.co.kr/view/AKR20261224172000002?input=1195m
-- [주간 증권가] 코스피 한 주간 1.86% 올라 5,240선...현대차 19.8% 급등, 삼... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612241920473136d0a8833aad_23
-- 국민연금, 주식 투자 허용범위 축소…환헤지는 내년까지 (etoday.co.kr) https://www.etoday.co.kr/news/view/2665319
-- 기차표 예약 척척…쇼핑·예약은 쩔쩔 (mk.co.kr) https://www.mk.co.kr/article/12237800
-- "삼전 주식 샀다" 한마디 했다가…직장 내 괴롭힘 신고 '날벼락' [리멤버... (hankyung.com) https://www.hankyung.com/article/202612240463g
-- 국민연금 국내주식 투자비중 한시적 확대 끝낸다, 내년부터 목표치 ±4%... (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455333
-- [2026연말 기획특집①] 브레이크뉴스 대구경북이 뽑은 대구광역시 12대 ... (breaknews.com) http://www.breaknews.com/1264014
-- [12월25일자] 비즈니스포스트 아침의 주요기사 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455332
-- [인사] KBS 外 (kmib.co.kr) https://www.kmib.co.kr/article/20261224501756
-- [2026 연말 기획특집②] 브레이크뉴스 대구경북이 뽑은 경상북도 12대 뉴... (breaknews.com) http://www.breaknews.com/1264013
-- 대구시, 지방재정 평가 4개 분야서 성과…재정인센티브 16억7천만 원 확... (breaknews.com) http://www.breaknews.com/1264017
-- 내년 대전 아파트 1만 7천 세대 입주…올해 2배 육박 (tjb.co.kr) https://www.tjb.co.kr/news05/bodo/view/id/107653
-- 국민연금, 내년 국내주식 투자 허용 폭 줄인다…증시 수급 영향 촉각 (fnnews.com) https://www.fnnews.com/news/202612242046085714
-- 금융기관 유치 희비.. 부산 금융중심지 흔들 (busanmbc.co.kr) https://busanmbc.co.kr/01_new/new01_view.asp?idx=293312
-- [기업진단] APR①, 하청노동자 직접생산공정 '불법파견' 들통나자 정규... (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=247568
-- 부산교통공사, 부산·양산 잇는 양산선 31일 개통 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=891962
-- 국민연금, 내년 국내주식 상한 낮춘다…28.8%→26.8% 추산 (bizwatch.co.kr) https://news.bizwatch.co.kr/article/market/2026/12/24/0035
-- 나주시, 총 3조 1,854억 규모 철도 ·도로 국가계획 반영…교통 허브 도약 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517828
+- 나경원 “한은, 정권 쌈짓돈 안찍어 귀양 보내는 것” (munhwa.com) https://www.munhwa.com/article/11641205?ref=naver
+- 이틀 새 삼전닉스 1조5000억원 쓸어 담은 큰손은 누구?…CES 수혜주는 어... (kbmaeil.com) https://www.kbmaeil.com/article/20261224500262
+- 국민연금 , 내년 국내주식 허용범위 축소…상한 24.8% (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2323055
+- 충북 12월 소비자심리지수 102…1.8p ↓ (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747970&ref=A
+- KB금융그룹, 2027년 조직개편…AI·디지털 전환 및 포용금융 강화 (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2430960
+- 코스피 5293.32 출발 뒤 5246.43 마감 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=429480
+- 국가과학기술자 제도 첫발…정부, 리더급 연구자 17명 선정 (g-enews.com) https://www.g-enews.com/view.php?ud=20261224215105690524debea800_1
+- 이재근의 KB금융, 7개 사업부문총괄 신설…AI·디지털자산 사업 강화 (paxetv.com) http://www.paxetv.com/news/articleView.html?idxno=290337
+- 뉴욕증시 프리뷰, 미중 무역 휴전 6개월 연장에 주가지수 선물 '일제 상... (newspim.com) https://www.newspim.com/news/view/20261224001086
+- 일본은행 총재 "AI가 금리 인상 시점·속도 결정 핵심 변수" (news1.kr) https://www.news1.kr/world/northeast-asia/6398583
+- 마이크론, 미중 무역 휴전에도 장전 약세…반도체 규제 불확실성 지속 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=854976
+- 부산 골목상권 매출 16% 증가…유가 지원금 효과 눈길 (inews24.com) http://www.inews24.com/view/9991828
+- 박성훈 의원, 국정감사 국리민복상 3년 연속 수상 (inews24.com) http://www.inews24.com/view/9991918
+- 뉴스타파 노사, '보도책임자 견제·정년' 단협 체결 (mediaus.co.kr) https://www.mediaus.co.kr/news/articleView.html?idxno=319797
+- 국민연금, 내년 국내주식 운용 재량 축소…최대 26.8%까지 보유 가능 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=582600&class=18&grp=
+- "12월 31일 지나면 늦는다"… 연말정산 앞두고 챙길 13만원 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612240170&t=NN
+- 부산시, 공공기관 14곳 이전 준비 본격화…청사 34곳 확보 (inews24.com) http://www.inews24.com/view/9991824
+- “월급 200만원 간호사, 4년 만에 ‘27억 자산가’ 변신”…그가 공개한... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10980151?ref=naver
+- 국민연금, 국내주식 SAA 허용범위 ±4%p로 조정 (ftoday.co.kr) http://www.ftoday.co.kr/news/articleView.html?idxno=372859
+- 강진까지 뚫린 고속도로 ..완도 연결은 언제? (mpmbc.co.kr) https://mpmbc.co.kr/NewsArticle/1551885
+- 남양주시, 내년 출생아 출산축하금 '100만원→150만원' 인상 (newspim.com) https://www.newspim.com/news/view/20261224001033
+- 국민연금, 국내주식 투자 '예외확대' 축소…내년 비중상한 24.8% (mt.co.kr) https://www.mt.co.kr/stock/2026/12/24/2026122421204326991
+- 충북 아파트값 상승률 전국 도 지역 중 1위 (inews24.com) http://www.inews24.com/view/9991975
+- [인사] 국민연금 공단 인사 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=762253
+- “새 아파트 못 들어가요”…분담금·갈등에 ‘ 재개발 취소’ (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747888&ref=A
+- 심평원, 직제 개편 및 인사 단행...AX혁신본부 승격·약제등재평가실 신... (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309279
+- 국민연금 , 국내주식 투자비중 확대 종료…내년 상한 24.8% (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10980148?ref=naver
+- [고양프리즘] 시시해지는 '10대 뉴스' 선정 (mygoyang.com) http://www.mygoyang.com/news/articleView.html?idxno=91844
+- 고양신문 선정 2026년 고양 10대 뉴스 (mygoyang.com) http://www.mygoyang.com/news/articleView.html?idxno=91847
+- “한국 대미흑자, 불공정 무역 때문 아냐”…정부, 미 ‘통상·안보 압... (khan.co.kr) https://www.khan.co.kr/article/202612242137015

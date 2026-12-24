@@ -1,9 +1,16 @@
 {
- "updated": "2026-12-24T21:10:51.215857+09:00",
+ "updated": "2026-12-24T22:09:48.628217+09:00",
  "ended": [
-  "생생정보"
+  "편스토랑"
  ],
  "articles": [
+  {
+   "title": "'편스토랑' 차승원, 김치찌개에 식용유를? 5분만에 뚝딱 김치찌개+김치...",
+   "link": "http://www.joynews24.com/view/9992036",
+   "t": "2026-12-24T21:50:00+09:00",
+   "show": "편스토랑",
+   "by": "joynews24.com"
+  },
   {
    "title": "편스토랑 이정현 잡채·아이돌 갈비찜·홍게미역국 레시피",
    "link": "https://www.bntnews.co.kr/article/view/bnt202612240331",
@@ -26,6 +33,13 @@
    "by": "enter.etoday.co.kr"
   },
   {
+   "title": "석길여, 민희를 위한 김치찌개... 차승원-김설현, ' 편스토랑 ' 출격",
+   "link": "https://kstar.kbs.co.kr/list_view.html?idx=417549",
+   "t": "2026-12-24T15:50:00+09:00",
+   "show": "편스토랑",
+   "by": "kstar.kbs.co.kr"
+  },
+  {
    "title": "[리포트] KG모빌리티, 新 개발체계 첫 결실 '렉스턴 PHEV'…\" 만드는 법 부...",
    "link": "http://www.paxetv.com/news/articleView.html?idxno=290294",
    "t": "2026-12-24T15:16:00+09:00",
@@ -38,13 +52,6 @@
    "t": "2026-12-24T15:04:00+09:00",
    "show": "편스토랑",
    "by": "topstarnews.net"
-  },
-  {
-   "title": "29CM, '29 스타일 레시피 ' FW 거래액 86% 증가…최고 성과",
-   "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029651",
-   "t": "2026-12-24T13:42:00+09:00",
-   "show": null,
-   "by": "nbntv.co.kr"
   },
   {
    "title": "감자 얇게 썰어 머핀 틀에 넣었더니…435만명이 본 레시피 의 정체",
@@ -98,18 +105,18 @@
  ],
  "dishes": [
   {
-   "name": "제육볶음",
-   "count": 3,
+   "name": "김치찌개",
+   "count": 4,
    "shows": [
     "편스토랑"
    ],
-   "link": "https://www.bntnews.co.kr/article/view/bnt202612230146",
-   "title": "편스토랑 차승원 제육볶음·김치찌개·김치볶음밥 레시피",
-   "t": "2026-12-24T20:34:00+09:00"
+   "link": "http://www.joynews24.com/view/9992036",
+   "title": "'편스토랑' 차승원, 김치찌개에 식용유를? 5분만에 뚝딱 김치찌개+김치...",
+   "t": "2026-12-24T21:50:00+09:00"
   },
   {
-   "name": "김치찌개",
-   "count": 2,
+   "name": "제육볶음",
+   "count": 3,
    "shows": [
     "편스토랑"
    ],

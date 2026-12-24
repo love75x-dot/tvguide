@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-25T01:11:06.804823+09:00",
+ "updated": "2026-12-25T02:08:46.027484+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 28,
+   "count": 29,
    "items": [
+    {
+     "title": "서울대병원 해킹 환자 개인정보 유출",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309011",
+     "t": "2026-12-25T01:44:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "은행연합회 시스템도 털려… 대출모집인 개인정보 유출",
+     "link": "https://www.donga.com/news/Economy/article/all/20261224/135264945/2",
+     "t": "2026-12-25T01:41:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "홈플러스 외부 해킹 에 임직원 개인정보 유출 …약 8천800명 피해",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3792820",
@@ -22,25 +34,19 @@
      "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030339",
      "t": "2026-12-24T23:54:00+09:00",
      "by": "cnbnews.com"
-    },
-    {
-     "title": "홈플러스, 임직원 8,700여 명 개인정보 유출",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH202612242301083Jc",
-     "t": "2026-12-24T23:02:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "서울대병원 환자 개인정보 유출 …카드결제 위탁업체 해킹 여파",
-     "link": "https://www.hankyung.com/article/2026122416117",
-     "t": "2026-12-24T21:50:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 39,
+   "count": 40,
    "items": [
+    {
+     "title": "서울대병원 해킹 환자 개인정보 유출",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309011",
+     "t": "2026-12-25T01:44:00+09:00",
+     "by": "topstarnews.net"
+    },
     {
      "title": "홈플러스 외부 해킹 에 임직원 개인정보 유출 …약 8천800명 피해",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3792820",
@@ -64,12 +70,6 @@
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210490",
      "t": "2026-12-25T00:14:00+09:00",
      "by": "dailysecu.com"
-    },
-    {
-     "title": "AI 에이전트 투자 확산… 해킹 ·무단매매 위험에 감독 공백 우려",
-     "link": "https://news.tf.co.kr/read/economy/2404714.htm",
-     "t": "2026-12-25T00:01:00+09:00",
-     "by": "tf.co.kr"
     }
    ]
   },
@@ -110,6 +110,42 @@
    ]
   },
   {
+   "name": "SK하이닉스",
+   "count": 13,
+   "items": [
+    {
+     "title": "[뉴스이슈&비즈] SK하이닉스, 반도체만으론…AI·반도체펀드에 13.4조 베...",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=83014",
+     "t": "2026-12-25T01:30:00+09:00",
+     "by": "issuenbiz.com"
+    },
+    {
+     "title": "SK하이닉스, AI· 반도체 펀드에 13조4천억원 출자",
+     "link": "http://www.kjdaily.com/article.php?aid=1798125868696324276",
+     "t": "2026-12-25T00:26:00+09:00",
+     "by": "kjdaily.com"
+    },
+    {
+     "title": "SK하이닉스, 산호세에 AI 테스트베드 구축 시동",
+     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=114259",
+     "t": "2026-12-24T22:50:00+09:00",
+     "by": "gametoc.co.kr"
+    },
+    {
+     "title": "[주간 거래소 기관] 삼성전자·SK하이닉스 쓸어 담았다…2차전지주는 줄...",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517874",
+     "t": "2026-12-24T18:48:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
+     "title": "[주간 거래소 외국인] 삼성전자·SK하이닉스 팔았다…LG씨엔에스·셀트...",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517873",
+     "t": "2026-12-24T18:46:00+09:00",
+     "by": "pinpointnews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "수시 합격자",
    "count": 8,
    "items": [
@@ -142,42 +178,6 @@
      "link": "https://www.sedaily.com/article/20130873?ref=naver",
      "t": "2026-12-24T17:04:00+09:00",
      "by": "sedaily.com"
-    }
-   ]
-  },
-  {
-   "name": "보안",
-   "count": 15,
-   "items": [
-    {
-     "title": "4대 은행 이어 은행연합회도 뚫렸다… 금융 보안 비상",
-     "link": "https://www.kmib.co.kr/article/20261224501845",
-     "t": "2026-12-25T00:55:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "보안 위험관리체계 구축 총력전...업계 복잡해진 셈법",
-     "link": "https://news.mtn.co.kr/article/2026122416190385016",
-     "t": "2026-12-24T17:38:00+09:00",
-     "by": "mtn.co.kr"
-    },
-    {
-     "title": "신한금융 '전담 조직' 하나금융 'AX 겸직'…보안 강화 온도차",
-     "link": "https://www.newspost.kr/news/articleView.html?idxno=228828",
-     "t": "2026-12-24T17:34:00+09:00",
-     "by": "newspost.kr"
-    },
-    {
-     "title": "미래에셋자산운용 'TIGER 글로벌AI사이버 보안 ETF', 순자산 2000억 넘겨",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030291",
-     "t": "2026-12-24T17:30:00+09:00",
-     "by": "cnbnews.com"
-    },
-    {
-     "title": "금융권 AI 기술 고도화…시장 예측부터 보안 ·신뢰성 확보까지",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124908",
-     "t": "2026-12-24T17:26:00+09:00",
-     "by": "4th.kr"
     }
    ]
   },

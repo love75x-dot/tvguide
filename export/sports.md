@@ -1,8 +1,8 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-25 01:11 (한국 시간)
+갱신: 2026-12-25 02:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 54건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **이강인** (축구, 기사 51건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
+- **손흥민** (축구, 기사 55건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **이강인** (축구, 기사 52건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
 - **K리그** (축구, 기사 38건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과, 부상
 - **김민재** (축구, 기사 33건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **KBO** (야구, 기사 19건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
@@ -23,13 +23,13 @@
    - 흥국생명 2연패 탈출 5위 도약... SOOP에 3-1 역전승 https://www.mediafine.co.kr/news/articleView.html?idxno=97388
    - 흥국생명 2연패 탈출+5위 도약!…킨델란 27점 폭발→최하위 SOOP 3-1 제압... https://www.xportsnews.com/article/2232050
 2. **연봉** (언론사 16곳)
+   - 연봉 228% 뛰다… 두산 곽빈, 내년 시즌 10억 https://www.donga.com/news/Sports/article/all/20261225/135264728/2
    - 파격 넘어 충격, MVP가 8억인데...시장 질서 뒤흔든 10억 연봉, 도대체 ... https://www.sportschosun.com/baseball/2026-12-24/202612250100143810010780
    - [오피셜] 미국서 실패했는데 연봉 66억!…'日 복귀' 스가노, 친정 요미우... https://www.xportsnews.com/article/2232108
-   - 두산 비FA '역대 최고액'‥곽빈, 내년 연봉 10억 원에 계약 https://imnews.imbc.com/replay/2026/nwdesk/article/10003078_37004.html
-3. **손흥민** (언론사 15곳)
+3. **손흥민** (언론사 16곳)
+   - '초대박' 韓 축구 드디어 손흥민 이을 에이스 나왔다! '2006년생' 김민수... https://mhnse.com/news/articleView.html?idxno=1750012
    - '대한민국 캡틴' 손흥민 새삼 대단하다...월드컵 우승하고 대표팀 은퇴... https://www.interfootball.co.kr/news/articleView.html?idxno=701428
    - [공식발표] 손흥민과 우승도 했었는데...'방출 명단' 히샬리송, 결국 토... http://www.osen.co.kr/article/G1112927538
-   - [오피셜] 끝내 '공식 발표', 손흥민 따라 떠난다…토트넘서 미운털 박힌... https://www.goal.com/kr/뉴스/a/blt061e3d5ec5be022b
 4. **흥국생명** (언론사 12곳)
    - "무슨 일인가 싶었다" 최하위에 일격 당한 흥국생명, 발 빠른 변화로 승... https://www.xportsnews.com/article/2232086
    - '세터 교체 카드 적중' 흥국생명 2연패 탈출! 요시하라 감독, 서채현 활... https://www.mydaily.co.kr/page/view/2026122422001885936
@@ -44,12 +44,26 @@
    - [사진]꽃사슴 황연주, 크리스마스 이브 루돌프 http://www.osen.co.kr/article/G1112927513
 
 ## 최근 24시간 스포츠 소식
+- '초대박' 韓 축구 드디어 손흥민 이을 에이스 나왔다! '2006년생' 김민수... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1750012
+- "여신처럼 아름답다" 김연아의 영원한 라이벌 아사다 마오, 36세에도 여... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026706
+- 연봉 228% 뛰다… 두산 곽빈, 내년 시즌 10억 (donga.com) https://www.donga.com/news/Sports/article/all/20261225/135264728/2
+- “산타에게 받고 싶은 딱 하나의 선물? 당연히 올림픽 금메달이죠” (donga.com) https://www.donga.com/news/Sports/article/all/20261224/135264725/2
+- '전격 발표' 35세 위즈덤이 타이거즈로 온다…"지난해 KIA에서 35홈런 기... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122422045109246
+- 일본 경악! 창원팀 파격 결정, 24세 국가대표 310억 전격 계약 왜 깜짝 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122418523793150
+- 일본에 0-3 완패했지만…韓 축구 미래 밝다 "한국 초신성 2명, U-17 월드컵... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102764
+- 알 나스르 입단 후 세 번째 우승 트로피… 호날두의 사우디 슈퍼컵 결승... (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41881
+- [오피셜] '2부 강등 위기' 맨체스터 유나이티드 초대박 터졌다! 강등 탈... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026519
+- 체육단체·기관 4곳 충북 이전..."IOC 승인 사항" 반발 (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612250130147716
+- 트레이드는 없다…LG 안방 대격변, 23세 군필 포수 어깨가 무겁다, 두산... (osen.co.kr) http://www.osen.co.kr/article/G1112927568
+- 동반 1인까지 정규시즌 무료 관람… 한화 류현진, 박찬호·추신수 이어... (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41880
+- 이강인 최악의 평가 터졌다! "PSG 3시즌 1번도 못했잖아!…10골 이상 넣... (xportsnews.com) https://www.xportsnews.com/article/2232121
 - 포체티노 "맨유, 이적 시장서 '전사' 같은 선수들 영입해야" (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3792817
 - "무슨 일인가 싶었다" 최하위에 일격 당한 흥국생명, 발 빠른 변화로 승... (xportsnews.com) https://www.xportsnews.com/article/2232086
 - "날 산타라고 불러달라" X-마스 앞두고 선수단에 선물 증정→KCC 짜릿한... (xportsnews.com) https://www.xportsnews.com/article/2232080
 - '미모 여전' 피겨 요정이 日에 돌아온다, 공개 연애 → 현역 복귀…일본... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026719
 - 황금 세대 등장, 유소년 육성… 그리스 축구의 부활 (chosun.com) https://www.chosun.com/sports/football/2026/12/25/OEHJARTF5JEZNJ7OG6GR3ICOK4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 1000골까지 8골 남았다 (chosun.com) https://www.chosun.com/sports/world-football/2026/12/25/PYAZ6S542NDPNA5RNCPYRKSQSY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 유로 우승 선배들이 만든 황금 세대...부활 꿈꾸는 그리스 축구 (chosun.com) https://www.chosun.com/sports/football/2026/12/25/OEHJARTF5JEZNJ7OG6GR3ICOK4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - '세터 교체 카드 적중' 흥국생명 2연패 탈출! 요시하라 감독, 서채현 활... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122422001885936
 - [금주의핫뉴스] 이강인, 2년 연속 한국 최고 선수로 빛났다… 달라진 위... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261224516372
 - 일본도 '충격', "10년 310억? 日에서는 불가능한 일"...초대형 계약에 깜... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122420232360423
@@ -60,17 +74,3 @@
 - 中 관영매체도 인정! '73승 2패·승률 97.3%' 안세영, 세계 배드민턴의 ... (osen.co.kr) http://www.osen.co.kr/article/G1112927444
 - '한화에서 5홈런' 이 선수가 '우승 청부사' 된다고? '소크라테스·나바로... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553814089
 - 김연아와 경쟁했던 日 피겨 스타, 빙판 위에서 보던 모습과 다르네... '... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/25/2026122420535130404
-- 54억 '역대급 가성비'였는데, 하필 FA 앞두고 이런 일이…'국대 포수→백... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553813799
-- 다저스타디움도, 로저스센터도 프리패스...류현진 지갑 속 '특별 카드',... (osen.co.kr) http://www.osen.co.kr/article/G1112927185
-- 12/26~ 12/27 이마트·홈플러스·롯데마트·코스트코, 휴무일·영업시간... (newskr.kr) http://www.newskr.kr/news/articleView.html?idxno=109268
-- 원태인이 왜 좋아요? 뭐라고 했어요?…삼성 루키 대답은 "'푸른 피의 에... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026716
-- 파격 넘어 충격, MVP가 8억인데...시장 질서 뒤흔든 10억 연봉, 도대체 ... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-24/202612250100143810010780
-- [오피셜] 토트넘 12회 분할 OK! 1023억에 사와서 114억 받고 판다…히샬... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026722
-- '맨유-아스날-토트넘'까지 9개 구단이 김민재 원한다... 뮌헨은 이적 거... (osen.co.kr) http://www.osen.co.kr/article/G1112927228
-- 안세영 정말 못 말린다! 살인적 일정 속 영어 공부까지…英 선생님과 주... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553814097
-- 한국에 0-1 무너지고 감독직 물러나더니…야망 컸다 "프리미어리그 돌아... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102763
-- [오피셜] 미국서 실패했는데 연봉 66억!…'日 복귀' 스가노, 친정 요미우... (xportsnews.com) https://www.xportsnews.com/article/2232108
-- [공식발표] 손흥민과 우승도 했었는데...'방출 명단' 히샬리송, 결국 토... (osen.co.kr) http://www.osen.co.kr/article/G1112927538
-- U-17 축구 대표팀 감독 “선수 기를 땐 길게 봐야” (joongang.co.kr) https://www.joongang.co.kr/article/25490702
-- 미소도 같이 띄우기까지 15년 (joongang.co.kr) https://www.joongang.co.kr/article/25490703
-- [오피셜] 끝내 '공식 발표', 손흥민 따라 떠난다…토트넘서 미운털 박힌... (goal.com) https://www.goal.com/kr/뉴스/a/blt061e3d5ec5be022b

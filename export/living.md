@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-25 01:11 (한국 시간)
+갱신: 2026-12-25 02:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **전기요금** (생활비·절약, 기사 154건) · 많이 다룬 방향: 절약, 주의
-- **김장** (계절 살림, 기사 138건) · 많이 다룬 방향: 절약
+- **김장** (계절 살림, 기사 137건) · 많이 다룬 방향: 절약
 - **난방** (계절 살림, 기사 95건) · 많이 다룬 방향: 주의, 절약
 - **관리비** (생활비·절약, 기사 25건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의, 추천
@@ -33,6 +33,7 @@
 - 할인행사: 블프, 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 구례군, 동절기 위기가구 집중 점검·지원 추진 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000096807
 - 포스코 포항제철소, 수리 현장에 난방 쉼터 마련·한파 대비 주요 설비... (segye.com) https://www.segye.com/newsView/20261224515599?OutUrl=naver
 - “커튼 주름 골이 비뚤어요”… 세로선을 고르게 맞추려면 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=429508
 - 포항제철소, 겨울철 근로자 건강 보호·설비 동파 예방 강화 (kbsm.net) https://www.kbsm.net/news/view.php?idx=547418
@@ -52,4 +53,3 @@
 - 농수산물도매시장법인, 이웃 김장 나눔에 3억5000만원 지원 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=334393
 - ㈜경농, 한파 대비 스마트팜 동파 예방 중요 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=334363
 - 김장 수요 살리기 나선 도매법인···3억5000만원 쾌척 (newsfarm.co.kr) http://www.newsfarm.co.kr/news/articleView.html?idxno=103406
-- "얼마 걷는지 확인 안 해"…보령시, 30년 가까이 농공단지 요금 민간에... (cfnews.kr) https://www.cfnews.kr/news/article.html?no=114645

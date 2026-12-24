@@ -1,13 +1,13 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-25 01:11 (한국 시간)
+갱신: 2026-12-25 02:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 46건) · 많이 다룬 방향: 에 좋은, 부작용
+- **독감** (질환·증상, 기사 47건) · 많이 다룬 방향: 에 좋은, 부작용
 - **혈당** (질환·증상, 기사 29건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
 - **폐암** (질환·증상, 기사 24건)
 - **유산균** (영양제, 기사 17건) · 많이 다룬 방향: 먹는 법
 - **혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 에 좋은
 - **다이어트** (운동·생활, 기사 15건) · 많이 다룬 방향: 먹는 법, 부작용
-- **염증** (질환·증상, 기사 13건) · 많이 다룬 방향: 효능, 부작용, 먹는 법
+- **염증** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 효능, 먹는 법
 - **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법, 부작용
 - **김치** (식품·제철, 기사 10건)
@@ -18,10 +18,13 @@
 - **프로바이오틱스** (영양제, 기사 7건)
 
 ## 최근 24시간 건강 소식
+- “염증 쌓이고, 당뇨병 위험 급등”… 약사가 꼽은 ‘설탕 폭탄 음식’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302912.html
+- [기획] 독감 치료제 페라미플루, 1회 주사와 경구제 차이는 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=429589
 - 빵 좋아하는데 혈당이 걱정?…‘이렇게’ 먹으면 혈당 반응 최대 40% 줄... (kormedi.com) https://kormedi.com/?p=2931503
 - “이맘때 위험하다”… 여성들 주의해야 할 ‘방광염’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302924.html
 - ‘침묵의 살인자’ 췌장암 의심 신호… 50세 넘었다면 특히 주의 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402660.html
 - “당장 테이블서 치워야”… 매일 먹은 ‘이 영양제’, 염증 키우고 있... (kormedi.com) https://kormedi.com/?p=2931526
+- 군포시, 시민 909명 건강조사 완료…질병 관리 청장 표창 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726774
 - 건강에 좋다고 식이섬유 섭취 늘렸더니…‘이런’ 민망한 문제가 (kormedi.com) https://kormedi.com/?p=2930552
 - 아침 공복에 두부구이 vs 삶은 달걀… 혈당 잡고 뱃살 빼려면? (kormedi.com) https://kormedi.com/?p=2931518
 - 은평구 응암1동 응암교회, 도움이 필요한 이웃을 위한 '사랑의 꾸러미'... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=326055
@@ -45,6 +48,3 @@
 - 좋은 주치의 어떻게 찾을까…전문가들이 꼽은 선택 기준 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633540
 - 65세 이상 암 환자, 치료 결과 '최선·최악' 비교하니 의사결정 참여 높... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633542
 - 환자 몸속에서 직접 치료제 만든다…차세대 '체내 세포치료' 시대 성큼 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633546
-- 값싼 '봉지 술' 판매 금지했더니 소형 병 술로 대체…규제 효과 오래 못... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633547
-- 어린 시절 맹장수술 받으면 염증성 장질환 위험 85% 높아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633555
-- 나이·건강 상태에 비해 약 많이 먹으면 사망률 47% 높아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633557

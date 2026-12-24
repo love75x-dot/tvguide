@@ -1,7 +1,7 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-25 01:11 (한국 시간)
+갱신: 2026-12-25 02:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 28곳)
+1. **도로·교통·철도 호재** (언론사 26곳)
    - 용인·광주시, 경강선 연장 '제5차 국가 철도 망' 신규사업 반영 촉구 https://www.etnews.com/20261225000001
    - 수원 도심 8.3㎞ 터널로 잇는다…오산~용인 고속도로 민자심의 통과 http://www.newstown.co.kr/news/articleView.html?idxno=726759
    - 경기 광주시, 국도 3호선 진출입 램프 개통 …태전 교통혼잡 해소 기대 https://www.cnbnews.com/news/articleView.html?idxno=1030298
@@ -19,7 +19,7 @@
    - 국민연금, 국내주식 상·하한 ±3→4%p로 조정… 환헤지 내년까지 연장 https://www.viva100.com/article/20261225500003
    - 국민연금, 내년 국내주식 비중 26.8% → 24.8%로 축소 https://www.kmib.co.kr/article/20261224501969
    - 국민연금, 국내주식 비중 ‘24.8%’로 빗장 다시 채운다…외환스와프는... https://www.globalepic.co.kr/view.php?ud=2026122423353113977cc35ccc5c_29
-6. **KB금융** (언론사 25곳)
+6. **KB금융** (언론사 21곳)
    - KB금융 이재근號 본격 출항…60년대생 부행장 3분의 2 교체 https://weekly.hankooki.com/news/articleView.html?idxno=7200652
    - KB금융, 7개 사업부문총괄 신설…‘ONE KB’ 조직개편 단행 https://www.kukinews.com/article/view/kuk202612240181?mtm_campaign=naver
    - 이재근의 KB금융, 7개 사업부문총괄 신설…AI·디지털자산 사업 강화 http://www.paxetv.com/news/articleView.html?idxno=290337
@@ -49,6 +49,22 @@
 - 컴투스, AI 게임 개발 인재 발굴 나선다…공모전 상금 4000만원 (마감 2027-02-25) https://www.dizzotv.com/site/data/html_dir/2026/12/23/2026122380186.html
 
 ## 최근 24시간 소식
+- 갤럭시 S27 가격 유출, 기본·플러스는 S26보다 100달러 낮고 울트라는 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186283
+- [2026 현대차그룹 결산]③ 기아, 현대차 주춤할 때 질주…판매·매출 성... (asiatime.co.kr) https://www.asiatime.co.kr/article/20261224500379
+- 트럼프, 2026 농업법 서명…5년간 농가 지원 (tokenpost.kr) https://www.tokenpost.kr/news/economy/460179
+- 美 경유값 5달러 밑으로 하락…5개월여 만에 처음 (dt.co.kr) https://www.dt.co.kr/article/12102372?ref=naver
+- 대학 재정난에도… 내년 등록금 인상 한도 5년새 최저 (donga.com) https://www.donga.com/news/Society/article/all/20261224/135264787/2
+- 산재보상금 받아 1억 기부한 ‘청각장애 정비공’ (donga.com) https://www.donga.com/news/People/article/all/20261224/135264899/2
+- [인사]교육부 外 (donga.com) https://www.donga.com/news/People/article/all/20261224/135264901/2
+- “산타에게 받고 싶은 딱 하나의 선물? 당연히 올림픽 금메달이죠” (donga.com) https://www.donga.com/news/Sports/article/all/20261224/135264725/2
+- 금리 뛰고 주가는 ‘뚝’… 소비심리 더 얼어붙었다 (donga.com) https://www.donga.com/news/Economy/article/all/20261224/135264951/2
+- 국민연금, 늘렸던 국내 주식 비중 한도 다시 축소 (donga.com) https://www.donga.com/news/Society/article/all/20261224/135264953/2
+- [뉴스 이슈 &비즈] SK하이닉스, 반도체만으론…AI·반도체펀드에 13.4조 베... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=83014
+- '찾아가는 신청 접수' 통했다…울산 동구, 고유가 지원금 집행 최고 등... (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=151148
+- 월가가 주목한 27년간 단 두 번의 신호[박신영의 개장전 요것만] (hankyung.com) https://www.hankyung.com/article/202612251672i
+- 비트코인(BTC), 4만9000달러 재돌파…크리스마스 이브 랠리에 숏 포지션... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855003
+- 美 경유가격 갤런당 5달러 아래로…7월 이후 처음 (yna.co.kr) https://www.yna.co.kr/view/AKR20261225001500072?input=1195m
+- '65세' 최범도, 희귀병 아들 위해 출격..마스터 극찬 속 올하트[미스터... (starnewskorea.com) https://www.starnewskorea.com/broadcast-show/2026/12/25/2026122419531884655
 - 용인·광주시, 경강선 연장 '제5차 국가 철도 망' 신규사업 반영 촉구 (etnews.com) https://www.etnews.com/20261225000001
 - [2026 현대차그룹 결산]② 현대차, 신차 100종으로 반격…SDV·하이브리드... (asiatime.co.kr) https://www.asiatime.co.kr/article/20261224500360
 - 추미애 경기도정 첫 6개월… 재정 틀 바꾸고 미래산업·민생에 승부수 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297311&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
@@ -63,19 +79,3 @@
 - 한국교직원공제회, 강제 지방이전 전면 반대…정갑윤 이사장 "노사 한마... (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=890516
 - [생활정보] 2026 '에너지 바우처 ' 마감일 12월 31일, 꼭 확인할 3가지 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186278
 - 코스닥 승강제에 사이드카 손질…달라지는 내년 증시 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261225003929lvu
-- 희망으로 맞이하는 2027년 (koreatimes.com) https://www.koreatimes.com/article/11636693?utm_source=naver
-- 5개로 쪼개진 금융 거점… “외국 큰손 한국 오면 전국 돌아야할 판” (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/25/42LQDCWHHBDOPOQEUV3R4YVBFU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 2027년 DMV 부동산 시장 전망 (koreatimes.com) https://www.koreatimes.com/article/11636692?utm_source=naver
-- 해치 라면·부기 티셔츠… 캐릭터, 지역을 살리다 (chosun.com) https://www.chosun.com/national/national_general/2026/12/25/67XSVEQ3ABGRVNIMJZL4CR43Q4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 서울 아파트 값 4주째 하락… 전셋값은 98주 연속 상승 (chosun.com) https://www.chosun.com/economy/real_estate/2026/12/25/RBLONJNEFBBDJGGWKSPO34IWK4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- “절 건강하게 만들어준 분처럼 사람들에 희망 줄래요” (chosun.com) https://www.chosun.com/national/welfare-medical/2026/12/25/V6EFC3AXXBFLZE25EPLXTXAJ4Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 아이와 출근해도 밤 8시까지 안심… “직장 어린이집 덕분이죠” (chosun.com) https://www.chosun.com/culture-life/culture_general/2026/12/25/MYO26MFA4NHYHOROZAYXTWKQZU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 넥스트레이드 거래종목 편출입…내년에 더 늘어난다 (dailian.co.kr) https://www.dailian.co.kr/news/view/1731776/?sc=Naver
-- 국민연금, 내년 국내주식 비중 26.8% → 24.8%로 축소 (kmib.co.kr) https://www.kmib.co.kr/article/20261224501969
-- 코스피 0.44% 상승 5,246…현대차 3.0% 상승·LG에너지솔루션 3.3% 하락 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=639111
-- 목동 아파트 값도 꺾였다…전셋값은 98주째 올라 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008909281&plink=ORI&cooper=NAVER
-- [뉴욕증시 개장] 크리스마스이브 3대 지수 오름세…한국선 삼성전자 1.6... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=98861
-- [GAM] 달러 제너럴 ① 고소득층 유입에 월가 잇단 투자의견 '매수' 상향 (newspim.com) https://www.newspim.com/news/view/20261225000002
-- [사설] 더 심해진 자산불평등…일자리 없인 격차 해소 어렵다 (joongang.co.kr) https://www.joongang.co.kr/article/25490732
-- 중국 휴머노이드 ETF 6~7%↑…삼성전자 레버리지 강세 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1798125509696344276
-- 미 달러화 약세…美中 무역휴전 연장에 위험 선호 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451298

@@ -1,22 +1,22 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-25 01:11 (한국 시간)
+갱신: 2026-12-25 02:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 37곳)
+1. **자율주행** (언론사 36곳)
    - 쏘카, 제주도·현대차 등과 손잡고 제주 자율주행 상용화 추진 http://www.enewstoday.co.kr/news/articleView.html?idxno=2508694
    - 현대차, 로봇· 자율주행 양대축으로 미래 승부수…CES서 사업화 시험대 https://www.dongponews.net/news/articleView.html?idxno=62525
    - CES 2027이 찍은 로봇· 자율주행 [한경 프리미엄9 TODAY] https://www.hankyung.com/article/2026122413461
 2. **현대차** (언론사 36곳)
+   - [2026 현대차그룹 결산]③ 기아, 현대차 주춤할 때 질주…판매·매출 성... https://www.asiatime.co.kr/article/20261224500379
    - [2026 현대차그룹 결산]② 현대차, 신차 100종으로 반격…SDV·하이브리드... https://www.asiatime.co.kr/article/20261224500360
    - 현대차·기아도 접었는데… KGM·한국GM ‘PHEV 승부수’ https://www.kmib.co.kr/article/20261224501829
-   - BYD의 EU 약진… 현대차 이어 기아도 제쳐 https://www.joongang.co.kr/article/25490709
 3. **반도체** (언론사 30곳)
    - 반도체로 번 돈 AI에 푼다… SK하이닉스, 내년 13.4조 펀드 출자 https://www.kmib.co.kr/article/20261224501833
    - SK하이닉스, AI·반도체 펀드에 13조4천억원 출자 http://www.kjdaily.com/article.php?aid=1798125868696324276
    - SK하이닉스, AI·반도체 펀드에 13.4조 출자…산업 성장 도모 https://www.nocutnews.co.kr/news/6627153?utm_source=naver&utm_medium=article&utm_campaign=20261224230519
 4. **전기차** (언론사 24곳)
+   - 中 전기차 공세에… 日 ‘70년 맞수’ 도요타-닛산 손잡나 https://www.donga.com/news/Inter/article/all/20261225/135264795/2
    - 유럽, 中 전기차 하청기지로 전락… 日은 70년 숙적끼리 동맹 https://www.chosun.com/economy/auto/2026/12/25/RRZCFKIM7JGZHC4SCRTWNE4BXA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - [기고]전기차의 탄생 200년, 이제 대한민국 e-Mobility의 미래를 열자 https://www.energydaily.co.kr/news/articleView.html?idxno=206533
-   - 정비업체 3만여곳 중 ' 전기차 정비 가능' 8.3%⋯황운하 "맡길 정비소 찾... https://www.goodkyung.com/news/articleView.html?idxno=294854
 5. **렉스턴 PHEV** (언론사 10곳)
    - [카수다] '렉스턴 PHEV' 내수 목표 5만대…자신감과 현실 사이 http://www.newsprime.co.kr/news/article.html?no=760788
    - [리포트] KG모빌리티, 新 개발체계 첫 결실 '렉스턴 PHEV'…"만드는 법부... http://www.paxetv.com/news/articleView.html?idxno=290294
@@ -54,32 +54,34 @@
    - 배달 오토바이 막은 청담동 고급 아파트…배달로봇 도입도 '반대' https://view.asiae.co.kr/article/2026122320525434812
 
 ## 지금 IT 이슈
-1. **개인정보 유출** (언론사 28곳)
+1. **개인정보 유출** (언론사 29곳)
+   - 서울대병원 해킹 환자 개인정보 유출 https://www.topstarnews.net/news/articleView.html?idxno=16309011
+   - 은행연합회 시스템도 털려… 대출모집인 개인정보 유출 https://www.donga.com/news/Economy/article/all/20261224/135264945/2
    - 홈플러스 외부 해킹 에 임직원 개인정보 유출 …약 8천800명 피해 https://www.gukjenews.com/news/articleView.html?idxno=3792820
-   - 연세대 두 달 만에 또 해킹 정황… 개인정보 유출 여부 확인 중 https://www.news1.kr/society/incident-accident/6398606
-   - 플릿튠, 개인정보 유출…외부인 42분간 시스템 무단 접근 https://www.cnbnews.com/news/articleView.html?idxno=1030339
-2. **해킹** (언론사 39곳)
+2. **해킹** (언론사 40곳)
+   - 서울대병원 해킹 환자 개인정보 유출 https://www.topstarnews.net/news/articleView.html?idxno=16309011
    - 홈플러스 외부 해킹 에 임직원 개인정보 유출 …약 8천800명 피해 https://www.gukjenews.com/news/articleView.html?idxno=3792820
    - 서울대병원 결제 위탁업체 해킹 …환자번호·카드번호 일부 유출 https://www.gukjenews.com/news/articleView.html?idxno=3792816
-   - 서울대병원 결제 정보 ' 유출 '…외부업체 해킹 에 환자 ' 개인정보 ' 노출 https://www.ngonews.kr/news/articleView.html?idxno=247096
 3. **반도체** (언론사 17곳)
    - SK하이닉스, AI· 반도체 펀드에 13조4천억원 출자 http://www.kjdaily.com/article.php?aid=1798125868696324276
    - 미·중 무역휴전 6개월 연장… 반도체 ·희토류 갈등 불씨 여전 https://www.thefairnews.co.kr/news/articleView.html?idxno=98842
    - 최태원의 '선제적 인재 투자'…SK하이닉스, 서울대에 반도체 계약학과 ... https://www.hanyangeconomy.com/news/articleView.html?idxno=80306
-4. **수시 합격자** (언론사 8곳)
+4. **SK하이닉스** (언론사 13곳)
+   - [뉴스이슈&비즈] SK하이닉스, 반도체만으론…AI·반도체펀드에 13.4조 베... http://www.issuenbiz.com/news/articleView.html?idxno=83014
+   - SK하이닉스, AI· 반도체 펀드에 13조4천억원 출자 http://www.kjdaily.com/article.php?aid=1798125868696324276
+   - SK하이닉스, 산호세에 AI 테스트베드 구축 시동 https://www.gametoc.co.kr/news/articleView.html?idxno=114259
+5. **수시 합격자** (언론사 8곳)
    - SKY 수시 최초 합격자 2540명 등록포기, 6년새 최다…“중복합격 영향” https://www.dt.co.kr/article/12102368?ref=naver
    - 서·연·고 수시 최초 합격자 2540명 등록포기…6년 중 최다 https://www.nocutnews.co.kr/news/6627107?utm_source=naver&utm_medium=article&utm_campaign=20261224183617
    - 'SKY' 붙고도 안 간다…수시 합격자 2540명 등록 포기, 6년 만에 최다 https://www.hankyung.com/article/2026122414407
-5. **보안** (언론사 15곳)
-   - 4대 은행 이어 은행연합회도 뚫렸다… 금융 보안 비상 https://www.kmib.co.kr/article/20261224501845
-   - 보안 위험관리체계 구축 총력전...업계 복잡해진 셈법 https://news.mtn.co.kr/article/2026122416190385016
-   - 신한금융 '전담 조직' 하나금융 'AX 겸직'…보안 강화 온도차 https://www.newspost.kr/news/articleView.html?idxno=228828
 6. **게임** (언론사 15곳)
    - 실직 후 저축 300만 엔으로 만든 게임, '다이스 아크' 출시 한 달 만에 ... https://www.gamechosun.co.kr/webzine/article/view.php?no=229577
    - ‘타래 언바운드’, 시연 4시간 대기에 기자단 최다 득표… 게임 오브 지... https://www.wikitree.co.kr/articles/1186254
    - 컴투스, 글로벌 게임 사업 재편 속도···장기 흥행작·외부 IP로 성장... https://www.polinews.co.kr/news/articleView.html?idxno=751622
 
 ## 최근 자동차·오토바이 소식
+- [2026 현대차그룹 결산]③ 기아, 현대차 주춤할 때 질주…판매·매출 성... (asiatime.co.kr) https://www.asiatime.co.kr/article/20261224500379
+- 中 전기차 공세에… 日 ‘70년 맞수’ 도요타-닛산 손잡나 (donga.com) https://www.donga.com/news/Inter/article/all/20261225/135264795/2
 - [2026 현대차그룹 결산]② 현대차, 신차 100종으로 반격…SDV·하이브리드... (asiatime.co.kr) https://www.asiatime.co.kr/article/20261224500360
 - 현대차·기아도 접었는데… KGM·한국GM ‘PHEV 승부수’ (kmib.co.kr) https://www.kmib.co.kr/article/20261224501829
 - 반도체로 번 돈 AI에 푼다… SK하이닉스, 내년 13.4조 펀드 출자 (kmib.co.kr) https://www.kmib.co.kr/article/20261224501833
@@ -98,10 +100,16 @@
 - BYD의 EU 약진… 현대차 이어 기아도 제쳐 (joongang.co.kr) https://www.joongang.co.kr/article/25490709
 - [2026 현대차 그룹 결산]① 정의선 회장, 미래 먹거리 찾아 뛰었다…AI·로... (asiatime.co.kr) https://www.asiatime.co.kr/article/20261224500352
 - 최태원, 9년 법정공방 끝났다…"미래 경쟁력 높일 것" (wowtv.co.kr) https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612240090&t=NNv
-- 운전대도 페달도 없이 혼자 찾아간 테슬라…'사이버캡' 개인에 첫 인도 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61029
-- 세종소방, 포상금 1,000만 원으로 화재 사각지대 밝힌다 (ccnnews.co.kr) http://www.ccnnews.co.kr/news/articleView.html?idxno=420069
 
 ## 최근 IT 소식
+- 갤럭시 S27 가격 유출, 기본·플러스는 S26보다 100달러 낮고 울트라는 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186283
+- [2026 현대차그룹 결산]③ 기아, 현대차 주춤할 때 질주…판매·매출 성... (asiatime.co.kr) https://www.asiatime.co.kr/article/20261224500379
+- 서울대병원 해킹 환자 개인정보 유출 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16309011
+- 커지는 ‘ AI 디바이드’… 20대 이용률, 60대 11배 (donga.com) https://www.donga.com/news/Economy/article/all/20261225/135265124/2
+- “상담 안합니다”… 같은 질문 수십분 ‘ AI 비서’ 차단 나선 관공서 (donga.com) https://www.donga.com/news/Society/article/all/20261224/135265151/2
+- 은행연합회 시스템도 털려… 대출모집인 개인정보 유출 (donga.com) https://www.donga.com/news/Economy/article/all/20261224/135264945/2
+- 챗GPT·코덱스, 글만으로 효과음·환경음 겹쳐 쌓는다…노래·목소리 복... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186282
+- [뉴스이슈&비즈] SK하이닉스, 반도체만으론…AI·반도체펀드에 13.4조 베... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=83014
 - 홈플러스 외부 해킹 에 임직원 개인정보 유출 …약 8천800명 피해 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3792820
 - 메타 스마트안경 규제, 한국·영국·독일까지 번졌다…녹화 표시등 의무... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186279
 - 서울대병원 결제 위탁업체 해킹 …환자번호·카드번호 일부 유출 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3792816
@@ -114,11 +122,3 @@
 - 연세대 랜섬웨어 추정 공격…사이버수사대 현장 출동 (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238231
 - 코인베이스, 메타 AI ‘Muse’ 채팅창서 거래 요청 가능…체결은 고객이... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186275
 - SK하이닉스, AI· 반도체 펀드에 13조4천억원 출자 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1798125868696324276
-- 실직 후 저축 300만 엔으로 만든 게임, '다이스 아크' 출시 한 달 만에 ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229577
-- 서울대병원, 결제 위탁업체 해킹 으로 환자 정보 유출 …부산교통공사도 ... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210490
-- AI 데이터센터 수요에 메모리 업황 낙관…과거 침체 반복에는 의문 (tokenpost.kr) https://www.tokenpost.kr/news/cryptocurrency/460177
-- [천마 복수자들] 정식 출시 와 함께 총상금 2027만 원 걸었다 (gametoc.co.kr) https://www.gametoc.co.kr/news/articleView.html?idxno=114303
-- 주유· AI ·러닝까지…카드고릴라가 뽑은 올해의 신규 카드 10종 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156192
-- 카드 배틀에도 익스트랙션이 등장했다! 싸우고 살아서 탈출하는 '잔향'... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229576
-- 제논 회전율 524.5%…데스틴파워 119% (kjdaily.com) http://www.kjdaily.com/article.php?aid=1798124994696342276
-- 갤럭시 S23 FE, 시리즈보다 두 달 늦게 원 UI 9 베타 시작…마지막 업그... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186272

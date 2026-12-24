@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-25T01:11:06.804823+09:00",
+ "updated": "2026-12-25T02:08:46.027484+09:00",
  "topics": [
   {
    "name": "손흥민",
    "kind": "축구",
-   "count": 54,
+   "count": 55,
    "angles": [
     "경기 결과",
     "이적·계약",
     "대표팀"
    ],
    "items": [
+    {
+     "title": "'초대박' 韓 축구 드디어 손흥민 이을 에이스 나왔다! '2006년생' 김민수...",
+     "link": "https://mhnse.com/news/articleView.html?idxno=1750012",
+     "t": "2026-12-25T02:01:00+09:00",
+     "by": "mhnse.com"
+    },
     {
      "title": "'대한민국 캡틴' 손흥민 새삼 대단하다...월드컵 우승하고 대표팀 은퇴...",
      "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701428",
@@ -34,19 +40,13 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=854987",
      "t": "2026-12-24T23:04:00+09:00",
      "by": "jemin.com"
-    },
-    {
-     "title": "[오피셜] 손흥민 동료였는데 오현규 경쟁자 된다...'1군 누락' 히샬리송...",
-     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701425",
-     "t": "2026-12-24T22:40:00+09:00",
-     "by": "interfootball.co.kr"
     }
    ]
   },
   {
    "name": "이강인",
    "kind": "축구",
-   "count": 51,
+   "count": 52,
    "angles": [
     "이적·계약",
     "경기 결과",
@@ -54,6 +54,12 @@
     "대표팀"
    ],
    "items": [
+    {
+     "title": "이강인 최악의 평가 터졌다! \"PSG 3시즌 1번도 못했잖아!…10골 이상 넣...",
+     "link": "https://www.xportsnews.com/article/2232121",
+     "t": "2026-12-25T01:16:00+09:00",
+     "by": "xportsnews.com"
+    },
     {
      "title": "[금주의핫뉴스] 이강인, 2년 연속 한국 최고 선수로 빛났다… 달라진 위...",
      "link": "https://www.sportsworldi.com/newsView/20261224516372",
@@ -77,12 +83,6 @@
      "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102753",
      "t": "2026-12-24T18:46:00+09:00",
      "by": "fourfourtwo.co.kr"
-    },
-    {
-     "title": "'아무도 나가지 마, 이강인 경쟁자 더 필요해' 공격수 사려고 선수 판매...",
-     "link": "http://www.footballist.co.kr/news/articleView.html?idxno=218240",
-     "t": "2026-12-24T17:41:00+09:00",
-     "by": "footballist.co.kr"
     }
    ]
   },
@@ -860,6 +860,44 @@
    ]
   },
   {
+   "name": "류현진",
+   "kind": "야구",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "동반 1인까지 정규시즌 무료 관람… 한화 류현진, 박찬호·추신수 이어...",
+     "link": "https://www.ftimes.kr/news/articleView.html?idxno=41880",
+     "t": "2026-12-25T01:16:00+09:00",
+     "by": "ftimes.kr"
+    },
+    {
+     "title": "다저스타디움도, 로저스센터도 프리패스...류현진 지갑 속 '특별 카드',...",
+     "link": "http://www.osen.co.kr/article/G1112927185",
+     "t": "2026-12-25T00:10:00+09:00",
+     "by": "osen.co.kr"
+    },
+    {
+     "title": "류현진, MLB 평생 입장권 받았지만…정규시즌만 가능, 포스트시즌엔 못...",
+     "link": "https://www.wikitree.co.kr/articles/1186242",
+     "t": "2026-12-24T19:38:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "류현진이 공개한 '황금빛 카드' 정체는…MLB 전 구장 평생 '프리패스'",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923397",
+     "t": "2026-12-24T16:40:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "MLB '10시즌' 뛴 류현진, '황금 카드' 받았다…\"평생 직관 가능\"",
+     "link": "https://www.news1.kr/sports/overseas-baseball/6398083",
+     "t": "2026-12-24T15:02:00+09:00",
+     "by": "news1.kr"
+    }
+   ]
+  },
+  {
    "name": "황희찬",
    "kind": "축구",
    "count": 5,
@@ -964,38 +1002,6 @@
      "link": "https://www.venturesquare.net/1139370/",
      "t": "2026-12-22T20:38:00+09:00",
      "by": "venturesquare.net"
-    }
-   ]
-  },
-  {
-   "name": "류현진",
-   "kind": "야구",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "다저스타디움도, 로저스센터도 프리패스...류현진 지갑 속 '특별 카드',...",
-     "link": "http://www.osen.co.kr/article/G1112927185",
-     "t": "2026-12-25T00:10:00+09:00",
-     "by": "osen.co.kr"
-    },
-    {
-     "title": "류현진, MLB 평생 입장권 받았지만…정규시즌만 가능, 포스트시즌엔 못...",
-     "link": "https://www.wikitree.co.kr/articles/1186242",
-     "t": "2026-12-24T19:38:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "류현진이 공개한 '황금빛 카드' 정체는…MLB 전 구장 평생 '프리패스'",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923397",
-     "t": "2026-12-24T16:40:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "MLB '10시즌' 뛴 류현진, '황금 카드' 받았다…\"평생 직관 가능\"",
-     "link": "https://www.news1.kr/sports/overseas-baseball/6398083",
-     "t": "2026-12-24T15:02:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },

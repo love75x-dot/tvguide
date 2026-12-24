@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:10:57.064856+09:00",
+ "updated": "2026-12-24T10:08:55.980081+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -47,12 +47,18 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 41,
+   "count": 42,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "스트레이키즈 필릭스, 성시경 못 만났다…'고막남친' 불참 \"A형 독감 \"",
+     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026515",
+     "t": "2026-12-24T09:52:00+09:00",
+     "by": "spotvnews.co.kr"
+    },
     {
      "title": "스트레이 키즈 필릭스, A형 독감 비상…‘성시경의 고막남친’ 녹화 불...",
      "link": "https://www.sportsworldi.com/newsView/20261223520270",
@@ -76,12 +82,6 @@
      "link": "https://www.bntnews.co.kr/article/view/bnt202612230294",
      "t": "2026-12-23T18:24:00+09:00",
      "by": "bntnews.co.kr"
-    },
-    {
-     "title": "스트레이키즈 필릭스, A형 독감 진단",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307929",
-     "t": "2026-12-23T18:14:00+09:00",
-     "by": "topstarnews.net"
     }
    ]
   },
@@ -126,12 +126,18 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 17,
+   "count": 18,
    "angles": [
     "먹는 법",
     "부작용"
    ],
    "items": [
+    {
+     "title": "추우면 자꾸 찌는 살…겨울철 다이어트 돕는 식품 6가지",
+     "link": "https://kormedi.com/?p=2930678",
+     "t": "2026-12-24T10:06:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "CCTV 저장용량도 ' 다이어트 '…다후아 \"슈퍼AI코딩으로 7개 현장서 평균 ...",
      "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411698",
@@ -155,12 +161,47 @@
      "link": "https://kormedi.com/?p=2929385",
      "t": "2026-12-23T13:07:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 18,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "박스펜디, 조절되지 않는 고 혈압 치료제로 국내 허가",
+     "link": "http://www.whosaeng.com/176465",
+     "t": "2026-12-24T10:12:00+09:00",
+     "by": "whosaeng.com"
     },
     {
-     "title": "“그저 안 먹으면 됩니다” 오타니 부활 프로젝트 가동…다이어트 선언...",
-     "link": "https://www.mydaily.co.kr/page/view/2026122304513518021",
-     "t": "2026-12-23T06:01:00+09:00",
-     "by": "mydaily.co.kr"
+     "title": "한국아스트라제네카 '박스펜디', 국내 첫 ASI 계열 고 혈압 약 허가",
+     "link": "http://www.bokuennews.com/news/article.html?no=289194",
+     "t": "2026-12-24T09:28:00+09:00",
+     "by": "bokuennews.com"
+    },
+    {
+     "title": "아침이 혈압 관리의 골든타임…오전 9시 전에 해야 할 일",
+     "link": "https://kormedi.com/?p=2930661",
+     "t": "2026-12-24T08:18:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "3제 요법에도 안 잡히는 혈압…신약 박스펜디 구원투수 될까",
+     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172697&ref=naverpc",
+     "t": "2026-12-24T05:10:00+09:00",
+     "by": "medicaltimes.com"
+    },
+    {
+     "title": "약 대신 과일·채소 처방?…고혈압 환자 혈압 개선 가능성",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633458",
+     "t": "2026-12-23T19:18:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -201,47 +242,6 @@
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516870",
      "t": "2026-12-22T16:58:00+09:00",
      "by": "pinpointnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 16,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "아침이 혈압 관리의 골든타임…오전 9시 전에 해야 할 일",
-     "link": "https://kormedi.com/?p=2930661",
-     "t": "2026-12-24T08:18:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "3제 요법에도 안 잡히는 혈압…신약 박스펜디 구원투수 될까",
-     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172697&ref=naverpc",
-     "t": "2026-12-24T05:10:00+09:00",
-     "by": "medicaltimes.com"
-    },
-    {
-     "title": "약 대신 과일·채소 처방?…고혈압 환자 혈압 개선 가능성",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633458",
-     "t": "2026-12-23T19:18:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "건강검진 '경계' 소견 방치 금물…30대도 혈압 관리 적신호",
-     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019645",
-     "t": "2026-12-23T18:26:00+09:00",
-     "by": "bosa.co.kr"
-    },
-    {
-     "title": "건강검진 수검자 3명 중 1명 혈압 관리 필요… 30대 경계 비율 가장 높아",
-     "link": "https://www.livesnews.com/news/article.html?no=67434",
-     "t": "2026-12-23T18:18:00+09:00",
-     "by": "livesnews.com"
     }
    ]
   },
@@ -320,6 +320,47 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/22/2026122202103.html",
      "t": "2026-12-22T15:04:00+09:00",
      "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 11,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "심었다고 끝 아니다…'침묵의 염증' 임플란트 주위염 주의보 [고상훈 원...",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97326",
+     "t": "2026-12-24T10:00:00+09:00",
+     "by": "mediafine.co.kr"
+    },
+    {
+     "title": "혈액 염증 지표 높으면 인지기능 저하 빨라진다",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467924",
+     "t": "2026-12-24T09:34:00+09:00",
+     "by": "goodnews1.com"
+    },
+    {
+     "title": "[ 건강 포커스] \"혈액 속 염증 물질 많고 빨리 늘수록 인지기능 저하 빨라...",
+     "link": "https://www.yna.co.kr/view/AKR20261223187100009?input=1195m",
+     "t": "2026-12-24T08:55:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "동아에스티, 인테론과 면역·염증 질환 치료제 공동연구 계약",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308389",
+     "t": "2026-12-23T16:24:00+09:00",
+     "by": "financialpost.co.kr"
+    },
+    {
+     "title": "동아에스티, 美 인테론과 면역·염증 신약 공동개발…하버드·MIT 기술 결...",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=573119",
+     "t": "2026-12-23T16:06:00+09:00",
+     "by": "joongangenews.com"
     }
    ]
   },
@@ -521,46 +562,6 @@
      "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979135",
      "t": "2026-12-22T19:10:00+09:00",
      "by": "medicalworldnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "[ 건강 포커스] \"혈액 속 염증 물질 많고 빨리 늘수록 인지기능 저하 빨라...",
-     "link": "https://www.yna.co.kr/view/AKR20261223187100009?input=1195m",
-     "t": "2026-12-24T08:55:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "동아에스티, 인테론과 면역·염증 질환 치료제 공동연구 계약",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308389",
-     "t": "2026-12-23T16:24:00+09:00",
-     "by": "financialpost.co.kr"
-    },
-    {
-     "title": "동아에스티, 美 인테론과 면역·염증 신약 공동개발…하버드·MIT 기술 결...",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=573119",
-     "t": "2026-12-23T16:06:00+09:00",
-     "by": "joongangenews.com"
-    },
-    {
-     "title": "동아ST, 美 인테론과 면역·염증 질환 치료제 공동연구…휴엠앤씨, 화장...",
-     "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=207227",
-     "t": "2026-12-23T14:26:00+09:00",
-     "by": "sisaon.co.kr"
-    },
-    {
-     "title": "침실 먼지 속 세균의 '반전'…男은 폐기능 좋고 女는 염증 심했다, 왜? ...",
-     "link": "https://www.imaeil.com/page/view/2026122214194996086",
-     "t": "2026-12-22T19:25:00+09:00",
-     "by": "imaeil.com"
     }
    ]
   },

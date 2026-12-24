@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-24 09:10 (한국 시간)
+갱신: 2026-12-24 10:08 (한국 시간)
 ## 지금 뜨는 요리
 - **부대찌개**
 - **쪽파라면**
@@ -7,12 +7,12 @@
 - **제육볶음** (편스토랑)
 
 ## 최근 방송·유튜브 레시피 기사
+- 400대 로봇의 흑백 요리 사?‥'스카이넷' "공포 느낀다" (imnews.imbc.com) https://imnews.imbc.com/news/2026/world/article/10002873_36925.html
 - 2주 만에 2억… 29CM, 패션 콘텐츠 ‘29 스타일 레시피 ’ 통했다 (fashionbiz.co.kr) https://www.fashionbiz.co.kr/article/232118
 - '흑백 요리 사' 장호준, 결혼한다…♥15살 연하 여친 공개 [마데핫리뷰] (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122317420795950
 - '흑백 요리 사' 출신 장호준 셰프, 15살 연하 여친 얼굴·이름 공개 하며 "... (insight.co.kr) https://www.insight.co.kr/news/587251
 - 대만에서 난리난 '안성탕면 꿀조합' 레시피 …안성탕면 대만 수출 23.6% 증... (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12334475?influxDiv=NAVER
 - 감자 얇게 썰어 머핀 틀에 넣었더니…435만명이 본 레시피 의 정체 (ajunews.com) https://www.ajunews.com/view/20261223133136297
-- [CINE 레시피 ] 연말 함께할 OTT 시리즈들 : '랜드맨' '디 에이전시' '언내... (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455162
 - 배우 아니고 셰프였나…차승원, 제육-김찌-김볶 동시 완성 ' 레시피 공개... (atstar1.com) http://www.atstar1.com/news/articleView.html?idxno=6042289
 - 김설현, 차승원 3가지 요리 레시피 메모… "집에 가서도 만들어 먹을 수... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1746955
 - 제육볶음부터 김치찌개까지...차승원, 김설현 사로잡은 집밥 3종 레시피 ... (nc.press) https://www.nc.press/news/articleView.html?idxno=633855
@@ -23,4 +23,3 @@
 - 젼언니 '쪽파라면' 레시피 SNS 서 확산 (etoday.co.kr) https://www.etoday.co.kr/news/view/2663433
 - 부대찌개 황금레시피 …'이렇게' 하니 절대 사 먹을 필요 없습니다 [위키... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185012
 - 아이유, 정규 6집 트랙리스트 공개 …타이틀곡은 '굿 걸 레시피 ' (tvdaily.co.kr) http://www.tvdaily.co.kr/read.php3?aid=17978161921814140010
-- 아이유, 정규 6집 트랙리스트 공개 …타이틀 '굿 걸 레시피 ' (newsis.com) https://www.newsis.com/view/NISX20261221_0003916918

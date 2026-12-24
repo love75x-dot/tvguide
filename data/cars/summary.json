@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T13:08:44.912613+09:00",
+ "updated": "2026-12-24T14:10:52.090015+09:00",
  "hot": [
   {
    "name": "렉스턴",
-   "count": 100,
+   "count": 101,
    "prev": 1,
    "rise": 126,
    "moto": false,
@@ -15,7 +15,7 @@
   },
   {
    "name": "PV5",
-   "count": 30,
+   "count": 31,
    "prev": 1,
    "rise": 22,
    "moto": false,
@@ -27,14 +27,14 @@
   },
   {
    "name": "싼타페",
-   "count": 14,
-   "prev": 18,
+   "count": 15,
+   "prev": 19,
    "rise": -36,
    "moto": false,
    "why": [
+    "가격 공개",
     "사전계약",
-    "출시",
-    "판매 1위"
+    "출시"
    ]
   },
   {
@@ -82,21 +82,23 @@
    ]
   },
   {
-   "name": "쏘렌토",
-   "count": 3,
-   "prev": 3,
-   "rise": -6,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "G90",
-   "count": 3,
+   "name": "팰리세이드",
+   "count": 2,
    "prev": 1,
-   "rise": -4,
+   "rise": 5,
    "moto": false,
    "why": [
-    "출시"
+    "리콜"
+   ]
+  },
+  {
+   "name": "투싼",
+   "count": 2,
+   "prev": 1,
+   "rise": -3,
+   "moto": false,
+   "why": [
+    "가격 공개"
    ]
   }
  ],

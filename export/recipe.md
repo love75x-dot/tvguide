@@ -1,16 +1,15 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-24 13:08 (한국 시간)
+갱신: 2026-12-24 14:10 (한국 시간)
 ## 지금 뜨는 요리
-- **쪽파라면**
-- **재도전** (흑백요리사)
 - **제육볶음** (편스토랑)
+- **재도전** (흑백요리사)
 
 ## 최근 방송·유튜브 레시피 기사
+- 29CM, '29 스타일 레시피 ' FW 거래액 86% 증가…최고 성과 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029651
+- 차승원, '1등 제육볶음' 대접…김설현 "선배님 선물이다" (' 편스토랑 ') (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1749403
 - 리센느는 빵을, 하정우는 와인을…크리에이터가 브랜드를 만드는 법 (the-pr.co.kr) https://www.the-pr.co.kr/news/articleView.html?idxno=63891
 - 400대 로봇의 흑백 요리 사?‥'스카이넷' "공포 느낀다" (imnews.imbc.com) https://imnews.imbc.com/news/2026/world/article/10002873_36925.html
 - 2주 만에 2억… 29CM, 패션 콘텐츠 ‘29 스타일 레시피 ’ 통했다 (fashionbiz.co.kr) https://www.fashionbiz.co.kr/article/232118
-- '흑백 요리 사' 장호준, 결혼한다…♥15살 연하 여친 공개 [마데핫리뷰] (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122317420795950
-- '흑백 요리 사' 출신 장호준 셰프, 15살 연하 여친 얼굴·이름 공개 하며 "... (insight.co.kr) https://www.insight.co.kr/news/587251
 - 대만에서 난리난 '안성탕면 꿀조합' 레시피 …안성탕면 대만 수출 23.6% 증... (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12334475?influxDiv=NAVER
 - 감자 얇게 썰어 머핀 틀에 넣었더니…435만명이 본 레시피 의 정체 (ajunews.com) https://www.ajunews.com/view/20261223133136297
 - 배우 아니고 셰프였나…차승원, 제육-김찌-김볶 동시 완성 ' 레시피 공개... (atstar1.com) http://www.atstar1.com/news/articleView.html?idxno=6042289
@@ -20,4 +19,3 @@
 - 정지선, 계급장 떼고 흑수저로…'흑백 요리 사3' 재도전 (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-22/202612220100128430009641
 - 네네치킨, SNS 통해 소통 늘린다...이색 레시피 공개 ·참여 이벤트도 진... (sisunnews.co.kr) http://www.sisunnews.co.kr/news/articleView.html?idxno=252081
 - 밥반찬 넘어 요리 식재료로…광천별맛김, 윤남노 셰프와 이색 레시피 공... (dailian.co.kr) https://www.dailian.co.kr/news/view/1729970/?sc=Naver
-- 젼언니 '쪽파라면' 레시피 SNS 서 확산 (etoday.co.kr) https://www.etoday.co.kr/news/view/2663433

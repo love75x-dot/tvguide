@@ -1,23 +1,44 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-24 13:08 (한국 시간)
+갱신: 2026-12-24 14:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 48건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능, 부작용
-- **독감** (질환·증상, 기사 42건) · 많이 다룬 방향: 에 좋은, 부작용
+- **혈당** (질환·증상, 기사 47건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
+- **독감** (질환·증상, 기사 43건) · 많이 다룬 방향: 에 좋은, 부작용
 - **폐암** (질환·증상, 기사 24건)
-- **다이어트** (운동·생활, 기사 19건) · 많이 다룬 방향: 먹는 법, 부작용
-- **혈압** (질환·증상, 기사 19건) · 많이 다룬 방향: 에 좋은
+- **혈압** (질환·증상, 기사 20건) · 많이 다룬 방향: 에 좋은
+- **다이어트** (운동·생활, 기사 18건) · 많이 다룬 방향: 부작용, 먹는 법
 - **유산균** (영양제, 기사 18건) · 많이 다룬 방향: 먹는 법
 - **당뇨** (질환·증상, 기사 14건)
 - **고혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용
 - **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
-- **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법, 부작용
 - **염증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 먹는 법
 - **김치** (식품·제철, 기사 10건)
+- **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법, 부작용
 - **비염** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **감기** (질환·증상, 기사 9건) · 많이 다룬 방향: 효능
 - **유방암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 건강검진 수검자 76.2% ‘경계’ 소견…혈압 관리 가 가장 많아 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03827766645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 대구가톨릭대학교의료원, 연구 신뢰성 향상 위한 실용적 체크리스트 제... (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=735285
+- 암 아닌데 유방 일부 절제⋯복지부, 피·조직검사 27년 만에 손질 (kormedi.com) https://kormedi.com/?p=2931030
+- 일주일새 ‘한랭 질환 자’ 급증…“크리스마스 연휴에도 주의” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747504&ref=A
+- "울릉도가 강의·연구실"…한동대 울릉캠퍼스 성과공유회 (newsis.com) https://www.newsis.com/view/NISX20261224_0003923023
+- 공복에 먹는 ‘이 음식 ’ 때문인가… 체중 줄이고 염증에도 변화가? (kormedi.com) https://kormedi.com/?p=2930738
+- 식품 기업 재직자부터 청년 창업가까지…농 식품 부·aT, '푸드테크 인재'... (newspim.com) https://www.newspim.com/news/view/20261224000630
+- 충북교육청, 올해 세 번째 헌혈 행사…본청-교육연구정보원 참여 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3791772
+- "그게 기적이 될 줄 몰랐습니다"… 제대혈로 달라진 실제 치료 사례 (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158702
+- “노화 막는다”는 고압산소요법… 무분별하게 받다가 경련 위험도 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401602.html
+- [나눔축산운동] 어르신들께 돼지고기 1kg씩 선물 (chukkyung.co.kr) https://www.chukkyung.co.kr/news/articleView.html?idxno=84419
+- 고양축협, 전문의 초청 암 예방 특강 (chukkyung.co.kr) https://www.chukkyung.co.kr/news/articleView.html?idxno=84447
+- 군포시, AI 선도보건소 도내 유일… 예방 도 우수 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612240040
+- 국내 개발 메르스 치료항체, 2029년 임상 연구 진입 목표 (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46493
+- 운동 해도 허리라인이 그대로인 이유...자세·근육·흉곽 구조 함께 봐야 (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=20261224133107418937600e7ec7_29
+- 소염진통제 넘어 소화기질환으로…대원제약, 新성장동력 '가속페달' (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065587532733594
+- 크리스마스 오후부터 강추위...한랭질환자 절반 이상 최근 일주일 집중 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=573374
+- 하루 7~8시간씩 자면 충분할까?⋯수면시간 못지않게 중요한 두 가지 (kormedi.com) https://kormedi.com/?p=2930968
+- 화상병 줄이고 로봇착유기 수출…농진청 연구진 4명 '대한민국 공무원상... (newspim.com) https://www.newspim.com/news/view/20261224000452
+- 월드비전, ㈜엘케이로부터 어린이 키성장 영양제 2종 후원받아…아동·... (gosiweek.com) https://www.gosiweek.com/article/1065586383625686
+- 성동구, '건강동행 지킴이' 어르신들 대상 하반기 역량교육 (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=326025
 - 혼자 산다고 건강 나빠지는 건 아니다… 진짜 문제는 '얼마나 외로운가... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71851
 - 서부발전, 연말 정비현장 위험요인 점검…교대근무자 의견 청취 (bizwork.co.kr) https://www.bizwork.co.kr/news/articleView.html?idxno=422122
 - 심평원, 제10차 암질환심의위원회 심의 결과 공개 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309262
@@ -27,24 +48,3 @@
 - 건강기능식품 상장기업 2026년 12월 브랜드평판...KT&G, LG생활건강, HK이... (energy-news.co.kr) https://www.energy-news.co.kr/news/articleView.html?idxno=230877
 - 성탄절 오후부터 강추위…한랭 질환 자 절반 이상 최근 일주일 발생 (factin.co.kr) https://www.factin.co.kr/news/articleView.html?idxno=7617
 - 마운자로 일본 원정 구매 관심... 비만치료, 가격보다 정확한 진단이 우... (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=2026122412323247916cf2d78c68_7
-- 고양시, 겨울철 감염병 확산 차단…예방·대응체계 강화 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261224500018
-- "휠체어 타고 왔던 아이가 걸었다"…트리니다드토바고, 예방 치료가 바꾼... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46473
-- 포스코 포항제철소, 한파 대비 난방 쉼터 설치·설비 동파 예방 총력 대... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=100436
-- 혈당 부담 없이 크리스마스 케이크 즐기는 법 (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=398685
-- 서울송도병원, 대장암 4기 면역세포 임상 연구 본격화…말기 대장암 치료... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46490
-- 북, 비타민나무 열매 이용한 건강음료 개발.. 피로회복과 질병예방 (tongilnews.com) http://www.tongilnews.com/news/articleView.html?idxno=218678
-- 통영시, 겨울철 안전사고 예방 캠페인 실시 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261223501134
-- 연말연시 강추위에 한랭 질환 주의보…"저체온증·동상 주의"(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261224053000530?input=1195m
-- 한국릴리, ‘키썬라’ 초기 AD치료제 "식약처 허가" (biospectator.com) https://www.biospectator.com/view/news_view.php?varAtcId=30824
-- 항암 중에 회 먹어도 되나요? 파마는요? 항암 중 ‘이거 해도 되나요?’... (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98670
-- 고양시, 독감 ·노로 '겨울 쌍끌이 확산'에 총력 대응 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7200439
-- [건강] 마운자로 해외 원정 구매까지… 비만치료, 감량 넘어 '대사 건강... (maxmovie.com) https://www.maxmovie.com/news/articleView.html?idxno=503633
-- 연말연시 한파에 한랭 질환 주의…환자 10명 중 6명은 65세 이상 (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46488
-- 월드비전, ㈜엘케이 후원으로 취약계층 아동 영양제 지원 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=890391
-- 링크인사이트, 실험 데이터 기반 ‘연구 의사결정 지원 플랫폼’ 상용화... (donga.com) https://www.donga.com/news/Economy/article/all/20261224/135260990/1
-- KT클라우드 비즈오피스 해킹…차병원·종근당 건강 등 고객 39곳 '비상' (thelec.kr) https://www.thelec.kr/news/articleView.html?idxno=67371
-- 포스코 포항제철소, 기습 한파 대비 근로자 건강권·설비 동파 예방 총... (etoday.co.kr) https://www.etoday.co.kr/news/view/2665071
-- 80세 이상 고관절 수술 여성 비중 76.9%…낙상 예방 ·조기 재활 중요성 ... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3175543
-- 성탄절 오후부터 기습 한파…"집콕 안심 금물" 한랭 질환 주의 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/24/2026122411254128483
-- 고양특례시, 겨울철 감염병 차단 총력… 예방부터 현장 대응까지 강화 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=725926
-- 농촌진흥청 연구진 4명 대한민국 공무원상 (farmnmarket.com) https://www.farmnmarket.com/news/article.html?no=29207

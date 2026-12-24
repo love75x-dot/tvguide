@@ -1,15 +1,14 @@
 {
- "updated": "2026-12-24T13:08:44.912613+09:00",
+ "updated": "2026-12-24T14:10:52.090015+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 48,
+   "count": 47,
    "angles": [
     "먹는 법",
     "에 좋은",
-    "효능",
-    "부작용"
+    "효능"
    ],
    "items": [
     {
@@ -47,7 +46,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 42,
+   "count": 43,
    "angles": [
     "에 좋은",
     "부작용"
@@ -124,12 +123,52 @@
    ]
   },
   {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 20,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "건강검진 수검자 76.2% ‘경계’ 소견…혈압 관리 가 가장 많아",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03827766645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-24T14:10:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "아스트라제네카 고 혈압 치료제 '박스펜디' 국내 허가…알도스테론 생성...",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=244054",
+     "t": "2026-12-24T10:44:00+09:00",
+     "by": "rapportian.com"
+    },
+    {
+     "title": "“혈압· 혈당 손쉽게 관리 ” 황제성이 쓰는 방법… 뭐야?",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401132.html",
+     "t": "2026-12-24T10:38:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "박스펜디, 조절되지 않는 고 혈압 치료제로 국내 허가",
+     "link": "http://www.whosaeng.com/176465",
+     "t": "2026-12-24T10:12:00+09:00",
+     "by": "whosaeng.com"
+    },
+    {
+     "title": "한국아스트라제네카 '박스펜디', 국내 첫 ASI 계열 고 혈압 약 허가",
+     "link": "http://www.bokuennews.com/news/article.html?no=289194",
+     "t": "2026-12-24T09:28:00+09:00",
+     "by": "bokuennews.com"
+    }
+   ]
+  },
+  {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 19,
+   "count": 18,
    "angles": [
-    "먹는 법",
-    "부작용"
+    "부작용",
+    "먹는 법"
    ],
    "items": [
     {
@@ -161,46 +200,6 @@
      "link": "https://www.k-health.com/news/articleView.html?idxno=103085",
      "t": "2026-12-24T08:12:00+09:00",
      "by": "k-health.com"
-    }
-   ]
-  },
-  {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 19,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "아스트라제네카 고 혈압 치료제 '박스펜디' 국내 허가…알도스테론 생성...",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=244054",
-     "t": "2026-12-24T10:44:00+09:00",
-     "by": "rapportian.com"
-    },
-    {
-     "title": "“혈압· 혈당 손쉽게 관리 ” 황제성이 쓰는 방법… 뭐야?",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401132.html",
-     "t": "2026-12-24T10:38:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "박스펜디, 조절되지 않는 고 혈압 치료제로 국내 허가",
-     "link": "http://www.whosaeng.com/176465",
-     "t": "2026-12-24T10:12:00+09:00",
-     "by": "whosaeng.com"
-    },
-    {
-     "title": "한국아스트라제네카 '박스펜디', 국내 첫 ASI 계열 고 혈압 약 허가",
-     "link": "http://www.bokuennews.com/news/article.html?no=289194",
-     "t": "2026-12-24T09:28:00+09:00",
-     "by": "bokuennews.com"
-    },
-    {
-     "title": "아침이 혈압 관리의 골든타임…오전 9시 전에 해야 할 일",
-     "link": "https://kormedi.com/?p=2930661",
-     "t": "2026-12-24T08:18:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -364,47 +363,6 @@
    ]
   },
   {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 11,
-   "angles": [
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "GIST, '혈중 단백질 PLAT 발굴'... 근감소증 새 평가 지표 개발",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=521660",
-     "t": "2026-12-24T10:20:00+09:00",
-     "by": "newsworker.co.kr"
-    },
-    {
-     "title": "운동 끝나자마자 단백질 안 마시면 근육 다 날아간다? '30분 골든타임'의...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854668",
-     "t": "2026-12-23T23:10:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "리만코리아, 식물성 단백질 제품 ‘핏 쉐이크’ 스틱형으로 개편",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612231958346627204ead0791_12",
-     "t": "2026-12-23T20:00:00+09:00",
-     "by": "lawissue.co.kr"
-    },
-    {
-     "title": "50세 넘었다면 꼭 먹어라… 단백질 말고, 근육 키우는 영양소",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301365.html",
-     "t": "2026-12-23T13:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "혈액 속 단백질 10종으로 폐고혈압 발병 위험 예측 가능성",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633269",
-     "t": "2026-12-23T09:10:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 11,
@@ -413,6 +371,12 @@
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "공복에 먹는 ‘이 음식 ’ 때문인가… 체중 줄이고 염증에도 변화가?",
+     "link": "https://kormedi.com/?p=2930738",
+     "t": "2026-12-24T14:02:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "심었다고 끝 아니다…'침묵의 염증' 임플란트 주위염 주의보 [고상훈 원...",
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97326",
@@ -436,12 +400,6 @@
      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308389",
      "t": "2026-12-23T16:24:00+09:00",
      "by": "financialpost.co.kr"
-    },
-    {
-     "title": "동아에스티, 美 인테론과 면역·염증 신약 공동개발…하버드·MIT 기술 결...",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=573119",
-     "t": "2026-12-23T16:06:00+09:00",
-     "by": "joongangenews.com"
     }
    ]
   },
@@ -480,6 +438,47 @@
      "link": "https://www.lawissue.co.kr/view.php?ud=202612221329406900204ead0791_12",
      "t": "2026-12-22T13:32:00+09:00",
      "by": "lawissue.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 10,
+   "angles": [
+    "먹는 법",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "GIST, '혈중 단백질 PLAT 발굴'... 근감소증 새 평가 지표 개발",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=521660",
+     "t": "2026-12-24T10:20:00+09:00",
+     "by": "newsworker.co.kr"
+    },
+    {
+     "title": "운동 끝나자마자 단백질 안 마시면 근육 다 날아간다? '30분 골든타임'의...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854668",
+     "t": "2026-12-23T23:10:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "리만코리아, 식물성 단백질 제품 ‘핏 쉐이크’ 스틱형으로 개편",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612231958346627204ead0791_12",
+     "t": "2026-12-23T20:00:00+09:00",
+     "by": "lawissue.co.kr"
+    },
+    {
+     "title": "50세 넘었다면 꼭 먹어라… 단백질 말고, 근육 키우는 영양소",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301365.html",
+     "t": "2026-12-23T13:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "혈액 속 단백질 10종으로 폐고혈압 발병 위험 예측 가능성",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633269",
+     "t": "2026-12-23T09:10:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -767,41 +766,6 @@
    ]
   },
   {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 4,
-   "angles": [
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "성동구, 건강 동행 지킴이 하반기 역량교육…걷기·세라밴드 체조 실습",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791874",
-     "t": "2026-12-24T10:52:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "평택시, '1530 걷기·근력운동 챌린지' 1기 참가자 모집",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468430",
-     "t": "2026-12-23T14:30:00+09:00",
-     "by": "queen.co.kr"
-    },
-    {
-     "title": "구성환, 걷기 후 ‘햄버거 세 개’ 주문… 운동 후 보상심리의 위험성",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301133.html",
-     "t": "2026-12-23T10:58:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "집 안에서 ‘이렇게’ 움직였더니… 걷기, 근력 운동 효과가?",
-     "link": "https://kormedi.com/?p=2928305",
-     "t": "2026-12-21T14:02:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "관절염",
    "kind": "질환·증상",
    "count": 4,
@@ -904,31 +868,30 @@
    ]
   },
   {
-   "name": "커피",
-   "kind": "식품·제철",
+   "name": "걷기",
+   "kind": "운동·생활",
    "count": 3,
    "angles": [
-    "먹는 법",
-    "효능"
+    "부작용"
    ],
    "items": [
     {
-     "title": "\"커피 마시면 화장실 직행\" 기분 탓 아니었다…전문의가 밝힌 진실",
-     "link": "https://www.mt.co.kr/thebio/2026/12/22/2026122213441982684",
-     "t": "2026-12-22T13:59:00+09:00",
-     "by": "mt.co.kr"
+     "title": "성동구, 건강 동행 지킴이 하반기 역량교육…걷기·세라밴드 체조 실습",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791874",
+     "t": "2026-12-24T10:52:00+09:00",
+     "by": "gukjenews.com"
     },
     {
-     "title": "물보다 더 효과 적?…\"커피 마시면 쾌변\" 과학적 근거 있었다",
-     "link": "https://www.mt.co.kr/thebio/2026/12/22/2026122213441982684",
-     "t": "2026-12-22T13:59:00+09:00",
-     "by": "mt.co.kr"
+     "title": "평택시, '1530 걷기·근력운동 챌린지' 1기 참가자 모집",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468430",
+     "t": "2026-12-23T14:30:00+09:00",
+     "by": "queen.co.kr"
     },
     {
-     "title": "커피 마시면 심장이 '쿵쾅쿵쾅' 방망이질…'부정맥' 경고 신호",
-     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60502",
-     "t": "2026-12-21T13:58:00+09:00",
-     "by": "koreahealthlog.com"
+     "title": "구성환, 걷기 후 ‘햄버거 세 개’ 주문… 운동 후 보상심리의 위험성",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301133.html",
+     "t": "2026-12-23T10:58:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   },
@@ -1058,6 +1021,28 @@
      "link": "https://www.itbiznews.com/news/articleView.html?idxno=235681",
      "t": "2026-12-23T13:44:00+09:00",
      "by": "itbiznews.com"
+    }
+   ]
+  },
+  {
+   "name": "비타민D",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "햇빛 부족한 겨울철…'비타민D 3000IU 플러스' 주목",
+     "link": "https://www.dailypharm.com/user/news/345998?REFERER=NP",
+     "t": "2026-12-22T11:28:00+09:00",
+     "by": "dailypharm.com"
+    },
+    {
+     "title": "“햇볕 잘 드는 거실서 비타민D 충전”… 아무런 효과 없다고?",
+     "link": "https://kormedi.com/?p=2924839",
+     "t": "2026-12-22T10:27:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   }

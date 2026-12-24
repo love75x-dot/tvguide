@@ -1,7 +1,515 @@
 {
  "date": "2026-12-24",
- "updated": "2026-12-24T13:08:44.912613+09:00",
+ "updated": "2026-12-24T14:10:52.090015+09:00",
  "articles": [
+  {
+   "title": "[오피셜] \"내 축구 인생의 전부\"… 서울 이랜드, U-12부터 U-18까지 거친...",
+   "link": "https://www.besteleven.com/news/articleView.html?idxno=315172",
+   "t": "2026-12-24T14:17:00+09:00",
+   "by": "besteleven.com",
+   "tags": [
+    "축구"
+   ]
+  },
+  {
+   "title": "'MVP 김도영이 8억인데' 파격적인 곽빈 연봉 10억, 왜 이런 결정했을까",
+   "link": "https://www.sportschosun.com/baseball/2026-12-24/202612240100141210010500",
+   "t": "2026-12-24T14:16:00+09:00",
+   "by": "sportschosun.com",
+   "tags": [
+    "해외파",
+    "야구"
+   ]
+  },
+  {
+   "title": "주요 게임사 연말연시 이벤트 톺아보기",
+   "link": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89859",
+   "t": "2026-12-24T14:16:00+09:00",
+   "by": "ekoreanews.co.kr",
+   "tags": [
+    "야구"
+   ]
+  },
+  {
+   "title": "여자 월드컵 마지막 3개국, 내년 2월 26일 결정…한국 상대도 확정",
+   "link": "https://www.etoday.co.kr/news/view/2665132",
+   "t": "2026-12-24T14:14:00+09:00",
+   "by": "etoday.co.kr",
+   "tags": [
+    "국가대표",
+    "축구"
+   ]
+  },
+  {
+   "title": "더클라세움, 헤어케어 브랜드 '디플란타' 샴푸 리뉴얼 출시",
+   "link": "https://www.abcn.kr/news/articleView.html?idxno=95993",
+   "t": "2026-12-24T14:14:00+09:00",
+   "by": "abcn.kr",
+   "tags": [
+    "기타 종목"
+   ]
+  },
+  {
+   "title": "[공식발표] \"서울E는 축구 인생의 전부… 승격 보답하겠다!\" '성골 유스...",
+   "link": "http://www.footballist.co.kr/news/articleView.html?idxno=218232",
+   "t": "2026-12-24T14:13:00+09:00",
+   "by": "footballist.co.kr",
+   "tags": [
+    "축구"
+   ]
+  },
+  {
+   "title": "8억5천만 뷰 '흔한 빙의물인 줄 알았다' 日 애니메이션화[웹툰소식]",
+   "link": "https://www.nocutnews.co.kr/news/6626838?utm_source=naver&utm_medium=article&utm_campaign=20261224141215",
+   "t": "2026-12-24T14:13:00+09:00",
+   "by": "nocutnews.co.kr",
+   "tags": [
+    "기타 종목"
+   ]
+  },
+  {
+   "title": "[오피셜] 대전 팬들 위한 크리스마스 선물...'대전의 왕+낭만 상징' 마사...",
+   "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701398",
+   "t": "2026-12-24T14:10:00+09:00",
+   "by": "interfootball.co.kr",
+   "tags": [
+    "축구"
+   ]
+  },
+  {
+   "title": "[공식발표] \"피, 땀, 눈물 바치겠다\" 충북청주, '187cm 득점왕 출신 수비...",
+   "link": "http://www.osen.co.kr/article/G1112927128",
+   "t": "2026-12-24T14:10:00+09:00",
+   "by": "osen.co.kr",
+   "tags": [
+    "축구"
+   ]
+  },
+  {
+   "title": "스포츠부터 일상 속 소비까지…유통업계, 함께하는 나눔으로 연말 온기...",
+   "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217299",
+   "t": "2026-12-24T14:10:00+09:00",
+   "by": "thefirstmedia.net",
+   "tags": [
+    "골프"
+   ]
+  },
+  {
+   "title": "'1부 리그 승격' 수원FC, 박건하 감독과 재계약",
+   "link": "https://www.news1.kr/sports/soccer/6397975",
+   "t": "2026-12-24T14:09:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "축구"
+   ]
+  },
+  {
+   "title": "' 피겨 왕자' 차준환, 첫 MC 진행 잘하네..'만능 엔터테이너' 새 출발",
+   "link": "https://www.starnewskorea.com/star/2026/12/24/2026122414034075990",
+   "t": "2026-12-24T14:09:00+09:00",
+   "by": "starnewskorea.com",
+   "tags": [
+    "기타 종목"
+   ]
+  },
+  {
+   "title": "수원FC, ' K리그 1' 복귀 이끈 박건하 감독과 재계약…\"도전자의 마음\"",
+   "link": "http://www.yonhapnewstv.co.kr/news/AKR20261224140810L29",
+   "t": "2026-12-24T14:08:00+09:00",
+   "by": "yonhapnewstv.co.kr",
+   "tags": [
+    "축구"
+   ]
+  },
+  {
+   "title": "두산 에이스 곽빈, 2027시즌 '연봉 10억 원' 계약",
+   "link": "https://www.insight.co.kr/news/587422",
+   "t": "2026-12-24T14:06:00+09:00",
+   "by": "insight.co.kr",
+   "tags": [
+    "국가대표"
+   ]
+  },
+  {
+   "title": "손흥민과 우승하고도 경질됐는데…포스테코글루, 이번엔 호날두와 정상...",
+   "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102744",
+   "t": "2026-12-24T14:05:00+09:00",
+   "by": "fourfourtwo.co.kr",
+   "tags": [
+    "국가대표",
+    "해외파",
+    "축구"
+   ]
+  },
+  {
+   "title": "'누가 보면 같은 팀인 줄 알겠네' 상대 팀 감독과 어깨동무한 선수, 휘슬...",
+   "link": "https://www.mydaily.co.kr/page/view/2026122413562573390",
+   "t": "2026-12-24T14:05:00+09:00",
+   "by": "mydaily.co.kr",
+   "tags": [
+    "국가대표",
+    "배구·농구"
+   ]
+  },
+  {
+   "title": "[공식발표] U-12부터 프로까지 키워냈다! 서울E, '성골 유스' 손혁찬과 ...",
+   "link": "http://www.osen.co.kr/article/G1112927123",
+   "t": "2026-12-24T14:04:00+09:00",
+   "by": "osen.co.kr",
+   "tags": [
+    "축구"
+   ]
+  },
+  {
+   "title": "‘韓 국대’ 오현규, 英 프리미어리그 입성 끝내 어려울 것, 소속팀 이별...",
+   "link": "https://sports.khan.co.kr/article/202612241402003?pt=nv",
+   "t": "2026-12-24T14:02:00+09:00",
+   "by": "sports.khan.co.kr",
+   "tags": [
+    "국가대표",
+    "축구"
+   ]
+  },
+  {
+   "title": "'ML 78승' 역시 韓 레전드! 류현진, 메이저리그 '평생 입장권' 선물 받았...",
+   "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026581",
+   "t": "2026-12-24T14:02:00+09:00",
+   "by": "spotvnews.co.kr",
+   "tags": [
+    "야구"
+   ]
+  },
+  {
+   "title": "[오피셜] '32경기 단 4패' 승격 약속 지켰다! 수원FC, 박건하 감독과 재...",
+   "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026578",
+   "t": "2026-12-24T14:01:00+09:00",
+   "by": "spotvnews.co.kr",
+   "tags": [
+    "축구"
+   ]
+  },
+  {
+   "title": "[오피셜] 수원을 1부 리그 복귀시킨 사령탑 박건하 감독, 재계약 “팬들...",
+   "link": "https://sports.khan.co.kr/article/202612241400003?pt=nv",
+   "t": "2026-12-24T14:01:00+09:00",
+   "by": "sports.khan.co.kr",
+   "tags": [
+    "축구"
+   ]
+  },
+  {
+   "title": "'메가 대체' 현대건설, 새 아시아쿼터 미들블로커로 가닥…호주 워커 후...",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=854877",
+   "t": "2026-12-24T14:00:00+09:00",
+   "by": "jemin.com",
+   "tags": [
+    "국가대표",
+    "배구·농구"
+   ]
+  },
+  {
+   "title": "현대모비스 김건하, 몽골리그 진출",
+   "link": "https://basketkorea.com/news/newsview.php?ncode=1065589079961792",
+   "t": "2026-12-24T14:00:00+09:00",
+   "by": "basketkorea.com",
+   "tags": [
+    "배구·농구"
+   ]
+  },
+  {
+   "title": "트랙맨 레인지, 분당·판교권 첫 도입…JB골프클럽 서현에 자리",
+   "link": "https://www.m-i.kr/news/articleView.html?idxno=2035179",
+   "t": "2026-12-24T14:00:00+09:00",
+   "by": "m-i.kr",
+   "tags": [
+    "골프"
+   ]
+  },
+  {
+   "title": "설인아, 초등학생과 쇼트트랙 맞대결…1번 주자 출격 (무쇠소녀단3)",
+   "link": "https://sports.donga.com/ent/article/all/20261224/135261920/1",
+   "t": "2026-12-24T14:00:00+09:00",
+   "by": "sports.donga.com",
+   "tags": [
+    "기타 종목"
+   ]
+  },
+  {
+   "title": "\"저 이런 거 처음 봅니다!\" KBL 올 시즌 최고의 명승부…끝날 때마다 터...",
+   "link": "https://news.jtbc.co.kr/article/NB12334661?influxDiv=NAVER",
+   "t": "2026-12-24T13:59:00+09:00",
+   "by": "jtbc.co.kr",
+   "tags": [
+    "배구·농구"
+   ]
+  },
+  {
+   "title": "日 축구, 아시아 떠나 유럽으로 간다? '카타르 편애·부패 의혹' AFC 탈퇴...",
+   "link": "http://www.osen.co.kr/article/G1112927061",
+   "t": "2026-12-24T13:56:00+09:00",
+   "by": "osen.co.kr",
+   "tags": [
+    "국가대표"
+   ]
+  },
+  {
+   "title": "조던·정지윤 쌍포 나란히 폭발한 현대건설, IBK 기업은행 꺾었다(종합...",
+   "link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553812633",
+   "t": "2026-12-24T13:55:00+09:00",
+   "by": "sportalkorea.com",
+   "tags": [
+    "배구·농구"
+   ]
+  },
+  {
+   "title": "일화, 맥콜 존 적립금 3000만원 기부…문화소외계층에 희망 전달",
+   "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318527",
+   "t": "2026-12-24T13:54:00+09:00",
+   "by": "straightnews.co.kr",
+   "tags": [
+    "골프"
+   ]
+  },
+  {
+   "title": "[공식발표] ' KBL 역대 최연소 더블더블' 현대모비스 김건하, 몽골리그 진...",
+   "link": "http://www.osen.co.kr/article/G1112927117",
+   "t": "2026-12-24T13:53:00+09:00",
+   "by": "osen.co.kr",
+   "tags": [
+    "배구·농구"
+   ]
+  },
+  {
+   "title": "집에서도, 코트에서도 서로의 ‘가장 든든한 스파링 파트너’ 의정부 S...",
+   "link": "https://basketkorea.com/news/newsview.php?ncode=1065588606359878",
+   "t": "2026-12-24T13:52:00+09:00",
+   "by": "basketkorea.com",
+   "tags": [
+    "국가대표"
+   ]
+  },
+  {
+   "title": "수원FC, ‘K리그1 승격 주역’ 박건하 감독과 재계약",
+   "link": "https://www.etoday.co.kr/news/view/2665113",
+   "t": "2026-12-24T13:50:00+09:00",
+   "by": "etoday.co.kr",
+   "tags": [
+    "국가대표",
+    "축구"
+   ]
+  },
+  {
+   "title": "[오피셜] ' KBL 역대 최연소 더블-더블' 현대모비스 로컬 보이 유망주 김...",
+   "link": "http://www.rookie.co.kr/news/articleView.html?idxno=133080",
+   "t": "2026-12-24T13:50:00+09:00",
+   "by": "rookie.co.kr",
+   "tags": [
+    "배구·농구"
+   ]
+  },
+  {
+   "title": "'37세' 투수 스가노, MLB 직장폐쇄로 日 요미우리 복귀",
+   "link": "https://www.news1.kr/sports/overseas-baseball/6397938",
+   "t": "2026-12-24T13:49:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "야구"
+   ]
+  },
+  {
+   "title": "‘울산 로컬 보이’ 김건하의 새로운 도전…몽골 1부리그 투시그 바가나...",
+   "link": "https://m.sports.naver.com/basketball/article/065/0000306738",
+   "t": "2026-12-24T13:49:00+09:00",
+   "by": "",
+   "tags": [
+    "배구·농구"
+   ]
+  },
+  {
+   "title": "호날두, 통산 992호 골 터뜨리며 알나스르에 사우디 슈퍼컵 우승 안겨",
+   "link": "https://www.donga.com/news/Sports/article/all/20261224/135261112/1",
+   "t": "2026-12-24T13:47:00+09:00",
+   "by": "donga.com",
+   "tags": [
+    "국가대표"
+   ]
+  },
+  {
+   "title": "'강등 1년 만에 다시 1부로' 수원FC, 승격 이끈 박건하 감독과 재계약",
+   "link": "https://www.maniareport.com/view.php?ud=2026122411435544776cf2d78c68_19",
+   "t": "2026-12-24T13:45:00+09:00",
+   "by": "maniareport.com",
+   "tags": [
+    "축구"
+   ]
+  },
+  {
+   "title": "김현아, 여자 야구 꿈나무 119명에게 크리스마스 선물",
+   "link": "https://www.donga.com/news/Sports/article/all/20261224/135261691/1",
+   "t": "2026-12-24T13:42:00+09:00",
+   "by": "donga.com",
+   "tags": [
+    "국가대표"
+   ]
+  },
+  {
+   "title": "호날두, 역전골 기록하며 슈퍼컵 우승 견인... '1000골 고지 눈 앞'",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201572",
+   "t": "2026-12-24T13:42:00+09:00",
+   "by": "ggilbo.com",
+   "tags": [
+    "국가대표"
+   ]
+  },
+  {
+   "title": "김주원, NC와 10년 310억 초대형 계약… KBO 몸값 과열 논란",
+   "link": "https://www.newstnt.com/news/articleView.html?idxno=735692",
+   "t": "2026-12-24T13:42:00+09:00",
+   "by": "newstnt.com",
+   "tags": [
+    "야구"
+   ]
+  },
+  {
+   "title": "전우들이여, 성탄절은 미풍양속 해치는 날이 아니다",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=762187",
+   "t": "2026-12-24T13:40:00+09:00",
+   "by": "econovill.com",
+   "tags": [
+    "해외파"
+   ]
+  },
+  {
+   "title": "두산 에이스 곽빈, 내년 연봉 '10억원' 사인…구단 비FA 역대 최고",
+   "link": "https://www.sidae.com/article/2026122413264956886",
+   "t": "2026-12-24T13:37:00+09:00",
+   "by": "sidae.com",
+   "tags": [
+    "국가대표"
+   ]
+  },
+  {
+   "title": "두산 곽빈, 연봉 10억 원 계약…구단 역대 비FA 최고액",
+   "link": "https://www.etoday.co.kr/news/view/2665096",
+   "t": "2026-12-24T13:34:00+09:00",
+   "by": "etoday.co.kr",
+   "tags": [
+    "국가대표",
+    "야구"
+   ]
+  },
+  {
+   "title": "[오피셜] '전격 컴백' 158승 에이스 귀환, 우승 승부수 던졌다…\"15년 만...",
+   "link": "https://www.sportschosun.com/baseball/2026-12-24/202612240100140760010467",
+   "t": "2026-12-24T13:33:00+09:00",
+   "by": "sportschosun.com",
+   "tags": [
+    "야구"
+   ]
+  },
+  {
+   "title": "‘ 피겨 잠정 중단’ 차준환, 광폭 연예인 행보 시작‥첫 MC→시트콤 연기",
+   "link": "https://www.newsen.com/news_view.php?uid=202612241322256710",
+   "t": "2026-12-24T13:28:00+09:00",
+   "by": "newsen.com",
+   "tags": [
+    "기타 종목"
+   ]
+  },
+  {
+   "title": "두산 베어스 곽빈, 2027시즌 연봉 10억 원... 비 FA 선수 역대 최고액",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201571",
+   "t": "2026-12-24T13:26:00+09:00",
+   "by": "ggilbo.com",
+   "tags": [
+    "야구"
+   ]
+  },
+  {
+   "title": "[오피셜] 227.9% 대폭등!…곽빈, 연봉 10억 계약 '공식발표'→두산 비FA ...",
+   "link": "https://www.xportsnews.com/article/2231734",
+   "t": "2026-12-24T13:25:00+09:00",
+   "by": "xportsnews.com",
+   "tags": [
+    "국가대표",
+    "야구"
+   ]
+  },
+  {
+   "title": "투수 곽빈, 두산 비FA 선수 최고 연봉 10억원에 계약",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000097600",
+   "t": "2026-12-24T13:25:00+09:00",
+   "by": "jnilbo.com",
+   "tags": [
+    "국가대표"
+   ]
+  },
+  {
+   "title": "K리그 1 대전, '구단 최다 득점' 마사와 재계약",
+   "link": "https://www.newsis.com/view/NISX20261224_0003922514",
+   "t": "2026-12-24T13:24:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "축구"
+   ]
+  },
+  {
+   "title": "[오피셜] ‘낭만 마사’ 동행 이어간다! ‘구단 역대 최다 공포’ 대전...",
+   "link": "https://sports.khan.co.kr/article/202612241323013?pt=nv",
+   "t": "2026-12-24T13:24:00+09:00",
+   "by": "sports.khan.co.kr",
+   "tags": [
+    "축구"
+   ]
+  },
+  {
+   "title": "'1부 승격' 수원FC, 박건하 감독과 재계약",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908461&plink=ORI&cooper=NAVER",
+   "t": "2026-12-24T13:24:00+09:00",
+   "by": "sbs.co.kr",
+   "tags": [
+    "축구"
+   ]
+  },
+  {
+   "title": "‘1년 만에 K리그 1 복귀’ 수원FC, 박건하 감독과 재계약",
+   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747483&ref=A",
+   "t": "2026-12-24T13:19:00+09:00",
+   "by": "kbs.co.kr",
+   "tags": [
+    "축구"
+   ]
+  },
+  {
+   "title": "\"일본은 17세도 A 대표팀 축구를 한다\"… 무명 선수 출신 U-17 사령탑의 '...",
+   "link": "https://www.joongang.co.kr/article/25490565",
+   "t": "2026-12-24T13:18:00+09:00",
+   "by": "joongang.co.kr",
+   "tags": [
+    "국가대표",
+    "축구"
+   ]
+  },
+  {
+   "title": "'한국인 전멸' PL에서 또 살아남은 '늦깎이 노력파' 일본 공격수! 사카모...",
+   "link": "http://www.footballist.co.kr/news/articleView.html?idxno=218230",
+   "t": "2026-12-24T13:17:00+09:00",
+   "by": "footballist.co.kr",
+   "tags": [
+    "국가대표",
+    "해외파"
+   ]
+  },
+  {
+   "title": "오현규 이적 안 된다, 베식타시 '핵심 선수 3인'으로 지목... 영입 제안...",
+   "link": "https://www.starnewskorea.com/sports/2026/12/24/2026122412362815520",
+   "t": "2026-12-24T13:11:00+09:00",
+   "by": "starnewskorea.com",
+   "tags": [
+    "국가대표",
+    "축구"
+   ]
+  },
   {
    "title": "[세계청년대회 D-222] 대한민국과 세계의 문화 음악으로 '맞손'",
    "link": "https://www.public25.com/news/articleView.html?idxno=60852",
@@ -100,8 +608,8 @@
    "t": "2026-12-24T13:00:00+09:00",
    "by": "sisunnews.co.kr",
    "tags": [
-    "축구",
-    "기타 종목"
+    "기타 종목",
+    "축구"
    ]
   },
   {
@@ -234,6 +742,15 @@
   },
   {
    "title": "이마트·스타벅스 잇단 노조 반발…'정용진 성과경영' 시험대",
+   "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331165",
+   "t": "2026-12-24T12:30:00+09:00",
+   "by": "pointdaily.co.kr",
+   "tags": [
+    "야구"
+   ]
+  },
+  {
+   "title": "이마트·스타벅스 잇단 노조 반발…신세계 '성과경영' 시험대",
    "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331165",
    "t": "2026-12-24T12:30:00+09:00",
    "by": "pointdaily.co.kr",
@@ -3137,518 +3654,6 @@
    "by": "spotvnews.co.kr",
    "tags": [
     "야구"
-   ]
-  },
-  {
-   "title": "샘 커, 6개월 만에 첼시 복귀…2030년까지 계약",
-   "link": "https://www.bntnews.co.kr/article/view/bnt202612240014",
-   "t": "2026-12-24T07:12:00+09:00",
-   "by": "bntnews.co.kr",
-   "tags": [
-    "국가대표",
-    "축구"
-   ]
-  },
-  {
-   "title": "김예원 치어리더 '치명적인 섹시 산타걸로 변신' [엑's 숏폼]",
-   "link": "https://www.xportsnews.com/article/2231660",
-   "t": "2026-12-24T07:08:00+09:00",
-   "by": "xportsnews.com",
-   "tags": [
-    "배구·농구"
-   ]
-  },
-  {
-   "title": "“천문학적 돈, 다 어디로 갔나?” 손흥민 이 너무 그리운 세계 축구 팬...",
-   "link": "https://sports.khan.co.kr/article/202612240707003?pt=nv",
-   "t": "2026-12-24T07:07:00+09:00",
-   "by": "sports.khan.co.kr",
-   "tags": [
-    "해외파"
-   ]
-  },
-  {
-   "title": "“심각하게 추락했다” 손흥민 이 너무 그리운 세계 축구 팬들···“PL ...",
-   "link": "https://sports.khan.co.kr/article/202612240707003?pt=nv",
-   "t": "2026-12-24T07:07:00+09:00",
-   "by": "sports.khan.co.kr",
-   "tags": [
-    "해외파"
-   ]
-  },
-  {
-   "title": "FC서울, 김기동 체제로 1월 4일 일본 전지훈련 출발…계약 기간 2년설 제...",
-   "link": "https://www.wikitree.co.kr/articles/1185945",
-   "t": "2026-12-24T07:06:00+09:00",
-   "by": "wikitree.co.kr",
-   "tags": [
-    "축구"
-   ]
-  },
-  {
-   "title": "[오늘의 주요일정·24일] 최태원·노소영 재산분할 소송 재상고심 선고",
-   "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248884",
-   "t": "2026-12-24T07:04:00+09:00",
-   "by": "safetimes.co.kr",
-   "tags": [
-    "해외파"
-   ]
-  },
-  {
-   "title": "'평창 금' 자기토바, 7년 만에 현역 은퇴 공식 선언…\"문은 닫지 않는다...",
-   "link": "https://www.jemin.com/news/articleView.html?idxno=854747",
-   "t": "2026-12-24T07:04:00+09:00",
-   "by": "jemin.com",
-   "tags": [
-    "기타 종목"
-   ]
-  },
-  {
-   "title": "호날두, 통산 992호 골로 알나스르 슈퍼컵 우승 견인",
-   "link": "https://www.yna.co.kr/view/AKR20261224011400007?input=1195m",
-   "t": "2026-12-24T07:03:00+09:00",
-   "by": "yna.co.kr",
-   "tags": [
-    "국가대표"
-   ]
-  },
-  {
-   "title": "32점 넣고도 수비 고민… 박지수 “어떻게 하면 더 잘 막을까”",
-   "link": "https://www.sportsworldi.com/newsView/20261224500368",
-   "t": "2026-12-24T07:02:00+09:00",
-   "by": "sportsworldi.com",
-   "tags": [
-    "국가대표"
-   ]
-  },
-  {
-   "title": "'1,000골까지 단 8골 남았다!'… 호날두, 992호골 기록→ 사우디 슈퍼컵...",
-   "link": "https://www.besteleven.com/news/articleView.html?idxno=315152",
-   "t": "2026-12-24T07:01:00+09:00",
-   "by": "besteleven.com",
-   "tags": [
-    "국가대표"
-   ]
-  },
-  {
-   "title": "310억을 안겨주고도 1년 뒤 보내준다… NC는 이 계약으로 무엇을 노렸고...",
-   "link": "https://www.fnnews.com/news/202612240516325970",
-   "t": "2026-12-24T07:01:00+09:00",
-   "by": "fnnews.com",
-   "tags": [
-    "야구"
-   ]
-  },
-  {
-   "title": "[오피셜] 손흥민 등 '한국 국가대표' 선수들 수없이 지도한 '친한파' 감...",
-   "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102730",
-   "t": "2026-12-24T07:00:00+09:00",
-   "by": "fourfourtwo.co.kr",
-   "tags": [
-    "국가대표",
-    "해외파"
-   ]
-  },
-  {
-   "title": "'수원FC 승격 수문장' 양한빈 \"지금까지 경기 다 뛰면서 뭔가를 이뤄본...",
-   "link": "http://www.footballist.co.kr/news/articleView.html?idxno=218209",
-   "t": "2026-12-24T07:00:00+09:00",
-   "by": "footballist.co.kr",
-   "tags": [
-    "축구"
-   ]
-  },
-  {
-   "title": "'16골 6도움' 수원 FC 승격 선봉장 프리조, \"완전 이적 협상 중, 브라질...",
-   "link": "https://www.besteleven.com/news/articleView.html?idxno=315151",
-   "t": "2026-12-24T06:55:00+09:00",
-   "by": "besteleven.com",
-   "tags": [
-    "축구"
-   ]
-  },
-  {
-   "title": "한화 류지현의 페어한 판단?...페라자 버리고 페어차일드 선택한 진짜 ...",
-   "link": "https://www.maniareport.com/view.php?ud=20261224065115524891b55a0d56_19",
-   "t": "2026-12-24T06:52:00+09:00",
-   "by": "maniareport.com",
-   "tags": [
-    "국가대표",
-    "야구"
-   ]
-  },
-  {
-   "title": "'특혜 논란' 태리는 취소, 윤후는 정식 게스트…엇갈린 2세 무대",
-   "link": "https://www.sportschosun.com/entertainment/2026-12-24/202612240100139280010382",
-   "t": "2026-12-24T06:51:00+09:00",
-   "by": "sportschosun.com",
-   "tags": [
-    "기타 종목",
-    "해외파"
-   ]
-  },
-  {
-   "title": "'꿈의 1000골' 진짜 코앞! 호날두 '무려' 992호골 대기록... 사우디 슈퍼...",
-   "link": "https://www.starnewskorea.com/sports/2026/12/24/2026122405575791898",
-   "t": "2026-12-24T06:49:00+09:00",
-   "by": "starnewskorea.com",
-   "tags": [
-    "국가대표"
-   ]
-  },
-  {
-   "title": "'韓 올해의 선수' 이강인 이적하자마자 불명예 역사 쓰였다…\"아틀레티...",
-   "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701357",
-   "t": "2026-12-24T06:45:00+09:00",
-   "by": "interfootball.co.kr",
-   "tags": [
-    "해외파"
-   ]
-  },
-  {
-   "title": "'오현규 VS 히샬리송 전격 성사됐다!' 히샬리송, 튀르키예리그 진출…3...",
-   "link": "http://www.osen.co.kr/article/G1112926829",
-   "t": "2026-12-24T06:32:00+09:00",
-   "by": "osen.co.kr",
-   "tags": [
-    "국가대표",
-    "해외파"
-   ]
-  },
-  {
-   "title": "초대박! 라민 야말과 어깨 나란히, 韓 선수 유일 쾌거...최가온, 2026년 ...",
-   "link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553809716",
-   "t": "2026-12-24T06:31:00+09:00",
-   "by": "sportalkorea.com",
-   "tags": [
-    "기타 종목"
-   ]
-  },
-  {
-   "title": "충격! 손흥민 과 MLS 누비더니 맨유로 향하나...\"마테타로는 부족해! 레반...",
-   "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102728",
-   "t": "2026-12-24T06:30:00+09:00",
-   "by": "fourfourtwo.co.kr",
-   "tags": [
-    "해외파"
-   ]
-  },
-  {
-   "title": "김주원에 '310억' 안긴 NC \" FA 2번으로 생각하면 크지 않은 금액\"",
-   "link": "https://www.news1.kr/sports/baseball/6397038",
-   "t": "2026-12-24T06:30:00+09:00",
-   "by": "news1.kr",
-   "tags": [
-    "야구"
-   ]
-  },
-  {
-   "title": "'310억 김주원'만 화제인줄 알았는데…NC팬들 최고 화두인 '이 논란'[초...",
-   "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945820",
-   "t": "2026-12-24T06:30:00+09:00",
-   "by": "sports.hankooki.com",
-   "tags": [
-    "야구"
-   ]
-  },
-  {
-   "title": "◇내일의 경기(25일)",
-   "link": "https://www.yna.co.kr/view/AKR20261223091600007?input=1195m",
-   "t": "2026-12-24T06:15:00+09:00",
-   "by": "yna.co.kr",
-   "tags": [
-    "배구·농구"
-   ]
-  },
-  {
-   "title": "고우석, 이종범 딸 이가현과 사귄 당일 오빠 이정후 에 전화 “아무렇지...",
-   "link": "https://www.newsen.com/news_view.php?uid=202612240301566110",
-   "t": "2026-12-24T06:13:00+09:00",
-   "by": "newsen.com",
-   "tags": [
-    "해외파"
-   ]
-  },
-  {
-   "title": "이 보다 먹먹한 이별 없다...LG팬 울컥하게 만든 잠실구장 마지막 인사...",
-   "link": "http://www.osen.co.kr/article/G1112926968",
-   "t": "2026-12-24T06:12:00+09:00",
-   "by": "osen.co.kr",
-   "tags": [
-    "야구"
-   ]
-  },
-  {
-   "title": "김민재 가 독일 국가대표 밀어내자 우파메카노도 입 열었다…\"빅클럽이...",
-   "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701356",
-   "t": "2026-12-24T06:10:00+09:00",
-   "by": "interfootball.co.kr",
-   "tags": [
-    "해외파"
-   ]
-  },
-  {
-   "title": "김도영 400~500억원 초장기계약? ML 1억달러↑찜 했으니 즐거운 상상에 ...",
-   "link": "https://www.mydaily.co.kr/page/view/2026122403480419069",
-   "t": "2026-12-24T06:10:00+09:00",
-   "by": "mydaily.co.kr",
-   "tags": [
-    "야구",
-    "해외파"
-   ]
-  },
-  {
-   "title": "김주원 NC 310억 계약… KBO 역대 최고액",
-   "link": "https://www.bntnews.co.kr/article/view/bnt202612240004",
-   "t": "2026-12-24T06:08:00+09:00",
-   "by": "bntnews.co.kr",
-   "tags": [
-    "야구"
-   ]
-  },
-  {
-   "title": "야구 관심 없던 고우석 아들, 몸값 1610억 삼촌 이정후 레슨에 흥미 UP‥...",
-   "link": "https://www.newsen.com/news_view.php?uid=202612232001156110",
-   "t": "2026-12-24T06:06:00+09:00",
-   "by": "newsen.com",
-   "tags": [
-    "해외파"
-   ]
-  },
-  {
-   "title": "'韓 사상 최대규모' 김주원 310억 계약, 日 열도 깜짝! 도대체 왜? \"일본...",
-   "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026378",
-   "t": "2026-12-24T06:06:00+09:00",
-   "by": "spotvnews.co.kr",
-   "tags": [
-    "야구"
-   ]
-  },
-  {
-   "title": "'성탄 선물 받으러 농구장으로' 크리스마스 빅매치에 이벤트도 풍성…소...",
-   "link": "https://www.sportschosun.com/basketball/2026-12-23/202612240100137960010307",
-   "t": "2026-12-24T06:03:00+09:00",
-   "by": "sportschosun.com",
-   "tags": [
-    "국가대표"
-   ]
-  },
-  {
-   "title": "신세계백화점 센텀시티, ‘신인감독 김연경2’ 팝업…부산서 첫선",
-   "link": "https://www.viva100.com/article/20261223501124",
-   "t": "2026-12-24T06:02:00+09:00",
-   "by": "viva100.com",
-   "tags": [
-    "배구·농구"
-   ]
-  },
-  {
-   "title": "29팀 중 17팀이 선택한 태국, K리그 동계전지훈련지로 여전한 인기…현...",
-   "link": "https://sports.donga.com/sports/article/all/20261223/135256996/1",
-   "t": "2026-12-24T06:01:00+09:00",
-   "by": "sports.donga.com",
-   "tags": [
-    "축구"
-   ]
-  },
-  {
-   "title": "'현역 빅리거→ERA 5.15' 한화 팬들에 실망 안긴 MLB 22승 우완, 이적 후...",
-   "link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553810224",
-   "t": "2026-12-24T06:01:00+09:00",
-   "by": "sportalkorea.com",
-   "tags": [
-    "야구"
-   ]
-  },
-  {
-   "title": "신세계 센텀시티, '신인감독 김연경2' 팝업 연다",
-   "link": "http://www.inews24.com/view/9991513",
-   "t": "2026-12-24T06:01:00+09:00",
-   "by": "inews24.com",
-   "tags": [
-    "배구·농구"
-   ]
-  },
-  {
-   "title": "황희찬 은사 경질하더니 英 수석코치 선임 임박… EPL 19위 입스위치 타...",
-   "link": "https://www.besteleven.com/news/articleView.html?idxno=315147",
-   "t": "2026-12-24T06:00:00+09:00",
-   "by": "besteleven.com",
-   "tags": [
-    "국가대표",
-    "축구"
-   ]
-  },
-  {
-   "title": "[여성신문 선정 2026년 올해의 인물] 배드민턴 전설 안세영",
-   "link": "https://www.womennews.co.kr/news/articleView.html?idxno=285966",
-   "t": "2026-12-24T06:00:00+09:00",
-   "by": "womennews.co.kr",
-   "tags": [
-    "국가대표",
-    "기타 종목"
-   ]
-  },
-  {
-   "title": "[헐크 이만수의 힘] 야구 는 끝나도 인생의 야구 는 끝나지 않는다… 은퇴...",
-   "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029466",
-   "t": "2026-12-24T06:00:00+09:00",
-   "by": "nbntv.co.kr",
-   "tags": [
-    "야구"
-   ]
-  },
-  {
-   "title": "신세계百 센텀시티, '신인감독 김연경2' 팝업…원더독스 라커룸 재현",
-   "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143024",
-   "t": "2026-12-24T06:00:00+09:00",
-   "by": "e-science.co.kr",
-   "tags": [
-    "배구·농구"
-   ]
-  },
-  {
-   "title": "신세계백화점, 센텀시티서 부산 첫 ‘신인감독 김연경’ 팝업 연다",
-   "link": "https://www.etoday.co.kr/news/view/2664782",
-   "t": "2026-12-24T06:00:00+09:00",
-   "by": "etoday.co.kr",
-   "tags": [
-    "배구·농구"
-   ]
-  },
-  {
-   "title": "신세계백화점 센텀시티, ‘신인감독 김연경2’ 부산 첫 팝업 운영",
-   "link": "https://www.inthenews.co.kr/news/article.html?no=96339",
-   "t": "2026-12-24T06:00:00+09:00",
-   "by": "inthenews.co.kr",
-   "tags": [
-    "배구·농구"
-   ]
-  },
-  {
-   "title": "신세계百, 부산지역 첫 '신인감독 김연경2' 팝업 선봬",
-   "link": "https://www.news1.kr/industry/distribution/6396966",
-   "t": "2026-12-24T06:00:00+09:00",
-   "by": "news1.kr",
-   "tags": [
-    "배구·농구"
-   ]
-  },
-  {
-   "title": "신세계 센텀시티, 김연경 '원더독스' 팝업…26일부터 내년 1월 3일까지",
-   "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307701",
-   "t": "2026-12-24T06:00:00+09:00",
-   "by": "newsquest.co.kr",
-   "tags": [
-    "배구·농구"
-   ]
-  },
-  {
-   "title": "신세계百 센텀시티서 '신인감독 김연경2' 팝업…라커룸 재현",
-   "link": "https://www.yna.co.kr/view/AKR20261223148500030?input=1195m",
-   "t": "2026-12-24T06:00:00+09:00",
-   "by": "yna.co.kr",
-   "tags": [
-    "배구·농구"
-   ]
-  },
-  {
-   "title": "신세계 센텀시티, '신인감독 김연경2' 팝업스토어 부산 첫선",
-   "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126864",
-   "t": "2026-12-24T06:00:00+09:00",
-   "by": "bbsi.co.kr",
-   "tags": [
-    "배구·농구"
-   ]
-  },
-  {
-   "title": "신세계백화점, '신인감독 김연경2' 팝업… 스포츠 팬덤 공략",
-   "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=734022",
-   "t": "2026-12-24T06:00:00+09:00",
-   "by": "the-biz.co.kr",
-   "tags": [
-    "배구·농구"
-   ]
-  },
-  {
-   "title": "[유통소식] 신세계백화점, 부산서 첫 '신인감독 김연경2' 팝업",
-   "link": "http://www.4th.kr/news/articleView.html?idxno=2124796",
-   "t": "2026-12-24T06:00:00+09:00",
-   "by": "4th.kr",
-   "tags": [
-    "배구·농구"
-   ]
-  },
-  {
-   "title": "신세계 센텀시티, 김연경 '원더독스' 팝업 연다...부산서 첫 선",
-   "link": "http://www.popcornnews.net/news/articleView.html?idxno=145348",
-   "t": "2026-12-24T06:00:00+09:00",
-   "by": "popcornnews.net",
-   "tags": [
-    "배구·농구"
-   ]
-  },
-  {
-   "title": "김연경·원더독스 열기 부산으로…신세계百, 배구 예능 팝업 연다",
-   "link": "https://www.newsis.com/view/NISX20261223_0003921834",
-   "t": "2026-12-24T06:00:00+09:00",
-   "by": "newsis.com",
-   "tags": [
-    "배구·농구"
-   ]
-  },
-  {
-   "title": "신세계 센텀시티에 김연경 '원더독스' 뜬다…부산 첫 팝업",
-   "link": "https://view.asiae.co.kr/article/2026122322271652527",
-   "t": "2026-12-24T06:00:00+09:00",
-   "by": "view.asiae.co.kr",
-   "tags": [
-    "배구·농구"
-   ]
-  },
-  {
-   "title": "[2026년 10대 뉴스] 여성의 정치적 대표성은 ‘진전’…안전망은 여전히...",
-   "link": "https://www.womennews.co.kr/news/articleView.html?idxno=285983",
-   "t": "2026-12-24T06:00:00+09:00",
-   "by": "womennews.co.kr",
-   "tags": [
-    "기타 종목"
-   ]
-  },
-  {
-   "title": "박세영, 누나 박승희에 “평소 행실을 바르게 하든가” 현실남매 티격태...",
-   "link": "https://www.newsen.com/news_view.php?uid=202612240553111710",
-   "t": "2026-12-24T06:00:00+09:00",
-   "by": "newsen.com",
-   "tags": [
-    "기타 종목"
-   ]
-  },
-  {
-   "title": "박승희 동생 박세영 “안현수 선수 전적 밀리지만 코치로 이기고 싶어”...",
-   "link": "https://www.newsen.com/news_view.php?uid=202612240552181710",
-   "t": "2026-12-24T06:00:00+09:00",
-   "by": "newsen.com",
-   "tags": [
-    "기타 종목"
-   ]
-  },
-  {
-   "title": "\"너 러시아에서 도망간 거야?\" 국적 변경 女 피겨 스타, 옛 동료들 질문...",
-   "link": "https://www.xportsnews.com/article/2231635",
-   "t": "2026-12-24T06:00:00+09:00",
-   "by": "xportsnews.com",
-   "tags": [
-    "기타 종목"
-   ]
-  },
-  {
-   "title": "전이경 부재 ‘스피드퀸’ 화성시청에 충격 완패, 안현수 분노‥방출 위...",
-   "link": "https://www.newsen.com/news_view.php?uid=202612240554551710",
-   "t": "2026-12-24T05:59:00+09:00",
-   "by": "newsen.com",
-   "tags": [
-    "기타 종목"
    ]
   }
  ]

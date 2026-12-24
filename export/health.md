@@ -1,23 +1,46 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-24 16:11 (한국 시간)
+갱신: 2026-12-24 17:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 45건) · 많이 다룬 방향: 에 좋은, 부작용
-- **혈당** (질환·증상, 기사 42건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
+- **독감** (질환·증상, 기사 49건) · 많이 다룬 방향: 에 좋은, 부작용
+- **혈당** (질환·증상, 기사 32건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
 - **폐암** (질환·증상, 기사 24건)
 - **유산균** (영양제, 기사 18건) · 많이 다룬 방향: 먹는 법
-- **혈압** (질환·증상, 기사 18건) · 많이 다룬 방향: 에 좋은
 - **다이어트** (운동·생활, 기사 17건) · 많이 다룬 방향: 부작용, 먹는 법
+- **혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 에 좋은
+- **염증** (질환·증상, 기사 12건) · 많이 다룬 방향: 효능, 부작용, 먹는 법
 - **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
-- **당뇨** (질환·증상, 기사 11건)
-- **염증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 먹는 법
 - **김치** (식품·제철, 기사 10건)
 - **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법, 부작용
+- **당뇨** (질환·증상, 기사 10건)
 - **비염** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **감기** (질환·증상, 기사 9건) · 많이 다룬 방향: 효능
-- **고혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
+- **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 효능
+- **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **유방암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 비대면진료 대상·건강정보 조회…건보공단, 지원 서비스 개시 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425094
+- 기미 잡티부터 색소침착까지, 색소 질환 별 레이저 치료 접근법은? (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46497
+- 한국공항공사, 김포공항 근로자 600여 명 한랭 질환 예방 캠페인 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3792586
+- 공무원연금공단, 천안상록리조트 동절기 안전사고 예방 점검…야외 근로... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217344
+- 광주시, 2030년까지 지역 간 건강 격차 해소 추진 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1110795
+- 겨울방학엔 골프·암벽등반 배워볼까… 은평구, 생활체육 특강교실 운영 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/2026/12/24/20261224500249?wlog_tag3=naver
+- 에이티즈 종호, 독감 확진…‘2026 SBS 가요대전’ 불참 [전문] (celuvmedia.com) http://www.celuvmedia.com/article.php?aid=1798098092533143007
+- “몸속 염증 청소해준다”… 구수한 맛 일품인 ‘검은콩차’ 효과 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402085.html
+- 운동 많이 하면 심방세동 위험 커진다?⋯운동량보다 ‘평소 심박수’에... (kormedi.com) https://kormedi.com/?p=2931294
+- "위험 요소 체포하겠어"…아일릿, 행안부와 캠페인 (tf.co.kr) https://news.tf.co.kr/read/entertain/2405484.htm
+- 에이티즈 종호, 독감 으로 스케줄 불참 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612240272
+- 홍삼의 쓴맛을 바꾸다…종근당 건강 , ‘피치홍삼’으로 젊은 직장인 공략 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612241643003?pt=nv
+- 한국공항공사, 김포공항 옥외 근로자 600명에 한랭 질환 예방 캠페인 (financialreview.co.kr) http://www.financialreview.co.kr/news/articleView.html?idxno=47499
+- 에이티즈 종호, 독감 진단…'2026 SBS 가요대전' 불참 [전문] (tvdaily.co.kr) http://www.tvdaily.co.kr/read.php3?aid=17980977261814685010
+- 에이티즈 종호, 독감 확진→스케줄 연기..SBS '가요대전' 불참[공식] (osen.co.kr) http://www.osen.co.kr/article/G1112927210
+- 아일릿, 겨울철 위험 요소 '체포하겠어'…행안부와 안전 캠페인 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=328541
+- "고단백 식단, 좋은 줄만 알았는데"... 의외로 '식사의 질' 낮았다 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71878
+- [공식]스키즈 펠릭스·에이티즈 종호, '가요대전' 못 본다… 독감 확진에... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026684
+- 아임슬리핑, 여성 건강기능식품 ‘영화진’ 출시… 웰니스 시장 진출 (womennews.co.kr) https://www.womennews.co.kr/news/articleView.html?idxno=286090
+- 보훈유공자 찾아 안부 살핀 한화첨단소재, 40명에 영양제 지원 (breaknews.com) http://www.breaknews.com/1263866
+- 국립보건연구원, 메르스치료제 후보물질 비임상 효능 ·안전성 확인 (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=146011
+- 성주군치매안심센터, 어르신 한파 대비 건강관리 강화 (seongjuro.co.kr) https://www.seongjuro.co.kr/news/view.php?idx=61691
+- 한미양행, 식용곤충 유래 고소애, 근육세포 노화 억제 확인 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122416100003641?did=NA
 - 치매 위험 낮추려면…무엇을 먹고, 무엇을 줄여야 할까? (kormedi.com) https://kormedi.com/?p=2930286
 - “집에서도 안심 못 해”… 한랭 질환 자 4명 중 1명은 ‘실내’서 발생 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402066.html
 - 노동장관 “집값 높다고 좋은 아파트 아냐…노동자 대하는 태도도 중요... (biz.chosun.com) https://biz.chosun.com/topics/topics_social/2026/12/24/UYXREPW3ARE7TO3HSTXX6HIX6M/?utm_source=naver&utm_medium=original&utm_campaign=biz
@@ -25,26 +48,3 @@
 - 짝수년생 국가건강검진 12월 31일까지…연말 전 검진 서둘러야 (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=37246
 - “나이 들수록 운동 더 열심히”…96세까지 산 할리우드 전설의 건강 철... (donga.com) https://www.donga.com/news/Health/article/all/20261224/135261009/2
 - 겨울철 심해지는 수면무호흡증…방치하면 ‘급성심장정지’ 위험 (mbnmoney.mbn.co.kr) http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005991376
-- 한국공항公, 추운 날씨 공항 근로자들 '한랭질환' 예방 나서 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261224010010225
-- 에이티즈 종호, 독감 으로 'SBS 가요대전' 불참 [전문] (stoo.com) http://www.stoo.com/article.php?aid=110523234083
-- 계룡시, 찾아가는 건강 교실 운영…경로당 6곳서 60회 운영 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=735829
-- ' 겨울철 위험 체포하겠어'…아일릿, 행안부와 '어린이 안전 캠페인' (etnews.com) https://www.etnews.com/20261224000169
-- 성탄절 뒤 '한파 예고'…이달 한랭 질환 66명·사망 2명 (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231654
-- 에이티즈 종호, 독감 진단…'2026 SBS 가요대전' 불참 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792310
-- 겨울철 심해지는 안면홍조, 모세혈관확장증과 구분해 치료해야 (dhnews.co.kr) https://dhnews.co.kr/news/view/1065594806687249
-- 토요일 서울 아침 영하 13도⋯집 안에서도 저체온증 위험 (kormedi.com) https://kormedi.com/?p=2931182
-- “콜레스테롤 낮추는 효과 확인”… ‘세계에서 가장 비싼’ 향신료 사... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401939.html
-- 바르는 약도, 먹는 약도...제약업계 '사용 편의성'에 승부수 (fnnews.com) https://www.fnnews.com/news/202612221007014340
-- 이인옥 제주도 건강정책팀장 "걷기 실천율 11%p 상승…생활 속 건강습관... (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4127031
-- 민경선 고양시장, 겨울철 감염병 예방부터 현장 대응까지…시민 건강 보... (fieldnews.kr) http://www.fieldnews.kr/news/articleView.html?idxno=34199
-- '메리 한파 크리스마스'…건강한 연휴는 보온부터 (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81379
-- 작은 상처가 절단까지…당뇨발, 신경과 혈관부터 살펴야 (pharmstoday.com) https://www.pharmstoday.com/news/articleView.html?idxno=541431
-- 국산 메르스 치료항체, 동물실험서 생존율 100% … 2029년부터 임상 추진 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450223.html
-- 50세 이상 ‘이곳’ 골절되면 1년 내 사망 위험 9배 이상 높아 (khan.co.kr) https://www.khan.co.kr/article/202612241514001
-- 금으로 루게릭병 치료제 만든다고?⋯美 FDA, 내년 6월 허가 여부 결정 (kormedi.com) https://kormedi.com/?p=2931114
-- 서대문구, 건강증진 평가 2관왕…서울 25개구 중 유일 (newsis.com) https://www.newsis.com/view/NISX20261224_0003923210
-- 암 환자에 산업용 표백제 성분 주입?…美 FDA 임상시험 허용 논란 (kormedi.com) https://kormedi.com/?p=2930770
-- 무거운 짐 반복 운반, 허리·어깨·무릎 근골격계 질환 주의 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04011446645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 평택시민 건강 고민 1위는 ‘운동 부족’… 2027년 건강정책 반영 (gg.newdaily.co.kr) https://gg.newdaily.co.kr/site/data/html/2026/12/24/2026122450190.html
-- [인터뷰] "일상서 호르몬으로 건강 상태 확인" 김성진 식스레터스 대표 (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=760438
-- 추운 겨울철 암 환자 건강 관리, 잘 먹고 잘 자는 기본부터 지켜야 (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=146003

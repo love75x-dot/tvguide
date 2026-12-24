@@ -1,55 +1,55 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-24 16:11 (한국 시간)
+갱신: 2026-12-24 17:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '최초 공개' 심형탁♥사야 "쌍둥이 임신"···하루 동생 생겼다('슈돌... (기사 6건) https://news.nate.com/view/20261223n36347
 - [포토] 오나라 '어딘가 달라진 외모' (기사 8건) https://news.nate.com/view/20261223n33084
 - 수지, 송혜교에 먼저 다가가고 제니에겐 러브콜 받았다…황금 인맥 ... (기사 7건) https://news.nate.com/view/20261223n37769
 - 고은아 월세 훔쳐간 여배우 4년만 소환…실명 추측 난무 "러블리하게 활동 ... (기사 4건) https://news.nate.com/view/20261223n27439
-- 이솔이♥박성광, 20억대 펜트하우스도 2년 만에 안녕…이번엔 사무실까지 ... (기사 2건) https://news.nate.com/view/20261223n36790
-- [포토] 클라라, 아찔한 노출 드레스 (기사 2건) https://news.nate.com/view/20261223n32045
+- 서인영, 재혼 앞두고 자신감 "남편이 초혼이라 손해? 오히려 내가 아까워" ... (기사 3건) https://news.nate.com/view/20261223n33951
 - 아이유, '선결제 강요' 댓글 테러…"대학생들 추위에 떠는데 뭐하냐" 황당... (기사 5건) https://news.nate.com/view/20261223n21105
-- "뭔 개소리야" 장항선, 하루 8천만원 매출 식당 코로나 폐업…"건강악화 거... (기사 4건) https://news.nate.com/view/20261223n36806
+- "뭔 개소리야" 장항선, 하루 8천만원 매출 식당 코로나 폐업…"건강악화 거... (기사 5건) https://news.nate.com/view/20261223n36806
 - "너무 무서웠다…" 수지, '미쓰에이' 데뷔 겁났구나 (기사 5건) https://news.nate.com/view/20261223n37973
 - "에일리, 돈 관리 못 해·게임 현질"…이혼 후 재조명된 최시훈의 경제... (기사 5건) https://news.nate.com/view/20261224n03082
-- 윤남기와 잘 사는 줄…'재혼' 이다은, 자녀 사진 도용 피해 호소 "불쾌하... (기사 1건) https://news.nate.com/view/20261224n03302
 - 김지석, 일본서 얼굴 10바늘 꿰매…父 "뾰루지인 줄 알았다" (기사 1건) https://news.nate.com/view/20261224n03262
-- '이광수♥' 이선빈, 데이트 중 포착됐나…숨길 수 없는 러블리함 (기사 1건) https://news.nate.com/view/20261224n03238
 - "옆집 '핑계고'는 잘하던데…" 눈총받는 방송3사 시상식, 올해라고 다를까... (기사 1건) https://news.nate.com/view/20261224n03072
 - "여에스더 화교다" 계속된 댓글…족보 열어보니 뜻밖의 사실 (기사 2건) https://news.nate.com/view/20261224n03045
 - 217㎝ 최홍만 "승무원 여자친구 등에 내 이니셜 문신해" (기사 1건) https://news.nate.com/view/20261224n03301
 - 타이거JK♥윤미래, 크리스마스 이브에 전한 기쁜 소식…"새롭게 탄생" 새 ... (기사 2건) https://news.nate.com/view/20261224n03968
-- "딸에게 물려줘야지"…박하선, 핑크 트위드에 C사 클래식백까지 '럭셔리 ... (기사 1건) https://news.nate.com/view/20261224n02765
-- 클라라 맞아? 중국풍 얼굴 다 됐네…이혼 후 화려해진 근황[핫피플] (기사 1건) https://news.nate.com/view/20261224n03242
 - 신세경, 10개월 만에 근황 공개…"정신없이 촬영하다 보니" (기사 3건) https://news.nate.com/view/20261224n04544
+- '막영애' 김현숙, 조희대 대법원장 탄핵소추 반발 대학생 공개 응원…"... (기사 1건) https://news.nate.com/view/20261224n04286
+- '56세' 조혜련, ♥2세 연하 남편과 부부관계 예약제…"노쇼는 안 돼" (기사 2건) https://news.nate.com/view/20261224n03263
+- '강원래♥' 김송, 9시간 거상 수술 후 얼굴 공개…붕대도 없이 "생존신... (기사 1건) https://news.nate.com/view/20261224n08784
+- 건강 이상설까지 돌았던 문근영, "다이어트 중"이라더니…몰라보게 반쪽 된... (기사 1건) https://news.nate.com/view/20261224n08181
+- [공식] '김재중 그룹' 멤버, '女들에 접근' 사생활 논란…"보여선 안 될 행... (기사 2건) https://news.nate.com/view/20261224n06072
 
 ## 최근 연예 기사
+- 김준수, 전여친 하니와 10년만 공식석상 재회?…'KBS 연기대상' 뜻밖의 관심집중 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPV3BOX1NkY0x6ejNiM1dDLXl5eTdpUnJxZGtkU1JzUzUtUEtHRjZUZWtqWFJwTW0zT0phM0VrNUlSTlhFcmhsMXp4NGEwTkJFQk5hNzk1eVhvcnRFeVhUaXlFUWZvd0cwUlY4aGtybUQ5RnU2MlFSTEJuS3VLWjlUSHlod0M?oc=5
+- 승률 100% 변호사 한효주, 공명과 13년 만에 재회한 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iV3d4YTl3SmRFT3JkSV9mcjlNempmM1FDOUV5dTNzNjFfcUlTaUlNbnZMaFFVQ214a0F5ME96dGlYLVV4dGROQm9mQXhnS1hyOThIUmpB?oc=5
+- 미 타임지 선정 ‘올해의 K드라마’는 ‘100일의 거짓말’ (경향신문) https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiNWRaX3RuUGFNd2dPN1VFVXFsLXF3eVliZEpLdE1BbWtXQTZyYlREbEhTUGJhcnlrZURJREdVYXlzX0R3d3VBWXEzekRHdzZjNkdRWVZIVEtUQdIBX0FVX3lxTE5jLVFhN1FtWXdha3c1SEt4UlhsNGw0WURVUElsR2ZRZDF4ZDRXMVRWVktDTzNpQVNVeXJPUG9nSmNISnlRUHF1WTlSakxYNHVNQUdkZHlqVTBLd0w3eS1R?oc=5
+- ‘100일의 거짓말’, 美 타임 선정 ‘2026 최고의 K-드라마’ 1위 (더쎈뉴스) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QV3d2SzhqMFJjSEtUbWQ5UmxNTGhuX2R4UXRvVEdzSUFtQTZ1Z25uMmJJdVg3cU5GZjRXZmh4N2kyTTgxLU12WDlhVDVueWtONzJycUJaWElCeGRWcVJvbXl3b1lPNGM?oc=5
+- [신간 콕] K팝·드라마 다음은 뭘까…고삼석 교수가 말하는 '넥스트 한류 영문판' (콕스뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE1jOGJ2N3BFbWlaLVNKeHY4VkJjTUR1WEF1VlNpWTdxVmtwQjlTS0ZmLVhaRlh5b0VUQ2lLZGxTdEhydUVhOVUzamI3aDFvZndNcEV3YjROVVUyRDJSSWFGQjBnNlhtYWl2T3c?oc=5
+- '천천히 강렬하게' 송혜교, 2주 연속 드라마 출연자 화제성 1위 (Chosunbiz) https://news.google.com/rss/articles/CBMihAFBVV95cUxPU2dEbnF4VVRqYTM3aG16UUFDWkR2RGFwM3lWeWhBeTBSSnNjOG85Y1RoUFpvMFVSUnpVWU5lN0RndG9FWnVIaDlsX0RhYjFkbVAzUzc3Y081R1BPRFFvSHdJaVNBZWszUkNlWUROOTVrSkhib2FSTU1FWVdhMEhySFh6WDjSAZgBQVVfeXFMTm5GN05zSVFyRUg4ZDBYQlJ3X2hQTUVpVFhqLUJzQ2hMN2NZTjhVOVk3M1VFUThHR0o0UmJTbVE5RGFqLXJlWVF5c01tMGZXUXplMVpnaGp5X1pqWGlGaTVrRTN5Nmg3Y1hxTy1EbHBaUDdORXFhV2o3YWJxelBZbE9ybE94UWJVU1FKVWxWeS1sUERKUkJnbHc?oc=5
+- [포토] TXT, 올블랙 시크 카리스마 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBILU5wUkFKUnFfQTlTOXg4eFF2aC1fREJqdWdJVFloYzhPZ1RxWXlwQm9OYm5MaDBqaU9BZDRSTmE2T0NRdGxrbjI4cG9qc29PcE4yMjRZbXI4Mndtam4xU0VZT0FMS1VVWENueW8tODFPTXRJ?oc=5
+- ‘핑클컴퍼니’ 이효리 “40 중반에 저 정도 귀여우면 됐지 않냐” (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnQUowdEpZeGtKSGpZVy1NaUNxdVEzbHFNaG5Cci1JSTFndnJ0eU84bVVYbDEyRXc5NmwyQlFkM3l3Z3Z5cHZyUXB0TVlDdVFwNGI4NXV3RmxwM21QM0HSAWNBVV95cUxQcS1DZ29Xd0ZwUjAzekhiNnB0VWt5cGMxR0hpREltWXlqdGdkaHFyekVrZUUzRzNuZGdVMEdUY0ctZFdoSDEtdHhWYy00eXBDUElnOERlOUFVdlpPSmFseC1PaUU?oc=5
+- `43세 자연임신` 김보라, 임당 재검도 받더니…둘째 출산까지 딱 53일 (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRdGdxakNVT0Y2dEpjbGNsajN6S0ZZQUdYYVpZRHpHMF9OeWNVenZnZ01aNmtrZ3JZS3dSQllwOFZjNUxvR0V6QVRvY2h1a0tDZTRrSnczanZObUlCSjUxdg?oc=5
+- ‘크래시2’ 곽선영, MC·OST 가창까지 욕심났다…스태프가 준 “여우주연상” 사연 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9wUkNNb25RdVJiSDZINXNUbWRGTmIyWThtRmVfc1VDU1FrOTJaRjBwS1dZYkVTeGVZUi1rOHFtMm1jUFRmN2pORUtDU3BBRExVRjdOOTR3?oc=5
+- [포토] 아이들 미연 민니, 우리 결혼 할까요 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBSSHhjdkFEY25oeW9FS1VIMmZnaHVTWWxKZUVJQVNNYTZxeHFCWlA0NHVlY2xCak9IM1d0clR2Vk83RkdhXzZ1QUNmaUdTM1d0TWJCVUlua2cxLUhPdE5QbndXdk8yZWl6YW9UVVFOWVdmSUdW?oc=5
+- [포토] 앤팀, 우린 팀이다 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5nSXI4U2NyUnFWMXFRYURocERDR1p0ZVl0T2tFdGVfMWhvRm50b1d4SlZSMmQxQk0xeW9yZVdBeC13YkxQMFA5TF9tcVp4dzZYb2Rqb2xPakI5dnRTQjh2eFdIRzN2cm5hZ3c3eUp4a2NZYXV2?oc=5
+- [포토] 아이브 장원영, 성탄 감탄미모 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE9MWGo5NjBCM0llMkxnOXY1alBxTHFvYjc2b3JIVDBkeGNUcmtMNWZFc0hvSmdkX3M0MHdDMFFUdmxLRWkxcnF0N2l3TlFQVjQtSzBfN0lUUkRkY3FhY3hNLUNVTjJPa0tFUTNPOFZIeFNSLVV5?oc=5
+- [단독]김호중, 멜론 누적 스트리밍 53억 2,180만 돌파 (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTE9jS1dmN3ZCRHpWTHgwSkw3TkVRRHR3OHpwWGhYM1cyTzNqZFpBNFBUZVoxcTJKOWl5UjgzdkQyOEJsS3RUVWoxX1kzQnhCVVQzbHJPVVN1UEdPRFo0dTN5SWJpdklTemtnbzZ30gFvQVVfeXFMUFdHbGI1RUxhYUlJbDlKcHFfTHg1OGt6UG84akUtOGV4R1NTNUVBaklqTzBlRk9BX1M3UnVueEJ2MU1kTmxyN3dpZi03NDFPQ2VyNDFST0s1U1RIeWRGUkZOZnlkT1RNUnpuZXBiR2pj?oc=5
+- [단독]가수 임영웅, 멜론 스트리밍 151억 2,900만 돌파 (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTE8yTWVodnBvdVJfVnFMQXowOGNTanp4cHdoWV9pVGJ2UXBDOXRkeVoxd1RDX08xMFg3Ujk3LWdCTDNBWjgtZGV6NVhyczQ1WjZZX01uQnpFdHdCbDdtSFJvLUQ5QWhlRTdYNTVJ0gFvQVVfeXFMTkR6MGg1WXNqaDVNRjJlblFoNzI4RmZUek1ZLWc3eHp1NDNoSURSdzhUZmlua1BYRl9idVJaMmp6TkE5VlFheDgtS0psTXNwVnA5aENnUWVxbWduNVUzVVh5dTJYWGxyRlZCV2RkTXc4?oc=5
+- 제로베이스원, 이머시브 연극으로 미니 7집 컴백 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EOTlJUFBwSjVMck9vUHNGcm0tY3J2RUVlbjN6MVQ1NV9ucDJOSW9BNmEyNU93SGlIY1BwdDllRzFSUFBydHNfTEd1UlNqRThJMnJVY2lVaVVlaGZFWDFEaGljelFWdw?oc=5
+- 오나라, 연분홍 드레스 입고 에이판 스타 어워즈 시상 (한국연예스포츠신문) https://news.google.com/rss/articles/CBMiakFVX3lxTFBzTlo3R1VFaXhFdjI5T21nOU5oaU1JQzUtcjVBcWN0aHJUOTFRYVMxdWVvVzBha2dxa2VQbFBoSTVQUDY3QU8yUnJmcTZscE9fbkI0cGpVWmlYbVlRb3VuelZqSEhoSV94eHc?oc=5
+- 스트레이 키즈, 美 CNN 새해 전야 특집 출격...스페셜 퍼포먼스 (한강타임즈) https://news.google.com/rss/articles/CBMia0FVX3lxTE9BSV9Cb3c0eEhDR2tHUEkxcWZZU1BGRHRGaWlhMnh4aXpUTFVDZm15NGIxZ3JfenJMRGMwU1VFNFJpT1hXeFNiVnBFQmxZSjRSYndUQXBialJ6UUw1cXpESXRrZ1dfN3NjaDlV?oc=5
+- "부모 나이 많으면 애한테 혼란" 45살 허경환, 혼전임신 발표 후 과거 발언 재조명 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfSFBFdUxMQ3ZISHVCUEVHc0pYaDJCcm9DZmVQLVR2dURpRk1kNTlxc1R4bHVqdmwzSFFqRVpKUFU0ZmZtek96LWdQMmEzOWxpNmo4bGF6clFuQ2xHOE9lQzhTUHNKUQ?oc=5
+- 쿠시♥비비엔 결혼 1년만 임신 발표…그런데 이모 정체가 무려 '이 사람' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXYVJOOF9OaVE0VVUtODhhZ3RoYUprMmFqYnhhTTc0UXhsZmFHZ21WMlhmUm5LZUUtaXp4Ql9ITUVFU3lXbmx3MmlReTNPTjBNVXBGaTZ3?oc=5
+- [포토] 아이브 가을, 수줍은 미소 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE8yWXViS2V6dkxzX054SHF3emNQeF96OUlIZlhhSTJvUk9UVHdBT1pKZ19tcWRSOGM0M1RIN19XcGRkcVl2MnBGRVFqNHRkNUhOVXVMWmtoZjN5YTZNM1Zxb3M1UDZwbDNKa2ZjT3BBdnRuUkxp?oc=5
+- 소시 유리, 이모 된다..'사촌' 비비엔♥쿠시, 결혼 1년만 임신 "성별은 아들"[핫피플] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxNVXpXYkdDWXBzZGxVbjFNUDFxWUVWem5IdjJQZ3ZLcGlaSXJDS1gwZERKdmdYNnRHNE1MYTNoWU5kU3E3WVRpelotcnJNdWFPUERUbXNIZW1vS2dOc1lPdHNMdkROdXRKbEh2SnZ0QmN6NUFrTGt6VHZteVFCQVRKMVVKX01JajBqNHktMk53RQ?oc=5
+- "오늘 지은탁 기일이래"…벌써 10년 흘렀다, 현실과 맞닿은 '도깨비' [엑's 이슈] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtb1NWaFRKeUJGcHZhUUlhcjRQY01lekFINDUtNnE3aU5GZ3BUTGt3WXdiTU00NjJvV0tDMUtJUDRoeDhJbGlybmF2cTFqM3pOSy1Kbg?oc=5
 - 中 숏폼 드라마 7.7억명 봤다… 1년 새 16% 증가 (IT조선) https://news.google.com/rss/articles/CBMicEFVX3lxTFAwV3hERmJSNDRySUhQMVVnb2tBa19JX1NOMS1pS24teVhEQlYwU0pBNmlOcHpWb3dEVFlBODE5MjRfbU5IMlBNODJvbG9zbGR4Q2JRbTNvTW55Ujd2aloyeG0zN0RleFBEQk5la0JVaznSAXRBVV95cUxQdzV1ZWt6NlI1N3N6b1FMUVJlNzBnOERnc2FHSVBrYV9Yc3VPOWk4LXlna3Y3TEVETjd2WlRfR1Z0clduWS14MFhSaURIaEJfWnFBM09DMGtTVkRMdlI4WUVuSlZBYUlKT1A0OHlGR05qaWNDNQ?oc=5
 - ‘라이어’ 막 내린 후 옥자연 차분한 인터뷰 (주간현대) https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB6R2Jkcko5OVVPb2dFT3NNc2czdUdlSnNHMXAyVS1NenNENTk2TmN3REhxVm9GdXd6amtwNDZKcGN4WWs?oc=5
 - '컴백 D-11' 아이유, 정치 댓글에 몸살…특단의 조치에도 팬들 '걱정' [엑's이슈] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9TMHZNckw0Y0wzYXgwSEhtQ2dNSGJZVlBvM0pvbWhldmQ2OEJ1Q1h0b1NvSktwZDBzenNubFVqUk9KVG1ReWduWHBsTkdtQjJTSnh2Qg?oc=5
+- [포토] 아이브 레이, 눈꽃송이 콩순 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFA0WWNHR2d3NUs3MHBDYjg0cUt3STlrUFhCeUxRNXUzWjJnbGo1aTNFeG81VHVRa2tkY1ZCNU5IVXBEdlJ5UVk1eWhIaEtTMF9Kbl9waWhpbE9QVmxhc0RoSWlHbnBsLVpHWUh1M0lmeWl4aTdT?oc=5
 - 100일의 거짓말, 미 타임 선정 ‘2026 최고의 K드라마’ 1위 (디지털데일리) https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QVjh4RHEyVU4yQ1dXVUtHYXJhR1ZXdXM0bzZOQlZwMVQyQ0hXeDNheHBCamdzRk1nNUZfcDhibnlSdzJNa3dlTzlQUWZYbFkwNDMtMFZRVEo0SnJhU0RsSC13?oc=5
 - 진선규, 일본어 연수 비하인드 “교토 사투리 배워올까봐 걱정” (션과 함께) (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE5iZ3BpeE9ab2JyRE1wQVdYWnVLZlREVm1yMnBiQm4wdFVLbXk4NDhvQktwTXJBX2huM0VSVERVREt4UFdlRzN2LVJSOEFMSDRkTHp0ZjdDcXVUUWlFNDNENG5VNy1rNXdjM3I0SGo3cmhEVFRuRVVvYVM3RQ?oc=5
-- 라이즈 앤톤, `유미의 세포들3` OST로 2관왕…"♥브리즈 연말 선물 같아" (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwZzhQYUNFdjg3LTl2NWNhenl3YXRILTMzS0ozeXI3c3Q2b1ZsUXRzbi1DTklrQmtkRFRWZHNUNkwtZVZiZWNQa1B3NllJTFBMdU56b0I5ZktFT3RVejdTbzRTWFlndw?oc=5
-- 쿠시·비비엔 부부, 부모된다…소시 유리는 이모 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBta0RvTmxfMTZTQXNXdHhqbG5WaXRMMW9rbU8zeE5TMXRRczFmQkFxS1VPZU5rWFVOZjEwWTh1ek1MenZ4UmloTUFhbEFGWkxLcWZHa1FaMkpOR3plLWllWtIBeEFVX3lxTE45ZHNWUVl6cDVxOFM4VjRQekdnOWg2WEtGU1ROY2FueVA2bVUtWFMxbVhoUjY2UGZuZjFGY2o0SThWT1UwOXdzZWVJdFBRamg3OS1UWVRQa2I4WmRtczgtQlg0dkwyeklPQU5JV3hQSzQ0bFJKR0xpWA?oc=5
-- [정인호의 협상의 기술] 드라마 《천천히 강렬하게》... 방민자의 협상력 (한국강사신문) https://news.google.com/rss/articles/CBMicEFVX3lxTE93Mk51TThLalFzaENhdnJwb0MwUThtc0FILXRKb3NKcHNxOUdKem1UdjZjaDFrd2IxUF95QzJwY1J1ZzZSYlRsZTFOMkFsTjZqZGwyUTAtSW9oQ2Z0LVNoWkdiMWROV2hhZU9KYmtOa1Q?oc=5
-- 이효리 "40 중반에 저 정도 귀여우면 됐다"..'핑클컴퍼니' 티저 공개 (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9KVjJFZUVreDBlVTc3LURhOVN4enpVSFZ4WnZFUkFCalNsWHh5cEJCZXItdE9nR3dyWnQzRDZWcTJnQjhzTEVFY3B0NFdyWUpFWTE2Ynh5b3dpSHE3UWZqTFIwc3hmd1g2eXpXd2NBRmIzV0k?oc=5
-- 이지영 강사, 크리스마스이브 '중대 발표' 라이브 예고 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFB1anAtZDkzUGlNenk3amJLNlRwamNObkhuRDloR2R4N0Zic05aVW4zc1Zma29BZ1BPU0xkN01WUjZjQmU0d3VNRDBnd3JBVDBWU09XTkJTdTMzSGRzOExsVVNKTXZCejdHcVZma2hR?oc=5
-- ‘100일의 거짓말’, 美 타임 선정 올해 최고의 K-드라마 (애드뉴스인천) https://news.google.com/rss/articles/CBMia0FVX3lxTE83eHQwLVZSYmJjNzZkakJIN2pxRlJ2UnBSdnFnb3BQT0Q0QldudDJwZmlFczJzM0w2QnNCek9IVThMN1VvdnlEdjJzQjQ0TjlyYm9KY2Z1WnRZMHdYU3V0dVlZS1ZFeDZNeG1V?oc=5
-- 더보이즈, KSPO돔서 나흘간 단독 콘서트 개최 (전국매일신문) https://news.google.com/rss/articles/CBMibkFVX3lxTE1SMWF3a1lGWjRsUVlxaU4zYXEzVVRQSU5jN3pLY21lWUw0Ti1UdnZsaU5SMWhHQThqLUtzZnZCbTdnbjMwdDk3VXRPWU1VekpFNmVyeVRuLWVoWDRzU3loUDBCWUlPV0hfYlFaSDdR?oc=5
-- 비비엔·쿠시, 결혼 1년여 만에 부모 된다 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE1oby1QbkNQQ1ZlUHdBamNuaXN4ODRKdVIyX1ZKeWRQaUVGMEpKbVdWTi1Xbjl5MkJGTE5vTVZPX19YcTdyemQxY1FCMjlobGpUT3dteDBwTXJLMTE4c0xrdjctWnZ2QzdsbnZHR1J3?oc=5
-- ‘문무’ 결방 틈 타 몰아보기 특집 떴다…215만 유튜버 김시선이 1~12회 푼다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zRFFOeXVueFVVN0Q2bmQ5STdzWHk4d0QwMkh4NlUzaGFLZ3ZpUGM5YTZUaTk4Umswa0xKQjQ4UlhLVFplcGZrQjBfeUFTeGlXVnotVzFB?oc=5
-- 이효리, 29년 전 무대 완벽 재현 "48세에 이 정도 귀여우면 됐다" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPNlVJcUJzcllMVVh0V1ViNHFvR2NXRmx5OFdvckZ5SnNvZzYyY1EzU1dfLUlXcG9rdGRYa2pTNERIT0tkLWloc1hINzhNOGd2dmJsdWU1MXZEQ1F4ZnFIdHFNR29JbDVody1ndUE1Y3IxdlFxZnR1UjJjUFhROHJuZ291Y2c?oc=5
-- 소시 유리, 조카 생긴다‥사촌 비비엔♥쿠시 결혼 1년만 임신, 올데프 베일리도 눈물 (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE5nRWl2WXVNX251Vkd2clBrRFB3bjZzbDRzQ001VklpSFNTUlN4VGpiYnRoMmxIRFBzbFZrNEJ5U2RUU3R3Mjk1cXcwS0Z2NzhqVUFWbnZ0T1pfY3ZXT2ZLLW5SREp5UktIS0ZEZEt4TnEtNjZCbFVmRV82VQ?oc=5
-- ‘2026 KBS 연기대상’, 대상 트로피 주인공은…쟁쟁한 배우들 각축전 (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFQjNRRm5Ba0k4eGZBR0ktSlVPZ1pfZzREUXJCcWI1VkQzRG54T09XdjZJWlR0VzBuV2djUE5WcG5WbnZWQlRHRERQZDBpNzFzb2NVazNVOXo5NjNvUURMTVhR?oc=5
-- 에이티즈 종호, 독감 진단…‘2026 SBS 가요대전’ 불참 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUV0pIck5rc3NKNlZpMklzZnN3NDNNN1oyZWVQZlFXaW1HUGMtSGI3ZEs2MWVOdDdJZG9DYjZXc1lubzlUTm0wX1F6M2phQi16emdIYVVTYjFFZDhDRGZfV0JKWlprdw?oc=5
-- 이제 배우로..뉴진스 민지, 스타랭킹 女아이돌 32주 연속 1위 (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE95aW9DM3lBb3JRUy1FUzJaSHJIeTgwQWtxYXA4YmNNLUNwLUpPQzJYUXVXT19ZUWZab0IzTERiaDZ3bWo1QW85bVVWN0lvNm5kVEVnYUNjYmpaME5ieWFQY1E2WU1ZVUtvQUZfTFJyUGRKTFE?oc=5
-- [포토]하츠투하츠, 오늘 퍼포먼스 기대하세요 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CZFp6dl9RRXRLcEdLdVhLOE9udnkxaXZJQ2R4ME55NGVQRmI0dGo0NlZvVGhEUzhUSktWZFdCcWV0Vi1rQzByMy1WLWxNNl82WHFpU25CRW82NFU?oc=5
-- ‘고인물’ 연예대상…새 판 못 짜는 지상파 예능 [방송 뷰] (데일리안) https://news.google.com/rss/articles/CBMimAJBVV95cUxPV1o1MzhNUXlQblU1QlVTZ3V6bUc3Y3JLNzlaUWkyQ245TEpWUDFSeVBUMkNVd294RWIxSjFMVkE2TlNsYVp0RWZpM0d2TDdOZTNtUXc2Wkpfd3lDNm9wbmpTNS1yUzZsWUl1RTBRakJrVTUyNW1nZm5SS2JHWUtGQWFxQ1Y5WUhUaVFqZFoxU1pydWxMMWtjYnhaZ3JJcWl5YkdRS2tobUo1ZVN6aXY5SUZqRkViakI4Y2Q4VjZrWEhPM1pDS3RIZ2F0LWhCMUV5c0pGSHRTQXhIZnRUbnhBdUp1SVJ1ZElQdG5qNnN1akZYSkFQZ042MnVrSkxtd0twTVJZa0pCem9oZ2dMNV9DSDFJX3dUazV5?oc=5
-- [포토]엔믹스, 요정들의 성탄 런웨이 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zT3VESUFqdXRzLWt5NXVSVmQ0RWZQajBKTkZ5NEpBWUxKZ0I1ZktWMnBnUmVJNURJQ3lpSVVjcHAyZFdNcGRwUHphV2lhSzRpcFU0UmgySXdaVEE?oc=5
-- 소시 유리, 이모된다…비비엔, 초음파 공개 “2세는 아들” (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Idk9MT004VjRDWjJWRTRRa3IzYUVGX3BEREhrRXkxcExzUjVNNmNaNWprcnJXTF84YlI3RnQxUGpnd2pZd1NPaFh6WjIxRHQxanoxUExxTS15ekdkenfSAWNBVV95cUxQZm8zYTNfVE5UaWhTb2VSQ1FiU01iSEJhSnpEaDF3LUpDM2lXWkgxWEsybDdUaU9VMUhyYnplUkZfZWUtYlMxcWVZOVR1eC1hdGF5alN5allJNEh3SThKNU85Wmc?oc=5
-- '핑클컴퍼니' 29년 전 무대 완벽소환⋯이효리 "마흔에 이 정도 귀여우면 됐지" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE85eWZlN1VaNUhHWFNETzZuYzR1eG5JQjhxT0hNRU9JSHEtT1NUZ1RlbkUwWTZrWGZ4WmgtNjFuTnBnZmZoUXZ5MUxCTEw3OUk?oc=5
-- [포토]엔하이픈, 성탄 카리스마 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ueFVKUXJLLVAwRlQ1RVA1RlFDVlVkSm1KQ29FZXRlZkhteW4xQS1UQlJLVEdCZ0NLM0JCcklWUC1rdDlPUlF5NVJNQWZ2UjZ2bmQ4NTd3ZENlWGs?oc=5
-- '안성일과 결별' 어블룸, 19개월 만에 컴백하나? (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WMkxnQlNOeXNnT1NITjlHekkycEZtUWxfVjlVdEFmblJndTV2dDg0ZjJvT2lmaDdwSmtmUTh5VGZ3SnIyNXE2bEZMZW5oTHVMOXYtSDI5eHZZOEtKSzBEVA?oc=5
-- 예능 PPL과 유튜브 협업 광고, 같은 영상광고라도 역할은 다르다 (유스연합) https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jbExqQTdsN0VJTHFCbHJkclVPeE5OLVQ5WllFX1NwUGNZQksyb0dPY1hIU1pyQ3dtZ0hhMUk1Rmh4d1hjYktnd3JsMWctd3lXRnRz?oc=5
-- 이효리…20여 년 만에 무대 선 핑클 “40 중반에 저 정도 귀여우면 됐다” (‘핑클컴퍼니’) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9FMW5hekZraDhSUzlaVVROemQzLVNaRVBWQ0pXVlpwanJ4MHNNamhvU3ZjbDRoTHFRMmg4MFQxazZIWDloeWxON2dCMUFMX2Y2Zk9rVlg4YnVhVEVMNmVjTXp5dw?oc=5
-- 상주시, 2027 상주곶감축제 준비 본격화 (국제i저널) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OX2FQWGVvNmoyQWo2V190VFFCc1lvNlJmYWtrejRTY2ZNQmxqVFVmNXotVjhnbU8tS0xzblpoUjJvYlp4c2hzQy0zWU9kVXFuNGc5c3NLckdSLUkyRU02YXBMZU9hMTA?oc=5
-- [포토]아이브 리즈, 오늘도 리즈 경신 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TWnZfamtSWUdkYWgtSlo1X2VXRmRFTTlQLTYydldMWkwxblVjMFBqNnZHSU0xNzRpZHROcUFsb0ZaR2pQVmhLajhUSnozazRTSDUyVkV3OGJQc3c?oc=5
+- 박민영, 적수 없다…’최고 4.6%’ 반등→’연상연하’ 케미 불 지핀 韓 드라마 (TV리포트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NVzAyb3ZaSTVsRl9vdTVTTEN0OU96VW8teUhQTW83WWNjWW94MFBxd1ljZGJtX1VpSklJX1VVbThXT0lOR0xsS2FFam4tQ2EtZE5nV3hQSksxZEts0gFiQVVfeXFMUEQwdmlrVU9jczAxcV9ocGI1SWM0RVhZOTM1NXg2T2xrT1QxWW9iQlVvRG1QVUxlaUVtU0lTaVEwWnFsNEVwX0F0X0hyWWpWcXVsUGpDcFVwTXphT1ZzbUpXTFE?oc=5

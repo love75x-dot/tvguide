@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-24T18:08:43.942513+09:00",
+ "updated": "2026-12-24T19:05:38.074039+09:00",
  "topics": [
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 160,
+   "count": 157,
    "angles": [
     "절약",
     "주의"
    ],
    "items": [
+    {
+     "title": "[공감경제] 수도권에서 멀수록 전기요금 저렴...산업용 지역요금제 내년...",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127078",
+     "t": "2026-12-24T19:00:00+09:00",
+     "by": "bbsi.co.kr"
+    },
     {
      "title": "논산시, 지방재정대상 대통령상…\"AI로 전기요금 절감\"",
      "link": "https://www.newsis.com/view/NISX20261224_0003923454",
@@ -33,23 +39,29 @@
      "link": "https://www.sisajournal.com/news/articleView.html?idxno=398691",
      "t": "2026-12-24T10:29:00+09:00",
      "by": "sisajournal.com"
-    },
-    {
-     "title": "홈플러스 센텀점, 전기요금 체납에 결국 전체 단전",
-     "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=293288",
-     "t": "2026-12-24T10:18:00+09:00",
-     "by": "busanmbc.co.kr"
     }
    ]
   },
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 144,
+   "count": 142,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "농수산물도매시장법인, 이웃 김장 나눔에 3억5000만원 지원",
+     "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=334393",
+     "t": "2026-12-24T18:18:00+09:00",
+     "by": "aflnews.co.kr"
+    },
+    {
+     "title": "김장 수요 살리기 나선 도매법인···3억5000만원 쾌척",
+     "link": "http://www.newsfarm.co.kr/news/articleView.html?idxno=103406",
+     "t": "2026-12-24T18:12:00+09:00",
+     "by": "newsfarm.co.kr"
+    },
     {
      "title": "DN솔루션즈, 16년째 이어진 김장 나눔",
      "link": "https://www.mk.co.kr/article/12242511",
@@ -67,30 +79,24 @@
      "link": "https://www.beopbo.com/news/articleView.html?idxno=339888",
      "t": "2026-12-24T17:16:00+09:00",
      "by": "beopbo.com"
-    },
-    {
-     "title": "DN솔루션즈, 창원 취약계층 300가구에 '사랑의 김장 '…16년째",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639039",
-     "t": "2026-12-24T16:56:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "DN솔루션즈, 경남 취약계층 300가구에 김장 지원… 16년째 지역 상생",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365085",
-     "t": "2026-12-24T16:56:00+09:00",
-     "by": "biztribune.co.kr"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 97,
+   "count": 96,
    "angles": [
     "주의",
     "절약"
    ],
    "items": [
+    {
+     "title": "춥다고 난방 기구 펑펑 사용? 겨울철 에도 기후행동 실천해요",
+     "link": "https://www.korea.kr/news/reporterView.do?newsId=148977006&call_from=naver_news",
+     "t": "2026-12-24T18:29:00+09:00",
+     "by": "korea.kr"
+    },
     {
      "title": "포스코 포항제철소, 한파 대비 수리 현장에 난방 쉼터 설치…주요 설비...",
      "link": "https://www.metroseoul.co.kr/article/20261224500472",
@@ -114,12 +120,6 @@
      "link": "https://www.viva100.com/article/20261224500601",
      "t": "2026-12-24T16:14:00+09:00",
      "by": "viva100.com"
-    },
-    {
-     "title": "겨울철 난방 민원, 단순 불편 아닌 하자일 수 있다",
-     "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170379",
-     "t": "2026-12-24T16:00:00+09:00",
-     "by": "hapt.co.kr"
     }
    ]
   },
@@ -166,12 +166,18 @@
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 13,
+   "count": 12,
    "angles": [
     "주의",
     "추천"
    ],
    "items": [
+    {
+     "title": "㈜경농, 한파 대비 스마트팜 동파 예방 중요",
+     "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=334363",
+     "t": "2026-12-24T18:16:00+09:00",
+     "by": "aflnews.co.kr"
+    },
     {
      "title": "포스코 포항제철소, 한파 대비 난방 쉼터 설치·설비 동파 예방 총력 대...",
      "link": "https://www.eroun.net/news/articleView.html?idxno=100436",
@@ -195,12 +201,6 @@
      "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=73061",
      "t": "2026-12-23T19:50:00+09:00",
      "by": "youngnong.co.kr"
-    },
-    {
-     "title": "이앤에스텍·미래이텍, 소방배관 동파 방지 솔루션 국제 안전성 평가 통...",
-     "link": "https://www.etoday.co.kr/news/view/2664663",
-     "t": "2026-12-23T15:20:00+09:00",
-     "by": "etoday.co.kr"
     }
    ]
   },

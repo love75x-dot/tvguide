@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-24 18:08 (한국 시간)
+갱신: 2026-12-24 19:05 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 50건) · 많이 다룬 방향: 에 좋은, 부작용
 - **혈당** (질환·증상, 기사 28건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
@@ -7,9 +7,9 @@
 - **다이어트** (운동·생활, 기사 17건) · 많이 다룬 방향: 부작용, 먹는 법
 - **유산균** (영양제, 기사 17건) · 많이 다룬 방향: 먹는 법
 - **혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 에 좋은
+- **염증** (질환·증상, 기사 12건) · 많이 다룬 방향: 효능, 부작용, 먹는 법
 - **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법, 부작용
-- **염증** (질환·증상, 기사 11건) · 많이 다룬 방향: 효능, 부작용, 먹는 법
 - **김치** (식품·제철, 기사 10건)
 - **비염** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 효능
@@ -18,6 +18,12 @@
 - **프로바이오틱스** (영양제, 기사 7건)
 
 ## 최근 24시간 건강 소식
+- 췌장암 세포 '재활용 시스템' 차단하자 항암제 효과 높아져 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633561
+- 혈중 염증 수치 높을수록 기억력·인지기능 더 빨리 떨어진다 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633563
+- WHO "기존 코로나19 백신 여전히 효과적…신규 변이에도 중증·사망 예방 ... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633564
+- 헬리코박터균 부착 막는 백신 개발…동물실험서 위암 발생 완전 차단 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633571
+- 조혈모세포 이식 후에도 피부 면역세포 살아남는다…수년 뒤 면역 균형... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633577
+- 근감소증 평가 지표 후보, 혈중 단백질 'PLAT' 발굴 (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60576
 - 연말 술자리, 우유 수분·영양 가치 주목 (ikpnews.net) http://www.ikpnews.net/news/articleView.html?idxno=72375
 - ‘11kg 감량’ 신봉선, 제철 ‘이 음식’ 앞에서 활짝⋯다이어트 중 먹... (kormedi.com) https://kormedi.com/?p=2930953
 - “단백질·식이섬유 한번에 충족” 양희경이 끓여 먹은 찌개, 뭐야? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401360.html
@@ -42,9 +48,3 @@
 - “몸속 염증 청소해준다”… 구수한 맛 일품인 ‘검은콩차’ 효과 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402085.html
 - 운동 많이 하면 심방세동 위험 커진다?⋯운동량보다 ‘평소 심박수’에... (kormedi.com) https://kormedi.com/?p=2931294
 - "위험 요소 체포하겠어"…아일릿, 행안부와 캠페인 (tf.co.kr) https://news.tf.co.kr/read/entertain/2405484.htm
-- 에이티즈 종호, 독감 으로 스케줄 불참 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612240272
-- 홍삼의 쓴맛을 바꾸다…종근당 건강 , ‘피치홍삼’으로 젊은 직장인 공략 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612241643003?pt=nv
-- 한국공항공사, 김포공항 옥외 근로자 600명에 한랭 질환 예방 캠페인 (financialreview.co.kr) http://www.financialreview.co.kr/news/articleView.html?idxno=47499
-- 에이티즈 종호, 독감 진단…'2026 SBS 가요대전' 불참 [전문] (tvdaily.co.kr) http://www.tvdaily.co.kr/read.php3?aid=17980977261814685010
-- 에이티즈 종호, 독감 확진→스케줄 연기..SBS '가요대전' 불참[공식] (osen.co.kr) http://www.osen.co.kr/article/G1112927210
-- 아일릿, 겨울철 위험 요소 '체포하겠어'…행안부와 안전 캠페인 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=328541

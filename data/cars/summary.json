@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T18:08:43.942513+09:00",
+ "updated": "2026-12-24T19:05:38.074039+09:00",
  "hot": [
   {
    "name": "렉스턴",
-   "count": 99,
+   "count": 100,
    "prev": 1,
    "rise": 126,
    "moto": false,
@@ -38,20 +38,18 @@
    ]
   },
   {
-   "name": "모델 Y",
-   "count": 6,
-   "prev": 3,
-   "rise": 9,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
-  },
-  {
    "name": "GV90",
    "count": 6,
    "prev": 7,
    "rise": 132,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "모델 Y",
+   "count": 5,
+   "prev": 4,
+   "rise": 9,
    "moto": false,
    "why": []
   },
@@ -90,12 +88,14 @@
    "why": []
   },
   {
-   "name": "스포티지",
-   "count": 2,
-   "prev": 6,
-   "rise": -4,
+   "name": "투싼",
+   "count": 1,
+   "prev": 2,
+   "rise": -3,
    "moto": false,
-   "why": []
+   "why": [
+    "가격 공개"
+   ]
   }
  ],
  "calendar": [

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T19:05:38.074039+09:00",
+ "updated": "2026-12-24T20:08:31.324227+09:00",
  "topics": [
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 157,
+   "count": 156,
    "angles": [
     "절약",
     "주의"
@@ -45,11 +45,17 @@
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 142,
+   "count": 143,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "서울시, 원산지 속인 김장 재료 판매업소 등 6곳 적발",
+     "link": "http://www.breaknews.com/1264001",
+     "t": "2026-12-24T19:54:00+09:00",
+     "by": "breaknews.com"
+    },
     {
      "title": "농수산물도매시장법인, 이웃 김장 나눔에 3억5000만원 지원",
      "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=334393",
@@ -73,12 +79,6 @@
      "link": "https://www.farminsight.net/news/articleView.html?idxno=17432",
      "t": "2026-12-24T17:42:00+09:00",
      "by": "farminsight.net"
-    },
-    {
-     "title": "산청 송덕사, 저소득층 학생 가정 위한 김장 김치로 자비행",
-     "link": "https://www.beopbo.com/news/articleView.html?idxno=339888",
-     "t": "2026-12-24T17:16:00+09:00",
-     "by": "beopbo.com"
     }
    ]
   },
@@ -91,6 +91,12 @@
     "절약"
    ],
    "items": [
+    {
+     "title": "서울시, 성탄절 한파 대비 취약계층 보호 대책 가동… 난방 비 특별지원...",
+     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1110863",
+     "t": "2026-12-24T19:36:00+09:00",
+     "by": "discoverynews.kr"
+    },
     {
      "title": "춥다고 난방 기구 펑펑 사용? 겨울철 에도 기후행동 실천해요",
      "link": "https://www.korea.kr/news/reporterView.do?newsId=148977006&call_from=naver_news",
@@ -114,12 +120,6 @@
      "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230888",
      "t": "2026-12-24T16:24:00+09:00",
      "by": "energy-news.co.kr"
-    },
-    {
-     "title": "부산문화회관, 난방 취약계층에 연탄 3000장 기부",
-     "link": "https://www.viva100.com/article/20261224500601",
-     "t": "2026-12-24T16:14:00+09:00",
-     "by": "viva100.com"
     }
    ]
   },
@@ -321,44 +321,6 @@
    ]
   },
   {
-   "name": "곰팡이",
-   "kind": "청소·세탁",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "크리스마스 트리 켜자마자 재채기 폭발…14일 만에 곰팡이 포자 6배 뛰었...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854765",
-     "t": "2026-12-24T08:10:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "블루베리 하얀 가루 정체… 농약도 곰팡이 도 아닌 ‘이것’이었습니다...",
-     "link": "https://www.wikitree.co.kr/articles/1185461",
-     "t": "2026-12-23T15:18:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "“50년 된 아파트로 이사했다”며 윤진이가 걱정한 ‘ 곰팡이 ’ 폐해",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301683.html",
-     "t": "2026-12-23T14:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "[뉴컬매뉴얼] 물방울 없이도 자라는 벽면 곰팡이 … 겨울 결로 대응법",
-     "link": "https://www.nc.press/news/articleView.html?idxno=633843",
-     "t": "2026-12-23T09:17:00+09:00",
-     "by": "nc.press"
-    },
-    {
-     "title": "“감염 환자 10명 중 7명 사망”…뇌에 고름 만드는 ‘검은 곰팡이 ’ 美...",
-     "link": "https://kormedi.com/?p=2928130",
-     "t": "2026-12-21T20:03:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "단열",
    "kind": "계절 살림",
    "count": 5,
@@ -506,6 +468,38 @@
    ]
   },
   {
+   "name": "곰팡이",
+   "kind": "청소·세탁",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "크리스마스 트리 켜자마자 재채기 폭발…14일 만에 곰팡이 포자 6배 뛰었...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854765",
+     "t": "2026-12-24T08:10:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "블루베리 하얀 가루 정체… 농약도 곰팡이 도 아닌 ‘이것’이었습니다...",
+     "link": "https://www.wikitree.co.kr/articles/1185461",
+     "t": "2026-12-23T15:18:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "“50년 된 아파트로 이사했다”며 윤진이가 걱정한 ‘ 곰팡이 ’ 폐해",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301683.html",
+     "t": "2026-12-23T14:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "[뉴컬매뉴얼] 물방울 없이도 자라는 벽면 곰팡이 … 겨울 결로 대응법",
+     "link": "https://www.nc.press/news/articleView.html?idxno=633843",
+     "t": "2026-12-23T09:17:00+09:00",
+     "by": "nc.press"
+    }
+   ]
+  },
+  {
    "name": "난방비",
    "kind": "생활비·절약",
    "count": 4,
@@ -572,6 +566,40 @@
    ]
   },
   {
+   "name": "할인",
+   "kind": "생활비·절약",
+   "count": 4,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "[단독] 한전 이사회, 산업용 할인 의결하며 ' 요금 정상화' 명시… 연료비...",
+     "link": "https://www.hankookilbo.com/news/article/A2026122415010005739?did=NA",
+     "t": "2026-12-24T19:31:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
+     "title": "올리브영 할인에 김장 체험도…'코리아그랜드세일' 열렸다",
+     "link": "https://www.hankyung.com/article/202612237386i",
+     "t": "2026-12-23T13:43:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "할인만 있고 할증은 없는 산업용 지역 요금 제, 내년 4월 1일 시행…천문...",
+     "link": "http://www.e-platform.net/news/articleView.html?idxno=108161",
+     "t": "2026-12-22T21:20:00+09:00",
+     "by": "e-platform.net"
+    },
+    {
+     "title": "'전력자립도 190% 육박' 인천 전기요금 할인 폭 더 줄었다… 시민사회 반...",
+     "link": "https://www.joongboo.com/news/articleView.html?idxno=363745975",
+     "t": "2026-12-22T17:06:00+09:00",
+     "by": "joongboo.com"
+    }
+   ]
+  },
+  {
    "name": "보일러",
    "kind": "계절 살림",
    "count": 3,
@@ -624,32 +652,6 @@
    ]
   },
   {
-   "name": "조명",
-   "kind": "인테리어·가구",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "'현안 심층 조명' 제주와미래 정책이슈 발간",
-     "link": "https://www.jejusori.net/news/articleView.html?idxno=509637",
-     "t": "2026-12-24T13:52:00+09:00",
-     "by": "jejusori.net"
-    },
-    {
-     "title": "[주거 이모저모] 옛 공항고 270호 복합개발·3기 신도시 조명 기준·스마...",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106103",
-     "t": "2026-12-22T13:36:00+09:00",
-     "by": "dailypop.kr"
-    },
-    {
-     "title": "[여기는 포항] 포항 주요 도심에 야간 경관 조명 점등 외",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8744418&ref=A",
-     "t": "2026-12-21T19:31:00+09:00",
-     "by": "kbs.co.kr"
-    }
-   ]
-  },
-  {
    "name": "침대",
    "kind": "인테리어·가구",
    "count": 3,
@@ -672,34 +674,6 @@
      "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160424",
      "t": "2026-12-22T11:50:00+09:00",
      "by": "koreaittimes.com"
-    }
-   ]
-  },
-  {
-   "name": "할인",
-   "kind": "생활비·절약",
-   "count": 3,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "올리브영 할인에 김장 체험도…'코리아그랜드세일' 열렸다",
-     "link": "https://www.hankyung.com/article/202612237386i",
-     "t": "2026-12-23T13:43:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "할인만 있고 할증은 없는 산업용 지역 요금 제, 내년 4월 1일 시행…천문...",
-     "link": "http://www.e-platform.net/news/articleView.html?idxno=108161",
-     "t": "2026-12-22T21:20:00+09:00",
-     "by": "e-platform.net"
-    },
-    {
-     "title": "'전력자립도 190% 육박' 인천 전기요금 할인 폭 더 줄었다… 시민사회 반...",
-     "link": "https://www.joongboo.com/news/articleView.html?idxno=363745975",
-     "t": "2026-12-22T17:06:00+09:00",
-     "by": "joongboo.com"
     }
    ]
   },
@@ -789,6 +763,26 @@
      "link": "http://www.lkp.news/news/articleView.html?idxno=87549",
      "t": "2026-12-23T16:58:00+09:00",
      "by": "lkp.news"
+    }
+   ]
+  },
+  {
+   "name": "조명",
+   "kind": "인테리어·가구",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "'현안 심층 조명' 제주와미래 정책이슈 발간",
+     "link": "https://www.jejusori.net/news/articleView.html?idxno=509637",
+     "t": "2026-12-24T13:52:00+09:00",
+     "by": "jejusori.net"
+    },
+    {
+     "title": "[주거 이모저모] 옛 공항고 270호 복합개발·3기 신도시 조명 기준·스마...",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106103",
+     "t": "2026-12-22T13:36:00+09:00",
+     "by": "dailypop.kr"
     }
    ]
   },

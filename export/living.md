@@ -1,19 +1,19 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-24 19:05 (한국 시간)
+갱신: 2026-12-24 20:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **전기요금** (생활비·절약, 기사 157건) · 많이 다룬 방향: 절약, 주의
-- **김장** (계절 살림, 기사 142건) · 많이 다룬 방향: 절약
+- **전기요금** (생활비·절약, 기사 156건) · 많이 다룬 방향: 절약, 주의
+- **김장** (계절 살림, 기사 143건) · 많이 다룬 방향: 절약
 - **난방** (계절 살림, 기사 96건) · 많이 다룬 방향: 주의, 절약
 - **관리비** (생활비·절약, 기사 25건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의, 추천
 - **인테리어** (인테리어·가구, 기사 11건) · 많이 다룬 방향: 추천
 - **수납** (정리·수납, 기사 8건)
 - **트리** (인테리어·가구, 기사 6건)
-- **곰팡이** (청소·세탁, 기사 5건)
 - **단열** (계절 살림, 기사 5건)
 - **생활용품** (주방·생활용품, 기사 5건) · 많이 다룬 방향: 절약
 - **가습기** (계절 살림, 기사 4건) · 많이 다룬 방향: 주의
 - **고물가** (생활비·절약, 기사 4건) · 많이 다룬 방향: 추천, 절약
+- **곰팡이** (청소·세탁, 기사 4건)
 - **난방비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약
 - **정리** (정리·수납, 기사 4건)
 
@@ -33,6 +33,12 @@
 - 할인행사: 블프, 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 서울시, 원산지 속인 김장 재료 판매업소 등 6곳 적발 (breaknews.com) http://www.breaknews.com/1264001
+- 서울시, 성탄절 한파 대비 취약계층 보호 대책 가동… 난방 비 특별지원... (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1110863
+- [단독] 한전 이사회, 산업용 할인 의결하며 ' 요금 정상화' 명시… 연료비... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122415010005739?did=NA
+- [나눔 트렌드] 지파운데이션-동국산업, 연말 위기노인 100가구에 전통장... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=158935
+- [위키꿀팁] '휴지심'을 서랍에 세워 보세요…양말·장갑 칸막이를 살 필... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186238
+- 서울 미세먼지 집중관리도로 하루 4회 이상 청소 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=429395
 - [공감경제] 수도권에서 멀수록 전기요금 저렴...산업용 지역요금제 내년... (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4127078
 - 춥다고 난방 기구 펑펑 사용? 겨울철 에도 기후행동 실천해요 (korea.kr) https://www.korea.kr/news/reporterView.do?newsId=148977006&call_from=naver_news
 - 농수산물도매시장법인, 이웃 김장 나눔에 3억5000만원 지원 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=334393
@@ -47,9 +53,3 @@
 - DN솔루션즈, 16년째 이어진 김장 나눔 (mk.co.kr) https://www.mk.co.kr/article/12242511
 - 도매시장법인, 김치· 김장 재료 3억5,000만 원 상당 나눔 (farminsight.net) https://www.farminsight.net/news/articleView.html?idxno=17432
 - 창녕군, 상하수도 요금 5년간 단계적 인상…시설 운영비·재원 확보 (newspim.com) https://www.newspim.com/news/view/20261224001015
-- 홍천소방서, 비정형 화재취약가구에 화재안전 안심키트 전달 (fpn119.co.kr) http://fpn119.co.kr/261435
-- 테슬라가 요금 소 시설물 충격..."반 자율주행 기능" (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612241728432851
-- 여주 가남읍 ‘분산에너지 특화지역’ 선정…마을에서 전기 직접 생산해... (kyeongin.com) https://www.kyeongin.com/article/1777578
-- 부천시, 대설·한파 대응시설 점검…취약가구 2곳 방문 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3792624
-- SH, 공공주택 입주민 870가구에 김장김치 6.5톤 전달...황상하 사장, 홀... (consumernews.co.kr) https://www.consumernews.co.kr/news/articleView.html?idxno=771355
-- 산청 송덕사, 저소득층 학생 가정 위한 김장 김치로 자비행 (beopbo.com) https://www.beopbo.com/news/articleView.html?idxno=339888

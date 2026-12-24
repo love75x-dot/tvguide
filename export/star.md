@@ -1,15 +1,15 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-24 19:05 (한국 시간)
+갱신: 2026-12-24 20:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '최초 공개' 심형탁♥사야 "쌍둥이 임신"···하루 동생 생겼다('슈돌... (기사 6건) https://news.nate.com/view/20261223n36347
 - [포토] 오나라 '어딘가 달라진 외모' (기사 8건) https://news.nate.com/view/20261223n33084
 - 수지, 송혜교에 먼저 다가가고 제니에겐 러브콜 받았다…황금 인맥 ... (기사 8건) https://news.nate.com/view/20261223n37769
-- 이솔이♥박성광, 20억대 펜트하우스도 2년 만에 안녕…이번엔 사무실까지 ... (기사 2건) https://news.nate.com/view/20261223n36790
 - 연예인 특혜 논란 터졌는데 '父 후광' 부담 토로한 윤후, 윤민수 콘서트 게... (기사 3건) https://news.nate.com/view/20261223n38523
 - 아이유, '선결제 강요' 댓글 테러…"대학생들 추위에 떠는데 뭐하냐" 황당... (기사 5건) https://news.nate.com/view/20261223n21105
+- 유재석이 무서운 이유…아침엔 시상식·오후엔 지예은 결혼식, 그 와중에 ... (기사 11건) https://news.nate.com/view/20261223n01865
 - "뭔 개소리야" 장항선, 하루 8천만원 매출 식당 코로나 폐업…"건강악화 거... (기사 5건) https://news.nate.com/view/20261223n36806
 - "너무 무서웠다…" 수지, '미쓰에이' 데뷔 겁났구나 (기사 5건) https://news.nate.com/view/20261223n37973
-- "에일리, 돈 관리 못 해·게임 현질"…이혼 후 재조명된 최시훈의 경제... (기사 5건) https://news.nate.com/view/20261224n03082
+- "에일리, 돈 관리 못 해·게임 현질"…이혼 후 재조명된 최시훈의 경제... (기사 7건) https://news.nate.com/view/20261224n03082
 - "옆집 '핑계고'는 잘하던데…" 눈총받는 방송3사 시상식, 올해라고 다를까... (기사 1건) https://news.nate.com/view/20261224n03072
 - 타이거JK♥윤미래, 크리스마스 이브에 전한 기쁜 소식…"새롭게 탄생" 새 ... (기사 2건) https://news.nate.com/view/20261224n03968
 - 신세경, 10개월 만에 근황 공개…"정신없이 촬영하다 보니" (기사 3건) https://news.nate.com/view/20261224n04544
@@ -23,33 +23,33 @@
 - GD도 놀라겠네…빅뱅 대성, 소속사와 '2억 원' 통 큰 기부→팬들에게 받은... (기사 2건) https://news.nate.com/view/20261224n11520
 
 ## 최근 연예 기사
-- '결혼·2세 발표' 허경환, 마지막 총각 여행서 선언…"내가 다시 함께 온다" (허경환) (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KdDAzWk85eXppTjRFU0ZjbFB2LXRjUW84RjV5SFNyLVlYUmxSejlVVmdwaDFuTXZ6VjZha1NoNXBsUHd5b3lEaVRDamZUUnBpcWwzSA?oc=5
-- 댄서 가비, 3세 연하 가수와 결혼…임신까지 겹경사 (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rU2F5VEZTdEtpMzJfV3NfeFhuaVpJbWFuUHZHbU5SeGtMZkg0bWhkdUVhZ0FLaEVxdFFVSzN3Nmt5YWtPYWpBUTQyX1VxeFBHRHlPSnVmTHVSUQ?oc=5
+- '결혼 발표 전' 티 팍팍 냈네..허경환 "혼자 오지 않는다, 함께 온다" (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNU2lZc3o2b0U3eERRcXJhdURFbzFwVmxhN1paa3pVaFFVeDEwZ3NCVEloQ3VEbWF4VFRkUjBoamc1ZjIxMlVoY3lXT2xsZ0I5Y2NDOQ?oc=5
+- 가비, 결혼·임신 발표…상대는 가수 로브 "내년 5월 출산 예정" (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE5Fa3hJT2MxT2RBYkM1d25KZmRqRzVfckVpR0U4LVpYOFdEbE9VRVh4SENQM1F4NGZfX2gwNTNrd0N5T1phcGtoZkJ1dC1mUTA4SUVZN25PXzd0R0hhNWxzcXpIemR4RzY4Qm5HQ0dJZXpzRTDSAXhBVV95cUxPN05KNkFZMW1ieGxJVDgzd19ObnZ5LXpuZHFHbHNERXowcWFLLU0yNlVMYVVEbjlkeUlMakI1TTRobnJTRlpZSDQ2akZQNVJZSDlWT2h1M184M0NFQy1nVW4zYlNIZkNaNkxMbnRXZHlyU2Z1ZGJjaWQ?oc=5
+- 가비 로브와 결혼 임신 발표 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE16NmlMZHVKY0VFWVdCSXRTMzlfcVNQdGl5RHRKSzdWcG9tcXVlTmtnZTlvQXZmNXlSai1fNlRrWDNpTXVhU0JMd2pHZTA4aG0xZ0pjOHBkdkgyaGVnbXBZZzBrMzdtUHVuU1BxUFJ2TFZkdw?oc=5
+- 가비, 결혼·임신 동시 발표…예비 신랑은 3세 연하 싱어송라이터 로브 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQS3NrUmVNZ2NnVVFBVkxPWmJPTWVjajl3V0gxN1hpcmlSTk1ia0c5aTFKUE85UlMwSzRzLW4zNllLQ3FCT0lUdWsyWk5QOGlzc2hrX1NEdEVfXzg?oc=5
+- 댄서 가비, 3세 연하 가수 로브와 결혼·임신 발표…내년 5월 출산 (미주중앙일보) https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPZ1Q4bS1HbnV6LXQ3VTduWEd0UWhLUm1YUWFaWk1xazJsTDZrZHFJRjhCd0JoTkZBcmowTXlYc2JhQklJajZiUDdUWVVlOWtaem9qaWtiVlFmQ0Z4RGZZUHFR?oc=5
+- 윤경호 전성기는 지금…본업도 예능도 다 터진 2026년 [1인N역] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FM3JKMDhURlZ4UFFjNHo3OHowUEpoXzJsa0diYVEyYllsQTNJcGZzd1EyUTJsY2dHSnlycV96N0RUdEZkWVF0dlkyNWdMbDItc1lZRg?oc=5
+- “놀랍게도 아이가 찾아왔다”… 댄서 가비, 3살 연하 로브와 결혼 발표 (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTE5qWWpmVGZwa1BHNVg2VFlSQjRDcElvS2ZxeTdfbGtEQ084RWlnbXRNWnc2WEZwTkU0T21KTHVEVUgwb3piZnJwbXpCQ1VPQlJ1eHVsekNvU1BheHZVSnFreW93T3VSTHRVLTFj?oc=5
+- 가비, 결혼+임신 발표…예비 남편 누구? [투데이픽] (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFA0cWdWVWtXaWtHQ25xU3N3bHl3UGN2U0J1aUVFb3FVd3Y3UkhFUFBFT3owNERBSVJDT3kydGxpcDliZjRrMmhPRHI4X1NlVTFRZnV0X2dHWUFtVlhEWUFJaUNUeEs1ZlB4eG9idFh4UU5ueEp1?oc=5
+- 허경환 이어 가비도 '결혼·임신' 동시 발표…연예계 '겹경사'[이슈S] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE9laTEwY0xNN0FqZG1rQmVHMng4QTBRMElObHMzb005Y2UwRWQ1ODNmd01YTWlKakRBTGNHRHdHVXZvUU4xT1E0ckpCVUtfMjQtMTlfdWtQcGN0UGxvWTEtSHF6bjZjWHBMMXpEV0hZMzc?oc=5
+- 가비 로브 결혼 임신 발표, 세살 차 예비부부…“그 어느 때보다 행복” (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE91akdUZWNkUzJIR1p1bF9YMTFkd1ZCSlY2Rl9Kd1pEb2xpTE56cFdNZXVoZWZ2a3BBS2F2N2tvRk9fZC1UVkVrWXB6VQ?oc=5
+- 은하·신비·엄지, '비비지' 팀명으로 활동 이어간다 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmZHI2eWR3emFqYTlmNG5Bb2gweEVlS3J0SkhybVhZYlllY0VzeEFtMF8temx2Rk93a2Rhbjc5Ykl3YXZyWDYzVHFfZzNwQTNGZmc1NTRCb3ZabXhNaFVJdVMyZEtzZw?oc=5
+- ‘미스터 션샤인’ 도미 고우림, ‘너의 그라운드’서 당돌한 고교 야구선수로 변신 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE8ySVNkVndTSE1oS1NZcjlidjdQTkxueDVYTHNseDR5ZW1ZWXlJcDdmb2QxN3pkbjhmdkhQdlFGWmZZeTdKYXhIQm9RUnhSZ3h1eHdlVklB?oc=5
 - '로브♥' 가비, 혼전임신·결혼 발표에 심경 고백 "안 좋은 말은 아껴주시길" [전문] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1pT2tKbE9JUHJUMTAwS1NkOWpOU1BDaGdRUkxGMEtxcmJ6dkNRVWk5cmxyNi14TFNPaXpfVi1rbFlOd3pqZjkzY0ZNUTNjd3ZCN3hmOTZrZDl4alhYcWg2MTVNSi03bTdFcjlpcXBkT2lpM0E?oc=5
+- 댄서 가비, 3세 연하 가수 로브와 결혼...임신 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yVGRDNmdjdmFRNlA5d2VBc2xyb0NpSTZ0dWxzS0pzUzRZSm10S2F2dUJrbDBaemJ4NWN3Q1VsbTlCT2VvSVRNZlVHVEFmOGNVT2RxYjFDZkVyMngzQ2ozV19FQmdzZw?oc=5
 - 댄서 가비, 결혼·임신 깜짝 발표…"그 어느 때보다 행복해" (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsdkZpa0F5QmVSaWhtdEFLWl9YRFpJMGktanlqY3pCanNNTE1RMG02ajUzU2t4a2xjZ216QUdsVWEybW5DbHRyMGNraGZONk9sbWFWeUo0MnZaV05q0gFXQVVfeXFMTjdsM2tHczNJaTIySTYxOHdZa3hzWkpXVTBsTVdYbXluVHpDSXhvM2Q5dGJkdE1jSHI2V1hMOGVCVTBKUTlHcUFld2NIcS1mU05mY0dtSFlB?oc=5
-- 허경환 이어 가비까지 혼전임신·결혼 겹경사..크리스마스 선물이네! [Oh!쎈 이슈] (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxQV2FlU3dnemEyVklKQTk2V0JZWmRLQ0RYWVFZakd6MGh2OUlUemo0dmJGREFUWVgxYmg4TlpYNW9TNjQ2YmVPbW5YWVZpZWNlVVFyQUpjS3liQ05VanVoVk1BQnppQkxUU1VCaElyaUZhcnJOcUt6djVMVWRoV3R5bWdYaTduWURuOU41VWllZTM3czTSAacBQVVfeXFMUEpfOEpXQk1Lem5GNWtYZHd5c21EbldzOWhnNWlad3FKZkh4akcyX25OQWVmZG96Wl85WC1oSjVtQVp4MUl1c0dMRDllMkNLSHJMa3dKN2Y1Q1Z5UVlabkdscW90ZkJuZ2Y1cnBfVkpYRlJaNlRMV0JvcXdVclVBUGxDd2t0SWhScFZ1cnFhcmdSTUlmQXlGNjlRVl9tUTNxNG5ubFRYV3M?oc=5
+- 댄서 가비, 임신과 결혼 발표…“예비신랑과 2년 만나” [자막뉴스] (채널A) https://news.google.com/rss/articles/CBMiXkFVX3lxTE50emN4Z3I4VHR1ZDRMbkVVTzljTTJ4VGJFTEo5N2FCNEdNVDZ0ZnJsZGtUSnlnV0MwMU1GR19acWtOMS1HWm04aVFGMjlrYnZWMnhURjFfQ1hzZ0RYemfSAWNBVV95cUxOdk40eVVFbDIza2g0Ym5XaW8yZzVCaTkzS1ZrUXlpUEVNazM4dXdBbDROWlpGVktqekowdzNUdHRQeXpTSG8xQ1BXR1M2UEFrS1RBTDJMekx4elZFYlNvNXNvSFU?oc=5
 - 스튜디오슬램, 2027년 대형 예능 라인업 잇따라 선보인다! (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BWTNkalBGV0JrY25Qd0wxZWxldVhmdHlZeFVmdXRHRDlQbnRXa01JVjNmWXd3MUlUVzB0SWxfZjV5STAwWmZxYUd4eEpoSW9QTTB2Wg?oc=5
+- 댄서 가비, 3세 연하 로브와 결혼·임신 발표…내년 5월 출산 (조선일보) https://news.google.com/rss/articles/CBMiggFBVV95cUxQU0NfMUhBdUM2RnJRU21VNEhzcUdkbmlZRW1VaWhUNXB4b1ZIUFZYNWJqaDBOWFBSLU9ra0VDU0NON04yNVJjckNfMVg4bF8xLXNTdk44YlpNSnJRT3FicXVMT0xzcDJEUTRlR1NqUkNnemVjNXRCclNTYW5XNjgyWE13?oc=5
 - 더우바오 워크, 단편드라마·마케팅 작업대 확장 (토큰포스트) https://news.google.com/rss/articles/CBMiUEFVX3lxTE54LWZzaGc1RlAxWEQ2dTg1RWlZaXhfT2hTSm15VU9PcjlIMjZoT25WLVo0ckdUTWV5eGcyQ0wzdEk5TEl1YllOZHQwN3llNFly0gFWQVVfeXFMTXJ3dUdDRnotQW9RTWhaajl5YWxOOTh1cWhmLUxsVlFRcDZQeVUzZDZlaG9wMGFZd21ZcnNzVnlnS1FzTTJJS3pka1pLUTVlenNSLXpPYXc?oc=5
+- '결혼·임신 동시발표' 가비, ♥예비신랑=3살 연하 장태인 "내 인생 최고의 남자"[종합] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE9TenJxcC01dHU2ZEd5MUJGcTBIMjRBbjY0LWpGT1dSS3d2U3dpeXdmdWJqRzhvQjBsYnFUekIzR21Kc1hXV3BfaVJ5XzBjdHJoZ3l0Zy16UXRjMEp3dFJ5YUxGdEIzRTNxVHkwUjRQemE?oc=5
 - [전문] 가비, 혼전임신·결혼 발표 후 간곡한 부탁…"♥예비 남편·아이에게 안 좋은 말 아껴주시길" (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aZXpfR1RMM1VhYUM5QnJ6U2Z4TkNlZXZDUk5la3dlTmM5UFpyRTExTWpWRktxNFM0MjR1d21adjNBVDk3a01RR1J1bHZMTFhfZ3FLVQ?oc=5
-- '나는 솔로', 크리스마스 앞두고 겹경사…'초고속 결혼' 소식만 두 건 [엑's 이슈] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zWkdpbWZRVDNWZ2ZMM0ZBTzhNRDAyUGVWVmxtWEJZX2doTzdpNU9uQmota0MxdU93Ui1XLXc1UnNWVTlvMi04VUtDaXV4M0xyeUxWWA?oc=5
-- '가족관계증명서' 한고은, 딸 학폭 가해자에 분노 폭발 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE5uU2dqZ21ZRVN1R2VnYmxPSV9IdXlWanF0SFp3SzFBeHg1RzRGS0x2UTE0Y1BfTzJfbDItd01OZXVUTnpxMlJnZUU0WmU3RktwbjlZU3ZONEJpQm5EVTNQLTQ0X2VRWmxxRUpwcGZB?oc=5
-- 댄서 가비, 3세 연하 가수 로브와 결혼·임신 `겹경사`…내년 5월 출산 (매일신문) https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPLTNGTXc5UnlISWx2R2phNElqWmpUam5Ka0NSMWpwaUk3YVlTUTktT2hDeXBJeWFUeXZLUktLMkkxcGJOckhXQXRQMkxHcDJkY0NpUUZVRWFmU0lmQW1qOUx3?oc=5
-- 가비 예비 남편 로브는 누구?⋯3세 연하 R&B 싱어송라이터 (이투데이) https://news.google.com/rss/articles/CBMiVEFVX3lxTE16UWJYeFg3QXlQNHhlbEJzRTNiR1RtNzg2OXJUTHFRYk9HdldrbDZHTXpBeGpab1pCWFpGVVFVZXQ2UGtOM1NMWGdRQ2pKSVZXa3h4Vg?oc=5
+- 해리포터 드라마 25일 쿠팡플레이서 국내 독점 공개 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPWUxVa0NJOF9HbzRlT2NVMC1sN1dHUVZNUFRBQUdxdVZyQnhfZ2NrRnA0N2pVQjU4TVZIblRUby1EbmtidGZwdVRCYw?oc=5
+- 가비, 3세 연하 가수 로브와 결혼…내년 5월 엄마 된다 (한국연예스포츠신문) https://news.google.com/rss/articles/CBMiakFVX3lxTE8xQnRsLTB0REw3UnNIT3Y4aVNXYnNQOTROMVhpdGc2ak80SmxpNDVnRV81amZKX2lhR0dObmxBNjFRcGUtVFl0cU16WjR2amk1V0plaVpDNHI2bTNIaGJuOTY0RDVIZEt5NHc?oc=5
 - 가비, 3세 연하 가수 로브와 결혼 발표…2세 임신까지 겹경사 (동아일보) https://news.google.com/rss/articles/CBMifkFVX3lxTFBFcmRjLW9vdHI0WXRwNEVNMktEcmE3RXZjRV9IWUp2NjhsdldteW5kYjJ3QUppbEtKWDh0c193MWRpSnNWVGFsaHFnOG96eVFYYTJmRDZTTnU2QnZsVV9BY0puYmlRRXVJWnJ5R2wtRUo1Qm4zNWZzTmFiSXBKQdIBZkFVX3lxTE12djBDa1ByNEk3QXBmMFZCdUlkb3NPMnRndDFycFFQczRtOFJ4dGJSTDd3WDUtR2FxT3FNVVRRakUyZGFfRGVDc0RFWEpNWjZUSThEYjBYSkgyanV3MWlQb0lFVnI5dw?oc=5
 - 댄서 가비, 결혼·임신 발표…예비신랑은 3세 연하 싱어송라이터 (연합뉴스) https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YY1had2tJR2dxTngzQjdBMWpVbkh1TkgwRWs2VjRpZU9SSzgtQmlzZXp0SVBBX1I3YTVfU09OdE1ONUVfQXAzZHhwakFZRFJfZE9RdkF1UG5IOXfSAWBBVV95cUxOZ2htT2tyRkRISkhEYUZ3M1FheHFpT2VHaVhUV0J5NlY3cVFyTTdJazF6NXFJTGhMNzhuRmE1aUxsdm1Bb0t3aWU2aFE2dmstSmRaWVMtNmZpR1VJenZHbFQ?oc=5
 - "예식은 출산 후에"… 가비, 연하 가수와 깜짝 결혼·임신 발표 (한국일보) https://news.google.com/rss/articles/CBMibkFVX3lxTE1JU0ZJbVk0Q2sxcGh4OEptSmlnTHhScTI3Wko4cTVGU0paR1JHTXZQckM5Yk52aE5vRjF1X0ZmckdKWDZZWG1PRjIwUHEyR1VRNklFbV9TeFdlTjJTNjRkNHQzTnR6bnRpN2R5dmxB0gFzQVVfeXFMT0hBWnhackpFYkdLRE1aTW1rMmdxNW1JRU9RTVI4aTZJMHNZUXZYRnliSmczQjJESXUxZml3c0hCZkFQSVJHNHNkYTRZZFBMYUFyZVg0QUpuLTVwVERXZ2Qtanl1OXAyUmphVmFnYzlxeU9Mdw?oc=5
 - 하정우♥차정원 '10년 열애'에 깜짝..윤미라 "쉽지 않은데 다시 봤다" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxOMGt4czRwdF9qUVNwWUpYT2kxTVJ0dTlqLXN3WGZSNGxDclRnb3NzVGM4bENsaVFGaGlZd1p0NS05OTRYTThkNHJvRVZUMXF1Sm9WZTNuSVFIeHViVy1IeHZVWlROTi1JZ2FIUnNNalZHTXU4bjRGbGlyQkNxZDZLSmFJalY?oc=5
 - 타임 K드라마 톱10에 한국 작품 10편…OTT·제작사 웃을까 (핀포인트뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTFBuWEFmalZNNlNvX0NKZVF6MUFmTFVSTEdQTjZKUDZqQ1d3TjdmZEZSbVdHVFpSZ2dadjJDdloyNWVDYy05R21xRGJhbVpYa2VYZ1V1LWsxbFBHOE5PWmQwcWRub3k2U3ZpbFZvaHNCVE5CWTQ?oc=5
+- 조혜련 “예능인 34년, 굴곡 많았다…선택받는 삶 대신 만드는 사람 되자 결심” [RE:뷰] (TV리포트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zcVVsYjQwRHpReG5HbFBQOVR1d3ZvaUpEOTFoYUo0MkE4aDB6RDMzck9iM0pwVlZLbF9qZnZqMi0teElhNTdRSkRuNXlPbFd4c0NPbVRMNVgtYWgz0gFiQVVfeXFMTWhrN29wLU1Xakl1UUt5Tkkyc0JLd1dtcFNDdG92NklqSGN2dDNaV3IxV2NYeEZNR21QTmU1Tko1aFY4X1pjWS1xMnRFVmtpdjRUdkdGVUx4QWQweENlRlhMQVE?oc=5
 - '결혼 발표' 가비, 내년 5월 아들 엄마 된다…3세 연하 ♥장태인과 겹경사 (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE03aTl3NUV6TkRjemFFWTNlWElheTdUZFJ5WDJZdnNoNGhMeEpvU2U1R29FWHN6bm8xR0ZrSmZoY2JKUUxXbllpbzVyV0d1cTlRZGZBTg?oc=5
-- [포토] 리센느 리브, 정수리 고정 블루래빗 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5iZy1xaXp0WVZveDhIRmpmeTBUWTdwLVFweE5RLUxycF95eUxPeTMydjF3UmxhZUd4Z1BIa0daS0JRb1l6Y3N5S3RqY01yM09WME9kM1QzbWo2cDJ1QUcxMnMyNVBJYkZJSXp6cG8ta0RSWXFO?oc=5
-- 결혼·혼전임신 또 터졌다.,가비, '3살 연하' 로브와 2년 열애 결실 [공식] (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3NW5zWkV2U2NCTXppOFlKdFM4US04VUxPSTBKbGxoeVpScmpvRlA2WUViTFktVXRLb1pSa195STA3bmtaaXFvVUhpWXk2amhWcnBweQ?oc=5
-- ‘임신 18주차’ 가비, 3세 연하 로브와 결혼 발표..“축복 같은 아기” (브레이크뉴스) https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzMWxXVmZWdEJ4eXBKZHZBdTRUOEQtRXhSd2hMT1I0SWZKdWFOWlU3OTRoeWlyRDZYdVFnRFdHVGF2dw?oc=5
-- 가비, 크리스마스이브에 겹경사…결혼 발표에 임신 18주 고백 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE9zdHJDZVJmT3dOT0Zjci1RTXVfSEhFeUJCSC1ldDdUWmV4bWtYdFloZGJaemFDa2ZLdTRjb2xELVdULTRRSkF6Nkoxb1pHb2s0Qi1OSHFLa1FLWXFzTERmMUo0Uk1yX1hHWEdvYQ?oc=5
-- 해외 무대 누비던 4세대 보이그룹…숏폼·예능 타고 국내 대중 속으로 (국민일보) https://news.google.com/rss/articles/CBMiWEFVX3lxTE04TVNySmptYTFtWGlwYVh4Ukg5U25IQ25iWmUtLWtJQ0J6ckR0cXhxbHBJM3huVzBPQ2d5eHNpM01pYjZvTU1XRV9neWh6MlZXazkzVHJoQW0?oc=5
-- 가비, 임신ㆍ결혼 발표⋯예비 신랑은 3세 연하 가수 (이투데이) https://news.google.com/rss/articles/CBMiVEFVX3lxTE10RGZrOEVfZlVhNlNWa09MMmFSOTdqRHlodnFMY1hWXy1TclVoMmFKa2JLT0l5dEtQOHduVHdYd21LWjgwX2FlZmRleFYtcDVrVVpMcQ?oc=5
-- ‘100일의 거짓말’ 에이판 작품상·작가상 2관왕 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDNFhEekJLUWFEcHVOeFZhc1g3TjNHRVAyRm9tbWFvWElkdWVKVE9KcVN0TU1SWW80WkdhT0JIcDNLcjRWS055bW40SQ?oc=5
-- 김우빈의 반격이 시작됐다…7.4% 찍은 ‘기프트’, 싱가포르까지 사로잡았다 (데일리25) https://news.google.com/rss/articles/CBMibkFVX3lxTE5saFowcnJUYVpfbkNET25BeXJvVHJZbDZEQUtXaTdZWEJMWHl4OHJYTl9mejFTZWtIb3ZWaDlISTlrLUZ5OWU1cjZMNUtBaG5kVzZuVW9mNl9ndzZFNURXUGFZY0c0aVF5MEF0cnRR?oc=5
-- 댄서 가비, 3세 연하 로브와 결혼·임신 발표…내년 5월 출산 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1Y3N6aF9xTzZ1cl9mWk94RjVqRG11eUk4eEZUbVZxd29KWnJFbkF5UjdzS3hQM2ZBcVFKWkFIb2tmRjB3bDhqRVEzZTFOWjE4QjNzTDFrdnVlZzVTWEZYdtIBeEFVX3lxTFBMRUFpX1RGRzhFemU1S3VjU3NXTWJaR21KX1gwekllaWMtVVBrdEU2aHBiem1OUGxWZ0dnRVhoMHdnQkZHU2lmLVo3TTgyU0VhQWlOMUc1VzJRT3ZJd1FVUnlmTThLdWRUU1Fub29Qd0JnYktNVXRBZQ?oc=5
-- 가비, 결혼·임신 깜짝 발표…예비신랑은 3살 연하 싱어송라이터 (쿠키뉴스) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KSHM0ZTRXTmh5b2N4bUxqV2k4TUZXQTc1Qi1vbFpBR1hXcDN5N3ppcDJFRlFGcTRtTVZiV2JFUjlQdzhaVU11NDJVWEZaQW1vNHo5MkFUckJhOUpLby1GeXNrNA?oc=5
-- "임신 18주차" 가비, ♥로브와 결혼 발표..초음파 사진까지 공개 [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9LZDktNUFiNTRGQzVpUlhfMUFneUEzWmFCbVZkMWlaalZWZUdtNjZxX1dGdzlja0Q1S3pybDlVTFBVVktrODA1UXlfY3lNR0UwLWZfcjR4b3ZIWlE5RklUT0FQVU4xU0w2RzItQU4yT1JKOUE?oc=5
-- '음주운전 사고' 고경표, 약식기소…벌금형 가닥 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE12SEI3bDBGTlFEZEdhRUg0V1UwLUNnaTZ0ZDgyei1ZZzlYSmtiX1hsWkpLOEI0Y0FVd09HZ3JrMDRIem9tbFVqLXk1S1NuVTRXcXpFOU1od1k1NWswLWtfcjYxQkk1NDc4V2dsUkY4TVhhYVNV?oc=5

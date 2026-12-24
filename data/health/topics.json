@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T19:05:38.074039+09:00",
+ "updated": "2026-12-24T20:08:31.324227+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 50,
+   "count": 48,
    "angles": [
     "에 좋은",
     "부작용"
@@ -53,6 +53,12 @@
    ],
    "items": [
     {
+     "title": "JW중외제약, 격주 투여 당뇨 신약 3상··· 혈당 조절·편의성 검증 나선...",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751627",
+     "t": "2026-12-24T19:27:00+09:00",
+     "by": "polinews.co.kr"
+    },
+    {
      "title": "혈당 부담 없이 크리스마스 케이크 즐기는 법",
      "link": "https://www.sisajournal.com/news/articleView.html?idxno=398685",
      "t": "2026-12-24T12:20:00+09:00",
@@ -75,12 +81,6 @@
      "link": "https://kormedi.com/?p=2930592",
      "t": "2026-12-23T19:45:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "“혈당 관리 때 먹는 빵”… 20kg 감량 제이제이, 뭐 먹나 봤더니?",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301819.html",
-     "t": "2026-12-23T18:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -527,6 +527,44 @@
    ]
   },
   {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [],
+   "items": [
+    {
+     "title": "JW중외제약, 격주 투여 당뇨 신약 3상··· 혈당 조절·편의성 검증 나선...",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751627",
+     "t": "2026-12-24T19:27:00+09:00",
+     "by": "polinews.co.kr"
+    },
+    {
+     "title": "당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할...",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145977",
+     "t": "2026-12-24T10:42:00+09:00",
+     "by": "medisobizanews.com"
+    },
+    {
+     "title": "대웅제약 제6회 4D 심포지엄 성료… 최신 당뇨 치료 공유",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088223",
+     "t": "2026-12-23T15:36:00+09:00",
+     "by": "newsclaim.co.kr"
+    },
+    {
+     "title": "대웅제약, ‘제6회 4D 심포지엄’ 개최…GLP-1RA·디지털 당뇨 치료 논의",
+     "link": "https://www.etoday.co.kr/news/view/2664608",
+     "t": "2026-12-23T14:36:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "한미약품, 당뇨 인식개선 '블루트리 캠페인' 동참",
+     "link": "http://www.sisacast.kr/news/articleView.html?idxno=103488",
+     "t": "2026-12-22T10:50:00+09:00",
+     "by": "sisacast.kr"
+    }
+   ]
+  },
+  {
    "name": "유방암",
    "kind": "질환·증상",
    "count": 7,
@@ -601,44 +639,6 @@
      "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145850",
      "t": "2026-12-22T10:22:00+09:00",
      "by": "medisobizanews.com"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [],
-   "items": [
-    {
-     "title": "당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145977",
-     "t": "2026-12-24T10:42:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "대웅제약 제6회 4D 심포지엄 성료… 최신 당뇨 치료 공유",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088223",
-     "t": "2026-12-23T15:36:00+09:00",
-     "by": "newsclaim.co.kr"
-    },
-    {
-     "title": "대웅제약, ‘제6회 4D 심포지엄’ 개최…GLP-1RA·디지털 당뇨 치료 논의",
-     "link": "https://www.etoday.co.kr/news/view/2664608",
-     "t": "2026-12-23T14:36:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "한미약품, 당뇨 인식개선 '블루트리 캠페인' 동참",
-     "link": "http://www.sisacast.kr/news/articleView.html?idxno=103488",
-     "t": "2026-12-22T10:50:00+09:00",
-     "by": "sisacast.kr"
-    },
-    {
-     "title": "JW중외제약, 2주 1회 GLP-1 '보팡글루타이드' 당뇨 임상 3상 승인",
-     "link": "https://www.insidevina.com/news/articleView.html?idxno=44804",
-     "t": "2026-12-21T23:02:00+09:00",
-     "by": "insidevina.com"
     }
    ]
   },
@@ -1010,26 +1010,6 @@
    ]
   },
   {
-   "name": "마그네슘",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "식힌 밥부터 마그네슘·호르몬 관리까지…2026년 유행한 건강정보의 진...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633468",
-     "t": "2026-12-24T08:38:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "'우리동네 건강왕' 필수 미네랄 마그네슘, 부족하면 근육 경련·부정맥...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854036",
-     "t": "2026-12-21T19:40:00+09:00",
-     "by": "jemin.com"
-    }
-   ]
-  },
-  {
    "name": "비타민C",
    "kind": "영양제",
    "count": 2,
@@ -1048,6 +1028,28 @@
      "link": "https://www.itbiznews.com/news/articleView.html?idxno=235681",
      "t": "2026-12-23T13:44:00+09:00",
      "by": "itbiznews.com"
+    }
+   ]
+  },
+  {
+   "name": "비타민D",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "햇빛 부족한 겨울철…'비타민D 3000IU 플러스' 주목",
+     "link": "https://www.dailypharm.com/user/news/345998?REFERER=NP",
+     "t": "2026-12-22T11:28:00+09:00",
+     "by": "dailypharm.com"
+    },
+    {
+     "title": "“햇볕 잘 드는 거실서 비타민D 충전”… 아무런 효과 없다고?",
+     "link": "https://kormedi.com/?p=2924839",
+     "t": "2026-12-22T10:27:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   }

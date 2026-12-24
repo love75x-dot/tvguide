@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T11:24:23.675525+09:00",
+ "updated": "2026-12-24T12:08:38.482565+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 50,
+   "count": 49,
    "angles": [
     "먹는 법",
     "에 좋은",
@@ -47,12 +47,18 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 41,
+   "count": 42,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "고양시, 독감 ·노로 '겨울 쌍끌이 확산'에 총력 대응",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7200439",
+     "t": "2026-12-24T11:46:00+09:00",
+     "by": "weekly.hankooki.com"
+    },
     {
      "title": "스트레이키즈 필릭스, 성시경 못 만났다…'고막남친' 불참 \"A형 독감 \"",
      "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026515",
@@ -76,12 +82,6 @@
      "link": "https://www.nocutnews.co.kr/news/6626483?utm_source=naver&utm_medium=article&utm_campaign=20261223192205",
      "t": "2026-12-23T19:23:00+09:00",
      "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "스트레이 키즈 필릭스, 독감 걸린 근황",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612230294",
-     "t": "2026-12-23T18:24:00+09:00",
-     "by": "bntnews.co.kr"
     }
    ]
   },
@@ -126,7 +126,7 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 20,
+   "count": 19,
    "angles": [
     "먹는 법",
     "부작용"
@@ -247,7 +247,7 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 14,
    "angles": [],
    "items": [
     {
@@ -446,46 +446,6 @@
    ]
   },
   {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 10,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "겨울이면 괴롭히는 코·목 불청객…감기 증상 과 대처법은?",
-     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81366",
-     "t": "2026-12-24T05:00:00+09:00",
-     "by": "mkhealth.co.kr"
-    },
-    {
-     "title": "독감 ·감기 나았는데 마른기침은 계속… 감염 후 기침 및 후두 감각 과...",
-     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=37216",
-     "t": "2026-12-23T16:44:00+09:00",
-     "by": "biotimes.co.kr"
-    },
-    {
-     "title": "겨울마다 콧물·코막힘 반복되는 아이, 감기 아닌 소아 비염 의심해야",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632976",
-     "t": "2026-12-23T10:00:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "[메디톡] 겨울마다 콧물·코막힘 반복되는 아이, 감기 아닌 소아 비염 의...",
-     "link": "https://www.kyosu.net/news/articleView.html?idxno=214063",
-     "t": "2026-12-23T10:00:00+09:00",
-     "by": "kyosu.net"
-    },
-    {
-     "title": "감기 걸리자마자 비타민 C 1000㎎ 털어 넣었다면, 이미 늦었다… 효과 는 ...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854335",
-     "t": "2026-12-22T20:16:00+09:00",
-     "by": "jemin.com"
-    }
-   ]
-  },
-  {
    "name": "김치",
    "kind": "식품·제철",
    "count": 10,
@@ -561,6 +521,46 @@
      "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979135",
      "t": "2026-12-22T19:10:00+09:00",
      "by": "medicalworldnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "겨울이면 괴롭히는 코·목 불청객…감기 증상 과 대처법은?",
+     "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81366",
+     "t": "2026-12-24T05:00:00+09:00",
+     "by": "mkhealth.co.kr"
+    },
+    {
+     "title": "독감 ·감기 나았는데 마른기침은 계속… 감염 후 기침 및 후두 감각 과...",
+     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=37216",
+     "t": "2026-12-23T16:44:00+09:00",
+     "by": "biotimes.co.kr"
+    },
+    {
+     "title": "겨울마다 콧물·코막힘 반복되는 아이, 감기 아닌 소아 비염 의심해야",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632976",
+     "t": "2026-12-23T10:00:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "[메디톡] 겨울마다 콧물·코막힘 반복되는 아이, 감기 아닌 소아 비염 의...",
+     "link": "https://www.kyosu.net/news/articleView.html?idxno=214063",
+     "t": "2026-12-23T10:00:00+09:00",
+     "by": "kyosu.net"
+    },
+    {
+     "title": "감기 걸리자마자 비타민 C 1000㎎ 털어 넣었다면, 이미 늦었다… 효과 는 ...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854335",
+     "t": "2026-12-22T20:16:00+09:00",
+     "by": "jemin.com"
     }
    ]
   },
@@ -961,32 +961,6 @@
    ]
   },
   {
-   "name": "콜라겐",
-   "kind": "영양제",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "먹는 콜라겐, 피부 노화 해법 아냐…자외선 차단제·레티노이드가 핵심",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612220160",
-     "t": "2026-12-22T10:06:00+09:00",
-     "by": "bntnews.co.kr"
-    },
-    {
-     "title": "농심, 라면 넘어 건강기능식품 까지…6조원 규모 중국 콜라겐 시장 공략",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217005",
-     "t": "2026-12-21T17:28:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "농심, 中 건강기능식품 시장 본격 공략···라이필 콜라겐 현지 출시",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1029451",
-     "t": "2026-12-21T11:50:00+09:00",
-     "by": "cnbnews.com"
-    }
-   ]
-  },
-  {
    "name": "견과류",
    "kind": "식품·제철",
    "count": 2,
@@ -1054,25 +1028,44 @@
    ]
   },
   {
-   "name": "두통",
-   "kind": "질환·증상",
+   "name": "마그네슘",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "식힌 밥부터 마그네슘·호르몬 관리까지…2026년 유행한 건강정보의 진...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633468",
+     "t": "2026-12-24T08:38:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "'우리동네 건강왕' 필수 미네랄 마그네슘, 부족하면 근육 경련·부정맥...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854036",
+     "t": "2026-12-21T19:40:00+09:00",
+     "by": "jemin.com"
+    }
+   ]
+  },
+  {
+   "name": "비타민C",
+   "kind": "영양제",
    "count": 2,
    "angles": [
-    "부작용",
-    "먹는 법"
+    "효능"
    ],
    "items": [
     {
-     "title": "[건강 365] 진통제 먹어도 지끈거리는 만성 두통, 뇌 아닌 '목과 신경'에...",
-     "link": "https://www.kyosu.net/news/articleView.html?idxno=214060",
-     "t": "2026-12-21T13:46:00+09:00",
-     "by": "kyosu.net"
+     "title": "겨울 향기, 제철 유자의 효능 3가지 / 비타민C에 칼슘까지 들어있다는데",
+     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37231",
+     "t": "2026-12-23T18:32:00+09:00",
+     "by": "topclass.chosun.com"
     },
     {
-     "title": "스마트폰 하루 4시간 이상 사용, 허리 통증 39%·두통 위험 33%↑ [ 건강 팩...",
-     "link": "https://www.donga.com/news/Health/article/all/20261221/135236991/2",
-     "t": "2026-12-21T12:03:00+09:00",
-     "by": "donga.com"
+     "title": "에버오리진, 겨울맞이 기획전 진행…그린아세로라 비타민C 등 주요 제품...",
+     "link": "https://www.itbiznews.com/news/articleView.html?idxno=235681",
+     "t": "2026-12-23T13:44:00+09:00",
+     "by": "itbiznews.com"
     }
    ]
   }

@@ -1,23 +1,28 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-24 22:09 (한국 시간)
+갱신: 2026-12-24 23:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 46건) · 많이 다룬 방향: 에 좋은, 부작용
 - **혈당** (질환·증상, 기사 28건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
 - **폐암** (질환·증상, 기사 24건)
 - **유산균** (영양제, 기사 17건) · 많이 다룬 방향: 먹는 법
 - **혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 에 좋은
-- **다이어트** (운동·생활, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법
+- **다이어트** (운동·생활, 기사 15건) · 많이 다룬 방향: 먹는 법, 부작용
 - **염증** (질환·증상, 기사 12건) · 많이 다룬 방향: 효능, 부작용, 먹는 법
 - **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법, 부작용
 - **김치** (식품·제철, 기사 10건)
 - **비염** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 효능
+- **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 효능
 - **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **유방암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **프로바이오틱스** (영양제, 기사 7건)
 
 ## 최근 24시간 건강 소식
+- 은평구 응암1동 응암교회, 도움이 필요한 이웃을 위한 '사랑의 꾸러미'... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=326055
+- 어른은 감기 , 아기는 폐렴? 두 돌 전 거의 모든 아이가 걸리는 RSV, 아기... (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045669
+- 신장이식 환자의 호소…비만치료비 부담, 건강보험으로 덜어줘야 (kor.theasian.asia) http://kor.theasian.asia/archives/426686
+- 포항제철소, 겨울철 근로자 건강 보호·설비 동파 예방 강화 (kbsm.net) https://www.kbsm.net/news/view.php?idx=547418
+- 포항세명기독병원, 췌장암·담낭 질환 조기 발견 건강강좌 (kbsm.net) https://www.kbsm.net/news/view.php?idx=547407
 - 임핀지 제한 병기 소세포폐암 급여기준 설정…플루빅토·다잘렉스는 미... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979178
 - 비타민C 매일 먹은 사람 뇌의 놀라운 변화... 혈중 농도 200배의 비밀 (insight.co.kr) https://www.insight.co.kr/news/587428
 - 초미세 먼지 많은 바깥과 향 피운 실내 중, 공기 더 나쁜 곳은? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401184.html
@@ -43,8 +48,3 @@
 - WHO "기존 코로나19 백신 여전히 효과적…신규 변이에도 중증·사망 예방 ... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633564
 - 헬리코박터균 부착 막는 백신 개발…동물실험서 위암 발생 완전 차단 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633571
 - 조혈모세포 이식 후에도 피부 면역세포 살아남는다…수년 뒤 면역 균형... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633577
-- 화성특례시, 한파 대비 긴급 점검회의…취약계층 보호·피해 예방 총력 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2508661
-- 근감소증 평가 지표 후보, 혈중 단백질 'PLAT' 발굴 (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60576
-- 연말 술자리, 우유 수분·영양 가치 주목 (ikpnews.net) http://www.ikpnews.net/news/articleView.html?idxno=72375
-- ‘11kg 감량’ 신봉선, 제철 ‘이 음식’ 앞에서 활짝⋯다이어트 중 먹... (kormedi.com) https://kormedi.com/?p=2930953
-- “단백질·식이섬유 한번에 충족” 양희경이 끓여 먹은 찌개, 뭐야? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401360.html

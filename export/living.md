@@ -1,11 +1,11 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-24 22:09 (한국 시간)
+갱신: 2026-12-24 23:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **전기요금** (생활비·절약, 기사 155건) · 많이 다룬 방향: 절약, 주의
-- **김장** (계절 살림, 기사 142건) · 많이 다룬 방향: 절약
+- **김장** (계절 살림, 기사 140건) · 많이 다룬 방향: 절약
 - **난방** (계절 살림, 기사 95건) · 많이 다룬 방향: 주의, 절약
 - **관리비** (생활비·절약, 기사 25건) · 많이 다룬 방향: 절약
-- **동파** (계절 살림, 기사 11건) · 많이 다룬 방향: 주의, 추천
+- **동파** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의, 추천
 - **인테리어** (인테리어·가구, 기사 11건) · 많이 다룬 방향: 추천
 - **수납** (정리·수납, 기사 8건)
 - **트리** (인테리어·가구, 기사 6건)
@@ -33,6 +33,8 @@
 - 할인행사: 블프, 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- “커튼 주름 골이 비뚤어요”… 세로선을 고르게 맞추려면 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=429508
+- 포항제철소, 겨울철 근로자 건강 보호·설비 동파 예방 강화 (kbsm.net) https://www.kbsm.net/news/view.php?idx=547418
 - [위키 꿀팁 ] '변기솔' 받침을 뒤집어 말려 보세요…고인 물 냄새가 끊깁... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186263
 - DN솔루션즈, 16년째 김장 나눔…취약계층 300가구에 온기 전했다 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054586
 - '한혜진 형부' 김강우, 배추 150포기 김장 하는 1등 사윗감…장모도 극찬... (tenasia.co.kr) https://www.tenasia.co.kr/article/2026122403824
@@ -51,5 +53,3 @@
 - 김장 수요 살리기 나선 도매법인···3억5000만원 쾌척 (newsfarm.co.kr) http://www.newsfarm.co.kr/news/articleView.html?idxno=103406
 - "얼마 걷는지 확인 안 해"…보령시, 30년 가까이 농공단지 요금 민간에... (cfnews.kr) https://www.cfnews.kr/news/article.html?no=114645
 - 포스코 포항제철소, 한파 대비 수리 현장에 난방 쉼터 설치…주요 설비... (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261224500472
-- 창녕군, 내년 7월부터 상하수도 요금 단계 인상 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261224500429
-- 창틀에 두루마리 휴지를 가져갔더니… 겨울이 행복해졌습니다 [위키 꿀팁 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185495

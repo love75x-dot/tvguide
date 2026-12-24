@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:09:48.628217+09:00",
+ "updated": "2026-12-24T23:10:58.952657+09:00",
  "hot": [
   {
    "name": "렉스턴",
@@ -39,16 +39,16 @@
   },
   {
    "name": "GV90",
-   "count": 6,
-   "prev": 7,
+   "count": 5,
+   "prev": 8,
    "rise": 132,
    "moto": false,
    "why": []
   },
   {
    "name": "모델 Y",
-   "count": 5,
-   "prev": 4,
+   "count": 4,
+   "prev": 5,
    "rise": 9,
    "moto": false,
    "why": []
@@ -57,7 +57,7 @@
    "name": "쏘렌토",
    "count": 3,
    "prev": 4,
-   "rise": -6,
+   "rise": null,
    "moto": false,
    "why": []
   },
@@ -65,7 +65,7 @@
    "name": "필랑트",
    "count": 3,
    "prev": 0,
-   "rise": -2,
+   "rise": null,
    "moto": false,
    "why": []
   },
@@ -73,7 +73,7 @@
    "name": "팰리세이드",
    "count": 2,
    "prev": 1,
-   "rise": 5,
+   "rise": null,
    "moto": false,
    "why": [
     "리콜"
@@ -83,7 +83,7 @@
    "name": "아이오닉 5",
    "count": 2,
    "prev": 1,
-   "rise": 5,
+   "rise": null,
    "moto": false,
    "why": []
   },
@@ -91,7 +91,7 @@
    "name": "투싼",
    "count": 1,
    "prev": 2,
-   "rise": -3,
+   "rise": null,
    "moto": false,
    "why": [
     "가격 공개"

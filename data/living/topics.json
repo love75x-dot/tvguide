@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:09:48.628217+09:00",
+ "updated": "2026-12-24T23:10:58.952657+09:00",
  "topics": [
   {
    "name": "전기요금",
@@ -45,7 +45,7 @@
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 142,
+   "count": 140,
    "angles": [
     "절약"
    ],
@@ -166,12 +166,18 @@
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 11,
+   "count": 12,
    "angles": [
     "주의",
     "추천"
    ],
    "items": [
+    {
+     "title": "포항제철소, 겨울철 근로자 건강 보호·설비 동파 예방 강화",
+     "link": "https://www.kbsm.net/news/view.php?idx=547418",
+     "t": "2026-12-24T22:22:00+09:00",
+     "by": "kbsm.net"
+    },
     {
      "title": "㈜경농, 한파 대비 스마트팜 동파 예방 중요",
      "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=334363",
@@ -195,12 +201,6 @@
      "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76363",
      "t": "2026-12-24T11:24:00+09:00",
      "by": "amnews.co.kr"
-    },
-    {
-     "title": "겨울철 스마트팜 설비 동파 주의…에어포그 배관 잔수 제거 필수",
-     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=73061",
-     "t": "2026-12-23T19:50:00+09:00",
-     "by": "youngnong.co.kr"
     }
    ]
   },
@@ -809,18 +809,22 @@
    ]
   },
   {
-   "name": "건조기",
-   "kind": "청소·세탁",
-   "count": 1,
-   "angles": [
-    "방법"
-   ],
+   "name": "커튼",
+   "kind": "인테리어·가구",
+   "count": 2,
+   "angles": [],
    "items": [
     {
-     "title": "[위키 꿀팁 ] 건조기에 '드라이어볼' 넣어 보세요…빨아도 베개 솜이 덜 뭉...",
-     "link": "https://www.wikitree.co.kr/articles/1185168",
-     "t": "2026-12-21T22:10:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "“커튼 주름 골이 비뚤어요”… 세로선을 고르게 맞추려면",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=429508",
+     "t": "2026-12-24T22:54:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "“커튼에 집게를 달았을 뿐인데”…초간단 겨울철 방한법",
+     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612231648001&code=8",
+     "t": "2026-12-23T16:49:00+09:00",
+     "by": "lady.khan.co.kr"
     }
    ]
   },

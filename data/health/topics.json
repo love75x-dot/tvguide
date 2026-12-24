@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:09:48.628217+09:00",
+ "updated": "2026-12-24T23:10:58.952657+09:00",
  "topics": [
   {
    "name": "독감",
@@ -205,10 +205,10 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 16,
+   "count": 15,
    "angles": [
-    "부작용",
-    "먹는 법"
+    "먹는 법",
+    "부작용"
    ],
    "items": [
     {
@@ -449,11 +449,17 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 8,
    "angles": [
     "효능"
    ],
    "items": [
+    {
+     "title": "어른은 감기 , 아기는 폐렴? 두 돌 전 거의 모든 아이가 걸리는 RSV, 아기...",
+     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045669",
+     "t": "2026-12-24T22:38:00+09:00",
+     "by": "docdocdoc.co.kr"
+    },
     {
      "title": "겨울이면 괴롭히는 코·목 불청객…감기 증상 과 대처법은?",
      "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81366",
@@ -477,12 +483,6 @@
      "link": "https://www.kyosu.net/news/articleView.html?idxno=214063",
      "t": "2026-12-23T10:00:00+09:00",
      "by": "kyosu.net"
-    },
-    {
-     "title": "감기 걸리자마자 비타민 C 1000㎎ 털어 넣었다면, 이미 늦었다… 효과 는 ...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854335",
-     "t": "2026-12-22T20:16:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },
@@ -605,44 +605,6 @@
    ]
   },
   {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [],
-   "items": [
-    {
-     "title": "JW중외제약, 격주 투여 당뇨 신약 3상··· 혈당 조절·편의성 검증 나선...",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751627",
-     "t": "2026-12-24T19:27:00+09:00",
-     "by": "polinews.co.kr"
-    },
-    {
-     "title": "당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145977",
-     "t": "2026-12-24T10:42:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "대웅제약 제6회 4D 심포지엄 성료… 최신 당뇨 치료 공유",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088223",
-     "t": "2026-12-23T15:36:00+09:00",
-     "by": "newsclaim.co.kr"
-    },
-    {
-     "title": "대웅제약, ‘제6회 4D 심포지엄’ 개최…GLP-1RA·디지털 당뇨 치료 논의",
-     "link": "https://www.etoday.co.kr/news/view/2664608",
-     "t": "2026-12-23T14:36:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "한미약품, 당뇨 인식개선 '블루트리 캠페인' 동참",
-     "link": "http://www.sisacast.kr/news/articleView.html?idxno=103488",
-     "t": "2026-12-22T10:50:00+09:00",
-     "by": "sisacast.kr"
-    }
-   ]
-  },
-  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 6,
@@ -680,6 +642,44 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301585.html",
      "t": "2026-12-23T13:31:00+09:00",
      "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "JW중외제약, 격주 투여 당뇨 신약 3상··· 혈당 조절·편의성 검증 나선...",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751627",
+     "t": "2026-12-24T19:27:00+09:00",
+     "by": "polinews.co.kr"
+    },
+    {
+     "title": "당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할...",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145977",
+     "t": "2026-12-24T10:42:00+09:00",
+     "by": "medisobizanews.com"
+    },
+    {
+     "title": "대웅제약 제6회 4D 심포지엄 성료… 최신 당뇨 치료 공유",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088223",
+     "t": "2026-12-23T15:36:00+09:00",
+     "by": "newsclaim.co.kr"
+    },
+    {
+     "title": "대웅제약, ‘제6회 4D 심포지엄’ 개최…GLP-1RA·디지털 당뇨 치료 논의",
+     "link": "https://www.etoday.co.kr/news/view/2664608",
+     "t": "2026-12-23T14:36:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "한미약품, 당뇨 인식개선 '블루트리 캠페인' 동참",
+     "link": "http://www.sisacast.kr/news/articleView.html?idxno=103488",
+     "t": "2026-12-22T10:50:00+09:00",
+     "by": "sisacast.kr"
     }
    ]
   },

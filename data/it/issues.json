@@ -1,81 +1,153 @@
 {
- "updated": "2026-12-24T17:10:48.058647+09:00",
+ "updated": "2026-12-24T18:08:43.942513+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 35,
+   "count": 31,
    "items": [
+    {
+     "title": "은행연합회, 대출모집인 5.9만명 개인정보 유출",
+     "link": "https://dealsite.co.kr/articles/175332",
+     "t": "2026-12-24T17:58:00+09:00",
+     "by": "dealsite.co.kr"
+    },
+    {
+     "title": "해킹 에 개인정보 유출 ‘속수무책’… 정부는 ‘수수방관’",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026122417531972021",
+     "t": "2026-12-24T17:54:00+09:00",
+     "by": "busan.com"
+    },
+    {
+     "title": "은행연합회도 뚫렸다… 5만9000명 개인정보 유출",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004173",
+     "t": "2026-12-24T17:38:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
+     "title": "퀀트 플랫폼 뉴지스탁, 해킹 에 전 서비스 중단… \" 개인정보 유출 가능성...",
+     "link": "https://news-s.kr/view.html?id=L261224172136e3af",
+     "t": "2026-12-24T17:28:00+09:00",
+     "by": "news-s.kr"
+    },
     {
      "title": "은행연합회, 외부 침해에 개인정보 유출 ...대출모집인 5만 9천명 피해",
      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143436",
      "t": "2026-12-24T17:04:00+09:00",
      "by": "newslock.co.kr"
-    },
-    {
-     "title": "﻿'기업회생' 홈플러스, 해킹 으로 임직원 개인정보 유출",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633652",
-     "t": "2026-12-24T16:56:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "은행연합회도 해킹 …대출모집인 5.9만명 개인정보 유출",
-     "link": "https://www.sedaily.com/article/20130858?ref=naver",
-     "t": "2026-12-24T16:50:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "현대카드, 개인정보 유출 사고는 ‘개발 실수’…노출 경위엔 “해커 주...",
-     "link": "https://www.swtvnews.com/news/newsview.php?ncode=1065595600630016",
-     "t": "2026-12-24T16:46:00+09:00",
-     "by": "swtvnews.com"
-    },
-    {
-     "title": "[단독] 뉴지스탁, 개인정보 유출 가능성…전 서비스 중단 [fn마켓워치]",
-     "link": "https://www.fnnews.com/news/202612241638441086",
-     "t": "2026-12-24T16:45:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 47,
+   "count": 38,
    "items": [
     {
-     "title": "본죽, 해킹 에 주문·결제 먹통…가맹점 피해는?",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124896",
-     "t": "2026-12-24T17:10:00+09:00",
-     "by": "4th.kr"
+     "title": "은행연합회·홈플러스 등 해킹 사건 잇따라",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747593&ref=A",
+     "t": "2026-12-24T18:06:00+09:00",
+     "by": "kbs.co.kr"
     },
     {
-     "title": "﻿'기업회생' 홈플러스, 해킹 으로 임직원 개인정보 유출",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633652",
-     "t": "2026-12-24T16:56:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "해킹 에 개인정보 유출 ‘속수무책’… 정부는 ‘수수방관’",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026122417531972021",
+     "t": "2026-12-24T17:54:00+09:00",
+     "by": "busan.com"
     },
     {
-     "title": "해킹 시달린 금융권, ' 보안 강화' 속도…2027년 AI 위협 대응체계 재편",
-     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411765",
-     "t": "2026-12-24T16:52:00+09:00",
-     "by": "epnc.co.kr"
+     "title": "대출모집인 조회 시스템 해킹 …5만9000명 주민번호 등 유출",
+     "link": "https://www.hankyung.com/article/2026122413401",
+     "t": "2026-12-24T17:39:00+09:00",
+     "by": "hankyung.com"
     },
     {
-     "title": "은행연합회도 해킹 …대출모집인 5.9만명 개인정보 유출",
-     "link": "https://www.sedaily.com/article/20130858?ref=naver",
-     "t": "2026-12-24T16:50:00+09:00",
+     "title": "퀀트 플랫폼 뉴지스탁, 해킹 에 전 서비스 중단… \" 개인정보 유출 가능성...",
+     "link": "https://news-s.kr/view.html?id=L261224172136e3af",
+     "t": "2026-12-24T17:28:00+09:00",
+     "by": "news-s.kr"
+    },
+    {
+     "title": "亞은행들, 성탄 연휴 노린 AI 해킹에 초비상…휴가도 반납",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04614966645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-24T17:27:00+09:00",
+     "by": "edaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 21,
+   "items": [
+    {
+     "title": "미중, 무역휴전 6개월 연장…' 반도체 -희토류' 전면전시 붕괴 가능성도",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923356",
+     "t": "2026-12-24T18:01:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "삼성, 中에 빗장 건 美 로봇시장 선점…‘ 반도체 무인팹’ 구축도 날개",
+     "link": "https://www.sedaily.com/article/20130919?ref=naver",
+     "t": "2026-12-24T17:45:00+09:00",
      "by": "sedaily.com"
     },
     {
-     "title": "“보안투자 우수기업도 AI 해킹 엔 속수무책”… 상장사 정보 보호 공시 ...",
-     "link": "https://biz.chosun.com/it-science/ict/2026/12/24/6YYQCYAOA5DOVOYGKTGIAUNU6M/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-24T16:48:00+09:00",
-     "by": "biz.chosun.com"
+     "title": "미중 사이에 낀 韓 반도체 …'매치법' 中공장 예외 적용 주목",
+     "link": "https://www.mk.co.kr/article/12242508",
+     "t": "2026-12-24T17:42:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "[이슈플러스] 美·中 무역휴전 6개월 연장… 반도체 갈등은 여전",
+     "link": "https://news.dealsitetv.com/articles/180528",
+     "t": "2026-12-24T17:38:00+09:00",
+     "by": "dealsitetv.com"
+    },
+    {
+     "title": "삼성전자, 레조낙과 맞손…韓·日 차세대 반도체 동맹",
+     "link": "https://www.hankyung.com/article/2026122412861",
+     "t": "2026-12-24T17:32:00+09:00",
+     "by": "hankyung.com"
+    }
+   ]
+  },
+  {
+   "name": "게임",
+   "count": 21,
+   "items": [
+    {
+     "title": "한국 게임 미디어협회, '타래:언바운드' 개발사 바운더리에 게임 오브지스...",
+     "link": "https://zdnet.co.kr/view/?no=20261224180536",
+     "t": "2026-12-24T18:06:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "원스토어, 크리스마스 맞아 게임 최대 50% 할인…27일까지 쿠폰 이벤트",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04700246645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-24T17:47:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "[영상] 연합뉴스 게임 기자들이 말아주는 2027년 기대작은?",
+     "link": "https://www.yna.co.kr/view/AKR20261224069800797?input=1195m",
+     "t": "2026-12-24T17:30:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "2026 韓 게임 산업 성장 공식은 \"수익화 강화·글로벌 시장 확장\"",
+     "link": "http://game.dailyesports.com/view.php?ud=20261224155334449621ad998911_26",
+     "t": "2026-12-24T17:23:00+09:00",
+     "by": "game.dailyesports.com"
+    },
+    {
+     "title": "라인 게임 즈, '엠버 앤 블레이드' 내달 8일 출시 ···글로벌 PC 시장 공략",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508552",
+     "t": "2026-12-24T17:16:00+09:00",
+     "by": "enewstoday.co.kr"
     }
    ]
   },
   {
    "name": "SK하이닉스",
-   "count": 21,
+   "count": 16,
    "items": [
     {
      "title": "SK하이닉스 강남 신사옥, 개발계획 조정 여부 주목",
@@ -110,110 +182,38 @@
    ]
   },
   {
-   "name": "세븐나이츠 리버스",
-   "count": 10,
-   "items": [
-    {
-     "title": "넷마블 '세븐나이츠 리버스', 첫 리버스 영웅 태오 추가",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3792548",
-     "t": "2026-12-24T16:42:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "'무극의 패왕 태오' 첫 등장…세븐나이츠 리버스, 크리스마스 대형 업데...",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70226",
-     "t": "2026-12-24T16:00:00+09:00",
-     "by": "newsroad.co.kr"
-    },
-    {
-     "title": "'세븐나이츠 리버스', 첫 혼돈형 영웅 '태오' 추가",
-     "link": "https://www.khgames.co.kr/news/articleView.html?idxno=311698",
-     "t": "2026-12-24T15:40:00+09:00",
-     "by": "khgames.co.kr"
-    },
-    {
-     "title": "넷마블 '세븐나이츠 리버스', 신규 영웅 태오 추가",
-     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160536",
-     "t": "2026-12-24T15:38:00+09:00",
-     "by": "koreaittimes.com"
-    },
-    {
-     "title": "넷마블 '세븐나이츠 리버스' 첫 리버스 영웅 '무극의 패왕 태오'와 각성...",
-     "link": "https://gamefocus.co.kr/detail.php?number=181559",
-     "t": "2026-12-24T15:20:00+09:00",
-     "by": "gamefocus.co.kr"
-    }
-   ]
-  },
-  {
    "name": "보안",
-   "count": 18,
+   "count": 19,
    "items": [
+    {
+     "title": "보안 위험관리체계 구축 총력전...업계 복잡해진 셈법",
+     "link": "https://news.mtn.co.kr/article/2026122416190385016",
+     "t": "2026-12-24T17:38:00+09:00",
+     "by": "mtn.co.kr"
+    },
+    {
+     "title": "신한금융 '전담 조직' 하나금융 'AX 겸직'…보안 강화 온도차",
+     "link": "https://www.newspost.kr/news/articleView.html?idxno=228828",
+     "t": "2026-12-24T17:34:00+09:00",
+     "by": "newspost.kr"
+    },
+    {
+     "title": "미래에셋자산운용 'TIGER 글로벌AI사이버 보안 ETF', 순자산 2000억 넘겨",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030291",
+     "t": "2026-12-24T17:30:00+09:00",
+     "by": "cnbnews.com"
+    },
+    {
+     "title": "금융권 AI 기술 고도화…시장 예측부터 보안 ·신뢰성 확보까지",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124908",
+     "t": "2026-12-24T17:26:00+09:00",
+     "by": "4th.kr"
+    },
     {
      "title": "아이티센피엔에스·인스피언, PQC 보안 사업 공동 추진",
      "link": "https://www.fnnews.com/news/202612241651052542",
      "t": "2026-12-24T16:55:00+09:00",
      "by": "fnnews.com"
-    },
-    {
-     "title": "'협력사 101곳' 보안 챙긴 한수원, 자체 시스템 뚫렸다",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248958",
-     "t": "2026-12-24T16:54:00+09:00",
-     "by": "safetimes.co.kr"
-    },
-    {
-     "title": "해킹 시달린 금융권, ' 보안 강화' 속도…2027년 AI 위협 대응체계 재편",
-     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411765",
-     "t": "2026-12-24T16:52:00+09:00",
-     "by": "epnc.co.kr"
-    },
-    {
-     "title": "[오늘Who] NH농협은행장 7년 만에 깨진 '단임 공식', 강태영 실적·보안...",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455272",
-     "t": "2026-12-24T16:18:00+09:00",
-     "by": "businesspost.co.kr"
-    },
-    {
-     "title": "[김장현의 테크와 사람] 〈116〉2027년은 AI 정보 보안 인력 양성의 해로",
-     "link": "https://www.etnews.com/20261222000075",
-     "t": "2026-12-24T16:01:00+09:00",
-     "by": "etnews.com"
-    }
-   ]
-  },
-  {
-   "name": "게임",
-   "count": 17,
-   "items": [
-    {
-     "title": "컴투스 ‘컴:온’ 공모전 접수 시작… AI 게임 부문 신설, 게임사 개발자...",
-     "link": "https://www.wikitree.co.kr/articles/1186222",
-     "t": "2026-12-24T17:08:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "'라그나로크' 이용자가 게임 만들어 판다…그라비티의 IP 확장",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026122412372365127",
-     "t": "2026-12-24T16:56:00+09:00",
-     "by": "newsway.co.kr"
-    },
-    {
-     "title": "[K- 게임 , 흥행 그 이후③] 높아진 K- 게임 위상···차기작으로 이어지는...",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=646822",
-     "t": "2026-12-24T16:28:00+09:00",
-     "by": "seoulfn.com"
-    },
-    {
-     "title": "기반 탄탄해진 넥슨, 2027년 '할 게임' 더 늘린다",
-     "link": "https://www.gameple.co.kr/news/articleView.html?idxno=217372",
-     "t": "2026-12-24T16:18:00+09:00",
-     "by": "gameple.co.kr"
-    },
-    {
-     "title": "크림, '하반기 인사이트 리포트' 공개…TCG·대작 게임 ·치이카와 인기",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1438924",
-     "t": "2026-12-24T15:58:00+09:00",
-     "by": "daily.hankooki.com"
     }
    ]
   }

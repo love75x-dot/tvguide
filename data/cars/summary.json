@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T17:10:48.058647+09:00",
+ "updated": "2026-12-24T18:08:43.942513+09:00",
  "hot": [
   {
    "name": "렉스턴",
-   "count": 98,
+   "count": 99,
    "prev": 1,
    "rise": 126,
    "moto": false,
@@ -28,7 +28,7 @@
   {
    "name": "싼타페",
    "count": 14,
-   "prev": 20,
+   "prev": 21,
    "rise": -36,
    "moto": false,
    "why": [
@@ -36,14 +36,6 @@
     "사전계약",
     "출시"
    ]
-  },
-  {
-   "name": "GV90",
-   "count": 7,
-   "prev": 6,
-   "rise": 132,
-   "moto": false,
-   "why": []
   },
   {
    "name": "모델 Y",
@@ -54,6 +46,14 @@
    "why": [
     "판매 1위"
    ]
+  },
+  {
+   "name": "GV90",
+   "count": 6,
+   "prev": 7,
+   "rise": 132,
+   "moto": false,
+   "why": []
   },
   {
    "name": "쏘렌토",
@@ -90,14 +90,12 @@
    "why": []
   },
   {
-   "name": "G90",
+   "name": "스포티지",
    "count": 2,
-   "prev": 2,
+   "prev": 6,
    "rise": -4,
    "moto": false,
-   "why": [
-    "출시"
-   ]
+   "why": []
   }
  ],
  "calendar": [

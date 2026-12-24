@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-24T17:10:48.058647+09:00",
+ "updated": "2026-12-24T18:08:43.942513+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 49,
+   "count": 50,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "연말 노로바이러스 3주 새 2배… 독감 까지 동시 유행",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106177",
+     "t": "2026-12-24T17:30:00+09:00",
+     "by": "dailypop.kr"
+    },
     {
      "title": "에이티즈 종호, 독감 확진…‘2026 SBS 가요대전’ 불참 [전문]",
      "link": "http://www.celuvmedia.com/article.php?aid=1798098092533143007",
@@ -33,19 +39,13 @@
      "link": "http://www.osen.co.kr/article/G1112927210",
      "t": "2026-12-24T16:33:00+09:00",
      "by": "osen.co.kr"
-    },
-    {
-     "title": "[공식]스키즈 펠릭스·에이티즈 종호, '가요대전' 못 본다… 독감 확진에...",
-     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026684",
-     "t": "2026-12-24T16:28:00+09:00",
-     "by": "spotvnews.co.kr"
     }
    ]
   },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 32,
+   "count": 28,
    "angles": [
     "에 좋은",
     "먹는 법",
@@ -123,9 +123,50 @@
    ]
   },
   {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 17,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "‘11kg 감량’ 신봉선, 제철 ‘이 음식’ 앞에서 활짝⋯다이어트 중 먹...",
+     "link": "https://kormedi.com/?p=2930953",
+     "t": "2026-12-24T18:05:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "AI 비용 6배로 불어난 맥킨지…‘토큰 다이어트 ’ 돌입",
+     "link": "https://www.hankyung.com/article/202612240310i",
+     "t": "2026-12-24T11:23:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "‘입맛’을 바꿔야 다이어트 성공한다… 그런데 어떻게 바꿔?",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401168.html",
+     "t": "2026-12-24T10:46:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "추우면 자꾸 찌는 살…겨울철 다이어트 돕는 식품 6가지",
+     "link": "https://kormedi.com/?p=2930678",
+     "t": "2026-12-24T10:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "CCTV 저장용량도 ' 다이어트 '…다후아 \"슈퍼AI코딩으로 7개 현장서 평균 ...",
+     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411698",
+     "t": "2026-12-24T08:30:00+09:00",
+     "by": "epnc.co.kr"
+    }
+   ]
+  },
+  {
    "name": "유산균",
    "kind": "영양제",
-   "count": 18,
+   "count": 17,
    "angles": [
     "먹는 법"
    ],
@@ -159,47 +200,6 @@
      "link": "http://www.newsmp.com/news/articleView.html?idxno=260101",
      "t": "2026-12-23T07:50:00+09:00",
      "by": "newsmp.com"
-    }
-   ]
-  },
-  {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 17,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "AI 비용 6배로 불어난 맥킨지…‘토큰 다이어트 ’ 돌입",
-     "link": "https://www.hankyung.com/article/202612240310i",
-     "t": "2026-12-24T11:23:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "‘입맛’을 바꿔야 다이어트 성공한다… 그런데 어떻게 바꿔?",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401168.html",
-     "t": "2026-12-24T10:46:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "추우면 자꾸 찌는 살…겨울철 다이어트 돕는 식품 6가지",
-     "link": "https://kormedi.com/?p=2930678",
-     "t": "2026-12-24T10:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "CCTV 저장용량도 ' 다이어트 '…다후아 \"슈퍼AI코딩으로 7개 현장서 평균 ...",
-     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411698",
-     "t": "2026-12-24T08:30:00+09:00",
-     "by": "epnc.co.kr"
-    },
-    {
-     "title": "한국허벌라이프 \"다이어트 넘어 평생 영양관리 함께 할게요\"",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=103085",
-     "t": "2026-12-24T08:12:00+09:00",
-     "by": "k-health.com"
     }
    ]
   },
@@ -240,48 +240,6 @@
      "link": "http://www.bokuennews.com/news/article.html?no=289194",
      "t": "2026-12-24T09:28:00+09:00",
      "by": "bokuennews.com"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 12,
-   "angles": [
-    "효능",
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "“몸속 염증 청소해준다”… 구수한 맛 일품인 ‘검은콩차’ 효과",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402085.html",
-     "t": "2026-12-24T17:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "공복에 먹는 ‘이 음식 ’ 때문인가… 체중 줄이고 염증에도 변화가?",
-     "link": "https://kormedi.com/?p=2930738",
-     "t": "2026-12-24T14:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "심었다고 끝 아니다…'침묵의 염증' 임플란트 주위염 주의보 [고상훈 원...",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97326",
-     "t": "2026-12-24T10:00:00+09:00",
-     "by": "mediafine.co.kr"
-    },
-    {
-     "title": "혈액 염증 지표 높으면 인지기능 저하 빨라진다",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467924",
-     "t": "2026-12-24T09:34:00+09:00",
-     "by": "goodnews1.com"
-    },
-    {
-     "title": "[ 건강 포커스] \"혈액 속 염증 물질 많고 빨리 늘수록 인지기능 저하 빨라...",
-     "link": "https://www.yna.co.kr/view/AKR20261223187100009?input=1195m",
-     "t": "2026-12-24T08:55:00+09:00",
-     "by": "yna.co.kr"
     }
    ]
   },
@@ -327,6 +285,89 @@
    ]
   },
   {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 11,
+   "angles": [
+    "먹는 법",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "“단백질·식이섬유 한번에 충족” 양희경이 끓여 먹은 찌개, 뭐야?",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401360.html",
+     "t": "2026-12-24T18:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "GIST, '혈중 단백질 PLAT 발굴'... 근감소증 새 평가 지표 개발",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=521660",
+     "t": "2026-12-24T10:20:00+09:00",
+     "by": "newsworker.co.kr"
+    },
+    {
+     "title": "운동 끝나자마자 단백질 안 마시면 근육 다 날아간다? '30분 골든타임'의...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854668",
+     "t": "2026-12-23T23:10:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "리만코리아, 식물성 단백질 제품 ‘핏 쉐이크’ 스틱형으로 개편",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612231958346627204ead0791_12",
+     "t": "2026-12-23T20:00:00+09:00",
+     "by": "lawissue.co.kr"
+    },
+    {
+     "title": "50세 넘었다면 꼭 먹어라… 단백질 말고, 근육 키우는 영양소",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301365.html",
+     "t": "2026-12-23T13:01:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 11,
+   "angles": [
+    "효능",
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "“몸속 염증 청소해준다”… 구수한 맛 일품인 ‘검은콩차’ 효과",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402085.html",
+     "t": "2026-12-24T17:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "공복에 먹는 ‘이 음식 ’ 때문인가… 체중 줄이고 염증에도 변화가?",
+     "link": "https://kormedi.com/?p=2930738",
+     "t": "2026-12-24T14:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "심었다고 끝 아니다…'침묵의 염증' 임플란트 주위염 주의보 [고상훈 원...",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97326",
+     "t": "2026-12-24T10:00:00+09:00",
+     "by": "mediafine.co.kr"
+    },
+    {
+     "title": "혈액 염증 지표 높으면 인지기능 저하 빨라진다",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467924",
+     "t": "2026-12-24T09:34:00+09:00",
+     "by": "goodnews1.com"
+    },
+    {
+     "title": "[ 건강 포커스] \"혈액 속 염증 물질 많고 빨리 늘수록 인지기능 저하 빨라...",
+     "link": "https://www.yna.co.kr/view/AKR20261223187100009?input=1195m",
+     "t": "2026-12-24T08:55:00+09:00",
+     "by": "yna.co.kr"
+    }
+   ]
+  },
+  {
    "name": "김치",
    "kind": "식품·제철",
    "count": 10,
@@ -361,85 +402,6 @@
      "link": "https://www.lawissue.co.kr/view.php?ud=202612221329406900204ead0791_12",
      "t": "2026-12-22T13:32:00+09:00",
      "by": "lawissue.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 10,
-   "angles": [
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "GIST, '혈중 단백질 PLAT 발굴'... 근감소증 새 평가 지표 개발",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=521660",
-     "t": "2026-12-24T10:20:00+09:00",
-     "by": "newsworker.co.kr"
-    },
-    {
-     "title": "운동 끝나자마자 단백질 안 마시면 근육 다 날아간다? '30분 골든타임'의...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854668",
-     "t": "2026-12-23T23:10:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "리만코리아, 식물성 단백질 제품 ‘핏 쉐이크’ 스틱형으로 개편",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612231958346627204ead0791_12",
-     "t": "2026-12-23T20:00:00+09:00",
-     "by": "lawissue.co.kr"
-    },
-    {
-     "title": "50세 넘었다면 꼭 먹어라… 단백질 말고, 근육 키우는 영양소",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301365.html",
-     "t": "2026-12-23T13:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "혈액 속 단백질 10종으로 폐고혈압 발병 위험 예측 가능성",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633269",
-     "t": "2026-12-23T09:10:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 10,
-   "angles": [],
-   "items": [
-    {
-     "title": "당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145977",
-     "t": "2026-12-24T10:42:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "대웅제약 제6회 4D 심포지엄 성료… 최신 당뇨 치료 공유",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088223",
-     "t": "2026-12-23T15:36:00+09:00",
-     "by": "newsclaim.co.kr"
-    },
-    {
-     "title": "대웅제약, ‘제6회 4D 심포지엄’ 개최…GLP-1RA·디지털 당뇨 치료 논의",
-     "link": "https://www.etoday.co.kr/news/view/2664608",
-     "t": "2026-12-23T14:36:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "한미약품, 당뇨 인식개선 '블루트리 캠페인' 동참",
-     "link": "http://www.sisacast.kr/news/articleView.html?idxno=103488",
-     "t": "2026-12-22T10:50:00+09:00",
-     "by": "sisacast.kr"
-    },
-    {
-     "title": "JW중외제약, 2주 1회 GLP-1 '보팡글루타이드' 당뇨 임상 3상 승인",
-     "link": "https://www.insidevina.com/news/articleView.html?idxno=44804",
-     "t": "2026-12-21T23:02:00+09:00",
-     "by": "insidevina.com"
     }
    ]
   },
@@ -487,7 +449,7 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 8,
+   "count": 7,
    "angles": [
     "효능"
    ],
@@ -639,6 +601,44 @@
      "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145850",
      "t": "2026-12-22T10:22:00+09:00",
      "by": "medisobizanews.com"
+    }
+   ]
+  },
+  {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [],
+   "items": [
+    {
+     "title": "당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할...",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145977",
+     "t": "2026-12-24T10:42:00+09:00",
+     "by": "medisobizanews.com"
+    },
+    {
+     "title": "대웅제약 제6회 4D 심포지엄 성료… 최신 당뇨 치료 공유",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088223",
+     "t": "2026-12-23T15:36:00+09:00",
+     "by": "newsclaim.co.kr"
+    },
+    {
+     "title": "대웅제약, ‘제6회 4D 심포지엄’ 개최…GLP-1RA·디지털 당뇨 치료 논의",
+     "link": "https://www.etoday.co.kr/news/view/2664608",
+     "t": "2026-12-23T14:36:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "한미약품, 당뇨 인식개선 '블루트리 캠페인' 동참",
+     "link": "http://www.sisacast.kr/news/articleView.html?idxno=103488",
+     "t": "2026-12-22T10:50:00+09:00",
+     "by": "sisacast.kr"
+    },
+    {
+     "title": "JW중외제약, 2주 1회 GLP-1 '보팡글루타이드' 당뇨 임상 3상 승인",
+     "link": "https://www.insidevina.com/news/articleView.html?idxno=44804",
+     "t": "2026-12-21T23:02:00+09:00",
+     "by": "insidevina.com"
     }
    ]
   },
@@ -888,6 +888,63 @@
    ]
   },
   {
+   "name": "노로바이러스",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "연말 노로바이러스 3주 새 2배… 독감 까지 동시 유행",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106177",
+     "t": "2026-12-24T17:30:00+09:00",
+     "by": "dailypop.kr"
+    },
+    {
+     "title": "[위클리오늘] 횡성군, 학교 주변 노로바이러스 예방 점검",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806640",
+     "t": "2026-12-23T10:28:00+09:00",
+     "by": "weeklytoday.com"
+    },
+    {
+     "title": "겨울철 노로바이러스 증상… 구토·설사, 장염 지속된다면 빠른 진료 필...",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145883",
+     "t": "2026-12-22T15:48:00+09:00",
+     "by": "medisobizanews.com"
+    }
+   ]
+  },
+  {
+   "name": "우유",
+   "kind": "식품·제철",
+   "count": 3,
+   "angles": [
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "연말 술자리, 우유 수분·영양 가치 주목",
+     "link": "http://www.ikpnews.net/news/articleView.html?idxno=72375",
+     "t": "2026-12-24T18:08:00+09:00",
+     "by": "ikpnews.net"
+    },
+    {
+     "title": "우유 섭취, 수분과 영양 보충에 최적",
+     "link": "http://www.bokuennews.com/news/article.html?no=289190",
+     "t": "2026-12-23T18:02:00+09:00",
+     "by": "bokuennews.com"
+    },
+    {
+     "title": "우유자조금, 음주 전후 '우유' 섭취 수분 영양 보충 큰 도움",
+     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76335",
+     "t": "2026-12-23T16:14:00+09:00",
+     "by": "amnews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "견과류",
    "kind": "식품·제철",
    "count": 2,
@@ -929,28 +986,6 @@
      "link": "https://kormedi.com/?p=2929250",
      "t": "2026-12-22T15:02:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "노로바이러스",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "[위클리오늘] 횡성군, 학교 주변 노로바이러스 예방 점검",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806640",
-     "t": "2026-12-23T10:28:00+09:00",
-     "by": "weeklytoday.com"
-    },
-    {
-     "title": "겨울철 노로바이러스 증상… 구토·설사, 장염 지속된다면 빠른 진료 필...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145883",
-     "t": "2026-12-22T15:48:00+09:00",
-     "by": "medisobizanews.com"
     }
    ]
   },
@@ -1013,28 +1048,6 @@
      "link": "https://www.itbiznews.com/news/articleView.html?idxno=235681",
      "t": "2026-12-23T13:44:00+09:00",
      "by": "itbiznews.com"
-    }
-   ]
-  },
-  {
-   "name": "비타민D",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "햇빛 부족한 겨울철…'비타민D 3000IU 플러스' 주목",
-     "link": "https://www.dailypharm.com/user/news/345998?REFERER=NP",
-     "t": "2026-12-22T11:28:00+09:00",
-     "by": "dailypharm.com"
-    },
-    {
-     "title": "“햇볕 잘 드는 거실서 비타민D 충전”… 아무런 효과 없다고?",
-     "link": "https://kormedi.com/?p=2924839",
-     "t": "2026-12-22T10:27:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   }

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T17:10:48.058647+09:00",
+ "updated": "2026-12-24T18:08:43.942513+09:00",
  "topics": [
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 162,
+   "count": 160,
    "angles": [
     "절약",
     "주의"
@@ -45,11 +45,23 @@
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 148,
+   "count": 144,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "DN솔루션즈, 16년째 이어진 김장 나눔",
+     "link": "https://www.mk.co.kr/article/12242511",
+     "t": "2026-12-24T17:43:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "도매시장법인, 김치· 김장 재료 3억5,000만 원 상당 나눔",
+     "link": "https://www.farminsight.net/news/articleView.html?idxno=17432",
+     "t": "2026-12-24T17:42:00+09:00",
+     "by": "farminsight.net"
+    },
     {
      "title": "산청 송덕사, 저소득층 학생 가정 위한 김장 김치로 자비행",
      "link": "https://www.beopbo.com/news/articleView.html?idxno=339888",
@@ -67,30 +79,24 @@
      "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365085",
      "t": "2026-12-24T16:56:00+09:00",
      "by": "biztribune.co.kr"
-    },
-    {
-     "title": "대천동지역사회보장협의체, 밥상살핌 김장 김치 나눔사업 진행",
-     "link": "https://www.newsjeju.net/news/articleView.html?idxno=430324",
-     "t": "2026-12-24T16:50:00+09:00",
-     "by": "newsjeju.net"
-    },
-    {
-     "title": "\"우리 집도 김장 안 해\" 배추 풍년인데 수요 뚝…정부가 더 사들인다",
-     "link": "https://www.mt.co.kr/economy/2026/12/24/2026122415323271013",
-     "t": "2026-12-24T15:35:00+09:00",
-     "by": "mt.co.kr"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 101,
+   "count": 97,
    "angles": [
     "주의",
     "절약"
    ],
    "items": [
+    {
+     "title": "포스코 포항제철소, 한파 대비 수리 현장에 난방 쉼터 설치…주요 설비...",
+     "link": "https://www.metroseoul.co.kr/article/20261224500472",
+     "t": "2026-12-24T18:04:00+09:00",
+     "by": "metroseoul.co.kr"
+    },
     {
      "title": "남동소방서, 겨울철 난방 기구 화재 예방 안전수칙 준수 당부",
      "link": "http://fpn119.co.kr/261430",
@@ -114,12 +120,6 @@
      "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170379",
      "t": "2026-12-24T16:00:00+09:00",
      "by": "hapt.co.kr"
-    },
-    {
-     "title": "겨울철 난방 기기 화재 잇따라…전선·열 축적 주의",
-     "link": "http://news.lghellovision.net/news/articleView.html?idxno=567404",
-     "t": "2026-12-24T15:36:00+09:00",
-     "by": "lghellovision.net"
     }
    ]
   },
@@ -572,40 +572,6 @@
    ]
   },
   {
-   "name": "할인",
-   "kind": "생활비·절약",
-   "count": 4,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "올리브영 할인에 김장 체험도…'코리아그랜드세일' 열렸다",
-     "link": "https://www.hankyung.com/article/202612237386i",
-     "t": "2026-12-23T13:43:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "할인만 있고 할증은 없는 산업용 지역 요금 제, 내년 4월 1일 시행…천문...",
-     "link": "http://www.e-platform.net/news/articleView.html?idxno=108161",
-     "t": "2026-12-22T21:20:00+09:00",
-     "by": "e-platform.net"
-    },
-    {
-     "title": "'전력자립도 190% 육박' 인천 전기요금 할인 폭 더 줄었다… 시민사회 반...",
-     "link": "https://www.joongboo.com/news/articleView.html?idxno=363745975",
-     "t": "2026-12-22T17:06:00+09:00",
-     "by": "joongboo.com"
-    },
-    {
-     "title": "지역별 전기요금 제 연내 시행 불투명…2.8조 할인 재원 누가 메우나",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751318",
-     "t": "2026-12-21T17:21:00+09:00",
-     "by": "polinews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "보일러",
    "kind": "계절 살림",
    "count": 3,
@@ -628,35 +594,6 @@
      "link": "https://www.dailian.co.kr/news/view/1730799/?sc=Naver",
      "t": "2026-12-23T07:38:00+09:00",
      "by": "dailian.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "생활비",
-   "kind": "생활비·절약",
-   "count": 3,
-   "angles": [
-    "절약",
-    "추천"
-   ],
-   "items": [
-    {
-     "title": "\" 생활비 아끼고 연금 모아…1억 기부 꿈 이뤘어요\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922977",
-     "t": "2026-12-24T13:46:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "고물가에 생활비 할인카드 '인기'…맞춤형 혜택도 주목",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=760263",
-     "t": "2026-12-22T10:50:00+09:00",
-     "by": "newsprime.co.kr"
-    },
-    {
-     "title": "[복지뉴스] 수원특례시, 생애주기별 생활비 맞춤형 지원… 교통·양육·...",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=158642",
-     "t": "2026-12-21T17:18:00+09:00",
-     "by": "ibabynews.com"
     }
    ]
   },
@@ -739,6 +676,34 @@
    ]
   },
   {
+   "name": "할인",
+   "kind": "생활비·절약",
+   "count": 3,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "올리브영 할인에 김장 체험도…'코리아그랜드세일' 열렸다",
+     "link": "https://www.hankyung.com/article/202612237386i",
+     "t": "2026-12-23T13:43:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "할인만 있고 할증은 없는 산업용 지역 요금 제, 내년 4월 1일 시행…천문...",
+     "link": "http://www.e-platform.net/news/articleView.html?idxno=108161",
+     "t": "2026-12-22T21:20:00+09:00",
+     "by": "e-platform.net"
+    },
+    {
+     "title": "'전력자립도 190% 육박' 인천 전기요금 할인 폭 더 줄었다… 시민사회 반...",
+     "link": "https://www.joongboo.com/news/articleView.html?idxno=363745975",
+     "t": "2026-12-22T17:06:00+09:00",
+     "by": "joongboo.com"
+    }
+   ]
+  },
+  {
    "name": "락스",
    "kind": "청소·세탁",
    "count": 2,
@@ -785,6 +750,29 @@
    ]
   },
   {
+   "name": "생활비",
+   "kind": "생활비·절약",
+   "count": 2,
+   "angles": [
+    "절약",
+    "추천"
+   ],
+   "items": [
+    {
+     "title": "\" 생활비 아끼고 연금 모아…1억 기부 꿈 이뤘어요\"",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922977",
+     "t": "2026-12-24T13:46:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "고물가에 생활비 할인카드 '인기'…맞춤형 혜택도 주목",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=760263",
+     "t": "2026-12-22T10:50:00+09:00",
+     "by": "newsprime.co.kr"
+    }
+   ]
+  },
+  {
    "name": "섬유유연제",
    "kind": "청소·세탁",
    "count": 2,
@@ -801,6 +789,28 @@
      "link": "http://www.lkp.news/news/articleView.html?idxno=87549",
      "t": "2026-12-23T16:58:00+09:00",
      "by": "lkp.news"
+    }
+   ]
+  },
+  {
+   "name": "창틀",
+   "kind": "청소·세탁",
+   "count": 2,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "창틀에 두루마리 휴지를 가져갔더니… 겨울이 행복해졌습니다 [위키 꿀팁 ...",
+     "link": "https://www.wikitree.co.kr/articles/1185495",
+     "t": "2026-12-24T17:52:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "바싹 마른 물티슈, 제발 창틀로 가져가세요… 이렇게 쉬운 방법을 의외...",
+     "link": "https://www.wikitree.co.kr/articles/1185443",
+     "t": "2026-12-22T20:36:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -875,20 +885,6 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=427875",
      "t": "2026-12-22T17:24:00+09:00",
      "by": "vegannews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "신혼집",
-   "kind": "인테리어·가구",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "이유진 신혼집 공개, 혼자 살던 집 그대로 ♥차경은 몸만 들어와 (동상...",
-     "link": "https://www.newsen.com/news_view.php?uid=202612222339421710",
-     "t": "2026-12-22T23:41:00+09:00",
-     "by": "newsen.com"
     }
    ]
   }

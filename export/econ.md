@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-24 11:08 (한국 시간)
+갱신: 2026-12-24 11:24 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 36곳)
-   - 음성군, 휴먼스마트밸리 산업단지 진입 도로 개통 …331억원 투입 https://www.newstnt.com/news/articleView.html?idxno=735761
-   - 익산역 철도 관문 약화 우려, 노선 재검토 촉구 http://www.enewstoday.co.kr/news/articleView.html?idxno=2508321
-   - 광주~완도 고속도로 1단계 개통 …완도군, 2단계 사업 추진 총력 https://www.newstnt.com/news/articleView.html?idxno=735752
-2. **부동산 호재** (언론사 26곳)
-   - 부천 중동 1기 신도시 5개 구역 정비계획 통과 https://www.sedaily.com/article/20130680?ref=naver
-   - 대법원 "재건축 소형주택은 취득세 비과세 대상" https://www.arunews.com/news/articleView.html?idxno=71219
-   - 서울시, 올해 3만1188가구 착공…2031년까지 31만가구 공급 속도 https://www.viva100.com/article/20261224500287
+1. **도로·교통·철도 호재** (언론사 38곳)
+   - 경기도, 민선 9기 첫해 재정·교통·미래산업 기반 재편 https://www.discoverynews.kr/news/articleView.html?idxno=1110802
+   - 광주~완도 고속도로 1단계 개통 … 강진~광주 이동 시간 34분 단축 https://www.cnbnews.com/news/articleView.html?idxno=1030230
+   - 강릉시, 해맞이 기간 정동삼거리~정동교 도로 임시 개통 https://www.gukjenews.com/news/articleView.html?idxno=3792116
+2. **부동산 호재** (언론사 21곳)
+   - 한남3·방배13 등 첫 삽…올해 서울 정비사업 착공 3만가구 넘었다 https://www.hankyung.com/article/202612240302i
+   - 강변강서 재건축 , IPARK현산 공사비 1인당 7140만원 낮아 https://www.sisaon.co.kr/news/articleView.html?idxno=207278
+   - 밤길 위협하던 불법 화물차… 기장 정관 신도시 24시간 단속 CCTV 가동 https://sports.donga.com/region/article/all/20261224/135260683/1
 3. **정책브리핑** (언론사 27곳)
    - 온누리상품권 역대 최대 6.1조원 판매...2027년 전통시장 소비혜택 최대 15%로 확대 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795301&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=
    - 중기부, 소상공인 정책의 새로운 소통 창구'소소정책협의회' 출범 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795296&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=
    - 「2026년 국가연구개발 우수성과 100선」에 국립보건연구원 2건 선정(12.24.목) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795299&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-24&endDate=2026-12-24&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 23곳)
-   - 월급 에서 떼어낸 몇 천원…직장인들의 ‘끝전기부’가 만든 6억 원의 기... https://www.donga.com/news/article/all/20261224/135157499/2
-   - 미국 물가 3년 만에 최고...1월에 금리 또 올리나 https://www.ytn.co.kr/_ln/0104_202612241050346504
-   - 미국 실질임금 8개월 연속 하락… 금리 인상은 해법 아니다 https://newscham.net/130349/
-5. **연장** (언론사 24곳)
-   - [오늘증시] 美·中 '무역휴전' 연장에 코스피 훈풍…5300선 재도전 https://www.startuptoday.co.kr/news/articleView.html?idxno=822980
-   - 부탄 판매부과금 면제 2개월 연장... 장애인고용부담금은 3.6% 인상 https://www.viva100.com/article/20261224500237
-   - [증시 프리즘] 미·중 휴전 연장에 코스피 강세 유지…코스닥은 약보합... https://www.moneystorm.kr/news/articleView.html?idxno=9997
-6. **포용금융 최고책임자** (언론사 11곳)
-   - IBK기업은행, 유일광 전무 포용금융 최고책임자 지정 https://daily.hankooki.com/news/articleView.html?idxno=1438778
-   - IBK기업은행, 포용금융 최고책임자에 유일광 전무 지정 https://www.koreareport.co.kr/news/articleView.html?idxno=56387
-   - 기업은행, 유일광 전무 포용금융 최고책임자 지정…30조 공급 속도 https://www.goodkyung.com/news/articleView.html?idxno=294824
-7. **대학 등록금** (언론사 11곳)
-   - 내년 대학 등록금 인상 한도 2.84%…전년보다 0.35%p 낮아져 https://www.ajunews.com/view/20261224105423755
-   - 대학 등록금 인상 상한 2.84%…등심위, 실질적 견제 장치될까 https://www.khan.co.kr/article/202612241100001
-   - 내년 대학 등록금 최대 2.84% 인상 가능 https://view.asiae.co.kr/article/2026122410532532129
-8. **코스피** (언론사 18곳)
-   - [개장 시황] 성탄절 전야 '산타랠리' 불씨…코스피 5260~5270선 강세, 외... https://www.businesskorea.co.kr/news/articleView.html?idxno=284610
-   - "산타 왔다" 美반도체주 반등 선물 '툭'…훈훈한 코스피 , 상승세 타려면 https://www.mt.co.kr/stock/2026/12/24/2026122410231163671
-   - “ 코스피 200, 20% 떨어져도 월 수익”…교보증권, 연 5.94% ELB 공모 https://www.ddaily.co.kr/page/view/2026122409371652382
-9. **이전** (언론사 17곳)
+4. **월급·생활 속 경제** (언론사 26곳)
+   - 삼성SDS 창사 41년 만에 첫 임금교섭 요구…성과급이 첫 쟁점 https://magazine.hankyung.com/business/article/202612240425b
+   - "민생지원금 326억·이동형 마켓 '무브투유' 빛났다"… 의성군, 지역경제... http://www.enewstoday.co.kr/news/articleView.html?idxno=2508292
+   - " 연말정산 앞두고 세액공제 44% 껑충"... 마포구, 고향사랑기부 31일 마... https://www.hg-times.com/news/articleView.html?idxno=308153
+5. **포용금융 최고책임자** (언론사 18곳)
+   - 기업銀, 포용금융 최고책임자에 유일광 전무 지정..2030년까지 30조원 공... https://www.hg-times.com/news/articleView.html?idxno=308156
+   - 기업은행, 포용금융 최고책임자에 유일광 전무 지정…2030년까지 30조 푼... https://www.getnews.co.kr/news/articleView.html?idxno=891868
+   - 기업은행, 포용금융 최고책임자 지정…2030년까지 30조원 공급 https://biz.heraldcorp.com/article/10979561?ref=naver
+6. **이전** (언론사 21곳)
+   - 중앙은행 없는 '경제수도 서울'?…한은 세종행 놓고 이전 기준 논란 https://view.asiae.co.kr/article/2026122409512475211
+   - 여야, 2차 공공기관 지방 이전 공방...“지역 성장” vs “졸속 추진” https://www.m-economynews.com/news/article.html?no=74774
    - 금감원·국책은행은 서울에 남는데…한국은행 세종 이전 추진에 커지는... https://www.mdtoday.co.kr/news/articleView.html?idxno=633587
-   - [외환] 9시 이전 마(MAR) '파' 거래…픽싱 스퀘어 https://news.einfomax.co.kr/news/articleView.html?idxno=4451201
-   - 석유관리원-울산, 에기평-나주 이전…지방이전 174개 기관 확정 https://www.energy-news.co.kr/news/articleView.html?idxno=230874
-10. **소비심리** (언론사 11곳)
-   - 얼어붙은 소비심리, 3개월 연속 하락…집값 상승 기대도 '뚝' https://www.getnews.co.kr/news/articleView.html?idxno=891866
-   - 대구·경북 소비심리 위축…경기·취업 전망 나빠져 https://www.yna.co.kr/view/AKR20261224065600053?input=1195m
-   - 증시 흔들리고 집값 상승 기대도 꺾였다…소비심리 8개월 만에 최저 https://www.joongang.co.kr/article/25490516
+7. **코스피** (언론사 16곳)
+   - 의료·정밀기기株의 두 얼굴…코스피·코스닥 수익률 82%p 벌어졌다 https://www.newsway.co.kr/news/view?ud=2026122409450603671
+   - 올해 IPO 시장 공모 규모 44% 감소… 코스피 신규 상장 1곳 그쳐 https://www.cnbizm.com/news/articleView.html?idxno=326004
+   - 코스피 , 성탄연휴 앞두고 1%안팎 강세…코스닥는 약세 전환 https://www.yna.co.kr/view/AKR20261224074000008?input=1195m
+8. **증시** (언론사 16곳)
+   - 한국투자증권, 2027 증시 전망 특집…리서치 간판 총출동 https://www.globalepic.co.kr/view.php?ud=2026122411213250327cc35ccc5c_29
+   - 한국투자증권, 26~27일 공식 유튜브서 '2027 증시 대전망' 특집 방송 http://www.ttlnews.com/news/articleView.html?idxno=3175606
+   - 한국투자증권, 유튜브 채널서 '2027 증시 대전망' 특집 방송 진행 http://www.newsdream.kr/news/articleView.html?idxno=125164
+9. **피해 지원금** (언론사 8곳)
+   - 강릉시 고유가 피해 지원금 지급률 1위…특별교부세 1억 원 확보 https://www.gukjenews.com/news/articleView.html?idxno=3792121
+   - 계룡시, 고유가 피해 지원금 집행 '충남 시지역 중 1위' https://www.newsis.com/view/NISX20261224_0003922782
+   - 대전 서구, 고유가 피해 지원금 집행 우수…특교세 1억원 https://www.newspim.com/news/view/20261224000465
+10. **공급** (언론사 15곳)
+   - 기업은행, 2030년까지 포용금융 30조 공급…최고책임자 지정 https://www.dailian.co.kr/news/view/1731659/?sc=Naver
+   - [신년사] 박정석 한국해운협회장 "지정학적 위기·공급 과잉 속 해운 경... https://www.seoulfn.com/news/articleView.html?idxno=646782
+   - 공공기관 174곳 지방행…수도권 종전 부지, 주택 공급 열쇠 될까 https://www.pinpointnews.co.kr/news/articleView.html?idxno=517647
 
 ## 신청 마감 임박
 - 오늘의뉴스 - 노인일자리 130만개에서 SK하이닉스 13조원 투자까지 (마감 2026-12-31) https://www.topstarnews.net/news/articleView.html?idxno=16308447
@@ -51,36 +51,35 @@
 - 컴투스, 게임개발 공모전 AI 부문 신설···창작 인재 발굴 확대 (마감 2027-02-25) http://www.enewstoday.co.kr/news/articleView.html?idxno=2508027
 - 컴투스, 게임개발 공모전 ‘컴:온’ 개최…AI 게임 부문 신설 (마감 2027-02-25) https://byline.network/?p=9004111222633275
 - 컴투스, AI 게임 개발 인재 발굴 나선다…공모전 상금 4000만원 (마감 2027-02-25) https://www.dizzotv.com/site/data/html_dir/2026/12/23/2026122380186.html
-- 기장군, 모든 군민에 30만 원 민생활력 지원금 지급 (마감 2027-04-02) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747167&ref=A
 
 ## 최근 24시간 소식
-- 내년부터 지방국립대 신입생 등록금 '0원'…소득 무관 전액 지원 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3791982
-- 대웅제약ㆍ삼성바이오에피스 등 혁신형 제약기업 10곳 추가 선정 (etoday.co.kr) https://www.etoday.co.kr/news/view/2665053
-- 대웅제약·종근당·삼진·일양·유나이티드·JW중외 등 혁신형 제약기업... (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019727
-- 혁신형 제약기업 57개사로 확대…대웅·종근당·중외 등 합류 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172711&ref=naverpc
-- '취임 7개월' 워시 연준 의장 성적표는…독립성 호평·물가와 소통은 과... (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451205
-- 금감원·국책은행은 서울에 남는데…한국은행 세종 이전 추진에 커지는... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633587
-- IBK기업은행, 유일광 전무 포용금융 최고책임자 지정 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1438778
-- 국채선물 하락 출발…미래대응기금發 수급 호재 주시 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451206
-- [대부금융, 자금 전쟁] ④ 선출의 계절, '금감원 출신 배제론'? 결국은 ... (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=308576
-- 검단구, 인천 미래숲 나무심기 최우수기관…출범 첫해 107만 그루 식재 (viva100.com) https://www.viva100.com/article/20261224500284
-- 천안시 공공기관 유치 성적표...환영의 박수 뒤에 남은 물음표 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=725918
-- 대법원 " 재건축 소형주택은 취득세 비과세 대상" (arunews.com) https://www.arunews.com/news/articleView.html?idxno=71219
-- [특징주] 진흥기업, 효성중공업 경영권 매각 본격화에 이틀 연속 강세.... (widedaily.com) https://www.widedaily.com/news/articleView.html?idxno=306878
-- 서울시, 올해 3만1188가구 착공…2031년까지 31만가구 공급 속도 (viva100.com) https://www.viva100.com/article/20261224500287
-- "건강보험료 및 납부내역을 확인하세요"…사칭 메일 주의 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7200498
-- 공무원노동조합연맹, 공제회 지방이전 결정 반발···"회원 재산권 침... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=163472
-- 공무원연금공단·농촌체험휴양마을협의회, '은퇴자공동체마을' 업무협약 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7200460
-- 약가인하 앞둔 제약업계…101개 기업 '유예·제외' 신청 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425045
-- 공무원연금공단, '노사 공동 안전보건경영방침 선포식' 개최 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7200497
-- 대성 '2억'·쯔양 '1억'…크리스마스 앞두고 스타들의 기부 릴레이 [ 이슈 ... (tvdaily.co.kr) http://www.tvdaily.co.kr/read.php3?aid=17980770341814574002
-- 토허제 6개월만 연장한 이유가 2028년 총선 때문? (weekly.khan.co.kr) https://weekly.khan.co.kr/article/202612241109001
-- 韓총리 "내년 하반기 군용드론 시작으로 공공용 드론 인증 시행" (newsis.com) https://www.newsis.com/view/NISX20261224_0003922747
-- 오세훈 “올해 착공 3만가구 목표 달성…내년도 3만 가구 착공” (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03371846645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 日, 내년도 실질 경제성장률 1.4% 전망...개인소비·설비투자 확대 (newspim.com) https://www.newspim.com/news/view/20261224000460
-- SK인텔릭스, 연말 소외계층에 '사랑의 희망상자' 100개 지원 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054552
-- [사설] 실패로 귀결된 국민연금 의 실험, KIC·공제회로 되풀이할 건가 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455256
-- "올해 10대 성과는?"…세종시, 28일까지 시민 투표 (newspim.com) https://www.newspim.com/news/view/20261224000456
-- 세종시, 올해 10대 시정 성과 시민투표로 선정 (dtnews24.com) http://www.dtnews24.com/news/articleView.html?idxno=818946
-- 울산 동구, 정부 주관 평가 우수 성적…재정 인센티브 2억 확보 (kmib.co.kr) https://www.kmib.co.kr/article/20261224500279
-- 구글에 칼 빼든 게임사들…넥슨은 공정위와 법정 공방 [위클리버프너프... (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=582551&class=17&grp=
+- 거제시의회 ‘삼성重 체육관 건립 기부’ 압박 건의안… 내부 반대로 채... (busan.com) https://www.busan.com/view/busan/view.php?code=2026122410580450271
+- 의료·정밀기기株의 두 얼굴…코스피·코스닥 수익률 82%p 벌어졌다 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026122409450603671
+- 광명시, 주거취약계층 주거위기 극복 총력…"5단계 주거복지 안전망 강... (ajunews.com) https://www.ajunews.com/view/20261224111311826
+- 대구시, ‘재정혁신’ 성과 16억 7000만 원 추가 재원 확보 (tk.newdaily.co.kr) https://tk.newdaily.co.kr/site/data/html/2026/12/24/2026122450131.html
+- 대법, 최태원 재상고 기각…"노소영에 재산분할 9440억원 현금 지급 확정... (nextdaily.co.kr) https://www.nextdaily.co.kr/news/articleView.html?idxno=256358
+- 포용금융 전담 사령탑 세운 기업은행…유일광 전무 총괄 지휘 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=308637
+- [특징주] 외국인 화신정공·기관 삼성전자 순매수…아주IB투자 동반 매수 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=735764
+- ‘도시의 내일을 숲으로 채운다’…인천 검단구, 나무심기 성과로 최우... (sports.donga.com) https://sports.donga.com/region/article/all/20261224/135260463/1
+- 농촌진흥청 연구진 4명 대한민국 공무원상 (farmnmarket.com) https://www.farmnmarket.com/news/article.html?no=29207
+- 비 급여 가격 통제에 피부과 반발…난치성 환자 치료 위축 우려 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425056
+- [서울&] “살던 곳에서 존엄한 일상을”…시민 삶 바꾸는 서울통합돌봄 (seouland.com) http://www.seouland.com/arti/society/society_general/25226.html
+- 영진약품, 폐섬유증 치료제 라인업 완성…'닌테브로정' 적응증 확대 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633593
+- GC녹십자, 임직원이 함께한 성금모금...2억 기탁 (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=103612
+- [ 이슈 직썰] "바보야 문제는 희토류야"…'대중 반도체 규제법' 서명 주저... (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=158358
+- 카카오뱅크, 글로벌 금융 AI 학회 ‘ICAIF 2026’ 베스트 포스터상 수상 (sportsseoul.com) https://www.sportsseoul.com/news/read/1658551?ref=naver
+- 집값 상승 기대, 9개월만 최대폭 감소 [서울 집주인 세대교체] (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10979591?ref=naver
+- ‘불황’ 철강업계, 내년엔 탄소비용까지 가중…포스코·현대제철 부담... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10979590?ref=naver
+- 강릉시 고유가 피해 지원금 지급률 1위…특별교부세 1억 원 확보 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3792121
+- 가장 시급한 과제 1위 '고용 창출·경제 회복' 27% (bulkyo21.com) http://www.bulkyo21.com/news/articleView.html?idxno=65999
+- 기업은행 서민금융 30조, 2인자가 직접 챙긴다 : 유일광 전무 최고책임... (huffingtonpost.kr) https://www.huffingtonpost.kr/article/263231
+- 기업은행, 2030년까지 포용금융 30조 공급…최고책임자 지정 (dailian.co.kr) https://www.dailian.co.kr/news/view/1731659/?sc=Naver
+- 기업銀, 포용금융 최고책임자에 유일광 전무 지정..2030년까지 30조원 공... (hg-times.com) https://www.hg-times.com/news/articleView.html?idxno=308156
+- 가덕도신공항 조류충돌 위험 축소 논란… 시민단체 “환경영향평가서 ... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261224028227786
+- [신년사] 박정석 한국해운협회장 "지정학적 위기·공급 과잉 속 해운 경... (seoulfn.com) https://www.seoulfn.com/news/articleView.html?idxno=646782
+- "120년 도심 단절 끝낸다"…안양 경부선 지하화 '국가 종합계획 최종 반... (fnnews.com) https://www.fnnews.com/news/202612241116446146
+- 방미심위 "지방이전 대상서 빼달라"…기관 명의 공식 요청 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6626764?utm_source=naver&utm_medium=article&utm_campaign=20261224112313
+- HL만도 베이징 법인, 중국 국가급 탄소제로공장 육성 대상 선정 (intn.co.kr) https://www.intn.co.kr/news/articleView.html?idxno=3001236
+- 公기관 떠난 자리에 닥공? 빨라야 7년 … 유휴부지 개발 산 넘어 산 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450126.html
+- 경기도, 민선 9기 첫해 재정·교통·미래산업 기반 재편 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1110802
+- 같은 시장금리에도 보험부채 달라진다 (fins.co.kr) http://www.fins.co.kr/news/articleView.html?idxno=111108

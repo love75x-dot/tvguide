@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T11:08:34.970261+09:00",
+ "updated": "2026-12-24T11:24:23.675525+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 51,
+   "count": 50,
    "angles": [
     "먹는 법",
     "에 좋은",
@@ -126,12 +126,18 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 19,
+   "count": 20,
    "angles": [
     "먹는 법",
     "부작용"
    ],
    "items": [
+    {
+     "title": "AI 비용 6배로 불어난 맥킨지…‘토큰 다이어트 ’ 돌입",
+     "link": "https://www.hankyung.com/article/202612240310i",
+     "t": "2026-12-24T11:23:00+09:00",
+     "by": "hankyung.com"
+    },
     {
      "title": "‘입맛’을 바꿔야 다이어트 성공한다… 그런데 어떻게 바꿔?",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401168.html",
@@ -155,12 +161,6 @@
      "link": "https://www.k-health.com/news/articleView.html?idxno=103085",
      "t": "2026-12-24T08:12:00+09:00",
      "by": "k-health.com"
-    },
-    {
-     "title": "매번 실패하는 다이어트 , 내탓이 아닌 이유…원인은 ‘항상성’ 때문",
-     "link": "https://www.segye.com/newsView/20261223510692?OutUrl=naver",
-     "t": "2026-12-23T22:02:00+09:00",
-     "by": "segye.com"
     }
    ]
   },
@@ -207,11 +207,17 @@
   {
    "name": "유산균",
    "kind": "영양제",
-   "count": 17,
+   "count": 18,
    "angles": [
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "유산균·콩·참치로 화장품 만든다…식품업계, 'K-뷰티'서 돌파구 찾기",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106134",
+     "t": "2026-12-24T11:20:00+09:00",
+     "by": "dailypop.kr"
+    },
     {
      "title": "[2026 히트상품] hy, 50년 유산균 연구 피부 과학으로 확장…웰니스 뷰티...",
      "link": "https://www.sportsseoul.com/news/read/1658392?ref=naver",
@@ -235,12 +241,6 @@
      "link": "http://www.newsmp.com/news/articleView.html?idxno=260101",
      "t": "2026-12-23T07:50:00+09:00",
      "by": "newsmp.com"
-    },
-    {
-     "title": "김치에서 찾은 기능 성 원료…휴온스엔, 'K-면역 유산균' 출시",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516870",
-     "t": "2026-12-22T16:58:00+09:00",
-     "by": "pinpointnews.co.kr"
     }
    ]
   },
@@ -285,7 +285,7 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 12,
+   "count": 11,
    "angles": [
     "부작용"
    ],

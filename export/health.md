@@ -1,14 +1,14 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-24 11:08 (한국 시간)
+갱신: 2026-12-24 11:24 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 51건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능, 부작용
+- **혈당** (질환·증상, 기사 50건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능, 부작용
 - **독감** (질환·증상, 기사 41건) · 많이 다룬 방향: 에 좋은, 부작용
 - **폐암** (질환·증상, 기사 24건)
-- **다이어트** (운동·생활, 기사 19건) · 많이 다룬 방향: 먹는 법, 부작용
+- **다이어트** (운동·생활, 기사 20건) · 많이 다룬 방향: 먹는 법, 부작용
 - **혈압** (질환·증상, 기사 19건) · 많이 다룬 방향: 에 좋은
-- **유산균** (영양제, 기사 17건) · 많이 다룬 방향: 먹는 법
+- **유산균** (영양제, 기사 18건) · 많이 다룬 방향: 먹는 법
 - **당뇨** (질환·증상, 기사 15건)
-- **고혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용
+- **고혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용
 - **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법, 부작용
 - **염증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 먹는 법
@@ -18,6 +18,13 @@
 - **유방암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 고양특례시, 겨울철 감염병 차단 총력… 예방부터 현장 대응까지 강화 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=725926
+- 농촌진흥청 연구진 4명 대한민국 공무원상 (farmnmarket.com) https://www.farmnmarket.com/news/article.html?no=29207
+- 암 환자, 항암치료 중 연말 모임·외식 참석해도 될까? (rapportian.com) https://www.rapportian.com/news/articleView.html?idxno=244062
+- AI 비용 6배로 불어난 맥킨지…‘토큰 다이어트 ’ 돌입 (hankyung.com) https://www.hankyung.com/article/202612240310i
+- 중남미·동남아 뎅기열 확산…질병청, 해외여행객에 예방수칙 강조 (hg-times.com) https://www.hg-times.com/news/articleView.html?idxno=308155
+- 유산균·콩·참치로 화장품 만든다…식품업계, 'K-뷰티'서 돌파구 찾기 (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=106134
+- [이색 운동 체험기] 우아함에 속았다…온몸의 근육 깨우는 '바레' (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103103
 - 팜올로지글로벌, 바이오 신소재 '미넥신' 피부 침투 연구 성과 국제학술... (etnews.com) https://www.etnews.com/20261224000067
 - 한국인 밥상에 자주 올라가는 건데… 식이섬유 풍부해 장에 특히 좋은 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186026
 - 아이오테드, CES 2027서 어르신 원격 건강 관리 'WellBuddy' 공개… 북미 ... (kr.aving.net) https://kr.aving.net/news/articleView.html?idxno=1818520
@@ -41,10 +48,3 @@
 - 전북도, 고부가가치 'K-푸드' 육성…AI 식품 제조 혁신 본격화 (newspim.com) https://www.newspim.com/news/view/20261224000386
 - 당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할... (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=145977
 - [식품업계 상생의 겨울] 나눔으로 채운 따뜻한 연말 (00news.co.kr) http://www.00news.co.kr/news/articleView.html?idxno=109074
-- 정읍시, 한파·폭설 대비 축산재해 예방 나서…축사 47곳 사전점검 (eroun.net) https://www.eroun.net/news/articleView.html?idxno=100407
-- 카페에서 자주 먹는 건데... 열량 높아 심혈관에 좋지 않은 '이것' (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185991
-- 건강기능식품 상장기업 브랜드평판 2026년 12월 빅데이터…1위 KT&G·2위 ... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=638938
-- “혈압· 혈당 손쉽게 관리 ” 황제성이 쓰는 방법… 뭐야? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401132.html
-- 집에 있다가 저체온증까지…성탄절 강추위 앞두고 한랭 질환 비상 (hankyung.com) https://www.hankyung.com/article/202612240237i
-- 비아트리스 코리아, AI 기반 심혈관 질환 관리 포럼 후원 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=552057
-- [ 건강 365]-대장암 (knn.co.kr) https://news.knn.co.kr/news/article/196249

@@ -1,10 +1,100 @@
 {
- "updated": "2026-12-24T11:08:34.970261+09:00",
+ "updated": "2026-12-24T11:24:23.675525+09:00",
  "all": [
   {
-   "name": "반도체",
-   "count": 36,
+   "name": "개인정보 유출",
+   "count": 29,
    "items": [
+    {
+     "title": "은행연합회도 해킹 …대출모집인 5만9천여명 개인정보 유출",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56392",
+     "t": "2026-12-24T11:30:00+09:00",
+     "by": "koreareport.co.kr"
+    },
+    {
+     "title": "은행연합회도 해킹 당해…대출모집인 5만9천명 개인정보 유출",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95873",
+     "t": "2026-12-24T11:30:00+09:00",
+     "by": "seouleconews.com"
+    },
+    {
+     "title": "은행연합회 시스템 외부 침해…대출모집인 5만9000여명 개인정보 유출",
+     "link": "https://www.socialvalue.kr/news/view/1065579502504853",
+     "t": "2026-12-24T11:30:00+09:00",
+     "by": "socialvalue.kr"
+    },
+    {
+     "title": "은행聯, 대출모집인 5.9만명 개인정보 유출",
+     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670652",
+     "t": "2026-12-24T11:30:00+09:00",
+     "by": "kfenews.co.kr"
+    },
+    {
+     "title": "은행연합회도 해킹 피해…대출모집인 5만9000명 개인정보 유출",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=221278",
+     "t": "2026-12-24T11:28:00+09:00",
+     "by": "srtimes.kr"
+    }
+   ]
+  },
+  {
+   "name": "해킹",
+   "count": 45,
+   "items": [
+    {
+     "title": "은행연합회 해킹 에 5만9천명 정보 유출 …주민번호 포함(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261224070551002?input=1195m",
+     "t": "2026-12-24T11:30:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "은행연합회도 해킹 …대출모집인 5만9천여명 개인정보 유출",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56392",
+     "t": "2026-12-24T11:30:00+09:00",
+     "by": "koreareport.co.kr"
+    },
+    {
+     "title": "은행연합회도 해킹 당해…대출모집인 5만9천명 개인정보 유출",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95873",
+     "t": "2026-12-24T11:30:00+09:00",
+     "by": "seouleconews.com"
+    },
+    {
+     "title": "은행연합회, 대출모집인 시스템 해킹 … 5만9000명 정보 유출",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450134.html",
+     "t": "2026-12-24T11:30:00+09:00",
+     "by": "biz.newdaily.co.kr"
+    },
+    {
+     "title": "은행연합회 해킹 에 대출모집인 5만9천명 정보 유출",
+     "link": "https://www.fnnews.com/news/202612241122056127",
+     "t": "2026-12-24T11:29:00+09:00",
+     "by": "fnnews.com"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 35,
+   "items": [
+    {
+     "title": "[이슈 직썰] \"바보야 문제는 희토류야\"…'대중 반도체 규제법' 서명 주저...",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=158358",
+     "t": "2026-12-24T11:28:00+09:00",
+     "by": "ziksir.com"
+    },
+    {
+     "title": "'반도체 vs. 희토류' 2라운드 가나?…칩 통제법에 美中 또 '불안불안'",
+     "link": "https://biz.sbs.co.kr/article_hub/20000354846?division=NAVER",
+     "t": "2026-12-24T11:15:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "중 학계 \"미 반도체 법은 AI 신냉전\"...희토류·데이터센터 부품 보복 거...",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612241113460634",
+     "t": "2026-12-24T11:13:00+09:00",
+     "by": "ytn.co.kr"
+    },
     {
      "title": "중국 반도체 '합종연횡' 속도전…올해 M&A 187건·28조원 규모로 팽창",
      "link": "https://www.theguru.co.kr/news/article.html?no=111509",
@@ -16,103 +106,19 @@
      "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411708",
      "t": "2026-12-24T11:00:00+09:00",
      "by": "epnc.co.kr"
-    },
-    {
-     "title": "전기료 지역차등, 철강·석화 웃고 수도권 반도체 ‘0원’…공장 주소가...",
-     "link": "https://www.ekn.kr/web/view.php?key=20261224027167530",
-     "t": "2026-12-24T10:56:00+09:00",
-     "by": "ekn.kr"
-    },
-    {
-     "title": "중국서 \"美 반도체 법은 AI 신냉전\" 비판…美동맹국 선택도 주목",
-     "link": "https://www.yna.co.kr/view/AKR20261224062400089?input=1195m",
-     "t": "2026-12-24T10:49:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "3분기 건설공사 계약액 77조··· 반도체 호황에 전년比 28.4%↑",
-     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=270049",
-     "t": "2026-12-24T10:42:00+09:00",
-     "by": "whitepaper.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "유출",
-   "count": 34,
-   "items": [
-    {
-     "title": "은행연합회 해킹 사고…대출모집인 5만9천명 정보 유출",
-     "link": "https://www.yna.co.kr/view/AKR20261224070500002?input=1195m",
-     "t": "2026-12-24T11:11:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "개인정보 152만 건 털린 한전, 비공개 군사자료까지 유출",
-     "link": "https://www.itdaily.kr/news/articleView.html?idxno=243914",
-     "t": "2026-12-24T11:04:00+09:00",
-     "by": "itdaily.kr"
-    },
-    {
-     "title": "개인정보 위, 고객 1만6420명 정보 유출 델인터내셔널에 과징금 6억3400만...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=306871",
-     "t": "2026-12-24T11:04:00+09:00",
-     "by": "widedaily.com"
-    },
-    {
-     "title": "152만명 정보 털린 한전, 비공개 군사자료도 유출",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=646780",
-     "t": "2026-12-24T10:58:00+09:00",
-     "by": "seoulfn.com"
-    },
-    {
-     "title": "1만6천명 개인정보 유출 델인터내셔널, 과징금 6.3억 제재",
-     "link": "https://www.fnnews.com/news/202612241035255582",
-     "t": "2026-12-24T10:58:00+09:00",
-     "by": "fnnews.com"
-    }
-   ]
-  },
-  {
-   "name": "해킹",
-   "count": 31,
-   "items": [
-    {
-     "title": "은행연합회 해킹 사고…대출모집인 5만9천명 정보 유출",
-     "link": "https://www.yna.co.kr/view/AKR20261224070500002?input=1195m",
-     "t": "2026-12-24T11:11:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "중국산 AI가 해킹 무기로…안랩·지니언스 등 사이버 보안 주 '눈길'",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517648",
-     "t": "2026-12-24T11:08:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "\"내년 마트 식품 동나고 전기 끊길 수도\"…美보안업체 CEO의 AI 해킹 경고",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03352166645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-24T11:02:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "\" AI 해킹 창궐 배후에 중국산 오픈웨이트 모델 3종\"",
-     "link": "https://www.yna.co.kr/view/AKR20261224061600009?input=1195m",
-     "t": "2026-12-24T10:53:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "금융 보안 원, AI 해킹·망분리 완화 대비…금융권 자율 보안 체계 고도화",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143057",
-     "t": "2026-12-24T10:32:00+09:00",
-     "by": "e-science.co.kr"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 24,
+   "count": 21,
    "items": [
+    {
+     "title": "[특징주] 파수AI, 보안·클라우드 테마 매수세 유입에 강세...데이터 보...",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=306882",
+     "t": "2026-12-24T11:20:00+09:00",
+     "by": "widedaily.com"
+    },
     {
      "title": "중국산 AI가 해킹 무기로…안랩·지니언스 등 사이버 보안 주 '눈길'",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517648",
@@ -136,55 +142,19 @@
      "link": "https://biz.chosun.com/it-science/ict/2026/12/24/OSBTPUFQDZFATBF7WL73CNIZLQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
      "t": "2026-12-24T10:43:00+09:00",
      "by": "biz.chosun.com"
-    },
-    {
-     "title": "토스증권 보안 기술팀, 해킹방어 대회 상금 600만원 전액 기부",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922642",
-     "t": "2026-12-24T10:40:00+09:00",
-     "by": "newsis.com"
-    }
-   ]
-  },
-  {
-   "name": "투자",
-   "count": 14,
-   "items": [
-    {
-     "title": "[단독] SK스퀘어, 日 소부장 ‘엘레판테크’ 투자 [시그널]",
-     "link": "https://www.sedaily.com/article/20130646?ref=naver",
-     "t": "2026-12-24T11:05:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "넥슨, 수익성 개선·투자 확대 병행…재무통 발탁 배경은",
-     "link": "https://theviewers.co.kr/View.aspx?No=4372822",
-     "t": "2026-12-24T10:54:00+09:00",
-     "by": "theviewers.co.kr"
-    },
-    {
-     "title": "[마켓인]회수 집중한 한앤코, 투자 속도낸 IMM…엇갈린 대형 사모펀드 ...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03296406645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-24T10:51:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "[하워드 막스 메모] \"일반인의 시선으로 바라본 AI, 투자 해야 하는가\"",
-     "link": "https://www.hankyung.com/article/202612074842i",
-     "t": "2026-12-24T10:43:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "[단독] SKB,3조원대 투자 관련 정정공시 제출…\"분사 관련 공익성 심사 ...",
-     "link": "https://www.hankyung.com/article/202612240026i",
-     "t": "2026-12-24T10:31:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },
   {
    "name": "삼국지 난세격전",
-   "count": 7,
+   "count": 8,
    "items": [
+    {
+     "title": "500 대 500 대규모 실시간 전투! ‘삼국지 난세격전’ 사전예약 시작",
+     "link": "https://game.donga.com/125749/",
+     "t": "2026-12-24T11:24:00+09:00",
+     "by": "game.donga.com"
+    },
     {
      "title": "헌트 게임스 컴퍼니, 500 대 500 연맹전 ‘삼국지: 난세격전’ 사전예약",
      "link": "https://zdnet.co.kr/view/?no=20261224105613",
@@ -208,12 +178,42 @@
      "link": "https://www.ddaily.co.kr/page/view/2026122409141282190",
      "t": "2026-12-24T10:37:00+09:00",
      "by": "ddaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "한전",
+   "count": 14,
+   "items": [
+    {
+     "title": "개인정보 152만 건 털린 한전, 비공개 군사자료까지 유출",
+     "link": "https://www.itdaily.kr/news/articleView.html?idxno=243914",
+     "t": "2026-12-24T11:04:00+09:00",
+     "by": "itdaily.kr"
     },
     {
-     "title": "500대500 한 화면 격돌…'삼국지: 난세격전' 사전예약",
-     "link": "http://www.newskr.kr/news/articleView.html?idxno=109247",
-     "t": "2026-12-24T10:18:00+09:00",
-     "by": "newskr.kr"
+     "title": "152만명 정보 털린 한전, 비공개 군사자료도 유출",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=646780",
+     "t": "2026-12-24T10:58:00+09:00",
+     "by": "seoulfn.com"
+    },
+    {
+     "title": "한전 '152만명 정보유출 '로 모자랐나 … 비공개 군사자료까지",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248929",
+     "t": "2026-12-24T09:48:00+09:00",
+     "by": "safetimes.co.kr"
+    },
+    {
+     "title": "재무부담에 보안마저 뚫린 한전···軍 비공개 자료 유출",
+     "link": "http://www.koreastocknews.com/news/articleView.html?idxno=123053",
+     "t": "2026-12-24T09:42:00+09:00",
+     "by": "koreastocknews.com"
+    },
+    {
+     "title": "공개 자료라던 한전, 29일 만에 비공개 군사 정보 유출 인정",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=358522",
+     "t": "2026-12-24T09:35:00+09:00",
+     "by": "greened.kr"
     }
    ]
   }

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-24 23:10 (한국 시간)
+갱신: 2026-12-25 00:10 (한국 시간)
 ## 지금 뜨는 요리
 - **제육볶음** (편스토랑)
 - **김치찌개** (편스토랑)
@@ -15,7 +15,6 @@
 - 편스토랑 이정현 잡채·아이돌 갈비찜·홍게미역국 레시피 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612240331
 - 편스토랑 차승원 제육볶음·김치찌개·김치볶음밥 레시피 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612230146
 - '편스토랑' 차승원, 제육볶음·김치찌개·김치볶음밥 레시피 소개 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/307139
-- [리포트] KG모빌리티, 新 개발체계 첫 결실 '렉스턴 PHEV'…" 만드는 법 부... (paxetv.com) http://www.paxetv.com/news/articleView.html?idxno=290294
 - 편스토랑 이정현, 아일릿 위해 관리식 요리 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16308620
 - 감자 얇게 썰어 머핀 틀에 넣었더니…435만명이 본 레시피 의 정체 (ajunews.com) https://www.ajunews.com/view/20261223133136297
 - 배우 아니고 셰프였나…차승원, 제육-김찌-김볶 동시 완성 ' 레시피 공개... (atstar1.com) http://www.atstar1.com/news/articleView.html?idxno=6042289

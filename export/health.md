@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-24 23:10 (한국 시간)
+갱신: 2026-12-25 00:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 46건) · 많이 다룬 방향: 에 좋은, 부작용
 - **혈당** (질환·증상, 기사 28건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
@@ -7,7 +7,7 @@
 - **유산균** (영양제, 기사 17건) · 많이 다룬 방향: 먹는 법
 - **혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 에 좋은
 - **다이어트** (운동·생활, 기사 15건) · 많이 다룬 방향: 먹는 법, 부작용
-- **염증** (질환·증상, 기사 12건) · 많이 다룬 방향: 효능, 부작용, 먹는 법
+- **염증** (질환·증상, 기사 13건) · 많이 다룬 방향: 효능, 부작용, 먹는 법
 - **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법, 부작용
 - **김치** (식품·제철, 기사 10건)
@@ -18,6 +18,9 @@
 - **프로바이오틱스** (영양제, 기사 7건)
 
 ## 최근 24시간 건강 소식
+- “당장 테이블서 치워야”… 매일 먹은 ‘이 영양제’, 염증 키우고 있... (kormedi.com) https://kormedi.com/?p=2931526
+- 건강에 좋다고 식이섬유 섭취 늘렸더니…‘이런’ 민망한 문제가 (kormedi.com) https://kormedi.com/?p=2930552
+- 아침 공복에 두부구이 vs 삶은 달걀… 혈당 잡고 뱃살 빼려면? (kormedi.com) https://kormedi.com/?p=2931518
 - 은평구 응암1동 응암교회, 도움이 필요한 이웃을 위한 '사랑의 꾸러미'... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=326055
 - 어른은 감기 , 아기는 폐렴? 두 돌 전 거의 모든 아이가 걸리는 RSV, 아기... (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045669
 - 신장이식 환자의 호소…비만치료비 부담, 건강보험으로 덜어줘야 (kor.theasian.asia) http://kor.theasian.asia/archives/426686
@@ -45,6 +48,3 @@
 - 지방간 환자, GLP-1 치료제 사용 시 심혈관질환 위험 28% 낮아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633556
 - 췌장암 세포 '재활용 시스템' 차단하자 항암제 효과 높아져 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633561
 - 혈중 염증 수치 높을수록 기억력·인지기능 더 빨리 떨어진다 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633563
-- WHO "기존 코로나19 백신 여전히 효과적…신규 변이에도 중증·사망 예방 ... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633564
-- 헬리코박터균 부착 막는 백신 개발…동물실험서 위암 발생 완전 차단 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633571
-- 조혈모세포 이식 후에도 피부 면역세포 살아남는다…수년 뒤 면역 균형... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633577

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:10:58.952657+09:00",
+ "updated": "2026-12-25T00:10:52.637547+09:00",
  "topics": [
   {
    "name": "전기요금",
@@ -45,7 +45,7 @@
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 140,
+   "count": 139,
    "angles": [
     "절약"
    ],
@@ -85,12 +85,18 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 95,
+   "count": 96,
    "angles": [
     "주의",
     "절약"
    ],
    "items": [
+    {
+     "title": "포스코 포항제철소, 수리 현장에 난방 쉼터 마련·한파 대비 주요 설비...",
+     "link": "https://www.segye.com/newsView/20261224515599?OutUrl=naver",
+     "t": "2026-12-24T23:32:00+09:00",
+     "by": "segye.com"
+    },
     {
      "title": "서울시, 성탄절 한파 대비 취약계층 보호 대책 가동… 난방 비 특별지원...",
      "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1110863",
@@ -114,12 +120,6 @@
      "link": "http://fpn119.co.kr/261430",
      "t": "2026-12-24T17:02:00+09:00",
      "by": "fpn119.co.kr"
-    },
-    {
-     "title": "열관리시공協 경남도회, 연탄 1000장 나눔에 난방 안전까지",
-     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230888",
-     "t": "2026-12-24T16:24:00+09:00",
-     "by": "energy-news.co.kr"
     }
    ]
   },

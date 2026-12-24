@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-25 04:08 (한국 시간)
+갱신: 2026-12-25 05:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **자율주행** (언론사 35곳)
    - 쏘카, 제주도·현대차 등과 손잡고 제주 자율주행 상용화 추진 http://www.enewstoday.co.kr/news/articleView.html?idxno=2508694
@@ -10,9 +10,9 @@
    - [2026 현대차그룹 결산]② 현대차, 신차 100종으로 반격…SDV·하이브리드... https://www.asiatime.co.kr/article/20261224500360
    - 현대차·기아도 접었는데… KGM·한국GM ‘PHEV 승부수’ https://www.kmib.co.kr/article/20261224501829
 3. **반도체** (언론사 31곳)
+   - AI·반도체 펀드 13조 4000억원… SK하이닉스, 생태계 구축 나서 https://www.seoul.co.kr/news/economy/industry/2026/12/25/20261225030002?wlog_tag3=naver
    - 엔비디아, 성탄절 앞두고 이틀 연속 반등…AI 반도체 투자심리 회복 주... https://www.jemin.com/news/articleView.html?idxno=855017
    - 트럼프 "반도체 수출통제법안에 곧 서명할 것" https://www.newspim.com/news/view/20261225000007
-   - 반도체로 번 돈 AI에 푼다… SK하이닉스, 내년 13.4조 펀드 출자 https://www.kmib.co.kr/article/20261224501833
 4. **전기차** (언론사 25곳)
    - 中 전기차 공세에… 日 ‘70년 맞수’ 도요타-닛산 손잡나 https://www.donga.com/news/Inter/article/all/20261225/135264795/2
    - 유럽, 中 전기차 하청기지로 전락… 日은 70년 숙적끼리 동맹 https://www.chosun.com/economy/auto/2026/12/25/RRZCFKIM7JGZHC4SCRTWNE4BXA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -54,32 +54,35 @@
    - 배달 오토바이 막은 청담동 고급 아파트…배달로봇 도입도 '반대' https://view.asiae.co.kr/article/2026122320525434812
 
 ## 지금 IT 이슈
-1. **개인정보 유출** (언론사 30곳)
+1. **개인정보 유출** (언론사 32곳)
+   - 11월 개인정보 유출 신고만 지난해 전체 건수 웃돌아…다크웹 유통에 ‘... https://www.hani.co.kr/arti/economy/it/1293627.html
+   - 은행연합회도 털렸다…대출모집인 5.9만명 개인정보 유출 https://www.pressian.com/pages/articles/2026122413202275970?utm_source=naver&utm_medium=search
    - [단독 후속] 랜섬웨어 조직 건라 해킹 주장 커리어넷, 개인정보 유출 공... https://www.dailysecu.com/news/articleView.html?idxno=210494
-   - 서울대병원 해킹 환자 개인정보 유출 https://www.topstarnews.net/news/articleView.html?idxno=16309011
-   - 은행연합회 시스템도 털려… 대출모집인 개인정보 유출 https://www.donga.com/news/Economy/article/all/20261224/135264945/2
-2. **해킹** (언론사 39곳)
+2. **해킹** (언론사 40곳)
+   - [2026 통신사 성적표/③]AIDC 성장세지만 매출은 '제자리'…'해킹 수사'... https://www.businessplus.kr/news/articleView.html?idxno=122091
+   - [2026 가상자산 10대 뉴스] 양자 공포·8조 해킹 부터 법제화 진통까지…... https://www.news2day.co.kr/article/20261223500375
    - "AI 해킹, 선제 차단한다…증권업계, 해외 IP 봉쇄·2단계 인증 도입 등... https://www.pointdaily.co.kr/news/articleView.html?idxno=331299
-   - [단독 후속] 랜섬웨어 조직 건라 해킹 주장 커리어넷, 개인정보 유출 공... https://www.dailysecu.com/news/articleView.html?idxno=210494
-   - 테라(LUNA), 해킹 노출 '2,659개 지갑' 출금 6개월 잠근다…웹3오스 복구... https://www.jemin.com/news/articleView.html?idxno=855010
-3. **반도체** (언론사 18곳)
+3. **반도체** (언론사 19곳)
+   - AI· 반도체 펀드 13조 4000억원… SK하이닉스, 생태계 구축 나서 https://www.seoul.co.kr/news/economy/industry/2026/12/25/20261225030002?wlog_tag3=naver
    - 트럼프 "대중 반도체 수출통제법 곧 서명…거부권 행사 안 할 것" https://news.mtn.co.kr/article/2026122503434721538
    - 트럼프, 대중 반도체 수출통제법 서명키로…"거부권 행사 안해"(상보) https://news.einfomax.co.kr/news/articleView.html?idxno=4451302
-   - 트럼프 " 반도체 수출통제법안에 곧 서명할 것" https://www.newspim.com/news/view/20261225000007
-4. **SK하이닉스** (언론사 14곳)
+4. **SK하이닉스** (언론사 15곳)
+   - AI· 반도체 펀드 13조 4000억원… SK하이닉스, 생태계 구축 나서 https://www.seoul.co.kr/news/economy/industry/2026/12/25/20261225030002?wlog_tag3=naver
    - SK하이닉스, 660억 원 건물에 엔비디아·AMD 칩 돌려보는 AI 시험 데이터... https://www.wikitree.co.kr/articles/1186287
    - [뉴스이슈&비즈] SK하이닉스, 반도체만으론…AI·반도체펀드에 13.4조 베... http://www.issuenbiz.com/news/articleView.html?idxno=83014
-   - SK하이닉스, AI· 반도체 펀드에 13조4천억원 출자 http://www.kjdaily.com/article.php?aid=1798125868696324276
 5. **수시 합격자** (언론사 8곳)
    - SKY 수시 최초 합격자 2540명 등록포기, 6년새 최다…“중복합격 영향” https://www.dt.co.kr/article/12102368?ref=naver
    - 서·연·고 수시 최초 합격자 2540명 등록포기…6년 중 최다 https://www.nocutnews.co.kr/news/6627107?utm_source=naver&utm_medium=article&utm_campaign=20261224183617
    - 'SKY' 붙고도 안 간다…수시 합격자 2540명 등록 포기, 6년 만에 최다 https://www.hankyung.com/article/2026122414407
-6. **보안** (언론사 14곳)
-   - 4대 은행 이어 은행연합회도 뚫렸다… 금융 보안 비상 https://www.kmib.co.kr/article/20261224501845
-   - 보안 위험관리체계 구축 총력전...업계 복잡해진 셈법 https://news.mtn.co.kr/article/2026122416190385016
-   - 신한금융 '전담 조직' 하나금융 'AX 겸직'…보안 강화 온도차 https://www.newspost.kr/news/articleView.html?idxno=228828
+6. **게임** (언론사 13곳)
+   - 실직 후 저축 300만 엔으로 만든 게임, '다이스 아크' 출시 한 달 만에 ... https://www.gamechosun.co.kr/webzine/article/view.php?no=229577
+   - ‘타래 언바운드’, 시연 4시간 대기에 기자단 최다 득표… 게임 오브 지... https://www.wikitree.co.kr/articles/1186254
+   - 컴투스, 글로벌 게임 사업 재편 속도···장기 흥행작·외부 IP로 성장... https://www.polinews.co.kr/news/articleView.html?idxno=751622
 
 ## 최근 자동차·오토바이 소식
+- AI·반도체 펀드 13조 4000억원… SK하이닉스, 생태계 구축 나서 (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/25/20261225030002?wlog_tag3=naver
+- 닛산은 도요타, 벤츠는 中지리차와… ‘적과의 동침’ (seoul.co.kr) https://www.seoul.co.kr/news/international/2026/12/25/20261225012008?wlog_tag3=naver
+- “모든 국민은 정보 활동에 협력”… 중국의 기막힌 첩보전 (seoul.co.kr) https://www.seoul.co.kr/news/life/publication-literature/2026/12/25/20261225017001?wlog_tag3=naver
 - 엔비디아, 성탄절 앞두고 이틀 연속 반등…AI 반도체 투자심리 회복 주... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855017
 - ［CES 2027 인사이드②］LG, 초경량 그램부터 로봇 눈·손까지…AI 사업... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122422152565102bd56fbc3c_1
 - [2026 현대차그룹 결산]⑤ 모비스는 팔고 로템은 산다…계열사 사업 재... (asiatime.co.kr) https://www.asiatime.co.kr/article/20261224500398
@@ -97,28 +100,25 @@
 - 세계 로봇 97% 장악한 中, 핵심기술 수출 막았다 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/25/GP3VIASM7VBDXN4PZQL5SCTUKI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 브랜드는 한국차, 뼈대·배터리는 중국산… 부품도 ‘메이드 인 차이나... (chosun.com) https://www.chosun.com/economy/industry-company/2026/12/25/NMNFLZWFXVEPTOXEDC4T54RBIM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 유럽, 中 전기차 하청기지로 전락… 日은 70년 숙적끼리 동맹 (chosun.com) https://www.chosun.com/economy/auto/2026/12/25/RRZCFKIM7JGZHC4SCRTWNE4BXA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- “대학 경쟁력 본질은 학생에 투자” 충북 중원대의 신입생 충원 비결 (chosun.com) https://www.chosun.com/national/national_general/2026/12/25/IEUDYSOA7FGBHKMUHPH5VGAP2U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- [책 check] 중국의 첩보전 (imaeil.com) https://www.imaeil.com/page/view/2026122219204295731
-- 모셔널 로보택시, 빈 운전석으로 라스베이거스 달린다…아틀라스가 CES... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186273
 
 ## 최근 IT 소식
+- AI· 반도체 펀드 13조 4000억원… SK하이닉스, 생태계 구축 나서 (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/25/20261225030002?wlog_tag3=naver
+- 스페이스X, 스타링크로 ‘우크라 드론 억제’ 인정 (seoul.co.kr) https://www.seoul.co.kr/news/international/2026/12/25/20261225012009?wlog_tag3=naver
+- 내 일상 대신 챙기는 AI 에이전트…네이버·메타·피클 이용자 쟁탈전 (ajunews.com) https://www.ajunews.com/view/20261224141130177
+- 11월 개인정보 유출 신고만 지난해 전체 건수 웃돌아…다크웹 유통에 ‘... (hani.co.kr) https://www.hani.co.kr/arti/economy/it/1293627.html
+- AI는 24시간 공격, 기업은 자산 파악도 ‘깜깜이’…일상화된 개인정보 ... (hani.co.kr) https://www.hani.co.kr/arti/economy/it/1293632.html
+- 미중 무역 휴전… 6개월 임시 연장[뉴스 프리즘] (seoul.co.kr) https://www.seoul.co.kr/news/international/2026/12/25/20261225001008?wlog_tag3=naver
+- '모두의 AI' 경쟁사들에 밀리나…SKT·KT·카카오 개선 '승부수' (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6627088?utm_source=naver&utm_medium=article&utm_campaign=20261225050024
+- [2026 통신사 성적표/③]AIDC 성장세지만 매출은 '제자리'…'해킹 수사'... (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=122091
+- [아듀2026] 대형사는 해외 M&A, 중소사는 줄파산… 엇갈린 K게임 한 해 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000003193
+- [2026결산-⑤플랫폼] 네카오, ' AI 인프라·모빌리티' 글로벌 진출 본격화 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5097798
+- 은행연합회도 털렸다…대출모집인 5.9만명 개인정보 유출 (pressian.com) https://www.pressian.com/pages/articles/2026122413202275970?utm_source=naver&utm_medium=search
+- 출시 독려하더니 이젠 상폐 거론… 단일종목 ETF 7개월 만에 퇴출 위기 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122315590003506?did=NA
+- 이식용 간·심장 돈 주고 사는 시대 올까… 미국선 '이종 장기 공장' 도 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122410380001066?did=NA
+- [2026 가상자산 10대 뉴스] 양자 공포·8조 해킹 부터 법제화 진통까지…... (news2day.co.kr) https://www.news2day.co.kr/article/20261223500375
 - ［CES 2027 인사이드②］LG, 초경량 그램부터 로봇 눈·손까지…AI 사업... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122422152565102bd56fbc3c_1
 - [2026 현대차그룹 결산]⑤ 모비스는 팔고 로템은 산다…계열사 사업 재... (asiatime.co.kr) https://www.asiatime.co.kr/article/20261224500398
 - "AI 해킹, 선제 차단한다…증권업계, 해외 IP 봉쇄·2단계 인증 도입 등... (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=331299
 - 美 前차관보·통상 컨설턴트, 주병기 실명 비판 기고…"美기업 표적" (news1.kr) https://www.news1.kr/world/usa-canada/6398620
 - 기관 자금 유입에도 비트코인 약세장…2026년 암호화폐 시장의 일곱 장... (tokenpost.kr) https://www.tokenpost.kr/news/cryptocurrency/460181
 - 트럼프 "대중 반도체 수출통제법 곧 서명…거부권 행사 안 할 것" (mtn.co.kr) https://news.mtn.co.kr/article/2026122503434721538
-- ［CES 2027 인사이드①］현대차그룹 물류 로봇 글로벌 현장 운영…CES서... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122419375939722bd56fbc3c_1
-- SK하이닉스, 660억 원 건물에 엔비디아·AMD 칩 돌려보는 AI 시험 데이터... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186287
-- 트럼프, 대중 칩 수출통제법 서명키로…中 "단호한 대응" 경고 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01298886645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 트럼프 "칩 통제법 서명할 것"…美의원 "中 보복땐 동맹 관세 깎아주자... (news1.kr) https://www.news1.kr/world/usa-canada/6398618
-- 트럼프, 대중 반도체 수출통제법 서명키로…"거부권 행사 안해"(상보) (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451302
-- [단독 후속] 랜섬웨어 조직 건라 해킹 주장 커리어넷, 개인정보 유출 공... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210494
-- [2026 현대차그룹 결산]④ 제네시스, 하이브리드부터 GV90 네오룬·WEC까... (asiatime.co.kr) https://www.asiatime.co.kr/article/20261224500389
-- 올림픽 종합 1위 못해도 양궁은 10연패… AI도 그렇게 하자 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/25/BQMSWARQ4FHDDPBFURHXBE2O2Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 트럼프 " 반도체 수출통제법안에 곧 서명할 것" (newspim.com) https://www.newspim.com/news/view/20261225000007
-- 비트코인 4만9800달러 회복 주목…미·중 무역 휴전은 6개월 연장 (tokenpost.kr) https://www.tokenpost.kr/news/cryptocurrency/460180
-- 극동대, 개인정보 추가 유출 정황…주민등록번호 포함 입시·생활관 자... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210491
-- 테라(LUNA), 해킹 노출 '2,659개 지갑' 출금 6개월 잠근다…웹3오스 복구... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855010
-- 갤럭시 S27 가격 유출, 기본·플러스는 S26보다 100달러 낮고 울트라는 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186283
-- [2026 현대차그룹 결산]③ 기아, 현대차 주춤할 때 질주…판매·매출 성... (asiatime.co.kr) https://www.asiatime.co.kr/article/20261224500379

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:08:57.012616+09:00",
+ "updated": "2026-12-25T05:08:32.984332+09:00",
  "topics": [
   {
    "name": "전기요금",
@@ -85,7 +85,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 96,
+   "count": 95,
    "angles": [
     "주의",
     "절약"
@@ -166,12 +166,18 @@
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 12,
+   "count": 13,
    "angles": [
     "주의",
     "추천"
    ],
    "items": [
+    {
+     "title": "포항제철소, 한파 대응체계 가동…작업 전 건강 확인부터 설비 동파 예...",
+     "link": "https://www.ajunews.com/view/20261225020408275",
+     "t": "2026-12-25T05:02:00+09:00",
+     "by": "ajunews.com"
+    },
     {
      "title": "포항제철소, 겨울철 근로자 건강 보호·설비 동파 예방 강화",
      "link": "https://www.kbsm.net/news/view.php?idx=547418",
@@ -195,12 +201,6 @@
      "link": "https://www.etoday.co.kr/news/view/2665071",
      "t": "2026-12-24T11:34:00+09:00",
      "by": "etoday.co.kr"
-    },
-    {
-     "title": "경농, 스마트팜 설비 동파 예방 월동 관리요령 안내",
-     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76363",
-     "t": "2026-12-24T11:24:00+09:00",
-     "by": "amnews.co.kr"
     }
    ]
   },

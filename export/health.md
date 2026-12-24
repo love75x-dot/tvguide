@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-25 04:08 (한국 시간)
+갱신: 2026-12-25 05:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 47건) · 많이 다룬 방향: 에 좋은, 부작용
 - **혈당** (질환·증상, 기사 30건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
@@ -8,8 +8,8 @@
 - **혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 에 좋은
 - **다이어트** (운동·생활, 기사 15건) · 많이 다룬 방향: 먹는 법, 부작용
 - **염증** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 효능, 먹는 법
+- **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법, 부작용
 - **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
-- **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법, 부작용
 - **김치** (식품·제철, 기사 10건)
 - **비염** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 효능
@@ -18,6 +18,12 @@
 - **프로바이오틱스** (영양제, 기사 7건)
 
 ## 최근 24시간 건강 소식
+- 아침마다 삶은 달걀 2개 먹었는데…단백질 부족하다고? (segye.com) https://www.segye.com/newsView/20261225500650?OutUrl=naver
+- 포항제철소, 한파 대응체계 가동…작업 전 건강 확인부터 설비 동파 예... (ajunews.com) https://www.ajunews.com/view/20261225020408275
+- “췌장암 사망 위험 낮춘다”… 일주일에 세 번 먹으면 좋은 ‘달달한 ... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402277.html
+- 동상부터 독감까지···겨울철 건강 지키는 생활밀착형 보험 (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=163533
+- "정치적 효능 감 느끼면 사회적 영향력 커질 것"… 전문가들이 본 대학생... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122413510003938?did=NA
+- 생명 위험한데도 "병원 싫다" 고집하면 "안 가도 된다"… 환자 비위 맞추... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122411500004454?did=NA
 - “겨울 기력 찾아준다”… 88세 김영옥이 추천한 ‘복국’ 효능 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402189.html
 - “하루 종일 혈당 안정적” 11kg 감량 안선영, 눈 뜨자마자 먹은 것… 뭐... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402165.html
 - “염증 쌓이고, 당뇨병 위험 급등”… 약사가 꼽은 ‘설탕 폭탄 음식’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302912.html
@@ -42,9 +48,3 @@
 - 폐동맥 좁아지는 원인 찾았다…기존 B형간염 치료제로 폐고혈압 개선 가... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633695
 - ‘성탄 한파’ 예고…한랭 질환 자 급증에 연말 술자리 주의보 (nongmin.com) https://www.nongmin.com/article/20261224500201
 - 소아 위마비 환자 절반, 삶의 질 현저히 낮아…학교생활·정서 건강까지... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633693
-- JW중외제약, 격주 투여 당뇨 신약 3상··· 혈당 조절·편의성 검증 나선... (polinews.co.kr) https://www.polinews.co.kr/news/articleView.html?idxno=751627
-- 강동구, '2026년 비만예방의 날' 기념 유공 포상에서 지역사회 비만예방... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=326048
-- 사회적 고립에 심장도 빨리 늙는다…사망 위험 최대 94% 높아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633611
-- 코스맥스, 선케어 신소재 'HA QD' 개발...피부노화 주범 자외선을 가시광... (livebiz.today) https://www.livebiz.today/news/articleView.html?idxno=208063
-- 고강도 운동, 남성 심방세동 위험 높이지 않아…운동선수가 증상 더 잘... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633605
-- 좋은 주치의 어떻게 찾을까…전문가들이 꼽은 선택 기준 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633540

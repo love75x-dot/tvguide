@@ -1,11 +1,11 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-25 04:08 (한국 시간)
+갱신: 2026-12-25 05:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **전기요금** (생활비·절약, 기사 153건) · 많이 다룬 방향: 절약, 주의
 - **김장** (계절 살림, 기사 137건) · 많이 다룬 방향: 절약
-- **난방** (계절 살림, 기사 96건) · 많이 다룬 방향: 주의, 절약
+- **난방** (계절 살림, 기사 95건) · 많이 다룬 방향: 주의, 절약
 - **관리비** (생활비·절약, 기사 25건) · 많이 다룬 방향: 절약
-- **동파** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의, 추천
+- **동파** (계절 살림, 기사 13건) · 많이 다룬 방향: 주의, 추천
 - **인테리어** (인테리어·가구, 기사 11건) · 많이 다룬 방향: 추천
 - **수납** (정리·수납, 기사 8건)
 - **트리** (인테리어·가구, 기사 6건)
@@ -33,6 +33,9 @@
 - 할인행사: 블프, 넾다세일, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 포항제철소, 한파 대응체계 가동…작업 전 건강 확인부터 설비 동파 예... (ajunews.com) https://www.ajunews.com/view/20261225020408275
+- 15억 넘게 올랐는데…이준기, 14년째 안 판 건대 집은 버팀목이었다 (segye.com) https://www.segye.com/newsView/20261207509928?OutUrl=naver
+- 여주 가남읍 '분산에너지특구'…전력수요 83% 재생에너지 공급 목표 (etnews.com) https://www.etnews.com/20261225000007
 - “겨울엔 마룻바닥 틈이 왜 보일까?”… 난방 철 습도 관리 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=429653
 - 구례군, 동절기 위기가구 집중 점검·지원 추진 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000096807
 - 포스코 포항제철소, 수리 현장에 난방 쉼터 마련·한파 대비 주요 설비... (segye.com) https://www.segye.com/newsView/20261224515599?OutUrl=naver
@@ -50,6 +53,3 @@
 - [위키꿀팁] '휴지심'을 서랍에 세워 보세요…양말·장갑 칸막이를 살 필... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186238
 - 서울 미세먼지 집중관리도로 하루 4회 이상 청소 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=429395
 - [공감경제] 수도권에서 멀수록 전기요금 저렴...산업용 지역요금제 내년... (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4127078
-- 춥다고 난방 기구 펑펑 사용? 겨울철 에도 기후행동 실천해요 (korea.kr) https://www.korea.kr/news/reporterView.do?newsId=148977006&call_from=naver_news
-- 농수산물도매시장법인, 이웃 김장 나눔에 3억5000만원 지원 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=334393
-- ㈜경농, 한파 대비 스마트팜 동파 예방 중요 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=334363

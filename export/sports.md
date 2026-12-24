@@ -1,5 +1,5 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-25 04:08 (한국 시간)
+갱신: 2026-12-25 05:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **손흥민** (축구, 기사 57건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **이강인** (축구, 기사 52건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
@@ -12,10 +12,10 @@
 - **구자욱** (야구, 기사 8건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **김도영** (야구, 기사 8건) · 많이 다룬 방향: 대표팀, 이적·계약
 - **이정후** (야구, 기사 8건) · 많이 다룬 방향: 부상
+- **허훈** (농구, 기사 8건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
 - **KBL** (농구, 기사 7건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **김연경** (배구, 기사 7건) · 많이 다룬 방향: 대표팀, 이적·계약
 - **안세영** (기타 종목, 기사 7건)
-- **오현규** (축구, 기사 7건) · 많이 다룬 방향: 이적·계약
 
 ## 지금 스포츠 이슈
 1. **탈출** (언론사 18곳)
@@ -27,23 +27,35 @@
    - 해리 케인과 손흥민 이 시작이었다…토트넘 저주 걸렸나, 네 시즌 연속 '... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102766
    - '초대박' 韓 축구 드디어 손흥민 이을 에이스 나왔다! '2006년생' 김민수... https://mhnse.com/news/articleView.html?idxno=1750012
 3. **흥국생명** (언론사 14곳)
+   - '포지션 변경→27점 폭발' 흥국생명 킨델란의 특별한 크리스마스…"어머... https://www.xportsnews.com/article/2232116
+   - [핌in인천] 흥국생명 킨델란 아포짓 전환 성공...요시하라 감독 "오른쪽... https://www.newspim.com/news/view/20261224001109
    - 프로배구 KB손해보험, 삼성화재 잡고 4연패 탈출… 흥국생명 승리 http://www.hansbiz.co.kr/news/articleView.html?idxno=898397
-   - '킨델란 27점·서채현 교체 적중' 흥국생명, SOOP 3-1 제압…2연패 탈출... https://www.jemin.com/news/articleView.html?idxno=855012
-   - "무슨 일인가 싶었다" 최하위에 일격 당한 흥국생명, 발 빠른 변화로 승... https://www.xportsnews.com/article/2232086
 4. **연봉** (언론사 16곳)
    - 연봉 228% 뛰다… 두산 곽빈, 내년 시즌 10억 https://www.donga.com/news/Sports/article/all/20261225/135264728/2
    - 파격 넘어 충격, MVP가 8억인데...시장 질서 뒤흔든 10억 연봉, 도대체 ... https://www.sportschosun.com/baseball/2026-12-24/202612250100143810010780
    - [오피셜] 미국서 실패했는데 연봉 66억!…'日 복귀' 스가노, 친정 요미우... https://www.xportsnews.com/article/2232108
-5. **KB손해보험** (언론사 12곳)
+5. **크리스마스** (언론사 12곳)
+   - '포지션 변경→27점 폭발' 흥국생명 킨델란의 특별한 크리스마스…"어머... https://www.xportsnews.com/article/2232116
+   - 김민재 , 크리스마스 트리 앞 근황 https://www.topstarnews.net/news/articleView.html?idxno=16308955
+   - “팬들에게 크리스마스 선물 드린 거 같아 기쁘다” 홈 첫 승 거둔 라미... https://www.mk.co.kr/article/12242668
+6. **KB손해보험** (언론사 12곳)
    - 프로배구 KB손해보험, 삼성화재 잡고 4연패 탈출… 흥국생명 승리 http://www.hansbiz.co.kr/news/articleView.html?idxno=898397
    - KB손해보험, 삼성화재 잡고 4연패 탈출 http://www.yonhapnewstv.co.kr/news/MYH20261224233739EHO
    - KB손해보험, '아히 트리플크라운' 앞세워 삼성화재 꺾고 4연패 탈출… 여... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437129
-6. **크리스마스** (언론사 11곳)
-   - 김민재 , 크리스마스 트리 앞 근황 https://www.topstarnews.net/news/articleView.html?idxno=16308955
-   - “팬들에게 크리스마스 선물 드린 거 같아 기쁘다” 홈 첫 승 거둔 라미... https://www.mk.co.kr/article/12242668
-   - [사진]꽃사슴 황연주, 크리스마스 이브 루돌프 http://www.osen.co.kr/article/G1112927513
 
 ## 최근 24시간 스포츠 소식
+- 300억은 아니지만, 55억도 우리에겐 그만큼 큰 돈이다...그래서, 탈꼴찌... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-24/202612250100143910010787
+- 프로농구 1분 뛰고 은퇴→금메달 감독…女농구 마법 이끄는 박수호 감독 (seoul.co.kr) https://www.seoul.co.kr/news/sport/basketball/2026/12/25/20261225035001?wlog_tag3=naver
+- “뽑아죠” 한마디에 팬심 대폭발…올스타 1위 ‘벚꽃 열풍’ 女 농구판... (seoul.co.kr) https://www.seoul.co.kr/news/sport/basketball/2026/12/25/20261225034002?wlog_tag3=naver
+- [방민준의 골프세상] 신지애를 다시 읽다! (golfhankook.hankooki.com) https://golfhankook.hankooki.com/news/articleView.html?idxno=20022931
+- '데뷔전부터 21점 10R' 에르난데스가 돌아왔다! 정관장, KT 꺾고 3연패 탈... (osen.co.kr) http://www.osen.co.kr/article/G1112927543
+- [핌in인천] '4연패' SOOP 김세진 감독 "기본에서 밀렸다"...국내 OH 자원... (newspim.com) https://www.newspim.com/news/view/20261224001107
+- '포지션 변경→27점 폭발' 흥국생명 킨델란의 특별한 크리스마스…"어머... (xportsnews.com) https://www.xportsnews.com/article/2232116
+- [핌in인천] 흥국생명 킨델란 아포짓 전환 성공...요시하라 감독 "오른쪽... (newspim.com) https://www.newspim.com/news/view/20261224001109
+- [핌in부산] DB 꺾고 연패탈출, KCC 이상민 감독 "허훈 부상, 기분 좋진 않... (newspim.com) https://www.newspim.com/news/view/20261224001108
+- '전격 영입' 한화는 왜 페라자를 보내고 이 선수를 데려왔나…"일하기 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122421100339798
+- "사실은 오타니 아닌 (백)해민이형 따라서..." '100억' 홍창기, KIA에서 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122420433300410
+- 미식축구·농구·야구의 나라? 미국에 여자 대학배구 '붐' (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122113310005321?did=NA
 - [오피셜] 결국 '공식발표', ' 손흥민 동상 세워라' 외쳤던 절친마저 토트... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1750569
 - KIA 돈 쓰게 하자! 친구는 310억, 후배는 500억?…'日 유학' 좌완도 충분... (xportsnews.com) https://www.xportsnews.com/article/2232109
 - 프로배구 KB손해보험, 삼성화재 잡고 4연패 탈출… 흥국생명 승리 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898397
@@ -62,15 +74,3 @@
 - 일본에 0-3 완패했지만…韓 축구 미래 밝다 "한국 초신성 2명, U-17 월드컵... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102764
 - 알 나스르 입단 후 세 번째 우승 트로피… 호날두의 사우디 슈퍼컵 결승... (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41881
 - [오피셜] '2부 강등 위기' 맨체스터 유나이티드 초대박 터졌다! 강등 탈... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026519
-- 체육단체·기관 4곳 충북 이전..."IOC 승인 사항" 반발 (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612250130147716
-- 트레이드는 없다…LG 안방 대격변, 23세 군필 포수 어깨가 무겁다, 두산... (osen.co.kr) http://www.osen.co.kr/article/G1112927568
-- 동반 1인까지 정규시즌 무료 관람… 한화 류현진, 박찬호·추신수 이어... (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41880
-- 이강인 최악의 평가 터졌다! "PSG 3시즌 1번도 못했잖아!…10골 이상 넣... (xportsnews.com) https://www.xportsnews.com/article/2232121
-- 포체티노 "맨유, 이적 시장서 '전사' 같은 선수들 영입해야" (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3792817
-- "무슨 일인가 싶었다" 최하위에 일격 당한 흥국생명, 발 빠른 변화로 승... (xportsnews.com) https://www.xportsnews.com/article/2232086
-- "날 산타라고 불러달라" X-마스 앞두고 선수단에 선물 증정→KCC 짜릿한... (xportsnews.com) https://www.xportsnews.com/article/2232080
-- '미모 여전' 피겨 요정이 日에 돌아온다, 공개 연애 → 현역 복귀…일본... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026719
-- 황금 세대 등장, 유소년 육성… 그리스 축구의 부활 (chosun.com) https://www.chosun.com/sports/football/2026/12/25/OEHJARTF5JEZNJ7OG6GR3ICOK4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 1000골까지 8골 남았다 (chosun.com) https://www.chosun.com/sports/world-football/2026/12/25/PYAZ6S542NDPNA5RNCPYRKSQSY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 유로 우승 선배들이 만든 황금 세대...부활 꿈꾸는 그리스 축구 (chosun.com) https://www.chosun.com/sports/football/2026/12/25/OEHJARTF5JEZNJ7OG6GR3ICOK4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- '세터 교체 카드 적중' 흥국생명 2연패 탈출! 요시하라 감독, 서채현 활... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122422001885936

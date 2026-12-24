@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-25T04:08:57.012616+09:00",
+ "updated": "2026-12-25T05:08:32.984332+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 30,
+   "count": 32,
    "items": [
+    {
+     "title": "11월 개인정보 유출 신고만 지난해 전체 건수 웃돌아…다크웹 유통에 ‘...",
+     "link": "https://www.hani.co.kr/arti/economy/it/1293627.html",
+     "t": "2026-12-25T05:02:00+09:00",
+     "by": "hani.co.kr"
+    },
+    {
+     "title": "은행연합회도 털렸다…대출모집인 5.9만명 개인정보 유출",
+     "link": "https://www.pressian.com/pages/articles/2026122413202275970?utm_source=naver&utm_medium=search",
+     "t": "2026-12-25T04:59:00+09:00",
+     "by": "pressian.com"
+    },
     {
      "title": "[단독 후속] 랜섬웨어 조직 건라 해킹 주장 커리어넷, 개인정보 유출 공...",
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210494",
@@ -22,25 +34,25 @@
      "link": "https://www.donga.com/news/Economy/article/all/20261224/135264945/2",
      "t": "2026-12-25T01:41:00+09:00",
      "by": "donga.com"
-    },
-    {
-     "title": "홈플러스 외부 해킹 에 임직원 개인정보 유출 …약 8천800명 피해",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3792820",
-     "t": "2026-12-25T01:10:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "연세대 두 달 만에 또 해킹 정황… 개인정보 유출 여부 확인 중",
-     "link": "https://www.news1.kr/society/incident-accident/6398606",
-     "t": "2026-12-25T00:00:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 39,
+   "count": 40,
    "items": [
+    {
+     "title": "[2026 통신사 성적표/③]AIDC 성장세지만 매출은 '제자리'…'해킹 수사'...",
+     "link": "https://www.businessplus.kr/news/articleView.html?idxno=122091",
+     "t": "2026-12-25T05:00:00+09:00",
+     "by": "businessplus.kr"
+    },
+    {
+     "title": "[2026 가상자산 10대 뉴스] 양자 공포·8조 해킹 부터 법제화 진통까지…...",
+     "link": "https://www.news2day.co.kr/article/20261223500375",
+     "t": "2026-12-25T04:24:00+09:00",
+     "by": "news2day.co.kr"
+    },
     {
      "title": "\"AI 해킹, 선제 차단한다…증권업계, 해외 IP 봉쇄·2단계 인증 도입 등...",
      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331299",
@@ -58,25 +70,19 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=855010",
      "t": "2026-12-25T02:26:00+09:00",
      "by": "jemin.com"
-    },
-    {
-     "title": "서울대병원 해킹 환자 개인정보 유출",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309011",
-     "t": "2026-12-25T01:44:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "홈플러스 외부 해킹 에 임직원 개인정보 유출 …약 8천800명 피해",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3792820",
-     "t": "2026-12-25T01:10:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 18,
+   "count": 19,
    "items": [
+    {
+     "title": "AI· 반도체 펀드 13조 4000억원… SK하이닉스, 생태계 구축 나서",
+     "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/25/20261225030002?wlog_tag3=naver",
+     "t": "2026-12-25T05:05:00+09:00",
+     "by": "seoul.co.kr"
+    },
     {
      "title": "트럼프 \"대중 반도체 수출통제법 곧 서명…거부권 행사 안 할 것\"",
      "link": "https://news.mtn.co.kr/article/2026122503434721538",
@@ -100,19 +106,19 @@
      "link": "http://www.kjdaily.com/article.php?aid=1798125868696324276",
      "t": "2026-12-25T00:26:00+09:00",
      "by": "kjdaily.com"
-    },
-    {
-     "title": "미·중 무역휴전 6개월 연장… 반도체 ·희토류 갈등 불씨 여전",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98842",
-     "t": "2026-12-24T21:16:00+09:00",
-     "by": "thefairnews.co.kr"
     }
    ]
   },
   {
    "name": "SK하이닉스",
-   "count": 14,
+   "count": 15,
    "items": [
+    {
+     "title": "AI· 반도체 펀드 13조 4000억원… SK하이닉스, 생태계 구축 나서",
+     "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/25/20261225030002?wlog_tag3=naver",
+     "t": "2026-12-25T05:05:00+09:00",
+     "by": "seoul.co.kr"
+    },
     {
      "title": "SK하이닉스, 660억 원 건물에 엔비디아·AMD 칩 돌려보는 AI 시험 데이터...",
      "link": "https://www.wikitree.co.kr/articles/1186287",
@@ -136,12 +142,6 @@
      "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=114259",
      "t": "2026-12-24T22:50:00+09:00",
      "by": "gametoc.co.kr"
-    },
-    {
-     "title": "[주간 거래소 기관] 삼성전자·SK하이닉스 쓸어 담았다…2차전지주는 줄...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517874",
-     "t": "2026-12-24T18:48:00+09:00",
-     "by": "pinpointnews.co.kr"
     }
    ]
   },
@@ -182,38 +182,38 @@
    ]
   },
   {
-   "name": "보안",
-   "count": 14,
+   "name": "게임",
+   "count": 13,
    "items": [
     {
-     "title": "4대 은행 이어 은행연합회도 뚫렸다… 금융 보안 비상",
-     "link": "https://www.kmib.co.kr/article/20261224501845",
-     "t": "2026-12-25T00:55:00+09:00",
-     "by": "kmib.co.kr"
+     "title": "실직 후 저축 300만 엔으로 만든 게임, '다이스 아크' 출시 한 달 만에 ...",
+     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229577",
+     "t": "2026-12-25T00:22:00+09:00",
+     "by": "gamechosun.co.kr"
     },
     {
-     "title": "보안 위험관리체계 구축 총력전...업계 복잡해진 셈법",
-     "link": "https://news.mtn.co.kr/article/2026122416190385016",
-     "t": "2026-12-24T17:38:00+09:00",
-     "by": "mtn.co.kr"
+     "title": "‘타래 언바운드’, 시연 4시간 대기에 기자단 최다 득표… 게임 오브 지...",
+     "link": "https://www.wikitree.co.kr/articles/1186254",
+     "t": "2026-12-24T21:08:00+09:00",
+     "by": "wikitree.co.kr"
     },
     {
-     "title": "신한금융 '전담 조직' 하나금융 'AX 겸직'…보안 강화 온도차",
-     "link": "https://www.newspost.kr/news/articleView.html?idxno=228828",
-     "t": "2026-12-24T17:34:00+09:00",
-     "by": "newspost.kr"
+     "title": "컴투스, 글로벌 게임 사업 재편 속도···장기 흥행작·외부 IP로 성장...",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751622",
+     "t": "2026-12-24T19:27:00+09:00",
+     "by": "polinews.co.kr"
     },
     {
-     "title": "미래에셋자산운용 'TIGER 글로벌AI사이버 보안 ETF', 순자산 2000억 넘겨",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030291",
-     "t": "2026-12-24T17:30:00+09:00",
-     "by": "cnbnews.com"
+     "title": "한국 게임 미디어협회, '타래:언바운드' 개발사 바운더리에 게임 오브지스...",
+     "link": "https://zdnet.co.kr/view/?no=20261224180536",
+     "t": "2026-12-24T18:06:00+09:00",
+     "by": "zdnet.co.kr"
     },
     {
-     "title": "금융권 AI 기술 고도화…시장 예측부터 보안 ·신뢰성 확보까지",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124908",
-     "t": "2026-12-24T17:26:00+09:00",
-     "by": "4th.kr"
+     "title": "원스토어, 크리스마스 맞아 게임 최대 50% 할인…27일까지 쿠폰 이벤트",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04700246645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-24T17:47:00+09:00",
+     "by": "edaily.co.kr"
     }
    ]
   }

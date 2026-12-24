@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T08:08:37.232001+09:00",
+ "updated": "2026-12-24T09:10:57.064856+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 50,
+   "count": 51,
    "angles": [
     "먹는 법",
     "에 좋은",
@@ -12,6 +12,12 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "잦은 술자리·달콤한 케이크…\"새해까지만\" 하다 간·혈당 다 무너진다",
+     "link": "https://www.news1.kr/bio/general/6397440",
+     "t": "2026-12-24T08:59:00+09:00",
+     "by": "news1.kr"
+    },
     {
      "title": "대원제약, 체지방 감소·혈당 조절 건기식 원료 개발 나선다",
      "link": "https://kormedi.com/?p=2930592",
@@ -35,12 +41,6 @@
      "link": "https://kormedi.com/?p=2929927",
      "t": "2026-12-23T16:03:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "혈당 측정기 3대 동시 점검법…서남병원 간호사들의 '꿀팁'",
-     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045771",
-     "t": "2026-12-23T15:28:00+09:00",
-     "by": "docdocdoc.co.kr"
     }
    ]
   },
@@ -124,6 +124,47 @@
    ]
   },
   {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 17,
+   "angles": [
+    "먹는 법",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "CCTV 저장용량도 ' 다이어트 '…다후아 \"슈퍼AI코딩으로 7개 현장서 평균 ...",
+     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411698",
+     "t": "2026-12-24T08:30:00+09:00",
+     "by": "epnc.co.kr"
+    },
+    {
+     "title": "한국허벌라이프 \"다이어트 넘어 평생 영양관리 함께 할게요\"",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=103085",
+     "t": "2026-12-24T08:12:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "매번 실패하는 다이어트 , 내탓이 아닌 이유…원인은 ‘항상성’ 때문",
+     "link": "https://www.segye.com/newsView/20261223510692?OutUrl=naver",
+     "t": "2026-12-23T22:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "매년 다이어트 실패했다면… 체중보다 먼저 바꿔야 할 습관 4가지",
+     "link": "https://kormedi.com/?p=2929385",
+     "t": "2026-12-23T13:07:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "“그저 안 먹으면 됩니다” 오타니 부활 프로젝트 가동…다이어트 선언...",
+     "link": "https://www.mydaily.co.kr/page/view/2026122304513518021",
+     "t": "2026-12-23T06:01:00+09:00",
+     "by": "mydaily.co.kr"
+    }
+   ]
+  },
+  {
    "name": "유산균",
    "kind": "영양제",
    "count": 17,
@@ -164,55 +205,20 @@
    ]
   },
   {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 15,
-   "angles": [
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "매번 실패하는 다이어트 , 내탓이 아닌 이유…원인은 ‘항상성’ 때문",
-     "link": "https://www.segye.com/newsView/20261223510692?OutUrl=naver",
-     "t": "2026-12-23T22:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "매년 다이어트 실패했다면… 체중보다 먼저 바꿔야 할 습관 4가지",
-     "link": "https://kormedi.com/?p=2929385",
-     "t": "2026-12-23T13:07:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“그저 안 먹으면 됩니다” 오타니 부활 프로젝트 가동…다이어트 선언...",
-     "link": "https://www.mydaily.co.kr/page/view/2026122304513518021",
-     "t": "2026-12-23T06:01:00+09:00",
-     "by": "mydaily.co.kr"
-    },
-    {
-     "title": "'몸신의 탄생', 뱃살 겨냥 다이어트 프로젝트 공개",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790125",
-     "t": "2026-12-22T19:16:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "[건강라이프] 비대면 약 처방 후 부작용ㆍ금전 피해 호소… 다이어트 전...",
-     "link": "https://www.thegolftimes.co.kr/news/articleView.html?idxno=82483",
-     "t": "2026-12-22T12:58:00+09:00",
-     "by": "thegolftimes.co.kr"
-    }
-   ]
-  },
-  {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 16,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "아침이 혈압 관리의 골든타임…오전 9시 전에 해야 할 일",
+     "link": "https://kormedi.com/?p=2930661",
+     "t": "2026-12-24T08:18:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "3제 요법에도 안 잡히는 혈압…신약 박스펜디 구원투수 될까",
      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172697&ref=naverpc",
@@ -236,12 +242,6 @@
      "link": "https://www.livesnews.com/news/article.html?no=67434",
      "t": "2026-12-23T18:18:00+09:00",
      "by": "livesnews.com"
-    },
-    {
-     "title": "뱃살·혈압 미리 잡은 강북구, 대사증후군 관리 3년 연속 표창",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790690",
-     "t": "2026-12-23T10:34:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   },
@@ -527,11 +527,17 @@
   {
    "name": "염증",
    "kind": "질환·증상",
-   "count": 8,
+   "count": 9,
    "angles": [
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "[ 건강 포커스] \"혈액 속 염증 물질 많고 빨리 늘수록 인지기능 저하 빨라...",
+     "link": "https://www.yna.co.kr/view/AKR20261223187100009?input=1195m",
+     "t": "2026-12-24T08:55:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "동아에스티, 인테론과 면역·염증 질환 치료제 공동연구 계약",
      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308389",
@@ -555,12 +561,6 @@
      "link": "https://www.imaeil.com/page/view/2026122214194996086",
      "t": "2026-12-22T19:25:00+09:00",
      "by": "imaeil.com"
-    },
-    {
-     "title": "침실 세균 다양성 높을수록 남성 폐 기능 향상…여성은 기도 염증 증가",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633025",
-     "t": "2026-12-22T11:06:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -643,6 +643,47 @@
    ]
   },
   {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 6,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "[2026 웰에이징 트렌드] 꾸준한 근력 운동·꼼꼼한 수면 질 체크…빈큼...",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=103063",
+     "t": "2026-12-24T08:12:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "연말연시 하루 와인 한 잔 더 마신다…숙취 심해지고 수면·집중력 저하",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633273",
+     "t": "2026-12-23T09:42:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "대원제약, 관절 이어 수면ㆍ체지방ㆍ질 건강 으로 유산균 사업 확대",
+     "link": "http://www.newsmp.com/news/articleView.html?idxno=260101",
+     "t": "2026-12-23T07:50:00+09:00",
+     "by": "newsmp.com"
+    },
+    {
+     "title": "'뇌 노화' 앞당기는 주범, 3가지 수면 습관은? ( 연구 )",
+     "link": "https://www.insight.co.kr/news/587158",
+     "t": "2026-12-22T18:06:00+09:00",
+     "by": "insight.co.kr"
+    },
+    {
+     "title": "첨가당 많이 먹으면, 수면의 질 떨어진다… ‘노인 남성’ 주의",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/21/2026122101672.html",
+     "t": "2026-12-21T15:01:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "치매",
    "kind": "질환·증상",
    "count": 6,
@@ -681,47 +722,6 @@
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896820",
      "t": "2026-12-21T15:44:00+09:00",
      "by": "hansbiz.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 5,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "연말연시 하루 와인 한 잔 더 마신다…숙취 심해지고 수면·집중력 저하",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633273",
-     "t": "2026-12-23T09:42:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "대원제약, 관절 이어 수면ㆍ체지방ㆍ질 건강 으로 유산균 사업 확대",
-     "link": "http://www.newsmp.com/news/articleView.html?idxno=260101",
-     "t": "2026-12-23T07:50:00+09:00",
-     "by": "newsmp.com"
-    },
-    {
-     "title": "'뇌 노화' 앞당기는 주범, 3가지 수면 습관은? ( 연구 )",
-     "link": "https://www.insight.co.kr/news/587158",
-     "t": "2026-12-22T18:06:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "첨가당 많이 먹으면, 수면의 질 떨어진다… ‘노인 남성’ 주의",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/21/2026122101672.html",
-     "t": "2026-12-21T15:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "쉬어도 피곤한 직장인, 수면 습관·복용약부터 살펴야",
-     "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88890",
-     "t": "2026-12-21T14:18:00+09:00",
-     "by": "ikoreanspirit.com"
     }
    ]
   },
@@ -829,6 +829,40 @@
    ]
   },
   {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "美 FDA, 환각버섯 성분 우울증 치료제 'COMP360' 우선심사 지정",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633470",
+     "t": "2026-12-24T08:32:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "우울증, 생선 많이 먹으면 낮아져...그럼 고기는?",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551918",
+     "t": "2026-12-24T05:52:00+09:00",
+     "by": "kpanews.co.kr"
+    },
+    {
+     "title": "코오롱제약, 약물 없이 우울증 치료 '전자약' 시장 진출",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82930",
+     "t": "2026-12-23T08:26:00+09:00",
+     "by": "issuenbiz.com"
+    },
+    {
+     "title": "코에 뿌리는 우울증 치료제 첫 복제약 美 허가⋯약값 부담 줄어들까",
+     "link": "https://kormedi.com/?p=2928978",
+     "t": "2026-12-22T09:50:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "커피",
    "kind": "식품·제철",
    "count": 4,
@@ -918,34 +952,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632908",
      "t": "2026-12-21T13:02:00+09:00",
      "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "우울증, 생선 많이 먹으면 낮아져...그럼 고기는?",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551918",
-     "t": "2026-12-24T05:52:00+09:00",
-     "by": "kpanews.co.kr"
-    },
-    {
-     "title": "코오롱제약, 약물 없이 우울증 치료 '전자약' 시장 진출",
-     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82930",
-     "t": "2026-12-23T08:26:00+09:00",
-     "by": "issuenbiz.com"
-    },
-    {
-     "title": "코에 뿌리는 우울증 치료제 첫 복제약 美 허가⋯약값 부담 줄어들까",
-     "link": "https://kormedi.com/?p=2928978",
-     "t": "2026-12-22T09:50:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },

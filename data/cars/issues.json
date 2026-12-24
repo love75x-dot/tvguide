@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-24T08:08:37.232001+09:00",
+ "updated": "2026-12-24T09:10:57.064856+09:00",
  "car": [
   {
    "name": "렉스턴 PHEV",
-   "count": 62,
+   "count": 63,
    "items": [
+    {
+     "title": "KGM '렉스턴 PHEV', 출퇴근은 전기차로~ 장거리 여행은 하이브리드로~",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82980",
+     "t": "2026-12-24T08:36:00+09:00",
+     "by": "issuenbiz.com"
+    },
     {
      "title": "2027년 ' 신차 라인업', 렉스턴 PHEV부터 BMW i3까지 5",
      "link": "https://www.esquirekorea.co.kr/article/1915468",
@@ -28,18 +34,12 @@
      "link": "https://www.chosun.com/economy/auto/2026/12/24/YQVYKXGPK5AGPODHYYIVCXDO2A/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "t": "2026-12-24T00:34:00+09:00",
      "by": "chosun.com"
-    },
-    {
-     "title": "[비즈+]KGM, 첫 플러그인 하이브리드 '렉스턴 PHEV' 공개…4390만원부터",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=122008",
-     "t": "2026-12-23T23:44:00+09:00",
-     "by": "businessplus.kr"
     }
    ]
   },
   {
    "name": "현대차그룹",
-   "count": 22,
+   "count": 21,
    "items": [
     {
      "title": "현대차그룹, 차량 해킹 방어벽 높인다…美 특허 2건 확보",
@@ -75,7 +75,7 @@
   },
   {
    "name": "익시 드라이빙",
-   "count": 13,
+   "count": 12,
    "items": [
     {
      "title": "[오늘의 AI] LGU+, KGM용 AI 비서 '익시 드라이빙' 출시 ...챗GPT, 회의 따...",
@@ -114,6 +114,12 @@
    "count": 18,
    "items": [
     {
+     "title": "[오늘의 신문] 대학생·시민 8,500명 국회 집결·공공기관 174곳 지방 이...",
+     "link": "http://kor.theasian.asia/archives/427026",
+     "t": "2026-12-24T08:14:00+09:00",
+     "by": "kor.theasian.asia"
+    },
+    {
      "title": "정부, 대규모 '공공기관 지방이전' 계획 발표...\"여기저기서 반발\"",
      "link": "https://www.kenews.co.kr/news/article.html?no=90379",
      "t": "2026-12-24T08:08:00+09:00",
@@ -136,48 +142,42 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791582",
      "t": "2026-12-23T20:54:00+09:00",
      "by": "gukjenews.com"
-    },
-    {
-     "title": "이원택 전북지사 “공공기관 이전 발판, 韓 최고 금융·농생명타운 조성...",
-     "link": "https://biz.chosun.com/topics/topics_social/2026/12/23/BUCXGQVIS5CF3LCWITR3HZGKVY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-23T18:45:00+09:00",
-     "by": "biz.chosun.com"
     }
    ]
   },
   {
-   "name": "자율주행",
-   "count": 17,
+   "name": "반도체 펀드",
+   "count": 11,
    "items": [
     {
-     "title": "AWAK '2027 대한민국 올해의 차' 부문별 수상차 확정...횡성 ' 자율주행 평...",
-     "link": "http://www.osen.co.kr/article/G1112926969",
-     "t": "2026-12-24T08:06:00+09:00",
-     "by": "osen.co.kr"
+     "title": "SK하이닉스, 내년 AI·반도체 펀드에 13.4조 출자…중장기 투자 '잰걸음...",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907950",
+     "t": "2026-12-24T09:12:00+09:00",
+     "by": "newsworks.co.kr"
     },
     {
-     "title": "[교육이 미래다] 숭실대 AI대학, 출범 첫해부터 두각 … 자율주행 대회...",
-     "link": "https://www.joongang.co.kr/article/25490441",
-     "t": "2026-12-24T05:30:00+09:00",
-     "by": "joongang.co.kr"
+     "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…중장기 산업발전 투자",
+     "link": "https://www.jasm.co.kr/news/view/329065/?sc=Naver",
+     "t": "2026-12-24T09:04:00+09:00",
+     "by": "jasm.co.kr"
     },
     {
-     "title": "테슬라, 자율주행 사업 확장에 주목…사이버캡 상용화 기대감 부각",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854718",
-     "t": "2026-12-24T04:58:00+09:00",
-     "by": "jemin.com"
+     "title": "SK하이닉스, AI·반도체 펀드에 13조4천억원 투자",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126907",
+     "t": "2026-12-24T09:04:00+09:00",
+     "by": "bbsi.co.kr"
     },
     {
-     "title": "테슬라, 사이버캡 첫 개인 판매 성사…무인 자율주행 차 시대 개막",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854699",
-     "t": "2026-12-24T03:54:00+09:00",
-     "by": "jemin.com"
+     "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자…중장기 투자 확대",
+     "link": "https://view.asiae.co.kr/article/2026122409015468884",
+     "t": "2026-12-24T09:01:00+09:00",
+     "by": "view.asiae.co.kr"
     },
     {
-     "title": "황운하 의원, '자율주행 자동차 의 국내 안전기준 마련 및 제도화 로드맵...",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=735725",
-     "t": "2026-12-24T01:12:00+09:00",
-     "by": "newstnt.com"
+     "title": "SK하이닉스, AI·반도체 펀드에 13조4000억원 출자…주주환원 기조는 유...",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=158302",
+     "t": "2026-12-24T09:00:00+09:00",
+     "by": "ziksir.com"
     }
    ]
   },
@@ -221,8 +221,26 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 18,
+   "count": 20,
    "items": [
+    {
+     "title": "사천서 신호위반 승용차가 적색신호 직진 오토바이 '쾅'…1명 중상",
+     "link": "https://www.news1.kr/local/busan-gyeongnam/6397433",
+     "t": "2026-12-24T09:02:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "비보호 좌회전 SUV와 직진 오토바이 '충돌'…1명 심정지",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922208",
+     "t": "2026-12-24T08:58:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "배달 오토바이 막은 청담르엘 \"배달로봇도 싫다\"...갈등 장기화",
+     "link": "https://www.ytn.co.kr/_ln/0103_202612240814369890",
+     "t": "2026-12-24T08:14:00+09:00",
+     "by": "ytn.co.kr"
+    },
     {
      "title": "배달 오토바이 는 출입금지, 로봇은 보류…뿔난 라이더들 '천룡인 지도'...",
      "link": "https://www.imaeil.com/page/view/2026122407560995942",
@@ -234,60 +252,6 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=854691",
      "t": "2026-12-24T02:54:00+09:00",
      "by": "jemin.com"
-    },
-    {
-     "title": "이란, 여성에 첫 오토바이 면허 발급… 이동의 자유 확대",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3460176",
-     "t": "2026-12-24T00:16:00+09:00",
-     "by": "newscj.com"
-    },
-    {
-     "title": "배달 오토바이 막은 청담르엘, 배달로봇도 찬성 '0표'…만장일치 부결",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61024",
-     "t": "2026-12-24T00:10:00+09:00",
-     "by": "weekly.chosun.com"
-    },
-    {
-     "title": "정선 오토바이 ·트럭 충돌 70대 사망",
-     "link": "https://www.kado.net/news/articleView.html?idxno=2093645",
-     "t": "2026-12-24T00:09:00+09:00",
-     "by": "kado.net"
-    }
-   ]
-  },
-  {
-   "name": "배달로봇",
-   "count": 5,
-   "items": [
-    {
-     "title": "배달 오토바이 막은 청담르엘, 배달로봇도 찬성 '0표'…만장일치 부결",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61024",
-     "t": "2026-12-24T00:10:00+09:00",
-     "by": "weekly.chosun.com"
-    },
-    {
-     "title": "'라이더 갑질 논란' 청담아파트, 배달로봇 도입도 부결…갈등 장기화",
-     "link": "https://www.ajunews.com/view/20261223210328949",
-     "t": "2026-12-23T21:08:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "배달 오토바이 막은 청담동 고급 아파트…배달로봇 도입도 '반대'",
-     "link": "https://view.asiae.co.kr/article/2026122320525434812",
-     "t": "2026-12-23T21:03:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "“우리 아파트는 오토바이 는 물론 배달로봇도 불허, 라이더유니온 ‘주...",
-     "link": "https://biz.heraldcorp.com/article/10978963?ref=naver",
-     "t": "2026-12-23T18:29:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "'라이더에 갑질 논란' 청담아파트, 대안 거론된 배달로봇도 부결",
-     "link": "https://www.yna.co.kr/view/AKR20261223164300004?input=1195m",
-     "t": "2026-12-23T18:16:00+09:00",
-     "by": "yna.co.kr"
     }
    ]
   }

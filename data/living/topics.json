@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T08:08:37.232001+09:00",
+ "updated": "2026-12-24T09:10:57.064856+09:00",
  "topics": [
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 234,
+   "count": 214,
    "angles": [
     "절약",
     "주의"
@@ -15,6 +15,12 @@
      "link": "https://kjmbc.co.kr/NewsArticle/1551788",
      "t": "2026-12-24T07:45:00+09:00",
      "by": "kjmbc.co.kr"
+    },
+    {
+     "title": "충남 산업용 전기요금 내년 4월부터 인하…kWh당 최대 13.5원",
+     "link": "https://tjmbc.co.kr/NewsArticle/880769",
+     "t": "2026-12-24T07:45:00+09:00",
+     "by": "tjmbc.co.kr"
     },
     {
      "title": "전기요금 새해에도 동결... 연료비 12.9원 인상 요인 반영 안 된 이유는...",
@@ -33,23 +39,35 @@
      "link": "http://www.breaknews.com/1263520",
      "t": "2026-12-23T23:40:00+09:00",
      "by": "breaknews.com"
-    },
-    {
-     "title": "내년 산업용 전기요금 ㎾h당 안동 16.5원 인하",
-     "link": "http://andongmbc.co.kr/adboard/NewsView86429",
-     "t": "2026-12-23T21:34:00+09:00",
-     "by": "andongmbc.co.kr"
     }
    ]
   },
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 143,
+   "count": 146,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "김강우, 처가 방문해 배추 '150포기' 김장 … \"힐링 영상이다\"",
+     "link": "https://mhnse.com/news/articleView.html?idxno=1749012",
+     "t": "2026-12-24T09:11:00+09:00",
+     "by": "mhnse.com"
+    },
+    {
+     "title": "동작구공단, 업무 적립 포인트로 '사랑의 김장 ' 45박스 나눔",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1325909",
+     "t": "2026-12-24T08:58:00+09:00",
+     "by": "jeonmae.co.kr"
+    },
+    {
+     "title": "[치과신문 논단] 도(道)를 아십니까? 김장 육도(六道)",
+     "link": "https://www.dentalnews.or.kr/news/article.html?no=49157",
+     "t": "2026-12-24T08:34:00+09:00",
+     "by": "dentalnews.or.kr"
+    },
     {
      "title": "병영새마을금고, 적십자에 1000만원 상당 김장 기탁",
      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076049",
@@ -61,31 +79,13 @@
      "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725843",
      "t": "2026-12-23T21:48:00+09:00",
      "by": "newsfreezone.co.kr"
-    },
-    {
-     "title": "병영새마을금고 '행복나눔 & 김장 담그기' 행사",
-     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=589728",
-     "t": "2026-12-23T21:42:00+09:00",
-     "by": "ulsanpress.net"
-    },
-    {
-     "title": "[기고 농촌 경제] 김장 문화의 붕괴, 농업의 미래가 흔들린다",
-     "link": "https://www.bzeronews.com/news/articleView.html?idxno=827148",
-     "t": "2026-12-23T21:28:00+09:00",
-     "by": "bzeronews.com"
-    },
-    {
-     "title": "'한무영♥' 김강우, 150포기 처갓집 김장 하는 사위..뿌듯한 장모 \"나보다...",
-     "link": "http://www.osen.co.kr/article/G1112926730",
-     "t": "2026-12-23T20:32:00+09:00",
-     "by": "osen.co.kr"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 114,
+   "count": 112,
    "angles": [
     "절약",
     "주의"
@@ -166,7 +166,7 @@
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 16,
+   "count": 15,
    "angles": [
     "주의",
     "추천"
@@ -731,6 +731,52 @@
    ]
   },
   {
+   "name": "락스",
+   "kind": "청소·세탁",
+   "count": 2,
+   "angles": [
+    "방법",
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "[위키 꿀팁 ] '베이킹소다'를 락스 쓴 자리에 뿌리지 마세요, 섞이면 위험...",
+     "link": "https://www.wikitree.co.kr/articles/1185883",
+     "t": "2026-12-23T20:38:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[위키 꿀팁 ] '베이킹소다'를 락스 쓴 자리에 뿌리지 마세요, 함께 쓰지 않...",
+     "link": "https://www.wikitree.co.kr/articles/1185883",
+     "t": "2026-12-23T20:38:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "베이킹소다",
+   "kind": "청소·세탁",
+   "count": 2,
+   "angles": [
+    "방법",
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "[위키 꿀팁 ] '베이킹소다'를 락스 쓴 자리에 뿌리지 마세요, 섞이면 위험...",
+     "link": "https://www.wikitree.co.kr/articles/1185883",
+     "t": "2026-12-23T20:38:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[위키 꿀팁 ] '베이킹소다'를 락스 쓴 자리에 뿌리지 마세요, 함께 쓰지 않...",
+     "link": "https://www.wikitree.co.kr/articles/1185883",
+     "t": "2026-12-23T20:38:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
    "name": "세제",
    "kind": "청소·세탁",
    "count": 2,
@@ -811,40 +857,6 @@
      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331006",
      "t": "2026-12-22T19:30:00+09:00",
      "by": "pointdaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "락스",
-   "kind": "청소·세탁",
-   "count": 1,
-   "angles": [
-    "방법",
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "[위키 꿀팁 ] '베이킹소다'를 락스 쓴 자리에 뿌리지 마세요, 섞이면 위험...",
-     "link": "https://www.wikitree.co.kr/articles/1185883",
-     "t": "2026-12-23T20:38:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "베이킹소다",
-   "kind": "청소·세탁",
-   "count": 1,
-   "angles": [
-    "방법",
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "[위키 꿀팁 ] '베이킹소다'를 락스 쓴 자리에 뿌리지 마세요, 섞이면 위험...",
-     "link": "https://www.wikitree.co.kr/articles/1185883",
-     "t": "2026-12-23T20:38:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },

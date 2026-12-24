@@ -53,7 +53,7 @@
     }
    ],
    "first": "00:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 1,
    "hours": [
     "00:08",
@@ -74,15 +74,15 @@
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 21
+    "nate_int": 22
    },
    "count": 6,
    "inrank": true
@@ -198,7 +198,7 @@
     }
    ],
    "first": "00:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 2,
    "hours": [
     "00:08",
@@ -219,15 +219,15 @@
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 30,
-    "nate_int": 22
+    "nate_int": 23
    },
    "count": 8,
    "inrank": true
@@ -291,7 +291,7 @@
     }
    ],
    "first": "00:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 3,
    "hours": [
     "00:08",
@@ -310,14 +310,16 @@
     "11:08",
     "11:24",
     "12:08",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3
+    "nate_pop": 5,
+    "nate_int": 8
    },
    "count": 7,
    "inrank": true
@@ -434,7 +436,7 @@
     }
    ],
    "first": "00:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 6,
    "hours": [
     "00:08",
@@ -455,15 +457,16 @@
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 26
+    "nate_pop": 29,
+    "nate_int": 30
    },
    "count": 4,
    "inrank": true
@@ -492,7 +495,7 @@
     }
    ],
    "first": "00:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 6,
    "hours": [
     "00:08",
@@ -513,14 +516,15 @@
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 40
+    "nate_int": 50
    },
    "count": 2,
    "inrank": true
@@ -701,20 +705,27 @@
    "id": "c13",
    "title": "[포토] 클라라, 아찔한 노출 드레스",
    "titles": [
-    "[포토] 클라라, 아찔한 노출 드레스"
+    "[포토] 클라라, 아찔한 노출 드레스",
+    "트와이스 나연 '드레스 밟을까 조심조심'[엑's HD포토]"
    ],
    "links": [
-    "https://news.nate.com/view/20261223n32045"
+    "https://news.nate.com/view/20261223n32045",
+    "https://news.nate.com/view/20261224n19247"
    ],
    "articles": [
     {
      "title": "[포토] 클라라, 아찔한 노출 드레스",
      "link": "https://news.nate.com/view/20261223n32045",
      "media": "헤럴드뮤즈"
+    },
+    {
+     "title": "트와이스 나연 '드레스 밟을까 조심조심'[엑's HD포토]",
+     "link": "https://news.nate.com/view/20261224n19247",
+     "media": "엑스포츠뉴스"
     }
    ],
    "first": "00:08",
-   "last": "09:10",
+   "last": "16:10",
    "best": 8,
    "hours": [
     "00:08",
@@ -728,15 +739,18 @@
     "06:53",
     "07:10",
     "08:08",
-    "09:10"
+    "09:10",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 1,
-   "inrank": false
+   "now": {
+    "nate_int": 44
+   },
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c14",
@@ -828,11 +842,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 50
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c16",
@@ -878,11 +890,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 48
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c17",
@@ -929,7 +939,7 @@
     }
    ],
    "first": "00:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 1,
    "hours": [
     "00:08",
@@ -950,15 +960,16 @@
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 4
+    "nate_pop": 11,
+    "nate_int": 3
    },
    "count": 5,
    "inrank": true
@@ -1741,7 +1752,7 @@
     }
    ],
    "first": "00:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 1,
    "hours": [
     "00:08",
@@ -1755,15 +1766,16 @@
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 9
+    "nate_pop": 17,
+    "nate_int": 13
    },
    "count": 4,
    "inrank": true
@@ -1919,7 +1931,7 @@
     }
    ],
    "first": "00:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 1,
    "hours": [
     "00:08",
@@ -1938,14 +1950,15 @@
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 21,
+    "nate_pop": 25,
     "nate_int": 20
    },
    "count": 5,
@@ -2381,12 +2394,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_pop": 28,
-    "nate_int": 28
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c54",
@@ -2395,13 +2405,15 @@
     "\"에일리, 돈 관리 못 해·게임 현질\"…이혼 후 재조명된 최시훈의 경제...",
     "이혼 발표 후 당일 새벽까지 '5시간' 방송…? '최시훈과 남남' 에일리, ...",
     "\"결혼도 이혼도 루머로 끝나, 최시훈 걱정돼\" 에일리, 이혼 후 눈물의 심경...",
-    "'이혼' 에일리, 21일간 외출 안 했다…\"편의점도 안 가\" [소셜in]"
+    "'이혼' 에일리, 21일간 외출 안 했다…\"편의점도 안 가\" [소셜in]",
+    "에일리, 오늘(24일) 최시훈과 이혼 발표 이틀 만에 콘서트…무대도 '집콕' ..."
    ],
    "links": [
     "https://news.nate.com/view/20261224n03082",
     "https://news.nate.com/view/20261223n16140",
     "https://news.nate.com/view/20261223n22115",
-    "https://news.nate.com/view/20261224n04667"
+    "https://news.nate.com/view/20261224n04667",
+    "https://news.nate.com/view/20261224n19713"
    ],
    "articles": [
     {
@@ -2423,10 +2435,15 @@
      "title": "'이혼' 에일리, 21일간 외출 안 했다…\"편의점도 안 가\" [소셜in]",
      "link": "https://news.nate.com/view/20261224n04667",
      "media": "iMBC연예"
+    },
+    {
+     "title": "에일리, 오늘(24일) 최시훈과 이혼 발표 이틀 만에 콘서트…무대도 '집콕' ...",
+     "link": "https://news.nate.com/view/20261224n19713",
+     "media": "스타뉴스"
     }
    ],
    "first": "08:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 1,
    "hours": [
     "08:08",
@@ -2437,17 +2454,18 @@
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 14
+    "nate_pop": 6,
+    "nate_int": 15
    },
-   "count": 4,
+   "count": 5,
    "inrank": true
   },
   {
@@ -2467,7 +2485,7 @@
     }
    ],
    "first": "08:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 6,
    "hours": [
     "08:08",
@@ -2478,14 +2496,15 @@
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 41
+    "nate_int": 48
    },
    "count": 1,
    "inrank": true
@@ -2507,7 +2526,7 @@
     }
    ],
    "first": "08:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 5,
    "hours": [
     "08:08",
@@ -2518,14 +2537,15 @@
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 35
+    "nate_int": 38
    },
    "count": 1,
    "inrank": true
@@ -2547,7 +2567,7 @@
     }
    ],
    "first": "08:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 9,
    "hours": [
     "08:08",
@@ -2558,14 +2578,15 @@
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 38
+    "nate_int": 42
    },
    "count": 1,
    "inrank": true
@@ -2587,7 +2608,7 @@
     }
    ],
    "first": "08:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 8,
    "hours": [
     "08:08",
@@ -2598,15 +2619,16 @@
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 16
+    "nate_pop": 24,
+    "nate_int": 18
    },
    "count": 1,
    "inrank": true
@@ -2635,7 +2657,7 @@
     }
    ],
    "first": "08:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 10,
    "hours": [
     "08:08",
@@ -2646,14 +2668,15 @@
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 30
+    "nate_int": 34
    },
    "count": 2,
    "inrank": true
@@ -2711,7 +2734,7 @@
     }
    ],
    "first": "09:10",
-   "last": "15:08",
+   "last": "16:10",
    "best": 2,
    "hours": [
     "09:10",
@@ -2721,15 +2744,16 @@
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 25
+    "nate_pop": 30,
+    "nate_int": 29
    },
    "count": 1,
    "inrank": true
@@ -2758,7 +2782,7 @@
     }
    ],
    "first": "09:10",
-   "last": "15:08",
+   "last": "16:10",
    "best": 6,
    "hours": [
     "09:10",
@@ -2768,15 +2792,16 @@
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 13
+    "nate_pop": 26,
+    "nate_int": 12
    },
    "count": 2,
    "inrank": true
@@ -2798,7 +2823,7 @@
     }
    ],
    "first": "09:10",
-   "last": "15:08",
+   "last": "16:10",
    "best": 16,
    "hours": [
     "09:10",
@@ -2808,14 +2833,15 @@
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 39
+    "nate_int": 41
    },
    "count": 1,
    "inrank": true
@@ -2837,7 +2863,7 @@
     }
    ],
    "first": "09:10",
-   "last": "15:08",
+   "last": "16:10",
    "best": 15,
    "hours": [
     "09:10",
@@ -2847,15 +2873,15 @@
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 27,
-    "nate_int": 34
+    "nate_int": 43
    },
    "count": 1,
    "inrank": true
@@ -2921,7 +2947,7 @@
     }
    ],
    "first": "09:10",
-   "last": "15:08",
+   "last": "16:10",
    "best": 2,
    "hours": [
     "09:10",
@@ -2931,15 +2957,16 @@
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 10
+    "nate_pop": 16,
+    "nate_int": 17
    },
    "count": 3,
    "inrank": true
@@ -2961,7 +2988,7 @@
     }
    ],
    "first": "10:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 1,
    "hours": [
     "10:08",
@@ -2970,14 +2997,15 @@
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
+    "nate_pop": 3,
     "nate_int": 1
    },
    "count": 1,
@@ -2987,30 +3015,40 @@
    "id": "c68",
    "title": "'56세' 조혜련, ♥2세 연하 남편과 부부관계 예약제…\"노쇼는 안 돼\"",
    "titles": [
-    "'56세' 조혜련, ♥2세 연하 남편과 부부관계 예약제…\"노쇼는 안 돼\""
+    "'56세' 조혜련, ♥2세 연하 남편과 부부관계 예약제…\"노쇼는 안 돼\"",
+    "김새롬, 결혼 전 혼인신고한 남편은 장영란에 연애 상담하던 '그 분'…\"2세..."
    ],
    "links": [
-    "https://news.nate.com/view/20261224n03263"
+    "https://news.nate.com/view/20261224n03263",
+    "https://news.nate.com/view/20261224n21673"
    ],
    "articles": [
     {
      "title": "'56세' 조혜련, ♥2세 연하 남편과 부부관계 예약제…\"노쇼는 안 돼\"",
      "link": "https://news.nate.com/view/20261224n03263",
      "media": "스포츠조선"
+    },
+    {
+     "title": "김새롬, 결혼 전 혼인신고한 남편은 장영란에 연애 상담하던 '그 분'…\"2세...",
+     "link": "https://news.nate.com/view/20261224n21673",
+     "media": "OSEN"
     }
    ],
    "first": "10:08",
-   "last": "10:08",
-   "best": 47,
+   "last": "16:10",
+   "best": 9,
    "hours": [
-    "10:08"
+    "10:08",
+    "16:10"
    ],
    "srcs": [
     "nate_int"
    ],
-   "now": {},
-   "count": 1,
-   "inrank": false
+   "now": {
+    "nate_int": 9
+   },
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c69",
@@ -3058,7 +3096,7 @@
     }
    ],
    "first": "11:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 1,
    "hours": [
     "11:08",
@@ -3066,14 +3104,15 @@
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
+    "nate_pop": 12,
     "nate_int": 7
    },
    "count": 1,
@@ -3096,7 +3135,7 @@
     }
    ],
    "first": "11:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 4,
    "hours": [
     "11:08",
@@ -3104,14 +3143,15 @@
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 31
+    "nate_int": 36
    },
    "count": 1,
    "inrank": true
@@ -3133,7 +3173,7 @@
     }
    ],
    "first": "11:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 12,
    "hours": [
     "11:08",
@@ -3141,15 +3181,16 @@
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 18,
-    "nate_int": 19
+    "nate_pop": 21,
+    "nate_int": 25
    },
    "count": 1,
    "inrank": true
@@ -3191,35 +3232,46 @@
    "id": "c74",
    "title": "[공식] '김재중 그룹' 멤버, '女들에 접근' 사생활 논란…\"보여선 안 될 행...",
    "titles": [
-    "[공식] '김재중 그룹' 멤버, '女들에 접근' 사생활 논란…\"보여선 안 될 행..."
+    "[공식] '김재중 그룹' 멤버, '女들에 접근' 사생활 논란…\"보여선 안 될 행...",
+    "\"여성들에 DM 보내 접근\" '김재중 제작' 18세 男아이돌 멤버 논란에 '발..."
    ],
    "links": [
-    "https://news.nate.com/view/20261224n06072"
+    "https://news.nate.com/view/20261224n06072",
+    "https://news.nate.com/view/20261224n10904"
    ],
    "articles": [
     {
      "title": "[공식] '김재중 그룹' 멤버, '女들에 접근' 사생활 논란…\"보여선 안 될 행...",
      "link": "https://news.nate.com/view/20261224n06072",
      "media": "스타뉴스"
+    },
+    {
+     "title": "\"여성들에 DM 보내 접근\" '김재중 제작' 18세 男아이돌 멤버 논란에 '발...",
+     "link": "https://news.nate.com/view/20261224n10904",
+     "media": "헤럴드뮤즈"
     }
    ],
    "first": "11:08",
-   "last": "14:10",
-   "best": 27,
+   "last": "16:10",
+   "best": 14,
    "hours": [
     "11:08",
     "11:24",
     "12:08",
     "13:08",
-    "14:10"
+    "14:10",
+    "16:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
-   "now": {},
-   "count": 1,
-   "inrank": false
+   "now": {
+    "nate_pop": 14,
+    "nate_int": 16
+   },
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c75",
@@ -3269,7 +3321,7 @@
     }
    ],
    "first": "11:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 26,
    "hours": [
     "11:08",
@@ -3277,13 +3329,14 @@
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 29
+    "nate_int": 33
    },
    "count": 1,
    "inrank": true
@@ -3312,21 +3365,22 @@
     }
    ],
    "first": "12:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 1,
    "hours": [
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 3
+    "nate_pop": 7,
+    "nate_int": 4
    },
    "count": 2,
    "inrank": true
@@ -3348,21 +3402,22 @@
     }
    ],
    "first": "12:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 6,
    "hours": [
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 15,
-    "nate_int": 17
+    "nate_pop": 27,
+    "nate_int": 35
    },
    "count": 1,
    "inrank": true
@@ -3384,21 +3439,22 @@
     }
    ],
    "first": "12:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 5,
    "hours": [
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 19,
-    "nate_int": 18
+    "nate_pop": 22,
+    "nate_int": 26
    },
    "count": 1,
    "inrank": true
@@ -3420,20 +3476,21 @@
     }
    ],
    "first": "12:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 23,
    "hours": [
     "12:08",
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 32
+    "nate_int": 39
    },
    "count": 1,
    "inrank": true
@@ -3455,20 +3512,21 @@
     }
    ],
    "first": "13:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 4,
    "hours": [
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 11
+    "nate_pop": 20,
+    "nate_int": 19
    },
    "count": 1,
    "inrank": true
@@ -3490,20 +3548,21 @@
     }
    ],
    "first": "13:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 8,
    "hours": [
     "13:08",
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 15
+    "nate_pop": 23,
+    "nate_int": 21
    },
    "count": 1,
    "inrank": true
@@ -3569,11 +3628,12 @@
     }
    ],
    "first": "14:10",
-   "last": "15:08",
+   "last": "16:10",
    "best": 5,
    "hours": [
     "14:10",
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
@@ -3612,11 +3672,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 45
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c86",
@@ -3644,33 +3702,46 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 43
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c87",
    "title": "[공식] '소시 유리 사촌' 비비엔, 아들 임신 발표…♥쿠시와 결혼 1년 ...",
    "titles": [
-    "[공식] '소시 유리 사촌' 비비엔, 아들 임신 발표…♥쿠시와 결혼 1년 ..."
+    "[공식] '소시 유리 사촌' 비비엔, 아들 임신 발표…♥쿠시와 결혼 1년 ...",
+    "쿠시♥비비안, 결혼 1년 2개월 만 임신…첫째는 아들 [셀럽톡]",
+    "소녀시대 유리, 조카 생긴다…'사촌동생' 비비엔♥쿠시, 결혼 1년 만 임신 ..."
    ],
    "links": [
-    "https://news.nate.com/view/20261224n17582"
+    "https://news.nate.com/view/20261224n17582",
+    "https://news.nate.com/view/20261224n18158",
+    "https://news.nate.com/view/20261224n20404"
    ],
    "articles": [
     {
      "title": "[공식] '소시 유리 사촌' 비비엔, 아들 임신 발표…♥쿠시와 결혼 1년 ...",
      "link": "https://news.nate.com/view/20261224n17582",
      "media": "마이데일리"
+    },
+    {
+     "title": "쿠시♥비비안, 결혼 1년 2개월 만 임신…첫째는 아들 [셀럽톡]",
+     "link": "https://news.nate.com/view/20261224n18158",
+     "media": "셀럽미디어"
+    },
+    {
+     "title": "소녀시대 유리, 조카 생긴다…'사촌동생' 비비엔♥쿠시, 결혼 1년 만 임신 ...",
+     "link": "https://news.nate.com/view/20261224n20404",
+     "media": "엑스포츠뉴스"
     }
    ],
    "first": "15:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 1,
    "hours": [
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
@@ -3680,7 +3751,7 @@
     "nate_pop": 1,
     "nate_int": 2
    },
-   "count": 1,
+   "count": 3,
    "inrank": true
   },
   {
@@ -3700,18 +3771,19 @@
     }
    ],
    "first": "15:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 5,
    "hours": [
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 5
+    "nate_pop": 8,
+    "nate_int": 10
    },
    "count": 1,
    "inrank": true
@@ -3733,18 +3805,19 @@
     }
    ],
    "first": "15:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 8,
    "hours": [
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 12
+    "nate_pop": 13,
+    "nate_int": 11
    },
    "count": 1,
    "inrank": true
@@ -3766,16 +3839,17 @@
     }
    ],
    "first": "15:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 42,
    "hours": [
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 42
+    "nate_int": 47
    },
    "count": 1,
    "inrank": true
@@ -3797,16 +3871,17 @@
     }
    ],
    "first": "15:08",
-   "last": "15:08",
+   "last": "16:10",
    "best": 44,
    "hours": [
-    "15:08"
+    "15:08",
+    "16:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 44
+    "nate_int": 46
    },
    "count": 1,
    "inrank": true
@@ -3836,8 +3911,165 @@
    "srcs": [
     "nate_int"
    ],
+   "now": {},
+   "count": 1,
+   "inrank": false
+  },
+  {
+   "id": "c93",
+   "title": "'세븐♥' 이다해, 출산 3주 만에 딸에 사과…\"숫자 관념 없는 엄마 ...",
+   "titles": [
+    "'세븐♥' 이다해, 출산 3주 만에 딸에 사과…\"숫자 관념 없는 엄마 ..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261224n18197"
+   ],
+   "articles": [
+    {
+     "title": "'세븐♥' 이다해, 출산 3주 만에 딸에 사과…\"숫자 관념 없는 엄마 ...",
+     "link": "https://news.nate.com/view/20261224n18197",
+     "media": "MHN스포츠"
+    }
+   ],
+   "first": "16:10",
+   "last": "16:10",
+   "best": 2,
+   "hours": [
+    "16:10"
+   ],
+   "srcs": [
+    "nate_pop"
+   ],
    "now": {
-    "nate_int": 46
+    "nate_pop": 2
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c94",
+   "title": "김새롬, 결혼 전 혼인신고한 남편은 장영란에 연애 상담하던 '그 분'…...",
+   "titles": [
+    "김새롬, 결혼 전 혼인신고한 남편은 장영란에 연애 상담하던 '그 분'…..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261224n21673"
+   ],
+   "articles": [
+    {
+     "title": "김새롬, 결혼 전 혼인신고한 남편은 장영란에 연애 상담하던 '그 분'…...",
+     "link": "https://news.nate.com/view/20261224n21673",
+     "media": "OSEN"
+    }
+   ],
+   "first": "16:10",
+   "last": "16:10",
+   "best": 4,
+   "hours": [
+    "16:10"
+   ],
+   "srcs": [
+    "nate_pop"
+   ],
+   "now": {
+    "nate_pop": 4
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c95",
+   "title": "이효리 \"40대 중반인데 이정도 귀여우면 됐지\" 핑클 '비주얼 논란' 지웠다(...",
+   "titles": [
+    "이효리 \"40대 중반인데 이정도 귀여우면 됐지\" 핑클 '비주얼 논란' 지웠다(..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261224n21287"
+   ],
+   "articles": [
+    {
+     "title": "이효리 \"40대 중반인데 이정도 귀여우면 됐지\" 핑클 '비주얼 논란' 지웠다(...",
+     "link": "https://news.nate.com/view/20261224n21287",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "16:10",
+   "last": "16:10",
+   "best": 10,
+   "hours": [
+    "16:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 10,
+    "nate_int": 14
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c96",
+   "title": "[ST포토] 아이브 장원영, 얇아도 너무 얇은 허리",
+   "titles": [
+    "[ST포토] 아이브 장원영, 얇아도 너무 얇은 허리"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261224n18438"
+   ],
+   "articles": [
+    {
+     "title": "[ST포토] 아이브 장원영, 얇아도 너무 얇은 허리",
+     "link": "https://news.nate.com/view/20261224n18438",
+     "media": "스포츠투데이"
+    }
+   ],
+   "first": "16:10",
+   "last": "16:10",
+   "best": 19,
+   "hours": [
+    "16:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 19,
+    "nate_int": 27
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c97",
+   "title": "에스파 카리나 '심쿵 산타 카리나'[포토엔HD]",
+   "titles": [
+    "에스파 카리나 '심쿵 산타 카리나'[포토엔HD]"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261224n18795"
+   ],
+   "articles": [
+    {
+     "title": "에스파 카리나 '심쿵 산타 카리나'[포토엔HD]",
+     "link": "https://news.nate.com/view/20261224n18795",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "16:10",
+   "last": "16:10",
+   "best": 40,
+   "hours": [
+    "16:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 40
    },
    "count": 1,
    "inrank": true
@@ -3995,9 +4227,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "16:10",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-24T15:08:45.537372+09:00",
+ "updated": "2026-12-24T16:10:53.855655+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

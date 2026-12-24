@@ -1,23 +1,44 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-24 15:08 (한국 시간)
+갱신: 2026-12-24 16:11 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 45건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
-- **독감** (질환·증상, 기사 42건) · 많이 다룬 방향: 에 좋은, 부작용
+- **독감** (질환·증상, 기사 45건) · 많이 다룬 방향: 에 좋은, 부작용
+- **혈당** (질환·증상, 기사 42건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
 - **폐암** (질환·증상, 기사 24건)
-- **다이어트** (운동·생활, 기사 18건) · 많이 다룬 방향: 부작용, 먹는 법
 - **유산균** (영양제, 기사 18건) · 많이 다룬 방향: 먹는 법
 - **혈압** (질환·증상, 기사 18건) · 많이 다룬 방향: 에 좋은
-- **당뇨** (질환·증상, 기사 13건)
-- **고혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용
+- **다이어트** (운동·생활, 기사 17건) · 많이 다룬 방향: 부작용, 먹는 법
 - **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
+- **당뇨** (질환·증상, 기사 11건)
 - **염증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 먹는 법
 - **김치** (식품·제철, 기사 10건)
 - **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법, 부작용
 - **비염** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **감기** (질환·증상, 기사 9건) · 많이 다룬 방향: 효능
+- **고혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
 - **유방암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 치매 위험 낮추려면…무엇을 먹고, 무엇을 줄여야 할까? (kormedi.com) https://kormedi.com/?p=2930286
+- “집에서도 안심 못 해”… 한랭 질환 자 4명 중 1명은 ‘실내’서 발생 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402066.html
+- 노동장관 “집값 높다고 좋은 아파트 아냐…노동자 대하는 태도도 중요... (biz.chosun.com) https://biz.chosun.com/topics/topics_social/2026/12/24/UYXREPW3ARE7TO3HSTXX6HIX6M/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- '에이티즈' 종호, 독감 확진…가요대전 불참·스케줄 연기 (dispatch.co.kr) http://www.dispatch.co.kr/2352611
+- 짝수년생 국가건강검진 12월 31일까지…연말 전 검진 서둘러야 (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=37246
+- “나이 들수록 운동 더 열심히”…96세까지 산 할리우드 전설의 건강 철... (donga.com) https://www.donga.com/news/Health/article/all/20261224/135261009/2
+- 겨울철 심해지는 수면무호흡증…방치하면 ‘급성심장정지’ 위험 (mbnmoney.mbn.co.kr) http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005991376
+- 한국공항公, 추운 날씨 공항 근로자들 '한랭질환' 예방 나서 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261224010010225
+- 에이티즈 종호, 독감 으로 'SBS 가요대전' 불참 [전문] (stoo.com) http://www.stoo.com/article.php?aid=110523234083
+- 계룡시, 찾아가는 건강 교실 운영…경로당 6곳서 60회 운영 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=735829
+- ' 겨울철 위험 체포하겠어'…아일릿, 행안부와 '어린이 안전 캠페인' (etnews.com) https://www.etnews.com/20261224000169
+- 성탄절 뒤 '한파 예고'…이달 한랭 질환 66명·사망 2명 (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231654
+- 에이티즈 종호, 독감 진단…'2026 SBS 가요대전' 불참 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792310
+- 겨울철 심해지는 안면홍조, 모세혈관확장증과 구분해 치료해야 (dhnews.co.kr) https://dhnews.co.kr/news/view/1065594806687249
+- 토요일 서울 아침 영하 13도⋯집 안에서도 저체온증 위험 (kormedi.com) https://kormedi.com/?p=2931182
+- “콜레스테롤 낮추는 효과 확인”… ‘세계에서 가장 비싼’ 향신료 사... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401939.html
+- 바르는 약도, 먹는 약도...제약업계 '사용 편의성'에 승부수 (fnnews.com) https://www.fnnews.com/news/202612221007014340
+- 이인옥 제주도 건강정책팀장 "걷기 실천율 11%p 상승…생활 속 건강습관... (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4127031
+- 민경선 고양시장, 겨울철 감염병 예방부터 현장 대응까지…시민 건강 보... (fieldnews.kr) http://www.fieldnews.kr/news/articleView.html?idxno=34199
+- '메리 한파 크리스마스'…건강한 연휴는 보온부터 (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81379
+- 작은 상처가 절단까지…당뇨발, 신경과 혈관부터 살펴야 (pharmstoday.com) https://www.pharmstoday.com/news/articleView.html?idxno=541431
 - 국산 메르스 치료항체, 동물실험서 생존율 100% … 2029년부터 임상 추진 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450223.html
 - 50세 이상 ‘이곳’ 골절되면 1년 내 사망 위험 9배 이상 높아 (khan.co.kr) https://www.khan.co.kr/article/202612241514001
 - 금으로 루게릭병 치료제 만든다고?⋯美 FDA, 내년 6월 허가 여부 결정 (kormedi.com) https://kormedi.com/?p=2931114
@@ -27,24 +48,3 @@
 - 평택시민 건강 고민 1위는 ‘운동 부족’… 2027년 건강정책 반영 (gg.newdaily.co.kr) https://gg.newdaily.co.kr/site/data/html/2026/12/24/2026122450190.html
 - [인터뷰] "일상서 호르몬으로 건강 상태 확인" 김성진 식스레터스 대표 (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=760438
 - 추운 겨울철 암 환자 건강 관리, 잘 먹고 잘 자는 기본부터 지켜야 (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=146003
-- 과수화상병 잡고 로봇착유기 수출…농진청 연구진 4명 '대한민국 공무원... (mt.co.kr) https://www.mt.co.kr/economy/2026/12/24/2026122414230053905
-- 국내 메르스 치료제 효능 확인…2030년 임상 목표 (newsis.com) https://www.newsis.com/view/NISX20261224_0003923155
-- [날씨] 성탄절 강추위 예고… 한랭 질환 '비상' (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3460355
-- 아일릿, 행안부와 ‘어린이 안전 캠페인’ 전개⋯“위험 요소 체포하겠... (etoday.co.kr) https://www.etoday.co.kr/news/view/2665177
-- 부산 동래구, 한파 취약계층에 방한용품 지원…한랭 질환 예방 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=158260
-- 통영시, 정신건강 위기 대응 강화…관계기관 공동 대응체계 점검 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=158262
-- 겨울철 심해지는 전립선비대증 증상, 치료 시 확인해야 할 사항은? (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46495
-- 서대문구, 서울시 건강증진·체력장 운영 평가 2관왕…25개 자치구 중 유... (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=247772
-- 응암교회, 은평구 응암1동에 사랑의 꾸러미 64개 기탁 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5099152
-- “위험요소 체포하겠어” 아일릿, 경찰청 이어 행정안전부와 손잡았다... (osen.co.kr) http://www.osen.co.kr/article/G1112927144
-- 근감소증, 혈전에서 단서 찾았다… GIST-서울아산병원 공동 연구 (news1.kr) https://www.news1.kr/local/gwangju-jeonnam/6398036
-- 김주원 교수 공동 연구 팀, 근감소증 혈중 바이오마커 PLAT 발굴…4개국 7... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3792346
-- 운동 문턱 낮춘 더 가까운 생활체육 '뉴스포츠'가 뜬다 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103095
-- 부천시, '부천333학교' 수료식…인지건강·사회적 관계 지원 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2035196
-- 쇼그렌병 환자, 녹내장 위험↑…눈 표면뿐 아니라 시신경도 점검해야 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633632
-- 건강검진 수검자 76.2% ‘경계’ 소견…혈압 관리 가 가장 많아 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03827766645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 대구가톨릭대학교의료원, 연구 신뢰성 향상 위한 실용적 체크리스트 제... (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=735285
-- 암 아닌데 유방 일부 절제⋯복지부, 피·조직검사 27년 만에 손질 (kormedi.com) https://kormedi.com/?p=2931030
-- 일주일새 ‘한랭 질환 자’ 급증…“크리스마스 연휴에도 주의” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747504&ref=A
-- "울릉도가 강의·연구실"…한동대 울릉캠퍼스 성과공유회 (newsis.com) https://www.newsis.com/view/NISX20261224_0003923023
-- 공복에 먹는 ‘이 음식 ’ 때문인가… 체중 줄이고 염증에도 변화가? (kormedi.com) https://kormedi.com/?p=2930738

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T15:08:49.142543+09:00",
+ "updated": "2026-12-24T16:11:00.604814+09:00",
  "topics": [
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 174,
+   "count": 163,
    "angles": [
     "절약",
     "주의"
@@ -45,11 +45,29 @@
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 162,
+   "count": 151,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "\"우리 집도 김장 안 해\" 배추 풍년인데 수요 뚝…정부가 더 사들인다",
+     "link": "https://www.mt.co.kr/economy/2026/12/24/2026122415323271013",
+     "t": "2026-12-24T15:35:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "DN솔루션즈, 16년째 이어온 ‘사랑의 김장 ’…지역사회 나눔 실천",
+     "link": "https://www.socialvalue.kr/news/view/1065594178740024",
+     "t": "2026-12-24T15:24:00+09:00",
+     "by": "socialvalue.kr"
+    },
+    {
+     "title": "SH, 연말 맞아 공공주택 거주 취약계층에 김장 김치 6.5t 전달",
+     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=135062",
+     "t": "2026-12-24T15:22:00+09:00",
+     "by": "efnews.co.kr"
+    },
     {
      "title": "서울시, 김장 재료 불법 유통 적발… 엄정 조치",
      "link": "https://news.skbroadband.com/news/articleView.html?idxno=246969",
@@ -61,24 +79,6 @@
      "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204765",
      "t": "2026-12-24T15:00:00+09:00",
      "by": "thevaluenews.co.kr"
-    },
-    {
-     "title": "“따뜻한 겨울나기”… DN솔루션즈, 16년째 이어진 김장 나눔",
-     "link": "https://www.mk.co.kr/article/12242250",
-     "t": "2026-12-24T14:49:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "김강우, 아내·두 아들과 처가行…배추 150포기 김장",
-     "link": "https://www.newsen.com/news_view.php?uid=202612241412432410",
-     "t": "2026-12-24T14:39:00+09:00",
-     "by": "newsen.com"
-    },
-    {
-     "title": "[서울] 김장 철 김장 재료 원산지 표시 위반한 업소 적발",
-     "link": "https://www.ytn.co.kr/_ln/0115_202612241438571366",
-     "t": "2026-12-24T14:38:00+09:00",
-     "by": "ytn.co.kr"
     }
    ]
   },
@@ -87,10 +87,22 @@
    "kind": "계절 살림",
    "count": 103,
    "angles": [
-    "절약",
-    "주의"
+    "주의",
+    "절약"
    ],
    "items": [
+    {
+     "title": "겨울철 난방 민원, 단순 불편 아닌 하자일 수 있다",
+     "link": "https://www.hapt.co.kr/news/articleView.html?idxno=170379",
+     "t": "2026-12-24T16:00:00+09:00",
+     "by": "hapt.co.kr"
+    },
+    {
+     "title": "겨울철 난방 기기 화재 잇따라…전선·열 축적 주의",
+     "link": "http://news.lghellovision.net/news/articleView.html?idxno=567404",
+     "t": "2026-12-24T15:36:00+09:00",
+     "by": "lghellovision.net"
+    },
     {
      "title": "포스코 포항제철소, 한파 대비 안전관리 강화… 난방 쉼터 마련",
      "link": "https://www.kmib.co.kr/article/20261224500802",
@@ -108,25 +120,13 @@
      "link": "https://www.eroun.net/news/articleView.html?idxno=100450",
      "t": "2026-12-24T14:16:00+09:00",
      "by": "eroun.net"
-    },
-    {
-     "title": "인제군 남면새마을부녀회, 저소득층 난방 비 지원에 100만원 기부",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791403",
-     "t": "2026-12-24T13:42:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "포스코 포항제철소, 수리 현장에 난방 쉼터 마련… 동절기 한파 대비 총...",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891898",
-     "t": "2026-12-24T13:30:00+09:00",
-     "by": "getnews.co.kr"
     }
    ]
   },
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 26,
+   "count": 25,
    "angles": [
     "절약"
    ],
@@ -359,85 +359,6 @@
    ]
   },
   {
-   "name": "단열",
-   "kind": "계절 살림",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "단열 화재 이중고 서구 쪽방촌 찾은 추경호 시장",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088233",
-     "t": "2026-12-23T16:28:00+09:00",
-     "by": "newsclaim.co.kr"
-    },
-    {
-     "title": "단열 필름 붙이고 AI 바둑로봇 선물… GS칼텍스 22년째 온정",
-     "link": "https://www.kmib.co.kr/article/20261223500865",
-     "t": "2026-12-23T15:10:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "GS칼텍스, 취약계층 겨울나기 지원…단열·절전 봉사 진행",
-     "link": "http://www.nongaek.com/news/articleView.html?idxno=97987",
-     "t": "2026-12-23T09:28:00+09:00",
-     "by": "nongaek.com"
-    },
-    {
-     "title": "GS칼텍스, 복지관 창호 단열·절전 봉사",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897474",
-     "t": "2026-12-23T08:44:00+09:00",
-     "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "발코니 확장 아파트, 겨울철 실내 온도 유지하려면…창호 단열 성능 살...",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142779",
-     "t": "2026-12-21T16:04:00+09:00",
-     "by": "e-science.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "생활비",
-   "kind": "생활비·절약",
-   "count": 5,
-   "angles": [
-    "절약",
-    "추천"
-   ],
-   "items": [
-    {
-     "title": "\" 생활비 아끼고 연금 모아…1억 기부 꿈 이뤘어요\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922977",
-     "t": "2026-12-24T13:46:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "고물가에 생활비 할인카드 '인기'…맞춤형 혜택도 주목",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=760263",
-     "t": "2026-12-22T10:50:00+09:00",
-     "by": "newsprime.co.kr"
-    },
-    {
-     "title": "[복지뉴스] 수원특례시, 생애주기별 생활비 맞춤형 지원… 교통·양육·...",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=158642",
-     "t": "2026-12-21T17:18:00+09:00",
-     "by": "ibabynews.com"
-    },
-    {
-     "title": "수원시, 교통·양육·교육비 지원 확대…생활비 부담 낮춘다",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907533",
-     "t": "2026-12-21T16:16:00+09:00",
-     "by": "newsworks.co.kr"
-    },
-    {
-     "title": "우리카드, 커피·장보기·출퇴근에 캐시백… 생활비 아끼는 체크카드",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142758",
-     "t": "2026-12-21T15:12:00+09:00",
-     "by": "e-science.co.kr"
-    }
-   ]
-  },
-  {
    "name": "생활용품",
    "kind": "주방·생활용품",
    "count": 5,
@@ -474,44 +395,6 @@
      "link": "https://www.widedaily.com/news/articleView.html?idxno=306755",
      "t": "2026-12-22T10:56:00+09:00",
      "by": "widedaily.com"
-    }
-   ]
-  },
-  {
-   "name": "정리",
-   "kind": "정리·수납",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "유품 정리 하다 나온 25년 전 포켓몬 카드…상자 하나에 7500만원 ‘대박...",
-     "link": "https://www.segye.com/newsView/20261223510808?OutUrl=naver",
-     "t": "2026-12-23T21:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "“손님 온다고? 얼른 짐 숨겨”... 한국인 정리 습관 어떻길래",
-     "link": "https://www.chosun.com/economy/2026/12/23/CKEJHXYMQZELPCBJKWNDJSAORE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-23T14:02:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "물건 찾는 데만 하루 40분…한국인 정리 습관 어떻길래",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230071&t=NN",
-     "t": "2026-12-23T12:33:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "손님 온다고? 일단 숨겨!…오븐도 수납장으로 활용 한국인 ‘ 정리 기술...",
-     "link": "https://www.khan.co.kr/article/202612231003001",
-     "t": "2026-12-23T10:03:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "한국자격증협회, 정리 수납전문가 자격증 무료 수강 지원",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69952",
-     "t": "2026-12-21T15:10:00+09:00",
-     "by": "newsroad.co.kr"
     }
    ]
   },
@@ -615,6 +498,105 @@
      "link": "https://www.mk.co.kr/article/12240105",
      "t": "2026-12-22T11:04:00+09:00",
      "by": "mk.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "단열",
+   "kind": "계절 살림",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "단열 화재 이중고 서구 쪽방촌 찾은 추경호 시장",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088233",
+     "t": "2026-12-23T16:28:00+09:00",
+     "by": "newsclaim.co.kr"
+    },
+    {
+     "title": "단열 필름 붙이고 AI 바둑로봇 선물… GS칼텍스 22년째 온정",
+     "link": "https://www.kmib.co.kr/article/20261223500865",
+     "t": "2026-12-23T15:10:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "GS칼텍스, 취약계층 겨울나기 지원…단열·절전 봉사 진행",
+     "link": "http://www.nongaek.com/news/articleView.html?idxno=97987",
+     "t": "2026-12-23T09:28:00+09:00",
+     "by": "nongaek.com"
+    },
+    {
+     "title": "GS칼텍스, 복지관 창호 단열·절전 봉사",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897474",
+     "t": "2026-12-23T08:44:00+09:00",
+     "by": "hansbiz.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "생활비",
+   "kind": "생활비·절약",
+   "count": 4,
+   "angles": [
+    "절약",
+    "추천"
+   ],
+   "items": [
+    {
+     "title": "\" 생활비 아끼고 연금 모아…1억 기부 꿈 이뤘어요\"",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922977",
+     "t": "2026-12-24T13:46:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "고물가에 생활비 할인카드 '인기'…맞춤형 혜택도 주목",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=760263",
+     "t": "2026-12-22T10:50:00+09:00",
+     "by": "newsprime.co.kr"
+    },
+    {
+     "title": "[복지뉴스] 수원특례시, 생애주기별 생활비 맞춤형 지원… 교통·양육·...",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=158642",
+     "t": "2026-12-21T17:18:00+09:00",
+     "by": "ibabynews.com"
+    },
+    {
+     "title": "수원시, 교통·양육·교육비 지원 확대…생활비 부담 낮춘다",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907533",
+     "t": "2026-12-21T16:16:00+09:00",
+     "by": "newsworks.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "정리",
+   "kind": "정리·수납",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "유품 정리 하다 나온 25년 전 포켓몬 카드…상자 하나에 7500만원 ‘대박...",
+     "link": "https://www.segye.com/newsView/20261223510808?OutUrl=naver",
+     "t": "2026-12-23T21:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "“손님 온다고? 얼른 짐 숨겨”... 한국인 정리 습관 어떻길래",
+     "link": "https://www.chosun.com/economy/2026/12/23/CKEJHXYMQZELPCBJKWNDJSAORE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-23T14:02:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "물건 찾는 데만 하루 40분…한국인 정리 습관 어떻길래",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230071&t=NN",
+     "t": "2026-12-23T12:33:00+09:00",
+     "by": "wowtv.co.kr"
+    },
+    {
+     "title": "손님 온다고? 일단 숨겨!…오븐도 수납장으로 활용 한국인 ‘ 정리 기술...",
+     "link": "https://www.khan.co.kr/article/202612231003001",
+     "t": "2026-12-23T10:03:00+09:00",
+     "by": "khan.co.kr"
     }
    ]
   },
@@ -823,26 +805,6 @@
    ]
   },
   {
-   "name": "이사",
-   "kind": "정리·수납",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "LG전자 플래그십 D5, 새해 입주·이사 고객 대상 리빙페어 개최",
-     "link": "https://www.donga.com/news/Economy/article/all/20261223/135253289/1",
-     "t": "2026-12-23T11:10:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "박경혜, 이사 간 성북구 집 하자에 비판 쏟아지자... \"집주인 너무 좋으...",
-     "link": "https://www.insight.co.kr/news/586938",
-     "t": "2026-12-21T15:34:00+09:00",
-     "by": "insight.co.kr"
-    }
-   ]
-  },
-  {
    "name": "건조기",
    "kind": "청소·세탁",
    "count": 1,
@@ -913,6 +875,20 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=427875",
      "t": "2026-12-22T17:24:00+09:00",
      "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "신혼집",
+   "kind": "인테리어·가구",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "이유진 신혼집 공개, 혼자 살던 집 그대로 ♥차경은 몸만 들어와 (동상...",
+     "link": "https://www.newsen.com/news_view.php?uid=202612222339421710",
+     "t": "2026-12-22T23:41:00+09:00",
+     "by": "newsen.com"
     }
    ]
   }

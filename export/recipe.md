@@ -1,10 +1,11 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-24 15:08 (한국 시간)
+갱신: 2026-12-24 16:11 (한국 시간)
 ## 지금 뜨는 요리
 - **재도전** (흑백요리사)
 - **제육볶음** (편스토랑)
 
 ## 최근 방송·유튜브 레시피 기사
+- [리포트] KG모빌리티, 新 개발체계 첫 결실 '렉스턴 PHEV'…" 만드는 법 부... (paxetv.com) http://www.paxetv.com/news/articleView.html?idxno=290294
 - 편스토랑 이정현, 아일릿 위해 관리식 요리 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16308620
 - 29CM, '29 스타일 레시피 ' FW 거래액 86% 증가…최고 성과 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029651
 - 리센느는 빵을, 하정우는 와인을…크리에이터가 브랜드를 만드는 법 (the-pr.co.kr) https://www.the-pr.co.kr/news/articleView.html?idxno=63891
@@ -17,4 +18,3 @@
 - ' 편스토랑 ' 차승원·김설현, 제육볶음 집밥 케미 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16307514
 - 정지선, 계급장 떼고 흑수저로…'흑백 요리 사3' 재도전 (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-22/202612220100128430009641
 - 네네치킨, SNS 통해 소통 늘린다...이색 레시피 공개 ·참여 이벤트도 진... (sisunnews.co.kr) http://www.sisunnews.co.kr/news/articleView.html?idxno=252081
-- 밥반찬 넘어 요리 식재료로…광천별맛김, 윤남노 셰프와 이색 레시피 공... (dailian.co.kr) https://www.dailian.co.kr/news/view/1729970/?sc=Naver

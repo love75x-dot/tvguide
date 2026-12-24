@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-24 15:08 (한국 시간)
+갱신: 2026-12-24 16:11 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 36곳)
-   - 김포시민 10대 뉴스, 교통 현안에 관심 집중... 교통분야 5개 선정 https://www.gukjenews.com/news/articleView.html?idxno=3792401
-   - 파주시, 자율주행버스 '파주로' 개통 앞두고 '현문현답'으로 운행 점검 https://www.m-i.kr/news/articleView.html?idxno=2035224
-   - 송옥주 국회의원, 신안산선 향남 연장 적기 개통 촉구 https://gg.newdaily.co.kr/site/data/html/2026/12/24/2026122450203.html
-2. **부동산 호재** (언론사 16곳)
-   - [위클리오늘] 신동화 구리시장, 3125세대 딸기원 재개발 현장 점검 http://www.weeklytoday.com/news/articleView.html?idxno=806872
-   - 경기도 취득세 4년 새 3조원 감소…“3기 신도시 공급에도 재정 압박 우... https://www.kyeonggi.com/article/20261224580131
-   - 용산구, 구민이 뽑은 '2026년 10대 뉴스' 발표…한남3구역 착공 1위 https://www.job-post.co.kr/news/articleView.html?idxno=247776
+1. **도로·교통·철도 호재** (언론사 28곳)
+   - 광주~강진 31분 시대 개막···완도군, 고속도로 2단계 사업 속도 낸다 https://www.greened.kr/news/articleView.html?idxno=358638
+   - 파주시 경의중앙선 운정~야당 철도 지하화 국가계획 반영 https://www.newsclaim.co.kr/news/articleView.html?idxno=3088405
+   - 포천시, 송우 나들목 신설 타당성조사 용역 착수… 교통망 확충 첫발 https://www.eroun.net/news/articleView.html?idxno=100511
+2. **부동산 호재** (언론사 20곳)
+   - 공공기관 31곳 품은 대전·충남…6년 만에 혁 신도시 조성 본궤도 https://www.cctoday.co.kr/news/articleView.html?idxno=2242813
+   - 혁 신도시 성장동력, 대전·충남 넘어 충청권 시너지로 https://www.cctoday.co.kr/news/articleView.html?idxno=2242814
+   - 청약시장서 꾸준히 강세 보인 '역세권' 아파트… 1월 신규 분양 잇따라 https://edu.donga.com/news/articleView.html?idxno=114639
 3. **정책브리핑** (언론사 3곳)
    - 중소기업 취업 청년, 5년 간 소득세 90% 감면…연 200만 원 한도 https://www.korea.kr/news/policyNewsView.do?newsId=148978646&call_from=naver_news
    - 외교부, 2026년도 하반기 여행경보 정기 조정 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795060&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-22&endDate=2026-12-22&srchWord=&period=
    - 이 대통령 "새해 국정, '체감 민생' 중심으로 전면 전환해야" https://www.korea.kr/news/policyNewsView.do?newsId=148978530&call_from=naver_news
-4. **월급·생활 속 경제** (언론사 25곳)
-   - 마포구, 연말정산 앞두고 고향사랑기부제 참여 독려…세액공제 확대 https://www.segye.com/newsView/20261224510816?OutUrl=naver
-   - 연말정산 절세 기회…20만원 고향사랑기부시 20만4천원 혜택받아 https://www.taxtimes.co.kr/news/article.html?no=278418
-   - 내년 공공기관 월급 3.9% 오른다…특별수당 480만 원 대상은? https://www.gukjenews.com/news/articleView.html?idxno=3792362
-5. **아파트** (언론사 35곳)
-   - 서울 아파트 주간 매매 가 3년8개월만에 최대 0.11% 하락 http://www.seouleconews.com/news/articleView.html?idxno=95884
-   - 한국은행 부지에 아파트?…공공기관 이전적지 중 어디를 택지로? https://news.mtn.co.kr/article/2026122414565744054
-   - 서울 아파트 값 4주 연속 하락…3년 8개월 만에 최대 낙폭 https://www.delighti.co.kr/news/articleView.html?idxno=127375
-6. **이전** (언론사 16곳)
-   - 언론중재위 "세종 이전 시 중립성 위축·분쟁 해결 비용 급증…전면 재... https://www.news1.kr/life-culture/press/6398084
-   - 2차 지방 이전 공공기관 12개 이전 확정으로 울산 기초지자체들 유치전... http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261224.99099008310
-   - 언중위·언론재단 구성원들도 세종 이전 반발 http://www.journalist.or.kr/news/article.html?no=62381
-7. **넥스트레이드** (언론사 11곳)
-   - 넥스트레이드, 내년 1분기 거래 종목 630개로 확대…카카오 편입·신풍제... https://www.etoday.co.kr/news/view/2665190
-   - 넥스트레이드, 내년 거래종목 630개로 확대…90곳 신규 편입 https://www.g-enews.com/view.php?ud=202612241444185905923c501012_1
-   - 넥스트레이드, 내년 1분기 거래종목 630개로 확대 https://www.ziksir.com/news/articleView.html?idxno=158409
-8. **공공기관** (언론사 11곳)
-   - 한국은행 부지에 아파트?…공공기관 이전적지 중 어디를 택지로? https://news.mtn.co.kr/article/2026122414565744054
-   - 2차 지방 이전 공공기관 12개 이전 확정으로 울산 기초지자체들 유치전... http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261224.99099008310
-   - 제주지역 11개 단체 "공공기관 지방이전 재검토하라" https://www.jemin.com/news/articleView.html?idxno=854900
-9. **연말** (언론사 12곳)
-   - 김지훈 서울시의원 “연말에 날아든 종부세 폭탄… 서울시민의 연말은... https://www.seoul.co.kr/news/publicnews/local_govern/smc_movement/2026/12/24/20261224500181?wlog_tag3=naver
-   - ★들의 통 큰 나눔..대성·최강창민·쯔양·솔비, 연말 빛낸 기부 릴레이... https://www.starnewskorea.com/star/2026/12/24/2026122414005388664
-   - 은행 중심 성장공식 바꾸는 금융지주…연말 인사·조직개편에 드러난 새... http://www.opinionnews.co.kr/news/articleView.html?idxno=148857
-10. **개통** (언론사 12곳)
-   - 파주시, 자율주행버스 '파주로' 개통 앞두고 '현문현답'으로 운행 점검 https://www.m-i.kr/news/articleView.html?idxno=2035224
-   - 송옥주 국회의원, 신안산선 향남 연장 적기 개통 촉구 https://gg.newdaily.co.kr/site/data/html/2026/12/24/2026122450203.html
-   - "부산 노포서 양산 북정까지 25분." 김태호 부산교통공사 사장, 개통 http://www.hansbiz.co.kr/news/articleView.html?idxno=898135
+4. **월급·생활 속 경제** (언론사 27곳)
+   - 탈잉, 투자 초보자 위한 ' 월급 테크' 후속 과정 공개…실습 중심 주식테... http://www.bizwnews.com/news/articleView.html?idxno=156500
+   - 씀씀이 6.4% 늘 때 월급 은 3.9% 증가 https://www.fortunekorea.co.kr/news/articleView.html?idxno=55242
+   - '농식품 바우처' 지원금 25% 인상 …수산물도 구매 가능 http://www.amnews.co.kr/news/articleView.html?idxno=76373
+5. **코스피** (언론사 24곳)
+   - 코스피, 성탄절 앞두고 0.44% 소폭 상승 마감…코스닥은 하락 https://www.mk.co.kr/article/12242371
+   - 코스피, 기관 순매수에 5240선 상승 마감 https://www.kfenews.co.kr/news/articleView.html?idxno=670704
+   - [마감시황] 코스피, 기관 1.5조원 순매수에 강보합…5240선 마감 https://www.newspim.com/news/view/20261224000883
+6. **아파트** (언론사 17곳)
+   - 청약시장서 꾸준히 강세 보인 '역세권' 아파트… 1월 신규 분양 잇따라 https://edu.donga.com/news/articleView.html?idxno=114639
+   - 서울 아파트 값 0.11% 하락‥3년 8개월 만에 최대 낙폭 https://imnews.imbc.com/news/2026/econo/article/10002990_36932.html
+   - 서울 아파트 값 4주 연속 하락 … 전셋값은 98주째 상승세 https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450245.html
+7. **이전** (언론사 16곳)
+   - [게임스토커] '경영권 이전 기대감' 위메이드맥스↑, '조정 지속' 썸에이... https://www.khgames.co.kr/news/articleView.html?idxno=311704
+   - 법 2개·시행령까지 고쳐…새마을금고 대구 이전 강행 http://www.ftoday.co.kr/news/articleView.html?idxno=372826
+   - 한은 노조, 세종 이전 추진 과정 국정조사 요구 http://www.whitepaper.co.kr/news/articleView.html?idxno=270069
+8. **공공기관** (언론사 12곳)
+   - 공공기관 31곳 품은 대전·충남…6년 만에 혁 신도시 조성 본궤도 https://www.cctoday.co.kr/news/articleView.html?idxno=2242813
+   - 공공기관은 떠나는데 하청·인턴은 어디로 가나 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297062&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+   - 굵직한 기관 꿰찬 전북…2차 공공기관 이전서 실속 챙겼다 https://www.hankyung.com/article/202612241023h
+9. **유일광 전무** (언론사 7곳)
+   - IBK기업은행, 포용금융 최고책임자에 유일광 전무…2030년까지 30조 공급 http://www.beyondpost.co.kr/view.php?ud=202612241542599434be44c0aacd_30
+   - [인사] IBK기업은행, 30조 포용금융 총괄에 유일광 전무 지정 https://www.ppss.kr/news/articleView.html?idxno=328539
+   - 기업은행, 포용금융 최고책임자에 유일광 전무..."2030년까지 30조 공급... https://www.fnnews.com/news/202612241331068324
+10. **민선 9기** (언론사 7곳)
+   - [송년기획] 민선 9기 경기도 출범 첫해…재정위기 넘어 미래산업·민생... https://www.asiatime.co.kr/article/20261224500136
+   - 민선 9기 경기도, 도민 체감 성과 ‘뚜렷’ 재정위기 돌파·미래산업·민... https://hbnpress.com/news/view/1065587484173744
+   - 군포시, ‘민선 9기 제2차 당정협의회’ 개최…지역 현안 해결 방안 논... https://www.kyeonggi.com/article/20261224580169
 
 ## 신청 마감 임박
 - 내년 농식품 바우처 평균 25% 인상 (마감 2026-12-31) https://www.chukkyung.co.kr/news/articleView.html?idxno=84467
@@ -55,33 +55,33 @@
 - 나도 받을 수 있나…새해 소득 안 따지고 1인당 ‘30만원’ 주는 동네 (마감 2027-04-02) https://www.edaily.co.kr/News/Read?newsId=03673606645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 
 ## 최근 24시간 소식
-- 신세계아이앤씨 임직원 82%가 기부 동참…장애아동에 성탄절 선물 나눔 (mk.co.kr) https://www.mk.co.kr/article/12242296
-- [중국 뉴스 브리핑 ] 2026년 12월 24일 (kr.people.com.cn) http://kr.people.com.cn/n3/2026/1224/c203201-20532501.html
-- “박원순 10년은 암흑기” vs “오히려 공급 늘어”…오세훈·野 구청장... (mk.co.kr) https://www.mk.co.kr/article/12242295
-- 서울 아파트 주간 매매 가 3년8개월만에 최대 0.11% 하락 (seouleconews.com) http://www.seouleconews.com/news/articleView.html?idxno=95884
-- 서귀포시, 통합지원회의 올해 23차례 개최 마무리 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=430307
-- 파주시, 자율주행버스 '파주로' 개통 앞두고 '현문현답'으로 운행 점검 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2035224
-- 김포시민 10대 뉴스, 교통 현안에 관심 집중... 교통분야 5개 선정 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3792401
-- 영진약품, 닌테브로정 특발성폐섬유증 적응증 추가…내년 급여 목표 (dailypharm.com) https://www.dailypharm.com/user/news/346128?REFERER=NP
-- 언론중재위 "세종 이전 시 중립성 위축·분쟁 해결 비용 급증…전면 재... (news1.kr) https://www.news1.kr/life-culture/press/6398084
-- '정치자금법 위반' 배재정 전 의원에 벌금형…1억4천여만원 추징 (yna.co.kr) https://www.yna.co.kr/view/AKR20261224112000051?input=1195m
-- 조회수 100만 회 육박… 지금 대만 SNS 뒤집어 놓은 ‘한국 라면’ (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185647
-- 한국은행 부지에 아파트?…공공기관 이전적지 중 어디를 택지로? (mtn.co.kr) https://news.mtn.co.kr/article/2026122414565744054
-- 카카오뱅크, 'ICAIF 2026' 우수 논문 수상 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898013
-- TIGER 미국S&P500 0.95% 올라…거래대금 3809억원대 (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=247814
-- 세종시, '2026년 10대 성과' 시민 온라인 투표 진행... 28일까지 참여 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=521729
-- [위클리오늘] 하남시, 9호선 연장 2공구 수의계약 추진 환영…"조기 착... (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=806875
-- 2차 지방 이전 공공기관 12개 이전 확정으로 울산 기초지자체들 유치전... (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261224.99099008310
-- 김지훈 서울시의원 “연말에 날아든 종부세 폭탄… 서울시민의 연말은... (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/smc_movement/2026/12/24/20261224500181?wlog_tag3=naver
-- IBK기업은행, 서민에겐 금융 사다리, 스포츠 유망주에겐 디딤돌... 스포... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=326964
-- 정부, 12월 호우·우박 피해 복구에 133억 원 지원 (tjb.co.kr) https://www.tjb.co.kr/news05/bodo/view/id/107643
-- 서울 아파트 값 4주 연속 하락…3년 8개월 만에 최대 낙폭 (delighti.co.kr) https://www.delighti.co.kr/news/articleView.html?idxno=127375
-- SK인텔릭스, '사랑의 희망상자' 봉사활동 성료...지역 이웃에 온기 나눠 (consumernews.co.kr) https://www.consumernews.co.kr/news/articleView.html?idxno=771331
-- 미래대응기금이 다시 던진 숙제 '재정분권' (mt.co.kr) https://www.mt.co.kr/policy/2026/12/24/2026122413505429715
-- 이현재 하남시장, 9호선 연장 2공구 수의계약 착수 환영...강일~미사 우... (ajunews.com) https://www.ajunews.com/view/20261224145259336
-- 두 달 새 4조원 넘게 따냈다…IPARK현산의 무서운 뒷심 (fntimes.com) https://www.fntimes.com/html/view.php?ud=20261224144921108048b718333_18
-- 올트먼, 연방 정부에 AI 전담 감독 기관 신설 요구…사람 대비 지능 상한... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186160
-- [사회공헌 특집 (196)] "40년 어린이 그림잔치~AI 보훈 캠페인" 빙그레…... (economytalk.kr) https://www.economytalk.kr/news/articleView.html?idxno=426088
-- 제주교육청, 초등 3개교서 방학 돌봄 급식 시범 실시 (yna.co.kr) https://www.yna.co.kr/view/AKR20261224114300056?input=1195m
-- 12월 초 호우·우박 피해 복구에 133억 투입…한준호 "신속 회복 지원" (mt.co.kr) https://www.mt.co.kr/policy/2026/12/24/2026122415035320890
-- 몸값 '뚝' 떨어진 두나무·빗썸···비트코인 내다 파는 코인 기업 들 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026122411471734761
+- 속초시, 고유가 피해 지원금 집행 평가 전국 최고 등급 달성 (kado.net) https://www.kado.net/news/articleView.html?idxno=2093740
+- 강릉시, 고유가 피해 지원금 집행 우수 지자체 선정 (chmbc.co.kr) https://chmbc.co.kr/article/14202498
+- 보성군, '민생경제 평가 3관왕'... 특별교부세 3억 원 확보 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=521764
+- "경기도 취득세 4년 새 3조 원 감소… 주택공급 늘어도 재정 부담 커지... (intn.co.kr) https://www.intn.co.kr/news/articleView.html?idxno=3001249
+- 내년 대학 등록금 인상 한도 2.84%…5년 새 최저 (hangyo.com) https://www.hangyo.com/news/article.html?no=110547
+- [中 증시 마감] 美와 무역휴전 연장에 상승...상용화 진전에 로봇주 강... (ajunews.com) https://www.ajunews.com/view/20261224160548633
+- 코스피, 성탄절 앞두고 0.44% 소폭 상승 마감…코스닥은 하락 (mk.co.kr) https://www.mk.co.kr/article/12242371
+- 코스피, 기관 순매수에 5240선 상승 마감 (kfenews.co.kr) https://www.kfenews.co.kr/news/articleView.html?idxno=670704
+- 식품 산업 협회, '미래포럼' 개최…2027 고용노동 현안·대응전략 모색 (foodnews.co.kr) http://www.foodnews.co.kr/news/articleView.html?idxno=121574
+- "2,500원도 아깝다"…도시락 싸고 점심 거르는 직장인들 [글로벌 pick] (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612240147&t=NN
+- [마감시황] 코스피, 기관 1.5조원 순매수에 강보합…5240선 마감 (newspim.com) https://www.newspim.com/news/view/20261224000883
+- 국민연금 기금운용위원회 주재하는 정은경 장관 (yna.co.kr) https://www.yna.co.kr/view/PYH20261224143400013?input=1196m
+- [송년기획] 민선 9기 경기도 출범 첫해…재정위기 넘어 미래산업·민생... (asiatime.co.kr) https://www.asiatime.co.kr/article/20261224500136
+- 어선 유류비 부담 덜어낸다…김포시, 면세유 보조금 긴급 지원 (kmib.co.kr) https://www.kmib.co.kr/article/20261224501200
+- [학과탐방] 직관 넘어 AI·빅데이터로 시장 읽는다...한양사이버대 부동... (biz.chosun.com) https://biz.chosun.com/topics/topics_social/2026/12/24/2FWA4OWTCRCZDBCU5GMZNLUAFY/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- [로컬 이슈] 전주시, 핵심 출자자 날인 없이 사업 승인…사모펀드 이자... (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103838
+- 올해 영업 사실상 끝···금융지주, 4분기도 호실적 거둘까 (sisajournal-e.com) https://www.sisajournal-e.com/news/articleView.html?idxno=426013
+- 코스피 , 이틀 연속 오르며 5200선 사수…기관 1.5조원 '사자' (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=734094
+- 교보증권, 월 수익 원금지급형 ELB 출시…연 5.94% (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7200602
+- SK하이닉스, 순현금 99조원…AI 호황에 달라진 돈 쓰는 법 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=318555
+- [인사] 국민연금 공단 인사혁신실장 유원규 외 (kpenews.com) https://kpenews.com/View.aspx?No=4373749
+- 한전 매출 2조5000억원 줄어드나…전기요금 개편 에 전력주 긴장 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517800
+- 대구 동구 혁신도시 vs 달성군 산업·물 클러스터 총력전 (kukinews.com) https://www.kukinews.com/article/view/kuk202612240144?mtm_campaign=naver
+- [더벨][건설사 인사 풍향계] 토목 힘 싣는 현대건설, 설계·수행 통합조... (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612221449583600105360
+- 산타에게 받고 싶은 선물은 올림픽 金…유도 샛별 이현지, 허미미와 LA ... (donga.com) https://www.donga.com/news/Sports/article/all/20261224/135259560/1
+- “다시 돌아가도 사표 쓴다” 세 번 망한 前삼성맨의 ‘월 500’ 부업 (joongang.co.kr) https://www.joongang.co.kr/article/25490623
+- 비 급여 가격 통제 논란…병원장協, 의료 공급 변화 경고 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425092
+- '정치자금 위반' 배재정 전 의원 벌금 500만원…1억4885만원 추징 (news1.kr) https://www.news1.kr/local/busan-gyeongnam/6398116
+- 국민연금 기금운용위원회 참석한 김성주 이사장 (yna.co.kr) https://www.yna.co.kr/view/PYH20261224143100013?input=1196m
+- 광주~강진 31분 시대 개막···완도군, 고속도로 2단계 사업 속도 낸다 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=358638

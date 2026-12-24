@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-24T15:08:49.142543+09:00",
+ "updated": "2026-12-24T16:11:00.604814+09:00",
  "hot": [
   {
    "name": "렉스턴",
-   "count": 100,
+   "count": 99,
    "prev": 1,
    "rise": 126,
    "moto": false,
@@ -39,8 +39,8 @@
   },
   {
    "name": "GV90",
-   "count": 11,
-   "prev": 3,
+   "count": 10,
+   "prev": 4,
    "rise": 132,
    "moto": false,
    "why": []
@@ -62,16 +62,6 @@
    "rise": -2,
    "moto": false,
    "why": []
-  },
-  {
-   "name": "사이버트럭",
-   "count": 3,
-   "prev": 17,
-   "rise": 8,
-   "moto": false,
-   "why": [
-    "중고차 시세"
-   ]
   },
   {
    "name": "팰리세이드",
@@ -96,6 +86,14 @@
    "count": 2,
    "prev": 2,
    "rise": -3,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "쏘렌토",
+   "count": 2,
+   "prev": 4,
+   "rise": -6,
    "moto": false,
    "why": []
   }

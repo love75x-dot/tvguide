@@ -1,13 +1,13 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-26 06:10 (한국 시간)
+갱신: 2026-12-26 07:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 50건) · 많이 다룬 방향: 에 좋은, 부작용
 - **혈당** (질환·증상, 기사 27건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은, 부작용
 - **혈압** (질환·증상, 기사 18건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **염증** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 효능
+- **염증** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 효능
 - **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법, 부작용
+- **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
 - **감기** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은
-- **골다공증** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 9건)
 - **대장암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **우울증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법
@@ -18,6 +18,12 @@
 - **당뇨** (질환·증상, 기사 4건)
 
 ## 최근 24시간 건강 소식
+- [김연수의 식탁이야기(112)] 눈곱인 줄 알았는데, 눈꺼풀 염증 신호? (news2day.co.kr) https://www.news2day.co.kr/article/20261224500150
+- 매일 먹는 반찬만 바꿔도 치매 예방에 효과…햄·젓갈부터 줄여보세요 (segye.com) https://www.segye.com/newsView/20261208516902?OutUrl=naver
+- 마운자로에 도전장 던진 K비만약…관건은 ' 효능 입증' (dailian.co.kr) https://www.dailian.co.kr/news/view/1731742/?sc=Naver
+- 가임 기간 짧을수록 골다공증 위험 높아… 예방 ·관리 중요 [e건강~쏙] (etoday.co.kr) https://www.etoday.co.kr/news/view/2665052
+- 겨울철 실내에 널어둔 빨래, 건강 에 괜찮을까…핵심은 ‘이것’ (khan.co.kr) https://www.khan.co.kr/article/202612260700001
+- 비아트리스 후원 '심혈관 질환 헬스케어 생태계 포럼' 열려 (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045834
 - “대장암 진단 두 달 만에 사망”… 39세 여성, 의외의 증상 ‘요통’ ... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302639.html
 - “심뇌혈관 나이 65세”…92세 과학자가 따라한 ‘하버드 건강법’ (joongang.co.kr) https://www.joongang.co.kr/article/25490930
 - 자살은 사회적 재난이라더니…치료저항성 우울증 지원은 사각지대 (news1.kr) https://www.news1.kr/bio/welfare-medical/6396745
@@ -42,9 +48,3 @@
 - 겨울 추위에도 발 둔감해지거나 상처 잘 낫지 않는 '당뇨발' (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60585
 - 음식점 넘어 정비소까지 덮친 '별점 협박', 수수료엔 '무료봉사' 벼랑 끝... (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=247123
 - 독감 주사 두 번이나 맞은 아이유, 다음 달 또 맞는다는데…걱정 쏠리는... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186436
-- [CEO 건강 학 <423>] 세상이 빙글빙글 돈다면…귓속 작은 돌 ‘이석’부터... (economychosun.com) https://economychosun.com/site/data/html_dir/2026/12/18/2026121800028.html
-- [Interview] 김법민 범부처의료기기 연구 개발사업단 단장 | “국가 의료기... (economychosun.com) https://economychosun.com/site/data/html_dir/2026/12/18/2026121800021.html
-- 무거운 이불 덮으면 잠 잘 온다는데… 수면다원검사해 보니 ‘반전’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402681.html
-- [메디컬 인사이트 168회] 고령 환자를 위한 척추 질환 치료의 모든 것 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612252040014645
-- 밥에 ‘이것’ 한 가닥이면 “콜레스테롤·혈당 낮아져”…‘1g에 2만50... (sedaily.com) https://www.sedaily.com/article/20131107?ref=naver
-- "혹시 나쁜 일이 생기면 어쩌지?"… 불안 키우는 습관 5가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71630

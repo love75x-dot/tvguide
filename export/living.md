@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-26 06:10 (한국 시간)
+갱신: 2026-12-26 07:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 99건) · 많이 다룬 방향: 절약
-- **전기요금** (생활비·절약, 기사 66건) · 많이 다룬 방향: 절약, 주의
-- **난방** (계절 살림, 기사 54건) · 많이 다룬 방향: 주의, 절약
+- **김장** (계절 살림, 기사 98건) · 많이 다룬 방향: 절약
+- **전기요금** (생활비·절약, 기사 63건) · 많이 다룬 방향: 절약, 주의
+- **난방** (계절 살림, 기사 53건) · 많이 다룬 방향: 주의, 절약
 - **동파** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의, 방법, 추천
 - **관리비** (생활비·절약, 기사 9건)
 - **트리** (인테리어·가구, 기사 7건)
@@ -34,6 +34,9 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- 물티슈를 ‘거꾸로’ 뒤집어 보세요… 이 쉬운 걸 여태 몰랐습니다 [위... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186225
+- 겨울철 실내에 널어둔 빨래, 건강에 괜찮을까…핵심은 ‘이것’ (khan.co.kr) https://www.khan.co.kr/article/202612260700001
+- [시선집중] 포스코아산TST "반덤핑 더 강화하라"…수요업계는 "관세 철폐... (the-today.com) https://www.the-today.com/news/articleView.html?idxno=95742
 - ‘체감 -20도’ 올겨울 최강 한파…수도· 세탁 기 동파 해결 방법 은? (ekn.kr) https://www.ekn.kr/web/view.php?key=20261225020378196
 - 아파트 1000가구 이상 대단지, 소규모보다 공용 관리비 15.4% 낮아 (etoday.co.kr) https://www.etoday.co.kr/news/view/2664984
 - “바지 지퍼는 잠그고 셔츠 단추는 풀까”… 세탁 전 여밈 차이 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=430445
@@ -51,6 +54,3 @@
 - 김가연, 김장 레시피 공개했다 피로→♥임요환 조롱에 "내가 고소했냐" (osen.co.kr) http://www.osen.co.kr/article/G1112928001
 - [위키 꿀팁 ] 충전 단자 먼지는 '솔'로 쓸어 보세요…수리점 가기 전 해볼... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186437
 - 이동 세탁 차 빨랫감 섞임 막으려면 가방에 번호 표식 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=430194
-- [생활경제] '몰라서 못 받는 지원금'…12월 31일 전에 확인하세요 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=328663
-- 동서발전, ‘울산 도심형 분산에너지 특화지역’ 조성 박차 (busan.com) https://www.busan.com/view/busan/view.php?code=2026122519255086052
-- [위키 꿀팁 ] '택배 비닐' 잘라 서랍에 깔아 보세요…물기 닦기가 한결 쉬... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186425

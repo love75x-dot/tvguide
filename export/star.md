@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-26 06:10 (한국 시간)
+갱신: 2026-12-26 07:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 조권, '양성애자' 구용규와 크리스마스도 함께 "너는 소중해" (기사 1건) https://news.nate.com/view/20261225n13650
 - '눈 밑 지방재배치' 이영지 맞아? 살까지 쏙…배꼽티 소화한 아이돌 미... (기사 1건) https://news.nate.com/view/20261225n13719
@@ -18,14 +18,28 @@
 - [포토] 소연(i-dle), 파격적인 자태 (기사 1건) https://news.nate.com/view/20261225n08002
 - [TD포토] 있지 채령 '미친 각선미' (기사 1건) https://news.nate.com/view/20261225n08225
 - 굳은 표정의 안유진…생방송 중 레이저 테러 당해[MD이슈] (기사 1건) https://news.nate.com/view/20261225n02577
-- '재산 1조설' 리사, 한국·미국·태국 집 3채…"75억 성북동 집, 이모님이 ... (기사 4건) https://news.nate.com/view/20261225n13937
+- '재산 1조설' 리사, 한국·미국·태국 집 3채…"75억 성북동 집, 이모님이 ... (기사 5건) https://news.nate.com/view/20261225n13937
 - 베복 이희진 맞아? 투턱 잡힌 후덕 근황…간미연 "50㎏ 넘지 마" 잡도리 (... (기사 1건) https://news.nate.com/view/20261225n04792
 - [포토] A2O LITE 아이찡, 리틀보아 이모지 (기사 1건) https://news.nate.com/view/20261225n07161
 
 ## 최근 연예 기사
+- '비서진' 블랙핑크 리사 발 마사지-이서진+김광규 특급 서비스 (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTE5JQjM0eVJmVi14VDNGWVdERlRqZTVjYW5wOG9LVGxmM1dSTjZhOV9SUFBvNnVEYUREcTVQZUpkZjI2WTk5NXlVby1oQVdiRGlOLVJJWVZvdFAwTlhQSGN1bU9rMllONXgwcFc2WkF3?oc=5
+- '51세' 김준호, 아빠되기 한 달전, 마지막 생일상..만삭 ♥김지민의 남편 사랑 [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1feE5OSGxBZnIwZEwtQmNyRjY4LV85aG1DZk81UFBzeTdqcEVEZjdZNzVMRkxyd1UxMnhlZ0RRUFhZTGpMT3hhUjFNWEVDallFem5QZVU1SUlQNzdva1ZXZGRWZ1cwaTQ2Z2p1SlR3NUMtT2M?oc=5
+- '크로스2' 김국희, 성탄절 '천천히 강렬하게'까지 강렬한 임팩트 (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTE45Ql9aYnk3NFNqVHR0UkxyMktScnBaMG5oNThRdGlhRUlfdHVrQ1dJTHFzREd3dmJYVmt0bUYtLVdDaXgxZjBmR0JpS2VPNkUxVlpNdk43aFE0cHVZdS1tS3pEMDI4aVh1VUh1bDBB?oc=5
+- 조권, 구용규와 크리스마스 동행…변함없는 친분 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvQlF0YzZiOHZpeEVFUFpXa3ZzbFlXY3FRUmtRS28zN3EtQkhVbFpuclB0T1RxbF9MNGdPRVBUSUl3UklZLUpwWmF6aDlicVFHaUZ6RzRIUEZnN3h2blZjR9IBeEFVX3lxTFBxRnFBRE9xVjdXdkF0NXJQN2M1QVlrQTZ3dzBxa2JZMDhfVlFRc29ObUQ1MVQ4TTA4MldiV2dBZ3Rtbmw2X0FNOExvUjhadDk0SGd3akR5eVlPTHdhSzRub2ZXV2llUHRMblM1RlFscFpUMmVnbldpRA?oc=5
+- 이경원·박상하, BL 드라마 ‘박한후의 매니저’ 첫 리딩 포착 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFBTY2NVaXFzNjZIVm1sckItZVZ3QTNOQXczYVplSXpWTS1FMklYcGpVRUNpc2ZTb1ZZWFgtRWJ5eExKZ0dZUGJ5bkFXblFlLUZaelpOSVp6YW9MMEdFY0Y5UDVuMW1RR2wxaVpPM3BmazZrZw?oc=5
+- '너의 그라운드' 한효주, 김신록 뒤통수 임무-선수 빼 내기 (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTE5uNldzZjhhdTR1ejBHZ1dXUmxiZVMzUG02aVlVNHBmVC1BTlNMVFB3VXFZVUFSNTZMdmExOHY3RGJ0MUhpckMtWlJFLTZIWTZVdXZiTUQ3ZzBDcGZXWmFuMElzYXhrdHRxZ3lqU1hn?oc=5
+- 관록의 김종민·전현무vs패기의 박서진..KBS 연예대상, 오늘(26일) 진검승부 [Oh!쎈 이슈] (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FcWtGU1JUMlAyRER0U2x1YzRjQ0poeFdWNmtsQllQdWNoV2FrZ0hpN2VSenhQOFFaTE8zTElPZXB4RG9vTkNfdWRaSEJOanNPandDUg?oc=5
+- 이수근, 나영석 예능에 맺힌 게 많네 “꼴보기 싫고 열받을 때 있어”(담합대회) (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE4tZzNVcW55Slhkc2szOVlfSXBBSVo4UndqQVJ2dm5WMHV1d1dyNDJuMmk5d2EzMDBYT2RNMnYzWktkbzFELURBbEx1bFQtU3VOdW1fZzVvYkp0SlYzU3pjN3pta1VHN0NxZXNvMEZINVg3Q0Y3cGFiLXRJbw?oc=5
+- '굿파트너2' '100일의 거짓말' 싹 제쳤다…한국인이 좋아하는 방송 1위 차지한 '한국 드라마' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE82OTJxaFk2V0dCSGFKMXlJYlB2RnB2Mk1GZDMtTjRqajA2YWs2S08yTGVpbHZaNW5wemtBU1ZWOVdtWTRReUItYThCR0xLc2oydzhwWDV3?oc=5
+- '핑계고 시상식' 대박 났는데..지상파 3사도 웃을까 [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxOWWdtbkdxQzBRcWV0UzY5QXBOVnFxcnZLWk96QkdKVVkzUm04cW5lWDh3VV9sLWNJeG96eldZcFl6WXZGMEVlU0JoSGhBZGItYzc5MndvNGFKSVhYNTROczlta0ZHYkcwSFJZNFZrN2RicDAzQ2VSalktT2gzazNhaw?oc=5
 - 이게 디즈니+에?…시청률 38.8% 찍은 톱배우, 11년 만 KBS 복귀작 '한국 드라마' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QNjhiSnRFVVRVaDl6bTJYRXlfMU03c3RNbmQ1clJnVWVQYzQxNXRqTDNjNUR3b0ZoR3ltUFF4N2hveHZoT0F1TUFiOWpScUM4eTZsMWJn?oc=5
+- 굿파트너2 : 장나라, 어렵게 증거 모아 이혼 사건 의뢰하는 김혜윤에게 단호한 거절 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOV9qUGswTnpLZ3FjaGlhWURad09PaXBWMURpYU5aRzlMVGNHLTRsWFMwYmRpTzBpWHhyOHdRZGlkVG1JZXRRaWFSZWZkeWNCRjVfb1RzWHMwdnNKMGxENm9yaE53OGxfN3R4TDVOZ1A4aXFQc3Z1TnpxTXhYZGp6aU1JTFQzVWgw?oc=5
+- ‘나는 솔로’ 32기 광수·옥순, 5개월 만에 재혼…반려동물과 홈웨딩 화보 (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTE9lbjAtOW1JaTV6TlNVbTFKd3MxVVBZNFluVXJERVphaGFDcVQzYUloM3ByR1BjZXBlbmJjaGJtVG9ncDBPQ2JFTzlTZGRaWG5zRWNCdUFEMWMtLWU5eThTdDVpTDMwYVNfRUhz?oc=5
 - JTBC 일 내겠네...시청률 28.4% 배우 귀환, 첫방 전부터 난리 난 '한국 드라마' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uMTVUc0RiallfZnNranNqTEJhME9XNERORzByY05IZEdWSlhkcEljMXl4ZWd3MzF6WFp5T2I4N0d2amE4QUhGTG9iN0lWNWJaN0NQMmdB?oc=5
+- [잇슈 연예 브리핑] 허경환, 결혼·임신 깜짝 발표… 에일리 1년 8개월 만에 파경 (OBS경인TV) https://news.google.com/rss/articles/CBMibkFVX3lxTE5LLVMtcWNPVU1DY1RCWHcwYU5WdHZEMDdUTlR0QlVhNGNxYlVMSVZqRHU1STFqX3dOV0hxM3FyUnJLQU4wM3gtc3Z3Y19FOWY3bnlEdElHX0J4VVhwVnRuM1RKbHpUN1hXT2wteFRR?oc=5
 - "세계관만 지켜달라"...'헤일로' 첫 영화, '워크래프트'는 드라마로 (게임와이) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KLXdlNjJKV1M1bUpfVDZPWjVjTjQ4UUFJd0dqUG81TFF3M3RxS3lLT2ZCdWRmSXFCR18xLW5Rc3VYb1p3amVJWEhlWVZzcXZMcXFsRDNLV0Y2MFdzWTM0c0RuWFNOYkU?oc=5
+- [AI연예가] 에일리 이혼부터 아이유 인스타그램 댓글창 폐쇄까지 (뉴스핌) https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Ha1dURVJFazA2MUNLR0h6dzRvbDZJVmRUWGNaNEY5V0JLSk5ocEZpNm5GajNQcEd5bks2SGVObGcxUlIzM2JObUVtVG1YMXI2dm1tNmk5TGpTVVlk?oc=5
 - 이게 드디어 방영된다니… 2027년 공개되는 범죄 스릴러 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBacUlITDRJVEp5czR4Qld0LW1aU1RoMURtWGVuVGIxakhpdWh4bUJHZ2xhbk90ZDJTd0UwTmdWcmJ3Q3hZZFcwN240b0hERGdyUG95bHZB?oc=5
 - 유민상 양상국 분노샷…‘절친 열애하자 질투났나?’ (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPZy1TOXJJb1oxVGRaaVV3NkhsZ2xfN2pJb1BRTkV5RG9LYlZZQzRENU0xYnJCMVpKZXoyN01oYi1IeEVOZ2lYaXpxYzVUelVJOTFfaQ?oc=5
 - “겁이 없는 건가 오만한 건가?” 권해효, 부사장 제안 거절한 장나라에 김혜윤 걸고 협박♨ (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMiiAFBVV95cUxONzdBOFBDUFpVMlY4Zk8xRnJycFAzQXJhbjVjX0U5MC0ybGl5NGQ3dWg4WWZIWkRtRVloSDZ4ZVc2RE0tdGsyZUEzUXdzN2laRWd1ekxhSGNka2x6RUJVeUl6ckpmbXFzWGdtR3FPUEFJY3BoZ2p1d0Exa3k0aFpJMXlUM2dEb0VS?oc=5
@@ -34,22 +48,8 @@
 - [연예계 픽] 송혜교·공유의 800억 대작, 마침내 끝났다…세계 2위 ‘천천히 강렬하게’가 남긴 것 (데일리25) https://news.google.com/rss/articles/CBMibkFVX3lxTFBucThKV1VWS0gweUdVVUNmUE0wUFFtOGQ5emFlYm1fTC1XQU1WTjk4ZmtBVmY3dlRhWTlDai12bi14UEp5eVAzVmtuc2ozdGlIMmJMTnRyell5TDVDdmFMS2NHNUljNVpXcElDRzVB?oc=5
 - [움짤] 올데프 애니 vs 영서, 애교 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE1RSTZEMkVONzRLcm8wb2dZSFZKTFd3X1hYR0U4ekFldWdsSFotZFZMV2tEQUhfZy1najU0Y25CRWlpTVdwYk56TGRTNE1MUnNCWFA4eEtyTWhEWlplSGhBLVdHaFZyUTBEWmg4S2VScUpuSmds?oc=5
 - 한국어 원음과 영어 더빙으로 만나는 AI 창작 골프 드라마 (유스연합) https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UYnM3SmY1TWx6WDRBWEZDVU5JZ1BSdzBQb1ozdTJhVGpCeXg0MUxob2ZnSWgzN1dhSXZaVEc5bFRIbTZfN2Qtdzd5Nzh4NHlIZUZZ?oc=5
+- [움짤] 코르티스, 우정과 대폭소 사이의 케미 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBEZ1BWVXA0cTM0Y1dEX2NlOXJvVHRucEl2RTM4TkItcTlHcGtzRF9SOE04MFZQVjJ1elFzYUFQYVJjNHNZTFRhSWR2ZTBHWGhDMFplenJFOWdTMXVFRGNORUt6bEVKLVdUalFob2FiODhaalNz?oc=5
 - 굿파트너2 : [12회 예고] “합의금 제안하시죠” 장나라, 본격적으로 시작한 김혜윤 부모님 이혼 사건 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNkgxS1NNTTVJRDI0OEtNZEp2VTdncDhXSUFlNlg4TDRfa0hQaFNJQnhOUXRBOUV2NUExcm1scURUa0UtT0tnSTFzM3F2WU9NeTZxSFhzQ2c2ODBCTjd2RUhvekZUdy1hWWp0NjF1cGt1eXJBNW43b3FhV3ZLbVk4NmxFd19jSGtu?oc=5
 - [포토] 지수, 성탄절 라우럴 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBQnIxbnVEaU5HM3haX0tKVFJJWjlVakw5LV9TNzVXTnA2M0Rqa1o0YWExS0JBa0E0MEZ1MVcyMHpvRy0zLWZhNGxITTdfQ1BPZDBqcE5yeUVTRC1sc0FTVw?oc=5
 - 도끼♥이하이, 크리스마스 신곡 깜짝 공개… 뮤비 속 손잡고 달달 입맞춤 (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YdkpYSW1lSEl0eURNamNvcWxIcTVPdW56bkMtd2lCd3JJb2Z2QW94MURxMk1UbHE3R2dHYzJvUjBKYlkxbUxZVDQ0R0pKSEUxV2trR2FNRFM1dUpiemRxdjNxMA?oc=5
 - 나이는 숫자일 뿐…중년 골퍼의 두 번째 전성기를 그린 드라마 (유스연합) https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wT3huUExOek1TNnJidXh2WHc3aWxoVkJ6ZUtXSlhveTdyVTBWRXFseTNsV0hhSllBcE1DaGpSVU1ZcFZuMEY0cTE0b29DX2prRE04?oc=5
-- '태국 차은우♥' 블핑 리사, 결혼·출산 계획 선언 "하고 싶을 때 할 것"[비서진][★밤TView] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxOMlQzbDZZVVR6T2ZQSXdwd0pQN2ljQWZnUGk1dm9ycTlycFptZVlHMFRSczVtbEc0T0Y4Vm5KSjVhcXNaR3JPakt4TG9TT3RvWmJIcDNzNmNkTFo0d2QtSGZfZkN2OVNubTBHUnJQMlZiQXBSeDZNX0NwU19Sa3BvMA?oc=5
-- [포토] 샤이니 is Back, 리빙 레전드의 귀환 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqNkQwVnJqVHBuMENjcTNCU1FKdDlMem9VamRjNFBfMDRfNTdRX1dScmZnYkFucm1Ndldsc3diMlVaeWlLdU8xLU5fdzBBN1pnQUZVVzVZdE5HV0Rib1FsdQ?oc=5
-- 블랙핑크 리사, 알고 보니 韓 드라마 마니아 "'100일의 거짓말' 애청" [비서진][별별TV] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxON2R4MmtWMnZwWHF4SE1jcFRyclpCWTNZTXJJdkZGMXNfQmxNcGVkc3JJOFY1Z0xtOVIxVm9vRVRMSXc3blIzd013dDF1TDhNcGo5OGxULTRDMGl6QjJubnAyMHNlNGtNbkdUMFQ4Z21aVWJUWUVEUDJQZjF6YnRZZg?oc=5
-- 구성환X이선민, 김신영 위한 깜짝 생일파티...어색함 가득 [나혼산] (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE02dWJ4UFZWZWlicXhENVBaR1VONzZNSEFpS0dDX3NnZEN2cms0bG0tWS1BcDQ4S1VHU25Cd0prTHl0dUtEeXdZZmprcTB2MWdCYXZXbGdPWVFOZlBTUGx2WDdKRWlXUQ?oc=5
-- [포토] 스트레이키즈, 대폭소 케미 현장 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFAxc0NZa1gtYXVoQmlqbi13MXMyVmI4ZDRraDRiYlk4QXd0ajZzTm5iTWJkaUVmR0M0OFBVUjMwLVdNejJHVU1sNngwd1FObHRGMFNPeG01eWNIM09ZRmdjYlFaX21mR1BMU0pnU2piZEpXY19l?oc=5
-- ‘나혼산’ 이선민 모발이식→구성환 두피 타투 고백 “자신감 생겨” (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oYUxoMFRvTjhodWplcFRjSTNQeTdQZW5LQXBLY1AySzkyY2pWOVNFclpFZXlCNm9GSk9IYkRUa3gyR3pxQjY0MU0xdnhrTHY0MlE0WHZBQUdqQzNvTGNkQg?oc=5
-- “어떻게 이렇게까지 하세요?” 김혜윤, 본인 소장 접수 막아둔 장나라에게 한마디↗ (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTE5URHlBd09JR0JDbTZFU0dXTl9sQjM1U3BXalZqdV9FM3lXajZESHRKN1ZFVGxSMWVfT1pHNW1FX0JYblQ5TU03X2RwQ21PcDFRdC1BQkdjTEdhOVUtalpIa0lOYnJQbkpLNkpYUzRGUzFnOXNURHRZ?oc=5
-- 굿파트너2 : [충격 엔딩] 장나라, 김혜윤 도와주기 위해 숨겨왔던 사실 고백! (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTE9Bci1WYklqSGdFQmIwUUNmNGZnR3ZJbWFhZlcyeTZDM29HcVJtYThVdnpOdWpuMmFNRkVJSnlLbkVNSWVENFNsVEtUUVBmbklreGczSk91a2dHRFFtRjNQOEJ1bjFBTXFicTk2YW1OVjMwVGJQYjFj?oc=5
-- 블랙핑크 리사, K-드라마 마니아였네…"요즘 '100일의 거짓말' 보는 중" (비서진) (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HYnpicDlEVU50UGJnbkQ1QzhaWU1adU1NX2NTbjlIa1BVRU94NnlMTHItOEJJOHFNcmZ4XzZ3V1FxNmJzVjNwWnNfVW5DUUtRcUxIbg?oc=5
-- 김신영, 할머니 레시피로 봄동전&수정과 준비...빗소리에 맛도 두 배 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE43SmpvNlFoY2NhQ0FuUlJ1aThHeVE2amY5WERZdjkzYVVHQzBmR3JnNEdIX1cxX1lmTDd6QjVnWWtmc3FMSGs3RTl0NHJIQ0xVblNmb2lyVDZWVlkzaVJtWlAxTzBxUQ?oc=5
-- ‘굿파트너2’ 장나라, 父 상대로 상간남 소송? “권해효가 내 친부” (서플 뉴스) https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EUG85cXVKYjg5VFkxd3RqVUFKWUp2ckJQUGktcFRmNEdIVTBzclRIdldyNDRSSy1uZXd5WDNiX05YUV8zSHYwTE5SZFg1dTJRNjY1eTNZU2xNVTNq?oc=5
-- 파울 신, AI 기술 활용한 글로벌 K-드라마 제작 사업에 도전 (한국AI부동산신문) https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zX3l4Wm1Da1JjdFZmaHFEcFg5RG1NcG5hTlN2NWNMM3RCelBKc0xlZXV5a2NSbEZGT1NvakdMUExjR1daSzlzWUlPbFU?oc=5
-- 블랙핑크 리사, '대장금'→'100일의 거짓말'까지…韓드라마 섭렵 (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTE03V2JnVTVkT3NYT0VrcmdFM1h3UEk0SzJKc2h3b1JzT2JubG1qSnFXYXJoWmVaQlRPMHBsOXN6VnJheDJ5VWw5YUs5RG5nVTA2SnhZWU5VRUNuSnZtc2VFTw?oc=5
-- [포토] 있지 유나, 사랑 가득 성탄선물 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE40RHRBR3JxaENhUmpNc09UNjI1cmJqQlpvZkw0MEM4TThseHJvNW9jNzZNREJIRzFHYU9FQ2MteGZMYnNkdGRPdmFVTmZHa2tVb0E1cTRfR21TdHhsanJYYWdNUG9UV180SE9uLXZVWFp4Mlhz?oc=5
-- 이서진, 블랙핑크 리사 등장에 자리서 벌떡 “어우 예쁘다” 보조개 미소 (비서진) (뉴스엔) https://news.google.com/rss/articles/CBMia0FVX3lxTE0tQXg1VlluczRiX196X3dzS3FzMkF3UE1KTTBCZVpvQkV3R2VWRWxUV3YwcWE3ckdROFd1YUJHdEVLd056Q3BzVFplSkd3MzhqbWtKX3E1VEh6RzRfM3R5TGc4ck9NaE9oRm9R?oc=5

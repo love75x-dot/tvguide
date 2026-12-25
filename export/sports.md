@@ -1,17 +1,17 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-26 06:10 (한국 시간)
+갱신: 2026-12-26 07:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 64건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **이강인** (축구, 기사 33건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **K리그** (축구, 기사 32건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과, 부상
+- **손흥민** (축구, 기사 67건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **이강인** (축구, 기사 36건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
+- **K리그** (축구, 기사 34건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과, 부상
 - **오현규** (축구, 기사 29건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
 - **김민재** (축구, 기사 27건) · 많이 다룬 방향: 대표팀, 부상, 이적·계약
 - **KBO** (야구, 기사 23건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **KBL** (농구, 기사 19건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
 - **이정현** (농구, 기사 19건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **김연경** (배구, 기사 17건) · 많이 다룬 방향: 대표팀, 이적·계약
-- **안세영** (기타 종목, 기사 10건) · 많이 다룬 방향: 대표팀
-- **구자욱** (야구, 기사 9건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **안세영** (기타 종목, 기사 11건) · 많이 다룬 방향: 대표팀
+- **구자욱** (야구, 기사 10건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **류현진** (야구, 기사 9건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **김도영** (야구, 기사 8건) · 많이 다룬 방향: 대표팀, 이적·계약
 - **V리그** (배구, 기사 7건) · 많이 다룬 방향: 경기 결과
@@ -34,16 +34,36 @@
    - 이강인 충격의 크리스마스 성적표! 혹독한 악평 "경기 중 사라지는 시간... https://www.sportschosun.com/football/2026-12-25/202612260100148470011166
    - 서현숙, 산타 걸 변신해 잠실을 물들이다…크리스마스 응원 현장 https://www.jnilbo.com/news/articleView.html?idxno=90000098307
    - 트와이스 채영, 손그림 트리로 전한 따뜻한 크리스마스 인사 https://www.topstarnews.net/news/articleView.html?idxno=16309459
-5. **토트넘** (언론사 18곳)
+5. **토트넘** (언론사 19곳)
+   - ‘SON·케인 이어 또?’ 토트넘 오피셜 ‘공식발표’ 히샬리송 이적→‘... https://sports.khan.co.kr/article/202612260707013?pt=nv
    - 1030억원 주고 데려왔는데...토트넘 최악의 먹튀 처참한 결말! 히샬리송... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102819
    - ' 손흥민 과 우승하던 때 잊지 못하네'...히샬리송 토트넘 방출 오피셜! 트... https://www.interfootball.co.kr/news/articleView.html?idxno=701476
-   - '경악' 케인 32골→ 손흥민 17골→존슨 18골→히샬리송 12골…토트넘, 최... https://www.spotvnews.co.kr/news/articleView.html?idxno=1026891
 6. **손흥민** (언론사 18곳)
-   - '10경기 9골→31경기 7골' 우리가 알던 손흥민 이 아니다...2026년 확 달라... http://www.osen.co.kr/article/G1112927770
-   - ' 손흥민 과 우승하던 때 잊지 못하네'...히샬리송 토트넘 방출 오피셜! 트... https://www.interfootball.co.kr/news/articleView.html?idxno=701476
-   - '경악' 케인 32골→ 손흥민 17골→존슨 18골→히샬리송 12골…토트넘, 최... https://www.spotvnews.co.kr/news/articleView.html?idxno=1026891
+   - “ 손흥민 , 너 경기 뛰기 싫어?” 韓 축구 캡틴 SON에게 독설 뱉었던 무리... https://sports.khan.co.kr/article/202612260707003?pt=nv
+   - 손흥민과 달라도 너무 다른 처지…'인니 국가대표' LAFC 20세 유망주 계... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102822
+   - 손흥민 제치고 韓 최고 선수 등극했는데…이강인 향한 냉정한 평가 "90분... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102821
 
 ## 최근 24시간 스포츠 소식
+- “적응하면 테임즈급 활약 기대” SSG가 구자욱에 308억 베팅한 이유, ‘... (osen.co.kr) http://www.osen.co.kr/article/G1112928088
+- "LEE는 기복 심하고 존재감을 드러내다가도 사라져"… 이강인 향한 西 유... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315211
+- “ 손흥민 , 너 경기 뛰기 싫어?” 韓 축구 캡틴 SON에게 독설 뱉었던 무리... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612260707003?pt=nv
+- ‘SON·케인 이어 또?’ 토트넘 오피셜 ‘공식발표’ 히샬리송 이적→‘... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612260707013?pt=nv
+- ‘이것이 상식 매직’ 삼성, 이상민 이후 10시즌 만에 올스타 감독 배출 () https://m.sports.naver.com/basketball/article/065/0000306843
+- '모레노 선물?' 메시 없는 아르헨티나에 107억 원? 일본은 평가전 추진,... (osen.co.kr) http://www.osen.co.kr/article/G1112927898
+- '예비 FA' 정한용의 담담한 각오 "내 모습 제대로 보여줘야 팀에서도 잡... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6627287?utm_source=naver&utm_medium=article&utm_campaign=20261226070035
+- 김기동부터 벤투까지…2027 K리그, 사령탑 지략 대결 예고 (news1.kr) https://www.news1.kr/sports/soccer/6398725
+- "당당하게 실수해라" 박동원 가르침 새긴 LG 이주헌…"공백 메우고파" (newsis.com) https://www.newsis.com/view/NISX20261225_0003923909
+- 야구 팬 사로잡은 '기프트'…고교 야구 라 더 특별한 성장 서사 [N초점] (news1.kr) https://www.news1.kr/entertain/broadcast-tv/6398119
+- [이번주뭘살까] 올해 마지막 주말…연말 홈파티·팝업스토어 풍성 (yna.co.kr) https://www.yna.co.kr/view/AKR20261224127800030?input=1195m
+- 이강인 에게 대격변 닥칠 수도 있다...'825경기 485승' 아틀레티코 역사상... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102823
+- 401억 계약하고 아웃카운트 고작 7개→시즌 아웃…그런데 美는 여전히 ... (osen.co.kr) http://www.osen.co.kr/article/G1112928075
+- '와 엄마의 힘' 35세 쿠바특급 아무도 못 말린다…괴력 비결은 딸 생일... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122519074064434
+- '5억→FA 무산' 연봉 칼바람은 기정사실…3군 전전했던 롯데 유일 잠수... (osen.co.kr) http://www.osen.co.kr/article/G1112928087
+- 손흥민과 달라도 너무 다른 처지…'인니 국가대표' LAFC 20세 유망주 계... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102822
+- K리그에 부는 ‘外人 사령탑’ 바람…왜 외국인 감독 을 선택할까[이종호... (sedaily.com) https://www.sedaily.com/article/20130878?ref=naver
+- 2026 스포츠 결산…최가온·김길리·안세영·이현중, 한국 스포츠를 빛낸... (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945777
+- 손흥민 제치고 韓 최고 선수 등극했는데…이강인 향한 냉정한 평가 "90분... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102821
+- ◇오늘의 경기(26일) (yna.co.kr) https://www.yna.co.kr/view/AKR20261225020600007?input=1195m
 - 천대엽부터 한덕수까지…헌재, 국회의 '무더기 증인' 신청 받아들일까 (news1.kr) https://www.news1.kr/society/court-prosecution/6396534
 - 김도영이 97이종범·14강정호·20 김하성 을 바라본다? 그러면 이것은 사실... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122606035389518
 - [오피셜] 충북청주, K4 리그 득점왕 출신 수비수 이창훈과 재계약..."승리... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701486
@@ -54,23 +74,3 @@
 - “잃을 게 없다는 생각으로”…자신감 되찾은 현대건설 조던·정지윤 [쿠... (kukinews.com) https://www.kukinews.com/article/view/kuk202612240043?mtm_campaign=naver
 - 양의지·정수빈 자동보호에 최지강 입대까지…박동원 놓친 LG는 '흙 속의... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6627316?utm_source=naver&utm_medium=article&utm_campaign=20261226060035
 - '탈세 논란' 차은우·'성폭행' 남경주, 구설 오른 스타들...2026 달군 이슈 (mt.co.kr) https://www.mt.co.kr/society/2026/12/26/2026122307132495758
-- '10경기 9골→31경기 7골' 우리가 알던 손흥민 이 아니다...2026년 확 달라... (osen.co.kr) http://www.osen.co.kr/article/G1112927770
-- '연봉 10억 잭폿' 곽빈, MVP보다 더 올랐다…라이벌 안우진도 추월 (news1.kr) https://www.news1.kr/sports/baseball/6398454
-- "네가 졌다고 생각하지 않아" KBL 최고와 맞대결→데뷔 첫 패배 후 쏟아... (rookie.co.kr) http://www.rookie.co.kr/news/articleView.html?idxno=133197
-- 창원 입성한 LG 올루조비, 첫 경기 어땠나[스한 이슈人] (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945962
-- '1년 10억' 한화와 '전격 계약' 진짜 이유 → KBO 최강 외야진 탄생하나 (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/26/2026122514592968044
-- [오피셜] 포항, '성골 유스' 황서웅과 재계약 완료..."인생의 절반을 포... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701483
-- 두산이 MVP 김도영보다 곽빈에게 2억 더 준 세 가지 진짜 이유 (maniareport.com) https://www.maniareport.com/view.php?ud=20261226054324375491b55a0d56_19
-- 노시환 308억→김주원 310억…폭발하는 다년계약, '63HR' 국대 포수 얼마... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122315110228817
-- 1030억원 주고 데려왔는데...토트넘 최악의 먹튀 처참한 결말! 히샬리송... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102819
-- ' 손흥민 과 우승하던 때 잊지 못하네'...히샬리송 토트넘 방출 오피셜! 트... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701476
-- '압도적 1위→방출' KIA 냉정했다, 1607억 강타자 공백 채울까…"파워는... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-26/202612260100148610011174
-- '23세 이재현 넌 뭐하니?’…24세 김주원은 310억 잭팟 터뜨렸는데 (maniareport.com) https://www.maniareport.com/view.php?ud=20261226050742212591b55a0d56_19
-- 22년 묵은 대기록 깨졌다! ' KBL 8년차' 워니, 통산 최다 11호 트리플더블... (osen.co.kr) http://www.osen.co.kr/article/G1112928076
-- "충분한 기회 살리지 못했다"…12억 외인 향한 美 냉정한 평가, 이 선수... (xportsnews.com) https://www.xportsnews.com/article/2232249
-- 독일 매체 충격 분석! 김민재 가 '독일 국대' 밀어냈다..."타는 이제 뮌헨... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102817
-- FA 4년이나 단축! 한국·일본 가서 성공하면 이런 메리트가 있다니…ML ... (osen.co.kr) http://www.osen.co.kr/article/G1112928035
-- '경악' 케인 32골→ 손흥민 17골→존슨 18골→히샬리송 12골…토트넘, 최... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026891
-- '에르난데스 데뷔전 더블-더블 폭발' 정관장, KT 꺾고 3연패 탈출…다시... (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41898
-- "아름답다, 훌륭한 선수" 이탈리아서 사랑받는 25세 日 여자배구 국대…... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026902
-- '실전 기회 찾아 떠난다' 김지수, 브렌트퍼드 임대 이적 가능성…구단도... (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41897

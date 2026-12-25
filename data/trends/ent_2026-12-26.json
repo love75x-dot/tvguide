@@ -18,7 +18,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 1,
    "hours": [
     "00:08",
@@ -29,7 +29,8 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
@@ -37,7 +38,7 @@
    ],
    "now": {
     "nate_pop": 1,
-    "nate_int": 1
+    "nate_int": 3
    },
    "count": 1,
    "inrank": true
@@ -59,7 +60,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 2,
    "hours": [
     "00:08",
@@ -70,15 +71,16 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 2
+    "nate_pop": 4,
+    "nate_int": 5
    },
    "count": 1,
    "inrank": true
@@ -92,7 +94,8 @@
     "김혜윤, 존경했던 권해효=母 이항나 내연남…또 다른 파장 예고[굿파트너2...",
     "김혜윤, 장나라와 갈등 폭발 \"여기 있을 필요 없다\"(굿파트너2) [TV나우]",
     "'굿파트너2' 권해효, 재판 청탁 사실이었다…\"상부상조 하자\"",
-    "'굿파트너2' 이항나, 김혜윤 회사까지 빚쟁이에 알려…\"딸에게 돈 받아내라..."
+    "'굿파트너2' 이항나, 김혜윤 회사까지 빚쟁이에 알려…\"딸에게 돈 받아내라...",
+    "장나라, 빌런 권해효와 부녀 사이였다…김혜윤 '충격'(굿파트너2) [TV온에..."
    ],
    "links": [
     "https://news.nate.com/view/20261225n13835",
@@ -100,7 +103,8 @@
     "https://news.nate.com/view/20261225n13755",
     "https://news.nate.com/view/20261225n13780",
     "https://news.nate.com/view/20261225n13578",
-    "https://news.nate.com/view/20261225n13683"
+    "https://news.nate.com/view/20261225n13683",
+    "https://news.nate.com/view/20261226n01172"
    ],
    "articles": [
     {
@@ -132,10 +136,15 @@
      "title": "'굿파트너2' 이항나, 김혜윤 회사까지 빚쟁이에 알려…\"딸에게 돈 받아내라...",
      "link": "https://news.nate.com/view/20261225n13683",
      "media": "스타뉴스"
+    },
+    {
+     "title": "장나라, 빌런 권해효와 부녀 사이였다…김혜윤 '충격'(굿파트너2) [TV온에...",
+     "link": "https://news.nate.com/view/20261226n01172",
+     "media": "티브이데일리"
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 3,
    "hours": [
     "00:08",
@@ -146,17 +155,18 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 10
+    "nate_pop": 14,
+    "nate_int": 6
    },
-   "count": 6,
+   "count": 7,
    "inrank": true
   },
   {
@@ -176,7 +186,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 4,
    "hours": [
     "00:08",
@@ -187,15 +197,16 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 9
+    "nate_pop": 15,
+    "nate_int": 14
    },
    "count": 1,
    "inrank": true
@@ -217,7 +228,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 4,
    "hours": [
     "00:08",
@@ -228,15 +239,16 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 12
+    "nate_pop": 16,
+    "nate_int": 17
    },
    "count": 1,
    "inrank": true
@@ -258,7 +270,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 3,
    "hours": [
     "00:08",
@@ -269,15 +281,16 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 5
+    "nate_pop": 13,
+    "nate_int": 16
    },
    "count": 1,
    "inrank": true
@@ -288,12 +301,14 @@
    "titles": [
     "'뼈말라 앙상' 온유, 생기 돌아온 얼굴…16년만 샤이니 완전체 ('SBS가요...",
     "[포토] 샤이니 키, 오랜만에",
-    "샤이니, 빛나는 엔딩 장식…콘서트장 방불케한 뜨거운 열기 ('SBS 가요대..."
+    "샤이니, 빛나는 엔딩 장식…콘서트장 방불케한 뜨거운 열기 ('SBS 가요대...",
+    "'나혼산' 샤이니 민호, 던에 운동 제안 이어 잔소리…\"다크서클 어떡할 건..."
    ],
    "links": [
     "https://news.nate.com/view/20261225n12910",
     "https://news.nate.com/view/20261225n08451",
-    "https://news.nate.com/view/20261225n13079"
+    "https://news.nate.com/view/20261225n13079",
+    "https://news.nate.com/view/20261226n00932"
    ],
    "articles": [
     {
@@ -310,10 +325,15 @@
      "title": "샤이니, 빛나는 엔딩 장식…콘서트장 방불케한 뜨거운 열기 ('SBS 가요대...",
      "link": "https://news.nate.com/view/20261225n13079",
      "media": "TV리포트"
+    },
+    {
+     "title": "'나혼산' 샤이니 민호, 던에 운동 제안 이어 잔소리…\"다크서클 어떡할 건...",
+     "link": "https://news.nate.com/view/20261226n00932",
+     "media": "스타뉴스"
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 6,
    "hours": [
     "00:08",
@@ -324,17 +344,17 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 20
+    "nate_int": 31
    },
-   "count": 3,
+   "count": 4,
    "inrank": true
   },
   {
@@ -354,7 +374,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 3,
    "hours": [
     "00:08",
@@ -365,15 +385,16 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 15
+    "nate_pop": 30,
+    "nate_int": 38
    },
    "count": 1,
    "inrank": true
@@ -395,7 +416,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 4,
    "hours": [
     "00:08",
@@ -406,15 +427,16 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 4
+    "nate_pop": 7,
+    "nate_int": 10
    },
    "count": 1,
    "inrank": true
@@ -436,7 +458,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 4,
    "hours": [
     "00:08",
@@ -447,14 +469,15 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
+    "nate_pop": 8,
     "nate_int": 7
    },
    "count": 1,
@@ -498,7 +521,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 11,
    "hours": [
     "00:08",
@@ -509,15 +532,16 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 15,
-    "nate_int": 17
+    "nate_pop": 27,
+    "nate_int": 32
    },
    "count": 4,
    "inrank": true
@@ -539,7 +563,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 9,
    "hours": [
     "00:08",
@@ -550,15 +574,16 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 14
+    "nate_pop": 26,
+    "nate_int": 28
    },
    "count": 1,
    "inrank": true
@@ -587,7 +612,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 13,
    "hours": [
     "00:08",
@@ -598,15 +623,15 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 25,
-    "nate_int": 28
+    "nate_int": 36
    },
    "count": 2,
    "inrank": true
@@ -628,7 +653,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 13,
    "hours": [
     "00:08",
@@ -639,15 +664,16 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 23
+    "nate_pop": 29,
+    "nate_int": 33
    },
    "count": 1,
    "inrank": true
@@ -669,7 +695,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 15,
    "hours": [
     "00:08",
@@ -680,15 +706,15 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 32
+    "nate_int": 35
    },
    "count": 1,
    "inrank": true
@@ -710,7 +736,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 16,
    "hours": [
     "00:08",
@@ -721,15 +747,15 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 25
+    "nate_int": 34
    },
    "count": 1,
    "inrank": true
@@ -751,7 +777,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 16,
    "hours": [
     "00:08",
@@ -762,14 +788,15 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 36
+    "nate_int": 43
    },
    "count": 1,
    "inrank": true
@@ -825,14 +852,16 @@
     "리사, '75억 현금매입' 성북동 자택 언급…\"평소엔 이모님이 관리\" ('비서...",
     "블랙핑크 리사 \"메인 거주지 없어…미국·태국·한국에 집 있다\"",
     "블랙핑크 리사, '대장금'→'100일의 거짓말'까지…韓드라마 섭렵",
-    "블랙핑크 리사, K팝 가수 된 이유 \"태국서 K팝 인기 많았다\"(비서진) [TV..."
+    "블랙핑크 리사, K팝 가수 된 이유 \"태국서 K팝 인기 많았다\"(비서진) [TV...",
+    "'태국 차은우♥' 블핑 리사, 결혼·출산 계획 선언 \"하고 싶을 때 ..."
    ],
    "links": [
     "https://news.nate.com/view/20261225n13937",
     "https://news.nate.com/view/20261225n13971",
     "https://news.nate.com/view/20261225n13936",
     "https://news.nate.com/view/20261225n13986",
-    "https://news.nate.com/view/20261225n13946"
+    "https://news.nate.com/view/20261225n13946",
+    "https://news.nate.com/view/20261226n00273"
    ],
    "articles": [
     {
@@ -859,11 +888,16 @@
      "title": "블랙핑크 리사, K팝 가수 된 이유 \"태국서 K팝 인기 많았다\"(비서진) [TV...",
      "link": "https://news.nate.com/view/20261225n13946",
      "media": "티브이데일리"
+    },
+    {
+     "title": "'태국 차은우♥' 블핑 리사, 결혼·출산 계획 선언 \"하고 싶을 때 ...",
+     "link": "https://news.nate.com/view/20261226n00273",
+     "media": "스타뉴스"
     }
    ],
    "first": "00:08",
-   "last": "07:10",
-   "best": 3,
+   "last": "07:46",
+   "best": 1,
    "hours": [
     "00:08",
     "01:08",
@@ -873,7 +907,8 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
@@ -881,9 +916,9 @@
    ],
    "now": {
     "nate_pop": 3,
-    "nate_int": 3
+    "nate_int": 1
    },
-   "count": 5,
+   "count": 6,
    "inrank": true
   },
   {
@@ -903,7 +938,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 6,
    "hours": [
     "00:08",
@@ -914,15 +949,16 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 6
+    "nate_pop": 9,
+    "nate_int": 9
    },
    "count": 1,
    "inrank": true
@@ -944,7 +980,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 12,
    "hours": [
     "00:08",
@@ -955,15 +991,16 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 13
+    "nate_pop": 25,
+    "nate_int": 27
    },
    "count": 1,
    "inrank": true
@@ -1000,11 +1037,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 49
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c23",
@@ -1023,7 +1058,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 22,
    "hours": [
     "00:08",
@@ -1034,14 +1069,15 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 34
+    "nate_int": 47
    },
    "count": 1,
    "inrank": true
@@ -1095,7 +1131,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 23,
    "hours": [
     "00:08",
@@ -1106,14 +1142,15 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 39
+    "nate_int": 49
    },
    "count": 1,
    "inrank": true
@@ -1135,7 +1172,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 13,
    "hours": [
     "00:08",
@@ -1146,15 +1183,16 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 21
+    "nate_pop": 19,
+    "nate_int": 29
    },
    "count": 1,
    "inrank": true
@@ -1176,7 +1214,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 24,
    "hours": [
     "00:08",
@@ -1187,14 +1225,15 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 29
+    "nate_int": 39
    },
    "count": 1,
    "inrank": true
@@ -1216,7 +1255,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 23,
    "hours": [
     "00:08",
@@ -1227,15 +1266,15 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 27,
-    "nate_int": 30
+    "nate_int": 40
    },
    "count": 1,
    "inrank": true
@@ -1283,7 +1322,8 @@
     "이선민 구성환, 김신영 손가락 '쫍' 양념 맛보기…기안84 질색(나혼산)",
     "구성환, 김신영 집 첫방문에 사과한 사연…오자마자 '화장실행' (나 혼자 ...",
     "김신영, \"전현무는 똑똑해서 안 되고 기안84는 가능\"…덩어리즈 합류 기준 ...",
-    "탈모 고민하던 이선민, 모발 이식했다…\"자신감 생겨\" (나 혼자 산다)"
+    "탈모 고민하던 이선민, 모발 이식했다…\"자신감 생겨\" (나 혼자 산다)",
+    "이선민, 모발 이식 5일 차 근황 공개…구성환은 \"난 두피 타투\""
    ],
    "links": [
     "https://news.nate.com/view/20261225n13988",
@@ -1291,7 +1331,8 @@
     "https://news.nate.com/view/20261225n13961",
     "https://news.nate.com/view/20261225n13957",
     "https://news.nate.com/view/20261225n14014",
-    "https://news.nate.com/view/20261226n00053"
+    "https://news.nate.com/view/20261226n00053",
+    "https://news.nate.com/view/20261226n00435"
    ],
    "articles": [
     {
@@ -1323,11 +1364,16 @@
      "title": "탈모 고민하던 이선민, 모발 이식했다…\"자신감 생겨\" (나 혼자 산다)",
      "link": "https://news.nate.com/view/20261226n00053",
      "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "이선민, 모발 이식 5일 차 근황 공개…구성환은 \"난 두피 타투\"",
+     "link": "https://news.nate.com/view/20261226n00435",
+     "media": "머니투데이"
     }
    ],
    "first": "00:08",
-   "last": "07:10",
-   "best": 14,
+   "last": "07:46",
+   "best": 10,
    "hours": [
     "00:08",
     "01:08",
@@ -1337,17 +1383,18 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 18,
-    "nate_int": 19
+    "nate_pop": 10,
+    "nate_int": 12
    },
-   "count": 6,
+   "count": 7,
    "inrank": true
   },
   {
@@ -1390,11 +1437,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 31
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c32",
@@ -1662,7 +1707,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 22,
    "hours": [
     "00:08",
@@ -1673,14 +1718,15 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 26
+    "nate_int": 42
    },
    "count": 1,
    "inrank": true
@@ -1731,7 +1777,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 12,
    "hours": [
     "00:08",
@@ -1742,15 +1788,16 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 16
+    "nate_pop": 20,
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -1803,7 +1850,7 @@
     }
    ],
    "first": "00:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 13,
    "hours": [
     "00:08",
@@ -1814,15 +1861,16 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 18
+    "nate_pop": 22,
+    "nate_int": 22
    },
    "count": 1,
    "inrank": true
@@ -1876,7 +1924,7 @@
     }
    ],
    "first": "01:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 5,
    "hours": [
     "01:08",
@@ -1886,15 +1934,16 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 8
+    "nate_pop": 12,
+    "nate_int": 13
    },
    "count": 1,
    "inrank": true
@@ -1916,7 +1965,7 @@
     }
    ],
    "first": "01:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 19,
    "hours": [
     "01:08",
@@ -1926,15 +1975,16 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 19,
-    "nate_int": 27
+    "nate_pop": 28,
+    "nate_int": 23
    },
    "count": 1,
    "inrank": true
@@ -1956,7 +2006,7 @@
     }
    ],
    "first": "01:08",
-   "last": "07:10",
+   "last": "07:46",
    "best": 22,
    "hours": [
     "01:08",
@@ -1966,15 +2016,16 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 22
+    "nate_pop": 23,
+    "nate_int": 30
    },
    "count": 1,
    "inrank": true
@@ -2037,7 +2088,7 @@
     }
    ],
    "first": "02:10",
-   "last": "07:10",
+   "last": "07:46",
    "best": 33,
    "hours": [
     "02:10",
@@ -2046,13 +2097,14 @@
     "04:10",
     "05:10",
     "06:10",
-    "07:10"
+    "07:10",
+    "07:46"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 37
+    "nate_int": 48
    },
    "count": 1,
    "inrank": true
@@ -2176,6 +2228,169 @@
    "now": {},
    "count": 1,
    "inrank": false
+  },
+  {
+   "id": "c55",
+   "title": "\"그만 무시해, 기분 안 좋다\" 기안84, 코드쿤스트에 경고",
+   "titles": [
+    "\"그만 무시해, 기분 안 좋다\" 기안84, 코드쿤스트에 경고"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261226n00267"
+   ],
+   "articles": [
+    {
+     "title": "\"그만 무시해, 기분 안 좋다\" 기안84, 코드쿤스트에 경고",
+     "link": "https://news.nate.com/view/20261226n00267",
+     "media": "OSEN"
+    }
+   ],
+   "first": "07:46",
+   "last": "07:46",
+   "best": 2,
+   "hours": [
+    "07:46"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 2,
+    "nate_int": 4
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c56",
+   "title": "'김태희 동생' 이완, 얼마 만이야…'임신' ♥이보미와 달달한 투샷 근...",
+   "titles": [
+    "'김태희 동생' 이완, 얼마 만이야…'임신' ♥이보미와 달달한 투샷 근..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261226n01074"
+   ],
+   "articles": [
+    {
+     "title": "'김태희 동생' 이완, 얼마 만이야…'임신' ♥이보미와 달달한 투샷 근...",
+     "link": "https://news.nate.com/view/20261226n01074",
+     "media": "스타뉴스"
+    }
+   ],
+   "first": "07:46",
+   "last": "07:46",
+   "best": 2,
+   "hours": [
+    "07:46"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 5,
+    "nate_int": 2
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c57",
+   "title": "'이혼' 양홍원, 딸 루아 만났나…아이 가방→\"메리크리스마스 베이비\"",
+   "titles": [
+    "'이혼' 양홍원, 딸 루아 만났나…아이 가방→\"메리크리스마스 베이비\""
+   ],
+   "links": [
+    "https://news.nate.com/view/20261226n00461"
+   ],
+   "articles": [
+    {
+     "title": "'이혼' 양홍원, 딸 루아 만났나…아이 가방→\"메리크리스마스 베이비\"",
+     "link": "https://news.nate.com/view/20261226n00461",
+     "media": "마이데일리"
+    }
+   ],
+   "first": "07:46",
+   "last": "07:46",
+   "best": 6,
+   "hours": [
+    "07:46"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 6,
+    "nate_int": 8
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c58",
+   "title": "故최진실이 다시 초대하겠다던 돌잔치 손님들, 22년 뒤 최준희 '신부 가족 ...",
+   "titles": [
+    "故최진실이 다시 초대하겠다던 돌잔치 손님들, 22년 뒤 최준희 '신부 가족 ..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261226n00639"
+   ],
+   "articles": [
+    {
+     "title": "故최진실이 다시 초대하겠다던 돌잔치 손님들, 22년 뒤 최준희 '신부 가족 ...",
+     "link": "https://news.nate.com/view/20261226n00639",
+     "media": "MK스포츠"
+    }
+   ],
+   "first": "07:46",
+   "last": "07:46",
+   "best": 15,
+   "hours": [
+    "07:46"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 21,
+    "nate_int": 15
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c59",
+   "title": "서인영 오늘 교회에서 결혼 한다…6살 연상 사업가",
+   "titles": [
+    "서인영 오늘 교회에서 결혼 한다…6살 연상 사업가"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261226n00017"
+   ],
+   "articles": [
+    {
+     "title": "서인영 오늘 교회에서 결혼 한다…6살 연상 사업가",
+     "link": "https://news.nate.com/view/20261226n00017",
+     "media": "뉴시스"
+    }
+   ],
+   "first": "07:46",
+   "last": "07:46",
+   "best": 25,
+   "hours": [
+    "07:46"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 25
+   },
+   "count": 1,
+   "inrank": true
   }
  ],
  "snapshots": [
@@ -2250,9 +2465,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "07:46",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-26T07:10:44.680056+09:00",
+ "updated": "2026-12-26T07:46:34.474059+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

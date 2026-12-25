@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-26 07:10 (한국 시간)
+갱신: 2026-12-26 07:46 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 50건) · 많이 다룬 방향: 에 좋은, 부작용
 - **혈당** (질환·증상, 기사 27건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은, 부작용
@@ -18,6 +18,8 @@
 - **당뇨** (질환·증상, 기사 4건)
 
 ## 최근 24시간 건강 소식
+- 겨울마다 못 참는 '이 간식'…앉은자리서 여러 개 먹었다간 [건강!톡] (hankyung.com) https://www.hankyung.com/article/2026122628287
+- "살짝 상한 걸 먹어봐"…기안84, 면역력 약한 던에게 건넨 소름 끼치는... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122607350423579
 - [김연수의 식탁이야기(112)] 눈곱인 줄 알았는데, 눈꺼풀 염증 신호? (news2day.co.kr) https://www.news2day.co.kr/article/20261224500150
 - 매일 먹는 반찬만 바꿔도 치매 예방에 효과…햄·젓갈부터 줄여보세요 (segye.com) https://www.segye.com/newsView/20261208516902?OutUrl=naver
 - 마운자로에 도전장 던진 K비만약…관건은 ' 효능 입증' (dailian.co.kr) https://www.dailian.co.kr/news/view/1731742/?sc=Naver
@@ -46,5 +48,3 @@
 - “잘 못 느꼈는데”…암 가족력 있는 여성, 만성 스트레스에 더 취약하... (kormedi.com) https://kormedi.com/?p=2930626
 - 1형 당뇨병 아동 돌봄, 혈당 관리 가 전부 아니다 (naeil.com) https://www.naeil.com/news/read/613687?ref=naver
 - 겨울 추위에도 발 둔감해지거나 상처 잘 낫지 않는 '당뇨발' (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60585
-- 음식점 넘어 정비소까지 덮친 '별점 협박', 수수료엔 '무료봉사' 벼랑 끝... (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=247123
-- 독감 주사 두 번이나 맞은 아이유, 다음 달 또 맞는다는데…걱정 쏠리는... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186436

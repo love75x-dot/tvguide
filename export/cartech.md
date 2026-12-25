@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-26 07:10 (한국 시간)
+갱신: 2026-12-26 07:46 (한국 시간)
 ## 지금 자동차 이슈
 1. **전기차** (언론사 44곳)
    - [주차장] 2026년 마지막주, 전기차·하브 장점 합친 '렉스턴 PHEV'…KGM 외... https://www.shinailbo.co.kr/news/articleView.html?idxno=5099125
@@ -13,18 +13,18 @@
    - 운전대 잡은 사람 없이 씽씽... 자율주행 버스 전국 확산 https://www.ytn.co.kr/_ln/0115_202612260137319274
    - 손배찬 시장, 자율주행 버스 ‘파주로’ 시승…안전·GTX-A 환승 점검 https://view.asiae.co.kr/article/2026122520475866635
    - 제주도, 현대차 등 5개사와 자율주행 실증·안전 관리 체계 구축 https://www.mtnews.net/news/articleView.html?idxno=26936
-4. **반도체** (언론사 29곳)
+4. **반도체** (언론사 28곳)
    - "반도체 호황 언제 끝날지 몰라"…재경부, 15년 묵은 서발법에 사활 https://www.news1.kr/economy/trend/6398576
    - SK하이닉스, 내년 AI·반도체 펀드에 13조 현금 출자 https://www.jnilbo.com/news/articleView.html?idxno=90000098244
    - 미국의 대중국 반도체 수출 통제, 한국경제의 운명은? http://www.tongilnews.com/news/articleView.html?idxno=218691
-5. **SK하이닉스** (언론사 18곳)
+5. **SK하이닉스** (언론사 17곳)
    - SK하이닉스, 내년 AI·반도체 펀드에 13조 현금 출자 https://www.jnilbo.com/news/articleView.html?idxno=90000098244
    - SK하이닉스, AI·반도체 펀드에 13조4천억 출자…내년 분기별 납입 https://www.gokorea.kr/news/articleView.html?idxno=890557
    - SK하이닉스, AI펀드에 100억달러 https://www.kfenews.co.kr/news/articleView.html?idxno=670735
 6. **로봇** (언론사 18곳)
+   - 공장에 '로봇 지휘자' 세우는 넥센타이어…AI 전방위 확대 https://www.newsway.co.kr/news/view?ud=2026122410343294200
    - 연구실 나선 로봇, 방폐장 가다…현대차·기아 모베드 '첫 임무' https://www.financialpost.co.kr/news/articleView.html?idxno=308704
    - [새로 나온 책] 로봇이 아닙니다 외 https://www.segye.com/newsView/20261224511588?OutUrl=naver
-   - 삼성·LG·현대차, 'AI·로봇'으로 새해 연다! https://www.ytn.co.kr/_ln/0102_202612260551503849
 
 ## 지금 화제인 차
 - **렉스턴** 기사 102건 · 출시, 사전계약, 가격 공개
@@ -51,9 +51,9 @@
 
 ## 지금 IT 이슈
 1. **해킹** (언론사 94곳)
-   - “입국 때 쓴 내 정보 털렸다”…관세청 해킹 에 86만 명 정보 유출 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748728&ref=A
-   - 또 뚫렸다…연세대·관세청 해킹 피해 https://news.sbs.co.kr/news/endPage.do?news_id=N1008910091&plink=ORI&cooper=NAVER
-   - 멈추지 않은 해킹 …공공 클라우드·세관 시스템 뚫렸다 https://www.moneystorm.kr/news/articleView.html?idxno=10042
+   - 네이버클라우드 공공기관용 서비스 해킹 …관리자 이메일·전화번호 유출 https://www.gokorea.kr/news/articleView.html?idxno=890589
+   - 일본골프협회 웹사이트 해킹 …선수 1만2천명 개인정보 유출 https://www.topstarnews.net/news/articleView.html?idxno=16309609
+   - 관세청 세관신고 웹 해킹 에 86만명 정보 유출 추정…AI 공격 정황까지 https://www.gokorea.kr/news/articleView.html?idxno=890580
 2. **사이버** (언론사 18곳)
    - 해킹 에 사이버 보험 시장 커지는데··· 개인정보 배상책임보험료는 감... https://www.womaneconomy.co.kr/news/articleView.html?idxno=262787
    - [단독] 네이버 클라우드 사이버 공격‥고객사 정보 유출 https://imnews.imbc.com/replay/2026/nwdesk/article/10003220_37004.html
@@ -62,20 +62,24 @@
    - 헤지펀드, 반도체 비중 반년 새 19%→9%로 절반 축소…빠진 자금은 헬스... https://www.g-enews.com/view.php?ud=202612260544217751fbbec65dfb_1
    - 엔비디아 AI 칩 이란까지 흘러갔다…미국 반도체 통제망 허점 드러나 https://www.jemin.com/news/articleView.html?idxno=855229
    - 삼성·SK하이닉스, 코스피 예상 순이익 72% 차지…2027년 반도체 3465조 ... https://www.g-enews.com/view.php?ud=202612251816313857fbbec65dfb_1
-4. **연말연시** (언론사 13곳)
+4. **뚫렸다** (언론사 16곳)
+   - 네이버 클라우드도 뚫렸다‥고객사 정보 유출 https://imnews.imbc.com/replay/2026/nwtoday/article/10003258_37012.html
+   - 또 뚫렸다…연세대·관세청 해킹 피해 https://news.sbs.co.kr/news/endPage.do?news_id=N1008910091&plink=ORI&cooper=NAVER
+   - 멈추지 않은 해킹 …공공 클라우드·세관 시스템 뚫렸다 https://www.moneystorm.kr/news/articleView.html?idxno=10042
+5. **연말연시** (언론사 13곳)
    - AI 해킹에 비상 걸린 호주…연말연시 정부 온라인 서비스 중단 https://www.joongang.co.kr/article/25490846
    - 靑, 연말연시 민관군 사이버 대응태세 점검 http://www.yonhapnewstv.co.kr/news/MYH20261225171820PLB
    - 연말연시 사이버위협 비상... 청와대 국가안보실, 민·관·군 대응태세 ... https://www.boannews.com/news/articleView.html?idxno=148244
-5. **뚫렸다 86만명** (언론사 8곳)
-   - [속보] 관세청 세관신고 웹도 뚫렸다⋯86만명 여권번호 등 유출 추정 http://www.inews24.com/view/9992107
-   - 관세청, 세관신고 웹 뚫렸다…86만명 이름, 여권번호 일부 등 유출 https://www.joongang.co.kr/article/25490833
-   - 관세청도 뚫렸다…86만명 개인정보 유출 추정 https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000566194
 6. **트럼프** (언론사 12곳)
-   - 미중 무역휴전 연장했지만 … 오락가락 트럼프에 긴장감 고조 https://www.mk.co.kr/article/12243010
    - 트럼프 오락가락 행보에 … 미중 무역휴전 연장 의미 퇴색 https://www.mk.co.kr/article/12243010
+   - 미중 무역휴전 연장했지만 … 오락가락 트럼프에 긴장감 고조 https://www.mk.co.kr/article/12243010
    - 트럼프, 中 반도체 규제법 서명한다…中 “강력한 대응 조치 나설 것” https://www.sedaily.com/article/20131086?ref=naver
 
 ## 최근 자동차·오토바이 소식
+- 해운대 택시 충돌 사고, 성탄절 일가족 등 8명 부상…30대 부부·7세 여... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16309621
+- 손정의, AI 산업 연간 이익 25조 달러 내다봤다…물류로봇 강자 심보틱... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855252
+- 공장에 '로봇 지휘자' 세우는 넥센타이어…AI 전방위 확대 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026122410343294200
+- ［ 자동차 인사이드］중국차, 해외 공장 130곳 돌파…2028년 467만대 생산... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122607121797582bd56fbc3c_1
 - "반도체 호황 언제 끝날지 몰라"…재경부, 15년 묵은 서발법에 사활 (news1.kr) https://www.news1.kr/economy/trend/6398576
 - "GE 웃고 필립스 긴장"…국산업체 '추격' 거셌다[의료기기 결산②] (newsis.com) https://www.newsis.com/view/NISX20261225_0003923879
 - [주차장] 2026년 마지막주, 전기차·하브 장점 합친 '렉스턴 PHEV'…KGM 외... (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5099125
@@ -92,29 +96,25 @@
 - “한국은 인구감소 걱정할 필요 없다”…닥터둠의 ‘장미빛 전망’ (mk.co.kr) https://www.mk.co.kr/article/12243086
 - 테슬라 490달러 재평가…중국 판매 부진에도 미국·유럽 수익성 개선 기... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855232
 - [새로 나온 책] 로봇이 아닙니다 외 (segye.com) https://www.segye.com/newsView/20261224511588?OutUrl=naver
-- 총성 없는 中 첩보전… 서방 기술 노리다 (segye.com) https://www.segye.com/newsView/20261224512528?OutUrl=naver
-- 美서 기아 셀토스 8만1000대 변속기 결함 조사 검토…주행 중 동력 상실... (kpinews.kr) https://www.kpinews.kr/newsView/1065559945351626
-- BYD, EU 현대차·기아 첫 동시 추월...점유율 1년 새 두 배 (ebn.co.kr) https://www.ebn.co.kr/news/articleView.html?idxno=1735171
-- 아틀라스, 텀블링 안하고 작업한다…현대차 다시 'CES 랠리'[종목현미경... (news1.kr) https://www.news1.kr/finance/general-stock/6398337
 
 ## 최근 IT 소식
+- 한컴, '오픈소스' 무기로 美 PDF 접근성 시장 정조준…상용 에디션도 동... (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111414
+- 네이버클라우드 공공기관용 서비스 해킹 …관리자 이메일·전화번호 유출 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=890589
+- [겜별사] 캐릭터 매력에 전투 손맛까지…기본에 충실한 '아주르 프로밀... (inews24.com) http://www.inews24.com/view/9992005
+- 2026년은 시작에 불과했다…2027년, AI 대폭발의 해되나 (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111535
+- [Oh!쎈 초점] 3년 만에 막 내린 공동대표 체제… 엔씨, 김택진 단독대표... (osen.co.kr) http://www.osen.co.kr/article/G1112928095
+- TV·가전만 잘하는 줄 알았더니…삼성·LG ‘알짜 사업’ 자리 잡은 전장... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10980166?ref=naver
+- 7000원→2000원 낮춰도 "안 팔려요"...단물 빠진 두쫀쿠, 사장님들 '씁쓸... (mt.co.kr) https://www.mt.co.kr/living/2026/12/26/2026122516254030406
+- AI 로 번 돈으로 코인 사들인다…일주일간 28% 오른 베니스토큰[코인현미... (news1.kr) https://www.news1.kr/finance/blockchain-fintech/6398231
+- 일본골프협회 웹사이트 해킹 …선수 1만2천명 개인정보 유출 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16309609
+- 기온 어제보다 10도 뚝…충남·호남·제주 많은 눈[오늘아침] (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6627320?utm_source=naver&utm_medium=article&utm_campaign=20261226072035
+- 관세청 세관신고 웹 해킹 에 86만명 정보 유출 추정…AI 공격 정황까지 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=890580
+- 네이버 클라우드도 뚫렸다‥고객사 정보 유출 (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nwtoday/article/10003258_37012.html
+- 일본골프협회 웹사이트 해킹 당해 선수 1만2천여명 개인정보 유출 (yna.co.kr) https://www.yna.co.kr/view/AKR20261226008900007?input=1195m
+- [주末머니]"전기차 부진 털었다"…방산·드론·전고체로 날개 다는 이 기... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122413490470211
 - 올해 신용등급 상향 우위에도 곳곳서 '경고음'…기업 신용도 희비 (yna.co.kr) https://www.yna.co.kr/view/AKR20261225032800008?input=1195m
 - 불황에도 주방 지갑 연 큰손들…가구업계 새 먹거리로 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026122411064820205
 - 헤지펀드, 반도체 비중 반년 새 19%→9%로 절반 축소…빠진 자금은 헬스... (g-enews.com) https://www.g-enews.com/view.php?ud=202612260544217751fbbec65dfb_1
 - “산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데 (mk.co.kr) https://www.mk.co.kr/article/12243092
 - “자산 가격에 낀 거품은 어느 정도 빠져… 내년 주식시장 반등 가능성... (weekly.donga.com) https://weekly.donga.com/3/all/11/6513175/1
 - [천지일보 이슈종합] 크리스마스·성탄 메시지·장흥 주택 화재 3남매 참... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3460741
-- 2028년까지 공급부족 전망…현물가 하락 딛고 삼성전자·SK하이닉스 바닥... (etoday.co.kr) https://www.etoday.co.kr/news/view/2665089
-- [격변 2026] 메모리가 지배한 1년…전자산업 수익지도 다시 썼다 (dailian.co.kr) https://www.dailian.co.kr/news/view/1731200/?sc=Naver
-- "GE 웃고 필립스 긴장"…국산업체 '추격' 거셌다[의료기기 결산②] (newsis.com) https://www.newsis.com/view/NISX20261225_0003923879
-- "영원한 1등 없다"…다빈치 천하서 다자 구도로[의료기기 결산③] (newsis.com) https://www.newsis.com/view/NISX20261225_0003923891
-- 연구실 나선 로봇, 방폐장 가다…현대차·기아 모베드 '첫 임무' (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=308704
-- [CES 2027] 딥페이크, 디지털 자산 탈취 등…K보안, 최고혁신상 거머쥐다 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=144864
-- [리더십] 김동춘 LG화학 사장, '전사 사령탑' 본격화…스페셜티 속도전 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=308670
-- 삼성전기·SKC·LG이노텍 2028년 양산 정조준…TSMC·일본 장벽 넘는다 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=308856
-- 쿠팡 제재, 미 무역법 301조 빌미 준다…디지털플랫폼 규제 통상 '역풍 ... (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=308860
-- 아이온큐 한 달 새 38% 급등…빅테크 암호체계 개편에 양자보안 시장 주... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855241
-- 애플 터치 OLED 맥북 프로 판매 부진…삼성D 패널 기대 250만 장과 격차 (the-today.com) https://www.the-today.com/news/articleView.html?idxno=95743
-- “입국 때 쓴 내 정보 털렸다”…관세청 해킹 에 86만 명 정보 유출 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748728&ref=A
-- 또 뚫렸다…연세대·관세청 해킹 피해 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008910091&plink=ORI&cooper=NAVER
-- [2026 금융 결산①] 9000→5000…천당과 지옥 오간 '롤러코스피' (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103891

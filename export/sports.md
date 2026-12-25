@@ -1,7 +1,7 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-26 07:10 (한국 시간)
+갱신: 2026-12-26 07:46 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 67건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **손흥민** (축구, 기사 68건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **이강인** (축구, 기사 36건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
 - **K리그** (축구, 기사 34건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과, 부상
 - **오현규** (축구, 기사 29건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
@@ -9,7 +9,7 @@
 - **KBO** (야구, 기사 23건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **KBL** (농구, 기사 19건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
 - **이정현** (농구, 기사 19건) · 많이 다룬 방향: 대표팀, 경기 결과
-- **김연경** (배구, 기사 17건) · 많이 다룬 방향: 대표팀, 이적·계약
+- **김연경** (배구, 기사 18건) · 많이 다룬 방향: 대표팀, 이적·계약
 - **안세영** (기타 종목, 기사 11건) · 많이 다룬 방향: 대표팀
 - **구자욱** (야구, 기사 10건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **류현진** (야구, 기사 9건) · 많이 다룬 방향: 이적·계약, 경기 결과
@@ -22,28 +22,39 @@
    - '복귀전 트리플크라운 폭발' 정지석, 대한항공 5연승 선두 탈환 견인…... https://www.ftimes.kr/news/articleView.html?idxno=41895
    - ‘정지석 산타’ 날았다… 대한항공 5연승 선두로 https://www.donga.com/news/Sports/article/all/20261226/135268293/2
    - '정지석 트리플크라운'…대한항공, 5연승 선두 도약 https://news.sbs.co.kr/news/endPage.do?news_id=N1008909948&plink=ORI&cooper=NAVER
-2. **황서웅 재계약** (언론사 14곳)
+2. **황서웅 재계약** (언론사 13곳)
    - [오피셜] 포항, '성골 유스' 황서웅과 재계약 완료..."인생의 절반을 포... https://www.interfootball.co.kr/news/articleView.html?idxno=701483
    - 포항, '유스 출신 ' MF 황서웅과 재계약 http://www.phmbc.co.kr/www/news/desk_news?idx=206088&mode=view
    - [오피셜] 포항스틸러스, '성골 유스' 황서웅 재계약 완료! https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102800
-3. **선두** (언론사 22곳)
+3. **성골 유스** (언론사 12곳)
+   - [오피셜] 포항, '성골 유스' 황서웅과 재계약 완료..."인생의 절반을 포... https://www.interfootball.co.kr/news/articleView.html?idxno=701483
+   - [오피셜] 포항스틸러스, '성골 유스' 황서웅 재계약 완료! https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102800
+   - [오피셜] 포항, '성골 유스' 황서웅 재계약 완료! "인생 절반 이상을 포... http://www.footballist.co.kr/news/articleView.html?idxno=218254
+4. **선두** (언론사 22곳)
    - '복귀전 트리플크라운 폭발' 정지석, 대한항공 5연승 선두 탈환 견인…... https://www.ftimes.kr/news/articleView.html?idxno=41895
    - ‘정지석 산타’ 날았다… 대한항공 5연승 선두로 https://www.donga.com/news/Sports/article/all/20261226/135268293/2
    - '정지석 트리플크라운'…대한항공, 5연승 선두 도약 https://news.sbs.co.kr/news/endPage.do?news_id=N1008909948&plink=ORI&cooper=NAVER
-4. **크리스마스** (언론사 17곳)
+5. **크리스마스** (언론사 17곳)
    - 이강인 충격의 크리스마스 성적표! 혹독한 악평 "경기 중 사라지는 시간... https://www.sportschosun.com/football/2026-12-25/202612260100148470011166
    - 서현숙, 산타 걸 변신해 잠실을 물들이다…크리스마스 응원 현장 https://www.jnilbo.com/news/articleView.html?idxno=90000098307
    - 트와이스 채영, 손그림 트리로 전한 따뜻한 크리스마스 인사 https://www.topstarnews.net/news/articleView.html?idxno=16309459
-5. **토트넘** (언론사 19곳)
+6. **토트넘** (언론사 19곳)
+   - 손흥민 떠나고 대참사...토트넘이 팔아버린 21세 유망주 '18경기 16골' 폭... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102825
    - ‘SON·케인 이어 또?’ 토트넘 오피셜 ‘공식발표’ 히샬리송 이적→‘... https://sports.khan.co.kr/article/202612260707013?pt=nv
    - 1030억원 주고 데려왔는데...토트넘 최악의 먹튀 처참한 결말! 히샬리송... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102819
-   - ' 손흥민 과 우승하던 때 잊지 못하네'...히샬리송 토트넘 방출 오피셜! 트... https://www.interfootball.co.kr/news/articleView.html?idxno=701476
-6. **손흥민** (언론사 18곳)
-   - “ 손흥민 , 너 경기 뛰기 싫어?” 韓 축구 캡틴 SON에게 독설 뱉었던 무리... https://sports.khan.co.kr/article/202612260707003?pt=nv
-   - 손흥민과 달라도 너무 다른 처지…'인니 국가대표' LAFC 20세 유망주 계... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102822
-   - 손흥민 제치고 韓 최고 선수 등극했는데…이강인 향한 냉정한 평가 "90분... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102821
 
 ## 최근 24시간 스포츠 소식
+- '원더독스' 라커룸 부산 상륙…신세계 센텀시티 '신인감독 김연경2' 팝업 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=333225
+- 손흥민 떠나고 대참사...토트넘이 팔아버린 21세 유망주 '18경기 16골' 폭... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102825
+- '유루캠△'부터 '귀멸의 칼날'까지…크런치롤, 연말 연휴 추천작 5편 공... (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=333129
+- 언니 손나은 못지않네…손새은, 하와이서 뽐낸 11자 각선미 (mk.co.kr) https://www.mk.co.kr/article/12243094
+- [공식] 신세경, 새 식구 맞이했다…"다양한 영역 도전할 수 있도록 적극... (tenasia.co.kr) https://www.tenasia.co.kr/article/2026122246084
+- [게임 리포트] 기본에 충실한 한국가스공사, 엔딩은 역전승 (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065616140153534
+- '최연소 더블더블' 19세 유망주는 왜 갑자기 몽골로 떠났나, 양동근 감독... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/26/2026122521571078587
+- '20위' 맨유 겨울 이적시장 본격 움직인다...루크 쇼 대체할 LB 우선→김... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701479
+- 홍창기 응원가는 LG에…KIA 팬들, 새 응원가 기다린다 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000098423
+- 조영남 책에 등장하는 인물 누구?-윤여정 이어 이문세 눈길 (mediafine.co.kr) https://www.mediafine.co.kr/news/articleView.html?idxno=97444
+- '김영웅, 상무 가나?' 2028 올림픽이 사실상 마지막 기회...2027년 사활 걸... (maniareport.com) https://www.maniareport.com/view.php?ud=20261226052134307191b55a0d56_19
 - “적응하면 테임즈급 활약 기대” SSG가 구자욱에 308억 베팅한 이유, ‘... (osen.co.kr) http://www.osen.co.kr/article/G1112928088
 - "LEE는 기복 심하고 존재감을 드러내다가도 사라져"… 이강인 향한 西 유... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315211
 - “ 손흥민 , 너 경기 뛰기 싫어?” 韓 축구 캡틴 SON에게 독설 뱉었던 무리... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612260707003?pt=nv
@@ -63,14 +74,3 @@
 - K리그에 부는 ‘外人 사령탑’ 바람…왜 외국인 감독 을 선택할까[이종호... (sedaily.com) https://www.sedaily.com/article/20130878?ref=naver
 - 2026 스포츠 결산…최가온·김길리·안세영·이현중, 한국 스포츠를 빛낸... (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945777
 - 손흥민 제치고 韓 최고 선수 등극했는데…이강인 향한 냉정한 평가 "90분... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102821
-- ◇오늘의 경기(26일) (yna.co.kr) https://www.yna.co.kr/view/AKR20261225020600007?input=1195m
-- 천대엽부터 한덕수까지…헌재, 국회의 '무더기 증인' 신청 받아들일까 (news1.kr) https://www.news1.kr/society/court-prosecution/6396534
-- 김도영이 97이종범·14강정호·20 김하성 을 바라본다? 그러면 이것은 사실... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122606035389518
-- [오피셜] 충북청주, K4 리그 득점왕 출신 수비수 이창훈과 재계약..."승리... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701486
-- [오피셜] '3경기 10실점' 이강인 동료, 선방 능력 되찾았다…라리가 이... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122522381347727
-- ‘로컬보이’ 허승찬, 2027시즌도 충북청주와 함께한다 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261225504089
-- “30% 넘어야 할 텐데…” SK의 3점슛 가뭄, 그래서 더 반가웠던 김낙현... () https://m.sports.naver.com/basketball/article/065/0000306839
-- 대마 쿠키·환각버섯·선인장…눈으로 못찾는 마약, '이것'으로 잡는다 (news1.kr) https://www.news1.kr/society/court-prosecution/6398456
-- “잃을 게 없다는 생각으로”…자신감 되찾은 현대건설 조던·정지윤 [쿠... (kukinews.com) https://www.kukinews.com/article/view/kuk202612240043?mtm_campaign=naver
-- 양의지·정수빈 자동보호에 최지강 입대까지…박동원 놓친 LG는 '흙 속의... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6627316?utm_source=naver&utm_medium=article&utm_campaign=20261226060035
-- '탈세 논란' 차은우·'성폭행' 남경주, 구설 오른 스타들...2026 달군 이슈 (mt.co.kr) https://www.mt.co.kr/society/2026/12/26/2026122307132495758

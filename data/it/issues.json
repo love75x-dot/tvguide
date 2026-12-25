@@ -1,39 +1,39 @@
 {
- "updated": "2026-12-26T07:10:48.694086+09:00",
+ "updated": "2026-12-26T07:46:38.809073+09:00",
  "all": [
   {
    "name": "해킹",
    "count": 94,
    "items": [
     {
+     "title": "네이버클라우드 공공기관용 서비스 해킹 …관리자 이메일·전화번호 유출",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890589",
+     "t": "2026-12-26T07:52:00+09:00",
+     "by": "gokorea.kr"
+    },
+    {
+     "title": "일본골프협회 웹사이트 해킹 …선수 1만2천명 개인정보 유출",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309609",
+     "t": "2026-12-26T07:30:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "관세청 세관신고 웹 해킹 에 86만명 정보 유출 추정…AI 공격 정황까지",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890580",
+     "t": "2026-12-26T07:16:00+09:00",
+     "by": "gokorea.kr"
+    },
+    {
+     "title": "일본골프협회 웹사이트 해킹 당해 선수 1만2천여명 개인정보 유출",
+     "link": "https://www.yna.co.kr/view/AKR20261226008900007?input=1195m",
+     "t": "2026-12-26T07:15:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
      "title": "“입국 때 쓴 내 정보 털렸다”…관세청 해킹 에 86만 명 정보 유출",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748728&ref=A",
      "t": "2026-12-26T06:50:00+09:00",
      "by": "kbs.co.kr"
-    },
-    {
-     "title": "또 뚫렸다…연세대·관세청 해킹 피해",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910091&plink=ORI&cooper=NAVER",
-     "t": "2026-12-26T06:46:00+09:00",
-     "by": "sbs.co.kr"
-    },
-    {
-     "title": "멈추지 않은 해킹 …공공 클라우드·세관 시스템 뚫렸다",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=10042",
-     "t": "2026-12-26T06:14:00+09:00",
-     "by": "moneystorm.kr"
-    },
-    {
-     "title": "세관신고 웹 해킹 …여행자 86만명 개인정보 유출 추정",
-     "link": "https://www.kbmaeil.com/article/20261226500006",
-     "t": "2026-12-26T06:02:00+09:00",
-     "by": "kbmaeil.com"
-    },
-    {
-     "title": "[깐깐해진 IT보험 ㊦] \" 해킹 , 남 일 아니다\" 보험 드는 기업들…보험사...",
-     "link": "https://www.ddaily.co.kr/page/view/2026122413185510747",
-     "t": "2026-12-26T06:01:00+09:00",
-     "by": "ddaily.co.kr"
     }
    ]
   },
@@ -110,6 +110,42 @@
    ]
   },
   {
+   "name": "뚫렸다",
+   "count": 16,
+   "items": [
+    {
+     "title": "네이버 클라우드도 뚫렸다‥고객사 정보 유출",
+     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003258_37012.html",
+     "t": "2026-12-26T07:16:00+09:00",
+     "by": "imnews.imbc.com"
+    },
+    {
+     "title": "또 뚫렸다…연세대·관세청 해킹 피해",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910091&plink=ORI&cooper=NAVER",
+     "t": "2026-12-26T06:46:00+09:00",
+     "by": "sbs.co.kr"
+    },
+    {
+     "title": "멈추지 않은 해킹 …공공 클라우드·세관 시스템 뚫렸다",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=10042",
+     "t": "2026-12-26T06:14:00+09:00",
+     "by": "moneystorm.kr"
+    },
+    {
+     "title": "공공 클라우드도 뚫렸다…네이버클라우드 “관리자 계정 일부 피해”",
+     "link": "https://www.ddaily.co.kr/page/view/2026122604191235357",
+     "t": "2026-12-26T04:20:00+09:00",
+     "by": "ddaily.co.kr"
+    },
+    {
+     "title": "관세청도 뚫렸다, 세관신고 웹 86만명 개인정보 유출",
+     "link": "https://www.joongang.co.kr/article/25490909",
+     "t": "2026-12-26T01:08:00+09:00",
+     "by": "joongang.co.kr"
+    }
+   ]
+  },
+  {
    "name": "연말연시",
    "count": 13,
    "items": [
@@ -146,53 +182,17 @@
    ]
   },
   {
-   "name": "뚫렸다 86만명",
-   "count": 8,
-   "items": [
-    {
-     "title": "[속보] 관세청 세관신고 웹도 뚫렸다⋯86만명 여권번호 등 유출 추정",
-     "link": "http://www.inews24.com/view/9992107",
-     "t": "2026-12-25T19:50:00+09:00",
-     "by": "inews24.com"
-    },
-    {
-     "title": "관세청, 세관신고 웹 뚫렸다…86만명 이름, 여권번호 일부 등 유출",
-     "link": "https://www.joongang.co.kr/article/25490833",
-     "t": "2026-12-25T16:11:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "관세청도 뚫렸다…86만명 개인정보 유출 추정",
-     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000566194",
-     "t": "2026-12-25T16:03:00+09:00",
-     "by": "ichannela.com"
-    },
-    {
-     "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정 [종합]",
-     "link": "https://www.etoday.co.kr/news/view/2665363",
-     "t": "2026-12-25T15:58:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "관세청도 AI 해킹 에 뚫렸다…86만명 개인정보 유출 추정",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1735218",
-     "t": "2026-12-25T15:48:00+09:00",
-     "by": "ebn.co.kr"
-    }
-   ]
-  },
-  {
    "name": "트럼프",
    "count": 12,
    "items": [
     {
-     "title": "미중 무역휴전 연장했지만 … 오락가락 트럼프에 긴장감 고조",
+     "title": "트럼프 오락가락 행보에 … 미중 무역휴전 연장 의미 퇴색",
      "link": "https://www.mk.co.kr/article/12243010",
      "t": "2026-12-25T17:31:00+09:00",
      "by": "mk.co.kr"
     },
     {
-     "title": "트럼프 오락가락 행보에 … 미중 무역휴전 연장 의미 퇴색",
+     "title": "미중 무역휴전 연장했지만 … 오락가락 트럼프에 긴장감 고조",
      "link": "https://www.mk.co.kr/article/12243010",
      "t": "2026-12-25T17:31:00+09:00",
      "by": "mk.co.kr"

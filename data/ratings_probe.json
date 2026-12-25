@@ -1,10 +1,10 @@
 {
- "at": "2026-12-26T07:10:44.680056+09:00",
+ "at": "2026-12-26T07:46:34.474059+09:00",
  "sample": {
   "1": {
    "success": true,
    "tab": "terrestrial-daily",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "market": "전국",
    "ch_group": 1,
    "precision": 1,
@@ -15,26 +15,26 @@
    "data": [
     {
      "rank": 1,
-     "channel": "KBS1",
-     "program": "KBS1일일드라마(엄마가미쳤어요)",
-     "value": 11.3
+     "channel": "SBS",
+     "program": "SBS금토드라마(굿파트너2)",
+     "value": 14.3
     },
     {
      "rank": 2,
-     "channel": "KBS2",
-     "program": "KBS2일일드라마(욕망의덫)",
-     "value": 9.0
+     "channel": "KBS1",
+     "program": "KBS1일일드라마(엄마가미쳤어요)",
+     "value": 11.6
     }
    ],
-   "latest_daily": "2026-12-24",
+   "latest_daily": "2026-12-25",
    "latest_weekly": "2026-12-14 ~ 2026-12-20",
-   "latest_daily_raw": "20261224",
+   "latest_daily_raw": "20261225",
    "latest_weekly_raw": "20261214-20261220"
   },
   "2": {
    "success": true,
    "tab": "general-daily",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "market": "전국",
    "ch_group": 2,
    "precision": 3,
@@ -46,25 +46,25 @@
     {
      "rank": 1,
      "channel": "TV CHOSUN",
-     "program": "미스터트롯4-2부",
-     "value": 11.93
+     "program": "미스앤미스터불타는금요일2부",
+     "value": 3.701
     },
     {
      "rank": 2,
      "channel": "TV CHOSUN",
-     "program": "미스터트롯4-3부",
-     "value": 11.06
+     "program": "미스터트롯4<재>",
+     "value": 3.689
     }
    ],
-   "latest_daily": "2026-12-24",
+   "latest_daily": "2026-12-25",
    "latest_weekly": "2026-12-14 ~ 2026-12-20",
-   "latest_daily_raw": "20261224",
+   "latest_daily_raw": "20261225",
    "latest_weekly_raw": "20261214-20261220"
   },
   "3": {
    "success": true,
    "tab": "cable-daily",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "market": "전국",
    "ch_group": 3,
    "precision": 3,
@@ -76,19 +76,19 @@
     {
      "rank": 1,
      "channel": "tvN",
-     "program": "피땀눈물쇼트트랙도전기무쇠소녀단3<본>",
-     "value": 2.149
+     "program": "연말특선예능담합대회<본>",
+     "value": 1.767
     },
     {
      "rank": 2,
-     "channel": "YTN",
-     "program": "뉴스START3부",
-     "value": 1.639
+     "channel": "연합뉴스TV",
+     "program": "와이드08",
+     "value": 1.618
     }
    ],
-   "latest_daily": "2026-12-24",
+   "latest_daily": "2026-12-25",
    "latest_weekly": "2026-12-14 ~ 2026-12-20",
-   "latest_daily_raw": "20261224",
+   "latest_daily_raw": "20261225",
    "latest_weekly_raw": "20261214-20261220"
   }
  }

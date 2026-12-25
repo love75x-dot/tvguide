@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T07:10:48.694086+09:00",
+ "updated": "2026-12-26T07:46:38.809073+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 30,
+   "count": 29,
    "pinned": true,
    "items": [
     {
@@ -58,7 +58,7 @@
   },
   {
    "name": "부동산 호재",
-   "count": 13,
+   "count": 12,
    "pinned": true,
    "items": [
     {
@@ -104,10 +104,10 @@
      "by": "moneystorm.kr"
     },
     {
-     "title": "부천시, 재개발 ·재건축 갈등 예방 ‘전문가지원단’ 확대 운영",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748512&ref=A",
-     "t": "2026-12-25T16:55:00+09:00",
-     "by": "kbs.co.kr"
+     "title": "1기 신도시 중 최다 물량 확보…고양시, 내년 일산신도시 재건축 속도 ...",
+     "link": "http://www.inews24.com/view/9991994",
+     "t": "2026-12-25T12:29:00+09:00",
+     "by": "inews24.com"
     }
    ]
   },
@@ -150,9 +150,15 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 28,
+   "count": 29,
    "pinned": true,
    "items": [
+    {
+     "title": "디플러스 기아 임금 미지급 파문 확산…LoL 넘어 5개 종목",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098436",
+     "t": "2026-12-26T07:41:00+09:00",
+     "by": "jnilbo.com"
+    },
     {
      "title": "[현지 보고] 스위스인 월급",
      "link": "http://www.breaknews.com/1264179",
@@ -194,18 +200,12 @@
      "link": "https://www.newsis.com/view/NISX20261225_0003924012",
      "t": "2026-12-25T22:24:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "호우 우박 피해 지역에 재난지원금 133억 원 지원",
-     "link": "http://www.phmbc.co.kr/www/news/desk_news?idx=206095&mode=view",
-     "t": "2026-12-25T20:42:00+09:00",
-     "by": "phmbc.co.kr"
     }
    ]
   },
   {
    "name": "성탄절",
-   "count": 25,
+   "count": 22,
    "items": [
     {
      "title": "트럼프, 성탄절에도 강경 이민정책 고수… 중간선거 패배는 남 탓",
@@ -240,8 +240,44 @@
    ]
   },
   {
-   "name": "주택 화재",
-   "count": 11,
+   "name": "코스피",
+   "count": 19,
+   "items": [
+    {
+     "title": "코스피 ·반도체·방산 내년 향방은…한국투자증권, 26~27일 증시 전망 특...",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333226",
+     "t": "2026-12-26T07:48:00+09:00",
+     "by": "thepublic.kr"
+    },
+    {
+     "title": "미래대응기금 운용 첫날 코스피 0.97% 상승",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333205",
+     "t": "2026-12-26T07:48:00+09:00",
+     "by": "thepublic.kr"
+    },
+    {
+     "title": "외국인, 12월 코스피 서 11.5조 순매도…삼성전자 보유 비중 17년 만에 최...",
+     "link": "https://www.betanews.net/article/view/beta202612260001",
+     "t": "2026-12-26T07:44:00+09:00",
+     "by": "betanews.net"
+    },
+    {
+     "title": "코스피 급락에 황제주도 '반토막'…삼바·삼양식품만 웃었다",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026122317271429405",
+     "t": "2026-12-26T07:20:00+09:00",
+     "by": "newsway.co.kr"
+    },
+    {
+     "title": "[2027 갈라진 전망 ①] 코스피 4,300~9,000…성장률도 국내외 1.1%포인트 ...",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=95744",
+     "t": "2026-12-26T07:08:00+09:00",
+     "by": "the-today.com"
+    }
+   ]
+  },
+  {
+   "name": "화재",
+   "count": 17,
    "items": [
     {
      "title": "[천지일보 이슈종합] 크리스마스·성탄 메시지·장흥 주택 화재 3남매 참...",
@@ -250,64 +286,64 @@
      "by": "newscj.com"
     },
     {
+     "title": "[아주경제 오늘의 뉴스 종합] 韓총리, 송파구 다세대주택 화재에 \"가용...",
+     "link": "https://www.ajunews.com/view/20261225215131760",
+     "t": "2026-12-25T21:56:00+09:00",
+     "by": "ajunews.com"
+    },
+    {
      "title": "장흥 주택 화재 삼남매 참변…손잡고 등교하던 아이들, 마을의 눈물",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309453",
      "t": "2026-12-25T21:16:00+09:00",
      "by": "topstarnews.net"
     },
     {
-     "title": "장흥 주택 화재로 세 남매 숨져…복지 지원받던 가정의 비극",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97434",
-     "t": "2026-12-25T19:26:00+09:00",
-     "by": "mediafine.co.kr"
+     "title": "‘성탄절 비극’…장흥 노후 주택서 화재로 세 남매 숨져",
+     "link": "https://www.donga.com/news/Society/article/all/20261225/135266788/1",
+     "t": "2026-12-25T19:55:00+09:00",
+     "by": "donga.com"
     },
     {
-     "title": "'성탄절 비극' 장흥 주택 화재로 초등생 3남매 사망(종합2보)",
-     "link": "https://www.newsis.com/view/NISX20261225_0003924107",
-     "t": "2026-12-25T19:07:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "성탄절 장흥 주택 화재, 어린 삼남매 사망⋯부모 장 보러 간 사이 참변",
-     "link": "https://www.etoday.co.kr/news/view/2665371",
-     "t": "2026-12-25T18:42:00+09:00",
-     "by": "etoday.co.kr"
+     "title": "성탄절의 비극…김대중 교육감, 장흥 화재 유족 위로",
+     "link": "https://view.asiae.co.kr/article/2026122519350836265",
+     "t": "2026-12-25T19:40:00+09:00",
+     "by": "view.asiae.co.kr"
     }
    ]
   },
   {
-   "name": "코스피",
-   "count": 18,
+   "name": "이전",
+   "count": 16,
    "items": [
     {
-     "title": "[2027 갈라진 전망 ①] 코스피 4,300~9,000…성장률도 국내외 1.1%포인트 ...",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=95744",
-     "t": "2026-12-26T07:08:00+09:00",
-     "by": "the-today.com"
+     "title": "[이슈체크] 한국은행 세종 이전, 첫발부터 '삐걱'…사전 협의 공방에 노...",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333182",
+     "t": "2026-12-26T07:50:00+09:00",
+     "by": "thepublic.kr"
     },
     {
-     "title": "코스피 외국인 비중 8개월만에 최저…새해 다시 돌아올까",
-     "link": "https://www.yna.co.kr/view/AKR20261225019100008?input=1195m",
-     "t": "2026-12-26T07:05:00+09:00",
-     "by": "yna.co.kr"
+     "title": "한은 '세종行 반발'에 '지역 홀대론'까지…기관 이전 갈등 골머리",
+     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2323119",
+     "t": "2026-12-26T07:31:00+09:00",
+     "by": "daejonilbo.com"
     },
     {
-     "title": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데",
-     "link": "https://www.mk.co.kr/article/12243092",
-     "t": "2026-12-26T07:04:00+09:00",
-     "by": "mk.co.kr"
+     "title": "\"세종에선 일 못하나\" vs \"중앙은행 독립성 문제\"…한은 이전 쟁점은",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923780",
+     "t": "2026-12-26T06:00:00+09:00",
+     "by": "newsis.com"
     },
     {
-     "title": "[2027 대전망] 코스피 , 다시 구천피 간다…점진적 상승 기대",
-     "link": "https://news.dealsitetv.com/articles/180384",
-     "t": "2026-12-26T07:02:00+09:00",
-     "by": "dealsitetv.com"
+     "title": "공무원 노후자금 굴리는 공제회도 이전 “투자 기회 줄어… 10년간 8조 ...",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/26/SCVEUR2UTJDGZG4NFUGOSTHTOQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-26T00:39:00+09:00",
+     "by": "chosun.com"
     },
     {
-     "title": "“어디서 코스닥 투자했다 말도 못해”...올해 코스피 24%, 코스닥 -20%",
-     "link": "https://www.mk.co.kr/article/12243088",
-     "t": "2026-12-26T06:36:00+09:00",
-     "by": "mk.co.kr"
+     "title": "[사설] 반발 거센 공공기관 이전…3~4개 지역으로 집중 검토하길",
+     "link": "https://www.hankyung.com/article/2026122524451",
+     "t": "2026-12-26T00:20:00+09:00",
+     "by": "hankyung.com"
     }
    ]
   },
@@ -315,6 +351,12 @@
    "name": "증시",
    "count": 15,
    "items": [
+    {
+     "title": "코스피 ·반도체·방산 내년 향방은…한국투자증권, 26~27일 증시 전망 특...",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333226",
+     "t": "2026-12-26T07:48:00+09:00",
+     "by": "thepublic.kr"
+    },
     {
      "title": "한국투자증권, 26~27일 '2027 증시 대전망' 특집 방송",
      "link": "http://www.kdfnews.com/news/articleView.html?idxno=192748",
@@ -338,84 +380,42 @@
      "link": "http://www.joseilbo.com/news/news_read.php?uid=582616&class=53&grp=",
      "t": "2026-12-26T06:01:00+09:00",
      "by": "joseilbo.com"
-    },
-    {
-     "title": "[오늘의 경제뉴스] 美 증시는 연말 '산타랠리' 기대… 코스피 는 '반도체...",
-     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12383",
-     "t": "2026-12-26T05:16:00+09:00",
-     "by": "newsverse.kr"
     }
    ]
   },
   {
-   "name": "아파트",
-   "count": 15,
+   "name": "반도체",
+   "count": 12,
    "items": [
     {
-     "title": "서울 12개구 아파트 값 하락…전셋값은?",
-     "link": "https://news.bizwatch.co.kr/article/real_estate/2026/12/24/0038",
-     "t": "2026-12-26T07:07:00+09:00",
-     "by": "bizwatch.co.kr"
+     "title": "코스피 ·반도체·방산 내년 향방은…한국투자증권, 26~27일 증시 전망 특...",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333226",
+     "t": "2026-12-26T07:48:00+09:00",
+     "by": "thepublic.kr"
     },
     {
-     "title": "“아파트는 꿈도 못 꿔” 2030 생존 매수…빌라도 4억 넘었다",
-     "link": "https://www.joongang.co.kr/article/25490936",
-     "t": "2026-12-26T07:00:00+09:00",
-     "by": "joongang.co.kr"
+     "title": "'빚투' 열기, 다시 불 붙는다...반도체·기술주 대신 '이 업종'",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612260003&t=NN",
+     "t": "2026-12-26T07:43:00+09:00",
+     "by": "wowtv.co.kr"
     },
     {
-     "title": "[뉴시스 선정 국내 10대 뉴스]서울 아파트 값 상승세 꺾였다…강남3구발...",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922694",
-     "t": "2026-12-26T06:10:00+09:00",
-     "by": "newsis.com"
+     "title": "\"반도체 호황 언제 끝날지 몰라\"…재경부, 15년 묵은 서발법에 사활",
+     "link": "https://www.news1.kr/economy/trend/6398576",
+     "t": "2026-12-26T07:05:00+09:00",
+     "by": "news1.kr"
     },
     {
-     "title": "‘천룡인 아파트 방지법’ 발의됐지만…플랫폼 대책은 여전히 제자리",
-     "link": "https://www.kukinews.com/article/view/kuk202612240059?mtm_campaign=naver",
-     "t": "2026-12-26T06:02:00+09:00",
-     "by": "kukinews.com"
+     "title": "美, 中 AI 추격에 반도체 빗장…기술격차 최대 2.5개월 더 벌린다",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582620&class=42&grp=",
+     "t": "2026-12-26T07:03:00+09:00",
+     "by": "joseilbo.com"
     },
     {
-     "title": "월급 200만원 간호사의 ‘27억’… 아파트 3채 판 이유",
-     "link": "https://www.segye.com/newsView/20261226500473?OutUrl=naver",
-     "t": "2026-12-26T05:02:00+09:00",
-     "by": "segye.com"
-    }
-   ]
-  },
-  {
-   "name": "국민연금",
-   "count": 11,
-   "items": [
-    {
-     "title": "국민연금, 급등장에 풀었던 빗장 다시 건다…내 노후자금엔 득일까 [증...",
-     "link": "https://www.fnnews.com/news/202612260028200378",
-     "t": "2026-12-26T06:41:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "“은퇴 후에도 월 10만 원 국민연금 납부하면 이익입니다”[은퇴 레시피...",
-     "link": "https://www.donga.com/news/Economy/article/all/20261226/135267867/2",
-     "t": "2026-12-26T01:43:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "[인사] 국민연금 공단(1월 1일자)",
-     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452906",
-     "t": "2026-12-26T01:08:00+09:00",
-     "by": "jeonmin.co.kr"
-    },
-    {
-     "title": "국민연금, 내년 국내 주식 비중 상한 24.8%…환 헤지 조치는 내년 말까지",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437130",
-     "t": "2026-12-26T00:28:00+09:00",
-     "by": "dailysportshankook.co.kr"
-    },
-    {
-     "title": "[사설] 국민연금 국내주식한도 축소…시황 좇는 자산배분 계속할 건가",
-     "link": "https://www.hankyung.com/article/2026122524441",
-     "t": "2026-12-26T00:20:00+09:00",
-     "by": "hankyung.com"
+     "title": "[경제 포커스] 물가 높이는 반도체, 전 세계 금리 변수로 부상",
+     "link": "https://biz.chosun.com/policy/policy_sub/2026/12/26/ZLIC67BDRBDEDHQC3R4IOMUQS4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-26T06:01:00+09:00",
+     "by": "biz.chosun.com"
     }
    ]
   }

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-26 01:08 (한국 시간)
+갱신: 2026-12-26 02:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 101건) · 많이 다룬 방향: 절약
 - **전기요금** (생활비·절약, 기사 68건) · 많이 다룬 방향: 절약, 주의
@@ -34,6 +34,7 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- 뉴질랜드 와이헤모, 엘니뇨 대비 물 절약 요청 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=430345
 - [건강꿀팁] 겨울철 '코피' 지혈 방법, 병원에 가야 하는 기준 6가지 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186465
 - 신혼집을 좀 일찍 샀을 뿐인데요...가산세까지요?[세금, 그 후] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01079126645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 난방 비 아끼고 문화 인프라 만끽…새로운 생활거점, 도서관은 '핫하다' (tf.co.kr) https://news.tf.co.kr/read/life/2405662.htm
@@ -53,4 +54,3 @@
 - 농사용 전기요금 4년 새 2배 육박…"전력제도 새로 짜야" (m-economynews.com) https://www.m-economynews.com/news/article.html?no=74707
 - 한파에 수도계량기 동파 주의… 수도 얼었을 때 확인할 것은 (rapportian.com) https://www.rapportian.com/news/articleView.html?idxno=244105
 - 와인 따다가 망쳤다고요?...오프너 없이도 코르크 따는 '꿀팁' (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186417
-- “후드 끈이 또 빠졌네”… 세탁 전 양끝을 가볍게 묶으세요 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=430104

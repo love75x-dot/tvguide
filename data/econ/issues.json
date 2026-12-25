@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:08:39.180362+09:00",
+ "updated": "2026-12-26T02:10:45.679103+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
@@ -58,11 +58,11 @@
   },
   {
    "name": "부동산 호재",
-   "count": 14,
+   "count": 13,
    "pinned": true,
    "items": [
     {
-     "title": "원도심 마트는 문 닫고 떠나는데… 신도시 는 495억 창고형 할인점 기대...",
+     "title": "원도심 마트는 닫히는데… 신도시 는 대형 할인점 기대감",
      "link": "https://www.hidomin.com/news/articleView.html?idxno=735392",
      "t": "2026-12-26T00:48:00+09:00",
      "by": "hidomin.com"
@@ -150,7 +150,7 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 31,
+   "count": 32,
    "pinned": true,
    "items": [
     {
@@ -158,6 +158,12 @@
      "link": "https://weekly.chosun.com/news/articleView.html?idxno=61071",
      "t": "2026-12-25T23:25:00+09:00",
      "by": "weekly.chosun.com"
+    },
+    {
+     "title": "신입 연봉 1억7000만원, 베테랑은 9억…美서 귀해진 이 직업",
+     "link": "https://www.joongang.co.kr/article/25490860",
+     "t": "2026-12-25T22:57:00+09:00",
+     "by": "joongang.co.kr"
     },
     {
      "title": "\"40대, 고용을 바랄 수 없다\"… 월급 끊긴 싱글맘의 배당주 투자 전략",
@@ -194,12 +200,6 @@
      "link": "http://www.phmbc.co.kr/www/news/desk_news?idx=206095&mode=view",
      "t": "2026-12-25T20:42:00+09:00",
      "by": "phmbc.co.kr"
-    },
-    {
-     "title": "월급 200만원 간호사 27억 자산 형성…부토리, 아파트 4채 매수한 재테크...",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309444",
-     "t": "2026-12-25T20:38:00+09:00",
-     "by": "topstarnews.net"
     }
    ]
   },
@@ -352,6 +352,12 @@
    "count": 13,
    "items": [
     {
+     "title": "“은퇴 후에도 월 10만 원 국민연금 납부하면 이익입니다”[은퇴 레시피...",
+     "link": "https://www.donga.com/news/Economy/article/all/20261226/135267867/2",
+     "t": "2026-12-26T01:43:00+09:00",
+     "by": "donga.com"
+    },
+    {
      "title": "[인사] 국민연금 공단(1월 1일자)",
      "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452906",
      "t": "2026-12-26T01:08:00+09:00",
@@ -374,48 +380,42 @@
      "link": "https://www.dailian.co.kr/news/view/1731708/?sc=Naver",
      "t": "2026-12-26T00:11:00+09:00",
      "by": "dailian.co.kr"
-    },
-    {
-     "title": "[광화문·뷰] 국민연금 이사장의 선 넘는 ‘지방 이전’ 훈수",
-     "link": "https://www.chosun.com/opinion/column/2026/12/25/JBXNCVQ2QNFLBNYTYHZES7I7YA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-25T23:51:00+09:00",
-     "by": "chosun.com"
     }
    ]
   },
   {
-   "name": "마도 송산",
-   "count": 7,
+   "name": "코스피",
+   "count": 13,
    "items": [
     {
-     "title": "화성시, '마도~송산 고속화도로' 13.5㎞ 민자적격성 조사 의뢰",
-     "link": "https://www.etnews.com/20261225000157",
-     "t": "2026-12-25T22:28:00+09:00",
-     "by": "etnews.com"
+     "title": "증권사 코스피 전망의 오차…5,500 예상했지만 9,300 돌파",
+     "link": "http://www.kjdaily.com/article.php?aid=1798211604696356276",
+     "t": "2026-12-26T00:16:00+09:00",
+     "by": "kjdaily.com"
     },
     {
-     "title": "화성특례시, KDI에 '(가칭) 마도~송산 고속화도로 민간투자사업' 적격성...",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2035375",
-     "t": "2026-12-25T21:30:00+09:00",
-     "by": "m-i.kr"
+     "title": "코스피 내년 전망은? 국내 증권사 '최고 9000' vs 월가 '7000선'",
+     "link": "https://www.theguru.co.kr/news/article.html?no=111455",
+     "t": "2026-12-26T00:02:00+09:00",
+     "by": "theguru.co.kr"
     },
     {
-     "title": "출퇴근·물류 막히는 화성…마도~송산 새길 검증, 동탄 나들목 조사",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726071",
-     "t": "2026-12-25T17:00:00+09:00",
-     "by": "newsfreezone.co.kr"
+     "title": "\"단일 종목 레버리지ETF, 코스피 하락 속도 키웠다\"…이광수의 비판",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919401",
+     "t": "2026-12-26T00:00:00+09:00",
+     "by": "newsis.com"
     },
     {
-     "title": "화성특례시, 마도~송산 잇는 13.5㎞ 고속화도로 추진…민자사업 본격 검...",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=151165",
-     "t": "2026-12-25T14:16:00+09:00",
-     "by": "tournews21.com"
+     "title": "존리 \" 코스피 5만 못 갈 이유 없다\"…노후 준비하려면 주식 '장기 투자'",
+     "link": "https://www.newsis.com/view/NISX20261223_0003921153",
+     "t": "2026-12-26T00:00:00+09:00",
+     "by": "newsis.com"
     },
     {
-     "title": "정명근 화성시장, 마도~송산 13.5㎞ 고속화도로 추진...동서 교통망 잇는...",
-     "link": "https://www.ajunews.com/view/20261225133755458",
-     "t": "2026-12-25T13:42:00+09:00",
-     "by": "ajunews.com"
+     "title": "[증권가H] 증권가, 내년 코스피 최고 9000 전망 등",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898455",
+     "t": "2026-12-25T23:22:00+09:00",
+     "by": "hansbiz.co.kr"
     }
    ]
   }

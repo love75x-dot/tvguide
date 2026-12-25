@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-26 01:08 (한국 시간)
+갱신: 2026-12-26 02:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 50건) · 많이 다룬 방향: 에 좋은, 부작용
 - **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 에 좋은, 부작용, 효능, 먹는 법
@@ -18,6 +18,8 @@
 - **당뇨** (질환·증상, 기사 4건)
 
 ## 최근 24시간 건강 소식
+- "상한 것 먹어봐" 기안84, '면역력 저하' 던에 저세상 조언 (osen.co.kr) http://www.osen.co.kr/article/G1112928081
+- “각설탕 10개 먹는 셈”… 내과 의사가 경고한 ‘당류 폭탄 음료’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302975.html
 - 겨울철 배뇨장애, 남성은 전립선·여성은 방광 건강 살펴야 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612260102003?pt=nv
 - 코로나 안 걸린 기안84, 감기 달고 사는 던에 파격 조언 “상한 걸 먹어... (newsen.com) https://www.newsen.com/news_view.php?uid=202612252009526110
 - [ 건강 꿀팁] 겨울철 '코피' 지혈 방법, 병원에 가야 하는 기준 6가지 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186465
@@ -46,5 +48,3 @@
 - '착한 아이' 아니면 '나쁜 아이'…산타할아버지, 그 통계 맞나요? (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122516493558861
 - "안 먹던 채소 먹으니 가스"…장 건강 망치는 최악 습관 [건강!톡] (hankyung.com) https://www.hankyung.com/article/2026122522607
 - “영하 16도까지 떨어진다는데”…한파에 혈압 부담 키우는 행동 3가지 (kormedi.com) https://kormedi.com/?p=2931091
-- '쇼닥터'가 던진 질문…질병 위험과 공포마케팅의 경계 (fins.co.kr) http://www.fins.co.kr/news/articleView.html?idxno=111123
-- 약 먹어도 겨울엔 튄다…찬바람 불면 쑥 오르는 혈압 주의보 (kyeonggi.com) https://www.kyeonggi.com/article/20261221580099

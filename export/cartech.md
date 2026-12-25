@@ -1,14 +1,14 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-26 01:08 (한국 시간)
+갱신: 2026-12-26 02:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **전기차** (언론사 42곳)
+   - 전기차 ‘캐즘’ 딛고 반등 국내 신차 4대 중 1대꼴 https://www.donga.com/news/Economy/article/all/20261226/135268345/2
    - “미국 전기차 바닥찍었다” 내년 반등 전망 https://www.joongang.co.kr/article/25490906
    - [사설]끝이 보이는 전기차 캐즘… 이젠 속도전에 초격차 싸움 https://www.donga.com/news/Opinion/article/all/20261225/135268310/2
-   - 전기차 8대 실은 트럭에 불…中 대학생 4명이 맨 뒤 차량 빼내 모두 지켰... https://www.wikitree.co.kr/articles/1186455
 2. **자율주행** (언론사 32곳)
+   - 운전대 잡은 사람 없이 씽씽... 자율주행 버스 전국 확산 https://www.ytn.co.kr/_ln/0115_202612260137319274
    - 손배찬 시장, 자율주행 버스 ‘파주로’ 시승…안전·GTX-A 환승 점검 https://view.asiae.co.kr/article/2026122520475866635
    - 제주도, 현대차 등 5개사와 자율주행 실증·안전 관리 체계 구축 https://www.mtnews.net/news/articleView.html?idxno=26936
-   - 아우디·카리아드, 독일 아우토반 '레벨4 자율주행 ' 실도로 시험 승인 https://www.etnews.com/20261225000044
 3. **현대차** (언론사 33곳)
    - 현대차 , 러시아서 8천억대 금융자산 운용⋯연 868억원 이자수익 https://www.autodaily.co.kr/news/articleView.html?idxno=603244
    - [우리 집 패밀리카 안전성은?②] 美서 안전벨트 바꾼 현대차 …한국서 파... https://www.theguru.co.kr/news/article.html?no=111547
@@ -50,10 +50,10 @@
    - "휘청거리며 횡설수설"…만취 운전에 오토바이 운전자 '참변' https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590152.html
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 91곳)
-   - 관세청, 여행자 세관신고 웹 해킹 ..86만명 개인정보 유출 추정 http://www.breaknews.com/1264168
-   - 네이버클라우드 공공기관용 서비스 해킹 …관리자 정보 유출 https://biz.sbs.co.kr/article_hub/20000355050?division=NAVER
-   - 네이버클라우드 해킹 공격 https://www.bntnews.co.kr/article/view/bnt202612260005
+1. **해킹** (언론사 93곳)
+   - 관세청 세관신고 사이트 해킹 …입국자 86만명 개인정보 유출 https://www.donga.com/news/Economy/article/all/20261226/135268343/2
+   - 네이버클라우드 해킹 …민간·금융·공공 전체 고객 임시 인증키 무효화 https://www.thelec.kr/news/articleView.html?idxno=67409
+   - [뉴스이슈&비즈] 4대 금융지주 새해 3대 키워드… AI 혁신·서민금융·해킹... http://www.issuenbiz.com/news/articleView.html?idxno=83026
 2. **사이버** (언론사 18곳)
    - 해킹 에 사이버 보험 시장 커지는데··· 개인정보 배상책임보험료는 감... https://www.womaneconomy.co.kr/news/articleView.html?idxno=262787
    - [단독] 네이버 클라우드 사이버 공격‥고객사 정보 유출 https://imnews.imbc.com/replay/2026/nwdesk/article/10003220_37004.html
@@ -76,6 +76,8 @@
    - 트럼프, 中 반도체 규제법 서명한다…中 “강력한 대응 조치 나설 것” https://www.sedaily.com/article/20131086?ref=naver
 
 ## 최근 자동차·오토바이 소식
+- 전기차 ‘캐즘’ 딛고 반등 국내 신차 4대 중 1대꼴 (donga.com) https://www.donga.com/news/Economy/article/all/20261226/135268345/2
+- 운전대 잡은 사람 없이 씽씽... 자율주행 버스 전국 확산 (ytn.co.kr) https://www.ytn.co.kr/_ln/0115_202612260137319274
 - “미국 전기차 바닥찍었다” 내년 반등 전망 (joongang.co.kr) https://www.joongang.co.kr/article/25490906
 - “지식 재산 잃고 싶지 않다면 中에 공장 세우지 말라” (chosun.com) https://www.chosun.com/culture-life/book/2026/12/26/ISGUXNA7MBGXZGUSR65NU473PQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 안 팔리는 책 산더미라도, 10% 이상 할인 못하는 까닭 (joongang.co.kr) https://www.joongang.co.kr/article/25490877
@@ -94,10 +96,18 @@
 - 전기차 8대 실은 트럭에 불…中 대학생 4명이 맨 뒤 차량 빼내 모두 지켰... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186455
 - “한국에도 수입 좀” 연비 28.2km/L에 1000만원짜리 경차 (thedrive.co.kr) https://thedrive.co.kr/news/newsview.php?ncode=1065619597842615
 - 리듬 타고 D.O. 친필 사인 받자… 도경수 게임 '슈퍼스타 디오' 팬들과 ... (xportsnews.com) https://www.xportsnews.com/article/2232199
-- 성탄절 빌라 화재 로 7명 부상...옥상에서 구조 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612252220312043
-- "휘청거리며 횡설수설"…만취 운전에 오토바이 운전자 '참변' (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590152.html
 
 ## 최근 IT 소식
+- 삼성전자, 2027년 HBM 점유율 40%로 SK하이닉스 추월…엔비디아 의존이 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186472
+- 채굴사 AI 용량 1.5GW 가동…라이엇은 계약 1,151MW 중 25MW만 임대료 낸... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186471
+- 명절에 치던 고스톱으로 저승을 돌파한다! '사신 고스톱' 스토브 출시 (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229616
+- 쏟아지는 ‘ AI 비서’… 쇼핑몰-배달앱 제휴 등 시장 선점 치열 (donga.com) https://www.donga.com/news/Economy/article/all/20261225/135267573/2
+- 관세청 세관신고 사이트 해킹 …입국자 86만명 개인정보 유출 (donga.com) https://www.donga.com/news/Economy/article/all/20261226/135268343/2
+- AI 보안 위협에 비트코인 가격 45% 뚝… 내년 목표가 ‘반토막’ (donga.com) https://www.donga.com/news/Economy/article/all/20261225/135267564/2
+- 소설을 읽다가 AI가 감상을 건넨다? 닌텐도 스위치 신작 '비스트 게이트... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229611
+- 네이버클라우드 해킹 …민간·금융·공공 전체 고객 임시 인증키 무효화 (thelec.kr) https://www.thelec.kr/news/articleView.html?idxno=67409
+- [뉴스이슈&비즈] 4대 금융지주 새해 3대 키워드… AI 혁신·서민금융·해킹... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=83026
+- 칠레 구리광산 산성용액 유출 비상…농경지 3만2천㏊ 영향 (yna.co.kr) https://www.yna.co.kr/view/AKR20261226000800009?input=1195m
 - 동료가 죽어도 알려주지 않는다… 4인 협동 공포 게임 '고스트 헌트' 출... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229607
 - 관세청도 뚫렸다, 세관신고 웹 86만명 개인정보 유출 (joongang.co.kr) https://www.joongang.co.kr/article/25490909
 - “사기 피해금 찾아준다”… 연말 2차 사기 주의보 (koreadaily.com) https://www.koreadaily.com/article/20261225080009448
@@ -108,13 +118,3 @@
 - 네이버클라우드 공공기관용 서비스 해킹 …관리자 정보 유출 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355050?division=NAVER
 - “장르 대신 ‘소리 성분’으로 찾는다”… AI 음악 검색 판 바꾸는 케이... (venturesquare.net) https://www.venturesquare.net/1140177/
 - 증권사 코스피 전망의 오차…5,500 예상했지만 9,300 돌파 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1798211604696356276
-- 네이버클라우드 해킹 공격 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612260005
-- 바이낸스 월렛, 해킹 피해 구제기금 100만달러 조성…'전액 보상'은 장담... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855203
-- 머스크 “3.6T 모델 학습 시작”… 서비스 하기엔 커 다른 모델 가르치는... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186460
-- 네이버클라우드 해킹 피해…공공기관 관리자 이메일·전화번호 유출 (etnews.com) https://www.etnews.com/20261226000001
-- 현금·종이지도·식량 챙겨라… AI 가 부른 ‘아날로그 유턴’ (joongang.co.kr) https://www.joongang.co.kr/article/25490868
-- [통신리뷰] LG유플러스, 차량용 AI 에이전트 '익시 드라이빙' 출시 (12월4... (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111545
-- [주간사모펀드] '10조 굴리는' IMM도 전주행…토종 PEF 지방 거점 확대 (tf.co.kr) https://news.tf.co.kr/read/economy/2405439.htm
-- "자정 지나면 비행기 떨어진다"…세기말 뒤흔든 'Y2K 대소동'[그때 그 사... (newsis.com) https://www.newsis.com/view/NISX20261224_0003923329
-- 네이버클라우드 해킹 정황… 정보 유출 규모? (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16309477
-- 군부대 경비 민간인이 맡는다…한국군 경비체계 대전환 (dt.co.kr) https://www.dt.co.kr/article/12102408?ref=naver

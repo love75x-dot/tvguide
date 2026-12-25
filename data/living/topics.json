@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T11:59:15.863181+09:00",
+ "updated": "2026-12-25T13:10:47.515240+09:00",
  "topics": [
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 147,
+   "count": 136,
    "angles": [
     "절약",
     "주의"
@@ -85,7 +85,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 80,
+   "count": 77,
    "angles": [
     "주의",
     "절약"
@@ -130,6 +130,12 @@
    "angles": [],
    "items": [
     {
+     "title": "[권형필 변호사의 판결일지] 관리단을 부정해도 관리비 납부 의무는 남...",
+     "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113580",
+     "t": "2026-12-25T12:14:00+09:00",
+     "by": "aptn.co.kr"
+    },
+    {
      "title": "한국농어촌공사 무진장지사, 6개 현장 환경 관리비 의혹에 '준공·향후 개...",
      "link": "http://www.ttlnews.com/news/articleView.html?idxno=3175516",
      "t": "2026-12-24T14:12:00+09:00",
@@ -152,12 +158,6 @@
      "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095427",
      "t": "2026-12-23T17:14:00+09:00",
      "by": "kyongbuk.co.kr"
-    },
-    {
-     "title": "충남도, 아파트 관리비 비교 통계 담은 '공동주택 관리 편람' 발간",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098767",
-     "t": "2026-12-23T15:42:00+09:00",
-     "by": "shinailbo.co.kr"
     }
    ]
   },
@@ -205,7 +205,7 @@
   {
    "name": "트리",
    "kind": "인테리어·가구",
-   "count": 7,
+   "count": 6,
    "angles": [],
    "items": [
     {
@@ -316,6 +316,46 @@
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897474",
      "t": "2026-12-23T08:44:00+09:00",
      "by": "hansbiz.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "정리",
+   "kind": "정리·수납",
+   "count": 5,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[위키꿀팁] '우엉' 갈변 막는 법, 물에 담그는 시간과 손질 순서 정리",
+     "link": "https://www.wikitree.co.kr/articles/1186374",
+     "t": "2026-12-25T12:40:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "유품 정리 하다 나온 25년 전 포켓몬 카드…상자 하나에 7500만원 ‘대박...",
+     "link": "https://www.segye.com/newsView/20261223510808?OutUrl=naver",
+     "t": "2026-12-23T21:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "“손님 온다고? 얼른 짐 숨겨”... 한국인 정리 습관 어떻길래",
+     "link": "https://www.chosun.com/economy/2026/12/23/CKEJHXYMQZELPCBJKWNDJSAORE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-23T14:02:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "물건 찾는 데만 하루 40분…한국인 정리 습관 어떻길래",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230071&t=NN",
+     "t": "2026-12-23T12:33:00+09:00",
+     "by": "wowtv.co.kr"
+    },
+    {
+     "title": "손님 온다고? 일단 숨겨!…오븐도 수납장으로 활용 한국인 ‘ 정리 기술...",
+     "link": "https://www.khan.co.kr/article/202612231003001",
+     "t": "2026-12-23T10:03:00+09:00",
+     "by": "khan.co.kr"
     }
    ]
   },
@@ -449,38 +489,6 @@
      "link": "http://www.techholic.co.kr/news/articleView.html?idxno=224172",
      "t": "2026-12-22T14:48:00+09:00",
      "by": "techholic.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "정리",
-   "kind": "정리·수납",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "유품 정리 하다 나온 25년 전 포켓몬 카드…상자 하나에 7500만원 ‘대박...",
-     "link": "https://www.segye.com/newsView/20261223510808?OutUrl=naver",
-     "t": "2026-12-23T21:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "“손님 온다고? 얼른 짐 숨겨”... 한국인 정리 습관 어떻길래",
-     "link": "https://www.chosun.com/economy/2026/12/23/CKEJHXYMQZELPCBJKWNDJSAORE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-23T14:02:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "물건 찾는 데만 하루 40분…한국인 정리 습관 어떻길래",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230071&t=NN",
-     "t": "2026-12-23T12:33:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "손님 온다고? 일단 숨겨!…오븐도 수납장으로 활용 한국인 ‘ 정리 기술...",
-     "link": "https://www.khan.co.kr/article/202612231003001",
-     "t": "2026-12-23T10:03:00+09:00",
-     "by": "khan.co.kr"
     }
    ]
   },
@@ -625,32 +633,6 @@
    ]
   },
   {
-   "name": "인테리어",
-   "kind": "인테리어·가구",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "LX하우시스, 'LX Z:IN 플래그십'서 크리스마스·연말 인테리어 체험 행사",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364870",
-     "t": "2026-12-22T14:06:00+09:00",
-     "by": "biztribune.co.kr"
-    },
-    {
-     "title": "LX하우시스, 'LX Z:IN 플래그십'서 연말 체험형 인테리어 행사 개최",
-     "link": "https://www.kpinews.kr/newsView/1065587161969812",
-     "t": "2026-12-22T13:28:00+09:00",
-     "by": "kpinews.kr"
-    },
-    {
-     "title": "LX하우시스, '디아망 트리' 보고 3층서 주방 고르고…연말 인테리어 저...",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308113",
-     "t": "2026-12-22T12:18:00+09:00",
-     "by": "financialpost.co.kr"
-    }
-   ]
-  },
-  {
    "name": "조명",
    "kind": "인테리어·가구",
    "count": 3,
@@ -788,6 +770,26 @@
    ]
   },
   {
+   "name": "인테리어",
+   "kind": "인테리어·가구",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "LX하우시스, 'LX Z:IN 플래그십'서 크리스마스·연말 인테리어 체험 행사",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364870",
+     "t": "2026-12-22T14:06:00+09:00",
+     "by": "biztribune.co.kr"
+    },
+    {
+     "title": "LX하우시스, 'LX Z:IN 플래그십'서 연말 체험형 인테리어 행사 개최",
+     "link": "https://www.kpinews.kr/newsView/1065587161969812",
+     "t": "2026-12-22T13:28:00+09:00",
+     "by": "kpinews.kr"
+    }
+   ]
+  },
+  {
    "name": "창틀",
    "kind": "청소·세탁",
    "count": 2,
@@ -874,20 +876,6 @@
      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331006",
      "t": "2026-12-22T19:30:00+09:00",
      "by": "pointdaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "미세먼지",
-   "kind": "계절 살림",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "서울 미세먼지 집중관리도로 하루 4회 이상 청소",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=429395",
-     "t": "2026-12-24T19:10:00+09:00",
-     "by": "vegannews.co.kr"
     }
    ]
   }

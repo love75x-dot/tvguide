@@ -1,21 +1,32 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-25 11:59 (한국 시간)
+갱신: 2026-12-25 13:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 51건) · 많이 다룬 방향: 에 좋은, 부작용
-- **혈당** (질환·증상, 기사 28건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
+- **독감** (질환·증상, 기사 52건) · 많이 다룬 방향: 에 좋은, 부작용
+- **혈당** (질환·증상, 기사 29건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 에 좋은
 - **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 먹는 법, 부작용
 - **염증** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 효능
-- **유산균** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법
+- **유산균** (영양제, 기사 12건)
+- **폐암** (질환·증상, 기사 12건)
 - **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
-- **감기** (질환·증상, 기사 9건) · 많이 다룬 방향: 효능
+- **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 먹는 법
+- **감기** (질환·증상, 기사 10건) · 많이 다룬 방향: 효능
 - **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
-- **유방암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
-- **김치** (식품·제철, 기사 6건)
 - **대장암** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 에 좋은
+- **김치** (식품·제철, 기사 5건)
 - **비염** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 먹는 법
+- **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- 비 맞으면서 삽질하더니…던, 상의 탈의하고 맨몸 운동까지('나혼산') (tenasia.co.kr) https://www.tenasia.co.kr/article/2026122520774
+- 던, 고난도 맨몸 운동과 옹기 매립… "옛 방식을 너무 해 보고 싶었다" ... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1750993
+- '나혼산' 던, 겨울 감기 막는 맨몸 운동 루틴 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16309263
+- 루푸스 환자, 중성지방· 혈당 지수 높을수록 우울증·불안장애 동반 가... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633726
+- 샌디에이고 독감 확산 비상…양성률 4년 새 최고치 (koreadaily.com) https://www.koreadaily.com/article/20261224194804999
+- 비타민D 부족 성인 43%…20대 68.7%, 흡연자는 절반 넘어 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855115
+- 위고비·마운자로, 체중 감량 효과 유지하며 메스꺼움 줄일 수 있을까 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633724
+- 연말연시 모임…건강상태 따라 주의사항도 달라요 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103134
+- 포항세명기독병원, ‘췌장암·급성 담낭 질환 ’ 시민건강클리닉 개최 (kbmaeil.com) https://www.kbmaeil.com/article/20261225500076
 - “설탕 줄였더니 음식이 맛없다?”…감칠맛 살리고 풍미 더하는 ‘이 식... (kormedi.com) https://kormedi.com/?p=2930171
 - "냉동 블루베리도 좋다?"... 의외로 심장에 좋은 음식 6가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71891
 - "고기 먹어도 되나, 술 한 잔은?"…항암치료 중 송년회 가이드 (sportschosun.com) https://www.sportschosun.com/life/2026-12-25/202612250100145320010902
@@ -37,12 +48,3 @@
 - 건강해지려다 오히려 몸 망쳐…“운동도 지나치면 독이 된다” (kormedi.com) https://kormedi.com/?p=2931567
 - 심장이 내는 불규칙 신호 놓치지 말아야…“뇌졸중 위험 5배 높여” [건... (hani.co.kr) https://www.hani.co.kr/arti/hanihealth/medical/1293651.html
 - 가슴 두근거림·불편감…심장이 내는 불규칙 신호 놓치지 말아야 [건강... (hani.co.kr) https://www.hani.co.kr/arti/hanihealth/medical/1293651.html
-- RSV 감염증 표본감시기관 입원환자 500명 넘어 (busan.com) https://www.busan.com/view/busan/view.php?code=2026122509562889684
-- [이호빈의 건강노트] 선물 보따리 짊어진 산타…허리·어깨·무릎은 괜... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122314385726196
-- 당뇨병 혈당 관리 , 스마트폰 자동 맞춤형 운동 지도 효과적 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261225029238157
-- 불안이 일상을 흔들면 불안장애 의심…치료와 정확한 진단 중요 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01423526645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 세개의시선, 뼈 건강 지키는 법 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612250104
-- 위고비·마운자로, 식욕 너무 떨어지면 위험⋯일본, 부작용 경고 강화 (kormedi.com) https://kormedi.com/?p=2931561
-- 옵티젠, 프리미엄 100억 유산균 선물 ‘마스터컬렉션 프로바이오틱스 트... (gosiweek.com) https://www.gosiweek.com/article/1065596949136836
-- “세포 건강하게 한다” 강수정, 매일 아침 ‘이것’ 마시던데… 뭐지? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301567.html
-- "우리나라 식품 이 제일 안전해"…'이 얼굴들' 덕분 (newsis.com) https://www.newsis.com/view/NISX20261222_0003919521

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:59:15.863181+09:00",
+ "updated": "2026-12-25T13:10:47.515240+09:00",
  "all": [
   {
    "name": "개인정보 유출",
@@ -39,8 +39,20 @@
   },
   {
    "name": "해킹",
-   "count": 42,
+   "count": 43,
    "items": [
+    {
+     "title": "잇단 해킹 에 지갑 연 기업들…사이버보험, 11개월 만에 작년 추월",
+     "link": "https://www.etnews.com/20261225000045",
+     "t": "2026-12-25T13:07:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "해킹 사고에 기업들 사이버보험료 늘었다… 작년 연간 규모 돌파",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3460584",
+     "t": "2026-12-25T13:00:00+09:00",
+     "by": "newscj.com"
+    },
     {
      "title": "서울대병원 환자 개인정보 유출 …카드 결제 서비스 업체 해킹",
      "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590037.html",
@@ -58,24 +70,12 @@
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517904",
      "t": "2026-12-25T10:20:00+09:00",
      "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "잇단 해킹 에 기업들 부랴부랴…사이버보험료 '급증'",
-     "link": "https://biz.sbs.co.kr/article_hub/20000355031?division=NAVER",
-     "t": "2026-12-25T10:09:00+09:00",
-     "by": "biz.sbs.co.kr"
-    },
-    {
-     "title": "해킹 사고에 기업 손실은 보험 방어…고객 피해 배상은 ‘외면’",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026122510050465186",
-     "t": "2026-12-25T10:06:00+09:00",
-     "by": "busan.com"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 23,
+   "count": 22,
    "items": [
     {
      "title": "SK하이닉스, 내년 AI·반도체 펀드에 100억 달러 출자",
@@ -114,6 +114,12 @@
    "count": 14,
    "items": [
     {
+     "title": "美 규제에 SK하이닉스 떠난 뉴욕…13일 만에 마이크론이 깃발 꽂았다[bi...",
+     "link": "https://www.sedaily.com/article/20130820?ref=naver",
+     "t": "2026-12-25T13:01:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
      "title": "SK하이닉스 ‘강남 시대’ 연다…신사옥 추진, 르메르디앙호텔 부지 매...",
      "link": "https://www.munhwa.com/article/11641236?ref=naver",
      "t": "2026-12-25T11:13:00+09:00",
@@ -136,19 +142,19 @@
      "link": "https://biz.heraldcorp.com/article/10980159?ref=naver",
      "t": "2026-12-25T08:31:00+09:00",
      "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "코스피 1만 시대 다시 거론…삼성전자·SK하이닉스 상승 이어갈까",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517889",
-     "t": "2026-12-25T07:32:00+09:00",
-     "by": "pinpointnews.co.kr"
     }
    ]
   },
   {
    "name": "트럼프",
-   "count": 14,
+   "count": 15,
    "items": [
+    {
+     "title": "트럼프, 중국 AI 칩 통제 강화 예고…엔비디아 수출 전략 시험대",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855114",
+     "t": "2026-12-25T12:38:00+09:00",
+     "by": "jemin.com"
+    },
     {
      "title": "트럼프, 중국 AI 칩 규제 법안에 서명 예정",
      "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726799",
@@ -172,12 +178,6 @@
      "link": "https://biz.chosun.com/international/international_general/2026/12/25/EE44W6PUNVAPRMVOWLGYM4I6HI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
      "t": "2026-12-25T09:28:00+09:00",
      "by": "biz.chosun.com"
-    },
-    {
-     "title": "[AI 예측] 트럼프 ‘서명하겠다’…AI칩 거부권 15%로 58%p 추락",
-     "link": "http://coinreaders.com/281104",
-     "t": "2026-12-25T08:26:00+09:00",
-     "by": "coinreaders.com"
     }
    ]
   },

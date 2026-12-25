@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-26 04:10 (한국 시간)
+갱신: 2026-12-26 05:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **전기차** (언론사 43곳)
    - 현대차부터 포르쉐까지, 셀럽들이 선택한 전기차 5 https://www.gqkorea.co.kr/2026/12/26/%ed%98%84%eb%8c%80%ec%b0%a8%eb%b6%80%ed%84%b0-%ed%8f%ac%eb%a5%b4%ec%89%90%ea%b9%8c%ec%a7%80-%ec%85%80%eb%9f%bd%eb%93%a4%ec%9d%b4-%ec%84%a0%ed%83%9d%ed%95%9c-%ec%a0%84%ea%b8%b0%ec%b0%a8-5/?utm_source=naver&utm_medium=partnership
@@ -50,10 +50,10 @@
    - "휘청거리며 횡설수설"…만취 운전에 오토바이 운전자 '참변' https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590152.html
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 93곳)
+1. **해킹** (언론사 94곳)
+   - AI 해킹 급증에 기업들 '발등의 불'…사이버패키지보험 45% 급등 https://www.jasm.co.kr/news/view/329182/?sc=Naver
    - 마이나포털 해킹 , 일본 30만명 개인정보 샜나…마이넘버 9000명·계좌 1만... https://www.jemin.com/news/articleView.html?idxno=855210
    - 관세청 세관신고 사이트 해킹 …입국자 86만명 개인정보 유출 https://www.donga.com/news/Economy/article/all/20261226/135268343/2
-   - 네이버클라우드 해킹 …민간·금융·공공 전체 고객 임시 인증키 무효화 https://www.thelec.kr/news/articleView.html?idxno=67409
 2. **사이버** (언론사 18곳)
    - 해킹 에 사이버 보험 시장 커지는데··· 개인정보 배상책임보험료는 감... https://www.womaneconomy.co.kr/news/articleView.html?idxno=262787
    - [단독] 네이버 클라우드 사이버 공격‥고객사 정보 유출 https://imnews.imbc.com/replay/2026/nwdesk/article/10003220_37004.html
@@ -76,6 +76,7 @@
    - 트럼프, 中 반도체 규제법 서명한다…中 “강력한 대응 조치 나설 것” https://www.sedaily.com/article/20131086?ref=naver
 
 ## 최근 자동차·오토바이 소식
+- [핫이슈] 日 자동차, 상반기 중국서 478억엔 순회수…2005년 이후 최대 (the-today.com) https://www.the-today.com/news/articleView.html?idxno=95737
 - 현대차부터 포르쉐까지, 셀럽들이 선택한 전기차 5 (gqkorea.co.kr) https://www.gqkorea.co.kr/2026/12/26/%ed%98%84%eb%8c%80%ec%b0%a8%eb%b6%80%ed%84%b0-%ed%8f%ac%eb%a5%b4%ec%89%90%ea%b9%8c%ec%a7%80-%ec%85%80%eb%9f%bd%eb%93%a4%ec%9d%b4-%ec%84%a0%ed%83%9d%ed%95%9c-%ec%a0%84%ea%b8%b0%ec%b0%a8-5/?utm_source=naver&utm_medium=partnership
 - 혼다, 닛산 지분 '수%' 인수 검토… 전기차 배터리 협력 조건 (news1.kr) https://www.news1.kr/world/northeast-asia/6398916
 - 전기차 ‘캐즘’ 딛고 반등 국내 신차 4대 중 1대꼴 (donga.com) https://www.donga.com/news/Economy/article/all/20261226/135268345/2
@@ -95,9 +96,17 @@
 - 희토류 광산 없는 韓 후공정에도 기회가 왔다···LS전선이 주목한 '광... (womaneconomy.co.kr) https://www.womaneconomy.co.kr/news/articleView.html?idxno=262761
 - 日, AI반도체·게임 등 17개 성장전략에 5년간 민관 160조엔 투자 확정 (livebiz.today) https://www.livebiz.today/news/articleView.html?idxno=208071
 - 공장 7곳 폐쇄 '생존위기' 日닛산…도요타·혼다에 SOS (news1.kr) https://www.news1.kr/world/international-economy/6398903
-- 전기차 8대 실은 트럭에 불…中 대학생 4명이 맨 뒤 차량 빼내 모두 지켰... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186455
 
 ## 최근 IT 소식
+- 아너 윈 H7, CPU만 코어 울트라 7 251HX로 교체…보조금 적용하면 9,599위... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186477
+- [핫이슈] AI로 빨라진 사이버공격, 수법은 그대로…11월 랜섬웨어 1123건... (the-today.com) https://www.the-today.com/news/articleView.html?idxno=95738
+- AI 해킹 급증에 기업들 '발등의 불'…사이버패키지보험 45% 급등 (jasm.co.kr) https://www.jasm.co.kr/news/view/329182/?sc=Naver
+- 스마트폰 이을 스마트안경…시장 확장성은 개인정보 보호 문턱에 달려 (g-enews.com) https://www.g-enews.com/view.php?ud=202612251402595126fda4f5ab74_1
+- [증권사 CEO 전광판] 순익 1조 시대 연 엄주성 키움증권 대표…리테일 ... (news2day.co.kr) https://www.news2day.co.kr/article/20261224500010
+- [2026결산-⑥ 게임 ] 넥슨·크래프톤·펄어비스, 글로벌 성과…'서브컬처... (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5099258
+- "세종 이사는 어렵고..." 의외의 수혜지는 이곳? 직장인들 주목하는 이... (mt.co.kr) https://www.mt.co.kr/estate/2026/12/26/2026122414362182330
+- 삼성전자 갤럭시 , 7년 보안·저장장치 연동으로 승부…보급형까지 장기... (g-enews.com) https://www.g-enews.com/view.php?ud=202612251853583292fbbec65dfb_1
+- 공공 클라우드도 뚫렸다…네이버클라우드 “관리자 계정 일부 피해” (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122604191235357
 - 홍콩 첫 스테이블코인 면허 발급…아시아 규제, 한국·일본·대만까지 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186476
 - 2035년 39조 원대 스포츠 웨어러블…소니는 데이터 사고, 삼성·애플은 ... (g-enews.com) https://www.g-enews.com/view.php?ud=202612251842127533fbbec65dfb_1
 - 유조선 5척 피격된 이라크…천궁-II 결제 지연 틈타 튀르키예·프랑스 공... (g-enews.com) https://www.g-enews.com/view.php?ud=20261225184853692fbbec65dfb_1
@@ -109,12 +118,3 @@
 - 낮에는 농사짓고 밤에는 좀비를 막는다! 협동 농장 경영 게임 '나다스' ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229620
 - 전역한 25세 백수가 미소녀로 변했다! 인방 미연시 '스트림 러브' 펀딩 ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229619
 - 플라톤(LAT), 무단 발행 사고 일주일 만에 메인넷 정상화…첫 배치 소각 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855209
-- 삼성전자, 2027년 HBM 점유율 40%로 SK하이닉스 추월…엔비디아 의존이 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186472
-- 채굴사 AI 용량 1.5GW 가동…라이엇은 계약 1,151MW 중 25MW만 임대료 낸... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186471
-- 명절에 치던 고스톱으로 저승을 돌파한다! '사신 고스톱' 스토브 출시 (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229616
-- 쏟아지는 ‘ AI 비서’… 쇼핑몰-배달앱 제휴 등 시장 선점 치열 (donga.com) https://www.donga.com/news/Economy/article/all/20261225/135267573/2
-- 관세청 세관신고 사이트 해킹 …입국자 86만명 개인정보 유출 (donga.com) https://www.donga.com/news/Economy/article/all/20261226/135268343/2
-- AI 보안 위협에 비트코인 가격 45% 뚝… 내년 목표가 ‘반토막’ (donga.com) https://www.donga.com/news/Economy/article/all/20261225/135267564/2
-- 소설을 읽다가 AI가 감상을 건넨다? 닌텐도 스위치 신작 '비스트 게이트... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229611
-- 네이버클라우드 해킹 …민간·금융·공공 전체 고객 임시 인증키 무효화 (thelec.kr) https://www.thelec.kr/news/articleView.html?idxno=67409
-- [뉴스이슈&비즈] 4대 금융지주 새해 3대 키워드… AI 혁신·서민금융·해킹... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=83026

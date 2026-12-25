@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-26 04:10 (한국 시간)
+갱신: 2026-12-26 05:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 조권, '양성애자' 구용규와 크리스마스도 함께 "너는 소중해" (기사 1건) https://news.nate.com/view/20261225n13650
 - '눈 밑 지방재배치' 이영지 맞아? 살까지 쏙…배꼽티 소화한 아이돌 미... (기사 1건) https://news.nate.com/view/20261225n13719
@@ -7,7 +7,7 @@
 - '내일 재혼' 서인영, 퉁퉁 부은 눈에 쌍꺼풀 수술 결심 "안 그래도 다... (기사 1건) https://news.nate.com/view/20261225n13468
 - '45세 새신부' 김자연, 70세 ♥삼성전자 고문 남편과 첫 크리스마스…... (기사 1건) https://news.nate.com/view/20261225n12538
 - "또 고쳤나?" 쌍꺼풀·코 성형 고백…다시 불거진 '박민영' 성형 논란 (기사 1건) https://news.nate.com/view/20261225n08641
-- '뼈말라 앙상' 온유, 생기 돌아온 얼굴…16년만 샤이니 완전체 ('SBS가요... (기사 2건) https://news.nate.com/view/20261225n12910
+- '뼈말라 앙상' 온유, 생기 돌아온 얼굴…16년만 샤이니 완전체 ('SBS가요... (기사 3건) https://news.nate.com/view/20261225n12910
 - "기괴하다" 김원효, 영정사진 앞 셀카 올렸다가…추모 방식 두고 갑론을박 (기사 1건) https://news.nate.com/view/20261225n11315
 - 子 열애 모르던 母…'미우새' 하차 수순, 허경환 母子 청문회 D-2 [Oh!쎈... (기사 1건) https://news.nate.com/view/20261225n12337
 - 하정우♥차정원, 결혼 후 첫 크리스마스부터 달달하네…여행 중 투샷 포착 (기사 1건) https://news.nate.com/view/20261225n13585
@@ -19,10 +19,12 @@
 - [TD포토] 있지 채령 '미친 각선미' (기사 1건) https://news.nate.com/view/20261225n08225
 - 굳은 표정의 안유진…생방송 중 레이저 테러 당해[MD이슈] (기사 1건) https://news.nate.com/view/20261225n02577
 - 세면대에 소변 본 남편…참다못한 아내는 망치로 깨부쉈다 (기사 2건) https://news.nate.com/view/20261225n02174
-- '재산 1조설' 리사, 한국·미국·태국 집 3채…"75억 성북동 집, 이모님이 ... (기사 2건) https://news.nate.com/view/20261225n13937
+- '재산 1조설' 리사, 한국·미국·태국 집 3채…"75억 성북동 집, 이모님이 ... (기사 4건) https://news.nate.com/view/20261225n13937
 - 베복 이희진 맞아? 투턱 잡힌 후덕 근황…간미연 "50㎏ 넘지 마" 잡도리 (... (기사 1건) https://news.nate.com/view/20261225n04792
 
 ## 최근 연예 기사
+- [AI연예가] 에일리 이혼부터 아이유 인스타그램 댓글창 폐쇄까지 (뉴스핌) https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Ha1dURVJFazA2MUNLR0h6dzRvbDZJVmRUWGNaNEY5V0JLSk5ocEZpNm5GajNQcEd5bks2SGVObGcxUlIzM2JObUVtVG1YMXI2dm1tNmk5TGpTVVlk?oc=5
+- 이게 드디어 방영된다니… 2027년 공개되는 범죄 스릴러 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBacUlITDRJVEp5czR4Qld0LW1aU1RoMURtWGVuVGIxakhpdWh4bUJHZ2xhbk90ZDJTd0UwTmdWcmJ3Q3hZZFcwN240b0hERGdyUG95bHZB?oc=5
 - “겁이 없는 건가 오만한 건가?” 권해효, 부사장 제안 거절한 장나라에 김혜윤 걸고 협박♨ (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMiiAFBVV95cUxONzdBOFBDUFpVMlY4Zk8xRnJycFAzQXJhbjVjX0U5MC0ybGl5NGQ3dWg4WWZIWkRtRVloSDZ4ZVc2RE0tdGsyZUEzUXdzN2laRWd1ekxhSGNka2x6RUJVeUl6ckpmbXFzWGdtR3FPUEFJY3BoZ2p1d0Exa3k0aFpJMXlUM2dEb0VS?oc=5
 - 영화보다 낫다 vs 돈벌이용 리메이크…드라마 ‘해리 포터’ 해외 평가는? (ER 이코노믹리뷰) https://news.google.com/rss/articles/CBMibEFVX3lxTE1jZUJoMzB5eTVUb185UEs5bDhnMTYya1NBLXI1S1lkYmJYM2JsOHhYZ0xuZVpBa3V3M3hUeVpVOTlxd1pFNmFfZExuT3o0SEU4WThmOW04QkRoWWxkMWpIbjg4RTZiSzdMU3Uycw?oc=5
 - 골프와 인생을 잇는 AI 창작 드라마…'퇴물이라 불린 남자'의 제작 이야기 (유스연합) https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RU0VJbmstdW1xS2NRQmFNZ3dNT0ZodVlBbUk3dEl4d05iYTB1ZW5qMHFzdUpyVmN5NnpYRGdPWGtVT2pIWXp6UjRnSnZYRGFIZVFB?oc=5
@@ -42,6 +44,7 @@
 - 굿파트너2 : [충격 엔딩] 장나라, 김혜윤 도와주기 위해 숨겨왔던 사실 고백! (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTE9Bci1WYklqSGdFQmIwUUNmNGZnR3ZJbWFhZlcyeTZDM29HcVJtYThVdnpOdWpuMmFNRkVJSnlLbkVNSWVENFNsVEtUUVBmbklreGczSk91a2dHRFFtRjNQOEJ1bjFBTXFicTk2YW1OVjMwVGJQYjFj?oc=5
 - 블랙핑크 리사, K-드라마 마니아였네…"요즘 '100일의 거짓말' 보는 중" (비서진) (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HYnpicDlEVU50UGJnbkQ1QzhaWU1adU1NX2NTbjlIa1BVRU94NnlMTHItOEJJOHFNcmZ4XzZ3V1FxNmJzVjNwWnNfVW5DUUtRcUxIbg?oc=5
 - 김신영, 할머니 레시피로 봄동전&수정과 준비...빗소리에 맛도 두 배 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE43SmpvNlFoY2NhQ0FuUlJ1aThHeVE2amY5WERZdjkzYVVHQzBmR3JnNEdIX1cxX1lmTDd6QjVnWWtmc3FMSGs3RTl0NHJIQ0xVblNmb2lyVDZWVlkzaVJtWlAxTzBxUQ?oc=5
+- ‘굿파트너2’ 장나라, 父 상대로 상간남 소송? “권해효가 내 친부” (서플 뉴스) https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EUG85cXVKYjg5VFkxd3RqVUFKWUp2ckJQUGktcFRmNEdIVTBzclRIdldyNDRSSy1uZXd5WDNiX05YUV8zSHYwTE5SZFg1dTJRNjY1eTNZU2xNVTNq?oc=5
 - 파울 신, AI 기술 활용한 글로벌 K-드라마 제작 사업에 도전 (한국AI부동산신문) https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zX3l4Wm1Da1JjdFZmaHFEcFg5RG1NcG5hTlN2NWNMM3RCelBKc0xlZXV5a2NSbEZGT1NvakdMUExjR1daSzlzWUlPbFU?oc=5
 - 블랙핑크 리사, '대장금'→'100일의 거짓말'까지…韓드라마 섭렵 (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTE03V2JnVTVkT3NYT0VrcmdFM1h3UEk0SzJKc2h3b1JzT2JubG1qSnFXYXJoWmVaQlRPMHBsOXN6VnJheDJ5VWw5YUs5RG5nVTA2SnhZWU5VRUNuSnZtc2VFTw?oc=5
 - 김용빈, '인생아 고마웠다'로 감성폭발 무대...진심 담은 위로에 울컥 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE04aUFGbktyaW5QRDVoMk9JMTUydmR0aktuQkdQX3NYWFZlbTZibkcyeVMtem95VWFnYjAwR1IwYWZWUFJ5LWRhbTgyenZpdE5wQjNZdnZNY1ItX0V1cE9EcTZlVWttdw?oc=5
@@ -50,6 +53,3 @@
 - [포토] 있지 류진, 우아함 있지 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE15WjFhQjN6V1pROTdJcFM4azF1X0dpa1A0NzF4cWxPdTF0VmJRTWhrRkNldnN6ZkJmY0g0UTR2RUlKcF9rS3E0SUhtMUJsRnBreE9jdXNqaDJJdS05WldrVQ?oc=5
 - 장나라, 김혜윤에 권해효와 관계 밝혀..."김석훈 내 친부에요" 大충격 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vZk9LQ2ZLbG5rTjNpU1Q1WHJHeExCUm5WUUlEdGdZS2FrQVZ1SFBHLVlhVU42VlQ2eFN6VV94TkNXeDJoWWxwUnVWaW9QM2dGREpUWnpyTkRpbHlLM1E0ekFKQUR3QQ?oc=5
 - 허찬미, '대박 날 테다' 선곡해 강렬 퍼포먼스...모두에게 대박 기운 전달 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEenYxYVFuaDlNNjhrSVk2V0VkTkUwVVZJUWpUdDBydm9sSFlDMFdDX2x1UVo0SElRaDE3dXBKTlctQ3UwVFVnTWF4eHRRQkh1bzNwb21MZUstTnp6YnhUMUV1OUY3dw?oc=5
-- '굿파트너2' 김혜윤, 장나라에 반발 "그만두겠다"[★밤TView] (스타뉴스) https://news.google.com/rss/articles/CBMiggFBVV95cUxOZTltQVdUVTNXNXR6UTlEWGRiMktBVnB2V2pma2FjQnpXaElPal9SLWZvSndZZklvNWI4SzJLS0FTU2xTdWlPTF9CbFlMa255MmJCUWFja0ZjUHFRTVhWZzUzZ2ZlUERuZE5wNDZNQkQyNkViZUdqZGJpTmNBelBXRF93?oc=5
-- 양은이네, MBC 금토드라마 ‘너의 그라운드’ 제작지원 참여 (피앤피뉴스) https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtSW1zQTRHdGtFYk1UR3FjUzkxZjl3RTROOGpGWVc4UkQ5WEM4MmRldW1ZVl83T1NTVHpGSk1zM2hKZmhYRHozM0pGeE9PTzZiUi0xdUZ5VlNtcElTZWfSAVZBVV95cUxOWDV0cTJMMngxd1F2TDdUR1J5VThQWDlCd3lUMEwwN1BYbDhMNldrcllrajdJT1FNRlFFVEtISUVFX09FWmFuWTNhRm5QNzcxVTloN2tTQQ?oc=5
-- 굿파트너2 : 장나라, 어렵게 증거 모아 이혼 사건 의뢰하는 김혜윤에게 단호한 거절 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTE1RNjVYQkNHb19qNlVKVEY0bFVpWllWeW4tWUZoc1RKcTFiaFFpWkVSV0Y4YnIxM0lUdHlBQTRFRVNxaElub0NqUGUyNllUcXlIYWZNUWt5T2pjOUtIVXhrS2VtanVOd1JwUG4waUxtVTdQTDN4VTk0?oc=5

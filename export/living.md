@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-26 04:10 (한국 시간)
+갱신: 2026-12-26 05:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 101건) · 많이 다룬 방향: 절약
+- **김장** (계절 살림, 기사 100건) · 많이 다룬 방향: 절약
 - **전기요금** (생활비·절약, 기사 68건) · 많이 다룬 방향: 절약, 주의
-- **난방** (계절 살림, 기사 55건) · 많이 다룬 방향: 주의, 절약
+- **난방** (계절 살림, 기사 54건) · 많이 다룬 방향: 주의, 절약
 - **동파** (계절 살림, 기사 11건) · 많이 다룬 방향: 주의, 추천
 - **관리비** (생활비·절약, 기사 8건)
 - **트리** (인테리어·가구, 기사 7건)
@@ -34,6 +34,7 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- 전 재산 6300만원인데 비행기는 무조건 1등석…김장훈이 돈을 쓰는 방식 (segye.com) https://www.segye.com/newsView/20261214515615?OutUrl=naver
 - 뉴질랜드 와이헤모, 엘니뇨 대비 물 절약 요청 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=430345
 - [건강꿀팁] 겨울철 '코피' 지혈 방법, 병원에 가야 하는 기준 6가지 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186465
 - 신혼집을 좀 일찍 샀을 뿐인데요...가산세까지요?[세금, 그 후] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01079126645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
@@ -53,4 +54,3 @@
 - 주헌, 크리스마스 트리 앞 깜찍 겨울 감성 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16309402
 - 농사용 전기요금 4년 새 2배 육박…"전력제도 새로 짜야" (m-economynews.com) https://www.m-economynews.com/news/article.html?no=74707
 - 한파에 수도계량기 동파 주의… 수도 얼었을 때 확인할 것은 (rapportian.com) https://www.rapportian.com/news/articleView.html?idxno=244105
-- 와인 따다가 망쳤다고요?...오프너 없이도 코르크 따는 '꿀팁' (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186417

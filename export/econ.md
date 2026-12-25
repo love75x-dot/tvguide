@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-26 04:10 (한국 시간)
+갱신: 2026-12-26 05:10 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 32곳)
    - 한승훈 경기도의원, '평택 30분 이동권' 위한 외곽순환도로 구축 논의 https://www.etnews.com/20261225000159
@@ -13,26 +13,26 @@
    - 한일 외교장관 통화(12.25) 결과 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795399&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-25&endDate=2026-12-25&srchWord=&period=
    - 성탄절 연휴 강추위 대비, 한파 재난 위기경보 '주의' 단계 격상 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795402&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-25&endDate=2026-12-25&srchWord=&period=
    - [설명] 이제 혁신도시 기업의 입주와 성장, 공공기관 협업 등 전 과정을 지원합니다 https://www.korea.kr/briefing/actuallyView.do?newsId=148978781
-4. **월급·생활 속 경제** (언론사 32곳)
+4. **월급·생활 속 경제** (언론사 31곳)
+   - 월급 200만원 간호사의 ‘27억’…아파트 3채 판 이유 https://www.segye.com/newsView/20261226500473?OutUrl=naver
    - 월급 200만원 받던 93년생 간호사…4년 만에 자산 27억 일군 비결 https://weekly.chosun.com/news/articleView.html?idxno=61071
    - 신입 연봉 1억7000만원, 베테랑은 9억…美서 귀해진 이 직업 https://www.joongang.co.kr/article/25490860
-   - "40대, 고용을 바랄 수 없다"… 월급 끊긴 싱글맘의 배당주 투자 전략 https://www.newsis.com/view/NISX20261225_0003924012
-5. **성탄절** (언론사 28곳)
+5. **성탄절** (언론사 29곳)
+   - 나이지리아 성탄절 '쌀 나눔 소문'에 압사 참사…최소 19명 사망·12명 부... https://www.jemin.com/news/articleView.html?idxno=855221
    - 달러-원, 성탄절 한산한 분위기 속 1,330원 후반대 https://news.einfomax.co.kr/news/articleView.html?idxno=4451335
    - 5년 새 케이크값 31% '껑충'…성탄절·연말 물가 부담 https://www.daejonilbo.com/news/articleView.html?idxno=2323115
-   - 성탄절 부모 장보러 나간 새 3남매 참변…장애인·기초수급 가정 https://www.munhwa.com/article/11641288?ref=naver
 6. **주택 화재** (언론사 11곳)
    - 장흥 주택 화재 삼남매 참변…손잡고 등교하던 아이들, 마을의 눈물 https://www.topstarnews.net/news/articleView.html?idxno=16309453
    - 장흥 주택 화재로 세 남매 숨져…복지 지원받던 가정의 비극 https://www.mediafine.co.kr/news/articleView.html?idxno=97434
    - '성탄절 비극' 장흥 주택 화재로 초등생 3남매 사망(종합2보) https://www.newsis.com/view/NISX20261225_0003924107
-7. **주일미군 분담금** (언론사 11곳)
+7. **주일미군 분담금** (언론사 10곳)
    - 다음은 한국 차례인가…트럼프 압박에 주일미군 분담금 대폭 인상한 일... https://nownews.seoul.co.kr/news/newsView.php?id=20261225601012&wlog_tag3=naver
    - 日, 주일미군 분담금 57% 증액 https://www.hankyung.com/article/2026122524421
    - 일본, 주일미군 분담금 57% 인상…5년간 13조7000억원 부담 https://news.tf.co.kr/read/world/2405648.htm
-8. **아파트** (언론사 17곳)
+8. **아파트** (언론사 16곳)
+   - 월급 200만원 간호사의 ‘27억’… 아파트 3채 판 이유 https://www.segye.com/newsView/20261226500473?OutUrl=naver
    - 올 겨울 전남 광주 아파트 시장 곤두박질…5주째 하락 https://www.jnilbo.com/news/articleView.html?idxno=90000098155
    - “아파트는 꿈도 못 꿔” 2030, 빌라 생존 매수…가격도 4억원 넘었다 https://www.joongang.co.kr/article/25490867
-   - 울산 아파트 전세 가격 160주 만에 상승 멈춰 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748645&ref=A
 9. **국민연금** (언론사 12곳)
    - “은퇴 후에도 월 10만 원 국민연금 납부하면 이익입니다”[은퇴 레시피... https://www.donga.com/news/Economy/article/all/20261226/135267867/2
    - [인사] 국민연금 공단(1월 1일자) http://www.jeonmin.co.kr/news/articleView.html?idxno=452906
@@ -48,6 +48,18 @@
 - 부산 기장군, 전 군민에 30만원 지급... 내년 2월 1일부터 신청 (마감 2027-04-02) http://www.newskr.kr/news/articleView.html?idxno=109272
 
 ## 최근 24시간 소식
+- 나이지리아 성탄절 '쌀 나눔 소문'에 압사 참사…최소 19명 사망·12명 부... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855221
+- [핫 이슈 ] AI로 빨라진 사이버공격, 수법은 그대로…11월 랜섬웨어 1123건... (the-today.com) https://www.the-today.com/news/articleView.html?idxno=95738
+- 월급 200만원 간호사의 ‘27억’… 아파트 3채 판 이유 (segye.com) https://www.segye.com/newsView/20261226500473?OutUrl=naver
+- 12월 26일 토요일 띠별 오늘의 운세 '온고지신(溫故知新)' (econovill.com) https://www.econovill.com/news/articleView.html?idxno=762268
+- 집값 열쇠는 워싱턴에…美 금리 인하 시점이 내년 집값 좌우 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6627068?utm_source=naver&utm_medium=article&utm_campaign=20261226050037
+- 5만선 다시 넘보는 대만 증시…2027년 기회는 AI 서버 세대교체에 [세계... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261224026437833
+- [김대호 진단] 2027년 재테크...10가지 체크포인트 (g-enews.com) https://www.g-enews.com/view.php?ud=202612260454287289906806b77b_1
+- 전자주총부터 토큰증권까지…2027 달라지는 자본시장 (sidae.com) https://www.sidae.com/article/2026122414085782813
+- "내가 여자로 안 보여?"…유흥업소 중독 남편, 결혼 전에도 양다리 연애 (news1.kr) https://www.news1.kr/society/general-society/6398721
+- “사료만 적으면 될까”…반려견 맡길 때 산책 속도도 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=430430
+- "세종 이사는 어렵고..." 의외의 수혜지는 이곳? 직장인들 주목하는 이... (mt.co.kr) https://www.mt.co.kr/estate/2026/12/26/2026122414362182330
+- 테라 클래식(LUNC), 10.5억 개 보안감사 표결 마감 임박…반대표 99.8% '거... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855216
 - 한화오션·HD현대중공업, '핵잠·그리스 수주전' 두 관문 앞에 섰다 (g-enews.com) https://www.g-enews.com/view.php?ud=202612251836089869fbbec65dfb_1
 - 삼성·SK하이닉스, 코스피 예상 순이익 72% 차지…2027년 반도체 3465조 ... (g-enews.com) https://www.g-enews.com/view.php?ud=202612251816313857fbbec65dfb_1
 - [칼럼] 폭락한 해에도 소비자는 올랐다고 답했다 (farminsight.net) https://www.farminsight.net/news/articleView.html?idxno=17442
@@ -66,15 +78,3 @@
 - 진보 학자도 갈라졌다, 과거 민주당 자문들 “탄핵 우려” (joongang.co.kr) https://www.joongang.co.kr/article/25490916
 - [한국보건 산업 진흥원 2026년 창업도약패키지 선정기업] 탄탄한 기술력을... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612262710d
 - 칩피크설· 금리 …주가는 앞당겨 반영했다 (joongang.co.kr) https://www.joongang.co.kr/article/25490912
-- 달러 올해 7.9% 뛰며 4년래 최대 상승…몸값 높인 원화가치 역주행, 7.8%... (joongang.co.kr) https://www.joongang.co.kr/article/25490911
-- [사설] 출산율 반등, 기업의 역할 더 커져야 (kmib.co.kr) https://www.kmib.co.kr/article/20261225500335
-- [인사] 국민연금 공단(1월 1일자) (jeonmin.co.kr) http://www.jeonmin.co.kr/news/articleView.html?idxno=452906
-- 모기지 수수료 면제 혜택, 업체들이 챙겼다 (koreadaily.com) https://www.koreadaily.com/article/20261225080023163
-- 카드 빚 1조3천억불 육박…빚 부담 줄이는 4가지 방법 (koreadaily.com) https://www.koreadaily.com/article/20261225080030051
-- 가업상속공제 받으려면, 최소 20년 경영해야 (joongang.co.kr) https://www.joongang.co.kr/article/25490907
-- [한 컷 만화로 보는 오늘의 띠별 운세] 2026년 12월 26일 토요일... 나의... (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261226010005253
-- 부모가 성탄선물 사러 간 사이…3남매 참변 (joongang.co.kr) https://www.joongang.co.kr/article/25490904
-- 존 리 존리의부자학교 대표 "주식투자 유일한 목적은 노후준비… 직접투... (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61094
-- 원도심 마트는 문 닫고 떠나는데… 신도시 는 495억 창고형 할인점 기대... (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=735392
-- 원도심 마트는 닫히는데… 신도시 는 대형 할인점 기대감 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=735392
-- 손 야무진 이승택, 고교생때 김일성·스탈린 흉상 의뢰 받아 (joongang.co.kr) https://www.joongang.co.kr/article/25490894

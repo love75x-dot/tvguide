@@ -1,14 +1,14 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-26 04:10 (한국 시간)
+갱신: 2026-12-26 05:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 61건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **손흥민** (축구, 기사 62건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **K리그** (축구, 기사 32건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과, 부상
 - **이강인** (축구, 기사 32건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
 - **오현규** (축구, 기사 29건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **김민재** (축구, 기사 26건) · 많이 다룬 방향: 대표팀, 부상, 이적·계약
+- **김민재** (축구, 기사 27건) · 많이 다룬 방향: 대표팀, 부상, 이적·계약
 - **KBO** (야구, 기사 22건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **이정현** (농구, 기사 19건) · 많이 다룬 방향: 대표팀, 경기 결과
-- **KBL** (농구, 기사 17건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
+- **KBL** (농구, 기사 18건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
 - **김연경** (배구, 기사 17건) · 많이 다룬 방향: 대표팀, 이적·계약
 - **안세영** (기타 종목, 기사 10건) · 많이 다룬 방향: 대표팀
 - **구자욱** (야구, 기사 9건) · 많이 다룬 방향: 이적·계약, 경기 결과
@@ -44,6 +44,14 @@
    - 결국 토트넘 떠나는 히샬리송의 뼈 있는 작별 인사 "나를 실망시킨 이들... https://isplus.com/article/view/isp202612250014
 
 ## 최근 24시간 스포츠 소식
+- '23세 이재현 넌 뭐하니?’…24세 김주원은 310억 잭팟 터뜨렸는데 (maniareport.com) https://www.maniareport.com/view.php?ud=20261226050742212591b55a0d56_19
+- 22년 묵은 대기록 깨졌다! ' KBL 8년차' 워니, 통산 최다 11호 트리플더블... (osen.co.kr) http://www.osen.co.kr/article/G1112928076
+- "충분한 기회 살리지 못했다"…12억 외인 향한 美 냉정한 평가, 이 선수... (xportsnews.com) https://www.xportsnews.com/article/2232249
+- 독일 매체 충격 분석! 김민재 가 '독일 국대' 밀어냈다..."타는 이제 뮌헨... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102817
+- FA 4년이나 단축! 한국·일본 가서 성공하면 이런 메리트가 있다니…ML ... (osen.co.kr) http://www.osen.co.kr/article/G1112928035
+- '경악' 케인 32골→ 손흥민 17골→존슨 18골→히샬리송 12골…토트넘, 최... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026891
+- '에르난데스 데뷔전 더블-더블 폭발' 정관장, KT 꺾고 3연패 탈출…다시... (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41898
+- "아름답다, 훌륭한 선수" 이탈리아서 사랑받는 25세 日 여자배구 국대…... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026902
 - '실전 기회 찾아 떠난다' 김지수, 브렌트퍼드 임대 이적 가능성…구단도... (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41897
 - 15 경기 13골! 21세 미친 괴물 탄생→데뷔 시즌 센세이션, 유럽 빅리그가... (xportsnews.com) https://www.xportsnews.com/article/2232412
 - 두산 99%, KIA 90%, 한화 55%…프로야구 10개 구단 '윈나우 지수' (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61081
@@ -66,11 +74,3 @@
 - 깜짝 발언! 린샤오쥔(임효준) 불거진 루머 일축?...30세 '베테랑' 은퇴 ... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553814865
 - ‘50억’ 박동원 데려간 두산, ‘5년 연속 LG전 열세’ 뒤집을 수 있을까... (osen.co.kr) http://www.osen.co.kr/article/G1112928069
 - 강등 위기마다 팀 구했던 정우영인데…이번엔 자신의 입지마저 걱정할... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701472
-- 배구 유니폼 벗고 아찔한 미니스커트…175cm 미녀 배구 스타, 숨겨왔던 각... (osen.co.kr) http://www.osen.co.kr/article/G1112928080
-- 생애 첫 FA 신청→“수원 남고 싶다” 했는데…합의점 찾고도 지지부진... (osen.co.kr) http://www.osen.co.kr/article/G1112927577
-- '토트넘 이적설 속 5 경기 5골 폭발' 오현규, 선발 복귀하자 시즌 9호골-... (osen.co.kr) http://www.osen.co.kr/article/G1112927643
-- " 김하성 ? 최악의 계약 맞지, 그런데…" 美 매체 이것도 지적했다 (xportsnews.com) https://www.xportsnews.com/article/2232196
-- “한국인이 되고 싶다” 삼성 50홈런 괴물 외인, 진짜 귀화할까…현실 ... (osen.co.kr) http://www.osen.co.kr/article/G1112927922
-- K리그 '트렌드 세터' 강원 정경호 감독 "안주하는 순간 발전은 없다…전... (xportsnews.com) https://www.xportsnews.com/article/2232131
-- 대박 신인 나타났다!…가스공사, 이주영 29점 앞세워 LG 6연승 저지→적... (xportsnews.com) https://www.xportsnews.com/article/2232414
-- 전술부터 멘탈까지 챙기는 AI 코치, 땀은 대신 못 흘려준다 (joongang.co.kr) https://www.joongang.co.kr/article/25490893

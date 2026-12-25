@@ -1,11 +1,11 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-26 02:37 (한국 시간)
+갱신: 2026-12-26 03:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 59건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **손흥민** (축구, 기사 60건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **K리그** (축구, 기사 32건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과, 부상
 - **이강인** (축구, 기사 32건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
 - **오현규** (축구, 기사 28건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **김민재** (축구, 기사 25건) · 많이 다룬 방향: 대표팀, 부상, 이적·계약
+- **김민재** (축구, 기사 26건) · 많이 다룬 방향: 대표팀, 부상, 이적·계약
 - **KBO** (야구, 기사 22건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **이정현** (농구, 기사 19건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **KBL** (농구, 기사 17건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
@@ -44,6 +44,10 @@
    - 결국 토트넘 떠나는 히샬리송의 뼈 있는 작별 인사 "나를 실망시킨 이들... https://isplus.com/article/view/isp202612250014
 
 ## 최근 24시간 스포츠 소식
+- [오피셜] 손흥민 과 충격 결별했는데 결국 너마저! '토트넘 강등 구세주'... (sportschosun.com) https://www.sportschosun.com/football/2026-12-25/202612260100148500011169
+- ' 김민재 선발 출전 의문' 독일 현지 매체 진단…'분데스리가 4위' 바이에... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122523202495062
+- '韓 국가대표 핵심' 황인범, 마침내 벤치 신세 탈출하나...'주전 경쟁자... (sportschosun.com) https://www.sportschosun.com/football/2026-12-25/202612250100148110011144
+- [핌 포커스] 기다림 끝에 찾아온 기회…이유빈·서채현, 백업 세터의 반... (newspim.com) https://www.newspim.com/news/view/20261226000001
 - "그리즈만 축구화나 닦는 수준" 충격 혹평 들은 이강인 , 2027년 대반격 나... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026899
 - 188억 벌고 코카콜라와 거액 계약!…필리핀 스타, 전세계 광고 시장 강타... (xportsnews.com) https://www.xportsnews.com/article/2232162
 - KIA 이래서 15억 투자했나...'리그 1위' 이 선수 가치 더 올라갈까 (xportsnews.com) https://www.xportsnews.com/article/2232393
@@ -70,7 +74,3 @@
 - 한국서 실패하고 떠났는데…前 롯데 투수, 대만서 무려 8년 뛴다! 구단 ... (osen.co.kr) http://www.osen.co.kr/article/G1112928034
 - '300호 트리플크라운' 건강한 정지석? 어떻게 막을건데!...'4128명' 부산 ... (osen.co.kr) http://www.osen.co.kr/article/G1112928007
 - '미국에선 배신자, 중국에선 불매 대상' 中에 금메달 3개 안긴 스키 여제... (osen.co.kr) http://www.osen.co.kr/article/G1112927636
-- "한국행 제안 끔찍" KIA와 재계약 불발→MLB서 17승 거둔 라우어, 또다시... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553815014
-- 대한민국 최연소 프리미어리거의 시련…아시안게임 금메달에도 PL 출전... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701471
-- 서울 삼성, '워니 최다 트리플더블' SK에 1점 차 신승… 3연승으로 공동... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437149
-- [오피셜]히샬리송 나비효과! 오현규 '韓 16호 프리미어리거 탄생' 청신호... (sportschosun.com) https://www.sportschosun.com/football/2026-12-25/202612260100148480011167

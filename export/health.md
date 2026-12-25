@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-26 02:37 (한국 시간)
+갱신: 2026-12-26 03:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 50건) · 많이 다룬 방향: 에 좋은, 부작용
 - **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 에 좋은, 부작용, 효능, 먹는 법
@@ -18,6 +18,7 @@
 - **당뇨** (질환·증상, 기사 4건)
 
 ## 최근 24시간 건강 소식
+- [ 식품 소비행태조사] 고물가에 장바구니부터 줄였다… 식품 주 구입자 87.... (farminsight.net) https://www.farminsight.net/news/articleView.html?idxno=17441
 - 정읍시, 성탄절 대설주의보 발효... 축산농가 재해 예방 '총력' (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=735897
 - "상한 것 먹어봐" 기안84, '면역력 저하' 던에 저세상 조언 (osen.co.kr) http://www.osen.co.kr/article/G1112928081
 - “각설탕 10개 먹는 셈”… 내과 의사가 경고한 ‘당류 폭탄 음료’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302975.html
@@ -47,4 +48,3 @@
 - 이 '장수 식단'에 두가지 더했더니…당뇨병 위험 31% '뚝' [매일 비타민 ] (imaeil.com) https://www.imaeil.com/page/view/2026122410351737013
 - 음주 잦은 때, 유방암 예방 돕는 콩·브로콜리·토마토⋯어떻게 먹을까... (kormedi.com) https://kormedi.com/?p=2931705
 - '착한 아이' 아니면 '나쁜 아이'…산타할아버지, 그 통계 맞나요? (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122516493558861
-- "안 먹던 채소 먹으니 가스"…장 건강 망치는 최악 습관 [건강!톡] (hankyung.com) https://www.hankyung.com/article/2026122522607

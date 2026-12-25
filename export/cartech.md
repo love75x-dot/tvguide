@@ -1,10 +1,10 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-26 02:37 (한국 시간)
+갱신: 2026-12-26 03:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **전기차** (언론사 42곳)
+1. **전기차** (언론사 43곳)
+   - 혼다, 닛산 지분 '수%' 인수 검토… 전기차 배터리 협력 조건 https://www.news1.kr/world/northeast-asia/6398916
    - 전기차 ‘캐즘’ 딛고 반등 국내 신차 4대 중 1대꼴 https://www.donga.com/news/Economy/article/all/20261226/135268345/2
    - “미국 전기차 바닥찍었다” 내년 반등 전망 https://www.joongang.co.kr/article/25490906
-   - [사설]끝이 보이는 전기차 캐즘… 이젠 속도전에 초격차 싸움 https://www.donga.com/news/Opinion/article/all/20261225/135268310/2
 2. **자율주행** (언론사 32곳)
    - 운전대 잡은 사람 없이 씽씽... 자율주행 버스 전국 확산 https://www.ytn.co.kr/_ln/0115_202612260137319274
    - 손배찬 시장, 자율주행 버스 ‘파주로’ 시승…안전·GTX-A 환승 점검 https://view.asiae.co.kr/article/2026122520475866635
@@ -51,9 +51,9 @@
 
 ## 지금 IT 이슈
 1. **해킹** (언론사 93곳)
+   - 마이나포털 해킹 , 일본 30만명 개인정보 샜나…마이넘버 9000명·계좌 1만... https://www.jemin.com/news/articleView.html?idxno=855210
    - 관세청 세관신고 사이트 해킹 …입국자 86만명 개인정보 유출 https://www.donga.com/news/Economy/article/all/20261226/135268343/2
    - 네이버클라우드 해킹 …민간·금융·공공 전체 고객 임시 인증키 무효화 https://www.thelec.kr/news/articleView.html?idxno=67409
-   - [뉴스이슈&비즈] 4대 금융지주 새해 3대 키워드… AI 혁신·서민금융·해킹... http://www.issuenbiz.com/news/articleView.html?idxno=83026
 2. **사이버** (언론사 18곳)
    - 해킹 에 사이버 보험 시장 커지는데··· 개인정보 배상책임보험료는 감... https://www.womaneconomy.co.kr/news/articleView.html?idxno=262787
    - [단독] 네이버 클라우드 사이버 공격‥고객사 정보 유출 https://imnews.imbc.com/replay/2026/nwdesk/article/10003220_37004.html
@@ -76,6 +76,7 @@
    - 트럼프, 中 반도체 규제법 서명한다…中 “강력한 대응 조치 나설 것” https://www.sedaily.com/article/20131086?ref=naver
 
 ## 최근 자동차·오토바이 소식
+- 혼다, 닛산 지분 '수%' 인수 검토… 전기차 배터리 협력 조건 (news1.kr) https://www.news1.kr/world/northeast-asia/6398916
 - 전기차 ‘캐즘’ 딛고 반등 국내 신차 4대 중 1대꼴 (donga.com) https://www.donga.com/news/Economy/article/all/20261226/135268345/2
 - 운전대 잡은 사람 없이 씽씽... 자율주행 버스 전국 확산 (ytn.co.kr) https://www.ytn.co.kr/_ln/0115_202612260137319274
 - “미국 전기차 바닥찍었다” 내년 반등 전망 (joongang.co.kr) https://www.joongang.co.kr/article/25490906
@@ -95,9 +96,10 @@
 - 공장 7곳 폐쇄 '생존위기' 日닛산…도요타·혼다에 SOS (news1.kr) https://www.news1.kr/world/international-economy/6398903
 - 전기차 8대 실은 트럭에 불…中 대학생 4명이 맨 뒤 차량 빼내 모두 지켰... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186455
 - “한국에도 수입 좀” 연비 28.2km/L에 1000만원짜리 경차 (thedrive.co.kr) https://thedrive.co.kr/news/newsview.php?ncode=1065619597842615
-- 리듬 타고 D.O. 친필 사인 받자… 도경수 게임 '슈퍼스타 디오' 팬들과 ... (xportsnews.com) https://www.xportsnews.com/article/2232199
 
 ## 최근 IT 소식
+- 평범한 시민에서 대통령까지! 무료 전략 MMO '에클레시아르' 전투 및 건... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229632
+- 마이나포털 해킹 , 일본 30만명 개인정보 샜나…마이넘버 9000명·계좌 1만... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855210
 - 폐기될 사건 기록 속에 진실이 숨어 있다! 픽셀 추리 게임 '3호실' 출시 ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229623
 - 낮에는 농사짓고 밤에는 좀비를 막는다! 협동 농장 경영 게임 '나다스' ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229620
 - 전역한 25세 백수가 미소녀로 변했다! 인방 미연시 '스트림 러브' 펀딩 ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229619
@@ -116,5 +118,3 @@
 - 관세청도 뚫렸다, 세관신고 웹 86만명 개인정보 유출 (joongang.co.kr) https://www.joongang.co.kr/article/25490909
 - “사기 피해금 찾아준다”… 연말 2차 사기 주의보 (koreadaily.com) https://www.koreadaily.com/article/20261225080009448
 - 관세청, 여행자 세관신고 웹 해킹 ..86만명 개인정보 유출 추정 (breaknews.com) http://www.breaknews.com/1264168
-- 몰려드는 적을 종이처럼 오려낸다! 한 손 액션 로그라이크 '콩알히어로... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229605
-- [2026년 공공기술기반 시장연계 창업탐색 지원사업(TeX-Corps) 원광대학교... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612262694d

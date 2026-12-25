@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-26 02:37 (한국 시간)
+갱신: 2026-12-26 03:08 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 32곳)
    - 한승훈 경기도의원, '평택 30분 이동권' 위한 외곽순환도로 구축 논의 https://www.etnews.com/20261225000159
@@ -33,14 +33,14 @@
    - 올 겨울 전남 광주 아파트 시장 곤두박질…5주째 하락 https://www.jnilbo.com/news/articleView.html?idxno=90000098155
    - “아파트는 꿈도 못 꿔” 2030, 빌라 생존 매수…가격도 4억원 넘었다 https://www.joongang.co.kr/article/25490867
    - 울산 아파트 전세 가격 160주 만에 상승 멈춰 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748645&ref=A
-9. **국민연금** (언론사 13곳)
+9. **국민연금** (언론사 12곳)
    - “은퇴 후에도 월 10만 원 국민연금 납부하면 이익입니다”[은퇴 레시피... https://www.donga.com/news/Economy/article/all/20261226/135267867/2
    - [인사] 국민연금 공단(1월 1일자) http://www.jeonmin.co.kr/news/articleView.html?idxno=452906
    - 국민연금, 내년 국내 주식 비중 상한 24.8%…환 헤지 조치는 내년 말까지 https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437130
 10. **코스피** (언론사 13곳)
    - 증권사 코스피 전망의 오차…5,500 예상했지만 9,300 돌파 http://www.kjdaily.com/article.php?aid=1798211604696356276
    - 코스피 내년 전망은? 국내 증권사 '최고 9000' vs 월가 '7000선' https://www.theguru.co.kr/news/article.html?no=111455
-   - "단일 종목 레버리지ETF, 코스피 하락 속도 키웠다"…이광수의 비판 https://www.newsis.com/view/NISX20261222_0003919401
+   - 존리 " 코스피 5만 못 갈 이유 없다"…노후 준비하려면 주식 '장기 투자' https://www.newsis.com/view/NISX20261223_0003921153
 
 ## 신청 마감 임박
 - 하나히어링 구리센터, 내년 1월까지 보청기 지원금 상담 (마감 2027-01-31) https://siminilbo.co.kr/news/newsview.php?ncode=1160281810089063
@@ -48,6 +48,9 @@
 - 부산 기장군, 전 군민에 30만원 지급... 내년 2월 1일부터 신청 (마감 2027-04-02) http://www.newskr.kr/news/articleView.html?idxno=109272
 
 ## 최근 24시간 소식
+- [칼럼] 폭락한 해에도 소비자는 올랐다고 답했다 (farminsight.net) https://www.farminsight.net/news/articleView.html?idxno=17442
+- [식품소비행태조사] 고 물가 에 장바구니부터 줄였다…식품 주 구입자 87.... (farminsight.net) https://www.farminsight.net/news/articleView.html?idxno=17441
+- 월스트리트 투자은행들 "금, 내년 20% 넘게 뛴다" (fnnews.com) https://www.fnnews.com/news/202612260225460787
 - '공격수 부족' 아스널, 비니시우스 영입 재검토...英유력 매체 보도 (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102814
 - [2026 핫 이슈 ! 방산 분야③] K-방산 호황에 전국 지자체 '방산도시' 경쟁 (goodmorningcc.com) https://www.goodmorningcc.com/news/articleView.html?idxno=458351
 - 바닥 모를 금값, 올해 30% 추락… “내년 반등” vs “박스권 갇혀” (donga.com) https://www.donga.com/news/Economy/article/all/20261225/135267569/2
@@ -75,6 +78,3 @@
 - 손 야무진 이승택, 고교생때 김일성·스탈린 흉상 의뢰 받아 (joongang.co.kr) https://www.joongang.co.kr/article/25490894
 - 공무원 노후자금 굴리는 공제회도 이전 “투자 기회 줄어… 10년간 8조 ... (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/26/SCVEUR2UTJDGZG4NFUGOSTHTOQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 주민 설득해 1630억 청사 지었는데… 5년 만에 지방행 (chosun.com) https://www.chosun.com/national/welfare-medical/2026/12/26/6IIK5SVQ55ANVLCOPR5AIBGB2Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 중국, 역외송금 규정 완화 방침…해외 진출 기업 지원 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355051?division=NAVER
-- 올 겨울 전남 광주 아파트 시장 곤두박질…5주째 하락 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000098155
-- 산타도 무심하시지… (chosun.com) https://www.chosun.com/national/regional/honam/2026/12/26/ZLS5LQWGZFGAVDIQYX2KIR2DG4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news

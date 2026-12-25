@@ -1,18 +1,18 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-26 05:10 (한국 시간)
+갱신: 2026-12-26 06:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **전기차** (언론사 43곳)
    - 현대차부터 포르쉐까지, 셀럽들이 선택한 전기차 5 https://www.gqkorea.co.kr/2026/12/26/%ed%98%84%eb%8c%80%ec%b0%a8%eb%b6%80%ed%84%b0-%ed%8f%ac%eb%a5%b4%ec%89%90%ea%b9%8c%ec%a7%80-%ec%85%80%eb%9f%bd%eb%93%a4%ec%9d%b4-%ec%84%a0%ed%83%9d%ed%95%9c-%ec%a0%84%ea%b8%b0%ec%b0%a8-5/?utm_source=naver&utm_medium=partnership
    - 혼다, 닛산 지분 '수%' 인수 검토… 전기차 배터리 협력 조건 https://www.news1.kr/world/northeast-asia/6398916
    - 전기차 ‘캐즘’ 딛고 반등 국내 신차 4대 중 1대꼴 https://www.donga.com/news/Economy/article/all/20261226/135268345/2
-2. **자율주행** (언론사 32곳)
+2. **자율주행** (언론사 31곳)
    - 운전대 잡은 사람 없이 씽씽... 자율주행 버스 전국 확산 https://www.ytn.co.kr/_ln/0115_202612260137319274
    - 손배찬 시장, 자율주행 버스 ‘파주로’ 시승…안전·GTX-A 환승 점검 https://view.asiae.co.kr/article/2026122520475866635
    - 제주도, 현대차 등 5개사와 자율주행 실증·안전 관리 체계 구축 https://www.mtnews.net/news/articleView.html?idxno=26936
-3. **현대차** (언론사 34곳)
-   - 현대차부터 포르쉐까지, 셀럽들이 선택한 전기차 5 https://www.gqkorea.co.kr/2026/12/26/%ed%98%84%eb%8c%80%ec%b0%a8%eb%b6%80%ed%84%b0-%ed%8f%ac%eb%a5%b4%ec%89%90%ea%b9%8c%ec%a7%80-%ec%85%80%eb%9f%bd%eb%93%a4%ec%9d%b4-%ec%84%a0%ed%83%9d%ed%95%9c-%ec%a0%84%ea%b8%b0%ec%b0%a8-5/?utm_source=naver&utm_medium=partnership
-   - 현대차 , 러시아서 8천억대 금융자산 운용⋯연 868억원 이자수익 https://www.autodaily.co.kr/news/articleView.html?idxno=603244
-   - [우리 집 패밀리카 안전성은?②] 美서 안전벨트 바꾼 현대차 …한국서 파... https://www.theguru.co.kr/news/article.html?no=111547
+3. **현대차** (언론사 37곳)
+   - BYD, EU 현대차·기아 첫 동시 추월...점유율 1년 새 두 배 https://www.ebn.co.kr/news/articleView.html?idxno=1735171
+   - 아틀라스, 텀블링 안하고 작업한다…현대차 다시 'CES 랠리'[종목현미경... https://www.news1.kr/finance/general-stock/6398337
+   - 삼성·LG·현대차, 'AI·로봇'으로 새해 연다! https://www.ytn.co.kr/_ln/0102_202612260551503849
 4. **반도체** (언론사 29곳)
    - SK하이닉스, 내년 AI·반도체 펀드에 13조 현금 출자 https://www.jnilbo.com/news/articleView.html?idxno=90000098244
    - 미국의 대중국 반도체 수출 통제, 한국경제의 운명은? http://www.tongilnews.com/news/articleView.html?idxno=218691
@@ -21,10 +21,10 @@
    - SK하이닉스, 내년 AI·반도체 펀드에 13조 현금 출자 https://www.jnilbo.com/news/articleView.html?idxno=90000098244
    - SK하이닉스, AI·반도체 펀드에 13조4천억 출자…내년 분기별 납입 https://www.gokorea.kr/news/articleView.html?idxno=890557
    - SK하이닉스, AI펀드에 100억달러 https://www.kfenews.co.kr/news/articleView.html?idxno=670735
-6. **로봇** (언론사 16곳)
+6. **로봇** (언론사 18곳)
+   - [새로 나온 책] 로봇이 아닙니다 외 https://www.segye.com/newsView/20261224511588?OutUrl=naver
+   - 삼성·LG·현대차, 'AI·로봇'으로 새해 연다! https://www.ytn.co.kr/_ln/0102_202612260551503849
    - 비트텐서·버추얼 프로토콜 상승…블록체인 로봇 경제 열린다 https://www.pinpointnews.co.kr/news/articleView.html?idxno=517930
-   - 약사 퇴근하면 로봇이 약장 점검…약국에 들어온 피지컬 AI [더긱스] https://www.donga.com/news/It/article/all/20261224/135255973/2
-   - [머니플로우] 반도체 레버리지 빼고 앤트로픽·보안·로봇…‘3년만의 ... https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065580260920884
 
 ## 지금 화제인 차
 - **렉스턴** 기사 101건 · 출시, 사전계약, 가격 공개
@@ -51,9 +51,9 @@
 
 ## 지금 IT 이슈
 1. **해킹** (언론사 94곳)
+   - 세관신고 웹 해킹 …여행자 86만명 개인정보 유출 추정 https://www.kbmaeil.com/article/20261226500006
+   - [깐깐해진 IT보험 ㊦] " 해킹 , 남 일 아니다" 보험 드는 기업들…보험사... https://www.ddaily.co.kr/page/view/2026122413185510747
    - AI 해킹 급증에 기업들 '발등의 불'…사이버패키지보험 45% 급등 https://www.jasm.co.kr/news/view/329182/?sc=Naver
-   - 마이나포털 해킹 , 일본 30만명 개인정보 샜나…마이넘버 9000명·계좌 1만... https://www.jemin.com/news/articleView.html?idxno=855210
-   - 관세청 세관신고 사이트 해킹 …입국자 86만명 개인정보 유출 https://www.donga.com/news/Economy/article/all/20261226/135268343/2
 2. **사이버** (언론사 18곳)
    - 해킹 에 사이버 보험 시장 커지는데··· 개인정보 배상책임보험료는 감... https://www.womaneconomy.co.kr/news/articleView.html?idxno=262787
    - [단독] 네이버 클라우드 사이버 공격‥고객사 정보 유출 https://imnews.imbc.com/replay/2026/nwdesk/article/10003220_37004.html
@@ -76,6 +76,12 @@
    - 트럼프, 中 반도체 규제법 서명한다…中 “강력한 대응 조치 나설 것” https://www.sedaily.com/article/20131086?ref=naver
 
 ## 최근 자동차·오토바이 소식
+- [새로 나온 책] 로봇이 아닙니다 외 (segye.com) https://www.segye.com/newsView/20261224511588?OutUrl=naver
+- 총성 없는 中 첩보전… 서방 기술 노리다 (segye.com) https://www.segye.com/newsView/20261224512528?OutUrl=naver
+- 美서 기아 셀토스 8만1000대 변속기 결함 조사 검토…주행 중 동력 상실... (kpinews.kr) https://www.kpinews.kr/newsView/1065559945351626
+- BYD, EU 현대차·기아 첫 동시 추월...점유율 1년 새 두 배 (ebn.co.kr) https://www.ebn.co.kr/news/articleView.html?idxno=1735171
+- 아틀라스, 텀블링 안하고 작업한다…현대차 다시 'CES 랠리'[종목현미경... (news1.kr) https://www.news1.kr/finance/general-stock/6398337
+- 삼성·LG·현대차, 'AI·로봇'으로 새해 연다! (ytn.co.kr) https://www.ytn.co.kr/_ln/0102_202612260551503849
 - [핫이슈] 日 자동차, 상반기 중국서 478억엔 순회수…2005년 이후 최대 (the-today.com) https://www.the-today.com/news/articleView.html?idxno=95737
 - 현대차부터 포르쉐까지, 셀럽들이 선택한 전기차 5 (gqkorea.co.kr) https://www.gqkorea.co.kr/2026/12/26/%ed%98%84%eb%8c%80%ec%b0%a8%eb%b6%80%ed%84%b0-%ed%8f%ac%eb%a5%b4%ec%89%90%ea%b9%8c%ec%a7%80-%ec%85%80%eb%9f%bd%eb%93%a4%ec%9d%b4-%ec%84%a0%ed%83%9d%ed%95%9c-%ec%a0%84%ea%b8%b0%ec%b0%a8-5/?utm_source=naver&utm_medium=partnership
 - 혼다, 닛산 지분 '수%' 인수 검토… 전기차 배터리 협력 조건 (news1.kr) https://www.news1.kr/world/northeast-asia/6398916
@@ -90,31 +96,25 @@
 - [통신리뷰] LG유플러스, 차량용 AI 에이전트 '익시 드라이빙' 출시 (12월4... (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111545
 - [우리 집 패밀리카 안전성은?②] 美서 안전벨트 바꾼 현대차 …한국서 파... (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111547
 - 기아, '인도네시아 생산' 카렌스 EV 인도 개시…현지화율 80% 달성 (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111541
-- [사설]끝이 보이는 전기차 캐즘… 이젠 속도전에 초격차 싸움 (donga.com) https://www.donga.com/news/Opinion/article/all/20261225/135268310/2
-- [2026 기술경영촉진 컴퍼니빌더 지원형 참여기업 CEO 씨엔티테크·단국대... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612252652d
-- [이브닝컷] 산타랠리 오다 말았나···5300선 문턱서 밀린 코스피 (womaneconomy.co.kr) https://www.womaneconomy.co.kr/news/articleView.html?idxno=262766
-- 희토류 광산 없는 韓 후공정에도 기회가 왔다···LS전선이 주목한 '광... (womaneconomy.co.kr) https://www.womaneconomy.co.kr/news/articleView.html?idxno=262761
-- 日, AI반도체·게임 등 17개 성장전략에 5년간 민관 160조엔 투자 확정 (livebiz.today) https://www.livebiz.today/news/articleView.html?idxno=208071
-- 공장 7곳 폐쇄 '생존위기' 日닛산…도요타·혼다에 SOS (news1.kr) https://www.news1.kr/world/international-economy/6398903
 
 ## 최근 IT 소식
+- 갤럭시 핏4 유출, 화면·배터리 키웠지만 가격은 약 94달러…전작 미국... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186479
+- [증권 Pick] 이번주 신상품 모아보기 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213654
+- 허가부터 온라인 광고까지…내년 의료기기 규제 달라진다 (dailypharm.com) https://www.dailypharm.com/user/news/346105?REFERER=NP
+- 세관신고 웹 해킹 …여행자 86만명 개인정보 유출 추정 (kbmaeil.com) https://www.kbmaeil.com/article/20261226500006
+- “ AI 가 몰래 파일 삭제”… ‘이용자 책임’ 강조하는 AI 에이전트, 피해... (biz.chosun.com) https://biz.chosun.com/it-science/ict/2026/12/26/3F5YD4DN3RDFNARJBJEOV3NUNU/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- [깐깐해진 IT보험 ㊦] " 해킹 , 남 일 아니다" 보험 드는 기업들…보험사... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122413185510747
+- 감정가 404만원 PC가 6680만원에 팔렸다… 메모리값 뛰자 ‘불용 PC’도... (biz.chosun.com) https://biz.chosun.com/topics/topics_social/2026/12/24/SUKENCRIHBFKHPTWWKAF73HLKQ/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- [굿모닝! K리테일] 아모레 라네즈, '쿠키앤밀크 립슬마 세트' 日 출시 …... (goodkyung.com) https://www.goodkyung.com/news/articleView.html?idxno=294819
+- 묻지도 않았는데 광고가 '툭'…카카오 '톡톡박사'의 묘한 선톡 (ebn.co.kr) https://www.ebn.co.kr/news/articleView.html?idxno=1735165
+- 블핑 멤버 묻자 “로제·마라·찜닭”…진짜 AI 밀어낸 ‘가짜 AI ’ 정체 (joongang.co.kr) https://www.joongang.co.kr/article/25490928
+- 현금·종이지도·식량 챙겨라…세계는 ‘72시간 생존가방’ 싸는 중 (joongang.co.kr) https://www.joongang.co.kr/article/25490926
+- [금융 게시판] 카카오뱅크, 글로벌 금융 AI 학회서 우수 논문상…토스뱅... (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213636
+- [4th리포트] 스마트폰 다음은 AI 글라스?…사생활 침해 논란은 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124954
+- '리니지 명가' 엔씨, 서브컬처에 승부수... 신작 10종 선봉에 '아스오라... (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=725752
+- [알쓸다정] 전 세계가 암호를 바꾸기 시작했다…'양자내성암호'란 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=890556
+- [미리보는 CES] 中, AI 물량 공세…K-스타트업, 딥테크로 맞불 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000004154
+- 사이버패키지보험 45% 급증… 개인정보 의무보험은 뒷걸음 (segye.com) https://www.segye.com/newsView/20261225502856?OutUrl=naver
+- [김대호 인물] 크라우드 스트라이크(CrowdStrike) 조지스탁 (g-enews.com) https://www.g-enews.com/view.php?ud=202612251436108028906806b77b_1
 - 아너 윈 H7, CPU만 코어 울트라 7 251HX로 교체…보조금 적용하면 9,599위... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186477
 - [핫이슈] AI로 빨라진 사이버공격, 수법은 그대로…11월 랜섬웨어 1123건... (the-today.com) https://www.the-today.com/news/articleView.html?idxno=95738
-- AI 해킹 급증에 기업들 '발등의 불'…사이버패키지보험 45% 급등 (jasm.co.kr) https://www.jasm.co.kr/news/view/329182/?sc=Naver
-- 스마트폰 이을 스마트안경…시장 확장성은 개인정보 보호 문턱에 달려 (g-enews.com) https://www.g-enews.com/view.php?ud=202612251402595126fda4f5ab74_1
-- [증권사 CEO 전광판] 순익 1조 시대 연 엄주성 키움증권 대표…리테일 ... (news2day.co.kr) https://www.news2day.co.kr/article/20261224500010
-- [2026결산-⑥ 게임 ] 넥슨·크래프톤·펄어비스, 글로벌 성과…'서브컬처... (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5099258
-- "세종 이사는 어렵고..." 의외의 수혜지는 이곳? 직장인들 주목하는 이... (mt.co.kr) https://www.mt.co.kr/estate/2026/12/26/2026122414362182330
-- 삼성전자 갤럭시 , 7년 보안·저장장치 연동으로 승부…보급형까지 장기... (g-enews.com) https://www.g-enews.com/view.php?ud=202612251853583292fbbec65dfb_1
-- 공공 클라우드도 뚫렸다…네이버클라우드 “관리자 계정 일부 피해” (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122604191235357
-- 홍콩 첫 스테이블코인 면허 발급…아시아 규제, 한국·일본·대만까지 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186476
-- 2035년 39조 원대 스포츠 웨어러블…소니는 데이터 사고, 삼성·애플은 ... (g-enews.com) https://www.g-enews.com/view.php?ud=202612251842127533fbbec65dfb_1
-- 유조선 5척 피격된 이라크…천궁-II 결제 지연 틈타 튀르키예·프랑스 공... (g-enews.com) https://www.g-enews.com/view.php?ud=20261225184853692fbbec65dfb_1
-- 삼성·SK하이닉스, 코스피 예상 순이익 72% 차지…2027년 반도체 3465조 ... (g-enews.com) https://www.g-enews.com/view.php?ud=202612251816313857fbbec65dfb_1
-- [기획 시리즈:완결] 세계 무기의 발전 현황… 시계는 얼마나 빨라지고 ... (g-enews.com) https://www.g-enews.com/view.php?ud=20261226030628194420990b2dc5_1
-- 평범한 시민에서 대통령까지! 무료 전략 MMO '에클레시아르' 전투 및 건... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229632
-- 마이나포털 해킹 , 일본 30만명 개인정보 샜나…마이넘버 9000명·계좌 1만... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855210
-- 폐기될 사건 기록 속에 진실이 숨어 있다! 픽셀 추리 게임 '3호실' 출시 ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229623
-- 낮에는 농사짓고 밤에는 좀비를 막는다! 협동 농장 경영 게임 '나다스' ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229620
-- 전역한 25세 백수가 미소녀로 변했다! 인방 미연시 '스트림 러브' 펀딩 ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229619
-- 플라톤(LAT), 무단 발행 사고 일주일 만에 메인넷 정상화…첫 배치 소각 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855209

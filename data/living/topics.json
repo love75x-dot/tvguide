@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T05:10:47.468616+09:00",
+ "updated": "2026-12-26T06:10:59.107213+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 100,
+   "count": 99,
    "angles": [
     "절약"
    ],
@@ -44,7 +44,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 68,
+   "count": 66,
    "angles": [
     "절약",
     "주의"
@@ -126,12 +126,19 @@
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 11,
+   "count": 12,
    "angles": [
     "주의",
+    "방법",
     "추천"
    ],
    "items": [
+    {
+     "title": "‘체감 -20도’ 올겨울 최강 한파…수도· 세탁 기 동파 해결 방법 은?",
+     "link": "https://www.ekn.kr/web/view.php?key=20261225020378196",
+     "t": "2026-12-26T06:10:00+09:00",
+     "by": "ekn.kr"
+    },
     {
      "title": "한파에 수도계량기 동파 주의… 수도 얼었을 때 확인할 것은",
      "link": "https://www.rapportian.com/news/articleView.html?idxno=244105",
@@ -155,21 +162,21 @@
      "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=334363",
      "t": "2026-12-24T18:16:00+09:00",
      "by": "aflnews.co.kr"
-    },
-    {
-     "title": "포스코 포항제철소, 한파 대비 난방 쉼터 설치·설비 동파 예방 총력 대...",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=100436",
-     "t": "2026-12-24T12:24:00+09:00",
-     "by": "eroun.net"
     }
    ]
   },
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 8,
+   "count": 9,
    "angles": [],
    "items": [
+    {
+     "title": "아파트 1000가구 이상 대단지, 소규모보다 공용 관리비 15.4% 낮아",
+     "link": "https://www.etoday.co.kr/news/view/2664984",
+     "t": "2026-12-26T06:02:00+09:00",
+     "by": "etoday.co.kr"
+    },
     {
      "title": "[권형필 변호사의 판결일지] 관리단을 부정해도 관리비 납부 의무는 남...",
      "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113580",
@@ -193,12 +200,6 @@
      "link": "https://www.kgnews.co.kr/news/article.html?no=924970",
      "t": "2026-12-23T17:20:00+09:00",
      "by": "kgnews.co.kr"
-    },
-    {
-     "title": "영양 산촌문화누림터, 6년째 정상 운영 못한 채 관리비 만 9억 원 넘어",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095427",
-     "t": "2026-12-23T17:14:00+09:00",
-     "by": "kyongbuk.co.kr"
     }
    ]
   },
@@ -319,41 +320,6 @@
    ]
   },
   {
-   "name": "가습기",
-   "kind": "계절 살림",
-   "count": 4,
-   "angles": [
-    "방법",
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "[건강꿀팁] 가습기 에 '오일·소독제' 넣지 마세요, 기도를 자극할 수 있...",
-     "link": "https://www.wikitree.co.kr/articles/1186295",
-     "t": "2026-12-25T07:12:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "가습기 살균제 피해자들 \"참사 배상 미흡…특별법 재개정 촉구\"",
-     "link": "https://www.yna.co.kr/view/AKR20261223114500004?input=1195m",
-     "t": "2026-12-23T14:41:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "급수 수고, 남은 물기 걱정 줄인 가습기 ... 공기청정까지 한 번에",
-     "link": "https://www.hankookilbo.com/news/article/A2026122211050000804?did=NA",
-     "t": "2026-12-23T10:00:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "공소시효 늘려 가습기 살균제 참사 막겠다더니…올해도 ‘공염불’",
-     "link": "https://www.khan.co.kr/article/202612230600161",
-     "t": "2026-12-23T06:00:00+09:00",
-     "by": "khan.co.kr"
-    }
-   ]
-  },
-  {
    "name": "곰팡이",
    "kind": "청소·세탁",
    "count": 4,
@@ -451,6 +417,35 @@
      "link": "https://www.newsis.com/view/NISX20261224_0003922977",
      "t": "2026-12-24T13:46:00+09:00",
      "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "가습기",
+   "kind": "계절 살림",
+   "count": 3,
+   "angles": [
+    "방법",
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "[건강꿀팁] 가습기 에 '오일·소독제' 넣지 마세요, 기도를 자극할 수 있...",
+     "link": "https://www.wikitree.co.kr/articles/1186295",
+     "t": "2026-12-25T07:12:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "가습기 살균제 피해자들 \"참사 배상 미흡…특별법 재개정 촉구\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223114500004?input=1195m",
+     "t": "2026-12-23T14:41:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "급수 수고, 남은 물기 걱정 줄인 가습기 ... 공기청정까지 한 번에",
+     "link": "https://www.hankookilbo.com/news/article/A2026122211050000804?did=NA",
+     "t": "2026-12-23T10:00:00+09:00",
+     "by": "hankookilbo.com"
     }
    ]
   },

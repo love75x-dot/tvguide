@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:10:47.468616+09:00",
+ "updated": "2026-12-26T06:10:59.107213+09:00",
  "topics": [
   {
    "name": "독감",
@@ -45,16 +45,22 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 26,
+   "count": 27,
    "angles": [
     "먹는 법",
+    "효능",
     "에 좋은",
-    "부작용",
-    "효능"
+    "부작용"
    ],
    "items": [
     {
      "title": "밥 식혀 먹으면 혈당 18% 덜 오른다더니…쌀부터 달랐다",
+     "link": "https://www.segye.com/newsView/20261226500466?OutUrl=naver",
+     "t": "2026-12-26T05:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "밥 식혀 먹으면 혈당 18% 덜 오른다더니…한국인 먹는 쌀은 효과 불분명",
      "link": "https://www.segye.com/newsView/20261226500466?OutUrl=naver",
      "t": "2026-12-26T05:02:00+09:00",
      "by": "segye.com"
@@ -76,12 +82,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302810.html",
      "t": "2026-12-25T19:01:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "루푸스 환자, 중성지방· 혈당 지수 높을수록 우울증·불안장애 동반 가...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633726",
-     "t": "2026-12-25T12:50:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -171,12 +171,18 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 11,
+   "count": 12,
    "angles": [
     "먹는 법",
     "부작용"
    ],
    "items": [
+    {
+     "title": "리만코리아, 식물성 단백질 ‘핏 쉐이크 스틱’ 리뉴얼 출시…휴대성·...",
+     "link": "https://www.segye.com/newsView/20261225502791?OutUrl=naver",
+     "t": "2026-12-26T05:54:00+09:00",
+     "by": "segye.com"
+    },
     {
      "title": "우울증 환자 뇌, 단백질 '양' 아닌 '결합 방식' 달랐다",
      "link": "https://www.dongascience.com/news/view/81584",
@@ -200,12 +206,6 @@
      "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60576",
      "t": "2026-12-24T18:14:00+09:00",
      "by": "koreahealthlog.com"
-    },
-    {
-     "title": "“단백질·식이섬유 한번에 충족” 양희경이 끓여 먹은 찌개, 뭐야?",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401360.html",
-     "t": "2026-12-24T18:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -292,10 +292,8 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 10,
-   "angles": [
-    "먹는 법"
-   ],
+   "count": 9,
+   "angles": [],
    "items": [
     {
      "title": "“혈관 챙기는 다이어트 메뉴” 김나영, 김밥에 ‘이 과일’ 넣는다",
@@ -326,6 +324,89 @@
      "link": "https://kormedi.com/?p=2930678",
      "t": "2026-12-24T10:06:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "“대장암 진단 두 달 만에 사망”… 39세 여성, 의외의 증상 ‘요통’ ...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302639.html",
+     "t": "2026-12-26T06:02:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "‘초가공식품’ 먹으면 대장암 위험?…‘통곡물’ 빵·시리얼의 반전",
+     "link": "https://www.nongmin.com/article/20261221500479",
+     "t": "2026-12-25T14:36:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "서울송도병원, 대장암 4기 면역세포 임상 연구 본격화…말기 대장암 치료...",
+     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46490",
+     "t": "2026-12-24T12:12:00+09:00",
+     "by": "hemophilia.co.kr"
+    },
+    {
+     "title": "[ 건강 365]-대장암",
+     "link": "https://news.knn.co.kr/news/article/196249",
+     "t": "2026-12-24T10:34:00+09:00",
+     "by": "knn.co.kr"
+    },
+    {
+     "title": "젊은 대장암 증가…20대부터 예방과 관리 필요",
+     "link": "http://kor.theasian.asia/archives/426282",
+     "t": "2026-12-23T22:28:00+09:00",
+     "by": "kor.theasian.asia"
+    }
+   ]
+  },
+  {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "자살은 사회적 재난이라더니…치료저항성 우울증 지원은 사각지대",
+     "link": "https://www.news1.kr/bio/welfare-medical/6396745",
+     "t": "2026-12-26T06:00:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "우울증 유전적 소인 높을수록 심부전·당뇨병 위험도 높아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633764",
+     "t": "2026-12-25T19:38:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "루푸스 환자, 중성지방· 혈당 지수 높을수록 우울증·불안장애 동반 가...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633726",
+     "t": "2026-12-25T12:50:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "우울증 환자 뇌, 단백질 '양' 아닌 '결합 방식' 달랐다",
+     "link": "https://www.dongascience.com/news/view/81584",
+     "t": "2026-12-25T08:01:00+09:00",
+     "by": "dongascience.com"
+    },
+    {
+     "title": "美 FDA, 환각버섯 성분 우울증 치료제 'COMP360' 우선심사 지정",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633470",
+     "t": "2026-12-24T08:32:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -364,89 +445,6 @@
      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70141",
      "t": "2026-12-23T14:38:00+09:00",
      "by": "newsroad.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "‘초가공식품’ 먹으면 대장암 위험?…‘통곡물’ 빵·시리얼의 반전",
-     "link": "https://www.nongmin.com/article/20261221500479",
-     "t": "2026-12-25T14:36:00+09:00",
-     "by": "nongmin.com"
-    },
-    {
-     "title": "서울송도병원, 대장암 4기 면역세포 임상 연구 본격화…말기 대장암 치료...",
-     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46490",
-     "t": "2026-12-24T12:12:00+09:00",
-     "by": "hemophilia.co.kr"
-    },
-    {
-     "title": "[ 건강 365]-대장암",
-     "link": "https://news.knn.co.kr/news/article/196249",
-     "t": "2026-12-24T10:34:00+09:00",
-     "by": "knn.co.kr"
-    },
-    {
-     "title": "젊은 대장암 증가…20대부터 예방과 관리 필요",
-     "link": "http://kor.theasian.asia/archives/426282",
-     "t": "2026-12-23T22:28:00+09:00",
-     "by": "kor.theasian.asia"
-    },
-    {
-     "title": "염색약 쓴 중년 여성, 대장암 위험 1.42배 높았다",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71752",
-     "t": "2026-12-23T20:00:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "우울증 유전적 소인 높을수록 심부전·당뇨병 위험도 높아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633764",
-     "t": "2026-12-25T19:38:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "루푸스 환자, 중성지방· 혈당 지수 높을수록 우울증·불안장애 동반 가...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633726",
-     "t": "2026-12-25T12:50:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "우울증 환자 뇌, 단백질 '양' 아닌 '결합 방식' 달랐다",
-     "link": "https://www.dongascience.com/news/view/81584",
-     "t": "2026-12-25T08:01:00+09:00",
-     "by": "dongascience.com"
-    },
-    {
-     "title": "美 FDA, 환각버섯 성분 우울증 치료제 'COMP360' 우선심사 지정",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633470",
-     "t": "2026-12-24T08:32:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "우울증, 생선 많이 먹으면 낮아져...그럼 고기는?",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551918",
-     "t": "2026-12-24T05:52:00+09:00",
-     "by": "kpanews.co.kr"
     }
    ]
   },
@@ -492,46 +490,6 @@
    ]
   },
   {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145977",
-     "t": "2026-12-24T10:42:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "가정혈압 측정은 고혈압 관리의 시작",
-     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=601660",
-     "t": "2026-12-23T22:54:00+09:00",
-     "by": "gnmaeil.com"
-    },
-    {
-     "title": "약 대신 과일·채소 처방?…고혈압 환자 혈압 개선 가능성",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633458",
-     "t": "2026-12-23T19:18:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "조절되지 않는 고혈압 치료제 ‘로힙토’ FDA 승인",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=16&nid=337025",
-     "t": "2026-12-23T11:28:00+09:00",
-     "by": "yakup.com"
-    },
-    {
-     "title": "'천연 색소'라 안심했는데…많이 먹은 사람 고혈압 위험 높았다",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551916",
-     "t": "2026-12-23T05:52:00+09:00",
-     "by": "kpanews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "폐암",
    "kind": "질환·증상",
    "count": 5,
@@ -566,6 +524,38 @@
      "link": "https://www.ikunkang.com/news/articleView.html?idxno=52051",
      "t": "2026-12-23T08:16:00+09:00",
      "by": "ikunkang.com"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할...",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145977",
+     "t": "2026-12-24T10:42:00+09:00",
+     "by": "medisobizanews.com"
+    },
+    {
+     "title": "가정혈압 측정은 고혈압 관리의 시작",
+     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=601660",
+     "t": "2026-12-23T22:54:00+09:00",
+     "by": "gnmaeil.com"
+    },
+    {
+     "title": "약 대신 과일·채소 처방?…고혈압 환자 혈압 개선 가능성",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633458",
+     "t": "2026-12-23T19:18:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "조절되지 않는 고혈압 치료제 ‘로힙토’ FDA 승인",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=16&nid=337025",
+     "t": "2026-12-23T11:28:00+09:00",
+     "by": "yakup.com"
     }
    ]
   },
@@ -729,34 +719,6 @@
      "link": "http://www.kdfnews.com/news/articleView.html?idxno=192684",
      "t": "2026-12-23T10:44:00+09:00",
      "by": "kdfnews.com"
-    }
-   ]
-  },
-  {
-   "name": "러닝",
-   "kind": "운동·생활",
-   "count": 3,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "러닝 열풍에 커지는 에너지젤 시장…제약·식품사 격돌",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124773",
-     "t": "2026-12-23T16:42:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "유한양행, 러닝 특화 건강 식품 시장 공략⋯ 겨울철 야간 운동족 겨냥",
-     "link": "https://kormedi.com/?p=2930069",
-     "t": "2026-12-23T14:33:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "\"러닝 대신 '이 운동 ' 할까\"…심폐 강화에 도움",
-     "link": "https://www.newsis.com/view/NISX20261222_0003919989",
-     "t": "2026-12-23T06:01:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -1018,6 +980,26 @@
      "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071965",
      "t": "2026-12-23T15:44:00+09:00",
      "by": "iusm.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "러닝",
+   "kind": "운동·생활",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "러닝 열풍에 커지는 에너지젤 시장…제약·식품사 격돌",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124773",
+     "t": "2026-12-23T16:42:00+09:00",
+     "by": "4th.kr"
+    },
+    {
+     "title": "유한양행, 러닝 특화 건강 식품 시장 공략⋯ 겨울철 야간 운동족 겨냥",
+     "link": "https://kormedi.com/?p=2930069",
+     "t": "2026-12-23T14:33:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   }

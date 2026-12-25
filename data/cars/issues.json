@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:10:47.468616+09:00",
+ "updated": "2026-12-26T06:10:59.107213+09:00",
  "car": [
   {
    "name": "전기차",
@@ -39,7 +39,7 @@
   },
   {
    "name": "자율주행",
-   "count": 32,
+   "count": 31,
    "items": [
     {
      "title": "운전대 잡은 사람 없이 씽씽... 자율주행 버스 전국 확산",
@@ -75,8 +75,26 @@
   },
   {
    "name": "현대차",
-   "count": 34,
+   "count": 37,
    "items": [
+    {
+     "title": "BYD, EU 현대차·기아 첫 동시 추월...점유율 1년 새 두 배",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1735171",
+     "t": "2026-12-26T06:00:00+09:00",
+     "by": "ebn.co.kr"
+    },
+    {
+     "title": "아틀라스, 텀블링 안하고 작업한다…현대차 다시 'CES 랠리'[종목현미경...",
+     "link": "https://www.news1.kr/finance/general-stock/6398337",
+     "t": "2026-12-26T06:00:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "삼성·LG·현대차, 'AI·로봇'으로 새해 연다!",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612260551503849",
+     "t": "2026-12-26T05:51:00+09:00",
+     "by": "ytn.co.kr"
+    },
     {
      "title": "현대차부터 포르쉐까지, 셀럽들이 선택한 전기차 5",
      "link": "https://www.gqkorea.co.kr/2026/12/26/%ed%98%84%eb%8c%80%ec%b0%a8%eb%b6%80%ed%84%b0-%ed%8f%ac%eb%a5%b4%ec%89%90%ea%b9%8c%ec%a7%80-%ec%85%80%eb%9f%bd%eb%93%a4%ec%9d%b4-%ec%84%a0%ed%83%9d%ed%95%9c-%ec%a0%84%ea%b8%b0%ec%b0%a8-5/?utm_source=naver&utm_medium=partnership",
@@ -88,24 +106,6 @@
      "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603244",
      "t": "2026-12-26T00:04:00+09:00",
      "by": "autodaily.co.kr"
-    },
-    {
-     "title": "[우리 집 패밀리카 안전성은?②] 美서 안전벨트 바꾼 현대차 …한국서 파...",
-     "link": "https://www.theguru.co.kr/news/article.html?no=111547",
-     "t": "2026-12-26T00:02:00+09:00",
-     "by": "theguru.co.kr"
-    },
-    {
-     "title": "제주도, 현대차 등 5개사와 자율주행 실증·안전 관리 체계 구축",
-     "link": "https://www.mtnews.net/news/articleView.html?idxno=26936",
-     "t": "2026-12-25T15:08:00+09:00",
-     "by": "mtnews.net"
-    },
-    {
-     "title": "AI 인프라 투자 늘리는 현대차…새 먹거리 잡을까",
-     "link": "https://news.bizwatch.co.kr/article/industry/2026/12/22/0032",
-     "t": "2026-12-25T15:00:00+09:00",
-     "by": "bizwatch.co.kr"
     }
    ]
   },
@@ -183,8 +183,20 @@
   },
   {
    "name": "로봇",
-   "count": 16,
+   "count": 18,
    "items": [
+    {
+     "title": "[새로 나온 책] 로봇이 아닙니다 외",
+     "link": "https://www.segye.com/newsView/20261224511588?OutUrl=naver",
+     "t": "2026-12-26T06:03:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "삼성·LG·현대차, 'AI·로봇'으로 새해 연다!",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612260551503849",
+     "t": "2026-12-26T05:51:00+09:00",
+     "by": "ytn.co.kr"
+    },
     {
      "title": "비트텐서·버추얼 프로토콜 상승…블록체인 로봇 경제 열린다",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517930",
@@ -202,18 +214,6 @@
      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065580260920884",
      "t": "2026-12-25T11:46:00+09:00",
      "by": "megaeconomy.co.kr"
-    },
-    {
-     "title": "'CES 2027', 로봇 분야 참가기업 2배 이상 증가…휴머노이드 기술 경쟁에...",
-     "link": "https://www.irobotnews.com/news/articleView.html?idxno=50273",
-     "t": "2026-12-25T10:54:00+09:00",
-     "by": "irobotnews.com"
-    },
-    {
-     "title": "中 로봇 산업 경쟁력 확대...한국 기업 대응은?",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174336",
-     "t": "2026-12-25T08:54:00+09:00",
-     "by": "choicenews.co.kr"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:08:33.713817+09:00",
+ "updated": "2026-12-25T21:10:41.671215+09:00",
  "topics": [
   {
    "name": "독감",
@@ -47,12 +47,18 @@
    "kind": "질환·증상",
    "count": 24,
    "angles": [
-    "먹는 법",
     "에 좋은",
     "부작용",
-    "효능"
+    "효능",
+    "먹는 법"
    ],
    "items": [
+    {
+     "title": "밥에 ‘이것’ 한 가닥이면 “콜레스테롤·혈당 낮아져”…‘1g에 2만50...",
+     "link": "https://www.sedaily.com/article/20131107?ref=naver",
+     "t": "2026-12-25T20:16:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "“혈당 널뛴다”… 단맛 없어도 주의해야 할 ‘연말 음식 ’ 3",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302810.html",
@@ -76,12 +82,6 @@
      "link": "https://kormedi.com/?p=2930801",
      "t": "2026-12-25T08:06:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "갓 지은 밥 vs 냉장 후 데운 밥, 혈당 덜 올리는 쪽은?",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71814",
-     "t": "2026-12-25T08:00:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -210,47 +210,6 @@
    ]
   },
   {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 10,
-   "angles": [
-    "에 좋은",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "던, 현관문 활짝 열고 '상탈' 운동…알고보니 겨울 감기 예방 관리법 [나...",
-     "link": "https://www.mydaily.co.kr/page/view/2026122513222078978",
-     "t": "2026-12-25T13:54:00+09:00",
-     "by": "mydaily.co.kr"
-    },
-    {
-     "title": "‘나혼산’ 던, 상의 탈의한 채 맨몸 운동…겨울 감기 예방 비법",
-     "link": "http://enews.imbc.com/News/RetrieveNewsInfo/529301",
-     "t": "2026-12-25T13:26:00+09:00",
-     "by": "enews.imbc.com"
-    },
-    {
-     "title": "'나혼산' 던, 겨울 감기 막는 맨몸 운동 루틴",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309263",
-     "t": "2026-12-25T13:06:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "감기 는 나았는데 기침만 남았다면…아이 상태와 기침 경과 살펴야",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01374326645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-25T08:05:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "어른은 감기 , 아기는 폐렴? 두 돌 전 거의 모든 아이가 걸리는 RSV, 아기...",
-     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045669",
-     "t": "2026-12-24T22:38:00+09:00",
-     "by": "docdocdoc.co.kr"
-    }
-   ]
-  },
-  {
    "name": "골다공증",
    "kind": "질환·증상",
    "count": 10,
@@ -327,6 +286,46 @@
      "link": "https://kormedi.com/?p=2930678",
      "t": "2026-12-24T10:06:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "던, 현관문 활짝 열고 '상탈' 운동…알고보니 겨울 감기 예방 관리법 [나...",
+     "link": "https://www.mydaily.co.kr/page/view/2026122513222078978",
+     "t": "2026-12-25T13:54:00+09:00",
+     "by": "mydaily.co.kr"
+    },
+    {
+     "title": "‘나혼산’ 던, 상의 탈의한 채 맨몸 운동…겨울 감기 예방 비법",
+     "link": "http://enews.imbc.com/News/RetrieveNewsInfo/529301",
+     "t": "2026-12-25T13:26:00+09:00",
+     "by": "enews.imbc.com"
+    },
+    {
+     "title": "'나혼산' 던, 겨울 감기 막는 맨몸 운동 루틴",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309263",
+     "t": "2026-12-25T13:06:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "감기 는 나았는데 기침만 남았다면…아이 상태와 기침 경과 살펴야",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01374326645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-25T08:05:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "어른은 감기 , 아기는 폐렴? 두 돌 전 거의 모든 아이가 걸리는 RSV, 아기...",
+     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045669",
+     "t": "2026-12-24T22:38:00+09:00",
+     "by": "docdocdoc.co.kr"
     }
    ]
   },
@@ -896,6 +895,35 @@
    ]
   },
   {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "에 좋은",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "밥에 ‘이것’ 한 가닥이면 “콜레스테롤·혈당 낮아져”…‘1g에 2만50...",
+     "link": "https://www.sedaily.com/article/20131107?ref=naver",
+     "t": "2026-12-25T20:16:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "“콜레스테롤 낮추는 효과 확인”… ‘세계에서 가장 비싼’ 향신료 사...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401939.html",
+     "t": "2026-12-24T15:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“날씬한데 고지혈증?”⋯콜레스테롤 수치 확 높이는 습관 3가지",
+     "link": "https://kormedi.com/?p=2929474",
+     "t": "2026-12-23T07:02:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "견과류",
    "kind": "식품·제철",
    "count": 2,
@@ -977,29 +1005,6 @@
      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552014",
      "t": "2026-12-23T19:48:00+09:00",
      "by": "kpanews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "에 좋은",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "“콜레스테롤 낮추는 효과 확인”… ‘세계에서 가장 비싼’ 향신료 사...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401939.html",
-     "t": "2026-12-24T15:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“날씬한데 고지혈증?”⋯콜레스테롤 수치 확 높이는 습관 3가지",
-     "link": "https://kormedi.com/?p=2929474",
-     "t": "2026-12-23T07:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   }

@@ -1,14 +1,14 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-25 20:08 (한국 시간)
+갱신: 2026-12-25 21:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 49건) · 많이 다룬 방향: 에 좋은, 부작용
-- **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용, 효능
+- **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 에 좋은, 부작용, 효능, 먹는 법
 - **혈압** (질환·증상, 기사 18건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **염증** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 효능
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법, 부작용
-- **감기** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 효능
 - **골다공증** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 10건) · 많이 다룬 방향: 먹는 법
+- **감기** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은
 - **유산균** (영양제, 기사 7건)
 - **대장암** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **우울증** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 먹는 법
@@ -18,6 +18,9 @@
 - **당뇨** (질환·증상, 기사 4건)
 
 ## 최근 24시간 건강 소식
+- 무거운 이불 덮으면 잠 잘 온다는데… 수면다원검사해 보니 ‘반전’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402681.html
+- [메디컬 인사이트 168회] 고령 환자를 위한 척추 질환 치료의 모든 것 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612252040014645
+- 밥에 ‘이것’ 한 가닥이면 “콜레스테롤·혈당 낮아져”…‘1g에 2만50... (sedaily.com) https://www.sedaily.com/article/20131107?ref=naver
 - "혹시 나쁜 일이 생기면 어쩌지?"… 불안 키우는 습관 5가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71630
 - 우울증 유전적 소인 높을수록 심부전·당뇨병 위험도 높아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633764
 - "의료 빅데이터 결과 , 치료 효과로 단정 못 해"···5단계 점검표 제시 (dgmbc.com) https://dgmbc.com/NewsArticle/879994
@@ -45,6 +48,3 @@
 - ‘9kg 감량’ 박지윤, 라면에 ‘이 야채’ 듬뿍 넣어 먹네⋯어떤 효과 ? (kormedi.com) https://kormedi.com/?p=2930938
 - 아치 깔창, 비싼 만큼 효과 있을까… 엉덩이 통증 등 ‘반전 부작용’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402678.html
 - 존슨앤드존슨, 중국서 폐암약 '리브레반트' 피하주사 새 적응증…엑손 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855135
-- 면역·체지방·스트레스까지…제약바이오, 유산균 차별화 '경쟁' (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1438435
-- 중국 《혈우병 비인자 치료 약학 전문가 합의》 발표…에미시주맙·마스... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46507
-- 미국 혈액 질환 전문의 "AI가 혈우병 진료와 전 세계 치료 형평성 바꿀 것... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46506

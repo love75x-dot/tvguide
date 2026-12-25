@@ -1,13 +1,13 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-25 20:08 (한국 시간)
+갱신: 2026-12-25 21:10 (한국 시간)
 ## 지금 뜨는 요리
 - **제육볶음** (편스토랑)
-- **소찌개** (6시 내고향)
 - **갈비찜** (편스토랑)
 - **홍게미역국** (편스토랑)
 - **김치찌개** (편스토랑)
 
 ## 최근 방송·유튜브 레시피 기사
+- 김가연, 김장 레시피 공개 했다 피로→♥임요환 조롱에 "내가 고소했냐" (osen.co.kr) http://www.osen.co.kr/article/G1112928001
 - ‘편스토랑’ 차승원, 3년 끊은 라면 먹었다…김설현이 끓이니 결국 그... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186426
 - 김설현, 3년간 라면 끊은 차승원 무너뜨렸다…그릇 싹 비우게 한 레시피 ... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-25/202612250100144680010862
 - '편스토랑' 차승원, 김설현 제육볶음 집밥 레시피 확정 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16309063
@@ -16,7 +16,6 @@
 - '편스토랑' 차승원, 김치찌개에 식용유를? 5분만에 뚝딱 김치찌개+김치... (joynews24.com) http://www.joynews24.com/view/9992036
 - 편스토랑 이정현 잡채·아이돌 갈비찜·홍게미역국 레시피 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612240331
 - 편스토랑 이정현, 아일릿 위해 관리식 요리 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16308620
-- ' 6시 내고향 ' 오늘 방송 맛집, 고성 자연산 횟집·청도 소찌개·양산 금... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16307903
 - 감자 얇게 썰어 머핀 틀에 넣었더니…435만명이 본 레시피 의 정체 (ajunews.com) https://www.ajunews.com/view/20261223133136297
 - 배우 아니고 셰프였나…차승원, 제육-김찌-김볶 동시 완성 ' 레시피 공개... (atstar1.com) http://www.atstar1.com/news/articleView.html?idxno=6042289
 - '편스토랑' 차승원·김설현, 제육볶음 집밥 케미 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16307514

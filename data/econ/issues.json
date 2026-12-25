@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-25T20:08:33.713817+09:00",
+ "updated": "2026-12-25T21:10:41.671215+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
    "count": 31,
    "pinned": true,
    "items": [
+    {
+     "title": "손배찬 시장, 자율주행버스 ‘파주로’ 시승…안전·GTX-A 환승 점검",
+     "link": "https://view.asiae.co.kr/article/2026122520475866635",
+     "t": "2026-12-25T20:47:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
     {
      "title": "김포시민이 뽑은 올해 최대 뉴스는 GTX-D·서울 2호선 김포 연장",
      "link": "https://www.livesnews.com/news/article.html?no=67493",
@@ -47,18 +53,12 @@
      "link": "https://www.tournews21.com/news/articleView.html?idxno=151165",
      "t": "2026-12-25T14:16:00+09:00",
      "by": "tournews21.com"
-    },
-    {
-     "title": "윤병태 나주시장 \"광주~강진 고속도로 , 지역 경제 활성화로 이끌겠다\"",
-     "link": "https://news.tf.co.kr/read/national/2405626.htm",
-     "t": "2026-12-25T14:02:00+09:00",
-     "by": "tf.co.kr"
     }
    ]
   },
   {
    "name": "부동산 호재",
-   "count": 14,
+   "count": 13,
    "pinned": true,
    "items": [
     {
@@ -68,14 +68,14 @@
      "by": "moneystorm.kr"
     },
     {
-     "title": "압구정1구역 용적률 갈등 봉합… 재건축 시동",
-     "link": "https://www.hankyung.com/article/2026122522641",
+     "title": "'아파트 불가' 일원동 단독주택지…최고 26층 1031가구 들어선다",
+     "link": "https://www.hankyung.com/article/2026122522651",
      "t": "2026-12-25T17:03:00+09:00",
      "by": "hankyung.com"
     },
     {
-     "title": "'아파트 불가' 일원동 단독주택지…최고 26층 1031가구 들어선다",
-     "link": "https://www.hankyung.com/article/2026122522651",
+     "title": "압구정1구역 용적률 갈등 봉합… 재건축 시동",
+     "link": "https://www.hankyung.com/article/2026122522641",
      "t": "2026-12-25T17:03:00+09:00",
      "by": "hankyung.com"
     },
@@ -84,12 +84,6 @@
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748512&ref=A",
      "t": "2026-12-25T16:55:00+09:00",
      "by": "kbs.co.kr"
-    },
-    {
-     "title": "경기도 취득세 4년 새 '3조원 감소'… 신도시 입주 이후 재정 부담 가중",
-     "link": "https://www.etnews.com/20261225000051",
-     "t": "2026-12-25T14:57:00+09:00",
-     "by": "etnews.com"
     },
     {
      "title": "재개발 ·재건축 갈등 예방 나선 부천시...정비사업 전문가지원단 확대",
@@ -108,6 +102,12 @@
      "link": "http://www.inews24.com/view/9991994",
      "t": "2026-12-25T12:29:00+09:00",
      "by": "inews24.com"
+    },
+    {
+     "title": "홍성우 울산시의회 부의장, KTX 역세권 개발 주민 간담회 개최",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=151162",
+     "t": "2026-12-25T11:50:00+09:00",
+     "by": "tournews21.com"
     }
    ]
   },
@@ -150,9 +150,39 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 30,
+   "count": 32,
    "pinned": true,
    "items": [
+    {
+     "title": "\"보수 낮다\" 회장 한마디에…日 유니클로 신입 연봉 8% 인상",
+     "link": "https://www.hankyung.com/article/2026122522327",
+     "t": "2026-12-25T21:10:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "호우 우박 피해 지역에 재난지원금 133억 원 지원",
+     "link": "http://www.phmbc.co.kr/www/news/desk_news?idx=206095&mode=view",
+     "t": "2026-12-25T20:42:00+09:00",
+     "by": "phmbc.co.kr"
+    },
+    {
+     "title": "월급 200만원 간호사 27억 자산 형성…부토리, 아파트 4채 매수한 재테크...",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309444",
+     "t": "2026-12-25T20:38:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "밀양시, 물가관리·재정운용 행안부 평가 '최우수'…교부세 8억 확보",
+     "link": "https://www.kpinews.kr/newsView/1065603414370581",
+     "t": "2026-12-25T20:12:00+09:00",
+     "by": "kpinews.kr"
+    },
+    {
+     "title": "민생회복 소비쿠폰 또 지급할까…민생지원금 검색 급증, 2027년 지원 정책...",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309436",
+     "t": "2026-12-25T20:10:00+09:00",
+     "by": "topstarnews.net"
+    },
     {
      "title": "[생활경제] '몰라서 못 받는 지원금'…12월 31일 전에 확인하세요",
      "link": "https://www.ppss.kr/news/articleView.html?idxno=328663",
@@ -170,43 +200,19 @@
      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612250065&t=NN",
      "t": "2026-12-25T17:57:00+09:00",
      "by": "wowtv.co.kr"
-    },
-    {
-     "title": "빚내서 월급 주던 청년…'랍스터 큰손'으로 우뚝",
-     "link": "https://www.hankyung.com/article/2026122523701",
-     "t": "2026-12-25T17:48:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "“30대에 아파트 4채, 자산 27억” 월급 200만원 받던 간호사였는데…인...",
-     "link": "https://www.sedaily.com/article/20131088?ref=naver",
-     "t": "2026-12-25T16:28:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "당진시 경제회복지원금 17만원..본예산 역대 최대 240억 삭감",
-     "link": "https://www.idjnews.kr/news/articleView.html?idxno=304923",
-     "t": "2026-12-25T16:00:00+09:00",
-     "by": "idjnews.kr"
-    },
-    {
-     "title": "뉴저지주 실업 수당 상한액 상향",
-     "link": "https://www.koreadaily.com/article/20261224210916216",
-     "t": "2026-12-25T14:10:00+09:00",
-     "by": "koreadaily.com"
-    },
-    {
-     "title": "민생지원금 1인당 30만 원 지급 …내년 1월 11일 신청 시작",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3792994",
-     "t": "2026-12-25T13:30:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   },
   {
    "name": "성탄절",
-   "count": 30,
+   "count": 31,
    "items": [
+    {
+     "title": "오래된 목조 건물 삼킨 화마...장흥 삼남매 앗아간 성탄절 비극",
+     "link": "https://www.mt.co.kr/society/2026/12/25/2026122520411350675",
+     "t": "2026-12-25T20:52:00+09:00",
+     "by": "mt.co.kr"
+    },
     {
      "title": "‘성탄절 비극’…장흥 노후 주택서 화재로 세 남매 숨져",
      "link": "https://www.donga.com/news/Society/article/all/20261225/135266788/1",
@@ -230,48 +236,42 @@
      "link": "https://www.namdonews.com/news/articleView.html?idxno=933179",
      "t": "2026-12-25T19:30:00+09:00",
      "by": "namdonews.com"
-    },
-    {
-     "title": "'성탄절 비극' 장흥 주택 화재로 초등생 3남매 사망(종합2보)",
-     "link": "https://www.newsis.com/view/NISX20261225_0003924107",
-     "t": "2026-12-25T19:07:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
   {
-   "name": "아파트 매매",
-   "count": 12,
+   "name": "아파트",
+   "count": 21,
    "items": [
     {
-     "title": "서울 아파트 ' 매매 수급지수' 1년 3개월 만에 최저 : '금리 앞에 장사 없...",
-     "link": "https://www.huffingtonpost.kr/article/263264",
-     "t": "2026-12-25T14:10:00+09:00",
-     "by": "huffingtonpost.kr"
+     "title": "강남 일원동에 무슨 일이? 아파트 못 짓던 곳에 26층·1031세대",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114898",
+     "t": "2026-12-25T21:08:00+09:00",
+     "by": "kizmom.com"
     },
     {
-     "title": "서울 아파트 의 매매 수급지수 100.8…강남권 매도 쏠림에 '균형' 근접",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855128",
-     "t": "2026-12-25T14:08:00+09:00",
-     "by": "jemin.com"
+     "title": "월급 200만원 간호사 27억 자산 형성…부토리, 아파트 4채 매수한 재테크...",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309444",
+     "t": "2026-12-25T20:38:00+09:00",
+     "by": "topstarnews.net"
     },
     {
-     "title": "서울 아파트 매매 수급지수 100.8…수요·공급 동등 수준 근접",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890550",
-     "t": "2026-12-25T13:54:00+09:00",
+     "title": "고베는 도심에 일자리…포항은 외곽에 아파트",
+     "link": "https://www.mk.co.kr/article/12243036",
+     "t": "2026-12-25T17:35:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "서울 아파트 값 4주째 하락…낙폭 0.11%로 3년 8개월 만에 최대",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890558",
+     "t": "2026-12-25T16:40:00+09:00",
      "by": "gokorea.kr"
     },
     {
-     "title": "서울 아파트 매매 수급 100선 근접…강남권 매수세 위축",
-     "link": "https://www.news2day.co.kr/article/20261225500064",
-     "t": "2026-12-25T13:52:00+09:00",
-     "by": "news2day.co.kr"
-    },
-    {
-     "title": "서울 아파트 매매 수급지수 100.8…작년 9월 이후 최저",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639225",
-     "t": "2026-12-25T13:36:00+09:00",
-     "by": "cbci.co.kr"
+     "title": "“ 아파트 4채, 자산 27억” 월급 200만원 받던 간호사였는데…인생 바꾼...",
+     "link": "https://www.sedaily.com/article/20131088?ref=naver",
+     "t": "2026-12-25T16:28:00+09:00",
+     "by": "sedaily.com"
     }
    ]
   },
@@ -349,8 +349,14 @@
   },
   {
    "name": "증시",
-   "count": 14,
+   "count": 12,
    "items": [
+    {
+     "title": "‘매파 본색’ 드러낸 워시…美 증시 버텨낼까",
+     "link": "https://www.mk.co.kr/article/12237832",
+     "t": "2026-12-25T21:01:00+09:00",
+     "by": "mk.co.kr"
+    },
     {
      "title": "[글로벌 마켓 뷰] AI가 끌고 정치가 흔든다…2027년 美증시, '실적의 해...",
      "link": "https://www.moneystorm.kr/news/articleView.html?idxno=10040",
@@ -374,12 +380,6 @@
      "link": "http://www.inews24.com/view/9992077",
      "t": "2026-12-25T15:16:00+09:00",
      "by": "inews24.com"
-    },
-    {
-     "title": "내년 미국 증시 불확실성 확대…S&P 500 전망치 7,000∼9,000",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005991823",
-     "t": "2026-12-25T13:50:00+09:00",
-     "by": "mbnmoney.mbn.co.kr"
     }
    ]
   },

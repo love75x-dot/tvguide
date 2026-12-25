@@ -1,14 +1,20 @@
 {
- "updated": "2026-12-25T20:08:33.713817+09:00",
+ "updated": "2026-12-25T21:10:41.671215+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 106,
+   "count": 107,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "김가연, 김장 레시피 공개했다 피로→♥임요환 조롱에 \"내가 고소했냐\"",
+     "link": "http://www.osen.co.kr/article/G1112928001",
+     "t": "2026-12-25T20:55:00+09:00",
+     "by": "osen.co.kr"
+    },
     {
      "title": "겨울 양식 김장 을 하며",
      "link": "http://www.incheonin.com/news/articleView.html?idxno=123306",
@@ -32,19 +38,13 @@
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309090",
      "t": "2026-12-25T08:32:00+09:00",
      "by": "topstarnews.net"
-    },
-    {
-     "title": "김강우, 처갓집서 펼친 유쾌한 김장 대장정",
-     "link": "https://sports.khan.co.kr/article/202612250709003?pt=nv",
-     "t": "2026-12-25T07:10:00+09:00",
-     "by": "sports.khan.co.kr"
     }
    ]
   },
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 76,
+   "count": 75,
    "angles": [
     "절약",
     "주의"
@@ -166,7 +166,7 @@
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 10,
+   "count": 9,
    "angles": [],
    "items": [
     {
@@ -385,6 +385,34 @@
    ]
   },
   {
+   "name": "먼지",
+   "kind": "청소·세탁",
+   "count": 3,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[위키 꿀팁 ] 충전 단자 먼지는 '솔'로 쓸어 보세요…수리점 가기 전 해볼...",
+     "link": "https://www.wikitree.co.kr/articles/1186437",
+     "t": "2026-12-25T20:40:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "“거름망 양쪽에 먼지가 남아요”…통돌이 세탁 기 필터 세척",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=429910",
+     "t": "2026-12-25T11:38:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "[뷰티 꿀팁 ] '고무장갑'을 적셔 니트를 쓸어보세요…보풀 되기 전 먼지가...",
+     "link": "https://www.wikitree.co.kr/articles/1186251",
+     "t": "2026-12-24T20:40:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
    "name": "보일러",
    "kind": "계절 살림",
    "count": 3,
@@ -582,28 +610,6 @@
    ]
   },
   {
-   "name": "먼지",
-   "kind": "청소·세탁",
-   "count": 2,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "“거름망 양쪽에 먼지가 남아요”…통돌이 세탁 기 필터 세척",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=429910",
-     "t": "2026-12-25T11:38:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "[뷰티 꿀팁 ] '고무장갑'을 적셔 니트를 쓸어보세요…보풀 되기 전 먼지가...",
-     "link": "https://www.wikitree.co.kr/articles/1186251",
-     "t": "2026-12-24T20:40:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
    "name": "베이킹소다",
    "kind": "청소·세탁",
    "count": 2,
@@ -712,28 +718,6 @@
    ]
   },
   {
-   "name": "창틀",
-   "kind": "청소·세탁",
-   "count": 2,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "창틀에 두루마리 휴지를 가져갔더니… 겨울이 행복해졌습니다 [위키 꿀팁 ...",
-     "link": "https://www.wikitree.co.kr/articles/1185495",
-     "t": "2026-12-24T17:52:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "바싹 마른 물티슈, 제발 창틀로 가져가세요… 이렇게 쉬운 방법을 의외...",
-     "link": "https://www.wikitree.co.kr/articles/1185443",
-     "t": "2026-12-22T20:36:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
    "name": "커튼",
    "kind": "인테리어·가구",
    "count": 2,
@@ -812,6 +796,20 @@
      "link": "https://www.newsen.com/news_view.php?uid=202612222339421710",
      "t": "2026-12-22T23:41:00+09:00",
      "by": "newsen.com"
+    }
+   ]
+  },
+  {
+   "name": "얼룩",
+   "kind": "청소·세탁",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "“코트 깃 파운데이션 얼룩”… 세탁 소에 위치·처리 내역 알리세요",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=428083",
+     "t": "2026-12-23T00:10:00+09:00",
+     "by": "vegannews.co.kr"
     }
    ]
   }

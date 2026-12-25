@@ -1,27 +1,27 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-26 03:08 (한국 시간)
+갱신: 2026-12-26 04:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 60건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **손흥민** (축구, 기사 61건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **K리그** (축구, 기사 32건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과, 부상
 - **이강인** (축구, 기사 32건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **오현규** (축구, 기사 28건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
+- **오현규** (축구, 기사 29건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
 - **김민재** (축구, 기사 26건) · 많이 다룬 방향: 대표팀, 부상, 이적·계약
 - **KBO** (야구, 기사 22건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **이정현** (농구, 기사 19건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **KBL** (농구, 기사 17건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
 - **김연경** (배구, 기사 17건) · 많이 다룬 방향: 대표팀, 이적·계약
+- **안세영** (기타 종목, 기사 10건) · 많이 다룬 방향: 대표팀
 - **구자욱** (야구, 기사 9건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **류현진** (야구, 기사 9건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **안세영** (기타 종목, 기사 9건) · 많이 다룬 방향: 대표팀
 - **V리그** (배구, 기사 7건) · 많이 다룬 방향: 경기 결과
 - **김도영** (야구, 기사 7건) · 많이 다룬 방향: 대표팀, 이적·계약
 - **이정후** (야구, 기사 7건) · 많이 다룬 방향: 부상
 
 ## 지금 스포츠 이슈
-1. **대한항공** (언론사 24곳)
+1. **대한항공** (언론사 25곳)
+   - '복귀전 트리플크라운 폭발' 정지석, 대한항공 5연승 선두 탈환 견인…... https://www.ftimes.kr/news/articleView.html?idxno=41895
    - ‘정지석 산타’ 날았다… 대한항공 5연승 선두로 https://www.donga.com/news/Sports/article/all/20261226/135268293/2
    - '정지석 트리플크라운'…대한항공, 5연승 선두 도약 https://news.sbs.co.kr/news/endPage.do?news_id=N1008909948&plink=ORI&cooper=NAVER
-   - ‘디펜딩 챔프’ 대한항공, 5연승 달리며 선두로 https://www.donga.com/news/Sports/article/all/20261225/135266978/1
 2. **황서웅 재계약** (언론사 13곳)
    - 포항, '유스 출신 ' MF 황서웅과 재계약 http://www.phmbc.co.kr/www/news/desk_news?idx=206088&mode=view
    - [오피셜] 포항스틸러스, '성골 유스' 황서웅 재계약 완료! https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102800
@@ -30,20 +30,28 @@
    - [오피셜] 포항스틸러스, '성골 유스' 황서웅 재계약 완료! https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102800
    - [오피셜] 포항, '성골 유스' 황서웅 재계약 완료! "인생 절반 이상을 포... http://www.footballist.co.kr/news/articleView.html?idxno=218254
    - 포항 스틸러스, '성골 유스' 황서웅과 재계약…2027시즌 동행 https://www.jemin.com/news/articleView.html?idxno=855109
-4. **크리스마스** (언론사 18곳)
+4. **선두** (언론사 22곳)
+   - '복귀전 트리플크라운 폭발' 정지석, 대한항공 5연승 선두 탈환 견인…... https://www.ftimes.kr/news/articleView.html?idxno=41895
+   - ‘정지석 산타’ 날았다… 대한항공 5연승 선두로 https://www.donga.com/news/Sports/article/all/20261226/135268293/2
+   - '정지석 트리플크라운'…대한항공, 5연승 선두 도약 https://news.sbs.co.kr/news/endPage.do?news_id=N1008909948&plink=ORI&cooper=NAVER
+5. **크리스마스** (언론사 18곳)
    - 이강인 충격의 크리스마스 성적표! 혹독한 악평 "경기 중 사라지는 시간... https://www.sportschosun.com/football/2026-12-25/202612260100148470011166
    - 서현숙, 산타 걸 변신해 잠실을 물들이다…크리스마스 응원 현장 https://www.jnilbo.com/news/articleView.html?idxno=90000098307
    - 트와이스 채영, 손그림 트리로 전한 따뜻한 크리스마스 인사 https://www.topstarnews.net/news/articleView.html?idxno=16309459
-5. **선두** (언론사 21곳)
-   - ‘정지석 산타’ 날았다… 대한항공 5연승 선두로 https://www.donga.com/news/Sports/article/all/20261226/135268293/2
-   - '정지석 트리플크라운'…대한항공, 5연승 선두 도약 https://news.sbs.co.kr/news/endPage.do?news_id=N1008909948&plink=ORI&cooper=NAVER
-   - 프로농구 삼성, SK에 95-94 신승하고 공동 선두 복귀...워니 KBL 최다 11번... https://www.maniareport.com/view.php?ud=202612251854355762dad9f33a29_19
 6. **토트넘 떠나** (언론사 10곳)
    - " 손흥민 동상 세워 달라" 히샬리송, 작별 인사 전했다…토트넘 떠나 트... https://www.goal.com/kr/뉴스/a/bltce65f0c0b93285a3
    - 쏘니와 함께했던 우승 절대 잊지 못한다!…토트넘 떠나는 히샬리송 마지... https://www.mydaily.co.kr/page/view/2026122515353575773
    - 결국 토트넘 떠나는 히샬리송의 뼈 있는 작별 인사 "나를 실망시킨 이들... https://isplus.com/article/view/isp202612250014
 
 ## 최근 24시간 스포츠 소식
+- '실전 기회 찾아 떠난다' 김지수, 브렌트퍼드 임대 이적 가능성…구단도... (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41897
+- 15 경기 13골! 21세 미친 괴물 탄생→데뷔 시즌 센세이션, 유럽 빅리그가... (xportsnews.com) https://www.xportsnews.com/article/2232412
+- 두산 99%, KIA 90%, 한화 55%…프로야구 10개 구단 '윈나우 지수' (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61081
+- 대충격! " 안세영 내가 2번 이겼다" 中 왕즈이, 갑자기 여자복식 뛰었다... (xportsnews.com) https://www.xportsnews.com/article/2232428
+- '복귀전 트리플크라운 폭발' 정지석, 대한항공 5연승 선두 탈환 견인…... (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41895
+- "안 되면 돌아온다는 생각 없다" 김민선7, '7' 달고 LPGA 정조준 (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41894
+- 손흥민 이을 '韓 국대 에이스' 오현규, 16호 프리미어리거 등극 끝내 불... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701466
+- 한국 축구 대위기! '유일한 프리미어리거' 김지수, PL 출전 0분→임대 고... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102816
 - [오피셜] 손흥민 과 충격 결별했는데 결국 너마저! '토트넘 강등 구세주'... (sportschosun.com) https://www.sportschosun.com/football/2026-12-25/202612260100148500011169
 - ' 김민재 선발 출전 의문' 독일 현지 매체 진단…'분데스리가 4위' 바이에... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122523202495062
 - '韓 국가대표 핵심' 황인범, 마침내 벤치 신세 탈출하나...'주전 경쟁자... (sportschosun.com) https://www.sportschosun.com/football/2026-12-25/202612250100148110011144
@@ -66,11 +74,3 @@
 - K리그 '트렌드 세터' 강원 정경호 감독 "안주하는 순간 발전은 없다…전... (xportsnews.com) https://www.xportsnews.com/article/2232131
 - 대박 신인 나타났다!…가스공사, 이주영 29점 앞세워 LG 6연승 저지→적... (xportsnews.com) https://www.xportsnews.com/article/2232414
 - 전술부터 멘탈까지 챙기는 AI 코치, 땀은 대신 못 흘려준다 (joongang.co.kr) https://www.joongang.co.kr/article/25490893
-- 홍창기는 떠났지만… 야구 응원가는 못 잊어 (chosun.com) https://www.chosun.com/national/national_general/2026/12/26/DV5AVG6W3FBRHNTKXYHRPOQU5E/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 308억 이적생+ML 64G 외인 가세, 1R 거포까지 터진다면?…"한 번쯤은 내... (xportsnews.com) https://www.xportsnews.com/article/2232262
-- ‘2027 KLPGA 루키’ 이사랑 “이름처럼 사랑받는 선수 될래요” (kmib.co.kr) https://www.kmib.co.kr/article/20261225500348
-- '이럴 수가' 2022 벤투호에 무릎 꿇은 포르투갈 스타, 아버지 상대 충격... (goal.com) https://www.goal.com/kr/뉴스/a/blt596d144e824536b3
-- [오피셜] 손흥민 깜짝 통계!…EPL 족적 여전히 대단하네→골·AS 아닌 이... (xportsnews.com) https://www.xportsnews.com/article/2232403
-- 한국서 실패하고 떠났는데…前 롯데 투수, 대만서 무려 8년 뛴다! 구단 ... (osen.co.kr) http://www.osen.co.kr/article/G1112928034
-- '300호 트리플크라운' 건강한 정지석? 어떻게 막을건데!...'4128명' 부산 ... (osen.co.kr) http://www.osen.co.kr/article/G1112928007
-- '미국에선 배신자, 중국에선 불매 대상' 中에 금메달 3개 안긴 스키 여제... (osen.co.kr) http://www.osen.co.kr/article/G1112927636

@@ -1,18 +1,18 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-26 03:08 (한국 시간)
+갱신: 2026-12-26 04:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **전기차** (언론사 43곳)
+   - 현대차부터 포르쉐까지, 셀럽들이 선택한 전기차 5 https://www.gqkorea.co.kr/2026/12/26/%ed%98%84%eb%8c%80%ec%b0%a8%eb%b6%80%ed%84%b0-%ed%8f%ac%eb%a5%b4%ec%89%90%ea%b9%8c%ec%a7%80-%ec%85%80%eb%9f%bd%eb%93%a4%ec%9d%b4-%ec%84%a0%ed%83%9d%ed%95%9c-%ec%a0%84%ea%b8%b0%ec%b0%a8-5/?utm_source=naver&utm_medium=partnership
    - 혼다, 닛산 지분 '수%' 인수 검토… 전기차 배터리 협력 조건 https://www.news1.kr/world/northeast-asia/6398916
    - 전기차 ‘캐즘’ 딛고 반등 국내 신차 4대 중 1대꼴 https://www.donga.com/news/Economy/article/all/20261226/135268345/2
-   - “미국 전기차 바닥찍었다” 내년 반등 전망 https://www.joongang.co.kr/article/25490906
 2. **자율주행** (언론사 32곳)
    - 운전대 잡은 사람 없이 씽씽... 자율주행 버스 전국 확산 https://www.ytn.co.kr/_ln/0115_202612260137319274
    - 손배찬 시장, 자율주행 버스 ‘파주로’ 시승…안전·GTX-A 환승 점검 https://view.asiae.co.kr/article/2026122520475866635
    - 제주도, 현대차 등 5개사와 자율주행 실증·안전 관리 체계 구축 https://www.mtnews.net/news/articleView.html?idxno=26936
-3. **현대차** (언론사 33곳)
+3. **현대차** (언론사 34곳)
+   - 현대차부터 포르쉐까지, 셀럽들이 선택한 전기차 5 https://www.gqkorea.co.kr/2026/12/26/%ed%98%84%eb%8c%80%ec%b0%a8%eb%b6%80%ed%84%b0-%ed%8f%ac%eb%a5%b4%ec%89%90%ea%b9%8c%ec%a7%80-%ec%85%80%eb%9f%bd%eb%93%a4%ec%9d%b4-%ec%84%a0%ed%83%9d%ed%95%9c-%ec%a0%84%ea%b8%b0%ec%b0%a8-5/?utm_source=naver&utm_medium=partnership
    - 현대차 , 러시아서 8천억대 금융자산 운용⋯연 868억원 이자수익 https://www.autodaily.co.kr/news/articleView.html?idxno=603244
    - [우리 집 패밀리카 안전성은?②] 美서 안전벨트 바꾼 현대차 …한국서 파... https://www.theguru.co.kr/news/article.html?no=111547
-   - 제주도, 현대차 등 5개사와 자율주행 실증·안전 관리 체계 구축 https://www.mtnews.net/news/articleView.html?idxno=26936
 4. **반도체** (언론사 29곳)
    - SK하이닉스, 내년 AI·반도체 펀드에 13조 현금 출자 https://www.jnilbo.com/news/articleView.html?idxno=90000098244
    - 미국의 대중국 반도체 수출 통제, 한국경제의 운명은? http://www.tongilnews.com/news/articleView.html?idxno=218691
@@ -58,10 +58,10 @@
    - 해킹 에 사이버 보험 시장 커지는데··· 개인정보 배상책임보험료는 감... https://www.womaneconomy.co.kr/news/articleView.html?idxno=262787
    - [단독] 네이버 클라우드 사이버 공격‥고객사 정보 유출 https://imnews.imbc.com/replay/2026/nwdesk/article/10003220_37004.html
    - 사이버 고속도로 뚫린 한국…"해커들에게 좋은 먹잇감" https://www.hankyung.com/article/2026122524191
-3. **반도체** (언론사 16곳)
+3. **반도체** (언론사 17곳)
+   - 삼성·SK하이닉스, 코스피 예상 순이익 72% 차지…2027년 반도체 3465조 ... https://www.g-enews.com/view.php?ud=202612251816313857fbbec65dfb_1
    - [단독] " 반도체 는 성과급 13배라는데"… 공채 10명중 3명이 중고신입 https://www.mk.co.kr/article/12243020
    - 307조원 몰린 미국 IPO 시장…한미 반도체 ·HD현대일렉트릭 주목 https://www.pinpointnews.co.kr/news/articleView.html?idxno=517923
-   - 12대 만들겠다더니 고작 5대…中 반도체 장비 '굴욕' http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612250063&t=NN
 4. **연말연시** (언론사 13곳)
    - AI 해킹에 비상 걸린 호주…연말연시 정부 온라인 서비스 중단 https://www.joongang.co.kr/article/25490846
    - 靑, 연말연시 민관군 사이버 대응태세 점검 http://www.yonhapnewstv.co.kr/news/MYH20261225171820PLB
@@ -76,6 +76,7 @@
    - 트럼프, 中 반도체 규제법 서명한다…中 “강력한 대응 조치 나설 것” https://www.sedaily.com/article/20131086?ref=naver
 
 ## 최근 자동차·오토바이 소식
+- 현대차부터 포르쉐까지, 셀럽들이 선택한 전기차 5 (gqkorea.co.kr) https://www.gqkorea.co.kr/2026/12/26/%ed%98%84%eb%8c%80%ec%b0%a8%eb%b6%80%ed%84%b0-%ed%8f%ac%eb%a5%b4%ec%89%90%ea%b9%8c%ec%a7%80-%ec%85%80%eb%9f%bd%eb%93%a4%ec%9d%b4-%ec%84%a0%ed%83%9d%ed%95%9c-%ec%a0%84%ea%b8%b0%ec%b0%a8-5/?utm_source=naver&utm_medium=partnership
 - 혼다, 닛산 지분 '수%' 인수 검토… 전기차 배터리 협력 조건 (news1.kr) https://www.news1.kr/world/northeast-asia/6398916
 - 전기차 ‘캐즘’ 딛고 반등 국내 신차 4대 중 1대꼴 (donga.com) https://www.donga.com/news/Economy/article/all/20261226/135268345/2
 - 운전대 잡은 사람 없이 씽씽... 자율주행 버스 전국 확산 (ytn.co.kr) https://www.ytn.co.kr/_ln/0115_202612260137319274
@@ -95,9 +96,13 @@
 - 日, AI반도체·게임 등 17개 성장전략에 5년간 민관 160조엔 투자 확정 (livebiz.today) https://www.livebiz.today/news/articleView.html?idxno=208071
 - 공장 7곳 폐쇄 '생존위기' 日닛산…도요타·혼다에 SOS (news1.kr) https://www.news1.kr/world/international-economy/6398903
 - 전기차 8대 실은 트럭에 불…中 대학생 4명이 맨 뒤 차량 빼내 모두 지켰... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186455
-- “한국에도 수입 좀” 연비 28.2km/L에 1000만원짜리 경차 (thedrive.co.kr) https://thedrive.co.kr/news/newsview.php?ncode=1065619597842615
 
 ## 최근 IT 소식
+- 홍콩 첫 스테이블코인 면허 발급…아시아 규제, 한국·일본·대만까지 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186476
+- 2035년 39조 원대 스포츠 웨어러블…소니는 데이터 사고, 삼성·애플은 ... (g-enews.com) https://www.g-enews.com/view.php?ud=202612251842127533fbbec65dfb_1
+- 유조선 5척 피격된 이라크…천궁-II 결제 지연 틈타 튀르키예·프랑스 공... (g-enews.com) https://www.g-enews.com/view.php?ud=20261225184853692fbbec65dfb_1
+- 삼성·SK하이닉스, 코스피 예상 순이익 72% 차지…2027년 반도체 3465조 ... (g-enews.com) https://www.g-enews.com/view.php?ud=202612251816313857fbbec65dfb_1
+- [기획 시리즈:완결] 세계 무기의 발전 현황… 시계는 얼마나 빨라지고 ... (g-enews.com) https://www.g-enews.com/view.php?ud=20261226030628194420990b2dc5_1
 - 평범한 시민에서 대통령까지! 무료 전략 MMO '에클레시아르' 전투 및 건... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229632
 - 마이나포털 해킹 , 일본 30만명 개인정보 샜나…마이넘버 9000명·계좌 1만... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855210
 - 폐기될 사건 기록 속에 진실이 숨어 있다! 픽셀 추리 게임 '3호실' 출시 ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229623
@@ -113,8 +118,3 @@
 - 소설을 읽다가 AI가 감상을 건넨다? 닌텐도 스위치 신작 '비스트 게이트... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229611
 - 네이버클라우드 해킹 …민간·금융·공공 전체 고객 임시 인증키 무효화 (thelec.kr) https://www.thelec.kr/news/articleView.html?idxno=67409
 - [뉴스이슈&비즈] 4대 금융지주 새해 3대 키워드… AI 혁신·서민금융·해킹... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=83026
-- 칠레 구리광산 산성용액 유출 비상…농경지 3만2천㏊ 영향 (yna.co.kr) https://www.yna.co.kr/view/AKR20261226000800009?input=1195m
-- 동료가 죽어도 알려주지 않는다… 4인 협동 공포 게임 '고스트 헌트' 출... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229607
-- 관세청도 뚫렸다, 세관신고 웹 86만명 개인정보 유출 (joongang.co.kr) https://www.joongang.co.kr/article/25490909
-- “사기 피해금 찾아준다”… 연말 2차 사기 주의보 (koreadaily.com) https://www.koreadaily.com/article/20261225080009448
-- 관세청, 여행자 세관신고 웹 해킹 ..86만명 개인정보 유출 추정 (breaknews.com) http://www.breaknews.com/1264168

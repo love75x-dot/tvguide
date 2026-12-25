@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-26 03:08 (한국 시간)
+갱신: 2026-12-26 04:10 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 32곳)
    - 한승훈 경기도의원, '평택 30분 이동권' 위한 외곽순환도로 구축 논의 https://www.etnews.com/20261225000159
@@ -37,10 +37,10 @@
    - “은퇴 후에도 월 10만 원 국민연금 납부하면 이익입니다”[은퇴 레시피... https://www.donga.com/news/Economy/article/all/20261226/135267867/2
    - [인사] 국민연금 공단(1월 1일자) http://www.jeonmin.co.kr/news/articleView.html?idxno=452906
    - 국민연금, 내년 국내 주식 비중 상한 24.8%…환 헤지 조치는 내년 말까지 https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437130
-10. **코스피** (언론사 13곳)
+10. **코스피** (언론사 14곳)
+   - 삼성·SK하이닉스, 코스피 예상 순이익 72% 차지…2027년 반도체 3465조 ... https://www.g-enews.com/view.php?ud=202612251816313857fbbec65dfb_1
    - 증권사 코스피 전망의 오차…5,500 예상했지만 9,300 돌파 http://www.kjdaily.com/article.php?aid=1798211604696356276
    - 코스피 내년 전망은? 국내 증권사 '최고 9000' vs 월가 '7000선' https://www.theguru.co.kr/news/article.html?no=111455
-   - 존리 " 코스피 5만 못 갈 이유 없다"…노후 준비하려면 주식 '장기 투자' https://www.newsis.com/view/NISX20261223_0003921153
 
 ## 신청 마감 임박
 - 하나히어링 구리센터, 내년 1월까지 보청기 지원금 상담 (마감 2027-01-31) https://siminilbo.co.kr/news/newsview.php?ncode=1160281810089063
@@ -48,6 +48,8 @@
 - 부산 기장군, 전 군민에 30만원 지급... 내년 2월 1일부터 신청 (마감 2027-04-02) http://www.newskr.kr/news/articleView.html?idxno=109272
 
 ## 최근 24시간 소식
+- 한화오션·HD현대중공업, '핵잠·그리스 수주전' 두 관문 앞에 섰다 (g-enews.com) https://www.g-enews.com/view.php?ud=202612251836089869fbbec65dfb_1
+- 삼성·SK하이닉스, 코스피 예상 순이익 72% 차지…2027년 반도체 3465조 ... (g-enews.com) https://www.g-enews.com/view.php?ud=202612251816313857fbbec65dfb_1
 - [칼럼] 폭락한 해에도 소비자는 올랐다고 답했다 (farminsight.net) https://www.farminsight.net/news/articleView.html?idxno=17442
 - [식품소비행태조사] 고 물가 에 장바구니부터 줄였다…식품 주 구입자 87.... (farminsight.net) https://www.farminsight.net/news/articleView.html?idxno=17441
 - 월스트리트 투자은행들 "금, 내년 20% 넘게 뛴다" (fnnews.com) https://www.fnnews.com/news/202612260225460787
@@ -76,5 +78,3 @@
 - 원도심 마트는 문 닫고 떠나는데… 신도시 는 495억 창고형 할인점 기대... (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=735392
 - 원도심 마트는 닫히는데… 신도시 는 대형 할인점 기대감 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=735392
 - 손 야무진 이승택, 고교생때 김일성·스탈린 흉상 의뢰 받아 (joongang.co.kr) https://www.joongang.co.kr/article/25490894
-- 공무원 노후자금 굴리는 공제회도 이전 “투자 기회 줄어… 10년간 8조 ... (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/26/SCVEUR2UTJDGZG4NFUGOSTHTOQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 주민 설득해 1630억 청사 지었는데… 5년 만에 지방행 (chosun.com) https://www.chosun.com/national/welfare-medical/2026/12/26/6IIK5SVQ55ANVLCOPR5AIBGB2Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news

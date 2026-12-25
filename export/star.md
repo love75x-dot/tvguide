@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-26 03:08 (한국 시간)
+갱신: 2026-12-26 04:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 조권, '양성애자' 구용규와 크리스마스도 함께 "너는 소중해" (기사 1건) https://news.nate.com/view/20261225n13650
 - '눈 밑 지방재배치' 이영지 맞아? 살까지 쏙…배꼽티 소화한 아이돌 미... (기사 1건) https://news.nate.com/view/20261225n13719
@@ -11,7 +11,7 @@
 - "기괴하다" 김원효, 영정사진 앞 셀카 올렸다가…추모 방식 두고 갑론을박 (기사 1건) https://news.nate.com/view/20261225n11315
 - 子 열애 모르던 母…'미우새' 하차 수순, 허경환 母子 청문회 D-2 [Oh!쎈... (기사 1건) https://news.nate.com/view/20261225n12337
 - 하정우♥차정원, 결혼 후 첫 크리스마스부터 달달하네…여행 중 투샷 포착 (기사 1건) https://news.nate.com/view/20261225n13585
-- '임신설' 한예슬, 2년만 생존신고…♥류성재 커플타투 껌딱지 "너무 행복해... (기사 3건) https://news.nate.com/view/20261225n12149
+- '임신설' 한예슬, 2년만 생존신고…♥류성재 커플타투 껌딱지 "너무 행복해... (기사 4건) https://news.nate.com/view/20261225n12149
 - 이다해♥세븐 딸, 태어나자마자 명품 바구니에 쏙…세 식구 첫 크리스마스 (기사 1건) https://news.nate.com/view/20261225n12473
 - 정지소, 개명 이유=가정사 때문이었다 "母 재혼 후 태어난 동생 위해…친부... (기사 2건) https://news.nate.com/view/20261225n10995
 - [포토S] '신세계 회장 딸' 애니, '과감한 오프숄더 드레스' (기사 1건) https://news.nate.com/view/20261225n07654
@@ -23,11 +23,13 @@
 - 베복 이희진 맞아? 투턱 잡힌 후덕 근황…간미연 "50㎏ 넘지 마" 잡도리 (... (기사 1건) https://news.nate.com/view/20261225n04792
 
 ## 최근 연예 기사
+- “겁이 없는 건가 오만한 건가?” 권해효, 부사장 제안 거절한 장나라에 김혜윤 걸고 협박♨ (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMiiAFBVV95cUxONzdBOFBDUFpVMlY4Zk8xRnJycFAzQXJhbjVjX0U5MC0ybGl5NGQ3dWg4WWZIWkRtRVloSDZ4ZVc2RE0tdGsyZUEzUXdzN2laRWd1ekxhSGNka2x6RUJVeUl6ckpmbXFzWGdtR3FPUEFJY3BoZ2p1d0Exa3k0aFpJMXlUM2dEb0VS?oc=5
 - 영화보다 낫다 vs 돈벌이용 리메이크…드라마 ‘해리 포터’ 해외 평가는? (ER 이코노믹리뷰) https://news.google.com/rss/articles/CBMibEFVX3lxTE1jZUJoMzB5eTVUb185UEs5bDhnMTYya1NBLXI1S1lkYmJYM2JsOHhYZ0xuZVpBa3V3M3hUeVpVOTlxd1pFNmFfZExuT3o0SEU4WThmOW04QkRoWWxkMWpIbjg4RTZiSzdMU3Uycw?oc=5
 - 골프와 인생을 잇는 AI 창작 드라마…'퇴물이라 불린 남자'의 제작 이야기 (유스연합) https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RU0VJbmstdW1xS2NRQmFNZ3dNT0ZodVlBbUk3dEl4d05iYTB1ZW5qMHFzdUpyVmN5NnpYRGdPWGtVT2pIWXp6UjRnSnZYRGFIZVFB?oc=5
 - [연예계 픽] 송혜교·공유의 800억 대작, 마침내 끝났다…세계 2위 ‘천천히 강렬하게’가 남긴 것 (데일리25) https://news.google.com/rss/articles/CBMibkFVX3lxTFBucThKV1VWS0gweUdVVUNmUE0wUFFtOGQ5emFlYm1fTC1XQU1WTjk4ZmtBVmY3dlRhWTlDai12bi14UEp5eVAzVmtuc2ozdGlIMmJMTnRyell5TDVDdmFMS2NHNUljNVpXcElDRzVB?oc=5
 - [움짤] 올데프 애니 vs 영서, 애교 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE1RSTZEMkVONzRLcm8wb2dZSFZKTFd3X1hYR0U4ekFldWdsSFotZFZMV2tEQUhfZy1najU0Y25CRWlpTVdwYk56TGRTNE1MUnNCWFA4eEtyTWhEWlplSGhBLVdHaFZyUTBEWmg4S2VScUpuSmds?oc=5
 - 한국어 원음과 영어 더빙으로 만나는 AI 창작 골프 드라마 (유스연합) https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UYnM3SmY1TWx6WDRBWEZDVU5JZ1BSdzBQb1ozdTJhVGpCeXg0MUxob2ZnSWgzN1dhSXZaVEc5bFRIbTZfN2Qtdzd5Nzh4NHlIZUZZ?oc=5
+- 굿파트너2 : [12회 예고] “합의금 제안하시죠” 장나라, 본격적으로 시작한 김혜윤 부모님 이혼 사건 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNkgxS1NNTTVJRDI0OEtNZEp2VTdncDhXSUFlNlg4TDRfa0hQaFNJQnhOUXRBOUV2NUExcm1scURUa0UtT0tnSTFzM3F2WU9NeTZxSFhzQ2c2ODBCTjd2RUhvekZUdy1hWWp0NjF1cGt1eXJBNW43b3FhV3ZLbVk4NmxFd19jSGtu?oc=5
 - [포토] 지수, 성탄절 라우럴 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBQnIxbnVEaU5HM3haX0tKVFJJWjlVakw5LV9TNzVXTnA2M0Rqa1o0YWExS0JBa0E0MEZ1MVcyMHpvRy0zLWZhNGxITTdfQ1BPZDBqcE5yeUVTRC1sc0FTVw?oc=5
 - 도끼♥이하이, 크리스마스 신곡 깜짝 공개… 뮤비 속 손잡고 달달 입맞춤 (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9YdkpYSW1lSEl0eURNamNvcWxIcTVPdW56bkMtd2lCd3JJb2Z2QW94MURxMk1UbHE3R2dHYzJvUjBKYlkxbUxZVDQ0R0pKSEUxV2trR2FNRFM1dUpiemRxdjNxMA?oc=5
 - 나이는 숫자일 뿐…중년 골퍼의 두 번째 전성기를 그린 드라마 (유스연합) https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wT3huUExOek1TNnJidXh2WHc3aWxoVkJ6ZUtXSlhveTdyVTBWRXFseTNsV0hhSllBcE1DaGpSVU1ZcFZuMEY0cTE0b29DX2prRE04?oc=5
@@ -47,9 +49,7 @@
 - 이서진, 블랙핑크 리사 등장에 자리서 벌떡 “어우 예쁘다” 보조개 미소 (비서진) (뉴스엔) https://news.google.com/rss/articles/CBMia0FVX3lxTE0tQXg1VlluczRiX196X3dzS3FzMkF3UE1KTTBCZVpvQkV3R2VWRWxUV3YwcWE3ckdROFd1YUJHdEVLd056Q3BzVFplSkd3MzhqbWtKX3E1VEh6RzRfM3R5TGc4ck9NaE9oRm9R?oc=5
 - [포토] 있지 류진, 우아함 있지 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE15WjFhQjN6V1pROTdJcFM4azF1X0dpa1A0NzF4cWxPdTF0VmJRTWhrRkNldnN6ZkJmY0g0UTR2RUlKcF9rS3E0SUhtMUJsRnBreE9jdXNqaDJJdS05WldrVQ?oc=5
 - 장나라, 김혜윤에 권해효와 관계 밝혀..."김석훈 내 친부에요" 大충격 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vZk9LQ2ZLbG5rTjNpU1Q1WHJHeExCUm5WUUlEdGdZS2FrQVZ1SFBHLVlhVU42VlQ2eFN6VV94TkNXeDJoWWxwUnVWaW9QM2dGREpUWnpyTkRpbHlLM1E0ekFKQUR3QQ?oc=5
-- “겁이 없는 건가 오만한 건가?” 권해효, 부사장 제안 거절한 장나라에 김혜윤 걸고 협박♨ (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTFBRME5LZnFZa0M0S3ppYnE3d0pRUkJveVU5Zkg1Q1dZNHZZOWZWU2h1UXR3ajdRb3hxOW5IUG1kMkpCTkZKWTN0NnJnRExPV1ltcy1ueVBMdkpYRVlMUjlWNFZ2bk5HajZmYk5rcGFENDR5TGNkQUZ3?oc=5
 - 허찬미, '대박 날 테다' 선곡해 강렬 퍼포먼스...모두에게 대박 기운 전달 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEenYxYVFuaDlNNjhrSVk2V0VkTkUwVVZJUWpUdDBydm9sSFlDMFdDX2x1UVo0SElRaDE3dXBKTlctQ3UwVFVnTWF4eHRRQkh1bzNwb21MZUstTnp6YnhUMUV1OUY3dw?oc=5
 - '굿파트너2' 김혜윤, 장나라에 반발 "그만두겠다"[★밤TView] (스타뉴스) https://news.google.com/rss/articles/CBMiggFBVV95cUxOZTltQVdUVTNXNXR6UTlEWGRiMktBVnB2V2pma2FjQnpXaElPal9SLWZvSndZZklvNWI4SzJLS0FTU2xTdWlPTF9CbFlMa255MmJCUWFja0ZjUHFRTVhWZzUzZ2ZlUERuZE5wNDZNQkQyNkViZUdqZGJpTmNBelBXRF93?oc=5
 - 양은이네, MBC 금토드라마 ‘너의 그라운드’ 제작지원 참여 (피앤피뉴스) https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtSW1zQTRHdGtFYk1UR3FjUzkxZjl3RTROOGpGWVc4UkQ5WEM4MmRldW1ZVl83T1NTVHpGSk1zM2hKZmhYRHozM0pGeE9PTzZiUi0xdUZ5VlNtcElTZWfSAVZBVV95cUxOWDV0cTJMMngxd1F2TDdUR1J5VThQWDlCd3lUMEwwN1BYbDhMNldrcllrajdJT1FNRlFFVEtISUVFX09FWmFuWTNhRm5QNzcxVTloN2tTQQ?oc=5
 - 굿파트너2 : 장나라, 어렵게 증거 모아 이혼 사건 의뢰하는 김혜윤에게 단호한 거절 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTE1RNjVYQkNHb19qNlVKVEY0bFVpWllWeW4tWUZoc1RKcTFiaFFpWkVSV0Y4YnIxM0lUdHlBQTRFRVNxaElub0NqUGUyNllUcXlIYWZNUWt5T2pjOUtIVXhrS2VtanVOd1JwUG4waUxtVTdQTDN4VTk0?oc=5
-- 이다해, 세븐과 딸 해븐이의 첫 크리스마스 사진 공개 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTFBtUWt5OS1RekJHaGNvSWpvY1EtVl9kb1A2a3Nrb215RzBGM0xXZlE3QUU4MFNQWnNJbnhrUTNRZ3dIZkptVlZTY0pSS25iWkpaRGFyOWN4NTJjdFBSdnVxQ1RHRkhkb0VLTUd4Ylc4dWlIRGs?oc=5

@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T10:08:38.516424+09:00",
+ "updated": "2026-12-25T11:08:43.616840+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 25,
+   "count": 23,
    "items": [
     {
      "title": "‘은행연합회도 털렸다’…5만9000명 주민번호 등 개인정보 유출",
@@ -39,8 +39,20 @@
   },
   {
    "name": "해킹",
-   "count": 40,
+   "count": 41,
    "items": [
+    {
+     "title": "크리스마스 악몽… 해킹 한 방에 일본 경륜장 8곳 멈췄다, 프로농구도 피...",
+     "link": "https://mhnse.com/news/articleView.html?idxno=1750809",
+     "t": "2026-12-25T10:32:00+09:00",
+     "by": "mhnse.com"
+    },
+    {
+     "title": "해킹 공포에 기업들 지갑 열었다… 사이버보안주 수혜 '모락모락'",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517904",
+     "t": "2026-12-25T10:20:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
     {
      "title": "잇단 해킹 에 기업들 부랴부랴…사이버보험료 '급증'",
      "link": "https://biz.sbs.co.kr/article_hub/20000355031?division=NAVER",
@@ -58,25 +70,31 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=01449766645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-25T09:55:00+09:00",
      "by": "edaily.co.kr"
-    },
-    {
-     "title": "해킹 대비는 늘고 배상책임은 제자리..대형 손보 사이버보험료 작년 연...",
-     "link": "https://kpenews.com/View.aspx?No=4374342",
-     "t": "2026-12-25T09:50:00+09:00",
-     "by": "kpenews.com"
-    },
-    {
-     "title": "해킹 사고에 사이버보험 수요 확대…기업 자체 피해 보장 주목",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612250008",
-     "t": "2026-12-25T09:26:00+09:00",
-     "by": "sentv.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 22,
+   "count": 23,
    "items": [
+    {
+     "title": "SK하이닉스, 내년 AI·반도체 펀드에 100억 달러 출자",
+     "link": "https://www.sedaily.com/article/20131040?ref=naver",
+     "t": "2026-12-25T11:01:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "트럼프, 거부권 시사 하루 만에 입장 바꿔 “대중 반도체 수출통제법 서...",
+     "link": "https://www.wikitree.co.kr/articles/1186355",
+     "t": "2026-12-25T10:40:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "트럼프, 대중 반도체 수출통제법 서명 예고…시행 과정 재량 강조",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612250012",
+     "t": "2026-12-25T10:16:00+09:00",
+     "by": "sentv.co.kr"
+    },
     {
      "title": "트럼프, 中 겨냥 반도체 통제법 서명 예고… ‘느슨한 이행’ 가능성도",
      "link": "https://biz.chosun.com/international/international_general/2026/12/25/EE44W6PUNVAPRMVOWLGYM4I6HI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
@@ -88,31 +106,25 @@
      "link": "https://www.youthdaily.co.kr/news/article.html?no=231621",
      "t": "2026-12-25T09:02:00+09:00",
      "by": "youthdaily.co.kr"
-    },
-    {
-     "title": "반도체 가 끌어올린 건설공사 계약액…3분기 77조원 돌파, 전년比 28.4%↑",
-     "link": "https://www.ekn.kr/web/view.php?key=20261224029127788",
-     "t": "2026-12-25T09:00:00+09:00",
-     "by": "ekn.kr"
-    },
-    {
-     "title": "트럼프 “대중 반도체 수출통제법 서명할 것”",
-     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000566160",
-     "t": "2026-12-25T07:49:00+09:00",
-     "by": "ichannela.com"
-    },
-    {
-     "title": "[리더십] 원전· 반도체 쌍끌이 탄력…박정원, 두산 3대 성장축 안착",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308660",
-     "t": "2026-12-25T07:00:00+09:00",
-     "by": "financialpost.co.kr"
     }
    ]
   },
   {
    "name": "SK하이닉스",
-   "count": 13,
+   "count": 14,
    "items": [
+    {
+     "title": "SK하이닉스 ‘강남 시대’ 연다…신사옥 추진, 르메르디앙호텔 부지 매...",
+     "link": "https://www.munhwa.com/article/11641236?ref=naver",
+     "t": "2026-12-25T11:13:00+09:00",
+     "by": "munhwa.com"
+    },
+    {
+     "title": "SK하이닉스, 내년 AI·반도체 펀드에 100억 달러 출자",
+     "link": "https://www.sedaily.com/article/20131040?ref=naver",
+     "t": "2026-12-25T11:01:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "[청년발언대] SK하이닉스 일본 거점 검토 둘러싼 시선…산업공학으로 읽...",
      "link": "https://www.youthdaily.co.kr/news/article.html?no=231625",
@@ -130,25 +142,55 @@
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517889",
      "t": "2026-12-25T07:32:00+09:00",
      "by": "pinpointnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "트럼프",
+   "count": 14,
+   "items": [
+    {
+     "title": "트럼프, 중국 AI 칩 규제 법안에 서명 예정",
+     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726799",
+     "t": "2026-12-25T11:11:00+09:00",
+     "by": "newstown.co.kr"
     },
     {
-     "title": "[기자수첩] ‘HBM 왕좌’ 흔들리는 SK하이닉스",
-     "link": "https://biz.chosun.com/opinion/journalist/2026/12/25/XCMCRGGLMBBLPOYNVZWTPB5DT4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-25T07:01:00+09:00",
+     "title": "트럼프, 거부권 시사 하루 만에 입장 바꿔 “대중 반도체 수출통제법 서...",
+     "link": "https://www.wikitree.co.kr/articles/1186355",
+     "t": "2026-12-25T10:40:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "트럼프, 대중 반도체 수출통제법 서명 예고…시행 과정 재량 강조",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612250012",
+     "t": "2026-12-25T10:16:00+09:00",
+     "by": "sentv.co.kr"
+    },
+    {
+     "title": "트럼프, 中 겨냥 반도체 통제법 서명 예고… ‘느슨한 이행’ 가능성도",
+     "link": "https://biz.chosun.com/international/international_general/2026/12/25/EE44W6PUNVAPRMVOWLGYM4I6HI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-25T09:28:00+09:00",
      "by": "biz.chosun.com"
     },
     {
-     "title": "SK하이닉스, AI· 반도체 펀드에 13.4조 푼다",
-     "link": "https://www.segye.com/newsView/20261224512245?OutUrl=naver",
-     "t": "2026-12-25T06:04:00+09:00",
-     "by": "segye.com"
+     "title": "[AI 예측] 트럼프 ‘서명하겠다’…AI칩 거부권 15%로 58%p 추락",
+     "link": "http://coinreaders.com/281104",
+     "t": "2026-12-25T08:26:00+09:00",
+     "by": "coinreaders.com"
     }
    ]
   },
   {
    "name": "에이전트",
-   "count": 10,
+   "count": 11,
    "items": [
+    {
+     "title": "AI 에이전트 코인 1.47% 상승… 오리진트레일만 두드러진 '신바람'",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517905",
+     "t": "2026-12-25T10:24:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
     {
      "title": "금융 중개 판 흔드는 AI 에이전트...플랫폼 '고객 접점' 경고등",
      "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=277554",
@@ -172,48 +214,6 @@
      "link": "https://www.ajunews.com/view/20261224141130177",
      "t": "2026-12-25T05:02:00+09:00",
      "by": "ajunews.com"
-    },
-    {
-     "title": "AI 에이전트 투자 확산… 해킹 ·무단매매 위험에 감독 공백 우려",
-     "link": "https://news.tf.co.kr/read/economy/2404714.htm",
-     "t": "2026-12-25T00:01:00+09:00",
-     "by": "tf.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "보안",
-   "count": 12,
-   "items": [
-    {
-     "title": "내년 조직 새판 짠 4대 금융지주…'보안·AI' 전면에",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103832",
-     "t": "2026-12-25T09:16:00+09:00",
-     "by": "newsian.co.kr"
-    },
-    {
-     "title": "[ 개인정보 유출 시대 생존법] ② 뚫린 뒤에야 지갑 연 기업들...보안 투자...",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202612240837056992d0a8833aad_23",
-     "t": "2026-12-25T09:02:00+09:00",
-     "by": "thebigdata.co.kr"
-    },
-    {
-     "title": "고객 넘어 임직원 정보 까지 털렸다…유통업계 보안 '경고등'",
-     "link": "https://view.asiae.co.kr/article/2026122414310298634",
-     "t": "2026-12-25T07:18:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "보안 '비상' 걸린 유통업계, 정보 보호 체계 '재정비'",
-     "link": "https://www.nocutnews.co.kr/news/6627154?utm_source=naver&utm_medium=article&utm_campaign=20261225070023",
-     "t": "2026-12-25T07:01:00+09:00",
-     "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "안랩, 코스닥 시총 석 달 새 '103위→9위'⋯보안 테마 '파죽지세'",
-     "link": "http://www.inews24.com/view/9991821",
-     "t": "2026-12-25T07:00:00+09:00",
-     "by": "inews24.com"
     }
    ]
   }

@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-25T10:08:38.516424+09:00",
+ "updated": "2026-12-25T11:08:43.616840+09:00",
  "topics": [
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 150,
+   "count": 148,
    "angles": [
     "절약",
     "주의"
    ],
    "items": [
+    {
+     "title": "[이주의 키워드] 전기요금 동결",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=398589",
+     "t": "2026-12-25T10:30:00+09:00",
+     "by": "sisajournal.com"
+    },
     {
      "title": "전기요금 연 130만원→0원…호주 가정집에 들어온 배터리 [호주, 에너지...",
      "link": "https://www.segye.com/newsView/20261223520540?OutUrl=naver",
@@ -33,19 +39,13 @@
      "link": "https://www.newsis.com/view/NISX20261224_0003923454",
      "t": "2026-12-24T16:26:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "[로컬 이슈] 전기요금 도 못 낸 전주리싸이클링타운…사모펀드엔 9년간 ...",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103838",
-     "t": "2026-12-24T16:08:00+09:00",
-     "by": "newsian.co.kr"
     }
    ]
   },
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 137,
+   "count": 131,
    "angles": [
     "절약"
    ],
@@ -85,7 +85,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 89,
+   "count": 83,
    "angles": [
     "주의",
     "절약"
@@ -126,7 +126,7 @@
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 23,
+   "count": 19,
    "angles": [
     "절약"
    ],
@@ -207,7 +207,7 @@
   {
    "name": "수납",
    "kind": "정리·수납",
-   "count": 7,
+   "count": 6,
    "angles": [],
    "items": [
     {
@@ -239,44 +239,6 @@
      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142848",
      "t": "2026-12-22T11:30:00+09:00",
      "by": "e-science.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "인테리어",
-   "kind": "인테리어·가구",
-   "count": 6,
-   "angles": [],
-   "items": [
-    {
-     "title": "LX하우시스, 'LX Z:IN 플래그십'서 크리스마스·연말 인테리어 체험 행사",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364870",
-     "t": "2026-12-22T14:06:00+09:00",
-     "by": "biztribune.co.kr"
-    },
-    {
-     "title": "LX하우시스, 'LX Z:IN 플래그십'서 연말 체험형 인테리어 행사 개최",
-     "link": "https://www.kpinews.kr/newsView/1065587161969812",
-     "t": "2026-12-22T13:28:00+09:00",
-     "by": "kpinews.kr"
-    },
-    {
-     "title": "LX하우시스, '디아망 트리' 보고 3층서 주방 고르고…연말 인테리어 저...",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308113",
-     "t": "2026-12-22T12:18:00+09:00",
-     "by": "financialpost.co.kr"
-    },
-    {
-     "title": "시몬스, 쿠션감 살린 침대 프레임 '세딜' 선봬… 침실 인테리어 수요 공...",
-     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160424",
-     "t": "2026-12-22T11:50:00+09:00",
-     "by": "koreaittimes.com"
-    },
-    {
-     "title": "LX하우시스, 크리스마스·연말 맞아 인테리어 체험 행사 운영",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369348",
-     "t": "2026-12-22T11:12:00+09:00",
-     "by": "sisafocus.co.kr"
     }
    ]
   },
@@ -360,47 +322,6 @@
    ]
   },
   {
-   "name": "고물가",
-   "kind": "생활비·절약",
-   "count": 5,
-   "angles": [
-    "추천",
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "올해 사랑받은 카드 살펴보니…고물가 속 '생활비·맞춤형 혜택' 인기",
-     "link": "https://www.dailian.co.kr/news/view/1731617/?sc=Naver",
-     "t": "2026-12-25T07:52:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "“6평 원룸에 트리 못 놓죠” 고물가 속 달라진 성탄절 풍경",
-     "link": "https://biz.heraldcorp.com/article/10978192?ref=naver",
-     "t": "2026-12-23T11:11:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "신한카드 Mr.Life, 3년 연속 인기 1위…고물가에 '생활밀착형 소비' 대세",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142897",
-     "t": "2026-12-22T15:54:00+09:00",
-     "by": "e-science.co.kr"
-    },
-    {
-     "title": "[푸드·다이닝 트렌드 ] 고물가에 식품 지출 줄이고 생활용품·퍼스널케...",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=158717",
-     "t": "2026-12-22T14:08:00+09:00",
-     "by": "ibabynews.com"
-    },
-    {
-     "title": "고물가에 생활비 할인카드 '인기'…맞춤형 혜택도 주목",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=760263",
-     "t": "2026-12-22T10:50:00+09:00",
-     "by": "newsprime.co.kr"
-    }
-   ]
-  },
-  {
    "name": "단열",
    "kind": "계절 살림",
    "count": 5,
@@ -439,42 +360,75 @@
    ]
   },
   {
-   "name": "생활용품",
-   "kind": "주방·생활용품",
+   "name": "인테리어",
+   "kind": "인테리어·가구",
    "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "LX하우시스, 'LX Z:IN 플래그십'서 크리스마스·연말 인테리어 체험 행사",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364870",
+     "t": "2026-12-22T14:06:00+09:00",
+     "by": "biztribune.co.kr"
+    },
+    {
+     "title": "LX하우시스, 'LX Z:IN 플래그십'서 연말 체험형 인테리어 행사 개최",
+     "link": "https://www.kpinews.kr/newsView/1065587161969812",
+     "t": "2026-12-22T13:28:00+09:00",
+     "by": "kpinews.kr"
+    },
+    {
+     "title": "LX하우시스, '디아망 트리' 보고 3층서 주방 고르고…연말 인테리어 저...",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308113",
+     "t": "2026-12-22T12:18:00+09:00",
+     "by": "financialpost.co.kr"
+    },
+    {
+     "title": "시몬스, 쿠션감 살린 침대 프레임 '세딜' 선봬… 침실 인테리어 수요 공...",
+     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160424",
+     "t": "2026-12-22T11:50:00+09:00",
+     "by": "koreaittimes.com"
+    },
+    {
+     "title": "LX하우시스, 크리스마스·연말 맞아 인테리어 체험 행사 운영",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369348",
+     "t": "2026-12-22T11:12:00+09:00",
+     "by": "sisafocus.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "고물가",
+   "kind": "생활비·절약",
+   "count": 4,
    "angles": [
+    "추천",
     "절약"
    ],
    "items": [
     {
-     "title": "롯데백화점 대전점, 크리스마스 선물·겨울철 생활용품 할인전",
-     "link": "http://www.dtnews24.com/news/articleView.html?idxno=818963",
-     "t": "2026-12-24T14:34:00+09:00",
-     "by": "dtnews24.com"
+     "title": "올해 사랑받은 카드 살펴보니…고물가 속 '생활비·맞춤형 혜택' 인기",
+     "link": "https://www.dailian.co.kr/news/view/1731617/?sc=Naver",
+     "t": "2026-12-25T07:52:00+09:00",
+     "by": "dailian.co.kr"
     },
     {
-     "title": "[경영전략] 애경산업, K-뷰티 넘어 생활용품 까지…글로벌 시장 공략",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308648",
-     "t": "2026-12-24T13:18:00+09:00",
-     "by": "financialpost.co.kr"
+     "title": "“6평 원룸에 트리 못 놓죠” 고물가 속 달라진 성탄절 풍경",
+     "link": "https://biz.heraldcorp.com/article/10978192?ref=naver",
+     "t": "2026-12-23T11:11:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "신한카드 Mr.Life, 3년 연속 인기 1위…고물가에 '생활밀착형 소비' 대세",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142897",
+     "t": "2026-12-22T15:54:00+09:00",
+     "by": "e-science.co.kr"
     },
     {
      "title": "[푸드·다이닝 트렌드 ] 고물가에 식품 지출 줄이고 생활용품·퍼스널케...",
      "link": "https://www.ibabynews.com/news/articleView.html?idxno=158717",
      "t": "2026-12-22T14:08:00+09:00",
      "by": "ibabynews.com"
-    },
-    {
-     "title": "창녕군, 곳곳서 장학금·성금·생활용품 기탁 잇따른다",
-     "link": "https://www.newsis.com/view/NISX20261222_0003919275",
-     "t": "2026-12-22T13:11:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "오가닉티코스메틱, 인도네시아서 70억 규모 신발 추가 수주… 생활용품 ...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=306755",
-     "t": "2026-12-22T10:56:00+09:00",
-     "by": "widedaily.com"
     }
    ]
   },
@@ -511,36 +465,36 @@
    ]
   },
   {
-   "name": "난방비",
-   "kind": "생활비·절약",
+   "name": "생활용품",
+   "kind": "주방·생활용품",
    "count": 4,
    "angles": [
     "절약"
    ],
    "items": [
     {
-     "title": "\" 난방비 '급격한 가격 변동 완충과 난방 전환 촉진'으로 전환해야\"",
-     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=307417",
-     "t": "2026-12-23T11:36:00+09:00",
-     "by": "todayenergy.kr"
+     "title": "롯데백화점 대전점, 크리스마스 선물·겨울철 생활용품 할인전",
+     "link": "http://www.dtnews24.com/news/articleView.html?idxno=818963",
+     "t": "2026-12-24T14:34:00+09:00",
+     "by": "dtnews24.com"
     },
     {
-     "title": "GS칼텍스, 연말 '에너지효율 개선' 봉사…이웃 난방비 부담 던다",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098384",
-     "t": "2026-12-23T10:08:00+09:00",
-     "by": "shinailbo.co.kr"
+     "title": "[경영전략] 애경산업, K-뷰티 넘어 생활용품 까지…글로벌 시장 공략",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308648",
+     "t": "2026-12-24T13:18:00+09:00",
+     "by": "financialpost.co.kr"
     },
     {
-     "title": "등유값 20% 껑충…온실 난방비 아끼는 '특급 처방전'",
-     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76322",
-     "t": "2026-12-22T14:20:00+09:00",
-     "by": "amnews.co.kr"
+     "title": "[푸드·다이닝 트렌드 ] 고물가에 식품 지출 줄이고 생활용품·퍼스널케...",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=158717",
+     "t": "2026-12-22T14:08:00+09:00",
+     "by": "ibabynews.com"
     },
     {
-     "title": "경비·청소비는 작은 단지가 더 냈다…난방비는 대단지가 비싸",
-     "link": "https://www.mk.co.kr/article/12240105",
-     "t": "2026-12-22T11:04:00+09:00",
-     "by": "mk.co.kr"
+     "title": "창녕군, 곳곳서 장학금·성금·생활용품 기탁 잇따른다",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919275",
+     "t": "2026-12-22T13:11:00+09:00",
+     "by": "newsis.com"
     }
    ]
   },
@@ -611,6 +565,34 @@
    ]
   },
   {
+   "name": "난방비",
+   "kind": "생활비·절약",
+   "count": 3,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "\" 난방비 '급격한 가격 변동 완충과 난방 전환 촉진'으로 전환해야\"",
+     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=307417",
+     "t": "2026-12-23T11:36:00+09:00",
+     "by": "todayenergy.kr"
+    },
+    {
+     "title": "GS칼텍스, 연말 '에너지효율 개선' 봉사…이웃 난방비 부담 던다",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098384",
+     "t": "2026-12-23T10:08:00+09:00",
+     "by": "shinailbo.co.kr"
+    },
+    {
+     "title": "등유값 20% 껑충…온실 난방비 아끼는 '특급 처방전'",
+     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76322",
+     "t": "2026-12-22T14:20:00+09:00",
+     "by": "amnews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "보일러",
    "kind": "계절 살림",
    "count": 3,
@@ -633,35 +615,6 @@
      "link": "https://www.dailian.co.kr/news/view/1730799/?sc=Naver",
      "t": "2026-12-23T07:38:00+09:00",
      "by": "dailian.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "생활비",
-   "kind": "생활비·절약",
-   "count": 3,
-   "angles": [
-    "추천",
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "올해 사랑받은 카드 살펴보니…고물가 속 '생활비·맞춤형 혜택' 인기",
-     "link": "https://www.dailian.co.kr/news/view/1731617/?sc=Naver",
-     "t": "2026-12-25T07:52:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "\" 생활비 아끼고 연금 모아…1억 기부 꿈 이뤘어요\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922977",
-     "t": "2026-12-24T13:46:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "고물가에 생활비 할인카드 '인기'…맞춤형 혜택도 주목",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=760263",
-     "t": "2026-12-22T10:50:00+09:00",
-     "by": "newsprime.co.kr"
     }
    ]
   },
@@ -812,6 +765,29 @@
      "link": "https://www.wikitree.co.kr/articles/1185883",
      "t": "2026-12-23T20:38:00+09:00",
      "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "생활비",
+   "kind": "생활비·절약",
+   "count": 2,
+   "angles": [
+    "추천",
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "올해 사랑받은 카드 살펴보니…고물가 속 '생활비·맞춤형 혜택' 인기",
+     "link": "https://www.dailian.co.kr/news/view/1731617/?sc=Naver",
+     "t": "2026-12-25T07:52:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "\" 생활비 아끼고 연금 모아…1억 기부 꿈 이뤘어요\"",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922977",
+     "t": "2026-12-24T13:46:00+09:00",
+     "by": "newsis.com"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:08:38.516424+09:00",
+ "updated": "2026-12-25T11:08:43.616840+09:00",
  "car": [
   {
    "name": "자율주행",
@@ -38,9 +38,51 @@
    ]
   },
   {
+   "name": "전기차",
+   "count": 39,
+   "items": [
+    {
+     "title": "유럽 자동차 시장서 연간 전기차 판매량 300만대 첫 돌파",
+     "link": "https://www.nocutnews.co.kr/news/6627181?utm_source=naver&utm_medium=article&utm_campaign=20261225103925",
+     "t": "2026-12-25T10:40:00+09:00",
+     "by": "nocutnews.co.kr"
+    },
+    {
+     "title": "전기차 앞세운 기아, 유럽서 현대차 추월…현대차는 내년 반격",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=358669",
+     "t": "2026-12-25T10:39:00+09:00",
+     "by": "greened.kr"
+    },
+    {
+     "title": "[기고] 전기차 탄생 200년, 이제 대한민국 e-Mobility의 미래를 열자",
+     "link": "https://www.jejusori.net/news/articleView.html?idxno=509653",
+     "t": "2026-12-25T10:30:00+09:00",
+     "by": "jejusori.net"
+    },
+    {
+     "title": "中 배터리 못 끊은 유럽···전기차 규제 또 미루나",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=646523",
+     "t": "2026-12-25T10:00:00+09:00",
+     "by": "seoulfn.com"
+    },
+    {
+     "title": "현대차 전기차 브랜드 '아이오닉', 전략형 모델로 글로벌 시장 공략",
+     "link": "https://www.hankookilbo.com/news/article/A2026122509360001497?did=NA",
+     "t": "2026-12-25T09:51:00+09:00",
+     "by": "hankookilbo.com"
+    }
+   ]
+  },
+  {
    "name": "현대차",
    "count": 36,
    "items": [
+    {
+     "title": "전기차 앞세운 기아, 유럽서 현대차 추월…현대차는 내년 반격",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=358669",
+     "t": "2026-12-25T10:39:00+09:00",
+     "by": "greened.kr"
+    },
     {
      "title": "현대차 전기차 브랜드 '아이오닉', 전략형 모델로 글로벌 시장 공략",
      "link": "https://www.hankookilbo.com/news/article/A2026122509360001497?did=NA",
@@ -64,48 +106,6 @@
      "link": "https://view.asiae.co.kr/article/2026122318534741476",
      "t": "2026-12-25T07:07:00+09:00",
      "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "로봇 기대에 뛴 현대차·기아…추가 상승 열쇠는 '본업 경쟁력'[stock&톡...",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026122314505677653",
-     "t": "2026-12-25T07:06:00+09:00",
-     "by": "newsway.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "전기차",
-   "count": 35,
-   "items": [
-    {
-     "title": "현대차 전기차 브랜드 '아이오닉', 전략형 모델로 글로벌 시장 공략",
-     "link": "https://www.hankookilbo.com/news/article/A2026122509360001497?did=NA",
-     "t": "2026-12-25T09:51:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "유럽 전기차 판매 연간 300만 대 첫 돌파… 내수·유럽 모두 시험대 오른...",
-     "link": "https://www.seoul.co.kr/news/economy/car/2026/12/25/20261225500020?wlog_tag3=naver",
-     "t": "2026-12-25T09:20:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "미국 전기차·ESS 배터리 시장 동반 확대",
-     "link": "https://kidd.co.kr/news/248610",
-     "t": "2026-12-25T09:16:00+09:00",
-     "by": "kidd.co.kr"
-    },
-    {
-     "title": "전기차 200년의 꿈, 대한민국 e-Mobility의 미래를 연다",
-     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604430",
-     "t": "2026-12-25T09:10:00+09:00",
-     "by": "headlinejeju.co.kr"
-    },
-    {
-     "title": "[2026 배터리 결산]② 삼성SDI, ESS로 반등하고 전기차 로 재도약…북미·...",
-     "link": "https://www.asiatime.co.kr/article/20261224500291",
-     "t": "2026-12-25T09:02:00+09:00",
-     "by": "asiatime.co.kr"
     }
    ]
   },
@@ -150,6 +150,12 @@
    "count": 20,
    "items": [
     {
+     "title": "'CES 2027', 로봇 분야 참가기업 2배 이상 증가…휴머노이드 기술 경쟁에...",
+     "link": "https://www.irobotnews.com/news/articleView.html?idxno=50273",
+     "t": "2026-12-25T10:54:00+09:00",
+     "by": "irobotnews.com"
+    },
+    {
      "title": "中 로봇 산업 경쟁력 확대...한국 기업 대응은?",
      "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174336",
      "t": "2026-12-25T08:54:00+09:00",
@@ -172,12 +178,6 @@
      "link": "https://www.g-enews.com/view.php?ud=2026122419375939722bd56fbc3c_1",
      "t": "2026-12-25T03:40:00+09:00",
      "by": "g-enews.com"
-    },
-    {
-     "title": "세계 로봇 97% 장악한 中, 핵심기술 수출 막았다",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/25/GP3VIASM7VBDXN4PZQL5SCTUKI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-25T00:40:00+09:00",
-     "by": "chosun.com"
     }
    ]
   },

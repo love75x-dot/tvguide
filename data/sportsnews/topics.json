@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:08:39.804099+09:00",
+ "updated": "2026-12-26T01:08:39.180362+09:00",
  "topics": [
   {
    "name": "손흥민",
@@ -46,7 +46,7 @@
   {
    "name": "K리그",
    "kind": "축구",
-   "count": 31,
+   "count": 32,
    "angles": [
     "대표팀",
     "이적·계약",
@@ -54,6 +54,12 @@
     "부상"
    ],
    "items": [
+    {
+     "title": "K리그 '트렌드 세터' 강원 정경호 감독 \"안주하는 순간 발전은 없다…전...",
+     "link": "https://www.xportsnews.com/article/2232131",
+     "t": "2026-12-26T01:00:00+09:00",
+     "by": "xportsnews.com"
+    },
     {
      "title": "K리그 2 충북청주, '로컬보이' 미드필더 허승찬과 재계약",
      "link": "http://www.stoo.com/article.php?aid=110540393737",
@@ -77,12 +83,6 @@
      "link": "https://www.news1.kr/sports/soccer/6398691",
      "t": "2026-12-25T10:40:00+09:00",
      "by": "news1.kr"
-    },
-    {
-     "title": "K리그 1 포항, 2005년생 미드필더 황서웅과 재계약",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909581&plink=ORI&cooper=NAVER",
-     "t": "2026-12-25T10:00:00+09:00",
-     "by": "sbs.co.kr"
     }
    ]
   },
@@ -132,13 +132,20 @@
   {
    "name": "오현규",
    "kind": "축구",
-   "count": 27,
+   "count": 28,
    "angles": [
     "경기 결과",
     "이적·계약",
+    "부상",
     "대표팀"
    ],
    "items": [
+    {
+     "title": "'토트넘 이적설 속 5 경기 5골 폭발' 오현규, 선발 복귀하자 시즌 9호골-...",
+     "link": "http://www.osen.co.kr/article/G1112927643",
+     "t": "2026-12-26T01:06:00+09:00",
+     "by": "osen.co.kr"
+    },
     {
      "title": "[오피셜]히샬리송 나비효과! 오현규 '韓 16호 프리미어리거 탄생' 청신호...",
      "link": "https://www.sportschosun.com/football/2026-12-25/202612260100148480011167",
@@ -162,12 +169,6 @@
      "link": "https://www.goal.com/kr/뉴스/a/bltdfca236f3a81ae75",
      "t": "2026-12-25T15:00:00+09:00",
      "by": "goal.com"
-    },
-    {
-     "title": "오현규 시즌 9호골, 크리스마스이브 선발서 터졌다…베식타시 튀르키예...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855124",
-     "t": "2026-12-25T13:56:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },
@@ -1031,6 +1032,29 @@
    ]
   },
   {
+   "name": "김하성",
+   "kind": "야구",
+   "count": 2,
+   "angles": [
+    "이적·계약",
+    "부상"
+   ],
+   "items": [
+    {
+     "title": "\" 김하성 ? 최악의 계약 맞지, 그런데…\" 美 매체 이것도 지적했다",
+     "link": "https://www.xportsnews.com/article/2232196",
+     "t": "2026-12-26T01:01:00+09:00",
+     "by": "xportsnews.com"
+    },
+    {
+     "title": "'美서 2년간 22승' 37세 日 에이스, 결국 친정팀 복귀… 이정후 ·김하성도...",
+     "link": "http://www.osen.co.kr/article/G1112927224",
+     "t": "2026-12-25T11:12:00+09:00",
+     "by": "osen.co.kr"
+    }
+   ]
+  },
+  {
    "name": "김혜성",
    "kind": "야구",
    "count": 2,
@@ -1050,26 +1074,6 @@
      "link": "https://www.wikitree.co.kr/articles/1186232",
      "t": "2026-12-24T17:38:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "쇼트트랙",
-   "kind": "기타 종목",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "무쇠소녀단, 첫 쇼트트랙 계주서 승패 넘어선 성장…2주 전보다 24초 단...",
-     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=605280",
-     "t": "2026-12-25T10:42:00+09:00",
-     "by": "stardailynews.co.kr"
-    },
-    {
-     "title": "‘쇼트트랙 황제’ 빅토르 안 “화가 나거든?”···12년 만의 리턴매치...",
-     "link": "https://sports.khan.co.kr/article/202612241653003?pt=nv",
-     "t": "2026-12-24T16:54:00+09:00",
-     "by": "sports.khan.co.kr"
     }
    ]
   }

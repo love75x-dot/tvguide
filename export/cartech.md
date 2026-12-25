@@ -1,10 +1,10 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-26 00:08 (한국 시간)
+갱신: 2026-12-26 01:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **전기차** (언론사 42곳)
+   - “미국 전기차 바닥찍었다” 내년 반등 전망 https://www.joongang.co.kr/article/25490906
    - [사설]끝이 보이는 전기차 캐즘… 이젠 속도전에 초격차 싸움 https://www.donga.com/news/Opinion/article/all/20261225/135268310/2
    - 전기차 8대 실은 트럭에 불…中 대학생 4명이 맨 뒤 차량 빼내 모두 지켰... https://www.wikitree.co.kr/articles/1186455
-   - 재규어 전기차 I-페이스, 화재 우려로 결국 충전 용량 영구 제한 https://www.autodaily.co.kr/news/articleView.html?idxno=603243
 2. **자율주행** (언론사 32곳)
    - 손배찬 시장, 자율주행 버스 ‘파주로’ 시승…안전·GTX-A 환승 점검 https://view.asiae.co.kr/article/2026122520475866635
    - 제주도, 현대차 등 5개사와 자율주행 실증·안전 관리 체계 구축 https://www.mtnews.net/news/articleView.html?idxno=26936
@@ -50,15 +50,15 @@
    - "휘청거리며 횡설수설"…만취 운전에 오토바이 운전자 '참변' https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590152.html
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 90곳)
+1. **해킹** (언론사 91곳)
+   - 관세청, 여행자 세관신고 웹 해킹 ..86만명 개인정보 유출 추정 http://www.breaknews.com/1264168
    - 네이버클라우드 공공기관용 서비스 해킹 …관리자 정보 유출 https://biz.sbs.co.kr/article_hub/20000355050?division=NAVER
    - 네이버클라우드 해킹 공격 https://www.bntnews.co.kr/article/view/bnt202612260005
-   - 바이낸스 월렛, 해킹 피해 구제기금 100만달러 조성…'전액 보상'은 장담... https://www.jemin.com/news/articleView.html?idxno=855203
 2. **사이버** (언론사 18곳)
    - 해킹 에 사이버 보험 시장 커지는데··· 개인정보 배상책임보험료는 감... https://www.womaneconomy.co.kr/news/articleView.html?idxno=262787
    - [단독] 네이버 클라우드 사이버 공격‥고객사 정보 유출 https://imnews.imbc.com/replay/2026/nwdesk/article/10003220_37004.html
    - 사이버 고속도로 뚫린 한국…"해커들에게 좋은 먹잇감" https://www.hankyung.com/article/2026122524191
-3. **반도체** (언론사 17곳)
+3. **반도체** (언론사 16곳)
    - [단독] " 반도체 는 성과급 13배라는데"… 공채 10명중 3명이 중고신입 https://www.mk.co.kr/article/12243020
    - 307조원 몰린 미국 IPO 시장…한미 반도체 ·HD현대일렉트릭 주목 https://www.pinpointnews.co.kr/news/articleView.html?idxno=517923
    - 12대 만들겠다더니 고작 5대…中 반도체 장비 '굴욕' http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612250063&t=NN
@@ -76,6 +76,7 @@
    - 트럼프, 中 반도체 규제법 서명한다…中 “강력한 대응 조치 나설 것” https://www.sedaily.com/article/20131086?ref=naver
 
 ## 최근 자동차·오토바이 소식
+- “미국 전기차 바닥찍었다” 내년 반등 전망 (joongang.co.kr) https://www.joongang.co.kr/article/25490906
 - “지식 재산 잃고 싶지 않다면 中에 공장 세우지 말라” (chosun.com) https://www.chosun.com/culture-life/book/2026/12/26/ISGUXNA7MBGXZGUSR65NU473PQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 안 팔리는 책 산더미라도, 10% 이상 할인 못하는 까닭 (joongang.co.kr) https://www.joongang.co.kr/article/25490877
 - “금리 2~3회 인상 전망…최고 4% 갈 수도” (joongang.co.kr) https://www.joongang.co.kr/article/25490874
@@ -95,9 +96,14 @@
 - 리듬 타고 D.O. 친필 사인 받자… 도경수 게임 '슈퍼스타 디오' 팬들과 ... (xportsnews.com) https://www.xportsnews.com/article/2232199
 - 성탄절 빌라 화재 로 7명 부상...옥상에서 구조 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612252220312043
 - "휘청거리며 횡설수설"…만취 운전에 오토바이 운전자 '참변' (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590152.html
-- 기술력 상징이던 엔진도 외부 조달 움직임…글로벌 車 업체 개발 전략 ... (segye.com) https://www.segye.com/newsView/20261225502641?OutUrl=naver
 
 ## 최근 IT 소식
+- 동료가 죽어도 알려주지 않는다… 4인 협동 공포 게임 '고스트 헌트' 출... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229607
+- 관세청도 뚫렸다, 세관신고 웹 86만명 개인정보 유출 (joongang.co.kr) https://www.joongang.co.kr/article/25490909
+- “사기 피해금 찾아준다”… 연말 2차 사기 주의보 (koreadaily.com) https://www.koreadaily.com/article/20261225080009448
+- 관세청, 여행자 세관신고 웹 해킹 ..86만명 개인정보 유출 추정 (breaknews.com) http://www.breaknews.com/1264168
+- 몰려드는 적을 종이처럼 오려낸다! 한 손 액션 로그라이크 '콩알히어로... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229605
+- [2026년 공공기술기반 시장연계 창업탐색 지원사업(TeX-Corps) 원광대학교... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612262694d
 - 갤럭시 워치 울트라 2 걸음 수 오류, 재부팅해도 멈추지 않았다는 후기... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186461
 - 네이버클라우드 공공기관용 서비스 해킹 …관리자 정보 유출 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355050?division=NAVER
 - “장르 대신 ‘소리 성분’으로 찾는다”… AI 음악 검색 판 바꾸는 케이... (venturesquare.net) https://www.venturesquare.net/1140177/
@@ -112,9 +118,3 @@
 - "자정 지나면 비행기 떨어진다"…세기말 뒤흔든 'Y2K 대소동'[그때 그 사... (newsis.com) https://www.newsis.com/view/NISX20261224_0003923329
 - 네이버클라우드 해킹 정황… 정보 유출 규모? (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16309477
 - 군부대 경비 민간인이 맡는다…한국군 경비체계 대전환 (dt.co.kr) https://www.dt.co.kr/article/12102408?ref=naver
-- TV 인증 수백만 번 입력에 뚫린 왓챠, 선물 메시지·계정정보 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029740
-- 네이버클라우드 해킹 , 관리자 정보 유출 …NHN클라우드 이어 보안 비상 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16309494
-- [증권가H] 증권가, 내년 코스피 최고 9000 전망 등 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898455
-- 대한적십자사 '레드커넥트', 공공앱 운영 성과평가 최우수 선정 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2035377
-- 위밋모빌리티, 백신·의약품 개별 포장까지 온도 추적… AI 물류 운영체제... (venturesquare.net) https://www.venturesquare.net/1140157/
-- DTCC 토큰화 서비스 , 대상 증권 100종 넘어…미래에셋증권 美법인 등 20곳... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855200

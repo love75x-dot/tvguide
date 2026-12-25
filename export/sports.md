@@ -1,10 +1,10 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-26 00:08 (한국 시간)
+갱신: 2026-12-26 01:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **손흥민** (축구, 기사 59건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **K리그** (축구, 기사 31건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과, 부상
+- **K리그** (축구, 기사 32건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과, 부상
 - **이강인** (축구, 기사 30건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **오현규** (축구, 기사 27건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **오현규** (축구, 기사 28건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
 - **김민재** (축구, 기사 25건) · 많이 다룬 방향: 대표팀, 부상, 이적·계약
 - **KBO** (야구, 기사 22건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **이정현** (농구, 기사 19건) · 많이 다룬 방향: 대표팀, 경기 결과
@@ -44,6 +44,13 @@
    - 결국 토트넘 떠나는 히샬리송의 뼈 있는 작별 인사 "나를 실망시킨 이들... https://isplus.com/article/view/isp202612250014
 
 ## 최근 24시간 스포츠 소식
+- 배구 유니폼 벗고 아찔한 미니스커트…175cm 미녀 배구 스타, 숨겨왔던 각... (osen.co.kr) http://www.osen.co.kr/article/G1112928080
+- 생애 첫 FA 신청→“수원 남고 싶다” 했는데…합의점 찾고도 지지부진... (osen.co.kr) http://www.osen.co.kr/article/G1112927577
+- '토트넘 이적설 속 5 경기 5골 폭발' 오현규, 선발 복귀하자 시즌 9호골-... (osen.co.kr) http://www.osen.co.kr/article/G1112927643
+- " 김하성 ? 최악의 계약 맞지, 그런데…" 美 매체 이것도 지적했다 (xportsnews.com) https://www.xportsnews.com/article/2232196
+- “한국인이 되고 싶다” 삼성 50홈런 괴물 외인, 진짜 귀화할까…현실 ... (osen.co.kr) http://www.osen.co.kr/article/G1112927922
+- K리그 '트렌드 세터' 강원 정경호 감독 "안주하는 순간 발전은 없다…전... (xportsnews.com) https://www.xportsnews.com/article/2232131
+- 대박 신인 나타났다!…가스공사, 이주영 29점 앞세워 LG 6연승 저지→적... (xportsnews.com) https://www.xportsnews.com/article/2232414
 - 전술부터 멘탈까지 챙기는 AI 코치, 땀은 대신 못 흘려준다 (joongang.co.kr) https://www.joongang.co.kr/article/25490893
 - 홍창기는 떠났지만… 야구 응원가는 못 잊어 (chosun.com) https://www.chosun.com/national/national_general/2026/12/26/DV5AVG6W3FBRHNTKXYHRPOQU5E/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 308억 이적생+ML 64G 외인 가세, 1R 거포까지 터진다면?…"한 번쯤은 내... (xportsnews.com) https://www.xportsnews.com/article/2232262
@@ -67,10 +74,3 @@
 - 곽튜브 "럭셔리 호텔 제공"…조엘 진 LA 올림픽 금메달에 초호화 공약 (... (tvreport.co.kr) https://www.tvreport.co.kr/broadcast/article/1101304/
 - 시메오네가 기회 많이 줬는데… 이강인 향한 뼈아픈 전반기 평가 "경기에... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701469
 - '가디언 톱100' 케인, 영국인 사상 첫 1위…아시아 선수 '0명' (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855199
-- '군 문제까지 풀었는데 전력 외…' 김지수, 브렌트포드 떠나 또 임대 가... (fnnews.com) https://www.fnnews.com/news/202612252244112940
-- '범실 단 3개 미쳤다' 어떻게 이런 경기 완성했나…이래서 우승팀인가,... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122518491967081
-- LAFC 대대적인 변화 예고! 손흥민 , 동료들과 연이은 작별 위기…요리스... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701468
-- [오피셜] 김민재 의 든든한 지원군 돌아온다! 노이어, 부상 회복→뮌헨 ... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102813
-- ' LPGA 상금' 무색하게 한 'WTGL 대박'…그랜트 20억, 리디아 고 10억, PO진... (golfdigest.co.kr) https://www.golfdigest.co.kr/news/articleView.html?idxno=47124
-- [오피셜]LAFC '공식발표', '계약 만료 임박' 손흥민 후계자 영입 준비하... (sportschosun.com) https://www.sportschosun.com/football/2026-12-25/202612250100146480011006
-- 손흥민 도, 이강인도, 김민재도 없다…일본·호주도 전멸→英 가디언 선... (xportsnews.com) https://www.xportsnews.com/article/2232384

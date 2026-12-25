@@ -1,14 +1,14 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-26 00:08 (한국 시간)
+갱신: 2026-12-26 01:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 50건) · 많이 다룬 방향: 에 좋은, 부작용
 - **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 에 좋은, 부작용, 효능, 먹는 법
 - **혈압** (질환·증상, 기사 18건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **염증** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 효능
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법, 부작용
+- **감기** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은
 - **골다공증** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 10건) · 많이 다룬 방향: 먹는 법
-- **감기** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은
 - **유산균** (영양제, 기사 7건)
 - **대장암** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **우울증** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 먹는 법
@@ -18,6 +18,9 @@
 - **당뇨** (질환·증상, 기사 4건)
 
 ## 최근 24시간 건강 소식
+- 겨울철 배뇨장애, 남성은 전립선·여성은 방광 건강 살펴야 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612260102003?pt=nv
+- 코로나 안 걸린 기안84, 감기 달고 사는 던에 파격 조언 “상한 걸 먹어... (newsen.com) https://www.newsen.com/news_view.php?uid=202612252009526110
+- [ 건강 꿀팁] 겨울철 '코피' 지혈 방법, 병원에 가야 하는 기준 6가지 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186465
 - “500 딱 한 잔?”…술 한 잔도 암 경고, 얼굴 빨개지면 더 조심 (joongang.co.kr) https://www.joongang.co.kr/article/25490890
 - 노안과 백내장, 함께 왔다면? 원인·증상·치료법 정확히 알아야 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612252355003?pt=nv
 - 연말 술자리 앞두고 우유 한 잔? 수분·영양 보충 효과 주목 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=73100
@@ -45,6 +48,3 @@
 - “영하 16도까지 떨어진다는데”…한파에 혈압 부담 키우는 행동 3가지 (kormedi.com) https://kormedi.com/?p=2931091
 - '쇼닥터'가 던진 질문…질병 위험과 공포마케팅의 경계 (fins.co.kr) http://www.fins.co.kr/news/articleView.html?idxno=111123
 - 약 먹어도 겨울엔 튄다…찬바람 불면 쑥 오르는 혈압 주의보 (kyeonggi.com) https://www.kyeonggi.com/article/20261221580099
-- 술 마신 당뇨인, 다음 날 아침 꼭 해야 할 일 있다… 뭐지? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402619.html
-- 12월 한랭 질환 자 절반, 일주일 새 쏟아졌다… 연말 '최강 한파' 비상 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122515350004666?did=NA
-- "밥 먹고 10분 투자했는" 걷기의 의외의 효과 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=582614&class=27&grp=

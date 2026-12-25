@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T15:10:48.695803+09:00",
+ "updated": "2026-12-25T16:08:33.518808+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 123,
+   "count": 122,
    "angles": [
     "절약"
    ],
@@ -44,7 +44,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 108,
+   "count": 98,
    "angles": [
     "절약",
     "주의"
@@ -85,7 +85,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 67,
+   "count": 66,
    "angles": [
     "주의",
     "절약"
@@ -126,7 +126,7 @@
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 14,
+   "count": 13,
    "angles": [],
    "items": [
     {
@@ -420,34 +420,6 @@
    ]
   },
   {
-   "name": "고물가",
-   "kind": "생활비·절약",
-   "count": 3,
-   "angles": [
-    "추천"
-   ],
-   "items": [
-    {
-     "title": "올해 사랑받은 카드 살펴보니…고물가 속 '생활비·맞춤형 혜택' 인기",
-     "link": "https://www.dailian.co.kr/news/view/1731617/?sc=Naver",
-     "t": "2026-12-25T07:52:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "“6평 원룸에 트리 못 놓죠” 고물가 속 달라진 성탄절 풍경",
-     "link": "https://biz.heraldcorp.com/article/10978192?ref=naver",
-     "t": "2026-12-23T11:11:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "신한카드 Mr.Life, 3년 연속 인기 1위…고물가에 '생활밀착형 소비' 대세",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142897",
-     "t": "2026-12-22T15:54:00+09:00",
-     "by": "e-science.co.kr"
-    }
-   ]
-  },
-  {
    "name": "보일러",
    "kind": "계절 살림",
    "count": 3,
@@ -548,6 +520,28 @@
      "link": "https://www.imwood.co.kr/news/articleView.html?idxno=42785",
      "t": "2026-12-23T11:02:00+09:00",
      "by": "imwood.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "고물가",
+   "kind": "생활비·절약",
+   "count": 2,
+   "angles": [
+    "추천"
+   ],
+   "items": [
+    {
+     "title": "올해 사랑받은 카드 살펴보니…고물가 속 '생활비·맞춤형 혜택' 인기",
+     "link": "https://www.dailian.co.kr/news/view/1731617/?sc=Naver",
+     "t": "2026-12-25T07:52:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "“6평 원룸에 트리 못 놓죠” 고물가 속 달라진 성탄절 풍경",
+     "link": "https://biz.heraldcorp.com/article/10978192?ref=naver",
+     "t": "2026-12-23T11:11:00+09:00",
+     "by": "biz.heraldcorp.com"
     }
    ]
   },

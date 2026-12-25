@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T15:10:48.695803+09:00",
+ "updated": "2026-12-25T16:08:33.518808+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 53,
+   "count": 52,
    "angles": [
     "에 좋은",
     "부작용"
@@ -408,7 +408,7 @@
   {
    "name": "대장암",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 6,
    "angles": [
     "부작용",
     "먹는 법",
@@ -735,34 +735,6 @@
    ]
   },
   {
-   "name": "노로바이러스",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "연말 노로바이러스 3주 새 2배… 독감 까지 동시 유행",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106177",
-     "t": "2026-12-24T17:30:00+09:00",
-     "by": "dailypop.kr"
-    },
-    {
-     "title": "[위클리오늘] 횡성군, 학교 주변 노로바이러스 예방 점검",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806640",
-     "t": "2026-12-23T10:28:00+09:00",
-     "by": "weeklytoday.com"
-    },
-    {
-     "title": "겨울철 노로바이러스 증상… 구토·설사, 장염 지속된다면 빠른 진료 필...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145883",
-     "t": "2026-12-22T15:48:00+09:00",
-     "by": "medisobizanews.com"
-    }
-   ]
-  },
-  {
    "name": "비타민C",
    "kind": "영양제",
    "count": 3,
@@ -951,6 +923,28 @@
      "link": "https://www.kizmom.com/news/articleView.html?idxno=114841",
      "t": "2026-12-23T08:43:00+09:00",
      "by": "kizmom.com"
+    }
+   ]
+  },
+  {
+   "name": "노로바이러스",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "연말 노로바이러스 3주 새 2배… 독감 까지 동시 유행",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106177",
+     "t": "2026-12-24T17:30:00+09:00",
+     "by": "dailypop.kr"
+    },
+    {
+     "title": "[위클리오늘] 횡성군, 학교 주변 노로바이러스 예방 점검",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806640",
+     "t": "2026-12-23T10:28:00+09:00",
+     "by": "weeklytoday.com"
     }
    ]
   },

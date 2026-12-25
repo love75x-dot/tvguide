@@ -1,10 +1,28 @@
 {
- "updated": "2026-12-25T15:10:48.695803+09:00",
+ "updated": "2026-12-25T16:08:33.518808+09:00",
  "car": [
   {
    "name": "전기차",
-   "count": 43,
+   "count": 45,
    "items": [
+    {
+     "title": "유럽 전기차 판매 사상 첫 300만대 돌파…美도 반등 전망",
+     "link": "https://economist.co.kr/article/view/ecn202612250008",
+     "t": "2026-12-25T16:04:00+09:00",
+     "by": "economist.co.kr"
+    },
+    {
+     "title": "\"중국車는 다 똑같네\"…전기차 잘나간다지만 '닮은꼴 딜레마' [최수진의...",
+     "link": "https://www.hankyung.com/article/202612240498g",
+     "t": "2026-12-25T16:01:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "美 전기차 시장 2년만의 반등 전망 솔솔…K배터리·자동차도 기대",
+     "link": "https://www.joongang.co.kr/article/25490825",
+     "t": "2026-12-25T15:21:00+09:00",
+     "by": "joongang.co.kr"
+    },
     {
      "title": "도로 위 달리는 포르쉐 2대 중 1대는 ‘전기차’…전동화 가속",
      "link": "https://www.hankookilbo.com/news/article/A2026122513060003461?did=NA",
@@ -16,30 +34,12 @@
      "link": "https://www.busan.com/view/busan/view.php?code=2026122513102132989",
      "t": "2026-12-25T13:13:00+09:00",
      "by": "busan.com"
-    },
-    {
-     "title": "[청년발언대] 전기차와 하이브리드…메타플랜트는 수요 변화에 어떻게 ...",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231634",
-     "t": "2026-12-25T13:00:00+09:00",
-     "by": "youthdaily.co.kr"
-    },
-    {
-     "title": "유럽 전동화 전환 가속… 전기차 판매 첫 300만대 돌파",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1325388&inflow=N",
-     "t": "2026-12-25T12:20:00+09:00",
-     "by": "newstomato.com"
-    },
-    {
-     "title": "'크르릉' 포르쉐의 변신…전기차 비중 어느새 '절반' 육박",
-     "link": "https://www.newsis.com/view/NISX20261223_0003922045",
-     "t": "2026-12-25T12:00:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 35,
+   "count": 34,
    "items": [
     {
      "title": "제주도, 현대차 등 5개사와 자율주행 실증·안전 관리 체계 구축",
@@ -111,8 +111,14 @@
   },
   {
    "name": "반도체",
-   "count": 29,
+   "count": 30,
    "items": [
+    {
+     "title": "트럼프 '대중국 반도체 통제법' 통과에 \"서명할 것\" : 미-중 무역전쟁 휴...",
+     "link": "https://www.huffingtonpost.kr/article/263265",
+     "t": "2026-12-25T15:20:00+09:00",
+     "by": "huffingtonpost.kr"
+    },
     {
      "title": "반도체로 번 돈 다시 AI에 베팅 … 외신도 SK하이닉스 '13조원 투자' 주...",
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/25/2026122550037.html",
@@ -136,12 +142,6 @@
      "link": "https://www.mediapen.com/news/view/1146943",
      "t": "2026-12-25T09:32:00+09:00",
      "by": "mediapen.com"
-    },
-    {
-     "title": "트럼프, 반도체 수출통제법 서명 결정⋯中은 ‘단호한 대응’ 경고 [종...",
-     "link": "https://www.etoday.co.kr/news/view/2665345",
-     "t": "2026-12-25T09:10:00+09:00",
-     "by": "etoday.co.kr"
     }
    ]
   },

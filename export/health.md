@@ -1,10 +1,10 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-25 08:08 (한국 시간)
+갱신: 2026-12-25 09:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 49건) · 많이 다룬 방향: 에 좋은, 부작용
 - **혈당** (질환·증상, 기사 32건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
 - **폐암** (질환·증상, 기사 24건)
-- **유산균** (영양제, 기사 17건) · 많이 다룬 방향: 먹는 법
+- **유산균** (영양제, 기사 18건) · 많이 다룬 방향: 먹는 법
 - **혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 에 좋은
 - **다이어트** (운동·생활, 기사 16건) · 많이 다룬 방향: 먹는 법, 부작용
 - **염증** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 효능, 먹는 법
@@ -13,11 +13,15 @@
 - **김치** (식품·제철, 기사 10건)
 - **비염** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **감기** (질환·증상, 기사 9건) · 많이 다룬 방향: 효능
+- **프로바이오틱스** (영양제, 기사 8건)
 - **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **유방암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
-- **프로바이오틱스** (영양제, 기사 7건)
 
 ## 최근 24시간 건강 소식
+- 옵티젠, 프리미엄 100억 유산균 선물 ‘마스터컬렉션 프로바이오틱스 트... (gosiweek.com) https://www.gosiweek.com/article/1065596949136836
+- “세포 건강하게 한다” 강수정, 매일 아침 ‘이것’ 마시던데… 뭐지? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301567.html
+- "우리나라 식품 이 제일 안전해"…'이 얼굴들' 덕분 (newsis.com) https://www.newsis.com/view/NISX20261222_0003919521
+- 젤리부터 입안서 톡톡 터지는 분말… 건강기능식품 의 변신 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792453
 - “크리스마스 케이크 먹고 싶은데 혈당 걱정?”…살 덜 찌게 먹는 방법... (kormedi.com) https://kormedi.com/?p=2930801
 - 감기 는 나았는데 기침만 남았다면…아이 상태와 기침 경과 살펴야 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01374326645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - “혈관 챙기는 다이어트 메뉴” 김나영, 김밥에 ‘이 과일’ 넣는다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401773.html
@@ -44,7 +48,3 @@
 - 아침마다 삶은 달걀 2개 먹었는데…단백질 63%만 채웠다 (segye.com) https://www.segye.com/newsView/20261225500650?OutUrl=naver
 - “췌장암 사망 위험 낮춘다”… 일주일에 세 번 먹으면 좋은 ‘달달한 ... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402277.html
 - 동상부터 독감까지···겨울철 건강 지키는 생활밀착형 보험 (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=163533
-- "정치적 효능 감 느끼면 사회적 영향력 커질 것"… 전문가들이 본 대학생... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122413510003938?did=NA
-- 생명 위험한데도 "병원 싫다" 고집하면 "안 가도 된다"… 환자 비위 맞추... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122411500004454?did=NA
-- “겨울 기력 찾아준다”… 88세 김영옥이 추천한 ‘복국’ 효능 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402189.html
-- “하루 종일 혈당 안정적” 11kg 감량 안선영, 눈 뜨자마자 먹은 것… 뭐... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402165.html

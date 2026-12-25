@@ -1,49 +1,62 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-25 21:10 (한국 시간)
+갱신: 2026-12-25 22:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 60건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **이강인** (축구, 기사 33건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
-- **K리그** (축구, 기사 32건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과, 부상
+- **손흥민** (축구, 기사 57건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **K리그** (축구, 기사 31건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과, 부상
+- **이강인** (축구, 기사 31건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
 - **오현규** (축구, 기사 28건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **김민재** (축구, 기사 26건) · 많이 다룬 방향: 대표팀, 이적·계약
+- **김민재** (축구, 기사 27건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **KBO** (야구, 기사 23건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **이정현** (농구, 기사 19건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **KBL** (농구, 기사 16건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
 - **김연경** (배구, 기사 16건) · 많이 다룬 방향: 대표팀, 이적·계약
-- **V리그** (배구, 기사 9건) · 많이 다룬 방향: 경기 결과
 - **구자욱** (야구, 기사 9건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **류현진** (야구, 기사 8건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **안세영** (기타 종목, 기사 8건) · 많이 다룬 방향: 대표팀
-- **강소휘** (배구, 기사 7건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **류현진** (야구, 기사 9건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **안세영** (기타 종목, 기사 9건) · 많이 다룬 방향: 대표팀
+- **V리그** (배구, 기사 8건) · 많이 다룬 방향: 경기 결과
 - **김도영** (야구, 기사 7건) · 많이 다룬 방향: 대표팀, 이적·계약
+- **이정후** (야구, 기사 7건) · 많이 다룬 방향: 부상
 
 ## 지금 스포츠 이슈
 1. **대한항공** (언론사 24곳)
+   - '정지석 트리플크라운'…대한항공, 5연승 선두 도약 https://news.sbs.co.kr/news/endPage.do?news_id=N1008909948&plink=ORI&cooper=NAVER
    - ‘디펜딩 챔프’ 대한항공, 5연승 달리며 선두로 https://www.donga.com/news/Sports/article/all/20261225/135266978/1
    - 경기장도 '메리 크리스마스'...대한항공 선두 비행 https://www.ytn.co.kr/_ln/0107_202612251929542075
-   - 프로배구 대한항공, OK저축은행 3-1 꺾고 5연승 선두 등극...정지석 역대... https://www.maniareport.com/view.php?ud=202612251854127645dad9f33a29_19
 2. **황서웅 재계약** (언론사 13곳)
    - 포항, '유스 출신 ' MF 황서웅과 재계약 http://www.phmbc.co.kr/www/news/desk_news?idx=206088&mode=view
    - [오피셜] 포항스틸러스, '성골 유스' 황서웅 재계약 완료! https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102800
    - [오피셜] 포항, '성골 유스' 황서웅 재계약 완료! "인생 절반 이상을 포... http://www.footballist.co.kr/news/articleView.html?idxno=218254
-3. **토트넘 떠나** (언론사 12곳)
-   - " 손흥민 동상 세워 달라" 히샬리송, 작별 인사 전했다…토트넘 떠나 트... https://www.goal.com/kr/뉴스/a/bltce65f0c0b93285a3
-   - 쏘니와 함께했던 우승 절대 잊지 못한다!…토트넘 떠나는 히샬리송 마지... https://www.mydaily.co.kr/page/view/2026122515353575773
-   - 결국 토트넘 떠나는 히샬리송의 뼈 있는 작별 인사 "나를 실망시킨 이들... https://isplus.com/article/view/isp202612250014
-4. **성골 유스** (언론사 12곳)
+3. **성골 유스** (언론사 12곳)
    - [오피셜] 포항스틸러스, '성골 유스' 황서웅 재계약 완료! https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102800
    - [오피셜] 포항, '성골 유스' 황서웅 재계약 완료! "인생 절반 이상을 포... http://www.footballist.co.kr/news/articleView.html?idxno=218254
    - 포항 스틸러스, '성골 유스' 황서웅과 재계약…2027시즌 동행 https://www.jemin.com/news/articleView.html?idxno=855109
-5. **크리스마스** (언론사 18곳)
-   - 경기장도 '메리 크리스마스'...대한항공 선두 비행 https://www.ytn.co.kr/_ln/0107_202612251929542075
-   - 'S-더비 승리' 삼성 크리스마스 축포…정관장과 함께 공동 선두(종합2보... https://www.newsis.com/view/NISX20261225_0003924109
-   - 크리스마스 최고의 선물…디펜딩챔피언 남매 웃었다! GS칼텍스·대한항... https://www.seoul.co.kr/news/sport/volleyball/2026/12/25/20261225500165?wlog_tag3=naver
-6. **선두** (언론사 21곳)
+4. **토트넘 떠나** (언론사 11곳)
+   - " 손흥민 동상 세워 달라" 히샬리송, 작별 인사 전했다…토트넘 떠나 트... https://www.goal.com/kr/뉴스/a/bltce65f0c0b93285a3
+   - 쏘니와 함께했던 우승 절대 잊지 못한다!…토트넘 떠나는 히샬리송 마지... https://www.mydaily.co.kr/page/view/2026122515353575773
+   - 결국 토트넘 떠나는 히샬리송의 뼈 있는 작별 인사 "나를 실망시킨 이들... https://isplus.com/article/view/isp202612250014
+5. **선두** (언론사 21곳)
+   - '정지석 트리플크라운'…대한항공, 5연승 선두 도약 https://news.sbs.co.kr/news/endPage.do?news_id=N1008909948&plink=ORI&cooper=NAVER
    - 프로농구 삼성, SK에 95-94 신승하고 공동 선두 복귀...워니 KBL 최다 11번... https://www.maniareport.com/view.php?ud=202612251854355762dad9f33a29_19
    - '범실 3개' GS칼텍스, 정관장에 3-0 완파…71분 만에 선두 승점 1점 차 추... https://www.jemin.com/news/articleView.html?idxno=855181
-   - 삼성, 성탄절 ‘S더비’에서 SK 꺾고 공동 선두 복귀 https://www.mk.co.kr/article/12243064
+6. **크리스마스** (언론사 17곳)
+   - 트와이스 채영, 손그림 트리로 전한 따뜻한 크리스마스 인사 https://www.topstarnews.net/news/articleView.html?idxno=16309459
+   - 경기장도 '메리 크리스마스'...대한항공 선두 비행 https://www.ytn.co.kr/_ln/0107_202612251929542075
+   - 'S-더비 승리' 삼성 크리스마스 축포…정관장과 함께 공동 선두(종합2보... https://www.newsis.com/view/NISX20261225_0003924109
 
 ## 최근 24시간 스포츠 소식
+- 조정현 치어리더, 걸그룹 센터 비주얼[O! SPORTS 숏폼] (osen.co.kr) http://www.osen.co.kr/article/G1112928038
+- '정지석 트리플크라운'…대한항공, 5연승 선두 도약 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008909948&plink=ORI&cooper=NAVER
+- 결국 김민재 가 옳았다! 이적 대신 주전 경쟁 택하더니 독일 국가대표 밀... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701465
+- 영하 16도 한파도 못 말린 '산타 루돌프'의 정체...배구장 녹인 전세연 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122521432969149
+- '와' 류현진 초대박! 이게 ML 78승 투수의 위엄인가…'MLB 평생 무료 관... (xportsnews.com) https://www.xportsnews.com/article/2232348
+- ‘승승승’ 중위권 도약 기회였는데, 범실 23개 자멸…정관장 79분 만에... (osen.co.kr) http://www.osen.co.kr/article/G1112927997
+- 세계 누빌 준비 중?… 안세영 , 영어 공부 푹 빠진 이유 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12334840?influxDiv=NAVER
+- 트와이스 채영, 손그림 트리로 전한 따뜻한 크리스마스 인사 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16309459
+- 충격! '칼로 찌르고 코카인 1363kg 밀수' 前 네덜란드 국대 윙어 대몰락... (osen.co.kr) http://www.osen.co.kr/article/G1112927952
+- 동생 위해 바꾼 이름, ‘기생충’ 다혜가 됐다…정지소가 꺼낸 개명 사... (mk.co.kr) https://www.mk.co.kr/article/12243071
+- '134경기 32골' 손흥민 동료의 추락 대반전…'2년반 214억' 히샬리송, 토... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026889
+- 딱 6경기 뛴 신인 맞아?…17점 차 뒤집은 이주영의 '원맨쇼' (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12334873?influxDiv=NAVER
+- '단 97분 출전' 양민혁만큼 실망스럽다...日 초대형 유망주 하늘이 버렸... (sportschosun.com) https://www.sportschosun.com/football/2026-12-25/202612250100145610010930
 - '살인미수에 마약 밀수까지' 네덜란드 FW, 형량 6개월 늘어나 8년 징역 ... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102801
 - 6연승 놓친 LG 조상현 감독, 선수들에게 고마움 전한 이유 (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065614915108973
 - [오피셜] 충북청주FC, '로컬보이' 허승찬과 재계약…2027시즌도 고향 팀... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102806
@@ -61,16 +74,3 @@
 - ‘트리플 악셀 쌍둥이’ 김유재-김유성 “내년엔 서로를 넘어 ‘나’로... (donga.com) https://www.donga.com/news/Sports/article/all/20261225/135267549/1
 - 삼성, 성탄절 ‘S더비’에서 SK 꺾고 공동 선두 복귀 (mk.co.kr) https://www.mk.co.kr/article/12243064
 - 서울 삼성, SK와 성탄절 더비서 1점 차 승리…공동 선두 복귀 (g-enews.com) https://www.g-enews.com/view.php?ud=202612251956469900e30fcb1ba8_1
-- ‘디펜딩 챔프’ 대한항공, 5연승 달리며 선두로 (donga.com) https://www.donga.com/news/Sports/article/all/20261225/135266978/1
-- '할 말 없다' 정관장 0대3 충격패→승승승승 실패, 감독도 고개 숙였다... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122518302538478
-- 이강인 이름은 빠졌다! "대변혁 일어날 수도" 아틀레티코 '1월 이적 후보... (osen.co.kr) http://www.osen.co.kr/article/G1112927868
-- 이강인 킬패스 단 한 번도 못 살리더니…아틀레티코, 겨울 이적시장서 ... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701461
-- 경기장도 '메리 크리스마스'...대한항공 선두 비행 (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612251929542075
-- '공동 선두 복귀' 삼성 김상식 감독 "악착같이 뛴 선수들 칭찬" (yna.co.kr) https://www.yna.co.kr/view/AKR20261225059100007?input=1195m
-- “1군 출전 간절”… 브렌트포드 김지수, 후반기 임대 가능성 제기 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261225505659
-- [오피셜] 포항스틸러스, '성골 유스' 황서웅 재계약 완료! (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102800
-- “갑자기 잘 되는 일은 없다” 매일 준비하는 지도자 정경호···“산을... (mk.co.kr) https://www.mk.co.kr/article/12243058
-- 'S-더비 승리' 삼성 크리스마스 축포…정관장과 함께 공동 선두(종합2보... (newsis.com) https://www.newsis.com/view/NISX20261225_0003924109
-- [AI그래픽] 25일 KBL SK-삼성전 기록, 삼성 3점슛 성공률 44.4% 우위 (newspim.com) https://www.newspim.com/news/view/20261225000140
-- '히라이' 강동훈, DN 수퍼스 총 감독 부임… 전 종목 아우르며 새로운 도... (dailyesports.com) http://www.dailyesports.com/view.php?ud=20261225185020385874bcc1e038_27
-- 대한민국 국가대표가 어쩌다…설영우, 선발 출전 단 1회에 잉여 자원 분... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701460

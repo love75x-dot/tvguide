@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-25T21:10:41.671215+09:00",
+ "updated": "2026-12-25T22:08:44.527199+09:00",
  "car": [
   {
    "name": "전기차",
-   "count": 41,
+   "count": 42,
    "items": [
+    {
+     "title": "재규어 전기차 I-페이스, 화재 우려로 결국 충전 용량 영구 제한",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603243",
+     "t": "2026-12-25T21:14:00+09:00",
+     "by": "autodaily.co.kr"
+    },
     {
      "title": "中 전기차 무섭게 팔려나가더니…결국 벌어진 '대역전'",
      "link": "https://www.hankyung.com/article/2026122523881",
@@ -28,12 +34,6 @@
      "link": "https://www.hankyung.com/article/202612240498g",
      "t": "2026-12-25T16:01:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "美 전기차 시장 2년만의 반등 전망 솔솔…K배터리·자동차도 기대",
-     "link": "https://www.joongang.co.kr/article/25490825",
-     "t": "2026-12-25T15:21:00+09:00",
-     "by": "joongang.co.kr"
     }
    ]
   },
@@ -221,10 +221,22 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 19,
+   "count": 20,
    "items": [
     {
+     "title": "\"휘청거리며 횡설수설\"…만취 운전에 오토바이 운전자 '참변'",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590152.html",
+     "t": "2026-12-25T21:43:00+09:00",
+     "by": "tvchosun.com"
+    },
+    {
      "title": "성탄 전야 만취 운전‥ 오토바이 운전자 참변",
+     "link": "https://www.mbceg.co.kr/post/143322",
+     "t": "2026-12-25T20:40:00+09:00",
+     "by": "mbceg.co.kr"
+    },
+    {
+     "title": "마세라티 운전자 성탄 전야 만취 운전‥ 오토바이 운전자 참변",
      "link": "https://www.mbceg.co.kr/post/143322",
      "t": "2026-12-25T20:40:00+09:00",
      "by": "mbceg.co.kr"
@@ -240,18 +252,6 @@
      "link": "https://www.kwnews.co.kr/article/20261225500014",
      "t": "2026-12-25T12:18:00+09:00",
      "by": "kwnews.co.kr"
-    },
-    {
-     "title": "원주서 음주운전 차량 중앙선 침범… 오토바이 운전자 숨져",
-     "link": "https://www.kwnews.co.kr/article/20261225500014",
-     "t": "2026-12-25T12:18:00+09:00",
-     "by": "kwnews.co.kr"
-    },
-    {
-     "title": "성탄절 전날 면허취소 수준 음주운전…중앙선 넘어 오토바이 운전자 숨...",
-     "link": "https://www.hani.co.kr/arti/area/gangwon/1293666.html",
-     "t": "2026-12-25T11:06:00+09:00",
-     "by": "hani.co.kr"
     }
    ]
   }

@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-25 21:10 (한국 시간)
+갱신: 2026-12-25 22:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 49건) · 많이 다룬 방향: 에 좋은, 부작용
+- **독감** (질환·증상, 기사 50건) · 많이 다룬 방향: 에 좋은, 부작용
 - **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 에 좋은, 부작용, 효능, 먹는 법
 - **혈압** (질환·증상, 기사 18건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **염증** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 효능
@@ -18,6 +18,11 @@
 - **당뇨** (질환·증상, 기사 4건)
 
 ## 최근 24시간 건강 소식
+- 겨울 추위에도 발 둔감해지거나 상처 잘 낫지 않는 '당뇨발' (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60585
+- 음식점 넘어 정비소까지 덮친 '별점 협박', 수수료엔 '무료봉사' 벼랑 끝... (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=247123
+- 독감 주사 두 번이나 맞은 아이유, 다음 달 또 맞는다는데…걱정 쏠리는... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186436
+- [CEO 건강 학 <423>] 세상이 빙글빙글 돈다면…귓속 작은 돌 ‘이석’부터... (economychosun.com) https://economychosun.com/site/data/html_dir/2026/12/18/2026121800028.html
+- [Interview] 김법민 범부처의료기기 연구 개발사업단 단장 | “국가 의료기... (economychosun.com) https://economychosun.com/site/data/html_dir/2026/12/18/2026121800021.html
 - 무거운 이불 덮으면 잠 잘 온다는데… 수면다원검사해 보니 ‘반전’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402681.html
 - [메디컬 인사이트 168회] 고령 환자를 위한 척추 질환 치료의 모든 것 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612252040014645
 - 밥에 ‘이것’ 한 가닥이면 “콜레스테롤·혈당 낮아져”…‘1g에 2만50... (sedaily.com) https://www.sedaily.com/article/20131107?ref=naver
@@ -43,8 +48,3 @@
 - '병약미 아이콘'? 근육질 大반전..던, 맨몸 운동 포착 [나혼산] (starnewskorea.com) https://www.starnewskorea.com/star/2026/12/25/2026122515330026937
 - “항암치료 중 송년회, 피하는 게 능사 아냐”…‘치료 맞춤 관리’로 ... (seoul.co.kr) https://www.seoul.co.kr/news/society/health-medical/2026/12/25/20261225500126?wlog_tag3=naver
 - 성탄절 오후부터 강추위…한랭 질환 자 절반 이상 최근 일주일에 발생 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979192
-- 새해 한 달만 술 끊어도 건강 달라진다…혈압·체중 감소에 수면 개선까... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633748
-- 주사 대신 먹는 암 백신 개발…임상 1상서 환자 절반 항암 면역반응 확... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633746
-- ‘9kg 감량’ 박지윤, 라면에 ‘이 야채’ 듬뿍 넣어 먹네⋯어떤 효과 ? (kormedi.com) https://kormedi.com/?p=2930938
-- 아치 깔창, 비싼 만큼 효과 있을까… 엉덩이 통증 등 ‘반전 부작용’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402678.html
-- 존슨앤드존슨, 중국서 폐암약 '리브레반트' 피하주사 새 적응증…엑손 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855135

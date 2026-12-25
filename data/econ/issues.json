@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:08:40.858069+09:00",
+ "updated": "2026-12-26T00:08:39.804099+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
@@ -58,9 +58,15 @@
   },
   {
    "name": "부동산 호재",
-   "count": 14,
+   "count": 13,
    "pinned": true,
    "items": [
+    {
+     "title": "['26 격랑] 정비사업 역대급 수주 잔치에도 건설사별 온도차 '뚜렷'",
+     "link": "https://news.tf.co.kr/read/economy/2405237.htm",
+     "t": "2026-12-26T00:01:00+09:00",
+     "by": "tf.co.kr"
+    },
     {
      "title": "화성특례시, 동탄2 신도시 신규 나들목 설치 사전타당성조사 예산 확보",
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2035373",
@@ -102,12 +108,6 @@
      "link": "https://biz.heraldcorp.com/article/10980042?ref=naver",
      "t": "2026-12-25T13:01:00+09:00",
      "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "1기 신도시 중 최다 물량 확보…고양시, 내년 일산신도시 재건축 속도 ...",
-     "link": "http://www.inews24.com/view/9991994",
-     "t": "2026-12-25T12:29:00+09:00",
-     "by": "inews24.com"
     }
    ]
   },
@@ -154,6 +154,12 @@
    "pinned": true,
    "items": [
     {
+     "title": "월급 200만원 받던 93년생 간호사…4년 만에 자산 27억 일군 비결",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61071",
+     "t": "2026-12-25T23:25:00+09:00",
+     "by": "weekly.chosun.com"
+    },
+    {
      "title": "\"40대, 고용을 바랄 수 없다\"… 월급 끊긴 싱글맘의 배당주 투자 전략",
      "link": "https://www.newsis.com/view/NISX20261225_0003924012",
      "t": "2026-12-25T22:24:00+09:00",
@@ -194,19 +200,19 @@
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309444",
      "t": "2026-12-25T20:38:00+09:00",
      "by": "topstarnews.net"
-    },
-    {
-     "title": "밀양시, 물가관리·재정운용 행안부 평가 '최우수'…교부세 8억 확보",
-     "link": "https://www.kpinews.kr/newsView/1065603414370581",
-     "t": "2026-12-25T20:12:00+09:00",
-     "by": "kpinews.kr"
     }
    ]
   },
   {
    "name": "성탄절",
-   "count": 30,
+   "count": 28,
    "items": [
+    {
+     "title": "달러-원, 성탄절 한산한 분위기 속 1,330원 후반대",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451335",
+     "t": "2026-12-25T23:28:00+09:00",
+     "by": "einfomax.co.kr"
+    },
     {
      "title": "5년 새 케이크값 31% '껑충'…성탄절·연말 물가 부담",
      "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2323115",
@@ -230,12 +236,6 @@
      "link": "https://www.donga.com/news/Society/article/all/20261225/135266788/1",
      "t": "2026-12-25T19:55:00+09:00",
      "by": "donga.com"
-    },
-    {
-     "title": "“산타할아버지, 코스피 말고 코스닥 오셨네요”…성탄절 이후 10년 중 ...",
-     "link": "https://biz.heraldcorp.com/article/10980186?ref=naver",
-     "t": "2026-12-25T19:40:00+09:00",
-     "by": "biz.heraldcorp.com"
     }
    ]
   },
@@ -313,8 +313,14 @@
   },
   {
    "name": "아파트",
-   "count": 18,
+   "count": 16,
    "items": [
+    {
+     "title": "“아파트는 꿈도 못 꿔” 2030, 빌라 생존 매수…가격도 4억원 넘었다",
+     "link": "https://www.joongang.co.kr/article/25490867",
+     "t": "2026-12-26T00:03:00+09:00",
+     "by": "joongang.co.kr"
+    },
     {
      "title": "울산 아파트 전세 가격 160주 만에 상승 멈춰",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748645&ref=A",
@@ -338,18 +344,48 @@
      "link": "https://www.mk.co.kr/article/12243036",
      "t": "2026-12-25T17:35:00+09:00",
      "by": "mk.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "국민연금",
+   "count": 12,
+   "items": [
+    {
+     "title": "국민연금, 내년 국내 주식 비중 상한 24.8%…환 헤지 조치는 내년 말까지",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437130",
+     "t": "2026-12-26T00:28:00+09:00",
+     "by": "dailysportshankook.co.kr"
     },
     {
-     "title": "서울 아파트 값 4주째 하락…낙폭 0.11%로 3년 8개월 만에 최대",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890558",
-     "t": "2026-12-25T16:40:00+09:00",
-     "by": "gokorea.kr"
+     "title": "[사설] 국민연금 국내주식한도 축소…시황 좇는 자산배분 계속할 건가",
+     "link": "https://www.hankyung.com/article/2026122524441",
+     "t": "2026-12-26T00:20:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "국민연금 빼면 제자리…국내 ESG금융 성장세 '주춤'",
+     "link": "https://www.dailian.co.kr/news/view/1731708/?sc=Naver",
+     "t": "2026-12-26T00:11:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "[광화문·뷰] 국민연금 이사장의 선 넘는 ‘지방 이전’ 훈수",
+     "link": "https://www.chosun.com/opinion/column/2026/12/25/JBXNCVQ2QNFLBNYTYHZES7I7YA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-25T23:51:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' ...",
+     "link": "https://www.etnews.com/20261225000155",
+     "t": "2026-12-25T21:28:00+09:00",
+     "by": "etnews.com"
     }
    ]
   },
   {
    "name": "마도 송산",
-   "count": 8,
+   "count": 7,
    "items": [
     {
      "title": "화성시, '마도~송산 고속화도로' 13.5㎞ 민자적격성 조사 의뢰",
@@ -380,42 +416,6 @@
      "link": "https://www.ajunews.com/view/20261225133755458",
      "t": "2026-12-25T13:42:00+09:00",
      "by": "ajunews.com"
-    }
-   ]
-  },
-  {
-   "name": "증시",
-   "count": 11,
-   "items": [
-    {
-     "title": "[경제톡톡] 새해 코스피 9000시대 다시 열릴까?...AI·반도체 증시 관심...",
-     "link": "http://www.sisacast.kr/news/articleView.html?idxno=103659",
-     "t": "2026-12-25T22:58:00+09:00",
-     "by": "sisacast.kr"
-    },
-    {
-     "title": "\"내년 코스피 5000~7000선 전망\"…연초 증시 주요 변수는",
-     "link": "https://www.newsis.com/view/NISX20261225_0003923889",
-     "t": "2026-12-25T21:23:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "“AI가 증시 끌어올릴 것” vs “긴축에 하락”...월가 내년 전망 극과 ...",
-     "link": "https://www.sedaily.com/article/20131112?ref=naver",
-     "t": "2026-12-25T21:16:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "‘매파 본색’ 드러낸 워시…美 증시 버텨낼까",
-     "link": "https://www.mk.co.kr/article/12237832",
-     "t": "2026-12-25T21:01:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "[글로벌 마켓 뷰] AI가 끌고 정치가 흔든다…2027년 美증시, '실적의 해...",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=10040",
-     "t": "2026-12-25T17:40:00+09:00",
-     "by": "moneystorm.kr"
     }
    ]
   }

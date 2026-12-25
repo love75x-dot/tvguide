@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-25 23:08 (한국 시간)
+갱신: 2026-12-26 00:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 50건) · 많이 다룬 방향: 에 좋은, 부작용
 - **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 에 좋은, 부작용, 효능, 먹는 법
@@ -18,6 +18,10 @@
 - **당뇨** (질환·증상, 기사 4건)
 
 ## 최근 24시간 건강 소식
+- “500 딱 한 잔?”…술 한 잔도 암 경고, 얼굴 빨개지면 더 조심 (joongang.co.kr) https://www.joongang.co.kr/article/25490890
+- 노안과 백내장, 함께 왔다면? 원인·증상·치료법 정확히 알아야 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612252355003?pt=nv
+- 연말 술자리 앞두고 우유 한 잔? 수분·영양 보충 효과 주목 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=73100
+- ‘나 혼자 산다’ 던, 반신욕+황가오리회 '면역력 관리' (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/307180
 - “잘 못 느꼈는데”…암 가족력 있는 여성, 만성 스트레스에 더 취약하... (kormedi.com) https://kormedi.com/?p=2930626
 - 1형 당뇨병 아동 돌봄, 혈당 관리 가 전부 아니다 (naeil.com) https://www.naeil.com/news/read/613687?ref=naver
 - 겨울 추위에도 발 둔감해지거나 상처 잘 낫지 않는 '당뇨발' (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60585
@@ -44,7 +48,3 @@
 - 술 마신 당뇨인, 다음 날 아침 꼭 해야 할 일 있다… 뭐지? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402619.html
 - 12월 한랭 질환 자 절반, 일주일 새 쏟아졌다… 연말 '최강 한파' 비상 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122515350004666?did=NA
 - "밥 먹고 10분 투자했는" 걷기의 의외의 효과 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=582614&class=27&grp=
-- “조금만 먹어도 속이 더부룩”… 위장병으로 고생할 때 좋은 음식 3가... (kormedi.com) https://kormedi.com/?p=2928378
-- 쉬지 않고 운동 몰아치는 ‘과훈련증후군’, 근육량 적을 위험 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401753.html
-- “환자 비위 맞추는 AI, 큰 사고 친다”…하버드대가 밝힌 위험한 ‘아... (mk.co.kr) https://www.mk.co.kr/article/12242889
-- '병약미 아이콘'? 근육질 大반전..던, 맨몸 운동 포착 [나혼산] (starnewskorea.com) https://www.starnewskorea.com/star/2026/12/25/2026122515330026937

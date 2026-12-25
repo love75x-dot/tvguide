@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:08:40.858069+09:00",
+ "updated": "2026-12-26T00:08:39.804099+09:00",
  "topics": [
   {
    "name": "독감",
@@ -669,6 +669,42 @@
    ]
   },
   {
+   "name": "우유",
+   "kind": "식품·제철",
+   "count": 4,
+   "angles": [
+    "먹는 법",
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "연말 술자리 앞두고 우유 한 잔? 수분·영양 보충 효과 주목",
+     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=73100",
+     "t": "2026-12-25T23:30:00+09:00",
+     "by": "youngnong.co.kr"
+    },
+    {
+     "title": "연말 술자리, 우유 수분·영양 가치 주목",
+     "link": "http://www.ikpnews.net/news/articleView.html?idxno=72375",
+     "t": "2026-12-24T18:08:00+09:00",
+     "by": "ikpnews.net"
+    },
+    {
+     "title": "우유 섭취, 수분과 영양 보충에 최적",
+     "link": "http://www.bokuennews.com/news/article.html?no=289190",
+     "t": "2026-12-23T18:02:00+09:00",
+     "by": "bokuennews.com"
+    },
+    {
+     "title": "우유자조금, 음주 전후 '우유' 섭취 수분 영양 보충 큰 도움",
+     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76335",
+     "t": "2026-12-23T16:14:00+09:00",
+     "by": "amnews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "관절염",
    "kind": "질환·증상",
    "count": 3,
@@ -775,35 +811,6 @@
      "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/25/20261225500043?wlog_tag3=naver",
      "t": "2026-12-25T10:11:00+09:00",
      "by": "seoul.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "우유",
-   "kind": "식품·제철",
-   "count": 3,
-   "angles": [
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "연말 술자리, 우유 수분·영양 가치 주목",
-     "link": "http://www.ikpnews.net/news/articleView.html?idxno=72375",
-     "t": "2026-12-24T18:08:00+09:00",
-     "by": "ikpnews.net"
-    },
-    {
-     "title": "우유 섭취, 수분과 영양 보충에 최적",
-     "link": "http://www.bokuennews.com/news/article.html?no=289190",
-     "t": "2026-12-23T18:02:00+09:00",
-     "by": "bokuennews.com"
-    },
-    {
-     "title": "우유자조금, 음주 전후 '우유' 섭취 수분 영양 보충 큰 도움",
-     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76335",
-     "t": "2026-12-23T16:14:00+09:00",
-     "by": "amnews.co.kr"
     }
    ]
   },
@@ -989,22 +996,22 @@
    ]
   },
   {
-   "name": "위암",
+   "name": "면역력",
    "kind": "질환·증상",
    "count": 2,
    "angles": [],
    "items": [
     {
-     "title": "헬리코박터균 부착 막는 백신 개발…동물실험서 위암 발생 완전 차단",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633571",
-     "t": "2026-12-24T18:58:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "‘나 혼자 산다’ 던, 반신욕+황가오리회 '면역력 관리'",
+     "link": "https://enter.etoday.co.kr/news/view/307180",
+     "t": "2026-12-25T23:10:00+09:00",
+     "by": "enter.etoday.co.kr"
     },
     {
-     "title": "임핀지, LS-SCLC 급여확대 암질심 통과…위암·방광암은 '자료보완'",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552014",
-     "t": "2026-12-23T19:48:00+09:00",
-     "by": "kpanews.co.kr"
+     "title": "나혼자산다 던, 면역력 관리법 공개 ＃나혼산",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612250148",
+     "t": "2026-12-25T13:16:00+09:00",
+     "by": "bntnews.co.kr"
     }
    ]
   }

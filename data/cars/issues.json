@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-25T23:08:40.858069+09:00",
+ "updated": "2026-12-26T00:08:39.804099+09:00",
  "car": [
   {
    "name": "전기차",
    "count": 42,
    "items": [
+    {
+     "title": "[사설]끝이 보이는 전기차 캐즘… 이젠 속도전에 초격차 싸움",
+     "link": "https://www.donga.com/news/Opinion/article/all/20261225/135268310/2",
+     "t": "2026-12-25T23:25:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "전기차 8대 실은 트럭에 불…中 대학생 4명이 맨 뒤 차량 빼내 모두 지켰...",
      "link": "https://www.wikitree.co.kr/articles/1186455",
@@ -28,12 +34,6 @@
      "link": "https://www.hani.co.kr/arti/economy/economy_general/1293707.html",
      "t": "2026-12-25T16:32:00+09:00",
      "by": "hani.co.kr"
-    },
-    {
-     "title": "유럽 전기차 판매 사상 첫 300만대 돌파…美도 반등 전망",
-     "link": "https://economist.co.kr/article/view/ecn202612250008",
-     "t": "2026-12-25T16:04:00+09:00",
-     "by": "economist.co.kr"
     }
    ]
   },
@@ -75,8 +75,20 @@
   },
   {
    "name": "현대차",
-   "count": 32,
+   "count": 33,
    "items": [
+    {
+     "title": "현대차 , 러시아서 8천억대 금융자산 운용⋯연 868억원 이자수익",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603244",
+     "t": "2026-12-26T00:04:00+09:00",
+     "by": "autodaily.co.kr"
+    },
+    {
+     "title": "[우리 집 패밀리카 안전성은?②] 美서 안전벨트 바꾼 현대차 …한국서 파...",
+     "link": "https://www.theguru.co.kr/news/article.html?no=111547",
+     "t": "2026-12-26T00:02:00+09:00",
+     "by": "theguru.co.kr"
+    },
     {
      "title": "제주도, 현대차 등 5개사와 자율주행 실증·안전 관리 체계 구축",
      "link": "https://www.mtnews.net/news/articleView.html?idxno=26936",
@@ -94,24 +106,12 @@
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004197",
      "t": "2026-12-25T12:10:00+09:00",
      "by": "it.chosun.com"
-    },
-    {
-     "title": "전기차 앞세운 기아, 유럽서 현대차 추월…현대차는 내년 반격",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=358669",
-     "t": "2026-12-25T10:39:00+09:00",
-     "by": "greened.kr"
-    },
-    {
-     "title": "현대차 전기차 브랜드 '아이오닉', 전략형 모델로 글로벌 시장 공략",
-     "link": "https://www.hankookilbo.com/news/article/A2026122509360001497?did=NA",
-     "t": "2026-12-25T09:51:00+09:00",
-     "by": "hankookilbo.com"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 31,
+   "count": 29,
    "items": [
     {
      "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조 현금 출자",
@@ -146,8 +146,44 @@
    ]
   },
   {
+   "name": "SK하이닉스",
+   "count": 18,
+   "items": [
+    {
+     "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조 현금 출자",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098244",
+     "t": "2026-12-25T18:55:00+09:00",
+     "by": "jnilbo.com"
+    },
+    {
+     "title": "SK하이닉스, AI·반도체 펀드에 13조4천억 출자…내년 분기별 납입",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890557",
+     "t": "2026-12-25T16:38:00+09:00",
+     "by": "gokorea.kr"
+    },
+    {
+     "title": "SK하이닉스, AI펀드에 100억달러",
+     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670735",
+     "t": "2026-12-25T13:56:00+09:00",
+     "by": "kfenews.co.kr"
+    },
+    {
+     "title": "반도체로 번 돈 다시 AI에 베팅 … 외신도 SK하이닉스 '13조원 투자' 주...",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/25/2026122550037.html",
+     "t": "2026-12-25T13:50:00+09:00",
+     "by": "biz.newdaily.co.kr"
+    },
+    {
+     "title": "SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748110&ref=A",
+     "t": "2026-12-25T06:52:00+09:00",
+     "by": "kbs.co.kr"
+    }
+   ]
+  },
+  {
    "name": "로봇",
-   "count": 17,
+   "count": 16,
    "items": [
     {
      "title": "비트텐서·버추얼 프로토콜 상승…블록체인 로봇 경제 열린다",
@@ -180,49 +216,19 @@
      "by": "choicenews.co.kr"
     }
    ]
-  },
-  {
-   "name": "투자",
-   "count": 16,
-   "items": [
-    {
-     "title": "日, AI반도체·게임 등 17개 성장전략에 5년간 민관 160조엔 투자 확정",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=208071",
-     "t": "2026-12-25T22:58:00+09:00",
-     "by": "livebiz.today"
-    },
-    {
-     "title": "日 다카이치 '성장 승부수'…17개 전략산업에 5년간 1322조원 투자",
-     "link": "https://www.news1.kr/world/northeast-asia/6398866",
-     "t": "2026-12-25T19:44:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "투자 한파, 내수 부진에 올해 스타트업 258곳 폐업... 4년 새 2배 폭증",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/25/OLFS2ZBXEZGWNCRX6YWUG774PY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-25T15:10:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "AI 인프라 투자 늘리는 현대차…새 먹거리 잡을까",
-     "link": "https://news.bizwatch.co.kr/article/industry/2026/12/22/0032",
-     "t": "2026-12-25T15:00:00+09:00",
-     "by": "bizwatch.co.kr"
-    },
-    {
-     "title": "반도체로 번 돈 다시 AI에 베팅 … 외신도 SK하이닉스 '13조원 투자' 주...",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/25/2026122550037.html",
-     "t": "2026-12-25T13:50:00+09:00",
-     "by": "biz.newdaily.co.kr"
-    }
-   ]
   }
  ],
  "moto": [
   {
    "name": "오토바",
-   "count": 18,
+   "count": 19,
    "items": [
+    {
+     "title": "성탄절 오토바이 폭주 운전한 20대 검거…경찰 조사",
+     "link": "https://www.munhwa.com/article/11641304?ref=naver",
+     "t": "2026-12-26T00:04:00+09:00",
+     "by": "munhwa.com"
+    },
     {
      "title": "성탄절 오토바이 폭주 운전한 20대 검거…경찰 조사",
      "link": "https://www.newsis.com/view/NISX20261225_0003924143",
@@ -246,12 +252,6 @@
      "link": "https://www.mbceg.co.kr/post/143322",
      "t": "2026-12-25T20:40:00+09:00",
      "by": "mbceg.co.kr"
-    },
-    {
-     "title": "성탄 전야 음주차량에 오토바이 운전자 참변…음주운전 줄어도 ‘만취’...",
-     "link": "https://www.segye.com/newsView/20261225503659?OutUrl=naver",
-     "t": "2026-12-25T13:58:00+09:00",
-     "by": "segye.com"
     }
    ]
   }

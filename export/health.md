@@ -1,23 +1,32 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-25 11:08 (한국 시간)
+갱신: 2026-12-25 11:59 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 49건) · 많이 다룬 방향: 에 좋은, 부작용
+- **독감** (질환·증상, 기사 51건) · 많이 다룬 방향: 에 좋은, 부작용
 - **혈당** (질환·증상, 기사 28건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **폐암** (질환·증상, 기사 24건)
 - **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 에 좋은
 - **다이어트** (운동·생활, 기사 15건) · 많이 다룬 방향: 먹는 법, 부작용
 - **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 먹는 법, 부작용
-- **유산균** (영양제, 기사 14건) · 많이 다룬 방향: 먹는 법
-- **염증** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 효능
+- **염증** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 효능
+- **유산균** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법
 - **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
 - **감기** (질환·증상, 기사 9건) · 많이 다룬 방향: 효능
 - **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
-- **김치** (식품·제철, 기사 7건)
-- **비염** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **유방암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
+- **김치** (식품·제철, 기사 6건)
 - **대장암** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 에 좋은
+- **비염** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 먹는 법
 
 ## 최근 24시간 건강 소식
+- “설탕 줄였더니 음식이 맛없다?”…감칠맛 살리고 풍미 더하는 ‘이 식... (kormedi.com) https://kormedi.com/?p=2930171
+- "냉동 블루베리도 좋다?"... 의외로 심장에 좋은 음식 6가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71891
+- "고기 먹어도 되나, 술 한 잔은?"…항암치료 중 송년회 가이드 (sportschosun.com) https://www.sportschosun.com/life/2026-12-25/202612250100145320010902
+- 건보공단, 비대면진료 지원 서비스 개시…진료 대상·건강정보 전산 조... (rapportian.com) https://www.rapportian.com/news/articleView.html?idxno=244099
+- 성탄절 덮친 독감 , 의심환자 유행기준 4배 훌쩍...소아과 '북적' (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202612250026
+- 경상국립대, 투석 환자 일상 챙기는 AI 건강서비스 개발 추진 (viva100.com) https://www.viva100.com/article/20261225500098
+- 팔꿈치 아픈데 원인은 손목·손가락?…만성 '엘보' 단순 염증 아닌 퇴행... (sportschosun.com) https://www.sportschosun.com/life/2026-12-25/202612250100145200010894
+- 혈압약 먹어도 안 떨어지는 혈압…'수면무호흡' 의심해봐야 (sportschosun.com) https://www.sportschosun.com/life/2026-12-25/202612250100145130010889
+- 독감 조심! 스키즈 필릭스·에이티즈 종호, 나란히 '가요대전' 불참 [Oh!... (osen.co.kr) http://www.osen.co.kr/article/G1112927626
 - 갈증 덜 느끼는 겨울…물 잘 마시면 몸에 어떤 변화가? (kormedi.com) https://kormedi.com/?p=2931576
 - “헬스만 40년” 66세 이미숙…나이 들수록 근력운동 해야 하는 이유 [노... (donga.com) https://www.donga.com/news/Health/article/all/20261224/135253558/2
 - 손주와 잘 놀아주는 할아버지, 사망 위험 줄어든대요 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302712.html
@@ -39,12 +48,3 @@
 - 옵티젠, 프리미엄 100억 유산균 선물 ‘마스터컬렉션 프로바이오틱스 트... (gosiweek.com) https://www.gosiweek.com/article/1065596949136836
 - “세포 건강하게 한다” 강수정, 매일 아침 ‘이것’ 마시던데… 뭐지? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301567.html
 - "우리나라 식품 이 제일 안전해"…'이 얼굴들' 덕분 (newsis.com) https://www.newsis.com/view/NISX20261222_0003919521
-- 젤리부터 입안서 톡톡 터지는 분말… 건강기능식품 의 변신 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792453
-- “크리스마스 케이크 먹고 싶은데 혈당 걱정?”…살 덜 찌게 먹는 방법... (kormedi.com) https://kormedi.com/?p=2930801
-- 감기 는 나았는데 기침만 남았다면…아이 상태와 기침 경과 살펴야 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01374326645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- “혈관 챙기는 다이어트 메뉴” 김나영, 김밥에 ‘이 과일’ 넣는다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401773.html
-- 우울증 환자 뇌, 단백질 '양' 아닌 '결합 방식' 달랐다 (dongascience.com) https://www.dongascience.com/news/view/81584
-- 갓 지은 밥 vs 냉장 후 데운 밥, 혈당 덜 올리는 쪽은? (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71814
-- [카드뉴스] 엄마가 믿는 만능 건강상식? (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261224000953505
-- 성탄절 저녁 강추위 덮친다…음주 후 한랭 질환 주의[콕!건강] (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122409442001680
-- 유합술 주로 고려된 심한 발목 변형…인공관절로도 비슷한 치료 결과 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01361206645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article

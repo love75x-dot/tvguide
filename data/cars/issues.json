@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-25T11:08:43.616840+09:00",
+ "updated": "2026-12-25T11:59:15.863181+09:00",
  "car": [
   {
    "name": "자율주행",
    "count": 35,
    "items": [
+    {
+     "title": "서울시의회 유기훈 의원, 자율주행 자동차 상용화 제도 정비하고 산업 경...",
+     "link": "https://www.cnbizm.com/news/articleView.html?idxno=326077",
+     "t": "2026-12-25T11:52:00+09:00",
+     "by": "cnbizm.com"
+    },
     {
      "title": "[영상]테슬라, 500억원 규모 텍사스 보조금 확보… 자율주행 ·AI 칩 개발 ...",
      "link": "https://www.theguru.co.kr/news/article.html?no=111413",
@@ -28,19 +34,31 @@
      "link": "https://www.dongponews.net/news/articleView.html?idxno=62525",
      "t": "2026-12-24T19:44:00+09:00",
      "by": "dongponews.net"
-    },
-    {
-     "title": "CES 2027이 찍은 로봇· 자율주행 [한경 프리미엄9 TODAY]",
-     "link": "https://www.hankyung.com/article/2026122413461",
-     "t": "2026-12-24T17:58:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 39,
+   "count": 41,
    "items": [
+    {
+     "title": "'크르릉' 포르쉐의 변신…전기차 비중 어느새 '절반' 육박",
+     "link": "https://www.newsis.com/view/NISX20261223_0003922045",
+     "t": "2026-12-25T12:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "유럽서 전기차 판매가 가솔린차 넘었다...올해 첫 연 300만대 돌파",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=208068",
+     "t": "2026-12-25T11:54:00+09:00",
+     "by": "livebiz.today"
+    },
+    {
+     "title": "4대 중 1대는 전기차 … 유럽 판매량 11개월 만에 328만대 넘겼다",
+     "link": "https://www.mediapen.com/news/view/1147193",
+     "t": "2026-12-25T11:18:00+09:00",
+     "by": "mediapen.com"
+    },
     {
      "title": "유럽 자동차 시장서 연간 전기차 판매량 300만대 첫 돌파",
      "link": "https://www.nocutnews.co.kr/news/6627181?utm_source=naver&utm_medium=article&utm_campaign=20261225103925",
@@ -52,30 +70,48 @@
      "link": "https://www.greened.kr/news/articleView.html?idxno=358669",
      "t": "2026-12-25T10:39:00+09:00",
      "by": "greened.kr"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 35,
+   "items": [
+    {
+     "title": "[머니플로우] 반도체 레버리지 빼고 앤트로픽·보안·로봇…‘3년만의 ...",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065580260920884",
+     "t": "2026-12-25T11:46:00+09:00",
+     "by": "megaeconomy.co.kr"
     },
     {
-     "title": "[기고] 전기차 탄생 200년, 이제 대한민국 e-Mobility의 미래를 열자",
-     "link": "https://www.jejusori.net/news/articleView.html?idxno=509653",
-     "t": "2026-12-25T10:30:00+09:00",
-     "by": "jejusori.net"
+     "title": "트럼프 \"대중 반도체 수출통제법, 대통령 재량권 행사\"",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124941",
+     "t": "2026-12-25T09:44:00+09:00",
+     "by": "4th.kr"
     },
     {
-     "title": "中 배터리 못 끊은 유럽···전기차 규제 또 미루나",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=646523",
-     "t": "2026-12-25T10:00:00+09:00",
-     "by": "seoulfn.com"
+     "title": "[2026 세계시장 성적표]반도체는 강해지고 배터리는 밀렸다…2027년 세계...",
+     "link": "https://www.mediapen.com/news/view/1146943",
+     "t": "2026-12-25T09:32:00+09:00",
+     "by": "mediapen.com"
     },
     {
-     "title": "현대차 전기차 브랜드 '아이오닉', 전략형 모델로 글로벌 시장 공략",
-     "link": "https://www.hankookilbo.com/news/article/A2026122509360001497?did=NA",
-     "t": "2026-12-25T09:51:00+09:00",
-     "by": "hankookilbo.com"
+     "title": "트럼프, 반도체 수출통제법 서명 결정⋯中은 ‘단호한 대응’ 경고 [종...",
+     "link": "https://www.etoday.co.kr/news/view/2665345",
+     "t": "2026-12-25T09:10:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "반도체 비상했지만, 자동차·배터리·석유화학은 주춤…주요 그룹 ‘202...",
+     "link": "https://www.ekn.kr/web/view.php?key=20261224025577505",
+     "t": "2026-12-25T06:00:00+09:00",
+     "by": "ekn.kr"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 36,
+   "count": 34,
    "items": [
     {
      "title": "전기차 앞세운 기아, 유럽서 현대차 추월…현대차는 내년 반격",
@@ -110,45 +146,15 @@
    ]
   },
   {
-   "name": "반도체",
-   "count": 34,
-   "items": [
-    {
-     "title": "트럼프 \"대중 반도체 수출통제법, 대통령 재량권 행사\"",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124941",
-     "t": "2026-12-25T09:44:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "[2026 세계시장 성적표]반도체는 강해지고 배터리는 밀렸다…2027년 세계...",
-     "link": "https://www.mediapen.com/news/view/1146943",
-     "t": "2026-12-25T09:32:00+09:00",
-     "by": "mediapen.com"
-    },
-    {
-     "title": "트럼프, 반도체 수출통제법 서명 결정⋯中은 ‘단호한 대응’ 경고 [종...",
-     "link": "https://www.etoday.co.kr/news/view/2665345",
-     "t": "2026-12-25T09:10:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "반도체 비상했지만, 자동차·배터리·석유화학은 주춤…주요 그룹 ‘202...",
-     "link": "https://www.ekn.kr/web/view.php?key=20261224025577505",
-     "t": "2026-12-25T06:00:00+09:00",
-     "by": "ekn.kr"
-    },
-    {
-     "title": "AI·반도체 펀드 13조 4000억원… SK하이닉스, 생태계 구축 나서",
-     "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/25/20261225030002?wlog_tag3=naver",
-     "t": "2026-12-25T05:05:00+09:00",
-     "by": "seoul.co.kr"
-    }
-   ]
-  },
-  {
    "name": "로봇",
-   "count": 20,
+   "count": 21,
    "items": [
+    {
+     "title": "[머니플로우] 반도체 레버리지 빼고 앤트로픽·보안·로봇…‘3년만의 ...",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065580260920884",
+     "t": "2026-12-25T11:46:00+09:00",
+     "by": "megaeconomy.co.kr"
+    },
     {
      "title": "'CES 2027', 로봇 분야 참가기업 2배 이상 증가…휴머노이드 기술 경쟁에...",
      "link": "https://www.irobotnews.com/news/articleView.html?idxno=50273",
@@ -172,18 +178,12 @@
      "link": "https://www.g-enews.com/view.php?ud=2026122422152565102bd56fbc3c_1",
      "t": "2026-12-25T04:10:00+09:00",
      "by": "g-enews.com"
-    },
-    {
-     "title": "［CES 2027 인사이드①］ 현대 차그룹 물류 로봇 글로벌 현장 운영…CES서...",
-     "link": "https://www.g-enews.com/view.php?ud=2026122419375939722bd56fbc3c_1",
-     "t": "2026-12-25T03:40:00+09:00",
-     "by": "g-enews.com"
     }
    ]
   },
   {
    "name": "투자",
-   "count": 17,
+   "count": 16,
    "items": [
     {
      "title": "일본, 5년간 민관 160조 엔 '초대형 성장 투자' 시동…정부만 38조 엔",
@@ -221,8 +221,14 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 22,
+   "count": 23,
    "items": [
+    {
+     "title": "성탄절 전날 면허취소 수준 음주운전…중앙선 넘어 오토바이 운전자 숨...",
+     "link": "https://www.hani.co.kr/arti/area/gangwon/1293666.html",
+     "t": "2026-12-25T11:06:00+09:00",
+     "by": "hani.co.kr"
+    },
     {
      "title": "마세라티·아반떼· 오토바이 충돌…4명 병원 이송",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3792875",
@@ -246,12 +252,6 @@
      "link": "https://www.news1.kr/local/kangwon/6398653",
      "t": "2026-12-25T09:00:00+09:00",
      "by": "news1.kr"
-    },
-    {
-     "title": "음주 운전 차량, 오토바이 등 들이받아 1명 사망",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748102&ref=A",
-     "t": "2026-12-25T06:40:00+09:00",
-     "by": "kbs.co.kr"
     }
    ]
   },

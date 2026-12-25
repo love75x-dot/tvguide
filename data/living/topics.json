@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-25T11:08:43.616840+09:00",
+ "updated": "2026-12-25T11:59:15.863181+09:00",
  "topics": [
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 148,
+   "count": 147,
    "angles": [
     "절약",
     "주의"
    ],
    "items": [
+    {
+     "title": "청년농업인 지원금으로 만든 대마 재배 벙커… 전기요금 할인까지",
+     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238261",
+     "t": "2026-12-25T11:19:00+09:00",
+     "by": "mbn.mk.co.kr"
+    },
     {
      "title": "[이주의 키워드] 전기요금 동결",
      "link": "https://www.sisajournal.com/news/articleView.html?idxno=398589",
@@ -33,19 +39,13 @@
      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127078",
      "t": "2026-12-24T19:00:00+09:00",
      "by": "bbsi.co.kr"
-    },
-    {
-     "title": "논산시, 지방재정대상 대통령상…\"AI로 전기요금 절감\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923454",
-     "t": "2026-12-24T16:26:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 131,
+   "count": 128,
    "angles": [
     "절약"
    ],
@@ -85,7 +85,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 83,
+   "count": 80,
    "angles": [
     "주의",
     "절약"
@@ -126,10 +126,8 @@
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 19,
-   "angles": [
-    "절약"
-   ],
+   "count": 17,
+   "angles": [],
    "items": [
     {
      "title": "한국농어촌공사 무진장지사, 6개 현장 환경 관리비 의혹에 '준공·향후 개...",
@@ -205,49 +203,17 @@
    ]
   },
   {
-   "name": "수납",
-   "kind": "정리·수납",
-   "count": 6,
-   "angles": [],
-   "items": [
-    {
-     "title": "\"손님 온대!\" '후다닥' 오븐·캐리어 터진다…한국인, 수납 꼼수 3종 세...",
-     "link": "https://view.asiae.co.kr/article/2026122408343744343",
-     "t": "2026-12-24T08:37:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "“오븐에 물건 넣고, 하루 40분 물건 찾고”…한국인만의 수납 습관 있...",
-     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612231334001&code=8",
-     "t": "2026-12-23T13:35:00+09:00",
-     "by": "lady.khan.co.kr"
-    },
-    {
-     "title": "한국인 수납가구 사용법…손님 오면 어질러진 물건 숨기기",
-     "link": "https://www.imwood.co.kr/news/articleView.html?idxno=42785",
-     "t": "2026-12-23T11:02:00+09:00",
-     "by": "imwood.co.kr"
-    },
-    {
-     "title": "한샘, 모듈형 수납 '샘키즈 레이어드' 출시",
-     "link": "http://www.techholic.co.kr/news/articleView.html?idxno=224172",
-     "t": "2026-12-22T14:48:00+09:00",
-     "by": "techholic.co.kr"
-    },
-    {
-     "title": "한샘, 성장 단계 따라 확장하는 모듈형 수납가구 '샘키즈 레이어드' 출...",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142848",
-     "t": "2026-12-22T11:30:00+09:00",
-     "by": "e-science.co.kr"
-    }
-   ]
-  },
-  {
    "name": "트리",
    "kind": "인테리어·가구",
-   "count": 6,
+   "count": 7,
    "angles": [],
    "items": [
+    {
+     "title": "성탄절 지나면 애매해진다…트리, 언제 치우는 것이 좋을까?",
+     "link": "https://www.khan.co.kr/article/202612251200001",
+     "t": "2026-12-25T12:00:00+09:00",
+     "by": "khan.co.kr"
+    },
     {
      "title": "크리스마스 트리 켜자마자 재채기 폭발…14일 만에 곰팡이 포자 6배 뛰었...",
      "link": "https://www.jemin.com/news/articleView.html?idxno=854765",
@@ -271,12 +237,6 @@
      "link": "https://biz.heraldcorp.com/article/10978192?ref=naver",
      "t": "2026-12-23T11:11:00+09:00",
      "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "'삼전 부장급' 남편 연봉 얼마길래...'228만원' 트리 고른 이현이에 누리...",
-     "link": "https://economist.co.kr/article/view/ecn202612210013",
-     "t": "2026-12-23T09:08:00+09:00",
-     "by": "economist.co.kr"
     }
    ]
   },
@@ -356,44 +316,6 @@
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897474",
      "t": "2026-12-23T08:44:00+09:00",
      "by": "hansbiz.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "인테리어",
-   "kind": "인테리어·가구",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "LX하우시스, 'LX Z:IN 플래그십'서 크리스마스·연말 인테리어 체험 행사",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364870",
-     "t": "2026-12-22T14:06:00+09:00",
-     "by": "biztribune.co.kr"
-    },
-    {
-     "title": "LX하우시스, 'LX Z:IN 플래그십'서 연말 체험형 인테리어 행사 개최",
-     "link": "https://www.kpinews.kr/newsView/1065587161969812",
-     "t": "2026-12-22T13:28:00+09:00",
-     "by": "kpinews.kr"
-    },
-    {
-     "title": "LX하우시스, '디아망 트리' 보고 3층서 주방 고르고…연말 인테리어 저...",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308113",
-     "t": "2026-12-22T12:18:00+09:00",
-     "by": "financialpost.co.kr"
-    },
-    {
-     "title": "시몬스, 쿠션감 살린 침대 프레임 '세딜' 선봬… 침실 인테리어 수요 공...",
-     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160424",
-     "t": "2026-12-22T11:50:00+09:00",
-     "by": "koreaittimes.com"
-    },
-    {
-     "title": "LX하우시스, 크리스마스·연말 맞아 인테리어 체험 행사 운영",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369348",
-     "t": "2026-12-22T11:12:00+09:00",
-     "by": "sisafocus.co.kr"
     }
    ]
   },
@@ -495,6 +417,38 @@
      "link": "https://www.newsis.com/view/NISX20261222_0003919275",
      "t": "2026-12-22T13:11:00+09:00",
      "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "수납",
+   "kind": "정리·수납",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "\"손님 온대!\" '후다닥' 오븐·캐리어 터진다…한국인, 수납 꼼수 3종 세...",
+     "link": "https://view.asiae.co.kr/article/2026122408343744343",
+     "t": "2026-12-24T08:37:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "“오븐에 물건 넣고, 하루 40분 물건 찾고”…한국인만의 수납 습관 있...",
+     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612231334001&code=8",
+     "t": "2026-12-23T13:35:00+09:00",
+     "by": "lady.khan.co.kr"
+    },
+    {
+     "title": "한국인 수납가구 사용법…손님 오면 어질러진 물건 숨기기",
+     "link": "https://www.imwood.co.kr/news/articleView.html?idxno=42785",
+     "t": "2026-12-23T11:02:00+09:00",
+     "by": "imwood.co.kr"
+    },
+    {
+     "title": "한샘, 모듈형 수납 '샘키즈 레이어드' 출시",
+     "link": "http://www.techholic.co.kr/news/articleView.html?idxno=224172",
+     "t": "2026-12-22T14:48:00+09:00",
+     "by": "techholic.co.kr"
     }
    ]
   },
@@ -671,6 +625,32 @@
    ]
   },
   {
+   "name": "인테리어",
+   "kind": "인테리어·가구",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "LX하우시스, 'LX Z:IN 플래그십'서 크리스마스·연말 인테리어 체험 행사",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364870",
+     "t": "2026-12-22T14:06:00+09:00",
+     "by": "biztribune.co.kr"
+    },
+    {
+     "title": "LX하우시스, 'LX Z:IN 플래그십'서 연말 체험형 인테리어 행사 개최",
+     "link": "https://www.kpinews.kr/newsView/1065587161969812",
+     "t": "2026-12-22T13:28:00+09:00",
+     "by": "kpinews.kr"
+    },
+    {
+     "title": "LX하우시스, '디아망 트리' 보고 3층서 주방 고르고…연말 인테리어 저...",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308113",
+     "t": "2026-12-22T12:18:00+09:00",
+     "by": "financialpost.co.kr"
+    }
+   ]
+  },
+  {
    "name": "조명",
    "kind": "인테리어·가구",
    "count": 3,
@@ -697,32 +677,6 @@
    ]
   },
   {
-   "name": "침대",
-   "kind": "인테리어·가구",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "침대의 진화, 잠만 자는 가구에서 휴식의 공간으로",
-     "link": "https://www.pressman.kr/news/articleView.html?idxno=105116",
-     "t": "2026-12-23T17:06:00+09:00",
-     "by": "pressman.kr"
-    },
-    {
-     "title": "천연 라텍스 칩 반려견 침대, 커버와 충전재 나눠 세탁",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=427767",
-     "t": "2026-12-22T14:06:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "시몬스, 쿠션감 살린 침대 프레임 '세딜' 선봬… 침실 인테리어 수요 공...",
-     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160424",
-     "t": "2026-12-22T11:50:00+09:00",
-     "by": "koreaittimes.com"
-    }
-   ]
-  },
-  {
    "name": "락스",
    "kind": "청소·세탁",
    "count": 2,
@@ -741,6 +695,28 @@
      "title": "[위키 꿀팁 ] '베이킹소다'를 락스 쓴 자리에 뿌리지 마세요, 함께 쓰지 않...",
      "link": "https://www.wikitree.co.kr/articles/1185883",
      "t": "2026-12-23T20:38:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "먼지",
+   "kind": "청소·세탁",
+   "count": 2,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "“거름망 양쪽에 먼지가 남아요”…통돌이 세탁 기 필터 세척",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=429910",
+     "t": "2026-12-25T11:38:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "[뷰티 꿀팁 ] '고무장갑'을 적셔 니트를 쓸어보세요…보풀 되기 전 먼지가...",
+     "link": "https://www.wikitree.co.kr/articles/1186251",
+     "t": "2026-12-24T20:40:00+09:00",
      "by": "wikitree.co.kr"
     }
    ]
@@ -814,6 +790,26 @@
    ]
   },
   {
+   "name": "침대",
+   "kind": "인테리어·가구",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "침대의 진화, 잠만 자는 가구에서 휴식의 공간으로",
+     "link": "https://www.pressman.kr/news/articleView.html?idxno=105116",
+     "t": "2026-12-23T17:06:00+09:00",
+     "by": "pressman.kr"
+    },
+    {
+     "title": "천연 라텍스 칩 반려견 침대, 커버와 충전재 나눠 세탁",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=427767",
+     "t": "2026-12-22T14:06:00+09:00",
+     "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "커튼",
    "kind": "인테리어·가구",
    "count": 2,
@@ -858,22 +854,6 @@
      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331006",
      "t": "2026-12-22T19:30:00+09:00",
      "by": "pointdaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "먼지",
-   "kind": "청소·세탁",
-   "count": 1,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "[뷰티 꿀팁 ] '고무장갑'을 적셔 니트를 쓸어보세요…보풀 되기 전 먼지가...",
-     "link": "https://www.wikitree.co.kr/articles/1186251",
-     "t": "2026-12-24T20:40:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },

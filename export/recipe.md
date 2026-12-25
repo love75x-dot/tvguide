@@ -1,10 +1,9 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-25 14:10 (한국 시간)
+갱신: 2026-12-25 15:10 (한국 시간)
 ## 지금 뜨는 요리
 - **제육볶음** (편스토랑)
 - **김치찌개** (편스토랑)
 - **김치볶음밥** (편스토랑)
-- **재도전** (흑백요리사)
 - **갈비찜** (편스토랑)
 - **홍게미역국** (편스토랑)
 
@@ -21,4 +20,3 @@
 - 감자 얇게 썰어 머핀 틀에 넣었더니…435만명이 본 레시피 의 정체 (ajunews.com) https://www.ajunews.com/view/20261223133136297
 - 배우 아니고 셰프였나…차승원, 제육-김찌-김볶 동시 완성 ' 레시피 공개... (atstar1.com) http://www.atstar1.com/news/articleView.html?idxno=6042289
 - '편스토랑' 차승원·김설현, 제육볶음 집밥 케미 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16307514
-- 정지선, 계급장 떼고 흑수저로…'흑백 요리 사3' 재도전 (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-22/202612220100128430009641

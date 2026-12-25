@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:10:57.231830+09:00",
+ "updated": "2026-12-25T15:10:48.695803+09:00",
  "car": [
   {
    "name": "전기차",
@@ -39,8 +39,14 @@
   },
   {
    "name": "자율주행",
-   "count": 34,
+   "count": 35,
    "items": [
+    {
+     "title": "제주도, 현대차 등 5개사와 자율주행 실증·안전 관리 체계 구축",
+     "link": "https://www.mtnews.net/news/articleView.html?idxno=26936",
+     "t": "2026-12-25T15:08:00+09:00",
+     "by": "mtnews.net"
+    },
     {
      "title": "아우디·카리아드, 독일 아우토반 '레벨4 자율주행 ' 실도로 시험 승인",
      "link": "https://www.etnews.com/20261225000044",
@@ -64,19 +70,25 @@
      "link": "https://www.theguru.co.kr/news/article.html?no=111413",
      "t": "2026-12-25T08:02:00+09:00",
      "by": "theguru.co.kr"
-    },
-    {
-     "title": "4대 그룹 중 홀로 CES…정의선·젠슨 황, 5개월 만의 ' 자율주행 밀회' 성...",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026122410051742092",
-     "t": "2026-12-25T07:00:00+09:00",
-     "by": "newsway.co.kr"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 33,
+   "count": 35,
    "items": [
+    {
+     "title": "제주도, 현대차 등 5개사와 자율주행 실증·안전 관리 체계 구축",
+     "link": "https://www.mtnews.net/news/articleView.html?idxno=26936",
+     "t": "2026-12-25T15:08:00+09:00",
+     "by": "mtnews.net"
+    },
+    {
+     "title": "AI 인프라 투자 늘리는 현대차…새 먹거리 잡을까",
+     "link": "https://news.bizwatch.co.kr/article/industry/2026/12/22/0032",
+     "t": "2026-12-25T15:00:00+09:00",
+     "by": "bizwatch.co.kr"
+    },
     {
      "title": "유럽 판매 넓히는 BYD… 현대차 이어 기아도 첫 추월",
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004197",
@@ -94,24 +106,12 @@
      "link": "https://www.hankookilbo.com/news/article/A2026122509360001497?did=NA",
      "t": "2026-12-25T09:51:00+09:00",
      "by": "hankookilbo.com"
-    },
-    {
-     "title": "현대차 전기차 서브 브랜드 아이오닉…\"유럽·인도·중국 전략형 모델로...",
-     "link": "https://www.newsis.com/view/NISX20261223_0003921354",
-     "t": "2026-12-25T09:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "현대차 그룹, 올해 美 판매 190만대 첫 돌파 전망…4년 연속 최다 경신",
-     "link": "https://www.etnews.com/20261225000011",
-     "t": "2026-12-25T07:53:00+09:00",
-     "by": "etnews.com"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 32,
+   "count": 29,
    "items": [
     {
      "title": "반도체로 번 돈 다시 AI에 베팅 … 외신도 SK하이닉스 '13조원 투자' 주...",
@@ -142,6 +142,42 @@
      "link": "https://www.etoday.co.kr/news/view/2665345",
      "t": "2026-12-25T09:10:00+09:00",
      "by": "etoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "SK하이닉스",
+   "count": 20,
+   "items": [
+    {
+     "title": "SK하이닉스, AI펀드에 100억달러",
+     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670735",
+     "t": "2026-12-25T13:56:00+09:00",
+     "by": "kfenews.co.kr"
+    },
+    {
+     "title": "반도체로 번 돈 다시 AI에 베팅 … 외신도 SK하이닉스 '13조원 투자' 주...",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/25/2026122550037.html",
+     "t": "2026-12-25T13:50:00+09:00",
+     "by": "biz.newdaily.co.kr"
+    },
+    {
+     "title": "SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748110&ref=A",
+     "t": "2026-12-25T06:52:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "SK하이닉스, AI·반도체펀드에 13.4조 푼다",
+     "link": "https://www.segye.com/newsView/20261224512245?OutUrl=naver",
+     "t": "2026-12-25T06:04:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "AI·반도체 펀드 13조 4000억원… SK하이닉스, 생태계 구축 나서",
+     "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/25/20261225030002?wlog_tag3=naver",
+     "t": "2026-12-25T05:05:00+09:00",
+     "by": "seoul.co.kr"
     }
    ]
   },
@@ -178,42 +214,6 @@
      "link": "https://www.newsway.co.kr/news/view?ud=2026122314505677653",
      "t": "2026-12-25T07:06:00+09:00",
      "by": "newsway.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "투자",
-   "count": 16,
-   "items": [
-    {
-     "title": "반도체로 번 돈 다시 AI에 베팅 … 외신도 SK하이닉스 '13조원 투자' 주...",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/25/2026122550037.html",
-     "t": "2026-12-25T13:50:00+09:00",
-     "by": "biz.newdaily.co.kr"
-    },
-    {
-     "title": "일본, 5년간 민관 160조 엔 '초대형 성장 투자' 시동…정부만 38조 엔",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855057",
-     "t": "2026-12-25T08:08:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "[2026 키워드-데이터센터] AI 연산 수요에 車는 투자, 조선·철강은 수주",
-     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315922",
-     "t": "2026-12-25T08:00:00+09:00",
-     "by": "fetv.co.kr"
-    },
-    {
-     "title": "SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748110&ref=A",
-     "t": "2026-12-25T06:52:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "“대학 경쟁력 본질은 학생에 투자” 충북 중원대의 신입생 충원 비결",
-     "link": "https://www.chosun.com/national/national_general/2026/12/25/IEUDYSOA7FGBHKMUHPH5VGAP2U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-25T00:35:00+09:00",
-     "by": "chosun.com"
     }
    ]
   }

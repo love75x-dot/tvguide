@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T14:10:57.231830+09:00",
+ "updated": "2026-12-25T15:10:48.695803+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 127,
+   "count": 123,
    "angles": [
     "절약"
    ],
@@ -44,7 +44,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 123,
+   "count": 108,
    "angles": [
     "절약",
     "주의"
@@ -85,7 +85,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 72,
+   "count": 67,
    "angles": [
     "주의",
     "절약"
@@ -126,7 +126,7 @@
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 15,
+   "count": 14,
    "angles": [],
    "items": [
     {
@@ -164,7 +164,7 @@
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 11,
+   "count": 10,
    "angles": [
     "주의",
     "추천"
@@ -237,47 +237,6 @@
      "link": "https://biz.heraldcorp.com/article/10978192?ref=naver",
      "t": "2026-12-23T11:11:00+09:00",
      "by": "biz.heraldcorp.com"
-    }
-   ]
-  },
-  {
-   "name": "가습기",
-   "kind": "계절 살림",
-   "count": 5,
-   "angles": [
-    "방법",
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "[건강꿀팁] 가습기 에 '오일·소독제' 넣지 마세요, 기도를 자극할 수 있...",
-     "link": "https://www.wikitree.co.kr/articles/1186295",
-     "t": "2026-12-25T07:12:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "가습기 살균제 피해자들 \"참사 배상 미흡…특별법 재개정 촉구\"",
-     "link": "https://www.yna.co.kr/view/AKR20261223114500004?input=1195m",
-     "t": "2026-12-23T14:41:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "급수 수고, 남은 물기 걱정 줄인 가습기 ... 공기청정까지 한 번에",
-     "link": "https://www.hankookilbo.com/news/article/A2026122211050000804?did=NA",
-     "t": "2026-12-23T10:00:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "공소시효 늘려 가습기 살균제 참사 막겠다더니…올해도 ‘공염불’",
-     "link": "https://www.khan.co.kr/article/202612230600161",
-     "t": "2026-12-23T06:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "가습기 물만 보충했다면 세균까지 뿜었다…기준은 '매일 비우기·3일마...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854239",
-     "t": "2026-12-22T14:16:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },
@@ -360,6 +319,41 @@
    ]
   },
   {
+   "name": "가습기",
+   "kind": "계절 살림",
+   "count": 4,
+   "angles": [
+    "방법",
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "[건강꿀팁] 가습기 에 '오일·소독제' 넣지 마세요, 기도를 자극할 수 있...",
+     "link": "https://www.wikitree.co.kr/articles/1186295",
+     "t": "2026-12-25T07:12:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "가습기 살균제 피해자들 \"참사 배상 미흡…특별법 재개정 촉구\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223114500004?input=1195m",
+     "t": "2026-12-23T14:41:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "급수 수고, 남은 물기 걱정 줄인 가습기 ... 공기청정까지 한 번에",
+     "link": "https://www.hankookilbo.com/news/article/A2026122211050000804?did=NA",
+     "t": "2026-12-23T10:00:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
+     "title": "공소시효 늘려 가습기 살균제 참사 막겠다더니…올해도 ‘공염불’",
+     "link": "https://www.khan.co.kr/article/202612230600161",
+     "t": "2026-12-23T06:00:00+09:00",
+     "by": "khan.co.kr"
+    }
+   ]
+  },
+  {
    "name": "곰팡이",
    "kind": "청소·세탁",
    "count": 4,
@@ -388,38 +382,6 @@
      "link": "https://www.nc.press/news/articleView.html?idxno=633843",
      "t": "2026-12-23T09:17:00+09:00",
      "by": "nc.press"
-    }
-   ]
-  },
-  {
-   "name": "수납",
-   "kind": "정리·수납",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "\"손님 온대!\" '후다닥' 오븐·캐리어 터진다…한국인, 수납 꼼수 3종 세...",
-     "link": "https://view.asiae.co.kr/article/2026122408343744343",
-     "t": "2026-12-24T08:37:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "“오븐에 물건 넣고, 하루 40분 물건 찾고”…한국인만의 수납 습관 있...",
-     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612231334001&code=8",
-     "t": "2026-12-23T13:35:00+09:00",
-     "by": "lady.khan.co.kr"
-    },
-    {
-     "title": "한국인 수납가구 사용법…손님 오면 어질러진 물건 숨기기",
-     "link": "https://www.imwood.co.kr/news/articleView.html?idxno=42785",
-     "t": "2026-12-23T11:02:00+09:00",
-     "by": "imwood.co.kr"
-    },
-    {
-     "title": "한샘, 모듈형 수납 '샘키즈 레이어드' 출시",
-     "link": "http://www.techholic.co.kr/news/articleView.html?idxno=224172",
-     "t": "2026-12-22T14:48:00+09:00",
-     "by": "techholic.co.kr"
     }
    ]
   },
@@ -482,34 +444,6 @@
      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142897",
      "t": "2026-12-22T15:54:00+09:00",
      "by": "e-science.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "난방비",
-   "kind": "생활비·절약",
-   "count": 3,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "\" 난방비 '급격한 가격 변동 완충과 난방 전환 촉진'으로 전환해야\"",
-     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=307417",
-     "t": "2026-12-23T11:36:00+09:00",
-     "by": "todayenergy.kr"
-    },
-    {
-     "title": "GS칼텍스, 연말 '에너지효율 개선' 봉사…이웃 난방비 부담 던다",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098384",
-     "t": "2026-12-23T10:08:00+09:00",
-     "by": "shinailbo.co.kr"
-    },
-    {
-     "title": "등유값 20% 껑충…온실 난방비 아끼는 '특급 처방전'",
-     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76322",
-     "t": "2026-12-22T14:20:00+09:00",
-     "by": "amnews.co.kr"
     }
    ]
   },
@@ -588,6 +522,52 @@
      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=521525",
      "t": "2026-12-23T16:04:00+09:00",
      "by": "newsworker.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "수납",
+   "kind": "정리·수납",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "\"손님 온대!\" '후다닥' 오븐·캐리어 터진다…한국인, 수납 꼼수 3종 세...",
+     "link": "https://view.asiae.co.kr/article/2026122408343744343",
+     "t": "2026-12-24T08:37:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "“오븐에 물건 넣고, 하루 40분 물건 찾고”…한국인만의 수납 습관 있...",
+     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612231334001&code=8",
+     "t": "2026-12-23T13:35:00+09:00",
+     "by": "lady.khan.co.kr"
+    },
+    {
+     "title": "한국인 수납가구 사용법…손님 오면 어질러진 물건 숨기기",
+     "link": "https://www.imwood.co.kr/news/articleView.html?idxno=42785",
+     "t": "2026-12-23T11:02:00+09:00",
+     "by": "imwood.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "난방비",
+   "kind": "생활비·절약",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "\" 난방비 '급격한 가격 변동 완충과 난방 전환 촉진'으로 전환해야\"",
+     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=307417",
+     "t": "2026-12-23T11:36:00+09:00",
+     "by": "todayenergy.kr"
+    },
+    {
+     "title": "GS칼텍스, 연말 '에너지효율 개선' 봉사…이웃 난방비 부담 던다",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098384",
+     "t": "2026-12-23T10:08:00+09:00",
+     "by": "shinailbo.co.kr"
     }
    ]
   },

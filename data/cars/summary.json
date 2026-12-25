@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T14:10:57.231830+09:00",
+ "updated": "2026-12-25T15:10:48.695803+09:00",
  "hot": [
   {
    "name": "렉스턴",
-   "count": 102,
-   "prev": 1,
+   "count": 101,
+   "prev": 2,
    "rise": 256,
    "moto": false,
    "why": [
@@ -15,13 +15,13 @@
   },
   {
    "name": "PV5",
-   "count": 30,
-   "prev": 3,
+   "count": 25,
+   "prev": 8,
    "rise": 21,
    "moto": false,
    "why": [
-    "출시",
     "판매 1위",
+    "출시",
     "사전계약"
    ]
   },
@@ -46,18 +46,18 @@
    "why": []
   },
   {
-   "name": "모델 Y",
-   "count": 5,
-   "prev": 4,
-   "rise": 4,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "쏘렌토",
    "count": 4,
    "prev": 4,
    "rise": -8,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "모델 Y",
+   "count": 4,
+   "prev": 5,
+   "rise": 4,
    "moto": false,
    "why": []
   },

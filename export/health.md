@@ -1,23 +1,35 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-25 14:10 (한국 시간)
+갱신: 2026-12-25 15:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 52건) · 많이 다룬 방향: 에 좋은, 부작용
-- **혈당** (질환·증상, 기사 29건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
-- **혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 에 좋은
+- **독감** (질환·증상, 기사 53건) · 많이 다룬 방향: 에 좋은, 부작용
+- **혈당** (질환·증상, 기사 28건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
+- **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 먹는 법, 에 좋은
 - **염증** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 효능
-- **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법, 부작용
 - **감기** (질환·증상, 기사 12건) · 많이 다룬 방향: 에 좋은, 효능
+- **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법, 부작용
 - **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
 - **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 먹는 법
-- **유산균** (영양제, 기사 10건)
 - **폐암** (질환·증상, 기사 10건)
-- **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
-- **대장암** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 에 좋은
+- **유산균** (영양제, 기사 8건)
+- **대장암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **고혈압** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 - **비염** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 먹는 법
+- **수면** (운동·생활, 기사 5건)
 - **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 먹는 법
-- **유방암** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 새해 한 달만 술 끊어도 건강 달라진다…혈압·체중 감소에 수면 개선까... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633748
+- 주사 대신 먹는 암 백신 개발…임상 1상서 환자 절반 항암 면역반응 확... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633746
+- ‘9kg 감량’ 박지윤, 라면에 ‘이 야채’ 듬뿍 넣어 먹네⋯어떤 효과 ? (kormedi.com) https://kormedi.com/?p=2930938
+- 아치 깔창, 비싼 만큼 효과 있을까… 엉덩이 통증 등 ‘반전 부작용’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402678.html
+- 존슨앤드존슨, 중국서 폐암약 '리브레반트' 피하주사 새 적응증…엑손 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855135
+- 면역·체지방·스트레스까지…제약바이오, 유산균 차별화 '경쟁' (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1438435
+- 중국 《혈우병 비인자 치료 약학 전문가 합의》 발표…에미시주맙·마스... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46507
+- 미국 혈액 질환 전문의 "AI가 혈우병 진료와 전 세계 치료 형평성 바꿀 것... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46506
+- 농식품부, 지능형 농기계 6,000대 보급 추진 (farmnmarket.com) https://www.farmnmarket.com/news/article.html?no=29220
+- 성탄절 새벽 소아과, 북새통… 독감 유행 여파 (etnews.com) https://www.etnews.com/20261225000049
+- ‘초가공식품’ 먹으면 대장암 위험?…‘통곡물’ 빵·시리얼의 반전 (nongmin.com) https://www.nongmin.com/article/20261221500479
+- 인천대 연구팀, 희귀 C30 카로티노이드 4색 생산…발효로 최대 399.4 mg/L (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3793022
 - 한·일 치과위생사, 초고령사회 구강건강관리 해법 모색 (dentalnews.or.kr) https://www.dentalnews.or.kr/news/article.html?no=49180
 - 비만약 대신에 ‘이 음식들’ 꾸준히 먹었더니... 체중에 변화가? (kormedi.com) https://kormedi.com/?p=2931660
 - 채소 많이 먹으면 혈압 낮아지는 이유 찾았다 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261225120836
@@ -36,15 +48,3 @@
 - 샌디에이고 독감 확산 비상…양성률 4년 새 최고치 (koreadaily.com) https://www.koreadaily.com/article/20261224194804999
 - 비타민D 부족 성인 43%…20대 68.7%, 흡연자는 절반 넘어 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855115
 - 위고비·마운자로, 체중 감량 효과 유지하며 메스꺼움 줄일 수 있을까 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633724
-- 연말연시 모임…건강상태 따라 주의사항도 달라요 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103134
-- 포항세명기독병원, ‘췌장암·급성 담낭 질환 ’ 시민건강클리닉 개최 (kbmaeil.com) https://www.kbmaeil.com/article/20261225500076
-- “설탕 줄였더니 음식이 맛없다?”…감칠맛 살리고 풍미 더하는 ‘이 식... (kormedi.com) https://kormedi.com/?p=2930171
-- "냉동 블루베리도 좋다?"... 의외로 심장에 좋은 음식 6가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71891
-- "고기 먹어도 되나, 술 한 잔은?"…항암치료 중 송년회 가이드 (sportschosun.com) https://www.sportschosun.com/life/2026-12-25/202612250100145320010902
-- 건보공단, 비대면진료 지원 서비스 개시…진료 대상·건강정보 전산 조... (rapportian.com) https://www.rapportian.com/news/articleView.html?idxno=244099
-- 성탄절 덮친 독감 , 의심환자 유행기준 4배 훌쩍...소아과 '북적' (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202612250026
-- 경상국립대, 투석 환자 일상 챙기는 AI 건강서비스 개발 추진 (viva100.com) https://www.viva100.com/article/20261225500098
-- 팔꿈치 아픈데 원인은 손목·손가락?…만성 '엘보' 단순 염증 아닌 퇴행... (sportschosun.com) https://www.sportschosun.com/life/2026-12-25/202612250100145200010894
-- 혈압약 먹어도 안 떨어지는 혈압…'수면무호흡' 의심해봐야 (sportschosun.com) https://www.sportschosun.com/life/2026-12-25/202612250100145130010889
-- 독감 조심! 스키즈 필릭스·에이티즈 종호, 나란히 '가요대전' 불참 [Oh!... (osen.co.kr) http://www.osen.co.kr/article/G1112927626
-- 갈증 덜 느끼는 겨울…물 잘 마시면 몸에 어떤 변화가? (kormedi.com) https://kormedi.com/?p=2931576

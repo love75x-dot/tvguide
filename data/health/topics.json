@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-25T14:10:57.231830+09:00",
+ "updated": "2026-12-25T15:10:48.695803+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 52,
+   "count": 53,
    "angles": [
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "성탄절 새벽 소아과, 북새통… 독감 유행 여파",
+     "link": "https://www.etnews.com/20261225000049",
+     "t": "2026-12-25T14:49:00+09:00",
+     "by": "etnews.com"
+    },
     {
      "title": "샌디에이고 독감 확산 비상…양성률 4년 새 최고치",
      "link": "https://www.koreadaily.com/article/20261224194804999",
@@ -33,19 +39,13 @@
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748124&ref=A",
      "t": "2026-12-25T07:11:00+09:00",
      "by": "kbs.co.kr"
-    },
-    {
-     "title": "올해 미국 독감 환자 1000만명...연말 또 다른 바이러스도 기승",
-     "link": "https://www.koreadaily.com/article/20261224130107524",
-     "t": "2026-12-25T06:02:00+09:00",
-     "by": "koreadaily.com"
     }
    ]
   },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 29,
+   "count": 28,
    "angles": [
     "효능",
     "먹는 법",
@@ -87,12 +87,18 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 17,
+   "count": 16,
    "angles": [
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "새해 한 달만 술 끊어도 건강 달라진다…혈압·체중 감소에 수면 개선까...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633748",
+     "t": "2026-12-25T15:14:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "채소 많이 먹으면 혈압 낮아지는 이유 찾았다",
      "link": "https://zdnet.co.kr/view/?no=20261225120836",
@@ -116,12 +122,6 @@
      "link": "https://www.rapportian.com/news/articleView.html?idxno=244054",
      "t": "2026-12-24T10:44:00+09:00",
      "by": "rapportian.com"
-    },
-    {
-     "title": "“혈압· 혈당 손쉽게 관리 ” 황제성이 쓰는 방법… 뭐야?",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401132.html",
-     "t": "2026-12-24T10:38:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -167,47 +167,6 @@
    ]
   },
   {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 13,
-   "angles": [
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "우울증 환자 뇌, 단백질 '양' 아닌 '결합 방식' 달랐다",
-     "link": "https://www.dongascience.com/news/view/81584",
-     "t": "2026-12-25T08:01:00+09:00",
-     "by": "dongascience.com"
-    },
-    {
-     "title": "아침마다 삶은 달걀 2개 먹었는데…단백질 부족하다고?",
-     "link": "https://www.segye.com/newsView/20261225500650?OutUrl=naver",
-     "t": "2026-12-25T05:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "아침마다 삶은 달걀 2개 먹었는데…단백질 63%만 채웠다",
-     "link": "https://www.segye.com/newsView/20261225500650?OutUrl=naver",
-     "t": "2026-12-25T05:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "근감소증 평가 지표 후보, 혈중 단백질 'PLAT' 발굴",
-     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60576",
-     "t": "2026-12-24T18:14:00+09:00",
-     "by": "koreahealthlog.com"
-    },
-    {
-     "title": "“단백질·식이섬유 한번에 충족” 양희경이 끓여 먹은 찌개, 뭐야?",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401360.html",
-     "t": "2026-12-24T18:01:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 12,
@@ -245,6 +204,47 @@
      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045669",
      "t": "2026-12-24T22:38:00+09:00",
      "by": "docdocdoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 12,
+   "angles": [
+    "먹는 법",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "우울증 환자 뇌, 단백질 '양' 아닌 '결합 방식' 달랐다",
+     "link": "https://www.dongascience.com/news/view/81584",
+     "t": "2026-12-25T08:01:00+09:00",
+     "by": "dongascience.com"
+    },
+    {
+     "title": "아침마다 삶은 달걀 2개 먹었는데…단백질 부족하다고?",
+     "link": "https://www.segye.com/newsView/20261225500650?OutUrl=naver",
+     "t": "2026-12-25T05:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "아침마다 삶은 달걀 2개 먹었는데…단백질 63%만 채웠다",
+     "link": "https://www.segye.com/newsView/20261225500650?OutUrl=naver",
+     "t": "2026-12-25T05:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "근감소증 평가 지표 후보, 혈중 단백질 'PLAT' 발굴",
+     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60576",
+     "t": "2026-12-24T18:14:00+09:00",
+     "by": "koreahealthlog.com"
+    },
+    {
+     "title": "“단백질·식이섬유 한번에 충족” 양희경이 끓여 먹은 찌개, 뭐야?",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401360.html",
+     "t": "2026-12-24T18:01:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   },
@@ -330,44 +330,6 @@
    ]
   },
   {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 10,
-   "angles": [],
-   "items": [
-    {
-     "title": "옵티젠, 프리미엄 100억 유산균 선물 ‘마스터컬렉션 프로바이오틱스 트...",
-     "link": "https://www.gosiweek.com/article/1065596949136836",
-     "t": "2026-12-25T09:06:00+09:00",
-     "by": "gosiweek.com"
-    },
-    {
-     "title": "유산균·콩·참치로 화장품 만든다…식품업계, 'K-뷰티'서 돌파구 찾기",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106134",
-     "t": "2026-12-24T11:20:00+09:00",
-     "by": "dailypop.kr"
-    },
-    {
-     "title": "[2026 히트상품] hy, 50년 유산균 연구 피부 과학으로 확장…웰니스 뷰티...",
-     "link": "https://www.sportsseoul.com/news/read/1658392?ref=naver",
-     "t": "2026-12-24T06:11:00+09:00",
-     "by": "sportsseoul.com"
-    },
-    {
-     "title": "옵티젠, 100억 유산균을 3가지 캡슐에 담은 '마스터컬렉션 프로바이오틱...",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70141",
-     "t": "2026-12-23T14:38:00+09:00",
-     "by": "newsroad.co.kr"
-    },
-    {
-     "title": "쎌바이오텍, 팝핑 분말 적용 '듀오락 얌얌 팝핑 유산균' 선보여",
-     "link": "https://www.pharmnews.com/news/articleView.html?idxno=309188",
-     "t": "2026-12-23T09:10:00+09:00",
-     "by": "pharmnews.com"
-    }
-   ]
-  },
-  {
    "name": "폐암",
    "kind": "질환·증상",
    "count": 10,
@@ -406,9 +368,89 @@
    ]
   },
   {
-   "name": "고혈압",
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 8,
+   "angles": [],
+   "items": [
+    {
+     "title": "면역·체지방·스트레스까지…제약바이오, 유산균 차별화 '경쟁'",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1438435",
+     "t": "2026-12-25T15:00:00+09:00",
+     "by": "daily.hankooki.com"
+    },
+    {
+     "title": "옵티젠, 프리미엄 100억 유산균 선물 ‘마스터컬렉션 프로바이오틱스 트...",
+     "link": "https://www.gosiweek.com/article/1065596949136836",
+     "t": "2026-12-25T09:06:00+09:00",
+     "by": "gosiweek.com"
+    },
+    {
+     "title": "유산균·콩·참치로 화장품 만든다…식품업계, 'K-뷰티'서 돌파구 찾기",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106134",
+     "t": "2026-12-24T11:20:00+09:00",
+     "by": "dailypop.kr"
+    },
+    {
+     "title": "[2026 히트상품] hy, 50년 유산균 연구 피부 과학으로 확장…웰니스 뷰티...",
+     "link": "https://www.sportsseoul.com/news/read/1658392?ref=naver",
+     "t": "2026-12-24T06:11:00+09:00",
+     "by": "sportsseoul.com"
+    },
+    {
+     "title": "옵티젠, 100억 유산균을 3가지 캡슐에 담은 '마스터컬렉션 프로바이오틱...",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70141",
+     "t": "2026-12-23T14:38:00+09:00",
+     "by": "newsroad.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "대장암",
    "kind": "질환·증상",
    "count": 7,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "‘초가공식품’ 먹으면 대장암 위험?…‘통곡물’ 빵·시리얼의 반전",
+     "link": "https://www.nongmin.com/article/20261221500479",
+     "t": "2026-12-25T14:36:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "서울송도병원, 대장암 4기 면역세포 임상 연구 본격화…말기 대장암 치료...",
+     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46490",
+     "t": "2026-12-24T12:12:00+09:00",
+     "by": "hemophilia.co.kr"
+    },
+    {
+     "title": "[ 건강 365]-대장암",
+     "link": "https://news.knn.co.kr/news/article/196249",
+     "t": "2026-12-24T10:34:00+09:00",
+     "by": "knn.co.kr"
+    },
+    {
+     "title": "젊은 대장암 증가…20대부터 예방과 관리 필요",
+     "link": "http://kor.theasian.asia/archives/426282",
+     "t": "2026-12-23T22:28:00+09:00",
+     "by": "kor.theasian.asia"
+    },
+    {
+     "title": "염색약 쓴 중년 여성, 대장암 위험 1.42배 높았다",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71752",
+     "t": "2026-12-23T20:00:00+09:00",
+     "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 5,
    "angles": [
     "부작용"
    ],
@@ -442,47 +484,6 @@
      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551916",
      "t": "2026-12-23T05:52:00+09:00",
      "by": "kpanews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "서울송도병원, 대장암 4기 면역세포 임상 연구 본격화…말기 대장암 치료...",
-     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46490",
-     "t": "2026-12-24T12:12:00+09:00",
-     "by": "hemophilia.co.kr"
-    },
-    {
-     "title": "[ 건강 365]-대장암",
-     "link": "https://news.knn.co.kr/news/article/196249",
-     "t": "2026-12-24T10:34:00+09:00",
-     "by": "knn.co.kr"
-    },
-    {
-     "title": "젊은 대장암 증가…20대부터 예방과 관리 필요",
-     "link": "http://kor.theasian.asia/archives/426282",
-     "t": "2026-12-23T22:28:00+09:00",
-     "by": "kor.theasian.asia"
-    },
-    {
-     "title": "염색약 쓴 중년 여성, 대장암 위험 1.42배 높았다",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71752",
-     "t": "2026-12-23T20:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "‘두 달에 한 번 염색하는’ 중년 여성, 대장암 위험 두 배로 높아",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301585.html",
-     "t": "2026-12-23T13:31:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -528,6 +529,44 @@
    ]
   },
   {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "새해 한 달만 술 끊어도 건강 달라진다…혈압·체중 감소에 수면 개선까...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633748",
+     "t": "2026-12-25T15:14:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "[2026 웰에이징 트렌드] 꾸준한 근력 운동·꼼꼼한 수면 질 체크…빈큼...",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=103063",
+     "t": "2026-12-24T08:12:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "연말연시 하루 와인 한 잔 더 마신다…숙취 심해지고 수면·집중력 저하",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633273",
+     "t": "2026-12-23T09:42:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "대원제약, 관절 이어 수면ㆍ체지방ㆍ질 건강 으로 유산균 사업 확대",
+     "link": "http://www.newsmp.com/news/articleView.html?idxno=260101",
+     "t": "2026-12-23T07:50:00+09:00",
+     "by": "newsmp.com"
+    },
+    {
+     "title": "'뇌 노화' 앞당기는 주범, 3가지 수면 습관은? ( 연구 )",
+     "link": "https://www.insight.co.kr/news/587158",
+     "t": "2026-12-22T18:06:00+09:00",
+     "by": "insight.co.kr"
+    }
+   ]
+  },
+  {
    "name": "우울증",
    "kind": "질환·증상",
    "count": 5,
@@ -568,46 +607,6 @@
    ]
   },
   {
-   "name": "유방암",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "폐암·유방암 치료비 부담 완화 기대…항암요법 2건 급여기준 설정",
-     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2458357",
-     "t": "2026-12-24T07:20:00+09:00",
-     "by": "ccdailynews.com"
-    },
-    {
-     "title": "유방암 치료 뒤 안심했는데⋯심장병·뇌졸중 위험 예상의 2배",
-     "link": "https://kormedi.com/?p=2930025",
-     "t": "2026-12-23T11:26:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "유방암 생존자 심혈관 질환 위험, 기존 예측치보다 2배 높아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633053",
-     "t": "2026-12-22T19:02:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "꾸준한 유방암 검진…진단 후 5년 내 사망 위험 53% 낮아",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424828",
-     "t": "2026-12-22T14:56:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "유방암 검진, 한 번보다 꾸준히…5년 사망 위험 최대 53% 낮아",
-     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/22/20261222500152?wlog_tag3=naver",
-     "t": "2026-12-22T14:46:00+09:00",
-     "by": "seoul.co.kr"
-    }
-   ]
-  },
-  {
    "name": "걷기",
    "kind": "운동·생활",
    "count": 4,
@@ -638,40 +637,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301133.html",
      "t": "2026-12-23T10:58:00+09:00",
      "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "관절염",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "힘찬병원, 무릎 관절염 재발 환자 PRP 치료 효과 입증",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=270931",
-     "t": "2026-12-23T15:56:00+09:00",
-     "by": "finomy.com"
-    },
-    {
-     "title": "힘찬병원, BMAC 후 통증 재발한 무릎 관절염 환자에 PRP 치료 경과 분석",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217261",
-     "t": "2026-12-23T15:30:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "힘찬병원, 무릎 관절염 후속 PRP 치료 연구…통증 점수 48% 감소",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=192684",
-     "t": "2026-12-23T10:44:00+09:00",
-     "by": "kdfnews.com"
-    },
-    {
-     "title": "심하게 휜 발목도 인공관절로…말기 관절염 치료 선택지 확대",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424823",
-     "t": "2026-12-22T14:48:00+09:00",
-     "by": "medipana.com"
     }
    ]
   },
@@ -742,60 +707,30 @@
    ]
   },
   {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "[2026 웰에이징 트렌드] 꾸준한 근력 운동·꼼꼼한 수면 질 체크…빈큼...",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=103063",
-     "t": "2026-12-24T08:12:00+09:00",
-     "by": "k-health.com"
-    },
-    {
-     "title": "연말연시 하루 와인 한 잔 더 마신다…숙취 심해지고 수면·집중력 저하",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633273",
-     "t": "2026-12-23T09:42:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "대원제약, 관절 이어 수면ㆍ체지방ㆍ질 건강 으로 유산균 사업 확대",
-     "link": "http://www.newsmp.com/news/articleView.html?idxno=260101",
-     "t": "2026-12-23T07:50:00+09:00",
-     "by": "newsmp.com"
-    },
-    {
-     "title": "'뇌 노화' 앞당기는 주범, 3가지 수면 습관은? ( 연구 )",
-     "link": "https://www.insight.co.kr/news/587158",
-     "t": "2026-12-22T18:06:00+09:00",
-     "by": "insight.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "김치",
-   "kind": "식품·제철",
+   "name": "관절염",
+   "kind": "질환·증상",
    "count": 3,
-   "angles": [],
+   "angles": [
+    "효능"
+   ],
    "items": [
     {
-     "title": "김치에서 찾은 기능 성 원료…휴온스엔, 'K-면역 유산균' 출시",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516870",
-     "t": "2026-12-22T16:58:00+09:00",
-     "by": "pinpointnews.co.kr"
+     "title": "힘찬병원, 무릎 관절염 재발 환자 PRP 치료 효과 입증",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=270931",
+     "t": "2026-12-23T15:56:00+09:00",
+     "by": "finomy.com"
     },
     {
-     "title": "휴온스엔, 김치 유래 기능 성 원료로 유산균 제품군 확대",
-     "link": "https://www.press9.kr/news/articleView.html?idxno=90750",
-     "t": "2026-12-22T14:56:00+09:00",
-     "by": "press9.kr"
+     "title": "힘찬병원, BMAC 후 통증 재발한 무릎 관절염 환자에 PRP 치료 경과 분석",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217261",
+     "t": "2026-12-23T15:30:00+09:00",
+     "by": "thefirstmedia.net"
     },
     {
-     "title": "휴온스엔, 김치 유래 유산균 활용한 면역·장 건강 제품 출시",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142873",
-     "t": "2026-12-22T14:56:00+09:00",
-     "by": "e-science.co.kr"
+     "title": "힘찬병원, 무릎 관절염 후속 PRP 치료 연구…통증 점수 48% 감소",
+     "link": "http://www.kdfnews.com/news/articleView.html?idxno=192684",
+     "t": "2026-12-23T10:44:00+09:00",
+     "by": "kdfnews.com"
     }
    ]
   },
@@ -911,6 +846,34 @@
    ]
   },
   {
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "폐암·유방암 치료비 부담 완화 기대…항암요법 2건 급여기준 설정",
+     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2458357",
+     "t": "2026-12-24T07:20:00+09:00",
+     "by": "ccdailynews.com"
+    },
+    {
+     "title": "유방암 치료 뒤 안심했는데⋯심장병·뇌졸중 위험 예상의 2배",
+     "link": "https://kormedi.com/?p=2930025",
+     "t": "2026-12-23T11:26:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "유방암 생존자 심혈관 질환 위험, 기존 예측치보다 2배 높아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633053",
+     "t": "2026-12-22T19:02:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "지방간",
    "kind": "질환·증상",
    "count": 3,
@@ -969,32 +932,6 @@
    ]
   },
   {
-   "name": "프로바이오틱스",
-   "kind": "영양제",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "옵티젠, 프리미엄 100억 유산균 선물 ‘마스터컬렉션 프로바이오틱스 트...",
-     "link": "https://www.gosiweek.com/article/1065596949136836",
-     "t": "2026-12-25T09:06:00+09:00",
-     "by": "gosiweek.com"
-    },
-    {
-     "title": "대원제약-한국생명공학연구원-충남대, 프로바이오틱스 기반 체지방·혈...",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2034136",
-     "t": "2026-12-22T14:54:00+09:00",
-     "by": "m-i.kr"
-    },
-    {
-     "title": "대원제약, 프로바이오틱스 균주 기술 확보…체지방·혈당 조절 연구 본...",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142869",
-     "t": "2026-12-22T14:36:00+09:00",
-     "by": "e-science.co.kr"
-    }
-   ]
-  },
-  {
    "name": "견과류",
    "kind": "식품·제철",
    "count": 2,
@@ -1018,23 +955,64 @@
    ]
   },
   {
-   "name": "고지혈증",
+   "name": "대상포진",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "대상포진 앓은 노인, 1년 내 암 진단율 높았다… 미뤄둔 검진 꼭 받아라",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302794.html",
+     "t": "2026-12-24T01:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "[매일건강] 칼로 찌르는 듯한 통증, 대상포진이 남긴 후유증",
+     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071965",
+     "t": "2026-12-23T15:44:00+09:00",
+     "by": "iusm.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "위암",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "헬리코박터균 부착 막는 백신 개발…동물실험서 위암 발생 완전 차단",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633571",
+     "t": "2026-12-24T18:58:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "임핀지, LS-SCLC 급여확대 암질심 통과…위암·방광암은 '자료보완'",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552014",
+     "t": "2026-12-23T19:48:00+09:00",
+     "by": "kpanews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
    "kind": "질환·증상",
    "count": 2,
    "angles": [
-    "에 좋은"
+    "에 좋은",
+    "효능"
    ],
    "items": [
+    {
+     "title": "“콜레스테롤 낮추는 효과 확인”… ‘세계에서 가장 비싼’ 향신료 사...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401939.html",
+     "t": "2026-12-24T15:31:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "“날씬한데 고지혈증?”⋯콜레스테롤 수치 확 높이는 습관 3가지",
      "link": "https://kormedi.com/?p=2929474",
      "t": "2026-12-23T07:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "당도 12~3월에 가장 높은 ‘이 과일’⋯고혈압·고지혈증·부정맥 환자엔...",
-     "link": "https://kormedi.com/?p=2929250",
-     "t": "2026-12-22T15:02:00+09:00",
      "by": "kormedi.com"
     }
    ]

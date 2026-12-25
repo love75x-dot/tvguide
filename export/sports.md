@@ -1,9 +1,9 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-26 02:10 (한국 시간)
+갱신: 2026-12-26 02:37 (한국 시간)
 ## 지금 화제인 선수·팀
 - **손흥민** (축구, 기사 59건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **K리그** (축구, 기사 32건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과, 부상
-- **이강인** (축구, 기사 31건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
+- **이강인** (축구, 기사 32건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
 - **오현규** (축구, 기사 28건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
 - **김민재** (축구, 기사 25건) · 많이 다룬 방향: 대표팀, 부상, 이적·계약
 - **KBO** (야구, 기사 22건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
@@ -44,6 +44,8 @@
    - 결국 토트넘 떠나는 히샬리송의 뼈 있는 작별 인사 "나를 실망시킨 이들... https://isplus.com/article/view/isp202612250014
 
 ## 최근 24시간 스포츠 소식
+- "그리즈만 축구화나 닦는 수준" 충격 혹평 들은 이강인 , 2027년 대반격 나... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026899
+- 188억 벌고 코카콜라와 거액 계약!…필리핀 스타, 전세계 광고 시장 강타... (xportsnews.com) https://www.xportsnews.com/article/2232162
 - KIA 이래서 15억 투자했나...'리그 1위' 이 선수 가치 더 올라갈까 (xportsnews.com) https://www.xportsnews.com/article/2232393
 - “널 보면 내 꿈이 보여” 경쟁하며 쑥쑥 크는 피겨 쌍둥이 (donga.com) https://www.donga.com/news/Sports/article/all/20261226/135268285/2
 - ‘정지석 산타’ 날았다… 대한항공 5연승 선두로 (donga.com) https://www.donga.com/news/Sports/article/all/20261226/135268293/2
@@ -72,5 +74,3 @@
 - 대한민국 최연소 프리미어리거의 시련…아시안게임 금메달에도 PL 출전... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701471
 - 서울 삼성, '워니 최다 트리플더블' SK에 1점 차 신승… 3연승으로 공동... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437149
 - [오피셜]히샬리송 나비효과! 오현규 '韓 16호 프리미어리거 탄생' 청신호... (sportschosun.com) https://www.sportschosun.com/football/2026-12-25/202612260100148480011167
-- 대형마트 휴무일? 이마트·롯데마트·홈플러스·코스트코 '홈파티 할인... (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612250238
-- "힘 빼고 깎아 쳐라" 이상욱 한마디에 9연속 서브 폭발…정지석의 완벽... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6627286?utm_source=naver&utm_medium=article&utm_campaign=20261226000031

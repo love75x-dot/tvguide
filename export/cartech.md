@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-26 02:10 (한국 시간)
+갱신: 2026-12-26 02:37 (한국 시간)
 ## 지금 자동차 이슈
 1. **전기차** (언론사 42곳)
    - 전기차 ‘캐즘’ 딛고 반등 국내 신차 4대 중 1대꼴 https://www.donga.com/news/Economy/article/all/20261226/135268345/2
@@ -98,6 +98,10 @@
 - 리듬 타고 D.O. 친필 사인 받자… 도경수 게임 '슈퍼스타 디오' 팬들과 ... (xportsnews.com) https://www.xportsnews.com/article/2232199
 
 ## 최근 IT 소식
+- 폐기될 사건 기록 속에 진실이 숨어 있다! 픽셀 추리 게임 '3호실' 출시 ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229623
+- 낮에는 농사짓고 밤에는 좀비를 막는다! 협동 농장 경영 게임 '나다스' ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229620
+- 전역한 25세 백수가 미소녀로 변했다! 인방 미연시 '스트림 러브' 펀딩 ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229619
+- 플라톤(LAT), 무단 발행 사고 일주일 만에 메인넷 정상화…첫 배치 소각 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855209
 - 삼성전자, 2027년 HBM 점유율 40%로 SK하이닉스 추월…엔비디아 의존이 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186472
 - 채굴사 AI 용량 1.5GW 가동…라이엇은 계약 1,151MW 중 25MW만 임대료 낸... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186471
 - 명절에 치던 고스톱으로 저승을 돌파한다! '사신 고스톱' 스토브 출시 (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229616
@@ -114,7 +118,3 @@
 - 관세청, 여행자 세관신고 웹 해킹 ..86만명 개인정보 유출 추정 (breaknews.com) http://www.breaknews.com/1264168
 - 몰려드는 적을 종이처럼 오려낸다! 한 손 액션 로그라이크 '콩알히어로... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229605
 - [2026년 공공기술기반 시장연계 창업탐색 지원사업(TeX-Corps) 원광대학교... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612262694d
-- 갤럭시 워치 울트라 2 걸음 수 오류, 재부팅해도 멈추지 않았다는 후기... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186461
-- 네이버클라우드 공공기관용 서비스 해킹 …관리자 정보 유출 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355050?division=NAVER
-- “장르 대신 ‘소리 성분’으로 찾는다”… AI 음악 검색 판 바꾸는 케이... (venturesquare.net) https://www.venturesquare.net/1140177/
-- 증권사 코스피 전망의 오차…5,500 예상했지만 9,300 돌파 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1798211604696356276

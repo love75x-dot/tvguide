@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-26 02:10 (한국 시간)
+갱신: 2026-12-26 02:37 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 32곳)
    - 한승훈 경기도의원, '평택 30분 이동권' 위한 외곽순환도로 구축 논의 https://www.etnews.com/20261225000159
@@ -48,6 +48,8 @@
 - 부산 기장군, 전 군민에 30만원 지급... 내년 2월 1일부터 신청 (마감 2027-04-02) http://www.newskr.kr/news/articleView.html?idxno=109272
 
 ## 최근 24시간 소식
+- '공격수 부족' 아스널, 비니시우스 영입 재검토...英유력 매체 보도 (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102814
+- [2026 핫 이슈 ! 방산 분야③] K-방산 호황에 전국 지자체 '방산도시' 경쟁 (goodmorningcc.com) https://www.goodmorningcc.com/news/articleView.html?idxno=458351
 - 바닥 모를 금값, 올해 30% 추락… “내년 반등” vs “박스권 갇혀” (donga.com) https://www.donga.com/news/Economy/article/all/20261225/135267569/2
 - AI 보안 위협에 비트코인 가격 45% 뚝… 내년 목표가 ‘반토막’ (donga.com) https://www.donga.com/news/Economy/article/all/20261225/135267564/2
 - “은퇴 후에도 월 10만 원 국민연금 납부하면 이익입니다”[은퇴 레시피... (donga.com) https://www.donga.com/news/Economy/article/all/20261226/135267867/2
@@ -76,5 +78,3 @@
 - 중국, 역외송금 규정 완화 방침…해외 진출 기업 지원 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355051?division=NAVER
 - 올 겨울 전남 광주 아파트 시장 곤두박질…5주째 하락 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000098155
 - 산타도 무심하시지… (chosun.com) https://www.chosun.com/national/regional/honam/2026/12/26/ZLS5LQWGZFGAVDIQYX2KIR2DG4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 옆동네 마실 가듯… 올해 한·일 3000만명 오갔다 (chosun.com) https://www.chosun.com/economy/industry-company/2026/12/26/WTHQV3MY4ZHVLMKPYQQWXMXO4A/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 반년새 3145兆 증발… 개미들 웃다 울었다 (chosun.com) https://www.chosun.com/economy/stock-finance/2026/12/26/Y7IDY3FZKVE2TPXTG5FHXJZ5Y4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news

@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-25T18:08:34.441738+09:00",
+ "updated": "2026-12-25T19:08:38.876753+09:00",
  "topics": [
   {
    "name": "손흥민",
    "kind": "축구",
-   "count": 67,
+   "count": 63,
    "angles": [
     "경기 결과",
     "이적·계약",
     "대표팀"
    ],
    "items": [
+    {
+     "title": "\" 손흥민 동상 세워 달라\" 히샬리송, 작별 인사 전했다…토트넘 떠나 트...",
+     "link": "https://www.goal.com/kr/뉴스/a/bltce65f0c0b93285a3",
+     "t": "2026-12-25T18:30:00+09:00",
+     "by": "goal.com"
+    },
     {
      "title": "손흥민 , 해외파 스포츠 인물 관심도 10주 연속 1위",
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898426",
@@ -34,26 +40,26 @@
      "link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553814798",
      "t": "2026-12-25T16:07:00+09:00",
      "by": "sportalkorea.com"
-    },
-    {
-     "title": "[오피셜]충격 '공식발표', '철강왕' 손흥민 그리운 토트넘 또 대위기 직...",
-     "link": "https://www.sportschosun.com/football/2026-12-25/202612250100145340010903",
-     "t": "2026-12-25T15:35:00+09:00",
-     "by": "sportschosun.com"
     }
    ]
   },
   {
    "name": "이강인",
    "kind": "축구",
-   "count": 45,
+   "count": 40,
    "angles": [
-    "이적·계약",
     "경기 결과",
+    "이적·계약",
     "부상",
     "대표팀"
    ],
    "items": [
+    {
+     "title": "이강인 , 해킹·AI 의심까지…동료들마저 당황하게 한 눈밭 질주 [★해시...",
+     "link": "https://www.xportsnews.com/article/2232257",
+     "t": "2026-12-25T18:13:00+09:00",
+     "by": "xportsnews.com"
+    },
     {
      "title": "\"한국 무너뜨리고 영웅될 것\" 日 초신성 끝내 내보낸다...'이강인 스승'...",
      "link": "https://www.sportschosun.com/football/2026-12-25/202612250100146390010999",
@@ -77,22 +83,16 @@
      "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102788",
      "t": "2026-12-25T16:00:00+09:00",
      "by": "fourfourtwo.co.kr"
-    },
-    {
-     "title": "이강인 주전 입지에도 영향 미칠까… 최전방 공격수의 저조한 득점력에...",
-     "link": "https://www.besteleven.com/news/articleView.html?idxno=315200",
-     "t": "2026-12-25T14:15:00+09:00",
-     "by": "besteleven.com"
     }
    ]
   },
   {
    "name": "K리그",
    "kind": "축구",
-   "count": 40,
+   "count": 33,
    "angles": [
-    "대표팀",
     "이적·계약",
+    "대표팀",
     "경기 결과",
     "부상"
    ],
@@ -130,9 +130,51 @@
    ]
   },
   {
+   "name": "오현규",
+   "kind": "축구",
+   "count": 28,
+   "angles": [
+    "경기 결과",
+    "이적·계약",
+    "대표팀"
+   ],
+   "items": [
+    {
+     "title": "韓 축구 진짜 '430억' 스트라이커 배출할지도…'12월에만 5골' 오현규에...",
+     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026816",
+     "t": "2026-12-25T18:23:00+09:00",
+     "by": "spotvnews.co.kr"
+    },
+    {
+     "title": "\"토트넘은 오현규 포기 안 했다\" 국가대표 공격수, 韓 역대 16호 프리미...",
+     "link": "https://www.sportschosun.com/football/2026-12-25/202612250100145480010922",
+     "t": "2026-12-25T16:45:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "토트넘 이적설 휩싸였는데…오현규, 결국 베식타시 잔류할 듯 \"시즌 끝...",
+     "link": "https://www.goal.com/kr/뉴스/a/bltdfca236f3a81ae75",
+     "t": "2026-12-25T15:00:00+09:00",
+     "by": "goal.com"
+    },
+    {
+     "title": "오현규 시즌 9호골, 크리스마스이브 선발서 터졌다…베식타시 튀르키예...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855124",
+     "t": "2026-12-25T13:56:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "71분마다 골 넣는 오현규 ‘시즌 9호’… 토트넘이 주시한다",
+     "link": "https://www.chosun.com/sports/world-football/2026/12/25/J3OUKVCN7ZBNBFMPAXLIYUWESI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-25T13:54:00+09:00",
+     "by": "chosun.com"
+    }
+   ]
+  },
+  {
    "name": "김민재",
    "kind": "축구",
-   "count": 30,
+   "count": 27,
    "angles": [
     "대표팀",
     "이적·계약"
@@ -173,7 +215,7 @@
   {
    "name": "KBO",
    "kind": "야구",
-   "count": 27,
+   "count": 24,
    "angles": [
     "이적·계약",
     "경기 결과",
@@ -209,48 +251,6 @@
      "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026738",
      "t": "2026-12-25T10:01:00+09:00",
      "by": "spotvnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "오현규",
-   "kind": "축구",
-   "count": 27,
-   "angles": [
-    "경기 결과",
-    "이적·계약",
-    "대표팀"
-   ],
-   "items": [
-    {
-     "title": "\"토트넘은 오현규 포기 안 했다\" 국가대표 공격수, 韓 역대 16호 프리미...",
-     "link": "https://www.sportschosun.com/football/2026-12-25/202612250100145480010922",
-     "t": "2026-12-25T16:45:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "토트넘 이적설 휩싸였는데…오현규, 결국 베식타시 잔류할 듯 \"시즌 끝...",
-     "link": "https://www.goal.com/kr/뉴스/a/bltdfca236f3a81ae75",
-     "t": "2026-12-25T15:00:00+09:00",
-     "by": "goal.com"
-    },
-    {
-     "title": "오현규 시즌 9호골, 크리스마스이브 선발서 터졌다…베식타시 튀르키예...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855124",
-     "t": "2026-12-25T13:56:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "71분마다 골 넣는 오현규 ‘시즌 9호’… 토트넘이 주시한다",
-     "link": "https://www.chosun.com/sports/world-football/2026/12/25/J3OUKVCN7ZBNBFMPAXLIYUWESI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-25T13:54:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "오현규, 크리스마스에 전한 골 소식…시즌 9호골로 베식타시 튀르키예컵...",
-     "link": "https://www.mediapen.com/news/view/1147196",
-     "t": "2026-12-25T12:32:00+09:00",
-     "by": "mediapen.com"
     }
    ]
   },
@@ -423,7 +423,7 @@
   {
    "name": "V리그",
    "kind": "배구",
-   "count": 11,
+   "count": 10,
    "angles": [
     "경기 결과"
    ],
@@ -498,46 +498,6 @@
      "link": "https://www.sportschosun.com/baseball/2026-12-23/202612230100137930010306",
      "t": "2026-12-23T17:52:00+09:00",
      "by": "sportschosun.com"
-    }
-   ]
-  },
-  {
-   "name": "이정후",
-   "kind": "야구",
-   "count": 9,
-   "angles": [
-    "부상"
-   ],
-   "items": [
-    {
-     "title": "'美서 2년간 22승' 37세 日 에이스, 결국 친정팀 복귀… 이정후 ·김하성도...",
-     "link": "http://www.osen.co.kr/article/G1112927224",
-     "t": "2026-12-25T11:12:00+09:00",
-     "by": "osen.co.kr"
-    },
-    {
-     "title": "ML 최초 한국인 타격왕은 정녕 꿈이었나… 이정후 0.453→0.224 추락, 지금...",
-     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026726",
-     "t": "2026-12-25T08:00:00+09:00",
-     "by": "spotvnews.co.kr"
-    },
-    {
-     "title": "이정후 -송성문도 가했던 일침…더 이상 당연한 1군 없다, 55억 김호령 영...",
-     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026707",
-     "t": "2026-12-25T06:33:00+09:00",
-     "by": "spotvnews.co.kr"
-    },
-    {
-     "title": "[슈퍼맨이 돌아왔다] 삼촌 이정후 선수에 푹 빠진 태현~ 고척돔서 보낸...",
-     "link": "https://kstar.kbs.co.kr/list_view.html?idx=417522",
-     "t": "2026-12-23T22:52:00+09:00",
-     "by": "kstar.kbs.co.kr"
-    },
-    {
-     "title": "강예원, 이정후 와 뜻밖의 친분 공개…“기분이 좋아짐”",
-     "link": "https://www.sportsseoul.com/news/read/1658462?ref=naver",
-     "t": "2026-12-23T21:27:00+09:00",
-     "by": "sportsseoul.com"
     }
    ]
   },
@@ -620,6 +580,46 @@
      "link": "https://www.starnewskorea.com/sports/2026/12/24/2026122416271487064",
      "t": "2026-12-24T17:01:00+09:00",
      "by": "starnewskorea.com"
+    }
+   ]
+  },
+  {
+   "name": "이정후",
+   "kind": "야구",
+   "count": 8,
+   "angles": [
+    "부상"
+   ],
+   "items": [
+    {
+     "title": "'美서 2년간 22승' 37세 日 에이스, 결국 친정팀 복귀… 이정후 ·김하성도...",
+     "link": "http://www.osen.co.kr/article/G1112927224",
+     "t": "2026-12-25T11:12:00+09:00",
+     "by": "osen.co.kr"
+    },
+    {
+     "title": "ML 최초 한국인 타격왕은 정녕 꿈이었나… 이정후 0.453→0.224 추락, 지금...",
+     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026726",
+     "t": "2026-12-25T08:00:00+09:00",
+     "by": "spotvnews.co.kr"
+    },
+    {
+     "title": "[슈퍼맨이 돌아왔다] 삼촌 이정후 선수에 푹 빠진 태현~ 고척돔서 보낸...",
+     "link": "https://kstar.kbs.co.kr/list_view.html?idx=417522",
+     "t": "2026-12-23T22:52:00+09:00",
+     "by": "kstar.kbs.co.kr"
+    },
+    {
+     "title": "강예원, 이정후 와 뜻밖의 친분 공개…“기분이 좋아짐”",
+     "link": "https://www.sportsseoul.com/news/read/1658462?ref=naver",
+     "t": "2026-12-23T21:27:00+09:00",
+     "by": "sportsseoul.com"
+    },
+    {
+     "title": "이종범 손자, 야구 명가 피 잇나··· 이정후 타격 연습에 흥미('슈돌')",
+     "link": "http://www.osen.co.kr/article/G1112926852",
+     "t": "2026-12-23T21:11:00+09:00",
+     "by": "osen.co.kr"
     }
    ]
   },
@@ -785,47 +785,6 @@
    ]
   },
   {
-   "name": "엄지성",
-   "kind": "축구",
-   "count": 6,
-   "angles": [
-    "경기 결과",
-    "이적·계약"
-   ],
-   "items": [
-    {
-     "title": "'4경기 4골' 엄지성, 2위 울버햄프턴 원정…배준호·백승호도 박싱데이...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855056",
-     "t": "2026-12-25T08:08:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "'성탄절 연휴' 축구 파티…배준호·백승호·엄지성, 英 박싱데이 출격[...",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923399",
-     "t": "2026-12-25T08:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "황희찬·김호령·엄지성, 12월 셋째 주 체육계 관심 인물",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898138",
-     "t": "2026-12-24T14:54:00+09:00",
-     "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "이강인, 엄지성·손흥민 제치고 2년 연속 KFA '올해의 선수'",
-     "link": "http://www.gndomin.com/news/articleView.html?idxno=502303",
-     "t": "2026-12-23T18:04:00+09:00",
-     "by": "gndomin.com"
-    },
-    {
-     "title": "엄지성·배준호·백승호 EPL 승격 분기점 ‘박싱데이’가 온다",
-     "link": "https://www.seoul.co.kr/news/sport/soccer/soccer-global/2026/12/23/20261223500222?wlog_tag3=naver",
-     "t": "2026-12-23T16:44:00+09:00",
-     "by": "seoul.co.kr"
-    }
-   ]
-  },
-  {
    "name": "정지윤",
    "kind": "배구",
    "count": 6,
@@ -866,47 +825,6 @@
    ]
   },
   {
-   "name": "KLPGA",
-   "kind": "골프",
-   "count": 5,
-   "angles": [
-    "경기 결과",
-    "이적·계약"
-   ],
-   "items": [
-    {
-     "title": "[정대균기자가 만난 사람] 아버지 빈자리 딛고 KLPGA 정규투어 ‘원샷원...",
-     "link": "https://www.kmib.co.kr/article/20261222501979",
-     "t": "2026-12-25T06:02:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "\"김민솔, 약점이 없다\" KLPGA 챔피언도 엄지척",
-     "link": "https://www.mk.co.kr/article/12242477",
-     "t": "2026-12-24T17:32:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "겨울철에 진가 발휘하는 KLPGA 유튜브 채널 '켈피 티비' … 실버 버튼 넘...",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163507",
-     "t": "2026-12-24T15:08:00+09:00",
-     "by": "smartbizn.com"
-    },
-    {
-     "title": "팜스프링스 골프웨어, KLPGA 투어 홍정민-서지은 의류 후원 계약",
-     "link": "https://www.g-enews.com/view.php?ud=202612231629379380622b34b6cc_1",
-     "t": "2026-12-23T16:34:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "'구독자 17만 돌파' KLPGA TV, 올해 최고 인기 콘텐츠 공개…릴스 누적 ...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854368",
-     "t": "2026-12-22T23:10:00+09:00",
-     "by": "jemin.com"
-    }
-   ]
-  },
-  {
    "name": "고우석",
    "kind": "야구",
    "count": 5,
@@ -941,6 +859,47 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791473",
      "t": "2026-12-23T19:30:00+09:00",
      "by": "gukjenews.com"
+    }
+   ]
+  },
+  {
+   "name": "엄지성",
+   "kind": "축구",
+   "count": 5,
+   "angles": [
+    "경기 결과",
+    "이적·계약"
+   ],
+   "items": [
+    {
+     "title": "'4경기 4골' 엄지성, 2위 울버햄프턴 원정…배준호·백승호도 박싱데이...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855056",
+     "t": "2026-12-25T08:08:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "'성탄절 연휴' 축구 파티…배준호·백승호·엄지성, 英 박싱데이 출격[...",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923399",
+     "t": "2026-12-25T08:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "황희찬·김호령·엄지성, 12월 셋째 주 체육계 관심 인물",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898138",
+     "t": "2026-12-24T14:54:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
+    {
+     "title": "이강인, 엄지성·손흥민 제치고 2년 연속 KFA '올해의 선수'",
+     "link": "http://www.gndomin.com/news/articleView.html?idxno=502303",
+     "t": "2026-12-23T18:04:00+09:00",
+     "by": "gndomin.com"
+    },
+    {
+     "title": "엄지성·배준호·백승호 EPL 승격 분기점 ‘박싱데이’가 온다",
+     "link": "https://www.seoul.co.kr/news/sport/soccer/soccer-global/2026/12/23/20261223500222?wlog_tag3=naver",
+     "t": "2026-12-23T16:44:00+09:00",
+     "by": "seoul.co.kr"
     }
    ]
   },
@@ -986,35 +945,36 @@
    ]
   },
   {
-   "name": "LPGA",
+   "name": "KLPGA",
    "kind": "골프",
    "count": 4,
    "angles": [
-    "경기 결과"
+    "경기 결과",
+    "이적·계약"
    ],
    "items": [
     {
-     "title": "[LPGA] 공식 홈페이지 \"'Q스쿨 4위' 김민선7, 승부 끝내는 법을 아는 선...",
-     "link": "https://www.newspim.com/news/view/20261225000058",
-     "t": "2026-12-25T14:46:00+09:00",
-     "by": "newspim.com"
+     "title": "\"김민솔, 약점이 없다\" KLPGA 챔피언도 엄지척",
+     "link": "https://www.mk.co.kr/article/12242477",
+     "t": "2026-12-24T17:32:00+09:00",
+     "by": "mk.co.kr"
     },
     {
-     "title": "김민선7 출격한다! 韓 여자골프 또 일내나!…美 진출에 LPGA도 기대감 \"우...",
-     "link": "https://www.xportsnews.com/article/2232147",
-     "t": "2026-12-25T12:00:00+09:00",
-     "by": "xportsnews.com"
+     "title": "겨울철에 진가 발휘하는 KLPGA 유튜브 채널 '켈피 티비' … 실버 버튼 넘...",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163507",
+     "t": "2026-12-24T15:08:00+09:00",
+     "by": "smartbizn.com"
     },
     {
-     "title": "'LPGA 도전' 김민선7의 새해 각오…\"원 없이 골프 치고 더 성장할 것\"",
-     "link": "https://www.news1.kr/sports/golf/6397970",
-     "t": "2026-12-25T07:00:00+09:00",
-     "by": "news1.kr"
+     "title": "팜스프링스 골프웨어, KLPGA 투어 홍정민-서지은 의류 후원 계약",
+     "link": "https://www.g-enews.com/view.php?ud=202612231629379380622b34b6cc_1",
+     "t": "2026-12-23T16:34:00+09:00",
+     "by": "g-enews.com"
     },
     {
-     "title": "'제주 서귀포 출신' 임진희, 고향에 1000만원 기부…LPGA 활약 속 4년 연...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854321",
-     "t": "2026-12-22T19:02:00+09:00",
+     "title": "'구독자 17만 돌파' KLPGA TV, 올해 최고 인기 콘텐츠 공개…릴스 누적 ...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854368",
+     "t": "2026-12-22T23:10:00+09:00",
      "by": "jemin.com"
     }
    ]
@@ -1080,6 +1040,34 @@
      "link": "https://www.kwnews.co.kr/article/20261222501951",
      "t": "2026-12-22T21:46:00+09:00",
      "by": "kwnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "LPGA",
+   "kind": "골프",
+   "count": 3,
+   "angles": [
+    "경기 결과"
+   ],
+   "items": [
+    {
+     "title": "[LPGA] 공식 홈페이지 \"'Q스쿨 4위' 김민선7, 승부 끝내는 법을 아는 선...",
+     "link": "https://www.newspim.com/news/view/20261225000058",
+     "t": "2026-12-25T14:46:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "김민선7 출격한다! 韓 여자골프 또 일내나!…美 진출에 LPGA도 기대감 \"우...",
+     "link": "https://www.xportsnews.com/article/2232147",
+     "t": "2026-12-25T12:00:00+09:00",
+     "by": "xportsnews.com"
+    },
+    {
+     "title": "'LPGA 도전' 김민선7의 새해 각오…\"원 없이 골프 치고 더 성장할 것\"",
+     "link": "https://www.news1.kr/sports/golf/6397970",
+     "t": "2026-12-25T07:00:00+09:00",
+     "by": "news1.kr"
     }
    ]
   },

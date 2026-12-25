@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:08:34.441738+09:00",
+ "updated": "2026-12-25T19:08:38.876753+09:00",
  "topics": [
   {
    "name": "독감",
@@ -45,13 +45,20 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 26,
+   "count": 25,
    "angles": [
     "먹는 법",
     "에 좋은",
+    "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "“혈당 널뛴다”… 단맛 없어도 주의해야 할 ‘연말 음식 ’ 3",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302810.html",
+     "t": "2026-12-25T19:01:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "루푸스 환자, 중성지방· 혈당 지수 높을수록 우울증·불안장애 동반 가...",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633726",
@@ -75,12 +82,6 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71814",
      "t": "2026-12-25T08:00:00+09:00",
      "by": "hidoc.co.kr"
-    },
-    {
-     "title": "“하루 종일 혈당 안정적” 11kg 감량 안선영, 눈 뜨자마자 먹은 것… 뭐...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402165.html",
-     "t": "2026-12-25T03:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -368,44 +369,6 @@
    ]
   },
   {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [],
-   "items": [
-    {
-     "title": "폐암·유방암 치료비 부담 완화 기대…항암요법 2건 급여기준 설정",
-     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2458357",
-     "t": "2026-12-24T07:20:00+09:00",
-     "by": "ccdailynews.com"
-    },
-    {
-     "title": "“흡연의 끝은 폐암”…담뱃갑 경고 23일부터 더 강화",
-     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979160",
-     "t": "2026-12-23T15:40:00+09:00",
-     "by": "medicalworldnews.co.kr"
-    },
-    {
-     "title": "폐암, 조기 발견만큼 중요한 것은… 환자별 맞춤 치료 전략",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301242.html",
-     "t": "2026-12-23T11:20:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“흡연의 끝은 폐암”…‘담뱃갑 경고문구’ 직관적이고 강하게 변경",
-     "link": "https://www.nongmin.com/article/20261223500093",
-     "t": "2026-12-23T11:00:00+09:00",
-     "by": "nongmin.com"
-    },
-    {
-     "title": "\"흡연의 끝은 폐암\"…담뱃갑 건강경고 강화, 신장암 경고그림 추가",
-     "link": "https://www.ikunkang.com/news/articleView.html?idxno=52051",
-     "t": "2026-12-23T08:16:00+09:00",
-     "by": "ikunkang.com"
-    }
-   ]
-  },
-  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 6,
@@ -610,6 +573,44 @@
    ]
   },
   {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "폐암·유방암 치료비 부담 완화 기대…항암요법 2건 급여기준 설정",
+     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2458357",
+     "t": "2026-12-24T07:20:00+09:00",
+     "by": "ccdailynews.com"
+    },
+    {
+     "title": "“흡연의 끝은 폐암”…담뱃갑 경고 23일부터 더 강화",
+     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979160",
+     "t": "2026-12-23T15:40:00+09:00",
+     "by": "medicalworldnews.co.kr"
+    },
+    {
+     "title": "폐암, 조기 발견만큼 중요한 것은… 환자별 맞춤 치료 전략",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301242.html",
+     "t": "2026-12-23T11:20:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“흡연의 끝은 폐암”…‘담뱃갑 경고문구’ 직관적이고 강하게 변경",
+     "link": "https://www.nongmin.com/article/20261223500093",
+     "t": "2026-12-23T11:00:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "\"흡연의 끝은 폐암\"…담뱃갑 건강경고 강화, 신장암 경고그림 추가",
+     "link": "https://www.ikunkang.com/news/articleView.html?idxno=52051",
+     "t": "2026-12-23T08:16:00+09:00",
+     "by": "ikunkang.com"
+    }
+   ]
+  },
+  {
    "name": "당뇨",
    "kind": "질환·증상",
    "count": 4,
@@ -704,41 +705,6 @@
      "link": "http://www.newsmp.com/news/articleView.html?idxno=260101",
      "t": "2026-12-23T07:50:00+09:00",
      "by": "newsmp.com"
-    }
-   ]
-  },
-  {
-   "name": "유방암",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "음주 잦은 때, 유방암 예방 돕는 콩·브로콜리·토마토⋯어떻게 먹을까...",
-     "link": "https://kormedi.com/?p=2931705",
-     "t": "2026-12-25T18:01:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "폐암·유방암 치료비 부담 완화 기대…항암요법 2건 급여기준 설정",
-     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2458357",
-     "t": "2026-12-24T07:20:00+09:00",
-     "by": "ccdailynews.com"
-    },
-    {
-     "title": "유방암 치료 뒤 안심했는데⋯심장병·뇌졸중 위험 예상의 2배",
-     "link": "https://kormedi.com/?p=2930025",
-     "t": "2026-12-23T11:26:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "유방암 생존자 심혈관 질환 위험, 기존 예측치보다 2배 높아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633053",
-     "t": "2026-12-22T19:02:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -850,6 +816,35 @@
      "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76335",
      "t": "2026-12-23T16:14:00+09:00",
      "by": "amnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "음주 잦은 때, 유방암 예방 돕는 콩·브로콜리·토마토⋯어떻게 먹을까...",
+     "link": "https://kormedi.com/?p=2931705",
+     "t": "2026-12-25T18:01:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "폐암·유방암 치료비 부담 완화 기대…항암요법 2건 급여기준 설정",
+     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2458357",
+     "t": "2026-12-24T07:20:00+09:00",
+     "by": "ccdailynews.com"
+    },
+    {
+     "title": "유방암 치료 뒤 안심했는데⋯심장병·뇌졸중 위험 예상의 2배",
+     "link": "https://kormedi.com/?p=2930025",
+     "t": "2026-12-23T11:26:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },

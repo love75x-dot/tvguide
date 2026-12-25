@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T18:08:34.441738+09:00",
+ "updated": "2026-12-25T19:08:38.876753+09:00",
  "car": [
   {
    "name": "전기차",
-   "count": 43,
+   "count": 42,
    "items": [
     {
      "title": "中 전기차 무섭게 팔려나가더니…결국 벌어진 '대역전'",
@@ -75,7 +75,7 @@
   },
   {
    "name": "현대차",
-   "count": 34,
+   "count": 33,
    "items": [
     {
      "title": "제주도, 현대차 등 5개사와 자율주행 실증·안전 관리 체계 구축",
@@ -111,8 +111,14 @@
   },
   {
    "name": "반도체",
-   "count": 31,
+   "count": 32,
    "items": [
+    {
+     "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조 현금 출자",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098244",
+     "t": "2026-12-25T18:55:00+09:00",
+     "by": "jnilbo.com"
+    },
     {
      "title": "미국의 대중국 반도체 수출 통제, 한국경제의 운명은?",
      "link": "http://www.tongilnews.com/news/articleView.html?idxno=218691",
@@ -136,12 +142,6 @@
      "link": "https://www.huffingtonpost.kr/article/263265",
      "t": "2026-12-25T15:20:00+09:00",
      "by": "huffingtonpost.kr"
-    },
-    {
-     "title": "반도체로 번 돈 다시 AI에 베팅 … 외신도 SK하이닉스 '13조원 투자' 주...",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/25/2026122550037.html",
-     "t": "2026-12-25T13:50:00+09:00",
-     "by": "biz.newdaily.co.kr"
     }
    ]
   },
@@ -221,7 +221,7 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 20,
+   "count": 18,
    "items": [
     {
      "title": "성탄 전야 음주차량에 오토바이 운전자 참변…음주운전 줄어도 ‘만취’...",
@@ -257,7 +257,7 @@
   },
   {
    "name": "배달로봇",
-   "count": 6,
+   "count": 4,
    "items": [
     {
      "title": "청담르엘, '배달로봇 도입안'도 부결… '라이더 차별' 논란 장기화",
@@ -282,12 +282,6 @@
      "link": "https://view.asiae.co.kr/article/2026122320525434812",
      "t": "2026-12-23T21:03:00+09:00",
      "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "“우리 아파트는 오토바이 는 물론 배달로봇도 불허, 라이더유니온 ‘주...",
-     "link": "https://biz.heraldcorp.com/article/10978963?ref=naver",
-     "t": "2026-12-23T18:29:00+09:00",
-     "by": "biz.heraldcorp.com"
     }
    ]
   }

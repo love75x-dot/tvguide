@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-25 18:08 (한국 시간)
+갱신: 2026-12-25 19:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '혼전임신' 가비, ♥로브와 '커플사진' 최초공개 "잘 살겠다" 당당 '럽... (기사 15건) https://news.nate.com/view/20261224n31747
 - '성형 의혹' 오나라, 시상식 직후 올린 영상 보니…비빔밥 먹방 "처묵... (기사 8건) https://news.nate.com/view/20261224n29511
@@ -7,11 +7,10 @@
 - [ST포토] 아이브 장원영, 얇아도 너무 얇은 허리 (기사 7건) https://news.nate.com/view/20261224n18438
 - "에일리, 돈 관리 못 해·게임 현질"…이혼 후 재조명된 최시훈의 경제관 ... (기사 3건) https://news.nate.com/view/20261224n03082
 - "내 자신 너무 싫어" 이지아, 눈물 고백 '결국'…48세 돌싱 삶 뭐길래 (기사 2건) https://news.nate.com/view/20261224n28648
-- '이아미♥' 이민우, 둘째 딸 벌써 이렇게 컸어?…첫 크리스마스 가족사진 ... (기사 2건) https://news.nate.com/view/20261224n29773
+- '이아미♥' 이민우, 둘째 딸 벌써 이렇게 컸어?…첫 크리스마스 가족사진 ... (기사 3건) https://news.nate.com/view/20261224n29773
 - '미스터트롯4' 박시환, '슈스케5' 준우승 후 생활고···장윤정 노래... (기사 2건) https://news.nate.com/view/20261224n32435
 - "너 때문에 내연녀랑 연락 끊겼다" 출산한 아내 앞 엉엉 운 남편…'이숙캠'... (기사 11건) https://news.nate.com/view/20261225n00074
 - "뭘 보정한 건지" 최시원, '서강대교 행진' 사진에 AI 워터마크? (기사 3건) https://news.nate.com/view/20261225n01882
-- "승헌쓰가 보여"…가비, ♥예비남편 공개에 때아닌 '닮은꼴' 소환 [핫피플] (기사 2건) https://news.nate.com/view/20261225n00150
 - [단독] KCM♥방예원, 15년만에 넷째 아이 가졌다…"알고보니 결혼식 ... (기사 2건) https://news.nate.com/view/20261225n02568
 - '이동국 첫째딸' 이재시, 결국 데뷔하나…배우 프로필 12장 공개, 성숙美 ... (기사 1건) https://news.nate.com/view/20261225n01405
 - "포스트 김혜수 맞네"…핑크빛 드레스 하나로 시선 싹쓸이한 섹시·러블리 ... (기사 1건) https://news.nate.com/view/20261225n01094
@@ -19,37 +18,38 @@
 - '골든' 망치고도 또? 소향, 민폐 고음에 당황한 박정현 "너무 세다" 지적→... (기사 1건) https://news.nate.com/view/20261225n02884
 - 이동건 "수치심 느낄 것"…경차 무시에 '충격' [RE:TV] (기사 1건) https://news.nate.com/view/20261225n01104
 - "몰골이 안 받쳐줘" 보아, '가요대전' 엔딩 찢고 건넨 솔직 인사 (기사 1건) https://news.nate.com/view/20261225n02288
-- 구독자 6400만 인기 크리에이터 "지민은 나의 영감" (기사 1건) https://news.nate.com/view/20261225n02381
 - 임혁필 딸 임혜인, 서울예대 수시 합격…"재수하며 맘 고생 많았는데" (기사 1건) https://news.nate.com/view/20261225n04286
+- 이시언 아기 자랑에…기안84 "리액션 안 하니 사이코패스 취급"→한혜진 "... (기사 1건) https://news.nate.com/view/20261225n03571
+- 산불 막더니 또 사고 쳤다…'나혼산' 김민, '제야의 종' 타종 인사 선... (기사 1건) https://news.nate.com/view/20261225n05692
 
 ## 최근 연예 기사
+- '엄마가 미쳤어요' 2회 연속 방송…드라마 '문무'는 결방 (www.gukjenews.com) https://news.google.com/rss/articles/CBMibkFVX3lxTE1FZmhkVVQzdWxmUTlqYmE0aVFFRllLM3NSUHVPWVRGZmpBSUpheFg3ekp0V0U0aWUzS3FxODdZQTd2ek05R3loQ1Z5LWtXaE5QRGV1dE9XWkg1MXBheWxXR05hekhPdGtHbktqcl93?oc=5
+- '글로벌 흥행' 드라마 속 실제 배우 커플, 결별..헤어져도 '연인 호흡' [Oh!llywood] (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SQl9jaTdFXzBBdmRvdnVXR3BRQm9teHFUdFdxbVFDdzlrRElXck5DVEMwRW9Gbk5lRWJpOVg5RFpBdWhESHFvTzZOR19KVFlBSDVhbQ?oc=5
+- 도끼, ♥︎이하이에 무릎 꿇더니…크리스마스엔 달달 뽀뽀 (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE02c1FpLUQxYXJxVU1xRFhYRGlmSzhFU1dqbGRPLU1vX3pyejBkclJPT2ZDYnFZQVRYX09lVDVLVUo5RU5XclV2R3VQcmp5RUFBa25vLUxxNEZvb091Z3JCRQ?oc=5
+- 야구장에서 만난 인연이 결혼까지…8년 열애 끝에 사랑의 결실, 두산 김용우 트레이닝 코치 화촉 밝힌다 (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFAwRl9QdVhzTkZFLU56aEUxQUQyLWRIaXlINGRqMlFrcWx1MGlXSUN6Y0dOQmFidjZ4NWpFMU1CWG1GU0hwNU9pOGNfMzI0X0YxX0hLUkZwbEtwN0o2MmxOZlc4dGhONnFJa0c1TzIxRmw?oc=5
+- 류현진·이대호, 27일 ‘런닝맨’ 출격…6년 만의 스토브리그 연봉 협상 (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTE5Da2hHMlAwSk5nd0tsREJMSWFlcXBrNlhFS1BYNkV1Y3dQUjRMSkwzbFJBSjJLbUM4YlpNVXpOeVlna2M2d3hocVhhd0c5YndZSURfb0ZyTTA5Yzh0M3hrMU5NQTNudGNqSlo4?oc=5
+- "내 남편 여봉봉" 열창..에일리, 최시훈과 이혼 발표 이틀만 파격 행보 (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5jeDZEX1o1bWtHcEo0enRfcTRjT1ZXcUIxdGYxRGlYU2VzdkdOYml2OFlyU2hYeEFxbDhCNVNDdWgtd0pCc0NLU0U0Yk40Z2Y2YlFpTnEyeEVwNno1WnpiQlphVDhYYTl6OEhQYWNHelZqVUE?oc=5
+- 아이유, 이종석과 결별 후 첫 솔로 크리스마스 "뭐할지 계획 없어" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxOZmNjTkJIbkV2QjM2Y1RnYTZ3b29rOEZ2WTE5RGlNY2RZWWlfWktsbm9feGthWFRsdlRrb0lNTjJYaGItUkRNNktKNGdWSng1ZzNRZU9yMnlWZzZ4bGdSY25xMFBUWHpQa2FpT00ydGlwdjhkaU44Vm0zM3EyMWVSd3I3X20?oc=5
+- "'용의 눈물'로 제 인생이 바뀌었죠"…유동근, 이 정도로 '드라마에 진심입니다' (Chosunbiz) https://news.google.com/rss/articles/CBMihAFBVV95cUxNMkdwRmg2VnQ0Q202MndlTWt5SU9IQWFyVmp3a2YwSmNrbWk5U2h1WTRXZGxIWExKeVdPbjEwMXd3N19uQTkwQlc3dy15SnF1SWJWRU0zVE13dzhNWVNYQmwtUEJiZ0NvWi1vcDA5WXFic2dsSEtXR0pVMURGajE3YUNoM0PSAZgBQVVfeXFMTVh5T3lwMUZ3VGhUVDNHTVJUN2dDUnlfV1ZSN19SVks0MUFZcUZ2ekZBLWhCSE1idmNxVWpibW1pNnh6Sno3U2otSVk1V01nQTJzMG9QbFpnVnp0NWxtZG1DQnQyV1d2ZjAxQU0wZFVvQkhkcnZsVDJhQ1Z6dVd3NktINW5fUmdYT3ZfNlExbHEwaHIyVW14bUQ?oc=5
+- [포토] A2O LITE 오아 ‘완성형 비주얼’ (mhnse.com) https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QY0MxcWI5SjVBZGp5UWlBUWU2NVN6ZEppcmNaS2g2Wk5Fb3VaLWNvMjdkaEJKTDBXeFZMUVJQYkxjYXZJZGU1YTZxcWJ1cEF6Wmw4TjZZemFWdXAycVJfSjZGOA?oc=5
+- 에일리, 쿨한 엔딩...이혼 이틀 뒤 "내 남편 여봉봉" 선곡 (OBC 뉴스) https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWeW5TSG8zeUd2aXVES0YybUdJakIyR0c0MUxMVFc4M3BrQmFYWGZSUy16ak4xRlY2OERLcVZwZXZrZjVxclB1MTl4ajJicGlaUC1jZEtWV1lrT3ZESEtpVHdrYjExTGNP?oc=5
+- [포토] 알디원 씬롱, 강아지 볼하트 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFB1SktnU1VkZUNad0Njai1xbEZfd3NMZXl2RXJHX2sxSEQxbzB3U1BaQ29xdnRvdURUVWpMR3ZsTjg3R3k5RURNbXlFWmFxRjhGcVpxR3FZRDdMdzZ1T2pmOGVLYTlxeF9MSWFLTkVfVGNld1BZ?oc=5
+- 이하이♥도끼, 진짜 결혼하나..대놓고 손잡고 뽀뽀 '5년째 달달' (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPT1dZeXBOa3BjRUxCdWp4UjI1TjFfckt2c1pIdnhET1JmRzJ4WEYyb0VDUVU4bjdVdktYWmFyS0V4WkZxSHFsZnl5RnF5VjlJczkxU3JkV1o3MExEYWpPeGljUUpGR1E0eEdiMzhNOFdVNlpSZFF1SzZjZWZsSEN0cGVRa2U?oc=5
+- [포토] 알파드라이브원, 우린 알디원 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE9FeWt6bG9kbDN6amxkYU54TjlIUmJxMzRhWncxYUtGdWpXeElrRzVLcmJWelVONWs4OFpLNWYyUGNjQ3M0d0Z6WEo0SUlIOUtVQjFyNVh2R0lrMVJoS052UUkzY3R0cjgtdnpSNWRyaHZsT1Nr?oc=5
+- [포토] 블랙핑크 지수(JISOO), 설렘 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPdW5NT2NfLUt4MTViUXJrS2ZlcF92MVM2dlJXX1BnMm9BMEVnTVllR3BwWTBXemRVVjNyQkE5UGxuZ0JVV3kzd0NNTzh2WGlDdVl6YWtHRV9fU19GZG5ac2tHbGZ0Q1NlOW9WaXRpMGtsMU5PTGRIUnctd3VVcXhwRldjYUE?oc=5
+- [포토] 블랙핑크 지수(JISOO), 여신의 레드카펫 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxOU2tTRjlDVTQ2NzJEZzhBbmpBUU5iVzFJcFB1MWdHLWstSENWSlJzX2Jic3dyX3hseW45YVBQcnY1VWEybGdGeHcweGRUOWl6M0l0UmxEWGhLR3VpTjlIb3h0VVZXMldLbV9hV2JKVGhvWWlYWmZyUHdsYUJyMXRqM015NHc?oc=5
+- [포토] 있지(ITZY) 리아, 러블리 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxNVmNidlV2RnNxM1dTNUVwZmg5UmFFM2kzc3RaMFd0V0p5MG9mbnRLZ0Ewb3VTYk1WVHBtdEd6SWU1Z0hBajI5WC0zRGg3YnJWU240UmNhRU9PaEVnWHNzOXIwNE5xamJISUtnOHBNaGt2cV9EdUMyNUNZQ0xFYS1Jb2lSeGY?oc=5
+- 인기 골프 프로 이보람, 월드인플루언서협회 합류 (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTE0xN01PSVhwTklySjFSVFNtTVRuVmFlNFYwaTNGOEtkTnVwdzhmMHRXbndQcjliRUI2b3J6QS1mWmVTVGd3aHVoekdDOU1qTjA4eXhRckgxc3phZlVLVjRLZzZ3TjdTOXU2UUs40gFvQVVfeXFMTjk2eE13OW9JUm1LLThkRFdvWDdwZnU1dlN2T1NkV1ZGNTh6QWVPMjlSd200RVFhbmpIV1dLd2xodFFoV25YdW5zcTNGZ2N6SFBuS3NFckQzNVNVb0VlTlV2VS1uUmUydy1xRWJGRU9R?oc=5
+- 신작 드라마 '랴오자이'는 과감한 각색으로 논란을 불러일으켰다. (Vietnam.vn) https://news.google.com/rss/articles/CBMif0FVX3lxTFB3T291NmJQMkk2NUpsdmVHLTlIajRtc1dFN2g2OG82VnZ3Ymx2YlYybFpsdDVXb1prTkhhMlZCbHBxVEk1YmQ5cnd4aDFzTnQwQ1VNTG1xOEQ1ZUxvcjZZd0RHeXA4OGtfS01wNDU2cTdEaGVCbkNPV0JySmw2Z0U?oc=5
+- [포토] 있지(ITZY) 류진, 여신미 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPRWw2bFV0SkI4Ukw2VUxtTmk2UGR5N1BTRlJMTFlJTF9UeFZETzRPNUJOQWc0VlBDYS1yTURrc2ZGS2VkZFNWdzNPSFVOZnB4OGhPOWZfYXNRU0I2bUNzQVFiZ1M4YWwyZUthTERzdkhWNlRkN2VlQ3V3enRrYXNIbjk5X2U?oc=5
+- [포토] 있지(ITZY) 채령, 메리 크리스마스 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPVHJRdTBmNldxWTFlbkc4TkpiaWNtUWpOWjVWYXB2eU01Qk9sQVo0cVh3QzlIWTlXY0ViNVhaaHNRTlphOUtURHRvZ0ZpdTlPTnNzb1c0azNoLTV3dEx5WVlYMzBDT2NpMmF0N0pXVktKRnhYZ3ZnRjRtM0RLX2lYTzdXTS0?oc=5
 - [포토] 코르티스(CORTIS) 마틴, 유쾌한 미소 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxOdUZWMUZPUkhQYTVZUzk2YjVVSXVseWdYZUYxTlN6eWlqVzBNLVFobjRSbzItSFRxZm90LUFKWVNfSUVvdVVKYllydXN0aTlGR2w4NG5QdUM1YjVJZFNJbS1oOXZ2dlE3Y2RTWkRDb0tlRGwyclBFWGZoVzJuTEFNQ0pPd2s?oc=5
 - [포토] 블랙핑크 지수(JISOO), 우아한 자태 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWpTS2ZNRjR4LXZ2bEpGcllZbEhfdmV0TjN1ZVFvZ050bTJ6NVZPUERjSFdhX2hZUGlDc0o1QTRLSmZpaTNFY2FBRUl5MmhaNEhKbm1UTTJ5RXp5c014S3dsckpGMmVaT0JWTzI1QzlRdE90QnNuSTBvQkd6Q2VxQk9zYmU?oc=5
+- [엔터, 지금 뉴시스]KCM의 감격, 가비의 눈물, 허경환의 다짐 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrSkY3RDBBNVo2eEJ6RFVYTFJzY0J4OUxfV3oyZTZOUktPVEEzdnk2c3I2UFFJNG1SSU9wTHhwMDBFZXo2YWZlWU9sWTIxZHh0LS11Z3RiaWEzZGdLenVBRtIBeEFVX3lxTE5Ocl9uUG9fVHVKTU51ck5wSXQ5dlF2bmlDZjRaLXQ3WVFRLVBkRG9CYWlPZnhvT21CbVNuOEZIdzNTcHpJQ0dNTWNaeGpGN2dpcEVkalRQTFl1TFlPY2c2UVY2c1ZuYjZ3V3UwQ29LYWlheXQ0RzVCXw?oc=5
+- 셀럽 친구 잘만나면 스타되기 쉽지...'네포 베이비' 이어 뜨는 '네포 프렌즈' (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5ibUpZMm11YTJpelNxc0ZpX0doR2pLS0pXS1EtMklRbS1XYUNZYVA4SUl4LW96cjFwcmxEUFFOVEcydHVyal9wXzc0SjNmNFVWQjBTOUpvMzhtQklYdGNSbkRnc0tUS3dMNWtETUMzZmdwSmc?oc=5
 - 가비, ♥로브와 결혼·임신 발표 후 첫 투샷 공개 "승헌쓰와 닮은 꼴 알고 있어" [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxNdEozd01xd2djVGdvOVFscDVXRTNsMGdSRGhJcnJGWVNZYUhVVHQwSU95bG5kRU5vNEtVamNRSGhUVWt0MUlLTktxcklMcVRfdFA5amNyUzMwQmRBQTZnRUNjY055eTdsNzRQa2ZJcW11TjJNMEhXbVpydks5dVFiNw?oc=5
+- [포토] A2O LITE, 다양한 매력 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE1WWUxPZERJbnh2TzBBZkZQMmxOY2k0NHBiMG9fNmJ6dExYdjVxd04yOW9GdGtibHI4NldaY3JVcURpeXp3RXJvODdnZFpyeEktcnp4QlhpZ2pELXJmeDEzWkxCZXY4LXRWYWthMF9TSkQ1N1VU?oc=5
 - 드라마 속 귀족인 줄…김자연, ‘♥︎70세’ 삼성전자 고문과 “아름다운 크리스마스” (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YdkhnamVtMDVKVm9hZ2lXZEVfbVBPeUNfb285U1dWOFJ6SHNkTFpfUTJmd2NjN3VxOVBPdDc1V1l4ZXdXTmRucklNd1M5amlqQUZETHlXdFhOSWR6TVpRNA?oc=5
 - 가비, 3세 연하 로브와 결혼·임신 동시 발표 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JSWNWdHVybXpHdEJnbmpna3lDampILU1yMDRjdlM5Q3I3UFQ1dUNQSEkzOTROMTdHTmJ5eTJXUzEyN2F5Rl9Rb1AwZw?oc=5
 - 가비 깜짝 임신 발표…3세 연하 남편의 정체 (파이트타임즈) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkcjFLc19SVlN6Y2xzMXBUM3VyVjQwMUhmNnNHZnh4Y1poUVpMTnVmYUVrTnFSekpfRHFkTXFHVHNBTlozbGc3ZHR5Q1U3d2NIVlVHTnNmb3pad1BhZWh1b24tMkFBQQ?oc=5
 - 허경환, '미우새'서 결혼 비하인드 전한다 "예비 신부 정체는" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xM2h5MW1fU19scXlXMmpDSEZFTEotU05aZ1F6aWFjcU9uX29kMU1YdjJpQnpDNXNTZTNNa0ZSeXhIbm52a1hwc1ZpV2FTcEU?oc=5
-- '해리 포터' 드라마판, 드디어 오늘(25일) 베일 벗는다…3인방 누구? (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9yelJrYS1mV3BqX19zczJISGZpaHlpaERGOWlEME5Sa2JkemU5Vk5QWVJHcS1mdkRXVVIxZldJemlvWkJmOWxLV0VhM0lmR1pyY1d6cw?oc=5
-- 결혼 앞둔 허경환, 나고야서 보낸 마지막 총각 성탄절 (스페셜경제) https://news.google.com/rss/articles/CBMibEFVX3lxTE0xYnVKX01aUGFBaWFkYlA3Z2hBa2lSdEhCMi0wZjk5NzA3NGpVLXI4dXE4ZEVoX1pGQ1ZTZkpGVDVQcnNpU19lOXBIZ0FOdVhhak00THNnNG0zaUZLUG53UTA3OTVib1pZdEYtTQ?oc=5
-- '가비 예비 남편' 로브 "행복하게 재밌게 살아보겠다"…결혼 발표 소감 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ROUJDWnFTdVJEZUJzZGhZbmtwNnFNQzJEU2txM1M1cmZPcDc4djdROTZiYjRNc1NfQ1VRWHE3ek8wV1dNczNUUEt1NkJDNFk?oc=5
-- 복수를 위한 결혼, 예상치 못한 사랑. (Vietnam.vn) https://news.google.com/rss/articles/CBMib0FVX3lxTFAzSnpxbl9idUs5THMzNGc3YXMzM05uMzBnalZpT1ZjeE56N1loSXQxUHZKdUpKXzEyQ2lfLXktLUQ4SjloVmctN2psYkk5UHZoT0ZDMlcxcVVDNm9hV1ZNU3NTdXhpRmREME1pRGZXQQ?oc=5
-- 가비 혼전임신·결혼 깜짝 발표..예비 신랑 ♥로브 "행복하고 재밌게 살게요" (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTFBkU3E5WWpZZlZDZFJVaTlDaTRMYS1WUkstNjZ0ejRHRTlTTzlOUTNmLURqcS1MZ0J3dmJ0YWQwSjM2TEg3SERiYThEWGE4M2RXUFdVb2NZU0VieFdvbGxYRjd4VTNZdUt4M0IzSENHTWNzTDA?oc=5
-- '꿈의콜라보' 소향 과한 고음에 박정현 "너무 세다"…혹평 쇄도 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE5fVFhkcmkwZjdxSkdtU2ZJTXVYMW9yZUlYNjBCMGptRW1KYWNFbWdoVzlWdk9XTm1yQ3RoSkxlbUlVUm8xd2lELTFRSV9CYy13S3lyY2ZYWEFjUFpSSzRHa0pYcjl5S0lyeFE?oc=5
-- 'MR 트롯4' 박시환, 13년 만에 다시 선 무대…눈물의 올하트 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE95RmNwOFBFRjRzU3ktNURrVnZpTUFUOGRyU19pdlBkSkw2YS1HaUlNZzZXMmVtRHNUOS0tM3doTDhqNVJqWkpmRXp1Yi1tMWtLNjAyNzZsZmtrR2FGU282YUxKR0JYUEdBSnc?oc=5
-- 가비, 혼전 임신 발표 후 재조명된 지예은♥바타 결혼식 영상…임신 중 댄스 배틀 (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE92LXdzdmxucGViZnVUODVzYkg5OTFzNVh3b0VpUDFCQ0NyRU1HeVl0VFpCWlBhXzM2SWV0QTE2a0xIN1pfSkdRYzJpSERDTTF5VGoxX3NXZUt2QTRlUy1ESkdwd3laOGFldDNWa2RQYkNtZklVaEt4NU1ibw?oc=5
-- 간미연, 전시 관람 뒤 카페서 여유…청순 미모 눈길 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTFBocmthVUloRDF6cGs2SjRETUllWnlwZjgzck5iZF9uNnhGX3dTVFJwdVBWLWduWmROcUlydXAycU9KTHFlS3AwZUdsWVZHZzAwcjY1T0VyQnFYdXVxbEZwbmhubGdnT0FTal84WmlIc3lLOXc?oc=5
-- 가비♥로브, 결혼 발표 하루 만에 첫 투샷…라디오 생방송 달달 동행 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBDcTJVWk9vMFVvNEkxRkZPUXlzdk5mTEFjNXd5cEs0ZzQ1NnFIUkpKNTE1b0dkRk9SQjNCOUFtNmt1ZG5QTzJBWGFqOGZ4YlhlbnM3Q01rSHk3SXd5X0pmbktVektIZTRseTc5eTFlT3lVMmfSAXhBVV95cUxONE5BSjVqa1lGaFZjRmZ0Ym16XzNxRU9PRzdVRmdOMURyR1gtb0R4VHNZTzNxRlJhMUJST2RWbGdzZ1VwT0trRGpHcGdRa3Fvd0w0V1FfMGI0MUxxMGNEQ2xzcjBGeEdWc1l0Z2JWS1RVbnBROVN0dWQ?oc=5
-- 세븐♥이다해, 긴장 가득 성탄절.."쪼꼬미 산타 ♥해븐 우리집 입성"[스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1ueVNDVXViMzB1bkpxX05ETVVqWFV2LWxDMmxYcE5qa3hYY3NYcGR4V2JxUENYdFZlajYzZWlScU05ZXVHcnU5dFR2RDFQZHNVMFNaVnFRd0ZUZ1BOQko5eERNcm9fc1RBcDJKcmlhRlBfLXc?oc=5
-- 아이들 미연, 내달 첫 팬콘투어…서울 이어 도쿄·마카오 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVWV8yU2doZkgtOTB2a29TdnQwakxVTFgzdGVmdHBVX3Y1WDJXcUc4b1JzM01HcllPTkhYVF83bEpoRWNQdENZZFgtSkowMVFBZ1lqV1dkeG9DdVNUdHNJZVlhMU9zdw?oc=5
-- [포토] A2O SOUL ‘밝게 빛나는 슈퍼스타’ (mhnse.com) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Sb3NDVktuOWtUdlFkU2xBSjFCOHVYdkdKUjlxMWk2YXBVdHB1aU1UbW5ZQ2NfRnBtd3VVNzVCZTYyY05qTVhETFk1RVVYUjc0b1Z2c182LUlaekZ0dnljVm1rZw?oc=5
-- K드라마의 '시간 역주행'… 시대극에 빠졌다 (매일경제) https://news.google.com/rss/articles/CBMiRkFVX3lxTE5nX0tuZ2pNc1NEc3RrVnY3R1pTelh3UnVUSk0yeXFoMTgtOEo0dzdad2RDaFhMODZtUkJkTDlVaC1NbW1fUXc?oc=5
-- 공개 전 펀덱스 8위…낭독공연 전석 매진한 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GN0Y1MzlVbDJhaDhsa1dqdldBMDVIa1duZV9pTXNwQV96VHZISHNfX1dsR3RSOW92SEh4b0EwbU1GUnFscjh0S3l6SzdOMkpnWW0yTmRR?oc=5
-- 오메가사피엔, 군복무 중 첫 포크 미니앨범 '기타와 나' 발표 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzWDlhTWZRaVJKTXA0alFmRGpQNHpxazFDLWN0TkJ4ZlpORkVUVUMtYkt5WXVMdVFpdHRxX2VkVWlwOENOd0RBemRqQmJ4OEk3SjRhVE9ZV1VZY2FkVDhZWmFodlRVdw?oc=5
-- 김시은, 첫 타이틀롤 도전…‘효녀 구복이’ 측 “첫 촬영부터 완벽한 싱크로율” (iMBC 연예) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MOVFHSGFlbFRhMzhqbzJBcDhzaDcza2Y0dmthczloOXZsMWdtMWQ3NjhmQnBmZ2RtZzZyeC1waUxGRDVzLU5CWTBjemZuLTBuUWFSVg?oc=5
-- 래빈, D-1 'Holiday' 두번째 콘셉트 포토 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHTDNHS0RLWFBKU1Z2NVhYRTZQYW1HdWs5SmZhR2ZZZnN0dE1yLVNPUFJqTUlPOGxta1NwNmh6ZkJfTEpaNDFkbk94allHZ0pvcDZaaHo3LTJnVkU0QVdWalhmckNHZw?oc=5
-- '지옥판사' 컴백 박신혜→'100일의 거짓말' 대세 박정연, 솔트★ 성탄 메시지 (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxQLVlwRXBCYkhHT0FiaE5aZUFzX1h1SHJaQkcta2w1WlNhZkd6bTlXaExHWTZLWm55S2RCaDZKb2JvZ1lnYXJNRDJweWNPQWZER3lkbTR3VHZIU0x1eHR3c2tGeGFYQnh1clAzSWd5N2VuUUNOOEhNWGlyUWFKTWRMZVJLR1k3bmw4V2V0TG5rcEJEd2PSAacBQVVfeXFMT1VVWWN1THFWNlZVT3IwZnVmLUZUZDlDc3dieGFFcmVpamxJQXZpcktEOXVsZTR2UlVDa0l1UUVUTS1paUF5aW5wVjB5Wkg4YlU4THVMS3NGMjlhNE1lWlNBQk4zcTlKUEVRdVYzaW1HUVQyemg5dmF0ZUpyaHNpMV82SHNhRUJjN3NsanJCU0YtWTAyRkpPMC1OcW1OaXFfbWR6MzM1b1E?oc=5
-- 가비, 로브와 결혼·임신 발표 하루 만에 '긴급 생방송' (노컷뉴스) https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nSGpiQWZSV1hhd0RfbW1RRGRXOGhtdkhqMGI4MTNmckpUeTc4YlJUdWxraDdMaVZWYUd4WDBIdjg1eEVzLXBxRUJDYlJUN2k2RlE?oc=5
-- [중국배우]95后 여배우 저평점 망작 TOP10 공개,대망의 1위는 누구? (티스토리) https://news.google.com/rss/articles/CBMiR0FVX3lxTFB6ZVVQZFl0TFk3TmQwVDJNdFdkVzQyVXlndHdEbDlOdDlOREQzOWUxWXRtejNSSUVKdXA5TVM0bDNEMjZURXhj?oc=5
-- 본업 잘하는 전소민, 시청률 3배 견인 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Rdlh2UkdueXBSTmIwUUhyUGF3WExLVENmZGRIdkRIQVZfLV9nYXdUWF8zd1J5T3ZDU0MyMms0c1JsNmdGQ3M2OWt0WW8xU2JMRlAtag?oc=5
-- 타블로, 넬 김종완과 차별대우 받았다? “억지로 예능 출연…히트곡도 강요 받아” (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTE05VWMzT0Q3MktBcmpUX3B4dDF6Q2NiVmRuVzRLWDZ4bTQ4RjBxeFNJR0M5M2lGODZPMUp4ZzJmZGJpRnJpckstQUdHUkFlbDJXazFDb013cFU?oc=5

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T18:08:34.441738+09:00",
+ "updated": "2026-12-25T19:08:38.876753+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 113,
+   "count": 107,
    "angles": [
     "절약"
    ],
@@ -44,12 +44,18 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 83,
+   "count": 79,
    "angles": [
     "절약",
     "주의"
    ],
    "items": [
+    {
+     "title": "농사용 전기요금 4년 새 2배 육박…\"전력제도 새로 짜야\"",
+     "link": "https://www.m-economynews.com/news/article.html?no=74707",
+     "t": "2026-12-25T18:36:00+09:00",
+     "by": "m-economynews.com"
+    },
     {
      "title": "지역별 전기요금 제, 기존·신규 사업자 구분 충격 줄여야",
      "link": "http://www.e2news.com/news/articleView.html?idxno=337522",
@@ -73,19 +79,13 @@
      "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238261",
      "t": "2026-12-25T11:19:00+09:00",
      "by": "mbn.mk.co.kr"
-    },
-    {
-     "title": "[이주의 키워드] 전기요금 동결",
-     "link": "https://www.sisajournal.com/news/articleView.html?idxno=398589",
-     "t": "2026-12-25T10:30:00+09:00",
-     "by": "sisajournal.com"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 61,
+   "count": 58,
    "angles": [
     "주의"
    ],
@@ -123,9 +123,50 @@
    ]
   },
   {
+   "name": "동파",
+   "kind": "계절 살림",
+   "count": 11,
+   "angles": [
+    "주의",
+    "추천"
+   ],
+   "items": [
+    {
+     "title": "한파에 수도계량기 동파 주의… 수도 얼었을 때 확인할 것은",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=244105",
+     "t": "2026-12-25T18:28:00+09:00",
+     "by": "rapportian.com"
+    },
+    {
+     "title": "포항제철소, 한파 대응체계 가동…작업 전 건강 확인부터 설비 동파 예...",
+     "link": "https://www.ajunews.com/view/20261225020408275",
+     "t": "2026-12-25T05:02:00+09:00",
+     "by": "ajunews.com"
+    },
+    {
+     "title": "포항제철소, 겨울철 근로자 건강 보호·설비 동파 예방 강화",
+     "link": "https://www.kbsm.net/news/view.php?idx=547418",
+     "t": "2026-12-24T22:22:00+09:00",
+     "by": "kbsm.net"
+    },
+    {
+     "title": "㈜경농, 한파 대비 스마트팜 동파 예방 중요",
+     "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=334363",
+     "t": "2026-12-24T18:16:00+09:00",
+     "by": "aflnews.co.kr"
+    },
+    {
+     "title": "포스코 포항제철소, 한파 대비 난방 쉼터 설치·설비 동파 예방 총력 대...",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=100436",
+     "t": "2026-12-24T12:24:00+09:00",
+     "by": "eroun.net"
+    }
+   ]
+  },
+  {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 11,
+   "count": 10,
    "angles": [],
    "items": [
     {
@@ -161,52 +202,17 @@
    ]
   },
   {
-   "name": "동파",
-   "kind": "계절 살림",
-   "count": 10,
-   "angles": [
-    "주의",
-    "추천"
-   ],
-   "items": [
-    {
-     "title": "포항제철소, 한파 대응체계 가동…작업 전 건강 확인부터 설비 동파 예...",
-     "link": "https://www.ajunews.com/view/20261225020408275",
-     "t": "2026-12-25T05:02:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "포항제철소, 겨울철 근로자 건강 보호·설비 동파 예방 강화",
-     "link": "https://www.kbsm.net/news/view.php?idx=547418",
-     "t": "2026-12-24T22:22:00+09:00",
-     "by": "kbsm.net"
-    },
-    {
-     "title": "㈜경농, 한파 대비 스마트팜 동파 예방 중요",
-     "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=334363",
-     "t": "2026-12-24T18:16:00+09:00",
-     "by": "aflnews.co.kr"
-    },
-    {
-     "title": "포스코 포항제철소, 한파 대비 난방 쉼터 설치·설비 동파 예방 총력 대...",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=100436",
-     "t": "2026-12-24T12:24:00+09:00",
-     "by": "eroun.net"
-    },
-    {
-     "title": "포스코 포항제철소, 기습 한파 대비 근로자 건강권·설비 동파 예방 총...",
-     "link": "https://www.etoday.co.kr/news/view/2665071",
-     "t": "2026-12-24T11:34:00+09:00",
-     "by": "etoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "트리",
    "kind": "인테리어·가구",
-   "count": 6,
+   "count": 7,
    "angles": [],
    "items": [
+    {
+     "title": "주헌, 크리스마스 트리 앞 깜찍 겨울 감성",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309402",
+     "t": "2026-12-25T18:58:00+09:00",
+     "by": "topstarnews.net"
+    },
     {
      "title": "성탄절 지나면 애매해진다…트리, 언제 치우는 것이 좋을까?",
      "link": "https://www.khan.co.kr/article/202612251200001",
@@ -230,12 +236,6 @@
      "link": "https://www.tenasia.co.kr/article/2026122385964",
      "t": "2026-12-23T18:01:00+09:00",
      "by": "tenasia.co.kr"
-    },
-    {
-     "title": "“6평 원룸에 트리 못 놓죠” 고물가 속 달라진 성탄절 풍경",
-     "link": "https://biz.heraldcorp.com/article/10978192?ref=naver",
-     "t": "2026-12-23T11:11:00+09:00",
-     "by": "biz.heraldcorp.com"
     }
    ]
   },
@@ -754,6 +754,26 @@
    ]
   },
   {
+   "name": "크리스마스 트리",
+   "kind": "인테리어·가구",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "주헌, 크리스마스 트리 앞 깜찍 겨울 감성",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309402",
+     "t": "2026-12-25T18:58:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "크리스마스 트리 켜자마자 재채기 폭발…14일 만에 곰팡이 포자 6배 뛰었...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854765",
+     "t": "2026-12-24T08:10:00+09:00",
+     "by": "jemin.com"
+    }
+   ]
+  },
+  {
    "name": "결로",
    "kind": "청소·세탁",
    "count": 1,
@@ -792,20 +812,6 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=429395",
      "t": "2026-12-24T19:10:00+09:00",
      "by": "vegannews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "신혼집",
-   "kind": "인테리어·가구",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "이유진 신혼집 공개, 혼자 살던 집 그대로 ♥차경은 몸만 들어와 (동상...",
-     "link": "https://www.newsen.com/news_view.php?uid=202612222339421710",
-     "t": "2026-12-22T23:41:00+09:00",
-     "by": "newsen.com"
     }
    ]
   }

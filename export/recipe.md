@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-25 13:10 (한국 시간)
+갱신: 2026-12-25 14:10 (한국 시간)
 ## 지금 뜨는 요리
 - **제육볶음** (편스토랑)
 - **김치찌개** (편스토랑)
@@ -22,4 +22,3 @@
 - 배우 아니고 셰프였나…차승원, 제육-김찌-김볶 동시 완성 ' 레시피 공개... (atstar1.com) http://www.atstar1.com/news/articleView.html?idxno=6042289
 - '편스토랑' 차승원·김설현, 제육볶음 집밥 케미 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16307514
 - 정지선, 계급장 떼고 흑수저로…'흑백 요리 사3' 재도전 (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-22/202612220100128430009641
-- 네네치킨, SNS 통해 소통 늘린다...이색 레시피 공개 ·참여 이벤트도 진... (sisunnews.co.kr) http://www.sisunnews.co.kr/news/articleView.html?idxno=252081

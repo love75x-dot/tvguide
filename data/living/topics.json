@@ -1,51 +1,10 @@
 {
- "updated": "2026-12-25T13:10:47.515240+09:00",
+ "updated": "2026-12-25T14:10:57.231830+09:00",
  "topics": [
-  {
-   "name": "전기요금",
-   "kind": "생활비·절약",
-   "count": 136,
-   "angles": [
-    "절약",
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "청년농업인 지원금으로 만든 대마 재배 벙커… 전기요금 할인까지",
-     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238261",
-     "t": "2026-12-25T11:19:00+09:00",
-     "by": "mbn.mk.co.kr"
-    },
-    {
-     "title": "[이주의 키워드] 전기요금 동결",
-     "link": "https://www.sisajournal.com/news/articleView.html?idxno=398589",
-     "t": "2026-12-25T10:30:00+09:00",
-     "by": "sisajournal.com"
-    },
-    {
-     "title": "전기요금 연 130만원→0원…호주 가정집에 들어온 배터리 [호주, 에너지...",
-     "link": "https://www.segye.com/newsView/20261223520540?OutUrl=naver",
-     "t": "2026-12-25T09:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "인천 무의도, 에너지자립 마을로…태양광으로 전기요금 20% 절감 추진",
-     "link": "https://www.newswhoplus.com/news/articleView.html?idxno=78035",
-     "t": "2026-12-25T07:00:00+09:00",
-     "by": "newswhoplus.com"
-    },
-    {
-     "title": "[공감경제] 수도권에서 멀수록 전기요금 저렴...산업용 지역요금제 내년...",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127078",
-     "t": "2026-12-24T19:00:00+09:00",
-     "by": "bbsi.co.kr"
-    }
-   ]
-  },
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 128,
+   "count": 127,
    "angles": [
     "절약"
    ],
@@ -83,14 +42,61 @@
    ]
   },
   {
+   "name": "전기요금",
+   "kind": "생활비·절약",
+   "count": 123,
+   "angles": [
+    "절약",
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "산업용 전기요금 지역별 차등, 공청회 때보다 인하폭 줄었다…수도권은...",
+     "link": "https://www.dailyt.co.kr/article/view/dlt202612250008",
+     "t": "2026-12-25T13:36:00+09:00",
+     "by": "dailyt.co.kr"
+    },
+    {
+     "title": "‘209조 부채’에 짓눌린 한전… 전기요금 동결에 ‘전전긍긍’",
+     "link": "https://www.munhwa.com/article/11641245?ref=naver",
+     "t": "2026-12-25T13:22:00+09:00",
+     "by": "munhwa.com"
+    },
+    {
+     "title": "청년농업인 지원금으로 만든 대마 재배 벙커… 전기요금 할인까지",
+     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238261",
+     "t": "2026-12-25T11:19:00+09:00",
+     "by": "mbn.mk.co.kr"
+    },
+    {
+     "title": "[이주의 키워드] 전기요금 동결",
+     "link": "https://www.sisajournal.com/news/articleView.html?idxno=398589",
+     "t": "2026-12-25T10:30:00+09:00",
+     "by": "sisajournal.com"
+    },
+    {
+     "title": "전기요금 연 130만원→0원…호주 가정집에 들어온 배터리 [호주, 에너지...",
+     "link": "https://www.segye.com/newsView/20261223520540?OutUrl=naver",
+     "t": "2026-12-25T09:02:00+09:00",
+     "by": "segye.com"
+    }
+   ]
+  },
+  {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 77,
+   "count": 72,
    "angles": [
     "주의",
     "절약"
    ],
    "items": [
+    {
+     "title": "“보온커튼 언제 걷을까”…온실은 해 뜨면 열고 눈 쌓이면 난방",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=429969",
+     "t": "2026-12-25T13:30:00+09:00",
+     "by": "vegannews.co.kr"
+    },
     {
      "title": "“겨울엔 마룻바닥 틈이 왜 보일까?”… 난방 철 습도 관리",
      "link": "https://www.vegannews.co.kr/news/article.html?no=429653",
@@ -114,19 +120,13 @@
      "link": "https://www.korea.kr/news/reporterView.do?newsId=148977006&call_from=naver_news",
      "t": "2026-12-24T18:29:00+09:00",
      "by": "korea.kr"
-    },
-    {
-     "title": "포스코 포항제철소, 한파 대비 수리 현장에 난방 쉼터 설치…주요 설비...",
-     "link": "https://www.metroseoul.co.kr/article/20261224500472",
-     "t": "2026-12-24T18:04:00+09:00",
-     "by": "metroseoul.co.kr"
     }
    ]
   },
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 17,
+   "count": 15,
    "angles": [],
    "items": [
     {
@@ -360,41 +360,6 @@
    ]
   },
   {
-   "name": "고물가",
-   "kind": "생활비·절약",
-   "count": 4,
-   "angles": [
-    "추천",
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "올해 사랑받은 카드 살펴보니…고물가 속 '생활비·맞춤형 혜택' 인기",
-     "link": "https://www.dailian.co.kr/news/view/1731617/?sc=Naver",
-     "t": "2026-12-25T07:52:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "“6평 원룸에 트리 못 놓죠” 고물가 속 달라진 성탄절 풍경",
-     "link": "https://biz.heraldcorp.com/article/10978192?ref=naver",
-     "t": "2026-12-23T11:11:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "신한카드 Mr.Life, 3년 연속 인기 1위…고물가에 '생활밀착형 소비' 대세",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142897",
-     "t": "2026-12-22T15:54:00+09:00",
-     "by": "e-science.co.kr"
-    },
-    {
-     "title": "[푸드·다이닝 트렌드 ] 고물가에 식품 지출 줄이고 생활용품·퍼스널케...",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=158717",
-     "t": "2026-12-22T14:08:00+09:00",
-     "by": "ibabynews.com"
-    }
-   ]
-  },
-  {
    "name": "곰팡이",
    "kind": "청소·세탁",
    "count": 4,
@@ -423,40 +388,6 @@
      "link": "https://www.nc.press/news/articleView.html?idxno=633843",
      "t": "2026-12-23T09:17:00+09:00",
      "by": "nc.press"
-    }
-   ]
-  },
-  {
-   "name": "생활용품",
-   "kind": "주방·생활용품",
-   "count": 4,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "롯데백화점 대전점, 크리스마스 선물·겨울철 생활용품 할인전",
-     "link": "http://www.dtnews24.com/news/articleView.html?idxno=818963",
-     "t": "2026-12-24T14:34:00+09:00",
-     "by": "dtnews24.com"
-    },
-    {
-     "title": "[경영전략] 애경산업, K-뷰티 넘어 생활용품 까지…글로벌 시장 공략",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308648",
-     "t": "2026-12-24T13:18:00+09:00",
-     "by": "financialpost.co.kr"
-    },
-    {
-     "title": "[푸드·다이닝 트렌드 ] 고물가에 식품 지출 줄이고 생활용품·퍼스널케...",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=158717",
-     "t": "2026-12-22T14:08:00+09:00",
-     "by": "ibabynews.com"
-    },
-    {
-     "title": "창녕군, 곳곳서 장학금·성금·생활용품 기탁 잇따른다",
-     "link": "https://www.newsis.com/view/NISX20261222_0003919275",
-     "t": "2026-12-22T13:11:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -523,6 +454,34 @@
      "link": "https://www.joongboo.com/news/articleView.html?idxno=363745975",
      "t": "2026-12-22T17:06:00+09:00",
      "by": "joongboo.com"
+    }
+   ]
+  },
+  {
+   "name": "고물가",
+   "kind": "생활비·절약",
+   "count": 3,
+   "angles": [
+    "추천"
+   ],
+   "items": [
+    {
+     "title": "올해 사랑받은 카드 살펴보니…고물가 속 '생활비·맞춤형 혜택' 인기",
+     "link": "https://www.dailian.co.kr/news/view/1731617/?sc=Naver",
+     "t": "2026-12-25T07:52:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "“6평 원룸에 트리 못 놓죠” 고물가 속 달라진 성탄절 풍경",
+     "link": "https://biz.heraldcorp.com/article/10978192?ref=naver",
+     "t": "2026-12-23T11:11:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "신한카드 Mr.Life, 3년 연속 인기 1위…고물가에 '생활밀착형 소비' 대세",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142897",
+     "t": "2026-12-22T15:54:00+09:00",
+     "by": "e-science.co.kr"
     }
    ]
   },
@@ -633,32 +592,6 @@
    ]
   },
   {
-   "name": "조명",
-   "kind": "인테리어·가구",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "'동네 한 바퀴' 400회, 정몽주·최무선·박인로 고향 영천 조명",
-     "link": "https://www.nc.press/news/articleView.html?idxno=633987",
-     "t": "2026-12-25T09:30:00+09:00",
-     "by": "nc.press"
-    },
-    {
-     "title": "'현안 심층 조명' 제주와미래 정책이슈 발간",
-     "link": "https://www.jejusori.net/news/articleView.html?idxno=509637",
-     "t": "2026-12-24T13:52:00+09:00",
-     "by": "jejusori.net"
-    },
-    {
-     "title": "[주거 이모저모] 옛 공항고 270호 복합개발·3기 신도시 조명 기준·스마...",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106103",
-     "t": "2026-12-22T13:36:00+09:00",
-     "by": "dailypop.kr"
-    }
-   ]
-  },
-  {
    "name": "락스",
    "kind": "청소·세탁",
    "count": 2,
@@ -750,6 +683,28 @@
    ]
   },
   {
+   "name": "생활용품",
+   "kind": "주방·생활용품",
+   "count": 2,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "롯데백화점 대전점, 크리스마스 선물·겨울철 생활용품 할인전",
+     "link": "http://www.dtnews24.com/news/articleView.html?idxno=818963",
+     "t": "2026-12-24T14:34:00+09:00",
+     "by": "dtnews24.com"
+    },
+    {
+     "title": "[경영전략] 애경산업, K-뷰티 넘어 생활용품 까지…글로벌 시장 공략",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308648",
+     "t": "2026-12-24T13:18:00+09:00",
+     "by": "financialpost.co.kr"
+    }
+   ]
+  },
+  {
    "name": "이사",
    "kind": "정리·수납",
    "count": 2,
@@ -770,22 +725,22 @@
    ]
   },
   {
-   "name": "인테리어",
+   "name": "조명",
    "kind": "인테리어·가구",
    "count": 2,
    "angles": [],
    "items": [
     {
-     "title": "LX하우시스, 'LX Z:IN 플래그십'서 크리스마스·연말 인테리어 체험 행사",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364870",
-     "t": "2026-12-22T14:06:00+09:00",
-     "by": "biztribune.co.kr"
+     "title": "'동네 한 바퀴' 400회, 정몽주·최무선·박인로 고향 영천 조명",
+     "link": "https://www.nc.press/news/articleView.html?idxno=633987",
+     "t": "2026-12-25T09:30:00+09:00",
+     "by": "nc.press"
     },
     {
-     "title": "LX하우시스, 'LX Z:IN 플래그십'서 연말 체험형 인테리어 행사 개최",
-     "link": "https://www.kpinews.kr/newsView/1065587161969812",
-     "t": "2026-12-22T13:28:00+09:00",
-     "by": "kpinews.kr"
+     "title": "'현안 심층 조명' 제주와미래 정책이슈 발간",
+     "link": "https://www.jejusori.net/news/articleView.html?idxno=509637",
+     "t": "2026-12-24T13:52:00+09:00",
+     "by": "jejusori.net"
     }
    ]
   },
@@ -808,26 +763,6 @@
      "link": "https://www.wikitree.co.kr/articles/1185443",
      "t": "2026-12-22T20:36:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "침대",
-   "kind": "인테리어·가구",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "침대의 진화, 잠만 자는 가구에서 휴식의 공간으로",
-     "link": "https://www.pressman.kr/news/articleView.html?idxno=105116",
-     "t": "2026-12-23T17:06:00+09:00",
-     "by": "pressman.kr"
-    },
-    {
-     "title": "천연 라텍스 칩 반려견 침대, 커버와 충전재 나눠 세탁",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=427767",
-     "t": "2026-12-22T14:06:00+09:00",
-     "by": "vegannews.co.kr"
     }
    ]
   },
@@ -876,6 +811,34 @@
      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331006",
      "t": "2026-12-22T19:30:00+09:00",
      "by": "pointdaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "미세먼지",
+   "kind": "계절 살림",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "서울 미세먼지 집중관리도로 하루 4회 이상 청소",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=429395",
+     "t": "2026-12-24T19:10:00+09:00",
+     "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "소파",
+   "kind": "인테리어·가구",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "새 진청 청바지, 밝은 소파에 이염될까…첫 세탁 전 확인할 점",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=427875",
+     "t": "2026-12-22T17:24:00+09:00",
+     "by": "vegannews.co.kr"
     }
    ]
   }

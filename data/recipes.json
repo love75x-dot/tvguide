@@ -1,11 +1,18 @@
 {
- "updated": "2026-12-25T19:08:38.876753+09:00",
+ "updated": "2026-12-25T20:08:33.713817+09:00",
  "ended": [
   "6시 내고향",
-  "아는 형님",
-  "전지적 참견 시점"
+  "생생정보",
+  "아는 형님"
  ],
  "articles": [
+  {
+   "title": "‘편스토랑’ 차승원, 3년 끊은 라면 먹었다…김설현이 끓이니 결국 그...",
+   "link": "https://www.wikitree.co.kr/articles/1186426",
+   "t": "2026-12-25T19:16:00+09:00",
+   "show": "편스토랑",
+   "by": "wikitree.co.kr"
+  },
   {
    "title": "김설현, 3년간 라면 끊은 차승원 무너뜨렸다…그릇 싹 비우게 한 레시피 ...",
    "link": "https://www.sportschosun.com/entertainment/2026-12-25/202612250100144680010862",
@@ -49,13 +56,6 @@
    "by": "bntnews.co.kr"
   },
   {
-   "title": "편스토랑 차승원 제육볶음·김치찌개·김치볶음밥 레시피",
-   "link": "https://www.bntnews.co.kr/article/view/bnt202612230146",
-   "t": "2026-12-24T20:34:00+09:00",
-   "show": "편스토랑",
-   "by": "bntnews.co.kr"
-  },
-  {
    "title": "편스토랑 이정현, 아일릿 위해 관리식 요리",
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16308620",
    "t": "2026-12-24T15:04:00+09:00",
@@ -94,23 +94,13 @@
  "dishes": [
   {
    "name": "제육볶음",
-   "count": 3,
+   "count": 2,
    "shows": [
     "편스토랑"
    ],
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309063",
    "title": "'편스토랑' 차승원, 김설현 제육볶음 집밥 레시피 확정",
    "t": "2026-12-25T08:16:00+09:00"
-  },
-  {
-   "name": "김치찌개",
-   "count": 2,
-   "shows": [
-    "편스토랑"
-   ],
-   "link": "http://www.joynews24.com/view/9992036",
-   "title": "'편스토랑' 차승원, 김치찌개에 식용유를? 5분만에 뚝딱 김치찌개+김치...",
-   "t": "2026-12-24T21:50:00+09:00"
   },
   {
    "name": "소찌개",
@@ -121,16 +111,6 @@
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307903",
    "title": "' 6시 내고향 ' 오늘 방송 맛집, 고성 자연산 횟집·청도 소찌개·양산 금...",
    "t": "2026-12-23T17:16:00+09:00"
-  },
-  {
-   "name": "김치볶음밥",
-   "count": 1,
-   "shows": [
-    "편스토랑"
-   ],
-   "link": "https://www.bntnews.co.kr/article/view/bnt202612230146",
-   "title": "편스토랑 차승원 제육볶음·김치찌개·김치볶음밥 레시피",
-   "t": "2026-12-24T20:34:00+09:00"
   },
   {
    "name": "갈비찜",
@@ -151,6 +131,16 @@
    "link": "https://www.bntnews.co.kr/article/view/bnt202612240331",
    "title": "편스토랑 이정현 잡채·아이돌 갈비찜·홍게미역국 레시피",
    "t": "2026-12-24T20:40:00+09:00"
+  },
+  {
+   "name": "김치찌개",
+   "count": 1,
+   "shows": [
+    "편스토랑"
+   ],
+   "link": "http://www.joynews24.com/view/9992036",
+   "title": "'편스토랑' 차승원, 김치찌개에 식용유를? 5분만에 뚝딱 김치찌개+김치...",
+   "t": "2026-12-24T21:50:00+09:00"
   }
  ]
 }

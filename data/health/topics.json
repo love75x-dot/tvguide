@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T19:08:38.876753+09:00",
+ "updated": "2026-12-25T20:08:33.713817+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 50,
+   "count": 49,
    "angles": [
     "에 좋은",
     "부작용"
@@ -45,7 +45,7 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 25,
+   "count": 24,
    "angles": [
     "먹는 법",
     "에 좋은",
@@ -130,7 +130,7 @@
   {
    "name": "염증",
    "kind": "질환·증상",
-   "count": 14,
+   "count": 13,
    "angles": [
     "부작용",
     "효능"
@@ -165,46 +165,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633563",
      "t": "2026-12-24T19:04:00+09:00",
      "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 11,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "“혈관 챙기는 다이어트 메뉴” 김나영, 김밥에 ‘이 과일’ 넣는다",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401773.html",
-     "t": "2026-12-25T08:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "‘11kg 감량’ 신봉선, 제철 ‘이 음식’ 앞에서 활짝⋯다이어트 중 먹...",
-     "link": "https://kormedi.com/?p=2930953",
-     "t": "2026-12-24T18:05:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "AI 비용 6배로 불어난 맥킨지…‘토큰 다이어트 ’ 돌입",
-     "link": "https://www.hankyung.com/article/202612240310i",
-     "t": "2026-12-24T11:23:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "‘입맛’을 바꿔야 다이어트 성공한다… 그런데 어떻게 바꿔?",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401168.html",
-     "t": "2026-12-24T10:46:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "추우면 자꾸 찌는 살…겨울철 다이어트 돕는 식품 6가지",
-     "link": "https://kormedi.com/?p=2930678",
-     "t": "2026-12-24T10:06:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -331,6 +291,46 @@
    ]
   },
   {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 10,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "“혈관 챙기는 다이어트 메뉴” 김나영, 김밥에 ‘이 과일’ 넣는다",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401773.html",
+     "t": "2026-12-25T08:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "‘11kg 감량’ 신봉선, 제철 ‘이 음식’ 앞에서 활짝⋯다이어트 중 먹...",
+     "link": "https://kormedi.com/?p=2930953",
+     "t": "2026-12-24T18:05:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "AI 비용 6배로 불어난 맥킨지…‘토큰 다이어트 ’ 돌입",
+     "link": "https://www.hankyung.com/article/202612240310i",
+     "t": "2026-12-24T11:23:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "‘입맛’을 바꿔야 다이어트 성공한다… 그런데 어떻게 바꿔?",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401168.html",
+     "t": "2026-12-24T10:46:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "추우면 자꾸 찌는 살…겨울철 다이어트 돕는 식품 6가지",
+     "link": "https://kormedi.com/?p=2930678",
+     "t": "2026-12-24T10:06:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "유산균",
    "kind": "영양제",
    "count": 7,
@@ -407,6 +407,47 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71752",
      "t": "2026-12-23T20:00:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "우울증 유전적 소인 높을수록 심부전·당뇨병 위험도 높아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633764",
+     "t": "2026-12-25T19:38:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "루푸스 환자, 중성지방· 혈당 지수 높을수록 우울증·불안장애 동반 가...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633726",
+     "t": "2026-12-25T12:50:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "우울증 환자 뇌, 단백질 '양' 아닌 '결합 방식' 달랐다",
+     "link": "https://www.dongascience.com/news/view/81584",
+     "t": "2026-12-25T08:01:00+09:00",
+     "by": "dongascience.com"
+    },
+    {
+     "title": "美 FDA, 환각버섯 성분 우울증 치료제 'COMP360' 우선심사 지정",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633470",
+     "t": "2026-12-24T08:32:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "우울증, 생선 많이 먹으면 낮아져...그럼 고기는?",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551918",
+     "t": "2026-12-24T05:52:00+09:00",
+     "by": "kpanews.co.kr"
     }
    ]
   },
@@ -492,46 +533,6 @@
    ]
   },
   {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "루푸스 환자, 중성지방· 혈당 지수 높을수록 우울증·불안장애 동반 가...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633726",
-     "t": "2026-12-25T12:50:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "우울증 환자 뇌, 단백질 '양' 아닌 '결합 방식' 달랐다",
-     "link": "https://www.dongascience.com/news/view/81584",
-     "t": "2026-12-25T08:01:00+09:00",
-     "by": "dongascience.com"
-    },
-    {
-     "title": "美 FDA, 환각버섯 성분 우울증 치료제 'COMP360' 우선심사 지정",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633470",
-     "t": "2026-12-24T08:32:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "우울증, 생선 많이 먹으면 낮아져...그럼 고기는?",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551918",
-     "t": "2026-12-24T05:52:00+09:00",
-     "by": "kpanews.co.kr"
-    },
-    {
-     "title": "코오롱제약, 약물 없이 우울증 치료 '전자약' 시장 진출",
-     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82930",
-     "t": "2026-12-23T08:26:00+09:00",
-     "by": "issuenbiz.com"
-    }
-   ]
-  },
-  {
    "name": "폐암",
    "kind": "질환·증상",
    "count": 5,
@@ -598,40 +599,6 @@
      "link": "https://www.etoday.co.kr/news/view/2664608",
      "t": "2026-12-23T14:36:00+09:00",
      "by": "etoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "러닝",
-   "kind": "운동·생활",
-   "count": 4,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "러닝 열풍에 커지는 에너지젤 시장…제약·식품사 격돌",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124773",
-     "t": "2026-12-23T16:42:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "유한양행, 러닝 특화 건강 식품 시장 공략⋯ 겨울철 야간 운동족 겨냥",
-     "link": "https://kormedi.com/?p=2930069",
-     "t": "2026-12-23T14:33:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "\"러닝 대신 '이 운동 ' 할까\"…심폐 강화에 도움",
-     "link": "https://www.newsis.com/view/NISX20261222_0003919989",
-     "t": "2026-12-23T06:01:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "마라톤 풀코스 31회 완주한 정형외과 의사가 알려주는 ‘러닝 부상 예방 ...",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=427940",
-     "t": "2026-12-22T19:32:00+09:00",
-     "by": "vegannews.co.kr"
     }
    ]
   },
@@ -727,6 +694,34 @@
      "link": "http://www.kdfnews.com/news/articleView.html?idxno=192684",
      "t": "2026-12-23T10:44:00+09:00",
      "by": "kdfnews.com"
+    }
+   ]
+  },
+  {
+   "name": "러닝",
+   "kind": "운동·생활",
+   "count": 3,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "러닝 열풍에 커지는 에너지젤 시장…제약·식품사 격돌",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124773",
+     "t": "2026-12-23T16:42:00+09:00",
+     "by": "4th.kr"
+    },
+    {
+     "title": "유한양행, 러닝 특화 건강 식품 시장 공략⋯ 겨울철 야간 운동족 겨냥",
+     "link": "https://kormedi.com/?p=2930069",
+     "t": "2026-12-23T14:33:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "\"러닝 대신 '이 운동 ' 할까\"…심폐 강화에 도움",
+     "link": "https://www.newsis.com/view/NISX20261222_0003919989",
+     "t": "2026-12-23T06:01:00+09:00",
+     "by": "newsis.com"
     }
    ]
   },

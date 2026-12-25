@@ -1,7 +1,363 @@
 {
  "date": "2026-12-25",
- "updated": "2026-12-25T16:08:33.518808+09:00",
+ "updated": "2026-12-25T17:10:46.592577+09:00",
  "articles": [
+  {
+   "title": "AI가 개발 문턱 낮추자… 게임 하루 98개 '봇물'",
+   "link": "https://www.mk.co.kr/article/12242976",
+   "t": "2026-12-25T17:13:00+09:00",
+   "by": "mk.co.kr",
+   "tags": [
+    "게임"
+   ]
+  },
+  {
+   "title": "관세청마저 AI 해킹 에 뚫렸다 … 여행자 86만명 개인정보 유출 추정",
+   "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/25/2026122550078.html",
+   "t": "2026-12-25T17:12:00+09:00",
+   "by": "biz.newdaily.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "관세청 해킹 에 86만명 정보 유출 추정…세관신고 웹에 AI 활용 추정 해킹",
+   "link": "https://www.ddaily.co.kr/page/view/2026122517100466801",
+   "t": "2026-12-25T17:11:00+09:00",
+   "by": "ddaily.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "골드만삭스, 티맵모빌리티 지분 81.5% 인수 추진…6000억원 규모",
+   "link": "https://www.dailyt.co.kr/article/view/dlt202612250015",
+   "t": "2026-12-25T17:10:00+09:00",
+   "by": "dailyt.co.kr",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "호주, 'AI 해킹 대란'에 연휴 기간 정부 온라인 서비스 전격 중단",
+   "link": "https://www.ajunews.com/view/20261225170000573",
+   "t": "2026-12-25T17:02:00+09:00",
+   "by": "ajunews.com",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "관세청 세관신고 웹 해킹 …여행자 86만명 개인정보 털렸다",
+   "link": "http://www.segyebiz.com/newsView/20261225504889?OutUrl=naver",
+   "t": "2026-12-25T17:02:00+09:00",
+   "by": "segyebiz.com",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "\"우리 아이 첫 폰 뭐쓰지?\"… 통신 3사, 신학기 수요 잡기 경쟁 가열",
+   "link": "https://www.bloter.net/news/articleView.html?idxno=682267",
+   "t": "2026-12-25T17:00:00+09:00",
+   "by": "bloter.net",
+   "tags": [
+    "스마트폰",
+    "AI·앱",
+    "통신·요금"
+   ]
+  },
+  {
+   "title": "관세청도 AI 해킹 당했다… 여행자 세관신고 웹 해킹 (종합)",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3460658",
+   "t": "2026-12-25T17:00:00+09:00",
+   "by": "newscj.com",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "케이에스넷, 카드번호·유효기간 3,066건 유출···한 달 만에 발견",
+   "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029734",
+   "t": "2026-12-25T17:00:00+09:00",
+   "by": "nbntv.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 25일)",
+   "link": "https://www.hankyung.com/article/202612252248i",
+   "t": "2026-12-25T17:00:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "[12월26일자] 비즈니스포스트 아침의 주요기사",
+   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455349",
+   "t": "2026-12-25T16:58:00+09:00",
+   "by": "businesspost.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "[토큰분석] 월가가 주식을 토큰화하는 사이, 1조5000억 달러 시장이 열렸...",
+   "link": "https://www.tokenpost.kr/news/insights/460225",
+   "t": "2026-12-25T16:54:00+09:00",
+   "by": "tokenpost.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "'AI해킹 대란' 호주, 연휴기간 정부 온라인서비스 중단",
+   "link": "http://www.yonhapnewstv.co.kr/news/AKR20261225165309w4U",
+   "t": "2026-12-25T16:54:00+09:00",
+   "by": "yonhapnewstv.co.kr",
+   "tags": [
+    "통신·요금",
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "관세청 여행자 세관 신고 웹 AI 해킹 ‥86만 명 개인정보 유출",
+   "link": "https://imnews.imbc.com/news/2026/econo/article/10003185_36932.html",
+   "t": "2026-12-25T16:50:00+09:00",
+   "by": "imnews.imbc.com",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "관세청, 세관 신고 웹사이트 해킹 …여행객 약 86만 명 개인 정보 유출",
+   "link": "https://www.donga.com/news/Economy/article/all/20261225/135266522/1",
+   "t": "2026-12-25T16:50:00+09:00",
+   "by": "donga.com",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "일본 닛케이 6만355선 밀려…미국발 반도체 규제에 기술주 직격탄",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=855159",
+   "t": "2026-12-25T16:50:00+09:00",
+   "by": "jemin.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "청와대, 성탄절 사이버 안보 점검…연휴 노린 사이버공격 선제 대응",
+   "link": "https://www.sedaily.com/article/20131090?ref=naver",
+   "t": "2026-12-25T16:47:00+09:00",
+   "by": "sedaily.com",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "관세청 '여행자 세관신고 웹', ‘AI 해킹 ’ 추정 공격에 86만명 개인정보 ...",
+   "link": "https://www.tfmedia.co.kr/news/article.html?no=210109",
+   "t": "2026-12-25T16:46:00+09:00",
+   "by": "tfmedia.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "관세청 휴대품 세관신고 웹에서 해킹 사고, 86만 명 개인정보 유출",
+   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455344",
+   "t": "2026-12-25T16:42:00+09:00",
+   "by": "businesspost.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "미국의 ‘중국 반도체 죽이기’ 통했나…생산 장비 생산 차질",
+   "link": "https://www.segye.com/newsView/20261225504778?OutUrl=naver",
+   "t": "2026-12-25T16:41:00+09:00",
+   "by": "segye.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "'AI 해킹 '에 뚫린 관세청, 86만명 개인정보 유출 추정",
+   "link": "http://www.newsprime.co.kr/news/article.html?no=760804",
+   "t": "2026-12-25T16:38:00+09:00",
+   "by": "newsprime.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "금융사 경쟁력 가르는 ‘AI’…핵심 업무 자동화· 보안 고도화",
+   "link": "https://www.ekn.kr/web/view.php?key=20261225025488186",
+   "t": "2026-12-25T16:38:00+09:00",
+   "by": "ekn.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "AI 에 고민 털어놓고 위안 얻는 시대…“기계가 만든 답에서 벗어나세요...",
+   "link": "https://www.mk.co.kr/article/12242934",
+   "t": "2026-12-25T16:37:00+09:00",
+   "by": "mk.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "[자막뉴스] 세관신고 웹 해킹 …86만 명 개인정보 유출 추정",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909808&plink=ORI&cooper=NAVER",
+   "t": "2026-12-25T16:37:00+09:00",
+   "by": "sbs.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "“우리 모두 한번 생각해 봐요”…이 대통령이 25일 올린 글, 시선 확 쏠...",
+   "link": "https://www.wikitree.co.kr/articles/1186403",
+   "t": "2026-12-25T16:36:00+09:00",
+   "by": "wikitree.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "관세청도 털렸다…86만명 개인정보 유출 추정",
+   "link": "https://www.news2day.co.kr/article/20261225500072",
+   "t": "2026-12-25T16:36:00+09:00",
+   "by": "news2day.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "일본 행정 포털 시스템 해킹 피해...약 30만 명 개인정보 유출 우려",
+   "link": "https://www.ytn.co.kr/_ln/0104_202612251636332570",
+   "t": "2026-12-25T16:36:00+09:00",
+   "by": "ytn.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "관세청 “여행자 휴대품 세관신고 웹 해킹 피해…86만명 개인정보 유출 ...",
+   "link": "https://www.segye.com/newsView/20261225504229?OutUrl=naver",
+   "t": "2026-12-25T16:33:00+09:00",
+   "by": "segye.com",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "관세청도 털렸다…86만명 이름·여권번호 일부 등 개인정보 유출",
+   "link": "https://news.jtbc.co.kr/article/NB12334830?influxDiv=NAVER",
+   "t": "2026-12-25T16:32:00+09:00",
+   "by": "jtbc.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "중국, AI 에이전트와 함께하는 1인 기업 1,600만 개",
+   "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726802",
+   "t": "2026-12-25T16:26:00+09:00",
+   "by": "newstown.co.kr",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "여행자 세관신고 웹 해킹 …86만명 이름·여권번호 유출 추정",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=792554",
+   "t": "2026-12-25T16:24:00+09:00",
+   "by": "slist.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "'2027년, 이렇게 투자하면 실패한다'…월가의 경고 [빈난새의 빈틈없이...",
+   "link": "https://www.hankyung.com/article/202612252228i",
+   "t": "2026-12-25T16:23:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "AI·앱",
+    "통신·요금",
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "AI 해킹 에 뚫린 관세청, 여행자 86만명 정보 유출 '정황'",
+   "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248985",
+   "t": "2026-12-25T16:18:00+09:00",
+   "by": "safetimes.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "관세청 여행자 세관신고 웹 해킹 … 개인정보 86만명분 유출 추정",
+   "link": "https://www.ziksir.com/news/articleView.html?idxno=158512",
+   "t": "2026-12-25T16:18:00+09:00",
+   "by": "ziksir.com",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "트럼프, 中 반도체 규제법 서명한다…中 “강력한 대응 조치 나설 것”",
+   "link": "https://www.sedaily.com/article/20131086?ref=naver",
+   "t": "2026-12-25T16:18:00+09:00",
+   "by": "sedaily.com",
+   "tags": [
+    "IT 업계"
+   ]
+  },
+  {
+   "title": "관세청·한전·한국은행까지…공공부문 개인정보 유출 확산",
+   "link": "https://www.datanet.co.kr/news/articleView.html?idxno=301652",
+   "t": "2026-12-25T16:16:00+09:00",
+   "by": "datanet.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "내 여권 정보 도 털렸나…관세청, 여행객 86만명 정보 노출",
+   "link": "https://magazine.hankyung.com/business/article/202612252250b",
+   "t": "2026-12-25T16:16:00+09:00",
+   "by": "magazine.hankyung.com",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "세관신고 웹 해킹 에 86만명 정보 유출 …연말 해외여행객 비상",
+   "link": "https://www.gpkorea.com/news/articleView.html?idxno=149988",
+   "t": "2026-12-25T16:14:00+09:00",
+   "by": "gpkorea.com",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
+   "title": "관세청, 세관신고 웹 뚫렸다…86만명 이름, 여권번호 일부 등 유출",
+   "link": "https://www.joongang.co.kr/article/25490833",
+   "t": "2026-12-25T16:11:00+09:00",
+   "by": "joongang.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
   {
    "title": "여행자·승무원 86만명 개인정보 유출 …관세청 세관신고 웹 해킹",
    "link": "http://www.joseilbo.com/news/news_read.php?uid=582613&class=8&grp=",
@@ -57,6 +413,15 @@
    ]
   },
   {
+   "title": "트럼프 ‘연회장 공사’에 80년 기밀 ‘백악관 방공호’ 훤히 드러났다",
+   "link": "https://www.hani.co.kr/arti/international/america/1293703.html",
+   "t": "2026-12-25T15:54:00+09:00",
+   "by": "hani.co.kr",
+   "tags": [
+    "보안·개인정보"
+   ]
+  },
+  {
    "title": "여행자 휴대품 세관신고 앱 해킹 ...86만명 정보 유출",
    "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308794",
    "t": "2026-12-25T15:52:00+09:00",
@@ -89,8 +454,8 @@
    "t": "2026-12-25T15:48:00+09:00",
    "by": "boannews.com",
    "tags": [
-    "통신·요금",
-    "보안·개인정보"
+    "보안·개인정보",
+    "통신·요금"
    ]
   },
   {
@@ -189,8 +554,8 @@
    "t": "2026-12-25T15:36:00+09:00",
    "by": "hansbiz.co.kr",
    "tags": [
-    "통신·요금",
-    "보안·개인정보"
+    "보안·개인정보",
+    "통신·요금"
    ]
   },
   {
@@ -799,6 +1164,15 @@
    ]
   },
   {
+   "title": "달라진 이스라엘? 열흘도 안돼 드러난 본색…팔레스타인에선 달라진 게...",
+   "link": "https://weekly.khan.co.kr/article/202612251411001",
+   "t": "2026-12-25T14:12:00+09:00",
+   "by": "weekly.khan.co.kr",
+   "tags": [
+    "통신·요금"
+   ]
+  },
+  {
    "title": "CES 2027 개막 초읽기...삼성·LG, 휴머노이드·AI 기술 각축전",
    "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322632",
    "t": "2026-12-25T14:08:00+09:00",
@@ -1030,6 +1404,15 @@
    "link": "https://bizhankook.com/articles/starknet-top-weekly-crypto-gains.html",
    "t": "2026-12-25T12:50:00+09:00",
    "by": "bizhankook.com",
+   "tags": [
+    "AI·앱"
+   ]
+  },
+  {
+   "title": "실직 후 저축 300만 엔으로 만든 게임, '다이스 아크' 출시 한 달 만에 ...",
+   "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229577",
+   "t": "2026-12-25T12:42:00+09:00",
+   "by": "gamechosun.co.kr",
    "tags": [
     "AI·앱"
    ]
@@ -3269,394 +3652,6 @@
    "by": "ajunews.com",
    "tags": [
     "AI·앱"
-   ]
-  },
-  {
-   "title": "11월 개인정보 유출 신고만 지난해 전체 건수 웃돌아…다크웹 유통에 ‘...",
-   "link": "https://www.hani.co.kr/arti/economy/it/1293627.html",
-   "t": "2026-12-25T05:02:00+09:00",
-   "by": "hani.co.kr",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "AI는 24시간 공격, 기업은 자산 파악도 ‘깜깜이’…일상화된 개인정보 ...",
-   "link": "https://www.hani.co.kr/arti/economy/it/1293632.html",
-   "t": "2026-12-25T05:02:00+09:00",
-   "by": "hani.co.kr",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "미중 무역 휴전… 6개월 임시 연장[뉴스 프리즘]",
-   "link": "https://www.seoul.co.kr/news/international/2026/12/25/20261225001008?wlog_tag3=naver",
-   "t": "2026-12-25T05:02:00+09:00",
-   "by": "seoul.co.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "해킹 코드 6천원에 13분이면 됐다…AI가 연 치명적 ‘보안 악몽’",
-   "link": "https://www.hani.co.kr/arti/economy/it/1293632.html",
-   "t": "2026-12-25T05:02:00+09:00",
-   "by": "hani.co.kr",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "유출 정보 팔리고, 피싱에 악용…‘다크웹’ 2차 피해 비상",
-   "link": "https://www.hani.co.kr/arti/economy/it/1293627.html",
-   "t": "2026-12-25T05:02:00+09:00",
-   "by": "hani.co.kr",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "해킹 코드 6천원에 13분이면 됐다…AI가 연 ‘ 보안 악몽’",
-   "link": "https://www.hani.co.kr/arti/economy/it/1293632.html",
-   "t": "2026-12-25T05:02:00+09:00",
-   "by": "hani.co.kr",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "'모두의 AI' 경쟁사들에 밀리나…SKT·KT·카카오 개선 '승부수'",
-   "link": "https://www.nocutnews.co.kr/news/6627088?utm_source=naver&utm_medium=article&utm_campaign=20261225050024",
-   "t": "2026-12-25T05:01:00+09:00",
-   "by": "nocutnews.co.kr",
-   "tags": [
-    "AI·앱",
-    "IT 업계",
-    "스마트폰"
-   ]
-  },
-  {
-   "title": "[2026 통신사 성적표/③]AIDC 성장세지만 매출은 '제자리'…'해킹 수사'...",
-   "link": "https://www.businessplus.kr/news/articleView.html?idxno=122091",
-   "t": "2026-12-25T05:00:00+09:00",
-   "by": "businessplus.kr",
-   "tags": [
-    "AI·앱",
-    "보안·개인정보",
-    "통신·요금"
-   ]
-  },
-  {
-   "title": "[아듀2026] 대형사는 해외 M&A, 중소사는 줄파산… 엇갈린 K게임 한 해",
-   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003193",
-   "t": "2026-12-25T05:00:00+09:00",
-   "by": "it.chosun.com",
-   "tags": [
-    "AI·앱",
-    "게임"
-   ]
-  },
-  {
-   "title": "[2026결산-⑤플랫폼] 네카오, ' AI 인프라·모빌리티' 글로벌 진출 본격화",
-   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097798",
-   "t": "2026-12-25T05:00:00+09:00",
-   "by": "shinailbo.co.kr",
-   "tags": [
-    "AI·앱",
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "[2026 통신 사 성적표/③끝]AIDC 성장세지만 매출은 '제자리'…'고객 신뢰...",
-   "link": "https://www.businessplus.kr/news/articleView.html?idxno=122091",
-   "t": "2026-12-25T05:00:00+09:00",
-   "by": "businessplus.kr",
-   "tags": [
-    "통신·요금"
-   ]
-  },
-  {
-   "title": "은행연합회도 털렸다…대출모집인 5.9만명 개인정보 유출",
-   "link": "https://www.pressian.com/pages/articles/2026122413202275970?utm_source=naver&utm_medium=search",
-   "t": "2026-12-25T04:59:00+09:00",
-   "by": "pressian.com",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "출시 독려하더니 이젠 상폐 거론… 단일종목 ETF 7개월 만에 퇴출 위기",
-   "link": "https://www.hankookilbo.com/news/article/A2026122315590003506?did=NA",
-   "t": "2026-12-25T04:31:00+09:00",
-   "by": "hankookilbo.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "이식용 간·심장 돈 주고 사는 시대 올까… 미국선 '이종 장기 공장' 도",
-   "link": "https://www.hankookilbo.com/news/article/A2026122410380001066?did=NA",
-   "t": "2026-12-25T04:30:00+09:00",
-   "by": "hankookilbo.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "[2026 가상자산 10대 뉴스] 양자 공포·8조 해킹 부터 법제화 진통까지…...",
-   "link": "https://www.news2day.co.kr/article/20261223500375",
-   "t": "2026-12-25T04:24:00+09:00",
-   "by": "news2day.co.kr",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "［CES 2027 인사이드②］LG, 초경량 그램부터 로봇 눈·손까지…AI 사업...",
-   "link": "https://www.g-enews.com/view.php?ud=2026122422152565102bd56fbc3c_1",
-   "t": "2026-12-25T04:10:00+09:00",
-   "by": "g-enews.com",
-   "tags": [
-    "가전",
-    "노트북·태블릿"
-   ]
-  },
-  {
-   "title": "[2026 현대차그룹 결산]⑤ 모비스는 팔고 로템은 산다…계열사 사업 재...",
-   "link": "https://www.asiatime.co.kr/article/20261224500398",
-   "t": "2026-12-25T04:02:00+09:00",
-   "by": "asiatime.co.kr",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "\"AI 해킹, 선제 차단한다…증권업계, 해외 IP 봉쇄·2단계 인증 도입 등...",
-   "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331299",
-   "t": "2026-12-25T04:00:00+09:00",
-   "by": "pointdaily.co.kr",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "美 前차관보·통상 컨설턴트, 주병기 실명 비판 기고…\"美기업 표적\"",
-   "link": "https://www.news1.kr/world/usa-canada/6398620",
-   "t": "2026-12-25T04:00:00+09:00",
-   "by": "news1.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "기관 자금 유입에도 비트코인 약세장…2026년 암호화폐 시장의 일곱 장...",
-   "link": "https://www.tokenpost.kr/news/cryptocurrency/460181",
-   "t": "2026-12-25T03:52:00+09:00",
-   "by": "tokenpost.kr",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "트럼프 \"대중 반도체 수출통제법 곧 서명…거부권 행사 안 할 것\"",
-   "link": "https://news.mtn.co.kr/article/2026122503434721538",
-   "t": "2026-12-25T03:44:00+09:00",
-   "by": "mtn.co.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "［CES 2027 인사이드①］현대차그룹 물류 로봇 글로벌 현장 운영…CES서...",
-   "link": "https://www.g-enews.com/view.php?ud=2026122419375939722bd56fbc3c_1",
-   "t": "2026-12-25T03:40:00+09:00",
-   "by": "g-enews.com",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "SK하이닉스, 660억 원 건물에 엔비디아·AMD 칩 돌려보는 AI 시험 데이터...",
-   "link": "https://www.wikitree.co.kr/articles/1186287",
-   "t": "2026-12-25T03:40:00+09:00",
-   "by": "wikitree.co.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "트럼프, 대중 칩 수출통제법 서명키로…中 \"단호한 대응\" 경고",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=01298886645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "t": "2026-12-25T03:24:00+09:00",
-   "by": "edaily.co.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "트럼프 \"칩 통제법 서명할 것\"…美의원 \"中 보복땐 동맹 관세 깎아주자...",
-   "link": "https://www.news1.kr/world/usa-canada/6398618",
-   "t": "2026-12-25T03:24:00+09:00",
-   "by": "news1.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "트럼프, 대중 반도체 수출통제법 서명키로…\"거부권 행사 안해\"(상보)",
-   "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451302",
-   "t": "2026-12-25T03:20:00+09:00",
-   "by": "einfomax.co.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "[단독 후속] 랜섬웨어 조직 건라 해킹 주장 커리어넷, 개인정보 유출 공...",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210494",
-   "t": "2026-12-25T03:06:00+09:00",
-   "by": "dailysecu.com",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "[2026 현대차그룹 결산]④ 제네시스, 하이브리드부터 GV90 네오룬·WEC까...",
-   "link": "https://www.asiatime.co.kr/article/20261224500389",
-   "t": "2026-12-25T03:02:00+09:00",
-   "by": "asiatime.co.kr",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "올림픽 종합 1위 못해도 양궁은 10연패… AI도 그렇게 하자",
-   "link": "https://www.chosun.com/economy/tech_it/2026/12/25/BQMSWARQ4FHDDPBFURHXBE2O2Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-   "t": "2026-12-25T03:01:00+09:00",
-   "by": "chosun.com",
-   "tags": [
-    "AI·앱",
-    "스마트폰"
-   ]
-  },
-  {
-   "title": "트럼프 \" 반도체 수출통제법안에 곧 서명할 것\"",
-   "link": "https://www.newspim.com/news/view/20261225000007",
-   "t": "2026-12-25T02:58:00+09:00",
-   "by": "newspim.com",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "비트코인 4만9800달러 회복 주목…미·중 무역 휴전은 6개월 연장",
-   "link": "https://www.tokenpost.kr/news/cryptocurrency/460180",
-   "t": "2026-12-25T02:56:00+09:00",
-   "by": "tokenpost.kr",
-   "tags": [
-    "IT 업계"
-   ]
-  },
-  {
-   "title": "극동대, 개인정보 추가 유출 정황…주민등록번호 포함 입시·생활관 자...",
-   "link": "https://www.dailysecu.com/news/articleView.html?idxno=210491",
-   "t": "2026-12-25T02:46:00+09:00",
-   "by": "dailysecu.com",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "테라(LUNA), 해킹 노출 '2,659개 지갑' 출금 6개월 잠근다…웹3오스 복구...",
-   "link": "https://www.jemin.com/news/articleView.html?idxno=855010",
-   "t": "2026-12-25T02:26:00+09:00",
-   "by": "jemin.com",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "갤럭시 S27 가격 유출, 기본·플러스는 S26보다 100달러 낮고 울트라는 ...",
-   "link": "https://www.wikitree.co.kr/articles/1186283",
-   "t": "2026-12-25T02:08:00+09:00",
-   "by": "wikitree.co.kr",
-   "tags": [
-    "스마트폰"
-   ]
-  },
-  {
-   "title": "[2026 현대차그룹 결산]③ 기아, 현대차 주춤할 때 질주…판매·매출 성...",
-   "link": "https://www.asiatime.co.kr/article/20261224500379",
-   "t": "2026-12-25T02:02:00+09:00",
-   "by": "asiatime.co.kr",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "서울대병원 해킹 환자 개인정보 유출",
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309011",
-   "t": "2026-12-25T01:44:00+09:00",
-   "by": "topstarnews.net",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "커지는 ‘ AI 디바이드’… 20대 이용률, 60대 11배",
-   "link": "https://www.donga.com/news/Economy/article/all/20261225/135265124/2",
-   "t": "2026-12-25T01:43:00+09:00",
-   "by": "donga.com",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "“상담 안합니다”… 같은 질문 수십분 ‘ AI 비서’ 차단 나선 관공서",
-   "link": "https://www.donga.com/news/Society/article/all/20261224/135265151/2",
-   "t": "2026-12-25T01:41:00+09:00",
-   "by": "donga.com",
-   "tags": [
-    "AI·앱"
-   ]
-  },
-  {
-   "title": "은행연합회 시스템도 털려… 대출모집인 개인정보 유출",
-   "link": "https://www.donga.com/news/Economy/article/all/20261224/135264945/2",
-   "t": "2026-12-25T01:41:00+09:00",
-   "by": "donga.com",
-   "tags": [
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "챗GPT·코덱스, 글만으로 효과음·환경음 겹쳐 쌓는다…노래·목소리 복...",
-   "link": "https://www.wikitree.co.kr/articles/1186282",
-   "t": "2026-12-25T01:40:00+09:00",
-   "by": "wikitree.co.kr",
-   "tags": [
-    "AI·앱",
-    "통신·요금"
-   ]
-  },
-  {
-   "title": "[뉴스이슈&비즈] SK하이닉스, 반도체만으론…AI·반도체펀드에 13.4조 베...",
-   "link": "http://www.issuenbiz.com/news/articleView.html?idxno=83014",
-   "t": "2026-12-25T01:30:00+09:00",
-   "by": "issuenbiz.com",
-   "tags": [
-    "IT 업계",
-    "보안·개인정보"
-   ]
-  },
-  {
-   "title": "홈플러스 외부 해킹 에 임직원 개인정보 유출 …약 8천800명 피해",
-   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3792820",
-   "t": "2026-12-25T01:10:00+09:00",
-   "by": "gukjenews.com",
-   "tags": [
-    "보안·개인정보"
    ]
   }
  ]

@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-25T16:08:33.518808+09:00",
+ "updated": "2026-12-25T17:10:46.592577+09:00",
  "car": [
   {
    "name": "전기차",
-   "count": 45,
+   "count": 46,
    "items": [
+    {
+     "title": "내년 유가, 전쟁 전 ‘70~80달러’로 돌아갈까…중국 전기차 ·비축유가...",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293707.html",
+     "t": "2026-12-25T16:32:00+09:00",
+     "by": "hani.co.kr"
+    },
     {
      "title": "유럽 전기차 판매 사상 첫 300만대 돌파…美도 반등 전망",
      "link": "https://economist.co.kr/article/view/ecn202612250008",
@@ -28,12 +34,6 @@
      "link": "https://www.hankookilbo.com/news/article/A2026122513060003461?did=NA",
      "t": "2026-12-25T13:15:00+09:00",
      "by": "hankookilbo.com"
-    },
-    {
-     "title": "유럽 전기차 판매 300만대 첫 돌파…가솔린차보다 70만대 더 많아",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026122513102132989",
-     "t": "2026-12-25T13:13:00+09:00",
-     "by": "busan.com"
     }
    ]
   },
@@ -75,7 +75,7 @@
   },
   {
    "name": "현대차",
-   "count": 35,
+   "count": 34,
    "items": [
     {
      "title": "제주도, 현대차 등 5개사와 자율주행 실증·안전 관리 체계 구축",
@@ -111,8 +111,14 @@
   },
   {
    "name": "반도체",
-   "count": 30,
+   "count": 31,
    "items": [
+    {
+     "title": "SK하이닉스, AI·반도체 펀드에 13조4천억 출자…내년 분기별 납입",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890557",
+     "t": "2026-12-25T16:38:00+09:00",
+     "by": "gokorea.kr"
+    },
     {
      "title": "트럼프 '대중국 반도체 통제법' 통과에 \"서명할 것\" : 미-중 무역전쟁 휴...",
      "link": "https://www.huffingtonpost.kr/article/263265",
@@ -136,54 +142,12 @@
      "link": "http://www.4th.kr/news/articleView.html?idxno=2124941",
      "t": "2026-12-25T09:44:00+09:00",
      "by": "4th.kr"
-    },
-    {
-     "title": "[2026 세계시장 성적표]반도체는 강해지고 배터리는 밀렸다…2027년 세계...",
-     "link": "https://www.mediapen.com/news/view/1146943",
-     "t": "2026-12-25T09:32:00+09:00",
-     "by": "mediapen.com"
-    }
-   ]
-  },
-  {
-   "name": "SK하이닉스",
-   "count": 20,
-   "items": [
-    {
-     "title": "SK하이닉스, AI펀드에 100억달러",
-     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670735",
-     "t": "2026-12-25T13:56:00+09:00",
-     "by": "kfenews.co.kr"
-    },
-    {
-     "title": "반도체로 번 돈 다시 AI에 베팅 … 외신도 SK하이닉스 '13조원 투자' 주...",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/25/2026122550037.html",
-     "t": "2026-12-25T13:50:00+09:00",
-     "by": "biz.newdaily.co.kr"
-    },
-    {
-     "title": "SK하이닉스, AI에 13조 원 투자…‘제2의 엔비디아’ 될까",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748110&ref=A",
-     "t": "2026-12-25T06:52:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "SK하이닉스, AI·반도체펀드에 13.4조 푼다",
-     "link": "https://www.segye.com/newsView/20261224512245?OutUrl=naver",
-     "t": "2026-12-25T06:04:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "AI·반도체 펀드 13조 4000억원… SK하이닉스, 생태계 구축 나서",
-     "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/25/20261225030002?wlog_tag3=naver",
-     "t": "2026-12-25T05:05:00+09:00",
-     "by": "seoul.co.kr"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 20,
+   "count": 19,
    "items": [
     {
      "title": "약사 퇴근하면 로봇이 약장 점검…약국에 들어온 피지컬 AI [더긱스]",
@@ -216,12 +180,48 @@
      "by": "newsway.co.kr"
     }
    ]
+  },
+  {
+   "name": "투자",
+   "count": 17,
+   "items": [
+    {
+     "title": "투자 한파, 내수 부진에 올해 스타트업 258곳 폐업... 4년 새 2배 폭증",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/25/OLFS2ZBXEZGWNCRX6YWUG774PY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-25T15:10:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "AI 인프라 투자 늘리는 현대차…새 먹거리 잡을까",
+     "link": "https://news.bizwatch.co.kr/article/industry/2026/12/22/0032",
+     "t": "2026-12-25T15:00:00+09:00",
+     "by": "bizwatch.co.kr"
+    },
+    {
+     "title": "반도체로 번 돈 다시 AI에 베팅 … 외신도 SK하이닉스 '13조원 투자' 주...",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/25/2026122550037.html",
+     "t": "2026-12-25T13:50:00+09:00",
+     "by": "biz.newdaily.co.kr"
+    },
+    {
+     "title": "일본, 5년간 민관 160조 엔 '초대형 성장 투자' 시동…정부만 38조 엔",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855057",
+     "t": "2026-12-25T08:08:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "[2026 키워드-데이터센터] AI 연산 수요에 車는 투자, 조선·철강은 수주",
+     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315922",
+     "t": "2026-12-25T08:00:00+09:00",
+     "by": "fetv.co.kr"
+    }
+   ]
   }
  ],
  "moto": [
   {
    "name": "오토바",
-   "count": 24,
+   "count": 22,
    "items": [
     {
      "title": "성탄 전야 음주차량에 오토바이 운전자 참변…음주운전 줄어도 ‘만취’...",

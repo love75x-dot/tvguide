@@ -1,23 +1,30 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-25 16:08 (한국 시간)
+갱신: 2026-12-25 17:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 52건) · 많이 다룬 방향: 에 좋은, 부작용
+- **독감** (질환·증상, 기사 50건) · 많이 다룬 방향: 에 좋은, 부작용
 - **혈당** (질환·증상, 기사 28건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
-- **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 먹는 법, 에 좋은
+- **혈압** (질환·증상, 기사 18건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **염증** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 효능
-- **감기** (질환·증상, 기사 12건) · 많이 다룬 방향: 에 좋은, 효능
 - **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법, 부작용
+- **감기** (질환·증상, 기사 11건) · 많이 다룬 방향: 에 좋은, 효능
 - **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
 - **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 먹는 법
-- **폐암** (질환·증상, 기사 10건)
-- **유산균** (영양제, 기사 8건)
+- **폐암** (질환·증상, 기사 9건)
+- **유산균** (영양제, 기사 7건)
 - **대장암** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **걷기** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능, 부작용
 - **고혈압** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 - **비염** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **수면** (운동·생활, 기사 5건)
-- **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 먹는 법
 
 ## 최근 24시간 건강 소식
+- "안 먹던 채소 먹으니 가스"…장 건강 망치는 최악 습관 [건강!톡] (hankyung.com) https://www.hankyung.com/article/2026122522607
+- “영하 16도까지 떨어진다는데”…한파에 혈압 부담 키우는 행동 3가지 (kormedi.com) https://kormedi.com/?p=2931091
+- '쇼닥터'가 던진 질문…질병 위험과 공포마케팅의 경계 (fins.co.kr) http://www.fins.co.kr/news/articleView.html?idxno=111123
+- 약 먹어도 겨울엔 튄다…찬바람 불면 쑥 오르는 혈압 주의보 (kyeonggi.com) https://www.kyeonggi.com/article/20261221580099
+- 술 마신 당뇨인, 다음 날 아침 꼭 해야 할 일 있다… 뭐지? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402619.html
+- 12월 한랭 질환 자 절반, 일주일 새 쏟아졌다… 연말 '최강 한파' 비상 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122515350004666?did=NA
+- "밥 먹고 10분 투자했는" 걷기의 의외의 효과 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=582614&class=27&grp=
 - “조금만 먹어도 속이 더부룩”… 위장병으로 고생할 때 좋은 음식 3가... (kormedi.com) https://kormedi.com/?p=2928378
 - 쉬지 않고 운동 몰아치는 ‘과훈련증후군’, 근육량 적을 위험 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401753.html
 - “환자 비위 맞추는 AI, 큰 사고 친다”…하버드대가 밝힌 위험한 ‘아... (mk.co.kr) https://www.mk.co.kr/article/12242889
@@ -41,10 +48,3 @@
 - 채소 많이 먹으면 혈압 낮아지는 이유 찾았다 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261225120836
 - [청년발언대] 외로움 속에 놓인 청년들, 정신건강의 위기가 자살로 이어... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231636
 - 던, 현관문 활짝 열고 '상탈' 운동…알고보니 겨울 감기 예방 관리법 [나... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122513222078978
-- 경기 광주시, 2030년까지 건강 격차 해소 추진…제9기 보건의료계획 심... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2035365
-- 자살 위험 환자에 총기 추천…‘AI 의사’의 위험한 아첨 (chosun.com) https://www.chosun.com/economy/science/2026/12/25/WNCKJXOFMBDPVB6W536WEPFDGQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- ‘나혼산’ 던, 상의 탈의한 채 맨몸 운동…겨울 감기 예방 비법 (enews.imbc.com) http://enews.imbc.com/News/RetrieveNewsInfo/529301
-- 나혼자산다 던, 면역력 관리법 공개 ＃나혼산 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612250148
-- [특별 기고] 금개구리는 왜 운동 회에 나갔을까? (goodmorningcc.com) https://www.goodmorningcc.com/news/articleView.html?idxno=458352
-- 뱃살만 신경 썼는데…나이 들면서 '이것' 줄면 치매 위험 42% ↑ [매일비... (imaeil.com) https://www.imaeil.com/page/view/2026122214191806989
-- 비 맞으면서 삽질하더니…던, 상의 탈의하고 맨몸 운동까지('나혼산') (tenasia.co.kr) https://www.tenasia.co.kr/article/2026122520774

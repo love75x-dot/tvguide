@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:08:33.518808+09:00",
+ "updated": "2026-12-25T17:10:46.592577+09:00",
  "hot": [
   {
    "name": "렉스턴",
@@ -26,8 +26,8 @@
   },
   {
    "name": "싼타페",
-   "count": 14,
-   "prev": 8,
+   "count": 13,
+   "prev": 9,
    "rise": -47,
    "moto": false,
    "why": [
@@ -45,14 +45,6 @@
    "why": []
   },
   {
-   "name": "쏘렌토",
-   "count": 3,
-   "prev": 5,
-   "rise": -8,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "모델 Y",
    "count": 3,
    "prev": 6,
@@ -65,6 +57,14 @@
    "count": 3,
    "prev": 0,
    "rise": -2,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "쏘렌토",
+   "count": 2,
+   "prev": 6,
+   "rise": -8,
    "moto": false,
    "why": []
   },

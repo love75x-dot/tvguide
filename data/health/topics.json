@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T16:08:33.518808+09:00",
+ "updated": "2026-12-25T17:10:46.592577+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 52,
+   "count": 50,
    "angles": [
     "에 좋은",
     "부작용"
@@ -87,12 +87,25 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 16,
+   "count": 18,
    "angles": [
+    "부작용",
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "“영하 16도까지 떨어진다는데”…한파에 혈압 부담 키우는 행동 3가지",
+     "link": "https://kormedi.com/?p=2931091",
+     "t": "2026-12-25T17:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "약 먹어도 겨울엔 튄다…찬바람 불면 쑥 오르는 혈압 주의보",
+     "link": "https://www.kyeonggi.com/article/20261221580099",
+     "t": "2026-12-25T17:02:00+09:00",
+     "by": "kyeonggi.com"
+    },
     {
      "title": "새해 한 달만 술 끊어도 건강 달라진다…혈압·체중 감소에 수면 개선까...",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633748",
@@ -110,18 +123,6 @@
      "link": "https://www.sportschosun.com/life/2026-12-25/202612250100145130010889",
      "t": "2026-12-25T11:20:00+09:00",
      "by": "sportschosun.com"
-    },
-    {
-     "title": "건강검진 수검자 76.2% ‘경계’ 소견…혈압 관리 가 가장 많아",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03827766645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-24T14:10:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "아스트라제네카 고 혈압 치료제 '박스펜디' 국내 허가…알도스테론 생성...",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=244054",
-     "t": "2026-12-24T10:44:00+09:00",
-     "by": "rapportian.com"
     }
    ]
   },
@@ -167,47 +168,6 @@
    ]
   },
   {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 12,
-   "angles": [
-    "에 좋은",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "던, 현관문 활짝 열고 '상탈' 운동…알고보니 겨울 감기 예방 관리법 [나...",
-     "link": "https://www.mydaily.co.kr/page/view/2026122513222078978",
-     "t": "2026-12-25T13:54:00+09:00",
-     "by": "mydaily.co.kr"
-    },
-    {
-     "title": "‘나혼산’ 던, 상의 탈의한 채 맨몸 운동…겨울 감기 예방 비법",
-     "link": "http://enews.imbc.com/News/RetrieveNewsInfo/529301",
-     "t": "2026-12-25T13:26:00+09:00",
-     "by": "enews.imbc.com"
-    },
-    {
-     "title": "'나혼산' 던, 겨울 감기 막는 맨몸 운동 루틴",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309263",
-     "t": "2026-12-25T13:06:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "감기 는 나았는데 기침만 남았다면…아이 상태와 기침 경과 살펴야",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01374326645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-25T08:05:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "어른은 감기 , 아기는 폐렴? 두 돌 전 거의 모든 아이가 걸리는 RSV, 아기...",
-     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045669",
-     "t": "2026-12-24T22:38:00+09:00",
-     "by": "docdocdoc.co.kr"
-    }
-   ]
-  },
-  {
    "name": "단백질",
    "kind": "영양제",
    "count": 12,
@@ -245,6 +205,47 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401360.html",
      "t": "2026-12-24T18:01:00+09:00",
      "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 11,
+   "angles": [
+    "에 좋은",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "던, 현관문 활짝 열고 '상탈' 운동…알고보니 겨울 감기 예방 관리법 [나...",
+     "link": "https://www.mydaily.co.kr/page/view/2026122513222078978",
+     "t": "2026-12-25T13:54:00+09:00",
+     "by": "mydaily.co.kr"
+    },
+    {
+     "title": "‘나혼산’ 던, 상의 탈의한 채 맨몸 운동…겨울 감기 예방 비법",
+     "link": "http://enews.imbc.com/News/RetrieveNewsInfo/529301",
+     "t": "2026-12-25T13:26:00+09:00",
+     "by": "enews.imbc.com"
+    },
+    {
+     "title": "'나혼산' 던, 겨울 감기 막는 맨몸 운동 루틴",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309263",
+     "t": "2026-12-25T13:06:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "감기 는 나았는데 기침만 남았다면…아이 상태와 기침 경과 살펴야",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01374326645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-25T08:05:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "어른은 감기 , 아기는 폐렴? 두 돌 전 거의 모든 아이가 걸리는 RSV, 아기...",
+     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045669",
+     "t": "2026-12-24T22:38:00+09:00",
+     "by": "docdocdoc.co.kr"
     }
    ]
   },
@@ -332,7 +333,7 @@
   {
    "name": "폐암",
    "kind": "질환·증상",
-   "count": 10,
+   "count": 9,
    "angles": [],
    "items": [
     {
@@ -370,7 +371,7 @@
   {
    "name": "유산균",
    "kind": "영양제",
-   "count": 8,
+   "count": 7,
    "angles": [],
    "items": [
     {
@@ -444,6 +445,47 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71752",
      "t": "2026-12-23T20:00:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 5,
+   "angles": [
+    "효능",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "\"밥 먹고 10분 투자했는\" 걷기의 의외의 효과",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582614&class=27&grp=",
+     "t": "2026-12-25T16:57:00+09:00",
+     "by": "joseilbo.com"
+    },
+    {
+     "title": "이인옥 제주도 건강정책팀장 \"걷기 실천율 11%p 상승…생활 속 건강습관...",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127031",
+     "t": "2026-12-24T15:28:00+09:00",
+     "by": "bbsi.co.kr"
+    },
+    {
+     "title": "성동구, 건강 동행 지킴이 하반기 역량교육…걷기·세라밴드 체조 실습",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791874",
+     "t": "2026-12-24T10:52:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "평택시, '1530 걷기·근력운동 챌린지' 1기 참가자 모집",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468430",
+     "t": "2026-12-23T14:30:00+09:00",
+     "by": "queen.co.kr"
+    },
+    {
+     "title": "구성환, 걷기 후 ‘햄버거 세 개’ 주문… 운동 후 보상심리의 위험성",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301133.html",
+     "t": "2026-12-23T10:58:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   },
@@ -603,40 +645,6 @@
      "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82930",
      "t": "2026-12-23T08:26:00+09:00",
      "by": "issuenbiz.com"
-    }
-   ]
-  },
-  {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 4,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "이인옥 제주도 건강정책팀장 \"걷기 실천율 11%p 상승…생활 속 건강습관...",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127031",
-     "t": "2026-12-24T15:28:00+09:00",
-     "by": "bbsi.co.kr"
-    },
-    {
-     "title": "성동구, 건강 동행 지킴이 하반기 역량교육…걷기·세라밴드 체조 실습",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791874",
-     "t": "2026-12-24T10:52:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "평택시, '1530 걷기·근력운동 챌린지' 1기 참가자 모집",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468430",
-     "t": "2026-12-23T14:30:00+09:00",
-     "by": "queen.co.kr"
-    },
-    {
-     "title": "구성환, 걷기 후 ‘햄버거 세 개’ 주문… 운동 후 보상심리의 위험성",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301133.html",
-     "t": "2026-12-23T10:58:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },

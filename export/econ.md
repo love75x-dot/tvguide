@@ -35,6 +35,7 @@
    - '성탄절 비극' 장흥서 주택 화재…어린 삼남매 숨져 http://www.yonhapnewstv.co.kr/news/MYH20261225183526Bsr
 9. **증시** (언론사 16곳)
    - [글로벌 마켓 뷰] AI가 끌고 정치가 흔든다…2027년 美증시, '실적의 해... https://www.moneystorm.kr/news/articleView.html?idxno=10040
+   - 작년 증시 휩쓸었는데…107조 증발한 '국민 인기주' https://www.hankyung.com/article/2026122523481
    - 배당락 전후 주도주 바뀌나?...대형주 매수세 이탈 가능성에 증시 긴장 http://www.newsbrite.net/news/articleView.html?idxno=202315
    - 내년 美증시 7000 vs 9000…전망 극과 극 http://www.inews24.com/view/9992077
 10. **코스피** (언론사 12곳)

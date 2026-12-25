@@ -381,13 +381,19 @@
   {
    "name": "KBL",
    "kind": "농구",
-   "count": 14,
+   "count": 15,
    "angles": [
     "경기 결과",
     "부상",
     "대표팀"
    ],
    "items": [
+    {
+     "title": "[AI그래픽] 25일 KBL SK-삼성전 기록, 삼성 3점슛 성공률 44.4% 우위",
+     "link": "https://www.newspim.com/news/view/20261225000140",
+     "t": "2026-12-25T19:10:00+09:00",
+     "by": "newspim.com"
+    },
     {
      "title": "[기록] ‘ KBL 새 역사 썼다!’ 워니, 앨버트 화이트 제치고 트리플더블...",
      "link": "https://m.sports.naver.com/basketball/article/065/0000306820",
@@ -411,12 +417,6 @@
      "link": "http://www.rookie.co.kr/news/articleView.html?idxno=133164",
      "t": "2026-12-25T16:22:00+09:00",
      "by": "rookie.co.kr"
-    },
-    {
-     "title": "[AI프리뷰] 25일 KBL 창원 LG-한국가스공사전, 마레이 부상 속 6연승 도전...",
-     "link": "https://www.newspim.com/news/view/20261224000741",
-     "t": "2026-12-25T09:00:00+09:00",
-     "by": "newspim.com"
     }
    ]
   },
@@ -1152,6 +1152,50 @@
      "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701255",
      "t": "2026-12-22T21:50:00+09:00",
      "by": "interfootball.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "LPGA",
+   "kind": "골프",
+   "count": 2,
+   "angles": [
+    "경기 결과"
+   ],
+   "items": [
+    {
+     "title": "[LPGA] 공식 홈페이지 \"'Q스쿨 4위' 김민선7, 승부 끝내는 법을 아는 선...",
+     "link": "https://www.newspim.com/news/view/20261225000058",
+     "t": "2026-12-25T14:46:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "김민선7 출격한다! 韓 여자골프 또 일내나!…美 진출에 LPGA도 기대감 \"우...",
+     "link": "https://www.xportsnews.com/article/2232147",
+     "t": "2026-12-25T12:00:00+09:00",
+     "by": "xportsnews.com"
+    }
+   ]
+  },
+  {
+   "name": "김민선",
+   "kind": "기타 종목",
+   "count": 2,
+   "angles": [
+    "경기 결과"
+   ],
+   "items": [
+    {
+     "title": "[LPGA] 공식 홈페이지 \"'Q스쿨 4위' 김민선7, 승부 끝내는 법을 아는 선...",
+     "link": "https://www.newspim.com/news/view/20261225000058",
+     "t": "2026-12-25T14:46:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "김민선7 출격한다! 韓 여자골프 또 일내나!…美 진출에 LPGA도 기대감 \"우...",
+     "link": "https://www.xportsnews.com/article/2232147",
+     "t": "2026-12-25T12:00:00+09:00",
+     "by": "xportsnews.com"
     }
    ]
   }

@@ -1,8 +1,8 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-25 22:08 (한국 시간)
+갱신: 2026-12-25 23:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 50건) · 많이 다룬 방향: 에 좋은, 부작용
-- **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 에 좋은, 부작용, 효능, 먹는 법
+- **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 에 좋은, 부작용, 효능, 먹는 법
 - **혈압** (질환·증상, 기사 18건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **염증** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 효능
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법, 부작용
@@ -18,6 +18,8 @@
 - **당뇨** (질환·증상, 기사 4건)
 
 ## 최근 24시간 건강 소식
+- “잘 못 느꼈는데”…암 가족력 있는 여성, 만성 스트레스에 더 취약하... (kormedi.com) https://kormedi.com/?p=2930626
+- 1형 당뇨병 아동 돌봄, 혈당 관리 가 전부 아니다 (naeil.com) https://www.naeil.com/news/read/613687?ref=naver
 - 겨울 추위에도 발 둔감해지거나 상처 잘 낫지 않는 '당뇨발' (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60585
 - 음식점 넘어 정비소까지 덮친 '별점 협박', 수수료엔 '무료봉사' 벼랑 끝... (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=247123
 - 독감 주사 두 번이나 맞은 아이유, 다음 달 또 맞는다는데…걱정 쏠리는... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186436
@@ -46,5 +48,3 @@
 - 쉬지 않고 운동 몰아치는 ‘과훈련증후군’, 근육량 적을 위험 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401753.html
 - “환자 비위 맞추는 AI, 큰 사고 친다”…하버드대가 밝힌 위험한 ‘아... (mk.co.kr) https://www.mk.co.kr/article/12242889
 - '병약미 아이콘'? 근육질 大반전..던, 맨몸 운동 포착 [나혼산] (starnewskorea.com) https://www.starnewskorea.com/star/2026/12/25/2026122515330026937
-- “항암치료 중 송년회, 피하는 게 능사 아냐”…‘치료 맞춤 관리’로 ... (seoul.co.kr) https://www.seoul.co.kr/news/society/health-medical/2026/12/25/20261225500126?wlog_tag3=naver
-- 성탄절 오후부터 강추위…한랭 질환 자 절반 이상 최근 일주일에 발생 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979192

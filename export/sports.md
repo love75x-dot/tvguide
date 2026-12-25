@@ -1,11 +1,11 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-25 22:08 (한국 시간)
+갱신: 2026-12-25 23:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 57건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **손흥민** (축구, 기사 60건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **이강인** (축구, 기사 32건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
 - **K리그** (축구, 기사 31건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과, 부상
-- **이강인** (축구, 기사 31건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
-- **오현규** (축구, 기사 28건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **김민재** (축구, 기사 27건) · 많이 다룬 방향: 이적·계약, 대표팀
+- **오현규** (축구, 기사 27건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **김민재** (축구, 기사 26건) · 많이 다룬 방향: 대표팀, 부상, 이적·계약
 - **KBO** (야구, 기사 23건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **이정현** (농구, 기사 19건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **KBL** (농구, 기사 16건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
@@ -13,7 +13,7 @@
 - **구자욱** (야구, 기사 9건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **류현진** (야구, 기사 9건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **안세영** (기타 종목, 기사 9건) · 많이 다룬 방향: 대표팀
-- **V리그** (배구, 기사 8건) · 많이 다룬 방향: 경기 결과
+- **V리그** (배구, 기사 7건) · 많이 다룬 방향: 경기 결과
 - **김도영** (야구, 기사 7건) · 많이 다룬 방향: 대표팀, 이적·계약
 - **이정후** (야구, 기사 7건) · 많이 다룬 방향: 부상
 
@@ -30,20 +30,31 @@
    - [오피셜] 포항스틸러스, '성골 유스' 황서웅 재계약 완료! https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102800
    - [오피셜] 포항, '성골 유스' 황서웅 재계약 완료! "인생 절반 이상을 포... http://www.footballist.co.kr/news/articleView.html?idxno=218254
    - 포항 스틸러스, '성골 유스' 황서웅과 재계약…2027시즌 동행 https://www.jemin.com/news/articleView.html?idxno=855109
-4. **토트넘 떠나** (언론사 11곳)
-   - " 손흥민 동상 세워 달라" 히샬리송, 작별 인사 전했다…토트넘 떠나 트... https://www.goal.com/kr/뉴스/a/bltce65f0c0b93285a3
-   - 쏘니와 함께했던 우승 절대 잊지 못한다!…토트넘 떠나는 히샬리송 마지... https://www.mydaily.co.kr/page/view/2026122515353575773
-   - 결국 토트넘 떠나는 히샬리송의 뼈 있는 작별 인사 "나를 실망시킨 이들... https://isplus.com/article/view/isp202612250014
-5. **선두** (언론사 21곳)
+4. **선두** (언론사 21곳)
    - '정지석 트리플크라운'…대한항공, 5연승 선두 도약 https://news.sbs.co.kr/news/endPage.do?news_id=N1008909948&plink=ORI&cooper=NAVER
    - 프로농구 삼성, SK에 95-94 신승하고 공동 선두 복귀...워니 KBL 최다 11번... https://www.maniareport.com/view.php?ud=202612251854355762dad9f33a29_19
    - '범실 3개' GS칼텍스, 정관장에 3-0 완파…71분 만에 선두 승점 1점 차 추... https://www.jemin.com/news/articleView.html?idxno=855181
-6. **크리스마스** (언론사 17곳)
+5. **크리스마스** (언론사 17곳)
    - 트와이스 채영, 손그림 트리로 전한 따뜻한 크리스마스 인사 https://www.topstarnews.net/news/articleView.html?idxno=16309459
    - 경기장도 '메리 크리스마스'...대한항공 선두 비행 https://www.ytn.co.kr/_ln/0107_202612251929542075
    - 'S-더비 승리' 삼성 크리스마스 축포…정관장과 함께 공동 선두(종합2보... https://www.newsis.com/view/NISX20261225_0003924109
+6. **토트넘 떠나** (언론사 10곳)
+   - " 손흥민 동상 세워 달라" 히샬리송, 작별 인사 전했다…토트넘 떠나 트... https://www.goal.com/kr/뉴스/a/bltce65f0c0b93285a3
+   - 쏘니와 함께했던 우승 절대 잊지 못한다!…토트넘 떠나는 히샬리송 마지... https://www.mydaily.co.kr/page/view/2026122515353575773
+   - 결국 토트넘 떠나는 히샬리송의 뼈 있는 작별 인사 "나를 실망시킨 이들... https://isplus.com/article/view/isp202612250014
 
 ## 최근 24시간 스포츠 소식
+- 시메오네가 기회 많이 줬는데… 이강인 향한 뼈아픈 전반기 평가 "경기에... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701469
+- '가디언 톱100' 케인, 영국인 사상 첫 1위…아시아 선수 '0명' (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855199
+- '군 문제까지 풀었는데 전력 외…' 김지수, 브렌트포드 떠나 또 임대 가... (fnnews.com) https://www.fnnews.com/news/202612252244112940
+- '범실 단 3개 미쳤다' 어떻게 이런 경기 완성했나…이래서 우승팀인가,... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122518491967081
+- LAFC 대대적인 변화 예고! 손흥민 , 동료들과 연이은 작별 위기…요리스... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701468
+- [오피셜] 김민재 의 든든한 지원군 돌아온다! 노이어, 부상 회복→뮌헨 ... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102813
+- ' LPGA 상금' 무색하게 한 'WTGL 대박'…그랜트 20억, 리디아 고 10억, PO진... (golfdigest.co.kr) https://www.golfdigest.co.kr/news/articleView.html?idxno=47124
+- [오피셜]LAFC '공식발표', '계약 만료 임박' 손흥민 후계자 영입 준비하... (sportschosun.com) https://www.sportschosun.com/football/2026-12-25/202612250100146480011006
+- 손흥민 도, 이강인도, 김민재도 없다…일본·호주도 전멸→英 가디언 선... (xportsnews.com) https://www.xportsnews.com/article/2232384
+- 이강인 PSG에서 어떻게 버텼나…팀 내 최다 득점자마저 혹평 "페란은 어... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701467
+- 삼성 12년 만의 우승·대구FC 1부 복귀…양대 스포츠 소원 성취 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748652&ref=A
 - 조정현 치어리더, 걸그룹 센터 비주얼[O! SPORTS 숏폼] (osen.co.kr) http://www.osen.co.kr/article/G1112928038
 - '정지석 트리플크라운'…대한항공, 5연승 선두 도약 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008909948&plink=ORI&cooper=NAVER
 - 결국 김민재 가 옳았다! 이적 대신 주전 경쟁 택하더니 독일 국가대표 밀... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701465
@@ -63,14 +74,3 @@
 - '무리뉴의 황태자' 디오만데, 발롱도르 랭킹 TOP20 진입...비니시우스는... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102805
 - 포항, '유스 출신 ' MF 황서웅과 재계약 (phmbc.co.kr) http://www.phmbc.co.kr/www/news/desk_news?idx=206088&mode=view
 - "나를 실망시킨 이들에게도 고맙다" 히샬리송, 토트넘에 뒤끝 작별인사... (osen.co.kr) http://www.osen.co.kr/article/G1112927916
-- 손흥민 이 대단한 거였다…히샬리송 이적에 재조명된 기록 "토트넘 합류... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701464
-- 통한의 눈물 이틀 만에‥'슈퍼 루키' 이주영, 29득점 대폭발 (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nwdesk/article/10003227_37004.html
-- 프로농구 삼성, SK에 95-94 신승하고 공동 선두 복귀...워니 KBL 최다 11번... (maniareport.com) https://www.maniareport.com/view.php?ud=202612251854355762dad9f33a29_19
-- [ V리그 ] '블로킹 압도' GS칼텍스, '범실 자멸' 정관장 완파…실바·타나... (swtvnews.com) https://swtvnews.com/news/newsview.php?ncode=1065610532363451
-- ‘런닝맨’ 류현진·이대호 뜨자 10분 늘렸다…6년 만의 연봉 협상, 욕설... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186434
-- '범실 3개' GS칼텍스, 정관장에 3-0 완파…71분 만에 선두 승점 1점 차 추... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855181
-- '워니 11호 트리플더블'도 막지 못한 외곽포…삼성, SK 95-94 꺾고 공동 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855182
-- [if.column] 이네오스가 이끄는 맨유의 '추락', 이제는 정말 변화해야 할... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102797
-- ‘트리플 악셀 쌍둥이’ 김유재-김유성 “내년엔 서로를 넘어 ‘나’로... (donga.com) https://www.donga.com/news/Sports/article/all/20261225/135267549/1
-- 삼성, 성탄절 ‘S더비’에서 SK 꺾고 공동 선두 복귀 (mk.co.kr) https://www.mk.co.kr/article/12243064
-- 서울 삼성, SK와 성탄절 더비서 1점 차 승리…공동 선두 복귀 (g-enews.com) https://www.g-enews.com/view.php?ud=202612251956469900e30fcb1ba8_1

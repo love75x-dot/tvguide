@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-26T07:46:38.809073+09:00",
+ "updated": "2026-12-26T08:11:34.040165+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 94,
+   "count": 95,
    "items": [
+    {
+     "title": "유럽 덮친 냉장고 해킹…국내 마트 냉장고는 안전할까",
+     "link": "https://www.dongascience.com/news/view/81518",
+     "t": "2026-12-26T08:00:00+09:00",
+     "by": "dongascience.com"
+    },
+    {
+     "title": "AI 활용 해킹 에 여행자 세관신고 웹 뚫렸다…\"약 86만명 정보 노출 추정...",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70279",
+     "t": "2026-12-26T08:00:00+09:00",
+     "by": "newsroad.co.kr"
+    },
     {
      "title": "네이버클라우드 공공기관용 서비스 해킹 …관리자 이메일·전화번호 유출",
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=890589",
@@ -22,18 +34,6 @@
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=890580",
      "t": "2026-12-26T07:16:00+09:00",
      "by": "gokorea.kr"
-    },
-    {
-     "title": "일본골프협회 웹사이트 해킹 당해 선수 1만2천여명 개인정보 유출",
-     "link": "https://www.yna.co.kr/view/AKR20261226008900007?input=1195m",
-     "t": "2026-12-26T07:15:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "“입국 때 쓴 내 정보 털렸다”…관세청 해킹 에 86만 명 정보 유출",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748728&ref=A",
-     "t": "2026-12-26T06:50:00+09:00",
-     "by": "kbs.co.kr"
     }
    ]
   },
@@ -74,74 +74,38 @@
    ]
   },
   {
-   "name": "반도체",
-   "count": 16,
+   "name": "뚫렸다 86만명",
+   "count": 9,
    "items": [
     {
-     "title": "헤지펀드, 반도체 비중 반년 새 19%→9%로 절반 축소…빠진 자금은 헬스...",
-     "link": "https://www.g-enews.com/view.php?ud=202612260544217751fbbec65dfb_1",
-     "t": "2026-12-26T07:04:00+09:00",
-     "by": "g-enews.com"
+     "title": "AI 활용 해킹 에 여행자 세관신고 웹 뚫렸다…\"약 86만명 정보 노출 추정...",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70279",
+     "t": "2026-12-26T08:00:00+09:00",
+     "by": "newsroad.co.kr"
     },
     {
-     "title": "엔비디아 AI 칩 이란까지 흘러갔다…미국 반도체 통제망 허점 드러나",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855229",
-     "t": "2026-12-26T06:14:00+09:00",
-     "by": "jemin.com"
+     "title": "[속보] 관세청 세관신고 웹도 뚫렸다⋯86만명 여권번호 등 유출 추정",
+     "link": "http://www.inews24.com/view/9992107",
+     "t": "2026-12-25T19:50:00+09:00",
+     "by": "inews24.com"
     },
     {
-     "title": "삼성·SK하이닉스, 코스피 예상 순이익 72% 차지…2027년 반도체 3465조 ...",
-     "link": "https://www.g-enews.com/view.php?ud=202612251816313857fbbec65dfb_1",
-     "t": "2026-12-26T03:26:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "[단독] \" 반도체 는 성과급 13배라는데\"… 공채 10명중 3명이 중고신입",
-     "link": "https://www.mk.co.kr/article/12243020",
-     "t": "2026-12-25T17:33:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "307조원 몰린 미국 IPO 시장…한미 반도체 ·HD현대일렉트릭 주목",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517923",
-     "t": "2026-12-25T17:14:00+09:00",
-     "by": "pinpointnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "뚫렸다",
-   "count": 16,
-   "items": [
-    {
-     "title": "네이버 클라우드도 뚫렸다‥고객사 정보 유출",
-     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003258_37012.html",
-     "t": "2026-12-26T07:16:00+09:00",
-     "by": "imnews.imbc.com"
-    },
-    {
-     "title": "또 뚫렸다…연세대·관세청 해킹 피해",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910091&plink=ORI&cooper=NAVER",
-     "t": "2026-12-26T06:46:00+09:00",
-     "by": "sbs.co.kr"
-    },
-    {
-     "title": "멈추지 않은 해킹 …공공 클라우드·세관 시스템 뚫렸다",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=10042",
-     "t": "2026-12-26T06:14:00+09:00",
-     "by": "moneystorm.kr"
-    },
-    {
-     "title": "공공 클라우드도 뚫렸다…네이버클라우드 “관리자 계정 일부 피해”",
-     "link": "https://www.ddaily.co.kr/page/view/2026122604191235357",
-     "t": "2026-12-26T04:20:00+09:00",
-     "by": "ddaily.co.kr"
-    },
-    {
-     "title": "관세청도 뚫렸다, 세관신고 웹 86만명 개인정보 유출",
-     "link": "https://www.joongang.co.kr/article/25490909",
-     "t": "2026-12-26T01:08:00+09:00",
+     "title": "관세청, 세관신고 웹 뚫렸다…86만명 이름, 여권번호 일부 등 유출",
+     "link": "https://www.joongang.co.kr/article/25490833",
+     "t": "2026-12-25T16:11:00+09:00",
      "by": "joongang.co.kr"
+    },
+    {
+     "title": "관세청도 뚫렸다…86만명 개인정보 유출 추정",
+     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000566194",
+     "t": "2026-12-25T16:03:00+09:00",
+     "by": "ichannela.com"
+    },
+    {
+     "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정 [종합]",
+     "link": "https://www.etoday.co.kr/news/view/2665363",
+     "t": "2026-12-25T15:58:00+09:00",
+     "by": "etoday.co.kr"
     }
    ]
   },
@@ -178,6 +142,42 @@
      "link": "https://www.mt.co.kr/politics/2026/12/25/2026122515120567819",
      "t": "2026-12-25T15:31:00+09:00",
      "by": "mt.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 15,
+   "items": [
+    {
+     "title": "헤지펀드, 반도체 비중 반년 새 19%→9%로 절반 축소…빠진 자금은 헬스...",
+     "link": "https://www.g-enews.com/view.php?ud=202612260544217751fbbec65dfb_1",
+     "t": "2026-12-26T07:04:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "엔비디아 AI 칩 이란까지 흘러갔다…미국 반도체 통제망 허점 드러나",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855229",
+     "t": "2026-12-26T06:14:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "삼성·SK하이닉스, 코스피 예상 순이익 72% 차지…2027년 반도체 3465조 ...",
+     "link": "https://www.g-enews.com/view.php?ud=202612251816313857fbbec65dfb_1",
+     "t": "2026-12-26T03:26:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "[단독] \" 반도체 는 성과급 13배라는데\"… 공채 10명중 3명이 중고신입",
+     "link": "https://www.mk.co.kr/article/12243020",
+     "t": "2026-12-25T17:33:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "307조원 몰린 미국 IPO 시장…한미 반도체 ·HD현대일렉트릭 주목",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517923",
+     "t": "2026-12-25T17:14:00+09:00",
+     "by": "pinpointnews.co.kr"
     }
    ]
   },

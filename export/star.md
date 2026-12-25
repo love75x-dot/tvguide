@@ -1,9 +1,9 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-26 07:46 (한국 시간)
+갱신: 2026-12-26 08:11 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 조권, '양성애자' 구용규와 크리스마스도 함께 "너는 소중해" (기사 1건) https://news.nate.com/view/20261225n13650
 - '눈 밑 지방재배치' 이영지 맞아? 살까지 쏙…배꼽티 소화한 아이돌 미... (기사 1건) https://news.nate.com/view/20261225n13719
-- 장나라, 父이혼소송 하려는 김혜윤에 "상간남 권해효가 내 친부" ('굿... (기사 7건) https://news.nate.com/view/20261225n13835
+- 장나라, 父이혼소송 하려는 김혜윤에 "상간남 권해효가 내 친부" ('굿... (기사 9건) https://news.nate.com/view/20261225n13835
 - '내일 재혼' 서인영, 퉁퉁 부은 눈에 쌍꺼풀 수술 결심 "안 그래도 다... (기사 1건) https://news.nate.com/view/20261225n13468
 - '45세 새신부' 김자연, 70세 ♥삼성전자 고문 남편과 첫 크리스마스…... (기사 1건) https://news.nate.com/view/20261225n12538
 - "또 고쳤나?" 쌍꺼풀·코 성형 고백…다시 불거진 '박민영' 성형 논란 (기사 1건) https://news.nate.com/view/20261225n08641
@@ -17,39 +17,10 @@
 - [포토S] '신세계 회장 딸' 애니, '과감한 오프숄더 드레스' (기사 1건) https://news.nate.com/view/20261225n07654
 - [포토] 소연(i-dle), 파격적인 자태 (기사 1건) https://news.nate.com/view/20261225n08002
 - [TD포토] 있지 채령 '미친 각선미' (기사 1건) https://news.nate.com/view/20261225n08225
-- 굳은 표정의 안유진…생방송 중 레이저 테러 당해[MD이슈] (기사 1건) https://news.nate.com/view/20261225n02577
-- '재산 1조설' 리사, 한국·미국·태국 집 3채…"75억 성북동 집, 이모님이 ... (기사 6건) https://news.nate.com/view/20261225n13937
+- '재산 1조설' 리사, 한국·미국·태국 집 3채…"75억 성북동 집, 이모님이 ... (기사 8건) https://news.nate.com/view/20261225n13937
 - 베복 이희진 맞아? 투턱 잡힌 후덕 근황…간미연 "50㎏ 넘지 마" 잡도리 (... (기사 1건) https://news.nate.com/view/20261225n04792
 - [포토] A2O LITE 아이찡, 리틀보아 이모지 (기사 1건) https://news.nate.com/view/20261225n07161
+- "내 남편 여봉봉" 에일리, 이혼한 마당에 '이 난리'…이브 콘서트서 '충격'... (기사 1건) https://news.nate.com/view/20261225n06432
 
 ## 최근 연예 기사
-- 코르티스, ‘가요대전’ 특별무대→‘뮤직뱅크’ 깜짝 1위 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WMFZPaGJNWkJ3Q2NaTzQ5V3kzdmcteDdzOVFZS0NXMVRvMDdTaVVOU0RfR3cxWkphZmxBQXczRnNTckJOM1dzMGJzNlhWWGxlMFZWdnIzQVhWV3oybUg2TlpkRGNkdw?oc=5
-- 건강기능식품 신제품 홍보, 출시 상황을 담은 드라마 구성 (한국AI부동산신문) https://news.google.com/rss/articles/CBMiTEFVX3lxTFBQX2JBS25wZ2E4UjVubll5c3Ruc0UzUjBvSHktSU14R01HaHRRVzEzQXlrbHVoejJYZHNkTXJldVctci1EMnZrMzF5T1U?oc=5
-- 해리포터 드라마 공개…외신 극찬 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MajR3bVE2d3RwTXlfUjlpMEloX1hlWHJCRk1lLWpxRGVOLXRyaWVyTWNmemItaEE1dUtsTXE4VllRWVcwRG5yT0hYUjktOXZFWWJJRUQzSDREUHAzcnNpMUg0dnY?oc=5
-- 에이티즈 홍중, 영화 음악감독 데뷔 '낫띵 레프트' 오디오 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oRFZCMDY2Sl84eWxpSUE5eUxfcXBQMVBXZGRpZ1JuNWRtTzNDbWdXcVNrejhrVEJYWVNNUXZ2SEQ4VWk5Wm1GamEwcUFFdkxpR2dkY2x6dXVrcWh2TXE1UHYtZTNJZw?oc=5
-- "헤어지면 죽을 것" 이관희, ♥유시은과 결혼각…3160만원 커플템 이유 있었다 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iRUdlV0M3SnpqZy1IelRTYzIzYnZaN2ZFcWpSSkozX0N5aEV6OExJNk52MDR2YUxPUVpnUU1kXzBaYlhDdmRfZmJBcUVaWVNrVmZKTlMtRzJyMGVNSU5JSXhXYTR3Zw?oc=5
-- 조영남 책에 등장하는 인물 누구?-윤여정 이어 이문세 눈길 (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTE5zaURrRmN1aG04T0ZGaWN5TWRySm1oZkM4SC1Gdk1KT1hRdTJ4LXhUX09QVFVtM2Rwa05ESmRaUjZ3MmFNYlNZb3RiY0p4LVdVajRSLUVEaXRrRVFBUktuVUVWa045eEk0eGdwU0dB?oc=5
-- 전현무 2연패냐, 박서진 첫 대상이냐…오늘 KBS 연예대상 (전남일보|진일보) https://news.google.com/rss/articles/CBMib0FVX3lxTFBiejNyNlhnVDFnc2ZZU0NvaUYzeFpUT1FvWXlkanhEbGJ4QTZZRE5PWW9oSnJiMmd5X2tpMV9kVTV0YUlkYVJxdVYzWDVVV3dVRm8zb0ZrbTJqVHkzS0VtZkZpX184WndxMzlUTTdBRQ?oc=5
-- 해리 포터 새 시리즈, 드라마로 15년 만에 공개 (전남일보|진일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE1JOVJMcWRrNC16RUZXaEFkNVhuSzZQNFR6UlE5aE4yNkVnT2pIOE5FTGpwelFxR2FtZGZZSEc5YjRVeTNLX1dZZ2R2SWplTnVPSFcwSkdiVWwyTWFKUVZEUmlDOVN6UFk1QkxUMTJHQQ?oc=5
-- ‘신병’ 드라마와 영화, 무엇이 달라졌나? (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yWTBQRHR5M1Z5RDJGUVB1d0J6NEt2OTRYTXk1bm1HcFE3ZEpkNEc3R1JQb0JmMmlhaDljSGhzLTZJZDFZQVI0dVJSM2QycktJbmg4NjFULWFsR2lJOERuQ2Z3?oc=5
-- '51세' 김준호, 아빠되기 한 달전, 마지막 생일상..만삭 ♥김지민의 남편 사랑 [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1feE5OSGxBZnIwZEwtQmNyRjY4LV85aG1DZk81UFBzeTdqcEVEZjdZNzVMRkxyd1UxMnhlZ0RRUFhZTGpMT3hhUjFNWEVDallFem5QZVU1SUlQNzdva1ZXZGRWZ1cwaTQ2Z2p1SlR3NUMtT2M?oc=5
-- '크로스2' 김국희, 성탄절 '천천히 강렬하게'까지 강렬한 임팩트 (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTE45Ql9aYnk3NFNqVHR0UkxyMktScnBaMG5oNThRdGlhRUlfdHVrQ1dJTHFzREd3dmJYVmt0bUYtLVdDaXgxZjBmR0JpS2VPNkUxVlpNdk43aFE0cHVZdS1tS3pEMDI4aVh1VUh1bDBB?oc=5
-- 조권, 구용규와 크리스마스 동행…변함없는 친분 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvQlF0YzZiOHZpeEVFUFpXa3ZzbFlXY3FRUmtRS28zN3EtQkhVbFpuclB0T1RxbF9MNGdPRVBUSUl3UklZLUpwWmF6aDlicVFHaUZ6RzRIUEZnN3h2blZjR9IBeEFVX3lxTFBxRnFBRE9xVjdXdkF0NXJQN2M1QVlrQTZ3dzBxa2JZMDhfVlFRc29ObUQ1MVQ4TTA4MldiV2dBZ3Rtbmw2X0FNOExvUjhadDk0SGd3akR5eVlPTHdhSzRub2ZXV2llUHRMblM1RlFscFpUMmVnbldpRA?oc=5
-- 이경원·박상하, BL 드라마 ‘박한후의 매니저’ 첫 리딩 포착 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFBTY2NVaXFzNjZIVm1sckItZVZ3QTNOQXczYVplSXpWTS1FMklYcGpVRUNpc2ZTb1ZZWFgtRWJ5eExKZ0dZUGJ5bkFXblFlLUZaelpOSVp6YW9MMEdFY0Y5UDVuMW1RR2wxaVpPM3BmazZrZw?oc=5
-- '너의 그라운드' 한효주, 김신록 뒤통수 임무-선수 빼 내기 (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTE5uNldzZjhhdTR1ejBHZ1dXUmxiZVMzUG02aVlVNHBmVC1BTlNMVFB3VXFZVUFSNTZMdmExOHY3RGJ0MUhpckMtWlJFLTZIWTZVdXZiTUQ3ZzBDcGZXWmFuMElzYXhrdHRxZ3lqU1hn?oc=5
-- '옆에서 옷도 벗네' 20세 치어리더와 열애·동거설까지! 상대는 오타니에 홈런 맞은 같은 팀 대만 국대 투수 (머니투데이) https://news.google.com/rss/articles/CBMiakFVX3lxTE1Rd2NCWFRhRWlCWGxHRlg0bzdhOFpwdFpaRnczWEpQOV9IN1dWMzR2Y0JaNkFna1Y5OHBHMko5RWdtZlNZNmpsR19jcjNTS29GWjdYY0tBT01QbmdvVnMybHhGc1RLUllCT1HSAW9BVV95cUxQY3JoUElHY1ZmRjBQdVFUNE9jdjNZX05iNDBPSnlkSDdUb05EbVVfaVd2aHdHZDRJSzBDZVl5TFYyY2JxWEluZHJ4YkRhVmk0VE9xVm9MM1d0RVYycTdOZlc1MHd6VjFfVHkzUzF2bHM?oc=5
-- 관록의 김종민·전현무vs패기의 박서진..KBS 연예대상, 오늘(26일) 진검승부 [Oh!쎈 이슈] (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FcWtGU1JUMlAyRER0U2x1YzRjQ0poeFdWNmtsQllQdWNoV2FrZ0hpN2VSenhQOFFaTE8zTElPZXB4RG9vTkNfdWRaSEJOanNPandDUg?oc=5
-- 이수근, 나영석 예능에 맺힌 게 많네 “꼴보기 싫고 열받을 때 있어”(담합대회) (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE4tZzNVcW55Slhkc2szOVlfSXBBSVo4UndqQVJ2dm5WMHV1d1dyNDJuMmk5d2EzMDBYT2RNMnYzWktkbzFELURBbEx1bFQtU3VOdW1fZzVvYkp0SlYzU3pjN3pta1VHN0NxZXNvMEZINVg3Q0Y3cGFiLXRJbw?oc=5
-- '굿파트너2' '100일의 거짓말' 싹 제쳤다…한국인이 좋아하는 방송 1위 차지한 '한국 드라마' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE82OTJxaFk2V0dCSGFKMXlJYlB2RnB2Mk1GZDMtTjRqajA2YWs2S08yTGVpbHZaNW5wemtBU1ZWOVdtWTRReUItYThCR0xLc2oydzhwWDV3?oc=5
-- '핑계고 시상식' 대박 났는데..지상파 3사도 웃을까 [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxOWWdtbkdxQzBRcWV0UzY5QXBOVnFxcnZLWk96QkdKVVkzUm04cW5lWDh3VV9sLWNJeG96eldZcFl6WXZGMEVlU0JoSGhBZGItYzc5MndvNGFKSVhYNTROczlta0ZHYkcwSFJZNFZrN2RicDAzQ2VSalktT2gzazNhaw?oc=5
-- 이게 디즈니+에?…시청률 38.8% 찍은 톱배우, 11년 만 KBS 복귀작 '한국 드라마' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QNjhiSnRFVVRVaDl6bTJYRXlfMU03c3RNbmQ1clJnVWVQYzQxNXRqTDNjNUR3b0ZoR3ltUFF4N2hveHZoT0F1TUFiOWpScUM4eTZsMWJn?oc=5
-- 굿파트너2 : 장나라, 어렵게 증거 모아 이혼 사건 의뢰하는 김혜윤에게 단호한 거절 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOV9qUGswTnpLZ3FjaGlhWURad09PaXBWMURpYU5aRzlMVGNHLTRsWFMwYmRpTzBpWHhyOHdRZGlkVG1JZXRRaWFSZWZkeWNCRjVfb1RzWHMwdnNKMGxENm9yaE53OGxfN3R4TDVOZ1A4aXFQc3Z1TnpxTXhYZGp6aU1JTFQzVWgw?oc=5
-- ‘나는 솔로’ 32기 광수·옥순, 5개월 만에 재혼…반려동물과 홈웨딩 화보 (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTE9lbjAtOW1JaTV6TlNVbTFKd3MxVVBZNFluVXJERVphaGFDcVQzYUloM3ByR1BjZXBlbmJjaGJtVG9ncDBPQ2JFTzlTZGRaWG5zRWNCdUFEMWMtLWU5eThTdDVpTDMwYVNfRUhz?oc=5
-- JTBC 일 내겠네...시청률 28.4% 배우 귀환, 첫방 전부터 난리 난 '한국 드라마' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uMTVUc0RiallfZnNranNqTEJhME9XNERORzByY05IZEdWSlhkcEljMXl4ZWd3MzF6WFp5T2I4N0d2amE4QUhGTG9iN0lWNWJaN0NQMmdB?oc=5
-- [잇슈 연예 브리핑] 허경환, 결혼·임신 깜짝 발표… 에일리 1년 8개월 만에 파경 (OBS경인TV) https://news.google.com/rss/articles/CBMibkFVX3lxTE5LLVMtcWNPVU1DY1RCWHcwYU5WdHZEMDdUTlR0QlVhNGNxYlVMSVZqRHU1STFqX3dOV0hxM3FyUnJLQU4wM3gtc3Z3Y19FOWY3bnlEdElHX0J4VVhwVnRuM1RKbHpUN1hXT2wteFRR?oc=5
-- "세계관만 지켜달라"...'헤일로' 첫 영화, '워크래프트'는 드라마로 (게임와이) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KLXdlNjJKV1M1bUpfVDZPWjVjTjQ4UUFJd0dqUG81TFF3M3RxS3lLT2ZCdWRmSXFCR18xLW5Rc3VYb1p3amVJWEhlWVZzcXZMcXFsRDNLV0Y2MFdzWTM0c0RuWFNOYkU?oc=5
-- [AI연예가] 에일리 이혼부터 아이유 인스타그램 댓글창 폐쇄까지 (뉴스핌) https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Ha1dURVJFazA2MUNLR0h6dzRvbDZJVmRUWGNaNEY5V0JLSk5ocEZpNm5GajNQcEd5bks2SGVObGcxUlIzM2JObUVtVG1YMXI2dm1tNmk5TGpTVVlk?oc=5
-- 이게 드디어 방영된다니… 2027년 공개되는 범죄 스릴러 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBacUlITDRJVEp5czR4Qld0LW1aU1RoMURtWGVuVGIxakhpdWh4bUJHZ2xhbk90ZDJTd0UwTmdWcmJ3Q3hZZFcwN240b0hERGdyUG95bHZB?oc=5
-- 유민상 양상국 분노샷…‘절친 열애하자 질투났나?’ (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPZy1TOXJJb1oxVGRaaVV3NkhsZ2xfN2pJb1BRTkV5RG9LYlZZQzRENU0xYnJCMVpKZXoyN01oYi1IeEVOZ2lYaXpxYzVUelVJOTFfaQ?oc=5
-- “겁이 없는 건가 오만한 건가?” 권해효, 부사장 제안 거절한 장나라에 김혜윤 걸고 협박♨ (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMiiAFBVV95cUxONzdBOFBDUFpVMlY4Zk8xRnJycFAzQXJhbjVjX0U5MC0ybGl5NGQ3dWg4WWZIWkRtRVloSDZ4ZVc2RE0tdGsyZUEzUXdzN2laRWd1ekxhSGNka2x6RUJVeUl6ckpmbXFzWGdtR3FPUEFJY3BoZ2p1d0Exa3k0aFpJMXlUM2dEb0VS?oc=5
-- 영화보다 낫다 vs 돈벌이용 리메이크…드라마 ‘해리 포터’ 해외 평가는? (ER 이코노믹리뷰) https://news.google.com/rss/articles/CBMibEFVX3lxTE1jZUJoMzB5eTVUb185UEs5bDhnMTYya1NBLXI1S1lkYmJYM2JsOHhYZ0xuZVpBa3V3M3hUeVpVOTlxd1pFNmFfZExuT3o0SEU4WThmOW04QkRoWWxkMWpIbjg4RTZiSzdMU3Uycw?oc=5
+

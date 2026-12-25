@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-26 07:46 (한국 시간)
+갱신: 2026-12-26 08:11 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 99건) · 많이 다룬 방향: 절약
 - **전기요금** (생활비·절약, 기사 63건) · 많이 다룬 방향: 절약, 주의
@@ -30,10 +30,11 @@
 - **아이패드** (디지털·가전) 클릭 ▲29% · 블로그 후기 1155715
 
 ## 대형마트소식
-- 트레이더스 많이 언급된 품목: 대형마트, 장바구니, 롯데마트, CJ제일제당
+- 트레이더스 많이 언급된 품목: 연말 홈파티, 노브랜드, 내돈내산, CJ제일제당
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- “더워요” “추워요”…지하철 냉 난방 민원, 한여름·한겨울보다 5월에... (munhwa.com) https://www.munhwa.com/article/11641317?ref=naver
 - DN솔루션즈, 취약계층 300가구에 김장 김치 전달…16년째 나눔 (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=322714
 - 물티슈를 ‘거꾸로’ 뒤집어 보세요… 이 쉬운 걸 여태 몰랐습니다 [위... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186225
 - 겨울철 실내에 널어둔 빨래, 건강에 괜찮을까…핵심은 ‘이것’ (khan.co.kr) https://www.khan.co.kr/article/202612260700001
@@ -45,6 +46,7 @@
 - 뉴질랜드 와이헤모, 엘니뇨 대비 물 절약 요청 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=430345
 - [건강꿀팁] 겨울철 '코피' 지혈 방법, 병원에 가야 하는 기준 6가지 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186465
 - 신혼집을 좀 일찍 샀을 뿐인데요...가산세까지요?[세금, 그 후] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01079126645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- "신혼집 미리 샀을 뿐인데"…3년 뒤 취득세에 가산세까지[세금, 그 후] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01079126645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 난방 비 아끼고 문화 인프라 만끽…새로운 생활거점, 도서관은 '핫하다' (tf.co.kr) https://news.tf.co.kr/read/life/2405662.htm
 - 온실 틈새 막으면 난방 비 최대 20% 절감…환기창·보온커튼부터 점검 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=73093
 - [위키 꿀팁 ] 겨울 블라인드 청소 법, '극세사' 먼지 닦는 순서와 물세척 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186451
@@ -52,5 +54,3 @@
 - 산업용 전기요금 차등제 도입...지역은 '실망' (knn.co.kr) https://news.knn.co.kr/news/article/196306
 - 아버지 떠나고 남은 빚 11억…강예원, 생활비 아끼려 24년 만에 母와 합... (sportsseoul.com) https://www.sportsseoul.com/news/read/1658776?ref=naver
 - '나 혼자 산다' 크리스마스 특집...면역력 보충 비법부터 먹성 가득 연말... (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=773727
-- 김가연, 김장 레시피 공개했다 피로→♥임요환 조롱에 "내가 고소했냐" (osen.co.kr) http://www.osen.co.kr/article/G1112928001
-- [위키 꿀팁 ] 충전 단자 먼지는 '솔'로 쓸어 보세요…수리점 가기 전 해볼... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186437

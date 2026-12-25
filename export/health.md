@@ -1,9 +1,9 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-26 07:46 (한국 시간)
+갱신: 2026-12-26 08:11 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 50건) · 많이 다룬 방향: 에 좋은, 부작용
 - **혈당** (질환·증상, 기사 27건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은, 부작용
-- **혈압** (질환·증상, 기사 18건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **혈압** (질환·증상, 기사 19건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **염증** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 효능
 - **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법, 부작용
 - **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
@@ -18,6 +18,12 @@
 - **당뇨** (질환·증상, 기사 4건)
 
 ## 최근 24시간 건강 소식
+- “혈압 혈당 걱정된다면 근육도 챙겨야”… 닭고기 말고 먹기 좋은 ‘이... (kormedi.com) https://kormedi.com/?p=2930901
+- 다큐프라임, 연골 건강과 콘드로이친 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612260043
+- 장윤정, 콜레스테롤 수치 낮추려 “1년 안 먹었다”는 음식… 뭐야? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302008.html
+- 한 잔 마셔도 얼굴 붉어진다면…혈액순환 아닌 ‘이 암’ 위험 신호 (joongang.co.kr) https://www.joongang.co.kr/article/25490945
+- 건강 챙기려 먹은 영양제가 오히려 몸에 독?[콕! 건강 ] (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122411055296478
+- 입안에서 ‘톡톡’ 터지는 유산균…건기식, 기능 성 넘어 ‘먹는 재미’... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10979657?ref=naver
 - 겨울마다 못 참는 '이 간식'…앉은자리서 여러 개 먹었다간 [건강!톡] (hankyung.com) https://www.hankyung.com/article/2026122628287
 - "살짝 상한 걸 먹어봐"…기안84, 면역력 약한 던에게 건넨 소름 끼치는... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122607350423579
 - [김연수의 식탁이야기(112)] 눈곱인 줄 알았는데, 눈꺼풀 염증 신호? (news2day.co.kr) https://www.news2day.co.kr/article/20261224500150
@@ -42,9 +48,3 @@
 - 코로나 안 걸린 기안84, 감기 달고 사는 던에 파격 조언 “상한 걸 먹어... (newsen.com) https://www.newsen.com/news_view.php?uid=202612252009526110
 - [ 건강 꿀팁] 겨울철 '코피' 지혈 방법, 병원에 가야 하는 기준 6가지 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186465
 - “500 딱 한 잔?”…술 한 잔도 암 경고, 얼굴 빨개지면 더 조심 (joongang.co.kr) https://www.joongang.co.kr/article/25490890
-- 노안과 백내장, 함께 왔다면? 원인·증상·치료법 정확히 알아야 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612252355003?pt=nv
-- 연말 술자리 앞두고 우유 한 잔? 수분·영양 보충 효과 주목 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=73100
-- ‘나 혼자 산다’ 던, 반신욕+황가오리회 '면역력 관리' (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/307180
-- “잘 못 느꼈는데”…암 가족력 있는 여성, 만성 스트레스에 더 취약하... (kormedi.com) https://kormedi.com/?p=2930626
-- 1형 당뇨병 아동 돌봄, 혈당 관리 가 전부 아니다 (naeil.com) https://www.naeil.com/news/read/613687?ref=naver
-- 겨울 추위에도 발 둔감해지거나 상처 잘 낫지 않는 '당뇨발' (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60585

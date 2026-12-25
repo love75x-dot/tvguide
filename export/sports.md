@@ -1,27 +1,27 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-25 17:10 (한국 시간)
+갱신: 2026-12-25 18:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 72건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **이강인** (축구, 기사 53건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
-- **K리그** (축구, 기사 45건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과, 부상
-- **김민재** (축구, 기사 33건) · 많이 다룬 방향: 이적·계약, 대표팀
-- **KBO** (야구, 기사 27건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
+- **손흥민** (축구, 기사 67건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **이강인** (축구, 기사 45건) · 많이 다룬 방향: 이적·계약, 경기 결과, 부상, 대표팀
+- **K리그** (축구, 기사 40건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과, 부상
+- **김민재** (축구, 기사 30건) · 많이 다룬 방향: 대표팀, 이적·계약
+- **KBO** (야구, 기사 27건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **오현규** (축구, 기사 27건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **이정현** (농구, 기사 19건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **강소휘** (배구, 기사 17건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **김연경** (배구, 기사 16건) · 많이 다룬 방향: 대표팀, 이적·계약
-- **V리그** (배구, 기사 14건) · 많이 다룬 방향: 경기 결과, 대표팀
-- **KBL** (농구, 기사 12건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
-- **이정후** (야구, 기사 11건) · 많이 다룬 방향: 부상
-- **김도영** (야구, 기사 10건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
+- **KBL** (농구, 기사 14건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
+- **V리그** (배구, 기사 11건) · 많이 다룬 방향: 경기 결과
 - **구자욱** (야구, 기사 9건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **이정후** (야구, 기사 9건) · 많이 다룬 방향: 부상
+- **김도영** (야구, 기사 8건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
 - **안세영** (기타 종목, 기사 8건) · 많이 다룬 방향: 대표팀
 
 ## 지금 스포츠 이슈
-1. **크리스마스** (언론사 18곳)
-   - "덤벼라 내일의 나" 한국인 메이저리거들 크리스마스는 클럽(?)에서…이... https://www.spotvnews.co.kr/news/articleView.html?idxno=1026802
-   - "떡볶이 먹고 싶다" 크리스마스에 한국 찾은 日스타 오사카 나오미... 韓... https://www.starnewskorea.com/sports/2026/12/25/2026122515474020277
-   - 대한항공, '5연승+선두 도약' 크리스마스 선물…정지석 트리플크라운 https://www.news1.kr/sports/volleyball/6398804
+1. **대한항공** (언론사 20곳)
+   - 정지석 17점 트리플크라운…대한항공, OK저축은행 꺾고 5연승 단독 선두 https://www.jemin.com/news/articleView.html?idxno=855172
+   - 선발 돌아온 정지석 ‘트리플크라운’…대한항공, OK저축은행 꺾고 ‘파... https://sports.khan.co.kr/article/202612251802003?pt=nv
+   - '범실 단 3개' GS칼텍스, 정관장 4연승 저지…대한항공은 선두 도약(종합... https://www.newsis.com/view/NISX20261225_0003924041
 2. **황서웅 재계약** (언론사 11곳)
    - [오피셜] 포항, '성골 유스' 황서웅 재계약 완료! "인생 절반 이상을 포... http://www.footballist.co.kr/news/articleView.html?idxno=218254
    - 포항이 초등학생 때부터 키운 황서웅, 재계약 성공 https://www.ftimes.kr/news/articleView.html?idxno=41887
@@ -30,47 +30,47 @@
    - 쏘니와 함께했던 우승 절대 잊지 못한다!…토트넘 떠나는 히샬리송 마지... https://www.mydaily.co.kr/page/view/2026122515353575773
    - 결국 토트넘 떠나는 히샬리송의 뼈 있는 작별 인사 "나를 실망시킨 이들... https://isplus.com/article/view/isp202612250014
    - 히샤를리송, 토트넘 떠나 튀르키예 트라브존스포르 이적 완료… 내달 1... https://www.sportsworldi.com/newsView/20261225502852
-4. **손흥민** (언론사 19곳)
-   - 손흥민 새 동료로 콜롬비아 국대 온다? LAFC, '은퇴' 요리스 후계자 낙점... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553814798
-   - [오피셜]충격 '공식발표', '철강왕' 손흥민 그리운 토트넘 또 대위기 직... https://www.sportschosun.com/football/2026-12-25/202612250100145340010903
-   - 손흥민 이 정말 대단한 거였다...골만 잘 넣은 게 아니다! 'PL 통산 빅찬스... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102785
-5. **오현규** (언론사 18곳)
-   - "토트넘은 오현규 포기 안 했다" 국가대표 공격수, 韓 역대 16호 프리미... https://www.sportschosun.com/football/2026-12-25/202612250100145480010922
-   - 토트넘 이적설 휩싸였는데…오현규, 결국 베식타시 잔류할 듯 "시즌 끝... https://www.goal.com/kr/뉴스/a/bltdfca236f3a81ae75
-   - 오현규 시즌 9호골, 크리스마스이브 선발서 터졌다…베식타시 튀르키예... https://www.jemin.com/news/articleView.html?idxno=855124
-6. **대한항공** (언론사 15곳)
-   - 대한항공 헤난 감독의 극찬 "정지석 같은 서브, 세계적으로도 흔치 않아... https://www.nocutnews.co.kr/news/6627274?utm_source=naver&utm_medium=article&utm_campaign=20261225170528
-   - '정지석 17점·트리플크라운' 대한항공, OK저축은행 3-1 꺾고 5연승·단독... https://www.jemin.com/news/articleView.html?idxno=855162
-   - '정지석 트리플크라운' 대한항공, 5연승 질주... 선두 도약 https://www.hankookilbo.com/news/article/A2026122516180001420?did=NA
+4. **성골 유스** (언론사 11곳)
+   - [오피셜] 포항, '성골 유스' 황서웅 재계약 완료! "인생 절반 이상을 포... http://www.footballist.co.kr/news/articleView.html?idxno=218254
+   - 포항 스틸러스, '성골 유스' 황서웅과 재계약…2027시즌 동행 https://www.jemin.com/news/articleView.html?idxno=855109
+   - [프로축구] '성골 유스' 미드필더 황서웅, 포항과 재계약…"인정받을 수... https://www.newspim.com/news/view/20261225000037
+5. **크리스마스** (언론사 17곳)
+   - "덤벼라 내일의 나" 한국인 메이저리거들 크리스마스는 클럽(?)에서…이... https://www.spotvnews.co.kr/news/articleView.html?idxno=1026802
+   - "떡볶이 먹고 싶다" 크리스마스에 한국 찾은 日스타 오사카 나오미... 韓... https://www.starnewskorea.com/sports/2026/12/25/2026122515474020277
+   - 대한항공, '5연승+선두 도약' 크리스마스 선물…정지석 트리플크라운 https://www.news1.kr/sports/volleyball/6398804
+6. **손흥민** (언론사 19곳)
+   - 손흥민 , 해외파 스포츠 인물 관심도 10주 연속 1위 http://www.hansbiz.co.kr/news/articleView.html?idxno=898426
+   - 손흥민 위엄 제대로다! '파라오' 살라도 손흥민 을 의식했었다...' 손흥민 ... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102793
+   - 케인· 손흥민 ·존슨 그리고 히샬리송까지…토트넘 또또또또 전 시즌 ‘... https://www.goal.com/kr/뉴스/a/blte66f43036d7eee14
 
 ## 최근 24시간 스포츠 소식
-- 충북청주FC, '로컬보이' 허승찬과 재계약 2027시즌도 동행 (mediapen.com) https://www.mediapen.com/news/view/1147204
-- 대한항공 헤난 감독의 극찬 "정지석 같은 서브, 세계적으로도 흔치 않아... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6627274?utm_source=naver&utm_medium=article&utm_campaign=20261225170528
-- 쏘니와 함께했던 우승 절대 잊지 못한다!…토트넘 떠나는 히샬리송 마지... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122515353575773
-- [BK 플레이어] 사령탑을 웃게 하는 루키, 한국가스공사 이주영 (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065599977525545
-- [오피셜] 포항, '성골 유스' 황서웅 재계약 완료! "인생 절반 이상을 포... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218254
-- 美 여자배구 괴물 등장! 193cm 거포, 사상 최초 MVP 3연패…대학무대 평... (xportsnews.com) https://www.xportsnews.com/article/2232160
-- 포항이 초등학생 때부터 키운 황서웅, 재계약 성공 (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41887
-- '정지석 17점·트리플크라운' 대한항공, OK저축은행 3-1 꺾고 5연승·단독... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855162
-- " 안세영 이긴 건 오직 나, 꽤 멋져" 또 찬양…중국은 " 안세영 73승 2패에... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026801
-- '정지석 트리플크라운' 대한항공, 5연승 질주... 선두 도약 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122516180001420?did=NA
-- 종소리+댄스 브레이크로 시선 강탈…아이딧(IDID), '가요대전' 이어 '가... (osen.co.kr) http://www.osen.co.kr/article/G1112927773
-- "덤벼라 내일의 나" 한국인 메이저리거들 크리스마스는 클럽(?)에서…이... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026802
-- 프로배구 대한항공, 5연승 달리며 선두 도약…정지석 트리플크라운 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008909841&plink=ORI&cooper=NAVER
-- "나를 실망시킨 사람들도 고~맙습니다" 히샬리송, 뒤끝작렬 토트넘 이별... (sportschosun.com) https://www.sportschosun.com/football/2026-12-25/202612250100146600011014
-- "하반신 마비 딛고 금빛 질주 … 다시 애국가 들으니 울컥" (mk.co.kr) https://www.mk.co.kr/article/12242940
-- "토트넘은 오현규 포기 안 했다" 국가대표 공격수, 韓 역대 16호 프리미... (sportschosun.com) https://www.sportschosun.com/football/2026-12-25/202612250100145480010922
-- 정지석·케트진스키 38점 합작 대한한공, 5연승 신바람 OK저축은행 꺾고... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122516432383049
-- [승리뷰] 한국가스공사 강혁 감독 “이주영이 나를 웃게 한다.” (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065598933924265
-- '비니시우스가 어쩌다 임대 매물로...' 6년 재계약 잉크도 안 말랐는데... (osen.co.kr) http://www.osen.co.kr/article/G1112927624
-- 매혹적이야, 자꾸만 보게 되는 '김예인 치어리더' [치얼UP영상] (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122315182933291
-- 이주영 개인 최다 29점, 대역전승 한국가스공사…연승의 땅 '창원'에서 ... (dgmbc.com) https://dgmbc.com/NewsArticle/881007
-- [AI상보] 대한항공, OK저축은행 3-1 꺾고 5연승·선두 탈환…정지석·러... (newspim.com) https://www.newspim.com/news/view/20261225000108
-- 구속은 여전히 건재, 구종은 더 다양해졌다? 37세 스가노, 다시 요미우리... (isplus.com) https://isplus.com/article/view/isp202612250076
-- 돌아온 정지석, 역대 300호 트리플크라운…5연승 대한항공 선두 올라서 (hani.co.kr) https://www.hani.co.kr/arti/sports/volleyball/1293709.html
-- "떡볶이 먹고 싶다" 크리스마스에 한국 찾은 日스타 오사카 나오미... 韓... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/25/2026122515474020277
-- [오피셜] '딜레스볼' 중원 맡을 허승찬, 충북청주와 재계약…2027시즌도... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1751433
-- ‘부상 딛고 선발, 트리플크라운으로 화답’ 정지석 날아오른 대한항공... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261225504809
-- 삼성 맥컬러, 독감으로 성탄절 S-더비 결장… 양 팀 사령탑 반응은 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898420
-- [AI상보] '이정현·켐바오·오브라이언트 삼각편대 56점 합작' 소노, 현... (newspim.com) https://www.newspim.com/news/view/20261225000105
-- 가스공사, '수퍼루키' 이주영 29점 폭발…LG 6연승 저지 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008909832&plink=ORI&cooper=NAVER
+- 일본 축구 높은 콧대, 한국 국가대표에 완전히 꺾였다! '분데스 2위 센터... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102794
+- 인기 골프 프로 이보람, 월드인플루언서협회 합류 (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=333247
+- 한국 축구 대충격! EPL 역사 뿌리뽑힌다…韓 프리미어리거 전멸 위기, '... (xportsnews.com) https://www.xportsnews.com/article/2232255
+- 정지석 17점 트리플크라운…대한항공, OK저축은행 꺾고 5연승 단독 선두 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855172
+- '이주영 29점·3점슛 7개' 한국가스공사, LG 77-72 제압…17점 열세 뒤집... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855171
+- 프로골프부터 산업·KPOP까지, 경희 골프人이 만든 새로운 미래 (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026806
+- 선발 돌아온 정지석 ‘트리플크라운’…대한항공, OK저축은행 꺾고 ‘파... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612251802003?pt=nv
+- 서태지부터 BTS·김연경까지…특별기획 ‘팬덤’이 조명한 팬심의 힘 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261225505211
+- KIA, 삼성 제치고 7주 만에 KBO 리그 구단 관심도 1위 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898427
+- [오피셜] "충북청주는 선생님 같은 존재" 믿음에 보답하고픈 '로컬보이... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/25/2026122517442650293
+- 손흥민 , 해외파 스포츠 인물 관심도 10주 연속 1위 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898426
+- [바코 인사이드] "기적 아닌 실력으로 증명하겠다" 인성여고 조수아의 ... (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065602876306215
+- GS칼텍스, 정관장 4연승 저지…올 시즌 최단 71분 만에 완승 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008909872&plink=ORI&cooper=NAVER
+- [기록] ‘ KBL 새 역사 썼다!’ 워니, 앨버트 화이트 제치고 트리플더블... () https://m.sports.naver.com/basketball/article/065/0000306820
+- 310억 포기하고 미국 가려면 '4년 최소 2300만 달러'…김주원 앞에 놓인... (maniareport.com) https://www.maniareport.com/view.php?ud=20261225174348984791b55a0d56_19
+- '11억 질렀다' 대만 국가대표는 어떻게 한화에 오게 되었나…홈런이 류... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122509201256190
+- "아직도 당신에게 너무 화가 나!" 펩→클롭에게 보낸 깜짝 X-마스 음성메... (sportschosun.com) https://www.sportschosun.com/football/2026-12-25/202612250100146880011033
+- [프로 배구 중간순위] 25일 (yna.co.kr) https://www.yna.co.kr/view/AKR20261203196269007?input=1195m
+- 유명 골프 프로 이원비, 인사동에 뜬 이유는? 뭘까? (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=333243
+- "한국 무너뜨리고 영웅될 것" 日 초신성 끝내 내보낸다...'이강인 스승'... (sportschosun.com) https://www.sportschosun.com/football/2026-12-25/202612250100146390010999
+- 손흥민 위엄 제대로다! '파라오' 살라도 손흥민 을 의식했었다...' 손흥민 ... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102793
+- 브룩스, 소노의 성탄절 선물? 웃음꽃 핀 켐바오 [ KBL ] (newsq.co.kr) https://www.newsq.co.kr/news/articleView.html?idxno=501514
+- 서브에 당했던 GS칼텍스, 이번엔 서브로 갚았다…정관장 완파하며 선두... (sportsseoul.com) https://www.sportsseoul.com/news/read/1658759?ref=naver
+- '범실 단 3개' GS칼텍스, 정관장 4연승 저지…대한항공은 선두 도약(종합... (newsis.com) https://www.newsis.com/view/NISX20261225_0003924041
+- 대한항공, OK저축은행 꺾고 5연승…선두 도약 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000098213
+- '실바 19점' GS칼텍스, 정관장에 3-0 완승…선두 도로공사 추격 (stoo.com) http://www.stoo.com/article.php?aid=110546172551
+- "한국 107억 내놔!" 또 나오나? '메시도 없는' 아르헨, 새해 3월 아시아... (xportsnews.com) https://www.xportsnews.com/article/2232248
+- [프로 배구 전적] 25일 (yna.co.kr) https://www.yna.co.kr/view/AKR20261225050500007?input=1195m
+- 빅리그 78승의 훈장… 류현진, MLB ‘평생 출입증’ 손에 넣었다 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261225505004
+- '와 범실 단 3개' GS칼텍스 79분 만에 3대0 완파→1위팀 맹추격, 쿠바 특... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122517085152980

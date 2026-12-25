@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-25T17:10:46.592577+09:00",
+ "updated": "2026-12-25T18:08:34.441738+09:00",
  "car": [
   {
    "name": "전기차",
-   "count": 46,
+   "count": 43,
    "items": [
+    {
+     "title": "中 전기차 무섭게 팔려나가더니…결국 벌어진 '대역전'",
+     "link": "https://www.hankyung.com/article/2026122523881",
+     "t": "2026-12-25T17:38:00+09:00",
+     "by": "hankyung.com"
+    },
     {
      "title": "내년 유가, 전쟁 전 ‘70~80달러’로 돌아갈까…중국 전기차 ·비축유가...",
      "link": "https://www.hani.co.kr/arti/economy/economy_general/1293707.html",
@@ -28,18 +34,12 @@
      "link": "https://www.joongang.co.kr/article/25490825",
      "t": "2026-12-25T15:21:00+09:00",
      "by": "joongang.co.kr"
-    },
-    {
-     "title": "도로 위 달리는 포르쉐 2대 중 1대는 ‘전기차’…전동화 가속",
-     "link": "https://www.hankookilbo.com/news/article/A2026122513060003461?did=NA",
-     "t": "2026-12-25T13:15:00+09:00",
-     "by": "hankookilbo.com"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 34,
+   "count": 33,
    "items": [
     {
      "title": "제주도, 현대차 등 5개사와 자율주행 실증·안전 관리 체계 구축",
@@ -114,6 +114,18 @@
    "count": 31,
    "items": [
     {
+     "title": "미국의 대중국 반도체 수출 통제, 한국경제의 운명은?",
+     "link": "http://www.tongilnews.com/news/articleView.html?idxno=218691",
+     "t": "2026-12-25T17:36:00+09:00",
+     "by": "tongilnews.com"
+    },
+    {
+     "title": "\"韓반도체, 중국이 쉽게 추격할 수 없어…기술선점 효과 강력\"",
+     "link": "https://www.mk.co.kr/article/12243017",
+     "t": "2026-12-25T17:32:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
      "title": "SK하이닉스, AI·반도체 펀드에 13조4천억 출자…내년 분기별 납입",
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=890557",
      "t": "2026-12-25T16:38:00+09:00",
@@ -130,18 +142,6 @@
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/25/2026122550037.html",
      "t": "2026-12-25T13:50:00+09:00",
      "by": "biz.newdaily.co.kr"
-    },
-    {
-     "title": "[머니플로우] 반도체 레버리지 빼고 앤트로픽·보안·로봇…‘3년만의 ...",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065580260920884",
-     "t": "2026-12-25T11:46:00+09:00",
-     "by": "megaeconomy.co.kr"
-    },
-    {
-     "title": "트럼프 \"대중 반도체 수출통제법, 대통령 재량권 행사\"",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124941",
-     "t": "2026-12-25T09:44:00+09:00",
-     "by": "4th.kr"
     }
    ]
   },
@@ -149,6 +149,12 @@
    "name": "로봇",
    "count": 19,
    "items": [
+    {
+     "title": "비트텐서·버추얼 프로토콜 상승…블록체인 로봇 경제 열린다",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517930",
+     "t": "2026-12-25T17:26:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
     {
      "title": "약사 퇴근하면 로봇이 약장 점검…약국에 들어온 피지컬 AI [더긱스]",
      "link": "https://www.donga.com/news/It/article/all/20261224/135255973/2",
@@ -172,48 +178,42 @@
      "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174336",
      "t": "2026-12-25T08:54:00+09:00",
      "by": "choicenews.co.kr"
-    },
-    {
-     "title": "로봇 기대에 뛴 현대차·기아…추가 상승 열쇠는 '본업 경쟁력'[stock&톡...",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026122314505677653",
-     "t": "2026-12-25T07:06:00+09:00",
-     "by": "newsway.co.kr"
     }
    ]
   },
   {
-   "name": "투자",
-   "count": 17,
+   "name": "닛산",
+   "count": 16,
    "items": [
     {
-     "title": "투자 한파, 내수 부진에 올해 스타트업 258곳 폐업... 4년 새 2배 폭증",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/25/OLFS2ZBXEZGWNCRX6YWUG774PY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-25T15:10:00+09:00",
-     "by": "chosun.com"
+     "title": "“계속 엔진을 만듭시다”…‘70년 라이벌’ 도요타-닛산은 왜 손 잡으...",
+     "link": "https://www.hani.co.kr/arti/international/international_general/1293720.html",
+     "t": "2026-12-25T17:58:00+09:00",
+     "by": "hani.co.kr"
     },
     {
-     "title": "AI 인프라 투자 늘리는 현대차…새 먹거리 잡을까",
-     "link": "https://news.bizwatch.co.kr/article/industry/2026/12/22/0032",
-     "t": "2026-12-25T15:00:00+09:00",
-     "by": "bizwatch.co.kr"
-    },
-    {
-     "title": "반도체로 번 돈 다시 AI에 베팅 … 외신도 SK하이닉스 '13조원 투자' 주...",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/25/2026122550037.html",
-     "t": "2026-12-25T13:50:00+09:00",
+     "title": "韓 떠나는 혼다, 닛산과 다시 손잡나 … 中 공세에 日 자동차업계 합종...",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/25/2026122550076.html",
+     "t": "2026-12-25T16:34:00+09:00",
      "by": "biz.newdaily.co.kr"
     },
     {
-     "title": "일본, 5년간 민관 160조 엔 '초대형 성장 투자' 시동…정부만 38조 엔",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855057",
-     "t": "2026-12-25T08:08:00+09:00",
-     "by": "jemin.com"
+     "title": "70년 앙숙 도요타에 손 내민 닛산…혼다와는 합병 재추진",
+     "link": "https://www.sedaily.com/article/20130943?ref=naver",
+     "t": "2026-12-25T15:15:00+09:00",
+     "by": "sedaily.com"
     },
     {
-     "title": "[2026 키워드-데이터센터] AI 연산 수요에 車는 투자, 조선·철강은 수주",
-     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315922",
-     "t": "2026-12-25T08:00:00+09:00",
-     "by": "fetv.co.kr"
+     "title": "중국차 공세에 무너진 닛산…도요타·혼다와 동시 협상",
+     "link": "https://www.hankyung.com/article/2026122521457",
+     "t": "2026-12-25T14:41:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "\"日혼다, 닛산에 출자 협의…장래 경영 통합 가능성도 논의\"",
+     "link": "https://www.yna.co.kr/view/AKR20261225036900073?input=1195m",
+     "t": "2026-12-25T14:20:00+09:00",
+     "by": "yna.co.kr"
     }
    ]
   }
@@ -221,7 +221,7 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 22,
+   "count": 20,
    "items": [
     {
      "title": "성탄 전야 음주차량에 오토바이 운전자 참변…음주운전 줄어도 ‘만취’...",
@@ -231,6 +231,12 @@
     },
     {
      "title": "[속보] 원주서 음주운전 차량 중앙선 침범… 오토바이 운전자 숨져",
+     "link": "https://www.kwnews.co.kr/article/20261225500014",
+     "t": "2026-12-25T12:18:00+09:00",
+     "by": "kwnews.co.kr"
+    },
+    {
+     "title": "원주서 음주운전 차량 중앙선 침범… 오토바이 운전자 숨져",
      "link": "https://www.kwnews.co.kr/article/20261225500014",
      "t": "2026-12-25T12:18:00+09:00",
      "by": "kwnews.co.kr"
@@ -246,12 +252,6 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3792875",
      "t": "2026-12-25T09:50:00+09:00",
      "by": "gukjenews.com"
-    },
-    {
-     "title": "원주서 음주운전 마세라티에 50대 오토바이 운전자 참변",
-     "link": "https://www.kmib.co.kr/article/20261225500035",
-     "t": "2026-12-25T09:32:00+09:00",
-     "by": "kmib.co.kr"
     }
    ]
   },

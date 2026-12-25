@@ -1,55 +1,55 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-25 09:08 (한국 시간)
+갱신: 2026-12-25 10:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- '혼전임신' 가비, ♥로브와 '커플사진' 최초공개 "잘 살겠다" 당당 '럽... (기사 10건) https://news.nate.com/view/20261224n31747
+- '혼전임신' 가비, ♥로브와 '커플사진' 최초공개 "잘 살겠다" 당당 '럽... (기사 11건) https://news.nate.com/view/20261224n31747
 - '성형 의혹' 오나라, 시상식 직후 올린 영상 보니…비빔밥 먹방 "처묵... (기사 6건) https://news.nate.com/view/20261224n29511
 - 보아, 무대 제대로 찢었다…2002년 그 노래 'No.1'으로 '2026 SBS ... (기사 2건) https://news.nate.com/view/20261224n30080
-- 160만 원 의자에 1억 그림이 툭…'BTS' 뷔가 공개한 142억 '그사세' ... (기사 1건) https://news.nate.com/view/20261224n32322
 - [속보] 이상민, "40억 빚 대위변제" 이혜영 주장 정면 반박…"모두 사... (기사 2건) https://news.nate.com/view/20261224n27293
 - 서태지, 안타까운 근황 "부모님 기억 잃어 직접 돌봄 중"…은퇴설엔 선 그... (기사 1건) https://news.nate.com/view/20261224n28405
-- 차승원, '발연기 논란' 겪었던 설현 극찬…"이번 작품 최대 수혜자" (편스... (기사 2건) https://news.nate.com/view/20261224n31300
-- "눈치챈 분들 있을 것"…가비 영상에 나오던 그 남자, 예비 신랑이었다 (기사 1건) https://news.nate.com/view/20261224n29466
-- "돈이 원수다" "이제 쉬셨으면" '경도인지장애 고백' 전원주, 또 우려 쏟아... (기사 1건) https://news.nate.com/view/20261224n31122
 - [ST포토] 아이브 장원영, 얇아도 너무 얇은 허리 (기사 2건) https://news.nate.com/view/20261224n18438
-- 송재희♥지소연, 4년 산 '한강뷰 집' 떠나는 속사정…"집값 엄청 올라, 70... (기사 1건) https://news.nate.com/view/20261224n31490
 - '양재웅과 결혼 연기' 하니, 前남친 김준수와 10년 만에 재회하나 [MD이슈... (기사 1건) https://news.nate.com/view/20261224n26149
 - "에일리, 돈 관리 못 해·게임 현질"…이혼 후 재조명된 최시훈의 경제관 ... (기사 2건) https://news.nate.com/view/20261224n03082
 - 34기 영숙, 알고 보니 성형미녀였다…"에라 모르겠다" 사진 공개 (기사 2건) https://news.nate.com/view/20261224n18695
-- 고경표, 음주운전하다 청소차 들이받았지만 법정 안 서고 벌금형 (기사 1건) https://news.nate.com/view/20261224n28149
-- "내 자신 너무 싫어" 이지아, 눈물 고백 '결국'…48세 돌싱 삶 뭐길래 (기사 1건) https://news.nate.com/view/20261224n28648
 - '이아미♥' 이민우, 둘째 딸 벌써 이렇게 컸어?…첫 크리스마스 가족사진 ... (기사 1건) https://news.nate.com/view/20261224n29773
 - 에스파 카리나 '심쿵 산타 카리나'[포토엔HD] (기사 1건) https://news.nate.com/view/20261224n18795
-- '미스터트롯4' 박시환, '슈스케5' 준우승 후 생활고···장윤정 노래... (기사 1건) https://news.nate.com/view/20261224n32435
-- "너 때문에 내연녀랑 연락 끊겼다" 출산한 아내 앞 엉엉 운 남편…'이숙캠'... (기사 9건) https://news.nate.com/view/20261225n00074
+- '미스터트롯4' 박시환, '슈스케5' 준우승 후 생활고···장윤정 노래... (기사 2건) https://news.nate.com/view/20261224n32435
+- "너 때문에 내연녀랑 연락 끊겼다" 출산한 아내 앞 엉엉 운 남편…'이숙캠'... (기사 11건) https://news.nate.com/view/20261225n00074
+- '43kg' 이정현, 살 안 찌는 체질인데…"배꼽티 입으려 탄수화물 끊어" (기사 1건) https://news.nate.com/view/20261224n31902
+- 설현 "공유, 헬스장 가면 늘 있어…시끄럽다고 장난" (기사 1건) https://news.nate.com/view/20261224n31351
+- [TVis] 차승원, 39년 차 몸매 비결 "짜장 라면 3년째 안 먹어…하루 헬스... (기사 1건) https://news.nate.com/view/20261224n32438
+- "뭘 보정한 건지" 최시원, '서강대교 행진' 사진에 AI 워터마크? (기사 1건) https://news.nate.com/view/20261225n01882
+- '♥의사' 남편에겐 "기적"…염증 수치와 싸운 강성연, 7개월 뒤엔 "크... (기사 1건) https://news.nate.com/view/20261225n01951
+- "월 2만원 약속 깨졌다"…이지영, '연 46만원' 반발해 인강 공급 중단 (기사 1건) https://news.nate.com/view/20261225n01844
+- "너무 잘생겨서 부담"…이정현, 미남 톱스타와의 아찔한 '과거 썸' 폭로 [... (기사 1건) https://news.nate.com/view/20261225n01778
 
 ## 최근 연예 기사
+- "빨리 결혼하고 싶다"…블랙핑크 리사, '태국 차은우'와 n차 열애설 속 의미심장 발언 (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFBVRERnZHJlajQ1aFFJV0s0bFlSN1BzN19TVS1ocW4taEN5UnNoem5IZjF5TXhZUDFPZDhHTnRPUEpyNTZ6ZHhnLVVYbG1NVU1iTUxfT0pxRFc5U1ZPbTgxM01nSVpFSENaaFQxbGtXaVc?oc=5
+- ‘효녀 구복이’ 김시은, 첫 타이틀롤 도전… 천덕꾸러기 막내딸로 변신 (천지일보) https://news.google.com/rss/articles/CBMiakFVX3lxTE82R1R2QUhIZmlSbU44WXJUZzZQWHZzaEhDeUxIME84UHFCbFI1NXhwNUZya1VpbGNQWkZIZjNWMmdYQ3ZpdDB2UzlPMUlJc01tTUJWcWx0UUczaWRmcDI2UjJCenhVZXNJMVE?oc=5
+- 타블로, 예능 출연 얼마나 힘들었길래…“그냥 죽고 싶었어” 소속사 대표 앞에서 눈물 ('에픽하이') (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RVl9xTWZtREo1VFV6bHJ3RjBFdlpLWlYteTBSTXI4OW80R0wxLWpuazhwdFFWajR3NGhmVno4UGh0dnJRZ2JDbEZQc19INUxRSXN5Zw?oc=5
+- 조우현·권도연, 예고편만 24만뷰… 트롯남매의 성탄절 듀엣 (천지일보) https://news.google.com/rss/articles/CBMiakFVX3lxTE1UTENwVFJUblliaXMzOS1PUzdPeGpTM19xajNXQk8xRVpIMS00YkhJRjFWTVc4UlktcC1DNlI0RGJ3N09haVBySm00cE9GOEEzX0ZWaC1VVDJrUmtMd0wxcU92YXJ3d25DdHc?oc=5
+- 앤더블, '착한 어린이로 살아남는 법'..자체 콘텐츠서 예능감 대방출 (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZZnhPcnYtRGR2M1ZpRndPdV9iM1lHOVh3emJnejNsczRiSTdxNDgzRTZZczNCaDRlMGE1Sm5KQUdxcHp4azlJRDUzaFNCRjJkWmVzMQ?oc=5
+- ’100일의 거짓말’·’지금 불륜이 문제가 아닙니다’…타임 ’올해의 K-드라마’ (연합뉴스TV) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DS05QUlN2SWZrMVczZzExcjg3OWxoeWlSRnlwWGg3NmhkOElJZV93WkEzVnBZYjJvU0xrZjQ4dzV5cWdFaDBPQVFZanpfZVc4WHNKa3REQ3o4ZDlIbTZrR0YxVkJwMlU?oc=5
+- 허경환, '미우새'서 예비 신부와 첫 만남·결혼 결심 계기 첫 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE15SU9yMktHZWw2cWVVenFlaDBiOHNUQURXc1VBN1d0V05SLTBRbWtBZDAwUllkUkFjd0Nva1NLa0JVVDg3VTl3VldkSG5NZG52Y05xeUhQSktNZUVJTUNORFozdG1IZw?oc=5
+- 민자도 동구도 끌려 나가 맞았다…드라마 속 학교는 오늘도 가난한 아이에 상처를 준다 [敎플릭스] (헤럴드경제) https://news.google.com/rss/articles/CBMiVkFVX3lxTE45NW1SZzhsTHJVUm1tSGVmRlktU2hadFJDZXBOdm5hODJndEVzX2l3djB6SGgtZUlmbVIyVmU0ejBBZkpXY29fS0YzS0FrSi1sZjVRV0VR?oc=5
+- ‘굿파트너2’ 장나라·김혜윤, 엇갈린 신념…최홍일의 이혼이 불러온 파장 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE5wM2VLX2RmekhYTWIwZzkzQ0QwbUtXcVNJeWhSMTJyZ3JBTldHMGIzZ2VLTnNyZURZczBQNlJHWm9TQ1lMY2xMbEF4SW5BZmFXOHRxbGNVVmwwM2t3UVk3WVZ3a2FHeDF4SG9xb3lB?oc=5
+- ‘미스터트롯4’ 용접공도 슈스케 스타도 올하트…시청률 11.9% (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE5Ddk9qRXJxWG9xTWwzMzN3RGRxYjRXWnVrNXNocWZmZHdHSi1EVmlPaXZWN3NRbC0wbjNvRnMyQVNQcHRZbE0yejRzaUFGX3A0VnhKdTlReFNFWlRTeGU2cmlYS2FMQ0xEYUE?oc=5
+- 가비♥로브, 결혼+임신 발표 후 데이트 사진 대방출…3살 연상연하 (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE81VUtuYlp5ZkstSUdvbnRLNWtkcDFxVTJkcWxVbEZVRGRmaDMtY1V4M2pFQWFMQW1YeS16SjRnNkNWYjEyZDJjT012cDI2STRzYXFTR19TSDZmYXNMNU8xbjVZTjF5aldHVXVUMzh1UUlhU28zWlNoZjZUcw?oc=5
+- 허경환 예비신부 공개...러브스토리 최초 고백 (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE02cDBodEI5d0tqQmRiQlhRbS04YUpEMm1Ba21RRUtnWUtfcHhtNF9YdUx4bEVpWnNueXJraEUySXlicTd5a0o5UzYyQWZKWWdxMmN2Y3h3NVpZeE5xcWYyRElEekotT3ExVV9ndzlwTQ?oc=5
+- 허경환 결혼 발표 뒷이야기 미우새서 최초 공개 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9SM0c4TmJxWlgwU1JnY3VIcmFSQzEzeGVSRnlMTXo2SUJGLVRDb18wekI2MURtM2dwVmhfTHhaUHYxRnZ4Y1ZDSzB3dw?oc=5
+- 댄서 가비, 결혼·임신 발표…예비신랑은 3살 연하 가수 로브 (www.edaily.co.kr) https://news.google.com/rss/articles/CBMigAFBVV95cUxQM1JJU1lUN3FwVVVSSTFZdi1KaEp5Y2dBSjBCUGZ2NjEzRS1qSFM2UlZ6NW1mX0p0Z0NzYld0ZzNLUXlJY2xCUzRkVFlwV2pidE83QmVkTWlFaEw2T2hZcUh2aUFSQTBLaWFwQk92Q3VlTC13bkxXRGVmZFVlX1MzRw?oc=5
+- ‘너의 그라운드’ 한효주·공명, 첫사랑과 재기 둘러싼 야구계 승부 시작 (천지일보) https://news.google.com/rss/articles/CBMiakFVX3lxTE1zbEo2Zl9QMmNVMkExdmVkSng4Y29hUXRZTHlEM0JXYW01cDBNSHlyTF9pdVlWYTNxY2RLZlEtUWk0SGtjN09qLVkyeFpPeGltdnJzbUJ0WFpGb0QzX1g4eGI5d1N3MF80M1E?oc=5
+- ‘결혼+임신’ 허경환, 예비 신부 정체 공개 (미우새) (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HWmtJSnZPWHBuMjU0NTVMeGxoNEhoVGRoelhYRmhaS1dtRkZBUWh5SFNrdzFRV0ZWak5ESVRhZHlidml0X29SNW9hTm9Jc3RyTS1TdmVJdi1zdTBMeG5sTg?oc=5
+- ‘전참시’ 김성규, 인생 첫 예능 출연..리센느 팬심에 85도 숯가마까지 (브레이크뉴스) https://news.google.com/rss/articles/CBMiQkFVX3lxTE5WdFh1djAtSlQ4QTFiUVpFSWZvSUM1b0diTDB1a25xSndzaFhWemdSLXZCdG9jY0tid3poYzNXNE5HUQ?oc=5
+- 토탈셋, 첫 패밀리 콘서트 성료...진성-오유진 한 무대에 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE43VUxPVV9FNmFkaHA2NUNacjVxczR5bmdFWlpFRGlBdU9xV2x5dXppRHdaeGVacGI4eVptVEk0OE5KMy1rQjBaRXoyLUlpWFo0bzBWeFQ2ekZkOENST0IySkpjQVloQQ?oc=5
+- 슈퍼주니어-D&E, 정규 2집 콘셉트 포토 공개…청량-시크 매력 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MbnlISkktLXdmVlpIYWdtNFFqeWRoV2NudnFZdTJQQ0FHazBwVFZOcC10T0pyTXp4R1gxeUd2M0hmaVVjRW5rQk82cHhwdTQ0TjFrd1lNcUlCbmswMUkxOHUxbjd5dw?oc=5
+- 예비신부는 누구?…'미우새' 허경환, 결혼·혼전임신 발표 뒷얘기 공개한다 (이데일리) https://news.google.com/rss/articles/CBMigAFBVV95cUxOLW9mMVVZUzFDeWQwRjdiRnhqX1FyeE9rWXZLY0FCdG9zUFpxT21zNnV2bFNmelVzMlJtN01JNVdscVdtVzBHQ2RXMDIyWVVETkQ4S1V4MEdqTXNTLUFzQm9LQVZTU19JZDJYMXFBajZldEpvQkJhOXVRMEloak93Rg?oc=5
+- '굿파트너2' 장나라, 최홍일과 만난 뒤 김혜윤에 뜻밖의 고백 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LYnpYbUR5RTRzU0J2V3RSVXp3a1JXZ0RFa3p4cDQ4bFdTb2xOSHVnSHo4YVNxVkZHN0hXTVF0MkJ0TnBYVDd3NlhzMHRwazZuZkU3RGNkNmE5V0lnWXVXMzhnUjNXQQ?oc=5
+- '굿파트너2' 장나라, 김혜윤 아빠 부탁에 울컥 (아이즈(ize)) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SM3ZNdDBRUURIS243ZlQ2MGpJZHNwWjR1ajl1eUlrUlV6djZhclZRam9Ddm1oRTRKV1hSSEh2bUNKNW9xRHhaa0FXQ3J0T18tZ3Y1SHlRSE9KTXY2Y21iaFNKeVdCUdIBakFVX3lxTE5wYXJPNkktWW5PRkVtSm5uSlVtUFQ5dzhvc0MxT2ExYW1OM1RNemFMdzJyemJIMkcxb2RGdk8xdXpfS3l4RDV0WVlwRGRUa3Y2dGk2OGxlaUNQdFJESGFKdk54QVMyOURxNWc?oc=5
+- 보아, 'SBS 가요대전' 18년만 출격…퀸 존재감 입증 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4c2JtMnRrd1JUQXVBOWlEMmZBZXlBTndMRG44LUhVcl9KNmdMUTJ5UlFZVG4zMFpuRWRESDkwaGlhXzd6bUF0cFloWlE3UGVPalpDX1hHb01kenM5NkloQWNxTkRzZw?oc=5
+- "포레스텔라가 축가 해주면 안 돼?"…솔비, 조민규의 깜짝 `결혼행진곡` 선물에 감동 폭발 [홈즈] (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTFByRmMxY0N1MklZSUhINTNEeDVMWUpic055TlJSN1RCamVMcTZ0RnBGSF9rWVR4Zm82R2NtVFJYeHpOWFQ1T1Ewc21oaml6cGVNWHNYS3ljVjBpY0pGUmVvaQ?oc=5
+- '편스토랑' 차승원, 김설현 연기 극찬 “나 깜짝 놀랐다” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NaW9LSGo5VjZmWGVySFRNTzVKZG1xSFhBcHFsY0cwTncwa2ZUVHFoMllGQ0E3cmItd2FsTktXUVFoeTdGTHB2WVlpQTNNWVRCU09tSW1JTXJ4LThsRHBDel9ZUGQ1Zw?oc=5
+- 허경환, 예비 신부 임신 공개-‘미우새’ 발칵-혹시 떡밥? (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTE1xZzhKRkE5X2xjWHVIRHExbzB1MlNibFRLdkxzaklkNVd0YXpwTkhGSEpmc1l1b0llMU55V1ZKY0MzNzQta2VWMEk1Rno5WHdCaDNpeXVjU3ZxWTFjOUIyS1hIbElEcFRwckdSRGd3?oc=5
+- 앤더블, 크리스마스 영상 ‘착한 어린이로 살아남는 법’ 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hTDAtQVpuczBKT3A3dWZXNktDUkxwb2VGUFFob3pHZW9tTmF0Z210QUxjVTdIN3ZBQkQwYlZEWnhhLW05RDZXbVZkd2lOSVdGajY1eEtSSjdkVVBzQm5lWDJNVXBtUQ?oc=5
 - ‘결혼·2세 겹경사’ 허경환, 예비 신부 정체 최초 공개 (미우새) (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE1VR2xwVUhvZ0hPXzQwUVhIeTg4a1VPdmprYnA5MW9vbk51Smp1ck5SM2o2Q0tnNWlMdm80cUhURllZWlVuQS1wTGFweTN6SlBhU2djYy1xRkkxQ25TR2c0SnByQzNFNGZOOGdJdUVR?oc=5
-- 워킷, 웹예능 ‘회사원 브라이언’과 협업…물류 현장 직무 체험 콘텐츠 공개 (매일경제) https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4RENXOFFiaWJ2WkdZa0dOT1Y0N2FnSEhPQ09YdEhCQWc5V1VLQkdmVURaY3pTRmZiZnY3dGU3M2ktaFpkN2k2YjZzZ3RicW0teVBXWS1B?oc=5
-- 넷플릭스 드라마 ‘천천히 강렬하게’ 화제성 전 부문 1위 (전남일보|진일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE44VEp1OGRmWlJSUk1xbDRzOEhhby1qX3V4bUNYUkdHR3JvWHotNkpydWQ1SE5zUkFpRElZUjhCUXZWNzVtWHQ0eC1YY25BY2g4S3drTy16MTNXWFg0RVQ3SERyNmZGWHNIMkJ5T1BSdw?oc=5
-- '유부남' 된 허경환, '결혼+2세 임신' 비하인드 공개 ('미우새') (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPbUhESlFTQzNkZzQzdVpGYk5iUHpoRnRyOU91aUNvOUZlMmN3czhLRXJyemk3R25oOG1nWXduQlVYUWNTbG9zRGZIMHVoRnBoY1owVnFTaU5pX2FvYWpJQUtBbzlGb0Njd3BrT1Y4LXhBYnJNM1lVYzg0S1RUdTh1S1IzeTg?oc=5
-- 가비, 로브와 결혼·임신 발표-오작교 피넛에 축사 부탁 (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTFBYdzZYcDZfQkJCZTRjdi04TUZEVWhkNTlXNmZBdzljZkh1WFdDd2xXNVdYR2V1YVlnQ21LXzluQUZzSVNwaWtwSGxBUjVOeGctS2QzalBxZDNYOHM0OS1UcGtiQVExbHYwY3MwWnp3?oc=5
-- 박재현·류지혁→문정빈·황성빈 'KBO스타' 8인, '1박 2일' 출격 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qY3VWdE1aakpRckl6ZWpmZ0ZsaHowajJ1QjdiNUJuVWxxeE40UmxkcFRNdVdndXZWcXVlaXdELUdqVHh5cFNNeVFnZ1h2aVJ2ZHdpRWw2NEpQRjJOLWZGTS1HeDQ2QQ?oc=5
-- 이 사람이었어?…가비, '3살 연하♥' 로브와 열애 티냈나? 과거 SNS 게시물 '재조명'[이슈S] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE1pQXdoWGFFT2dsYU1veTVmOEEtYlVLTWlMc2d5cUxaWkFpd1RIeURhWkVhRjh0R1A5QlpNNjkzVG9uUHFsTTExdUNNc1BMWVdJNFJ5SFNwN0JKRzY4eFRiVWtZV0NibFg2ajhQak5TU3o?oc=5
-- 나성범→황성빈, 야구장 밖에선 이런 모습?…반전 예능감 (1박2일) (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE1zaVh4VV9SWmZYMGpZNG14UzBTMnlFOVh1ZU5TOVFkSk1wTTlaTndZNk9uYkxUU25pTHp6ZDNwVzVEc1NpZGgzOGhpZ0JzUzNnejFUMmVsbG52LWd4RHczNEs3WldPSVFmN3FvOElB?oc=5
-- '결혼·임신' 가비♥로브, 오작교는 라치카 피넛…"언니 고마워요" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxNeUo0amEtVDltTXVLaVg0SE9ENXNFMmJsWi1VX3FjajhrQmY2S2EwTGtQSlJMTzFwLWN2ejRQUUJuUlg4cDUtWG8zSUk1RU44RlNEM3EzQ2twd1FsRm4zUTFhMmU5eTN0anpJbzJVa2w1ZXFBdGJjWVhuTW9NODlOY2lCaG0?oc=5
-- ‘가요대전 30th’ 아이들 미연·민니, 보아 ‘메리-크리’ 재해석 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kTlZjR19mYWliNk9vUVFsZk4weU0ydGs1a2NWdTlid1ZsLTFXeXdmV2JFNzNBS01QUm9VcllmLU45QUx5LS0wcU1DbWlUYUYweGdBdzZEclYxbEtHRVQ4OTRwbFFjQQ?oc=5
-- '전참시' 김성규, 첫 예능 출연…리센느 팬심부터 85도 숯가마 일상 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1yaEJzQndsQW5RalA2OEVvTUVyaG5RVXNzVFdobVlBU2pNTl92SDVKcUdtRXRSSHpYSmFLRWR0dkktcjFoa2c1T3pHR3hMQ3hfamhKVXVtVmFrSVl4WDNoVnRCZk0zQQ?oc=5
-- '결혼·2세 발표' 허경환, 하루 전 집부터 바꿨다…예비 신부와 첫 만남 최초 공개 ('미우새') (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YMUdSUGpWYUhrRHNfbmZOWG9ZSUNhYWdlX0dsN3ZXSUpYWVltZXJPemo3VDRZc0hyZUdDelVoeG9acGlTWEdydEE4X2doVHlXVkJqbg?oc=5
-- 김성규, 첫 예능 ‘전참시’서 올드카·숯가마 반전 일상 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE53VVJDRTI5eVhTREpIdnVUdk1wdmFmYzBsc0ZXOXlGeThkMzZicWxqSVJ3N3Y3aENxYlJnSTQtZ3kyUGJmYVJXVkpLYW5RVTRQV2FuNDg1Rk9Wc0pRYzRtNFFRTXp5RlcxbjczWmZWMG1Sdw?oc=5
-- [단독]황영웅 ‘청춘, 상영 중’ 유튜브 하이프 4일째 1위 (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTE9oNTJWVVhVZV9aanlhaTBQVnM4ZE5rWDQ0TnFMS1lWV2FmeWZLSkd3NTZTTWNRZGFDdVBzbHpIdHItR0VkMnAya1BlVnNscEh3dTRNeVhKNWhYT1R0NHM0M2ZvNHVpUGRrRWJr0gFvQVVfeXFMUHNnbkVCdnNXNDMtR0lpRnB4UFpaSGd4RnAzZWRxVkpSamZ1OE5sbkhQTW5GRXdIVVZtREdVaW5rd2xfRmRFTGU0VWp0c3RDdVViLXlUY3FVSExpM0lSbXpOaGtLckpqdFotQTRxckVv?oc=5
-- 결혼·임신 허경환, 예비신부 정체 공개…결혼 발표 전날 '불안하네' (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3WnV6VUpiRGtnSWFfbHhjQW8xRE1UdjA1SmYwb0k0V0cwWGkyanVaR0ZYWVhuLS1DRjluU0JDeWgzX0FULUQ3cnE4NG94UFBHdUNjdzNJV2dsYkRmYkZNZNIBeEFVX3lxTFBUeUw3TThxZnBQUnVhMFhsOWlteEdzZTlMM1dqempqQXVTNklZRS10eXdQUmNqQ0toZUR2RFdwWnlKRjluOWtURHhYUnFNeUNpekZ4Rnl6cEw4TWJLdVBONy1XeU5UXzNTWVZia0dMelZvb21YR21qbA?oc=5
-- 허경환, 46세에 결혼·2세 소식…예비 신부 정체 최초 공개 (미우새) (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE9JM2xLeTNJX1ZiaVNaYWFobUhPdTAxOGV6bzJfc3o4S05kWUVMZUROYVdubDRPY1h6dlFBcnZiSjBIUzFFaE5LWGVYU1FRekV0U094d1dVblpRTUw1U1ZHT2JBMnhsQjdtMmJjRHI3azNQN0N2SEpZM0VoZw?oc=5
-- 최시원·대학생 응원-자제했던 정치색 본격 부각 (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTE82dGxXbkV5bmtoUkVlbzllS25SNWZwYlVDVWt5OUxnMmlWWE9kQk9RLW5lNk5wSE1HZnNxVGRTRllWLUhpQXJ0THc2aWJHQnlXT0NFekhyOTZtY1lhRmhvWDZ0T1d4aGhQNkRlMURn?oc=5
-- V+ 음악중심 키스오브라이프, 연말 특집 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE82RDhoM3BPLW9jU1ZscHZqanllMzl1Rmo2anJZZEp0THBZNnI4TTJ3dUM4ZkhjYXp3X0dKRGVPQ2xqLWNZVjRFMUw0cGQzdjV6aWpHYUN0M0JHNGZHYzBNYWk5VDQ?oc=5
-- '결혼·2세 겹경사' 허경환, 예비 신부 정체·러브스토리 최초 공개 (뉴스버즈) https://news.google.com/rss/articles/CBMibEFVX3lxTE04UHVQV2E2RTNSSWFhYWNEcWlmN3NvUTdOZGNjQ3ZXdnprQTc0cDktZ2pDNGt2WnF6Njl2aGNNM21nZjJldGJiSG9ZLVJFVVNWSXB6YVJtNklzSHdmcnFIS0NMb2tRZ1A3V1JoMw?oc=5
-- [계층] 일본예능 기세로 기강잡는 여아이돌 (인벤) https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uSlpfazhyTlVpcVItdTY4SlJ5WUFHWkJnT3AtV1NTcFdRVXJ2MkVzTzNxY290eTQ2TFJ4a01mUGVSaXJ5T3lFRXdzWlNHZkFWUi1QZjk2eFlqWUZJ?oc=5
-- 온앤오프, 올블랙으로 컴백 예고 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2Y2tsc3M5OXFuOVZSZXNndEUxaUdMZUN5ZE04VGNtekxieFk5cWYtbDBVWjFWcHJSdW9ReEdleFRzWmtrWWw3cm9ERVZvXzNoM3VHQXJkNXZ5TE4wbmtIOFJsQTc?oc=5
-- (글로벌GNA) 원로 코미디언 방일수, 웃음과 나눔으로 이어가는 인생 (글로벌뉴스통신GNA) https://news.google.com/rss/articles/CBMidEFVX3lxTE1pMkRKVnBCWmFhbGgtNjYwT3QwVmlsRzhRTUQwOGs2d1otTnlWZTh4UDRia1pSclZBQ2dnYXFsRm9OZkVFbzJUWEJYbWRVdnJTTmtnbDlrZG5CaW9waWYzc0RGZHFONm1fcWwxTGRBeHRVamo5?oc=5
-- `혼전임신` 허경환, ♥예비신부 정체→첫만남 `미우새`서 다 밝힌다 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Cd3hGV1ZNdDhWOF9NRTJzcGx5MnBxUG9xcl9nbDNCdGluVUo5b3NYMXQtWFJRekRERUtCRDJZLWpJMTNqQ0tPYnJ2VTBQN0I0Y2tKN2JBNHV2Y1B6bHdRTWNUeExWQQ?oc=5
-- 피원하모니, 아리아나 그란데 'Santa Baby' 커버 영상 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9neDNZZkdpUUF4NFlQbjhlOEJTYTJ5NnZHQW5XVEF1eDBXRmk4QXpFRnBkM1RBTFdBWkh4ajQ1M2hpMGFGQldWLW16ZTYtU19NZlVuVzVZc0RnYTJELTJMZ3VWcFU3UQ?oc=5
-- 허경환, '임신' 예비 신부 정체 공개 [미우새] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9YTS1YRmR3QzdZakUwTGQtNEMzYW1BYUtOa0VBSWE5Z2JMc2t2Q1J0S3p5Y0dWTmstQXdsNDJFT3pGdUtxVnlYWnlubS1JUFVESUQ1Mk1IenpXd2dPakM3cGRuV1dHcWl2SXhTZmtkWDF2QVk?oc=5
-- 비비안 쿠시 임신 발표...사촌 언니 유리는 악플에 '최후통첩' (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTFB3bDdpLThUUGFPVHV6MC1obG54ZVMyZndjeHhEblV1a0NjNHhScXB0YmVpSzh6TmVQQjkzVE1wbGlsTmxMdzgyMk5PenZOZWZmQnEtTFVTMElvTmxtQXBDb1lHSTlodC03UGJ2TVI5WQ?oc=5
-- 온앤오프, 미니 10집 ‘NOCTURNE’ 첫 콘셉트 포토 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqOVE4VEFfQzNVYWo4LThrZ1Z3Si1tVTlNQ21aZHBzT1BZWjR3d0tsRzlJb2oxSVdQWDdyUUJSRDl4N3p2S0VENTlVb2VmVC0tVjFkVHlkR1JHWTJqN3RpLTBJNlAydw?oc=5
-- 대상은 4명 중 하나…’27.1%’ 소지섭→’상승세’ 장나라까지 볼거리 넘치는 ‘2026 SBS 연기대상’ (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DRC1jNDNyTWxUY08tYklsSWRKSFZTNU10LUVvUXJ2RkNnRW5PZ0gzZ0NYWHA0THZBQWp6eXhmS2ViOE9ZWlF0dDU2S3hQMC1nYmt0LVdFMnItMl9RLVFzbXBpWQ?oc=5
-- 허경환, 비연예인 연인 첫 만남…결혼 결심한 러브스토리 공개 (‘미우새’) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwU01lWjVMYmtCQzNzU3k3UXV2Y1dOVEM5YTdqSHE2MU5hek9Nd09rSHpkYVdfYThxWVI0Z0YxRUFDMm1GTnVTMW9xczNCekJXaFhKMWltd2Y1eXZjV0w0UW9yTQ?oc=5
-- 세븐틴 호시, 신곡 'TTEOKBOKKI' 깜짝 발매…작사·작곡 참여 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE45aUJKZXdGbFBRcUdZbWcwd242M09FOWVGNlZvNUFTY2VGRFdtTHhKeFR0bV9xaUtOd1N2TnRBMlpvNWIwOExXb2JTXzIwcUVVd2ZQRV9WTGxzQ0pkcllDYnp2UlU0QQ?oc=5
+- 워킷, 웹예능 '회사원 브라이언'과 협업…안전화·물류 현장 소개 (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmdHplLThGMWpaRy1rNHJMNkhwZmtGM1AxU1VIRURURDlvOVR3c1VrUnhlMmJyYWZFMmUxR2pwYU1YeU4tZV9zVUFQT2FBM2RRSDZIaXF1empJdw?oc=5
+- 'MBC 방송연예대상' 올해 베스트 커플은 누구?…투표 종료 디데이 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TQ0NnZzFNRnJSV3ppVkRLUThLdVd5aVNITWJmNXNsdFdJZ1otTm9qQ3FjbTBNdmFfN2p4Zzk0b19EVzAtcWw5bUZHOEFjTkZNYVFhYXlDclR6NE9GejNOaw?oc=5

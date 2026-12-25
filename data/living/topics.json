@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:08:29.517546+09:00",
+ "updated": "2026-12-25T10:08:38.516424+09:00",
  "topics": [
   {
    "name": "전기요금",
@@ -45,11 +45,17 @@
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 138,
+   "count": 137,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "부천원미지역자활센터·신한은행, 자활근로 참여자에 김장 김치 나눔",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=100149",
+     "t": "2026-12-25T09:36:00+09:00",
+     "by": "eroun.net"
+    },
     {
      "title": "임영웅 팬클럽 영웅시대, 나주 영아원에 김장 김치 기부",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309090",
@@ -73,19 +79,13 @@
      "link": "https://www.tenasia.co.kr/article/2026122403824",
      "t": "2026-12-24T21:00:00+09:00",
      "by": "tenasia.co.kr"
-    },
-    {
-     "title": "서울시, 원산지 속인 김장 재료 판매업소 등 6곳 적발",
-     "link": "http://www.breaknews.com/1264001",
-     "t": "2026-12-24T19:54:00+09:00",
-     "by": "breaknews.com"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 92,
+   "count": 89,
    "angles": [
     "주의",
     "절약"
@@ -126,7 +126,7 @@
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 24,
+   "count": 23,
    "angles": [
     "절약"
    ],
@@ -205,49 +205,9 @@
    ]
   },
   {
-   "name": "인테리어",
-   "kind": "인테리어·가구",
-   "count": 11,
-   "angles": [
-    "추천"
-   ],
-   "items": [
-    {
-     "title": "LX하우시스, 'LX Z:IN 플래그십'서 크리스마스·연말 인테리어 체험 행사",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364870",
-     "t": "2026-12-22T14:06:00+09:00",
-     "by": "biztribune.co.kr"
-    },
-    {
-     "title": "LX하우시스, 'LX Z:IN 플래그십'서 연말 체험형 인테리어 행사 개최",
-     "link": "https://www.kpinews.kr/newsView/1065587161969812",
-     "t": "2026-12-22T13:28:00+09:00",
-     "by": "kpinews.kr"
-    },
-    {
-     "title": "LX하우시스, '디아망 트리' 보고 3층서 주방 고르고…연말 인테리어 저...",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308113",
-     "t": "2026-12-22T12:18:00+09:00",
-     "by": "financialpost.co.kr"
-    },
-    {
-     "title": "시몬스, 쿠션감 살린 침대 프레임 '세딜' 선봬… 침실 인테리어 수요 공...",
-     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160424",
-     "t": "2026-12-22T11:50:00+09:00",
-     "by": "koreaittimes.com"
-    },
-    {
-     "title": "LX하우시스, 크리스마스·연말 맞아 인테리어 체험 행사 운영",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369348",
-     "t": "2026-12-22T11:12:00+09:00",
-     "by": "sisafocus.co.kr"
-    }
-   ]
-  },
-  {
    "name": "수납",
    "kind": "정리·수납",
-   "count": 8,
+   "count": 7,
    "angles": [],
    "items": [
     {
@@ -279,6 +239,44 @@
      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142848",
      "t": "2026-12-22T11:30:00+09:00",
      "by": "e-science.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "인테리어",
+   "kind": "인테리어·가구",
+   "count": 6,
+   "angles": [],
+   "items": [
+    {
+     "title": "LX하우시스, 'LX Z:IN 플래그십'서 크리스마스·연말 인테리어 체험 행사",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364870",
+     "t": "2026-12-22T14:06:00+09:00",
+     "by": "biztribune.co.kr"
+    },
+    {
+     "title": "LX하우시스, 'LX Z:IN 플래그십'서 연말 체험형 인테리어 행사 개최",
+     "link": "https://www.kpinews.kr/newsView/1065587161969812",
+     "t": "2026-12-22T13:28:00+09:00",
+     "by": "kpinews.kr"
+    },
+    {
+     "title": "LX하우시스, '디아망 트리' 보고 3층서 주방 고르고…연말 인테리어 저...",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308113",
+     "t": "2026-12-22T12:18:00+09:00",
+     "by": "financialpost.co.kr"
+    },
+    {
+     "title": "시몬스, 쿠션감 살린 침대 프레임 '세딜' 선봬… 침실 인테리어 수요 공...",
+     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160424",
+     "t": "2026-12-22T11:50:00+09:00",
+     "by": "koreaittimes.com"
+    },
+    {
+     "title": "LX하우시스, 크리스마스·연말 맞아 인테리어 체험 행사 운영",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369348",
+     "t": "2026-12-22T11:12:00+09:00",
+     "by": "sisafocus.co.kr"
     }
    ]
   },
@@ -720,6 +718,32 @@
    ]
   },
   {
+   "name": "조명",
+   "kind": "인테리어·가구",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "'동네 한 바퀴' 400회, 정몽주·최무선·박인로 고향 영천 조명",
+     "link": "https://www.nc.press/news/articleView.html?idxno=633987",
+     "t": "2026-12-25T09:30:00+09:00",
+     "by": "nc.press"
+    },
+    {
+     "title": "'현안 심층 조명' 제주와미래 정책이슈 발간",
+     "link": "https://www.jejusori.net/news/articleView.html?idxno=509637",
+     "t": "2026-12-24T13:52:00+09:00",
+     "by": "jejusori.net"
+    },
+    {
+     "title": "[주거 이모저모] 옛 공항고 270호 복합개발·3기 신도시 조명 기준·스마...",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106103",
+     "t": "2026-12-22T13:36:00+09:00",
+     "by": "dailypop.kr"
+    }
+   ]
+  },
+  {
    "name": "침대",
    "kind": "인테리어·가구",
    "count": 3,
@@ -788,26 +812,6 @@
      "link": "https://www.wikitree.co.kr/articles/1185883",
      "t": "2026-12-23T20:38:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "조명",
-   "kind": "인테리어·가구",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "'현안 심층 조명' 제주와미래 정책이슈 발간",
-     "link": "https://www.jejusori.net/news/articleView.html?idxno=509637",
-     "t": "2026-12-24T13:52:00+09:00",
-     "by": "jejusori.net"
-    },
-    {
-     "title": "[주거 이모저모] 옛 공항고 270호 복합개발·3기 신도시 조명 기준·스마...",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106103",
-     "t": "2026-12-22T13:36:00+09:00",
-     "by": "dailypop.kr"
     }
    ]
   },

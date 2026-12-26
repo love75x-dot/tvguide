@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-27T06:11:24.908743+09:00",
+ "updated": "2026-12-27T07:08:44.559048+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 62,
+   "count": 53,
    "items": [
+    {
+     "title": "[2026 금융 결산②] 역대급 실적에도 신뢰 '흔들'… 해킹 ·담합·가계빚 ...",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103902",
+     "t": "2026-12-27T06:56:00+09:00",
+     "by": "newsian.co.kr"
+    },
+    {
+     "title": "[아듀 2026] 전 국민이 해킹 대상… 줄줄이 뚫린 금융권",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003094",
+     "t": "2026-12-27T06:30:00+09:00",
+     "by": "it.chosun.com"
+    },
     {
      "title": "[AI 대격변 2026] AI 해킹 기승에 보안 AI 맞불…정책은 '징벌' 치우쳐",
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003769",
@@ -22,18 +34,6 @@
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210510",
      "t": "2026-12-26T21:00:00+09:00",
      "by": "dailysecu.com"
-    },
-    {
-     "title": "계속된 AI 해킹 에‥호주 정부 서비스 '셧다운'",
-     "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003318_37004.html",
-     "t": "2026-12-26T20:22:00+09:00",
-     "by": "imnews.imbc.com"
-    },
-    {
-     "title": "대학 겨냥 해킹 공격 잇따르자 교육부 \"해외 IP 제한하라\" 권고",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690132.html",
-     "t": "2026-12-26T18:36:00+09:00",
-     "by": "tvchosun.com"
     }
    ]
   },
@@ -75,8 +75,20 @@
   },
   {
    "name": "반도체",
-   "count": 19,
+   "count": 21,
    "items": [
+    {
+     "title": "[2027 대전망] 삼전·닉스, 여전히 '원픽'… 반도체 호황 더 간다",
+     "link": "https://news.dealsitetv.com/articles/180430",
+     "t": "2026-12-27T07:02:00+09:00",
+     "by": "dealsitetv.com"
+    },
+    {
+     "title": "[2026 키워드-성과급] 반도체 서 번진 산 업계 '보상 공식' 재편",
+     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315912",
+     "t": "2026-12-27T07:00:00+09:00",
+     "by": "fetv.co.kr"
+    },
     {
      "title": "[김지영의 칩이슈] 9년 뒤 물량까지 예약…AI 반도체 ‘공장 쟁탈전’",
      "link": "https://www.dt.co.kr/article/12102458?ref=naver",
@@ -94,18 +106,42 @@
      "link": "https://news-s.kr/view.html?id=L2612270126026e93",
      "t": "2026-12-27T01:34:00+09:00",
      "by": "news-s.kr"
+    }
+   ]
+  },
+  {
+   "name": "삼성전자",
+   "count": 12,
+   "items": [
+    {
+     "title": "[CES 2027] 삼성전자, AI 메모리 전면에…디스플레이·전기는 고객사 확...",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=144950",
+     "t": "2026-12-27T07:00:00+09:00",
+     "by": "popcornnews.net"
     },
     {
-     "title": "반도체 만 있는 게 아니다··· 한국 경제 '돌풍' 일으킨 또 다른 주역들",
-     "link": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308480",
-     "t": "2026-12-26T18:10:00+09:00",
-     "by": "greenpostkorea.co.kr"
+     "title": "삼성전자, 최대 75조원 더 푸나…내년 1월 주주환원에 쏠린 눈",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098650",
+     "t": "2026-12-26T18:04:00+09:00",
+     "by": "jnilbo.com"
     },
     {
-     "title": "ASML, 유럽 첫 시총 1조달러 기업 도전…AI 반도체 장비 독점 경쟁력 주...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855334",
-     "t": "2026-12-26T17:30:00+09:00",
+     "title": "삼성전자, 2027년 HBM 왕좌 탈환 전망…엔비디아 루빈 타고 SK하이닉스 ...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855314",
+     "t": "2026-12-26T14:42:00+09:00",
      "by": "jemin.com"
+    },
+    {
+     "title": "[이태희의 JOB채(114)] 삼성전자의 새 경쟁자 오픈AI, 인간이 AI를 외면하...",
+     "link": "https://www.news2day.co.kr/article/20261226500032",
+     "t": "2026-12-26T14:14:00+09:00",
+     "by": "news2day.co.kr"
+    },
+    {
+     "title": "“삼성전자, 갤럭시 스토어에 AI 앱 요약 기능 도입 추진”",
+     "link": "https://www.etnews.com/20261226000021",
+     "t": "2026-12-26T12:29:00+09:00",
+     "by": "etnews.com"
     }
    ]
   },
@@ -146,74 +182,38 @@
    ]
   },
   {
-   "name": "삼성전자",
-   "count": 11,
+   "name": "한컴 직원",
+   "count": 5,
    "items": [
     {
-     "title": "삼성전자, 최대 75조원 더 푸나…내년 1월 주주환원에 쏠린 눈",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098650",
-     "t": "2026-12-26T18:04:00+09:00",
-     "by": "jnilbo.com"
+     "title": "한컴, AI 직원 12명이 부른 크리스마스 캐럴…혼자서도 팀을 꾸리는 시...",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143155",
+     "t": "2026-12-26T20:32:00+09:00",
+     "by": "e-science.co.kr"
     },
     {
-     "title": "삼성전자, 2027년 HBM 왕좌 탈환 전망…엔비디아 루빈 타고 SK하이닉스 ...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855314",
-     "t": "2026-12-26T14:42:00+09:00",
-     "by": "jemin.com"
+     "title": "한컴, AI 직원 12명이 부른 크리스마스 캐럴…'노마디안' 이색 마케팅",
+     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43432",
+     "t": "2026-12-26T17:50:00+09:00",
+     "by": "aitimes.kr"
     },
     {
-     "title": "[이태희의 JOB채(114)] 삼성전자의 새 경쟁자 오픈AI, 인간이 AI를 외면하...",
-     "link": "https://www.news2day.co.kr/article/20261226500032",
-     "t": "2026-12-26T14:14:00+09:00",
-     "by": "news2day.co.kr"
+     "title": "한컴, AI 직원이 부르는 크리스마스 캐럴 공개…'노마디안' 마케팅 강화",
+     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411772",
+     "t": "2026-12-26T17:06:00+09:00",
+     "by": "epnc.co.kr"
     },
     {
-     "title": "“삼성전자, 갤럭시 스토어에 AI 앱 요약 기능 도입 추진”",
-     "link": "https://www.etnews.com/20261226000021",
-     "t": "2026-12-26T12:29:00+09:00",
-     "by": "etnews.com"
+     "title": "한컴, AI 직원 12명이 부른 '노마디안' 캐럴 공개…조회수 100만회 돌파",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372912",
+     "t": "2026-12-26T14:00:00+09:00",
+     "by": "ftoday.co.kr"
     },
     {
-     "title": "삼성전자 '더퍼스트룩'서 휴머노이드 로봇 2종 시연…K팝 댄스·전구 교...",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908145",
-     "t": "2026-12-26T11:42:00+09:00",
-     "by": "newsworks.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "공격",
-   "count": 11,
-   "items": [
-    {
-     "title": "안전장치 풀린 中 '오픈웨이트 AI '…사이버 공격 자동화 확산",
-     "link": "https://www.ddaily.co.kr/page/view/2026122519240338170",
-     "t": "2026-12-27T06:01:00+09:00",
-     "by": "ddaily.co.kr"
-    },
-    {
-     "title": "'죽은 산업'도 살려내는 AI?…공격 '91배' 늘자 일주일새 82% 뛰었다",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612260045&t=NN",
-     "t": "2026-12-26T22:08:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "교육부, 전국 380개 대학에 '해외 IP 제한' 긴급 권고…연휴 사이버 공격...",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890610",
-     "t": "2026-12-26T19:44:00+09:00",
-     "by": "gokorea.kr"
-    },
-    {
-     "title": "대학 겨냥 해킹 공격 잇따르자 교육부 \"해외 IP 제한하라\" 권고",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690132.html",
-     "t": "2026-12-26T18:36:00+09:00",
-     "by": "tvchosun.com"
-    },
-    {
-     "title": "대학 노린 랜섬웨어 공격 확산…교육부, 전국 대학에 해외 IP 접속 제한...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01407126645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-26T16:59:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "\"캐럴로 들려주는 AI 조직\"...한컴, AI 직원이 부른 '노마디안' 캐럴로 ...",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145522",
+     "t": "2026-12-26T12:56:00+09:00",
+     "by": "popcornnews.net"
     }
    ]
   }

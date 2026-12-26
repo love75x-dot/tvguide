@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-27T06:11:24.908743+09:00",
+ "updated": "2026-12-27T07:08:44.559048+09:00",
  "car": [
   {
    "name": "전기차",
    "count": 33,
    "items": [
+    {
+     "title": "하이브리드차 8% 오르고 전기차 1% 내리고…엇갈린 자동차 물가",
+     "link": "https://www.yna.co.kr/view/AKR20261224155700003?input=1195m",
+     "t": "2026-12-27T06:31:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "日 전기차 보조금 40% 삭감…현대차 인스터 28만2000엔",
      "link": "https://www.g-enews.com/view.php?ud=2026122618261448479a1f309431_1",
@@ -28,19 +34,25 @@
      "link": "https://www.thedrive.co.kr/news/newsview.php?ncode=1065621161646165",
      "t": "2026-12-26T08:30:00+09:00",
      "by": "thedrive.co.kr"
-    },
-    {
-     "title": "전기차 에 울고 ESS에 웃었다…K배터리, 성장 전략 대전환",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1438870",
-     "t": "2026-12-26T08:00:00+09:00",
-     "by": "daily.hankooki.com"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 26,
+   "count": 23,
    "items": [
+    {
+     "title": "현대차, 빈패스트·토요타 이어 베트남 '3위' 굳히기…기아 '톱5' 추격",
+     "link": "https://www.theguru.co.kr/news/article.html?no=111549",
+     "t": "2026-12-27T07:02:00+09:00",
+     "by": "theguru.co.kr"
+    },
+    {
+     "title": "오세아니아 권역본부 신설한 현대차, 뉴질랜드 직영 법인 설립…19년 총...",
+     "link": "https://www.theguru.co.kr/news/article.html?no=111538",
+     "t": "2026-12-27T07:02:00+09:00",
+     "by": "theguru.co.kr"
+    },
     {
      "title": "[산업 직썰] 위성도 대량생산 시대…삼성·LG·현대차에 열린 우주 시장",
      "link": "https://www.ziksir.com/news/articleView.html?idxno=158387",
@@ -57,18 +69,6 @@
      "title": "〔자동차 인사이드〕 인도 車시장 542만대 전망…현대차·기아 점유율 희...",
      "link": "https://www.g-enews.com/view.php?ud=2026122705084152672bd56fbc3c_1",
      "t": "2026-12-27T05:16:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "[2026 완성차 5사 성적표/①] 현대차 , 인도·미국 '통 큰 투자'에도 판매...",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=122099",
-     "t": "2026-12-27T05:00:00+09:00",
-     "by": "businessplus.kr"
-    },
-    {
-     "title": "日 전기차 보조금 40% 삭감…현대차 인스터 28만2000엔",
-     "link": "https://www.g-enews.com/view.php?ud=2026122618261448479a1f309431_1",
-     "t": "2026-12-27T03:00:00+09:00",
      "by": "g-enews.com"
     }
    ]
@@ -111,7 +111,7 @@
   },
   {
    "name": "사이버캡",
-   "count": 18,
+   "count": 17,
    "items": [
     {
      "title": "운전대·페달 없는 테슬라 '사이버캡'…스스로 주인 찾아갔다",
@@ -150,6 +150,12 @@
    "count": 16,
    "items": [
     {
+     "title": "현대오토에버·스트라드비젼 8~9%대 강세… 자율주행 주 상승 우위, 텔레...",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639395",
+     "t": "2026-12-27T06:46:00+09:00",
+     "by": "cbci.co.kr"
+    },
+    {
      "title": "수원대, 자율주행 자동차 경진대회",
      "link": "https://www.naeil.com/news/read/613720?ref=naver",
      "t": "2026-12-26T22:44:00+09:00",
@@ -172,48 +178,42 @@
      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508645",
      "t": "2026-12-26T15:00:00+09:00",
      "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "테슬라 FSD 15.2 배포 시작…그록에 말로 자율주행 켠다",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855312",
-     "t": "2026-12-26T14:56:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },
   {
-   "name": "유럽",
+   "name": "로봇",
    "count": 18,
    "items": [
     {
-     "title": "유럽 탄소국경세 강화에 현대제철 탄소저감강판 빛 보나, 이보룡 'EU산 ...",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455180",
-     "t": "2026-12-27T06:02:00+09:00",
-     "by": "businesspost.co.kr"
+     "title": "[2027 전망]⑪ ‘정수기 시장 포화’…렌털 3사, 신성장 동력 ‘로봇 구...",
+     "link": "https://www.ceoscoredaily.com/page/view/2026121511011850445",
+     "t": "2026-12-27T07:00:00+09:00",
+     "by": "ceoscoredaily.com"
     },
     {
-     "title": "[한국차 유럽 경쟁력의 이면①] 기아 , 유럽 판매 늘었지만 비야디와 격...",
-     "link": "https://www.g-enews.com/view.php?ud=2026122618340988119a1f309431_1",
-     "t": "2026-12-27T03:00:00+09:00",
-     "by": "g-enews.com"
+     "title": "[PRESS] AI와 1년 간의 동거 - 로봇이 아닙니다 [도서]",
+     "link": "https://www.artinsight.co.kr/news/view.php?no=83930",
+     "t": "2026-12-26T18:02:00+09:00",
+     "by": "artinsight.co.kr"
     },
     {
-     "title": "\"英, 2044년 독일 제치고 유럽 최대 경제국 등극 전망\"",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924464",
-     "t": "2026-12-26T20:30:00+09:00",
-     "by": "newsis.com"
+     "title": "과자와 로봇 장난감 사들고 돌아왔지만…성탄절 화재 로 세 남매 잃은 부...",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61116",
+     "t": "2026-12-26T16:57:00+09:00",
+     "by": "weekly.chosun.com"
     },
     {
-     "title": "기아 PV5, 글로벌 누적 판매 7만대 돌파…유럽 전기 밴 1위",
-     "link": "http://www.e-platform.net/news/articleView.html?idxno=108235",
-     "t": "2026-12-26T18:38:00+09:00",
-     "by": "e-platform.net"
+     "title": "“과자·로봇 장난감 샀는데”…장흥 세 남매 화재 비극",
+     "link": "https://www.kmib.co.kr/article/20261226500047",
+     "t": "2026-12-26T14:29:00+09:00",
+     "by": "kmib.co.kr"
     },
     {
-     "title": "LG전자, 유럽에 완결형 HVAC 사업구조 완성",
-     "link": "https://news.bizwatch.co.kr/article/industry/2026/12/23/0035",
-     "t": "2026-12-26T15:00:00+09:00",
-     "by": "bizwatch.co.kr"
+     "title": "로봇 장난감 사왔는데…장흥 삼남매 안타까운 ‘성탄절 비극’",
+     "link": "https://www.joongang.co.kr/article/25490968",
+     "t": "2026-12-26T13:52:00+09:00",
+     "by": "joongang.co.kr"
     }
    ]
   }
@@ -221,7 +221,7 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 19,
+   "count": 17,
    "items": [
     {
      "title": "키우던 반려견 리드줄 오토바이 에 달고 주행한 60대, 벌금형",
@@ -236,6 +236,12 @@
      "by": "yna.co.kr"
     },
     {
+     "title": "반려견 오토바이 에 매달고 주행한 60대, 벌금형",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923675",
+     "t": "2026-12-27T06:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
      "title": "“개미 한 마리 없는데 신호를 지키네” CCTV 속 오토바이 에 쏟아진 박...",
      "link": "https://www.sedaily.com/article/20131203?ref=naver",
      "t": "2026-12-27T05:35:00+09:00",
@@ -246,12 +252,6 @@
      "link": "https://weekly.khan.co.kr/article/202612262339001",
      "t": "2026-12-26T23:40:00+09:00",
      "by": "weekly.khan.co.kr"
-    },
-    {
-     "title": "오토바이 사고 신고 뒤 소주 한 병…30대 징역 8개월·집유 2년",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793267",
-     "t": "2026-12-26T12:40:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   }

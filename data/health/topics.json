@@ -1,12 +1,60 @@
 {
- "updated": "2026-12-27T06:11:24.908743+09:00",
+ "updated": "2026-12-27T07:08:44.559048+09:00",
  "topics": [
+  {
+   "name": "혈당",
+   "kind": "질환·증상",
+   "count": 25,
+   "angles": [
+    "먹는 법",
+    "효능",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "“라면에 ‘이것’ 한 줌”⋯혈당 천천히 오르고, 나트륨 섭취 줄인다고...",
+     "link": "https://kormedi.com/?p=2931070",
+     "t": "2026-12-27T07:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "과일 갈아먹고플 때, 혈당 덜 올리는 비결… ‘이것’ 넣어라",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402359.html",
+     "t": "2026-12-27T07:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "유행하는 공복 ‘올레샷’, 혈당 차이 0.04뿐…4334명 분석해보니 효과...",
+     "link": "https://www.segye.com/newsView/20261227500539?OutUrl=naver",
+     "t": "2026-12-27T05:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "흰죽·건멸치…몸에 좋다고 매일 먹다간 ‘혈당·통풍’ 주의",
+     "link": "https://www.segye.com/newsView/20261209516804?OutUrl=naver",
+     "t": "2026-12-27T03:34:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "겨울 간식 3총사 ‘호떡·붕어빵·호빵’의 유혹…뱃살·혈당 관리 어떻...",
+     "link": "https://kormedi.com/?p=2930909",
+     "t": "2026-12-26T16:06:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 23,
+   "count": 24,
    "angles": [],
    "items": [
+    {
+     "title": "[건강꿀팁] 감기와 독감 의 차이와 증상 , '병원'에 가야 하는 기준 7가지",
+     "link": "https://www.wikitree.co.kr/articles/1186658",
+     "t": "2026-12-27T07:10:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "열나고 기침하던 6세 소녀, 이틀 만에 중환자실… 독감 이 뇌까지 위협했...",
      "link": "https://www.fnnews.com/news/202612261123560832",
@@ -30,54 +78,6 @@
      "link": "https://www.slist.kr/news/articleView.html?idxno=792685",
      "t": "2026-12-26T09:22:00+09:00",
      "by": "slist.kr"
-    },
-    {
-     "title": "독감 주사 두 번이나 맞은 아이유, 다음 달 또 맞는다는데…걱정 쏠리는...",
-     "link": "https://www.wikitree.co.kr/articles/1186436",
-     "t": "2026-12-25T21:38:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "혈당",
-   "kind": "질환·증상",
-   "count": 23,
-   "angles": [
-    "효능",
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "유행하는 공복 ‘올레샷’, 혈당 차이 0.04뿐…4334명 분석해보니 효과...",
-     "link": "https://www.segye.com/newsView/20261227500539?OutUrl=naver",
-     "t": "2026-12-27T05:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "흰죽·건멸치…몸에 좋다고 매일 먹다간 ‘혈당·통풍’ 주의",
-     "link": "https://www.segye.com/newsView/20261209516804?OutUrl=naver",
-     "t": "2026-12-27T03:34:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "겨울 간식 3총사 ‘호떡·붕어빵·호빵’의 유혹…뱃살·혈당 관리 어떻...",
-     "link": "https://kormedi.com/?p=2930909",
-     "t": "2026-12-26T16:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "설현, 짜장라면에 달걀프라이까지⋯ 혈당 걱정된다면 면보다 ‘이것’ 먼...",
-     "link": "https://kormedi.com/?p=2931725",
-     "t": "2026-12-26T15:05:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "라면에 달걀 2개, 파 듬뿍 넣어 먹었더니...혈당, 체중에 변화가?",
-     "link": "https://kormedi.com/?p=2931830",
-     "t": "2026-12-26T14:01:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -205,11 +205,17 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 8,
    "angles": [
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "[건강꿀팁] 감기와 독감 의 차이와 증상 , '병원'에 가야 하는 기준 7가지",
+     "link": "https://www.wikitree.co.kr/articles/1186658",
+     "t": "2026-12-27T07:10:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "\"감기 걸렸을 때도 영양제 꼬박꼬박 챙겨 먹었는데\"…얼굴색이 왜 이래...",
      "link": "https://view.asiae.co.kr/article/2026122411055296478",
@@ -233,12 +239,6 @@
      "link": "http://enews.imbc.com/News/RetrieveNewsInfo/529301",
      "t": "2026-12-25T13:26:00+09:00",
      "by": "enews.imbc.com"
-    },
-    {
-     "title": "'나혼산' 던, 겨울 감기 막는 맨몸 운동 루틴",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309263",
-     "t": "2026-12-25T13:06:00+09:00",
-     "by": "topstarnews.net"
     }
    ]
   },
@@ -794,26 +794,6 @@
    ]
   },
   {
-   "name": "편두통",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "전조증상 있는 편두통…피임약 선택도 신중해야",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=103138",
-     "t": "2026-12-26T11:10:00+09:00",
-     "by": "k-health.com"
-    },
-    {
-     "title": "매일 먹거나 석 달에 한 번 맞거나…편두통 맞춤 치료 시대 열린다",
-     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=71063",
-     "t": "2026-12-24T06:50:00+09:00",
-     "by": "medicopharma.co.kr"
-    }
-   ]
-  },
-  {
    "name": "폐암",
    "kind": "질환·증상",
    "count": 2,
@@ -886,6 +866,20 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633468",
      "t": "2026-12-24T08:38:00+09:00",
      "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "반신욕",
+   "kind": "운동·생활",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "‘나 혼자 산다’ 던, 반신욕+황가오리회 '면역력 관리'",
+     "link": "https://enter.etoday.co.kr/news/view/307180",
+     "t": "2026-12-25T23:10:00+09:00",
+     "by": "enter.etoday.co.kr"
     }
    ]
   }

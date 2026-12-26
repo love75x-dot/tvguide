@@ -1,12 +1,12 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-27 06:11 (한국 시간)
+갱신: 2026-12-27 07:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 23건)
-- **혈당** (질환·증상, 기사 23건) · 많이 다룬 방향: 효능, 먹는 법, 부작용
+- **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
+- **독감** (질환·증상, 기사 24건)
 - **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **염증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 효능
 - **다이어트** (운동·생활, 기사 9건)
-- **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은
+- **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
 - **단백질** (영양제, 기사 7건)
 - **면역력** (질환·증상, 기사 6건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **우울증** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
@@ -18,6 +18,13 @@
 - **콜레스테롤** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 
 ## 최근 24시간 건강 소식
+- [건강꿀팁] 감기와 독감 의 차이와 증상 , '병원'에 가야 하는 기준 7가지 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186658
+- “라면에 ‘이것’ 한 줌”⋯혈당 천천히 오르고, 나트륨 섭취 줄인다고... (kormedi.com) https://kormedi.com/?p=2931070
+- 샤워할 때 ‘이곳’ 대충 씻었다간…악취는 물론 피부 질환 까지 생길 수... (sedaily.com) https://www.sedaily.com/article/20131211?ref=naver
+- 과일 갈아먹고플 때, 혈당 덜 올리는 비결… ‘이것’ 넣어라 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402359.html
+- 술 한두 잔은 괜찮다?…소량 음주도 건강 타격 [e건강~쏙] (etoday.co.kr) https://www.etoday.co.kr/news/view/2665123
+- 서대문구, 서울시 건강증진·체력장 평가서 동시 우수 구 선정 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5099133
+- 극지연구소 존치보다 인천의 공공기관 이전을 묻는다 (incheonin.com) http://www.incheonin.com/news/articleView.html?idxno=123309
 - [이윤수의 성] 노쇠증후군, 체중감소·피로·허약감 등 3가지 이상이면... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01111926645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - “살 안 찌는 체질”⋯43kg 이정현도 배꼽티 입을 때 끊은 ‘이 음식’ (kormedi.com) https://kormedi.com/?p=2931583
 - 헬스장 대신 병원으로…'마운자로 돌풍'에 흔들리는 다이어트 산업 [권... (hankyung.com) https://www.hankyung.com/article/202612249815i
@@ -41,10 +48,3 @@
 - "쉬는 날 몰아 자면 괜찮을까?"… 불규칙한 근무, 고혈압·당뇨 위험 키... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71877
 - 고열량 음식 즐기던 152㎏ 남성, 10개월만 50㎏ 감량 비법은 (donga.com) https://www.donga.com/news/Health/article/all/20261226/135269148/2
 - 체중 감량해 좋아했는데 근육 손실…건강하게 살 빼려면 (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238410
-- 지구 온난화의 또 다른 폐해… 감염 위험 높인다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401981.html
-- [100세 처방전] "물집은 사라졌는데 통증은 3년째"…대상포진, 조기 치료... (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690122.html
-- 살은 빠지는데 토할것 같아…위고비 부작용 줄일 실마리 찾았다 [매일비... (imaeil.com) https://www.imaeil.com/page/view/2026122615104834761
-- 겨울 토끼 운동장, 일부 덮개로 비바람 피할 공간 마련 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=430839
-- 안산소방 "한파주의보 발효에 겨울철 안전사고 예방 수칙" 당부 (ajunews.com) https://www.ajunews.com/view/20261226175424036
-- '세개의 시선' 골절의 실체⟶ 뼈 건강 지키는 법 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612260131
-- 술, 자주 조금? 가끔 많이?…둘 다 나쁜데 굳이 고르자면 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008910568&plink=ORI&cooper=NAVER

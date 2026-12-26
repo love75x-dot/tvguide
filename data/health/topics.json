@@ -1,13 +1,11 @@
 {
- "updated": "2026-12-26T17:08:37.021280+09:00",
+ "updated": "2026-12-26T18:10:51.819930+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 39,
-   "angles": [
-    "부작용"
-   ],
+   "count": 28,
+   "angles": [],
    "items": [
     {
      "title": "열나고 기침하던 6세 소녀, 이틀 만에 중환자실… 독감 이 뇌까지 위협했...",
@@ -44,7 +42,7 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 24,
+   "count": 22,
    "angles": [
     "먹는 법",
     "효능",
@@ -580,35 +578,6 @@
    ]
   },
   {
-   "name": "골다공증",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "가임 기간 짧을수록 골다공증 위험 높아… 예방 ·관리 중요 [e건강~쏙]",
-     "link": "https://www.etoday.co.kr/news/view/2665052",
-     "t": "2026-12-26T07:00:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145977",
-     "t": "2026-12-24T10:42:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "초경 늦고 폐경 이르면 골다공증 위험 높아",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891809",
-     "t": "2026-12-23T17:16:00+09:00",
-     "by": "getnews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "노로바이러스",
    "kind": "질환·증상",
    "count": 3,
@@ -661,35 +630,6 @@
    ]
   },
   {
-   "name": "우유",
-   "kind": "식품·제철",
-   "count": 3,
-   "angles": [
-    "효능",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "연말 술자리 앞두고 우유 한 잔? 수분·영양 보충 효과 주목",
-     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=73100",
-     "t": "2026-12-25T23:30:00+09:00",
-     "by": "youngnong.co.kr"
-    },
-    {
-     "title": "연말 술자리, 우유 수분·영양 가치 주목",
-     "link": "http://www.ikpnews.net/news/articleView.html?idxno=72375",
-     "t": "2026-12-24T18:08:00+09:00",
-     "by": "ikpnews.net"
-    },
-    {
-     "title": "우유 섭취, 수분과 영양 보충에 최적",
-     "link": "http://www.bokuennews.com/news/article.html?no=289190",
-     "t": "2026-12-23T18:02:00+09:00",
-     "by": "bokuennews.com"
-    }
-   ]
-  },
-  {
    "name": "지방간",
    "kind": "질환·증상",
    "count": 3,
@@ -714,6 +654,29 @@
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746697&ref=A",
      "t": "2026-12-23T19:59:00+09:00",
      "by": "kbs.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "골다공증",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "가임 기간 짧을수록 골다공증 위험 높아… 예방 ·관리 중요 [e건강~쏙]",
+     "link": "https://www.etoday.co.kr/news/view/2665052",
+     "t": "2026-12-26T07:00:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할...",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145977",
+     "t": "2026-12-24T10:42:00+09:00",
+     "by": "medisobizanews.com"
     }
    ]
   },
@@ -776,6 +739,28 @@
      "link": "https://www.k-health.com/news/articleView.html?idxno=103063",
      "t": "2026-12-24T08:12:00+09:00",
      "by": "k-health.com"
+    }
+   ]
+  },
+  {
+   "name": "우유",
+   "kind": "식품·제철",
+   "count": 2,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "연말 술자리 앞두고 우유 한 잔? 수분·영양 보충 효과 주목",
+     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=73100",
+     "t": "2026-12-25T23:30:00+09:00",
+     "by": "youngnong.co.kr"
+    },
+    {
+     "title": "연말 술자리, 우유 수분·영양 가치 주목",
+     "link": "http://www.ikpnews.net/news/articleView.html?idxno=72375",
+     "t": "2026-12-24T18:08:00+09:00",
+     "by": "ikpnews.net"
     }
    ]
   },

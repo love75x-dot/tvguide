@@ -1,12 +1,18 @@
 {
- "updated": "2026-12-26T17:08:37.021280+09:00",
+ "updated": "2026-12-26T18:10:51.819930+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 88,
+   "count": 84,
    "angles": [],
    "items": [
+    {
+     "title": "\"장애인과 직원이 함께 버무린 따뜻한 정\"…정읍 더미래, 첫 김장 나눔",
+     "link": "https://www.domin.co.kr/news/articleView.html?idxno=1579913",
+     "t": "2026-12-26T17:32:00+09:00",
+     "by": "domin.co.kr"
+    },
     {
      "title": "DN솔루션즈, 취약계층 300가구에 김장 김치 전달…16년째 나눔",
      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322714",
@@ -30,19 +36,13 @@
      "link": "https://www.newswhoplus.com/news/articleView.html?idxno=78100",
      "t": "2026-12-25T16:30:00+09:00",
      "by": "newswhoplus.com"
-    },
-    {
-     "title": "부천원미지역자활센터·신한은행, 자활근로 참여자에 김장 김치 나눔",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=100149",
-     "t": "2026-12-25T09:36:00+09:00",
-     "by": "eroun.net"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 35,
+   "count": 34,
    "angles": [
     "주의",
     "절약",
@@ -84,7 +84,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 34,
+   "count": 31,
    "angles": [
     "절약",
     "주의"
@@ -125,13 +125,19 @@
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 12,
+   "count": 13,
    "angles": [
     "주의",
     "방법",
     "추천"
    ],
    "items": [
+    {
+     "title": "강추위에 한랭질환·동파 주의…경기지역 화재도 잇따라",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924421",
+     "t": "2026-12-26T17:41:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "과천시 \"강추위에 외출 자제· 동파 주의\"",
      "link": "https://www.newsis.com/view/NISX20261226_0003924309",
@@ -155,19 +161,13 @@
      "link": "https://www.ekn.kr/web/view.php?key=20261225020378196",
      "t": "2026-12-26T06:10:00+09:00",
      "by": "ekn.kr"
-    },
-    {
-     "title": "한파에 수도계량기 동파 주의… 수도 얼었을 때 확인할 것은",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=244105",
-     "t": "2026-12-25T18:28:00+09:00",
-     "by": "rapportian.com"
     }
    ]
   },
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 6,
+   "count": 4,
    "angles": [],
    "items": [
     {
@@ -193,50 +193,6 @@
      "link": "https://www.idjnews.kr/news/articleView.html?idxno=304872",
      "t": "2026-12-23T18:24:00+09:00",
      "by": "idjnews.kr"
-    },
-    {
-     "title": "농촌은 마을기금·도시는 관리비 절감…“경기도형 햇빛소득마을, 아파...",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=924970",
-     "t": "2026-12-23T17:20:00+09:00",
-     "by": "kgnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "트리",
-   "kind": "인테리어·가구",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "주헌, 크리스마스 트리 앞 깜찍 겨울 감성",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309402",
-     "t": "2026-12-25T18:58:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "성탄절 지나면 애매해진다…트리, 언제 치우는 것이 좋을까?",
-     "link": "https://www.khan.co.kr/article/202612251200001",
-     "t": "2026-12-25T12:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "크리스마스 트리 켜자마자 재채기 폭발…14일 만에 곰팡이 포자 6배 뛰었...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854765",
-     "t": "2026-12-24T08:10:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "[심양섭의 정론직격] 블루 크리스마스: 화려한 트리, 닫힌 지갑, 텅 빈 ...",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=135167",
-     "t": "2026-12-24T07:26:00+09:00",
-     "by": "pennmike.com"
-    },
-    {
-     "title": "장윤정, '♥도경완' 가난 코스프레 논란에도…트리 앞 변함없는 미소",
-     "link": "https://www.tenasia.co.kr/article/2026122385964",
-     "t": "2026-12-23T18:01:00+09:00",
-     "by": "tenasia.co.kr"
     }
    ]
   },
@@ -310,31 +266,34 @@
    ]
   },
   {
-   "name": "보일러",
-   "kind": "계절 살림",
-   "count": 3,
-   "angles": [
-    "방법",
-    "절약"
-   ],
+   "name": "트리",
+   "kind": "인테리어·가구",
+   "count": 4,
+   "angles": [],
    "items": [
     {
-     "title": "체감 영하 20도에 보일러 풀가동?… 난방 비 줄이는 '꿀팁'",
-     "link": "https://www.hankyung.com/article/2026122629377",
-     "t": "2026-12-26T09:51:00+09:00",
-     "by": "hankyung.com"
+     "title": "주헌, 크리스마스 트리 앞 깜찍 겨울 감성",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309402",
+     "t": "2026-12-25T18:58:00+09:00",
+     "by": "topstarnews.net"
     },
     {
-     "title": "[현장 인터뷰] 펌프로 물 데우는 보일러 개발한 오금봉 대표…“전기 사...",
-     "link": "https://www.cfnews.kr/news/article.html?no=114582",
-     "t": "2026-12-23T18:22:00+09:00",
-     "by": "cfnews.kr"
+     "title": "성탄절 지나면 애매해진다…트리, 언제 치우는 것이 좋을까?",
+     "link": "https://www.khan.co.kr/article/202612251200001",
+     "t": "2026-12-25T12:00:00+09:00",
+     "by": "khan.co.kr"
     },
     {
-     "title": "연탄 배달하고 보일러 고치고…한수원 한강수력본부, 춘천서 온정 나눔",
-     "link": "https://www.news1.kr/local/kangwon/6397065",
-     "t": "2026-12-23T17:56:00+09:00",
-     "by": "news1.kr"
+     "title": "크리스마스 트리 켜자마자 재채기 폭발…14일 만에 곰팡이 포자 6배 뛰었...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854765",
+     "t": "2026-12-24T08:10:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "[심양섭의 정론직격] 블루 크리스마스: 화려한 트리, 닫힌 지갑, 텅 빈 ...",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=135167",
+     "t": "2026-12-24T07:26:00+09:00",
+     "by": "pennmike.com"
     }
    ]
   },
@@ -437,6 +396,29 @@
      "link": "https://www.wikitree.co.kr/articles/1185883",
      "t": "2026-12-23T20:38:00+09:00",
      "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "보일러",
+   "kind": "계절 살림",
+   "count": 2,
+   "angles": [
+    "방법",
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "체감 영하 20도에 보일러 풀가동?… 난방 비 줄이는 '꿀팁'",
+     "link": "https://www.hankyung.com/article/2026122629377",
+     "t": "2026-12-26T09:51:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "[현장 인터뷰] 펌프로 물 데우는 보일러 개발한 오금봉 대표…“전기 사...",
+     "link": "https://www.cfnews.kr/news/article.html?no=114582",
+     "t": "2026-12-23T18:22:00+09:00",
+     "by": "cfnews.kr"
     }
    ]
   },

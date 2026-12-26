@@ -1,21 +1,20 @@
 {
- "updated": "2026-12-26T17:08:37.021280+09:00",
+ "updated": "2026-12-26T18:10:51.819930+09:00",
  "hot": [
   {
    "name": "렉스턴",
-   "count": 35,
-   "prev": 69,
+   "count": 21,
+   "prev": 83,
    "rise": 316,
    "moto": false,
    "why": [
-    "사전계약",
-    "출시"
+    "사전계약"
    ]
   },
   {
    "name": "PV5",
-   "count": 9,
-   "prev": 23,
+   "count": 8,
+   "prev": 24,
    "rise": 8,
    "moto": false,
    "why": [
@@ -36,14 +35,6 @@
    "name": "쏘렌토",
    "count": 3,
    "prev": 5,
-   "rise": -11,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "GV90",
-   "count": 3,
-   "prev": 11,
    "rise": -11,
    "moto": false,
    "why": []
@@ -75,18 +66,26 @@
    "why": []
   },
   {
-   "name": "아이오닉 5",
-   "count": 2,
+   "name": "CBR",
+   "count": 1,
    "prev": 0,
-   "rise": -7,
+   "rise": -18,
+   "moto": true,
+   "why": []
+  },
+  {
+   "name": "토레스",
+   "count": 1,
+   "prev": 0,
+   "rise": 4,
    "moto": false,
    "why": []
   },
   {
-   "name": "필랑트",
-   "count": 2,
-   "prev": 1,
-   "rise": -7,
+   "name": "XC60",
+   "count": 1,
+   "prev": 0,
+   "rise": -11,
    "moto": false,
    "why": []
   }

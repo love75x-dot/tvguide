@@ -1,39 +1,75 @@
 {
- "updated": "2026-12-26T17:08:37.021280+09:00",
+ "updated": "2026-12-26T18:10:51.819930+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 83,
+   "count": 79,
    "items": [
     {
-     "title": "잇따른 대학 해킹 …교육부 \"연휴 보안 강화하라\"",
-     "link": "https://www.kado.net/news/articleView.html?idxno=2093816",
-     "t": "2026-12-26T17:12:00+09:00",
-     "by": "kado.net"
+     "title": "주식교육 플랫폼 '나주다 스쿨' 해킹 …회원 7,017명 개인정보 유출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210503",
+     "t": "2026-12-26T18:08:00+09:00",
+     "by": "dailysecu.com"
     },
     {
-     "title": "연세대·경희대 잇단 해킹 에…교육부 \"해외 IP 막아라\" 권고",
-     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238385",
-     "t": "2026-12-26T17:08:00+09:00",
-     "by": "mbn.mk.co.kr"
+     "title": "중원대학교 학사시스템 해킹 …주민등록번호·계좌번호·보호자 정보 유...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210502",
+     "t": "2026-12-26T18:04:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "교육부, 전국 대학에 긴급 보안권고…연세대·경희대 잇단 해킹 에 악성...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210501",
+     "t": "2026-12-26T18:02:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "[단독] 카카오 자회사 디케이테크인 또 해킹…스마트민원행정·마을방송...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210500",
+     "t": "2026-12-26T17:56:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "대학들 잇단 해킹 피해에… 교육부, 전국 대학에 ‘긴급 보안 권고’",
+     "link": "https://www.chosun.com/national/education/2026/12/26/GH6655ZP6JF7JMVOA4K6U6V6SQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-26T17:53:00+09:00",
+     "by": "chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "교육부 대학",
+   "count": 13,
+   "items": [
+    {
+     "title": "교육부, 전국 대학에 긴급 보안권고…연세대·경희대 잇단 해킹 에 악성...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210501",
+     "t": "2026-12-26T18:02:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "대학들 잇단 해킹 피해에… 교육부, 전국 대학에 ‘긴급 보안 권고’",
+     "link": "https://www.chosun.com/national/education/2026/12/26/GH6655ZP6JF7JMVOA4K6U6V6SQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-26T17:53:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "교육부, 전국 대학에 ‘해외 IP 제한’ 보안 권고",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261226174257LP1",
+     "t": "2026-12-26T17:43:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "“해외IP 접속 제한을”…교육부, 전국 380개 대학에 보안 강화 권고",
+     "link": "https://www.sedaily.com/article/20131175?ref=naver",
+     "t": "2026-12-26T17:40:00+09:00",
+     "by": "sedaily.com"
     },
     {
      "title": "연세대·경희대 잇단 해킹 에…교육부, 전국 대학 보안강화 긴급 권고",
      "link": "https://view.asiae.co.kr/article/2026122617061340902",
      "t": "2026-12-26T17:06:00+09:00",
      "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "해외 IP 통한 해킹 공격 증가…교육부, 전국 대학에 보안 강화 권고",
-     "link": "https://www.ajunews.com/view/20261226164605017",
-     "t": "2026-12-26T16:56:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "' 해킹 노출' 네이버클라우드, 민간·금융·공공 대상 긴급 보안 조치 발...",
-     "link": "https://news.mtn.co.kr/article/2026122615243363389",
-     "t": "2026-12-26T16:04:00+09:00",
-     "by": "mtn.co.kr"
     }
    ]
   },
@@ -41,6 +77,18 @@
    "name": "반도체",
    "count": 21,
    "items": [
+    {
+     "title": "반도체 만 있는 게 아니다··· 한국 경제 '돌풍' 일으킨 또 다른 주역들",
+     "link": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308480",
+     "t": "2026-12-26T18:10:00+09:00",
+     "by": "greenpostkorea.co.kr"
+    },
+    {
+     "title": "ASML, 유럽 첫 시총 1조달러 기업 도전…AI 반도체 장비 독점 경쟁력 주...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855334",
+     "t": "2026-12-26T17:30:00+09:00",
+     "by": "jemin.com"
+    },
     {
      "title": "“美 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대”",
      "link": "https://www.etnews.com/20261226000046",
@@ -58,96 +106,48 @@
      "link": "https://www.ziksir.com/news/articleView.html?idxno=158517",
      "t": "2026-12-26T13:44:00+09:00",
      "by": "ziksir.com"
-    },
-    {
-     "title": "기업 신용도 양극화…조선·방산· 반도체 웃고 석화·이차전지 울상",
-     "link": "https://www.g-enews.com/view.php?ud=202612261206126652112616b072_1",
-     "t": "2026-12-26T12:14:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "美 '中 반도체 수출규제'에 韓 긴장…산업부, 긴급 대응 나서",
-     "link": "https://www.newspim.com/news/view/20261224001115",
-     "t": "2026-12-26T12:00:00+09:00",
-     "by": "newspim.com"
     }
    ]
   },
   {
-   "name": "교육부 대학",
-   "count": 9,
+   "name": "삼성전자",
+   "count": 11,
    "items": [
     {
-     "title": "연세대·경희대 잇단 해킹 에…교육부, 전국 대학 보안강화 긴급 권고",
-     "link": "https://view.asiae.co.kr/article/2026122617061340902",
-     "t": "2026-12-26T17:06:00+09:00",
-     "by": "view.asiae.co.kr"
+     "title": "삼성전자, 최대 75조원 더 푸나…내년 1월 주주환원에 쏠린 눈",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098650",
+     "t": "2026-12-26T18:04:00+09:00",
+     "by": "jnilbo.com"
     },
     {
-     "title": "대학 노린 랜섬웨어 공격 확산…교육부, 전국 대학에 해외 IP 접속 제한...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01407126645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-26T16:59:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "삼성전자, 2027년 HBM 왕좌 탈환 전망…엔비디아 루빈 타고 SK하이닉스 ...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855314",
+     "t": "2026-12-26T14:42:00+09:00",
+     "by": "jemin.com"
     },
     {
-     "title": "해외 IP 통한 해킹 공격 증가…교육부, 전국 대학에 보안 강화 권고",
-     "link": "https://www.ajunews.com/view/20261226164605017",
-     "t": "2026-12-26T16:56:00+09:00",
-     "by": "ajunews.com"
+     "title": "[이태희의 JOB채(114)] 삼성전자의 새 경쟁자 오픈AI, 인간이 AI를 외면하...",
+     "link": "https://www.news2day.co.kr/article/20261226500032",
+     "t": "2026-12-26T14:14:00+09:00",
+     "by": "news2day.co.kr"
     },
     {
-     "title": "교육부, 전국 대학 380여 곳에 해외 IP 접속 제한 권고",
-     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2323152",
-     "t": "2026-12-26T16:51:00+09:00",
-     "by": "daejonilbo.com"
+     "title": "“삼성전자, 갤럭시 스토어에 AI 앱 요약 기능 도입 추진”",
+     "link": "https://www.etnews.com/20261226000021",
+     "t": "2026-12-26T12:29:00+09:00",
+     "by": "etnews.com"
     },
     {
-     "title": "교육부, 전국 대학에 해외 IP 접속 제한 권고…랜섬웨어 공격 잇따라 부...",
-     "link": "https://biz.heraldcorp.com/article/10980613?ref=naver",
-     "t": "2026-12-26T16:46:00+09:00",
-     "by": "biz.heraldcorp.com"
-    }
-   ]
-  },
-  {
-   "name": "보안",
-   "count": 15,
-   "items": [
-    {
-     "title": "잇따른 대학 해킹 …교육부 \"연휴 보안 강화하라\"",
-     "link": "https://www.kado.net/news/articleView.html?idxno=2093816",
-     "t": "2026-12-26T17:12:00+09:00",
-     "by": "kado.net"
-    },
-    {
-     "title": "해외 IP 통한 해킹 공격 증가…교육부, 전국 대학에 보안 강화 권고",
-     "link": "https://www.ajunews.com/view/20261226164605017",
-     "t": "2026-12-26T16:56:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "' 해킹 노출' 네이버클라우드, 민간·금융·공공 대상 긴급 보안 조치 발...",
-     "link": "https://news.mtn.co.kr/article/2026122615243363389",
-     "t": "2026-12-26T16:04:00+09:00",
-     "by": "mtn.co.kr"
-    },
-    {
-     "title": "이더리움, 2027년 대형 업그레이드 예고…확장성과 보안 두 토끼 잡나",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518031",
-     "t": "2026-12-26T14:40:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "연세대·경희대 해킹 으로 인한 피해…교육부, 전국 대학에 '보안 강화 긴...",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908150",
-     "t": "2026-12-26T14:38:00+09:00",
+     "title": "삼성전자 '더퍼스트룩'서 휴머노이드 로봇 2종 시연…K팝 댄스·전구 교...",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908145",
+     "t": "2026-12-26T11:42:00+09:00",
      "by": "newsworks.co.kr"
     }
    ]
   },
   {
    "name": "뚫렸다",
-   "count": 14,
+   "count": 11,
    "items": [
     {
      "title": "네이버클라우드도 뚫렸다…공공 디지털 인프라 보안 비상",
@@ -182,38 +182,38 @@
    ]
   },
   {
-   "name": "삼성전자",
-   "count": 10,
+   "name": "게임",
+   "count": 11,
    "items": [
     {
-     "title": "삼성전자, 2027년 HBM 왕좌 탈환 전망…엔비디아 루빈 타고 SK하이닉스 ...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855314",
-     "t": "2026-12-26T14:42:00+09:00",
-     "by": "jemin.com"
+     "title": "사이 게임 즈, 개발팀이 전하는 '로스트오더' 개발 과정의 이야기",
+     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63529",
+     "t": "2026-12-26T15:02:00+09:00",
+     "by": "gamevu.co.kr"
     },
     {
-     "title": "[이태희의 JOB채(114)] 삼성전자의 새 경쟁자 오픈AI, 인간이 AI를 외면하...",
-     "link": "https://www.news2day.co.kr/article/20261226500032",
-     "t": "2026-12-26T14:14:00+09:00",
-     "by": "news2day.co.kr"
+     "title": "[구기향의 문화이야기] 게임 기업은 지금 어떤 수장을 필요로 하는가",
+     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63527",
+     "t": "2026-12-26T13:22:00+09:00",
+     "by": "gamevu.co.kr"
     },
     {
-     "title": "“삼성전자, 갤럭시 스토어에 AI 앱 요약 기능 도입 추진”",
-     "link": "https://www.etnews.com/20261226000021",
-     "t": "2026-12-26T12:29:00+09:00",
-     "by": "etnews.com"
+     "title": "'제우스' 흥행에 '리니지'도 건재…하반기 게임 시장 달군 MMORPG",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026122412190434487",
+     "t": "2026-12-26T13:12:00+09:00",
+     "by": "newsway.co.kr"
     },
     {
-     "title": "삼성전자 '더퍼스트룩'서 휴머노이드 로봇 2종 시연…K팝 댄스·전구 교...",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908145",
-     "t": "2026-12-26T11:42:00+09:00",
-     "by": "newsworks.co.kr"
+     "title": "'젤다의 전설', 마리오 성공공식 이을 닌텐도 게임 실사화",
+     "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501503",
+     "t": "2026-12-26T13:06:00+09:00",
+     "by": "newsq.co.kr"
     },
     {
-     "title": "\"챗GPT야, 거실 불 꺼줘\"…삼성전자, 스마트홈 접점 넓힌다",
-     "link": "https://www.ddaily.co.kr/page/view/2026122522273131563",
-     "t": "2026-12-26T11:00:00+09:00",
-     "by": "ddaily.co.kr"
+     "title": "국내 게임 업계, 2027년 대형 신작 쏟아낸다...위기 돌파 승부수",
+     "link": "https://www.m-economynews.com/news/article.html?no=74822",
+     "t": "2026-12-26T11:10:00+09:00",
+     "by": "m-economynews.com"
     }
    ]
   }

@@ -1,8 +1,8 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-26 17:08 (한국 시간)
+갱신: 2026-12-26 18:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 39건) · 많이 다룬 방향: 부작용
-- **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
+- **독감** (질환·증상, 기사 28건)
+- **혈당** (질환·증상, 기사 22건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
 - **혈압** (질환·증상, 기사 19건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **염증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 효능
 - **다이어트** (운동·생활, 기사 9건)
@@ -18,6 +18,11 @@
 - **고혈압** (질환·증상, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 안산소방 "한파주의보 발효에 겨울철 안전사고 예방 수칙" 당부 (ajunews.com) https://www.ajunews.com/view/20261226175424036
+- '세개의 시선' 골절의 실체⟶ 뼈 건강 지키는 법 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612260131
+- 술, 자주 조금? 가끔 많이?…둘 다 나쁜데 굳이 고르자면 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008910568&plink=ORI&cooper=NAVER
+- 강추위에 한랭 질환 ·동파 주의…경기지역 화재도 잇따라 (newsis.com) https://www.newsis.com/view/NISX20261226_0003924421
+- '333 법칙'이 잇몸 다 망친다?…잇몸병 막는 진짜 양치법 [건강!톡] (hankyung.com) https://www.hankyung.com/article/2026122631797
 - 혈압 낮추려 싱겁게만 드시나요? 밥상에 더해야 할 '이것' (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61075
 - 열나고 기침하던 6세 소녀, 이틀 만에 중환자실… 독감 이 뇌까지 위협했... (fnnews.com) https://www.fnnews.com/news/202612261123560832
 - 달리기·채식 아니다…노화 늦추는 최고의 습관은 '3가지'만 기억하세요 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185357
@@ -43,8 +48,3 @@
 - "1인 가구 주목"…혼자 사는 것보다 건강 에 더 나쁜 '이것', 뭐길래 [매... (imaeil.com) https://www.imaeil.com/page/view/2026122410351744831
 - “탄수화물 줄이고 혈당도 잡고”…포만감까지 챙기는 ‘이 음식 ’, 뭐... (kormedi.com) https://kormedi.com/?p=2930133
 - 우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설... (donga.com) https://www.donga.com/news/Health/article/all/20261224/135263243/2
-- "상한 거 먹으면 백신 효과 "…기안84, 면역력 강화 비법에 경악 (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-26/202612260100149600011253
-- 침으로 대장암 위험 예측했더니…검진 참여율 49%서 62%로 증가 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633739
-- "오메가3 먹었더니 콜레스테롤 수치 올랐다?"…약사가 짚은 오해와 주의... (newsis.com) https://www.newsis.com/view/NISX20261226_0003924237
-- 평택시 건강조사 응답자 72% '운동 부족'…내년 성인 운동 지원 확대 추... (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726824
-- 밤에도 밝은 동네 살수록 뇌 노화 빨라질 수 있다…췌장·장도 영향 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633778

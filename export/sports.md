@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-26 10:08 (한국 시간)
+갱신: 2026-12-26 11:11 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 72건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **이강인** (축구, 기사 50건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **K리그** (축구, 기사 35건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과, 부상
-- **김민재** (축구, 기사 35건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상, 이적·계약
+- **손흥민** (축구, 기사 75건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **이강인** (축구, 기사 54건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
+- **김민재** (축구, 기사 41건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상, 이적·계약
+- **K리그** (축구, 기사 36건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과, 부상
 - **오현규** (축구, 기사 31건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **김연경** (배구, 기사 24건) · 많이 다룬 방향: 대표팀, 이적·계약
+- **김연경** (배구, 기사 25건) · 많이 다룬 방향: 대표팀, 이적·계약
 - **KBO** (야구, 기사 23건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **KBL** (농구, 기사 21건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
 - **이정현** (농구, 기사 20건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **안세영** (기타 종목, 기사 11건) · 많이 다룬 방향: 대표팀
 - **구자욱** (야구, 기사 10건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **류현진** (야구, 기사 9건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **류현진** (야구, 기사 10건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **이정후** (야구, 기사 9건) · 많이 다룬 방향: 부상
 - **김도영** (야구, 기사 8건) · 많이 다룬 방향: 대표팀, 이적·계약
 - **노시환** (야구, 기사 8건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **이정후** (야구, 기사 8건) · 많이 다룬 방향: 부상
 
 ## 지금 스포츠 이슈
 1. **대한항공** (언론사 26곳)
    - [게임노트] '정지석 트리플크라운' 대한항공, OK저축은행 3-1로 누르고 5... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378655
    - 자리 바꾼 케트진스키, 돌아온 정지석…대한항공 5연승 비결 https://www.hani.co.kr/arti/sports/volleyball/1293738.html
    - 좌 134점+우 134점…케트진스키 제자리 찾자 대한항공도 제자리 [발리볼... https://www.donga.com/news/Sports/article/all/20261225/135268251/1
-2. **선두** (언론사 22곳)
+2. **이강인** (언론사 23곳)
+   - 스페인 매체, 이강인 냉정 평가..."기복있어 90분 내내 영향력 유지 못 ... https://www.ytn.co.kr/_ln/0107_202612261046381624
+   - 이강인 어쩌나 "들쭉날쭉, 영향력 어려움" 외신 평가는 https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690019.html
+   - '2026년 韓 최고의 선수인데'...이강인, 24 경기 3골 2도움에도 "502억에 아... https://www.interfootball.co.kr/news/articleView.html?idxno=701493
+3. **선두** (언론사 22곳)
    - '실바 19점·팀 블로킹 10-2 압도' GS칼텍스, 정관장 3-0 완승으로 선두... https://www.maniareport.com/view.php?ud=2026122608203555016cf2d78c68_19
    - '승점 26 동률' 현대캐피탈·한국전력, 26일 천안 단독 선두 격돌 https://www.jemin.com/news/articleView.html?idxno=855256
    - 뜨거운 이주영, 가스공사 연패 없이 승리 장착…바로 위 '선두' 삼성과 ... https://dgmbc.com/NewsArticle/881062
-3. **이강인** (언론사 20곳)
-   - '아틀레티코 이적생' 이강인 향한 현지 평가…"기복이 있어" https://www.newsis.com/view/NISX20261226_0003924211
-   - 이강인 도 주전 못 되고 떠났는데…월드컵 영웅마저 예외 없었다, 11골 넣... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102830
-   - 이강인 향한 스페인 현지 매체 냉정한 ‘평가’…“기복 있다, 90분 내내... https://www.sportsseoul.com/news/read/1658799?ref=naver
 4. **크리스마스** (언론사 15곳)
    - 아이딧, 오늘 크리스마스 팬 파티 개최 https://www.bntnews.co.kr/article/view/bnt202612260058
    - 아이딧, 26일 팬 파티 개최…'FLY!' 크리스마스 버전 안무 영상 예열 https://mhnse.com/news/articleView.html?idxno=1752507
    - 이강인 충격의 크리스마스 성적표! 혹독한 악평 "경기 중 사라지는 시간... https://www.sportschosun.com/football/2026-12-25/202612260100148470011166
-5. **GS칼텍스** (언론사 13곳)
+5. **GS칼텍스** (언론사 14곳)
+   - 프로 배구 GS칼텍스, 71분만에 정관장 완파 http://www.yonhapnewstv.co.kr/news/MYH20261226104036vd9
    - [게임노트] '범실 단 3개' GS칼텍스, '범실 23개 쏟아낸' 정관장에 3-0 완... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378656
    - '실바 19점·팀 블로킹 10-2 압도' GS칼텍스, 정관장 3-0 완승으로 선두... https://www.maniareport.com/view.php?ud=2026122608203555016cf2d78c68_19
-   - [ V리그 ] '블로킹 압도' GS칼텍스, '범실 자멸' 정관장 완파…실바·타나... https://swtvnews.com/news/newsview.php?ncode=1065610532363451
-6. **황서웅 재계약** (언론사 8곳)
-   - 포항, 2005년생 미드필더 황서웅과 재계약...올 시즌 32경기 출전 https://www.thesportstimes.co.kr/news/articleView.html?idxno=378653
-   - [오피셜] 포항, '성골 유스' 황서웅과 재계약 완료..."인생의 절반을 포... https://www.interfootball.co.kr/news/articleView.html?idxno=701483
-   - 포항, '유스 출신 ' MF 황서웅과 재계약 http://www.phmbc.co.kr/www/news/desk_news?idx=206088&mode=view
+6. **김민재 이선균** (언론사 8곳)
+   - "제주에 오겠다더니"… 김민재 , 故 이선균 3주기 앞두고 마지막 통화 회... https://www.hankookilbo.com/news/article/A2026122610290005887?did=NA
+   - 김민재 , 故 이선균 사망 전날 통화 "제주 온다고 했는데" http://www.stoo.com/article.php?aid=110554236003
+   - 김민재 , 故이선균 사망 하루전 '마지막 통화' 공개.."연극 같이하자고"... http://www.osen.co.kr/article/G1112928121
 
 ## 최근 24시간 스포츠 소식
-- [오피셜] 韓 U-23 대표 출신 왼발 수비수 품었다… 바이에른 뮌헨 글로벌... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315215
-- '유일 韓 PL 코리안리거' 김지수, 0 경기 출전에 겨울 임대 가능성 거론.... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701475
-- 김민재 와 함께 뛴 바이에른 뮌헨 센터백, 득점력 폭발했다…분데스리가... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122510163993766
-- 폰세, 400억 계약 뒤 전방십자인대 파열에도 2028시즌 후 FA 자격 얻는다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186515
-- [공식발표] 수원·광주 거친 22세 멀티 수비수 장석환, 성남 유니폼 입었... (isplus.com) https://isplus.com/article/view/isp202612260016
-- '신인감독 김연경2' 마지막 승부…황연주 은퇴 기로 속 원더독스 역전 ... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855274
-- '아틀레티코 이적생' 이강인 향한 현지 평가…"기복이 있어" (newsis.com) https://www.newsis.com/view/NISX20261226_0003924211
-- [오피셜] 성남, U-23 대표팀 출신 멀티 수비수 장석환 영입…수비진 보... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701494
-- [공식발표]LA FC 작정 대격변! ' 손흥민 우승의 한' 풀어준다…외국인 등... (sportschosun.com) https://www.sportschosun.com/football/2026-12-26/202612260100149140011227
-- "날 실망시킨 자들도 감사" 히샬리송, 뼈 있는 토트넘 '작별사'... SON과... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/26/2026122608483951980
-- '박지성 친구 아들'이 벌써 유망주? '김민재와 한솥밥' 가능성 거론되는... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218257
-- [EPL] 오현규, 이번에는 진짜 토트넘 갈까…"베식타시 핵심선수 이적 결... (newspim.com) https://www.newspim.com/news/view/20261226000010
-- 이강인 도 주전 못 되고 떠났는데…월드컵 영웅마저 예외 없었다, 11골 넣... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102830
-- "왜인지 몰라도, 갑자기 눈물 났다" 아직은 어린 20살 빅맨, 그래도 우승... (xportsnews.com) https://www.xportsnews.com/article/2232442
-- 이강인 향한 스페인 현지 매체 냉정한 ‘평가’…“기복 있다, 90분 내내... (sportsseoul.com) https://www.sportsseoul.com/news/read/1658799?ref=naver
-- [게임노트] '범실 단 3개' GS칼텍스, '범실 23개 쏟아낸' 정관장에 3-0 완... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378656
-- '307억 노시환이냐, 120억 송성문이냐' NC 김주원 310억 다년계약 향한 ... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/26/2026122608012677960
-- [라리가] 스페인 매체 " 이강인 , 색다른 공격 해법은 좋지만…꾸준한 활... (newspim.com) https://www.newspim.com/news/view/20261226000006
-- 스페인 매체 아스, 이강인 에 '기복 있다' 평가…"90분 내내 영향력 유지... (stoo.com) http://www.stoo.com/article.php?aid=110553183911
-- 김민재 , 故 이선균 3주기 앞두고 먹먹한 추모…“내가 말을 걸면 형이 ... (mk.co.kr) https://www.mk.co.kr/article/12243122
-- 김민재 , 故 이선균 3주기 앞두고 먹먹한 고백 "내가 말을 걸면 형이 대답... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026911
-- 日 축구 충격 보도! 일본은 아시아를 떠나고 러시아는 AFC 들어오나…한... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026897
-- 스페인 매체, 이강인 에 "기복 있어...팀에 색다른 공격법 제공" (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792690
-- [오피셜] '충격' 시즌 중 췌장암 진단→장기 병가, 결국 임시 감독 선임... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701490
-- 이정현에게 지고 눈물, 이현중 영상 보며 공부... 무서운 신인 이주영 '... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/26/2026122608383168245
-- 이강인 향한 스페인 매체의 의문부호 "나타났다 사라지길 반복" (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6627325?utm_source=naver&utm_medium=article&utm_campaign=20261226092836
-- 고우림, 조민규와 Neon 커버댄스 "아내 김연아에게는 비밀로 해야" ('불... (tvreport.co.kr) https://www.tvreport.co.kr/broadcast/article/1101324/
-- 韓 축구 대형 소식, 국가대표 터졌다! 오랜만에 선발→시즌 9호 폭발 20... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026910
-- 새 얼굴 5명 중 두 번째로 많이 뛰었는데…스페인 매체 “ 이강인 , 경기... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612260924003?pt=nv
-- '김연아도 분노' 도핑 파문 발리예바 돌발발언…공식 대회 출전도 안 했... (xportsnews.com) https://www.xportsnews.com/article/2232436
+- 성남시청 김길리, 경기도체육상 대상 수상...28일 경기도청 다산홀서 시... (joongboo.com) https://www.joongboo.com/news/articleView.html?idxno=363746189
+- [공식발표] 성남FC, '뮌헨 월드스쿼드 출신' 장석환 영입...U-23 국가대표... (osen.co.kr) http://www.osen.co.kr/article/G1112928130
+- EPL 출전 막힌 김지수, 반년 만에 다시 임대 가능성…겨울 이적시장 촉... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437153
+- "제주에 오겠다더니"… 김민재 , 故 이선균 3주기 앞두고 마지막 통화 회... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122610290005887?did=NA
+- 대법원장 탄핵이 불러낸 젠지 정치혁명..2027년은 글로벌 민주주의의 해 (breaknews.com) http://www.breaknews.com/1264185
+- 故 이선균 사망 전날 통화했던 김민재 , 3주기 앞두고 “두려움과 분노 ... (newsen.com) https://www.newsen.com/news_view.php?uid=202612261108412410
+- 김민재 , 故 이선균 사망 전날 통화 "제주 온다고 했는데" (stoo.com) http://www.stoo.com/article.php?aid=110554236003
+- K리그2 성남, U-23 대표 출신 수비수 장석환 영입 (newsis.com) https://www.newsis.com/view/NISX20261226_0003924263
+- ‘측면부터 중앙까지’ 성남FC, U-23 대표 출신 수비수 장석환 영입 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261226502096
+- "평생 MLB 30개 구장 공짜, 동반 1인까지"… 류현진이 공개한 '황금빛 특... (fnnews.com) https://www.fnnews.com/news/202612252245432205
+- 김민재 , 故이선균 사망 하루전 '마지막 통화' 공개.."연극 같이하자고"... (osen.co.kr) http://www.osen.co.kr/article/G1112928121
+- [오피셜] 벌써 5년차, 173 경기 24골 20도움...빌라, 유로파 우승 이끈 부... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701492
+- '추춘제 도입' 日 축구 벌써 불만 터졌다...맨시티보다 7경기 더 뛰고 혹... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102832
+- 더블A 유망주 띄우다 이정후 에 야박한 불똥… 美 매체 “잘 쳐줘야 평균... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261226502251
+- [오피셜] '바이에른 뮌헨 월드스쿼드 출신' 장석환, 성남 입단... U-23 대... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/26/2026122610470175829
+- 스페인 매체, 이강인 냉정 평가..."기복있어 90분 내내 영향력 유지 못 ... (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612261046381624
+- 프로 배구 GS칼텍스, 71분만에 정관장 완파 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261226104036vd9
+- 韓 축구 좌절, 손흥민 끝내 떠나고 간신히 이어졌던 프리미어리거 ‘전... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026917
+- 이강인 어쩌나 "들쭉날쭉, 영향력 어려움" 외신 평가는 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690019.html
+- '2026년 韓 최고의 선수인데'...이강인, 24 경기 3골 2도움에도 "502억에 아... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701493
+- 손흥민 막으려다 33분 만에 퇴장당했던 그 선수...3부 강등팀에서 아스... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102831
+- '손나은 동생' 손새은, ♥임찬규와 하와이 신혼여행…늘씬한 수영복 자... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122610060260038
+- 이선균 떠난지 3년, 무엇이 달라졌나… 김민재 “두려움과 분노, 여전히... (sportsseoul.com) https://www.sportsseoul.com/news/read/1658802?ref=naver
+- ‘신인감독 김연경2’ 유종의 미 거둘까? 김연경의 엔드 게임 펼쳐진다 (enews.imbc.com) http://enews.imbc.com/News/RetrieveNewsInfo/529409
+- “시간 참 빠르다”… 김민재 , 故이선균 3주기 앞두고 ‘먹먹’ (isplus.com) https://isplus.com/article/view/isp202612260018
+- '26세 사망' 충격 비보→'약물 허용 대회 참가' 남아공 육상 기록 보유자... (xportsnews.com) https://www.xportsnews.com/article/2232439
+- K-게임, 성장하는 '베트남 진출' 기반 다진다 (ktv.go.kr) https://www.ktv.go.kr/content/view?content_id=766178
+- "술 마셨고, 차 없애!" 음주 운전 사고 후 '깜짝 귀화' 택했던 김민석, ... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553815364
+- [ 프로농구 ] '부상 악재' KCC 허훈, 햄스트링 파열 없어…KT전 출전은 재... (newspim.com) https://www.newspim.com/news/view/20261226000030
+- '두산 1호' 그 투수, 캐나다 구단 전격 입단… 트라이아웃 2연속 K →독립... (xportsnews.com) https://www.xportsnews.com/article/2232443

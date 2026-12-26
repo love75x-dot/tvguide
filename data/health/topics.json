@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-26T10:08:38.816310+09:00",
+ "updated": "2026-12-26T11:11:50.724274+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 51,
+   "count": 50,
    "angles": [
-    "에 좋은",
-    "부작용"
+    "부작용",
+    "에 좋은"
    ],
    "items": [
     {
@@ -87,7 +87,7 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 17,
+   "count": 16,
    "angles": [
     "부작용",
     "먹는 법"
@@ -447,47 +447,6 @@
    ]
   },
   {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 5,
-   "angles": [
-    "효능",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "\"밥 먹고 10분 투자했는\" 걷기의 의외의 효과",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582614&class=27&grp=",
-     "t": "2026-12-25T16:57:00+09:00",
-     "by": "joseilbo.com"
-    },
-    {
-     "title": "이인옥 제주도 건강정책팀장 \"걷기 실천율 11%p 상승…생활 속 건강습관...",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127031",
-     "t": "2026-12-24T15:28:00+09:00",
-     "by": "bbsi.co.kr"
-    },
-    {
-     "title": "성동구, 건강 동행 지킴이 하반기 역량교육…걷기·세라밴드 체조 실습",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791874",
-     "t": "2026-12-24T10:52:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "평택시, '1530 걷기·근력운동 챌린지' 1기 참가자 모집",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468430",
-     "t": "2026-12-23T14:30:00+09:00",
-     "by": "queen.co.kr"
-    },
-    {
-     "title": "구성환, 걷기 후 ‘햄버거 세 개’ 주문… 운동 후 보상심리의 위험성",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301133.html",
-     "t": "2026-12-23T10:58:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "면역력",
    "kind": "질환·증상",
    "count": 5,
@@ -524,6 +483,40 @@
      "link": "https://www.bntnews.co.kr/article/view/bnt202612250148",
      "t": "2026-12-25T13:16:00+09:00",
      "by": "bntnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 4,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "\"밥 먹고 10분 투자했는\" 걷기의 의외의 효과",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582614&class=27&grp=",
+     "t": "2026-12-25T16:57:00+09:00",
+     "by": "joseilbo.com"
+    },
+    {
+     "title": "이인옥 제주도 건강정책팀장 \"걷기 실천율 11%p 상승…생활 속 건강습관...",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127031",
+     "t": "2026-12-24T15:28:00+09:00",
+     "by": "bbsi.co.kr"
+    },
+    {
+     "title": "성동구, 건강 동행 지킴이 하반기 역량교육…걷기·세라밴드 체조 실습",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791874",
+     "t": "2026-12-24T10:52:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "평택시, '1530 걷기·근력운동 챌린지' 1기 참가자 모집",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468430",
+     "t": "2026-12-23T14:30:00+09:00",
+     "by": "queen.co.kr"
     }
    ]
   },
@@ -628,11 +621,53 @@
    ]
   },
   {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용",
+    "에 좋은",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "나이 들수록 살보다 '이것' 빠지는 게 더 무섭다…치매 위험 42%↑",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61078",
+     "t": "2026-12-26T10:57:00+09:00",
+     "by": "weekly.chosun.com"
+    },
+    {
+     "title": "매일 먹는 반찬만 바꿔도 치매 예방에 효과…햄·젓갈부터 줄여보세요",
+     "link": "https://www.segye.com/newsView/20261208516902?OutUrl=naver",
+     "t": "2026-12-26T07:03:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "뱃살만 신경 썼는데…나이 들면서 '이것' 줄면 치매 위험 42% ↑ [매일비...",
+     "link": "https://www.imaeil.com/page/view/2026122214191806989",
+     "t": "2026-12-25T13:16:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "치매 위험 낮추려면…무엇을 먹고, 무엇을 줄여야 할까?",
+     "link": "https://kormedi.com/?p=2930286",
+     "t": "2026-12-24T16:01:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "폐암",
    "kind": "질환·증상",
    "count": 4,
    "angles": [],
    "items": [
+    {
+     "title": "[더 건강한 나] 국내 암 사망 1위 폐암…누가, 언제 검진받나",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261226104647M0c",
+     "t": "2026-12-26T10:48:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
     {
      "title": "폐암·유방암 치료비 부담 완화 기대…항암요법 2건 급여기준 설정",
      "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2458357",
@@ -650,40 +685,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301242.html",
      "t": "2026-12-23T11:20:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "“흡연의 끝은 폐암”…‘담뱃갑 경고문구’ 직관적이고 강하게 변경",
-     "link": "https://www.nongmin.com/article/20261223500093",
-     "t": "2026-12-23T11:00:00+09:00",
-     "by": "nongmin.com"
-    }
-   ]
-  },
-  {
-   "name": "관절염",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "힘찬병원, 무릎 관절염 재발 환자 PRP 치료 효과 입증",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=270931",
-     "t": "2026-12-23T15:56:00+09:00",
-     "by": "finomy.com"
-    },
-    {
-     "title": "힘찬병원, BMAC 후 통증 재발한 무릎 관절염 환자에 PRP 치료 경과 분석",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217261",
-     "t": "2026-12-23T15:30:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "힘찬병원, 무릎 관절염 후속 PRP 치료 연구…통증 점수 48% 감소",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=192684",
-     "t": "2026-12-23T10:44:00+09:00",
-     "by": "kdfnews.com"
     }
    ]
   },
@@ -799,36 +800,6 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "에 좋은",
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "매일 먹는 반찬만 바꿔도 치매 예방에 효과…햄·젓갈부터 줄여보세요",
-     "link": "https://www.segye.com/newsView/20261208516902?OutUrl=naver",
-     "t": "2026-12-26T07:03:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "뱃살만 신경 썼는데…나이 들면서 '이것' 줄면 치매 위험 42% ↑ [매일비...",
-     "link": "https://www.imaeil.com/page/view/2026122214191806989",
-     "t": "2026-12-25T13:16:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "치매 위험 낮추려면…무엇을 먹고, 무엇을 줄여야 할까?",
-     "link": "https://kormedi.com/?p=2930286",
-     "t": "2026-12-24T16:01:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "콜레스테롤",
    "kind": "질환·증상",
    "count": 3,
@@ -858,24 +829,44 @@
    ]
   },
   {
-   "name": "노로바이러스",
+   "name": "관절염",
    "kind": "질환·증상",
    "count": 2,
    "angles": [
-    "에 좋은"
+    "효능"
    ],
    "items": [
+    {
+     "title": "힘찬병원, 무릎 관절염 재발 환자 PRP 치료 효과 입증",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=270931",
+     "t": "2026-12-23T15:56:00+09:00",
+     "by": "finomy.com"
+    },
+    {
+     "title": "힘찬병원, BMAC 후 통증 재발한 무릎 관절염 환자에 PRP 치료 경과 분석",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217261",
+     "t": "2026-12-23T15:30:00+09:00",
+     "by": "thefirstmedia.net"
+    }
+   ]
+  },
+  {
+   "name": "노로바이러스",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "노로바이러스 환자 7주 연속 증가…굴 안 먹어도 감염, 증상·잠복기·예...",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309740",
+     "t": "2026-12-26T11:14:00+09:00",
+     "by": "topstarnews.net"
+    },
     {
      "title": "연말 노로바이러스 3주 새 2배… 독감 까지 동시 유행",
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=106177",
      "t": "2026-12-24T17:30:00+09:00",
      "by": "dailypop.kr"
-    },
-    {
-     "title": "[위클리오늘] 횡성군, 학교 주변 노로바이러스 예방 점검",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806640",
-     "t": "2026-12-23T10:28:00+09:00",
-     "by": "weeklytoday.com"
     }
    ]
   },

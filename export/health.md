@@ -1,9 +1,9 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-26 10:08 (한국 시간)
+갱신: 2026-12-26 11:11 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 51건) · 많이 다룬 방향: 에 좋은, 부작용
+- **독감** (질환·증상, 기사 50건) · 많이 다룬 방향: 부작용, 에 좋은
 - **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
-- **혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 먹는 법
+- **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법
 - **염증** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 효능
 - **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
 - **다이어트** (운동·생활, 기사 10건)
@@ -12,12 +12,20 @@
 - **대장암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **우울증** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 먹는 법
 - **유산균** (영양제, 기사 6건)
-- **걷기** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능, 부작용
 - **면역력** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은
+- **걷기** (운동·생활, 기사 4건) · 많이 다룬 방향: 효능
 - **고혈압** (질환·증상, 기사 4건)
 - **당뇨** (질환·증상, 기사 4건)
 
 ## 최근 24시간 건강 소식
+- 노로바이러스 환자 7주 연속 증가…굴 안 먹어도 감염, 증상·잠복기·예... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16309740
+- 80세 이상 고관절 인공관절 수술 10명 중 4명…초고령사회 ‘골반 건강... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612261110003?pt=nv
+- 전조증상 있는 편두통…피임약 선택도 신중해야 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103138
+- 밖은 춥고 운동은 해야 한다면…실내 자전거가 건강에 좋은 5가지 이유 (kormedi.com) https://kormedi.com/?p=2931823
+- [고도일 쌤의 건강 노트] 허리디스크 치료 병원 선택 꿀팁 (kado.net) https://www.kado.net/news/articleView.html?idxno=2093761
+- 나이 들수록 살보다 '이것' 빠지는 게 더 무섭다…치매 위험 42%↑ (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61078
+- [더 건강한 나] 국내 암 사망 1위 폐암…누가, 언제 검진받나 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261226104647M0c
+- 경남교육청, '키 쑥쑥, 몸짱 만들기' 성과…식생활 개선·성장 효과 확인 (newspim.com) https://www.newspim.com/news/view/20261226000024
 - 유자차 마시면 몸에 어떤 변화가?…겨울철 유자의 건강 효과 (kormedi.com) https://kormedi.com/?p=2931816
 - 그 많던 근육, 다 어디로 갔을까… 집에서 해볼 ‘근력 운동’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401991.html
 - 사료 구독에 육포형 영양제까지…제약사들, 반려동물 먹거리 공략 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1437680
@@ -40,11 +48,3 @@
 - 건강 챙기려 먹은 영양제가 오히려 몸에 독?[콕! 건강 ] (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122411055296478
 - 입안에서 ‘톡톡’ 터지는 유산균…건기식, 기능 성 넘어 ‘먹는 재미’... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10979657?ref=naver
 - 겨울마다 못 참는 '이 간식'…앉은자리서 여러 개 먹었다간 [건강!톡] (hankyung.com) https://www.hankyung.com/article/2026122628287
-- "살짝 상한 걸 먹어봐"…기안84, 면역력 약한 던에게 건넨 소름 끼치는... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122607350423579
-- [김연수의 식탁이야기(112)] 눈곱인 줄 알았는데, 눈꺼풀 염증 신호? (news2day.co.kr) https://www.news2day.co.kr/article/20261224500150
-- 매일 먹는 반찬만 바꿔도 치매 예방에 효과…햄·젓갈부터 줄여보세요 (segye.com) https://www.segye.com/newsView/20261208516902?OutUrl=naver
-- 마운자로에 도전장 던진 K비만약…관건은 ' 효능 입증' (dailian.co.kr) https://www.dailian.co.kr/news/view/1731742/?sc=Naver
-- 가임 기간 짧을수록 골다공증 위험 높아… 예방 ·관리 중요 [e건강~쏙] (etoday.co.kr) https://www.etoday.co.kr/news/view/2665052
-- 겨울철 실내에 널어둔 빨래, 건강 에 괜찮을까…핵심은 ‘이것’ (khan.co.kr) https://www.khan.co.kr/article/202612260700001
-- 비아트리스 후원 '심혈관 질환 헬스케어 생태계 포럼' 열려 (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045834
-- “대장암 진단 두 달 만에 사망”… 39세 여성, 의외의 증상 ‘요통’ ... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302639.html

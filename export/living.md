@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-27 01:10 (한국 시간)
+갱신: 2026-12-27 02:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 76건)
-- **난방** (계절 살림, 기사 34건) · 많이 다룬 방향: 주의, 절약, 방법
+- **난방** (계절 살림, 기사 35건) · 많이 다룬 방향: 주의, 절약, 방법
 - **전기요금** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약, 주의
 - **동파** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의, 방법
 - **먼지** (청소·세탁, 기사 4건) · 많이 다룬 방향: 방법
@@ -34,6 +34,7 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- 난방 어려운 이웃, 주민센터·복지위기 알림으로 제보 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431052
 - [위키꿀팁] 떡국 떡 넣는 시간은 3~6분, '육수'에 떡과 달걀 넣는 순서까... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186622
 - 이사철 플라스틱 옷걸이, 세탁 소 반납 전 재질 확인 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=430997
 - [위키 꿀팁 ] '세정제'부터 뿌려 보세요…30초만 기다리면 문지를 일이 줄... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186603
@@ -53,4 +54,3 @@
 - 안 쓰는 에코백을 반으로 잘라 보세요... 살림 난이도 한 단계 낮아졌습... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185399
 - 뉴욕 데이터센터 규제법, 20MW 넘으면 재생에너지 70%·세제혜택 박탈 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855324
 - "엄마아빠 다시 합칠거지?"...딸 본다고 집 들락날락하는 전처, 새 여친... (fnnews.com) https://www.fnnews.com/news/202612250858192229
-- 핫팩보다 든든하다…2개나 주는데 다이소서 1000원에 파는 '겨울 용품' ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186556

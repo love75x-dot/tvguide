@@ -1,10 +1,10 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-27 01:10 (한국 시간)
+갱신: 2026-12-27 02:08 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 30곳)
+   - 충북 청주서 열린 도시공감 설명회… 강호축 철도 · 광역 생활권 논의 https://www.newscj.com/news/articleView.html?idxno=3460873
    - 부산 산단 청년, 교통·생활 여건 5점 만점에 2점대 https://www.newsis.com/view/NISX20261224_0003922916
    - 강진영화관, 고속도로 개통 기념 관람객 반값 행사 https://www.jnilbo.com/news/articleView.html?idxno=90000097552
-   - [비즈토크<하>] GTX-A 삼성역 철근 누락…설계·시공·감리 모두 뚫렸다 https://news.tf.co.kr/read/economy/2405720.htm
 2. **부동산 호재** (언론사 15곳)
    - 화성특례시, 동탄2 신도시 고속도로 신규 나들목 설치 타당성 검토 https://siminilbo.co.kr/news/newsview.php?ncode=1160255980397789
    - 용산 원효로1가, 최고 40층·2743가구 재개발 추진…정비계획 재공람 마... https://www.betanews.net/article/view/beta202612260003
@@ -13,15 +13,15 @@
    - 반디돌봄센터 찾은 강유정 장관, "예술인들 마음 놓고 자녀 맡길 수 있도록 시설과 서비스 지속 개선할 것" https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795412&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=
    - 한일 외교장관 통화(12.25) 결과 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795399&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-25&endDate=2026-12-25&srchWord=&period=
    - 성탄절 연휴 강추위 대비, 한파 재난 위기경보 '주의' 단계 격상 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795402&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-25&endDate=2026-12-25&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 25곳)
+4. **월급·생활 속 경제** (언론사 24곳)
+   - 고정연장근로 수당 을 지급 해도 토요일 근무 수당 을 별도로 줘야 할까? [기... https://www.econovill.com/news/articleView.html?idxno=762031
    - 복지급여 상담은 행정복지센터, 지역 서비스는 복지관 https://www.vegannews.co.kr/news/article.html?no=431042
    - “아직 월급 너무 낮다”는 회장님…신입 초임 8% 올린 日 기업 어디길... https://www.sedaily.com/article/20131197?ref=naver
-   - ' 월급 받으며 정년 없는 전문직 도전'…수성대 안경광학과 65%가 직장인 https://www.edaily.co.kr/News/Read?newsId=01472726645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 5. **탄핵소추단** (언론사 29곳)
    - 국회 조희대 탄핵소추단 “업무추진비 30배 급증”…헌재에 자료 24건 요... https://www.kyeonggi.com/article/20261226580100
    - 탄핵소추단, '격려금·업추비' 의혹 입증 나서…헌재에 사실조회 등 24건... https://www.gokorea.kr/news/articleView.html?idxno=890607
    - 曺탄핵소추단, “‘격려금·업추비’ 위법성 입증할 것”…사실조회 등... https://www.dt.co.kr/article/12102436?ref=naver
-6. **코스피** (언론사 26곳)
+6. **코스피** (언론사 24곳)
    - 코스피 5,246로 연말 앞둔 한 주…뉴욕 3대 지수 2주 연속 상승 https://www.cbci.co.kr/news/articleView.html?idxno=639388
    - 코스피 외국인 보유 비중 8개월 만에 최저 http://www.kjdaily.com/article.php?aid=1798298198696368276
    - 코스피 9300 다시 갈까…내년 1분기엔 조선·방산·원전 뜬다 https://www.newsis.com/view/NISX20261226_0003924383
@@ -49,6 +49,17 @@
 - 부산 기장군, 전 군민에 30만원 지급... 내년 2월 1일부터 신청 (마감 2027-04-02) http://www.newskr.kr/news/articleView.html?idxno=109272
 
 ## 최근 24시간 소식
+- 日, 피지컬 AI에 7조원 편성…AI·반도체 예산의 43% (g-enews.com) https://www.g-enews.com/view.php?ud=2026122618302173239a1f309431_1
+- 보성군 민생경제 평가 3관왕, 특별교부세 3억원 확보 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000097542
+- 비트코인 6665만원 고점 대비 43.35% 하락…업비트는 콜드월렛 주소 교체 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3088569
+- 충북 청주서 열린 도시공감 설명회… 강호축 철도 · 광역 생활권 논의 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3460873
+- 윤석열 '공짜 여론조사' 무죄 판결에 한겨레 "이러니 법원 비판 나와" (mediatoday.co.kr) https://www.mediatoday.co.kr/news/articleView.html?idxno=339362
+- [뉴스이슈&비즈] 신약개발 AI 시장 5년 새 4배 성장 전망…K바이오에 새... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=83036
+- 12월 12일 토요일 띠별 오늘의 운세 '견리사의(見利思義)' (econovill.com) https://www.econovill.com/news/articleView.html?idxno=760418
+- 바이낸스 월렛, 브릿지 피해자 지원에 100만 달러 기금…전액 보상은 약... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186625
+- 12월 19일 토요일 띠별 오늘의 운세 '박학다식(博學多識)' (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761382
+- 난방 어려운 이웃, 주민센터·복지위기 알림으로 제보 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431052
+- 12월 17일 목요일 띠별 오늘의 운세 '적소성대(積小成大)' (econovill.com) https://www.econovill.com/news/articleView.html?idxno=760424
 - 복지 급여 상담은 행정 복지 센터, 지역 서비스는 복지 관 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431042
 - 가주 내 집 마련, 연 21만불 벌어야 (koreadaily.com) https://www.koreadaily.com/article/20261226080005199
 - 李 인사 긍정평가 46→21%, 재점검 약속 뒤 한준호 임명…지지율 짓누를... (imaeil.com) https://www.imaeil.com/page/view/2026122522140167680
@@ -68,14 +79,3 @@
 - FOMC 회의록, 고금리 우려 키울까 [주간 증시 전망] (dailian.co.kr) https://www.dailian.co.kr/news/view/1731982/?sc=Naver
 - “여기서 애 키울까” 첫째 6380만원·셋째 7280만원…내년부터 파격 지... (sedaily.com) https://www.sedaily.com/article/20131206?ref=naver
 - 이정후도 원인 제공했는데…SF 중견수 고민 내년엔 끝? “베이더 계약,... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122623554690996
-- 한국결제네트웍스발 사고, 서울대병원 고객 카드번호·유효기간 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029747
-- 이더리움 헤고타, 양자내성 키 등록 수수료 없앤다…스테이킹 운영사 준... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186617
-- 노현희 “동생 보증 서주고 빚 10억 생겨‥5살 때 집안 쫄딱 망하고 부... (newsen.com) https://www.newsen.com/news_view.php?uid=202612270006241710
-- 코스피 9300 다시 갈까…내년 1분기엔 조선·방산·원전 뜬다 (newsis.com) https://www.newsis.com/view/NISX20261226_0003924383
-- [비즈토크<하>] GTX-A 삼성역 철근 누락…설계·시공·감리 모두 뚫렸다 (tf.co.kr) https://news.tf.co.kr/read/economy/2405720.htm
-- 순익 20조 시대 연 4대 금융지주…내년엔 성장세 '제동' 걸리나 (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111457
-- [K-방산 AtoZ] 독일 장갑차보다 비쌌는데…호주軍 평가표로 본 한화 '레... (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111551
-- 현대건설, 5.2조 송파 대어 정조준…잠실장미·마천1구역 출격 (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111521
-- 로또 당첨금 번호·지역 1256회 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612260139
-- 쏠퀴즈 정답 12월 27일 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612260144
-- 9000피 땐 더 오른다고, 5000피 땐 싸다고…'매수' 권한 증권가 (tf.co.kr) https://news.tf.co.kr/read/economy/2405547.htm

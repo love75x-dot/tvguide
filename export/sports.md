@@ -1,17 +1,17 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-27 01:10 (한국 시간)
+갱신: 2026-12-27 02:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 70건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **손흥민** (축구, 기사 71건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **이강인** (축구, 기사 64건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **김민재** (축구, 기사 52건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상, 이적·계약
 - **K리그** (축구, 기사 33건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상
 - **오현규** (축구, 기사 31건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **김연경** (배구, 기사 24건) · 많이 다룬 방향: 대표팀
+- **안세영** (기타 종목, 기사 15건) · 많이 다룬 방향: 대표팀
 - **KBL** (농구, 기사 14건) · 많이 다룬 방향: 경기 결과, 부상
-- **안세영** (기타 종목, 기사 14건) · 많이 다룬 방향: 대표팀
+- **KBO** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **이정현** (농구, 기사 11건) · 많이 다룬 방향: 경기 결과, 부상
 - **허훈** (농구, 기사 11건) · 많이 다룬 방향: 경기 결과, 부상
-- **KBO** (야구, 기사 10건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
 - **류현진** (야구, 기사 10건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **신유빈** (기타 종목, 기사 10건)
 - **허수봉** (배구, 기사 8건) · 많이 다룬 방향: 부상
@@ -44,6 +44,17 @@
    - '우스만+쇼' 쌍포 폭발…한국전력 선두 탈환 https://news.sbs.co.kr/news/endPage.do?news_id=N1008910591&plink=ORI&cooper=NAVER
 
 ## 최근 24시간 스포츠 소식
+- '엄지성 시즌 5호 도움' 스완지시티, 울버햄프턴 원정 2-2 무승부…오포... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855368
+- 대한민국 진짜 미친 선수 등장! 엄지성, 손흥민 후계자 자격 또또또 증... (sportschosun.com) https://www.sportschosun.com/football/2026-12-27/202612270100152680011487
+- "말도 안 될 정도로 귀엽다!" 안세영 뒤쫓는 '日 배드민턴 요정', 산타로... (osen.co.kr) http://www.osen.co.kr/article/G1112928222
+- 안양 정관장, 부상 병동·외인 퇴장 악재 딛고 DB에 대역전승… 단독 선... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437159
+- " KBO 가면 연봉조정 건너뛰고 조기 FA 된다고?"…美현지매체, '마이너 FA '의... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-27/202612270100152300011468
+- "살해협박을 제발 멈춰달라" 전설적인 포수의 대국민 호소, 데드볼 한번... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-27/202612270100152590011484
+- “할리우드 여배우인 줄” 198cm 국보급 배구 여신, 유니폼 벗으니 미모... (osen.co.kr) http://www.osen.co.kr/article/G1112928259
+- '초대박' 대한민국vs아르헨티나 초대형 '오피셜' 발표 나올까, 희망 커져... (sportschosun.com) https://www.sportschosun.com/football/2026-12-27/202612270100152320011469
+- 서울광장 스케이트장 18일 개장…새해맞이 카운트다운 등 연말 축제 열... (econovill.com) https://www.econovill.com/news/articleView.html?idxno=760793
+- 이정후 , 주전 입지까지 위태로워지나…"콘택트·출루·도루는 평균,뛰지... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-27/202612270100152250011465
+- 김민재 (30세, 맨유), 韓 역대 16호 프리미어리거 가능할까...포체티노 '오... (sportschosun.com) https://www.sportschosun.com/football/2026-12-27/202612270100152370011472
 - ‘80이닝 2차례’ 불펜 마당쇠로 팔빠지게 던졌는데, 혹사→부상→구속... (osen.co.kr) http://www.osen.co.kr/article/G1112928501
 - "대만 사람도 할 수 있다!" 한국 비하 논란 후 WBC 낙마했는데…ML 성공... (osen.co.kr) http://www.osen.co.kr/article/G1112928367
 - '한국과 월드컵 예선 맞대결 마다하지 않는다'…러시아축구협회장, AFC ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122619374807111
@@ -63,14 +74,3 @@
 - "유흥주점 알바로 월 800만원 벌었다" 충격 고백, 수중 발레 천재→아이... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/27/2026122615510658095
 - '복싱계 이강인 ' 탄생 조짐! 영재발굴단의 복싱 천재, 크리스마스 한일... (sportschosun.com) https://www.sportschosun.com/sports-news/2026-12-27/202612270100152140011459
 - 4423명 꽉 들어찬 김천, V - 리그 남녀부 최다 관중…한국도로공사, 셧아웃... (osen.co.kr) http://www.osen.co.kr/article/G1112928466
-- [게임 리포트] 농구는 1Q도 중요하다, 하나은행 정현이 이를 일깨웠다 (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065597555076586
-- '65억 잠수함' 박종훈, 아직 안 죽었다! 호주 데뷔전서 '1⅓이닝 3K'→2사... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553816002
-- " 김민재 는 괴물"...'미쳤다' KIM 전반기 승자로 선정! 獨 매체 '뮌헨 수... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122619460629685
-- 쏠퀴즈 정답 12월 27일 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612260144
-- 눈부신 조합이다! ‘피겨여신’ 신지아, ‘삐약이’ 신유빈 , ‘람보르길... (osen.co.kr) http://www.osen.co.kr/article/G1112928490
-- 대형마트 휴무일, 이마트·롯데마트·홈플러스·코스트코 '쉬는날' (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612250240
-- 33세 약혼녀 임신! '이을용과 동갑' 왕년의 공격수, 51세에 넷째 본다 (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/27/2026122621503446653
-- 22세 한태준 뒤에서 매일 야간 훈련까지 했다, 박철우 감독이 24세 이유... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122623462607903
-- 지방이전 반발?...한국의 체육 독립성은 ‘그때그때 달라요’ [유병철의... (tf.co.kr) https://news.tf.co.kr/read/sports/2405707.htm
-- '195억 삼성맨' 원태인, 대구 시내 광고 본격 접수하나?…라이온즈 잔류... (xportsnews.com) https://www.xportsnews.com/article/2232649
-- 故 이선균, 오늘 3주기…여전한 그리움·남은 질문들 (newsis.com) https://www.newsis.com/view/NISX20261226_0003924449

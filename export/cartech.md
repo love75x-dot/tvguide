@@ -1,11 +1,11 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-27 01:10 (한국 시간)
+갱신: 2026-12-27 02:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **전기차** (언론사 34곳)
    - 유럽 전기차 판매 첫 300만 대 돌파…내연기관차 시장 위축 https://www.g-enews.com/view.php?ud=202612261038326782112616b072_1
    - 혼다, 닛산 지분 인수 검토… 전기차 배터리 협력 조건 https://www.sentv.co.kr/article/view/sentv202612260011
    - 주인 자는 사이 몰래 충전하고 돌아온다…BMW의 기발한 전기차 특허 https://www.thedrive.co.kr/news/newsview.php?ncode=1065621161646165
-2. **현대차** (언론사 24곳)
+2. **현대차** (언론사 23곳)
    - 현대차·기아, 美 로비 영역 확대… 관세 넘어 제조업·노동정책까지 https://sateconomy.co.kr/news/view/1065624343141177
    - 현대차·쏘카 등 5개 기업과 자율주행 상용화 추진 https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026122620253033091?feed=na
    - 제주 자율주행 상용화 박차.. 道, 현대차·쏘카 등 5개 기업과 MOU https://www.jibs.co.kr/news/articles/articlesDetail/69171?feed=na
@@ -59,23 +59,24 @@
    - 교육부, 전국 380개 대학에 해외 IP 접속 제한 긴급 권고…연휴 노린 랜... https://www.jemin.com/news/articleView.html?idxno=855340
    - 교육부, 전국 대학에 긴급 보안권고…연세대·경희대 잇단 해킹 에 악성... https://www.dailysecu.com/news/articleView.html?idxno=210501
 3. **반도체** (언론사 19곳)
+   - 미·중 AI 패권 경쟁, 반도체 넘어 ‘학습 데이터’로 확전…美 업체들... https://news-s.kr/view.html?id=L2612270126026e93
    - 반도체 만 있는 게 아니다··· 한국 경제 '돌풍' 일으킨 또 다른 주역들 https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308480
    - ASML, 유럽 첫 시총 1조달러 기업 도전…AI 반도체 장비 독점 경쟁력 주... https://www.jemin.com/news/articleView.html?idxno=855334
-   - “美 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대” https://www.etnews.com/20261226000046
 4. **삼성전자** (언론사 11곳)
    - 삼성전자, 최대 75조원 더 푸나…내년 1월 주주환원에 쏠린 눈 https://www.jnilbo.com/news/articleView.html?idxno=90000098650
    - 삼성전자, 2027년 HBM 왕좌 탈환 전망…엔비디아 루빈 타고 SK하이닉스 ... https://www.jemin.com/news/articleView.html?idxno=855314
    - [이태희의 JOB채(114)] 삼성전자의 새 경쟁자 오픈AI, 인간이 AI를 외면하... https://www.news2day.co.kr/article/20261226500032
-5. **뚫렸다** (언론사 11곳)
+5. **게임** (언론사 12곳)
+   - 콘진원, AI 활용 게임 개발 인재 양성…게임인재원 신입 교육생 100명 모... https://www.econovill.com/news/articleView.html?idxno=761527
+   - 사이 게임 즈, 개발팀이 전하는 '로스트오더' 개발 과정의 이야기 https://www.gamevu.co.kr/news/articleView.html?idxno=63529
+   - [구기향의 문화이야기] 게임 기업은 지금 어떤 수장을 필요로 하는가 https://www.gamevu.co.kr/news/articleView.html?idxno=63527
+6. **뚫렸다** (언론사 11곳)
    - 개인정보 지킨다던 지키다(ZIKIDA)가 뚫렸다…이름·휴대전화번호 유출 https://www.nbntv.co.kr/news/articleView.html?idxno=4029748
    - 네이버클라우드도 뚫렸다…공공 디지털 인프라 보안 비상 http://www.4th.kr/news/articleView.html?idxno=2124957
    - AI 활용 해킹 에 여행자 세관신고 웹 뚫렸다…"약 86만명 정보 노출 추정... http://www.newsroad.co.kr/news/articleView.html?idxno=70279
-6. **게임** (언론사 11곳)
-   - 사이 게임 즈, 개발팀이 전하는 '로스트오더' 개발 과정의 이야기 https://www.gamevu.co.kr/news/articleView.html?idxno=63529
-   - [구기향의 문화이야기] 게임 기업은 지금 어떤 수장을 필요로 하는가 https://www.gamevu.co.kr/news/articleView.html?idxno=63527
-   - '제우스' 흥행에 '리니지'도 건재…하반기 게임 시장 달군 MMORPG https://www.newsway.co.kr/news/view?ud=2026122412190434487
 
 ## 최근 자동차·오토바이 소식
+- [기자수첩] 구글 지도 가공 맡은 티맵모빌리티, 골드만삭스의 속내 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3088565
 - 엔진 화재 위험 결함 부품…르노, 알핀 A390 1,100대 이상 운행 중단 권... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3793508
 - [우리 집 패밀리카 안전성은?③] 중국차는 위험하다?…BYD, 어린이 보호... (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111550
 - 현대차·기아, 美 로비 영역 확대… 관세 넘어 제조업·노동정책까지 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065624343141177
@@ -95,9 +96,14 @@
 - 성탄절 화재 로 삼남매 잃은 부모에…장흥군, 최대 1천만원 지원금 지급... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10980640?ref=naver
 - 한국 지원으로 뚫린 캄보디아 48번 국도 개통… "내년 한-캄 우호의 다리... (dongponews.net) https://www.dongponews.net/news/articleView.html?idxno=62547
 - ‘사이버 캡’ 운전대도 페달도 없이…스스로 차주 집으로 (ichannela.com) https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000566296
-- 로봇장난감 선물 사러 간 사이에⋯'성탄절 비극' 장흥 삼남매 참변 (inews24.com) http://www.inews24.com/view/9992164
 
 ## 최근 IT 소식
+- 애플 터치 맥북 프로 반응은 미지근한데…2027년 14인치 보급형이 터치... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186627
+- ‘오버워치’, 신규 영웅 ‘허드슨’ 테마 온·오프라인 이벤트 실시…... (osen.co.kr) http://www.osen.co.kr/article/G1112928494
+- 미·중 AI 패권 경쟁, 반도체 넘어 ‘학습 데이터’로 확전…美 업체들... (news-s.kr) https://news-s.kr/view.html?id=L2612270126026e93
+- [뉴스이슈&비즈] 신약개발 AI 시장 5년 새 4배 성장 전망…K바이오에 새... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=83036
+- 바이낸스 월렛, 브릿지 피해자 지원에 100만 달러 기금…전액 보상은 약... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186625
+- 콘진원, AI 활용 게임 개발 인재 양성…게임인재원 신입 교육생 100명 모... (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761527
 - 개인정보 지킨다던 지키다(ZIKIDA)가 뚫렸다…이름·휴대전화번호 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029748
 - [가상화폐 시황] 비트코인 6665만원 석 달 새 42% 하락·61개 종목 중 60... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3088553
 - 북한 해커, 챗GPT ·제미나이 활용해 4억달러 이상 탈취 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3793465
@@ -112,9 +118,3 @@
 - 2027년 사이버 보안 대전환…AI 자율성 통제·비인간 신원 보호·양자내성... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210513
 - 성신여대 대학원생, 과기정통부 부총리상 (naeil.com) https://www.naeil.com/news/read/613718?ref=naver
 - 2027년 AI 보안 8대 전망…'AI 에이전트의 접근 권한'이 기업 보안 최대... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210512
-- '죽은 산업'도 살려내는 AI?…공격 '91배' 늘자 일주일새 82% 뛰었다 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612260045&t=NN
-- 엔비디아 구설 속에 떠오르는 브로드컴…2027년 승자는 누구? (kbmaeil.com) https://www.kbmaeil.com/article/20261226500156
-- [모두의 창업 더 파이널②] 심사위원 전원의 합격표가 통과 조건, 첫 관... (platum.kr) https://platum.kr/archives/302239
-- [안광섭 AI 진테제] 클로드 사용 차단이 위험한 이유 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261226213825
-- [스트리머 대상] 최영우 SOOP 대표 "'팀 미션' 등 스트리머와 유저 쌍방... (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054614
-- 中 소비재 교체 지원에 477조원 판매 효과…내년 내수 진작 가속 (the-today.com) https://www.the-today.com/news/articleView.html?idxno=95761

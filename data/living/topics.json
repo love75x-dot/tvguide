@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:10:51.819930+09:00",
+ "updated": "2026-12-26T18:42:54.155963+09:00",
  "topics": [
   {
    "name": "김장",
@@ -84,7 +84,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 31,
+   "count": 28,
    "angles": [
     "절약",
     "주의"
@@ -161,38 +161,6 @@
      "link": "https://www.ekn.kr/web/view.php?key=20261225020378196",
      "t": "2026-12-26T06:10:00+09:00",
      "by": "ekn.kr"
-    }
-   ]
-  },
-  {
-   "name": "관리비",
-   "kind": "생활비·절약",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "아파트 1000가구 이상 대단지, 소규모보다 공용 관리비 15.4% 낮아",
-     "link": "https://www.etoday.co.kr/news/view/2664984",
-     "t": "2026-12-26T06:02:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "[권형필 변호사의 판결일지] 관리단을 부정해도 관리비 납부 의무는 남...",
-     "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113580",
-     "t": "2026-12-25T12:14:00+09:00",
-     "by": "aptn.co.kr"
-    },
-    {
-     "title": "한국농어촌공사 무진장지사, 6개 현장 환경 관리비 의혹에 '준공·향후 개...",
-     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3175516",
-     "t": "2026-12-24T14:12:00+09:00",
-     "by": "ttlnews.com"
-    },
-    {
-     "title": "충남도, 공동주택 관리 편람 발간.. 관리비 통계·법령 해석 담아",
-     "link": "https://www.idjnews.kr/news/articleView.html?idxno=304872",
-     "t": "2026-12-23T18:24:00+09:00",
-     "by": "idjnews.kr"
     }
    ]
   },
@@ -298,6 +266,32 @@
    ]
   },
   {
+   "name": "관리비",
+   "kind": "생활비·절약",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "아파트 1000가구 이상 대단지, 소규모보다 공용 관리비 15.4% 낮아",
+     "link": "https://www.etoday.co.kr/news/view/2664984",
+     "t": "2026-12-26T06:02:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "[권형필 변호사의 판결일지] 관리단을 부정해도 관리비 납부 의무는 남...",
+     "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113580",
+     "t": "2026-12-25T12:14:00+09:00",
+     "by": "aptn.co.kr"
+    },
+    {
+     "title": "한국농어촌공사 무진장지사, 6개 현장 환경 관리비 의혹에 '준공·향후 개...",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3175516",
+     "t": "2026-12-24T14:12:00+09:00",
+     "by": "ttlnews.com"
+    }
+   ]
+  },
+  {
    "name": "생활용품",
    "kind": "주방·생활용품",
    "count": 3,
@@ -396,29 +390,6 @@
      "link": "https://www.wikitree.co.kr/articles/1185883",
      "t": "2026-12-23T20:38:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "보일러",
-   "kind": "계절 살림",
-   "count": 2,
-   "angles": [
-    "방법",
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "체감 영하 20도에 보일러 풀가동?… 난방 비 줄이는 '꿀팁'",
-     "link": "https://www.hankyung.com/article/2026122629377",
-     "t": "2026-12-26T09:51:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "[현장 인터뷰] 펌프로 물 데우는 보일러 개발한 오금봉 대표…“전기 사...",
-     "link": "https://www.cfnews.kr/news/article.html?no=114582",
-     "t": "2026-12-23T18:22:00+09:00",
-     "by": "cfnews.kr"
     }
    ]
   },
@@ -587,6 +558,23 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=429395",
      "t": "2026-12-24T19:10:00+09:00",
      "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "보일러",
+   "kind": "계절 살림",
+   "count": 1,
+   "angles": [
+    "방법",
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "체감 영하 20도에 보일러 풀가동?… 난방 비 줄이는 '꿀팁'",
+     "link": "https://www.hankyung.com/article/2026122629377",
+     "t": "2026-12-26T09:51:00+09:00",
+     "by": "hankyung.com"
     }
    ]
   },

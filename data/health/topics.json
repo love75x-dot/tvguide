@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T18:10:51.819930+09:00",
+ "updated": "2026-12-26T18:42:54.155963+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 28,
+   "count": 26,
    "angles": [],
    "items": [
     {
@@ -84,7 +84,7 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 19,
+   "count": 17,
    "angles": [
     "먹는 법",
     "부작용",
@@ -701,28 +701,6 @@
    ]
   },
   {
-   "name": "비타민C",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "비타민C 매일 먹은 사람 뇌의 놀라운 변화... 혈중 농도 200배의 비밀",
-     "link": "https://www.insight.co.kr/news/587428",
-     "t": "2026-12-24T21:06:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "겨울 향기, 제철 유자의 효능 3가지 / 비타민C에 칼슘까지 들어있다는데",
-     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37231",
-     "t": "2026-12-23T18:32:00+09:00",
-     "by": "topclass.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 2,
@@ -803,29 +781,6 @@
      "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2458357",
      "t": "2026-12-24T07:20:00+09:00",
      "by": "ccdailynews.com"
-    }
-   ]
-  },
-  {
-   "name": "유자",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [
-    "효능",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "유자차 마시면 몸에 어떤 변화가?…겨울철 유자의 건강 효과",
-     "link": "https://kormedi.com/?p=2931816",
-     "t": "2026-12-26T10:07:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "겨울 향기, 제철 유자의 효능 3가지 / 비타민C에 칼슘까지 들어있다는데",
-     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37231",
-     "t": "2026-12-23T18:32:00+09:00",
-     "by": "topclass.chosun.com"
     }
    ]
   },
@@ -911,6 +866,34 @@
      "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2458357",
      "t": "2026-12-24T07:20:00+09:00",
      "by": "ccdailynews.com"
+    }
+   ]
+  },
+  {
+   "name": "갱년기",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "“생리는 하는데 갱년기 증상이?”… 중년 여성에 나타난 변화, 알고 보...",
+     "link": "https://kormedi.com/?p=2924245",
+     "t": "2026-12-26T12:06:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "김치",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "휴온스엔, \"김치 유래 유산균 담은 'K-면역 유산균' 선봬\"",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156104",
+     "t": "2026-12-26T14:38:00+09:00",
+     "by": "bizwnews.com"
     }
    ]
   }

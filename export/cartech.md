@@ -1,7 +1,7 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-26 18:10 (한국 시간)
+갱신: 2026-12-26 18:42 (한국 시간)
 ## 지금 자동차 이슈
-1. **전기차** (언론사 38곳)
+1. **전기차** (언론사 37곳)
    - 유럽 전기차 판매 첫 300만 대 돌파…내연기관차 시장 위축 https://www.g-enews.com/view.php?ud=202612261038326782112616b072_1
    - 혼다, 닛산 지분 인수 검토… 전기차 배터리 협력 조건 https://www.sentv.co.kr/article/view/sentv202612260011
    - 주인 자는 사이 몰래 충전하고 돌아온다…BMW의 기발한 전기차 특허 https://www.thedrive.co.kr/news/newsview.php?ncode=1065621161646165
@@ -13,22 +13,22 @@
    - 과자와 로봇 장난감 사들고 돌아왔지만…성탄절 화재 로 세 남매 잃은 부... https://weekly.chosun.com/news/articleView.html?idxno=61116
    - “방학 끝나도 친구 못 만나?”…'장흥 화재 ' 세남매 빈소 눈물바다 https://www.wikitree.co.kr/articles/1186564
    - 장흥서 주택 화재 로 삼남매 숨져… 부모 외출 중 참변 https://www.gukjenews.com/news/articleView.html?idxno=3793374
-4. **반도체** (언론사 21곳)
-   - "반도체 호황 언제 끝날지 몰라"…재경부, 15년 묵은 서발법에 사활 https://www.news1.kr/economy/trend/6398576
-   - "반도체 호황인 지금, 그 이후 준비해야"…15년 묵은 서발법에 사활 https://www.news1.kr/economy/trend/6398576
-   - SK하이닉스, 내년 AI·반도체 펀드에 13조 현금 출자 https://www.jnilbo.com/news/articleView.html?idxno=90000098244
+4. **사이버캡** (언론사 18곳)
+   - 운전기사 없이 ‘셀프 배송’…테슬라 사이버캡 첫 고객 인도 https://www.etnews.com/20261226000062
+   - 테슬라 사이버캡, 개인 구매자에 첫 전달…스스로 집으로 배달 http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5238397
+   - 테슬라 무인택시 '사이버캡' 첫 개인 인도…무인 충전도 https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690084.html
 5. **로봇** (언론사 21곳)
    - [PRESS] AI와 1년 간의 동거 - 로봇이 아닙니다 [도서] https://www.artinsight.co.kr/news/view.php?no=83930
    - 과자와 로봇 장난감 사들고 돌아왔지만…성탄절 화재 로 세 남매 잃은 부... https://weekly.chosun.com/news/articleView.html?idxno=61116
    - “과자·로봇 장난감 샀는데”…장흥 세 남매 화재 비극 https://www.kmib.co.kr/article/20261226500047
-6. **사이버캡** (언론사 17곳)
-   - 테슬라 사이버캡, 개인 구매자에 첫 전달…스스로 집으로 배달 http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5238397
-   - 테슬라 무인택시 '사이버캡' 첫 개인 인도…무인 충전도 https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690084.html
-   - 테슬라 무인 로보택시 '사이버캡' 첫 개인 인도…가격 4천만원 http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005992293
+6. **반도체** (언론사 20곳)
+   - "반도체 호황 언제 끝날지 몰라"…재경부, 15년 묵은 서발법에 사활 https://www.news1.kr/economy/trend/6398576
+   - "반도체 호황인 지금, 그 이후 준비해야"…15년 묵은 서발법에 사활 https://www.news1.kr/economy/trend/6398576
+   - SK하이닉스, 내년 AI·반도체 펀드에 13조 현금 출자 https://www.jnilbo.com/news/articleView.html?idxno=90000098244
 
 ## 지금 화제인 차
-- **렉스턴** 기사 21건 · 사전계약
-- **PV5** 기사 8건 · 판매 1위
+- **렉스턴** 기사 20건
+- **PV5** 기사 9건 · 판매 1위
 - **싼타페** 기사 5건 · 가격 공개
 - **쏘렌토** 기사 3건
 - **팰리세이드** 기사 2건 · 리콜
@@ -50,10 +50,10 @@
    - 음주운전 들킬라 소주 한 병 '원샷'… 오토바이 사고 낸 30대 집유 https://www.mt.co.kr/society/2026/12/26/2026122609112955071
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 79곳)
+1. **해킹** (언론사 77곳)
+   - 대학 겨냥 해킹 공격 잇따르자 교육부 "해외 IP 제한하라" 권고 https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690132.html
    - 주식교육 플랫폼 '나주다 스쿨' 해킹 …회원 7,017명 개인정보 유출 https://www.dailysecu.com/news/articleView.html?idxno=210503
    - 중원대학교 학사시스템 해킹 …주민등록번호·계좌번호·보호자 정보 유... https://www.dailysecu.com/news/articleView.html?idxno=210502
-   - 교육부, 전국 대학에 긴급 보안권고…연세대·경희대 잇단 해킹 에 악성... https://www.dailysecu.com/news/articleView.html?idxno=210501
 2. **교육부 대학** (언론사 13곳)
    - 교육부, 전국 대학에 긴급 보안권고…연세대·경희대 잇단 해킹 에 악성... https://www.dailysecu.com/news/articleView.html?idxno=210501
    - 대학들 잇단 해킹 피해에… 교육부, 전국 대학에 ‘긴급 보안 권고’ https://www.chosun.com/national/education/2026/12/26/GH6655ZP6JF7JMVOA4K6U6V6SQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -76,6 +76,9 @@
    - '제우스' 흥행에 '리니지'도 건재…하반기 게임 시장 달군 MMORPG https://www.newsway.co.kr/news/view?ud=2026122412190434487
 
 ## 최근 자동차·오토바이 소식
+- 기아 PV5, 글로벌 누적 판매 7만대 돌파…유럽 전기 밴 1위 (e-platform.net) http://www.e-platform.net/news/articleView.html?idxno=108235
+- 운전기사 없이 ‘셀프 배송’…테슬라 사이버캡 첫 고객 인도 (etnews.com) https://www.etnews.com/20261226000062
+- 농진청 연구성과, 국가 R&D 우수성과 100선 선정 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=73145
 - 장흥 삼남매 참변에 전남광주통합특별시 긴급 안전점검 착수 (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=760808
 - [PRESS] AI와 1년 간의 동거 - 로봇이 아닙니다 [도서] (artinsight.co.kr) https://www.artinsight.co.kr/news/view.php?no=83930
 - 테슬라 사이버캡, 개인 구매자에 첫 전달…스스로 집으로 배달 (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5238397
@@ -93,11 +96,11 @@
 - 장흥서 주택 화재 로 삼남매 숨져… 부모 외출 중 참변 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3793374
 - 2027년 미국 빅테크 투자 판도 바뀌나…알파벳·애플 선두, 엔비디아·테... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855325
 - 장흥 삼남매 화재 로 참변 '돌봄·안전 사각지대' 조명…1930년 목조가옥... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=100535
-- "성탄절 선물 사 들고 돌아왔는데"…장흥 세 남매 빈소 눈물바다 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612260027&t=NN
-- 최상엽 연세대 교수, '이슈 픽 쌤과 함께' 서 강연…2027년 한국 경제 전... (lecturernews.com) https://www.lecturernews.com/news/articleView.html?idxno=215936
-- 제주도, 미래산업 키운다…내년 1022억원 투입 (jejumaeil.net) https://www.jejumaeil.net/news/articleView.html?idxno=408117
 
 ## 최근 IT 소식
+- 대학 겨냥 해킹 공격 잇따르자 교육부 "해외 IP 제한하라" 권고 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690132.html
+- ‘압긍’ 기록한 댄스 액션 아덴, 후속작 공식 발표 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1786395
+- 애플, 아이폰 20 프로 디자인 차별화하나…차세대 OLED 경쟁 주목 (itdaily.kr) https://www.itdaily.kr/news/articleView.html?idxno=243963
 - 반도체 만 있는 게 아니다··· 한국 경제 '돌풍' 일으킨 또 다른 주역들 (greenpostkorea.co.kr) https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308480
 - 주식교육 플랫폼 '나주다 스쿨' 해킹 …회원 7,017명 개인정보 유출 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210503
 - 중원대학교 학사시스템 해킹 …주민등록번호·계좌번호·보호자 정보 유... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210502
@@ -115,6 +118,3 @@
 - ASML, 유럽 첫 시총 1조달러 기업 도전…AI 반도체 장비 독점 경쟁력 주... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855334
 - 대학가 잇단 해킹 …교육부, 전국 380여개 대학에 긴급 보안 권고 (khan.co.kr) https://www.khan.co.kr/article/202612261729001
 - [윤성임 AI 에이전트] 피클·뮤즈·버드 무료 앱 1~3위… 개인정보 설정,... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=411733
-- 잇따른 대학 해킹 …교육부 "연휴 보안 강화하라" (kado.net) https://www.kado.net/news/articleView.html?idxno=2093816
-- 다이스 아크, 출시 한 달 만에 신규 던전 ‘저주받은 거목’ 무료 배포... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186573
-- 연세대·경희대 잇단 해킹 에…교육부 "해외 IP 막아라" 권고 (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238385

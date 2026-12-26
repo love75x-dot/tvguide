@@ -1,14 +1,14 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-26 20:10 (한국 시간)
+갱신: 2026-12-26 21:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **전기차** (언론사 35곳)
    - 유럽 전기차 판매 첫 300만 대 돌파…내연기관차 시장 위축 https://www.g-enews.com/view.php?ud=202612261038326782112616b072_1
    - 혼다, 닛산 지분 인수 검토… 전기차 배터리 협력 조건 https://www.sentv.co.kr/article/view/sentv202612260011
    - 주인 자는 사이 몰래 충전하고 돌아온다…BMW의 기발한 전기차 특허 https://www.thedrive.co.kr/news/newsview.php?ncode=1065621161646165
 2. **현대차** (언론사 26곳)
+   - 현대차·쏘카 등 5개 기업과 자율주행 상용화 추진 https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026122620253033091?feed=na
    - 제주 자율주행 상용화 박차.. 道, 현대차·쏘카 등 5개 기업과 MOU https://www.jibs.co.kr/news/articles/articlesDetail/69171?feed=na
    - 자율주행 시범지구 지정권 얻은 제주… 현대차·쏘카와 운행 확대 추진 https://www.fnnews.com/news/202612260852039362
-   - 방산 레버리지 22.8% 누적 상승…현대차 ETF 강세 http://www.kjdaily.com/article.php?aid=1798242971696354276
 3. **화재** (언론사 23곳)
    - 성탄절 화재 로 삼남매 잃은 부모에…장흥군, 최대 1천만원 지원금 지급... https://biz.heraldcorp.com/article/10980640?ref=naver
    - 과자와 로봇 장난감 사들고 돌아왔지만…성탄절 화재 로 세 남매 잃은 부... https://weekly.chosun.com/news/articleView.html?idxno=61116
@@ -16,7 +16,7 @@
 4. **사이버캡** (언론사 19곳)
    - 운전대·페달 없는 테슬라 '사이버캡'…스스로 주인 찾아갔다 https://www.jnilbo.com/news/articleView.html?idxno=90000098647
    - 운전기사 없이 ‘셀프 배송’…테슬라 사이버캡 첫 고객 인도 https://www.etnews.com/20261226000062
-   - 테슬라 사이버캡, 개인 구매자에 첫 전달…스스로 집으로 배달 http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5238397
+   - 테슬라, '사이버캡' 첫 개인에 인도 시작 https://www.etnews.com/20261226000062
 5. **로봇** (언론사 20곳)
    - [PRESS] AI와 1년 간의 동거 - 로봇이 아닙니다 [도서] https://www.artinsight.co.kr/news/view.php?no=83930
    - 과자와 로봇 장난감 사들고 돌아왔지만…성탄절 화재 로 세 남매 잃은 부... https://weekly.chosun.com/news/articleView.html?idxno=61116
@@ -27,8 +27,8 @@
    - SK하이닉스, 내년 AI·반도체 펀드에 13조 현금 출자 https://www.jnilbo.com/news/articleView.html?idxno=90000098244
 
 ## 지금 화제인 차
-- **렉스턴** 기사 15건
-- **PV5** 기사 9건 · 판매 1위
+- **렉스턴** 기사 14건
+- **PV5** 기사 7건 · 판매 1위
 - **싼타페** 기사 5건 · 가격 공개
 - **쏘렌토** 기사 3건
 - **팰리세이드** 기사 2건 · 리콜
@@ -44,16 +44,16 @@
 - G80: out 2026-12-21 — [ 신차 공개] 제네시스 ‘G80 하이브리드’·렉서스 ‘뉴 RZ 500e’ 출시
 
 ## 지금 오토바이 이슈
-1. **오토바** (언론사 18곳)
+1. **오토바** (언론사 17곳)
    - 오토바이 사고 신고 뒤 소주 한 병…30대 징역 8개월·집유 2년 https://www.gukjenews.com/news/articleView.html?idxno=3793267
    - 무면허 오토바이 음주운전 30대男… 소주 한병 ‘술타기’로 집행유예 https://www.kmib.co.kr/article/20261226500024
    - 음주운전 들킬라 소주 한 병 '원샷'… 오토바이 사고 낸 30대 집유 https://www.mt.co.kr/society/2026/12/26/2026122609112955071
 
 ## 지금 IT 이슈
 1. **해킹** (언론사 72곳)
+   - 캐나다 정부, 2027~2028 사이버 위협 전망…AI 자율형 해킹·국가 핵심 인... https://www.dailysecu.com/news/articleView.html?idxno=210510
+   - 계속된 AI 해킹 에‥호주 정부 서비스 '셧다운' https://imnews.imbc.com/replay/2026/nwdesk/article/10003318_37004.html
    - 대학 겨냥 해킹 공격 잇따르자 교육부 "해외 IP 제한하라" 권고 https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690132.html
-   - 주식교육 플랫폼 '나주다 스쿨' 해킹 …회원 7,017명 개인정보 유출 https://www.dailysecu.com/news/articleView.html?idxno=210503
-   - 중원대학교 학사시스템 해킹 …주민등록번호·계좌번호·보호자 정보 유... https://www.dailysecu.com/news/articleView.html?idxno=210502
 2. **교육부 대학** (언론사 15곳)
    - 교육부, 전국 380개 대학에 '해외 IP 제한' 긴급 권고…연휴 사이버 공격... https://www.gokorea.kr/news/articleView.html?idxno=890610
    - 교육부, 전국 380개 대학에 해외 IP 접속 제한 긴급 권고…연휴 노린 랜... https://www.jemin.com/news/articleView.html?idxno=855340
@@ -76,6 +76,10 @@
    - '제우스' 흥행에 '리니지'도 건재…하반기 게임 시장 달군 MMORPG https://www.newsway.co.kr/news/view?ud=2026122412190434487
 
 ## 최근 자동차·오토바이 소식
+- 현대차·쏘카 등 5개 기업과 자율주행 상용화 추진 (jibs.co.kr) https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026122620253033091?feed=na
+- 내년 민간 우주산업·도심항공교통 기반 확충 (jibs.co.kr) https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026122620252989937?feed=na
+- 미국 소방차 최대 4년 대기…오시코시, 1억5,000만 달러 증산에도 적체 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855346
+- "英, 2044년 독일 제치고 유럽 최대 경제국 등극 전망" (newsis.com) https://www.newsis.com/view/NISX20261226_0003924464
 - 제주 자율주행 상용화 박차.. 道, 현대차·쏘카 등 5개 기업과 MOU (jibs.co.kr) https://www.jibs.co.kr/news/articles/articlesDetail/69171?feed=na
 - 제주도, 내년 민간 우주산업·도심항공교통 기반 확충 (jibs.co.kr) https://www.jibs.co.kr/news/articles/articlesDetail/69169?feed=na
 - [글로벌 리스크 예측] 카니 ‘해 넘길 수도’…알루미늄 관세 20~40% 확률... (coinreaders.com) http://coinreaders.com/281348
@@ -86,19 +90,19 @@
 - 운전대·페달 없는 테슬라 '사이버캡'…스스로 주인 찾아갔다 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000098647
 - 기아 PV5, 글로벌 누적 판매 7만대 돌파…유럽 전기 밴 1위 (e-platform.net) http://www.e-platform.net/news/articleView.html?idxno=108235
 - 운전기사 없이 ‘셀프 배송’…테슬라 사이버캡 첫 고객 인도 (etnews.com) https://www.etnews.com/20261226000062
+- 테슬라, '사이버캡' 첫 개인에 인도 시작 (etnews.com) https://www.etnews.com/20261226000062
 - 농진청 연구성과, 국가 R&D 우수성과 100선 선정 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=73145
 - 장흥 삼남매 참변에 전남광주통합특별시 긴급 안전점검 착수 (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=760808
 - [PRESS] AI와 1년 간의 동거 - 로봇이 아닙니다 [도서] (artinsight.co.kr) https://www.artinsight.co.kr/news/view.php?no=83930
 - 테슬라 사이버캡, 개인 구매자에 첫 전달…스스로 집으로 배달 (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5238397
 - 추경호, 산업장관에 ‘2조원 피지컬 AI 거점’ 지원 요청 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01439926645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 성탄절 참변 3남매, 빈소 눈물만… 시민보험금 못 받자 지역사회 손길 (kmib.co.kr) https://www.kmib.co.kr/article/20261226500075
-- ‘11살·8살·7살’ 3남매 성탄절 로봇장난감 샀는데…안타까운 참변, 빈... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10980628?ref=naver
-- 테슬라 무인택시 '사이버캡' 첫 개인 인도…무인 충전도 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690084.html
-- 과자와 로봇 장난감 사들고 돌아왔지만…성탄절 화재 로 세 남매 잃은 부... (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61116
-- “로봇장난감 선물사러 간 사이”…성탄절 장흥 삼남매 참변 (sedaily.com) https://www.sedaily.com/article/20131170?ref=naver
 
 ## 최근 IT 소식
+- 캐나다 정부, 2027~2028 사이버 위협 전망…AI 자율형 해킹·국가 핵심 인... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210510
+- 한컴, AI 직원 12명이 부른 크리스마스 캐럴…혼자서도 팀을 꾸리는 시... (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=143155
+- 계속된 AI 해킹 에‥호주 정부 서비스 '셧다운' (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nwdesk/article/10003318_37004.html
 - 10년을 막아도 소용없었다…일본 제친 중국의 무서운 화력 [김수영의 연... (hankyung.com) https://www.hankyung.com/article/202612240663H
+- 10년을 막아도 소용없었다…1위 일본 제친 중국의 무서운 화력 [김수영... (hankyung.com) https://www.hankyung.com/article/202612240663H
 - 내 얼굴이 다음 미끼로…北 해커, 화상통화 한 번에 신상·코인 4억 달러... (seoul.co.kr) https://www.seoul.co.kr/news/international/USA-amrica/2026/12/26/20261226500027?wlog_tag3=naver
 - 카사 닉 노이먼 대표, 코인베이스 ‘법인 현금’ 설명에 의문…핫월렛 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186588
 - DB 관리도구 어드미너, 로그인 전 서버 코드 실행 취약점 수정…CVSS 9.8 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210507
@@ -114,7 +118,3 @@
 - "1인당 3만원, 룸은 필수"…까다로운 회식 총무 맡겨봤더니 [AI비서 실력... (hankyung.com) https://www.hankyung.com/article/202612236634g
 - "1인당 3만원, 룸은 필수"…회식 준비 통째로 맡겨봤더니 [AI비서 실력고... (hankyung.com) https://www.hankyung.com/article/202612236634g
 - 대학 겨냥 해킹 공격 잇따르자 교육부 "해외 IP 제한하라" 권고 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690132.html
-- ‘압긍’ 기록한 댄스 액션 아덴, 후속작 공식 발표 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1786395
-- 애플, 아이폰 20 프로 디자인 차별화하나…차세대 OLED 경쟁 주목 (itdaily.kr) https://www.itdaily.kr/news/articleView.html?idxno=243963
-- 반도체 만 있는 게 아니다··· 한국 경제 '돌풍' 일으킨 또 다른 주역들 (greenpostkorea.co.kr) https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308480
-- 주식교육 플랫폼 '나주다 스쿨' 해킹 …회원 7,017명 개인정보 유출 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210503

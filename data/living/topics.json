@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T20:10:55.562092+09:00",
+ "updated": "2026-12-26T21:08:42.449949+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 81,
+   "count": 80,
    "angles": [],
    "items": [
     {
@@ -84,7 +84,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 25,
+   "count": 24,
    "angles": [
     "절약",
     "주의"
@@ -319,80 +319,6 @@
    ]
   },
   {
-   "name": "정리",
-   "kind": "정리·수납",
-   "count": 3,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "[위키꿀팁] 딸기 씻는 법과 냉장 보관, '소금물'·식초물 비율 정리",
-     "link": "https://www.wikitree.co.kr/articles/1186535",
-     "t": "2026-12-26T12:38:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[위키꿀팁] '우엉' 갈변 막는 법, 물에 담그는 시간과 손질 순서 정리",
-     "link": "https://www.wikitree.co.kr/articles/1186374",
-     "t": "2026-12-25T12:40:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "유품 정리 하다 나온 25년 전 포켓몬 카드…상자 하나에 7500만원 ‘대박...",
-     "link": "https://www.segye.com/newsView/20261223510808?OutUrl=naver",
-     "t": "2026-12-23T21:02:00+09:00",
-     "by": "segye.com"
-    }
-   ]
-  },
-  {
-   "name": "락스",
-   "kind": "청소·세탁",
-   "count": 2,
-   "angles": [
-    "방법",
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "[위키 꿀팁 ] '베이킹소다'를 락스 쓴 자리에 뿌리지 마세요, 섞이면 위험...",
-     "link": "https://www.wikitree.co.kr/articles/1185883",
-     "t": "2026-12-23T20:38:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[위키 꿀팁 ] '베이킹소다'를 락스 쓴 자리에 뿌리지 마세요, 함께 쓰지 않...",
-     "link": "https://www.wikitree.co.kr/articles/1185883",
-     "t": "2026-12-23T20:38:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "베이킹소다",
-   "kind": "청소·세탁",
-   "count": 2,
-   "angles": [
-    "방법",
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "[위키 꿀팁 ] '베이킹소다'를 락스 쓴 자리에 뿌리지 마세요, 섞이면 위험...",
-     "link": "https://www.wikitree.co.kr/articles/1185883",
-     "t": "2026-12-23T20:38:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[위키 꿀팁 ] '베이킹소다'를 락스 쓴 자리에 뿌리지 마세요, 함께 쓰지 않...",
-     "link": "https://www.wikitree.co.kr/articles/1185883",
-     "t": "2026-12-23T20:38:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
    "name": "섬유유연제",
    "kind": "청소·세탁",
    "count": 2,
@@ -429,6 +355,28 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=01079126645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-26T00:02:00+09:00",
      "by": "edaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "정리",
+   "kind": "정리·수납",
+   "count": 2,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[위키꿀팁] 딸기 씻는 법과 냉장 보관, '소금물'·식초물 비율 정리",
+     "link": "https://www.wikitree.co.kr/articles/1186535",
+     "t": "2026-12-26T12:38:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[위키꿀팁] '우엉' 갈변 막는 법, 물에 담그는 시간과 손질 순서 정리",
+     "link": "https://www.wikitree.co.kr/articles/1186374",
+     "t": "2026-12-25T12:40:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -678,6 +626,34 @@
      "link": "https://www.wikitree.co.kr/articles/1185495",
      "t": "2026-12-24T17:52:00+09:00",
      "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "커튼",
+   "kind": "인테리어·가구",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "“커튼 주름 골이 비뚤어요”… 세로선을 고르게 맞추려면",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=429508",
+     "t": "2026-12-24T22:54:00+09:00",
+     "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "탈취",
+   "kind": "청소·세탁",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "세스코, '마이랩 섬유유연제 프리미엄' 출시...세제 잔여물 제거·탈취 ...",
+     "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92481",
+     "t": "2026-12-24T15:10:00+09:00",
+     "by": "niceeconomy.co.kr"
     }
    ]
   }

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T20:10:55.562092+09:00",
+ "updated": "2026-12-26T21:08:42.449949+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 25,
+   "count": 24,
    "angles": [],
    "items": [
     {
@@ -552,6 +552,34 @@
    ]
   },
   {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "\"쉬는 날 몰아 자면 괜찮을까?\"… 불규칙한 근무, 고혈압·당뇨 위험 키...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71877",
+     "t": "2026-12-26T21:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할...",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145977",
+     "t": "2026-12-24T10:42:00+09:00",
+     "by": "medisobizanews.com"
+    },
+    {
+     "title": "가정혈압 측정은 고혈압 관리의 시작",
+     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=601660",
+     "t": "2026-12-23T22:54:00+09:00",
+     "by": "gnmaeil.com"
+    }
+   ]
+  },
+  {
    "name": "노로바이러스",
    "kind": "질환·증상",
    "count": 3,
@@ -574,6 +602,34 @@
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=106177",
      "t": "2026-12-24T17:30:00+09:00",
      "by": "dailypop.kr"
+    }
+   ]
+  },
+  {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "\"쉬는 날 몰아 자면 괜찮을까?\"… 불규칙한 근무, 고혈압·당뇨 위험 키...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71877",
+     "t": "2026-12-26T21:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "JW중외제약, 격주 투여 당뇨 신약 3상··· 혈당 조절·편의성 검증 나선...",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751627",
+     "t": "2026-12-24T19:27:00+09:00",
+     "by": "polinews.co.kr"
+    },
+    {
+     "title": "당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할...",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145977",
+     "t": "2026-12-24T10:42:00+09:00",
+     "by": "medisobizanews.com"
     }
    ]
   },
@@ -604,26 +660,6 @@
    ]
   },
   {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145977",
-     "t": "2026-12-24T10:42:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "가정혈압 측정은 고혈압 관리의 시작",
-     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=601660",
-     "t": "2026-12-23T22:54:00+09:00",
-     "by": "gnmaeil.com"
-    }
-   ]
-  },
-  {
    "name": "골다공증",
    "kind": "질환·증상",
    "count": 2,
@@ -637,26 +673,6 @@
      "link": "https://www.etoday.co.kr/news/view/2665052",
      "t": "2026-12-26T07:00:00+09:00",
      "by": "etoday.co.kr"
-    },
-    {
-     "title": "당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145977",
-     "t": "2026-12-24T10:42:00+09:00",
-     "by": "medisobizanews.com"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "JW중외제약, 격주 투여 당뇨 신약 3상··· 혈당 조절·편의성 검증 나선...",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751627",
-     "t": "2026-12-24T19:27:00+09:00",
-     "by": "polinews.co.kr"
     },
     {
      "title": "당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할...",

@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-26 20:10 (한국 시간)
+갱신: 2026-12-26 21:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 25건)
+- **독감** (질환·증상, 기사 24건)
 - **혈당** (질환·증상, 기사 21건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
 - **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **염증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 효능
@@ -15,9 +15,11 @@
 - **걷기** (운동·생활, 기사 4건) · 많이 다룬 방향: 효능
 - **치매** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
 - **콜레스테롤** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **노로바이러스** (질환·증상, 기사 3건)
+- **고혈압** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- "쉬는 날 몰아 자면 괜찮을까?"… 불규칙한 근무, 고혈압·당뇨 위험 키... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71877
+- 고열량 음식 즐기던 152㎏ 남성, 10개월만 50㎏ 감량 비법은 (donga.com) https://www.donga.com/news/Health/article/all/20261226/135269148/2
 - 체중 감량해 좋아했는데 근육 손실…건강하게 살 빼려면 (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238410
 - 지구 온난화의 또 다른 폐해… 감염 위험 높인다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401981.html
 - [100세 처방전] "물집은 사라졌는데 통증은 3년째"…대상포진, 조기 치료... (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690122.html
@@ -46,5 +48,3 @@
 - "과잉 면역 잡아라"…K바이오, 자가면역질환 신약 개발 속도 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1438067
 - 한파에 '어질어질'…"체위 바꿀 때 조심해야"[한 장으로 보는 건강 ] (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/26/2026122614275261146
 - 일어나다 '핑', 방치했다간 실신·골절…한파 속 혈압 관리법[한 장으로... (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/26/2026122614275261146
-- 독감 만 조심할 때가 아니다… 7주 연속 환자 늘어난 '이 감염병', 뜻밖의... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186543
-- 휴온스엔, "김치 유래 유산균 담은 'K-면역 유산균' 선봬" (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156104

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-26 20:10 (한국 시간)
+갱신: 2026-12-26 21:08 (한국 시간)
 ## 지금 뜨는 요리
 - **경청** (흑백요리사)
 - **갈비찜** (편스토랑)
@@ -20,7 +20,6 @@
 - "감자튀김 하나에 15시간?"…1840만뷰 터진 이 레시피 (ajunews.com) https://www.ajunews.com/view/20261223165754333
 - 김신영, 할머니 레시피 로 봄동전&수정과 준비...빗소리에 맛도 두 배 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792618
 - '나 혼자 산다-덩어리즈’ 양념게장·수육 먹방…김신영 생일 파티 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/307179
-- ' 나 혼자 산다 ' 크리스마스 특집...면역력 보충 비법부터 먹성 가득 연말... (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=773727
 - 김가연, 김장 레시피 공개 했다 피로→♥임요환 조롱에 "내가 고소했냐" (osen.co.kr) http://www.osen.co.kr/article/G1112928001
 - ‘편스토랑’ 차승원, 3년 끊은 라면 먹었다…김설현이 끓이니 결국 그... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186426
 - 김설현, 3년간 라면 끊은 차승원 무너뜨렸다…그릇 싹 비우게 한 레시피 ... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-25/202612250100144680010862

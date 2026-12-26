@@ -1,55 +1,55 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-26 22:10 (한국 시간)
+갱신: 2026-12-26 23:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
+- 장나라, 父이혼소송 하려는 김혜윤에 "상간남 권해효가 내 친부" ('굿... (기사 11건) https://news.nate.com/view/20261225n13835
 - '내일 재혼' 서인영, 퉁퉁 부은 눈에 쌍꺼풀 수술 결심 "안 그래도 다... (기사 4건) https://news.nate.com/view/20261225n13468
 - "기괴하다" 김원효, 영정사진 앞 셀카 올렸다가…추모 방식 두고 갑론을박 (기사 6건) https://news.nate.com/view/20261225n11315
 - 子 열애 모르던 母…'미우새' 하차 수순, 허경환 母子 청문회 D-2 [Oh!쎈... (기사 4건) https://news.nate.com/view/20261225n12337
 - '임신설' 한예슬, 2년만 생존신고…♥류성재 커플타투 껌딱지 "너무 행복해... (기사 5건) https://news.nate.com/view/20261225n12149
-- [포토S] '신세계 회장 딸' 애니, '과감한 오프숄더 드레스' (기사 2건) https://news.nate.com/view/20261225n07654
+- [포토S] '신세계 회장 딸' 애니, '과감한 오프숄더 드레스' (기사 3건) https://news.nate.com/view/20261225n07654
 - 베복 이희진 맞아? 투턱 잡힌 후덕 근황…간미연 "50㎏ 넘지 마" 잡도리 (... (기사 2건) https://news.nate.com/view/20261225n04792
 - '100억 재산설' 곽튜브, 전현무 앞 '600만원 한우 회식비' 내기서 패배 ... (기사 5건) https://news.nate.com/view/20261225n13745
 - [단독] KCM♥방예원, 15년만에 넷째 아이 가졌다…"알고보니 결혼식 때 ... (기사 3건) https://news.nate.com/view/20261225n02568
 - '가요대전' 시작부터 음향 사고…블랙핑크 지수, MC 등장 후 "라우럴" (기사 2건) https://news.nate.com/view/20261225n10761
 - 이영지 운전면허 무려 10수 굴욕, 결국 1종 포기→2종 바꿔 "한 방에 합격"... (기사 3건) https://news.nate.com/view/20261225n13744
-- "그만 무시해, 기분 안 좋다" 기안84, 코드쿤스트에 경고 (기사 1건) https://news.nate.com/view/20261226n00267
 - '김태희 동생' 이완, 얼마 만이야…'임신' ♥이보미와 달달한 투샷 근... (기사 2건) https://news.nate.com/view/20261226n01074
 - 서인영 오늘 교회에서 결혼 한다…6살 연상 사업가 (기사 6건) https://news.nate.com/view/20261226n00017
 - "헤어지면 죽을 것" 이관희, ♥유시은과 결혼각…3160만원 커플템 이유 있... (기사 1건) https://news.nate.com/view/20261226n01310
+- [단독]'개콘' 이문재, 10세 연하 일본인과 오늘(26일) 결혼…청첩장 입수 (기사 3건) https://news.nate.com/view/20261226n01449
 - [전문] 김민재, 故 이선균 사망 전날 밤 통화했다…3주기 앞두고 공개... (기사 1건) https://news.nate.com/view/20261226n02343
 - 두 번 이혼 이지현, 5살 남아 여탕 금지 '칼 같은 법안' 고충있다 "얼마나 ... (기사 1건) https://news.nate.com/view/20261226n03257
 - 덱스, 6개월 만에 유튜브 복귀 "은퇴할 생각 전혀 없다" (기사 1건) https://news.nate.com/view/20261226n03552
-- '김준호♥'김지민, 출산 40일 전 고충…"숨이 많이 차" (기사 4건) https://news.nate.com/view/20261226n04039
 - 문희준 딸 잼잼이, 아빠 닮은 춤 실력에 끼 폭발…아이돌 비주얼까지 (기사 1건) https://news.nate.com/view/20261226n00022
-- 박경혜, '14평 구옥 하자' 집주인 비판받자 결국 사과…"오해받게 해 죄송... (기사 1건) https://news.nate.com/view/20261226n04357
+- 함소원, 진화와 다시 살림 합치나…침대 위 부녀 포착 "아빠 사랑 듬뿍" [... (기사 2건) https://news.nate.com/view/20261226n04788
 
 ## 최근 연예 기사
-- [사진]리센느,'연예대상 축하무대도 기대해주세요' (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE95ZVhrRHcyQUNKNjBKQ0VNbU9UM2g2RFZ5S0dYcWotOENkLWd2eVkxNl9PcjNwVFpmY3RhVG5JUlY2TkRmTFZ0YVZNU0VVaFF5THg3Yg?oc=5
-- ‘뮤직뱅크’ 김재원·‘1박 2일’ 이기택, 신인상 공동 수상 [2026 KBS 연예대상] (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aZFd3dVVLcjBvQ2RxOE5Na1pwRzNPOXg2U2pVaTQ5cFkyRjYwNFdwTGZvZFlsTGFfRUlDRzQtQVhsN1dNVE9EenIxYlFlaHExYkRBMDBGR0p0TnU3ZUVmaEE0MTMtdw?oc=5
-- 'KBS 연예대상' 신인상만 '4명'..김재원·이기택·야노시호·이세돌, 수상 쾌거 [종합] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1OeTdFYnJTMEhZbUxNUjZsV3p3VXNDdWhZWlFrUU90R2otM29VcmJMRjVabWRJQ1l1RDJwTDBlVkVEUGh2Zk54QWlVZHdtQW9LQmtjakhqRHJKdUI5YURCZHFTb1pWQ0hYaHlSMTFSTC1iVnc?oc=5
-- 유재석-윤종신-장항준 '예능의 거장' [TF사진관] (더팩트) https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HWTdmbUkzRmQ2OGdUX1BXeWRVVmtuTW5BQkJGckt6RndycjN4TEtOdUJVaUlQREJZMDNELXMtZE43eHg5R3hubGp6bkxJWjg4XzV5bWQ1Q09qNTdPY3fSAVhBVV95cUxNc29MeFpmZEZfQ2xhQ0xRd20xVjdIQkFJbnpkUTZOcGhTa2M0Y2pzYWFudE1qbDJJaGFndGstaWhGQi1vX09ScE1MQWlqeGM5X1p0UFh1R1VQ?oc=5
-- [KBS연예대상] 신인상 김재원 "내년에도 찢겠다"⋯이세돌·이기택·야노시호 공동수상 (조이뉴스24) https://news.google.com/rss/articles/CBMiSEFVX3lxTE9QRmFLdnFZWnB2MU5ta2NvMllueVBlOUpYSmlQUm9GZzZvLVZ4b2ZMR0ZzVmJBejFfNXhWNUdSdWZzTGpFM3hiTw?oc=5
-- '요즘 대세' 리센느 '연예대상도 접수' [TF사진관] (더팩트) https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NMkVwWDVVQzFPN2Z2QUVnMDhTUnktdk9iVXJCYlc1ZjVBSUt1YzlaMl9NLWppVzMzZ3lCYUVBdmJaVU9sb3dZOFFXTmpCMFo5RWllWGU1WTRjR25hdHfSAVhBVV95cUxQQTh0ZF9ROWZDdGROX2Nrc25qMVl1R0Z6cGN5TW5NQm1RalE2eDFLSXo1bUNRdGNMTVlCZWwwdE9kWVQ4ZTFwcW9BeHY5SUVFVmdOV2tIRUY2?oc=5
-- [S포토] 유재석, '그럼요 당연하죠' (KBS 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE9NUVJWODkyLWNqeS1FWklTbzREb0NlMmROaGx4Q0RYRUNwUWRkMDFQRzVwbnRUMFQyVHYxY1V1OG1rSzR2ZUFoSUU3VlJta0prRk5ic0w2N0xqc0hHX0ptc05fZlVWVElxQVEtWkpIbjdBQ2l1?oc=5
-- 야노 시호·이세돌·김재원·이기택, 신인상 수상 기쁨 [KBS 연예대상] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RUnZ1aWE5T0c3ekwyM2gtYWxLY2U5NkNjYVl5b1FwZkhrbGlqUjd4SUNMU053QjZhbG5uSTlRV2lyaDJQSzZpaHh1ejM5bk5DbU5TVA?oc=5
-- [S포토] 장항준-윤종신-유재석, '해피~ 투게더' (KBS 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE82ZldKcFZ3cDdBbHNLc3U5aXE5Vjg2SE5Dc0xsZDZsZWF1SWxYMVNuTjdkSndOcFlFUnEtWTJsdVpOLS1RRTFpdGtHV2JPMFlreFlKMTJzUGVwSmx4T1dqQXduM3RseEIyZGduMUlleGV5QTgy?oc=5
-- ‘KBS 공채 7기’ 유재석 “연예대상이 나보다 5년 선배” [2026 KBS 연예대상] (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pMFQ2anhpT2xWN1p0Mk1ZbXRrSTQ2aV9xQjVtb3ZBajA2MTZ2elhOdEJReHprT2hqQWJsanZadHlMc1dqRzlLTHFvUU1RdjhRbXJDVDNnT3A2ZlhXY1ZjQW9MNnB3QQ?oc=5
-- [S포토] 유재석, '고향으로 돌아온 메뚜기' (KBS 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE9ObnNGVXQ5UWlac2pOUlVFbHRfMTRwM1ZqdnFlVDhBNE5FR1BaTDI1NkprZElnbHpJYzVjd1U1SEZkbnppZERtcnhIckNMQ2tVMGloZFVEYVBwc2FWSS04RlIxVTNJSzFOQWhfQ3NkRWh4clcz?oc=5
-- '대상 후보 불발' 유재석, 신인상 시상…"처음 마음 잊지 않길"('KBS연예대상') (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE5jOGFJUXBwRUVvcGVpN3lpbjd5elgxbENiUU5vUDRrcXExekJMMlhwWlhrcmt5RXZpZzVhajZJMExvT3o2XzZyWXZENUd0a0VLcjhUaFVONmNNVVFpLWxxQ1dtUXJGYmZISUszQUtJbzk?oc=5
-- 추성훈 아내 야노 시호, 이세돌과 나란히 '신인상' [2026 KBS 연예대상] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE8zZUVjc0ZhdzhtdWx0UzQ0bldfRGRXUVQ3MDVHNUFwV1BxU21MY3ZjNXlET1JNMGMxcks5aV9MMjk1T21kbWtLNjdMOGVWV1dUT1VuLXNobWdDX3ZNcHJLZ1FkT1RxTXNHcmViOFhTMDUxSzQ?oc=5
-- [포토] 김종국, 예능 대세 (조선일보) https://news.google.com/rss/articles/CBMilwFBVV95cUxQM1p5Nm90WHAzS1A0X3luM0lleUFQNFlSUGlRVFlrOEo3U0F0U19wQmZUWHlDd3RTUTVNVXJZamRuVmFkOGRwdzRVMlk2N1UxWVR3UEFvUzFvd0d3clZjM3pGeGw3d1VBNVdVZlJ2N3BVaHJZRUh0WlpxTGVqcDlWRnlrWEx2MDRYMEtWNFN2aVpXUl82WGY0?oc=5
-- ‘너의 그라운드’ 한효주, 첫사랑 공명 폭행 사건 맡는다…13년 만의 재회 뒤 무슨 일이 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvYkJaZTNYN1VUUHcya3ZkMEF1ZXNaSnQ2R0l5TC1NTWVOZTJRX2QzRGxYYkpzeW1sUkNpRnc0SVpXSjBscFZvZnptSnV6dk5PM0tmS1VB?oc=5
-- [포토] 성시경, 더시즌즈 대상후보 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE9hSEotdTFhUmxQaFRqeWU3RlJaLUJ4bTJDNnhQT0RQc3FzSFhLSERqSXI5WDB4MV9uX2lVMGZSck1pZGVBR3RKNFRMcXE2RWlpQXBjUU1GbTZLSk9qZlRON1pDUHQ0dFhvMlU3NkhUWTQ1NXk3?oc=5
-- [포토] 나연, KBS연예대상 MC (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nNXRhQTExWWo0N1dncmk5OEttRHIzbU00b056UXNGVVo0RFJybnUtMnZyMk1qTk9vZ1FIejIySmNkeDNJa3JOWGFfVEFMWE91b1FmTDhUaFFqTk4zZDl0Qg?oc=5
-- [KBS연예대상] 48년차 임하룡 "웃기자고 시작한 일, 연예대상 2회 수상" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE12SVVCNHBVTFVJVUx4VFJadUtwX3BQN3pHTU92N1pORVZyRURtbjJtY2xLS0R0NXFDMC0zdUswVnR3elIzc2dHcDhsb2FsSTg?oc=5
-- '40주년 맞은 KBS 연예대상' (스타뉴스) https://news.google.com/rss/articles/CBMibEFVX3lxTFB5dlFLR0p2MjhBMWp2dGR5TmRCampSUkdDQ0N5THZIVmI1c0djczg5Tzl3Y1U1OC1TYXdLTU9veFRpUlhjSVdXLTdyUEc0SVJ5SzZib0w5UmJtM0FCSkMwMFAwRklfeVNmNUNiLQ?oc=5
-- [HD포토] 트와이스 나연, ‘셀카 찍는 나봉쓰’ (2026 KBS 연예대상) (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE52ZUlwYkJtQlJydXhWMEw2VnUycXFQUWtoYV8zYTYwNjZqZzdqdkNHdW12Y0tOeDBfNnFmMEpqLUh2Z2VrOVpFc2dvaWFlZWlJVURXMUJwZU5pT3BzM0R5Wm5rRGEyamdBNVZCTE5zaENHdw?oc=5
-- ‘KBS 대상 2회’ 임하룡 “사람들 웃기자고 한 일이 벌써 48년” [2026 KBS 연예대상] (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtQjZRWFpIRGFvRm1HY3FNQU53bGttc0FUajB3bkI0Z1BmVTRQazk5OXNWQWFXYWdqNEMtZTJLUjdSTVNNOHVlVHMwa21YUnhDYUF2OURjRVdvYW9LcEViekNHZktIQQ?oc=5
-- [포토] ‘1박 2일’ 40주년 연예대상에도 함께 (mhnse.com) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BWGhld1FJOFFUakx0V1REcXFveWxmQ3M0YWwzRHZPZmY3R283ZC01YTBkRGxjZ0VEMDhXMVJQMUMwX0dsRE40VDIxTzRZbjJQc1dQYWVyN0J5N2l0RGdHZXdlMA?oc=5
-- [포토] 리센느 제나, 까엉까엉 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFA4NlRTQlgxQlRRdk1YeWphcnVGUE8xWGJXNWtibjdSWnJfdWY4ZjdvYVpzQkhvc0R4YTJYWjhGanNrY3NVbGRDaFRhOC1NTWZzMGFOS25abElzNVBMWWd3cXNULW4zZndpdHBtWUlkSE9KVTRI?oc=5
-- [S포토] 인순이, '축하무대 하러 왔어요' (KBS 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTFBiX1VtQ2Z4RWZYdDhxbDVrdEJISzk1SldOQTE1aWZ0UGZldnJyM0MyTGowSldzVnRTZU5lVWVZZUoweW95a214MXVvUkhPbkdOQVFfTGY5azA5eGU5Mk82SGNqTTM4dWdJbEpMV2o3aWt3OXIt?oc=5
-- [S포토] 정호영, '잘생겼다~' (KBS 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE80aGt1Mm50MTRrUGRpUXR3WVVmR3JoSTNaYnF3TjhfQVFmSmVwTWY5Q3JJMzFIS3MteU9NbnpDZzFLNV9nV0JmbVpra0RnVUthcXE3NnZtNjE2VXlSZjZycGFZUzBSVks4enJXTm9WcERkOGdH?oc=5
-- [포토] 리센느 리브, 아름다운 미모 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5iVEJVMzZkd2tnNkRYVWQ1MzNQNUpRNi1TNHp0NGItcWxrbjRTNzVrNXllT081a2IyV2xHRjVtUlNDQzBFRGFxTVg1b0pzUHZQOGxFWmliTmlZa0plcjdWM1RCU1ZLQkVYUHpFa2M3Y2NreGdz?oc=5
-- 문무·살림남 결방…KBS 연예대상 방송, 후보 박서진→성리 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WOGRVMUx1NkZfdWl3c3VxLUk1aVBraHQ4N0tINER5Zm5fZTY5R29NdXpvbFIzSDRFUl9tWWJMZUNaSmtEcFVOMDM2TDYwRGl5R0lKVktDaXdLekVTcDdfOU8xd1I?oc=5
-- [S포토] 정지선, '대만까지 진출한 써니' (KBS 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE1GMDBsb1JjSGlMZkthMGhVWU9ILUIyZVN2VnYydXVTZXg2a3JOaktGWER3dWdTQ2trLU9wTU83bC1qSThqVGlNZ0dLSWVFbzdmSWNYYUVyTUFCbkZzUG1xMms5TWFvZGNmNl92UzRiTWRWV1Zw?oc=5
-- [TD포토] 리센느 \'KBS 연예대상 참석\' (티브이데일리) https://news.google.com/rss/articles/CBMia0FVX3lxTE10OE9YNERfckxVZjlDUUdaMk9wb2lpSG5WNXhxMTBBSXdWRWpnVWx1VE1Ja1hVNmswVU5KeUt3Y0dUZThTSDRZWjhvbGwxeGdVOTZUVl9mU2tkM2RvclFZT0dRTldrLVowUUFB?oc=5
-- [포토] 리센느 미나미, 연예대상 야호 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE1KdVNiNVNMRmFUOFNUTnI2aEp2NjdTcDhoWkZSSmFuY2N6UjhnNXZzeVgxWk5GT3lCeTRmODBFLURzbFBaczVETWRiMjktM3c2R1NOQ0Q5STdncVhKWmdWaHhTU0NIODdrbXVZd0xHX2VQSU5y?oc=5
+- 굿파트너2 : 김혜윤, ‘권해효 외도’가 성립되지 않는다는 박해진의 주장에 분노 (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTE1JT1JHRldtQ091SEpDcVk0VlFoZ2tXWXZ4N3NPRXlOaE1YZTFDNlpnUmhnTy1JM05QUkw4Sk5qb2ZCTzRxeU91R2I0WGMyYTlWRXhmUkROcGlTWU95WGpQWldSVGRYOWdXV0RGTFhEUENHRE5kX01n?oc=5
+- [포토] '1박 2일' 국내 최장수 여행 예능 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE1MdjdSSjZkZTJtSGtETVMyYnB0Y3dweHN5TnJDejlaYy1GNmdNNUZLUzJCS1FoekNJN1dtQTFFdktDd1NZUXZON2lEd2d1QWM?oc=5
+- 크레용팝 출신 웨이, 뉴욕 한복판서 백인 남자 친구와 키스...달달 근황 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sY04tWk1ZQnd5cVVRc2FVWDJvMVpQd0VCQ1J5bkUzR2hpZVBQYzhaZ1J5c0ZyNnpWTjc0bVJpa1dJeVdGdUNSSC1NZkhxWEk?oc=5
+- 'KBS 연예대상' 장항준 "성공의 증표, 유재석 소고기 선물 받아" 유쾌한 소감 (한국일보) https://news.google.com/rss/articles/CBMibkFVX3lxTE9xNklocUFtLXZvdHhYY1pweEo4a0gtTjdmaGlWUHlxdjhVeENMZ2JVUENjN2duV3NEYUtaTmZ1TDItcmZWV1dzZTh1U0xxcHZDUEt6aEx1anRDME1laXdrUl92eDBMMnhBOEcyamJ30gFzQVVfeXFMTlZaNmE1NktsSXFpUDB3azNVMHQ5aXp0ZzA2ZUcyVmxtT25CSHJsb1daUGtULWFZcE1LY0ZEczRkRHpEbEpYcWIwUEFQaDlfdHZnd04zVlJtU1lGN1hBMUkyd25rTUsxMXZiSHpXQzIyZWtjTQ?oc=5
+- 가비, 결혼·임신 발표 이틀 만에 겹경사…올해의 DJ상 수상[2026 KBS 연예대상] (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTE85YmM3ZVJHWWVzRnVLdFpDSDlfM0ZCUnpNOF9oY1BfWGtYdEpaSkJOVjNETVY0YWwtTllDYWNxa0xDdEZOb3FkNFppTWJEZ09tOTdFbFFSWWp1dkFiQjhaVU5aSC1vQQ?oc=5
+- '혼전임신 발표' 가비, '예비신랑' ♥장태인 언급 無…올해의 DJ상 수상('KBS연예대상') (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE0xeGdPaTJmTUFlV1JCbDBzMTEtVlFXM05Hd295ZkMxTndORXJrSE0wMXZ3ZDJ4Z1dCSFRBLVhubmdHcVhQaEFZaVBuOS1UVnRTR1M1YWhpcU00WGJqMUtjQU1MMFBlZUJvczhnREFKWVQ?oc=5
+- '결혼·임신 발표' 가비, 또 경사…'DJ상'도 품에 [KBS 연예대상] (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHVWpWNlE1ZzRaRXJiMXN4UnRYa2ZaM0xCOWlyN3EyckMyYktCdUNaQlJ6czBWajR0ZWpFZ1NkZEhlWGR6RHl2cEtXOExCUVZqV0k1UUJFUzFzbGZ4Xy0xcA?oc=5
+- 가비, '결혼·임신 발표' 이틀만 겹경사…올해의 DJ상 수상에 '예비신랑 언급 無' [KBS연예대상] (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxQT1pnM1R1OV9xNnZJMlAyNVl0MXBZcEZXUjVjNENkQkE4TDdrSGdrNFNCSlRETW9uMllaY25JSk9MQTlPcEtMSWhkNTVhT3pLT3YxMncxaUhPdVFoU1hVdnp4ZmpIOXl6VzdLUmFHZnRnWWJuT3prbG5sbUp3UVY0c3Bwckc?oc=5
+- 가비, '아들 임신'+결혼에 또 경사 터졌다..'올해의 DJ상' 쾌거 [2026 KBS 연예대상] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1ubURxdHVzTmhwWEJobWNiZERzVDBUb19tMnE4UDd4M1B1dkl2NE9qakRWamRMSnktWkdXNWpWbXlYMlB2cEZmUEJkX2dqZExMT3B5WDRZWGR2ZVk3SGxMbnpacS0yNWE3VVVGTlliRDRJbU0?oc=5
+- 야노 시호·이세돌, KBS 연예대상 리얼리티 신인상…김재원·이기택도 수상 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE5NeFNWckNqbHBEZElCcjB4V184Vm1ESDg5OVdoWXZiRkx3YUFpZHZDaUNJcDVJVnVpWVFNZTIya3RUUVNWWmFFWDlnZ1puYk53djZZTFdSUnhFM0RFdjVHOVdQTXJTU3VJZjlpNQ?oc=5
+- [포토] 연예대상 참석한 전현무, 2026년 아듀~ (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE50bnRiSGh3Q1F2THAyNlJNekdMYkR5bXpJRlRTTWxvcVl4eDA1WE9sc291eU9VaU1QU0dfSkozem1Xd3BScU1pd29HSUs2Y0U?oc=5
+- [KBS연예대상] '올해의 예능인상' 박서진 "야망있는 남자, 언제든 달려갈 것" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kTXRrYmFiakxkQjV6N253Nm1WN0g0Q1lsOW1sbmphemRLdEZZSnB4bEFlX2RvODl2VjJXLXQtb3JxeWlmMC03WmZSOTR3OFk?oc=5
+- [포토] 트와이스 나연 ‘연예대상 MC 도전’ (mhnse.com) https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeHIzYmFZdGFNaEtsaXdtdUpKNVVoaUw5OEtXWjdQeEFUcHFSLTd5M21JUUZRWHFWMEZCdDR4RV9ScTRhbVVrUWhDbXJRaVEwVHdZOFlZWkhMMHF6MTdHOGJRcnN1dEwzeVFVc3R5Ym5xYkFRMXNCRXpGNEVvRDJJQ09yMks3aTFwcV9lU2Z3R1NxaVZORGdhN1o3a1R6SlZESVBMRWt2cXE5ZG5mVU1sY09tMXRTMFpVODNF?oc=5
+- [포토] 성시경-나연-신동엽, '저희가 오늘의 MC입니다' (KBS 연예대상) (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VRzlpRzE4NVp2c2tvVk82dF8wRlUxLVBjdU9lUmd6aVFZbXEzcjhQMWhDUUl4bV9ob0xlRXRGa2U5Z0F4T0RUYURKd214U3RuMzJSWlZaS2RJdw?oc=5
+- 대학 강사이자 청년연맹 부비서였던 한 남자가 TV 드라마 속에서 변신하는 이야기. (Vietnam.vn) https://news.google.com/rss/articles/CBMipwFBVV95cUxNV3pkY1ZIOTA2Mmd6N0J5dDN0bmZqTXhKWWQ2VnJ6ZjJJOTZHX2FwZzFHOC1ocHU2ZFlhRUpBTjREQnNLSzl2bzBGelo2ZVVqdmgxX2h6QUswOVVZLVU1VS1YeUdxMU93ZnladWE1dkxqNWlOdmRQdHVrUHRGYWNjMVlZel9BdXF4eVZza3hNX3BQejh5dUNNdWxGUU1yVFZSNTQ4UkR4SQ?oc=5
+- 김종민·김숙, ‘2026 KBS 연예대상’ 올해의 예능인상 수상…김종민은 아내·태아에 애정 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE52WWN5Vy1GTFpvSlNmNl9YOFI0dHB0aE0xQTR0TnoyVHFZeHFmajNQbTNJQmxHWGRIRGF1UXJYSG5tUnMyMGdRVlVMTVQyRHVGa0tzdFdIc3A1b3NmVVdNeEpnUlJOZU52MThTWg?oc=5
+- 2026 KBS 연예대상, '40년간 내일을 밝혀온' 레드카펫 현장 [영상] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5XS0FfOGpXR2h0cVZIQlVHbVp3dFllV1gwblhucXBKSmtpVU5Bdm1aMFo1R3NLRnVDeTZVRTg5Yzd2NE1JV1htT0FFNDVqWXppN2NqUUFZS1hmenpfVkVYS0FCZUp1MEJiTGh0MFNuYUZGeHM?oc=5
+- 박서진 "내가 왜 대상 후보?"..'살림남'의 화끈한 '올해 예능인상' 소감 [2026 KBS 연예대상] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5PZnNlTF9uZlM3QjBkRDZhWjNfckV5TUMxYWtfWmU2STF2eXVEZ1RublhCMk5mdVhIRWhmanJfcjlEcjVGdy03VGNNeXlCUy0xTFFyR3hKOU1ZbTFJMUN6WWxVUVl1dll2RjhzQ1dGRW41c2M?oc=5
+- [사진]개콘팀,'연예대상 벌써 40주년' (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE80c1FQbFNNc2RiclpCd2NsODhJRUNuMmlxQU9ncWMwZS1jczE3ZHVsT3R4a0c5Qlo5WjQ5TDNDZE1Ja1ItQnNNcEJYcEYtNXRBYXJlSA?oc=5
+- '2026 KBS 예능을 찬란하게 빛낸 무적의 예능왕' 이찬원, 40주년 KBS 연예대상 본방사수 독려 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1qdEJVVk90R3AtSDNYRlJ2MWZrUXVsRlZjdUt5QW5kTTd2eWJmcWhMME01S2R6NUoyTEtCOVVHTlJDeFZuMXh3VVBHc1RYVFhNeVg1Z3RIRC16Z3RsTXpmZV9lMkp6TzlpMlVpOWpCZktDZw?oc=5
+- 리센느 미나미, 'KBS연예대상'서 "KBS 야호" 외쳤다…원이와 시상자 참석 (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZNzZoNG83bmFhX1REeXV0dHM3akJpNHpQS2tybjlHVmhhX1BDY1dtbWJLNHprTTQxZ29Xby1BWDZEa1c0d1Bxd1FralhtX19FaWZUR21yajFiYjZ2ZDhQc0RoQTBYWGhOT3BVb3g2T0M?oc=5
+- 신동엽, KBS 연예대상 4번째 대상 도전 “미리 받을 분께 축하” [2026 KBS 연예대상] (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CUmdKQmRvSUhmNHpmQnhObFZzYVRlX3JNaXk2d3JGU2k4TTd3cDBjSlViVlFlN1plRThjUWJRTkI2XzlhX2VUMFE3T3Q2T3JTeTlvSWRGd1BfZnBBa0lsaVcxVUhWZw?oc=5
+- [KBS연예대상] '신인상 시상' 유재석, 윤종신·장항준과 '베스트 팀워크상' 수상 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PdEJvWU1VZmJBa2hkS2VsODNfXzl2elhJNTlkQ1ZkbUJjNHV0TDRrbGwxUnZhZTloU3lVQjNRM2hCNy1xVjZuWHRvYVhiZ1k?oc=5
+- “내가 막아줄 테니까” 장나라, 김혜윤과 함께하고 싶은 진심 전달↗ (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTFB5SWNxMW8xTms5LXdQZ2k1MXVCdnpPazRFYUk1WU1zLXVkUE5pNGxqWHhKcmJKNWlfNUFOdlVGaXVGRVFwOGJZVkVaZVB1ZHgycnJXNVQ5dmpXQU5NVGZoU0JxcmEtMmYtNUxPdGFhcElRRWxTOF9R?oc=5
+- '해피투게더' 유재석·장항준·윤종신, 'KBS 연예대상' 베스트 팀워크상 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vcFNzejRZSDRnaTJoX0lhZm1wSkRIV1RyQWlFUElRQUtMWmdacGVWR25SeElGQ19xZWp4MmhFSmU3VFpjYkxwYW5ENzhlcEtQVUFSZGFn?oc=5
+- '천만 감독' 장항준 "연예계 성공 증표, '유재석 소고기' 받고.." 폭소 만발 수상 소감 [2026 KBS 연예대상] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE11b1FxX0xWdHJRVzJaaGdSV2NjMVdRb0lHeXMzd3dfZ2FEeUo4R0FMTFlJT2czMjduTlBScFlyMUgxZ09wTGpNMkExcDVqbm9FNnlsUUhvYTZVSkxPUXgtbTZydlBNeGZ1V2tTbEhDY2piNXc?oc=5
+- '대상 후보 불발' 유재석, 수상에도 소감無...장항준·윤종신에 양보 [KBS연예대상] (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxOTm1VT3VadDU4Ri1kWFFpTHVQUHJOTDI5bXN4NzNfaWFJRjdfby1oOEgtdlBvYTI1MGlxZEFBVS05dFp0YUFQVEszRzZTUnJlQVRUNXVKS2dXSnAwclBPa0xxZGV5SXhWaW51NFJ6em5mOHhoNW11bTMwczVGYXlNRE5IM3g?oc=5
+- 장항준 “연예계 성공 징표 ‘유재석 소고기 선물’ 받았다” [2026 KBS 연예대상] (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QZFRRVFFNR2hvc3F6VEhXbUNLdWF4TzVBV2JMdk52ZkZ0alpDY0ZDOTNZcU10U3FtQlRnZWR1WGxNMTZSSmduR0M1eTdvcnFJS3FxMUZlVi1xeFVJam5MODRlVm5Jdw?oc=5
+- 장항준·윤종신·유재석, '2026 KBS 연예대상' 베스트 팀워크상 수상 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE1sOWNLZ1ZWSV9rYWR3djN4bnduQ1JSQUFxU014Wm9Xc0oxWVBlYXFqemIzekt0cC16ODhBc3pXX0tEYnlHYXl0elJGeS12Ymk0TFIxX3VJUFFKQl9zQm45OWlJcWd4TXpTNlE0Nm9B?oc=5
+- [S포토] 트와이스 나연, '연예대상 MC가 되었어요' (KBS 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE1XeDJEcV9FS0RxUTltOU1aOTh2U2ZPR3VSOVhkX1dPMkY4dW5CLXFDN1VrbEVNTEVTaHZQNVkwckVYcXpGb2Z5VEx0aFhoZEJtc1QtaXhfMHFsVjlqd3NCNGRCN3ZKZGw4enpHQnZZTDZkS04t?oc=5

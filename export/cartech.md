@@ -1,11 +1,11 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-26 22:10 (한국 시간)
+갱신: 2026-12-26 23:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **전기차** (언론사 35곳)
    - 유럽 전기차 판매 첫 300만 대 돌파…내연기관차 시장 위축 https://www.g-enews.com/view.php?ud=202612261038326782112616b072_1
    - 혼다, 닛산 지분 인수 검토… 전기차 배터리 협력 조건 https://www.sentv.co.kr/article/view/sentv202612260011
    - 주인 자는 사이 몰래 충전하고 돌아온다…BMW의 기발한 전기차 특허 https://www.thedrive.co.kr/news/newsview.php?ncode=1065621161646165
-2. **현대차** (언론사 26곳)
+2. **현대차** (언론사 25곳)
    - 현대차·쏘카 등 5개 기업과 자율주행 상용화 추진 https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026122620253033091?feed=na
    - 제주 자율주행 상용화 박차.. 道, 현대차·쏘카 등 5개 기업과 MOU https://www.jibs.co.kr/news/articles/articlesDetail/69171?feed=na
    - 자율주행 시범지구 지정권 얻은 제주… 현대차·쏘카와 운행 확대 추진 https://www.fnnews.com/news/202612260852039362
@@ -17,14 +17,14 @@
    - 운전대·페달 없는 테슬라 '사이버캡'…스스로 주인 찾아갔다 https://www.jnilbo.com/news/articleView.html?idxno=90000098647
    - 운전기사 없이 ‘셀프 배송’…테슬라 사이버캡 첫 고객 인도 https://www.etnews.com/20261226000062
    - 테슬라, '사이버캡' 첫 개인에 인도 시작 https://www.etnews.com/20261226000062
-5. **로봇** (언론사 19곳)
+5. **자율주행** (언론사 16곳)
+   - 수원대, 자율주행 자동차 경진대회 https://www.naeil.com/news/read/613720?ref=naver
+   - 현대차·쏘카 등 5개 기업과 자율주행 상용화 추진 https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026122620253033091?feed=na
+   - 제주 자율주행 상용화 박차.. 道, 현대차·쏘카 등 5개 기업과 MOU https://www.jibs.co.kr/news/articles/articlesDetail/69171?feed=na
+6. **로봇** (언론사 19곳)
    - [PRESS] AI와 1년 간의 동거 - 로봇이 아닙니다 [도서] https://www.artinsight.co.kr/news/view.php?no=83930
    - 과자와 로봇 장난감 사들고 돌아왔지만…성탄절 화재 로 세 남매 잃은 부... https://weekly.chosun.com/news/articleView.html?idxno=61116
    - “과자·로봇 장난감 샀는데”…장흥 세 남매 화재 비극 https://www.kmib.co.kr/article/20261226500047
-6. **자율주행** (언론사 15곳)
-   - 현대차·쏘카 등 5개 기업과 자율주행 상용화 추진 https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026122620253033091?feed=na
-   - 제주 자율주행 상용화 박차.. 道, 현대차·쏘카 등 5개 기업과 MOU https://www.jibs.co.kr/news/articles/articlesDetail/69171?feed=na
-   - [르포] 안전제일주의의 '초보 기사'···레벨4 자율주행 택시 타보니 http://www.enewstoday.co.kr/news/articleView.html?idxno=2508645
 
 ## 지금 화제인 차
 - **렉스턴** 기사 14건
@@ -50,7 +50,7 @@
    - 음주운전 들킬라 소주 한 병 '원샷'… 오토바이 사고 낸 30대 집유 https://www.mt.co.kr/society/2026/12/26/2026122609112955071
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 71곳)
+1. **해킹** (언론사 70곳)
    - SANS 전문가가 전망한 2027년 사이버 보안 7대 변화…"AI 해킹 속도에 맞... https://www.dailysecu.com/news/articleView.html?idxno=210511
    - 캐나다 정부, 2027~2028 사이버 위협 전망…AI 자율형 해킹·국가 핵심 인... https://www.dailysecu.com/news/articleView.html?idxno=210510
    - 계속된 AI 해킹 에‥호주 정부 서비스 '셧다운' https://imnews.imbc.com/replay/2026/nwdesk/article/10003318_37004.html
@@ -58,7 +58,7 @@
    - 교육부, 전국 380개 대학에 '해외 IP 제한' 긴급 권고…연휴 사이버 공격... https://www.gokorea.kr/news/articleView.html?idxno=890610
    - 교육부, 전국 380개 대학에 해외 IP 접속 제한 긴급 권고…연휴 노린 랜... https://www.jemin.com/news/articleView.html?idxno=855340
    - 교육부, 전국 대학에 긴급 보안권고…연세대·경희대 잇단 해킹 에 악성... https://www.dailysecu.com/news/articleView.html?idxno=210501
-3. **반도체** (언론사 20곳)
+3. **반도체** (언론사 19곳)
    - 반도체 만 있는 게 아니다··· 한국 경제 '돌풍' 일으킨 또 다른 주역들 https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308480
    - ASML, 유럽 첫 시총 1조달러 기업 도전…AI 반도체 장비 독점 경쟁력 주... https://www.jemin.com/news/articleView.html?idxno=855334
    - “美 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대” https://www.etnews.com/20261226000046
@@ -66,16 +66,20 @@
    - 삼성전자, 최대 75조원 더 푸나…내년 1월 주주환원에 쏠린 눈 https://www.jnilbo.com/news/articleView.html?idxno=90000098650
    - 삼성전자, 2027년 HBM 왕좌 탈환 전망…엔비디아 루빈 타고 SK하이닉스 ... https://www.jemin.com/news/articleView.html?idxno=855314
    - [이태희의 JOB채(114)] 삼성전자의 새 경쟁자 오픈AI, 인간이 AI를 외면하... https://www.news2day.co.kr/article/20261226500032
-5. **뚫렸다** (언론사 11곳)
-   - 네이버클라우드도 뚫렸다…공공 디지털 인프라 보안 비상 http://www.4th.kr/news/articleView.html?idxno=2124957
-   - AI 활용 해킹 에 여행자 세관신고 웹 뚫렸다…"약 86만명 정보 노출 추정... http://www.newsroad.co.kr/news/articleView.html?idxno=70279
-   - 네이버 클라우드도 뚫렸다‥고객사 정보 유출 https://imnews.imbc.com/replay/2026/nwtoday/article/10003258_37012.html
-6. **게임** (언론사 11곳)
+5. **게임** (언론사 11곳)
    - 사이 게임 즈, 개발팀이 전하는 '로스트오더' 개발 과정의 이야기 https://www.gamevu.co.kr/news/articleView.html?idxno=63529
    - [구기향의 문화이야기] 게임 기업은 지금 어떤 수장을 필요로 하는가 https://www.gamevu.co.kr/news/articleView.html?idxno=63527
    - '제우스' 흥행에 '리니지'도 건재…하반기 게임 시장 달군 MMORPG https://www.newsway.co.kr/news/view?ud=2026122412190434487
+6. **한컴 직원** (언론사 5곳)
+   - 한컴, AI 직원 12명이 부른 크리스마스 캐럴…혼자서도 팀을 꾸리는 시... https://www.e-science.co.kr/news/articleView.html?idxno=143155
+   - 한컴, AI 직원 12명이 부른 크리스마스 캐럴…'노마디안' 이색 마케팅 https://www.aitimes.kr/news/articleView.html?idxno=43432
+   - 한컴, AI 직원이 부르는 크리스마스 캐럴 공개…'노마디안' 마케팅 강화 https://www.epnc.co.kr/news/articleView.html?idxno=411772
 
 ## 최근 자동차·오토바이 소식
+- 교통안전공단 자동차안전연구원, 자동차 안전기준 분야 민관 협력 논의... (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733397
+- 서강대, 영상 AI 연구 국제학회서 인정 (naeil.com) https://www.naeil.com/news/read/613739?ref=naver
+- 수원대, 자율주행 자동차 경진대회 (naeil.com) https://www.naeil.com/news/read/613720?ref=naver
+- 중앙대·넥센타이어, 2035년 미래 이동수단 제안 (naeil.com) https://www.naeil.com/news/read/613690?ref=naver
 - 테슬라, 대형 전기트럭 시장 공략…충전 인프라가 관건 (newsis.com) https://www.newsis.com/view/NISX20261226_0003924484
 - 현대차·쏘카 등 5개 기업과 자율주행 상용화 추진 (jibs.co.kr) https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026122620253033091?feed=na
 - 내년 민간 우주산업·도심항공교통 기반 확충 (jibs.co.kr) https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026122620252989937?feed=na
@@ -92,12 +96,15 @@
 - 기아 PV5, 글로벌 누적 판매 7만대 돌파…유럽 전기 밴 1위 (e-platform.net) http://www.e-platform.net/news/articleView.html?idxno=108235
 - 운전기사 없이 ‘셀프 배송’…테슬라 사이버캡 첫 고객 인도 (etnews.com) https://www.etnews.com/20261226000062
 - 테슬라, '사이버캡' 첫 개인에 인도 시작 (etnews.com) https://www.etnews.com/20261226000062
-- 농진청 연구성과, 국가 R&D 우수성과 100선 선정 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=73145
-- 장흥 삼남매 참변에 전남광주통합특별시 긴급 안전점검 착수 (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=760808
-- [PRESS] AI와 1년 간의 동거 - 로봇이 아닙니다 [도서] (artinsight.co.kr) https://www.artinsight.co.kr/news/view.php?no=83930
-- 테슬라 사이버캡, 개인 구매자에 첫 전달…스스로 집으로 배달 (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5238397
 
 ## 최근 IT 소식
+- 엔비디아 엔지니어, 지포스 유료 기능 공짜로 쓰는 Open-IOV 리눅스 편입... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186610
+- "에어드롭 PDF가 별도 조작 없이 열렸다”…iOS 인증서 결함, 업데이트가... (g-enews.com) https://www.g-enews.com/view.php?ud=202612262301065321c80e3d9589_1
+- 해양교통안전공단, 여객선교통정보(PATIS) 민간 지도 플랫폼 연계 확대 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733390
+- NHN KCP 자회사 한국신용카드결제, 신용카드번호·이름 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029744
+- 2027년 사이버 보안 대전환…AI 자율성 통제·비인간 신원 보호·양자내성... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210513
+- 성신여대 대학원생, 과기정통부 부총리상 (naeil.com) https://www.naeil.com/news/read/613718?ref=naver
+- 2027년 AI 보안 8대 전망…'AI 에이전트의 접근 권한'이 기업 보안 최대... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210512
 - '죽은 산업'도 살려내는 AI?…공격 '91배' 늘자 일주일새 82% 뛰었다 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612260045&t=NN
 - 엔비디아 구설 속에 떠오르는 브로드컴…2027년 승자는 누구? (kbmaeil.com) https://www.kbmaeil.com/article/20261226500156
 - [모두의 창업 더 파이널②] 심사위원 전원의 합격표가 통과 조건, 첫 관... (platum.kr) https://platum.kr/archives/302239
@@ -111,10 +118,3 @@
 - 10년을 막아도 소용없었다…일본 제친 중국의 무서운 화력 [김수영의 연... (hankyung.com) https://www.hankyung.com/article/202612240663H
 - 10년을 막아도 소용없었다…1위 일본 제친 중국의 무서운 화력 [김수영... (hankyung.com) https://www.hankyung.com/article/202612240663H
 - BTS 돌아온 해에 무슨 일이…1위 일본마저 제친 중국의 화력 [김수영의... (hankyung.com) https://www.hankyung.com/article/202612240663H
-- 내 얼굴이 다음 미끼로…北 해커, 화상통화 한 번에 신상·코인 4억 달러... (seoul.co.kr) https://www.seoul.co.kr/news/international/USA-amrica/2026/12/26/20261226500027?wlog_tag3=naver
-- 카사 닉 노이먼 대표, 코인베이스 ‘법인 현금’ 설명에 의문…핫월렛 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186588
-- DB 관리도구 어드미너, 로그인 전 서버 코드 실행 취약점 수정…CVSS 9.8 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210507
-- 챗GPT 까지 동원한 북한 해커들… 돈보다 더 섬뜩한 것이 털렸다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186586
-- 교육부, 전국 380개 대학에 '해외 IP 제한' 긴급 권고…연휴 사이버 공격... (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=890610
-- 은행연합회, 대출모집인 5만9000여명 개인정보 유출…재발 방지 대책 마... (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213665
-- [AI 예측] H200 임대료 한 달 새 29% 하락…12월 5.5달러 확률 7% (coinreaders.com) http://coinreaders.com/281349

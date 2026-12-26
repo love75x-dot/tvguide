@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T22:10:58.137104+09:00",
+ "updated": "2026-12-26T23:10:55.062757+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 71,
+   "count": 70,
    "items": [
     {
      "title": "SANS 전문가가 전망한 2027년 사이버 보안 7대 변화…\"AI 해킹 속도에 맞...",
@@ -75,7 +75,7 @@
   },
   {
    "name": "반도체",
-   "count": 20,
+   "count": 19,
    "items": [
     {
      "title": "반도체 만 있는 게 아니다··· 한국 경제 '돌풍' 일으킨 또 다른 주역들",
@@ -146,42 +146,6 @@
    ]
   },
   {
-   "name": "뚫렸다",
-   "count": 11,
-   "items": [
-    {
-     "title": "네이버클라우드도 뚫렸다…공공 디지털 인프라 보안 비상",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124957",
-     "t": "2026-12-26T09:50:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "AI 활용 해킹 에 여행자 세관신고 웹 뚫렸다…\"약 86만명 정보 노출 추정...",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70279",
-     "t": "2026-12-26T08:00:00+09:00",
-     "by": "newsroad.co.kr"
-    },
-    {
-     "title": "네이버 클라우드도 뚫렸다‥고객사 정보 유출",
-     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003258_37012.html",
-     "t": "2026-12-26T07:16:00+09:00",
-     "by": "imnews.imbc.com"
-    },
-    {
-     "title": "또 뚫렸다…연세대·관세청 해킹 피해",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910091&plink=ORI&cooper=NAVER",
-     "t": "2026-12-26T06:46:00+09:00",
-     "by": "sbs.co.kr"
-    },
-    {
-     "title": "멈추지 않은 해킹 …공공 클라우드·세관 시스템 뚫렸다",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=10042",
-     "t": "2026-12-26T06:14:00+09:00",
-     "by": "moneystorm.kr"
-    }
-   ]
-  },
-  {
    "name": "게임",
    "count": 11,
    "items": [
@@ -214,6 +178,42 @@
      "link": "https://www.m-economynews.com/news/article.html?no=74822",
      "t": "2026-12-26T11:10:00+09:00",
      "by": "m-economynews.com"
+    }
+   ]
+  },
+  {
+   "name": "한컴 직원",
+   "count": 5,
+   "items": [
+    {
+     "title": "한컴, AI 직원 12명이 부른 크리스마스 캐럴…혼자서도 팀을 꾸리는 시...",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143155",
+     "t": "2026-12-26T20:32:00+09:00",
+     "by": "e-science.co.kr"
+    },
+    {
+     "title": "한컴, AI 직원 12명이 부른 크리스마스 캐럴…'노마디안' 이색 마케팅",
+     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43432",
+     "t": "2026-12-26T17:50:00+09:00",
+     "by": "aitimes.kr"
+    },
+    {
+     "title": "한컴, AI 직원이 부르는 크리스마스 캐럴 공개…'노마디안' 마케팅 강화",
+     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411772",
+     "t": "2026-12-26T17:06:00+09:00",
+     "by": "epnc.co.kr"
+    },
+    {
+     "title": "한컴, AI 직원 12명이 부른 '노마디안' 캐럴 공개…조회수 100만회 돌파",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372912",
+     "t": "2026-12-26T14:00:00+09:00",
+     "by": "ftoday.co.kr"
+    },
+    {
+     "title": "\"캐럴로 들려주는 AI 조직\"...한컴, AI 직원이 부른 '노마디안' 캐럴로 ...",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145522",
+     "t": "2026-12-26T12:56:00+09:00",
+     "by": "popcornnews.net"
     }
    ]
   }

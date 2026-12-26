@@ -1,23 +1,27 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-26 22:10 (한국 시간)
+갱신: 2026-12-26 23:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 24건)
+- **독감** (질환·증상, 기사 23건)
 - **혈당** (질환·증상, 기사 21건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
 - **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **염증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 효능
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
 - **다이어트** (운동·생활, 기사 8건)
-- **단백질** (영양제, 기사 8건) · 많이 다룬 방향: 먹는 법
+- **단백질** (영양제, 기사 7건)
 - **우울증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법
-- **대장암** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **면역력** (질환·증상, 기사 6건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **유산균** (영양제, 기사 6건)
+- **대장암** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
+- **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
 - **걷기** (운동·생활, 기사 4건) · 많이 다룬 방향: 효능
-- **치매** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
 - **콜레스테롤** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
-- **고혈압** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용
+- **노로바이러스** (질환·증상, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- “서툴러도 괜찮아”…주 1회 요리하면, 치매 위험 67% 낮아진다 (kormedi.com) https://kormedi.com/?p=2931057
+- 이정복 서부발전 사장, 서인천 7호기 정비현장 점검…"위험 발견 시 즉... (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733411
+- 숙명여대, 뼈 건강 기능성 소재 개발 나서 (naeil.com) https://www.naeil.com/news/read/613730?ref=naver
+- 성남시, 내년 2월 말까지 '한랭질환 응급실 감시체계' 가동 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733404
 - “체중 관리할 때 굶지 마세요”⋯살 뺄 때 도움되는 식품 3가지 (kormedi.com) https://kormedi.com/?p=2930809
 - [안광섭 AI 진테제] 클로드 사용 차단이 위험한 이유 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261226213825
 - "쉬는 날 몰아 자면 괜찮을까?"… 불규칙한 근무, 고혈압·당뇨 위험 키... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71877
@@ -44,7 +48,3 @@
 - 기안84 "상한 거 먹으면 백신 효과 "…'건강 걱정' 던에 충격 조언 (mt.co.kr) https://www.mt.co.kr/entertainment/2026/12/26/2026122615025298554
 - 노로바이러스 환자 7주 새 3.5배↑…인플루엔자( 독감 )는 2주 연속 감소 (segyebiz.com) http://www.segyebiz.com/newsView/20261226503341?OutUrl=naver
 - 세계 출혈 질환 식별 환자 51만 명 넘어… WFH 글로벌 서베이가 보여주는... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46512
-- 나를 지탱하는 관계…'연결된 삶'이 건강 한 이유[프레시안 books] (pressian.com) https://www.pressian.com/pages/articles/2026122522163185024?utm_source=naver&utm_medium=search
-- 자율수술 로봇부터 암 조기진단까지…보건의료 유망기술 30개 선정 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979185
-- 설현, 짜장라면에 달걀프라이까지⋯ 혈당 걱정된다면 면보다 ‘이것’ 먼... (kormedi.com) https://kormedi.com/?p=2931725
-- "과잉 면역 잡아라"…K바이오, 자가면역질환 신약 개발 속도 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1438067

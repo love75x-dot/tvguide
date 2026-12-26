@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:10:58.137104+09:00",
+ "updated": "2026-12-26T23:10:55.062757+09:00",
  "car": [
   {
    "name": "전기차",
@@ -39,7 +39,7 @@
   },
   {
    "name": "현대차",
-   "count": 26,
+   "count": 25,
    "items": [
     {
      "title": "현대차·쏘카 등 5개 기업과 자율주행 상용화 추진",
@@ -146,6 +146,42 @@
    ]
   },
   {
+   "name": "자율주행",
+   "count": 16,
+   "items": [
+    {
+     "title": "수원대, 자율주행 자동차 경진대회",
+     "link": "https://www.naeil.com/news/read/613720?ref=naver",
+     "t": "2026-12-26T22:44:00+09:00",
+     "by": "naeil.com"
+    },
+    {
+     "title": "현대차·쏘카 등 5개 기업과 자율주행 상용화 추진",
+     "link": "https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026122620253033091?feed=na",
+     "t": "2026-12-26T20:59:00+09:00",
+     "by": "jibs.co.kr"
+    },
+    {
+     "title": "제주 자율주행 상용화 박차.. 道, 현대차·쏘카 등 5개 기업과 MOU",
+     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69171?feed=na",
+     "t": "2026-12-26T19:50:00+09:00",
+     "by": "jibs.co.kr"
+    },
+    {
+     "title": "[르포] 안전제일주의의 '초보 기사'···레벨4 자율주행 택시 타보니",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508645",
+     "t": "2026-12-26T15:00:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
+     "title": "테슬라 FSD 15.2 배포 시작…그록에 말로 자율주행 켠다",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855312",
+     "t": "2026-12-26T14:56:00+09:00",
+     "by": "jemin.com"
+    }
+   ]
+  },
+  {
    "name": "로봇",
    "count": 19,
    "items": [
@@ -178,42 +214,6 @@
      "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261226.99099008627",
      "t": "2026-12-26T13:23:00+09:00",
      "by": "kookje.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "자율주행",
-   "count": 15,
-   "items": [
-    {
-     "title": "현대차·쏘카 등 5개 기업과 자율주행 상용화 추진",
-     "link": "https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026122620253033091?feed=na",
-     "t": "2026-12-26T20:59:00+09:00",
-     "by": "jibs.co.kr"
-    },
-    {
-     "title": "제주 자율주행 상용화 박차.. 道, 현대차·쏘카 등 5개 기업과 MOU",
-     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69171?feed=na",
-     "t": "2026-12-26T19:50:00+09:00",
-     "by": "jibs.co.kr"
-    },
-    {
-     "title": "[르포] 안전제일주의의 '초보 기사'···레벨4 자율주행 택시 타보니",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508645",
-     "t": "2026-12-26T15:00:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "테슬라 FSD 15.2 배포 시작…그록에 말로 자율주행 켠다",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855312",
-     "t": "2026-12-26T14:56:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "테슬라 '무인 자율주행 ' 사이버캡, 개인 소유주에 첫 인도",
-     "link": "https://biz.sbs.co.kr/article_hub/20000355073?division=NAVER",
-     "t": "2026-12-26T11:53:00+09:00",
-     "by": "biz.sbs.co.kr"
     }
    ]
   }

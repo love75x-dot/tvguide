@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-26 16:08 (한국 시간)
+갱신: 2026-12-26 17:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 90건)
-- **난방** (계절 살림, 기사 37건) · 많이 다룬 방향: 주의, 절약, 방법
+- **김장** (계절 살림, 기사 88건)
+- **난방** (계절 살림, 기사 35건) · 많이 다룬 방향: 주의, 절약, 방법
 - **전기요금** (생활비·절약, 기사 34건) · 많이 다룬 방향: 절약, 주의
 - **동파** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의, 방법, 추천
 - **관리비** (생활비·절약, 기사 6건)
@@ -11,11 +11,11 @@
 - **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 추천
 - **보일러** (계절 살림, 기사 3건) · 많이 다룬 방향: 방법, 절약
 - **생활용품** (주방·생활용품, 기사 3건) · 많이 다룬 방향: 절약
-- **섬유유연제** (청소·세탁, 기사 3건)
 - **정리** (정리·수납, 기사 3건) · 많이 다룬 방향: 방법
-- **단열** (계절 살림, 기사 2건)
 - **락스** (청소·세탁, 기사 2건) · 많이 다룬 방향: 방법, 주의
 - **베이킹소다** (청소·세탁, 기사 2건) · 많이 다룬 방향: 방법, 주의
+- **섬유유연제** (청소·세탁, 기사 2건)
+- **신혼집** (인테리어·가구, 기사 2건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **목도리** (패션잡화) 클릭 ▲65% · 블로그 후기 456859
@@ -34,6 +34,12 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- [위키 꿀팁 ] '휴지 상자'에 봉지를 세로로 접어 꽂아 보세요…서랍이 정... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186574
+- "양심 없다" 집주인 향한 비판에…박경혜 "좋은 분" 해명 (mt.co.kr) https://www.mt.co.kr/entertainment/2026/12/26/2026122616533262386
+- 집에 남은 옷걸이 두 개를 붙여 보세요... 이렇게 쓰일 줄 전혀 몰랐습... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185688
+- 안 쓰는 벨트는 서랍에 넣어 두세요... 집 청소 난이도 확 낮아졌습니다... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185465
+- 여주 가남읍, 전력 소비 지역에서 해결…경기도형 에너지 자립모델 가동 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261226010008925
+- 안 쓰는 에코백을 반으로 잘라 보세요... 살림 난이도 한 단계 낮아졌습... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185399
 - 뉴욕 데이터센터 규제법, 20MW 넘으면 재생에너지 70%·세제혜택 박탈 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855324
 - "엄마아빠 다시 합칠거지?"...딸 본다고 집 들락날락하는 전처, 새 여친... (fnnews.com) https://www.fnnews.com/news/202612250858192229
 - 핫팩보다 든든하다…2개나 주는데 다이소서 1000원에 파는 '겨울 용품' ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186556
@@ -48,9 +54,3 @@
 - 과천시 "강추위에 외출 자제· 동파 주의" (newsis.com) https://www.newsis.com/view/NISX20261226_0003924309
 - 대구 영하 10도 이하 추위에 생활안전 출동 2배 이상…동파·화재 주의 (news1.kr) https://www.news1.kr/local/daegu-gyeongbuk/6399012
 - 전국을 덮친 한파…집 안에서도 얼어가는 사람들 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=328682
-- 테슬라 사이버캡, 美 요금 기준 100㎞ 전기 료 2800원 (g-enews.com) https://www.g-enews.com/view.php?ud=20261226114223499a1f309431_1
-- 경기도, 전역 영하 10도 이하로…취약계층 보호· 동파 예방 에 '총력' (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054603
-- 생활 속 궁금증이 연구로…전북 학생 융합탐구 전국 무대서 두각 (domin.co.kr) https://www.domin.co.kr/news/articleView.html?idxno=1579892
-- 캐리어에 오븐까지…‘31개국 중 1위’ 차지한 한국인 이색 수납법 (sedaily.com) https://www.sedaily.com/article/20130998?ref=naver
-- 주방 가전 소비자 10명중 9명 "내부 소재 따진다" (newsis.com) https://www.newsis.com/view/NISX20261224_0003922861
-- 체감 영하 20도에 보일러 풀가동?… 난방 비 줄이는 '꿀팁' (hankyung.com) https://www.hankyung.com/article/2026122629377

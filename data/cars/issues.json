@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T16:08:50.298069+09:00",
+ "updated": "2026-12-26T17:08:37.021280+09:00",
  "car": [
   {
    "name": "전기차",
-   "count": 44,
+   "count": 42,
    "items": [
     {
      "title": "유럽 전기차 판매 첫 300만 대 돌파…내연기관차 시장 위축",
@@ -39,7 +39,7 @@
   },
   {
    "name": "현대차",
-   "count": 34,
+   "count": 31,
    "items": [
     {
      "title": "자율주행 시범지구 지정권 얻은 제주… 현대차·쏘카와 운행 확대 추진",
@@ -74,74 +74,38 @@
    ]
   },
   {
-   "name": "자율주행",
+   "name": "화재",
    "count": 24,
    "items": [
     {
-     "title": "[르포] 안전제일주의의 '초보 기사'···레벨4 자율주행 택시 타보니",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508645",
-     "t": "2026-12-26T15:00:00+09:00",
-     "by": "enewstoday.co.kr"
+     "title": "과자와 로봇 장난감 사들고 돌아왔지만…성탄절 화재 로 세 남매 잃은 부...",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61116",
+     "t": "2026-12-26T16:57:00+09:00",
+     "by": "weekly.chosun.com"
     },
     {
-     "title": "테슬라 FSD 15.2 배포 시작…그록에 말로 자율주행 켠다",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855312",
-     "t": "2026-12-26T14:56:00+09:00",
-     "by": "jemin.com"
+     "title": "“방학 끝나도 친구 못 만나?”…'장흥 화재 ' 세남매 빈소 눈물바다",
+     "link": "https://www.wikitree.co.kr/articles/1186564",
+     "t": "2026-12-26T16:28:00+09:00",
+     "by": "wikitree.co.kr"
     },
     {
-     "title": "테슬라 '무인 자율주행 ' 사이버캡, 개인 소유주에 첫 인도",
-     "link": "https://biz.sbs.co.kr/article_hub/20000355073?division=NAVER",
-     "t": "2026-12-26T11:53:00+09:00",
-     "by": "biz.sbs.co.kr"
+     "title": "장흥서 주택 화재 로 삼남매 숨져… 부모 외출 중 참변",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793374",
+     "t": "2026-12-26T16:12:00+09:00",
+     "by": "gukjenews.com"
     },
     {
-     "title": "로봇· 자율주행 에 미래 건 현대차그룹…정의선 2년 연속 CES행에 쏠리는...",
-     "link": "https://www.ddaily.co.kr/page/view/2026122321495860815",
-     "t": "2026-12-26T10:01:00+09:00",
-     "by": "ddaily.co.kr"
+     "title": "장흥 삼남매 화재 로 참변 '돌봄·안전 사각지대' 조명…1930년 목조가옥...",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=100535",
+     "t": "2026-12-26T15:54:00+09:00",
+     "by": "eroun.net"
     },
     {
-     "title": "테슬라 사이버캡 첫 개인 고객 인도…충전소까지 무인 자율주행",
-     "link": "https://www.g-enews.com/view.php?ud=202612260944436037112616b072_1",
-     "t": "2026-12-26T09:48:00+09:00",
-     "by": "g-enews.com"
-    }
-   ]
-  },
-  {
-   "name": "로봇",
-   "count": 24,
-   "items": [
-    {
-     "title": "“과자·로봇 장난감 샀는데”…장흥 세 남매 화재 비극",
-     "link": "https://www.kmib.co.kr/article/20261226500047",
-     "t": "2026-12-26T14:29:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "로봇 장난감 사왔는데…장흥 삼남매 안타까운 ‘성탄절 비극’",
-     "link": "https://www.joongang.co.kr/article/25490968",
-     "t": "2026-12-26T13:52:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "[속보]로봇 장난감 사러 외출했는데…‘성탄절 삼남매 참변’ 현장 감식",
-     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261226.99099008627",
-     "t": "2026-12-26T13:23:00+09:00",
-     "by": "kookje.co.kr"
-    },
-    {
-     "title": "[봇규의 헬로BOT] 로봇, 현장 체질이야? ⑤ | 로봇에게도 필요한 ‘브레...",
-     "link": "https://www.hellot.net/news/article.html?no=117410",
-     "t": "2026-12-26T13:18:00+09:00",
-     "by": "hellot.net"
-    },
-    {
-     "title": "[봇규의 헬로BOT] 로봇, 현장 체질이야? ⑥ | 잘 키운 ‘로봇 생태계’ ...",
-     "link": "https://www.hellot.net/news/article.html?no=117411",
-     "t": "2026-12-26T13:18:00+09:00",
-     "by": "hellot.net"
+     "title": "크리스마스 선물 사러 간 사이…장흥 세 남매 화재 비극",
+     "link": "https://www.chosun.com/national/national_general/2026/12/26/44I6UCCQSNBUJG34PQ6SHODCSA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-26T15:01:00+09:00",
+     "by": "chosun.com"
     }
    ]
   },
@@ -182,38 +146,74 @@
    ]
   },
   {
-   "name": "화재",
-   "count": 22,
+   "name": "자율주행",
+   "count": 18,
    "items": [
     {
-     "title": "장흥서 주택 화재 로 삼남매 숨져… 부모 외출 중 참변",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793374",
-     "t": "2026-12-26T16:12:00+09:00",
-     "by": "gukjenews.com"
+     "title": "[르포] 안전제일주의의 '초보 기사'···레벨4 자율주행 택시 타보니",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508645",
+     "t": "2026-12-26T15:00:00+09:00",
+     "by": "enewstoday.co.kr"
     },
     {
-     "title": "장흥 삼남매 화재 로 참변 '돌봄·안전 사각지대' 조명…1930년 목조가옥...",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=100535",
-     "t": "2026-12-26T15:54:00+09:00",
-     "by": "eroun.net"
+     "title": "테슬라 FSD 15.2 배포 시작…그록에 말로 자율주행 켠다",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855312",
+     "t": "2026-12-26T14:56:00+09:00",
+     "by": "jemin.com"
     },
     {
-     "title": "크리스마스 선물 사러 간 사이…장흥 세 남매 화재 비극",
-     "link": "https://www.chosun.com/national/national_general/2026/12/26/44I6UCCQSNBUJG34PQ6SHODCSA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-26T15:01:00+09:00",
-     "by": "chosun.com"
+     "title": "테슬라 '무인 자율주행 ' 사이버캡, 개인 소유주에 첫 인도",
+     "link": "https://biz.sbs.co.kr/article_hub/20000355073?division=NAVER",
+     "t": "2026-12-26T11:53:00+09:00",
+     "by": "biz.sbs.co.kr"
     },
     {
-     "title": "'성탄절 낮의 참변'…삼남매 숨진 장흥 화재 , 원인은?",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01354646645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-26T14:57:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "로봇· 자율주행 에 미래 건 현대차그룹…정의선 2년 연속 CES행에 쏠리는...",
+     "link": "https://www.ddaily.co.kr/page/view/2026122321495860815",
+     "t": "2026-12-26T10:01:00+09:00",
+     "by": "ddaily.co.kr"
+    },
+    {
+     "title": "테슬라 사이버캡 첫 개인 고객 인도…충전소까지 무인 자율주행",
+     "link": "https://www.g-enews.com/view.php?ud=202612260944436037112616b072_1",
+     "t": "2026-12-26T09:48:00+09:00",
+     "by": "g-enews.com"
+    }
+   ]
+  },
+  {
+   "name": "로봇",
+   "count": 21,
+   "items": [
+    {
+     "title": "과자와 로봇 장난감 사들고 돌아왔지만…성탄절 화재 로 세 남매 잃은 부...",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61116",
+     "t": "2026-12-26T16:57:00+09:00",
+     "by": "weekly.chosun.com"
     },
     {
      "title": "“과자·로봇 장난감 샀는데”…장흥 세 남매 화재 비극",
      "link": "https://www.kmib.co.kr/article/20261226500047",
      "t": "2026-12-26T14:29:00+09:00",
      "by": "kmib.co.kr"
+    },
+    {
+     "title": "로봇 장난감 사왔는데…장흥 삼남매 안타까운 ‘성탄절 비극’",
+     "link": "https://www.joongang.co.kr/article/25490968",
+     "t": "2026-12-26T13:52:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "[속보]로봇 장난감 사러 외출했는데…‘성탄절 삼남매 참변’ 현장 감식",
+     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261226.99099008627",
+     "t": "2026-12-26T13:23:00+09:00",
+     "by": "kookje.co.kr"
+    },
+    {
+     "title": "[봇규의 헬로BOT] 로봇, 현장 체질이야? ⑤ | 로봇에게도 필요한 ‘브레...",
+     "link": "https://www.hellot.net/news/article.html?no=117410",
+     "t": "2026-12-26T13:18:00+09:00",
+     "by": "hellot.net"
     }
    ]
   }

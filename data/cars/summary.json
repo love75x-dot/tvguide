@@ -1,22 +1,21 @@
 {
- "updated": "2026-12-26T16:08:50.298069+09:00",
+ "updated": "2026-12-26T17:08:37.021280+09:00",
  "hot": [
   {
    "name": "렉스턴",
-   "count": 68,
-   "prev": 36,
+   "count": 35,
+   "prev": 69,
    "rise": 316,
    "moto": false,
    "why": [
-    "출시",
     "사전계약",
-    "가격 공개"
+    "출시"
    ]
   },
   {
    "name": "PV5",
-   "count": 11,
-   "prev": 21,
+   "count": 9,
+   "prev": 23,
    "rise": 8,
    "moto": false,
    "why": [
@@ -25,23 +24,13 @@
   },
   {
    "name": "싼타페",
-   "count": 8,
-   "prev": 12,
+   "count": 5,
+   "prev": 15,
    "rise": -52,
    "moto": false,
    "why": [
-    "가격 공개",
-    "사전계약",
-    "출시"
+    "가격 공개"
    ]
-  },
-  {
-   "name": "GV90",
-   "count": 4,
-   "prev": 10,
-   "rise": -11,
-   "moto": false,
-   "why": []
   },
   {
    "name": "쏘렌토",
@@ -52,10 +41,10 @@
    "why": []
   },
   {
-   "name": "필랑트",
+   "name": "GV90",
    "count": 3,
-   "prev": 0,
-   "rise": -7,
+   "prev": 11,
+   "rise": -11,
    "moto": false,
    "why": []
   },
@@ -89,6 +78,14 @@
    "name": "아이오닉 5",
    "count": 2,
    "prev": 0,
+   "rise": -7,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "필랑트",
+   "count": 2,
+   "prev": 1,
    "rise": -7,
    "moto": false,
    "why": []

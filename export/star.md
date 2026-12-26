@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-26 16:08 (한국 시간)
+갱신: 2026-12-26 17:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 조권, '양성애자' 구용규와 크리스마스도 함께 "너는 소중해" (기사 1건) https://news.nate.com/view/20261225n13650
 - '눈 밑 지방재배치' 이영지 맞아? 살까지 쏙…배꼽티 소화한 아이돌 미... (기사 1건) https://news.nate.com/view/20261225n13719
@@ -7,7 +7,7 @@
 - '내일 재혼' 서인영, 퉁퉁 부은 눈에 쌍꺼풀 수술 결심 "안 그래도 다... (기사 3건) https://news.nate.com/view/20261225n13468
 - '45세 새신부' 김자연, 70세 ♥삼성전자 고문 남편과 첫 크리스마스…... (기사 8건) https://news.nate.com/view/20261225n12538
 - "기괴하다" 김원효, 영정사진 앞 셀카 올렸다가…추모 방식 두고 갑론을박 (기사 6건) https://news.nate.com/view/20261225n11315
-- 정지소, 개명 이유=가정사 때문이었다 "母 재혼 후 태어난 동생 위해…친부... (기사 3건) https://news.nate.com/view/20261225n10995
+- 子 열애 모르던 母…'미우새' 하차 수순, 허경환 母子 청문회 D-2 [Oh!쎈... (기사 3건) https://news.nate.com/view/20261225n12337
 - '재산 1조설' 리사, 한국·미국·태국 집 3채…"75억 성북동 집, 이모님이 ... (기사 8건) https://news.nate.com/view/20261225n13937
 - '100억 재산설' 곽튜브, 전현무 앞 '600만원 한우 회식비' 내기서 패배 ... (기사 3건) https://news.nate.com/view/20261225n13745
 - 이선민 빽빽해진 머리, 모발 이식 5일차 고백에 구성환도 실토 "난 두피 타... (기사 9건) https://news.nate.com/view/20261225n13988
@@ -23,9 +23,23 @@
 - [전문] 김민재, 故 이선균 사망 전날 밤 통화했다…3주기 앞두고 공개... (기사 1건) https://news.nate.com/view/20261226n02343
 
 ## 최근 연예 기사
-- '이번엔 1억원 꽃 장식 없이'…서인영, 오늘 교회서 재혼 (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fdUhmUWF2MS1lblBDN3NwVF9INmRSOWhuV0dIeHlQNXhSSXpiODFEQzJJVHJjTU0zSzJPcUVWcmROMTFYMWZTaU13cndRYkFMQmlZWHcxQnhaUQ?oc=5
+- '결혼·2세' 허경환, 예비 신부·러브스토리 첫 공개 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QNkFERHQzUk9WNXR3YTcxbGg0a1ZFbjJlMmtqZDAxRm9zVXVHNE1lLW9ENWlYbjVncFE4WElCV1A2SEprYUQ0elJHbDA2Q08tbTF1NU15bndXT0k4NWhoZtIBeEFVX3lxTE9NYkoxcEpuVlF0b1FubXl5ODluZWU1UXgzLXhVcDFYWkRYbDBJdlhiVmtQTGswMm11UWhwLTRielBaSWYyODNFVVpGMGhqQWJ1TDdxczBGdk9majFtMXUzaGNaRHFrbVJGRnVJME9NbXVmUTJuZEFVbg?oc=5
+- 2026 KBS 연예 대상 후보… 성리·박서진 등 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MaEZDa3k1MzhNdy10SW1DeWpoVm40SXBnMTBhWTRmMlVyTHlFUVJ3RDJQVHphSVJIMFZtak5vQndNSUFyMzV1MTlxS2Z4NWxBRy1KMl83cHlGdUNGX2RjSTJWbk8?oc=5
+- ‘차정원♥’ 하정우, 결혼 후 첫 크리스마스…투샷은 철통사수 [IS하이컷] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE41cU9EUjc4U2lJYlJraGNENWpBeDZjNkU4OE5FUlhaVGRGdUxXX184WnFHcXIxUks3Ml93dU1HN1BVQmd5ZkE3WmVxSVY2NG8wNGU3dVZRZGcyREU?oc=5
+- ‘2026 KBS 연예대상’ 박서진 포함 후보 7인 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5ERHBKUXJkS1M3eGVIOEtjQUtJY3d0T3BVN2xmQk05Zmt2MlBqSFBpVnhsSE9wM0dLcEFsOFZFdktaOE9rbXlDT3dUYTJWNU5UV1VGWjluaEhRYUd0eDE4WXRGTGUtelhDZGxGWHB6Mktldw?oc=5
+- ‘기프트’ 김우빈, 제자 한시현 위기 앞에 움직이나? (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxQXQ1U1g4ckJ0SVB3QUlFMGx1M29VTGpmN1N3V0ZUQkNPMnU2Qmp6WWlYNE4xa3o1U3RHZVdBUTRnVFZJU0NOeHo2X2NWVHBRcWp3OFlyNWV5NDloRll0OXFlTS1QUQ?oc=5
+- 25년 만에 돌아온 드라마 '해리 포터'…JK롤링 평가는 10점 만점에 12점 (아시아경제) https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ydGJ6aW9XRnB0WXJuTGtBWTgyUkdUMS1OMUZYaEhyVUxJd2J3bkE1LVh5dkJXM2F6eWdjLXdueWh4VmhiSzNZVEQ1NkxpRk1sblJvelZDVnF2S3JzUmo1aA?oc=5
+- 결혼·임신 발표한 가비, 생방송 중 엄마 전화에 오열..."먹고 싶은 거 해줄게" (인사이트) https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfT2hKZVVxTTYtaDJ0YllvdU5yRkQ2U0N5c1loWjVEejQyaHJjRWJ2eVUyc2MyQUxvbU5xWUNTNk1OYTNCWmY3Y25SakxRQQ?oc=5
+- ‘나인 투 식스’ 육성재 귀까지 빨개졌다…야유 속 촬영장·볼 뽀뽀 데이트 공개 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LTNJY2tRcDlnOGJaMjVHNjFTMUhmTzR3LVBYQzlUNG83b3F2anBzQlRSdHJxZkhxbWlscHRtWjNEcVlYTmdTMzZ6cjBNTUxQOUZNN3FR?oc=5
+- ‘결혼+혼전임신’ 가비X허경환, “둘이 결혼하는 줄” 오해에 직접 댓글 (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTFA0WHJiQU11d2ozR3Q2YllLYnhRZ01ZWnhpaVBSSHV5VUtpV2Q1ZVdHVGxXSlhDX3dkSGhUZEFyMTRRd2EzTy1DdkNlTVNpeEpnak5lNU9GU3QxZ2JvNmo2bld1NGQ0OV9wWDl1cjRJdk94Tko2SHpKeVFvMA?oc=5
+- 송혜교·공유 ‘천천히 강렬하게’ 글로벌 2위…화려한 연예계 뒤에 숨은 성공의 대가 (제이앤엠뉴스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE40N2pDTFlGZnZVdm1kTkg2NEh4WTE3aktLRVlhUklhMnh1cWxBa2JIWE9HNGl3YXp0dEg4SFlHUU5JMC10QTl0akZ6WjFVdlFsbEZIVGwzYTNJaG85VXhVYg?oc=5
+- 아이브 장원영, 트리 앞에서 완성한 ‘러블리 홀리데이룩’ (www.ppss.kr) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnVGZsYmFNS2JYdzJxN0pad3EwcGRiUHdra3lQWElLcnNnanAzR3VveVBidWhlLXVjMDlfUDlhcjdqRU1McHE4amZsOTc0bUhNaGJkOG8yZnN5WlNNSmxsZXVqdmg?oc=5
+- 앤더블 김규빈·한유진, 크리스마스 설렘 지수 높인 반전 예능감 (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE13OWk4WW5uRHpHSC1QZnZONGpXUEJZbW9NMDlGODZYdkV0Ykx0N2RRNHJBYkxhN1lQX1ZoZnJxb19CV3dqb3h2dnBnS3FPWmo1WER2NQ?oc=5
+- '1억 꽃장식도 축가도 없이'…서인영, 6세 연상 사업가와 재혼 (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fdUhmUWF2MS1lblBDN3NwVF9INmRSOWhuV0dIeHlQNXhSSXpiODFEQzJJVHJjTU0zSzJPcUVWcmROMTFYMWZTaU13cndRYkFMQmlZWHcxQnhaUQ?oc=5
 - 장나라, 유기동물 보호소에 또 2000만원 기부…누적 기부액 200억원 넘어 (데일리안) https://news.google.com/rss/articles/CBMi-AFBVV95cUxONGRhUWpfb1lUY0p4M3FmTEUtQ2gzczFQSFMzWXdXdEV6eHpUcUVGaVdUTGkzRUdvMHFDcDd5akloeHdFdzFBQVZaRGpyQWFLZHhmeHBkY25XNU1mLW1XN3BpMzVoWGdnNmd6VWR5Y3BBSWhnNF95WXJPRGFYN2h0Qzl5NmNtZEJMVF8wb2prUVU5cTg4Z1Z1dTU5b0NRWXBqUzI0cVlEUEs3VnRpcUg2ejlVNzZGZlNzaXZhVmlRUS1UZ0RDYkZOdUtGQmZZZ3czeTc2aFNBaVZYWnVSX0VqVENTbFhpY0NieUl5YzFvdEZZUWhQU2trSg?oc=5
+- 이민호 주연 드라마가 중단된 이유 (Vietnam.vn) https://news.google.com/rss/articles/CBMid0FVX3lxTE9Ca2ZSWF9xVmp5NWdKUFFVdFROTjlmb3BzVEFIUjVIbENsQ3NMNUhvTHBsWlQ0bVVqQVNwd0c1clZ3VUsyTlFidlp4U1kyTGpfNEZGUTBLSFJpWDgtdzJQNENVYzZ1MzdxaGNDcFY2SXVYT2JfcjFJ?oc=5
 - 수지·이진욱, 연애 예능 즐겨 보는 이유…“진짜 감정 배우게 돼” (매일경제) https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ERnpacEVZcDNOd0ZmTHNZV1hQR3dJZ3JTdHZFQXhMZkNGdVJoeUhtbi1xV1drNU0tYk1lVGw2YzVpaUNseXFPR0lrWC14aEVyRWU1d2gybkg?oc=5
+- 최현욱, 유재석·이경실 나온 꿈 9개월 만에 현실…2000만 뷰 시상식 참석 (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTE1IeGlMdHptZmstajV3X2JPUjJFZExzTnZPOWstQmVfQUJNNV93alFBMzI5azl0UnBsbHlBTUozZ09BR1FGRVByQS1JcXUwR0pJbVJOWmx0Z0VHamRSVmIyeGpXVXJEZXVuR1Nz?oc=5
 - 【C1 연예읽기】 “누나, 8만 원만 보내줘”…허성태, 대기업 사원에서 배우가 되기까지 (씨원뉴스) https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNeFQ5UGVGdnlQa3Uzblcwc29KdVZBMktGM1VYZ1hlRXFscXJnOE5WckNYZEtELWlrZFhINkQ1c3FuVS03OEZsbG1peTN0dFd6SUFQRm5fMUs0bnBscGVJLVhfclBYeEE?oc=5
 - “예쁘게 보이려고 관리”…한효주, 8세 연하 공명과 10년 만의 MBC 복귀 (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTE5tU0djNGUzQ0ZOQmhmUzFha3piQkUyLWl4aHBodXcxSFJ4TGhVYXRXS2wtZlV3c2xSbXkzWU54UF9vdjdBM2xsdmNoNU1OYWFlMHBRR3RiRmtwRTVSVXJuTzV5WEJHMkVLMl9R?oc=5
 - “이번엔 제대로 만들었다”…롤링이 극찬한 HBO ‘해리 포터’, 원작의 마법 다시 통할까 (제이앤엠뉴스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGdjZ6OUhSRmdTRTFJdmV4YjA1Q2xIZ3ZDUVNFWkRVQ1Q1S2JDNkpRamZWMzd0ZFhwcGJiNjZJM1VqOVlZV1JPQmJPbmtxX0ZfMHB4SFVHczJsWVZnT1NNbA?oc=5
@@ -35,21 +49,7 @@
 - 연애·결혼은 ‘사고’라더니…허경환→4년 뒤 결혼+혼전임신 (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwaTAySXR3bXdLN05EQ1U1LWhVaVlFcnYwRTBENm9XeXhLYkZUa1RyZnoyWGpWS201a2E4Z00waHVqdlFuakxwejkyQjFQZ3RRdHZTSVZlM3A?oc=5
 - 당찬 매력부터 허당미까지…한효주, ‘너의 그라운드’ 꽉 채운 존재감 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iM2FXREV5MGV1UWJtbzZUdHZpR21ZOWx5czYxMDVDeUFKYXh2ZC10OU5vbXFjM09TSGlQNWdEY1hWaEd5UjR1WUJTaTJ4eGVuZTZ6SUhkYzNtUEE?oc=5
 - '옆에서 옷도 벗네' 20세 치어리더와 열애·동거설까지! 상대는 오타니에 홈런 맞은 같은 팀 대만 국대 투수 (머니투데이) https://news.google.com/rss/articles/CBMiakFVX3lxTE1Rd2NCWFRhRWlCWGxHRlg0bzdhOFpwdFpaRnczWEpQOV9IN1dWMzR2Y0JaNkFna1Y5OHBHMko5RWdtZlNZNmpsR19jcjNTS29GWjdYY0tBT01QbmdvVnMybHhGc1RLUllCT1HSAW9BVV95cUxQY3JoUElHY1ZmRjBQdVFUNE9jdjNZX05iNDBPSnlkSDdUb05EbVVfaVd2aHdHZDRJSzBDZVl5TFYyY2JxWEluZHJ4YkRhVmk0VE9xVm9MM1d0RVYycTdOZlc1MHd6VjFfVHkzUzF2bHM?oc=5
+- 배우 박수연·비비언니, 한부모가정에 의류 200여 벌 기부 (에이티엔뉴스) https://news.google.com/rss/articles/CBMibEFVX3lxTE9oaW9HQnZwUHFDVlNqZVdXc1kzTVZtZTFPWF90Wlk2dUhKaFNZUXNkbGFrWWUyOVlUSWYtTmFGLUgzYnU0ZkViTEpRR0xxc1FYOFlOWS1WSEVwMXdKenNjRE1FUnVDX1E3cmV2dw?oc=5
 - [연예] 맥도날드, '행운버거' 출시... 캠페인 모델에 에스파 카리나 선정 [공식] : 네이버 블로그 (Howl.link) https://news.google.com/rss/articles/CBMiO0FVX3lxTE5JS2xsU0hNcmY0RFY4NHFJSm9iRDdRWUZNQ2dWSjl5elhNSW1iaDVKZS0xMy13emVodjV3?oc=5
 - 한효주 주연 ‘너의 그라운드’ 1회 1.6% 출발 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE15TUhuV2dTM0xGQnVJRzFEbEp1cVJVUkRPT1UzYzBWTktyTWVZem1heGk5OXNwaFdWbDZvS0VGMzFXZDVaLUpWczM1SQ?oc=5
-- ‘효녀 구복이’ 김시은, 첫 타이틀롤 스틸 공개…웃음 뒤 숨은 얼굴 따로 있었다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TS19TWnRRN0IzMUdtR2xaMXMxdlczcThPcG1ERE5WaVN0RFNfeXJTeDhrV2tERUxpNFVHUGZyLXNOWXk5d1gxaHhKQnV2X29aa2ZpMzdR?oc=5
-- 앤더블 김규빈X한유진, 예능까지 접수..훈훈하다 (스타뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE1qckZncHZicXY4TUdXUmVDczJGekNWSjQyMGEtNXZsanZYTS1KVW1jRHAyNjVDTkJtcjJuLTV3SVdCbWRHRjRHcUpDemRhcHVWM3Y3dXphaTNBTHJibHhEeWlOSGYtbmd6QXJWVHh0ZzcwNFRi?oc=5
-- ‘두근두근’ 이문재, 일본인 연인과 오늘 결혼…1년 열애 결실 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZLUE5X3JGVjdLaGN2c2RjYTRSR0NfcHgxajNCbGZINjRlZm5sOVdYSm1DeTkyTVJrenBhREtUNHdoMzAzS3JWRldUSFduQWFiT2pYTnNBdG9yUlh5a3VaeU1oNUN5enJrZ01mVw?oc=5
-- 앤더블 김규빈·한유진, '아두럽'서 발산한 반전 예능감…훈훈 비주얼까지 (뉴스1) https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NcjVReHBnY2I4R1hpUDlXXzFmNG5IbUgxZjJhOEdtQ1BLSlNCUmVPcVhrTTkyQjlVUGt4dWtNNVRTY0NaRkpuU21NV3FXd21LcUZ6NWFuYw?oc=5
-- '2026 KBS 연예대상' 오늘(26일) 개최⋯대상 후보는 (이투데이) https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzQkFjcE0tem9hLWluWERmQnFndDlydTNQcWlqMFFKSzAxWUxVUlpLSlhBVFRzVkwwMTM5Mk0xaDdCQjZMNlp0cDhZZzdRRWsyZUlZbA?oc=5
-- ‘해리 포터’ 드라마판, 롤링이 직접 나섰다…“새 스네이프 좋아하게 될 것” (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mVkFzY0xtNGliTkVsaWg2dEJ6OFVGNnZvWEtyMm9mTlhuS1dYOU9WUS1wUzFxcTh2S0hqUkQ1cVNNTFF0QVlleDk4X0ZLUUR0ZldvMVNn?oc=5
-- ‘굿파트너2’ 장나라, 권해효에 파격 제안…김혜윤·박해진도 당황 (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OVmFTUVZMbENiRk45T25veHp1X1pJOExfS2dodnc3ZGNlb3VsVDQzbGlzVUtUYVBRc3dTeUFWR09xVnpxZVAyWmFfb25zR2JrQ2RLOE9aeHpDQXNYUHN6RzM3bDhTdw?oc=5
-- 말 많았던 해리포터 '흑인 스네이프'…원작자 롤링은 극찬 (전자신문) https://news.google.com/rss/articles/CBMiTkFVX3lxTFBmX0w2Q3psM2pGd3BPQUxqbC1IYXNPUXhOY3lCaVpJb0JaZXlBME9sVjFabXhIVnhBQVBYSy1ZNXNleDRwYUUxS3Y0NzR1UQ?oc=5
-- 한예슬, 7년째 드라마서 안 보이더니…♥10세 연하 남편과 “너무 행복해” (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE9fM1dCSXQ3TWprT3dpS0ozU2lKcUhvdHBtOVVmVVV6Uzk5R21GUHdGOVhLV0NxTXBZMjNZdkZRN3ZhWHUwMDJFVFQxNEZrRm9EQ0t2bXFNRnJnMDBwVUVLaExVNFNfZTVuYWR0MkdR?oc=5
-- ‘굿파트너2’ 권해효, 장나라 친부 사실 드러나…갈등 고조 (스페셜타임스) https://news.google.com/rss/articles/CBMickFVX3lxTE9WajB0SXlld2ozUkNIQXVOSldyZ3MxYXM0b05pb2lmMlNabkpqbXhWREZyTWM2MDJxckNtYXZkM1JkY1BoX2NfVlpfdkpGR3ByWS0xeDdsTGNVVXlUTGtjcDExSkU1dS0xS0dOblhfZkljdw?oc=5
-- ‘기프트’ 한시현, 아버지 양동근 제안에 흔들린다 (스페셜타임스) https://news.google.com/rss/articles/CBMickFVX3lxTE1hMHh1aXZpR0I0Wk9QbnR3YW9VZjIydl8wZk5lMU5ySGllNHYtQXZzbmMzck0tQnNTam4zSGZJMlpSRDJMaVA2NTVFNHBoNWo1NjNqak4zYnZQcERaWWhmdEJJbVhDRVBJeVliUDdacnNtUQ?oc=5
-- ‘2026 KBS 연예대상’ 대상 후보 7인 공개…신동엽·전현무·박서진 경쟁 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9VOGhoTl8tY2E1UV9QbUFZdTJIbUZ5V1h6T2RRWjhaTHJSZ1NsUE40Vk55UHFycUJVUDlKdHkyeVJheFZGVURmQV92QVptMU5HNW1FbTExdEhMWmZfVENyNkNMc21ocTFvd0VBQWdjUkgyQ3c?oc=5
-- 키키, '가요대전'서 '젠지미'로 채운 크리스마스 무대 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9qU01qcVROZHJ5QXR5aGNSV0twMGE1Nk5zWnJ2dW5oNFFoRktkYWhGeFJDdFhiUGxJYTRzb1hrWGtJbnlJbFRhUTV3WXFKczhzY3pCWEdYY2VLVm96VTlYd2ppbVlDc21WOFZVakVwUXFidkE?oc=5
-- 예능은 활짝, 정책 검증은 닫힌… 장한나 예술의전당 사장 8개월 (뉴데일리) https://news.google.com/rss/articles/CBMie0FVX3lxTE9tSDVPS3FPQjJmZ3FGMks4Qng3Ui00UXQ0ZmtJOE9EMnlpdThRbEdENjgtY1lpczZib00tQ2dFZ0tZNmRhS0NvVUtpUFRJaFliSk5QT2NSSjZGakYyWVZRcnV2SDh4dmhXdmVBM0tvQkhLS0l3UUM0S1F2TdIBgAFBVV95cUxNN0w0OGhfV2xuZGxURXVYLXFKaWlNRVFIejFPdlB6dFpNdFlad2pEcHZKOF9DOTNmdFVqeFZsa25YRU9nTVpHSjY5cHo5LXhPVHM5LWJlczRmc3ZOdHZ5b1pDTmVOc0s4MGl0cW8zZC1fbFRNVjRQanA5RWlGa1hHVw?oc=5
-- ‘신인감독 김연경2’ 황연주, 은퇴 경기 될까…인쿠시 흔들린 최종회 두 장의 승부수 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hbzREcHk2Z28zV0lUUVoxX1liTTA3NXd1c1NGaE16TXNqRXRxMERvV0JpMWQwRzlleGxlMkxnR0pEaE43UV9ZUTQtTS1XWXkwdWZHWUh3?oc=5
-- “새 스네이프 좋아하게 될 것”…JK 롤링, 드라마판 ‘해리포터’ 호평 (매일경제) https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kRXlZSVF6b0JDRWV0NTdKT1BmcnppVWlKRGFHWmtBaG41RThmS0VPRUhPV3pUTEdvMEh6MVpmSVhRemItSVNNcDU4WGE1amdVbGc?oc=5
+- 던·덩어리즈 "메리 크리스마스"…'나혼자산다' 金 예능 1위 (티브이데일리) https://news.google.com/rss/articles/CBMia0FVX3lxTE85TU0wVm93a20yU3ZqYXRqQzVORkZQTExJQlMtZjdmcEpSSm9FRldMVVcycDBkbEg5NFRsTWJ5ZWF2SkQ1bEtwZ2I2TWhsR1BUdENzTGtGVHdRRDhpcDl2bVJoN3E4anRFeENR?oc=5

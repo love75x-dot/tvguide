@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T16:08:50.298069+09:00",
+ "updated": "2026-12-26T17:08:37.021280+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 90,
+   "count": 88,
    "angles": [],
    "items": [
     {
@@ -42,7 +42,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 37,
+   "count": 35,
    "angles": [
     "주의",
     "절약",
@@ -367,32 +367,6 @@
    ]
   },
   {
-   "name": "섬유유연제",
-   "kind": "청소·세탁",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "세탁 기 섬유유연제 칸 물이 차올랐다 한꺼번에 빠지는 원리",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=429711",
-     "t": "2026-12-25T05:26:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "세스코, '마이랩 섬유유연제 프리미엄' 출시...세제 잔여물 제거·탈취 ...",
-     "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92481",
-     "t": "2026-12-24T15:10:00+09:00",
-     "by": "niceeconomy.co.kr"
-    },
-    {
-     "title": "세스코, '마이랩'으로 넓히는 생활위생 사업…섬유유연제로 제품군 다변...",
-     "link": "http://www.lkp.news/news/articleView.html?idxno=87549",
-     "t": "2026-12-23T16:58:00+09:00",
-     "by": "lkp.news"
-    }
-   ]
-  },
-  {
    "name": "정리",
    "kind": "정리·수납",
    "count": 3,
@@ -417,26 +391,6 @@
      "link": "https://www.segye.com/newsView/20261223510808?OutUrl=naver",
      "t": "2026-12-23T21:02:00+09:00",
      "by": "segye.com"
-    }
-   ]
-  },
-  {
-   "name": "단열",
-   "kind": "계절 살림",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "JB(주), 에너지 취약계층 지원···노후주택 단열·창호 개선",
-     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230889",
-     "t": "2026-12-24T16:34:00+09:00",
-     "by": "energy-news.co.kr"
-    },
-    {
-     "title": "단열 화재 이중고 서구 쪽방촌 찾은 추경호 시장",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088233",
-     "t": "2026-12-23T16:28:00+09:00",
-     "by": "newsclaim.co.kr"
     }
    ]
   },
@@ -487,22 +441,22 @@
    ]
   },
   {
-   "name": "세제",
+   "name": "섬유유연제",
    "kind": "청소·세탁",
    "count": 2,
    "angles": [],
    "items": [
     {
+     "title": "세탁 기 섬유유연제 칸 물이 차올랐다 한꺼번에 빠지는 원리",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=429711",
+     "t": "2026-12-25T05:26:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
      "title": "세스코, '마이랩 섬유유연제 프리미엄' 출시...세제 잔여물 제거·탈취 ...",
      "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92481",
      "t": "2026-12-24T15:10:00+09:00",
      "by": "niceeconomy.co.kr"
-    },
-    {
-     "title": "푸드뱅크, 세탁 ·주방 세제도 받는다…비누는 문의",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=428574",
-     "t": "2026-12-23T16:12:00+09:00",
-     "by": "vegannews.co.kr"
     }
    ]
   },
@@ -543,26 +497,6 @@
      "link": "https://www.jejusori.net/news/articleView.html?idxno=509637",
      "t": "2026-12-24T13:52:00+09:00",
      "by": "jejusori.net"
-    }
-   ]
-  },
-  {
-   "name": "커튼",
-   "kind": "인테리어·가구",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "“커튼 주름 골이 비뚤어요”… 세로선을 고르게 맞추려면",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=429508",
-     "t": "2026-12-24T22:54:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "“커튼에 집게를 달았을 뿐인데”…초간단 겨울철 방한법",
-     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612231648001&code=8",
-     "t": "2026-12-23T16:49:00+09:00",
-     "by": "lady.khan.co.kr"
     }
    ]
   },
@@ -633,6 +567,20 @@
    ]
   },
   {
+   "name": "단열",
+   "kind": "계절 살림",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "JB(주), 에너지 취약계층 지원···노후주택 단열·창호 개선",
+     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230889",
+     "t": "2026-12-24T16:34:00+09:00",
+     "by": "energy-news.co.kr"
+    }
+   ]
+  },
+  {
    "name": "대청소",
    "kind": "청소·세탁",
    "count": 1,
@@ -673,6 +621,20 @@
      "link": "https://www.wikitree.co.kr/articles/1186451",
      "t": "2026-12-25T22:10:00+09:00",
      "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "세제",
+   "kind": "청소·세탁",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "세스코, '마이랩 섬유유연제 프리미엄' 출시...세제 잔여물 제거·탈취 ...",
+     "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92481",
+     "t": "2026-12-24T15:10:00+09:00",
+     "by": "niceeconomy.co.kr"
     }
    ]
   },
@@ -731,6 +693,22 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=430345",
      "t": "2026-12-26T02:04:00+09:00",
      "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "창틀",
+   "kind": "청소·세탁",
+   "count": 1,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "창틀에 두루마리 휴지를 가져갔더니… 겨울이 행복해졌습니다 [위키 꿀팁 ...",
+     "link": "https://www.wikitree.co.kr/articles/1185495",
+     "t": "2026-12-24T17:52:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   }

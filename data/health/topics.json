@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:10:54.960607+09:00",
+ "updated": "2026-12-26T13:08:37.249132+09:00",
  "topics": [
   {
    "name": "독감",
@@ -45,13 +45,19 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 24,
+   "count": 25,
    "angles": [
     "먹는 법",
     "효능",
     "부작용"
    ],
    "items": [
+    {
+     "title": "“탄수화물 줄이고 혈당도 잡고”…포만감까지 챙기는 ‘이 음식 ’, 뭐...",
+     "link": "https://kormedi.com/?p=2930133",
+     "t": "2026-12-26T13:02:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "“혈압 혈당 걱정된다면 근육도 챙겨야”… 닭고기 말고 먹기 좋은 ‘이...",
      "link": "https://kormedi.com/?p=2930901",
@@ -75,12 +81,6 @@
      "link": "https://www.naeil.com/news/read/613687?ref=naver",
      "t": "2026-12-25T22:38:00+09:00",
      "by": "naeil.com"
-    },
-    {
-     "title": "밥에 ‘이것’ 한 가닥이면 “콜레스테롤·혈당 낮아져”…‘1g에 2만50...",
-     "link": "https://www.sedaily.com/article/20131107?ref=naver",
-     "t": "2026-12-25T20:16:00+09:00",
-     "by": "sedaily.com"
     }
    ]
   },
@@ -210,7 +210,7 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 10,
+   "count": 9,
    "angles": [],
    "items": [
     {
@@ -248,7 +248,7 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 10,
+   "count": 9,
    "angles": [
     "먹는 법"
    ],
@@ -328,13 +328,19 @@
   {
    "name": "대장암",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 8,
    "angles": [
     "부작용",
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "침으로 대장암 위험 예측했더니…검진 참여율 49%서 62%로 증가",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633739",
+     "t": "2026-12-26T12:46:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
     {
      "title": "“대장암 진단 두 달 만에 사망”… 39세 여성, 의외의 증상 ‘요통’ ...",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302639.html",
@@ -358,24 +364,24 @@
      "link": "https://news.knn.co.kr/news/article/196249",
      "t": "2026-12-24T10:34:00+09:00",
      "by": "knn.co.kr"
-    },
-    {
-     "title": "젊은 대장암 증가…20대부터 예방과 관리 필요",
-     "link": "http://kor.theasian.asia/archives/426282",
-     "t": "2026-12-23T22:28:00+09:00",
-     "by": "kor.theasian.asia"
     }
    ]
   },
   {
    "name": "우울증",
    "kind": "질환·증상",
-   "count": 6,
+   "count": 7,
    "angles": [
     "부작용",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설...",
+     "link": "https://www.donga.com/news/Health/article/all/20261224/135263243/2",
+     "t": "2026-12-26T13:01:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "자살은 사회적 재난이라더니…치료저항성 우울증 지원은 사각지대",
      "link": "https://www.news1.kr/bio/welfare-medical/6396745",
@@ -399,12 +405,48 @@
      "link": "https://www.dongascience.com/news/view/81584",
      "t": "2026-12-25T08:01:00+09:00",
      "by": "dongascience.com"
+    }
+   ]
+  },
+  {
+   "name": "면역력",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "효능",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "\"상한 거 먹으면 백신 효과 \"…기안84, 면역력 강화 비법에 경악",
+     "link": "https://www.sportschosun.com/entertainment/2026-12-26/202612260100149600011253",
+     "t": "2026-12-26T12:50:00+09:00",
+     "by": "sportschosun.com"
     },
     {
-     "title": "美 FDA, 환각버섯 성분 우울증 치료제 'COMP360' 우선심사 지정",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633470",
-     "t": "2026-12-24T08:32:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "'아침 최저 -16도'·강풍에 체감온도 '뚝'…면역력 높이는 12월 제철 음식...",
+     "link": "https://www.dailian.co.kr/news/view/1732122/?sc=Naver",
+     "t": "2026-12-26T09:00:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "\"살짝 상한 걸 먹어봐\"…기안84, 면역력 약한 던에게 건넨 소름 끼치는...",
+     "link": "https://www.mydaily.co.kr/page/view/2026122607350423579",
+     "t": "2026-12-26T07:45:00+09:00",
+     "by": "mydaily.co.kr"
+    },
+    {
+     "title": "\"상한 것 먹어봐\" 기안84, '면역력 저하' 던에 저세상 조언",
+     "link": "http://www.osen.co.kr/article/G1112928081",
+     "t": "2026-12-26T02:05:00+09:00",
+     "by": "osen.co.kr"
+    },
+    {
+     "title": "‘나 혼자 산다’ 던, 반신욕+황가오리회 '면역력 관리'",
+     "link": "https://enter.etoday.co.kr/news/view/307180",
+     "t": "2026-12-25T23:10:00+09:00",
+     "by": "enter.etoday.co.kr"
     }
    ]
   },
@@ -443,46 +485,6 @@
      "link": "https://www.sportsseoul.com/news/read/1658392?ref=naver",
      "t": "2026-12-24T06:11:00+09:00",
      "by": "sportsseoul.com"
-    }
-   ]
-  },
-  {
-   "name": "면역력",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "'아침 최저 -16도'·강풍에 체감온도 '뚝'…면역력 높이는 12월 제철 음식...",
-     "link": "https://www.dailian.co.kr/news/view/1732122/?sc=Naver",
-     "t": "2026-12-26T09:00:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "\"살짝 상한 걸 먹어봐\"…기안84, 면역력 약한 던에게 건넨 소름 끼치는...",
-     "link": "https://www.mydaily.co.kr/page/view/2026122607350423579",
-     "t": "2026-12-26T07:45:00+09:00",
-     "by": "mydaily.co.kr"
-    },
-    {
-     "title": "\"상한 것 먹어봐\" 기안84, '면역력 저하' 던에 저세상 조언",
-     "link": "http://www.osen.co.kr/article/G1112928081",
-     "t": "2026-12-26T02:05:00+09:00",
-     "by": "osen.co.kr"
-    },
-    {
-     "title": "‘나 혼자 산다’ 던, 반신욕+황가오리회 '면역력 관리'",
-     "link": "https://enter.etoday.co.kr/news/view/307180",
-     "t": "2026-12-25T23:10:00+09:00",
-     "by": "enter.etoday.co.kr"
-    },
-    {
-     "title": "나혼자산다 던, 면역력 관리법 공개 ＃나혼산",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612250148",
-     "t": "2026-12-25T13:16:00+09:00",
-     "by": "bntnews.co.kr"
     }
    ]
   },
@@ -625,6 +627,42 @@
    ]
   },
   {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "에 좋은",
+    "부작용",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "\"오메가3 먹었더니 콜레스테롤 수치 올랐다?\"…약사가 짚은 오해와 주의...",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924237",
+     "t": "2026-12-26T12:34:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "장윤정, 콜레스테롤 수치 낮추려 “1년 안 먹었다”는 음식… 뭐야?",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302008.html",
+     "t": "2026-12-26T08:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "밥에 ‘이것’ 한 가닥이면 “콜레스테롤·혈당 낮아져”…‘1g에 2만50...",
+     "link": "https://www.sedaily.com/article/20131107?ref=naver",
+     "t": "2026-12-25T20:16:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "“콜레스테롤 낮추는 효과 확인”… ‘세계에서 가장 비싼’ 향신료 사...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401939.html",
+     "t": "2026-12-24T15:31:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "고혈압",
    "kind": "질환·증상",
    "count": 3,
@@ -729,35 +767,6 @@
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746697&ref=A",
      "t": "2026-12-23T19:59:00+09:00",
      "by": "kbs.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "에 좋은",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "장윤정, 콜레스테롤 수치 낮추려 “1년 안 먹었다”는 음식… 뭐야?",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302008.html",
-     "t": "2026-12-26T08:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "밥에 ‘이것’ 한 가닥이면 “콜레스테롤·혈당 낮아져”…‘1g에 2만50...",
-     "link": "https://www.sedaily.com/article/20131107?ref=naver",
-     "t": "2026-12-25T20:16:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "“콜레스테롤 낮추는 효과 확인”… ‘세계에서 가장 비싼’ 향신료 사...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401939.html",
-     "t": "2026-12-24T15:31:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },

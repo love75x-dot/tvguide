@@ -1,12 +1,12 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-26 12:10 (한국 시간)
+갱신: 2026-12-26 13:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **손흥민** (축구, 기사 77건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **이강인** (축구, 기사 59건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
-- **김민재** (축구, 기사 44건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상, 이적·계약
+- **이강인** (축구, 기사 60건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
+- **김민재** (축구, 기사 45건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상, 이적·계약
 - **K리그** (축구, 기사 36건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과, 부상
 - **오현규** (축구, 기사 32건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **김연경** (배구, 기사 25건) · 많이 다룬 방향: 대표팀, 이적·계약
+- **김연경** (배구, 기사 26건) · 많이 다룬 방향: 대표팀, 이적·계약
 - **KBO** (야구, 기사 23건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **KBL** (농구, 기사 21건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
 - **이정현** (농구, 기사 20건) · 많이 다룬 방향: 대표팀, 경기 결과
@@ -23,9 +23,9 @@
    - 자리 바꾼 케트진스키, 돌아온 정지석…대한항공 5연승 비결 https://www.hani.co.kr/arti/sports/volleyball/1293738.html
    - 좌 134점+우 134점…케트진스키 제자리 찾자 대한항공도 제자리 [발리볼... https://www.donga.com/news/Sports/article/all/20261225/135268251/1
 2. **이강인** (언론사 25곳)
+   - 2026년 韓 축구, 끝까지 정말 한숨 뿐…에이스 이강인 마저 혹평, “90분... https://www.spotvnews.co.kr/news/articleView.html?idxno=1026923
    - 번뜩이는 이강인 , 아쉬운 기복… 西 매체 “90분 내내 영향력 유지 어려... https://www.sportsworldi.com/newsView/20261226502616
    - "한 시즌 10골 넣은 적 없다" 따끔 지적, 이강인 '2027년 과제' 받았다..... http://www.osen.co.kr/article/G1112928128
-   - 이강인이 대단한 거였다...'亞 올해의 유망주' 日 특급 결국 버려진다,... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102835
 3. **선두** (언론사 21곳)
    - '실바 19점·팀 블로킹 10-2 압도' GS칼텍스, 정관장 3-0 완승으로 선두... https://www.maniareport.com/view.php?ud=2026122608203555016cf2d78c68_19
    - '승점 26 동률' 현대캐피탈·한국전력, 26일 천안 단독 선두 격돌 https://www.jemin.com/news/articleView.html?idxno=855256
@@ -38,12 +38,28 @@
    - 프로 배구 GS칼텍스, 71분만에 정관장 완파 http://www.yonhapnewstv.co.kr/news/MYH20261226104036vd9
    - [게임노트] '범실 단 3개' GS칼텍스, '범실 23개 쏟아낸' 정관장에 3-0 완... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378656
    - '실바 19점·팀 블로킹 10-2 압도' GS칼텍스, 정관장 3-0 완승으로 선두... https://www.maniareport.com/view.php?ud=2026122608203555016cf2d78c68_19
-6. **크리스마스** (언론사 12곳)
+6. **크리스마스** (언론사 13곳)
+   - 아이딧, 크리스마스 팬 파티 개최…팬들과 뜨겁게 달굴 연말 https://www.news1.kr/entertain/music/6399033
+   - 아이딧, 오늘 크리스마스 팬 파티 개최…연세대서 팬들과 만난다 https://www.sportsworldi.com/newsView/20261226502640
    - 아이딧, 오늘 크리스마스 팬 파티 개최 https://www.bntnews.co.kr/article/view/bnt202612260058
-   - 아이딧, 26일 팬 파티 개최…'FLY!' 크리스마스 버전 안무 영상 예열 https://mhnse.com/news/articleView.html?idxno=1752507
-   - 이강인 충격의 크리스마스 성적표! 혹독한 악평 "경기 중 사라지는 시간... https://www.sportschosun.com/football/2026-12-25/202612260100148470011166
 
 ## 최근 24시간 스포츠 소식
+- 김연경 “어디까지 낮추려는 것인지”…여자배구 샐러리캡 축소에 강소... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186539
+- [ 프로농구 ] "연승은 있어도 연패는 없다" 한국가스공사, 홈에서 2연승 도... (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=735423
+- 유세리 치어리더 '바비인형 몸매의 산타걸'[엑's 숏폼] (xportsnews.com) https://www.xportsnews.com/article/2232455
+- "61.5%에서 46.2%로 수직 낙하"… 2026년 韓 축구, 2018년 이후 8년 만에 ... (fnnews.com) https://www.fnnews.com/news/202612261217371536
+- “문현빈 아버지와도 통화하고…(애리조나)데리고 가려고” 한화가 팍팍... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122612391846690
+- 뮌헨이 세 번 뽑은 수비수…성남FC, U-23 대표 장석환 영입 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01312006645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 한국은 '2년 연속' 최고 선수, 스페인은 "그리즈만 축구화 닦는 수준"..... (osen.co.kr) http://www.osen.co.kr/article/G1112928068
+- '20위' 맨체스터 유나이티드서 경질되더니…19위 입스위치 복귀도 무산... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102837
+- 김민재 “형이 떠나고 달라진 건 없다”…故 이선균 3주기 추모하며 마... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261226502796
+- 성남, 멀티플레이어 수비수 장석환 영입 (sportsseoul.com) https://www.sportsseoul.com/news/read/1658808?ref=naver
+- 아이딧, 크리스마스 팬 파티 개최…팬들과 뜨겁게 달굴 연말 (news1.kr) https://www.news1.kr/entertain/music/6399033
+- 양현준 대반전! EPL서 잠재력 폭발 리버풀 출신 '특급 유망주' 복귀 추진... (sportschosun.com) https://www.sportschosun.com/football/2026-12-26/202612260100149380011239
+- 2026년 韓 축구, 끝까지 정말 한숨 뿐…에이스 이강인 마저 혹평, “90분... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1026923
+- 아이딧, 오늘 크리스마스 팬 파티 개최…연세대서 팬들과 만난다 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261226502640
+- '계약금만 150억 받는 시대' 골글 유격수 다년 계약, 현실 가능성 있을까 (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-26/202612260100149500011246
+- 50억→124억→80억→310억, 유격수 몸값 천정부지 상승!…'골든글러브' ... (xportsnews.com) https://www.xportsnews.com/article/2232451
 - 김하성 75% 삭감·롯데는 170억 투자…스포츠계 뼈아픈 계약들 [머니볼] (dailian.co.kr) https://www.dailian.co.kr/news/view/1732151/?sc=Naver
 - “공격 해법 제시하지만, 거의 관여 못하기도”…1484분 중용에도 이강... (isplus.com) https://isplus.com/article/view/isp202612260004
 - "슛 안 던지면 감독님이 더 화내신다" 3점슛 성공률 40% 넘긴 200㎝ 포워... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/26/2026122611320635252
@@ -58,19 +74,3 @@
 - ‘실패작’ 래빗 R1의 반전 카드…막대그림이 앱 된다 (coinreaders.com) http://coinreaders.com/281305
 - [오피셜] '뮌헨이 찍었던 재능' U-23 국대 출신 장석환, 성남 유니폼 입... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1752582
 - “수비진에 안정감 더할 검증 자원” 성남FC, U-23 대표 출신 왼발 수비... (monsterzym.com) https://news.monsterzym.com/index.php?mid=sports_asia&type=main&document_srl=10456701
-- [오피셜] 드디어 손흥민 우승 한 풀어주나… LAFC 파격 승부수, 4개월짜... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102834
-- 전현무계획5, 남양주 보리밥·흑돼지·도나스 맛집 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612260099
-- 100억 넘게 요구했던 아르헨티나, 메시 없는 지금은? (dailian.co.kr) https://www.dailian.co.kr/news/view/1732142/?sc=Naver
-- "설레기도 하고, 두렵기도"…65억 우승 포수 50억에 떠났다, 이제 이 선... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553815368
-- 24승 무패 신화에 상처 입혔던 신인과 한솥밥…다나카도 상상 못 했던 스... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1752574
-- 듀란트와 종신계약 '전격 해지'→공개저격 브라운은 '中 안타'행... '위기... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/26/2026122610145778381
-- "한 시즌 10골 넣은 적 없다" 따끔 지적, 이강인 '2027년 과제' 받았다..... (osen.co.kr) http://www.osen.co.kr/article/G1112928128
-- 'MVP 김도영·라이벌 안우진 다 제쳤다' 곽빈, 연봉 10억 고지 선점… 6... (fnnews.com) https://www.fnnews.com/news/202612261134134831
-- 이강인이 대단한 거였다...'亞 올해의 유망주' 日 특급 결국 버려진다,... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102835
-- "잠재력 아직 못 터뜨렸다"… 西 언론이 매긴 이강인 중간 성적표는 '기... (fnnews.com) https://www.fnnews.com/news/202612261132508922
-- ' 이강인 은 기대 이하, 그리말도는 최고 영입'…아틀레티코 시즌 전반기... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122608375283457
-- 꼴찌인데도 맨유는 맨유네...'라리가 17 경기 9골 1도움' 스페인 국가대... (goal.com) https://www.goal.com/kr/뉴스/a/blt835afb10efdff408
-- "2027-28시즌부터 폴란드로 돌아갑니다" 日 SV리그 뛰고있는 쿠렉 향후 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122611291500100
-- NC 구단 관계자, "권희동 선수 측과 2차례 만났으며 계속 협상 중에 있다... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1752569
-- DN 수퍼스, 아시안게임 금메달 이끈 '히라이' 강동훈 총 감독 선임 (fomos.kr) https://www.fomos.kr/redirect/news_view?news_cate_id=39&entry_id=158518
-- '시즌 9호 코리안 특급' 오현규 토트넘 이적 급물살? 감독 파격 발언 "돈... (sportschosun.com) https://www.sportschosun.com/football/2026-12-26/202612260100149230011231

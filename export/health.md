@@ -1,23 +1,30 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-26 12:10 (한국 시간)
+갱신: 2026-12-26 13:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 49건) · 많이 다룬 방향: 부작용, 에 좋은
-- **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
+- **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
 - **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법
 - **염증** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 효능
 - **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
-- **다이어트** (운동·생활, 기사 10건)
-- **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법
+- **다이어트** (운동·생활, 기사 9건)
+- **단백질** (영양제, 기사 9건) · 많이 다룬 방향: 먹는 법
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
-- **대장암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **우울증** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 먹는 법
+- **대장암** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **우울증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법
+- **면역력** (질환·증상, 기사 6건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **유산균** (영양제, 기사 6건)
-- **면역력** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은
 - **걷기** (운동·생활, 기사 4건) · 많이 다룬 방향: 효능
 - **당뇨** (질환·증상, 기사 4건)
 - **우유** (식품·제철, 기사 4건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
 
 ## 최근 24시간 건강 소식
+- “탄수화물 줄이고 혈당도 잡고”…포만감까지 챙기는 ‘이 음식 ’, 뭐... (kormedi.com) https://kormedi.com/?p=2930133
+- 우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설... (donga.com) https://www.donga.com/news/Health/article/all/20261224/135263243/2
+- "상한 거 먹으면 백신 효과 "…기안84, 면역력 강화 비법에 경악 (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-26/202612260100149600011253
+- 침으로 대장암 위험 예측했더니…검진 참여율 49%서 62%로 증가 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633739
+- "오메가3 먹었더니 콜레스테롤 수치 올랐다?"…약사가 짚은 오해와 주의... (newsis.com) https://www.newsis.com/view/NISX20261226_0003924237
+- 평택시 건강조사 응답자 72% '운동 부족'…내년 성인 운동 지원 확대 추... (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726824
+- 밤에도 밝은 동네 살수록 뇌 노화 빨라질 수 있다…췌장·장도 영향 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633778
 - 난임 남성, 암·당뇨병에도 취약⋯고환암 위험 2배 (kormedi.com) https://kormedi.com/?p=2931545
 - “생리는 하는데 갱년기 증상이?”… 중년 여성에 나타난 변화, 알고 보... (kormedi.com) https://kormedi.com/?p=2924245
 - 신장암, 이제 ‘부분절제’로…신장 기능은 지킨다 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612261158013?pt=nv
@@ -41,10 +48,3 @@
 - 독감 대유행... 겨울철 건강 한 아침 생활 습관 제안 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792685
 - ‘다큐프라임’ 김혜연, 100세까지 현역으로! 연골 건강 관리법 (enews.imbc.com) http://enews.imbc.com/News/RetrieveNewsInfo/529403
 - '아침 최저 -16도'·강풍에 체감온도 '뚝'…면역력 높이는 12월 제철 음식... (dailian.co.kr) https://www.dailian.co.kr/news/view/1732122/?sc=Naver
-- 건강검진 결과지 ‘경계’를 경계하라 (khan.co.kr) https://www.khan.co.kr/article/202612260900025
-- '발 썩는 병'으로 알았던 '이 질환'…작은 상처에서 시작한다 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/26/2026122414462450651
-- [청년발언대] 폭염·홍수 넘어 건강·일자리까지 흔드는 '온난화'…한국... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231639
-- "부정맥 환자, 운동해도 될까?"… 심방세동 환자 운동 효과 주목 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71911
-- 새해 다짐은 다이어트 부터…식품업계, '작심삼일' 수요 잡기 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026122412245411467
-- [요즘 북한은] “양파·무로 건강관리”…현대식 채소상점도 소개 외 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748768&ref=A
-- “혈압 혈당 걱정된다면 근육도 챙겨야”… 닭고기 말고 먹기 좋은 ‘이... (kormedi.com) https://kormedi.com/?p=2930901

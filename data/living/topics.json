@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:10:54.960607+09:00",
+ "updated": "2026-12-26T13:08:37.249132+09:00",
  "topics": [
   {
    "name": "김장",
@@ -44,7 +44,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 45,
+   "count": 42,
    "angles": [
     "주의",
     "절약",
@@ -86,7 +86,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 43,
+   "count": 41,
    "angles": [
     "절약",
     "주의"
@@ -127,13 +127,19 @@
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 13,
+   "count": 14,
    "angles": [
     "주의",
     "방법",
     "추천"
    ],
    "items": [
+    {
+     "title": "과천시 \"강추위에 외출 자제· 동파 주의\"",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924309",
+     "t": "2026-12-26T12:22:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "대구 영하 10도 이하 추위에 생활안전 출동 2배 이상…동파·화재 주의",
      "link": "https://www.news1.kr/local/daegu-gyeongbuk/6399012",
@@ -157,19 +163,13 @@
      "link": "https://www.rapportian.com/news/articleView.html?idxno=244105",
      "t": "2026-12-25T18:28:00+09:00",
      "by": "rapportian.com"
-    },
-    {
-     "title": "포항제철소, 한파 대응체계 가동…작업 전 건강 확인부터 설비 동파 예...",
-     "link": "https://www.ajunews.com/view/20261225020408275",
-     "t": "2026-12-25T05:02:00+09:00",
-     "by": "ajunews.com"
     }
    ]
   },
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 8,
+   "count": 7,
    "angles": [],
    "items": [
     {
@@ -320,6 +320,12 @@
    ],
    "items": [
     {
+     "title": "[위키꿀팁] 딸기 씻는 법과 냉장 보관, '소금물'·식초물 비율 정리",
+     "link": "https://www.wikitree.co.kr/articles/1186535",
+     "t": "2026-12-26T12:38:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
      "title": "[위키꿀팁] '우엉' 갈변 막는 법, 물에 담그는 시간과 손질 순서 정리",
      "link": "https://www.wikitree.co.kr/articles/1186374",
      "t": "2026-12-25T12:40:00+09:00",
@@ -336,12 +342,6 @@
      "link": "https://www.chosun.com/economy/2026/12/23/CKEJHXYMQZELPCBJKWNDJSAORE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "t": "2026-12-23T14:02:00+09:00",
      "by": "chosun.com"
-    },
-    {
-     "title": "물건 찾는 데만 하루 40분…한국인 정리 습관 어떻길래",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230071&t=NN",
-     "t": "2026-12-23T12:33:00+09:00",
-     "by": "wowtv.co.kr"
     }
    ]
   },

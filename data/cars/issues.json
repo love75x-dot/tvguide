@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:10:54.960607+09:00",
+ "updated": "2026-12-26T13:08:37.249132+09:00",
  "car": [
   {
    "name": "전기차",
@@ -39,7 +39,7 @@
   },
   {
    "name": "현대차",
-   "count": 39,
+   "count": 38,
    "items": [
     {
      "title": "자율주행 시범지구 지정권 얻은 제주… 현대차·쏘카와 운행 확대 추진",
@@ -75,7 +75,7 @@
   },
   {
    "name": "자율주행",
-   "count": 27,
+   "count": 26,
    "items": [
     {
      "title": "테슬라 '무인 자율주행 ' 사이버캡, 개인 소유주에 첫 인도",
@@ -147,8 +147,14 @@
   },
   {
    "name": "로봇",
-   "count": 19,
+   "count": 20,
    "items": [
+    {
+     "title": "로봇 장난감 사왔는데…장흥 삼남매 부모, 성탄절 선물 사러 나갔다 참...",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098528",
+     "t": "2026-12-26T12:13:00+09:00",
+     "by": "jnilbo.com"
+    },
     {
      "title": "로봇· 자율주행 에 미래 건 현대차그룹…정의선 2년 연속 CES행에 쏠리는...",
      "link": "https://www.ddaily.co.kr/page/view/2026122321495860815",
@@ -172,12 +178,6 @@
      "link": "https://www.segye.com/newsView/20261224511588?OutUrl=naver",
      "t": "2026-12-26T06:03:00+09:00",
      "by": "segye.com"
-    },
-    {
-     "title": "삼성·LG·현대차, 'AI·로봇'으로 새해 연다!",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612260551503849",
-     "t": "2026-12-26T05:51:00+09:00",
-     "by": "ytn.co.kr"
     }
    ]
   },
@@ -221,8 +221,14 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 21,
+   "count": 20,
    "items": [
+    {
+     "title": "오토바이 사고 신고 뒤 소주 한 병…30대 징역 8개월·집유 2년",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793267",
+     "t": "2026-12-26T12:40:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "무면허 오토바이 음주운전 30대男… 소주 한병 ‘술타기’로 집행유예",
      "link": "https://www.kmib.co.kr/article/20261226500024",
@@ -246,12 +252,6 @@
      "link": "https://www.hankyung.com/article/2026122629097",
      "t": "2026-12-26T09:07:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "오토바이 사고 현장서 음주 의심받자 '술타기'…30대 집유",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922733",
-     "t": "2026-12-26T09:05:00+09:00",
-     "by": "newsis.com"
     }
    ]
   }

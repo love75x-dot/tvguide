@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T19:10:54.758347+09:00",
+ "updated": "2026-12-26T20:10:55.562092+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 26,
+   "count": 25,
    "angles": [],
    "items": [
     {
@@ -42,7 +42,7 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 22,
+   "count": 21,
    "angles": [
     "먹는 법",
     "효능",
@@ -84,7 +84,7 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 17,
+   "count": 16,
    "angles": [
     "먹는 법",
     "부작용",
@@ -203,46 +203,6 @@
    ]
   },
   {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 9,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "리만코리아, 식물성 단백질 ‘핏 쉐이크 스틱’ 리뉴얼 출시…휴대성·...",
-     "link": "https://www.segye.com/newsView/20261225502791?OutUrl=naver",
-     "t": "2026-12-26T05:54:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "우울증 환자 뇌, 단백질 '양' 아닌 '결합 방식' 달랐다",
-     "link": "https://www.dongascience.com/news/view/81584",
-     "t": "2026-12-25T08:01:00+09:00",
-     "by": "dongascience.com"
-    },
-    {
-     "title": "아침마다 삶은 달걀 2개 먹었는데…단백질 부족하다고?",
-     "link": "https://www.segye.com/newsView/20261225500650?OutUrl=naver",
-     "t": "2026-12-25T05:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "아침마다 삶은 달걀 2개 먹었는데…단백질 63%만 채웠다",
-     "link": "https://www.segye.com/newsView/20261225500650?OutUrl=naver",
-     "t": "2026-12-25T05:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "근감소증 평가 지표 후보, 혈중 단백질 'PLAT' 발굴",
-     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60576",
-     "t": "2026-12-24T18:14:00+09:00",
-     "by": "koreahealthlog.com"
-    }
-   ]
-  },
-  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 8,
@@ -283,44 +243,42 @@
    ]
   },
   {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 7,
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 8,
    "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은"
+    "먹는 법"
    ],
    "items": [
     {
-     "title": "침으로 대장암 위험 예측했더니…검진 참여율 49%서 62%로 증가",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633739",
-     "t": "2026-12-26T12:46:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "리만코리아, 식물성 단백질 ‘핏 쉐이크 스틱’ 리뉴얼 출시…휴대성·...",
+     "link": "https://www.segye.com/newsView/20261225502791?OutUrl=naver",
+     "t": "2026-12-26T05:54:00+09:00",
+     "by": "segye.com"
     },
     {
-     "title": "“대장암 진단 두 달 만에 사망”… 39세 여성, 의외의 증상 ‘요통’ ...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302639.html",
-     "t": "2026-12-26T06:02:00+09:00",
-     "by": "health.chosun.com"
+     "title": "우울증 환자 뇌, 단백질 '양' 아닌 '결합 방식' 달랐다",
+     "link": "https://www.dongascience.com/news/view/81584",
+     "t": "2026-12-25T08:01:00+09:00",
+     "by": "dongascience.com"
     },
     {
-     "title": "‘초가공식품’ 먹으면 대장암 위험?…‘통곡물’ 빵·시리얼의 반전",
-     "link": "https://www.nongmin.com/article/20261221500479",
-     "t": "2026-12-25T14:36:00+09:00",
-     "by": "nongmin.com"
+     "title": "아침마다 삶은 달걀 2개 먹었는데…단백질 부족하다고?",
+     "link": "https://www.segye.com/newsView/20261225500650?OutUrl=naver",
+     "t": "2026-12-25T05:02:00+09:00",
+     "by": "segye.com"
     },
     {
-     "title": "서울송도병원, 대장암 4기 면역세포 임상 연구 본격화…말기 대장암 치료...",
-     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46490",
-     "t": "2026-12-24T12:12:00+09:00",
-     "by": "hemophilia.co.kr"
+     "title": "아침마다 삶은 달걀 2개 먹었는데…단백질 63%만 채웠다",
+     "link": "https://www.segye.com/newsView/20261225500650?OutUrl=naver",
+     "t": "2026-12-25T05:02:00+09:00",
+     "by": "segye.com"
     },
     {
-     "title": "[ 건강 365]-대장암",
-     "link": "https://news.knn.co.kr/news/article/196249",
-     "t": "2026-12-24T10:34:00+09:00",
-     "by": "knn.co.kr"
+     "title": "근감소증 평가 지표 후보, 혈중 단백질 'PLAT' 발굴",
+     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60576",
+     "t": "2026-12-24T18:14:00+09:00",
+     "by": "koreahealthlog.com"
     }
    ]
   },
@@ -362,6 +320,48 @@
      "link": "https://www.dongascience.com/news/view/81584",
      "t": "2026-12-25T08:01:00+09:00",
      "by": "dongascience.com"
+    }
+   ]
+  },
+  {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "침으로 대장암 위험 예측했더니…검진 참여율 49%서 62%로 증가",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633739",
+     "t": "2026-12-26T12:46:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "“대장암 진단 두 달 만에 사망”… 39세 여성, 의외의 증상 ‘요통’ ...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302639.html",
+     "t": "2026-12-26T06:02:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "‘초가공식품’ 먹으면 대장암 위험?…‘통곡물’ 빵·시리얼의 반전",
+     "link": "https://www.nongmin.com/article/20261221500479",
+     "t": "2026-12-25T14:36:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "서울송도병원, 대장암 4기 면역세포 임상 연구 본격화…말기 대장암 치료...",
+     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46490",
+     "t": "2026-12-24T12:12:00+09:00",
+     "by": "hemophilia.co.kr"
+    },
+    {
+     "title": "[ 건강 365]-대장암",
+     "link": "https://news.knn.co.kr/news/article/196249",
+     "t": "2026-12-24T10:34:00+09:00",
+     "by": "knn.co.kr"
     }
    ]
   },
@@ -552,32 +552,6 @@
    ]
   },
   {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145977",
-     "t": "2026-12-24T10:42:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "가정혈압 측정은 고혈압 관리의 시작",
-     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=601660",
-     "t": "2026-12-23T22:54:00+09:00",
-     "by": "gnmaeil.com"
-    },
-    {
-     "title": "약 대신 과일·채소 처방?…고혈압 환자 혈압 개선 가능성",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633458",
-     "t": "2026-12-23T19:18:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "노로바이러스",
    "kind": "질환·증상",
    "count": 3,
@@ -630,30 +604,22 @@
    ]
   },
   {
-   "name": "지방간",
+   "name": "고혈압",
    "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
+   "count": 2,
+   "angles": [],
    "items": [
     {
-     "title": "지방간 환자, 혈액검사 속 '이 수치' 높으면 사망 위험 45%↑",
-     "link": "https://www.sportschosun.com/life/2026-12-25/202612250100145030010883",
-     "t": "2026-12-25T10:52:00+09:00",
-     "by": "sportschosun.com"
+     "title": "당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할...",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145977",
+     "t": "2026-12-24T10:42:00+09:00",
+     "by": "medisobizanews.com"
     },
     {
-     "title": "지방간 환자, GLP-1 치료제 사용 시 심혈관질환 위험 28% 낮아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633556",
-     "t": "2026-12-24T19:08:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "[건강K] 간이 보내는 경고 ‘지방간’…발견부터 치료까지",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8746697&ref=A",
-     "t": "2026-12-23T19:59:00+09:00",
-     "by": "kbs.co.kr"
+     "title": "가정혈압 측정은 고혈압 관리의 시작",
+     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=601660",
+     "t": "2026-12-23T22:54:00+09:00",
+     "by": "gnmaeil.com"
     }
    ]
   },
@@ -701,6 +667,26 @@
    ]
   },
   {
+   "name": "대상포진",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "[100세 처방전] \"물집은 사라졌는데 통증은 3년째\"…대상포진, 조기 치료...",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690122.html",
+     "t": "2026-12-26T19:35:00+09:00",
+     "by": "tvchosun.com"
+    },
+    {
+     "title": "대상포진 앓은 노인, 1년 내 암 진단율 높았다… 미뤄둔 검진 꼭 받아라",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302794.html",
+     "t": "2026-12-24T01:01:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 2,
@@ -743,26 +729,6 @@
    ]
   },
   {
-   "name": "위암",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "헬리코박터균 부착 막는 백신 개발…동물실험서 위암 발생 완전 차단",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633571",
-     "t": "2026-12-24T18:58:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "임핀지, LS-SCLC 급여확대 암질심 통과…위암·방광암은 '자료보완'",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552014",
-     "t": "2026-12-23T19:48:00+09:00",
-     "by": "kpanews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "유방암",
    "kind": "질환·증상",
    "count": 2,
@@ -781,6 +747,28 @@
      "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2458357",
      "t": "2026-12-24T07:20:00+09:00",
      "by": "ccdailynews.com"
+    }
+   ]
+  },
+  {
+   "name": "지방간",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "지방간 환자, 혈액검사 속 '이 수치' 높으면 사망 위험 45%↑",
+     "link": "https://www.sportschosun.com/life/2026-12-25/202612250100145030010883",
+     "t": "2026-12-25T10:52:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "지방간 환자, GLP-1 치료제 사용 시 심혈관질환 위험 28% 낮아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633556",
+     "t": "2026-12-24T19:08:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },

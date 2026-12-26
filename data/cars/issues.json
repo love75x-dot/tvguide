@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T19:10:54.758347+09:00",
+ "updated": "2026-12-26T20:10:55.562092+09:00",
  "car": [
   {
    "name": "전기차",
-   "count": 37,
+   "count": 35,
    "items": [
     {
      "title": "유럽 전기차 판매 첫 300만 대 돌파…내연기관차 시장 위축",
@@ -42,6 +42,12 @@
    "count": 26,
    "items": [
     {
+     "title": "제주 자율주행 상용화 박차.. 道, 현대차·쏘카 등 5개 기업과 MOU",
+     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69171?feed=na",
+     "t": "2026-12-26T19:50:00+09:00",
+     "by": "jibs.co.kr"
+    },
+    {
      "title": "자율주행 시범지구 지정권 얻은 제주… 현대차·쏘카와 운행 확대 추진",
      "link": "https://www.fnnews.com/news/202612260852039362",
      "t": "2026-12-26T08:58:00+09:00",
@@ -64,12 +70,42 @@
      "link": "https://biz.heraldcorp.com/article/10980113?ref=naver",
      "t": "2026-12-26T08:00:00+09:00",
      "by": "biz.heraldcorp.com"
+    }
+   ]
+  },
+  {
+   "name": "화재",
+   "count": 23,
+   "items": [
+    {
+     "title": "성탄절 화재 로 삼남매 잃은 부모에…장흥군, 최대 1천만원 지원금 지급...",
+     "link": "https://biz.heraldcorp.com/article/10980640?ref=naver",
+     "t": "2026-12-26T19:21:00+09:00",
+     "by": "biz.heraldcorp.com"
     },
     {
-     "title": "EU 하이브리드차 '하드 쿼터' 막 올랐다… 현대차 ·기아, HEV·현지화 승부...",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308853",
-     "t": "2026-12-26T07:00:00+09:00",
-     "by": "financialpost.co.kr"
+     "title": "과자와 로봇 장난감 사들고 돌아왔지만…성탄절 화재 로 세 남매 잃은 부...",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61116",
+     "t": "2026-12-26T16:57:00+09:00",
+     "by": "weekly.chosun.com"
+    },
+    {
+     "title": "“방학 끝나도 친구 못 만나?”…'장흥 화재 ' 세남매 빈소 눈물바다",
+     "link": "https://www.wikitree.co.kr/articles/1186564",
+     "t": "2026-12-26T16:28:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "장흥서 주택 화재 로 삼남매 숨져… 부모 외출 중 참변",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793374",
+     "t": "2026-12-26T16:12:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "장흥 삼남매 화재 로 참변 '돌봄·안전 사각지대' 조명…1930년 목조가옥...",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=100535",
+     "t": "2026-12-26T15:54:00+09:00",
+     "by": "eroun.net"
     }
    ]
   },
@@ -110,44 +146,8 @@
    ]
   },
   {
-   "name": "화재",
-   "count": 22,
-   "items": [
-    {
-     "title": "과자와 로봇 장난감 사들고 돌아왔지만…성탄절 화재 로 세 남매 잃은 부...",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61116",
-     "t": "2026-12-26T16:57:00+09:00",
-     "by": "weekly.chosun.com"
-    },
-    {
-     "title": "“방학 끝나도 친구 못 만나?”…'장흥 화재 ' 세남매 빈소 눈물바다",
-     "link": "https://www.wikitree.co.kr/articles/1186564",
-     "t": "2026-12-26T16:28:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "장흥서 주택 화재 로 삼남매 숨져… 부모 외출 중 참변",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793374",
-     "t": "2026-12-26T16:12:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "장흥 삼남매 화재 로 참변 '돌봄·안전 사각지대' 조명…1930년 목조가옥...",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=100535",
-     "t": "2026-12-26T15:54:00+09:00",
-     "by": "eroun.net"
-    },
-    {
-     "title": "크리스마스 선물 사러 간 사이…장흥 세 남매 화재 비극",
-     "link": "https://www.chosun.com/national/national_general/2026/12/26/44I6UCCQSNBUJG34PQ6SHODCSA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-26T15:01:00+09:00",
-     "by": "chosun.com"
-    }
-   ]
-  },
-  {
    "name": "로봇",
-   "count": 21,
+   "count": 20,
    "items": [
     {
      "title": "[PRESS] AI와 1년 간의 동거 - 로봇이 아닙니다 [도서]",
@@ -221,7 +221,7 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 19,
+   "count": 18,
    "items": [
     {
      "title": "오토바이 사고 신고 뒤 소주 한 병…30대 징역 8개월·집유 2년",

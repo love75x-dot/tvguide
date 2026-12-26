@@ -1,7 +1,6 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-26 19:10 (한국 시간)
+갱신: 2026-12-26 20:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- 장나라, 父이혼소송 하려는 김혜윤에 "상간남 권해효가 내 친부" ('굿... (기사 10건) https://news.nate.com/view/20261225n13835
 - '내일 재혼' 서인영, 퉁퉁 부은 눈에 쌍꺼풀 수술 결심 "안 그래도 다... (기사 4건) https://news.nate.com/view/20261225n13468
 - '45세 새신부' 김자연, 70세 ♥삼성전자 고문 남편과 첫 크리스마스…... (기사 9건) https://news.nate.com/view/20261225n12538
 - "기괴하다" 김원효, 영정사진 앞 셀카 올렸다가…추모 방식 두고 갑론을박 (기사 6건) https://news.nate.com/view/20261225n11315
@@ -10,46 +9,47 @@
 - '100억 재산설' 곽튜브, 전현무 앞 '600만원 한우 회식비' 내기서 패배 ... (기사 3건) https://news.nate.com/view/20261225n13745
 - 이선민 빽빽해진 머리, 모발 이식 5일차 고백에 구성환도 실토 "난 두피 타... (기사 9건) https://news.nate.com/view/20261225n13988
 - '가요대전' 시작부터 음향 사고…블랙핑크 지수, MC 등장 후 "라우럴" (기사 2건) https://news.nate.com/view/20261225n10761
-- 이영지 운전면허 무려 10수 굴욕, 결국 1종 포기→2종 바꿔 "한 방에 합격"... (기사 2건) https://news.nate.com/view/20261225n13744
+- 이영지 운전면허 무려 10수 굴욕, 결국 1종 포기→2종 바꿔 "한 방에 합격"... (기사 3건) https://news.nate.com/view/20261225n13744
 - "그만 무시해, 기분 안 좋다" 기안84, 코드쿤스트에 경고 (기사 1건) https://news.nate.com/view/20261226n00267
 - '김태희 동생' 이완, 얼마 만이야…'임신' ♥이보미와 달달한 투샷 근... (기사 2건) https://news.nate.com/view/20261226n01074
 - 서인영 오늘 교회에서 결혼 한다…6살 연상 사업가 (기사 6건) https://news.nate.com/view/20261226n00017
 - "헤어지면 죽을 것" 이관희, ♥유시은과 결혼각…3160만원 커플템 이유 있... (기사 1건) https://news.nate.com/view/20261226n01310
+- "가인 맞아?" 망사스타킹에 피어싱 '파격'…17년 만에 '시건방춤' 깜짝 (기사 2건) https://news.nate.com/view/20261226n01897
 - [전문] 김민재, 故 이선균 사망 전날 밤 통화했다…3주기 앞두고 공개... (기사 1건) https://news.nate.com/view/20261226n02343
-- 19㎏ 뺀 61세 오은영, 사자머리 대신 비니…32년전 '그알' 속 20대 모습은? (기사 1건) https://news.nate.com/view/20261226n01301
 - '박시은♥' 진태현, 결혼 11년만 깊은 참회…"거짓·교만으로 지내왔다... (기사 1건) https://news.nate.com/view/20261226n03003
 - 두 번 이혼 이지현, 5살 남아 여탕 금지 '칼 같은 법안' 고충있다 "얼마나 ... (기사 1건) https://news.nate.com/view/20261226n03257
 - '英 배우♥' 백진경, 3년 난임 끝에 얻은 딸 공개…'임신' 가비도 축하 (기사 2건) https://news.nate.com/view/20261226n01014
 - 덱스, 6개월 만에 유튜브 복귀 "은퇴할 생각 전혀 없다" (기사 1건) https://news.nate.com/view/20261226n03552
+- '김준호♥'김지민, 출산 40일 전 고충…"숨이 많이 차" (기사 4건) https://news.nate.com/view/20261226n04039
 
 ## 최근 연예 기사
-- "영화보다 웃기고 원작에 충실"…'해리포터' 드라마에 팬들 호평 (아주경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rSFUwLUtFVFpMTy1zVXBsSTdtSk5iMklvWlRQdTlDOTlERDQ5VVIyaWVxRzZzaWtwZFNpbzhnS3oxUkd2M0hLdlAweXNSaG5aN3AwRUxvTmZBdw?oc=5
-- '혼전임신' 가비, 남편이 허경환? 뜻밖의 오해에 "나도 웃겨요" 직접 등판 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxNUGRILWoxMWVocHp0WGJBTlRXM215TGVpaTFobnBQMUNSQ3FOS0FTNWFYMVhVTlZ6Nm9kNkszX0FKYm05MFBhUFhfRGF2bExyZWRZV2JNeE1vcklYeW81NGhOZFJmUUFWUWdKWWZYeUx3d3RibkNxaUdtQ3Q0NFFWd2JWVDY?oc=5
-- '혼전임신’ 가비, "허경환과 둘이 결혼하는 줄" 댓글에 "나도 웃겨요" 화답 [핫피플] (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pS1RlTjBjSFhVc29PNjFpUzY2QWlfcVZsbmFDdU40eUNGOGM4SGl5S2tQWEI2UmdGN1B3bXlqeVp2X0dWNXZzYk1ETHFnckNQeXNIdA?oc=5
-- 2026 KBS 연예대상 오늘(26일) 개최… 김영희가 대상 받을까 (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tekx5Q3BQVE44bFphQmdmRG9XaDYwM203YTFNUkRyRmFpRkJmcnVtZ3hDdzdvSk1qbk1qbkRpVHg2NWFVU2VBQUEzQUR3ZkdXN3ViYmN1SGdBcDdMN0RLbQ?oc=5
-- '너의 그라운드' 한효주, 공명과 케미 기대...엉뚱매력 폭발 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zeHk0d1ZlOTdxV3hKSXBaUEtXNVljOEVtUElqX2Zudl90U3NhMUpKeDlMVmp4Z0ExQmk1Y1ZQdnh5RGF2T0ZiNzYyXzd0ZlV0em03clJOcmstOTAwRnl0Tk9nam4tUQ?oc=5
-- 서인영 재혼식..."섣부르다" 말렸던 조민아도 참석 (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE9OZ0ZzOG9YazgtbG0tUEpUdTNtaUM2SEozLTh2aVFYR25aNHZteVhBWXptb1ZpbUNGQ0l0bkxqMjhCcHQxQjB5T3dOYmpZekdtSzJJcldYUTlMcnlEdTJEakd2MmVDZTlTWk9QUXNSMA?oc=5
-- '불후의 명곡' 유채훈, 조수미에 SNS 언팔 당했다? (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE95Y095cjRyVU9DYnJaN3V2OGRFYjRkblNHRXU4a0p6LWtTVmRlaG1VMWc3b0xYREd0QzFESzh3bWU4QlZNVlNqbjdxY1FBMEt5VnpmZzRaaDZxZW1vUHhfYi1zNTNJVTZQNmQ0Smxn?oc=5
-- 작년엔 정희와 연애중…‘나솔’ 28기 광수, 결별 후 외로움 호소 “크리스마스? 다 망해라” (앳스타일) https://news.google.com/rss/articles/CBMia0FVX3lxTE9xaHlqQ0d5cmhxMGFXYkpoTUFSaURQWUQ3OU9VbFZWX05Hem9GZ0NORkJuSzJvWHVZMTNGLXp6dVRNc0tpY1RfQmVMbmNJVE5CeGFSQUk3eGFhLXNnSEJ2R0ZYeTBkNUcyZHVj0gFuQVVfeXFMTklIMGxjeV9Jb3RMRVpYSFVNcHdqaGpaZXVfQ3VGZUdKTk9RWEZNR3ZtRmlBV1JFbVR1aXN2ejlmT2hJdEpYb19mRVhOVy1TclNseHdIMUd3SXpRRnJ6MUV0ZUJaZ1dnME5KZ0hpWWc?oc=5
-- 고우림·조민규, A20 LITE '미혼 & 기혼' 듀오 결성 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFBHV3dNZUZ5UU0tRVMxdTlBb1BaeTdtdlc5TUtHb2lNeE5lU3RUUVR0Yk9FRGlwOHN1RnlyT29xZ0FqT1ZKX1JwXzJrUlBIbTNybEEzTnlOUE5nb29iVF9OQ0kySUpyU2pldFExaWZB?oc=5
-- 가비, 결혼·임신 발표 하루 만에 라디오서 소감 공개 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1lZHZsVlRGek43dmdYMmt1b0JmSF9fbzVMbnEycGtlUy13bWY1UzdHUHk1c2QtR3o4djB3ejJDNWNxODhMTjVRcGJLaXJPd29XdTRDamFqQ2lEeDI2dVVCMFJ3X0FjQmliNzVwV3prUm94Zw?oc=5
-- ‘음주운전’ 고경표, ‘대탈출’서 완전히 사라졌다 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE94NzgwekF1MXdMQ0NYalVqMV90UEhla0xXc3dvTTIyTlZYNC0wbEk1YjNHb3pyTVpETXpNLXp0YW4tRm5PSzNvdVU5LVM2VFBpY0p5TGU2WHNrdlE?oc=5
-- KBS 불후의 명곡 (Immortal Songs) on Instagram: "🏆〈불후의 명곡〉이 2026 KBS 연예대상 [시청자가 뽑은 최고의 프로그램상] 후보에 올랐습니다! 🏆 여러분의 소중한 한 표가 큰 힘이 됩니다! 투표 잊지 말고 꼭 부탁드려요 🫶 5️⃣ 불후의 명곡은 5번입니다! 5️⃣ 📺 202 (Howl.link) https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qbmR1UENvUHRkSE56bjBMLXllVjFNTU14WC1TZjcxYkE3eXBOY2JSYlFMT3BhZXNDbXZr?oc=5
-- '놀뭐' 유영우 "서울가요제 이후 꿈 생겨"→로이킴, 대상 부담감에 무릎 열창 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwUnZvVkJvaE1EdGltWFFCd1FiYzNYaXFvRUJXWmttSmg2aVBjdC14Nk1TOWdkRTN4anhPUW5wV18xSzFhbDNtRWVyaXRGVjJqY2NQbXI4TldtMld3SllIcHpZQm1Fdw?oc=5
-- '불화설 종식' 조민아, 서인영 결혼식 찾아 축하…"딸 시집 보내는 느낌" (뉴스1) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaWkFvSWtqMWlvSkFkM1NVX0d3VXFadFRJYUxHZ0FWWHVYQzV5bDVUaWhPLURLVVdPQy12ZE5DRngyM0Q3MTYxWDhteFl6dXhycDhCR3JyT0NhWWR4SmlUWWQ5eUU?oc=5
-- '결혼·2세' 허경환, 예비 신부·러브스토리 첫 공개 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QNkFERHQzUk9WNXR3YTcxbGg0a1ZFbjJlMmtqZDAxRm9zVXVHNE1lLW9ENWlYbjVncFE4WElCV1A2SEprYUQ0elJHbDA2Q08tbTF1NU15bndXT0k4NWhoZtIBeEFVX3lxTE9NYkoxcEpuVlF0b1FubXl5ODluZWU1UXgzLXhVcDFYWkRYbDBJdlhiVmtQTGswMm11UWhwLTRielBaSWYyODNFVVpGMGhqQWJ1TDdxczBGdk9majFtMXUzaGNaRHFrbVJGRnVJME9NbXVmUTJuZEFVbg?oc=5
-- 2026 KBS 연예 대상 후보… 성리·박서진 등 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MaEZDa3k1MzhNdy10SW1DeWpoVm40SXBnMTBhWTRmMlVyTHlFUVJ3RDJQVHphSVJIMFZtak5vQndNSUFyMzV1MTlxS2Z4NWxBRy1KMl83cHlGdUNGX2RjSTJWbk8?oc=5
-- 김영희→박서진 중 ‘KBS 연예대상’ 영예의 대상 주인공은? (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GdkRHWHNBWG1pTi1NR0hPNHJrSE1sZ1hJWkhJbU43VlR3TFVnQzFRTjNNbUVXaHdRb3dibkVrNjNEakxDTGZ2VUFuSENEZXE5cy1OSFI3bG9PYnlhSVJzTA?oc=5
-- ‘차정원♥’ 하정우, 결혼 후 첫 크리스마스…투샷은 철통사수 [IS하이컷] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE41cU9EUjc4U2lJYlJraGNENWpBeDZjNkU4OE5FUlhaVGRGdUxXX184WnFHcXIxUks3Ml93dU1HN1BVQmd5ZkE3WmVxSVY2NG8wNGU3dVZRZGcyREU?oc=5
-- ‘2026 KBS 연예대상’ 박서진 포함 후보 7인 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5ERHBKUXJkS1M3eGVIOEtjQUtJY3d0T3BVN2xmQk05Zmt2MlBqSFBpVnhsSE9wM0dLcEFsOFZFdktaOE9rbXlDT3dUYTJWNU5UV1VGWjluaEhRYUd0eDE4WXRGTGUtelhDZGxGWHB6Mktldw?oc=5
-- ‘기프트’ 김우빈, 제자 한시현 위기 앞에 움직이나? (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxQXQ1U1g4ckJ0SVB3QUlFMGx1M29VTGpmN1N3V0ZUQkNPMnU2Qmp6WWlYNE4xa3o1U3RHZVdBUTRnVFZJU0NOeHo2X2NWVHBRcWp3OFlyNWV5NDloRll0OXFlTS1QUQ?oc=5
-- ACC, 영화·드라마 촬영 명소 담은 가이드북 발간 (남도일보) https://news.google.com/rss/articles/CBMibEFVX3lxTFA1SmRPT0hpd29fRUxMWnAzUDVkdG5pbXFiekhVQnhPNWR4Q2FIUm81WGNnRUU1RTJwY0JmTjVfNXgzY3NDWmJUMTc2OTlaNUxtdzdHMG1YSmNiRTZGamNCWWtFZUJ5TkY3ZXp1SNIBcEFVX3lxTFB5cGI1UFJkUWRqX0tTU3VRZE5teFFMZUF6VTBGdE9XNm9oVTJqeFNuWkFxYkNiV1NSQWpxNGtNNElsbFU2dkgyYzF2TDVTWlNRZV9EM1NtQ1EtdUZpQWlHc2pYSm9MNXFtUVR4RTZNMjU?oc=5
-- 25년 만에 돌아온 드라마 '해리 포터'…JK롤링 평가는 10점 만점에 12점 (아시아경제) https://news.google.com/rss/articles/CBMiYEFVX3lxTE4ydGJ6aW9XRnB0WXJuTGtBWTgyUkdUMS1OMUZYaEhyVUxJd2J3bkE1LVh5dkJXM2F6eWdjLXdueWh4VmhiSzNZVEQ1NkxpRk1sblJvelZDVnF2S3JzUmo1aA?oc=5
-- 결혼·임신 발표한 가비, 생방송 중 엄마 전화에 오열..."먹고 싶은 거 해줄게" (인사이트) https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfT2hKZVVxTTYtaDJ0YllvdU5yRkQ2U0N5c1loWjVEejQyaHJjRWJ2eVUyc2MyQUxvbU5xWUNTNk1OYTNCWmY3Y25SakxRQQ?oc=5
-- ‘나인 투 식스’ 육성재 귀까지 빨개졌다…야유 속 촬영장·볼 뽀뽀 데이트 공개 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE90LTNJY2tRcDlnOGJaMjVHNjFTMUhmTzR3LVBYQzlUNG83b3F2anBzQlRSdHJxZkhxbWlscHRtWjNEcVlYTmdTMzZ6cjBNTUxQOUZNN3FR?oc=5
-- ‘결혼+혼전임신’ 가비X허경환, “둘이 결혼하는 줄” 오해에 직접 댓글 (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rUDZrZkc5YVAzdFdLeERBUkhrSGRFN05jXzFTMXZwSFNnWXVhVklFV3hmOTRqa2VDbFVGOXBZQjVmMmZ1NWdpUVZjZzNGRHp6cy1sV1Npa1NlNmFoV01FYW1PVFVFZ0R3?oc=5
-- '굿파트너2' 장나라, 파격 조정안...김혜윤 동공지진 (아이즈(ize)) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CT0lfcDFmdGVldWdKWW5yN3JiZTI3ZHpfdm9jSkE4TXBSVWRlMkx2TnZVM2tpRER5M1RtOGM3VHJVejlNMGJRSW56cmVWb08xWjVpQlpHMDN4a0dNSF9UTGlSMWZZUdIBakFVX3lxTE9PNnF3Ri1DMmVmeFNwUENUV3h6M2VUQ3ZQWl9DYmtmQ0lXenE1WnplWFZFTHFhX01GZnVQQnFZLXBKeV9Rd1JaOTNNc053bVNLbV9zcFNGTnc5UEtzTFBxTlNEeTVwMzdnYnc?oc=5
-- 송혜교·공유 ‘천천히 강렬하게’ 글로벌 2위…화려한 연예계 뒤에 숨은 성공의 대가 (제이앤엠뉴스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE40N2pDTFlGZnZVdm1kTkg2NEh4WTE3aktLRVlhUklhMnh1cWxBa2JIWE9HNGl3YXp0dEg4SFlHUU5JMC10QTl0akZ6WjFVdlFsbEZIVGwzYTNJaG85VXhVYg?oc=5
-- 아이브 장원영, 트리 앞에서 완성한 ‘러블리 홀리데이룩’ (www.ppss.kr) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnVGZsYmFNS2JYdzJxN0pad3EwcGRiUHdra3lQWElLcnNnanAzR3VveVBidWhlLXVjMDlfUDlhcjdqRU1McHE4amZsOTc0bUhNaGJkOG8yZnN5WlNNSmxsZXVqdmg?oc=5
-- ‘결혼+임신’ 가비, 母 축하에 생방송 중 오열… 결국 선글라스 꺼내 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wbGJGM203Ymc3WFpXbFhOZzhfVGUxV0F6dXI1SWJaWkg3cUlNeUFVV0ZibHp3aWdnWVRoUUpZcEk5ekM4TjRmX1IzU0dFelpTNDA1WUpndkFRcUdkMEHSAWNBVV95cUxNZEp2S1lEeGM3cnZWaVRGUlhCd0tRLWR3eElTdnhxWkxFMWJMMk15M05FQW16QVkwSDdhcl9penBLaVJPdFNYNGl5QkVvNTRFb0JhVHRLRF9BeG9Va2dtbUNVMXM?oc=5
-- 앤더블 김규빈·한유진, 크리스마스 설렘 지수 높인 반전 예능감 (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxOSFlHZnRtd0xYZXB3X3V4dm80R253VXVkRVlVcXBwbFMyOFJDRklENGFMc1FPNExMMVpzUENaSGkyRXQ3bHlZOW1pVmRHZUFUXzhFelczRDlZUTBvNHItcWM2MUFaS2FmbkthNjNxNG16RU5xa05DMlpndThreGNYdW1laU9YT3EtZTFuTlkxTQ?oc=5
+- 연예대상 40주년 축하해요[★포토] (스타뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE84QmYyaDZSMzBnM2haU1FscEptTU5vT3JWQXNWYlI2YmdmVXFxcGthaUZZOXRZTHFfQ2xfakpZbWZHb0UzbE9SY2dzUi1PN3V6QjFnQ2laN1VTajdCUDhhMWgyUkdtVzJMZjZFVVNkdWV4dW5N?oc=5
+- [S포토] 야노 시호, '요리 잘하는 예쁜 누나' (KBS 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE1CX2oyVmxhT3NUOEZCM2pQbVdNR08zLU4tUGZNbUcteXhuVUw1V3NlTDBraXhOUllMSnhzb211RzF6TEdpTjZ6dFNUREpGMWN2cEs3dkowUkxyMFJpMWtSa1ZDdWNwUWV5UUZuUVhRMFJmdW05?oc=5
+- 이정현 '온가족 연예대상 총출동'[엑's HD포토] (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RcG9Xb1R4SS1jM3Eyb29ObXBXQUtLZjhSNXFaYldGX2R2aVZRVHA0VTg3cUNCNjVmQ05PSWxFSmViMDFsSkJkWU54UHRDSXdQa1FGYg?oc=5
+- [포토] 하루야 울지마~ (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jbjNJRC0tb1QzTThWSUR3YlN0LU1EdjZCMmhLY09sTFg1U204WnNLaUg1ZmlKekd6aHdEU0k2OTBnVTFmUlNsdDM1RmwwZm8?oc=5
+- '개그콘서트 앞으로도 기대하세요'[★포토] (스타뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTFA1RjF0ZXlGRkNKb190WUk3dFgtSlRiZ0Rtd1RjeHV2QVdsQ05henlCNm5fZW5mTHhPYUZPckNuMV80LU5mQ1hzYWZ5MXU3TnBpSkRKRnhGMXdaNmFsa1Y5UWRpYmdVQ3ktVEJWQWFEZndnNVRT?oc=5
+- [포토] 심형탁, 아들 하루와 함께 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5OSWpWakptclo4bWgyT0VuaWcxaEZCazh6Z1R5TEpXeGVaMF92ZWZYWnFSdmVOS1EtMlYyT1c2UWNreC1rUWk2WjlhZ1NoeEd6TDd2cUVqSjFJWXJ3WVVsWDduTkh6NHhzZDNMVUg3Z3NNU3o5?oc=5
+- [S포토] 김재원-방지민, '갤럭시 폴드8 사진 잘나와요 따봉' (KBS 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE1qRF9IOG1BNmZvX196ODI0azFFWmZBbDNSZElhdEdSV3VKX1FKRDBCTGlQMGF2YWV1WTlPcDRfeV9fODFXaWFwTmo3LVVOeGI0RElTYUgwUDZFMEhEMjkwUFFNcmZwZ2d3d2xvSGtYbXFPeXky?oc=5
+- 박영진, ‘2026 KBS 연예대상 레드카펫’ 소는 누가 키워~ [포토엔HD] (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE5sNlZXbmtRck52YUJpYkFWVUpWckZDeGNGTklNRjFFQTdGaXpKMUcwNGgwc0VCR0tDTWlLY3ppTXViSnFPNklfRTA4VmRIbjBHVVJpX0drSXBVNW1nUVRacWRjdFQ0UjlPTEJSSVdHRktxVHZZS2dwOWcwbw?oc=5
+- [S포토] 이즈나 방지민, '꺄르륵' (KBS 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE1URWZaZzJ2VWZxdVFkWVdzLXBCR0llNGw5RmdvTzF5T1g5VlBwVi1ScTdoYmswSHkyYUVNcHJiS2tJMC1rZUlGQ1FoWXM1TzlGU3dnaG9EVWdyekNWSDZDQy1kaFQ2MFE3OXk0cmVLLVdMRlNp?oc=5
+- [포토] 폴킴 ‘연예대상 왔어요’ (mhnse.com) https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc3Nmb3lFRTVoR29ZY3k2WkFVdXE2dkE5eFRqV3pkMElGdzdmaXZpdEpkU0pZMjRZS0NialpPd2t6azVGLXNMMkp4Y2Z4Vi1qX1ZqM0VScDhZRlpRMVpIYUhTQVYxek81M2xCaUJhUkIyLWZZQ3FJQmRUaVExVy1hZnlYMEtEbFcxOEpudXFQdFJIaC1aSkUxbFRtdi04cnJ1UlVOUTUxTWp6SURYZE04YVNZU1FocENEaHFB?oc=5
+- 체조선수 황서현, 연예대상 참석 (뉴시스) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Jdm5fNEZxWmRMUU1KSkZqWU1jY1oxSFhtMnNhVW1WV0Rnc29nZGZ4MWtDTXNzTWtkNG1CZGVYX2hBdnlrRjZhRWhyZXJwR3g4dEF2SnRHVmNneHZEem1jekxwSGgzQQ?oc=5
+- 연예대상 참석한 심형탁과 하루 (뉴시스) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MNUMyaUVIR1ZZMXg0MmFuM0lJSm5QbkQzbVlOcjU1a0lWUEVraE9qWUd0Qm5EVGZqV1MyNkRZd1ZFT2RTd0JIX1VTVjRPYkM2aVBBOEhGSEZHcUdPclZscWxRNEdkZw?oc=5
+- 김재원-방지민, 연예대상 참석 (뉴시스) https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zeWZvTDZqaW4zNXpOeHNLT2dhdkF3Y0Z0eThxWlhWb2pUSHVOY29vWGVwN1lNbXRwZXRaY3FzVEJ1cm9Da3NfMkxGenl6SE0wVlk3V2l5V0RrZWdFOTU1cDlhbk91dw?oc=5
+- 랄랄, 붕어빵 딸 서빈과 함께 연예대상 참석 (뉴시스) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LNDBQTUJEZGFmb2lQNmNJSm93R2RVbldHOWZlRVN4dVJRWENpYzNuWGE5OGtNN1d4T0FXMGdhYXZJbWFtZWlPb202ZUNZZUNGWGJmLXBfQktjQnNDMnVzNDdQaFI0Zw?oc=5
+- [S포토] 김재원-방지민, '뮤직뱅크'의 MC들 (KBS 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE5TdFNOdHZmU1RaZWNCb0ZoclUwNTNEQzFOcm5oOGVyTTFBelB4MjdrUlR1WXZLRUVla3AwMkVMWklfekpMZ0hvR0hoRmtxUE0xb0RJOTQ4bWthUGJ6RndUQUJpWW1ua2JmRU1VVGNXTk8wNzhQ?oc=5
+- [S포토] 황서현, '아시안게임 금메달리스트' (KBS 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTFBKd3dFc05uWmZ2dHhGemhyUGdwSjhTZjc3WFByRU5GQUZFem9qWFNMaGtPblp2S0Vib1BjYWxnb2tlbUJUckxFcGFYV3kzU3NQODRZellWSWdtVHY4ZHk1a0g3X3hwVGFwaE9DcmQwclZhUmtM?oc=5
+- [Ets 포토] 'KBS 연예대상' 심형탁 아빠와 하루 (entersia.net) https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uRDFvb3BJbXFVSjBDWHh1dXpZSUIxZXZ3bkJJS1FEaHF1SF9laUxzM1FvTWJYRFpvUEtjNnBrc19XS1RDQzhlbDAxd3JQdTVySzBZ?oc=5
+- [포토]황서현, 연예대상 설레임 (매일경제) https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JV2RDeE1QMjRRRm1FUmtCcUlYbVVfS0cxQ2hPNi1TWXFoYUtGaVlKTjNjd1NqSnpDWXp0QUlXN2RZX0ZLNHd1ZzFBRWtabnZVQ3ZV?oc=5
+- [포토] 박소현 가애란 폴킴, 40주년 KBS연예대상 참석 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE9YcnFsU19NQkh2UnRTd0dPSFdZY3B4Z2pwNnFuRU9YUlFPOW9scm1DT09zYmFKdVNlWlo2UkNVcERIMzM1Z1ZrYzdaUmlxeE9zbEg0WlNLQ09Ob0R2aWNoekxoMHR3VjJseTFmZ2tYVHA5aElp?oc=5
+- [S포토] 박소현-가애란-폴킴, '열림음악회'-'국악한마당'-'라디오' 대표로 (KBS 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE9OR0VYbHpGMldxVU10VG4wSXRsM0R2dVFlY0NjOEtxWmpnS3YwUDJhbUd5LXFNX3pxclRiSUR4YnVmbTJxa1JUeE96dlIzdnlBVHJiSFZTdGlJYTlwTFJaSS14a0JhWGtOUUloM2VMdTZ0aTc3?oc=5
+- 연예대상 참석한 기욤과 레아 (뉴시스) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DaG1YYjAwUjdldVQ4Y1RfWFRxUTkweVNObnhaVkRYXzZ4U0xrUlhWaS12aVZHeVdXTGhUU2xCS21HTHpjSFg2LVRIU3lYdDF2UHRSN0ZhUFRBck1RdFJVMHl2NE9qQQ?oc=5
+- [사진]연예대상 레드카펫 밟는 슈돌팀 (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKN2xhVTZ3MGJ4ME1WSEV2WTdKd1I2UGo5T0NHTlNmdXdlVWc0V0NaMWVNRkJGcjNINTluLWhwSkFPOXVpTy05VWhib2ZzeEVOMXBDdw?oc=5
+- [포토] 연예인 보다 더 예쁜 KCM 아내 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jNEJ4Q0NRNWc2T0lGVG9wZzZ3czhkeFRINXJzT2dxQmV1bXJ3ZF9mbTcxZHpuX3drVmtBbUprQkUxYWhEMWcwMi1jSnJ3VlE?oc=5
+- [포토] 한다감, 우아한 기품 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LTHZGbGExVHBidjZvN3h3cUNhWUNjcjJqZUplYXlodTJ1SHNsSGhTN2k0TE91aHNfUVkyVUdEdUliMkl5OVRUZHcxeUVPTlBmdkhpTUtLZ2E2NmotUUxYbA?oc=5
+- [HD포토] ‘슈퍼맨이 돌아왔다’ 기욤, ‘인형 같은 딸 레아와 함께’ (2026 KBS 연예대상) (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE0zVHVDT1dLcWhubTFCNjFJbWJYM19wR1hWa25CRDBtVUs3eGJ0YXpKUExyVHh6MHVmdzR4cVVEcmxzS2FMM0thdEx6TWxuYUhlbkVWcDlZaU5uamk1ajh1MkJiVU4wLV9ydDdnbnJpN3d4Zw?oc=5
+- [포토] 박소현-가애란-폴킴, 2026 KBS 연예대상 간판 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPMWF5RHNOYjNWN3p0cGxsMzFRR0NDWmpyWWZWOThXTlluTFh1RTZ3OVAzSEFIaEhtTHIzWGRBSjAxZ2dfX2ZJU0hJN1VPZXB5dVZzVVlTMU9UWnJ6T0xFVGVEOVA3bE4xZXlJbXkxT1VLUDN0R19ZR2NzSzhnQndtMzdTMzk?oc=5
+- 박소현-가애란-폴킴 '연예대상 참석했어요'[★포토] (스타뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE5BdWdxWHZhb1NlUzgwMGRBU0pFQUo0WFVicFgzMWNtVVZoekpYRkRpUmlsN3Rsd0pteGZwcnZGZThGbDc0U3N0azZRUS0xN1hqTEdTT0ZDQlg2QlJfUjZDSzl3Ykc5SHNadnlrUVpwNDdHakFS?oc=5
+- 서인영 스몰웨딩…1시간 반 일찍 온 조민아 눈물 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE00RHFQd3NlMEh6U0RsWDZUc0tVWlJrVWk0SHR3SDBoZnBCQUVKcjJnN0NqODZfb2xpaFZ4d2d0TUtsMHVzU2UwMTFMUGRXRFYyTFpQNEdkSW9iQjVFYW12TUIzbFpkNDgzUkE?oc=5
+- [S포토] 곽튜브, '아들과 함께' (KBS 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE5maEQ4SDB2TjJUM0hwcHBORGtEU0VTZkE5eklVZUswUVlublpaYmh4V3ZidnIwUzQ0aldWTFA0ZVBmMjRnbzA4NVpMaDZ4bHJBS19tMlpfbUxWdXVzTmJiSHkwUlRFZk1JWVJ2YjRhSEFFV01U?oc=5
+- [GJ포토] 어깨동무 연예인봉사단 박형석 단장, '2026 어깨동무 어워즈 국회의장 공로장 수상' (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFBzTlZLLVRNZ3lzVWhOU3JpNi03bnZueU5JZXZ4ejlWczl0Sk9CR0ZRRW5LNk5pMmdnekQtV2lpNmxWc0hRcVlGc3BEQ01Rakp5eXVnaV9fSTQxR1NBc1BwQVEtUVQ1NUZqQ0xwWkxB?oc=5

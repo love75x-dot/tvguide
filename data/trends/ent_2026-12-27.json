@@ -166,6 +166,47 @@
    "inrank": true
   },
   {
+   "id": "c4",
+   "title": "\"대상 주기 싫으면 말을 하지\"…전현무, 이영표와 베스트 커플상 받...",
+   "titles": [
+    "\"대상 주기 싫으면 말을 하지\"…전현무, 이영표와 베스트 커플상 받...",
+    "'2년 연속 대상 수상' 노리는 전현무[엑's HD포토]"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261226n10361",
+    "https://news.nate.com/view/20261226n08870"
+   ],
+   "articles": [
+    {
+     "title": "\"대상 주기 싫으면 말을 하지\"…전현무, 이영표와 베스트 커플상 받...",
+     "link": "https://news.nate.com/view/20261226n10361",
+     "media": "스타투데이"
+    },
+    {
+     "title": "'2년 연속 대상 수상' 노리는 전현무[엑's HD포토]",
+     "link": "https://news.nate.com/view/20261226n08870",
+     "media": "엑스포츠뉴스"
+    }
+   ],
+   "first": "00:08",
+   "last": "01:15",
+   "best": 3,
+   "hours": [
+    "00:08",
+    "01:15"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 3,
+    "nate_int": 3
+   },
+   "count": 2,
+   "inrank": true
+  },
+  {
    "id": "c5",
    "title": "[TD포토] KCM '엄청난 미모의 큰딸과 함께'",
    "titles": [
@@ -1301,7 +1342,7 @@
     "nate_int"
    ],
    "now": {
-    "nate_int": 44
+    "nate_int": 43
    },
    "count": 1,
    "inrank": true
@@ -1400,7 +1441,7 @@
     "nate_int": 49
    },
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c41",
@@ -1480,10 +1521,11 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:15",
    "best": 50,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:15"
    ],
    "srcs": [
     "nate_int"
@@ -1552,6 +1594,70 @@
    ],
    "now": {
     "nate_int": 45
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c44",
+   "title": "신봉선 맞아? 역대급 물오른 미모에 '깜짝'…'KBS연예대상' 특별 무대 등...",
+   "titles": [
+    "신봉선 맞아? 역대급 물오른 미모에 '깜짝'…'KBS연예대상' 특별 무대 등..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261226n10522"
+   ],
+   "articles": [
+    {
+     "title": "신봉선 맞아? 역대급 물오른 미모에 '깜짝'…'KBS연예대상' 특별 무대 등...",
+     "link": "https://news.nate.com/view/20261226n10522",
+     "media": "스포티비뉴스"
+    }
+   ],
+   "first": "01:15",
+   "last": "01:15",
+   "best": 11,
+   "hours": [
+    "01:15"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 20,
+    "nate_int": 11
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c45",
+   "title": "정지선, 쌍둥이 동생 뇌종양 고백 1년 만 뭉클한 응원 \"많이 아프다\" [KB...",
+   "titles": [
+    "정지선, 쌍둥이 동생 뇌종양 고백 1년 만 뭉클한 응원 \"많이 아프다\" [KB..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261227n00237"
+   ],
+   "articles": [
+    {
+     "title": "정지선, 쌍둥이 동생 뇌종양 고백 1년 만 뭉클한 응원 \"많이 아프다\" [KB...",
+     "link": "https://news.nate.com/view/20261227n00237",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "01:15",
+   "last": "01:15",
+   "best": 47,
+   "hours": [
+    "01:15"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 47
    },
    "count": 1,
    "inrank": true

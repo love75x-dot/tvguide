@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:11:50.724274+09:00",
+ "updated": "2026-12-26T11:53:37.234110+09:00",
  "topics": [
   {
    "name": "김장",
@@ -44,7 +44,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 47,
+   "count": 46,
    "angles": [
     "주의",
     "절약",
@@ -86,7 +86,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 45,
+   "count": 43,
    "angles": [
     "절약",
     "주의"
@@ -127,13 +127,19 @@
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 11,
+   "count": 12,
    "angles": [
     "주의",
     "방법",
     "추천"
    ],
    "items": [
+    {
+     "title": "경기도, 전역 영하 10도 이하로…취약계층 보호· 동파 예방 에 '총력'",
+     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054603",
+     "t": "2026-12-26T11:42:00+09:00",
+     "by": "apnews.kr"
+    },
     {
      "title": "‘체감 -20도’ 올겨울 최강 한파…수도· 세탁 기 동파 해결 방법 은?",
      "link": "https://www.ekn.kr/web/view.php?key=20261225020378196",
@@ -157,12 +163,6 @@
      "link": "https://www.kbsm.net/news/view.php?idx=547418",
      "t": "2026-12-24T22:22:00+09:00",
      "by": "kbsm.net"
-    },
-    {
-     "title": "㈜경농, 한파 대비 스마트팜 동파 예방 중요",
-     "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=334363",
-     "t": "2026-12-24T18:16:00+09:00",
-     "by": "aflnews.co.kr"
     }
    ]
   },
@@ -714,20 +714,6 @@
    ]
   },
   {
-   "name": "난방비",
-   "kind": "생활비·절약",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "\" 난방비 '급격한 가격 변동 완충과 난방 전환 촉진'으로 전환해야\"",
-     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=307417",
-     "t": "2026-12-23T11:36:00+09:00",
-     "by": "todayenergy.kr"
-    }
-   ]
-  },
-  {
    "name": "대청소",
    "kind": "청소·세탁",
    "count": 1,
@@ -782,6 +768,20 @@
      "link": "https://www.newsis.com/view/NISX20261224_0003922708",
      "t": "2026-12-24T10:59:00+09:00",
      "by": "newsis.com"
+    }
+   ]
+  },
+  {
+   "name": "이사",
+   "kind": "정리·수납",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "강예원, 부친 11억 빚 갚으려 내놓은 집서 성탄 이브 홈파티 “이사 나...",
+     "link": "https://www.newsen.com/news_view.php?uid=202612251147486110",
+     "t": "2026-12-25T12:07:00+09:00",
+     "by": "newsen.com"
     }
    ]
   }

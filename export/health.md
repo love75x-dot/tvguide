@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-26 11:11 (한국 시간)
+갱신: 2026-12-26 11:53 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 50건) · 많이 다룬 방향: 부작용, 에 좋은
+- **독감** (질환·증상, 기사 49건) · 많이 다룬 방향: 부작용, 에 좋은
 - **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
 - **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법
 - **염증** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 효능
@@ -14,10 +14,12 @@
 - **유산균** (영양제, 기사 6건)
 - **면역력** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은
 - **걷기** (운동·생활, 기사 4건) · 많이 다룬 방향: 효능
-- **고혈압** (질환·증상, 기사 4건)
 - **당뇨** (질환·증상, 기사 4건)
+- **우유** (식품·제철, 기사 4건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
 
 ## 최근 24시간 건강 소식
+- [건강 100세를 위하여] 당뇨발의 시작, 작은 상처일 수도 (ggmedinews.com) http://www.ggmedinews.com/news/articleView.html?idxno=7168
+- 항암치료 중 연말 모임, 어디까지 괜찮을까 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612261126003?pt=nv
 - 노로바이러스 환자 7주 연속 증가…굴 안 먹어도 감염, 증상·잠복기·예... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16309740
 - 80세 이상 고관절 인공관절 수술 10명 중 4명…초고령사회 ‘골반 건강... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612261110003?pt=nv
 - 전조증상 있는 편두통…피임약 선택도 신중해야 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103138
@@ -46,5 +48,3 @@
 - 장윤정, 콜레스테롤 수치 낮추려 “1년 안 먹었다”는 음식… 뭐야? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302008.html
 - 한 잔 마셔도 얼굴 붉어진다면…혈액순환 아닌 ‘이 암’ 위험 신호 (joongang.co.kr) https://www.joongang.co.kr/article/25490945
 - 건강 챙기려 먹은 영양제가 오히려 몸에 독?[콕! 건강 ] (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122411055296478
-- 입안에서 ‘톡톡’ 터지는 유산균…건기식, 기능 성 넘어 ‘먹는 재미’... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10979657?ref=naver
-- 겨울마다 못 참는 '이 간식'…앉은자리서 여러 개 먹었다간 [건강!톡] (hankyung.com) https://www.hankyung.com/article/2026122628287

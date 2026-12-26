@@ -1,10 +1,10 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-26 11:11 (한국 시간)
+갱신: 2026-12-26 11:53 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 95건) · 많이 다룬 방향: 절약
-- **난방** (계절 살림, 기사 47건) · 많이 다룬 방향: 주의, 절약, 방법
-- **전기요금** (생활비·절약, 기사 45건) · 많이 다룬 방향: 절약, 주의
-- **동파** (계절 살림, 기사 11건) · 많이 다룬 방향: 주의, 방법, 추천
+- **난방** (계절 살림, 기사 46건) · 많이 다룬 방향: 주의, 절약, 방법
+- **전기요금** (생활비·절약, 기사 43건) · 많이 다룬 방향: 절약, 주의
+- **동파** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의, 방법, 추천
 - **관리비** (생활비·절약, 기사 8건)
 - **트리** (인테리어·가구, 기사 5건)
 - **먼지** (청소·세탁, 기사 4건) · 많이 다룬 방향: 방법
@@ -34,6 +34,10 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- 전국을 덮친 한파…집 안에서도 얼어가는 사람들 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=328682
+- 테슬라 사이버캡, 美 요금 기준 100㎞ 전기 료 2800원 (g-enews.com) https://www.g-enews.com/view.php?ud=20261226114223499a1f309431_1
+- 경기도, 전역 영하 10도 이하로…취약계층 보호· 동파 예방 에 '총력' (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054603
+- 생활 속 궁금증이 연구로…전북 학생 융합탐구 전국 무대서 두각 (domin.co.kr) https://www.domin.co.kr/news/articleView.html?idxno=1579892
 - 캐리어에 오븐까지…‘31개국 중 1위’ 차지한 한국인 이색 수납법 (sedaily.com) https://www.sedaily.com/article/20130998?ref=naver
 - 주방 가전 소비자 10명중 9명 "내부 소재 따진다" (newsis.com) https://www.newsis.com/view/NISX20261224_0003922861
 - 체감 영하 20도에 보일러 풀가동?… 난방 비 줄이는 '꿀팁' (hankyung.com) https://www.hankyung.com/article/2026122629377
@@ -50,7 +54,3 @@
 - ‘체감 -20도’ 올겨울 최강 한파…수도· 세탁 기 동파 해결 방법 은? (ekn.kr) https://www.ekn.kr/web/view.php?key=20261225020378196
 - 아파트 1000가구 이상 대단지, 소규모보다 공용 관리비 15.4% 낮아 (etoday.co.kr) https://www.etoday.co.kr/news/view/2664984
 - “바지 지퍼는 잠그고 셔츠 단추는 풀까”… 세탁 전 여밈 차이 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=430445
-- 전 재산 6300만원인데 비행기는 무조건 1등석…김장훈이 돈을 쓰는 방식 (segye.com) https://www.segye.com/newsView/20261214515615?OutUrl=naver
-- 뉴질랜드 와이헤모, 엘니뇨 대비 물 절약 요청 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=430345
-- [건강꿀팁] 겨울철 '코피' 지혈 방법, 병원에 가야 하는 기준 6가지 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186465
-- 신혼집을 좀 일찍 샀을 뿐인데요...가산세까지요?[세금, 그 후] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01079126645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article

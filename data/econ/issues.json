@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-26T11:11:50.724274+09:00",
+ "updated": "2026-12-26T11:53:37.234110+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 30,
+   "count": 31,
    "pinned": true,
    "items": [
+    {
+     "title": "철도 ·도로에서 에너지 인프라까지…두산건설, 토목사업 경쟁력 강화 박...",
+     "link": "https://www.viva100.com/article/20261226500115",
+     "t": "2026-12-26T11:20:00+09:00",
+     "by": "viva100.com"
+    },
     {
      "title": "강진~광주 고속도로 타고 청자촌으로 ‘청자와 민화 즐겨요’",
      "link": "https://www.ikbc.co.kr/article/view/kbc202612260011",
@@ -47,12 +53,6 @@
      "link": "https://www.news1.kr/local/moi/6398316",
      "t": "2026-12-26T07:00:00+09:00",
      "by": "news1.kr"
-    },
-    {
-     "title": "총 주행거리는 약 5011만㎞…개통 52년 만에 누적 이용객 369억 명 눈앞에...",
-     "link": "https://www.wikitree.co.kr/articles/1185215",
-     "t": "2026-12-26T06:30:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -205,8 +205,20 @@
   },
   {
    "name": "코스피",
-   "count": 38,
+   "count": 37,
    "items": [
+    {
+     "title": "코스피 거래 연중 최저, 외국인 지분율도 8개월래 최저치",
+     "link": "https://www.sidae.com/article/2026122611493174781",
+     "t": "2026-12-26T11:56:00+09:00",
+     "by": "sidae.com"
+    },
+    {
+     "title": "코스피 외국인 비중 37.3%, 8개월 만에 최저···내년 추이 주목",
+     "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=426031",
+     "t": "2026-12-26T11:26:00+09:00",
+     "by": "sisajournal-e.com"
+    },
     {
      "title": "코스피 , 외국인 비중 37%...지난 8개월 만에 최저",
      "link": "https://www.ytn.co.kr/_ln/0102_202612261108193321",
@@ -224,25 +236,19 @@
      "link": "https://www.m-economynews.com/news/article.html?no=74819",
      "t": "2026-12-26T10:46:00+09:00",
      "by": "m-economynews.com"
-    },
-    {
-     "title": "“새해에는 제발 돌아와라”… 코스피 외국인 비중 8개월 만에 최저",
-     "link": "https://www.mk.co.kr/article/12243136",
-     "t": "2026-12-26T10:28:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "코스피 외국인 비중 8개월 만에 최저…새해, 반도체가 수급 회복 이끌까",
-     "link": "https://www.mediapen.com/news/view/1147244",
-     "t": "2026-12-26T10:24:00+09:00",
-     "by": "mediapen.com"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 19,
+   "count": 20,
    "items": [
+    {
+     "title": "미·중 반도체 갈등 속 '배당 막차'…삼성전자는 28일, SK하이닉스는?",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=358680",
+     "t": "2026-12-26T11:43:00+09:00",
+     "by": "greened.kr"
+    },
     {
      "title": "반도체 호황에 가려진 경제 리스크…AI 수익성·글로벌 금리는 ‘복병’",
      "link": "https://www.segye.com/newsView/20261225503178?OutUrl=naver",
@@ -266,19 +272,31 @@
      "link": "https://www.g-enews.com/view.php?ud=202612260956381942112616b072_1",
      "t": "2026-12-26T10:00:00+09:00",
      "by": "g-enews.com"
-    },
-    {
-     "title": "[美 의존 보고서④] 반도체가 끌어내린 환율…내년엔 美 금리·해외투자...",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131979",
-     "t": "2026-12-26T09:50:00+09:00",
-     "by": "ntoday.co.kr"
     }
    ]
   },
   {
    "name": "금리",
-   "count": 14,
+   "count": 15,
    "items": [
+    {
+     "title": "“올해만 세 차례 인상” 기준금리 긴축 기조 뚜렷…내년 물가·美금리...",
+     "link": "https://biz.heraldcorp.com/article/10980281?ref=naver",
+     "t": "2026-12-26T11:51:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "日 도쿄 물가 18개월 만에 최고…日 추가 금리 인상 압박",
+     "link": "https://www.g-enews.com/view.php?ud=2026122611444794729a1f309431_1",
+     "t": "2026-12-26T11:48:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "성장 꺾여도 금리 올린다…1월 인상 굳히는 연준, 셈법 복잡해진 한은",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01279206645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-26T11:20:00+09:00",
+     "by": "edaily.co.kr"
+    },
     {
      "title": "반도체 호황에 가려진 경제 리스크…AI 수익성·글로벌 금리는 ‘복병’",
      "link": "https://www.segye.com/newsView/20261225503178?OutUrl=naver",
@@ -290,31 +308,25 @@
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898462",
      "t": "2026-12-26T10:08:00+09:00",
      "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "[美 의존 보고서④] 반도체가 끌어내린 환율…내년엔 美 금리·해외투자...",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131979",
-     "t": "2026-12-26T09:50:00+09:00",
-     "by": "ntoday.co.kr"
-    },
-    {
-     "title": "“이자 장사 쏠쏠했는데”… 금리 상승에 마진 줄고 연체 늘자 은행권 한...",
-     "link": "https://www.mk.co.kr/article/12243112",
-     "t": "2026-12-26T09:06:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "마진 줄고 연체 늘고… 금리 상승에 은행권 한숨",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01144726645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-26T08:02:00+09:00",
-     "by": "edaily.co.kr"
     }
    ]
   },
   {
    "name": "삼성전자",
-   "count": 10,
+   "count": 11,
    "items": [
+    {
+     "title": "미·중 반도체 갈등 속 '배당 막차'…삼성전자는 28일, SK하이닉스는?",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=358680",
+     "t": "2026-12-26T11:43:00+09:00",
+     "by": "greened.kr"
+    },
+    {
+     "title": "삼성전자 주주에 돌려줄 돈 최대 75조라는데…개미들 '두근' [분석+]",
+     "link": "https://www.hankyung.com/article/2026122630247",
+     "t": "2026-12-26T11:34:00+09:00",
+     "by": "hankyung.com"
+    },
     {
      "title": "삼성전자·SK하이닉스 팔아치운 외국인…삼성전자 외국인 비중 17년 만에...",
      "link": "https://www.kizmom.com/news/articleView.html?idxno=114904",
@@ -332,25 +344,55 @@
      "link": "https://www.m-economynews.com/news/article.html?no=74819",
      "t": "2026-12-26T10:46:00+09:00",
      "by": "m-economynews.com"
+    }
+   ]
+  },
+  {
+   "name": "빚투",
+   "count": 12,
+   "items": [
+    {
+     "title": "증권사 문턱 낮아지자 고개 든 '빚투'…신용융자 26조 재돌파",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372911",
+     "t": "2026-12-26T11:46:00+09:00",
+     "by": "ftoday.co.kr"
     },
     {
-     "title": "코스피 외국인 비중 8개월 만에 최저…삼성전자 17년 만에 최저치",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612260006",
-     "t": "2026-12-26T09:04:00+09:00",
+     "title": "'빚투' 15거래일 연속 증가…투자자예탁금 88조원대로 감소",
+     "link": "https://www.jasm.co.kr/news/view/329203/?sc=Naver",
+     "t": "2026-12-26T11:26:00+09:00",
+     "by": "jasm.co.kr"
+    },
+    {
+     "title": "'빚투' 다시 늘어나나…신용융자 잔고 15거래일 연속 증가",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261226102249ZY0",
+     "t": "2026-12-26T10:23:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "다시 고개 드는 ‘빚투’…신용융자 잔고 15거래일 연속 증가",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612260010",
+     "t": "2026-12-26T10:08:00+09:00",
      "by": "sentv.co.kr"
     },
     {
-     "title": "삼성전자 거래대금 1위 탈환…SK하이닉스 49.2%↓",
-     "link": "http://www.kjdaily.com/article.php?aid=1798243031696348276",
-     "t": "2026-12-26T08:58:00+09:00",
-     "by": "kjdaily.com"
+     "title": "외국인 팔자에도 '빚투' 다시 꿈틀…신용융자 잔고 15거래일 연속 증가",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005992192",
+     "t": "2026-12-26T10:06:00+09:00",
+     "by": "mbnmoney.mbn.co.kr"
     }
    ]
   },
   {
    "name": "대한항공",
-   "count": 9,
+   "count": 10,
    "items": [
+    {
+     "title": "통합 대한항공, 미주 7개 노선 '최저가 구간' 신설…최대 60만원 저렴",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892024",
+     "t": "2026-12-26T11:30:00+09:00",
+     "by": "getnews.co.kr"
+    },
     {
      "title": "대한항공, 29% 낮춘 운임등급 신설…스케줄·노선 재조정",
      "link": "https://biz.sbs.co.kr/article_hub/20000355067?division=NAVER",
@@ -374,48 +416,6 @@
      "link": "http://www.joseilbo.com/news/news_read.php?uid=582624&class=17&grp=",
      "t": "2026-12-26T09:36:00+09:00",
      "by": "joseilbo.com"
-    },
-    {
-     "title": "통합 대한항공, 미주 7개 노선 최저 운임 29% 낮춰",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612260007",
-     "t": "2026-12-26T09:16:00+09:00",
-     "by": "sentv.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "비트코인",
-   "count": 7,
-   "items": [
-    {
-     "title": "비트코인 소폭 반등…미 현물 ETF 2억8,170만 달러 순유입",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793247",
-     "t": "2026-12-26T11:06:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "비트코인 15만달러 전망 빗나갔다…월가가 보는 내년은[도예리의 디지털...",
-     "link": "https://www.sedaily.com/article/20131063?ref=naver",
-     "t": "2026-12-26T09:01:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "[주간코인] 뒤늦게 찾아온 산타…비트코인 겨울 끝날까",
-     "link": "https://www.dailian.co.kr/news/view/1732050/?sc=Naver",
-     "t": "2026-12-26T09:00:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "[모닝 브리핑 ] 비트코인 5만 달러 턱밑…ETF 올해 93억 달러 샜다",
-     "link": "http://coinreaders.com/281274",
-     "t": "2026-12-26T08:58:00+09:00",
-     "by": "coinreaders.com"
-    },
-    {
-     "title": "12월 26일 아침 팟캐스트 미 10년물 금리 5.0276%로 상승…비트코인 반등...",
-     "link": "https://www.tokenpost.kr/news/insights/460484",
-     "t": "2026-12-26T05:34:00+09:00",
-     "by": "tokenpost.kr"
     }
    ]
   }

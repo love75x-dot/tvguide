@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-26 23:10 (한국 시간)
+갱신: 2026-12-27 00:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 23건)
 - **혈당** (질환·증상, 기사 21건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
@@ -18,6 +18,7 @@
 - **노로바이러스** (질환·증상, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 30대 남성 ‘신장’ 망가진 결정적 이유… “혈압약 안 먹었다” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302659.html
 - “서툴러도 괜찮아”…주 1회 요리하면, 치매 위험 67% 낮아진다 (kormedi.com) https://kormedi.com/?p=2931057
 - 이정복 서부발전 사장, 서인천 7호기 정비현장 점검…"위험 발견 시 즉... (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733411
 - 숙명여대, 뼈 건강 기능성 소재 개발 나서 (naeil.com) https://www.naeil.com/news/read/613730?ref=naver
@@ -47,4 +48,3 @@
 - 평택시민 10명 중 7명 "운동 부족"…걷기·운동 지원 확대 (newsis.com) https://www.newsis.com/view/NISX20261226_0003924367
 - 기안84 "상한 거 먹으면 백신 효과 "…'건강 걱정' 던에 충격 조언 (mt.co.kr) https://www.mt.co.kr/entertainment/2026/12/26/2026122615025298554
 - 노로바이러스 환자 7주 새 3.5배↑…인플루엔자( 독감 )는 2주 연속 감소 (segyebiz.com) http://www.segyebiz.com/newsView/20261226503341?OutUrl=naver
-- 세계 출혈 질환 식별 환자 51만 명 넘어… WFH 글로벌 서베이가 보여주는... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46512

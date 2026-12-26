@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-26T23:10:55.062757+09:00",
+ "updated": "2026-12-27T00:08:33.740901+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 32,
+   "count": 31,
    "pinned": true,
    "items": [
+    {
+     "title": "[비즈토크<하>] GTX-A 삼성역 철근 누락…설계·시공·감리 모두 뚫렸다",
+     "link": "https://news.tf.co.kr/read/economy/2405720.htm",
+     "t": "2026-12-27T00:04:00+09:00",
+     "by": "tf.co.kr"
+    },
     {
      "title": "김포 10대 뉴스 절반이 교통… GTX -D·2호선 1위",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3460832",
@@ -47,12 +53,6 @@
      "link": "https://www.yna.co.kr/view/AKR20261226035300052?input=1195m",
      "t": "2026-12-26T14:48:00+09:00",
      "by": "yna.co.kr"
-    },
-    {
-     "title": "송산그린시티서 동탄까지…화성시 동-서를 고속도로 로",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924343",
-     "t": "2026-12-26T14:15:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -156,7 +156,7 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 26,
+   "count": 25,
    "pinned": true,
    "items": [
     {
@@ -246,45 +246,21 @@
    ]
   },
   {
-   "name": "8개월 최저",
-   "count": 16,
-   "items": [
-    {
-     "title": "코스피 외국인 비중 8개월만 최저…'팔자' 지속",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH202612261835047rI",
-     "t": "2026-12-26T18:35:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "코스피 외국인 비중 8개월 만에 최저…반도체주 집중",
-     "link": "http://www.segyebiz.com/newsView/20261226503684?OutUrl=naver",
-     "t": "2026-12-26T16:30:00+09:00",
-     "by": "segyebiz.com"
-    },
-    {
-     "title": "삼전닉스 털어낸 외국인… 코스피 비중 8개월 만에 최저",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01387446645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-26T16:09:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "코스피 서 발 뺀 외인, 보유 비중 ‘37.27%’ 8개월 최저…반도체 매도 진...",
-     "link": "https://www.globalepic.co.kr/view.php?ud=2026122613263186587cc35ccc5c_29",
-     "t": "2026-12-26T13:32:00+09:00",
-     "by": "globalepic.co.kr"
-    },
-    {
-     "title": "코스피 외국인 비중 37.27%로 8개월 만에 최저…새해 복귀할까",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890595",
-     "t": "2026-12-26T13:24:00+09:00",
-     "by": "gokorea.kr"
-    }
-   ]
-  },
-  {
    "name": "코스피",
-   "count": 28,
+   "count": 26,
    "items": [
+    {
+     "title": "코스피 외국인 보유 비중 8개월 만에 최저",
+     "link": "http://www.kjdaily.com/article.php?aid=1798298198696368276",
+     "t": "2026-12-27T00:18:00+09:00",
+     "by": "kjdaily.com"
+    },
+    {
+     "title": "코스피 9300 다시 갈까…내년 1분기엔 조선·방산·원전 뜬다",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924383",
+     "t": "2026-12-27T00:05:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "트럼프 통상압박·재긴축 속 미 증시·코스피 변동성 확대",
      "link": "http://www.breaknews.com/1264233",
@@ -302,18 +278,6 @@
      "link": "https://www.ytn.co.kr/_ln/0102_202612261636382559",
      "t": "2026-12-26T16:36:00+09:00",
      "by": "ytn.co.kr"
-    },
-    {
-     "title": "연말 코스피 11조 팔고 떠난 외국인...새해엔 돌아올까",
-     "link": "https://www.sedaily.com/article/20131167?ref=naver",
-     "t": "2026-12-26T16:33:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "코스피 외국인 비중 8개월 만에 최저…반도체주 집중",
-     "link": "http://www.segyebiz.com/newsView/20261226503684?OutUrl=naver",
-     "t": "2026-12-26T16:30:00+09:00",
-     "by": "segyebiz.com"
     }
    ]
   },
@@ -321,6 +285,12 @@
    "name": "이전",
    "count": 18,
    "items": [
+    {
+     "title": "[비즈토크<상>] 금리 대신 '이전'이 화두 된 한은…세종행 후폭풍",
+     "link": "https://news.tf.co.kr/read/economy/2405721.htm",
+     "t": "2026-12-27T00:01:00+09:00",
+     "by": "tf.co.kr"
+    },
     {
      "title": "\"한은 이전, 춘천은 되고 세종은 안 되나\" 하루 SNS 8건 올린 李…曺 탄...",
      "link": "https://www.ajunews.com/view/20261226194318085",
@@ -341,12 +311,6 @@
     },
     {
      "title": "[속보]이재명 대통령 “한은 이전, 춘천은 되고 세종은 왜 안 되나”",
-     "link": "https://magazine.hankyung.com/business/article/202612263176b",
-     "t": "2026-12-26T17:17:00+09:00",
-     "by": "magazine.hankyung.com"
-    },
-    {
-     "title": "이재명 대통령 “한은 이전, 춘천은 되고 세종은 왜 안 되나”",
      "link": "https://magazine.hankyung.com/business/article/202612263176b",
      "t": "2026-12-26T17:17:00+09:00",
      "by": "magazine.hankyung.com"
@@ -390,38 +354,74 @@
    ]
   },
   {
-   "name": "반도체",
-   "count": 14,
+   "name": "연말",
+   "count": 12,
    "items": [
     {
-     "title": "코스피 외인 비중 4월 이후 최저...반도체 투심 영향",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612261636382559",
-     "t": "2026-12-26T16:36:00+09:00",
-     "by": "ytn.co.kr"
+     "title": "[박근종 칼럼] 경제지표 호조에도 썰렁한 연말 특수, 내수·자영업 숨통...",
+     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=773808",
+     "t": "2026-12-26T23:38:00+09:00",
+     "by": "mhns.co.kr"
     },
     {
-     "title": "[피플H] ①\" 코스피 좌우하는 반도체…AI 투자 다음 주자는 CPU\"",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898479",
-     "t": "2026-12-26T14:04:00+09:00",
-     "by": "hansbiz.co.kr"
+     "title": "러 재계, 푸틴과 연말 회동 후 \"우크라전 2년가량 더 지속\" 전망",
+     "link": "https://www.news1.kr/world/europe/6399107",
+     "t": "2026-12-26T17:42:00+09:00",
+     "by": "news1.kr"
     },
     {
-     "title": "반도체에 등 돌린 투심… 코스피 외국인 지분율 8개월래 최저",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1735228",
-     "t": "2026-12-26T13:54:00+09:00",
-     "by": "ebn.co.kr"
+     "title": "함평군, '받은 마음 다시 이웃에게'... 연말 수놓은 고향사랑기부",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=521851",
+     "t": "2026-12-26T17:02:00+09:00",
+     "by": "newsworker.co.kr"
     },
     {
-     "title": "코스피 서 발 뺀 외인, 보유 비중 ‘37.27%’ 8개월 최저…반도체 매도 진...",
-     "link": "https://www.globalepic.co.kr/view.php?ud=2026122613263186587cc35ccc5c_29",
-     "t": "2026-12-26T13:32:00+09:00",
-     "by": "globalepic.co.kr"
+     "title": "[금상소] 연말 IRP 절세 막차⋯은행보다 가입 방식부터 따져야",
+     "link": "https://www.etoday.co.kr/news/view/2665103",
+     "t": "2026-12-26T17:00:00+09:00",
+     "by": "etoday.co.kr"
     },
     {
-     "title": "무디스 한국 신용도 Aa2 평가…반도체 경쟁력 속 국가채무·고령화 변수",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855298",
-     "t": "2026-12-26T12:56:00+09:00",
-     "by": "jemin.com"
+     "title": "연말 코스피 11조 팔고 떠난 외국인...새해엔 돌아올까",
+     "link": "https://www.sedaily.com/article/20131167?ref=naver",
+     "t": "2026-12-26T16:33:00+09:00",
+     "by": "sedaily.com"
+    }
+   ]
+  },
+  {
+   "name": "성탄절",
+   "count": 12,
+   "items": [
+    {
+     "title": "부모가 성탄절 선물 사러 간 사이 화재..장흥 삼남매 참변",
+     "link": "http://www.breaknews.com/1264235",
+     "t": "2026-12-26T20:40:00+09:00",
+     "by": "breaknews.com"
+    },
+    {
+     "title": "복지 지원도 화재감지기도 '성탄절 세 남매 참변' 못 막았다…'119 자동...",
+     "link": "https://www.ikbc.co.kr/article/view/kbc202612260027",
+     "t": "2026-12-26T19:24:00+09:00",
+     "by": "ikbc.co.kr"
+    },
+    {
+     "title": "성탄절 참변 3남매, 빈소 눈물만… 시민보험금 못 받자 지역사회 손길",
+     "link": "https://www.kmib.co.kr/article/20261226500075",
+     "t": "2026-12-26T17:53:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "‘11살·8살·7살’ 3남매 성탄절 로봇장난감 샀는데…안타까운 참변, 빈...",
+     "link": "https://biz.heraldcorp.com/article/10980628?ref=naver",
+     "t": "2026-12-26T17:50:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "성탄절 화마에 스러진 장흥 세 남매…전남광주 각계 애도 물결",
+     "link": "https://www.pressian.com/pages/articles/2026122616553397817?utm_source=naver&utm_medium=search",
+     "t": "2026-12-26T17:10:00+09:00",
+     "by": "pressian.com"
     }
    ]
   }

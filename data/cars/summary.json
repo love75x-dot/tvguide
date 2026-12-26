@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T23:10:55.062757+09:00",
+ "updated": "2026-12-27T00:08:33.740901+09:00",
  "hot": [
   {
    "name": "렉스턴",
-   "count": 14,
-   "prev": 90,
-   "rise": 316,
+   "count": 13,
+   "prev": 91,
+   "rise": 76,
    "moto": false,
    "why": []
   },
@@ -13,7 +13,7 @@
    "name": "PV5",
    "count": 6,
    "prev": 27,
-   "rise": 8,
+   "rise": -43,
    "moto": false,
    "why": [
     "판매 1위"
@@ -22,8 +22,8 @@
   {
    "name": "싼타페",
    "count": 5,
-   "prev": 15,
-   "rise": -52,
+   "prev": 14,
+   "rise": -65,
    "moto": false,
    "why": [
     "가격 공개"
@@ -32,8 +32,8 @@
   {
    "name": "쏘렌토",
    "count": 3,
-   "prev": 5,
-   "rise": -11,
+   "prev": 3,
+   "rise": -40,
    "moto": false,
    "why": []
   },
@@ -41,7 +41,7 @@
    "name": "팰리세이드",
    "count": 2,
    "prev": 1,
-   "rise": -5,
+   "rise": -37,
    "moto": false,
    "why": [
     "리콜"
@@ -51,15 +51,15 @@
    "name": "X5",
    "count": 2,
    "prev": 0,
-   "rise": 23,
+   "rise": -9,
    "moto": false,
    "why": []
   },
   {
    "name": "모델 Y",
    "count": 2,
-   "prev": 7,
-   "rise": -12,
+   "prev": 5,
+   "rise": -47,
    "moto": false,
    "why": []
   },
@@ -67,7 +67,7 @@
    "name": "CBR",
    "count": 1,
    "prev": 0,
-   "rise": -18,
+   "rise": -51,
    "moto": true,
    "why": []
   },
@@ -75,7 +75,7 @@
    "name": "토레스",
    "count": 1,
    "prev": 0,
-   "rise": 4,
+   "rise": -30,
    "moto": false,
    "why": []
   },
@@ -83,7 +83,7 @@
    "name": "XC60",
    "count": 1,
    "prev": 0,
-   "rise": -11,
+   "rise": -39,
    "moto": false,
    "why": []
   }

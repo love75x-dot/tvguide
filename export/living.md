@@ -1,21 +1,21 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-26 09:11 (한국 시간)
+갱신: 2026-12-26 10:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 97건) · 많이 다룬 방향: 절약
-- **전기요금** (생활비·절약, 기사 56건) · 많이 다룬 방향: 절약, 주의
-- **난방** (계절 살림, 기사 51건) · 많이 다룬 방향: 주의, 절약
-- **동파** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의, 방법, 추천
+- **김장** (계절 살림, 기사 96건) · 많이 다룬 방향: 절약
+- **전기요금** (생활비·절약, 기사 51건) · 많이 다룬 방향: 절약, 주의
+- **난방** (계절 살림, 기사 47건) · 많이 다룬 방향: 주의, 절약, 방법
+- **동파** (계절 살림, 기사 11건) · 많이 다룬 방향: 주의, 방법, 추천
 - **관리비** (생활비·절약, 기사 9건)
 - **트리** (인테리어·가구, 기사 6건)
-- **정리** (정리·수납, 기사 5건) · 많이 다룬 방향: 방법
-- **곰팡이** (청소·세탁, 기사 4건)
-- **단열** (계절 살림, 기사 4건)
 - **먼지** (청소·세탁, 기사 4건) · 많이 다룬 방향: 방법
 - **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 추천
-- **가습기** (계절 살림, 기사 3건) · 많이 다룬 방향: 방법, 주의
+- **정리** (정리·수납, 기사 4건) · 많이 다룬 방향: 방법
+- **곰팡이** (청소·세탁, 기사 3건)
+- **단열** (계절 살림, 기사 3건)
+- **보일러** (계절 살림, 기사 3건) · 많이 다룬 방향: 방법, 절약
+- **생활용품** (주방·생활용품, 기사 3건) · 많이 다룬 방향: 절약
 - **섬유유연제** (청소·세탁, 기사 3건)
 - **세제** (청소·세탁, 기사 3건)
-- **수납** (정리·수납, 기사 3건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **항공권** (여가·생활편의) 클릭 ▲79% · 블로그 후기 1334300
@@ -34,6 +34,11 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- 주방 가전 소비자 10명중 9명 "내부 소재 따진다" (newsis.com) https://www.newsis.com/view/NISX20261224_0003922861
+- 체감 영하 20도에 보일러 풀가동?… 난방 비 줄이는 '꿀팁' (hankyung.com) https://www.hankyung.com/article/2026122629377
+- 새해 맞이 대청소 준비한다면...집 정리법과 유용한 생활용품 제안 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792700
+- 강원 1호 분산에너지 특구 ‘고성’ 최종 지정…110억 투입 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261226500012
+- 독감 대유행... 겨울철 건강한 아침 생활 습관 제안 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792685
 - 피죤, '해봄경제'로 시작하는 새해 살림법 제안 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792665
 - 겨울 빨래 건조대, 창가 벽에 바짝 붙이지 말아야 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=430550
 - “더워요” “추워요”…지하철 냉 난방 민원, 한여름·한겨울보다 5월에... (munhwa.com) https://www.munhwa.com/article/11641317?ref=naver
@@ -49,8 +54,3 @@
 - [건강꿀팁] 겨울철 '코피' 지혈 방법, 병원에 가야 하는 기준 6가지 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186465
 - 신혼집을 좀 일찍 샀을 뿐인데요...가산세까지요?[세금, 그 후] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01079126645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - "신혼집 미리 샀을 뿐인데"…3년 뒤 취득세에 가산세까지[세금, 그 후] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01079126645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 난방 비 아끼고 문화 인프라 만끽…새로운 생활거점, 도서관은 '핫하다' (tf.co.kr) https://news.tf.co.kr/read/life/2405662.htm
-- 온실 틈새 막으면 난방 비 최대 20% 절감…환기창·보온커튼부터 점검 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=73093
-- [위키 꿀팁 ] 겨울 블라인드 청소 법, '극세사' 먼지 닦는 순서와 물세척 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186451
-- 강예원, 父 사망 후 빚만 11억원…" 생활비 아끼려 母와 합가" ('안녕하세... (tenasia.co.kr) https://www.tenasia.co.kr/article/2026122525714
-- 산업용 전기요금 차등제 도입...지역은 '실망' (knn.co.kr) https://news.knn.co.kr/news/article/196306

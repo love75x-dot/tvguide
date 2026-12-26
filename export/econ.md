@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-26 09:11 (한국 시간)
+갱신: 2026-12-26 10:08 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 32곳)
-   - 서울 지하철 9호선 연장, 공정률 45%에 공사비 또 늘었다 https://www.asiaa.co.kr/news/articleView.html?idxno=277540
-   - 인천시, 내년 말 '대장홍대선 계양역 연장' 도시 철도 망 변경계획 신청 https://www.incheontoday.com/news/articleView.html?idxno=328308
-   - 철근 절반 빠뜨린 현대건설… GTX 삼성역 보강비 떠안는다 [많이 본 경제... https://biz.sbs.co.kr/article_hub/20000354971?division=NAVER
-2. **부동산 호재** (언론사 14곳)
-   - 분당 재건축 ‘미야오’ 뜬다…소형도 13억 돌파 https://www.mk.co.kr/article/12242308
-   - 10대 건설사 정비사업 수주 70조 눈앞…현대·삼성·GS가 39조 ‘싹쓸이... https://www.ekn.kr/web/view.php?key=20261224021447790
-   - 도봉·방학역 더블 역세권 스트리트형 상가 ‘도봉 아테라’ 단지 내 상... https://view.asiae.co.kr/article/2026122415255073637
+   - 강진~광주 고속도로 타고 청자촌으로 ‘청자와 민화 즐겨요’ https://www.ikbc.co.kr/article/view/kbc202612260011
+   - 강진~광주 고속도로 24일 개통 …이동시간 34분 단축 http://www.newsmaker.or.kr/news/articleView.html?idxno=188309
+   - 강진군, 광주 오가는 길 넓어졌다… 고속도로 24일 개방 http://www.newsmaker.or.kr/news/articleView.html?idxno=188224
+2. **부동산 호재** (언론사 17곳)
+   - 경북도청 신도시 에 공공건축 잇따라…'인구 가속' 기대 https://www.newsis.com/view/NISX20261226_0003924243
+   - 방배13구역 막판 합의에 초과 달성…서울시 “내년도 3만호 착공”[집슐... https://www.sedaily.com/article/20131129?ref=naver
+   - 잘나가던 재건축 날벼락 맞았다…상가가 애물단지 된 까닭 [이슬기의 새... https://www.hankyung.com/article/2026122383336
 3. **정책브리핑** (언론사 5곳)
    - 한일 외교장관 통화(12.25) 결과 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795399&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-25&endDate=2026-12-25&srchWord=&period=
    - 성탄절 연휴 강추위 대비, 한파 재난 위기경보 '주의' 단계 격상 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795402&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-25&endDate=2026-12-25&srchWord=&period=
    - [설명] 이제 혁신도시 기업의 입주와 성장, 공공기관 협업 등 전 과정을 지원합니다 https://www.korea.kr/briefing/actuallyView.do?newsId=148978781
-4. **월급·생활 속 경제** (언론사 25곳)
-   - "사업비 84억 원 편성" 저축 시 정부 지원금 얹어 준다 https://www.gukjenews.com/news/articleView.html?idxno=3793216
-   - [TheTax] "소득세 90% 감면, 나도?"...청년 첫 연말정산 '꿀팁' https://www.mt.co.kr/economy/2026/12/26/2026122509112557185
-   - "연말에 연차 몰아 쓰면 월급 이 줄어들 수 있다고요?"[직장인 완생] https://www.newsis.com/view/NISX20261224_0003922498
-5. **코스피** (언론사 27곳)
-   - 외국인 11.5조 '팔자'에 코스피 비중 37%..."8개월래 최저치" https://www.fnnews.com/news/202612260839077637
-   - 코스피 외국인 비중 8개월 만에 최저…삼성전자 17년 만에 최저치 https://www.sentv.co.kr/article/view/sentv202612260006
-   - 외국인 코스피 비중 8개월 만에 최저… 새해 반도체가 변수 https://www.newscj.com/news/articleView.html?idxno=3460755
-6. **이전** (언론사 15곳)
-   - “직장이 지방 가는데, 서울 집 팔까요?”…2차 공공기관 이전, 부동산 ... https://www.mk.co.kr/article/12243111
-   - 공공기관 이전, 지나친 낙관은 '금물'인 까닭 http://www.jbsori.com/news/articleView.html?idxno=18421
-   - [이슈체크] 한국은행 세종 이전, 첫발부터 '삐걱'…사전 협의 공방에 노... https://www.thepublic.kr/news/articleView.html?idxno=333182
-7. **성탄절** (언론사 15곳)
-   - 성탄절 선물 사러 나갔다가 세 자녀 잃은 부모…빈소엔 해맑게 웃는 아... https://www.imaeil.com/page/view/2026122607242141290
-   - 트럼프, 성탄절에도 강경 이민정책 고수… 중간선거 패배는 남 탓 https://www.newscj.com/news/articleView.html?idxno=3460749
-   - 나이지리아 성탄절 '쌀 나눔 소문'에 압사 참사…최소 19명 사망·12명 부... https://www.jemin.com/news/articleView.html?idxno=855221
-8. **증시** (언론사 14곳)
+4. **월급·생활 속 경제** (언론사 27곳)
+   - “ 월급 들어오면 뭐하나, 이자만 67만원인데”…급할 때 요긴하던 ‘마... https://www.sedaily.com/article/20131136?ref=naver
+   - 연차 나흘 내고 9일 쉬려다… 월급 줄어들 수도 있다고? https://www.jnilbo.com/news/articleView.html?idxno=90000098472
+   - 경기도, 27년 생활임금 월 271만 원 '전국 2위'… 최저임금 보다 48만 원↑ https://news.skbroadband.com/news/articleView.html?idxno=247009
+5. **코스피** (언론사 35곳)
+   - 레버리지 투자 손실, 코스피 27% 올라도 수익률 꼴찌…원금 회복의 함정 https://www.topstarnews.net/news/articleView.html?idxno=16309697
+   - 코스피 외국인 비중 8개월 만에 최저…"반도체 투자 심리 위축 영향" http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5238336
+   - 코스피 외국인 보유 비중 8개월 만에 최저…반도체株 매도 집중 https://www.g-enews.com/view.php?ud=202612260956381942112616b072_1
+6. **반도체** (언론사 18곳)
+   - 코스피 외국인 비중 8개월 만에 최저…"반도체 투자 심리 위축 영향" http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5238336
+   - 코스피 외국인 보유 비중 8개월 만에 최저…반도체株 매도 집중 https://www.g-enews.com/view.php?ud=202612260956381942112616b072_1
+   - [美 의존 보고서④] 반도체가 끌어내린 환율…내년엔 美 금리·해외투자... https://www.ntoday.co.kr/news/articleView.html?idxno=131979
+7. **증시** (언론사 14곳)
+   - "20% 뛰었다" 산타 찾아온 이 업종...반도체주는 울었다[김근희의 증시... https://www.mt.co.kr/stock/2026/12/26/2026122416554450661
    - [딜터뷰] [영상] AI·반도체 여전히 증시 핵심…글로벌 유동성이 관건 https://dealsite.co.kr/articles/175244
    - 올해 증시 30일 폐장…투자자가 기억해야 할 '28일' https://www.newsway.co.kr/news/view?ud=2026122216445966641
-   - 코스피 ·반도체·방산 내년 향방은…한국투자증권, 26~27일 증시 전망 특... https://www.thepublic.kr/news/articleView.html?idxno=333226
-9. **외국인** (언론사 14곳)
-   - 외국인 11.5조 '팔자'에 코스피 비중 37%..."8개월래 최저치" https://www.fnnews.com/news/202612260839077637
-   - 코스피 외국인 비중 8개월 만에 최저…삼성전자 17년 만에 최저치 https://www.sentv.co.kr/article/view/sentv202612260006
-   - 외국인 '팔자' 속 신용융자잔고 26조원…빚투 다시 '꿈틀'? http://www.hansbiz.co.kr/news/articleView.html?idxno=898456
-10. **반도체** (언론사 14곳)
-   - 외국인 코스피 비중 8개월 만에 최저… 새해 반도체가 변수 https://www.newscj.com/news/articleView.html?idxno=3460755
-   - [딜터뷰] [영상] AI·반도체 여전히 증시 핵심…글로벌 유동성이 관건 https://dealsite.co.kr/articles/175244
-   - [2026 결산]'9000피' 환호 뒤 남은 상처…'반도체 쏠림·레버리지'에 멍... https://daily.hankooki.com/news/articleView.html?idxno=1438833
+8. **금리** (언론사 13곳)
+   - 예대 금리 차, 1998년 이후 '최저'…은행권 한숨 늘어 http://www.hansbiz.co.kr/news/articleView.html?idxno=898462
+   - [美 의존 보고서④] 반도체가 끌어내린 환율…내년엔 美 금리·해외투자... https://www.ntoday.co.kr/news/articleView.html?idxno=131979
+   - “이자 장사 쏠쏠했는데”… 금리 상승에 마진 줄고 연체 늘자 은행권 한... https://www.mk.co.kr/article/12243112
+9. **이전** (언론사 12곳)
+   - “직장이 지방 가는데, 서울 집 팔까요?”…2차 공공기관 이전, 부동산 ... https://www.mk.co.kr/article/12243111
+   - "나눠 먹기 배제" vs "고무줄 잣대"…공공기관 174곳 지방 이전 놓고 격... https://www.newsworks.co.kr/news/articleView.html?idxno=908038
+   - 산업은행 서울 잔류에 '정치적 계산' 의혹까지…부산 이전 무산 후폭풍 https://bizhankook.com/articles/kdb-seoul-remain-political-controversy.html
+10. **대한항공** (언론사 8곳)
+   - 운임 올리고 저가 항공권 신설한 대한항공…소비자 실제 부담은 https://www.greened.kr/news/articleView.html?idxno=358677
+   - "미국 왕복 항공권 최대 60만원 싸진다"…대한항공 무슨 일 https://www.edaily.co.kr/News/Read?newsId=01220166645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 싼 항공권 늘리고 출발시간 나누고…통합 대한항공, 운임·노선 재편 http://www.joseilbo.com/news/news_read.php?uid=582624&class=17&grp=
 
 ## 신청 마감 임박
 - 하나히어링 구리센터, 내년 1월까지 보청기 지원금 상담 (마감 2027-01-31) https://siminilbo.co.kr/news/newsview.php?ncode=1160281810089063
@@ -49,33 +49,33 @@
 - 부산 기장군, 전 군민에 30만원 지급... 내년 2월 1일부터 신청 (마감 2027-04-02) http://www.newskr.kr/news/articleView.html?idxno=109272
 
 ## 최근 24시간 소식
-- [현대차, 시대를 달리다③] 인류를 위한 진보, 피지컬 AI로 잇다 (ntoday.co.kr) https://www.ntoday.co.kr/news/articleView.html?idxno=131965
-- “다시 걷는 아들”…의료 급여 수급자 일상 복귀 사례 11편 선정 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979203
-- 앤트로픽, 클로드 작성 암호학 연구 노트 222편 공개… 'AI+형식 검증' 시... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=100245
-- “이자 장사 쏠쏠했는데”… 금리 상승에 마진 줄고 연체 늘자 은행권 한... (mk.co.kr) https://www.mk.co.kr/article/12243112
-- 외국인 11.5조 '팔자'에 코스피 비중 37%..."8개월래 최저치" (fnnews.com) https://www.fnnews.com/news/202612260839077637
-- ESG금융 2254조 외형 성장...민간 자금 공급은 '뒷걸음' (asiaa.co.kr) https://www.asiaa.co.kr/news/articleView.html?idxno=277571
-- “직장이 지방 가는데, 서울 집 팔까요?”…2차 공공기관 이전, 부동산 ... (mk.co.kr) https://www.mk.co.kr/article/12243111
-- 중국, 내수 경제 살리려 재정지출 확대...한국에 '호기' (choicenews.co.kr) http://www.choicenews.co.kr/news/articleView.html?idxno=174342
-- 코스피 외국인 비중 8개월 만에 최저…삼성전자 17년 만에 최저치 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612260006
-- 외국인 '팔자' 속 신용융자잔고 26조원…빚투 다시 '꿈틀'? (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898456
-- 외국인 코스피 비중 8개월 만에 최저… 새해 반도체가 변수 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3460755
-- [딜터뷰] [영상] AI·반도체 여전히 증시 핵심…글로벌 유동성이 관건 (dealsite.co.kr) https://dealsite.co.kr/articles/175244
-- 이순채 토스트와 다큐영화 ‘마지막 주문을 받습니다’… “결국 사람이... (h21.hani.co.kr) https://h21.hani.co.kr/arti/culture/culture_general/60347.html
-- 권고사직은 ‘딸깍’ 안 됩니다[한용현의 노동법 새겨보기](68) (weekly.khan.co.kr) https://weekly.khan.co.kr/article/202612260900031
-- 비트코인 15만달러 전망 빗나갔다…월가가 보는 내년은[도예리의 디지털... (sedaily.com) https://www.sedaily.com/article/20131063?ref=naver
-- 외국인은 팔고 개미는 빚냈다…'빚투' 다시 26조원 돌파 (kizmom.com) https://www.kizmom.com/news/articleView.html?idxno=114899
-- “학교만으론 부족해요”…학원 품은 교육 생활권 단지 인기 (mk.co.kr) https://www.mk.co.kr/article/12242260
-- [이호연의 D톡스] 대통령과 가까워서 남았다?…‘ 경제 수도 서울’의 선... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122510465917243
-- [주간코인] 뒤늦게 찾아온 산타…비트코인 겨울 끝날까 (dailian.co.kr) https://www.dailian.co.kr/news/view/1732050/?sc=Naver
-- SK인텔릭스, 지역 취약계층에 '희망상자' 100개 전달 (asiaa.co.kr) https://www.asiaa.co.kr/news/articleView.html?idxno=277557
-- 내년 코스피 7000?..."연초 보릿고개 넘기면 기회" (bizwatch.co.kr) https://news.bizwatch.co.kr/article/market/2026/12/23/0028
-- [2026 결산]'9000피' 환호 뒤 남은 상처…'반도체 쏠림·레버리지'에 멍... (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1438833
-- 700선 주저앉은 코스닥, 내년에는 달라질까 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2508668
-- ‘똘똘한 한 채’가 만든 착각…우리가 경제 뉴스를 잘못 읽는 이유 [경... (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748774&ref=A
-- [2027 달라지는 법·제도] “중소기업 졸업해도 감면 혜택 3년 더”…달... (tfmedia.co.kr) https://www.tfmedia.co.kr/news/article.html?no=210115
-- 현대건설, '디에이치 반포124' 갤러리 개관…1801가구 일반분양 (kdfnews.com) http://www.kdfnews.com/news/articleView.html?idxno=192769
-- 10대 건설사 정비사업 수주 70조 눈앞…현대·삼성·GS가 39조 ‘싹쓸이... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261224021447790
-- 도봉·방학역 더블 역세권 스트리트형 상가 ‘도봉 아테라’ 단지 내 상... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122415255073637
-- [특집 기고] 경력자를 뽑겠다는데, 청년은 어디서 경력을 쌓나 (sisunnews.co.kr) http://www.sisunnews.co.kr/news/articleView.html?idxno=252333
-- [데스크칼럼] 사상 최대의 해, 웃지 못한 사람들 (seoulfn.com) https://www.seoulfn.com/news/articleView.html?idxno=646609
+- 경북도청 신도시 에 공공건축 잇따라…'인구 가속' 기대 (newsis.com) https://www.newsis.com/view/NISX20261226_0003924243
+- RFHIC 5%대 강세…광통신주 혼조, 빛과전자도 2%대 올라 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=639286
+- 남양주시새마을회, 새마을지도자대회 성료 (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=247897
+- 승점 1점 버는데 ‘305억원’, 처참한 맨유…EPL 주급 상위 17명에 ‘꼴... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612261009003?pt=nv
+- 예대 금리 차, 1998년 이후 '최저'…은행권 한숨 늘어 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898462
+- 다시 고개 드는 ‘빚투’…신용융자 잔고 15거래일 연속 증가 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612260010
+- [주말 인터뷰] 비행기 고치는 기술 배운 영주 청년들, 고향에서 일할 수... (yeongnam.com) https://www.yeongnam.com/web/view.php?key=20261226029248759
+- 포항 아파트값 106주째 하락…전셋값 하락률도 전국 1·2위 (kbmaeil.com) https://www.kbmaeil.com/article/20261226500031
+- 삼전닉스 주춤하자 현대차 펄펄…자동차 아닌 로봇이 띄운 주가 [주간 ... (thescoop.co.kr) https://www.thescoop.co.kr/news/articleView.html?idxno=312773
+- 레버리지 투자 손실, 코스피 27% 올라도 수익률 꼴찌…원금 회복의 함정 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16309697
+- 외국인 팔자에도 '빚투' 다시 꿈틀…신용융자 잔고 15거래일 연속 증가 (mbnmoney.mbn.co.kr) http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005992192
+- 주유소 기름값 32주 연속 하락…휘발유 1810원, 최고가격제 정상화 변수 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16309696
+- 방배13구역 막판 합의에 초과 달성…서울시 “내년도 3만호 착공”[집슐... (sedaily.com) https://www.sedaily.com/article/20131129?ref=naver
+- ‘모두의 AI’ 설득 나선 李 “목숨줄 외국 AI에 의존할 수 없어” (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01233286645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [인사] 고양시 (yna.co.kr) https://www.yna.co.kr/view/AKR20261226022100060?input=1195m
+- 호떡·핫도그·고구마까지…겨울철 간식 물가 줄줄이 상승 (mbnmoney.mbn.co.kr) http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005992191
+- [외환] 성탄절 휴일에 거래 '절벽'…1,340원 턱밑 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451350
+- [이종일의 의원탐구]⑮김우성 "연수구, 인천의 강남 명성 되찾을 것" (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01223446645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 코스피 외국인 비중 8개월 만에 최저…"반도체 투자 심리 위축 영향" (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5238336
+- 질주하는 삼성전기, 반등하는 LG이노텍…AI 수요에 전망 '맑음' (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122417124306917
+- 잘나가던 재건축 날벼락 맞았다…상가가 애물단지 된 까닭 [이슬기의 새... (hankyung.com) https://www.hankyung.com/article/2026122383336
+- 똑같이 3000만원 맡겨도 이자 4만원 차이…새해 달라질 이것 (hankyung.com) https://www.hankyung.com/article/202612241516i
+- [금쪽상식] 중앙은행의 독립성, 왜 중요할까 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2508579
+- 운임 올리고 저가 항공권 신설한 대한항공…소비자 실제 부담은 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=358677
+- 코스피 외국인 보유 비중 8개월 만에 최저…반도체株 매도 집중 (g-enews.com) https://www.g-enews.com/view.php?ud=202612260956381942112616b072_1
+- NDF, 1,333.50/ 1,333.90원…0.90원↑ (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451349
+- [주요 신문 사설](26일 조간) (yna.co.kr) https://www.yna.co.kr/view/AKR20261226019500011?input=1195m
+- 의정부시, 재개발 ‧ 재건축 속도 높인다…‘맞춤형 드림 케어’ 추진 (pressian.com) https://www.pressian.com/pages/articles/2026122610001886725?utm_source=naver&utm_medium=search
+- 글로벌 신평사 피치 “내년 신용시장 대체로 안정적…AI가 최대 변수” (etnews.com) https://www.etnews.com/20261226000014
+- “32억이 27억 됐다”…잠실 대단지 집값 하락 ‘속수무책’ (mk.co.kr) https://www.mk.co.kr/article/12243129

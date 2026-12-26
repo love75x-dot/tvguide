@@ -1,14 +1,17 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-26 09:11 (한국 시간)
+갱신: 2026-12-26 10:08 (한국 시간)
 ## 지금 뜨는 요리
-- **제육볶음** (편스토랑)
 - **갈비찜** (편스토랑)
 - **홍게미역국** (편스토랑)
 - **김치찌개** (편스토랑)
+- **제육볶음** (편스토랑)
 - **봄동전**
 - **감자튀김**
+- **봄동비빔국수** (나 혼자 산다)
 
 ## 최근 방송·유튜브 레시피 기사
+- 29CM, '29 스타일 레시피 ' 가을·겨울 소개 상품 거래액 86%↑ (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792684
+- 나혼자산다, 덩어리즈 봄동비빔국수 #나혼산 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612260070
 - "감자튀김 하나에 15시간?"…1840만뷰 터진 이 레시피 (ajunews.com) https://www.ajunews.com/view/20261223165754333
 - 김신영, 할머니 레시피 로 봄동전&수정과 준비...빗소리에 맛도 두 배 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792618
 - '나 혼자 산다-덩어리즈’ 양념게장·수육 먹방…김신영 생일 파티 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/307179
@@ -23,4 +26,3 @@
 - 편스토랑 이정현, 아일릿 위해 관리식 요리 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16308620
 - 감자 얇게 썰어 머핀 틀에 넣었더니…435만명이 본 레시피 의 정체 (ajunews.com) https://www.ajunews.com/view/20261223133136297
 - 배우 아니고 셰프였나…차승원, 제육-김찌-김볶 동시 완성 ' 레시피 공개... (atstar1.com) http://www.atstar1.com/news/articleView.html?idxno=6042289
-- '편스토랑' 차승원·김설현, 제육볶음 집밥 케미 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16307514

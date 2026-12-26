@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-26 09:11 (한국 시간)
+갱신: 2026-12-26 10:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 조권, '양성애자' 구용규와 크리스마스도 함께 "너는 소중해" (기사 1건) https://news.nate.com/view/20261225n13650
 - '눈 밑 지방재배치' 이영지 맞아? 살까지 쏙…배꼽티 소화한 아이돌 미... (기사 1건) https://news.nate.com/view/20261225n13719
@@ -15,41 +15,41 @@
 - 이다해♥세븐 딸, 태어나자마자 명품 바구니에 쏙…세 식구 첫 크리스마스 (기사 1건) https://news.nate.com/view/20261225n12473
 - 정지소, 개명 이유=가정사 때문이었다 "母 재혼 후 태어난 동생 위해…친부... (기사 2건) https://news.nate.com/view/20261225n10995
 - [포토S] '신세계 회장 딸' 애니, '과감한 오프숄더 드레스' (기사 1건) https://news.nate.com/view/20261225n07654
-- [포토] 소연(i-dle), 파격적인 자태 (기사 1건) https://news.nate.com/view/20261225n08002
-- [TD포토] 있지 채령 '미친 각선미' (기사 1건) https://news.nate.com/view/20261225n08225
 - '재산 1조설' 리사, 한국·미국·태국 집 3채…"75억 성북동 집, 이모님이 ... (기사 8건) https://news.nate.com/view/20261225n13937
 - 베복 이희진 맞아? 투턱 잡힌 후덕 근황…간미연 "50㎏ 넘지 마" 잡도리 (... (기사 1건) https://news.nate.com/view/20261225n04792
 - [포토] A2O LITE 아이찡, 리틀보아 이모지 (기사 1건) https://news.nate.com/view/20261225n07161
-- '100억 재산설' 곽튜브, 전현무 앞 '600만원 한우 회식비' 내기서 패배 ... (기사 2건) https://news.nate.com/view/20261225n13745
+- '100억 재산설' 곽튜브, 전현무 앞 '600만원 한우 회식비' 내기서 패배 ... (기사 3건) https://news.nate.com/view/20261225n13745
+- "내 남편 여봉봉" 에일리, 이혼한 마당에 '이 난리'…이브 콘서트서 '충격'... (기사 1건) https://news.nate.com/view/20261225n06432
+- 이선민 빽빽해진 머리, 모발 이식 5일차 고백에 구성환도 실토 "난 두피 타... (기사 9건) https://news.nate.com/view/20261225n13988
 
 ## 최근 연예 기사
+- 파혼 딛고 재출연…‘나솔사계’ 20기 영호, 첫 데이트 선택서 쉽게 발 못 뗐다 (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTE1JaHlPQllOZlJhR3pQVGxsSlB2enVqOTZqdmxNWVFmaUtxVmc2NFdJVkhOZ19hOEZOTXZqN2hXVVpyejliMl9PczJkdDg0dVltVV9xSG9JQ2YxT2JTSFdSUGF2U1BwbGpaRUxN?oc=5
+- 가비, 결혼·임신 발표 이어 ‘카우몰’ 우승…“나 진짜 너무 행복해” (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE4tZFU0c21DOWtNSXZJaGl5OUhPTGl6eGNoVVFoRDBieXZqR0JnNjRhRGhNNzVRQXVGdjd4c0FLTTBudm5nLVRCWXNWcU1wUV82R0FMZ1hXMkQtcHlzQllFanVVamswUlNkc3BTYWZn?oc=5
+- '굿파트너', 장나라 친부 권해효였다⋯'너의 그라운드' 꺾고 고공행진 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE1PTnlXcXNEWXZpX3FJTXBudlJOaEJNTjdkVHBjSGVfRFFRVWFnN0hmeHJlYlZ2S0I2WnBDQ1gwbWZ1enU1OHJ4UXRfcmM0ZUk?oc=5
+- ‘너의 그라운드’ 한효주·공명, 13년 만에 재회…멈춰버린 꿈 다시 뛴다 (www.frame-less.co.kr) https://news.google.com/rss/articles/CBMibkFVX3lxTE1NZXhyeC0wcWt5dGZqZ3lsX0FWZHkzcV9WSXVPUEZncjNCREN4SGVPN0Zoako5a0Y5WmdLcDNpMEpmazYtVlZ5cXVIOVJHeDA0ekNmZmRTSHRfY0h0MlVkM21FQjdlcGgxZUtxd0Fn?oc=5
+- 가비, 로브와 결혼·임신 발표 이어 '카우몰' 우승...'겹경사' (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE92WTVNUURnaVloMm1rOS1FaVMwZ1hwSmVLaVljdGJ1ZTl2TUQ5NHNjTllwV1dFMEdXUGlXS284S2duYWFXY1A4NGg2bUJlRHFtMnY0Y19UQ0pZRDdZejAzSnh1ZUtwUQ?oc=5
+- 야구로 얽힌 인연…한효주·공명 '너의 그라운드' 1.6% 출발 (연합뉴스) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Cbm40UWZhUGVqaG9ucEo1Zk5BbjJ1ME1zam03V2gxM1VMYklNWU5HSEpGdWNRcHZFTV9DeXJ0bkpzZjZzQ1lZc09nMjN0NHIwN3owS2RqU19mS1HSAWBBVV95cUxQaVIzVTA4aE5YT3FPTWJHa2NhbVVPSmYzNlZocE0tTVM0UGNpa2JtMnFuNlhpaTVNSTJuUHhycEp0ci1UaTJUTHBFRTBYODUzMXR1ZGY1R2djaUM3WV9vOGk?oc=5
+- 서인영, 오늘(26일) 엔피 최지훈 대표와 재혼…쥬얼리·린 참석 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE83cFY5aFJUQi1BMHpoTk8tTkpSWjB3cDVWcHNrcHlsWkN6LTMzNmhPZjFrOXhfcURrM3RSTHFiekgxOVF4cjJDQXNhcnlRVmFnZ2k1MXRvTWR1dGc?oc=5
+- ‘런닝맨’ 류현진·이대호, 입단 테스트 활약…하하 최저 연봉 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXSlp0UnRfR2dkaFN6b0FKanhYeWplTFNYalRyMk5ETWxpWThvVzNua1JNemxzR29PWmtKLWk4T0E1NThqRV95TWd2Qm1SZ0lYNUhZbm1JUHhNMkN2cmhfcVNMeUk4Zw?oc=5
+- 서인영, 6세 연상 최지훈 엔피 대표와 재혼…혼인신고 마쳐 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYR2xYVkliRE5qMGVXNkx4YjY5Sk9hV3FFdmZNdUQyVzhNNmExTVoyU1h1NjFKdkRkRTZ4c0c2MkoxZlFqa2MwUlFnUklSLXo1ZHU0bHhtMWF2eS1qNklDbTlSZmJLQQ?oc=5
+- 한효주·공명 ‘너의 그라운드’, 시청률 1%대로 출발…반등할 수 있을까 [IS차트] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DbndRWWJsMGpndm5OdlVkSXhfVW44XzZnN3lXbE1jaGRIdFk3UnpRTTl4OGstejVrTFdhU3dSQ3V2WmZPcEh6aDZ6OEVPcDl1dURZLXNmSG9Mb0U?oc=5
+- '너의 그라운드' 한효주·공명, 재회한 첫사랑⋯1%대 시청률로 출발 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE5vbXY2NGxhN09GTFlvcTMtLWhNWWprOHZGZUs2eFJGU0dYMWtDS2EtRGY5VklPNGtQVkViLTJRY3JkLU9YdFloQUNGSTNxZnM?oc=5
+- ‘KBS 연예대상’ 전현무→박서진 대상 도전, 이찬원·유재석·성리·리센느 등 총출동 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xd1ZxcnotQUdDWFJsY1phZnY4RjA5YVpMOG9UQVMxZGZQT1VzaVhnc2YyTzY4S2RkVWtxZ0h2SGQ3NkRFWTdnZFRmMlNxZXltbDRRNDR3?oc=5
+- '신의 구슬' 하윤경, 포로 위기 긴박한 순간...안보현 절규 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE9mYWRZSV9VOUhKX09fZmRTLV9ZcldJckkwcUZnSmxtb0E0QUJzeXVVN2hReTVWZDlhb3UzRGFlWVp0YktqTTVIMXFjaWsyLXozaTgxcHJ6djN1ckJXV2c3X1lkWGZZclRScldLdHJvVEZvZEHSAXhBVV95cUxORk0xU2lVMGVFZDdhZHZJT3RZVDRwWkF2VWZkSTcybmNnWmpzcjN6TkNLRjNwRy1TTEVsTFc5V1ZuUmtwLUlfdDJsSUdCYnFOTHhBeklBUEt5a1BKZlAxZjE3RnJEbGNtNmFMZlgyaXZVSXBVSno0R0g?oc=5
+- 전현무·신동엽·김숙·김영희 대상 경쟁…‘2026 KBS 연예대상’ 오늘 개최 [돌파구] (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vRVdJWDRUa1JSeDFvV0VheWJ2aGszZHFIbmp1cXFSVUNOaUlocEdkZWVWQ0o5MlUyNUlVVmhNZ0hDV0o1REFzbEM2U2l6eHZkcmV3VzZwZHYweENtbi10eW90MGhVQQ?oc=5
+- 무려 20년 만에 안방극장 찾았다… '대배우' 출연에 난리 난 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tdGoxZXBvTWtpNWI2Uk8wZlc3TlA4V1NEbVpjdjlTSmNOcThXYXJwVE12a0hpQkh2NjZqWlQ3ZGxqNmFqbVdwckVsdHBxWVNqSTQyZXlB?oc=5
+- ‘나솔’ 20기 영호, 또 뽀뽀할까…인기남 되더니 갈팡질팡 (앳스타일) https://news.google.com/rss/articles/CBMiakFVX3lxTE1FcmYxR1lZZFVHT2kwY0NpTGI0MklrVjN1S1kwMk1YTzZWWDFfV3A3VW1jUnRZZ3BYLTF4TzAwaWNXS2RsRlJsLTk0S3JNOUUtb3JTSHFmR0k5VW1FTU5uVXYzMVUyQUI5R0HSAW5BVV95cUxOYk5Vd3FjSzVlSHdNc2hUMXhRV1p4eU95U2VGajFfQWR3M1N1QWJlS21lWk93RFkwTHdEamh1QlNZWDBCeU1Ma0x2VzczMnkyQl9oOUxvLVI1bDlKTkZZUTlWRXpPT2VTdVgzNXRlUQ?oc=5
+- 한효주·공명 야구 로맨스 안 통했다…‘너의 그라운드’ 첫방 시청률 1.6% 굴욕 [돌파구] (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EUlBKX3pVbDczZm1NRlp2cW9JckszYVBIMmZ4TVFuRFRrUmNhRnpUblI4U09WQ1hPaUZfRnZSdnNYa0s2N3piVW9xeUJVdWVReDloMmhHSERoUXQtMlFrX0RwUUwxUQ?oc=5
+- '2026 KBS 연예대상' 오늘 밤 9시 20분…성리·손태진 트로트 5인 무대 (한국AI부동산신문) https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ER21qOGZLMW5tYVFzcWhBX1Nla3pRM01veXd5Y2czVXhILXozSEppOTVoeXBCS2tONmNQcW9SY05SQWhQR1g4aEJ2eHM?oc=5
+- 개그맨 이문재 일본인과 결혼…10세 연하 연인과 1년여 교제 끝 화촉 (글로벌이코노믹) https://news.google.com/rss/articles/CBMijAFBVV95cUxPdGw4R2NEWk5NZ2VpSVl3N3JUMTlaRWplVEFOemIwYnJDVktCNUFxYlp1NVhoRTI1Q3YwUC1jaHRkbkh4ZV9LQzhLWktZbHZZTlNkOXRjWEZuRmZQQWNYNDZfbXc0MW1SV1pvbFpfSnlRcjBYNUYzRzVJc3VDc0swN01Da1FweTI2OWpxcA?oc=5
+- ‘비서진’ 블랙핑크 리사 베가스 공연 조명…김광규, 방탄소년단에 러브콜 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JVEJ6dmpYZC1FRHBacmRCX3BKbFlpWEU0dFoxWEJKd1hpVEtidWMxeWo4cFpFUEozZWRuSGRhLXdxOV95ZXM2eXpZVFkycWs4Mno3NlRMVmllY2daX2FPSklSQzlGUQ?oc=5
+- 스트레이 키즈, 크리스마스 '더 시즌즈'·'가요대전' 동시 출격 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XZW9iTHRLN0hLUGdsR3d5dEg4Q0NmcnVUbGZydmNDaHhmY2J6MUl0TjIwNGQ1ajJ0TFFDcm1CeXItWnd3REFQbS1IamtaeTV0d3FGTks3VEJBQTdZQ0RlR2l5TzhrUQ?oc=5
+- 트레저, '가요대전'서 'ZOOM ZOOM'→'SHOCK' 힙합 무대 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE44VWtORXZSdmFoYTVIQ3NxQ24tbmhHeVZuU1c3bncwek5Eak9TUjlCZXJNazdZS1ctcG5ZdmZHaXk0dkt3RGNybndfYkgwX1o3cHIxMnZ1SF9nZWxXVVpjUmRaQ2lpUQ?oc=5
 - '가요대전' 앤더블, 'French Kissing' 캐럴로 편곡...인상적인 화음 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GVGQ0c3pUWThsTnZLSGpTMUZhbE5xdkdvZ2UzTDFhOWdPSzhkdzBFYWNSdG93VTJkMEJjRWJ4RHc1YllQUEtkdkFjRVlOUjhLVFlXMDhtcUozZW4ybURLc3RGNU5kUQ?oc=5
+- “유튜버는 떼돈 벌어”…곽튜브, 또 골든벨 울렸다 (앳스타일) https://news.google.com/rss/articles/CBMiakFVX3lxTE5yWV9uY0ZmaFFXb1I2WXRsdlNuUzBzTmNHUE5BUXdiOWlPYW9JQ3FzYUNWRUNDa3RMcHpxRXJ4R0tLSTBRRW5waFczbGpUb2NnRXBuNmd0b191cVE3bXA4RWoycHpWNVVCRGfSAW5BVV95cUxNS2tpaWcwTWg1djFOaFBOQ1VkcHlmaXRlU3lzdXFjTkNlVzUybEhUZllDMWNpSGtIUm4tWnlFcnlOemJ0Szk5M1dxV1I2VldHamFNVF9pVGhuZWs3cWVrZ1E1b3I0Q3o1eEpFclVqdw?oc=5
 - 허경환 결혼·2세 동시 발표 하루 전…'미우새' 이미 알았다 (노컷뉴스) https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CV2Vaa3JwaW5YTlRSbk81aWc0MjQyNE1CdHg2UFQ5a3U2N2k3ejY4TF9Ubk1rOUxreWl3ZVdicVlranhWakdUU19sVXdGUm9Jd2c?oc=5
 - ‘2026 KBS 연예대상’ 40주년 축제 개막…전현무·신동엽 등 대상 경합 (CBC뉴스) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11aGw3X3ZjMGd2Q3RtdDhIb3NRMFd4MWlaT1hkc0M5RHhJdkRNVkZubDBGMWZ1dDZFU3ZVWkFid3RydTM5bWpwR05JS2ZGalByS2Z1dXdMT0ZLanphQzVIRExlQUtjM0E?oc=5
 - '결혼·임신 발표' 가비, "남편이 허경환인가" 뜻밖의 농담에 직접 반응…"나도 그 댓글 웃겨요" (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaVXl4VFhMMk03c2x6SnRIY094SGFTRkthMS1CTjNkUmJQemFUa3VXdVRuY19IMldabmtMVUV5M0NsQUROd0tnY2Q0LVA4RHR2SzV0Wg?oc=5
 - 한효주·공명의 '너의 그라운드', 첫방 1.6%…올해 MBC 금토극 최저 (글로벌이코노믹) https://news.google.com/rss/articles/CBMijAFBVV95cUxPYkg3TzRKWFF3TGxDN3dCbUNrVDdjblJSb1NHUVhKcHFvWjM4QzVObWVFQXJtLUFISm14YkJxTGxHUFhWcGFJaEdfQURTdnVCMklmU1FLd0ltd3JuRzhOWGFsemx0UDVQRHRLemlJdlFJQ2x2MlA4X1ltMDlCWWowWXZsakR5TXBFLUxPTw?oc=5
 - '나혼산' 구성환·김신영·이선민, '덩어리즈' 연말 파티 조명 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE80TkdIbVhtem9ieEduVVBwTkNwdWVrX1JZRy1XVWd1VWVQWnVXdDVPUmNtQ3JvRnNLXzFwSlVEV29zRkhubzF2cFdzRFBQY2dOaXNybTNPdWVZcU1vdUxFZTNvbHZUdw?oc=5
 - [콘슐랭] 크리스마스 주말 뭐 볼까⋯'해리포터 드라마'부터 '크로스2'까지 (아이뉴스24) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UY0k1NlJkaXRIcnRNWko4OWhndk5BUjIyTlk5aVQ2TUZkdnhtWkpDVGU2cGZvUXZKTG9NdVRxeWhMRHRWZmF0aGRJNA?oc=5
-- 18년 만에 돌아온 보아 “몰골이 안 받쳐주네” (동방일보) https://news.google.com/rss/articles/CBMic0FVX3lxTFB2dlJ3amg0bngwbHczVUUwRzZQUW9BTDZRTEVQS3RadE1pNUpFS1MtNDM0UWFWNGpMakxRdUpBcTBLUkhMb0dqUnVXdFUyeVJOaHNJOGNNWmhrbDN2RUlwMlo3NlBWZVp2djMyMUdtNFBtUWs?oc=5
-- '가요대전' 아이들 소연, '퇴사할게여'→'icebluerabbit' (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aMUhfMEZnd1VicnBoR2NwNkhHNjZyNnM1LUVKaW4wUk1qbWpZOVdqS1M4bXE4YjlnV180bFlQMGdnbWFreEdMYlF5dENkMVk2VHRGU0N5cEo5ck9sRDNCMHktanA3UQ?oc=5
-- ‘놀면 뭐하니?’ 멜로망스 김민석, 신사동 주민으로 뉴스 등장한 사연 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rbTFFeEpiNmI2MlNXRnVnb2JXbWxFR3lvb20tOUNWZHY0VWlIeUkzMVpoY2pXN2Q1bkJydXFLOXRGbUUxREFaWmFFT0tUZU93UmM3THA2c1l6Qnc1RjB4RTJHandmQQ?oc=5
-- '신의 구슬' 하윤경, 또 최광록에 붙잡힐 위기…안보현 절규 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FMkMzc3M1YVdGbkNUOWVONlA2bGk3b3FDSWJxODZPWTBPTzlCUDlwVzJEcHZlaVc3SWtJNFZYNDE4SFFNU3l5ZkpTTXdTbUl0LXNWUXNLUTFCTlRrUjhWTFV1RXRVZw?oc=5
-- [움짤] 아이들 소연, 좌중압도 고탄력 드레스 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE9yVmpkWm9DVlRvWXBxamFZOGlyTjFvSFlaamRUQ0tWS1F6SWVQZnltbXZwOXNJeXJ2dThrTWxBaWpFU2s5S2Z6bm10VW1UZVhwUWhWY29RczI5V2FNNmxTY0tfTjlmeEk1RFJOMnNxYTZzc3RU?oc=5
-- `대상 후보 제외` 유재석, KBS 연예대상 뜬다…올해도 신인상 시상 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFByUTlSTHptTTVpbGxnMEJWeWFwMllRc0NSSWRPSm9POW5QLUl6Tk0tb1JraElfM0xEU3B2bEJSeDlVVTJxaEpDaDlKTDBNb3lWVHR0OENmd2ZPVGw0MFBxUUxuZTdEQQ?oc=5
-- '가요대전' A2O SOUL·A2O LITE, '잘파 팝' 릴레이 무대 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzUUtQdDZ4aEJQQnFLVVUyTVJMNHdRUHhSc2I0LTlpc190aVJGNS10b2N3cmJFVEJTZHJpOFNaQVNtaG9INVpub0R4Q2FpZnZUanpRaWd3OWxKUm9RT2lwajdldnRHUQ?oc=5
-- TWS, '가요대전'서 청량한 크리스마스…핑클·동방신기 커버 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iVlYxeFBKeVJ0QU9MZWJFUi1OdGpNaWhmOFF3WTVnVU1yUmZKSWlNdlppQUIyV2Q3ckpaQ2tJaXRnYWhSNS1TQ2FPR1ItWTJaa1YzZFhSRTE0THRBQlVxeW5tYzU5QQ?oc=5
-- '사당귀' 박미희, 전현무·김숙·김용빈·박명수 출연료 서열 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BRnc2aWZCMDdRVFpFaFp6QWJCU3loYlZQaU1DdjhHcjJmVGJyVG9WbTMtallteldpUThsOXU4RjBZVFMxblpwdjVpakdrY3pTbHRDNDdscU13R0d2MFVmb2NsRG04Zw?oc=5
-- '세븐♥' 이다해, 딸 출산 후 첫 외출 피부과 '포착' .."사마귀 해결" (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5xWVFZSTBKWFlkSW1EVWZfbmgwN0Q2bWNRUlV0M0dOWGtQZ3JKMmtTVFMwdWUtY0JTNmstbjVwSTZ1amg0YmFkcTFWUkRoZGZKZWFvcVNwazJmclVfb0puVjBfTWZqaVgzb2ZtN3pZSzhTZk0?oc=5
-- '굿파트너2' 장나라, 권해효 친부 고백 11회 최고 시청률 16.2% (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFBRZl9oTjN6WXNzU0xRS3VySzJKcHBaME5kWnVobjR0bDUtdEpXdFQzdmFmWTRGXzY2N1RKLWxuMnduZmszaF82ZE5KakVRQm5wUGpLSTZrT0hXZS1iMmt4YmxrdlFTbmtXNGRNV0pGRlRvZw?oc=5
-- ‘2026 KBS 연예대상’ 40주년…최고의 프로그램·대상 주인공은 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqVVNHYmQ2S0V0ME9XdUY0dklYRGZ0YVVUSG4yWUp0bGRVUGJKYmQtQWVFYndKRXltWHhjNnZrcFk1ZHNMMFdWekhreTVrNFNXNm1GRUtMUFAtNWpKaU11Yml3cDRvUQ?oc=5
-- 전현무·신동엽도 안심 못 한다…박서진·김영희 대상 도전(KBS 연예대상) (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxQWVF4UkR6LVpLTkZSZnlNengyOUdXbWppLXVkVjlrWVJmOU9DeUZSU25uVGJTbXFZVjlTX2RlYjhIcGNsY05CZ2Y4dTBDcjI4Y3dmcS16Vlk5bnBGbXYyOWlGeGhkd2RXbU9SLXJaYWdYZ2JZc2Z5UHF3SDhNMnlxQ0hlSXY?oc=5
-- 대상 못 받는 유재석은 신인상 시상만… ‘2026 KBS 연예대상’ 오늘(26일) 개최 (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTFBLcXNtbnJZNmhNV0dpWTUtNHNIMFk3R19zZU1yVllMLW1YTk9mWHRtOF9Hc243NUthYUNvd2dlMjRYM0E2ODNzNzdXVzRkZ3hRVkJWR2gtWlBlRlZ1U1N5NE9jTEtDNjhDckF1SEFRMEQ5SFJtQ3AyTUQ0Yw?oc=5
-- '더 시즌즈' 규현, '모차르트!' 넘버 열창…로이킴과 '눈의 꽃' 듀엣 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RMkdvYlY0YV8wY1RxeENKTEx0NzA0YjhXT0FTRTM2WEVNZDNHSnhNV0RHczBaV29hZnJsS0d4eWFZYTZnaE1rekRMZzEyVzFtcmItdmhhdXNkNTI4Vlplc2V6MlpzZw?oc=5
-- 알파드라이브원, '가요대전'서 'BORN DIRE' 홀리데이 무대 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBM25XQTBKS3M5R1VHc1UySUdiY1hHMEZ5VVBDX3RpZy00U2s4aWw3WTZFVVBLUVB4N2ZtN3JodWtKc0E3R0dBQTFqUXJ1el9TZ1ZpOElpaXF6akhhVHlhc3Fndl9Ndw?oc=5
-- `이규한♥` 솔비 찾아온 산부인과 병원장…결혼 발표 전 던진 `의외` 한마디 (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PZFlmb2pOUW9SZkp5RG5aWTZXbUl1T3NzS0xUS1RVYl8yb2cxaWhRNWpGOGlmUV9wN3gtN0s1VmZtTnBkTW5KOU41Zy1acU4xbUFIdzMtQ1R6SmNjazQ3Nw?oc=5
-- ‘2026 KBS 연예대상’ 오늘 40주년 개막 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1GSkIyLW5GYTlNZmJzOFRxNDlUell3dE45VXkyNGRPd3lIMDlTZkphaXRVT0tJcUtFVGtKYWxEcm1PQWpRazk4ZGM3bTZ0VDRUdnlCMlpwRk1XSnJISjBIWVdUTEhWSGwxb1pjMFZaRmFNdw?oc=5
-- ‘불후의 명곡’ 조민규·고우림, A20 LITE ‘Neon’ 커버 댄스 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SVEVvMFRMLVlhTElHOG9sVlFiNE1zeGRCV01na3lPM0EzZzhrdl96RUdrYWU3RlFpcWw4Q3RxSFFHOWg4UmJNTkpGUlk4bExRVkg2aVM0LVRnanBXYWhBT2J4R0pLUQ?oc=5
-- KBS 연예대상, 대상 후보 7인 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZSFVlSjRTNFJ5NlBSWjZUNjdacUkxOEFHODZmSU9TbFdOZUdhanFlQV9PTEc0NWJRdGhyLWp0bW1wWml2aURENFpzTW1FX1FGUDVNMl9SdW56OUtibHNCcVNIaGM?oc=5
-- 열애설도 없었는데 9년째 연애 중…문근영부터 솔비까지, 깜짝 결혼의 해 [2026 연예결산②] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE05VE82Mm5hXzdQZW1kV1duSnd0a0lOa04zMTFKMkxmX1NQNEthZTR3RFlMdmdKWFlPX0x1VGxQWDhTNEozSEVBZFk0WHZ4SlB1X3gyVw?oc=5
-- '억대 수익설'까지 터졌다…소통 넘어 돈벌이까지? 방송국 대신 틱톡, ★들 새 생존법 [2026 연예결산①] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1WktwQVloVDBDUHUzM2ZJbThlZmRGcGdTa3daTTBHelRYWFMxd0lUZWRHd3NpdzQ4V1NwQ284ODhrTnhHTnFsTlpXalRMd2xFbGYtUQ?oc=5
-- 권은비, 캐럴 ‘스노우 인 캘리포니아’ 라이브 클립 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVcjJRdG1sWVpaN2NESU1YR3J6dS1hWUtOTjAzbEZJUTJJTVdFU3kxdV9CQllxdVFkZHBRVU4xZ3FjM1A1SFUyUFlZSWdCVzFmN19uSnBGbG8xUEMyaURXUkFOZXExZw?oc=5

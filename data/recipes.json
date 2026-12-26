@@ -1,7 +1,21 @@
 {
- "updated": "2026-12-26T09:11:00.939659+09:00",
+ "updated": "2026-12-26T10:08:38.816310+09:00",
  "ended": [],
  "articles": [
+  {
+   "title": "29CM, '29 스타일 레시피 ' 가을·겨울 소개 상품 거래액 86%↑",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=792684",
+   "t": "2026-12-26T09:18:00+09:00",
+   "show": null,
+   "by": "slist.kr"
+  },
+  {
+   "title": "나혼자산다, 덩어리즈 봄동비빔국수 #나혼산",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612260070",
+   "t": "2026-12-26T08:54:00+09:00",
+   "show": "나 혼자 산다",
+   "by": "bntnews.co.kr"
+  },
   {
    "title": "\"감자튀김 하나에 15시간?\"…1840만뷰 터진 이 레시피",
    "link": "https://www.ajunews.com/view/20261223165754333",
@@ -99,26 +113,9 @@
    "t": "2026-12-23T12:08:00+09:00",
    "show": null,
    "by": "atstar1.com"
-  },
-  {
-   "title": "'편스토랑' 차승원·김설현, 제육볶음 집밥 케미",
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307514",
-   "t": "2026-12-23T10:06:00+09:00",
-   "show": "편스토랑",
-   "by": "topstarnews.net"
   }
  ],
  "dishes": [
-  {
-   "name": "제육볶음",
-   "count": 2,
-   "shows": [
-    "편스토랑"
-   ],
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309063",
-   "title": "'편스토랑' 차승원, 김설현 제육볶음 집밥 레시피 확정",
-   "t": "2026-12-25T08:16:00+09:00"
-  },
   {
    "name": "갈비찜",
    "count": 1,
@@ -150,6 +147,16 @@
    "t": "2026-12-24T21:50:00+09:00"
   },
   {
+   "name": "제육볶음",
+   "count": 1,
+   "shows": [
+    "편스토랑"
+   ],
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309063",
+   "title": "'편스토랑' 차승원, 김설현 제육볶음 집밥 레시피 확정",
+   "t": "2026-12-25T08:16:00+09:00"
+  },
+  {
    "name": "봄동전",
    "count": 1,
    "shows": [],
@@ -164,6 +171,16 @@
    "link": "https://www.ajunews.com/view/20261223165754333",
    "title": "\"감자튀김 하나에 15시간?\"…1840만뷰 터진 이 레시피",
    "t": "2026-12-26T05:30:00+09:00"
+  },
+  {
+   "name": "봄동비빔국수",
+   "count": 1,
+   "shows": [
+    "나 혼자 산다"
+   ],
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612260070",
+   "title": "나혼자산다, 덩어리즈 봄동비빔국수 #나혼산",
+   "t": "2026-12-26T08:54:00+09:00"
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T09:11:00.939659+09:00",
+ "updated": "2026-12-26T10:08:38.816310+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 97,
+   "count": 96,
    "angles": [
     "절약"
    ],
@@ -44,7 +44,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 56,
+   "count": 51,
    "angles": [
     "절약",
     "주의"
@@ -85,12 +85,19 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 51,
+   "count": 47,
    "angles": [
     "주의",
-    "절약"
+    "절약",
+    "방법"
    ],
    "items": [
+    {
+     "title": "체감 영하 20도에 보일러 풀가동?… 난방 비 줄이는 '꿀팁'",
+     "link": "https://www.hankyung.com/article/2026122629377",
+     "t": "2026-12-26T09:51:00+09:00",
+     "by": "hankyung.com"
+    },
     {
      "title": "“더워요” “추워요”…지하철 냉 난방 민원, 한여름·한겨울보다 5월에...",
      "link": "https://www.munhwa.com/article/11641317?ref=naver",
@@ -114,19 +121,13 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=429969",
      "t": "2026-12-25T13:30:00+09:00",
      "by": "vegannews.co.kr"
-    },
-    {
-     "title": "“겨울엔 마룻바닥 틈이 왜 보일까?”… 난방 철 습도 관리",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=429653",
-     "t": "2026-12-25T03:30:00+09:00",
-     "by": "vegannews.co.kr"
     }
    ]
   },
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 12,
+   "count": 11,
    "angles": [
     "주의",
     "방법",
@@ -242,110 +243,6 @@
    ]
   },
   {
-   "name": "정리",
-   "kind": "정리·수납",
-   "count": 5,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "[위키꿀팁] '우엉' 갈변 막는 법, 물에 담그는 시간과 손질 순서 정리",
-     "link": "https://www.wikitree.co.kr/articles/1186374",
-     "t": "2026-12-25T12:40:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "유품 정리 하다 나온 25년 전 포켓몬 카드…상자 하나에 7500만원 ‘대박...",
-     "link": "https://www.segye.com/newsView/20261223510808?OutUrl=naver",
-     "t": "2026-12-23T21:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "“손님 온다고? 얼른 짐 숨겨”... 한국인 정리 습관 어떻길래",
-     "link": "https://www.chosun.com/economy/2026/12/23/CKEJHXYMQZELPCBJKWNDJSAORE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-23T14:02:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "물건 찾는 데만 하루 40분…한국인 정리 습관 어떻길래",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230071&t=NN",
-     "t": "2026-12-23T12:33:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "손님 온다고? 일단 숨겨!…오븐도 수납장으로 활용 한국인 ‘ 정리 기술...",
-     "link": "https://www.khan.co.kr/article/202612231003001",
-     "t": "2026-12-23T10:03:00+09:00",
-     "by": "khan.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "곰팡이",
-   "kind": "청소·세탁",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "크리스마스 트리 켜자마자 재채기 폭발…14일 만에 곰팡이 포자 6배 뛰었...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854765",
-     "t": "2026-12-24T08:10:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "블루베리 하얀 가루 정체… 농약도 곰팡이 도 아닌 ‘이것’이었습니다...",
-     "link": "https://www.wikitree.co.kr/articles/1185461",
-     "t": "2026-12-23T15:18:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "“50년 된 아파트로 이사했다”며 윤진이가 걱정한 ‘ 곰팡이 ’ 폐해",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301683.html",
-     "t": "2026-12-23T14:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "[뉴컬매뉴얼] 물방울 없이도 자라는 벽면 곰팡이 … 겨울 결로 대응법",
-     "link": "https://www.nc.press/news/articleView.html?idxno=633843",
-     "t": "2026-12-23T09:17:00+09:00",
-     "by": "nc.press"
-    }
-   ]
-  },
-  {
-   "name": "단열",
-   "kind": "계절 살림",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "JB(주), 에너지 취약계층 지원···노후주택 단열·창호 개선",
-     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230889",
-     "t": "2026-12-24T16:34:00+09:00",
-     "by": "energy-news.co.kr"
-    },
-    {
-     "title": "단열 화재 이중고 서구 쪽방촌 찾은 추경호 시장",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088233",
-     "t": "2026-12-23T16:28:00+09:00",
-     "by": "newsclaim.co.kr"
-    },
-    {
-     "title": "단열 필름 붙이고 AI 바둑로봇 선물… GS칼텍스 22년째 온정",
-     "link": "https://www.kmib.co.kr/article/20261223500865",
-     "t": "2026-12-23T15:10:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "GS칼텍스, 취약계층 겨울나기 지원…단열·절전 봉사 진행",
-     "link": "http://www.nongaek.com/news/articleView.html?idxno=97987",
-     "t": "2026-12-23T09:28:00+09:00",
-     "by": "nongaek.com"
-    }
-   ]
-  },
-  {
    "name": "먼지",
    "kind": "청소·세탁",
    "count": 4,
@@ -415,31 +312,145 @@
    ]
   },
   {
-   "name": "가습기",
+   "name": "정리",
+   "kind": "정리·수납",
+   "count": 4,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[위키꿀팁] '우엉' 갈변 막는 법, 물에 담그는 시간과 손질 순서 정리",
+     "link": "https://www.wikitree.co.kr/articles/1186374",
+     "t": "2026-12-25T12:40:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "유품 정리 하다 나온 25년 전 포켓몬 카드…상자 하나에 7500만원 ‘대박...",
+     "link": "https://www.segye.com/newsView/20261223510808?OutUrl=naver",
+     "t": "2026-12-23T21:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "“손님 온다고? 얼른 짐 숨겨”... 한국인 정리 습관 어떻길래",
+     "link": "https://www.chosun.com/economy/2026/12/23/CKEJHXYMQZELPCBJKWNDJSAORE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-23T14:02:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "물건 찾는 데만 하루 40분…한국인 정리 습관 어떻길래",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230071&t=NN",
+     "t": "2026-12-23T12:33:00+09:00",
+     "by": "wowtv.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "곰팡이",
+   "kind": "청소·세탁",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "크리스마스 트리 켜자마자 재채기 폭발…14일 만에 곰팡이 포자 6배 뛰었...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854765",
+     "t": "2026-12-24T08:10:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "블루베리 하얀 가루 정체… 농약도 곰팡이 도 아닌 ‘이것’이었습니다...",
+     "link": "https://www.wikitree.co.kr/articles/1185461",
+     "t": "2026-12-23T15:18:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "“50년 된 아파트로 이사했다”며 윤진이가 걱정한 ‘ 곰팡이 ’ 폐해",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301683.html",
+     "t": "2026-12-23T14:01:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "단열",
+   "kind": "계절 살림",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "JB(주), 에너지 취약계층 지원···노후주택 단열·창호 개선",
+     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230889",
+     "t": "2026-12-24T16:34:00+09:00",
+     "by": "energy-news.co.kr"
+    },
+    {
+     "title": "단열 화재 이중고 서구 쪽방촌 찾은 추경호 시장",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088233",
+     "t": "2026-12-23T16:28:00+09:00",
+     "by": "newsclaim.co.kr"
+    },
+    {
+     "title": "단열 필름 붙이고 AI 바둑로봇 선물… GS칼텍스 22년째 온정",
+     "link": "https://www.kmib.co.kr/article/20261223500865",
+     "t": "2026-12-23T15:10:00+09:00",
+     "by": "kmib.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "보일러",
    "kind": "계절 살림",
    "count": 3,
    "angles": [
     "방법",
-    "주의"
+    "절약"
    ],
    "items": [
     {
-     "title": "[건강꿀팁] 가습기 에 '오일·소독제' 넣지 마세요, 기도를 자극할 수 있...",
-     "link": "https://www.wikitree.co.kr/articles/1186295",
-     "t": "2026-12-25T07:12:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "체감 영하 20도에 보일러 풀가동?… 난방 비 줄이는 '꿀팁'",
+     "link": "https://www.hankyung.com/article/2026122629377",
+     "t": "2026-12-26T09:51:00+09:00",
+     "by": "hankyung.com"
     },
     {
-     "title": "가습기 살균제 피해자들 \"참사 배상 미흡…특별법 재개정 촉구\"",
-     "link": "https://www.yna.co.kr/view/AKR20261223114500004?input=1195m",
-     "t": "2026-12-23T14:41:00+09:00",
-     "by": "yna.co.kr"
+     "title": "[현장 인터뷰] 펌프로 물 데우는 보일러 개발한 오금봉 대표…“전기 사...",
+     "link": "https://www.cfnews.kr/news/article.html?no=114582",
+     "t": "2026-12-23T18:22:00+09:00",
+     "by": "cfnews.kr"
     },
     {
-     "title": "급수 수고, 남은 물기 걱정 줄인 가습기 ... 공기청정까지 한 번에",
-     "link": "https://www.hankookilbo.com/news/article/A2026122211050000804?did=NA",
-     "t": "2026-12-23T10:00:00+09:00",
-     "by": "hankookilbo.com"
+     "title": "연탄 배달하고 보일러 고치고…한수원 한강수력본부, 춘천서 온정 나눔",
+     "link": "https://www.news1.kr/local/kangwon/6397065",
+     "t": "2026-12-23T17:56:00+09:00",
+     "by": "news1.kr"
+    }
+   ]
+  },
+  {
+   "name": "생활용품",
+   "kind": "주방·생활용품",
+   "count": 3,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "새해 맞이 대청소 준비한다면...집 정리법과 유용한 생활용품 제안",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=792700",
+     "t": "2026-12-26T09:50:00+09:00",
+     "by": "slist.kr"
+    },
+    {
+     "title": "롯데백화점 대전점, 크리스마스 선물·겨울철 생활용품 할인전",
+     "link": "http://www.dtnews24.com/news/articleView.html?idxno=818963",
+     "t": "2026-12-24T14:34:00+09:00",
+     "by": "dtnews24.com"
+    },
+    {
+     "title": "[경영전략] 애경산업, K-뷰티 넘어 생활용품 까지…글로벌 시장 공략",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308648",
+     "t": "2026-12-24T13:18:00+09:00",
+     "by": "financialpost.co.kr"
     }
    ]
   },
@@ -522,6 +533,29 @@
    ]
   },
   {
+   "name": "가습기",
+   "kind": "계절 살림",
+   "count": 2,
+   "angles": [
+    "방법",
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "[건강꿀팁] 가습기 에 '오일·소독제' 넣지 마세요, 기도를 자극할 수 있...",
+     "link": "https://www.wikitree.co.kr/articles/1186295",
+     "t": "2026-12-25T07:12:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "가습기 살균제 피해자들 \"참사 배상 미흡…특별법 재개정 촉구\"",
+     "link": "https://www.yna.co.kr/view/AKR20261223114500004?input=1195m",
+     "t": "2026-12-23T14:41:00+09:00",
+     "by": "yna.co.kr"
+    }
+   ]
+  },
+  {
    "name": "고물가",
    "kind": "생활비·절약",
    "count": 2,
@@ -540,26 +574,6 @@
      "link": "https://biz.heraldcorp.com/article/10978192?ref=naver",
      "t": "2026-12-23T11:11:00+09:00",
      "by": "biz.heraldcorp.com"
-    }
-   ]
-  },
-  {
-   "name": "난방비",
-   "kind": "생활비·절약",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "\" 난방비 '급격한 가격 변동 완충과 난방 전환 촉진'으로 전환해야\"",
-     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=307417",
-     "t": "2026-12-23T11:36:00+09:00",
-     "by": "todayenergy.kr"
-    },
-    {
-     "title": "GS칼텍스, 연말 '에너지효율 개선' 봉사…이웃 난방비 부담 던다",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098384",
-     "t": "2026-12-23T10:08:00+09:00",
-     "by": "shinailbo.co.kr"
     }
    ]
   },
@@ -606,48 +620,6 @@
      "link": "https://www.wikitree.co.kr/articles/1185883",
      "t": "2026-12-23T20:38:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "보일러",
-   "kind": "계절 살림",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "[현장 인터뷰] 펌프로 물 데우는 보일러 개발한 오금봉 대표…“전기 사...",
-     "link": "https://www.cfnews.kr/news/article.html?no=114582",
-     "t": "2026-12-23T18:22:00+09:00",
-     "by": "cfnews.kr"
-    },
-    {
-     "title": "연탄 배달하고 보일러 고치고…한수원 한강수력본부, 춘천서 온정 나눔",
-     "link": "https://www.news1.kr/local/kangwon/6397065",
-     "t": "2026-12-23T17:56:00+09:00",
-     "by": "news1.kr"
-    }
-   ]
-  },
-  {
-   "name": "생활용품",
-   "kind": "주방·생활용품",
-   "count": 2,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "롯데백화점 대전점, 크리스마스 선물·겨울철 생활용품 할인전",
-     "link": "http://www.dtnews24.com/news/articleView.html?idxno=818963",
-     "t": "2026-12-24T14:34:00+09:00",
-     "by": "dtnews24.com"
-    },
-    {
-     "title": "[경영전략] 애경산업, K-뷰티 넘어 생활용품 까지…글로벌 시장 공략",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308648",
-     "t": "2026-12-24T13:18:00+09:00",
-     "by": "financialpost.co.kr"
     }
    ]
   },
@@ -774,16 +746,30 @@
    ]
   },
   {
-   "name": "결로",
+   "name": "난방비",
+   "kind": "생활비·절약",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "\" 난방비 '급격한 가격 변동 완충과 난방 전환 촉진'으로 전환해야\"",
+     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=307417",
+     "t": "2026-12-23T11:36:00+09:00",
+     "by": "todayenergy.kr"
+    }
+   ]
+  },
+  {
+   "name": "대청소",
    "kind": "청소·세탁",
    "count": 1,
    "angles": [],
    "items": [
     {
-     "title": "[뉴컬매뉴얼] 물방울 없이도 자라는 벽면 곰팡이 … 겨울 결로 대응법",
-     "link": "https://www.nc.press/news/articleView.html?idxno=633843",
-     "t": "2026-12-23T09:17:00+09:00",
-     "by": "nc.press"
+     "title": "새해 맞이 대청소 준비한다면...집 정리법과 유용한 생활용품 제안",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=792700",
+     "t": "2026-12-26T09:50:00+09:00",
+     "by": "slist.kr"
     }
    ]
   },

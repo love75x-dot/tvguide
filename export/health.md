@@ -1,14 +1,14 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-26 09:11 (한국 시간)
+갱신: 2026-12-26 10:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 50건) · 많이 다룬 방향: 에 좋은, 부작용
-- **혈당** (질환·증상, 기사 26건) · 많이 다룬 방향: 먹는 법, 효능, 부작용, 에 좋은
-- **혈압** (질환·증상, 기사 18건) · 많이 다룬 방향: 부작용, 먹는 법
+- **독감** (질환·증상, 기사 51건) · 많이 다룬 방향: 에 좋은, 부작용
+- **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
+- **혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 먹는 법
 - **염증** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 효능
 - **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
-- **감기** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은
 - **다이어트** (운동·생활, 기사 10건)
 - **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법
+- **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
 - **대장암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **우울증** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 먹는 법
 - **유산균** (영양제, 기사 6건)
@@ -18,6 +18,14 @@
 - **당뇨** (질환·증상, 기사 4건)
 
 ## 최근 24시간 건강 소식
+- 유자차 마시면 몸에 어떤 변화가?…겨울철 유자의 건강 효과 (kormedi.com) https://kormedi.com/?p=2931816
+- 그 많던 근육, 다 어디로 갔을까… 집에서 해볼 ‘근력 운동’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401991.html
+- 사료 구독에 육포형 영양제까지…제약사들, 반려동물 먹거리 공략 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1437680
+- 겨울 제철 맞은 '딸기'…맛도 건강 도 챙겨볼까 (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81375
+- 연말 잦은 술자리 ‘건강 적신호’ … 음주량 줄이는 방법은 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513869
+- 피 뽑았더니 CT에도 안 잡힌 '암 신호'가…최대 9개월 먼저 잡아냈다 [매... (imaeil.com) https://www.imaeil.com/page/view/2026122410354858337
+- 독감 대유행... 겨울철 건강 한 아침 생활 습관 제안 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792685
+- ‘다큐프라임’ 김혜연, 100세까지 현역으로! 연골 건강 관리법 (enews.imbc.com) http://enews.imbc.com/News/RetrieveNewsInfo/529403
 - '아침 최저 -16도'·강풍에 체감온도 '뚝'…면역력 높이는 12월 제철 음식... (dailian.co.kr) https://www.dailian.co.kr/news/view/1732122/?sc=Naver
 - 건강검진 결과지 ‘경계’를 경계하라 (khan.co.kr) https://www.khan.co.kr/article/202612260900025
 - '발 썩는 병'으로 알았던 '이 질환'…작은 상처에서 시작한다 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/26/2026122414462450651
@@ -40,11 +48,3 @@
 - 겨울철 실내에 널어둔 빨래, 건강 에 괜찮을까…핵심은 ‘이것’ (khan.co.kr) https://www.khan.co.kr/article/202612260700001
 - 비아트리스 후원 '심혈관 질환 헬스케어 생태계 포럼' 열려 (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045834
 - “대장암 진단 두 달 만에 사망”… 39세 여성, 의외의 증상 ‘요통’ ... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302639.html
-- “심뇌혈관 나이 65세”…92세 과학자가 따라한 ‘하버드 건강법’ (joongang.co.kr) https://www.joongang.co.kr/article/25490930
-- 자살은 사회적 재난이라더니…치료저항성 우울증 지원은 사각지대 (news1.kr) https://www.news1.kr/bio/welfare-medical/6396745
-- 리만코리아, 식물성 단백질 ‘핏 쉐이크 스틱’ 리뉴얼 출시…휴대성·... (segye.com) https://www.segye.com/newsView/20261225502791?OutUrl=naver
-- '동네 한 바퀴' 임고서원, 최무선과학관, 박세호 서예가, 향토음식 돔배... (lecturernews.com) https://www.lecturernews.com/news/articleView.html?idxno=215935
-- 밥 식혀 먹으면 혈당 18% 덜 오른다더니…쌀부터 달랐다 (segye.com) https://www.segye.com/newsView/20261226500466?OutUrl=naver
-- 밥 식혀 먹으면 혈당 18% 덜 오른다더니…한국인 먹는 쌀은 효과 불분명 (segye.com) https://www.segye.com/newsView/20261226500466?OutUrl=naver
-- “약주는 없다”…간뿐만 아니라 ‘심장 건강’ 위해 금주해야 (nongmin.com) https://www.nongmin.com/article/20261221500108
-- [ 식품 소비행태조사] 고물가에 장바구니부터 줄였다… 식품 주 구입자 87.... (farminsight.net) https://www.farminsight.net/news/articleView.html?idxno=17441

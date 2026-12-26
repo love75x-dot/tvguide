@@ -1,31 +1,32 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-26 18:42 (한국 시간)
+갱신: 2026-12-26 19:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- 조권, '양성애자' 구용규와 크리스마스도 함께 "너는 소중해" (기사 1건) https://news.nate.com/view/20261225n13650
 - 장나라, 父이혼소송 하려는 김혜윤에 "상간남 권해효가 내 친부" ('굿... (기사 10건) https://news.nate.com/view/20261225n13835
 - '내일 재혼' 서인영, 퉁퉁 부은 눈에 쌍꺼풀 수술 결심 "안 그래도 다... (기사 4건) https://news.nate.com/view/20261225n13468
 - '45세 새신부' 김자연, 70세 ♥삼성전자 고문 남편과 첫 크리스마스…... (기사 9건) https://news.nate.com/view/20261225n12538
 - "기괴하다" 김원효, 영정사진 앞 셀카 올렸다가…추모 방식 두고 갑론을박 (기사 6건) https://news.nate.com/view/20261225n11315
 - 子 열애 모르던 母…'미우새' 하차 수순, 허경환 母子 청문회 D-2 [Oh!쎈... (기사 3건) https://news.nate.com/view/20261225n12337
-- '재산 1조설' 리사, 한국·미국·태국 집 3채…"75억 성북동 집, 이모님이 ... (기사 8건) https://news.nate.com/view/20261225n13937
 - 베복 이희진 맞아? 투턱 잡힌 후덕 근황…간미연 "50㎏ 넘지 마" 잡도리 (... (기사 2건) https://news.nate.com/view/20261225n04792
 - '100억 재산설' 곽튜브, 전현무 앞 '600만원 한우 회식비' 내기서 패배 ... (기사 3건) https://news.nate.com/view/20261225n13745
 - 이선민 빽빽해진 머리, 모발 이식 5일차 고백에 구성환도 실토 "난 두피 타... (기사 9건) https://news.nate.com/view/20261225n13988
 - '가요대전' 시작부터 음향 사고…블랙핑크 지수, MC 등장 후 "라우럴" (기사 2건) https://news.nate.com/view/20261225n10761
 - 이영지 운전면허 무려 10수 굴욕, 결국 1종 포기→2종 바꿔 "한 방에 합격"... (기사 2건) https://news.nate.com/view/20261225n13744
 - "그만 무시해, 기분 안 좋다" 기안84, 코드쿤스트에 경고 (기사 1건) https://news.nate.com/view/20261226n00267
-- 서인영 오늘 교회에서 결혼 한다…6살 연상 사업가 (기사 2건) https://news.nate.com/view/20261226n00017
+- '김태희 동생' 이완, 얼마 만이야…'임신' ♥이보미와 달달한 투샷 근... (기사 2건) https://news.nate.com/view/20261226n01074
+- 서인영 오늘 교회에서 결혼 한다…6살 연상 사업가 (기사 6건) https://news.nate.com/view/20261226n00017
 - "헤어지면 죽을 것" 이관희, ♥유시은과 결혼각…3160만원 커플템 이유 있... (기사 1건) https://news.nate.com/view/20261226n01310
 - [전문] 김민재, 故 이선균 사망 전날 밤 통화했다…3주기 앞두고 공개... (기사 1건) https://news.nate.com/view/20261226n02343
 - 19㎏ 뺀 61세 오은영, 사자머리 대신 비니…32년전 '그알' 속 20대 모습은? (기사 1건) https://news.nate.com/view/20261226n01301
 - '박시은♥' 진태현, 결혼 11년만 깊은 참회…"거짓·교만으로 지내왔다... (기사 1건) https://news.nate.com/view/20261226n03003
 - 두 번 이혼 이지현, 5살 남아 여탕 금지 '칼 같은 법안' 고충있다 "얼마나 ... (기사 1건) https://news.nate.com/view/20261226n03257
 - '英 배우♥' 백진경, 3년 난임 끝에 얻은 딸 공개…'임신' 가비도 축하 (기사 2건) https://news.nate.com/view/20261226n01014
+- 덱스, 6개월 만에 유튜브 복귀 "은퇴할 생각 전혀 없다" (기사 1건) https://news.nate.com/view/20261226n03552
 
 ## 최근 연예 기사
+- "영화보다 웃기고 원작에 충실"…'해리포터' 드라마에 팬들 호평 (아주경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rSFUwLUtFVFpMTy1zVXBsSTdtSk5iMklvWlRQdTlDOTlERDQ5VVIyaWVxRzZzaWtwZFNpbzhnS3oxUkd2M0hLdlAweXNSaG5aN3AwRUxvTmZBdw?oc=5
 - '혼전임신' 가비, 남편이 허경환? 뜻밖의 오해에 "나도 웃겨요" 직접 등판 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxNUGRILWoxMWVocHp0WGJBTlRXM215TGVpaTFobnBQMUNSQ3FOS0FTNWFYMVhVTlZ6Nm9kNkszX0FKYm05MFBhUFhfRGF2bExyZWRZV2JNeE1vcklYeW81NGhOZFJmUUFWUWdKWWZYeUx3d3RibkNxaUdtQ3Q0NFFWd2JWVDY?oc=5
 - '혼전임신’ 가비, "허경환과 둘이 결혼하는 줄" 댓글에 "나도 웃겨요" 화답 [핫피플] (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pS1RlTjBjSFhVc29PNjFpUzY2QWlfcVZsbmFDdU40eUNGOGM4SGl5S2tQWEI2UmdGN1B3bXlqeVp2X0dWNXZzYk1ETHFnckNQeXNIdA?oc=5
-- 2026 KBS 연예대상 오늘(26일) 개최… 김영희가 대상 받을까 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoQ2I2SDVROTZjT3d3cG5kR0oweU5zVGZyR1NQTGdLUFNjR3E1UlJTYTM4Uk5MaDZ6b2U5SzIxcERad09aWXNMV0N3N2lTRlVKSVA2WEZvdWJpbjcwN0tneUNaNE8tUQ?oc=5
+- 2026 KBS 연예대상 오늘(26일) 개최… 김영희가 대상 받을까 (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tekx5Q3BQVE44bFphQmdmRG9XaDYwM203YTFNUkRyRmFpRkJmcnVtZ3hDdzdvSk1qbk1qbkRpVHg2NWFVU2VBQUEzQUR3ZkdXN3ViYmN1SGdBcDdMN0RLbQ?oc=5
 - '너의 그라운드' 한효주, 공명과 케미 기대...엉뚱매력 폭발 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zeHk0d1ZlOTdxV3hKSXBaUEtXNVljOEVtUElqX2Zudl90U3NhMUpKeDlMVmp4Z0ExQmk1Y1ZQdnh5RGF2T0ZiNzYyXzd0ZlV0em03clJOcmstOTAwRnl0Tk9nam4tUQ?oc=5
 - 서인영 재혼식..."섣부르다" 말렸던 조민아도 참석 (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE9OZ0ZzOG9YazgtbG0tUEpUdTNtaUM2SEozLTh2aVFYR25aNHZteVhBWXptb1ZpbUNGQ0l0bkxqMjhCcHQxQjB5T3dOYmpZekdtSzJJcldYUTlMcnlEdTJEakd2MmVDZTlTWk9QUXNSMA?oc=5
 - '불후의 명곡' 유채훈, 조수미에 SNS 언팔 당했다? (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE95Y095cjRyVU9DYnJaN3V2OGRFYjRkblNHRXU4a0p6LWtTVmRlaG1VMWc3b0xYREd0QzFESzh3bWU4QlZNVlNqbjdxY1FBMEt5VnpmZzRaaDZxZW1vUHhfYi1zNTNJVTZQNmQ0Smxn?oc=5
@@ -34,11 +35,11 @@
 - 가비, 결혼·임신 발표 하루 만에 라디오서 소감 공개 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1lZHZsVlRGek43dmdYMmt1b0JmSF9fbzVMbnEycGtlUy13bWY1UzdHUHk1c2QtR3o4djB3ejJDNWNxODhMTjVRcGJLaXJPd29XdTRDamFqQ2lEeDI2dVVCMFJ3X0FjQmliNzVwV3prUm94Zw?oc=5
 - ‘음주운전’ 고경표, ‘대탈출’서 완전히 사라졌다 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE94NzgwekF1MXdMQ0NYalVqMV90UEhla0xXc3dvTTIyTlZYNC0wbEk1YjNHb3pyTVpETXpNLXp0YW4tRm5PSzNvdVU5LVM2VFBpY0p5TGU2WHNrdlE?oc=5
 - KBS 불후의 명곡 (Immortal Songs) on Instagram: "🏆〈불후의 명곡〉이 2026 KBS 연예대상 [시청자가 뽑은 최고의 프로그램상] 후보에 올랐습니다! 🏆 여러분의 소중한 한 표가 큰 힘이 됩니다! 투표 잊지 말고 꼭 부탁드려요 🫶 5️⃣ 불후의 명곡은 5번입니다! 5️⃣ 📺 202 (Howl.link) https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qbmR1UENvUHRkSE56bjBMLXllVjFNTU14WC1TZjcxYkE3eXBOY2JSYlFMT3BhZXNDbXZr?oc=5
+- '놀뭐' 유영우 "서울가요제 이후 꿈 생겨"→로이킴, 대상 부담감에 무릎 열창 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwUnZvVkJvaE1EdGltWFFCd1FiYzNYaXFvRUJXWmttSmg2aVBjdC14Nk1TOWdkRTN4anhPUW5wV18xSzFhbDNtRWVyaXRGVjJqY2NQbXI4TldtMld3SllIcHpZQm1Fdw?oc=5
 - '불화설 종식' 조민아, 서인영 결혼식 찾아 축하…"딸 시집 보내는 느낌" (뉴스1) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaWkFvSWtqMWlvSkFkM1NVX0d3VXFadFRJYUxHZ0FWWHVYQzV5bDVUaWhPLURLVVdPQy12ZE5DRngyM0Q3MTYxWDhteFl6dXhycDhCR3JyT0NhWWR4SmlUWWQ5eUU?oc=5
 - '결혼·2세' 허경환, 예비 신부·러브스토리 첫 공개 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QNkFERHQzUk9WNXR3YTcxbGg0a1ZFbjJlMmtqZDAxRm9zVXVHNE1lLW9ENWlYbjVncFE4WElCV1A2SEprYUQ0elJHbDA2Q08tbTF1NU15bndXT0k4NWhoZtIBeEFVX3lxTE9NYkoxcEpuVlF0b1FubXl5ODluZWU1UXgzLXhVcDFYWkRYbDBJdlhiVmtQTGswMm11UWhwLTRielBaSWYyODNFVVpGMGhqQWJ1TDdxczBGdk9majFtMXUzaGNaRHFrbVJGRnVJME9NbXVmUTJuZEFVbg?oc=5
 - 2026 KBS 연예 대상 후보… 성리·박서진 등 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MaEZDa3k1MzhNdy10SW1DeWpoVm40SXBnMTBhWTRmMlVyTHlFUVJ3RDJQVHphSVJIMFZtak5vQndNSUFyMzV1MTlxS2Z4NWxBRy1KMl83cHlGdUNGX2RjSTJWbk8?oc=5
-- 권은비, 신곡·국내외 뮤페부터 연말 캐럴송 공개 '열일 한해' (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9zSnN6WUNSQmlSbUUyelIybUc1QmRaRi1qODBHY0NTNE5JbU9FU25XWGFvcEV1MFlpcHJKSUlidmJoeGdjLXdIZXJrNV9VMzItR2FUWFVRbDJidVZIWlFBcl9uMUZrZw?oc=5
-- 김영희→박서진 중 ‘KBS 연예대상’ 영예의 대상 주인공은? (iMBC 연예) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jeTdaVFBOZGJrXzNSemNwZ2JZcVk3WGdvWGNVMmhTdVdXNWZyd0NKSXgxRHJON1FweWtuSWNzbW9POUdSLUd5X1BLbXA4SEtYSVBzag?oc=5
+- 김영희→박서진 중 ‘KBS 연예대상’ 영예의 대상 주인공은? (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GdkRHWHNBWG1pTi1NR0hPNHJrSE1sZ1hJWkhJbU43VlR3TFVnQzFRTjNNbUVXaHdRb3dibkVrNjNEakxDTGZ2VUFuSENEZXE5cy1OSFI3bG9PYnlhSVJzTA?oc=5
 - ‘차정원♥’ 하정우, 결혼 후 첫 크리스마스…투샷은 철통사수 [IS하이컷] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE41cU9EUjc4U2lJYlJraGNENWpBeDZjNkU4OE5FUlhaVGRGdUxXX184WnFHcXIxUks3Ml93dU1HN1BVQmd5ZkE3WmVxSVY2NG8wNGU3dVZRZGcyREU?oc=5
 - ‘2026 KBS 연예대상’ 박서진 포함 후보 7인 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5ERHBKUXJkS1M3eGVIOEtjQUtJY3d0T3BVN2xmQk05Zmt2MlBqSFBpVnhsSE9wM0dLcEFsOFZFdktaOE9rbXlDT3dUYTJWNU5UV1VGWjluaEhRYUd0eDE4WXRGTGUtelhDZGxGWHB6Mktldw?oc=5
 - ‘기프트’ 김우빈, 제자 한시현 위기 앞에 움직이나? (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxQXQ1U1g4ckJ0SVB3QUlFMGx1M29VTGpmN1N3V0ZUQkNPMnU2Qmp6WWlYNE4xa3o1U3RHZVdBUTRnVFZJU0NOeHo2X2NWVHBRcWp3OFlyNWV5NDloRll0OXFlTS1QUQ?oc=5
@@ -52,4 +53,3 @@
 - 아이브 장원영, 트리 앞에서 완성한 ‘러블리 홀리데이룩’ (www.ppss.kr) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnVGZsYmFNS2JYdzJxN0pad3EwcGRiUHdra3lQWElLcnNnanAzR3VveVBidWhlLXVjMDlfUDlhcjdqRU1McHE4amZsOTc0bUhNaGJkOG8yZnN5WlNNSmxsZXVqdmg?oc=5
 - ‘결혼+임신’ 가비, 母 축하에 생방송 중 오열… 결국 선글라스 꺼내 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wbGJGM203Ymc3WFpXbFhOZzhfVGUxV0F6dXI1SWJaWkg3cUlNeUFVV0ZibHp3aWdnWVRoUUpZcEk5ekM4TjRmX1IzU0dFelpTNDA1WUpndkFRcUdkMEHSAWNBVV95cUxNZEp2S1lEeGM3cnZWaVRGUlhCd0tRLWR3eElTdnhxWkxFMWJMMk15M05FQW16QVkwSDdhcl9penBLaVJPdFNYNGl5QkVvNTRFb0JhVHRLRF9BeG9Va2dtbUNVMXM?oc=5
 - 앤더블 김규빈·한유진, 크리스마스 설렘 지수 높인 반전 예능감 (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxOSFlHZnRtd0xYZXB3X3V4dm80R253VXVkRVlVcXBwbFMyOFJDRklENGFMc1FPNExMMVpzUENaSGkyRXQ3bHlZOW1pVmRHZUFUXzhFelczRDlZUTBvNHItcWM2MUFaS2FmbkthNjNxNG16RU5xa05DMlpndThreGNYdW1laU9YT3EtZTFuTlkxTQ?oc=5
-- '1억 꽃장식도 축가도 없이'…서인영, 6세 연상 사업가와 재혼 (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fdUhmUWF2MS1lblBDN3NwVF9INmRSOWhuV0dIeHlQNXhSSXpiODFEQzJJVHJjTU0zSzJPcUVWcmROMTFYMWZTaU13cndRYkFMQmlZWHcxQnhaUQ?oc=5

@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-26 18:42 (한국 시간)
+갱신: 2026-12-26 19:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 84건)
-- **난방** (계절 살림, 기사 34건) · 많이 다룬 방향: 주의, 절약, 방법
-- **전기요금** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약, 주의
+- **난방** (계절 살림, 기사 35건) · 많이 다룬 방향: 주의, 절약, 방법
+- **전기요금** (생활비·절약, 기사 27건) · 많이 다룬 방향: 절약, 주의
 - **동파** (계절 살림, 기사 13건) · 많이 다룬 방향: 주의, 방법, 추천
 - **먼지** (청소·세탁, 기사 4건) · 많이 다룬 방향: 방법
 - **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 추천
@@ -40,6 +40,7 @@
 - 강추위에 한랭질환·동파 주의…경기지역 화재도 잇따라 (newsis.com) https://www.newsis.com/view/NISX20261226_0003924421
 - "장애인과 직원이 함께 버무린 따뜻한 정"…정읍 더미래, 첫 김장 나눔 (domin.co.kr) https://www.domin.co.kr/news/articleView.html?idxno=1579913
 - [위키 꿀팁 ] '휴지 상자'에 봉지를 세로로 접어 꽂아 보세요…서랍이 정... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186574
+- 월드비전, 함평 취약계층 아동 50명 난방 비 1000만원 지원 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000097084
 - "양심 없다" 집주인 향한 비판에…박경혜 "좋은 분" 해명 (mt.co.kr) https://www.mt.co.kr/entertainment/2026/12/26/2026122616533262386
 - "저런 집을 내놓다니" 집주인 비판 받자…박경혜 직접 해명 (mt.co.kr) https://www.mt.co.kr/entertainment/2026/12/26/2026122616533262386
 - 집에 남은 옷걸이 두 개를 붙여 보세요... 이렇게 쓰일 줄 전혀 몰랐습... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185688
@@ -53,4 +54,3 @@
 - 인천시 영종구 무의도, '분산에너지 특화지역' 최종 지정 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261224010008741
 - [단독] 정부 협의 끝난 반도체 공장, 에너지 사용량 다시 계산하니 원유... (segye.com) https://www.segye.com/newsView/20261226503304?OutUrl=naver
 - [위클리 생활금융] 연말정산 막바지 준비… "카드 사용액부터 확인하세... (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=734079
-- 섬유 유연제 당장 멈추세요… 살림꾼들 무조건 봐야 하는 올바른 사용법... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185423

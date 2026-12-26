@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:42:54.155963+09:00",
+ "updated": "2026-12-26T19:10:54.758347+09:00",
  "topics": [
   {
    "name": "김장",
@@ -42,13 +42,19 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 34,
+   "count": 35,
    "angles": [
     "주의",
     "절약",
     "방법"
    ],
    "items": [
+    {
+     "title": "월드비전, 함평 취약계층 아동 50명 난방 비 1000만원 지원",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000097084",
+     "t": "2026-12-26T17:05:00+09:00",
+     "by": "jnilbo.com"
+    },
     {
      "title": "포스코 포항제철소 한파 대비 근로자 지키기 총력… 난방 쉼터 설치",
      "link": "https://www.joongdo.co.kr/web/view.php?key=20261224010008648",
@@ -72,19 +78,13 @@
      "link": "https://news.tf.co.kr/read/life/2405662.htm",
      "t": "2026-12-26T00:01:00+09:00",
      "by": "tf.co.kr"
-    },
-    {
-     "title": "온실 틈새 막으면 난방 비 최대 20% 절감…환기창·보온커튼부터 점검",
-     "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=73093",
-     "t": "2026-12-25T23:18:00+09:00",
-     "by": "youngnong.co.kr"
     }
    ]
   },
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 28,
+   "count": 27,
    "angles": [
     "절약",
     "주의"

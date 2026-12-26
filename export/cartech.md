@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-26 18:42 (한국 시간)
+갱신: 2026-12-26 19:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **전기차** (언론사 37곳)
    - 유럽 전기차 판매 첫 300만 대 돌파…내연기관차 시장 위축 https://www.g-enews.com/view.php?ud=202612261038326782112616b072_1
@@ -9,25 +9,25 @@
    - 자율주행 시범지구 지정권 얻은 제주… 현대차·쏘카와 운행 확대 추진 https://www.fnnews.com/news/202612260852039362
    - 방산 레버리지 22.8% 누적 상승…현대차 ETF 강세 http://www.kjdaily.com/article.php?aid=1798242971696354276
    - 현대차, 팰리세이드 결함 언제 확인했나…미국 리콜 결정에도 국내 공고... https://www.greened.kr/news/articleView.html?idxno=358676
-3. **화재** (언론사 22곳)
+3. **사이버캡** (언론사 19곳)
+   - 운전대·페달 없는 테슬라 '사이버캡'…스스로 주인 찾아갔다 https://www.jnilbo.com/news/articleView.html?idxno=90000098647
+   - 운전기사 없이 ‘셀프 배송’…테슬라 사이버캡 첫 고객 인도 https://www.etnews.com/20261226000062
+   - 테슬라 사이버캡, 개인 구매자에 첫 전달…스스로 집으로 배달 http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5238397
+4. **화재** (언론사 22곳)
    - 과자와 로봇 장난감 사들고 돌아왔지만…성탄절 화재 로 세 남매 잃은 부... https://weekly.chosun.com/news/articleView.html?idxno=61116
    - “방학 끝나도 친구 못 만나?”…'장흥 화재 ' 세남매 빈소 눈물바다 https://www.wikitree.co.kr/articles/1186564
    - 장흥서 주택 화재 로 삼남매 숨져… 부모 외출 중 참변 https://www.gukjenews.com/news/articleView.html?idxno=3793374
-4. **사이버캡** (언론사 18곳)
-   - 운전기사 없이 ‘셀프 배송’…테슬라 사이버캡 첫 고객 인도 https://www.etnews.com/20261226000062
-   - 테슬라 사이버캡, 개인 구매자에 첫 전달…스스로 집으로 배달 http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5238397
-   - 테슬라 무인택시 '사이버캡' 첫 개인 인도…무인 충전도 https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690084.html
 5. **로봇** (언론사 21곳)
    - [PRESS] AI와 1년 간의 동거 - 로봇이 아닙니다 [도서] https://www.artinsight.co.kr/news/view.php?no=83930
    - 과자와 로봇 장난감 사들고 돌아왔지만…성탄절 화재 로 세 남매 잃은 부... https://weekly.chosun.com/news/articleView.html?idxno=61116
    - “과자·로봇 장난감 샀는데”…장흥 세 남매 화재 비극 https://www.kmib.co.kr/article/20261226500047
-6. **반도체** (언론사 20곳)
+6. **반도체** (언론사 19곳)
    - "반도체 호황 언제 끝날지 몰라"…재경부, 15년 묵은 서발법에 사활 https://www.news1.kr/economy/trend/6398576
    - "반도체 호황인 지금, 그 이후 준비해야"…15년 묵은 서발법에 사활 https://www.news1.kr/economy/trend/6398576
    - SK하이닉스, 내년 AI·반도체 펀드에 13조 현금 출자 https://www.jnilbo.com/news/articleView.html?idxno=90000098244
 
 ## 지금 화제인 차
-- **렉스턴** 기사 20건
+- **렉스턴** 기사 18건
 - **PV5** 기사 9건 · 판매 1위
 - **싼타페** 기사 5건 · 가격 공개
 - **쏘렌토** 기사 3건
@@ -50,14 +50,14 @@
    - 음주운전 들킬라 소주 한 병 '원샷'… 오토바이 사고 낸 30대 집유 https://www.mt.co.kr/society/2026/12/26/2026122609112955071
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 77곳)
+1. **해킹** (언론사 75곳)
    - 대학 겨냥 해킹 공격 잇따르자 교육부 "해외 IP 제한하라" 권고 https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690132.html
    - 주식교육 플랫폼 '나주다 스쿨' 해킹 …회원 7,017명 개인정보 유출 https://www.dailysecu.com/news/articleView.html?idxno=210503
    - 중원대학교 학사시스템 해킹 …주민등록번호·계좌번호·보호자 정보 유... https://www.dailysecu.com/news/articleView.html?idxno=210502
-2. **교육부 대학** (언론사 13곳)
+2. **교육부 대학** (언론사 14곳)
+   - 교육부, 전국 380개 대학에 해외 IP 접속 제한 긴급 권고…연휴 노린 랜... https://www.jemin.com/news/articleView.html?idxno=855340
    - 교육부, 전국 대학에 긴급 보안권고…연세대·경희대 잇단 해킹 에 악성... https://www.dailysecu.com/news/articleView.html?idxno=210501
    - 대학들 잇단 해킹 피해에… 교육부, 전국 대학에 ‘긴급 보안 권고’ https://www.chosun.com/national/education/2026/12/26/GH6655ZP6JF7JMVOA4K6U6V6SQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - 교육부, 전국 대학에 ‘해외 IP 제한’ 보안 권고 http://www.yonhapnewstv.co.kr/news/AKR20261226174257LP1
 3. **반도체** (언론사 21곳)
    - 반도체 만 있는 게 아니다··· 한국 경제 '돌풍' 일으킨 또 다른 주역들 https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308480
    - ASML, 유럽 첫 시총 1조달러 기업 도전…AI 반도체 장비 독점 경쟁력 주... https://www.jemin.com/news/articleView.html?idxno=855334
@@ -76,6 +76,9 @@
    - '제우스' 흥행에 '리니지'도 건재…하반기 게임 시장 달군 MMORPG https://www.newsway.co.kr/news/view?ud=2026122412190434487
 
 ## 최근 자동차·오토바이 소식
+- ‘사이버 캡’ 운전대도 페달도 없이…스스로 차주 집으로 (ichannela.com) https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000566296
+- 로봇장난감 선물 사러 간 사이에⋯'성탄절 비극' 장흥 삼남매 참변 (inews24.com) http://www.inews24.com/view/9992164
+- 운전대·페달 없는 테슬라 '사이버캡'…스스로 주인 찾아갔다 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000098647
 - 기아 PV5, 글로벌 누적 판매 7만대 돌파…유럽 전기 밴 1위 (e-platform.net) http://www.e-platform.net/news/articleView.html?idxno=108235
 - 운전기사 없이 ‘셀프 배송’…테슬라 사이버캡 첫 고객 인도 (etnews.com) https://www.etnews.com/20261226000062
 - 농진청 연구성과, 국가 R&D 우수성과 100선 선정 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=73145
@@ -93,11 +96,13 @@
 - “방학 끝나도 친구 못 만나?”…'장흥 화재 ' 세남매 빈소 눈물바다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186564
 - 테슬라 무인 로보택시 '사이버캡' 첫 개인 인도…가격 4천만원 (mbnmoney.mbn.co.kr) http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005992293
 - 테슬라가 알아서 집 앞까지…운전대 없는 ‘사이버캡’ 개인에 첫 인도... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10980608?ref=naver
-- 장흥서 주택 화재 로 삼남매 숨져… 부모 외출 중 참변 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3793374
-- 2027년 미국 빅테크 투자 판도 바뀌나…알파벳·애플 선두, 엔비디아·테... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855325
-- 장흥 삼남매 화재 로 참변 '돌봄·안전 사각지대' 조명…1930년 목조가옥... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=100535
 
 ## 최근 IT 소식
+- 움브라(UMBRA) 옛 V1 풀, 의심 활동에 긴급 폐쇄…디파이라마 '8만2,450달... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855342
+- 안드로이드 TV박스 노린 봇넷…공격자 서버에서 83개국·지역 IP 2,720개 ... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210504
+- "에어팟에 카메라 달린다?"…AI 투자 아낀 애플, 내년 신제품 승부수 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000098648
+- 교육부, 전국 380개 대학에 해외 IP 접속 제한 긴급 권고…연휴 노린 랜... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855340
+- "1인당 3만원, 룸은 필수"…까다로운 회식 총무 맡겨봤더니 [AI비서 실력... (hankyung.com) https://www.hankyung.com/article/202612236634g
 - 대학 겨냥 해킹 공격 잇따르자 교육부 "해외 IP 제한하라" 권고 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690132.html
 - ‘압긍’ 기록한 댄스 액션 아덴, 후속작 공식 발표 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1786395
 - 애플, 아이폰 20 프로 디자인 차별화하나…차세대 OLED 경쟁 주목 (itdaily.kr) https://www.itdaily.kr/news/articleView.html?idxno=243963
@@ -113,8 +118,3 @@
 - 부산도시철도 모바일앱 외부 침입… 이용객 개인정보 유출 여부 조사 착... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3460817
 - 北해커들 이제 얼굴까지 훔친다…가짜 영상통화 유도해 4억달러 탈취 (news1.kr) https://www.news1.kr/world/northeast-asia/6399116
 - 교육부, 전국 대학에 ‘해외 IP 제한’ 보안 권고 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261226174257LP1
-- “해외IP 접속 제한을”…교육부, 전국 380개 대학에 보안 강화 권고 (sedaily.com) https://www.sedaily.com/article/20131175?ref=naver
-- 부산도시철도 앱 해킹 의심…이름·비밀번호 등 개인정보 유출 가능성 (dailian.co.kr) https://www.dailian.co.kr/news/view/1732184/?sc=Naver
-- ASML, 유럽 첫 시총 1조달러 기업 도전…AI 반도체 장비 독점 경쟁력 주... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855334
-- 대학가 잇단 해킹 …교육부, 전국 380여개 대학에 긴급 보안 권고 (khan.co.kr) https://www.khan.co.kr/article/202612261729001
-- [윤성임 AI 에이전트] 피클·뮤즈·버드 무료 앱 1~3위… 개인정보 설정,... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=411733

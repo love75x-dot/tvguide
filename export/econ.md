@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-26 18:42 (한국 시간)
+갱신: 2026-12-26 19:10 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 32곳)
    - 군위, 광역철도 예타 통과·예산 5000억 시대…신공항 보상은 과제 https://www.edaily.co.kr/News/Read?newsId=01456326645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
@@ -17,26 +17,26 @@
    - 2027년 '첫 대체공휴일' 확정…노동절 수당 ·휴일대체 기준은? https://www.gukjenews.com/news/articleView.html?idxno=3793407
    - 월급 ·세금·휴일 2027년부터 이렇게 달라집니다 https://www.nocutnews.co.kr/news/6627370?utm_source=naver&utm_medium=article&utm_campaign=20261226164840
    - 2027년 기준 중위소득 6.70% 인상…생계급여 4인 221만 7,563원·1인 87만... https://www.cbci.co.kr/news/articleView.html?idxno=639352
-5. **8개월 최저** (언론사 21곳)
+5. **8개월 최저** (언론사 20곳)
    - 코스피 외국인 비중 8개월만 최저…'팔자' 지속 http://www.yonhapnewstv.co.kr/news/MYH202612261835047rI
    - 코스피 외국인 비중 8개월 만에 최저…반도체주 집중 http://www.segyebiz.com/newsView/20261226503684?OutUrl=naver
    - 삼전닉스 털어낸 외국인… 코스피 비중 8개월 만에 최저 https://www.edaily.co.kr/News/Read?newsId=01387446645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-6. **코스피** (언론사 36곳)
+6. **코스피** (언론사 35곳)
    - 코스피 외국인 비중 8개월만 최저…'팔자' 지속 http://www.yonhapnewstv.co.kr/news/MYH202612261835047rI
    - 코스피 외인 비중 4월 이후 최저...반도체 투심 영향 https://www.ytn.co.kr/_ln/0102_202612261636382559
    - 연말 코스피 11조 팔고 떠난 외국인...새해엔 돌아올까 https://www.sedaily.com/article/20131167?ref=naver
-7. **탄핵소추단** (언론사 26곳)
+7. **탄핵소추단** (언론사 27곳)
+   - 曺탄핵소추단, “‘격려금·업추비’ 위법성 입증할 것”…사실조회 등... https://www.dt.co.kr/article/12102436?ref=naver
    - 曺탄핵소추단, ‘격려금·업무추진비’ 사실조회 등 24건 헌재에 신청 https://www.donga.com/news/Politics/article/all/20261226/135269255/2
    - 曺탄핵소추단, ‘찾아가는 대학생 시국대화’ 연다…“탄핵 배경 설명·... https://www.donga.com/news/Politics/article/all/20261226/135269255/2
-   - 탄핵소추단 "조희대 취임 후 업추비 30배 급증"…헌재 사실조회 등 신청 http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238395
 8. **반도체** (언론사 18곳)
    - 코스피 외인 비중 4월 이후 최저...반도체 투심 영향 https://www.ytn.co.kr/_ln/0102_202612261636382559
    - [피플H] ①" 코스피 좌우하는 반도체…AI 투자 다음 주자는 CPU" http://www.hansbiz.co.kr/news/articleView.html?idxno=898479
    - 반도체에 등 돌린 투심… 코스피 외국인 지분율 8개월래 최저 https://www.ebn.co.kr/news/articleView.html?idxno=1735228
 9. **이전** (언론사 17곳)
+   - 李대통령, 국힘에 '필버 철회' 요청…'한은 이전 반대' 비판도(종합2보... https://www.yna.co.kr/view/AKR20261226028452001?input=1195m
    - [속보]이재명 대통령 “한은 이전, 춘천은 되고 세종은 왜 안 되나” https://magazine.hankyung.com/business/article/202612263176b
    - 이재명 대통령 “한은 이전, 춘천은 되고 세종은 왜 안 되나” https://magazine.hankyung.com/business/article/202612263176b
-   - 지방 이전 한목소리…李 “춘천·세종 뭐가 다르나”, 김성주 “전주가... http://www.joseilbo.com/news/news_read.php?uid=582630&class=32&grp=
 10. **연말** (언론사 14곳)
    - 러 재계, 푸틴과 연말 회동 후 "우크라전 2년가량 더 지속" 전망 https://www.news1.kr/world/europe/6399107
    - 함평군, '받은 마음 다시 이웃에게'... 연말 수놓은 고향사랑기부 https://www.newsworker.co.kr/news/articleView.html?idxno=521851
@@ -49,6 +49,11 @@
 - 부산 기장군, 전 군민에 30만원 지급... 내년 2월 1일부터 신청 (마감 2027-04-02) http://www.newskr.kr/news/articleView.html?idxno=109272
 
 ## 최근 24시간 소식
+- 복지 부, 대웅제약ㆍ종근당 등 10개사 혁신형 제약기업 신규 인증 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=260169
+- [한반도브리핑] 한미 외교장관 발표 '온도차'…협상 돌파구 찾을까 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261226185710fsG
+- 李대통령, 국힘에 '필버 철회' 요청…'한은 이전 반대' 비판도(종합2보... (yna.co.kr) https://www.yna.co.kr/view/AKR20261226028452001?input=1195m
+- 탄핵심판 첫 변론준비기일 D-3...전·현직 법관 증인 요청 신경전 [뉴스... (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612261851138616
+- 曺탄핵소추단, “‘격려금·업추비’ 위법성 입증할 것”…사실조회 등... (dt.co.kr) https://www.dt.co.kr/article/12102436?ref=naver
 - 中 인민은행, 통화완화 기조 유지…유동성 충분히 공급 (the-today.com) https://www.the-today.com/news/articleView.html?idxno=95748
 - 코스피 외국인 비중 8개월만 최저…'팔자' 지속 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH202612261835047rI
 - '1115억 주고 데려왔는데 올 시즌 2골…' 먹튀로 전락한 솔란케, 데 제르... (osen.co.kr) http://www.osen.co.kr/article/G1112928208
@@ -69,13 +74,8 @@
 - [주末머니]직장 내 괴롭힘 사건 터진 종목, 매도 시점은? (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122411224176240
 - 출혈을 막는 약에서, 일상을 되찾는 치료로…2026년 혈우병 치료가 남긴... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46511
 - "정년 연장 땐 3000만원 덜 받는다고?"…직장 곳곳 '지뢰밭' [김대영의 ... (hankyung.com) https://www.hankyung.com/article/202612241001g
+- 같은 나이에 퇴직해도 3000만원 차이?…정년 연장의 변수 [김대영의 노무... (hankyung.com) https://www.hankyung.com/article/202612241001g
 - [새책] 이 정도는 알아야 하는 최소한의 국제 이슈 (fnnews.com) https://www.fnnews.com/news/202612261750398862
 - 군위, 광역철도 예타 통과·예산 5000억 시대…신공항 보상은 과제 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01456326645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 주식도 금도 떨어지는 '에브리싱 크래시'…내년 경제 변수와 투자 전략... (newsis.com) https://www.newsis.com/view/NISX20261226_0003924360
 - 신용융자 잔고 15거래일 연속 증가…'빚투' 어디에 하나 보니 (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5238396
-- 김성주 국민연금 이사장 "금융기능 지역별 전문화·발전 전략 고민해야... (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690088.html
-- 성탄절 참변 3남매, 빈소 눈물만… 시민보험금 못 받자 지역사회 손길 (kmib.co.kr) https://www.kmib.co.kr/article/20261226500075
-- ‘11살·8살·7살’ 3남매 성탄절 로봇장난감 샀는데…안타까운 참변, 빈... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10980628?ref=naver
-- 탄핵소추단 "조희대 취임 후 업추비 30배 급증"…헌재 사실조회 등 신청 (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238395
-- '모두의 창업 더 파이널' TOP 100 첫 미션 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612260130
-- 러 재계, 푸틴과 연말 회동 후 "우크라전 2년가량 더 지속" 전망 (news1.kr) https://www.news1.kr/world/europe/6399107

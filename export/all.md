@@ -1,11 +1,11 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-27 02:08 (한국 시간)
+갱신: 2026-12-27 03:10 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 30곳)
    - 충북 청주서 열린 도시공감 설명회… 강호축 철도 · 광역 생활권 논의 https://www.newscj.com/news/articleView.html?idxno=3460873
    - 부산 산단 청년, 교통·생활 여건 5점 만점에 2점대 https://www.newsis.com/view/NISX20261224_0003922916
    - 강진영화관, 고속도로 개통 기념 관람객 반값 행사 https://www.jnilbo.com/news/articleView.html?idxno=90000097552
-2. **부동산 호재** (언론사 15곳)
+2. **부동산 호재** (언론사 14곳)
    - 화성특례시, 동탄2 신도시 고속도로 신규 나들목 설치 타당성 검토 https://siminilbo.co.kr/news/newsview.php?ncode=1160255980397789
    - 용산 원효로1가, 최고 40층·2743가구 재개발 추진…정비계획 재공람 마... https://www.betanews.net/article/view/beta202612260003
    - 홍성군, 군민공감 정책토론회 개최…혁 신도시 도약 해법 모색 https://www.gukjenews.com/news/articleView.html?idxno=3793403
@@ -49,6 +49,10 @@
 - 부산 기장군, 전 군민에 30만원 지급... 내년 2월 1일부터 신청 (마감 2027-04-02) http://www.newskr.kr/news/articleView.html?idxno=109272
 
 ## 최근 24시간 소식
+- 주식·코인 “잘 안 한다”던 김영철, 6억1000만원이 24억8000만원 된 셈... (segye.com) https://www.segye.com/newsView/20261218509655?OutUrl=naver
+- 日 전기차 보조금 40% 삭감…현대차 인스터 28만2000엔 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122618261448479a1f309431_1
+- [단독] 현대차, 美 판매 4위지만 신용등급은 이미 2위…GM·포드 제쳐 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065547712315100
+- 워싱턴 메트로, 노선 색 달라도 선로·승강장 공유 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431085
 - 日, 피지컬 AI에 7조원 편성…AI·반도체 예산의 43% (g-enews.com) https://www.g-enews.com/view.php?ud=2026122618302173239a1f309431_1
 - 보성군 민생경제 평가 3관왕, 특별교부세 3억원 확보 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000097542
 - 비트코인 6665만원 고점 대비 43.35% 하락…업비트는 콜드월렛 주소 교체 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3088569
@@ -75,25 +79,21 @@
 - 원전주 종목별 온도차…오르비텍 6%대 하락, 한국전력·우리기술은 상승 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=639387
 - 방탄소년단, 12월 가수 브랜드평판 1위…임영웅·에이티즈 뒤이어 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=331408
 - 증시 순환매 속 빚투 다시 증가…26조원 돌파 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1798298301696370276
-- 코스피 외국인 보유 비중 8개월 만에 최저 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1798298198696368276
-- FOMC 회의록, 고금리 우려 키울까 [주간 증시 전망] (dailian.co.kr) https://www.dailian.co.kr/news/view/1731982/?sc=Naver
-- “여기서 애 키울까” 첫째 6380만원·셋째 7280만원…내년부터 파격 지... (sedaily.com) https://www.sedaily.com/article/20131206?ref=naver
-- 이정후도 원인 제공했는데…SF 중견수 고민 내년엔 끝? “베이더 계약,... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122623554690996
 
 
 ---
 
 # 오늘의 글감 · 카테크
-갱신: 2026-12-27 02:08 (한국 시간)
+갱신: 2026-12-27 03:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **전기차** (언론사 34곳)
+   - 日 전기차 보조금 40% 삭감…현대차 인스터 28만2000엔 https://www.g-enews.com/view.php?ud=2026122618261448479a1f309431_1
    - 유럽 전기차 판매 첫 300만 대 돌파…내연기관차 시장 위축 https://www.g-enews.com/view.php?ud=202612261038326782112616b072_1
    - 혼다, 닛산 지분 인수 검토… 전기차 배터리 협력 조건 https://www.sentv.co.kr/article/view/sentv202612260011
-   - 주인 자는 사이 몰래 충전하고 돌아온다…BMW의 기발한 전기차 특허 https://www.thedrive.co.kr/news/newsview.php?ncode=1065621161646165
 2. **현대차** (언론사 23곳)
+   - 日 전기차 보조금 40% 삭감…현대차 인스터 28만2000엔 https://www.g-enews.com/view.php?ud=2026122618261448479a1f309431_1
+   - [단독] 현대차 , 美 판매 4위지만 신용등급은 이미 2위…GM·포드 제쳐 https://sateconomy.co.kr/news/view/1065547712315100
    - 현대차·기아, 美 로비 영역 확대… 관세 넘어 제조업·노동정책까지 https://sateconomy.co.kr/news/view/1065624343141177
-   - 현대차·쏘카 등 5개 기업과 자율주행 상용화 추진 https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026122620253033091?feed=na
-   - 제주 자율주행 상용화 박차.. 道, 현대차·쏘카 등 5개 기업과 MOU https://www.jibs.co.kr/news/articles/articlesDetail/69171?feed=na
 3. **화재** (언론사 22곳)
    - 엔진 화재 위험 결함 부품…르노, 알핀 A390 1,100대 이상 운행 중단 권... https://www.gukjenews.com/news/articleView.html?idxno=3793508
    - 성탄절 화재 로 삼남매 잃은 부모에…장흥군, 최대 1천만원 지원금 지급... https://biz.heraldcorp.com/article/10980640?ref=naver
@@ -161,6 +161,9 @@
    - AI 활용 해킹 에 여행자 세관신고 웹 뚫렸다…"약 86만명 정보 노출 추정... http://www.newsroad.co.kr/news/articleView.html?idxno=70279
 
 ## 최근 자동차·오토바이 소식
+- [한국차 유럽 경쟁력의 이면①] 기아 , 유럽 판매 늘었지만 비야디와 격... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122618340988119a1f309431_1
+- 日 전기차 보조금 40% 삭감…현대차 인스터 28만2000엔 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122618261448479a1f309431_1
+- [단독] 현대차 , 美 판매 4위지만 신용등급은 이미 2위…GM·포드 제쳐 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065547712315100
 - [기자수첩] 구글 지도 가공 맡은 티맵모빌리티, 골드만삭스의 속내 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3088565
 - 엔진 화재 위험 결함 부품…르노, 알핀 A390 1,100대 이상 운행 중단 권... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3793508
 - [우리 집 패밀리카 안전성은?③] 중국차는 위험하다?…BYD, 어린이 보호... (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111550
@@ -178,9 +181,6 @@
 - 제주 자율주행 상용화 박차.. 道, 현대차·쏘카 등 5개 기업과 MOU (jibs.co.kr) https://www.jibs.co.kr/news/articles/articlesDetail/69171?feed=na
 - 제주도, 내년 민간 우주산업·도심항공교통 기반 확충 (jibs.co.kr) https://www.jibs.co.kr/news/articles/articlesDetail/69169?feed=na
 - [글로벌 리스크 예측] 카니 ‘해 넘길 수도’…알루미늄 관세 20~40% 확률... (coinreaders.com) http://coinreaders.com/281348
-- 성탄절 화재 로 삼남매 잃은 부모에…장흥군, 최대 1천만원 지원금 지급... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10980640?ref=naver
-- 한국 지원으로 뚫린 캄보디아 48번 국도 개통… "내년 한-캄 우호의 다리... (dongponews.net) https://www.dongponews.net/news/articleView.html?idxno=62547
-- ‘사이버 캡’ 운전대도 페달도 없이…스스로 차주 집으로 (ichannela.com) https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000566296
 
 ## 최근 IT 소식
 - 애플 터치 맥북 프로 반응은 미지근한데…2027년 14인치 보급형이 터치... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186627
@@ -208,7 +208,7 @@
 ---
 
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-27 02:08 (한국 시간)
+갱신: 2026-12-27 03:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **김장** (계절 살림, 기사 76건)
 - **난방** (계절 살림, 기사 35건) · 많이 다룬 방향: 주의, 절약, 방법
@@ -268,7 +268,7 @@
 ---
 
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-27 02:08 (한국 시간)
+갱신: 2026-12-27 03:10 (한국 시간)
 ## 지금 뜨는 요리
 - **경청** (흑백요리사)
 - **갈비찜** (편스토랑)
@@ -304,7 +304,7 @@
 ---
 
 # 오늘의 글감 · 건강
-갱신: 2026-12-27 02:08 (한국 시간)
+갱신: 2026-12-27 03:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 23건)
 - **혈당** (질환·증상, 기사 21건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
@@ -325,6 +325,7 @@
 ## 최근 24시간 건강 소식
 - 나이 들수록 흔해지는 골반장기탈출증…증상과 치료법은? (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513876
 - '아침 최저 영하 16도'·전국 곳곳 눈 또는 비…추위에 알레르기 증상, ... (dailian.co.kr) https://www.dailian.co.kr/news/view/1732243/?sc=Naver
+- '아침 최저 -16도'·전국 곳곳 눈 또는 비…맹추위에 알레르기 증상, 원... (dailian.co.kr) https://www.dailian.co.kr/news/view/1732243/?sc=Naver
 - 30대 남성 ‘신장’ 망가진 결정적 이유… “혈압약 안 먹었다” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302659.html
 - “서툴러도 괜찮아”…주 1회 요리하면, 치매 위험 67% 낮아진다 (kormedi.com) https://kormedi.com/?p=2931057
 - 이정복 서부발전 사장, 서인천 7호기 정비현장 점검…"위험 발견 시 즉... (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733411
@@ -352,20 +353,19 @@
 - 겨울 간식 3총사 ‘호떡·붕어빵·호빵’의 유혹…뱃살·혈당 관리 어떻... (kormedi.com) https://kormedi.com/?p=2930909
 - 1238억 투입해 K-푸드 미래산업 육성…전북, AI 식품 산업 거점 도약 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898495
 - 경남교육청 학교급식연구소 맛봄, 가족 참여형 식생활 교육… 학생 식습... (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=773811
-- 평택시민 10명 중 7명 "운동 부족"…걷기·운동 지원 확대 (newsis.com) https://www.newsis.com/view/NISX20261226_0003924367
 
 
 ---
 
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-27 02:08 (한국 시간)
+갱신: 2026-12-27 03:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 71건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **손흥민** (축구, 기사 75건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **이강인** (축구, 기사 64건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **김민재** (축구, 기사 52건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상, 이적·계약
 - **K리그** (축구, 기사 33건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상
-- **오현규** (축구, 기사 31건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **김연경** (배구, 기사 24건) · 많이 다룬 방향: 대표팀
+- **오현규** (축구, 기사 32건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **김연경** (배구, 기사 25건) · 많이 다룬 방향: 대표팀
 - **안세영** (기타 종목, 기사 15건) · 많이 다룬 방향: 대표팀
 - **KBL** (농구, 기사 14건) · 많이 다룬 방향: 경기 결과, 부상
 - **KBO** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
@@ -403,6 +403,12 @@
    - '우스만+쇼' 쌍포 폭발…한국전력 선두 탈환 https://news.sbs.co.kr/news/endPage.do?news_id=N1008910591&plink=ORI&cooper=NAVER
 
 ## 최근 24시간 스포츠 소식
+- ‘신인감독 김연경2’ 시즌2 대장정의 끝! ‘필승 원더독스’의 마지막... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612270307003?pt=nv
+- ‘메시·호날두보다 부자?’…현역 때 몰래 화학회사 차린 플라미니의 ... (segye.com) https://www.segye.com/newsView/20261222517017?OutUrl=naver
+- [오피셜] 손흥민 월드컵 이후 첫 득점, 엘 트라피코서 완승…LAFC 2026 시... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122620320996991
+- ' 손흥민 이 데뷔골까지 선물했는데' 결별 오피셜 후 또 한 명 떠난다…우... (sportschosun.com) https://www.sportschosun.com/football/2026-12-26/202612260100150180011302
+- " 손흥민 이 추천" 오현규 날벼락, 韓 역대 16호 프리미어리거 '적신호'..... (sportschosun.com) https://www.sportschosun.com/football/2026-12-27/202612270100152560011483
+- 대한민국 역사상 이런 선수 있었나…"토트넘 그 누구도 손흥민 이 보여줬... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701524
 - '엄지성 시즌 5호 도움' 스완지시티, 울버햄프턴 원정 2-2 무승부…오포... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855368
 - 대한민국 진짜 미친 선수 등장! 엄지성, 손흥민 후계자 자격 또또또 증... (sportschosun.com) https://www.sportschosun.com/football/2026-12-27/202612270100152680011487
 - "말도 안 될 정도로 귀엽다!" 안세영 뒤쫓는 '日 배드민턴 요정', 산타로... (osen.co.kr) http://www.osen.co.kr/article/G1112928222
@@ -427,21 +433,15 @@
 - 미모도 실력도 '퍼펙트'…日배구스타 伊리그 영상에 팬심 출렁→코트 안... (sportschosun.com) https://www.sportschosun.com/volleyball/2026-12-27/202612270100152200011462
 - KT 로렌젠과 정반대네!…'日 2년간 33홈런' 외인 거포, 시즌 중 일본 복... (xportsnews.com) https://www.xportsnews.com/article/2232529
 - [오피셜] 박찬호한테 '한만두' 친 그 선수, 1년에 경질 2번 '한경두' 굴... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553815611
-- [오피셜] 이재영·이다영 쌍둥이 자매, 연일 승승장구! 나란히 MVP 선정... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553816057
-- 이정후 도 원인 제공했는데…SF 중견수 고민 내년엔 끝? “베이더 계약,... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122623554690996
-- SOOP, 2년 만에 접은 방송 보조 로봇 되살려…휴머노이드 ‘슈퍼스’ 첫... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186616
-- "유흥주점 알바로 월 800만원 벌었다" 충격 고백, 수중 발레 천재→아이... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/27/2026122615510658095
-- '복싱계 이강인 ' 탄생 조짐! 영재발굴단의 복싱 천재, 크리스마스 한일... (sportschosun.com) https://www.sportschosun.com/sports-news/2026-12-27/202612270100152140011459
-- 4423명 꽉 들어찬 김천, V - 리그 남녀부 최다 관중…한국도로공사, 셧아웃... (osen.co.kr) http://www.osen.co.kr/article/G1112928466
 
 
 ---
 
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-27 02:08 (한국 시간)
+갱신: 2026-12-27 03:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '대상 후보 제외' 유재석, 신인상 시상…"처음 마음 잊지 않길"('KBS... (기사 6건) https://news.nate.com/view/20261226n09861
-- '굿파트너2' 김혜윤, 결국 장나라에 선 그었다…"아버지 사건 혼자 진... (기사 4건) https://news.nate.com/view/20261226n10028
+- '굿파트너2' 김혜윤, 결국 장나라에 선 그었다…"아버지 사건 혼자 진... (기사 5건) https://news.nate.com/view/20261226n10028
 - 유재석 '점점 말라가는 국민 MC'[엑's HD포토] (기사 1건) https://news.nate.com/view/20261226n09454
 - "대상 주기 싫으면 말을 하지"…전현무, 이영표와 베스트 커플상 받... (기사 1건) https://news.nate.com/view/20261226n10361
 - "대상 주기 싫으면 말을 하지"…전현무, 이영표와 베스트 커플상 받... (기사 3건) https://news.nate.com/view/20261226n10361
@@ -462,24 +462,29 @@
 - [단독] 키스는 자기가 시켜 놓고…이문재 결혼식서 먼 산 보는 김원효 (기사 1건) https://news.nate.com/view/20261226n09143
 
 ## 최근 연예 기사
+- 빌런 연기 권위자 김성규, 생애 첫 MBC 출연 긴장 “청바지 닳고 엄지 부러지겠다”(전참시) (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE1MeDRrTzJmemVFTGZCd1FabjZ0dE9rX095UUQxTjFwTTl2Q2x0OEFwdVFRM3NZdFNMV3FMLUlsZnpHMDk4dHloLUJlRWZDRTNxbWIzX0VocXVEZHZRREdfSGszdU1wSlZ5SE8xSHZZNnFSRVdHdDhBMm1Caw?oc=5
+- '말자쇼' 김영희, 눈물의 KBS 첫 연예대상…"후배들에게 희망 됐으면" (연합뉴스) https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxbUc3UDU4OHdMa1V3RXlBRU9UWUxuRGw0cmJzc2xIa1R6Z2xmQl9PSmU3NnpqTEpaX1FjV18za2FQVHZhVngtMnZDcThjeUl0OU9kRnhpTnRUWEnSAWBBVV95cUxNaW5UV05RRDB6dm4wb2VYbU5yUzljd1lnbHkyRXJKNzlZX01tY01YSG9oTnU1MVh3N3FHTEZqbGJrUlN0RUI1djY2MTFjRHBXTldUY1ZDLUktb0lTYlZ2cVk?oc=5
+- [영상] '말자쇼' 김영희, 'KBS 연예대상' 대상 수상 영예…'론칭 1년 만의 쾌거' (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5iSkVDVWtXaS03WmFIdWdFQWxwQUNRNFYzY21BYUd0X01LNVdDTER5N2pKQm5qWXNsYkZtQlA2Vnkya1BwaGlYWlNQNnROT1FFczRVY0F4R3RNTFpOa2k5NEphVTZJYV83RDRkSTVESGtKMlRK?oc=5
+- [영상] '1박 2일' 김종민-문세윤-이용진-딘딘-이준-이기택, '화기애애한 팀 분위기'(KBS 연예대상) (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5ha0FYcHhsS0hDNE94ci1pS0FRMjV4bkRadlA0TGdwV2VVMUhCczVzT2J3RDdJdi1YWGRLeVNHbEliaWNmWXJ6VE9qdndoanUyeEdsZlV3UFU3TGNvSVR0cWdVcFpEWS1ZSUZ5Ti1zVFJJRkFt?oc=5
+- [영상] '옥탑방의 문제아들' 송은이-김숙-김종국, "김혜수-오연수 등 옥탑방에 초대하고파"(KBS 연예대상) (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE91YTFYcmNVVjFkWTluanZ3bWVaNWFMNXRhLTRlUFhJcTVlR2tDanNvc2w0Q0xENjdycFNudEw3Wk1CX2t1UGVnYUc3UGNwMUdPdmZldlJ3WTUxaEd2b2RHZVNtSnktZjljUTc4a2U1OWs5ZEQ4?oc=5
+- BTS의 컴백과 'Under His Highness'의 기록적인 히트곡들: 2026년 한국 엔터테인먼트의 미래는? (Vietnam.vn) https://news.google.com/rss/articles/CBMiogFBVV95cUxPT1dfT2V1RjFZWEp3SE1KZElXeEtpNXdjZEJSWEpfc0ZIcU9YTl9EOEp4QU1SUzZkZTVBRElQazhodjI5Sk5zZXBSUEUzSEpzbHcwWXFiN2ZGLWh0LWRsT1N4bVFIbHVoQWw3R3Z6QUY0VTBLS1hIWjl1OXRHWWtvWjlIa0ZRS2hueEFMQmM4NHd1d2lZX2g0MHd6cVdJUXZGMXc?oc=5
 - '말자쇼' 김영희, 'KBS 연예대상' 대상 …'살림남'은 최고 프로그램상(종합) (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yQm5NSWVkQjdGRUFSVm5OVjFsWjUxY3BCSVZUQ1N3TVl1U0QwNHFQRW5Kbmo2UXBFYWROWjlURWlIYkhNTkNoUFEySl9MZ3BqUDJGMWpIYWtrd01MYllNUA?oc=5
-- [영상] 김재중-이정현-이연복 외, '편스토랑' 셰프님들과 끼 넘치는 공주들(KBS 연예대상) (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5EeFRSLVFiQmhwTUJfaWk4bC1VSXUyZDBNMWcxdFNSVDN2UFA1SGo0eXJ0YTVSLUNaR1JLbm5JaUdPWkMteFVkb3V3NVlVQ0ZIaEsxcXJVVW4wQ0g0VVhLTXJCT1ZOWGpjNWNsN09Yay1ETjh4?oc=5
 - [연예계 PICK] 신동엽·전현무도 제쳤다…‘말자할매’ 김영희, 생애 첫 KBS 연예대상에 오열 (데일리25) https://news.google.com/rss/articles/CBMibkFVX3lxTE1oYktIQ0FzdXpBTFlTVkFIRVBSWVdUUTVFbGxlNjJrQWZZd1I1N2d0dGdvbUpZRmZRUlRxY3lHZUlQX1E3SFQzekJ3RllaeVRlR2sycExfczBhZDVHMExqQ0Z4eHJMS1pPQ3lhWUdB?oc=5
 - 김영희, 'KBS 연예대상' 대상…"경험만큼 두꺼운 책 없다" [종합] (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VZnNLa0NXS0xlWHFWbU01cHFsdzMzbHdfT0dzZ3lBNFUxLVZ0UFNvdU50WEVfdnB5SUhYSkVoYmFNNEFQY0lCREwwOHlJOW54dnNvYWR5dGVkdw?oc=5
 - “후배들 지치지 않는 힘 됐으면”…‘KBS 연예대상’ 김영희, 생애 첫 대상 (데일리안) https://news.google.com/rss/articles/CBMimAJBVV95cUxPUHpNRW8tNnZEdmxhanYxcVhHMW5peEpNS1NKejVaX09XdFM2aENDbS0wQ2tBLWJ1SC15bHBqVHZNYXhVY3I2SVZaVlZ3ei1Dc0huT3dEeUY5T0FZMDM0Nl91c2lCbjRIMXZSQzJsZUI2OXMtejMtM1V4bGxxWkQyS2FzV2Z2YnRncmNEQkYwbS1HTExIa19SYW03NUNwelVhQjFuaWE1TnluVjBRV0s0SmFkbmplbnd5QThnZm5nSGVfVGtEWmx0MkdyUkdmNWRpb0NyU1FxdXIta1BsWDhRR0RSQnRMVWRIQWxqYXlNRDdVNzhiR1ZFdmtvbTM2Z1JfVnVYWlFRWUpYZTJFcC0tTFlOTXlxTVRh?oc=5
+- [영상] 심형탁-김준호-곽튜브-랄랄-기욤 외, '슈돌' 아기들의 다사다난 레드카펫(KBS 연예대상) (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE1QX1N3SXQ0TzY5Q2JiZkM0QXl6bFJJQ195R1c2QWFGVEtWMEJ5MnlBSDR1YVExbEFiR0RQZm1VVGsxeGN6akRzUVNaams2Ri0zaUVWeDdVN1pJTGY5c1NSZURoTS1UV2VlVklycmh4OWRYbDFC?oc=5
 - '말자 할매' 김영희, 생애 첫 대상 수상…'KBS 연예대상' 40주년 주인공 됐다[종합] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE81elEzcHJCNDNQYXlOZ3ZMVHBXalNYYnJUTkVYNmJ6TVJYdDVOdzRPbk1Bc19LR2lLTXh0eUNHRV9nRF9haDJ1WDRoUlZXSEp1NXhDdzlTTW1pbDNjNS1pdm9YQl9CNHJER29tdHhvQms?oc=5
 - [KBS 연예대상] '첫 대상' 김영희…그보다 더 묵직했던 '40년 헤리티지'(종합) (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Jc2RxUW1ieURWcXNQdWhaZFhnbU94MHdCNHVFa29US204VmNqRGJ0MXZkUnVNY1BPd1NQMDgyRVd6R3NGYzZqOGVMQlRtUVoxNEFKOVh6cXdLUkhM0gFXQVVfeXFMUERGcWlvSVkwdUVTRHJzY2FPVV9YTFUzcmZEZnBYQVU5N0dscWk4a1VsUGNfLXZkU1V6WjRVQ1ZtdGFjZzQzRHBvZDRZa3NsNi1jbzcxRlVr?oc=5
 - [영상] 나연, '신동엽 vs 성시경' 밸런스 게임 그 결과는…?(KBS 연예대상) (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyakRQY0Zmd0lYUFhPQlNZd0VGZjJ2ekZUR3JTQkxGNTBYVGhGcGhQSERIS012aGpoQm9sMjM1YzVIOVQ1NlBVQVJlNFlZTW9hTnlXMEFTTEtvUmVUTmlkNA?oc=5
+- 'KBS연예대상' 김영희 대상, 눈물·콧물 다 쏟았다⋯'살림남2' 프로그램상 [종합] (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3Z1JJVWlTel8ydmZqNGpINDU3akRnZWFBSEZFUThoN0dNN04zRlpSVlZnQ2FnRXhRaDkwTGdYblk2RWNldlJ4Y0hwdTlKNzA?oc=5
 - 김영희, 눈물의 대상 수상 “지독하게 외롭고 힘들었다” (KBS 연예대상) (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nYkk2TDFLdzZWQ2FsRUhfQURTenFFZ256Ni1NSlZxSklPSTBBMlpfVEV4Um5DRXJJdGtiS1VZRTdFRHlWZ0s0NHd3ZXdyVEM3cl9IREJiaUNnNERqQXlhSA?oc=5
 - 김영희, "KBS 연예대상"서 생애 첫 대상…"지독하게 외로웠는데" 오열(종합) (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNUVdMeS1PTkpNY0hSU29DanFwODdnRFR2Sm4wckhVZmpNd2pqYWRVYUh2d01kVmF6blhsUG5BTHVKQjFMZHV5MGI0VjlfcldVY3V2ZUNIdVYteVhmSUZWRFFn?oc=5
-- 황금 시간대 TV 드라마에서 두이훙과 후옌리지를 공포에 떨게 했던 그 캐릭터의 초상. (Vietnam.vn) https://news.google.com/rss/articles/CBMipwFBVV95cUxQVS1sbDMxejZzRk0wRGxrdjJkTmVpRTdHMDctOGRWX2N5TmJUaGxlb0htaG1oXzE5YlFTWFNFbHVtUklRV3RFaWs3WmZWUUtSdzFUN3BYbDZ5Y2NYbjZ2ejg1NDhoUFM4UURiQ2x6a2JNVUFFd0hkYWtmQUk3Mi0zRGlGLUxGaXNWdXZrN1BUQ0MxOFBkeHFZbmZOZ1gydHQzVXNhak9kUQ?oc=5
 - "누구보다 날 미워했다"..김영희, 눈물의 '대상' [2026 KBS 연예대상][종합] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1oY3ZXdml0QTVEcUl4VDhGd0lYTjRmeExMOE9JWm1MS0MtNFZKWmduX2VoTlQ0SHBjalc4c3JaZ09fZnRuRmdSUUlPcm1TMmVoSVlOZDZyRjJwTmZQUjFaRDRTTzBndDYtWG5nWGdXWEhXZUE?oc=5
 - ［종합］‘2026 KBS 연예대상’ 김영희, 생애 첫 대상 수상..“후배들 희망 됐으면” (브레이크뉴스) https://news.google.com/rss/articles/CBMiQkFVX3lxTE5pRVZsQjVBU25FRGtHZWVxcGlvbDU0QmZKeDVLelVyTkIxdTlHWUhacVJhNzBBVUllbXdkMGN5T19qQQ?oc=5
 - 김영희, '2026 KBS 연예대상' 수상에 오열 "지독하게 외로웠던 시간" (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE4tMXZacmM4OHNmU0UxREkyWDBsN0dLdVBFeW1YTnhPWDc3eUhkMGRONTB2LUJIY29DVnpsRm93U1dIVmRBeElQOWtaak5oQUMxZ0Vzd0h3Wndlc1NRUk5ISTRzcVgxZUUwaVlnUEVVLTc?oc=5
 - 김영희, 40주년 KBS 연예대상 눈물의 대상[종합] (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxT0ROX1lTWnI3WEplYkFFZ29BOF9HVjNXRjVRT18zY3cxUUQwa0ZNaHVJemwydUczaVM1aE9MdlVWNGg0Q0FjTlZQVUtCYXdHM3BkZ2hiajVMc3lQajBOLQ?oc=5
 - '말자 할매' 김영희, 'KBS 연예대상' 주인공 됐다⋯"지독하게 외롭고 힘들었다" (이투데이) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pSzhqLUs4Z3RwRy1TckNrWkpudUktS05YXzFyUzJNeklhMW9nTmFVT2FZNDY4NUFmc2laYTgxZllxU3dCZ3ZxbDNmMHdPazF3N0FXdg?oc=5
 - 김영희, 40주년 '2026 KBS 연예대상' 대상 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MRV9jdXA5eTM1U0g5cTQxT1k4VTJlSW5XWWV6dThIeExKYjIwMEVsSi1sNnhwOUxGVHdJbXl1aHN2QnNrZU9FRV8tbXE1ekllekpFSGJTQzFEMkZFQXdNdNIBeEFVX3lxTE8wNDlQalZfcFVibVI2cTBNZHhRWElVWFo2OWZLRTJ0bDM0VHdnUjN5MmYzbjlBbU94bndiYWptUi1YdDlMQjZUVUdGUEUxaDhwRFljckdWby1SOHJIQllPT1Bta0dXVllmeF9LeTlUT1RkVlZxdmd1Tg?oc=5
-- [영상] '해피투게더' 유재석-윤종신-장항준, '거장즈'가 눈여겨보는 신인 후배는?(KBS 연예대상) (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBhWjV1TW1rbmdWcnUtbDBpdnNBM2tFemsySkNDNHIyNXZfSVNxdlB0Q2wtWGFTblNSRU9zcVl1LXczdTc5U1AybGs2ck5WcW1taTVGS2cteGU3TXVNNVlDdVYxMVZDRlh5TGdkVHdNZDhldmpx?oc=5
 - [영상] 김재원-방지민, '언제봐도 아름다운 째빵즈 비주얼 합'(KBS 연예대상) (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE1sNnhDUUQ2NkZFTl9PMENLMC05T2d0UTJsbmhvREhVQ0RPWTdwZUh3UDdrbXE0aFVYdlB4RV9hZ3RxZlhWQmNqUl9vRGpMUXJEWHNMSkdiMExUTEVuUVlDMWVHbDZjQ0llaUlEUUY2T3hURzhk?oc=5
 - [영상] 손태진-신승태-성리, 트롯왕자 삼인방의 빛나는 수트핏(KBS 연예대상) (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE1JM192cXF1eTFEYkF0bmM3Yk0tVC1TNHFkSmo1cy10NFZXN3E4b3dTV0VNbjNublduUlJqMk1rbjZOMHpnTU5nVGRRaG9EZVIxb3NpdnFuQnEzZkV2UWZDTE9oT1lucmhpMy1MeE03aDdQMjQ4?oc=5
 - KBS 연예대상 대상 김영희 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE96SVBKMVRqRkVMeVg5U0c0X2U1ZFhNZGUwUi1OMHQ4RDMxYVFpajNGLXdvSXVYMzlES2U5NUFfY1BpSm1OdDJTZ09FU1p4bm9RWjEzVlRzbk5RSE15SklRODdyV20?oc=5
@@ -487,8 +492,3 @@
 - 김영희, '2026 KBS 연예대상' 대상 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrbk5mU2gyUTdXZWtGV0Q5ckptb3JyWmIyc1pJZk9nRHNsVU16aUZBNW1SV1BlWjRHbTMxNVVtU1hsVzc5cWcxZFRJQVpsVlpZdlFfTUpR?oc=5
 - 박서진 올해의 예능인상 수상 클립 공개…“야망 있는 남자” (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5id3ZfbFRWUjMwYkJ1bnBVNUFDeEh2SnA3N2d4RTZUT0ZWQTRsNHdWTVh0TGhPZlM5eVZxRUpsc09feTZQbk1fQTVoVQ?oc=5
 - [영상] '축하무대 섭외 1순위' 리센느가 출연하고픈 예능 프로그램은?(KBS 연예대상) (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5iWlhqSWxXaVlXNWNuSEFXWXJjVlFrWndpZGY1S01Hc2pGV01OSXpGSWd6UXNtRmtGcEZwdmVsSVlJeUtCaHZDdFRzN1R6bWlLUW9sc052TzF4NDEwbXFqNGF4UHQwMFhtMlFlS3pjOHBNd3Jq?oc=5
-- “장례식에도 안 오더라” 장나라, 김혜윤에게 담담히 털어놓은 아픈 가정사↘ (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMkN6dFlHNXZlOC03TTFwV1FrNGlWdkpkQ3ZfRjR5aWlIUi1Vd2hkMUViaElwbzhZck4xV2NVdjMtbFB1NEUwNllaVmlkeUQ1TjNzLUpsRVhOdm9NMF9qVEl2M2hjdWIwRkxndFVuM1lKVDVuOEVOaXBjX0RoTlR3a3hwU2ZXREFH?oc=5
-- '2026 KBS 연예대상' 살림남, 시청자가 선택했다⋯ 2년 연속 최고의 프로그램상 (이투데이) https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tUUloNktFTTUwWTREYlZRNEpHc3JBZUVaRnRZRXNGLU41SkxlbjJ1MHVzRHpaeUNvdjdkSmROS1dTMnREd1Exc21Ca09QbzJCSGpIYw?oc=5
-- [단독] '삐끼삐끼' 대만 국민치어리더 이주은 열애설 터졌다!' 대만농구스타와 크리스마스에 백화점 공개데이트 포착 (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fM2p1U1VuZDRmaElGT3lGYW9SVnNYM2NnT3pDMWs4TVlxSTFicGNMdmlkdldwa2o3aC1QRV9oQUVDcHF6ZGFtVXduZWhCNUh5OFRTWQ?oc=5
-- '살림남', 시청자가 뽑은 최고의 프로그램상…"사람 냄새 나는 예능" [KBS 연예대상] (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rZEExSXZVSDE0ZXlvbEpBc1phRFhjeEJsLThNQ0tkanRaSzE1LTJEUGVHZjZpNko4YkJOZnM3ZW5nUjRFWTNqeW9qaVNuV1hyTWFLTzdCRTFFZ21yM3BVdQ?oc=5
-- 하리 원의 삶은 극적으로 바뀌었고, 그녀는 트란 탄과 결혼한 후 만족스러운 삶을 살고 있다. (Vietnam.vn) https://news.google.com/rss/articles/CBMihgFBVV95cUxOTDl6bWhua01CUFZDdWlCcmV1aFlpYXFQT1R4SFc1ZXBHTXZIUW5MY0tzXzRTZmxrV2pFWXYzZnZZeTBEUnFFMTNJNjBOVjZGdW5ydVc1TW5Ua0FYLXhhSHk5eGdsSVp1SXZkUllyNVVkWnpRVGV1UVR4bHM0eThnVnBKeHpCZw?oc=5

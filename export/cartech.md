@@ -1,14 +1,14 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-27 02:08 (한국 시간)
+갱신: 2026-12-27 03:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **전기차** (언론사 34곳)
+   - 日 전기차 보조금 40% 삭감…현대차 인스터 28만2000엔 https://www.g-enews.com/view.php?ud=2026122618261448479a1f309431_1
    - 유럽 전기차 판매 첫 300만 대 돌파…내연기관차 시장 위축 https://www.g-enews.com/view.php?ud=202612261038326782112616b072_1
    - 혼다, 닛산 지분 인수 검토… 전기차 배터리 협력 조건 https://www.sentv.co.kr/article/view/sentv202612260011
-   - 주인 자는 사이 몰래 충전하고 돌아온다…BMW의 기발한 전기차 특허 https://www.thedrive.co.kr/news/newsview.php?ncode=1065621161646165
 2. **현대차** (언론사 23곳)
+   - 日 전기차 보조금 40% 삭감…현대차 인스터 28만2000엔 https://www.g-enews.com/view.php?ud=2026122618261448479a1f309431_1
+   - [단독] 현대차 , 美 판매 4위지만 신용등급은 이미 2위…GM·포드 제쳐 https://sateconomy.co.kr/news/view/1065547712315100
    - 현대차·기아, 美 로비 영역 확대… 관세 넘어 제조업·노동정책까지 https://sateconomy.co.kr/news/view/1065624343141177
-   - 현대차·쏘카 등 5개 기업과 자율주행 상용화 추진 https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026122620253033091?feed=na
-   - 제주 자율주행 상용화 박차.. 道, 현대차·쏘카 등 5개 기업과 MOU https://www.jibs.co.kr/news/articles/articlesDetail/69171?feed=na
 3. **화재** (언론사 22곳)
    - 엔진 화재 위험 결함 부품…르노, 알핀 A390 1,100대 이상 운행 중단 권... https://www.gukjenews.com/news/articleView.html?idxno=3793508
    - 성탄절 화재 로 삼남매 잃은 부모에…장흥군, 최대 1천만원 지원금 지급... https://biz.heraldcorp.com/article/10980640?ref=naver
@@ -76,6 +76,9 @@
    - AI 활용 해킹 에 여행자 세관신고 웹 뚫렸다…"약 86만명 정보 노출 추정... http://www.newsroad.co.kr/news/articleView.html?idxno=70279
 
 ## 최근 자동차·오토바이 소식
+- [한국차 유럽 경쟁력의 이면①] 기아 , 유럽 판매 늘었지만 비야디와 격... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122618340988119a1f309431_1
+- 日 전기차 보조금 40% 삭감…현대차 인스터 28만2000엔 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122618261448479a1f309431_1
+- [단독] 현대차 , 美 판매 4위지만 신용등급은 이미 2위…GM·포드 제쳐 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065547712315100
 - [기자수첩] 구글 지도 가공 맡은 티맵모빌리티, 골드만삭스의 속내 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3088565
 - 엔진 화재 위험 결함 부품…르노, 알핀 A390 1,100대 이상 운행 중단 권... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3793508
 - [우리 집 패밀리카 안전성은?③] 중국차는 위험하다?…BYD, 어린이 보호... (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111550
@@ -93,9 +96,6 @@
 - 제주 자율주행 상용화 박차.. 道, 현대차·쏘카 등 5개 기업과 MOU (jibs.co.kr) https://www.jibs.co.kr/news/articles/articlesDetail/69171?feed=na
 - 제주도, 내년 민간 우주산업·도심항공교통 기반 확충 (jibs.co.kr) https://www.jibs.co.kr/news/articles/articlesDetail/69169?feed=na
 - [글로벌 리스크 예측] 카니 ‘해 넘길 수도’…알루미늄 관세 20~40% 확률... (coinreaders.com) http://coinreaders.com/281348
-- 성탄절 화재 로 삼남매 잃은 부모에…장흥군, 최대 1천만원 지원금 지급... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10980640?ref=naver
-- 한국 지원으로 뚫린 캄보디아 48번 국도 개통… "내년 한-캄 우호의 다리... (dongponews.net) https://www.dongponews.net/news/articleView.html?idxno=62547
-- ‘사이버 캡’ 운전대도 페달도 없이…스스로 차주 집으로 (ichannela.com) https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000566296
 
 ## 최근 IT 소식
 - 애플 터치 맥북 프로 반응은 미지근한데…2027년 14인치 보급형이 터치... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186627

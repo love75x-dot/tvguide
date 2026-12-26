@@ -1,11 +1,11 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-27 02:08 (한국 시간)
+갱신: 2026-12-27 03:10 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 30곳)
    - 충북 청주서 열린 도시공감 설명회… 강호축 철도 · 광역 생활권 논의 https://www.newscj.com/news/articleView.html?idxno=3460873
    - 부산 산단 청년, 교통·생활 여건 5점 만점에 2점대 https://www.newsis.com/view/NISX20261224_0003922916
    - 강진영화관, 고속도로 개통 기념 관람객 반값 행사 https://www.jnilbo.com/news/articleView.html?idxno=90000097552
-2. **부동산 호재** (언론사 15곳)
+2. **부동산 호재** (언론사 14곳)
    - 화성특례시, 동탄2 신도시 고속도로 신규 나들목 설치 타당성 검토 https://siminilbo.co.kr/news/newsview.php?ncode=1160255980397789
    - 용산 원효로1가, 최고 40층·2743가구 재개발 추진…정비계획 재공람 마... https://www.betanews.net/article/view/beta202612260003
    - 홍성군, 군민공감 정책토론회 개최…혁 신도시 도약 해법 모색 https://www.gukjenews.com/news/articleView.html?idxno=3793403
@@ -49,6 +49,10 @@
 - 부산 기장군, 전 군민에 30만원 지급... 내년 2월 1일부터 신청 (마감 2027-04-02) http://www.newskr.kr/news/articleView.html?idxno=109272
 
 ## 최근 24시간 소식
+- 주식·코인 “잘 안 한다”던 김영철, 6억1000만원이 24억8000만원 된 셈... (segye.com) https://www.segye.com/newsView/20261218509655?OutUrl=naver
+- 日 전기차 보조금 40% 삭감…현대차 인스터 28만2000엔 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122618261448479a1f309431_1
+- [단독] 현대차, 美 판매 4위지만 신용등급은 이미 2위…GM·포드 제쳐 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065547712315100
+- 워싱턴 메트로, 노선 색 달라도 선로·승강장 공유 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431085
 - 日, 피지컬 AI에 7조원 편성…AI·반도체 예산의 43% (g-enews.com) https://www.g-enews.com/view.php?ud=2026122618302173239a1f309431_1
 - 보성군 민생경제 평가 3관왕, 특별교부세 3억원 확보 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000097542
 - 비트코인 6665만원 고점 대비 43.35% 하락…업비트는 콜드월렛 주소 교체 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3088569
@@ -75,7 +79,3 @@
 - 원전주 종목별 온도차…오르비텍 6%대 하락, 한국전력·우리기술은 상승 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=639387
 - 방탄소년단, 12월 가수 브랜드평판 1위…임영웅·에이티즈 뒤이어 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=331408
 - 증시 순환매 속 빚투 다시 증가…26조원 돌파 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1798298301696370276
-- 코스피 외국인 보유 비중 8개월 만에 최저 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1798298198696368276
-- FOMC 회의록, 고금리 우려 키울까 [주간 증시 전망] (dailian.co.kr) https://www.dailian.co.kr/news/view/1731982/?sc=Naver
-- “여기서 애 키울까” 첫째 6380만원·셋째 7280만원…내년부터 파격 지... (sedaily.com) https://www.sedaily.com/article/20131206?ref=naver
-- 이정후도 원인 제공했는데…SF 중견수 고민 내년엔 끝? “베이더 계약,... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122623554690996

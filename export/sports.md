@@ -1,12 +1,12 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-27 02:08 (한국 시간)
+갱신: 2026-12-27 03:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 71건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **손흥민** (축구, 기사 75건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **이강인** (축구, 기사 64건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **김민재** (축구, 기사 52건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상, 이적·계약
 - **K리그** (축구, 기사 33건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상
-- **오현규** (축구, 기사 31건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **김연경** (배구, 기사 24건) · 많이 다룬 방향: 대표팀
+- **오현규** (축구, 기사 32건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **김연경** (배구, 기사 25건) · 많이 다룬 방향: 대표팀
 - **안세영** (기타 종목, 기사 15건) · 많이 다룬 방향: 대표팀
 - **KBL** (농구, 기사 14건) · 많이 다룬 방향: 경기 결과, 부상
 - **KBO** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
@@ -44,6 +44,12 @@
    - '우스만+쇼' 쌍포 폭발…한국전력 선두 탈환 https://news.sbs.co.kr/news/endPage.do?news_id=N1008910591&plink=ORI&cooper=NAVER
 
 ## 최근 24시간 스포츠 소식
+- ‘신인감독 김연경2’ 시즌2 대장정의 끝! ‘필승 원더독스’의 마지막... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612270307003?pt=nv
+- ‘메시·호날두보다 부자?’…현역 때 몰래 화학회사 차린 플라미니의 ... (segye.com) https://www.segye.com/newsView/20261222517017?OutUrl=naver
+- [오피셜] 손흥민 월드컵 이후 첫 득점, 엘 트라피코서 완승…LAFC 2026 시... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122620320996991
+- ' 손흥민 이 데뷔골까지 선물했는데' 결별 오피셜 후 또 한 명 떠난다…우... (sportschosun.com) https://www.sportschosun.com/football/2026-12-26/202612260100150180011302
+- " 손흥민 이 추천" 오현규 날벼락, 韓 역대 16호 프리미어리거 '적신호'..... (sportschosun.com) https://www.sportschosun.com/football/2026-12-27/202612270100152560011483
+- 대한민국 역사상 이런 선수 있었나…"토트넘 그 누구도 손흥민 이 보여줬... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701524
 - '엄지성 시즌 5호 도움' 스완지시티, 울버햄프턴 원정 2-2 무승부…오포... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855368
 - 대한민국 진짜 미친 선수 등장! 엄지성, 손흥민 후계자 자격 또또또 증... (sportschosun.com) https://www.sportschosun.com/football/2026-12-27/202612270100152680011487
 - "말도 안 될 정도로 귀엽다!" 안세영 뒤쫓는 '日 배드민턴 요정', 산타로... (osen.co.kr) http://www.osen.co.kr/article/G1112928222
@@ -68,9 +74,3 @@
 - 미모도 실력도 '퍼펙트'…日배구스타 伊리그 영상에 팬심 출렁→코트 안... (sportschosun.com) https://www.sportschosun.com/volleyball/2026-12-27/202612270100152200011462
 - KT 로렌젠과 정반대네!…'日 2년간 33홈런' 외인 거포, 시즌 중 일본 복... (xportsnews.com) https://www.xportsnews.com/article/2232529
 - [오피셜] 박찬호한테 '한만두' 친 그 선수, 1년에 경질 2번 '한경두' 굴... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553815611
-- [오피셜] 이재영·이다영 쌍둥이 자매, 연일 승승장구! 나란히 MVP 선정... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553816057
-- 이정후 도 원인 제공했는데…SF 중견수 고민 내년엔 끝? “베이더 계약,... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122623554690996
-- SOOP, 2년 만에 접은 방송 보조 로봇 되살려…휴머노이드 ‘슈퍼스’ 첫... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186616
-- "유흥주점 알바로 월 800만원 벌었다" 충격 고백, 수중 발레 천재→아이... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/27/2026122615510658095
-- '복싱계 이강인 ' 탄생 조짐! 영재발굴단의 복싱 천재, 크리스마스 한일... (sportschosun.com) https://www.sportschosun.com/sports-news/2026-12-27/202612270100152140011459
-- 4423명 꽉 들어찬 김천, V - 리그 남녀부 최다 관중…한국도로공사, 셧아웃... (osen.co.kr) http://www.osen.co.kr/article/G1112928466

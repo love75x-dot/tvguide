@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-27 02:08 (한국 시간)
+갱신: 2026-12-27 03:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 23건)
 - **혈당** (질환·증상, 기사 21건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
@@ -20,6 +20,7 @@
 ## 최근 24시간 건강 소식
 - 나이 들수록 흔해지는 골반장기탈출증…증상과 치료법은? (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513876
 - '아침 최저 영하 16도'·전국 곳곳 눈 또는 비…추위에 알레르기 증상, ... (dailian.co.kr) https://www.dailian.co.kr/news/view/1732243/?sc=Naver
+- '아침 최저 -16도'·전국 곳곳 눈 또는 비…맹추위에 알레르기 증상, 원... (dailian.co.kr) https://www.dailian.co.kr/news/view/1732243/?sc=Naver
 - 30대 남성 ‘신장’ 망가진 결정적 이유… “혈압약 안 먹었다” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302659.html
 - “서툴러도 괜찮아”…주 1회 요리하면, 치매 위험 67% 낮아진다 (kormedi.com) https://kormedi.com/?p=2931057
 - 이정복 서부발전 사장, 서인천 7호기 정비현장 점검…"위험 발견 시 즉... (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733411
@@ -47,4 +48,3 @@
 - 겨울 간식 3총사 ‘호떡·붕어빵·호빵’의 유혹…뱃살·혈당 관리 어떻... (kormedi.com) https://kormedi.com/?p=2930909
 - 1238억 투입해 K-푸드 미래산업 육성…전북, AI 식품 산업 거점 도약 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898495
 - 경남교육청 학교급식연구소 맛봄, 가족 참여형 식생활 교육… 학생 식습... (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=773811
-- 평택시민 10명 중 7명 "운동 부족"…걷기·운동 지원 확대 (newsis.com) https://www.newsis.com/view/NISX20261226_0003924367

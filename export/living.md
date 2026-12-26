@@ -1,21 +1,21 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-26 15:10 (한국 시간)
+갱신: 2026-12-26 16:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 92건)
-- **난방** (계절 살림, 기사 38건) · 많이 다룬 방향: 주의, 절약, 방법
-- **전기요금** (생활비·절약, 기사 36건) · 많이 다룬 방향: 절약, 주의
-- **동파** (계절 살림, 기사 13건) · 많이 다룬 방향: 주의, 방법, 추천
-- **관리비** (생활비·절약, 기사 7건)
+- **김장** (계절 살림, 기사 90건)
+- **난방** (계절 살림, 기사 37건) · 많이 다룬 방향: 주의, 절약, 방법
+- **전기요금** (생활비·절약, 기사 34건) · 많이 다룬 방향: 절약, 주의
+- **동파** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의, 방법, 추천
+- **관리비** (생활비·절약, 기사 6건)
 - **트리** (인테리어·가구, 기사 5건)
 - **먼지** (청소·세탁, 기사 4건) · 많이 다룬 방향: 방법
 - **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 추천
 - **보일러** (계절 살림, 기사 3건) · 많이 다룬 방향: 방법, 절약
 - **생활용품** (주방·생활용품, 기사 3건) · 많이 다룬 방향: 절약
 - **섬유유연제** (청소·세탁, 기사 3건)
-- **세제** (청소·세탁, 기사 3건)
 - **정리** (정리·수납, 기사 3건) · 많이 다룬 방향: 방법
-- **곰팡이** (청소·세탁, 기사 2건)
 - **단열** (계절 살림, 기사 2건)
+- **락스** (청소·세탁, 기사 2건) · 많이 다룬 방향: 방법, 주의
+- **베이킹소다** (청소·세탁, 기사 2건) · 많이 다룬 방향: 방법, 주의
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **목도리** (패션잡화) 클릭 ▲65% · 블로그 후기 456859
@@ -34,9 +34,15 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- 뉴욕 데이터센터 규제법, 20MW 넘으면 재생에너지 70%·세제혜택 박탈 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855324
+- "엄마아빠 다시 합칠거지?"...딸 본다고 집 들락날락하는 전처, 새 여친... (fnnews.com) https://www.fnnews.com/news/202612250858192229
+- 핫팩보다 든든하다…2개나 주는데 다이소서 1000원에 파는 '겨울 용품' ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186556
+- 포스코 포항제철소 한파 대비 근로자 지키기 총력… 난방 쉼터 설치 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261224010008648
+- 인천시 영종구 무의도, '분산에너지 특화지역' 최종 지정 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261224010008741
 - [단독] 정부 협의 끝난 반도체 공장, 에너지 사용량 다시 계산하니 원유... (segye.com) https://www.segye.com/newsView/20261226503304?OutUrl=naver
 - [위클리 생활금융] 연말정산 막바지 준비… "카드 사용액부터 확인하세... (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=734079
 - 섬유 유연제 당장 멈추세요… 살림꾼들 무조건 봐야 하는 올바른 사용법... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185423
+- 똑같이 아파트 팔아도 세금 1.7억 차이…집주인들 '비상' [고인선의 택스... (hankyung.com) https://www.hankyung.com/article/202612188211i
 - 과일 플라스틱 용기 '싹뚝' 잘라보세요…살림의 질이 확 올라갑니다 [위... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185771
 - [위키꿀팁] 딸기 씻는 법과 냉장 보관, '소금물'·식초물 비율 정리 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186535
 - 과천시 "강추위에 외출 자제· 동파 주의" (newsis.com) https://www.newsis.com/view/NISX20261226_0003924309
@@ -48,9 +54,3 @@
 - 캐리어에 오븐까지…‘31개국 중 1위’ 차지한 한국인 이색 수납법 (sedaily.com) https://www.sedaily.com/article/20130998?ref=naver
 - 주방 가전 소비자 10명중 9명 "내부 소재 따진다" (newsis.com) https://www.newsis.com/view/NISX20261224_0003922861
 - 체감 영하 20도에 보일러 풀가동?… 난방 비 줄이는 '꿀팁' (hankyung.com) https://www.hankyung.com/article/2026122629377
-- 새해 맞이 대청소 준비한다면...집 정리법과 유용한 생활용품 제안 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792700
-- 강원 1호 분산에너지 특구 ‘고성’ 최종 지정…110억 투입 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261226500012
-- 독감 대유행... 겨울철 건강한 아침 생활 습관 제안 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792685
-- 피죤, '해봄경제'로 시작하는 새해 살림법 제안 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792665
-- 겨울 빨래 건조대, 창가 벽에 바짝 붙이지 말아야 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=430550
-- “더워요” “추워요”…지하철 냉 난방 민원, 한여름·한겨울보다 5월에... (munhwa.com) https://www.munhwa.com/article/11641317?ref=naver

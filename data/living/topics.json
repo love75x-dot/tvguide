@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T15:10:52.840854+09:00",
+ "updated": "2026-12-26T16:08:50.298069+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 92,
+   "count": 90,
    "angles": [],
    "items": [
     {
@@ -42,13 +42,19 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 38,
+   "count": 37,
    "angles": [
     "주의",
     "절약",
     "방법"
    ],
    "items": [
+    {
+     "title": "포스코 포항제철소 한파 대비 근로자 지키기 총력… 난방 쉼터 설치",
+     "link": "https://www.joongdo.co.kr/web/view.php?key=20261224010008648",
+     "t": "2026-12-26T15:38:00+09:00",
+     "by": "joongdo.co.kr"
+    },
     {
      "title": "체감 영하 20도에 보일러 풀가동?… 난방 비 줄이는 '꿀팁'",
      "link": "https://www.hankyung.com/article/2026122629377",
@@ -72,19 +78,13 @@
      "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=73093",
      "t": "2026-12-25T23:18:00+09:00",
      "by": "youngnong.co.kr"
-    },
-    {
-     "title": "“보온커튼 언제 걷을까”…온실은 해 뜨면 열고 눈 쌓이면 난방",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=429969",
-     "t": "2026-12-25T13:30:00+09:00",
-     "by": "vegannews.co.kr"
     }
    ]
   },
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 36,
+   "count": 34,
    "angles": [
     "절약",
     "주의"
@@ -125,7 +125,7 @@
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 13,
+   "count": 12,
    "angles": [
     "주의",
     "방법",
@@ -167,7 +167,7 @@
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 7,
+   "count": 6,
    "angles": [],
    "items": [
     {
@@ -393,32 +393,6 @@
    ]
   },
   {
-   "name": "세제",
-   "kind": "청소·세탁",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "세스코, '마이랩 섬유유연제 프리미엄' 출시...세제 잔여물 제거·탈취 ...",
-     "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92481",
-     "t": "2026-12-24T15:10:00+09:00",
-     "by": "niceeconomy.co.kr"
-    },
-    {
-     "title": "푸드뱅크, 세탁 ·주방 세제도 받는다…비누는 문의",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=428574",
-     "t": "2026-12-23T16:12:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "구글, 8000만달러 세제 혜택 포기…美 데이터센터 주민 반발에 빅테크 ...",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=521525",
-     "t": "2026-12-23T16:04:00+09:00",
-     "by": "newsworker.co.kr"
-    }
-   ]
-  },
-  {
    "name": "정리",
    "kind": "정리·수납",
    "count": 3,
@@ -443,26 +417,6 @@
      "link": "https://www.segye.com/newsView/20261223510808?OutUrl=naver",
      "t": "2026-12-23T21:02:00+09:00",
      "by": "segye.com"
-    }
-   ]
-  },
-  {
-   "name": "곰팡이",
-   "kind": "청소·세탁",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "크리스마스 트리 켜자마자 재채기 폭발…14일 만에 곰팡이 포자 6배 뛰었...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854765",
-     "t": "2026-12-24T08:10:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "블루베리 하얀 가루 정체… 농약도 곰팡이 도 아닌 ‘이것’이었습니다...",
-     "link": "https://www.wikitree.co.kr/articles/1185461",
-     "t": "2026-12-23T15:18:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -529,6 +483,26 @@
      "link": "https://www.wikitree.co.kr/articles/1185883",
      "t": "2026-12-23T20:38:00+09:00",
      "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "세제",
+   "kind": "청소·세탁",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "세스코, '마이랩 섬유유연제 프리미엄' 출시...세제 잔여물 제거·탈취 ...",
+     "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92481",
+     "t": "2026-12-24T15:10:00+09:00",
+     "by": "niceeconomy.co.kr"
+    },
+    {
+     "title": "푸드뱅크, 세탁 ·주방 세제도 받는다…비누는 문의",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=428574",
+     "t": "2026-12-23T16:12:00+09:00",
+     "by": "vegannews.co.kr"
     }
    ]
   },
@@ -645,6 +619,20 @@
    ]
   },
   {
+   "name": "곰팡이",
+   "kind": "청소·세탁",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "크리스마스 트리 켜자마자 재채기 폭발…14일 만에 곰팡이 포자 6배 뛰었...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854765",
+     "t": "2026-12-24T08:10:00+09:00",
+     "by": "jemin.com"
+    }
+   ]
+  },
+  {
    "name": "대청소",
    "kind": "청소·세탁",
    "count": 1,
@@ -731,16 +719,18 @@
    ]
   },
   {
-   "name": "전기밥솥",
-   "kind": "주방·생활용품",
+   "name": "절약",
+   "kind": "생활비·절약",
    "count": 1,
-   "angles": [],
+   "angles": [
+    "절약"
+   ],
    "items": [
     {
-     "title": "[노장금의 자투리 집밥] (13) 전기밥솥 약밥",
-     "link": "https://cooknchefnews.com/news/view/1065595810505103",
-     "t": "2026-12-23T15:56:00+09:00",
-     "by": "cooknchefnews.com"
+     "title": "뉴질랜드 와이헤모, 엘니뇨 대비 물 절약 요청",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=430345",
+     "t": "2026-12-26T02:04:00+09:00",
+     "by": "vegannews.co.kr"
     }
    ]
   }

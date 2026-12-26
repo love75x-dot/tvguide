@@ -1,27 +1,36 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-26 15:10 (한국 시간)
+갱신: 2026-12-26 16:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 49건) · 많이 다룬 방향: 부작용
-- **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
-- **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법
-- **염증** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 효능
+- **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
+- **혈압** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 먹는 법
+- **염증** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용, 효능
 - **감기** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은
 - **다이어트** (운동·생활, 기사 9건)
 - **단백질** (영양제, 기사 9건) · 많이 다룬 방향: 먹는 법
-- **골다공증** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 에 좋은
 - **대장암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **우울증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법
 - **면역력** (질환·증상, 기사 6건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **유산균** (영양제, 기사 6건)
+- **골다공증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 에 좋은
+- **걷기** (운동·생활, 기사 4건) · 많이 다룬 방향: 효능
 - **우유** (식품·제철, 기사 4건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
 - **치매** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
-- **콜레스테롤** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 
 ## 최근 24시간 건강 소식
+- 겨울 간식 3총사 ‘호떡·붕어빵·호빵’의 유혹…뱃살·혈당 관리 어떻... (kormedi.com) https://kormedi.com/?p=2930909
+- 1238억 투입해 K-푸드 미래산업 육성…전북, AI 식품 산업 거점 도약 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898495
+- 경남교육청 학교급식연구소 맛봄, 가족 참여형 식생활 교육… 학생 식습... (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=773811
+- 평택시민 10명 중 7명 "운동 부족"…걷기·운동 지원 확대 (newsis.com) https://www.newsis.com/view/NISX20261226_0003924367
+- 기안84 "상한 거 먹으면 백신 효과 "…'건강 걱정' 던에 충격 조언 (mt.co.kr) https://www.mt.co.kr/entertainment/2026/12/26/2026122615025298554
+- 노로바이러스 환자 7주 새 3.5배↑…인플루엔자( 독감 )는 2주 연속 감소 (segyebiz.com) http://www.segyebiz.com/newsView/20261226503341?OutUrl=naver
+- 세계 출혈 질환 식별 환자 51만 명 넘어… WFH 글로벌 서베이가 보여주는... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46512
+- 나를 지탱하는 관계…'연결된 삶'이 건강 한 이유[프레시안 books] (pressian.com) https://www.pressian.com/pages/articles/2026122522163185024?utm_source=naver&utm_medium=search
 - 자율수술 로봇부터 암 조기진단까지…보건의료 유망기술 30개 선정 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979185
 - 설현, 짜장라면에 달걀프라이까지⋯ 혈당 걱정된다면 면보다 ‘이것’ 먼... (kormedi.com) https://kormedi.com/?p=2931725
 - "과잉 면역 잡아라"…K바이오, 자가면역질환 신약 개발 속도 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1438067
 - 한파에 '어질어질'…"체위 바꿀 때 조심해야"[한 장으로 보는 건강 ] (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/26/2026122614275261146
+- 일어나다 '핑', 방치했다간 실신·골절…한파 속 혈압 관리법[한 장으로... (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/26/2026122614275261146
 - 독감 만 조심할 때가 아니다… 7주 연속 환자 늘어난 '이 감염병', 뜻밖의... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186543
 - 휴온스엔, "김치 유래 유산균 담은 'K-면역 유산균' 선봬" (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156104
 - 겨울철 즐겨 먹는데…100g당 850원 육박, 작년보다 6.1% 가격 뛴 '겨울 간... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186544
@@ -39,12 +48,3 @@
 - “생리는 하는데 갱년기 증상이?”… 중년 여성에 나타난 변화, 알고 보... (kormedi.com) https://kormedi.com/?p=2924245
 - 신장암, 이제 ‘부분절제’로…신장 기능은 지킨다 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612261158013?pt=nv
 - "커피 하루 몇 잔이 적당할까?"… 뇌졸중 위험 가장 낮은 섭취량은 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71888
-- [건강 100세를 위하여] 당뇨발의 시작, 작은 상처일 수도 (ggmedinews.com) http://www.ggmedinews.com/news/articleView.html?idxno=7168
-- 항암치료 중 연말 모임, 어디까지 괜찮을까 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612261126003?pt=nv
-- 노로바이러스 환자 7주 연속 증가…굴 안 먹어도 감염, 증상·잠복기·예... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16309740
-- 80세 이상 고관절 인공관절 수술 10명 중 4명…초고령사회 ‘골반 건강... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612261110003?pt=nv
-- 전조증상 있는 편두통…피임약 선택도 신중해야 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103138
-- 밖은 춥고 운동은 해야 한다면…실내 자전거가 건강에 좋은 5가지 이유 (kormedi.com) https://kormedi.com/?p=2931823
-- [고도일 쌤의 건강 노트] 허리디스크 치료 병원 선택 꿀팁 (kado.net) https://www.kado.net/news/articleView.html?idxno=2093761
-- 나이 들수록 살보다 '이것' 빠지는 게 더 무섭다…치매 위험 42%↑ (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61078
-- [더 건강한 나] 국내 암 사망 1위 폐암…누가, 언제 검진받나 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261226104647M0c

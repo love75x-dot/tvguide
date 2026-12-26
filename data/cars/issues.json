@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:10:52.840854+09:00",
+ "updated": "2026-12-26T16:08:50.298069+09:00",
  "car": [
   {
    "name": "전기차",
@@ -39,7 +39,7 @@
   },
   {
    "name": "현대차",
-   "count": 35,
+   "count": 34,
    "items": [
     {
      "title": "자율주행 시범지구 지정권 얻은 제주… 현대차·쏘카와 운행 확대 추진",
@@ -75,7 +75,7 @@
   },
   {
    "name": "자율주행",
-   "count": 25,
+   "count": 24,
    "items": [
     {
      "title": "[르포] 안전제일주의의 '초보 기사'···레벨4 자율주행 택시 타보니",
@@ -106,42 +106,6 @@
      "link": "https://www.g-enews.com/view.php?ud=202612260944436037112616b072_1",
      "t": "2026-12-26T09:48:00+09:00",
      "by": "g-enews.com"
-    }
-   ]
-  },
-  {
-   "name": "반도체",
-   "count": 24,
-   "items": [
-    {
-     "title": "\"반도체 호황 언제 끝날지 몰라\"…재경부, 15년 묵은 서발법에 사활",
-     "link": "https://www.news1.kr/economy/trend/6398576",
-     "t": "2026-12-26T07:05:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "\"반도체 호황인 지금, 그 이후 준비해야\"…15년 묵은 서발법에 사활",
-     "link": "https://www.news1.kr/economy/trend/6398576",
-     "t": "2026-12-26T07:05:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조 현금 출자",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098244",
-     "t": "2026-12-25T18:55:00+09:00",
-     "by": "jnilbo.com"
-    },
-    {
-     "title": "미국의 대중국 반도체 수출 통제, 한국경제의 운명은?",
-     "link": "http://www.tongilnews.com/news/articleView.html?idxno=218691",
-     "t": "2026-12-25T17:36:00+09:00",
-     "by": "tongilnews.com"
-    },
-    {
-     "title": "\"韓반도체, 중국이 쉽게 추격할 수 없어…기술선점 효과 강력\"",
-     "link": "https://www.mk.co.kr/article/12243017",
-     "t": "2026-12-25T17:32:00+09:00",
-     "by": "mk.co.kr"
     }
    ]
   },
@@ -182,9 +146,57 @@
    ]
   },
   {
+   "name": "반도체",
+   "count": 23,
+   "items": [
+    {
+     "title": "\"반도체 호황 언제 끝날지 몰라\"…재경부, 15년 묵은 서발법에 사활",
+     "link": "https://www.news1.kr/economy/trend/6398576",
+     "t": "2026-12-26T07:05:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "\"반도체 호황인 지금, 그 이후 준비해야\"…15년 묵은 서발법에 사활",
+     "link": "https://www.news1.kr/economy/trend/6398576",
+     "t": "2026-12-26T07:05:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조 현금 출자",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098244",
+     "t": "2026-12-25T18:55:00+09:00",
+     "by": "jnilbo.com"
+    },
+    {
+     "title": "미국의 대중국 반도체 수출 통제, 한국경제의 운명은?",
+     "link": "http://www.tongilnews.com/news/articleView.html?idxno=218691",
+     "t": "2026-12-25T17:36:00+09:00",
+     "by": "tongilnews.com"
+    },
+    {
+     "title": "\"韓반도체, 중국이 쉽게 추격할 수 없어…기술선점 효과 강력\"",
+     "link": "https://www.mk.co.kr/article/12243017",
+     "t": "2026-12-25T17:32:00+09:00",
+     "by": "mk.co.kr"
+    }
+   ]
+  },
+  {
    "name": "화재",
    "count": 22,
    "items": [
+    {
+     "title": "장흥서 주택 화재 로 삼남매 숨져… 부모 외출 중 참변",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793374",
+     "t": "2026-12-26T16:12:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "장흥 삼남매 화재 로 참변 '돌봄·안전 사각지대' 조명…1930년 목조가옥...",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=100535",
+     "t": "2026-12-26T15:54:00+09:00",
+     "by": "eroun.net"
+    },
     {
      "title": "크리스마스 선물 사러 간 사이…장흥 세 남매 화재 비극",
      "link": "https://www.chosun.com/national/national_general/2026/12/26/44I6UCCQSNBUJG34PQ6SHODCSA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
@@ -202,18 +214,6 @@
      "link": "https://www.kmib.co.kr/article/20261226500047",
      "t": "2026-12-26T14:29:00+09:00",
      "by": "kmib.co.kr"
-    },
-    {
-     "title": "안타까운 장흥 삼남매 참변…선물 사러 부모 외출한 사이 화재",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467980",
-     "t": "2026-12-26T13:48:00+09:00",
-     "by": "goodnews1.com"
-    },
-    {
-     "title": "크리스마스 선물 사러 간 사이에… ‘장흥 3남매 화재 참사’ 안타까운...",
-     "link": "https://www.munhwa.com/article/11641344?ref=naver",
-     "t": "2026-12-26T13:36:00+09:00",
-     "by": "munhwa.com"
     }
    ]
   }

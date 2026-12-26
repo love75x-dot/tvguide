@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-27T05:46:16.192864+09:00",
+ "updated": "2026-12-27T06:11:24.908743+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 65,
+   "count": 62,
    "items": [
+    {
+     "title": "[AI 대격변 2026] AI 해킹 기승에 보안 AI 맞불…정책은 '징벌' 치우쳐",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003769",
+     "t": "2026-12-27T06:00:00+09:00",
+     "by": "it.chosun.com"
+    },
     {
      "title": "SANS 전문가가 전망한 2027년 사이버 보안 7대 변화…\"AI 해킹 속도에 맞...",
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210511",
@@ -28,12 +34,6 @@
      "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690132.html",
      "t": "2026-12-26T18:36:00+09:00",
      "by": "tvchosun.com"
-    },
-    {
-     "title": "주식교육 플랫폼 '나주다 스쿨' 해킹 …회원 7,017명 개인정보 유출",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210503",
-     "t": "2026-12-26T18:08:00+09:00",
-     "by": "dailysecu.com"
     }
    ]
   },
@@ -75,8 +75,14 @@
   },
   {
    "name": "반도체",
-   "count": 18,
+   "count": 19,
    "items": [
+    {
+     "title": "[김지영의 칩이슈] 9년 뒤 물량까지 예약…AI 반도체 ‘공장 쟁탈전’",
+     "link": "https://www.dt.co.kr/article/12102458?ref=naver",
+     "t": "2026-12-27T06:00:00+09:00",
+     "by": "dt.co.kr"
+    },
     {
      "title": "반도체 넘어 ‘학습 데이터’로 번진 美·中 AI 전쟁… 美 데이터업체 ...",
      "link": "https://www.g-enews.com/view.php?ud=202612261704335680c8c1c064d_1",
@@ -100,12 +106,42 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=855334",
      "t": "2026-12-26T17:30:00+09:00",
      "by": "jemin.com"
+    }
+   ]
+  },
+  {
+   "name": "게임",
+   "count": 14,
+   "items": [
+    {
+     "title": "[KISTI의 과학향기] 게임 , 과학자의 또다른 실험공간 되다",
+     "link": "https://www.dt.co.kr/article/12102449?ref=naver",
+     "t": "2026-12-27T06:00:00+09:00",
+     "by": "dt.co.kr"
     },
     {
-     "title": "“美 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대”",
-     "link": "https://www.etnews.com/20261226000046",
-     "t": "2026-12-26T16:44:00+09:00",
-     "by": "etnews.com"
+     "title": "그래픽으로 겨루던 에픽·유니티, 이젠 AI 로 게임 개발 속도전",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004120",
+     "t": "2026-12-27T05:00:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
+     "title": "콘진원, AI 활용 게임 개발 인재 양성…게임인재원 신입 교육생 100명 모...",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=761527",
+     "t": "2026-12-27T01:24:00+09:00",
+     "by": "econovill.com"
+    },
+    {
+     "title": "사이 게임 즈, 개발팀이 전하는 '로스트오더' 개발 과정의 이야기",
+     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63529",
+     "t": "2026-12-26T15:02:00+09:00",
+     "by": "gamevu.co.kr"
+    },
+    {
+     "title": "[구기향의 문화이야기] 게임 기업은 지금 어떤 수장을 필요로 하는가",
+     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63527",
+     "t": "2026-12-26T13:22:00+09:00",
+     "by": "gamevu.co.kr"
     }
    ]
   },
@@ -146,74 +182,38 @@
    ]
   },
   {
-   "name": "게임",
-   "count": 13,
-   "items": [
-    {
-     "title": "그래픽으로 겨루던 에픽·유니티, 이젠 AI 로 게임 개발 속도전",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004120",
-     "t": "2026-12-27T05:00:00+09:00",
-     "by": "it.chosun.com"
-    },
-    {
-     "title": "콘진원, AI 활용 게임 개발 인재 양성…게임인재원 신입 교육생 100명 모...",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=761527",
-     "t": "2026-12-27T01:24:00+09:00",
-     "by": "econovill.com"
-    },
-    {
-     "title": "사이 게임 즈, 개발팀이 전하는 '로스트오더' 개발 과정의 이야기",
-     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63529",
-     "t": "2026-12-26T15:02:00+09:00",
-     "by": "gamevu.co.kr"
-    },
-    {
-     "title": "[구기향의 문화이야기] 게임 기업은 지금 어떤 수장을 필요로 하는가",
-     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63527",
-     "t": "2026-12-26T13:22:00+09:00",
-     "by": "gamevu.co.kr"
-    },
-    {
-     "title": "'제우스' 흥행에 '리니지'도 건재…하반기 게임 시장 달군 MMORPG",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026122412190434487",
-     "t": "2026-12-26T13:12:00+09:00",
-     "by": "newsway.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "뚫렸다",
+   "name": "공격",
    "count": 11,
    "items": [
     {
-     "title": "개인정보 지킨다던 지키다(ZIKIDA)가 뚫렸다…이름·휴대전화번호 유출",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029748",
-     "t": "2026-12-27T00:46:00+09:00",
-     "by": "nbntv.co.kr"
+     "title": "안전장치 풀린 中 '오픈웨이트 AI '…사이버 공격 자동화 확산",
+     "link": "https://www.ddaily.co.kr/page/view/2026122519240338170",
+     "t": "2026-12-27T06:01:00+09:00",
+     "by": "ddaily.co.kr"
     },
     {
-     "title": "네이버클라우드도 뚫렸다…공공 디지털 인프라 보안 비상",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124957",
-     "t": "2026-12-26T09:50:00+09:00",
-     "by": "4th.kr"
+     "title": "'죽은 산업'도 살려내는 AI?…공격 '91배' 늘자 일주일새 82% 뛰었다",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612260045&t=NN",
+     "t": "2026-12-26T22:08:00+09:00",
+     "by": "wowtv.co.kr"
     },
     {
-     "title": "AI 활용 해킹 에 여행자 세관신고 웹 뚫렸다…\"약 86만명 정보 노출 추정...",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70279",
-     "t": "2026-12-26T08:00:00+09:00",
-     "by": "newsroad.co.kr"
+     "title": "교육부, 전국 380개 대학에 '해외 IP 제한' 긴급 권고…연휴 사이버 공격...",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890610",
+     "t": "2026-12-26T19:44:00+09:00",
+     "by": "gokorea.kr"
     },
     {
-     "title": "네이버 클라우드도 뚫렸다‥고객사 정보 유출",
-     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003258_37012.html",
-     "t": "2026-12-26T07:16:00+09:00",
-     "by": "imnews.imbc.com"
+     "title": "대학 겨냥 해킹 공격 잇따르자 교육부 \"해외 IP 제한하라\" 권고",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690132.html",
+     "t": "2026-12-26T18:36:00+09:00",
+     "by": "tvchosun.com"
     },
     {
-     "title": "또 뚫렸다…연세대·관세청 해킹 피해",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910091&plink=ORI&cooper=NAVER",
-     "t": "2026-12-26T06:46:00+09:00",
-     "by": "sbs.co.kr"
+     "title": "대학 노린 랜섬웨어 공격 확산…교육부, 전국 대학에 해외 IP 접속 제한...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01407126645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-26T16:59:00+09:00",
+     "by": "edaily.co.kr"
     }
    ]
   }

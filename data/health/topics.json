@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:46:16.192864+09:00",
+ "updated": "2026-12-27T06:11:24.908743+09:00",
  "topics": [
   {
    "name": "독감",
@@ -167,9 +167,15 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 8,
+   "count": 9,
    "angles": [],
    "items": [
+    {
+     "title": "헬스장 대신 병원으로…'마운자로 돌풍'에 흔들리는 다이어트 산업 [권...",
+     "link": "https://www.hankyung.com/article/202612249815i",
+     "t": "2026-12-27T06:01:00+09:00",
+     "by": "hankyung.com"
+    },
     {
      "title": "새해 다짐은 다이어트 부터…식품업계, '작심삼일' 수요 잡기",
      "link": "https://www.newsway.co.kr/news/view?ud=2026122412245411467",
@@ -193,12 +199,6 @@
      "link": "https://www.hankyung.com/article/202612240310i",
      "t": "2026-12-24T11:23:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "‘입맛’을 바꿔야 다이어트 성공한다… 그런데 어떻게 바꿔?",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401168.html",
-     "t": "2026-12-24T10:46:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -281,47 +281,6 @@
    ]
   },
   {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설...",
-     "link": "https://www.donga.com/news/Health/article/all/20261224/135263243/2",
-     "t": "2026-12-26T13:01:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "자살은 사회적 재난이라더니…치료저항성 우울증 지원은 사각지대",
-     "link": "https://www.news1.kr/bio/welfare-medical/6396745",
-     "t": "2026-12-26T06:00:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "우울증 유전적 소인 높을수록 심부전·당뇨병 위험도 높아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633764",
-     "t": "2026-12-25T19:38:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "루푸스 환자, 중성지방· 혈당 지수 높을수록 우울증·불안장애 동반 가...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633726",
-     "t": "2026-12-25T12:50:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "우울증 환자 뇌, 단백질 '양' 아닌 '결합 방식' 달랐다",
-     "link": "https://www.dongascience.com/news/view/81584",
-     "t": "2026-12-25T08:01:00+09:00",
-     "by": "dongascience.com"
-    }
-   ]
-  },
-  {
    "name": "면역력",
    "kind": "질환·증상",
    "count": 6,
@@ -364,40 +323,42 @@
    ]
   },
   {
-   "name": "유산균",
-   "kind": "영양제",
+   "name": "우울증",
+   "kind": "질환·증상",
    "count": 6,
-   "angles": [],
+   "angles": [
+    "부작용"
+   ],
    "items": [
     {
-     "title": "휴온스엔, \"김치 유래 유산균 담은 'K-면역 유산균' 선봬\"",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156104",
-     "t": "2026-12-26T14:38:00+09:00",
-     "by": "bizwnews.com"
+     "title": "우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설...",
+     "link": "https://www.donga.com/news/Health/article/all/20261224/135263243/2",
+     "t": "2026-12-26T13:01:00+09:00",
+     "by": "donga.com"
     },
     {
-     "title": "입안에서 ‘톡톡’ 터지는 유산균…건기식, 기능 성 넘어 ‘먹는 재미’...",
-     "link": "https://biz.heraldcorp.com/article/10979657?ref=naver",
-     "t": "2026-12-26T08:00:00+09:00",
-     "by": "biz.heraldcorp.com"
+     "title": "자살은 사회적 재난이라더니…치료저항성 우울증 지원은 사각지대",
+     "link": "https://www.news1.kr/bio/welfare-medical/6396745",
+     "t": "2026-12-26T06:00:00+09:00",
+     "by": "news1.kr"
     },
     {
-     "title": "면역·체지방·스트레스까지…제약바이오, 유산균 차별화 '경쟁'",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1438435",
-     "t": "2026-12-25T15:00:00+09:00",
-     "by": "daily.hankooki.com"
+     "title": "우울증 유전적 소인 높을수록 심부전·당뇨병 위험도 높아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633764",
+     "t": "2026-12-25T19:38:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "옵티젠, 프리미엄 100억 유산균 선물 ‘마스터컬렉션 프로바이오틱스 트...",
-     "link": "https://www.gosiweek.com/article/1065596949136836",
-     "t": "2026-12-25T09:06:00+09:00",
-     "by": "gosiweek.com"
+     "title": "루푸스 환자, 중성지방· 혈당 지수 높을수록 우울증·불안장애 동반 가...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633726",
+     "t": "2026-12-25T12:50:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "유산균·콩·참치로 화장품 만든다…식품업계, 'K-뷰티'서 돌파구 찾기",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106134",
-     "t": "2026-12-24T11:20:00+09:00",
-     "by": "dailypop.kr"
+     "title": "우울증 환자 뇌, 단백질 '양' 아닌 '결합 방식' 달랐다",
+     "link": "https://www.dongascience.com/news/view/81584",
+     "t": "2026-12-25T08:01:00+09:00",
+     "by": "dongascience.com"
     }
    ]
   },
@@ -439,6 +400,44 @@
      "link": "https://news.knn.co.kr/news/article/196249",
      "t": "2026-12-24T10:34:00+09:00",
      "by": "knn.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "휴온스엔, \"김치 유래 유산균 담은 'K-면역 유산균' 선봬\"",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156104",
+     "t": "2026-12-26T14:38:00+09:00",
+     "by": "bizwnews.com"
+    },
+    {
+     "title": "입안에서 ‘톡톡’ 터지는 유산균…건기식, 기능 성 넘어 ‘먹는 재미’...",
+     "link": "https://biz.heraldcorp.com/article/10979657?ref=naver",
+     "t": "2026-12-26T08:00:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "면역·체지방·스트레스까지…제약바이오, 유산균 차별화 '경쟁'",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1438435",
+     "t": "2026-12-25T15:00:00+09:00",
+     "by": "daily.hankooki.com"
+    },
+    {
+     "title": "옵티젠, 프리미엄 100억 유산균 선물 ‘마스터컬렉션 프로바이오틱스 트...",
+     "link": "https://www.gosiweek.com/article/1065596949136836",
+     "t": "2026-12-25T09:06:00+09:00",
+     "by": "gosiweek.com"
+    },
+    {
+     "title": "유산균·콩·참치로 화장품 만든다…식품업계, 'K-뷰티'서 돌파구 찾기",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106134",
+     "t": "2026-12-24T11:20:00+09:00",
+     "by": "dailypop.kr"
     }
    ]
   },

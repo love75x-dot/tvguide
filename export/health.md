@@ -1,23 +1,29 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-27 05:46 (한국 시간)
+갱신: 2026-12-27 06:11 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 23건)
 - **혈당** (질환·증상, 기사 23건) · 많이 다룬 방향: 효능, 먹는 법, 부작용
 - **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **염증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 효능
-- **다이어트** (운동·생활, 기사 8건)
+- **다이어트** (운동·생활, 기사 9건)
 - **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은
 - **단백질** (영양제, 기사 7건)
-- **우울증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법
 - **면역력** (질환·증상, 기사 6건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
-- **유산균** (영양제, 기사 6건)
+- **우울증** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **대장암** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
+- **유산균** (영양제, 기사 5건)
 - **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
 - **걷기** (운동·생활, 기사 4건) · 많이 다룬 방향: 효능
 - **당뇨** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 - **콜레스테롤** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 
 ## 최근 24시간 건강 소식
+- [이윤수의 성] 노쇠증후군, 체중감소·피로·허약감 등 3가지 이상이면... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01111926645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- “살 안 찌는 체질”⋯43kg 이정현도 배꼽티 입을 때 끊은 ‘이 음식’ (kormedi.com) https://kormedi.com/?p=2931583
+- 헬스장 대신 병원으로…'마운자로 돌풍'에 흔들리는 다이어트 산업 [권... (hankyung.com) https://www.hankyung.com/article/202612249815i
+- "아침마다 물 대신 마셔요"...강주은 '저속노화' 비결, 의사들은 당장 멈... (fnnews.com) https://www.fnnews.com/news/202612221125386076
+- [김수연의 헬스업] “운동하기 늦은 나이는 없다”…하체 근력으로 겨울... (dt.co.kr) https://www.dt.co.kr/article/12102226?ref=naver
+- “신약 뺨치는 암 치료제 있다”…말기암 이겨낸 생존자 특징 (joongang.co.kr) https://www.joongang.co.kr/article/25490993
 - 유행하는 공복 ‘올레샷’, 혈당 차이 0.04뿐…4334명 분석해보니 효과... (segye.com) https://www.segye.com/newsView/20261227500539?OutUrl=naver
 - 술 마셨는데, 당뇨 약 한 번 거를까요? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402531.html
 - “살찔 걱정 덜어낸다” 우희진이 치킨 먹는 방법… 따라 해 볼까? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402413.html
@@ -42,9 +48,3 @@
 - 안산소방 "한파주의보 발효에 겨울철 안전사고 예방 수칙" 당부 (ajunews.com) https://www.ajunews.com/view/20261226175424036
 - '세개의 시선' 골절의 실체⟶ 뼈 건강 지키는 법 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612260131
 - 술, 자주 조금? 가끔 많이?…둘 다 나쁜데 굳이 고르자면 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008910568&plink=ORI&cooper=NAVER
-- 강추위에 한랭 질환 ·동파 주의…경기지역 화재도 잇따라 (newsis.com) https://www.newsis.com/view/NISX20261226_0003924421
-- '333 법칙'이 잇몸 다 망친다?…잇몸병 막는 진짜 양치법 [건강!톡] (hankyung.com) https://www.hankyung.com/article/2026122631797
-- 하루 3번 꼬박꼬박 양치질했는데…치과의사의 반전 조언 [건강!톡] (hankyung.com) https://www.hankyung.com/article/2026122631797
-- 혈압 낮추려 싱겁게만 드시나요? 밥상에 더해야 할 '이것' (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61075
-- 열나고 기침하던 6세 소녀, 이틀 만에 중환자실… 독감 이 뇌까지 위협했... (fnnews.com) https://www.fnnews.com/news/202612261123560832
-- 달리기·채식 아니다…노화 늦추는 최고의 습관은 '3가지'만 기억하세요 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185357

@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-26T13:08:37.249132+09:00",
+ "updated": "2026-12-26T14:10:54.445899+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 94,
+   "count": 93,
    "items": [
+    {
+     "title": "연세대·경희대 잇단 해킹 에… 교육부 \"해외 IP 막아라\" 긴급 권고",
+     "link": "https://www.hankookilbo.com/news/article/A2026122613240003220?did=NA",
+     "t": "2026-12-26T14:08:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
+     "title": "[단독 후속-2] 네이버클라우드 해킹 이후 연세대도 침해사고…대학 90여...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210499",
+     "t": "2026-12-26T13:50:00+09:00",
+     "by": "dailysecu.com"
+    },
     {
      "title": "연세대·경희대 해킹 , 교육부 보안강화 긴급 권고",
      "link": "https://www.sidae.com/article/2026122612504487705",
@@ -22,25 +34,25 @@
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210498",
      "t": "2026-12-26T12:18:00+09:00",
      "by": "dailysecu.com"
-    },
-    {
-     "title": "상금 받는 계좌 정보 까지… 일본골프협회 해킹 에 선수 1만2400명 피해",
-     "link": "https://www.sportsworldi.com/newsView/20261226502670",
-     "t": "2026-12-26T12:16:00+09:00",
-     "by": "sportsworldi.com"
-    },
-    {
-     "title": "싱가포르 공공의료그룹 해킹…주민 110만 명 개인정보 노출, \"AI 도구 악...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855291",
-     "t": "2026-12-26T12:06:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 22,
+   "count": 23,
    "items": [
+    {
+     "title": "반도체 소재로 재탄생한 제련 부산물...새 먹거리 부상",
+     "link": "https://www.sedaily.com/article/20131152?ref=naver",
+     "t": "2026-12-26T14:01:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "[산업 직썰] 美, 대중 AI 반도체 통제 강화…기술격차 벌리고 공급망 압...",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=158517",
+     "t": "2026-12-26T13:44:00+09:00",
+     "by": "ziksir.com"
+    },
     {
      "title": "기업 신용도 양극화…조선·방산· 반도체 웃고 석화·이차전지 울상",
      "link": "https://www.g-enews.com/view.php?ud=202612261206126652112616b072_1",
@@ -58,18 +70,6 @@
      "link": "https://news-s.kr/view.html?id=L26122611171537e4",
      "t": "2026-12-26T11:28:00+09:00",
      "by": "news-s.kr"
-    },
-    {
-     "title": "반도체 막는 미국 vs 희토류 쥔 중국 … 무역휴전 속 패권전쟁",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/26/2026122650006.html",
-     "t": "2026-12-26T11:24:00+09:00",
-     "by": "biz.newdaily.co.kr"
-    },
-    {
-     "title": "비중국 공급망 앞세운 OCI.. 반도체 소재 매출 2028년 4300억 전망",
-     "link": "https://kpenews.com/View.aspx?No=4374845",
-     "t": "2026-12-26T11:22:00+09:00",
-     "by": "kpenews.com"
     }
    ]
   },
@@ -111,7 +111,7 @@
   },
   {
    "name": "사이버",
-   "count": 17,
+   "count": 13,
    "items": [
     {
      "title": "日 제약사 8곳, 사이버 공격 공동 대응 '제약 ISAC' 설립…신약 기밀·의...",
@@ -142,42 +142,6 @@
      "link": "https://www.hankyung.com/article/2026122524191",
      "t": "2026-12-25T18:12:00+09:00",
      "by": "hankyung.com"
-    }
-   ]
-  },
-  {
-   "name": "연말연시",
-   "count": 13,
-   "items": [
-    {
-     "title": "AI 해킹에 비상 걸린 호주…연말연시 정부 온라인 서비스 중단",
-     "link": "https://www.joongang.co.kr/article/25490846",
-     "t": "2026-12-25T17:42:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "靑, 연말연시 민관군 사이버 대응태세 점검",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261225171820PLB",
-     "t": "2026-12-25T17:19:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "연말연시 사이버위협 비상... 청와대 국가안보실, 민·관·군 대응태세 ...",
-     "link": "https://www.boannews.com/news/articleView.html?idxno=148244",
-     "t": "2026-12-25T15:48:00+09:00",
-     "by": "boannews.com"
-    },
-    {
-     "title": "국가안보실, 연말연시 사이버공격 대비태세 강화",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098164",
-     "t": "2026-12-25T15:36:00+09:00",
-     "by": "jnilbo.com"
-    },
-    {
-     "title": "청와대, 연말연시 사이버 대비 태세 강화…\" 보안 점검에 만전\"",
-     "link": "https://www.mt.co.kr/politics/2026/12/25/2026122515120567819",
-     "t": "2026-12-25T15:31:00+09:00",
-     "by": "mt.co.kr"
     }
    ]
   },
@@ -214,6 +178,42 @@
      "link": "https://www.g-enews.com/view.php?ud=202612251853583292fbbec65dfb_1",
      "t": "2026-12-26T04:26:00+09:00",
      "by": "g-enews.com"
+    }
+   ]
+  },
+  {
+   "name": "게임",
+   "count": 12,
+   "items": [
+    {
+     "title": "[구기향의 문화이야기] 게임 기업은 지금 어떤 수장을 필요로 하는가",
+     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63527",
+     "t": "2026-12-26T13:22:00+09:00",
+     "by": "gamevu.co.kr"
+    },
+    {
+     "title": "'제우스' 흥행에 '리니지'도 건재…하반기 게임 시장 달군 MMORPG",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026122412190434487",
+     "t": "2026-12-26T13:12:00+09:00",
+     "by": "newsway.co.kr"
+    },
+    {
+     "title": "'젤다의 전설', 마리오 성공공식 이을 닌텐도 게임 실사화",
+     "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501503",
+     "t": "2026-12-26T13:06:00+09:00",
+     "by": "newsq.co.kr"
+    },
+    {
+     "title": "국내 게임 업계, 2027년 대형 신작 쏟아낸다...위기 돌파 승부수",
+     "link": "https://www.m-economynews.com/news/article.html?no=74822",
+     "t": "2026-12-26T11:10:00+09:00",
+     "by": "m-economynews.com"
+    },
+    {
+     "title": "한강부터 남산까지…K- 게임 에 뜬 '한국'",
+     "link": "https://news.bizwatch.co.kr/article/mobile/2026/12/23/0023",
+     "t": "2026-12-26T11:00:00+09:00",
+     "by": "bizwatch.co.kr"
     }
    ]
   }

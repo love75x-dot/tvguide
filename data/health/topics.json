@@ -1,13 +1,12 @@
 {
- "updated": "2026-12-26T13:08:37.249132+09:00",
+ "updated": "2026-12-26T14:10:54.445899+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 49,
+   "count": 48,
    "angles": [
-    "부작용",
-    "에 좋은"
+    "부작용"
    ],
    "items": [
     {
@@ -45,13 +44,19 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 25,
+   "count": 24,
    "angles": [
     "먹는 법",
     "효능",
     "부작용"
    ],
    "items": [
+    {
+     "title": "라면에 달걀 2개, 파 듬뿍 넣어 먹었더니...혈당, 체중에 변화가?",
+     "link": "https://kormedi.com/?p=2931830",
+     "t": "2026-12-26T14:01:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "“탄수화물 줄이고 혈당도 잡고”…포만감까지 챙기는 ‘이 음식 ’, 뭐...",
      "link": "https://kormedi.com/?p=2930133",
@@ -75,12 +80,6 @@
      "link": "https://www.segye.com/newsView/20261226500466?OutUrl=naver",
      "t": "2026-12-26T05:02:00+09:00",
      "by": "segye.com"
-    },
-    {
-     "title": "1형 당뇨병 아동 돌봄, 혈당 관리 가 전부 아니다",
-     "link": "https://www.naeil.com/news/read/613687?ref=naver",
-     "t": "2026-12-25T22:38:00+09:00",
-     "by": "naeil.com"
     }
    ]
   },
@@ -208,6 +207,46 @@
    ]
   },
   {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "\"감기 걸렸을 때도 영양제 꼬박꼬박 챙겨 먹었는데\"…얼굴색이 왜 이래...",
+     "link": "https://view.asiae.co.kr/article/2026122411055296478",
+     "t": "2026-12-26T08:00:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "코로나 안 걸린 기안84, 감기 달고 사는 던에 파격 조언 “상한 걸 먹어...",
+     "link": "https://www.newsen.com/news_view.php?uid=202612252009526110",
+     "t": "2026-12-26T00:57:00+09:00",
+     "by": "newsen.com"
+    },
+    {
+     "title": "던, 현관문 활짝 열고 '상탈' 운동…알고보니 겨울 감기 예방 관리법 [나...",
+     "link": "https://www.mydaily.co.kr/page/view/2026122513222078978",
+     "t": "2026-12-25T13:54:00+09:00",
+     "by": "mydaily.co.kr"
+    },
+    {
+     "title": "‘나혼산’ 던, 상의 탈의한 채 맨몸 운동…겨울 감기 예방 비법",
+     "link": "http://enews.imbc.com/News/RetrieveNewsInfo/529301",
+     "t": "2026-12-25T13:26:00+09:00",
+     "by": "enews.imbc.com"
+    },
+    {
+     "title": "'나혼산' 던, 겨울 감기 막는 맨몸 운동 루틴",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309263",
+     "t": "2026-12-25T13:06:00+09:00",
+     "by": "topstarnews.net"
+    }
+   ]
+  },
+  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 9,
@@ -286,49 +325,9 @@
    ]
   },
   {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "코로나 안 걸린 기안84, 감기 달고 사는 던에 파격 조언 “상한 걸 먹어...",
-     "link": "https://www.newsen.com/news_view.php?uid=202612252009526110",
-     "t": "2026-12-26T00:57:00+09:00",
-     "by": "newsen.com"
-    },
-    {
-     "title": "던, 현관문 활짝 열고 '상탈' 운동…알고보니 겨울 감기 예방 관리법 [나...",
-     "link": "https://www.mydaily.co.kr/page/view/2026122513222078978",
-     "t": "2026-12-25T13:54:00+09:00",
-     "by": "mydaily.co.kr"
-    },
-    {
-     "title": "‘나혼산’ 던, 상의 탈의한 채 맨몸 운동…겨울 감기 예방 비법",
-     "link": "http://enews.imbc.com/News/RetrieveNewsInfo/529301",
-     "t": "2026-12-25T13:26:00+09:00",
-     "by": "enews.imbc.com"
-    },
-    {
-     "title": "'나혼산' 던, 겨울 감기 막는 맨몸 운동 루틴",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309263",
-     "t": "2026-12-25T13:06:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "감기 는 나았는데 기침만 남았다면…아이 상태와 기침 경과 살펴야",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01374326645682128&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-25T08:05:00+09:00",
-     "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
    "name": "대장암",
    "kind": "질환·증상",
-   "count": 8,
+   "count": 7,
    "angles": [
     "부작용",
     "먹는 법",
@@ -689,34 +688,6 @@
    ]
   },
   {
-   "name": "비타민C",
-   "kind": "영양제",
-   "count": 3,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "비타민C 매일 먹은 사람 뇌의 놀라운 변화... 혈중 농도 200배의 비밀",
-     "link": "https://www.insight.co.kr/news/587428",
-     "t": "2026-12-24T21:06:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "겨울 향기, 제철 유자의 효능 3가지 / 비타민C에 칼슘까지 들어있다는데",
-     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37231",
-     "t": "2026-12-23T18:32:00+09:00",
-     "by": "topclass.chosun.com"
-    },
-    {
-     "title": "에버오리진, 겨울맞이 기획전 진행…그린아세로라 비타민C 등 주요 제품...",
-     "link": "https://www.itbiznews.com/news/articleView.html?idxno=235681",
-     "t": "2026-12-23T13:44:00+09:00",
-     "by": "itbiznews.com"
-    }
-   ]
-  },
-  {
    "name": "비타민D",
    "kind": "영양제",
    "count": 3,
@@ -875,6 +846,28 @@
      "link": "https://kormedi.com/?p=2930069",
      "t": "2026-12-23T14:33:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "비타민C",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "비타민C 매일 먹은 사람 뇌의 놀라운 변화... 혈중 농도 200배의 비밀",
+     "link": "https://www.insight.co.kr/news/587428",
+     "t": "2026-12-24T21:06:00+09:00",
+     "by": "insight.co.kr"
+    },
+    {
+     "title": "겨울 향기, 제철 유자의 효능 3가지 / 비타민C에 칼슘까지 들어있다는데",
+     "link": "http://topclass.chosun.com/news/articleView.html?idxno=37231",
+     "t": "2026-12-23T18:32:00+09:00",
+     "by": "topclass.chosun.com"
     }
    ]
   },

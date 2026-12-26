@@ -1,13 +1,11 @@
 {
- "updated": "2026-12-26T13:08:37.249132+09:00",
+ "updated": "2026-12-26T14:10:54.445899+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 94,
-   "angles": [
-    "절약"
-   ],
+   "count": 93,
+   "angles": [],
    "items": [
     {
      "title": "DN솔루션즈, 취약계층 300가구에 김장 김치 전달…16년째 나눔",
@@ -44,7 +42,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 42,
+   "count": 41,
    "angles": [
     "주의",
     "절약",
@@ -86,7 +84,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 41,
+   "count": 39,
    "angles": [
     "절약",
     "주의"
@@ -312,66 +310,6 @@
    ]
   },
   {
-   "name": "정리",
-   "kind": "정리·수납",
-   "count": 4,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "[위키꿀팁] 딸기 씻는 법과 냉장 보관, '소금물'·식초물 비율 정리",
-     "link": "https://www.wikitree.co.kr/articles/1186535",
-     "t": "2026-12-26T12:38:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[위키꿀팁] '우엉' 갈변 막는 법, 물에 담그는 시간과 손질 순서 정리",
-     "link": "https://www.wikitree.co.kr/articles/1186374",
-     "t": "2026-12-25T12:40:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "유품 정리 하다 나온 25년 전 포켓몬 카드…상자 하나에 7500만원 ‘대박...",
-     "link": "https://www.segye.com/newsView/20261223510808?OutUrl=naver",
-     "t": "2026-12-23T21:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "“손님 온다고? 얼른 짐 숨겨”... 한국인 정리 습관 어떻길래",
-     "link": "https://www.chosun.com/economy/2026/12/23/CKEJHXYMQZELPCBJKWNDJSAORE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-23T14:02:00+09:00",
-     "by": "chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "곰팡이",
-   "kind": "청소·세탁",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "크리스마스 트리 켜자마자 재채기 폭발…14일 만에 곰팡이 포자 6배 뛰었...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854765",
-     "t": "2026-12-24T08:10:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "블루베리 하얀 가루 정체… 농약도 곰팡이 도 아닌 ‘이것’이었습니다...",
-     "link": "https://www.wikitree.co.kr/articles/1185461",
-     "t": "2026-12-23T15:18:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "“50년 된 아파트로 이사했다”며 윤진이가 걱정한 ‘ 곰팡이 ’ 폐해",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301683.html",
-     "t": "2026-12-23T14:01:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "단열",
    "kind": "계절 살림",
    "count": 3,
@@ -507,6 +445,34 @@
    ]
   },
   {
+   "name": "정리",
+   "kind": "정리·수납",
+   "count": 3,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[위키꿀팁] 딸기 씻는 법과 냉장 보관, '소금물'·식초물 비율 정리",
+     "link": "https://www.wikitree.co.kr/articles/1186535",
+     "t": "2026-12-26T12:38:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[위키꿀팁] '우엉' 갈변 막는 법, 물에 담그는 시간과 손질 순서 정리",
+     "link": "https://www.wikitree.co.kr/articles/1186374",
+     "t": "2026-12-25T12:40:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "유품 정리 하다 나온 25년 전 포켓몬 카드…상자 하나에 7500만원 ‘대박...",
+     "link": "https://www.segye.com/newsView/20261223510808?OutUrl=naver",
+     "t": "2026-12-23T21:02:00+09:00",
+     "by": "segye.com"
+    }
+   ]
+  },
+  {
    "name": "가습기",
    "kind": "계절 살림",
    "count": 2,
@@ -526,6 +492,26 @@
      "link": "https://www.yna.co.kr/view/AKR20261223114500004?input=1195m",
      "t": "2026-12-23T14:41:00+09:00",
      "by": "yna.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "곰팡이",
+   "kind": "청소·세탁",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "크리스마스 트리 켜자마자 재채기 폭발…14일 만에 곰팡이 포자 6배 뛰었...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854765",
+     "t": "2026-12-24T08:10:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "블루베리 하얀 가루 정체… 농약도 곰팡이 도 아닌 ‘이것’이었습니다...",
+     "link": "https://www.wikitree.co.kr/articles/1185461",
+     "t": "2026-12-23T15:18:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -572,26 +558,6 @@
      "link": "https://www.wikitree.co.kr/articles/1185883",
      "t": "2026-12-23T20:38:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "수납",
-   "kind": "정리·수납",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "\"손님 온대!\" '후다닥' 오븐·캐리어 터진다…한국인, 수납 꼼수 3종 세...",
-     "link": "https://view.asiae.co.kr/article/2026122408343744343",
-     "t": "2026-12-24T08:37:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "“오븐에 물건 넣고, 하루 40분 물건 찾고”…한국인만의 수납 습관 있...",
-     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612231334001&code=8",
-     "t": "2026-12-23T13:35:00+09:00",
-     "by": "lady.khan.co.kr"
     }
    ]
   },
@@ -676,28 +642,6 @@
    ]
   },
   {
-   "name": "할인",
-   "kind": "생활비·절약",
-   "count": 2,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "[단독] 한전 이사회, 산업용 할인 의결하며 ' 요금 정상화' 명시… 연료비...",
-     "link": "https://www.hankookilbo.com/news/article/A2026122415010005739?did=NA",
-     "t": "2026-12-24T19:31:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "올리브영 할인에 김장 체험도…'코리아그랜드세일' 열렸다",
-     "link": "https://www.hankyung.com/article/202612237386i",
-     "t": "2026-12-23T13:43:00+09:00",
-     "by": "hankyung.com"
-    }
-   ]
-  },
-  {
    "name": "고물가",
    "kind": "생활비·절약",
    "count": 1,
@@ -758,6 +702,20 @@
    ]
   },
   {
+   "name": "수납",
+   "kind": "정리·수납",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "\"손님 온대!\" '후다닥' 오븐·캐리어 터진다…한국인, 수납 꼼수 3종 세...",
+     "link": "https://view.asiae.co.kr/article/2026122408343744343",
+     "t": "2026-12-24T08:37:00+09:00",
+     "by": "view.asiae.co.kr"
+    }
+   ]
+  },
+  {
    "name": "에너지바우처",
    "kind": "생활비·절약",
    "count": 1,
@@ -782,6 +740,20 @@
      "link": "https://www.newsen.com/news_view.php?uid=202612251147486110",
      "t": "2026-12-25T12:07:00+09:00",
      "by": "newsen.com"
+    }
+   ]
+  },
+  {
+   "name": "전기밥솥",
+   "kind": "주방·생활용품",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "[노장금의 자투리 집밥] (13) 전기밥솥 약밥",
+     "link": "https://cooknchefnews.com/news/view/1065595810505103",
+     "t": "2026-12-23T15:56:00+09:00",
+     "by": "cooknchefnews.com"
     }
    ]
   }

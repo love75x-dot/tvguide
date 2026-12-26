@@ -1,10 +1,10 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-27 03:10 (한국 시간)
+갱신: 2026-12-27 04:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 30곳)
+1. **도로·교통·철도 호재** (언론사 31곳)
+   - 충주 民, 공공기관· 철도 '빈손 성적표' 정치권 비판 https://www.ccdailynews.com/news/articleView.html?idxno=2458523
    - 충북 청주서 열린 도시공감 설명회… 강호축 철도 · 광역 생활권 논의 https://www.newscj.com/news/articleView.html?idxno=3460873
    - 부산 산단 청년, 교통·생활 여건 5점 만점에 2점대 https://www.newsis.com/view/NISX20261224_0003922916
-   - 강진영화관, 고속도로 개통 기념 관람객 반값 행사 https://www.jnilbo.com/news/articleView.html?idxno=90000097552
 2. **부동산 호재** (언론사 14곳)
    - 화성특례시, 동탄2 신도시 고속도로 신규 나들목 설치 타당성 검토 https://siminilbo.co.kr/news/newsview.php?ncode=1160255980397789
    - 용산 원효로1가, 최고 40층·2743가구 재개발 추진…정비계획 재공람 마... https://www.betanews.net/article/view/beta202612260003
@@ -21,26 +21,26 @@
    - 국회 조희대 탄핵소추단 “업무추진비 30배 급증”…헌재에 자료 24건 요... https://www.kyeonggi.com/article/20261226580100
    - 탄핵소추단, '격려금·업추비' 의혹 입증 나서…헌재에 사실조회 등 24건... https://www.gokorea.kr/news/articleView.html?idxno=890607
    - 曺탄핵소추단, “‘격려금·업추비’ 위법성 입증할 것”…사실조회 등... https://www.dt.co.kr/article/12102436?ref=naver
-6. **코스피** (언론사 24곳)
+6. **코스피** (언론사 22곳)
    - 코스피 5,246로 연말 앞둔 한 주…뉴욕 3대 지수 2주 연속 상승 https://www.cbci.co.kr/news/articleView.html?idxno=639388
    - 코스피 외국인 보유 비중 8개월 만에 최저 http://www.kjdaily.com/article.php?aid=1798298198696368276
    - 코스피 9300 다시 갈까…내년 1분기엔 조선·방산·원전 뜬다 https://www.newsis.com/view/NISX20261226_0003924383
-7. **이전** (언론사 18곳)
+7. **이전** (언론사 21곳)
    - [비즈토크<상>] 금리 대신 '이전'이 화두 된 한은…세종행 후폭풍 https://news.tf.co.kr/read/economy/2405721.htm
+   - 李 '필버 철회·한은 이전' SNS에 여야 정면충돌…장동혁, 탄핵 규탄 도... https://www.fnnews.com/news/202612262212382573
+   - 한국은행 세종 이전 논란…세계 주요국 중앙은행은? http://www.4th.kr/news/articleView.html?idxno=2124963
+8. **세종** (언론사 16곳)
+   - 한국은행 세종 이전 논란…세계 주요국 중앙은행은? http://www.4th.kr/news/articleView.html?idxno=2124963
    - "한은 이전, 춘천은 되고 세종은 안 되나" 하루 SNS 8건 올린 李…曺 탄... https://www.ajunews.com/view/20261226194318085
    - "'한은 춘천 이전 공약' 국민의힘, 세종은 반대…왜 안되나" http://www.newsfc.co.kr/news/articleView.html?idxno=83435
-8. **세종** (언론사 15곳)
-   - "한은 이전, 춘천은 되고 세종은 안 되나" 하루 SNS 8건 올린 李…曺 탄... https://www.ajunews.com/view/20261226194318085
-   - "'한은 춘천 이전 공약' 국민의힘, 세종은 반대…왜 안되나" http://www.newsfc.co.kr/news/articleView.html?idxno=83435
-   - 공공기관 대이동…세종 전세난·서울 공급 변수 http://www.yonhapnewstv.co.kr/news/MYH20261226182355cIZ
-9. **연말** (언론사 13곳)
+9. **연말** (언론사 14곳)
+   - “사회공헌으로 마음 전한다” 유통업계, 이색 기부 활동으로 연말 나눔... https://sports.khan.co.kr/article/202612270319003?pt=nv
    - 코스피 5,246로 연말 앞둔 한 주…뉴욕 3대 지수 2주 연속 상승 https://www.cbci.co.kr/news/articleView.html?idxno=639388
    - [박근종 칼럼] 경제지표 호조에도 썰렁한 연말 특수, 내수·자영업 숨통... https://www.mhns.co.kr/news/articleView.html?idxno=773808
-   - 러 재계, 푸틴과 연말 회동 후 "우크라전 2년가량 더 지속" 전망 https://www.news1.kr/world/europe/6399107
-10. **삼성전자** (언론사 10곳)
-   - 28일, 삼성전자 배당 마지막 기회…살까말까 https://www.straightnews.co.kr/news/articleView.html?idxno=318596
-   - 삼성전자, 최대 75조원 더 푸나…내년 1월 주주환원에 쏠린 눈 https://www.jnilbo.com/news/articleView.html?idxno=90000098650
-   - "금융위기 때로 돌아간 삼성전자"…외국인 지분율 17년 만에 최저 https://www.edaily.co.kr/News/Read?newsId=01387446645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+10. **공공기관** (언론사 11곳)
+   - 충주 民, 공공기관· 철도 '빈손 성적표' 정치권 비판 https://www.ccdailynews.com/news/articleView.html?idxno=2458523
+   - 포항시, 공공기관 지방이전 배제에 유감···후속 유치전 모색 http://www.dtnews24.com/news/articleView.html?idxno=818982
+   - 공공기관 대이동…세종 전세난·서울 공급 변수 http://www.yonhapnewstv.co.kr/news/MYH20261226182355cIZ
 
 ## 신청 마감 임박
 - 하나히어링 구리센터, 내년 1월까지 보청기 지원금 상담 (마감 2027-01-31) https://siminilbo.co.kr/news/newsview.php?ncode=1160281810089063
@@ -49,14 +49,24 @@
 - 부산 기장군, 전 군민에 30만원 지급... 내년 2월 1일부터 신청 (마감 2027-04-02) http://www.newskr.kr/news/articleView.html?idxno=109272
 
 ## 최근 24시간 소식
+- 美 기업들 가격 인상에 거리낌 없어져…연준 물가 잡기 새 복병 (yna.co.kr) https://www.yna.co.kr/view/AKR20261227002700072?input=1195m
+- "기업 가격 인상, 습관 됐다…인플레, 안 떨어질 수도" (fnnews.com) https://www.fnnews.com/news/202612270307162453
+- 남아공에 져서 이 지경이라고? 포르투갈 이기고 4년간 뭘 했나 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61091
+- 평일 18홀에 5만4000원 실화냐…日 2136곳 골프장 가격표 까봤더니 [권준... (segye.com) https://www.segye.com/newsView/20261227500326?OutUrl=naver
+- 충주 民, 공공기관· 철도 '빈손 성적표' 정치권 비판 (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2458523
+- ［배터리 인사이드］中 정부, 2027년 배터리 생산능력 조절 추진…K배터... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122622553678792bd56fbc3c_1
+- “사회공헌으로 마음 전한다” 유통업계, 이색 기부 활동으로 연말 나눔... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612270319003?pt=nv
+- 가족 대신 복지 상담할 때 생활 변화부터 메모하세요 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431110
 - 주식·코인 “잘 안 한다”던 김영철, 6억1000만원이 24억8000만원 된 셈... (segye.com) https://www.segye.com/newsView/20261218509655?OutUrl=naver
 - 日 전기차 보조금 40% 삭감…현대차 인스터 28만2000엔 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122618261448479a1f309431_1
 - [단독] 현대차, 美 판매 4위지만 신용등급은 이미 2위…GM·포드 제쳐 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065547712315100
 - 워싱턴 메트로, 노선 색 달라도 선로·승강장 공유 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431085
+- 스테이블코인 해외송금·무역결제, 2027년 하반기 외환법 틀 짠다…시행... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186628
 - 日, 피지컬 AI에 7조원 편성…AI·반도체 예산의 43% (g-enews.com) https://www.g-enews.com/view.php?ud=2026122618302173239a1f309431_1
 - 보성군 민생경제 평가 3관왕, 특별교부세 3억원 확보 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000097542
 - 비트코인 6665만원 고점 대비 43.35% 하락…업비트는 콜드월렛 주소 교체 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3088569
 - 충북 청주서 열린 도시공감 설명회… 강호축 철도 · 광역 생활권 논의 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3460873
+- 알리바바 음성 AI, 전작 대비 19.8점 상승…에이전트 평가 28%에서 76%로 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186626
 - 윤석열 '공짜 여론조사' 무죄 판결에 한겨레 "이러니 법원 비판 나와" (mediatoday.co.kr) https://www.mediatoday.co.kr/news/articleView.html?idxno=339362
 - [뉴스이슈&비즈] 신약개발 AI 시장 5년 새 4배 성장 전망…K바이오에 새... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=83036
 - 12월 12일 토요일 띠별 오늘의 운세 '견리사의(見利思義)' (econovill.com) https://www.econovill.com/news/articleView.html?idxno=760418
@@ -64,18 +74,8 @@
 - 12월 19일 토요일 띠별 오늘의 운세 '박학다식(博學多識)' (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761382
 - 난방 어려운 이웃, 주민센터·복지위기 알림으로 제보 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431052
 - 12월 17일 목요일 띠별 오늘의 운세 '적소성대(積小成大)' (econovill.com) https://www.econovill.com/news/articleView.html?idxno=760424
+- 포항시, 공공기관 지방이전 배제에 유감···후속 유치전 모색 (dtnews24.com) http://www.dtnews24.com/news/articleView.html?idxno=818982
+- 겨울 이중커튼, 창틀 바깥까지 덮고 아래 틈 줄이기 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431046
 - 복지 급여 상담은 행정 복지 센터, 지역 서비스는 복지 관 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431042
 - 가주 내 집 마련, 연 21만불 벌어야 (koreadaily.com) https://www.koreadaily.com/article/20261226080005199
 - 李 인사 긍정평가 46→21%, 재점검 약속 뒤 한준호 임명…지지율 짓누를... (imaeil.com) https://www.imaeil.com/page/view/2026122522140167680
-- 담양군 고유가 피해 지원금 집행 평가 최고등급…재정 인센티브 1억5천만... (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000097718
-- 코스피 5,246로 연말 앞둔 한 주…뉴욕 3대 지수 2주 연속 상승 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=639388
-- AI 성장의 빛과 부채의 그림자…2027년 증시를 가를 변수 [편집인 칼럼] (econovill.com) https://www.econovill.com/news/articleView.html?idxno=762300
-- 올해 달러 7.9% 올라…2022년 이후 최대폭 전망 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=762308
-- '빚투' 다시 증가세…신용융자 잔고 26조원 돌파 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=762307
-- 로또 모바일구매 주말엔 안 된다? 토요일 로또 판매시간 8시까지 로또 추... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3088559
-- [가상화폐 시황] 비트코인 6665만원 석 달 새 42% 하락·61개 종목 중 60... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3088553
-- “알프스에서 야자수까지”…베르니나선 타고 티라노로 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431028
-- 강진영화관, 고속도로 개통 기념 관람객 반값 행사 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000097552
-- 원전주 종목별 온도차…오르비텍 6%대 하락, 한국전력·우리기술은 상승 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=639387
-- 방탄소년단, 12월 가수 브랜드평판 1위…임영웅·에이티즈 뒤이어 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=331408
-- 증시 순환매 속 빚투 다시 증가…26조원 돌파 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1798298301696370276

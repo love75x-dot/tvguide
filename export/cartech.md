@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-27 03:10 (한국 시간)
+갱신: 2026-12-27 04:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **전기차** (언론사 34곳)
    - 日 전기차 보조금 40% 삭감…현대차 인스터 28만2000엔 https://www.g-enews.com/view.php?ud=2026122618261448479a1f309431_1
@@ -50,7 +50,7 @@
    - 무면허 오토바이 음주운전 30대男… 소주 한병 ‘술타기’로 집행유예 https://www.kmib.co.kr/article/20261226500024
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 69곳)
+1. **해킹** (언론사 68곳)
    - SANS 전문가가 전망한 2027년 사이버 보안 7대 변화…"AI 해킹 속도에 맞... https://www.dailysecu.com/news/articleView.html?idxno=210511
    - 캐나다 정부, 2027~2028 사이버 위협 전망…AI 자율형 해킹·국가 핵심 인... https://www.dailysecu.com/news/articleView.html?idxno=210510
    - 계속된 AI 해킹 에‥호주 정부 서비스 '셧다운' https://imnews.imbc.com/replay/2026/nwdesk/article/10003318_37004.html
@@ -98,6 +98,8 @@
 - [글로벌 리스크 예측] 카니 ‘해 넘길 수도’…알루미늄 관세 20~40% 확률... (coinreaders.com) http://coinreaders.com/281348
 
 ## 최근 IT 소식
+- 갤럭시 S26 원 UI 9.5, 핫픽스 엿새 만에 새 빌드 ZZLI…베타 4 준비 정황 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186631
+- SK하이닉스 'D램·HBM 2029년까지 사실상 완판'…삼성·SK 중국 공장 장비... (g-enews.com) https://www.g-enews.com/view.php?ud=202612261723476575fbbec65dfb_1
 - 애플 터치 맥북 프로 반응은 미지근한데…2027년 14인치 보급형이 터치... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186627
 - ‘오버워치’, 신규 영웅 ‘허드슨’ 테마 온·오프라인 이벤트 실시…... (osen.co.kr) http://www.osen.co.kr/article/G1112928494
 - 미·중 AI 패권 경쟁, 반도체 넘어 ‘학습 데이터’로 확전…美 업체들... (news-s.kr) https://news-s.kr/view.html?id=L2612270126026e93
@@ -116,5 +118,3 @@
 - 해양교통안전공단, 여객선교통정보(PATIS) 민간 지도 플랫폼 연계 확대 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733390
 - NHN KCP 자회사 한국신용카드결제, 신용카드번호·이름 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029744
 - 2027년 사이버 보안 대전환…AI 자율성 통제·비인간 신원 보호·양자내성... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210513
-- 성신여대 대학원생, 과기정통부 부총리상 (naeil.com) https://www.naeil.com/news/read/613718?ref=naver
-- 2027년 AI 보안 8대 전망…'AI 에이전트의 접근 권한'이 기업 보안 최대... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210512

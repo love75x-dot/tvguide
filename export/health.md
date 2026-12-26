@@ -1,8 +1,8 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-27 03:10 (한국 시간)
+갱신: 2026-12-27 04:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 23건)
-- **혈당** (질환·증상, 기사 21건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
+- **혈당** (질환·증상, 기사 22건) · 많이 다룬 방향: 먹는 법, 부작용, 효능
 - **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **염증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 효능
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
@@ -18,6 +18,8 @@
 - **노로바이러스** (질환·증상, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- “살찔 걱정 덜어낸다” 우희진이 치킨 먹는 방법… 따라 해 볼까? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402413.html
+- 흰죽·건멸치…몸에 좋다고 매일 먹다간 ‘혈당·통풍’ 주의 (segye.com) https://www.segye.com/newsView/20261209516804?OutUrl=naver
 - 나이 들수록 흔해지는 골반장기탈출증…증상과 치료법은? (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513876
 - '아침 최저 영하 16도'·전국 곳곳 눈 또는 비…추위에 알레르기 증상, ... (dailian.co.kr) https://www.dailian.co.kr/news/view/1732243/?sc=Naver
 - '아침 최저 -16도'·전국 곳곳 눈 또는 비…맹추위에 알레르기 증상, 원... (dailian.co.kr) https://www.dailian.co.kr/news/view/1732243/?sc=Naver
@@ -46,5 +48,3 @@
 - 달리기·채식 아니다…노화 늦추는 최고의 습관은 '3가지'만 기억하세요 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185357
 - 겨울철 혈압, 여름보다 4mmHg 높아…사망 위험률도 높아져 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612260025
 - 겨울 간식 3총사 ‘호떡·붕어빵·호빵’의 유혹…뱃살·혈당 관리 어떻... (kormedi.com) https://kormedi.com/?p=2930909
-- 1238억 투입해 K-푸드 미래산업 육성…전북, AI 식품 산업 거점 도약 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898495
-- 경남교육청 학교급식연구소 맛봄, 가족 참여형 식생활 교육… 학생 식습... (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=773811

@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T04:08:52.179154+09:00",
+ "updated": "2026-12-27T05:11:00.134128+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 68,
+   "count": 67,
    "items": [
     {
      "title": "SANS 전문가가 전망한 2027년 사이버 보안 7대 변화…\"AI 해킹 속도에 맞...",
@@ -75,7 +75,7 @@
   },
   {
    "name": "반도체",
-   "count": 19,
+   "count": 18,
    "items": [
     {
      "title": "미·중 AI 패권 경쟁, 반도체 넘어 ‘학습 데이터’로 확전…美 업체들...",
@@ -147,8 +147,14 @@
   },
   {
    "name": "게임",
-   "count": 12,
+   "count": 13,
    "items": [
+    {
+     "title": "그래픽으로 겨루던 에픽·유니티, 이젠 AI 로 게임 개발 속도전",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004120",
+     "t": "2026-12-27T05:00:00+09:00",
+     "by": "it.chosun.com"
+    },
     {
      "title": "콘진원, AI 활용 게임 개발 인재 양성…게임인재원 신입 교육생 100명 모...",
      "link": "https://www.econovill.com/news/articleView.html?idxno=761527",
@@ -172,12 +178,6 @@
      "link": "https://www.newsway.co.kr/news/view?ud=2026122412190434487",
      "t": "2026-12-26T13:12:00+09:00",
      "by": "newsway.co.kr"
-    },
-    {
-     "title": "'젤다의 전설', 마리오 성공공식 이을 닌텐도 게임 실사화",
-     "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501503",
-     "t": "2026-12-26T13:06:00+09:00",
-     "by": "newsq.co.kr"
     }
    ]
   },

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-27 04:08 (한국 시간)
+갱신: 2026-12-27 05:11 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '대상 후보 제외' 유재석, 신인상 시상…"처음 마음 잊지 않길"('KBS... (기사 6건) https://news.nate.com/view/20261226n09861
 - '굿파트너2' 김혜윤, 결국 장나라에 선 그었다…"아버지 사건 혼자 진... (기사 5건) https://news.nate.com/view/20261226n10028
@@ -23,14 +23,18 @@
 - [단독] 키스는 자기가 시켜 놓고…이문재 결혼식서 먼 산 보는 김원효 (기사 1건) https://news.nate.com/view/20261226n09143
 
 ## 최근 연예 기사
+- 주연급 20명 줄줄이 출연… 초대형 캐스팅에 입이 떡 벌어지는 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE95bFlXTFZhNEhKbjhKdkNpclpkeWpLWkVJaURNa2RldU50VC0yNi12aVplVUo0ZGE1djdOS0lqMGdKX3RVai1BQmkxandrVWc3SWJ5U3JB?oc=5
 - '韓대표 치어리더' 초대형 열애설 터졌다! 이주은, 191cm '동갑내기' 농구선수와 데이트 포착→대만이 '발칵' (스타뉴스) https://news.google.com/rss/articles/CBMidkFVX3lxTE5QT0hZd3JpeVRrNkh1U0tjOEVFRnFSU19oUURXXzNPa1FMUWtxT295dzdCTGl4WFl3THFRMVJfazNPMlBDNTRQQkpBR0w4bnhnRlY2djNDMHdQVWowbVEybzQzNExLNFlDQmgwZkVjUk5OcVVURFE?oc=5
+- 티아라가 13년 만에 방송 출연 금지에서 복귀한다. (Vietnam.vn) https://news.google.com/rss/articles/CBMib0FVX3lxTE1DNGkyN3Y2MUJfTWZQU0ptUFBoeWlDSENHczhQQ3I2Y2dxY2kyT25NWXA3RlJSZlpidDNuRDlXYXYwSzI4WjNPeDljVWJuLU5sRWlrRTMwMEVHRmFSS1NOdllna3BPRG9DcGo5SF9zNA?oc=5
 - 원조 '삐끼삐끼춤' 치어리더 이주은, 대만서 현지 농구스타와 깜짝 열애설 "백화점 쇼핑도 함께, 진짜야?" (스포츠조선) https://news.google.com/rss/articles/CBMifkFVX3lxTFA5VHF0QWZlbG1rakVoWlMwTU9FTy1PVGhWS0tRNWRWbEhBbGdaek1ubVU2M2pOMVhseGl0ekduSVNsTlM4SEJpMHk2VlpzdWFTM0o2cVBrVU9Sei0yRG5SV2pRVzkyWU9fb0JiUlJ1TDBPUjdCamN2Z09jQVZzZw?oc=5
 - 예능과 현실의 엇박자…"깜짝 결혼" 허경환, "미우새" 진정성 논란 지울까 (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zcDBGN0FJNzl2SUR4bWZfc3VYMTBjeWNqWUxxTWktelYyckJ2UEZHc2lWbGhZWmFHemZveWNNWWZnNDg0Y2hDZExfZjJKRXpZSHhOMzRBblNyQWNQcU05X0p3?oc=5
 - 김영희, 6년 만에 여성 예능인 KBS 연예대상 대상 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mbzdFanRocDMxVG1TZTdpWWdhcmxjc1htbXBCRE1Na0pJT0RhUkxMNy1GX3ctMFNlSTRjZGFHVE01dWoxQkJYbmZaSQ?oc=5
 - "지독하게 일 없었는데…" 김영희, KBS서 첫 대상 영예(종합)[KBS 연예대상] (이데일리) https://news.google.com/rss/articles/CBMigAFBVV95cUxPNjlVWW5lRGV4cWk1dU84UTRWREVsanN4OURKWUFXRnNJRVZiSngtZTJKLU9FMzdlNGRKUERJa1M4eGttMnpQdHNBZFFibzZtX2QyTmVoajA1UEVpc1VZbjJuWGZRNW51MVRjQ3V6MHFESndZZFRBUlZqT3h6cVA2MQ?oc=5
-- 빌런 연기 권위자 김성규, 생애 첫 MBC 출연 긴장 “청바지 닳고 엄지 부러지겠다”(전참시) (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE1MeDRrTzJmemVFTGZCd1FabjZ0dE9rX095UUQxTjFwTTl2Q2x0OEFwdVFRM3NZdFNMV3FMLUlsZnpHMDk4dHloLUJlRWZDRTNxbWIzX0VocXVEZHZRREdfSGszdU1wSlZ5SE8xSHZZNnFSRVdHdDhBMm1Caw?oc=5
+- 빌런 연기 권위자 김성규, 생애 첫 MBC 출연 긴장 “청바지 닳고 엄지 부러지겠다”(전참시) (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tbmNpSDhzYWVpYlVjY2x0Q294cWtHMFlnVWFhY0hLZFlDd284X1hGNnFyb1NKM0hTXzFtU1BQR2s1UFJtUEFfWFA1NnRTYi01bXdBRkpLMkNNX2dhaU5fVHNuNE1Eb1ZN?oc=5
+- 25회 순간 최고 3.8%…상승세 탄 예능 (브런치) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DcG9XS2t6ZmNMU2tRdzcza3BVZTRSQ0NvMk1kUVlFNEZEMnpFWFZUVDJVdTkydU9TUWlCTzIwRTdIWnU1WGVyOTVCNA?oc=5
 - '말자쇼' 김영희, 눈물의 KBS 첫 연예대상…"후배들에게 희망 됐으면" (연합뉴스) https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxbUc3UDU4OHdMa1V3RXlBRU9UWUxuRGw0cmJzc2xIa1R6Z2xmQl9PSmU3NnpqTEpaX1FjV18za2FQVHZhVngtMnZDcThjeUl0OU9kRnhpTnRUWEnSAWBBVV95cUxNaW5UV05RRDB6dm4wb2VYbU5yUzljd1lnbHkyRXJKNzlZX01tY01YSG9oTnU1MVh3N3FHTEZqbGJrUlN0RUI1djY2MTFjRHBXTldUY1ZDLUktb0lTYlZ2cVk?oc=5
 - 성리, 'KBS 연예대상'서 트로트 동료들과 '무조건' 열창 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IdUEwbDB3RHd1OUxPN2hlMWZNMmE1WjFzVVJQWGpHQTFXTDh1cVNlSVk0SDRUSHpWX1NsU1Z2cmxpRDQ4UlVwVWZVVHhwOE1MTF9iNVVn?oc=5
+- 베일 벗은 새 해리포터 드라마, 원작 팬 호평 속 평단 반응은 엇갈려 (Dosya Haber) https://news.google.com/rss/articles/CBMiZEFVX3lxTE00SVRDNDlQUEljMEo5ZkNLbWwycEhnZDdUYkxMTGNUcXNrTk4tMjB0WTEyMGpwUUpZTHdqWHk4TjdheHR2RHNrRy1lYkZCeXhzOGdWcUVuOEhZWndGN0JYWEJTaFY?oc=5
 - [영상] '말자쇼' 김영희, 'KBS 연예대상' 대상 수상 영예…'론칭 1년 만의 쾌거' (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5iSkVDVWtXaS03WmFIdWdFQWxwQUNRNFYzY21BYUd0X01LNVdDTER5N2pKQm5qWXNsYkZtQlA2Vnkya1BwaGlYWlNQNnROT1FFczRVY0F4R3RNTFpOa2k5NEphVTZJYV83RDRkSTVESGtKMlRK?oc=5
 - 야노시호·이세돌·김재원·이기택, 예능 신인상 수상.. 유재석이 직접 시상 (‘KBS연예대상’) (TV리포트) https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KVFYyRmVzSmY3aTZGN3pyRW9OdU5weHRoWExacHpPa3FkTGtwdnMySTUyeW92RHh2ZzVDekxGWTdua1Z0RUFTSUtwSGdRZGpDbUUwa0N1N2x5NFNEbGfSAWNBVV95cUxQQzN5U0VBTmRqb2lWMTltR05YVThqc2VBdng2Y2xFNl85LTFVbjJyWWtQTHdHM1d4Zl9wcHdJRGFDZ1I3RkVOUlc5SFB3TEdscU9QNDBZelBXVUxNNGROb3I3MW8?oc=5
 - 가비, 결혼·임신 발표 이틀 만.. 올해의 DJ상 겹경사.. 넉넉 드레스로 부푼 배 감췄다 (‘KBS 연예대상’) (TV리포트) https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xdXRObC04a3Q0eUZ2akU4NmFubU1lZTNvVTNqTGtjUUJObDN4Y2lwQzJTVmpfT1FPNTVhTjZjZlVYWGF2MFVIWXl6d1VwclZuLVc4emF5Rmc2UUNlekHSAWNBVV95cUxPbUE1b2R6dkVyMHdvdVdjMV9aQ3ZtQkswNWxIUkFVMGdPbFZyQ08wcWRsMEJTNmZMLXk3R25MOVpCTGt5LWp6X2Q5UnlYbUxmTFpxWkRxR0V1aVpzQmRPTlNJbVU?oc=5
@@ -46,10 +50,6 @@
 - [영상] 심형탁-김준호-곽튜브-랄랄-기욤 외, '슈돌' 아기들의 다사다난 레드카펫(KBS 연예대상) (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE1QX1N3SXQ0TzY5Q2JiZkM0QXl6bFJJQ195R1c2QWFGVEtWMEJ5MnlBSDR1YVExbEFiR0RQZm1VVGsxeGN6akRzUVNaams2Ri0zaUVWeDdVN1pJTGY5c1NSZURoTS1UV2VlVklycmh4OWRYbDFC?oc=5
 - '말자 할매' 김영희, 생애 첫 대상 수상…'KBS 연예대상' 40주년 주인공 됐다[종합] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE81elEzcHJCNDNQYXlOZ3ZMVHBXalNYYnJUTkVYNmJ6TVJYdDVOdzRPbk1Bc19LR2lLTXh0eUNHRV9nRF9haDJ1WDRoUlZXSEp1NXhDdzlTTW1pbDNjNS1pdm9YQl9CNHJER29tdHhvQms?oc=5
 - [KBS 연예대상] '첫 대상' 김영희…그보다 더 묵직했던 '40년 헤리티지'(종합) (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Jc2RxUW1ieURWcXNQdWhaZFhnbU94MHdCNHVFa29US204VmNqRGJ0MXZkUnVNY1BPd1NQMDgyRVd6R3NGYzZqOGVMQlRtUVoxNEFKOVh6cXdLUkhM0gFXQVVfeXFMUERGcWlvSVkwdUVTRHJzY2FPVV9YTFUzcmZEZnBYQVU5N0dscWk4a1VsUGNfLXZkU1V6WjRVQ1ZtdGFjZzQzRHBvZDRZa3NsNi1jbzcxRlVr?oc=5
+- 김영희, 생애 첫 '대상'…감격 눈물 속 "지독하게 외로웠는데" [KBS 연예대상] (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UX3k0Y29jOXJxa0VrSVhMYnQ0enZrdS1qU2pYRk1sSklDZnJrWmFLbDBYcFZyOTdXNVNnN3U5X1VPS1FNLTFjQ1FRZ1paaUdvbGhlTFNMblBQaDlZb1E2dg?oc=5
 - 김영희, 데뷔 16년 만에 ‘KBS 연예대상’…말자 할매의 기적 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE05MFdVT0dkM3VuQmVoT2Uzbm4xTFllZ09PalNsbWFXOGxhVzVKRXo2Y2pBNnQtOFNMeE41Ym93dFNkVzVaeEJ3Q180MUlfSFhDdHpsbQ?oc=5
 - 'KBS연예대상' 김영희 대상, 눈물·콧물 다 쏟았다⋯'살림남2' 프로그램상 [종합] (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3Z1JJVWlTel8ydmZqNGpINDU3akRnZWFBSEZFUThoN0dNN04zRlpSVlZnQ2FnRXhRaDkwTGdYblk2RWNldlJ4Y0hwdTlKNzA?oc=5
-- 김영희, 눈물의 대상 수상 “지독하게 외롭고 힘들었다” (KBS 연예대상) (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nYkk2TDFLdzZWQ2FsRUhfQURTenFFZ256Ni1NSlZxSklPSTBBMlpfVEV4Um5DRXJJdGtiS1VZRTdFRHlWZ0s0NHd3ZXdyVEM3cl9IREJiaUNnNERqQXlhSA?oc=5
-- 김영희, "KBS 연예대상"서 생애 첫 대상…"지독하게 외로웠는데" 오열(종합) (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNUVdMeS1PTkpNY0hSU29DanFwODdnRFR2Sm4wckhVZmpNd2pqYWRVYUh2d01kVmF6blhsUG5BTHVKQjFMZHV5MGI0VjlfcldVY3V2ZUNIdVYteVhmSUZWRFFn?oc=5
-- 황금 시간대 TV 드라마에서 두이훙과 후옌리지를 공포에 떨게 했던 그 캐릭터의 초상. (Vietnam.vn) https://news.google.com/rss/articles/CBMipwFBVV95cUxQVS1sbDMxejZzRk0wRGxrdjJkTmVpRTdHMDctOGRWX2N5TmJUaGxlb0htaG1oXzE5YlFTWFNFbHVtUklRV3RFaWs3WmZWUUtSdzFUN3BYbDZ5Y2NYbjZ2ejg1NDhoUFM4UURiQ2x6a2JNVUFFd0hkYWtmQUk3Mi0zRGlGLUxGaXNWdXZrN1BUQ0MxOFBkeHFZbmZOZ1gydHQzVXNhak9kUQ?oc=5
-- "누구보다 날 미워했다"..김영희, 눈물의 '대상' [2026 KBS 연예대상][종합] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1oY3ZXdml0QTVEcUl4VDhGd0lYTjRmeExMOE9JWm1MS0MtNFZKWmduX2VoTlQ0SHBjalc4c3JaZ09fZnRuRmdSUUlPcm1TMmVoSVlOZDZyRjJwTmZQUjFaRDRTTzBndDYtWG5nWGdXWEhXZUE?oc=5
-- ［종합］‘2026 KBS 연예대상’ 김영희, 생애 첫 대상 수상..“후배들 희망 됐으면” (브레이크뉴스) https://news.google.com/rss/articles/CBMiQkFVX3lxTE5pRVZsQjVBU25FRGtHZWVxcGlvbDU0QmZKeDVLelVyTkIxdTlHWUhacVJhNzBBVUllbXdkMGN5T19qQQ?oc=5

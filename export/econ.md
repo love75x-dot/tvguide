@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-26 21:08 (한국 시간)
+갱신: 2026-12-26 22:10 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 32곳)
    - 김포 10대 뉴스 절반이 교통… GTX -D·2호선 1위 https://www.newscj.com/news/articleView.html?idxno=3460832
@@ -21,11 +21,11 @@
    - 국회 조희대 탄핵소추단 “업무추진비 30배 급증”…헌재에 자료 24건 요... https://www.kyeonggi.com/article/20261226580100
    - 탄핵소추단, '격려금·업추비' 의혹 입증 나서…헌재에 사실조회 등 24건... https://www.gokorea.kr/news/articleView.html?idxno=890607
    - 曺탄핵소추단, “‘격려금·업추비’ 위법성 입증할 것”…사실조회 등... https://www.dt.co.kr/article/12102436?ref=naver
-6. **8개월 최저** (언론사 18곳)
+6. **8개월 최저** (언론사 16곳)
    - 코스피 외국인 비중 8개월만 최저…'팔자' 지속 http://www.yonhapnewstv.co.kr/news/MYH202612261835047rI
    - 코스피 외국인 비중 8개월 만에 최저…반도체주 집중 http://www.segyebiz.com/newsView/20261226503684?OutUrl=naver
    - 삼전닉스 털어낸 외국인… 코스피 비중 8개월 만에 최저 https://www.edaily.co.kr/News/Read?newsId=01387446645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-7. **코스피** (언론사 32곳)
+7. **코스피** (언론사 28곳)
    - 트럼프 통상압박·재긴축 속 미 증시·코스피 변동성 확대 http://www.breaknews.com/1264233
    - 코스피 외국인 비중 8개월만 최저…'팔자' 지속 http://www.yonhapnewstv.co.kr/news/MYH202612261835047rI
    - 코스피 외인 비중 4월 이후 최저...반도체 투심 영향 https://www.ytn.co.kr/_ln/0102_202612261636382559
@@ -37,7 +37,7 @@
    - "한은 이전, 춘천은 되고 세종은 안 되나" 하루 SNS 8건 올린 李…曺 탄... https://www.ajunews.com/view/20261226194318085
    - "'한은 춘천 이전 공약' 국민의힘, 세종은 반대…왜 안되나" http://www.newsfc.co.kr/news/articleView.html?idxno=83435
    - 공공기관 대이동…세종 전세난·서울 공급 변수 http://www.yonhapnewstv.co.kr/news/MYH20261226182355cIZ
-10. **반도체** (언론사 15곳)
+10. **반도체** (언론사 14곳)
    - 코스피 외인 비중 4월 이후 최저...반도체 투심 영향 https://www.ytn.co.kr/_ln/0102_202612261636382559
    - [피플H] ①" 코스피 좌우하는 반도체…AI 투자 다음 주자는 CPU" http://www.hansbiz.co.kr/news/articleView.html?idxno=898479
    - 반도체에 등 돌린 투심… 코스피 외국인 지분율 8개월래 최저 https://www.ebn.co.kr/news/articleView.html?idxno=1735228
@@ -49,10 +49,20 @@
 - 부산 기장군, 전 군민에 30만원 지급... 내년 2월 1일부터 신청 (마감 2027-04-02) http://www.newskr.kr/news/articleView.html?idxno=109272
 
 ## 최근 24시간 소식
+- [탐사보도 뉴스프리즘] 꿈꾸던 2026년이었나요…직접 들어본 병오년 소... (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261225164437myN
+- “유아차 접지 않고 타려면”…지하철 엘리베이터 동선 찾는 순서 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=430951
+- 담양군, '2년 연속 재정 인센티브'... 민생경제 지원 행정력 입증 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=521861
+- [2026 결산 | 노동·인권] 노동 제도는 진전, 불평등은 여전…생명·인권... (cpbc.co.kr) https://news.cpbc.co.kr/article/1177989?division=NAVER
+- [안광섭 AI 진테제] 클로드 사용 차단이 위험한 이유 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261226213825
+- 강원 아파트값 2년 연속 하락…내년 전망은? (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748909&ref=A
+- "자녀에게 덮어놓고 1억 줬다간"…'착한 부모' 노후에 빈털터리 될 수도 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01482566645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 울산 동구, 정부 평가서 재정 인센티브 2억원 확보 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1076167
+- 1256회 로또당첨번호조회, 1등 15게임 20억…자동 12게임·경기 5게임 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16310152
 - [주간 불교] 대원 스님, 성파 종정 첫 예방·동대 총장 후보 3명 확정 (bulkyo21.com) http://www.bulkyo21.com/news/articleView.html?idxno=66025
 - 몸값은 뚝, 수익률은 역대 최고…오피스텔 투자 괜찮나 (mk.co.kr) https://www.mk.co.kr/article/12242339
 - 쏟아지는 매도 주문 받아줄 증시 ‘구원투수’ [무엇이든 물어보세요, ... (mk.co.kr) https://www.mk.co.kr/article/12237826
 - 엔저 타고 일본행 급증…인기 절정 '후쿠오카' vs 떠오르는 '기타큐슈' ... (hankyung.com) https://www.hankyung.com/article/202612240395g
+- 日 여행 밥 먹듯이 가는 한국인들…요즘 눈독 들이는 '이곳' [신용현의... (hankyung.com) https://www.hankyung.com/article/202612240395g
 - 28일, 삼성전자 배당 마지막 기회…살까말까 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=318596
 - 송파구, 31일 석촌호수서 2027년 새해맞이 카운트다운 (siminilbo.co.kr) https://siminilbo.co.kr/news/newsview.php?ncode=1160307853403594
 - 서울 아파트값 4주 연속 하락…강남지역 197주 만에 최대 낙폭 (betanews.net) https://www.betanews.net/article/view/beta202612250018
@@ -69,13 +79,3 @@
 - [나눔] 이랜드복지재단, 한부모 가정 '보금자리 마련' 外 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792760
 - 국회 조희대 탄핵소추단 “업무추진비 30배 급증”…헌재에 자료 24건 요... (kyeonggi.com) https://www.kyeonggi.com/article/20261226580100
 - 다주택자 양도세 중과 2년간 완화…월세 세액공제 한도 1400만원 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=890616
-- 서울 신축 아파트, 구축보다 7.7% 비싸…서초 2.33배·중구는 역 (betanews.net) https://www.betanews.net/article/view/beta202612260005
-- "철근 안 빼먹었나 확인해 볼까" AI로 순살자이 사태 미리 막는다 (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238414
-- [국회는 뭐하지] 국회도서관 보물1호 탄생, 국회의정연수원 청년리더십... (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=331407
-- 빚투 다시 고개…신용융자 잔고 26조372억원, 15거래일 연속 증가 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=890615
-- "한은 이전, 춘천은 되고 세종은 안 되나" 하루 SNS 8건 올린 李…曺 탄... (ajunews.com) https://www.ajunews.com/view/20261226194318085
-- 빅테크 2000억弗·애플 20억弗…WSJ "애플 주가 버팀목은 '절제'" (news1.kr) https://www.news1.kr/world/usa-canada/6399158
-- 눌러도 사라지지 않은 기름값…나라 곳간에 날아온 2조 청구서 (segye.com) https://www.segye.com/newsView/20261225505449?OutUrl=naver
-- ㈜연한훼미리, 산들바다지역아동센터에 임직원이 모은 성금 기탁 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261226500192
-- “산비탈 마을과 전철역을 잇는다”…메데인 메트로케이블 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=430891
-- "조희대 비위, 위헌 못지않게 중대… 고가 식대 낮추려 참석자 부풀려" (skyedaily.com) https://m.skyedaily.com/news_view.html?ID=316768

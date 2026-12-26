@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-26 11:53 (한국 시간)
+갱신: 2026-12-26 12:10 (한국 시간)
 ## 지금 뜨는 요리
 - **갈비찜** (편스토랑)
 - **홍게미역국** (편스토랑)
@@ -25,4 +25,3 @@
 - 편스토랑 이정현 잡채·아이돌 갈비찜·홍게미역국 레시피 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612240331
 - 편스토랑 이정현, 아일릿 위해 관리식 요리 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16308620
 - 감자 얇게 썰어 머핀 틀에 넣었더니…435만명이 본 레시피 의 정체 (ajunews.com) https://www.ajunews.com/view/20261223133136297
-- 배우 아니고 셰프였나…차승원, 제육-김찌-김볶 동시 완성 ' 레시피 공개... (atstar1.com) http://www.atstar1.com/news/articleView.html?idxno=6042289

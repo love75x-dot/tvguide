@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-26 11:53 (한국 시간)
+갱신: 2026-12-26 12:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **전기차** (언론사 46곳)
    - 유럽 전기차 판매 첫 300만 대 돌파…내연기관차 시장 위축 https://www.g-enews.com/view.php?ud=202612261038326782112616b072_1
@@ -7,8 +7,8 @@
    - 주인 자는 사이 몰래 충전하고 돌아온다…BMW의 기발한 전기차 특허 https://www.thedrive.co.kr/news/newsview.php?ncode=1065621161646165
 2. **현대차** (언론사 39곳)
    - 자율주행 시범지구 지정권 얻은 제주… 현대차·쏘카와 운행 확대 추진 https://www.fnnews.com/news/202612260852039362
-   - 현대차, 팰리세이드 결함 언제 확인했나…미국 리콜 결정에도 국내 공고... https://www.greened.kr/news/articleView.html?idxno=358676
    - 방산 레버리지 22.8% 누적 상승…현대차 ETF 강세 http://www.kjdaily.com/article.php?aid=1798242971696354276
+   - 현대차, 팰리세이드 결함 언제 확인했나…미국 리콜 결정에도 국내 공고... https://www.greened.kr/news/articleView.html?idxno=358676
 3. **자율주행** (언론사 27곳)
    - 테슬라 '무인 자율주행 ' 사이버캡, 개인 소유주에 첫 인도 https://biz.sbs.co.kr/article_hub/20000355073?division=NAVER
    - 로봇· 자율주행 에 미래 건 현대차그룹…정의선 2년 연속 CES행에 쏠리는... https://www.ddaily.co.kr/page/view/2026122321495860815
@@ -50,14 +50,14 @@
    - [속보] 무면허 오토바이 음주운전 충돌사고 낸 뒤 소주 ‘술타기’ 집행... http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261226.99099008620
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 95곳)
+1. **해킹** (언론사 94곳)
+   - 싱가포르 공공의료그룹 해킹…주민 110만 명 개인정보 노출, "AI 도구 악... https://www.jemin.com/news/articleView.html?idxno=855291
    - [한국경제 판 바뀌었다④] 해킹 공화국, 대한민국 https://www.econovill.com/news/articleView.html?idxno=761686
    - 일본 정부, 해킹 대응 최고 화이트해커 집단 'WISH' 창설 https://zdnet.co.kr/view/?no=20261226111754
-   - 日 골프협회 해킹 으로 1만 2400명 선수 개인정보 유출 https://www.newspim.com/news/view/20261226000039
-2. **반도체** (언론사 21곳)
+2. **반도체** (언론사 22곳)
+   - 기업 신용도 양극화…조선·방산· 반도체 웃고 석화·이차전지 울상 https://www.g-enews.com/view.php?ud=202612261206126652112616b072_1
+   - 美 '中 반도체 수출규제'에 韓 긴장…산업부, 긴급 대응 나서 https://www.newspim.com/news/view/20261224001115
    - 늘어난 무역흑자 96.3%가 메모리 반도체 …빼면 5년 연속 적자 https://news-s.kr/view.html?id=L26122611171537e4
-   - 반도체 막는 미국 vs 희토류 쥔 중국 … 무역휴전 속 패권전쟁 https://biz.newdaily.co.kr/site/data/html/2026/12/26/2026122650006.html
-   - 비중국 공급망 앞세운 OCI.. 반도체 소재 매출 2028년 4300억 전망 https://kpenews.com/View.aspx?No=4374845
 3. **뚫렸다 86만명** (언론사 9곳)
    - AI 활용 해킹 에 여행자 세관신고 웹 뚫렸다…"약 86만명 정보 노출 추정... http://www.newsroad.co.kr/news/articleView.html?idxno=70279
    - [속보] 관세청 세관신고 웹도 뚫렸다⋯86만명 여권번호 등 유출 추정 http://www.inews24.com/view/9992107
@@ -76,6 +76,7 @@
    - 4대 금융지주, '포용금융·AI 보안 '으로 내년 판 다시 짠다 http://www.newsroad.co.kr/news/articleView.html?idxno=70280
 
 ## 최근 자동차·오토바이 소식
+- 성탄절 선물로 로봇장난감 사왔는데…안타까운 장흥 삼남매 참변 (yna.co.kr) https://www.yna.co.kr/view/AKR20261226028100054?input=1195m
 - 테슬라 '무인 자율주행 ' 사이버캡, 개인 소유주에 첫 인도 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355073?division=NAVER
 - 공급 부족에 납기 9달 밀려..삼성전기, 부산에 MLCC 증설 (kpenews.com) https://kpenews.com/View.aspx?No=4374852
 - 테슬라 사이버캡, 美 요금 기준 100㎞ 전기료 2800원 (g-enews.com) https://www.g-enews.com/view.php?ud=20261226114223499a1f309431_1
@@ -95,16 +96,20 @@
 - '일하는 AI' 뜬다…CES에 주목하는 증권가 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01230006645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 로봇· 자율주행 에 미래 건 현대차그룹…정의선 2년 연속 CES행에 쏠리는... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122321495860815
 - 무면허 오토바이 음주운전 30대男… 소주 한병 ‘술타기’로 집행유예 (kmib.co.kr) https://www.kmib.co.kr/article/20261226500024
-- 테슬라 '사이버캡' 첫 일반 판매...유튜버 삭발 내기가 배경? (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612260953436929
 
 ## 최근 IT 소식
+- 기업 신용도 양극화…조선·방산· 반도체 웃고 석화·이차전지 울상 (g-enews.com) https://www.g-enews.com/view.php?ud=202612261206126652112616b072_1
+- 병력난에 군부대 경비 외주화…총기 없는 민간 인력, 안보 공백 우려 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=582627&class=33&grp=
+- 싱가포르 공공의료그룹 해킹…주민 110만 명 개인정보 노출, "AI 도구 악... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855291
 - [1346호 ER커버스토리 도비라] 한국경제 판 바뀌었다 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761937
 - [한국경제 판 바뀌었다④] 해킹 공화국, 대한민국 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761686
 - [한국경제 판 바뀌었다②] 돈의 흐름이 바뀌었다…금융, AI·자본시장 중... (econovill.com) https://www.econovill.com/news/articleView.html?idxno=761068
+- 美 '中 반도체 수출규제'에 韓 긴장…산업부, 긴급 대응 나서 (newspim.com) https://www.newspim.com/news/view/20261224001115
 - ‘실패작’ 래빗 R1의 반전 카드…막대그림이 앱 된다 (coinreaders.com) http://coinreaders.com/281305
 - “할인할 때 먹거리 쟁여야죠” …영국의 씁쓸한 연말 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01292326645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 40살에 주식 시작해 7년 만에 16억…48세에 퇴사한 日공무원 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01295606645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 일본 정부, 해킹 대응 최고 화이트해커 집단 'WISH' 창설 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261226111754
+- 일본 정부, 해킹 대응 화이트해커 집단 'WISH' 창설 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261226111754
 - 전국을 덮친 한파…집 안에서도 얼어가는 사람들 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=328682
 - 삼성 130인치·LG 116인치…초대형 TV 경쟁 가열 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612260019
 - 증권사 문턱 낮아지자 고개 든 '빚투'…신용융자 26조 재돌파 (ftoday.co.kr) http://www.ftoday.co.kr/news/articleView.html?idxno=372911
@@ -113,8 +118,3 @@
 - 삼성전자 '더퍼스트룩'서 휴머노이드 로봇 2종 시연…K팝 댄스·전구 교... (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=908145
 - 일본골프협회 선수 1만여 명 정보 털렸다…전번·계좌까지 싹 (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5238352
 - 日 골프협회 해킹 으로 1만 2400명 선수 개인정보 유출 (newspim.com) https://www.newspim.com/news/view/20261226000039
-- 커지는 해킹 · 정보유출 …5대 손보사 사이버보험료 ↑ (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898471
-- 울산 오전 11시 한파주의보 해제…인명·시설 피해 없어 (newsis.com) https://www.newsis.com/view/NISX20261226_0003924301
-- " 아이폰 18· 아이폰 18e 꼭 닮았네"…나란히 놓인 모형 사진 유출 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261226071244
-- 씽스에 챗GPT 연결…기존 목록 읽기는 맥만 된다 (coinreaders.com) http://coinreaders.com/281301
-- 사카나 푸구 맥스 v2 무료…AI 여럿이 한 답 만든다 (coinreaders.com) http://coinreaders.com/281303

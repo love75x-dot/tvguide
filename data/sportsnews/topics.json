@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:53:37.234110+09:00",
+ "updated": "2026-12-26T12:10:54.960607+09:00",
  "topics": [
   {
    "name": "손흥민",
@@ -46,7 +46,7 @@
   {
    "name": "이강인",
    "kind": "축구",
-   "count": 58,
+   "count": 59,
    "angles": [
     "경기 결과",
     "이적·계약",
@@ -54,6 +54,12 @@
     "대표팀"
    ],
    "items": [
+    {
+     "title": "번뜩이는 이강인 , 아쉬운 기복… 西 매체 “90분 내내 영향력 유지 어려...",
+     "link": "https://www.sportsworldi.com/newsView/20261226502616",
+     "t": "2026-12-26T12:08:00+09:00",
+     "by": "sportsworldi.com"
+    },
     {
      "title": "\"한 시즌 10골 넣은 적 없다\" 따끔 지적, 이강인 '2027년 과제' 받았다.....",
      "link": "http://www.osen.co.kr/article/G1112928128",
@@ -77,19 +83,13 @@
      "link": "https://www.mydaily.co.kr/page/view/2026122608375283457",
      "t": "2026-12-26T11:32:00+09:00",
      "by": "mydaily.co.kr"
-    },
-    {
-     "title": "스페인 매체, 이강인 냉정 평가...\"기복있어 90분 내내 영향력 유지 못 ...",
-     "link": "https://www.ytn.co.kr/_ln/0107_202612261046381624",
-     "t": "2026-12-26T10:46:00+09:00",
-     "by": "ytn.co.kr"
     }
    ]
   },
   {
    "name": "김민재",
    "kind": "축구",
-   "count": 42,
+   "count": 44,
    "angles": [
     "대표팀",
     "경기 결과",
@@ -97,6 +97,18 @@
     "이적·계약"
    ],
    "items": [
+    {
+     "title": "\"이번 시즌 승자\" 김민재 결국 해냈다! 獨 언론 전반기 성적표 공개→'...",
+     "link": "https://www.xportsnews.com/article/2232448",
+     "t": "2026-12-26T12:05:00+09:00",
+     "by": "xportsnews.com"
+    },
+    {
+     "title": "김민재 , 故이선균 3주기 앞두고 전한 먹먹함…\"두려움과 분노 여전해\"",
+     "link": "https://www.news1.kr/entertain/celebrity-topic/6399000",
+     "t": "2026-12-26T12:02:00+09:00",
+     "by": "news1.kr"
+    },
     {
      "title": "김민재 , 故 이선균 3주기 추모…\"같은 시간에 살아 있어\"",
      "link": "https://www.newsis.com/view/NISX20261226_0003924288",
@@ -114,18 +126,6 @@
      "link": "https://www.newsen.com/news_view.php?uid=202612261108412410",
      "t": "2026-12-26T11:09:00+09:00",
      "by": "newsen.com"
-    },
-    {
-     "title": "김민재 , 故 이선균 사망 전날 통화 \"제주 온다고 했는데\"",
-     "link": "http://www.stoo.com/article.php?aid=110554236003",
-     "t": "2026-12-26T11:08:00+09:00",
-     "by": "stoo.com"
-    },
-    {
-     "title": "김민재 , 故이선균 사망 하루전 '마지막 통화' 공개..\"연극 같이하자고\"...",
-     "link": "http://www.osen.co.kr/article/G1112928121",
-     "t": "2026-12-26T10:56:00+09:00",
-     "by": "osen.co.kr"
     }
    ]
   },
@@ -586,6 +586,47 @@
    ]
   },
   {
+   "name": "허훈",
+   "kind": "농구",
+   "count": 9,
+   "angles": [
+    "경기 결과",
+    "부상"
+   ],
+   "items": [
+    {
+     "title": "'27점 원맨쇼' 허훈, 햄스트링 파열은 피했다…26일 친정팀 KT전 출전 재...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855290",
+     "t": "2026-12-26T12:04:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "[ 프로농구 ] '부상 악재' KCC 허훈, 햄스트링 파열 없어…KT전 출전은 재...",
+     "link": "https://www.newspim.com/news/view/20261226000030",
+     "t": "2026-12-26T10:26:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "'허훈 27점·킹 더블더블' 부산 KCC, 원주 DB 101-84 완파… 프로농구 2연...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854973",
+     "t": "2026-12-24T21:48:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "루이스 킹 수비 미쳤다, 25점 폭발하며 KCC 완승 견인, 허훈 명품 스텝백...",
+     "link": "https://www.mydaily.co.kr/page/view/2026122421381452891",
+     "t": "2026-12-24T21:39:00+09:00",
+     "by": "mydaily.co.kr"
+    },
+    {
+     "title": "'허훈 27점→킹 25점' 부산 KCC, 원주 DB 101-84 제압…'드완 에르난데스...",
+     "link": "https://www.sportschosun.com/basketball/2026-12-24/202612240100143640010768",
+     "t": "2026-12-24T21:36:00+09:00",
+     "by": "sportschosun.com"
+    }
+   ]
+  },
+  {
    "name": "노시환",
    "kind": "야구",
    "count": 8,
@@ -623,47 +664,6 @@
      "link": "https://www.sportschosun.com/baseball/2026-12-23/202612230100137930010306",
      "t": "2026-12-23T17:52:00+09:00",
      "by": "sportschosun.com"
-    }
-   ]
-  },
-  {
-   "name": "허훈",
-   "kind": "농구",
-   "count": 8,
-   "angles": [
-    "경기 결과",
-    "부상"
-   ],
-   "items": [
-    {
-     "title": "[ 프로농구 ] '부상 악재' KCC 허훈, 햄스트링 파열 없어…KT전 출전은 재...",
-     "link": "https://www.newspim.com/news/view/20261226000030",
-     "t": "2026-12-26T10:26:00+09:00",
-     "by": "newspim.com"
-    },
-    {
-     "title": "'허훈 27점·킹 더블더블' 부산 KCC, 원주 DB 101-84 완파… 프로농구 2연...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854973",
-     "t": "2026-12-24T21:48:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "루이스 킹 수비 미쳤다, 25점 폭발하며 KCC 완승 견인, 허훈 명품 스텝백...",
-     "link": "https://www.mydaily.co.kr/page/view/2026122421381452891",
-     "t": "2026-12-24T21:39:00+09:00",
-     "by": "mydaily.co.kr"
-    },
-    {
-     "title": "'허훈 27점→킹 25점' 부산 KCC, 원주 DB 101-84 제압…'드완 에르난데스...",
-     "link": "https://www.sportschosun.com/basketball/2026-12-24/202612240100143640010768",
-     "t": "2026-12-24T21:36:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "무릎 까져도 뛴다, 허훈 27P 폭발…KCC, DB전 101-84 승리",
-     "link": "https://www.sportsworldi.com/newsView/20261224515924",
-     "t": "2026-12-24T21:34:00+09:00",
-     "by": "sportsworldi.com"
     }
    ]
   },
@@ -899,6 +899,41 @@
    ]
   },
   {
+   "name": "김하성",
+   "kind": "야구",
+   "count": 4,
+   "angles": [
+    "이적·계약",
+    "부상"
+   ],
+   "items": [
+    {
+     "title": "김하성 75% 삭감·롯데는 170억 투자…스포츠계 뼈아픈 계약들 [머니볼]",
+     "link": "https://www.dailian.co.kr/news/view/1732151/?sc=Naver",
+     "t": "2026-12-26T12:12:00+09:00",
+     "by": "dailian.co.kr"
+    },
+    {
+     "title": "김도영이 97이종범·14강정호·20 김하성 을 바라본다? 그러면 이것은 사실...",
+     "link": "https://www.mydaily.co.kr/page/view/2026122606035389518",
+     "t": "2026-12-26T06:10:00+09:00",
+     "by": "mydaily.co.kr"
+    },
+    {
+     "title": "\" 김하성 ? 최악의 계약 맞지, 그런데…\" 美 매체 이것도 지적했다",
+     "link": "https://www.xportsnews.com/article/2232196",
+     "t": "2026-12-26T01:01:00+09:00",
+     "by": "xportsnews.com"
+    },
+    {
+     "title": "'美서 2년간 22승' 37세 日 에이스, 결국 친정팀 복귀… 이정후 ·김하성도...",
+     "link": "http://www.osen.co.kr/article/G1112927224",
+     "t": "2026-12-25T11:12:00+09:00",
+     "by": "osen.co.kr"
+    }
+   ]
+  },
+  {
    "name": "T1",
    "kind": "기타 종목",
    "count": 3,
@@ -949,35 +984,6 @@
      "link": "https://www.xportsnews.com/article/2232147",
      "t": "2026-12-25T12:00:00+09:00",
      "by": "xportsnews.com"
-    }
-   ]
-  },
-  {
-   "name": "김하성",
-   "kind": "야구",
-   "count": 3,
-   "angles": [
-    "이적·계약",
-    "부상"
-   ],
-   "items": [
-    {
-     "title": "김도영이 97이종범·14강정호·20 김하성 을 바라본다? 그러면 이것은 사실...",
-     "link": "https://www.mydaily.co.kr/page/view/2026122606035389518",
-     "t": "2026-12-26T06:10:00+09:00",
-     "by": "mydaily.co.kr"
-    },
-    {
-     "title": "\" 김하성 ? 최악의 계약 맞지, 그런데…\" 美 매체 이것도 지적했다",
-     "link": "https://www.xportsnews.com/article/2232196",
-     "t": "2026-12-26T01:01:00+09:00",
-     "by": "xportsnews.com"
-    },
-    {
-     "title": "'美서 2년간 22승' 37세 日 에이스, 결국 친정팀 복귀… 이정후 ·김하성도...",
-     "link": "http://www.osen.co.kr/article/G1112927224",
-     "t": "2026-12-25T11:12:00+09:00",
-     "by": "osen.co.kr"
     }
    ]
   },

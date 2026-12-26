@@ -1,8 +1,8 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-26 11:53 (한국 시간)
+갱신: 2026-12-26 12:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **독감** (질환·증상, 기사 49건) · 많이 다룬 방향: 부작용, 에 좋은
-- **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
+- **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
 - **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법
 - **염증** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 효능
 - **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
@@ -18,6 +18,10 @@
 - **우유** (식품·제철, 기사 4건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 난임 남성, 암·당뇨병에도 취약⋯고환암 위험 2배 (kormedi.com) https://kormedi.com/?p=2931545
+- “생리는 하는데 갱년기 증상이?”… 중년 여성에 나타난 변화, 알고 보... (kormedi.com) https://kormedi.com/?p=2924245
+- 신장암, 이제 ‘부분절제’로…신장 기능은 지킨다 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612261158013?pt=nv
+- "커피 하루 몇 잔이 적당할까?"… 뇌졸중 위험 가장 낮은 섭취량은 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71888
 - [건강 100세를 위하여] 당뇨발의 시작, 작은 상처일 수도 (ggmedinews.com) http://www.ggmedinews.com/news/articleView.html?idxno=7168
 - 항암치료 중 연말 모임, 어디까지 괜찮을까 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612261126003?pt=nv
 - 노로바이러스 환자 7주 연속 증가…굴 안 먹어도 감염, 증상·잠복기·예... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16309740
@@ -44,7 +48,3 @@
 - 새해 다짐은 다이어트 부터…식품업계, '작심삼일' 수요 잡기 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026122412245411467
 - [요즘 북한은] “양파·무로 건강관리”…현대식 채소상점도 소개 외 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748768&ref=A
 - “혈압 혈당 걱정된다면 근육도 챙겨야”… 닭고기 말고 먹기 좋은 ‘이... (kormedi.com) https://kormedi.com/?p=2930901
-- 다큐프라임, 연골 건강과 콘드로이친 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612260043
-- 장윤정, 콜레스테롤 수치 낮추려 “1년 안 먹었다”는 음식… 뭐야? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302008.html
-- 한 잔 마셔도 얼굴 붉어진다면…혈액순환 아닌 ‘이 암’ 위험 신호 (joongang.co.kr) https://www.joongang.co.kr/article/25490945
-- 건강 챙기려 먹은 영양제가 오히려 몸에 독?[콕! 건강 ] (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122411055296478

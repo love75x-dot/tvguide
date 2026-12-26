@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-26T08:11:34.040165+09:00",
+ "updated": "2026-12-26T09:11:00.939659+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 95,
+   "count": 93,
    "items": [
+    {
+     "title": "연쇄 해킹에 성장 기회 맞은 K 보안 ...내수 한계 넘을까",
+     "link": "https://news.mtn.co.kr/article/2026122608371595305",
+     "t": "2026-12-26T09:02:00+09:00",
+     "by": "mtn.co.kr"
+    },
+    {
+     "title": "금융권 연쇄 해킹 에…유럽도 미국도 '속수무책'",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261226083622AvG",
+     "t": "2026-12-26T08:37:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
     {
      "title": "유럽 덮친 냉장고 해킹…국내 마트 냉장고는 안전할까",
      "link": "https://www.dongascience.com/news/view/81518",
@@ -22,54 +34,6 @@
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=890589",
      "t": "2026-12-26T07:52:00+09:00",
      "by": "gokorea.kr"
-    },
-    {
-     "title": "일본골프협회 웹사이트 해킹 …선수 1만2천명 개인정보 유출",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309609",
-     "t": "2026-12-26T07:30:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "관세청 세관신고 웹 해킹 에 86만명 정보 유출 추정…AI 공격 정황까지",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890580",
-     "t": "2026-12-26T07:16:00+09:00",
-     "by": "gokorea.kr"
-    }
-   ]
-  },
-  {
-   "name": "사이버",
-   "count": 18,
-   "items": [
-    {
-     "title": "해킹 에 사이버 보험 시장 커지는데··· 개인정보 배상책임보험료는 감...",
-     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262787",
-     "t": "2026-12-25T23:02:00+09:00",
-     "by": "womaneconomy.co.kr"
-    },
-    {
-     "title": "[단독] 네이버 클라우드 사이버 공격‥고객사 정보 유출",
-     "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003220_37004.html",
-     "t": "2026-12-25T20:21:00+09:00",
-     "by": "imnews.imbc.com"
-    },
-    {
-     "title": "사이버 고속도로 뚫린 한국…\"해커들에게 좋은 먹잇감\"",
-     "link": "https://www.hankyung.com/article/2026122524191",
-     "t": "2026-12-25T18:12:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "사이버 고속도로 깔린 한국…\"해커들에게 최적의 먹잇감\"",
-     "link": "https://www.hankyung.com/article/2026122524191",
-     "t": "2026-12-25T18:12:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210496",
-     "t": "2026-12-25T17:28:00+09:00",
-     "by": "dailysecu.com"
     }
    ]
   },
@@ -110,6 +74,78 @@
    ]
   },
   {
+   "name": "사이버",
+   "count": 17,
+   "items": [
+    {
+     "title": "해킹 에 사이버 보험 시장 커지는데··· 개인정보 배상책임보험료는 감...",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262787",
+     "t": "2026-12-25T23:02:00+09:00",
+     "by": "womaneconomy.co.kr"
+    },
+    {
+     "title": "[단독] 네이버 클라우드 사이버 공격‥고객사 정보 유출",
+     "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003220_37004.html",
+     "t": "2026-12-25T20:21:00+09:00",
+     "by": "imnews.imbc.com"
+    },
+    {
+     "title": "사이버 고속도로 뚫린 한국…\"해커들에게 좋은 먹잇감\"",
+     "link": "https://www.hankyung.com/article/2026122524191",
+     "t": "2026-12-25T18:12:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "사이버 고속도로 깔린 한국…\"해커들에게 최적의 먹잇감\"",
+     "link": "https://www.hankyung.com/article/2026122524191",
+     "t": "2026-12-25T18:12:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "[단독] 네이버클라우드, 12월 23일 사이버 침해사고 발생…KISA 조사 착수",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210496",
+     "t": "2026-12-25T17:28:00+09:00",
+     "by": "dailysecu.com"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 16,
+   "items": [
+    {
+     "title": "트럼프, 대중 반도체 수출통제법 서명 방침…중국은 보복 경고",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793220",
+     "t": "2026-12-26T09:10:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "[딥:뷰] 美 데이터센터 건설 차질 확산…삼성·SK하이닉스 AI 반도체 수...",
+     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89758",
+     "t": "2026-12-26T09:00:00+09:00",
+     "by": "pointe.co.kr"
+    },
+    {
+     "title": "\"속도만으론 부족해\"…AI 반도체 , '저전력'으로 전선 확장[칩톡]",
+     "link": "https://view.asiae.co.kr/article/2026122411450344483",
+     "t": "2026-12-26T09:00:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "AI 반도체 가 키우는 후공정 시장…하나마이크론 성장 기회 확대",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517958",
+     "t": "2026-12-26T09:00:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
+     "title": "헤지펀드, 반도체 비중 반년 새 19%→9%로 절반 축소…빠진 자금은 헬스...",
+     "link": "https://www.g-enews.com/view.php?ud=202612260544217751fbbec65dfb_1",
+     "t": "2026-12-26T07:04:00+09:00",
+     "by": "g-enews.com"
+    }
+   ]
+  },
+  {
    "name": "연말연시",
    "count": 13,
    "items": [
@@ -146,45 +182,15 @@
    ]
   },
   {
-   "name": "반도체",
-   "count": 15,
-   "items": [
-    {
-     "title": "헤지펀드, 반도체 비중 반년 새 19%→9%로 절반 축소…빠진 자금은 헬스...",
-     "link": "https://www.g-enews.com/view.php?ud=202612260544217751fbbec65dfb_1",
-     "t": "2026-12-26T07:04:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "엔비디아 AI 칩 이란까지 흘러갔다…미국 반도체 통제망 허점 드러나",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855229",
-     "t": "2026-12-26T06:14:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "삼성·SK하이닉스, 코스피 예상 순이익 72% 차지…2027년 반도체 3465조 ...",
-     "link": "https://www.g-enews.com/view.php?ud=202612251816313857fbbec65dfb_1",
-     "t": "2026-12-26T03:26:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "[단독] \" 반도체 는 성과급 13배라는데\"… 공채 10명중 3명이 중고신입",
-     "link": "https://www.mk.co.kr/article/12243020",
-     "t": "2026-12-25T17:33:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "307조원 몰린 미국 IPO 시장…한미 반도체 ·HD현대일렉트릭 주목",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517923",
-     "t": "2026-12-25T17:14:00+09:00",
-     "by": "pinpointnews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "트럼프",
    "count": 12,
    "items": [
+    {
+     "title": "트럼프, 대중 반도체 수출통제법 서명 방침…중국은 보복 경고",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793220",
+     "t": "2026-12-26T09:10:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "트럼프 오락가락 행보에 … 미중 무역휴전 연장 의미 퇴색",
      "link": "https://www.mk.co.kr/article/12243010",
@@ -208,12 +214,6 @@
      "link": "https://www.hani.co.kr/arti/international/america/1293703.html",
      "t": "2026-12-25T15:54:00+09:00",
      "by": "hani.co.kr"
-    },
-    {
-     "title": "트럼프 \" 반도체 수출통제 법안 서명할 것\"... 중국 반발",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297341&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-25T15:32:00+09:00",
-     "by": "ohmynews.com"
     }
    ]
   }

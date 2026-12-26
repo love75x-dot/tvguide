@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T08:11:34.040165+09:00",
+ "updated": "2026-12-26T09:11:00.939659+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 99,
+   "count": 97,
    "angles": [
     "절약"
    ],
@@ -44,7 +44,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 63,
+   "count": 56,
    "angles": [
     "절약",
     "주의"
@@ -85,7 +85,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 52,
+   "count": 51,
    "angles": [
     "주의",
     "절약"
@@ -206,7 +206,7 @@
   {
    "name": "트리",
    "kind": "인테리어·가구",
-   "count": 7,
+   "count": 6,
    "angles": [],
    "items": [
     {
@@ -238,44 +238,6 @@
      "link": "https://www.tenasia.co.kr/article/2026122385964",
      "t": "2026-12-23T18:01:00+09:00",
      "by": "tenasia.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "단열",
-   "kind": "계절 살림",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "JB(주), 에너지 취약계층 지원···노후주택 단열·창호 개선",
-     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230889",
-     "t": "2026-12-24T16:34:00+09:00",
-     "by": "energy-news.co.kr"
-    },
-    {
-     "title": "단열 화재 이중고 서구 쪽방촌 찾은 추경호 시장",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088233",
-     "t": "2026-12-23T16:28:00+09:00",
-     "by": "newsclaim.co.kr"
-    },
-    {
-     "title": "단열 필름 붙이고 AI 바둑로봇 선물… GS칼텍스 22년째 온정",
-     "link": "https://www.kmib.co.kr/article/20261223500865",
-     "t": "2026-12-23T15:10:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "GS칼텍스, 취약계층 겨울나기 지원…단열·절전 봉사 진행",
-     "link": "http://www.nongaek.com/news/articleView.html?idxno=97987",
-     "t": "2026-12-23T09:28:00+09:00",
-     "by": "nongaek.com"
-    },
-    {
-     "title": "GS칼텍스, 복지관 창호 단열·절전 봉사",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897474",
-     "t": "2026-12-23T08:44:00+09:00",
-     "by": "hansbiz.co.kr"
     }
    ]
   },
@@ -348,6 +310,38 @@
      "link": "https://www.nc.press/news/articleView.html?idxno=633843",
      "t": "2026-12-23T09:17:00+09:00",
      "by": "nc.press"
+    }
+   ]
+  },
+  {
+   "name": "단열",
+   "kind": "계절 살림",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "JB(주), 에너지 취약계층 지원···노후주택 단열·창호 개선",
+     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230889",
+     "t": "2026-12-24T16:34:00+09:00",
+     "by": "energy-news.co.kr"
+    },
+    {
+     "title": "단열 화재 이중고 서구 쪽방촌 찾은 추경호 시장",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088233",
+     "t": "2026-12-23T16:28:00+09:00",
+     "by": "newsclaim.co.kr"
+    },
+    {
+     "title": "단열 필름 붙이고 AI 바둑로봇 선물… GS칼텍스 22년째 온정",
+     "link": "https://www.kmib.co.kr/article/20261223500865",
+     "t": "2026-12-23T15:10:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "GS칼텍스, 취약계층 겨울나기 지원…단열·절전 봉사 진행",
+     "link": "http://www.nongaek.com/news/articleView.html?idxno=97987",
+     "t": "2026-12-23T09:28:00+09:00",
+     "by": "nongaek.com"
     }
    ]
   },

@@ -1,10 +1,10 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-27 00:08 (한국 시간)
+갱신: 2026-12-27 01:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 31곳)
+1. **도로·교통·철도 호재** (언론사 30곳)
+   - 부산 산단 청년, 교통·생활 여건 5점 만점에 2점대 https://www.newsis.com/view/NISX20261224_0003922916
+   - 강진영화관, 고속도로 개통 기념 관람객 반값 행사 https://www.jnilbo.com/news/articleView.html?idxno=90000097552
    - [비즈토크<하>] GTX-A 삼성역 철근 누락…설계·시공·감리 모두 뚫렸다 https://news.tf.co.kr/read/economy/2405720.htm
-   - 김포 10대 뉴스 절반이 교통… GTX -D·2호선 1위 https://www.newscj.com/news/articleView.html?idxno=3460832
-   - 철길부터 통행료까지…김포시민 선정 올해 뉴스 1~3위 모두 '교통' https://www.etnews.com/20261226000070
 2. **부동산 호재** (언론사 15곳)
    - 화성특례시, 동탄2 신도시 고속도로 신규 나들목 설치 타당성 검토 https://siminilbo.co.kr/news/newsview.php?ncode=1160255980397789
    - 용산 원효로1가, 최고 40층·2743가구 재개발 추진…정비계획 재공람 마... https://www.betanews.net/article/view/beta202612260003
@@ -14,17 +14,17 @@
    - 한일 외교장관 통화(12.25) 결과 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795399&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-25&endDate=2026-12-25&srchWord=&period=
    - 성탄절 연휴 강추위 대비, 한파 재난 위기경보 '주의' 단계 격상 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795402&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-25&endDate=2026-12-25&srchWord=&period=
 4. **월급·생활 속 경제** (언론사 25곳)
+   - 복지급여 상담은 행정복지센터, 지역 서비스는 복지관 https://www.vegannews.co.kr/news/article.html?no=431042
    - “아직 월급 너무 낮다”는 회장님…신입 초임 8% 올린 日 기업 어디길... https://www.sedaily.com/article/20131197?ref=naver
    - ' 월급 받으며 정년 없는 전문직 도전'…수성대 안경광학과 65%가 직장인 https://www.edaily.co.kr/News/Read?newsId=01472726645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 정년 늘어난다고 월급 계산해 봤더니…3000만원 가른 '이것' [김대영의 ... https://www.hankyung.com/article/202612241001g
 5. **탄핵소추단** (언론사 29곳)
    - 국회 조희대 탄핵소추단 “업무추진비 30배 급증”…헌재에 자료 24건 요... https://www.kyeonggi.com/article/20261226580100
    - 탄핵소추단, '격려금·업추비' 의혹 입증 나서…헌재에 사실조회 등 24건... https://www.gokorea.kr/news/articleView.html?idxno=890607
    - 曺탄핵소추단, “‘격려금·업추비’ 위법성 입증할 것”…사실조회 등... https://www.dt.co.kr/article/12102436?ref=naver
 6. **코스피** (언론사 26곳)
+   - 코스피 5,246로 연말 앞둔 한 주…뉴욕 3대 지수 2주 연속 상승 https://www.cbci.co.kr/news/articleView.html?idxno=639388
    - 코스피 외국인 보유 비중 8개월 만에 최저 http://www.kjdaily.com/article.php?aid=1798298198696368276
    - 코스피 9300 다시 갈까…내년 1분기엔 조선·방산·원전 뜬다 https://www.newsis.com/view/NISX20261226_0003924383
-   - 트럼프 통상압박·재긴축 속 미 증시·코스피 변동성 확대 http://www.breaknews.com/1264233
 7. **이전** (언론사 18곳)
    - [비즈토크<상>] 금리 대신 '이전'이 화두 된 한은…세종행 후폭풍 https://news.tf.co.kr/read/economy/2405721.htm
    - "한은 이전, 춘천은 되고 세종은 안 되나" 하루 SNS 8건 올린 李…曺 탄... https://www.ajunews.com/view/20261226194318085
@@ -33,14 +33,14 @@
    - "한은 이전, 춘천은 되고 세종은 안 되나" 하루 SNS 8건 올린 李…曺 탄... https://www.ajunews.com/view/20261226194318085
    - "'한은 춘천 이전 공약' 국민의힘, 세종은 반대…왜 안되나" http://www.newsfc.co.kr/news/articleView.html?idxno=83435
    - 공공기관 대이동…세종 전세난·서울 공급 변수 http://www.yonhapnewstv.co.kr/news/MYH20261226182355cIZ
-9. **연말** (언론사 12곳)
+9. **연말** (언론사 13곳)
+   - 코스피 5,246로 연말 앞둔 한 주…뉴욕 3대 지수 2주 연속 상승 https://www.cbci.co.kr/news/articleView.html?idxno=639388
    - [박근종 칼럼] 경제지표 호조에도 썰렁한 연말 특수, 내수·자영업 숨통... https://www.mhns.co.kr/news/articleView.html?idxno=773808
    - 러 재계, 푸틴과 연말 회동 후 "우크라전 2년가량 더 지속" 전망 https://www.news1.kr/world/europe/6399107
-   - 함평군, '받은 마음 다시 이웃에게'... 연말 수놓은 고향사랑기부 https://www.newsworker.co.kr/news/articleView.html?idxno=521851
-10. **성탄절** (언론사 12곳)
-   - 부모가 성탄절 선물 사러 간 사이 화재..장흥 삼남매 참변 http://www.breaknews.com/1264235
-   - 복지 지원도 화재감지기도 '성탄절 세 남매 참변' 못 막았다…'119 자동... https://www.ikbc.co.kr/article/view/kbc202612260027
-   - 성탄절 참변 3남매, 빈소 눈물만… 시민보험금 못 받자 지역사회 손길 https://www.kmib.co.kr/article/20261226500075
+10. **삼성전자** (언론사 10곳)
+   - 28일, 삼성전자 배당 마지막 기회…살까말까 https://www.straightnews.co.kr/news/articleView.html?idxno=318596
+   - 삼성전자, 최대 75조원 더 푸나…내년 1월 주주환원에 쏠린 눈 https://www.jnilbo.com/news/articleView.html?idxno=90000098650
+   - "금융위기 때로 돌아간 삼성전자"…외국인 지분율 17년 만에 최저 https://www.edaily.co.kr/News/Read?newsId=01387446645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 
 ## 신청 마감 임박
 - 하나히어링 구리센터, 내년 1월까지 보청기 지원금 상담 (마감 2027-01-31) https://siminilbo.co.kr/news/newsview.php?ncode=1160281810089063
@@ -49,6 +49,19 @@
 - 부산 기장군, 전 군민에 30만원 지급... 내년 2월 1일부터 신청 (마감 2027-04-02) http://www.newskr.kr/news/articleView.html?idxno=109272
 
 ## 최근 24시간 소식
+- 복지 급여 상담은 행정 복지 센터, 지역 서비스는 복지 관 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431042
+- 가주 내 집 마련, 연 21만불 벌어야 (koreadaily.com) https://www.koreadaily.com/article/20261226080005199
+- 李 인사 긍정평가 46→21%, 재점검 약속 뒤 한준호 임명…지지율 짓누를... (imaeil.com) https://www.imaeil.com/page/view/2026122522140167680
+- 담양군 고유가 피해 지원금 집행 평가 최고등급…재정 인센티브 1억5천만... (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000097718
+- 코스피 5,246로 연말 앞둔 한 주…뉴욕 3대 지수 2주 연속 상승 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=639388
+- AI 성장의 빛과 부채의 그림자…2027년 증시를 가를 변수 [편집인 칼럼] (econovill.com) https://www.econovill.com/news/articleView.html?idxno=762300
+- 올해 달러 7.9% 올라…2022년 이후 최대폭 전망 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=762308
+- '빚투' 다시 증가세…신용융자 잔고 26조원 돌파 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=762307
+- 로또 모바일구매 주말엔 안 된다? 토요일 로또 판매시간 8시까지 로또 추... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3088559
+- [가상화폐 시황] 비트코인 6665만원 석 달 새 42% 하락·61개 종목 중 60... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3088553
+- “알프스에서 야자수까지”…베르니나선 타고 티라노로 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431028
+- 강진영화관, 고속도로 개통 기념 관람객 반값 행사 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000097552
+- 원전주 종목별 온도차…오르비텍 6%대 하락, 한국전력·우리기술은 상승 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=639387
 - 방탄소년단, 12월 가수 브랜드평판 1위…임영웅·에이티즈 뒤이어 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=331408
 - 증시 순환매 속 빚투 다시 증가…26조원 돌파 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1798298301696370276
 - 코스피 외국인 보유 비중 8개월 만에 최저 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1798298198696368276
@@ -66,16 +79,3 @@
 - 로또 당첨금 번호·지역 1256회 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612260139
 - 쏠퀴즈 정답 12월 27일 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612260144
 - 9000피 땐 더 오른다고, 5000피 땐 싸다고…'매수' 권한 증권가 (tf.co.kr) https://news.tf.co.kr/read/economy/2405547.htm
-- [비즈토크<상>] 금리 대신 '이전'이 화두 된 한은…세종행 후폭풍 (tf.co.kr) https://news.tf.co.kr/read/economy/2405721.htm
-- 미국 금리 5% 안팎 유지 전망…내년 봄 증시 반등할까 (newsis.com) https://www.newsis.com/view/NISX20261223_0003921172
-- 美 군함 쿠바 연안 출현…트럼프 군사 행동 검토에 중국 반발 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=98938
-- 금(금값, 금시세) 18K 14K 등 가격은?…휴일 이후 향방 주목 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=639314
-- "초보일수록 대형주부터 해야 하는 이유"…중소형주 몰빵이 위험한 까닭 (newsis.com) https://www.newsis.com/view/NISX20261221_0003917962
-- 상장폐지 겪은 싱글맘, 10년 만에 6억 모아 '배당생활자' 되기까지… (newsis.com) https://www.newsis.com/view/NISX20261223_0003921533
-- [증시 프리즘] AI 반도체·금융·수출주·로봇 4대 축…2027년 섹터별 실... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=98711
-- [세계의 식탁⑭] 유네스코 등재로 다시 보는 라오스 '메콩강 전통식' (g-enews.com) https://www.g-enews.com/view.php?ud=202612261026144164c80e3d9589_1
-- 외국인 관광객 3000만명 목표…지방 부동산에 호재 일까 (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=39047
-- 배두나, 대출 껴서 9억에 샀는데 10년 만에…47평 빌라 몸값은 (newsis.com) https://www.newsis.com/view/NISX20261226_0003924366
-- [오늘의 운세] 2026년 12월 27일 일요일 띠별 운세… 호랑이띠 '대길', 뱀... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3088520
-- [박근종 칼럼] 경제지표 호조에도 썰렁한 연말 특수, 내수·자영업 숨통... (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=773808
-- 노현희, 남동생 빚보증에 10억 빚더미.."웃는 게 웃는 게 아냐" [동치미... (starnewskorea.com) https://www.starnewskorea.com/broadcast-show/2026/12/26/2026122623184057252

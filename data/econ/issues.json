@@ -1,11 +1,23 @@
 {
- "updated": "2026-12-27T00:08:33.740901+09:00",
+ "updated": "2026-12-27T01:10:55.839891+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 31,
+   "count": 30,
    "pinned": true,
    "items": [
+    {
+     "title": "부산 산단 청년, 교통·생활 여건 5점 만점에 2점대",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922916",
+     "t": "2026-12-27T01:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "강진영화관, 고속도로 개통 기념 관람객 반값 행사",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000097552",
+     "t": "2026-12-27T00:25:00+09:00",
+     "by": "jnilbo.com"
+    },
     {
      "title": "[비즈토크<하>] GTX-A 삼성역 철근 누락…설계·시공·감리 모두 뚫렸다",
      "link": "https://news.tf.co.kr/read/economy/2405720.htm",
@@ -41,18 +53,6 @@
      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=521852",
      "t": "2026-12-26T17:16:00+09:00",
      "by": "newsworker.co.kr"
-    },
-    {
-     "title": "강진군, 강진-광주 고속도로 개통 반반강진 이벤트",
-     "link": "https://www.joongdo.co.kr/web/view.php?key=20261227010008723",
-     "t": "2026-12-26T16:16:00+09:00",
-     "by": "joongdo.co.kr"
-    },
-    {
-     "title": "한낮에도 영하권…최강한파·대설특보에 통행 차질·교통사고도",
-     "link": "https://www.yna.co.kr/view/AKR20261226035300052?input=1195m",
-     "t": "2026-12-26T14:48:00+09:00",
-     "by": "yna.co.kr"
     }
    ]
   },
@@ -160,6 +160,12 @@
    "pinned": true,
    "items": [
     {
+     "title": "복지급여 상담은 행정복지센터, 지역 서비스는 복지관",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=431042",
+     "t": "2026-12-27T01:02:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
      "title": "“아직 월급 너무 낮다”는 회장님…신입 초임 8% 올린 日 기업 어디길...",
      "link": "https://www.sedaily.com/article/20131197?ref=naver",
      "t": "2026-12-26T22:14:00+09:00",
@@ -200,12 +206,6 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793373",
      "t": "2026-12-26T15:58:00+09:00",
      "by": "gukjenews.com"
-    },
-    {
-     "title": "은퇴 후 생활비 10% 줄었지만 식비는 늘어…노인가구 소비 격차 300만원",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612241539324289de3f0aa1be_7",
-     "t": "2026-12-26T15:30:00+09:00",
-     "by": "thepowernews.co.kr"
     }
    ]
   },
@@ -250,6 +250,12 @@
    "count": 26,
    "items": [
     {
+     "title": "코스피 5,246로 연말 앞둔 한 주…뉴욕 3대 지수 2주 연속 상승",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639388",
+     "t": "2026-12-27T00:50:00+09:00",
+     "by": "cbci.co.kr"
+    },
+    {
      "title": "코스피 외국인 보유 비중 8개월 만에 최저",
      "link": "http://www.kjdaily.com/article.php?aid=1798298198696368276",
      "t": "2026-12-27T00:18:00+09:00",
@@ -272,12 +278,6 @@
      "link": "http://www.yonhapnewstv.co.kr/news/MYH202612261835047rI",
      "t": "2026-12-26T18:35:00+09:00",
      "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "코스피 외인 비중 4월 이후 최저...반도체 투심 영향",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612261636382559",
-     "t": "2026-12-26T16:36:00+09:00",
-     "by": "ytn.co.kr"
     }
    ]
   },
@@ -355,8 +355,14 @@
   },
   {
    "name": "연말",
-   "count": 12,
+   "count": 13,
    "items": [
+    {
+     "title": "코스피 5,246로 연말 앞둔 한 주…뉴욕 3대 지수 2주 연속 상승",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639388",
+     "t": "2026-12-27T00:50:00+09:00",
+     "by": "cbci.co.kr"
+    },
     {
      "title": "[박근종 칼럼] 경제지표 호조에도 썰렁한 연말 특수, 내수·자영업 숨통...",
      "link": "https://www.mhns.co.kr/news/articleView.html?idxno=773808",
@@ -380,48 +386,42 @@
      "link": "https://www.etoday.co.kr/news/view/2665103",
      "t": "2026-12-26T17:00:00+09:00",
      "by": "etoday.co.kr"
-    },
-    {
-     "title": "연말 코스피 11조 팔고 떠난 외국인...새해엔 돌아올까",
-     "link": "https://www.sedaily.com/article/20131167?ref=naver",
-     "t": "2026-12-26T16:33:00+09:00",
-     "by": "sedaily.com"
     }
    ]
   },
   {
-   "name": "성탄절",
-   "count": 12,
+   "name": "삼성전자",
+   "count": 10,
    "items": [
     {
-     "title": "부모가 성탄절 선물 사러 간 사이 화재..장흥 삼남매 참변",
-     "link": "http://www.breaknews.com/1264235",
-     "t": "2026-12-26T20:40:00+09:00",
-     "by": "breaknews.com"
+     "title": "28일, 삼성전자 배당 마지막 기회…살까말까",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318596",
+     "t": "2026-12-26T20:58:00+09:00",
+     "by": "straightnews.co.kr"
     },
     {
-     "title": "복지 지원도 화재감지기도 '성탄절 세 남매 참변' 못 막았다…'119 자동...",
-     "link": "https://www.ikbc.co.kr/article/view/kbc202612260027",
-     "t": "2026-12-26T19:24:00+09:00",
-     "by": "ikbc.co.kr"
+     "title": "삼성전자, 최대 75조원 더 푸나…내년 1월 주주환원에 쏠린 눈",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098650",
+     "t": "2026-12-26T18:04:00+09:00",
+     "by": "jnilbo.com"
     },
     {
-     "title": "성탄절 참변 3남매, 빈소 눈물만… 시민보험금 못 받자 지역사회 손길",
-     "link": "https://www.kmib.co.kr/article/20261226500075",
-     "t": "2026-12-26T17:53:00+09:00",
-     "by": "kmib.co.kr"
+     "title": "\"금융위기 때로 돌아간 삼성전자\"…외국인 지분율 17년 만에 최저",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01387446645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-26T16:09:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "‘11살·8살·7살’ 3남매 성탄절 로봇장난감 샀는데…안타까운 참변, 빈...",
-     "link": "https://biz.heraldcorp.com/article/10980628?ref=naver",
-     "t": "2026-12-26T17:50:00+09:00",
-     "by": "biz.heraldcorp.com"
+     "title": "외국인 코스피 서 11조 5,000억 원 팔았다…삼성전자 외국인 지분율 17년...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855301",
+     "t": "2026-12-26T13:04:00+09:00",
+     "by": "jemin.com"
     },
     {
-     "title": "성탄절 화마에 스러진 장흥 세 남매…전남광주 각계 애도 물결",
-     "link": "https://www.pressian.com/pages/articles/2026122616553397817?utm_source=naver&utm_medium=search",
-     "t": "2026-12-26T17:10:00+09:00",
-     "by": "pressian.com"
+     "title": "삼성전자 '이자만 9개월 5조 원'… 금융수익 19조 원의 속살 뜯어보니",
+     "link": "https://news-s.kr/view.html?id=L261226115827a812",
+     "t": "2026-12-26T12:34:00+09:00",
+     "by": "news-s.kr"
     }
    ]
   }

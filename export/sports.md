@@ -1,14 +1,14 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-27 00:08 (한국 시간)
+갱신: 2026-12-27 01:10 (한국 시간)
 ## 지금 화제인 선수·팀
 - **손흥민** (축구, 기사 70건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **이강인** (축구, 기사 64건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **김민재** (축구, 기사 51건) · 많이 다룬 방향: 대표팀, 경기 결과, 부상, 이적·계약
 - **K리그** (축구, 기사 33건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상
-- **오현규** (축구, 기사 30건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **김연경** (배구, 기사 23건) · 많이 다룬 방향: 대표팀
+- **오현규** (축구, 기사 31건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **김연경** (배구, 기사 24건) · 많이 다룬 방향: 대표팀
 - **KBL** (농구, 기사 14건) · 많이 다룬 방향: 경기 결과, 부상
-- **안세영** (기타 종목, 기사 13건) · 많이 다룬 방향: 대표팀
+- **안세영** (기타 종목, 기사 14건) · 많이 다룬 방향: 대표팀
 - **이정현** (농구, 기사 11건) · 많이 다룬 방향: 경기 결과, 부상
 - **허훈** (농구, 기사 11건) · 많이 다룬 방향: 경기 결과, 부상
 - **KBO** (야구, 기사 10건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
@@ -38,12 +38,22 @@
    - '우스만 27득점' 한국전력, 선두 탈환 https://www.ytn.co.kr/_ln/0107_202612262319366087
    - 프로배구 한국전력·한국도로공사, 나란히 연승으로 선두 굳히기 http://www.hansbiz.co.kr/news/articleView.html?idxno=898518
    - 서브·리시브가 곧 승부처! 한국전력, 현대캐피탈 꺾고 1위 탈환 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748891&ref=A
-6. **선두** (언론사 23곳)
+6. **선두** (언론사 22곳)
    - '우스만 27득점' 한국전력, 선두 탈환 https://www.ytn.co.kr/_ln/0107_202612262319366087
    - 프로배구 한국전력·한국도로공사, 나란히 연승으로 선두 굳히기 http://www.hansbiz.co.kr/news/articleView.html?idxno=898518
    - '우스만+쇼' 쌍포 폭발…한국전력 선두 탈환 https://news.sbs.co.kr/news/endPage.do?news_id=N1008910591&plink=ORI&cooper=NAVER
 
 ## 최근 24시간 스포츠 소식
+- ‘80이닝 2차례’ 불펜 마당쇠로 팔빠지게 던졌는데, 혹사→부상→구속... (osen.co.kr) http://www.osen.co.kr/article/G1112928501
+- "대만 사람도 할 수 있다!" 한국 비하 논란 후 WBC 낙마했는데…ML 성공... (osen.co.kr) http://www.osen.co.kr/article/G1112928367
+- '한국과 월드컵 예선 맞대결 마다하지 않는다'…러시아축구협회장, AFC ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122619374807111
+- "한국전 지고 분해서 은퇴 고민"…김연경에 지고 '눈물 쏟은' 198cm 스타... (xportsnews.com) https://www.xportsnews.com/article/2232685
+- '민재에게 이야기는 많이 들었다' 나폴리 출신이 오현규 동료로! 폴리타... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218266
+- 한화가 영입한 'ML 타율 0.158' 외야수, ‘메이저리그 복귀 가능성’에 ... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1753785
+- 신한 슈퍼SOL 쏠퀴즈 정답 12월 27일, FA 계약 선수·계좌 결제 서비스는... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186620
+- ' 안세영 라이벌' 日 야마구치도 당황했다! 18세 고교생 완파에도 "정말... (osen.co.kr) http://www.osen.co.kr/article/G1112928209
+- 日 피겨 '초대형 천재' 눈물 펑펑! 女 싱글 '45연승' 달리다 고난도 점프... (xportsnews.com) https://www.xportsnews.com/article/2232667
+- “김도영, 이정후 보다 많은 금액 받고 ML진출 가능” ML 스카우트 전망... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122700284923515
 - 미모도 실력도 '퍼펙트'…日배구스타 伊리그 영상에 팬심 출렁→코트 안... (sportschosun.com) https://www.sportschosun.com/volleyball/2026-12-27/202612270100152200011462
 - KT 로렌젠과 정반대네!…'日 2년간 33홈런' 외인 거포, 시즌 중 일본 복... (xportsnews.com) https://www.xportsnews.com/article/2232529
 - [오피셜] 박찬호한테 '한만두' 친 그 선수, 1년에 경질 2번 '한경두' 굴... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553815611
@@ -64,13 +74,3 @@
 - 지방이전 반발?...한국의 체육 독립성은 ‘그때그때 달라요’ [유병철의... (tf.co.kr) https://news.tf.co.kr/read/sports/2405707.htm
 - '195억 삼성맨' 원태인, 대구 시내 광고 본격 접수하나?…라이온즈 잔류... (xportsnews.com) https://www.xportsnews.com/article/2232649
 - 故 이선균, 오늘 3주기…여전한 그리움·남은 질문들 (newsis.com) https://www.newsis.com/view/NISX20261226_0003924449
-- ' KBL 역대 1위' 이정현 767경기 연속 출전, 결국 '종료' 버튼 눌렀다…무... (xportsnews.com) https://www.xportsnews.com/article/2232477
-- "이번 시즌 승자" 김민재 대반전! 전반기 평점 3점→"대부분 좋은 경기... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701521
-- [오피셜]울산HD 재건 이끈 日와타나베 코치, 세레소 오사카 신임 사령탑... (sportsseoul.com) https://www.sportsseoul.com/news/read/1658854?ref=naver
-- 여중생인데 182cm…일본 女 배구 전국대회 최장신 유망주 등장→"대회 최... (xportsnews.com) https://www.xportsnews.com/article/2232476
-- 우리금융그룹 인사… 우리은행 소속장 110명 승진·367명 전보 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3088530
-- '세계 1위' 임종훈- 신유빈 , 탁구 종합선수권 혼합복식 4강 진출…2연패... (stoo.com) http://www.stoo.com/article.php?aid=110565084754
-- '우스만 27득점' 한국전력, 선두 탈환 (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612262319366087
-- '이탈리아에서 활약하던 시절 모습 되찾았다'… 김민재 , 시즌 전반기 활... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122609214330340
-- [오피셜]또또또 '공식발표'! 국가대표 수비수 김지수, 세 경기 연속 리그... (sportschosun.com) https://www.sportschosun.com/football/2026-12-26/202612260100151900011442
-- 김포FC 고정운 전 감독, '카르텔' 주장한 기자 고소..."해명 약속 못 지... (goal.com) https://www.goal.com/kr/뉴스/a/blt918f113065e43c3f

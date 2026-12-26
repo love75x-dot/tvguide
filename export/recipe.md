@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-26 14:10 (한국 시간)
+갱신: 2026-12-26 15:10 (한국 시간)
 ## 지금 뜨는 요리
 - **갈비찜** (편스토랑)
 - **홍게미역국** (편스토랑)
@@ -10,6 +10,7 @@
 - **봄동비빔국수** (나 혼자 산다)
 
 ## 최근 방송·유튜브 레시피 기사
+- 넷플릭스, '흑백 요리 사 3' 공식 예고편 공개 ... "엉망진창으로 한번 해봅... (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1200960
 - 29CM, '29 스타일 레시피 ' 가을·겨울 소개 상품 거래액 86%↑ (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792684
 - 나혼자산다, 덩어리즈 봄동비빔국수 #나혼산 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612260070
 - "감자튀김 하나에 15시간?"…1840만뷰 터진 이 레시피 (ajunews.com) https://www.ajunews.com/view/20261223165754333

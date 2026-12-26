@@ -1,23 +1,30 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-26 14:10 (한국 시간)
+갱신: 2026-12-26 15:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **독감** (질환·증상, 기사 48건) · 많이 다룬 방향: 부작용
-- **혈당** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
+- **독감** (질환·증상, 기사 49건) · 많이 다룬 방향: 부작용
+- **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
 - **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 먹는 법
-- **염증** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 효능
-- **골다공증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 에 좋은
+- **염증** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 효능
 - **감기** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은
 - **다이어트** (운동·생활, 기사 9건)
 - **단백질** (영양제, 기사 9건) · 많이 다룬 방향: 먹는 법
+- **골다공증** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 에 좋은
 - **대장암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **우울증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법
 - **면역력** (질환·증상, 기사 6건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **유산균** (영양제, 기사 6건)
-- **걷기** (운동·생활, 기사 4건) · 많이 다룬 방향: 효능
-- **당뇨** (질환·증상, 기사 4건)
 - **우유** (식품·제철, 기사 4건) · 많이 다룬 방향: 먹는 법, 효능, 에 좋은
+- **치매** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
+- **콜레스테롤** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 
 ## 최근 24시간 건강 소식
+- 자율수술 로봇부터 암 조기진단까지…보건의료 유망기술 30개 선정 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979185
+- 설현, 짜장라면에 달걀프라이까지⋯ 혈당 걱정된다면 면보다 ‘이것’ 먼... (kormedi.com) https://kormedi.com/?p=2931725
+- "과잉 면역 잡아라"…K바이오, 자가면역질환 신약 개발 속도 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1438067
+- 한파에 '어질어질'…"체위 바꿀 때 조심해야"[한 장으로 보는 건강 ] (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/26/2026122614275261146
+- 독감 만 조심할 때가 아니다… 7주 연속 환자 늘어난 '이 감염병', 뜻밖의... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186543
+- 휴온스엔, "김치 유래 유산균 담은 'K-면역 유산균' 선봬" (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156104
+- 겨울철 즐겨 먹는데…100g당 850원 육박, 작년보다 6.1% 가격 뛴 '겨울 간... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186544
 - "항암치료 중 송년회, 가고 싶은데..." 가도 되는 날과 안 되는 날 있다... (fnnews.com) https://www.fnnews.com/news/202612261359168734
 - 라면에 달걀 2개, 파 듬뿍 넣어 먹었더니...혈당, 체중에 변화가? (kormedi.com) https://kormedi.com/?p=2931830
 - "1인 가구 주목"…혼자 사는 것보다 건강 에 더 나쁜 '이것', 뭐길래 [매... (imaeil.com) https://www.imaeil.com/page/view/2026122410351744831
@@ -41,10 +48,3 @@
 - [고도일 쌤의 건강 노트] 허리디스크 치료 병원 선택 꿀팁 (kado.net) https://www.kado.net/news/articleView.html?idxno=2093761
 - 나이 들수록 살보다 '이것' 빠지는 게 더 무섭다…치매 위험 42%↑ (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61078
 - [더 건강한 나] 국내 암 사망 1위 폐암…누가, 언제 검진받나 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261226104647M0c
-- 경남교육청, '키 쑥쑥, 몸짱 만들기' 성과…식생활 개선·성장 효과 확인 (newspim.com) https://www.newspim.com/news/view/20261226000024
-- 유자차 마시면 몸에 어떤 변화가?…겨울철 유자의 건강 효과 (kormedi.com) https://kormedi.com/?p=2931816
-- 그 많던 근육, 다 어디로 갔을까… 집에서 해볼 ‘근력 운동’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401991.html
-- 사료 구독에 육포형 영양제까지…제약사들, 반려동물 먹거리 공략 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1437680
-- 겨울 제철 맞은 '딸기'…맛도 건강 도 챙겨볼까 (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81375
-- 연말 잦은 술자리 ‘건강 적신호’ … 음주량 줄이는 방법은 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513869
-- 피 뽑았더니 CT에도 안 잡힌 '암 신호'가…최대 9개월 먼저 잡아냈다 [매... (imaeil.com) https://www.imaeil.com/page/view/2026122410354858337

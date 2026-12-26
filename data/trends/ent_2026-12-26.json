@@ -18,7 +18,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 1,
    "hours": [
     "00:08",
@@ -38,15 +38,15 @@
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 32
+    "nate_int": 34
    },
    "count": 1,
    "inrank": true
@@ -68,7 +68,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 2,
    "hours": [
     "00:08",
@@ -88,14 +88,15 @@
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 35
+    "nate_int": 41
    },
    "count": 1,
    "inrank": true
@@ -173,7 +174,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 3,
    "hours": [
     "00:08",
@@ -193,15 +194,15 @@
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 14
+    "nate_int": 21
    },
    "count": 9,
    "inrank": true
@@ -237,7 +238,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 3,
    "hours": [
     "00:08",
@@ -255,15 +256,16 @@
     "10:08",
     "11:11",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
-    "nate_int": 3
+    "nate_pop": 6,
+    "nate_int": 6
    },
    "count": 3,
    "inrank": true
@@ -277,7 +279,9 @@
     "'70세 손영권과 결혼' 김자연, 럭셔리 첫 크리스마스 근황…\"사랑하는 사람...",
     "45세 김자연, '삼성전자 전 사장' 70세 남편과 우아한 춤사위 드레스 포착",
     "45세 모델 김자연, 70세 남편 삼성전자 손영권 고문과 다정 댄스 \"더없이 ...",
-    "하정우♥차정원, 결혼 후 첫 크리스마스부터 달달하네…여행 중 투샷 포착"
+    "하정우♥차정원, 결혼 후 첫 크리스마스부터 달달하네…여행 중 투샷 포착",
+    "가비♥로브, 결혼 발표 하루 만에 첫 투샷…라디오 생방송 달달 동행",
+    "가비, 결혼·임신 발표 후 첫 생방송…로브와 투샷 공개→母 축하에 눈물[..."
    ],
    "links": [
     "https://news.nate.com/view/20261225n12538",
@@ -285,7 +289,9 @@
     "https://news.nate.com/view/20261226n01675",
     "https://news.nate.com/view/20261226n02029",
     "https://news.nate.com/view/20261226n01885",
-    "https://news.nate.com/view/20261225n13585"
+    "https://news.nate.com/view/20261225n13585",
+    "https://news.nate.com/view/20261225n09521",
+    "https://news.nate.com/view/20261225n11576"
    ],
    "articles": [
     {
@@ -317,10 +323,20 @@
      "title": "하정우♥차정원, 결혼 후 첫 크리스마스부터 달달하네…여행 중 투샷 포착",
      "link": "https://news.nate.com/view/20261225n13585",
      "media": "스타뉴스"
+    },
+    {
+     "title": "가비♥로브, 결혼 발표 하루 만에 첫 투샷…라디오 생방송 달달 동행",
+     "link": "https://news.nate.com/view/20261225n09521",
+     "media": "머니투데이"
+    },
+    {
+     "title": "가비, 결혼·임신 발표 후 첫 생방송…로브와 투샷 공개→母 축하에 눈물[...",
+     "link": "https://news.nate.com/view/20261225n11576",
+     "media": "셀럽미디어"
     }
    ],
    "first": "00:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 2,
    "hours": [
     "00:08",
@@ -339,17 +355,18 @@
     "11:11",
     "11:53",
     "12:10",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 5
+    "nate_pop": 8,
+    "nate_int": 12
    },
-   "count": 6,
+   "count": 8,
    "inrank": true
   },
   {
@@ -516,7 +533,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 3,
    "hours": [
     "00:08",
@@ -536,15 +553,16 @@
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 8
+    "nate_pop": 13,
+    "nate_int": 10
    },
    "count": 6,
    "inrank": true
@@ -702,11 +720,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 43
-   },
+   "now": {},
    "count": 4,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c12",
@@ -785,7 +801,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 12,
    "hours": [
     "00:08",
@@ -805,14 +821,15 @@
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 28
+    "nate_int": 38
    },
    "count": 3,
    "inrank": true
@@ -1090,7 +1107,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 1,
    "hours": [
     "00:08",
@@ -1110,15 +1127,16 @@
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 25,
-    "nate_int": 23
+    "nate_pop": 29,
+    "nate_int": 27
    },
    "count": 8,
    "inrank": true
@@ -1209,12 +1227,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_pop": 29,
-    "nate_int": 33
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c22",
@@ -1283,7 +1298,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 1,
    "hours": [
     "00:08",
@@ -1302,15 +1317,16 @@
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 6
+    "nate_pop": 9,
+    "nate_int": 9
    },
    "count": 3,
    "inrank": true
@@ -1621,7 +1637,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 5,
    "hours": [
     "00:08",
@@ -1641,7 +1657,8 @@
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
@@ -1649,7 +1666,7 @@
    ],
    "now": {
     "nate_pop": 27,
-    "nate_int": 26
+    "nate_int": 30
    },
    "count": 9,
    "inrank": true
@@ -1939,7 +1956,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 14,
    "hours": [
     "00:08",
@@ -1949,15 +1966,16 @@
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 15,
-    "nate_int": 16
+    "nate_pop": 16,
+    "nate_int": 15
    },
    "count": 2,
    "inrank": true
@@ -2081,11 +2099,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 46
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c43",
@@ -2213,7 +2229,7 @@
     }
    ],
    "first": "01:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 5,
    "hours": [
     "01:08",
@@ -2232,7 +2248,8 @@
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_int",
@@ -2548,7 +2565,7 @@
     }
    ],
    "first": "07:46",
-   "last": "14:10",
+   "last": "15:10",
    "best": 1,
    "hours": [
     "07:46",
@@ -2559,15 +2576,16 @@
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 17
+    "nate_pop": 28,
+    "nate_int": 29
    },
    "count": 1,
    "inrank": true
@@ -2589,7 +2607,7 @@
     }
    ],
    "first": "07:46",
-   "last": "14:10",
+   "last": "15:10",
    "best": 1,
    "hours": [
     "07:46",
@@ -2600,15 +2618,16 @@
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 19,
-    "nate_int": 18
+    "nate_pop": 25,
+    "nate_int": 28
    },
    "count": 1,
    "inrank": true
@@ -2630,7 +2649,7 @@
     }
    ],
    "first": "07:46",
-   "last": "14:10",
+   "last": "15:10",
    "best": 5,
    "hours": [
     "07:46",
@@ -2641,15 +2660,16 @@
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 30
+    "nate_pop": 30,
+    "nate_int": 39
    },
    "count": 1,
    "inrank": true
@@ -2671,7 +2691,7 @@
     }
    ],
    "first": "07:46",
-   "last": "14:10",
+   "last": "15:10",
    "best": 7,
    "hours": [
     "07:46",
@@ -2682,14 +2702,15 @@
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 29
+    "nate_int": 31
    },
    "count": 1,
    "inrank": true
@@ -2728,11 +2749,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 40
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c60",
@@ -2810,7 +2829,7 @@
     }
    ],
    "first": "09:10",
-   "last": "14:10",
+   "last": "15:10",
    "best": 4,
    "hours": [
     "09:10",
@@ -2819,15 +2838,16 @@
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 15
+    "nate_pop": 17,
+    "nate_int": 16
    },
    "count": 1,
    "inrank": true
@@ -2849,7 +2869,7 @@
     }
    ],
    "first": "09:10",
-   "last": "14:10",
+   "last": "15:10",
    "best": 6,
    "hours": [
     "09:10",
@@ -2858,15 +2878,15 @@
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 20
+    "nate_int": 23
    },
    "count": 1,
    "inrank": true
@@ -2875,20 +2895,27 @@
    "id": "c64",
    "title": "\"가인 맞아?\" 망사스타킹에 피어싱 '파격'…17년 만에 '시건방춤' 깜짝",
    "titles": [
-    "\"가인 맞아?\" 망사스타킹에 피어싱 '파격'…17년 만에 '시건방춤' 깜짝"
+    "\"가인 맞아?\" 망사스타킹에 피어싱 '파격'…17년 만에 '시건방춤' 깜짝",
+    "\"가인·나르샤 맞아?\" 브아걸, 컴백 준비 중 '세월 체감'"
    ],
    "links": [
-    "https://news.nate.com/view/20261226n01897"
+    "https://news.nate.com/view/20261226n01897",
+    "https://news.nate.com/view/20261226n04734"
    ],
    "articles": [
     {
      "title": "\"가인 맞아?\" 망사스타킹에 피어싱 '파격'…17년 만에 '시건방춤' 깜짝",
      "link": "https://news.nate.com/view/20261226n01897",
      "media": "스포츠서울"
+    },
+    {
+     "title": "\"가인·나르샤 맞아?\" 브아걸, 컴백 준비 중 '세월 체감'",
+     "link": "https://news.nate.com/view/20261226n04734",
+     "media": "스포츠서울"
     }
    ],
    "first": "09:10",
-   "last": "14:10",
+   "last": "15:10",
    "best": 4,
    "hours": [
     "09:10",
@@ -2897,17 +2924,18 @@
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 13
+    "nate_pop": 24,
+    "nate_int": 18
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -2961,7 +2989,7 @@
     }
    ],
    "first": "09:10",
-   "last": "14:10",
+   "last": "15:10",
    "best": 13,
    "hours": [
     "09:10",
@@ -2970,15 +2998,16 @@
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 24
+    "nate_pop": 20,
+    "nate_int": 26
    },
    "count": 1,
    "inrank": true
@@ -3029,7 +3058,7 @@
     }
    ],
    "first": "10:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 1,
    "hours": [
     "10:08",
@@ -3037,15 +3066,16 @@
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 2
+    "nate_pop": 7,
+    "nate_int": 4
    },
    "count": 1,
    "inrank": true
@@ -3067,7 +3097,7 @@
     }
    ],
    "first": "10:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 13,
    "hours": [
     "10:08",
@@ -3075,14 +3105,15 @@
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 27
+    "nate_int": 32
    },
    "count": 1,
    "inrank": true
@@ -3104,7 +3135,7 @@
     }
    ],
    "first": "10:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 12,
    "hours": [
     "10:08",
@@ -3112,15 +3143,16 @@
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 18,
-    "nate_int": 21
+    "nate_pop": 19,
+    "nate_int": 25
    },
    "count": 1,
    "inrank": true
@@ -3171,22 +3203,23 @@
     }
    ],
    "first": "11:11",
-   "last": "14:10",
+   "last": "15:10",
    "best": 3,
    "hours": [
     "11:11",
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 4
+    "nate_pop": 14,
+    "nate_int": 11
    },
    "count": 1,
    "inrank": true
@@ -3208,21 +3241,22 @@
     }
    ],
    "first": "11:11",
-   "last": "14:10",
+   "last": "15:10",
    "best": 1,
    "hours": [
     "11:11",
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 1,
+    "nate_pop": 2,
     "nate_int": 1
    },
    "count": 1,
@@ -3245,21 +3279,22 @@
     }
    ],
    "first": "11:11",
-   "last": "14:10",
+   "last": "15:10",
    "best": 16,
    "hours": [
     "11:11",
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 41
+    "nate_int": 49
    },
    "count": 1,
    "inrank": true
@@ -3313,22 +3348,23 @@
     }
    ],
    "first": "11:11",
-   "last": "14:10",
+   "last": "15:10",
    "best": 5,
    "hours": [
     "11:11",
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 7
+    "nate_pop": 5,
+    "nate_int": 8
    },
    "count": 1,
    "inrank": true
@@ -3337,36 +3373,45 @@
    "id": "c77",
    "title": "'英 배우♥' 백진경, 3년 난임 끝에 얻은 딸 공개…'임신' 가비도 축하",
    "titles": [
-    "'英 배우♥' 백진경, 3년 난임 끝에 얻은 딸 공개…'임신' 가비도 축하"
+    "'英 배우♥' 백진경, 3년 난임 끝에 얻은 딸 공개…'임신' 가비도 축하",
+    "\"결혼에 임신까지 알렸는데\" 가비, 어머니 편지에 결국 눈물"
    ],
    "links": [
-    "https://news.nate.com/view/20261226n01014"
+    "https://news.nate.com/view/20261226n01014",
+    "https://news.nate.com/view/20261226n04761"
    ],
    "articles": [
     {
      "title": "'英 배우♥' 백진경, 3년 난임 끝에 얻은 딸 공개…'임신' 가비도 축하",
      "link": "https://news.nate.com/view/20261226n01014",
      "media": "스포츠서울"
+    },
+    {
+     "title": "\"결혼에 임신까지 알렸는데\" 가비, 어머니 편지에 결국 눈물",
+     "link": "https://news.nate.com/view/20261226n04761",
+     "media": "스포츠서울"
     }
    ],
    "first": "11:11",
-   "last": "14:10",
-   "best": 26,
+   "last": "15:10",
+   "best": 3,
    "hours": [
     "11:11",
     "11:53",
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 47
+    "nate_pop": 3,
+    "nate_int": 3
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -3418,20 +3463,21 @@
     }
    ],
    "first": "12:10",
-   "last": "14:10",
+   "last": "15:10",
    "best": 6,
    "hours": [
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 10
+    "nate_pop": 23,
+    "nate_int": 17
    },
    "count": 1,
    "inrank": true
@@ -3453,20 +3499,21 @@
     }
    ],
    "first": "12:10",
-   "last": "14:10",
+   "last": "15:10",
    "best": 10,
    "hours": [
     "12:10",
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 11
+    "nate_pop": 11,
+    "nate_int": 14
    },
    "count": 1,
    "inrank": true
@@ -3498,11 +3545,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 48
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c82",
@@ -3521,19 +3566,20 @@
     }
    ],
    "first": "13:08",
-   "last": "14:10",
+   "last": "15:10",
    "best": 12,
    "hours": [
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 12
+    "nate_pop": 21,
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -3555,19 +3601,20 @@
     }
    ],
    "first": "13:08",
-   "last": "14:10",
-   "best": 17,
+   "last": "15:10",
+   "best": 15,
    "hours": [
     "13:08",
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 31
+    "nate_pop": 15,
+    "nate_int": 24
    },
    "count": 1,
    "inrank": true
@@ -3589,17 +3636,20 @@
     }
    ],
    "first": "13:08",
-   "last": "13:08",
+   "last": "15:10",
    "best": 48,
    "hours": [
-    "13:08"
+    "13:08",
+    "15:10"
    ],
    "srcs": [
     "nate_int"
    ],
-   "now": {},
+   "now": {
+    "nate_int": 50
+   },
    "count": 1,
-   "inrank": false
+   "inrank": true
   },
   {
    "id": "c85",
@@ -3618,18 +3668,215 @@
     }
    ],
    "first": "14:10",
-   "last": "14:10",
-   "best": 6,
+   "last": "15:10",
+   "best": 1,
    "hours": [
-    "14:10"
+    "14:10",
+    "15:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 9
+    "nate_pop": 1,
+    "nate_int": 2
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c86",
+   "title": "\"상한 거 먹으면 백신 효과\"…기안84, 면역력 강화 비법에 경악",
+   "titles": [
+    "\"상한 거 먹으면 백신 효과\"…기안84, 면역력 강화 비법에 경악"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261226n04303"
+   ],
+   "articles": [
+    {
+     "title": "\"상한 거 먹으면 백신 효과\"…기안84, 면역력 강화 비법에 경악",
+     "link": "https://news.nate.com/view/20261226n04303",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "15:10",
+   "last": "15:10",
+   "best": 4,
+   "hours": [
+    "15:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 4,
+    "nate_int": 5
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c87",
+   "title": "\"저 XX는 일도 안 하고\"…정석원, ♥백지영 응원 갔다가 악플 세례",
+   "titles": [
+    "\"저 XX는 일도 안 하고\"…정석원, ♥백지영 응원 갔다가 악플 세례"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261226n04698"
+   ],
+   "articles": [
+    {
+     "title": "\"저 XX는 일도 안 하고\"…정석원, ♥백지영 응원 갔다가 악플 세례",
+     "link": "https://news.nate.com/view/20261226n04698",
+     "media": "스포츠동아"
+    }
+   ],
+   "first": "15:10",
+   "last": "15:10",
+   "best": 7,
+   "hours": [
+    "15:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 10,
+    "nate_int": 7
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c88",
+   "title": "함소원, 진화와 다시 살림 합치나…침대 위 부녀 포착 \"아빠 사랑 듬뿍\" [...",
+   "titles": [
+    "함소원, 진화와 다시 살림 합치나…침대 위 부녀 포착 \"아빠 사랑 듬뿍\" [..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261226n04788"
+   ],
+   "articles": [
+    {
+     "title": "함소원, 진화와 다시 살림 합치나…침대 위 부녀 포착 \"아빠 사랑 듬뿍\" [...",
+     "link": "https://news.nate.com/view/20261226n04788",
+     "media": "TV리포트"
+    }
+   ],
+   "first": "15:10",
+   "last": "15:10",
+   "best": 12,
+   "hours": [
+    "15:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 12,
+    "nate_int": 13
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c89",
+   "title": "'누적 200억' 장나라, 또 2000만원 기부…\"좋은 차도 안 타면서\" [전문]",
+   "titles": [
+    "'누적 200억' 장나라, 또 2000만원 기부…\"좋은 차도 안 타면서\" [전문]"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261226n04640"
+   ],
+   "articles": [
+    {
+     "title": "'누적 200억' 장나라, 또 2000만원 기부…\"좋은 차도 안 타면서\" [전문]",
+     "link": "https://news.nate.com/view/20261226n04640",
+     "media": "마이데일리"
+    }
+   ],
+   "first": "15:10",
+   "last": "15:10",
+   "best": 18,
+   "hours": [
+    "15:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 18,
+    "nate_int": 19
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c90",
+   "title": "가비 '♥예비신랑' 로브, 보이는 라디오 깜짝 등판…수줍은 인사",
+   "titles": [
+    "가비 '♥예비신랑' 로브, 보이는 라디오 깜짝 등판…수줍은 인사"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261225n08740"
+   ],
+   "articles": [
+    {
+     "title": "가비 '♥예비신랑' 로브, 보이는 라디오 깜짝 등판…수줍은 인사",
+     "link": "https://news.nate.com/view/20261225n08740",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "15:10",
+   "last": "15:10",
+   "best": 26,
+   "hours": [
+    "15:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 26,
+    "nate_int": 33
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c91",
+   "title": "\"캐스팅 왜 했나\" \"아역보다 못하다\" 말 나오더니…송혜교, 눈물·쌍욕으로...",
+   "titles": [
+    "\"캐스팅 왜 했나\" \"아역보다 못하다\" 말 나오더니…송혜교, 눈물·쌍욕으로..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261226n04909"
+   ],
+   "articles": [
+    {
+     "title": "\"캐스팅 왜 했나\" \"아역보다 못하다\" 말 나오더니…송혜교, 눈물·쌍욕으로...",
+     "link": "https://news.nate.com/view/20261226n04909",
+     "media": "헤럴드뮤즈"
+    }
+   ],
+   "first": "15:10",
+   "last": "15:10",
+   "best": 40,
+   "hours": [
+    "15:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 40
    },
    "count": 1,
    "inrank": true
@@ -3779,9 +4026,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "15:10",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-26T14:10:50.283256+09:00",
+ "updated": "2026-12-26T15:10:48.820544+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

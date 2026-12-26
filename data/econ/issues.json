@@ -1,13 +1,31 @@
 {
- "updated": "2026-12-26T14:10:54.445899+09:00",
+ "updated": "2026-12-26T15:10:52.840854+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 31,
+   "count": 32,
    "pinned": true,
    "items": [
     {
-     "title": "춘천~원주 철도 '국가계획안 반영'…횡성역 활성화·정차역 확보 과제",
+     "title": "한낮에도 영하권…최강한파·대설특보에 통행 차질·교통사고도",
+     "link": "https://www.yna.co.kr/view/AKR20261226035300052?input=1195m",
+     "t": "2026-12-26T14:48:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "교통비만 한 달 68만원?…지방 발령에 맞벌이 부부 '딜레마'",
+     "link": "https://www.hankyung.com/article/2026122630907",
+     "t": "2026-12-26T14:47:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "송산그린시티서 동탄까지…화성시 동-서를 고속도로 로",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924343",
+     "t": "2026-12-26T14:15:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "[기획] 춘천~원주 철도 '국가계획안 반영'…횡성역 활성화·정차역 확보...",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793242",
      "t": "2026-12-26T13:58:00+09:00",
      "by": "gukjenews.com"
@@ -35,32 +53,20 @@
      "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726809",
      "t": "2026-12-26T12:28:00+09:00",
      "by": "newstown.co.kr"
-    },
-    {
-     "title": "화성특례시, 마도~송산 고속 화 도로 검토…송산·남양·동탄 연결 구상",
-     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726803",
-     "t": "2026-12-26T11:44:00+09:00",
-     "by": "newstown.co.kr"
-    },
-    {
-     "title": "철도 ·도로에서 에너지 인프라까지…두산건설, 토목사업 경쟁력 강화 박...",
-     "link": "https://www.viva100.com/article/20261226500115",
-     "t": "2026-12-26T11:20:00+09:00",
-     "by": "viva100.com"
-    },
-    {
-     "title": "강진~광주 고속도로 타고 청자촌으로 ‘청자와 민화 즐겨요’",
-     "link": "https://www.ikbc.co.kr/article/view/kbc202612260011",
-     "t": "2026-12-26T09:50:00+09:00",
-     "by": "ikbc.co.kr"
     }
    ]
   },
   {
    "name": "부동산 호재",
-   "count": 16,
+   "count": 15,
    "pinned": true,
    "items": [
+    {
+     "title": "수요 역행한 1기 신도시 정비사업…공급 많은 일산엔 3.1만 가구·분당은...",
+     "link": "https://www.sedaily.com/article/20131149?ref=naver",
+     "t": "2026-12-26T14:31:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "부산항 여객터미널 위치 갈린 이유는 북항 재개발",
      "link": "https://www.vegannews.co.kr/news/article.html?no=430687",
@@ -102,18 +108,12 @@
      "link": "https://www.hankyung.com/article/2026122383336",
      "t": "2026-12-26T10:01:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "의정부시, 재개발 ‧재건축 속도 높인다…‘맞춤형 드림 케어’ 추진",
-     "link": "https://www.pressian.com/pages/articles/2026122610001886725?utm_source=naver&utm_medium=search",
-     "t": "2026-12-26T10:00:00+09:00",
-     "by": "pressian.com"
     }
    ]
   },
   {
    "name": "정책브리핑",
-   "count": 5,
+   "count": 6,
    "pinned": true,
    "items": [
     {
@@ -135,6 +135,12 @@
      "by": "정책브리핑"
     },
     {
+     "title": "청주 및 충주 방역지역 내 예찰 검사 과정에서 구제역이 추가 확인되어 방역관리 강화",
+     "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795411&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=",
+     "t": "2026-12-25T09:00:00+09:00",
+     "by": "정책브리핑"
+    },
+    {
      "title": "행정안전부 장관, 전남광주시 진도군 선박(석유제품운반선) 충돌, 해양오염 사고 관련 긴급지시",
      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795397&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-25&endDate=2026-12-25&srchWord=&period=",
      "t": "2026-12-25T07:44:31.655903+09:00",
@@ -150,9 +156,21 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 27,
+   "count": 25,
    "pinned": true,
    "items": [
+    {
+     "title": "\"월 800만원 벌다가 200만원으로 뚝\"...사장님도 ' 월급 ' 받으세요[머니설...",
+     "link": "https://www.fnnews.com/news/202612201950058999",
+     "t": "2026-12-26T15:00:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "[위클리 생활금융] 연말정산 막바지 준비… \"카드 사용액부터 확인하세...",
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=734079",
+     "t": "2026-12-26T15:00:00+09:00",
+     "by": "the-biz.co.kr"
+    },
     {
      "title": "[국회의원 세비 인상下] 연봉 30%가 비과세 활동비…사용처 검증도 제도...",
      "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131995",
@@ -188,61 +206,31 @@
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098472",
      "t": "2026-12-26T09:22:00+09:00",
      "by": "jnilbo.com"
-    },
-    {
-     "title": "경기도, 27년 생활임금 월 271만 원 '전국 2위'… 최저임금 보다 48만 원↑",
-     "link": "https://news.skbroadband.com/news/articleView.html?idxno=247009",
-     "t": "2026-12-26T09:18:00+09:00",
-     "by": "skbroadband.com"
-    },
-    {
-     "title": "\"사업비 84억 원 편성\" 저축 시 정부 지원금 얹어 준다",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793216",
-     "t": "2026-12-26T09:00:00+09:00",
-     "by": "gukjenews.com"
-    }
-   ]
-  },
-  {
-   "name": "8개월 최저",
-   "count": 21,
-   "items": [
-    {
-     "title": "코스피 서 발 뺀 외인, 보유 비중 ‘37.27%’ 8개월 최저…반도체 매도 진...",
-     "link": "https://www.globalepic.co.kr/view.php?ud=2026122613263186587cc35ccc5c_29",
-     "t": "2026-12-26T13:32:00+09:00",
-     "by": "globalepic.co.kr"
-    },
-    {
-     "title": "코스피 외국인 비중 37.27%로 8개월 만에 최저…새해 복귀할까",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890595",
-     "t": "2026-12-26T13:24:00+09:00",
-     "by": "gokorea.kr"
-    },
-    {
-     "title": "외인 '팔자' 지속… 코스피 보유 비중 8개월 새 최저",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898477",
-     "t": "2026-12-26T13:00:00+09:00",
-     "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "반도체서 9.9조 뺀 외국인… 코스피 지분율 8개월 만에 최저",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892025",
-     "t": "2026-12-26T12:18:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "코스피 외국인 비중 37.3%, 8개월 만에 최저···내년 추이 주목",
-     "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=426031",
-     "t": "2026-12-26T11:26:00+09:00",
-     "by": "sisajournal-e.com"
     }
    ]
   },
   {
    "name": "코스피",
-   "count": 40,
+   "count": 41,
    "items": [
+    {
+     "title": "코스피 외국인 비중 8개월만에 최저…새해 매수세 돌아올까",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467984",
+     "t": "2026-12-26T14:58:00+09:00",
+     "by": "goodnews1.com"
+    },
+    {
+     "title": "[2027 증시 전망] 내년 코스피 4300~9000선…'1만피' 기대 낮춘 증권가, ...",
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=247905",
+     "t": "2026-12-26T14:56:00+09:00",
+     "by": "job-post.co.kr"
+    },
+    {
+     "title": "코스피 외국인 비중 8개월만에 최저…새해는 어떨까",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910438&plink=ORI&cooper=NAVER",
+     "t": "2026-12-26T14:55:00+09:00",
+     "by": "sbs.co.kr"
+    },
     {
      "title": "[피플H] ①\" 코스피 좌우하는 반도체…AI 투자 다음 주자는 CPU\"",
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898479",
@@ -254,30 +242,12 @@
      "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1735228",
      "t": "2026-12-26T13:54:00+09:00",
      "by": "ebn.co.kr"
-    },
-    {
-     "title": "코스피 서 발 뺀 외인, 보유 비중 ‘37.27%’ 8개월 최저…반도체 매도 진...",
-     "link": "https://www.globalepic.co.kr/view.php?ud=2026122613263186587cc35ccc5c_29",
-     "t": "2026-12-26T13:32:00+09:00",
-     "by": "globalepic.co.kr"
-    },
-    {
-     "title": "코스피 외국인 비중 37.27%로 8개월 만에 최저…새해 복귀할까",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890595",
-     "t": "2026-12-26T13:24:00+09:00",
-     "by": "gokorea.kr"
-    },
-    {
-     "title": "코스피 외국인 순매도 행렬...보유비중 4월이래 최저",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612261314244248",
-     "t": "2026-12-26T13:14:00+09:00",
-     "by": "ytn.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 23,
+   "count": 22,
    "items": [
     {
      "title": "[피플H] ①\" 코스피 좌우하는 반도체…AI 투자 다음 주자는 CPU\"",
@@ -348,8 +318,80 @@
    ]
   },
   {
+   "name": "대한항공",
+   "count": 12,
+   "items": [
+    {
+     "title": "통합 대한항공, 중복 스케줄 줄이고 노선 늘려…소비자 선택권 확대",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898484",
+     "t": "2026-12-26T15:04:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
+    {
+     "title": "미주 왕복 항공권 최대 60만원 인하…통합 대한항공, 운임·노선 재편 본...",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=10046",
+     "t": "2026-12-26T14:45:00+09:00",
+     "by": "moneystorm.kr"
+    },
+    {
+     "title": "통합 대한항공, 미주 최저 운임 29.3% 인하…주요 노선 증편",
+     "link": "https://www.g-enews.com/view.php?ud=202612261203382886112616b072_1",
+     "t": "2026-12-26T12:06:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "통합 대한항공, 미주 7개 노선 '최저가 구간' 신설…최대 60만원 저렴",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892024",
+     "t": "2026-12-26T11:30:00+09:00",
+     "by": "getnews.co.kr"
+    },
+    {
+     "title": "대한항공, 29% 낮춘 운임등급 신설…스케줄·노선 재조정",
+     "link": "https://biz.sbs.co.kr/article_hub/20000355067?division=NAVER",
+     "t": "2026-12-26T11:05:00+09:00",
+     "by": "biz.sbs.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "빚투",
+   "count": 12,
+   "items": [
+    {
+     "title": "증권사 문턱 낮아지자 고개 든 '빚투'…신용융자 26조 재돌파",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372911",
+     "t": "2026-12-26T11:46:00+09:00",
+     "by": "ftoday.co.kr"
+    },
+    {
+     "title": "'빚투' 15거래일 연속 증가…투자자예탁금 88조원대로 감소",
+     "link": "https://www.jasm.co.kr/news/view/329203/?sc=Naver",
+     "t": "2026-12-26T11:26:00+09:00",
+     "by": "jasm.co.kr"
+    },
+    {
+     "title": "'빚투' 다시 늘어나나…신용융자 잔고 15거래일 연속 증가",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261226102249ZY0",
+     "t": "2026-12-26T10:23:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "다시 고개 드는 ‘빚투’…신용융자 잔고 15거래일 연속 증가",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612260010",
+     "t": "2026-12-26T10:08:00+09:00",
+     "by": "sentv.co.kr"
+    },
+    {
+     "title": "외국인 팔자에도 '빚투' 다시 꿈틀…신용융자 잔고 15거래일 연속 증가",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005992192",
+     "t": "2026-12-26T10:06:00+09:00",
+     "by": "mbnmoney.mbn.co.kr"
+    }
+   ]
+  },
+  {
    "name": "금리",
-   "count": 14,
+   "count": 11,
    "items": [
     {
      "title": "美 증시, 연말 앞두고 연준 의사록 주목…2027년 금리 경로 가늠",
@@ -379,42 +421,6 @@
      "title": "성장 꺾여도 금리 올린다…1월 인상 굳히는 연준, 셈법 복잡해진 한은",
      "link": "https://www.edaily.co.kr/News/Read?newsId=01279206645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-26T11:20:00+09:00",
-     "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "대한항공",
-   "count": 11,
-   "items": [
-    {
-     "title": "통합 대한항공, 미주 최저 운임 29.3% 인하…주요 노선 증편",
-     "link": "https://www.g-enews.com/view.php?ud=202612261203382886112616b072_1",
-     "t": "2026-12-26T12:06:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "통합 대한항공, 미주 7개 노선 '최저가 구간' 신설…최대 60만원 저렴",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892024",
-     "t": "2026-12-26T11:30:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "대한항공, 29% 낮춘 운임등급 신설…스케줄·노선 재조정",
-     "link": "https://biz.sbs.co.kr/article_hub/20000355067?division=NAVER",
-     "t": "2026-12-26T11:05:00+09:00",
-     "by": "biz.sbs.co.kr"
-    },
-    {
-     "title": "운임 올리고 저가 항공권 신설한 대한항공…소비자 실제 부담은",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=358677",
-     "t": "2026-12-26T10:00:00+09:00",
-     "by": "greened.kr"
-    },
-    {
-     "title": "\"미국 왕복 항공권 최대 60만원 싸진다\"…대한항공 무슨 일",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01220166645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-26T09:58:00+09:00",
      "by": "edaily.co.kr"
     }
    ]

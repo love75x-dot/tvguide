@@ -1,14 +1,20 @@
 {
- "updated": "2026-12-26T14:10:54.445899+09:00",
+ "updated": "2026-12-26T15:10:52.840854+09:00",
  "topics": [
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 48,
+   "count": 49,
    "angles": [
     "부작용"
    ],
    "items": [
+    {
+     "title": "독감 만 조심할 때가 아니다… 7주 연속 환자 늘어난 '이 감염병', 뜻밖의...",
+     "link": "https://www.wikitree.co.kr/articles/1186543",
+     "t": "2026-12-26T14:44:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "독감 대유행... 겨울철 건강 한 아침 생활 습관 제안",
      "link": "https://www.slist.kr/news/articleView.html?idxno=792685",
@@ -32,25 +38,25 @@
      "link": "https://www.koreadaily.com/article/20261224194804999",
      "t": "2026-12-25T12:48:00+09:00",
      "by": "koreadaily.com"
-    },
-    {
-     "title": "성탄절 덮친 독감 , 의심환자 유행기준 4배 훌쩍...소아과 '북적'",
-     "link": "https://www.ikbc.co.kr/article/view/kbc202612250026",
-     "t": "2026-12-25T11:36:00+09:00",
-     "by": "ikbc.co.kr"
     }
    ]
   },
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 24,
+   "count": 25,
    "angles": [
     "먹는 법",
     "효능",
     "부작용"
    ],
    "items": [
+    {
+     "title": "설현, 짜장라면에 달걀프라이까지⋯ 혈당 걱정된다면 면보다 ‘이것’ 먼...",
+     "link": "https://kormedi.com/?p=2931725",
+     "t": "2026-12-26T15:05:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "라면에 달걀 2개, 파 듬뿍 넣어 먹었더니...혈당, 체중에 변화가?",
      "link": "https://kormedi.com/?p=2931830",
@@ -71,12 +77,6 @@
     },
     {
      "title": "밥 식혀 먹으면 혈당 18% 덜 오른다더니…쌀부터 달랐다",
-     "link": "https://www.segye.com/newsView/20261226500466?OutUrl=naver",
-     "t": "2026-12-26T05:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "밥 식혀 먹으면 혈당 18% 덜 오른다더니…한국인 먹는 쌀은 효과 불분명",
      "link": "https://www.segye.com/newsView/20261226500466?OutUrl=naver",
      "t": "2026-12-26T05:02:00+09:00",
      "by": "segye.com"
@@ -127,7 +127,7 @@
   {
    "name": "염증",
    "kind": "질환·증상",
-   "count": 14,
+   "count": 13,
    "angles": [
     "부작용",
     "효능"
@@ -162,47 +162,6 @@
      "link": "https://kormedi.com/?p=2931526",
      "t": "2026-12-25T00:21:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "골다공증",
-   "kind": "질환·증상",
-   "count": 11,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "가임 기간 짧을수록 골다공증 위험 높아… 예방 ·관리 중요 [e건강~쏙]",
-     "link": "https://www.etoday.co.kr/news/view/2665052",
-     "t": "2026-12-26T07:00:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145977",
-     "t": "2026-12-24T10:42:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "초경 늦고 폐경 이르면 골다공증 위험 높아",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891809",
-     "t": "2026-12-23T17:16:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "늦은 초경·이른 폐경, 골다공증 위험 높인다",
-     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99729",
-     "t": "2026-12-23T16:38:00+09:00",
-     "by": "kmedinfo.co.kr"
-    },
-    {
-     "title": "초경부터 폐경까지 40년…골다공증 위험 18% 낮았다",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897767",
-     "t": "2026-12-23T16:26:00+09:00",
-     "by": "hansbiz.co.kr"
     }
    ]
   },
@@ -321,6 +280,47 @@
      "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60576",
      "t": "2026-12-24T18:14:00+09:00",
      "by": "koreahealthlog.com"
+    }
+   ]
+  },
+  {
+   "name": "골다공증",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "가임 기간 짧을수록 골다공증 위험 높아… 예방 ·관리 중요 [e건강~쏙]",
+     "link": "https://www.etoday.co.kr/news/view/2665052",
+     "t": "2026-12-26T07:00:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할...",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145977",
+     "t": "2026-12-24T10:42:00+09:00",
+     "by": "medisobizanews.com"
+    },
+    {
+     "title": "초경 늦고 폐경 이르면 골다공증 위험 높아",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891809",
+     "t": "2026-12-23T17:16:00+09:00",
+     "by": "getnews.co.kr"
+    },
+    {
+     "title": "늦은 초경·이른 폐경, 골다공증 위험 높인다",
+     "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99729",
+     "t": "2026-12-23T16:38:00+09:00",
+     "by": "kmedinfo.co.kr"
+    },
+    {
+     "title": "초경부터 폐경까지 40년…골다공증 위험 18% 낮았다",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897767",
+     "t": "2026-12-23T16:26:00+09:00",
+     "by": "hansbiz.co.kr"
     }
    ]
   },
@@ -456,6 +456,12 @@
    "angles": [],
    "items": [
     {
+     "title": "휴온스엔, \"김치 유래 유산균 담은 'K-면역 유산균' 선봬\"",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156104",
+     "t": "2026-12-26T14:38:00+09:00",
+     "by": "bizwnews.com"
+    },
+    {
      "title": "입안에서 ‘톡톡’ 터지는 유산균…건기식, 기능 성 넘어 ‘먹는 재미’...",
      "link": "https://biz.heraldcorp.com/article/10979657?ref=naver",
      "t": "2026-12-26T08:00:00+09:00",
@@ -478,78 +484,6 @@
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=106134",
      "t": "2026-12-24T11:20:00+09:00",
      "by": "dailypop.kr"
-    },
-    {
-     "title": "[2026 히트상품] hy, 50년 유산균 연구 피부 과학으로 확장…웰니스 뷰티...",
-     "link": "https://www.sportsseoul.com/news/read/1658392?ref=naver",
-     "t": "2026-12-24T06:11:00+09:00",
-     "by": "sportsseoul.com"
-    }
-   ]
-  },
-  {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 4,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "\"밥 먹고 10분 투자했는\" 걷기의 의외의 효과",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582614&class=27&grp=",
-     "t": "2026-12-25T16:57:00+09:00",
-     "by": "joseilbo.com"
-    },
-    {
-     "title": "이인옥 제주도 건강정책팀장 \"걷기 실천율 11%p 상승…생활 속 건강습관...",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127031",
-     "t": "2026-12-24T15:28:00+09:00",
-     "by": "bbsi.co.kr"
-    },
-    {
-     "title": "성동구, 건강 동행 지킴이 하반기 역량교육…걷기·세라밴드 체조 실습",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791874",
-     "t": "2026-12-24T10:52:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "평택시, '1530 걷기·근력운동 챌린지' 1기 참가자 모집",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468430",
-     "t": "2026-12-23T14:30:00+09:00",
-     "by": "queen.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "JW중외제약, 격주 투여 당뇨 신약 3상··· 혈당 조절·편의성 검증 나선...",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751627",
-     "t": "2026-12-24T19:27:00+09:00",
-     "by": "polinews.co.kr"
-    },
-    {
-     "title": "당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145977",
-     "t": "2026-12-24T10:42:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "대웅제약 제6회 4D 심포지엄 성료… 최신 당뇨 치료 공유",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088223",
-     "t": "2026-12-23T15:36:00+09:00",
-     "by": "newsclaim.co.kr"
-    },
-    {
-     "title": "대웅제약, ‘제6회 4D 심포지엄’ 개최…GLP-1RA·디지털 당뇨 치료 논의",
-     "link": "https://www.etoday.co.kr/news/view/2664608",
-     "t": "2026-12-23T14:36:00+09:00",
-     "by": "etoday.co.kr"
     }
    ]
   },
@@ -662,6 +596,34 @@
    ]
   },
   {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 3,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "\"밥 먹고 10분 투자했는\" 걷기의 의외의 효과",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582614&class=27&grp=",
+     "t": "2026-12-25T16:57:00+09:00",
+     "by": "joseilbo.com"
+    },
+    {
+     "title": "이인옥 제주도 건강정책팀장 \"걷기 실천율 11%p 상승…생활 속 건강습관...",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127031",
+     "t": "2026-12-24T15:28:00+09:00",
+     "by": "bbsi.co.kr"
+    },
+    {
+     "title": "성동구, 건강 동행 지킴이 하반기 역량교육…걷기·세라밴드 체조 실습",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791874",
+     "t": "2026-12-24T10:52:00+09:00",
+     "by": "gukjenews.com"
+    }
+   ]
+  },
+  {
    "name": "고혈압",
    "kind": "질환·증상",
    "count": 3,
@@ -684,6 +646,32 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633458",
      "t": "2026-12-23T19:18:00+09:00",
      "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "JW중외제약, 격주 투여 당뇨 신약 3상··· 혈당 조절·편의성 검증 나선...",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751627",
+     "t": "2026-12-24T19:27:00+09:00",
+     "by": "polinews.co.kr"
+    },
+    {
+     "title": "당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할...",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145977",
+     "t": "2026-12-24T10:42:00+09:00",
+     "by": "medisobizanews.com"
+    },
+    {
+     "title": "대웅제약 제6회 4D 심포지엄 성료… 최신 당뇨 치료 공유",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088223",
+     "t": "2026-12-23T15:36:00+09:00",
+     "by": "newsclaim.co.kr"
     }
    ]
   },
@@ -830,26 +818,6 @@
    ]
   },
   {
-   "name": "러닝",
-   "kind": "운동·생활",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "러닝 열풍에 커지는 에너지젤 시장…제약·식품사 격돌",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124773",
-     "t": "2026-12-23T16:42:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "유한양행, 러닝 특화 건강 식품 시장 공략⋯ 겨울철 야간 운동족 겨냥",
-     "link": "https://kormedi.com/?p=2930069",
-     "t": "2026-12-23T14:33:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "비타민C",
    "kind": "영양제",
    "count": 2,
@@ -953,6 +921,29 @@
      "link": "http://topclass.chosun.com/news/articleView.html?idxno=37231",
      "t": "2026-12-23T18:32:00+09:00",
      "by": "topclass.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "코로나",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "코로나 안 걸린 기안84, 감기 달고 사는 던에 파격 조언 “상한 걸 먹어...",
+     "link": "https://www.newsen.com/news_view.php?uid=202612252009526110",
+     "t": "2026-12-26T00:57:00+09:00",
+     "by": "newsen.com"
+    },
+    {
+     "title": "WHO \"기존 코로나19 백신 여전히 효과적…신규 변이에도 중증·사망 예방 ...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633564",
+     "t": "2026-12-24T19:04:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   }

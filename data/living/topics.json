@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T14:10:54.445899+09:00",
+ "updated": "2026-12-26T15:10:52.840854+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 93,
+   "count": 92,
    "angles": [],
    "items": [
     {
@@ -42,7 +42,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 41,
+   "count": 38,
    "angles": [
     "주의",
     "절약",
@@ -84,7 +84,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 39,
+   "count": 36,
    "angles": [
     "절약",
     "주의"
@@ -125,7 +125,7 @@
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 14,
+   "count": 13,
    "angles": [
     "주의",
     "방법",
@@ -310,32 +310,6 @@
    ]
   },
   {
-   "name": "단열",
-   "kind": "계절 살림",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "JB(주), 에너지 취약계층 지원···노후주택 단열·창호 개선",
-     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230889",
-     "t": "2026-12-24T16:34:00+09:00",
-     "by": "energy-news.co.kr"
-    },
-    {
-     "title": "단열 화재 이중고 서구 쪽방촌 찾은 추경호 시장",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088233",
-     "t": "2026-12-23T16:28:00+09:00",
-     "by": "newsclaim.co.kr"
-    },
-    {
-     "title": "단열 필름 붙이고 AI 바둑로봇 선물… GS칼텍스 22년째 온정",
-     "link": "https://www.kmib.co.kr/article/20261223500865",
-     "t": "2026-12-23T15:10:00+09:00",
-     "by": "kmib.co.kr"
-    }
-   ]
-  },
-  {
    "name": "보일러",
    "kind": "계절 살림",
    "count": 3,
@@ -473,29 +447,6 @@
    ]
   },
   {
-   "name": "가습기",
-   "kind": "계절 살림",
-   "count": 2,
-   "angles": [
-    "방법",
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "[건강꿀팁] 가습기 에 '오일·소독제' 넣지 마세요, 기도를 자극할 수 있...",
-     "link": "https://www.wikitree.co.kr/articles/1186295",
-     "t": "2026-12-25T07:12:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "가습기 살균제 피해자들 \"참사 배상 미흡…특별법 재개정 촉구\"",
-     "link": "https://www.yna.co.kr/view/AKR20261223114500004?input=1195m",
-     "t": "2026-12-23T14:41:00+09:00",
-     "by": "yna.co.kr"
-    }
-   ]
-  },
-  {
    "name": "곰팡이",
    "kind": "청소·세탁",
    "count": 2,
@@ -512,6 +463,26 @@
      "link": "https://www.wikitree.co.kr/articles/1185461",
      "t": "2026-12-23T15:18:00+09:00",
      "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "단열",
+   "kind": "계절 살림",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "JB(주), 에너지 취약계층 지원···노후주택 단열·창호 개선",
+     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230889",
+     "t": "2026-12-24T16:34:00+09:00",
+     "by": "energy-news.co.kr"
+    },
+    {
+     "title": "단열 화재 이중고 서구 쪽방촌 찾은 추경호 시장",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088233",
+     "t": "2026-12-23T16:28:00+09:00",
+     "by": "newsclaim.co.kr"
     }
    ]
   },
@@ -638,6 +609,22 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=854765",
      "t": "2026-12-24T08:10:00+09:00",
      "by": "jemin.com"
+    }
+   ]
+  },
+  {
+   "name": "가습기",
+   "kind": "계절 살림",
+   "count": 1,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[건강꿀팁] 가습기 에 '오일·소독제' 넣지 마세요, 기도를 자극할 수 있...",
+     "link": "https://www.wikitree.co.kr/articles/1186295",
+     "t": "2026-12-25T07:12:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:08:44.559048+09:00",
+ "updated": "2026-12-27T08:10:45.344300+09:00",
  "topics": [
   {
    "name": "김장",
@@ -42,7 +42,7 @@
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 32,
+   "count": 31,
    "angles": [
     "주의",
     "절약",
@@ -84,12 +84,18 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 20,
+   "count": 19,
    "angles": [
     "절약",
     "주의"
    ],
    "items": [
+    {
+     "title": "[청년 가격표] 전기요금 동결했지만…고지서 속 '연료비조정요금' 변수",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231564",
+     "t": "2026-12-27T08:02:00+09:00",
+     "by": "youthdaily.co.kr"
+    },
     {
      "title": "산업용 전기요금 차등제 도입...지역은 '실망'",
      "link": "https://news.knn.co.kr/news/article/196306",
@@ -113,12 +119,6 @@
      "link": "https://www.dailyt.co.kr/article/view/dlt202612250008",
      "t": "2026-12-25T13:36:00+09:00",
      "by": "dailyt.co.kr"
-    },
-    {
-     "title": "‘209조 부채’에 짓눌린 한전… 전기요금 동결에 ‘전전긍긍’",
-     "link": "https://www.munhwa.com/article/11641245?ref=naver",
-     "t": "2026-12-25T13:22:00+09:00",
-     "by": "munhwa.com"
     }
    ]
   },
@@ -235,38 +235,6 @@
      "link": "https://www.wikitree.co.kr/articles/1186251",
      "t": "2026-12-24T20:40:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "트리",
-   "kind": "인테리어·가구",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "주헌, 크리스마스 트리 앞 깜찍 겨울 감성",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309402",
-     "t": "2026-12-25T18:58:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "성탄절 지나면 애매해진다…트리, 언제 치우는 것이 좋을까?",
-     "link": "https://www.khan.co.kr/article/202612251200001",
-     "t": "2026-12-25T12:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "크리스마스 트리 켜자마자 재채기 폭발…14일 만에 곰팡이 포자 6배 뛰었...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854765",
-     "t": "2026-12-24T08:10:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "[심양섭의 정론직격] 블루 크리스마스: 화려한 트리, 닫힌 지갑, 텅 빈 ...",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=135167",
-     "t": "2026-12-24T07:26:00+09:00",
-     "by": "pennmike.com"
     }
    ]
   },
@@ -452,7 +420,7 @@
    ]
   },
   {
-   "name": "크리스마스 트리",
+   "name": "트리",
    "kind": "인테리어·가구",
    "count": 2,
    "angles": [],
@@ -464,10 +432,10 @@
      "by": "topstarnews.net"
     },
     {
-     "title": "크리스마스 트리 켜자마자 재채기 폭발…14일 만에 곰팡이 포자 6배 뛰었...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854765",
-     "t": "2026-12-24T08:10:00+09:00",
-     "by": "jemin.com"
+     "title": "성탄절 지나면 애매해진다…트리, 언제 치우는 것이 좋을까?",
+     "link": "https://www.khan.co.kr/article/202612251200001",
+     "t": "2026-12-25T12:00:00+09:00",
+     "by": "khan.co.kr"
     }
    ]
   },
@@ -484,20 +452,6 @@
      "link": "https://www.wikitree.co.kr/articles/1186295",
      "t": "2026-12-25T07:12:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "곰팡이",
-   "kind": "청소·세탁",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "크리스마스 트리 켜자마자 재채기 폭발…14일 만에 곰팡이 포자 6배 뛰었...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854765",
-     "t": "2026-12-24T08:10:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },
@@ -662,6 +616,20 @@
    ]
   },
   {
+   "name": "크리스마스 트리",
+   "kind": "인테리어·가구",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "주헌, 크리스마스 트리 앞 깜찍 겨울 감성",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309402",
+     "t": "2026-12-25T18:58:00+09:00",
+     "by": "topstarnews.net"
+    }
+   ]
+  },
+  {
    "name": "탈취",
    "kind": "청소·세탁",
    "count": 1,
@@ -672,6 +640,22 @@
      "link": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92481",
      "t": "2026-12-24T15:10:00+09:00",
      "by": "niceeconomy.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "할인",
+   "kind": "생활비·절약",
+   "count": 1,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "[단독] 한전 이사회, 산업용 할인 의결하며 ' 요금 정상화' 명시… 연료비...",
+     "link": "https://www.hankookilbo.com/news/article/A2026122415010005739?did=NA",
+     "t": "2026-12-24T19:31:00+09:00",
+     "by": "hankookilbo.com"
     }
    ]
   }

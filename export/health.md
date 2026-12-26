@@ -1,13 +1,13 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-27 07:08 (한국 시간)
+갱신: 2026-12-27 08:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
+- **혈당** (질환·증상, 기사 26건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
 - **독감** (질환·증상, 기사 24건)
 - **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **염증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 효능
 - **다이어트** (운동·생활, 기사 9건)
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
-- **단백질** (영양제, 기사 7건)
+- **단백질** (영양제, 기사 8건)
 - **면역력** (질환·증상, 기사 6건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **우울증** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **대장암** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
@@ -18,6 +18,10 @@
 - **콜레스테롤** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 
 ## 최근 24시간 건강 소식
+- “고구마에 ‘이것’ 더하니 찰떡궁합”…혈당 덜 오르고 영양까지 챙긴... (kormedi.com) https://kormedi.com/?p=2930292
+- “단백질·탄수화물 한번에 챙긴다”… 강민경이 먹은 ‘세 가지 식품’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302066.html
+- [슈가한의 푸드비즈트렌드] 식품 선택부터 구매까지, 인공지능이 바꾸는... (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=467462
+- 라면에 콩비지 넣고 끓이세요…영양 챙기고 나트륨 줄이는 조리법 (segye.com) https://www.segye.com/newsView/20261214509181?OutUrl=naver
 - [건강꿀팁] 감기와 독감 의 차이와 증상 , '병원'에 가야 하는 기준 7가지 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186658
 - “라면에 ‘이것’ 한 줌”⋯혈당 천천히 오르고, 나트륨 섭취 줄인다고... (kormedi.com) https://kormedi.com/?p=2931070
 - 샤워할 때 ‘이곳’ 대충 씻었다간…악취는 물론 피부 질환 까지 생길 수... (sedaily.com) https://www.sedaily.com/article/20131211?ref=naver
@@ -44,7 +48,3 @@
 - 숙명여대, 뼈 건강 기능성 소재 개발 나서 (naeil.com) https://www.naeil.com/news/read/613730?ref=naver
 - 성남시, 내년 2월 말까지 '한랭질환 응급실 감시체계' 가동 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733404
 - “체중 관리할 때 굶지 마세요”⋯살 뺄 때 도움되는 식품 3가지 (kormedi.com) https://kormedi.com/?p=2930809
-- [안광섭 AI 진테제] 클로드 사용 차단이 위험한 이유 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261226213825
-- "쉬는 날 몰아 자면 괜찮을까?"… 불규칙한 근무, 고혈압·당뇨 위험 키... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71877
-- 고열량 음식 즐기던 152㎏ 남성, 10개월만 50㎏ 감량 비법은 (donga.com) https://www.donga.com/news/Health/article/all/20261226/135269148/2
-- 체중 감량해 좋아했는데 근육 손실…건강하게 살 빼려면 (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238410

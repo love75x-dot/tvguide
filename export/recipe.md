@@ -1,9 +1,7 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-27 07:08 (한국 시간)
+갱신: 2026-12-27 08:10 (한국 시간)
 ## 지금 뜨는 요리
 - **경청** (흑백요리사)
-- **갈비찜** (편스토랑)
-- **홍게미역국** (편스토랑)
 - **김치찌개** (편스토랑)
 - **제육볶음** (편스토랑)
 - **봄동전**
@@ -24,9 +22,8 @@
 - 김가연, 김장 레시피 공개 했다 피로→♥임요환 조롱에 "내가 고소했냐" (osen.co.kr) http://www.osen.co.kr/article/G1112928001
 - ‘편스토랑’ 차승원, 3년 끊은 라면 먹었다…김설현이 끓이니 결국 그... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186426
 - 김설현, 3년간 라면 끊은 차승원 무너뜨렸다…그릇 싹 비우게 한 레시피 ... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-25/202612250100144680010862
-- '편스토랑' 차승원, 김설현 제육볶음 집밥 레시피 확정 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16309063
+- ' 편스토랑 ' 차승원, 김설현 제육볶음 집밥 레시피 확정 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16309063
 - ' 편스토랑 ' 차승원, 관리끝판왕 "1일1식→하루에 헬스장 2번...라면 안 먹... (joynews24.com) http://www.joynews24.com/view/9992040
 - ' 편스토랑 ' 차승원, 제육볶음에 고추장이 안들어간다고? 조회수 폭발했... (joynews24.com) http://www.joynews24.com/view/9992037
 - ' 편스토랑 ' 차승원, 김치찌개에 식용유를? 5분만에 뚝딱 김치찌개+김치... (joynews24.com) http://www.joynews24.com/view/9992036
-- 편스토랑 이정현 잡채·아이돌 갈비찜·홍게미역국 레시피 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612240331
 - 편스토랑 이정현, 아일릿 위해 관리식 요리 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16308620

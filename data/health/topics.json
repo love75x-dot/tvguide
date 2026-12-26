@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-27T07:08:44.559048+09:00",
+ "updated": "2026-12-27T08:10:45.344300+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 25,
+   "count": 26,
    "angles": [
     "먹는 법",
     "효능",
     "부작용"
    ],
    "items": [
+    {
+     "title": "“고구마에 ‘이것’ 더하니 찰떡궁합”…혈당 덜 오르고 영양까지 챙긴...",
+     "link": "https://kormedi.com/?p=2930292",
+     "t": "2026-12-27T08:06:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "“라면에 ‘이것’ 한 줌”⋯혈당 천천히 오르고, 나트륨 섭취 줄인다고...",
      "link": "https://kormedi.com/?p=2931070",
@@ -34,12 +40,6 @@
      "link": "https://www.segye.com/newsView/20261209516804?OutUrl=naver",
      "t": "2026-12-27T03:34:00+09:00",
      "by": "segye.com"
-    },
-    {
-     "title": "겨울 간식 3총사 ‘호떡·붕어빵·호빵’의 유혹…뱃살·혈당 관리 어떻...",
-     "link": "https://kormedi.com/?p=2930909",
-     "t": "2026-12-26T16:06:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -245,9 +245,15 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 7,
+   "count": 8,
    "angles": [],
    "items": [
+    {
+     "title": "“단백질·탄수화물 한번에 챙긴다”… 강민경이 먹은 ‘세 가지 식품’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302066.html",
+     "t": "2026-12-27T08:01:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "리만코리아, 식물성 단백질 ‘핏 쉐이크 스틱’ 리뉴얼 출시…휴대성·...",
      "link": "https://www.segye.com/newsView/20261225502791?OutUrl=naver",
@@ -271,12 +277,6 @@
      "link": "https://www.segye.com/newsView/20261225500650?OutUrl=naver",
      "t": "2026-12-25T05:02:00+09:00",
      "by": "segye.com"
-    },
-    {
-     "title": "근감소증 평가 지표 후보, 혈중 단백질 'PLAT' 발굴",
-     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60576",
-     "t": "2026-12-24T18:14:00+09:00",
-     "by": "koreahealthlog.com"
     }
    ]
   },
@@ -727,28 +727,6 @@
    ]
   },
   {
-   "name": "유방암",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "음주 잦은 때, 유방암 예방 돕는 콩·브로콜리·토마토⋯어떻게 먹을까...",
-     "link": "https://kormedi.com/?p=2931705",
-     "t": "2026-12-25T18:01:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "폐암·유방암 치료비 부담 완화 기대…항암요법 2건 급여기준 설정",
-     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2458357",
-     "t": "2026-12-24T07:20:00+09:00",
-     "by": "ccdailynews.com"
-    }
-   ]
-  },
-  {
    "name": "지방간",
    "kind": "질환·증상",
    "count": 2,
@@ -794,26 +772,6 @@
    ]
   },
   {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "[더 건강한 나] 국내 암 사망 1위 폐암…누가, 언제 검진받나",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261226104647M0c",
-     "t": "2026-12-26T10:48:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "폐암·유방암 치료비 부담 완화 기대…항암요법 2건 급여기준 설정",
-     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2458357",
-     "t": "2026-12-24T07:20:00+09:00",
-     "by": "ccdailynews.com"
-    }
-   ]
-  },
-  {
    "name": "갱년기",
    "kind": "질환·증상",
    "count": 1,
@@ -823,6 +781,20 @@
      "title": "“생리는 하는데 갱년기 증상이?”… 중년 여성에 나타난 변화, 알고 보...",
      "link": "https://kormedi.com/?p=2924245",
      "t": "2026-12-26T12:06:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "고구마",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "“고구마에 ‘이것’ 더하니 찰떡궁합”…혈당 덜 오르고 영양까지 챙긴...",
+     "link": "https://kormedi.com/?p=2930292",
+     "t": "2026-12-27T08:06:00+09:00",
      "by": "kormedi.com"
     }
    ]
@@ -880,6 +852,23 @@
      "link": "https://enter.etoday.co.kr/news/view/307180",
      "t": "2026-12-25T23:10:00+09:00",
      "by": "enter.etoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "반전",
+   "kind": "기타",
+   "count": 1,
+   "angles": [
+    "효능",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "아치 깔창, 비싼 만큼 효과 있을까… 엉덩이 통증 등 ‘반전 부작용’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402678.html",
+     "t": "2026-12-25T15:01:00+09:00",
+     "by": "health.chosun.com"
     }
    ]
   }

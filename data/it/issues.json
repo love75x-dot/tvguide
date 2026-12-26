@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T07:08:44.559048+09:00",
+ "updated": "2026-12-27T08:10:45.344300+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 53,
+   "count": 47,
    "items": [
     {
      "title": "[2026 금융 결산②] 역대급 실적에도 신뢰 '흔들'… 해킹 ·담합·가계빚 ...",
@@ -75,8 +75,14 @@
   },
   {
    "name": "반도체",
-   "count": 21,
+   "count": 22,
    "items": [
+    {
+     "title": "SK스퀘어, 티맵모빌리티 경영권 골드만삭스에 6000억원 매각…AI· 반도체 ...",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333201",
+     "t": "2026-12-27T07:54:00+09:00",
+     "by": "thepublic.kr"
+    },
     {
      "title": "[2027 대전망] 삼전·닉스, 여전히 '원픽'… 반도체 호황 더 간다",
      "link": "https://news.dealsitetv.com/articles/180430",
@@ -100,12 +106,78 @@
      "link": "https://www.g-enews.com/view.php?ud=202612261704335680c8c1c064d_1",
      "t": "2026-12-27T05:46:00+09:00",
      "by": "g-enews.com"
+    }
+   ]
+  },
+  {
+   "name": "보안",
+   "count": 19,
+   "items": [
+    {
+     "title": "블랙보드, 보안 사고 조사 이유로 LMS 전 세계 중단…원인·복구 시각은...",
+     "link": "https://www.wikitree.co.kr/articles/1186655",
+     "t": "2026-12-27T06:08:00+09:00",
+     "by": "wikitree.co.kr"
     },
     {
-     "title": "미·중 AI 패권 경쟁, 반도체 넘어 ‘학습 데이터’로 확전…美 업체들...",
-     "link": "https://news-s.kr/view.html?id=L2612270126026e93",
-     "t": "2026-12-27T01:34:00+09:00",
-     "by": "news-s.kr"
+     "title": "[AI 대격변 2026] AI 해킹 기승에 보안 AI 맞불…정책은 '징벌' 치우쳐",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003769",
+     "t": "2026-12-27T06:00:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
+     "title": "[AI 보안 정책진단 ②] 운영 맡겨도 남는 기관 책임…공공 클라우드 보안 ...",
+     "link": "https://www.ddaily.co.kr/page/view/2026122523172948745",
+     "t": "2026-12-27T06:00:00+09:00",
+     "by": "ddaily.co.kr"
+    },
+    {
+     "title": "2027년 사이버 보안 대전환…AI 자율성 통제·비인간 신원 보호·양자내성...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210513",
+     "t": "2026-12-26T22:46:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "2027년 AI 보안 8대 전망…'AI 에이전트의 접근 권한'이 기업 보안 최대...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210512",
+     "t": "2026-12-26T22:16:00+09:00",
+     "by": "dailysecu.com"
+    }
+   ]
+  },
+  {
+   "name": "게임",
+   "count": 15,
+   "items": [
+    {
+     "title": "韓 게임 업계, 숨고르기 끝…내년 신작 쏟아낸다",
+     "link": "https://theviewers.co.kr/View.aspx?No=4374628",
+     "t": "2026-12-27T08:02:00+09:00",
+     "by": "theviewers.co.kr"
+    },
+    {
+     "title": "[KISTI의 과학향기] 게임 , 과학자의 또다른 실험공간 되다",
+     "link": "https://www.dt.co.kr/article/12102449?ref=naver",
+     "t": "2026-12-27T06:00:00+09:00",
+     "by": "dt.co.kr"
+    },
+    {
+     "title": "그래픽으로 겨루던 에픽·유니티, 이젠 AI 로 게임 개발 속도전",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004120",
+     "t": "2026-12-27T05:00:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
+     "title": "콘진원, AI 활용 게임 개발 인재 양성…게임인재원 신입 교육생 100명 모...",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=761527",
+     "t": "2026-12-27T01:24:00+09:00",
+     "by": "econovill.com"
+    },
+    {
+     "title": "사이 게임 즈, 개발팀이 전하는 '로스트오더' 개발 과정의 이야기",
+     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63529",
+     "t": "2026-12-26T15:02:00+09:00",
+     "by": "gamevu.co.kr"
     }
    ]
   },
@@ -142,78 +214,6 @@
      "link": "https://www.etnews.com/20261226000021",
      "t": "2026-12-26T12:29:00+09:00",
      "by": "etnews.com"
-    }
-   ]
-  },
-  {
-   "name": "게임",
-   "count": 14,
-   "items": [
-    {
-     "title": "[KISTI의 과학향기] 게임 , 과학자의 또다른 실험공간 되다",
-     "link": "https://www.dt.co.kr/article/12102449?ref=naver",
-     "t": "2026-12-27T06:00:00+09:00",
-     "by": "dt.co.kr"
-    },
-    {
-     "title": "그래픽으로 겨루던 에픽·유니티, 이젠 AI 로 게임 개발 속도전",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004120",
-     "t": "2026-12-27T05:00:00+09:00",
-     "by": "it.chosun.com"
-    },
-    {
-     "title": "콘진원, AI 활용 게임 개발 인재 양성…게임인재원 신입 교육생 100명 모...",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=761527",
-     "t": "2026-12-27T01:24:00+09:00",
-     "by": "econovill.com"
-    },
-    {
-     "title": "사이 게임 즈, 개발팀이 전하는 '로스트오더' 개발 과정의 이야기",
-     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63529",
-     "t": "2026-12-26T15:02:00+09:00",
-     "by": "gamevu.co.kr"
-    },
-    {
-     "title": "[구기향의 문화이야기] 게임 기업은 지금 어떤 수장을 필요로 하는가",
-     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63527",
-     "t": "2026-12-26T13:22:00+09:00",
-     "by": "gamevu.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "한컴 직원",
-   "count": 5,
-   "items": [
-    {
-     "title": "한컴, AI 직원 12명이 부른 크리스마스 캐럴…혼자서도 팀을 꾸리는 시...",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143155",
-     "t": "2026-12-26T20:32:00+09:00",
-     "by": "e-science.co.kr"
-    },
-    {
-     "title": "한컴, AI 직원 12명이 부른 크리스마스 캐럴…'노마디안' 이색 마케팅",
-     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43432",
-     "t": "2026-12-26T17:50:00+09:00",
-     "by": "aitimes.kr"
-    },
-    {
-     "title": "한컴, AI 직원이 부르는 크리스마스 캐럴 공개…'노마디안' 마케팅 강화",
-     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411772",
-     "t": "2026-12-26T17:06:00+09:00",
-     "by": "epnc.co.kr"
-    },
-    {
-     "title": "한컴, AI 직원 12명이 부른 '노마디안' 캐럴 공개…조회수 100만회 돌파",
-     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372912",
-     "t": "2026-12-26T14:00:00+09:00",
-     "by": "ftoday.co.kr"
-    },
-    {
-     "title": "\"캐럴로 들려주는 AI 조직\"...한컴, AI 직원이 부른 '노마디안' 캐럴로 ...",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145522",
-     "t": "2026-12-26T12:56:00+09:00",
-     "by": "popcornnews.net"
     }
    ]
   }

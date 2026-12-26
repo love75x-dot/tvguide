@@ -1,707 +1,5 @@
 {
  "days": {
-  "2026-12-12": [
-   {
-    "rank": 1,
-    "channel": "SBS",
-    "program": "SBS금토드라마(굿파트너2)",
-    "rating": 16.0,
-    "kind": "지상파"
-   },
-   {
-    "rank": 2,
-    "channel": "KBS2",
-    "program": "KBS2주말드라마(사랑이온다)",
-    "rating": 15.5,
-    "kind": "지상파"
-   },
-   {
-    "rank": 3,
-    "channel": "MBC",
-    "program": "놀면뭐하니95MBC서울가요제1부",
-    "rating": 7.0,
-    "kind": "지상파"
-   },
-   {
-    "rank": 4,
-    "channel": "KBS2",
-    "program": "불후의명곡",
-    "rating": 6.0,
-    "kind": "지상파"
-   },
-   {
-    "rank": 5,
-    "channel": "KBS2",
-    "program": "KBS2대하드라마(문무)",
-    "rating": 5.1,
-    "kind": "지상파"
-   },
-   {
-    "rank": 6,
-    "channel": "KBS1",
-    "program": "KBS9시뉴스",
-    "rating": 4.6,
-    "kind": "지상파"
-   },
-   {
-    "rank": 7,
-    "channel": "KBS1",
-    "program": "동네한바퀴",
-    "rating": 4.4,
-    "kind": "지상파"
-   },
-   {
-    "rank": 7,
-    "channel": "MBC",
-    "program": "MBC뉴스데스크",
-    "rating": 4.4,
-    "kind": "지상파"
-   },
-   {
-    "rank": 9,
-    "channel": "KBS1",
-    "program": "정답없는토크쇼인생퀴즈",
-    "rating": 4.0,
-    "kind": "지상파"
-   },
-   {
-    "rank": 10,
-    "channel": "SBS",
-    "program": "SBS금토드라마(굿파트너2 )",
-    "rating": 3.8,
-    "kind": "지상파"
-   },
-   {
-    "rank": 11,
-    "channel": "SBS",
-    "program": "그것이알고싶다",
-    "rating": 3.7,
-    "kind": "지상파"
-   },
-   {
-    "rank": 11,
-    "channel": "KBS1",
-    "program": "걸어서세계속으로",
-    "rating": 3.7,
-    "kind": "지상파"
-   },
-   {
-    "rank": 13,
-    "channel": "KBS2",
-    "program": "살림하는남자들",
-    "rating": 3.6,
-    "kind": "지상파"
-   },
-   {
-    "rank": 13,
-    "channel": "KBS1",
-    "program": "특파원보고세계는지금",
-    "rating": 3.6,
-    "kind": "지상파"
-   },
-   {
-    "rank": 13,
-    "channel": "KBS1",
-    "program": "남북의창",
-    "rating": 3.6,
-    "kind": "지상파"
-   },
-   {
-    "rank": 16,
-    "channel": "KBS1",
-    "program": "KBS뉴스(09:30)",
-    "rating": 3.5,
-    "kind": "지상파"
-   },
-   {
-    "rank": 17,
-    "channel": "KBS1",
-    "program": "KBS뉴스광장2부",
-    "rating": 3.4,
-    "kind": "지상파"
-   },
-   {
-    "rank": 18,
-    "channel": "KBS1",
-    "program": "팔도밥상",
-    "rating": 3.2,
-    "kind": "지상파"
-   },
-   {
-    "rank": 19,
-    "channel": "KBS1",
-    "program": "동물의왕국",
-    "rating": 3.1,
-    "kind": "지상파"
-   },
-   {
-    "rank": 19,
-    "channel": "KBS1",
-    "program": "KBS뉴스(19:00)",
-    "rating": 3.1,
-    "kind": "지상파"
-   },
-   {
-    "rank": 21,
-    "channel": "KBS1",
-    "program": "동행",
-    "rating": 2.9,
-    "kind": "지상파"
-   },
-   {
-    "rank": 22,
-    "channel": "MBC",
-    "program": "나혼자산다스페셜",
-    "rating": 2.8,
-    "kind": "지상파"
-   },
-   {
-    "rank": 23,
-    "channel": "MBC",
-    "program": "전지적참견시점",
-    "rating": 2.7,
-    "kind": "지상파"
-   },
-   {
-    "rank": 24,
-    "channel": "SBS",
-    "program": "SBS8뉴스",
-    "rating": 2.5,
-    "kind": "지상파"
-   },
-   {
-    "rank": 25,
-    "channel": "KBS1",
-    "program": "숨터스페셜",
-    "rating": 2.4,
-    "kind": "지상파"
-   },
-   {
-    "rank": 26,
-    "channel": "MBC",
-    "program": "행복드림로또645",
-    "rating": 2.3,
-    "kind": "지상파"
-   },
-   {
-    "rank": 27,
-    "channel": "KBS1",
-    "program": "KBS뉴스(12:00)",
-    "rating": 2.1,
-    "kind": "지상파"
-   },
-   {
-    "rank": 28,
-    "channel": "KBS1",
-    "program": "KBS뉴스(17:00)",
-    "rating": 2.0,
-    "kind": "지상파"
-   },
-   {
-    "rank": 28,
-    "channel": "KBS1",
-    "program": "사랑의가족",
-    "rating": 2.0,
-    "kind": "지상파"
-   },
-   {
-    "rank": 30,
-    "channel": "KBS1",
-    "program": "국가유산순례드오거휘",
-    "rating": 1.8,
-    "kind": "지상파"
-   },
-   {
-    "rank": 1,
-    "channel": "JTBC",
-    "program": "JTBC토일드라마(신의구슬)",
-    "rating": 4.014,
-    "kind": "종편"
-   },
-   {
-    "rank": 2,
-    "channel": "TV CHOSUN",
-    "program": "강적들",
-    "rating": 2.688,
-    "kind": "종편"
-   },
-   {
-    "rank": 3,
-    "channel": "채널A",
-    "program": "뉴스TOP10",
-    "rating": 1.802,
-    "kind": "종편"
-   },
-   {
-    "rank": 4,
-    "channel": "JTBC",
-    "program": "아는형님",
-    "rating": 1.688,
-    "kind": "종편"
-   },
-   {
-    "rank": 5,
-    "channel": "채널A",
-    "program": "뉴스A",
-    "rating": 1.64,
-    "kind": "종편"
-   },
-   {
-    "rank": 6,
-    "channel": "TV CHOSUN",
-    "program": "TV조선뉴스7",
-    "rating": 1.544,
-    "kind": "종편"
-   },
-   {
-    "rank": 7,
-    "channel": "MBN",
-    "program": "속풀이쇼동치미2부",
-    "rating": 1.532,
-    "kind": "종편"
-   },
-   {
-    "rank": 8,
-    "channel": "MBN",
-    "program": "MBN뉴스센터",
-    "rating": 1.434,
-    "kind": "종편"
-   },
-   {
-    "rank": 9,
-    "channel": "MBN",
-    "program": "나는자연인이다",
-    "rating": 1.131,
-    "kind": "종편"
-   },
-   {
-    "rank": 10,
-    "channel": "JTBC",
-    "program": "JTBC뉴스룸",
-    "rating": 1.115,
-    "kind": "종편"
-   },
-   {
-    "rank": 11,
-    "channel": "TV CHOSUN",
-    "program": "시사팩트플러스",
-    "rating": 1.109,
-    "kind": "종편"
-   },
-   {
-    "rank": 12,
-    "channel": "MBN",
-    "program": "속풀이쇼동치미1부",
-    "rating": 1.063,
-    "kind": "종편"
-   },
-   {
-    "rank": 13,
-    "channel": "JTBC",
-    "program": "한블리한문철의블랙박스리뷰",
-    "rating": 1.049,
-    "kind": "종편"
-   },
-   {
-    "rank": 14,
-    "channel": "MBN",
-    "program": "MBN토요와이드",
-    "rating": 0.96,
-    "kind": "종편"
-   },
-   {
-    "rank": 15,
-    "channel": "TV CHOSUN",
-    "program": "미스트롯포유",
-    "rating": 0.917,
-    "kind": "종편"
-   },
-   {
-    "rank": 16,
-    "channel": "JTBC",
-    "program": "이혼숙려캠프",
-    "rating": 0.916,
-    "kind": "종편"
-   },
-   {
-    "rank": 17,
-    "channel": "JTBC",
-    "program": "이혼숙려캠프",
-    "rating": 0.873,
-    "kind": "종편"
-   },
-   {
-    "rank": 18,
-    "channel": "MBN",
-    "program": "언포게터블듀엣2-2부",
-    "rating": 0.849,
-    "kind": "종편"
-   },
-   {
-    "rank": 19,
-    "channel": "TV CHOSUN",
-    "program": "미스앤미스터불타는금요일",
-    "rating": 0.827,
-    "kind": "종편"
-   },
-   {
-    "rank": 20,
-    "channel": "MBN",
-    "program": "속풀이쇼동치미",
-    "rating": 0.768,
-    "kind": "종편"
-   },
-   {
-    "rank": 1,
-    "channel": "tvN",
-    "program": "TVN토일드라마(기프트 )",
-    "rating": 5.758,
-    "kind": "케이블"
-   },
-   {
-    "rank": 2,
-    "channel": "YTN",
-    "program": "뉴스와이드(07:50)",
-    "rating": 1.912,
-    "kind": "케이블"
-   },
-   {
-    "rank": 3,
-    "channel": "ENA",
-    "program": "지구마불세계여행4",
-    "rating": 1.842,
-    "kind": "케이블"
-   },
-   {
-    "rank": 4,
-    "channel": "tvN",
-    "program": "놀라운토요일세대초월음악예능",
-    "rating": 1.737,
-    "kind": "케이블"
-   },
-   {
-    "rank": 5,
-    "channel": "tvN",
-    "program": "그냥사람친구",
-    "rating": 1.599,
-    "kind": "케이블"
-   },
-   {
-    "rank": 6,
-    "channel": "연합뉴스TV",
-    "program": "와이드08",
-    "rating": 1.53,
-    "kind": "케이블"
-   },
-   {
-    "rank": 7,
-    "channel": "YTN",
-    "program": "뉴스와이드(09:50)",
-    "rating": 1.522,
-    "kind": "케이블"
-   },
-   {
-    "rank": 8,
-    "channel": "tvN",
-    "program": "그냥사람친구",
-    "rating": 1.466,
-    "kind": "케이블"
-   },
-   {
-    "rank": 9,
-    "channel": "tvN",
-    "program": "두번째시그널",
-    "rating": 1.402,
-    "kind": "케이블"
-   },
-   {
-    "rank": 10,
-    "channel": "YTN",
-    "program": "뉴스와이드(11:50)",
-    "rating": 1.337,
-    "kind": "케이블"
-   },
-   {
-    "rank": 11,
-    "channel": "YTN",
-    "program": "뉴스와이드(17:50)",
-    "rating": 1.307,
-    "kind": "케이블"
-   },
-   {
-    "rank": 12,
-    "channel": "tvN",
-    "program": "그냥사람친구",
-    "rating": 1.3,
-    "kind": "케이블"
-   },
-   {
-    "rank": 13,
-    "channel": "연합뉴스TV",
-    "program": "와이드11",
-    "rating": 1.239,
-    "kind": "케이블"
-   },
-   {
-    "rank": 14,
-    "channel": "연합뉴스TV",
-    "program": "연합뉴스TV뉴스10",
-    "rating": 1.197,
-    "kind": "케이블"
-   },
-   {
-    "rank": 15,
-    "channel": "YTN",
-    "program": "YTN24(13:50)",
-    "rating": 1.191,
-    "kind": "케이블"
-   },
-   {
-    "rank": 16,
-    "channel": "YTN",
-    "program": "뉴스START3부",
-    "rating": 1.048,
-    "kind": "케이블"
-   },
-   {
-    "rank": 17,
-    "channel": "YTN",
-    "program": "뉴스와이드(15:50)",
-    "rating": 1.047,
-    "kind": "케이블"
-   },
-   {
-    "rank": 18,
-    "channel": "tvN",
-    "program": "유퀴즈온더블럭",
-    "rating": 1.038,
-    "kind": "케이블"
-   },
-   {
-    "rank": 19,
-    "channel": "연합뉴스TV",
-    "program": "와이드17",
-    "rating": 0.953,
-    "kind": "케이블"
-   },
-   {
-    "rank": 20,
-    "channel": "tvN",
-    "program": "마음도채우는밥심남겨서뭐하게",
-    "rating": 0.935,
-    "kind": "케이블"
-   },
-   {
-    "rank": 21,
-    "channel": "YTN",
-    "program": "YTN24(14:50)",
-    "rating": 0.911,
-    "kind": "케이블"
-   },
-   {
-    "rank": 22,
-    "channel": "연합뉴스TV",
-    "program": "연합뉴스TV뉴스14",
-    "rating": 0.902,
-    "kind": "케이블"
-   },
-   {
-    "rank": 23,
-    "channel": "연합뉴스TV",
-    "program": "뉴스오늘3부",
-    "rating": 0.895,
-    "kind": "케이블"
-   },
-   {
-    "rank": 24,
-    "channel": "연합뉴스TV",
-    "program": "연합뉴스TV뉴스20",
-    "rating": 0.873,
-    "kind": "케이블"
-   },
-   {
-    "rank": 25,
-    "channel": "연합뉴스TV",
-    "program": "연합뉴스TV뉴스24",
-    "rating": 0.87,
-    "kind": "케이블"
-   },
-   {
-    "rank": 26,
-    "channel": "연합뉴스TV",
-    "program": "연합뉴스TV뉴스13",
-    "rating": 0.863,
-    "kind": "케이블"
-   },
-   {
-    "rank": 27,
-    "channel": "tvN",
-    "program": "두번째시그널",
-    "rating": 0.862,
-    "kind": "케이블"
-   },
-   {
-    "rank": 28,
-    "channel": "ENA",
-    "program": "지구마불세계여행4",
-    "rating": 0.854,
-    "kind": "케이블"
-   },
-   {
-    "rank": 29,
-    "channel": "연합뉴스TV",
-    "program": "연합뉴스TV뉴스23",
-    "rating": 0.842,
-    "kind": "케이블"
-   },
-   {
-    "rank": 30,
-    "channel": "YTN",
-    "program": "YTN24(20:50)",
-    "rating": 0.836,
-    "kind": "케이블"
-   },
-   {
-    "rank": 31,
-    "channel": "MBC every1",
-    "program": "나혼자산다",
-    "rating": 0.813,
-    "kind": "케이블"
-   },
-   {
-    "rank": 32,
-    "channel": "연합뉴스TV",
-    "program": "생생네트워크",
-    "rating": 0.811,
-    "kind": "케이블"
-   },
-   {
-    "rank": 33,
-    "channel": "YTN",
-    "program": "YTN24(19:50)",
-    "rating": 0.803,
-    "kind": "케이블"
-   },
-   {
-    "rank": 34,
-    "channel": "KBS드라마",
-    "program": "사랑이온다",
-    "rating": 0.784,
-    "kind": "케이블"
-   },
-   {
-    "rank": 35,
-    "channel": "YTN",
-    "program": "뉴스START2부",
-    "rating": 0.771,
-    "kind": "케이블"
-   },
-   {
-    "rank": 36,
-    "channel": "연합뉴스TV",
-    "program": "연합뉴스TV뉴스22",
-    "rating": 0.766,
-    "kind": "케이블"
-   },
-   {
-    "rank": 37,
-    "channel": "연합뉴스TV",
-    "program": "연합뉴스TV뉴스19",
-    "rating": 0.755,
-    "kind": "케이블"
-   },
-   {
-    "rank": 38,
-    "channel": "KBSN스포츠",
-    "program": "2026/2027V리그여자부",
-    "rating": 0.743,
-    "kind": "케이블"
-   },
-   {
-    "rank": 38,
-    "channel": "연합뉴스TV",
-    "program": "뉴스1번지",
-    "rating": 0.743,
-    "kind": "케이블"
-   },
-   {
-    "rank": 40,
-    "channel": "KBS드라마",
-    "program": "욕망의덫",
-    "rating": 0.737,
-    "kind": "케이블"
-   },
-   {
-    "rank": 41,
-    "channel": "연합뉴스TV",
-    "program": "연합뉴스TV뉴스15",
-    "rating": 0.682,
-    "kind": "케이블"
-   },
-   {
-    "rank": 42,
-    "channel": "YTN",
-    "program": "황금나침반",
-    "rating": 0.663,
-    "kind": "케이블"
-   },
-   {
-    "rank": 43,
-    "channel": "SBS Sports",
-    "program": "2026/2027V리그",
-    "rating": 0.621,
-    "kind": "케이블"
-   },
-   {
-    "rank": 44,
-    "channel": "MBC every1",
-    "program": "나혼자산다",
-    "rating": 0.603,
-    "kind": "케이블"
-   },
-   {
-    "rank": 45,
-    "channel": "YTN",
-    "program": "뉴스와이드(21:50)",
-    "rating": 0.601,
-    "kind": "케이블"
-   },
-   {
-    "rank": 46,
-    "channel": "KBS드라마",
-    "program": "욕망의덫",
-    "rating": 0.6,
-    "kind": "케이블"
-   },
-   {
-    "rank": 47,
-    "channel": "연합뉴스TV",
-    "program": "해외특선인류진화의비밀이야기",
-    "rating": 0.598,
-    "kind": "케이블"
-   },
-   {
-    "rank": 48,
-    "channel": "연합뉴스TV",
-    "program": "연합뉴스TV뉴스01",
-    "rating": 0.591,
-    "kind": "케이블"
-   },
-   {
-    "rank": 49,
-    "channel": "MBC every1",
-    "program": "나혼자산다",
-    "rating": 0.577,
-    "kind": "케이블"
-   },
-   {
-    "rank": 50,
-    "channel": "채널S",
-    "program": "니가내라독박투어",
-    "rating": 0.557,
-    "kind": "케이블"
-   }
-  ],
   "2026-12-13": [
    {
     "rank": 1,
@@ -9827,638 +9125,717 @@
     "rating": 0.57,
     "kind": "케이블"
    }
+  ],
+  "2026-12-26": [
+   {
+    "rank": 1,
+    "channel": "SBS",
+    "program": "SBS금토드라마(굿파트너2)",
+    "rating": 17.5,
+    "kind": "지상파"
+   },
+   {
+    "rank": 2,
+    "channel": "KBS2",
+    "program": "KBS2주말드라마(사랑이온다)",
+    "rating": 15.7,
+    "kind": "지상파"
+   },
+   {
+    "rank": 3,
+    "channel": "KBS1",
+    "program": "동네한바퀴",
+    "rating": 5.8,
+    "kind": "지상파"
+   },
+   {
+    "rank": 4,
+    "channel": "KBS2",
+    "program": "불후의명곡",
+    "rating": 5.7,
+    "kind": "지상파"
+   },
+   {
+    "rank": 5,
+    "channel": "KBS1",
+    "program": "정답없는토크쇼인생퀴즈",
+    "rating": 5.3,
+    "kind": "지상파"
+   },
+   {
+    "rank": 6,
+    "channel": "KBS1",
+    "program": "KBS9시뉴스",
+    "rating": 5.2,
+    "kind": "지상파"
+   },
+   {
+    "rank": 7,
+    "channel": "MBC",
+    "program": "MBC뉴스데스크",
+    "rating": 4.6,
+    "kind": "지상파"
+   },
+   {
+    "rank": 7,
+    "channel": "KBS1",
+    "program": "KBS뉴스(09:30)",
+    "rating": 4.6,
+    "kind": "지상파"
+   },
+   {
+    "rank": 9,
+    "channel": "KBS2",
+    "program": "KBS연예대상",
+    "rating": 4.5,
+    "kind": "지상파"
+   },
+   {
+    "rank": 9,
+    "channel": "KBS2",
+    "program": "KBS연예대상",
+    "rating": 4.5,
+    "kind": "지상파"
+   },
+   {
+    "rank": 11,
+    "channel": "KBS1",
+    "program": "걸어서세계속으로",
+    "rating": 4.4,
+    "kind": "지상파"
+   },
+   {
+    "rank": 12,
+    "channel": "SBS",
+    "program": "SBS금토드라마(굿파트너2 )",
+    "rating": 4.3,
+    "kind": "지상파"
+   },
+   {
+    "rank": 12,
+    "channel": "MBC",
+    "program": "놀면뭐하니",
+    "rating": 4.3,
+    "kind": "지상파"
+   },
+   {
+    "rank": 14,
+    "channel": "KBS1",
+    "program": "KBS뉴스(19:00)",
+    "rating": 4.1,
+    "kind": "지상파"
+   },
+   {
+    "rank": 14,
+    "channel": "KBS1",
+    "program": "남북의창",
+    "rating": 4.1,
+    "kind": "지상파"
+   },
+   {
+    "rank": 16,
+    "channel": "KBS1",
+    "program": "동행",
+    "rating": 3.8,
+    "kind": "지상파"
+   },
+   {
+    "rank": 17,
+    "channel": "KBS1",
+    "program": "팔도밥상",
+    "rating": 3.6,
+    "kind": "지상파"
+   },
+   {
+    "rank": 18,
+    "channel": "SBS",
+    "program": "그것이알고싶다",
+    "rating": 3.4,
+    "kind": "지상파"
+   },
+   {
+    "rank": 19,
+    "channel": "KBS1",
+    "program": "동물의왕국",
+    "rating": 3.3,
+    "kind": "지상파"
+   },
+   {
+    "rank": 20,
+    "channel": "KBS1",
+    "program": "2026KBS영상실록국제편",
+    "rating": 2.9,
+    "kind": "지상파"
+   },
+   {
+    "rank": 20,
+    "channel": "KBS1",
+    "program": "숨터스페셜",
+    "rating": 2.9,
+    "kind": "지상파"
+   },
+   {
+    "rank": 20,
+    "channel": "MBC",
+    "program": "나혼자산다스페셜",
+    "rating": 2.9,
+    "kind": "지상파"
+   },
+   {
+    "rank": 23,
+    "channel": "SBS",
+    "program": "SBS8뉴스",
+    "rating": 2.8,
+    "kind": "지상파"
+   },
+   {
+    "rank": 24,
+    "channel": "KBS1",
+    "program": "KBS뉴스(12:00)",
+    "rating": 2.6,
+    "kind": "지상파"
+   },
+   {
+    "rank": 25,
+    "channel": "KBS1",
+    "program": "KBS뉴스(17:00)",
+    "rating": 2.5,
+    "kind": "지상파"
+   },
+   {
+    "rank": 25,
+    "channel": "KBS1",
+    "program": "KBS뉴스광장",
+    "rating": 2.5,
+    "kind": "지상파"
+   },
+   {
+    "rank": 27,
+    "channel": "SBS",
+    "program": "무엇이든해줄지니비서진",
+    "rating": 2.4,
+    "kind": "지상파"
+   },
+   {
+    "rank": 27,
+    "channel": "KBS1",
+    "program": "두명의충무공하나의전술",
+    "rating": 2.4,
+    "kind": "지상파"
+   },
+   {
+    "rank": 29,
+    "channel": "MBC",
+    "program": "전지적참견시점",
+    "rating": 2.3,
+    "kind": "지상파"
+   },
+   {
+    "rank": 30,
+    "channel": "KBS1",
+    "program": "국가유산순례드오거휘",
+    "rating": 2.2,
+    "kind": "지상파"
+   },
+   {
+    "rank": 1,
+    "channel": "JTBC",
+    "program": "JTBC토일드라마(신의구슬)",
+    "rating": 5.573,
+    "kind": "종편"
+   },
+   {
+    "rank": 2,
+    "channel": "TV CHOSUN",
+    "program": "강적들",
+    "rating": 3.81,
+    "kind": "종편"
+   },
+   {
+    "rank": 3,
+    "channel": "TV CHOSUN",
+    "program": "미스터트롯4-2부",
+    "rating": 3.061,
+    "kind": "종편"
+   },
+   {
+    "rank": 4,
+    "channel": "TV CHOSUN",
+    "program": "TV조선뉴스7",
+    "rating": 2.991,
+    "kind": "종편"
+   },
+   {
+    "rank": 5,
+    "channel": "TV CHOSUN",
+    "program": "미스터트롯4-1부",
+    "rating": 2.733,
+    "kind": "종편"
+   },
+   {
+    "rank": 6,
+    "channel": "채널A",
+    "program": "뉴스TOP10",
+    "rating": 2.564,
+    "kind": "종편"
+   },
+   {
+    "rank": 7,
+    "channel": "채널A",
+    "program": "뉴스A",
+    "rating": 2.05,
+    "kind": "종편"
+   },
+   {
+    "rank": 8,
+    "channel": "TV CHOSUN",
+    "program": "시사팩트플러스",
+    "rating": 1.784,
+    "kind": "종편"
+   },
+   {
+    "rank": 9,
+    "channel": "MBN",
+    "program": "속풀이쇼동치미1부",
+    "rating": 1.692,
+    "kind": "종편"
+   },
+   {
+    "rank": 10,
+    "channel": "MBN",
+    "program": "속풀이쇼동치미2부",
+    "rating": 1.592,
+    "kind": "종편"
+   },
+   {
+    "rank": 11,
+    "channel": "MBN",
+    "program": "MBN뉴스센터",
+    "rating": 1.405,
+    "kind": "종편"
+   },
+   {
+    "rank": 12,
+    "channel": "JTBC",
+    "program": "JTBC뉴스룸",
+    "rating": 1.368,
+    "kind": "종편"
+   },
+   {
+    "rank": 13,
+    "channel": "MBN",
+    "program": "MBN토요와이드",
+    "rating": 1.206,
+    "kind": "종편"
+   },
+   {
+    "rank": 14,
+    "channel": "MBN",
+    "program": "특종세상",
+    "rating": 1.041,
+    "kind": "종편"
+   },
+   {
+    "rank": 15,
+    "channel": "MBN",
+    "program": "전설의사내베스트",
+    "rating": 1.025,
+    "kind": "종편"
+   },
+   {
+    "rank": 16,
+    "channel": "JTBC",
+    "program": "이혼숙려캠프",
+    "rating": 0.995,
+    "kind": "종편"
+   },
+   {
+    "rank": 17,
+    "channel": "MBN",
+    "program": "특종세상",
+    "rating": 0.979,
+    "kind": "종편"
+   },
+   {
+    "rank": 18,
+    "channel": "TV CHOSUN",
+    "program": "미스앤미스터불타는금요일",
+    "rating": 0.961,
+    "kind": "종편"
+   },
+   {
+    "rank": 19,
+    "channel": "MBN",
+    "program": "속풀이쇼동치미",
+    "rating": 0.958,
+    "kind": "종편"
+   },
+   {
+    "rank": 20,
+    "channel": "TV CHOSUN",
+    "program": "언빌리버블천만기인쇼특별판",
+    "rating": 0.926,
+    "kind": "종편"
+   },
+   {
+    "rank": 1,
+    "channel": "tvN",
+    "program": "TVN토일드라마(기프트 )",
+    "rating": 5.956,
+    "kind": "케이블"
+   },
+   {
+    "rank": 2,
+    "channel": "ENA",
+    "program": "지구마불세계여행4",
+    "rating": 2.26,
+    "kind": "케이블"
+   },
+   {
+    "rank": 3,
+    "channel": "tvN",
+    "program": "놀라운토요일세대초월음악예능",
+    "rating": 1.967,
+    "kind": "케이블"
+   },
+   {
+    "rank": 4,
+    "channel": "연합뉴스TV",
+    "program": "와이드08",
+    "rating": 1.931,
+    "kind": "케이블"
+   },
+   {
+    "rank": 5,
+    "channel": "YTN",
+    "program": "뉴스와이드(11:50)",
+    "rating": 1.87,
+    "kind": "케이블"
+   },
+   {
+    "rank": 6,
+    "channel": "YTN",
+    "program": "뉴스와이드(07:50)",
+    "rating": 1.814,
+    "kind": "케이블"
+   },
+   {
+    "rank": 7,
+    "channel": "YTN",
+    "program": "뉴스와이드(09:50)",
+    "rating": 1.722,
+    "kind": "케이블"
+   },
+   {
+    "rank": 8,
+    "channel": "연합뉴스TV",
+    "program": "와이드11",
+    "rating": 1.603,
+    "kind": "케이블"
+   },
+   {
+    "rank": 9,
+    "channel": "tvN",
+    "program": "유퀴즈온더블럭",
+    "rating": 1.544,
+    "kind": "케이블"
+   },
+   {
+    "rank": 10,
+    "channel": "연합뉴스TV",
+    "program": "연합뉴스TV뉴스15",
+    "rating": 1.466,
+    "kind": "케이블"
+   },
+   {
+    "rank": 11,
+    "channel": "연합뉴스TV",
+    "program": "생생네트워크",
+    "rating": 1.413,
+    "kind": "케이블"
+   },
+   {
+    "rank": 12,
+    "channel": "tvN",
+    "program": "마음도채우는밥심남겨서뭐하게",
+    "rating": 1.349,
+    "kind": "케이블"
+   },
+   {
+    "rank": 13,
+    "channel": "연합뉴스TV",
+    "program": "연합뉴스TV뉴스10",
+    "rating": 1.313,
+    "kind": "케이블"
+   },
+   {
+    "rank": 14,
+    "channel": "YTN",
+    "program": "뉴스와이드(17:50)",
+    "rating": 1.279,
+    "kind": "케이블"
+   },
+   {
+    "rank": 15,
+    "channel": "연합뉴스TV",
+    "program": "연합뉴스TV뉴스13",
+    "rating": 1.265,
+    "kind": "케이블"
+   },
+   {
+    "rank": 16,
+    "channel": "YTN",
+    "program": "뉴스와이드(15:50)",
+    "rating": 1.257,
+    "kind": "케이블"
+   },
+   {
+    "rank": 17,
+    "channel": "연합뉴스TV",
+    "program": "와이드17",
+    "rating": 1.171,
+    "kind": "케이블"
+   },
+   {
+    "rank": 18,
+    "channel": "ENA",
+    "program": "지구마불세계여행4",
+    "rating": 1.127,
+    "kind": "케이블"
+   },
+   {
+    "rank": 19,
+    "channel": "연합뉴스TV",
+    "program": "연합뉴스TV뉴스19",
+    "rating": 1.108,
+    "kind": "케이블"
+   },
+   {
+    "rank": 20,
+    "channel": "연합뉴스TV",
+    "program": "뉴스1번지",
+    "rating": 1.101,
+    "kind": "케이블"
+   },
+   {
+    "rank": 21,
+    "channel": "연합뉴스TV",
+    "program": "연합뉴스TV뉴스14",
+    "rating": 1.083,
+    "kind": "케이블"
+   },
+   {
+    "rank": 22,
+    "channel": "YTN",
+    "program": "YTN24(13:50)",
+    "rating": 1.078,
+    "kind": "케이블"
+   },
+   {
+    "rank": 23,
+    "channel": "연합뉴스TV",
+    "program": "뉴스오늘3부",
+    "rating": 1.041,
+    "kind": "케이블"
+   },
+   {
+    "rank": 24,
+    "channel": "YTN",
+    "program": "YTN24(14:50)",
+    "rating": 1.015,
+    "kind": "케이블"
+   },
+   {
+    "rank": 25,
+    "channel": "KBS드라마",
+    "program": "욕망의덫",
+    "rating": 0.982,
+    "kind": "케이블"
+   },
+   {
+    "rank": 26,
+    "channel": "tvN",
+    "program": "두번째시그널",
+    "rating": 0.925,
+    "kind": "케이블"
+   },
+   {
+    "rank": 27,
+    "channel": "YTN",
+    "program": "뉴스START2부",
+    "rating": 0.905,
+    "kind": "케이블"
+   },
+   {
+    "rank": 28,
+    "channel": "MBC every1",
+    "program": "나혼자산다",
+    "rating": 0.883,
+    "kind": "케이블"
+   },
+   {
+    "rank": 29,
+    "channel": "MBC every1",
+    "program": "나혼자산다",
+    "rating": 0.874,
+    "kind": "케이블"
+   },
+   {
+    "rank": 30,
+    "channel": "YTN",
+    "program": "뉴스START3부",
+    "rating": 0.853,
+    "kind": "케이블"
+   },
+   {
+    "rank": 31,
+    "channel": "연합뉴스TV",
+    "program": "연합뉴스TV뉴스23",
+    "rating": 0.85,
+    "kind": "케이블"
+   },
+   {
+    "rank": 32,
+    "channel": "tvN",
+    "program": "피땀눈물쇼트트랙도전기무쇠소녀단3",
+    "rating": 0.809,
+    "kind": "케이블"
+   },
+   {
+    "rank": 33,
+    "channel": "KBSN스포츠",
+    "program": "2026/2027V리그여자부",
+    "rating": 0.797,
+    "kind": "케이블"
+   },
+   {
+    "rank": 34,
+    "channel": "MBC every1",
+    "program": "나혼자산다",
+    "rating": 0.796,
+    "kind": "케이블"
+   },
+   {
+    "rank": 35,
+    "channel": "tvN",
+    "program": "셰프들의겨울방학",
+    "rating": 0.787,
+    "kind": "케이블"
+   },
+   {
+    "rank": 36,
+    "channel": "연합뉴스TV",
+    "program": "연합뉴스TV뉴스22",
+    "rating": 0.776,
+    "kind": "케이블"
+   },
+   {
+    "rank": 36,
+    "channel": "YTN",
+    "program": "YTN24(19:50)",
+    "rating": 0.776,
+    "kind": "케이블"
+   },
+   {
+    "rank": 38,
+    "channel": "ENA",
+    "program": "지구마불세계여행4",
+    "rating": 0.775,
+    "kind": "케이블"
+   },
+   {
+    "rank": 39,
+    "channel": "연합뉴스TV",
+    "program": "연합뉴스TV뉴스20",
+    "rating": 0.731,
+    "kind": "케이블"
+   },
+   {
+    "rank": 40,
+    "channel": "SBS Sports",
+    "program": "2026/2027V리그",
+    "rating": 0.693,
+    "kind": "케이블"
+   },
+   {
+    "rank": 41,
+    "channel": "YTN",
+    "program": "YTN24(20:50)",
+    "rating": 0.692,
+    "kind": "케이블"
+   },
+   {
+    "rank": 42,
+    "channel": "KBS드라마",
+    "program": "사랑이온다",
+    "rating": 0.677,
+    "kind": "케이블"
+   },
+   {
+    "rank": 43,
+    "channel": "YTN",
+    "program": "뉴스와이드(21:50)",
+    "rating": 0.67,
+    "kind": "케이블"
+   },
+   {
+    "rank": 44,
+    "channel": "연합뉴스TV",
+    "program": "연중기획하모니",
+    "rating": 0.665,
+    "kind": "케이블"
+   },
+   {
+    "rank": 45,
+    "channel": "MBC every1",
+    "program": "나혼자산다",
+    "rating": 0.652,
+    "kind": "케이블"
+   },
+   {
+    "rank": 45,
+    "channel": "연합뉴스TV",
+    "program": "연합뉴스TV뉴스21",
+    "rating": 0.652,
+    "kind": "케이블"
+   },
+   {
+    "rank": 47,
+    "channel": "MBC every1",
+    "program": "구해줘홈즈",
+    "rating": 0.64,
+    "kind": "케이블"
+   },
+   {
+    "rank": 48,
+    "channel": "MBC드라마넷",
+    "program": "나혼자산다",
+    "rating": 0.634,
+    "kind": "케이블"
+   },
+   {
+    "rank": 49,
+    "channel": "MBC드라마넷",
+    "program": "나혼자산다",
+    "rating": 0.632,
+    "kind": "케이블"
+   },
+   {
+    "rank": 50,
+    "channel": "tvN",
+    "program": "두번째시그널",
+    "rating": 0.629,
+    "kind": "케이블"
+   }
   ]
  },
  "enc": 2,
  "latest": {
-  "굿파트너2": {
-   "rating": 0.733,
-   "date": "2026-12-25",
-   "channel": "ENA",
-   "program": "굿파트너2",
-   "kind": "케이블"
-  },
   "사랑이온다": {
-   "rating": 0.563,
-   "date": "2026-12-21",
+   "rating": 0.677,
+   "date": "2026-12-26",
    "channel": "KBS드라마",
    "program": "사랑이온다",
-   "kind": "케이블"
-  },
-  "놀면뭐하니95mbc서울가요제1부": {
-   "rating": 7.0,
-   "date": "2026-12-12",
-   "channel": "MBC",
-   "program": "놀면뭐하니95MBC서울가요제1부",
-   "kind": "지상파"
-  },
-  "불후의명곡": {
-   "rating": 5.4,
-   "date": "2026-12-19",
-   "channel": "KBS2",
-   "program": "불후의명곡",
-   "kind": "지상파"
-  },
-  "문무": {
-   "rating": 5.6,
-   "date": "2026-12-20",
-   "channel": "KBS2",
-   "program": "KBS2대하드라마(문무)",
-   "kind": "지상파"
-  },
-  "kbs9시뉴스": {
-   "rating": 7.2,
-   "date": "2026-12-25",
-   "channel": "KBS1",
-   "program": "KBS9시뉴스",
-   "kind": "지상파"
-  },
-  "동네한바퀴": {
-   "rating": 2.4,
-   "date": "2026-12-20",
-   "channel": "KBS1",
-   "program": "동네한바퀴",
-   "kind": "지상파"
-  },
-  "mbc뉴스데스크": {
-   "rating": 5.3,
-   "date": "2026-12-25",
-   "channel": "MBC",
-   "program": "MBC뉴스데스크",
-   "kind": "지상파"
-  },
-  "정답없는토크쇼인생퀴즈": {
-   "rating": 4.1,
-   "date": "2026-12-19",
-   "channel": "KBS1",
-   "program": "정답없는토크쇼인생퀴즈",
-   "kind": "지상파"
-  },
-  "그것이알고싶다": {
-   "rating": 4.3,
-   "date": "2026-12-19",
-   "channel": "SBS",
-   "program": "그것이알고싶다",
-   "kind": "지상파"
-  },
-  "걸어서세계속으로": {
-   "rating": 3.6,
-   "date": "2026-12-19",
-   "channel": "KBS1",
-   "program": "걸어서세계속으로",
-   "kind": "지상파"
-  },
-  "살림하는남자들": {
-   "rating": 3.9,
-   "date": "2026-12-20",
-   "channel": "KBS2",
-   "program": "살림하는남자들",
-   "kind": "지상파"
-  },
-  "특파원보고세계는지금": {
-   "rating": 2.4,
-   "date": "2026-12-20",
-   "channel": "KBS1",
-   "program": "특파원보고세계는지금",
-   "kind": "지상파"
-  },
-  "남북의창": {
-   "rating": 3.5,
-   "date": "2026-12-19",
-   "channel": "KBS1",
-   "program": "남북의창",
-   "kind": "지상파"
-  },
-  "0930": {
-   "rating": 3.7,
-   "date": "2026-12-19",
-   "channel": "KBS1",
-   "program": "KBS뉴스(09:30)",
-   "kind": "지상파"
-  },
-  "kbs뉴스광장2부": {
-   "rating": 3.2,
-   "date": "2026-12-25",
-   "channel": "KBS1",
-   "program": "KBS뉴스광장2부",
-   "kind": "지상파"
-  },
-  "팔도밥상": {
-   "rating": 2.9,
-   "date": "2026-12-19",
-   "channel": "KBS1",
-   "program": "팔도밥상",
-   "kind": "지상파"
-  },
-  "동물의왕국": {
-   "rating": 2.4,
-   "date": "2026-12-24",
-   "channel": "KBS1",
-   "program": "동물의왕국",
-   "kind": "지상파"
-  },
-  "1900": {
-   "rating": 4.7,
-   "date": "2026-12-25",
-   "channel": "KBS1",
-   "program": "KBS뉴스(19:00)",
-   "kind": "지상파"
-  },
-  "동행": {
-   "rating": 3.7,
-   "date": "2026-12-19",
-   "channel": "KBS1",
-   "program": "동행",
-   "kind": "지상파"
-  },
-  "나혼자산다스페셜": {
-   "rating": 2.5,
-   "date": "2026-12-19",
-   "channel": "MBC",
-   "program": "나혼자산다스페셜",
-   "kind": "지상파"
-  },
-  "전지적참견시점": {
-   "rating": 0.598,
-   "date": "2026-12-21",
-   "channel": "MBC every1",
-   "program": "전지적참견시점",
-   "kind": "케이블"
-  },
-  "sbs8뉴스": {
-   "rating": 3.1,
-   "date": "2026-12-25",
-   "channel": "SBS",
-   "program": "SBS8뉴스",
-   "kind": "지상파"
-  },
-  "숨터스페셜": {
-   "rating": 2.6,
-   "date": "2026-12-19",
-   "channel": "KBS1",
-   "program": "숨터스페셜",
-   "kind": "지상파"
-  },
-  "행복드림로또645": {
-   "rating": 1.8,
-   "date": "2026-12-19",
-   "channel": "MBC",
-   "program": "행복드림로또645",
-   "kind": "지상파"
-  },
-  "1200": {
-   "rating": 4.5,
-   "date": "2026-12-20",
-   "channel": "KBS1",
-   "program": "KBS뉴스(12:00)",
-   "kind": "지상파"
-  },
-  "1700": {
-   "rating": 2.5,
-   "date": "2026-12-25",
-   "channel": "KBS1",
-   "program": "KBS뉴스(17:00)",
-   "kind": "지상파"
-  },
-  "사랑의가족": {
-   "rating": 1.3,
-   "date": "2026-12-17",
-   "channel": "KBS1",
-   "program": "사랑의가족",
-   "kind": "지상파"
-  },
-  "국가유산순례드오거휘": {
-   "rating": 1.6,
-   "date": "2026-12-23",
-   "channel": "KBS1",
-   "program": "국가유산순례드오거휘",
-   "kind": "지상파"
-  },
-  "신의구슬": {
-   "rating": 0.726,
-   "date": "2026-12-20",
-   "channel": "ENA",
-   "program": "신의구슬",
-   "kind": "케이블"
-  },
-  "강적들": {
-   "rating": 0.708,
-   "date": "2026-12-20",
-   "channel": "TV CHOSUN",
-   "program": "강적들",
-   "kind": "종편"
-  },
-  "뉴스top10": {
-   "rating": 2.4,
-   "date": "2026-12-25",
-   "channel": "채널A",
-   "program": "뉴스TOP10",
-   "kind": "종편"
-  },
-  "아는형님": {
-   "rating": 2.038,
-   "date": "2026-12-19",
-   "channel": "JTBC",
-   "program": "아는형님",
-   "kind": "종편"
-  },
-  "뉴스a": {
-   "rating": 2.632,
-   "date": "2026-12-25",
-   "channel": "채널A",
-   "program": "뉴스A",
-   "kind": "종편"
-  },
-  "tv조선뉴스7": {
-   "rating": 2.522,
-   "date": "2026-12-20",
-   "channel": "TV CHOSUN",
-   "program": "TV조선뉴스7",
-   "kind": "종편"
-  },
-  "속풀이쇼동치미2부": {
-   "rating": 1.44,
-   "date": "2026-12-19",
-   "channel": "MBN",
-   "program": "속풀이쇼동치미2부",
-   "kind": "종편"
-  },
-  "mbn뉴스센터": {
-   "rating": 1.537,
-   "date": "2026-12-20",
-   "channel": "MBN",
-   "program": "MBN뉴스센터",
-   "kind": "종편"
-  },
-  "나는자연인이다": {
-   "rating": 1.682,
-   "date": "2026-12-21",
-   "channel": "MBN",
-   "program": "나는자연인이다",
-   "kind": "종편"
-  },
-  "jtbc뉴스룸": {
-   "rating": 2.59,
-   "date": "2026-12-25",
-   "channel": "JTBC",
-   "program": "JTBC뉴스룸",
-   "kind": "종편"
-  },
-  "시사팩트플러스": {
-   "rating": 1.254,
-   "date": "2026-12-20",
-   "channel": "TV CHOSUN",
-   "program": "시사팩트플러스",
-   "kind": "종편"
-  },
-  "속풀이쇼동치미1부": {
-   "rating": 1.11,
-   "date": "2026-12-19",
-   "channel": "MBN",
-   "program": "속풀이쇼동치미1부",
-   "kind": "종편"
-  },
-  "한블리한문철의블랙박스리뷰": {
-   "rating": 2.22,
-   "date": "2026-12-22",
-   "channel": "JTBC",
-   "program": "한블리한문철의블랙박스리뷰",
-   "kind": "종편"
-  },
-  "mbn토요와이드": {
-   "rating": 1.048,
-   "date": "2026-12-19",
-   "channel": "MBN",
-   "program": "MBN토요와이드",
-   "kind": "종편"
-  },
-  "미스트롯포유": {
-   "rating": 1.19,
-   "date": "2026-12-13",
-   "channel": "TV CHOSUN",
-   "program": "미스트롯포유",
-   "kind": "종편"
-  },
-  "이혼숙려캠프": {
-   "rating": 0.535,
-   "date": "2026-12-24",
-   "channel": "JTBC2",
-   "program": "이혼숙려캠프",
-   "kind": "케이블"
-  },
-  "언포게터블듀엣22부": {
-   "rating": 0.83,
-   "date": "2026-12-19",
-   "channel": "MBN",
-   "program": "언포게터블듀엣2-2부",
-   "kind": "종편"
-  },
-  "미스앤미스터불타는금요일": {
-   "rating": 1.067,
-   "date": "2026-12-22",
-   "channel": "TV CHOSUN",
-   "program": "미스앤미스터불타는금요일",
-   "kind": "종편"
-  },
-  "속풀이쇼동치미": {
-   "rating": 0.699,
-   "date": "2026-12-14",
-   "channel": "MBN",
-   "program": "속풀이쇼동치미",
-   "kind": "종편"
-  },
-  "기프트": {
-   "rating": 0.581,
-   "date": "2026-12-25",
-   "channel": "tvN",
-   "program": "TVN토일드라마(기프트)",
-   "kind": "케이블"
-  },
-  "0750": {
-   "rating": 1.445,
-   "date": "2026-12-25",
-   "channel": "YTN",
-   "program": "뉴스와이드(07:50)",
-   "kind": "케이블"
-  },
-  "지구마불세계여행4": {
-   "rating": 0.675,
-   "date": "2026-12-25",
-   "channel": "ENA",
-   "program": "지구마불세계여행4",
-   "kind": "케이블"
-  },
-  "놀라운토요일세대초월음악예능": {
-   "rating": 1.754,
-   "date": "2026-12-19",
-   "channel": "tvN",
-   "program": "놀라운토요일세대초월음악예능",
-   "kind": "케이블"
-  },
-  "그냥사람친구": {
-   "rating": 1.556,
-   "date": "2026-12-25",
-   "channel": "tvN",
-   "program": "그냥사람친구",
-   "kind": "케이블"
-  },
-  "와이드08": {
-   "rating": 1.618,
-   "date": "2026-12-25",
-   "channel": "연합뉴스TV",
-   "program": "와이드08",
-   "kind": "케이블"
-  },
-  "0950": {
-   "rating": 1.299,
-   "date": "2026-12-25",
-   "channel": "YTN",
-   "program": "뉴스와이드(09:50)",
-   "kind": "케이블"
-  },
-  "두번째시그널": {
-   "rating": 0.897,
-   "date": "2026-12-25",
-   "channel": "tvN",
-   "program": "두번째시그널",
-   "kind": "케이블"
-  },
-  "1150": {
-   "rating": 1.544,
-   "date": "2026-12-25",
-   "channel": "YTN",
-   "program": "뉴스와이드(11:50)",
-   "kind": "케이블"
-  },
-  "1750": {
-   "rating": 1.24,
-   "date": "2026-12-25",
-   "channel": "YTN",
-   "program": "뉴스와이드(17:50)",
-   "kind": "케이블"
-  },
-  "와이드11": {
-   "rating": 1.285,
-   "date": "2026-12-25",
-   "channel": "연합뉴스TV",
-   "program": "와이드11",
-   "kind": "케이블"
-  },
-  "연합뉴스tv뉴스10": {
-   "rating": 1.414,
-   "date": "2026-12-25",
-   "channel": "연합뉴스TV",
-   "program": "연합뉴스TV뉴스10",
-   "kind": "케이블"
-  },
-  "1350": {
-   "rating": 0.945,
-   "date": "2026-12-25",
-   "channel": "YTN",
-   "program": "YTN24(13:50)",
-   "kind": "케이블"
-  },
-  "뉴스start3부": {
-   "rating": 1.007,
-   "date": "2026-12-25",
-   "channel": "YTN",
-   "program": "뉴스START3부",
-   "kind": "케이블"
-  },
-  "1550": {
-   "rating": 0.928,
-   "date": "2026-12-25",
-   "channel": "YTN",
-   "program": "뉴스와이드(15:50)",
-   "kind": "케이블"
-  },
-  "유퀴즈온더블럭": {
-   "rating": 0.751,
-   "date": "2026-12-25",
-   "channel": "tvN",
-   "program": "유퀴즈온더블럭",
-   "kind": "케이블"
-  },
-  "와이드17": {
-   "rating": 1.084,
-   "date": "2026-12-25",
-   "channel": "연합뉴스TV",
-   "program": "와이드17",
-   "kind": "케이블"
-  },
-  "마음도채우는밥심남겨서뭐하게": {
-   "rating": 0.575,
-   "date": "2026-12-21",
-   "channel": "tvN STORY",
-   "program": "마음도채우는밥심남겨서뭐하게",
-   "kind": "케이블"
-  },
-  "1450": {
-   "rating": 0.87,
-   "date": "2026-12-25",
-   "channel": "YTN",
-   "program": "YTN24(14:50)",
-   "kind": "케이블"
-  },
-  "연합뉴스tv뉴스14": {
-   "rating": 1.236,
-   "date": "2026-12-25",
-   "channel": "연합뉴스TV",
-   "program": "연합뉴스TV뉴스14",
-   "kind": "케이블"
-  },
-  "뉴스오늘3부": {
-   "rating": 0.885,
-   "date": "2026-12-25",
-   "channel": "연합뉴스TV",
-   "program": "뉴스오늘3부",
-   "kind": "케이블"
-  },
-  "연합뉴스tv뉴스20": {
-   "rating": 1.405,
-   "date": "2026-12-25",
-   "channel": "연합뉴스TV",
-   "program": "연합뉴스TV뉴스20",
-   "kind": "케이블"
-  },
-  "연합뉴스tv뉴스24": {
-   "rating": 0.577,
-   "date": "2026-12-25",
-   "channel": "연합뉴스TV",
-   "program": "연합뉴스TV뉴스24",
-   "kind": "케이블"
-  },
-  "연합뉴스tv뉴스13": {
-   "rating": 1.544,
-   "date": "2026-12-25",
-   "channel": "연합뉴스TV",
-   "program": "연합뉴스TV뉴스13",
-   "kind": "케이블"
-  },
-  "연합뉴스tv뉴스23": {
-   "rating": 0.758,
-   "date": "2026-12-25",
-   "channel": "연합뉴스TV",
-   "program": "연합뉴스TV뉴스23",
-   "kind": "케이블"
-  },
-  "2050": {
-   "rating": 0.971,
-   "date": "2026-12-25",
-   "channel": "YTN",
-   "program": "YTN24(20:50)",
-   "kind": "케이블"
-  },
-  "나혼자산다": {
-   "rating": 4.7,
-   "date": "2026-12-25",
-   "channel": "MBC",
-   "program": "나혼자산다",
-   "kind": "지상파"
-  },
-  "생생네트워크": {
-   "rating": 0.941,
-   "date": "2026-12-19",
-   "channel": "연합뉴스TV",
-   "program": "생생네트워크",
-   "kind": "케이블"
-  },
-  "1950": {
-   "rating": 1.418,
-   "date": "2026-12-25",
-   "channel": "YTN",
-   "program": "YTN24(19:50)",
-   "kind": "케이블"
-  },
-  "뉴스start2부": {
-   "rating": 0.754,
-   "date": "2026-12-25",
-   "channel": "YTN",
-   "program": "뉴스START2부",
-   "kind": "케이블"
-  },
-  "연합뉴스tv뉴스22": {
-   "rating": 0.581,
-   "date": "2026-12-25",
-   "channel": "연합뉴스TV",
-   "program": "연합뉴스TV뉴스22",
-   "kind": "케이블"
-  },
-  "연합뉴스tv뉴스19": {
-   "rating": 0.881,
-   "date": "2026-12-25",
-   "channel": "연합뉴스TV",
-   "program": "연합뉴스TV뉴스19",
-   "kind": "케이블"
-  },
-  "20262027v리그여자부": {
-   "rating": 0.674,
-   "date": "2026-12-25",
-   "channel": "KBSN스포츠",
-   "program": "2026/2027V리그여자부",
-   "kind": "케이블"
-  },
-  "뉴스1번지": {
-   "rating": 1.058,
-   "date": "2026-12-25",
-   "channel": "연합뉴스TV",
-   "program": "뉴스1번지",
-   "kind": "케이블"
-  },
-  "욕망의덫": {
-   "rating": 0.79,
-   "date": "2026-12-25",
-   "channel": "KBS드라마",
-   "program": "욕망의덫",
-   "kind": "케이블"
-  },
-  "연합뉴스tv뉴스15": {
-   "rating": 1.144,
-   "date": "2026-12-25",
-   "channel": "연합뉴스TV",
-   "program": "연합뉴스TV뉴스15",
-   "kind": "케이블"
-  },
-  "황금나침반": {
-   "rating": 0.663,
-   "date": "2026-12-12",
-   "channel": "YTN",
-   "program": "황금나침반",
-   "kind": "케이블"
-  },
-  "20262027v리그": {
-   "rating": 0.584,
-   "date": "2026-12-22",
-   "channel": "SBS Sports",
-   "program": "2026/2027V리그",
-   "kind": "케이블"
-  },
-  "2150": {
-   "rating": 0.978,
-   "date": "2026-12-25",
-   "channel": "YTN",
-   "program": "뉴스와이드(21:50)",
-   "kind": "케이블"
-  },
-  "해외특선인류진화의비밀이야기": {
-   "rating": 0.598,
-   "date": "2026-12-12",
-   "channel": "연합뉴스TV",
-   "program": "해외특선인류진화의비밀이야기",
-   "kind": "케이블"
-  },
-  "연합뉴스tv뉴스01": {
-   "rating": 0.48,
-   "date": "2026-12-24",
-   "channel": "연합뉴스TV",
-   "program": "연합뉴스TV뉴스01",
-   "kind": "케이블"
-  },
-  "니가내라독박투어": {
-   "rating": 0.733,
-   "date": "2026-12-19",
-   "channel": "채널S",
-   "program": "니가내라독박투어",
    "kind": "케이블"
   },
   "미운우리새끼다시쓰는육아일기": {
@@ -10489,11 +9866,25 @@
    "program": "신인감독김연경2",
    "kind": "지상파"
   },
+  "문무": {
+   "rating": 5.6,
+   "date": "2026-12-20",
+   "channel": "KBS2",
+   "program": "KBS2대하드라마(문무)",
+   "kind": "지상파"
+  },
   "tv동물농장": {
    "rating": 4.5,
    "date": "2026-12-20",
    "channel": "SBS",
    "program": "TV동물농장",
+   "kind": "지상파"
+  },
+  "kbs9시뉴스": {
+   "rating": 5.2,
+   "date": "2026-12-26",
+   "channel": "KBS1",
+   "program": "KBS9시뉴스",
    "kind": "지상파"
   },
   "복면가왕황금마스크": {
@@ -10510,6 +9901,20 @@
    "program": "사장님귀는당나귀귀",
    "kind": "지상파"
   },
+  "1200": {
+   "rating": 2.6,
+   "date": "2026-12-26",
+   "channel": "KBS1",
+   "program": "KBS뉴스(12:00)",
+   "kind": "지상파"
+  },
+  "mbc뉴스데스크": {
+   "rating": 4.6,
+   "date": "2026-12-26",
+   "channel": "MBC",
+   "program": "MBC뉴스데스크",
+   "kind": "지상파"
+  },
   "런닝맨": {
    "rating": 3.8,
    "date": "2026-12-20",
@@ -10517,11 +9922,25 @@
    "program": "런닝맨",
    "kind": "지상파"
   },
+  "1900": {
+   "rating": 4.1,
+   "date": "2026-12-26",
+   "channel": "KBS1",
+   "program": "KBS뉴스(19:00)",
+   "kind": "지상파"
+  },
   "이슈pick쌤과함께": {
    "rating": 4.2,
    "date": "2026-12-20",
    "channel": "KBS1",
    "program": "이슈PICK쌤과함께",
+   "kind": "지상파"
+  },
+  "살림하는남자들": {
+   "rating": 3.9,
+   "date": "2026-12-20",
+   "channel": "KBS2",
+   "program": "살림하는남자들",
    "kind": "지상파"
   },
   "탐사기획스트레이트": {
@@ -10545,6 +9964,13 @@
    "program": "열린음악회",
    "kind": "지상파"
   },
+  "특파원보고세계는지금": {
+   "rating": 2.4,
+   "date": "2026-12-20",
+   "channel": "KBS1",
+   "program": "특파원보고세계는지금",
+   "kind": "지상파"
+  },
   "tv쇼진품명품": {
    "rating": 1.4,
    "date": "2026-12-21",
@@ -10552,11 +9978,32 @@
    "program": "TV쇼진품명품",
    "kind": "지상파"
   },
+  "sbs8뉴스": {
+   "rating": 2.8,
+   "date": "2026-12-26",
+   "channel": "SBS",
+   "program": "SBS8뉴스",
+   "kind": "지상파"
+  },
+  "동물의왕국": {
+   "rating": 3.3,
+   "date": "2026-12-26",
+   "channel": "KBS1",
+   "program": "동물의왕국",
+   "kind": "지상파"
+  },
   "출발비디오여행": {
    "rating": 2.7,
    "date": "2026-12-13",
    "channel": "MBC",
    "program": "출발비디오여행",
+   "kind": "지상파"
+  },
+  "굿파트너2": {
+   "rating": 4.3,
+   "date": "2026-12-26",
+   "channel": "SBS",
+   "program": "SBS금토드라마(굿파트너2 )",
    "kind": "지상파"
   },
   "놀면뭐하니특집95mbc서울가요제1부스페셜": {
@@ -10594,11 +10041,46 @@
    "program": "황신혜의같이삽시다",
    "kind": "지상파"
   },
+  "신의구슬": {
+   "rating": 5.573,
+   "date": "2026-12-26",
+   "channel": "JTBC",
+   "program": "JTBC토일드라마(신의구슬)",
+   "kind": "종편"
+  },
   "냉장고를부탁해since2014": {
    "rating": 1.065,
    "date": "2026-12-21",
    "channel": "JTBC",
    "program": "냉장고를부탁해SINCE2014",
+   "kind": "종편"
+  },
+  "뉴스a": {
+   "rating": 2.05,
+   "date": "2026-12-26",
+   "channel": "채널A",
+   "program": "뉴스A",
+   "kind": "종편"
+  },
+  "tv조선뉴스7": {
+   "rating": 2.991,
+   "date": "2026-12-26",
+   "channel": "TV CHOSUN",
+   "program": "TV조선뉴스7",
+   "kind": "종편"
+  },
+  "mbn뉴스센터": {
+   "rating": 1.405,
+   "date": "2026-12-26",
+   "channel": "MBN",
+   "program": "MBN뉴스센터",
+   "kind": "종편"
+  },
+  "뉴스top10": {
+   "rating": 2.564,
+   "date": "2026-12-26",
+   "channel": "채널A",
+   "program": "뉴스TOP10",
    "kind": "종편"
   },
   "이제만나러갑니다": {
@@ -10608,6 +10090,13 @@
    "program": "이제만나러갑니다",
    "kind": "종편"
   },
+  "jtbc뉴스룸": {
+   "rating": 1.368,
+   "date": "2026-12-26",
+   "channel": "JTBC",
+   "program": "JTBC뉴스룸",
+   "kind": "종편"
+  },
   "우리들의쇼10": {
    "rating": 1.244,
    "date": "2026-12-13",
@@ -10615,11 +10104,32 @@
    "program": "우리들의쇼10",
    "kind": "종편"
   },
+  "미스트롯포유": {
+   "rating": 1.19,
+   "date": "2026-12-13",
+   "channel": "TV CHOSUN",
+   "program": "미스트롯포유",
+   "kind": "종편"
+  },
+  "시사팩트플러스": {
+   "rating": 1.784,
+   "date": "2026-12-26",
+   "channel": "TV CHOSUN",
+   "program": "시사팩트플러스",
+   "kind": "종편"
+  },
   "시사스페셜": {
    "rating": 1.033,
    "date": "2026-12-20",
    "channel": "MBN",
    "program": "시사스페셜",
+   "kind": "종편"
+  },
+  "미스앤미스터불타는금요일": {
+   "rating": 0.961,
+   "date": "2026-12-26",
+   "channel": "TV CHOSUN",
+   "program": "미스앤미스터불타는금요일",
    "kind": "종편"
   },
   "탐정들의영업비밀": {
@@ -10636,12 +10146,26 @@
    "program": "엄마의봄날",
    "kind": "종편"
   },
+  "한블리한문철의블랙박스리뷰": {
+   "rating": 2.22,
+   "date": "2026-12-22",
+   "channel": "JTBC",
+   "program": "한블리한문철의블랙박스리뷰",
+   "kind": "종편"
+  },
   "사노라면": {
    "rating": 0.826,
    "date": "2026-12-13",
    "channel": "MBN",
    "program": "휴먼다큐(사노라면)",
    "kind": "종편"
+  },
+  "기프트": {
+   "rating": 5.956,
+   "date": "2026-12-26",
+   "channel": "tvN",
+   "program": "TVN토일드라마(기프트 )",
+   "kind": "케이블"
   },
   "보검매직컬2": {
    "rating": 0.738,
@@ -10657,11 +10181,144 @@
    "program": "티빙오리지널대리수능",
    "kind": "케이블"
   },
+  "0750": {
+   "rating": 1.814,
+   "date": "2026-12-26",
+   "channel": "YTN",
+   "program": "뉴스와이드(07:50)",
+   "kind": "케이블"
+  },
+  "와이드08": {
+   "rating": 1.931,
+   "date": "2026-12-26",
+   "channel": "연합뉴스TV",
+   "program": "와이드08",
+   "kind": "케이블"
+  },
   "명품리포트맥": {
    "rating": 1.438,
    "date": "2026-12-20",
    "channel": "연합뉴스TV",
    "program": "명품리포트맥",
+   "kind": "케이블"
+  },
+  "0950": {
+   "rating": 1.722,
+   "date": "2026-12-26",
+   "channel": "YTN",
+   "program": "뉴스와이드(09:50)",
+   "kind": "케이블"
+  },
+  "연합뉴스tv뉴스10": {
+   "rating": 1.313,
+   "date": "2026-12-26",
+   "channel": "연합뉴스TV",
+   "program": "연합뉴스TV뉴스10",
+   "kind": "케이블"
+  },
+  "1550": {
+   "rating": 1.257,
+   "date": "2026-12-26",
+   "channel": "YTN",
+   "program": "뉴스와이드(15:50)",
+   "kind": "케이블"
+  },
+  "1750": {
+   "rating": 1.279,
+   "date": "2026-12-26",
+   "channel": "YTN",
+   "program": "뉴스와이드(17:50)",
+   "kind": "케이블"
+  },
+  "뉴스start3부": {
+   "rating": 0.853,
+   "date": "2026-12-26",
+   "channel": "YTN",
+   "program": "뉴스START3부",
+   "kind": "케이블"
+  },
+  "뉴스오늘3부": {
+   "rating": 1.041,
+   "date": "2026-12-26",
+   "channel": "연합뉴스TV",
+   "program": "뉴스오늘3부",
+   "kind": "케이블"
+  },
+  "20262027v리그여자부": {
+   "rating": 0.797,
+   "date": "2026-12-26",
+   "channel": "KBSN스포츠",
+   "program": "2026/2027V리그여자부",
+   "kind": "케이블"
+  },
+  "유퀴즈온더블럭": {
+   "rating": 1.544,
+   "date": "2026-12-26",
+   "channel": "tvN",
+   "program": "유퀴즈온더블럭",
+   "kind": "케이블"
+  },
+  "와이드11": {
+   "rating": 1.603,
+   "date": "2026-12-26",
+   "channel": "연합뉴스TV",
+   "program": "와이드11",
+   "kind": "케이블"
+  },
+  "와이드17": {
+   "rating": 1.171,
+   "date": "2026-12-26",
+   "channel": "연합뉴스TV",
+   "program": "와이드17",
+   "kind": "케이블"
+  },
+  "연합뉴스tv뉴스19": {
+   "rating": 1.108,
+   "date": "2026-12-26",
+   "channel": "연합뉴스TV",
+   "program": "연합뉴스TV뉴스19",
+   "kind": "케이블"
+  },
+  "1150": {
+   "rating": 1.87,
+   "date": "2026-12-26",
+   "channel": "YTN",
+   "program": "뉴스와이드(11:50)",
+   "kind": "케이블"
+  },
+  "1450": {
+   "rating": 1.015,
+   "date": "2026-12-26",
+   "channel": "YTN",
+   "program": "YTN24(14:50)",
+   "kind": "케이블"
+  },
+  "그냥사람친구": {
+   "rating": 1.556,
+   "date": "2026-12-25",
+   "channel": "tvN",
+   "program": "그냥사람친구",
+   "kind": "케이블"
+  },
+  "뉴스start2부": {
+   "rating": 0.905,
+   "date": "2026-12-26",
+   "channel": "YTN",
+   "program": "뉴스START2부",
+   "kind": "케이블"
+  },
+  "1350": {
+   "rating": 1.078,
+   "date": "2026-12-26",
+   "channel": "YTN",
+   "program": "YTN24(13:50)",
+   "kind": "케이블"
+  },
+  "지구마불세계여행4": {
+   "rating": 0.775,
+   "date": "2026-12-26",
+   "channel": "ENA",
+   "program": "지구마불세계여행4",
    "kind": "케이블"
   },
   "뉴스오늘2부": {
@@ -10671,6 +10328,27 @@
    "program": "뉴스오늘2부",
    "kind": "케이블"
   },
+  "전지적참견시점": {
+   "rating": 2.3,
+   "date": "2026-12-26",
+   "channel": "MBC",
+   "program": "전지적참견시점",
+   "kind": "지상파"
+  },
+  "1950": {
+   "rating": 0.776,
+   "date": "2026-12-26",
+   "channel": "YTN",
+   "program": "YTN24(19:50)",
+   "kind": "케이블"
+  },
+  "연합뉴스tv뉴스15": {
+   "rating": 1.466,
+   "date": "2026-12-26",
+   "channel": "연합뉴스TV",
+   "program": "연합뉴스TV뉴스15",
+   "kind": "케이블"
+  },
   "rebooting지방시대": {
    "rating": 0.759,
    "date": "2026-12-20",
@@ -10678,11 +10356,46 @@
    "program": "REBOOTING지방시대",
    "kind": "케이블"
   },
+  "연합뉴스tv뉴스22": {
+   "rating": 0.776,
+   "date": "2026-12-26",
+   "channel": "연합뉴스TV",
+   "program": "연합뉴스TV뉴스22",
+   "kind": "케이블"
+  },
+  "연합뉴스tv뉴스23": {
+   "rating": 0.85,
+   "date": "2026-12-26",
+   "channel": "연합뉴스TV",
+   "program": "연합뉴스TV뉴스23",
+   "kind": "케이블"
+  },
   "세상에서가장아름다운여행세가여": {
    "rating": 0.909,
    "date": "2026-12-20",
    "channel": "연합뉴스TV",
    "program": "세상에서가장아름다운여행세가여",
+   "kind": "케이블"
+  },
+  "연합뉴스tv뉴스14": {
+   "rating": 1.083,
+   "date": "2026-12-26",
+   "channel": "연합뉴스TV",
+   "program": "연합뉴스TV뉴스14",
+   "kind": "케이블"
+  },
+  "연합뉴스tv뉴스20": {
+   "rating": 0.731,
+   "date": "2026-12-26",
+   "channel": "연합뉴스TV",
+   "program": "연합뉴스TV뉴스20",
+   "kind": "케이블"
+  },
+  "뉴스1번지": {
+   "rating": 1.101,
+   "date": "2026-12-26",
+   "channel": "연합뉴스TV",
+   "program": "뉴스1번지",
    "kind": "케이블"
   },
   "2350": {
@@ -10693,10 +10406,24 @@
    "kind": "케이블"
   },
   "연합뉴스tv뉴스21": {
-   "rating": 0.904,
-   "date": "2026-12-25",
+   "rating": 0.652,
+   "date": "2026-12-26",
    "channel": "연합뉴스TV",
    "program": "연합뉴스TV뉴스21",
+   "kind": "케이블"
+  },
+  "연합뉴스tv뉴스24": {
+   "rating": 0.577,
+   "date": "2026-12-25",
+   "channel": "연합뉴스TV",
+   "program": "연합뉴스TV뉴스24",
+   "kind": "케이블"
+  },
+  "연합뉴스tv뉴스13": {
+   "rating": 1.265,
+   "date": "2026-12-26",
+   "channel": "연합뉴스TV",
+   "program": "연합뉴스TV뉴스13",
    "kind": "케이블"
   },
   "엄마가미쳤어요": {
@@ -10705,6 +10432,13 @@
    "channel": "KBS1",
    "program": "KBS1일일드라마(엄마가미쳤어요)",
    "kind": "지상파"
+  },
+  "욕망의덫": {
+   "rating": 0.982,
+   "date": "2026-12-26",
+   "channel": "KBS드라마",
+   "program": "욕망의덫",
+   "kind": "케이블"
   },
   "인간극장": {
    "rating": 5.6,
@@ -10746,6 +10480,13 @@
    "date": "2026-12-14",
    "channel": "SBS",
    "program": "우리들의발라드2-2부",
+   "kind": "지상파"
+  },
+  "kbs뉴스광장2부": {
+   "rating": 3.2,
+   "date": "2026-12-25",
+   "channel": "KBS1",
+   "program": "KBS뉴스광장2부",
    "kind": "지상파"
   },
   "우리말겨루기": {
@@ -10802,6 +10543,13 @@
    "date": "2026-12-25",
    "channel": "KBS1",
    "program": "다큐3일",
+   "kind": "지상파"
+  },
+  "동네한바퀴": {
+   "rating": 5.8,
+   "date": "2026-12-26",
+   "channel": "KBS1",
+   "program": "동네한바퀴",
    "kind": "지상파"
   },
   "말자쇼": {
@@ -10888,6 +10636,13 @@
    "program": "보도본부핫라인",
    "kind": "종편"
   },
+  "나는자연인이다": {
+   "rating": 1.682,
+   "date": "2026-12-21",
+   "channel": "MBN",
+   "program": "나는자연인이다",
+   "kind": "종편"
+  },
   "사건반장": {
    "rating": 1.757,
    "date": "2026-12-24",
@@ -10950,6 +10705,20 @@
    "channel": "TV CHOSUN",
    "program": "TV조선뉴스퍼레이드",
    "kind": "종편"
+  },
+  "속풀이쇼동치미": {
+   "rating": 0.958,
+   "date": "2026-12-26",
+   "channel": "MBN",
+   "program": "속풀이쇼동치미",
+   "kind": "종편"
+  },
+  "두번째시그널": {
+   "rating": 0.629,
+   "date": "2026-12-26",
+   "channel": "tvN",
+   "program": "두번째시그널",
+   "kind": "케이블"
   },
   "크래시2": {
    "rating": 0.745,
@@ -11112,12 +10881,19 @@
    "program": "서장훈이수근무엇이든물어보살",
    "kind": "케이블"
   },
-  "놀면뭐하니": {
-   "rating": 0.579,
-   "date": "2026-12-14",
-   "channel": "MBC드라마넷",
-   "program": "놀면뭐하니",
+  "마음도채우는밥심남겨서뭐하게": {
+   "rating": 1.349,
+   "date": "2026-12-26",
+   "channel": "tvN",
+   "program": "마음도채우는밥심남겨서뭐하게",
    "kind": "케이블"
+  },
+  "놀면뭐하니": {
+   "rating": 4.3,
+   "date": "2026-12-26",
+   "channel": "MBC",
+   "program": "놀면뭐하니",
+   "kind": "지상파"
   },
   "뉴스투나잇": {
    "rating": 0.76,
@@ -11127,11 +10903,18 @@
    "kind": "케이블"
   },
   "무엇이든해줄지니비서진": {
-   "rating": 3.3,
-   "date": "2026-12-25",
+   "rating": 2.4,
+   "date": "2026-12-26",
    "channel": "SBS",
    "program": "무엇이든해줄지니비서진",
    "kind": "지상파"
+  },
+  "나혼자산다": {
+   "rating": 0.632,
+   "date": "2026-12-26",
+   "channel": "MBC드라마넷",
+   "program": "나혼자산다",
+   "kind": "케이블"
   },
   "뉴스start1부": {
    "rating": 0.614,
@@ -11225,8 +11008,8 @@
    "kind": "종편"
   },
   "특종세상": {
-   "rating": 1.963,
-   "date": "2026-12-24",
+   "rating": 0.979,
+   "date": "2026-12-26",
    "channel": "MBN",
    "program": "특종세상",
    "kind": "종편"
@@ -11264,6 +11047,20 @@
    "date": "2026-12-25",
    "channel": "YTN",
    "program": "YTN24(24:50)",
+   "kind": "케이블"
+  },
+  "20262027v리그": {
+   "rating": 0.693,
+   "date": "2026-12-26",
+   "channel": "SBS Sports",
+   "program": "2026/2027V리그",
+   "kind": "케이블"
+  },
+  "연합뉴스tv뉴스01": {
+   "rating": 0.48,
+   "date": "2026-12-24",
+   "channel": "연합뉴스TV",
+   "program": "연합뉴스TV뉴스01",
    "kind": "케이블"
   },
   "나인투식스": {
@@ -11400,11 +11197,11 @@
    "kind": "지상파"
   },
   "구해줘홈즈": {
-   "rating": 1.9,
-   "date": "2026-12-24",
-   "channel": "MBC",
+   "rating": 0.64,
+   "date": "2026-12-26",
+   "channel": "MBC every1",
    "program": "구해줘홈즈",
-   "kind": "지상파"
+   "kind": "케이블"
   },
   "연금복권720플러스": {
    "rating": 2.0,
@@ -11420,9 +11217,16 @@
    "program": "꼬리에꼬리를무는그날이야기",
    "kind": "지상파"
   },
+  "사랑의가족": {
+   "rating": 1.3,
+   "date": "2026-12-17",
+   "channel": "KBS1",
+   "program": "사랑의가족",
+   "kind": "지상파"
+  },
   "미스터트롯42부": {
-   "rating": 11.93,
-   "date": "2026-12-24",
+   "rating": 3.061,
+   "date": "2026-12-26",
    "channel": "TV CHOSUN",
    "program": "미스터트롯4-2부",
    "kind": "종편"
@@ -11435,10 +11239,17 @@
    "kind": "종편"
   },
   "미스터트롯41부": {
-   "rating": 10.029,
-   "date": "2026-12-24",
+   "rating": 2.733,
+   "date": "2026-12-26",
    "channel": "TV CHOSUN",
    "program": "미스터트롯4-1부",
+   "kind": "종편"
+  },
+  "이혼숙려캠프": {
+   "rating": 0.995,
+   "date": "2026-12-26",
+   "channel": "JTBC",
+   "program": "이혼숙려캠프",
    "kind": "종편"
   },
   "뉴스alive1부": {
@@ -11449,8 +11260,8 @@
    "kind": "종편"
   },
   "피땀눈물쇼트트랙도전기무쇠소녀단3": {
-   "rating": 1.001,
-   "date": "2026-12-25",
+   "rating": 0.809,
+   "date": "2026-12-26",
    "channel": "tvN",
    "program": "피땀눈물쇼트트랙도전기무쇠소녀단3",
    "kind": "케이블"
@@ -11595,9 +11406,79 @@
    "program": "놀면뭐하니특집95MBC서울가요제2부",
    "kind": "지상파"
   },
+  "불후의명곡": {
+   "rating": 5.7,
+   "date": "2026-12-26",
+   "channel": "KBS2",
+   "program": "불후의명곡",
+   "kind": "지상파"
+  },
+  "그것이알고싶다": {
+   "rating": 3.4,
+   "date": "2026-12-26",
+   "channel": "SBS",
+   "program": "그것이알고싶다",
+   "kind": "지상파"
+  },
+  "정답없는토크쇼인생퀴즈": {
+   "rating": 5.3,
+   "date": "2026-12-26",
+   "channel": "KBS1",
+   "program": "정답없는토크쇼인생퀴즈",
+   "kind": "지상파"
+  },
+  "동행": {
+   "rating": 3.8,
+   "date": "2026-12-26",
+   "channel": "KBS1",
+   "program": "동행",
+   "kind": "지상파"
+  },
+  "0930": {
+   "rating": 4.6,
+   "date": "2026-12-26",
+   "channel": "KBS1",
+   "program": "KBS뉴스(09:30)",
+   "kind": "지상파"
+  },
+  "걸어서세계속으로": {
+   "rating": 4.4,
+   "date": "2026-12-26",
+   "channel": "KBS1",
+   "program": "걸어서세계속으로",
+   "kind": "지상파"
+  },
+  "남북의창": {
+   "rating": 4.1,
+   "date": "2026-12-26",
+   "channel": "KBS1",
+   "program": "남북의창",
+   "kind": "지상파"
+  },
+  "팔도밥상": {
+   "rating": 3.6,
+   "date": "2026-12-26",
+   "channel": "KBS1",
+   "program": "팔도밥상",
+   "kind": "지상파"
+  },
+  "숨터스페셜": {
+   "rating": 2.9,
+   "date": "2026-12-26",
+   "channel": "KBS1",
+   "program": "숨터스페셜",
+   "kind": "지상파"
+  },
+  "나혼자산다스페셜": {
+   "rating": 2.9,
+   "date": "2026-12-26",
+   "channel": "MBC",
+   "program": "나혼자산다스페셜",
+   "kind": "지상파"
+  },
   "kbs뉴스광장": {
-   "rating": 2.2,
-   "date": "2026-12-19",
+   "rating": 2.5,
+   "date": "2026-12-26",
    "channel": "KBS1",
    "program": "KBS뉴스광장",
    "kind": "지상파"
@@ -11609,12 +11490,75 @@
    "program": "상동리플레이",
    "kind": "지상파"
   },
+  "국가유산순례드오거휘": {
+   "rating": 2.2,
+   "date": "2026-12-26",
+   "channel": "KBS1",
+   "program": "국가유산순례드오거휘",
+   "kind": "지상파"
+  },
+  "행복드림로또645": {
+   "rating": 1.8,
+   "date": "2026-12-19",
+   "channel": "MBC",
+   "program": "행복드림로또645",
+   "kind": "지상파"
+  },
+  "강적들": {
+   "rating": 3.81,
+   "date": "2026-12-26",
+   "channel": "TV CHOSUN",
+   "program": "강적들",
+   "kind": "종편"
+  },
+  "아는형님": {
+   "rating": 2.038,
+   "date": "2026-12-19",
+   "channel": "JTBC",
+   "program": "아는형님",
+   "kind": "종편"
+  },
+  "속풀이쇼동치미2부": {
+   "rating": 1.592,
+   "date": "2026-12-26",
+   "channel": "MBN",
+   "program": "속풀이쇼동치미2부",
+   "kind": "종편"
+  },
+  "속풀이쇼동치미1부": {
+   "rating": 1.692,
+   "date": "2026-12-26",
+   "channel": "MBN",
+   "program": "속풀이쇼동치미1부",
+   "kind": "종편"
+  },
+  "mbn토요와이드": {
+   "rating": 1.206,
+   "date": "2026-12-26",
+   "channel": "MBN",
+   "program": "MBN토요와이드",
+   "kind": "종편"
+  },
   "이제만나러갑니다스페셜": {
    "rating": 0.84,
    "date": "2026-12-19",
    "channel": "채널A",
    "program": "이제만나러갑니다스페셜",
    "kind": "종편"
+  },
+  "언포게터블듀엣22부": {
+   "rating": 0.83,
+   "date": "2026-12-19",
+   "channel": "MBN",
+   "program": "언포게터블듀엣2-2부",
+   "kind": "종편"
+  },
+  "놀라운토요일세대초월음악예능": {
+   "rating": 1.967,
+   "date": "2026-12-26",
+   "channel": "tvN",
+   "program": "놀라운토요일세대초월음악예능",
+   "kind": "케이블"
   },
   "ytn뉴스특보": {
    "rating": 1.579,
@@ -11624,10 +11568,17 @@
    "kind": "케이블"
   },
   "셰프들의겨울방학": {
-   "rating": 1.065,
-   "date": "2026-12-19",
+   "rating": 0.787,
+   "date": "2026-12-26",
    "channel": "tvN",
    "program": "셰프들의겨울방학",
+   "kind": "케이블"
+  },
+  "생생네트워크": {
+   "rating": 1.413,
+   "date": "2026-12-26",
+   "channel": "연합뉴스TV",
+   "program": "생생네트워크",
    "kind": "케이블"
   },
   "뉴스특보한미정상회담": {
@@ -11637,9 +11588,23 @@
    "program": "뉴스특보한미정상회담",
    "kind": "케이블"
   },
-  "연중기획하모니": {
-   "rating": 0.651,
+  "니가내라독박투어": {
+   "rating": 0.733,
    "date": "2026-12-19",
+   "channel": "채널S",
+   "program": "니가내라독박투어",
+   "kind": "케이블"
+  },
+  "2150": {
+   "rating": 0.67,
+   "date": "2026-12-26",
+   "channel": "YTN",
+   "program": "뉴스와이드(21:50)",
+   "kind": "케이블"
+  },
+  "연중기획하모니": {
+   "rating": 0.665,
+   "date": "2026-12-26",
    "channel": "연합뉴스TV",
    "program": "연중기획하모니",
    "kind": "케이블"
@@ -11650,6 +11615,13 @@
    "channel": "연합뉴스TV",
    "program": "뉴스프리즘",
    "kind": "케이블"
+  },
+  "1700": {
+   "rating": 2.5,
+   "date": "2026-12-26",
+   "channel": "KBS1",
+   "program": "KBS뉴스(17:00)",
+   "kind": "지상파"
   },
   "일요진단라이브": {
    "rating": 2.1,
@@ -11945,13 +11917,55 @@
    "program": "연말특선예능담합대회",
    "kind": "케이블"
   },
+  "2050": {
+   "rating": 0.692,
+   "date": "2026-12-26",
+   "channel": "YTN",
+   "program": "YTN24(20:50)",
+   "kind": "케이블"
+  },
   "왕과사는남자": {
    "rating": 0.869,
    "date": "2026-12-25",
    "channel": "OCN",
    "program": "왕과사는남자",
    "kind": "케이블"
+  },
+  "kbs연예대상": {
+   "rating": 4.5,
+   "date": "2026-12-26",
+   "channel": "KBS2",
+   "program": "KBS연예대상",
+   "kind": "지상파"
+  },
+  "2026kbs영상실록국제편": {
+   "rating": 2.9,
+   "date": "2026-12-26",
+   "channel": "KBS1",
+   "program": "2026KBS영상실록국제편",
+   "kind": "지상파"
+  },
+  "두명의충무공하나의전술": {
+   "rating": 2.4,
+   "date": "2026-12-26",
+   "channel": "KBS1",
+   "program": "두명의충무공하나의전술",
+   "kind": "지상파"
+  },
+  "전설의사내베스트": {
+   "rating": 1.025,
+   "date": "2026-12-26",
+   "channel": "MBN",
+   "program": "전설의사내베스트",
+   "kind": "종편"
+  },
+  "언빌리버블천만기인쇼특별판": {
+   "rating": 0.926,
+   "date": "2026-12-26",
+   "channel": "TV CHOSUN",
+   "program": "언빌리버블천만기인쇼특별판",
+   "kind": "종편"
   }
  },
- "updated": "2026-12-27T07:08:40.039682+09:00"
+ "updated": "2026-12-27T08:10:41.339518+09:00"
 }

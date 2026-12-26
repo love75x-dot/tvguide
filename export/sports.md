@@ -1,13 +1,13 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-27 05:11 (한국 시간)
+갱신: 2026-12-27 05:46 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 77건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **손흥민** (축구, 기사 78건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **이강인** (축구, 기사 65건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **김민재** (축구, 기사 55건) · 많이 다룬 방향: 대표팀, 부상, 경기 결과, 이적·계약
+- **오현규** (축구, 기사 34건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **K리그** (축구, 기사 33건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상
-- **오현규** (축구, 기사 33건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **김연경** (배구, 기사 25건) · 많이 다룬 방향: 대표팀
-- **안세영** (기타 종목, 기사 17건) · 많이 다룬 방향: 대표팀
+- **안세영** (기타 종목, 기사 18건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **KBL** (농구, 기사 14건) · 많이 다룬 방향: 경기 결과, 부상
 - **KBO** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **이정현** (농구, 기사 11건) · 많이 다룬 방향: 경기 결과, 부상
@@ -44,6 +44,12 @@
    - '뮌헨 월드스쿼드 1~3기' 성남FC, U-23 대표 멀티 수비수 장석환 영입 https://www.jemin.com/news/articleView.html?idxno=855309
 
 ## 최근 24시간 스포츠 소식
+- 한국 대표팀 주전이 이런 신세라니...빅리그 반 년 만에 대위기, 설영우... (sportschosun.com) https://www.sportschosun.com/football/2026-12-27/202612270100152630011486
+- 히샬리송 고맙다! 손흥민이 추천했다! 오현규 '韓 16호 프리미어리거 탄... (sportschosun.com) https://www.sportschosun.com/football/2026-12-27/202612270100152530011481
+- KT, 5년 계약이 한계? '고질라' 안현민과 10년 계약 안 하는 게 아니라 ... (maniareport.com) https://www.maniareport.com/view.php?ud=20261227052625995691b55a0d56_19
+- 미와 부상-빅토리아 부진…위기 몰린 IBK기업은행, 3강 구도 무너지나 (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6945970
+- 초대박! 안세영 , 단 6주 남았다...마침내 철옹성 같던 대기록, 눈앞→中... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553815757
+- 故 이선균 오늘(27일) 3주기…사망 전날의 약속, 아내 전혜진의 3년 (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-27/202612270100152410011474
 - ‘ 손흥민 시절도 못 했다!’ 토트넘, 두 마리 토끼 모두 잡았다, 본머스... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612270505003?pt=nv
 - 구자욱이 '돈자욱?'...삼성 팬들, 아프지만 잊고 미래로 나아가야 (maniareport.com) https://www.maniareport.com/view.php?ud=20261227045917643091b55a0d56_19
 - [오피셜] '韓 국가 대표팀 임시 감독 ' 모레노에 무너졌던 칸나바로도, 보... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102867
@@ -68,9 +74,3 @@
 - 대한민국 역사상 이런 선수 있었나…"토트넘 그 누구도 손흥민 이 보여줬... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701524
 - '엄지성 시즌 5호 도움' 스완지시티, 울버햄프턴 원정 2-2 무승부…오포... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855368
 - 대한민국 진짜 미친 선수 등장! 엄지성, 손흥민 후계자 자격 또또또 증... (sportschosun.com) https://www.sportschosun.com/football/2026-12-27/202612270100152680011487
-- "말도 안 될 정도로 귀엽다!" 안세영 뒤쫓는 '日 배드민턴 요정', 산타로... (osen.co.kr) http://www.osen.co.kr/article/G1112928222
-- 안양 정관장, 부상 병동·외인 퇴장 악재 딛고 DB에 대역전승… 단독 선... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437159
-- " KBO 가면 연봉조정 건너뛰고 조기 FA 된다고?"…美현지매체, '마이너 FA '의... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-27/202612270100152300011468
-- "살해협박을 제발 멈춰달라" 전설적인 포수의 대국민 호소, 데드볼 한번... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-27/202612270100152590011484
-- “할리우드 여배우인 줄” 198cm 국보급 배구 여신, 유니폼 벗으니 미모... (osen.co.kr) http://www.osen.co.kr/article/G1112928259
-- '초대박' 대한민국vs아르헨티나 초대형 '오피셜' 발표 나올까, 희망 커져... (sportschosun.com) https://www.sportschosun.com/football/2026-12-27/202612270100152320011469

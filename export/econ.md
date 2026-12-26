@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-27 05:11 (한국 시간)
+갱신: 2026-12-27 05:46 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 31곳)
    - 충주 民, 공공기관· 철도 '빈손 성적표' 정치권 비판 https://www.ccdailynews.com/news/articleView.html?idxno=2458523
@@ -49,6 +49,12 @@
 - 부산 기장군, 전 군민에 30만원 지급... 내년 2월 1일부터 신청 (마감 2027-04-02) http://www.newskr.kr/news/articleView.html?idxno=109272
 
 ## 최근 24시간 소식
+- 아이디어만 좋아도 500만원…내년 창업예산 4.7조 역대 최대 (thescoop.co.kr) https://www.thescoop.co.kr/news/articleView.html?idxno=312777
+- ‘중력’을 거스른 亞 회복력, 2027년 최대 시험대… 발목 잡을 10大 리... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122616483978690c8c1c064d_1
+- “나만 안 하면 바보 되나?” 올해 너도나도 주식판 뛰어든 개미들…계... (sedaily.com) https://www.sedaily.com/article/20131208?ref=naver
+- 한 돈 100만원 넘게 주고 샀는데 “나 어떡해”…내년에는 오를 일만 남... (sedaily.com) https://www.sedaily.com/article/20131207?ref=naver
+- KT, 5년 계약이 한계? '고질라' 안현민과 10년 계약 안 하는 게 아니라 ... (maniareport.com) https://www.maniareport.com/view.php?ud=20261227052625995691b55a0d56_19
+- 지지율 하락에도 이 대통령 개혁 속도전…' 부동산 ·지방이전·양극화' 시... (news1.kr) https://www.news1.kr/politics/president/6399120
 - 내년 서울 등록임대 4만4380가구 만기…집값 더 끌어내리나 (news1.kr) https://www.news1.kr/realestate/general/6398668
 - 연말 환율 1330원대 무게…하이닉스 외국인 배당 7조원 변수[주간외환전... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01092246645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 강남3구 '찬바람', 한강벨트로…"살 사람 줄었다" 서울 집값 2주째 '뚝' (mt.co.kr) https://www.mt.co.kr/estate/2026/12/27/2026122415291495118
@@ -73,9 +79,3 @@
 - 워싱턴 메트로, 노선 색 달라도 선로·승강장 공유 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431085
 - 스테이블코인 해외송금·무역결제, 2027년 하반기 외환법 틀 짠다…시행... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186628
 - 日, 피지컬 AI에 7조원 편성…AI·반도체 예산의 43% (g-enews.com) https://www.g-enews.com/view.php?ud=2026122618302173239a1f309431_1
-- 보성군 민생경제 평가 3관왕, 특별교부세 3억원 확보 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000097542
-- 비트코인 6665만원 고점 대비 43.35% 하락…업비트는 콜드월렛 주소 교체 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3088569
-- 충북 청주서 열린 도시공감 설명회… 강호축 철도 · 광역 생활권 논의 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3460873
-- 알리바바 음성 AI, 전작 대비 19.8점 상승…에이전트 평가 28%에서 76%로 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186626
-- 윤석열 '공짜 여론조사' 무죄 판결에 한겨레 "이러니 법원 비판 나와" (mediatoday.co.kr) https://www.mediatoday.co.kr/news/articleView.html?idxno=339362
-- [뉴스이슈&비즈] 신약개발 AI 시장 5년 새 4배 성장 전망…K바이오에 새... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=83036

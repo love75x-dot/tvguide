@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-27 10:08 (한국 시간)
+갱신: 2026-12-27 11:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 30곳)
-   - 도로 는 뚫리고 교통비는 줄고…예천군민 일상이 달라진다 https://news.tf.co.kr/read/national/2405746.htm
-   - 예천군, 신도시 교통 숨통 틔우고 오지마을 이동권 넓혔다 https://www.hidomin.com/news/articleView.html?idxno=735457
-   - 강릉시, 해맞이 기간 정동삼거리~정동교 도로 임시 개통 https://www.shinailbo.co.kr/news/articleView.html?idxno=5099362
-2. **부동산 호재** (언론사 15곳)
-   - 예천군, 신도시 교통 숨통 틔우고 오지마을 이동권 넓혔다 https://www.hidomin.com/news/articleView.html?idxno=735457
-   - 고양시, 일산 특별정비구역 지정 물량 3만1012호 확보… 재건축 속도 https://www.shinailbo.co.kr/news/articleView.html?idxno=5099414
-   - 서울 정비사업 2031년까지 31만 가구 착공…마지막 2년 17.8만 집중 https://www.metroseoul.co.kr/article/20261227500015
-3. **정책브리핑** (언론사 4곳)
+1. **도로·교통·철도 호재** (언론사 27곳)
+   - 예천군, 2026년도 도로 망 확충·교통복지 강화 https://biz.heraldcorp.com/article/10980823?ref=naver
+   - 대구 광역 시, 12월 31일 달구벌대종 제야 타종...700여 명 배치 https://www.gukjenews.com/news/articleView.html?idxno=3793554
+   - 연말 국도 4개 구간 42.1㎞ 전면 개통 …춘천~화천 6분 단축 https://www.etoday.co.kr/news/view/2665425
+2. **부동산 호재** (언론사 16곳)
+   - 인천항만공사, 1·8부두 재개발 전담 '미래사업단' 신설 등 조직개편 http://www.incheonin.com/news/articleView.html?idxno=123317
+   - 대구시, 지산·범물 등 노후 택지지구 18곳 통합 정비 추진 https://www.seoul.co.kr/news/society/2026/12/27/20261227500021?wlog_tag3=naver
+   - 대구시, 지산·범물 등 노후 택지지구 18곳 정비 추진 https://www.yna.co.kr/view/AKR20261227021800053?input=1195m
+3. **정책브리핑** (언론사 10곳)
    - 비대면진료, 이렇게 이용하세요 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795413&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-27&endDate=2026-12-27&srchWord=&period=
-   - 반디돌봄센터 찾은 강유정 장관, "예술인들 마음 놓고 자녀 맡길 수 있도록 시설과 서비스 지속 개선할 것" https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795412&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=
-   - 한일 외교장관 통화(12.25) 결과 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795399&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-25&endDate=2026-12-25&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 25곳)
-   - 국회의원 연봉, 1인당 GDP '3.3배'… 美보다 높은데 또 올린다고? https://www.hankookilbo.com/news/article/A2026122320040001691?did=NA
-   - 인천시 행안부 지방물가 안정 관리 평가 3년 연속 '최우수' https://www.newsclaim.co.kr/news/articleView.html?idxno=3088613
-   - 인천시, 물가 관리 3년 연속 최고등급…특교세 6억 확보 https://www.viva100.com/article/20261227500112
-5. **연말** (언론사 27곳)
+   - 전국 7개 지역 4개 국도사업, 29일부터 순차 개통 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795420&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-27&endDate=2026-12-27&srchWord=&period=
+   - '26년 대한민국 최우수 건축행정 지방정부"경상남도·대구광역시" https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795419&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-27&endDate=2026-12-27&srchWord=&period=
+4. **월급·생활 속 경제** (언론사 27곳)
+   - 인천시, 행안부 지방물가 안정 관리 평가 3년 연속 ‘최우수’ https://www.kgnews.co.kr/news/article.html?no=925195
+   - 고가 상품 대신 식료품… 생활비 부담에 달라진 英 연말 쇼핑 https://zdnet.co.kr/view/?no=20261227103418
+   - 월급 날마다 조금씩 우량주 사야하는 이유 https://www.hankyung.com/article/202612175823i
+5. **자영업자** (언론사 19곳)
+   - 금리 상승, 1100조 자영업자 빚 '눈덩이' 어쩌나 https://www.straightnews.co.kr/news/articleView.html?idxno=318610
+   - 자영업자 빚 1100조 근접… 절반 이상은 '다중채무자' https://www.newscj.com/news/articleView.html?idxno=3460901
+   - 자영업자 금리 0.25%p 오르면 이자 1.9조↑...상환부담 급증 우려 http://www.newsfc.co.kr/news/articleView.html?idxno=83459
+6. **반도체** (언론사 21곳)
+   - '1월 효과' 기대 커지는 증시…반도체 실적·美 금리가 관건 https://www.news1.kr/finance/general-stock/6399328
+   - '1조 달러' 수출, 상승세 이어가는데…반도체 등 의존도 심화 https://www.mt.co.kr/industry/2026/12/27/2026122710590219757
+   - 반도체가 받쳐 세운 수출 1조달러…새해에도 기댈 곳은 반도체 https://www.etoday.co.kr/news/view/2665474
+7. **경의중앙선** (언론사 17곳)
+   - 경의중앙선 배차간격 짧아진다…내년 1월 용문·덕소행 교차 운행 https://www.g-enews.com/view.php?ud=202612271102546864153ddfb15a_1
+   - “지각 부른 지옥철”…경의중앙선, 퇴근길 배차 최대 9분 단축 https://www.dt.co.kr/article/12102508?ref=naver
+   - 툭하면 지연되는 경의중앙선…문산~서울역 출근길 증편 검토 https://www.dailian.co.kr/news/view/1732286/?sc=Naver
+8. **KB금융 생산적금융** (언론사 9곳)
+   - KB금융, 생산적금융 25조원 공급 … 목표 대비 153% 달성 http://www.worktoday.co.kr/news/articleView.html?idxno=94458
+   - KB금융, 28일 ‘생산적금융 스토리북’ 발간…25조원 공급 성과 수록 https://www.seoultimes.news/news/article.html?no=2000104035
+   - KB금융, 올해만 생산적금융 25조 쏟았다…국민성장펀드 지원도 '최대' https://www.apnews.kr/news/articleView.html?idxno=3054620
+9. **연말** (언론사 17곳)
+   - 뉴욕증시, 연말 산타 랠리 이어갈까...FOMC 의사록·AI 칩 규제법 주목 https://www.m-economynews.com/news/article.html?no=74836
+   - 외식비 부담에 연말도 ‘홈술’…배민 편의점 주류 거래액 30% 껑충 https://www.sedaily.com/article/20131009?ref=naver
    - 코스피 , 기관 매수세에 5200선 회복..연말 수급 변화에 촉각 https://kpenews.com/View.aspx?No=4375277
-   - [증시전망대] 한산한 연말 증시, FOMC 의사록·배당락에 쏠린 눈 https://www.dt.co.kr/article/12102472?ref=naver
-   - [초점] 日 홋카이도 폭설에 연말 귀성길 비상…항공편 결항·열차 운휴... https://www.pointe.co.kr/news/articleView.html?idxno=89796
-6. **증시** (언론사 18곳)
-   - 사흘 남은 올해 증시… 배당락 앞두고 외국인 수급에 쏠리는 눈 https://biz.chosun.com/stock/market_trend/2026/12/27/UIPN44KB3JFUHCBXUUA7RVDQJI/?utm_source=naver&utm_medium=original&utm_campaign=biz
-   - [증시전망대] 한산한 연말 증시, FOMC 의사록·배당락에 쏠린 눈 https://www.dt.co.kr/article/12102472?ref=naver
-   - [2026 은행 10대뉴스②] 순익 20조 시대…증시 호황과 AI의 명암 https://news.einfomax.co.kr/news/articleView.html?idxno=4451360
-7. **자영업자** (언론사 14곳)
-   - 저소득 자영업자 빚 155조 '역대 최대'…연체율 10년 9개월 만에 최고 https://www.asiatime.co.kr/article/20261227500020
-   - 자영업자 빚 1097조… 금리 0.25%p 오르면 이자만 1조9000억원↑ https://biz.heraldcorp.com/article/10980781?ref=naver
-   - 자영업자 빚 1100조원 육박… 60%는 다중채무자 https://biz.chosun.com/policy/policy_sub/2026/12/27/CJCPJ7B56VFJDAPKHTMZTHFWRA/?utm_source=naver&utm_medium=original&utm_campaign=biz
-8. **코스피** (언론사 16곳)
-   - 코스피 , 기관 매수세에 5200선 회복..연말 수급 변화에 촉각 https://kpenews.com/View.aspx?No=4375277
-   - 반도체 이익 전망 3주째 하향…새해 코스피 반등 조건은 https://www.etoday.co.kr/news/view/2665439
-   - 반도체 쏠림에 흔들린 증시…코스피 연초 대비 24.49% 상승 https://www.news2day.co.kr/article/20261227500002
-9. **반도체** (언론사 16곳)
-   - 외국인 반도체 매도세 속 ‘빚투’ 다시 증가…비반도체 순환매 확산 https://www.viva100.com/article/20261227500160
-   - 연고대 반도체 계약학과 수시 최초합격자 60.2% 등록 포기…4년 새 최고... https://www.ajunews.com/view/20261227092631227
-   - [밸류메이커]"반도체 호황 과실, 배당으로 돌아와"…삼전 담은 고배당 ... https://www.newsfreezone.co.kr/news/articleView.html?idxno=725909
-10. **부동산** (언론사 13곳)
-   - 경기도,‘안심 부동산’ AI 권리분석 확대... 기후보장금 15→20만 원 https://www.sportsseoul.com/news/read/1658898?ref=naver
-   - 충북 공공기관 16곳 이전…청주·혁신도시 부동산 시장 새 변수 https://www.asiatoday.co.kr/kn/view.php?key=20261227010010387
-   - 기준선 오를 때 중위값은 하락…심화되는 부동산 양극화 https://www.news2day.co.kr/article/20261227500004
+10. **증시** (언론사 15곳)
+   - '1월 효과' 기대 커지는 증시…반도체 실적·美 금리가 관건 https://www.news1.kr/finance/general-stock/6399328
+   - 증시 비반도체로 순환매 유입 http://www.smedaily.co.kr/news/articleView.html?idxno=368075
+   - 증시 꺾이자 자녀 주식계좌 개설도 ‘뚝’… 상반기 3분의 1 수준 https://biz.chosun.com/stock/stock_general/2026/12/27/DPIXP4QATZGTJB3JT5N52YOUCA/?utm_source=naver&utm_medium=original&utm_campaign=biz
 
 ## 신청 마감 임박
 - 하나히어링 구리센터, 내년 1월까지 보청기 지원금 상담 (마감 2027-01-31) https://siminilbo.co.kr/news/newsview.php?ncode=1160281810089063
@@ -49,33 +49,33 @@
 - 부산 기장군, 전 군민에 30만원 지급... 내년 2월 1일부터 신청 (마감 2027-04-02) http://www.newskr.kr/news/articleView.html?idxno=109272
 
 ## 최근 24시간 소식
-- 국회의원 연봉, 1인당 GDP '3.3배'… 美보다 높은데 또 올린다고? (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122320040001691?did=NA
-- 나우즈, 데뷔 1000일 팬미팅으로 팬들과 송년회 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16310946
-- 저소득 자영업자 빚 155조 '역대 최대'…연체율 10년 9개월 만에 최고 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261227500020
-- [김대호 진단] 2027년 금값 대폭발 ... FT 무서운 베팅 "4가지 이유" (g-enews.com) https://www.g-enews.com/view.php?ud=202612270959349381906806b77b_1
-- 12월 27일 카카오뱅크 AI 퀴즈 오전 정답 ‘꽃등심’…신한 출석퀴즈도 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431310
-- 의성군, 적극행정 우수공무원 6명·우수팀 1팀 선정 (kbmaeil.com) https://www.kbmaeil.com/article/20261227500101
-- MLCC 관련주, 정규장에선 오름 우위…애프터마켓선 삼성전기·아모텍 오... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=639412
-- 뜨거웠던 자녀 주식계좌 개설 열풍…하반기 증시폭락과 함께 '주춤' (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5238426
-- 두 딸 교육 위해 집 팔고 전세? 40대 맞벌이 부부의 고민 [재테크 Lab] (thescoop.co.kr) https://www.thescoop.co.kr/news/articleView.html?idxno=312774
-- [패트롤]경북도 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261227029278394
-- 대구시, 31일 국채보상운동기념공원서 제야의 타종 행사 (yna.co.kr) https://www.yna.co.kr/view/AKR20261227018900053?input=1195m
-- [이번주 경제] 올해 물가 얼마나 올랐나…1조달러 돌파한 수출, 최종 성... (news1.kr) https://www.news1.kr/economy/trend/6399257
-- 사흘 남은 올해 증시… 배당락 앞두고 외국인 수급에 쏠리는 눈 (biz.chosun.com) https://biz.chosun.com/stock/market_trend/2026/12/27/UIPN44KB3JFUHCBXUUA7RVDQJI/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 자영업자 빚 1097조… 금리 0.25%p 오르면 이자만 1조9000억원↑ (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10980781?ref=naver
-- [인사] 국민연금 공단 (public25.com) https://www.public25.com/news/articleView.html?idxno=60955
-- '역대 최장 약세장' 신기록 쓴 비트코인…"1월말 바닥확인 고비" (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01289046645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 산업활동 ‘트리플 감소’ 반전했나… 12월 물가도 주목 [한동훈의 위클... (sedaily.com) https://www.sedaily.com/article/20131226?ref=naver
-- 2조원 ‘푸른씨앗’ 벤처투자 빗장 푼다…연기금·금융권 유인책 총동원 (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=2026122709505744437cc35ccc5c_29
-- 외국인 반도체 매도세 속 ‘빚투’ 다시 증가…비반도체 순환매 확산 (viva100.com) https://www.viva100.com/article/20261227500160
-- 구미시, 기초자치단체 브랜드평판 전국 3위…한 달 새 106% 상승 (kbmaeil.com) https://www.kbmaeil.com/article/20261227500108
-- 하나금융, 은행 영업점에 발달장애 청년들의 꿈 담는다 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=318607
-- 더 일하고 싶은 고령층 vs 일자리 찾기 힘든 젊은층…‘정년 연장’ 해... (sedaily.com) https://www.sedaily.com/article/20131223?ref=naver
-- 미 기업들 가격 인상에 거리낌 없어져…연준 물가 잡기 복병 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261227094918z5X
-- KB금융, 지난달까지 생산적금융 25조 공급…연간 목표 153% 달성 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=331409
-- 코스피 , 기관 매수세에 5200선 회복..연말 수급 변화에 촉각 (kpenews.com) https://kpenews.com/View.aspx?No=4375277
-- 인천시 행안부 지방물가 안정 관리 평가 3년 연속 '최우수' (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3088613
-- 인천시, 물가 관리 3년 연속 최고등급…특교세 6억 확보 (viva100.com) https://www.viva100.com/article/20261227500112
-- 심평원 진료비 심사 AI 활용…최종 판단은 사람 (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2458549
-- 경북도·시군 민생경제 안정 성과로 특별교부세 28억5000만원 확보 (kbsm.net) https://www.kbsm.net/news/view.php?idx=547539
-- [김동준의 서울인사이드] 만나서 풀자는데, 풀고 만나자는 국토부 (dt.co.kr) https://www.dt.co.kr/article/12102483?ref=naver
+- 고 금리 에 세계 집값 16분기 연속 하락…통계 작성 이후 최장 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10980825?ref=naver
+- 이 대통령 "기득권 반발 따르기 마련…변화 실천해야" (mediapen.com) https://www.mediapen.com/news/view/1147302
+- 뉴욕증시, 연말 산타 랠리 이어갈까...FOMC 의사록·AI 칩 규제법 주목 (m-economynews.com) https://www.m-economynews.com/news/article.html?no=74836
+- KB금융, 생산적금융 25조원 공급 … 목표 대비 153% 달성 (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=94458
+- 서울~홍성 2시간서 41분으로…2035년 서해선·경부고속선 연결 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612270017
+- 내년 민간 아파트 분양 감소 예상…수도권 쏠림 현상은 지속 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045228
+- 전화로 감기약 받고 고혈압약 장기 처방…알아두면 쓸모 있는 비대면진... (sedaily.com) https://www.sedaily.com/article/20131250?ref=naver
+- "송곳 검증·입법 성과"... 배준영, 2년 연속 국정감사 '국리민복상' 수... (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=151195
+- 서울∼홍성 41분 시대 열린다…2035년 서해안 고속 철도 완성 (dt.co.kr) https://www.dt.co.kr/article/12102511?ref=naver
+- 제니, 옛 이라크 대사관 부지 200억 빌딩 매입…그것도 '전액 현금'으로 (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122711045311995
+- 넷이서 삼겹살에 소주 한잔했더니 “10만원 입니다”…밖에서 밥 사 먹... (sedaily.com) https://www.sedaily.com/article/20131248?ref=naver
+- '1월 효과' 기대 커지는 증시…반도체 실적·美 금리가 관건 (news1.kr) https://www.news1.kr/finance/general-stock/6399328
+- 대한민국 부동산 부자의 기준이 달라졌다…'이만큼' 있어야 상위 1% (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186682
+- 경의중앙선 배차간격 짧아진다…내년 1월 용문·덕소행 교차 운행 (g-enews.com) https://www.g-enews.com/view.php?ud=202612271102546864153ddfb15a_1
+- “지각 부른 지옥철”…경의중앙선, 퇴근길 배차 최대 9분 단축 (dt.co.kr) https://www.dt.co.kr/article/12102508?ref=naver
+- KB금융, 28일 ‘생산적금융 스토리북’ 발간…25조원 공급 성과 수록 (seoultimes.news) https://www.seoultimes.news/news/article.html?no=2000104035
+- 툭하면 지연되는 경의중앙선…문산~서울역 출근길 증편 검토 (dailian.co.kr) https://www.dailian.co.kr/news/view/1732286/?sc=Naver
+- 금리 상승, 1100조 자영업자 빚 '눈덩이' 어쩌나 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=318610
+- KB금융, 올해만 생산적금융 25조 쏟았다…국민성장펀드 지원도 '최대' (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054620
+- 수도권 10만 명 이용하지만 ‘매일 지각’…경의중앙선 달라진다 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748986&ref=A
+- 서울-홍성 40분대로…충남 서해안 고속 철도 시대 열린다 (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2323192
+- '1조 달러' 수출, 상승세 이어가는데…반도체 등 의존도 심화 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/27/2026122710590219757
+- 인분 묻은 참외를 먹다... 광주 대단지 사건의 전말 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297059&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- 비싸진 하이브리드차, 몸값 낮춘 전기차... 전기차 판매 75.6% 급증 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261227503717
+- 증시 비반도체로 순환매 유입 (smedaily.co.kr) http://www.smedaily.co.kr/news/articleView.html?idxno=368075
+- 반도체가 받쳐 세운 수출 1조달러…새해에도 기댈 곳은 반도체 (etoday.co.kr) https://www.etoday.co.kr/news/view/2665474
+- 내년 1분기 수출 경기 '맑음'…원자재· 환율 변동성은 부담 (ajunews.com) https://www.ajunews.com/view/20261227101526282
+- ‘경의지연선' 오명에…경의중앙선 “10분 지연” 알림 띄운다 (hani.co.kr) https://www.hani.co.kr/arti/economy/economy_general/1293789.html
+- ‘지각철’ 오명 벗을까⋯경의중앙선 배차간격 단축·실시간 지연 안내 (etoday.co.kr) https://www.etoday.co.kr/news/view/2665317
+- 대구 광역 시, 12월 31일 달구벌대종 제야 타종...700여 명 배치 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3793554

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T10:08:34.604986+09:00",
+ "updated": "2026-12-27T11:10:54.811717+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 27,
+   "count": 26,
    "angles": [
     "먹는 법",
     "효능",
@@ -46,9 +46,15 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 23,
+   "count": 24,
    "angles": [],
    "items": [
+    {
+     "title": "독감 입원환자 10명 중 7명 고령층…내년부터 75세 이상 백신 바꾼다",
+     "link": "https://www.sedaily.com/article/20131229?ref=naver",
+     "t": "2026-12-27T10:16:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "[건강꿀팁] 감기와 독감 의 차이와 증상 , '병원'에 가야 하는 기준 7가지",
      "link": "https://www.wikitree.co.kr/articles/1186658",
@@ -72,25 +78,25 @@
      "link": "https://www.wikitree.co.kr/articles/1186543",
      "t": "2026-12-26T14:44:00+09:00",
      "by": "wikitree.co.kr"
-    },
-    {
-     "title": "독감 대유행... 겨울철 건강 한 아침 생활 습관 제안",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=792685",
-     "t": "2026-12-26T09:22:00+09:00",
-     "by": "slist.kr"
     }
    ]
   },
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 13,
+   "count": 11,
    "angles": [
     "먹는 법",
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "증상 없이 혈관 망가뜨리는 고 혈압 ... 가족력 있다면 지금 당장 관리해...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71821",
+     "t": "2026-12-27T10:30:00+09:00",
+     "by": "hidoc.co.kr"
+    },
     {
      "title": "혈압 낮추려 싱겁게만 드시나요? 밥상에 더해야 할 '이것'",
      "link": "https://weekly.chosun.com/news/articleView.html?idxno=61075",
@@ -113,12 +119,6 @@
      "title": "“혈압 혈당 걱정된다면 근육도 챙겨야”… 닭고기 말고 먹기 좋은 ‘이...",
      "link": "https://kormedi.com/?p=2930901",
      "t": "2026-12-26T08:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“영하 16도까지 떨어진다는데”…한파에 혈압 부담 키우는 행동 3가지",
-     "link": "https://kormedi.com/?p=2931091",
-     "t": "2026-12-25T17:06:00+09:00",
      "by": "kormedi.com"
     }
    ]
@@ -164,44 +164,6 @@
    ]
   },
   {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 8,
-   "angles": [],
-   "items": [
-    {
-     "title": "“단백질·탄수화물 한번에 챙긴다”… 강민경이 먹은 ‘세 가지 식품’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302066.html",
-     "t": "2026-12-27T08:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "리만코리아, 식물성 단백질 ‘핏 쉐이크 스틱’ 리뉴얼 출시…휴대성·...",
-     "link": "https://www.segye.com/newsView/20261225502791?OutUrl=naver",
-     "t": "2026-12-26T05:54:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "우울증 환자 뇌, 단백질 '양' 아닌 '결합 방식' 달랐다",
-     "link": "https://www.dongascience.com/news/view/81584",
-     "t": "2026-12-25T08:01:00+09:00",
-     "by": "dongascience.com"
-    },
-    {
-     "title": "아침마다 삶은 달걀 2개 먹었는데…단백질 부족하다고?",
-     "link": "https://www.segye.com/newsView/20261225500650?OutUrl=naver",
-     "t": "2026-12-25T05:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "아침마다 삶은 달걀 2개 먹었는데…단백질 63%만 채웠다",
-     "link": "https://www.segye.com/newsView/20261225500650?OutUrl=naver",
-     "t": "2026-12-25T05:02:00+09:00",
-     "by": "segye.com"
-    }
-   ]
-  },
-  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 8,
@@ -239,6 +201,44 @@
      "link": "https://kormedi.com/?p=2931526",
      "t": "2026-12-25T00:21:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 7,
+   "angles": [],
+   "items": [
+    {
+     "title": "“단백질·탄수화물 한번에 챙긴다”… 강민경이 먹은 ‘세 가지 식품’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302066.html",
+     "t": "2026-12-27T08:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "리만코리아, 식물성 단백질 ‘핏 쉐이크 스틱’ 리뉴얼 출시…휴대성·...",
+     "link": "https://www.segye.com/newsView/20261225502791?OutUrl=naver",
+     "t": "2026-12-26T05:54:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "우울증 환자 뇌, 단백질 '양' 아닌 '결합 방식' 달랐다",
+     "link": "https://www.dongascience.com/news/view/81584",
+     "t": "2026-12-25T08:01:00+09:00",
+     "by": "dongascience.com"
+    },
+    {
+     "title": "아침마다 삶은 달걀 2개 먹었는데…단백질 부족하다고?",
+     "link": "https://www.segye.com/newsView/20261225500650?OutUrl=naver",
+     "t": "2026-12-25T05:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "아침마다 삶은 달걀 2개 먹었는데…단백질 63%만 채웠다",
+     "link": "https://www.segye.com/newsView/20261225500650?OutUrl=naver",
+     "t": "2026-12-25T05:02:00+09:00",
+     "by": "segye.com"
     }
    ]
   },
@@ -291,6 +291,12 @@
    "angles": [],
    "items": [
     {
+     "title": "아이브 리즈, 빨간 롱삭스 찰떡 프레피 룩…“ 다이어트 안 해” 반전 관...",
+     "link": "https://www.sportsworldi.com/newsView/20261227503443",
+     "t": "2026-12-27T10:48:00+09:00",
+     "by": "sportsworldi.com"
+    },
+    {
      "title": "헬스장 대신 병원으로…'마운자로 돌풍'에 흔들리는 다이어트 산업 [권...",
      "link": "https://www.hankyung.com/article/202612249815i",
      "t": "2026-12-27T06:01:00+09:00",
@@ -313,12 +319,6 @@
      "link": "https://kormedi.com/?p=2930953",
      "t": "2026-12-24T18:05:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "AI 비용 6배로 불어난 맥킨지…‘토큰 다이어트 ’ 돌입",
-     "link": "https://www.hankyung.com/article/202612240310i",
-     "t": "2026-12-24T11:23:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },
@@ -361,47 +361,6 @@
      "link": "https://enter.etoday.co.kr/news/view/307180",
      "t": "2026-12-25T23:10:00+09:00",
      "by": "enter.etoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "침으로 대장암 위험 예측했더니…검진 참여율 49%서 62%로 증가",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633739",
-     "t": "2026-12-26T12:46:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "“대장암 진단 두 달 만에 사망”… 39세 여성, 의외의 증상 ‘요통’ ...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302639.html",
-     "t": "2026-12-26T06:02:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "‘초가공식품’ 먹으면 대장암 위험?…‘통곡물’ 빵·시리얼의 반전",
-     "link": "https://www.nongmin.com/article/20261221500479",
-     "t": "2026-12-25T14:36:00+09:00",
-     "by": "nongmin.com"
-    },
-    {
-     "title": "서울송도병원, 대장암 4기 면역세포 임상 연구 본격화…말기 대장암 치료...",
-     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46490",
-     "t": "2026-12-24T12:12:00+09:00",
-     "by": "hemophilia.co.kr"
-    },
-    {
-     "title": "[ 건강 365]-대장암",
-     "link": "https://news.knn.co.kr/news/article/196249",
-     "t": "2026-12-24T10:34:00+09:00",
-     "by": "knn.co.kr"
     }
    ]
   },
@@ -484,70 +443,37 @@
    ]
   },
   {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 4,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "평택시민 10명 중 7명 \"운동 부족\"…걷기·운동 지원 확대",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924367",
-     "t": "2026-12-26T15:31:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "\"밥 먹고 10분 투자했는\" 걷기의 의외의 효과",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582614&class=27&grp=",
-     "t": "2026-12-25T16:57:00+09:00",
-     "by": "joseilbo.com"
-    },
-    {
-     "title": "이인옥 제주도 건강정책팀장 \"걷기 실천율 11%p 상승…생활 속 건강습관...",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127031",
-     "t": "2026-12-24T15:28:00+09:00",
-     "by": "bbsi.co.kr"
-    },
-    {
-     "title": "성동구, 건강 동행 지킴이 하반기 역량교육…걷기·세라밴드 체조 실습",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791874",
-     "t": "2026-12-24T10:52:00+09:00",
-     "by": "gukjenews.com"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
+   "name": "대장암",
    "kind": "질환·증상",
    "count": 4,
    "angles": [
-    "부작용"
+    "부작용",
+    "먹는 법"
    ],
    "items": [
     {
-     "title": "술 마셨는데, 당뇨 약 한 번 거를까요?",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402531.html",
-     "t": "2026-12-27T04:31:00+09:00",
+     "title": "침으로 대장암 위험 예측했더니…검진 참여율 49%서 62%로 증가",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633739",
+     "t": "2026-12-26T12:46:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "“대장암 진단 두 달 만에 사망”… 39세 여성, 의외의 증상 ‘요통’ ...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302639.html",
+     "t": "2026-12-26T06:02:00+09:00",
      "by": "health.chosun.com"
     },
     {
-     "title": "\"쉬는 날 몰아 자면 괜찮을까?\"… 불규칙한 근무, 고혈압·당뇨 위험 키...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71877",
-     "t": "2026-12-26T21:00:00+09:00",
-     "by": "hidoc.co.kr"
+     "title": "‘초가공식품’ 먹으면 대장암 위험?…‘통곡물’ 빵·시리얼의 반전",
+     "link": "https://www.nongmin.com/article/20261221500479",
+     "t": "2026-12-25T14:36:00+09:00",
+     "by": "nongmin.com"
     },
     {
-     "title": "JW중외제약, 격주 투여 당뇨 신약 3상··· 혈당 조절·편의성 검증 나선...",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751627",
-     "t": "2026-12-24T19:27:00+09:00",
-     "by": "polinews.co.kr"
-    },
-    {
-     "title": "당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145977",
-     "t": "2026-12-24T10:42:00+09:00",
-     "by": "medisobizanews.com"
+     "title": "서울송도병원, 대장암 4기 면역세포 임상 연구 본격화…말기 대장암 치료...",
+     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46490",
+     "t": "2026-12-24T12:12:00+09:00",
+     "by": "hemophilia.co.kr"
     }
    ]
   },
@@ -588,6 +514,34 @@
    ]
   },
   {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 3,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "평택시민 10명 중 7명 \"운동 부족\"…걷기·운동 지원 확대",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924367",
+     "t": "2026-12-26T15:31:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "\"밥 먹고 10분 투자했는\" 걷기의 의외의 효과",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582614&class=27&grp=",
+     "t": "2026-12-25T16:57:00+09:00",
+     "by": "joseilbo.com"
+    },
+    {
+     "title": "이인옥 제주도 건강정책팀장 \"걷기 실천율 11%p 상승…생활 속 건강습관...",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127031",
+     "t": "2026-12-24T15:28:00+09:00",
+     "by": "bbsi.co.kr"
+    }
+   ]
+  },
+  {
    "name": "노로바이러스",
    "kind": "질환·증상",
    "count": 3,
@@ -610,6 +564,34 @@
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=106177",
      "t": "2026-12-24T17:30:00+09:00",
      "by": "dailypop.kr"
+    }
+   ]
+  },
+  {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "술 마셨는데, 당뇨 약 한 번 거를까요?",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402531.html",
+     "t": "2026-12-27T04:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "\"쉬는 날 몰아 자면 괜찮을까?\"… 불규칙한 근무, 고혈압·당뇨 위험 키...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71877",
+     "t": "2026-12-26T21:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "JW중외제약, 격주 투여 당뇨 신약 3상··· 혈당 조절·편의성 검증 나선...",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751627",
+     "t": "2026-12-24T19:27:00+09:00",
+     "by": "polinews.co.kr"
     }
    ]
   },
@@ -664,51 +646,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633556",
      "t": "2026-12-24T19:08:00+09:00",
      "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "\"쉬는 날 몰아 자면 괜찮을까?\"… 불규칙한 근무, 고혈압·당뇨 위험 키...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71877",
-     "t": "2026-12-26T21:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145977",
-     "t": "2026-12-24T10:42:00+09:00",
-     "by": "medisobizanews.com"
-    }
-   ]
-  },
-  {
-   "name": "골다공증",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "가임 기간 짧을수록 골다공증 위험 높아… 예방 ·관리 중요 [e건강~쏙]",
-     "link": "https://www.etoday.co.kr/news/view/2665052",
-     "t": "2026-12-26T07:00:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "당뇨ㆍ고혈압ㆍ골다공증 약 먹는데 임플란트 가능할까 …수술 전 확인할...",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=145977",
-     "t": "2026-12-24T10:42:00+09:00",
-     "by": "medisobizanews.com"
     }
    ]
   },
@@ -786,6 +723,39 @@
    ]
   },
   {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "\"쉬는 날 몰아 자면 괜찮을까?\"… 불규칙한 근무, 고혈압·당뇨 위험 키...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71877",
+     "t": "2026-12-26T21:00:00+09:00",
+     "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "골다공증",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "가임 기간 짧을수록 골다공증 위험 높아… 예방 ·관리 중요 [e건강~쏙]",
+     "link": "https://www.etoday.co.kr/news/view/2665052",
+     "t": "2026-12-26T07:00:00+09:00",
+     "by": "etoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "김치",
    "kind": "식품·제철",
    "count": 1,
@@ -845,6 +815,20 @@
    ]
   },
   {
+   "name": "보리",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "치킨에는 강낭콩 보리 샐러드…농진청, 배달 음식 곁들임 식단 제시",
+     "link": "https://www.dailian.co.kr/news/view/1732255/?sc=Naver",
+     "t": "2026-12-27T11:02:00+09:00",
+     "by": "dailian.co.kr"
+    }
+   ]
+  },
+  {
    "name": "브로콜리",
    "kind": "식품·제철",
    "count": 1,
@@ -857,22 +841,6 @@
      "link": "https://kormedi.com/?p=2931705",
      "t": "2026-12-25T18:01:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "블루베리",
-   "kind": "식품·제철",
-   "count": 1,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "\"냉동 블루베리도 좋다?\"... 의외로 심장에 좋은 음식 6가지",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71891",
-     "t": "2026-12-25T12:00:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   }

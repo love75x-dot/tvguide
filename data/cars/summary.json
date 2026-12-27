@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T10:08:34.604986+09:00",
+ "updated": "2026-12-27T11:10:54.811717+09:00",
  "hot": [
   {
    "name": "렉스턴",
-   "count": 15,
+   "count": 17,
    "prev": 91,
    "rise": 141,
    "moto": false,
@@ -31,9 +31,17 @@
   },
   {
    "name": "코나",
-   "count": 3,
+   "count": 4,
    "prev": 0,
    "rise": -4,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "스포티지",
+   "count": 3,
+   "prev": 2,
+   "rise": -8,
    "moto": false,
    "why": []
   },
@@ -42,14 +50,6 @@
    "count": 3,
    "prev": 3,
    "rise": -9,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "스포티지",
-   "count": 2,
-   "prev": 2,
-   "rise": -8,
    "moto": false,
    "why": []
   },

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-27 10:08 (한국 시간)
+갱신: 2026-12-27 11:10 (한국 시간)
 ## 지금 뜨는 요리
 - **김치찌개** (편스토랑)
 - **제육볶음** (편스토랑)
@@ -9,6 +9,7 @@
 - **경청** (흑백요리사)
 
 ## 최근 방송·유튜브 레시피 기사
+- 안성재, ‘흑백 요리 사3’ 공개 앞두고 유튜브 복귀…반응 어땠나[스경X... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612271028003?pt=nv
 - 안성재, '흑백 요리 사3' 공개 전 유튜브 복귀⋯"책임감 있는 모습 보일 것... (etoday.co.kr) https://www.etoday.co.kr/news/view/2665417
 - '흑백 요리 사3' 안성재, 7개월 만에 유튜브 복귀 "쓴소리도 경청" (sportsworldi.com) https://www.sportsworldi.com/newsView/20261226504412
 - 29CM, '29 스타일 레시피 ' 가을·겨울 소개 상품 거래액 86%↑ (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792684

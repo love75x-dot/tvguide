@@ -1,10 +1,52 @@
 {
- "updated": "2026-12-28T05:10:55.203086+09:00",
+ "updated": "2026-12-28T06:08:53.926999+09:00",
  "all": [
   {
-   "name": "개인정보 유출",
-   "count": 42,
+   "name": "해킹",
+   "count": 74,
    "items": [
+    {
+     "title": "'해킹 외부접점 찾아내라' 당국 지시에… 날벼락 맞은 증권사",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004119",
+     "t": "2026-12-28T06:10:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
+     "title": "클라우드 해킹 급소는 '관리 권한'…고객사 서비스도 장악 위험",
+     "link": "https://www.news1.kr/it-science/security-hacking/6399449",
+     "t": "2026-12-28T06:09:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "LG CNS, 기업용 챗GPT·스마트팩토리 기술지원 시스템 해킹 … 개인정보 유...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210533",
+     "t": "2026-12-28T06:06:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "[법조브리핑] 중수청, 공소청 등 5개 ‘국가핵심기반’ 해킹 수사 착수",
+     "link": "https://www.segye.com/newsView/20261227509146?OutUrl=naver",
+     "t": "2026-12-28T06:04:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "중수청, 국가핵심기반 5곳 해킹 내사·수사 착수",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH202612280604017ig",
+     "t": "2026-12-28T06:04:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "개인정보 유출",
+   "count": 37,
+   "items": [
+    {
+     "title": "[2026 유통결산①] 개인정보 유출 도미노… 보안 리스크 현실화",
+     "link": "https://www.viva100.com/article/20261223500774",
+     "t": "2026-12-28T06:02:00+09:00",
+     "by": "viva100.com"
+    },
     {
      "title": "노동부 소속-산하기관 4년간 43만명 개인정보 유출",
      "link": "https://www.donga.com/news/Society/article/all/20261227/135273273/2",
@@ -28,55 +70,19 @@
      "link": "https://www.mbceg.co.kr/post/143352",
      "t": "2026-12-27T23:44:00+09:00",
      "by": "mbceg.co.kr"
-    },
-    {
-     "title": "삼성전자, 협력사 보안 뚫려 임직원 개인정보 유출",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461038",
-     "t": "2026-12-27T23:26:00+09:00",
-     "by": "newscj.com"
-    }
-   ]
-  },
-  {
-   "name": "해킹",
-   "count": 77,
-   "items": [
-    {
-     "title": "삼성전자 보고서 46쪽에 새로 쓴 '세 줄'...협력사 해킹 뒤 인증서 관리...",
-     "link": "https://www.insight.co.kr/news/587623",
-     "t": "2026-12-28T05:04:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "AI로는 해킹 100% 못 막는다…뚫려도 버티는 ‘사이버 복원력’ 키워야",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293880.html",
-     "t": "2026-12-28T05:02:00+09:00",
-     "by": "hani.co.kr"
-    },
-    {
-     "title": "[사설] AI 해킹 갈수록 극성, 비상대응 지침 검토할 만하다",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01397286645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-28T05:02:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "예가람저축銀, 해킹 피해 고객에 금리 혜택 검토...금융권 보상책 고심",
-     "link": "https://www.fnnews.com/news/202612252144172336",
-     "t": "2026-12-28T05:01:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "금융권 줄줄이 해킹 당하는데…'매출 3% 과징금' 입법은 해 넘기나",
-     "link": "https://www.news1.kr/finance/general-finance/6399429",
-     "t": "2026-12-28T05:00:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },
   {
    "name": "HBM4E",
-   "count": 26,
+   "count": 24,
    "items": [
+    {
+     "title": "[출근길 포인트] SK하이닉스 7세대 HBM4E 최초 양산, 이재용 삼성회장 1...",
+     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331420",
+     "t": "2026-12-28T06:00:00+09:00",
+     "by": "pointdaily.co.kr"
+    },
     {
      "title": "이번엔 SK가 HBM4E 8단 첫 양산",
      "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/28/20261228030002?wlog_tag3=naver",
@@ -100,18 +106,48 @@
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518057",
      "t": "2026-12-28T00:00:00+09:00",
      "by": "pinpointnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "모두",
+   "count": 28,
+   "items": [
+    {
+     "title": "2500억 투입되는 '모두의 AI '…내년엔 이용자 확보· 서비스 경쟁 시험대",
+     "link": "https://www.news1.kr/it-science/internet-platform/6398573",
+     "t": "2026-12-28T06:01:00+09:00",
+     "by": "news1.kr"
     },
     {
-     "title": "하이닉스 ‘HBM4E 8단’ 양산 돌입… 7세대 HBM 경쟁 치열",
-     "link": "https://www.kmib.co.kr/article/20261227501340",
-     "t": "2026-12-27T23:32:00+09:00",
-     "by": "kmib.co.kr"
+     "title": "모두의 AI , 오답 잡고 기능 확장한다",
+     "link": "https://www.seoul.co.kr/news/economy/IT/2026/12/28/20261228031002?wlog_tag3=naver",
+     "t": "2026-12-28T05:03:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "‘세차장까지 걸어갈까’ 등 질문에 대한 답변 오류…“‘모두의 AI ' 서...",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026122717593618075",
+     "t": "2026-12-27T20:35:00+09:00",
+     "by": "busan.com"
+    },
+    {
+     "title": "[데스크시각] '모두의 AI ' 정책 설계, 기업 부담만 키운다",
+     "link": "https://www.bloter.net/news/articleView.html?idxno=682337",
+     "t": "2026-12-27T20:00:00+09:00",
+     "by": "bloter.net"
+    },
+    {
+     "title": "'모두의 AI ' 황당 답변 바로잡고 서비스 개선…\"서버증설·실행 강화\"",
+     "link": "https://view.asiae.co.kr/article/2026122719281825294",
+     "t": "2026-12-27T19:28:00+09:00",
+     "by": "view.asiae.co.kr"
     }
    ]
   },
   {
    "name": "씽큐 프로",
-   "count": 16,
+   "count": 13,
    "items": [
     {
      "title": "LG, 건물 가전 AI 관리 ‘씽큐 프로’ 내달 국내 출시",
@@ -146,45 +182,27 @@
    ]
   },
   {
-   "name": "모두",
-   "count": 28,
-   "items": [
-    {
-     "title": "모두의 AI , 오답 잡고 기능 확장한다",
-     "link": "https://www.seoul.co.kr/news/economy/IT/2026/12/28/20261228031002?wlog_tag3=naver",
-     "t": "2026-12-28T05:03:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "‘세차장까지 걸어갈까’ 등 질문에 대한 답변 오류…“‘모두의 AI ' 서...",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026122717593618075",
-     "t": "2026-12-27T20:35:00+09:00",
-     "by": "busan.com"
-    },
-    {
-     "title": "[데스크시각] '모두의 AI ' 정책 설계, 기업 부담만 키운다",
-     "link": "https://www.bloter.net/news/articleView.html?idxno=682337",
-     "t": "2026-12-27T20:00:00+09:00",
-     "by": "bloter.net"
-    },
-    {
-     "title": "'모두의 AI ' 황당 답변 바로잡고 서비스 개선…\"서버증설·실행 강화\"",
-     "link": "https://view.asiae.co.kr/article/2026122719281825294",
-     "t": "2026-12-27T19:28:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "'세차장까지 걸어서?'…'모두의 AI ', 답변 정확도 높이고 KTX 예매 확대",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725522",
-     "t": "2026-12-27T19:26:00+09:00",
-     "by": "digitaltoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "반도체",
    "count": 23,
    "items": [
+    {
+     "title": "한국 수출 절반이 반도체 …대만 수출 주문 79.4% 증가 속 ‘중복 발주’...",
+     "link": "https://www.g-enews.com/view.php?ud=202612280610176087fbbec65dfb_1",
+     "t": "2026-12-28T06:16:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "[알쓸다정] 반도체 '매치법'이 삼성·SK에 미치는 영향",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890646",
+     "t": "2026-12-28T06:00:00+09:00",
+     "by": "gokorea.kr"
+    },
+    {
+     "title": "[사설] 美 반도체 통제, 中 희토류 위협… 공급망 방파제 구축 시급",
+     "link": "https://www.seoul.co.kr/news/editOpinion/editorial/2026/12/28/20261228027007?wlog_tag3=naver",
+     "t": "2026-12-28T05:15:00+09:00",
+     "by": "seoul.co.kr"
+    },
     {
      "title": "“혹시 D램 당근이세요?”…반도체 큰손들이 되팔기에 나선 이유",
      "link": "https://www.etoday.co.kr/news/view/2665064",
@@ -196,24 +214,6 @@
      "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63566",
      "t": "2026-12-28T00:08:00+09:00",
      "by": "dailycar.co.kr"
-    },
-    {
-     "title": "AI 데이터센터 키우는 SK텔레콤… 반도체 ·전력기기 업계 도 수혜 기대",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517981",
-     "t": "2026-12-28T00:06:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "AI 주도 산타 랠리, 새해에도 이어질까…국내 반도체 ·전력기기 수혜주...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518055",
-     "t": "2026-12-28T00:00:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "[박근종 칼럼] 美 반도체 , 中 로봇 수출 통제 '이중 봉쇄'의 파고, 韓 생...",
-     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=773824",
-     "t": "2026-12-27T23:32:00+09:00",
-     "by": "mhns.co.kr"
     }
    ]
   }

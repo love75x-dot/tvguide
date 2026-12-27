@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-28 05:10 (한국 시간)
+갱신: 2026-12-28 06:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 34건) · 많이 다룬 방향: 절약, 방법
 - **김장** (계절 살림, 기사 18건)
@@ -34,6 +34,7 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- 장윤정, 집에 냉장고 만 5대 “도씨들과 입맛 달라 안 맞아‥불판도 따로... (newsen.com) https://www.newsen.com/news_view.php?uid=202612280530241710
 - 실외기 한 대로… 삼성전자, 냉방· 난방 ·온수의 경계 허물다 (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/28/20261228032002?wlog_tag3=naver
 - 전북 순창농협·주부봉사단, 김장 김치 담가 영농회 나눔 (nongmin.com) https://www.nongmin.com/article/20261223500450
 - “뚜껑 안쪽 눈금, 어디에 맞출까?” 액체세제는 표준사용량부터 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431851
@@ -53,4 +54,3 @@
 - 창녕군, 상하수도 요금 내년 7월부터 단계적 인상 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601732
 - '냉부해' 장윤정, 집에 냉장고 만 5대 "선물 감당 안 돼"…도경완과 식성... (stoo.com) http://www.stoo.com/article.php?aid=110570759488
 - 장윤정, 집에 냉장고 만 무려 5대…선물 보관용까지 따로 "감당 안 돼서"... (xportsnews.com) https://www.xportsnews.com/article/2232870
-- 박찬대 인천시장, 공공 요금 은 묶고 착한가격업소 지원은 늘리고…물가... (fieldnews.kr) http://www.fieldnews.kr/news/articleView.html?idxno=34238

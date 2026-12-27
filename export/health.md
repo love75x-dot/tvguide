@@ -1,9 +1,9 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-28 05:10 (한국 시간)
+갱신: 2026-12-28 06:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 42건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
-- **독감** (질환·증상, 기사 15건)
-- **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
+- **혈당** (질환·증상, 기사 43건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
+- **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
+- **독감** (질환·증상, 기사 14건)
 - **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은
 - **다이어트** (운동·생활, 기사 6건)
 - **면역력** (질환·증상, 기사 6건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
@@ -14,10 +14,26 @@
 - **콜레스테롤** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 에 좋은
 - **노로바이러스** (질환·증상, 기사 3건)
 - **단백질** (영양제, 기사 3건)
+- **당뇨** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용
 - **대장암** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 먹는 법
-- **비타민D** (영양제, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 안정환 혈당 올라 금주, 장윤정 술 대량구매에 팩폭 “그런데 당이 정상... (newsen.com) https://www.newsen.com/news_view.php?uid=202612280531441710
+- "'렉라자' 단독·병용 모두 효과적…폐암 정밀치료 연구 계속돼야" (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425169
+- [혁신 이끄는 의사과학자] “수업엔 정답 있지만 연구엔 없죠”… 의료... (segyebiz.com) http://www.segyebiz.com/newsView/20261227509729?OutUrl=naver
+- 9천억 규모 일반약 급여 재정비 연구 공개...본인부담 최대 90% 제안 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019814
+- [이 사람]청소년의 꿈에 귀 기울이고 어르신의 건강을 살피는 '청년히어... (kgnews.co.kr) http://www.kgnews.co.kr/news/article.html?no=924974
+- 꾸준한 근력운동, 응급상황 생존율 높인다 (segye.com) https://www.segye.com/newsView/20261227507278?OutUrl=naver
+- 당뇨 위기 청소년, 지역병원서 케톤산증 막았다 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289258
+- 비만 치료제, 수면의 질도 올렸다… "수면무호흡증 위험 33%↓" (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71919
+- 입병이 3주째 안 낫는다면…구강암 의심 신호일 수도 (dt.co.kr) https://www.dt.co.kr/article/12102572?ref=naver
+- "혈압 재듯 근육 기능도 3분 만에 뚝딱"…네이버·대웅제약도 탐낸 이곳 (mt.co.kr) https://www.mt.co.kr/future/2026/12/28/2026121215063744813
+- [투데이 건강노트] “한약 먹지 말래요”… 그 한마디에 놓치는 마비 회... (etoday.co.kr) https://www.etoday.co.kr/news/view/2665469
+- 100일 신속등재, 항암신약 급여 확대에도 적용할지가 관건 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309303
+- 일본보다 3년 늦은 담도암 급여, 난치암 신속등재론 부상 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309302
+- [동물의약품] 개의 심혈관계 질환과 개·고양이 만성 신장질환의 수액요... (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=552010
+- [영양과 도핑] SNS 불법 약물 코칭과 청소년 노출 실태 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551928
+- 한 달만 술 끊어도 몸이 달라질까 [근거에 기반한 시대건강 120] <19> (sidae.com) https://www.sidae.com/article/2026122713380961956
 - 혈당 캐치9988 참가자 60% ‘ 혈당 감소’ (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/28/20261228018002?wlog_tag3=naver
 - 아직 젊은데 췌장암이라니... 비만 아니어도 과체중이면 발병위험 39% 높... (segye.com) https://www.segye.com/newsView/20261228500503?OutUrl=naver
 - ‘체중 문제’ 겪는 아동, 아침에 ‘이런 공통점’ 보였다… 뭐야? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401910.html
@@ -32,19 +48,3 @@
 - 건강검진 수검자 4명 중 3명 ' 관리 필요'…30대 혈압 경계 비율 최고 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217399
 - [공공기관 2차 이전, 효과 는] 나주혁신도시서 만난 사람들 (gjdream.com) http://www.gjdream.com/news/articleView.html?idxno=675421
 - 와이바이오로직스, PD-1 기반 다중항체로 차세대 항암제 시장 도전 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517990
-- 만성질환 원료의약품으로 승부…에이치엘지노믹스, 새 거래처 확보할까 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517998
-- 중국 건강보험업계, 예방 ·치료·재활 아우르는 건강관리로 전환 강조 (insnews.co.kr) https://www.insnews.co.kr/news/articleView.html?idxno=94585
-- 인도 Z세대 직장인, 예방 적 건강관리 이용 급증… 2년 새 132% 증가 (insnews.co.kr) https://www.insnews.co.kr/news/articleView.html?idxno=94591
-- 입으로 먹어 효과 없는 알부민…불티나게 팔렸던 이유는 (newsis.com) https://www.newsis.com/view/NISX20261221_0003917616
-- 암웨이 의존도 낮추는 HEM파마…해외 신사업 성과 시험대 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517965
-- 안구건조증, 수능 이후에도 눈이 뻑뻑한 수험생…안과 IPL 치료 적용 기... (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=37208
-- 유용우 한의사가 전하는 건강과 면역의 근본 원리 (mygoyang.com) http://www.mygoyang.com/news/articleView.html?idxno=91872
-- 청소년 약물 위험군 5명 중 1명꼴…'불안·우울·외로움도 높았다' (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=247097
-- 겨울 건강 , 스스로 따뜻해지는 몸부터 만들자 (mygoyang.com) http://www.mygoyang.com/news/articleView.html?idxno=91871
-- '키 쑥쑥, 몸짱 만들기' 효과 봤어요 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601676
-- “위암 예방 백신 나오나”…헬리코박터균, 위 점막에 못 붙게 했더니 ... (kormedi.com) https://kormedi.com/?p=2931771
-- 약물중독 위험 청소년, 절반이 “자살 생각해봤다” (hani.co.kr) https://www.hani.co.kr/arti/society/schooling/1293876.html
-- 혈당 에서 장내미생물까지…내 몸을 알아가는 두 번째 '웰니스 여정' (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103148
-- 채소·과일 잘 챙겨 먹는 한국인, 10년 새 38% → 24%로 ‘뚝’ 떨어진 ... (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/24/20261224500285?wlog_tag3=naver
-- 새해 다이어트, 매일 체중계 오른 294명은 2년 뒤 달랐다…기준은 '주 0... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855593
-- 잠드는 시간 불규칙한 사람, 파킨슨병 위험 높다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401892.html

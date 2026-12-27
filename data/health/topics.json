@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T05:10:55.203086+09:00",
+ "updated": "2026-12-28T06:08:53.926999+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 42,
+   "count": 43,
    "angles": [
     "효능",
     "먹는 법",
@@ -12,6 +12,12 @@
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "안정환 혈당 올라 금주, 장윤정 술 대량구매에 팩폭 “그런데 당이 정상...",
+     "link": "https://www.newsen.com/news_view.php?uid=202612280531441710",
+     "t": "2026-12-28T06:13:00+09:00",
+     "by": "newsen.com"
+    },
     {
      "title": "혈당 캐치9988 참가자 60% ‘ 혈당 감소’",
      "link": "https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/28/20261228018002?wlog_tag3=naver",
@@ -35,19 +41,55 @@
      "link": "http://www.breaknews.com/1264337",
      "t": "2026-12-27T18:56:00+09:00",
      "by": "breaknews.com"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 16,
+   "angles": [
+    "먹는 법",
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "\"혈압 재듯 근육 기능도 3분 만에 뚝딱\"…네이버·대웅제약도 탐낸 이곳",
+     "link": "https://www.mt.co.kr/future/2026/12/28/2026121215063744813",
+     "t": "2026-12-28T06:00:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "건강검진 수검자 4명 중 3명 ' 관리 필요'…30대 혈압 경계 비율 최고",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217399",
+     "t": "2026-12-28T00:22:00+09:00",
+     "by": "thefirstmedia.net"
     },
     {
      "title": "대덕구, 만성질환자 혈압· 혈당 계 무료 대여",
      "link": "http://www.dtnews24.com/news/articleView.html?idxno=818989",
      "t": "2026-12-27T18:26:00+09:00",
      "by": "dtnews24.com"
+    },
+    {
+     "title": "대덕구, 혈압· 혈당 계 무료 대여…만성질환 자가 관리 지원",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119934",
+     "t": "2026-12-27T14:54:00+09:00",
+     "by": "ccdn.co.kr"
+    },
+    {
+     "title": "대덕구 혈압· 혈당 계 무료 대여로 만성질환 관리 지원",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201753",
+     "t": "2026-12-27T13:06:00+09:00",
+     "by": "ggilbo.com"
     }
    ]
   },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 14,
    "angles": [],
    "items": [
     {
@@ -79,48 +121,6 @@
      "link": "https://www.fnnews.com/news/202612261123560832",
      "t": "2026-12-26T17:01:00+09:00",
      "by": "fnnews.com"
-    }
-   ]
-  },
-  {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 15,
-   "angles": [
-    "먹는 법",
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "건강검진 수검자 4명 중 3명 ' 관리 필요'…30대 혈압 경계 비율 최고",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217399",
-     "t": "2026-12-28T00:22:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "대덕구, 만성질환자 혈압· 혈당 계 무료 대여",
-     "link": "http://www.dtnews24.com/news/articleView.html?idxno=818989",
-     "t": "2026-12-27T18:26:00+09:00",
-     "by": "dtnews24.com"
-    },
-    {
-     "title": "대덕구, 혈압· 혈당 계 무료 대여…만성질환 자가 관리 지원",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119934",
-     "t": "2026-12-27T14:54:00+09:00",
-     "by": "ccdn.co.kr"
-    },
-    {
-     "title": "대덕구 혈압· 혈당 계 무료 대여로 만성질환 관리 지원",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201753",
-     "t": "2026-12-27T13:06:00+09:00",
-     "by": "ggilbo.com"
-    },
-    {
-     "title": "대전 대덕구, 혈압· 혈당 계 무료 대여",
-     "link": "http://www.cctimes.kr/news/articleView.html?idxno=944216",
-     "t": "2026-12-27T11:52:00+09:00",
-     "by": "cctimes.kr"
     }
    ]
   },
@@ -478,6 +478,34 @@
    ]
   },
   {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "당뇨 위기 청소년, 지역병원서 케톤산증 막았다",
+     "link": "http://www.bokuennews.com/news/article.html?no=289258",
+     "t": "2026-12-28T06:00:00+09:00",
+     "by": "bokuennews.com"
+    },
+    {
+     "title": "술 마셨는데, 당뇨 약 한 번 거를까요?",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402531.html",
+     "t": "2026-12-27T04:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "\"쉬는 날 몰아 자면 괜찮을까?\"… 불규칙한 근무, 고혈압·당뇨 위험 키...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71877",
+     "t": "2026-12-26T21:00:00+09:00",
+     "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 3,
@@ -600,28 +628,6 @@
    ]
   },
   {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "술 마셨는데, 당뇨 약 한 번 거를까요?",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402531.html",
-     "t": "2026-12-27T04:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "\"쉬는 날 몰아 자면 괜찮을까?\"… 불규칙한 근무, 고혈압·당뇨 위험 키...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71877",
-     "t": "2026-12-26T21:00:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
    "name": "대상포진",
    "kind": "질환·증상",
    "count": 2,
@@ -662,6 +668,28 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71891",
      "t": "2026-12-25T12:00:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 2,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "비만 치료제, 수면의 질도 올렸다… \"수면무호흡증 위험 33%↓\"",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71919",
+     "t": "2026-12-28T06:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "새해 한 달만 술 끊어도 건강 달라진다…혈압·체중 감소에 수면 개선까...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633748",
+     "t": "2026-12-25T15:14:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -707,6 +735,28 @@
      "link": "https://kormedi.com/?p=2931705",
      "t": "2026-12-25T18:01:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "\"'렉라자' 단독·병용 모두 효과적…폐암 정밀치료 연구 계속돼야\"",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=425169",
+     "t": "2026-12-28T06:06:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "[더 건강한 나] 국내 암 사망 1위 폐암…누가, 언제 검진받나",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261226104647M0c",
+     "t": "2026-12-26T10:48:00+09:00",
+     "by": "yonhapnewstv.co.kr"
     }
    ]
   },
@@ -780,36 +830,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402678.html",
      "t": "2026-12-25T15:01:00+09:00",
      "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "보리",
-   "kind": "식품·제철",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "치킨에는 강낭콩 보리 샐러드…농진청, 배달 음식 곁들임 식단 제시",
-     "link": "https://www.dailian.co.kr/news/view/1732255/?sc=Naver",
-     "t": "2026-12-27T11:02:00+09:00",
-     "by": "dailian.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "브로콜리",
-   "kind": "식품·제철",
-   "count": 1,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "음주 잦은 때, 유방암 예방 돕는 콩·브로콜리·토마토⋯어떻게 먹을까...",
-     "link": "https://kormedi.com/?p=2931705",
-     "t": "2026-12-25T18:01:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   }

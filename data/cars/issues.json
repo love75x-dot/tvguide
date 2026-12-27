@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-27T12:08:44.600758+09:00",
+ "updated": "2026-12-27T13:11:00.253908+09:00",
  "car": [
   {
    "name": "자율주행",
    "count": 25,
    "items": [
+    {
+     "title": "강남 심야 자율주행 택시, 내일부터 셔클와 티머니 GO로도 호출",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127240",
+     "t": "2026-12-27T13:04:00+09:00",
+     "by": "bbsi.co.kr"
+    },
     {
      "title": "'강남 심야 자율주행 택시' 28일부터…거리 상관없이 4,800~6,500원",
      "link": "https://biz.sbs.co.kr/article_hub/20000355118?division=NAVER",
@@ -28,18 +34,48 @@
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748997&ref=A",
      "t": "2026-12-27T11:37:00+09:00",
      "by": "kbs.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "현대차",
+   "count": 28,
+   "items": [
+    {
+     "title": "잘 팔고도 덜 남긴 현대차 인도법인, 핵심 경영진 재편",
+     "link": "https://www.bloter.net/news/articleView.html?idxno=682357",
+     "t": "2026-12-27T13:00:00+09:00",
+     "by": "bloter.net"
     },
     {
-     "title": "서울 자율주행 택시, 카카오T·티머니GO서도 호출…무료 탑승 혜택도",
-     "link": "https://www.sedaily.com/article/20131220?ref=naver",
+     "title": "BYD, 현대차 제쳤다…글로벌 판매 57만대 앞서",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1438913",
+     "t": "2026-12-27T13:00:00+09:00",
+     "by": "daily.hankooki.com"
+    },
+    {
+     "title": "디펜더 닮은 현대차 SUV 등장…400마력 하이브리드 전망도",
+     "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065583567947323",
+     "t": "2026-12-27T12:30:00+09:00",
+     "by": "thedrive.co.kr"
+    },
+    {
+     "title": "현대차·카카오·티머니, 심야 자율주행 택시 호출 '3파전'",
+     "link": "https://news.tf.co.kr/read/life/2405519.htm",
      "t": "2026-12-27T11:16:00+09:00",
-     "by": "sedaily.com"
+     "by": "tf.co.kr"
+    },
+    {
+     "title": "현대차·기아·테슬라 엇갈린 가격 전략…하이브리드 오르고 전기차 내...",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114909",
+     "t": "2026-12-27T10:06:00+09:00",
+     "by": "kizmom.com"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 29,
+   "count": 27,
    "items": [
     {
      "title": "비싸진 하이브리드차, 몸값 낮춘 전기차... 전기차 판매 75.6% 급증",
@@ -74,45 +110,15 @@
    ]
   },
   {
-   "name": "현대차",
-   "count": 27,
+   "name": "화재",
+   "count": 24,
    "items": [
     {
-     "title": "현대차·카카오·티머니, 심야 자율주행 택시 호출 '3파전'",
-     "link": "https://news.tf.co.kr/read/life/2405519.htm",
-     "t": "2026-12-27T11:16:00+09:00",
+     "title": "천안시 아파트 지하주차장서 벤츠 화재 …차량 3대 피해",
+     "link": "https://news.tf.co.kr/read/national/2405780.htm",
+     "t": "2026-12-27T12:46:00+09:00",
      "by": "tf.co.kr"
     },
-    {
-     "title": "현대차·기아·테슬라 엇갈린 가격 전략…하이브리드 오르고 전기차 내...",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114909",
-     "t": "2026-12-27T10:06:00+09:00",
-     "by": "kizmom.com"
-    },
-    {
-     "title": "중국차 누가 사냐더니 BYD 4위? 현대차·기아 내년 반격 신차 는",
-     "link": "https://www.viva100.com/article/20261227500116",
-     "t": "2026-12-27T09:40:00+09:00",
-     "by": "viva100.com"
-    },
-    {
-     "title": "주간 92만건 웨이모에 테슬라·현대차 추격...로보택시, 내년 상용화 '진...",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=2026122417133384050ecbf9426b_23",
-     "t": "2026-12-27T09:02:00+09:00",
-     "by": "thebigdata.co.kr"
-    },
-    {
-     "title": "[주간 산업 나침반] 현대차·LG 등 재계 연말 기부 행렬...한화오션 압수...",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=573294",
-     "t": "2026-12-27T09:00:00+09:00",
-     "by": "joongangenews.com"
-    }
-   ]
-  },
-  {
-   "name": "화재",
-   "count": 23,
-   "items": [
     {
      "title": "천안 아파트 지하 2층 주차장서 차량 화재 …3대 피해",
      "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2323186",
@@ -136,12 +142,6 @@
      "link": "https://weekly.chosun.com/news/articleView.html?idxno=61116",
      "t": "2026-12-26T16:57:00+09:00",
      "by": "weekly.chosun.com"
-    },
-    {
-     "title": "“방학 끝나도 친구 못 만나?”…'장흥 화재 ' 세남매 빈소 눈물바다",
-     "link": "https://www.wikitree.co.kr/articles/1186564",
-     "t": "2026-12-26T16:28:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -221,8 +221,20 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 18,
+   "count": 20,
    "items": [
+    {
+     "title": "오토바이 에 반려견 매달고 주행…발바닥 다치게 한 60대 벌금형",
+     "link": "https://www.kyeonggi.com/article/20261227580011",
+     "t": "2026-12-27T12:57:00+09:00",
+     "by": "kyeonggi.com"
+    },
+    {
+     "title": "반려견 오토바이 에 묶고 운전한 60대 견주 벌금형",
+     "link": "https://www.mk.co.kr/article/12243507",
+     "t": "2026-12-27T12:42:00+09:00",
+     "by": "mk.co.kr"
+    },
     {
      "title": "오토바이 에 줄 매달아 '질질'…반려견 학대 견주 결국",
      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270033&t=NN",
@@ -240,18 +252,6 @@
      "link": "https://www.kwnews.co.kr/article/20261227500064",
      "t": "2026-12-27T11:19:00+09:00",
      "by": "kwnews.co.kr"
-    },
-    {
-     "title": "오토바이 막은 청담아파트 \"배달로봇도 거부\"…해법 난항",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261227095547ckm",
-     "t": "2026-12-27T09:56:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "오토바이 에 반려견 매달고 주행한 60대 남성에게 벌금 60만원 선고",
-     "link": "https://www.news1.kr/local/daejeon-chungnam/6399234",
-     "t": "2026-12-27T08:14:00+09:00",
-     "by": "news1.kr"
     }
    ]
   }

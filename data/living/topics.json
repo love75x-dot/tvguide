@@ -1,12 +1,18 @@
 {
- "updated": "2026-12-27T12:08:44.600758+09:00",
+ "updated": "2026-12-27T13:11:00.253908+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 42,
+   "count": 40,
    "angles": [],
    "items": [
+    {
+     "title": "솔비, ♥이규한과 달달한 커플 김장 \"2026년 힘들었지만 평생의 친구 만...",
+     "link": "https://www.tvreport.co.kr/breaking/article/1101505/",
+     "t": "2026-12-27T12:53:00+09:00",
+     "by": "tvreport.co.kr"
+    },
     {
      "title": "DN솔루션즈 16년째 '사랑의 김장 나눔'",
      "link": "https://www.idomin.com/news/articleView.html?idxno=2023075",
@@ -30,25 +36,25 @@
      "link": "https://www.domin.co.kr/news/articleView.html?idxno=1579913",
      "t": "2026-12-26T17:32:00+09:00",
      "by": "domin.co.kr"
-    },
-    {
-     "title": "DN솔루션즈, 취약계층 300가구에 김장 김치 전달…16년째 나눔",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322714",
-     "t": "2026-12-26T07:28:00+09:00",
-     "by": "wolyo.co.kr"
     }
    ]
   },
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 41,
+   "count": 40,
    "angles": [
     "절약",
     "주의",
     "방법"
    ],
    "items": [
+    {
+     "title": "삼성전자, 보조금 업고 난방 시장 흔든다..EHS 올인원 국내 출시",
+     "link": "https://kpenews.com/View.aspx?No=4375373",
+     "t": "2026-12-27T12:16:00+09:00",
+     "by": "kpenews.com"
+    },
     {
      "title": "삼성전자, 냉방·바닥 난방 ·급탕 통합한 히트펌프 국내 출시",
      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127230",
@@ -72,12 +78,6 @@
      "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94456",
      "t": "2026-12-27T10:52:00+09:00",
      "by": "worktoday.co.kr"
-    },
-    {
-     "title": "350만대 히트펌프 시장 잡아라⋯삼성·LG, 냉 난방 전기화 제품 경쟁적 출...",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603251",
-     "t": "2026-12-27T10:30:00+09:00",
-     "by": "autodaily.co.kr"
     }
    ]
   },
@@ -125,12 +125,18 @@
   {
    "name": "보일러",
    "kind": "계절 살림",
-   "count": 11,
+   "count": 12,
    "angles": [
     "절약",
     "방법"
    ],
    "items": [
+    {
+     "title": "보일러·에어컨의 종말? 히트펌프 혁명…문제는 설치비",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124976",
+     "t": "2026-12-27T12:46:00+09:00",
+     "by": "4th.kr"
+    },
     {
      "title": "삼성은 보일러, LG는 건물관리···가전의 경계가 사라진다",
      "link": "https://www.seoulfn.com/news/articleView.html?idxno=646892",
@@ -154,19 +160,13 @@
      "link": "https://www.sentv.co.kr/article/view/sentv202612270008",
      "t": "2026-12-27T10:02:00+09:00",
      "by": "sentv.co.kr"
-    },
-    {
-     "title": "삼성전자, 에어컨·보일러 하나로…'EHS 올인원' 국내 출시",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=573615",
-     "t": "2026-12-27T10:00:00+09:00",
-     "by": "joongangenews.com"
     }
    ]
   },
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 10,
+   "count": 9,
    "angles": [
     "주의",
     "방법"
@@ -660,6 +660,23 @@
      "link": "https://www.hankookilbo.com/news/article/A2026122415010005739?did=NA",
      "t": "2026-12-24T19:31:00+09:00",
      "by": "hankookilbo.com"
+    }
+   ]
+  },
+  {
+   "name": "히터",
+   "kind": "계절 살림",
+   "count": 1,
+   "angles": [
+    "방법",
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "[위키꿀팁] 히터 뒤 벽에 '알루미늄 포일' 판을 대 보세요, 닿으면 위험...",
+     "link": "https://www.wikitree.co.kr/articles/1186701",
+     "t": "2026-12-27T12:42:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   }

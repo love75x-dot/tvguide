@@ -1,11 +1,11 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-27 12:08 (한국 시간)
+갱신: 2026-12-27 13:11 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 42건)
-- **난방** (계절 살림, 기사 41건) · 많이 다룬 방향: 절약, 주의, 방법
+- **김장** (계절 살림, 기사 40건)
+- **난방** (계절 살림, 기사 40건) · 많이 다룬 방향: 절약, 주의, 방법
 - **전기요금** (생활비·절약, 기사 15건) · 많이 다룬 방향: 절약, 주의
-- **보일러** (계절 살림, 기사 11건) · 많이 다룬 방향: 절약, 방법
-- **동파** (계절 살림, 기사 10건) · 많이 다룬 방향: 주의, 방법
+- **보일러** (계절 살림, 기사 12건) · 많이 다룬 방향: 절약, 방법
+- **동파** (계절 살림, 기사 9건) · 많이 다룬 방향: 주의, 방법
 - **생활비** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약, 추천
 - **먼지** (청소·세탁, 기사 4건) · 많이 다룬 방향: 방법
 - **관리비** (생활비·절약, 기사 3건)
@@ -33,6 +33,12 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- 솔비, ♥이규한과 달달한 커플 김장 "2026년 힘들었지만 평생의 친구 만... (tvreport.co.kr) https://www.tvreport.co.kr/breaking/article/1101505/
+- 보일러·에어컨의 종말? 히트펌프 혁명…문제는 설치비 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124976
+- [위키꿀팁] 히터 뒤 벽에 '알루미늄 포일' 판을 대 보세요, 닿으면 위험... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186701
+- “티셔츠에 보풀이…” 수건과 나눠 세탁 하면 덜 묻는다 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431380
+- 삼성전자, 보조금 업고 난방 시장 흔든다..EHS 올인원 국내 출시 (kpenews.com) https://kpenews.com/View.aspx?No=4375373
+- 햇빛이 만드는 새로운 미래, 밀양시 에너지 자립도시로 도약 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1558354
 - 삼성전자, 냉방·바닥 난방 ·급탕 통합한 히트펌프 국내 출시 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4127230
 - 삼성전자, 냉방· 난방 ·온수를 하나로…고효율 ‘EHS 올인원’ 국내 출... (sportsseoul.com) https://www.sportsseoul.com/news/read/1658922?ref=naver
 - 삼성전자, 냉방· 난방 ·온수 하나로…'EHS 올인원' 국내 출시 (itdaily.kr) https://www.itdaily.kr/news/articleView.html?idxno=243975
@@ -47,9 +53,3 @@
 - 고성군 도내 최초 분산에너지 특화지역 공모사업 선정 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261226500286
 - 350만대 히트펌프 시장 잡아라⋯삼성·LG, 냉 난방 전기화 제품 경쟁적 출... (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=603251
 - 350만대 히트펌프 시장 격돌⋯삼성·LG, 냉 난방 전기화 신제품 경쟁 (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=603251
-- 삼성전자, 실외기 1대로 냉방· 난방 ·온수…‘EHS 올인원’ 국내 출시 (sedaily.com) https://www.sedaily.com/article/20131234?ref=naver
-- 삼성전자, 냉방ㆍ 난방 ㆍ온수 통합한 가정용 히트펌프 ‘EHS 올인원’ 국... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612270959015560848
-- 삼성전자, 에어컨·보일러 하나로…가정용 히트펌프 시장 공략 (g-enews.com) https://www.g-enews.com/view.php?ud=202612270943085769112616b072_1
-- 삼성전자, 에어컨부터 보일러까지 하나로…히트펌프 시장 공략 (kizmom.com) https://www.kizmom.com/news/articleView.html?idxno=114911
-- "에어컨·보일러 따로 둘 필요 없어"…삼성, 'EHS 올인원' 첫 선 (ajunews.com) https://www.ajunews.com/view/20261227100542268
-- 삼성전자, 실외기 한 대로 냉 난방 ·온수까지…'EHS 올인원' 국내 출시 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122709535531072

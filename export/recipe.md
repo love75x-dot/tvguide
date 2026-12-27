@@ -1,10 +1,9 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-27 12:08 (한국 시간)
+갱신: 2026-12-27 13:11 (한국 시간)
 ## 지금 뜨는 요리
 - **김치찌개** (편스토랑)
 - **제육볶음** (편스토랑)
 - **봄동전**
-- **감자튀김**
 - **봄동비빔국수** (나 혼자 산다)
 
 ## 최근 방송·유튜브 레시피 기사
@@ -12,7 +11,6 @@
 - 안성재, '흑백 요리 사3' 공개 전 유튜브 복귀⋯"책임감 있는 모습 보일 것... (etoday.co.kr) https://www.etoday.co.kr/news/view/2665417
 - 29CM, '29 스타일 레시피 ' 가을·겨울 소개 상품 거래액 86%↑ (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792684
 - 나혼자산다, 덩어리즈 봄동비빔국수 #나혼산 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612260070
-- "감자튀김 하나에 15시간?"…1840만뷰 터진 이 레시피 (ajunews.com) https://www.ajunews.com/view/20261223165754333
 - 김신영, 할머니 레시피 로 봄동전&수정과 준비...빗소리에 맛도 두 배 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792618
 - '나 혼자 산다-덩어리즈’ 양념게장·수육 먹방…김신영 생일 파티 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/307179
 - 김가연, 김장 레시피 공개 했다 피로→♥임요환 조롱에 "내가 고소했냐" (osen.co.kr) http://www.osen.co.kr/article/G1112928001

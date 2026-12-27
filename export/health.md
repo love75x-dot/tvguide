@@ -1,9 +1,9 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-27 12:08 (한국 시간)
+갱신: 2026-12-27 13:11 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 36건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
 - **독감** (질환·증상, 기사 23건)
-- **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
+- **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
 - **염증** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 효능
 - **단백질** (영양제, 기사 7건)
@@ -11,13 +11,21 @@
 - **면역력** (질환·증상, 기사 6건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **다이어트** (운동·생활, 기사 5건)
 - **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
-- **대장암** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법
 - **유산균** (영양제, 기사 4건)
 - **콜레스테롤** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **걷기** (운동·생활, 기사 3건) · 많이 다룬 방향: 효능
 - **노로바이러스** (질환·증상, 기사 3건)
+- **당뇨** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 약 안 듣는 고혈압엔 새 대안, 지방간엔 ‘시간제한 식사’ 효과 확인 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979206
+- 대덕구 혈압· 혈당 계 무료 대여로 만성질환 관리 지원 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1201753
+- 항암치료 중인데 송년회 초대받았다… 고기·술 괜찮을까? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401746.html
+- [청년발언대] 치료는 끝났지만 돌봄은 끝나지 않았다…의료와 일상 사이... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231659
+- 배달·외식도 건강하게··· 농진청, 맞춤형 건강 식단 안내서 발간 (jeollailbo.com) http://www.jeollailbo.com/news/articleView.html?idxno=820917
+- 키 170cm에 90kg인데⋯美선 먹는 비만약 처방 대상, 日선 안 될 수도 (kormedi.com) https://kormedi.com/?p=2932002
+- 건국의대 김주원 교수 연구 팀 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=944277
+- 영천시의회, 역사문화자산·어르신 복지 개선 정책 연구 강화 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=735483
 - 메르스 완치자 혈액서 찾은 치료 항체, 2029년 임상시험 진입 목표 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979205
 - 아침에 잰 생물학적 나이, 저녁엔 7살 차이…노화 검사 정확도 주의 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633806
 - 송혜교의 아침 관리법은 요가와 쿨링팩…실제 효과는? [노화설계] (donga.com) https://www.donga.com/news/Health/article/all/20261224/135256002/2
@@ -40,11 +48,3 @@
 - 서울시 ' 혈당 캐치' 검사자 10명 중 6명 공복 혈당 낮아졌다 (mt.co.kr) https://www.mt.co.kr/policy/2026/12/27/2026122710545612137
 - 같은 양 먹어도 살이 덜 찐다고?…신진대사 높이는 뜻밖의 식품 (kormedi.com) https://kormedi.com/?p=2931936
 - [유통 브리프] LG생활 건강 , 롯데하이마트, NS홈쇼핑, 구다이글로벌 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=762323
-- 치킨에는 강낭콩 보리 샐러드…농진청, 배달 음식 곁들임 식단 제시 (dailian.co.kr) https://www.dailian.co.kr/news/view/1732255/?sc=Naver
-- 집밥 해 먹는 게 갈수록 귀찮아진다면…당장 바꿔야 할 '최악의 요리 습... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186405
-- [청년발언대] 당신의 '갓생'은 건강한가요?…청년 다빈도 질환으로 본 ... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231657
-- "식어버린 K-어묵"…상장 첫날 3배 뛰었던 삼진식품[급등주 지금은] (newsis.com) https://www.newsis.com/view/NISX20261224_0003923375
-- 계룡시, 경로당 찾아가는 ' 건강 활력 UP' 운영 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1201663
-- 아이브 리즈, 빨간 롱삭스 찰떡 프레피 룩…“ 다이어트 안 해” 반전 관... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261227503443
-- 인천, 2028 G20 정상회의 유치전 시민 속으로…범시민 서명 운동 확산 (viva100.com) https://www.viva100.com/article/20261227500201
-- 증상 없이 혈관 망가뜨리는 고 혈압 ... 가족력 있다면 지금 당장 관리해... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71821

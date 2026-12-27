@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:08:44.600758+09:00",
+ "updated": "2026-12-27T13:11:00.253908+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -12,6 +12,12 @@
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "대덕구 혈압· 혈당 계 무료 대여로 만성질환 관리 지원",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201753",
+     "t": "2026-12-27T13:06:00+09:00",
+     "by": "ggilbo.com"
+    },
     {
      "title": "\"햇빛이 혈당 관리에도 도움 된다고?\"… 겨울철 햇빛 쬐기 좋은 시간은",
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71912",
@@ -35,12 +41,6 @@
      "link": "https://www.ajunews.com/view/20261224174545058",
      "t": "2026-12-27T11:16:00+09:00",
      "by": "ajunews.com"
-    },
-    {
-     "title": "손목닥터9988 혈당 캐치 효과 확인⋯10명 중 6명 공복 혈당 감소",
-     "link": "https://www.etoday.co.kr/news/view/2665294",
-     "t": "2026-12-27T11:16:00+09:00",
-     "by": "etoday.co.kr"
     }
    ]
   },
@@ -85,13 +85,19 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 12,
+   "count": 13,
    "angles": [
     "먹는 법",
     "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "대덕구 혈압· 혈당 계 무료 대여로 만성질환 관리 지원",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201753",
+     "t": "2026-12-27T13:06:00+09:00",
+     "by": "ggilbo.com"
+    },
     {
      "title": "대전 대덕구, 혈압· 혈당 계 무료 대여",
      "link": "http://www.cctimes.kr/news/articleView.html?idxno=944216",
@@ -115,12 +121,6 @@
      "link": "https://www.sentv.co.kr/article/view/sentv202612260025",
      "t": "2026-12-26T16:46:00+09:00",
      "by": "sentv.co.kr"
-    },
-    {
-     "title": "일어나다 '핑', 방치했다간 실신·골절…한파 속 혈압 관리법[한 장으로...",
-     "link": "https://www.mt.co.kr/thebio/2026/12/26/2026122614275261146",
-     "t": "2026-12-26T15:00:00+09:00",
-     "by": "mt.co.kr"
     }
    ]
   },
@@ -406,41 +406,6 @@
    ]
   },
   {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "침으로 대장암 위험 예측했더니…검진 참여율 49%서 62%로 증가",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633739",
-     "t": "2026-12-26T12:46:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "“대장암 진단 두 달 만에 사망”… 39세 여성, 의외의 증상 ‘요통’ ...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302639.html",
-     "t": "2026-12-26T06:02:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "‘초가공식품’ 먹으면 대장암 위험?…‘통곡물’ 빵·시리얼의 반전",
-     "link": "https://www.nongmin.com/article/20261221500479",
-     "t": "2026-12-25T14:36:00+09:00",
-     "by": "nongmin.com"
-    },
-    {
-     "title": "서울송도병원, 대장암 4기 면역세포 임상 연구 본격화…말기 대장암 치료...",
-     "link": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46490",
-     "t": "2026-12-24T12:12:00+09:00",
-     "by": "hemophilia.co.kr"
-    }
-   ]
-  },
-  {
    "name": "유산균",
    "kind": "영양제",
    "count": 4,
@@ -587,6 +552,35 @@
      "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751627",
      "t": "2026-12-24T19:27:00+09:00",
      "by": "polinews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "침으로 대장암 위험 예측했더니…검진 참여율 49%서 62%로 증가",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633739",
+     "t": "2026-12-26T12:46:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "“대장암 진단 두 달 만에 사망”… 39세 여성, 의외의 증상 ‘요통’ ...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302639.html",
+     "t": "2026-12-26T06:02:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "‘초가공식품’ 먹으면 대장암 위험?…‘통곡물’ 빵·시리얼의 반전",
+     "link": "https://www.nongmin.com/article/20261221500479",
+     "t": "2026-12-25T14:36:00+09:00",
+     "by": "nongmin.com"
     }
    ]
   },

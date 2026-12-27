@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-27T13:11:00.253908+09:00",
+ "updated": "2026-12-27T14:08:29.344647+09:00",
  "car": [
   {
-   "name": "자율주행",
-   "count": 25,
+   "name": "자율주행 택시",
+   "count": 16,
    "items": [
+    {
+     "title": "서울서 카카오T·티머니GO로 심야 자율주행 택시 부른다",
+     "link": "https://www.fnnews.com/news/202612271312011360",
+     "t": "2026-12-27T13:17:00+09:00",
+     "by": "fnnews.com"
+    },
     {
      "title": "강남 심야 자율주행 택시, 내일부터 셔클와 티머니 GO로도 호출",
      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127240",
@@ -28,12 +34,6 @@
      "link": "https://www.khan.co.kr/article/202612271138001",
      "t": "2026-12-27T11:38:00+09:00",
      "by": "khan.co.kr"
-    },
-    {
-     "title": "강남 심야 자율주행 택시, 내일부터 ‘셔클’·‘티머니GO’로도 호출",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748997&ref=A",
-     "t": "2026-12-27T11:37:00+09:00",
-     "by": "kbs.co.kr"
     }
    ]
   },
@@ -75,7 +75,7 @@
   },
   {
    "name": "전기차",
-   "count": 27,
+   "count": 25,
    "items": [
     {
      "title": "비싸진 하이브리드차, 몸값 낮춘 전기차... 전기차 판매 75.6% 급증",
@@ -224,6 +224,12 @@
    "count": 20,
    "items": [
     {
+     "title": "천안 태양 오토바이 , 12년째 이어온 이웃사랑…올해도 따뜻한 나눔",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119887",
+     "t": "2026-12-27T14:08:00+09:00",
+     "by": "ccdn.co.kr"
+    },
+    {
      "title": "오토바이 에 반려견 매달고 주행…발바닥 다치게 한 60대 벌금형",
      "link": "https://www.kyeonggi.com/article/20261227580011",
      "t": "2026-12-27T12:57:00+09:00",
@@ -246,12 +252,6 @@
      "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238447",
      "t": "2026-12-27T11:39:00+09:00",
      "by": "mbn.mk.co.kr"
-    },
-    {
-     "title": "반려견 오토바이 에 매달고 달린 60대 견주 벌금 60만원",
-     "link": "https://www.kwnews.co.kr/article/20261227500064",
-     "t": "2026-12-27T11:19:00+09:00",
-     "by": "kwnews.co.kr"
     }
    ]
   }

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T13:11:00.253908+09:00",
+ "updated": "2026-12-27T14:08:29.344647+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 36,
+   "count": 38,
    "angles": [
     "효능",
     "먹는 법",
@@ -12,6 +12,18 @@
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "“췌장도 휴식 필요해요”… 혈당, 체중 관리에 최악의 생활 습관은?",
+     "link": "https://kormedi.com/?p=2931985",
+     "t": "2026-12-27T14:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "[롱제비티] 허리둘레만 보면 놓치는 노년층 혈당 ·콜레스테롤",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262815",
+     "t": "2026-12-27T13:38:00+09:00",
+     "by": "womaneconomy.co.kr"
+    },
     {
      "title": "대덕구 혈압· 혈당 계 무료 대여로 만성질환 관리 지원",
      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201753",
@@ -29,18 +41,6 @@
      "link": "http://www.cctimes.kr/news/articleView.html?idxno=944216",
      "t": "2026-12-27T11:52:00+09:00",
      "by": "cctimes.kr"
-    },
-    {
-     "title": "실시간 혈당 확인했더니…' 혈당 캐치9988' 참여자 60% 공복 혈당 감소",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01390726645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-27T11:24:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "손목닥터9988 ' 혈당 캐치' 효과 확인…참여자 60% 공복 혈당 감소",
-     "link": "https://www.ajunews.com/view/20261224174545058",
-     "t": "2026-12-27T11:16:00+09:00",
-     "by": "ajunews.com"
     }
    ]
   },
@@ -165,47 +165,6 @@
    ]
   },
   {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "[김연수의 식탁이야기(112)] 눈곱인 줄 알았는데, 눈꺼풀 염증 신호?",
-     "link": "https://www.news2day.co.kr/article/20261224500150",
-     "t": "2026-12-26T07:10:00+09:00",
-     "by": "news2day.co.kr"
-    },
-    {
-     "title": "팔꿈치 아픈데 원인은 손목·손가락?…만성 '엘보' 단순 염증 아닌 퇴행...",
-     "link": "https://www.sportschosun.com/life/2026-12-25/202612250100145200010894",
-     "t": "2026-12-25T11:26:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "\"혈액 염증 수치 높거나 빨리 늘면 인지기능 저하 가속\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261224112039hnh",
-     "t": "2026-12-25T07:01:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "“염증 쌓이고, 당뇨병 위험 급등”… 약사가 꼽은 ‘설탕 폭탄 음식’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302912.html",
-     "t": "2026-12-25T02:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“당장 테이블서 치워야”… 매일 먹은 ‘이 영양제’, 염증 키우고 있...",
-     "link": "https://kormedi.com/?p=2931526",
-     "t": "2026-12-25T00:21:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "단백질",
    "kind": "영양제",
    "count": 7,
@@ -240,6 +199,47 @@
      "link": "https://www.segye.com/newsView/20261225500650?OutUrl=naver",
      "t": "2026-12-25T05:02:00+09:00",
      "by": "segye.com"
+    }
+   ]
+  },
+  {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "부작용",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "[김연수의 식탁이야기(112)] 눈곱인 줄 알았는데, 눈꺼풀 염증 신호?",
+     "link": "https://www.news2day.co.kr/article/20261224500150",
+     "t": "2026-12-26T07:10:00+09:00",
+     "by": "news2day.co.kr"
+    },
+    {
+     "title": "팔꿈치 아픈데 원인은 손목·손가락?…만성 '엘보' 단순 염증 아닌 퇴행...",
+     "link": "https://www.sportschosun.com/life/2026-12-25/202612250100145200010894",
+     "t": "2026-12-25T11:26:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "\"혈액 염증 수치 높거나 빨리 늘면 인지기능 저하 가속\"",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261224112039hnh",
+     "t": "2026-12-25T07:01:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "“염증 쌓이고, 당뇨병 위험 급등”… 약사가 꼽은 ‘설탕 폭탄 음식’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302912.html",
+     "t": "2026-12-25T02:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“당장 테이블서 치워야”… 매일 먹은 ‘이 영양제’, 염증 키우고 있...",
+     "link": "https://kormedi.com/?p=2931526",
+     "t": "2026-12-25T00:21:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -406,6 +406,48 @@
    ]
   },
   {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "에 좋은",
+    "부작용",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "[롱제비티] 허리둘레만 보면 놓치는 노년층 혈당 ·콜레스테롤",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262815",
+     "t": "2026-12-27T13:38:00+09:00",
+     "by": "womaneconomy.co.kr"
+    },
+    {
+     "title": "\"오메가3 먹었더니 콜레스테롤 수치 올랐다?\"…약사가 짚은 오해와 주의...",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924237",
+     "t": "2026-12-26T12:34:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "장윤정, 콜레스테롤 수치 낮추려 “1년 안 먹었다”는 음식… 뭐야?",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302008.html",
+     "t": "2026-12-26T08:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "밥에 ‘이것’ 한 가닥이면 “콜레스테롤·혈당 낮아져”…‘1g에 2만50...",
+     "link": "https://www.sedaily.com/article/20131107?ref=naver",
+     "t": "2026-12-25T20:16:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "“콜레스테롤 낮추는 효과 확인”… ‘세계에서 가장 비싼’ 향신료 사...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401939.html",
+     "t": "2026-12-24T15:31:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "유산균",
    "kind": "영양제",
    "count": 4,
@@ -434,42 +476,6 @@
      "link": "https://www.gosiweek.com/article/1065596949136836",
      "t": "2026-12-25T09:06:00+09:00",
      "by": "gosiweek.com"
-    }
-   ]
-  },
-  {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "에 좋은",
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "\"오메가3 먹었더니 콜레스테롤 수치 올랐다?\"…약사가 짚은 오해와 주의...",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924237",
-     "t": "2026-12-26T12:34:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "장윤정, 콜레스테롤 수치 낮추려 “1년 안 먹었다”는 음식… 뭐야?",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302008.html",
-     "t": "2026-12-26T08:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "밥에 ‘이것’ 한 가닥이면 “콜레스테롤·혈당 낮아져”…‘1g에 2만50...",
-     "link": "https://www.sedaily.com/article/20131107?ref=naver",
-     "t": "2026-12-25T20:16:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "“콜레스테롤 낮추는 효과 확인”… ‘세계에서 가장 비싼’ 향신료 사...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401939.html",
-     "t": "2026-12-24T15:31:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },

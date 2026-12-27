@@ -1,23 +1,31 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-27 13:11 (한국 시간)
+갱신: 2026-12-27 14:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 36건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
+- **혈당** (질환·증상, 기사 38건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
 - **독감** (질환·증상, 기사 23건)
 - **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
-- **염증** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 효능
 - **단백질** (영양제, 기사 7건)
+- **염증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 효능
 - **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
 - **면역력** (질환·증상, 기사 6건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **다이어트** (운동·생활, 기사 5건)
 - **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
+- **콜레스테롤** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **유산균** (영양제, 기사 4건)
-- **콜레스테롤** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **걷기** (운동·생활, 기사 3건) · 많이 다룬 방향: 효능
 - **노로바이러스** (질환·증상, 기사 3건)
 - **당뇨** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 강북구, 서울시 대사증후군관리사업 3년 연속 표창…만성 질환 예방 ·관... (munhwa.com) https://www.munhwa.com/article/11641445?ref=naver
+- “췌장도 휴식 필요해요”… 혈당, 체중 관리에 최악의 생활 습관은? (kormedi.com) https://kormedi.com/?p=2931985
+- 속초시, 속초의료원 속초시 정신건강복지센터 위.수탁운영 (mbceg.co.kr) https://www.mbceg.co.kr/post/143334
+- 국채보상 운동 120주년·단재 순국 90주기 특별전 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=565881
+- 변기에 앉아 무심코 ‘힘’ 줬다간 큰일…1시간 동안 뇌내출혈 위험 37.... (sedaily.com) https://www.sedaily.com/article/20131273?ref=naver
+- [롱제비티] 허리둘레만 보면 놓치는 노년층 혈당 ·콜레스테롤 (womaneconomy.co.kr) https://www.womaneconomy.co.kr/news/articleView.html?idxno=262815
+- 건국대 글로컬캠 김주원 교수, 혈액으로 근감소증 위험 평가 기술 규명 (inews365.com) https://www.inews365.com/news/article.html?no=949515
+- 셀트리온, 비만 신약 개발 박차... 체중 감량에 근손실까지 잡을까 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1201244
 - 약 안 듣는 고혈압엔 새 대안, 지방간엔 ‘시간제한 식사’ 효과 확인 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979206
 - 대덕구 혈압· 혈당 계 무료 대여로 만성질환 관리 지원 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1201753
 - 항암치료 중인데 송년회 초대받았다… 고기·술 괜찮을까? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401746.html
@@ -40,11 +48,3 @@
 - [허박사의 슬기로운 연구생활] [5-4] 경제자본-소비 통제력 (Consumption Co... (topclass.chosun.com) http://topclass.chosun.com/news/articleView.html?idxno=37241
 - 속초시, 속초의료원과 손잡고 지역사회 정신건강 안전망 강화 (kado.net) https://www.kado.net/news/articleView.html?idxno=2093838
 - 손목닥터9988 ' 혈당 캐치' 효과 확인…참여자 60% 공복 혈당 감소 (ajunews.com) https://www.ajunews.com/view/20261224174545058
-- 손목닥터9988 혈당 캐치 효과 확인⋯10명 중 6명 공복 혈당 감소 (etoday.co.kr) https://www.etoday.co.kr/news/view/2665294
-- ' 혈당 캐치9988' 참여자 10명 중 6명 공복 혈당 감소 (newsis.com) https://www.newsis.com/view/NISX20261226_0003924364
-- 서울시 ' 혈당 캐치9988' 시범사업 성과…참여자 60% 공복 혈당 감소 (newspim.com) https://www.newspim.com/news/view/20261224001025
-- 혈당 캐치9988 참여한 서울시민 60% '공복 혈당 감소' (yna.co.kr) https://www.yna.co.kr/view/AKR20261226033500004?input=1195m
-- 서울시, ' 혈당 캐치9988' 내년 확대…검사자 60% 공복 혈당 감소 (news1.kr) https://www.news1.kr/local/moi/6398342
-- 서울시 ' 혈당 캐치' 검사자 10명 중 6명 공복 혈당 낮아졌다 (mt.co.kr) https://www.mt.co.kr/policy/2026/12/27/2026122710545612137
-- 같은 양 먹어도 살이 덜 찐다고?…신진대사 높이는 뜻밖의 식품 (kormedi.com) https://kormedi.com/?p=2931936
-- [유통 브리프] LG생활 건강 , 롯데하이마트, NS홈쇼핑, 구다이글로벌 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=762323

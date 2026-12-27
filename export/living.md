@@ -1,21 +1,21 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-27 13:11 (한국 시간)
+갱신: 2026-12-27 14:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 40건)
 - **난방** (계절 살림, 기사 40건) · 많이 다룬 방향: 절약, 주의, 방법
-- **전기요금** (생활비·절약, 기사 15건) · 많이 다룬 방향: 절약, 주의
+- **김장** (계절 살림, 기사 32건)
+- **전기요금** (생활비·절약, 기사 14건) · 많이 다룬 방향: 절약, 주의
 - **보일러** (계절 살림, 기사 12건) · 많이 다룬 방향: 절약, 방법
 - **동파** (계절 살림, 기사 9건) · 많이 다룬 방향: 주의, 방법
-- **생활비** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약, 추천
 - **먼지** (청소·세탁, 기사 4건) · 많이 다룬 방향: 방법
+- **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 추천, 절약
 - **관리비** (생활비·절약, 기사 3건)
-- **생활용품** (주방·생활용품, 기사 3건) · 많이 다룬 방향: 절약
 - **고물가** (생활비·절약, 기사 2건) · 많이 다룬 방향: 추천
+- **생활용품** (주방·생활용품, 기사 2건) · 많이 다룬 방향: 절약
 - **섬유유연제** (청소·세탁, 기사 2건)
 - **신혼집** (인테리어·가구, 기사 2건)
 - **정리** (정리·수납, 기사 2건) · 많이 다룬 방향: 방법
-- **조명** (인테리어·가구, 기사 2건)
 - **트리** (인테리어·가구, 기사 2건)
+- **가습기** (계절 살림, 기사 1건) · 많이 다룬 방향: 방법
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **렌터카** (여가·생활편의) 클릭 ▲367% · 블로그 후기 824981
@@ -33,6 +33,12 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- “ 난방 이 잠시 멈췄어요”…히트펌프 제상 운전의 원리 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431430
+- “홈에 물기가 남네”…욕실 발판 뒤집어 닦아 말리기 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431429
+- 삼성전자, 히트펌프 'EHS 올인원' 국내 출시…냉 난방 공조 전기화 박차 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213679
+- LG 생활 건강 비욘드·유시몰, 올리브영서 ‘해리포터’ 한정판 출시 (viva100.com) https://www.viva100.com/article/20261227500308
+- 고성군, 가진리 분산에너지 특화지역 최종 지정 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5099418
+- [단독] ‘이마트판 다이소’ 집 앞까지…와우샵, 이마트에브리데이에 입... (sedaily.com) https://www.sedaily.com/article/20131258?ref=naver
 - 솔비, ♥이규한과 달달한 커플 김장 "2026년 힘들었지만 평생의 친구 만... (tvreport.co.kr) https://www.tvreport.co.kr/breaking/article/1101505/
 - 보일러·에어컨의 종말? 히트펌프 혁명…문제는 설치비 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124976
 - [위키꿀팁] 히터 뒤 벽에 '알루미늄 포일' 판을 대 보세요, 닿으면 위험... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186701
@@ -47,9 +53,3 @@
 - 삼성은 보일러, LG는 건물관리···가전의 경계가 사라진다 (seoulfn.com) https://www.seoulfn.com/news/articleView.html?idxno=646892
 - [집중분석] 모회사 곁으로 모이는 교통 공기업 자회사들…경영 효율화 ... (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1439046
 - 삼성전자, 실외기 한 대로 냉방· 난방 ·온수 해결 … 가정용 히트펌프 ... (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=94456
-- 충북도, 분산에너지 특화지역 선정 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1201688
-- 강원 고성군, 도내 첫 분산에너지 특구로 지정…총 110억원 투입 지역 에... (kado.net) https://www.kado.net/news/articleView.html?idxno=2093833
-- DN솔루션즈 16년째 '사랑의 김장 나눔' (idomin.com) https://www.idomin.com/news/articleView.html?idxno=2023075
-- 고성군 도내 최초 분산에너지 특화지역 공모사업 선정 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261226500286
-- 350만대 히트펌프 시장 잡아라⋯삼성·LG, 냉 난방 전기화 제품 경쟁적 출... (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=603251
-- 350만대 히트펌프 시장 격돌⋯삼성·LG, 냉 난방 전기화 신제품 경쟁 (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=603251

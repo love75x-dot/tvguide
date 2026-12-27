@@ -1,81 +1,78 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-27 23:26 (한국 시간)
+갱신: 2026-12-28 00:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 34곳)
-   - 광명시 철도 망 확충…수색~광명 고속 철도 4개 공구 설계 발주 준비 http://www.newstown.co.kr/news/articleView.html?idxno=726870
-   - 내년 트램 예산 711억 규모 투입 추진 https://www.ulsanpress.net/news/articleView.html?idxno=589835
-   - [포항 양학 자이애서턴 도시계획 재정비 대해부]선입주 후 도로 개통 …... https://www.hidomin.com/news/articleView.html?idxno=735588
-2. **부동산 호재** (언론사 13곳)
+1. **도로·교통·철도 호재** (언론사 31곳)
+   - [이슈현장]“춘천~원주 철도 KTX횡성역 반드시 경유” https://www.kwnews.co.kr/article/20261224500751
+   - "군민 권익 보호·지역사회 헌신… 광역철도 착공 온힘" https://www.kado.net/news/articleView.html?idxno=2093946
+   - [울산 북구 2026년 결산]철길·도로·전기차 공장…미래 도약 기반 다져 https://www.ksilbo.co.kr/news/articleView.html?idxno=1076207
+2. **부동산 호재** (언론사 10곳)
+   - KTX 역세권 특화단지 개발 , 홍성우 시의원, 주민간담회 https://www.ksilbo.co.kr/news/articleView.html?idxno=1076213
    - 경남도, 재개발 ·재건축 조합 표준정관 제정 https://www.sedaily.com/article/20131423?ref=naver
    - 울산 KTX 역세권 복합특화단지 개발 사업 주민 간담 https://www.ulsanpress.net/news/articleView.html?idxno=589875
-   - [살집 말집] '덕계역 지웰' 초 역세권 희소 소형 승부수...전용 49㎡ 분양... https://www.straightnews.co.kr/news/articleView.html?idxno=318620
 3. **정책브리핑** (언론사 1곳)
    - 반디돌봄센터 찾은 강유정 장관, "예술인들 마음 놓고 자녀 맡길 수 있도록 시설과 서비스 지속 개선할 것" https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795412&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=
 4. **월급·생활 속 경제** (언론사 29곳)
-   - 인천시, 행안부 지방물가 안정 관리 평가 3년 연속 '최우수' https://www.cstimes.com/news/articleView.html?idxno=733429
-   - [생활정보] 2027 연말정산 간소화 1월 15일 개통, 의료비·기부금 확인법 https://www.wikitree.co.kr/articles/1186780
-   - 박찬대 인천시장, 공공요금은 묶고 착한가격업소 지원은 늘리고…물가... http://www.fieldnews.kr/news/articleView.html?idxno=34238
-5. **집값** (언론사 41곳)
+   - [사설] 실질임금은 제자리, 세금만 늘어…근로소득세 체계 바꿔야 https://www.hankyung.com/article/2026122741741
+   - 현대자동차 채용·연봉·복지 총정리… 정의선 회장 체제와 2026년 임금... https://www.newsclaim.co.kr/news/articleView.html?idxno=3088677
+   - 은퇴 가구 절반 이상 생활비 부족… 보험·은행, 노후소득 보완 https://www.insnews.co.kr/news/articleView.html?idxno=94579
+5. **집값** (언론사 40곳)
+   - "폭락도 폭등도 없다"…전문가가 내다본 내년 서울 집값 https://www.newsis.com/view/NISX20261224_0003922352
    - 집값 내릴 것이란 전망 더 커져…서울 아파트 오름폭 4개월째 주춤 https://www.cbci.co.kr/news/articleView.html?idxno=639432
    - 이재명 "집값 폭락 걱정 있지만…경착륙해도 시장개입 않을 것" https://www.dailian.co.kr/news/view/1732382/?sc=Naver
-   - 이 대통령 "일각서 집값 폭락 걱정...경착륙해도 시장개입 없다" https://www.jasm.co.kr/news/view/329248/?sc=Naver
 6. **전철 13회** (언론사 14곳)
    - 코레일, 28일 출근길 전철 13회 증편 http://www.ikld.kr/news/articleView.html?idxno=346445
    - 코레일, 수도권 폭설에 28일 출근길 전철 13회 증편…1호선 등 7개 노선 https://www.fnnews.com/news/202612272149390115
    - 코레일, 대설 대비 28일 출근길 수도권 전철 13회 증편 https://www.kyeonggi.com/article/20261227580344
-7. **추가 운행** (언론사 11곳)
-   - 코레일 전철 추가 운행…출근길 열차 확인법 https://www.topstarnews.net/news/articleView.html?idxno=16311189
-   - 코레일, 대설 대비 28일 출근시간대 수도권전철 13회 추가 운행 http://www.beyondpost.co.kr/view.php?ud=202612272252002252be44c0aacd_30
+7. **수도권** (언론사 22곳)
+   - 코레일, 오늘 출근 시간대 수도권 전철 13차례 추가 운행 https://www.ytn.co.kr/_ln/0103_202612280010551554
+   - 태백, 수도권 2시간 이내 생활권으로…평창·정선 잇는 KTX 철도망 구축... https://www.kwnews.co.kr/article/20261225500012
    - 코레일, 내일 출근 시간대 수도권 전철 13차례 추가 운행 https://www.ytn.co.kr/_ln/0103_202612272157458865
-8. **증편** (언론사 15곳)
-   - 코레일, 28일 출근시간대 수도권전철 13회 증편 http://www.ikld.kr/news/articleView.html?idxno=346445
-   - 코레일, 28일 출근길 전철 13회 증편 http://www.ikld.kr/news/articleView.html?idxno=346445
-   - 코레일, 수도권 폭설에 28일 출근길 전철 13회 증편…1호선 등 7개 노선 https://www.fnnews.com/news/202612272149390115
-9. **반도체** (언론사 14곳)
-   - 삼성전자 반도체 협력사 해킹…임직원 개인정보 1,625건 유출 https://www.jemin.com/news/articleView.html?idxno=855591
-   - 김한종 장성군수, 860만㎡ 반도체 클러스터 지정·재정 지원 건의 https://www.newscj.com/news/articleView.html?idxno=3461019
-   - 김한종 군수, 860만㎡ 반도체 클러스터 조성 지원 건의 https://www.newsworker.co.kr/news/articleView.html?idxno=521885
-10. **임직원 개인정보** (언론사 7곳)
+8. **임직원 개인정보** (언론사 7곳)
    - 투썸플레이스 임직원 개인정보 유출… LG CNS 지원시스템서 불법 접근 https://www.newscj.com/news/articleView.html?idxno=3461036
    - 삼성전자 반도체 협력사 해킹…임직원 개인정보 1,625건 유출 https://www.jemin.com/news/articleView.html?idxno=855591
    - 주민번호에 월급 내역까지 털렸다…투썸플레이스 임직원 개인정보 유출 https://www.mt.co.kr/living/2026/12/27/2026122721320255027
+9. **유출 CNS** (언론사 7곳)
+   - 투썸플레이스 임직원 주민번호· 급여 내역 유출...LG CNS 위탁 시스템서... https://www.wolyo.co.kr/news/articleView.html?idxno=322770
+   - 투썸플레이스 임직원 개인정보 유출… LG CNS 지원시스템서 불법 접근 https://www.newscj.com/news/articleView.html?idxno=3461036
+   - 투썸플레이스 전·현직 임직원 정보 유출…LG CNS 위탁 시스템서 침해 사... https://www.ddaily.co.kr/page/view/2026122721110933426
+10. **부동산** (언론사 12곳)
+   - [경제 2026년 결산- 부동산 ·건설]호조세 출발 부동산 , 고금리에 매수·분... https://www.ksilbo.co.kr/news/articleView.html?idxno=1076204
+   - 경기도, 2027년 달라지는 생활정책…돌봄·부동산 '안전망' 넓힌다 https://www.apnews.kr/news/articleView.html?idxno=3054635
+   - 부동산 '상위 1%' 34억…1년새 4억 높아졌다 https://www.hankyung.com/article/2026122742861
 
 ## 신청 마감 임박
 - 재외공관 68곳서 청년 77명 파견 요청… 제주도, 최대 6명 추천 (마감 2027-01-07) https://www.fnnews.com/news/202612271429385857
 - 경북대, 'AI대학' 첫 신입생 모집 … 삼성전자 채용 연계 전공도 신설 (마감 2027-01-14) https://www.mk.co.kr/article/12243599
-- 하나히어링 구리센터, 내년 1월까지 보청기 지원금 상담 (마감 2027-01-31) https://siminilbo.co.kr/news/newsview.php?ncode=1160281810089063
-- 민생 지원금 1인당 30만 원 지급…내년 1월 11일 신청 시작 (마감 2027-02-05) https://www.gukjenews.com/news/articleView.html?idxno=3792994
 - 경북교육청, 미 신청 자 교육 급여 바우처 방문 접수 (마감 2027-02-26) https://dgmbc.com/NewsArticle/879985
-- 부산 기장군, 전 군민에 30만원 지급... 내년 2월 1일부터 신청 (마감 2027-04-02) http://www.newskr.kr/news/articleView.html?idxno=109272
 
 ## 최근 24시간 소식
-- [기획특집] 도시의 가치는 일상에서 완성된다…대구를 바꾼 5인의 행정... (breaknews.com) http://www.breaknews.com/1264354
-- 난방비·먹거리 가격 줄줄이 인상 서민 부담 가중 (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2458602
-- [ 이슈 점검] AI 일상화, 달라진 삶과 행정 (중) AI로 일하는 공무원 (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2458584
-- 투썸플레이스 임직원 개인정보 유출… LG CNS 지원시스템서 불법 접근 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3461036
-- 리도 4억 1,080만 달러 ETH 이동…준비금 6,800 stETH 보전 약속은 없다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186781
-- 민주당 진해지역위 사무실 문 열어 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601682
-- AI에게 말로 지시했더니 출퇴근 시뮬레이션이 탄생했다! '출퇴근 - 서울... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229665
-- [KB금융의 생산적금융⑤] 2천억원 지역펀드…지역 혁신기업과 협력사에... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2431261
-- [송·신년사] 장명영 의장, 통합시대 담양의 가치와 민생 지킨다 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=521895
-- 내 자산 수명을 늘리는 네 가지 전략[김동엽의 금퇴 이야기] (donga.com) https://www.donga.com/news/Opinion/article/all/20261227/135273158/2
-- LG CNS 뚫리자 투썸플레이스, 전·현직 주민번호· 급여 까지 샜다 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029754
-- 김정재 의원, NGO 모니터단 선정 '국정감사 우수의원' 11連覇… 민생·지... (polinews.co.kr) https://www.polinews.co.kr/news/articleView.html?idxno=751726
-- 전남광주, 내년 133개 시책 개편… 농어촌 기본소득·복지 확대 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3461035
-- 코레일 전철 추가 운행…출근길 열차 확인법 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16311189
-- 집값 내릴 것이란 전망 더 커져…서울 아파트 오름폭 4개월째 주춤 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=639432
-- [박근종 칼럼] 자영업 연체율 첫 1% 돌파, '고식지계' 넘어 선제적 채무... (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=773784
-- 코레일, 대설 대비 28일 출근시간대 수도권전철 13회 추가 운행 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=202612272252002252be44c0aacd_30
-- [김병철 시선·칼럼] 이재준 시장의 3년 구상…수원 돔구장이 열어갈 미... (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726884
-- 광명시, 주거취약계층 5단계 안전망 구축…2027년 매입임대주택 공급 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726871
-- 서울 아파트 값 상승 폭 4개월 연속 둔화...올해 최저 수준 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=892067
-- CJ대한통운, 장애인 체육 발전 공로...2년 연속 서울특별시장 수상 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=892070
-- 광명시 철도 망 확충…수색~광명 고속 철도 4개 공구 설계 발주 준비 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726870
-- 경남도, 재개발 · 재건축 조합 표준정관 제정 (sedaily.com) https://www.sedaily.com/article/20131423?ref=naver
-- 경기도, 새해 청년기본소득 30개 시군 확대 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94739
-- 금감원 "종신보험은 저축에 적합한 상품 아니다"…사회초년생에 판 뒤 ... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=639433
-- 서울시, 31일 오후 11시 15분 제야의 종 타종행사…K-퍼포먼스, 뮤지컬 ... (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=322767
-- 투썸플레이스 전·현직 임직원 정보 유출…LG CNS 위탁 시스템서 침해 사... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122721110933426
-- 김한종 장성군수, “통합특별시 성장축으로”…일자리·문화·체육 기반... (geconomy.co.kr) https://www.geconomy.co.kr/news/article.html?no=327191
-- [김병철 칼럼] 집을 넘어 삶을 돌보는 광명시 주거복지 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726872
-- 광명시 5만 석 돔구장 유치, 축구계 응원 속 최종평가 앞둬 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726869
+- 2027년 여행업계, 모객 경쟁에서 수익성·사업 확장 경쟁으로 (traveltimes.co.kr) https://www.traveltimes.co.kr/news/articleView.html?idxno=500973
+- 이웃을 살피는 '제보'가 '복지'로…시흥시, 경기도 긴급복지 평가 1위 (etnews.com) https://www.etnews.com/20261228000002
+- 중증근무력증 신약 2종 급여 진입...울토미리스와 교체투여 허용 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019816
+- 성탄 연휴 끝낸 코스피 , 올해 마지막 3거래일 5200선 지킬까 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000099091
+- 크릭앤리버엔터테인먼트, 개인정보 유출···비밀번호·주민번호 암호... (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029758
+- 부산지법 동부지원, 탈북 친동생 살해한 뒤 재혼 남편에게 책임 돌려 사... (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=2026122713034840089a8c8bf58f_12
+- [공공기관 2차 이전, 효과는] 나주혁신도시서 만난 사람들 (gjdream.com) http://www.gjdream.com/news/articleView.html?idxno=675421
+- 전남광주 소비심리 올해 첫 100 아래 (gjdream.com) http://www.gjdream.com/news/articleView.html?idxno=675424
+- 일본 공항시설사용료 잇따라 인상…내년 4월부터 나리타·간사이도 합류 (traveltimes.co.kr) https://www.traveltimes.co.kr/news/articleView.html?idxno=500996
+- 3,000만 명 해외여행 시대의 아이러니 [기자수첩] (traveltimes.co.kr) https://www.traveltimes.co.kr/news/articleView.html?idxno=500978
+- D램·낸드 눈높이 낮췄지만 HBM4 기대…삼성전자 반전 카드 될까 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517991
+- 심평원, 570개 기관 중 유일 ‘3년 연속 청렴도 1등급’… 국민 건강보험... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979106
+- [공공기관 2차 이전, 효과는] 영구 과제 '정주 여건' (gjdream.com) http://www.gjdream.com/news/articleView.html?idxno=675415
+- 코레일, 오늘 출근 시간대 수도권 전철 13차례 추가 운행 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612280010551554
+- 지원금 끊기고 의사 떠나면… 지역소멸 연쇄 위기 (kado.net) https://www.kado.net/news/articleView.html?idxno=2094019
+- [사설] 자영업자 빚 1100조…선별지원과 구조조정 서둘러야 (hankyung.com) https://www.hankyung.com/article/2026122741721
+- 내년 대학 등록금 인상 한도 2.84%…국립·사립대 격차 우려 (kado.net) https://www.kado.net/news/articleView.html?idxno=2094017
+- [사설] 실질임금은 제자리, 세금만 늘어…근로소득세 체계 바꿔야 (hankyung.com) https://www.hankyung.com/article/2026122741741
+- 춘천시 민생정책 우수 3억5000만원 확보 (kado.net) https://www.kado.net/news/articleView.html?idxno=2093977
+- 원주시, 치매 어르신 재산관리 지원… 국민연금 공단과 서비스 운영 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261224500029
+- 강릉시 고유가 피해 지원금 집행 우수…특교세 1억원 확보 (kado.net) https://www.kado.net/news/articleView.html?idxno=2093961
+- 연말 특수 실종⋯강원 숙박·외식업계 ‘소비 한파’ (kwnews.co.kr) https://www.kwnews.co.kr/article/20261227501205
+- 군민 목소리 대변 '일하는 번영회' 지역 발전 구심점 (kado.net) https://www.kado.net/news/articleView.html?idxno=2093948
+- [이슈현장]“춘천~원주 철도 KTX횡성역 반드시 경유” (kwnews.co.kr) https://www.kwnews.co.kr/article/20261224500751
+- "군민 권익 보호·지역사회 헌신… 광역철도 착공 온힘" (kado.net) https://www.kado.net/news/articleView.html?idxno=2093946
+- 춘원선 'KTX 횡성역' 경유·정차 과제 부상 (kado.net) https://www.kado.net/news/articleView.html?idxno=2093949
+- 태백, 수도권 2시간 이내 생활권으로…평창·정선 잇는 KTX 철도망 구축... (kwnews.co.kr) https://www.kwnews.co.kr/article/20261225500012
+- 외국인 관광객보다 소비가 더 빠르게 늘었다…글로벌텍스프리 수혜 가능... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=518013
+- 삼성중공업, FLNG로 이익 지키고 데이터센터로 승부…FDC가 새 성장축 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517992
+- 더블유게임즈, 외형 성장보다 수익성…마케팅비 줄여 이익 지킨다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=518014

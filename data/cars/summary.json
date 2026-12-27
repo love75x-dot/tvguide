@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T23:26:51.419517+09:00",
+ "updated": "2026-12-28T00:10:58.338577+09:00",
  "hot": [
   {
    "name": "렉스턴",
    "count": 9,
    "prev": 99,
-   "rise": 141,
+   "rise": -5,
    "moto": false,
    "why": []
   },
@@ -13,15 +13,15 @@
    "name": "코나",
    "count": 8,
    "prev": 0,
-   "rise": -4,
+   "rise": -36,
    "moto": false,
    "why": []
   },
   {
    "name": "스포티지",
    "count": 7,
-   "prev": 2,
-   "rise": -8,
+   "prev": 0,
+   "rise": -39,
    "moto": false,
    "why": []
   },
@@ -29,15 +29,15 @@
    "name": "GV70",
    "count": 3,
    "prev": 0,
-   "rise": 4,
+   "rise": -34,
    "moto": false,
    "why": []
   },
   {
    "name": "싼타페",
    "count": 3,
-   "prev": 17,
-   "rise": -48,
+   "prev": 13,
+   "rise": -64,
    "moto": false,
    "why": []
   },
@@ -45,7 +45,7 @@
    "name": "PV5",
    "count": 2,
    "prev": 32,
-   "rise": -19,
+   "rise": -51,
    "moto": false,
    "why": [
     "판매 1위"
@@ -54,8 +54,8 @@
   {
    "name": "쏘렌토",
    "count": 2,
-   "prev": 4,
-   "rise": -9,
+   "prev": 3,
+   "rise": -38,
    "moto": false,
    "why": []
   },
@@ -63,7 +63,7 @@
    "name": "X5",
    "count": 2,
    "prev": 0,
-   "rise": 28,
+   "rise": -23,
    "moto": false,
    "why": []
   },
@@ -71,7 +71,7 @@
    "name": "아이오닉 5",
    "count": 1,
    "prev": 2,
-   "rise": -11,
+   "rise": -39,
    "moto": false,
    "why": []
   },
@@ -79,7 +79,7 @@
    "name": "디펜더",
    "count": 1,
    "prev": 0,
-   "rise": 9,
+   "rise": -28,
    "moto": false,
    "why": []
   }
@@ -111,18 +111,10 @@
   },
   {
    "name": "G90",
-   "status": "out",
-   "date": "2026-12-21",
-   "title": "'더 뉴 G90' 출시 한달 늦춘다",
-   "link": "https://www.mk.co.kr/article/12239531",
-   "moto": false
-  },
-  {
-   "name": "G80",
-   "status": "out",
-   "date": "2026-12-21",
-   "title": "[ 신차 공개] 제네시스 ‘G80 하이브리드’·렉서스 ‘뉴 RZ 500e’ 출시",
-   "link": "https://it.donga.com/110210/",
+   "status": "tbd",
+   "date": null,
+   "title": "“화면 하나 때문에?” 제네시스 신형 G90, 내년 1월로 출시 연기",
+   "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065599178879189",
    "moto": false
   }
  ]

@@ -1,15 +1,27 @@
 {
- "updated": "2026-12-27T23:26:51.419517+09:00",
+ "updated": "2026-12-28T00:10:58.338577+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 33,
+   "count": 34,
    "angles": [
     "절약",
     "방법"
    ],
    "items": [
+    {
+     "title": "[발언대] 난방 용품 속 작은 불씨, 방심하면 큰 재앙",
+     "link": "https://www.kwnews.co.kr/article/20261125500390",
+     "t": "2026-12-28T00:02:00+09:00",
+     "by": "kwnews.co.kr"
+    },
+    {
+     "title": "삼성전자 ‘냉 난방 ·온수 결합 히트펌프’ 국내 출시",
+     "link": "https://www.joongang.co.kr/article/25491134",
+     "t": "2026-12-28T00:02:00+09:00",
+     "by": "joongang.co.kr"
+    },
     {
      "title": "난방 비·먹거리 가격 줄줄이 인상 서민 부담 가중",
      "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2458602",
@@ -27,27 +39,21 @@
      "link": "http://www.ttlnews.com/news/articleView.html?idxno=3175873",
      "t": "2026-12-27T15:56:00+09:00",
      "by": "ttlnews.com"
-    },
-    {
-     "title": "실외기 한 대로 냉 난방 ·온수까지…삼성전자, 가정용 히트펌프 출시",
-     "link": "https://www.joongang.co.kr/article/25491067",
-     "t": "2026-12-27T15:51:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "“ 난방 이 잠시 멈췄어요”…히트펌프 제상 운전의 원리",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=431430",
-     "t": "2026-12-27T13:58:00+09:00",
-     "by": "vegannews.co.kr"
     }
    ]
   },
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 16,
+   "count": 17,
    "angles": [],
    "items": [
+    {
+     "title": "[세계의 식탁⑮] 캄보디아판 김장 철…생선 120kg 사들이는 이유",
+     "link": "https://www.g-enews.com/view.php?ud=202612271931229295c80e3d9589_1",
+     "t": "2026-12-28T00:00:00+09:00",
+     "by": "g-enews.com"
+    },
     {
      "title": "우리나라의 특별한 겨울 전통, 김장 하는 날",
      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569633",
@@ -71,12 +77,6 @@
      "link": "https://sjbnews.com/news/news.php?number=896404",
      "t": "2026-12-27T18:08:00+09:00",
      "by": "sjbnews.com"
-    },
-    {
-     "title": "솔비, ♥이규한과 달달한 커플 김장 \"2026년 힘들었지만 평생의 친구 만...",
-     "link": "https://www.tvreport.co.kr/breaking/article/1101505/",
-     "t": "2026-12-27T12:53:00+09:00",
-     "by": "tvreport.co.kr"
     }
    ]
   },
@@ -124,12 +124,18 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 12,
+   "count": 13,
    "angles": [
     "절약",
     "주의"
    ],
    "items": [
+    {
+     "title": "[취재수첩] 갈피 못 잡는 전기요금 체계",
+     "link": "https://www.hankyung.com/article/2026122741481",
+     "t": "2026-12-28T00:10:00+09:00",
+     "by": "hankyung.com"
+    },
     {
      "title": "[신재일의 세상읽기] 전기요금 과 나라빚 그리고 한국은행",
      "link": "https://www.hidomin.com/news/articleView.html?idxno=735585",
@@ -153,12 +159,6 @@
      "link": "https://news.knn.co.kr/news/article/196306",
      "t": "2026-12-25T21:36:00+09:00",
      "by": "knn.co.kr"
-    },
-    {
-     "title": "농사용 전기요금 4년 새 2배 육박…\"전력제도 새로 짜야\"",
-     "link": "https://www.m-economynews.com/news/article.html?no=74707",
-     "t": "2026-12-25T18:36:00+09:00",
-     "by": "m-economynews.com"
     }
    ]
   },
@@ -235,6 +235,32 @@
      "link": "https://www.dailian.co.kr/news/view/1731617/?sc=Naver",
      "t": "2026-12-25T07:52:00+09:00",
      "by": "dailian.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "관리비",
+   "kind": "생활비·절약",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "아파트 공용 관리비 대단지일수록 덜낸다",
+     "link": "https://www.kmib.co.kr/article/20261227501329",
+     "t": "2026-12-28T00:00:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "아파트 1000가구 이상 대단지, 소규모보다 공용 관리비 15.4% 낮아",
+     "link": "https://www.etoday.co.kr/news/view/2664984",
+     "t": "2026-12-26T06:02:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "[권형필 변호사의 판결일지] 관리단을 부정해도 관리비 납부 의무는 남...",
+     "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113580",
+     "t": "2026-12-25T12:14:00+09:00",
+     "by": "aptn.co.kr"
     }
    ]
   },
@@ -339,26 +365,6 @@
      "link": "https://www.dailian.co.kr/news/view/1731617/?sc=Naver",
      "t": "2026-12-25T07:52:00+09:00",
      "by": "dailian.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "관리비",
-   "kind": "생활비·절약",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "아파트 1000가구 이상 대단지, 소규모보다 공용 관리비 15.4% 낮아",
-     "link": "https://www.etoday.co.kr/news/view/2664984",
-     "t": "2026-12-26T06:02:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "[권형필 변호사의 판결일지] 관리단을 부정해도 관리비 납부 의무는 남...",
-     "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113580",
-     "t": "2026-12-25T12:14:00+09:00",
-     "by": "aptn.co.kr"
     }
    ]
   },
@@ -487,6 +493,20 @@
      "link": "https://www.mydaily.co.kr/page/view/2026122721384764427",
      "t": "2026-12-27T21:40:00+09:00",
      "by": "mydaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "식탁",
+   "kind": "인테리어·가구",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "[세계의 식탁⑮] 캄보디아판 김장 철…생선 120kg 사들이는 이유",
+     "link": "https://www.g-enews.com/view.php?ud=202612271931229295c80e3d9589_1",
+     "t": "2026-12-28T00:00:00+09:00",
+     "by": "g-enews.com"
     }
    ]
   },

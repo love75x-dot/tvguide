@@ -1,14 +1,14 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-27 23:26 (한국 시간)
+갱신: 2026-12-28 00:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **자율주행** (언론사 38곳)
    - [공유+] 우버-위라이드, 자율주행 협력 런던으로 확대 http://www.biztribune.co.kr/news/articleView.html?idxno=365141
    - 서울 심야 자율주행 택시, 셔클·카카오T·티머니GO로 호출 가능해져 http://www.efnews.co.kr/news/articleView.html?idxno=135098
    - [김정태 칼럼] 누구를 위한 미래인가! 자율주행 시대의 ‘보이지 않는 ... https://www.cfnews.kr/news/article.html?no=114661
 2. **현대차** (언론사 31곳)
+   - [기자수첩] 현대차, ‘달콤한 옵션의 추억’ 잊으라 https://www.fntimes.com/html/view.php?ud=20261224220501536dd55077bc2_18
    - 현대차 하이브리드 질주…2030년 영업이익률 9% 넘는다 [스타즈IR] https://www.sedaily.com/article/20131362?ref=naver
    - 웨이모 로보택시 5배 늘려…현대차 아이오닉5 판매 확대 수혜 [스타즈IR... https://www.sedaily.com/article/20131346?ref=naver
-   - BYD 공세에 '브라질 지키기' 나선 현대차 https://www.mk.co.kr/article/12243667
 3. **전기차** (언론사 27곳)
    - 신안군, 전기차 보조금 군비 추가 투입... 대기 신청자 14명 추가 지원 http://www.bizwnews.com/news/articleView.html?idxno=156573
    - 中 전기차 재고 106만대… '밀어내기 수출' 에 韓 안방 내줄라 https://www.fnnews.com/news/202612271817536356
@@ -40,42 +40,54 @@
 - PV5: presale 2026-12-22 — 기아 , PV5 카고 하이루프 사전계약…270만원 인상된 4790만원
 - 렉스턴: presale 2026-12-23 — 렉스턴 PHEV 4390만원부터 사전계약… 전기 141㎞ 모델은 4710만원
 - 싼타페: presale 2026-12-23 — 카빌리지, 현대 싼타페 사전계약 기념 특판 기획전 진행
-- G90: out 2026-12-21 — '더 뉴 G90' 출시 한달 늦춘다
-- G80: out 2026-12-21 — [ 신차 공개] 제네시스 ‘G80 하이브리드’·렉서스 ‘뉴 RZ 500e’ 출시
+- G90: tbd  — “화면 하나 때문에?” 제네시스 신형 G90, 내년 1월로 출시 연기
 
 ## 지금 오토바이 이슈
-1. **오토바** (언론사 24곳)
+1. **오토바** (언론사 23곳)
    - 오토바이 에 반려견 매달고 주행한 60대 ‘벌금형’ https://www.cjb.co.kr/home/sub.php?menukey=61&mod=view&P_NO=261227507&PRO_CODE=99
    - 오토바이 에 반려견 줄로 연결해 운전한 60대 벌금형 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749143&ref=A
    - 대전지법, 반려견 오토바이 에 매단채 운전한 견주 벌금형 https://www.tjb.co.kr/news05/bodo/view/id/107703
 
 ## 지금 IT 이슈
-1. **개인정보 유출** (언론사 42곳)
+1. **개인정보 유출** (언론사 43곳)
+   - 크릭앤리버엔터테인먼트, 개인정보 유출···비밀번호·주민번호 암호... https://www.nbntv.co.kr/news/articleView.html?idxno=4029758
+   - 두 달 만에 '또'.. 연세대 학생 등 개인정보 유출 https://www.mbceg.co.kr/post/143352
    - 삼성전자, 협력사 보안 뚫려 임직원 개인정보 유출 https://www.newscj.com/news/articleView.html?idxno=3461038
-   - 외부 보안업체 뚫려 토스도 2차 침해…임직원·제휴사 개인정보 유출 https://www.cbci.co.kr/news/articleView.html?idxno=639430
-   - 보안업체 해킹 에 토스도 뚫렸다…임직원 4,507명 개인정보 유출 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270070&t=NN
-2. **해킹** (언론사 80곳)
+2. **해킹** (언론사 79곳)
+   - 삼성전자 해킹 , 인증서 탈취로 1625건 유출 https://www.topstarnews.net/news/articleView.html?idxno=16311247
    - 토스·삼성전자 임직원 정보 유출 …협력사 해킹 에 뚫려 https://news.jtbc.co.kr/article/NB12335016?influxDiv=NAVER
    - AI가 키운 해킹 공포… 기업들 사이버보험에 몰린다 https://www.kmib.co.kr/article/20261227501258
-   - Paribu, 181억 원 해킹 배후로 AI 지목…정작 어떤 모델인지는 특정 못 했... https://www.wikitree.co.kr/articles/1186779
-3. **모두** (언론사 28곳)
+3. **씽큐 프로** (언론사 15곳)
+   - [Biz & Now] LG전자 AI 홈솔루션 ‘씽큐 프로’ 내달 출시 https://www.joongang.co.kr/article/25491141
+   - [전자] LG '씽큐 프로' 북미 2천500가구 공급…삼성 'EHS 올인원' 국내 출... https://www.webeconomy.co.kr/news/articleView.html?idxno=2431268
+   - LG전자, 가전 공급 넘어 건물 관리까지…‘씽큐 프로’ 내달 국내 출시 https://sateconomy.co.kr/news/view/1065613307063413
+4. **모두** (언론사 28곳)
    - ‘세차장까지 걸어갈까’ 등 질문에 대한 답변 오류…“‘모두의 AI ' 서... https://www.busan.com/view/busan/view.php?code=2026122717593618075
    - [데스크시각] '모두의 AI ' 정책 설계, 기업 부담만 키운다 https://www.bloter.net/news/articleView.html?idxno=682337
    - '모두의 AI ' 황당 답변 바로잡고 서비스 개선…"서버증설·실행 강화" https://view.asiae.co.kr/article/2026122719281825294
-4. **씽큐 프로** (언론사 14곳)
-   - [전자] LG '씽큐 프로' 북미 2천500가구 공급…삼성 'EHS 올인원' 국내 출... https://www.webeconomy.co.kr/news/articleView.html?idxno=2431268
-   - LG전자, 가전 공급 넘어 건물 관리까지…‘씽큐 프로’ 내달 국내 출시 https://sateconomy.co.kr/news/view/1065613307063413
-   - LG전자 ‘씽큐 프로’, 국내·유럽시장 확대 https://www.knnews.co.kr/news/articleView.php?idxno=1558434
-5. **HBM4E** (언론사 22곳)
+5. **HBM4E** (언론사 23곳)
+   - HBM4E 양산 본격화… 한미반도체·한화비전 수혜 '정조준' https://www.pinpointnews.co.kr/news/articleView.html?idxno=518057
+   - 하이닉스 ‘HBM4E 8단’ 양산 돌입… 7세대 HBM 경쟁 치열 https://www.kmib.co.kr/article/20261227501340
    - SK하이닉스, 세계 첫 'HBM4E 8단' 양산 돌입 https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437186
-   - SK하이닉스 HBM4E 양산… 곽노정 사장·최태원 회장 체제서 8단 32GB 세계... https://www.newsclaim.co.kr/news/articleView.html?idxno=3088666
-   - 하이닉스, 차세대 ‘HBM4E’ 업계 첫 양산 https://www.khan.co.kr/article/202612271949035
-6. **교육부 대학** (언론사 13곳)
-   - 교육부, 전국 380개 대학에 '해외 IP 제한' 긴급 권고…연휴 사이버 공격... https://www.gokorea.kr/news/articleView.html?idxno=890610
-   - 교육부, 전국 380개 대학에 해외 IP 접속 제한 긴급 권고…연휴 노린 랜... https://www.jemin.com/news/articleView.html?idxno=855340
-   - 교육부, 전국 대학에 긴급 보안권고…연세대·경희대 잇단 해킹 에 악성... https://www.dailysecu.com/news/articleView.html?idxno=210501
+6. **반도체** (언론사 23곳)
+   - “메모리값 올라 테슬라 AI4 원가 2배”..AI 반도체 부품 난 심화! https://www.dailycar.co.kr/content/news.html?type=view&autoId=63566
+   - AI 데이터센터 키우는 SK텔레콤… 반도체 ·전력기기 업계 도 수혜 기대 https://www.pinpointnews.co.kr/news/articleView.html?idxno=517981
+   - AI 주도 산타 랠리, 새해에도 이어질까…국내 반도체 ·전력기기 수혜주... https://www.pinpointnews.co.kr/news/articleView.html?idxno=518055
 
 ## 최근 자동차·오토바이 소식
+- 빅터빌서 차량 정면충돌…70대 남녀 2명 사망·3명 부상 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513880
+- “메모리값 올라 테슬라 AI4 원가 2배”..AI 반도체 부품난 심화! (dailycar.co.kr) https://www.dailycar.co.kr/content/news.html?type=view&autoId=63566
+- 제조 정상화에 주주환원까지…현대모비스 기업가치 재평가 기대 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517967
+- 1조6000억원 주식매수청구 폭탄에도 밀어붙였다…현대모비스의 승부수 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=518025
+- [기자수첩] 현대차, ‘달콤한 옵션의 추억’ 잊으라 (fntimes.com) https://www.fntimes.com/html/view.php?ud=20261224220501536dd55077bc2_18
+- 기동호 우리금융캐피탈 대표, IB 경쟁력으로 기업금융 포트폴리오 다변... (fntimes.com) https://www.fntimes.com/html/view.php?ud=2026122721495842938a55064dd1_18
+- 내년 실손보험료 9.2% 인상… 자동차 보험은 인하 가능성 (insnews.co.kr) https://www.insnews.co.kr/news/articleView.html?idxno=94623
+- [올해의 금융권 주요 뉴스 ⑥] 車보험 6년 만에 상반기 적자… 8주룰 효... (insnews.co.kr) https://www.insnews.co.kr/news/articleView.html?idxno=94581
+- [김진호의 판례로 배우는 보험상식] 버스에서 미리 일어나다 넘어지면 ... (insnews.co.kr) https://www.insnews.co.kr/news/articleView.html?idxno=94577
+- ['26 격랑] 美·中 갈등이 가른 성적표…車 '고심' 배터리 '부활' (tf.co.kr) https://news.tf.co.kr/read/economy/2405766.htm
+- 엇갈린 일본차의 희비… 토요타·렉서스 ‘날고’ 혼다는 22년 만에 국내... (kmib.co.kr) https://www.kmib.co.kr/article/20261227501255
+- "철강, 보호무역과 中 공급과잉이 국내업체 성장을 제약" (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=39020
+- 미국이 주파수 풀자 RFHIC 뜬다…6G·스페이스X가 바꿀 통신장비 시장 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517987
 - 청주공고 공동실습소 프로그램 만족도 90% 상회 (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2458588
 - 오토바이 에 반려견 매달고 주행한 60대 ‘벌금형’ (cjb.co.kr) https://www.cjb.co.kr/home/sub.php?menukey=61&mod=view&P_NO=261227507&PRO_CODE=99
 - 경상국립대, '피지컬 AI' 실습 교육 운영 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601749
@@ -83,38 +95,25 @@
 - [공유+] 웨이모·테슬라 로보택시 확산에 우버 '위기론'… 우버는 "성장... (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=365142
 - [공유+] 우버-위라이드, 자율주행 협력 런던으로 확대 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=365141
 - 신안군, 전기차 보조금 군비 추가 투입... 대기 신청자 14명 추가 지원 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156573
-- [칼럼] 이덕훈 전 총장의 '한일경제공동체와 안보공동체의 가능성(2)' (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3793822
-- 서울 심야 자율주행 택시, 셔클·카카오T·티머니GO로 호출 가능해져 (efnews.co.kr) http://www.efnews.co.kr/news/articleView.html?idxno=135098
-- 오토바이 에 반려견 줄로 연결해 운전한 60대 벌금형 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749143&ref=A
-- [한국보건산업진흥원 2026년 창업도약패키지 선정기업] 아파트 등 공동... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612262715d
-- 경북도, 국가투자사업 162건에 3763억 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=569599
-- D램도 HBM도 아니다…스페이스X 로켓 타고 우주로 가는 삼성 M램 (betanews.net) https://www.betanews.net/article/view/beta202612270040
-- 수성대, ‘2026 지산학 평생직업교육 학습성과 전시·시상식’ 열어 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=634954
-- 5m 넘는 거구 앞뒤로 움직이더니…1억대 벤츠의 주차 실력 [ 신차 털기] (hankyung.com) https://www.hankyung.com/article/202612239146g
-- 운전하다 "안녕 벤츠" 불렀더니…1억대 SUV에 생긴 변화 [ 신차 털기] (hankyung.com) https://www.hankyung.com/article/202612239146g
-- 연비 5등급이라 기대 안 했는데…1억대 벤츠 직접 몰아보니 [ 신차 털기] (hankyung.com) https://www.hankyung.com/article/202612239146g
-- 대전지법, 반려견 오토바이 에 매단채 운전한 견주 벌금형 (tjb.co.kr) https://www.tjb.co.kr/news05/bodo/view/id/107703
-- 경북도, 과학산업 국가사업 162건·국비 3763억 확보…미래산업 전환 가... (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=634916
-- ‘광역교통 거점’ 동탄역 버스 환승체계 하세월… 화성시의회 일침 (kyeongin.com) https://www.kyeongin.com/article/1777695
 
 ## 최근 IT 소식
-- 토스·삼성전자 임직원 정보 유출 …협력사 해킹 에 뚫려 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12335016?influxDiv=NAVER
-- 삼성전자, 협력사 보안 뚫려 임직원 개인정보 유출 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3461038
-- 음성군, 지역사랑상품권 우수 지방정부 선정 (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2458534
-- AI가 키운 해킹 공포… 기업들 사이버보험에 몰린다 (kmib.co.kr) https://www.kmib.co.kr/article/20261227501258
-- 외부 보안업체 뚫려 토스도 2차 침해…임직원·제휴사 개인정보 유출 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=639430
-- [전자] LG '씽큐 프로' 북미 2천500가구 공급…삼성 'EHS 올인원' 국내 출... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2431268
-- 토스 계열사·제휴업체 임직원 4507명 정보 유출 …지키려던 보안업체가... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186784
-- AI에게 말로 지시했더니 출퇴근 시뮬레이션이 탄생했다! '출퇴근 - 서울... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229665
-- LG CNS 뚫리자 투썸플레이스, 전·현직 주민번호·급여까지 샜다 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029754
-- 마이풀, 10월 3차례 뚫리고 12월 확인···비밀번호·토큰까지 샜다 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029755
-- 코레일 전철 추가 운행…출근길 열차 확인법 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16311189
-- Paribu, 181억 원 해킹 배후로 AI 지목…정작 어떤 모델인지는 특정 못 했... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186779
-- 오픈AI 챗GPT 검색, 메모리 꺼도 위치·맞춤 지침·연결 앱이 결과를 바... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186782
-- 보안업체 해킹 에 토스도 뚫렸다…임직원 4,507명 개인정보 유출 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270070&t=NN
-- 삼성전자 DS부문 협력사 해킹 …임직원 개인정보 1625건 유출 (delighti.co.kr) https://www.delighti.co.kr/news/articleView.html?idxno=127434
-- 삼성전자 반도체 협력사 해킹 … 개인정보 1600건 유출 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270069&t=NN
-- 크리스마스에도 쉬지 않았다… AI 해킹 에이전트 IP 7650개 포착 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3461022
-- 쿠바 침공·엔 캐리 붕괴·AI 통제 불능…연말 ‘3대 위기설’의 실체는 (weekly.khan.co.kr) https://weekly.khan.co.kr/article/202612272212001
-- 토스 외부 보안업체 해킹 으로 ' 개인정보 유출 ' (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=248999
-- 연세대 포털, 2시간 15분 뚫려 주민번호·계좌번호 유출 …10월 1만 명 사... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186778
+- [중국 특징주] 中 AI 숏드라마 시장 1600% 급성장…수혜 테마 주목 (newspim.com) https://www.newspim.com/news/view/20261228000011
+- FBI, 페이스스틸러 서버 압수…지인 얼굴 영상통화로 18개월간 4억 달러... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186790
+- 삼성전자 해킹 , 인증서 탈취로 1625건 유출 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16311247
+- 북 해커, 얼굴까지 도둑질…수천억 훔쳤다 (joongang.co.kr) https://www.joongang.co.kr/article/25491158
+- 광주과학기술원, 30분 만에 탈퇴회원까지 329명 정보 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029759
+- 크릭앤리버엔터테인먼트, 개인정보 유출···비밀번호·주민번호 암호... (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029758
+- [리셋 코리아] 청와대 ‘사이버 차르’로 대해킹 시대 맞서야 (joongang.co.kr) https://www.joongang.co.kr/article/25491155
+- “메모리값 올라 테슬라 AI4 원가 2배”..AI 반도체 부품 난 심화! (dailycar.co.kr) https://www.dailycar.co.kr/content/news.html?type=view&autoId=63566
+- 고령층 스마트폰 틈새시장 뚫은 알트…내년 신제품 으로 반전 노린다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517995
+- 스마트폰 다음은 AI 안경…2027년 마이크로LED 시장 열린다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=518004
+- NC, 이탈리아 리워드 플랫폼 1686억원에 인수…캐주얼 사업 판 키운다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=518018
+- 더블유 게임 즈, 외형 성장보다 수익성…마케팅비 줄여 이익 지킨다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=518014
+- 바이오하자드 거장 미카미 신지의 귀환…시프트업 기업가치 바꿀까 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=518023
+- 설계에서 양산까지…에이직랜드, 메모리 고객사 확보 효과 본격화 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517971
+- AI 데이터센터 키우는 SK텔레콤… 반도체 ·전력기기 업계 도 수혜 기대 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517981
+- 게임을 만드는 AI , 게임 소개문도 AI 를 닮아간다? 스팀 게임 6천여 종 분... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229669
+- [경상시론]GTA6의 시대, 울산에도 게임 의 무대가 필요하다 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1076187
+- 울산 내년 1분기 수출 '부진'…선박만 선전 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1076200
+- "분석·추천 넘어 송금·결제까지"… 금융권 AI 에이전트 확산 (insnews.co.kr) https://www.insnews.co.kr/news/articleView.html?idxno=94620
+- 기동호 우리금융캐피탈 대표, IB 경쟁력으로 기업금융 포트폴리오 다변... (fntimes.com) https://www.fntimes.com/html/view.php?ud=2026122721495842938a55064dd1_18

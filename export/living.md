@@ -1,16 +1,16 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-27 08:10 (한국 시간)
+갱신: 2026-12-27 09:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **김장** (계절 살림, 기사 77건)
-- **난방** (계절 살림, 기사 31건) · 많이 다룬 방향: 주의, 절약, 방법
+- **김장** (계절 살림, 기사 75건)
+- **난방** (계절 살림, 기사 32건) · 많이 다룬 방향: 절약, 주의, 방법
 - **전기요금** (생활비·절약, 기사 19건) · 많이 다룬 방향: 절약, 주의
 - **동파** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의, 방법
 - **생활비** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약, 추천
 - **먼지** (청소·세탁, 기사 4건) · 많이 다룬 방향: 방법
 - **관리비** (생활비·절약, 기사 3건)
+- **보일러** (계절 살림, 기사 3건) · 많이 다룬 방향: 절약, 방법
 - **생활용품** (주방·생활용품, 기사 3건) · 많이 다룬 방향: 절약
 - **고물가** (생활비·절약, 기사 2건) · 많이 다룬 방향: 추천
-- **보일러** (계절 살림, 기사 2건) · 많이 다룬 방향: 방법, 절약
 - **섬유유연제** (청소·세탁, 기사 2건)
 - **신혼집** (인테리어·가구, 기사 2건)
 - **정리** (정리·수납, 기사 2건) · 많이 다룬 방향: 방법
@@ -34,6 +34,12 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- 밀양시, 재생에너지 융복합지원사업 9년 연속 선정 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5099306
+- 창녕군, 상하수도 요금 10년 만에 인상…내년 7월부터 단계적 적용 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5099350
+- 외출한다고 보일러 '외출' 누르시나요? 난방 비 아끼려다 더 나올 수도 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61123
+- LS증권, 영등포 쪽방촌에 방한 용품 ·조리기구 전달 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156204
+- 먹고 남은 귤껍질을 프라이팬에 올려 보세요... 주방 일이 한결 쉬워졌... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185430
+- 부산시, 한파쉼터·서면 인파 밀집지역 점검 (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=773825
 - [청년 가격표] 전기요금 동결했지만…고지서 속 '연료비조정요금' 변수 (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231564
 - 매일 얼굴 닿는 베개, 자주 빨아야 하는데···솜 뭉치지 않게 세탁 하려... (khan.co.kr) https://www.khan.co.kr/article/202612270800001
 - [가전&쿡커] 2026년 마지막주, 겨울철 집밥 즐거움 더해줄…락앤락 외 2... (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5099093
@@ -48,9 +54,3 @@
 - [위키 꿀팁 ] 식빵 봉지 '밑단'을 잘라 접어 보세요…냉장고 서랍 받침이... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186582
 - 마스크 고리는 화장실에 가져가보세요…살림 고수들이 모으는 이유가 있... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185819
 - 딸기 '이 부분'에 빨대 1개만 꽂아보세요…헛웃음 납니다 [위키꿀팁] (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184938
-- “가루세제가 세탁 기 세제함에 남아요”…물기·세제량 확인 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=430825
-- 강추위에 한랭질환·동파 주의…경기지역 화재도 잇따라 (newsis.com) https://www.newsis.com/view/NISX20261226_0003924421
-- "장애인과 직원이 함께 버무린 따뜻한 정"…정읍 더미래, 첫 김장 나눔 (domin.co.kr) https://www.domin.co.kr/news/articleView.html?idxno=1579913
-- [위키 꿀팁 ] '휴지 상자'에 봉지를 세로로 접어 꽂아 보세요…서랍이 정... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186574
-- 월드비전, 함평 취약계층 아동 50명 난방 비 1000만원 지원 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000097084
-- "양심 없다" 집주인 향한 비판에…박경혜 "좋은 분" 해명 (mt.co.kr) https://www.mt.co.kr/entertainment/2026/12/26/2026122616533262386

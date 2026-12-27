@@ -1,16 +1,16 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-27 08:10 (한국 시간)
+갱신: 2026-12-27 09:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 26건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
+- **혈당** (질환·증상, 기사 27건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
 - **독감** (질환·증상, 기사 24건)
-- **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
-- **염증** (질환·증상, 기사 11건) · 많이 다룬 방향: 부작용, 효능
-- **다이어트** (운동·생활, 기사 9건)
+- **혈압** (질환·증상, 기사 14건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
+- **염증** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용, 효능
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
 - **단백질** (영양제, 기사 8건)
+- **다이어트** (운동·생활, 기사 7건)
 - **면역력** (질환·증상, 기사 6건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
-- **우울증** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **대장암** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
+- **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 - **유산균** (영양제, 기사 5건)
 - **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
 - **걷기** (운동·생활, 기사 4건) · 많이 다룬 방향: 효능
@@ -18,12 +18,16 @@
 - **콜레스테롤** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 
 ## 최근 24시간 건강 소식
+- 아직 중년인데 ‘노쇠 신호’?⋯치아 20개 미만이면 위험군 비율 2배 (kormedi.com) https://kormedi.com/?p=2931959
+- “ 혈당 튀고 체중 쑥 증가” 이혜정, 남대문시장서 먹은 음식들… 뭐야... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301679.html
+- "생선, 건강에 좋다고 챙겨 먹었는데"… 자주 먹으면 오히려 심장에 안... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71820
 - “고구마에 ‘이것’ 더하니 찰떡궁합”…혈당 덜 오르고 영양까지 챙긴... (kormedi.com) https://kormedi.com/?p=2930292
 - “단백질·탄수화물 한번에 챙긴다”… 강민경이 먹은 ‘세 가지 식품’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302066.html
 - [슈가한의 푸드비즈트렌드] 식품 선택부터 구매까지, 인공지능이 바꾸는... (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=467462
 - 라면에 콩비지 넣고 끓이세요…영양 챙기고 나트륨 줄이는 조리법 (segye.com) https://www.segye.com/newsView/20261214509181?OutUrl=naver
 - [건강꿀팁] 감기와 독감 의 차이와 증상 , '병원'에 가야 하는 기준 7가지 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186658
 - “라면에 ‘이것’ 한 줌”⋯혈당 천천히 오르고, 나트륨 섭취 줄인다고... (kormedi.com) https://kormedi.com/?p=2931070
+- “국물 요리에 ‘이것’ 한 줌”⋯혈당 천천히 오르고, 나트륨 섭취 줄... (kormedi.com) https://kormedi.com/?p=2931070
 - 샤워할 때 ‘이곳’ 대충 씻었다간…악취는 물론 피부 질환 까지 생길 수... (sedaily.com) https://www.sedaily.com/article/20131211?ref=naver
 - 과일 갈아먹고플 때, 혈당 덜 올리는 비결… ‘이것’ 넣어라 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402359.html
 - 술 한두 잔은 괜찮다?…소량 음주도 건강 타격 [e건강~쏙] (etoday.co.kr) https://www.etoday.co.kr/news/view/2665123
@@ -44,7 +48,3 @@
 - '아침 최저 -16도'·전국 곳곳 눈 또는 비…맹추위에 알레르기 증상, 원... (dailian.co.kr) https://www.dailian.co.kr/news/view/1732243/?sc=Naver
 - 30대 남성 ‘신장’ 망가진 결정적 이유… “혈압약 안 먹었다” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302659.html
 - “서툴러도 괜찮아”…주 1회 요리하면, 치매 위험 67% 낮아진다 (kormedi.com) https://kormedi.com/?p=2931057
-- 이정복 서부발전 사장, 서인천 7호기 정비현장 점검…"위험 발견 시 즉... (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733411
-- 숙명여대, 뼈 건강 기능성 소재 개발 나서 (naeil.com) https://www.naeil.com/news/read/613730?ref=naver
-- 성남시, 내년 2월 말까지 '한랭질환 응급실 감시체계' 가동 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733404
-- “체중 관리할 때 굶지 마세요”⋯살 뺄 때 도움되는 식품 3가지 (kormedi.com) https://kormedi.com/?p=2930809

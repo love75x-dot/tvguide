@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-27T08:10:45.344300+09:00",
+ "updated": "2026-12-27T09:10:53.100555+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 47,
+   "count": 40,
    "items": [
+    {
+     "title": "\"이것까지 털리다니\" AI 해킹 의 공포…일상이 멈췄다 [스프]",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906683&plink=ORI&cooper=NAVER",
+     "t": "2026-12-27T09:00:00+09:00",
+     "by": "sbs.co.kr"
+    },
     {
      "title": "[2026 금융 결산②] 역대급 실적에도 신뢰 '흔들'… 해킹 ·담합·가계빚 ...",
      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103902",
@@ -28,12 +34,42 @@
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210511",
      "t": "2026-12-26T21:18:00+09:00",
      "by": "dailysecu.com"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 29,
+   "items": [
+    {
+     "title": "반도체 가 끌어올린 건설수주 77조…온기는 대형사에 쏠렸다",
+     "link": "https://www.ekn.kr/web/view.php?key=20261227022448208",
+     "t": "2026-12-27T09:10:00+09:00",
+     "by": "ekn.kr"
     },
     {
-     "title": "캐나다 정부, 2027~2028 사이버 위협 전망…AI 자율형 해킹·국가 핵심 인...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210510",
-     "t": "2026-12-26T21:00:00+09:00",
-     "by": "dailysecu.com"
+     "title": "'하루 2만명, 일당 30만~50만'…호남 반도체 특수 기대",
+     "link": "https://www.newsis.com/view/NISX20261227_0003924548",
+     "t": "2026-12-27T09:08:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "이익 10% 떼어주는 반도체 투톱···인재·현금·주주 '기로'",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726100",
+     "t": "2026-12-27T09:00:00+09:00",
+     "by": "newsfreezone.co.kr"
+    },
+    {
+     "title": "中 반도체 소재·장비 공급망 자립 가속...한국은?",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174350",
+     "t": "2026-12-27T08:58:00+09:00",
+     "by": "choicenews.co.kr"
+    },
+    {
+     "title": "삼전·하닉 취업 보장에도…연고대 반도체 학과 합격생 60%가 포기한 이유",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61122",
+     "t": "2026-12-27T08:35:00+09:00",
+     "by": "weekly.chosun.com"
     }
    ]
   },
@@ -74,45 +110,15 @@
    ]
   },
   {
-   "name": "반도체",
-   "count": 22,
-   "items": [
-    {
-     "title": "SK스퀘어, 티맵모빌리티 경영권 골드만삭스에 6000억원 매각…AI· 반도체 ...",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333201",
-     "t": "2026-12-27T07:54:00+09:00",
-     "by": "thepublic.kr"
-    },
-    {
-     "title": "[2027 대전망] 삼전·닉스, 여전히 '원픽'… 반도체 호황 더 간다",
-     "link": "https://news.dealsitetv.com/articles/180430",
-     "t": "2026-12-27T07:02:00+09:00",
-     "by": "dealsitetv.com"
-    },
-    {
-     "title": "[2026 키워드-성과급] 반도체 서 번진 산 업계 '보상 공식' 재편",
-     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315912",
-     "t": "2026-12-27T07:00:00+09:00",
-     "by": "fetv.co.kr"
-    },
-    {
-     "title": "[김지영의 칩이슈] 9년 뒤 물량까지 예약…AI 반도체 ‘공장 쟁탈전’",
-     "link": "https://www.dt.co.kr/article/12102458?ref=naver",
-     "t": "2026-12-27T06:00:00+09:00",
-     "by": "dt.co.kr"
-    },
-    {
-     "title": "반도체 넘어 ‘학습 데이터’로 번진 美·中 AI 전쟁… 美 데이터업체 ...",
-     "link": "https://www.g-enews.com/view.php?ud=202612261704335680c8c1c064d_1",
-     "t": "2026-12-27T05:46:00+09:00",
-     "by": "g-enews.com"
-    }
-   ]
-  },
-  {
    "name": "보안",
-   "count": 19,
+   "count": 17,
    "items": [
+    {
+     "title": "악성 AI 스킬 1만개 포착…SK쉴더스·안랩 등 사이버 보안 주 매수 기회되...",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518054",
+     "t": "2026-12-27T08:48:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
     {
      "title": "블랙보드, 보안 사고 조사 이유로 LMS 전 세계 중단…원인·복구 시각은...",
      "link": "https://www.wikitree.co.kr/articles/1186655",
@@ -136,12 +142,42 @@
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210513",
      "t": "2026-12-26T22:46:00+09:00",
      "by": "dailysecu.com"
+    }
+   ]
+  },
+  {
+   "name": "SK하이닉스",
+   "count": 14,
+   "items": [
+    {
+     "title": "SK하이닉스, 'HBM4E' 양산 개시",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451364",
+     "t": "2026-12-27T09:12:00+09:00",
+     "by": "einfomax.co.kr"
     },
     {
-     "title": "2027년 AI 보안 8대 전망…'AI 에이전트의 접근 권한'이 기업 보안 최대...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210512",
-     "t": "2026-12-26T22:16:00+09:00",
-     "by": "dailysecu.com"
+     "title": "SK하이닉스, HBM4E 양산 개시…'삼전닉스' 7세대 경쟁 본격화",
+     "link": "https://www.mt.co.kr/industry/2026/12/27/2026122708473162083",
+     "t": "2026-12-27T09:11:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "SK하이닉스, 7세대 HBM4E 개발 완료…8단 첫 양산 개시(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261227012800003?input=1195m",
+     "t": "2026-12-27T09:08:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "SK하이닉스, HBM4E 조기 양산 돌입…AI 메모리 주도권 강화",
+     "link": "https://www.consumernews.co.kr/news/articleView.html?idxno=771393",
+     "t": "2026-12-27T09:06:00+09:00",
+     "by": "consumernews.co.kr"
+    },
+    {
+     "title": "SK하이닉스, HBM4E 개발 완료…8단 제품 조기 양산",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01216886645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-27T09:04:00+09:00",
+     "by": "edaily.co.kr"
     }
    ]
   },
@@ -178,42 +214,6 @@
      "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63529",
      "t": "2026-12-26T15:02:00+09:00",
      "by": "gamevu.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "삼성전자",
-   "count": 12,
-   "items": [
-    {
-     "title": "[CES 2027] 삼성전자, AI 메모리 전면에…디스플레이·전기는 고객사 확...",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=144950",
-     "t": "2026-12-27T07:00:00+09:00",
-     "by": "popcornnews.net"
-    },
-    {
-     "title": "삼성전자, 최대 75조원 더 푸나…내년 1월 주주환원에 쏠린 눈",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098650",
-     "t": "2026-12-26T18:04:00+09:00",
-     "by": "jnilbo.com"
-    },
-    {
-     "title": "삼성전자, 2027년 HBM 왕좌 탈환 전망…엔비디아 루빈 타고 SK하이닉스 ...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855314",
-     "t": "2026-12-26T14:42:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "[이태희의 JOB채(114)] 삼성전자의 새 경쟁자 오픈AI, 인간이 AI를 외면하...",
-     "link": "https://www.news2day.co.kr/article/20261226500032",
-     "t": "2026-12-26T14:14:00+09:00",
-     "by": "news2day.co.kr"
-    },
-    {
-     "title": "“삼성전자, 갤럭시 스토어에 AI 앱 요약 기능 도입 추진”",
-     "link": "https://www.etnews.com/20261226000021",
-     "t": "2026-12-26T12:29:00+09:00",
-     "by": "etnews.com"
     }
    ]
   }

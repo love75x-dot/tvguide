@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-27T08:10:45.344300+09:00",
+ "updated": "2026-12-27T09:10:53.100555+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 26,
+   "count": 27,
    "angles": [
     "먹는 법",
     "효능",
     "부작용"
    ],
    "items": [
+    {
+     "title": "“ 혈당 튀고 체중 쑥 증가” 이혜정, 남대문시장서 먹은 음식들… 뭐야...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301679.html",
+     "t": "2026-12-27T09:01:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "“고구마에 ‘이것’ 더하니 찰떡궁합”…혈당 덜 오르고 영양까지 챙긴...",
      "link": "https://kormedi.com/?p=2930292",
@@ -24,22 +30,16 @@
      "by": "kormedi.com"
     },
     {
+     "title": "“국물 요리에 ‘이것’ 한 줌”⋯혈당 천천히 오르고, 나트륨 섭취 줄...",
+     "link": "https://kormedi.com/?p=2931070",
+     "t": "2026-12-27T07:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
      "title": "과일 갈아먹고플 때, 혈당 덜 올리는 비결… ‘이것’ 넣어라",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402359.html",
      "t": "2026-12-27T07:01:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "유행하는 공복 ‘올레샷’, 혈당 차이 0.04뿐…4334명 분석해보니 효과...",
-     "link": "https://www.segye.com/newsView/20261227500539?OutUrl=naver",
-     "t": "2026-12-27T05:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "흰죽·건멸치…몸에 좋다고 매일 먹다간 ‘혈당·통풍’ 주의",
-     "link": "https://www.segye.com/newsView/20261209516804?OutUrl=naver",
-     "t": "2026-12-27T03:34:00+09:00",
-     "by": "segye.com"
     }
    ]
   },
@@ -84,7 +84,7 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 14,
    "angles": [
     "먹는 법",
     "부작용",
@@ -126,7 +126,7 @@
   {
    "name": "염증",
    "kind": "질환·증상",
-   "count": 11,
+   "count": 10,
    "angles": [
     "부작용",
     "효능"
@@ -161,44 +161,6 @@
      "link": "https://kormedi.com/?p=2931526",
      "t": "2026-12-25T00:21:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 9,
-   "angles": [],
-   "items": [
-    {
-     "title": "헬스장 대신 병원으로…'마운자로 돌풍'에 흔들리는 다이어트 산업 [권...",
-     "link": "https://www.hankyung.com/article/202612249815i",
-     "t": "2026-12-27T06:01:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "새해 다짐은 다이어트 부터…식품업계, '작심삼일' 수요 잡기",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026122412245411467",
-     "t": "2026-12-26T08:30:00+09:00",
-     "by": "newsway.co.kr"
-    },
-    {
-     "title": "“혈관 챙기는 다이어트 메뉴” 김나영, 김밥에 ‘이 과일’ 넣는다",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401773.html",
-     "t": "2026-12-25T08:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "‘11kg 감량’ 신봉선, 제철 ‘이 음식’ 앞에서 활짝⋯다이어트 중 먹...",
-     "link": "https://kormedi.com/?p=2930953",
-     "t": "2026-12-24T18:05:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "AI 비용 6배로 불어난 맥킨지…‘토큰 다이어트 ’ 돌입",
-     "link": "https://www.hankyung.com/article/202612240310i",
-     "t": "2026-12-24T11:23:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },
@@ -281,6 +243,44 @@
    ]
   },
   {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 7,
+   "angles": [],
+   "items": [
+    {
+     "title": "헬스장 대신 병원으로…'마운자로 돌풍'에 흔들리는 다이어트 산업 [권...",
+     "link": "https://www.hankyung.com/article/202612249815i",
+     "t": "2026-12-27T06:01:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "새해 다짐은 다이어트 부터…식품업계, '작심삼일' 수요 잡기",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026122412245411467",
+     "t": "2026-12-26T08:30:00+09:00",
+     "by": "newsway.co.kr"
+    },
+    {
+     "title": "“혈관 챙기는 다이어트 메뉴” 김나영, 김밥에 ‘이 과일’ 넣는다",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401773.html",
+     "t": "2026-12-25T08:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "‘11kg 감량’ 신봉선, 제철 ‘이 음식’ 앞에서 활짝⋯다이어트 중 먹...",
+     "link": "https://kormedi.com/?p=2930953",
+     "t": "2026-12-24T18:05:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "AI 비용 6배로 불어난 맥킨지…‘토큰 다이어트 ’ 돌입",
+     "link": "https://www.hankyung.com/article/202612240310i",
+     "t": "2026-12-24T11:23:00+09:00",
+     "by": "hankyung.com"
+    }
+   ]
+  },
+  {
    "name": "면역력",
    "kind": "질환·증상",
    "count": 6,
@@ -323,46 +323,6 @@
    ]
   },
   {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설...",
-     "link": "https://www.donga.com/news/Health/article/all/20261224/135263243/2",
-     "t": "2026-12-26T13:01:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "자살은 사회적 재난이라더니…치료저항성 우울증 지원은 사각지대",
-     "link": "https://www.news1.kr/bio/welfare-medical/6396745",
-     "t": "2026-12-26T06:00:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "우울증 유전적 소인 높을수록 심부전·당뇨병 위험도 높아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633764",
-     "t": "2026-12-25T19:38:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "루푸스 환자, 중성지방· 혈당 지수 높을수록 우울증·불안장애 동반 가...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633726",
-     "t": "2026-12-25T12:50:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "우울증 환자 뇌, 단백질 '양' 아닌 '결합 방식' 달랐다",
-     "link": "https://www.dongascience.com/news/view/81584",
-     "t": "2026-12-25T08:01:00+09:00",
-     "by": "dongascience.com"
-    }
-   ]
-  },
-  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 5,
@@ -400,6 +360,46 @@
      "link": "https://news.knn.co.kr/news/article/196249",
      "t": "2026-12-24T10:34:00+09:00",
      "by": "knn.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설...",
+     "link": "https://www.donga.com/news/Health/article/all/20261224/135263243/2",
+     "t": "2026-12-26T13:01:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "자살은 사회적 재난이라더니…치료저항성 우울증 지원은 사각지대",
+     "link": "https://www.news1.kr/bio/welfare-medical/6396745",
+     "t": "2026-12-26T06:00:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "우울증 유전적 소인 높을수록 심부전·당뇨병 위험도 높아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633764",
+     "t": "2026-12-25T19:38:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "루푸스 환자, 중성지방· 혈당 지수 높을수록 우울증·불안장애 동반 가...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633726",
+     "t": "2026-12-25T12:50:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "우울증 환자 뇌, 단백질 '양' 아닌 '결합 방식' 달랐다",
+     "link": "https://www.dongascience.com/news/view/81584",
+     "t": "2026-12-25T08:01:00+09:00",
+     "by": "dongascience.com"
     }
    ]
   },
@@ -685,26 +685,6 @@
    ]
   },
   {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "새해 한 달만 술 끊어도 건강 달라진다…혈압·체중 감소에 수면 개선까...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633748",
-     "t": "2026-12-25T15:14:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "[2026 웰에이징 트렌드] 꾸준한 근력 운동·꼼꼼한 수면 질 체크…빈큼...",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=103063",
-     "t": "2026-12-24T08:12:00+09:00",
-     "by": "k-health.com"
-    }
-   ]
-  },
-  {
    "name": "우유",
    "kind": "식품·제철",
    "count": 2,
@@ -828,20 +808,6 @@
    ]
   },
   {
-   "name": "마그네슘",
-   "kind": "영양제",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "식힌 밥부터 마그네슘·호르몬 관리까지…2026년 유행한 건강정보의 진...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633468",
-     "t": "2026-12-24T08:38:00+09:00",
-     "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "반신욕",
    "kind": "운동·생활",
    "count": 1,
@@ -869,6 +835,38 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402678.html",
      "t": "2026-12-25T15:01:00+09:00",
      "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "브로콜리",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "음주 잦은 때, 유방암 예방 돕는 콩·브로콜리·토마토⋯어떻게 먹을까...",
+     "link": "https://kormedi.com/?p=2931705",
+     "t": "2026-12-25T18:01:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "블루베리",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "\"냉동 블루베리도 좋다?\"... 의외로 심장에 좋은 음식 6가지",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71891",
+     "t": "2026-12-25T12:00:00+09:00",
+     "by": "hidoc.co.kr"
     }
    ]
   }

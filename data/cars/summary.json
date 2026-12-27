@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:10:45.344300+09:00",
+ "updated": "2026-12-27T09:10:53.100555+09:00",
  "hot": [
   {
    "name": "렉스턴",
@@ -38,6 +38,22 @@
    "why": []
   },
   {
+   "name": "코나",
+   "count": 2,
+   "prev": 0,
+   "rise": -36,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "스포티지",
+   "count": 2,
+   "prev": 2,
+   "rise": -40,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "팰리세이드",
    "count": 2,
    "prev": 1,
@@ -64,26 +80,10 @@
    "why": []
   },
   {
-   "name": "코나",
+   "name": "GV70",
    "count": 1,
    "prev": 0,
-   "rise": -36,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "스포티지",
-   "count": 1,
-   "prev": 2,
-   "rise": -40,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "S클래스",
-   "count": 1,
-   "prev": 1,
-   "rise": -43,
+   "rise": 4,
    "moto": false,
    "why": []
   }

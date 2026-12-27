@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-27 08:10 (한국 시간)
+갱신: 2026-12-27 09:10 (한국 시간)
 ## 지금 뜨는 요리
 - **경청** (흑백요리사)
 - **김치찌개** (편스토랑)
@@ -13,7 +13,6 @@
 - '흑백 요리 사3' 안성재, 7개월 만에 유튜브 복귀 "쓴소리도 경청" (sportsworldi.com) https://www.sportsworldi.com/newsView/20261226504412
 - ‘흑백 요리 사3’ 앞둔 안성재, 다시 카메라 켰다…“쓴소리도 경청” (mk.co.kr) https://www.mk.co.kr/article/12243224
 - 안성재, '흑백 요리 사3' 공개 앞두고 뒤늦은 사과 "죄송하다"[MD이슈] (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122617404453538
-- 넷플릭스, '흑백 요리 사 3' 공식 예고편 공개 ... "엉망진창으로 한번 해봅... (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1200960
 - 29CM, '29 스타일 레시피 ' 가을·겨울 소개 상품 거래액 86%↑ (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792684
 - 나혼자산다, 덩어리즈 봄동비빔국수 #나혼산 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612260070
 - "감자튀김 하나에 15시간?"…1840만뷰 터진 이 레시피 (ajunews.com) https://www.ajunews.com/view/20261223165754333

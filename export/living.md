@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-27 23:09 (한국 시간)
+갱신: 2026-12-27 23:26 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 32건) · 많이 다룬 방향: 절약, 방법
+- **난방** (계절 살림, 기사 33건) · 많이 다룬 방향: 절약, 방법
 - **김장** (계절 살림, 기사 16건)
 - **보일러** (계절 살림, 기사 13건) · 많이 다룬 방향: 절약, 방법
 - **전기요금** (생활비·절약, 기사 12건) · 많이 다룬 방향: 절약, 주의
@@ -34,6 +34,9 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- [기획특집] 도시의 가치는 일상에서 완성된다…대구를 바꾼 5인의 행정... (breaknews.com) http://www.breaknews.com/1264354
+- 난방 비·먹거리 가격 줄줄이 인상 서민 부담 가중 (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2458602
+- 용인 가구공장 화재… 포곡읍 마성리서 대응 1단계 발령 후 진화 중 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3088693
 - 창녕군, 상하수도 요금 내년 7월부터 단계적 인상 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601732
 - '냉부해' 장윤정, 집에 냉장고 만 5대 "선물 감당 안 돼"…도경완과 식성... (stoo.com) http://www.stoo.com/article.php?aid=110570759488
 - 장윤정, 집에 냉장고 만 무려 5대…선물 보관용까지 따로 "감당 안 돼서"... (xportsnews.com) https://www.xportsnews.com/article/2232870
@@ -51,6 +54,3 @@
 - 연탄·김장부터 청년 자립까지...금융권, 연말 나눔 온도 높인다 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261227023338184
 - "월급 500만원 받아 이자만 250만원"…그때는 내 집 마련이 무조건 행복... (fnnews.com) https://www.fnnews.com/news/202612271923040512
 - [위키 꿀팁 ] ' 청소 기'부터 창틀에 대보세요…겨울 아침 물 맺힘이 줄어듭... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186757
-- 스타인벡 집필실 문 앞 바닥에 새겨진 '여섯글자' (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297153&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- 대구일마이스터고, 전국대회 상금으로 에너지 취약계층 난방 유 지원 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2035476
-- 커피만 먹고 귀가, 텅 빈 동네술집...고가 메뉴도 불티, 꽉 찬 검증 맛집 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01872886645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article

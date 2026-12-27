@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-27T23:09:00.350172+09:00",
+ "updated": "2026-12-27T23:26:51.419517+09:00",
  "all": [
   {
    "name": "개인정보 유출",
    "count": 42,
    "items": [
+    {
+     "title": "삼성전자, 협력사 보안 뚫려 임직원 개인정보 유출",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3461038",
+     "t": "2026-12-27T23:26:00+09:00",
+     "by": "newscj.com"
+    },
+    {
+     "title": "외부 보안업체 뚫려 토스도 2차 침해…임직원·제휴사 개인정보 유출",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639430",
+     "t": "2026-12-27T23:16:00+09:00",
+     "by": "cbci.co.kr"
+    },
     {
      "title": "보안업체 해킹 에 토스도 뚫렸다…임직원 4,507명 개인정보 유출",
      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270070&t=NN",
@@ -22,25 +34,25 @@
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210529",
      "t": "2026-12-27T21:56:00+09:00",
      "by": "dailysecu.com"
-    },
-    {
-     "title": "관세청 여행자 세관신고 웹 해킹 , 86만명 개인정보 유출 추정",
-     "link": "https://byline.network/?p=9004111222633458",
-     "t": "2026-12-27T21:44:00+09:00",
-     "by": "byline.network"
-    },
-    {
-     "title": "삼성전자 DS부문 임직원 개인정보 유출 …협력사 소스코드 저장소 해킹 ...",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=208086",
-     "t": "2026-12-27T21:44:00+09:00",
-     "by": "livebiz.today"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 79,
+   "count": 80,
    "items": [
+    {
+     "title": "토스·삼성전자 임직원 정보 유출 …협력사 해킹 에 뚫려",
+     "link": "https://news.jtbc.co.kr/article/NB12335016?influxDiv=NAVER",
+     "t": "2026-12-27T23:26:00+09:00",
+     "by": "jtbc.co.kr"
+    },
+    {
+     "title": "AI가 키운 해킹 공포… 기업들 사이버보험에 몰린다",
+     "link": "https://www.kmib.co.kr/article/20261227501258",
+     "t": "2026-12-27T23:17:00+09:00",
+     "by": "kmib.co.kr"
+    },
     {
      "title": "Paribu, 181억 원 해킹 배후로 AI 지목…정작 어떤 모델인지는 특정 못 했...",
      "link": "https://www.wikitree.co.kr/articles/1186779",
@@ -58,18 +70,6 @@
      "link": "https://www.delighti.co.kr/news/articleView.html?idxno=127434",
      "t": "2026-12-27T22:34:00+09:00",
      "by": "delighti.co.kr"
-    },
-    {
-     "title": "삼성전자 반도체 협력사 해킹 … 개인정보 1600건 유출",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270069&t=NN",
-     "t": "2026-12-27T22:28:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "크리스마스에도 쉬지 않았다… AI 해킹 에이전트 IP 7650개 포착",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461022",
-     "t": "2026-12-27T22:24:00+09:00",
-     "by": "newscj.com"
     }
    ]
   },
@@ -110,6 +110,42 @@
    ]
   },
   {
+   "name": "씽큐 프로",
+   "count": 14,
+   "items": [
+    {
+     "title": "[전자] LG '씽큐 프로' 북미 2천500가구 공급…삼성 'EHS 올인원' 국내 출...",
+     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2431268",
+     "t": "2026-12-27T23:14:00+09:00",
+     "by": "webeconomy.co.kr"
+    },
+    {
+     "title": "LG전자, 가전 공급 넘어 건물 관리까지…‘씽큐 프로’ 내달 국내 출시",
+     "link": "https://sateconomy.co.kr/news/view/1065613307063413",
+     "t": "2026-12-27T21:00:00+09:00",
+     "by": "sateconomy.co.kr"
+    },
+    {
+     "title": "LG전자 ‘씽큐 프로’, 국내·유럽시장 확대",
+     "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1558434",
+     "t": "2026-12-27T18:56:00+09:00",
+     "by": "knnews.co.kr"
+    },
+    {
+     "title": "LG전자, 가정 넘어 건물 전체로… AI 홈 '씽큐 프로' 글로벌 확대",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143162",
+     "t": "2026-12-27T18:54:00+09:00",
+     "by": "e-science.co.kr"
+    },
+    {
+     "title": "LG전자, B2B AI 홈 솔루션 '씽큐 프로' 국내 출시 …유럽 등 글로벌 서비...",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=449269",
+     "t": "2026-12-27T18:40:00+09:00",
+     "by": "econonews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "HBM4E",
    "count": 22,
    "items": [
@@ -142,42 +178,6 @@
      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143159",
      "t": "2026-12-27T18:42:00+09:00",
      "by": "e-science.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "씽큐 프로",
-   "count": 13,
-   "items": [
-    {
-     "title": "LG전자, 가전 공급 넘어 건물 관리까지…‘씽큐 프로’ 내달 국내 출시",
-     "link": "https://sateconomy.co.kr/news/view/1065613307063413",
-     "t": "2026-12-27T21:00:00+09:00",
-     "by": "sateconomy.co.kr"
-    },
-    {
-     "title": "LG전자 ‘씽큐 프로’, 국내·유럽시장 확대",
-     "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1558434",
-     "t": "2026-12-27T18:56:00+09:00",
-     "by": "knnews.co.kr"
-    },
-    {
-     "title": "LG전자, 가정 넘어 건물 전체로… AI 홈 '씽큐 프로' 글로벌 확대",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143162",
-     "t": "2026-12-27T18:54:00+09:00",
-     "by": "e-science.co.kr"
-    },
-    {
-     "title": "LG전자, B2B AI 홈 솔루션 '씽큐 프로' 국내 출시 …유럽 등 글로벌 서비...",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=449269",
-     "t": "2026-12-27T18:40:00+09:00",
-     "by": "econonews.co.kr"
-    },
-    {
-     "title": "LG '씽큐 프로' 글로벌 영토 넓힌다",
-     "link": "https://www.fnnews.com/news/202612271758489361",
-     "t": "2026-12-27T18:00:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },

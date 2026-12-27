@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-27 21:10 (한국 시간)
+갱신: 2026-12-27 22:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 32건) · 많이 다룬 방향: 절약, 방법
 - **김장** (계절 살림, 기사 16건)
@@ -8,11 +8,11 @@
 - **동파** (계절 살림, 기사 8건) · 많이 다룬 방향: 주의, 방법
 - **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 추천, 절약
 - **먼지** (청소·세탁, 기사 3건) · 많이 다룬 방향: 방법
+- **신혼집** (인테리어·가구, 기사 3건)
 - **정리** (정리·수납, 기사 3건) · 많이 다룬 방향: 방법
 - **고물가** (생활비·절약, 기사 2건) · 많이 다룬 방향: 추천
 - **관리비** (생활비·절약, 기사 2건)
 - **다이소** (주방·생활용품, 기사 2건)
-- **신혼집** (인테리어·가구, 기사 2건)
 - **트리** (인테리어·가구, 기사 2건)
 - **가습기** (계절 살림, 기사 1건) · 많이 다룬 방향: 방법
 - **대청소** (청소·세탁, 기사 1건)
@@ -34,6 +34,11 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- 박찬대 인천시장, 공공 요금 은 묶고 착한가격업소 지원은 늘리고…물가... (fieldnews.kr) http://www.fieldnews.kr/news/articleView.html?idxno=34238
+- 밀양시, 내년 14억 투입 재생에너지 보급 확대 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589771
+- 허경환, 예비 신부 최초 공개+신혼집 셀프 인테리어 까지 '착착' ('미우새... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122721384764427
+- 우리나라의 특별한 겨울 전통, 김장 하는 날 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=569633
+- 햇빛이 새로운 미래…밀양시, '에너지 자립도시'로 도약 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6627558?utm_source=naver&utm_medium=article&utm_campaign=20261227212655
 - 삼성전자, 에어컨·보일러 하나로…냉방할 때 버리는 열로 온수 만든다 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065613199186649
 - [신재일의 세상읽기] 전기요금 과 나라빚 그리고 한국은행 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=735585
 - 울산 분산에너지특화지역, 도심형 시민 생활권으로 확대 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=397609
@@ -46,11 +51,6 @@
 - 스타인벡 집필실 문 앞 바닥에 새겨진 '여섯글자' (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297153&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
 - 대구일마이스터고, 전국대회 상금으로 에너지 취약계층 난방 유 지원 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2035476
 - 커피만 먹고 귀가, 텅 빈 동네술집...고가 메뉴도 불티, 꽉 찬 검증 맛집 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01872886645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 커피만 먹고 귀가, 텅 빈 동네술집...고가 메뉴는 불티, 꽉 찬 검증 맛집 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01872886645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 축제 수익금에 겨울 이불까지, 거창군 연말 나눔 이어져 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502562
 - 창녕군, 안정적인 상하수도 서비스 위해 요금 인상 추진 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502700
-- 완주지역자활센터 일자리부터 김장 ·주거 개선까지 (sjbnews.com) https://sjbnews.com/news/news.php?number=896420
-- 고창군 여성자원활동센터 외 6개 단체, 3일간 ‘사랑의 김장 ·떡 나눔’... (sjbnews.com) https://sjbnews.com/news/news.php?number=896404
-- 한국거래소, 부산 취약계층 500가구에 연탄 10만장…16년째 온정 (ajunews.com) https://www.ajunews.com/view/20261224085311419
-- “자식 죽은 집, 과일 깎아 먹더라” 유품 정리 사 경악한 장면 (joongang.co.kr) https://www.joongang.co.kr/article/25491090
-- 에너지판 ‘인구주택 총조사’ 착수… 온실가스 정책 실효성 높인다 (sedaily.com) https://www.sedaily.com/article/20131332?ref=naver
-- [위키 꿀팁 ] 쇼핑백 '손잡이'에 카드를 붙여 보세요…장갑 주인이 한눈에... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186748

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-27 21:10 (한국 시간)
+갱신: 2026-12-27 22:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 42건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
 - **독감** (질환·증상, 기사 16건)
@@ -18,6 +18,11 @@
 - **비타민D** (영양제, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 잠드는 시간 불규칙한 사람, 파킨슨병 위험 높다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401892.html
+- JTH '2026년 최다 다운로드 7위' 종설…혈우병 유전자치료 "투여 후 관리... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46517
+- [한국보건산업진흥원 2026년 창업도약패키지 선정기업] 노화 관련 질환... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612262713d
+- [한국보건산업진흥원 2026년 창업도약패키지 선정기업] 동맥경화 치료제... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612262707d
+- 군포시 산본보건지소, 심뇌혈관 예방 ·AI 건강관리 성과 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726848
 - 고관절 골절 후 1년 내 사망 위험 9.41배…골다공증 관리 중요? (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217367
 - 내 몸에 맞는 당뇨약은? 연령별 치료 전략 / 선내과의원 선영덕 (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98683
 - “배불리 먹어도 열량 부담 없다”… 겨울철 체중 관리에 좋은 ‘이 채소... (kormedi.com) https://kormedi.com/?p=2931837
@@ -43,8 +48,3 @@
 - 서울시 혈당 캐치9988 참여자 60.1% 공복 혈당 감소 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3793744
 - 사람 구하다 '희귀암' 걸린 소방관…8년간 투병 끝에 세상 떠났다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186732
 - 단국대병원 이정배 교수, 노동자 건강권 지킨 공로 대통령표창 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119993
-- “찌개 하나에 다 같이 숟가락 넣어 먹는데”…한국인들 ‘이 암’ 위험... (sedaily.com) https://www.sedaily.com/article/20131300?ref=naver
-- [진료실에서] 독감 을 조심합시다 (idaegu.com) https://www.idaegu.com/news/articleView.html?idxno=667969
-- 독감 유행·노로바이러스 확산… 고양시, 겨울철 감염병 대응 강화 (kyeonggi.com) https://www.kyeonggi.com/article/20261227580160
-- 먹고 마실 일 많은 연말, 당뇨병 환자가 지킬 4가지 수칙 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402452.html
-- 불음주계에 뿌리 둔 태국의 석 달 금주 운동 (beopbo.com) https://www.beopbo.com/news/articleView.html?idxno=339925

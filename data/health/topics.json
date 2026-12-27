@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:33:45.193163+09:00",
+ "updated": "2026-12-27T10:08:34.604986+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -46,7 +46,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 24,
+   "count": 23,
    "angles": [],
    "items": [
     {
@@ -119,47 +119,6 @@
      "title": "“영하 16도까지 떨어진다는데”…한파에 혈압 부담 키우는 행동 3가지",
      "link": "https://kormedi.com/?p=2931091",
      "t": "2026-12-25T17:06:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 10,
-   "angles": [
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "[김연수의 식탁이야기(112)] 눈곱인 줄 알았는데, 눈꺼풀 염증 신호?",
-     "link": "https://www.news2day.co.kr/article/20261224500150",
-     "t": "2026-12-26T07:10:00+09:00",
-     "by": "news2day.co.kr"
-    },
-    {
-     "title": "팔꿈치 아픈데 원인은 손목·손가락?…만성 '엘보' 단순 염증 아닌 퇴행...",
-     "link": "https://www.sportschosun.com/life/2026-12-25/202612250100145200010894",
-     "t": "2026-12-25T11:26:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "\"혈액 염증 수치 높거나 빨리 늘면 인지기능 저하 가속\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261224112039hnh",
-     "t": "2026-12-25T07:01:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "“염증 쌓이고, 당뇨병 위험 급등”… 약사가 꼽은 ‘설탕 폭탄 음식’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302912.html",
-     "t": "2026-12-25T02:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“당장 테이블서 치워야”… 매일 먹은 ‘이 영양제’, 염증 키우고 있...",
-     "link": "https://kormedi.com/?p=2931526",
-     "t": "2026-12-25T00:21:00+09:00",
      "by": "kormedi.com"
     }
    ]
@@ -243,9 +202,92 @@
    ]
   },
   {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "부작용",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "[김연수의 식탁이야기(112)] 눈곱인 줄 알았는데, 눈꺼풀 염증 신호?",
+     "link": "https://www.news2day.co.kr/article/20261224500150",
+     "t": "2026-12-26T07:10:00+09:00",
+     "by": "news2day.co.kr"
+    },
+    {
+     "title": "팔꿈치 아픈데 원인은 손목·손가락?…만성 '엘보' 단순 염증 아닌 퇴행...",
+     "link": "https://www.sportschosun.com/life/2026-12-25/202612250100145200010894",
+     "t": "2026-12-25T11:26:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "\"혈액 염증 수치 높거나 빨리 늘면 인지기능 저하 가속\"",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261224112039hnh",
+     "t": "2026-12-25T07:01:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "“염증 쌓이고, 당뇨병 위험 급등”… 약사가 꼽은 ‘설탕 폭탄 음식’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302912.html",
+     "t": "2026-12-25T02:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“당장 테이블서 치워야”… 매일 먹은 ‘이 영양제’, 염증 키우고 있...",
+     "link": "https://kormedi.com/?p=2931526",
+     "t": "2026-12-25T00:21:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "부작용",
+    "에 좋은",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "치매와 별개인 줄 알았던 ‘이 질환’…노년기에 처음 나타났다면 주목...",
+     "link": "https://www.wikitree.co.kr/articles/1185087",
+     "t": "2026-12-27T10:00:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[100세건강] 나이 들어 어두워졌을 뿐?…난청 방치하면 치매 위험",
+     "link": "https://www.news1.kr/bio/welfare-medical/6396630",
+     "t": "2026-12-27T10:00:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "“서툴러도 괜찮아”…주 1회 요리하면, 치매 위험 67% 낮아진다",
+     "link": "https://kormedi.com/?p=2931057",
+     "t": "2026-12-26T23:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "나이 들수록 살보다 '이것' 빠지는 게 더 무섭다…치매 위험 42%↑",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61078",
+     "t": "2026-12-26T10:57:00+09:00",
+     "by": "weekly.chosun.com"
+    },
+    {
+     "title": "매일 먹는 반찬만 바꿔도 치매 예방에 효과…햄·젓갈부터 줄여보세요",
+     "link": "https://www.segye.com/newsView/20261208516902?OutUrl=naver",
+     "t": "2026-12-26T07:03:00+09:00",
+     "by": "segye.com"
+    }
+   ]
+  },
+  {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 7,
+   "count": 6,
    "angles": [],
    "items": [
     {
@@ -442,48 +484,6 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용",
-    "에 좋은",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "“서툴러도 괜찮아”…주 1회 요리하면, 치매 위험 67% 낮아진다",
-     "link": "https://kormedi.com/?p=2931057",
-     "t": "2026-12-26T23:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "나이 들수록 살보다 '이것' 빠지는 게 더 무섭다…치매 위험 42%↑",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61078",
-     "t": "2026-12-26T10:57:00+09:00",
-     "by": "weekly.chosun.com"
-    },
-    {
-     "title": "매일 먹는 반찬만 바꿔도 치매 예방에 효과…햄·젓갈부터 줄여보세요",
-     "link": "https://www.segye.com/newsView/20261208516902?OutUrl=naver",
-     "t": "2026-12-26T07:03:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "뱃살만 신경 썼는데…나이 들면서 '이것' 줄면 치매 위험 42% ↑ [매일비...",
-     "link": "https://www.imaeil.com/page/view/2026122214191806989",
-     "t": "2026-12-25T13:16:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "치매 위험 낮추려면…무엇을 먹고, 무엇을 줄여야 할까?",
-     "link": "https://kormedi.com/?p=2930286",
-     "t": "2026-12-24T16:01:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "걷기",
    "kind": "운동·생활",
    "count": 4,
@@ -640,6 +640,34 @@
    ]
   },
   {
+   "name": "지방간",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "지방간 걱정에 야식 끊었는데⋯밥 빨리 먹는 게 더 문제?",
+     "link": "https://kormedi.com/?p=2931971",
+     "t": "2026-12-27T10:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "지방간 환자, 혈액검사 속 '이 수치' 높으면 사망 위험 45%↑",
+     "link": "https://www.sportschosun.com/life/2026-12-25/202612250100145030010883",
+     "t": "2026-12-25T10:52:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "지방간 환자, GLP-1 치료제 사용 시 심혈관질환 위험 28% 낮아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633556",
+     "t": "2026-12-24T19:08:00+09:00",
+     "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "고혈압",
    "kind": "질환·증상",
    "count": 2,
@@ -703,28 +731,6 @@
      "link": "http://www.ikpnews.net/news/articleView.html?idxno=72375",
      "t": "2026-12-24T18:08:00+09:00",
      "by": "ikpnews.net"
-    }
-   ]
-  },
-  {
-   "name": "지방간",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "지방간 환자, 혈액검사 속 '이 수치' 높으면 사망 위험 45%↑",
-     "link": "https://www.sportschosun.com/life/2026-12-25/202612250100145030010883",
-     "t": "2026-12-25T10:52:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "지방간 환자, GLP-1 치료제 사용 시 심혈관질환 위험 28% 낮아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633556",
-     "t": "2026-12-24T19:08:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },

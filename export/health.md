@@ -1,23 +1,32 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-27 09:33 (한국 시간)
+갱신: 2026-12-27 10:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 27건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
-- **독감** (질환·증상, 기사 24건)
+- **독감** (질환·증상, 기사 23건)
 - **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
-- **염증** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용, 효능
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
 - **단백질** (영양제, 기사 8건)
-- **다이어트** (운동·생활, 기사 7건)
+- **염증** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 효능
+- **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
+- **다이어트** (운동·생활, 기사 6건)
 - **면역력** (질환·증상, 기사 6건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **대장암** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법
 - **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 - **유산균** (영양제, 기사 5건)
-- **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
 - **걷기** (운동·생활, 기사 4건) · 많이 다룬 방향: 효능
 - **당뇨** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 - **콜레스테롤** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 
 ## 최근 24시간 건강 소식
+- 뱃살도 없는데 과체중이라고?…체질량지수의 문제점 5가지 (kormedi.com) https://kormedi.com/?p=2931929
+- 지방간 걱정에 야식 끊었는데⋯밥 빨리 먹는 게 더 문제? (kormedi.com) https://kormedi.com/?p=2931971
+- 치매와 별개인 줄 알았던 ‘이 질환’…노년기에 처음 나타났다면 주목... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185087
+- [청년발언대] 아파도 출근하는 청년들…'프리젠티즘'이 건강에 미치는 ... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231656
+- [100세건강] 나이 들어 어두워졌을 뿐?…난청 방치하면 치매 위험 (news1.kr) https://www.news1.kr/bio/welfare-medical/6396630
+- [의료 연구 브리프] 당뇨병콩팥병 / 당뇨병성 위마비 / 성대 흉터 (ggmedinews.com) http://www.ggmedinews.com/news/articleView.html?idxno=7169
+- 건강 오일인 줄 알았는데…알고나면 깜짝 놀라는 코코넛오일 [식탐] (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10980559?ref=naver
+- 습관적 약물 사용 청소년 10명 중 2명 '중독 위험군' (segye.com) https://www.segye.com/newsView/20261227502586?OutUrl=naver
+- 속초시-속초의료원, ‘정신건강복지센터’ 위·수탁 계약 체결 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261227500088
 - 아직 중년인데 ‘노쇠 신호’?⋯치아 20개 미만이면 위험군 비율 2배 (kormedi.com) https://kormedi.com/?p=2931959
 - “ 혈당 튀고 체중 쑥 증가” 이혜정, 남대문시장서 먹은 음식들… 뭐야... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301679.html
 - "생선, 건강에 좋다고 챙겨 먹었는데"… 자주 먹으면 오히려 심장에 안... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71820
@@ -39,12 +48,3 @@
 - "아침마다 물 대신 마셔요"...강주은 '저속노화' 비결, 의사들은 당장 멈... (fnnews.com) https://www.fnnews.com/news/202612221125386076
 - [김수연의 헬스업] “운동하기 늦은 나이는 없다”…하체 근력으로 겨울... (dt.co.kr) https://www.dt.co.kr/article/12102226?ref=naver
 - “신약 뺨치는 암 치료제 있다”…말기암 이겨낸 생존자 특징 (joongang.co.kr) https://www.joongang.co.kr/article/25490993
-- 유행하는 공복 ‘올레샷’, 혈당 차이 0.04뿐…4334명 분석해보니 효과... (segye.com) https://www.segye.com/newsView/20261227500539?OutUrl=naver
-- 술 마셨는데, 당뇨 약 한 번 거를까요? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402531.html
-- “살찔 걱정 덜어낸다” 우희진이 치킨 먹는 방법… 따라 해 볼까? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402413.html
-- 흰죽·건멸치…몸에 좋다고 매일 먹다간 ‘혈당·통풍’ 주의 (segye.com) https://www.segye.com/newsView/20261209516804?OutUrl=naver
-- 나이 들수록 흔해지는 골반장기탈출증…증상과 치료법은? (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513876
-- '아침 최저 영하 16도'·전국 곳곳 눈 또는 비…추위에 알레르기 증상, ... (dailian.co.kr) https://www.dailian.co.kr/news/view/1732243/?sc=Naver
-- '아침 최저 -16도'·전국 곳곳 눈 또는 비…맹추위에 알레르기 증상, 원... (dailian.co.kr) https://www.dailian.co.kr/news/view/1732243/?sc=Naver
-- 30대 남성 ‘신장’ 망가진 결정적 이유… “혈압약 안 먹었다” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302659.html
-- “서툴러도 괜찮아”…주 1회 요리하면, 치매 위험 67% 낮아진다 (kormedi.com) https://kormedi.com/?p=2931057

@@ -1,44 +1,44 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-28 03:08 (한국 시간)
+갱신: 2026-12-28 04:10 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 28곳)
    - 군산~서울 1시간 12분 시대 '성큼'…전북 잇는 서해안 고속 철도 시대 열... https://www.pressian.com/pages/articles/2026122715165848893?utm_source=naver&utm_medium=search
    - [이슈현장]“춘천~원주 철도 KTX횡성역 반드시 경유” https://www.kwnews.co.kr/article/20261224500751
    - "군민 권익 보호·지역사회 헌신… 광역철도 착공 온힘" https://www.kado.net/news/articleView.html?idxno=2093946
-2. **부동산 호재** (언론사 8곳)
+2. **부동산 호재** (언론사 9곳)
+   - 용산 강변강서아파트 재건축 시공사에 IPARK현대산업개발 https://daily.hankooki.com/news/articleView.html?idxno=1439101
    - KTX 역세권 특화단지 개발 , 홍성우 시의원, 주민간담회 https://www.ksilbo.co.kr/news/articleView.html?idxno=1076213
    - 경남도, 재개발 ·재건축 조합 표준정관 제정 https://www.sedaily.com/article/20131423?ref=naver
-   - 울산 KTX 역세권 복합특화단지 개발 사업 주민 간담 https://www.ulsanpress.net/news/articleView.html?idxno=589875
 3. **정책브리핑** (언론사 1곳)
    - 반디돌봄센터 찾은 강유정 장관, "예술인들 마음 놓고 자녀 맡길 수 있도록 시설과 서비스 지속 개선할 것" https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795412&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 29곳)
+4. **월급·생활 속 경제** (언론사 30곳)
+   - 임금피크제보다 고용 유연화로 청년들 선택지 넓혀야 https://www.sidae.com/article/2026122715245495108
    - 월급 제 직원에게도 초과근무수당을 지급해야 하는가? https://www.koreatimes.com/article/11636936?utm_source=naver
    - 무주군, 정부 지원금 운용 '모범'…내년도 지역상품권 할인율 15%로 상향 https://www.pressian.com/pages/articles/2026122715240373400?utm_source=naver&utm_medium=search
-   - [사설] 실질임금은 제자리, 세금만 늘어…근로소득세 체계 바꿔야 https://www.hankyung.com/article/2026122741741
 5. **집값** (언론사 35곳)
    - 李대통령 "집값 경착륙해도 개입 안 한다…강남불패 신화 딛고 투기 청... https://weekly.chosun.com/news/articleView.html?idxno=61145
    - "폭락도 폭등도 없다"…전문가가 내다본 내년 서울 집값 https://www.newsis.com/view/NISX20261224_0003922352
    - 집값 내릴 것이란 전망 더 커져…서울 아파트 오름폭 4개월째 주춤 https://www.cbci.co.kr/news/articleView.html?idxno=639432
-6. **전철 13회** (언론사 14곳)
+6. **전철 13회** (언론사 15곳)
+   - 코레일 "출근시간대 수도권 전철 13회 추가 운행" https://biz.sbs.co.kr/article_hub/20000355172?division=NAVER
    - 코레일, 28일 출근길 전철 13회 증편 http://www.ikld.kr/news/articleView.html?idxno=346445
    - 코레일, 수도권 폭설에 28일 출근길 전철 13회 증편…1호선 등 7개 노선 https://www.fnnews.com/news/202612272149390115
-   - 코레일, 대설 대비 28일 출근길 수도권 전철 13회 증편 https://www.kyeonggi.com/article/20261227580344
-7. **수도권** (언론사 23곳)
+7. **수도권** (언론사 24곳)
+   - 코레일 "출근시간대 수도권 전철 13회 추가 운행" https://biz.sbs.co.kr/article_hub/20000355172?division=NAVER
    - 수도권 공공기관 이전에 서해안 KTX까지…충남 서해안 '대도약' https://www.tournews21.com/news/articleView.html?idxno=151209
    - 코레일, 오늘 출근 시간대 수도권 전철 13차례 추가 운행 https://www.ytn.co.kr/_ln/0103_202612280010551554
-   - 태백, 수도권 2시간 이내 생활권으로…평창·정선 잇는 KTX 철도망 구축... https://www.kwnews.co.kr/article/20261225500012
-8. **공공기관** (언론사 12곳)
-   - 수도권 공공기관 이전에 서해안 KTX까지…충남 서해안 '대도약' https://www.tournews21.com/news/articleView.html?idxno=151209
-   - '반도체·공공기관·야구장'…장성군, 3대 전략 사업 건의 https://www.jnilbo.com/news/articleView.html?idxno=90000098979
-   - [로컬 이슈 ] 공공기관 배제·상급종합병원 탈락…연말 악재 강릉 강타 https://www.kwnews.co.kr/article/20261226500248
-9. **임직원 개인정보** (언론사 7곳)
+8. **임직원 개인정보** (언론사 7곳)
    - 투썸플레이스 임직원 개인정보 유출… LG CNS 지원시스템서 불법 접근 https://www.newscj.com/news/articleView.html?idxno=3461036
    - 삼성전자 반도체 협력사 해킹…임직원 개인정보 1,625건 유출 https://www.jemin.com/news/articleView.html?idxno=855591
    - 주민번호에 월급 내역까지 털렸다…투썸플레이스 임직원 개인정보 유출 https://www.mt.co.kr/living/2026/12/27/2026122721320255027
-10. **유출 CNS** (언론사 7곳)
+9. **유출 CNS** (언론사 7곳)
    - 투썸플레이스 임직원 주민번호· 급여 내역 유출...LG CNS 위탁 시스템서... https://www.wolyo.co.kr/news/articleView.html?idxno=322770
    - 투썸플레이스 임직원 개인정보 유출… LG CNS 지원시스템서 불법 접근 https://www.newscj.com/news/articleView.html?idxno=3461036
    - 투썸플레이스 전·현직 임직원 정보 유출…LG CNS 위탁 시스템서 침해 사... https://www.ddaily.co.kr/page/view/2026122721110933426
+10. **경착륙해 시장개입** (언론사 7곳)
+   - 李대통령 "일각서 집값폭락 걱정…경착륙해도 시장개입 않을 것" https://www.tfmedia.co.kr/news/article.html?no=210139
+   - 이재명 "집값 폭락 걱정 있지만…경착륙해도 시장개입 않을 것" https://www.dailian.co.kr/news/view/1732382/?sc=Naver
+   - 이 대통령 "일각서 집값 폭락 걱정...경착륙해도 시장개입 없다" https://www.jasm.co.kr/news/view/329248/?sc=Naver
 
 ## 신청 마감 임박
 - 재외공관 68곳서 청년 77명 파견 요청… 제주도, 최대 6명 추천 (마감 2027-01-07) https://www.fnnews.com/news/202612271429385857
@@ -46,6 +46,21 @@
 - 경북교육청, 미 신청 자 교육 급여 바우처 방문 접수 (마감 2027-02-26) https://dgmbc.com/NewsArticle/879985
 
 ## 최근 24시간 소식
+- [사설]매물 증가에 가려진 임대 공급의 그늘 (mt.co.kr) https://www.mt.co.kr/opinion/2026/12/28/2026122717024291359
+- 코레일 "출근시간대 수도권 전철 13회 추가 운행" (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355172?division=NAVER
+- 美 추가 인상론에 글로벌 머니무브…유럽으로 몰린다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01236566645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [김대호 인물] 머스크 효과...트럼프 계좌 폭발 (g-enews.com) https://www.g-enews.com/view.php?ud=202612280352142421906806b77b_1
+- 내게 맞는 지원금 뭐가 있나…‘정부24’에서 골라 보기 (nongmin.com) https://www.nongmin.com/article/20261224500313
+- 연금 개혁 이어 청년 외면, "이젠 기대 안한다" (sidae.com) https://www.sidae.com/article/2026122713310835759
+- 임금피크제보다 고용 유연화로 청년들 선택지 넓혀야 (sidae.com) https://www.sidae.com/article/2026122715245495108
+- 부모님 치매 진단받았다면…요양등급부터 맞춤형 돌봄까지 (nongmin.com) https://www.nongmin.com/article/20261221500571
+- [기획시리즈:유럽의 전쟁] 실전 군사력 비교...나토+우크라이나 vs 러시... (g-enews.com) https://www.g-enews.com/view.php?ud=20261228034104411120990b2dc5_1
+- '인상·인하' '긴축·완화' 문구 없이… 원론적 내용만 담아 (mt.co.kr) https://www.mt.co.kr/economy/2026/12/28/2026122719432396805
+- 외인 소화력·삼전 배당에 달렸다… 연말증시 '수급 시험대' (mt.co.kr) https://www.mt.co.kr/stock/2026/12/28/2026122719432763603
+- K2·레오파르트 2A8 등 10개국 전차, 새 기준은 ‘공장 납기’ (g-enews.com) https://www.g-enews.com/view.php?ud=202612271735365110fbbec65dfb_1
+- 李대통령 "일각서 집값폭락 걱정…경착륙해도 시장개입 않을 것" (tfmedia.co.kr) https://www.tfmedia.co.kr/news/article.html?no=210139
+- 용산 강변강서아파트 재건축 시공사에 IPARK현대산업개발 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1439101
+- [패트롤] 남양주시의회-안양시의회-양평군의회-의정부시의회 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261228020198507
 - 韓銀 "물가 오름세"… 내년 상반기도 긴축 (mt.co.kr) https://www.mt.co.kr/economy/2026/12/28/2026122719041946034
 - [기적을 품은 아이들 <108>] 말문 늦은 아이가 부른 “엄마”, 37년 만에... (kmib.co.kr) https://www.kmib.co.kr/article/20261227501251
 - 무역협회 "내년 1분기도 수출 개선 전망…올 4분기보다는 둔화" (tfmedia.co.kr) https://www.tfmedia.co.kr/news/article.html?no=210138
@@ -61,18 +76,3 @@
 - 수도권 공공기관 이전에 서해안 KTX까지…충남 서해안 '대도약' (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=151209
 - '반도체·공공기관·야구장'…장성군, 3대 전략 사업 건의 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000098979
 - [뉴스이슈&비즈] 밀려오는 중국차에 맞설 내년 현대·기아, KGM 대표차는 (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=83041
-- 미용 봉사자 등 17명 타종 ‘붉은 양의 해’ 깨운다 (kmib.co.kr) https://www.kmib.co.kr/article/20261227501144
-- 李대통령 "집값 경착륙해도 개입 안 한다…강남불패 신화 딛고 투기 청... (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61145
-- 엇박자 부동산 시장… 상반기 변곡 시그널 (kmib.co.kr) https://www.kmib.co.kr/article/20261227501327
-- “‘국가계획 3관왕’ 디딤돌 삼아 바이오·헬스 미래 산업 육성” (kmib.co.kr) https://www.kmib.co.kr/article/20261227501206
-- 1억 수익이 9100만원 손실로…2026년 롤러코스터 탄 한국 개미의 비극 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61132
-- 반려토끼 건초 공은 보조 급여 기…건초는 따로 상시 제공 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431775
-- [한 컷 만화로 보는 오늘의 띠별 운세] 2026년 12월 28일 월요일... 한 해... (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261228010005282
-- [르포] 선착순인 옆 단지보다 고분양가…'영종 자이르네' 청약 먹구름 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=318622
-- 대통령의 선택적 침묵… 주말 12건 폭풍 X글에 ‘학생 시위’는 없었다 (chosun.com) https://www.chosun.com/politics/politics_general/2026/12/28/NZDVXTJG4RAXXLXWYJEHXX72EA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 집 계약엔 AI, 교통비는 환급…경기도, '2027년 생활 정책 ' 개편 (etnews.com) https://www.etnews.com/20261228000004
-- [로컬 이슈 ] 공공기관 배제·상급종합병원 탈락…연말 악재 강릉 강타 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261226500248
-- [2026년 전기신문 10대 뉴스] 발전 5사 통합·전력망·ESS가 흔든 한 해…... (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376667
-- 3일장 치르는데 1700만원… 유족들은 장례 영수증에 한숨 (chosun.com) https://www.chosun.com/national/welfare-medical/2026/12/28/FWYONVQ2MNBB5JXUXCNBQIKLVA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 쌀 받으려다 수십명 압사… 나이지리아, 2년 만에 또 ‘성탄절 비극’ (chosun.com) https://www.chosun.com/international/mideast-africa-latin/2026/12/28/ERI2CNWTHFEEZPZDECF7O4PVRQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 러 미사일 격추한 핀란드에… 이틀 지나자 러 수송기가 영공 침범 (chosun.com) https://www.chosun.com/international/europe/2026/12/28/MSITKN7DNVHY3M6W7XNP2OCMNQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news

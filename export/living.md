@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-28 03:08 (한국 시간)
+갱신: 2026-12-28 04:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 34건) · 많이 다룬 방향: 절약, 방법
+- **난방** (계절 살림, 기사 33건) · 많이 다룬 방향: 절약, 방법
 - **김장** (계절 살림, 기사 17건)
 - **보일러** (계절 살림, 기사 13건) · 많이 다룬 방향: 절약, 방법
 - **전기요금** (생활비·절약, 기사 13건) · 많이 다룬 방향: 절약, 주의
@@ -34,6 +34,7 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- “뚜껑 안쪽 눈금, 어디에 맞출까?” 액체세제는 표준사용량부터 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431851
 - 동자동 쪽방촌 빨래 터와 서울시 이동세탁차는 다른 사업 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431788
 - [위키 꿀팁 ] 다 쓴 '치약 상자' 접어 보세요…핀셋·줄자가 제자리를 찾... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186793
 - [취재수첩] 갈피 못 잡는 전기요금 체계 (hankyung.com) https://www.hankyung.com/article/2026122741481
@@ -53,4 +54,3 @@
 - 박찬대 인천시장, 공공 요금 은 묶고 착한가격업소 지원은 늘리고…물가... (fieldnews.kr) http://www.fieldnews.kr/news/articleView.html?idxno=34238
 - 밀양시, 내년 14억 투입 재생에너지 보급 확대 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589771
 - 허경환, 예비 신부 최초 공개+신혼집 셀프 인테리어 까지 '착착' ('미우새... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122721384764427
-- 우리나라의 특별한 겨울 전통, 김장 하는 날 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=569633

@@ -1,8 +1,8 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-28 03:08 (한국 시간)
+갱신: 2026-12-28 04:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 81건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **이강인** (축구, 기사 71건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **손흥민** (축구, 기사 82건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **이강인** (축구, 기사 72건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **김민재** (축구, 기사 50건) · 많이 다룬 방향: 부상, 이적·계약, 대표팀, 경기 결과
 - **김연경** (배구, 기사 34건) · 많이 다룬 방향: 대표팀
 - **오현규** (축구, 기사 31건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
@@ -14,7 +14,7 @@
 - **KBO** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **김우진** (기타 종목, 기사 8건) · 많이 다룬 방향: 경기 결과, 부상
 - **류현진** (야구, 기사 8건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **엄지성** (축구, 기사 7건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **엄지성** (축구, 기사 8건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **허수봉** (배구, 기사 7건) · 많이 다룬 방향: 부상
 
 ## 지금 스포츠 이슈
@@ -44,6 +44,12 @@
    - '26.5m'…역대 최장거리 버저비터! https://news.sbs.co.kr/news/endPage.do?news_id=N1008911440&plink=ORI&cooper=NAVER
 
 ## 최근 24시간 스포츠 소식
+- "구자욱도 쉽지 않았다" SSG 박성한 비 FA 계약은 가능할까, '인생역전'OR... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/28/2026122617242934659
+- “이강인과 관련된 고민 피했다” 스페인 매체까지 집중 조명..."시메오... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027105
+- 야구 그만둘 뻔했던 KIA 신예 좌타 거포, 가능성 충분히 보여줬다…이제... (xportsnews.com) https://www.xportsnews.com/article/2232868
+- 162km 던지는 투수 日에 뜨는데…"스트라이크존에 더 자주 공 던져야" 美... (xportsnews.com) https://www.xportsnews.com/article/2232874
+- 스완지 깜짝 '오피셜' 비결 공개, ' 손흥민 후계자' 엄지성 3경기 연속 공... (sportschosun.com) https://www.sportschosun.com/football/2026-12-28/202612280100157780011835
+- [휴머노이드의 변신 ①] 현대차 아틀라스, 98% 해내도 20분마다 도움…... (g-enews.com) https://www.g-enews.com/view.php?ud=202612271727009572fbbec65dfb_1
 - [공식발표]"실수 많다" 감독 오피셜! 오현규 韓 16호 프리미어리거 탄생... (sportschosun.com) https://www.sportschosun.com/football/2026-12-27/202612280100156840011780
 - '맨유와 아스날의 김민재 영입설 차단한다'…바이에른 뮌헨, 재계약 협... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122722270493817
 - '이럴 수가' 이강인 결국 '핵심 공격 파트너' 떠나보내나...알바레스, AT... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1754628
@@ -68,9 +74,3 @@
 - “동남아에도 쫓기는 K리그 , AI 분석으로 경쟁력 찾을 것” (kmib.co.kr) https://www.kmib.co.kr/article/20261227501225
 - 日 야마모토, '韓 찬송가 430장' 틀고 국밥 회식!…그야말로 충격 근황→... (xportsnews.com) https://www.xportsnews.com/article/2232872
 - 3위 올라선 대구 가스공사, 선두권 경쟁 불 지폈다 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=566028
-- 이재영·이다영, 연이어 MVP…소속팀 리그 단독 선두→챔스리그 진출까... (sportschosun.com) https://www.sportschosun.com/volleyball/2026-12-27/202612280100157640011827
-- 악몽 뒤집은 최가온, 더 강해진 안세영… 투혼 빛난 남녀 농구 (chosun.com) https://www.chosun.com/sports/sports_general/2026/12/28/4RSM7MIBDFASVL5XV5FDZ6S7YM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- ‘금강불괴’ 이정현, 프로농구 개근 행진 마감 (chosun.com) https://www.chosun.com/sports/basketball/2026/12/28/YX7VDFKBXNCVFE36XFYSKUAR5U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 베네수엘라 WBC 우승 이끈 오마 로페즈, 레드삭스 프런트 합류 (mk.co.kr) https://www.mk.co.kr/article/12243816
-- 다이어트도 월드클래스! 세계 최고 감독 위르겐 클롭, 무려 20kg 감량 비... (goal.com) https://www.goal.com/kr/뉴스/a/bltaefe9aed93938628
-- 아틀레티코 팬들 냉정하다..." 이강인 시즌당 5골 5도움 부족해! 그리즈... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102907

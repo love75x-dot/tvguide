@@ -1,46 +1,58 @@
 {
- "updated": "2026-12-28T07:10:58.509511+09:00",
+ "updated": "2026-12-28T08:10:53.195617+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 65,
+   "count": 60,
    "items": [
     {
-     "title": "해킹 피해 없어도 즉각 보고…금감원 핫라인에 보안 주 관심",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518145",
-     "t": "2026-12-28T07:10:00+09:00",
-     "by": "pinpointnews.co.kr"
+     "title": "[금융권 해킹 ⑥] '보안투자 꼴찌' 현대차증권, 해킹 경고에도 2만명 털려",
+     "link": "https://www.dailybrief.co.kr/news/articleView.html?idxno=7684",
+     "t": "2026-12-28T08:03:00+09:00",
+     "by": "dailybrief.co.kr"
     },
     {
-     "title": "믿고 맡겼는데…토스 해킹 , 이번엔 보안업체가 구멍",
-     "link": "https://www.thescoop.co.kr/news/articleView.html?idxno=312784",
-     "t": "2026-12-28T07:00:00+09:00",
-     "by": "thescoop.co.kr"
+     "title": "카드 보안코드까지 털렸다…넥시·로저스 연말 해킹 피해",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01889286645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-28T08:01:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "[단독] 게임사 웹젠, '뮤 모나크' 이어 글로벌 '뮤 온라인'도 해킹 …계정...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210538",
-     "t": "2026-12-28T06:30:00+09:00",
-     "by": "dailysecu.com"
+     "title": "[AI & LAW] AI 해킹 시대, 기업의 안전조치 의무는 어디까지",
+     "link": "http://www.inews24.com/view/9992293",
+     "t": "2026-12-28T08:00:00+09:00",
+     "by": "inews24.com"
     },
     {
-     "title": "영화·드라마 소품 렌탈업체 더프롭 해킹 …고객 정보 에 근무자 출근기록...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210536",
-     "t": "2026-12-28T06:20:00+09:00",
-     "by": "dailysecu.com"
+     "title": "오리온 협력사 포털 해킹 …주민번호까지 털렸다",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70309",
+     "t": "2026-12-28T07:40:00+09:00",
+     "by": "newsroad.co.kr"
     },
     {
-     "title": "'해킹 외부접점 찾아내라' 당국 지시에… 날벼락 맞은 증권사",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004119",
-     "t": "2026-12-28T06:10:00+09:00",
-     "by": "it.chosun.com"
+     "title": "[2026결산⑪/ 보안 ] AI發 해킹 대중화...통합 보안 대세론 확산",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725143",
+     "t": "2026-12-28T07:30:00+09:00",
+     "by": "digitaltoday.co.kr"
     }
    ]
   },
   {
    "name": "개인정보 유출",
-   "count": 33,
+   "count": 31,
    "items": [
+    {
+     "title": "외부 보안업체 뚤려 '불똥'…토스, 임직원·제휴사 개인정보 유출",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322774",
+     "t": "2026-12-28T08:06:00+09:00",
+     "by": "wolyo.co.kr"
+    },
+    {
+     "title": "토스도 털렸다…잇따른 개인정보 유출 '비상'",
+     "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238555",
+     "t": "2026-12-28T07:51:00+09:00",
+     "by": "mbn.co.kr"
+    },
     {
      "title": "한국수산회 수산식품 수출지원 플랫폼 침해…28일간 개인정보 유출 가능...",
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210537",
@@ -58,18 +70,42 @@
      "link": "https://www.donga.com/news/Society/article/all/20261227/135273273/2",
      "t": "2026-12-28T04:32:00+09:00",
      "by": "donga.com"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 30,
+   "items": [
+    {
+     "title": "공장 불 곧 켜지는데···한미 반도체 , 차세대 본더 수주 '아직'",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726146",
+     "t": "2026-12-28T08:08:00+09:00",
+     "by": "newsfreezone.co.kr"
     },
     {
-     "title": "일본, 올해 개인정보 유출 우려 6억3,792만 건…1년 새 19배 폭증",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855618",
-     "t": "2026-12-28T03:44:00+09:00",
-     "by": "jemin.com"
+     "title": "미국은 중국 견제, 중국은 반도체 자립…한미 반도체 ·주성엔지니어링 수...",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518167",
+     "t": "2026-12-28T08:04:00+09:00",
+     "by": "pinpointnews.co.kr"
     },
     {
-     "title": "크릭앤리버엔터테인먼트, 개인정보 유출···비밀번호·주민번호 암호...",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029758",
-     "t": "2026-12-28T00:12:00+09:00",
-     "by": "nbntv.co.kr"
+     "title": "[분석] 脫엔비디아 모색 ··· 국산 AI 반도체 상용화 시험대",
+     "link": "https://www.datasom.co.kr/news/articleView.html?idxno=211459",
+     "t": "2026-12-28T08:00:00+09:00",
+     "by": "datasom.co.kr"
+    },
+    {
+     "title": "[초점] 엇갈린 내년 1Q 경기 전망…제조업↓·반도체↑ '양극화' 극명",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103926",
+     "t": "2026-12-28T07:48:00+09:00",
+     "by": "newsian.co.kr"
+    },
+    {
+     "title": "[아듀! 2026] K 반도체 가 쓴 수출 1조 달러 신화…양극화 해소는 '숙제'",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7200429",
+     "t": "2026-12-28T07:30:00+09:00",
+     "by": "weekly.hankooki.com"
     }
    ]
   },
@@ -77,6 +113,18 @@
    "name": "HBM4E",
    "count": 25,
    "items": [
+    {
+     "title": "SK하이닉스, HBM4E 8단 조기 양산…전력 효율 20% 이상 개선",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=733442",
+     "t": "2026-12-28T08:08:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "엔비디아 '과반' 깨진다…삼성·SK, HBM4E 7세대 정면승부",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70308",
+     "t": "2026-12-28T08:00:00+09:00",
+     "by": "newsroad.co.kr"
+    },
     {
      "title": "SK하닉 \"HBM4E 8단 양산\"‥주도권 경쟁 치열",
      "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003496_37012.html",
@@ -94,25 +142,25 @@
      "link": "https://biz.sbs.co.kr/article_hub/20000355189?division=NAVER",
      "t": "2026-12-28T07:01:00+09:00",
      "by": "biz.sbs.co.kr"
-    },
-    {
-     "title": "HBM4E 전쟁 개막...SK하이닉스·삼성·마이크론 격돌",
-     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12395",
-     "t": "2026-12-28T06:58:00+09:00",
-     "by": "newsverse.kr"
-    },
-    {
-     "title": "[출근길 포인트] SK하이닉스 7세대 HBM4E 최초 양산, 이재용 삼성회장 1...",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331420",
-     "t": "2026-12-28T06:00:00+09:00",
-     "by": "pointdaily.co.kr"
     }
    ]
   },
   {
    "name": "모두",
-   "count": 26,
+   "count": 19,
    "items": [
+    {
+     "title": "독파모부터 프런티어·모두의 AI 까지...시너지 어떻게?",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725214",
+     "t": "2026-12-28T08:00:00+09:00",
+     "by": "digitaltoday.co.kr"
+    },
+    {
+     "title": "[오늘의 AI ] '모두의 AI ', 이름만 말하면 전화 대행...CU는 챗GPT로 편의...",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=202612280654559371d0a8833aad_23",
+     "t": "2026-12-28T07:32:00+09:00",
+     "by": "thebigdata.co.kr"
+    },
     {
      "title": "2500억 투입되는 '모두의 AI '…내년엔 이용자 확보· 서비스 경쟁 시험대",
      "link": "https://www.news1.kr/it-science/internet-platform/6398573",
@@ -130,60 +178,12 @@
      "link": "https://www.busan.com/view/busan/view.php?code=2026122717593618075",
      "t": "2026-12-27T20:35:00+09:00",
      "by": "busan.com"
-    },
-    {
-     "title": "[데스크시각] '모두의 AI ' 정책 설계, 기업 부담만 키운다",
-     "link": "https://www.bloter.net/news/articleView.html?idxno=682337",
-     "t": "2026-12-27T20:00:00+09:00",
-     "by": "bloter.net"
-    },
-    {
-     "title": "'모두의 AI ' 황당 답변 바로잡고 서비스 개선…\"서버증설·실행 강화\"",
-     "link": "https://view.asiae.co.kr/article/2026122719281825294",
-     "t": "2026-12-27T19:28:00+09:00",
-     "by": "view.asiae.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "반도체",
-   "count": 25,
-   "items": [
-    {
-     "title": "[Invest]AI· 반도체 에 로봇·헬스케어·보안까지…2027년 이끌 테마는",
-     "link": "https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480132.html",
-     "t": "2026-12-28T07:02:00+09:00",
-     "by": "investchosun.com"
-    },
-    {
-     "title": "[2026 키워드-피지컬 AI] 반도체 기업의 차세대 먹거리로 떠올랐다",
-     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315963",
-     "t": "2026-12-28T07:00:00+09:00",
-     "by": "fetv.co.kr"
-    },
-    {
-     "title": "반도체 공장 돌고 택배까지⋯현대차 로봇의 '공장 밖' 청사진",
-     "link": "http://www.inews24.com/view/9992060",
-     "t": "2026-12-28T07:00:00+09:00",
-     "by": "inews24.com"
-    },
-    {
-     "title": "[CES 2027] 'AI 환상' 걷고 경제성 시험대…반도체·로봇·OLED 판도",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308927",
-     "t": "2026-12-28T06:36:00+09:00",
-     "by": "financialpost.co.kr"
-    },
-    {
-     "title": "한국 수출 절반이 반도체 …대만 수출 주문 79.4% 증가 속 ‘중복 발주’...",
-     "link": "https://www.g-enews.com/view.php?ud=202612280610176087fbbec65dfb_1",
-     "t": "2026-12-28T06:16:00+09:00",
-     "by": "g-enews.com"
     }
    ]
   },
   {
    "name": "씽큐 프로",
-   "count": 11,
+   "count": 9,
    "items": [
     {
      "title": "LG, 건물 가전 AI 관리 ‘씽큐 프로’ 내달 국내 출시",

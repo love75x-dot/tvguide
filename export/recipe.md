@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-28 07:10 (한국 시간)
+갱신: 2026-12-28 08:10 (한국 시간)
 ## 지금 뜨는 요리
 - **된장전골** (알토란)
 - **산나물소갈비찜** (알토란)
@@ -12,7 +12,6 @@
 - '알토란' 용인 산나물소갈비찜→장한별 된장전골 레시피 전수 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/307224
 - '알토란' 된장전골·산나물소갈비찜 레시피 대방출 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3793734
 - 안성재, ‘흑백 요리 사3’ 공개 앞두고 7개월만 복귀…“지금부터가 중요... (isplus.com) https://isplus.com/article/view/isp202612270080
-- 안성재, ‘흑백 요리 사3’ 공개 앞두고 유튜브 복귀…반응 어땠나[스경X... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612271028003?pt=nv
 - 나혼자산다, 덩어리즈 봄동비빔국수 #나혼산 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612260070
 - 김신영, 할머니 레시피 로 봄동전&수정과 준비...빗소리에 맛도 두 배 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792618
 - '나 혼자 산다-덩어리즈’ 양념게장·수육 먹방…김신영 생일 파티 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/307179

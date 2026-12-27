@@ -1,23 +1,39 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-28 07:10 (한국 시간)
+갱신: 2026-12-28 08:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 43건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
+- **혈당** (질환·증상, 기사 42건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
 - **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
-- **독감** (질환·증상, 기사 14건)
+- **독감** (질환·증상, 기사 13건)
 - **면역력** (질환·증상, 기사 8건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
-- **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은
-- **다이어트** (운동·생활, 기사 6건)
-- **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **감기** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은
+- **다이어트** (운동·생활, 기사 5건)
 - **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
+- **당뇨** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 - **유산균** (영양제, 기사 4건)
 - **콜레스테롤** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 에 좋은
+- **골다공증** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 에 좋은
 - **노로바이러스** (질환·증상, 기사 3건)
-- **단백질** (영양제, 기사 3건)
-- **당뇨** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용
 - **대장암** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 먹는 법
 - **비타민D** (영양제, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- [ 운동 , 하다] 빙판 위에서 첫걸음, 어떻게 떼야 할까?…초보자를 위한 ... (theopiniontimes.news) https://theopiniontimes.news/%ec%9a%b4%eb%8f%99-%ed%95%98%eb%8b%a4-%eb%b9%99%ed%8c%90-%ec%9c%84%ec%97%90%ec%84%9c-%ec%b2%ab%ea%b1%b8%ec%9d%8c-%ec%96%b4%eb%96%bb%ea%b2%8c-%eb%96%bc%ec%95%bc-%ed%95%a0%ea%b9%8c/
+- 온코닉테라퓨틱스, '자큐보' 국내외 동반 성장 '주목'…"비만·항암 신약... (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=760819
+- 류마티스관절염 치료, 전문성 강화·산정특례 개선 시급 (whosaeng.com) http://www.whosaeng.com/sub_read.html?uid=176494&section=sc3
+- 에스디바이오센서, 개인용 혈당 측정 제품 무상 교환·환불 실시 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612280016&t=NN
+- 치매 연구 가 주목한 '주 1회 이 습관'…의외로 부엌에 힌트가? (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261222171542J24
+- [건강라이프] 당뇨시력 저하, 당뇨합병증증상 나타나기 전 정기 검사가... (thegolftimes.co.kr) https://www.thegolftimes.co.kr/news/articleView.html?idxno=82506
+- 농진청, '현실 밀착' 건강 식단서 발간 (amnews.co.kr) http://www.amnews.co.kr/news/articleView.html?idxno=76404
+- 여가시간 운동 많이 할수록 우울증·불안장애·PTSD 위험 낮아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633831
+- 달걀·콩에 풍부한 '레시틴' 섭취 많으면 경도인지장애 가능성 20% 낮아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633832
+- 무엇을, 어떻게, 얼마나 먹을까…‘맞춤형 건강 식단’ 21종 나왔다 (newsam.co.kr) https://www.newsam.co.kr/news/article.html?no=44792
+- 영천시의회, 어르신 돌봄·골벌국 고도 지정 연구 마무리 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1439117
+- HIV 치료제 전환, 다양한 측면을 충분히 고려해야 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=260172
+- 日, '엔스프링' MOG 항체연관 질환 적응증 추가 승인 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=260177
+- [칼럼] 당뇨 없는 환자의 극단적 저혈당...'히라타병'을 기억할 이유 (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60590
+- 초경 늦고 폐경 빠르면 '골다공증' 위험…가임 기간 40년 이상 땐 18%↓ (sportschosun.com) https://www.sportschosun.com/life/2026-12-28/202612280100158230011856
+- 병원서 동네약국으로…홍콩, 만성 질환 관리의 실험 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425174
 - [건강꿀팁] 겨울철 관절 통증, '아침 뻣뻣함'…병원 가야 하는 기준 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186812
 - 안산소방서, 한파주의보에 겨울철 안전사고 예방 당부 (siminilbo.co.kr) https://siminilbo.co.kr/news/newsview.php?ncode=1160258642524521
 - [기획] '인삼'으로 챙기는 면역력, 건강한 겨울나기의 시작 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=334406
@@ -32,19 +48,3 @@
 - [혁신 이끄는 의사과학자] “수업엔 정답 있지만 연구엔 없죠”… 의료... (segyebiz.com) http://www.segyebiz.com/newsView/20261227509729?OutUrl=naver
 - 9천억 규모 일반약 급여 재정비 연구 공개...본인부담 최대 90% 제안 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019814
 - [이 사람]청소년의 꿈에 귀 기울이고 어르신의 건강을 살피는 '청년히어... (kgnews.co.kr) http://www.kgnews.co.kr/news/article.html?no=924974
-- 꾸준한 근력운동, 응급상황 생존율 높인다 (segye.com) https://www.segye.com/newsView/20261227507278?OutUrl=naver
-- 당뇨 위기 청소년, 지역병원서 케톤산증 막았다 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289258
-- 비만 치료제, 수면의 질도 올렸다… "수면무호흡증 위험 33%↓" (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71919
-- 입병이 3주째 안 낫는다면…구강암 의심 신호일 수도 (dt.co.kr) https://www.dt.co.kr/article/12102572?ref=naver
-- "혈압 재듯 근육 기능도 3분 만에 뚝딱"…네이버·대웅제약도 탐낸 이곳 (mt.co.kr) https://www.mt.co.kr/future/2026/12/28/2026121215063744813
-- [투데이 건강노트] “한약 먹지 말래요”… 그 한마디에 놓치는 마비 회... (etoday.co.kr) https://www.etoday.co.kr/news/view/2665469
-- 100일 신속등재, 항암신약 급여 확대에도 적용할지가 관건 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309303
-- 일본보다 3년 늦은 담도암 급여, 난치암 신속등재론 부상 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309302
-- [동물의약품] 개의 심혈관계 질환과 개·고양이 만성 신장질환의 수액요... (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=552010
-- [영양과 도핑] SNS 불법 약물 코칭과 청소년 노출 실태 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551928
-- 한 달만 술 끊어도 몸이 달라질까 [근거에 기반한 시대건강 120] <19> (sidae.com) https://www.sidae.com/article/2026122713380961956
-- 혈당 캐치9988 참가자 60% ‘ 혈당 감소’ (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/28/20261228018002?wlog_tag3=naver
-- 아직 젊은데 췌장암이라니... 비만 아니어도 과체중이면 발병위험 39% 높... (segye.com) https://www.segye.com/newsView/20261228500503?OutUrl=naver
-- ‘체중 문제’ 겪는 아동, 아침에 ‘이런 공통점’ 보였다… 뭐야? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401910.html
-- 글로벌 RSV 예방시장 커지는데⋯SK바사·유바이오, 국산화 속도 낼까 (etoday.co.kr) https://www.etoday.co.kr/news/view/2664522
-- 나이 들수록 ‘어디에 사느냐’ 중요… 뇌 건강 에 좋은 동네 특징은 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402735.html

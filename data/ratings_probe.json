@@ -1,10 +1,10 @@
 {
- "at": "2026-12-28T07:10:54.451791+09:00",
+ "at": "2026-12-28T08:10:49.136646+09:00",
  "sample": {
   "1": {
    "success": true,
    "tab": "terrestrial-daily",
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "market": "전국",
    "ch_group": 1,
    "precision": 1,
@@ -15,26 +15,26 @@
    "data": [
     {
      "rank": 1,
-     "channel": "SBS",
-     "program": "SBS금토드라마(굿파트너2)",
-     "value": 17.5
+     "channel": "KBS2",
+     "program": "KBS2주말드라마(사랑이온다)",
+     "value": 17.2
     },
     {
      "rank": 2,
-     "channel": "KBS2",
-     "program": "KBS2주말드라마(사랑이온다)",
-     "value": 15.7
+     "channel": "SBS",
+     "program": "미운우리새끼다시쓰는육아일기",
+     "value": 10.1
     }
    ],
-   "latest_daily": "2026-12-26",
-   "latest_weekly": "2026-12-14 ~ 2026-12-20",
-   "latest_daily_raw": "20261226",
-   "latest_weekly_raw": "20261214-20261220"
+   "latest_daily": "2026-12-27",
+   "latest_weekly": "2026-12-21 ~ 2026-12-27",
+   "latest_daily_raw": "20261227",
+   "latest_weekly_raw": "20261221-20261227"
   },
   "2": {
    "success": true,
    "tab": "general-daily",
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "market": "전국",
    "ch_group": 2,
    "precision": 3,
@@ -47,24 +47,24 @@
      "rank": 1,
      "channel": "JTBC",
      "program": "JTBC토일드라마(신의구슬)",
-     "value": 5.573
+     "value": 5.55
     },
     {
      "rank": 2,
-     "channel": "TV CHOSUN",
-     "program": "강적들",
-     "value": 3.81
+     "channel": "채널A",
+     "program": "뉴스A",
+     "value": 2.922
     }
    ],
-   "latest_daily": "2026-12-26",
-   "latest_weekly": "2026-12-14 ~ 2026-12-20",
-   "latest_daily_raw": "20261226",
-   "latest_weekly_raw": "20261214-20261220"
+   "latest_daily": "2026-12-27",
+   "latest_weekly": "2026-12-21 ~ 2026-12-27",
+   "latest_daily_raw": "20261227",
+   "latest_weekly_raw": "20261221-20261227"
   },
   "3": {
    "success": true,
    "tab": "cable-daily",
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "market": "전국",
    "ch_group": 3,
    "precision": 3,
@@ -77,19 +77,19 @@
      "rank": 1,
      "channel": "tvN",
      "program": "TVN토일드라마(기프트<본>)",
-     "value": 5.956
+     "value": 8.079
     },
     {
      "rank": 2,
-     "channel": "ENA",
-     "program": "지구마불세계여행4<본>",
-     "value": 2.26
+     "channel": "tvN",
+     "program": "보검매직컬2<본>",
+     "value": 2.46
     }
    ],
-   "latest_daily": "2026-12-26",
-   "latest_weekly": "2026-12-14 ~ 2026-12-20",
-   "latest_daily_raw": "20261226",
-   "latest_weekly_raw": "20261214-20261220"
+   "latest_daily": "2026-12-27",
+   "latest_weekly": "2026-12-21 ~ 2026-12-27",
+   "latest_daily_raw": "20261227",
+   "latest_weekly_raw": "20261221-20261227"
   }
  }
 }

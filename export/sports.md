@@ -1,15 +1,15 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-27 16:02 (한국 시간)
+갱신: 2026-12-27 16:11 (한국 시간)
 ## 지금 화제인 선수·팀
 - **손흥민** (축구, 기사 107건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **이강인** (축구, 기사 78건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **김민재** (축구, 기사 61건) · 많이 다룬 방향: 대표팀, 부상, 경기 결과, 이적·계약
-- **김연경** (배구, 기사 37건) · 많이 다룬 방향: 대표팀
 - **오현규** (축구, 기사 37건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **김연경** (배구, 기사 36건) · 많이 다룬 방향: 대표팀
 - **K리그** (축구, 기사 32건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상
 - **안세영** (기타 종목, 기사 25건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **KBO** (야구, 기사 18건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **KBL** (농구, 기사 17건) · 많이 다룬 방향: 부상, 경기 결과
-- **KBO** (야구, 기사 17건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **이정현** (농구, 기사 12건) · 많이 다룬 방향: 경기 결과, 부상
 - **허훈** (농구, 기사 12건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
 - **신유빈** (기타 종목, 기사 11건)
@@ -31,9 +31,9 @@
    - '깜짝 선두' 한국전력에 긴장감 더하는 토종 OH 경쟁 http://www.hansbiz.co.kr/news/articleView.html?idxno=898562
    - 가장 안정적 ‘삼각편대’로 파죽의 4연승, 도로공사 선두 질주…지난시... https://www.sportsseoul.com/news/read/1658945?ref=naver
 4. **박동원** (언론사 19곳)
+   - "투수는 다 묶었더라" 박동원 보상선수, LG 선택은 박지훈…왜 또 유틸... http://www.osen.co.kr/article/G1112928658
    - LG, '50억원 두산행' 박동원 보상 선수로 내야수 박지훈 지명 https://www.newsis.com/view/NISX20261227_0003924867
    - [인터뷰] 박동원 보상선수 이럴 운명이었나 "실책해도 LG 형들이 동료처... https://www.spotvnews.co.kr/news/articleView.html?idxno=1027101
-   - LG, FA 박동원 보상선수로 ‘내·외야 겸업’ 박지훈 지명 https://www.hani.co.kr/arti/sports/baseball/1293818.html
 5. **이강인** (언론사 18곳)
    - 이강인 도 예상 못 했을 소식…아틀레티코, '15년 집권' 시메오네 시대 ... https://www.interfootball.co.kr/news/articleView.html?idxno=701554
    - "기술은 인정, 영향력은 글쎄"… 이강인 향한 스페인 언론의 날 선 평가... https://mhnse.com/news/articleView.html?idxno=1753973
@@ -44,6 +44,9 @@
    - 원더독스 프로구단 될까…‘신인감독 김연경2’ 오늘 최종회 https://sports.donga.com/ent/article/all/20261227/135270858/1
 
 ## 최근 24시간 스포츠 소식
+- "왕위는 빠졌지만, V리그 '왕'은 건재했다!" '호키 33점·김우진 19점 폭... (sportschosun.com) https://www.sportschosun.com/volleyball/2026-12-27/202612270100156370011753
+- '4년 100억 시대의 종말'...원태인 195억 예고편이 부른 2028 첫 200억 주... (maniareport.com) https://www.maniareport.com/view.php?ud=20261227160658414091b55a0d56_19
+- "투수는 다 묶었더라" 박동원 보상선수, LG 선택은 박지훈…왜 또 유틸... (osen.co.kr) http://www.osen.co.kr/article/G1112928658
 - 아이딧, 데뷔 이래 첫 크리스마스 팬 파티 성료 (enews.imbc.com) http://enews.imbc.com/News/RetrieveNewsInfo/529524
 - " 리그 단4패→직진 승격" 박건하 수원FC 감독 재계약..."다시 1부,설렌다... (sportschosun.com) https://www.sportschosun.com/football/2026-12-27/202612270100155820011719
 - '배구 선수 출신 치어리더' 김가원, 깜찍한 산타걸로 변신 [치얼UP영상] (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122513115320952
@@ -71,6 +74,3 @@
 - "범실 관리가 관건, 1~2R 승리했지만 쉬운 경기 아니었다" 강성형 현대건... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122715222166101
 - 신현삼 수원FC 이사장 “강등 딛고 한 시즌 만에 승격…지속 가능한 구... (kyeonggi.com) https://www.kyeonggi.com/article/20261227580063
 - "혼수상태설 확산", "김연아 점수 터무니없이 높아" 폭탄 발언했던 러시... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553816910
-- 세르지우 코스타의 첫 해, 제주 2026시즌 담은 다큐 '활화산' 공개 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16311009
-- '충격 반전' KBO에서 대폭망했는데…발라조빅-다익손 영웅 등극! 내년에... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027106
-- LG, FA 박동원 보상선수로 ‘내·외야 겸업’ 박지훈 지명 (hani.co.kr) https://www.hani.co.kr/arti/sports/baseball/1293818.html

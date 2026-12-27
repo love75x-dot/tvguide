@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-27 16:02 (한국 시간)
+갱신: 2026-12-27 16:11 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
 - **독감** (질환·증상, 기사 22건)
@@ -18,6 +18,7 @@
 - **대장암** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 먹는 법
 
 ## 최근 24시간 건강 소식
+- 사람 구하다 '희귀암' 걸린 소방관…8년간 투병 끝에 세상 떠났다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186732
 - 단국대병원 이정배 교수, 노동자 건강권 지킨 공로 대통령표창 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119993
 - “찌개 하나에 다 같이 숟가락 넣어 먹는데”…한국인들 ‘이 암’ 위험... (sedaily.com) https://www.sedaily.com/article/20131300?ref=naver
 - [진료실에서] 독감 을 조심합시다 (idaegu.com) https://www.idaegu.com/news/articleView.html?idxno=667969
@@ -47,4 +48,3 @@
 - 키 170cm에 90kg인데⋯美선 먹는 비만약 처방 대상, 日선 안 될 수도 (kormedi.com) https://kormedi.com/?p=2932002
 - 건국의대 김주원 교수 연구 팀 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=944277
 - 영천시의회, 역사문화자산·어르신 복지 개선 정책 연구 강화 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=735483
-- 메르스 완치자 혈액서 찾은 치료 항체, 2029년 임상시험 진입 목표 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979205

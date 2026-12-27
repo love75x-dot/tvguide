@@ -1,14 +1,14 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-27 16:02 (한국 시간)
+갱신: 2026-12-27 16:11 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- '대상 후보 제외' 유재석, 신인상 시상…"처음 마음 잊지 않길"('KBS... (기사 14건) https://news.nate.com/view/20261226n09861
+- '대상 후보 제외' 유재석, 신인상 시상…"처음 마음 잊지 않길"('KBS... (기사 15건) https://news.nate.com/view/20261226n09861
 - '굿파트너2' 김혜윤, 결국 장나라에 선 그었다…"아버지 사건 혼자 진... (기사 7건) https://news.nate.com/view/20261226n10028
 - "대상 주기 싫으면 말을 하지"…전현무, 이영표와 베스트 커플상 받... (기사 4건) https://news.nate.com/view/20261226n10361
-- 구준엽, 故 서희원 신혼집 팔았다…"8억 손해 보고 매각" (기사 2건) https://news.nate.com/view/20261226n09805
 - "목소리 무슨 일"…에일리, '최시훈과 이혼' 나흘 만의 무대에 팬들 걱정 (기사 3건) https://news.nate.com/view/20261226n09780
 - 곽튜브, 붕어빵 아들과 함께 (기사 5건) https://news.nate.com/view/20261226n08248
 - '자연 미인'이라더니…"너도 고쳤나?" 성형 논란 일파만파 번지는 '보아' (기사 1건) https://news.nate.com/view/20261226n06967
 - 안성재, '와인 바꿔치기' 논란 7개월 만에 복귀…"죄송한 마음 컸다" (기사 2건) https://news.nate.com/view/20261226n08324
+- 서인영 결혼식 현장 공개됐다…조민아, 첫 결혼식엔 못 갔는데 이번엔 1시... (기사 4건) https://news.nate.com/view/20261226n06557
 - 가비, '결혼·임신 발표' 이틀만 겹경사…올해의 DJ상 수상에 '예비신랑... (기사 11건) https://news.nate.com/view/20261226n10319
 - 정지선, 쌍둥이 동생 뇌종양 고백 1년 만 뭉클한 응원 "많이 아프다" [KB... (기사 2건) https://news.nate.com/view/20261227n00237
 - '한의사♥ 사모님' 강소라 예능에, 호화 자택 자랑+육아 고통 없었다... (기사 1건) https://news.nate.com/view/20261227n01581
@@ -43,7 +43,7 @@
 - 분당 최고 6.9% 찍으며 상승세 탄 수현…주목받는 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sQ05BMmdVQnhzXzdGaUo3TWVrUWNQcnFFUkVkNHdyNDdhcDVvdHNnYkl3dDRHWG9Ld2Nrdm9nRW9YY3NNS3E4cmlSX0p0SVA1SnFQY01B?oc=5
 - 엔플라잉, 드라마 ‘기프트’ OST ‘불꽃놀이’ 참여 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE55UTh3cGt4YnlvMUE5RVMxeVZsZmxob3hrbVAzbE9YZ1hHeV84QmRWOVY0T1B5WWNFTl9XSnRpRC0xcDFvdkJ6Yl9IODZHVE5OMWNOSDJaUEFsMk9NSklZQVJUZGt0cFdYNXlSS0RMNmhFQQ?oc=5
 - 김진곤, '2026 KBS 연예대상' 최우수상 영예 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4V1pBeWgwb0YyOGl3NHppeVcybURjcWhxMEwtRE1yd2lLbnoyZW9oMnZhb1ZRQk91ZTJHV1A3ZkQtNXNEeWw4djNacGpqT21vWXlITjViS3NEdGx3VXNaUTd6c3I?oc=5
-- 엔플라잉, 드라마 ‘기프트’ OST 7번째 주자 출격.. ‘불꽃놀이’ 오늘 발매 (서프라이즈뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFBXclVRWTVWV2pGeTVhbHRoNWRpaGFheE5JZF9JNTY1elRmRHRjY0xVbzZ5dXFNYW1PZWxCaHNXdjNkN1llYTZPamdIUV9ia1ZHN1Q5MWVVRHU1M0ZWaUNSdEJVRjlCZi1KemhWNjdR?oc=5
+- 엔플라잉, 드라마 ‘기프트’ OST 7번째 주자 출격.. ‘불꽃놀이’ 오늘 발매 (메가충청뉴스) https://news.google.com/rss/articles/CBMibEFVX3lxTE5UakpqUDVFZzBRb3NuazZxTDNLaEp0Z1VfYkxZb3dNTlYtVDh5Mmk0aTJnenNmOXJHU0ZyTnptTmtzeVIyMnc4VnJPUXVDbnJpbVBLT0ZySU9heFg3dDJEM0RON2o4TlR6MDNBeA?oc=5
 - ‘미운 우리 새끼’ 허경환, 예비 신부 통화서 “알람처럼 듣고 일어나겠다”…달콤 신혼 로망 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oYjRaZGJxUFk5VEZQVWdJeDJrX3hPdDFkcnVHaU42N2RQdldkWGcxTVdZSlIyUGZGYU1fOVljQjB2N250NnRJSy1NQXpDZjVNb2VFc1ln?oc=5
 - 이수연 가수 첫 OST 발표…“처음으로 KBS 드라마 참여” (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vSkZ4enFyVXVTQTJMcmlha3FBWXRpSEJKSm9rSU42MHZPUVBxWTFVMVJONVNnQXFTa2J1V05tYWNHSV9iRzJHWVdCUQ?oc=5
 - [기타] 저에겐 올 해 웃다가가 예능중에 최고였습니다 (인벤) https://news.google.com/rss/articles/CBMiX0FVX3lxTE1acENFcWpJS3BxQmwtQkhHcjBIZldmTm53c0o5TUpxX3MxN1I0WU12YmxZSGtaRkt3TzhRZGF1cHF0bTI1NzRsUnNDVWlwS2lDWVlXM2dHNEZ3aGRzenlz?oc=5

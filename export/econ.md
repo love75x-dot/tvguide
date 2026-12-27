@@ -1,17 +1,17 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-27 16:02 (한국 시간)
+갱신: 2026-12-27 16:11 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 38곳)
+   - 대구 군위~경북 의성 국도 28호선 14.8㎞, 30일 전면 개통 https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095645
    - 안양 경부선 철도 지하화, 국가 종합계획 반영 확정…‘16년 숙원’ 본격... https://www.kgnews.co.kr/news/article.html?no=925179
    - 지역 격차 줄인다…진주시, 대중교통 체계 개편 https://www.newsgn.com/news/articleView.html?idxno=593281
-   - 부산 노포~양산 북정 도시 철도 31일 개통…7개 역 25분 연결 https://www.thepowernews.co.kr/view.php?ud=20261226055852455361d72a7352_7
 2. **부동산 호재** (언론사 12곳)
    - 대구 지산·범물·성서·칠곡 등 18개 택지지구 재정비 시동 https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095642
    - 20년 넘은 대구 택지 18곳 '한꺼번에' 정비한다 https://www.hankookilbo.com/news/article/A2026122715240001256?did=NA
    - 인허가·서류 준비에 막힌 임대주택 착공…LH 경기북부, 사업장별 지원... https://www.kgnews.co.kr/news/article.html?no=925118
 3. **정책브리핑** (언론사 1곳)
    - 반디돌봄센터 찾은 강유정 장관, "예술인들 마음 놓고 자녀 맡길 수 있도록 시설과 서비스 지속 개선할 것" https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795412&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 32곳)
+4. **월급·생활 속 경제** (언론사 31곳)
    - 고금리·고물가에 짓눌린 세계 집값⋯실질 가격 16분기째 내리막 https://www.etoday.co.kr/news/view/2665496
    - 인천시, 지방물가 안정관리 3년 연속 최고 등급…특교세 6억 원 확보 http://www.inews24.com/view/9992232
    - 비정규직 월급 , 정규직의 절반… 노동시장 양극화 심화 https://www.viva100.com/article/20261227500433
@@ -31,7 +31,7 @@
    - "금융중심지 하나일 이유 없다"…김성주, 2차 공공기관 이전 반발에 반... http://www.jeonmin.co.kr/news/articleView.html?idxno=452919
    - 달성군, 새마을금고중앙회 등 공공기관 4곳 유치 총력 https://www.idaegu.co.kr/news/articleView.html?idxno=569540
    - [위클리퍼블릭] '공공기관 이전에 기관·지역 희비 교차…공무원 노동계... https://www.public25.com/news/articleView.html?idxno=60982
-9. **한은** (언론사 17곳)
+9. **한은** (언론사 16곳)
    - 한은, 2027년 물가 목표 상회 전망…주택·가계부채 주시 https://www.news2day.co.kr/article/20261227500030
    - 한은 "내년 기준금리 , 물가·성장·금융안정 상황 종합해 결정" https://www.nocutnews.co.kr/news/6627467?utm_source=naver&utm_medium=article&utm_campaign=20261227151851
    - 한은, 2년 뒤 경제전망 석 달 앞당겨 매년 8월 발표 https://www.sedaily.com/article/20131297?ref=naver
@@ -48,10 +48,17 @@
 - 부산 기장군, 전 군민에 30만원 지급... 내년 2월 1일부터 신청 (마감 2027-04-02) http://www.newskr.kr/news/articleView.html?idxno=109272
 
 ## 최근 24시간 소식
+- 웅진, 임직원 개인정보 유출 이어 ERP 고객지원 서버도 악성코드 감염 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210521
+- 탁구 신동 이승수, 보람할렐루야 입단·독일 분데스리가 도전 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16311020
+- 107번 울린 경보…증시 브레이크 손본다 (todayeconomic.com) https://www.todayeconomic.com/news/article.html?no=33448
+- 충북문화재단· 국민연금 공단, 충북 북부권 관광 활성화 맞손 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1120008
+- 제발 주식 오르지 않았으면…존리가 밝힌 돈 버는 사람들의 습관 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186731
+- 이해민 靑수석 "독자 AI 기술 확보 중요…핵무기 보유 여부만큼 차이" (fnnews.com) https://www.fnnews.com/news/202612271555168807
 - [대구소식]대구시, 신천좌안 하단도로 낙석위험 해소 정비 추진 등 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186715
 - 빚 1100조 짊어진 자영업자⋯저소득 연체율 10년만에 '최고' (etoday.co.kr) https://www.etoday.co.kr/news/view/2665476
 - 하이브리드차값 오르고 전기차값 내렸다 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3460955
 - KB금융, 11월까지 생산적금융 25조 공급…연간 목표 153% 달성 (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103912
+- 작년 1위 코스피 , 올해는 4위로 ‘뚝’…반도체 독주에 상장사 70%는 수... (hani.co.kr) https://www.hani.co.kr/arti/economy/finance/1293826.html
 - [정유신의 핀테크스토리]비트코인을 위협하는 기술, 비트코인을 진화시... (etnews.com) https://www.etnews.com/20261227000055
 - 정세영 분당서울대병원 정보화실장 “AI 전환의 정석 만들겠다” (etnews.com) https://www.etnews.com/20261223000202
 - 첫 ‘리더급 국가과학기술자’ 17명 중 4명 대덕특구서 배출 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261227010009008
@@ -71,10 +78,3 @@
 - [주간 금시세] 순금 한 돈 68만6000원…美 금리 인상 우려에 1.01% 하락 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=98966
 - 이해민 靑 수석 “AI는 안보자산…독자기술 유무, 핵 보유만큼 격차” (dt.co.kr) https://www.dt.co.kr/article/12102553?ref=naver
 - 달성군, 새마을금고중앙회 등 공공기관 4곳 유치 총력 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=569540
-- 21세 초임하사관에게 월 51만원 계약?…종신보험 불완전판매 주의 (segye.com) https://www.segye.com/newsView/20261227507160?OutUrl=naver
-- [이번주 증시] 마지막 주 3거래일…미중 반도체 갈등·배당락 '주목' (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103911
-- 안양 경부선 철도 지하화, 국가 종합계획 반영 확정…‘16년 숙원’ 본격... (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=925179
-- 국토부 '서해안 KTX' 기본계획 확정…2035년 홍성-서울 41분 (news1.kr) https://www.news1.kr/local/daejeon-chungnam/6399488
-- 20년 넘은 대구 택지 18곳 '한꺼번에' 정비한다 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122715240001256?did=NA
-- [위클리퍼블릭] '공공기관 이전에 기관·지역 희비 교차…공무원 노동계... (public25.com) https://www.public25.com/news/articleView.html?idxno=60982
-- '5억' 들고 은퇴했는데…"74세부터 잔고 0원" 섬뜩한 경고 (hankyung.com) https://www.hankyung.com/article/2026122740207

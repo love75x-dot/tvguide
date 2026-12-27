@@ -1,5 +1,5 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-28 04:36 (한국 시간)
+갱신: 2026-12-28 05:10 (한국 시간)
 ## 지금 화제인 선수·팀
 - **손흥민** (축구, 기사 82건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **이강인** (축구, 기사 72건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
@@ -8,7 +8,7 @@
 - **오현규** (축구, 기사 31건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **K리그** (축구, 기사 29건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상
 - **신유빈** (기타 종목, 기사 21건) · 많이 다룬 방향: 경기 결과
-- **KBL** (농구, 기사 17건) · 많이 다룬 방향: 경기 결과, 부상
+- **KBL** (농구, 기사 18건) · 많이 다룬 방향: 경기 결과, 부상
 - **안세영** (기타 종목, 기사 15건) · 많이 다룬 방향: 대표팀
 - **이정현** (농구, 기사 15건) · 많이 다룬 방향: 경기 결과, 부상
 - **KBO** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 경기 결과
@@ -30,20 +30,25 @@
    - SOOP, 현대건설에 3-2 대역전승 4연패 탈출 https://www.donga.com/news/Sports/article/all/20261227/135273130/2
    - SOOP 수퍼스, 현대건설에 역전승…4연패 탈출 http://www.jndn.com/article.php?aid=1798384265445671189
    - '오드리아나 21점·고예림 18점' SOOP, 현대건설 3-2 제압…창단 첫 리버... https://www.jemin.com/news/articleView.html?idxno=855592
-4. **임종훈 신유빈** (언론사 11곳)
+4. **현대모비스** (언론사 18곳)
+   - '무려 26.5m 버저비터' 믿기 힘든 일 일어났다... 현대모비스 베즐리, 25... https://www.starnewskorea.com/sports/2026/12/28/2026122804221163982
+   - [게임 리포트] 현대모비스와 동행 마친 스펠맨, 53일간 보여준 임팩트 https://basketkorea.com/news/newsview.php?ncode=1065544673007438
+   - '조동현 25m 기록, 25년 만에 깨졌다' 현대모비스 다리우스 베즐리, 26.5... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378694
+5. **버저비터** (언론사 18곳)
+   - '무려 26.5m 버저비터' 믿기 힘든 일 일어났다... 현대모비스 베즐리, 25... https://www.starnewskorea.com/sports/2026/12/28/2026122804221163982
+   - 베즐리, 역대 최장 ‘26.5m 버저비터’… 女 노구치도 18.6m 성공 https://www.donga.com/news/Sports/article/all/20261227/135273140/2
+   - 26.5m서 던진 공이 골인…베즐리, 프로농구 역대최장 버저비터 https://www.joongang.co.kr/article/25491105
+6. **임종훈 신유빈** (언론사 11곳)
    - 혼복 세계 1위 임종훈- 신유빈 , 종합선수권 4강서 권혁-유한나에 덜미 https://www.news1.kr/sports/general-sport/6399645
    - 18세 권혁의 반란…유한나와 세계 1위 임종훈· 신유빈 격파 https://www.g-enews.com/view.php?ud=202612272156489636740eacf404_1
    - '세계 1위' 임종훈- 신유빈 , 종합탁구선수권서 신예 권혁-유한나 조에 충... http://www.stoo.com/article.php?aid=110570222748
-5. **현대모비스** (언론사 17곳)
-   - [게임 리포트] 현대모비스와 동행 마친 스펠맨, 53일간 보여준 임팩트 https://basketkorea.com/news/newsview.php?ncode=1065544673007438
-   - '조동현 25m 기록, 25년 만에 깨졌다' 현대모비스 다리우스 베즐리, 26.5... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378694
-   - 26.5m 최장 거리 버저비터 터졌다… ‘꼴찌’ 현대모비스, SK에 86-79 승리... https://www.donga.com/news/Sports/article/all/20261227/135271695/1
-6. **버저비터** (언론사 17곳)
-   - 베즐리, 역대 최장 ‘26.5m 버저비터’… 女 노구치도 18.6m 성공 https://www.donga.com/news/Sports/article/all/20261227/135273140/2
-   - 26.5m서 던진 공이 골인…베즐리, 프로농구 역대최장 버저비터 https://www.joongang.co.kr/article/25491105
-   - 프로농구 베즐리 최장 거리 버저비터 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749117&ref=A
 
 ## 최근 24시간 스포츠 소식
+- '뉴캐슬에서 출전시간 부족' 박승수, 결국 임대 추진하나…아시안게임... (osen.co.kr) http://www.osen.co.kr/article/G1112928772
+- 프로야구에도 낭만이 있다… 돈으로 못 사는 ‘원클럽맨 가치’[박현진... (seoul.co.kr) https://www.seoul.co.kr/news/plan/phj-Cleaning-time/2026/12/28/20261228035001?wlog_tag3=naver
+- ' 농구 코트 길이가 28m인데 26.5m라고?' 베즐리, KBL 역대 최장거리 버저... (osen.co.kr) http://www.osen.co.kr/article/G1112928728
+- 'LG와 결별' FA 박동원 끝내 눈물 "아내가 많이 울더라, 우리 가족에게 ... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/28/2026122719302113199
+- '무려 26.5m 버저비터' 믿기 힘든 일 일어났다... 현대모비스 베즐리, 25... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/28/2026122804221163982
 - '엄지성 커리어 하이인데 왜?'...스완지, 맨유 출신 제임스 영입 노려! ... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701582
 - [공식발표]케인 전력 이탈로 래시포드 맨유 떠나 김민재 와 한솥밥 가능... (sportschosun.com) https://www.sportschosun.com/football/2026-12-27/202612280100156850011781
 - 김민재 이적 막더니 이제는 연봉 210억이 문제인가...뮌헨 돌연 딜레마... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102909
@@ -69,8 +74,3 @@
 - [게임 리포트] 현대모비스와 동행 마친 스펠맨, 53일간 보여준 임팩트 (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065544673007438
 - 'MLS 사무국 공식발표' 손흥민 '리그 첫 골'→LA FC '엘 트라피코' 3-0 완... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122714212779704
 - ' 손흥민 이 10년 걸렸는데...' 홀란은 5년도 안 걸렸다! 무려 184경기 덜 ... (osen.co.kr) http://www.osen.co.kr/article/G1112928622
-- 日 축구 미래 어쩌나…아시안컵 앞두고 우즈벡에 0-1 충격패, 3전 전패에... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102908
-- [오피셜] "AI 아니고 진짜 이강인?"…'12만 좋아요' 충격 영상애 ATM 화들... (xportsnews.com) https://www.xportsnews.com/article/2232738
-- 손흥민 빈자리 채울 韓 특급 재능 마침내 나왔다, '비피셜' 英 BBC도 "거... (sportschosun.com) https://www.sportschosun.com/football/2026-12-27/202612270100157600011824
-- 지역사회에 온기 지피는 ‘한국스포츠레저’ (kmib.co.kr) https://www.kmib.co.kr/article/20261227501248
-- "아빠, 아빠!" 우승 직후 눈물 펑펑…아빠부터 찾은 18세 소녀→ 피겨 전... (xportsnews.com) https://www.xportsnews.com/article/2232835

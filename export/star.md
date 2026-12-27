@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-28 04:36 (한국 시간)
+갱신: 2026-12-28 05:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - "정신 차리시길"…김지영, ♥6세 연상 남편 달래는 모습에 안타까움 쇄... (기사 1건) https://news.nate.com/view/20261227n14095
 - 악뮤 이수현, SNS 계정 폭파 선언…"유행 쫓아가는 인생, 건강하지 ... (기사 1건) https://news.nate.com/view/20261227n14568
@@ -20,7 +20,7 @@
 - 김우빈 달라졌다…E등급 선수에 기회 주고 전반기 우승 '모두 빛났다' ('... (기사 1건) https://news.nate.com/view/20261227n14549
 - 구성환, '12kg 감량'하더니…간식 권유에도 NO "밥 먹으려고 참았다" (꽃... (기사 1건) https://news.nate.com/view/20261227n13758
 - 고은아, 1400만 원 시술 효과였나…잡티 없는 피부에 '동안 미모 폭발' (기사 1건) https://news.nate.com/view/20261227n14764
-- [단독] 김설현, 5년 만에 밝혀진 父 차 사고 미담…"따뜻하게 기억해줘 감... (기사 1건) https://news.nate.com/view/20261227n12712
+- 역시 기안84 답다…폭설 속에서도 꿋꿋한 러닝, 코 훌쩍이며 '낭만 만끽' (기사 1건) https://news.nate.com/view/20261227n13019
 
 ## 최근 연예 기사
 - 시즌1 6.6% 못 넘은 한국 드라마 (브런치) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoMUFZVG5MLWdtYmpOWlFnY1lHOWxFNW5PaVg1Rk55VnAyYnZzNWFneUdJQk9EdWZNWnA1MjI5SVhPTllvSXgxMkplTQ?oc=5
@@ -28,12 +28,12 @@
 - [게임노트] ‘놀라운 반전 드라마 썼다' SOOP, 현대건설에 3-2 리버스 스윕 승리로 시즌 3승째 수확(26-12-27) (스포츠타임스) https://news.google.com/rss/articles/CBMidkFVX3lxTE1QdnprSlZ5VnpUTEtjaUVVYUo2NEpSdl9mNUtrYngyRDVZTkptLUotalBJMUFZclZBUHpkY3ZjanBRNm42VnlzZ3phaVJxSEwzWU9Hd2hNTExYNGo5ajBpYTVPT0RDUkVZLTVhbTJ4cFlNeWgtckE?oc=5
 - '말자쇼' 김영희, KBS 연예대상 대상에 눈물 펑펑…"범균 선배 고마워" (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBBRUwxSUE2ang2c0dPc1lULWhOQUMwajdyS0wtSzFNeFVVckNjdTFqbkJLenE3amh4cS0tX0N1cjhRS09WMU85d0YxelBZcjZPemhrUWEzVE5kSGt0WUxZZS1QVGp1YTlWV1lnenRxYW9XVGPSAXhBVV95cUxNUy1zVFp4YlljeFB3R1ZQbmgwSV9JMVRKSDFjZkNFUHFiNXFpUGp2X0J4aEoyMGFpVXc1SnM3aHJGNFZDb1lwbVFCSW9RM3B1MWNvM3FtY1h6M0FRWTRBTTVvMW0xeDVDdm5TSXllc3lhaVFZVWxGelc?oc=5
 - 예능 이어 현실에서도, 박보검, 크리스마스 이브 연탄 봉사 현장 포착 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE5falQ3aC1iSkxSMzZzeHhuSDVEdXdjaWJMTnJZV3BOSF9GeWhtUVlSSzBPcFNmbE0yS2JaUzFqam1kWndabGZZYVVyNTRZakctTko4NEk2QUxKdEZnWkI0eGZyUVFiQkRJc0s1VUdB?oc=5
+- [단독] 김준수, 하니 열애 관련 악플러 ‘고소예정’ (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE03MnJsVFgzSWk2bkJHQ1h5Wm5XSnZwQ2ZVX0FSazNvdlVhMFZLcmQ4U084OWNON0t6Wno4OGRuME05NWt6b0JxbUk4ZG5hRkNxTExjdg?oc=5
 - 드라마 기프트, 야구 성장 서사 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE9iN3owOUhqSjFDWFMwajZVb0l6azRaOGd4cy1xR0NhRnFlQVBmQlR5UnhFb1FDWGRoTzZZSjVsQWFTd3FYN0xyUlNfa2RUamM5UW5QcUlrdHBheUtiSzRyUVVfZ3hYZGRxMVMyZkZ1TEJaQQ?oc=5
 - 야별초, 드라마 ‘신의 구슬’ 호송대 이야기로 주목 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YcXJKS2xRYzRSVnp0UGlKTFoyclRxd0I3S2ZwWkhiWU9ydjQ3ZHVaZ3NCRUpheTFuTWZucTdmTUlydDFXSUQxMWJQOA?oc=5
 - 허경환, 예비신부 공개 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFBEXzMwMFJoMHpIZDJWVllhSmI3aEw0SUhOaFZzZ2FaRWs4NTk3VUw4VGFiOUVLZVV4amhqQnBmU2tWU3pySjIzMldBb3JNbnE1OF9BQzRBU3dSYWkxbmhBb1pIOWNrUzRURW9ROUFtTVkyQQ?oc=5
 - ‘혼전임신’ 허경환, 남편·아빠로서 각오..“2027년 더 열심히 할 것” [순간포착] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxPaWVNcUIxRGl0NWwwU1lPc0FPWGtFZnE2dEVhTDZwWlJmVmxIdmYyY256Y3RZbXhnZ3J1XzhvYXVLYkNnbi1zaE1PSWZYLVdIZVp1NFl1dVd0T1NwRk00NG1ibnBKWl9kQjltUTh4akxaSmxyZS1QWnJYblZxNThWTFJjRXBfWFg5Q1pvTjF5SQ?oc=5
 - "현실판 K드라마" 美·中 달군 탄핵 규탄 학생총회 (조선일보) https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzNMR3o0S0d0NElwaVQ0bkNxMGJvYnRxbS11eUpFOHdudFRqRjFNY3Y2cTlsbzdqSXZmLVhlTkRvVVJwQi1qZHFjNWRQQnJJVkhtazFyQmhOOXQtUWZMcXF0dGEzcHhkQzhOdVBxb1YzT1B5Zk9ZVk1UajVkT2ptV05UMUtNQ1BPUkJEWDRDVXQ?oc=5
-- ‘기프트’ 김우빈, 한시현과의 첫 약속 지켰다..최고 시청률 8.1% (브레이크뉴스) https://news.google.com/rss/articles/CBMiSEFVX3lxTFAwOWhSRzNfZU5QSTZWd3RzQ0NqeU5zcTZRS3pNWjU2QzFmUmtWZENpcUNFZ2NESWVVR2FXQk1fMENZYXlMREoxZw?oc=5
 - “신난다” 김우빈…기프트 시청률 7.4%까지 (전남일보|진일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE1NZXdwN2prcDF5RUw3LVN3WUZldVZ3M0lNY0taMlBrR1NjOGVIbmUwTU16aE1WTDlKdWtqellVWTNpUi1jMC0zNS1QbGo3Q2pqMkVZYjMwOUJ0SVJNZUljTFdHS1lUUzlsNm52OC1xbw?oc=5
 - [중국 특징주] 中 AI 숏드라마 시장 1600% 급성장…수혜 테마 주목 (뉴스핌) https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IZmxvbzlXZm1ZWnVGTlRaMjRJTFcxUDRZbzNwaEJxdlF4d0p3d2YtektrQUxuN0NveGIwYTdmaXROQm1Oc1E2MmxROWhINFF0QU9wTi1BMEkwUVVD?oc=5
 - 子열애 모른다더니? 허경환母, 예비며느리 '엄마' 호칭에 "첫 만남부터" 기특 (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xeG9MQ2duNlhmXzk2eGJhME9hcnRKWk1oal9ENWFXbnhTR0k1NS1ZX21TMXhLQ0F3aWN4ZUdZSjVLdDFsbmxaeVd2OGV6S1l0T25QdQ?oc=5

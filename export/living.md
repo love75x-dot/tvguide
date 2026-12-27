@@ -1,11 +1,11 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-28 04:36 (한국 시간)
+갱신: 2026-12-28 05:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 33건) · 많이 다룬 방향: 절약, 방법
-- **김장** (계절 살림, 기사 17건)
+- **난방** (계절 살림, 기사 34건) · 많이 다룬 방향: 절약, 방법
+- **김장** (계절 살림, 기사 18건)
 - **보일러** (계절 살림, 기사 13건) · 많이 다룬 방향: 절약, 방법
 - **전기요금** (생활비·절약, 기사 13건) · 많이 다룬 방향: 절약, 주의
-- **동파** (계절 살림, 기사 7건) · 많이 다룬 방향: 주의, 방법
+- **동파** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의, 방법
 - **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 추천, 절약
 - **관리비** (생활비·절약, 기사 3건)
 - **먼지** (청소·세탁, 기사 3건) · 많이 다룬 방향: 방법
@@ -34,6 +34,8 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- 실외기 한 대로… 삼성전자, 냉방· 난방 ·온수의 경계 허물다 (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/28/20261228032002?wlog_tag3=naver
+- 전북 순창농협·주부봉사단, 김장 김치 담가 영농회 나눔 (nongmin.com) https://www.nongmin.com/article/20261223500450
 - “뚜껑 안쪽 눈금, 어디에 맞출까?” 액체세제는 표준사용량부터 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431851
 - 동자동 쪽방촌 빨래 터와 서울시 이동세탁차는 다른 사업 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431788
 - [위키 꿀팁 ] 다 쓴 '치약 상자' 접어 보세요…핀셋·줄자가 제자리를 찾... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186793
@@ -52,5 +54,3 @@
 - '냉부해' 장윤정, 집에 냉장고 만 5대 "선물 감당 안 돼"…도경완과 식성... (stoo.com) http://www.stoo.com/article.php?aid=110570759488
 - 장윤정, 집에 냉장고 만 무려 5대…선물 보관용까지 따로 "감당 안 돼서"... (xportsnews.com) https://www.xportsnews.com/article/2232870
 - 박찬대 인천시장, 공공 요금 은 묶고 착한가격업소 지원은 늘리고…물가... (fieldnews.kr) http://www.fieldnews.kr/news/articleView.html?idxno=34238
-- 밀양시, 내년 14억 투입 재생에너지 보급 확대 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589771
-- 허경환, 예비 신부 최초 공개+신혼집 셀프 인테리어 까지 '착착' ('미우새... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122721384764427

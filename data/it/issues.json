@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:36:53.474311+09:00",
+ "updated": "2026-12-28T05:10:55.203086+09:00",
  "all": [
   {
    "name": "개인정보 유출",
@@ -42,34 +42,70 @@
    "count": 77,
    "items": [
     {
-     "title": "해킹 사고대응팀, 법률-기술 결합 24시간 대응",
-     "link": "https://www.donga.com/news/Society/article/all/20261226/135264196/2",
-     "t": "2026-12-28T04:33:00+09:00",
+     "title": "삼성전자 보고서 46쪽에 새로 쓴 '세 줄'...협력사 해킹 뒤 인증서 관리...",
+     "link": "https://www.insight.co.kr/news/587623",
+     "t": "2026-12-28T05:04:00+09:00",
+     "by": "insight.co.kr"
+    },
+    {
+     "title": "AI로는 해킹 100% 못 막는다…뚫려도 버티는 ‘사이버 복원력’ 키워야",
+     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293880.html",
+     "t": "2026-12-28T05:02:00+09:00",
+     "by": "hani.co.kr"
+    },
+    {
+     "title": "[사설] AI 해킹 갈수록 극성, 비상대응 지침 검토할 만하다",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01397286645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-28T05:02:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "예가람저축銀, 해킹 피해 고객에 금리 혜택 검토...금융권 보상책 고심",
+     "link": "https://www.fnnews.com/news/202612252144172336",
+     "t": "2026-12-28T05:01:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "금융권 줄줄이 해킹 당하는데…'매출 3% 과징금' 입법은 해 넘기나",
+     "link": "https://www.news1.kr/finance/general-finance/6399429",
+     "t": "2026-12-28T05:00:00+09:00",
+     "by": "news1.kr"
+    }
+   ]
+  },
+  {
+   "name": "HBM4E",
+   "count": 26,
+   "items": [
+    {
+     "title": "이번엔 SK가 HBM4E 8단 첫 양산",
+     "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/28/20261228030002?wlog_tag3=naver",
+     "t": "2026-12-28T05:03:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "삼전닉스, 7세대 AI메모리 ‘HBM4E’ 패권전쟁 본격화",
+     "link": "https://www.donga.com/news/Economy/article/all/20261227/135272782/2",
+     "t": "2026-12-28T00:32:00+09:00",
      "by": "donga.com"
     },
     {
-     "title": "네이버클라우드 해킹 , 공공기관 200곳 영향권",
-     "link": "https://www.donga.com/news/Economy/article/all/20261227/135273271/2",
-     "t": "2026-12-28T04:32:00+09:00",
-     "by": "donga.com"
+     "title": "삼성 추격에 ‘맞불’… 하이닉스, 7세대 HBM4E 양산 시작",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/28/2WDVIPBJSVFNHMXPIRJSOKE5PQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-28T00:32:00+09:00",
+     "by": "chosun.com"
     },
     {
-     "title": "해킹 -디지털자산 등 금융권 ‘새 리스크’ 대응",
-     "link": "https://www.donga.com/news/Society/article/all/20261226/135264225/2",
-     "t": "2026-12-28T04:32:00+09:00",
-     "by": "donga.com"
+     "title": "HBM4E 양산 본격화… 한미반도체·한화비전 수혜 '정조준'",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518057",
+     "t": "2026-12-28T00:00:00+09:00",
+     "by": "pinpointnews.co.kr"
     },
     {
-     "title": "토스 외부업체 해킹 …계열사·제휴사 임직원 정보 유출",
-     "link": "https://biz.sbs.co.kr/article_hub/20000355170?division=NAVER",
-     "t": "2026-12-28T03:56:00+09:00",
-     "by": "biz.sbs.co.kr"
-    },
-    {
-     "title": "토스도 뚫렸다···외부 보안업체 해킹 에 임직원·제휴사 4500명 정보 유...",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163561",
-     "t": "2026-12-28T02:30:00+09:00",
-     "by": "smartbizn.com"
+     "title": "하이닉스 ‘HBM4E 8단’ 양산 돌입… 7세대 HBM 경쟁 치열",
+     "link": "https://www.kmib.co.kr/article/20261227501340",
+     "t": "2026-12-27T23:32:00+09:00",
+     "by": "kmib.co.kr"
     }
    ]
   },
@@ -110,45 +146,15 @@
    ]
   },
   {
-   "name": "HBM4E",
-   "count": 25,
-   "items": [
-    {
-     "title": "삼전닉스, 7세대 AI메모리 ‘HBM4E’ 패권전쟁 본격화",
-     "link": "https://www.donga.com/news/Economy/article/all/20261227/135272782/2",
-     "t": "2026-12-28T00:32:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "삼성 추격에 ‘맞불’… 하이닉스, 7세대 HBM4E 양산 시작",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/28/2WDVIPBJSVFNHMXPIRJSOKE5PQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-28T00:32:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "HBM4E 양산 본격화… 한미반도체·한화비전 수혜 '정조준'",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518057",
-     "t": "2026-12-28T00:00:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "하이닉스 ‘HBM4E 8단’ 양산 돌입… 7세대 HBM 경쟁 치열",
-     "link": "https://www.kmib.co.kr/article/20261227501340",
-     "t": "2026-12-27T23:32:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "SK하이닉스, 세계 첫 'HBM4E 8단' 양산 돌입",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437186",
-     "t": "2026-12-27T20:16:00+09:00",
-     "by": "dailysportshankook.co.kr"
-    }
-   ]
-  },
-  {
    "name": "모두",
    "count": 28,
    "items": [
+    {
+     "title": "모두의 AI , 오답 잡고 기능 확장한다",
+     "link": "https://www.seoul.co.kr/news/economy/IT/2026/12/28/20261228031002?wlog_tag3=naver",
+     "t": "2026-12-28T05:03:00+09:00",
+     "by": "seoul.co.kr"
+    },
     {
      "title": "‘세차장까지 걸어갈까’ 등 질문에 대한 답변 오류…“‘모두의 AI ' 서...",
      "link": "https://www.busan.com/view/busan/view.php?code=2026122717593618075",
@@ -172,19 +178,19 @@
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725522",
      "t": "2026-12-27T19:26:00+09:00",
      "by": "digitaltoday.co.kr"
-    },
-    {
-     "title": "'세차장에 걸어가라고?' 황당 오류...'모두의 AI ' 대폭개선",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270063&t=NN",
-     "t": "2026-12-27T19:11:00+09:00",
-     "by": "wowtv.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 22,
+   "count": 23,
    "items": [
+    {
+     "title": "“혹시 D램 당근이세요?”…반도체 큰손들이 되팔기에 나선 이유",
+     "link": "https://www.etoday.co.kr/news/view/2665064",
+     "t": "2026-12-28T05:00:00+09:00",
+     "by": "etoday.co.kr"
+    },
     {
      "title": "“메모리값 올라 테슬라 AI4 원가 2배”..AI 반도체 부품 난 심화!",
      "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63566",
@@ -208,12 +214,6 @@
      "link": "https://www.mhns.co.kr/news/articleView.html?idxno=773824",
      "t": "2026-12-27T23:32:00+09:00",
      "by": "mhns.co.kr"
-    },
-    {
-     "title": "삼성전자 반도체 협력사 해킹 … 개인정보 1600건 유출",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270069&t=NN",
-     "t": "2026-12-27T22:28:00+09:00",
-     "by": "wowtv.co.kr"
     }
    ]
   }

@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-28T04:36:53.474311+09:00",
+ "updated": "2026-12-28T05:10:55.203086+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 33,
+   "count": 34,
    "angles": [
     "절약",
     "방법"
    ],
    "items": [
+    {
+     "title": "실외기 한 대로… 삼성전자, 냉방· 난방 ·온수의 경계 허물다",
+     "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/28/20261228032002?wlog_tag3=naver",
+     "t": "2026-12-28T05:04:00+09:00",
+     "by": "seoul.co.kr"
+    },
     {
      "title": "[발언대] 난방 용품 속 작은 불씨, 방심하면 큰 재앙",
      "link": "https://www.kwnews.co.kr/article/20261125500390",
@@ -33,21 +39,21 @@
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2035476",
      "t": "2026-12-27T18:52:00+09:00",
      "by": "m-i.kr"
-    },
-    {
-     "title": "삼성전자, 실외기 한 대로 냉방·바닥 난방 ·급탕 제공 'EHS 올인원' 국내...",
-     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3175873",
-     "t": "2026-12-27T15:56:00+09:00",
-     "by": "ttlnews.com"
     }
    ]
   },
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 17,
+   "count": 18,
    "angles": [],
    "items": [
+    {
+     "title": "전북 순창농협·주부봉사단, 김장 김치 담가 영농회 나눔",
+     "link": "https://www.nongmin.com/article/20261223500450",
+     "t": "2026-12-28T05:02:00+09:00",
+     "by": "nongmin.com"
+    },
     {
      "title": "[세계의 식탁⑮] 캄보디아판 김장 철…생선 120kg 사들이는 이유",
      "link": "https://www.g-enews.com/view.php?ud=202612271931229295c80e3d9589_1",
@@ -70,12 +76,6 @@
      "title": "완주지역자활센터 일자리부터 김장 ·주거 개선까지",
      "link": "https://sjbnews.com/news/news.php?number=896420",
      "t": "2026-12-27T18:09:00+09:00",
-     "by": "sjbnews.com"
-    },
-    {
-     "title": "고창군 여성자원활동센터 외 6개 단체, 3일간 ‘사랑의 김장 ·떡 나눔’...",
-     "link": "https://sjbnews.com/news/news.php?number=896404",
-     "t": "2026-12-27T18:08:00+09:00",
      "by": "sjbnews.com"
     }
    ]
@@ -165,7 +165,7 @@
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 7,
+   "count": 6,
    "angles": [
     "주의",
     "방법"

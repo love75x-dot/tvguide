@@ -1,23 +1,27 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-28 04:36 (한국 시간)
+갱신: 2026-12-28 05:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 41건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
+- **혈당** (질환·증상, 기사 42건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
 - **독감** (질환·증상, 기사 15건)
 - **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은
 - **다이어트** (운동·생활, 기사 6건)
 - **면역력** (질환·증상, 기사 6건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
-- **단백질** (영양제, 기사 5건)
 - **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 - **염증** (질환·증상, 기사 4건)
 - **유산균** (영양제, 기사 4건)
 - **콜레스테롤** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 에 좋은
 - **노로바이러스** (질환·증상, 기사 3건)
+- **단백질** (영양제, 기사 3건)
 - **대장암** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 먹는 법
 - **비타민D** (영양제, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 혈당 캐치9988 참가자 60% ‘ 혈당 감소’ (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/28/20261228018002?wlog_tag3=naver
+- 아직 젊은데 췌장암이라니... 비만 아니어도 과체중이면 발병위험 39% 높... (segye.com) https://www.segye.com/newsView/20261228500503?OutUrl=naver
+- ‘체중 문제’ 겪는 아동, 아침에 ‘이런 공통점’ 보였다… 뭐야? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401910.html
+- 글로벌 RSV 예방시장 커지는데⋯SK바사·유바이오, 국산화 속도 낼까 (etoday.co.kr) https://www.etoday.co.kr/news/view/2664522
 - 나이 들수록 ‘어디에 사느냐’ 중요… 뇌 건강 에 좋은 동네 특징은 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402735.html
 - “짜게 먹는 것보다 위험할지도”… 과일 안 먹는 사람, 주의 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302232.html
 - 대웅제약, 제6회 4D 심포지엄 개최…당뇨병 맞춤 치료 전략 논의 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217419
@@ -44,7 +48,3 @@
 - 채소·과일 잘 챙겨 먹는 한국인, 10년 새 38% → 24%로 ‘뚝’ 떨어진 ... (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/24/20261224500285?wlog_tag3=naver
 - 새해 다이어트, 매일 체중계 오른 294명은 2년 뒤 달랐다…기준은 '주 0... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855593
 - 잠드는 시간 불규칙한 사람, 파킨슨병 위험 높다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401892.html
-- JTH '2026년 최다 다운로드 7위' 종설…혈우병 유전자치료 "투여 후 관리... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46517
-- [한국보건산업진흥원 2026년 창업도약패키지 선정기업] 노화 관련 질환... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612262713d
-- [한국보건산업진흥원 2026년 창업도약패키지 선정기업] 동맥경화 치료제... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612262707d
-- 군포시 산본보건지소, 심뇌혈관 예방 ·AI 건강관리 성과 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726848

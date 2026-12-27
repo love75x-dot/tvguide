@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T04:36:53.474311+09:00",
+ "updated": "2026-12-28T05:10:55.203086+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 41,
+   "count": 42,
    "angles": [
     "효능",
     "먹는 법",
@@ -12,6 +12,12 @@
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "혈당 캐치9988 참가자 60% ‘ 혈당 감소’",
+     "link": "https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/28/20261228018002?wlog_tag3=naver",
+     "t": "2026-12-28T05:02:00+09:00",
+     "by": "seoul.co.kr"
+    },
     {
      "title": "한 김 식히면 혈당 관리 에 좋다더니… ‘이 밥’은 소용 없다",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402476.html",
@@ -35,12 +41,6 @@
      "link": "http://www.dtnews24.com/news/articleView.html?idxno=818989",
      "t": "2026-12-27T18:26:00+09:00",
      "by": "dtnews24.com"
-    },
-    {
-     "title": "손목닥터9988, 당뇨병 전단계 시민 식후 혈당 확인했더니…10명 중 6명 공...",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114917",
-     "t": "2026-12-27T18:19:00+09:00",
-     "by": "kizmom.com"
     }
    ]
   },
@@ -287,44 +287,6 @@
    ]
   },
   {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "“단백질·탄수화물 한번에 챙긴다”… 강민경이 먹은 ‘세 가지 식품’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302066.html",
-     "t": "2026-12-27T08:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "리만코리아, 식물성 단백질 ‘핏 쉐이크 스틱’ 리뉴얼 출시…휴대성·...",
-     "link": "https://www.segye.com/newsView/20261225502791?OutUrl=naver",
-     "t": "2026-12-26T05:54:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "우울증 환자 뇌, 단백질 '양' 아닌 '결합 방식' 달랐다",
-     "link": "https://www.dongascience.com/news/view/81584",
-     "t": "2026-12-25T08:01:00+09:00",
-     "by": "dongascience.com"
-    },
-    {
-     "title": "아침마다 삶은 달걀 2개 먹었는데…단백질 부족하다고?",
-     "link": "https://www.segye.com/newsView/20261225500650?OutUrl=naver",
-     "t": "2026-12-25T05:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "아침마다 삶은 달걀 2개 먹었는데…단백질 63%만 채웠다",
-     "link": "https://www.segye.com/newsView/20261225500650?OutUrl=naver",
-     "t": "2026-12-25T05:02:00+09:00",
-     "by": "segye.com"
-    }
-   ]
-  },
-  {
    "name": "우울증",
    "kind": "질환·증상",
    "count": 5,
@@ -486,6 +448,32 @@
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309740",
      "t": "2026-12-26T11:14:00+09:00",
      "by": "topstarnews.net"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "“단백질·탄수화물 한번에 챙긴다”… 강민경이 먹은 ‘세 가지 식품’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302066.html",
+     "t": "2026-12-27T08:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "리만코리아, 식물성 단백질 ‘핏 쉐이크 스틱’ 리뉴얼 출시…휴대성·...",
+     "link": "https://www.segye.com/newsView/20261225502791?OutUrl=naver",
+     "t": "2026-12-26T05:54:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "우울증 환자 뇌, 단백질 '양' 아닌 '결합 방식' 달랐다",
+     "link": "https://www.dongascience.com/news/view/81584",
+     "t": "2026-12-25T08:01:00+09:00",
+     "by": "dongascience.com"
     }
    ]
   },

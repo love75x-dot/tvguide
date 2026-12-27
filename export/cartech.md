@@ -1,18 +1,18 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-28 04:36 (한국 시간)
+갱신: 2026-12-28 05:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **자율주행** (언론사 39곳)
    - [단독] 로보택시끼리 '위험 운전자 정보' 공유…' 자율주행 차 위험 예측... http://www.bizwnews.com/news/articleView.html?idxno=156386
    - 美 테슬라, 완전 자율주행 차 '사이버캡' 첫 개인 고객 인도 https://www.irobotnews.com/news/articleView.html?idxno=50291
    - [공유+] 우버-위라이드, 자율주행 협력 런던으로 확대 http://www.biztribune.co.kr/news/articleView.html?idxno=365141
 2. **현대차** (언론사 30곳)
+   - ［자동차 인사이드］비야디, 300만 대 무료 OTA 착수… 현대차 SDV 변수 https://www.g-enews.com/view.php?ud=2026122804435331902bd56fbc3c_1
    - [기자수첩] 현대차, ‘달콤한 옵션의 추억’ 잊으라 https://www.fntimes.com/html/view.php?ud=20261224220501536dd55077bc2_18
    - 현대차 하이브리드 질주…2030년 영업이익률 9% 넘는다 [스타즈IR] https://www.sedaily.com/article/20131362?ref=naver
-   - 웨이모 로보택시 5배 늘려…현대차 아이오닉5 판매 확대 수혜 [스타즈IR... https://www.sedaily.com/article/20131346?ref=naver
-3. **전기차** (언론사 24곳)
+3. **전기차** (언론사 25곳)
+   - [2026결산-⑧배터리] LG·삼성·SK, 전기차 서 'ESS'로…성장축 이동 https://www.shinailbo.co.kr/news/articleView.html?idxno=5099247
+   - 中 전기차 NIO… 커피 한잔 마실 시간에 배터리를 바꾼다 [중국 레드테크... https://weekly.chosun.com/news/articleView.html?idxno=61104
    - 신안군, 전기차 보조금 군비 추가 투입... 대기 신청자 14명 추가 지원 http://www.bizwnews.com/news/articleView.html?idxno=156573
-   - 中 전기차 재고 106만대… '밀어내기 수출' 에 韓 안방 내줄라 https://www.fnnews.com/news/202612271817536356
-   - 수입 전기차 공세에 국산차 ‘주춤’…연말 신차 효과로 반등 채비 https://www.yeongnam.com/web/view.php?key=20261227022228137
 4. **선물 사러** (언론사 12곳)
    - “성탄절 선물 사러 갔는데”…장흥서 화마로 세 남매 숨져 http://www.jndn.com/article.php?aid=1798363213445667005
    - “못 보내” 장흥 3남매 엄마의 절규…성탄 선물 사러 간 틈에 https://www.hani.co.kr/arti/area/honam/1293830.html
@@ -54,30 +54,39 @@
    - 일본, 올해 개인정보 유출 우려 6억3,792만 건…1년 새 19배 폭증 https://www.jemin.com/news/articleView.html?idxno=855618
    - 크릭앤리버엔터테인먼트, 개인정보 유출···비밀번호·주민번호 암호... https://www.nbntv.co.kr/news/articleView.html?idxno=4029758
 2. **해킹** (언론사 77곳)
-   - 해킹 사고대응팀, 법률-기술 결합 24시간 대응 https://www.donga.com/news/Society/article/all/20261226/135264196/2
-   - 네이버클라우드 해킹 , 공공기관 200곳 영향권 https://www.donga.com/news/Economy/article/all/20261227/135273271/2
-   - 해킹 -디지털자산 등 금융권 ‘새 리스크’ 대응 https://www.donga.com/news/Society/article/all/20261226/135264225/2
-3. **씽큐 프로** (언론사 16곳)
+   - 삼성전자 보고서 46쪽에 새로 쓴 '세 줄'...협력사 해킹 뒤 인증서 관리... https://www.insight.co.kr/news/587623
+   - AI로는 해킹 100% 못 막는다…뚫려도 버티는 ‘사이버 복원력’ 키워야 https://www.hani.co.kr/arti/economy/economy_general/1293880.html
+   - [사설] AI 해킹 갈수록 극성, 비상대응 지침 검토할 만하다 https://www.edaily.co.kr/News/Read?newsId=01397286645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+3. **HBM4E** (언론사 26곳)
+   - 이번엔 SK가 HBM4E 8단 첫 양산 https://www.seoul.co.kr/news/economy/industry/2026/12/28/20261228030002?wlog_tag3=naver
+   - 삼전닉스, 7세대 AI메모리 ‘HBM4E’ 패권전쟁 본격화 https://www.donga.com/news/Economy/article/all/20261227/135272782/2
+   - 삼성 추격에 ‘맞불’… 하이닉스, 7세대 HBM4E 양산 시작 https://www.chosun.com/economy/tech_it/2026/12/28/2WDVIPBJSVFNHMXPIRJSOKE5PQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+4. **씽큐 프로** (언론사 16곳)
    - LG, 건물 가전 AI 관리 ‘씽큐 프로’ 내달 국내 출시 https://www.donga.com/news/Economy/article/all/20261227/135272778/2
    - [Biz & Now] LG전자 AI 홈솔루션 ‘씽큐 프로’ 내달 출시 https://www.joongang.co.kr/article/25491141
    - [전자] LG '씽큐 프로' 북미 2천500가구 공급…삼성 'EHS 올인원' 국내 출... https://www.webeconomy.co.kr/news/articleView.html?idxno=2431268
-4. **HBM4E** (언론사 25곳)
-   - 삼전닉스, 7세대 AI메모리 ‘HBM4E’ 패권전쟁 본격화 https://www.donga.com/news/Economy/article/all/20261227/135272782/2
-   - 삼성 추격에 ‘맞불’… 하이닉스, 7세대 HBM4E 양산 시작 https://www.chosun.com/economy/tech_it/2026/12/28/2WDVIPBJSVFNHMXPIRJSOKE5PQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - HBM4E 양산 본격화… 한미반도체·한화비전 수혜 '정조준' https://www.pinpointnews.co.kr/news/articleView.html?idxno=518057
 5. **모두** (언론사 28곳)
+   - 모두의 AI , 오답 잡고 기능 확장한다 https://www.seoul.co.kr/news/economy/IT/2026/12/28/20261228031002?wlog_tag3=naver
    - ‘세차장까지 걸어갈까’ 등 질문에 대한 답변 오류…“‘모두의 AI ' 서... https://www.busan.com/view/busan/view.php?code=2026122717593618075
    - [데스크시각] '모두의 AI ' 정책 설계, 기업 부담만 키운다 https://www.bloter.net/news/articleView.html?idxno=682337
-   - '모두의 AI ' 황당 답변 바로잡고 서비스 개선…"서버증설·실행 강화" https://view.asiae.co.kr/article/2026122719281825294
-6. **반도체** (언론사 22곳)
+6. **반도체** (언론사 23곳)
+   - “혹시 D램 당근이세요?”…반도체 큰손들이 되팔기에 나선 이유 https://www.etoday.co.kr/news/view/2665064
    - “메모리값 올라 테슬라 AI4 원가 2배”..AI 반도체 부품 난 심화! https://www.dailycar.co.kr/content/news.html?type=view&autoId=63566
    - AI 데이터센터 키우는 SK텔레콤… 반도체 ·전력기기 업계 도 수혜 기대 https://www.pinpointnews.co.kr/news/articleView.html?idxno=517981
-   - AI 주도 산타 랠리, 새해에도 이어질까…국내 반도체 ·전력기기 수혜주... https://www.pinpointnews.co.kr/news/articleView.html?idxno=518055
 
 ## 최근 자동차·오토바이 소식
+- BYD 돌풍 속 내년 ‘ 신차 대전’… 코나·스포티지 세대교체 ‘맞불’ (seoul.co.kr) https://www.seoul.co.kr/news/economy/car/2026/12/28/20261228032004?wlog_tag3=naver
+- 소방차 한 대 받는데 4년…1.5억 달러 쏟아붓고도 생산 줄어든 미국 공... (g-enews.com) https://www.g-enews.com/view.php?ud=202612271923197725fda4f5ab74_1
+- [2026 완성차 5사 성적표/②]기아, 94조 매출·PBV 선점에 빛난 '펀더멘털... (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=122110
+- FSD 검증한 네덜란드 “생산지 차이 없다”…韓 심사 단축되나 (joongang.co.kr) https://www.joongang.co.kr/article/25491188
+- [2026결산-⑧배터리] LG·삼성·SK, 전기차 서 'ESS'로…성장축 이동 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5099247
+- 中 전기차 NIO… 커피 한잔 마실 시간에 배터리를 바꾼다 [중국 레드테크... (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61104
+- 삼전·SK하닉 부진에 가려진 상승장…코스피 10종목 중 7종목 올랐다 (etoday.co.kr) https://www.etoday.co.kr/news/view/2665329
+- ［자동차 인사이드］비야디, 300만 대 무료 OTA 착수… 현대차 SDV 변수 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122804435331902bd56fbc3c_1
 - "얼굴 가렸다" 입증 못 한 메타…네덜란드, 'AI안경 금지' 판결 보니 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01256246645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 비전 넘어 수익… 걸음 빨라진 '아틀라스' (mt.co.kr) https://www.mt.co.kr/industry/2026/12/28/2026122719075616300
 - 반도체 수출전망 밝지만… (mt.co.kr) https://www.mt.co.kr/economy/2026/12/28/2026122719445789392
+- 수출 사상 첫 1조달러, 반도체 전망 밝지만…양극화 '우려' (mt.co.kr) https://www.mt.co.kr/economy/2026/12/28/2026122719445789392
 - [휴머노이드 변신 ②] 삼성·LG 휴머노이드 출격 채비…영구자석 11월 수... (g-enews.com) https://www.g-enews.com/view.php?ud=202612271731125985fbbec65dfb_1
 - ［통상인사이드］브라질, 내년부터 車부품 관세 감면 100점제 도입…40점... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122722132137862bd56fbc3c_1
 - 日 운전대 없는 자동차 허용…테슬라 사이버캡 진출 문턱 낮아진다 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122717484266129a1f309431_1
@@ -86,34 +95,25 @@
 - [단독] 로보택시끼리 '위험 운전자 정보' 공유…' 자율주행 차 위험 예측... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156386
 - 美 테슬라, 완전 자율주행 차 '사이버캡' 첫 개인 고객 인도 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50291
 - [뉴스이슈&비즈] 밀려오는 중국차에 맞설 내년 현대·기아, KGM 대표차는 (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=83041
-- [2026년 전기신문 10대 뉴스] 발전 5사 통합·전력망·ESS가 흔든 한 해…... (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376667
-- [뉴스룸에서] 중국의 로봇 무기화 (kmib.co.kr) https://www.kmib.co.kr/article/20261227501187
-- 日 르네사스, 로봇 스타트업 '아톰'과 휴머노이드용 반도체 개발 나선다 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50275
-- 화낙, 고정밀 가공용 로봇 공개 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50286
-- 뜨거운 고객 만족 경쟁… 11개 업종, 1위 바뀌어 (chosun.com) https://www.chosun.com/economy/industry-company/2026/12/28/B4ERRWIVHVDDVAJTHYLSLZKKTU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 내년 코나·스포티지 신차 출격… 젊은 층 ‘첫차 수요’ 선점 나선다 (chosun.com) https://www.chosun.com/economy/auto/2026/12/28/O4PKW46GOFAVVIG3FVEMT4RC6M/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 새해 국산차 ‘ 신차 대전’… 코나-스포티지-렉스턴 등 출격 (donga.com) https://www.donga.com/news/Economy/article/all/20261227/135272768/2
-- 빅터빌서 차량 정면충돌…70대 남녀 2명 사망·3명 부상 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513880
-- “메모리값 올라 테슬라 AI4 원가 2배”..AI 반도체 부품난 심화! (dailycar.co.kr) https://www.dailycar.co.kr/content/news.html?type=view&autoId=63566
 
 ## 최근 IT 소식
+- 삼성전자 보고서 46쪽에 새로 쓴 '세 줄'...협력사 해킹 뒤 인증서 관리... (insight.co.kr) https://www.insight.co.kr/news/587623
+- 모두의 AI , 오답 잡고 기능 확장한다 (seoul.co.kr) https://www.seoul.co.kr/news/economy/IT/2026/12/28/20261228031002?wlog_tag3=naver
+- 이번엔 SK가 HBM4E 8단 첫 양산 (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/28/20261228030002?wlog_tag3=naver
+- [경제 단신] AI 플랫폼 연동 CU 상품·재고 한눈에 외 (segye.com) https://www.segye.com/newsView/20261227507604?OutUrl=naver
+- “어차피 다 털렸는데” 무기력 부르는 ‘건수 발표’…위험도 기준 세... (hani.co.kr) https://www.hani.co.kr/arti/economy/it/1293886.html
+- AI로는 해킹 100% 못 막는다…뚫려도 버티는 ‘사이버 복원력’ 키워야 (hani.co.kr) https://www.hani.co.kr/arti/economy/economy_general/1293880.html
+- [사설] AI 해킹 갈수록 극성, 비상대응 지침 검토할 만하다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01397286645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [이코노 브리핑] KB금융, 11월까지 생산적금융 25조 외 (segye.com) https://www.segye.com/newsView/20261227507699?OutUrl=naver
+- 예가람저축銀, 해킹 피해 고객에 금리 혜택 검토...금융권 보상책 고심 (fnnews.com) https://www.fnnews.com/news/202612252144172336
+- 금융권 줄줄이 해킹 당하는데…'매출 3% 과징금' 입법은 해 넘기나 (news1.kr) https://www.news1.kr/finance/general-finance/6399429
+- 해커 손에 들어간 인공지능, 빨라진 건 속도일 뿐 수법은 그대로였다 (g-enews.com) https://www.g-enews.com/view.php?ud=202612271656485399fda4f5ab74_1
+- “혹시 D램 당근이세요?”…반도체 큰손들이 되팔기에 나선 이유 (etoday.co.kr) https://www.etoday.co.kr/news/view/2665064
+- [2026결산-⑧배터리] LG·삼성·SK, 전기차서 'ESS'로…성장축 이동 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5099247
+- 작업 표시줄에 펫 잔뜩 키우는 '나노펫' 1월 스팀 출시 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1786431
+- 빅타임 23% ·디파이 앱 20% 급등…알트코인 돈 몰렸다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=518122
+- 픽셀 아트 뱀서라이크 신작 '미시아 와일드 본즈' 내년 출시 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver&gid=1786429
+- 안랩 490% 뛸 때 못 샀다면…전문가 “다음 텐배거 이 종목” (joongang.co.kr) https://www.joongang.co.kr/article/25491169
+- 오픈 AI "정부·기업 공동 안보표준 시급"… AI 산업 판 바뀐다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=518117
+- 비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기 外 [글로... (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355182?division=NAVER
 - 전자주총 시대, 빈틈없는 법률 안전망 짠다 (donga.com) https://www.donga.com/news/Society/article/all/20261226/135264170/2
-- 해킹 사고대응팀, 법률-기술 결합 24시간 대응 (donga.com) https://www.donga.com/news/Society/article/all/20261226/135264196/2
-- 9000피 뚫고 반토막 난 코스피… 美-이란 전쟁에 세계경제 휘청 (donga.com) https://www.donga.com/news/Society/article/all/20261228/135273331/2
-- 네이버클라우드 해킹 , 공공기관 200곳 영향권 (donga.com) https://www.donga.com/news/Economy/article/all/20261227/135273271/2
-- 해킹 -디지털자산 등 금융권 ‘새 리스크’ 대응 (donga.com) https://www.donga.com/news/Society/article/all/20261226/135264225/2
-- 노동부 소속-산하기관 4년간 43만명 개인정보 유출 (donga.com) https://www.donga.com/news/Society/article/all/20261227/135273273/2
-- '증거의 딜레마' AI 안전의 역설…증거를 기다리면 너무 늦는다 (kor.theasian.asia) http://kor.theasian.asia/archives/426574
-- Paribu, 탈취 연관 지갑에 남은 ETH 80% 반환 요구…나머지 20%는 포기하... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186804
-- "얼굴 가렸다" 입증 못 한 메타…네덜란드, 'AI안경 금지' 판결 보니 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01256246645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 비전 넘어 수익… 걸음 빨라진 '아틀라스' (mt.co.kr) https://www.mt.co.kr/industry/2026/12/28/2026122719075616300
-- 코딩보다 동료의 성장…원준석 경기도 팀장이 꿈꾸는 '공직사회 AI 혁신... (etnews.com) https://www.etnews.com/20261227000002
-- [우보세]우리 데이터, 우리 AI 에게 (mt.co.kr) https://www.mt.co.kr/opinion/2026/12/28/2026122216402823211
-- 토스 외부업체 해킹 …계열사·제휴사 임직원 정보 유출 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355170?division=NAVER
-- 일본, 올해 개인정보 유출 우려 6억3,792만 건…1년 새 19배 폭증 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855618
-- [휴머노이드 변신 ②] 삼성·LG 휴머노이드 출격 채비…영구자석 11월 수... (g-enews.com) https://www.g-enews.com/view.php?ud=202612271731125985fbbec65dfb_1
-- 생산 없이 교전에 집중한 RTS '히든 프런트' 정식 출시 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver&gid=1786435
-- [휴머노이드의 변신 ①] 현대차 아틀라스, 98% 해내도 20분마다 도움…... (g-enews.com) https://www.g-enews.com/view.php?ud=202612271727009572fbbec65dfb_1
-- 영국 통신업체 보다폰, 사이버 공격 받아…일부 고객 정보 노출 (voakorea.com) https://www.voakorea.com/a/8240594.html
-- 그록 4.8 소형 후보, 5,000억 파라미터로 46.7점…그록 4.7을 12점 앞선다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186801
-- [단독] 로보택시끼리 '위험 운전자 정보' 공유…'자율주행차 위험 예측... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156386

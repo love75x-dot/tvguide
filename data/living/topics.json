@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:08:59.303615+09:00",
+ "updated": "2026-12-27T19:08:51.134515+09:00",
  "topics": [
   {
    "name": "난방",
@@ -10,6 +10,12 @@
     "방법"
    ],
    "items": [
+    {
+     "title": "대구일마이스터고, 전국대회 상금으로 에너지 취약계층 난방 유 지원",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2035476",
+     "t": "2026-12-27T18:52:00+09:00",
+     "by": "m-i.kr"
+    },
     {
      "title": "삼성전자, 실외기 한 대로 냉방·바닥 난방 ·급탕 제공 'EHS 올인원' 국내...",
      "link": "http://www.ttlnews.com/news/articleView.html?idxno=3175873",
@@ -33,19 +39,13 @@
      "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213679",
      "t": "2026-12-27T13:46:00+09:00",
      "by": "lcnews.co.kr"
-    },
-    {
-     "title": "삼성전자, 보조금 업고 난방 시장 흔든다..EHS 올인원 국내 출시",
-     "link": "https://kpenews.com/View.aspx?No=4375373",
-     "t": "2026-12-27T12:16:00+09:00",
-     "by": "kpenews.com"
     }
    ]
   },
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 19,
+   "count": 17,
    "angles": [],
    "items": [
     {
@@ -124,7 +124,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 12,
+   "count": 11,
    "angles": [
     "절약",
     "주의"
@@ -165,7 +165,7 @@
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 9,
+   "count": 8,
    "angles": [
     "주의",
     "방법"

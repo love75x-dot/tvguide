@@ -1,14 +1,14 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-27 18:08 (한국 시간)
+갱신: 2026-12-27 19:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 40건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
+- **혈당** (질환·증상, 기사 43건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
 - **독감** (질환·증상, 기사 16건)
-- **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
+- **혈압** (질환·증상, 기사 14건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
-- **단백질** (영양제, 기사 6건)
 - **면역력** (질환·증상, 기사 6건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **염증** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **단백질** (영양제, 기사 5건)
 - **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 4건)
 - **유산균** (영양제, 기사 4건)
@@ -18,6 +18,13 @@
 - **대장암** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 먹는 법
 
 ## 최근 24시간 건강 소식
+- 아침 공복에 양배추, 블루베리 함께 먹었더니…염증, 체중에 변화가? (kormedi.com) https://kormedi.com/?p=2932029
+- "위고비·마운자로 쓰면 실명?"… 중증 안과 질환 위험 차이 없어 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71959
+- 서울시 ' 혈당 캐치9988' 참여자 60% 공복 혈당 감소 (breaknews.com) http://www.breaknews.com/1264337
+- 대덕구, 만성질환자 혈압· 혈당 계 무료 대여 (dtnews24.com) http://www.dtnews24.com/news/articleView.html?idxno=818989
+- 덜 먹으면 덜 늙는다?⋯30% 덜 먹인 원숭이, 피부 나이 5년 어려 (kormedi.com) https://kormedi.com/?p=2931986
+- 손목닥터9988, 당뇨병 전단계 시민 식후 혈당 확인했더니…10명 중 6명 공... (kizmom.com) https://www.kizmom.com/news/articleView.html?idxno=114917
+- 새해 첫 운동 다음 날 계단 못 내려간다면…근육통 기준은 '1~3일'이었다 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855556
 - 경남교육청 학교급식연구소 맛봄, 바른 식습관 키웠다 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502623
 - 경상국립대, 투석 환자 일상 챙기는 AI 건강서비스 개발 나선다 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502613
 - [사설]건강검진 75% 적신호, 방치해선 안된다 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1798362443696463018
@@ -41,10 +48,3 @@
 - 대덕구, 혈압· 혈당 계 무료 대여…만성질환 자가 관리 지원 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119934
 - 경기도, 내년 AI 부동산 권리분석 확대…기후 질환 ·돌봄 지원 강화 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5099544
 - [한방칼럼] 예방 접종 후에도 안심할 수 없는 대상포진, 단계별 관리와 ... (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095601
-- 건국대 김주원 교수 연구 팀, 근육 노화 진단 바이오마커 발굴 (dynews.co.kr) https://www.dynews.co.kr/news/articleView.html?idxno=880050
-- 계룡시, 동절기 경로당 찾아가는 ' 건강 활력 UP' 프로그램 운영 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119814
-- 강북구, 서울시 대사증후군관리사업 3년 연속 표창…만성 질환 예방 ·관... (munhwa.com) https://www.munhwa.com/article/11641445?ref=naver
-- “췌장도 휴식 필요해요”… 혈당, 체중 관리에 최악의 생활 습관은? (kormedi.com) https://kormedi.com/?p=2931985
-- 속초시, 속초의료원 속초시 정신건강복지센터 위.수탁운영 (mbceg.co.kr) https://www.mbceg.co.kr/post/143334
-- 국채보상 운동 120주년·단재 순국 90주기 특별전 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=565881
-- 변기에 앉아 무심코 ‘힘’ 줬다간 큰일…1시간 동안 뇌내출혈 위험 37.... (sedaily.com) https://www.sedaily.com/article/20131273?ref=naver

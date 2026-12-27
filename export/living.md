@@ -1,11 +1,11 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-27 18:08 (한국 시간)
+갱신: 2026-12-27 19:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 33건) · 많이 다룬 방향: 절약, 방법
-- **김장** (계절 살림, 기사 19건)
+- **김장** (계절 살림, 기사 17건)
 - **보일러** (계절 살림, 기사 12건) · 많이 다룬 방향: 절약, 방법
-- **전기요금** (생활비·절약, 기사 12건) · 많이 다룬 방향: 절약, 주의
-- **동파** (계절 살림, 기사 9건) · 많이 다룬 방향: 주의, 방법
+- **전기요금** (생활비·절약, 기사 11건) · 많이 다룬 방향: 절약, 주의
+- **동파** (계절 살림, 기사 8건) · 많이 다룬 방향: 주의, 방법
 - **먼지** (청소·세탁, 기사 4건) · 많이 다룬 방향: 방법
 - **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 추천, 절약
 - **정리** (정리·수납, 기사 3건) · 많이 다룬 방향: 방법
@@ -34,6 +34,8 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- 대구일마이스터고, 전국대회 상금으로 에너지 취약계층 난방 유 지원 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2035476
+- 커피만 먹고 귀가, 텅 빈 동네술집...고가 메뉴도 불티, 꽉 찬 검증 맛집 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01872886645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 축제 수익금에 겨울 이불까지, 거창군 연말 나눔 이어져 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502562
 - 창녕군, 안정적인 상하수도 서비스 위해 요금 인상 추진 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502700
 - 완주지역자활센터 일자리부터 김장 ·주거 개선까지 (sjbnews.com) https://sjbnews.com/news/news.php?number=896420
@@ -52,5 +54,3 @@
 - [벼랑 끝 고령 1인가구] 아파도, 돈 떨어져도 ‘혼자’ (segyebiz.com) http://www.segyebiz.com/newsView/20261227506173?OutUrl=naver
 - 충남 공주소방서, 한파 대비 화목보일러 안전관리 해야 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119803
 - “ 난방 이 잠시 멈췄어요”…히트펌프 제상 운전의 원리 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431430
-- “홈에 물기가 남네”…욕실 발판 뒤집어 닦아 말리기 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431429
-- 삼성전자, 히트펌프 'EHS 올인원' 국내 출시…냉 난방 공조 전기화 박차 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213679

@@ -1,44 +1,44 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-27 18:08 (한국 시간)
+갱신: 2026-12-27 19:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 34곳)
-   - 공항· 철도 최상위 계획 연내 확정 고시 예정 http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261227&SEQUENCE=0111
-   - ‘고흥-광주 30분대’…미래 100년 교통인프라 구축 청신호 http://www.kjdaily.com/article.php?aid=1798360876696441008
-   - 광명시 '수색~광명' 고속 철도 기본설계 착수 가시화 https://www.newspim.com/news/view/20261227000162
-2. **부동산 호재** (언론사 15곳)
-   - 경남도, 재개발 ·재건축 표준정관 제정 http://www.gndomin.com/news/articleView.html?idxno=502605
-   - 송파구, 마천2구역 재개발 사업 조합설립인가 신청 3일 만에 처리 https://www.cnbizm.com/news/articleView.html?idxno=326092
-   - 광주 최대 신가동 재개발 '래미안' 입성 여부…29일 판가름 https://www.namdonews.com/news/articleView.html?idxno=933244
+1. **도로·교통·철도 호재** (언론사 31곳)
+   - 2기 신도시 교통난 장기화… 사업비 6조 미집행 [헛도는 신도시 교통] https://www.fnnews.com/news/202612271823424896
+   - 교통분담금 1900만원 냈는데… KTX역 가기도 힘든 평택고덕 [헛도는 신도... https://www.fnnews.com/news/202612271820101597
+   - ‘강진~광주 고속도로 개통 ’ 관광버스 퍼레이드 눈길 http://www.jndn.com/article.php?aid=1798363059445641109
+2. **부동산 호재** (언론사 16곳)
+   - 낡은 택지지구 대수술…대구 도시공간 재편 본격화 https://www.idaegu.com/news/articleView.html?idxno=667985
+   - 인천 내항 물류길 끊는 재개발 … 철강 수출업계 발등의 불 https://www.kyeongin.com/article/1777634
+   - 2기 신도시 교통난 장기화… 사업비 6조 미집행 [헛도는 신도시 교통] https://www.fnnews.com/news/202612271823424896
 3. **정책브리핑** (언론사 1곳)
    - 반디돌봄센터 찾은 강유정 장관, "예술인들 마음 놓고 자녀 맡길 수 있도록 시설과 서비스 지속 개선할 것" https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795412&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=
 4. **월급·생활 속 경제** (언론사 30곳)
+   - [기자수첩] 월급 줄 결심 http://www.engdaily.com/news/articleView.html?idxno=24219
    - 칠곡군에 '효도 수당 ' 도입 제안…부모 돌봄 부담 지역사회가 나눈다 https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095688
    - [단독] 전북도공무원노조 위원장 당선인, 선거 앞두고 부당 수령 수당 ... https://www.segye.com/newsView/20261227507673?OutUrl=naver
-   - 초과 모병 성과 홍보했지만... ' 급여 지급' 위태로워진 미군 https://www.hankookilbo.com/news/article/A2026122710430003857?did=NA
 5. **공공기관 이전** (언론사 10곳)
-   - 진주시의회, 경남 홀대 제2차 공공기관 이전 전면 철회 촉구 http://www.gndomin.com/news/articleView.html?idxno=502635
-   - 장성군, 반도체 소부장 산단·공공기관 3곳 이전 등 특별시 지원 건의 https://gj.newdaily.co.kr/site/data/html/2026/12/27/2026122750073.html
-   - 공공기관 이전 경남 홀대에 도민 분노…29일 도청 앞 결집 https://www.newsgn.com/news/articleView.html?idxno=593379
-6. **새해** (언론사 15곳)
-   - [사설] 한은 새해도 ‘금리인상’ 시사, 취약계층 고통 살피길 https://www.hani.co.kr/arti/opinion/editorial/1293845.html
-   - 새해 경기도정 '돋보기'…복지 울타리 더 두텁게 https://www.incheonilbo.com/news/articleView.html?idxno=1340238
-   - 대구 달구벌대종서 31일 제야의 타종…정미년 새해 맞는다 https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095677
-7. **홍성** (언론사 14곳)
+   - 공공기관 이전 후속과제 속도전 필요 http://www.jjn.co.kr/news/articleView.html?idxno=1061104
+   - [사설] 2차 공공기관 이전, 이제는 실행의 시간이다 https://www.jjan.kr/article/20261225500023
+   - 충청권 공공기관 이전, 지역 인재 확보 청신호 https://www.daejonilbo.com/news/articleView.html?idxno=2323402
+6. **집값** (언론사 17곳)
+   - 李대통령 “집값 경착륙해도 실질가치 이하로 떨어질 때가지 개입 안 해... https://www.seoul.co.kr/news/politics/2026/12/27/20261227500092?wlog_tag3=naver
+   - 李 “집값 실질가치 이하로 떨어질 때까지는 정부가 시장에 개입하지 않... https://www.donga.com/news/Politics/article/all/20261227/135272959/1
+   - 고금리·中 부동산 침체에 세계 실질 집값 4년째 하락 https://www.mk.co.kr/article/12243783
+7. **새해** (언론사 16곳)
+   - [경기도 정책 브리핑] 2027년 경기도 7대 분야 생활제도…새해부터 무엇... https://www.nspna.com/news/?mode=view&newsid=842421
+   - [메가이슈] 반도체·선박이 끌지만 자동차가 발목…새해 수출 '온도차' https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065596934790425
+   - 부동산 감독원 직접 챙기는 李대통령…새해에도 투기 근절·시장 안정 '방... https://www.fnnews.com/news/202612271819553615
+8. **반도체** (언론사 14곳)
+   - [메가이슈] 반도체·선박이 끌지만 자동차가 발목…새해 수출 '온도차' https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065596934790425
+   - 장성군, 1조 8000억원 규모 반도체 클러스터 조성 지원 요청 https://www.pinpointnews.co.kr/news/articleView.html?idxno=518103
+   - 배당락·미중 반도체 갈등… 연말 이중 부담 [주간 증시 전망] https://www.fnnews.com/news/202612271802292235
+9. **서해안 KTX** (언론사 7곳)
+   - ‘홍성~서울 2시간서 41분…서해안 KTX 본궤도 https://www.kukinews.com/article/view/kuk202612270029?mtm_campaign=naver
+   - 충남 서해안 KTX 사업 본궤도 올랐다 ··· 홍성→서울 '41분' https://www.ggilbo.com/news/articleView.html?idxno=1201816
+   - 홍성→서울 120분→41분…서해안 KTX 기본계획 확정 https://www.tjb.co.kr/news05/bodo/view/id/107694
+10. **홍성** (언론사 13곳)
    - 2035년 홍성~서울 KTX로 41분…충남 서해안 '제2수도권' 도약 https://cc.newdaily.co.kr/site/data/html/2026/12/27/2026122750096.html
    - ‘홍성~서울 2시간서 41분…서해안 KTX 본궤도 https://www.kukinews.com/article/view/kuk202612270029?mtm_campaign=naver
    - 충남도, '서해선 KTX 2035년 개통' 홍성~서울 41분 시대 열린다… http://www.breaknews.com/1264323
-8. **아파트** (언론사 13곳)
-   - 강남 3구 아파트 값 일제히 하락…서울 집값 하락 전망도 커져 https://www.kado.net/news/articleView.html?idxno=2093918
-   - 전쟁으로 무너뜨린 자리에 고층 아파트 세우는 러시아···“전쟁 흔적... https://www.khan.co.kr/article/202612271735001
-   - 대구 아파트 전세 0.05% 상승· 매매 보합권… 경북 하락폭 축소 https://www.dkilbo.com/news/articleView.html?idxno=565912
-9. **반도체** (언론사 13곳)
-   - 배당락·미중 반도체 갈등… 연말 이중 부담 [주간 증시 전망] https://www.fnnews.com/news/202612271802292235
-   - 반도체 쏠림 심화… 적극 재정으로 민간소비 마중물 기대 [정미년 경제... https://www.segye.com/newsView/20261227507718?OutUrl=naver
-   - 장성군, 반도체 소부장 산단·공공기관 3곳 이전 등 특별시 지원 건의 https://gj.newdaily.co.kr/site/data/html/2026/12/27/2026122750073.html
-10. **집값** (언론사 12곳)
-   - 李대통령 "집값 경착륙해도 실질가치 이하까진 개입 안 해" https://www.fnnews.com/news/202612271808084786
-   - 李대통령 "집값 실질가치 이하로 떨어질 때까진 개입 안해" https://www.nocutnews.co.kr/news/6627536?utm_source=naver&utm_medium=article&utm_campaign=20261227180953
-   - 李대통령 "정부, 집값 경착륙해도 개입 않을 것…시장가격 왜곡되기 때... https://www.newsis.com/view/NISX20261227_0003924934
 
 ## 신청 마감 임박
 - 재외공관 68곳서 청년 77명 파견 요청… 제주도, 최대 6명 추천 (마감 2027-01-07) https://www.fnnews.com/news/202612271429385857
@@ -49,33 +49,33 @@
 - 부산 기장군, 전 군민에 30만원 지급... 내년 2월 1일부터 신청 (마감 2027-04-02) http://www.newskr.kr/news/articleView.html?idxno=109272
 
 ## 최근 24시간 소식
-- 복리 곡선과 긴 무명 시절 [뉴노멀-2030 빅데이터] (hani.co.kr) https://www.hani.co.kr/arti/opinion/column/1293852.html
-- 탄핵에 멈춘 국회… 경제 입법 줄줄이 해 넘길라 (fnnews.com) https://www.fnnews.com/news/202612271811271584
-- 함양군, 2027년 상반기 공공근로 참여자 모집 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502566
-- 창원시, 지역사랑상품권 발행·운영 2년 연속 우수 지방 정부 선정 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502651
-- 통영시, 2026년 시정홍보 우수 부서·직원 시상 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502667
-- 경상국립대, 투석 환자 일상 챙기는 AI 건강서비스 개발 나선다 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502613
-- 李대통령 "집값 경착륙해도 실질가치 이하까진 개입 안 해" (fnnews.com) https://www.fnnews.com/news/202612271808084786
-- 밀양교육지원청 2026년 12월 학교장 회의 개최 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502502
-- 서남부터미널 폐업 재신청, 사라지는 원도심 교통 거점 (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2323400
-- 경남도, 재개발 · 재건축 표준정관 제정 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502605
-- 한국남동발전 감사실, 경남 곳곳에 온정 나눔 펼쳐 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502722
-- 통영적십자병원, 경남적십자사 기빙클럽 가입 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502614
-- 진주시의회, 경남 홀대 제2차 공공기관 이전 전면 철회 촉구 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502635
-- 경남도의회, 제2차 공공기관 지방이전 '경남 홀대' 규탄 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502636
-- 정희성 경남도의원, 공공기관 2차 이전 '경남 홀대' 강력 비판 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502637
-- 양산시 2027년 농식품 바우처 신청 접수 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502685
-- 경남도, 2027년 달라지는 82개 제도 및 시책 발표 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502600
-- 2027년도 신규 대상 고성군 청소년 꿈키움 바우처 카드 발송 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502674
-- 진주시, 2027년 소규모 공동주택 지원 사업 대폭 확대 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502649
-- 李대통령 "집값 실질가치 이하로 떨어질 때까진 개입 안해" (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6627536?utm_source=naver&utm_medium=article&utm_campaign=20261227180953
-- 국세청, 혁신 성과·적극행정 우수공무원 시상식 개최 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502715
-- 진주 황금코다리 신안점 성금 100만원 기탁 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502524
-- 국민연금 공단 인사(2027년 1월 1일자) (sjbnews.com) https://sjbnews.com/news/news.php?number=896456
-- 10년 만에 양양을 떠나며 [서울 말고] (hani.co.kr) https://www.hani.co.kr/arti/opinion/column/1293849.html
-- 합천군, 이필호 도의원과 현안사업 간담회 개최 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502638
-- 알바생 한 명이 회사 살렸다... 이삭토스트 매출, 두 달 전 대비 완전 '... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186752
-- 열대 해양의 산호초를 지켜야 하는 이유 [김해동의 기후시민] (hani.co.kr) https://www.hani.co.kr/arti/opinion/column/1293848.html
-- 李대통령 "정부, 집값 경착륙해도 개입 않을 것…시장가격 왜곡되기 때... (newsis.com) https://www.newsis.com/view/NISX20261227_0003924934
-- [사설] '실질적 도약'의 발판으로 삼아야 (sjbnews.com) https://sjbnews.com/news/news.php?number=896428
-- OCI㈜ 익산공장, (사)익산시자원봉사센터에 후원금 기탁 (sjbnews.com) https://sjbnews.com/news/news.php?number=896375
+- 李대통령 “집값 경착륙해도 실질가치 이하로 떨어질 때가지 개입 안 해... (seoul.co.kr) https://www.seoul.co.kr/news/politics/2026/12/27/20261227500092?wlog_tag3=naver
+- 李 “집값 실질가치 이하로 떨어질 때까지는 정부가 시장에 개입하지 않... (donga.com) https://www.donga.com/news/Politics/article/all/20261227/135272959/1
+- [경기도 정책 브리핑] 2027년 경기도 7대 분야 생활제도…새해부터 무엇... (nspna.com) https://www.nspna.com/news/?mode=view&newsid=842421
+- [이번주 환율] 1330원대로 내려온 환율…연말 네고·배당금 역송금 주목 (opinionnews.co.kr) http://www.opinionnews.co.kr/news/articleView.html?idxno=148898
+- [이번주 증시] 연말 앞두고 한산할 듯...수급 변동성은 유의 (opinionnews.co.kr) http://www.opinionnews.co.kr/news/articleView.html?idxno=148891
+- [광명 5만 석 돔구장 유치 추진 브리핑] 광명 5만 석 돔구장 서면·현장... (nspna.com) https://www.nspna.com/news/?mode=view&newsid=842423
+- 군비 증강해도 병력이 없다…日 방위전략 바꾼 ‘인구 절벽’ [디브리핑... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10979956?ref=naver
+- 한은 “내년 물가 뛰고 성장세 견조”… 금리 방향엔 원칙론만 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261228.22012008743
+- 장사 안 되는데 빚 ‘눈덩이’…사장님들 대출잔액 1100조 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261228.22012008730
+- 최현덕 남양주시장, 시민의 오랜 기다림에 희소식…9호선 연장사업 탄력 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156539
+- 李대통령 "일각서 집값폭락 걱정…경착륙해도 시장개입 않을 것" (yna.co.kr) https://www.yna.co.kr/view/AKR20261227055000001?input=1195m
+- 인천 주택시장 매매 는 하락, 전월세는 상승… 시장 양극화 뚜렷 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=726132
+- ‘이슈픽 쌤과 함께’ 최상엽 교수가 전하는 2027년 한국 경제 전망은? (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/307222
+- [사설] 자영업자 빚 1100조, 위기 부를 뇌관 될 수 있다 (fnnews.com) https://www.fnnews.com/news/202612271858424936
+- 서울시, 31일 보신각서 '제야의 종' 타종행사 연다 (breaknews.com) http://www.breaknews.com/1264339
+- [만물상] 김주애 ‘명품 사랑’ (chosun.com) https://www.chosun.com/opinion/manmulsang/2026/12/27/MRIF4VUT4JCRBPWW6P3U4MBLBA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 춘천시, 민생경제 정책 성과···특교세 3억 5000만원 확보 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2035522
+- 대구시, 국채보상운동기념공원 달구벌대종 앞에서 제야의 타종 행사 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2035496
+- "젠슨 황도 했다더라" 주식 오를수록 상속세 아끼는 GRAT [글로벌 리포트... (fnnews.com) https://www.fnnews.com/news/202612271849488129
+- 고금리·中 부동산 침체에 세계 실질 집값 4년째 하락 (mk.co.kr) https://www.mk.co.kr/article/12243783
+- 이 대통령 "집값 경착륙하더라도 실질가치 이하로 떨어질 때까지 시장 ... (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12335006?influxDiv=NAVER
+- [장흥 화재 참변]끝내 못 준 '성탄 선물'…화마로 어린 삼남매 잃었다 (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=933277
+- [fn 이사람] "2030이 주축인 싱크탱크… 정치 세계관 교체 이끌 것" (fnnews.com) https://www.fnnews.com/news/202612271847293455
+- 커피만 먹고 귀가, 텅 빈 동네술집...고가 메뉴도 불티, 꽉 찬 검증 맛집 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01872886645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 공공기관 이전 후속과제 속도전 필요 (jjn.co.kr) http://www.jjn.co.kr/news/articleView.html?idxno=1061104
+- 국민 주문에 달라진 ‘모두의 AI’...전화·길찾기 불편 고쳤다 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261227184147
+- 손 내밀기 시작한 위기의 학생…‘정표의 봄’ 준비하는 기관들 (kmib.co.kr) https://www.kmib.co.kr/article/20261227501108
+- "AI는 성장, 나머지는 물가 와 사투"…전문가가 본 내년 경제 '양극화' (newsis.com) https://www.newsis.com/view/NISX20261227_0003924686
+- 성탄절 세 남매 참변 발화점 못 찾아… 전국 각지서 애도 물결 (seoul.co.kr) https://www.seoul.co.kr/news/society/2026/12/27/20261227500090?wlog_tag3=naver
+- "당근 등록때 동·층수도 밝혀라" 미끼 매물에 칼 빼든 국토부 (fnnews.com) https://www.fnnews.com/news/202612271839009392

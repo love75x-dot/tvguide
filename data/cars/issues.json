@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-27T18:08:59.303615+09:00",
+ "updated": "2026-12-27T19:08:51.134515+09:00",
  "car": [
   {
    "name": "자율주행 택시",
-   "count": 21,
+   "count": 22,
    "items": [
+    {
+     "title": "서울시 심야 자율주행 택시, 카카오T·티머니GO로도 부른다",
+     "link": "http://www.breaknews.com/1264338",
+     "t": "2026-12-27T18:56:00+09:00",
+     "by": "breaknews.com"
+    },
     {
      "title": "서울 심야 자율주행 택시 호출 앱 3개로 확대…셔클·카카오T·티머니GO",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793749",
@@ -28,12 +34,6 @@
      "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238468",
      "t": "2026-12-27T15:05:00+09:00",
      "by": "mbn.mk.co.kr"
-    },
-    {
-     "title": "서울 심야 자율주행 택시, 티머니GO·셔클로도 부른다…호출 앱 3개로 확...",
-     "link": "https://www.donga.com/news/Society/article/all/20261227/135270833/1",
-     "t": "2026-12-27T14:39:00+09:00",
-     "by": "donga.com"
     }
    ]
   },
@@ -75,8 +75,14 @@
   },
   {
    "name": "전기차",
-   "count": 27,
+   "count": 28,
    "items": [
+    {
+     "title": "中 전기차 재고 106만대… '밀어내기 수출' 에 韓 안방 내줄라",
+     "link": "https://www.fnnews.com/news/202612271817536356",
+     "t": "2026-12-27T18:19:00+09:00",
+     "by": "fnnews.com"
+    },
     {
      "title": "수입 전기차 공세에 국산차 ‘주춤’…연말 신차 효과로 반등 채비",
      "link": "https://www.yeongnam.com/web/view.php?key=20261227022228137",
@@ -100,18 +106,48 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=01718726645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-27T16:09:00+09:00",
      "by": "edaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "선물 사러",
+   "count": 12,
+   "items": [
+    {
+     "title": "“성탄절 선물 사러 갔는데”…장흥서 화마로 세 남매 숨져",
+     "link": "http://www.jndn.com/article.php?aid=1798363213445667005",
+     "t": "2026-12-27T18:24:00+09:00",
+     "by": "jndn.com"
     },
     {
-     "title": "핵심 소재값만 100배…‘꿈의 배터리’ 전고체, 전기차 대신 로봇부터",
-     "link": "https://www.joongang.co.kr/article/25491070",
-     "t": "2026-12-27T16:03:00+09:00",
-     "by": "joongang.co.kr"
+     "title": "“못 보내” 장흥 3남매 엄마의 절규…성탄 선물 사러 간 틈에",
+     "link": "https://www.hani.co.kr/arti/area/honam/1293830.html",
+     "t": "2026-12-27T16:28:00+09:00",
+     "by": "hani.co.kr"
+    },
+    {
+     "title": "“못 보내” 장흥 3남매 엄마의 절규…성탄 선물 사러 간 사이에",
+     "link": "https://www.hani.co.kr/arti/area/honam/1293830.html",
+     "t": "2026-12-27T16:28:00+09:00",
+     "by": "hani.co.kr"
+    },
+    {
+     "title": "부모가 성탄 선물 사러 간 사이 참변…장흥 3남매의 안타까운 비극",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026122709533661830",
+     "t": "2026-12-27T09:58:00+09:00",
+     "by": "busan.com"
+    },
+    {
+     "title": "로봇장난감 선물 사러 간 사이에⋯'성탄절 비극' 장흥 삼남매 참변",
+     "link": "http://www.inews24.com/view/9992164",
+     "t": "2026-12-26T19:03:00+09:00",
+     "by": "inews24.com"
     }
    ]
   },
   {
    "name": "화재",
-   "count": 23,
+   "count": 22,
    "items": [
     {
      "title": "“운전하지 마세요”…1억원대 르노 전기차에 '화재 위험' 경고",
@@ -142,42 +178,6 @@
      "link": "https://biz.heraldcorp.com/article/10980640?ref=naver",
      "t": "2026-12-26T19:21:00+09:00",
      "by": "biz.heraldcorp.com"
-    }
-   ]
-  },
-  {
-   "name": "선물 사러",
-   "count": 11,
-   "items": [
-    {
-     "title": "“못 보내” 장흥 3남매 엄마의 절규…성탄 선물 사러 간 틈에",
-     "link": "https://www.hani.co.kr/arti/area/honam/1293830.html",
-     "t": "2026-12-27T16:28:00+09:00",
-     "by": "hani.co.kr"
-    },
-    {
-     "title": "“못 보내” 장흥 3남매 엄마의 절규…성탄 선물 사러 간 사이에",
-     "link": "https://www.hani.co.kr/arti/area/honam/1293830.html",
-     "t": "2026-12-27T16:28:00+09:00",
-     "by": "hani.co.kr"
-    },
-    {
-     "title": "부모가 성탄 선물 사러 간 사이 참변…장흥 3남매의 안타까운 비극",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026122709533661830",
-     "t": "2026-12-27T09:58:00+09:00",
-     "by": "busan.com"
-    },
-    {
-     "title": "로봇장난감 선물 사러 간 사이에⋯'성탄절 비극' 장흥 삼남매 참변",
-     "link": "http://www.inews24.com/view/9992164",
-     "t": "2026-12-26T19:03:00+09:00",
-     "by": "inews24.com"
-    },
-    {
-     "title": "크리스마스 선물 사러 간 사이…장흥 세 남매 화재 비극",
-     "link": "https://www.chosun.com/national/national_general/2026/12/26/44I6UCCQSNBUJG34PQ6SHODCSA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-26T15:01:00+09:00",
-     "by": "chosun.com"
     }
    ]
   },

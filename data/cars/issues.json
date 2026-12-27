@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-27T19:08:51.134515+09:00",
+ "updated": "2026-12-27T20:08:37.196154+09:00",
  "car": [
   {
-   "name": "자율주행 택시",
-   "count": 22,
+   "name": "자율주행",
+   "count": 36,
    "items": [
+    {
+     "title": "[김정태 칼럼] 누구를 위한 미래인가! 자율주행 시대의 ‘보이지 않는 ...",
+     "link": "https://www.cfnews.kr/news/article.html?no=114661",
+     "t": "2026-12-27T20:00:00+09:00",
+     "by": "cfnews.kr"
+    },
+    {
+     "title": "농촌진흥청, 자율주행 형 토마토 감시 로봇 개발",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548457",
+     "t": "2026-12-27T19:56:00+09:00",
+     "by": "obsnews.co.kr"
+    },
     {
      "title": "서울시 심야 자율주행 택시, 카카오T·티머니GO로도 부른다",
      "link": "http://www.breaknews.com/1264338",
@@ -12,28 +24,16 @@
      "by": "breaknews.com"
     },
     {
-     "title": "서울 심야 자율주행 택시 호출 앱 3개로 확대…셔클·카카오T·티머니GO",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793749",
-     "t": "2026-12-27T17:08:00+09:00",
-     "by": "gukjenews.com"
+     "title": "첫 인천 자율주행 버스, 내년 도심 달린다",
+     "link": "https://www.kyeongin.com/article/1777633",
+     "t": "2026-12-27T18:26:00+09:00",
+     "by": "kyeongin.com"
     },
     {
-     "title": "강남 자율주행 택시, 호출 앱 3개로 확대",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2035525",
-     "t": "2026-12-27T16:38:00+09:00",
-     "by": "m-i.kr"
-    },
-    {
-     "title": "밤 10시 강남서 부르는 자율주행 택시…호출 앱 3개로 늘어난다",
-     "link": "https://biz.heraldcorp.com/article/10980946?ref=naver",
-     "t": "2026-12-27T15:58:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "강남 심야 자율주행 택시, 더 많은 앱으로 호출 가능…카카오T·셔클·티...",
-     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238468",
-     "t": "2026-12-27T15:05:00+09:00",
-     "by": "mbn.mk.co.kr"
+     "title": "정부 자율주행 실증 확대에 도내 시군 '동행'",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045321",
+     "t": "2026-12-27T17:28:00+09:00",
+     "by": "kihoilbo.co.kr"
     }
    ]
   },
@@ -146,42 +146,6 @@
    ]
   },
   {
-   "name": "화재",
-   "count": 22,
-   "items": [
-    {
-     "title": "“운전하지 마세요”…1억원대 르노 전기차에 '화재 위험' 경고",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01718726645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-27T16:09:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "천안시 아파트 지하주차장서 벤츠 화재 …차량 3대 피해",
-     "link": "https://news.tf.co.kr/read/national/2405780.htm",
-     "t": "2026-12-27T12:46:00+09:00",
-     "by": "tf.co.kr"
-    },
-    {
-     "title": "천안 아파트 지하 2층 주차장서 차량 화재 …3대 피해",
-     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2323186",
-     "t": "2026-12-27T10:16:00+09:00",
-     "by": "daejonilbo.com"
-    },
-    {
-     "title": "엔진 화재 위험 결함 부품…르노, 알핀 A390 1,100대 이상 운행 중단 권...",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793508",
-     "t": "2026-12-27T01:10:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "성탄절 화재 로 삼남매 잃은 부모에…장흥군, 최대 1천만원 지원금 지급...",
-     "link": "https://biz.heraldcorp.com/article/10980640?ref=naver",
-     "t": "2026-12-26T19:21:00+09:00",
-     "by": "biz.heraldcorp.com"
-    }
-   ]
-  },
-  {
    "name": "장흥 삼남매",
    "count": 10,
    "items": [
@@ -214,6 +178,42 @@
      "link": "https://www.eroun.net/news/articleView.html?idxno=100535",
      "t": "2026-12-26T15:54:00+09:00",
      "by": "eroun.net"
+    }
+   ]
+  },
+  {
+   "name": "사이버캡 개인",
+   "count": 10,
+   "items": [
+    {
+     "title": "테슬라, '사이버캡' 첫 개인에 인도 시작",
+     "link": "https://www.etnews.com/20261226000062",
+     "t": "2026-12-26T18:24:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "테슬라 사이버캡, 개인 구매자에 첫 전달…스스로 집으로 배달",
+     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5238397",
+     "t": "2026-12-26T18:00:00+09:00",
+     "by": "mbn.mk.co.kr"
+    },
+    {
+     "title": "테슬라 무인택시 '사이버캡' 첫 개인 인도…무인 충전도",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690084.html",
+     "t": "2026-12-26T17:50:00+09:00",
+     "by": "tvchosun.com"
+    },
+    {
+     "title": "테슬라 무인 로보택시 '사이버캡' 첫 개인 인도…가격 4천만원",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005992293",
+     "t": "2026-12-26T16:28:00+09:00",
+     "by": "mbnmoney.mbn.co.kr"
+    },
+    {
+     "title": "테슬라가 알아서 집 앞까지…운전대 없는 ‘사이버캡’ 개인에 첫 인도...",
+     "link": "https://biz.heraldcorp.com/article/10980608?ref=naver",
+     "t": "2026-12-26T16:24:00+09:00",
+     "by": "biz.heraldcorp.com"
     }
    ]
   }

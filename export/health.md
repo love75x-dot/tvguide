@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-27 19:08 (한국 시간)
+갱신: 2026-12-27 20:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 43건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
+- **혈당** (질환·증상, 기사 42건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
 - **독감** (질환·증상, 기사 16건)
 - **혈압** (질환·증상, 기사 14건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
@@ -14,10 +14,13 @@
 - **유산균** (영양제, 기사 4건)
 - **콜레스테롤** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 에 좋은
 - **노로바이러스** (질환·증상, 기사 3건)
-- **당뇨** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용
 - **대장암** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 먹는 법
+- **비타민D** (영양제, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- “배불리 먹어도 열량 부담 없다”… 겨울철 체중 관리에 좋은 ‘이 채소... (kormedi.com) https://kormedi.com/?p=2931837
+- [길벗 따라 생활건강] 만성 가려움증 극복 위한 위대한 도전 (ikpnews.net) http://www.ikpnews.net/news/articleView.html?idxno=72391
+- [MD 칼럼] 발에 난 작은 상처가 절단으로…당뇨발 예방은 매일 발 확인부... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217353
 - 아침 공복에 양배추, 블루베리 함께 먹었더니…염증, 체중에 변화가? (kormedi.com) https://kormedi.com/?p=2932029
 - "위고비·마운자로 쓰면 실명?"… 중증 안과 질환 위험 차이 없어 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71959
 - 서울시 ' 혈당 캐치9988' 참여자 60% 공복 혈당 감소 (breaknews.com) http://www.breaknews.com/1264337
@@ -45,6 +48,3 @@
 - 불음주계에 뿌리 둔 태국의 석 달 금주 운동 (beopbo.com) https://www.beopbo.com/news/articleView.html?idxno=339925
 - 겨울철에도 요로결석 주의…비만·대사 질환 ,재발 위험 높인다 (segye.com) https://www.segye.com/newsView/20261227506346?OutUrl=naver
 - 대전 동구, 겨울철 가로수 보호책 13㎞ 설치…한파·제설제 피해 예방 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119950
-- 대덕구, 혈압· 혈당 계 무료 대여…만성질환 자가 관리 지원 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119934
-- 경기도, 내년 AI 부동산 권리분석 확대…기후 질환 ·돌봄 지원 강화 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5099544
-- [한방칼럼] 예방 접종 후에도 안심할 수 없는 대상포진, 단계별 관리와 ... (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095601

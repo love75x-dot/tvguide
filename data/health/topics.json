@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T19:08:51.134515+09:00",
+ "updated": "2026-12-27T20:08:37.196154+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 43,
+   "count": 42,
    "angles": [
     "효능",
     "먹는 법",
@@ -492,34 +492,6 @@
    ]
   },
   {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "술 마셨는데, 당뇨 약 한 번 거를까요?",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402531.html",
-     "t": "2026-12-27T04:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "\"쉬는 날 몰아 자면 괜찮을까?\"… 불규칙한 근무, 고혈압·당뇨 위험 키...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71877",
-     "t": "2026-12-26T21:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "JW중외제약, 격주 투여 당뇨 신약 3상··· 혈당 조절·편의성 검증 나선...",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751627",
-     "t": "2026-12-24T19:27:00+09:00",
-     "by": "polinews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 3,
@@ -609,6 +581,28 @@
      "link": "https://www.dkilbo.com/news/articleView.html?idxno=565970",
      "t": "2026-12-27T17:20:00+09:00",
      "by": "dkilbo.com"
+    },
+    {
+     "title": "\"쉬는 날 몰아 자면 괜찮을까?\"… 불규칙한 근무, 고혈압·당뇨 위험 키...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71877",
+     "t": "2026-12-26T21:00:00+09:00",
+     "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "술 마셨는데, 당뇨 약 한 번 거를까요?",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402531.html",
+     "t": "2026-12-27T04:31:00+09:00",
+     "by": "health.chosun.com"
     },
     {
      "title": "\"쉬는 날 몰아 자면 괜찮을까?\"… 불규칙한 근무, 고혈압·당뇨 위험 키...",

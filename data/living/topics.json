@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T19:08:51.134515+09:00",
+ "updated": "2026-12-27T20:08:37.196154+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 33,
+   "count": 32,
    "angles": [
     "절약",
     "방법"
@@ -45,7 +45,7 @@
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 17,
+   "count": 16,
    "angles": [],
    "items": [
     {
@@ -433,20 +433,6 @@
    ]
   },
   {
-   "name": "미세먼지",
-   "kind": "계절 살림",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "서울 미세먼지 집중관리도로 하루 4회 이상 청소",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=429395",
-     "t": "2026-12-24T19:10:00+09:00",
-     "by": "vegannews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "블라인드",
    "kind": "인테리어·가구",
    "count": 1,
@@ -535,6 +521,22 @@
    ]
   },
   {
+   "name": "창틀",
+   "kind": "청소·세탁",
+   "count": 1,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[위키 꿀팁 ] ' 청소 기'부터 창틀에 대보세요…겨울 아침 물 맺힘이 줄어듭...",
+     "link": "https://www.wikitree.co.kr/articles/1186757",
+     "t": "2026-12-27T19:14:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
    "name": "커튼",
    "kind": "인테리어·가구",
    "count": 1,
@@ -573,22 +575,6 @@
      "link": "https://www.wikitree.co.kr/articles/1185430",
      "t": "2026-12-27T08:20:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "할인",
-   "kind": "생활비·절약",
-   "count": 1,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "[단독] 한전 이사회, 산업용 할인 의결하며 ' 요금 정상화' 명시… 연료비...",
-     "link": "https://www.hankookilbo.com/news/article/A2026122415010005739?did=NA",
-     "t": "2026-12-24T19:31:00+09:00",
-     "by": "hankookilbo.com"
     }
    ]
   },

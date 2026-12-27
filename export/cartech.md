@@ -1,7 +1,7 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-28 01:08 (한국 시간)
+갱신: 2026-12-28 02:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 38곳)
+1. **자율주행** (언론사 37곳)
    - [공유+] 우버-위라이드, 자율주행 협력 런던으로 확대 http://www.biztribune.co.kr/news/articleView.html?idxno=365141
    - 서울 심야 자율주행 택시, 셔클·카카오T·티머니GO로 호출 가능해져 http://www.efnews.co.kr/news/articleView.html?idxno=135098
    - [김정태 칼럼] 누구를 위한 미래인가! 자율주행 시대의 ‘보이지 않는 ... https://www.cfnews.kr/news/article.html?no=114661
@@ -9,7 +9,7 @@
    - [기자수첩] 현대차, ‘달콤한 옵션의 추억’ 잊으라 https://www.fntimes.com/html/view.php?ud=20261224220501536dd55077bc2_18
    - 현대차 하이브리드 질주…2030년 영업이익률 9% 넘는다 [스타즈IR] https://www.sedaily.com/article/20131362?ref=naver
    - 웨이모 로보택시 5배 늘려…현대차 아이오닉5 판매 확대 수혜 [스타즈IR... https://www.sedaily.com/article/20131346?ref=naver
-3. **전기차** (언론사 27곳)
+3. **전기차** (언론사 26곳)
    - 신안군, 전기차 보조금 군비 추가 투입... 대기 신청자 14명 추가 지원 http://www.bizwnews.com/news/articleView.html?idxno=156573
    - 中 전기차 재고 106만대… '밀어내기 수출' 에 韓 안방 내줄라 https://www.fnnews.com/news/202612271817536356
    - 수입 전기차 공세에 국산차 ‘주춤’…연말 신차 효과로 반등 채비 https://www.yeongnam.com/web/view.php?key=20261227022228137
@@ -49,7 +49,7 @@
    - 대전지법, 반려견 오토바이 에 매단채 운전한 견주 벌금형 https://www.tjb.co.kr/news05/bodo/view/id/107703
 
 ## 지금 IT 이슈
-1. **개인정보 유출** (언론사 43곳)
+1. **개인정보 유출** (언론사 42곳)
    - 크릭앤리버엔터테인먼트, 개인정보 유출···비밀번호·주민번호 암호... https://www.nbntv.co.kr/news/articleView.html?idxno=4029758
    - 두 달 만에 '또'.. 연세대 학생 등 개인정보 유출 https://www.mbceg.co.kr/post/143352
    - 삼성전자, 협력사 보안 뚫려 임직원 개인정보 유출 https://www.newscj.com/news/articleView.html?idxno=3461038
@@ -75,6 +75,7 @@
    - AI 주도 산타 랠리, 새해에도 이어질까…국내 반도체 ·전력기기 수혜주... https://www.pinpointnews.co.kr/news/articleView.html?idxno=518055
 
 ## 최근 자동차·오토바이 소식
+- [뉴스이슈&비즈] 밀려오는 중국차에 맞설 내년 현대·기아, KGM 대표차는 (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=83041
 - [2026년 전기신문 10대 뉴스] 발전 5사 통합·전력망·ESS가 흔든 한 해…... (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376667
 - [뉴스룸에서] 중국의 로봇 무기화 (kmib.co.kr) https://www.kmib.co.kr/article/20261227501187
 - 日 르네사스, 로봇 스타트업 '아톰'과 휴머노이드용 반도체 개발 나선다 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50275
@@ -94,9 +95,13 @@
 - ['26 격랑] 美·中 갈등이 가른 성적표…車 '고심' 배터리 '부활' (tf.co.kr) https://news.tf.co.kr/read/economy/2405766.htm
 - 엇갈린 일본차의 희비… 토요타·렉서스 ‘날고’ 혼다는 22년 만에 국내... (kmib.co.kr) https://www.kmib.co.kr/article/20261227501255
 - "철강, 보호무역과 中 공급과잉이 국내업체 성장을 제약" (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=39020
-- 미국이 주파수 풀자 RFHIC 뜬다…6G·스페이스X가 바꿀 통신장비 시장 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517987
 
 ## 최근 IT 소식
+- 아이폰 20은 아이폰 18보다 얇은데 배터리는 더 크다는 유출…맥세이프 자... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186800
+- "성대 흉터, 수술 전에 막는다"… 분당서울대병원 차원재 교수팀, 피르... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217415
+- 와이파이 연결된 수정구슬로 사기 점치는 신작 공개 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver&gid=1786437
+- 마사회 유치 위해 뛰었던 제주…최종 결정 정치적 변수 작용했나 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3793850
+- [뉴스이슈&비즈] 밀려오는 중국차에 맞설 내년 현대·기아, KGM 대표차는 (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=83041
 - [2026년 전기신문 10대 뉴스] 발전 5사 통합·전력망·ESS가 흔든 한 해…... (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376667
 - OKX, 수작업 코딩 99%를 AI 로 대체…“코드 빨리 쓰는 건 첫걸음일 뿐” (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186791
 - 러 미사일 격추한 핀란드에… 이틀 지나자 러 수송기가 영공 침범 (chosun.com) https://www.chosun.com/international/europe/2026/12/28/MSITKN7DNVHY3M6W7XNP2OCMNQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -112,8 +117,3 @@
 - 그록 4.8 1.8T는 제미나이 네온에 2.6점 뒤져…머스크 “3.6T가 필요할 것... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186789
 - [중국 특징주] 中 AI 숏드라마 시장 1600% 급성장…수혜 테마 주목 (newspim.com) https://www.newspim.com/news/view/20261228000011
 - FBI, 페이스스틸러 서버 압수…지인 얼굴 영상통화로 18개월간 4억 달러... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186790
-- 삼성전자 해킹 , 인증서 탈취로 1625건 유출 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16311247
-- 북 해커, 얼굴까지 도둑질…수천억 훔쳤다 (joongang.co.kr) https://www.joongang.co.kr/article/25491158
-- 광주과학기술원, 30분 만에 탈퇴회원까지 329명 정보 유출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029759
-- 크릭앤리버엔터테인먼트, 개인정보 유출···비밀번호·주민번호 암호... (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029758
-- [리셋 코리아] 청와대 ‘사이버 차르’로 대해킹 시대 맞서야 (joongang.co.kr) https://www.joongang.co.kr/article/25491155

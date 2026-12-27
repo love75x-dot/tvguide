@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-28 01:08 (한국 시간)
+갱신: 2026-12-28 02:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 34건) · 많이 다룬 방향: 절약, 방법
 - **김장** (계절 살림, 기사 17건)
@@ -34,6 +34,7 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- 동자동 쪽방촌 빨래 터와 서울시 이동세탁차는 다른 사업 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431788
 - [위키 꿀팁 ] 다 쓴 '치약 상자' 접어 보세요…핀셋·줄자가 제자리를 찾... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186793
 - [취재수첩] 갈피 못 잡는 전기요금 체계 (hankyung.com) https://www.hankyung.com/article/2026122741481
 - 고성군 분산에너지 특구 지정…110억원 투입 에너지 자립 본격화 (kado.net) https://www.kado.net/news/articleView.html?idxno=2094008
@@ -53,4 +54,3 @@
 - 밀양시, 내년 14억 투입 재생에너지 보급 확대 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589771
 - 허경환, 예비 신부 최초 공개+신혼집 셀프 인테리어 까지 '착착' ('미우새... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122721384764427
 - 우리나라의 특별한 겨울 전통, 김장 하는 날 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=569633
-- 햇빛이 새로운 미래…밀양시, '에너지 자립도시'로 도약 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6627558?utm_source=naver&utm_medium=article&utm_campaign=20261227212655

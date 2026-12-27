@@ -1,16 +1,16 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-28 01:08 (한국 시간)
+갱신: 2026-12-28 02:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 41건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
-- **독감** (질환·증상, 기사 16건)
+- **혈당** (질환·증상, 기사 42건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
+- **독감** (질환·증상, 기사 15건)
 - **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은
 - **다이어트** (운동·생활, 기사 6건)
 - **면역력** (질환·증상, 기사 6건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **단백질** (영양제, 기사 5건)
-- **염증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 - **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
+- **염증** (질환·증상, 기사 4건)
 - **유산균** (영양제, 기사 4건)
 - **콜레스테롤** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 에 좋은
 - **노로바이러스** (질환·증상, 기사 3건)
@@ -18,6 +18,9 @@
 - **비타민D** (영양제, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 한 김 식히면 혈당 관리 에 좋다더니… ‘이 밥’은 소용 없다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402476.html
+- 국제성모병원·인천서부교육지원청, 학생 건강증진 협력 성과 공유 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217406
+- “CKD 환자 영양관리, 저단백보다 위험한 건 근손실” (dailyvet.co.kr) https://www.dailyvet.co.kr/news/academy/309789
 - 다이어트 도 월드클래스! 세계 최고 감독 위르겐 클롭, 무려 20kg 감량 비... (goal.com) https://www.goal.com/kr/뉴스/a/bltaefe9aed93938628
 - 건강검진 수검자 4명 중 3명 ' 관리 필요'…30대 혈압 경계 비율 최고 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217399
 - [공공기관 2차 이전, 효과 는] 나주혁신도시서 만난 사람들 (gjdream.com) http://www.gjdream.com/news/articleView.html?idxno=675421
@@ -45,6 +48,3 @@
 - 고관절 골절 후 1년 내 사망 위험 9.41배…골다공증 관리 중요? (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217367
 - 내 몸에 맞는 당뇨약은? 연령별 치료 전략 / 선내과의원 선영덕 (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98683
 - “배불리 먹어도 열량 부담 없다”… 겨울철 체중 관리에 좋은 ‘이 채소... (kormedi.com) https://kormedi.com/?p=2931837
-- [길벗 따라 생활건강] 만성 가려움증 극복 위한 위대한 도전 (ikpnews.net) http://www.ikpnews.net/news/articleView.html?idxno=72391
-- [MD 칼럼] 발에 난 작은 상처가 절단으로…당뇨발 예방은 매일 발 확인부... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217353
-- 아침 공복에 양배추, 블루베리 함께 먹었더니…염증, 체중에 변화가? (kormedi.com) https://kormedi.com/?p=2932029

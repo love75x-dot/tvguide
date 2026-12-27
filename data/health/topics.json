@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T22:10:49.369403+09:00",
+ "updated": "2026-12-27T23:09:00.350172+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 42,
+   "count": 43,
    "angles": [
     "효능",
     "먹는 법",
@@ -12,6 +12,12 @@
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "혈당 에서 장내미생물까지…내 몸을 알아가는 두 번째 '웰니스 여정'",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=103148",
+     "t": "2026-12-27T22:32:00+09:00",
+     "by": "k-health.com"
+    },
     {
      "title": "서울시 ' 혈당 캐치9988' 참여자 60% 공복 혈당 감소",
      "link": "http://www.breaknews.com/1264337",
@@ -35,12 +41,6 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793744",
      "t": "2026-12-27T17:04:00+09:00",
      "by": "gukjenews.com"
-    },
-    {
-     "title": "대덕구, 혈압· 혈당 계 무료 대여…만성질환 자가 관리 지원",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119934",
-     "t": "2026-12-27T14:54:00+09:00",
-     "by": "ccdn.co.kr"
     }
    ]
   },
@@ -127,7 +127,7 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 8,
+   "count": 7,
    "angles": [
     "에 좋은"
    ],
@@ -289,6 +289,44 @@
    ]
   },
   {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "새해 다이어트, 매일 체중계 오른 294명은 2년 뒤 달랐다…기준은 '주 0...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855593",
+     "t": "2026-12-27T22:14:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "아이브 리즈, 빨간 롱삭스 찰떡 프레피 룩…“ 다이어트 안 해” 반전 관...",
+     "link": "https://www.sportsworldi.com/newsView/20261227503443",
+     "t": "2026-12-27T10:48:00+09:00",
+     "by": "sportsworldi.com"
+    },
+    {
+     "title": "헬스장 대신 병원으로…'마운자로 돌풍'에 흔들리는 다이어트 산업 [권...",
+     "link": "https://www.hankyung.com/article/202612249815i",
+     "t": "2026-12-27T06:01:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "새해 다짐은 다이어트 부터…식품업계, '작심삼일' 수요 잡기",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026122412245411467",
+     "t": "2026-12-26T08:30:00+09:00",
+     "by": "newsway.co.kr"
+    },
+    {
+     "title": "“혈관 챙기는 다이어트 메뉴” 김나영, 김밥에 ‘이 과일’ 넣는다",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401773.html",
+     "t": "2026-12-25T08:01:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "단백질",
    "kind": "영양제",
    "count": 5,
@@ -363,38 +401,6 @@
      "link": "https://www.dongascience.com/news/view/81584",
      "t": "2026-12-25T08:01:00+09:00",
      "by": "dongascience.com"
-    }
-   ]
-  },
-  {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "아이브 리즈, 빨간 롱삭스 찰떡 프레피 룩…“ 다이어트 안 해” 반전 관...",
-     "link": "https://www.sportsworldi.com/newsView/20261227503443",
-     "t": "2026-12-27T10:48:00+09:00",
-     "by": "sportsworldi.com"
-    },
-    {
-     "title": "헬스장 대신 병원으로…'마운자로 돌풍'에 흔들리는 다이어트 산업 [권...",
-     "link": "https://www.hankyung.com/article/202612249815i",
-     "t": "2026-12-27T06:01:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "새해 다짐은 다이어트 부터…식품업계, '작심삼일' 수요 잡기",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026122412245411467",
-     "t": "2026-12-26T08:30:00+09:00",
-     "by": "newsway.co.kr"
-    },
-    {
-     "title": "“혈관 챙기는 다이어트 메뉴” 김나영, 김밥에 ‘이 과일’ 넣는다",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/14/2026121401773.html",
-     "t": "2026-12-25T08:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },

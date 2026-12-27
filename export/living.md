@@ -1,11 +1,11 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-27 22:10 (한국 시간)
+갱신: 2026-12-27 23:09 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 32건) · 많이 다룬 방향: 절약, 방법
 - **김장** (계절 살림, 기사 16건)
 - **보일러** (계절 살림, 기사 13건) · 많이 다룬 방향: 절약, 방법
 - **전기요금** (생활비·절약, 기사 12건) · 많이 다룬 방향: 절약, 주의
-- **동파** (계절 살림, 기사 8건) · 많이 다룬 방향: 주의, 방법
+- **동파** (계절 살림, 기사 7건) · 많이 다룬 방향: 주의, 방법
 - **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 추천, 절약
 - **먼지** (청소·세탁, 기사 3건) · 많이 다룬 방향: 방법
 - **신혼집** (인테리어·가구, 기사 3건)
@@ -34,6 +34,9 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- 창녕군, 상하수도 요금 내년 7월부터 단계적 인상 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601732
+- '냉부해' 장윤정, 집에 냉장고 만 5대 "선물 감당 안 돼"…도경완과 식성... (stoo.com) http://www.stoo.com/article.php?aid=110570759488
+- 장윤정, 집에 냉장고 만 무려 5대…선물 보관용까지 따로 "감당 안 돼서"... (xportsnews.com) https://www.xportsnews.com/article/2232870
 - 박찬대 인천시장, 공공 요금 은 묶고 착한가격업소 지원은 늘리고…물가... (fieldnews.kr) http://www.fieldnews.kr/news/articleView.html?idxno=34238
 - 밀양시, 내년 14억 투입 재생에너지 보급 확대 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589771
 - 허경환, 예비 신부 최초 공개+신혼집 셀프 인테리어 까지 '착착' ('미우새... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122721384764427
@@ -51,6 +54,3 @@
 - 스타인벡 집필실 문 앞 바닥에 새겨진 '여섯글자' (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297153&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
 - 대구일마이스터고, 전국대회 상금으로 에너지 취약계층 난방 유 지원 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2035476
 - 커피만 먹고 귀가, 텅 빈 동네술집...고가 메뉴도 불티, 꽉 찬 검증 맛집 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01872886645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 커피만 먹고 귀가, 텅 빈 동네술집...고가 메뉴는 불티, 꽉 찬 검증 맛집 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01872886645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 축제 수익금에 겨울 이불까지, 거창군 연말 나눔 이어져 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502562
-- 창녕군, 안정적인 상하수도 서비스 위해 요금 인상 추진 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502700

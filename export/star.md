@@ -1,28 +1,35 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-27 22:10 (한국 시간)
+갱신: 2026-12-27 23:09 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '대상 후보 제외' 유재석, 신인상 시상…"처음 마음 잊지 않길"('KBS... (기사 15건) https://news.nate.com/view/20261226n09861
 - "대상 주기 싫으면 말을 하지"…전현무, 이영표와 베스트 커플상 받... (기사 5건) https://news.nate.com/view/20261226n10361
 - "목소리 무슨 일"…에일리, '최시훈과 이혼' 나흘 만의 무대에 팬들 걱정 (기사 4건) https://news.nate.com/view/20261226n09780
 - 곽튜브, 붕어빵 아들과 함께 (기사 5건) https://news.nate.com/view/20261226n08248
-- 가비, '결혼·임신 발표' 이틀만 겹경사…올해의 DJ상 수상에 '예비신랑... (기사 12건) https://news.nate.com/view/20261226n10319
+- 가비, '결혼·임신 발표' 이틀만 겹경사…올해의 DJ상 수상에 '예비신랑... (기사 16건) https://news.nate.com/view/20261226n10319
+- [단독 현장] 이문재, 10세 연하 日 신부에 평생의 약속…"집안일 내가 다 ... (기사 2건) https://news.nate.com/view/20261226n08994
 - '한의사♥ 사모님' 강소라 예능에, 호화 자택 자랑+육아 고통 없었다... (기사 1건) https://news.nate.com/view/20261227n01581
 - 태연, '10kg 증량' 샤이니 키 보더니 "행복해보여…굴러가겠더라"[키득키... (기사 2건) https://news.nate.com/view/20261227n01749
-- "결혼할래?" 공유 청혼에 송혜교 "그래 하자"…그 직전 뜨거운 키스 (... (기사 1건) https://news.nate.com/view/20261227n01606
 - 강호동 뺨 때린 지 17년…전현무, 또 시상식 태도 논란 "정신 못 차렸네" ... (기사 1건) https://news.nate.com/view/20261227n02244
 - 제니, '250억' 현금으로 용산 집중 투자…부동산 전문가도 "잘 샀다" 평가... (기사 3건) https://news.nate.com/view/20261227n02664
 - 류다인, 럽스타 딱 들켰네…♥이채민 추측에 사진 삭제 (기사 5건) https://news.nate.com/view/20261227n03086
-- '천천히 강렬하게' 이하늬 생사까지 밝혀졌다…노희경다운 최종회 엔딩, ... (기사 2건) https://news.nate.com/view/20261226n05284
 - 송혜교 임지연, 크리스마스 누구랑 보냈나 했더니…차주영 "사랑해" (기사 1건) https://news.nate.com/view/20261227n04186
 - "눕수는 사랑" 김다영, 아름다운 모유 수유 셀카…♥배성재 눈에서 꿀 ... (기사 1건) https://news.nate.com/view/20261227n04765
 - 김유정, 안 쓰러진 게 용하네…10시간도 못 잔 열흘, '백거짓' 강행군... (기사 1건) https://news.nate.com/view/20261227n01618
 - "우리 민자 최고였어요" 송혜교, 드디어 '어린 민자' 만났다…똑 닮은 미소... (기사 1건) https://news.nate.com/view/20261227n04995
 - 핼쑥해진 백종원, 美서 직접 피자 구웠다…논란 딛고 '돌파구' 찾기 ... (기사 1건) https://news.nate.com/view/20261227n07009
 - 타블로, 사망 연락망에 강혜정·투컷만…미쓰라만 쏙 뺀 이유 (기사 1건) https://news.nate.com/view/20261227n03642
-- 권상우, 430억 성수동 건물 직접 공개…"80억 세차장→팝업 빌딩 탈바꿈" [... (기사 1건) https://news.nate.com/view/20261227n08413
 - 츄, JTBC 뉴스룸 방문 사진 올렸다가 악플 세례…결국 댓글창 닫았다 (기사 1건) https://news.nate.com/view/20261227n10597
+- 이혼 2년, 승재가 한 말에 고지용은 웃고 하지 않은 말에 허양임은 울... (기사 1건) https://news.nate.com/view/20261227n11234
+- 16세 가사도우미가 500억 CEO로…박미희, '순금바·현금 꽃다발' 송년회 ... (기사 1건) https://news.nate.com/view/20261227n12058
 
 ## 최근 연예 기사
+- “조카 생겼다” 허경환 ‘혼전임신’ 고백에 서장훈 “속전속결 한방에” (‘미우새’) (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yZDJvVDlJUTctb3E0bjhoM2hfU2ZRcmxvMGlVZ24yd3ZNWTU3dlpKeG1XelMtNUktNDZCU3g5ZmgwTWwybnNLcTVac2dyaThYenF4TFA0RXNNcEoxczY1WEEzN09SZw?oc=5
+- 허경환, ♥예비신부 9세 연하 마케팅업 종사자 "태명=콩이, 결혼 준비 중 천사 찾아와"('미우새') (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE5zcFJhemhjTVNaTWcyVVNVRlBkNm1IN19lQUkzWTA5d0RZZ2Fua3VLc1RGc2VBN2hmeml3MkxqeFFwVWpIZWIzM0xTVlNHNHotOUVSa3Z6cW5fVExYWUpCOTZKOXdHZUY3MVZFcjhTMnk?oc=5
+- '혼전임신' 허경환, 2세 태명은 '콩이'…"초음파 사진 보니 작고 귀여워" ('미우새') (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxOMUVla3B6Y093TkVKN1Zkb252NnkweFJaLWFWYi1yclFkcG5BZUZkb3hmUTlLTzRibWZpY2padDA3SmRoQTdNSTROMloyVmpNd1BiVWJVclJFWDJzWTU4ZjBOQW5jbHhYbGNYcVVSZ3Y0amlnX1ZnTWJlSEdRNGYzX3p1NWk?oc=5
+- 야자수님 혹시 지훈이가 일본 예능에서 ㅇㅇㅅㅂ님 ㅂㅇㄷㄹㄷ 노래 안무 한 번 보고 따는 영상 아세요 | SpinSpin 리퀘박스 (Howl.link) https://news.google.com/rss/articles/CBMiO0FVX3lxTE5yRFBwYVdDX2NweFV1YnREclo4WnV6OXpKWUE3a0hCRWVNZ0FySG43RS1mWk5IMXFYNmMw?oc=5
+- 허경환, 예비 신부♥는 '9살 연하' 마케팅업 종사자..."미인이다" 인정 (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxNemFzVU9waWtDUUg0ckpFUDdNYV9MNjVUT2laeFhoUU94SzdFaTEycUVITHprdTJMVkZUX2c2OVp0amRxS1h1Z3BubmY3cEpseWMxcmROTXFzazd6cjI4UVhiTVE0V2NsSG9ja3A3bWlOc0xqUTRGM3MwZkRnQUVoZTNkem8wRV9DWllrTi16V0MxUGfSAacBQVVfeXFMTm05WWZVTzRKX0djTEpNVlBYaXN2S1dQTVR5OXdnSkFPYWk1emdnT1RUTVFGc3VodUNCMl9oZjV6NG5BbFJ5WFd6NnNvZVpEdjN1MDV1ejdCcExnMEszVXBuelBEbElwbWNMVXRFNGZaLXhoNUFiUW5fQVVpQXR1ZzBWN3JadTE3OXdYa0xrOEJtaHJ4VWw4NmlmOHc4dHFaLUdpNjZuTk0?oc=5
+- 예비신부는 165cm 장신?.. 허경환, 이세희 닮은 예비신부 공개 “예쁘고 현명” (‘미우새’)[종합] (TV리포트) https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hRFEwNU9DQnYwVWRna2ZjN3NwbEs1TkZtTWFkSU80NnpmVllSUC1WbDlDbTNOWHFxYjd5emJoWmhkQzhLV1R0NkdvcUNabUtvcDVRZjlBeVFqYmVQM1HSAWNBVV95cUxPZnpTaUtlcW5GZUl6Qjl0THZScDQxbFVtMEl0bXVCRHNXckQzZ2h3Y1F6ZVlVbmZ4NmROanZXRDBkc21CUXBUSE9OWFN0WnVyVGFlbktQaFloNTF5bWdPX0JFR2M?oc=5
+- '사랑이 온다' 하석진, 진경-류승수 열애 알았다 "안희연 모르게" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yTE1aODVOQ3pLbW5nNlFOMUJ1WXo2eFZOejdFc0ZtRTVXZC16SERoSFBIcU4zTV85ejlkMmdlRVFYSDRuWU1aYVBhWmRIVjNMU0V6QVg2cXpnUktOT2pvNA?oc=5
 - 허경환, 9세 연하 예비신부♥ 정체 공개…'이세희 닮은꼴' 마케팅업 미인 ('미우새') (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxNUUhLZV9qdmVka0RBOVdaVXh1TDhad0dVdUYxeE8zQ3NiUUZTcTNSOE1VM0pmZ3NMVkFsa3E1WHdCYW9jbjB2TmRFaWdqLXh3aGhvM1FCOFVaT2hxYS1Db1RNZS1mdXFCZVJwQTZ2UkVHUllTWF9YSmhmb2hPZFBYaEt6UlQ?oc=5
 - 전현무 수상소감 농담 논란…시청률 4.5% (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE16dHctQzNMeVM3UEZudnB6V3JlMmp0RDR5SnJuVEc2aWtwUzdybEp1T2xYbXk2S3Z0a1JNUFNYTXJfWXFJMGhUaHBZdFVMSFJRcl9aYW4xejg4VHp3M29fZkhCWjZlODM4cHc?oc=5
 - '결혼 임신 발표' 허경환, 예비 신부 목소리 공개 "알람 대신 피아노 쳐달라"('미우새') (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE9NVDN1NUw0R1dSVFBIVmJmRnA3cUQyMDdnSGFrNXJjcm9OMDRjLWFCVjlRUWQ2WXFNODRRcTUwa2ZCNDgxOWE2RHUzQ3VOSTctenFJLV9XbHh3Nmx4cTlOZkJ1YjdqMTV3ZlZNNVFtNFA?oc=5
@@ -31,25 +38,18 @@
 - '혼전임신' 허경환, ♥예비신부와 달달한 통화 "아침마다 피아노 쳐줬으면"[미우새] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxNdzZyRWdwVXI0TkhaZkxMM2xwWmJ0MjdwY2FzQjlZdHBZQjhZaXkzX28ydkxIWDcyVG81YThFWFYtcy1DSW1GcFRUb2dhOUp1UEU3SVltWF9QTFRNXzNmOUlwYTJSWlFPUDVzQk42N1lldXlWUi1VeVBuTnhoMXF4QQ?oc=5
 - 가비, 임신·결혼 발표…가족 향한 악플 자제 당부 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CYTdVMXdTSy1iOHdvem81Y3ExRWU1bG5qMm56SFJickhZRlFQS3dCWUVRcC01WWp2NUMyRjEzYTZvTlNaWXE1bk01Yw?oc=5
 - 허경환, 예비신부와 통화 최초 공개 "얼른 밥 먹어용♥" 애교 폭발 ('미우새') (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPeXNOOHo0ckhpZk5kdmpMTHA5R0VBaUZMcHJxNVFKYTJKbml5WUVKRmxJUVppU3ROT1FZNWNqeXhIN3haYWFfUzBORy1kOXJ3WGxqWV80TW53U3dDelRKTlloWUJzbEZ0dDE5anFWNE10UEZwUG0ycGQ4Y0ZoNUlMLU9Ja2w?oc=5
-- `결혼 18년 차` 문세윤, 허경환에 조언 "아내=이기지 못하는 상대"(`미우새`) (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DNHRhNGZJNy1HaEM3SHRqTVl3Y0cybEY1OUxaNVMxeTkwdVdHUXNPRVI0RjE5MWI0Ri1MR0xiOEM3cHA0bHVHTmYwSi1lSmxVNFBGQlNaMzlwaDRhN082dVNQZGs1UQ?oc=5
+- `결혼 18년 차` 문세윤, 허경환에 조언 "아내=이기지 못하는 상대"(`미우새`) (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aenR0TUN2RWhsU0x3WjRrTUFUemw1VW44Wnh5N0RzMTZIZ3Ribjk4QUU0V3FtYjVFVjc2SW5UYW0zeXNDaHpQXzNaQUFQaERFcDF4RGQzaDkxNTdzcWg0Qw?oc=5
 - `결혼+새 생명 겹경사` 허경환...모친 소감 "통영 난리 났다" (`미우새`) (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNbFpDcW5WTnl3UjdpMjhLOTlTcXVpMWVOQ29kT3JzUy1NRGt4X1NvaTV4TUt3djRoZFRuOUg3dVY4WUJRS0N1X1N6a09mOXhYREU5cXVSY204ZldNUGEzMzAxRDQzUQ?oc=5
 - 허경환 모친, 子 '결혼·혼전임신' 겹경사에 "할머니 됐어요~" 자랑 ('미우새') (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxOcUgwY1V1Y3ZVdjlWeEN3ai01aTFLXzFwbzJsN01hb19La3pGbl8xU2Z6SHVYRzVRbjFOeU9pdnhTTjNBbHpueUVBWV9TYTFVTmMxZUIyTm5icnFNZ0d2SGRaOGhCeTduZ3AxWG04ejN5d3hyQ3g2UVZMVmlfQndZcWpSUWw?oc=5
 - 하석진, 예비 장인 류승수와 모친 진경 열애 알고 충격 (‘사랑이 온다’) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RWmxTZHdWV1BKMlZuRlRaRGVIVGhTd1JTXzh6OE9BbWJ3dDBHZ2JpRzBEellRLXpraWZtVmtkX3B1M1Z3TTMxc1pNUWVjakxoaGxYcEJTUzRuYm9ZRXVKeDd0VQ?oc=5
+- "커피차 보내라" "왜 침묵하나"... 연예인 향한 선결제 요구 논란 (조선일보) https://news.google.com/rss/articles/CBMikAFBVV95cUxNNU1SSWtweDIwMmN0Q0NHTnFpc0JDMy1YS3k0ZDR6NmZHZktSdHVoVllQVGsxSy1STjFsRzNJQ0pISXoxeVlNNC1DS2NIOUpIRFRKRkVSaW8zM3JZdzI4YWZ3ZndrVklMbVM5T3BuamQxcU5PcWc3a3ZCcEVPSUlob203azNveDVNbUNzVVhrWFM?oc=5
 - 대하드라마 '문무' 결방…13회 대신 75분 분량 몰아보기 특집 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFBXWmNZdVdmQkhsNmFjeWZBWHZndjV0bnA1aHd2OUFPU19RdFhfZzgxSGRlY0JOdnA3b2t5RmsycHVMVGdBelRnV2ZLeVpjMzQteGphaS1qTC1DRGd4T0pQT2hUcUo2RGoxSGxKQmZB?oc=5
 - 영림, KBS2 주말드라마 ‘사랑이 온다’ 제작 지원…주방·수납 공간 등장 (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE15X3FMdi1TbDVGS2M1di1seEZDeE5ZV2tMZnhPOXl5X25DUUNJbThCaExwZzBBOF9xWU5oOVF0dXA5LUtDcEM2bDM2T0tZRExDbVdXNU9nS2UtWEtOQVlKUS1LWVYwUDhJWi1LZHlneVk2MUNE?oc=5
 - 김재원, '2026 KBS 연예대상' 2관왕…신인상·베스트 커플상 수상 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Da0ZqMFdLT2szY0tDd1RYS01ud0t2QTcyZWM0aDdlaGhDSEVTTElzMC1Yb0tZQTJNOEphMVVQVU1yTURIWUN4ZGUtU3RrTVdCVjZSYndCTDBJLTNxaGlvcg?oc=5
 - MBC는 29일, SBS는 30일 연예대상… 지상파 예능 스타 총출동 (데일리25) https://news.google.com/rss/articles/CBMibkFVX3lxTE9sZGdUMTN5WktodE5Fa1dHQXJVS3RIc3IzTUFXSTVfWHdPc1pJODlXWUU4TjJWSTRkYWthLS1mVk0tMVU5cnRGa0plQUxPRlp3OUVWRHo0a0hHRWJrNlRBYnAwcktRdnNKNHo5a2pn?oc=5
 - [IS포토|SBS가요대전] 연준-안유진-성찬, '오늘의 MC' (일요서울i) https://news.google.com/rss/articles/CBMib0FVX3lxTE5EZEIxcFU3X29RNWxWSnMwbzhfcm1TRm4ycU9jOEdsV0JvOFFIdllQT0V0U2R5cldoVXR5VjA4VE4yT3I3dy1OME1fRkt5TExFWXBVeDZmU3pmT3FheFpRbi15TG1qNHNPbG9OekFZNA?oc=5
 - "너무 지루해서"…생방송 `연예대상` 중 꾸벅 조는 야노 시호, 카메라에 딱 걸렸다 (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vLVkwVEFuQ3pIMXVTMW00bXNkMUhyQ0htRUZqQ3VTU3R5ZDZneFZ2UTNQV0JxRFpOakQwQVBjc0R3UDRfdTViN3RUUEdxVnNOTWhLczZETVp5c3FObTBlaA?oc=5
+- 이기택 ‘1박 2일’ 합류 반년만 경사…‘KBS 연예대상’ 신인상 영예 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VQmF3eWRZdUFCdC1SOHBkU3ZMVnV0dGxScThvLUtVUmIzYVRCcFVDUjlKVG11aXNBcHZ1RVpCY2k1YlAxSl9uWUN6dFNHai1xcFVUbERCSFVHVFk?oc=5
 - ‘신인감독 김연경2’ 77일 대장정 오늘 끝…구단주 나타났을까, 결국 최종회서 가려진다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtNlNxdTRya05QNmE2dlc2ODVOUFdHNTZ2YXhNdDlFTXpSNm1wSTE0R2xhYjQwVUItWWJwMDZ6c0JoVEd5ekN2X203bUMyeVRFMWhwUkRn?oc=5
 - 가비 결혼·임신 발표 후 악플…승헌쓰 욕설 답글 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoQkJfNHh5ZGpYZm5xWUg1eXl2Z1F2ekZfWkczcHNyb1BrY1pwTmlncUtpTmNlODd1ak1ORXN0MEk5cUJrVkhMYTcxNA?oc=5
-- 허경환 결혼 발표…영탁 등 동료 40여명 축하 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWeF84YmQzYjFqRHBLbEdrMUJBUjJJb1RnVmZpNE1EWlluSkEzYWNhd21ZNTNVN3lWNW4xNmlPak4yaTVFa3FaVklpYw?oc=5
-- '로브♥' 가비, 임신 중 맞아? 킬힐에 초미니 입고 '발차기 격렬 댄스' 깜짝[Oh!쎈 이슈] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnhKZmloWTk3R3VuelNYaHdpWlFDaWxwVHVyWFUta19QakQ4cG9wNUNvbUtXeDNMMFdxWHFjVm1VWEZVcFRqVFN4ZTM3RGF3OUlkMmVMVzctNWoxSkkycVI4Yml3aTNmU201VWZxV2t6S0lTM0F4dzJaQlZ4WjhNOVk5aGVUbllldVR4MHhtOA?oc=5
-- 이기택, 'KBS 연예대상' 신인상 수상…연기·예능 신인상 2관왕 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBYnNMclI0UTZ4N3JuM3VEMkdzcVBsX3RPbXpmbWN2aFIxeWVlV1U4Q3I5c1cwWlAzYTJXQlNNRlZyWjZlb0d0TW5WLWsxM0NhU2FFWlVFbC1WSjJieGcySQ?oc=5
-- ‘연예특종’ 김승우-김남주 등 톱스타 자녀 입학식 현장 포착 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MTHRaeW1Bd2s2VmJSN0tGcS12T2JKSi02YkdIZEQ5NkNEdVlncmoySENCd29IVXNHNUc1RmFpLVhRbTZ5LXhaUGJDN2lIWFFaa3Fjbw?oc=5
-- 김영희, ‘2026 KBS 연예대상’ 첫 대상 소감 전해 (한국사회복지저널) https://news.google.com/rss/articles/CBMia0FVX3lxTFB3M09TMFo5WDgwemJlSElPOElUbVdGWjNiY2JaY2ZGSlVTMTFiMVYyQ0Y3MG9mMjRWR2h0aGNtaEpZSWExRllfUDN4NUUwSmRNMkgwcDFQVy1qUXFlbndSS0NvV3FLcXZ5QW9Z?oc=5
-- '2026 KBS 연예대상' 김영희, 생애 첫 대상…"경험만큼 두꺼운 책이 없다" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE85NzlCcV96VGZCOWhZU1MzczhLRlRIc1V4OE5oSF90akdYRXNJNm9TNHd2WHlOMFFxWW8yRUhLanFqMWo3YU1SODVZa2xCVUx4cWtJd1hvYlN5V0VZZGlRaw?oc=5
-- 가비, 혼전임신·결혼 발표 뒤 악플에 자제 호소 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTFBMX3ZCT2VDWGh1Wk03X0hFOWVEU1hfeUJmajJYT3JxZ0I0Zkd2VVJzMXROWHlpajkxWHV2cWxLRWMtSmIxQ2h2UXJnak5ST3JHUTZveG93U2VqRmRYdGNyNEJCdXc4LVpEUUJzVjlaVTFzNGs?oc=5
-- 티아라의 '충격적인' 재결합 (Vietnam.vn) https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NSW5UbUVYcXZsbzFtZkE0QmNtRnJCblNKQ3NBZFJlbzJtaTdLNTFfNWRZaUFqQVdCQnJkdzVJUzRWYWFMYnlDaEFQUXNDQkVLM1h0aEJZanRjQlhEUXpRamkydndwTjJt?oc=5
-- 11화 (4편) AI 드라마로 실용인문학을 본다 (브런치) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wV0xQNlBEZlNMbFU4M2RtWXVUdnFYLUJoT3lSMUx4bEFLbVF2M2lKSkRRQmpodEZ4QmtGWnpnMEpnSkV6S0VjRVc2czJGc0FhWXUzZA?oc=5
-- 가비 ‘혼전임신·결혼’ 발표에 악담 눈살…“남편, 아이에 안 좋은 말 자제해달라” (헤럴드경제) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jRzBwenlxX2hGTTZiMFZ5NE5jemhmM01hZEFxZnZ1b0E5UUphQ3NnMVNxRnlKNi1LNktwTTF0RW1iSll0ZDc2ZWVLSmRwVmphN3Q5TVJR?oc=5
+- 김영희, 데뷔 후 첫 대상에 "마음에 품지도 못했던 상" (뉴시스) https://news.google.com/rss/articles/CBMieEFVX3lxTFBCS1BzN09qU0lqMjJ4TXctSjBXV2k1NnRFZEtxQ1B2eGtCXzRVVm5aUGEtTFFhUTJlV1ZmV2hVNjgzU3Y0djVZT3lhOXZsNEdtYS1haEp1dExZMFVaX2g4LS0xZkxzYlEyTTNMRUg5YkgzVGNvWlotWtIBeEFVX3lxTFBCS1BzN09qU0lqMjJ4TXctSjBXV2k1NnRFZEtxQ1B2eGtCXzRVVm5aUGEtTFFhUTJlV1ZmV2hVNjgzU3Y0djVZT3lhOXZsNEdtYS1haEp1dExZMFVaX2g4LS0xZkxzYlEyTTNMRUg5YkgzVGNvWlotWg?oc=5

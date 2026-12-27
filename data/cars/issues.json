@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-27T22:10:49.369403+09:00",
+ "updated": "2026-12-27T23:09:00.350172+09:00",
  "car": [
   {
    "name": "자율주행",
-   "count": 37,
+   "count": 38,
    "items": [
+    {
+     "title": "[공유+] 우버-위라이드, 자율주행 협력 런던으로 확대",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365141",
+     "t": "2026-12-27T22:44:00+09:00",
+     "by": "biztribune.co.kr"
+    },
     {
      "title": "서울 심야 자율주행 택시, 셔클·카카오T·티머니GO로 호출 가능해져",
      "link": "http://www.efnews.co.kr/news/articleView.html?idxno=135098",
@@ -28,12 +34,6 @@
      "link": "http://www.breaknews.com/1264338",
      "t": "2026-12-27T18:56:00+09:00",
      "by": "breaknews.com"
-    },
-    {
-     "title": "첫 인천 자율주행 버스, 내년 도심 달린다",
-     "link": "https://www.kyeongin.com/article/1777633",
-     "t": "2026-12-27T18:26:00+09:00",
-     "by": "kyeongin.com"
     }
    ]
   },
@@ -75,7 +75,7 @@
   },
   {
    "name": "전기차",
-   "count": 28,
+   "count": 27,
    "items": [
     {
      "title": "신안군, 전기차 보조금 군비 추가 투입... 대기 신청자 14명 추가 지원",
@@ -221,8 +221,20 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 22,
+   "count": 24,
    "items": [
+    {
+     "title": "오토바이 에 반려견 매달고 주행한 60대 ‘벌금형’",
+     "link": "https://www.cjb.co.kr/home/sub.php?menukey=61&mod=view&P_NO=261227507&PRO_CODE=99",
+     "t": "2026-12-27T23:08:00+09:00",
+     "by": "cjb.co.kr"
+    },
+    {
+     "title": "오토바이 에 반려견 줄로 연결해 운전한 60대 벌금형",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749143&ref=A",
+     "t": "2026-12-27T21:51:00+09:00",
+     "by": "kbs.co.kr"
+    },
     {
      "title": "대전지법, 반려견 오토바이 에 매단채 운전한 견주 벌금형",
      "link": "https://www.tjb.co.kr/news05/bodo/view/id/107703",
@@ -240,18 +252,6 @@
      "link": "http://www.yonhapnewstv.co.kr/news/AKR20261227163259eay",
      "t": "2026-12-27T16:33:00+09:00",
      "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "정읍 고물상서 불…폐 오토바이 200대 타",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/27/2026122790072.html",
-     "t": "2026-12-27T16:24:00+09:00",
-     "by": "tvchosun.com"
-    },
-    {
-     "title": "키우던 개 끈 오토바이 에 묶고 달린 67세 ‘위험한 산책’…“미필적 고...",
-     "link": "https://www.dt.co.kr/article/12102550?ref=naver",
-     "t": "2026-12-27T15:36:00+09:00",
-     "by": "dt.co.kr"
     }
    ]
   }

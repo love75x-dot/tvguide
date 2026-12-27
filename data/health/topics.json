@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:08:37.196154+09:00",
+ "updated": "2026-12-27T21:10:55.685745+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -591,6 +591,29 @@
    ]
   },
   {
+   "name": "골다공증",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "고관절 골절 후 1년 내 사망 위험 9.41배…골다공증 관리 중요?",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217367",
+     "t": "2026-12-27T21:04:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "가임 기간 짧을수록 골다공증 위험 높아… 예방 ·관리 중요 [e건강~쏙]",
+     "link": "https://www.etoday.co.kr/news/view/2665052",
+     "t": "2026-12-26T07:00:00+09:00",
+     "by": "etoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "당뇨",
    "kind": "질환·증상",
    "count": 2,
@@ -726,23 +749,6 @@
      "link": "https://kormedi.com/?p=2930292",
      "t": "2026-12-27T08:06:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "골다공증",
-   "kind": "질환·증상",
-   "count": 1,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "가임 기간 짧을수록 골다공증 위험 높아… 예방 ·관리 중요 [e건강~쏙]",
-     "link": "https://www.etoday.co.kr/news/view/2665052",
-     "t": "2026-12-26T07:00:00+09:00",
-     "by": "etoday.co.kr"
     }
    ]
   },

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-27 20:08 (한국 시간)
+갱신: 2026-12-27 21:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 42건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
 - **독감** (질환·증상, 기사 16건)
@@ -18,6 +18,8 @@
 - **비타민D** (영양제, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 고관절 골절 후 1년 내 사망 위험 9.41배…골다공증 관리 중요? (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217367
+- 내 몸에 맞는 당뇨약은? 연령별 치료 전략 / 선내과의원 선영덕 (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98683
 - “배불리 먹어도 열량 부담 없다”… 겨울철 체중 관리에 좋은 ‘이 채소... (kormedi.com) https://kormedi.com/?p=2931837
 - [길벗 따라 생활건강] 만성 가려움증 극복 위한 위대한 도전 (ikpnews.net) http://www.ikpnews.net/news/articleView.html?idxno=72391
 - [MD 칼럼] 발에 난 작은 상처가 절단으로…당뇨발 예방은 매일 발 확인부... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217353
@@ -46,5 +48,3 @@
 - 독감 유행·노로바이러스 확산… 고양시, 겨울철 감염병 대응 강화 (kyeonggi.com) https://www.kyeonggi.com/article/20261227580160
 - 먹고 마실 일 많은 연말, 당뇨병 환자가 지킬 4가지 수칙 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402452.html
 - 불음주계에 뿌리 둔 태국의 석 달 금주 운동 (beopbo.com) https://www.beopbo.com/news/articleView.html?idxno=339925
-- 겨울철에도 요로결석 주의…비만·대사 질환 ,재발 위험 높인다 (segye.com) https://www.segye.com/newsView/20261227506346?OutUrl=naver
-- 대전 동구, 겨울철 가로수 보호책 13㎞ 설치…한파·제설제 피해 예방 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119950

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T20:08:37.196154+09:00",
+ "updated": "2026-12-27T21:10:55.685745+09:00",
  "topics": [
   {
    "name": "손흥민",
    "kind": "축구",
-   "count": 88,
+   "count": 81,
    "angles": [
     "경기 결과",
     "이적·계약",
@@ -12,6 +12,12 @@
     "부상"
    ],
    "items": [
+    {
+     "title": "‘127G 손흥민 넘었다!’ 괴물 FW 홀란, PL 통산 128골 달성→프리미어리...",
+     "link": "https://sports.khan.co.kr/article/202612272021003?pt=nv",
+     "t": "2026-12-27T20:22:00+09:00",
+     "by": "sports.khan.co.kr"
+    },
     {
      "title": "손흥민 과 동행 이대로 끝나나...LAFC 우승 도전 적신호, 잔류 거절하고...",
      "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102896",
@@ -35,19 +41,13 @@
      "link": "https://www.khan.co.kr/article/202612271925005",
      "t": "2026-12-27T19:25:00+09:00",
      "by": "khan.co.kr"
-    },
-    {
-     "title": "'두 배 빠른 속도' 홀란, 손흥민 기록 넘었다...149경기 128골로 EPL 통산...",
-     "link": "https://www.maniareport.com/view.php?ud=202612271124231526cf2d78c68_19",
-     "t": "2026-12-27T18:58:00+09:00",
-     "by": "maniareport.com"
     }
    ]
   },
   {
    "name": "이강인",
    "kind": "축구",
-   "count": 68,
+   "count": 66,
    "angles": [
     "경기 결과",
     "이적·계약",
@@ -55,6 +55,12 @@
     "부상"
    ],
    "items": [
+    {
+     "title": "이강인 찬스 다 날려먹더니 부상 악재까지...아틀레티코서 씁쓸한 추락...",
+     "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102897",
+     "t": "2026-12-27T20:25:00+09:00",
+     "by": "fourfourtwo.co.kr"
+    },
     {
      "title": "'이승우도 아센시오도 당황' 이강인 SNS, 아틀레티코 공식 SNS까지 \"저희...",
      "link": "http://www.osen.co.kr/article/G1112928572",
@@ -78,19 +84,13 @@
      "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701554",
      "t": "2026-12-27T15:10:00+09:00",
      "by": "interfootball.co.kr"
-    },
-    {
-     "title": "\"기술은 인정, 영향력은 글쎄\"… 이강인 향한 스페인 언론의 날 선 평가...",
-     "link": "https://mhnse.com/news/articleView.html?idxno=1753973",
-     "t": "2026-12-27T15:01:00+09:00",
-     "by": "mhnse.com"
     }
    ]
   },
   {
    "name": "김민재",
    "kind": "축구",
-   "count": 51,
+   "count": 50,
    "angles": [
     "부상",
     "경기 결과",
@@ -133,7 +133,7 @@
   {
    "name": "K리그",
    "kind": "축구",
-   "count": 33,
+   "count": 32,
    "angles": [
     "이적·계약",
     "대표팀",
@@ -173,15 +173,61 @@
    ]
   },
   {
+   "name": "김연경",
+   "kind": "배구",
+   "count": 32,
+   "angles": [
+    "대표팀"
+   ],
+   "items": [
+    {
+     "title": "'신인감독 김연경2' 결말, 제8구단 창단 이뤄질까",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793702",
+     "t": "2026-12-27T20:46:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "‘신인감독 김연경2’ 77일 대장정 오늘 끝…구단주 나타났을까, 결국 ...",
+     "link": "https://www.wikitree.co.kr/articles/1186764",
+     "t": "2026-12-27T20:28:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "‘신인감독 김연경2’, 오늘(27일) 종영…‘프로구단 창단’ 실현될까",
+     "link": "https://www.mk.co.kr/article/12243768",
+     "t": "2026-12-27T18:10:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "김연경 감독 진지한 표정…‘필승 원더독스’, 마지막에 웃을까 (‘신인...",
+     "link": "https://isplus.com/article/view/isp202612270095",
+     "t": "2026-12-27T17:44:00+09:00",
+     "by": "isplus.com"
+    },
+    {
+     "title": "'신인감독 김연경2' 오늘 밤 마지막 이야기",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612270054",
+     "t": "2026-12-27T17:02:00+09:00",
+     "by": "bntnews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "오현규",
    "kind": "축구",
-   "count": 31,
+   "count": 30,
    "angles": [
     "경기 결과",
     "이적·계약",
     "대표팀"
    ],
    "items": [
+    {
+     "title": "토트넘이 눈독 들이는 이유 있었다...\"오현규는 12월의 왕\" 월클 경쟁자...",
+     "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102899",
+     "t": "2026-12-27T20:55:00+09:00",
+     "by": "fourfourtwo.co.kr"
+    },
     {
      "title": "‘토트넘 영입설? 사실무근’ 베식타스, 오현규 판매 금지령…“유망주...",
      "link": "http://www.osen.co.kr/article/G1112928719",
@@ -205,52 +251,6 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=855439",
      "t": "2026-12-27T11:28:00+09:00",
      "by": "jemin.com"
-    },
-    {
-     "title": "' 손흥민 추천'도 소용없나…오현규, 토트넘행 불발? 감독이 직접 \"솔란...",
-     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701512",
-     "t": "2026-12-26T19:25:00+09:00",
-     "by": "interfootball.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "김연경",
-   "kind": "배구",
-   "count": 30,
-   "angles": [
-    "대표팀"
-   ],
-   "items": [
-    {
-     "title": "‘신인감독 김연경2’, 오늘(27일) 종영…‘프로구단 창단’ 실현될까",
-     "link": "https://www.mk.co.kr/article/12243768",
-     "t": "2026-12-27T18:10:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "김연경 감독 진지한 표정…‘필승 원더독스’, 마지막에 웃을까 (‘신인...",
-     "link": "https://isplus.com/article/view/isp202612270095",
-     "t": "2026-12-27T17:44:00+09:00",
-     "by": "isplus.com"
-    },
-    {
-     "title": "'신인감독 김연경2' 오늘 밤 마지막 이야기",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612270054",
-     "t": "2026-12-27T17:02:00+09:00",
-     "by": "bntnews.co.kr"
-    },
-    {
-     "title": "알고 보니 올해 마지막 방송이었다…김연경, 77일간의 대장정 끝 결국 ...",
-     "link": "https://www.tenasia.co.kr/article/2026122739124",
-     "t": "2026-12-27T15:39:00+09:00",
-     "by": "tenasia.co.kr"
-    },
-    {
-     "title": "종영 앞둔 '신인감독 김연경2', 라스트 댄스 남았다⋯구단주 응답할까",
-     "link": "http://www.joynews24.com/view/9992257",
-     "t": "2026-12-27T14:54:00+09:00",
-     "by": "joynews24.com"
     }
    ]
   },
@@ -296,9 +296,49 @@
    ]
   },
   {
+   "name": "신유빈",
+   "kind": "기타 종목",
+   "count": 17,
+   "angles": [
+    "경기 결과"
+   ],
+   "items": [
+    {
+     "title": "권혁-유한나, '세계 1위' 임종훈- 신유빈 꺾고 탁구 종합선수권 결승행",
+     "link": "https://www.newspim.com/news/view/20261227000202",
+     "t": "2026-12-27T20:18:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "권혁ㆍ유한나, 세계 1위 임종훈ㆍ 신유빈 꺾고 종합탁구선수권 결승행",
+     "link": "https://www.etoday.co.kr/news/view/2665538",
+     "t": "2026-12-27T20:12:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "'세계 1위' 임종훈- 신유빈 꺾은 권혁-유한나…종합탁구 혼복 결승행",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855578",
+     "t": "2026-12-27T19:58:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "세계 1위 임종훈- 신유빈 무너졌다 ... 권혁-유한나 조, 대어 낚고 종합선...",
+     "link": "https://www.chosun.com/sports/sports_general/2026/12/27/OM3SSR4KJVFYBFDRWVIBCCLTIM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-27T19:41:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "탁구 혼합복식 세계랭킹 1위 임종훈- 신유빈 이 무너졌다...종별선수권 준...",
+     "link": "https://www.seoul.co.kr/news/sport/table-tennis/2026/12/27/20261227500094?wlog_tag3=naver",
+     "t": "2026-12-27T19:39:00+09:00",
+     "by": "seoul.co.kr"
+    }
+   ]
+  },
+  {
    "name": "안세영",
    "kind": "기타 종목",
-   "count": 16,
+   "count": 15,
    "angles": [
     "대표팀"
    ],
@@ -332,46 +372,6 @@
      "link": "https://mhnse.com/news/articleView.html?idxno=1753959",
      "t": "2026-12-27T12:02:00+09:00",
      "by": "mhnse.com"
-    }
-   ]
-  },
-  {
-   "name": "신유빈",
-   "kind": "기타 종목",
-   "count": 15,
-   "angles": [
-    "경기 결과"
-   ],
-   "items": [
-    {
-     "title": "'세계 1위' 임종훈- 신유빈 꺾은 권혁-유한나…종합탁구 혼복 결승행",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855578",
-     "t": "2026-12-27T19:58:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "세계 1위 임종훈- 신유빈 무너졌다 ... 권혁-유한나 조, 대어 낚고 종합선...",
-     "link": "https://www.chosun.com/sports/sports_general/2026/12/27/OM3SSR4KJVFYBFDRWVIBCCLTIM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-27T19:41:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "탁구 혼합복식 세계랭킹 1위 임종훈- 신유빈 이 무너졌다...종별선수권 준...",
-     "link": "https://www.seoul.co.kr/news/sport/table-tennis/2026/12/27/20261227500094?wlog_tag3=naver",
-     "t": "2026-12-27T19:39:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "권혁-유한나, 종합탁구선수권서 '세계 1위' 임종훈- 신유빈 격파",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911475&plink=ORI&cooper=NAVER",
-     "t": "2026-12-27T19:16:00+09:00",
-     "by": "sbs.co.kr"
-    },
-    {
-     "title": "권혁-유한나, 종합탁구선수권서 '세계 1위' 임종훈- 신유빈 격파(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261227046851007?input=1195m",
-     "t": "2026-12-27T18:44:00+09:00",
-     "by": "yna.co.kr"
     }
    ]
   },
@@ -460,7 +460,7 @@
   {
    "name": "허훈",
    "kind": "농구",
-   "count": 12,
+   "count": 11,
    "angles": [
     "경기 결과",
     "부상",
@@ -582,46 +582,6 @@
    ]
   },
   {
-   "name": "허수봉",
-   "kind": "배구",
-   "count": 8,
-   "angles": [
-    "부상"
-   ],
-   "items": [
-    {
-     "title": "[배구] 한국전력, 허수봉 결장 현대캐피탈에 역전승",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3460892",
-     "t": "2026-12-27T10:32:00+09:00",
-     "by": "newscj.com"
-    },
-    {
-     "title": "남자배구 한국전력, 허수봉 빠진 현대캐피탈에 역전승(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261226040351007?input=1195m",
-     "t": "2026-12-26T17:46:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "'어쩌나' 허수봉·신호진 부상, 이탈 공백 컸다...\"이 시점에 부상 아쉽...",
-     "link": "https://www.mydaily.co.kr/page/view/2026122614462685761",
-     "t": "2026-12-26T16:37:00+09:00",
-     "by": "mydaily.co.kr"
-    },
-    {
-     "title": "우스만 27점 폭발…한국전력, 허수봉 빠진 현대캐피탈 꺾고 1위 탈환",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309925",
-     "t": "2026-12-26T16:20:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "[AI상보] 한국전력, '허수봉 결장' 현대캐피탈 꺾고 3연승...10승 선착·선...",
-     "link": "https://www.newspim.com/news/view/20261226000090",
-     "t": "2026-12-26T16:18:00+09:00",
-     "by": "newspim.com"
-    }
-   ]
-  },
-  {
    "name": "강소휘",
    "kind": "배구",
    "count": 7,
@@ -658,6 +618,46 @@
      "link": "https://www.newspim.com/news/view/20261226000122",
      "t": "2026-12-26T17:55:00+09:00",
      "by": "newspim.com"
+    }
+   ]
+  },
+  {
+   "name": "허수봉",
+   "kind": "배구",
+   "count": 7,
+   "angles": [
+    "부상"
+   ],
+   "items": [
+    {
+     "title": "남자배구 한국전력, 허수봉 빠진 현대캐피탈에 역전승(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261226040351007?input=1195m",
+     "t": "2026-12-26T17:46:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "'어쩌나' 허수봉·신호진 부상, 이탈 공백 컸다...\"이 시점에 부상 아쉽...",
+     "link": "https://www.mydaily.co.kr/page/view/2026122614462685761",
+     "t": "2026-12-26T16:37:00+09:00",
+     "by": "mydaily.co.kr"
+    },
+    {
+     "title": "우스만 27점 폭발…한국전력, 허수봉 빠진 현대캐피탈 꺾고 1위 탈환",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309925",
+     "t": "2026-12-26T16:20:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "[AI상보] 한국전력, '허수봉 결장' 현대캐피탈 꺾고 3연승...10승 선착·선...",
+     "link": "https://www.newspim.com/news/view/20261226000090",
+     "t": "2026-12-26T16:18:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "한전, '허수봉 결장' 현대캐피탈에 3-1 역전승…선두 탈환",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924353",
+     "t": "2026-12-26T16:13:00+09:00",
+     "by": "newsis.com"
     }
    ]
   },
@@ -1058,32 +1058,31 @@
    ]
   },
   {
-   "name": "김하성",
-   "kind": "야구",
+   "name": "황희찬",
+   "kind": "축구",
    "count": 3,
    "angles": [
     "경기 결과",
-    "이적·계약",
-    "부상"
+    "이적·계약"
    ],
    "items": [
     {
-     "title": "'골글 유격수' 김하성 데려왔는데 아직도 내야수비가 문제?…美SI \"DET, 우...",
-     "link": "https://www.sportschosun.com/baseball/2026-12-27/202612270100153740011582",
-     "t": "2026-12-27T10:52:00+09:00",
-     "by": "sportschosun.com"
+     "title": "황희찬 12 경기 2골 넣는 동안 벌써 7골이라니…日 축구 대형 스타 탄생...",
+     "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102898",
+     "t": "2026-12-27T20:35:00+09:00",
+     "by": "fourfourtwo.co.kr"
     },
     {
-     "title": "김하성 75% 삭감·롯데는 170억 투자…스포츠계 뼈아픈 계약들 [머니볼]",
-     "link": "https://www.dailian.co.kr/news/view/1732151/?sc=Naver",
-     "t": "2026-12-26T12:12:00+09:00",
-     "by": "dailian.co.kr"
+     "title": "2년 만에 터진 황희찬…독일서 부활, 43억 완전이적 기대",
+     "link": "https://www.ftimes.kr/news/articleView.html?idxno=41903",
+     "t": "2026-12-27T14:52:00+09:00",
+     "by": "ftimes.kr"
     },
     {
-     "title": "'美서 2년간 22승' 37세 日 에이스, 결국 친정팀 복귀… 이정후 ·김하성도...",
-     "link": "http://www.osen.co.kr/article/G1112927224",
-     "t": "2026-12-25T11:12:00+09:00",
-     "by": "osen.co.kr"
+     "title": "황희찬, 2경기 연속골로 가까스로 자존심 지켰다…전반기 '승자' 선정에...",
+     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701546",
+     "t": "2026-12-27T11:45:00+09:00",
+     "by": "interfootball.co.kr"
     }
    ]
   },
@@ -1110,24 +1109,25 @@
    ]
   },
   {
-   "name": "라건아",
-   "kind": "농구",
+   "name": "김하성",
+   "kind": "야구",
    "count": 2,
    "angles": [
-    "경기 결과"
+    "이적·계약",
+    "부상"
    ],
    "items": [
     {
-     "title": "또, 이주영 맹활약, 그리고 라건아의 헌신…'연승 잡는' 한국가스공사 ...",
-     "link": "https://dgmbc.com/NewsArticle/881103",
-     "t": "2026-12-27T16:24:00+09:00",
-     "by": "dgmbc.com"
+     "title": "김하성 75% 삭감·롯데는 170억 투자…스포츠계 뼈아픈 계약들 [머니볼]",
+     "link": "https://www.dailian.co.kr/news/view/1732151/?sc=Naver",
+     "t": "2026-12-26T12:12:00+09:00",
+     "by": "dailian.co.kr"
     },
     {
-     "title": "대구 라건아 돌파",
-     "link": "https://www.yna.co.kr/view/PYH20261225033300052?input=1196m",
-     "t": "2026-12-25T15:12:00+09:00",
-     "by": "yna.co.kr"
+     "title": "'美서 2년간 22승' 37세 日 에이스, 결국 친정팀 복귀… 이정후 ·김하성도...",
+     "link": "http://www.osen.co.kr/article/G1112927224",
+     "t": "2026-12-25T11:12:00+09:00",
+     "by": "osen.co.kr"
     }
    ]
   }

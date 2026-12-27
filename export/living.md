@@ -1,13 +1,13 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-27 20:08 (한국 시간)
+갱신: 2026-12-27 21:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 32건) · 많이 다룬 방향: 절약, 방법
 - **김장** (계절 살림, 기사 16건)
-- **보일러** (계절 살림, 기사 12건) · 많이 다룬 방향: 절약, 방법
-- **전기요금** (생활비·절약, 기사 11건) · 많이 다룬 방향: 절약, 주의
+- **보일러** (계절 살림, 기사 13건) · 많이 다룬 방향: 절약, 방법
+- **전기요금** (생활비·절약, 기사 12건) · 많이 다룬 방향: 절약, 주의
 - **동파** (계절 살림, 기사 8건) · 많이 다룬 방향: 주의, 방법
-- **먼지** (청소·세탁, 기사 4건) · 많이 다룬 방향: 방법
 - **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 추천, 절약
+- **먼지** (청소·세탁, 기사 3건) · 많이 다룬 방향: 방법
 - **정리** (정리·수납, 기사 3건) · 많이 다룬 방향: 방법
 - **고물가** (생활비·절약, 기사 2건) · 많이 다룬 방향: 추천
 - **관리비** (생활비·절약, 기사 2건)
@@ -34,6 +34,11 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- 삼성전자, 에어컨·보일러 하나로…냉방할 때 버리는 열로 온수 만든다 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065613199186649
+- [신재일의 세상읽기] 전기요금 과 나라빚 그리고 한국은행 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=735585
+- 울산 분산에너지특화지역, 도심형 시민 생활권으로 확대 (ujeil.com) http://www.ujeil.com/news/articleView.html?idxno=397609
+- [위키 꿀팁 ] 수도꼭지에 젖은 천을 감싸 보세요…박박 문지를 필요가 없... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186766
+- [창원소식]DN솔루션즈, 사랑의 김장 김치 기탁 등 (newsis.com) https://www.newsis.com/view/NISX20261227_0003924976
 - 강원 고성, 농촌형 에너지 지산지소 첫발 떼나 (ikpnews.net) http://www.ikpnews.net/news/articleView.html?idxno=72370
 - 연탄·김장부터 청년 자립까지...금융권, 연말 나눔 온도 높인다 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261227023338184
 - "월급 500만원 받아 이자만 250만원"…그때는 내 집 마련이 무조건 행복... (fnnews.com) https://www.fnnews.com/news/202612271923040512
@@ -49,8 +54,3 @@
 - “자식 죽은 집, 과일 깎아 먹더라” 유품 정리 사 경악한 장면 (joongang.co.kr) https://www.joongang.co.kr/article/25491090
 - 에너지판 ‘인구주택 총조사’ 착수… 온실가스 정책 실효성 높인다 (sedaily.com) https://www.sedaily.com/article/20131332?ref=naver
 - [위키 꿀팁 ] 쇼핑백 '손잡이'에 카드를 붙여 보세요…장갑 주인이 한눈에... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186748
-- 분유통 그냥 버리지 말고 주방 싱크대에 올려 두세요… 이런 쓰임새는 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186138
-- 충북 충주·진천 분산에너지 특화지역 선정 (dynews.co.kr) https://www.dynews.co.kr/news/articleView.html?idxno=880115
-- 5천 년 민초의 생활문명이 대한민국 잠재력..'생활문명 대발굴 프로젝트... (breaknews.com) http://www.breaknews.com/1264319
-- 삼성전자, 실외기 한 대로 냉방·바닥 난방 ·급탕 제공 'EHS 올인원' 국내... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3175873
-- 실외기 한 대로 냉 난방 ·온수까지…삼성전자, 가정용 히트펌프 출시 (joongang.co.kr) https://www.joongang.co.kr/article/25491067

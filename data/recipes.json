@@ -1,9 +1,28 @@
 {
- "updated": "2026-12-27T16:11:01.624052+09:00",
- "ended": [
-  "전지적 참견 시점"
- ],
+ "updated": "2026-12-27T17:10:53.614064+09:00",
+ "ended": [],
  "articles": [
+  {
+   "title": "알토란, 장한별 된장전골→산나물소갈비찜 레시피",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612270058",
+   "t": "2026-12-27T17:08:00+09:00",
+   "show": "알토란",
+   "by": "bntnews.co.kr"
+  },
+  {
+   "title": "'알토란' 용인 산나물소갈비찜→장한별 된장전골 레시피 전수",
+   "link": "https://enter.etoday.co.kr/news/view/307224",
+   "t": "2026-12-27T17:02:00+09:00",
+   "show": "알토란",
+   "by": "enter.etoday.co.kr"
+  },
+  {
+   "title": "'알토란' 된장전골·산나물소갈비찜 레시피 대방출",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793734",
+   "t": "2026-12-27T16:54:00+09:00",
+   "show": "알토란",
+   "by": "gukjenews.com"
+  },
   {
    "title": "안성재, ‘흑백 요리 사3’ 공개 앞두고 7개월만 복귀…“지금부터가 중요...",
    "link": "https://isplus.com/article/view/isp202612270080",
@@ -17,13 +36,6 @@
    "t": "2026-12-27T10:29:00+09:00",
    "show": "흑백요리사",
    "by": "sports.khan.co.kr"
-  },
-  {
-   "title": "29CM, '29 스타일 레시피 ' 가을·겨울 소개 상품 거래액 86%↑",
-   "link": "https://www.slist.kr/news/articleView.html?idxno=792684",
-   "t": "2026-12-26T09:18:00+09:00",
-   "show": null,
-   "by": "slist.kr"
   },
   {
    "title": "나혼자산다, 덩어리즈 봄동비빔국수 #나혼산",
@@ -87,25 +99,28 @@
    "t": "2026-12-24T22:14:00+09:00",
    "show": "편스토랑",
    "by": "joynews24.com"
-  },
-  {
-   "title": "' 편스토랑 ' 차승원, 김치찌개에 식용유를? 5분만에 뚝딱 김치찌개+김치...",
-   "link": "http://www.joynews24.com/view/9992036",
-   "t": "2026-12-24T21:50:00+09:00",
-   "show": "편스토랑",
-   "by": "joynews24.com"
   }
  ],
  "dishes": [
   {
-   "name": "김치찌개",
-   "count": 1,
+   "name": "된장전골",
+   "count": 3,
    "shows": [
-    "편스토랑"
+    "알토란"
    ],
-   "link": "http://www.joynews24.com/view/9992036",
-   "title": "' 편스토랑 ' 차승원, 김치찌개에 식용유를? 5분만에 뚝딱 김치찌개+김치...",
-   "t": "2026-12-24T21:50:00+09:00"
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612270058",
+   "title": "알토란, 장한별 된장전골→산나물소갈비찜 레시피",
+   "t": "2026-12-27T17:08:00+09:00"
+  },
+  {
+   "name": "산나물소갈비찜",
+   "count": 3,
+   "shows": [
+    "알토란"
+   ],
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612270058",
+   "title": "알토란, 장한별 된장전골→산나물소갈비찜 레시피",
+   "t": "2026-12-27T17:08:00+09:00"
   },
   {
    "name": "제육볶음",

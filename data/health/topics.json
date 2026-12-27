@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T16:11:01.624052+09:00",
+ "updated": "2026-12-27T17:10:53.614064+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 39,
+   "count": 40,
    "angles": [
     "효능",
     "먹는 법",
@@ -12,6 +12,12 @@
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "서울시 혈당 캐치9988 참여자 60.1% 공복 혈당 감소",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793744",
+     "t": "2026-12-27T17:04:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "대덕구, 혈압· 혈당 계 무료 대여…만성질환 자가 관리 지원",
      "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119934",
@@ -35,19 +41,13 @@
      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201753",
      "t": "2026-12-27T13:06:00+09:00",
      "by": "ggilbo.com"
-    },
-    {
-     "title": "\"햇빛이 혈당 관리에도 도움 된다고?\"… 겨울철 햇빛 쬐기 좋은 시간은",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71912",
-     "t": "2026-12-27T12:00:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 22,
+   "count": 17,
    "angles": [],
    "items": [
     {
@@ -203,47 +203,6 @@
    ]
   },
   {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "[김연수의 식탁이야기(112)] 눈곱인 줄 알았는데, 눈꺼풀 염증 신호?",
-     "link": "https://www.news2day.co.kr/article/20261224500150",
-     "t": "2026-12-26T07:10:00+09:00",
-     "by": "news2day.co.kr"
-    },
-    {
-     "title": "팔꿈치 아픈데 원인은 손목·손가락?…만성 '엘보' 단순 염증 아닌 퇴행...",
-     "link": "https://www.sportschosun.com/life/2026-12-25/202612250100145200010894",
-     "t": "2026-12-25T11:26:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "\"혈액 염증 수치 높거나 빨리 늘면 인지기능 저하 가속\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261224112039hnh",
-     "t": "2026-12-25T07:01:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "“염증 쌓이고, 당뇨병 위험 급등”… 약사가 꼽은 ‘설탕 폭탄 음식’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302912.html",
-     "t": "2026-12-25T02:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“당장 테이블서 치워야”… 매일 먹은 ‘이 영양제’, 염증 키우고 있...",
-     "link": "https://kormedi.com/?p=2931526",
-     "t": "2026-12-25T00:21:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "면역력",
    "kind": "질환·증상",
    "count": 6,
@@ -282,6 +241,46 @@
      "link": "https://enter.etoday.co.kr/news/view/307180",
      "t": "2026-12-25T23:10:00+09:00",
      "by": "enter.etoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "[김연수의 식탁이야기(112)] 눈곱인 줄 알았는데, 눈꺼풀 염증 신호?",
+     "link": "https://www.news2day.co.kr/article/20261224500150",
+     "t": "2026-12-26T07:10:00+09:00",
+     "by": "news2day.co.kr"
+    },
+    {
+     "title": "팔꿈치 아픈데 원인은 손목·손가락?…만성 '엘보' 단순 염증 아닌 퇴행...",
+     "link": "https://www.sportschosun.com/life/2026-12-25/202612250100145200010894",
+     "t": "2026-12-25T11:26:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "\"혈액 염증 수치 높거나 빨리 늘면 인지기능 저하 가속\"",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261224112039hnh",
+     "t": "2026-12-25T07:01:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "“염증 쌓이고, 당뇨병 위험 급등”… 약사가 꼽은 ‘설탕 폭탄 음식’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302912.html",
+     "t": "2026-12-25T02:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“당장 테이블서 치워야”… 매일 먹은 ‘이 영양제’, 염증 키우고 있...",
+     "link": "https://kormedi.com/?p=2931526",
+     "t": "2026-12-25T00:21:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },

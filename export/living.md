@@ -1,10 +1,10 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-27 16:11 (한국 시간)
+갱신: 2026-12-27 17:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 37건) · 많이 다룬 방향: 절약, 방법
-- **김장** (계절 살림, 기사 23건)
-- **전기요금** (생활비·절약, 기사 13건) · 많이 다룬 방향: 절약, 주의
+- **난방** (계절 살림, 기사 34건) · 많이 다룬 방향: 절약, 방법
+- **김장** (계절 살림, 기사 20건)
 - **보일러** (계절 살림, 기사 12건) · 많이 다룬 방향: 절약, 방법
+- **전기요금** (생활비·절약, 기사 12건) · 많이 다룬 방향: 절약, 주의
 - **동파** (계절 살림, 기사 9건) · 많이 다룬 방향: 주의, 방법
 - **먼지** (청소·세탁, 기사 4건) · 많이 다룬 방향: 방법
 - **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 추천, 절약
@@ -15,7 +15,7 @@
 - **트리** (인테리어·가구, 기사 2건)
 - **가습기** (계절 살림, 기사 1건) · 많이 다룬 방향: 방법
 - **다이소** (주방·생활용품, 기사 1건)
-- **단열** (계절 살림, 기사 1건)
+- **대청소** (청소·세탁, 기사 1건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **렌터카** (여가·생활편의) 클릭 ▲367% · 블로그 후기 824981
@@ -33,6 +33,10 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- [위키 꿀팁 ] 쇼핑백 '손잡이'에 카드를 붙여 보세요…장갑 주인이 한눈에... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186748
+- 분유통 그냥 버리지 말고 주방 싱크대에 올려 두세요… 이런 쓰임새는 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186138
+- 충북 충주·진천 분산에너지 특화지역 선정 (dynews.co.kr) https://www.dynews.co.kr/news/articleView.html?idxno=880115
+- 5천 년 민초의 생활문명이 대한민국 잠재력..'생활문명 대발굴 프로젝트... (breaknews.com) http://www.breaknews.com/1264319
 - 삼성전자, 실외기 한 대로 냉방·바닥 난방 ·급탕 제공 'EHS 올인원' 국내... (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3175873
 - 실외기 한 대로 냉 난방 ·온수까지…삼성전자, 가정용 히트펌프 출시 (joongang.co.kr) https://www.joongang.co.kr/article/25491067
 - 홈플러스 영업 중단 한 달…입점업체 2000여곳도 경영 불안 장기화 (ajunews.com) https://www.ajunews.com/view/20261227144838882
@@ -49,7 +53,3 @@
 - 보일러·에어컨의 종말? 히트펌프 혁명…문제는 설치비 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124976
 - [위키꿀팁] 히터 뒤 벽에 '알루미늄 포일' 판을 대 보세요, 닿으면 위험... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186701
 - “티셔츠에 보풀이…” 수건과 나눠 세탁 하면 덜 묻는다 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431380
-- 삼성전자, 보조금 업고 난방 시장 흔든다..EHS 올인원 국내 출시 (kpenews.com) https://kpenews.com/View.aspx?No=4375373
-- 햇빛이 만드는 새로운 미래, 밀양시 에너지 자립도시로 도약 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1558354
-- 삼성전자, 냉방·바닥 난방 ·급탕 통합한 히트펌프 국내 출시 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4127230
-- 삼성전자, 냉방· 난방 ·온수를 하나로…고효율 ‘EHS 올인원’ 국내 출... (sportsseoul.com) https://www.sportsseoul.com/news/read/1658922?ref=naver

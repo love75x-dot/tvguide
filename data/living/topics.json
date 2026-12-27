@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T16:11:01.624052+09:00",
+ "updated": "2026-12-27T17:10:53.614064+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 37,
+   "count": 34,
    "angles": [
     "절약",
     "방법"
@@ -45,7 +45,7 @@
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 23,
+   "count": 20,
    "angles": [],
    "items": [
     {
@@ -77,47 +77,6 @@
      "link": "https://www.domin.co.kr/news/articleView.html?idxno=1579913",
      "t": "2026-12-26T17:32:00+09:00",
      "by": "domin.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "전기요금",
-   "kind": "생활비·절약",
-   "count": 13,
-   "angles": [
-    "절약",
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "'AI·데이터'로 숨은 전기요금 잡았다… 논산시, 지방재정대상 대통령상",
-     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929021",
-     "t": "2026-12-27T09:44:00+09:00",
-     "by": "chungnamilbo.co.kr"
-    },
-    {
-     "title": "[청년 가격표] 전기요금 동결했지만…고지서 속 '연료비조정요금' 변수",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231564",
-     "t": "2026-12-27T08:02:00+09:00",
-     "by": "youthdaily.co.kr"
-    },
-    {
-     "title": "산업용 전기요금 차등제 도입...지역은 '실망'",
-     "link": "https://news.knn.co.kr/news/article/196306",
-     "t": "2026-12-25T21:36:00+09:00",
-     "by": "knn.co.kr"
-    },
-    {
-     "title": "농사용 전기요금 4년 새 2배 육박…\"전력제도 새로 짜야\"",
-     "link": "https://www.m-economynews.com/news/article.html?no=74707",
-     "t": "2026-12-25T18:36:00+09:00",
-     "by": "m-economynews.com"
-    },
-    {
-     "title": "지역별 전기요금 제, 기존·신규 사업자 구분 충격 줄여야",
-     "link": "http://www.e2news.com/news/articleView.html?idxno=337522",
-     "t": "2026-12-25T17:00:00+09:00",
-     "by": "e2news.com"
     }
    ]
   },
@@ -159,6 +118,47 @@
      "link": "https://www.sentv.co.kr/article/view/sentv202612270008",
      "t": "2026-12-27T10:02:00+09:00",
      "by": "sentv.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "전기요금",
+   "kind": "생활비·절약",
+   "count": 12,
+   "angles": [
+    "절약",
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "'AI·데이터'로 숨은 전기요금 잡았다… 논산시, 지방재정대상 대통령상",
+     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929021",
+     "t": "2026-12-27T09:44:00+09:00",
+     "by": "chungnamilbo.co.kr"
+    },
+    {
+     "title": "[청년 가격표] 전기요금 동결했지만…고지서 속 '연료비조정요금' 변수",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231564",
+     "t": "2026-12-27T08:02:00+09:00",
+     "by": "youthdaily.co.kr"
+    },
+    {
+     "title": "산업용 전기요금 차등제 도입...지역은 '실망'",
+     "link": "https://news.knn.co.kr/news/article/196306",
+     "t": "2026-12-25T21:36:00+09:00",
+     "by": "knn.co.kr"
+    },
+    {
+     "title": "농사용 전기요금 4년 새 2배 육박…\"전력제도 새로 짜야\"",
+     "link": "https://www.m-economynews.com/news/article.html?no=74707",
+     "t": "2026-12-25T18:36:00+09:00",
+     "by": "m-economynews.com"
+    },
+    {
+     "title": "지역별 전기요금 제, 기존·신규 사업자 구분 충격 줄여야",
+     "link": "http://www.e2news.com/news/articleView.html?idxno=337522",
+     "t": "2026-12-25T17:00:00+09:00",
+     "by": "e2news.com"
     }
    ]
   },
@@ -403,20 +403,6 @@
      "link": "https://www.sedaily.com/article/20131258?ref=naver",
      "t": "2026-12-27T13:15:00+09:00",
      "by": "sedaily.com"
-    }
-   ]
-  },
-  {
-   "name": "단열",
-   "kind": "계절 살림",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "JB(주), 에너지 취약계층 지원···노후주택 단열·창호 개선",
-     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230889",
-     "t": "2026-12-24T16:34:00+09:00",
-     "by": "energy-news.co.kr"
     }
    ]
   },

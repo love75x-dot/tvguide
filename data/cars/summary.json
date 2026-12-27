@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T16:11:01.624052+09:00",
+ "updated": "2026-12-27T17:10:53.614064+09:00",
  "hot": [
   {
    "name": "렉스턴",
-   "count": 14,
-   "prev": 94,
+   "count": 11,
+   "prev": 97,
    "rise": 141,
    "moto": false,
    "why": []
@@ -34,16 +34,6 @@
    "why": []
   },
   {
-   "name": "PV5",
-   "count": 4,
-   "prev": 30,
-   "rise": -19,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
-  },
-  {
    "name": "GV70",
    "count": 3,
    "prev": 0,
@@ -52,9 +42,19 @@
    "why": []
   },
   {
-   "name": "쏘렌토",
+   "name": "PV5",
    "count": 3,
-   "prev": 3,
+   "prev": 31,
+   "rise": -19,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
+  },
+  {
+   "name": "쏘렌토",
+   "count": 2,
+   "prev": 4,
    "rise": -9,
    "moto": false,
    "why": []

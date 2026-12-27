@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:10:58.338577+09:00",
+ "updated": "2026-12-28T01:08:53.809047+09:00",
  "all": [
   {
    "name": "개인정보 유출",
@@ -39,7 +39,7 @@
   },
   {
    "name": "해킹",
-   "count": 79,
+   "count": 77,
    "items": [
     {
      "title": "삼성전자 해킹 , 인증서 탈취로 1625건 유출",
@@ -75,8 +75,14 @@
   },
   {
    "name": "씽큐 프로",
-   "count": 15,
+   "count": 16,
    "items": [
+    {
+     "title": "LG, 건물 가전 AI 관리 ‘씽큐 프로’ 내달 국내 출시",
+     "link": "https://www.donga.com/news/Economy/article/all/20261227/135272778/2",
+     "t": "2026-12-28T00:32:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "[Biz & Now] LG전자 AI 홈솔루션 ‘씽큐 프로’ 내달 출시",
      "link": "https://www.joongang.co.kr/article/25491141",
@@ -100,12 +106,42 @@
      "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1558434",
      "t": "2026-12-27T18:56:00+09:00",
      "by": "knnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "HBM4E",
+   "count": 25,
+   "items": [
+    {
+     "title": "삼전닉스, 7세대 AI메모리 ‘HBM4E’ 패권전쟁 본격화",
+     "link": "https://www.donga.com/news/Economy/article/all/20261227/135272782/2",
+     "t": "2026-12-28T00:32:00+09:00",
+     "by": "donga.com"
     },
     {
-     "title": "LG전자, 가정 넘어 건물 전체로… AI 홈 '씽큐 프로' 글로벌 확대",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143162",
-     "t": "2026-12-27T18:54:00+09:00",
-     "by": "e-science.co.kr"
+     "title": "삼성 추격에 ‘맞불’… 하이닉스, 7세대 HBM4E 양산 시작",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/28/2WDVIPBJSVFNHMXPIRJSOKE5PQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-28T00:32:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "HBM4E 양산 본격화… 한미반도체·한화비전 수혜 '정조준'",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518057",
+     "t": "2026-12-28T00:00:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
+     "title": "하이닉스 ‘HBM4E 8단’ 양산 돌입… 7세대 HBM 경쟁 치열",
+     "link": "https://www.kmib.co.kr/article/20261227501340",
+     "t": "2026-12-27T23:32:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "SK하이닉스, 세계 첫 'HBM4E 8단' 양산 돌입",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437186",
+     "t": "2026-12-27T20:16:00+09:00",
+     "by": "dailysportshankook.co.kr"
     }
    ]
   },
@@ -142,42 +178,6 @@
      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270063&t=NN",
      "t": "2026-12-27T19:11:00+09:00",
      "by": "wowtv.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "HBM4E",
-   "count": 23,
-   "items": [
-    {
-     "title": "HBM4E 양산 본격화… 한미반도체·한화비전 수혜 '정조준'",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518057",
-     "t": "2026-12-28T00:00:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "하이닉스 ‘HBM4E 8단’ 양산 돌입… 7세대 HBM 경쟁 치열",
-     "link": "https://www.kmib.co.kr/article/20261227501340",
-     "t": "2026-12-27T23:32:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "SK하이닉스, 세계 첫 'HBM4E 8단' 양산 돌입",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437186",
-     "t": "2026-12-27T20:16:00+09:00",
-     "by": "dailysportshankook.co.kr"
-    },
-    {
-     "title": "SK하이닉스 HBM4E 양산… 곽노정 사장·최태원 회장 체제서 8단 32GB 세계...",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088666",
-     "t": "2026-12-27T20:00:00+09:00",
-     "by": "newsclaim.co.kr"
-    },
-    {
-     "title": "하이닉스, 차세대 ‘HBM4E’ 업계 첫 양산",
-     "link": "https://www.khan.co.kr/article/202612271949035",
-     "t": "2026-12-27T19:49:00+09:00",
-     "by": "khan.co.kr"
     }
    ]
   },

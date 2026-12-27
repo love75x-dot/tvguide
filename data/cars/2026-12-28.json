@@ -1,7 +1,113 @@
 {
  "date": "2026-12-28",
- "updated": "2026-12-28T00:10:58.338577+09:00",
+ "updated": "2026-12-28T01:08:53.809047+09:00",
  "articles": [
+  {
+   "title": "[2026년 전기신문 10대 뉴스] 발전 5사 통합·전력망·ESS가 흔든 한 해…...",
+   "link": "https://www.electimes.com/news/articleView.html?idxno=376667",
+   "t": "2026-12-28T00:42:00+09:00",
+   "by": "electimes.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[뉴스룸에서] 중국의 로봇 무기화",
+   "link": "https://www.kmib.co.kr/article/20261227501187",
+   "t": "2026-12-28T00:39:00+09:00",
+   "by": "kmib.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "日 르네사스, 로봇 스타트업 '아톰'과 휴머노이드용 반도체 개발 나선다",
+   "link": "https://www.irobotnews.com/news/articleView.html?idxno=50275",
+   "t": "2026-12-28T00:38:00+09:00",
+   "by": "irobotnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "화낙, 고정밀 가공용 로봇 공개",
+   "link": "https://www.irobotnews.com/news/articleView.html?idxno=50286",
+   "t": "2026-12-28T00:36:00+09:00",
+   "by": "irobotnews.com",
+   "tags": [
+    "신차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "뜨거운 고객 만족 경쟁… 11개 업종, 1위 바뀌어",
+   "link": "https://www.chosun.com/economy/industry-company/2026/12/28/B4ERRWIVHVDDVAJTHYLSLZKKTU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "t": "2026-12-28T00:36:00+09:00",
+   "by": "chosun.com",
+   "tags": [
+    "현대"
+   ],
+   "cars": [],
+   "flags": [
+    "판매 1위"
+   ],
+   "moto": false
+  },
+  {
+   "title": "내년 코나·스포티지 신차 출격… 젊은 층 ‘첫차 수요’ 선점 나선다",
+   "link": "https://www.chosun.com/economy/auto/2026/12/28/O4PKW46GOFAVVIG3FVEMT4RC6M/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "t": "2026-12-28T00:34:00+09:00",
+   "by": "chosun.com",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "제네시스",
+    "KGM·르노·GM",
+    "수입차",
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [
+    "코나",
+    "스포티지"
+   ],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "새해 국산차 ‘ 신차 대전’… 코나-스포티지-렉스턴 등 출격",
+   "link": "https://www.donga.com/news/Economy/article/all/20261227/135272768/2",
+   "t": "2026-12-28T00:32:00+09:00",
+   "by": "donga.com",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "제네시스",
+    "KGM·르노·GM",
+    "수입차",
+    "전기차"
+   ],
+   "cars": [
+    "코나",
+    "스포티지",
+    "렉스턴"
+   ],
+   "flags": [],
+   "moto": false
+  },
   {
    "title": "빅터빌서 차량 정면충돌…70대 남녀 2명 사망·3명 부상",
    "link": "https://www.radiokorea.com/news/article.php?uid=513880",
@@ -56,9 +162,9 @@
    "t": "2026-12-28T00:02:00+09:00",
    "by": "fntimes.com",
    "tags": [
+    "수입차",
     "신차",
-    "현대",
-    "수입차"
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -119,11 +225,11 @@
    "t": "2026-12-28T00:01:00+09:00",
    "by": "tf.co.kr",
    "tags": [
-    "현대",
-    "기아",
     "KGM·르노·GM",
+    "기아",
     "전기차",
-    "판매·순위"
+    "판매·순위",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -135,8 +241,8 @@
    "t": "2026-12-28T00:00:00+09:00",
    "by": "kmib.co.kr",
    "tags": [
-    "신차",
     "수입차",
+    "신차",
     "전기차",
     "판매·순위"
    ],
@@ -150,8 +256,8 @@
    "t": "2026-12-28T00:00:00+09:00",
    "by": "junggi.co.kr",
    "tags": [
-    "전기차",
     "업계 이슈",
+    "전기차",
     "판매·순위"
    ],
    "cars": [],

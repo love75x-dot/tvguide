@@ -1,16 +1,16 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-28 06:08 (한국 시간)
+갱신: 2026-12-28 07:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - "정신 차리시길"…김지영, ♥6세 연상 남편 달래는 모습에 안타까움 쇄... (기사 1건) https://news.nate.com/view/20261227n14095
-- 악뮤 이수현, SNS 계정 폭파 선언…"유행 쫓아가는 인생, 건강하지 ... (기사 1건) https://news.nate.com/view/20261227n14568
+- 악뮤 이수현, SNS 계정 폭파 선언…"유행 쫓아가는 인생, 건강하지 ... (기사 2건) https://news.nate.com/view/20261227n14568
 - [속보]♥윤수영과 부부싸움 논란? 김지영 "심각했다면 안찍었다" 불편 ... (기사 1건) https://news.nate.com/view/20261227n14698
 - '최시훈과 이혼' 에일리, 파경 후 첫 무대서 "힘겨워 보여"…라이브 ... (기사 2건) https://news.nate.com/view/20261227n08864
 - "최악의 수상 소감" 비판 쇄도 '전현무'…결국 30%→4% 시청률 추락한 ... (기사 1건) https://news.nate.com/view/20261227n12018
-- [속보]이지현 '주1회 출근' 논란 입 열었다 "주5일 몸이 부서져라 일해" (기사 1건) https://news.nate.com/view/20261227n13603
+- [속보]이지현 '주1회 출근' 논란 입 열었다 "주5일 몸이 부서져라 일해" (기사 2건) https://news.nate.com/view/20261227n13603
 - '재혼' 서인영, 꽃장식도 축가도 없었다…순백 웨딩드레스 입고 함박웃음 (기사 1건) https://news.nate.com/view/20261227n14811
 - "엘베 키스, 불륜 봐주세요" 숙행, 슬그머니 신곡 발표 "용기 냈다"[스타이... (기사 1건) https://news.nate.com/view/20261227n12970
 - '뼈말라' 티아라 효민, 11년 만에 '가요대전' 출연에…'43.0kg' 극한 감량 (기사 2건) https://news.nate.com/view/20261227n12981
-- '혼전임신' 허경환, 2세 태명은 '콩이'…"초음파 사진 보니 작고 귀여워" (... (기사 9건) https://news.nate.com/view/20261227n14382
+- '혼전임신' 허경환, 2세 태명은 '콩이'…"초음파 사진 보니 작고 귀여워" (... (기사 10건) https://news.nate.com/view/20261227n14382
 - '만취 음주운전' 낸시랭, 한국 떠났다…"정말 멋진 저녁"[스타이슈] (기사 1건) https://news.nate.com/view/20261227n14566
 - 린 "'자기야 여보야 사랑아', 이제 내 노래 같지 않아" 토로 ('미우새') (기사 1건) https://news.nate.com/view/20261227n14671
 - 츄, JTBC 뉴스룸 방문 사진 올렸다가 악플 세례…결국 댓글창 닫았다 (기사 1건) https://news.nate.com/view/20261227n10597
@@ -23,6 +23,17 @@
 - 역시 기안84 답다…폭설 속에서도 꿋꿋한 러닝, 코 훌쩍이며 '낭만 만끽' (기사 1건) https://news.nate.com/view/20261227n13019
 
 ## 최근 연예 기사
+- 허경환 결혼 발표와 2세 소식 공개 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZSzQyaEtHcEs4d0g0aUpDQko5YXhNTnVGLWp1ZUw2TEdVaXVJWjZSc0Job0RFTWZUQXFUdklpS3lKYXN1WGZ5ZzRuOA?oc=5
+- [2027 가요계] SM·YG·JYP 신인 출격…뉴진스 3년 만에 컴백 (연합뉴스) https://news.google.com/rss/articles/CBMiW0FVX3lxTE43LTVFQWU5Q0xUdVQ0RW1MLVhkUFZWdndjS05lNXdHQ0ZUd3dzNkJXekNKVlRiSXJCMGhNeDU5cWZKTjJ5dE94bjNVTUh5c1RzVEtnUmxMZDI1UWvSAWBBVV95cUxOTzBUR0tXWmFSelZzRk9QeWdBMmhpVUxDNGR4TUd4OXRNZDRPUnVrTHhBZEhoR3l5bVdwSTFwRzh2SDlhb2IyekxvOXlNVUZsLVlUdDEtOXJ5a3oyeTBCaUE?oc=5
+- 장나라·김혜윤 ‘굿파트너2’ 시청률 17.5% 자체 최고…순간 20.1%·동시간대 1위 (톱뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE10bzVvQTFwRGpUYzdYUnlnNDFUemJSSEZxQ2MxWkpBZnotMUQzVmVSSWtJT3VicndOalRSaFRjeWJSOXltc0gyWVFhQmpOaFhqUXQwNXI1T3pndms0MDZ2c1lQS2J1bFliaWNHcUhocw?oc=5
+- 종영 후에도 경사 터졌다…미국 타임이 선정한 '2026 최고의 한국 드라마' 1위 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rXy1EeWFYMEpjWF9sbmVvUWRaT3Q4WEI5ZjFQajJXb0EweDhERG9BcFN1VEtkNjhHZERsazBmRWdWdnNCNmJrV3dzWmRtdnFZVXlqTmhn?oc=5
+- [SW뮤직] 아이유·이무진·스키즈 리노…새해 가요계 여는 솔로 주자들 (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lVkI1ckpwNWdFMWJVNVNlcVFuSnBLemJjZTl1bEhzekZXSUNxMWNYeEhLc3duNWxFaUtRQzBqNFgxNm9rM2tVemxObE1YUXhCNExpV0VQTzRKUWhPVzNVMU9n?oc=5
+- ‘59세 미혼’ 김광규, 허경환 결혼 충격이었나..“새벽 4시, ‘잠 안 온다’ 문자” (허경환) (OSEN) https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWLV8wbi1EdUxBemFZekFqTEJvc3lRY1c3SFZ4b0REeHZUQWZXNks2RkhlVk9Xc08zNnJpS2hCLWwzQUYyc0NxdFVKdXhzRE9aNWJF?oc=5
+- 총각 허경환은 이자~뿌쎄요.."강아지상, 키는 비슷해" ♥예비신부 비하인드 (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZS1daWDBFNGRhVGl5SHc5M3FEMU1mcFk2c2RGZU5WV3VhUDh1MkpzQ0l5TG1KTTg5cmlUOVpYQkp5ekhWdC12UC1kRzJvay1KVGJJR0pxWW9qVWFOM05MSGNnSGN2VVZJNUZDWUxDSWp2Q1k?oc=5
+- 영화·드라마 소품 렌탈업체 더프롭 해킹…고객정보에 근무자 출근기록·근무표까지 유출 (데일리시큐) https://news.google.com/rss/articles/CBMibEFVX3lxTE4yemNpS1JkT1dkV1EwZ2N6M05YQjRQcGZkazFmajAwYnZpQlJ0ak1YRk1qX0lodFNoUTFyMnpaTnF4NE1ab1UwOGFtZHlROXgwaTVrTHk3Yy16YUpMSG52bE1mNHVFZ2FhLXRRcw?oc=5
+- "이세희 닮은, 9살 연하 마케팅女" 허경환, AI 의심 속 '007작전' ♥story싹 공개 [종합] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxOSWs5MS1ETmhmbmU3dlZGdVMtdm5kTko2emNIdEd0X3hwRF9VdWpELW10T1NvSnBiSkFYZEppSm5aeWpmMjRiSHRHejd5bmZhQTdfYzZjcklhb3JNTnlqSEZHdWxILTBHc1ZkcXFZQ1FTN0hBNzFFWlRFcXZPQ1Z3N3VnTGVINzg3RkVGX0xIVQ?oc=5
+- 허경환, 서장훈에 결혼 축의금 5억원·김광규에 50만원 요청 (미우새) (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZMWEwZGt1TmVEMm1IYndQdTRkYXdGV2ZDV2Z6T0RET0Y2ZUVpU21iSE9pTFhCUDJQdFQ3dDBNSmVhRTlzSGdwNEJOSjFlTFczaEwxLUJGak5ucndQLVZCNzRmTUh6bzZFRnlhcXZTMDcwejdGYlR3aWFGdw?oc=5
+- 하루 5,000편 생성 中 ‘AI 드라마’… 영화 생태계 흔들고 해외 확장도 나서 (글로벌이코노믹) https://news.google.com/rss/articles/CBMijAFBVV95cUxPek9ObXlYRTlyRzc3dkJncmlyaXFjM1RCYllXb2paTnllQ1owREVCdG8yVW5DaUg3YWJoazVDZW00M29EMURjSV9meHFweTExbklUbWFlNGVqNWRrY3NPLVg4cGltWlhId0daTjhhak5OOHMwTmIyd1MzSzFOY1E0TnhFVGJBRFVSSjUtTw?oc=5
 - 휘몰아쳤다… 순간 시청률 ‘20.1%’ 치솟아 금토극 1위 휩쓴 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FUGxoR0ZqWlFrZFBoa25fb0RWeXRsbEJpWDh1TUlreUFfaks5SjVxQmM1MTJlMVZRanZuRFhFS3JUa2pTa2RKR01QMlpnbkRuRFVpMW13?oc=5
 - 김영희, KBS 연예대상 첫 대상 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tdU9WSEEtYUxETm5jN3ZuRTlpN21OQy15MVBJdGpSWVFDOVlLNHNlTHZuN1NZVThCMkpqM2FMaHBESGFQb2gtWTQ2QUR3X3ZzSnRIOUFFLUNQMEpCSGFvOG0yaGM?oc=5
 - 류다인, ♥이채민과 열애 인정도 당당했는데…이번엔 '럽스타' 의혹 속 사진 삭제 [엑's 이슈] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VOUxzUUVMVzNCR1R3dU5SUU5ILVV4T2dUdUtkUmpWTjQwbmprTEJXVUtaSTUtMWtNRWltenIzNlhtM3Fvc1QyRHgzVV9fY2lpaUVfVQ?oc=5
@@ -32,24 +43,13 @@
 - 스트레이 키즈 리노, 솔로 앨범 'KNOW' 트레일러 이미지 공개 (내외뉴스통신) https://news.google.com/rss/articles/CBMibEFVX3lxTE1sNmstVy00Y0dmeTdMU1RnNGF2THcyTXZfQndiV1ZhUkZfVWNCdTh2VHlqRC13WFFJUk9RdTN5QVgxaTl5TGd2bDVCQnRPaVZmZk5nQjZuVU1IenlxcG9iaUhDT3I1NVVZYzFNMtIBcEFVX3lxTE85NGhKTnJTcThmNEtrQWNkVllMMmlHZ3VaekNmYmZwMm9PWnp0Smt3dk5TeGktMXY5UlpGNFlmUVVuVTk3cUZPNWkyX2FwdHZ2ZGN4bGxYOFp2U2NSRHFnajZ5cFVXbEhFbnd6aUtaeEg?oc=5
 - 유재석은 먼저 알고 있었다…허경환 '결혼·2세' 겹경사에 "너무 행복한 일" (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBmY09iSlQ3TFpLaFN5Ql8wbmdILTU4b1FJZERtbjB1TGVhSzg2aGRPR3NWUDIxYm10UGpPS1JiS2ZRUWoySk5qSS1EUG9fQ3RvbkJiYQ?oc=5
 - tvN 진짜 일 내겠네…‘최고 시청률 17.4%’ 찍은 남배우가 ‘용’으로 나오는 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UNnpiaUF1TThkaGhlcmNQaGxDOVEtaWtBaTBzT1NCcUhSRWlaVnJDWUZjRlhjT19UQmZmN0ZwNnIzOVB6VFJkbEVmTVpmM1luVlJhMnB3?oc=5
+- '결혼' 허경환, '미우새' 먼저 택한 이유 "유재석, 정공법으로 가라고 조언…母도 걸려" [이슈&톡] (티브이데일리) https://news.google.com/rss/articles/CBMidEFVX3lxTFB5M2t6ak1jc0c2N2dJMEFJNlRsejBVQnFwSG5sZTBKYlEwMk5qeFFqR1lvbXJlUWNQaGlKdFRCdVpnbXNjNXhrU2JZTDZkVDlRYzVPNkRpWU9sSTdDUmp4LXJBNDBqbzRlOEItWWRKSkxhOXdw?oc=5
 - 드라마 라이어 집중분석 | 성폭력/강제추행 (로톡) https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvWVV4M1Q2SzlnZnlYU1p5b0JBVTdIQ1U1VmZBVGtmaThydWpNQUF2cnVDNlJtQ2VHblpGWU90bWtRcmw1VDU3THp2WHd1aXc?oc=5
 - 시즌1 6.6% 못 넘은 한국 드라마 (브런치) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoMUFZVG5MLWdtYmpOWlFnY1lHOWxFNW5PaVg1Rk55VnAyYnZzNWFneUdJQk9EdWZNWnA1MjI5SVhPTllvSXgxMkplTQ?oc=5
 - ‘신병 더 무비’, 드라마 먼저 봐야 할까 (브런치) https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tWExQazRqVE8zejhNWFlvVlk0b3NyU3pEcXc3UzNlMk0zYVBlZ0xLQTJhcFd5WG9Ka2tma2tGZFNVQWpLbmxPc2pZUQ?oc=5
 - [게임노트] ‘놀라운 반전 드라마 썼다' SOOP, 현대건설에 3-2 리버스 스윕 승리로 시즌 3승째 수확(26-12-27) (스포츠타임스) https://news.google.com/rss/articles/CBMidkFVX3lxTE1QdnprSlZ5VnpUTEtjaUVVYUo2NEpSdl9mNUtrYngyRDVZTkptLUotalBJMUFZclZBUHpkY3ZjanBRNm42VnlzZ3phaVJxSEwzWU9Hd2hNTExYNGo5ajBpYTVPT0RDUkVZLTVhbTJ4cFlNeWgtckE?oc=5
 - 예능 이어 현실에서도, 박보검, 크리스마스 이브 연탄 봉사 현장 포착 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE5falQ3aC1iSkxSMzZzeHhuSDVEdXdjaWJMTnJZV3BOSF9GeWhtUVlSSzBPcFNmbE0yS2JaUzFqam1kWndabGZZYVVyNTRZakctTko4NEk2QUxKdEZnWkI0eGZyUVFiQkRJc0s1VUdB?oc=5
-- [단독] 김준수, 하니 열애 관련 악플러 ‘고소예정’ (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE03MnJsVFgzSWk2bkJHQ1h5Wm5XSnZwQ2ZVX0FSazNvdlVhMFZLcmQ4U084OWNON0t6Wno4OGRuME05NWt6b0JxbUk4ZG5hRkNxTExjdg?oc=5
 - 드라마 기프트, 야구 성장 서사 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE9iN3owOUhqSjFDWFMwajZVb0l6azRaOGd4cy1xR0NhRnFlQVBmQlR5UnhFb1FDWGRoTzZZSjVsQWFTd3FYN0xyUlNfa2RUamM5UW5QcUlrdHBheUtiSzRyUVVfZ3hYZGRxMVMyZkZ1TEJaQQ?oc=5
 - 야별초, 드라마 ‘신의 구슬’ 호송대 이야기로 주목 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YcXJKS2xRYzRSVnp0UGlKTFoyclRxd0I3S2ZwWkhiWU9ydjQ3ZHVaZ3NCRUpheTFuTWZucTdmTUlydDFXSUQxMWJQOA?oc=5
 - 허경환, 예비신부 공개 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFBEXzMwMFJoMHpIZDJWVllhSmI3aEw0SUhOaFZzZ2FaRWs4NTk3VUw4VGFiOUVLZVV4amhqQnBmU2tWU3pySjIzMldBb3JNbnE1OF9BQzRBU3dSYWkxbmhBb1pIOWNrUzRURW9ROUFtTVkyQQ?oc=5
 - ‘혼전임신’ 허경환, 남편·아빠로서 각오..“2027년 더 열심히 할 것” [순간포착] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxPaWVNcUIxRGl0NWwwU1lPc0FPWGtFZnE2dEVhTDZwWlJmVmxIdmYyY256Y3RZbXhnZ3J1XzhvYXVLYkNnbi1zaE1PSWZYLVdIZVp1NFl1dVd0T1NwRk00NG1ibnBKWl9kQjltUTh4akxaSmxyZS1QWnJYblZxNThWTFJjRXBfWFg5Q1pvTjF5SQ?oc=5
-- "현실판 K드라마" 美·中 달군 탄핵 규탄 학생총회 (조선일보) https://news.google.com/rss/articles/CBMikAFBVV95cUxQdzNMR3o0S0d0NElwaVQ0bkNxMGJvYnRxbS11eUpFOHdudFRqRjFNY3Y2cTlsbzdqSXZmLVhlTkRvVVJwQi1qZHFjNWRQQnJJVkhtazFyQmhOOXQtUWZMcXF0dGEzcHhkQzhOdVBxb1YzT1B5Zk9ZVk1UajVkT2ptV05UMUtNQ1BPUkJEWDRDVXQ?oc=5
-- ‘기프트’ 김우빈, 한시현과의 첫 약속 지켰다..최고 시청률 8.1% (브레이크뉴스) https://news.google.com/rss/articles/CBMiSEFVX3lxTFAwOWhSRzNfZU5QSTZWd3RzQ0NqeU5zcTZRS3pNWjU2QzFmUmtWZENpcUNFZ2NESWVVR2FXQk1fMENZYXlMREoxZw?oc=5
-- “신난다” 김우빈…기프트 시청률 7.4%까지 (전남일보|진일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE1NZXdwN2prcDF5RUw3LVN3WUZldVZ3M0lNY0taMlBrR1NjOGVIbmUwTU16aE1WTDlKdWtqellVWTNpUi1jMC0zNS1QbGo3Q2pqMkVZYjMwOUJ0SVJNZUljTFdHS1lUUzlsNm52OC1xbw?oc=5
-- [중국 특징주] 中 AI 숏드라마 시장 1600% 급성장…수혜 테마 주목 (뉴스핌) https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IZmxvbzlXZm1ZWnVGTlRaMjRJTFcxUDRZbzNwaEJxdlF4d0p3d2YtektrQUxuN0NveGIwYTdmaXROQm1Oc1E2MmxROWhINFF0QU9wTi1BMEkwUVVD?oc=5
-- 子열애 모른다더니? 허경환母, 예비며느리 '엄마' 호칭에 "첫 만남부터" 기특 (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xeG9MQ2duNlhmXzk2eGJhME9hcnRKWk1oal9ENWFXbnhTR0k1NS1ZX21TMXhLQ0F3aWN4ZUdZSjVLdDFsbmxaeVd2OGV6S1l0T25QdQ?oc=5
-- 박서진, 2026 KBS 연예대상 2관왕…예능 스타로 우뚝 (전남일보|진일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE1ySTZWQjRORW14SnVWYWxzTzNZc1J6UDZZNUREaUJxSWhMd0xTS0d1ZW5HZnVIX1dpUDVKMXNFRGUxT2RycktfcDlUTEdCSXFHdXBIYVdSR1RuZXp0d3JzZEhuN0pGQWNvdDNtZEEyVQ?oc=5
-- [찰리 콕스가 말하는 데어데블의 넷플릭스 버전과 디즈니+버전의 엄청난 차이점] (티스토리) https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kQnpVSUgwTTlrWlN2YjM4a3o2TEJZd1d6cFRwdGpEME1iRDdhSjJCeVJNSW85LUljbldaSmdpY3c0M3htYW5Fc1pUQWI0Zw?oc=5
-- [대중문화 만화경] 야구 없는 겨울, 팬들에겐 야구 콘텐츠가 고맙다 (농민신문) https://news.google.com/rss/articles/CBMiWkFVX3lxTE96SzlScmV2X1JmbV9EclV0ZjhfZVZBSE1QbVJtVVcxNV92bUpUNmlXY3dHb0ZiWjA2SHFBUWdPQlQ4ZjdOSU1DOGlSUTRRcUQxNldPZDh5NV9DZw?oc=5
-- AI 드라마 시대에 다시 펼친 '황금광 시대', 문화의 몰락과 도약 사이에 선 영화 [문화 인사이트] (케이트렌디뉴스) https://news.google.com/rss/articles/CBMicEFVX3lxTE5FVEJmNC1ma3ZYUmdDSzR0WUxSeGRhVVpqWG94QVgxcGNoZExkMWl0aXgtbEgxY1pQTF9qbk4tMUJBQ0s4Y1pFTDBCaUpUb1JSRlB5T2lwWnpkZ0NLbEdvSjBGbGtLU0JSTFdBTG9uSFA?oc=5
-- ‘현혹’ 공개 D-10…미공개 드라마 중 유일하게 화제성 10위권 (ER 이코노믹리뷰) https://news.google.com/rss/articles/CBMibEFVX3lxTFBZWEJya2JPaWc3MXlXZGk4ZkNkc2NLMmtYV1VXX1pIaVBnazRUUWpmRTU5ME1ialNXemYyMGg3WHZRRzZ5X3VzR29NdUViTmR2RWJHeUpMSzlnbzlocWJZRWVDeGhGWUg2NEFSdw?oc=5
-- J.K. 롤링, 드라마 해리포터 극찬→영화는 비판? (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE81RjBGM1lrakhMbHJIMDQ1YlFmczNFTlkwZGxmVXlDSVVvMXllVW9ZOTI3V0IxRHBmb2J0MFBySFpTRDR6bXQwVFZuaVo2dHJZakZmX0I4a2tvdmo4b3d3aHQya1VoSVc3cHc4SFVlZmZNQQ?oc=5

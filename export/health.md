@@ -1,23 +1,32 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-28 06:08 (한국 시간)
+갱신: 2026-12-28 07:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 43건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
 - **혈압** (질환·증상, 기사 16건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **독감** (질환·증상, 기사 14건)
+- **면역력** (질환·증상, 기사 8건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은
 - **다이어트** (운동·생활, 기사 6건)
-- **면역력** (질환·증상, 기사 6건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
-- **염증** (질환·증상, 기사 4건)
 - **유산균** (영양제, 기사 4건)
 - **콜레스테롤** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 에 좋은
 - **노로바이러스** (질환·증상, 기사 3건)
 - **단백질** (영양제, 기사 3건)
 - **당뇨** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용
 - **대장암** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 먹는 법
+- **비타민D** (영양제, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- [건강꿀팁] 겨울철 관절 통증, '아침 뻣뻣함'…병원 가야 하는 기준 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186812
+- 안산소방서, 한파주의보에 겨울철 안전사고 예방 당부 (siminilbo.co.kr) https://siminilbo.co.kr/news/newsview.php?ncode=1160258642524521
+- [기획] '인삼'으로 챙기는 면역력, 건강한 겨울나기의 시작 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=334406
+- 유한양행, 건강기능식품 브랜드평판 1위…조욱제 대표 이끄는 브랜드 선... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=518143
+- "영양제 꼬박꼬박 챙기는데"... 나도 모르게 면역력 흔드는 습관 9가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71907
+- [2026 글로벌제약 뉴스] 파드셉 병용요법 급여…항암 병용치료 접근성 ... (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=71089
+- [이병희 한국노동연구원장] "대기업 중심 성장 산업정책, 노동존중과 균... (labortoday.co.kr) https://www.labortoday.co.kr/news/articleView.html?idxno=238432
+- 다국적제약사, 폐경 여성 건강에 주목한다 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019569
+- [브랜드평판] 유한양행, 건강기능식품 12월 1위... 고려은단, 일동제약 ... (enetnews.co.kr) https://www.enetnews.co.kr/news/articleView.html?idxno=57865
 - 안정환 혈당 올라 금주, 장윤정 술 대량구매에 팩폭 “그런데 당이 정상... (newsen.com) https://www.newsen.com/news_view.php?uid=202612280531441710
 - "'렉라자' 단독·병용 모두 효과적…폐암 정밀치료 연구 계속돼야" (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425169
 - [혁신 이끄는 의사과학자] “수업엔 정답 있지만 연구엔 없죠”… 의료... (segyebiz.com) http://www.segyebiz.com/newsView/20261227509729?OutUrl=naver
@@ -39,12 +48,3 @@
 - ‘체중 문제’ 겪는 아동, 아침에 ‘이런 공통점’ 보였다… 뭐야? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401910.html
 - 글로벌 RSV 예방시장 커지는데⋯SK바사·유바이오, 국산화 속도 낼까 (etoday.co.kr) https://www.etoday.co.kr/news/view/2664522
 - 나이 들수록 ‘어디에 사느냐’ 중요… 뇌 건강 에 좋은 동네 특징은 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402735.html
-- “짜게 먹는 것보다 위험할지도”… 과일 안 먹는 사람, 주의 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302232.html
-- 대웅제약, 제6회 4D 심포지엄 개최…당뇨병 맞춤 치료 전략 논의 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217419
-- 한 김 식히면 혈당 관리 에 좋다더니… ‘이 밥’은 소용 없다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402476.html
-- 국제성모병원·인천서부교육지원청, 학생 건강증진 협력 성과 공유 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217406
-- “CKD 환자 영양관리, 저단백보다 위험한 건 근손실” (dailyvet.co.kr) https://www.dailyvet.co.kr/news/academy/309789
-- 다이어트 도 월드클래스! 세계 최고 감독 위르겐 클롭, 무려 20kg 감량 비... (goal.com) https://www.goal.com/kr/뉴스/a/bltaefe9aed93938628
-- 건강검진 수검자 4명 중 3명 ' 관리 필요'…30대 혈압 경계 비율 최고 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217399
-- [공공기관 2차 이전, 효과 는] 나주혁신도시서 만난 사람들 (gjdream.com) http://www.gjdream.com/news/articleView.html?idxno=675421
-- 와이바이오로직스, PD-1 기반 다중항체로 차세대 항암제 시장 도전 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=517990

@@ -1,14 +1,14 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-28 06:08 (한국 시간)
+갱신: 2026-12-28 07:10 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 43곳)
-   - 심야 자율주행 택시, 3개 앱서 골라 부른다 https://www.segye.com/newsView/20261227509445?OutUrl=naver
-   - 버스 끊긴 심야·농어촌에 자율주행 호출차…2029년 완전 무인화 https://www.edaily.co.kr/News/Read?newsId=01623606645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 자율주행 실증 전국으로 확대⋯농어촌·심야시간대 교통 공백 메운다 https://www.etoday.co.kr/news/view/2665318
-2. **현대차** (언론사 30곳)
-   - 中공세 맞서… 현대차·기아, SUV 신모델 출격 https://www.segye.com/newsView/20261227509093?OutUrl=naver
-   - 현대차 로봇· 자율주행 기대에 ETF '들썩'…주간 수익률 15%↑ https://www.news1.kr/finance/general-stock/6399484
-   - 웨이모, 현대차 아이오닉5 자율주행 시험…중국산 로보택시 대체할까 [... https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612271414403810883
+1. **자율주행** (언론사 46곳)
+   - 국토부, 자율주행 실증도시 확대…29일 설명회 https://www.dailian.co.kr/news/view/1732392/?sc=Naver
+   - 국토부, 자율주행 실증사업 참여 지역·기업 공모 https://biz.heraldcorp.com/article/10981062?ref=naver
+   - 농어촌·심야에 부르면 오는 자율주행 차…내년부터 전국 50곳 https://www.nocutnews.co.kr/news/6627574?utm_source=naver&utm_medium=article&utm_campaign=20261228063459
+2. **현대차** (언론사 32곳)
+   - [Invest]현대차·삼성 CES 로봇대전 앞두고…테슬라까지 위협하는 클로드... https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480130.html
+   - [오늘의 경제뉴스] 현대차 해외 생산 확대…국내 자동차 부품 업계 일감... https://www.newsverse.kr/news/articleView.html?idxno=12393
+   - 현대차 아반떼, 클랙슨 눌러도 소리 안난다...소비자 신고 잇따라 https://www.abcn.kr/news/articleView.html?idxno=96036
 3. **전기차** (언론사 26곳)
    - [단독] 재활용 어쩌나… 반납의무 없는 전기차 배터리, 112만개 넘어서 https://www.kmib.co.kr/article/20261227501343
    - 中 전기차 시장서 63% 급반등한 外 브랜드… 값비싼 반격, 지속 가능할까 https://www.g-enews.com/view.php?ud=2026122717013164580c8c1c064d_1
@@ -32,9 +32,9 @@
 - **스포티지** 기사 9건
 - **GV70** 기사 3건
 - **싼타페** 기사 3건
+- **아반떼** 기사 2건
 - **아이오닉 5** 기사 2건
 - **PV5** 기사 2건 · 판매 1위
-- **쏘렌토** 기사 2건
 
 ## 출시 달력
 - PV5: presale 2026-12-22 — 기아 , PV5 카고 하이루프 사전계약…270만원 인상된 4790만원
@@ -49,71 +49,71 @@
    - 오토바이 에 반려견 줄로 연결해 운전한 60대 벌금형 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749143&ref=A
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 74곳)
-   - '해킹 외부접점 찾아내라' 당국 지시에… 날벼락 맞은 증권사 https://it.chosun.com/news/articleView.html?idxno=3000000004119
-   - 클라우드 해킹 급소는 '관리 권한'…고객사 서비스도 장악 위험 https://www.news1.kr/it-science/security-hacking/6399449
-   - LG CNS, 기업용 챗GPT·스마트팩토리 기술지원 시스템 해킹 … 개인정보 유... https://www.dailysecu.com/news/articleView.html?idxno=210533
-2. **개인정보 유출** (언론사 37곳)
+1. **해킹** (언론사 65곳)
+   - 해킹 피해 없어도 즉각 보고…금감원 핫라인에 보안 주 관심 https://www.pinpointnews.co.kr/news/articleView.html?idxno=518145
+   - 믿고 맡겼는데…토스 해킹 , 이번엔 보안업체가 구멍 https://www.thescoop.co.kr/news/articleView.html?idxno=312784
+   - [단독] 게임사 웹젠, '뮤 모나크' 이어 글로벌 '뮤 온라인'도 해킹 …계정... https://www.dailysecu.com/news/articleView.html?idxno=210538
+2. **개인정보 유출** (언론사 33곳)
+   - 한국수산회 수산식품 수출지원 플랫폼 침해…28일간 개인정보 유출 가능... https://www.dailysecu.com/news/articleView.html?idxno=210537
    - [2026 유통결산①] 개인정보 유출 도미노… 보안 리스크 현실화 https://www.viva100.com/article/20261223500774
    - 노동부 소속-산하기관 4년간 43만명 개인정보 유출 https://www.donga.com/news/Society/article/all/20261227/135273273/2
-   - 일본, 올해 개인정보 유출 우려 6억3,792만 건…1년 새 19배 폭증 https://www.jemin.com/news/articleView.html?idxno=855618
-3. **HBM4E** (언론사 24곳)
-   - [출근길 포인트] SK하이닉스 7세대 HBM4E 최초 양산, 이재용 삼성회장 1... https://www.pointdaily.co.kr/news/articleView.html?idxno=331420
-   - 이번엔 SK가 HBM4E 8단 첫 양산 https://www.seoul.co.kr/news/economy/industry/2026/12/28/20261228030002?wlog_tag3=naver
-   - 삼전닉스, 7세대 AI메모리 ‘HBM4E’ 패권전쟁 본격화 https://www.donga.com/news/Economy/article/all/20261227/135272782/2
-4. **모두** (언론사 28곳)
+3. **HBM4E** (언론사 25곳)
+   - SK하닉 "HBM4E 8단 양산"‥주도권 경쟁 치열 https://imnews.imbc.com/replay/2026/nwtoday/article/10003496_37012.html
+   - 누가 먼저 만들었나…삼성·SK ‘HBM4E 세계 최초 양산’ 두고 신경전[b... https://www.sedaily.com/article/20131375?ref=naver
+   - SK하이닉스, HBM4E 8단 조기양산 승부수…삼전닉스 경쟁 본격화 https://biz.sbs.co.kr/article_hub/20000355189?division=NAVER
+4. **모두** (언론사 26곳)
    - 2500억 투입되는 '모두의 AI '…내년엔 이용자 확보· 서비스 경쟁 시험대 https://www.news1.kr/it-science/internet-platform/6398573
    - 모두의 AI , 오답 잡고 기능 확장한다 https://www.seoul.co.kr/news/economy/IT/2026/12/28/20261228031002?wlog_tag3=naver
    - ‘세차장까지 걸어갈까’ 등 질문에 대한 답변 오류…“‘모두의 AI ' 서... https://www.busan.com/view/busan/view.php?code=2026122717593618075
-5. **씽큐 프로** (언론사 13곳)
+5. **반도체** (언론사 25곳)
+   - [Invest]AI· 반도체 에 로봇·헬스케어·보안까지…2027년 이끌 테마는 https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480132.html
+   - [2026 키워드-피지컬 AI] 반도체 기업의 차세대 먹거리로 떠올랐다 https://www.fetv.co.kr/news/articleView.html?idxno=315963
+   - 반도체 공장 돌고 택배까지⋯현대차 로봇의 '공장 밖' 청사진 http://www.inews24.com/view/9992060
+6. **씽큐 프로** (언론사 11곳)
    - LG, 건물 가전 AI 관리 ‘씽큐 프로’ 내달 국내 출시 https://www.donga.com/news/Economy/article/all/20261227/135272778/2
    - [Biz & Now] LG전자 AI 홈솔루션 ‘씽큐 프로’ 내달 출시 https://www.joongang.co.kr/article/25491141
    - [전자] LG '씽큐 프로' 북미 2천500가구 공급…삼성 'EHS 올인원' 국내 출... https://www.webeconomy.co.kr/news/articleView.html?idxno=2431268
-6. **반도체** (언론사 23곳)
-   - 한국 수출 절반이 반도체 …대만 수출 주문 79.4% 증가 속 ‘중복 발주’... https://www.g-enews.com/view.php?ud=202612280610176087fbbec65dfb_1
-   - [알쓸다정] 반도체 '매치법'이 삼성·SK에 미치는 영향 https://www.gokorea.kr/news/articleView.html?idxno=890646
-   - [사설] 美 반도체 통제, 中 희토류 위협… 공급망 방파제 구축 시급 https://www.seoul.co.kr/news/editOpinion/editorial/2026/12/28/20261228027007?wlog_tag3=naver
 
 ## 최근 자동차·오토바이 소식
-- [단독] 재활용 어쩌나… 반납의무 없는 전기차 배터리, 112만개 넘어서 (kmib.co.kr) https://www.kmib.co.kr/article/20261227501343
-- 1.6조 부담도 감수한 현대모비스…백철승號 체질 개선 '셈법' (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=897804
-- 하이브리드 8%↑·전기 1%↓… 11월 자동차 물가 엇갈려 (segye.com) https://www.segye.com/newsView/20261227507703?OutUrl=naver
-- 심야 자율주행 택시, 3개 앱서 골라 부른다 (segye.com) https://www.segye.com/newsView/20261227509445?OutUrl=naver
-- 中공세 맞서… 현대차·기아, SUV 신모델 출격 (segye.com) https://www.segye.com/newsView/20261227509093?OutUrl=naver
-- 흔들리는 안방 시장…생존 전략 다시 짠 K 자동차 [2026 산업 결산] (kukinews.com) https://www.kukinews.com/article/view/kuk202612220174?mtm_campaign=naver
-- [시승기] 1억 수입차 부럽지 않네? 픽업 판 평정한 ‘KGM 무쏘’ 타보니 (viva100.com) https://www.viva100.com/article/20261227500350
-- 버스 끊긴 심야·농어촌에 자율주행 호출차…2029년 완전 무인화 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01623606645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 자율주행 실증 전국으로 확대⋯농어촌·심야시간대 교통 공백 메운다 (etoday.co.kr) https://www.etoday.co.kr/news/view/2665318
-- [2027 K-자동차, 성장의 해법] ① 중국차 해외 생산 560만대 시대…현대... (newspim.com) https://www.newspim.com/news/view/20261223000983
-- 中이 98% 장악한 LFP 양극재… 韓 기업 추격 본격화 (biz.chosun.com) https://biz.chosun.com/industry/company/2026/12/28/B22F6DMLNZAT7INCYDLTGVVAGY/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 삼성전자 하만, 디지털 콕핏 생산량 저조… 獨 ZF ADAS 사업 인수 시너지... (biz.chosun.com) https://biz.chosun.com/it-science/ict/2026/12/28/DSB5TQ4AYRAPXGC4I5KMSDHOBU/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 비트코인 67% 추락 vs 주식 토큰화 447% 성장[숫자로 본 2026 코인시장]① (news1.kr) https://www.news1.kr/finance/blockchain-fintech/6397983
-- 기록적 폭염·폭우, 기후재난 다음은 '청구서'…2027년 기후대응 시험대 (news1.kr) https://www.news1.kr/economy/env-policy/6399612
-- 현대차 로봇· 자율주행 기대에 ETF '들썩'…주간 수익률 15%↑ (news1.kr) https://www.news1.kr/finance/general-stock/6399484
-- 자율주행 실증도시 최대 5곳 더 뽑는다…차량 2천대 투입 (imaeil.com) https://www.imaeil.com/page/view/2026122617132032557
-- 내년 자율주행 실증차량 3천대로 확대…2029년 완전 무인 DRT 목표 (newspim.com) https://www.newspim.com/news/view/20261225000098
-- 내년 자율주행 실증도시 확대하고 3000대 가동…설명회 29일 개최 (news1.kr) https://www.news1.kr/realestate/general/6399472
-- 국토부, 자율주행 실증사업 참여 지역·기업 공모…29일 설명회 (yna.co.kr) https://www.yna.co.kr/view/AKR20261225024900003?input=1195m
-- " 자율 車 3000대, 도심 곳곳 누빈다" 국토부, 참여기업·지자체 공모 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122718075281603
+- CES 2027 AI 실용화 불꽃 경쟁…K로봇, 기술력 무기로 승부수 (news1.kr) https://www.news1.kr/industry/general-industry/6399558
+- 국토부, 자율주행 실증도시 확대…29일 설명회 (dailian.co.kr) https://www.dailian.co.kr/news/view/1732392/?sc=Naver
+- [이차전지 기업 생존 점검] '4200억 공모' 더블유씨피, 4년 만에 보유 현... (dealsite.co.kr) https://dealsite.co.kr/articles/175216
+- [Invest]현대차·삼성 CES 로봇대전 앞두고…테슬라까지 위협하는 클로드... (investchosun.com) https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480130.html
+- [전국포커스] 영광군 산업 다변화… 미래차·반도체·재생에너지 연계 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3461012
+- 반도체 공장 돌고 택배까지⋯ 현대 차 로봇의 '공장 밖' 청사진 (inews24.com) http://www.inews24.com/view/9992060
+- [Who Is ?] 김동환 피노 대표이사 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455350
+- [2027 전망]⑫ AI·SMR 건설투자 증가에도 ‘제한적 회복’…원가절감·... (ceoscoredaily.com) https://www.ceoscoredaily.com/page/view/2026121816280232564
+- [CES 2027] SK, 살 기업 찾고 팔 고객 잡는다…AI 투자·수주 양동작전 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=144965
+- 내년엔 테슬라 천하 끝낸다⋯ ‘절치부심’ 獨 BMW·벤츠·아우디 승부수... (viva100.com) https://www.viva100.com/article/20261227500405
+- [2027 AI 대전망 ①] AI 부리는 AI …에이전트 경제, 산업의 판 바꾼다 (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103798
+- [오늘의 경제뉴스] 현대차 해외 생산 확대…국내 자동차 부품 업계 일감... (newsverse.kr) https://www.newsverse.kr/news/articleView.html?idxno=12393
+- [밤사이 세계는] "한·미 동맹의 강화 및 현대화" 外 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=308958
+- 국토부, 자율주행 실증사업 참여 지역·기업 공모 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10981062?ref=naver
+- 현대차 아반떼, 클랙슨 눌러도 소리 안난다...소비자 신고 잇따라 (abcn.kr) https://www.abcn.kr/news/articleView.html?idxno=96036
+- [CES 2027] 'AI 환상' 걷고 경제성 시험대…반도체·로봇·OLED 판도 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=308927
+- 농어촌·심야에 부르면 오는 자율주행 차…내년부터 전국 50곳 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6627574?utm_source=naver&utm_medium=article&utm_campaign=20261228063459
+- 중국 불행 기대하다간 큰코다친다…우리가 놓친 점 [더 머니이스트-조평... (hankyung.com) https://www.hankyung.com/article/202612151211Q
+- "망한 줄 알았더니 귀한 몸?"… 韓서도 발생한 사이버트럭 몸값의 역설 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000004135
+- 〔자동차 인사이드〕기아 EV2, 네덜란드 올해의 차 선정·프랑스 르노4 ... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122806041858842bd56fbc3c_1
 
 ## 최근 IT 소식
-- [비바100] 우주에 띄운 신약개발 실험실⋯스페이스린텍의 승부수 (viva100.com) https://www.viva100.com/article/20261227500168
-- AI·양자 시대가 흔드는 ‘암호화 방패’… 새 안보 기준으로 부상 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122722544768090c8c1c064d_1
-- 오픈AI 사장 “AI가 짠 코드도 최종 책임은 개발자” (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10981044?ref=naver
-- 한국 수출 절반이 반도체 …대만 수출 주문 79.4% 증가 속 ‘중복 발주’... (g-enews.com) https://www.g-enews.com/view.php?ud=202612280610176087fbbec65dfb_1
-- “5000원짜리 도시락 찾아줘”… 유통업계 잇단 AI 플랫폼 연동 (kmib.co.kr) https://www.kmib.co.kr/article/20261227501214
-- 서랍 속 ' AI 스피커'의 부활…8년 전 사은품에 제미나이 적용 (news1.kr) https://www.news1.kr/it-science/internet-platform/6398242
-- "HBM4 증설 본게임"…디아이·유니테스트, 12월 SK하닉 848억 동시 수주 (news1.kr) https://www.news1.kr/industry/sb-founded/6397808
-- 삼성전자 내년 임단협 시동…노조 자율적 교섭창구 단일화 오늘 마감 (news1.kr) https://www.news1.kr/industry/general-industry/6399582
-- “삼전닉스도 코스피도 더 갈 수 있다”…20년 가치투자 고수의 통찰 (mk.co.kr) https://www.mk.co.kr/article/12243821
-- 북한 해커, 미국 AI 챗봇으로 얼굴·암호화폐 훔쳤다…피해자 1400명 넘어 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122806113985297
-- 오픈AI 사장 "AI코드도 개발자 책임…정부·민간 안보표준 마련해야" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR202612280611099Ol
-- '해킹 외부접점 찾아내라' 당국 지시에… 날벼락 맞은 증권사 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000004119
-- AI가 찾아낸 보안 취약점 두달새 8만건…오픈소스 패치는 25% 뿐 (news1.kr) https://www.news1.kr/it-science/security-hacking/6397932
-- 클라우드 해킹 급소는 '관리 권한'…고객사 서비스도 장악 위험 (news1.kr) https://www.news1.kr/it-science/security-hacking/6399449
-- 갤럭시 폰, 홈 화면 스위치 하나 켜면 화면 중간에서도 쓸어내려 알림 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186806
-- LG CNS, 기업용 챗GPT·스마트팩토리 기술지원 시스템 해킹 … 개인정보 유... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210533
-- 2026 기계설비신문 10대 뉴스 (kmecnews.co.kr) https://www.kmecnews.co.kr/news/articleView.html?idxno=53406
-- 영국 최대 이동통신사 보다폰도 사이버공격 피해 (dt.co.kr) https://www.dt.co.kr/article/12102611?ref=naver
-- [법조브리핑] 중수청, 공소청 등 5개 ‘국가핵심기반’ 해킹 수사 착수 (segye.com) https://www.segye.com/newsView/20261227509146?OutUrl=naver
-- 중수청, 국가핵심기반 5곳 해킹 내사·수사 착수 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH202612280604017ig
+- SK하닉 "HBM4E 8단 양산"‥주도권 경쟁 치열 (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nwtoday/article/10003496_37012.html
+- [공공사업 줌인] 심평원, 602억원 규모 정보 통신 시스템 유지관리 추진 (itdaily.kr) https://www.itdaily.kr/news/articleView.html?idxno=243926
+- 해킹 피해 없어도 즉각 보고…금감원 핫라인에 보안 주 관심 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=518145
+- [2027 IT 산업 대전망] 가전·정보기기, 메모리값 상승에 스마트폰· PC 시... (itdaily.kr) https://www.itdaily.kr/news/articleView.html?idxno=243958
+- CES 2027 AI 실용화 불꽃 경쟁…K로봇, 기술력 무기로 승부수 (news1.kr) https://www.news1.kr/industry/general-industry/6399558
+- 삼성전자·SK하이닉스·HD현대일렉, 성장동력 기대 확대...상승 기류 탈... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01748246645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 'AI 대부' 힌턴 "2027년 AI판 체르노빌 올 수도" … 인류 위협 경고 (newdaily.co.kr) https://www.newdaily.co.kr/site/data/html/2026/12/28/2026122850012.html
+- [희림 톺아보기] 1조 수주잔고 그늘…2년 만에 현금성자산 5분의 1 '뚝' (dealsite.co.kr) https://dealsite.co.kr/articles/175224
+- 연말 ICS 권고 멈췄지만 OT대상 공격은 계속…CISA, 악용 취약점 16건 추... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122807030392620
+- [ 게임 사 차기 리더십 점검] [컴투스] 송병준의 확장 전략 손질한 남재관... (dealsite.co.kr) https://dealsite.co.kr/articles/175130
+- [2026 송년기획] AI로 뚫고, 안경으로 찍었다… 일상까지 파고든 보안 위... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3460907
+- [금융, 안전지대는 없다] ①뚫린 은행, 반토막 코인...조단위 청구서 (theviewers.co.kr) https://theviewers.co.kr/View.aspx?No=4369251
+- [2026 국내 10대 뉴스] 대법원장 탄핵소추·AI 부정행위·코스피 급등락... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3460980
+- “내년 상반기 고정거래가격 정점” vs “HBM 비중 커져 판매가 오를 것... (weekly.donga.com) https://weekly.donga.com/3/all/11/6513040/1
+- [Invest]AI· 반도체 에 로봇·헬스케어·보안까지…2027년 이끌 테마는 (investchosun.com) https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480132.html
+- [Invest]새해 첫 공모채는 CJ제일제당…한화에어로·포스코 등 우량물 줄... (investchosun.com) https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480135.html
+- [Invest]현대차·삼성 CES 로봇대전 앞두고…테슬라까지 위협하는 클로드... (investchosun.com) https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480130.html
+- [더벨][2027 영풍·고려아연 프리뷰] 고려아연에 기댄 영풍 순이익 4192억... (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612230708184260101131
+- 스마트폰 쥔 기업이 AI 시장도 쥔다?… 누구나 쓰는 스마트폰, AI 시대 ‘... (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/28/S36UXJK575C6LO5ZQLZD7PHBGA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- [단독] 매일 손에 쥐고 다니는 '130만원 빚덩이'…2030의 현실 (hankyung.com) https://www.hankyung.com/article/202612273688i

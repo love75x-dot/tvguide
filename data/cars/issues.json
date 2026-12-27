@@ -1,9 +1,45 @@
 {
- "updated": "2026-12-27T11:10:54.811717+09:00",
+ "updated": "2026-12-27T12:08:44.600758+09:00",
  "car": [
   {
+   "name": "자율주행",
+   "count": 25,
+   "items": [
+    {
+     "title": "'강남 심야 자율주행 택시' 28일부터…거리 상관없이 4,800~6,500원",
+     "link": "https://biz.sbs.co.kr/article_hub/20000355118?division=NAVER",
+     "t": "2026-12-27T11:59:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "거리 상관없이 4800원부터…일상 파고드는 자율주행 택시",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098943",
+     "t": "2026-12-27T11:58:00+09:00",
+     "by": "jnilbo.com"
+    },
+    {
+     "title": "강남 자율주행 택시, 셔클·카카오T·티머니GO로도 부른다···무료 탑승...",
+     "link": "https://www.khan.co.kr/article/202612271138001",
+     "t": "2026-12-27T11:38:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "강남 심야 자율주행 택시, 내일부터 ‘셔클’·‘티머니GO’로도 호출",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748997&ref=A",
+     "t": "2026-12-27T11:37:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "서울 자율주행 택시, 카카오T·티머니GO서도 호출…무료 탑승 혜택도",
+     "link": "https://www.sedaily.com/article/20131220?ref=naver",
+     "t": "2026-12-27T11:16:00+09:00",
+     "by": "sedaily.com"
+    }
+   ]
+  },
+  {
    "name": "전기차",
-   "count": 31,
+   "count": 29,
    "items": [
     {
      "title": "비싸진 하이브리드차, 몸값 낮춘 전기차... 전기차 판매 75.6% 급증",
@@ -39,8 +75,14 @@
   },
   {
    "name": "현대차",
-   "count": 26,
+   "count": 27,
    "items": [
+    {
+     "title": "현대차·카카오·티머니, 심야 자율주행 택시 호출 '3파전'",
+     "link": "https://news.tf.co.kr/read/life/2405519.htm",
+     "t": "2026-12-27T11:16:00+09:00",
+     "by": "tf.co.kr"
+    },
     {
      "title": "현대차·기아·테슬라 엇갈린 가격 전략…하이브리드 오르고 전기차 내...",
      "link": "https://www.kizmom.com/news/articleView.html?idxno=114909",
@@ -64,12 +106,6 @@
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=573294",
      "t": "2026-12-27T09:00:00+09:00",
      "by": "joongangenews.com"
-    },
-    {
-     "title": "현대차 는 새 고객을, 아마존은 광고 수익을 얻었다",
-     "link": "https://www.fortunekorea.co.kr/news/articleView.html?idxno=55263",
-     "t": "2026-12-27T09:00:00+09:00",
-     "by": "fortunekorea.co.kr"
     }
    ]
   },
@@ -146,42 +182,6 @@
    ]
   },
   {
-   "name": "자율주행",
-   "count": 16,
-   "items": [
-    {
-     "title": "시험주행 끝, 실전만 남았다…사활 건 자율주행 전쟁 [2026 車 결산④]",
-     "link": "https://biz.heraldcorp.com/article/10980109?ref=naver",
-     "t": "2026-12-27T08:01:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "현대오토에버·스트라드비젼 8~9%대 강세… 자율주행 주 상승 우위, 텔레...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639395",
-     "t": "2026-12-27T06:46:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "수원대, 자율주행 자동차 경진대회",
-     "link": "https://www.naeil.com/news/read/613720?ref=naver",
-     "t": "2026-12-26T22:44:00+09:00",
-     "by": "naeil.com"
-    },
-    {
-     "title": "현대차·쏘카 등 5개 기업과 자율주행 상용화 추진",
-     "link": "https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026122620253033091?feed=na",
-     "t": "2026-12-26T20:59:00+09:00",
-     "by": "jibs.co.kr"
-    },
-    {
-     "title": "제주 자율주행 상용화 박차.. 道, 현대차·쏘카 등 5개 기업과 MOU",
-     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69171?feed=na",
-     "t": "2026-12-26T19:50:00+09:00",
-     "by": "jibs.co.kr"
-    }
-   ]
-  },
-  {
    "name": "사이버캡 개인",
    "count": 10,
    "items": [
@@ -221,8 +221,26 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 16,
+   "count": 18,
    "items": [
+    {
+     "title": "오토바이 에 줄 매달아 '질질'…반려견 학대 견주 결국",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270033&t=NN",
+     "t": "2026-12-27T12:04:00+09:00",
+     "by": "wowtv.co.kr"
+    },
+    {
+     "title": "반려견 발바닥 벗겨질 때까지 오토바이 로 질질…견주 벌금 60만 원",
+     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238447",
+     "t": "2026-12-27T11:39:00+09:00",
+     "by": "mbn.mk.co.kr"
+    },
+    {
+     "title": "반려견 오토바이 에 매달고 달린 60대 견주 벌금 60만원",
+     "link": "https://www.kwnews.co.kr/article/20261227500064",
+     "t": "2026-12-27T11:19:00+09:00",
+     "by": "kwnews.co.kr"
+    },
     {
      "title": "오토바이 막은 청담아파트 \"배달로봇도 거부\"…해법 난항",
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261227095547ckm",
@@ -234,24 +252,6 @@
      "link": "https://www.news1.kr/local/daejeon-chungnam/6399234",
      "t": "2026-12-27T08:14:00+09:00",
      "by": "news1.kr"
-    },
-    {
-     "title": "반려견 오토바이 에 매달고 달린 60대 견주 벌금형",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261227075737Bki",
-     "t": "2026-12-27T07:58:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "키우던 반려견 리드줄 오토바이 에 달고 주행한 60대, 벌금형",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923675",
-     "t": "2026-12-27T06:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "반려견 발바닥 벗겨지도록 오토바이 에 묶고 운전한 견주 벌금형",
-     "link": "https://www.yna.co.kr/view/AKR20261224120500063?input=1195m",
-     "t": "2026-12-27T06:00:00+09:00",
-     "by": "yna.co.kr"
     }
    ]
   }

@@ -1,23 +1,43 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-27 11:10 (한국 시간)
+갱신: 2026-12-27 12:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 26건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
-- **독감** (질환·증상, 기사 24건)
-- **혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
+- **혈당** (질환·증상, 기사 36건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
+- **독감** (질환·증상, 기사 23건)
+- **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
 - **염증** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 효능
 - **단백질** (영양제, 기사 7건)
 - **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
-- **다이어트** (운동·생활, 기사 6건)
 - **면역력** (질환·증상, 기사 6건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
+- **다이어트** (운동·생활, 기사 5건)
 - **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
-- **유산균** (영양제, 기사 5건)
 - **대장암** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법
+- **유산균** (영양제, 기사 4건)
 - **콜레스테롤** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **걷기** (운동·생활, 기사 3건) · 많이 다룬 방향: 효능
 - **노로바이러스** (질환·증상, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 메르스 완치자 혈액서 찾은 치료 항체, 2029년 임상시험 진입 목표 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979205
+- 아침에 잰 생물학적 나이, 저녁엔 7살 차이…노화 검사 정확도 주의 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633806
+- 송혜교의 아침 관리법은 요가와 쿨링팩…실제 효과는? [노화설계] (donga.com) https://www.donga.com/news/Health/article/all/20261224/135256002/2
+- "햇빛이 혈당 관리에도 도움 된다고?"… 겨울철 햇빛 쬐기 좋은 시간은 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71912
+- 장내 세균, 어떤 음식에 반응하고 변화하나…DNA에 스스로 기록 (news1.kr) https://www.news1.kr/local/daejeon-chungnam/6397805
+- 대전 대덕구, 혈압· 혈당 계 무료 대여 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=944216
+- 계룡시 겨울철 '찾아가는 경로당 건강 교실' 운영 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=944153
+- 임신 중 오메가-3·6 복용…아이 비만 위험과도 관련 있다고? (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103145
+- 농진청, 일상에서 실천하는 건강 식단 안내서 발간 (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=92236
+- 실시간 혈당 확인했더니…' 혈당 캐치9988' 참여자 60% 공복 혈당 감소 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01390726645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 바다가 선물한 영양식, 제철 홍합의 효능 3가지 / 연말 원기회복, 홍합... (topclass.chosun.com) http://topclass.chosun.com/news/articleView.html?idxno=37238
+- [허박사의 슬기로운 연구생활] [5-4] 경제자본-소비 통제력 (Consumption Co... (topclass.chosun.com) http://topclass.chosun.com/news/articleView.html?idxno=37241
+- 속초시, 속초의료원과 손잡고 지역사회 정신건강 안전망 강화 (kado.net) https://www.kado.net/news/articleView.html?idxno=2093838
+- 손목닥터9988 ' 혈당 캐치' 효과 확인…참여자 60% 공복 혈당 감소 (ajunews.com) https://www.ajunews.com/view/20261224174545058
+- 손목닥터9988 혈당 캐치 효과 확인⋯10명 중 6명 공복 혈당 감소 (etoday.co.kr) https://www.etoday.co.kr/news/view/2665294
+- ' 혈당 캐치9988' 참여자 10명 중 6명 공복 혈당 감소 (newsis.com) https://www.newsis.com/view/NISX20261226_0003924364
+- 서울시 ' 혈당 캐치9988' 시범사업 성과…참여자 60% 공복 혈당 감소 (newspim.com) https://www.newspim.com/news/view/20261224001025
+- 혈당 캐치9988 참여한 서울시민 60% '공복 혈당 감소' (yna.co.kr) https://www.yna.co.kr/view/AKR20261226033500004?input=1195m
+- 서울시, ' 혈당 캐치9988' 내년 확대…검사자 60% 공복 혈당 감소 (news1.kr) https://www.news1.kr/local/moi/6398342
+- 서울시 ' 혈당 캐치' 검사자 10명 중 6명 공복 혈당 낮아졌다 (mt.co.kr) https://www.mt.co.kr/policy/2026/12/27/2026122710545612137
 - 같은 양 먹어도 살이 덜 찐다고?…신진대사 높이는 뜻밖의 식품 (kormedi.com) https://kormedi.com/?p=2931936
 - [유통 브리프] LG생활 건강 , 롯데하이마트, NS홈쇼핑, 구다이글로벌 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=762323
 - 치킨에는 강낭콩 보리 샐러드…농진청, 배달 음식 곁들임 식단 제시 (dailian.co.kr) https://www.dailian.co.kr/news/view/1732255/?sc=Naver
@@ -28,23 +48,3 @@
 - 아이브 리즈, 빨간 롱삭스 찰떡 프레피 룩…“ 다이어트 안 해” 반전 관... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261227503443
 - 인천, 2028 G20 정상회의 유치전 시민 속으로…범시민 서명 운동 확산 (viva100.com) https://www.viva100.com/article/20261227500201
 - 증상 없이 혈관 망가뜨리는 고 혈압 ... 가족력 있다면 지금 당장 관리해... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71821
-- 내 말에 무조건 동의하는 AI... 건강 상담도 믿어도 될까 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261227100015
-- 독감 입원환자 10명 중 7명 고령층…내년부터 75세 이상 백신 바꾼다 (sedaily.com) https://www.sedaily.com/article/20131229?ref=naver
-- 인천나은병원 "고난도 부인과 질환 로봇수술 강화" (dailymedi.com) https://www.dailymedi.com/news/news_view.php?wr_id=944051
-- 뱃살도 없는데 과체중이라고?…체질량지수의 문제점 5가지 (kormedi.com) https://kormedi.com/?p=2931929
-- 지방간 걱정에 야식 끊었는데⋯밥 빨리 먹는 게 더 문제? (kormedi.com) https://kormedi.com/?p=2931971
-- 치매와 별개인 줄 알았던 ‘이 질환’…노년기에 처음 나타났다면 주목... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185087
-- [청년발언대] 아파도 출근하는 청년들…'프리젠티즘'이 건강에 미치는 ... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231656
-- [100세건강] 나이 들어 어두워졌을 뿐?…난청 방치하면 치매 위험 (news1.kr) https://www.news1.kr/bio/welfare-medical/6396630
-- [의료 연구 브리프] 당뇨병콩팥병 / 당뇨병성 위마비 / 성대 흉터 (ggmedinews.com) http://www.ggmedinews.com/news/articleView.html?idxno=7169
-- 건강 오일인 줄 알았는데…알고나면 깜짝 놀라는 코코넛오일 [식탐] (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10980559?ref=naver
-- 습관적 약물 사용 청소년 10명 중 2명 '중독 위험군' (segye.com) https://www.segye.com/newsView/20261227502586?OutUrl=naver
-- 속초시-속초의료원, ‘정신건강복지센터’ 위·수탁 계약 체결 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261227500088
-- 아직 중년인데 ‘노쇠 신호’?⋯치아 20개 미만이면 위험군 비율 2배 (kormedi.com) https://kormedi.com/?p=2931959
-- “ 혈당 튀고 체중 쑥 증가” 이혜정, 남대문시장서 먹은 음식들… 뭐야... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122301679.html
-- "생선, 건강에 좋다고 챙겨 먹었는데"… 자주 먹으면 오히려 심장에 안... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71820
-- “고구마에 ‘이것’ 더하니 찰떡궁합”…혈당 덜 오르고 영양까지 챙긴... (kormedi.com) https://kormedi.com/?p=2930292
-- “단백질·탄수화물 한번에 챙긴다”… 강민경이 먹은 ‘세 가지 식품’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302066.html
-- [슈가한의 푸드비즈트렌드] 식품 선택부터 구매까지, 인공지능이 바꾸는... (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=467462
-- 라면에 콩비지 넣고 끓이세요…영양 챙기고 나트륨 줄이는 조리법 (segye.com) https://www.segye.com/newsView/20261214509181?OutUrl=naver
-- [건강꿀팁] 감기와 독감 의 차이와 증상 , '병원'에 가야 하는 기준 7가지 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186658

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T11:10:54.811717+09:00",
+ "updated": "2026-12-27T12:08:44.600758+09:00",
  "topics": [
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 61,
+   "count": 42,
    "angles": [],
    "items": [
     {
@@ -50,6 +50,18 @@
    ],
    "items": [
     {
+     "title": "삼성전자, 냉방·바닥 난방 ·급탕 통합한 히트펌프 국내 출시",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127230",
+     "t": "2026-12-27T12:06:00+09:00",
+     "by": "bbsi.co.kr"
+    },
+    {
+     "title": "삼성전자, 냉방· 난방 ·온수를 하나로…고효율 ‘EHS 올인원’ 국내 출...",
+     "link": "https://www.sportsseoul.com/news/read/1658922?ref=naver",
+     "t": "2026-12-27T11:28:00+09:00",
+     "by": "sportsseoul.com"
+    },
+    {
      "title": "삼성전자, 냉방· 난방 ·온수 하나로…'EHS 올인원' 국내 출시",
      "link": "https://www.itdaily.kr/news/articleView.html?idxno=243975",
      "t": "2026-12-27T11:10:00+09:00",
@@ -66,18 +78,6 @@
      "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603251",
      "t": "2026-12-27T10:30:00+09:00",
      "by": "autodaily.co.kr"
-    },
-    {
-     "title": "삼성전자, 실외기 1대로 냉방· 난방 ·온수…‘EHS 올인원’ 국내 출시",
-     "link": "https://www.sedaily.com/article/20131234?ref=naver",
-     "t": "2026-12-27T10:27:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "삼성전자, 냉방ㆍ 난방 ㆍ온수 통합한 가정용 히트펌프 ‘EHS 올인원’ 국...",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612270959015560848",
-     "t": "2026-12-27T10:20:00+09:00",
-     "by": "dnews.co.kr"
     }
    ]
   },
@@ -123,47 +123,6 @@
    ]
   },
   {
-   "name": "동파",
-   "kind": "계절 살림",
-   "count": 12,
-   "angles": [
-    "주의",
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "강추위에 한랭질환·동파 주의…경기지역 화재도 잇따라",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924421",
-     "t": "2026-12-26T17:41:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "과천시 \"강추위에 외출 자제· 동파 주의\"",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924309",
-     "t": "2026-12-26T12:22:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "대구 영하 10도 이하 추위에 생활안전 출동 2배 이상…동파·화재 주의",
-     "link": "https://www.news1.kr/local/daegu-gyeongbuk/6399012",
-     "t": "2026-12-26T11:59:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "경기도, 전역 영하 10도 이하로…취약계층 보호· 동파 예방 에 '총력'",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054603",
-     "t": "2026-12-26T11:42:00+09:00",
-     "by": "apnews.kr"
-    },
-    {
-     "title": "‘체감 -20도’ 올겨울 최강 한파…수도· 세탁 기 동파 해결 방법 은?",
-     "link": "https://www.ekn.kr/web/view.php?key=20261225020378196",
-     "t": "2026-12-26T06:10:00+09:00",
-     "by": "ekn.kr"
-    }
-   ]
-  },
-  {
    "name": "보일러",
    "kind": "계절 살림",
    "count": 11,
@@ -201,6 +160,47 @@
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=573615",
      "t": "2026-12-27T10:00:00+09:00",
      "by": "joongangenews.com"
+    }
+   ]
+  },
+  {
+   "name": "동파",
+   "kind": "계절 살림",
+   "count": 10,
+   "angles": [
+    "주의",
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "강추위에 한랭질환·동파 주의…경기지역 화재도 잇따라",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924421",
+     "t": "2026-12-26T17:41:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "과천시 \"강추위에 외출 자제· 동파 주의\"",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924309",
+     "t": "2026-12-26T12:22:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "대구 영하 10도 이하 추위에 생활안전 출동 2배 이상…동파·화재 주의",
+     "link": "https://www.news1.kr/local/daegu-gyeongbuk/6399012",
+     "t": "2026-12-26T11:59:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "경기도, 전역 영하 10도 이하로…취약계층 보호· 동파 예방 에 '총력'",
+     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054603",
+     "t": "2026-12-26T11:42:00+09:00",
+     "by": "apnews.kr"
+    },
+    {
+     "title": "‘체감 -20도’ 올겨울 최강 한파…수도· 세탁 기 동파 해결 방법 은?",
+     "link": "https://www.ekn.kr/web/view.php?key=20261225020378196",
+     "t": "2026-12-26T06:10:00+09:00",
+     "by": "ekn.kr"
     }
    ]
   },

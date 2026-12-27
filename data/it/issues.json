@@ -1,118 +1,166 @@
 {
- "updated": "2026-12-27T17:10:53.614064+09:00",
+ "updated": "2026-12-27T18:08:59.303615+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 37,
+   "count": 39,
    "items": [
     {
-     "title": "토스, 美보안업체 해킹 에 '불똥'… 임직원 4500여명 개인정보 유출",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3460978",
-     "t": "2026-12-27T17:08:00+09:00",
-     "by": "newscj.com"
+     "title": "토스, 임직원 개인정보 유출 … 외부업체 해킹 여파",
+     "link": "https://www.fnnews.com/news/202612271806521008",
+     "t": "2026-12-27T18:08:00+09:00",
+     "by": "fnnews.com"
     },
     {
-     "title": "믿었던 보안업체가 뚫렸다 … 토스 임직원 4500명 개인정보 유출",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/27/2026122750100.html",
-     "t": "2026-12-27T17:00:00+09:00",
-     "by": "biz.newdaily.co.kr"
+     "title": "노동부 소속-산하기관에서 4년간 43만명 개인정보 유출",
+     "link": "https://www.donga.com/news/Society/article/all/20261227/135271329/1",
+     "t": "2026-12-27T17:55:00+09:00",
+     "by": "donga.com"
     },
     {
-     "title": "연세대, 두 달 만에 또 개인정보 유출 ... 주민번호·계좌번호까지 털려",
-     "link": "https://www.insight.co.kr/news/587613",
-     "t": "2026-12-27T16:52:00+09:00",
-     "by": "insight.co.kr"
+     "title": "[AI시대 보안 비상]① 토스 개인정보 유출 … 공급망 해킹 에 뚫린 4507명",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088653",
+     "t": "2026-12-27T17:36:00+09:00",
+     "by": "newsclaim.co.kr"
     },
     {
-     "title": "연세대 또 개인정보 유출 …주민번호·계좌번호까지 털려",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908186",
-     "t": "2026-12-27T16:30:00+09:00",
-     "by": "newsworks.co.kr"
+     "title": "\"토스도 개인정보 유출 \"…외부 보안업체 뚫려 임직원 정보 노출",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01833526645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-27T17:33:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "웅진, 임직원 개인정보 유출 이어 ERP 고객지원 서버도 악성코드 감염",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210521",
-     "t": "2026-12-27T16:10:00+09:00",
-     "by": "dailysecu.com"
+     "title": "토스, 외부 보안업체 해킹 에 임직원 4507명 개인정보 유출",
+     "link": "https://www.etnews.com/20261227000138",
+     "t": "2026-12-27T17:19:00+09:00",
+     "by": "etnews.com"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 68,
+   "count": 71,
    "items": [
     {
-     "title": "토스, 美 보안업체 해킹 에 임직원 정보 유출 …4507명 피해",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908188",
-     "t": "2026-12-27T17:10:00+09:00",
-     "by": "newsworks.co.kr"
+     "title": "네이버클라우드 해킹 , 공공기관 200곳 영향권",
+     "link": "https://www.donga.com/news/Society/article/all/20261227/135271392/1",
+     "t": "2026-12-27T18:08:00+09:00",
+     "by": "donga.com"
     },
     {
-     "title": "토스, 美보안업체 해킹 에 '불똥'… 임직원 4500여명 개인정보 유출",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3460978",
-     "t": "2026-12-27T17:08:00+09:00",
-     "by": "newscj.com"
+     "title": "토스, 임직원 개인정보 유출 … 외부업체 해킹 여파",
+     "link": "https://www.fnnews.com/news/202612271806521008",
+     "t": "2026-12-27T18:08:00+09:00",
+     "by": "fnnews.com"
     },
     {
-     "title": "오리온, 해킹 에 개인정보 2440건 유출 …주민번호·계좌번호도 포함",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633826",
-     "t": "2026-12-27T17:06:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "삼성전자, 협력사 해킹 에 임직원 개인정보 1625건 유출",
+     "link": "https://biz.sbs.co.kr/article_hub/20000355162?division=NAVER",
+     "t": "2026-12-27T17:59:00+09:00",
+     "by": "biz.sbs.co.kr"
     },
     {
-     "title": "토스, 외부 보안업체 해킹 에 임직원·제휴사 직원 정보 유출",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103918",
-     "t": "2026-12-27T17:04:00+09:00",
-     "by": "newsian.co.kr"
+     "title": "중수청, 법무부·한국거래소 등 5개 기관 해킹 사건 수사 착수",
+     "link": "https://www.joongang.co.kr/article/25491093",
+     "t": "2026-12-27T17:52:00+09:00",
+     "by": "joongang.co.kr"
     },
     {
-     "title": "[2026 10대 뉴스]⑤ 끊이질 않는 개인정보 ‘ 해킹 포비아’",
-     "link": "https://www.asiatime.co.kr/article/20261223500442",
-     "t": "2026-12-27T17:02:00+09:00",
-     "by": "asiatime.co.kr"
+     "title": "삼성전자, 협력사 해킹 에 개인정보 1600여건 유출 ···개보위 조사 착수",
+     "link": "https://www.khan.co.kr/article/202612271749001",
+     "t": "2026-12-27T17:49:00+09:00",
+     "by": "khan.co.kr"
     }
    ]
   },
   {
    "name": "SK하이닉스",
-   "count": 32,
+   "count": 25,
    "items": [
     {
-     "title": "SK하이닉스, HBM4E 8단 조기 양산",
-     "link": "https://www.hankyung.com/article/2026122741891",
-     "t": "2026-12-27T17:02:00+09:00",
-     "by": "hankyung.com"
+     "title": "SK하이닉스, 7세대 고대역폭메모리 ‘HBM4E’ 세계 첫 양산",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026122718102648000",
+     "t": "2026-12-27T18:12:00+09:00",
+     "by": "busan.com"
     },
     {
-     "title": "SK하이닉스, HBM4E 8단 조기 양산… 삼성전자와 AI 메모리 패권 경쟁 가...",
-     "link": "https://bizhankook.com/articles/sk-hynix-hbm4e-mass-production.html",
-     "t": "2026-12-27T16:02:00+09:00",
-     "by": "bizhankook.com"
+     "title": "SK하이닉스, ‘HBM4E 8단’으로 선공… 불붙는 삼성과의 패권 경쟁",
+     "link": "https://www.kmib.co.kr/article/20261227500887",
+     "t": "2026-12-27T17:55:00+09:00",
+     "by": "kmib.co.kr"
     },
     {
-     "title": "SK하이닉스, ‘HBM4E’ 조기 양산",
-     "link": "https://sports.donga.com/it/article/all/20261227/135270584/1",
-     "t": "2026-12-27T15:34:00+09:00",
-     "by": "sports.donga.com"
+     "title": "SK하이닉스, ‘HBM4E 8단' 양산 개시...전력 효율 20% 개선",
+     "link": "https://thetracker.co.kr/View.aspx?No=4375561",
+     "t": "2026-12-27T17:38:00+09:00",
+     "by": "thetracker.co.kr"
     },
     {
-     "title": "\"삼성 추격 따돌린다”…SK하이닉스, HBM4E 조기 양산 승부수",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01653126645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-27T15:08:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "SK하이닉스, 세계 최초 HBM4E 8단 양산…AI 메모리 주도권 굳히기",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7200729",
+     "t": "2026-12-27T17:38:00+09:00",
+     "by": "weekly.hankooki.com"
     },
     {
-     "title": "SK하이닉스, '최초 8단' HBM4E 개발 완료",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261227144226tlk",
-     "t": "2026-12-27T14:43:00+09:00",
-     "by": "yonhapnewstv.co.kr"
+     "title": "SK하이닉스, 7세대 HBM4E 개발 완료…삼전닉스 주도권 경쟁 본격화",
+     "link": "https://www.etoday.co.kr/news/view/2665512",
+     "t": "2026-12-27T17:32:00+09:00",
+     "by": "etoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "삼성전자",
+   "count": 23,
+   "items": [
+    {
+     "title": "삼성전자, 협력사 해킹 에 임직원 개인정보 1625건 유출",
+     "link": "https://biz.sbs.co.kr/article_hub/20000355162?division=NAVER",
+     "t": "2026-12-27T17:59:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "삼성전자, 협력사 해킹 에 개인정보 1600여건 유출 ···개보위 조사 착수",
+     "link": "https://www.khan.co.kr/article/202612271749001",
+     "t": "2026-12-27T17:49:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "삼성전자 협력사 해킹 에 개인정보 1625건 유출",
+     "link": "https://www.fnnews.com/news/202612271721011758",
+     "t": "2026-12-27T17:25:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "엔비디아 독주 흔들리자…삼성전자, HBM 왕좌 되찾나",
+     "link": "https://www.etoday.co.kr/news/view/2665504",
+     "t": "2026-12-27T17:22:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "삼성전자 개인정보 1625건 유출 ···클라우드 어떻게 뚫렸나",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262821",
+     "t": "2026-12-27T17:18:00+09:00",
+     "by": "womaneconomy.co.kr"
     }
    ]
   },
   {
    "name": "씽큐 프로",
-   "count": 19,
+   "count": 14,
    "items": [
+    {
+     "title": "LG '씽큐 프로' 글로벌 영토 넓힌다",
+     "link": "https://www.fnnews.com/news/202612271758489361",
+     "t": "2026-12-27T18:00:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "LG, B2B 전용 AI 홈 '씽큐 프로' 국내 출시",
+     "link": "https://www.hankyung.com/article/2026122740881",
+     "t": "2026-12-27T17:30:00+09:00",
+     "by": "hankyung.com"
+    },
     {
      "title": "LG전자, \"한 번에 전부 확인\" B2B AI 홈 '씽큐 프로' 글로벌 확대",
      "link": "https://www.globale.co.kr/news/articleView.html?idxno=42491",
@@ -130,90 +178,42 @@
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099592",
      "t": "2026-12-27T15:50:00+09:00",
      "by": "shinailbo.co.kr"
-    },
-    {
-     "title": "LG전자, 북미 2500가구 뚫은 B2B '씽큐 프로' 글로벌로 확장한다",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054627",
-     "t": "2026-12-27T15:44:00+09:00",
-     "by": "apnews.kr"
-    },
-    {
-     "title": "LG전자 ‘LG 씽큐 프로’, 북미 이어 韓∙유럽으로 서비스 확대",
-     "link": "http://www.segyebiz.com/newsView/20261227506664?OutUrl=naver",
-     "t": "2026-12-27T15:24:00+09:00",
-     "by": "segyebiz.com"
     }
    ]
   },
   {
-   "name": "삼성전자",
-   "count": 23,
+   "name": "교육부 대학",
+   "count": 13,
    "items": [
     {
-     "title": "협력사 뚫리자 삼성전자 임직원 정보 샜다 … 1625건 유출 에 개인정보 위...",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/27/2026122750101.html",
-     "t": "2026-12-27T17:00:00+09:00",
-     "by": "biz.newdaily.co.kr"
+     "title": "교육부, 전국 380개 대학에 '해외 IP 제한' 긴급 권고…연휴 사이버 공격...",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890610",
+     "t": "2026-12-26T19:44:00+09:00",
+     "by": "gokorea.kr"
     },
     {
-     "title": "삼성전자, 실외기 하나로 냉방·난방·온수 'EHS 올인원' 출시 ...'히트펌...",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=20261227164318277d0a8833aad_23",
-     "t": "2026-12-27T16:52:00+09:00",
-     "by": "thebigdata.co.kr"
+     "title": "교육부, 전국 380개 대학에 해외 IP 접속 제한 긴급 권고…연휴 노린 랜...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855340",
+     "t": "2026-12-26T19:00:00+09:00",
+     "by": "jemin.com"
     },
     {
-     "title": "삼성전자 반도체 협력사 해킹 … 개인정보 천6백여 건 유출",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749038&ref=A",
-     "t": "2026-12-27T16:51:00+09:00",
-     "by": "kbs.co.kr"
+     "title": "교육부, 전국 대학에 긴급 보안권고…연세대·경희대 잇단 해킹 에 악성...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210501",
+     "t": "2026-12-26T18:02:00+09:00",
+     "by": "dailysecu.com"
     },
     {
-     "title": "'HBM 1위' 엔비디아 천하 끝나나...삼성전자 '턱끝' 추격, 7세대 속도전...",
-     "link": "https://economist.co.kr/article/view/ecn202612270011",
-     "t": "2026-12-27T16:45:00+09:00",
-     "by": "economist.co.kr"
+     "title": "대학들 잇단 해킹 피해에… 교육부, 전국 대학에 ‘긴급 보안 권고’",
+     "link": "https://www.chosun.com/national/education/2026/12/26/GH6655ZP6JF7JMVOA4K6U6V6SQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-26T17:53:00+09:00",
+     "by": "chosun.com"
     },
     {
-     "title": "SK하이닉스, HBM4E 8단 조기 양산… 삼성전자와 AI 메모리 패권 경쟁 가...",
-     "link": "https://bizhankook.com/articles/sk-hynix-hbm4e-mass-production.html",
-     "t": "2026-12-27T16:02:00+09:00",
-     "by": "bizhankook.com"
-    }
-   ]
-  },
-  {
-   "name": "반도체",
-   "count": 27,
-   "items": [
-    {
-     "title": "머크, 한국서 첫 글로벌 전략 회의… 반도체 소재 등 현지 대응력 강화",
-     "link": "https://www.etnews.com/20261223000281",
-     "t": "2026-12-27T17:01:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "삼성전자 반도체 협력사 해킹 … 개인정보 천6백여 건 유출",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749038&ref=A",
-     "t": "2026-12-27T16:51:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "[단독] 구광모 회장, 로봇용 반도체 추가 베팅…LG, 美 시마AI에 투자 단...",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010644",
-     "t": "2026-12-27T16:28:00+09:00",
-     "by": "asiatoday.co.kr"
-    },
-    {
-     "title": "[단독] 삼성전자도 뚫렸다, 개인정보 1625건 유출 …반도체 협력사 ‘해...",
-     "link": "https://www.hani.co.kr/arti/economy/economy_general/1293821.html",
-     "t": "2026-12-27T15:34:00+09:00",
-     "by": "hani.co.kr"
-    },
-    {
-     "title": "반도체 호황에도 제조기업 72%는 방어…새해 경영전략 '천양지차'",
-     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372941",
-     "t": "2026-12-27T15:16:00+09:00",
-     "by": "ftoday.co.kr"
+     "title": "교육부, 전국 대학에 ‘해외 IP 제한’ 보안 권고",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261226174257LP1",
+     "t": "2026-12-26T17:43:00+09:00",
+     "by": "yonhapnewstv.co.kr"
     }
    ]
   }

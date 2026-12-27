@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-27T17:10:53.614064+09:00",
+ "updated": "2026-12-27T18:08:59.303615+09:00",
  "hot": [
   {
    "name": "렉스턴",
-   "count": 11,
-   "prev": 97,
+   "count": 10,
+   "prev": 98,
    "rise": 141,
    "moto": false,
    "why": []
   },
   {
    "name": "코나",
-   "count": 7,
+   "count": 8,
    "prev": 0,
    "rise": -4,
    "moto": false,
@@ -19,17 +19,9 @@
   },
   {
    "name": "스포티지",
-   "count": 6,
+   "count": 7,
    "prev": 2,
    "rise": -8,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "싼타페",
-   "count": 4,
-   "prev": 16,
-   "rise": -48,
    "moto": false,
    "why": []
   },
@@ -42,9 +34,17 @@
    "why": []
   },
   {
-   "name": "PV5",
+   "name": "싼타페",
    "count": 3,
-   "prev": 31,
+   "prev": 17,
+   "rise": -48,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "PV5",
+   "count": 2,
+   "prev": 32,
    "rise": -19,
    "moto": false,
    "why": [
@@ -68,18 +68,18 @@
    "why": []
   },
   {
-   "name": "디펜더",
+   "name": "아이오닉 5",
    "count": 1,
-   "prev": 0,
-   "rise": 9,
+   "prev": 2,
+   "rise": -11,
    "moto": false,
    "why": []
   },
   {
-   "name": "3시리즈",
+   "name": "디펜더",
    "count": 1,
    "prev": 0,
-   "rise": -16,
+   "rise": 9,
    "moto": false,
    "why": []
   }

@@ -1,23 +1,33 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-27 17:10 (한국 시간)
+갱신: 2026-12-27 18:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 40건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
-- **독감** (질환·증상, 기사 17건)
+- **독감** (질환·증상, 기사 16건)
 - **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
-- **단백질** (영양제, 기사 7건)
+- **단백질** (영양제, 기사 6건)
 - **면역력** (질환·증상, 기사 6건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
 - **염증** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
-- **다이어트** (운동·생활, 기사 5건)
 - **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
-- **노로바이러스** (질환·증상, 기사 4건)
+- **다이어트** (운동·생활, 기사 4건)
 - **유산균** (영양제, 기사 4건)
 - **콜레스테롤** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 에 좋은
+- **노로바이러스** (질환·증상, 기사 3건)
 - **당뇨** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용
 - **대장암** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 먹는 법
 
 ## 최근 24시간 건강 소식
+- 경남교육청 학교급식연구소 맛봄, 바른 식습관 키웠다 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502623
+- 경상국립대, 투석 환자 일상 챙기는 AI 건강서비스 개발 나선다 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502613
+- [사설]건강검진 75% 적신호, 방치해선 안된다 (kjdaily.com) http://www.kjdaily.com/article.php?aid=1798362443696463018
+- 무엇을, 어떻게, 얼마나 먹을까…‘맞춤형 건강 식단’ 21종 나왔다 (sjbnews.com) https://sjbnews.com/news/news.php?number=896439
+- 정읍시, 한파·폭설 대비 축산재해 예방 나서…축사 47곳 사전점검 (sjbnews.com) https://sjbnews.com/news/news.php?number=896346
+- 입맛 떨어진 60세 이상, 뭘 먹으면 좋을까⋯간편한 아침식사 세 가지? (kormedi.com) https://kormedi.com/?p=2932025
+- 새해 건강도 계획부터…2027년 우리 가족 건강달력 [9988 프로젝트] (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2323370
+- 삶이 힘들다면 토마토를 먹어라?… 3개월간 매일 섭취 해보니 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71505
+- 김해서 노사 상생 '세계 음식 어울림 한마당' 개최 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601666
+- 포항 고혈압·당뇨병 환자 지원 방식 바뀐다…건강 관리 실천 시 최대 8만... (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=565970
 - 서울시 혈당 캐치9988 참여자 60.1% 공복 혈당 감소 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3793744
 - 사람 구하다 '희귀암' 걸린 소방관…8년간 투병 끝에 세상 떠났다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186732
 - 단국대병원 이정배 교수, 노동자 건강권 지킨 공로 대통령표창 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119993
@@ -38,13 +48,3 @@
 - 속초시, 속초의료원 속초시 정신건강복지센터 위.수탁운영 (mbceg.co.kr) https://www.mbceg.co.kr/post/143334
 - 국채보상 운동 120주년·단재 순국 90주기 특별전 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=565881
 - 변기에 앉아 무심코 ‘힘’ 줬다간 큰일…1시간 동안 뇌내출혈 위험 37.... (sedaily.com) https://www.sedaily.com/article/20131273?ref=naver
-- [롱제비티] 허리둘레만 보면 놓치는 노년층 혈당 ·콜레스테롤 (womaneconomy.co.kr) https://www.womaneconomy.co.kr/news/articleView.html?idxno=262815
-- 건국대 글로컬캠 김주원 교수, 혈액으로 근감소증 위험 평가 기술 규명 (inews365.com) https://www.inews365.com/news/article.html?no=949515
-- 셀트리온, 비만 신약 개발 박차... 체중 감량에 근손실까지 잡을까 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1201244
-- 약 안 듣는 고혈압엔 새 대안, 지방간엔 ‘시간제한 식사’ 효과 확인 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979206
-- 대덕구 혈압· 혈당 계 무료 대여로 만성질환 관리 지원 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1201753
-- 항암치료 중인데 송년회 초대받았다… 고기·술 괜찮을까? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401746.html
-- [청년발언대] 치료는 끝났지만 돌봄은 끝나지 않았다…의료와 일상 사이... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231659
-- 배달·외식도 건강하게··· 농진청, 맞춤형 건강 식단 안내서 발간 (jeollailbo.com) http://www.jeollailbo.com/news/articleView.html?idxno=820917
-- 키 170cm에 90kg인데⋯美선 먹는 비만약 처방 대상, 日선 안 될 수도 (kormedi.com) https://kormedi.com/?p=2932002
-- 건국의대 김주원 교수 연구 팀 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=944277

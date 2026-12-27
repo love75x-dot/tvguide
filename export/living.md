@@ -1,20 +1,20 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-27 17:10 (한국 시간)
+갱신: 2026-12-27 18:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 34건) · 많이 다룬 방향: 절약, 방법
-- **김장** (계절 살림, 기사 20건)
+- **난방** (계절 살림, 기사 33건) · 많이 다룬 방향: 절약, 방법
+- **김장** (계절 살림, 기사 19건)
 - **보일러** (계절 살림, 기사 12건) · 많이 다룬 방향: 절약, 방법
 - **전기요금** (생활비·절약, 기사 12건) · 많이 다룬 방향: 절약, 주의
 - **동파** (계절 살림, 기사 9건) · 많이 다룬 방향: 주의, 방법
 - **먼지** (청소·세탁, 기사 4건) · 많이 다룬 방향: 방법
 - **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 추천, 절약
+- **정리** (정리·수납, 기사 3건) · 많이 다룬 방향: 방법
 - **고물가** (생활비·절약, 기사 2건) · 많이 다룬 방향: 추천
 - **관리비** (생활비·절약, 기사 2건)
+- **다이소** (주방·생활용품, 기사 2건)
 - **신혼집** (인테리어·가구, 기사 2건)
-- **정리** (정리·수납, 기사 2건) · 많이 다룬 방향: 방법
 - **트리** (인테리어·가구, 기사 2건)
 - **가습기** (계절 살림, 기사 1건) · 많이 다룬 방향: 방법
-- **다이소** (주방·생활용품, 기사 1건)
 - **대청소** (청소·세탁, 기사 1건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
@@ -30,9 +30,17 @@
 - **패딩** (패션의류) 클릭 ▲53% · 블로그 후기 1726706
 
 ## 대형마트소식
+- 트레이더스 많이 언급된 품목: 연말 홈파티, 장바구니, 스타필드, CJ제일제당
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- 축제 수익금에 겨울 이불까지, 거창군 연말 나눔 이어져 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502562
+- 창녕군, 안정적인 상하수도 서비스 위해 요금 인상 추진 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502700
+- 완주지역자활센터 일자리부터 김장 ·주거 개선까지 (sjbnews.com) https://sjbnews.com/news/news.php?number=896420
+- 고창군 여성자원활동센터 외 6개 단체, 3일간 ‘사랑의 김장 ·떡 나눔’... (sjbnews.com) https://sjbnews.com/news/news.php?number=896404
+- 한국거래소, 부산 취약계층 500가구에 연탄 10만장…16년째 온정 (ajunews.com) https://www.ajunews.com/view/20261224085311419
+- “자식 죽은 집, 과일 깎아 먹더라” 유품 정리 사 경악한 장면 (joongang.co.kr) https://www.joongang.co.kr/article/25491090
+- 에너지판 ‘인구주택 총조사’ 착수… 온실가스 정책 실효성 높인다 (sedaily.com) https://www.sedaily.com/article/20131332?ref=naver
 - [위키 꿀팁 ] 쇼핑백 '손잡이'에 카드를 붙여 보세요…장갑 주인이 한눈에... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186748
 - 분유통 그냥 버리지 말고 주방 싱크대에 올려 두세요… 이런 쓰임새는 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186138
 - 충북 충주·진천 분산에너지 특화지역 선정 (dynews.co.kr) https://www.dynews.co.kr/news/articleView.html?idxno=880115
@@ -46,10 +54,3 @@
 - “ 난방 이 잠시 멈췄어요”…히트펌프 제상 운전의 원리 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431430
 - “홈에 물기가 남네”…욕실 발판 뒤집어 닦아 말리기 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431429
 - 삼성전자, 히트펌프 'EHS 올인원' 국내 출시…냉 난방 공조 전기화 박차 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213679
-- LG 생활 건강 비욘드·유시몰, 올리브영서 ‘해리포터’ 한정판 출시 (viva100.com) https://www.viva100.com/article/20261227500308
-- 고성군, 가진리 분산에너지 특화지역 최종 지정 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5099418
-- [단독] ‘이마트판 다이소’ 집 앞까지…와우샵, 이마트에브리데이에 입... (sedaily.com) https://www.sedaily.com/article/20131258?ref=naver
-- 솔비, ♥이규한과 달달한 커플 김장 "2026년 힘들었지만 평생의 친구 만... (tvreport.co.kr) https://www.tvreport.co.kr/breaking/article/1101505/
-- 보일러·에어컨의 종말? 히트펌프 혁명…문제는 설치비 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2124976
-- [위키꿀팁] 히터 뒤 벽에 '알루미늄 포일' 판을 대 보세요, 닿으면 위험... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186701
-- “티셔츠에 보풀이…” 수건과 나눠 세탁 하면 덜 묻는다 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431380

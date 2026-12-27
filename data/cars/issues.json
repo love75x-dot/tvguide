@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-28T02:08:43.049840+09:00",
+ "updated": "2026-12-28T03:08:44.601223+09:00",
  "car": [
   {
    "name": "자율주행",
-   "count": 37,
+   "count": 39,
    "items": [
+    {
+     "title": "[단독] 로보택시끼리 '위험 운전자 정보' 공유…' 자율주행 차 위험 예측...",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156386",
+     "t": "2026-12-28T02:52:00+09:00",
+     "by": "bizwnews.com"
+    },
+    {
+     "title": "美 테슬라, 완전 자율주행 차 '사이버캡' 첫 개인 고객 인도",
+     "link": "https://www.irobotnews.com/news/articleView.html?idxno=50291",
+     "t": "2026-12-28T02:24:00+09:00",
+     "by": "irobotnews.com"
+    },
     {
      "title": "[공유+] 우버-위라이드, 자율주행 협력 런던으로 확대",
      "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365141",
@@ -22,18 +34,6 @@
      "link": "https://www.cfnews.kr/news/article.html?no=114661",
      "t": "2026-12-27T20:00:00+09:00",
      "by": "cfnews.kr"
-    },
-    {
-     "title": "농촌진흥청, 자율주행 형 토마토 감시 로봇 개발",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548457",
-     "t": "2026-12-27T19:56:00+09:00",
-     "by": "obsnews.co.kr"
-    },
-    {
-     "title": "서울시 심야 자율주행 택시, 카카오T·티머니GO로도 부른다",
-     "link": "http://www.breaknews.com/1264338",
-     "t": "2026-12-27T18:56:00+09:00",
-     "by": "breaknews.com"
     }
    ]
   },
@@ -75,7 +75,7 @@
   },
   {
    "name": "전기차",
-   "count": 26,
+   "count": 25,
    "items": [
     {
      "title": "신안군, 전기차 보조금 군비 추가 투입... 대기 신청자 14명 추가 지원",
@@ -146,6 +146,42 @@
    ]
   },
   {
+   "name": "사이버캡 개인",
+   "count": 11,
+   "items": [
+    {
+     "title": "美 테슬라, 완전 자율주행 차 '사이버캡' 첫 개인 고객 인도",
+     "link": "https://www.irobotnews.com/news/articleView.html?idxno=50291",
+     "t": "2026-12-28T02:24:00+09:00",
+     "by": "irobotnews.com"
+    },
+    {
+     "title": "테슬라, '사이버캡' 첫 개인에 인도 시작",
+     "link": "https://www.etnews.com/20261226000062",
+     "t": "2026-12-26T18:24:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "테슬라 사이버캡, 개인 구매자에 첫 전달…스스로 집으로 배달",
+     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5238397",
+     "t": "2026-12-26T18:00:00+09:00",
+     "by": "mbn.mk.co.kr"
+    },
+    {
+     "title": "테슬라 무인택시 '사이버캡' 첫 개인 인도…무인 충전도",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690084.html",
+     "t": "2026-12-26T17:50:00+09:00",
+     "by": "tvchosun.com"
+    },
+    {
+     "title": "테슬라 무인 로보택시 '사이버캡' 첫 개인 인도…가격 4천만원",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005992293",
+     "t": "2026-12-26T16:28:00+09:00",
+     "by": "mbnmoney.mbn.co.kr"
+    }
+   ]
+  },
+  {
    "name": "장흥 삼남매",
    "count": 10,
    "items": [
@@ -178,42 +214,6 @@
      "link": "https://www.eroun.net/news/articleView.html?idxno=100535",
      "t": "2026-12-26T15:54:00+09:00",
      "by": "eroun.net"
-    }
-   ]
-  },
-  {
-   "name": "사이버캡 개인",
-   "count": 10,
-   "items": [
-    {
-     "title": "테슬라, '사이버캡' 첫 개인에 인도 시작",
-     "link": "https://www.etnews.com/20261226000062",
-     "t": "2026-12-26T18:24:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "테슬라 사이버캡, 개인 구매자에 첫 전달…스스로 집으로 배달",
-     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5238397",
-     "t": "2026-12-26T18:00:00+09:00",
-     "by": "mbn.mk.co.kr"
-    },
-    {
-     "title": "테슬라 무인택시 '사이버캡' 첫 개인 인도…무인 충전도",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690084.html",
-     "t": "2026-12-26T17:50:00+09:00",
-     "by": "tvchosun.com"
-    },
-    {
-     "title": "테슬라 무인 로보택시 '사이버캡' 첫 개인 인도…가격 4천만원",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005992293",
-     "t": "2026-12-26T16:28:00+09:00",
-     "by": "mbnmoney.mbn.co.kr"
-    },
-    {
-     "title": "테슬라가 알아서 집 앞까지…운전대 없는 ‘사이버캡’ 개인에 첫 인도...",
-     "link": "https://biz.heraldcorp.com/article/10980608?ref=naver",
-     "t": "2026-12-26T16:24:00+09:00",
-     "by": "biz.heraldcorp.com"
     }
    ]
   }

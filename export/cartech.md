@@ -1,15 +1,15 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-28 02:08 (한국 시간)
+갱신: 2026-12-28 03:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 37곳)
+1. **자율주행** (언론사 39곳)
+   - [단독] 로보택시끼리 '위험 운전자 정보' 공유…' 자율주행 차 위험 예측... http://www.bizwnews.com/news/articleView.html?idxno=156386
+   - 美 테슬라, 완전 자율주행 차 '사이버캡' 첫 개인 고객 인도 https://www.irobotnews.com/news/articleView.html?idxno=50291
    - [공유+] 우버-위라이드, 자율주행 협력 런던으로 확대 http://www.biztribune.co.kr/news/articleView.html?idxno=365141
-   - 서울 심야 자율주행 택시, 셔클·카카오T·티머니GO로 호출 가능해져 http://www.efnews.co.kr/news/articleView.html?idxno=135098
-   - [김정태 칼럼] 누구를 위한 미래인가! 자율주행 시대의 ‘보이지 않는 ... https://www.cfnews.kr/news/article.html?no=114661
 2. **현대차** (언론사 31곳)
    - [기자수첩] 현대차, ‘달콤한 옵션의 추억’ 잊으라 https://www.fntimes.com/html/view.php?ud=20261224220501536dd55077bc2_18
    - 현대차 하이브리드 질주…2030년 영업이익률 9% 넘는다 [스타즈IR] https://www.sedaily.com/article/20131362?ref=naver
    - 웨이모 로보택시 5배 늘려…현대차 아이오닉5 판매 확대 수혜 [스타즈IR... https://www.sedaily.com/article/20131346?ref=naver
-3. **전기차** (언론사 26곳)
+3. **전기차** (언론사 25곳)
    - 신안군, 전기차 보조금 군비 추가 투입... 대기 신청자 14명 추가 지원 http://www.bizwnews.com/news/articleView.html?idxno=156573
    - 中 전기차 재고 106만대… '밀어내기 수출' 에 韓 안방 내줄라 https://www.fnnews.com/news/202612271817536356
    - 수입 전기차 공세에 국산차 ‘주춤’…연말 신차 효과로 반등 채비 https://www.yeongnam.com/web/view.php?key=20261227022228137
@@ -17,14 +17,14 @@
    - “성탄절 선물 사러 갔는데”…장흥서 화마로 세 남매 숨져 http://www.jndn.com/article.php?aid=1798363213445667005
    - “못 보내” 장흥 3남매 엄마의 절규…성탄 선물 사러 간 틈에 https://www.hani.co.kr/arti/area/honam/1293830.html
    - “못 보내” 장흥 3남매 엄마의 절규…성탄 선물 사러 간 사이에 https://www.hani.co.kr/arti/area/honam/1293830.html
-5. **장흥 삼남매** (언론사 10곳)
+5. **사이버캡 개인** (언론사 11곳)
+   - 美 테슬라, 완전 자율주행 차 '사이버캡' 첫 개인 고객 인도 https://www.irobotnews.com/news/articleView.html?idxno=50291
+   - 테슬라, '사이버캡' 첫 개인에 인도 시작 https://www.etnews.com/20261226000062
+   - 테슬라 사이버캡, 개인 구매자에 첫 전달…스스로 집으로 배달 http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5238397
+6. **장흥 삼남매** (언론사 10곳)
    - "성탄절 선물 사왔는데"...부모가 집 비운 사이, 장흥 삼남매 참변 https://www.m-economynews.com/news/article.html?no=74832
    - 로봇장난감 선물 사러 간 사이에⋯'성탄절 비극' 장흥 삼남매 참변 http://www.inews24.com/view/9992164
    - 장흥 삼남매 참변에 전남광주통합특별시 긴급 안전점검 착수 http://www.newsprime.co.kr/news/article.html?no=760808
-6. **사이버캡 개인** (언론사 10곳)
-   - 테슬라, '사이버캡' 첫 개인에 인도 시작 https://www.etnews.com/20261226000062
-   - 테슬라 사이버캡, 개인 구매자에 첫 전달…스스로 집으로 배달 http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5238397
-   - 테슬라 무인택시 '사이버캡' 첫 개인 인도…무인 충전도 https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690084.html
 
 ## 지금 화제인 차
 - **코나** 기사 10건
@@ -53,10 +53,10 @@
    - 크릭앤리버엔터테인먼트, 개인정보 유출···비밀번호·주민번호 암호... https://www.nbntv.co.kr/news/articleView.html?idxno=4029758
    - 두 달 만에 '또'.. 연세대 학생 등 개인정보 유출 https://www.mbceg.co.kr/post/143352
    - 삼성전자, 협력사 보안 뚫려 임직원 개인정보 유출 https://www.newscj.com/news/articleView.html?idxno=3461038
-2. **해킹** (언론사 77곳)
+2. **해킹** (언론사 78곳)
+   - 토스도 뚫렸다···외부 보안업체 해킹 에 임직원·제휴사 4500명 정보 유... https://www.smartbizn.com/news/articleView.html?idxno=163561
    - 삼성전자 해킹 , 인증서 탈취로 1625건 유출 https://www.topstarnews.net/news/articleView.html?idxno=16311247
    - 토스·삼성전자 임직원 정보 유출 …협력사 해킹 에 뚫려 https://news.jtbc.co.kr/article/NB12335016?influxDiv=NAVER
-   - AI가 키운 해킹 공포… 기업들 사이버보험에 몰린다 https://www.kmib.co.kr/article/20261227501258
 3. **씽큐 프로** (언론사 16곳)
    - LG, 건물 가전 AI 관리 ‘씽큐 프로’ 내달 국내 출시 https://www.donga.com/news/Economy/article/all/20261227/135272778/2
    - [Biz & Now] LG전자 AI 홈솔루션 ‘씽큐 프로’ 내달 출시 https://www.joongang.co.kr/article/25491141
@@ -75,6 +75,11 @@
    - AI 주도 산타 랠리, 새해에도 이어질까…국내 반도체 ·전력기기 수혜주... https://www.pinpointnews.co.kr/news/articleView.html?idxno=518055
 
 ## 최근 자동차·오토바이 소식
+- 日 운전대 없는 자동차 허용…테슬라 사이버캡 진출 문턱 낮아진다 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122717484266129a1f309431_1
+- [한국차 유럽 경쟁력의 이면②] 기아 , 유럽 판매 증가분 92%가 EU에 쏠렸... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122718021386339a1f309431_1
+- “도현이법 향한 4년… 말씀과 기도가 버팀목이었다” (kmib.co.kr) https://www.kmib.co.kr/article/20261227501181
+- [단독] 로보택시끼리 '위험 운전자 정보' 공유…' 자율주행 차 위험 예측... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156386
+- 美 테슬라, 완전 자율주행 차 '사이버캡' 첫 개인 고객 인도 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50291
 - [뉴스이슈&비즈] 밀려오는 중국차에 맞설 내년 현대·기아, KGM 대표차는 (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=83041
 - [2026년 전기신문 10대 뉴스] 발전 5사 통합·전력망·ESS가 흔든 한 해…... (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376667
 - [뉴스룸에서] 중국의 로봇 무기화 (kmib.co.kr) https://www.kmib.co.kr/article/20261227501187
@@ -90,13 +95,11 @@
 - [기자수첩] 현대차, ‘달콤한 옵션의 추억’ 잊으라 (fntimes.com) https://www.fntimes.com/html/view.php?ud=20261224220501536dd55077bc2_18
 - 기동호 우리금융캐피탈 대표, IB 경쟁력으로 기업금융 포트폴리오 다변... (fntimes.com) https://www.fntimes.com/html/view.php?ud=2026122721495842938a55064dd1_18
 - 내년 실손보험료 9.2% 인상… 자동차 보험은 인하 가능성 (insnews.co.kr) https://www.insnews.co.kr/news/articleView.html?idxno=94623
-- [올해의 금융권 주요 뉴스 ⑥] 車보험 6년 만에 상반기 적자… 8주룰 효... (insnews.co.kr) https://www.insnews.co.kr/news/articleView.html?idxno=94581
-- [김진호의 판례로 배우는 보험상식] 버스에서 미리 일어나다 넘어지면 ... (insnews.co.kr) https://www.insnews.co.kr/news/articleView.html?idxno=94577
-- ['26 격랑] 美·中 갈등이 가른 성적표…車 '고심' 배터리 '부활' (tf.co.kr) https://news.tf.co.kr/read/economy/2405766.htm
-- 엇갈린 일본차의 희비… 토요타·렉서스 ‘날고’ 혼다는 22년 만에 국내... (kmib.co.kr) https://www.kmib.co.kr/article/20261227501255
-- "철강, 보호무역과 中 공급과잉이 국내업체 성장을 제약" (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=39020
 
 ## 최근 IT 소식
+- 그록 4.8 소형 후보, 5,000억 파라미터로 46.7점…그록 4.7을 12점 앞선다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186801
+- [단독] 로보택시끼리 '위험 운전자 정보' 공유…'자율주행차 위험 예측... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156386
+- 토스도 뚫렸다···외부 보안업체 해킹 에 임직원·제휴사 4500명 정보 유... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=163561
 - 아이폰 20은 아이폰 18보다 얇은데 배터리는 더 크다는 유출…맥세이프 자... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186800
 - "성대 흉터, 수술 전에 막는다"… 분당서울대병원 차원재 교수팀, 피르... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217415
 - 와이파이 연결된 수정구슬로 사기 점치는 신작 공개 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver&gid=1786437
@@ -114,6 +117,3 @@
 - LG, 건물 가전 AI 관리 ‘씽큐 프로’ 내달 국내 출시 (donga.com) https://www.donga.com/news/Economy/article/all/20261227/135272778/2
 - 삼전닉스, 7세대 AI메모리 ‘HBM4E’ 패권전쟁 본격화 (donga.com) https://www.donga.com/news/Economy/article/all/20261227/135272782/2
 - 삼성 추격에 ‘맞불’… 하이닉스, 7세대 HBM4E 양산 시작 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/28/2WDVIPBJSVFNHMXPIRJSOKE5PQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 그록 4.8 1.8T는 제미나이 네온에 2.6점 뒤져…머스크 “3.6T가 필요할 것... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186789
-- [중국 특징주] 中 AI 숏드라마 시장 1600% 급성장…수혜 테마 주목 (newspim.com) https://www.newspim.com/news/view/20261228000011
-- FBI, 페이스스틸러 서버 압수…지인 얼굴 영상통화로 18개월간 4억 달러... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186790

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-28 02:08 (한국 시간)
+갱신: 2026-12-28 03:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - "정신 차리시길"…김지영, ♥6세 연상 남편 달래는 모습에 안타까움 쇄... (기사 1건) https://news.nate.com/view/20261227n14095
 - 악뮤 이수현, SNS 계정 폭파 선언…"유행 쫓아가는 인생, 건강하지 ... (기사 1건) https://news.nate.com/view/20261227n14568
@@ -10,7 +10,7 @@
 - '재혼' 서인영, 꽃장식도 축가도 없었다…순백 웨딩드레스 입고 함박웃음 (기사 1건) https://news.nate.com/view/20261227n14811
 - "엘베 키스, 불륜 봐주세요" 숙행, 슬그머니 신곡 발표 "용기 냈다"[스타이... (기사 1건) https://news.nate.com/view/20261227n12970
 - '뼈말라' 티아라 효민, 11년 만에 '가요대전' 출연에…'43.0kg' 극한 감량 (기사 1건) https://news.nate.com/view/20261227n12981
-- '혼전임신' 허경환, 2세 태명은 '콩이'…"초음파 사진 보니 작고 귀여워" (... (기사 6건) https://news.nate.com/view/20261227n14382
+- '혼전임신' 허경환, 2세 태명은 '콩이'…"초음파 사진 보니 작고 귀여워" (... (기사 7건) https://news.nate.com/view/20261227n14382
 - '만취 음주운전' 낸시랭, 한국 떠났다…"정말 멋진 저녁"[스타이슈] (기사 1건) https://news.nate.com/view/20261227n14566
 - 린 "'자기야 여보야 사랑아', 이제 내 노래 같지 않아" 토로 ('미우새') (기사 1건) https://news.nate.com/view/20261227n14671
 - 츄, JTBC 뉴스룸 방문 사진 올렸다가 악플 세례…결국 댓글창 닫았다 (기사 1건) https://news.nate.com/view/20261227n10597
@@ -23,6 +23,11 @@
 - [단독] 김설현, 5년 만에 밝혀진 父 차 사고 미담…"따뜻하게 기억해줘 감... (기사 1건) https://news.nate.com/view/20261227n12712
 
 ## 최근 연예 기사
+- 시즌1 6.6% 못 넘은 한국 드라마 (브런치) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoMUFZVG5MLWdtYmpOWlFnY1lHOWxFNW5PaVg1Rk55VnAyYnZzNWFneUdJQk9EdWZNWnA1MjI5SVhPTllvSXgxMkplTQ?oc=5
+- ‘신병 더 무비’, 드라마 먼저 봐야 할까 (브런치) https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tWExQazRqVE8zejhNWFlvVlk0b3NyU3pEcXc3UzNlMk0zYVBlZ0xLQTJhcFd5WG9Ka2tma2tGZFNVQWpLbmxPc2pZUQ?oc=5
+- [게임노트] ‘놀라운 반전 드라마 썼다' SOOP, 현대건설에 3-2 리버스 스윕 승리로 시즌 3승째 수확(26-12-27) (스포츠타임스) https://news.google.com/rss/articles/CBMidkFVX3lxTE1QdnprSlZ5VnpUTEtjaUVVYUo2NEpSdl9mNUtrYngyRDVZTkptLUotalBJMUFZclZBUHpkY3ZjanBRNm42VnlzZ3phaVJxSEwzWU9Hd2hNTExYNGo5ajBpYTVPT0RDUkVZLTVhbTJ4cFlNeWgtckE?oc=5
+- '말자쇼' 김영희, KBS 연예대상 대상에 눈물 펑펑…"범균 선배 고마워" (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBBRUwxSUE2ang2c0dPc1lULWhOQUMwajdyS0wtSzFNeFVVckNjdTFqbkJLenE3amh4cS0tX0N1cjhRS09WMU85d0YxelBZcjZPemhrUWEzVE5kSGt0WUxZZS1QVGp1YTlWV1lnenRxYW9XVGPSAXhBVV95cUxNUy1zVFp4YlljeFB3R1ZQbmgwSV9JMVRKSDFjZkNFUHFiNXFpUGp2X0J4aEoyMGFpVXc1SnM3aHJGNFZDb1lwbVFCSW9RM3B1MWNvM3FtY1h6M0FRWTRBTTVvMW0xeDVDdm5TSXllc3lhaVFZVWxGelc?oc=5
+- 예능 이어 현실에서도, 박보검, 크리스마스 이브 연탄 봉사 현장 포착 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE5falQ3aC1iSkxSMzZzeHhuSDVEdXdjaWJMTnJZV3BOSF9GeWhtUVlSSzBPcFNmbE0yS2JaUzFqam1kWndabGZZYVVyNTRZakctTko4NEk2QUxKdEZnWkI0eGZyUVFiQkRJc0s1VUdB?oc=5
 - 드라마 기프트, 야구 성장 서사 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE9iN3owOUhqSjFDWFMwajZVb0l6azRaOGd4cy1xR0NhRnFlQVBmQlR5UnhFb1FDWGRoTzZZSjVsQWFTd3FYN0xyUlNfa2RUamM5UW5QcUlrdHBheUtiSzRyUVVfZ3hYZGRxMVMyZkZ1TEJaQQ?oc=5
 - 허경환, 예비신부 공개 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFBEXzMwMFJoMHpIZDJWVllhSmI3aEw0SUhOaFZzZ2FaRWs4NTk3VUw4VGFiOUVLZVV4amhqQnBmU2tWU3pySjIzMldBb3JNbnE1OF9BQzRBU3dSYWkxbmhBb1pIOWNrUzRURW9ROUFtTVkyQQ?oc=5
 - ‘혼전임신’ 허경환, 남편·아빠로서 각오..“2027년 더 열심히 할 것” [순간포착] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxPaWVNcUIxRGl0NWwwU1lPc0FPWGtFZnE2dEVhTDZwWlJmVmxIdmYyY256Y3RZbXhnZ3J1XzhvYXVLYkNnbi1zaE1PSWZYLVdIZVp1NFl1dVd0T1NwRk00NG1ibnBKWl9kQjltUTh4akxaSmxyZS1QWnJYblZxNThWTFJjRXBfWFg5Q1pvTjF5SQ?oc=5
@@ -30,6 +35,7 @@
 - “신난다” 김우빈…기프트 시청률 7.4%까지 (전남일보|진일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE1NZXdwN2prcDF5RUw3LVN3WUZldVZ3M0lNY0taMlBrR1NjOGVIbmUwTU16aE1WTDlKdWtqellVWTNpUi1jMC0zNS1QbGo3Q2pqMkVZYjMwOUJ0SVJNZUljTFdHS1lUUzlsNm52OC1xbw?oc=5
 - [중국 특징주] 中 AI 숏드라마 시장 1600% 급성장…수혜 테마 주목 (뉴스핌) https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IZmxvbzlXZm1ZWnVGTlRaMjRJTFcxUDRZbzNwaEJxdlF4d0p3d2YtektrQUxuN0NveGIwYTdmaXROQm1Oc1E2MmxROWhINFF0QU9wTi1BMEkwUVVD?oc=5
 - 子열애 모른다더니? 허경환母, 예비며느리 '엄마' 호칭에 "첫 만남부터" 기특 (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xeG9MQ2duNlhmXzk2eGJhME9hcnRKWk1oal9ENWFXbnhTR0k1NS1ZX21TMXhLQ0F3aWN4ZUdZSjVLdDFsbmxaeVd2OGV6S1l0T25QdQ?oc=5
+- 270만명 홀린 드라마판 ‘해리 포터’ (서울Eye) https://news.google.com/rss/articles/CBMia0FVX3lxTE9rb2pkTUhYZG1RTkFIU0Yyd0JQbWV6dWxMYkJqSDZUaVphREd6c1ZYaEZDSFdQZ21OcW5vNmR0WldMU0Mtamo4Y0tHYmxLTjk1MDRuNklQRHY3N05SZGIwSnpOTUJMMk1kR2xJ?oc=5
 - 박서진, 2026 KBS 연예대상 2관왕…예능 스타로 우뚝 (전남일보|진일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE1ySTZWQjRORW14SnVWYWxzTzNZc1J6UDZZNUREaUJxSWhMd0xTS0d1ZW5HZnVIX1dpUDVKMXNFRGUxT2RycktfcDlUTEdCSXFHdXBIYVdSR1RuZXp0d3JzZEhuN0pGQWNvdDNtZEEyVQ?oc=5
 - [찰리 콕스가 말하는 데어데블의 넷플릭스 버전과 디즈니+버전의 엄청난 차이점] (티스토리) https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kQnpVSUgwTTlrWlN2YjM4a3o2TEJZd1d6cFRwdGpEME1iRDdhSjJCeVJNSW85LUljbldaSmdpY3c0M3htYW5Fc1pUQWI0Zw?oc=5
 - [대중문화 만화경] 야구 없는 겨울, 팬들에겐 야구 콘텐츠가 고맙다 (농민신문) https://news.google.com/rss/articles/CBMiWkFVX3lxTE96SzlScmV2X1JmbV9EclV0ZjhfZVZBSE1QbVJtVVcxNV92bUpUNmlXY3dHb0ZiWjA2SHFBUWdPQlQ4ZjdOSU1DOGlSUTRRcUQxNldPZDh5NV9DZw?oc=5
@@ -45,11 +51,5 @@
 - '미우새' 김희철母, 허경환 결혼 소식에 "경환母 이제 명예졸업, 나도 하고 싶어" (SBS연예뉴스) https://news.google.com/rss/articles/CBMibEFVX3lxTFAxRGdhLVRwU2V2SHNRR2oxTEIwdWM0U0pvMENKUG5vaFBRcGpRQlkzOWNJUDlWUEJsMmtGRER2MlFXWHk2SFA0d2t4Mm1STVFvcVpTMGdUMGl6WENtOFRqQWNrNTJoVndIcVJrYtIBbEFVX3lxTFAxRGdhLVRwU2V2SHNRR2oxTEIwdWM0U0pvMENKUG5vaFBRcGpRQlkzOWNJUDlWUEJsMmtGRER2MlFXWHk2SFA0d2t4Mm1STVFvcVpTMGdUMGl6WENtOFRqQWNrNTJoVndIcVJrYg?oc=5
 - '혼전임신' 허경환, 결혼 발표 직전 긴장감 폭발…"갑자기 도망가고 싶다" (허경환) (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kaXNmUjY4RGRhbkxmVmItelhuRGJNOTJWeTBqaEgzWVc2YkVfYklhMF9KdFJsdmctMUY1aVJyUl9YX3BzRWx6SEJzM042SmRxZWZ0Rg?oc=5
 - 허경환 47세에 결혼·2세 소식 공개…”책임감 가지고 열심히 살겠다” (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xbmhDZi16UktqbmdiaHNKd0ZRTmtURVk4bkJBYXI3enJvclRRZExSdllNcGp0U3l1aXJONjA5bTFXR0pkVVVWMDlPWQ?oc=5
-- '미우새' 허경환 母 "허경환 결혼·2세 소식에 통영 난리 나" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BLUpwdU01bldFTjBUM0hmdVhYX0NjQjNFb0d3SzgwTEN2Ri1Fa0dzRzNVR3lHdXZLNkNxWHFGRjlmWVp6WWVjdUliU0lQcDg4WEVudm1XNUEyV0NhWlN5Ug?oc=5
+- '미우새' 허경환 母 "허경환 결혼·2세 소식에 통영 난리 나" (iMBC 연예) https://news.google.com/rss/articles/CBMiVEFVX3lxTE02ZFdlOGdYN3M3dEFkdjRTUVZPTHBvWGhRNng2U21VM2UtU1dzYVE2OEtuX1ZrTk5ZaVotblhYR3owZ1JGSDFIYWttNDNScTVWMUZZeA?oc=5
 - 모든 것을 의심한 끝에, 〈LOST10〉 (브런치) https://news.google.com/rss/articles/CBMiR0FVX3lxTE9JWmF3b0dkVDdmeS1YUF9GV29fZ3VXZG0zUmI5LXZEZEExS3l3bHNJQi1CYmJ0cktENHhYUGZNckVmRkYyYmxF?oc=5
-- 야자수님 혹시 지훈이가 일본 예능에서 ㅇㅇㅅㅂ님 ㅂㅇㄷㄹㄷ 노래 안무 한 번 보고 따는 영상 아세요 | SpinSpin 리퀘박스 (Howl.link) https://news.google.com/rss/articles/CBMiO0FVX3lxTE5yRFBwYVdDX2NweFV1YnREclo4WnV6OXpKWUE3a0hCRWVNZ0FySG43RS1mWk5IMXFYNmMw?oc=5
-- '사랑이 온다' 하석진, 진경-류승수 열애 알았다 "안희연 모르게" (iMBC 연예) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiVmkxUkJRRE9LR1FkUmZ6VlVWcm56VU82VHNtdlY3WlZjRkF5VVVxS0dxQlptNHRaMFJFNnN2ZTJoSzMyaHc2NWhnYkZpeWM1NTVHXw?oc=5
-- 전현무 수상소감 농담 논란…시청률 4.5% (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE16dHctQzNMeVM3UEZudnB6V3JlMmp0RDR5SnJuVEc2aWtwUzdybEp1T2xYbXk2S3Z0a1JNUFNYTXJfWXFJMGhUaHBZdFVMSFJRcl9aYW4xejg4VHp3M29fZkhCWjZlODM4cHc?oc=5
-- '결혼 임신 발표' 허경환, 예비 신부 목소리 공개 "알람 대신 피아노 쳐달라"('미우새') (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE9NVDN1NUw0R1dSVFBIVmJmRnA3cUQyMDdnSGFrNXJjcm9OMDRjLWFCVjlRUWQ2WXFNODRRcTUwa2ZCNDgxOWE2RHUzQ3VOSTctenFJLV9XbHh3Nmx4cTlOZkJ1YjdqMTV3ZlZNNVFtNFA?oc=5
-- '혼전임신' 허경환, 청첩장 초안 공개됐다 "자이자이 자식들 함께 오세요" ('미우새') (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxNV1UtMVlZSGJjRW5RV002bnI4WDB5R1YzVDk2V1NKUkxKY2x0dUtJZGFjNURuNGNCcHk3THk2RTFhU2J5a0trWEtnbWYzSGQxcHk0VVZSdVpVYTk2Nmo1aURUMzRsWF9xSkRPZE5ma3JxRGdDbWdPMmZTTnhnR3dhUVVlOWs?oc=5
-- [ET포토] 김종민, '올해의 예능인상 수상' (전자신문) https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzTGx6aDJXTGdQNWtiaFNpY2lraF9nNjRuYUg5R0tUYUl0VGxDSnhsUXBRdUk0TU9PdTdyYmVhcTJGY0tVVG0wVkE3QjFGQQ?oc=5

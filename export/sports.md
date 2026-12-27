@@ -1,13 +1,13 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-28 02:08 (한국 시간)
+갱신: 2026-12-28 03:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 80건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **이강인** (축구, 기사 70건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **김민재** (축구, 기사 49건) · 많이 다룬 방향: 부상, 대표팀, 경기 결과, 이적·계약
+- **손흥민** (축구, 기사 81건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **이강인** (축구, 기사 71건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **김민재** (축구, 기사 50건) · 많이 다룬 방향: 부상, 이적·계약, 대표팀, 경기 결과
 - **김연경** (배구, 기사 34건) · 많이 다룬 방향: 대표팀
-- **오현규** (축구, 기사 30건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
+- **오현규** (축구, 기사 31건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **K리그** (축구, 기사 29건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상
-- **신유빈** (기타 종목, 기사 20건) · 많이 다룬 방향: 경기 결과
+- **신유빈** (기타 종목, 기사 21건) · 많이 다룬 방향: 경기 결과
 - **KBL** (농구, 기사 17건) · 많이 다룬 방향: 경기 결과, 부상
 - **안세영** (기타 종목, 기사 15건) · 많이 다룬 방향: 대표팀
 - **이정현** (농구, 기사 15건) · 많이 다룬 방향: 경기 결과, 부상
@@ -44,6 +44,14 @@
    - '26.5m'…역대 최장거리 버저비터! https://news.sbs.co.kr/news/endPage.do?news_id=N1008911440&plink=ORI&cooper=NAVER
 
 ## 최근 24시간 스포츠 소식
+- [공식발표]"실수 많다" 감독 오피셜! 오현규 韓 16호 프리미어리거 탄생... (sportschosun.com) https://www.sportschosun.com/football/2026-12-27/202612280100156840011780
+- '맨유와 아스날의 김민재 영입설 차단한다'…바이에른 뮌헨, 재계약 협... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122722270493817
+- '이럴 수가' 이강인 결국 '핵심 공격 파트너' 떠나보내나...알바레스, AT... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1754628
+- “마스터스 다녀온 뒤로 초록색 좋아져…언젠가 꼭 정상에 서고 싶어” (sedaily.com) https://www.sedaily.com/article/20131372?ref=naver
+- 2026 워싱턴 한인사회 10대 뉴스 (koreatimes.com) https://www.koreatimes.com/article/11636939?utm_source=naver
+- [오피셜] '333경기 127골' 손흥민 결국 추월 당했다...98분당 1골→149경... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701581
+- '아이언 맨' 임성재 "롤러코스터 같았던 시즌, 그래도 내년에 100%로 나설... (hankyung.com) https://www.hankyung.com/article/202612274246i
+- 신유빈 ·임종훈, 세계 1위로 2026년 피날레... 중국 탁구 독주에 제동 (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=327004
 - 삼성화재, '왕빈 공백' 딛고 우리카드에 역전승하며 3위 도약… 여자부... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437194
 - "박승수 임대 떠난다"...AG 금메달 후 국민적 비난→군 면제에도 뉴캐슬... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701580
 - [게임 리포트] 현대모비스와 동행 마친 스펠맨, 53일간 보여준 임팩트 (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065544673007438
@@ -66,11 +74,3 @@
 - 베네수엘라 WBC 우승 이끈 오마 로페즈, 레드삭스 프런트 합류 (mk.co.kr) https://www.mk.co.kr/article/12243816
 - 다이어트도 월드클래스! 세계 최고 감독 위르겐 클롭, 무려 20kg 감량 비... (goal.com) https://www.goal.com/kr/뉴스/a/bltaefe9aed93938628
 - 아틀레티코 팬들 냉정하다..." 이강인 시즌당 5골 5도움 부족해! 그리즈... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102907
-- [오피셜] 잊혀진 韓 혼혈 국대 깜짝 '공식 발표'…생애 최초 수상 터지... (xportsnews.com) https://www.xportsnews.com/article/2232819
-- '신인감독 김연경2' 원더독스 끝내 창단 미확정…제작진 "끝까지 논의할... (stoo.com) http://www.stoo.com/article.php?aid=110571315887
-- SOOP 수퍼스, 현대건설에 역전승…4연패 탈출 (jndn.com) http://www.jndn.com/article.php?aid=1798384265445671189
-- 곽빈 두산 비FA 최고연봉 10억 등극…2022년 후반기 ‘직구 자신감 회복... (sports.donga.com) https://sports.donga.com/sports/article/all/20261227/135271021/1
-- 박민지 20승·김민솔 상금 16억 '신기록'…2027년에도 멈추지 않는 도전 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01085686645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 손흥민 이후 亞 최고 공격수 등장하나...'13 경기 8골 폭발' 日 축구 월드... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102906
-- “KIM, 다저스 자격 증명해야” 여론도 물음표, 경쟁자는 대거 합류…점... (osen.co.kr) http://www.osen.co.kr/article/G1112928749
-- OK저축은행의 4128명→한국도로공사의 4423명, 하루 만에 시즌 최다 관중... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122800074788507

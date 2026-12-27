@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-28 02:08 (한국 시간)
+갱신: 2026-12-28 03:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 42건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
+- **혈당** (질환·증상, 기사 41건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
 - **독감** (질환·증상, 기사 15건)
 - **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은
@@ -18,6 +18,8 @@
 - **비타민D** (영양제, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- “짜게 먹는 것보다 위험할지도”… 과일 안 먹는 사람, 주의 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302232.html
+- 대웅제약, 제6회 4D 심포지엄 개최…당뇨병 맞춤 치료 전략 논의 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217419
 - 한 김 식히면 혈당 관리 에 좋다더니… ‘이 밥’은 소용 없다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402476.html
 - 국제성모병원·인천서부교육지원청, 학생 건강증진 협력 성과 공유 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217406
 - “CKD 환자 영양관리, 저단백보다 위험한 건 근손실” (dailyvet.co.kr) https://www.dailyvet.co.kr/news/academy/309789
@@ -46,5 +48,3 @@
 - [한국보건산업진흥원 2026년 창업도약패키지 선정기업] 동맥경화 치료제... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612262707d
 - 군포시 산본보건지소, 심뇌혈관 예방 ·AI 건강관리 성과 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726848
 - 고관절 골절 후 1년 내 사망 위험 9.41배…골다공증 관리 중요? (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217367
-- 내 몸에 맞는 당뇨약은? 연령별 치료 전략 / 선내과의원 선영덕 (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98683
-- “배불리 먹어도 열량 부담 없다”… 겨울철 체중 관리에 좋은 ‘이 채소... (kormedi.com) https://kormedi.com/?p=2931837

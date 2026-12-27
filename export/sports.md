@@ -1,9 +1,9 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-28 04:10 (한국 시간)
+갱신: 2026-12-28 04:36 (한국 시간)
 ## 지금 화제인 선수·팀
 - **손흥민** (축구, 기사 82건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **이강인** (축구, 기사 72건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **김민재** (축구, 기사 50건) · 많이 다룬 방향: 부상, 이적·계약, 대표팀, 경기 결과
+- **김민재** (축구, 기사 52건) · 많이 다룬 방향: 부상, 이적·계약, 대표팀, 경기 결과
 - **김연경** (배구, 기사 34건) · 많이 다룬 방향: 대표팀
 - **오현규** (축구, 기사 31건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **K리그** (축구, 기사 29건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상
@@ -12,9 +12,9 @@
 - **안세영** (기타 종목, 기사 15건) · 많이 다룬 방향: 대표팀
 - **이정현** (농구, 기사 15건) · 많이 다룬 방향: 경기 결과, 부상
 - **KBO** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **엄지성** (축구, 기사 9건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
 - **김우진** (기타 종목, 기사 8건) · 많이 다룬 방향: 경기 결과, 부상
 - **류현진** (야구, 기사 8건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **엄지성** (축구, 기사 8건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **허수봉** (배구, 기사 7건) · 많이 다룬 방향: 부상
 
 ## 지금 스포츠 이슈
@@ -27,10 +27,10 @@
    - '왕빈 결장' 삼성화재, 우리카드 꺾고 3위 도약 http://www.hansbiz.co.kr/news/articleView.html?idxno=898590
    - 삼성화재, 우리카드 꺾고 3위 도약…SOOP은 4연패 탈출 https://www.mediafine.co.kr/news/articleView.html?idxno=97522
 3. **SOOP** (언론사 20곳)
+   - SOOP, 현대건설에 3-2 대역전승 4연패 탈출 https://www.donga.com/news/Sports/article/all/20261227/135273130/2
    - SOOP 수퍼스, 현대건설에 역전승…4연패 탈출 http://www.jndn.com/article.php?aid=1798384265445671189
    - '오드리아나 21점·고예림 18점' SOOP, 현대건설 3-2 제압…창단 첫 리버... https://www.jemin.com/news/articleView.html?idxno=855592
-   - 현대건설 꺾고 4연패 탈출…SOOP, 창단 후 3승 https://news.sbs.co.kr/news/endPage.do?news_id=N1008911442&plink=ORI&cooper=NAVER
-4. **임종훈 신유빈** (언론사 12곳)
+4. **임종훈 신유빈** (언론사 11곳)
    - 혼복 세계 1위 임종훈- 신유빈 , 종합선수권 4강서 권혁-유한나에 덜미 https://www.news1.kr/sports/general-sport/6399645
    - 18세 권혁의 반란…유한나와 세계 1위 임종훈· 신유빈 격파 https://www.g-enews.com/view.php?ud=202612272156489636740eacf404_1
    - '세계 1위' 임종훈- 신유빈 , 종합탁구선수권서 신예 권혁-유한나 조에 충... http://www.stoo.com/article.php?aid=110570222748
@@ -39,11 +39,17 @@
    - '조동현 25m 기록, 25년 만에 깨졌다' 현대모비스 다리우스 베즐리, 26.5... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378694
    - 26.5m 최장 거리 버저비터 터졌다… ‘꼴찌’ 현대모비스, SK에 86-79 승리... https://www.donga.com/news/Sports/article/all/20261227/135271695/1
 6. **버저비터** (언론사 17곳)
+   - 베즐리, 역대 최장 ‘26.5m 버저비터’… 女 노구치도 18.6m 성공 https://www.donga.com/news/Sports/article/all/20261227/135273140/2
    - 26.5m서 던진 공이 골인…베즐리, 프로농구 역대최장 버저비터 https://www.joongang.co.kr/article/25491105
    - 프로농구 베즐리 최장 거리 버저비터 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749117&ref=A
-   - '26.5m'…역대 최장거리 버저비터! https://news.sbs.co.kr/news/endPage.do?news_id=N1008911440&plink=ORI&cooper=NAVER
 
 ## 최근 24시간 스포츠 소식
+- '엄지성 커리어 하이인데 왜?'...스완지, 맨유 출신 제임스 영입 노려! ... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701582
+- [공식발표]케인 전력 이탈로 래시포드 맨유 떠나 김민재 와 한솥밥 가능... (sportschosun.com) https://www.sportschosun.com/football/2026-12-27/202612280100156850011781
+- 김민재 이적 막더니 이제는 연봉 210억이 문제인가...뮌헨 돌연 딜레마... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102909
+- ‘20세 영건’ 김민수, 3 경기 연속골 (donga.com) https://www.donga.com/news/Sports/article/all/20261227/135273132/2
+- 베즐리, 역대 최장 ‘26.5m 버저비터’… 女 노구치도 18.6m 성공 (donga.com) https://www.donga.com/news/Sports/article/all/20261227/135273140/2
+- SOOP, 현대건설에 3-2 대역전승 4연패 탈출 (donga.com) https://www.donga.com/news/Sports/article/all/20261227/135273130/2
 - "구자욱도 쉽지 않았다" SSG 박성한 비 FA 계약은 가능할까, '인생역전'OR... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/28/2026122617242934659
 - “이강인과 관련된 고민 피했다” 스페인 매체까지 집중 조명..."시메오... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027105
 - 야구 그만둘 뻔했던 KIA 신예 좌타 거포, 가능성 충분히 보여줬다…이제... (xportsnews.com) https://www.xportsnews.com/article/2232868
@@ -68,9 +74,3 @@
 - 손흥민 빈자리 채울 韓 특급 재능 마침내 나왔다, '비피셜' 英 BBC도 "거... (sportschosun.com) https://www.sportschosun.com/football/2026-12-27/202612270100157600011824
 - 지역사회에 온기 지피는 ‘한국스포츠레저’ (kmib.co.kr) https://www.kmib.co.kr/article/20261227501248
 - "아빠, 아빠!" 우승 직후 눈물 펑펑…아빠부터 찾은 18세 소녀→ 피겨 전... (xportsnews.com) https://www.xportsnews.com/article/2232835
-- "밥 못 먹고 잠도 못 자고, 죽을 뻔했다" 방출 선수의 충격 고백, 왜 사... (osen.co.kr) http://www.osen.co.kr/article/G1112928817
-- 포항이 키운 '성골' 황서웅, 내년에도 스틸야드 누빈다 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=566029
-- 유니폼 벗으니 이런 매력이…日 여자배구 에이스, 이탈리아 거리서 뽐낸... (osen.co.kr) http://www.osen.co.kr/article/G1112928873
-- “동남아에도 쫓기는 K리그 , AI 분석으로 경쟁력 찾을 것” (kmib.co.kr) https://www.kmib.co.kr/article/20261227501225
-- 日 야마모토, '韓 찬송가 430장' 틀고 국밥 회식!…그야말로 충격 근황→... (xportsnews.com) https://www.xportsnews.com/article/2232872
-- 3위 올라선 대구 가스공사, 선두권 경쟁 불 지폈다 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=566028

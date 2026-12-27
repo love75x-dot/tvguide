@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-28T04:10:54.076641+09:00",
+ "updated": "2026-12-28T04:36:53.474311+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 43,
+   "count": 42,
    "items": [
+    {
+     "title": "노동부 소속-산하기관 4년간 43만명 개인정보 유출",
+     "link": "https://www.donga.com/news/Society/article/all/20261227/135273273/2",
+     "t": "2026-12-28T04:32:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "일본, 올해 개인정보 유출 우려 6억3,792만 건…1년 새 19배 폭증",
      "link": "https://www.jemin.com/news/articleView.html?idxno=855618",
@@ -28,12 +34,6 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3461038",
      "t": "2026-12-27T23:26:00+09:00",
      "by": "newscj.com"
-    },
-    {
-     "title": "외부 보안업체 뚫려 토스도 2차 침해…임직원·제휴사 개인정보 유출",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639430",
-     "t": "2026-12-27T23:16:00+09:00",
-     "by": "cbci.co.kr"
     }
    ]
   },
@@ -41,6 +41,24 @@
    "name": "해킹",
    "count": 77,
    "items": [
+    {
+     "title": "해킹 사고대응팀, 법률-기술 결합 24시간 대응",
+     "link": "https://www.donga.com/news/Society/article/all/20261226/135264196/2",
+     "t": "2026-12-28T04:33:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "네이버클라우드 해킹 , 공공기관 200곳 영향권",
+     "link": "https://www.donga.com/news/Economy/article/all/20261227/135273271/2",
+     "t": "2026-12-28T04:32:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "해킹 -디지털자산 등 금융권 ‘새 리스크’ 대응",
+     "link": "https://www.donga.com/news/Society/article/all/20261226/135264225/2",
+     "t": "2026-12-28T04:32:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "토스 외부업체 해킹 …계열사·제휴사 임직원 정보 유출",
      "link": "https://biz.sbs.co.kr/article_hub/20000355170?division=NAVER",
@@ -52,24 +70,6 @@
      "link": "https://www.smartbizn.com/news/articleView.html?idxno=163561",
      "t": "2026-12-28T02:30:00+09:00",
      "by": "smartbizn.com"
-    },
-    {
-     "title": "삼성전자 해킹 , 인증서 탈취로 1625건 유출",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311247",
-     "t": "2026-12-28T00:14:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "토스·삼성전자 임직원 정보 유출 …협력사 해킹 에 뚫려",
-     "link": "https://news.jtbc.co.kr/article/NB12335016?influxDiv=NAVER",
-     "t": "2026-12-27T23:26:00+09:00",
-     "by": "jtbc.co.kr"
-    },
-    {
-     "title": "AI가 키운 해킹 공포… 기업들 사이버보험에 몰린다",
-     "link": "https://www.kmib.co.kr/article/20261227501258",
-     "t": "2026-12-27T23:17:00+09:00",
-     "by": "kmib.co.kr"
     }
    ]
   },

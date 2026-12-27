@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-28 04:10 (한국 시간)
+갱신: 2026-12-28 04:36 (한국 시간)
 ## 지금 자동차 이슈
 1. **자율주행** (언론사 39곳)
    - [단독] 로보택시끼리 '위험 운전자 정보' 공유…' 자율주행 차 위험 예측... http://www.bizwnews.com/news/articleView.html?idxno=156386
@@ -49,14 +49,14 @@
    - 대전지법, 반려견 오토바이 에 매단채 운전한 견주 벌금형 https://www.tjb.co.kr/news05/bodo/view/id/107703
 
 ## 지금 IT 이슈
-1. **개인정보 유출** (언론사 43곳)
+1. **개인정보 유출** (언론사 42곳)
+   - 노동부 소속-산하기관 4년간 43만명 개인정보 유출 https://www.donga.com/news/Society/article/all/20261227/135273273/2
    - 일본, 올해 개인정보 유출 우려 6억3,792만 건…1년 새 19배 폭증 https://www.jemin.com/news/articleView.html?idxno=855618
    - 크릭앤리버엔터테인먼트, 개인정보 유출···비밀번호·주민번호 암호... https://www.nbntv.co.kr/news/articleView.html?idxno=4029758
-   - 두 달 만에 '또'.. 연세대 학생 등 개인정보 유출 https://www.mbceg.co.kr/post/143352
 2. **해킹** (언론사 77곳)
-   - 토스 외부업체 해킹 …계열사·제휴사 임직원 정보 유출 https://biz.sbs.co.kr/article_hub/20000355170?division=NAVER
-   - 토스도 뚫렸다···외부 보안업체 해킹 에 임직원·제휴사 4500명 정보 유... https://www.smartbizn.com/news/articleView.html?idxno=163561
-   - 삼성전자 해킹 , 인증서 탈취로 1625건 유출 https://www.topstarnews.net/news/articleView.html?idxno=16311247
+   - 해킹 사고대응팀, 법률-기술 결합 24시간 대응 https://www.donga.com/news/Society/article/all/20261226/135264196/2
+   - 네이버클라우드 해킹 , 공공기관 200곳 영향권 https://www.donga.com/news/Economy/article/all/20261227/135273271/2
+   - 해킹 -디지털자산 등 금융권 ‘새 리스크’ 대응 https://www.donga.com/news/Society/article/all/20261226/135264225/2
 3. **씽큐 프로** (언론사 16곳)
    - LG, 건물 가전 AI 관리 ‘씽큐 프로’ 내달 국내 출시 https://www.donga.com/news/Economy/article/all/20261227/135272778/2
    - [Biz & Now] LG전자 AI 홈솔루션 ‘씽큐 프로’ 내달 출시 https://www.joongang.co.kr/article/25491141
@@ -97,6 +97,14 @@
 - “메모리값 올라 테슬라 AI4 원가 2배”..AI 반도체 부품난 심화! (dailycar.co.kr) https://www.dailycar.co.kr/content/news.html?type=view&autoId=63566
 
 ## 최근 IT 소식
+- 전자주총 시대, 빈틈없는 법률 안전망 짠다 (donga.com) https://www.donga.com/news/Society/article/all/20261226/135264170/2
+- 해킹 사고대응팀, 법률-기술 결합 24시간 대응 (donga.com) https://www.donga.com/news/Society/article/all/20261226/135264196/2
+- 9000피 뚫고 반토막 난 코스피… 美-이란 전쟁에 세계경제 휘청 (donga.com) https://www.donga.com/news/Society/article/all/20261228/135273331/2
+- 네이버클라우드 해킹 , 공공기관 200곳 영향권 (donga.com) https://www.donga.com/news/Economy/article/all/20261227/135273271/2
+- 해킹 -디지털자산 등 금융권 ‘새 리스크’ 대응 (donga.com) https://www.donga.com/news/Society/article/all/20261226/135264225/2
+- 노동부 소속-산하기관 4년간 43만명 개인정보 유출 (donga.com) https://www.donga.com/news/Society/article/all/20261227/135273273/2
+- '증거의 딜레마' AI 안전의 역설…증거를 기다리면 너무 늦는다 (kor.theasian.asia) http://kor.theasian.asia/archives/426574
+- Paribu, 탈취 연관 지갑에 남은 ETH 80% 반환 요구…나머지 20%는 포기하... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186804
 - "얼굴 가렸다" 입증 못 한 메타…네덜란드, 'AI안경 금지' 판결 보니 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01256246645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 비전 넘어 수익… 걸음 빨라진 '아틀라스' (mt.co.kr) https://www.mt.co.kr/industry/2026/12/28/2026122719075616300
 - 코딩보다 동료의 성장…원준석 경기도 팀장이 꿈꾸는 '공직사회 AI 혁신... (etnews.com) https://www.etnews.com/20261227000002
@@ -109,11 +117,3 @@
 - 영국 통신업체 보다폰, 사이버 공격 받아…일부 고객 정보 노출 (voakorea.com) https://www.voakorea.com/a/8240594.html
 - 그록 4.8 소형 후보, 5,000억 파라미터로 46.7점…그록 4.7을 12점 앞선다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186801
 - [단독] 로보택시끼리 '위험 운전자 정보' 공유…'자율주행차 위험 예측... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156386
-- 토스도 뚫렸다···외부 보안업체 해킹 에 임직원·제휴사 4500명 정보 유... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=163561
-- 아이폰 20은 아이폰 18보다 얇은데 배터리는 더 크다는 유출…맥세이프 자... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186800
-- "성대 흉터, 수술 전에 막는다"… 분당서울대병원 차원재 교수팀, 피르... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217415
-- 와이파이 연결된 수정구슬로 사기 점치는 신작 공개 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver&gid=1786437
-- 마사회 유치 위해 뛰었던 제주…최종 결정 정치적 변수 작용했나 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3793850
-- [뉴스이슈&비즈] 밀려오는 중국차에 맞설 내년 현대·기아, KGM 대표차는 (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=83041
-- [2026년 전기신문 10대 뉴스] 발전 5사 통합·전력망·ESS가 흔든 한 해…... (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376667
-- OKX, 수작업 코딩 99%를 AI 로 대체…“코드 빨리 쓰는 건 첫걸음일 뿐” (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186791

@@ -1,21 +1,21 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-27 14:08 (한국 시간)
+갱신: 2026-12-27 15:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 40건) · 많이 다룬 방향: 절약, 주의, 방법
-- **김장** (계절 살림, 기사 32건)
+- **난방** (계절 살림, 기사 37건) · 많이 다룬 방향: 절약, 방법, 주의
+- **김장** (계절 살림, 기사 27건)
 - **전기요금** (생활비·절약, 기사 14건) · 많이 다룬 방향: 절약, 주의
 - **보일러** (계절 살림, 기사 12건) · 많이 다룬 방향: 절약, 방법
 - **동파** (계절 살림, 기사 9건) · 많이 다룬 방향: 주의, 방법
 - **먼지** (청소·세탁, 기사 4건) · 많이 다룬 방향: 방법
 - **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 추천, 절약
-- **관리비** (생활비·절약, 기사 3건)
 - **고물가** (생활비·절약, 기사 2건) · 많이 다룬 방향: 추천
-- **생활용품** (주방·생활용품, 기사 2건) · 많이 다룬 방향: 절약
+- **관리비** (생활비·절약, 기사 2건)
 - **섬유유연제** (청소·세탁, 기사 2건)
 - **신혼집** (인테리어·가구, 기사 2건)
 - **정리** (정리·수납, 기사 2건) · 많이 다룬 방향: 방법
 - **트리** (인테리어·가구, 기사 2건)
 - **가습기** (계절 살림, 기사 1건) · 많이 다룬 방향: 방법
+- **다이소** (주방·생활용품, 기사 1건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **렌터카** (여가·생활편의) 클릭 ▲367% · 블로그 후기 824981
@@ -33,6 +33,10 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- 홈플러스 영업 중단 한 달…입점업체 2000여곳도 경영 불안 장기화 (ajunews.com) https://www.ajunews.com/view/20261227144838882
+- 인천 무의도 분산에너지 특구 지정…주민 전기 료 20% 절감 기대 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261227010010461
+- [벼랑 끝 고령 1인가구] 아파도, 돈 떨어져도 ‘혼자’ (segyebiz.com) http://www.segyebiz.com/newsView/20261227506173?OutUrl=naver
+- 충남 공주소방서, 한파 대비 화목보일러 안전관리 해야 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119803
 - “ 난방 이 잠시 멈췄어요”…히트펌프 제상 운전의 원리 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431430
 - “홈에 물기가 남네”…욕실 발판 뒤집어 닦아 말리기 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431429
 - 삼성전자, 히트펌프 'EHS 올인원' 국내 출시…냉 난방 공조 전기화 박차 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213679
@@ -49,7 +53,3 @@
 - 삼성전자, 냉방· 난방 ·온수를 하나로…고효율 ‘EHS 올인원’ 국내 출... (sportsseoul.com) https://www.sportsseoul.com/news/read/1658922?ref=naver
 - 삼성전자, 냉방· 난방 ·온수 하나로…'EHS 올인원' 국내 출시 (itdaily.kr) https://www.itdaily.kr/news/articleView.html?idxno=243975
 - [유통 브리프] LG생활건강, 롯데하이마트, NS홈쇼핑, 구다이글로벌 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=762323
-- 집밥 해 먹는 게 갈수록 귀찮아진다면…당장 바꿔야 할 '최악의 요리 습... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186405
-- 삼성은 보일러, LG는 건물관리···가전의 경계가 사라진다 (seoulfn.com) https://www.seoulfn.com/news/articleView.html?idxno=646892
-- [집중분석] 모회사 곁으로 모이는 교통 공기업 자회사들…경영 효율화 ... (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1439046
-- 삼성전자, 실외기 한 대로 냉방· 난방 ·온수 해결 … 가정용 히트펌프 ... (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=94456

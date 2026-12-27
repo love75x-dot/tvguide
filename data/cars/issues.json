@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-27T14:08:29.344647+09:00",
+ "updated": "2026-12-27T15:08:47.389711+09:00",
  "car": [
   {
    "name": "자율주행 택시",
-   "count": 16,
+   "count": 18,
    "items": [
+    {
+     "title": "강남 심야 자율주행 택시, 더 많은 앱으로 호출 가능…카카오T·셔클·티...",
+     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238468",
+     "t": "2026-12-27T15:05:00+09:00",
+     "by": "mbn.mk.co.kr"
+    },
+    {
+     "title": "서울 심야 자율주행 택시, 티머니GO·셔클로도 부른다…호출 앱 3개로 확...",
+     "link": "https://www.donga.com/news/Society/article/all/20261227/135270833/1",
+     "t": "2026-12-27T14:39:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "서울서 카카오T·티머니GO로 심야 자율주행 택시 부른다",
      "link": "https://www.fnnews.com/news/202612271312011360",
@@ -22,25 +34,19 @@
      "link": "https://biz.sbs.co.kr/article_hub/20000355118?division=NAVER",
      "t": "2026-12-27T11:59:00+09:00",
      "by": "biz.sbs.co.kr"
-    },
-    {
-     "title": "거리 상관없이 4800원부터…일상 파고드는 자율주행 택시",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098943",
-     "t": "2026-12-27T11:58:00+09:00",
-     "by": "jnilbo.com"
-    },
-    {
-     "title": "강남 자율주행 택시, 셔클·카카오T·티머니GO로도 부른다···무료 탑승...",
-     "link": "https://www.khan.co.kr/article/202612271138001",
-     "t": "2026-12-27T11:38:00+09:00",
-     "by": "khan.co.kr"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 28,
+   "count": 27,
    "items": [
+    {
+     "title": "\"실험은 끝났다\"…CES 달구는 로보택시 전쟁, 현대차도 가세",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01607206645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-27T14:39:00+09:00",
+     "by": "edaily.co.kr"
+    },
     {
      "title": "잘 팔고도 덜 남긴 현대차 인도법인, 핵심 경영진 재편",
      "link": "https://www.bloter.net/news/articleView.html?idxno=682357",
@@ -64,19 +70,19 @@
      "link": "https://news.tf.co.kr/read/life/2405519.htm",
      "t": "2026-12-27T11:16:00+09:00",
      "by": "tf.co.kr"
-    },
-    {
-     "title": "현대차·기아·테슬라 엇갈린 가격 전략…하이브리드 오르고 전기차 내...",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114909",
-     "t": "2026-12-27T10:06:00+09:00",
-     "by": "kizmom.com"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 25,
+   "count": 26,
    "items": [
+    {
+     "title": "황운하, 전기차 정비 인프라 확충 논의…\"정비 사각지대 해소해야\"",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119941",
+     "t": "2026-12-27T14:58:00+09:00",
+     "by": "ccdn.co.kr"
+    },
     {
      "title": "비싸진 하이브리드차, 몸값 낮춘 전기차... 전기차 판매 75.6% 급증",
      "link": "https://www.sportsworldi.com/newsView/20261227503717",
@@ -100,12 +106,6 @@
      "link": "https://www.kizmom.com/news/articleView.html?idxno=114909",
      "t": "2026-12-27T10:06:00+09:00",
      "by": "kizmom.com"
-    },
-    {
-     "title": "하이브리드 오르고 전기차 내리고…엇갈린 자동차 물가",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261227094434JGT",
-     "t": "2026-12-27T09:45:00+09:00",
-     "by": "yonhapnewstv.co.kr"
     }
    ]
   },

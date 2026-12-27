@@ -1,8 +1,8 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-27 14:08 (한국 시간)
+갱신: 2026-12-27 15:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 38건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
-- **독감** (질환·증상, 기사 23건)
+- **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
+- **독감** (질환·증상, 기사 24건)
 - **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
 - **단백질** (영양제, 기사 7건)
@@ -12,12 +12,22 @@
 - **다이어트** (운동·생활, 기사 5건)
 - **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 - **콜레스테롤** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
+- **노로바이러스** (질환·증상, 기사 4건)
 - **유산균** (영양제, 기사 4건)
 - **걷기** (운동·생활, 기사 3건) · 많이 다룬 방향: 효능
-- **노로바이러스** (질환·증상, 기사 3건)
 - **당뇨** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 독감 유행·노로바이러스 확산… 고양시, 겨울철 감염병 대응 강화 (kyeonggi.com) https://www.kyeonggi.com/article/20261227580160
+- 먹고 마실 일 많은 연말, 당뇨병 환자가 지킬 4가지 수칙 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402452.html
+- 불음주계에 뿌리 둔 태국의 석 달 금주 운동 (beopbo.com) https://www.beopbo.com/news/articleView.html?idxno=339925
+- 겨울철에도 요로결석 주의…비만·대사 질환 ,재발 위험 높인다 (segye.com) https://www.segye.com/newsView/20261227506346?OutUrl=naver
+- 대전 동구, 겨울철 가로수 보호책 13㎞ 설치…한파·제설제 피해 예방 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119950
+- 대덕구, 혈압· 혈당 계 무료 대여…만성질환 자가 관리 지원 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119934
+- 경기도, 내년 AI 부동산 권리분석 확대…기후 질환 ·돌봄 지원 강화 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5099544
+- [한방칼럼] 예방 접종 후에도 안심할 수 없는 대상포진, 단계별 관리와 ... (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095601
+- 건국대 김주원 교수 연구 팀, 근육 노화 진단 바이오마커 발굴 (dynews.co.kr) https://www.dynews.co.kr/news/articleView.html?idxno=880050
+- 계룡시, 동절기 경로당 찾아가는 ' 건강 활력 UP' 프로그램 운영 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119814
 - 강북구, 서울시 대사증후군관리사업 3년 연속 표창…만성 질환 예방 ·관... (munhwa.com) https://www.munhwa.com/article/11641445?ref=naver
 - “췌장도 휴식 필요해요”… 혈당, 체중 관리에 최악의 생활 습관은? (kormedi.com) https://kormedi.com/?p=2931985
 - 속초시, 속초의료원 속초시 정신건강복지센터 위.수탁운영 (mbceg.co.kr) https://www.mbceg.co.kr/post/143334
@@ -38,13 +48,3 @@
 - 아침에 잰 생물학적 나이, 저녁엔 7살 차이…노화 검사 정확도 주의 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633806
 - 송혜교의 아침 관리법은 요가와 쿨링팩…실제 효과는? [노화설계] (donga.com) https://www.donga.com/news/Health/article/all/20261224/135256002/2
 - "햇빛이 혈당 관리에도 도움 된다고?"… 겨울철 햇빛 쬐기 좋은 시간은 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71912
-- 장내 세균, 어떤 음식에 반응하고 변화하나…DNA에 스스로 기록 (news1.kr) https://www.news1.kr/local/daejeon-chungnam/6397805
-- 대전 대덕구, 혈압· 혈당 계 무료 대여 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=944216
-- 계룡시 겨울철 '찾아가는 경로당 건강 교실' 운영 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=944153
-- 임신 중 오메가-3·6 복용…아이 비만 위험과도 관련 있다고? (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103145
-- 농진청, 일상에서 실천하는 건강 식단 안내서 발간 (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=92236
-- 실시간 혈당 확인했더니…' 혈당 캐치9988' 참여자 60% 공복 혈당 감소 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01390726645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 바다가 선물한 영양식, 제철 홍합의 효능 3가지 / 연말 원기회복, 홍합... (topclass.chosun.com) http://topclass.chosun.com/news/articleView.html?idxno=37238
-- [허박사의 슬기로운 연구생활] [5-4] 경제자본-소비 통제력 (Consumption Co... (topclass.chosun.com) http://topclass.chosun.com/news/articleView.html?idxno=37241
-- 속초시, 속초의료원과 손잡고 지역사회 정신건강 안전망 강화 (kado.net) https://www.kado.net/news/articleView.html?idxno=2093838
-- 손목닥터9988 ' 혈당 캐치' 효과 확인…참여자 60% 공복 혈당 감소 (ajunews.com) https://www.ajunews.com/view/20261224174545058

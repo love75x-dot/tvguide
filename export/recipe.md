@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-27 14:08 (한국 시간)
+갱신: 2026-12-27 15:08 (한국 시간)
 ## 지금 뜨는 요리
 - **김치찌개** (편스토랑)
 - **제육볶음** (편스토랑)
@@ -20,4 +20,3 @@
 - ' 편스토랑 ' 차승원, 관리끝판왕 "1일1식→하루에 헬스장 2번...라면 안 먹... (joynews24.com) http://www.joynews24.com/view/9992040
 - ' 편스토랑 ' 차승원, 제육볶음에 고추장이 안들어간다고? 조회수 폭발했... (joynews24.com) http://www.joynews24.com/view/9992037
 - ' 편스토랑 ' 차승원, 김치찌개에 식용유를? 5분만에 뚝딱 김치찌개+김치... (joynews24.com) http://www.joynews24.com/view/9992036
-- 편스토랑 이정현, 아일릿 위해 관리식 요리 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16308620

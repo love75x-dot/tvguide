@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T14:08:29.344647+09:00",
+ "updated": "2026-12-27T15:08:47.389711+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 38,
+   "count": 39,
    "angles": [
     "효능",
     "먹는 법",
@@ -12,6 +12,12 @@
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "대덕구, 혈압· 혈당 계 무료 대여…만성질환 자가 관리 지원",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119934",
+     "t": "2026-12-27T14:54:00+09:00",
+     "by": "ccdn.co.kr"
+    },
     {
      "title": "“췌장도 휴식 필요해요”… 혈당, 체중 관리에 최악의 생활 습관은?",
      "link": "https://kormedi.com/?p=2931985",
@@ -35,21 +41,21 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71912",
      "t": "2026-12-27T12:00:00+09:00",
      "by": "hidoc.co.kr"
-    },
-    {
-     "title": "대전 대덕구, 혈압· 혈당 계 무료 대여",
-     "link": "http://www.cctimes.kr/news/articleView.html?idxno=944216",
-     "t": "2026-12-27T11:52:00+09:00",
-     "by": "cctimes.kr"
     }
    ]
   },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 23,
+   "count": 24,
    "angles": [],
    "items": [
+    {
+     "title": "독감 유행·노로바이러스 확산… 고양시, 겨울철 감염병 대응 강화",
+     "link": "https://www.kyeonggi.com/article/20261227580160",
+     "t": "2026-12-27T15:01:00+09:00",
+     "by": "kyeonggi.com"
+    },
     {
      "title": "독감 입원환자 10명 중 7명 고령층…내년부터 75세 이상 백신 바꾼다",
      "link": "https://www.sedaily.com/article/20131229?ref=naver",
@@ -73,12 +79,6 @@
      "link": "http://www.segyebiz.com/newsView/20261226503341?OutUrl=naver",
      "t": "2026-12-26T15:20:00+09:00",
      "by": "segyebiz.com"
-    },
-    {
-     "title": "독감 만 조심할 때가 아니다… 7주 연속 환자 늘어난 '이 감염병', 뜻밖의...",
-     "link": "https://www.wikitree.co.kr/articles/1186543",
-     "t": "2026-12-26T14:44:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -92,6 +92,12 @@
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "대덕구, 혈압· 혈당 계 무료 대여…만성질환 자가 관리 지원",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119934",
+     "t": "2026-12-27T14:54:00+09:00",
+     "by": "ccdn.co.kr"
+    },
     {
      "title": "대덕구 혈압· 혈당 계 무료 대여로 만성질환 관리 지원",
      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201753",
@@ -115,12 +121,6 @@
      "link": "https://weekly.chosun.com/news/articleView.html?idxno=61075",
      "t": "2026-12-26T17:09:00+09:00",
      "by": "weekly.chosun.com"
-    },
-    {
-     "title": "겨울철 혈압, 여름보다 4mmHg 높아…사망 위험률도 높아져",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612260025",
-     "t": "2026-12-26T16:46:00+09:00",
-     "by": "sentv.co.kr"
     }
    ]
   },
@@ -448,6 +448,38 @@
    ]
   },
   {
+   "name": "노로바이러스",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "독감 유행·노로바이러스 확산… 고양시, 겨울철 감염병 대응 강화",
+     "link": "https://www.kyeonggi.com/article/20261227580160",
+     "t": "2026-12-27T15:01:00+09:00",
+     "by": "kyeonggi.com"
+    },
+    {
+     "title": "노로바이러스 환자 7주 새 3.5배↑…인플루엔자( 독감 )는 2주 연속 감소",
+     "link": "http://www.segyebiz.com/newsView/20261226503341?OutUrl=naver",
+     "t": "2026-12-26T15:20:00+09:00",
+     "by": "segyebiz.com"
+    },
+    {
+     "title": "노로바이러스 환자 7주 연속 증가…굴 안 먹어도 감염, 증상·잠복기·예...",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309740",
+     "t": "2026-12-26T11:14:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "연말 노로바이러스 3주 새 2배… 독감 까지 동시 유행",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106177",
+     "t": "2026-12-24T17:30:00+09:00",
+     "by": "dailypop.kr"
+    }
+   ]
+  },
+  {
    "name": "유산균",
    "kind": "영양제",
    "count": 4,
@@ -504,32 +536,6 @@
      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127031",
      "t": "2026-12-24T15:28:00+09:00",
      "by": "bbsi.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "노로바이러스",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "노로바이러스 환자 7주 새 3.5배↑…인플루엔자( 독감 )는 2주 연속 감소",
-     "link": "http://www.segyebiz.com/newsView/20261226503341?OutUrl=naver",
-     "t": "2026-12-26T15:20:00+09:00",
-     "by": "segyebiz.com"
-    },
-    {
-     "title": "노로바이러스 환자 7주 연속 증가…굴 안 먹어도 감염, 증상·잠복기·예...",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309740",
-     "t": "2026-12-26T11:14:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "연말 노로바이러스 3주 새 2배… 독감 까지 동시 유행",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106177",
-     "t": "2026-12-24T17:30:00+09:00",
-     "by": "dailypop.kr"
     }
    ]
   },
@@ -641,6 +647,28 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633556",
      "t": "2026-12-24T19:08:00+09:00",
      "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "대상포진",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "[한방칼럼] 예방 접종 후에도 안심할 수 없는 대상포진, 단계별 관리와 ...",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095601",
+     "t": "2026-12-27T14:38:00+09:00",
+     "by": "kyongbuk.co.kr"
+    },
+    {
+     "title": "[100세 처방전] \"물집은 사라졌는데 통증은 3년째\"…대상포진, 조기 치료...",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690122.html",
+     "t": "2026-12-26T19:35:00+09:00",
+     "by": "tvchosun.com"
     }
    ]
   },
@@ -761,20 +789,6 @@
      "link": "http://www.bizwnews.com/news/articleView.html?idxno=156104",
      "t": "2026-12-26T14:38:00+09:00",
      "by": "bizwnews.com"
-    }
-   ]
-  },
-  {
-   "name": "대상포진",
-   "kind": "질환·증상",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "[100세 처방전] \"물집은 사라졌는데 통증은 3년째\"…대상포진, 조기 치료...",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690122.html",
-     "t": "2026-12-26T19:35:00+09:00",
-     "by": "tvchosun.com"
     }
    ]
   },

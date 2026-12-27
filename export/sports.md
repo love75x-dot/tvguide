@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-27 14:08 (한국 시간)
+갱신: 2026-12-27 15:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **손흥민** (축구, 기사 104건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **이강인** (축구, 기사 75건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **김민재** (축구, 기사 61건) · 많이 다룬 방향: 대표팀, 부상, 경기 결과, 이적·계약
+- **손흥민** (축구, 기사 106건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **이강인** (축구, 기사 78건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
+- **김민재** (축구, 기사 59건) · 많이 다룬 방향: 대표팀, 부상, 경기 결과, 이적·계약
 - **오현규** (축구, 기사 38건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
-- **K리그** (축구, 기사 36건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상
-- **김연경** (배구, 기사 34건) · 많이 다룬 방향: 대표팀
-- **안세영** (기타 종목, 기사 25건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **김연경** (배구, 기사 36건) · 많이 다룬 방향: 대표팀
+- **K리그** (축구, 기사 33건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상
+- **안세영** (기타 종목, 기사 24건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **KBL** (농구, 기사 17건) · 많이 다룬 방향: 부상, 경기 결과
 - **KBO** (야구, 기사 15건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀
 - **이정현** (농구, 기사 12건) · 많이 다룬 방향: 경기 결과, 부상
 - **허훈** (농구, 기사 12건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
-- **류현진** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **신유빈** (기타 종목, 기사 11건)
+- **류현진** (야구, 기사 10건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **허수봉** (배구, 기사 10건) · 많이 다룬 방향: 부상
 - **강소휘** (배구, 기사 8건) · 많이 다룬 방향: 경기 결과
 
 ## 지금 스포츠 이슈
-1. **한국전력** (언론사 23곳)
-   - [배구] 한국전력, 허수봉 결장 현대캐피탈에 역전승 https://www.newscj.com/news/articleView.html?idxno=3460892
-   - 프로배구 남자부 수원 한국전력, 단독 선두 탈환 https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045208
-   - [게임노트] '우스만 27점 돋보인' 한국전력, '허수봉 부상 결장' 현대캐... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378676
-2. **손흥민** (언론사 26곳)
+1. **손흥민** (언론사 26곳)
+   - '173골 101도움' 손흥민 과 비교 불가였다…1골 신입생 명단 제외한 데 제... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102886
+   - 손흥민 같은 골잡이 필요한데! 토트넘 감독 '현실도피'…6경기 무득점 ... https://www.sportschosun.com/football/2026-12-27/202612270100154870011661
    - 홀란, EPL 통산 128골… 손흥민 넘어 역대 득점 16위 https://www.jnilbo.com/news/articleView.html?idxno=90000098977
-   - 홀란, 149경기 만에 EPL 128호골…333경기 걸린 손흥민 넘어 16위로 https://www.wikitree.co.kr/articles/1186705
-   - 홀란, EPL 통산 128호골로 손흥민 추월…맨시티 2-1 승리 https://www.mediafine.co.kr/news/articleView.html?idxno=97508
-3. **서재민 영입** (언론사 13곳)
-   - 전북현대, 미드필더 서재민 영입 http://www.jeollailbo.com/news/articleView.html?idxno=820910
-   - '벤투 감독 체제' 전북, 인천서 미드필더 서재민 영입...중원 경쟁력 강... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378670
-   - [오피셜] 벤투호 첫 영입! 전북현대, 서재민 영입…" K리그 대표 명문 구... https://www.interfootball.co.kr/news/articleView.html?idxno=701516
-4. **선두** (언론사 22곳)
+2. **한국전력** (언론사 18곳)
+   - 우스만 27점 맹활약…3연승 한국전력, 선두 탈환 http://www.yonhapnewstv.co.kr/news/MYH20261227150429zSJ
+   - '깜짝 선두' 한국전력에 긴장감 더하는 토종 OH 경쟁 http://www.hansbiz.co.kr/news/articleView.html?idxno=898562
+   - [배구] 한국전력, 허수봉 결장 현대캐피탈에 역전승 https://www.newscj.com/news/articleView.html?idxno=3460892
+3. **선두** (언론사 21곳)
+   - 우스만 27점 맹활약…3연승 한국전력, 선두 탈환 http://www.yonhapnewstv.co.kr/news/MYH20261227150429zSJ
+   - '깜짝 선두' 한국전력에 긴장감 더하는 토종 OH 경쟁 http://www.hansbiz.co.kr/news/articleView.html?idxno=898562
    - 가장 안정적 ‘삼각편대’로 파죽의 4연승, 도로공사 선두 질주…지난시... https://www.sportsseoul.com/news/read/1658945?ref=naver
-   - [ 농구 ] 정관장, DB에 역전승 거두고 단독 선두 도약 https://www.newscj.com/news/articleView.html?idxno=3460898
-   - '최다 관중' 응원 속 한국도로공사, IBK기업은행 3-0 완파…4연승 선두 https://www.jbnews.com/news/articleView.html?idxno=1518931
-5. **이강인** (언론사 19곳)
-   - '이럴수가' 이강인 , 인자기 감독 밑에서 뛰나... 시메오네 사우디행 '충... https://www.starnewskorea.com/sports/2026/12/27/2026122713280153025
-   - 박지성의 활동량에 이강인의 기술까지…김민수 3 경기 연속골 https://www.ftimes.kr/news/articleView.html?idxno=41902
-   - 명색이 2년 연속 아시아 최고 선수인데… 이강인 , 프로 데뷔 후 한 시즌... https://www.interfootball.co.kr/news/articleView.html?idxno=701544
-6. **1위** (언론사 19곳)
-   - '혼복 세계 1위' 임종훈X신유빈, 종합탁구선수권 가볍게 준결승행 "2연패... https://www.sportschosun.com/sports-news/2026-12-27/202612270100154440011621
-   - '배드민턴 여제·세계랭킹 1위' 안세영 , 가볍지 않은 황제의 관…주 3회... https://www.newspim.com/news/view/20261227000060
-   - 강소휘 보상선수의 반전…최가은, 여자배구 속공 1위 https://www.ftimes.kr/news/articleView.html?idxno=41901
+4. **이강인** (언론사 20곳)
+   - 이강인 도 예상 못 했을 소식…아틀레티코, '15년 집권' 시메오네 시대 ... https://www.interfootball.co.kr/news/articleView.html?idxno=701554
+   - "기술은 인정, 영향력은 글쎄"… 이강인 향한 스페인 언론의 날 선 평가... https://mhnse.com/news/articleView.html?idxno=1753973
+   - 이강인 '빅뱅 패러디' 화제…ATM "저희도 아직 상황 파악 중" https://www.newsis.com/view/NISX20261227_0003924790
+5. **신인감독 김연경2** (언론사 9곳)
+   - 종영 앞둔 '신인감독 김연경2', 라스트 댄스 남았다⋯구단주 응답할까 http://www.joynews24.com/view/9992257
+   - '신인감독 김연경2' 대장정 마무리..'프로구단 창단' 꿈 현실 될까 https://www.starnewskorea.com/broadcast-show/2026/12/27/2026122714062223779
+   - 원더독스 프로구단 될까…‘신인감독 김연경2’ 오늘 최종회 https://sports.donga.com/ent/article/all/20261227/135270858/1
+6. **원더독스** (언론사 13곳)
+   - 원더독스 프로구단 될까…‘신인감독 김연경2’ 오늘 최종회 https://sports.donga.com/ent/article/all/20261227/135270858/1
+   - 김연경·필승 원더독스, 77일간의 도전 마침표…프로 구단 창단 꿈 이룰... http://www.osen.co.kr/article/G1112928579
+   - '신인감독 김연경2' 오늘(27일) 최종회, 필승 원더독스 77일 대장정 피날... https://www.stardailynews.co.kr/news/articleView.html?idxno=605482
 
 ## 최근 24시간 스포츠 소식
-- 2025시즌 55G 4할 타율…LG, 박동원 보상 선수로 박지훈 지명 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261227505799
-- 프로야구 LG, FA 박동원 보상선수로 내야수 박지훈 지명 (yna.co.kr) https://www.yna.co.kr/view/AKR20261227033800007?input=1195m
-- 햄스트링 다친 에이스 허훈의 2주 공백…이상민 KCC 감독 “EASL 원정과 ... (sports.donga.com) https://sports.donga.com/sports/article/all/20261227/135270701/1
-- [사진]서효원 코치, 탁구공 시투 한번에 성공 (osen.co.kr) http://www.osen.co.kr/article/G1112928587
-- [사진]서효원 코치, 탁구공으로 시투를? (osen.co.kr) http://www.osen.co.kr/article/G1112928588
-- [사진]서효원, '탁구공으로 시투, 이게 되네' (osen.co.kr) http://www.osen.co.kr/article/G1112928586
-- e스포츠 구단들, '배그' 팀 잇단 해체 및 축소 움직임 (tgdaily.co.kr) https://www.tgdaily.co.kr/news/articleView.html?idxno=408757
-- 키움의 달라진 겨울…성적·하한제·스폰서 맞물린 투자 (yna.co.kr) https://www.yna.co.kr/view/AKR20261227033100007?input=1195m
-- [공식발표] '50억' 박동원, FA 보상선수 드디어 떴다...LG, 박지훈 지명... (osen.co.kr) http://www.osen.co.kr/article/G1112928583
-- 워니 홀로 골밑 지킨다… SK, 올해 마지막 경기서 힉스 결장 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261227505691
-- '이럴수가' 이강인 , 인자기 감독 밑에서 뛰나... 시메오네 사우디행 '충... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/27/2026122713280153025
-- '초대형 변수 발생' 꼴찌팀에 발목 잡혔는데, 중국 특급마저 못 나온다... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122712560099331
-- 대한민국농구협회, 내년 1월 3대3 남녀 국가대표 트라이아웃 개최 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=925231
-- 독일 핸드볼의 살아 있는 전설 두브냐크, 2027년 여름 현역 은퇴 선언 (mk.co.kr) https://www.mk.co.kr/article/12243521
-- [웜업터뷰] ‘연패 탈출 도전’ 현대모비스 양동근 감독 “수비 변화 준... () https://m.sports.naver.com/basketball/article/065/0000306917
-- 프로축구 K리그2 성남FC, ‘바이에른 뮌헨이 주목한 수비수’ 장석환 영... (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=925176
-- ‘승격 이끈’ 박건하 감독, 수원FC와 재계약…“ K리그 1에서도 경쟁력 ... (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=925174
-- 다시 뛰는 PGA ‘코리안 삼총사’ (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261224010010115
-- 故 이선균, 오늘(27일) 3주기…여전히 그리운 이름 (stoo.com) http://www.stoo.com/article.php?aid=110567358592
-- 김민수·엄지성, 공격포인트… 대표팀 자원들, 영국서 맹활약 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261227010010559
-- 원더독스 프로구단 될까…‘신인감독 김연경2’ 오늘 최종회 (sports.donga.com) https://sports.donga.com/ent/article/all/20261227/135270858/1
-- 홀란, EPL 통산 128골… 손흥민 넘어 역대 득점 16위 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000098977
-- 김연경·필승 원더독스, 77일간의 도전 마침표…프로 구단 창단 꿈 이룰... (osen.co.kr) http://www.osen.co.kr/article/G1112928579
-- "300만 달러 이상 원해"…美도 "4선발 역할 가능" 평가, 이러니 NC가 포기... (osen.co.kr) http://www.osen.co.kr/article/G1112928568
-- [SD 대전 인터뷰] 삼성화재는 왕빈, 우리카드는 한태준-박진우 결장…틸... (sports.donga.com) https://sports.donga.com/sports/article/all/20261227/135270705/1
-- 공격 핵심 신창무 이어 허리 키플레이어 최경록마저 이탈…태국 훈련 인... (sportsseoul.com) https://www.sportsseoul.com/news/read/1658944?ref=naver
-- 가장 안정적 ‘삼각편대’로 파죽의 4연승, 도로공사 선두 질주…지난시... (sportsseoul.com) https://www.sportsseoul.com/news/read/1658945?ref=naver
-- 故 이선균 떠난 지 3년… 협박범·유출 경찰 선고 그 이후 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261227505352
-- 재활 중 술 마시고 스쿠터 사고까지…‘사고뭉치’ 외야수가 리드오프... (osen.co.kr) http://www.osen.co.kr/article/G1112928574
-- 인제에서 제2 박주봉·안세영 꿈 키워간 배드민턴 꿈나무대표단 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10980883?ref=naver
+- 이강인 도 예상 못 했을 소식…아틀레티코, '15년 집권' 시메오네 시대 ... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701554
+- '코치 어깨빵 논란' 한국서 고립됐었다던 콜어빈, '결국' 송성문의 팀 샌... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/27/2026122713273413149
+- 우스만 27점 맹활약…3연승 한국전력, 선두 탈환 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261227150429zSJ
+- '깜짝 선두' 한국전력에 긴장감 더하는 토종 OH 경쟁 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898562
+- "기술은 인정, 영향력은 글쎄"… 이강인 향한 스페인 언론의 날 선 평가... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1753973
+- 구본혁에 박민까지 있는데…두산이 간과한 LG의 내야수 욕심 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01649846645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- LG 트윈스, FA 박동원 보상선수로 두산 내야수 박지훈 지명 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261227145700Yrq
+- '173골 101도움' 손흥민 과 비교 불가였다…1골 신입생 명단 제외한 데 제... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102886
+- 종영 앞둔 '신인감독 김연경2', 라스트 댄스 남았다⋯구단주 응답할까 (joynews24.com) http://www.joynews24.com/view/9992257
+- 2년 만에 터진 황희찬…독일서 부활, 43억 완전이적 기대 (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41903
+- 일본에서 얻은 교훈...이다현 "선수들이 그냥 배구에 미쳐 있어" (isplus.com) https://isplus.com/article/view/isp202612270070
+- "학위 받으러 중국에 갔습니다" 핵심 공격수 왕빈 결국 우리카드전 출전... (sportschosun.com) https://www.sportschosun.com/volleyball/2026-12-27/202612270100154920011665
+- 이강인 '빅뱅 패러디' 화제…ATM "저희도 아직 상황 파악 중" (newsis.com) https://www.newsis.com/view/NISX20261227_0003924790
+- [MLB] 한화 출신 와이스 낙제점, 美 매체 "휴스턴 기대에 못 미쳐" (newspim.com) https://www.newspim.com/news/view/20261227000076
+- 한국인 프리미어리그 승격 5호 탄생하나…韓 축구 기대감 폭발, 엄지성... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701553
+- [오피셜] '50억에 두산행' LG 박동원 보상선수는 박지훈 "전천후 유틸리... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/27/2026122714302735744
+- 박민 이어 박지훈까지…LG는 왜 보상선수로 또 내야수 뽑았나 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01587526645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 한국스포츠레저, 지역 사회에 ‘온기’… 사회공헌·임직원 봉사 (kmib.co.kr) https://www.kmib.co.kr/article/20261227500297
+- [오피셜] LG 트윈스, 50억에 이적 한 박동원 보상 선수로 내야 유틸리티... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553816779
+- '입지 또 줄어드나' 김혜성 내야 경쟁자 늘어났다…LA 다저스, 베테랑 토... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122714254150226
+- 유럽파 김민수·엄지성 나란히 3경기 연속 공격포인트 (busan.com) https://www.busan.com/view/busan/view.php?code=2026122714143524520
+- LG, 박동원 보상 선수로 유틸리티 자원 박지훈 지명 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6627452?utm_source=naver&utm_medium=article&utm_campaign=20261227142651
+- [ 프로야구 ] LG, 박동원 보상 '군필 내야수' 박지훈 지명…'수비' 박민에... (newspim.com) https://www.newspim.com/news/view/20261227000107
+- 생태계 파괴? 대형 계약 효과? 예고부터 뜨거운 김도영-김주원-박성한 ... (sports.donga.com) https://sports.donga.com/sports/article/all/20261227/135271025/1
+- 콩알 뉴스 (dynews.co.kr) https://www.dynews.co.kr/news/articleView.html?idxno=880011
+- “아빠가 달라졌다네요” 50대에 ‘나 혼자 산다’ 찍고 중국 4부서 인정... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612271424003?pt=nv
+- LG, FA 박동원 보상선수로 내야수 박지훈 영입 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16310992
+- 한화가 ML덕을 봤다?…대만 매체 "페어차일드, 직장폐쇄 없었다면 성사... (xportsnews.com) https://www.xportsnews.com/article/2232745
+- 서귀포시, 체류형 문화관광도시 조성 본격화 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855481
+- '차라리 한화 왔다면' 한국행 소문만 무성했는데, 최악 평가 "끔찍해" (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-27/202612270100154510011626

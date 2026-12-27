@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T14:08:29.344647+09:00",
+ "updated": "2026-12-27T15:08:47.389711+09:00",
  "hot": [
   {
    "name": "렉스턴",
@@ -10,20 +10,18 @@
    "why": []
   },
   {
-   "name": "PV5",
-   "count": 5,
-   "prev": 29,
-   "rise": -19,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
-  },
-  {
    "name": "코나",
-   "count": 4,
+   "count": 5,
    "prev": 0,
    "rise": -4,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "스포티지",
+   "count": 4,
+   "prev": 2,
+   "rise": -8,
    "moto": false,
    "why": []
   },
@@ -36,12 +34,14 @@
    "why": []
   },
   {
-   "name": "스포티지",
-   "count": 3,
-   "prev": 2,
-   "rise": -8,
+   "name": "PV5",
+   "count": 4,
+   "prev": 30,
+   "rise": -19,
    "moto": false,
-   "why": []
+   "why": [
+    "판매 1위"
+   ]
   },
   {
    "name": "쏘렌토",
@@ -52,18 +52,18 @@
    "why": []
   },
   {
-   "name": "X5",
+   "name": "GV70",
    "count": 2,
    "prev": 0,
-   "rise": 28,
+   "rise": 4,
    "moto": false,
    "why": []
   },
   {
-   "name": "모델 Y",
+   "name": "X5",
    "count": 2,
-   "prev": 5,
-   "rise": -23,
+   "prev": 0,
+   "rise": 28,
    "moto": false,
    "why": []
   },

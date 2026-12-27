@@ -1,7 +1,30 @@
 {
- "updated": "2026-12-28T08:10:53.195617+09:00",
- "ended": [],
+ "updated": "2026-12-28T08:43:48.363252+09:00",
+ "ended": [
+  "생생정보"
+ ],
  "articles": [
+  {
+   "title": "아이유, 6번째 정규앨범 타이틀곡 ‘굿 걸 레시피 ’ 티저 공개",
+   "link": "https://www.swtvnews.com/news/newsview.php?ncode=1065569675461499",
+   "t": "2026-12-28T08:46:00+09:00",
+   "show": null,
+   "by": "swtvnews.com"
+  },
+  {
+   "title": "아이유의 ‘인공 성격 무첨가’ 통조림…‘굿 걸 레시피 ’ 티저 공개",
+   "link": "https://www.etoday.co.kr/news/view/2665606",
+   "t": "2026-12-28T08:44:00+09:00",
+   "show": null,
+   "by": "etoday.co.kr"
+  },
+  {
+   "title": "'흑백 요리 사3' 공개 앞두고 돌아온 안성재…\"더 책임감 있는 모습 보일...",
+   "link": "https://view.asiae.co.kr/article/2026122808091298753",
+   "t": "2026-12-28T08:15:00+09:00",
+   "show": "흑백요리사",
+   "by": "view.asiae.co.kr"
+  },
   {
    "title": "알토란, 장한별 된장전골→산나물소갈비찜 레시피",
    "link": "https://www.bntnews.co.kr/article/view/bnt202612270058",
@@ -71,13 +94,6 @@
    "t": "2026-12-25T09:26:00+09:00",
    "show": null,
    "by": "sportschosun.com"
-  },
-  {
-   "title": "' 편스토랑 ' 차승원, 김설현 제육볶음 집밥 레시피 확정",
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309063",
-   "t": "2026-12-25T08:16:00+09:00",
-   "show": "편스토랑",
-   "by": "topstarnews.net"
   }
  ],
  "dishes": [
@@ -102,16 +118,6 @@
    "t": "2026-12-27T17:08:00+09:00"
   },
   {
-   "name": "제육볶음",
-   "count": 1,
-   "shows": [
-    "편스토랑"
-   ],
-   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16309063",
-   "title": "' 편스토랑 ' 차승원, 김설현 제육볶음 집밥 레시피 확정",
-   "t": "2026-12-25T08:16:00+09:00"
-  },
-  {
    "name": "봄동전",
    "count": 1,
    "shows": [],
@@ -128,6 +134,14 @@
    "link": "https://www.bntnews.co.kr/article/view/bnt202612260070",
    "title": "나혼자산다, 덩어리즈 봄동비빔국수 #나혼산",
    "t": "2026-12-26T08:54:00+09:00"
+  },
+  {
+   "name": "통조림",
+   "count": 1,
+   "shows": [],
+   "link": "https://www.etoday.co.kr/news/view/2665606",
+   "title": "아이유의 ‘인공 성격 무첨가’ 통조림…‘굿 걸 레시피 ’ 티저 공개",
+   "t": "2026-12-28T08:44:00+09:00"
   }
  ]
 }

@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-28 08:10 (한국 시간)
+갱신: 2026-12-28 08:43 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 27곳)
-   - 용인특례시, 시민이 뽑은 올해의 뉴스 1위 ' 철도 망 확충' http://www.econonews.co.kr/news/articleView.html?idxno=449283
-   - 경기도, 제5차 국가 철도 망 29개 신규사업 반영...도민설명회 개최 http://www.joygm.com/news/articleView.html?idxno=215708
-   - 한강시네폴리스 교통길 열려...풍곡IC 30일 0시 개통 https://www.tournews21.com/news/articleView.html?idxno=151216
-2. **부동산 호재** (언론사 13곳)
-   - 부산시, 주민참여 입안요청제 확산…만덕3 재개발 밑그림 https://www.yna.co.kr/view/AKR20261228016300051?input=1195m
-   - 부산시, 두번째 입안요청제 '만덕3 재개발 ' 정비계획 용역 착수 https://www.newsis.com/view/NISX20261228_0003925120
-   - 서울 정비사업 91% 수의계약…공정위, 건설사 담합 겨눈 칼끝 https://dealsite.co.kr/articles/175297
+1. **도로·교통·철도 호재** (언론사 32곳)
+   - 용인특례시 올해 최고 뉴스는 '용인 철도 지형 바뀐다'…시민 등 2501명... https://www.gukjenews.com/news/articleView.html?idxno=3793885
+   - 용인특례시 올해 최고 뉴스는 철도 망 구축…시민 설문서 1173표 https://www.m-i.kr/news/articleView.html?idxno=2035570
+   - 용인특례시 올해 최고 뉴스에 ' 철도 지형 변화'…시민 2501명 투표 https://www.eroun.net/news/articleView.html?idxno=100596
+2. **부동산 호재** (언론사 15곳)
+   - [박순원의 정비록] 정비사업 ‘90조 시대’… 집값 약세에 분양 ‘시험... https://www.dt.co.kr/article/12102622?ref=naver
+   - 군포시, 재건축 4개 구역 심의 통과…8천364가구 정비 https://www.obsnews.co.kr/news/articleView.html?idxno=1548463
+   - [부산소식] 입안요청제 적용 '만덕3 재개발 ' 정비계획 용역 착수 등 https://www.seoulfn.com/news/articleView.html?idxno=646923
 3. **정책브리핑** (언론사 4곳)
    - 국민 문화예술 현장 경험 늘고, 취향과 경험 중심의 여가활동 확대 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795462&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=
    - 급식 자율영양표시, 더 쉽고 더 편리하게 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795463&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=
    - 자율주행 실증 무대 전국으로… 교통취약지역 이동도 더 편리하게 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795461&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 37곳)
-   - LG CNS가 인사관리 통합 사례로 내세운 투썸...직원 주민번호에 월급 까... https://www.insight.co.kr/news/587628
-   - 초과근무 수당 247만 원 허위 입력해 챙긴 공무원…법원 “해임 처분 적... https://www.segye.com/newsView/20261228501935?OutUrl=naver
-   - 수원시,' 생활비 절감 종합계획' 수립…'4대 핵심사업' 본격화 https://www.joongangenews.com/news/articleView.html?idxno=573662
-5. **새해** (언론사 16곳)
-   - 개인 예금 39조 줄었다…은행권, 새해 수신 경쟁 https://www.cstimes.com/news/articleView.html?idxno=733361
-   - “새해 경기 어렵다”…기업 전망 한 달 만에 다시 빨간불 https://view.asiae.co.kr/article/2026122807591852648
-   - 연말특수 실종에 새해부터 기업 경기 '먹구름' https://www.kado.net/news/articleView.html?idxno=2094047
-6. **코스피** (언론사 15곳)
-   - [마켓뷰] '배당·대주주 지정 회피' 수급 혼재… 코스피 향방은 https://www.yna.co.kr/view/AKR20261228016700008?input=1195m
-   - 코스피 1월 승부처는 '이익·외인'…비중 확대는 중순 이후 http://www.ftoday.co.kr/news/articleView.html?idxno=372946
-   - 대신證 “배당락에 코스피 60P 하락 전망…5100선 분할매수 기회” https://www.etoday.co.kr/news/view/2665581
-7. **반도체** (언론사 13곳)
-   - 수출 1338조에도 반도체만 독주..내년 1분기 자동차·석유 급락 전망 https://kpenews.com/View.aspx?No=4375701
-   - ﻿[2026 산업결산-총론] 반도체가 이끈 수출 1조달러…산업 성적표는 달... http://www.ftoday.co.kr/news/articleView.html?idxno=372862
-   - 연고대 반도체 계약학과 수시 최초합격자 60% 등록 포기…의대 선호 여... https://edu.donga.com/news/articleView.html?idxno=114640
-8. **삼전닉스** (언론사 9곳)
-   - [격변 2026] 삼전닉스·단종레에 울고 웃은 코스피 https://www.dailian.co.kr/news/view/1731799/?sc=Naver
-   - “규제 소식 하나에 5% 급락”…이번 주 삼전닉스 주가 변수는? [잇슈 머... https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749218&ref=A
-   - “삼전닉스도 코스피 도 더 갈 수 있다”…20년 가치투자 고수의 통찰 https://www.mk.co.kr/article/12243821
-9. **급여** (언론사 9곳)
-   - 투썸플레이스, 개인정보 유출? 주민번호? 급여 내역 포함 https://www.viva100.com/article/20261228500020
-   - 주민번호부터 급여 내역까지... 투썸플레이스, 전·현직 임직원 개인정보... https://biz.chosun.com/distribution/food/2026/12/28/7IT7RKMW3FHLLHC4GG4YXV2TRM/?utm_source=naver&utm_medium=original&utm_campaign=biz
-   - 펭귄별 먹이량은 개체별 급여 와 기록으로 확인 https://www.vegannews.co.kr/news/article.html?no=431961
-10. **삼성전자** (언론사 7곳)
-   - 삼성전자 주주환원 개편 임박…자사주 소각이 변수 https://www.cstimes.com/news/articleView.html?idxno=733360
-   - 삼성전자 결산배당 28일 마지막 매수일… 이재용 회장·29일 배당락 코스... https://www.newsclaim.co.kr/news/articleView.html?idxno=3088696
-   - 지난주 외인 순매도 89%가 삼성전자·SK하이닉스 https://www.the-today.com/news/articleView.html?idxno=95808
+4. **월급·생활 속 경제** (언론사 35곳)
+   - 인천시, 지방물가 안정 관리 3년 연속 최우수··· 특별교부세 6억원 https://www.incheontoday.com/news/articleView.html?idxno=328338
+   - 변석화 대한축구협회 상임고문, 파주 프런티어 임금 체불에 쓴소리…"어... https://www.gukjenews.com/news/articleView.html?idxno=3793888
+   - 시흥시, 지방물가 안정관리 평가 A등급… 특별교부세 5000만원 확보 https://www.m-i.kr/news/articleView.html?idxno=2035588
+5. **코스피** (언론사 21곳)
+   - " 코스피 에 물려서 고생했는데"...삼전닉스 빼면 10% 올랐다 https://www.fnnews.com/news/202612280841478953
+   - “ 코스피 고점 대비 48% 급락했는데…삼전·하이닉스 빼니 올해 9.7% 상승... https://biz.chosun.com/stock/stock_general/2026/12/28/JJYINPHQDFF4DIA36WNMWZLORE/?utm_source=naver&utm_medium=original&utm_campaign=biz
+   - 외국인 올해 코스피 에서 232조원 ‘팔자’...외국인이 판 종목, 개인이 ... https://www.chosun.com/economy/money/2026/12/28/C2IIWMR33BGPBIDGRZP6IEFU4Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+6. **반도체** (언론사 18곳)
+   - 트럼프 서명 거부의 역설…반도체 규제 내년 발효 https://www.newstopkorea.com/ko-kr/articles/49991
+   - 오늘의뉴스 - 연말 배당주 매수 마감에서 트럼프 반도체 수출통제법까지 https://www.topstarnews.net/news/articleView.html?idxno=16311591
+   - 기관은 반도체·외국인은 피지컬 AI…엇갈린 장바구니 [어제장 오늘장] https://biz.sbs.co.kr/article_hub/20000355213?division=NAVER
+7. **철도** (언론사 15곳)
+   - 용인특례시 올해 최고 뉴스는 '용인 철도 지형 바뀐다'…시민 등 2501명... https://www.gukjenews.com/news/articleView.html?idxno=3793885
+   - 용인특례시 올해 최고 뉴스는 철도 망 구축…시민 설문서 1173표 https://www.m-i.kr/news/articleView.html?idxno=2035570
+   - 용인특례시 올해 최고 뉴스에 ' 철도 지형 변화'…시민 2501명 투표 https://www.eroun.net/news/articleView.html?idxno=100596
+8. **새해** (언론사 14곳)
+   - 새해 첫 분양 4가구 중 1가구 과천…1월 청약시장 열린다 https://www.hankyung.com/article/2026122847886
+   - 경기도, 새해 복지·주거·교통 등 생활밀착형 정책 개편 http://www.mediagunpo.co.kr/22304
+   - 부산도시 철도 , 새해 카운트다운에 새벽 2시 가까이 달린다 https://www.munhwa.com/article/11641540?ref=naver
+9. **현직 임직원** (언론사 6곳)
+   - 투썸 전·현직 임직원 정보 유출…주민번호· 급여 까지 털려 https://www.jnilbo.com/news/articleView.html?idxno=90000099360
+   - 투썸플레이스 전·현직 임직원 정보 유출···주민번호· 급여 포함 https://www.khan.co.kr/article/202612280842011
+   - 투썸플레이스 전·현직 임직원 개인정보 유출…주민번호· 급여 내역 포함 https://www.pointe.co.kr/news/articleView.html?idxno=89803
+10. **기보 현대차** (언론사 5곳)
+   - 기보, 현대차·기아 협력사에 1000억원 규모 금융지원 https://www.shinailbo.co.kr/news/articleView.html?idxno=5099645
+   - 기보, 현대차·기아·기업은행과 1천억원 규모 협력사 협약보증 https://biz.sbs.co.kr/article_hub/20000355223?division=NAVER
+   - 기보, 현대차·기아·기업은행과 협력사 경영안정 지원 https://www.yna.co.kr/view/AKR20261228022100051?input=1195m
 
 ## 신청 마감 임박
 - 재외공관 68곳서 청년 77명 파견 요청… 제주도, 최대 6명 추천 (마감 2027-01-07) https://www.fnnews.com/news/202612271429385857
@@ -48,33 +48,33 @@
 - 경북교육청, 미 신청 자 교육 급여 바우처 방문 접수 (마감 2027-02-26) https://dgmbc.com/NewsArticle/879985
 
 ## 최근 24시간 소식
-- 불 꺼진 동네 식당, 뷔페·레스토랑은 만석…엇갈린 송년 풍경 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01905686645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 국민 문화예술 현장 경험 늘고, 취향과 경험 중심의 여가활동 확대 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795462&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=
-- 급식 자율영양표시, 더 쉽고 더 편리하게 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795463&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=
-- [2026 부동산 결산]②'닥공' 신뢰해요? (bizwatch.co.kr) https://news.bizwatch.co.kr/article/real_estate/2026/12/18/0027
-- [2026 재계결산③] 현대차, 본업은 '방어'…미래는 '공격' (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451391
-- 만년 저평가 리츠도 행동주의 타깃…日서는 공개매수도 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122415471257255
-- [뉴스워커_LG전자] 라이프스굿 봉사단 올해 4,544시간 활동 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=521899
-- [ 기업 이슈 ] 컴투스, 국내외 스포츠게임 매출 17%↑ (datasom.co.kr) https://www.datasom.co.kr/news/articleView.html?idxno=211442
-- 경기도, 2027년 7대 민생 정책 개편…복지·주거·교통 강화 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261227500568
-- "복지서비스 질 높이기 위해서는 사회복지종사자 처우 개선 필요" (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103149
-- 2026년 말 비트코인·금·주식에 영향 줄 이벤트 '다섯' (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451390
-- [인포맥스 POLL] 금, 내년 1분기 평균 4,091달러 전망…구리도 4분기까지... (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451388
-- 개인 예금 39조 줄었다…은행권, 새해 수신 경쟁 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733361
-- 메모리 초호황·칩플레이션…2026년 전자업계 뒤흔든 변화 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733341
-- 기보·현대차·기아·기업은행, 협력사에 1000억원 규모 금융지원 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10981102?ref=naver
-- [마켓뷰] '배당·대주주 지정 회피' 수급 혼재… 코스피 향방은 (yna.co.kr) https://www.yna.co.kr/view/AKR20261228016700008?input=1195m
-- 삼성전자 주주환원 개편 임박…자사주 소각이 변수 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733360
-- 위탁관리의 구조적 한계…주택관리업체는 서비스 생산자인가 (hapt.co.kr) https://www.hapt.co.kr/news/articleView.html?idxno=170392
-- [인터뷰] 변화 김정민 변호사 "자살 사망보험금 분쟁, 약관과 의학적 근... (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=318311
-- 수원시,'생활비 절감 종합계획' 수립…'4대 핵심사업' 본격화 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=573662
-- 코스피 1월 승부처는 '이익·외인'…비중 확대는 중순 이후 (ftoday.co.kr) http://www.ftoday.co.kr/news/articleView.html?idxno=372946
-- LG CNS가 인사관리 통합 사례로 내세운 투썸...직원 주민번호에 월급 까... (insight.co.kr) https://www.insight.co.kr/news/587628
-- 투썸플레이스, 개인정보 유출? 주민번호? 급여 내역 포함 (viva100.com) https://www.viva100.com/article/20261228500020
-- 눈발 잦아들었지만 출근길 혼잡...이 시각 신도림역 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612280803430333
-- [금융권 해킹⑥] '보안투자 꼴찌' 현대차증권, 해킹경고에도 2만명 털려 (dailybrief.co.kr) https://www.dailybrief.co.kr/news/articleView.html?idxno=7684
-- [ 이슈 톡톡] 하프만 뛰고 풀코스 완주?‥한국 인플루언서 '국제 망신' (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nwtoday/article/10003513_37012.html
-- [프로필] 이세훈 농협금융 차기 회장 내정자, 금융 정책 ·산업금융 전문... (fntimes.com) https://www.fntimes.com/html/view.php?ud=2026122409134644055e6e69892f_18
-- [인포맥스 POLL] 12월 물가 2.69%↑…"근원 물가 상승 압력 지속" (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451387
-- [오늘의 신문] 중·고교생 국회 앞 ‘교복행진’·탄핵 규탄 결의 대학... (kor.theasian.asia) http://kor.theasian.asia/archives/427592
-- iM증권 "로봇 기대감에 자동차주 급등…현대모비스 핵심 수혜" (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=145562
+- 강동구, 고덕역 일대 10년 만에 대규모 복합 개발 '빗장 풀었다' (jeonmae.co.kr) https://www.jeonmae.co.kr/news/articleView.html?idxno=1326421
+- '인상' 뺀 한은, 속내는 '매파'…내년 상반기 3.50~3.75% 열어둬 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=308983
+- '3천만원 명품시계' 김주애, 이번엔 440만원짜리 스키?…北주민 2년치 소... (imaeil.com) https://www.imaeil.com/page/view/2026122808465045360
+- 이 대통령 "집값 경착륙해도 실질가치 이하까지 개입 안 해" (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733454
+- 고가주택 보유세 부담됐나…서울 아파트 월세 물건이 더 늘었다 (yna.co.kr) https://www.yna.co.kr/view/AKR20261228020000003?input=1195m
+- 국내 기업, 2027년 첫달부터 경기 전망 우려 (srtimes.kr) http://www.srtimes.kr/news/articleView.html?idxno=221403
+- 연말특수 실종에…내년 1월 기업 경기전망 95.9 ‘부정 전환’ (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612280011
+- 국내 기업 경기전망 '부정' 전환…2027년 1월 BSI 95.9 (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231693
+- KB금융, 생산적금융 25조원 공급…연간 목표 153% 달성 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898614
+- 해 넘긴 물량에 1월 분양시장 '북적'…1만5천878세대 공급 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451404
+- 기보, 현대차·기아 협력사에 1000억원 규모 금융지원 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5099645
+- 미성년 주식계좌 하반기 24만3000개…상반기보다 66.5% 감소 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612280012
+- " 코스피 에 물려서 고생했는데"...삼전닉스 빼면 10% 올랐다 (fnnews.com) https://www.fnnews.com/news/202612280841478953
+- 청주시, 민선9기 6개월 5대 신기록…투자유치 84조3714억원 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3793907
+- 투썸 전·현직 임직원 정보 유출…주민번호· 급여 까지 털려 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000099360
+- 인천시, 지방물가 안정 관리 3년 연속 최우수··· 특별교부세 6억원 (incheontoday.com) https://www.incheontoday.com/news/articleView.html?idxno=328338
+- 신협사회공헌재단, 금융공모전 금융교육 우수프로그램 부문 수상 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898610
+- 1월 전국 아파트 1만5878가구 분양…수도권 73% 집중 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122808455059684
+- [정지서의 조곤조곤] '강남불패'라는 이름의 풋옵션 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451403
+- 디지털엑스 "내년 가상자산 시장 핵심 변수는 금리 ㆍAI" (etoday.co.kr) https://www.etoday.co.kr/news/view/2665604
+- 오리온 협력사 포털 뚫렸다···주민번호·계좌번호까지 유출 (koreastocknews.com) http://www.koreastocknews.com/news/articleView.html?idxno=123080
+- [모닝 리포트] "농심, 라면 판매 호조에 '매수' 유지" (newspim.com) https://www.newspim.com/news/view/20261228000032
+- 예술의전당 장한나 "근본적인 화두 던지고파"…오케스트라 창단 논란 (fnnews.com) https://www.fnnews.com/news/202612271856536786
+- 눈으로 보고 귀로 듣는 복지정보…용산구 '안심복지 달력' (yna.co.kr) https://www.yna.co.kr/view/AKR20261228022200004?input=1195m
+- 29일부터 배당락…증시에 부정적 영향 미칠까 (segye.com) https://www.segye.com/newsView/20261228502284?OutUrl=naver
+- 새해 첫 분양 4가구 중 1가구 과천…1월 청약시장 열린다 (hankyung.com) https://www.hankyung.com/article/2026122847886
+- [박순원의 정비록] 정비사업 ‘90조 시대’… 집값 약세에 분양 ‘시험... (dt.co.kr) https://www.dt.co.kr/article/12102622?ref=naver
+- [경남 브리핑 모음(12월28일)] 합천 ‘별내린 마을’, 주민 주도 로컬브... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612262146421140827
+- [부산 브리핑 모음(12월28일)] 부산시·16개 구·군, 고유가 지원 행정력... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612251432383650813
+- [부산ㆍ경남 대학 브리핑 모음(12월28일)] 동아대 학생들, AI로 매장 대기... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612241804156670801

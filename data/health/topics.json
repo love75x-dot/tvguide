@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T08:10:53.195617+09:00",
+ "updated": "2026-12-28T08:43:48.363252+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 42,
+   "count": 43,
    "angles": [
     "효능",
     "먹는 법",
@@ -12,6 +12,12 @@
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "대웅제약, 서울시와 혈당관리 사업 마무리..참여 시민 혈당 개선",
+     "link": "https://kpenews.com/View.aspx?No=4375963",
+     "t": "2026-12-28T08:40:00+09:00",
+     "by": "kpenews.com"
+    },
     {
      "title": "에스디바이오센서, 개인용 혈당 측정 제품 무상 교환·환불 실시",
      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612280016&t=NN",
@@ -35,12 +41,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402476.html",
      "t": "2026-12-28T02:01:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "혈당 에서 장내미생물까지…내 몸을 알아가는 두 번째 '웰니스 여정'",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=103148",
-     "t": "2026-12-27T22:32:00+09:00",
-     "by": "k-health.com"
     }
    ]
   },
@@ -361,6 +361,40 @@
    ]
   },
   {
+   "name": "비타민D",
+   "kind": "영양제",
+   "count": 4,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "몸에 좋다던 비타민D... 과하게 섭취했다의 기준은?",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582657&class=27&grp=",
+     "t": "2026-12-28T08:15:00+09:00",
+     "by": "joseilbo.com"
+    },
+    {
+     "title": "비타민D 부족 성인 43%…20대 68.7%, 흡연자는 절반 넘어",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855115",
+     "t": "2026-12-25T12:46:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "성인 10명 중 4명, 비타민D 부족… 20대는 10명 중 7명꼴",
+     "link": "https://www.hankookilbo.com/news/article/A2026122509520002471?did=NA",
+     "t": "2026-12-25T10:36:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
+     "title": "한국 성인 43% 비타민D 부족…20대 청년층은 10명 중 7명꼴",
+     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/25/20261225500043?wlog_tag3=naver",
+     "t": "2026-12-25T10:11:00+09:00",
+     "by": "seoul.co.kr"
+    }
+   ]
+  },
+  {
    "name": "유산균",
    "kind": "영양제",
    "count": 4,
@@ -512,32 +546,6 @@
    ]
   },
   {
-   "name": "비타민D",
-   "kind": "영양제",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "비타민D 부족 성인 43%…20대 68.7%, 흡연자는 절반 넘어",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855115",
-     "t": "2026-12-25T12:46:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "성인 10명 중 4명, 비타민D 부족… 20대는 10명 중 7명꼴",
-     "link": "https://www.hankookilbo.com/news/article/A2026122509520002471?did=NA",
-     "t": "2026-12-25T10:36:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "한국 성인 43% 비타민D 부족…20대 청년층은 10명 중 7명꼴",
-     "link": "https://www.seoul.co.kr/news/society/health-medical/2026/12/25/20261225500043?wlog_tag3=naver",
-     "t": "2026-12-25T10:11:00+09:00",
-     "by": "seoul.co.kr"
-    }
-   ]
-  },
-  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 3,
@@ -560,6 +568,34 @@
      "link": "https://www.sportschosun.com/life/2026-12-25/202612250100145200010894",
      "t": "2026-12-25T11:26:00+09:00",
      "by": "sportschosun.com"
+    }
+   ]
+  },
+  {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "한국 암 생존율 74.4%…폐암 44%·췌장암 17.5%, 연령별 최다 발생 암은?",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311578",
+     "t": "2026-12-28T08:32:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "\"'렉라자' 단독·병용 모두 효과적…폐암 정밀치료 연구 계속돼야\"",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=425169",
+     "t": "2026-12-28T06:06:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "[더 건강한 나] 국내 암 사망 1위 폐암…누가, 언제 검진받나",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261226104647M0c",
+     "t": "2026-12-26T10:48:00+09:00",
+     "by": "yonhapnewstv.co.kr"
     }
    ]
   },
@@ -735,28 +771,6 @@
      "link": "https://kormedi.com/?p=2931705",
      "t": "2026-12-25T18:01:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "\"'렉라자' 단독·병용 모두 효과적…폐암 정밀치료 연구 계속돼야\"",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=425169",
-     "t": "2026-12-28T06:06:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "[더 건강한 나] 국내 암 사망 1위 폐암…누가, 언제 검진받나",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261226104647M0c",
-     "t": "2026-12-26T10:48:00+09:00",
-     "by": "yonhapnewstv.co.kr"
     }
    ]
   },

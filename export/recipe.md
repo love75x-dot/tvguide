@@ -1,13 +1,16 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-28 08:10 (한국 시간)
+갱신: 2026-12-28 08:43 (한국 시간)
 ## 지금 뜨는 요리
 - **된장전골** (알토란)
 - **산나물소갈비찜** (알토란)
-- **제육볶음** (편스토랑)
 - **봄동전**
 - **봄동비빔국수** (나 혼자 산다)
+- **통조림**
 
 ## 최근 방송·유튜브 레시피 기사
+- 아이유, 6번째 정규앨범 타이틀곡 ‘굿 걸 레시피 ’ 티저 공개 (swtvnews.com) https://www.swtvnews.com/news/newsview.php?ncode=1065569675461499
+- 아이유의 ‘인공 성격 무첨가’ 통조림…‘굿 걸 레시피 ’ 티저 공개 (etoday.co.kr) https://www.etoday.co.kr/news/view/2665606
+- '흑백 요리 사3' 공개 앞두고 돌아온 안성재…"더 책임감 있는 모습 보일... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122808091298753
 - 알토란, 장한별 된장전골→산나물소갈비찜 레시피 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612270058
 - '알토란' 용인 산나물소갈비찜→장한별 된장전골 레시피 전수 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/307224
 - '알토란' 된장전골·산나물소갈비찜 레시피 대방출 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3793734
@@ -18,4 +21,3 @@
 - 김가연, 김장 레시피 공개 했다 피로→♥임요환 조롱에 "내가 고소했냐" (osen.co.kr) http://www.osen.co.kr/article/G1112928001
 - ‘편스토랑’ 차승원, 3년 끊은 라면 먹었다…김설현이 끓이니 결국 그... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186426
 - 김설현, 3년간 라면 끊은 차승원 무너뜨렸다…그릇 싹 비우게 한 레시피 ... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-25/202612250100144680010862
-- ' 편스토랑 ' 차승원, 김설현 제육볶음 집밥 레시피 확정 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16309063

@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-28 08:10 (한국 시간)
+갱신: 2026-12-28 08:43 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 35건) · 많이 다룬 방향: 절약, 방법
-- **김장** (계절 살림, 기사 17건)
-- **보일러** (계절 살림, 기사 14건) · 많이 다룬 방향: 절약, 방법
+- **난방** (계절 살림, 기사 36건) · 많이 다룬 방향: 절약, 방법
+- **김장** (계절 살림, 기사 16건)
+- **보일러** (계절 살림, 기사 15건) · 많이 다룬 방향: 절약, 방법
 - **전기요금** (생활비·절약, 기사 12건) · 많이 다룬 방향: 절약, 주의
 - **동파** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의, 방법
 - **관리비** (생활비·절약, 기사 3건)
@@ -34,6 +34,13 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- 여주 가남읍, 의왕 이어 경기도 두 번째 분산에너지특화지역 선정 (mediagunpo.co.kr) http://www.mediagunpo.co.kr/22305
+- 폭설·한파에 유통업계 '겨울 특수'…난방가전·패딩 수요 급증 (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103927
+- JB주식회사, 주거환경 개선으로 에너지복지 실천 (ikld.kr) http://www.ikld.kr/news/articleView.html?idxno=346448
+- '오늘의집' 日 안방 뚫었다…오하우스, 100만 다운로드·K-리빙 거점 우... (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111562
+- "보일러 얼마 틀지도 않았는데 50만원" 고지서에 화들짝…외출모드 잘못... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122808205651630
+- 321만 가구가 VOD 1.76억시간 시청..SK브로드밴드, 올해 B tv 결산 공개 (kpenews.com) https://kpenews.com/View.aspx?No=4375947
+- '한국인의 밥상' 송년 특집, 새벽·소방관·집배원 밥상 위 감사 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16311573
 - [뉴스워커_롯데호텔앤리조트] '해온 100수 차렵이불' 출시…퀸·싱글 2종 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=521901
 - "술장고에 술 없으면 악몽"…120억 집에 사는 장윤정, 냉장고 5대 '쇼킹... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122806252324966
 - 겨울철 현명한 보일러 사용으로 난방 비 아낄 수 있어 (gasnews.com) https://www.gasnews.com/news/articleView.html?idxno=128365
@@ -47,10 +54,3 @@
 - 리모컨 건전지까지 빼던 도경완…장윤정은 냉장고만 5대, 같은 집 맞나... (sportsseoul.com) https://www.sportsseoul.com/news/read/1659034?ref=naver
 - 장윤정, 집에 냉장고 만 5대 “도씨들과 입맛 달라 안 맞아‥불판도 따로... (newsen.com) https://www.newsen.com/news_view.php?uid=202612280530241710
 - 실외기 한 대로… 삼성전자, 냉방· 난방 ·온수의 경계 허물다 (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/28/20261228032002?wlog_tag3=naver
-- 전북 순창농협·주부봉사단, 김장 김치 담가 영농회 나눔 (nongmin.com) https://www.nongmin.com/article/20261223500450
-- “뚜껑 안쪽 눈금, 어디에 맞출까?” 액체세제는 표준사용량부터 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431851
-- 동자동 쪽방촌 빨래 터와 서울시 이동세탁차는 다른 사업 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=431788
-- [위키 꿀팁 ] 다 쓴 '치약 상자' 접어 보세요…핀셋·줄자가 제자리를 찾... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186793
-- [취재수첩] 갈피 못 잡는 전기요금 체계 (hankyung.com) https://www.hankyung.com/article/2026122741481
-- 고성군 분산에너지 특구 지정…110억원 투입 에너지 자립 본격화 (kado.net) https://www.kado.net/news/articleView.html?idxno=2094008
-- "에너지 복지 플랫폼 구축 지역발전 전환점" (kado.net) https://www.kado.net/news/articleView.html?idxno=2093981

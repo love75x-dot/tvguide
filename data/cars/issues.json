@@ -1,10 +1,28 @@
 {
- "updated": "2026-12-28T08:10:53.195617+09:00",
+ "updated": "2026-12-28T08:43:48.363252+09:00",
  "car": [
   {
    "name": "자율주행",
-   "count": 46,
+   "count": 45,
    "items": [
+    {
+     "title": "한화투자증권 \"기아, 내년 하반기 실적 반등…로봇·자율주행 주목\"",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145569",
+     "t": "2026-12-28T08:40:00+09:00",
+     "by": "popcornnews.net"
+    },
+    {
+     "title": "안양시, 운전석 없는 자율주행 버스 만안구까지 확대",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548464",
+     "t": "2026-12-28T08:40:00+09:00",
+     "by": "obsnews.co.kr"
+    },
+    {
+     "title": "한화투자증권 \"현대차, 내년 실적보다 로봇·자율주행 주목\"",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145567",
+     "t": "2026-12-28T08:38:00+09:00",
+     "by": "popcornnews.net"
+    },
     {
      "title": "국토부, 자율주행 실증도시 확대…29일 설명회",
      "link": "https://www.dailian.co.kr/news/view/1732392/?sc=Naver",
@@ -16,31 +34,25 @@
      "link": "https://biz.heraldcorp.com/article/10981062?ref=naver",
      "t": "2026-12-28T06:44:00+09:00",
      "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "농어촌·심야에 부르면 오는 자율주행 차…내년부터 전국 50곳",
-     "link": "https://www.nocutnews.co.kr/news/6627574?utm_source=naver&utm_medium=article&utm_campaign=20261228063459",
-     "t": "2026-12-28T06:35:00+09:00",
-     "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "[기자수첩] 자율주행 첫걸음 뗀 韓, 이제는 과감해져야 할 시기",
-     "link": "https://www.viva100.com/article/20261227500001",
-     "t": "2026-12-28T06:18:00+09:00",
-     "by": "viva100.com"
-    },
-    {
-     "title": "심야 자율주행 택시, 3개 앱서 골라 부른다",
-     "link": "https://www.segye.com/newsView/20261227509445?OutUrl=naver",
-     "t": "2026-12-28T06:04:00+09:00",
-     "by": "segye.com"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 30,
+   "count": 32,
    "items": [
+    {
+     "title": "한화투자증권 \"현대차, 내년 실적보다 로봇·자율주행 주목\"",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145567",
+     "t": "2026-12-28T08:38:00+09:00",
+     "by": "popcornnews.net"
+    },
+    {
+     "title": "한화증권 \"현대차·기아, 내년 하반기부터 수익성 개선 기대\"",
+     "link": "https://www.yna.co.kr/view/AKR20261228023300008?input=1195m",
+     "t": "2026-12-28T08:37:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "[2026 재계결산③] 현대차, 본업은 '방어'…미래는 '공격'",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451391",
@@ -58,25 +70,55 @@
      "link": "https://www.newsverse.kr/news/articleView.html?idxno=12393",
      "t": "2026-12-28T06:52:00+09:00",
      "by": "newsverse.kr"
+    }
+   ]
+  },
+  {
+   "name": "로봇",
+   "count": 26,
+   "items": [
+    {
+     "title": "한화투자증권 \" 기아 , SDV·로봇 모멘텀 기대…목표가 유지\"",
+     "link": "https://www.jasm.co.kr/news/view/329264/?sc=Naver",
+     "t": "2026-12-28T08:48:00+09:00",
+     "by": "jasm.co.kr"
     },
     {
-     "title": "현대차 아반떼, 클랙슨 눌러도 소리 안난다...소비자 신고 잇따라",
-     "link": "https://www.abcn.kr/news/articleView.html?idxno=96036",
-     "t": "2026-12-28T06:38:00+09:00",
-     "by": "abcn.kr"
+     "title": "현대모비스, 완성차 부진 딛고 영업익 10.9%↑ …다음은 로봇",
+     "link": "http://datanews.co.kr/news/article.html?no=148342",
+     "t": "2026-12-28T08:44:00+09:00",
+     "by": "datanews.co.kr"
     },
     {
-     "title": "中공세 맞서… 현대차·기아, SUV 신모델 출격",
-     "link": "https://www.segye.com/newsView/20261227509093?OutUrl=naver",
-     "t": "2026-12-28T06:03:00+09:00",
-     "by": "segye.com"
+     "title": "기아, 자동차 넘어 SDV·로봇으로…기업가치 재평가 기대",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=760836",
+     "t": "2026-12-28T08:40:00+09:00",
+     "by": "newsprime.co.kr"
+    },
+    {
+     "title": "한화투자증권 \"기아, 내년 하반기 실적 반등…로봇·자율주행 주목\"",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145569",
+     "t": "2026-12-28T08:40:00+09:00",
+     "by": "popcornnews.net"
+    },
+    {
+     "title": "한화투자증권 \"현대차, 내년 실적보다 로봇·자율주행 주목\"",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145567",
+     "t": "2026-12-28T08:38:00+09:00",
+     "by": "popcornnews.net"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 26,
+   "count": 25,
    "items": [
+    {
+     "title": "중국 전기차 , 미국 車산업 삼킨다…5500만대 생산능력의 공습",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725534",
+     "t": "2026-12-28T08:26:00+09:00",
+     "by": "digitaltoday.co.kr"
+    },
     {
      "title": "SK렌터카, 전기차 ·데이터로 모빌리티 사업 확장",
      "link": "https://www.cstimes.com/news/articleView.html?idxno=733345",
@@ -100,18 +142,48 @@
      "link": "https://www.g-enews.com/view.php?ud=2026122717013164580c8c1c064d_1",
      "t": "2026-12-28T05:36:00+09:00",
      "by": "g-enews.com"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 22,
+   "items": [
+    {
+     "title": "방산·로봇 ETF 두 자릿수 상승...반도체와 희비 갈렸다 [주간 ETF]",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2035589",
+     "t": "2026-12-28T08:28:00+09:00",
+     "by": "m-i.kr"
     },
     {
-     "title": "[2026결산-⑧배터리] LG·삼성·SK, 전기차 서 'ESS'로…성장축 이동",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099247",
-     "t": "2026-12-28T05:00:00+09:00",
-     "by": "shinailbo.co.kr"
+     "title": "[박정식의 국내 주식시황] 美·中 무역은 휴전, 반도체는 전쟁…코스피...",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307783",
+     "t": "2026-12-28T08:22:00+09:00",
+     "by": "newsquest.co.kr"
+    },
+    {
+     "title": "[동북아 정세 브리핑·12.28] 트럼프 반도체 규제법 무서명 발효 방침·...",
+     "link": "http://kor.theasian.asia/archives/427590",
+     "t": "2026-12-28T08:02:00+09:00",
+     "by": "kor.theasian.asia"
+    },
+    {
+     "title": "[초점] 엇갈린 내년 1Q 경기 전망…제조업↓·반도체↑ '양극화' 극명",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103926",
+     "t": "2026-12-28T07:48:00+09:00",
+     "by": "newsian.co.kr"
+    },
+    {
+     "title": "﻿[2026 산업결산-총론] 반도체가 이끈 수출 1조달러…산업 성적표는 달...",
+     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372862",
+     "t": "2026-12-28T07:26:00+09:00",
+     "by": "ftoday.co.kr"
     }
    ]
   },
   {
    "name": "선물 사러",
-   "count": 12,
+   "count": 11,
    "items": [
     {
      "title": "“성탄절 선물 사러 갔는데”…장흥서 화마로 세 남매 숨져",
@@ -144,85 +216,31 @@
      "by": "inews24.com"
     }
    ]
-  },
-  {
-   "name": "사이버캡 개인",
-   "count": 11,
-   "items": [
-    {
-     "title": "미 테슬라 ‘사이버캡’ 첫 개인에 인도 시작…“스스로 주인 집으로”...",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749243&ref=A",
-     "t": "2026-12-28T07:31:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "美 테슬라, 완전 자율주행 차 '사이버캡' 첫 개인 고객 인도",
-     "link": "https://www.irobotnews.com/news/articleView.html?idxno=50291",
-     "t": "2026-12-28T02:24:00+09:00",
-     "by": "irobotnews.com"
-    },
-    {
-     "title": "테슬라, '사이버캡' 첫 개인에 인도 시작",
-     "link": "https://www.etnews.com/20261226000062",
-     "t": "2026-12-26T18:24:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "테슬라 사이버캡, 개인 구매자에 첫 전달…스스로 집으로 배달",
-     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5238397",
-     "t": "2026-12-26T18:00:00+09:00",
-     "by": "mbn.mk.co.kr"
-    },
-    {
-     "title": "테슬라 무인택시 '사이버캡' 첫 개인 인도…무인 충전도",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690084.html",
-     "t": "2026-12-26T17:50:00+09:00",
-     "by": "tvchosun.com"
-    }
-   ]
-  },
-  {
-   "name": "반도체",
-   "count": 20,
-   "items": [
-    {
-     "title": "[동북아 정세 브리핑·12.28] 트럼프 반도체 규제법 무서명 발효 방침·...",
-     "link": "http://kor.theasian.asia/archives/427590",
-     "t": "2026-12-28T08:02:00+09:00",
-     "by": "kor.theasian.asia"
-    },
-    {
-     "title": "[초점] 엇갈린 내년 1Q 경기 전망…제조업↓·반도체↑ '양극화' 극명",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103926",
-     "t": "2026-12-28T07:48:00+09:00",
-     "by": "newsian.co.kr"
-    },
-    {
-     "title": "﻿[2026 산업결산-총론] 반도체가 이끈 수출 1조달러…산업 성적표는 달...",
-     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372862",
-     "t": "2026-12-28T07:26:00+09:00",
-     "by": "ftoday.co.kr"
-    },
-    {
-     "title": "[전국포커스] 영광군 산업 다변화… 미래차·반도체·재생에너지 연계",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461012",
-     "t": "2026-12-28T07:02:00+09:00",
-     "by": "newscj.com"
-    },
-    {
-     "title": "반도체 공장 돌고 택배까지⋯ 현대 차 로봇의 '공장 밖' 청사진",
-     "link": "http://www.inews24.com/view/9992060",
-     "t": "2026-12-28T07:00:00+09:00",
-     "by": "inews24.com"
-    }
-   ]
   }
  ],
  "moto": [
   {
    "name": "오토바",
-   "count": 24,
+   "count": 25,
    "items": [
+    {
+     "title": "오토바이 에 반려견 매단 채 운전한 60대 벌금형",
+     "link": "https://tjmbc.co.kr/NewsArticle/881181",
+     "t": "2026-12-28T08:00:00+09:00",
+     "by": "tjmbc.co.kr"
+    },
+    {
+     "title": "오토바이 에 ‘보복 운전’ 30대 징역 1년 집행유예",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749312&ref=A",
+     "t": "2026-12-28T07:55:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "오토바이 에 반려견 줄로 연결해 운전한 60대 벌금형",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749299&ref=A",
+     "t": "2026-12-28T07:50:00+09:00",
+     "by": "kbs.co.kr"
+    },
     {
      "title": "'가슴 아픈 비보' 156km 던진 19세 투수 세상 떠났다, 오토바이 타다가 ...",
      "link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553817376",
@@ -234,24 +252,6 @@
      "link": "https://www.cjb.co.kr/home/sub.php?menukey=61&mod=view&P_NO=261227507&PRO_CODE=99",
      "t": "2026-12-27T23:08:00+09:00",
      "by": "cjb.co.kr"
-    },
-    {
-     "title": "오토바이 에 반려견 줄로 연결해 운전한 60대 벌금형",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749143&ref=A",
-     "t": "2026-12-27T21:51:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "대전지법, 반려견 오토바이 에 매단채 운전한 견주 벌금형",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107703",
-     "t": "2026-12-27T20:44:00+09:00",
-     "by": "tjb.co.kr"
-    },
-    {
-     "title": "정읍 고물상에서 불.. 폐 오토바이 200대 피해",
-     "link": "http://www.jmbc.co.kr/news/view/70939",
-     "t": "2026-12-27T17:39:00+09:00",
-     "by": "jmbc.co.kr"
     }
    ]
   }

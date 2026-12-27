@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:08:47.389711+09:00",
+ "updated": "2026-12-27T16:02:44.514206+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -47,9 +47,15 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 24,
+   "count": 22,
    "angles": [],
    "items": [
+    {
+     "title": "[진료실에서] 독감 을 조심합시다",
+     "link": "https://www.idaegu.com/news/articleView.html?idxno=667969",
+     "t": "2026-12-27T15:40:00+09:00",
+     "by": "idaegu.com"
+    },
     {
      "title": "독감 유행·노로바이러스 확산… 고양시, 겨울철 감염병 대응 강화",
      "link": "https://www.kyeonggi.com/article/20261227580160",
@@ -73,12 +79,6 @@
      "link": "https://www.fnnews.com/news/202612261123560832",
      "t": "2026-12-26T17:01:00+09:00",
      "by": "fnnews.com"
-    },
-    {
-     "title": "노로바이러스 환자 7주 새 3.5배↑…인플루엔자( 독감 )는 2주 연속 감소",
-     "link": "http://www.segyebiz.com/newsView/20261226503341?OutUrl=naver",
-     "t": "2026-12-26T15:20:00+09:00",
-     "by": "segyebiz.com"
     }
    ]
   },
@@ -244,48 +244,6 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "부작용",
-    "에 좋은",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "치매와 별개인 줄 알았던 ‘이 질환’…노년기에 처음 나타났다면 주목...",
-     "link": "https://www.wikitree.co.kr/articles/1185087",
-     "t": "2026-12-27T10:00:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[100세건강] 나이 들어 어두워졌을 뿐?…난청 방치하면 치매 위험",
-     "link": "https://www.news1.kr/bio/welfare-medical/6396630",
-     "t": "2026-12-27T10:00:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "“서툴러도 괜찮아”…주 1회 요리하면, 치매 위험 67% 낮아진다",
-     "link": "https://kormedi.com/?p=2931057",
-     "t": "2026-12-26T23:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "나이 들수록 살보다 '이것' 빠지는 게 더 무섭다…치매 위험 42%↑",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61078",
-     "t": "2026-12-26T10:57:00+09:00",
-     "by": "weekly.chosun.com"
-    },
-    {
-     "title": "매일 먹는 반찬만 바꿔도 치매 예방에 효과…햄·젓갈부터 줄여보세요",
-     "link": "https://www.segye.com/newsView/20261208516902?OutUrl=naver",
-     "t": "2026-12-26T07:03:00+09:00",
-     "by": "segye.com"
-    }
-   ]
-  },
-  {
    "name": "면역력",
    "kind": "질환·증상",
    "count": 6,
@@ -324,6 +282,48 @@
      "link": "https://enter.etoday.co.kr/news/view/307180",
      "t": "2026-12-25T23:10:00+09:00",
      "by": "enter.etoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "부작용",
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "치매와 별개인 줄 알았던 ‘이 질환’…노년기에 처음 나타났다면 주목...",
+     "link": "https://www.wikitree.co.kr/articles/1185087",
+     "t": "2026-12-27T10:00:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[100세건강] 나이 들어 어두워졌을 뿐?…난청 방치하면 치매 위험",
+     "link": "https://www.news1.kr/bio/welfare-medical/6396630",
+     "t": "2026-12-27T10:00:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "“서툴러도 괜찮아”…주 1회 요리하면, 치매 위험 67% 낮아진다",
+     "link": "https://kormedi.com/?p=2931057",
+     "t": "2026-12-26T23:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "나이 들수록 살보다 '이것' 빠지는 게 더 무섭다…치매 위험 42%↑",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61078",
+     "t": "2026-12-26T10:57:00+09:00",
+     "by": "weekly.chosun.com"
+    },
+    {
+     "title": "매일 먹는 반찬만 바꿔도 치매 예방에 효과…햄·젓갈부터 줄여보세요",
+     "link": "https://www.segye.com/newsView/20261208516902?OutUrl=naver",
+     "t": "2026-12-26T07:03:00+09:00",
+     "by": "segye.com"
     }
    ]
   },
@@ -406,48 +406,6 @@
    ]
   },
   {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "에 좋은",
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "[롱제비티] 허리둘레만 보면 놓치는 노년층 혈당 ·콜레스테롤",
-     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262815",
-     "t": "2026-12-27T13:38:00+09:00",
-     "by": "womaneconomy.co.kr"
-    },
-    {
-     "title": "\"오메가3 먹었더니 콜레스테롤 수치 올랐다?\"…약사가 짚은 오해와 주의...",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924237",
-     "t": "2026-12-26T12:34:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "장윤정, 콜레스테롤 수치 낮추려 “1년 안 먹었다”는 음식… 뭐야?",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302008.html",
-     "t": "2026-12-26T08:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "밥에 ‘이것’ 한 가닥이면 “콜레스테롤·혈당 낮아져”…‘1g에 2만50...",
-     "link": "https://www.sedaily.com/article/20131107?ref=naver",
-     "t": "2026-12-25T20:16:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "“콜레스테롤 낮추는 효과 확인”… ‘세계에서 가장 비싼’ 향신료 사...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122401939.html",
-     "t": "2026-12-24T15:31:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "노로바이러스",
    "kind": "질환·증상",
    "count": 4,
@@ -512,30 +470,37 @@
    ]
   },
   {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 3,
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 4,
    "angles": [
-    "효능"
+    "부작용",
+    "에 좋은"
    ],
    "items": [
     {
-     "title": "평택시민 10명 중 7명 \"운동 부족\"…걷기·운동 지원 확대",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924367",
-     "t": "2026-12-26T15:31:00+09:00",
+     "title": "[롱제비티] 허리둘레만 보면 놓치는 노년층 혈당 ·콜레스테롤",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262815",
+     "t": "2026-12-27T13:38:00+09:00",
+     "by": "womaneconomy.co.kr"
+    },
+    {
+     "title": "\"오메가3 먹었더니 콜레스테롤 수치 올랐다?\"…약사가 짚은 오해와 주의...",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924237",
+     "t": "2026-12-26T12:34:00+09:00",
      "by": "newsis.com"
     },
     {
-     "title": "\"밥 먹고 10분 투자했는\" 걷기의 의외의 효과",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582614&class=27&grp=",
-     "t": "2026-12-25T16:57:00+09:00",
-     "by": "joseilbo.com"
+     "title": "장윤정, 콜레스테롤 수치 낮추려 “1년 안 먹었다”는 음식… 뭐야?",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302008.html",
+     "t": "2026-12-26T08:01:00+09:00",
+     "by": "health.chosun.com"
     },
     {
-     "title": "이인옥 제주도 건강정책팀장 \"걷기 실천율 11%p 상승…생활 속 건강습관...",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127031",
-     "t": "2026-12-24T15:28:00+09:00",
-     "by": "bbsi.co.kr"
+     "title": "밥에 ‘이것’ 한 가닥이면 “콜레스테롤·혈당 낮아져”…‘1g에 2만50...",
+     "link": "https://www.sedaily.com/article/20131107?ref=naver",
+     "t": "2026-12-25T20:16:00+09:00",
+     "by": "sedaily.com"
     }
    ]
   },
@@ -647,6 +612,28 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633556",
      "t": "2026-12-24T19:08:00+09:00",
      "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 2,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "평택시민 10명 중 7명 \"운동 부족\"…걷기·운동 지원 확대",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924367",
+     "t": "2026-12-26T15:31:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "\"밥 먹고 10분 투자했는\" 걷기의 의외의 효과",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582614&class=27&grp=",
+     "t": "2026-12-25T16:57:00+09:00",
+     "by": "joseilbo.com"
     }
    ]
   },

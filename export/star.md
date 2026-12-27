@@ -1,14 +1,14 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-27 15:08 (한국 시간)
+갱신: 2026-12-27 16:02 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '대상 후보 제외' 유재석, 신인상 시상…"처음 마음 잊지 않길"('KBS... (기사 14건) https://news.nate.com/view/20261226n09861
 - '굿파트너2' 김혜윤, 결국 장나라에 선 그었다…"아버지 사건 혼자 진... (기사 7건) https://news.nate.com/view/20261226n10028
 - "대상 주기 싫으면 말을 하지"…전현무, 이영표와 베스트 커플상 받... (기사 4건) https://news.nate.com/view/20261226n10361
+- 구준엽, 故 서희원 신혼집 팔았다…"8억 손해 보고 매각" (기사 2건) https://news.nate.com/view/20261226n09805
 - "목소리 무슨 일"…에일리, '최시훈과 이혼' 나흘 만의 무대에 팬들 걱정 (기사 3건) https://news.nate.com/view/20261226n09780
 - 곽튜브, 붕어빵 아들과 함께 (기사 5건) https://news.nate.com/view/20261226n08248
 - '자연 미인'이라더니…"너도 고쳤나?" 성형 논란 일파만파 번지는 '보아' (기사 1건) https://news.nate.com/view/20261226n06967
 - 안성재, '와인 바꿔치기' 논란 7개월 만에 복귀…"죄송한 마음 컸다" (기사 2건) https://news.nate.com/view/20261226n08324
-- 서인영 결혼식 현장 공개됐다…조민아, 첫 결혼식엔 못 갔는데 이번엔 1시... (기사 4건) https://news.nate.com/view/20261226n06557
 - 가비, '결혼·임신 발표' 이틀만 겹경사…올해의 DJ상 수상에 '예비신랑... (기사 11건) https://news.nate.com/view/20261226n10319
 - 정지선, 쌍둥이 동생 뇌종양 고백 1년 만 뭉클한 응원 "많이 아프다" [KB... (기사 2건) https://news.nate.com/view/20261227n00237
 - '한의사♥ 사모님' 강소라 예능에, 호화 자택 자랑+육아 고통 없었다... (기사 1건) https://news.nate.com/view/20261227n01581
@@ -23,7 +23,18 @@
 - "관리하면 했다 욕하고" 보아, 입술 필러 의혹 또 불거졌다…40세 달라진 ... (기사 1건) https://news.nate.com/view/20261227n01918
 
 ## 최근 연예 기사
+- 안재현 드디어 4년 만에 '복귀'한다… 차기작 소식으로 난리 난 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE50LVhJeGQwWWQzVVpPUmRqY1JfcDBKZzBNOC1kS2FuU0Z0YWVjVl9PNUVsdzU3bk9kblBSNF9HYlNSYmdLN1ZYLWk2bWlpNDdYVGxJenpB?oc=5
+- '삐끼삐끼' 이주은, 대만 농구선수와 열애?…성탄절 데이트 목격 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFAxaG1tQ0l5NkgxOGlkcGFyOEdPZlVaZHpMc3VwQ2lKNkEwSHZYd2tQdDZITUdEaUtqS3ZBczd0V2xmTUwtZ1dqY0hCYjRWejVuVUhQWGtwZ2ZEUzZEaTNlVFgzTnZydG5UbWJoMDVvaVlMYUnSAXhBVV95cUxNV2ZyVDByUG01R2lZRGlNV050a2NHMm5jazd3UW1YTWIzQWY1eVl1VHNfUnYxN3pzS0oxWUdQQndGTHFLWmwtaXJoSXVpc0xabE1PeXVnV2lQNjdyUWJoZGxTSGZZNTRoZzVPWkZjazdEdHItd3c0djg?oc=5
+- 허경환, 결혼·임신 발표 6일만에 예비신부 공개…“여배우 닮았다” 감탄[핫피플] (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZWUx6S0FUbE5zTjVLMzEzb0FqUDZGeEVaalVLYVNLZ1N4cVdFNnRYVkVrVGFHeVlPTWVlX3RBWUJ1UXNFVXBPdmhpYWdGZmlIMy16bA?oc=5
+- 은가은, KBS 연예대상 베스트 커플상 수상…“특별한 순간 감사해요” (전남일보|진일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE9OMUlxa2lyaENoUFQyMGgxYkVwcUExM2dwQVdJTEkxcjBXOWNSY0lrMFI1bGV4MDVtOXNqa2VGQU1EOWVHblBYWDEtRlQ3SzZLajBZdkNQck9LYzA3SEtGbDY3dXhvZ2VUX2d1Y2R5Yw?oc=5
+- 장성규, 김영희 ‘KBS 연예대상’에 감격…“가장 기뻐, 뵌 적 없지만 축하” (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE95ZDV0bGZ3dW1rbVIwblJSSjdUSmhFRGJ0N3N4MGlUWkZ0cFl5OTV2MzZpMF9nQmJPOGhfYVFZWWtPaF9EeXFBT240M0hOVnVaa0ZRbW4tNnVBelE?oc=5
+- 엔플라잉 드라마 '기프트' OST 가창 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2aF9GTV9OVDZOV2FrYnBIT25fZENRYzFJTnFLTjZDa1NqQTYyMlptTFk3N2wyQ1Y0UFpqaW9uWWZXdUJMTTRJeENLekw3VW5DSjZKUlBkVWNqSFhsb3ZURnhOSXQ?oc=5
+- '삐끼삐끼' 이주은 대만서 열애설…성탄절 목격 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE5TdVBtN0tlcEN5eG1kS1NsWkVPTW5fcjdzZ2lmR0ZXNUJZc2h4dVoySThXX2RyUW9qb3U5LXV3SDM3R29rSWJ1WVV3M29JMGljaVFvZVRWZHNYVVRKczl1aHhzSFp0cUJwMkE?oc=5
+- 임지연, 올해 크리스마스는 차주영과 함께…변함없는 ‘더 글로리’ 우정 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE9HaFk5M2FIQVlqQUczZVVYZ0FTSlU0VzNxcWJ0aHNZVU1YemZWMnp0OXByaXdkMTNOZk96TkVCM1MtSWY2RDJlZkttRGZwdkRwejJtbnk3MjBXUk0yaUHSAWNBVV95cUxOSUQxYVZsU1FDR1lqQW1IbXQ3R2xsTElibUltQ1ltME42Vjdva2swNE1ZZlBuWFU1V2ZLRFdaVFczMWpybUJCRmFmNlM0d05DbzJ0b0otTl93X0FSeWNKeE14UDA?oc=5
+- 이찬원, KBS연예대상 예능인상 수상 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE9FTkUxcTV2V05keTBpMlF1YTc4bzljVWh1Q1pzUk8xT3VjakNaclBlUGVRbUNTM1hvVDNoVGxIMkZHRm1XcHQ4NUloRGV1djRYdktGcWdBRnRPNFp0VGEtQnJycDVEdV9nNkVSM1FaUFdOdw?oc=5
+- 김영희, '2026 KBS 연예대상' 대상…데뷔 후 첫 대상 영예 (신아일보) https://news.google.com/rss/articles/CBMicEFVX3lxTE5faUJsTFpuVlVuUnVtRGc4OVhGZEQyT0lsUk5mejlCWWVsTDk1b1NZWjM1RlF2YmN0ZFpDRnhaOGpPSnJua19CTnVFMnMyb0NWM3QxaXRUWVRaQ1VOMGt0WXdMaU03M3hqRkJyNGxPMDA?oc=5
 - "아내는 예쁘고 현명"…결혼+2세 겹경사 허경환, '미우새'서 비하인드 공개 (노컷뉴스) https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Qc3VmMGlMb0Zub0NHR3FHTTd6WVRPbjFXUzVmTmUzMEgxajd4ZzNDVlhEdmJobTJGdnJXU0o3SThyOHZuNVJ2YU9TQ0MzcGJraWc?oc=5
+- 박서진, ‘KBS 연예대상’ 대상 후보까지 올랐다…3년 연속 수상 쾌거 (매일경제) https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XMVR1LVlDeGdGR3NzSTRFRVdnOHhYSVRmN2hTelFXU0Nud3dkX2xBdXVkRUlZVWo3VDlLeVNEYWFTb2g4cnBXeVNMYXlrQWNtdW0wczhhTFg?oc=5
 - 박서진, KBS 연예대상 3년 연속 트로피…첫 대상 후보까지 오른 예능 성장기 (제민일보) https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3ekZhMVJubElzOXVOYVMtbEJEYU82SmtkZXBGMG1jYUVjbVJENVdydThJQWExaEEyNHlqTDd3YmtDQTNHRFJ6UUphcW5nSHBmQXh5cG0zeGdhMzh0aGRaUloyNUI0TUk?oc=5
 - ‘굿파트너2’ 장나라, 친아버지 권해효 3억 제안에 10억 맞불…결국 받아냈다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zOHVnZXQyRWVxSUpZZ0Q5V0tUQTg4eHNacGNGSnlncEMxR2p0bmRfZTVIcEl6V2Iza2RwUW9WOFQwOXFzcTd4UHF1M3U2RVFrSThqV2tn?oc=5
 - 성공의 무대 뒤, 이름 없이 살아낸 사람들의 이야기…‘천천히 강렬하게’가 남긴 것 (미주중앙일보) https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ybEVQOEl2cDlqc2NjRjRZRTdDVlg3Nk80cWF4NmZrRklpc2hYbXJzRDRSd1ZEaEJJN19SOWFDaEtqcVYwQUwxa29OWTgyRTZ4WnFZWjdyRWp6RkZQUE5oYjNB?oc=5
@@ -42,14 +53,3 @@
 - ‘OST 황태자’ 김대훈, 한류연예대상 우수 가수상 수상 (파주민보) https://news.google.com/rss/articles/CBMiakFVX3lxTFBiZUlXdTdqYjdsVVhzck96Z2ltUUxQalM5NzBIWUhUYUp3S1lrZEJrVndKU1F4bVFia28xbk5BZXk1Rlg2am9reXFXZnRBaVF4MkZzVndVTHQzOVZXN2ExcjR4QV9fUFQ5enc?oc=5
 - 강추위에 탄핵 집회·광안리 6만 인파까지…해맞이 명소 죽성 드라마세트장 통제 등 부산시·구군·경찰 분주 (문화일보) https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJU0gwaEpSNzhweGhBQUF5aXVIOFNfMEM3YkhYX2JucVExYXdxRmxXMTQtSlVQX0JZb2cxUDg4Zm1GY2Z3NkEzdDY1NE9NaTR5?oc=5
 - ‘흑백2 준우승’ 요리괴물 이하성, 깜짝 결혼 발표?…예비 신부와 웨딩스냅 포착 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE82WFZYNE8yd0lYUEJpTmlUSG1zX1d4NWVnZ3BYc003bzBBRDZ5ZGprS29PSnNNeFp1V21FLUg2N09nVlRpZGwwRkFleU9NOE52ajU3NGxIV3RwTnRSelHSAWNBVV95cUxNTHJoYVRab1lqUXgxRU40cnVYN0gwU1NmM3kxWVBONXlBdWEtTTlqVGhlTzlvVk1PR2phT25JTG9yb2RkbTNMc3M2SFFWTXBzc01MNExCU1dzcjB4a2NPYXhEMnM?oc=5
-- [ET포토] 리센느, '2026 KBS 연예대상 출격' (전자신문) https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MYTVkYmdiX0trTWpRUjhpdVdBVzNnWTU1MzdfSkw5Sm1xT3BtYWdUNW1DT3E5Y1E5STZZajU0Ulh2TVMzSVNTMVpVOG1fZw?oc=5
-- 박서진, ‘KBS 연예대상’ 올해의 예능인상 수상…3년 연속 수상 쾌거 (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vbTJOamxJQ3NOV2NJRjJFZXVKNzFkWjY0a0VxaTBUVkpaZzdaUGs5V0gwTlVKbVhQRFZCeXRpeE1kZUMyb1dCT0M3dGdfVktFckFuNXVOcHk3emh6YmFkWWJB?oc=5
-- ‘1박 2일’ 막내 이기택, ‘허당택’의 반전…KBS 연예대상 신인상 품었다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyUEpnYll5UldWY1ZkektqOFBFbEdkNGR6cXpFN1NsX2FzZTZDUWhCanRfZlN6TzY1bmc5dkNKY0NMYzdPRmlqYjdFcW8tOHZocjdUUGp3?oc=5
-- #전원 센터 아이브 #어딜가나 리센느 #KBS 연예대상 대상 김영희 [주간 사진관] (데일리안) https://news.google.com/rss/articles/CBMijgJBVV95cUxNNVQ0anNoTHdCV0VaYUg1VnptcWllakpaYmFJTWxQSkpEWDJ1ZlYyOVEtWW9TaFFDVURCRTFIVVVMY2VwTmhoQkoyM1dfMHh2WDE0dVlJUlg0N08xZXNnRjR0MUNUOXR5STNpYmlWTWZ3NlFXWUVoaWdONWJtamxRTE9Va0tWUVZDSjhpVzlNS3JScEtqeGxuSG1fOXdIZU5rdTFXaHpDNHhSektrdnRQVjVkV2VveUx2S1BldWV1UkNtc3NpR0ozVEVyeVFIdVBVNUpsRmg5Y0hJX0pkX3FkOGJodDNuWWZuZ3l4eUt1aWZaWWRpd3lLQjVUc0VqbVRpY0YxV1dQZmt1ZHVZZFE?oc=5
-- [ET포토] 성시경-나연-신동엽, '2026 KBS 연예대상 3MC' (전자신문) https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Gb283RWNOU1VvWXowZm05eUo3Y0ZaTWFfbnRMeGVST0xncnB5V0NWODZCSFFybGxULWpZZ0R2NmF1R29fSU1QOV8ySENYUQ?oc=5
-- '흑백2' 요리괴물 이하성, 깜짝 결혼 발표..♥미모의 신부와 포옹 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxQLUF2YjU3R2g3VFAtbG9OZHEtSDBoWDA0UEt2LTB0bE00c09oakwtbFYtRzlIWVpJMVduVW45dXVoNXU1STJVa0NtcTZ2ckg0TXp0Q1c1Mk1fa0toLW4zdzdaek5DcHVJUkQzZHZ2WUVNRWJpX0VRdUswem03cngwaFFCVTQ?oc=5
-- 허경환, 예비 신부 공개… 배우 닮은 미모에 서장훈 '깜짝' (한국일보) https://news.google.com/rss/articles/CBMibkFVX3lxTFBMVFhsWnVYTDVDTkIxbGdzajBkalkzV3p3czlLcU5ySk9JeFNhTlRUVlVCT1lzLU90OVR6TDBqOFZnNFN0YmdsNHJYLVNPUHZTYnFVUVdUR3lwSEZoX1hlbWVzXy1Fd2JQV0t3N0pB0gFzQVVfeXFMUFFEeUFpSWhXZjVGNUxrMnNLVEg5UVZocXlzYm9VazFoR3hXLUNCZFphSjB4ck44SG5heEdYdFZNakZ4OXFFYnhpbGxTREdoSjZEMUhxNVYtenJTX0hncUdOTElwZFNXRFpaYXUxSjZWZG95bw?oc=5
-- ‘굿파트너2’ 차유진, 장나라 김혜윤 갈등 걱정하는 표정 연기 딱! (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE1KcDBxMVd3UzVxdlRoRFNLRGJpZk0yLW9yOW5yU2ZiQ0w5TlZMVkUzNEFGS0lyVDNFeVZjYlIwSlkyTVRKZ09SLVoyTHduY2FxN3pMMUd6aFd6T2hDbjM5RElPbHpnamg3QzhzbTN6bWUyaTJ1ZGY3bktVRQ?oc=5
-- 영어 인터뷰 감탄 강소라, 영유도 안 갔지만 할리우드 영화로 본업 복귀 (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE1DbzRCWi04UHJ2TWp1SF9ISU8xdF9OM1FiNDFzNHJ6VEhUTm91a3h0T28tUnlWWGhGS29MeXNqUjQzcEtvb2p6OEZfRjhIdWE3QzhCbl92ekFwRWwtNWFhSi0wYnh2RERLSzV3YlBxN3BwWGVHQm55amZEQQ?oc=5
-- 한효주·공명 ‘너의 그라운드’ 2회 시청률 1.1% (제주교통복지신문) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQT3F5UXRSc0JLXzhmQkpoT3dJWEdtbVR3MXc5cUV1dk9ibDhDZDhVOGdYcFpiRzNfcW9KMXNuM2RPVmdCSlNjY1p0V2dVa3hPaGRXUTlwTGh1SGdpN1RiMQ?oc=5
-- '굿파트너2' 17.5%인데…한효주·공명 '너의 그라운드' 2회만에 1.1% [N시청률] (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTE43YWVVal9XUmU4RFRvbDVOOC1HVEhieXFoZUhuZHNtTDlibG5WeWUzSnIzSWFuNWV3aHRhcG1sVERUa0gyYTFRNGx0SmY1TUhGbldpMmJzNnRUR2Q5djNhOA?oc=5

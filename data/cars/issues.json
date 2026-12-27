@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-27T15:08:47.389711+09:00",
+ "updated": "2026-12-27T16:02:44.514206+09:00",
  "car": [
   {
    "name": "자율주행 택시",
-   "count": 18,
+   "count": 19,
    "items": [
+    {
+     "title": "밤 10시 강남서 부르는 자율주행 택시…호출 앱 3개로 늘어난다",
+     "link": "https://biz.heraldcorp.com/article/10980946?ref=naver",
+     "t": "2026-12-27T15:58:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
     {
      "title": "강남 심야 자율주행 택시, 더 많은 앱으로 호출 가능…카카오T·셔클·티...",
      "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238468",
@@ -28,19 +34,19 @@
      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127240",
      "t": "2026-12-27T13:04:00+09:00",
      "by": "bbsi.co.kr"
-    },
-    {
-     "title": "'강남 심야 자율주행 택시' 28일부터…거리 상관없이 4,800~6,500원",
-     "link": "https://biz.sbs.co.kr/article_hub/20000355118?division=NAVER",
-     "t": "2026-12-27T11:59:00+09:00",
-     "by": "biz.sbs.co.kr"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 27,
+   "count": 28,
    "items": [
+    {
+     "title": "현대차 창립 59주년, 정의선의 시선은 '넥스트 60년'",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010590",
+     "t": "2026-12-27T15:52:00+09:00",
+     "by": "asiatoday.co.kr"
+    },
     {
      "title": "\"실험은 끝났다\"…CES 달구는 로보택시 전쟁, 현대차도 가세",
      "link": "https://www.edaily.co.kr/News/Read?newsId=01607206645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -64,19 +70,19 @@
      "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065583567947323",
      "t": "2026-12-27T12:30:00+09:00",
      "by": "thedrive.co.kr"
-    },
-    {
-     "title": "현대차·카카오·티머니, 심야 자율주행 택시 호출 '3파전'",
-     "link": "https://news.tf.co.kr/read/life/2405519.htm",
-     "t": "2026-12-27T11:16:00+09:00",
-     "by": "tf.co.kr"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 26,
+   "count": 27,
    "items": [
+    {
+     "title": "하이브리드차 8.3% 오를 때 전기차 1.0%↓…판매도 엇갈려",
+     "link": "https://www.news2day.co.kr/article/20261227500028",
+     "t": "2026-12-27T15:38:00+09:00",
+     "by": "news2day.co.kr"
+    },
     {
      "title": "황운하, 전기차 정비 인프라 확충 논의…\"정비 사각지대 해소해야\"",
      "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119941",
@@ -100,12 +106,6 @@
      "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005992608",
      "t": "2026-12-27T10:48:00+09:00",
      "by": "mbnmoney.mbn.co.kr"
-    },
-    {
-     "title": "현대차·기아·테슬라 엇갈린 가격 전략…하이브리드 오르고 전기차 내...",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114909",
-     "t": "2026-12-27T10:06:00+09:00",
-     "by": "kizmom.com"
     }
    ]
   },
@@ -221,8 +221,26 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 20,
+   "count": 21,
    "items": [
+    {
+     "title": "키우던 개 끈 오토바이 에 묶고 달린 67세 ‘위험한 산책’…“미필적 고...",
+     "link": "https://www.dt.co.kr/article/12102550?ref=naver",
+     "t": "2026-12-27T15:36:00+09:00",
+     "by": "dt.co.kr"
+    },
+    {
+     "title": "정읍 고물상서 불…폐 오토바이 200대 등 소실",
+     "link": "https://www.yna.co.kr/view/AKR20261227042100055?input=1195m",
+     "t": "2026-12-27T15:29:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "정읍 태인면 고물상서 화재…폐 오토바이 200대 소실",
+     "link": "https://www.news1.kr/local/jeonbuk/6399468",
+     "t": "2026-12-27T15:19:00+09:00",
+     "by": "news1.kr"
+    },
     {
      "title": "천안 태양 오토바이 , 12년째 이어온 이웃사랑…올해도 따뜻한 나눔",
      "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119887",
@@ -234,24 +252,6 @@
      "link": "https://www.kyeonggi.com/article/20261227580011",
      "t": "2026-12-27T12:57:00+09:00",
      "by": "kyeonggi.com"
-    },
-    {
-     "title": "반려견 오토바이 에 묶고 운전한 60대 견주 벌금형",
-     "link": "https://www.mk.co.kr/article/12243507",
-     "t": "2026-12-27T12:42:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "오토바이 에 줄 매달아 '질질'…반려견 학대 견주 결국",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270033&t=NN",
-     "t": "2026-12-27T12:04:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "반려견 발바닥 벗겨질 때까지 오토바이 로 질질…견주 벌금 60만 원",
-     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238447",
-     "t": "2026-12-27T11:39:00+09:00",
-     "by": "mbn.mk.co.kr"
     }
    ]
   }

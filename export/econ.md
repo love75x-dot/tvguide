@@ -1,46 +1,44 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-27 15:08 (한국 시간)
+갱신: 2026-12-27 16:02 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 37곳)
-   - 民 충주지역위, 공공기관· 철도 사업 미반영 비판 https://www.inews365.com/news/article.html?no=949437
-   - 예천군, 도로 망 확충하고 교통비 부담 낮췄다… 군민 이동권 확대 https://www.imaeil.com/page/view/2026122712100462639
-   - 광주시, 성남~장호원 자동차전용 도로 진출입 램프 개통 태전교차로 교통... https://www.asiatoday.co.kr/kn/view.php?key=20261227010010447
-2. **부동산 호재** (언론사 11곳)
+1. **도로·교통·철도 호재** (언론사 38곳)
+   - 안양 경부선 철도 지하화, 국가 종합계획 반영 확정…‘16년 숙원’ 본격... https://www.kgnews.co.kr/news/article.html?no=925179
+   - 지역 격차 줄인다…진주시, 대중교통 체계 개편 https://www.newsgn.com/news/articleView.html?idxno=593281
+   - 부산 노포~양산 북정 도시 철도 31일 개통…7개 역 25분 연결 https://www.thepowernews.co.kr/view.php?ud=20261226055852455361d72a7352_7
+2. **부동산 호재** (언론사 12곳)
+   - 대구 지산·범물·성서·칠곡 등 18개 택지지구 재정비 시동 https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095642
+   - 20년 넘은 대구 택지 18곳 '한꺼번에' 정비한다 https://www.hankookilbo.com/news/article/A2026122715240001256?did=NA
    - 인허가·서류 준비에 막힌 임대주택 착공…LH 경기북부, 사업장별 지원... https://www.kgnews.co.kr/news/article.html?no=925118
-   - 대구시, 지산·범물 등 18개 택지지구 정비 본격 https://www.kbsm.net/news/view.php?idx=547630
-   - ‘3일 컷’…송파구, 마천2구역 재개발 조합설립인가 3일 만에 처리 https://www.munhwa.com/article/11641455?ref=naver
-3. **정책브리핑** (언론사 15곳)
-   - 비대면진료, 이렇게 이용하세요 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795413&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-27&endDate=2026-12-27&srchWord=&period=
-   - 전국 7개 지역 4개 국도사업, 29일부터 순차 개통 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795420&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-27&endDate=2026-12-27&srchWord=&period=
-   - '26년 대한민국 최우수 건축행정 지방정부"경상남도·대구광역시" https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795419&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-27&endDate=2026-12-27&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 33곳)
-   - 경남도, 내년 혼인지원금·아동기본수당 신설 및 확대 https://www.metroseoul.co.kr/article/20261227500213
-   - 경북도·시군, 물가 안정·고유가 지원 성과…특교세 28억5000만원 확보 https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095609
-   - 靑 "'모두의 AI' 연말정산 기능 도입 늦어져…독자기술 유무, 핵무기 보... https://www.ajunews.com/view/20261227144537868
-5. **한은** (언론사 35곳)
-   - ' 금리 인상' 문구는 없어도…한은, 내년에도 통화긴축 기조 전망 https://www.mt.co.kr/economy/2026/12/27/2026122710252050014
-   - 조국 "한은은 '서울'은행 아니다"…지방 이전 반발에 일침 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612270048&t=NN
-   - 한은 "내년 물가·금융안정 고려해 기준금리 결정" https://www.daejonilbo.com/news/articleView.html?idxno=2323362
-6. **금리** (언론사 26곳)
-   - ' 금리 인상' 문구는 없어도…한은, 내년에도 통화긴축 기조 전망 https://www.mt.co.kr/economy/2026/12/27/2026122710252050014
-   - 내년 서울 분양 50% 늘지만 “변수는 금리 ” https://www.mk.co.kr/article/12243539
-   - 자영업자 빚 1100조 육박… 금리 인상에 이자 '시한폭탄' http://www.hansbiz.co.kr/news/articleView.html?idxno=898552
-7. **집값** (언론사 20곳)
+3. **정책브리핑** (언론사 1곳)
+   - 반디돌봄센터 찾은 강유정 장관, "예술인들 마음 놓고 자녀 맡길 수 있도록 시설과 서비스 지속 개선할 것" https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795412&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-26&endDate=2026-12-26&srchWord=&period=
+4. **월급·생활 속 경제** (언론사 32곳)
+   - 고금리·고물가에 짓눌린 세계 집값⋯실질 가격 16분기째 내리막 https://www.etoday.co.kr/news/view/2665496
+   - 인천시, 지방물가 안정관리 3년 연속 최고 등급…특교세 6억 원 확보 http://www.inews24.com/view/9992232
+   - 비정규직 월급 , 정규직의 절반… 노동시장 양극화 심화 https://www.viva100.com/article/20261227500433
+5. **집값** (언론사 22곳)
+   - 고 금리 ·고물가에 짓눌린 세계 집값⋯실질 가격 16분기째 내리막 https://www.etoday.co.kr/news/view/2665496
+   - [2026 울산 경제 결산 ⑤·끝] 비수도권 집값 1위… 웃는 집주인, 한숨 ... https://www.iusm.co.kr/news/articleView.html?idxno=1072016
    - [속보]서울 집값, 하락 전망 확대 https://magazine.hankyung.com/business/article/202612273970b
-   - '집값 하락 소리도 안 들려'…'조용한 하락장' 경고한 까닭 https://www.hankyung.com/article/202612273887i
-   - 서울 집값, 강남부터 꺾였다…하락 전망 급증 https://www.financialpost.co.kr/news/articleView.html?idxno=308942
-8. **아파트** (언론사 17곳)
-   - 서울 아파트 값 상승폭 4개월 연속 둔화 http://www.seouleconews.com/news/articleView.html?idxno=95894
-   - 10대 건설사, 올해 아파트 공급 목표의 65% 그쳐… 내년 물량도 안갯속 https://www.hankookilbo.com/news/article/A2026122710060002156?did=NA
-   - 포항 아파트 시장 장기 침체… 매매 · 전세 동반 하락 지속 https://www.hidomin.com/news/articleView.html?idxno=735515
-9. **자영업자** (언론사 13곳)
-   - 내수 한파에 저소득 자영업자 빚 '역대 최대' https://www.ajunews.com/view/20261227143650862
-   - 자영업자 빚 1100조 육박… 금리 인상에 이자 '시한폭탄' http://www.hansbiz.co.kr/news/articleView.html?idxno=898552
-   - 자영업자 빚 1100조 육박···6할이 다중채무 https://www.seoulfn.com/news/articleView.html?idxno=646910
-10. **피해 지원금** (언론사 8곳)
-   - 대전 서구, 고유가 피해 지원금 집행 우수 지자체 선정…특교세 1억원 확... https://www.ccdn.co.kr/news/articleView.html?idxno=1119956
-   - 태백시, 지역사랑상품권·고유가 피해 지원금 운영 '우수 지방정부' https://www.mbceg.co.kr/post/143336
-   - 시흥시, 고유가 피해 지원금 498억 원 지급…특교세 확보 http://www.hansbiz.co.kr/news/articleView.html?idxno=898548
+6. **아파트** (언론사 20곳)
+   - 내년 민간 아파트 분양 18만6461채 전망…올해 실적보다 3.5% 감소 https://www.donga.com/news/Economy/article/all/20261227/135271412/1
+   - 서울 아파트 값 0.22% 올라…올해 들어 최저치 기록 https://www.jasm.co.kr/news/view/329238/?sc=Naver
+   - 강남도 버티지 못했다…서울 아파트 값 상승률 올해 최저 https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065590051834706
+7. **금리** (언론사 19곳)
+   - 자영업자 빚 1100조 눈앞… 금리 0.25%p 오르면 이자 1.9조↑ http://www.inews24.com/view/9992275
+   - [주간 금시세] 순금 한 돈 68만6000원…美 금리 인상 우려에 1.01% 하락 https://www.thefairnews.co.kr/news/articleView.html?idxno=98966
+   - 고 금리 ·고물가에 짓눌린 세계 집값⋯실질 가격 16분기째 내리막 https://www.etoday.co.kr/news/view/2665496
+8. **공공기관** (언론사 15곳)
+   - "금융중심지 하나일 이유 없다"…김성주, 2차 공공기관 이전 반발에 반... http://www.jeonmin.co.kr/news/articleView.html?idxno=452919
+   - 달성군, 새마을금고중앙회 등 공공기관 4곳 유치 총력 https://www.idaegu.co.kr/news/articleView.html?idxno=569540
+   - [위클리퍼블릭] '공공기관 이전에 기관·지역 희비 교차…공무원 노동계... https://www.public25.com/news/articleView.html?idxno=60982
+9. **한은** (언론사 17곳)
+   - 한은, 2027년 물가 목표 상회 전망…주택·가계부채 주시 https://www.news2day.co.kr/article/20261227500030
+   - 한은 "내년 기준금리 , 물가·성장·금융안정 상황 종합해 결정" https://www.nocutnews.co.kr/news/6627467?utm_source=naver&utm_medium=article&utm_campaign=20261227151851
+   - 한은, 2년 뒤 경제전망 석 달 앞당겨 매년 8월 발표 https://www.sedaily.com/article/20131297?ref=naver
+10. **새해** (언론사 15곳)
+   - 송구영신(送舊迎新)…2026 달라진 세모 풍경 속 새해 경제 소망 http://www.newsfc.co.kr/news/articleView.html?idxno=83464
+   - 경기도, 새해 달라지는 생활 정책 …돌봄·주거·교통 지원 확대 https://www.newsworks.co.kr/news/articleView.html?idxno=908183
+   - 경기도, 새해 달라지는 20개 생활밀착 정책 http://www.enewstoday.co.kr/news/articleView.html?idxno=2508822
 
 ## 신청 마감 임박
 - 재외공관 68곳서 청년 77명 파견 요청… 제주도, 최대 6명 추천 (마감 2027-01-07) https://www.fnnews.com/news/202612271429385857
@@ -50,33 +48,33 @@
 - 부산 기장군, 전 군민에 30만원 지급... 내년 2월 1일부터 신청 (마감 2027-04-02) http://www.newskr.kr/news/articleView.html?idxno=109272
 
 ## 최근 24시간 소식
-- 대전 서구, 고유가 피해 지원금 집행 우수 지자체 선정…특교세 1억원 확... (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119956
-- 영동은 조직개편, 옥천은 직렬 다변화, 보은은 성과 보상… 새해 인사 ... (inews365.com) https://www.inews365.com/news/article.html?no=949556
-- HD현대중공업, 문화나눔 대상 확대…보훈가족·소방공무원까지 지원 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=518079
-- 보건의료 AI 확산, 건강격차 심화 우려…'건강 형평성' 고려해야 (ggmedinews.com) http://www.ggmedinews.com/news/articleView.html?idxno=7171
-- 청와대 AI수석 "독자적 AI 모델 유무, 핵무기 보유 여부에 맞먹는 차이" (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238474
-- 트럼프의 남미 우파연대 '흔들'…경제난·치안 악화에 민심 이반 (yna.co.kr) https://www.yna.co.kr/view/AKR20261227038800009?input=1195m
-- 김성주 “금융중심지, 하나일 이유 없어… 서울-부산-전북 연결해야” (viva100.com) https://www.viva100.com/article/20261227500422
-- 청년 지원 넓히고 돌봄시설 늘린다...새해 경기도 생활 정책 무엇이 달라... (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=925263
-- 삼양사, 식품 부산물로 자동차 소재 개발…고부가가치 사업 확대 (etoday.co.kr) https://www.etoday.co.kr/news/view/2665099
-- 인천시-수출입은행, 첨단산업 투자·일자리 창출 위해 ‘3조원’ 금융자... (kyeongin.com) https://www.kyeongin.com/article/1777621
-- 인허가·서류 준비에 막힌 임대주택 착공…LH 경기북부, 사업장별 지원... (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=925118
-- [청년발언대] 보호 끝, 자립은 "아직"…자립준비청년 지원 제도, 확대 넘... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231662
-- '먹고 살기 더 힘들어 진다' 자영업자들 '이자 비명' (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355143?division=NAVER
-- 경남도, 내년 혼인 지원금 ·아동기본수당 신설 및 확대 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261227500213
-- [게임 브리프] 컴투스, 글로벌 게임개발 공모전 '컴:온' 작품 접수 外 (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=94468
-- [연합뉴스 이 시각 헤드라인] - 15:00 (yna.co.kr) https://www.yna.co.kr/view/AKR20261227038300011?input=1195m
-- [속보]서울 집값, 하락 전망 확대 (magazine.hankyung.com) https://magazine.hankyung.com/business/article/202612273970b
-- 불음주계에 뿌리 둔 태국의 석 달 금주 운동 (beopbo.com) https://www.beopbo.com/news/articleView.html?idxno=339925
-- [ 이슈 Inside] 재정난에 허리띠 졸라맨 경기도…협치로 지켜낸 42조 본예... (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=925182
-- 송파구, 마천2구역 조합설립인가 3일 만에 처리…올해 세 번째 (kmib.co.kr) https://www.kmib.co.kr/article/20261227500485
-- 내수 한파에 저소득 자영업자 빚 '역대 최대' (ajunews.com) https://www.ajunews.com/view/20261227143650862
-- 홈플러스 영업 중단 한 달…입점업체 2000여곳도 경영 불안 장기화 (ajunews.com) https://www.ajunews.com/view/20261227144838882
-- 경북도·시군, 물가 안정·고유가 지원 성과…특교세 28억5000만원 확보 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095609
-- 서울 아파트 값 상승폭 4개월 연속 둔화 (seouleconews.com) http://www.seouleconews.com/news/articleView.html?idxno=95894
-- '9천피' 불장에 너도나도 만들던 자녀 주식계좌…증시 폭락에 66% 급감 (hankyung.com) https://www.hankyung.com/article/2026122739537
-- 포항 제조업 경기전망 소폭 개선…기업 64.3% '수비 경영' (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=565895
-- 民 충주지역위, 공공기관· 철도 사업 미반영 비판 (inews365.com) https://www.inews365.com/news/article.html?no=949437
-- 세종 직장인, 만족도 높아졌지만…부당처우 경험도 22% (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2323337
-- 400만원대 스키 탄 김주애…디올 점퍼·까르띠에 시계 이은 명품 행보 (donga.com) https://www.donga.com/news/Politics/article/all/20261227/135271120/1
-- ' 금리 인상' 문구는 없어도…한은, 내년에도 통화긴축 기조 전망 (mt.co.kr) https://www.mt.co.kr/economy/2026/12/27/2026122710252050014
+- [대구소식]대구시, 신천좌안 하단도로 낙석위험 해소 정비 추진 등 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186715
+- 빚 1100조 짊어진 자영업자⋯저소득 연체율 10년만에 '최고' (etoday.co.kr) https://www.etoday.co.kr/news/view/2665476
+- 하이브리드차값 오르고 전기차값 내렸다 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3460955
+- KB금융, 11월까지 생산적금융 25조 공급…연간 목표 153% 달성 (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103912
+- [정유신의 핀테크스토리]비트코인을 위협하는 기술, 비트코인을 진화시... (etnews.com) https://www.etnews.com/20261227000055
+- 정세영 분당서울대병원 정보화실장 “AI 전환의 정석 만들겠다” (etnews.com) https://www.etnews.com/20261223000202
+- 첫 ‘리더급 국가과학기술자’ 17명 중 4명 대덕특구서 배출 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261227010009008
+- [단독] 前 IMF 수석 로고프 “원화 여전히 10% 이상 저평가⋯AI 거품 붕괴... (etoday.co.kr) https://www.etoday.co.kr/news/view/2665514
+- "금융중심지 하나일 이유 없다"…김성주, 2차 공공기관 이전 반발에 반... (jeonmin.co.kr) http://www.jeonmin.co.kr/news/articleView.html?idxno=452919
+- '매물 늘었다더니…' 강남 밖 전월세 '3분의 1' 사라졌다 [시장톡] (hankyung.com) https://www.hankyung.com/article/2026122380816
+- 인공지능으로 변호사 없이 소송하기 어디까지 믿어도 될까 (35부) (koreaittimes.com) https://www.koreaittimes.com/news/articleView.html?idxno=160550
+- 송구영신(送舊迎新)…2026 달라진 세모 풍경 속 새해 경제 소망 (newsfc.co.kr) http://www.newsfc.co.kr/news/articleView.html?idxno=83464
+- 솔라나 ETF 30일 현금 분배…스테이킹 수익과 별개 (coinreaders.com) http://coinreaders.com/281454
+- 홍성→서울 120분→41분…서해안 KTX 기본계획 확정 (tjb.co.kr) https://www.tjb.co.kr/news05/bodo/view/id/107694
+- "엄마, 병원비 보험금 다 청구했어?"…실손보험 확 달라진다 (fnnews.com) https://www.fnnews.com/news/202612270918405559
+- 경기도, 새해 달라지는 생활 정책 …돌봄·주거·교통 지원 확대 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=908183
+- "가격 올려도 산다" 버릇된 기업들…美 '3%대 고 물가 ' 고착 우려 (mt.co.kr) https://www.mt.co.kr/world/2026/12/27/2026122711112292450
+- 자영업자 빚 1100조 눈앞… 금리 0.25%p 오르면 이자 1.9조↑ (inews24.com) http://www.inews24.com/view/9992275
+- 실업 입성한 '탁구 신동' 이승수 "올림픽 금메달 두 개 따야죠" (yna.co.kr) https://www.yna.co.kr/view/AKR20261227042700007?input=1195m
+- ‘국민배당’ 군불 때는 與… “미래기금으로 설 전 지급도 가능” (sedaily.com) https://www.sedaily.com/article/20131304?ref=naver
+- [주간 금시세] 순금 한 돈 68만6000원…美 금리 인상 우려에 1.01% 하락 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=98966
+- 이해민 靑 수석 “AI는 안보자산…독자기술 유무, 핵 보유만큼 격차” (dt.co.kr) https://www.dt.co.kr/article/12102553?ref=naver
+- 달성군, 새마을금고중앙회 등 공공기관 4곳 유치 총력 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=569540
+- 21세 초임하사관에게 월 51만원 계약?…종신보험 불완전판매 주의 (segye.com) https://www.segye.com/newsView/20261227507160?OutUrl=naver
+- [이번주 증시] 마지막 주 3거래일…미중 반도체 갈등·배당락 '주목' (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103911
+- 안양 경부선 철도 지하화, 국가 종합계획 반영 확정…‘16년 숙원’ 본격... (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=925179
+- 국토부 '서해안 KTX' 기본계획 확정…2035년 홍성-서울 41분 (news1.kr) https://www.news1.kr/local/daejeon-chungnam/6399488
+- 20년 넘은 대구 택지 18곳 '한꺼번에' 정비한다 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122715240001256?did=NA
+- [위클리퍼블릭] '공공기관 이전에 기관·지역 희비 교차…공무원 노동계... (public25.com) https://www.public25.com/news/articleView.html?idxno=60982
+- '5억' 들고 은퇴했는데…"74세부터 잔고 0원" 섬뜩한 경고 (hankyung.com) https://www.hankyung.com/article/2026122740207

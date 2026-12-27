@@ -1,23 +1,26 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-27 15:08 (한국 시간)
+갱신: 2026-12-27 16:02 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 39건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
-- **독감** (질환·증상, 기사 24건)
+- **독감** (질환·증상, 기사 22건)
 - **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
 - **단백질** (영양제, 기사 7건)
 - **염증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 효능
-- **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 에 좋은, 효능
 - **면역력** (질환·증상, 기사 6건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은
+- **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **다이어트** (운동·생활, 기사 5건)
 - **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
-- **콜레스테롤** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용, 효능
 - **노로바이러스** (질환·증상, 기사 4건)
 - **유산균** (영양제, 기사 4건)
-- **걷기** (운동·생활, 기사 3건) · 많이 다룬 방향: 효능
+- **콜레스테롤** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 에 좋은
 - **당뇨** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용
+- **대장암** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 먹는 법
 
 ## 최근 24시간 건강 소식
+- 단국대병원 이정배 교수, 노동자 건강권 지킨 공로 대통령표창 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1119993
+- “찌개 하나에 다 같이 숟가락 넣어 먹는데”…한국인들 ‘이 암’ 위험... (sedaily.com) https://www.sedaily.com/article/20131300?ref=naver
+- [진료실에서] 독감 을 조심합시다 (idaegu.com) https://www.idaegu.com/news/articleView.html?idxno=667969
 - 독감 유행·노로바이러스 확산… 고양시, 겨울철 감염병 대응 강화 (kyeonggi.com) https://www.kyeonggi.com/article/20261227580160
 - 먹고 마실 일 많은 연말, 당뇨병 환자가 지킬 4가지 수칙 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402452.html
 - 불음주계에 뿌리 둔 태국의 석 달 금주 운동 (beopbo.com) https://www.beopbo.com/news/articleView.html?idxno=339925
@@ -45,6 +48,3 @@
 - 건국의대 김주원 교수 연구 팀 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=944277
 - 영천시의회, 역사문화자산·어르신 복지 개선 정책 연구 강화 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=735483
 - 메르스 완치자 혈액서 찾은 치료 항체, 2029년 임상시험 진입 목표 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979205
-- 아침에 잰 생물학적 나이, 저녁엔 7살 차이…노화 검사 정확도 주의 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633806
-- 송혜교의 아침 관리법은 요가와 쿨링팩…실제 효과는? [노화설계] (donga.com) https://www.donga.com/news/Health/article/all/20261224/135256002/2
-- "햇빛이 혈당 관리에도 도움 된다고?"… 겨울철 햇빛 쬐기 좋은 시간은 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71912

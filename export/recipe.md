@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-27 15:08 (한국 시간)
+갱신: 2026-12-27 16:02 (한국 시간)
 ## 지금 뜨는 요리
 - **김치찌개** (편스토랑)
 - **제육볶음** (편스토랑)
@@ -7,8 +7,8 @@
 - **봄동비빔국수** (나 혼자 산다)
 
 ## 최근 방송·유튜브 레시피 기사
+- 안성재, ‘흑백 요리 사3’ 공개 앞두고 7개월만 복귀…“지금부터가 중요... (isplus.com) https://isplus.com/article/view/isp202612270080
 - 안성재, ‘흑백 요리 사3’ 공개 앞두고 유튜브 복귀…반응 어땠나[스경X... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612271028003?pt=nv
-- 안성재, '흑백 요리 사3' 공개 전 유튜브 복귀⋯"책임감 있는 모습 보일 것... (etoday.co.kr) https://www.etoday.co.kr/news/view/2665417
 - 29CM, '29 스타일 레시피 ' 가을·겨울 소개 상품 거래액 86%↑ (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792684
 - 나혼자산다, 덩어리즈 봄동비빔국수 #나혼산 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612260070
 - 김신영, 할머니 레시피 로 봄동전&수정과 준비...빗소리에 맛도 두 배 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792618

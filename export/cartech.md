@@ -1,30 +1,30 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-29 06:08 (한국 시간)
+갱신: 2026-12-29 07:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 71곳)
+1. **자율주행** (언론사 69곳)
    - [글로벌 차(車) 재편] 샤오펑, AI 칩 제니스로 2027년 B2B·L4 자율주행 ... https://www.g-enews.com/view.php?ud=2026122905240380492bd56fbc3c_1
    - 경기도교육청, ' 자율주행 교육 수료식·대회' 성료…특성화고 자율주행 ... https://www.cstimes.com/news/articleView.html?idxno=733593
    - ' 자율주행 선점' 글로벌 레이스… 현대차도 추격 '가속 페달' https://www.mt.co.kr/industry/2026/12/29/2026122819520843854
-2. **반도체** (언론사 32곳)
+2. **현대차** (언론사 31곳)
+   - ［자동차 인사이드］ 현대차 체코 공장, 순이익 60% 급감…전기차 3종 생... https://www.g-enews.com/view.php?ud=202612290649544592bd56fbc3c_1
+   - 실적 우려에 꺾인 현대차…반등 열쇠는 '로봇·SDV' https://www.newsis.com/view/NISX20261228_0003926454
+   - 매출 300조인데 이익은 내리막…현대차·기아, 내년 수익성 회복 시험대 https://www.ajunews.com/view/20261228171212751
+3. **반도체** (언론사 30곳)
    - 2027년 반도체·배터리·조선 ‘맑음’… 車·철강·석유화학 ‘흐림’ https://www.segye.com/newsView/20261228513571?OutUrl=naver
    - 나우로보틱스, 국산 AI 반도체 기반 피지컬 AI 개발 성과 공개… 산업용... https://www.irobotnews.com/news/articleView.html?idxno=50315
    - [뉴스이슈&비즈] 반도체만 웃는 한국 산업…철강·석화는 4년째 '흐림' http://www.issuenbiz.com/news/articleView.html?idxno=83085
-3. **현대차** (언론사 31곳)
-   - 매출 300조인데 이익은 내리막…현대차·기아, 내년 수익성 회복 시험대 https://www.ajunews.com/view/20261228171212751
-   - ' 자율주행 선점' 글로벌 레이스… 현대차도 추격 '가속 페달' https://www.mt.co.kr/industry/2026/12/29/2026122819520843854
-   - [글로벌 차(車) 재편] 현대차 ·토요타·폭스바겐, 중국서 40% 급감하자 ‘... https://www.g-enews.com/view.php?ud=2026122821183646292bd56fbc3c_1
-4. **전기차** (언론사 25곳)
+4. **전기차** (언론사 24곳)
+   - ［자동차 인사이드］ 현대차 체코 공장, 순이익 60% 급감…전기차 3종 생... https://www.g-enews.com/view.php?ud=202612290649544592bd56fbc3c_1
    - "중국發 전기차 쓰나미 넘으려면…직접 보조금 ·상계관세 총동원해야"[만... https://www.edaily.co.kr/News/Read?newsId=01790886645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
    - 中 전기차 공세에 밀린 美 포드…독일 자동차 생산 100년 만에 접는다 https://www.dailian.co.kr/news/view/1732751/?sc=Naver
-   - 전기차에 밀리는 수입 내연기관차…가솔린 점유율 7%대로 https://www.gpkorea.com/news/articleView.html?idxno=150046
 5. **로봇** (언론사 22곳)
+   - 실적 우려에 꺾인 현대차…반등 열쇠는 '로봇·SDV' https://www.newsis.com/view/NISX20261228_0003926454
    - 휴머노이드 로봇 끼임 사고는 어떻게 막지…안전지침 나왔다 https://www.nocutnews.co.kr/news/6628167?utm_source=naver&utm_medium=article&utm_campaign=20261229060012
    - 휴머노이드 로봇, 안전 확보 땐 펜스 없이 노동자 협업 허용 https://www.etoday.co.kr/news/view/2666006
-   - 정부, 국제표준에 앞서 휴머노이드 로봇 안전가이드 마련 https://www.yna.co.kr/view/AKR20261228136600003?input=1195m
-6. **BYD** (언론사 18곳)
-   - BYD, 中 차량 300만대에 도심 자율주행 SW 무료로 푼다 https://www.chosun.com/economy/auto/2026/12/29/AXFPLLPPHJGFDKFNUU5V2FECNA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+6. **주행 보조** (언론사 9곳)
    - BYD, '신의 눈 C' 도심 주행 보조 평생 무료···300만명 대상 OTA 배포 http://www.enewstoday.co.kr/news/articleView.html?idxno=2509374
-   - [車업계 이모저모] 글로벌 안전 평가 휩쓴 현대차 그룹·폭스바겐…BYD는... http://www.bizwnews.com/news/articleView.html?idxno=156733
+   - 비야디 “도심 주행 보조 공짜”…과금 부담 커지는 현대차 https://www.khan.co.kr/article/202612282048025
+   - BYD, 300만대에 도심 주행 보조 무료 적용… 中서 OTA 배포 https://it.chosun.com/news/articleView.html?idxno=3000000004300
 
 ## 지금 화제인 차
 - **렉스턴** 기사 9건 · 판매 1위
@@ -51,71 +51,71 @@
    - 라이더유니온 “천룡인 아파트 전국 263곳···몇몇 고급아파트 유별난... https://weekly.khan.co.kr/article/202612281554001
 
 ## 지금 IT 이슈
-1. **유출** (언론사 70곳)
+1. **유출** (언론사 63곳)
    - 삼성 갤럭시 스튜디오 헤드폰 유출…에어팟 맥스 대신 소니 WH-1000XM6 닮... https://www.wikitree.co.kr/articles/1187142
    - 정보 유출 넘어 직접 자산 탈취…해커들, 가상자산거래소 노린다 https://news.mtn.co.kr/article/2026122823252092434
    - 면허ㆍ징계 정보 까지 유출 한 의협 "사과문으로 끝낼 일 아냐" http://www.newsmp.com/news/articleView.html?idxno=260204
 2. **보안** (언론사 27곳)
+   - [초점] 안랩 AI 플러스, 160분 보안 조사 16분으로 끝낸다 https://www.itdaily.kr/news/articleView.html?idxno=243951
+   - 선관위 특검, ' 보안 관리 부실 은폐' 선관위 직원 2명 구속영장 청구 http://www.yonhapnewstv.co.kr/news/MYH20261229064903hp7
    - 국내 클라우드 업계 잇단 침해사고…보안 역량·책임 체계 시험대 https://it.chosun.com/news/articleView.html?idxno=3000000004294
-   - 건강검진처럼, AI로 꾸준한 보안 인증관리…"비용·인력 40% 절감 가능" https://www.mt.co.kr/future/2026/12/29/2026122701251191599
-   - AI 해킹 공포 엄습...사이버 보안 투자 확대 https://biz.sbs.co.kr/article_hub/20000355454?division=NAVER
-3. **반도체** (언론사 24곳)
-   - 트럼프 반도체 수출 통제 주장에 반박…중국 무역·투자 실적 도마 https://www.tokenpost.kr/news/economy/461465
-   - 2027년 반도체·배터리·조선 ‘맑음’… 車·철강·석유화학 ‘흐림’ https://www.segye.com/newsView/20261228513571?OutUrl=naver
-   - 삼성전자·SK하이닉스, 호남 반도체 입주협약 내달 7일 추진 http://www.inews24.com/view/9992752
+3. **반도체** (언론사 25곳)
+   - [2027 산업전망①] 반도체 , 메모리만 2조달러 …'피크' 우려는 여전 https://news.einfomax.co.kr/news/articleView.html?idxno=4451591
+   - 강달러 다시 고개…美 반도체 규제·쿠바 공습 엔화 5개월 최저 https://www.thefairnews.co.kr/news/articleView.html?idxno=99159
+   - [2027 대전망] 반도체 호황에도 내년 경제성장률 '둔화' 무게 https://news.dealsitetv.com/articles/180496
 4. **배재규 한투운용** (언론사 8곳)
    - [마켓H] 'ETF 아버지' 배재규, 한투운용 대표 5연임 내정 http://www.hansbiz.co.kr/news/articleView.html?idxno=899068
    - 배재규 한투운용 대표 5연임 내정…ACE ETF 성장세 이어간다 https://www.econovill.com/news/articleView.html?idxno=762524
    - 배재규 한투운용 사장 5연임 눈앞…35조 펀드 떼고 ETF 승부수 https://www.kukinews.com/article/view/kuk202612280179?mtm_campaign=naver
-5. **비서** (언론사 15곳)
+5. **새해** (언론사 15곳)
+   - "새해 여유자금 여기로"…고금리 파킹통장 출시 잇달아 https://www.newsis.com/view/NISX20261228_0003926389
+   - 새해 첫주부터 AA급 공모채 러시…대기업·증권사 최대 6조 육박 https://www.yna.co.kr/view/AKR20261228146100008?input=1195m
+   - "올해 쓴 돈, 내년에 모을 돈"…금융 서비스 로 새해 준비 https://view.asiae.co.kr/article/2026122816291286081
+6. **비서** (언론사 15곳)
+   - [2027 산업전망④] 네카오·통신3사, 2027년 ' AI 비서' 대전 https://news.einfomax.co.kr/news/articleView.html?idxno=4451592
    - '저렴한 요금제' 찾아달랬더니…통신3사 중 한 곳에 몰렸다 [ AI 비서 실력... https://www.hankyung.com/article/202612285615g
-   - 장난감 구매부터 식당 예약까지…쏟아지는 AI 비서 써보니 https://www.mt.co.kr/tech/2026/12/29/2026121810462387867
-   - 스마트폰 쥔 업체가 AI 비서 시장도 쥔다? https://www.chosun.com/economy/tech_it/2026/12/29/M6HLY7J3ZNAZLNKSHQPWF32I4I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-6. **모두** (언론사 15곳)
-   - SKT·카카오, '모두의 AI ' 손본다...전화 처리 용량 4배로 늘리고 예약 ... https://www.insight.co.kr/news/587625
-   - 靑 “모두의 AI , 해외 AI 대체 목적 아냐… 격차 방지할 것” https://www.kmib.co.kr/article/20261228501771
-   - 靑, '모두의 AI ' 성능 논란에 개선 약속…유료화도 검토 http://www.4th.kr/news/articleView.html?idxno=2125078
+   - "싼 요금제 찾아줘" AI 에 물었더니…1~5위 전부 '이 회사' [ AI 비서 실력고... https://www.hankyung.com/article/202612285615g
 
 ## 최근 자동차·오토바이 소식
-- 美 세액공제 ‘뚝뚝’⋯ K배터리 ‘ 보조금 절벽’ 우려 (viva100.com) https://www.viva100.com/article/20261228500855
-- 현대 차, 美 충돌 안전평가 3년 연속 최다 수상 (segye.com) https://www.segye.com/newsView/20261228513581?OutUrl=naver
-- 매출 300조인데 이익은 내리막…현대차·기아, 내년 수익성 회복 시험대 (ajunews.com) https://www.ajunews.com/view/20261228171212751
-- [2027 K- 자동차 , 성장의 해법] ② 현대차그룹, 한국을 미래차 제조 허브... (newspim.com) https://www.newspim.com/news/view/20261224000540
-- 9000선 찍고 반토막 난 코스피…내년 ‘삼전닉스’ 뒤이을 주도주는 (kukinews.com) https://www.kukinews.com/article/view/kuk202612280153?mtm_campaign=naver
-- 2027년 반도체·배터리·조선 ‘맑음’… 車·철강·석유화학 ‘흐림’ (segye.com) https://www.segye.com/newsView/20261228513571?OutUrl=naver
-- 美 50% 관세 에 건설 불황까지…생산기지·수요처 다시 짜는 K철강 [2026 산... (kukinews.com) https://www.kukinews.com/article/view/kuk202612280129?mtm_campaign=naver
-- 포드차 조립하던 현대 차…58년 뒤 美서 포드 턱밑 추격 [백서원의 나우... (dailian.co.kr) https://www.dailian.co.kr/news/view/1732669/?sc=Naver
-- [정구민의 톺아보기] CES 2027, 피지컬 AI와 AI 에이전트 상용화 경쟁 (inews24.com) http://www.inews24.com/view/9992742
-- [뉴테크] 다리 대신 바퀴 휴머노이드… 내년 승부수는 ‘안 넘어지는 로... (biz.chosun.com) https://biz.chosun.com/science-chosun/technology/2026/12/29/Z6RBQ62TFBEFNO7WET5JEEH66M/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 휴머노이드 로봇 끼임 사고는 어떻게 막지…안전지침 나왔다 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6628167?utm_source=naver&utm_medium=article&utm_campaign=20261229060012
-- [2027 생생 車산업 전망]④ 美 관세 부담 부품·타이어, 내년엔 '현지 생... (livebiz.today) https://www.livebiz.today/news/articleView.html?idxno=208118
-- [직썰 2027 전망] AI 패권 경쟁 2막…4대 그룹, 미래 산업에 승부 건다 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=158611
-- [정구민의 톺아보기] CES 2027, 주목할 만한 혁신상 9선 (inews24.com) http://www.inews24.com/view/9992746
-- 휴머노이드 로봇, 안전 확보 땐 펜스 없이 노동자 협업 허용 (etoday.co.kr) https://www.etoday.co.kr/news/view/2666006
-- 정부, 국제표준에 앞서 휴머노이드 로봇 안전가이드 마련 (yna.co.kr) https://www.yna.co.kr/view/AKR20261228136600003?input=1195m
-- 군 병원서 AI가 문진하고 로봇이 약품 나른다…내년 실증 추진 (news1.kr) https://www.news1.kr/diplomacy/defense-diplomacy/6400621
-- AI 투자 붐에 미국 11월 상품 무역적자 급증…사상 최대 (dt.co.kr) https://www.dt.co.kr/article/12102856?ref=naver
-- 의료 AI 건보 정식등재 '내년 1분기' 윤곽…복지부, 항목·기관 성과보상... (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019909
-- "중국發 전기차 쓰나미 넘으려면…직접 보조금 ·상계관세 총동원해야"[만... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01790886645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 몰려오는 로보택시, 광주시민에게 무엇이 남을까 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1798495200806725131
+- 미국 알루미늄 생산 확대…국내 소재주에 미칠 영향은? (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=518562
+- [Who Is ?] 강규환 현대IFC 대표이사 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455468
+- [더벨][현대차그룹 마더마켓 분석] 글로벌 판매 1번지 미국, 남은 퍼즐은... (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612231608445400107669
+- 현대위아, ‘피지컬 AI’ 기술 내재화…스마트 팩토리 시장 공략 속도 ... (sedaily.com) https://www.sedaily.com/article/20131866?ref=naver
+- “거기 갈 때 아닙니다”…‘라스베이거스 출장’ 막은 野 [여의도는 지... (hankyung.com) https://www.hankyung.com/article/202612286779i
+- [CES 2027] 현대차그룹, 미래차 청사진 넘어 사업화 승부…기아·모비스... (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=145086
+- ［자동차 인사이드］ 현대차 체코 공장, 순이익 60% 급감…전기차 3종 생... (g-enews.com) https://www.g-enews.com/view.php?ud=202612290649544592bd56fbc3c_1
+- 실적 우려에 꺾인 현대차…반등 열쇠는 '로봇·SDV' (newsis.com) https://www.newsis.com/view/NISX20261228_0003926454
+- 삼성전자·SK하이닉스·삼성전기, 대만과 엇갈린 '탈중국' 딜레마 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=309192
+- 폴스타4로 최대 실적 썼다? 내년 SUV·폴스타 5 ‘승부수’ 통할까 (viva100.com) https://www.viva100.com/article/20261228500728
+- 레인보우로보틱스 브랜드평판 1위…두산·LIG D&A 제쳤다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=518557
+- [미리 보는 2027]내년 이익 6조…AI가 바꾼 전자부품 성장 공식 (bizwatch.co.kr) https://news.bizwatch.co.kr/article/industry/2026/12/28/0021
+- "딱 걸렸어" 무인 가게에서 인형 60개 훔친 도둑 검거 [앵커리포트] (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612290643516457
+- [실태조사 해보니] '배달라이더 출입금지' 아파트 전국 202곳 (labortoday.co.kr) https://www.labortoday.co.kr/news/articleView.html?idxno=238453
+- 박준석 대구버스조합 이사장 "어려워도 시내버스는 시민의 발…준공영... (imaeil.com) https://www.imaeil.com/page/view/2026122218071811125
+- " 신차 보다 커진 35조 중고차 시장"… 車업계, 인증중고차 직접 판다 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000004265
+- "요즘 수입차는 다 테슬라?"… BMW ·볼보·토요타도 안 밀렸다 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/29/2026122811341289943
+- 손목시계가 수면질환 잡고 신발은 낙상 위험 읽어…‘입는 병원’의 탄... (sedaily.com) https://www.sedaily.com/article/20131875?ref=naver
+- ‘토레스 반토막’ 난 KGM, 곽재선이 판 짠 ‘렉스턴 PHEV’에 운명 걸었... (viva100.com) https://www.viva100.com/article/20261228500866
 
 ## 최근 IT 소식
-- 컴투스홀딩스, AI ·클라우드로 새 승부수…자회사 컴투스플랫폼 수익성... (consumernews.co.kr) https://www.consumernews.co.kr/news/articleView.html?idxno=771357
-- 넷마블·위메이드·넥슨 게임 즈 시총 30% 이상 증발...NHN 2배 이상↑, 크... (consumernews.co.kr) https://www.consumernews.co.kr/news/articleView.html?idxno=771464
-- 정보 보호 공시 의무화, 내년 전 상장사 확대…실효성 논란은 여전 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898714
-- 삼성E&A·대우건설 시총 3배 '쑥'...GS건설 60%, 현대·DL이앤씨·IPARK현산... (consumernews.co.kr) https://www.consumernews.co.kr/news/articleView.html?idxno=771456
-- [시선집중] 우리은행 베트남, 개인 인터넷뱅킹 영구 종료…기업은 주 1... (the-today.com) https://www.the-today.com/news/articleView.html?idxno=95855
-- 삼성 갤럭시 스튜디오 헤드폰 유출…에어팟 맥스 대신 소니 WH-1000XM6 닮... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187142
-- 트럼프 반도체 수출 통제 주장에 반박…중국 무역·투자 실적 도마 (tokenpost.kr) https://www.tokenpost.kr/news/economy/461465
-- 베네수엘라·이란 찍고 쿠바…트럼프의 ‘폭격 순례’ [글로벌 모닝 브... (sedaily.com) https://www.sedaily.com/article/20131856?ref=naver
-- 스트라이브 CEO "비트코인, 역사적 매수 기회"…2027년 회복 전망 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=725767
-- '말 몇 마디에' 아마존 AI도 뚫렸다…해킹, 봇물 터지나 (fnnews.com) https://www.fnnews.com/news/202612290401470551
-- 2027년 반도체·배터리·조선 ‘맑음’… 車·철강·석유화학 ‘흐림’ (segye.com) https://www.segye.com/newsView/20261228513571?OutUrl=naver
-- 60돌 맞은 CES 2027, 中 참전 확대에 판 커진다… AI 가전·로봇 기술 경... (biz.chosun.com) https://biz.chosun.com/it-science/ict/2026/12/29/HFL4YEAZTNE6RNLVRNIO5CMGGE/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- ‘모두아이’ 잡도리하면 똑똑해질까 [취재진담] (kukinews.com) https://www.kukinews.com/article/view/kuk202612220180?mtm_campaign=naver
-- 정보 유출 넘어 직접 자산 탈취…해커들, 가상자산거래소 노린다 (mtn.co.kr) https://news.mtn.co.kr/article/2026122823252092434
-- 국내 클라우드 업계 잇단 침해사고…보안 역량·책임 체계 시험대 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000004294
-- [제약보안 리부트②] 나만 잠가선 못 막는다… 공급망·제약 ISAC 시급 (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=337148
-- 면허ㆍ징계 정보 까지 유출 한 의협 "사과문으로 끝낼 일 아냐" (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=260204
-- [논현광장-박지민의 중국이 바꾼 가격 ] ‘중국산 메모리’ 호황의 손익... (etoday.co.kr) https://www.etoday.co.kr/news/view/2666051
-- 美 50% 관세에 건설 불황까지…생산기지·수요처 다시 짜는 K철강 [2026 산... (kukinews.com) https://www.kukinews.com/article/view/kuk202612280129?mtm_campaign=naver
-- 소니 바짝 추격…삼성, 초고화소 이미지센서 최대 규격으로 양산 [biz-플... (sedaily.com) https://www.sedaily.com/article/20131864?ref=naver
+- [2027 산업전망③] IT 세트·부품, 칩플레이션으로 수요 둔화…폴더블은... (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451584
+- [2027 산업전망④] 네카오·통신3사, 2027년 ' AI 비서' 대전 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451592
+- [2027 산업전망⑩] 제약바이오, 옥석 가리기의 해 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451586
+- [2027 산업전망①] 반도체 , 메모리만 2조달러 …'피크' 우려는 여전 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451591
+- [2027 산업전망⑨] '유통의 꽃' 내년에도 백화점일까 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451587
+- [2027 산업전망⑤] 美 자율주행·中 전기차 파상공세…갑갑한 현대차 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451589
+- “미중 휴머노이드 싸움은 한국에 기회...산업 AI로 승부해야”[김창영... (sedaily.com) https://www.sedaily.com/article/20131895?ref=naver
+- [격변 2026] 3000스닥 간다더니 성적 ‘낙제점’…코스닥이 남긴 숙제 (dailian.co.kr) https://www.dailian.co.kr/news/view/1732789/?sc=Naver
+- 12단 샘플 이어 8단 HBM4E 조기 양산…공급 전략 다변화하는 SK하이닉스 (socialvalue.kr) https://www.socialvalue.kr/news/view/1065596674717042
+- 전쟁 중에도 韓 찾는 오일머니..내년 투자 결실 기대 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02246806645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [ETF 매치업] 신생 마이다스운용…바이오 액티브 명가 삼성 제쳤다 (dealsite.co.kr) https://dealsite.co.kr/articles/175427
+- ' 갤럭시 링' 판매 종료 수순…후속작은 언제쯤[모닝폰] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02230406645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 구글, 게임 수수료 인하 ‘현실화’…엔씨·넷마블, 자체 결제전환 ‘판... (ceoscoredaily.com) https://www.ceoscoredaily.com/page/view/2026122814464216787
+- 김태성 "쿠바 사태 영향 제한적… 내년 코스피 5500~5700선 분기점" (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3461455
+- 강달러 다시 고개…美 반도체 규제·쿠바 공습 엔화 5개월 최저 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=99159
+- [Invest]무신사·구다이·소노에 공모 '재수생'들까지…연초부터 붐빌 I... (investchosun.com) https://www.investchosun.com/site/data/html_dir/2026/12/28/2026122880134.html
+- [2027 대전망] 반도체 호황에도 내년 경제성장률 '둔화' 무게 (dealsitetv.com) https://news.dealsitetv.com/articles/180496
+- 통제 벗어난 ‘자기개선 AI’ 공포…미 의회 ‘안전망’ 고삐 죈다 (hani.co.kr) https://www.hani.co.kr/arti/international/international_general/1294086.html
+- [비바100] 이명래 기능장 “70대도 벽돌 쌓는 건설현장…교육·고용구조... (viva100.com) https://www.viva100.com/article/20261227500466
+- [Invest]13조원 굴릴 운용사 찾는 SK하이닉스…위탁운용 시장 '큰손' 부상 (investchosun.com) https://www.investchosun.com/site/data/html_dir/2026/12/28/2026122880127.html

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:08:44.072818+09:00",
+ "updated": "2026-12-29T07:08:32.645924+09:00",
  "topics": [
   {
    "name": "난방",
@@ -244,47 +244,6 @@
    ]
   },
   {
-   "name": "동파",
-   "kind": "계절 살림",
-   "count": 5,
-   "angles": [
-    "주의",
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "강추위에 한랭질환·동파 주의…경기지역 화재도 잇따라",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924421",
-     "t": "2026-12-26T17:41:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "과천시 \"강추위에 외출 자제· 동파 주의\"",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924309",
-     "t": "2026-12-26T12:22:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "대구 영하 10도 이하 추위에 생활안전 출동 2배 이상…동파·화재 주의",
-     "link": "https://www.news1.kr/local/daegu-gyeongbuk/6399012",
-     "t": "2026-12-26T11:59:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "경기도, 전역 영하 10도 이하로…취약계층 보호· 동파 예방 에 '총력'",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054603",
-     "t": "2026-12-26T11:42:00+09:00",
-     "by": "apnews.kr"
-    },
-    {
-     "title": "‘체감 -20도’ 올겨울 최강 한파…수도· 세탁 기 동파 해결 방법 은?",
-     "link": "https://www.ekn.kr/web/view.php?key=20261225020378196",
-     "t": "2026-12-26T06:10:00+09:00",
-     "by": "ekn.kr"
-    }
-   ]
-  },
-  {
    "name": "결로",
    "kind": "청소·세탁",
    "count": 4,
@@ -313,6 +272,40 @@
      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127414",
      "t": "2026-12-28T14:08:00+09:00",
      "by": "bbsi.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "동파",
+   "kind": "계절 살림",
+   "count": 4,
+   "angles": [
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "강추위에 한랭질환·동파 주의…경기지역 화재도 잇따라",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924421",
+     "t": "2026-12-26T17:41:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "과천시 \"강추위에 외출 자제· 동파 주의\"",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924309",
+     "t": "2026-12-26T12:22:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "대구 영하 10도 이하 추위에 생활안전 출동 2배 이상…동파·화재 주의",
+     "link": "https://www.news1.kr/local/daegu-gyeongbuk/6399012",
+     "t": "2026-12-26T11:59:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "경기도, 전역 영하 10도 이하로…취약계층 보호· 동파 예방 에 '총력'",
+     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054603",
+     "t": "2026-12-26T11:42:00+09:00",
+     "by": "apnews.kr"
     }
    ]
   },

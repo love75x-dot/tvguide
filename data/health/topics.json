@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T06:08:44.072818+09:00",
+ "updated": "2026-12-29T07:08:32.645924+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -89,11 +89,17 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 10,
+   "count": 11,
    "angles": [
     "부작용"
    ],
    "items": [
+    {
+     "title": "“시력 잃을수도” 클라라 父 왼쪽 눈서 당뇨 합병증 징후 발견 충격 (솔...",
+     "link": "https://www.newsen.com/news_view.php?uid=202612282038285710",
+     "t": "2026-12-29T06:23:00+09:00",
+     "by": "newsen.com"
+    },
     {
      "title": "'솔로라서2' 클라라 父 근황, 코리아나 이승규 '당뇨 합병증' 진단",
      "link": "http://www.tvdaily.co.kr/read.php3?aid=17984652921815205019",
@@ -117,12 +123,6 @@
      "link": "http://www.mygoyang.com/news/articleView.html?idxno=91880",
      "t": "2026-12-28T11:20:00+09:00",
      "by": "mygoyang.com"
-    },
-    {
-     "title": "당뇨 소모성재료 청구 문턱 낮춘다…혈당관리약국 실무교육 본격화",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=17&nid=337149",
-     "t": "2026-12-28T10:58:00+09:00",
-     "by": "yakup.com"
     }
    ]
   },
@@ -161,48 +161,6 @@
      "link": "https://www.wikitree.co.kr/articles/1186658",
      "t": "2026-12-27T07:10:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "부작용",
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "부모가 심한 우울증 겪었다면… 자녀 치매 위험 최대 74% 높아져",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72003",
-     "t": "2026-12-28T19:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "치매 연구 가 주목한 '주 1회 이 습관'…의외로 부엌에 힌트가?",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261222171542J24",
-     "t": "2026-12-28T08:01:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "치매와 별개인 줄 알았던 ‘이 질환’…노년기에 처음 나타났다면 주목...",
-     "link": "https://www.wikitree.co.kr/articles/1185087",
-     "t": "2026-12-27T10:00:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[100세건강] 나이 들어 어두워졌을 뿐?…난청 방치하면 치매 위험",
-     "link": "https://www.news1.kr/bio/welfare-medical/6396630",
-     "t": "2026-12-27T10:00:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "“서툴러도 괜찮아”…주 1회 요리하면, 치매 위험 67% 낮아진다",
-     "link": "https://kormedi.com/?p=2931057",
-     "t": "2026-12-26T23:06:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -329,6 +287,46 @@
    ]
   },
   {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "부모가 심한 우울증 겪었다면… 자녀 치매 위험 최대 74% 높아져",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72003",
+     "t": "2026-12-28T19:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "치매 연구 가 주목한 '주 1회 이 습관'…의외로 부엌에 힌트가?",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261222171542J24",
+     "t": "2026-12-28T08:01:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "치매와 별개인 줄 알았던 ‘이 질환’…노년기에 처음 나타났다면 주목...",
+     "link": "https://www.wikitree.co.kr/articles/1185087",
+     "t": "2026-12-27T10:00:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[100세건강] 나이 들어 어두워졌을 뿐?…난청 방치하면 치매 위험",
+     "link": "https://www.news1.kr/bio/welfare-medical/6396630",
+     "t": "2026-12-27T10:00:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "“서툴러도 괜찮아”…주 1회 요리하면, 치매 위험 67% 낮아진다",
+     "link": "https://kormedi.com/?p=2931057",
+     "t": "2026-12-26T23:06:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "대상포진",
    "kind": "질환·증상",
    "count": 5,
@@ -435,41 +433,6 @@
    ]
   },
   {
-   "name": "골다공증",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "\"골다공증 있는데, 운동 해도 될까?\"… 물리치료사가 알려주는 안전한 운...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72041",
-     "t": "2026-12-28T20:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "초경 늦고 폐경 빠르면 '골다공증' 위험…가임 기간 40년 이상 땐 18%↓",
-     "link": "https://www.sportschosun.com/life/2026-12-28/202612280100158230011856",
-     "t": "2026-12-28T07:19:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "고관절 골절 후 1년 내 사망 위험 9.41배…골다공증 관리 중요?",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217367",
-     "t": "2026-12-27T21:04:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "가임 기간 짧을수록 골다공증 위험 높아… 예방 ·관리 중요 [e건강~쏙]",
-     "link": "https://www.etoday.co.kr/news/view/2665052",
-     "t": "2026-12-26T07:00:00+09:00",
-     "by": "etoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "노로바이러스",
    "kind": "질환·증상",
    "count": 4,
@@ -561,6 +524,34 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71877",
      "t": "2026-12-26T21:00:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "골다공증",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "\"골다공증 있는데, 운동 해도 될까?\"… 물리치료사가 알려주는 안전한 운...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72041",
+     "t": "2026-12-28T20:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "초경 늦고 폐경 빠르면 '골다공증' 위험…가임 기간 40년 이상 땐 18%↓",
+     "link": "https://www.sportschosun.com/life/2026-12-28/202612280100158230011856",
+     "t": "2026-12-28T07:19:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "고관절 골절 후 1년 내 사망 위험 9.41배…골다공증 관리 중요?",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217367",
+     "t": "2026-12-27T21:04:00+09:00",
+     "by": "thefirstmedia.net"
     }
    ]
   },

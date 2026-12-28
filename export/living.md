@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-29 06:08 (한국 시간)
+갱신: 2026-12-29 07:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 51건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
 - **김장** (계절 살림, 기사 24건)
@@ -7,8 +7,8 @@
 - **가습기** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의
 - **정리** (정리·수납, 기사 7건) · 많이 다룬 방향: 방법
 - **전기요금** (생활비·절약, 기사 6건) · 많이 다룬 방향: 절약
-- **동파** (계절 살림, 기사 5건) · 많이 다룬 방향: 주의, 방법
 - **결로** (청소·세탁, 기사 4건)
+- **동파** (계절 살림, 기사 4건) · 많이 다룬 방향: 주의
 - **관리비** (생활비·절약, 기사 3건)
 - **생활비** (생활비·절약, 기사 3건) · 많이 다룬 방향: 추천
 - **공기청정기** (계절 살림, 기사 2건)
@@ -33,6 +33,7 @@
 - 할인행사: 블프, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- [Who Is ?] 강규환 현대IFC 대표이사 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455468
 - 재생에너지 계약시장 상한가 어떻게 정하나…민관 비용평가 TF 출범 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01882726645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 침대형 헬스케어·테라피 부스…'AI웰니스홈' 파고드는 세라젬 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261227010010589
 - ‘제2의 월세’ 서울 아파트 관리비 월 31만원 육박… 5년 새 30% 뛰었다 (biz.chosun.com) https://biz.chosun.com/real_estate/real_estate_general/2026/12/29/VKPLUGT6Y5G23NMOY5RTLSKHVA/?utm_source=naver&utm_medium=original&utm_campaign=biz
@@ -52,4 +53,3 @@
 - 대우여객·우리버스, 장애인체육 지원· 김장 나눔 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1076294
 - [사설]도내 첫 에너지 자급자족 발판을 마련한 고성군 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261228501749
 - 단양 매포읍지역사보協, 취약계층에 난방 비 전달 (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2458832
-- 평창군 미탄면새마을협의회, 취약계층 120가구에 만두 6천여 개 전달 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3794978

@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-28T23:08:38.397873+09:00",
+ "updated": "2026-12-29T00:08:43.803795+09:00",
  "car": [
   {
    "name": "자율주행",
-   "count": 75,
+   "count": 74,
    "items": [
+    {
+     "title": "BYD, 中 차량 300만대에 도심 자율주행 SW 무료로 푼다",
+     "link": "https://www.chosun.com/economy/auto/2026/12/29/AXFPLLPPHJGFDKFNUU5V2FECNA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-29T00:32:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "“현대차 압도적 양산 규모에… 글로벌 시장 데이터 확보로 자율주행 기...",
+     "link": "https://www.donga.com/news/Economy/article/all/20261228/135279054/2",
+     "t": "2026-12-29T00:31:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "국토부, 자율주행 실증 전국 확대… 무인 교통서비스 본격 추진",
      "link": "http://www.ikld.kr/news/articleView.html?idxno=346501",
@@ -22,25 +34,25 @@
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548557",
      "t": "2026-12-28T19:54:00+09:00",
      "by": "obsnews.co.kr"
-    },
-    {
-     "title": "경기도교육청, 자동차 정비 넘어 자율주행 기술인재 육성",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612280169",
-     "t": "2026-12-28T18:52:00+09:00",
-     "by": "sentv.co.kr"
-    },
-    {
-     "title": "박민우 “내년은 자율주행 가속의 해”…현대차 ‘아트리아 AI’, 엔비디...",
-     "link": "https://www.seoul.co.kr/news/economy/car/2026/12/28/20261228500244?wlog_tag3=naver",
-     "t": "2026-12-28T18:35:00+09:00",
-     "by": "seoul.co.kr"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 30,
+   "count": 31,
    "items": [
+    {
+     "title": "“현대차 압도적 양산 규모에… 글로벌 시장 데이터 확보로 자율주행 기...",
+     "link": "https://www.donga.com/news/Economy/article/all/20261228/135279054/2",
+     "t": "2026-12-29T00:31:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "현대차 참여하는 새만금 AI 프로젝트…미래 모빌리티·로봇산업 거점 만...",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899074",
+     "t": "2026-12-28T23:18:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
     {
      "title": "비야디 “도심 주행 보조 공짜”…과금 부담 커지는 현대차",
      "link": "https://www.khan.co.kr/article/202612282048025",
@@ -58,18 +70,6 @@
      "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065607620481338",
      "t": "2026-12-28T19:12:00+09:00",
      "by": "thedrive.co.kr"
-    },
-    {
-     "title": "박민우 “내년은 자율주행 가속의 해”…현대차 ‘아트리아 AI’, 엔비디...",
-     "link": "https://www.seoul.co.kr/news/economy/car/2026/12/28/20261228500244?wlog_tag3=naver",
-     "t": "2026-12-28T18:35:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "현대차 포티투닷, '조직 이원화' 딜레마",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=221487",
-     "t": "2026-12-28T18:24:00+09:00",
-     "by": "srtimes.kr"
     }
    ]
   },
@@ -77,6 +77,12 @@
    "name": "반도체",
    "count": 30,
    "items": [
+    {
+     "title": "반도체 수출만 내년에도 ‘맑음’… 철강-석유화학 4년째 ‘흐림’",
+     "link": "https://www.donga.com/news/Economy/article/all/20261228/135279168/2",
+     "t": "2026-12-29T00:31:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "전남광주 혁신기업 25곳 CES 참가…AI·반도체 산업 동향 파악",
      "link": "http://www.kwangju.co.kr/article.php?aid=1798455720806740277",
@@ -100,12 +106,6 @@
      "link": "https://magazine.hankyung.com/business/article/202612286410b",
      "t": "2026-12-28T17:46:00+09:00",
      "by": "magazine.hankyung.com"
-    },
-    {
-     "title": "[2026 결산-산업] '반도체·조선' 호황에 민간 우주항공시대 열어",
-     "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80324",
-     "t": "2026-12-28T17:26:00+09:00",
-     "by": "hanyangeconomy.com"
     }
    ]
   },
@@ -113,6 +113,12 @@
    "name": "전기차",
    "count": 28,
    "items": [
+    {
+     "title": "中 전기차 공세에 밀린 美 포드…독일 자동차 생산 100년 만에 접는다",
+     "link": "https://www.dailian.co.kr/news/view/1732751/?sc=Naver",
+     "t": "2026-12-29T00:01:00+09:00",
+     "by": "dailian.co.kr"
+    },
     {
      "title": "전기차에 밀리는 수입 내연기관차…가솔린 점유율 7%대로",
      "link": "https://www.gpkorea.com/news/articleView.html?idxno=150046",
@@ -136,18 +142,12 @@
      "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065603717094230",
      "t": "2026-12-28T18:10:00+09:00",
      "by": "thedrive.co.kr"
-    },
-    {
-     "title": "전기차 충전소 화재 확산 막는다…양산시청에 자동 차단 시스템 설치",
-     "link": "https://realty.chosun.com/site/data/html_dir/2026/12/28/2026122802447.html",
-     "t": "2026-12-28T18:08:00+09:00",
-     "by": "realty.chosun.com"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 22,
+   "count": 20,
    "items": [
     {
      "title": "인하대 최지원 학생, '정답 궤적' 없는 로봇 AI 기술 'KISS-IMU'로 퀄컴 펠...",
@@ -183,8 +183,14 @@
   },
   {
    "name": "BYD",
-   "count": 18,
+   "count": 19,
    "items": [
+    {
+     "title": "BYD, 中 차량 300만대에 도심 자율주행 SW 무료로 푼다",
+     "link": "https://www.chosun.com/economy/auto/2026/12/29/AXFPLLPPHJGFDKFNUU5V2FECNA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-29T00:32:00+09:00",
+     "by": "chosun.com"
+    },
     {
      "title": "BYD, '신의 눈 C' 도심 주행 보조 평생 무료···300만명 대상 OTA 배포",
      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509374",
@@ -208,12 +214,6 @@
      "link": "http://www.4th.kr/news/articleView.html?idxno=2125042",
      "t": "2026-12-28T17:40:00+09:00",
      "by": "4th.kr"
-    },
-    {
-     "title": "BYD, 300만대에 도심 주행 보조 무료 적용… 中서 OTA 배포",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004300",
-     "t": "2026-12-28T17:38:00+09:00",
-     "by": "it.chosun.com"
     }
    ]
   }
@@ -221,7 +221,7 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 23,
+   "count": 22,
    "items": [
     {
      "title": "\"천룡인아파트 263곳…77%가 오토바이 제한\"",

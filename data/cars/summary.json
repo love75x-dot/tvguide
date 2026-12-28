@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T23:08:38.397873+09:00",
+ "updated": "2026-12-29T00:08:43.803795+09:00",
  "hot": [
   {
    "name": "렉스턴",
    "count": 9,
-   "prev": 102,
-   "rise": 28,
+   "prev": 101,
+   "rise": -30,
    "moto": false,
    "why": [
     "판매 1위"
@@ -15,7 +15,7 @@
    "name": "코나",
    "count": 8,
    "prev": 0,
-   "rise": -4,
+   "rise": -36,
    "moto": false,
    "why": []
   },
@@ -23,7 +23,7 @@
    "name": "필랑트",
    "count": 7,
    "prev": 3,
-   "rise": -14,
+   "rise": -41,
    "moto": false,
    "why": [
     "판매 1위"
@@ -33,15 +33,15 @@
    "name": "스포티지",
    "count": 7,
    "prev": 0,
-   "rise": -5,
+   "rise": -34,
    "moto": false,
    "why": []
   },
   {
    "name": "싼타페",
    "count": 4,
-   "prev": 14,
-   "rise": -47,
+   "prev": 13,
+   "rise": -55,
    "moto": false,
    "why": [
     "판매 1위"
@@ -50,8 +50,8 @@
   {
    "name": "PV5",
    "count": 4,
-   "prev": 32,
-   "rise": -26,
+   "prev": 15,
+   "rise": -49,
    "moto": false,
    "why": [
     "판매 1위"
@@ -60,8 +60,8 @@
   {
    "name": "GV90",
    "count": 3,
-   "prev": 6,
-   "rise": -25,
+   "prev": 4,
+   "rise": -53,
    "moto": false,
    "why": [
     "판매 1위"
@@ -71,7 +71,7 @@
    "name": "GV70",
    "count": 3,
    "prev": 0,
-   "rise": 0,
+   "rise": -32,
    "moto": false,
    "why": []
   },
@@ -79,32 +79,22 @@
    "name": "셀토스",
    "count": 2,
    "prev": 0,
-   "rise": -8,
+   "rise": -37,
    "moto": false,
    "why": [
     "리콜"
    ]
   },
   {
-   "name": "캐스퍼",
+   "name": "모닝",
    "count": 1,
    "prev": 0,
-   "rise": -14,
+   "rise": -36,
    "moto": false,
-   "why": [
-    "중고차 시세"
-   ]
+   "why": []
   }
  ],
  "calendar": [
-  {
-   "name": "PV5",
-   "status": "presale",
-   "date": "2026-12-22",
-   "title": "기아 , PV5 카고 하이루프 사전계약…270만원 인상된 4790만원",
-   "link": "https://www.gpkorea.com/news/articleView.html?idxno=149887",
-   "moto": false
-  },
   {
    "name": "렉스턴",
    "status": "presale",
@@ -119,14 +109,6 @@
    "date": "2026-12-23",
    "title": "카빌리지, 현대 싼타페 사전계약 기념 특판 기획전 진행",
    "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57805",
-   "moto": false
-  },
-  {
-   "name": "G90",
-   "status": "tbd",
-   "date": null,
-   "title": "“화면 하나 때문에?” 제네시스 신형 G90, 내년 1월로 출시 연기",
-   "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065599178879189",
    "moto": false
   }
  ]

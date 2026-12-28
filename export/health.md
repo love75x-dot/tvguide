@@ -1,11 +1,11 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-28 23:08 (한국 시간)
+갱신: 2026-12-29 00:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 82건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법, 부작용
+- **혈당** (질환·증상, 기사 81건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법, 부작용
 - **혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 에 좋은, 먹는 법, 부작용
 - **당뇨** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
 - **독감** (질환·증상, 기사 8건)
-- **면역력** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법
+- **면역력** (질환·증상, 기사 7건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법
 - **우울증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **다이어트** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
@@ -18,6 +18,13 @@
 - **걷기** (운동·생활, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- [김용언의 건강 강좌(24)]복식호흡과 치매예방 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1076286
+- 눈 오는 밤, 따뜻한 군밤의 3가지 건강 효능 / 추운 겨울밤, 따뜻한 군밤... (topclass.chosun.com) http://topclass.chosun.com/news/articleView.html?idxno=37244
+- '안약 두 방울' 효과와 눈 건강 관리 법 3가지 / 안약 두 방울로 노안 예... (topclass.chosun.com) http://topclass.chosun.com/news/articleView.html?idxno=37243
+- 유노윤호 공복유산소 265일…"체지방 감량·대사 건강에 효과 " (newsis.com) https://www.newsis.com/view/NISX20261228_0003925237
+- 논산시, 한국국방연구원 선정 근거 공개 촉구 (breaknews.com) http://www.breaknews.com/1264760
+- “피곤하면 맨날 그러는데”…자주 ‘이 행동’ 하는 사람, 암 위험 21%... (sedaily.com) https://www.sedaily.com/article/20131881?ref=naver
+- 매서운 한파에 저체온증·동상 주의…한랭 질환 예방 하려면 (gimhaenews.co.kr) http://www.gimhaenews.co.kr/news/articleView.html?idxno=54716
 - '솔로라서2' 클라라 父 근황, 코리아나 이승규 '당뇨 합병증' 진단 (tvdaily.co.kr) http://www.tvdaily.co.kr/read.php3?aid=17984652921815205019
 - 영농폐기물 수거해 산불·환경오염 예방 힘써요 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601811
 - 인공 고관절 수술 수혈 환자, 감염ㆍ사망 위험 증가 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=260187
@@ -41,10 +48,3 @@
 - "인공 고관절 수술 시 수혈, 감염·사망 위험 '최대 1.8배'↑" (sportschosun.com) https://www.sportschosun.com/life/2026-12-28/202612280100162970012211
 - 두돌 전까지 '이것' 덜 먹었더니…수십년 뒤 우울증 위험 21%↓ [매일비... (imaeil.com) https://www.imaeil.com/page/view/2026122615104833907
 - 한랭 질환 ‘주의보’…“과도한 음주 자제해야” (jndn.com) http://www.jndn.com/article.php?aid=1798453094445730014
-- 한 발로 10초 못 버티면 사망 위험 84%…1,702명이 보낸 경고 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855826
-- 아침 공복에 브로콜리, 그릭요거트 함께 먹었더니… 위 점막, 체중에 변... (kormedi.com) https://kormedi.com/?p=2932484
-- 부모가 심한 우울증 겪었다면… 자녀 치매 위험 최대 74% 높아져 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72003
-- 동국대 연구팀, 3차원 피부 미세생리시스템으로 인체 피지선 구현 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612281851239908f34b3b3f63_12
-- 옥천군, 겨울철 건강취약계층 찾아가는 돌봄 운영 (breaknews.com) http://www.breaknews.com/1264691
-- [위클리오늘] 산업일반 소식_대원제약, LG생활 건강 (12.28) (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=806958
-- 알레르기 신약 개발 경쟁…복수 면역경로 동시 차단 주목 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125066

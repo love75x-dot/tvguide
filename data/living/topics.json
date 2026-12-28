@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T23:08:38.397873+09:00",
+ "updated": "2026-12-29T00:08:43.803795+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 49,
+   "count": 48,
    "angles": [
     "절약",
     "주의",
@@ -12,6 +12,12 @@
     "추천"
    ],
    "items": [
+    {
+     "title": "단양 매포읍지역사보協, 취약계층에 난방 비 전달",
+     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2458832",
+     "t": "2026-12-28T23:24:00+09:00",
+     "by": "ccdailynews.com"
+    },
     {
      "title": "실외기 한 대로 냉 난방 ·온수 끝…'탈탄소 대안' 히트펌프 도입 속도",
      "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238712",
@@ -35,21 +41,21 @@
      "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120081",
      "t": "2026-12-28T15:17:00+09:00",
      "by": "ccdn.co.kr"
-    },
-    {
-     "title": "세종 사랑의열매, 월동 난방 비 1억 2980만원 지원",
-     "link": "https://www.ccreview.co.kr/news/articleView.html?idxno=366113",
-     "t": "2026-12-28T15:12:00+09:00",
-     "by": "ccreview.co.kr"
     }
    ]
   },
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 23,
+   "count": 24,
    "angles": [],
    "items": [
+    {
+     "title": "대우여객·우리버스, 장애인체육 지원· 김장 나눔",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076294",
+     "t": "2026-12-29T00:04:00+09:00",
+     "by": "ksilbo.co.kr"
+    },
     {
      "title": "대우여객자동차㈜·우리버스㈜, 김장 김치 230박스 전달",
      "link": "https://www.ulsanpress.net/news/articleView.html?idxno=589976",
@@ -73,12 +79,6 @@
      "link": "https://www.hankyung.com/article/2026122849951",
      "t": "2026-12-28T16:15:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "[의료계 연말연시①]연탄·방한복· 김장 김치로 나눈 겨울 온기",
-     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979222",
-     "t": "2026-12-28T15:10:00+09:00",
-     "by": "medicalworldnews.co.kr"
     }
    ]
   },
@@ -126,11 +126,17 @@
   {
    "name": "가습기",
    "kind": "계절 살림",
-   "count": 10,
+   "count": 11,
    "angles": [
     "주의"
    ],
    "items": [
+    {
+     "title": "‘상극’ 공기청정기· 가습기 어떻게 한몸에 넣었나",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/29/VDBR75CILNBV3BWU27WG22XUOU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-29T00:34:00+09:00",
+     "by": "chosun.com"
+    },
     {
      "title": "가습기 살균제 사망자 위자료 3억→4억원…피해자 가족 고통도 배상",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634001",
@@ -154,12 +160,6 @@
      "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238655",
      "t": "2026-12-28T16:15:00+09:00",
      "by": "mbn.mk.co.kr"
-    },
-    {
-     "title": "가습기 살균제 피해 배상기준 공개…사망자 위자료 4억원으로 상향",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=247260",
-     "t": "2026-12-28T16:06:00+09:00",
-     "by": "ngonews.kr"
     }
    ]
   },
@@ -371,28 +371,22 @@
    ]
   },
   {
-   "name": "신혼집",
-   "kind": "인테리어·가구",
-   "count": 3,
+   "name": "공기청정기",
+   "kind": "계절 살림",
+   "count": 2,
    "angles": [],
    "items": [
     {
-     "title": "허경환, 예비 신부 최초 공개+신혼집 셀프 인테리어 까지 '착착' ('미우새...",
-     "link": "https://www.mydaily.co.kr/page/view/2026122721384764427",
-     "t": "2026-12-27T21:40:00+09:00",
-     "by": "mydaily.co.kr"
+     "title": "‘상극’ 공기청정기· 가습기 어떻게 한몸에 넣었나",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/29/VDBR75CILNBV3BWU27WG22XUOU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-29T00:34:00+09:00",
+     "by": "chosun.com"
     },
     {
-     "title": "신혼집을 좀 일찍 샀을 뿐인데요...가산세까지요?[세금, 그 후]",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01079126645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-26T00:02:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "\"신혼집 미리 샀을 뿐인데\"…3년 뒤 취득세에 가산세까지[세금, 그 후]",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01079126645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-26T00:02:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "2.5m 떨어뜨려 쓰라던 가습기 와 공기청정기, 어떻게 한몸이 됐나",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/28/CGS6NG46XVBBRCMT25X4NJZRZ4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-28T17:03:00+09:00",
+     "by": "chosun.com"
     }
    ]
   },
@@ -463,20 +457,6 @@
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=106017",
      "t": "2026-12-28T16:46:00+09:00",
      "by": "dailypop.kr"
-    }
-   ]
-  },
-  {
-   "name": "공기청정기",
-   "kind": "계절 살림",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "2.5m 떨어뜨려 쓰라던 가습기 와 공기청정기, 어떻게 한몸이 됐나",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/28/CGS6NG46XVBBRCMT25X4NJZRZ4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-28T17:03:00+09:00",
-     "by": "chosun.com"
     }
    ]
   },
@@ -564,6 +544,20 @@
      "link": "https://www.g-enews.com/view.php?ud=202612271931229295c80e3d9589_1",
      "t": "2026-12-28T00:00:00+09:00",
      "by": "g-enews.com"
+    }
+   ]
+  },
+  {
+   "name": "신혼집",
+   "kind": "인테리어·가구",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "허경환, 예비 신부 최초 공개+신혼집 셀프 인테리어 까지 '착착' ('미우새...",
+     "link": "https://www.mydaily.co.kr/page/view/2026122721384764427",
+     "t": "2026-12-27T21:40:00+09:00",
+     "by": "mydaily.co.kr"
     }
    ]
   },

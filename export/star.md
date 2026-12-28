@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-29 03:08 (한국 시간)
+갱신: 2026-12-29 04:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 하정우, ♥차정원과 결혼 후 첫 럽스타…클쓰 사진에 '좋아요' 꾸욱 (기사 1건) https://news.nate.com/view/20261228n30751
 - '이다은♥' 윤남기, 재혼 후 가슴으로 낳은 8세 딸 리은…생각만해도 ... (기사 1건) https://news.nate.com/view/20261228n30487
@@ -23,17 +23,20 @@
 - 손범수 부친상…'공군 장교'이자 독립운동가 子 손호인, 현충원에 묻힌다 (기사 1건) https://news.nate.com/view/20261228n31495
 
 ## 최근 연예 기사
+- 연기대상 누구 주나…넘치는 SBS·모자란 KBS·난감한 MBC [MD이슈] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE44OC1WSHEtVVM3c2NaUldwVVdhaFFjNVdYOU9hMnZDbWlBZGhvNGIwNlNpRVE4bFZUY2hYOXlRY09Ndm5qOEsyZ1Y0LVlhdTU0NklCWWJmdm9RTjlxSXJGWE1kalNyQQ?oc=5
+- 류승룡X박해준 '정가네', 겨울 녹일 뜨거운 아날로그의 온기… 웰메이드 가족 드라마의 탄생[스한:현장](정힙) (스포츠한국) https://news.google.com/rss/articles/CBMicEFVX3lxTE50NkRUVEZ1TVlWcXFUb0FUU1ZxQThYOWt6eGxLM00wT2JuSnNVUnZhVGxsNFdkNTllNV9Ya0JkY01RMW54N09jWXVkUzFGSU1OREs0V18tR3FnUno2YUlnY04xZ21FWlpLVk8yZG15eXjSAXRBVV95cUxQY3BMaS14eVM3Uk5NQVAtczlHWE44cFEweVdFdnNCMnpDUkc4Z1JKeHNGVzRNYTUxZGNjMDExZ3BmZklwZ1NGUHJJcEVTQndtdkJheV85Yk5VODI0cUllRnl2ZTZXblZWeHJLcElLZ3NMSzBPeg?oc=5
 - 김용빈, 대구콘부터 연예대상까지 종횡무진 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RN1pEdVJBSUFOM20xakh5YVM3TDNWTmc5UVNvempQa21md2ZHWmtJclZ6WXRUX3Ewd0JXcDcxZW1VQzRscHk0UmdZdDNBR0pMaTd2cEpR?oc=5
 - 허경환 결혼과 2세 발표…'2028년 돌잔치' 적어 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XWUZMeHVnZGVuRDliN3BJNDhDTzMxSW00RkcwWktBNUNaeTNkTFkwVjhkRGNXMExkazFRR3E1dml3WnVxQTBoRlB6QQ?oc=5
+- ‘발라드 귀공자’ 팀(Tim), 대표곡 ‘사랑한 만큼’ 리메이크… (뉴스에이) https://news.google.com/rss/articles/CBMiakFVX3lxTE5lMDJUR2NRRURzcUUtTl9aZWo2NTRWUWdESTlWSVItV1ZKR3NMejA5WW5haWJjNXpxSC1aQnR0dE9tekJDQWstV3FkOVVqNnNNVGRyNUtvY21wOTVEek5pYWhaMDVPb1RhWkE?oc=5
 - 옥주현·핑클, 22년 만에 컴백…설 연휴 '나우핑클' 방송 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CVUlYWTRYTno5Vk5iYzNqbHE2UGVELThQR2FEeUpZRVFxblYtZVFuSmtDQ2VmV2hxWTFtM1NDLWFRdTRkbFp0V3VzSQ?oc=5
 - MBC 연예대상 오늘 생방송…전현무·장도연·미나미 진행 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9MaWk4OUUxTmNVSjY1cDdLaFppOHZ6MlQ4a3l1UThWU3JFT0JxUDBXaHlUeEZZaFRzaFpVdW03ZUt3REhUZWx1Y29FVQ?oc=5
 - 핑클 22년 만의 완전체…KBS ‘핑클컴퍼니’·‘나우핑클’ 일정과 방청 신청 (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTFBTeG1qOExBNThhY3ZfVUJ6MGpjekhwb0RBNVJJSWo5VWxNb1MyVWFIdUVEeE0yaTJDaWZKZUhqV1VaY1pnQTZXcVNONlNuMERtRmUwazJMZ0hVSzc1MVRPdTZ2NFVQR0NZR1Yw?oc=5
+- T1, ‘2027 공식 멤버십’ 비스테이지(t1.fan)서 오픈… (뉴스에이) https://news.google.com/rss/articles/CBMiakFVX3lxTFAtOEhFaVhIT2pHWE1FZGVKQk5fZFRyYmdFdWw5UWlrWHJLQzVmTjhId28yOVB4TExENVZtLVZBb0ZaY3BQNTJac2NSOHpBTWw5dExMZFlRSERsRGFQMFYxQk03c1JqakQxUkE?oc=5
 - 돌아오는 해리포터 드라마는 성공할 수 있을까? (브런치) https://news.google.com/rss/articles/CBMiTkFVX3lxTE92NHplaklYWUo1VkdOM3RSNks5bkZKMmhKMmtQZm1VSWVIM2tHREVDM3VjdndNVWo2WDlkRTBaTjhNWFV0UGNuNVFIUVhTQQ?oc=5
 - [이번 주 뭐 볼까] 드라마로 새롭게 태어난… ‘해리 포터’ 첫 시리즈 공개 (조선일보) https://news.google.com/rss/articles/CBMilAFBVV95cUxQNnpNeVRWQm1ldEV4Wkp4SWV4SlU0b2hTNEFjMDNkNDh6aTVVa2ZBMUYtSF9NVnB6Q3VkOGZfY3FqWEpTSDIydENlYnFwMnFsbm1kWXNDbnZJRVBOSGRxVTNpUkc1ZDJNT2xmYlI0OVJsd2lyd3ZIWTlXZXFHcWdBdF9pZVlFZXJfSUROOHFzVXZvQl9h?oc=5
 - [조상권의 경제이야기] 반도체 호황과 AI 혁신이 빚은 2026년 경제 드라마 (뉴스N연합) https://news.google.com/rss/articles/CBMiSkFVX3lxTFAwMTFZdFVUQllaZU4yNlFqd0pKd0YzU0hGbHl6dVlmQVFjNzA5VGVXbFlrVHFfaUdTYWtaZTRLWUliTkEtb0JLM3RR?oc=5
 - [연예리포트] 12월 31일 TV에서 무엇을 볼까…연말 특집방송 총정리 (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE5pRklxTGhVSlJxQmdsTmM3dE9tdDJXcWZZSDYtSUZldVZwWHhNeDZkR0xPT0VyWUlSdnlnQTBoOHQ4cFRFM1pUOFZZY0I1Zk5sOWtaRHlGbjl2YW9VUkZfeXd2RkY0UUdpMmFtdkFjdw?oc=5
 - [사극 납시오②] "역사는 국민과 늘 같이"…수백 년 전을 담는 법 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDcGozME0ySDlkMF9kdEF3eXlFai1jNzJ4aGpSd2daWE9MWm5uYmtuTnZvYU9GeEltNDBpUXNVRzdwUkp2N21Obk9LWmxnS3pNVHdVQUFZNTlRbUto0gFXQVVfeXFMT3AxNDUyeVFrazJhV0dydHNUbXhldGZpNHNZaERLZDhTU0RqM1VpdTI0S0JyNS1TSVhubFI2VkJFX2Nyajl5aDRhOGR0cnRMbXZ4SWgzZl9R?oc=5
-- '말자쇼' 김영희, KBS 연예대상 대상에 눈물 펑펑…"범균 선배 고마워" (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBBRUwxSUE2ang2c0dPc1lULWhOQUMwajdyS0wtSzFNeFVVckNjdTFqbkJLenE3amh4cS0tX0N1cjhRS09WMU85d0YxelBZcjZPemhrUWEzVE5kSGt0WUxZZS1QVGp1YTlWV1lnenRxYW9XVGPSAXhBVV95cUxNUy1zVFp4YlljeFB3R1ZQbmgwSV9JMVRKSDFjZkNFUHFiNXFpUGp2X0J4aEoyMGFpVXc1SnM3aHJGNFZDb1lwbVFCSW9RM3B1MWNvM3FtY1h6M0FRWTRBTTVvMW0xeDVDdm5TSXllc3lhaVFZVWxGelc?oc=5
 - 누가 누구보고 아름답대..송혜교, 수지 시사회 달려간 '특급 의리' (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxPZHNxNEJfYTR5c3ltVkFTem0ycjhxS0NySEFydmI0dXF5Rk11XzVJczBGdkx1clVfR3dsdXpfSzBtcFZfY1V3eWZiTU84c1p4UzY4NEVTRFZmRHZpNHpaWWtQdEV4NklwQkVOWDV5RXZJd0Z5OWU5c3pzdkRIZzd0aHd4Z1I1YmhKRDZ2bDVDT3NTWXfSAacBQVVfeXFMTkxuYk5yWUlhM3M2QzlKUHBVVjBRcWtLUndXbDg4WmV1cWttQUM5eHUzV2JJRDVwYzAwTnQydUZFUVVIdDRLUkh6RFM4MnVlblctdTlTaDhBMlFoVWtVQ1VMT3BNS0ZNem5saHVkZUpzZFJtR2tRcnByLUVVamJDSExmUGVVNVFaVlNaY0FjZUV2Y25STjdQSUZTNDBIT281eXNzWXZlSkk?oc=5
 - [움짤] 수지, 실연 없는 미모 사강 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WZ0ZLSmpuRTBaUG9haXh3LVFkVWotX1hJM2dSTkhTVDJwTXkzcmxmbEZYNHVMcUtmTnFicmF3UUlCMldEbnJWQmNZTXllZjQ2SGtScGJxdDEzZXJOai1iRA?oc=5
 - 조진웅, 김혜수에 뒤늦은 고백…장기 미제 전담반 결성 예고 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZTkpueXkyWjNzNUFLcmtVMmxDRHk1OXRIQ2RTM3pDSkZyOEpKNm8tYkViTnVCSVBUUXNNbXZ6MmEzcVhTZmpJYVd3Y3Q4ZEtkLVJRQ3lDR00xR2FOaWU5SkdsNzNsdw?oc=5
@@ -50,6 +53,3 @@
 - 131만 유튜버, 열애 공개 하루 만에 결별…"10세 연하 여친 바람" 주장 (뉴시스) https://news.google.com/rss/articles/CBMieEFVX3lxTFBlY2xSUlppOGJfWjFHRU5DRGxNZGRNUzlkSU12YzZUNzlLM2tIRzBLQ1RGcnU3TWJ0U1dWSXFCS2tFTldEcmdGZkMzSnpRWllTeVYxQzFCcXhqeERWc3RxYWs2eVdiRjJocWNQSjRDQTctZ3VRNUl5N9IBeEFVX3lxTFBlY2xSUlppOGJfWjFHRU5DRGxNZGRNUzlkSU12YzZUNzlLM2tIRzBLQ1RGcnU3TWJ0U1dWSXFCS2tFTldEcmdGZkMzSnpRWllTeVYxQzFCcXhqeERWc3RxYWs2eVdiRjJocWNQSjRDQTctZ3VRNUl5Nw?oc=5
 - [글로벌 뷰티] 드라마 《천천히 강렬하게》가 짚은 시장 진출의 본질… “입점은 끝이 아니라 ‘초반 7일’ 승부의 시작이다” (위런치) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZRmVSbnRGM0pvaEs4bkFwMHpZREdEU3J4YVpDaXE3Ujl1Z1I1VjdCczF2ekNtX0pTT2piSUE3YjhhV0RoWjA5Y0d1YWxjNVVQRWRxb3U4bXctb2VIbTZPS2lNNks?oc=5
 - ‘가족관계증명서’ 110회 줄거리ㆍ111회 예고 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1CLUhFSC1nQzNsSzhQcGQ4ZWJvb0RRWVdWY0tZQmVpTC1UcmRpbXRZdmk1X2JlZXFqMWsxaW43ZEJsSU1ZRXpwdk9XXzlfQmFjV3ZqMkNXRUJVZi1Qb2tYSzdwLTRfQ1N1LTJqcnIzYndFUQ?oc=5
-- '핑클 컴백' 앞둔 이효리, 갑작스러운 심경 고백 "체력 힘들어서 흔들려" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPNWxCeHRnOUFWbkV4ZEJlTWNrLWVnZUpqN0Nnck1JdE5mOXBLc2RfQVZfR2pRNW9ZMW1HcHJkUk1XckVUMUFneTcyNTF0b0dCN1ZpOWJMd0lNVmJkWkZlNFVLNzFzcnBPYjBTenNQQk5pOXlIVzNaQXNzUktIWVlVRXN4WDM?oc=5
-- '진도 엿타령' 전남광주 무형유산 지정...조오환 선생 예능보유자 인정 (스트레이트뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1UeVJSU1ZoWUM4TC1LOFF1QWJ5US1XVU0wSzB2SzE1VjVkTVZjcWNNYzFVdURheTlaUGpzdUU1TldmcEFhVzNrUzBTSzZlckpzV0ppSjJxakF0Qy1vVEU2TWgxV2FvWWh3emJ4clI3NmhiWjTSAXdBVV95cUxOWG5GX0FQbUxVUXJyOU9Nb3FOY1B2YmVyTFFUb2QySUZKNHByQldoZmZrVlEtTmVkdTZSNHJVampScjUwcm91ZkNhcE1RSzh2aDRySkRJM1lsZUp3SjQ1bFFMb0RDZ3Nhc0kwOXlfaThrSlBCU0xwWQ?oc=5
-- 허경환, 9세 연하♥예비신부 공개…마케팅업 종사하는 30대 미인 (뉴스와) https://news.google.com/rss/articles/CBMiiAFBVV95cUxQak1VcERteDNXS3phVjhoSHYxdFJ2LVFLV2dYdzhRSkpHdU1lZWZzb1F6YnBXR0IyUTZGWmZwc1BXQmdJNDFhT2xHczNKYWw4TzhCZkwtUkVvV3A5czdua2dISW9ZLTVkVnZNaDZjT0lnR2laMWlvSl9UU3JRVXJucDVRQ2ZBYzU3?oc=5

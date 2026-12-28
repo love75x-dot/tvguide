@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-29 03:08 (한국 시간)
+갱신: 2026-12-29 04:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 82건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법, 부작용
 - **혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 에 좋은, 먹는 법, 부작용
@@ -18,6 +18,10 @@
 - **걷기** (운동·생활, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 새해 운동 끝나자마자 얼음물에 뛰어들었다면 이미 늦었다…기준은 '4시... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855883
+- “침대 누워서도 할 수 있다”…체력 저하 막는 ‘하체 근력운동’ 4가... (nongmin.com) https://www.nongmin.com/article/20261224500153
+- 화장실 들락날락… 장관감염증 5년새 2배 급증 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/29/2026122819454849035
+- “즐겨 먹다간 빨리 늙는다”… 차승원도 3년간 ‘끊은 음식’, 뭐지? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122802172.html
 - 강민경, 콘서트 앞두고 식단 관리…늘씬한 몸매 만든 세 가지 음식 (newsis.com) https://www.newsis.com/view/NISX20261228_0003925437
 - 아프지 않은 노후… 양치질이 건강 수명 투자 (kmib.co.kr) https://www.kmib.co.kr/article/20261228501833
 - “혈당 200 이상 치솟더라”… 의사도 깜짝 놀란 ‘의외의 식품’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122802240.html
@@ -44,7 +48,3 @@
 - "마운자로는 원래 당뇨병약"... '다이어트 효과'에 가려진 진짜 목적 ① (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72044
 - 영암군, '영암-올케어 효도복지마을' 성과공유회 개최 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=522132
 - 화순군, 보건사업 6관왕... '군민 건강 증진 결실' (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=522127
-- 벽에 기대 2분 버텼더니 혈압 이 8.2 떨어졌다…270개 연구가 뒤집은 운동... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855839
-- "골다공증 있는데, 운동 해도 될까?"… 물리치료사가 알려주는 안전한 운... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72041
-- "긁고 또 긁고"… 겨울철 노년층 가려움증, 몸속 질환 신호? (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238687
-- [특집기획 : 시니어 건강 프로젝트 _건강이 주문 되었습니다.] 노인운동... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=327018

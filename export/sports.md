@@ -1,17 +1,17 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-29 03:08 (한국 시간)
+갱신: 2026-12-29 04:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **이강인** (축구, 기사 68건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
+- **이강인** (축구, 기사 70건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과, 부상
 - **손흥민** (축구, 기사 58건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **김민재** (축구, 기사 55건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과, 대표팀
+- **김민재** (축구, 기사 56건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
 - **신유빈** (기타 종목, 기사 43건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
 - **이정현** (농구, 기사 43건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
 - **K리그** (축구, 기사 40건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과, 부상
 - **김연경** (배구, 기사 26건) · 많이 다룬 방향: 대표팀
-- **오현규** (축구, 기사 15건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
+- **오현규** (축구, 기사 16건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
 - **피겨** (기타 종목, 기사 15건) · 많이 다룬 방향: 대표팀
+- **안세영** (기타 종목, 기사 14건) · 많이 다룬 방향: 경기 결과
 - **V리그** (배구, 기사 13건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
-- **안세영** (기타 종목, 기사 13건)
 - **이정후** (야구, 기사 13건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **KBL** (농구, 기사 11건) · 많이 다룬 방향: 경기 결과
 - **김길리** (기타 종목, 기사 10건)
@@ -38,12 +38,19 @@
    - [오피셜] '김연경의 언니' 황연주, 공식 은퇴식 치른다... 31일 도로공사... https://www.starnewskorea.com/sports/2026/12/29/2026122821193524768
    - [오피셜] 여자배구 현대건설, 2026년 마지막 날 '꽃사슴' 황연주 은퇴식... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553820478
    - 여자 프로배구 현대건설, 31일 수원 홈경기서 '기록의 여왕' 황연주 공식... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437227
-6. **신유빈** (언론사 20곳)
+6. **신유빈** (언론사 19곳)
    - 신유빈 "올해는 8점…내년에는 부상없이 결승까지" http://www.yonhapnewstv.co.kr/news/MYH20261228233419VBA
    - ‘어깨 투혼’ 신유빈 홀로 2승… 대한항공, 종합탁구선수권 여자 단체... https://sports.khan.co.kr/article/202612282319003?pt=nv
    - 신유빈 앞세운 대한항공, 종합탁구 여자 단체전 2연패 https://news.sbs.co.kr/news/endPage.do?news_id=N1008913376&plink=ORI&cooper=NAVER
 
 ## 최근 24시간 스포츠 소식
+- [오피셜] 드디어 공식발표! 안세영 또또 대기록 정조준→인도 오픈 1번... (xportsnews.com) https://www.xportsnews.com/article/2232990
+- 11 경기 째 무승 ‘EPL 최하위’ 입스위치, ‘비엘사 사단’ 코르베란 감... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612290333003?pt=nv
+- '韓 에이스' 이강인 절호의 찬스! 아시안컵 연기→1월 대표팀 차출 피했... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122823355376903
+- '독일 국가대표도 실력으로 제쳤다!' 김민재 , 분데스리가 전반기 평가 ... (osen.co.kr) http://www.osen.co.kr/article/G1112929109
+- '승점자판기' 꼬리표, 스스로 떼냈다…현대건설에 '리버스 스윕'한 SOOP→... (sportschosun.com) https://www.sportschosun.com/volleyball/2026-12-29/202612290100164410012306
+- 'EPL 이적설' 오현규(25) 초대형 경사! 구단 역대 최고액 가능성…토트... (sportschosun.com) https://www.sportschosun.com/football/2026-12-28/202612290100162720012196
+- 하늘도 이강인 돕는다! 시메오네 감독도 안도의 한숨…아시안컵 전격 연... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027294
 - "중고생 빰 때리며 폭력, 승부조작 만연" 일본 지도자 충격 폭로...여전... (sportschosun.com) https://www.sportschosun.com/football/2026-12-28/202612280100163710012265
 - "선수는 때려야 알아듣는다"…日 감독, 중국 유소년 현장에서 목격한 충... (xportsnews.com) https://www.xportsnews.com/article/2233017
 - "한국 선수들에게 살기마저 느꼈다" 日 국가대표 출신 공격수의 14년 만... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027293
@@ -67,10 +74,3 @@
 - ''HERE WE GO 컨펌' 이강인 5개월 만에 배신 당하나, 시메오네+아틀레티... (sportschosun.com) https://www.sportschosun.com/football/2026-12-28/202612280100163860012274
 - 절대 1강은 없다… 프로배구 남녀부 '왕좌의 게임' (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=566187
 - 수원 kt, '전반 69점 화력쇼' 앞세워 DB전 6연패 탈출… 104-75 완파하고... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437239
-- ‘무관’ 김시우 상금은 ‘톱10’ (kmib.co.kr) https://www.kmib.co.kr/article/20261228501696
-- "강백호표 파워 스윙, ML에서도 통할 것"…美ML스카우트가 분석한 韓빅... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-29/202612290100164170012292
-- ‘신인감독 김연경2’ 종영… 프로팀 창단 목표는 미완 (kmib.co.kr) https://www.kmib.co.kr/article/20261228501829
-- 골잡이가 급한 전북, 1호 영입은 MF…벤투스럽네 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612290108006?pt=nv
-- 드래프트 5순위가 ‘대구의 왕’이 됐다 (kmib.co.kr) https://www.kmib.co.kr/article/20261228501691
-- "강인아 힘들어?" 이강인 은 왜 눈밭에서 달렸을까...PSG 하키미까지 댓... (osen.co.kr) http://www.osen.co.kr/article/G1112929197
-- 또 스토킹 흉기 피습‥이번에도 법원이 기각 (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nw2500/article/10003758_36989.html

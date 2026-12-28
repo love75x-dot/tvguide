@@ -1,7 +1,7 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-29 03:08 (한국 시간)
+갱신: 2026-12-29 04:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 73곳)
+1. **자율주행** (언론사 72곳)
    - 카카오모빌리티, 서울시 자율주행 운송플랫폼 민간사업자 재선정 https://www.globale.co.kr/news/articleView.html?idxno=42516
    - BYD, 中 차량 300만대에 도심 자율주행 SW 무료로 푼다 https://www.chosun.com/economy/auto/2026/12/29/AXFPLLPPHJGFDKFNUU5V2FECNA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - “현대차 압도적 양산 규모에… 글로벌 시장 데이터 확보로 자율주행 기... https://www.donga.com/news/Economy/article/all/20261228/135279054/2
@@ -9,10 +9,10 @@
    - 나우로보틱스, 국산 AI 반도체 기반 피지컬 AI 개발 성과 공개… 산업용... https://www.irobotnews.com/news/articleView.html?idxno=50315
    - [뉴스이슈&비즈] 반도체만 웃는 한국 산업…철강·석화는 4년째 '흐림' http://www.issuenbiz.com/news/articleView.html?idxno=83085
    - 반도체 수출만 내년에도 ‘맑음’… 철강-석유화학 4년째 ‘흐림’ https://www.donga.com/news/Economy/article/all/20261228/135279168/2
-3. **현대차** (언론사 31곳)
+3. **현대차** (언론사 30곳)
+   - [글로벌 차(車) 재편] 현대차 ·토요타·폭스바겐, 중국서 40% 급감하자 ‘... https://www.g-enews.com/view.php?ud=2026122821183646292bd56fbc3c_1
    - “현대차 압도적 양산 규모에… 글로벌 시장 데이터 확보로 자율주행 기... https://www.donga.com/news/Economy/article/all/20261228/135279054/2
    - 현대차 참여하는 새만금 AI 프로젝트…미래 모빌리티·로봇산업 거점 만... http://www.hansbiz.co.kr/news/articleView.html?idxno=899074
-   - 비야디 “도심 주행 보조 공짜”…과금 부담 커지는 현대차 https://www.khan.co.kr/article/202612282048025
 4. **전기차** (언론사 27곳)
    - 中 전기차 공세에 밀린 美 포드…독일 자동차 생산 100년 만에 접는다 https://www.dailian.co.kr/news/view/1732751/?sc=Naver
    - 전기차에 밀리는 수입 내연기관차…가솔린 점유율 7%대로 https://www.gpkorea.com/news/articleView.html?idxno=150046
@@ -51,7 +51,7 @@
    - 라이더유니온 “천룡인 아파트 전국 263곳···몇몇 고급아파트 유별난... https://weekly.khan.co.kr/article/202612281554001
 
 ## 지금 IT 이슈
-1. **유출** (언론사 84곳)
+1. **유출** (언론사 83곳)
    - 동원F&B, 고객센터 외부 업체 해킹 으로 전화번호 5,168개 유출 https://www.globale.co.kr/news/articleView.html?idxno=42517
    - 대한의사협회 회원 정보 유출 , 면허번호·회비·징계 여부 포함 https://www.globale.co.kr/news/articleView.html?idxno=42514
    - 위솝, CU스쿨 유출···점주·근무자 급여액·4대보험·비밀번호 포함 https://www.nbntv.co.kr/news/articleView.html?idxno=4029837
@@ -77,6 +77,9 @@
    - AI 비서 상담 요청 전화 폭증… 은행 “가이드라인 절실” https://www.segye.com/newsView/20261228513682?OutUrl=naver
 
 ## 최근 자동차·오토바이 소식
+- 美 11월 상품 무역적자 사상 최대…AI 설비투자 영향 (tfmedia.co.kr) https://www.tfmedia.co.kr/news/article.html?no=210186
+- “소송으로 맞불, 관세 틈새로 돌풍”…중국차 모방 논란, 유럽시장 양... (g-enews.com) https://www.g-enews.com/view.php?ud=202612282148563282bd56fbc3c_1
+- [글로벌 차(車) 재편] 현대차 ·토요타·폭스바겐, 중국서 40% 급감하자 ‘... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122821183646292bd56fbc3c_1
 - 카카오모빌리티, 서울시 자율주행 운송플랫폼 민간사업자 재선정 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42516
 - 페로타임즈 손바닥뉴스 12월28일(월) (ferrotimes.com) http://www.ferrotimes.com/news/articleView.html?idxno=52301
 - 한-에콰도르 SECA 28일 발효…핵심광물 공급망 다변화 (ferrotimes.com) http://www.ferrotimes.com/news/articleView.html?idxno=52290
@@ -94,11 +97,12 @@
 - 소마젠 상한가·마크로젠 27.4%↑…유전체 분석주 강세 (kjdaily.com) https://www.kjdaily.com/article.php?aid=1798470187696596276
 - 인터엑스 회전율 103.85%…다비오 86.77% (kjdaily.com) https://www.kjdaily.com/article.php?aid=1798470087696597276
 - 조선·배터리 '맑음(대체로) '…석화·차 '흐림' (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1076320
-- 中 전기차 공세에 밀린 美 포드…독일 자동차 생산 100년 만에 접는다 (dailian.co.kr) https://www.dailian.co.kr/news/view/1732751/?sc=Naver
-- 테슬라 사이버캡 경쟁 돌입…10년 비관론자도 돌아섰다 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=99121
-- [하나금융그룹의 생산적금융④] 151억원 출연으로 방산 협력사 보증 한... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2431904
 
 ## 최근 IT 소식
+- [기자수첩] 소버린 AI , 돈버린 되지 않길 (mt.co.kr) https://www.mt.co.kr/opinion/2026/12/29/2026122411032845744
+- 팔로알토 네트웍스 "AI 공격 프레임워크, 두 달 동안 2배 이상 증가" (datanet.co.kr) https://www.datanet.co.kr/news/articleView.html?idxno=301709
+- [특별 인터뷰] 이병도 충남교육감 "교육은 속도가 아니라 방향…아이 한... (greened.kr) https://www.greened.kr/news/articleView.html?idxno=358851
+- 삼성, 모바일·네트워크 적자에 최상위 갤럭시 중심 수익 개선 (g-enews.com) https://www.g-enews.com/view.php?ud=202612281749488512fbbec65dfb_1
 - [기획시리즈:유럽의 전쟁] 실전 군사력 비교...나토+우크라이나 vs 러시... (g-enews.com) https://www.g-enews.com/view.php?ud=20261229030228503820990b2dc5_1
 - SKT·카카오, '모두의 AI ' 손본다...전화 처리 용량 4배로 늘리고 예약 ... (insight.co.kr) https://www.insight.co.kr/news/587625
 - 동원F&B, 고객센터 외부 업체 해킹 으로 전화번호 5,168개 유출 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42517
@@ -115,7 +119,3 @@
 - “내년 체르노빌급 대재앙 가능성” AI 대부 경고 (kmib.co.kr) https://www.kmib.co.kr/article/20261228501766
 - 美 반도체 수출통제 강화에 중국, 한국에 협력 손짓 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125081
 - 靑, '모두의 AI ' 성능 논란에 개선 약속…유료화도 검토 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125078
-- 위솝, CU스쿨 유출···점주·근무자 급여액·4대보험·비밀번호 포함 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029837
-- 리테일테크, 랜섬웨어 감염···이름·휴대전화·이메일·주소 노출 우... (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029836
-- 카카오클라우드도 해킹 , 개인정보 에 접속 인증키까지 유출 정황 (byline.network) https://byline.network/?p=9004111222633657
-- [2027 해외 유망주] 바이오젠 ② 상반기 '펠자르타맙' 3상이 분수령 (newspim.com) https://www.newspim.com/news/view/20261229000003

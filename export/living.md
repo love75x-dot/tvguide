@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-29 03:08 (한국 시간)
+갱신: 2026-12-29 04:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 49건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
 - **김장** (계절 살림, 기사 24건)
@@ -33,6 +33,7 @@
 - 할인행사: 블프, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- CA 주, 데이터센터 증가에 따른 주민 전기 요금 부담 방지 나서 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513991
 - [AI 전기 료 전쟁③] 전기 똑같이 쓴 AI 데이터센터, 기본 요금 은 왜 3.3배... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122818314314669a1f309431_1
 - 포스코 포항제철소, 한파 대비 안전관리 강화… 난방 쉼터 마련 (ferrotimes.com) http://www.ferrotimes.com/news/articleView.html?idxno=52287
 - 가습기 살균제 사망자 위자료 4억원…피해자 가족도 배상 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125080
@@ -52,4 +53,3 @@
 - 발에 가글을 부어보세요… 생활의 지혜가 따로 없네요 [위키 꿀팁 ] (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186744
 - 환경산업기술원 노조, 충남 이전 결정 반발···"집적 배치 원칙 어긋나... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2509365
 - 사과 운송 중 결로 예측한다…경북과학대, 스마트 포장 현장 실증 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04624806645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 허태정 대전시장, 동구 쪽방촌 방문···방한용품 전달과 안부 살펴 (paxetv.com) http://www.paxetv.com/news/articleView.html?idxno=290473

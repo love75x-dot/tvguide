@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-28 16:08 (한국 시간)
+갱신: 2026-12-28 17:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 71건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과, 부상
-- **이강인** (축구, 기사 68건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
+- **이강인** (축구, 기사 65건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **손흥민** (축구, 기사 64건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **김민재** (축구, 기사 50건) · 많이 다룬 방향: 부상, 이적·계약, 대표팀, 경기 결과
-- **김연경** (배구, 기사 30건) · 많이 다룬 방향: 대표팀, 경기 결과
-- **신유빈** (기타 종목, 기사 28건) · 많이 다룬 방향: 경기 결과, 부상
-- **피겨** (기타 종목, 기사 24건)
-- **오현규** (축구, 기사 19건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
+- **K리그** (축구, 기사 62건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과, 부상
+- **김민재** (축구, 기사 54건) · 많이 다룬 방향: 부상, 이적·계약, 대표팀, 경기 결과
+- **신유빈** (기타 종목, 기사 32건) · 많이 다룬 방향: 경기 결과, 부상
+- **김연경** (배구, 기사 27건) · 많이 다룬 방향: 대표팀
+- **이정현** (농구, 기사 24건) · 많이 다룬 방향: 경기 결과, 부상
+- **오현규** (축구, 기사 17건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
+- **피겨** (기타 종목, 기사 15건)
 - **KBL** (농구, 기사 14건) · 많이 다룬 방향: 경기 결과, 부상
-- **T1** (기타 종목, 기사 14건) · 많이 다룬 방향: 경기 결과
-- **안세영** (기타 종목, 기사 14건)
-- **이정현** (농구, 기사 13건) · 많이 다룬 방향: 경기 결과, 부상
-- **이정후** (야구, 기사 11건) · 많이 다룬 방향: 경기 결과, 부상
-- **V리그** (배구, 기사 9건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
-- **김우진** (기타 종목, 기사 8건) · 많이 다룬 방향: 경기 결과, 부상
+- **안세영** (기타 종목, 기사 13건)
+- **T1** (기타 종목, 기사 10건) · 많이 다룬 방향: 경기 결과
+- **V리그** (배구, 기사 10건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **이정후** (야구, 기사 10건) · 많이 다룬 방향: 경기 결과
+- **KLPGA** (골프, 기사 8건)
 
 ## 지금 스포츠 이슈
-1. **재계약** (언론사 29곳)
-   - 에드가, 2027년에도 대구와 함께...1년 재계약 발표 https://www.mk.co.kr/article/12244218
-   - FC서울, 중원의 핵심 미드필더 이승모와 재계약! https://www.dailian.co.kr/news/view/1732742/?sc=Naver
-   - ' K리그 1 챔피언' FC서울, 미드필더 이승모와 재계약…올해 6골 2도움 https://www.newsis.com/view/NISX20261228_0003926055
-2. **러시아 피겨** (언론사 14곳)
-   - '김연아와 악연' 러시아 피겨 대모 타라소바 별세…올림픽 금메달 7개 https://www.kado.net/news/articleView.html?idxno=2094105
-   - 올림픽 金 7개 배출한 ‘러시아 피겨 대모’ 타라소바 별세…향년 79세 https://www.mk.co.kr/article/12244102
-   - ‘김연아 라이벌’ 아사다 마오의 스승···‘러시아 피겨 명장’ 타라... https://www.khan.co.kr/article/202612281400001
-3. **K리그** (언론사 26곳)
-   - ' K리그 2 베스트11 후보 품었다' 서울 이랜드, 양발잡이 측면 수비수 김주... https://news.monsterzym.com/index.php?mid=sports_asia&type=main&document_srl=10456710
-   - [오피셜] "정경호 감독님이 불러준 덕분에"…강원, K리그 224경기 베테랑... https://mhnse.com/news/articleView.html?idxno=1755393
-   - 파울루 벤투 돌아온 K리그…울산, 토니 포포비치까지 노린다 https://www.topstarnews.net/news/articleView.html?idxno=16311918
-4. **포포비치** (언론사 21곳)
+1. **재계약** (언론사 26곳)
+   - 대구FC, 에드가와 1년 재계약…만 40세에 K리그 1 다시 뛴다 https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095829
+   - 포항, 주전 골키퍼 황인재와 재계약…내년에도 스틸야드 지킨다 https://isplus.com/article/view/isp202612280089
+   - 포항, 주전 GK 황인재와 재계약…대구와 서울도 에드가-이승모와 동행 ... https://sports.donga.com/sports/article/all/20261228/135276169/1
+2. **1위** (언론사 24곳)
+   - 소노 이정현, 프로 데뷔 첫 올스타 팬·선수 투표 1위 https://www.topstarnews.net/news/articleView.html?idxno=16311979
+   - 프로농구 고양 소노 이정현, 데뷔 첫 올스타 투표 1위 https://www.kyeonggi.com/article/20261228580408
+   - '고양의 황태자' 이정현, 프로 데뷔 후 첫 KBL 올스타 투표 1위 https://www.hankookilbo.com/news/article/A2026122816470003469?did=NA
+3. **포포비치** (언론사 18곳)
+   - 포포비치, 호주 대표팀 감독 사임…英 가디언 "K리그1행 유력" http://www.stoo.com/article.php?aid=110578044452
    - 포포비치 호주 감독 사퇴…외인 감독 찾는 울산 새 사령탑 후보 거론 https://www.sedaily.com/article/20131605?ref=naver
    - 파울루 벤투 돌아온 K리그…울산, 토니 포포비치까지 노린다 https://www.topstarnews.net/news/articleView.html?idxno=16311918
-   - 포포비치, 호주 대표팀 과 결별… K리그1 울산 부임설 https://www.munhwa.com/article/11641719?ref=naver
-5. **타라소바** (언론사 21곳)
-   - ‘김연아와 악연’ 러 피겨 대모 타라소바 별세…향년 79세 https://www.donga.com/news/Inter/article/all/20261228/135275866/1
-   - '김연아와 악연' 러시아 피겨 대모 타라소바 별세…올림픽 금메달 7개 https://www.kado.net/news/articleView.html?idxno=2094105
-   - 올림픽 金 7개 배출한 ‘러시아 피겨 대모’ 타라소바 별세…향년 79세 https://www.mk.co.kr/article/12244102
-6. **연제운 영입** (언론사 9곳)
-   - "미들 수비 강화" 강원FC, 베테랑 중앙 수비수 연제운 영입 https://chmbc.co.kr/article/14205844
-   - 강원FC 연제운 영입…수비진 개편 신호탄 https://www.kado.net/news/articleView.html?idxno=2094115
-   - [오피셜] 정경호 감독과 재회한 ‘베테랑 센터백’…강원, 연제운 영입... https://www.goal.com/kr/뉴스/a/blt7ccbc374c4a3c20f
+4. **손가락 골절** (언론사 11곳)
+   - '손가락 골절' 한태준, 올스타전 불참…현대캐피탈 황승빈 대체 선발 https://www.jemin.com/news/articleView.html?idxno=855785
+   - '아, 손가락 골절' 한태준 올스타전 출전 불발됐다…황승빈 대체 선수 ... https://www.spotvnews.co.kr/news/articleView.html?idxno=1027242
+   - 황승빈, ‘손가락 골절’ 한태준 대신 올스타전 출전 https://www.munhwa.com/article/11641735?ref=naver
+5. **고지원 사랑의열매** (언론사 11곳)
+   - KLPGA 고지원, 사랑의열매에 2000만원 기부 “버킷리스트였던 나눔 실천... https://www.dailian.co.kr/news/view/1732801/?sc=Naver
+   - 프로골퍼 고지원, 사랑의열매에 2000만 원 기부...나눔리더 골드 가입 https://www.kmaeil.com/news/articleView.html?idxno=663596
+   - KLPGA 고지원, 사랑의열매에 2천만원 기부 https://www.thegolftimes.co.kr/news/articleView.html?idxno=82512
+6. **신유빈** (언론사 19곳)
+   - [IS 제천] 혼복 세계 1위에도 ‘2026년 8점’ 매긴 신유빈 “과정에 후회... https://isplus.com/article/view/isp202612280056
+   - ‘세계 1위’ 신유빈 -임종훈 꺾은 조도 우승 실패…한국탁구 미래 밝다... http://www.osen.co.kr/article/G1112929025
+   - 신유빈이 "잘 하는구나" 인정한 후배, 5년 만에 정상 탈환 "언니한테 많... https://www.nocutnews.co.kr/news/6628041?utm_source=naver&utm_medium=article&utm_campaign=20261228163904
 
 ## 최근 24시간 스포츠 소식
-- 첫 상금 전액 기부했던 김민별, 3년째 고향 병원에 1000만원씩 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=726149
-- 신유빈 -임종훈 조, 탁구 종합선수권 혼복 2연패 무산…준결승서 유한나... (swtvnews.com) https://swtvnews.com/news/newsview.php?ncode=1065595595982647
-- ‘다시 뛰는 꼴찌의 꿈’ 현대모비스, 프림 합류 ‘진짜 완전체’로 202... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612281607003?pt=nv
-- 김민재 에 유럽 9개 구단 러브콜…공식 제안은 없고 뮌헨은 최대 214억 원... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187037
-- 프로농구 오늘(28일) 경기 일정…DB VS KT (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16311909
-- "미들 수비 강화" 강원FC, 베테랑 중앙 수비수 연제운 영입 (chmbc.co.kr) https://chmbc.co.kr/article/14205844
-- 황승빈, ‘손가락 골절’ 한태준 대신 올스타전 출전 (munhwa.com) https://www.munhwa.com/article/11641735?ref=naver
-- '영원한 레젠드' 황연주 은퇴식 열린다...31일 배구팬과 진짜 마지막 인... (isplus.com) https://isplus.com/article/view/isp202612280085
-- 황연주, 31일 수원서 현대건설 은퇴식…팬들과 마지막 인사 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16311939
-- 가스공사 인기가 이정도? 1월 2일 경기 4분만에 매진 (imaeil.com) https://www.imaeil.com/page/view/2026122816051075542
-- [GOAL 이슈] ‘심판의 눈 가리고 아웅’ 이것이 과연 징계일까? ‘충격의... (goal.com) https://www.goal.com/kr/뉴스/a/blt886a10bc7e3b649e
-- ‘수원의 딸’ 탁구 스타 신유빈 “올해 점수는 8점” (kyeonggi.com) https://www.kyeonggi.com/article/20261228580316
-- 에드가, 2027년에도 대구와 함께...1년 재계약 발표 (mk.co.kr) https://www.mk.co.kr/article/12244218
-- '기록의 여왕' 황연주, 31일 현대건설 홈경기서 은퇴식 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=793158
-- FC서울, 중원의 핵심 미드필더 이승모와 재계약! (dailian.co.kr) https://www.dailian.co.kr/news/view/1732742/?sc=Naver
-- '마흔을 앞두고도 멈추지 않는 득점 본능' 대구FC, ‘살아있는 전설’ ... (monsterzym.com) https://news.monsterzym.com/index.php?mid=sports_asia&type=main&document_srl=10456716
-- [SW포커스] 확 바뀐 외인 지도… 새해엔 누가 풍년가 부를까 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261228512202
-- '대한축구협회와 이임생 꾸짖던' 민형배 시장, 광주FC 해체시키나…"부... (xportsnews.com) https://www.xportsnews.com/article/2233006
-- [공식발표] 이강인 진짜 미쳤다! 깜짝 경사, 세계 최우수 투자상 최종후... (sportschosun.com) https://www.sportschosun.com/football/2026-12-28/202612280100160100011969
-- V - 리그 레전드! '꽃사슴' 황연주 은퇴식 열린다...2026년 마지막 날 개최... (osen.co.kr) http://www.osen.co.kr/article/G1112928983
-- 기니 축구 국가 대표팀 두아르테 감독, 임금 체불 사태에 사임 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3794509
-- 프로축구 서울, MF 이승모와 동행 연장 “이루고 싶은 꿈 많이 남았다” (isplus.com) https://isplus.com/article/view/isp202612280064
-- 박동원 보내고도 외부 영입 선 그은 LG…FA 시장 남은 유일한 포수 최재... (sports.donga.com) https://sports.donga.com/sports/article/all/20261228/135277110/1
-- '단발병' 부르는 상큼 미모, 나지원 치어리더 [치얼UP영상] (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122713181782603
-- 이강인 빅뱅 패러디에 이승우도 당황…소속팀까지 나섰다 (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41921
-- '삐딱한 전역모 논란' 파격 행동의 박승수, 성장 더딘 탓에 뉴캐슬 떠나... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027232
-- 포포비치 호주 감독 사퇴…외인 감독 찾는 울산 새 사령탑 후보 거론 (sedaily.com) https://www.sedaily.com/article/20131605?ref=naver
-- [유노유농] 분당 삼성 U12 대표팀 살림꾼 민예준 "팀 먼저 생각하고 팀과... (rookie.co.kr) http://www.rookie.co.kr/news/articleView.html?idxno=133404
-- '빌드업, 조율 겸비한 베테랑 품었다' 강원FC, 정경호호 뒷문 이끌 수비... (monsterzym.com) https://news.monsterzym.com/index.php?mid=sports_asia&type=main&document_srl=10456713
-- '손가락 골절' 우리카드 한태준, 결국 올스타전 출전 불발…현대캐피탈... (osen.co.kr) http://www.osen.co.kr/article/G1112928985
+- 현대캐피탈 세터 황승빈, ‘손가락 부상’ 한태준 대체 선수로 올스타행 (mk.co.kr) https://www.mk.co.kr/article/12244325
+- 소노 이정현, 프로 데뷔 첫 올스타 팬·선수 투표 1위 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16311979
+- 프로농구 고양 소노 이정현, 데뷔 첫 올스타 투표 1위 (kyeonggi.com) https://www.kyeonggi.com/article/20261228580408
+- 프로골퍼 김민별 선수, 춘천성심병원에 1000만원 후원 (kado.net) https://www.kado.net/news/articleView.html?idxno=2094156
+- 포포비치, 호주 대표팀 감독 사임…英 가디언 "K리그1행 유력" (stoo.com) http://www.stoo.com/article.php?aid=110578044452
+- 우리카드 세터 한태준, 손가락 부상으로 올스타전 불참…황승빈 대체 출... (stoo.com) http://www.stoo.com/article.php?aid=110578267474
+- 밴쿠버·소치 올림픽 ‘김연아와 악연’…러시아 피겨 대모 별세, 향년... (mk.co.kr) https://www.mk.co.kr/article/12244322
+- 추미애“전국체육대회 5연패·동계 23연패 대단하다” (sportsseoul.com) https://www.sportsseoul.com/news/read/1659218?ref=naver
+- [오피셜] 선수단에 이어 코칭스태프까지 대대적 개편… '창단 첫 시즌 1... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315278
+- '러 피겨 대모' 타라소바 별세…'김연아 라이벌' 아사다 마오 지도 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261228170853xgl
+- '고양의 황태자' 이정현, 프로 데뷔 후 첫 KBL 올스타 투표 1위 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122816470003469?did=NA
+- '한국 최연소 챔피언' 김현우 "조명우처럼 크고 싶어요"…16세 '조명우 ... (thebilliards.kr) https://www.thebilliards.kr/news/articleView.html?idxno=32905
+- 김연아 쇼트 연기 “다소 지루했다”던 ' 피겨 명장' 타라소바 별세 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122815550001219?did=NA
+- 재정난 광주FC 향한 강도 높은 혁신 예고… 민형배 “해산·기업구단 전... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261228514244
+- 대구FC, 에드가와 1년 재계약…만 40세에 K리그 1 다시 뛴다 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095829
+- 매킬로이·셰플러부터 김시우·김주형까지…84명 마스터스 초청장 확보 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03768726645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- ‘슈퍼 루키’ 이주영이 바꾼 가스공사…데뷔 이후 6승 1패 (kmib.co.kr) https://www.kmib.co.kr/article/20261228501142
+- '39세에도 두 자릿수 득점' 에드가, 대구의 K리그 1 여정 함께한다…세징... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1755436
+- SOOP 수퍼스 고예림, 공수서 빛난 베테랑의 품격 (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=933338
+- 프로농구 소노 이정현, 데뷔 첫 올스타 투표 1위 (yna.co.kr) https://www.yna.co.kr/view/AKR20261228137200007?input=1195m
+- "축협, 30년간 무능·무책임·무기력"…여야 4당 한자리에 모인 이유 (hankyung.com) https://www.hankyung.com/article/202612286325H
+- 4대 금융 올해도 치열했던 유튜브 마케팅 경쟁, 조회수 '천만' 넘긴 영상... (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455431
+- 日 야구 대표팀 주축 타자 마키, MLB 도전 의사…"사토에 자극 받아" (newsis.com) https://www.newsis.com/view/NISX20261228_0003926157
+- 국회 측 "조희대 출석 촉구"…曺 측 "법관 증인 채택 불가" 신경전(종합... (news1.kr) https://www.news1.kr/society/court-prosecution/6400583
+- 소노 이정현, 데뷔 첫 올스타 투표 1위…유기상·허훈 제쳤다 (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1755540
+- [단독] 원더독스서 더 커진 '프로의 꿈'…대학도 그만둔 츠바키 "한국서... (isplus.com) https://isplus.com/article/view/isp202612280013
+- [IS 제천] 혼복 세계 1위에도 ‘2026년 8점’ 매긴 신유빈 “과정에 후회... (isplus.com) https://isplus.com/article/view/isp202612280056
+- 최하위로 새해 맞는 현대모비스… 아쉬움 속에서 피어나는 희망가 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261228513831
+- ‘세계 1위’ 신유빈 -임종훈 꺾은 조도 우승 실패…한국탁구 미래 밝다... (osen.co.kr) http://www.osen.co.kr/article/G1112929025
+- [2026 체육 결산] 설원의 기적, 월드컵의 참사…'극과 극' 달린 한국 체... (ajunews.com) https://www.ajunews.com/view/20261228162849583

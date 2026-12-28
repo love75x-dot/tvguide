@@ -1,17 +1,23 @@
 {
- "updated": "2026-12-28T16:08:34.107974+09:00",
+ "updated": "2026-12-28T17:10:56.670129+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 81,
+   "count": 82,
    "angles": [
     "효능",
-    "먹는 법",
     "에 좋은",
+    "먹는 법",
     "부작용"
    ],
    "items": [
+    {
+     "title": "혈당 측정 넘어 생활 습관 관리 로…1177만 당뇨병 예방시장 잡아라",
+     "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=262339",
+     "t": "2026-12-28T16:40:00+09:00",
+     "by": "insightkorea.co.kr"
+    },
     {
      "title": "\"먹고 걸으며 혈당 확인\"...10명 중 6명 공복 혈당 감소",
      "link": "https://www.fnnews.com/news/202612281553529425",
@@ -35,23 +41,17 @@
      "link": "https://www.pharmnews.com/news/articleView.html?idxno=309331",
      "t": "2026-12-28T15:22:00+09:00",
      "by": "pharmnews.com"
-    },
-    {
-     "title": "에스디바이오센서, 대체 혈당 측정기 및 검사지 무상 제공",
-     "link": "http://www.paxetv.com/news/articleView.html?idxno=290445",
-     "t": "2026-12-28T15:18:00+09:00",
-     "by": "paxetv.com"
     }
    ]
   },
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 13,
+   "count": 11,
    "angles": [
-    "부작용",
     "에 좋은",
-    "먹는 법"
+    "먹는 법",
+    "부작용"
    ],
    "items": [
     {
@@ -247,6 +247,46 @@
    ]
   },
   {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "우울증 뇌, 단백질 '양' 아닌 '짝짓기'가 달랐다",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=100539",
+     "t": "2026-12-28T16:48:00+09:00",
+     "by": "eroun.net"
+    },
+    {
+     "title": "\"우울하면 뇌도 늙을까?\"… 우울증 환자 뇌 노화 속도 달라",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72008",
+     "t": "2026-12-28T16:02:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "여가시간 운동 많이 할수록 우울증·불안장애·PTSD 위험 낮아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633831",
+     "t": "2026-12-28T07:58:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설...",
+     "link": "https://www.donga.com/news/Health/article/all/20261224/135263243/2",
+     "t": "2026-12-26T13:01:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "자살은 사회적 재난이라더니…치료저항성 우울증 지원은 사각지대",
+     "link": "https://www.news1.kr/bio/welfare-medical/6396745",
+     "t": "2026-12-26T06:00:00+09:00",
+     "by": "news1.kr"
+    }
+   ]
+  },
+  {
    "name": "치매",
    "kind": "질환·증상",
    "count": 6,
@@ -289,42 +329,42 @@
    ]
   },
   {
-   "name": "우울증",
+   "name": "대상포진",
    "kind": "질환·증상",
    "count": 5,
    "angles": [
-    "부작용"
+    "에 좋은"
    ],
    "items": [
     {
-     "title": "\"우울하면 뇌도 늙을까?\"… 우울증 환자 뇌 노화 속도 달라",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72008",
-     "t": "2026-12-28T16:02:00+09:00",
-     "by": "hidoc.co.kr"
+     "title": "시흥시, 65세 이상 취약계층 대상포진 무료 예방 접종 지원",
+     "link": "https://siminilbo.co.kr/news/newsview.php?ncode=1160260402727077",
+     "t": "2026-12-28T16:40:00+09:00",
+     "by": "siminilbo.co.kr"
     },
     {
-     "title": "여가시간 운동 많이 할수록 우울증·불안장애·PTSD 위험 낮아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633831",
-     "t": "2026-12-28T07:58:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "강북구, 내년부터 65세 이상 구민에 대상포진 예방 접종비 지원",
+     "link": "https://www.cnbizm.com/news/articleView.html?idxno=326134",
+     "t": "2026-12-28T11:52:00+09:00",
+     "by": "cnbizm.com"
     },
     {
-     "title": "우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설...",
-     "link": "https://www.donga.com/news/Health/article/all/20261224/135263243/2",
-     "t": "2026-12-26T13:01:00+09:00",
-     "by": "donga.com"
+     "title": "[서울&] 강북구, 내년부터 65세 이상 전 구민에 대상포진 예방 접종 지원...",
+     "link": "http://www.seouland.com/arti/society/society_general/25230.html",
+     "t": "2026-12-28T11:38:00+09:00",
+     "by": "seouland.com"
     },
     {
-     "title": "자살은 사회적 재난이라더니…치료저항성 우울증 지원은 사각지대",
-     "link": "https://www.news1.kr/bio/welfare-medical/6396745",
-     "t": "2026-12-26T06:00:00+09:00",
-     "by": "news1.kr"
+     "title": "[한방칼럼] 예방 접종 후에도 안심할 수 없는 대상포진, 단계별 관리와 ...",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095601",
+     "t": "2026-12-27T14:38:00+09:00",
+     "by": "kyongbuk.co.kr"
     },
     {
-     "title": "우울증 유전적 소인 높을수록 심부전·당뇨병 위험도 높아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633764",
-     "t": "2026-12-25T19:38:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "[100세 처방전] \"물집은 사라졌는데 통증은 3년째\"…대상포진, 조기 치료...",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690122.html",
+     "t": "2026-12-26T19:35:00+09:00",
+     "by": "tvchosun.com"
     }
    ]
   },
@@ -434,64 +474,34 @@
    ]
   },
   {
-   "name": "대상포진",
-   "kind": "질환·증상",
+   "name": "단백질",
+   "kind": "영양제",
    "count": 4,
-   "angles": [
-    "에 좋은"
-   ],
+   "angles": [],
    "items": [
     {
-     "title": "강북구, 내년부터 65세 이상 구민에 대상포진 예방 접종비 지원",
-     "link": "https://www.cnbizm.com/news/articleView.html?idxno=326134",
-     "t": "2026-12-28T11:52:00+09:00",
-     "by": "cnbizm.com"
+     "title": "우울증 뇌, 단백질 '양' 아닌 '짝짓기'가 달랐다",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=100539",
+     "t": "2026-12-28T16:48:00+09:00",
+     "by": "eroun.net"
     },
     {
-     "title": "[서울&] 강북구, 내년부터 65세 이상 전 구민에 대상포진 예방 접종 지원...",
-     "link": "http://www.seouland.com/arti/society/society_general/25230.html",
-     "t": "2026-12-28T11:38:00+09:00",
-     "by": "seouland.com"
+     "title": "네츄럴코어, 26종 단백질 포트폴리오 공개",
+     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76415",
+     "t": "2026-12-28T16:02:00+09:00",
+     "by": "amnews.co.kr"
     },
     {
-     "title": "[한방칼럼] 예방 접종 후에도 안심할 수 없는 대상포진, 단계별 관리와 ...",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095601",
-     "t": "2026-12-27T14:38:00+09:00",
-     "by": "kyongbuk.co.kr"
+     "title": "“단백질·탄수화물 한번에 챙긴다”… 강민경이 먹은 ‘세 가지 식품’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302066.html",
+     "t": "2026-12-27T08:01:00+09:00",
+     "by": "health.chosun.com"
     },
     {
-     "title": "[100세 처방전] \"물집은 사라졌는데 통증은 3년째\"…대상포진, 조기 치료...",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690122.html",
-     "t": "2026-12-26T19:35:00+09:00",
-     "by": "tvchosun.com"
-    }
-   ]
-  },
-  {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 3,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "아침엔 뻣뻣, 오후엔 바쁜 허리… 걷기는 언제 하는 게 좋을까 [ 건강 올...",
-     "link": "https://sports.donga.com/life/article/all/20261228/135276480/1",
-     "t": "2026-12-28T14:43:00+09:00",
-     "by": "sports.donga.com"
-    },
-    {
-     "title": "평택시민 10명 중 7명 \"운동 부족\"…걷기·운동 지원 확대",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924367",
-     "t": "2026-12-26T15:31:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "\"밥 먹고 10분 투자했는\" 걷기의 의외의 효과",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582614&class=27&grp=",
-     "t": "2026-12-25T16:57:00+09:00",
-     "by": "joseilbo.com"
+     "title": "리만코리아, 식물성 단백질 ‘핏 쉐이크 스틱’ 리뉴얼 출시…휴대성·...",
+     "link": "https://www.segye.com/newsView/20261225502791?OutUrl=naver",
+     "t": "2026-12-26T05:54:00+09:00",
+     "by": "segye.com"
     }
    ]
   },
@@ -549,32 +559,6 @@
      "link": "https://www.etoday.co.kr/news/view/2665052",
      "t": "2026-12-26T07:00:00+09:00",
      "by": "etoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "네츄럴코어, 26종 단백질 포트폴리오 공개",
-     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76415",
-     "t": "2026-12-28T16:02:00+09:00",
-     "by": "amnews.co.kr"
-    },
-    {
-     "title": "“단백질·탄수화물 한번에 챙긴다”… 강민경이 먹은 ‘세 가지 식품’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302066.html",
-     "t": "2026-12-27T08:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "리만코리아, 식물성 단백질 ‘핏 쉐이크 스틱’ 리뉴얼 출시…휴대성·...",
-     "link": "https://www.segye.com/newsView/20261225502791?OutUrl=naver",
-     "t": "2026-12-26T05:54:00+09:00",
-     "by": "segye.com"
     }
    ]
   },
@@ -744,6 +728,26 @@
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261226104647M0c",
      "t": "2026-12-26T10:48:00+09:00",
      "by": "yonhapnewstv.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "아침엔 뻣뻣, 오후엔 바쁜 허리… 걷기는 언제 하는 게 좋을까 [ 건강 올...",
+     "link": "https://sports.donga.com/life/article/all/20261228/135276480/1",
+     "t": "2026-12-28T14:43:00+09:00",
+     "by": "sports.donga.com"
+    },
+    {
+     "title": "평택시민 10명 중 7명 \"운동 부족\"…걷기·운동 지원 확대",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924367",
+     "t": "2026-12-26T15:31:00+09:00",
+     "by": "newsis.com"
     }
    ]
   },

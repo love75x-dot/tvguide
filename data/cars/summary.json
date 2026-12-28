@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:08:34.107974+09:00",
+ "updated": "2026-12-28T17:10:56.670129+09:00",
  "hot": [
   {
    "name": "렉스턴",
@@ -28,10 +28,10 @@
    "why": []
   },
   {
-   "name": "GV90",
-   "count": 6,
-   "prev": 6,
-   "rise": -25,
+   "name": "필랑트",
+   "count": 5,
+   "prev": 3,
+   "rise": -14,
    "moto": false,
    "why": [
     "판매 1위"
@@ -48,10 +48,10 @@
    ]
   },
   {
-   "name": "필랑트",
+   "name": "GV90",
    "count": 3,
-   "prev": 3,
-   "rise": -14,
+   "prev": 6,
+   "rise": -25,
    "moto": false,
    "why": [
     "판매 1위"
@@ -64,6 +64,16 @@
    "rise": 0,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "셀토스",
+   "count": 2,
+   "prev": 0,
+   "rise": -8,
+   "moto": false,
+   "why": [
+    "리콜"
+   ]
   },
   {
    "name": "디펜더",
@@ -82,14 +92,6 @@
    "why": [
     "판매 1위"
    ]
-  },
-  {
-   "name": "스타리아",
-   "count": 1,
-   "prev": 0,
-   "rise": -13,
-   "moto": false,
-   "why": []
   }
  ],
  "calendar": [

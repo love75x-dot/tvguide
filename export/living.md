@@ -1,17 +1,17 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-28 16:08 (한국 시간)
+갱신: 2026-12-28 17:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 46건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
-- **김장** (계절 살림, 기사 22건)
-- **보일러** (계절 살림, 기사 22건) · 많이 다룬 방향: 절약, 방법
-- **전기요금** (생활비·절약, 기사 9건) · 많이 다룬 방향: 절약
-- **가습기** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의
+- **난방** (계절 살림, 기사 48건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
+- **김장** (계절 살림, 기사 23건)
+- **보일러** (계절 살림, 기사 23건) · 많이 다룬 방향: 절약, 방법
+- **가습기** (계절 살림, 기사 9건) · 많이 다룬 방향: 주의
+- **전기요금** (생활비·절약, 기사 8건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의, 방법
 - **생활비** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약, 추천
 - **정리** (정리·수납, 기사 5건) · 많이 다룬 방향: 방법
+- **결로** (청소·세탁, 기사 3건)
 - **관리비** (생활비·절약, 기사 3건)
 - **신혼집** (인테리어·가구, 기사 3건)
-- **결로** (청소·세탁, 기사 2건)
 - **다이소** (주방·생활용품, 기사 2건)
 - **대청소** (청소·세탁, 기사 2건)
 - **먼지** (청소·세탁, 기사 2건) · 많이 다룬 방향: 방법
@@ -33,23 +33,23 @@
 - 할인행사: 블프, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- [위키꿀팁] 버리던 '달걀판'을 잘라 보세요…채소칸에서 마늘이 굴러다... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187059
+- 2.5m 떨어뜨려 쓰라던 가습기 와 공기청정기, 어떻게 한몸이 됐나 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/28/CGS6NG46XVBBRCMT25X4NJZRZ4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- [유통 포커스] 식재료부터 주방·외식까지…기업들, '흑백요리사3'에 올... (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103999
+- 도로 안전부터 취약계층 난방 까지…한빛원전-함평군, 겨울나기 협력 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=358822
+- 대구 동구, ‘2026년 공모사업 MVP’ 3건 선정…평광지구 생활여건 개조... (kbmaeil.com) https://www.kbmaeil.com/article/20261228500215
+- 가습기 살균제 사망자 위자료 4억원…당초보다 1억원 상향 (goodnews1.com) https://www.goodnews1.com/news/articleView.html?idxno=468019
+- 1인가구 겨울철 불청객 '결로· 곰팡이 '…건강부터 보증금까지 위협 (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=106017
+- [2026 결산·보일러·기기] 공기열 재생에너지 인정… 난방 시장 전환점 맞... (energy-news.co.kr) https://www.energy-news.co.kr/news/articleView.html?idxno=230930
+- 내년 4월 산업용 지역 요금 제 시행…“별도 손실보전보다 총괄원가 준수... (theviewers.co.kr) https://theviewers.co.kr/View.aspx?No=4376809
+- 서형미 수원시의원, 집합건물 관리체계 개선 나서...현장 실태조사 추진 (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=663599
+- 허태정 시장, 쪽방촌 찾아 방한용품 위문꾸러미 전달 (newsis.com) https://www.newsis.com/view/NISX20261228_0003926328
+- 광명소방 " 겨울철 한파·대설 대비 생활 안전수칙 안내" (ajunews.com) https://www.ajunews.com/view/20261228162744578
+- 주택관리공단 서울월계주공1단지, 월계종합사회복지관 겨울나기 김장 김... (siminilbo.co.kr) https://siminilbo.co.kr/news/newsview.php?ncode=1160292010989381
+- 사망자 위자료 1인당 4억… 가습기 살균제 배상 기준 공개 (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238655
+- 롯데그룹, 김장 나누고 보육환경 개선…군 장병에 '청춘책방' 10년째 (hankyung.com) https://www.hankyung.com/article/2026122849951
+- “주방부터 장작 난로까지” 27만km 달린 르노 마스터 캠핑카의 놀라운... (thedrive.co.kr) https://thedrive.co.kr/news/newsview.php?ncode=1065596463566855
 - 계양소방서, 겨울철 전기화재 대비 집중 안전관리 추진 (fpn119.co.kr) http://fpn119.co.kr/261496
 - [119기고] 겨울철 화목보일러, 작은 불씨가 큰불로 번지지 않도록 (fpn119.co.kr) http://fpn119.co.kr/261495
 - 가습기 살균제 피해 배상기준 공개…사망자 위자료 4억원으로 상향 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=247260
 - 철도·고속도로 따라 전력망 깐다… '레일에너지웨이' 추진 본격화 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=318706
-- [최승준 변호사의 건설법률 상식-56]건설현장 안전 관리비 와 안전관리계... (ikld.kr) http://www.ikld.kr/news/articleView.html?idxno=346480
-- 크리스마스 연휴에도 북적인 '디에이치 반포124'···한강변 5007가구 청... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=163661
-- 강동구민회관, 에너지 공과금 전년 대비 7.5% 절감 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5099921
-- 수원시, 생활비 절감 종합계획 수립…4대 목표·3대 전략 추진 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3794480
-- 가습기 살균제 사망자 위자료 4억원...가족 정신적 고통도 배상한다 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=925420
-- 고무장갑은 '이렇게'만 뒤집으세요…별것 아닌데 기가 막힙니다 [위키꿀... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186997
-- 예산 산업용 전기요금 , 2027년 4월부터 6% 내려간다 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297973&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- [초점] 가습기 살균제 배상기준 공개…사망 위자료 기준 4억원·신청기간... (energydaily.co.kr) https://www.energydaily.co.kr/news/articleView.html?idxno=206572
-- "보일러 얼마 안 틀었는데 24만원"…아끼려 누른 '외출 버튼' 잘못 썼다... (fnnews.com) https://www.fnnews.com/news/202612281357026883
-- 충남 청양소방서, 겨울철 난방 용 목재 채취 작업 시 안전사고 주의 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1120081
-- 강원특별자치도, 겨울철 주거 취약계층 71가구 안전점검·방한용품 지원 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4127432
-- 허태정 대전시장, '동구 쪽방촌 4가구' 위문... 322명 겨울나기 및 주거... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=522071
-- 세종 사랑의열매, 월동 난방 비 1억 2980만원 지원 (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=366113
-- 가습기 살균제 사망자 위자료 3억→4억원…피해자 가족 정신적 고통도 배... (joongang.co.kr) https://www.joongang.co.kr/article/25491323
-- [의료계 연말연시①]연탄·방한복· 김장 김치로 나눈 겨울 온기 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979222
-- 허태정 대전시장, 쪽방촌 4가구 찾아 겨울 안부 살펴 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3794420

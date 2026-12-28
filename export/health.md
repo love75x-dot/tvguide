@@ -1,14 +1,14 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-28 22:10 (한국 시간)
+갱신: 2026-12-28 23:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 83건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법, 부작용
-- **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 에 좋은, 먹는 법, 부작용
-- **당뇨** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
+- **혈당** (질환·증상, 기사 82건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법, 부작용
+- **혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 에 좋은, 먹는 법, 부작용
+- **당뇨** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용
 - **독감** (질환·증상, 기사 8건)
 - **면역력** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법
-- **다이어트** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능
 - **우울증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **다이어트** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
 - **대상포진** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은
 - **감기** (질환·증상, 기사 4건)
 - **골다공증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 에 좋은
@@ -18,6 +18,9 @@
 - **걷기** (운동·생활, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- '솔로라서2' 클라라 父 근황, 코리아나 이승규 '당뇨 합병증' 진단 (tvdaily.co.kr) http://www.tvdaily.co.kr/read.php3?aid=17984652921815205019
+- 영농폐기물 수거해 산불·환경오염 예방 힘써요 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601811
+- 인공 고관절 수술 수혈 환자, 감염ㆍ사망 위험 증가 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=260187
 - 된장 건강하게 먹는 방법 따로 있다? 나트륨 줄이는 된장 조리 방법 (kormedi.com) https://kormedi.com/?p=2932649
 - 저녁, 밝게 켜둔 조명이 ‘췌장 노화’ 가속화한다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122802327.html
 - 생애주기·건강 상태별 맞춤 식단 나왔다 (fsnews.co.kr) http://www.fsnews.co.kr/news/articleView.html?idxno=63042
@@ -45,6 +48,3 @@
 - 옥천군, 겨울철 건강취약계층 찾아가는 돌봄 운영 (breaknews.com) http://www.breaknews.com/1264691
 - [위클리오늘] 산업일반 소식_대원제약, LG생활 건강 (12.28) (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=806958
 - 알레르기 신약 개발 경쟁…복수 면역경로 동시 차단 주목 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125066
-- 건보공단, 건강생활실천지원금제 '예방형' 지역 2배 확대 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289336
-- 영천시의회, 어르신 보건·복지 개선 연구 용역 최종보고회 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3792727
-- 대웅제약, 서울시와 ‘혈당캐치9988’ 혈당관리 시범사업 성료…‘웰다... (socialvalue.kr) https://www.socialvalue.kr/news/view/1065605376825583

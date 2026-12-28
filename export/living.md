@@ -1,13 +1,13 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-28 22:10 (한국 시간)
+갱신: 2026-12-28 23:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 49건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
 - **김장** (계절 살림, 기사 23건)
 - **보일러** (계절 살림, 기사 23건) · 많이 다룬 방향: 절약, 방법
 - **가습기** (계절 살림, 기사 10건) · 많이 다룬 방향: 주의
 - **전기요금** (생활비·절약, 기사 6건) · 많이 다룬 방향: 절약
+- **정리** (정리·수납, 기사 6건) · 많이 다룬 방향: 방법
 - **동파** (계절 살림, 기사 5건) · 많이 다룬 방향: 주의, 방법
-- **정리** (정리·수납, 기사 5건) · 많이 다룬 방향: 방법
 - **결로** (청소·세탁, 기사 4건)
 - **관리비** (생활비·절약, 기사 3건)
 - **생활비** (생활비·절약, 기사 3건) · 많이 다룬 방향: 추천
@@ -33,6 +33,11 @@
 - 할인행사: 블프, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 금천구, 어린이집·기업들 성금·후원품 기탁 이어져 (siminilbo.co.kr) https://siminilbo.co.kr/news/newsview.php?ncode=1160290084782458
+- [봇규가 다봐드림] 청소 다 했어? 그럼 씻고 자!...걸레까지 찌는 로보락... (hellot.net) https://www.hellot.net/news/article.html?no=117437
+- “물건 그냥 집어갔다”…170년된 파리 백화점, 폐점 날 무슨 일 (joongang.co.kr) https://www.joongang.co.kr/article/25491411
+- [경기119] 가구공장·상가건물 큰 불…아파트 고드름 제거 (obsnews.co.kr) https://www.obsnews.co.kr/news/articleView.html?idxno=1548602
+- "문 열니 트럭 4대 짐이 가득"… 감동클리닝, '경매폐기물 정리 ' 출시 (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93469
 - 대우여객자동차㈜·우리버스㈜, 김장 김치 230박스 전달 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589976
 - 신천지자원봉사단 안동지부, 안동시 시각장애인 등 생활지원센터와 업... (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=773926
 - 발에 가글을 부어보세요… 생활의 지혜가 따로 없네요 [위키 꿀팁 ] (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186744
@@ -48,8 +53,3 @@
 - 가습기 살균제 사망자 위자료 3억→4억원…피해자 가족 고통도 배상 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634001
 - 고액 체납자 21명 집 뒤졌더니…명품백·현금 3억원 나왔다 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355420?division=NAVER
 - 경남 산청 지리산청학농협 ‘사랑의 김장 김치 나눔’ (nongmin.com) https://www.nongmin.com/article/20261228500298
-- [아듀 2026 지역 정치 결산] ⑤ SOC·에너지·우주산업 도약 (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=933364
-- 충남도, 대설·한파 대비 홍성 현장 점검 및 610곳 집중 관리 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=522114
-- 햇빛이 만드는 새로운 밀양, 에너지 자립도시로 도약 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502840
-- 부평구, 태양광·태양열 보급으로 에너지 복지 확대 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726943
-- 충남도, 겨울철 재난 대응 강화 취약지역 610곳 집중 관리 (breaknews.com) http://www.breaknews.com/1264632

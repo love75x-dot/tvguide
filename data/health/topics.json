@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T22:10:55.959301+09:00",
+ "updated": "2026-12-28T23:08:38.397873+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 83,
+   "count": 82,
    "angles": [
     "효능",
     "에 좋은",
@@ -47,7 +47,7 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 12,
+   "count": 11,
    "angles": [
     "에 좋은",
     "먹는 법",
@@ -67,12 +67,6 @@
      "by": "mt.co.kr"
     },
     {
-     "title": "건강검진 수검자 4명 중 3명 ' 관리 필요'…30대 혈압 경계 비율 최고",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217399",
-     "t": "2026-12-28T00:22:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
      "title": "대덕구, 만성질환자 혈압· 혈당 계 무료 대여",
      "link": "http://www.dtnews24.com/news/articleView.html?idxno=818989",
      "t": "2026-12-27T18:26:00+09:00",
@@ -83,17 +77,29 @@
      "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119934",
      "t": "2026-12-27T14:54:00+09:00",
      "by": "ccdn.co.kr"
+    },
+    {
+     "title": "대덕구 혈압· 혈당 계 무료 대여로 만성질환 관리 지원",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201753",
+     "t": "2026-12-27T13:06:00+09:00",
+     "by": "ggilbo.com"
     }
    ]
   },
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 9,
+   "count": 10,
    "angles": [
     "부작용"
    ],
    "items": [
+    {
+     "title": "'솔로라서2' 클라라 父 근황, 코리아나 이승규 '당뇨 합병증' 진단",
+     "link": "http://www.tvdaily.co.kr/read.php3?aid=17984652921815205019",
+     "t": "2026-12-28T22:42:00+09:00",
+     "by": "tvdaily.co.kr"
+    },
     {
      "title": "[TVis] ‘클라라父’ 코리아나 이승규, 당뇨 합병증 근황...“이용규 떠...",
      "link": "https://isplus.com/article/view/isp202612280129",
@@ -117,12 +123,6 @@
      "link": "https://www.yakup.com/news/index.html?mode=view&cat=17&nid=337149",
      "t": "2026-12-28T10:58:00+09:00",
      "by": "yakup.com"
-    },
-    {
-     "title": "당뇨 전단계 시민 혈당 낮췄다... 대웅제약·서울시 건강 관리 사업 성과",
-     "link": "https://www.insight.co.kr/news/587653",
-     "t": "2026-12-28T09:22:00+09:00",
-     "by": "insight.co.kr"
     }
    ]
   },
@@ -207,46 +207,6 @@
    ]
   },
   {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 7,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "\"마운자로는 원래 당뇨병약\"... '다이어트 효과'에 가려진 진짜 목적 ①",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72044",
-     "t": "2026-12-28T21:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "송가인, 생일 팬미팅서 눈부신 비주얼 공개… 다이어트 효과 눈길",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468622",
-     "t": "2026-12-28T12:56:00+09:00",
-     "by": "queen.co.kr"
-    },
-    {
-     "title": "다이어트 도 월드클래스! 세계 최고 감독 위르겐 클롭, 무려 20kg 감량 비...",
-     "link": "https://www.goal.com/kr/뉴스/a/bltaefe9aed93938628",
-     "t": "2026-12-28T00:35:00+09:00",
-     "by": "goal.com"
-    },
-    {
-     "title": "새해 다이어트, 매일 체중계 오른 294명은 2년 뒤 달랐다…기준은 '주 0...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855593",
-     "t": "2026-12-27T22:14:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "아이브 리즈, 빨간 롱삭스 찰떡 프레피 룩…“ 다이어트 안 해” 반전 관...",
-     "link": "https://www.sportsworldi.com/newsView/20261227503443",
-     "t": "2026-12-27T10:48:00+09:00",
-     "by": "sportsworldi.com"
-    }
-   ]
-  },
-  {
    "name": "우울증",
    "kind": "질환·증상",
    "count": 7,
@@ -325,6 +285,46 @@
      "link": "https://kormedi.com/?p=2931057",
      "t": "2026-12-26T23:06:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 6,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "\"마운자로는 원래 당뇨병약\"... '다이어트 효과'에 가려진 진짜 목적 ①",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72044",
+     "t": "2026-12-28T21:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "송가인, 생일 팬미팅서 눈부신 비주얼 공개… 다이어트 효과 눈길",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468622",
+     "t": "2026-12-28T12:56:00+09:00",
+     "by": "queen.co.kr"
+    },
+    {
+     "title": "새해 다이어트, 매일 체중계 오른 294명은 2년 뒤 달랐다…기준은 '주 0...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855593",
+     "t": "2026-12-27T22:14:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "아이브 리즈, 빨간 롱삭스 찰떡 프레피 룩…“ 다이어트 안 해” 반전 관...",
+     "link": "https://www.sportsworldi.com/newsView/20261227503443",
+     "t": "2026-12-27T10:48:00+09:00",
+     "by": "sportsworldi.com"
+    },
+    {
+     "title": "헬스장 대신 병원으로…'마운자로 돌풍'에 흔들리는 다이어트 산업 [권...",
+     "link": "https://www.hankyung.com/article/202612249815i",
+     "t": "2026-12-27T06:01:00+09:00",
+     "by": "hankyung.com"
     }
    ]
   },

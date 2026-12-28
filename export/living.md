@@ -1,17 +1,17 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-28 15:10 (한국 시간)
+갱신: 2026-12-28 16:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 45건) · 많이 다룬 방향: 절약, 방법, 주의, 추천
+- **난방** (계절 살림, 기사 46건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
 - **김장** (계절 살림, 기사 22건)
-- **보일러** (계절 살림, 기사 21건) · 많이 다룬 방향: 절약, 방법
-- **전기요금** (생활비·절약, 기사 8건) · 많이 다룬 방향: 절약
+- **보일러** (계절 살림, 기사 22건) · 많이 다룬 방향: 절약, 방법
+- **전기요금** (생활비·절약, 기사 9건) · 많이 다룬 방향: 절약
+- **가습기** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의
 - **동파** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의, 방법
+- **생활비** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약, 추천
 - **정리** (정리·수납, 기사 5건) · 많이 다룬 방향: 방법
-- **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 추천
-- **가습기** (계절 살림, 기사 3건) · 많이 다룬 방향: 주의
+- **관리비** (생활비·절약, 기사 3건)
 - **신혼집** (인테리어·가구, 기사 3건)
 - **결로** (청소·세탁, 기사 2건)
-- **관리비** (생활비·절약, 기사 2건)
 - **다이소** (주방·생활용품, 기사 2건)
 - **대청소** (청소·세탁, 기사 2건)
 - **먼지** (청소·세탁, 기사 2건) · 많이 다룬 방향: 방법
@@ -33,23 +33,23 @@
 - 할인행사: 블프, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 계양소방서, 겨울철 전기화재 대비 집중 안전관리 추진 (fpn119.co.kr) http://fpn119.co.kr/261496
+- [119기고] 겨울철 화목보일러, 작은 불씨가 큰불로 번지지 않도록 (fpn119.co.kr) http://fpn119.co.kr/261495
+- 가습기 살균제 피해 배상기준 공개…사망자 위자료 4억원으로 상향 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=247260
+- 철도·고속도로 따라 전력망 깐다… '레일에너지웨이' 추진 본격화 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=318706
+- [최승준 변호사의 건설법률 상식-56]건설현장 안전 관리비 와 안전관리계... (ikld.kr) http://www.ikld.kr/news/articleView.html?idxno=346480
+- 크리스마스 연휴에도 북적인 '디에이치 반포124'···한강변 5007가구 청... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=163661
+- 강동구민회관, 에너지 공과금 전년 대비 7.5% 절감 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5099921
+- 수원시, 생활비 절감 종합계획 수립…4대 목표·3대 전략 추진 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3794480
+- 가습기 살균제 사망자 위자료 4억원...가족 정신적 고통도 배상한다 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=925420
+- 고무장갑은 '이렇게'만 뒤집으세요…별것 아닌데 기가 막힙니다 [위키꿀... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186997
+- 예산 산업용 전기요금 , 2027년 4월부터 6% 내려간다 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297973&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- [초점] 가습기 살균제 배상기준 공개…사망 위자료 기준 4억원·신청기간... (energydaily.co.kr) https://www.energydaily.co.kr/news/articleView.html?idxno=206572
+- "보일러 얼마 안 틀었는데 24만원"…아끼려 누른 '외출 버튼' 잘못 썼다... (fnnews.com) https://www.fnnews.com/news/202612281357026883
+- 충남 청양소방서, 겨울철 난방 용 목재 채취 작업 시 안전사고 주의 (ccdn.co.kr) https://www.ccdn.co.kr/news/articleView.html?idxno=1120081
+- 강원특별자치도, 겨울철 주거 취약계층 71가구 안전점검·방한용품 지원 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4127432
+- 허태정 대전시장, '동구 쪽방촌 4가구' 위문... 322명 겨울나기 및 주거... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=522071
 - 세종 사랑의열매, 월동 난방 비 1억 2980만원 지원 (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=366113
 - 가습기 살균제 사망자 위자료 3억→4억원…피해자 가족 정신적 고통도 배... (joongang.co.kr) https://www.joongang.co.kr/article/25491323
 - [의료계 연말연시①]연탄·방한복· 김장 김치로 나눈 겨울 온기 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979222
 - 허태정 대전시장, 쪽방촌 4가구 찾아 겨울 안부 살펴 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3794420
-- 케이엘에이디, 라이프스타일 종합편집숍 '어멍종합상사' 론칭 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=890748
-- 강원 고성군 죽왕면 가진리, 분산에너지 특화지역 선정···110억 투입 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2508957
-- 화목보일러 작은 부주의가 큰불로... 계룡소방서 안전수칙 당부 (chungnamilbo.co.kr) http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929245
-- 삼척시, 연탄보일러 설치 지원 신청자 모집…가구당 최대 40만 원 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3794412
-- 동서알미늄, 대구 북구에 1000만원 상당 주방용품 기탁 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=566067
-- [숏폼] 보일러 '외출 모드'가 난방비 폭탄 주범? (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=760928
-- [2026 유통 결산·전망①] 홈플러스 멈추고 롯데·신세계는 합산 영업익... (ajunews.com) https://www.ajunews.com/view/20261228130651715
-- ‘2TV 생생정보’ 맛집…1만 원대 국내산 닭·돼지고기 무한리필 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186993
-- 강원도, 주거 취약가구 찾아간다…안전점검·방한용품 지원 (pressian.com) https://www.pressian.com/pages/articles/2026122813192014102?utm_source=naver&utm_medium=search
-- “검은 옷 보풀 자국 신경 쓰인다면”… 세탁 전 뒤집으세요 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=432200
-- 경북과학대, 농산물 결로 ·품질 저하 실시간 예측 기술 실증 성공 (kukinews.com) https://www.kukinews.com/article/view/kuk202612280093?mtm_campaign=naver
-- 생활비 부담 줄인다…새해 달라지는 민생 경제 정책 (idomin.com) https://www.idomin.com/news/articleView.html?idxno=2023242
-- 경북과학대, 농산물 결로 ·품질 저하 실시간 관리 기술 현장 실증 성공 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4127414
-- 명지대 사회봉사단 그린나래 난방 취약계층에 연탄 1000장 전달.. '학생... (veritas-a.com) https://www.veritas-a.com/news/articleView.html?idxno=645198
-- 가습기 살균제 사망자 위자료 4억원…손해배상 세부기준 공개 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03034006645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- [NEW YEAR'S ESSAY 2027] 양종집 뉴욕 CIA 조리예술 교수 (forbeskorea.co.kr) https://www.forbeskorea.co.kr/news/articleView.html?idxno=403132

@@ -53,7 +53,7 @@
     }
    ],
    "first": "00:10",
-   "last": "15:10",
+   "last": "16:08",
    "best": 1,
    "hours": [
     "00:10",
@@ -74,15 +74,16 @@
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 19
+    "nate_pop": 21,
+    "nate_int": 17
    },
    "count": 6,
    "inrank": true
@@ -118,7 +119,7 @@
     }
    ],
    "first": "00:10",
-   "last": "15:10",
+   "last": "16:08",
    "best": 2,
    "hours": [
     "00:10",
@@ -139,14 +140,15 @@
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 25
+    "nate_int": 21
    },
    "count": 3,
    "inrank": true
@@ -282,11 +284,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 50
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c6",
@@ -375,7 +375,7 @@
     }
    ],
    "first": "00:10",
-   "last": "15:10",
+   "last": "16:08",
    "best": 2,
    "hours": [
     "00:10",
@@ -396,15 +396,16 @@
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 11
+    "nate_pop": 18,
+    "nate_int": 19
    },
    "count": 4,
    "inrank": true
@@ -484,7 +485,7 @@
     }
    ],
    "first": "00:10",
-   "last": "15:10",
+   "last": "16:08",
    "best": 8,
    "hours": [
     "00:10",
@@ -505,15 +506,15 @@
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 37
+    "nate_int": 41
    },
    "count": 3,
    "inrank": true
@@ -534,7 +535,10 @@
     "허경환, 결혼 준비 중 찾아온 '콩이'…母 \"얼굴은 닮고 키는 안 닮았...",
     "허경환, ♥9살 연하 예비 신부는 '이세희 닮은꼴'…2세 태명까지 공개 \"콩...",
     "허경환, 미모의 예비 신부♥ 최초 공개…2세 태명은 '콩', 결혼은 2027년 (...",
-    "'혼전임신' 허경환, 결혼 발표 서두른 이유…\"♥여친 위해\" [마데핫리뷰]"
+    "'혼전임신' 허경환, 결혼 발표 서두른 이유…\"♥여친 위해\" [마데핫리뷰]",
+    "'결혼' 허경환, 벌써 고부관계 청신호…9살 연하 ♥예비신부 첫 만남...",
+    "\"너무 힘들어\"…'59세' 김광규, '허경환 결혼'에 밤잠 설쳤다 [MHN:픽]",
+    "'169cm' 허경환, 예비신부와 데이트 '10분' 지각…\"키 보여주려고\" 진짜였..."
    ],
    "links": [
     "https://news.nate.com/view/20261227n14382",
@@ -549,7 +553,10 @@
     "https://news.nate.com/view/20261228n01843",
     "https://news.nate.com/view/20261228n02401",
     "https://news.nate.com/view/20261228n08424",
-    "https://news.nate.com/view/20261228n06569"
+    "https://news.nate.com/view/20261228n06569",
+    "https://news.nate.com/view/20261228n18185",
+    "https://news.nate.com/view/20261228n18316",
+    "https://news.nate.com/view/20261228n10136"
    ],
    "articles": [
     {
@@ -616,10 +623,25 @@
      "title": "'혼전임신' 허경환, 결혼 발표 서두른 이유…\"♥여친 위해\" [마데핫리뷰]",
      "link": "https://news.nate.com/view/20261228n06569",
      "media": "마이데일리"
+    },
+    {
+     "title": "'결혼' 허경환, 벌써 고부관계 청신호…9살 연하 ♥예비신부 첫 만남...",
+     "link": "https://news.nate.com/view/20261228n18185",
+     "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "\"너무 힘들어\"…'59세' 김광규, '허경환 결혼'에 밤잠 설쳤다 [MHN:픽]",
+     "link": "https://news.nate.com/view/20261228n18316",
+     "media": "MHN스포츠"
+    },
+    {
+     "title": "'169cm' 허경환, 예비신부와 데이트 '10분' 지각…\"키 보여주려고\" 진짜였...",
+     "link": "https://news.nate.com/view/20261228n10136",
+     "media": "MHN스포츠"
     }
    ],
    "first": "00:10",
-   "last": "15:10",
+   "last": "16:08",
    "best": 4,
    "hours": [
     "00:10",
@@ -640,16 +662,18 @@
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 33
+    "nate_pop": 5,
+    "nate_int": 6
    },
-   "count": 13,
+   "count": 16,
    "inrank": true
   },
   {
@@ -747,7 +771,8 @@
     "류다인, 럽스타 딱 들켰네…♥이채민 추측에 사진 삭제",
     "탑♥나나, 얼굴도 안 가리고…크리스마스 데이트 포착 '달달한 연인'",
     "류다인, ♥이채민과 열애 인정도 당당했는데…이번엔 '럽스타' 의혹 ...",
-    "탑♥나나, 크리스마스 데이트 포착…반려견도 품 안에"
+    "탑♥나나, 크리스마스 데이트 포착…반려견도 품 안에",
+    "피아니스트 권영선, 37세로 별세…크리스마스 공연 이틀 만 전해진 비..."
    ],
    "links": [
     "https://news.nate.com/view/20261227n10597",
@@ -757,7 +782,8 @@
     "https://news.nate.com/view/20261227n03086",
     "https://news.nate.com/view/20261228n02084",
     "https://news.nate.com/view/20261228n01589",
-    "https://news.nate.com/view/20261228n15758"
+    "https://news.nate.com/view/20261228n15758",
+    "https://news.nate.com/view/20261228n19755"
    ],
    "articles": [
     {
@@ -799,10 +825,15 @@
      "title": "탑♥나나, 크리스마스 데이트 포착…반려견도 품 안에",
      "link": "https://news.nate.com/view/20261228n15758",
      "media": "셀럽미디어"
+    },
+    {
+     "title": "피아니스트 권영선, 37세로 별세…크리스마스 공연 이틀 만 전해진 비...",
+     "link": "https://news.nate.com/view/20261228n19755",
+     "media": "엑스포츠뉴스"
     }
    ],
    "first": "00:10",
-   "last": "15:10",
+   "last": "16:08",
    "best": 1,
    "hours": [
     "00:10",
@@ -823,17 +854,18 @@
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 12
+    "nate_pop": 1,
+    "nate_int": 1
    },
-   "count": 8,
+   "count": 9,
    "inrank": true
   },
   {
@@ -1205,7 +1237,8 @@
     "23일 만에 또…전현무 저격한 주사이모 \"KBS 제 정신이면 대상 주기 싫겠...",
     "대상 품은 김영희 \"많은 축하에 눈물, 남편 생색은 재미있어\"",
     "\"대상 주기 싫으면…\" 뭇매 사흘 만에…전현무, MBC·SBS 연예대상...",
-    "이서진, 대상 후보됐다…tvN서 상 못받은 한 'SBS 연예대상'서 풀까"
+    "이서진, 대상 후보됐다…tvN서 상 못받은 한 'SBS 연예대상'서 풀까",
+    "[공식]'통산 20번' 유재석이냐, 최초 대상 이서진이냐…SBS 연예대상 6人..."
    ],
    "links": [
     "https://news.nate.com/view/20261227n04947",
@@ -1216,7 +1249,8 @@
     "https://news.nate.com/view/20261228n02107",
     "https://news.nate.com/view/20261228n04077",
     "https://news.nate.com/view/20261228n14272",
-    "https://news.nate.com/view/20261228n17590"
+    "https://news.nate.com/view/20261228n17590",
+    "https://news.nate.com/view/20261228n18794"
    ],
    "articles": [
     {
@@ -1263,10 +1297,15 @@
      "title": "이서진, 대상 후보됐다…tvN서 상 못받은 한 'SBS 연예대상'서 풀까",
      "link": "https://news.nate.com/view/20261228n17590",
      "media": "OSEN"
+    },
+    {
+     "title": "[공식]'통산 20번' 유재석이냐, 최초 대상 이서진이냐…SBS 연예대상 6人...",
+     "link": "https://news.nate.com/view/20261228n18794",
+     "media": "스포티비뉴스"
     }
    ],
    "first": "00:10",
-   "last": "15:10",
+   "last": "16:08",
    "best": 3,
    "hours": [
     "00:10",
@@ -1287,17 +1326,18 @@
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 4
+    "nate_pop": 10,
+    "nate_int": 8
    },
-   "count": 9,
+   "count": 10,
    "inrank": true
   },
   {
@@ -1324,7 +1364,7 @@
     }
    ],
    "first": "00:10",
-   "last": "15:10",
+   "last": "16:08",
    "best": 7,
    "hours": [
     "00:10",
@@ -1345,14 +1385,15 @@
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 29
+    "nate_int": 32
    },
    "count": 2,
    "inrank": true
@@ -2384,7 +2425,7 @@
     }
    ],
    "first": "07:10",
-   "last": "15:10",
+   "last": "16:08",
    "best": 1,
    "hours": [
     "07:10",
@@ -2397,15 +2438,16 @@
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 5
+    "nate_pop": 16,
+    "nate_int": 15
    },
    "count": 2,
    "inrank": true
@@ -2465,7 +2507,7 @@
     }
    ],
    "first": "07:10",
-   "last": "15:10",
+   "last": "16:08",
    "best": 7,
    "hours": [
     "07:10",
@@ -2478,15 +2520,15 @@
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 30,
-    "nate_int": 31
+    "nate_int": 48
    },
    "count": 1,
    "inrank": true
@@ -2601,14 +2643,18 @@
     "'조이 단발' 했던 31기 옥순, 한 달 후 근황",
     "31기 옥순, 전남친 영호 열애에 작심 폭로 \"결별 세 달 만에…거짓말까...",
     "'뒷담화 논란' 31기 옥순 맞아? 10kg 빼더니…대놓고 '개미허리' 자랑",
-    "\"추노 됐다\"·\"얼굴 녹아내려\" 이혼 후 '시끌'하더니…황재균 맞아? 또 달..."
+    "\"추노 됐다\"·\"얼굴 녹아내려\" 이혼 후 '시끌'하더니…황재균 맞아? 또 달...",
+    "'나솔' 31기 옥순, '전남친' 영호 열애설에 폭로전…\"빚 있다며 아파트 요...",
+    "'지연과 이혼' 황재균, 갈수록 잘생겨지네…지인도 놀란 \"연예인 비주얼\""
    ],
    "links": [
     "https://news.nate.com/view/20261228n00292",
     "https://news.nate.com/view/20261228n08877",
     "https://news.nate.com/view/20261228n14178",
     "https://news.nate.com/view/20261228n11921",
-    "https://news.nate.com/view/20261228n16999"
+    "https://news.nate.com/view/20261228n16999",
+    "https://news.nate.com/view/20261228n17198",
+    "https://news.nate.com/view/20261228n14364"
    ],
    "articles": [
     {
@@ -2635,10 +2681,20 @@
      "title": "\"추노 됐다\"·\"얼굴 녹아내려\" 이혼 후 '시끌'하더니…황재균 맞아? 또 달...",
      "link": "https://news.nate.com/view/20261228n16999",
      "media": "헤럴드뮤즈"
+    },
+    {
+     "title": "'나솔' 31기 옥순, '전남친' 영호 열애설에 폭로전…\"빚 있다며 아파트 요...",
+     "link": "https://news.nate.com/view/20261228n17198",
+     "media": "스포티비뉴스"
+    },
+    {
+     "title": "'지연과 이혼' 황재균, 갈수록 잘생겨지네…지인도 놀란 \"연예인 비주얼\"",
+     "link": "https://news.nate.com/view/20261228n14364",
+     "media": "마이데일리"
     }
    ],
    "first": "08:10",
-   "last": "15:10",
+   "last": "16:08",
    "best": 1,
    "hours": [
     "08:10",
@@ -2650,7 +2706,8 @@
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
@@ -2658,9 +2715,9 @@
    ],
    "now": {
     "nate_pop": 2,
-    "nate_int": 1
+    "nate_int": 2
    },
-   "count": 5,
+   "count": 7,
    "inrank": true
   },
   {
@@ -2680,7 +2737,7 @@
     }
    ],
    "first": "08:10",
-   "last": "15:10",
+   "last": "16:08",
    "best": 12,
    "hours": [
     "08:10",
@@ -2692,14 +2749,15 @@
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 30
+    "nate_int": 29
    },
    "count": 1,
    "inrank": true
@@ -2883,11 +2941,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 48
-   },
+   "now": {},
    "count": 2,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c64",
@@ -2906,7 +2962,7 @@
     }
    ],
    "first": "09:10",
-   "last": "15:10",
+   "last": "16:08",
    "best": 3,
    "hours": [
     "09:10",
@@ -2916,14 +2972,15 @@
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 32
+    "nate_int": 35
    },
    "count": 1,
    "inrank": true
@@ -2973,7 +3030,7 @@
     }
    ],
    "first": "10:08",
-   "last": "15:10",
+   "last": "16:08",
    "best": 1,
    "hours": [
     "10:08",
@@ -2982,15 +3039,16 @@
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 15,
-    "nate_int": 8
+    "nate_pop": 9,
+    "nate_int": 9
    },
    "count": 5,
    "inrank": true
@@ -3012,7 +3070,7 @@
     }
    ],
    "first": "10:08",
-   "last": "15:10",
+   "last": "16:08",
    "best": 4,
    "hours": [
     "10:08",
@@ -3021,15 +3079,16 @@
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 19,
-    "nate_int": 17
+    "nate_pop": 25,
+    "nate_int": 30
    },
    "count": 1,
    "inrank": true
@@ -3066,11 +3125,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 42
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c68",
@@ -3104,11 +3161,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 34
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c69",
@@ -3237,7 +3292,7 @@
     }
    ],
    "first": "11:08",
-   "last": "15:10",
+   "last": "16:08",
    "best": 2,
    "hours": [
     "11:08",
@@ -3245,15 +3300,16 @@
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 15
+    "nate_pop": 27,
+    "nate_int": 28
    },
    "count": 1,
    "inrank": true
@@ -3275,7 +3331,7 @@
     }
    ],
    "first": "11:08",
-   "last": "15:10",
+   "last": "16:08",
    "best": 5,
    "hours": [
     "11:08",
@@ -3283,15 +3339,15 @@
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 24
+    "nate_int": 34
    },
    "count": 1,
    "inrank": true
@@ -3320,7 +3376,7 @@
     }
    ],
    "first": "11:08",
-   "last": "15:10",
+   "last": "16:08",
    "best": 1,
    "hours": [
     "11:08",
@@ -3328,15 +3384,16 @@
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 6
+    "nate_pop": 14,
+    "nate_int": 12
    },
    "count": 2,
    "inrank": true
@@ -3345,20 +3402,27 @@
    "id": "c75",
    "title": "유시은 \"♥이관희 침대서 기생충 나와…내 피부 뒤집어져\" 충격",
    "titles": [
-    "유시은 \"♥이관희 침대서 기생충 나와…내 피부 뒤집어져\" 충격"
+    "유시은 \"♥이관희 침대서 기생충 나와…내 피부 뒤집어져\" 충격",
+    "유시은, ♥이관희 침대서 잤는데…\"기생충 기어다녀\" 충격 고백 [MHN:픽]"
    ],
    "links": [
-    "https://news.nate.com/view/20261228n09233"
+    "https://news.nate.com/view/20261228n09233",
+    "https://news.nate.com/view/20261228n19422"
    ],
    "articles": [
     {
      "title": "유시은 \"♥이관희 침대서 기생충 나와…내 피부 뒤집어져\" 충격",
      "link": "https://news.nate.com/view/20261228n09233",
      "media": "티브이데일리"
+    },
+    {
+     "title": "유시은, ♥이관희 침대서 잤는데…\"기생충 기어다녀\" 충격 고백 [MHN:픽]",
+     "link": "https://news.nate.com/view/20261228n19422",
+     "media": "MHN스포츠"
     }
    ],
    "first": "11:08",
-   "last": "15:10",
+   "last": "16:08",
    "best": 8,
    "hours": [
     "11:08",
@@ -3366,16 +3430,18 @@
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 41
+    "nate_pop": 11,
+    "nate_int": 23
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -3409,11 +3475,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 39
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c77",
@@ -3432,7 +3496,7 @@
     }
    ],
    "first": "11:08",
-   "last": "15:10",
+   "last": "16:08",
    "best": 10,
    "hours": [
     "11:08",
@@ -3440,15 +3504,15 @@
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 22
+    "nate_int": 27
    },
    "count": 1,
    "inrank": true
@@ -3470,22 +3534,23 @@
     }
    ],
    "first": "12:10",
-   "last": "15:10",
+   "last": "16:08",
    "best": 6,
    "hours": [
     "12:10",
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 7
+    "nate_pop": 7,
+    "nate_int": 10
    },
    "count": 1,
    "inrank": true
@@ -3495,11 +3560,13 @@
    "title": "'실조찬' 수지 \"'절친' 제니, 첫만남부터 어색하지 않더라\"[인터뷰①]",
    "titles": [
     "'실조찬' 수지 \"'절친' 제니, 첫만남부터 어색하지 않더라\"[인터뷰①]",
-    "'실조찬' 수지, 유지태와 데뷔 첫 불륜 연기…\"조심스럽지만 잘 그리려 노..."
+    "'실조찬' 수지, 유지태와 데뷔 첫 불륜 연기…\"조심스럽지만 잘 그리려 노...",
+    "'김효진♥' 유지태와 첫 불륜 연기한 수지…촬영 전 장문의 문자"
    ],
    "links": [
     "https://news.nate.com/view/20261228n10737",
-    "https://news.nate.com/view/20261228n11817"
+    "https://news.nate.com/view/20261228n11817",
+    "https://news.nate.com/view/20261228n19890"
    ],
    "articles": [
     {
@@ -3511,27 +3578,33 @@
      "title": "'실조찬' 수지, 유지태와 데뷔 첫 불륜 연기…\"조심스럽지만 잘 그리려 노...",
      "link": "https://news.nate.com/view/20261228n11817",
      "media": "OSEN"
+    },
+    {
+     "title": "'김효진♥' 유지태와 첫 불륜 연기한 수지…촬영 전 장문의 문자",
+     "link": "https://news.nate.com/view/20261228n19890",
+     "media": "스포츠서울"
     }
    ],
    "first": "12:10",
-   "last": "15:10",
-   "best": 11,
+   "last": "16:08",
+   "best": 4,
    "hours": [
     "12:10",
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 27,
-    "nate_int": 20
+    "nate_pop": 4,
+    "nate_int": 5
    },
-   "count": 2,
+   "count": 3,
    "inrank": true
   },
   {
@@ -3564,11 +3637,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 46
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c81",
@@ -3587,22 +3658,23 @@
     }
    ],
    "first": "12:10",
-   "last": "15:10",
+   "last": "16:08",
    "best": 10,
    "hours": [
     "12:10",
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 18,
-    "nate_int": 13
+    "nate_pop": 20,
+    "nate_int": 18
    },
    "count": 1,
    "inrank": true
@@ -3637,11 +3709,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 40
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c83",
@@ -3660,21 +3730,22 @@
     }
    ],
    "first": "13:10",
-   "last": "15:10",
+   "last": "16:08",
    "best": 3,
    "hours": [
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 3
+    "nate_pop": 15,
+    "nate_int": 7
    },
    "count": 1,
    "inrank": true
@@ -3696,21 +3767,21 @@
     }
    ],
    "first": "13:10",
-   "last": "15:10",
+   "last": "16:08",
    "best": 23,
    "hours": [
     "13:10",
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 23
+    "nate_int": 33
    },
    "count": 1,
    "inrank": true
@@ -3774,11 +3845,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 45
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c87",
@@ -3797,20 +3866,21 @@
     }
    ],
    "first": "14:08",
-   "last": "15:10",
+   "last": "16:08",
    "best": 17,
    "hours": [
     "14:08",
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 36
+    "nate_pop": 23,
+    "nate_int": 37
    },
    "count": 1,
    "inrank": true
@@ -3832,19 +3902,20 @@
     }
    ],
    "first": "15:00",
-   "last": "15:10",
+   "last": "16:08",
    "best": 2,
    "hours": [
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
-    "nate_int": 2
+    "nate_pop": 6,
+    "nate_int": 4
    },
    "count": 1,
    "inrank": true
@@ -3866,19 +3937,20 @@
     }
    ],
    "first": "15:00",
-   "last": "15:10",
+   "last": "16:08",
    "best": 4,
    "hours": [
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 9
+    "nate_pop": 8,
+    "nate_int": 11
    },
    "count": 1,
    "inrank": true
@@ -3900,19 +3972,20 @@
     }
    ],
    "first": "15:00",
-   "last": "15:10",
+   "last": "16:08",
    "best": 7,
    "hours": [
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 16
+    "nate_pop": 26,
+    "nate_int": 26
    },
    "count": 1,
    "inrank": true
@@ -3934,19 +4007,20 @@
     }
    ],
    "first": "15:00",
-   "last": "15:10",
+   "last": "16:08",
    "best": 1,
    "hours": [
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 1,
-    "nate_int": 14
+    "nate_pop": 3,
+    "nate_int": 3
    },
    "count": 1,
    "inrank": true
@@ -3968,19 +4042,19 @@
     }
    ],
    "first": "15:00",
-   "last": "15:10",
+   "last": "16:08",
    "best": 16,
    "hours": [
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 18
+    "nate_int": 39
    },
    "count": 1,
    "inrank": true
@@ -3989,34 +4063,42 @@
    "id": "c93",
    "title": "배두나, 100세 시대에도 집 걱정은 없겠다…9억 매입 자가 현 시세 보니",
    "titles": [
-    "배두나, 100세 시대에도 집 걱정은 없겠다…9억 매입 자가 현 시세 보니"
+    "배두나, 100세 시대에도 집 걱정은 없겠다…9억 매입 자가 현 시세 보니",
+    "배두나도 부동산 대박…9억에 산 빌라, 10년만 30억 가치 추정"
    ],
    "links": [
-    "https://news.nate.com/view/20261228n16077"
+    "https://news.nate.com/view/20261228n16077",
+    "https://news.nate.com/view/20261228n18236"
    ],
    "articles": [
     {
      "title": "배두나, 100세 시대에도 집 걱정은 없겠다…9억 매입 자가 현 시세 보니",
      "link": "https://news.nate.com/view/20261228n16077",
      "media": "뉴스엔"
+    },
+    {
+     "title": "배두나도 부동산 대박…9억에 산 빌라, 10년만 30억 가치 추정",
+     "link": "https://news.nate.com/view/20261228n18236",
+     "media": "스타뉴스"
     }
    ],
    "first": "15:00",
-   "last": "15:10",
-   "best": 21,
+   "last": "16:08",
+   "best": 12,
    "hours": [
     "15:00",
-    "15:10"
+    "15:10",
+    "16:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 27
+    "nate_pop": 12,
+    "nate_int": 13
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -4045,8 +4127,146 @@
    "srcs": [
     "nate_int"
    ],
+   "now": {},
+   "count": 1,
+   "inrank": false
+  },
+  {
+   "id": "c95",
+   "title": "재즈 피아니스트 권영선, 37세로 갑작스런 사망…\"사흘 전까지 무대 올랐는...",
+   "titles": [
+    "재즈 피아니스트 권영선, 37세로 갑작스런 사망…\"사흘 전까지 무대 올랐는...",
+    "피아니스트 권영선, 공연 이틀 후 사망…향년 37세",
+    "재즈 피아니스트 권영선 별세, 향년 37세…갑작스러운 비보에 추모 물결 \"..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261228n18674",
+    "https://news.nate.com/view/20261228n18809",
+    "https://news.nate.com/view/20261228n18408"
+   ],
+   "articles": [
+    {
+     "title": "재즈 피아니스트 권영선, 37세로 갑작스런 사망…\"사흘 전까지 무대 올랐는...",
+     "link": "https://news.nate.com/view/20261228n18674",
+     "media": "스포츠조선"
+    },
+    {
+     "title": "피아니스트 권영선, 공연 이틀 후 사망…향년 37세",
+     "link": "https://news.nate.com/view/20261228n18809",
+     "media": "더팩트"
+    },
+    {
+     "title": "재즈 피아니스트 권영선 별세, 향년 37세…갑작스러운 비보에 추모 물결 \"...",
+     "link": "https://news.nate.com/view/20261228n18408",
+     "media": "스타뉴스"
+    }
+   ],
+   "first": "16:08",
+   "last": "16:08",
+   "best": 22,
+   "hours": [
+    "16:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
    "now": {
-    "nate_int": 47
+    "nate_pop": 22,
+    "nate_int": 24
+   },
+   "count": 3,
+   "inrank": true
+  },
+  {
+   "id": "c96",
+   "title": "\"악뮤 성탄절 어린이병동 공연 극비리 준비…현장 감동에 공연팀이 오히려...",
+   "titles": [
+    "\"악뮤 성탄절 어린이병동 공연 극비리 준비…현장 감동에 공연팀이 오히려..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261228n19995"
+   ],
+   "articles": [
+    {
+     "title": "\"악뮤 성탄절 어린이병동 공연 극비리 준비…현장 감동에 공연팀이 오히려...",
+     "link": "https://news.nate.com/view/20261228n19995",
+     "media": "일간스포츠"
+    }
+   ],
+   "first": "16:08",
+   "last": "16:08",
+   "best": 24,
+   "hours": [
+    "16:08"
+   ],
+   "srcs": [
+    "nate_pop"
+   ],
+   "now": {
+    "nate_pop": 24
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c97",
+   "title": "오나라, 돌연 얼굴 달라져서 화제였는데…가까이서 보니 '청순 미모' 그대...",
+   "titles": [
+    "오나라, 돌연 얼굴 달라져서 화제였는데…가까이서 보니 '청순 미모' 그대..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261228n13321"
+   ],
+   "articles": [
+    {
+     "title": "오나라, 돌연 얼굴 달라져서 화제였는데…가까이서 보니 '청순 미모' 그대...",
+     "link": "https://news.nate.com/view/20261228n13321",
+     "media": "엑스포츠뉴스"
+    }
+   ],
+   "first": "16:08",
+   "last": "16:08",
+   "best": 44,
+   "hours": [
+    "16:08"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 44
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c98",
+   "title": "'이필립♥' 박현선, 우리만 겨울이었네…재벌가 며느리는 벌써 비키니",
+   "titles": [
+    "'이필립♥' 박현선, 우리만 겨울이었네…재벌가 며느리는 벌써 비키니"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261228n15473"
+   ],
+   "articles": [
+    {
+     "title": "'이필립♥' 박현선, 우리만 겨울이었네…재벌가 며느리는 벌써 비키니",
+     "link": "https://news.nate.com/view/20261228n15473",
+     "media": "마이데일리"
+    }
+   ],
+   "first": "16:08",
+   "last": "16:08",
+   "best": 49,
+   "hours": [
+    "16:08"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 49
    },
    "count": 1,
    "inrank": true
@@ -4204,9 +4424,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "16:08",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-28T15:10:44.178493+09:00",
+ "updated": "2026-12-28T16:08:30.182698+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

@@ -1,50 +1,50 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-28 15:10 (한국 시간)
+갱신: 2026-12-28 16:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 76건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은, 부작용
-- **혈압** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **혈당** (질환·증상, 기사 81건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은, 부작용
+- **혈압** (질환·증상, 기사 13건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **독감** (질환·증상, 기사 9건)
 - **당뇨** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
 - **면역력** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법
 - **다이어트** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
+- **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 - **콜레스테롤** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용
 - **감기** (질환·증상, 기사 4건)
+- **노로바이러스** (질환·증상, 기사 4건)
 - **대상포진** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은
-- **우울증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 - **걷기** (운동·생활, 기사 3건) · 많이 다룬 방향: 효능
 - **고혈압** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용
 - **골다공증** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 에 좋은
-- **노로바이러스** (질환·증상, 기사 3건)
 
 ## 최근 24시간 건강 소식
-- 초가공식품 많이 먹을수록 지방간 위험↑…살쪄서 생긴 것만은 아냐 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103175
-- 킵스파마, '난소암 치료' 사각지대 겨냥…신약 적용 범위 넓힌다 (fnnews.com) https://www.fnnews.com/news/202612281510388188
-- 세종병원, 건강검진에 AI 뇌동맥류 위험도 평가 도입 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03280006645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 대웅제약, 서울시와 ‘ 혈당 캐치9988’ 시범사업 성공 마무리 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261228500588
-- “냉장고에 술 없으면 악몽”…장윤정, 깜깜한 거실서 한잔하다 혈당 경... (sportsseoul.com) https://www.sportsseoul.com/news/read/1659179?ref=naver
-- 새해부터 몽골·이스라엘 다녀와도 증상 없으면 검역신고 안 한다···의... (khan.co.kr) https://www.khan.co.kr/article/202612281504001
-- [제약뷰티]﻿대웅제약, ' 혈당 캐치9988' 웰다 기반 혈당 ·생활습관 개선... (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=892184
-- 청정연료·수돗물 쓰는 중년·노년층, 노쇠 위험 낮아 (segye.com) https://www.segye.com/newsView/20261228506680?OutUrl=naver
-- “체지방 잘 탄다”… 14kg 감량 강재준, 꾸준히 하는 ‘운동’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801687.html
-- 강스템바이오텍, 글로벌 제약사 오가노이드 평가 연구 마쳐 (hankyung.com) https://www.hankyung.com/article/202612285954i
-- 대웅제약, 서울시 ' 혈당 캐치9988' 성료..."시민 혈당 개선 확인" (newslock.co.kr) http://www.newslock.co.kr/news/articleView.html?idxno=143556
-- 약정원, 비만 환자 영양치료 소개…GLP-1 부작용 관리도 (dailypharm.com) https://www.dailypharm.com/user/news/346198?REFERER=NP
-- 대웅제약·서울시, 당뇨 전단계 혈당관리 '혈당캐치9988' 성료 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=158627
-- 논산시, 겨울철 심뇌혈관 질환 주의보…고령자·만성 질환 자 주의 당부 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=736038
-- 연말 건강 관리 판 흔든다... 휴럼·HEM파마 급등에 온라인 유통株까지 들... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=518361
-- “밥 먹기 전 꼭 먹어라”… 혈당 뚝 떨어뜨리는 ‘최고의 방법’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801667.html
-- 종근당, 먹는 고지혈증 신약 도전하나…PCSK9 특허 공개 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612280116
-- CD4 T세포 IL‑2가 우회 신호…성균관대, aGVHD 정밀 면역치료 실마리 제... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=736016
-- 작은 위험 찾아 큰 안전으로…도민이 함께 만든 '안심제주' (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855738
-- 아침엔 뻣뻣, 오후엔 바쁜 허리… 걷기는 언제 하는 게 좋을까 [ 건강 올... (sports.donga.com) https://sports.donga.com/life/article/all/20261228/135276480/1
-- 올뉴펫 "반려견 영양 제 선택 시 기호성보다 ' 영양 성분 표' 우선 확인해... (stardailynews.co.kr) https://www.stardailynews.co.kr/news/articleView.html?idxno=605516
-- [제약 레이더] 에스디바이오센서·대웅제약·대원제약, 건강 관리 확대…... (thevaluenews.co.kr) http://www.thevaluenews.co.kr/news/view.php?idx=204797
-- [롱제비티] 폐렴 저위험군의 역설, 사망률 2배 가른 알부민 (womaneconomy.co.kr) https://www.womaneconomy.co.kr/news/articleView.html?idxno=262834
-- 민형배 전남광주시장 "내년 통합효과 증명 원년…4대 프로젝트 추진" (newspim.com) https://www.newspim.com/news/view/20261228000715
-- '식약처 정확도 기준미달' 에스디바이오센서, 혈당 측정제품 무상교환·... (catchnews.kr) https://www.catchnews.kr/news/articleView.html?idxno=132100
-- [기고문] 점점 짧아지는 보행거리, '척추관협착증' 비수술 치료법은? (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=146060
-- 英 이코노미스트의 2027 세계 10대 화두, 트럼프·시진핑·AI·비만치료제... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=83069
-- 세종병원, AI로 뇌동맥류 위험도 분석…건강검진서 조기 발견·치료까지 (viva100.com) https://www.viva100.com/article/20261228500713
-- [신상브리핑] LG생활 건강 , 세븐일레븐, 대상, 아이소이, 롯데호텔앤리조... (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1439254
-- 세종병원, 건강검진에 AI 뇌동맥류 위험도 평가 ‘안리스크’ 도입 (medigatenews.com) https://www.medigatenews.com/news/1140905731
+- 논산시, 겨울철 한파 대비 뇌졸중·심근경색증 예방 당부 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=522059
+- 국민 21만명 건강정보 연계…만성 질환 연구 활성화 기대 (1conomynews.co.kr) https://www.1conomynews.co.kr/news/articleView.html?idxno=52381
+- 네츄럴코어, 26종 단백질 포트폴리오 공개 (amnews.co.kr) http://www.amnews.co.kr/news/articleView.html?idxno=76415
+- "우울하면 뇌도 늙을까?"… 우울증 환자 뇌 노화 속도 달라 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72008
+- "먹고 걸으며 혈당 확인"...10명 중 6명 공복 혈당 감소 (fnnews.com) https://www.fnnews.com/news/202612281553529425
+- 박관호 "동애등에, 음식물 쓰레기 먹고 돼지·연어 사료로…버릴 게 없... (hankyung.com) https://www.hankyung.com/article/2026122849831
+- 암 치료 후 회복기 의료진 구성, 양·한방 협진 중요성 커져 (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=37299
+- 장관감염증 5년새 2배 급증…겨울철 노로바이러스 감염 '비상' (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/28/2026122809415973792
+- 대웅제약, 혈당관리 사업 '혈당캐치9988' 마무리…공복혈당 측정자 60.1%... (the-pr.co.kr) https://www.the-pr.co.kr/news/articleView.html?idxno=63908
+- 하림 품에 안긴 지 반년…홈플러스 익스프레스, 신선 식품 에 승부 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261228010011000
+- 건강 궁금할 때 AI에게 묻나요?⋯60대도 3명 중 1명 (kormedi.com) https://kormedi.com/?p=2932644
+- 세종병원, 뇌혈관질환 조기 발견·정밀 건강검진 역량 강화 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019873
+- 건강생활실천지원금제 예방형 100개 지역으로 확대 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019874
+- 겨울철 한파 대비, 관절·척추 건강도 챙겨야… "보온과 낙상 예방 중요... (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=37301
+- 국민건강보험공단, 건강생활실천지원금제 ‘예방형’ 100개 지역 확대 (medigatenews.com) https://www.medigatenews.com/news/929836657
+- 건강정보 검색도 AI 시대…국민 3명중 1명, 생성형 AI 활용 (news1.kr) https://www.news1.kr/bio/welfare-medical/6400498
+- '돋보기안경' 벗나…노안 안약 실제 효과는? [이슈크래커] (etoday.co.kr) https://www.etoday.co.kr/news/view/2665954
+- 혈당 확인하며 식사·운동 조절했더니⋯당뇨병 전단계 10명 중 6명 공복... (kormedi.com) https://kormedi.com/?p=2932629
+- 서울시, 통합돌봄에 약물관리 포함…중복투약 예방 나선다 (newscape.co.kr) http://www.newscape.co.kr/news/articleView.html?idxno=126800
+- 휴온스엔, 금산군 모범납세자 선정… 건강기능식품 생산 기반 강화 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=143271
+- 점심 맛있게 먹고 카페에 앉아 수다 타임?···건강 위해 식후 딱 ‘10분... (khan.co.kr) https://www.khan.co.kr/article/202612281539001
+- 은평성모병원, 고관절 탈구 위험 감소 연구로 국제학술상 최우수상 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=633946
+- 식후 가장 효과적인 운동법?… 혈당 잡는, 살 빼는 골든 타임은 언제일까 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612281532003?pt=nv
+- NS홈쇼핑, 건강기능식품 의 책임 있는 방송 판매문화 조성 앞장 (dealsite.co.kr) https://dealsite.co.kr/articles/175404
+- 속초시, 정신건강복지센터 수탁기관에 속초의료원 선정 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4127491
+- 속초시, 겨울철 전통시장 화재 예방 민관 합동 캠페인 실시 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4127489
+- [A 오늘의 유통] LG생활 건강 ·CU·세븐일레븐 外 (asiaa.co.kr) https://www.asiaa.co.kr/news/articleView.html?idxno=277902
+- 유방암 검진 AI, 영국은 시험 시작…우리 정부도 도입 검토 (ifm.kr) https://news.ifm.kr/news/articleView.html?idxno=488521
+- 에스디바이오센서, 개인용 혈당 측정 제품 교환 및 환불 실시 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309331
+- 프리클리나·디코드셀, 단일세포·공간오믹스 기반 연구 협력 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=82099

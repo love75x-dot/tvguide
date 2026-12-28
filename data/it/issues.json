@@ -1,84 +1,54 @@
 {
- "updated": "2026-12-28T21:08:53.187032+09:00",
+ "updated": "2026-12-28T22:10:55.959301+09:00",
  "all": [
   {
-   "name": "개인정보 유출",
-   "count": 46,
+   "name": "유출",
+   "count": 92,
    "items": [
     {
-     "title": "교보증권 해킹 으로 고객·임직원 992명 개인정보 유출 … 비로그인 조회...",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029831",
-     "t": "2026-12-28T20:32:00+09:00",
-     "by": "nbntv.co.kr"
+     "title": "'회원 14만명' 의협 홈페이지 털렸다 … 면허번호·징계 정보 까지 유출",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/28/2026122850408.html",
+     "t": "2026-12-28T22:08:00+09:00",
+     "by": "biz.newdaily.co.kr"
     },
     {
-     "title": "BGF리테일 CU 개인정보 유출 4만8469명… CU스쿨 해킹 에 GS25도 유출",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088879",
-     "t": "2026-12-28T20:18:00+09:00",
-     "by": "newsclaim.co.kr"
+     "title": "대한의사협회 홈페이지 해킹 ...\"의사 면허·학력 유출 \"",
+     "link": "https://www.ytn.co.kr/_ln/0103_202612282205571910",
+     "t": "2026-12-28T22:05:00+09:00",
+     "by": "ytn.co.kr"
     },
     {
-     "title": "교보증권, 992명 개인정보 유출…긴급 보안 조치",
-     "link": "https://www.newsis.com/view/NISX20261228_0003926613",
-     "t": "2026-12-28T20:07:00+09:00",
-     "by": "newsis.com"
+     "title": "동원F&B, 외부 업체 서버 해킹 ···전화번호 5168개 유출",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=271233",
+     "t": "2026-12-28T21:46:00+09:00",
+     "by": "finomy.com"
     },
     {
-     "title": "“의사 개인정보 유출 ”…‘회원 14만명’ 의협 털렸다",
-     "link": "https://www.mk.co.kr/article/12244527",
-     "t": "2026-12-28T19:58:00+09:00",
-     "by": "mk.co.kr"
+     "title": "동원F&B, 고객 전화번호 5168건 유출 …콜센터 대행업체 서버 해킹",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004306",
+     "t": "2026-12-28T21:40:00+09:00",
+     "by": "it.chosun.com"
     },
     {
-     "title": "'회원 14만명' 의협 털렸다…의사 개인정보 유출",
-     "link": "https://www.newsis.com/view/NISX20261228_0003926595",
-     "t": "2026-12-28T19:47:00+09:00",
-     "by": "newsis.com"
-    }
-   ]
-  },
-  {
-   "name": "해킹",
-   "count": 76,
-   "items": [
-    {
-     "title": "삼성전자, 클라우드 협력사 클루커스 해킹 으로 개인정보 1625건 유출",
-     "link": "https://byline.network/?p=9004111222633651",
-     "t": "2026-12-28T21:10:00+09:00",
-     "by": "byline.network"
-    },
-    {
-     "title": "대한의사협회 홈페이지 해킹 …“면허·주소·출신의대까지 털렸다”",
-     "link": "https://www.kyeonggi.com/article/20261228580533",
-     "t": "2026-12-28T21:08:00+09:00",
-     "by": "kyeonggi.com"
-    },
-    {
-     "title": "대한의사협회 홈페이지 해킹 …의사 면허·학력·근무처부터 징계 여부까...",
-     "link": "https://www.medigatenews.com/news/742018175",
-     "t": "2026-12-28T21:02:00+09:00",
-     "by": "medigatenews.com"
-    },
-    {
-     "title": "대한의사협회 해킹 …14만 회원 ‘근무처·출신 의대’까지 유출",
-     "link": "http://www.segyebiz.com/newsView/20261228517419?OutUrl=naver",
-     "t": "2026-12-28T20:56:00+09:00",
-     "by": "segyebiz.com"
-    },
-    {
-     "title": "전산업체 해킹 에…투썸 급여 내역도 유출",
-     "link": "https://www.khan.co.kr/article/202612282047015",
-     "t": "2026-12-28T20:47:00+09:00",
-     "by": "khan.co.kr"
+     "title": "교보증권도 개인정보 유출…고객·임직원 992명",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56488",
+     "t": "2026-12-28T21:26:00+09:00",
+     "by": "koreareport.co.kr"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 27,
+   "count": 26,
    "items": [
     {
      "title": "서울시 정보 보안 공무원에 내부망 ‘흔들’",
+     "link": "https://www.khan.co.kr/article/202612282102005",
+     "t": "2026-12-28T21:02:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "서울시 정보 보안 공무원이 내부망 ‘흔들’",
      "link": "https://www.khan.co.kr/article/202612282102005",
      "t": "2026-12-28T21:02:00+09:00",
      "by": "khan.co.kr"
@@ -100,12 +70,6 @@
      "link": "https://www.gameshot.net/common/con_view.php?code=GA6b322fd369777",
      "t": "2026-12-28T18:52:00+09:00",
      "by": "gameshot.net"
-    },
-    {
-     "title": "' 보안 부실 관리 은폐 의혹' 선관위 직원 2명 모레 구속심사",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/28/2026122890236.html",
-     "t": "2026-12-28T18:41:00+09:00",
-     "by": "tvchosun.com"
     }
    ]
   },
@@ -113,6 +77,12 @@
    "name": "반도체",
    "count": 26,
    "items": [
+    {
+     "title": "[코인 시황] 美 대중 반도체 규제에 쿠바 공습까지…비트코인 4만8000달...",
+     "link": "https://www.newspim.com/news/view/20261228001146",
+     "t": "2026-12-28T21:21:00+09:00",
+     "by": "newspim.com"
+    },
     {
      "title": "이재용·최태원 새해 광주행…호남 반도체 산단 입주협약 추진",
      "link": "http://www.kwangju.co.kr/article.php?aid=1798458300806739277",
@@ -136,12 +106,6 @@
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=890803",
      "t": "2026-12-28T18:30:00+09:00",
      "by": "gokorea.kr"
-    },
-    {
-     "title": "美 반도체 수출통제법 발효 초읽기...삼성·SK, 새해부터 中 공장 '설비...",
-     "link": "https://www.ajunews.com/view/20261228151852213",
-     "t": "2026-12-28T18:02:00+09:00",
-     "by": "ajunews.com"
     }
    ]
   },
@@ -182,38 +146,74 @@
    ]
   },
   {
-   "name": "동원F 전화번호",
-   "count": 7,
+   "name": "비서",
+   "count": 12,
    "items": [
     {
-     "title": "동원F&B 고객 전화번호 5168개 유출 됐다",
-     "link": "https://economist.co.kr/article/view/ecn202612280034",
+     "title": "AI 비서에 쇼핑·예약 맡길 때 매번 개인정보 동의 필요 없다",
+     "link": "https://www.khan.co.kr/article/202612282047005",
+     "t": "2026-12-28T20:47:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "AI 비서 상담 요청 전화 폭증… 은행 “가이드라인 절실”",
+     "link": "https://www.segye.com/newsView/20261228513682?OutUrl=naver",
+     "t": "2026-12-28T20:01:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "AI 비서 주간 이용자 피클 314만·뮤즈 173만…SKT 3위·네이버 4위",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04460806645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-28T19:47:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "[기획] 피클·버드 대약진… ' AI 비서' 토종의 반란",
+     "link": "https://www.dt.co.kr/article/12102835?ref=naver",
+     "t": "2026-12-28T19:08:00+09:00",
+     "by": "dt.co.kr"
+    },
+    {
+     "title": "AI 비서에 예약·쇼핑 맡기면…개보위 \"보호 책임은 사업자에\"",
+     "link": "https://www.bloter.net/news/articleView.html?idxno=682567",
      "t": "2026-12-28T19:01:00+09:00",
-     "by": "economist.co.kr"
+     "by": "bloter.net"
+    }
+   ]
+  },
+  {
+   "name": "모두",
+   "count": 12,
+   "items": [
+    {
+     "title": "이해민 \"모두의 AI , 해외 서비스 대체 아닌 국민 접근성 높이는 정책\"",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751823",
+     "t": "2026-12-28T19:37:00+09:00",
+     "by": "polinews.co.kr"
     },
     {
-     "title": "동원F&B 고객 전화번호 5168개 유출 , 콜센터 대행업체 서버 해킹 당해",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455464",
-     "t": "2026-12-28T18:10:00+09:00",
-     "by": "businesspost.co.kr"
+     "title": "‘모두의 AI ’ 109일의 속도전… 출시 전 경고에도 2500억 투입",
+     "link": "https://wemakenews.co.kr/news/view.php?no=27189",
+     "t": "2026-12-28T19:34:00+09:00",
+     "by": "wemakenews.co.kr"
     },
     {
-     "title": "동원F&B 고객 전화번호 5168개 유출",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026122818014116225",
-     "t": "2026-12-28T18:08:00+09:00",
-     "by": "busan.com"
+     "title": "이해민 AI 수석 “모두의 AI 핵심은 격차 방지…성능 개선도”",
+     "link": "https://www.hani.co.kr/arti/politics/politics_general/1294018.html",
+     "t": "2026-12-28T18:04:00+09:00",
+     "by": "hani.co.kr"
     },
     {
-     "title": "동원F&B 고객 전화번호 5천168개 유출 …콜센터 서버 해킹",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333457",
-     "t": "2026-12-28T17:12:00+09:00",
-     "by": "thepublic.kr"
+     "title": "이해민 靑 AI 미래기획수석 \"'모두의 AI ', 피드백 있어야 더욱 발전\"",
+     "link": "https://www.kado.net/news/articleView.html?idxno=2094188",
+     "t": "2026-12-28T17:57:00+09:00",
+     "by": "kado.net"
     },
     {
-     "title": "콜센터 대행업체 뚫렸다…동원F&B 고객 전화번호 5168개 유출",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582714&class=17&grp=",
-     "t": "2026-12-28T17:11:00+09:00",
-     "by": "joseilbo.com"
+     "title": "이해민 “모두의 AI , 국민 누구나 활용하도록…성능 개선도 추진”",
+     "link": "https://www.viva100.com/article/20261228501051",
+     "t": "2026-12-28T17:54:00+09:00",
+     "by": "viva100.com"
     }
    ]
   }

@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-28T21:08:53.187032+09:00",
+ "updated": "2026-12-28T22:10:55.959301+09:00",
  "car": [
   {
    "name": "자율주행",
-   "count": 73,
+   "count": 75,
    "items": [
+    {
+     "title": "국토부, 자율주행 실증 전국 확대… 무인 교통서비스 본격 추진",
+     "link": "http://www.ikld.kr/news/articleView.html?idxno=346501",
+     "t": "2026-12-28T22:08:00+09:00",
+     "by": "ikld.kr"
+    },
+    {
+     "title": "[C-휴머노이드①] 자율주행 택시로 출근, 드론으로 배달…'피지컬 AI'가...",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/28/2026122890280.html",
+     "t": "2026-12-28T21:38:00+09:00",
+     "by": "tvchosun.com"
+    },
     {
      "title": "[비즈투데이] 카카오모빌리티, 서울시 자율주행 사업 재선정",
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548557",
@@ -22,24 +34,12 @@
      "link": "https://www.seoul.co.kr/news/economy/car/2026/12/28/20261228500244?wlog_tag3=naver",
      "t": "2026-12-28T18:35:00+09:00",
      "by": "seoul.co.kr"
-    },
-    {
-     "title": "새만금, 피지컬 AI· 자율주행 ·로봇이 작동하는 도시로…AI 특화 시범도...",
-     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43457",
-     "t": "2026-12-28T18:34:00+09:00",
-     "by": "aitimes.kr"
-    },
-    {
-     "title": "경기 특성화고 학생들, 직접 만든 자율주행 차로 경주",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794708",
-     "t": "2026-12-28T18:22:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 34,
+   "count": 33,
    "items": [
     {
      "title": "비야디 “도심 주행 보조 공짜”…과금 부담 커지는 현대차",
@@ -111,8 +111,14 @@
   },
   {
    "name": "전기차",
-   "count": 29,
+   "count": 28,
    "items": [
+    {
+     "title": "전기차에 밀리는 수입 내연기관차…가솔린 점유율 7%대로",
+     "link": "https://www.gpkorea.com/news/articleView.html?idxno=150046",
+     "t": "2026-12-28T21:26:00+09:00",
+     "by": "gpkorea.com"
+    },
     {
      "title": "전기차의 탄생 200년, 이제 대한민국 e-Mobility의 미래를 열자",
      "link": "https://www.samdailbo.com/news/articleView.html?idxno=300424",
@@ -136,19 +142,19 @@
      "link": "https://realty.chosun.com/site/data/html_dir/2026/12/28/2026122802447.html",
      "t": "2026-12-28T18:08:00+09:00",
      "by": "realty.chosun.com"
-    },
-    {
-     "title": "전기차 타이어 시장 확대… 한국타이어, 내년 성장 전략 주목",
-     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2323644",
-     "t": "2026-12-28T18:03:00+09:00",
-     "by": "daejonilbo.com"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 21,
+   "count": 22,
    "items": [
+    {
+     "title": "인하대 최지원 학생, '정답 궤적' 없는 로봇 AI 기술 'KISS-IMU'로 퀄컴 펠...",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=733558",
+     "t": "2026-12-28T21:28:00+09:00",
+     "by": "cstimes.com"
+    },
     {
      "title": "새만금, 피지컬 AI· 자율주행 ·로봇이 작동하는 도시로…AI 특화 시범도...",
      "link": "https://www.aitimes.kr/news/articleView.html?idxno=43457",
@@ -172,18 +178,12 @@
      "link": "https://www.sedaily.com/article/20131761?ref=naver",
      "t": "2026-12-28T17:44:00+09:00",
      "by": "sedaily.com"
-    },
-    {
-     "title": "로봇이 띄우고 실적이 끌어내린 현대차…2027년 승부처는",
-     "link": "https://www.kpinews.kr/newsView/1065596072181508",
-     "t": "2026-12-28T17:42:00+09:00",
-     "by": "kpinews.kr"
     }
    ]
   },
   {
    "name": "BYD",
-   "count": 19,
+   "count": 18,
    "items": [
     {
      "title": "[車업계 이모저모] 글로벌 안전 평가 휩쓴 현대차 그룹·폭스바겐…BYD는...",
@@ -224,6 +224,18 @@
    "count": 23,
    "items": [
     {
+     "title": "\"천룡인아파트 263곳…77%가 오토바이 제한\"",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261228212455FF0",
+     "t": "2026-12-28T21:25:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "“ 오토바이 세우고 걸어가라”…배달 갑질 ‘천룡인’ 아파트 전국 263곳",
+     "link": "https://www.mk.co.kr/article/12244572",
+     "t": "2026-12-28T21:24:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
      "title": "배달 오토바이 출입 막는 ‘천룡인 아파트’ 전국 263곳… 서울 강남권...",
      "link": "https://www.segye.com/newsView/20261228514114?OutUrl=naver",
      "t": "2026-12-28T18:03:00+09:00",
@@ -240,25 +252,19 @@
      "link": "http://www.osen.co.kr/article/G1112928957",
      "t": "2026-12-28T14:02:00+09:00",
      "by": "osen.co.kr"
-    },
-    {
-     "title": "MLB 마이애미 19세 유망주, 오토바이 사고로 사망",
-     "link": "https://www.etoday.co.kr/news/view/2665868",
-     "t": "2026-12-28T13:52:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "반려견 줄로 오토바이 에 연결해 달린 견주, 동물학대 처벌?1심 벌금 60만...",
-     "link": "https://lawtalknews.co.kr/article/LU10OXESDIN8",
-     "t": "2026-12-28T13:48:00+09:00",
-     "by": "lawtalknews.co.kr"
     }
    ]
   },
   {
    "name": "천룡인 아파트",
-   "count": 4,
+   "count": 5,
    "items": [
+    {
+     "title": "“ 오토바이 세우고 걸어가라”…배달 갑질 ‘천룡인’ 아파트 전국 263곳",
+     "link": "https://www.mk.co.kr/article/12244572",
+     "t": "2026-12-28T21:24:00+09:00",
+     "by": "mk.co.kr"
+    },
     {
      "title": "배달 오토바이 출입 막는 ‘천룡인 아파트’ 전국 263곳… 서울 강남권...",
      "link": "https://www.segye.com/newsView/20261228514114?OutUrl=naver",

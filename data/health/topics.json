@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:08:53.187032+09:00",
+ "updated": "2026-12-28T22:10:55.959301+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -87,9 +87,49 @@
    ]
   },
   {
-   "name": "독감",
+   "name": "당뇨",
    "kind": "질환·증상",
    "count": 9,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "[TVis] ‘클라라父’ 코리아나 이승규, 당뇨 합병증 근황...“이용규 떠...",
+     "link": "https://isplus.com/article/view/isp202612280129",
+     "t": "2026-12-28T21:48:00+09:00",
+     "by": "isplus.com"
+    },
+    {
+     "title": "대웅제약·서울시, 당뇨 전단계 혈당관리 '혈당캐치9988' 성료",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=158627",
+     "t": "2026-12-28T14:50:00+09:00",
+     "by": "ziksir.com"
+    },
+    {
+     "title": "서로 영향 주고받는 당뇨와 잇몸병",
+     "link": "http://www.mygoyang.com/news/articleView.html?idxno=91880",
+     "t": "2026-12-28T11:20:00+09:00",
+     "by": "mygoyang.com"
+    },
+    {
+     "title": "당뇨 소모성재료 청구 문턱 낮춘다…혈당관리약국 실무교육 본격화",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=17&nid=337149",
+     "t": "2026-12-28T10:58:00+09:00",
+     "by": "yakup.com"
+    },
+    {
+     "title": "당뇨 전단계 시민 혈당 낮췄다... 대웅제약·서울시 건강 관리 사업 성과",
+     "link": "https://www.insight.co.kr/news/587653",
+     "t": "2026-12-28T09:22:00+09:00",
+     "by": "insight.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "독감",
+   "kind": "질환·증상",
+   "count": 8,
    "angles": [],
    "items": [
     {
@@ -121,46 +161,6 @@
      "link": "https://www.fnnews.com/news/202612261123560832",
      "t": "2026-12-26T17:01:00+09:00",
      "by": "fnnews.com"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "대웅제약·서울시, 당뇨 전단계 혈당관리 '혈당캐치9988' 성료",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=158627",
-     "t": "2026-12-28T14:50:00+09:00",
-     "by": "ziksir.com"
-    },
-    {
-     "title": "서로 영향 주고받는 당뇨와 잇몸병",
-     "link": "http://www.mygoyang.com/news/articleView.html?idxno=91880",
-     "t": "2026-12-28T11:20:00+09:00",
-     "by": "mygoyang.com"
-    },
-    {
-     "title": "당뇨 소모성재료 청구 문턱 낮춘다…혈당관리약국 실무교육 본격화",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=17&nid=337149",
-     "t": "2026-12-28T10:58:00+09:00",
-     "by": "yakup.com"
-    },
-    {
-     "title": "당뇨 전단계 시민 혈당 낮췄다... 대웅제약·서울시 건강 관리 사업 성과",
-     "link": "https://www.insight.co.kr/news/587653",
-     "t": "2026-12-28T09:22:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "[칼럼] 당뇨 없는 환자의 극단적 저혈당...'히라타병'을 기억할 이유",
-     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60590",
-     "t": "2026-12-28T07:30:00+09:00",
-     "by": "koreahealthlog.com"
     }
    ]
   },

@@ -1,7 +1,7 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-29 00:08 (한국 시간)
+갱신: 2026-12-29 01:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 74곳)
+1. **자율주행** (언론사 73곳)
    - BYD, 中 차량 300만대에 도심 자율주행 SW 무료로 푼다 https://www.chosun.com/economy/auto/2026/12/29/AXFPLLPPHJGFDKFNUU5V2FECNA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - “현대차 압도적 양산 규모에… 글로벌 시장 데이터 확보로 자율주행 기... https://www.donga.com/news/Economy/article/all/20261228/135279054/2
    - 국토부, 자율주행 실증 전국 확대… 무인 교통서비스 본격 추진 http://www.ikld.kr/news/articleView.html?idxno=346501
@@ -55,10 +55,10 @@
    - 교보증권도 해킹 피해…고객 857명 개인정보 유출 http://www.hansbiz.co.kr/news/articleView.html?idxno=899075
    - 카카오클라우드, 이용자 개인정보 유출 …K-클라우드 해킹 '비상' https://www.m-i.kr/news/articleView.html?idxno=2036047
    - 의협 홈페이지 해킹 …근무처·출신 의대 등 개인정보 유출 https://www.hankyung.com/article/2026122869957
-2. **해킹** (언론사 73곳)
+2. **해킹** (언론사 72곳)
+   - 카카오클라우드도 해킹 , 개인정보 에 접속 인증키까지 유출 정황 https://byline.network/?p=9004111222633657
    - 콜센터 솔루션 기업 매트릭스클라우드 해킹 …금융·공공기관 등 고객사... https://www.dailysecu.com/news/articleView.html?idxno=210573
    - 교보증권도 해킹 피해…고객 857명 개인정보 유출 http://www.hansbiz.co.kr/news/articleView.html?idxno=899075
-   - 카카오클라우드, 이용자 개인정보 유출 …K-클라우드 해킹 '비상' https://www.m-i.kr/news/articleView.html?idxno=2036047
 3. **보안** (언론사 27곳)
    - ['26 금융권 결산 上] 보안 강화부터 결제시장 경쟁까지…카드사, 돌파... https://news.tf.co.kr/read/economy/2405987.htm
    - 선관위 보안 점검 조작·허위보고 혐의…현직 공무원 2명 구속영장 청구 http://www.biztribune.co.kr/news/articleView.html?idxno=365244
@@ -71,12 +71,13 @@
    - [마켓H] 'ETF 아버지' 배재규, 한투운용 대표 5연임 내정 http://www.hansbiz.co.kr/news/articleView.html?idxno=899068
    - 배재규 한투운용 대표 5연임 내정…ACE ETF 성장세 이어간다 https://www.econovill.com/news/articleView.html?idxno=762524
    - 배재규 한투운용 사장 5연임 눈앞…35조 펀드 떼고 ETF 승부수 https://www.kukinews.com/article/view/kuk202612280179?mtm_campaign=naver
-6. **동원F 전화번호** (언론사 7곳)
-   - 동원F&B, 고객 전화번호 5168개 유출 … 해킹 사흘 뒤 파악 https://www.newsworks.co.kr/news/articleView.html?idxno=908351
-   - 동원F&B, 고객 전화번호 5168건 유출 …콜센터 대행업체 서버 해킹 https://it.chosun.com/news/articleView.html?idxno=3000000004306
-   - 동원F&B 고객 전화번호 5168개 유출 됐다 https://economist.co.kr/article/view/ecn202612280034
+6. **모두** (언론사 14곳)
+   - 靑, '모두의 AI ' 성능 논란에 개선 약속…유료화도 검토 http://www.4th.kr/news/articleView.html?idxno=2125078
+   - 세차장 문제 가르치니 주유소 문제 헤매… ‘모두의 AI ’ 언제까지 애국... https://www.chosun.com/economy/tech_it/2026/12/29/75Y2DVKQHJDM5N53IKON746RHU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+   - 청 "'모두의 AI ' 피드백 달라" https://www.kado.net/news/articleView.html?idxno=2094317
 
 ## 최근 자동차·오토바이 소식
+- [분석②] 구글, 제미나이 이용자 10억 명…스페이스X·앤트로픽 지분 가... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=99156
 - BYD, 中 차량 300만대에 도심 자율주행 SW 무료로 푼다 (chosun.com) https://www.chosun.com/economy/auto/2026/12/29/AXFPLLPPHJGFDKFNUU5V2FECNA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - “현대차 압도적 양산 규모에… 글로벌 시장 데이터 확보로 자율주행 기... (donga.com) https://www.donga.com/news/Economy/article/all/20261228/135279054/2
 - 반도체 수출만 내년에도 ‘맑음’… 철강-석유화학 4년째 ‘흐림’ (donga.com) https://www.donga.com/news/Economy/article/all/20261228/135279168/2
@@ -96,9 +97,14 @@
 - 경기도, 올해 정부 등으로부터 69건 수상…특별교부세 42억원 확보 (m-economynews.com) https://www.m-economynews.com/news/article.html?no=74884
 - 현대 차그룹, 미국 IIHS 충돌 안전 평가 3년 연속 최다 수상…18개 차종 ... (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93468
 - BYD, '신의 눈 C' 도심 주행 보조 평생 무료···300만명 대상 OTA 배포 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2509374
-- 국토부, 자율주행 실증 전국 확대… 무인 교통서비스 본격 추진 (ikld.kr) http://www.ikld.kr/news/articleView.html?idxno=346501
 
 ## 최근 IT 소식
+- 靑, '모두의 AI ' 성능 논란에 개선 약속…유료화도 검토 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125078
+- 위솝, CU스쿨 유출···점주·근무자 급여액·4대보험·비밀번호 포함 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029837
+- 리테일테크, 랜섬웨어 감염···이름·휴대전화·이메일·주소 노출 우... (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029836
+- 카카오클라우드도 해킹 , 개인정보 에 접속 인증키까지 유출 정황 (byline.network) https://byline.network/?p=9004111222633657
+- [2027 해외 유망주] 바이오젠 ② 상반기 '펠자르타맙' 3상이 분수령 (newspim.com) https://www.newspim.com/news/view/20261229000003
+- 올해 외국인 순매도 ‘톱5’가 개인 순매수 ‘톱5’ (chosun.com) https://www.chosun.com/economy/money/2026/12/29/XREG5SXSUFB4XOT55NW4AKYOSQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 세차장 문제 가르치니 주유소 문제 헤매… ‘모두의 AI ’ 언제까지 애국... (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/29/75Y2DVKQHJDM5N53IKON746RHU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 스마트폰 쥔 업체가 AI 비서 시장도 쥔다? (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/29/M6HLY7J3ZNAZLNKSHQPWF32I4I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 닫힌 지갑… 기업들 ‘고객 만족’에 승부 건다 (donga.com) https://www.donga.com/news/Economy/article/all/20261228/135277849/2
@@ -113,9 +119,3 @@
 - 청 "'모두의 AI ' 피드백 달라" (kado.net) https://www.kado.net/news/articleView.html?idxno=2094317
 - 스페이스X 그록 4.8, 화요일 출시 설…AA 60점이면 4.7보다 25점 넘게 뛴다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187123
 - 태백시, 탄탄페이로 민생경제 선순환 확대…특별교부세 3억5,000만원 확보 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261228500667
-- [이철민의 마켓 나우] AI가 바꾼 자본의 향방 (joongang.co.kr) https://www.joongang.co.kr/article/25491459
-- [사설]주력산업 먹구름, 울산 맞춤형 대응 서둘러야 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1076288
-- 양의 해…‘SHEEP’보라 (joongang.co.kr) https://www.joongang.co.kr/article/25491444
-- 반년을 못 간 서학개미 ‘연어 프로젝트’ (joongang.co.kr) https://www.joongang.co.kr/article/25491445
-- ['26 금융권 결산 上] 보안 강화부터 결제시장 경쟁까지…카드사, 돌파... (tf.co.kr) https://news.tf.co.kr/read/economy/2405987.htm
-- 앤트로픽 매출 12배 성장… AI 성장 기대와 10억 주 보호예수 해제 교차 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=99105

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:08:43.803795+09:00",
+ "updated": "2026-12-29T01:08:43.071933+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -369,38 +369,6 @@
    ]
   },
   {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "인천세종병원, 감기 후 지속되는 기침…여성 건강 위협하는 ‘골반장기...",
-     "link": "https://sports.donga.com/region/article/all/20261228/135275514/1",
-     "t": "2026-12-28T12:48:00+09:00",
-     "by": "sports.donga.com"
-    },
-    {
-     "title": "[건강꿀팁] 감기와 독감 의 차이와 증상 , '병원'에 가야 하는 기준 7가지",
-     "link": "https://www.wikitree.co.kr/articles/1186658",
-     "t": "2026-12-27T07:10:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "\"감기 걸렸을 때도 영양제 꼬박꼬박 챙겨 먹었는데\"…얼굴색이 왜 이래...",
-     "link": "https://view.asiae.co.kr/article/2026122411055296478",
-     "t": "2026-12-26T08:00:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "코로나 안 걸린 기안84, 감기 달고 사는 던에 파격 조언 “상한 걸 먹어...",
-     "link": "https://www.newsen.com/news_view.php?uid=202612252009526110",
-     "t": "2026-12-26T00:57:00+09:00",
-     "by": "newsen.com"
-    }
-   ]
-  },
-  {
    "name": "골다공증",
    "kind": "질환·증상",
    "count": 4,
@@ -531,6 +499,32 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302008.html",
      "t": "2026-12-26T08:01:00+09:00",
      "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "인천세종병원, 감기 후 지속되는 기침…여성 건강 위협하는 ‘골반장기...",
+     "link": "https://sports.donga.com/region/article/all/20261228/135275514/1",
+     "t": "2026-12-28T12:48:00+09:00",
+     "by": "sports.donga.com"
+    },
+    {
+     "title": "[건강꿀팁] 감기와 독감 의 차이와 증상 , '병원'에 가야 하는 기준 7가지",
+     "link": "https://www.wikitree.co.kr/articles/1186658",
+     "t": "2026-12-27T07:10:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "\"감기 걸렸을 때도 영양제 꼬박꼬박 챙겨 먹었는데\"…얼굴색이 왜 이래...",
+     "link": "https://view.asiae.co.kr/article/2026122411055296478",
+     "t": "2026-12-26T08:00:00+09:00",
+     "by": "view.asiae.co.kr"
     }
    ]
   },
@@ -838,29 +832,6 @@
    ]
   },
   {
-   "name": "코로나",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "남원시, 코로나19 무료 예방접종 독려…고위험군 접종 당부",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794835",
-     "t": "2026-12-28T21:02:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "코로나 안 걸린 기안84, 감기 달고 사는 던에 파격 조언 “상한 걸 먹어...",
-     "link": "https://www.newsen.com/news_view.php?uid=202612252009526110",
-     "t": "2026-12-26T00:57:00+09:00",
-     "by": "newsen.com"
-    }
-   ]
-  },
-  {
    "name": "토마토",
    "kind": "식품·제철",
    "count": 2,
@@ -914,6 +885,20 @@
      "title": "“생리는 하는데 갱년기 증상이?”… 중년 여성에 나타난 변화, 알고 보...",
      "link": "https://kormedi.com/?p=2924245",
      "t": "2026-12-26T12:06:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "고구마",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "“고구마에 ‘이것’ 더하니 찰떡궁합”…혈당 덜 오르고 영양까지 챙긴...",
+     "link": "https://kormedi.com/?p=2930292",
+     "t": "2026-12-27T08:06:00+09:00",
      "by": "kormedi.com"
     }
    ]

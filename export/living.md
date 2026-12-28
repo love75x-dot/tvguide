@@ -1,12 +1,12 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-29 00:08 (한국 시간)
+갱신: 2026-12-29 01:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 48건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
 - **김장** (계절 살림, 기사 24건)
 - **보일러** (계절 살림, 기사 23건) · 많이 다룬 방향: 절약, 방법
 - **가습기** (계절 살림, 기사 11건) · 많이 다룬 방향: 주의
+- **정리** (정리·수납, 기사 7건) · 많이 다룬 방향: 방법
 - **전기요금** (생활비·절약, 기사 6건) · 많이 다룬 방향: 절약
-- **정리** (정리·수납, 기사 6건) · 많이 다룬 방향: 방법
 - **동파** (계절 살림, 기사 5건) · 많이 다룬 방향: 주의, 방법
 - **결로** (청소·세탁, 기사 4건)
 - **관리비** (생활비·절약, 기사 3건)
@@ -33,6 +33,7 @@
 - 할인행사: 블프, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- [위키 꿀팁 ] '감자' 싹 도려내는 법과 보관 방법, 버려야 하는 상태 정리 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187129
 - ‘상극’ 공기청정기· 가습기 어떻게 한몸에 넣었나 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/29/VDBR75CILNBV3BWU27WG22XUOU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 대우여객·우리버스, 장애인체육 지원· 김장 나눔 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1076294
 - [사설]도내 첫 에너지 자급자족 발판을 마련한 고성군 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261228501749
@@ -52,4 +53,3 @@
 - 실외기 한 대로 냉 난방 ·온수 끝…'탈탄소 대안' 히트펌프 도입 속도 (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238712
 - 국립목포해양대, 김장김치 180여 상자 지역 복지시설에 지원 (betanews.net) https://www.betanews.net/article/view/beta202612280102
 - “짝 찾느라 뒤적이지 마세요…” 이불·베개 커버 한 세트로 보관 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=432378
-- 강원도, 주거 취약계층 71가구 대설·한파 대비 안전점검 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=331573

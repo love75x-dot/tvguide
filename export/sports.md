@@ -1,18 +1,18 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-29 00:08 (한국 시간)
+갱신: 2026-12-29 01:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **이강인** (축구, 기사 65건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
+- **이강인** (축구, 기사 66건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
 - **손흥민** (축구, 기사 58건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **김민재** (축구, 기사 53건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과, 대표팀
 - **신유빈** (기타 종목, 기사 43건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
 - **이정현** (농구, 기사 43건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
 - **K리그** (축구, 기사 39건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과, 부상
-- **김연경** (배구, 기사 25건) · 많이 다룬 방향: 대표팀
-- **피겨** (기타 종목, 기사 14건) · 많이 다룬 방향: 대표팀
+- **김연경** (배구, 기사 26건) · 많이 다룬 방향: 대표팀
+- **피겨** (기타 종목, 기사 15건) · 많이 다룬 방향: 대표팀
+- **오현규** (축구, 기사 14건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
 - **V리그** (배구, 기사 13건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
-- **오현규** (축구, 기사 13건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
+- **이정후** (야구, 기사 13건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **안세영** (기타 종목, 기사 12건)
-- **이정후** (야구, 기사 12건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **KBL** (농구, 기사 11건) · 많이 다룬 방향: 경기 결과
 - **김길리** (기타 종목, 기사 9건)
 - **KLPGA** (골프, 기사 8건)
@@ -44,6 +44,20 @@
    - 신유빈 앞세운 대한항공, 종합탁구 여자 단체전 2연패 https://news.sbs.co.kr/news/endPage.do?news_id=N1008913376&plink=ORI&cooper=NAVER
 
 ## 최근 24시간 스포츠 소식
+- ‘무관’ 김시우 상금은 ‘톱10’ (kmib.co.kr) https://www.kmib.co.kr/article/20261228501696
+- ‘신인감독 김연경2’ 종영… 프로팀 창단 목표는 미완 (kmib.co.kr) https://www.kmib.co.kr/article/20261228501829
+- 골잡이가 급한 전북, 1호 영입은 MF…벤투스럽네 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612290108006?pt=nv
+- 드래프트 5순위가 ‘대구의 왕’이 됐다 (kmib.co.kr) https://www.kmib.co.kr/article/20261228501691
+- "강인아 힘들어?" 이강인 은 왜 눈밭에서 달렸을까...PSG 하키미까지 댓... (osen.co.kr) http://www.osen.co.kr/article/G1112929197
+- 또 스토킹 흉기 피습‥이번에도 법원이 기각 (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nw2500/article/10003758_36989.html
+- 韓 축구 초대박! '국가대표 공격수' 오현규, '16호 프리미어리거' 등극 ... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1755672
+- 한국 3-0으로 부수고 "일본 축구의 미래는 밝다" 확인했지만...일본은 그... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102952
+- 998억 펑펑 터졌는데! '역대급' FA 시장, 미계약 7인에겐 '딴 나라' 얘기... (xportsnews.com) https://www.xportsnews.com/article/2233003
+- '韓 축구 초대박!' 16호 프리미어리거 탄생하나! '최근 5 경기 5골' 오현... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027205
+- 농구 코트서 자리 못 잡는 토종 빅맨들 (chosun.com) https://www.chosun.com/sports/basketball/2026/12/29/B7X5H3JW7FDMVDSSFXZSR66VCY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 골프존은 왜 중국에서 40억 들여 스크린 대회를 열었나 (chosun.com) https://www.chosun.com/sports/golf/2026/12/29/ZTB2ZQ2LHRD47CP7DF35WLSZAM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- "김도영, ML서 이정후 보다 높은 금액 받을 수도…이미 빅리그급 타격·스... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-29/202612290100164070012287
+- "김연아 연기 지루해" 혹평, 한국 팬 공분샀던 러시아 피겨 지도자 별세... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027182
 - '미네소타 복귀 요청 뿌리치고 택한 은사와의 동행' 수원 삼성, ‘중원... (monsterzym.com) https://news.monsterzym.com/index.php?mid=sports_asia&type=main&document_srl=10456722
 - 이다영 남자친구는 2미터? 이다영도 180cm인데…한국서 휴가 사진 공개... (xportsnews.com) https://www.xportsnews.com/article/2233124
 - 이강인, 韓 역대 8위?…해외 매체 선정 '한국 올타임 레전드' 공개→손... (xportsnews.com) https://www.xportsnews.com/article/2233118
@@ -60,17 +74,3 @@
 - 프로골퍼 김민별 선수, 춘천성심병원에 1000만원 후원 (kado.net) https://www.kado.net/news/articleView.html?idxno=2094287
 - 새해 첫 티샷은 아부다비에서…2027년 골프 시즌 개막 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01102086645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 강릉 구정면 다목적 야외 문화공간 개방 (kado.net) https://www.kado.net/news/articleView.html?idxno=2094251
-- 강릉시, 31일 제야 임영대종 타종식 (kado.net) https://www.kado.net/news/articleView.html?idxno=2094256
-- '세계 1위가 대표팀 탈락이라고?' 日 피겨 논란 폭발...'충격' 선발 결과... (osen.co.kr) http://www.osen.co.kr/article/G1112929027
-- "새로운 손흥민 " 한국 축구 초대박! '스페인마저 감탄' SON 데뷔 시즌 비... (sportschosun.com) https://www.sportschosun.com/football/2026-12-28/202612290100162730012197
-- [오피셜] '김연경의 언니' 황연주, 공식 은퇴식 치른다... 31일 도로공사... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/29/2026122821193524768
-- 19세 ‘신성’ 안드레예바의 초대 ‘챔피언’ 등극…여제 6명이 빛낸 ‘... (sportsseoul.com) https://www.sportsseoul.com/news/read/1659246?ref=naver
-- 세계인이 찾고 도민이 열광했다…스포츠로 뜨거웠던 강원 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261228500948
-- 남성과 투샷 올렸다가 삭제…이다영의 SNS, 팬들 궁금증 증폭 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000099838
-- ‘슈퍼 조커’ 등극한 공격수 오현규…다시 수면 위로 떠오르는 ‘이적... (sportsseoul.com) https://www.sportsseoul.com/news/read/1659243?ref=naver
-- “한국야구는 K팝 스타일…관중석은 거대한 공연장” (joongang.co.kr) https://www.joongang.co.kr/article/25491428
-- 올 시즌 1분 뛴 환갑줄 현역 미우라 “더 뛰고 싶다” (joongang.co.kr) https://www.joongang.co.kr/article/25491437
-- 프로야구 외국인 선수, 낯익은 얼굴이 과반 (joongang.co.kr) https://www.joongang.co.kr/article/25491424
-- 아사다 마오 스승, 피겨 대모 타라소바 별세 (joongang.co.kr) https://www.joongang.co.kr/article/25491430
-- "김연아 지루해" 혹평했지만…아사다 마오에겐 따뜻한 스승이었다 "정말... (xportsnews.com) https://www.xportsnews.com/article/2233125
-- 빅이벤트 줄줄이 열린 2026년을 빛낸 아마추어 스포츠 스타들…최가온·... (sports.donga.com) https://sports.donga.com/sports/article/all/20261228/135276700/1

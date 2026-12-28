@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-29 02:11 (한국 시간)
+갱신: 2026-12-29 03:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 82건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법, 부작용
 - **혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 에 좋은, 먹는 법, 부작용
@@ -18,6 +18,8 @@
 - **걷기** (운동·생활, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 강민경, 콘서트 앞두고 식단 관리…늘씬한 몸매 만든 세 가지 음식 (newsis.com) https://www.newsis.com/view/NISX20261228_0003925437
+- 아프지 않은 노후… 양치질이 건강 수명 투자 (kmib.co.kr) https://www.kmib.co.kr/article/20261228501833
 - “혈당 200 이상 치솟더라”… 의사도 깜짝 놀란 ‘의외의 식품’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122802240.html
 - 김현석 도의원, 유치원 간식의 질 높인다…건강간식 조례 제정 위한 공... (joygm.com) http://www.joygm.com/news/articleView.html?idxno=215715
 - [2027 해외 유망주] 바이오젠 ① '레켐비 종목' 꼬리표 떼고 면역·신장... (newspim.com) https://www.newspim.com/news/view/20261229000002
@@ -46,5 +48,3 @@
 - "골다공증 있는데, 운동 해도 될까?"… 물리치료사가 알려주는 안전한 운... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72041
 - "긁고 또 긁고"… 겨울철 노년층 가려움증, 몸속 질환 신호? (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238687
 - [특집기획 : 시니어 건강 프로젝트 _건강이 주문 되었습니다.] 노인운동... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=327018
-- 건보공단, 건강생활실천지원금제 '예방형' 참여지역 50개→100개로 확대 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612281944214216f34b3b3f63_12
-- [주식마감] '양자내성암호 기반 신사업 기대' 제논 상한가… 한국첨단솔... (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1202054

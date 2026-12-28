@@ -1,10 +1,10 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-29 02:11 (한국 시간)
+갱신: 2026-12-29 03:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 72곳)
+1. **자율주행** (언론사 73곳)
+   - 카카오모빌리티, 서울시 자율주행 운송플랫폼 민간사업자 재선정 https://www.globale.co.kr/news/articleView.html?idxno=42516
    - BYD, 中 차량 300만대에 도심 자율주행 SW 무료로 푼다 https://www.chosun.com/economy/auto/2026/12/29/AXFPLLPPHJGFDKFNUU5V2FECNA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - “현대차 압도적 양산 규모에… 글로벌 시장 데이터 확보로 자율주행 기... https://www.donga.com/news/Economy/article/all/20261228/135279054/2
-   - 국토부, 자율주행 실증 전국 확대… 무인 교통서비스 본격 추진 http://www.ikld.kr/news/articleView.html?idxno=346501
 2. **반도체** (언론사 32곳)
    - 나우로보틱스, 국산 AI 반도체 기반 피지컬 AI 개발 성과 공개… 산업용... https://www.irobotnews.com/news/articleView.html?idxno=50315
    - [뉴스이슈&비즈] 반도체만 웃는 한국 산업…철강·석화는 4년째 '흐림' http://www.issuenbiz.com/news/articleView.html?idxno=83085
@@ -51,10 +51,10 @@
    - 라이더유니온 “천룡인 아파트 전국 263곳···몇몇 고급아파트 유별난... https://weekly.khan.co.kr/article/202612281554001
 
 ## 지금 IT 이슈
-1. **유출** (언론사 85곳)
+1. **유출** (언론사 84곳)
+   - 동원F&B, 고객센터 외부 업체 해킹 으로 전화번호 5,168개 유출 https://www.globale.co.kr/news/articleView.html?idxno=42517
+   - 대한의사협회 회원 정보 유출 , 면허번호·회비·징계 여부 포함 https://www.globale.co.kr/news/articleView.html?idxno=42514
    - 위솝, CU스쿨 유출···점주·근무자 급여액·4대보험·비밀번호 포함 https://www.nbntv.co.kr/news/articleView.html?idxno=4029837
-   - 카카오클라우드도 해킹 , 개인정보 에 접속 인증키까지 유출 정황 https://byline.network/?p=9004111222633657
-   - 교보증권도 해킹 피해…고객 857명 개인정보 유출 http://www.hansbiz.co.kr/news/articleView.html?idxno=899075
 2. **보안** (언론사 27곳)
    - ['26 금융권 결산 上] 보안 강화부터 결제시장 경쟁까지…카드사, 돌파... https://news.tf.co.kr/read/economy/2405987.htm
    - 선관위 보안 점검 조작·허위보고 혐의…현직 공무원 2명 구속영장 청구 http://www.biztribune.co.kr/news/articleView.html?idxno=365244
@@ -67,16 +67,19 @@
    - [마켓H] 'ETF 아버지' 배재규, 한투운용 대표 5연임 내정 http://www.hansbiz.co.kr/news/articleView.html?idxno=899068
    - 배재규 한투운용 대표 5연임 내정…ACE ETF 성장세 이어간다 https://www.econovill.com/news/articleView.html?idxno=762524
    - 배재규 한투운용 사장 5연임 눈앞…35조 펀드 떼고 ETF 승부수 https://www.kukinews.com/article/view/kuk202612280179?mtm_campaign=naver
-5. **모두** (언론사 14곳)
+5. **모두** (언론사 15곳)
+   - SKT·카카오, '모두의 AI ' 손본다...전화 처리 용량 4배로 늘리고 예약 ... https://www.insight.co.kr/news/587625
    - 靑 “모두의 AI , 해외 AI 대체 목적 아냐… 격차 방지할 것” https://www.kmib.co.kr/article/20261228501771
    - 靑, '모두의 AI ' 성능 논란에 개선 약속…유료화도 검토 http://www.4th.kr/news/articleView.html?idxno=2125078
-   - 세차장 문제 가르치니 주유소 문제 헤매… ‘모두의 AI ’ 언제까지 애국... https://www.chosun.com/economy/tech_it/2026/12/29/75Y2DVKQHJDM5N53IKON746RHU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 6. **비서** (언론사 13곳)
    - 스마트폰 쥔 업체가 AI 비서 시장도 쥔다? https://www.chosun.com/economy/tech_it/2026/12/29/M6HLY7J3ZNAZLNKSHQPWF32I4I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - AI 비서에 쇼핑·예약 맡길 때 매번 개인정보 동의 필요 없다 https://www.khan.co.kr/article/202612282047005
    - AI 비서 상담 요청 전화 폭증… 은행 “가이드라인 절실” https://www.segye.com/newsView/20261228513682?OutUrl=naver
 
 ## 최근 자동차·오토바이 소식
+- 카카오모빌리티, 서울시 자율주행 운송플랫폼 민간사업자 재선정 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42516
+- 페로타임즈 손바닥뉴스 12월28일(월) (ferrotimes.com) http://www.ferrotimes.com/news/articleView.html?idxno=52301
+- 한-에콰도르 SECA 28일 발효…핵심광물 공급망 다변화 (ferrotimes.com) http://www.ferrotimes.com/news/articleView.html?idxno=52290
 - 르노 필랑트, '2027 올해의 차' 3관왕 등극 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=318743
 - 中 자동차 리콜 절반이 테슬라?…571만대 집계에 같은 차 겹칠 수 있어 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122818082680819a1f309431_1
 - 나우로보틱스, 국산 AI 반도체 기반 피지컬 AI 개발 성과 공개… 산업용... (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50315
@@ -94,11 +97,14 @@
 - 中 전기차 공세에 밀린 美 포드…독일 자동차 생산 100년 만에 접는다 (dailian.co.kr) https://www.dailian.co.kr/news/view/1732751/?sc=Naver
 - 테슬라 사이버캡 경쟁 돌입…10년 비관론자도 돌아섰다 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=99121
 - [하나금융그룹의 생산적금융④] 151억원 출연으로 방산 협력사 보증 한... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2431904
-- 기아 정규직 뺨치는 성과급 1900만원? 모닝 공장 동희오토 ‘전운’ (viva100.com) https://www.viva100.com/article/20261228501095
-- 세종교육원, 실습형 AI 교육연수 거점 구축 (ccnnews.co.kr) http://www.ccnnews.co.kr/news/articleView.html?idxno=420134
-- 현대차 참여하는 새만금 AI 프로젝트…미래 모빌리티·로봇산업 거점 만... (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=899074
 
 ## 최근 IT 소식
+- [기획시리즈:유럽의 전쟁] 실전 군사력 비교...나토+우크라이나 vs 러시... (g-enews.com) https://www.g-enews.com/view.php?ud=20261229030228503820990b2dc5_1
+- SKT·카카오, '모두의 AI ' 손본다...전화 처리 용량 4배로 늘리고 예약 ... (insight.co.kr) https://www.insight.co.kr/news/587625
+- 동원F&B, 고객센터 외부 업체 해킹 으로 전화번호 5,168개 유출 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42517
+- 미국 주식 담던 K-ETF, 이제 월가서 판다…16조 달러 시장 도전장 (news2day.co.kr) https://www.news2day.co.kr/article/20261228500347
+- 대한의사협회 회원 정보 유출 , 면허번호·회비·징계 여부 포함 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42514
+- [편의점 브리핑] CU 일본 위스키 출시·GS25 밀크티·웰니스 음료 육성·... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=83064
 - 美 앱티브-윈드리버, 엔비디아와 협력 확대 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50317
 - “의사소통 못 하는 장애 인은 불행”…지적 장애 인 19명 살해한 日 남성... (sedaily.com) https://www.sedaily.com/article/20131608?ref=naver
 - [오늘의 경제뉴스] 中 희토류 대일 수출 제한…삼성전기·삼화콘덴서 수... (newsverse.kr) https://www.newsverse.kr/news/articleView.html?idxno=12400
@@ -113,9 +119,3 @@
 - 리테일테크, 랜섬웨어 감염···이름·휴대전화·이메일·주소 노출 우... (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029836
 - 카카오클라우드도 해킹 , 개인정보 에 접속 인증키까지 유출 정황 (byline.network) https://byline.network/?p=9004111222633657
 - [2027 해외 유망주] 바이오젠 ② 상반기 '펠자르타맙' 3상이 분수령 (newspim.com) https://www.newspim.com/news/view/20261229000003
-- 올해 외국인 순매도 ‘톱5’가 개인 순매수 ‘톱5’ (chosun.com) https://www.chosun.com/economy/money/2026/12/29/XREG5SXSUFB4XOT55NW4AKYOSQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 세차장 문제 가르치니 주유소 문제 헤매… ‘모두의 AI ’ 언제까지 애국... (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/29/75Y2DVKQHJDM5N53IKON746RHU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 스마트폰 쥔 업체가 AI 비서 시장도 쥔다? (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/29/M6HLY7J3ZNAZLNKSHQPWF32I4I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 닫힌 지갑… 기업들 ‘고객 만족’에 승부 건다 (donga.com) https://www.donga.com/news/Economy/article/all/20261228/135277849/2
-- BYD, 中 차량 300만대에 도심 자율주행 SW 무료로 푼다 (chosun.com) https://www.chosun.com/economy/auto/2026/12/29/AXFPLLPPHJGFDKFNUU5V2FECNA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 트럼프의 쿠바 공습…산타랠리 급제동 [박신영의 개장전 요것만] (hankyung.com) https://www.hankyung.com/article/202612297029i

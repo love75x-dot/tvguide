@@ -1,11 +1,11 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-29 02:11 (한국 시간)
+갱신: 2026-12-29 03:08 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 32곳)
    - 박수영 의원 “서울보다 나은 부산"...신공항·교통·금융·관광·산업 ... http://www.breaknews.com/1264770
    - 3기 신도시 첫 입주 코앞인데… 교통대책 31개 중 착공 4개뿐 https://www.donga.com/news/Economy/article/all/20261228/135279150/2
-   - 국도 확장 구간 30일 개통 …철원 관문 넓어진다 https://www.kado.net/news/articleView.html?idxno=2094226
-2. **부동산 호재** (언론사 13곳)
+   - 국도 확장 구간 30일 개통 …춘천~화천 빨라진다 https://www.kado.net/news/articleView.html?idxno=2094236
+2. **부동산 호재** (언론사 12곳)
    - 3기 신도시 첫 입주 코앞인데… 교통대책 31개 중 착공 4개뿐 https://www.donga.com/news/Economy/article/all/20261228/135279150/2
    - 부산시, 청년 일자리부터 관광· 재개발 까지…도시 경쟁력 제고 https://www.industrynews.co.kr/news/articleView.html?idxno=92386
    - 철도시대 맞는 양구… 역세권 개발 에 지역경제 활성화 기대 https://www.kwnews.co.kr/article/20261228501179
@@ -47,6 +47,14 @@
 - 시교육청, 교육급여 수급 미 신청 자 방문 신청 지원 (마감 2027-02-28) http://www.ujeil.com/news/articleView.html?idxno=397637
 
 ## 최근 24시간 소식
+- ‘노동이 기도다’ 기치 공동체 설립, 코이노니아 꿈꾼 삶 (kmib.co.kr) https://www.kmib.co.kr/article/20261228501655
+- 中, 미국에 갈륨 505kg 수출…리오 틴토·고려아연은 부산물서 갈륨 뽑는... (g-enews.com) https://www.g-enews.com/view.php?ud=202612281852175646fbbec65dfb_1
+- 미국 주식 담던 K-ETF, 이제 월가서 판다…16조 달러 시장 도전장 (news2day.co.kr) https://www.news2day.co.kr/article/20261228500347
+- [지지대] 세밑단상 (kyeonggi.com) https://www.kyeonggi.com/article/20261228580431
+- [AI 전기료 전쟁③] 전기 똑같이 쓴 AI 데이터센터, 기본요금은 왜 3.3배... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122818314314669a1f309431_1
+- 삼성전자부터 ASML까지…美 대중 규제에 반도체주 약세 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122818544289829a1f309431_1
+- 페로타임즈 손바닥뉴스 12월28일(월) (ferrotimes.com) http://www.ferrotimes.com/news/articleView.html?idxno=52301
+- 정현미 도의원, 남양주 '위스테이별내' 현장방문 (joygm.com) http://www.joygm.com/news/articleView.html?idxno=215747
 - 이대한 도의원, 9호선 연장 2·5공구 수의계약 전환 환영 (joygm.com) http://www.joygm.com/news/articleView.html?idxno=215726
 - 이대한 도의원, "무보수·열정페이 말도 안 돼" (joygm.com) http://www.joygm.com/news/articleView.html?idxno=215724
 - [송년기획] ② 2026 국내 10대 뉴스 (news-s.kr) https://news-s.kr/view.html?id=L261229010725b4ab
@@ -69,11 +77,3 @@
 - [분석②] 구글, 제미나이 이용자 10억 명…스페이스X·앤트로픽 지분 가... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=99156
 - 30년간 어르신들 진료… 6·25 용사엔 매달 식사 대접 (chosun.com) https://www.chosun.com/national/welfare-medical/2026/12/29/UVYEXEE4CBGS5DTQIID6QVKMFE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - [뉴스+]고려아연, 경영권 방어전서 '또다시 승기'…MBK·영풍 '이사회 장... (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=122196
-- [뉴욕증시 개장] 미국 쿠바 공습·반도체 규제에 하락 출발…삼성전자 ... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=99155
-- DN솔루션즈, 협력사에 200억 상생금융… 금리 최대 3.5%p 감면 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054696
-- [돋을새김] 열린사회와 그 적들 (kmib.co.kr) https://www.kmib.co.kr/article/20261228501843
-- 연금계좌 선택 요령부터 양자컴이 바꿀 금융 미래상까지 소개 (chosun.com) https://www.chosun.com/economy/money/2026/12/29/TN4A7EHGOFAZ7FOKZ3T5HVISTU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- “AI 혁명 앞으로 9년 더 갈 것… 새해 IT·헬스케어株 유망” (chosun.com) https://www.chosun.com/economy/money/2026/12/29/SN3S3WZEGFDGTHLCH2MVFKOPPY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- [시사천국] "민주당, 출구 마땅치 않다"…학생층서 대통령 지지율은 11.... (cpbc.co.kr) https://news.cpbc.co.kr/article/1178011?division=NAVER
-- 올해 외국인 순매도 ‘톱5’가 개인 순매수 ‘톱5’ (chosun.com) https://www.chosun.com/economy/money/2026/12/29/XREG5SXSUFB4XOT55NW4AKYOSQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- [주식 매매 상위 종목 및 환율 ] 2026년 12월 28일자 (chosun.com) https://www.chosun.com/economy/stock-finance/2026/12/29/7KXTFWFOLJB3HCUYE24XOKUPKE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news

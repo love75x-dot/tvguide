@@ -1,9 +1,9 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-29 02:11 (한국 시간)
+갱신: 2026-12-29 03:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **이강인** (축구, 기사 68건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
 - **손흥민** (축구, 기사 58건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **김민재** (축구, 기사 54건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과, 대표팀
+- **김민재** (축구, 기사 55건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과, 대표팀
 - **신유빈** (기타 종목, 기사 43건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
 - **이정현** (농구, 기사 43건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
 - **K리그** (축구, 기사 40건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과, 부상
@@ -14,7 +14,7 @@
 - **안세영** (기타 종목, 기사 13건)
 - **이정후** (야구, 기사 13건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **KBL** (농구, 기사 11건) · 많이 다룬 방향: 경기 결과
-- **김길리** (기타 종목, 기사 9건)
+- **김길리** (기타 종목, 기사 10건)
 - **김우진** (기타 종목, 기사 9건) · 많이 다룬 방향: 경기 결과, 부상
 
 ## 지금 스포츠 이슈
@@ -22,28 +22,35 @@
    - '이정현 시대 열렸다!' 데뷔 첫 KBL 올스타 투표 1위...신인 김승우+이주... http://www.osen.co.kr/article/G1112929177
    - 팬도 동료도 이정현 ‘픽’… 프로농구 올스타 투표 뒤집은 고양 소노 ‘... https://www.segye.com/newsView/20261228517443?OutUrl=naver
    - 소노 이정현, 데뷔 첫 올스타 투표 1위…유도훈·김상식 감독도 출동 https://www.sportsworldi.com/newsView/20261228517210
-2. **1위** (언론사 37곳)
-   - '세계 1위가 대표팀 탈락이라고?' 日 피겨 논란 폭발...'충격' 선발 결과... http://www.osen.co.kr/article/G1112929027
-   - [오피셜] '역대 최초' 이정현, 고양 소노 출신 올스타 팬투표 1위 달성 https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553820453
-   - '이정현 시대 열렸다!' 데뷔 첫 KBL 올스타 투표 1위...신인 김승우+이주... http://www.osen.co.kr/article/G1112929177
-3. **전국체전 5연패** (언론사 12곳)
+2. **전국체전 5연패** (언론사 12곳)
    - 추미애 지사, 전국체전 5연패 일군 경기체육인 격려…내년 체전 성공 개... https://www.m-economynews.com/news/article.html?no=74885
    - 추미애 "재정 어렵지만 지원 총력"…경기도 전국체전 5연패 주역들 격려 https://www.eroun.net/news/articleView.html?idxno=100760
    - 추미애, 전국체전 5연패 일군 경기체육인 격려 "경기도 명예를 걸고 땀... https://www.stnsports.co.kr/news/articleView.html?idxno=327024
+3. **추미애** (언론사 22곳)
+   - ' 쇼트트랙 2관왕' 김길리, 경기도체육상 대상… 추미애 "체육인 지원 확... https://www.thereport.co.kr/news/articleView.html?idxno=94788
+   - 추미애 경기도지사, 전국 정상 이끈 경기체육인 격려…2027년 전국체전 ... http://www.bizwnews.com/news/articleView.html?idxno=156771
+   - 추미애 지사, 전국체전 5연패 일군 경기체육인 격려…내년 체전 성공 개... https://www.m-economynews.com/news/article.html?no=74885
 4. **타라소바 별세** (언론사 11곳)
    - 아사다 마오 스승, 피겨 대모 타라소바 별세 https://www.joongang.co.kr/article/25491430
    - 지도자로 올림픽 금메달 7개…러 ‘피겨 명장’ 타라소바 별세 https://www.khan.co.kr/article/202612282022005
    - '김연아 라이벌 지도' 타라소바, 별세…올림픽 金 7개 이끌었다 https://view.asiae.co.kr/article/2026122818183453147
-5. **추미애** (언론사 21곳)
-   - 추미애 경기도지사, 전국 정상 이끈 경기체육인 격려…2027년 전국체전 ... http://www.bizwnews.com/news/articleView.html?idxno=156771
-   - 추미애 지사, 전국체전 5연패 일군 경기체육인 격려…내년 체전 성공 개... https://www.m-economynews.com/news/article.html?no=74885
-   - 추미애 지사,"땀 흘린 체육인 지원 위해 노력하겠다" https://www.siminsori.com/news/articleView.html?idxno=402996
-6. **신유빈** (언론사 21곳)
+5. **황연주** (언론사 20곳)
+   - [오피셜] '김연경의 언니' 황연주, 공식 은퇴식 치른다... 31일 도로공사... https://www.starnewskorea.com/sports/2026/12/29/2026122821193524768
+   - [오피셜] 여자배구 현대건설, 2026년 마지막 날 '꽃사슴' 황연주 은퇴식... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553820478
+   - 여자 프로배구 현대건설, 31일 수원 홈경기서 '기록의 여왕' 황연주 공식... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437227
+6. **신유빈** (언론사 20곳)
    - 신유빈 "올해는 8점…내년에는 부상없이 결승까지" http://www.yonhapnewstv.co.kr/news/MYH20261228233419VBA
    - ‘어깨 투혼’ 신유빈 홀로 2승… 대한항공, 종합탁구선수권 여자 단체... https://sports.khan.co.kr/article/202612282319003?pt=nv
    - 신유빈 앞세운 대한항공, 종합탁구 여자 단체전 2연패 https://news.sbs.co.kr/news/endPage.do?news_id=N1008913376&plink=ORI&cooper=NAVER
 
 ## 최근 24시간 스포츠 소식
+- "중고생 빰 때리며 폭력, 승부조작 만연" 일본 지도자 충격 폭로...여전... (sportschosun.com) https://www.sportschosun.com/football/2026-12-28/202612280100163710012265
+- "선수는 때려야 알아듣는다"…日 감독, 중국 유소년 현장에서 목격한 충... (xportsnews.com) https://www.xportsnews.com/article/2233017
+- "한국 선수들에게 살기마저 느꼈다" 日 국가대표 출신 공격수의 14년 만... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027293
+- ' 쇼트트랙 2관왕' 김길리, 경기도체육상 대상… 추미애 "체육인 지원 확... (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94788
+- 경성대 학생총회, 대법원장 탄핵소추안 규탄 결의안 채택…97.48% 찬성 (newsis.com) https://www.newsis.com/view/NISX20261228_0003926166
+- “‘호주 국대 감독’ 사표 낸 포포비치, 울산 오려나봐” (sports.khan.co.kr) https://sports.khan.co.kr/article/202612290220006?pt=nv
+- " 김민재 연봉 정당화하기는 어렵다"…경기력 좋아졌는데도 냉정한 평가... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701668
 - '축구의 신' 메시도 여태 못 받은 상이 있었다니! 네이마르도 호나우지... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027292
 - 대구·경북 대학생 1만여명 '대법원장 탄핵소추 규탄' 결의 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=566188
 - bhc, 치킨 1만5000마리의 온기... 야구·축구·골프 아우르는 스포츠 ESG... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=327033
@@ -67,10 +74,3 @@
 - 드래프트 5순위가 ‘대구의 왕’이 됐다 (kmib.co.kr) https://www.kmib.co.kr/article/20261228501691
 - "강인아 힘들어?" 이강인 은 왜 눈밭에서 달렸을까...PSG 하키미까지 댓... (osen.co.kr) http://www.osen.co.kr/article/G1112929197
 - 또 스토킹 흉기 피습‥이번에도 법원이 기각 (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nw2500/article/10003758_36989.html
-- 韓 축구 초대박! '국가대표 공격수' 오현규, '16호 프리미어리거' 등극 ... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1755672
-- 한국 3-0으로 부수고 "일본 축구의 미래는 밝다" 확인했지만...일본은 그... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102952
-- 998억 펑펑 터졌는데! '역대급' FA 시장, 미계약 7인에겐 '딴 나라' 얘기... (xportsnews.com) https://www.xportsnews.com/article/2233003
-- '韓 축구 초대박!' 16호 프리미어리거 탄생하나! '최근 5 경기 5골' 오현... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027205
-- 농구 코트서 자리 못 잡는 토종 빅맨들 (chosun.com) https://www.chosun.com/sports/basketball/2026/12/29/B7X5H3JW7FDMVDSSFXZSR66VCY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 골프존은 왜 중국에서 40억 들여 스크린 대회를 열었나 (chosun.com) https://www.chosun.com/sports/golf/2026/12/29/ZTB2ZQ2LHRD47CP7DF35WLSZAM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- "김도영, ML서 이정후 보다 높은 금액 받을 수도…이미 빅리그급 타격·스... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-29/202612290100164070012287

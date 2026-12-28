@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-29 02:11 (한국 시간)
+갱신: 2026-12-29 03:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 48건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
+- **난방** (계절 살림, 기사 49건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
 - **김장** (계절 살림, 기사 24건)
 - **보일러** (계절 살림, 기사 23건) · 많이 다룬 방향: 절약, 방법
 - **가습기** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의
@@ -33,6 +33,8 @@
 - 할인행사: 블프, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- [AI 전기 료 전쟁③] 전기 똑같이 쓴 AI 데이터센터, 기본 요금 은 왜 3.3배... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122818314314669a1f309431_1
+- 포스코 포항제철소, 한파 대비 안전관리 강화… 난방 쉼터 마련 (ferrotimes.com) http://www.ferrotimes.com/news/articleView.html?idxno=52287
 - 가습기 살균제 사망자 위자료 4억원…피해자 가족도 배상 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125080
 - [위키 꿀팁 ] '감자' 싹 도려내는 법과 보관 방법, 버려야 하는 상태 정리 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187129
 - ‘상극’ 공기청정기· 가습기 어떻게 한몸에 넣었나 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/29/VDBR75CILNBV3BWU27WG22XUOU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -51,5 +53,3 @@
 - 환경산업기술원 노조, 충남 이전 결정 반발···"집적 배치 원칙 어긋나... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2509365
 - 사과 운송 중 결로 예측한다…경북과학대, 스마트 포장 현장 실증 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04624806645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 허태정 대전시장, 동구 쪽방촌 방문···방한용품 전달과 안부 살펴 (paxetv.com) http://www.paxetv.com/news/articleView.html?idxno=290473
-- 실외기 한 대로 냉 난방 ·온수 끝…'탈탄소 대안' 히트펌프 도입 속도 (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238712
-- 국립목포해양대, 김장김치 180여 상자 지역 복지시설에 지원 (betanews.net) https://www.betanews.net/article/view/beta202612280102

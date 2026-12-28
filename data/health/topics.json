@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T11:08:38.795565+09:00",
+ "updated": "2026-12-28T12:10:55.419391+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 69,
+   "count": 70,
    "angles": [
     "효능",
     "먹는 법",
@@ -12,6 +12,12 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "대웅제약, ' 혈당 캐치9988' 성료...시민 혈당 ·생활습관 개선 확인",
+     "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200768",
+     "t": "2026-12-28T12:08:00+09:00",
+     "by": "doctorsnews.co.kr"
+    },
     {
      "title": "혈당 측정기 회수 나선 에스디바이오센서, 무상 교환·환불 … 배송비도...",
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/28/2026122850136.html",
@@ -35,19 +41,13 @@
      "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215668",
      "t": "2026-12-28T10:40:00+09:00",
      "by": "100ssd.co.kr"
-    },
-    {
-     "title": "대웅제약, 서울시 ' 혈당 캐치9988' 성료…참여자 60% 공복 혈당 감소",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=573687",
-     "t": "2026-12-28T10:30:00+09:00",
-     "by": "joongangenews.com"
     }
    ]
   },
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 16,
+   "count": 15,
    "angles": [
     "먹는 법",
     "부작용",
@@ -89,7 +89,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 13,
+   "count": 11,
    "angles": [],
    "items": [
     {
@@ -163,6 +163,46 @@
      "link": "https://www.dailian.co.kr/news/view/1732122/?sc=Naver",
      "t": "2026-12-26T09:00:00+09:00",
      "by": "dailian.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "서로 영향 주고받는 당뇨와 잇몸병",
+     "link": "http://www.mygoyang.com/news/articleView.html?idxno=91880",
+     "t": "2026-12-28T11:20:00+09:00",
+     "by": "mygoyang.com"
+    },
+    {
+     "title": "당뇨 소모성재료 청구 문턱 낮춘다…혈당관리약국 실무교육 본격화",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=17&nid=337149",
+     "t": "2026-12-28T10:58:00+09:00",
+     "by": "yakup.com"
+    },
+    {
+     "title": "당뇨 전단계 시민 혈당 낮췄다... 대웅제약·서울시 건강 관리 사업 성과",
+     "link": "https://www.insight.co.kr/news/587653",
+     "t": "2026-12-28T09:22:00+09:00",
+     "by": "insight.co.kr"
+    },
+    {
+     "title": "[칼럼] 당뇨 없는 환자의 극단적 저혈당...'히라타병'을 기억할 이유",
+     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60590",
+     "t": "2026-12-28T07:30:00+09:00",
+     "by": "koreahealthlog.com"
+    },
+    {
+     "title": "당뇨 위기 청소년, 지역병원서 케톤산증 막았다",
+     "link": "http://www.bokuennews.com/news/article.html?no=289258",
+     "t": "2026-12-28T06:00:00+09:00",
+     "by": "bokuennews.com"
     }
    ]
   },
@@ -245,46 +285,6 @@
      "link": "http://enews.imbc.com/News/RetrieveNewsInfo/529301",
      "t": "2026-12-25T13:26:00+09:00",
      "by": "enews.imbc.com"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "당뇨 소모성재료 청구 문턱 낮춘다…혈당관리약국 실무교육 본격화",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=17&nid=337149",
-     "t": "2026-12-28T10:58:00+09:00",
-     "by": "yakup.com"
-    },
-    {
-     "title": "당뇨 전단계 시민 혈당 낮췄다... 대웅제약·서울시 건강 관리 사업 성과",
-     "link": "https://www.insight.co.kr/news/587653",
-     "t": "2026-12-28T09:22:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "[칼럼] 당뇨 없는 환자의 극단적 저혈당...'히라타병'을 기억할 이유",
-     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60590",
-     "t": "2026-12-28T07:30:00+09:00",
-     "by": "koreahealthlog.com"
-    },
-    {
-     "title": "당뇨 위기 청소년, 지역병원서 케톤산증 막았다",
-     "link": "http://www.bokuennews.com/news/article.html?no=289258",
-     "t": "2026-12-28T06:00:00+09:00",
-     "by": "bokuennews.com"
-    },
-    {
-     "title": "술 마셨는데, 당뇨 약 한 번 거를까요?",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/24/2026122402531.html",
-     "t": "2026-12-27T04:31:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -408,6 +408,75 @@
    ]
   },
   {
+   "name": "대상포진",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "강북구, 내년부터 65세 이상 구민에 대상포진 예방 접종비 지원",
+     "link": "https://www.cnbizm.com/news/articleView.html?idxno=326134",
+     "t": "2026-12-28T11:52:00+09:00",
+     "by": "cnbizm.com"
+    },
+    {
+     "title": "[서울&] 강북구, 내년부터 65세 이상 전 구민에 대상포진 예방 접종 지원...",
+     "link": "http://www.seouland.com/arti/society/society_general/25230.html",
+     "t": "2026-12-28T11:38:00+09:00",
+     "by": "seouland.com"
+    },
+    {
+     "title": "[한방칼럼] 예방 접종 후에도 안심할 수 없는 대상포진, 단계별 관리와 ...",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095601",
+     "t": "2026-12-27T14:38:00+09:00",
+     "by": "kyongbuk.co.kr"
+    },
+    {
+     "title": "[100세 처방전] \"물집은 사라졌는데 통증은 3년째\"…대상포진, 조기 치료...",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690122.html",
+     "t": "2026-12-26T19:35:00+09:00",
+     "by": "tvchosun.com"
+    }
+   ]
+  },
+  {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "대장내시경 안 해도 되나…대변 검사로 대장암 90% 찾아냈다",
+     "link": "https://zdnet.co.kr/view/?no=20261228110912",
+     "t": "2026-12-28T11:20:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "침으로 대장암 위험 예측했더니…검진 참여율 49%서 62%로 증가",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633739",
+     "t": "2026-12-26T12:46:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "“대장암 진단 두 달 만에 사망”… 39세 여성, 의외의 증상 ‘요통’ ...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302639.html",
+     "t": "2026-12-26T06:02:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "‘초가공식품’ 먹으면 대장암 위험?…‘통곡물’ 빵·시리얼의 반전",
+     "link": "https://www.nongmin.com/article/20261221500479",
+     "t": "2026-12-25T14:36:00+09:00",
+     "by": "nongmin.com"
+    }
+   ]
+  },
+  {
    "name": "유산균",
    "kind": "영양제",
    "count": 4,
@@ -525,35 +594,6 @@
    ]
   },
   {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "침으로 대장암 위험 예측했더니…검진 참여율 49%서 62%로 증가",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633739",
-     "t": "2026-12-26T12:46:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "“대장암 진단 두 달 만에 사망”… 39세 여성, 의외의 증상 ‘요통’ ...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302639.html",
-     "t": "2026-12-26T06:02:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "‘초가공식품’ 먹으면 대장암 위험?…‘통곡물’ 빵·시리얼의 반전",
-     "link": "https://www.nongmin.com/article/20261221500479",
-     "t": "2026-12-25T14:36:00+09:00",
-     "by": "nongmin.com"
-    }
-   ]
-  },
-  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 3,
@@ -578,32 +618,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633748",
      "t": "2026-12-25T15:14:00+09:00",
      "by": "mdtoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "아침 공복에 양배추, 블루베리 함께 먹었더니…염증, 체중에 변화가?",
-     "link": "https://kormedi.com/?p=2932029",
-     "t": "2026-12-27T19:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "[김연수의 식탁이야기(112)] 눈곱인 줄 알았는데, 눈꺼풀 염증 신호?",
-     "link": "https://www.news2day.co.kr/article/20261224500150",
-     "t": "2026-12-26T07:10:00+09:00",
-     "by": "news2day.co.kr"
-    },
-    {
-     "title": "팔꿈치 아픈데 원인은 손목·손가락?…만성 '엘보' 단순 염증 아닌 퇴행...",
-     "link": "https://www.sportschosun.com/life/2026-12-25/202612250100145200010894",
-     "t": "2026-12-25T11:26:00+09:00",
-     "by": "sportschosun.com"
     }
    ]
   },
@@ -707,50 +721,6 @@
    ]
   },
   {
-   "name": "대상포진",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "[한방칼럼] 예방 접종 후에도 안심할 수 없는 대상포진, 단계별 관리와 ...",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095601",
-     "t": "2026-12-27T14:38:00+09:00",
-     "by": "kyongbuk.co.kr"
-    },
-    {
-     "title": "[100세 처방전] \"물집은 사라졌는데 통증은 3년째\"…대상포진, 조기 치료...",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690122.html",
-     "t": "2026-12-26T19:35:00+09:00",
-     "by": "tvchosun.com"
-    }
-   ]
-  },
-  {
-   "name": "블루베리",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "아침 공복에 양배추, 블루베리 함께 먹었더니…염증, 체중에 변화가?",
-     "link": "https://kormedi.com/?p=2932029",
-     "t": "2026-12-27T19:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "\"냉동 블루베리도 좋다?\"... 의외로 심장에 좋은 음식 6가지",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71891",
-     "t": "2026-12-25T12:00:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
    "name": "비타민D",
    "kind": "영양제",
    "count": 2,
@@ -769,6 +739,46 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=855115",
      "t": "2026-12-25T12:46:00+09:00",
      "by": "jemin.com"
+    }
+   ]
+  },
+  {
+   "name": "양파",
+   "kind": "식품·제철",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "[지금 북한은] “양파·무로 건강관리”…현대식 채소상점도 소개",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749568&ref=A",
+     "t": "2026-12-28T11:04:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "[요즘 북한은] “양파·무로 건강관리”…현대식 채소상점도 소개 외",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748768&ref=A",
+     "t": "2026-12-26T08:09:00+09:00",
+     "by": "kbs.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "아침 공복에 양배추, 블루베리 함께 먹었더니…염증, 체중에 변화가?",
+     "link": "https://kormedi.com/?p=2932029",
+     "t": "2026-12-27T19:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "[김연수의 식탁이야기(112)] 눈곱인 줄 알았는데, 눈꺼풀 염증 신호?",
+     "link": "https://www.news2day.co.kr/article/20261224500150",
+     "t": "2026-12-26T07:10:00+09:00",
+     "by": "news2day.co.kr"
     }
    ]
   },

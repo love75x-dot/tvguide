@@ -1,13 +1,14 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-28 13:10 (한국 시간)
+갱신: 2026-12-28 14:08 (한국 시간)
 ## 지금 뜨는 요리
 - **된장전골** (알토란)
 - **산나물소갈비찜** (알토란)
 - **통조림**
-- **봄동전**
 - **봄동비빔국수** (나 혼자 산다)
 
 ## 최근 방송·유튜브 레시피 기사
+- CJ제일제당, '흑백요리사3' 공식 파트너 참여…콘텐츠 연계 제품 사업 확... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217428
+- 안성재, '흑백 요리 사3' 앞두고 유튜브 복귀 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612280180
 - [오늘의 브랜드] 한샘, 넷플릭스 ‘흑백 요리 사’ 시즌3 공식 스페셜 파... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=159086
 - [오늘의 유통가] CJ제일제당, 흑백 요리 사3 공식 스페셜 파트너 참여 外 (dealsite.co.kr) https://dealsite.co.kr/articles/175382
 - "인공 성격 무첨가"…아이유, 1월 출격 '굿 걸 레시피 ' MV 티저 (joynews24.com) http://www.joynews24.com/view/9992453
@@ -21,6 +22,5 @@
 - '알토란' 용인 산나물소갈비찜→장한별 된장전골 레시피 전수 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/307224
 - '알토란' 된장전골·산나물소갈비찜 레시피 대방출 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3793734
 - 나혼자산다, 덩어리즈 봄동비빔국수 #나혼산 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612260070
-- 김신영, 할머니 레시피 로 봄동전&수정과 준비...빗소리에 맛도 두 배 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=792618
 - 김가연, 김장 레시피 공개 했다 피로→♥임요환 조롱에 "내가 고소했냐" (osen.co.kr) http://www.osen.co.kr/article/G1112928001
 - ‘ 편스토랑 ’ 차승원, 3년 끊은 라면 먹었다…김설현이 끓이니 결국 그... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186426

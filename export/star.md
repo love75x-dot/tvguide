@@ -1,55 +1,55 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-28 13:10 (한국 시간)
+갱신: 2026-12-28 14:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- "정신 차리시길"…김지영, ♥6세 연상 남편 달래는 모습에 안타까움 쇄... (기사 5건) https://news.nate.com/view/20261227n14095
+- "정신 차리시길"…김지영, ♥6세 연상 남편 달래는 모습에 안타까움 쇄... (기사 6건) https://news.nate.com/view/20261227n14095
 - 악뮤 이수현, SNS 계정 폭파 선언…"유행 쫓아가는 인생, 건강하지 ... (기사 3건) https://news.nate.com/view/20261227n14568
-- '재혼' 서인영, 꽃장식도 축가도 없었다…순백 웨딩드레스 입고 함박웃음 (기사 3건) https://news.nate.com/view/20261227n14811
+- '재혼' 서인영, 꽃장식도 축가도 없었다…순백 웨딩드레스 입고 함박웃음 (기사 4건) https://news.nate.com/view/20261227n14811
 - '뼈말라' 티아라 효민, 11년 만에 '가요대전' 출연에…'43.0kg' 극한 감량 (기사 3건) https://news.nate.com/view/20261227n12981
 - '혼전임신' 허경환, 2세 태명은 '콩이'…"초음파 사진 보니 작고 귀여워" (... (기사 13건) https://news.nate.com/view/20261227n14382
 - 츄, JTBC 뉴스룸 방문 사진 올렸다가 악플 세례…결국 댓글창 닫았다 (기사 7건) https://news.nate.com/view/20261227n10597
-- '빚투' 추락→성인영화 감독→대상 수상까지…김영희, 16년 버틴 눈물의 ... (기사 7건) https://news.nate.com/view/20261227n04947
+- '빚투' 추락→성인영화 감독→대상 수상까지…김영희, 16년 버틴 눈물의 ... (기사 8건) https://news.nate.com/view/20261227n04947
 - 페이커, 아이유 앞에서 16년 전 '뭐하는 아이유' 진실 밝힌다 "이렇게 될 ... (기사 2건) https://news.nate.com/view/20261227n14587
 - ['두번째 시그널' 종영 ①] 조진웅 이슈 아까울 정도…짧지만 강렬했던... (기사 2건) https://news.nate.com/view/20261228n01937
 - 권상우, 80억에 산 건물 '430억 대박' 터졌다 "당분간 팔 생각 없다" (기사 1건) https://news.nate.com/view/20261228n01902
 - "차라리 걸그룹 하지" 소리까지…'발연기' 논란 설현, 캐스팅 안 했으면 어... (기사 1건) https://news.nate.com/view/20261228n01212
-- '뒷담화 논란' 31기 옥순 진짜 맞아? "마운자로 -5kg" 소멸 직전 얼굴[스... (기사 2건) https://news.nate.com/view/20261228n00292
+- '뒷담화 논란' 31기 옥순 진짜 맞아? "마운자로 -5kg" 소멸 직전 얼굴[스... (기사 4건) https://news.nate.com/view/20261228n00292
 - 염정아, 20주년 기념 웨딩사진 대방출…♥의사 남편·붕어빵 母 공개 (기사 1건) https://news.nate.com/view/20261228n02301
-- 서하얀, ♥임창정과 신혼각…"임착한, 몰래 마중" 꿀 뚝뚝 (기사 1건) https://news.nate.com/view/20261228n00438
 - [IS하이컷] 성탄절 데이트보다 신발이 더 튀네…탑♥나나, 올블랙 커플룩 ... (기사 2건) https://news.nate.com/view/20261228n02868
 - 장윤정, 최근 입양으로 식구 늘었다 "지금 아주 다복해" (냉부) (기사 1건) https://news.nate.com/view/20261228n02013
 - 고3 담임과 결혼한 8살 연하 男 제자 "첫째는 초등학생" (아침마당) (기사 5건) https://news.nate.com/view/20261228n04173
 - 이효리 눈물 "큰 사고로 가운데 손톱 없다"…특별한 손톱 만들어준 참... (기사 1건) https://news.nate.com/view/20261228n03088
 - 에이티즈 산, 열애설 직접 부인…"연관 없는 분에게 피해 없길" (기사 1건) https://news.nate.com/view/20261228n05103
 - 조혜련, 신인 정형돈 보일러실 끌고 가 주먹 날렸다 "연예인병 고치려고" (... (기사 1건) https://news.nate.com/view/20261228n04850
+- '광고 17개 찍은' 박수홍 딸, 벌써 이렇게 컸어?…머리 기르니 '아빠 판박... (기사 1건) https://news.nate.com/view/20261228n04592
 
 ## 최근 연예 기사
+- 양준일 8주 연속 1위…성리·김용빈 예능 기대 (댓글 순위) (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFAtNHlpYkNSZm8wTi02aVFQWGk0UHpFM0Q4N2NUXzFxNTQ2cTVyVTcyVUNMT09tZG9lOU9SdjVHQWdpcGZPQmN3R3QzTG0td3BubVBkQThnQzhyUXNZWWZ3OHNTTmlLMXRkXzBabW9NMVJ0Zw?oc=5
+- '틈만나면' 김원희 "유연석, 진중한 줄 알았는데 영락없는 예능인" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyU1FnQ2NyM3JVTEhoeTNjU3c5YWNRaFMtYzZFV3paWFY1akVHQjZ1dl9KRFh2T2Y5eTl4cmV6OXlBZmhjUThTaldQWEk4cnc?oc=5
+- ‘22년 만의 컴백’ 핑클, 내년 1월 21일 완전체 공연…설 특집 방송 (이투데이) https://news.google.com/rss/articles/CBMid0FVX3lxTE41X1pHX1JMLW41V196SVRfX01VUmJQTFUtcUZxQ3cyV1lEYnlkeGx3MEdNU0g0TnlCdHNOSVNYdVJ4STlMMFVKeVVGU0NfaXF6aktBa3FPYmdoRHBiNHFEZDNKNFRTSVRXUl9DRjZwZE11NUlVM21B?oc=5
+- 김용빈 대구 공연 2초 매진 후 KBS 연예대상 시상까지 종횡무진 (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTE5aU0JrVml1YW9KWDEybzY5VnJEWjBZaFkydm5fRzRwZUNkR0wyblZaYUVpVEhtSThHaTBPQThMRVQtdVBTQWU5T2l1YzRnbGtQM0s2Q3hOZk9fcUhwMllyS05iRXdhOExnSnZuTEdn?oc=5
+- 제14회 서울국제영화대상 성료…영화·드라마·OTT 25개 부문 시상 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE40MVlFajloWG9QU1ZldjVQZldOR0ZKYTVKN1hvRnM5c0RvRW0wYXNvVy1GY2IxdFI0WTVYYUhfM1IxX28yVW9ORmdlTERheWVDOFk5Snk0b2ZESjNFSHN3djJGTGY?oc=5
+- 첫방 전 주연 배우 전격 은퇴…6% 벽 못 넘고 오늘 종영하는 '한국 드라마' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xQjkxaENicTNKSlI2Y0tTZzE3LWhSTnlpUmNtNjdLNmlfT1RNS0JFZHFHR09EN3pJSXpfaFJLbjFTSHE4VlI1UGNSNGRicDllWnlIV1Jn?oc=5
+- '흑백2' 요리괴물, 깜짝 결혼 발표…준우승 1년 만 경사 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5MYmNiNktVdEt2blUyeFFCdFdxcEVOQ3V0UndVS1hsc0lOVGR5U05MOEFUT3I0VGliZExibFRSMmJEckJuaU4wNnlSdEJiMnF4VV92SUVYRDdoWTU2d05GMl8zWC01X3V2T21BS3FjbXNvWGNl?oc=5
+- '해리 포터' 드라마, 반가운 귀환인가 익숙한 반복인가… 관객 82%·평단 78% (씨네플레이) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBINE1DQXJKbThBV3NIVkx0dWd1eHdEZDRWT3k3Ymx6Q2F2ZTF1YkNGMjRJcWsxQzBHb0lhWmpFMEVCSWloN1Q5QVd1LXV2R0U0RFdBN3N6YXVvZE0?oc=5
+- ‘금지된 여자’ 이현진, 안솔빈 곁 든든하게 지킨다! (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoY1FDYlNwdnZQWk95WUFqTTdpLW15Zmhqcmk1Y3dxVXVtNFprT2haNlVUSFE5dDFYVHphcm92OGJJa01WWlNkc3RVMHpjcUZQY2JmaVFBWS04b2M4SVHSAWNBVV95cUxOemZ5MTgxQUZ1SGdnbVpPRTJyOExJUDNDeGt2ZlJjLTFINkt2STluX2tfUElpMWhoMndwT1BOa2lKYW1wMFJoZzg5YUFvZ2k0dzZGcjNCRXpHRHpnbGtmLUw3TTg?oc=5
+- ‘선결제’ 요구에 시달린 아이유…악성 댓글 이어 조롱 영상까지 (시사저널) https://news.google.com/rss/articles/CBMib0FVX3lxTE5DbjlZVW1yN0FTSE9RWnhEaGN0aDlPVHVpazRhVzNPZm90OHhIdDZhMk5Rc2t4Y0tqY3E3dkNhTW1qd05WSG9fWkFiVnljOXJ2cjlQNlpSOTB6aEFnSEZUeU1CVThwbXlJcjRzOTRpSdIBc0FVX3lxTE10MzZ6YTEyWDktMDZtcHNEdEh0em45Y1lfWDQ1TWhCcllRXzlnY1l6ZTY0a2UzeDZWc0JuT091VDluVndyMk5yeUJrcG5WZjhmazBBVko3NjlMalAtcVpERU9tQXc4cHRMTVlUaC1UdklzdTA?oc=5
+- 김장훈, 암표 판매상에 분노…"인생 망칠 일 있냐" (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE55Sm1maENndjFpa2R1RC1YVXlOVTdCOWVxZzdlaEMzbGlPdG5VdHpYaUpMenlXMndQcVdiMWhQY3Q4WVN5VElad2w5ay1JSmZkejJ4Q21Nc3hOTV9MUFl3cVZRcnYzSmJkakhRSTNGUEtQQld2?oc=5
+- 소다라이브·투유드림, 웹툰 ‘무사만리행’ 숏폼 드라마 제작…글로벌 OTT 진출 (뷰어스) https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXZUJQckE1YXQ5X0pOdVBlVHlENDVVUVVqRVZjdEVkbW0wSl9RZVotVjJWWUdxalF1UTJCeE1pdzVRNzd1QXJjWTVFYzdjbUdiMUhxY3AwTEc?oc=5
+- ‘29일 컴백’ 배진영, 타이틀곡 ‘26’ 티저로 궁금증 자극 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NVXYxMlpkWnEzNVh0bkxMY09JVms2U3pqSDlIR19zazlHLTBBc1pBSXhDRWtzZlpxTnJkbFctVmd4VUFlNWVEVllIZ25MMVg1RDE4WDY5UE1PamlrOWfSAWNBVV95cUxObzNzUGdOR1g1RFdUM2x3VTJkOVh5MVhHaHhfcEk4NGVLZ2NKVk9Ub2JMbEFZVHU0WlhtMzJkRlcxbDZibUJka1FUNHRxUlp2R0IwQ3VaNlRlVzJ6blcwbTluUWc?oc=5
+- 아이치이, 약 120대 카메라로 실사·AI 드라마 제작 (토큰포스트) https://news.google.com/rss/articles/CBMiUEFVX3lxTE5QTFkya0F5ektycXY1anl6bjM0bGJfNkIwUzRXcmRvZkVUSzlLZWM2NGFLRTAwaVEzLTNzWHdtMEduNVRaQjk0aEoybjFNanRB0gFWQVVfeXFMUGNTOEZIZFE1RmRVM05OUjJ2bGxMM2JlYjhXR0tBc0E4anFUUUhLS0lNSFRFV19QY3Ayd2JYTjRUZWhuMWlMd0RjVTl0dV9OcW1OZDVEZUE?oc=5
+- [센터엔터] 드라마 ’해리 포터’ 공개 첫날 270만명 시청 外 (연합뉴스TV) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90Vk02VVpZdkpIUElTN2RIMWMzcFlSeWVuZWFBd1BnckMxc1JLQXlWVGRqLW52c2FiN3hhb0V5d2ZlRktONUdfX0hYYWhhZDJzdDByVEQzUk9Na1RpYWdJSS1uZzhURjA?oc=5
+- 바이트댄스, '제2의 틱톡' 찾기...마이크로드라마 앱 파인드라마로 글로벌 정조준 (디지털투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBKNmtiZVdZVkZpODRWcVFuZUswOTBHLTNHY3VNQkxZaER0YW5zTHk2RjdNSnpUaG9oNE1zNy1mYkpOelBvMEJqbkRSakZqZlJ0V1BPYUkwR3BhOUhVcW1lbWJDR3dqTlNfMFZPYks1alRCaWc?oc=5
+- 김우빈, ‘기프트’ 사제 케미로 시청률 견인 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1LTlhremlsWGxUdjRpRUdaN2VqZlhzWlNkeFc5TDRSSG04YnFyV216OXE0XzJYQkFtTncxa2w1a3cyOEpBS2FOZk04V3hLdmRLcDRXUUdfd0x1UWxHSDZYZ0Myb2cwTWdKbklvelI5cE9xUQ?oc=5
+- 신유VS씬롱, '킬링파트' 왕좌 향한 막상막하 대결 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBUNWJnMWI2TGFqNndnVzBvUDBMQWxEMDU5X3BmZjhhS19aSDNKRUh2THdSXzdYUkppVFlMUGpCbjcxdV9sQ3p5djJyWHAtQ1dLNVRoeXJnYktCM0VVYTktRUkzZFN4YjNWZnhINDdpNEFxcFZQ?oc=5
 - ‘굿파트너2’ 12회 17.5%, 2049 시청률도 1위…종영 앞두고 상승세 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6RGRIX0o5VG84bExzMUttT3hvY1NBeVFWSU5NbzhQUDRGVTFzWXNmUU5NZU1Kc1F4bEhrbjNRNVRsX21VSy1wTkxUSDZkSHd0VV9TdWxB?oc=5
 - 31기 옥순, 전남친 영호 열애에 작심 폭로 "결별 세 달 만에...거짓말까지 해줬는데" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPbEFDM3ljVUttRmE3MVhOY3ZZOXlicHJuNTd1Unk0TUZ5VnV4SUYzTklzNGk5bnlWX0c5YkNxdWsxWWVkelp3ZWNvRm1JRVViQ0NXb3B4QkpPNElEVU05T3c0S0xKNERwNHNGZFh1bGgxWjJCT09qdTdXQkJYRTZfdW5ZZ3g?oc=5
 - tvN '기프트' 8회 시청률 8.1% 기록하며 자체 최고 경신 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE02V1NCTERKejNTU21OQVlkNG5XU0FDZlZVQ01fRTFsU2lObEhUS3BWSHBVVGJ2OGtaNld2Vk9xY2pBR3JvOHpHSHozUQ?oc=5
 - 한국콜마 공식 유튜브 채널 구독자 10만 돌파…"K뷰티 예능 통했다" (비즈니스플러스) https://news.google.com/rss/articles/CBMibkFVX3lxTFA1MlBsSUwyVVl5MURfZmN0LXpoQUlxRzljSi04dkdvQWI2TGlRVG1hWng5LWlGa2dZWlc3LUFQMU5kWWRwTE9mT1lEdElleVJpaTlfcW80TGZXYjRDcHRWMWNzazJyUHhHNlktS0V3?oc=5
 - tvN '기프트' 시청률 8.1% 기록…자체 최고치 경신 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE13bkphTTJvSlF2QkRFWnBQWlJzRW1CTmczdS13WG5RN3oyNTdhWHlKN25FWlZ1OGpnczhhSXM1bjNhWHFqRWhGOGs4RQ?oc=5
+- 허남준·장근석·박희순 뭉쳤다…SBS 새 드라마 '화폐개혁' 주연 확정 (Queen 이코노미퀸) https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3XzZyemFUY0tKaXk5b2xWazNhTllXeVJjVndGTWFhb1RtdVF0LXBPa2dTektQVldtOE9XVmxuZHRTMVUwRjhMd2tlWWhUY1FXQjRsSkg4ZmZLTk1BcHhEZlNHWjk5OEZR?oc=5
 - 탑♥나나 방콕콘 148만 원 슈즈 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5LRmFKT1g0SVVqbDdOVTNxOXRBWEtEX01WYTl3RXZremlCMXRxN0k5dF93am9sOU5GYWJZbEI4ZHVjUUh5OGJYZm1zQnMzdHhweFZtNDNfQXp6TjlnVm5kSmU0dDk5VnBSQVg0MVNzZnh5UQ?oc=5
 - ‘기프트’ 김우빈, 원칙 깨고 대타 카드 꺼냈다…8.1% 자체 최고 경신 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE91Ul9uVmhBMjc3UGc3aGJORHRpX1VLOXRLWUVscENRcVcxblYxM3pmamNXdEhmMFhMTV9HVXZQd0VwZEhIZFJEVFMzcEZ0Q3lOdGZqTXBR?oc=5
 - GS25, ‘밀크티·웰니스 음료’ 전략 상품으로 육성 (오늘경제) https://news.google.com/rss/articles/CBMic0FVX3lxTE03bUZYeGpRMVBFa3dLQXlLUlhuV3dKU0hrbDFxR3NpNGg0YzZ6T0xaemhrNlQzWjVtenhXb0hidmJDbU56X1ZiX3dUYVpmcDV2TFpSS0ZXTUE3WUk1NER2Z0EzVURyaUVUZ0xGV1JQLVMtVkE?oc=5
 - 김재중, ‘편스토랑’ 예능상 트로피 들고 진심 고백 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE03dzAybVloNDdTTV9PNUNsMjBsdF9EUUVPVGM1T05mLV9rV0ltM2FRbF9KeVNLcVkyYXAtcWFYVmJtWDZaTkNyaVZyTkpKNHBVRkRSOXdYQ0pKLVNVZGJuYVdlUFdUZWNzMmNOLVdFSUcwQQ?oc=5
 - 김재중, 연예대상서 어머니 투병 고백…“오래 건강하시길” (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBtOXdUX3JmVUNrOEdNR0NKNDRnaG9LQnpxQVhjQjhXTkg5SmpvVF82UXcxVUVpaEIzWl9vQ0VOUXVaWWhEUjZmY3hEcw?oc=5
 - 탑♥나나 'NO 마스크', 이채민♥류다인 실루엣도 '빛삭'..공개 연애 데이트 온도차[Oh!쎈 이슈] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxNS185aTNyc3NNbW5manVMWkRwM0RiVW5hbExEV1lQUnNITFlQWVlrNWhpeWtOd09paDV3YlBEZTNxaU4yYThLeXd0NnRyVHEtMG9MNTl6SWhHR1FKSW1xN0xMaUtWQXQ1NklNV0E0eUFmZ2FWTVhTVVBJWEhTWkZCMEU3Z1cyN19rWmVDY3djZw?oc=5
-- tvN 드라마 '기프트' 8회 시청률 8.1%…자체 최고 경신 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBiSDRyN1BQU0Z3MHA5X19SVDFIT2RfTC04WlNhaVBFUDdDbHRrZ0M2NmFPQWlFRTF5OFItRFBzWXNNSlN0eVQ2X2YtZw?oc=5
-- tvN ‘기프트’ 8회 시청률 8.1%…자체 최고 기록 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE40blNSZkxfYjM4OXlwOEZMZmhsX0pfUTh4WlV3aGtRVE9iUmZlQlRkMXFhZHlreE04RVJzOXpaaHlXMXVfYzQ5V3huOA?oc=5
-- 에이티즈 산 열애설 부인…KQ, 허위 게시물 형사고소 진행 (제주교통복지신문) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVNzlyS3ZCNXJKbHZOTXNZNkJUVXRnN3NkQ0tRUlVMYm03bk01RTcyYXN1R0ZuM0sxZVN1MmJQLUJmMWV6MGVyRm82cFhiZnZMR3FPUnBkS0ZsTVVXVFdzaQ?oc=5
-- SBS 초접전 4파전, 대상 트로피 누구에게? [2026 연기대상] (스포츠Q) https://news.google.com/rss/articles/CBMiakFVX3lxTE1wZjQzZng2S1FMdzIwT1I0NklsbWtnUHU1dlh5dWFaLVFIUHJ0U01aYV81TzduUW5uR3pNM2diNDlNakM1RnVnUkF0UnJsd0FScWRRWjZHTktmV3RBUUJiNkVYcW10OE1GRWc?oc=5
-- 허경환 ‘혼전임신+결혼’, 유재석은 알고 있었다…”미안해하지 마” 조언 [MHN:픽] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwWWtTV0p0UzJhbFZGeWhPYWtrcHk5VVBXWmJDNlFVbXdBZ3pZQm1WaUdrWmZIOGpXMDdEYnAyRFRuRVNMcFBXbWxCaFktcXFTYllUVVRrR2VvTG5uenJhXzVrMA?oc=5
-- ‘굿파트너2’ 12회 시청률 17.5%…시즌2 자체 최고 경신 (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTFA4anZucFZ2ckN1OVlJakJEWHd3M3NWcDk1WHo2STg0SXZYTk9pUWRmZlNOeVVTbGVFSTI5MlljSWYzdWlVMGVycEJZaWlTdmtVZmVRMG05V3lWaUNzZERiSEdHQTQyRnRfQlBB?oc=5
-- ‘천강’ 박형수, 가짜 열애설도 특종으로…송혜교·공유의 조력자 (앳스타일) https://news.google.com/rss/articles/CBMia0FVX3lxTFAyN2RkckVWdmhsaDZRLWJfRGRQcWlhWEU3SWhacXVUb1FNX3BCc3Q5TlVKS1M0NXZ6RVdHdnJyVlhFaWlPWUI2RmgyLU5NTEROWjhpRTNmanBHTWZ6T0NFM19Sd3EzNjVhZjJB0gFuQVVfeXFMT3hvTGtwcXhfME1QR3puREhpOVBPVkRfRG8wZkstS0lidGpDSnlnNGU3N3F2RURkeE92ZXhYWjZnU2lWRXNjc2I5TldiRHROd2ItVmlua3lIblltZTBjWndWQUc0RnQwcG9zaTY4Y3c?oc=5
-- [엔터, 지금 뉴시스] 신부 공개부터 열애설까지…연예계 사랑과 논란 (뉴시스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5CWFhMazU3TzdLQ2IwSGo0QzNyUjQzaVB0Y3dhdm9FdXBpcTM2V3JJNGVzcDBzUkpFeWZqeWpIVDBnRERzajYyaTRpWHUtSGV4aUlDXzlRWjlvNkNFTEtzZDhsWlZaTVlzTlpFUmhySXFsZlXSAXhBVV95cUxNdXA1TWRoLXZwZTJldzFIdi1HYWtXa0FDTlJvQml5djVVdmtMaHl5TUxXQlpXWEhtWjlRaV9YeVF0QXprTmZTSGI4d1MwUFM1bFRWLXg0QnhpQnFETEprY0NWcHp6RXBOMzhZTFRVeVZ5ZkZ2YnQ5bjc?oc=5
-- ‘100일의 거짓말’, 美 타임 선정 ‘2026 최고의 K드라마’ 1위 (CJ 뉴스룸) https://news.google.com/rss/articles/CBMikgJBVV95cUxNdms5bHJUZkM4ZWFwTEFtczJLYmg3QzJVbUp4cVRfNmdRMFhpWHFlWC1zcGQ1Um9sYmlhLXFuODM3YXdXTE05MncydkNhaVdJb0JXaVZUWUZkSlN3YUhRNGRfMGg4Z3pNV1VSSG1PRGNCT2tTRUR6OThBYnZXc0lrV085WHNUUmpyaDdtcTZMYjRyOEJCelBjWjQ1YWd0amUtS1NIRUVrMUNsR1dQV0JuSkVudXVsX29XSXNoOXhOMmdnOXNOcjJqZmNUb04tenVNTGJxYmRsVFRDWnotb3RXclgtZlhhTUM2bEVsNVg3UFVvdU9fZnFMcXJoX19IM0gwSFN1VEcxUUNFN2djWDFXRmR3?oc=5
-- ‘신의 구슬’ 안보현·이성민 명주 도착했는데…최구가 백결에 칼 겨눈 예지몽 충격 엔딩 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TOThmSGVJUjZmUmwtRTE2S3M0WVdILWUyRU1NZFdTcGlkODdhcDVwMHozSjdfYTh5LWNGQnRzWU5Tb20zZmc4NlNvYW5icGVmOFBmS0hB?oc=5
-- MBC 기상캐스터 이현승, 뉴스Y 박준수 앵커와 열애 중 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoTVZHb3NIVlBPdnNWV1RTUVZhZTF1Q3NTdnptNnJZTmZZX1VOQTk5cmVuc2NuVnRnVWc2QmloZGZaeEc5MzNnX2FzdHJreVAwRHZaMQ?oc=5
-- 성탄절 세계 동시 공개 '드라마 해리포터'…사갔던 中은 안틀었다 (뉴스1) https://news.google.com/rss/articles/CBMiXkFVX3lxTE94OWU0T2paT0tWdVZLbFc1akRxRnpJdVVLQWl5ZmUyT2Y1VHVETVNpZ3dycGNMRzdrX0R1MEVZVk9BUG5yYVJ2cGt4RlhqMDlCX0RDaThoTjVjX2RUSEE?oc=5
-- [강일홍의 오늘연예] 2026 연예 뉴스TOP 'AI 반란'…가수 없는 음악방송 1위 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE91bFl1eFpJd1ZoY2RJTGdlZjFOTkJhM2VkcHUxQlo0UkJFb19WT0ZFUnJxM09ObWRXcjNpZWFMbDYxRmkwRl9HRDFHWXNGcldrcjBxb1VGQkhqNmpS0gFXQVVfeXFMTmcwOUNpRWppWkNoWGVHXy1zMEdnb3JBRnAyMmE1d0hKOUtlaHVycGY1Y2NnZWQ5WmdoYV9tcUk1MEpXWEJqWVlubWVVOGI4RTN5SFVESmk0?oc=5
-- 박보검 사고쳤다…’4주 연속 시청률 1위→2억 2천만 돌파’ 화제성 씹어먹은 韓 예능 (TV리포트) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kSnRRbm5vQ2lXdTI4VFF2bkRWQ3pUR3JrX3gxQWM0Vi1YRGZIZFJtNks3MjVsRlkzeTRLM0lJT1JtZnhieFpYZVdIaGJHRUh3bko5WWpYcGZwUEdwRm1EOTdSZ9IBaEFVX3lxTE8xZnFqOWkxQTZOX1I3ekd1UTNBVEs3XzRWTVAtUXItUjJqeGROX1JVUkttVmpaTU5qZ1Z4cTVKbUoxc2pJRE9vc1lGaWlxcDZoY0J3RzNjUTZHbFNOaXkzZlBzN0ZvOHdK?oc=5
-- [이슈 포커스] 하루 최대 5000편 쏟아지는 중국 AI 드라마...해외 시장 공략 나서 (헬로티) https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FU194TGt2eVpzbXZmS0VLY203ZUN2dk9KN3dHZXdFbnpQc1ZyX1Zna2hsZnFwdkJHcnp2R3hid29rbUw5VzV3WHJEdi1HaXZER2dLUWRmbFdZZ2VhTWcw?oc=5
-- 트로피 진열장 남았나요?…소지섭·지성·남궁민, ‘대상 경력직’ 격돌하는 3사 연기대상 [종합] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZeU1wLXMzUk5BVTh0Y1p5T3pqMWQ5X1dQaGlhUWdNMXNKa2Rnblh5LUphNVhRdGJVYU5PbE9zN3VOVXJNQlNIeVJRNHV4VjFHZ2lzaEVldVJINTNvUFFLTnYxQQ?oc=5
-- 명작 '오신'이 43년 만에 넷플릭스에 공개됩니다. (Vietnam.vn) https://news.google.com/rss/articles/CBMicEFVX3lxTFB1LU1WOHRETUhSU00wbWFmNDR5QXUtN0wzLThSbnhTTXU3djY0REdlRUUzaGpxRzJrV1pvR1Y5N2xYdUxnMnBGYW5kUlV2V0dGOXVmYlh1dkpKakhPQ0R0aC1RT001eUtMQ2F2WmNIZHk?oc=5
-- 권소현, 연극·영화·드라마 넘나든 2026년 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tMEZTc2NVUzRzWkVYQVNhbkZHNWs3STJCVGc4UFA2SkdnRzVtcXBScHhJNFBSVVFjY2tWOHh2aUJnOTFrd2tVX2lYUmd4UG5vZnJFcHBR?oc=5
-- '말자쇼' 김영희, KBS 연예대상 대상에 눈물 펑펑…"범균 선배 고마워" (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBBRUwxSUE2ang2c0dPc1lULWhOQUMwajdyS0wtSzFNeFVVckNjdTFqbkJLenE3amh4cS0tX0N1cjhRS09WMU85d0YxelBZcjZPemhrUWEzVE5kSGt0WUxZZS1QVGp1YTlWV1lnenRxYW9XVGPSAXhBVV95cUxNUy1zVFp4YlljeFB3R1ZQbmgwSV9JMVRKSDFjZkNFUHFiNXFpUGp2X0J4aEoyMGFpVXc1SnM3aHJGNFZDb1lwbVFCSW9RM3B1MWNvM3FtY1h6M0FRWTRBTTVvMW0xeDVDdm5TSXllc3lhaVFZVWxGelc?oc=5

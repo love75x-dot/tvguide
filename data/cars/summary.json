@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:10:56.455432+09:00",
+ "updated": "2026-12-28T14:08:35.004657+09:00",
  "hot": [
   {
    "name": "GV90",
@@ -12,7 +12,7 @@
   {
    "name": "렉스턴",
    "count": 8,
-   "prev": 101,
+   "prev": 102,
    "rise": 28,
    "moto": false,
    "why": []
@@ -52,6 +52,14 @@
    "why": []
   },
   {
+   "name": "디펜더",
+   "count": 2,
+   "prev": 0,
+   "rise": 18,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "GLC",
    "count": 2,
    "prev": 0,
@@ -66,16 +74,6 @@
    "rise": -14,
    "moto": false,
    "why": []
-  },
-  {
-   "name": "사이버트럭",
-   "count": 2,
-   "prev": 1,
-   "rise": -3,
-   "moto": false,
-   "why": [
-    "출시"
-   ]
   },
   {
    "name": "아이오닉 5",

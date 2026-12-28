@@ -1,15 +1,15 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-28 13:10 (한국 시간)
+갱신: 2026-12-28 14:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 69건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은, 부작용
-- **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
+- **혈당** (질환·증상, 기사 70건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은, 부작용
+- **혈압** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **독감** (질환·증상, 기사 10건)
-- **면역력** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법
+- **면역력** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법
 - **당뇨** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
-- **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
-- **감기** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은
 - **다이어트** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
+- **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용
+- **감기** (질환·증상, 기사 4건)
 - **대상포진** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은
 - **대장암** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법
 - **우울증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
@@ -18,6 +18,23 @@
 - **골다공증** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 에 좋은
 
 ## 최근 24시간 건강 소식
+- [칼럼] 낫지 않는 당뇨병 환자의 발 상처, 혈관도 살펴야 (rightknow.co.kr) http://www.rightknow.co.kr/news/articleView.html?idxno=35618
+- 인공 고관절 수술 수혈 환자 감염·사망 위험↑…체계적 혈액관리 중요 (medigatenews.com) https://www.medigatenews.com/news/237165247
+- 화성소방서, 한파주의보 계기로 화재·낙상 예방 안전수칙 당부 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2035847
+- 비만치료제 열풍 속 ' 영양 관리'…약사의 역할은? (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=552220
+- 세르비아 학생·시민 운동 세력, 총선 이어 대선도 승리…EU 가입 속도 붙... (ajunews.com) https://www.ajunews.com/view/20261228131759740
+- 칼럼-패션치유, 제1차 세계대전 미국 부상 군인의 섬유공예 치료 (okfashion.co.kr) https://okfashion.co.kr/detail.php?number=64589&thread=81r47r01
+- 대웅제약, 서울시민 1000명 혈당관리 지원...웰다 공공사업 첫 성과 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=143242
+- 대원제약, 건강 식품 14종 다이소 입점 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065579266874451
+- [제약·바이오 트렌드] 대웅제약, 서울시와 ‘혈당캐치9988’ 성료… 시... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=159084
+- 대웅제약·서울시, 당뇨병 예방 맞손…검사 참여자 60% 혈당 개선 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898612
+- 식품바이오와 의생명공학의 만남, 동국대 융합연구로 피부 미세생리시... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=735974
+- 한국인 21만 명 건강데이터 연결…신약개발 지평 넓어진다 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425236
+- "급여 일반약 '단계적 평가·사후관리·약국 자가치료' 병행을" (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=146054
+- 부천·인천세종병원, AI 뇌혈관질환 평가부터 전문 진료·치료까지 연계 (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=663546
+- 예방 부터 투석·이식까지…콩팥병 국가관리 입법 속도 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425235
+- 고용노동부, 50인 미만 제조업 사업장 집중감독…산재 예방 강화 (factin.co.kr) https://www.factin.co.kr/news/articleView.html?idxno=7623
+- 새해 오메가3 매일 먹었다면 이미 늦었다…심방세동 위험 25% 갈랐다 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855720
 - 연말 과음에 막히는 '숨길'…수면무호흡증 예방 ·관리법은 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103168
 - 영암군 '효도복지마을' 1년 성과…어르신 돌봄 만족도 4.94점 (ajunews.com) https://www.ajunews.com/view/20261228130254710
 - 김포시, 산업재해 예방 체계 강화… 고위험 사업장 집중 관리 (livesnews.com) https://www.livesnews.com/news/article.html?no=67539
@@ -31,20 +48,3 @@
 - 건보공단, 건강 관리 실천하면 포인트 지급…예방형 참여지역 100곳으로... (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612280101
 - 네츄럴코어, 17년간 단백질원 26종으로 펫푸드 1292종 선봬 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=793110
 - 대웅제약, 서울시와 혈당관리 실험 마쳐...공복혈당 측정자 60.1% 수치 감... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156646
-- 마미앤대디 운영 한국 건강 식품 연구소, 대전연탄은행에 연탄 2000장 기부... (thevaluenews.co.kr) http://www.thevaluenews.co.kr/news/view.php?idx=204805
-- 안성기·최불암·안판석, 큰 별 하늘로 [2026 엔터 결산①] (newsq.co.kr) https://www.newsq.co.kr/news/articleView.html?idxno=501515
-- 대웅제약, ' 혈당 캐치9988' 성료...시민 혈당 ·생활습관 개선 확인 (doctorsnews.co.kr) https://www.doctorsnews.co.kr/news/articleView.html?idxno=200768
-- 혈우병에서는 '90% 맞는 답'이 오히려 더 위험할 수 있다 (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46534
-- 빨라지는 항암치료 시계 더욱 복잡해지는 암질심의 셈법 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172721&ref=naverpc
-- 주력 항암제 흔들리는 다케다…'프루자클라' 반전 카드될까 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172749&ref=naverpc
-- “속 풀리는 음식 은 따로 있다”…연말 숙취 해소에 좋은 ‘이 음식 ’ ... (kormedi.com) https://kormedi.com/?p=2931714
-- 백신 넘어 암·희귀 질환 치료제로…mRNA 신약 상용화 가시권 (dailypharm.com) https://www.dailypharm.com/user/news/346151?REFERER=NP
-- 미세먼지 예보만으로 응급의료비 年 1000억 절감…취약계층 효과 더 커 (sedaily.com) https://www.sedaily.com/article/20131524?ref=naver
-- [칼럼] '마약류 오·남용' 예방 교육을 위한 길잡이 -6편- (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309292
-- 전이성 전립선암, 초기부터 '엑스탄디' 병용…장기 생존 개선 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425017
-- 에르코스, 이동국·이시안 부자 앰버서더 발탁… 어린이 식품 공략 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898839
-- 강북구, 내년부터 65세 이상 구민에 대상포진 예방 접종비 지원 (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=326134
-- 건강공단, 건강생활실천지원금제 ‘예방형’ 참여지역 2배 확대 (akomnews.com) https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=69409
-- 프로피온산혈증 치료..대증요법제는 이제 그만! (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=16&nid=337151
-- [제약·바이오 Pick] 해외 허가·자체 생산·혈당관리 사업 전개 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213714
-- [서울&] 강북구, 내년부터 65세 이상 전 구민에 대상포진 예방 접종 지원... (seouland.com) http://www.seouland.com/arti/society/society_general/25230.html

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-29 01:16 (한국 시간)
+갱신: 2026-12-29 02:11 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 하정우, ♥차정원과 결혼 후 첫 럽스타…클쓰 사진에 '좋아요' 꾸욱 (기사 1건) https://news.nate.com/view/20261228n30751
 - '이다은♥' 윤남기, 재혼 후 가슴으로 낳은 8세 딸 리은…생각만해도 ... (기사 1건) https://news.nate.com/view/20261228n30487
@@ -23,6 +23,10 @@
 - 손범수 부친상…'공군 장교'이자 독립운동가 子 손호인, 현충원에 묻힌다 (기사 1건) https://news.nate.com/view/20261228n31495
 
 ## 최근 연예 기사
+- 허경환 결혼과 2세 발표…'2028년 돌잔치' 적어 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XWUZMeHVnZGVuRDliN3BJNDhDTzMxSW00RkcwWktBNUNaeTNkTFkwVjhkRGNXMExkazFRR3E1dml3WnVxQTBoRlB6QQ?oc=5
+- 옥주현·핑클, 22년 만에 컴백…설 연휴 '나우핑클' 방송 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CVUlYWTRYTno5Vk5iYzNqbHE2UGVELThQR2FEeUpZRVFxblYtZVFuSmtDQ2VmV2hxWTFtM1NDLWFRdTRkbFp0V3VzSQ?oc=5
+- 핑클 22년 만의 완전체…KBS ‘핑클컴퍼니’·‘나우핑클’ 일정과 방청 신청 (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTFBTeG1qOExBNThhY3ZfVUJ6MGpjekhwb0RBNVJJSWo5VWxNb1MyVWFIdUVEeE0yaTJDaWZKZUhqV1VaY1pnQTZXcVNONlNuMERtRmUwazJMZ0hVSzc1MVRPdTZ2NFVQR0NZR1Yw?oc=5
+- 돌아오는 해리포터 드라마는 성공할 수 있을까? (브런치) https://news.google.com/rss/articles/CBMiTkFVX3lxTE92NHplaklYWUo1VkdOM3RSNks5bkZKMmhKMmtQZm1VSWVIM2tHREVDM3VjdndNVWo2WDlkRTBaTjhNWFV0UGNuNVFIUVhTQQ?oc=5
 - [이번 주 뭐 볼까] 드라마로 새롭게 태어난… ‘해리 포터’ 첫 시리즈 공개 (조선일보) https://news.google.com/rss/articles/CBMilAFBVV95cUxQNnpNeVRWQm1ldEV4Wkp4SWV4SlU0b2hTNEFjMDNkNDh6aTVVa2ZBMUYtSF9NVnB6Q3VkOGZfY3FqWEpTSDIydENlYnFwMnFsbm1kWXNDbnZJRVBOSGRxVTNpUkc1ZDJNT2xmYlI0OVJsd2lyd3ZIWTlXZXFHcWdBdF9pZVlFZXJfSUROOHFzVXZvQl9h?oc=5
 - [조상권의 경제이야기] 반도체 호황과 AI 혁신이 빚은 2026년 경제 드라마 (뉴스N연합) https://news.google.com/rss/articles/CBMiSkFVX3lxTFAwMTFZdFVUQllaZU4yNlFqd0pKd0YzU0hGbHl6dVlmQVFjNzA5VGVXbFlrVHFfaUdTYWtaZTRLWUliTkEtb0JLM3RR?oc=5
 - [연예리포트] 12월 31일 TV에서 무엇을 볼까…연말 특집방송 총정리 (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE5pRklxTGhVSlJxQmdsTmM3dE9tdDJXcWZZSDYtSUZldVZwWHhNeDZkR0xPT0VyWUlSdnlnQTBoOHQ4cFRFM1pUOFZZY0I1Zk5sOWtaRHlGbjl2YW9VUkZfeXd2RkY0UUdpMmFtdkFjdw?oc=5
@@ -38,9 +42,7 @@
 - ‘효녀 구복이’ 서준영, 까칠한 뉴욕 셰프 변신…옥상과 정창모 집 앞 스틸 보니 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CRlhRSURkZnpkakVha3NTclNmU3RfR1o1SjBpWm02S2lnZjNmTmNHWDdXaFNONGtjY1FtdUVGRVFoSExZR2J1eC1CQ0djTlBYMUpTZUZ3?oc=5
 - 열애 알릴 땐 이미 헤어졌다…131만 유튜버 딕헌터의 결별 고백 (뉴스와) https://news.google.com/rss/articles/CBMihwFBVV95cUxPN2NmaEdXTFV1RkZLZ2IwSEh6LTc1VkxEaVQtemFHenJtQnZ3TTU2QTA3ZUdwQWZVLVUzbjVKLWxJQmF2WUlFaUhHU3BPeW9QR195VW4zTUhRMVp4OGl2akt2cGNYckVYaUtGTmw1cnNsTWFFRC1GTU9ZRDBOZTJ2MFo5cE9Sa2s?oc=5
 - ‘굿파트너2’ 17.5%·‘기프트’ 8.1%…시청률 상승세 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XUHpxVzQxVXdIMG4zQTRFaVhHVGtGVjJmdEtzQWJZclNwY1RvMTh2Q24xekJWakM1clRnMjVCalU1X0t3bURiRk9lcw?oc=5
-- 뮤지컬 ‘두 낫 디스터브’ 재연 캐스팅 공개 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5Iak9KM0ktd2hrLXRYdXBwV0tjVkRaVklLSDBuZldnd1RIaFBWampLc1VUME5uRE9tZWxQTmNIUTFXamJUVFVrSE9hMXphRmlCeFpLblJBQm9WWTZEaGJaUm9IV3Y5ZXF6MVVpSVJJNzlWVnc?oc=5
 - 131만 유튜버 딕헌터, 공개 열애 하루 만에 결별 주장 (스페셜타임스) https://news.google.com/rss/articles/CBMickFVX3lxTE5oelVZVmdfOEdDRnpNdzRTUmFDNlp6NVZVZHduNk5tck5FdlBiUkdnRnZaaW9VS2IwYlZ1QVFrbHQ2LVozU1dJSlZ2eTFpem9oZENmQXMzMjBoT1Btdl9LZEowcnFJSGtBSGFCa0lLR2pyQQ?oc=5
-- 돌아오는 해리포터 드라마는 성공할 수 있을까? (브런치) https://news.google.com/rss/articles/CBMiTkFVX3lxTE92NHplaklYWUo1VkdOM3RSNks5bkZKMmhKMmtQZm1VSWVIM2tHREVDM3VjdndNVWo2WDlkRTBaTjhNWFV0UGNuNVFIUVhTQQ?oc=5
 - 구준엽, 故 서희원 237평 펜트하우스 138억 매각 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE9jNUFXNnJfUjhDUlZZSG1JRFpUQk9taHlMMXdRY2l1WEhnalNQaXEtRVFaSFVXbWlJMW5zaWx4S2RBbEwtdlJvN3k2c0duS2I0NkxaT1NiMGZXcV9rR3FuSXJNTEF4ME14RlE?oc=5
 - 드라마 해리포터, 공개 일정·등장인물·시리즈 순서 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5xM3k2RlBOak41dUF6akdWU3FncUZIck40TXRiX3VBMGwyZ2xGaWoxTDBuSlFTYmZSblduVEhEUjBUSEJOczl4MVZWUmZnWGU5RUdtY1ZnS3N5Y3VTNUZFdmtVNTVPS1pzR25NQzdCeFNuUQ?oc=5
 - '고딩형사' 금동현 첫 스크린 도전…윤경호·김혜윤과 호흡 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE11bV94QTNzQndHcE1DbVdwakw1T2MxLVh1NXZWR1BoSGVWUldLRWhXeWtZb1g4bWo1RGUtc1F6dXpHa0xHTGIyek5LZk9DU2daVWhYVGRqZUxsVkpXaXRmelU5WWNsQ2FrTy1oa05B?oc=5
@@ -51,5 +53,3 @@
 - '진도 엿타령' 전남광주 무형유산 지정...조오환 선생 예능보유자 인정 (스트레이트뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1UeVJSU1ZoWUM4TC1LOFF1QWJ5US1XVU0wSzB2SzE1VjVkTVZjcWNNYzFVdURheTlaUGpzdUU1TldmcEFhVzNrUzBTSzZlckpzV0ppSjJxakF0Qy1vVEU2TWgxV2FvWWh3emJ4clI3NmhiWjTSAXdBVV95cUxOWG5GX0FQbUxVUXJyOU9Nb3FOY1B2YmVyTFFUb2QySUZKNHByQldoZmZrVlEtTmVkdTZSNHJVampScjUwcm91ZkNhcE1RSzh2aDRySkRJM1lsZUp3SjQ1bFFMb0RDZ3Nhc0kwOXlfaThrSlBCU0xwWQ?oc=5
 - 허경환, 9세 연하♥예비신부 공개…마케팅업 종사하는 30대 미인 (뉴스와) https://news.google.com/rss/articles/CBMiiAFBVV95cUxQak1VcERteDNXS3phVjhoSHYxdFJ2LVFLV2dYdzhRSkpHdU1lZWZzb1F6YnBXR0IyUTZGWmZwc1BXQmdJNDFhT2xHczNKYWw4TzhCZkwtUkVvV3A5czdua2dISW9ZLTVkVnZNaDZjT0lnR2laMWlvSl9UU3JRVXJucDVRQ2ZBYzU3?oc=5
 - 고전 드라마 '오신'이 돌아왔습니다. (Vietnam.vn) https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DajVTTy15R1o0OWlkckpIR3BTcWhvV1o0VExEbGU1LWRvYVI3RHBGM3R5dWpqZFVPdzJ3VUpXcmNMMTN4WXFuUHRjOERVWmN6eUtQNmR1MUFBdHZsUlpqT2dBQ3k?oc=5
-- 배종연 선생, 40년 가까이 지켜온 순천 ‘송천달집태우기’ 예능보유자로 지정 (뉴스미터) https://news.google.com/rss/articles/CBMiUEFVX3lxTE00MW9tMm92akp6ODA3TmZPbkQtSl92RXJtb2o0cGlRV3I1cnRRMjBfRzRSTjIzVmxHQkhGSk83MXFSWDdOMXd4bl92dk1QVU1v?oc=5
-- '남겨서 뭐하게' 현봉식, 연예계 대표 노안 맞네 "이준혁·쌈디랑 동갑...2년전 70대 역 제안 받아" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wZDJtMmt4VC1NZHVvVl9GSGlpYzN5YWV2cDFmMWs1OE9ZVXY5NHBsUmVpSVgybDNwV3pGUkF1U0YyN29QUzdnWnpyNE5pLTQ?oc=5

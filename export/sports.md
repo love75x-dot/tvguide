@@ -1,21 +1,21 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-29 01:16 (한국 시간)
+갱신: 2026-12-29 02:11 (한국 시간)
 ## 지금 화제인 선수·팀
-- **이강인** (축구, 기사 67건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
+- **이강인** (축구, 기사 68건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
 - **손흥민** (축구, 기사 58건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **김민재** (축구, 기사 53건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과, 대표팀
+- **김민재** (축구, 기사 54건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과, 대표팀
 - **신유빈** (기타 종목, 기사 43건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
 - **이정현** (농구, 기사 43건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
-- **K리그** (축구, 기사 39건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과, 부상
+- **K리그** (축구, 기사 40건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과, 부상
 - **김연경** (배구, 기사 26건) · 많이 다룬 방향: 대표팀
+- **오현규** (축구, 기사 15건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
 - **피겨** (기타 종목, 기사 15건) · 많이 다룬 방향: 대표팀
-- **오현규** (축구, 기사 14건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
 - **V리그** (배구, 기사 13건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
+- **안세영** (기타 종목, 기사 13건)
 - **이정후** (야구, 기사 13건) · 많이 다룬 방향: 경기 결과, 이적·계약
-- **안세영** (기타 종목, 기사 12건)
 - **KBL** (농구, 기사 11건) · 많이 다룬 방향: 경기 결과
 - **김길리** (기타 종목, 기사 9건)
-- **KLPGA** (골프, 기사 8건)
+- **김우진** (기타 종목, 기사 9건) · 많이 다룬 방향: 경기 결과, 부상
 
 ## 지금 스포츠 이슈
 1. **올스타 투표** (언론사 26곳)
@@ -44,6 +44,19 @@
    - 신유빈 앞세운 대한항공, 종합탁구 여자 단체전 2연패 https://news.sbs.co.kr/news/endPage.do?news_id=N1008913376&plink=ORI&cooper=NAVER
 
 ## 최근 24시간 스포츠 소식
+- '축구의 신' 메시도 여태 못 받은 상이 있었다니! 네이마르도 호나우지... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027292
+- 대구·경북 대학생 1만여명 '대법원장 탄핵소추 규탄' 결의 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=566188
+- bhc, 치킨 1만5000마리의 온기... 야구·축구·골프 아우르는 스포츠 ESG... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=327033
+- KIA는 '검증된 경쟁력', 롯데는 '불확실한 가능성'에 투자했다…'외인 4... (xportsnews.com) https://www.xportsnews.com/article/2233116
+- '월투파서 안세영 제쳤다' 日 배드민턴 요정 세리머니 확 바꿨네!…미야... (xportsnews.com) https://www.xportsnews.com/article/2233108
+- '김연아 판정 의문 제기한 은사의 별세' 日 아사다 마오, 비통한 심정 "... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/29/2026122822372746529
+- ‘오현규 프리미어리그 입성’ 현실이 될까? “브라이튼이 영입 제안, ... (goal.com) https://www.goal.com/kr/뉴스/a/blt241647a53408a4ae
+- [인터뷰]'세징야의 대구'에서 '세징야가 있는 대구'로…왼발잡이 원하는... (sportschosun.com) https://www.sportschosun.com/football/2026-12-28/202612290100162740012198
+- '세상에' 김민재 주전 도약에도 미래 '불투명'...9개 구단 러브콜→뮌헨... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122823323936062
+- [핌 포커스] 왕빈 공백 메운 돌아온 소년 가장…김우진 부활이 반가운 ... (newspim.com) https://www.newspim.com/news/view/20261229000008
+- [오피셜] '벤투 대항마' 등장하나, 역대급 현대家 더비 예고! K리그에 또... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027209
+- 홍명보호에 무너진 日 FW, 14년 만에 입 열다…"병역 면제 걸렸던 韓 투... (xportsnews.com) https://www.xportsnews.com/article/2233015
+- 충격! 자기관리 위해 바닷물까지 마신다... 이강인 아틀레티코 동료, 호... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102953
 - ''HERE WE GO 컨펌' 이강인 5개월 만에 배신 당하나, 시메오네+아틀레티... (sportschosun.com) https://www.sportschosun.com/football/2026-12-28/202612280100163860012274
 - 절대 1강은 없다… 프로배구 남녀부 '왕좌의 게임' (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=566187
 - 수원 kt, '전반 69점 화력쇼' 앞세워 DB전 6연패 탈출… 104-75 완파하고... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437239
@@ -61,16 +74,3 @@
 - 농구 코트서 자리 못 잡는 토종 빅맨들 (chosun.com) https://www.chosun.com/sports/basketball/2026/12/29/B7X5H3JW7FDMVDSSFXZSR66VCY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 골프존은 왜 중국에서 40억 들여 스크린 대회를 열었나 (chosun.com) https://www.chosun.com/sports/golf/2026/12/29/ZTB2ZQ2LHRD47CP7DF35WLSZAM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - "김도영, ML서 이정후 보다 높은 금액 받을 수도…이미 빅리그급 타격·스... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-29/202612290100164070012287
-- "김연아 연기 지루해" 혹평, 한국 팬 공분샀던 러시아 피겨 지도자 별세... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027182
-- '미네소타 복귀 요청 뿌리치고 택한 은사와의 동행' 수원 삼성, ‘중원... (monsterzym.com) https://news.monsterzym.com/index.php?mid=sports_asia&type=main&document_srl=10456722
-- 이다영 남자친구는 2미터? 이다영도 180cm인데…한국서 휴가 사진 공개... (xportsnews.com) https://www.xportsnews.com/article/2233124
-- 이강인, 韓 역대 8위?…해외 매체 선정 '한국 올타임 레전드' 공개→손... (xportsnews.com) https://www.xportsnews.com/article/2233118
-- '런닝맨' 류현진-이대호로 시청률 경신 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16312240
-- 분데스리가 연속골 터트린 황희찬, 샬케 마음 돌렸나…독일 언론 "300만... (osen.co.kr) http://www.osen.co.kr/article/G1112929044
-- 안세영 천하에 균열 생기나…프랑스도 주목한 '배드민턴 3대 혁명'! 21점... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027252
-- 美 매체 충격 주장! "김혜성, 40인 로스터 제외 후 DFA 처리되도 놀라운... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553820484
-- "돈 문제 아니다! KBO 수준이 더 높아서…CPBL 환상적인 거품" 페어차일... (osen.co.kr) http://www.osen.co.kr/article/G1112929171
-- 전반기에 두 자릿수 공격포인트 달성, 엄지성 무엇이 달라졌나…확실한... (sportsseoul.com) https://www.sportsseoul.com/news/read/1659244?ref=naver
-- 손흥민 다음으로 빛난 韓 프리미어리거 득점 2위, 사실상 EPL 생활 끝...... (sportschosun.com) https://www.sportschosun.com/football/2026-12-28/202612280100163780012268
-- " 이정후 는 기꺼이 처분하려 할 것" 충격 트레이드 주장! '바람의 손자' ... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553820073
-- 강원FC 수비진 개편 첫 퍼즐 '연제운' 정경호 감독과 4년 만에 재회 (kado.net) https://www.kado.net/news/articleView.html?idxno=2094278

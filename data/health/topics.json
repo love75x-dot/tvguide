@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T01:16:42.063057+09:00",
+ "updated": "2026-12-29T02:11:03.032733+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 81,
+   "count": 82,
    "angles": [
     "효능",
     "에 좋은",
@@ -12,6 +12,12 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "“혈당 200 이상 치솟더라”… 의사도 깜짝 놀란 ‘의외의 식품’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/28/2026122802240.html",
+     "t": "2026-12-29T02:01:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "“혈당 스파이크 막는다” 15kg 뺀 김소영 먹은 ‘완벽한’ 아침 식단",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/28/2026122802456.html",
@@ -35,12 +41,6 @@
      "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=262339",
      "t": "2026-12-28T16:40:00+09:00",
      "by": "insightkorea.co.kr"
-    },
-    {
-     "title": "\"먹고 걸으며 혈당 확인\"...10명 중 6명 공복 혈당 감소",
-     "link": "https://www.fnnews.com/news/202612281553529425",
-     "t": "2026-12-28T16:00:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },
@@ -165,48 +165,6 @@
    ]
   },
   {
-   "name": "면역력",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "에 좋은",
-    "효능",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "[ 건강 클리닉] 면역력을 높이는 식단",
-     "link": "https://www.veritas-a.com/news/articleView.html?idxno=644958",
-     "t": "2026-12-28T09:00:00+09:00",
-     "by": "veritas-a.com"
-    },
-    {
-     "title": "[기획] '인삼'으로 챙기는 면역력, 건강한 겨울나기의 시작",
-     "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=334406",
-     "t": "2026-12-28T07:00:00+09:00",
-     "by": "aflnews.co.kr"
-    },
-    {
-     "title": "\"영양제 꼬박꼬박 챙기는데\"... 나도 모르게 면역력 흔드는 습관 9가지",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71907",
-     "t": "2026-12-28T07:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "\"상한 거 먹으면 백신 효과 \"…기안84, 면역력 강화 비법에 경악",
-     "link": "https://www.sportschosun.com/entertainment/2026-12-26/202612260100149600011253",
-     "t": "2026-12-26T12:50:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "'아침 최저 -16도'·강풍에 체감온도 '뚝'…면역력 높이는 12월 제철 음식...",
-     "link": "https://www.dailian.co.kr/news/view/1732122/?sc=Naver",
-     "t": "2026-12-26T09:00:00+09:00",
-     "by": "dailian.co.kr"
-    }
-   ]
-  },
-  {
    "name": "우울증",
    "kind": "질환·증상",
    "count": 7,
@@ -325,6 +283,48 @@
      "link": "https://www.hankyung.com/article/202612249815i",
      "t": "2026-12-27T06:01:00+09:00",
      "by": "hankyung.com"
+    }
+   ]
+  },
+  {
+   "name": "면역력",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "에 좋은",
+    "효능",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "[ 건강 클리닉] 면역력을 높이는 식단",
+     "link": "https://www.veritas-a.com/news/articleView.html?idxno=644958",
+     "t": "2026-12-28T09:00:00+09:00",
+     "by": "veritas-a.com"
+    },
+    {
+     "title": "[기획] '인삼'으로 챙기는 면역력, 건강한 겨울나기의 시작",
+     "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=334406",
+     "t": "2026-12-28T07:00:00+09:00",
+     "by": "aflnews.co.kr"
+    },
+    {
+     "title": "\"영양제 꼬박꼬박 챙기는데\"... 나도 모르게 면역력 흔드는 습관 9가지",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71907",
+     "t": "2026-12-28T07:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "\"상한 거 먹으면 백신 효과 \"…기안84, 면역력 강화 비법에 경악",
+     "link": "https://www.sportschosun.com/entertainment/2026-12-26/202612260100149600011253",
+     "t": "2026-12-26T12:50:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "'아침 최저 -16도'·강풍에 체감온도 '뚝'…면역력 높이는 12월 제철 음식...",
+     "link": "https://www.dailian.co.kr/news/view/1732122/?sc=Naver",
+     "t": "2026-12-26T09:00:00+09:00",
+     "by": "dailian.co.kr"
     }
    ]
   },

@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29T01:16:42.063057+09:00",
+ "updated": "2026-12-29T02:11:03.032733+09:00",
  "car": [
   {
    "name": "자율주행",
-   "count": 73,
+   "count": 72,
    "items": [
     {
      "title": "BYD, 中 차량 300만대에 도심 자율주행 SW 무료로 푼다",
@@ -34,6 +34,42 @@
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548557",
      "t": "2026-12-28T19:54:00+09:00",
      "by": "obsnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 32,
+   "items": [
+    {
+     "title": "나우로보틱스, 국산 AI 반도체 기반 피지컬 AI 개발 성과 공개… 산업용...",
+     "link": "https://www.irobotnews.com/news/articleView.html?idxno=50315",
+     "t": "2026-12-29T01:56:00+09:00",
+     "by": "irobotnews.com"
+    },
+    {
+     "title": "[뉴스이슈&비즈] 반도체만 웃는 한국 산업…철강·석화는 4년째 '흐림'",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=83085",
+     "t": "2026-12-29T01:30:00+09:00",
+     "by": "issuenbiz.com"
+    },
+    {
+     "title": "반도체 수출만 내년에도 ‘맑음’… 철강-석유화학 4년째 ‘흐림’",
+     "link": "https://www.donga.com/news/Economy/article/all/20261228/135279168/2",
+     "t": "2026-12-29T00:31:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "전남광주 혁신기업 25곳 CES 참가…AI·반도체 산업 동향 파악",
+     "link": "http://www.kwangju.co.kr/article.php?aid=1798455720806740277",
+     "t": "2026-12-28T20:08:00+09:00",
+     "by": "kwangju.co.kr"
+    },
+    {
+     "title": "2027 산업 기상도… 반도체만 맑고 철강 4년째 흐림",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=735735",
+     "t": "2026-12-28T18:24:00+09:00",
+     "by": "hidomin.com"
     }
    ]
   },
@@ -74,44 +110,8 @@
    ]
   },
   {
-   "name": "반도체",
-   "count": 30,
-   "items": [
-    {
-     "title": "반도체 수출만 내년에도 ‘맑음’… 철강-석유화학 4년째 ‘흐림’",
-     "link": "https://www.donga.com/news/Economy/article/all/20261228/135279168/2",
-     "t": "2026-12-29T00:31:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "전남광주 혁신기업 25곳 CES 참가…AI·반도체 산업 동향 파악",
-     "link": "http://www.kwangju.co.kr/article.php?aid=1798455720806740277",
-     "t": "2026-12-28T20:08:00+09:00",
-     "by": "kwangju.co.kr"
-    },
-    {
-     "title": "2027 산업 기상도… 반도체만 맑고 철강 4년째 흐림",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=735735",
-     "t": "2026-12-28T18:24:00+09:00",
-     "by": "hidomin.com"
-    },
-    {
-     "title": "새해 美 반도체 수출통제법 시행… 中 반격하면 한국도 영향받나",
-     "link": "https://www.hankookilbo.com/news/article/A2026122810480003515?did=NA",
-     "t": "2026-12-28T17:46:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "2027년 국내 산업 기상도, AI 수혜에 반도체만 ‘맑음’",
-     "link": "https://magazine.hankyung.com/business/article/202612286410b",
-     "t": "2026-12-28T17:46:00+09:00",
-     "by": "magazine.hankyung.com"
-    }
-   ]
-  },
-  {
    "name": "전기차",
-   "count": 28,
+   "count": 27,
    "items": [
     {
      "title": "中 전기차 공세에 밀린 美 포드…독일 자동차 생산 100년 만에 접는다",

@@ -1,11 +1,11 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-29 01:16 (한국 시간)
+갱신: 2026-12-29 02:11 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 35곳)
+1. **도로·교통·철도 호재** (언론사 32곳)
+   - 박수영 의원 “서울보다 나은 부산"...신공항·교통·금융·관광·산업 ... http://www.breaknews.com/1264770
    - 3기 신도시 첫 입주 코앞인데… 교통대책 31개 중 착공 4개뿐 https://www.donga.com/news/Economy/article/all/20261228/135279150/2
-   - 국도 확장 구간 30일 개통 …춘천~화천 빨라진다 https://www.kado.net/news/articleView.html?idxno=2094236
    - 국도 확장 구간 30일 개통 …철원 관문 넓어진다 https://www.kado.net/news/articleView.html?idxno=2094226
-2. **부동산 호재** (언론사 15곳)
+2. **부동산 호재** (언론사 13곳)
    - 3기 신도시 첫 입주 코앞인데… 교통대책 31개 중 착공 4개뿐 https://www.donga.com/news/Economy/article/all/20261228/135279150/2
    - 부산시, 청년 일자리부터 관광· 재개발 까지…도시 경쟁력 제고 https://www.industrynews.co.kr/news/articleView.html?idxno=92386
    - 철도시대 맞는 양구… 역세권 개발 에 지역경제 활성화 기대 https://www.kwnews.co.kr/article/20261228501179
@@ -13,26 +13,26 @@
    - 건강보험 환급금, 연말정산 의료비 세액공제에서 빠진다…진료한 해 기... https://www.cbci.co.kr/news/articleView.html?idxno=639657
    - 제천시, 내년 '장기요양 요원 수당 지급 ·센터' 조성 https://www.ccdailynews.com/news/articleView.html?idxno=2458829
    - 교통안전공단, 임금·단체협약 38년 연속 무분규 타결 http://www.ikld.kr/news/articleView.html?idxno=346504
-4. **쿠바 공습** (언론사 11곳)
+4. **쿠바** (언론사 21곳)
+   - [오동룡의 밀리터리 인사이드] 소가 대공포 끄는 쿠바를 폭격했다… 트... https://www.newspim.com/news/view/20261229000004
+   - “누가 트럼프 좀 말려봐”…쿠바까지 폭격, 美의회도 못 막나 [이슈+] https://www.ekn.kr/web/view.php?key=20261229027578975
    - [뉴욕증시 개장] 미국 쿠바 공습·반도체 규제에 하락 출발…삼성전자 ... https://www.thefairnews.co.kr/news/articleView.html?idxno=99155
-   - 트럼프의 쿠바 공습…산타랠리 급제동 [박신영의 개장전 요것만] https://www.hankyung.com/article/202612297029i
-   - 미 달러화 강세…대중 반도체 규제·쿠바 공습에 위험회피 https://news.einfomax.co.kr/news/articleView.html?idxno=4451566
 5. **이전** (언론사 18곳)
    - [ 이슈 현장] 영월의료원 이전 신축 사업자 선정 난항 https://www.kado.net/news/articleView.html?idxno=2094255
    - 울산 구·군 '이전 공공기관 유치전' 불붙었다 https://www.ksilbo.co.kr/news/articleView.html?idxno=1076332
    - [기고] 심장은 피가 모이는 곳에… 한국은행 세종 이전 재고하라 https://www.chosun.com/opinion/contribution/2026/12/28/ERE3LNB6ZVFK7NCAUNW5SZACD4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-6. **공공기관** (언론사 14곳)
-   - "지역균형발전, 울주에서 완성"…2차 공공기관 유치전 나선 울주군 https://www.tournews21.com/news/articleView.html?idxno=151278
-   - 울산 기초지자체, 2차 공공기관 유치 경쟁 본격화 https://www.kmib.co.kr/article/20261228501807
-   - 울산 구·군 '이전 공공기관 유치전' 불붙었다 https://www.ksilbo.co.kr/news/articleView.html?idxno=1076332
-7. **반도체** (언론사 15곳)
+6. **반도체** (언론사 16곳)
+   - [뉴스이슈&비즈] 반도체만 웃는 한국 산업…철강·석화는 4년째 '흐림' http://www.issuenbiz.com/news/articleView.html?idxno=83085
    - [뉴욕증시 개장] 미국 쿠바 공습·반도체 규제에 하락 출발…삼성전자 ... https://www.thefairnews.co.kr/news/articleView.html?idxno=99155
    - 미 달러화 강세…대중 반도체 규제·쿠바 공습에 위험회피 https://news.einfomax.co.kr/news/articleView.html?idxno=4451566
-   - 미국 반도체 규제에 연말 매물 겹쳐…증시 약세, 두산에너빌리티도 하락 https://www.cbci.co.kr/news/articleView.html?idxno=639625
-8. **금리** (언론사 14곳)
+7. **금리** (언론사 13곳)
    - [박근종 칼럼] 한국은행 새해에도 '긴축'과 ' 금리 인상' 시사, 취약계층... https://www.mhns.co.kr/news/articleView.html?idxno=773847
    - DN솔루션즈, 협력사에 200억 상생금융… 금리 최대 3.5%p 감면 https://www.apnews.kr/news/articleView.html?idxno=3054696
    - [고현곤 칼럼] 금리 올리며 재정지출 늘리면 벌어지는 일 https://www.joongang.co.kr/article/25491478
+8. **연장** (언론사 12곳)
+   - 이대한 도의원, 9호선 연장 2·5공구 수의계약 전환 환영 http://www.joygm.com/news/articleView.html?idxno=215726
+   - 대장홍대선 계양역 연장 추진…내년 1월 재원 분담안이 분수령 http://news.lghellovision.net/news/articleView.html?idxno=567526
+   - 국민연금 650억달러 ‘외환 스와프’ 1년 연장 https://www.chosun.com/economy/economy_general/2026/12/29/KC5IQVH3ZJGP3I554EPHGKF2PE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 9. **코스피** (언론사 10곳)
    - 美 산타 랠리에도 웃지 못하는 코스피 …"삼전·하이닉스 타격 더 클 수도... https://www.newsis.com/view/NISX20261228_0003925885
    - 코스피 2.05% 하락 5,139…SK하이닉스 5.0% 하락·삼성바이오로직스 2.6% ... https://www.cbci.co.kr/news/articleView.html?idxno=639627
@@ -47,6 +47,16 @@
 - 시교육청, 교육급여 수급 미 신청 자 방문 신청 지원 (마감 2027-02-28) http://www.ujeil.com/news/articleView.html?idxno=397637
 
 ## 최근 24시간 소식
+- 이대한 도의원, 9호선 연장 2·5공구 수의계약 전환 환영 (joygm.com) http://www.joygm.com/news/articleView.html?idxno=215726
+- 이대한 도의원, "무보수·열정페이 말도 안 돼" (joygm.com) http://www.joygm.com/news/articleView.html?idxno=215724
+- [송년기획] ② 2026 국내 10대 뉴스 (news-s.kr) https://news-s.kr/view.html?id=L261229010725b4ab
+- [뉴스이슈&비즈] 반도체만 웃는 한국 산업…철강·석화는 4년째 '흐림' (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=83085
+- 먹이 시간 바뀐 사자들 반복 보행 줄어…종별 차이 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=432543
+- 박수영 의원 “서울보다 나은 부산"...신공항·교통·금융·관광·산업 ... (breaknews.com) http://www.breaknews.com/1264770
+- 당정, 청년 일자리 확대 총력…기업 지원- 청년 채용 연계 추진 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125083
+- 2027년 새해, 경기도 생활정책 이렇게 달라진다! (joygm.com) http://www.joygm.com/news/articleView.html?idxno=215711
+- 대장홍대선 계양역 연장 추진…내년 1월 재원 분담안이 분수령 (lghellovision.net) http://news.lghellovision.net/news/articleView.html?idxno=567526
+- [오동룡의 밀리터리 인사이드] 소가 대공포 끄는 쿠바를 폭격했다… 트... (newspim.com) https://www.newspim.com/news/view/20261229000004
 - 가습기살균제 사망자 위자료 4억원…피해자 가족도 배상 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125080
 - [패트롤] 고양시-군포시-양평군-파주시-포천시 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261229028328970
 - 의왕시, 2026년 10대 뉴스 발표…'위례~과천선 의왕연장 국가철도망 구... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2432037
@@ -67,13 +77,3 @@
 - [시사천국] "민주당, 출구 마땅치 않다"…학생층서 대통령 지지율은 11.... (cpbc.co.kr) https://news.cpbc.co.kr/article/1178011?division=NAVER
 - 올해 외국인 순매도 ‘톱5’가 개인 순매수 ‘톱5’ (chosun.com) https://www.chosun.com/economy/money/2026/12/29/XREG5SXSUFB4XOT55NW4AKYOSQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - [주식 매매 상위 종목 및 환율 ] 2026년 12월 28일자 (chosun.com) https://www.chosun.com/economy/stock-finance/2026/12/29/7KXTFWFOLJB3HCUYE24XOKUPKE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 국민연금 650억달러 ‘외환 스와프’ 1년 연장 (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/29/KC5IQVH3ZJGP3I554EPHGKF2PE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 한국남부발전, ‘지속가능인권경영 인증’ 획득…인권존중 경영 성과 인... (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597593256071
-- [경제시평] 집값은 왜 갈수록 크게 출렁일까 (kmib.co.kr) https://www.kmib.co.kr/article/20261228501564
-- [시론] 비대면 진료가 성공적으로 안착하려면 (kmib.co.kr) https://www.kmib.co.kr/article/20261228501838
-- 재정 빈약한데… 1인당 최대 30만원 ‘설 민생 지원금 ’ 푸는 지자체들 (chosun.com) https://www.chosun.com/economy/economy_general/2026/12/29/QWVIRFYGFVG6ZKINZVO6KTO3OY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- [기고] 주가 높이려다 성장 누르기 될라 (kmib.co.kr) https://www.kmib.co.kr/article/20261228501836
-- [애널리스트의 마켓뷰]2027년, AI 활용에 따른 성장 산업으로 대안을 넓... (donga.com) https://www.donga.com/news/Economy/article/all/20261228/135277789/2
-- [은행] KB국민, 수능 응시자 금융캠프 100명 모집…NH농협, 가상자산 통... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2432046
-- [머니 컨설팅]맞벌이 40대 부부를 위한 ‘50:40:10’ 전략 (donga.com) https://www.donga.com/news/Economy/article/all/20261228/135277782/2
-- [신(新)인물탐구(84)] 한진그룹 조원태 회장⑦ 리스크 관리 - 위기를 돌... (news2day.co.kr) https://www.news2day.co.kr/article/20261228500180

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T15:00:40.104866+09:00",
+ "updated": "2026-12-28T15:10:47.794249+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 44,
+   "count": 45,
    "angles": [
     "절약",
     "방법",
@@ -12,6 +12,12 @@
     "추천"
    ],
    "items": [
+    {
+     "title": "세종 사랑의열매, 월동 난방 비 1억 2980만원 지원",
+     "link": "https://www.ccreview.co.kr/news/articleView.html?idxno=366113",
+     "t": "2026-12-28T15:12:00+09:00",
+     "by": "ccreview.co.kr"
+    },
     {
      "title": "명지대 사회봉사단 그린나래 난방 취약계층에 연탄 1000장 전달.. '학생...",
      "link": "https://www.veritas-a.com/news/articleView.html?idxno=645198",
@@ -35,21 +41,21 @@
      "link": "https://www.wikitree.co.kr/articles/1186893",
      "t": "2026-12-28T11:52:00+09:00",
      "by": "wikitree.co.kr"
-    },
-    {
-     "title": "난방 하려다 날벼락…방 안에 숯불 피운 80대 부부 병원 이송",
-     "link": "https://www.wikitree.co.kr/articles/1186906",
-     "t": "2026-12-28T11:34:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 21,
+   "count": 22,
    "angles": [],
    "items": [
+    {
+     "title": "[의료계 연말연시①]연탄·방한복· 김장 김치로 나눈 겨울 온기",
+     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979222",
+     "t": "2026-12-28T15:10:00+09:00",
+     "by": "medicalworldnews.co.kr"
+    },
     {
      "title": "[기고] 김장 후 찾아온 어깨 통증, 오십견 아닌 어깨 충돌 증후군일 수...",
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=890730",
@@ -72,12 +78,6 @@
      "title": "제주 한림농협, 김장 ·팥죽 나누며 훈훈한 연말나기",
      "link": "https://www.nongmin.com/article/20261224500229",
      "t": "2026-12-28T10:51:00+09:00",
-     "by": "nongmin.com"
-    },
-    {
-     "title": "제주시농협 여성조직 ‘사랑의 김장 김치’ 250곳에 선사",
-     "link": "https://www.nongmin.com/article/20261224500235",
-     "t": "2026-12-28T10:19:00+09:00",
      "by": "nongmin.com"
     }
    ]
@@ -280,6 +280,34 @@
    ]
   },
   {
+   "name": "가습기",
+   "kind": "계절 살림",
+   "count": 3,
+   "angles": [
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "가습기 살균제 사망자 위자료 3억→4억원…피해자 가족 정신적 고통도 배...",
+     "link": "https://www.joongang.co.kr/article/25491323",
+     "t": "2026-12-28T15:10:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "가습기 살균제 사망자 위자료 4억원…손해배상 세부기준 공개",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03034006645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-28T14:01:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "가습기 살균제 사망자 위자료 4억원…가족 정신적 고통도 배상",
+     "link": "https://www.yna.co.kr/view/AKR20261228083100001?input=1195m",
+     "t": "2026-12-28T14:00:00+09:00",
+     "by": "yna.co.kr"
+    }
+   ]
+  },
+  {
    "name": "신혼집",
    "kind": "인테리어·가구",
    "count": 3,
@@ -302,26 +330,6 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=01079126645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-26T00:02:00+09:00",
      "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "가습기",
-   "kind": "계절 살림",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "가습기 살균제 사망자 위자료 4억원…손해배상 세부기준 공개",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03034006645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-28T14:01:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "가습기 살균제 사망자 위자료 4억원…가족 정신적 고통도 배상",
-     "link": "https://www.yna.co.kr/view/AKR20261228083100001?input=1195m",
-     "t": "2026-12-28T14:00:00+09:00",
-     "by": "yna.co.kr"
     }
    ]
   },

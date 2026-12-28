@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-28 15:00 (한국 시간)
+갱신: 2026-12-28 15:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 73건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은, 부작용
+- **혈당** (질환·증상, 기사 76건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은, 부작용
 - **혈압** (질환·증상, 기사 14건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **독감** (질환·증상, 기사 9건)
 - **당뇨** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
@@ -18,6 +18,14 @@
 - **노로바이러스** (질환·증상, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 초가공식품 많이 먹을수록 지방간 위험↑…살쪄서 생긴 것만은 아냐 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103175
+- 킵스파마, '난소암 치료' 사각지대 겨냥…신약 적용 범위 넓힌다 (fnnews.com) https://www.fnnews.com/news/202612281510388188
+- 세종병원, 건강검진에 AI 뇌동맥류 위험도 평가 도입 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03280006645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 대웅제약, 서울시와 ‘ 혈당 캐치9988’ 시범사업 성공 마무리 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261228500588
+- “냉장고에 술 없으면 악몽”…장윤정, 깜깜한 거실서 한잔하다 혈당 경... (sportsseoul.com) https://www.sportsseoul.com/news/read/1659179?ref=naver
+- 새해부터 몽골·이스라엘 다녀와도 증상 없으면 검역신고 안 한다···의... (khan.co.kr) https://www.khan.co.kr/article/202612281504001
+- [제약뷰티]﻿대웅제약, ' 혈당 캐치9988' 웰다 기반 혈당 ·생활습관 개선... (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=892184
+- 청정연료·수돗물 쓰는 중년·노년층, 노쇠 위험 낮아 (segye.com) https://www.segye.com/newsView/20261228506680?OutUrl=naver
 - “체지방 잘 탄다”… 14kg 감량 강재준, 꾸준히 하는 ‘운동’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801687.html
 - 강스템바이오텍, 글로벌 제약사 오가노이드 평가 연구 마쳐 (hankyung.com) https://www.hankyung.com/article/202612285954i
 - 대웅제약, 서울시 ' 혈당 캐치9988' 성료..."시민 혈당 개선 확인" (newslock.co.kr) http://www.newslock.co.kr/news/articleView.html?idxno=143556
@@ -40,11 +48,3 @@
 - 세종병원, AI로 뇌동맥류 위험도 분석…건강검진서 조기 발견·치료까지 (viva100.com) https://www.viva100.com/article/20261228500713
 - [신상브리핑] LG생활 건강 , 세븐일레븐, 대상, 아이소이, 롯데호텔앤리조... (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1439254
 - 세종병원, 건강검진에 AI 뇌동맥류 위험도 평가 ‘안리스크’ 도입 (medigatenews.com) https://www.medigatenews.com/news/1140905731
-- [칼럼] 낫지 않는 당뇨병 환자의 발 상처, 혈관도 살펴야 (rightknow.co.kr) http://www.rightknow.co.kr/news/articleView.html?idxno=35618
-- 인공 고관절 수술 수혈 환자 감염·사망 위험↑…체계적 혈액관리 중요 (medigatenews.com) https://www.medigatenews.com/news/237165247
-- 화성소방서, 한파주의보 계기로 화재·낙상 예방 안전수칙 당부 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2035847
-- 비만치료제 열풍 속 ' 영양 관리'…약사의 역할은? (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=552220
-- 세르비아 학생·시민 운동 세력, 총선 이어 대선도 승리…EU 가입 속도 붙... (ajunews.com) https://www.ajunews.com/view/20261228131759740
-- 칼럼-패션치유, 제1차 세계대전 미국 부상 군인의 섬유공예 치료 (okfashion.co.kr) https://okfashion.co.kr/detail.php?number=64589&thread=81r47r01
-- 대웅제약, 서울시민 1000명 혈당관리 지원...웰다 공공사업 첫 성과 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=143242
-- 대원제약, 건강 식품 14종 다이소 입점 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065579266874451

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T15:00:40.104866+09:00",
+ "updated": "2026-12-28T15:10:47.794249+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 73,
+   "count": 76,
    "angles": [
     "효능",
     "먹는 법",
@@ -12,6 +12,24 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "대웅제약, 서울시와 ‘ 혈당 캐치9988’ 시범사업 성공 마무리",
+     "link": "https://www.metroseoul.co.kr/article/20261228500588",
+     "t": "2026-12-28T15:08:00+09:00",
+     "by": "metroseoul.co.kr"
+    },
+    {
+     "title": "“냉장고에 술 없으면 악몽”…장윤정, 깜깜한 거실서 한잔하다 혈당 경...",
+     "link": "https://www.sportsseoul.com/news/read/1659179?ref=naver",
+     "t": "2026-12-28T15:05:00+09:00",
+     "by": "sportsseoul.com"
+    },
+    {
+     "title": "[제약뷰티]﻿대웅제약, ' 혈당 캐치9988' 웰다 기반 혈당 ·생활습관 개선...",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892184",
+     "t": "2026-12-28T15:02:00+09:00",
+     "by": "getnews.co.kr"
+    },
     {
      "title": "대웅제약, 서울시 ' 혈당 캐치9988' 성료...\"시민 혈당 개선 확인\"",
      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143556",
@@ -23,24 +41,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801667.html",
      "t": "2026-12-28T14:48:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "'식약처 정확도 기준미달' 에스디바이오센서, 혈당 측정제품 무상교환·...",
-     "link": "https://www.catchnews.kr/news/articleView.html?idxno=132100",
-     "t": "2026-12-28T14:22:00+09:00",
-     "by": "catchnews.kr"
-    },
-    {
-     "title": "대웅제약·서울시, 당뇨병 예방 맞손…검사 참여자 60% 혈당 개선",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898612",
-     "t": "2026-12-28T13:40:00+09:00",
-     "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "대웅제약, ' 혈당 캐치9988' 성료...시민 혈당 ·생활습관 개선 확인",
-     "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200768",
-     "t": "2026-12-28T12:08:00+09:00",
-     "by": "doctorsnews.co.kr"
     }
    ]
   },
@@ -625,6 +625,34 @@
    ]
   },
   {
+   "name": "지방간",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "초가공식품 많이 먹을수록 지방간 위험↑…살쪄서 생긴 것만은 아냐",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=103175",
+     "t": "2026-12-28T15:14:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "저항성 고혈압 대체 치료제·지방간 개선 연구, 국가연구개발 우수성과...",
+     "link": "https://www.ikunkang.com/news/articleView.html?idxno=52065",
+     "t": "2026-12-28T09:06:00+09:00",
+     "by": "ikunkang.com"
+    },
+    {
+     "title": "지방간 걱정에 야식 끊었는데⋯밥 빨리 먹는 게 더 문제?",
+     "link": "https://kormedi.com/?p=2931971",
+     "t": "2026-12-27T10:02:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "토마토",
    "kind": "식품·제철",
    "count": 3,
@@ -760,26 +788,6 @@
      "link": "https://www.newsis.com/view/NISX20261226_0003924237",
      "t": "2026-12-26T12:34:00+09:00",
      "by": "newsis.com"
-    }
-   ]
-  },
-  {
-   "name": "지방간",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "저항성 고혈압 대체 치료제·지방간 개선 연구, 국가연구개발 우수성과...",
-     "link": "https://www.ikunkang.com/news/articleView.html?idxno=52065",
-     "t": "2026-12-28T09:06:00+09:00",
-     "by": "ikunkang.com"
-    },
-    {
-     "title": "지방간 걱정에 야식 끊었는데⋯밥 빨리 먹는 게 더 문제?",
-     "link": "https://kormedi.com/?p=2931971",
-     "t": "2026-12-27T10:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },

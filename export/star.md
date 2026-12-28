@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-28 15:00 (한국 시간)
+갱신: 2026-12-28 15:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - "정신 차리시길"…김지영, ♥6세 연상 남편 달래는 모습에 안타까움 쇄... (기사 6건) https://news.nate.com/view/20261227n14095
 - 악뮤 이수현, SNS 계정 폭파 선언…"유행 쫓아가는 인생, 건강하지 ... (기사 3건) https://news.nate.com/view/20261227n14568
@@ -23,9 +23,16 @@
 - 덱스도 '6개월 룰' 걸렸다…116만 유튜브 채널 복귀 "은퇴설 아냐" (기사 1건) https://news.nate.com/view/20261228n09120
 
 ## 최근 연예 기사
+- [공식] 유재석, KBS 대상 후보 탈락했는데..SBS선 '올해의 예능인' 선정 (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxNd21BclBUREJ3ZkZLcWxWaGJhR2ZaZThXQ29pdlhLcUZnR3psVk03SjZwaWxsVWcwamJKV3Y2czF5WWZHVVBJWks4c1hrOF91MHNSUzZSSVZXVTlac0ZiZzFDc2pRSGNDSUF5Y2ZWd05xVl9DNG1relF4OHRNWDNvWQ?oc=5
+- 2am, 연말 콘서트 '다시, 오늘' 성료...이틀간 팬들과 만남 가져 (www.gukjenews.com) https://news.google.com/rss/articles/CBMibkFVX3lxTE1OdVNsVFRyTVBnUllDdmZOVWtlQ1REZWRHakV0bktCSW9HWm9YMEtxSzdrNmdqWlgtNGhhNFdTVERtdzdnVVdFVl95NWlWME50Y0ZjX0Z2S0tmYXAyOUpWV2w4OU82ZzFocW93eFV3?oc=5
+- 초밥 장인이 라멘 심사?…"그냥 아마추어잖아" 日 인기 예능 심사 방식 갑론을박 [MHN:글로벌] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jRkY4SUN3c3BKOHk3R1ZVbko3WmhKTGtsZVk0UWw2eVRIeHJkU0tlOUw5M01EdWctN2R1M3hoUzI3S282U2dKMXEwdFh2anoxWHFyM2lwcnl0Z21hSy1iY1ZqQQ?oc=5
+- [공식]'통산 20번' 유재석이냐, 최초 대상 이서진이냐…SBS 연예대상 6人 후보 공개 (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE9MMC0yM0phTnd1bHhSbXpPX1plWnZjb2psVWFfaFJ3Zk9HQ1VPdndaQ3E0ZlJ2SXpUaEhnemJoRHF1aW9QUGhMVmJmeUxoRXlYeFJHY3FRb0hOR1B5a1FuQnVFd0pFc2txWlI0MWc5N2w?oc=5
+- 연극 데뷔부터 드라마 첫 주연…권소현의 빛나는 2026 (전자신문) https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MX0VBUXBOWEJFclJ1WHlCeTR6NWFmbXBzLUVTR01jZ09IMFg4LUFSa2FKRllWYUJrb2VoMzlBNmdJdTJXYzJKWUoyLXNNdw?oc=5
+- “그 시절 Y2K 핑클이네!”…옥주현X이진 `KBS 연예대상’ 회귀 비주얼 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzWW03N3FQak9nV3BNcmdCc05jYXRhU21EYTd6Q1h5Ry1EM0xBemRUNmNmUjB6ZkRXQUVWQUxuWVhYQWFiUGQ4TF9KdlF4a0g3R244TTYxb25UeGFDcmhxNUQxN2MxQQ?oc=5
 - 허남준, SBS '화폐개혁' 주연 발탁..'대세' 존재감 [공식] (스타뉴스) https://news.google.com/rss/articles/CBMiggFBVV95cUxQbi00aFBBV0h2Y3BiMkxTREVydGtyYkhBNzQ1ZV8ycDBYdWNOaHc0N3RxZ2Iyc3ZfNDJ3RW9HLWdONUtZRVFQX3pVX2w5MnpkYU9GSk0wVkE5RGIyR1pIV1VmQWNCalA0VTVERG1kb2tmRnFnc3hEMm1maG1iSFFKTGRB?oc=5
 - “너무 힘들어”…’59세’ 김광규, ‘허경환 결혼’에 밤잠 설쳤다 [MHN:픽] (mhnse.com) https://news.google.com/rss/articles/CBMiY0FVX3lxTE5uRnBHdVRuUXdUY1Z5N1JBem5wV0RURWhhR1FhTzQ3M19DdjZtVW9jaVhENDJMak1UQTA3UGsxdll1MVZid0UyUjZDOUFnLUVXN1RkRFZBU1U0OWplcHQ2eUZLbw?oc=5
 - ‘2026 SBS 연예대상’ 대상 6파전…유재석·지석진 등 후보 공개 (이투데이) https://news.google.com/rss/articles/CBMibkFVX3lxTFBLT1k2ZHRDV3V1SG5LSUFNclBVeDhpTkNHUnhUWW56SUwxNEtaTGdWVm1XUWVEOXFHV280T0txdnQ3dDBsU0dacTBqcWp0U2x4M2lHM21HYi1RRWxRY2hwbXNQVW1IRVpTMUJTM0JB?oc=5
+- 유재석·이서진·신동엽·김구라·전현무·지석진, ‘SBS 연예대상’ 대상 격돌 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uYTNEWkhVemVIbHVxRjJIQ29TN3RPRzhXVE9pU3JPQjE2Y0N0TUN6dW4zTXJFZENpWU9GS3pCWmliOTlRZlBWNjA1M2lWYXJFTEFWbEk2dF9nQzZ6YnRrajZwU1laZw?oc=5
 - 박서진, '살림남2'로 트로트 무대의 감동에서 안방극장의 행복까지…‘올해의 예능인상’ 수상 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1NVmJIOXZmdDdvcjg4LUptckRNQjFMZ1VXM054Z0djOExIWUlsV2k3Qlg5dTlKVENiLU1XQ0xvbXIwNE5QdnF4cU9qcGlLdjFlNkhkVThqQzdfWng2OWFXNkNkZzJzOG5oRkJOZUh0eHVJZw?oc=5
 - 에이티즈 산, '여친과 럽스타' 뜬금 열애설에 "응 아니야"…2차 진화[이슈S] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE9PM3JnU05rY0F1Y3FPOS1vakpwZEhwMlBzcEdYMG1ucFhaeGxXNG8zUzVjZVZiM3NhcGp6TkhfckFwUTJOQkd1WUtXSG5NVF9veHdVdEsyd1gxUHNIWm1oT3hCUlhFVkJhODZHRXdZVGg?oc=5
 - 조오환, 전남광주통합특별시 무형유산 ‘진도 엿타령’ 예능보유자 인정 (뉴스미터) https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tdEhlWFlod0JKTlhfLWxUeTdyZUY0ZHREZWh4QURUX1NNZ3FmQzRjTXV2aldsZ2xHUjMwZWZBbTBlRllISzRoanVEbHl3aXYt?oc=5
@@ -46,10 +53,3 @@
 - 유재석은 현실 조언·김광규는 밤잠 설쳐…허경환 결혼에 동료들 ‘술렁’ (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JWS1TZXE4WVFETERHNmFISjNjNXVvc2Z3bEx1WjlCckVvN19CR2haWXNrc0FuQ2I2cDhYYndoSkd6MTNKWlJscmRWLTh2OHpKRFlYUVg0eGF4UkRoRkwxOUhR?oc=5
 - 유재석·이서진·신동엽 등 6인…최종 1명에게 ‘대상’ 수여 (2026 SBS 연예대상) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kektDTU1OSFJDSHFJdDQwNTFRSEhvbW9ibndtOU1WbHoyRWExcUQyMURrQnhvQnJ5MTFZaGJNVEwwcE1fRkNuUlpic3FYck1YbTZ6Z3ZvMUdLSVNQU0JVTTV1QQ?oc=5
 - 한국콜마 '플레이콜마', 웹 예능 흥행 타고 ODM 첫 실버버튼…조회수 절반 해외서 발생 (소비자가 만드는 신문) https://news.google.com/rss/articles/CBMic0FVX3lxTE80Z0RUSE5LOHZ3RXB3cld3dlcwNHFpUWJqUjZ4TS00TkRfTDMwNkg4R2tlS2U3WDhhV2Vrb2xDZkNTaXFoa0kyV3NOdXoya3V3ZHlLMk9qZndUNXg1czN0ZUxlNWY4cnpTN2RkUEFBTjVSR28?oc=5
-- 에이티즈 산, 열애설 직접 부인…소속사도 허위사실 유포에 대응 나서 (이데일리) https://news.google.com/rss/articles/CBMigAFBVV95cUxNNmo3X244d21SdzFyQlhHc3p2Z29aSTlqT3Z2NHlFeUJXTGJZQUllbklVazVLdGFKUTZhdVg1aHZRSDNGN0ctNzBvclJjdWlQd0p1d2VyeTA3RjE4RTZFY3pGNDdSVVRkRVdIRFZJOTVpR3BpQlhhakR6OGhjYjUzeQ?oc=5
-- 2026 SBS 연예대상, 대상 후보 6인 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xVVR1Q3BkNFBYRGw0dEkwQ05ScmNMbmtFdXp0MDZUVzVaVmtScjFDamNWQzRPZDlFaUN6YXlDSGMtOWE2SFZlV1Q1SXhFUFNkRHNsYWVNc3ZuTE1QU1FydWJ2bHE?oc=5
-- 핑클 이효리·옥주현·이진·성유리… “긴장되고 설레지만 응원 부탁” (‘나우핑클’) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wX3VaSlU4T2dzTWVERjBqMTlKa2Z6Z3VJcV9ON3Q1WlFDVkRpUHI1TFpzQkJpZFVfaGN5S0t2NnVuQ2ZkY3ZGSl9ONUw1QW9XVVFwUWhRSFhpS3ZwYjhtQ3dQaw?oc=5
-- '나솔' 31기 옥순, '전남친' 영호 열애설에 폭로전…"빚 있다며 아파트 요구"[이슈S] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE5kdDVvUE56bHVqbmZsNlVLSTRnN29rVlpCRmJtOWJZU0tZM3dFaTJ5dExPWFBUU1Q1WEhhMWxVVDdUS19NdDZFazdlUzlfaVJ4QVp5V1Jwd2V1RXotRG0wRFdWTnNESEZOSHRheVFVNHE?oc=5
-- 핑클, 22년 만의 완전체 컴백쇼 연다 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5wMlpsQWtLeGtoLWhBU2dRUHJYbE1BblMybk9vaVlLcGRZOHpBRkFmeTlJdVllWkV6ZklyTmNUSnQ3dzRUZ0M3clFqNElmRHhyeERyaDYybjZzQjBOaXFUdU96RlRMWHdUZmp6Zkhabmp6dw?oc=5
-- 슈주 예성, 3월 서울 앙코르 공연...솔로 10주년 기념 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IOTFIa1FjVHRwelJLZ0M4VzZHRWJoVzdyOUhscjVfUU45dTRYQkpSTW1QOHlDVFZ6NTBOTmRJLTZyR29zdnZfc2lHOTRSelR0eklaYUdlQWFGaUMyS2ZtdlFzQm56QQ?oc=5
-- "미안해할 필요 없어"…허경환 혼전임신 고백 들은 유재석 조언 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE0xanFtTDlfWk0tNzZJeWowNU9RMHFZTkhpSkN2TXZySTRfUXVidGhma2NfbDNxYnZKUHNsM0VpTlRmdng3Q0JpUVRvVFQzN0Y1MW4wTGFYNE13TXpsNTNLb1ZMNVFLRW1aZFFYU25LbkFOLUXSAXhBVV95cUxNbHhvdUpQRG93QjZQN3VSSlM2VGs5Z3dfQUtqdVFVQkhWUmpGZHdjNVhQYWl2bXhkTHJicnNreVd1QUFRemdPZndHeG9Eb1hmN2dIMm14LWdnQjRYbjRndUVpczRjY3lvSGYyZmFzaUczRXFtRm9BVnc?oc=5

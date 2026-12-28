@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-28T15:00:40.104866+09:00",
+ "updated": "2026-12-28T15:10:47.794249+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 30,
+   "count": 31,
    "items": [
+    {
+     "title": "오리온·투썸까지…식품업계 개인정보 유출 줄이어",
+     "link": "https://www.newsis.com/view/NISX20261228_0003925977",
+     "t": "2026-12-28T15:06:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "알바·점주 다 털렸다… CU 해킹 에 4만 8000명 개인정보 유출",
      "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2323561",
@@ -28,19 +34,31 @@
      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=92346",
      "t": "2026-12-28T14:18:00+09:00",
      "by": "industrynews.co.kr"
-    },
-    {
-     "title": "CU, 투썸플레이스서 해킹 으로 개인정보 유출",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95910",
-     "t": "2026-12-28T14:06:00+09:00",
-     "by": "seouleconews.com"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 56,
+   "count": 55,
    "items": [
+    {
+     "title": "협력사 '뒷문'통한 해킹 횡행...삼성전자도 보안 뚫린 제휴사 '접속 인증...",
+     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294889",
+     "t": "2026-12-28T15:16:00+09:00",
+     "by": "goodkyung.com"
+    },
+    {
+     "title": "프랑스 AI 스타트업 미스트랄AI 해킹 피해…인증 정보 탈취 당해",
+     "link": "https://biz.chosun.com/it-science/ict/2026/12/28/OLRUUWGQJVG3VJKCKCPDDI6X4I/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-28T15:07:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "[자막뉴스] 성탄절 연휴 덮친 'AI 해킹 ' 공포…아시아 곳곳 은행도 정부...",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912268&plink=ORI&cooper=NAVER",
+     "t": "2026-12-28T15:06:00+09:00",
+     "by": "sbs.co.kr"
+    },
     {
      "title": "양자컴퓨터 해킹 대비…\"금융권 암호체계 대전환\"",
      "link": "https://www.asiatime.co.kr/article/20261228500103",
@@ -52,67 +70,31 @@
      "link": "https://biz.chosun.com/it-science/ict/2026/12/28/DYMT23DGJBCXBOZBG6JKLWCWRY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
      "t": "2026-12-28T15:02:00+09:00",
      "by": "biz.chosun.com"
-    },
-    {
-     "title": "\"양자컴퓨터 해킹, 지금 대비해야\"…금융 공동망·인증서 PQC 전환",
-     "link": "https://news.bizwatch.co.kr/article/finance/2026/12/28/0018",
-     "t": "2026-12-28T15:00:00+09:00",
-     "by": "bizwatch.co.kr"
-    },
-    {
-     "title": "‘양자 해킹’ 대비 나선 금융권…금융공동망부터 PQC 입힌다",
-     "link": "https://www.dt.co.kr/article/12102636?ref=naver",
-     "t": "2026-12-28T15:00:00+09:00",
-     "by": "dt.co.kr"
-    },
-    {
-     "title": "금융당국, 코인 상장심사에 '양자 해킹' 대응력 반영…법제화 추진",
-     "link": "https://www.news1.kr/finance/general-finance/6400128",
-     "t": "2026-12-28T15:00:00+09:00",
-     "by": "news1.kr"
-    }
-   ]
-  },
-  {
-   "name": "반도체",
-   "count": 31,
-   "items": [
-    {
-     "title": "내년 반도체 수출 6700억달러 육박…삼성·SK, HBM4E로 호황 이어간다",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331519",
-     "t": "2026-12-28T14:58:00+09:00",
-     "by": "pointdaily.co.kr"
-    },
-    {
-     "title": "\"내년 반도체만 좋다\"...철강·석화·자동차·건설 기상도 '흐림'",
-     "link": "http://www.nongaek.com/news/articleView.html?idxno=98057",
-     "t": "2026-12-28T14:48:00+09:00",
-     "by": "nongaek.com"
-    },
-    {
-     "title": "오락가락하더니 반도체 법 ‘묵인’…살얼음판 놓인 AI주 [딥시그널]",
-     "link": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612280091&t=NNv",
-     "t": "2026-12-28T14:41:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "반도체 넘어 골목까지…용인시, 지역 경제 성장의 폭 넓힌다",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7200826",
-     "t": "2026-12-28T14:36:00+09:00",
-     "by": "weekly.hankooki.com"
-    },
-    {
-     "title": "트럼프, 대중 수출통제 법안 서명 안해도 반도체 불확실성 국면 불가피",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148955",
-     "t": "2026-12-28T14:14:00+09:00",
-     "by": "opinionnews.co.kr"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 24,
+   "count": 26,
    "items": [
+    {
+     "title": "협력사 '뒷문'통한 해킹 횡행...삼성전자도 보안 뚫린 제휴사 '접속 인증...",
+     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294889",
+     "t": "2026-12-28T15:16:00+09:00",
+     "by": "goodkyung.com"
+    },
+    {
+     "title": "양자 컴퓨터 '보안 위협' 대비…금융권 'PQC 로드맵' 마련",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231731",
+     "t": "2026-12-28T15:08:00+09:00",
+     "by": "youthdaily.co.kr"
+    },
+    {
+     "title": "클루커스 뚫리고 이틀 뒤 삼성도 뚫렸다…클라우드 보안 도마",
+     "link": "https://www.newsis.com/view/NISX20261228_0003925772",
+     "t": "2026-12-28T15:03:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "양자컴퓨터 보안 위협 커진다…금융권 PQC 전환 추진",
      "link": "https://www.kukinews.com/article/view/kuk202612280060?mtm_campaign=naver",
@@ -124,31 +106,55 @@
      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908258",
      "t": "2026-12-28T15:00:00+09:00",
      "by": "newsworks.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 24,
+   "items": [
+    {
+     "title": "반도체 다음 주도주는… 신영증권 'AI 활용처·데이터센터' 지목",
+     "link": "https://www.asiatime.co.kr/article/20261228500363",
+     "t": "2026-12-28T15:16:00+09:00",
+     "by": "asiatime.co.kr"
     },
     {
-     "title": "금융당국, 양자컴퓨터發 보안 위협 대응…전 금융권 PQC 전환 추진",
-     "link": "https://www.newsis.com/view/NISX20261228_0003925970",
-     "t": "2026-12-28T15:00:00+09:00",
-     "by": "newsis.com"
+     "title": "내년 산업 기상도, 반도체만 '맑음'…자동차·철강·석화 '흐림'",
+     "link": "https://www.nocutnews.co.kr/news/6627961?utm_source=naver&utm_medium=article&utm_campaign=20261228151104",
+     "t": "2026-12-28T15:12:00+09:00",
+     "by": "nocutnews.co.kr"
     },
     {
-     "title": "[한국정보공학기술사 보안 을 論하다–54] 속도를 줄이지 않는 보안 : 멈추...",
-     "link": "https://www.boannews.com/news/articleView.html?idxno=148269",
-     "t": "2026-12-28T14:56:00+09:00",
-     "by": "boannews.com"
+     "title": "미중 반도체 ·희토류 통제, 고심 깊은 한국 산 업계",
+     "link": "https://www.sidae.com/article/2026122814330956163",
+     "t": "2026-12-28T15:11:00+09:00",
+     "by": "sidae.com"
     },
     {
-     "title": "이글루 1만5420원…보안 운영용 AI 플랫폼 사업화 추진",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=248173",
-     "t": "2026-12-28T14:52:00+09:00",
-     "by": "job-post.co.kr"
+     "title": "[산업 직썰] K디스플레이, 반도체 호황 역설 넘어 내년 OLED 기술패권 승...",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=158654",
+     "t": "2026-12-28T15:10:00+09:00",
+     "by": "ziksir.com"
+    },
+    {
+     "title": "내년 반도체 수출 6700억달러 육박…삼성·SK, HBM4E로 호황 이어간다",
+     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331519",
+     "t": "2026-12-28T14:58:00+09:00",
+     "by": "pointdaily.co.kr"
     }
    ]
   },
   {
    "name": "SK하이닉스",
-   "count": 14,
+   "count": 15,
    "items": [
+    {
+     "title": "SK하이닉스, AI 메모리 수요 변화에 선제 대응… HBM4E 8단 조기 양산",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365168",
+     "t": "2026-12-28T15:14:00+09:00",
+     "by": "biztribune.co.kr"
+    },
     {
      "title": "\"SK하이닉스, HBM4E 양산 돌입으로 메모리 3사 경쟁 치열 전망\"...블룸버...",
      "link": "http://www.beyondpost.co.kr/view.php?ud=2026122814473914642aaae0046f_30",
@@ -172,19 +178,19 @@
      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455413",
      "t": "2026-12-28T14:34:00+09:00",
      "by": "businesspost.co.kr"
-    },
-    {
-     "title": "HBM4E 앞당긴 SK하이닉스…공급난 속 치열해진 1위 수성전",
-     "link": "https://www.dailian.co.kr/news/view/1732674/?sc=Naver",
-     "t": "2026-12-28T14:10:00+09:00",
-     "by": "dailian.co.kr"
     }
    ]
   },
   {
    "name": "금융권",
-   "count": 15,
+   "count": 16,
    "items": [
+    {
+     "title": "양자 컴퓨터 '보안 위협' 대비…금융권 'PQC 로드맵' 마련",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231731",
+     "t": "2026-12-28T15:08:00+09:00",
+     "by": "youthdaily.co.kr"
+    },
     {
      "title": "양자컴퓨터 해킹 대비…\"금융권 암호체계 대전환\"",
      "link": "https://www.asiatime.co.kr/article/20261228500103",
@@ -208,12 +214,6 @@
      "link": "https://www.newsway.co.kr/news/view?ud=2026122814235974863",
      "t": "2026-12-28T15:02:00+09:00",
      "by": "newsway.co.kr"
-    },
-    {
-     "title": "양자컴퓨터 보안 위협 커진다…금융권 PQC 전환 추진",
-     "link": "https://www.kukinews.com/article/view/kuk202612280060?mtm_campaign=naver",
-     "t": "2026-12-28T15:02:00+09:00",
-     "by": "kukinews.com"
     }
    ]
   }

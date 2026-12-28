@@ -1,15 +1,15 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-28 15:00 (한국 시간)
+갱신: 2026-12-28 15:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 44건) · 많이 다룬 방향: 절약, 방법, 주의, 추천
-- **김장** (계절 살림, 기사 21건)
+- **난방** (계절 살림, 기사 45건) · 많이 다룬 방향: 절약, 방법, 주의, 추천
+- **김장** (계절 살림, 기사 22건)
 - **보일러** (계절 살림, 기사 21건) · 많이 다룬 방향: 절약, 방법
 - **전기요금** (생활비·절약, 기사 8건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의, 방법
 - **정리** (정리·수납, 기사 5건) · 많이 다룬 방향: 방법
 - **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 추천
+- **가습기** (계절 살림, 기사 3건) · 많이 다룬 방향: 주의
 - **신혼집** (인테리어·가구, 기사 3건)
-- **가습기** (계절 살림, 기사 2건)
 - **결로** (청소·세탁, 기사 2건)
 - **관리비** (생활비·절약, 기사 2건)
 - **다이소** (주방·생활용품, 기사 2건)
@@ -33,6 +33,10 @@
 - 할인행사: 블프, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 세종 사랑의열매, 월동 난방 비 1억 2980만원 지원 (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=366113
+- 가습기 살균제 사망자 위자료 3억→4억원…피해자 가족 정신적 고통도 배... (joongang.co.kr) https://www.joongang.co.kr/article/25491323
+- [의료계 연말연시①]연탄·방한복· 김장 김치로 나눈 겨울 온기 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979222
+- 허태정 대전시장, 쪽방촌 4가구 찾아 겨울 안부 살펴 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3794420
 - 케이엘에이디, 라이프스타일 종합편집숍 '어멍종합상사' 론칭 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=890748
 - 강원 고성군 죽왕면 가진리, 분산에너지 특화지역 선정···110억 투입 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2508957
 - 화목보일러 작은 부주의가 큰불로... 계룡소방서 안전수칙 당부 (chungnamilbo.co.kr) http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929245
@@ -49,7 +53,3 @@
 - 명지대 사회봉사단 그린나래 난방 취약계층에 연탄 1000장 전달.. '학생... (veritas-a.com) https://www.veritas-a.com/news/articleView.html?idxno=645198
 - 가습기 살균제 사망자 위자료 4억원…손해배상 세부기준 공개 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03034006645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - [NEW YEAR'S ESSAY 2027] 양종집 뉴욕 CIA 조리예술 교수 (forbeskorea.co.kr) https://www.forbeskorea.co.kr/news/articleView.html?idxno=403132
-- [기고] 김장 후 찾아온 어깨 통증, 오십견 아닌 어깨 충돌 증후군일 수... (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=890730
-- 내 집 마련이 사치가 된 나라 (fortunekorea.co.kr) https://www.fortunekorea.co.kr/news/articleView.html?idxno=55277
-- 가습기 살균제 사망자 위자료 4억원…가족 정신적 고통도 배상 (yna.co.kr) https://www.yna.co.kr/view/AKR20261228083100001?input=1195m
-- 중문농협 고향주부모임, 김장 김치 200상자 나눔 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=334460

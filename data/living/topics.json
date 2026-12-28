@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:43:48.363252+09:00",
+ "updated": "2026-12-28T09:10:44.737414+09:00",
  "topics": [
   {
    "name": "난방",
@@ -83,12 +83,18 @@
   {
    "name": "보일러",
    "kind": "계절 살림",
-   "count": 15,
+   "count": 16,
    "angles": [
     "절약",
     "방법"
    ],
    "items": [
+    {
+     "title": "[독자 기고] 전기 보일러· 전기 온수기 효율등급 공백, 열부문 전기 화의 ...",
+     "link": "http://www.e-platform.net/news/articleView.html?idxno=108243",
+     "t": "2026-12-28T09:00:00+09:00",
+     "by": "e-platform.net"
+    },
     {
      "title": "\"보일러 얼마 틀지도 않았는데 50만원\" 고지서에 화들짝…외출모드 잘못...",
      "link": "https://view.asiae.co.kr/article/2026122808205651630",
@@ -112,19 +118,13 @@
      "link": "http://www.4th.kr/news/articleView.html?idxno=2124976",
      "t": "2026-12-27T12:46:00+09:00",
      "by": "4th.kr"
-    },
-    {
-     "title": "삼성은 보일러, LG는 건물관리···가전의 경계가 사라진다",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=646892",
-     "t": "2026-12-27T11:00:00+09:00",
-     "by": "seoulfn.com"
     }
    ]
   },
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 12,
+   "count": 11,
    "angles": [
     "절약",
     "주의"

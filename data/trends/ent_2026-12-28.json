@@ -39,7 +39,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 1,
    "hours": [
     "00:10",
@@ -52,7 +52,8 @@
     "06:08",
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
@@ -60,7 +61,7 @@
    ],
    "now": {
     "nate_pop": 2,
-    "nate_int": 5
+    "nate_int": 2
    },
    "count": 4,
    "inrank": true
@@ -96,7 +97,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 2,
    "hours": [
     "00:10",
@@ -109,15 +110,16 @@
     "06:08",
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
-    "nate_int": 2
+    "nate_pop": 4,
+    "nate_int": 3
    },
    "count": 3,
    "inrank": true
@@ -185,7 +187,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 3,
    "hours": [
     "00:10",
@@ -198,15 +200,16 @@
     "06:08",
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 19,
-    "nate_int": 21
+    "nate_pop": 22,
+    "nate_int": 20
    },
    "count": 2,
    "inrank": true
@@ -228,7 +231,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 4,
    "hours": [
     "00:10",
@@ -241,15 +244,16 @@
     "06:08",
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 27,
-    "nate_int": 22
+    "nate_pop": 28,
+    "nate_int": 33
    },
    "count": 1,
    "inrank": true
@@ -278,7 +282,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 6,
    "hours": [
     "00:10",
@@ -291,15 +295,16 @@
     "06:08",
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 18
+    "nate_pop": 21,
+    "nate_int": 17
    },
    "count": 2,
    "inrank": true
@@ -308,20 +313,27 @@
    "id": "c7",
    "title": "'재혼' 서인영, 꽃장식도 축가도 없었다…순백 웨딩드레스 입고 함박웃음",
    "titles": [
-    "'재혼' 서인영, 꽃장식도 축가도 없었다…순백 웨딩드레스 입고 함박웃음"
+    "'재혼' 서인영, 꽃장식도 축가도 없었다…순백 웨딩드레스 입고 함박웃음",
+    "서인영, 꽃도 축가도 없는 결혼식 현장…♥최지훈 곁에서 기도하는 '단아한..."
    ],
    "links": [
-    "https://news.nate.com/view/20261227n14811"
+    "https://news.nate.com/view/20261227n14811",
+    "https://news.nate.com/view/20261228n02808"
    ],
    "articles": [
     {
      "title": "'재혼' 서인영, 꽃장식도 축가도 없었다…순백 웨딩드레스 입고 함박웃음",
      "link": "https://news.nate.com/view/20261227n14811",
      "media": "스타뉴스"
+    },
+    {
+     "title": "서인영, 꽃도 축가도 없는 결혼식 현장…♥최지훈 곁에서 기도하는 '단아한...",
+     "link": "https://news.nate.com/view/20261228n02808",
+     "media": "스포츠조선"
     }
    ],
    "first": "00:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 2,
    "hours": [
     "00:10",
@@ -334,16 +346,17 @@
     "06:08",
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 23
+    "nate_int": 29
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -363,7 +376,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 7,
    "hours": [
     "00:10",
@@ -376,15 +389,16 @@
     "06:08",
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 24
+    "nate_pop": 18,
+    "nate_int": 23
    },
    "count": 1,
    "inrank": true
@@ -413,7 +427,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 8,
    "hours": [
     "00:10",
@@ -426,15 +440,15 @@
     "06:08",
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 31
+    "nate_int": 35
    },
    "count": 2,
    "inrank": true
@@ -526,7 +540,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 4,
    "hours": [
     "00:10",
@@ -539,7 +553,8 @@
     "06:08",
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
@@ -547,7 +562,7 @@
    ],
    "now": {
     "nate_pop": 7,
-    "nate_int": 7
+    "nate_int": 8
    },
    "count": 11,
    "inrank": true
@@ -569,7 +584,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 6,
    "hours": [
     "00:10",
@@ -582,14 +597,15 @@
     "06:08",
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 28
+    "nate_int": 36
    },
    "count": 1,
    "inrank": true
@@ -611,7 +627,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 12,
    "hours": [
     "00:10",
@@ -624,15 +640,16 @@
     "06:08",
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 25,
-    "nate_int": 27
+    "nate_pop": 23,
+    "nate_int": 24
    },
    "count": 1,
    "inrank": true
@@ -645,14 +662,18 @@
     "츄, '크리스마스' 일일 기상캐스터 출연 후…\"좌파\" 악플 세례",
     "류다인♥이채민, 크리스마스 데이트 포착?",
     "송혜교 임지연, 크리스마스 누구랑 보냈나 했더니…차주영 \"사랑해\"",
-    "류다인, 럽스타 딱 들켰네…♥이채민 추측에 사진 삭제"
+    "류다인, 럽스타 딱 들켰네…♥이채민 추측에 사진 삭제",
+    "탑♥나나, 얼굴도 안 가리고…크리스마스 데이트 포착 '달달한 연인'",
+    "류다인, ♥이채민과 열애 인정도 당당했는데…이번엔 '럽스타' 의혹 ..."
    ],
    "links": [
     "https://news.nate.com/view/20261227n10597",
     "https://news.nate.com/view/20261228n02358",
     "https://news.nate.com/view/20261227n03184",
     "https://news.nate.com/view/20261227n04186",
-    "https://news.nate.com/view/20261227n03086"
+    "https://news.nate.com/view/20261227n03086",
+    "https://news.nate.com/view/20261228n02084",
+    "https://news.nate.com/view/20261228n01589"
    ],
    "articles": [
     {
@@ -679,11 +700,21 @@
      "title": "류다인, 럽스타 딱 들켰네…♥이채민 추측에 사진 삭제",
      "link": "https://news.nate.com/view/20261227n03086",
      "media": "스포츠서울"
+    },
+    {
+     "title": "탑♥나나, 얼굴도 안 가리고…크리스마스 데이트 포착 '달달한 연인'",
+     "link": "https://news.nate.com/view/20261228n02084",
+     "media": "스포츠조선"
+    },
+    {
+     "title": "류다인, ♥이채민과 열애 인정도 당당했는데…이번엔 '럽스타' 의혹 ...",
+     "link": "https://news.nate.com/view/20261228n01589",
+     "media": "엑스포츠뉴스"
     }
    ],
    "first": "00:10",
-   "last": "08:43",
-   "best": 5,
+   "last": "09:10",
+   "best": 1,
    "hours": [
     "00:10",
     "01:08",
@@ -695,16 +726,18 @@
     "06:08",
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 33
+    "nate_pop": 1,
+    "nate_int": 1
    },
-   "count": 5,
+   "count": 7,
    "inrank": true
   },
   {
@@ -754,7 +787,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 11,
    "hours": [
     "00:10",
@@ -767,14 +800,15 @@
     "06:08",
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 34
+    "nate_int": 38
    },
    "count": 1,
    "inrank": true
@@ -796,7 +830,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 12,
    "hours": [
     "00:10",
@@ -809,7 +843,8 @@
     "06:08",
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
@@ -817,7 +852,7 @@
    ],
    "now": {
     "nate_pop": 26,
-    "nate_int": 30
+    "nate_int": 34
    },
    "count": 1,
    "inrank": true
@@ -846,7 +881,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 14,
    "hours": [
     "00:10",
@@ -859,14 +894,15 @@
     "06:08",
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 36
+    "nate_int": 37
    },
    "count": 2,
    "inrank": true
@@ -907,11 +943,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 41
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c19",
@@ -948,11 +982,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 43
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c20",
@@ -971,7 +1003,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 13,
    "hours": [
     "00:10",
@@ -984,15 +1016,16 @@
     "06:08",
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 25
+    "nate_pop": 27,
+    "nate_int": 28
    },
    "count": 1,
    "inrank": true
@@ -1079,7 +1112,8 @@
     "김영희, 눈물의 대상 수상 \"지독하게 외롭고 힘들었다\" (KBS 연예대상)",
     "신인상 받은 야노 시호, 얼마나 피곤했으면…'KBS 연예대상' 1부서 졸다 ...",
     "김영희, 'KBS 연예대상' 첫 대상 수상 후…\"남편이 절에서 팥 올리며 빌...",
-    "23일 만에 또…전현무 저격한 주사이모 \"KBS 제 정신이면 대상 주기 싫겠..."
+    "23일 만에 또…전현무 저격한 주사이모 \"KBS 제 정신이면 대상 주기 싫겠...",
+    "대상 품은 김영희 \"많은 축하에 눈물, 남편 생색은 재미있어\""
    ],
    "links": [
     "https://news.nate.com/view/20261227n04947",
@@ -1087,7 +1121,8 @@
     "https://news.nate.com/view/20261227n00406",
     "https://news.nate.com/view/20261227n01616",
     "https://news.nate.com/view/20261227n09573",
-    "https://news.nate.com/view/20261228n02107"
+    "https://news.nate.com/view/20261228n02107",
+    "https://news.nate.com/view/20261228n04077"
    ],
    "articles": [
     {
@@ -1119,10 +1154,15 @@
      "title": "23일 만에 또…전현무 저격한 주사이모 \"KBS 제 정신이면 대상 주기 싫겠...",
      "link": "https://news.nate.com/view/20261228n02107",
      "media": "마이데일리"
+    },
+    {
+     "title": "대상 품은 김영희 \"많은 축하에 눈물, 남편 생색은 재미있어\"",
+     "link": "https://news.nate.com/view/20261228n04077",
+     "media": "JTBC"
     }
    ],
    "first": "00:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 3,
    "hours": [
     "00:10",
@@ -1135,17 +1175,18 @@
     "06:08",
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
+    "nate_pop": 3,
     "nate_int": 4
    },
-   "count": 6,
+   "count": 7,
    "inrank": true
   },
   {
@@ -1172,8 +1213,8 @@
     }
    ],
    "first": "00:10",
-   "last": "08:43",
-   "best": 8,
+   "last": "09:10",
+   "best": 7,
    "hours": [
     "00:10",
     "01:08",
@@ -1185,7 +1226,8 @@
     "06:08",
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
@@ -1193,7 +1235,7 @@
    ],
    "now": {
     "nate_pop": 8,
-    "nate_int": 10
+    "nate_int": 7
    },
    "count": 2,
    "inrank": true
@@ -1290,7 +1332,7 @@
     }
    ],
    "first": "00:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 16,
    "hours": [
     "00:10",
@@ -1303,14 +1345,15 @@
     "06:08",
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 35
+    "nate_int": 44
    },
    "count": 1,
    "inrank": true
@@ -1555,12 +1598,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_pop": 1,
-    "nate_int": 1
-   },
+   "now": {},
    "count": 5,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c34",
@@ -1645,11 +1685,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 42
-   },
+   "now": {},
    "count": 3,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c36",
@@ -1828,11 +1866,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 46
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c41",
@@ -2089,7 +2125,7 @@
     }
    ],
    "first": "01:08",
-   "last": "08:43",
+   "last": "09:10",
    "best": 8,
    "hours": [
     "01:08",
@@ -2101,14 +2137,15 @@
     "06:08",
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 13,
+    "nate_pop": 16,
     "nate_int": 19
    },
    "count": 1,
@@ -2225,20 +2262,21 @@
     }
    ],
    "first": "07:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 3,
    "hours": [
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 3
+    "nate_pop": 6,
+    "nate_int": 5
    },
    "count": 1,
    "inrank": true
@@ -2260,20 +2298,21 @@
     }
    ],
    "first": "07:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 4,
    "hours": [
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 13
+    "nate_pop": 24,
+    "nate_int": 18
    },
    "count": 1,
    "inrank": true
@@ -2295,12 +2334,13 @@
     }
    ],
    "first": "07:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 7,
    "hours": [
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
@@ -2330,20 +2370,21 @@
     }
    ],
    "first": "07:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 10,
    "hours": [
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 11
+    "nate_pop": 13,
+    "nate_int": 12
    },
    "count": 1,
    "inrank": true
@@ -2365,19 +2406,20 @@
     }
    ],
    "first": "07:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 15,
    "hours": [
     "07:10",
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 29
+    "nate_int": 31
    },
    "count": 1,
    "inrank": true
@@ -2399,11 +2441,12 @@
     }
    ],
    "first": "08:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 8,
    "hours": [
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
@@ -2411,7 +2454,7 @@
    ],
    "now": {
     "nate_pop": 10,
-    "nate_int": 8
+    "nate_int": 10
    },
    "count": 1,
    "inrank": true
@@ -2433,18 +2476,19 @@
     }
    ],
    "first": "08:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 11,
    "hours": [
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
+    "nate_pop": 12,
     "nate_int": 15
    },
    "count": 1,
@@ -2467,11 +2511,12 @@
     }
    ],
    "first": "08:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 12,
    "hours": [
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_pop",
@@ -2479,7 +2524,7 @@
    ],
    "now": {
     "nate_pop": 14,
-    "nate_int": 14
+    "nate_int": 13
    },
    "count": 1,
    "inrank": true
@@ -2501,17 +2546,18 @@
     }
    ],
    "first": "08:10",
-   "last": "08:43",
-   "best": 41,
+   "last": "09:10",
+   "best": 32,
    "hours": [
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 44
+    "nate_int": 32
    },
    "count": 1,
    "inrank": true
@@ -2533,17 +2579,18 @@
     }
    ],
    "first": "08:10",
-   "last": "08:43",
+   "last": "09:10",
    "best": 46,
    "hours": [
     "08:10",
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 48
+    "nate_int": 47
    },
    "count": 1,
    "inrank": true
@@ -2552,30 +2599,40 @@
    "id": "c61",
    "title": "장바구니 때문에 불화설까지…김지영 \"심각한 갈등 아냐\" 해명",
    "titles": [
-    "장바구니 때문에 불화설까지…김지영 \"심각한 갈등 아냐\" 해명"
+    "장바구니 때문에 불화설까지…김지영 \"심각한 갈등 아냐\" 해명",
+    "결혼 10개월 만에 터졌다…김지영, '장바구니 불화설'에 \"심각한 갈등 아냐..."
    ],
    "links": [
-    "https://news.nate.com/view/20261228n01559"
+    "https://news.nate.com/view/20261228n01559",
+    "https://news.nate.com/view/20261228n02070"
    ],
    "articles": [
     {
      "title": "장바구니 때문에 불화설까지…김지영 \"심각한 갈등 아냐\" 해명",
      "link": "https://news.nate.com/view/20261228n01559",
      "media": "머니투데이"
+    },
+    {
+     "title": "결혼 10개월 만에 터졌다…김지영, '장바구니 불화설'에 \"심각한 갈등 아냐...",
+     "link": "https://news.nate.com/view/20261228n02070",
+     "media": "스포츠서울"
     }
    ],
    "first": "08:10",
-   "last": "08:10",
-   "best": 49,
+   "last": "09:10",
+   "best": 48,
    "hours": [
-    "08:10"
+    "08:10",
+    "09:10"
    ],
    "srcs": [
     "nate_int"
    ],
-   "now": {},
-   "count": 1,
-   "inrank": false
+   "now": {
+    "nate_int": 48
+   },
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c62",
@@ -2594,16 +2651,19 @@
     }
    ],
    "first": "08:43",
-   "last": "08:43",
-   "best": 17,
+   "last": "09:10",
+   "best": 16,
    "hours": [
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
-    "nate_pop"
+    "nate_pop",
+    "nate_int"
    ],
    "now": {
-    "nate_pop": 17
+    "nate_pop": 17,
+    "nate_int": 16
    },
    "count": 1,
    "inrank": true
@@ -2625,16 +2685,50 @@
     }
    ],
    "first": "08:43",
-   "last": "08:43",
-   "best": 49,
+   "last": "09:10",
+   "best": 42,
    "hours": [
-    "08:43"
+    "08:43",
+    "09:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 49
+    "nate_int": 42
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c64",
+   "title": "장윤정, 최근 입양으로 식구 늘었다 \"지금 아주 다복해\" (냉부)",
+   "titles": [
+    "장윤정, 최근 입양으로 식구 늘었다 \"지금 아주 다복해\" (냉부)"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261228n02013"
+   ],
+   "articles": [
+    {
+     "title": "장윤정, 최근 입양으로 식구 늘었다 \"지금 아주 다복해\" (냉부)",
+     "link": "https://news.nate.com/view/20261228n02013",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "09:10",
+   "last": "09:10",
+   "best": 11,
+   "hours": [
+    "09:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 11,
+    "nate_int": 14
    },
    "count": 1,
    "inrank": true
@@ -2728,9 +2822,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "09:10",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-28T08:43:45.182488+09:00",
+ "updated": "2026-12-28T09:10:41.423606+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

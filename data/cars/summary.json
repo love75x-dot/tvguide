@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:43:48.363252+09:00",
+ "updated": "2026-12-28T09:10:44.737414+09:00",
  "hot": [
   {
    "name": "코나",
@@ -22,6 +22,14 @@
    "count": 8,
    "prev": 101,
    "rise": -5,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "아이오닉 5",
+   "count": 3,
+   "prev": 2,
+   "rise": -39,
    "moto": false,
    "why": []
   },
@@ -50,14 +58,6 @@
    "why": []
   },
   {
-   "name": "아이오닉 5",
-   "count": 2,
-   "prev": 2,
-   "rise": -39,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "PV5",
    "count": 2,
    "prev": 32,
@@ -68,18 +68,18 @@
    ]
   },
   {
-   "name": "사이버트럭",
+   "name": "GV90",
    "count": 1,
-   "prev": 1,
-   "rise": -32,
+   "prev": 6,
+   "rise": -25,
    "moto": false,
    "why": []
   },
   {
-   "name": "EV2",
+   "name": "필랑트",
    "count": 1,
-   "prev": 1,
-   "rise": -34,
+   "prev": 3,
+   "rise": -14,
    "moto": false,
    "why": []
   }

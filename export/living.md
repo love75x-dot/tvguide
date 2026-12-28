@@ -1,10 +1,10 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-28 08:43 (한국 시간)
+갱신: 2026-12-28 09:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 36건) · 많이 다룬 방향: 절약, 방법
 - **김장** (계절 살림, 기사 16건)
-- **보일러** (계절 살림, 기사 15건) · 많이 다룬 방향: 절약, 방법
-- **전기요금** (생활비·절약, 기사 12건) · 많이 다룬 방향: 절약, 주의
+- **보일러** (계절 살림, 기사 16건) · 많이 다룬 방향: 절약, 방법
+- **전기요금** (생활비·절약, 기사 11건) · 많이 다룬 방향: 절약, 주의
 - **동파** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의, 방법
 - **관리비** (생활비·절약, 기사 3건)
 - **먼지** (청소·세탁, 기사 3건) · 많이 다룬 방향: 방법
@@ -34,6 +34,12 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- JB(주), 노후주택 에너지 효율 개선사업 앞장 따뜻한 보금자리 조 (gasnews.com) https://www.gasnews.com/news/articleView.html?idxno=128378
+- 맛없는 된장에 ‘이것’ 섞어보세요… 텁텁한 맛이 180도 달라집니다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186736
+- [독자 기고] 전기 보일러· 전기 온수기 효율등급 공백, 열부문 전기 화의 ... (e-platform.net) http://www.e-platform.net/news/articleView.html?idxno=108243
+- 고성군, 도내 최초 분산에너지 특화지역 선정… 110억 원 투입 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=331413
+- 롯데호텔앤리조트, 침구 사업 외연 확대…'해온' 차렵이불 출시 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=158555
+- 하이트진로, 서울·부산·인천 쪽방촌에 화재예방용품 전달...주민 겨울... (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=56446
 - 여주 가남읍, 의왕 이어 경기도 두 번째 분산에너지특화지역 선정 (mediagunpo.co.kr) http://www.mediagunpo.co.kr/22305
 - 폭설·한파에 유통업계 '겨울 특수'…난방가전·패딩 수요 급증 (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103927
 - JB주식회사, 주거환경 개선으로 에너지복지 실천 (ikld.kr) http://www.ikld.kr/news/articleView.html?idxno=346448
@@ -48,9 +54,3 @@
 - 박의환 대표 "멕시코 진출 발판, 에이쓰리 '미국시장 '에너지옵스' 도입... (gametoc.co.kr) https://www.gametoc.co.kr/news/articleView.html?idxno=114330
 - [Who Is ?] 이상훈 현대엘리베이터 대표이사 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455155
 - [Who Is ?] 김덕주 신세계인터내셔날 패션부문 대표이사 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=454878
-- 에이쓰리, "멕시코 테신과 '에너지옵스' 라이선스 계약했어요" (gametoc.co.kr) https://www.gametoc.co.kr/news/articleView.html?idxno=114329
-- 희망과 절망 사이, '아슬아슬한' 홈플러스 노동자 (labortoday.co.kr) https://www.labortoday.co.kr/news/articleView.html?idxno=238431
-- 가스보일러 밀어내는 히트펌프, 공공주택부터 파고든다 (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612250257445470809
-- 리모컨 건전지까지 빼던 도경완…장윤정은 냉장고만 5대, 같은 집 맞나... (sportsseoul.com) https://www.sportsseoul.com/news/read/1659034?ref=naver
-- 장윤정, 집에 냉장고 만 5대 “도씨들과 입맛 달라 안 맞아‥불판도 따로... (newsen.com) https://www.newsen.com/news_view.php?uid=202612280530241710
-- 실외기 한 대로… 삼성전자, 냉방· 난방 ·온수의 경계 허물다 (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/28/20261228032002?wlog_tag3=naver

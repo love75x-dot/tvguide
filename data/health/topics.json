@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T12:10:55.419391+09:00",
+ "updated": "2026-12-28T13:10:56.455432+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 70,
+   "count": 69,
    "angles": [
     "효능",
     "먹는 법",
@@ -89,7 +89,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 11,
+   "count": 10,
    "angles": [],
    "items": [
     {
@@ -257,6 +257,12 @@
    ],
    "items": [
     {
+     "title": "인천세종병원, 감기 후 지속되는 기침…여성 건강 위협하는 ‘골반장기...",
+     "link": "https://sports.donga.com/region/article/all/20261228/135275514/1",
+     "t": "2026-12-28T12:48:00+09:00",
+     "by": "sports.donga.com"
+    },
+    {
      "title": "[건강꿀팁] 감기와 독감 의 차이와 증상 , '병원'에 가야 하는 기준 7가지",
      "link": "https://www.wikitree.co.kr/articles/1186658",
      "t": "2026-12-27T07:10:00+09:00",
@@ -279,21 +285,23 @@
      "link": "https://www.mydaily.co.kr/page/view/2026122513222078978",
      "t": "2026-12-25T13:54:00+09:00",
      "by": "mydaily.co.kr"
-    },
-    {
-     "title": "‘나혼산’ 던, 상의 탈의한 채 맨몸 운동…겨울 감기 예방 비법",
-     "link": "http://enews.imbc.com/News/RetrieveNewsInfo/529301",
-     "t": "2026-12-25T13:26:00+09:00",
-     "by": "enews.imbc.com"
     }
    ]
   },
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 5,
-   "angles": [],
+   "count": 6,
+   "angles": [
+    "효능"
+   ],
    "items": [
+    {
+     "title": "송가인, 생일 팬미팅서 눈부신 비주얼 공개… 다이어트 효과 눈길",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468622",
+     "t": "2026-12-28T12:56:00+09:00",
+     "by": "queen.co.kr"
+    },
     {
      "title": "다이어트 도 월드클래스! 세계 최고 감독 위르겐 클롭, 무려 20kg 감량 비...",
      "link": "https://www.goal.com/kr/뉴스/a/bltaefe9aed93938628",
@@ -317,52 +325,6 @@
      "link": "https://www.hankyung.com/article/202612249815i",
      "t": "2026-12-27T06:01:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "새해 다짐은 다이어트 부터…식품업계, '작심삼일' 수요 잡기",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026122412245411467",
-     "t": "2026-12-26T08:30:00+09:00",
-     "by": "newsway.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "여가시간 운동 많이 할수록 우울증·불안장애·PTSD 위험 낮아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633831",
-     "t": "2026-12-28T07:58:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설...",
-     "link": "https://www.donga.com/news/Health/article/all/20261224/135263243/2",
-     "t": "2026-12-26T13:01:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "자살은 사회적 재난이라더니…치료저항성 우울증 지원은 사각지대",
-     "link": "https://www.news1.kr/bio/welfare-medical/6396745",
-     "t": "2026-12-26T06:00:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "우울증 유전적 소인 높을수록 심부전·당뇨병 위험도 높아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633764",
-     "t": "2026-12-25T19:38:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "루푸스 환자, 중성지방· 혈당 지수 높을수록 우울증·불안장애 동반 가...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633726",
-     "t": "2026-12-25T12:50:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -473,6 +435,40 @@
      "link": "https://www.nongmin.com/article/20261221500479",
      "t": "2026-12-25T14:36:00+09:00",
      "by": "nongmin.com"
+    }
+   ]
+  },
+  {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "여가시간 운동 많이 할수록 우울증·불안장애·PTSD 위험 낮아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633831",
+     "t": "2026-12-28T07:58:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설...",
+     "link": "https://www.donga.com/news/Health/article/all/20261224/135263243/2",
+     "t": "2026-12-26T13:01:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "자살은 사회적 재난이라더니…치료저항성 우울증 지원은 사각지대",
+     "link": "https://www.news1.kr/bio/welfare-medical/6396745",
+     "t": "2026-12-26T06:00:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "우울증 유전적 소인 높을수록 심부전·당뇨병 위험도 높아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633764",
+     "t": "2026-12-25T19:38:00+09:00",
+     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -721,28 +717,6 @@
    ]
   },
   {
-   "name": "비타민D",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "몸에 좋다던 비타민D... 과하게 섭취했다의 기준은?",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582657&class=27&grp=",
-     "t": "2026-12-28T08:15:00+09:00",
-     "by": "joseilbo.com"
-    },
-    {
-     "title": "비타민D 부족 성인 43%…20대 68.7%, 흡연자는 절반 넘어",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855115",
-     "t": "2026-12-25T12:46:00+09:00",
-     "by": "jemin.com"
-    }
-   ]
-  },
-  {
    "name": "양파",
    "kind": "식품·제철",
    "count": 2,
@@ -878,6 +852,20 @@
      "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34408",
      "t": "2026-12-28T08:58:00+09:00",
      "by": "jhealthmedia.joins.com"
+    }
+   ]
+  },
+  {
+   "name": "반신욕",
+   "kind": "운동·생활",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "‘나 혼자 산다’ 던, 반신욕+황가오리회 '면역력 관리'",
+     "link": "https://enter.etoday.co.kr/news/view/307180",
+     "t": "2026-12-25T23:10:00+09:00",
+     "by": "enter.etoday.co.kr"
     }
    ]
   }

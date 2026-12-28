@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:10:55.419391+09:00",
+ "updated": "2026-12-28T13:10:56.455432+09:00",
  "topics": [
   {
    "name": "난방",
@@ -85,12 +85,18 @@
   {
    "name": "보일러",
    "kind": "계절 살림",
-   "count": 18,
+   "count": 19,
    "angles": [
     "절약",
     "방법"
    ],
    "items": [
+    {
+     "title": "지붕 고치고 보일러 손보고…홍천 내면성당 빈첸시오의 사계절 나눔",
+     "link": "http://kor.theasian.asia/archives/427615",
+     "t": "2026-12-28T12:24:00+09:00",
+     "by": "kor.theasian.asia"
+    },
     {
      "title": "돈 아끼려 매일 눌렀는데…보일러 '외출' 버튼의 반전",
      "link": "https://www.edaily.co.kr/News/Read?newsId=02397686645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -114,23 +120,23 @@
      "link": "https://view.asiae.co.kr/article/2026122808205651630",
      "t": "2026-12-28T08:26:00+09:00",
      "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "겨울철 현명한 보일러 사용으로 난방 비 아낄 수 있어",
-     "link": "https://www.gasnews.com/news/articleView.html?idxno=128365",
-     "t": "2026-12-28T07:58:00+09:00",
-     "by": "gasnews.com"
     }
    ]
   },
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 9,
+   "count": 10,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "인천 부평구, 신재생에너지 보급으로 주민 전기요금 절감·에너지 복지...",
+     "link": "https://www.kmaeil.com/news/articleView.html?idxno=663532",
+     "t": "2026-12-28T13:10:00+09:00",
+     "by": "kmaeil.com"
+    },
     {
      "title": "[취재수첩] 갈피 못 잡는 전기요금 체계",
      "link": "https://www.hankyung.com/article/2026122741481",
@@ -154,12 +160,6 @@
      "link": "https://www.youthdaily.co.kr/news/article.html?no=231564",
      "t": "2026-12-27T08:02:00+09:00",
      "by": "youthdaily.co.kr"
-    },
-    {
-     "title": "산업용 전기요금 차등제 도입...지역은 '실망'",
-     "link": "https://news.knn.co.kr/news/article/196306",
-     "t": "2026-12-25T21:36:00+09:00",
-     "by": "knn.co.kr"
     }
    ]
   },
@@ -207,7 +207,7 @@
   {
    "name": "정리",
    "kind": "정리·수납",
-   "count": 6,
+   "count": 5,
    "angles": [
     "방법"
    ],
@@ -241,32 +241,6 @@
      "link": "https://www.wikitree.co.kr/articles/1186535",
      "t": "2026-12-26T12:38:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "관리비",
-   "kind": "생활비·절약",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "아파트 공용 관리비 대단지일수록 덜낸다",
-     "link": "https://www.kmib.co.kr/article/20261227501329",
-     "t": "2026-12-28T00:00:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "아파트 1000가구 이상 대단지, 소규모보다 공용 관리비 15.4% 낮아",
-     "link": "https://www.etoday.co.kr/news/view/2664984",
-     "t": "2026-12-26T06:02:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "[권형필 변호사의 판결일지] 관리단을 부정해도 관리비 납부 의무는 남...",
-     "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113580",
-     "t": "2026-12-25T12:14:00+09:00",
-     "by": "aptn.co.kr"
     }
    ]
   },
@@ -322,6 +296,26 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=01079126645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-26T00:02:00+09:00",
      "by": "edaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "관리비",
+   "kind": "생활비·절약",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "아파트 공용 관리비 대단지일수록 덜낸다",
+     "link": "https://www.kmib.co.kr/article/20261227501329",
+     "t": "2026-12-28T00:00:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "아파트 1000가구 이상 대단지, 소규모보다 공용 관리비 15.4% 낮아",
+     "link": "https://www.etoday.co.kr/news/view/2664984",
+     "t": "2026-12-26T06:02:00+09:00",
+     "by": "etoday.co.kr"
     }
    ]
   },

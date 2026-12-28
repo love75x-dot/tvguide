@@ -1,44 +1,44 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-28 12:10 (한국 시간)
+갱신: 2026-12-28 13:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 33곳)
-   - 도봉구, 11조9000억원 규모 경원선 철도 지하화 국가계획 반영…도시공간... https://www.job-post.co.kr/news/articleView.html?idxno=248002
-   - 홍제3구역 20년 만에 착공…서대문구, 정비사업 속도 [구청 브리프] https://www.hankyung.com/article/202612285233i
-   - 강진 반값여행, 고속도로 개통 특수 맞물려 연말 관광 활기 https://www.cnbnews.com/news/articleView.html?idxno=1030423
-2. **부동산 호재** (언론사 16곳)
-   - 재건축 추진위 승인 14일 만에…노원구, 정비사업' 속도' [구청 브리프] https://www.hankyung.com/article/202612285250i
-   - 평촌 A-17 통합 재건축 본격화… 2,875가구 랜드마크 누가 짓나 https://www.dt.co.kr/article/12102693?ref=naver
-   - [포토]서울시·전국 재건축 정비사업조합 연대 긴급 간담회 https://www.edaily.co.kr/News/Read?newsId=02820806645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+1. **도로·교통·철도 호재** (언론사 35곳)
+   - 일성건설, 매출 대비 5.72% 충청권 광역철도 공사 수주 https://www.topstarnews.net/news/articleView.html?idxno=16311792
+   - 울산 동해선 광역 전철 태화강~북울산 구간 12월 31일 개통 https://www.ksilbo.co.kr/news/articleView.html?idxno=1076240
+   - 추경호 대구 광역 시장, 기자 간담회서 민선9기 시정성과 발표...공공기관... https://www.gukjenews.com/news/articleView.html?idxno=3794275
+2. **부동산 호재** (언론사 11곳)
+   - 장암2구역 재개발 조합 감정평가법인 선정 입찰공고 https://www.arunews.com/news/articleView.html?idxno=71299
+   - 노원구 민선9기 출범 6개월…재건축 속도, 서울시 평가 '우수' http://www.babytimes.co.kr/news/articleView.html?idxno=75206
+   - 작전 우영아파트 재건축 사업 소방·정보통신공사 감리용역업체 선정 입... https://www.arunews.com/news/articleView.html?idxno=71297
 3. **정책브리핑** (언론사 1곳)
    - 조선·해운 동맹의 온기를 중소조선·연안해운으로 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795534&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 44곳)
-   - 외국인도 ‘13월의 월급 ’…국세청, 연말정산 절세 혜택 안내 https://www.dailian.co.kr/news/view/1732093/?sc=Naver
-   - 외국인 근로자도 연말정산 …기술자·원어민 교사 등 면세혜택 https://www.dt.co.kr/article/12102687?ref=naver
-   - 징계 받은 뒤 출퇴근 기록 조작해 수당 챙긴 공무원… 법원 "해임 정당... https://www.hankookilbo.com/news/article/A2026122810170002216?did=NA
-5. **투자선도지구 지정** (언론사 13곳)
-   - 양구·횡성·전주 투자선도지구 지정…8045억원 투입, 지역별 개발 계획... https://www.topstarnews.net/news/articleView.html?idxno=16311751
-   - 양구는 스포츠·횡성은 모빌리티… 지역 투자선도지구 3곳 지정 https://www.mt.co.kr/estate/2026/12/28/2026122810534540291
-   - 국토부, 양구·횡성·전주 3곳 투자선도지구 지정 https://news.bbsi.co.kr/news/articleView.html?idxno=4127367
+4. **월급·생활 속 경제** (언론사 49곳)
+   - 인천 청소업체, 노동자 임금 덜 주고 전무 월급 은 노무비로 지급 https://www.hani.co.kr/arti/area/capital/1293942.html
+   - 외국인 근로자 70만명 연말정산 4가지 혜택 챙기세요 https://www.newspim.com/news/view/20261228000610
+   - 시흥시, 지방물가 안정관리 평가 A등급…특교세 5천만 원 확보 https://www.gukjenews.com/news/articleView.html?idxno=3794268
+5. **연말정산** (언론사 18곳)
+   - 외국인 근로자 70만명 연말정산 4가지 혜택 챙기세요 https://www.newspim.com/news/view/20261228000610
+   - 더존비즈온, WEHAGO 연말정산 교육 전국 16개 지역서 진행 https://www.lawissue.co.kr/view.php?ud=202612281235556184204ead0791_12
+   - 더존비즈온, 연말정산 집중 교육 http://www.technoa.co.kr/news/articleView.html?idxno=101805
 6. **자금사정 악화** (언론사 10곳)
+   - 中企 69.6%, "올해 자금사정 악화"…내년 차입 여건 더 나빠질 것 https://news.mtn.co.kr/article/2026122810074485231
    - 중소기업 10곳 중 7곳 “올해 자금사정 악화”… 내년 자금난 더 심해진... https://www.viva100.com/article/20261228500073
    - 중소기업 69.6% “올해 자금사정 악화”…내년 전망도 부정적 https://www.etoday.co.kr/news/view/2665714
-   - 中企 69.6%, "올해 자금사정 악화"…내년 차입 여건 더 나빠질 것 https://news.mtn.co.kr/article/2026122810074485231
-7. **외국인** (언론사 19곳)
-   - 외국인 근로자도 연말정산 …기술자·원어민 교사 등 면세혜택 https://www.dt.co.kr/article/12102687?ref=naver
-   - 외국인도 ‘13월의 월급’…국세청, 연말정산 절세 혜택 안내 https://www.dailian.co.kr/news/view/1732093/?sc=Naver
-   - 외국인 '팔자'에 코스피 1% 하락…삼전닉스 동반 약세 https://www.hankyung.com/article/2026122852446
-8. **수출 바우처** (언론사 9곳)
+7. **수출 바우처** (언론사 9곳)
    - 중소기업 수출 지원 본격화…“역대 최대 3137억원 수출 바우처 개시” https://www.dt.co.kr/article/12102689?ref=naver
    - 중기부, 내년 수출 바우처 3137억원 투입…역대 최대 https://www.etoday.co.kr/news/view/2665668
    - 중기부, 수출 바우처 3137억원 역대 최대…기업 성장단계별 맞춤 지원 https://www.etnews.com/20261228000109
-9. **오피스텔** (언론사 14곳)
-   - 서울시 오피스텔 매매·전세·월세 가격도 한눈에 확인한다… 주택 정보... https://biz.chosun.com/real_estate/real_estate_general/2026/12/28/42DNCWT36VGA3LFIJKNR7CPBZA/?utm_source=naver&utm_medium=original&utm_campaign=biz
-   - 서울시, 주택공급 정보 확대…오피스텔 가격도 공개 http://www.hansbiz.co.kr/news/articleView.html?idxno=898748
-   - 서울 오피스텔 공급·시세 한눈에 본다 https://www.m-i.kr/news/articleView.html?idxno=2035771
-10. **당정 청년** (언론사 8곳)
-   - 당정, 청년 일자리 확대 총력전…청년들 “고용·창업 보호책 마련해야... https://www.etnews.com/20261228000219
-   - 당정 ‘청년 일자리 확대 총력…김민석 “정치권 함께 손 잡고 협력” https://www.seoul.co.kr/news/politics/2026/12/28/20261228500084?wlog_tag3=naver
-   - 당정 "청년 취업에 총력"…청년대표, 기초수급 제도 보완 요구 https://biz.sbs.co.kr/article_hub/20000355293?division=NAVER
+8. **코스피** (언론사 17곳)
+   - 코스피 장중 약세 지속…미국 반도체법 여파 http://www.yonhapnewstv.co.kr/news/MYH20261228121556vp0
+   - 반도체 규제 등에 코스피 약세...코스닥 상승 전환 https://www.ytn.co.kr/_ln/0102_202612281207424954
+   - 코스피 배당락 4년 만에 최대 전망…삼성전자에 코스피 200 배당락 충격 ... https://www.topstarnews.net/news/articleView.html?idxno=16311768
+9. **중소기업** (언론사 13곳)
+   - 중소기업 10곳 중 7곳 “올해 자금사정 악화됐다” https://www.busan.com/view/busan/view.php?code=2026122809594016195
+   - 중소기업 10곳 중 7곳 "올해 자금 사정 어려웠다" https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045371
+   - 중소기업 10곳 중 7곳 "올해 자금 사정 악화"…내년엔 돈 빌리기 더 어려... https://www.imaeil.com/page/view/2026122812262112388
+10. **소상공인** (언론사 12곳)
+   - 카카오뱅크, 중기부장관·금융위원장 표창 받아…소상공인 금융지원 공... http://www.bizwnews.com/news/articleView.html?idxno=156632
+   - 정부, 내년 소상공인 지원에 8조5871억원 투입…융자 공급 35% 확대 https://www.etoday.co.kr/news/view/2665634
+   - "문닫고 건강검진땐 10만원"…내년 소상공인 역대급 지원 https://www.newsis.com/view/NISX20261228_0003925373
 
 ## 신청 마감 임박
 - 강진 반값여행, 고속도로 개통 특수 맞물려 연말 관광 활기 (마감 2027-01-03) https://www.cnbnews.com/news/articleView.html?idxno=1030423
@@ -49,33 +49,33 @@
 - KB국민은행, 최고 연 4.1% 공동구매정기예금 출시…3조 한도 (마감 2027-04-01) http://www.popcornnews.net/news/articleView.html?idxno=145611
 
 ## 최근 24시간 소식
-- 한준호 임명장 수여…이재명 대통령, 신임 장관 등 9명에 임명장 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=639541
-- 오세훈, '재초환 부담금' 부과 앞두고 李정부 직격 … "참 나쁜 대통령... (newdaily.co.kr) https://www.newdaily.co.kr/site/data/html/2026/12/28/2026122850174.html
-- [은행가] 하나금융그룹, '생산적 금융 팩트북 2026' 발간 外 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=793094
-- 내년 서울 3만가구 분양 … 최대어 '디에이치 반포 124' 1801가구 첫 출격 (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=468608
-- “1330원 정말 싸” 줍줍하는 개미들 많더니…내년 환율 1200원대 간다고... (sedaily.com) https://www.sedaily.com/article/20131593?ref=naver
-- KF-21 보라매 양산 본격화…한국항공우주·한화에어로스페이스 등 방산... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16311774
-- 노령 연금 수급 자격 및 나이 기준 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16311770
-- 5대 은행장 인선 마무리…KB·신한·하나 '쇄신' 우리·NH '안정' (mediapen.com) https://www.mediapen.com/news/view/1147458
-- 급여 도 저수가인데 비 급여 까지 통제?…개원가 줄반발 (docdocdoc.co.kr) https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045874
-- 의협, 비 급여 가격 초과액 반환법 강행땐 '당연지정제' 헌법소원 (doctorsnews.co.kr) https://www.doctorsnews.co.kr/news/articleView.html?idxno=200770
-- 이 대통령 '기득권·독재' 역공…선명한 구호로 국면 전환·지지층 결집 (news1.kr) https://www.news1.kr/politics/president/6400145
-- 평촌 A-17 통합 재건축 본격화… 2,875가구 랜드마크 누가 짓나 (dt.co.kr) https://www.dt.co.kr/article/12102693?ref=naver
-- 재건축 추진위 승인 14일 만에…노원구, 정비사업' 속도' [구청 브리프] (hankyung.com) https://www.hankyung.com/article/202612285250i
-- 유일한 응급실 문 닫자… 보은군, 새해부터 응급·소아 진료 교통비 5만... (inews365.com) https://www.inews365.com/news/article.html?no=949678
-- 세종시 “금융 정책 기관 5곳 이전하면 재정·통화·금융 '원팀' 가능”…... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186933
-- ‘돼지풀 베기’ 만든 中 자원봉사자, 성인 신화 깼다…“량산 7년 뿌리... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186935
-- [위클리오늘] 금정구 소식 (12.28) (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=807008
-- ‘회원 부담금 운영’ 교직원공제회, 전북행 반발 첫 야외집회 (munhwa.com) https://www.munhwa.com/article/11641685?ref=naver
-- 李 ‘선출권력의 권한’ 또 강조… “국힘, 계엄 반성부터” 정쟁 참전 (munhwa.com) https://www.munhwa.com/article/11641681?ref=naver
-- 위미중, 제주체육고로 전환 추진…2032년 개교까지 '3대 과제' (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=430377
-- 혈우병에서는 '90% 맞는 답'이 오히려 더 위험할 수 있다 (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46534
-- 빨라지는 항암치료 시계 더욱 복잡해지는 암질심의 셈법 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172721&ref=naverpc
-- 주력 항암제 흔들리는 다케다…'프루자클라' 반전 카드될까 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172749&ref=naverpc
-- 면역항암제 빠진 2027 집중심사…칼끝은 병·의원 향했다 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172753&ref=naverpc
-- 종부세 '신규 면세' 주택 4채 중 3채는 서울, 그중 1채는 강남3구에 있다 (thescoop.co.kr) https://www.thescoop.co.kr/news/articleView.html?idxno=312782
-- CU 점주·직원 4만8469명 개인정보 유출 (munhwa.com) https://www.munhwa.com/article/11641671?ref=naver
-- "나는 이제 어떻게 살라고"…성탄절 화재로 삼남매 떠나보낸 어머니의 ... (imaeil.com) https://www.imaeil.com/page/view/2026122811301458247
-- 김한종 장성군수, 첨단3지구 반도체 클러스터·베이스볼파크 요청 (news1.kr) https://www.news1.kr/local/gwangju-jeonnam/6400221
-- 의성군, 지원금 지급시스템 자체 개발 유효상 주무관 '최우수'…적극행... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=100636
-- 중소기업 수출 지원 본격화…“역대 최대 3137억원 수출 바우처 개시” (dt.co.kr) https://www.dt.co.kr/article/12102689?ref=naver
+- 전남광주 통합 6개월… 민형배 시장, 산업 성장·민생 안정에 주력 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3461191
+- 고성군, 새해부터 산후조리비 120만 원으로 인상 (chmbc.co.kr) https://chmbc.co.kr/article/14205459
+- [28일 인천 옹진군] 2027년 서해5도 노후주택 개량사업 신청 접수 등 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261228500263
+- 고흥군, 올해 군정성과 10대 결실…우주산업 중심도시 도약 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1439298
+- 인제군, 내년 1월 1일부터 버스 요금 전면 무료 (chmbc.co.kr) https://chmbc.co.kr/article/YbFNE4DhPo4UlCw
+- LG전자, 올해 임직원 누적 봉사시간 4544시간 (hbnpress.com) https://hbnpress.com/news/view/1065586062737392
+- 엑셀에 머무는 회계·인사 실무 겨냥… 핑거, 파로스·스텔라 ERP '엑셀 ... (kr.aving.net) https://kr.aving.net/news/articleView.html?idxno=1818599
+- 전국 243곳 지방정부 중 최고점 받은 원주시 비결은 (pressian.com) https://www.pressian.com/pages/articles/2026122810564912923?utm_source=naver&utm_medium=search
+- 청년들 학생총회 몰린 날 李·한준호 임명식 사진에 신지호 "국민 이기... (imaeil.com) https://www.imaeil.com/page/view/2026122813082886468
+- 연말 장세 속 국고 금리 일부 반등…국고 3년 1.0bp↑ (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451485
+- 일성건설, 매출 대비 5.72% 충청권 광역철도 공사 수주 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16311792
+- 울산 동해선 광역 전철 태화강~북울산 구간 12월 31일 개통 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1076240
+- 코오롱글로벌, 번동 '북서울 하늘채 시그니프' 1월 658가구 공급 (fnnews.com) https://www.fnnews.com/news/202612281205063497
+- 인천 청소업체, 노동자 임금 덜 주고 전무 월급 은 노무비로 지급 (hani.co.kr) https://www.hani.co.kr/arti/area/capital/1293942.html
+- 장흥 주택 화재, 장애인 가정 세 남매의 죽음을 깊이 애도합니다 (welfarenews.net) https://www.welfarenews.net/news/articleView.html?idxno=213802
+- 백신 끝난 줄 알았더니…'화이자 공급망' 간판 달고 유한양행·파미셀 ... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=518306
+- 李대통령 지지율, 8개월 새 63.4%→28.1%…지선·인사·탄핵으로 꺾였다... (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=398910
+- [위클리오늘] 광주시, 내년부터 임신 축하금 20만 원 지급 (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=807018
+- ‘폭풍 X<옛 트위터>’로 직접 여론전…정국 돌파는 난망 (naeil.com) https://www.naeil.com/news/read/613837?ref=naver
+- 충북도, 내년 소상공인육성자금 2500억으로 25% 확대 ··· 가산 금리 는... (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1201950
+- 1월 기업경기 ‘기대 보다 우려’ (naeil.com) https://www.naeil.com/news/read/613860?ref=naver
+- [대구소식]대구보건대, 고교-대학 꿈이음 교육과정 등 (newsis.com) https://www.newsis.com/view/NISX20261228_0003925769
+- 풍산, 방산·구리 호재에도 주가 '반토막'…"반등 열쇠는 실적 회복" (g-enews.com) https://www.g-enews.com/view.php?ud=20261228130246844153ddfb15a_1
+- [진단_식품업계 ③샘표식품] 수익성 둔화 속 지배구조 개편 추진... 주주... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=522024
+- 외국인 근로자 70만명 연말정산 4가지 혜택 챙기세요 (newspim.com) https://www.newspim.com/news/view/20261228000610
+- 군인공제회 노조, 지방이전 저지 총력투쟁 출정식… 위원장 삭발 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898886
+- 추경호 대구 광역 시장, 기자 간담회서 민선9기 시정성과 발표...공공기관... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3794275
+- LG CNS 뚫고, 삼성전자 터는 ‘협력사 해킹’ (naeil.com) https://www.naeil.com/news/read/613853?ref=naver
+- 이번주 대법원장 탄핵심판 본격화 (naeil.com) https://www.naeil.com/news/read/613841?ref=naver
+- 세종시 세종전의농협, ‘사랑의 천사운동 성금·‘삼광쌀’ 전달…매월... (nongmin.com) https://www.nongmin.com/article/20261228500116

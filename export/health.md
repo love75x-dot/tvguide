@@ -1,23 +1,36 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-28 12:10 (한국 시간)
+갱신: 2026-12-28 13:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 70건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은, 부작용
+- **혈당** (질환·증상, 기사 69건) · 많이 다룬 방향: 효능, 먹는 법, 에 좋은, 부작용
 - **혈압** (질환·증상, 기사 15건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
-- **독감** (질환·증상, 기사 11건)
+- **독감** (질환·증상, 기사 10건)
 - **면역력** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법
 - **당뇨** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **감기** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은
-- **다이어트** (운동·생활, 기사 5건)
-- **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
+- **다이어트** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
 - **콜레스테롤** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용
 - **대상포진** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은
 - **대장암** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법
+- **우울증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 - **유산균** (영양제, 기사 4건) · 많이 다룬 방향: 효능
 - **고혈압** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용
 - **골다공증** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 연말 과음에 막히는 '숨길'…수면무호흡증 예방 ·관리법은 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103168
+- 영암군 '효도복지마을' 1년 성과…어르신 돌봄 만족도 4.94점 (ajunews.com) https://www.ajunews.com/view/20261228130254710
+- 김포시, 산업재해 예방 체계 강화… 고위험 사업장 집중 관리 (livesnews.com) https://www.livesnews.com/news/article.html?no=67539
+- 대웅제약·서울시, 디지털 혈당관리 시범사업…측정자 60% 공복혈당 감소 (etnews.com) https://www.etnews.com/20261228000236
+- 부모님 건강검진 챙겨드렸는데…80대 위·대장내시경 괜찮을까? [헬스&라... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122809491734344
+- 다친 적도 없는데 아프다?…일상 속 반복 동작도 위험 (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81390
+- 송가인, 생일 팬미팅서 눈부신 비주얼 공개… 다이어트 효과 눈길 (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=468622
+- 구미시, 하천재해예방사업 213억 원 투입…지방하천·소하천 7곳 정비 (kbsm.net) https://www.kbsm.net/news/view.php?idx=547711
+- 인천세종병원, 감기 후 지속되는 기침…여성 건강 위협하는 ‘골반장기... (sports.donga.com) https://sports.donga.com/region/article/all/20261228/135275514/1
+- 건강기능식품 2026년 12월 브랜드평판...유한양행, 고려은단, 일동제약 ... (energy-news.co.kr) https://www.energy-news.co.kr/news/articleView.html?idxno=230918
+- 건보공단, 건강 관리 실천하면 포인트 지급…예방형 참여지역 100곳으로... (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612280101
+- 네츄럴코어, 17년간 단백질원 26종으로 펫푸드 1292종 선봬 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=793110
+- 대웅제약, 서울시와 혈당관리 실험 마쳐...공복혈당 측정자 60.1% 수치 감... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156646
 - 마미앤대디 운영 한국 건강 식품 연구소, 대전연탄은행에 연탄 2000장 기부... (thevaluenews.co.kr) http://www.thevaluenews.co.kr/news/view.php?idx=204805
 - 안성기·최불암·안판석, 큰 별 하늘로 [2026 엔터 결산①] (newsq.co.kr) https://www.newsq.co.kr/news/articleView.html?idxno=501515
 - 대웅제약, ' 혈당 캐치9988' 성료...시민 혈당 ·생활습관 개선 확인 (doctorsnews.co.kr) https://www.doctorsnews.co.kr/news/articleView.html?idxno=200768
@@ -35,16 +48,3 @@
 - 프로피온산혈증 치료..대증요법제는 이제 그만! (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=16&nid=337151
 - [제약·바이오 Pick] 해외 허가·자체 생산·혈당관리 사업 전개 (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213714
 - [서울&] 강북구, 내년부터 65세 이상 전 구민에 대상포진 예방 접종 지원... (seouland.com) http://www.seouland.com/arti/society/society_general/25230.html
-- "하루 5000보 걸으면"…'건강생활실천지원금제' 100개 지역으로 확대 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122811001777556
-- 뇌혈관내치료의학회, 은행엽 급여 재평가 의견 제시 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=892142
-- 평택시, 뎅기열 환자 5년간 전원 해외유입… 겨울철 출국자 예방 당부 (eroun.net) https://www.eroun.net/news/articleView.html?idxno=100669
-- 여주시보건소, 한파 취약계층 건강관리 강화 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2035761
-- 햄·소시지 대신 닭고기·생선 먹으면…암 사망 위험 뚝 (mk.co.kr) https://www.mk.co.kr/article/12244033
-- [건강백과] 팔을 올릴 때 어깨가 걸리는 느낌, 어깨충돌증후군 원인과 ... (dhnews.co.kr) https://dhnews.co.kr/news/view/1065579672947767
-- 건보공단, 건강생활실천지원금제 '예방형' 100개 지역으로 확대 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309329
-- "한국인 21만명 건강정보 개방" 만성 질환 맞춤형 연구, 속도 낼까 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/28/2026122811045772081
-- 추운 겨울 구강 건강으로 전한 '온기'…강남성모치과, 부산 중구 어르신... (rapportian.com) https://www.rapportian.com/news/articleView.html?idxno=244156
-- 빙판길 낙상부터 갈탄 질식까지…겨울철 산업현장 숨은 위험 (dailian.co.kr) https://www.dailian.co.kr/news/view/1732611/?sc=Naver
-- 서로 영향 주고받는 당뇨와 잇몸병 (mygoyang.com) http://www.mygoyang.com/news/articleView.html?idxno=91880
-- 달력으로 매일 건강 챙긴다…에이치플러스 양지병원, 건강정보 제공 계... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02627286645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 대장내시경 안 해도 되나…대변 검사로 대장암 90% 찾아냈다 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261228110912

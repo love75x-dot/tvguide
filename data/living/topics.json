@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:08:43.747255+09:00",
+ "updated": "2026-12-28T21:08:53.187032+09:00",
  "topics": [
   {
    "name": "난방",
@@ -45,44 +45,6 @@
    ]
   },
   {
-   "name": "김장",
-   "kind": "계절 살림",
-   "count": 23,
-   "angles": [],
-   "items": [
-    {
-     "title": "경남 산청 지리산청학농협 ‘사랑의 김장 김치 나눔’",
-     "link": "https://www.nongmin.com/article/20261228500298",
-     "t": "2026-12-28T18:31:00+09:00",
-     "by": "nongmin.com"
-    },
-    {
-     "title": "주택관리공단 서울월계주공1단지, 월계종합사회복지관 겨울나기 김장 김...",
-     "link": "https://siminilbo.co.kr/news/newsview.php?ncode=1160292010989381",
-     "t": "2026-12-28T16:22:00+09:00",
-     "by": "siminilbo.co.kr"
-    },
-    {
-     "title": "롯데그룹, 김장 나누고 보육환경 개선…군 장병에 '청춘책방' 10년째",
-     "link": "https://www.hankyung.com/article/2026122849951",
-     "t": "2026-12-28T16:15:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "[의료계 연말연시①]연탄·방한복· 김장 김치로 나눈 겨울 온기",
-     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979222",
-     "t": "2026-12-28T15:10:00+09:00",
-     "by": "medicalworldnews.co.kr"
-    },
-    {
-     "title": "[기고] 김장 후 찾아온 어깨 통증, 오십견 아닌 어깨 충돌 증후군일 수...",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890730",
-     "t": "2026-12-28T14:00:00+09:00",
-     "by": "gokorea.kr"
-    }
-   ]
-  },
-  {
    "name": "보일러",
    "kind": "계절 살림",
    "count": 23,
@@ -120,6 +82,44 @@
      "link": "http://kor.theasian.asia/archives/427615",
      "t": "2026-12-28T12:24:00+09:00",
      "by": "kor.theasian.asia"
+    }
+   ]
+  },
+  {
+   "name": "김장",
+   "kind": "계절 살림",
+   "count": 22,
+   "angles": [],
+   "items": [
+    {
+     "title": "경남 산청 지리산청학농협 ‘사랑의 김장 김치 나눔’",
+     "link": "https://www.nongmin.com/article/20261228500298",
+     "t": "2026-12-28T18:31:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "주택관리공단 서울월계주공1단지, 월계종합사회복지관 겨울나기 김장 김...",
+     "link": "https://siminilbo.co.kr/news/newsview.php?ncode=1160292010989381",
+     "t": "2026-12-28T16:22:00+09:00",
+     "by": "siminilbo.co.kr"
+    },
+    {
+     "title": "롯데그룹, 김장 나누고 보육환경 개선…군 장병에 '청춘책방' 10년째",
+     "link": "https://www.hankyung.com/article/2026122849951",
+     "t": "2026-12-28T16:15:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "[의료계 연말연시①]연탄·방한복· 김장 김치로 나눈 겨울 온기",
+     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979222",
+     "t": "2026-12-28T15:10:00+09:00",
+     "by": "medicalworldnews.co.kr"
+    },
+    {
+     "title": "[기고] 김장 후 찾아온 어깨 통증, 오십견 아닌 어깨 충돌 증후군일 수...",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890730",
+     "t": "2026-12-28T14:00:00+09:00",
+     "by": "gokorea.kr"
     }
    ]
   },
@@ -328,9 +328,15 @@
   {
    "name": "결로",
    "kind": "청소·세탁",
-   "count": 3,
+   "count": 4,
    "angles": [],
    "items": [
+    {
+     "title": "사과 운송 중 결로 예측한다…경북과학대, 스마트 포장 현장 실증",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04624806645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-28T20:28:00+09:00",
+     "by": "edaily.co.kr"
+    },
     {
      "title": "1인가구 겨울철 불청객 '결로· 곰팡이 '…건강부터 보증금까지 위협",
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=106017",
@@ -374,35 +380,6 @@
      "link": "https://www.etoday.co.kr/news/view/2664984",
      "t": "2026-12-26T06:02:00+09:00",
      "by": "etoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "먼지",
-   "kind": "청소·세탁",
-   "count": 3,
-   "angles": [
-    "방법",
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "[위키 꿀팁 ] 냉장고 뒤 세정제 분무는 위험, ' 청소 기' 노즐로 마른 먼지...",
-     "link": "https://www.wikitree.co.kr/articles/1187078",
-     "t": "2026-12-28T19:12:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[위키 꿀팁 ] 겨울 블라인드 청소 법, '극세사' 먼지 닦는 순서와 물세척 ...",
-     "link": "https://www.wikitree.co.kr/articles/1186451",
-     "t": "2026-12-25T22:10:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[위키 꿀팁 ] 충전 단자 먼지는 '솔'로 쓸어 보세요…수리점 가기 전 해볼...",
-     "link": "https://www.wikitree.co.kr/articles/1186437",
-     "t": "2026-12-25T20:40:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -469,6 +446,29 @@
      "link": "https://www.slist.kr/news/articleView.html?idxno=792700",
      "t": "2026-12-26T09:50:00+09:00",
      "by": "slist.kr"
+    }
+   ]
+  },
+  {
+   "name": "먼지",
+   "kind": "청소·세탁",
+   "count": 2,
+   "angles": [
+    "방법",
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "[위키 꿀팁 ] 냉장고 뒤 세정제 분무는 위험, ' 청소 기' 노즐로 마른 먼지...",
+     "link": "https://www.wikitree.co.kr/articles/1187078",
+     "t": "2026-12-28T19:12:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[위키 꿀팁 ] 겨울 블라인드 청소 법, '극세사' 먼지 닦는 순서와 물세척 ...",
+     "link": "https://www.wikitree.co.kr/articles/1186451",
+     "t": "2026-12-25T22:10:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },

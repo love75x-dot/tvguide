@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-28T20:08:43.747255+09:00",
+ "updated": "2026-12-28T21:08:53.187032+09:00",
  "hot": [
   {
    "name": "렉스턴",
-   "count": 8,
+   "count": 9,
    "prev": 102,
    "rise": 28,
    "moto": false,
@@ -20,6 +20,16 @@
    "why": []
   },
   {
+   "name": "필랑트",
+   "count": 7,
+   "prev": 3,
+   "rise": -14,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
+  },
+  {
    "name": "스포티지",
    "count": 7,
    "prev": 0,
@@ -28,10 +38,10 @@
    "why": []
   },
   {
-   "name": "필랑트",
-   "count": 6,
-   "prev": 3,
-   "rise": -14,
+   "name": "싼타페",
+   "count": 4,
+   "prev": 14,
+   "rise": -47,
    "moto": false,
    "why": [
     "판매 1위"
@@ -48,10 +58,10 @@
    ]
   },
   {
-   "name": "싼타페",
+   "name": "GV90",
    "count": 3,
-   "prev": 14,
-   "rise": -47,
+   "prev": 6,
+   "rise": -25,
    "moto": false,
    "why": [
     "판매 1위"
@@ -64,16 +74,6 @@
    "rise": 0,
    "moto": false,
    "why": []
-  },
-  {
-   "name": "GV90",
-   "count": 2,
-   "prev": 6,
-   "rise": -25,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
   },
   {
    "name": "셀토스",

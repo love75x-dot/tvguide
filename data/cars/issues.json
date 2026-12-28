@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-28T20:08:43.747255+09:00",
+ "updated": "2026-12-28T21:08:53.187032+09:00",
  "car": [
   {
    "name": "자율주행",
-   "count": 74,
+   "count": 73,
    "items": [
     {
      "title": "[비즈투데이] 카카오모빌리티, 서울시 자율주행 사업 재선정",
@@ -39,8 +39,14 @@
   },
   {
    "name": "현대차",
-   "count": 33,
+   "count": 34,
    "items": [
+    {
+     "title": "비야디 “도심 주행 보조 공짜”…과금 부담 커지는 현대차",
+     "link": "https://www.khan.co.kr/article/202612282048025",
+     "t": "2026-12-28T20:48:00+09:00",
+     "by": "khan.co.kr"
+    },
     {
      "title": "[車업계 이모저모] 글로벌 안전 평가 휩쓴 현대차 그룹·폭스바겐…BYD는...",
      "link": "http://www.bizwnews.com/news/articleView.html?idxno=156733",
@@ -64,12 +70,6 @@
      "link": "http://www.srtimes.kr/news/articleView.html?idxno=221487",
      "t": "2026-12-28T18:24:00+09:00",
      "by": "srtimes.kr"
-    },
-    {
-     "title": "[마포나루의 아침] 현대차의 오늘을 보는 어제의 시선",
-     "link": "https://www.g-enews.com/view.php?ud=202612281408018941112616b072_1",
-     "t": "2026-12-28T18:00:00+09:00",
-     "by": "g-enews.com"
     }
    ]
   },
@@ -147,7 +147,7 @@
   },
   {
    "name": "로봇",
-   "count": 22,
+   "count": 21,
    "items": [
     {
      "title": "새만금, 피지컬 AI· 자율주행 ·로봇이 작동하는 도시로…AI 특화 시범도...",
@@ -221,7 +221,7 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 24,
+   "count": 23,
    "items": [
     {
      "title": "배달 오토바이 출입 막는 ‘천룡인 아파트’ 전국 263곳… 서울 강남권...",

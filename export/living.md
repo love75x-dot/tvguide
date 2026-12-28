@@ -1,20 +1,20 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-28 20:08 (한국 시간)
+갱신: 2026-12-28 21:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 49건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
-- **김장** (계절 살림, 기사 23건)
 - **보일러** (계절 살림, 기사 23건) · 많이 다룬 방향: 절약, 방법
+- **김장** (계절 살림, 기사 22건)
 - **가습기** (계절 살림, 기사 10건) · 많이 다룬 방향: 주의
 - **전기요금** (생활비·절약, 기사 7건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 5건) · 많이 다룬 방향: 주의, 방법
 - **생활비** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약, 추천
 - **정리** (정리·수납, 기사 5건) · 많이 다룬 방향: 방법
-- **결로** (청소·세탁, 기사 3건)
+- **결로** (청소·세탁, 기사 4건)
 - **관리비** (생활비·절약, 기사 3건)
-- **먼지** (청소·세탁, 기사 3건) · 많이 다룬 방향: 방법, 주의
 - **신혼집** (인테리어·가구, 기사 3건)
 - **다이소** (주방·생활용품, 기사 2건)
 - **대청소** (청소·세탁, 기사 2건)
+- **먼지** (청소·세탁, 기사 2건) · 많이 다룬 방향: 방법, 주의
 - **고물가** (생활비·절약, 기사 1건) · 많이 다룬 방향: 추천
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
@@ -33,6 +33,9 @@
 - 할인행사: 블프, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 발에 가글을 부어보세요… 생활의 지혜가 따로 없네요 [위키 꿀팁 ] (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186744
+- 환경산업기술원 노조, 충남 이전 결정 반발···"집적 배치 원칙 어긋나... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2509365
+- 사과 운송 중 결로 예측한다…경북과학대, 스마트 포장 현장 실증 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04624806645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 허태정 대전시장, 동구 쪽방촌 방문···방한용품 전달과 안부 살펴 (paxetv.com) http://www.paxetv.com/news/articleView.html?idxno=290473
 - 실외기 한 대로 냉 난방 ·온수 끝…'탈탄소 대안' 히트펌프 도입 속도 (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238712
 - 국립목포해양대, 김장김치 180여 상자 지역 복지시설에 지원 (betanews.net) https://www.betanews.net/article/view/beta202612280102
@@ -50,6 +53,3 @@
 - 충남도, 겨울철 재난 대응 강화 취약지역 610곳 집중 관리 (breaknews.com) http://www.breaknews.com/1264632
 - 롯데호텔앤리조트, 일체형 순면 차렵이불 선보여… 올해 1~11월 베딩 매... (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=20261228163447461207f28b58b8_12
 - 충남도, 겨울철 대설·한파·호우 선제 대응..재해우려지역 610곳 집중 관... (idjnews.kr) https://www.idjnews.kr/news/articleView.html?idxno=304941
-- '고대앞마을'이 디자인 실험실로… 고려대 대학원생들, 지역 생활문제 ... (lkp.news) http://www.lkp.news/news/articleView.html?idxno=87686
-- 롯데호텔앤리조트, 100수 순면 차렵이불로 침구 시장 공략 (finomy.com) http://www.finomy.com/news/articleView.html?idxno=271221
-- [에너지논단] 석탄발전 폐지 및 지원 로드맵을 보고 (energy-news.co.kr) https://www.energy-news.co.kr/news/articleView.html?idxno=230939

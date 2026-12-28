@@ -1,18 +1,18 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-29 04:08 (한국 시간)
+갱신: 2026-12-29 05:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **이강인** (축구, 기사 70건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과, 부상
+- **이강인** (축구, 기사 71건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과, 부상
 - **손흥민** (축구, 기사 58건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **김민재** (축구, 기사 56건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
-- **신유빈** (기타 종목, 기사 43건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
+- **신유빈** (기타 종목, 기사 47건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
 - **이정현** (농구, 기사 43건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
 - **K리그** (축구, 기사 40건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과, 부상
 - **김연경** (배구, 기사 26건) · 많이 다룬 방향: 대표팀
 - **오현규** (축구, 기사 16건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
+- **안세영** (기타 종목, 기사 15건) · 많이 다룬 방향: 경기 결과
 - **피겨** (기타 종목, 기사 15건) · 많이 다룬 방향: 대표팀
-- **안세영** (기타 종목, 기사 14건) · 많이 다룬 방향: 경기 결과
+- **이정후** (야구, 기사 14건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **V리그** (배구, 기사 13건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
-- **이정후** (야구, 기사 13건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **KBL** (농구, 기사 11건) · 많이 다룬 방향: 경기 결과
 - **김길리** (기타 종목, 기사 10건)
 - **김우진** (기타 종목, 기사 9건) · 많이 다룬 방향: 경기 결과, 부상
@@ -38,12 +38,29 @@
    - [오피셜] '김연경의 언니' 황연주, 공식 은퇴식 치른다... 31일 도로공사... https://www.starnewskorea.com/sports/2026/12/29/2026122821193524768
    - [오피셜] 여자배구 현대건설, 2026년 마지막 날 '꽃사슴' 황연주 은퇴식... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553820478
    - 여자 프로배구 현대건설, 31일 수원 홈경기서 '기록의 여왕' 황연주 공식... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437227
-6. **신유빈** (언론사 19곳)
-   - 신유빈 "올해는 8점…내년에는 부상없이 결승까지" http://www.yonhapnewstv.co.kr/news/MYH20261228233419VBA
-   - ‘어깨 투혼’ 신유빈 홀로 2승… 대한항공, 종합탁구선수권 여자 단체... https://sports.khan.co.kr/article/202612282319003?pt=nv
-   - 신유빈 앞세운 대한항공, 종합탁구 여자 단체전 2연패 https://news.sbs.co.kr/news/endPage.do?news_id=N1008913376&plink=ORI&cooper=NAVER
+6. **신유빈** (언론사 20곳)
+   - 탁구 신유빈 “올해는 10점 만점에 8점… 단식, 한 단계 높은 결승 무대... https://www.seoul.co.kr/news/sport/table-tennis/2026/12/29/20261229034001?wlog_tag3=naver
+   - 대한항공, 종합탁구 단체전 2연속 정상… 신유빈 2승·박가현이 끝냈다 https://www.jemin.com/news/articleView.html?idxno=855889
+   - 신유빈 의 소름돋는 배짱 "기자님, 재미있었죠? 저도요" 벼랑 끝에서 웃... https://www.nocutnews.co.kr/news/6628205?utm_source=naver&utm_medium=article&utm_campaign=20261229045611
 
 ## 최근 24시간 스포츠 소식
+- 설원의 요정 최가온, 亞 호령한 남녀농구, 압도적 위용 안세영, 왕조 부... (seoul.co.kr) https://www.seoul.co.kr/news/sport/2026/12/29/20261229034002?wlog_tag3=naver
+- 탁구 신유빈 “올해는 10점 만점에 8점… 단식, 한 단계 높은 결승 무대... (seoul.co.kr) https://www.seoul.co.kr/news/sport/table-tennis/2026/12/29/20261229034001?wlog_tag3=naver
+- 대한항공, 종합탁구 단체전 2연속 정상… 신유빈 2승·박가현이 끝냈다 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855889
+- 16회 지방행정의 달인 시상식 (seoul.co.kr) https://www.seoul.co.kr/news/society/2026/12/29/20261229024002?wlog_tag3=naver
+- "아마 오늘이 나의 마지막 경기 다" 역대 최고 미드필더의 슬픈 작별 인... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102954
+- [2026년 대구·경북 10대 뉴스]행정통합 진통부터 삼성 라이온즈 우승까... (newsis.com) https://www.newsis.com/view/NISX20261228_0003926012
+- [인터뷰]심성민 비타콘 PD "따뜻하고 다정한데 재밌는 걸 만들죠" (newsis.com) https://www.newsis.com/view/NISX20261228_0003926447
+- '김도영 유격수 전환'이 불러올 나비효과?…KIA, 박민 내주고도 풍부한... (xportsnews.com) https://www.xportsnews.com/article/2233122
+- 신유빈 의 소름돋는 배짱 "기자님, 재미있었죠? 저도요" 벼랑 끝에서 웃... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6628205?utm_source=naver&utm_medium=article&utm_campaign=20261229045611
+- [오피셜] 황희찬의 부활, 분데스리가 데뷔골로 12월의 골 수상… 함부르... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315288
+- ‘전역모 삐딱하게 쓴 채 인증샷’ 논란 이후로 입지 좁아졌다, 기회 못... (goal.com) https://www.goal.com/kr/뉴스/a/blt4379565bfb72c52b
+- 초대박 ' FA + FA · FA · FA · FA ' 5명→ KBO 최강 센터라인 마침내 구축, 두산 왕... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/29/2026122800072075899
+- 이정후 , 푸르메재단에 2490만원 (donga.com) https://www.donga.com/news/People/article/all/20261229/135280049/2
+- [오피셜] 이정효 축구에 정호연이 빠질 수 있나… 수원, 우승 이끈 '중원... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315287
+- '부상' 5번, '아픔' 10번 언급한 신유빈 … "살아 있으니 괜찮다, 이젠 나... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122816190001807?did=NA
+- 붙잡아 놓고 반년간 고작 75분 기용… 무리뉴 체제서 설 자리 좁아진 레... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315286
+- 맨체스터 유나이티드, 이강인의 아틀레티코와 충돌...'2005년생 LB' 영입... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102955
 - [오피셜] 드디어 공식발표! 안세영 또또 대기록 정조준→인도 오픈 1번... (xportsnews.com) https://www.xportsnews.com/article/2232990
 - 11 경기 째 무승 ‘EPL 최하위’ 입스위치, ‘비엘사 사단’ 코르베란 감... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612290333003?pt=nv
 - '韓 에이스' 이강인 절호의 찬스! 아시안컵 연기→1월 대표팀 차출 피했... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122823355376903
@@ -57,20 +74,3 @@
 - ' 쇼트트랙 2관왕' 김길리, 경기도체육상 대상… 추미애 "체육인 지원 확... (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94788
 - 경성대 학생총회, 대법원장 탄핵소추안 규탄 결의안 채택…97.48% 찬성 (newsis.com) https://www.newsis.com/view/NISX20261228_0003926166
 - “‘호주 국대 감독’ 사표 낸 포포비치, 울산 오려나봐” (sports.khan.co.kr) https://sports.khan.co.kr/article/202612290220006?pt=nv
-- " 김민재 연봉 정당화하기는 어렵다"…경기력 좋아졌는데도 냉정한 평가... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701668
-- '축구의 신' 메시도 여태 못 받은 상이 있었다니! 네이마르도 호나우지... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027292
-- 대구·경북 대학생 1만여명 '대법원장 탄핵소추 규탄' 결의 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=566188
-- bhc, 치킨 1만5000마리의 온기... 야구·축구·골프 아우르는 스포츠 ESG... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=327033
-- KIA는 '검증된 경쟁력', 롯데는 '불확실한 가능성'에 투자했다…'외인 4... (xportsnews.com) https://www.xportsnews.com/article/2233116
-- '월투파서 안세영 제쳤다' 日 배드민턴 요정 세리머니 확 바꿨네!…미야... (xportsnews.com) https://www.xportsnews.com/article/2233108
-- '김연아 판정 의문 제기한 은사의 별세' 日 아사다 마오, 비통한 심정 "... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/29/2026122822372746529
-- ‘오현규 프리미어리그 입성’ 현실이 될까? “브라이튼이 영입 제안, ... (goal.com) https://www.goal.com/kr/뉴스/a/blt241647a53408a4ae
-- [인터뷰]'세징야의 대구'에서 '세징야가 있는 대구'로…왼발잡이 원하는... (sportschosun.com) https://www.sportschosun.com/football/2026-12-28/202612290100162740012198
-- '세상에' 김민재 주전 도약에도 미래 '불투명'...9개 구단 러브콜→뮌헨... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122823323936062
-- [핌 포커스] 왕빈 공백 메운 돌아온 소년 가장…김우진 부활이 반가운 ... (newspim.com) https://www.newspim.com/news/view/20261229000008
-- [오피셜] '벤투 대항마' 등장하나, 역대급 현대家 더비 예고! K리그에 또... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027209
-- 홍명보호에 무너진 日 FW, 14년 만에 입 열다…"병역 면제 걸렸던 韓 투... (xportsnews.com) https://www.xportsnews.com/article/2233015
-- 충격! 자기관리 위해 바닷물까지 마신다... 이강인 아틀레티코 동료, 호... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102953
-- ''HERE WE GO 컨펌' 이강인 5개월 만에 배신 당하나, 시메오네+아틀레티... (sportschosun.com) https://www.sportschosun.com/football/2026-12-28/202612280100163860012274
-- 절대 1강은 없다… 프로배구 남녀부 '왕좌의 게임' (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=566187
-- 수원 kt, '전반 69점 화력쇼' 앞세워 DB전 6연패 탈출… 104-75 완파하고... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437239

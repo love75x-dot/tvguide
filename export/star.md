@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-29 04:08 (한국 시간)
+갱신: 2026-12-29 05:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 하정우, ♥차정원과 결혼 후 첫 럽스타…클쓰 사진에 '좋아요' 꾸욱 (기사 1건) https://news.nate.com/view/20261228n30751
 - '이다은♥' 윤남기, 재혼 후 가슴으로 낳은 8세 딸 리은…생각만해도 ... (기사 1건) https://news.nate.com/view/20261228n30487
@@ -20,10 +20,12 @@
 - 카리나, '세계에서 가장 아름다운 얼굴' 2위…로제 8위·장원영 22위·제니... (기사 1건) https://news.nate.com/view/20261228n24527
 - 탑♥나나, 얼굴도 안 가리고…크리스마스 데이트 포착 '달달한 연인' (기사 1건) https://news.nate.com/view/20261228n02084
 - 연프서 女출연자 향해 "줘패버리고 싶다"라니…충격 발언에 누리꾼들 '갑... (기사 1건) https://news.nate.com/view/20261228n17722
-- 손범수 부친상…'공군 장교'이자 독립운동가 子 손호인, 현충원에 묻힌다 (기사 1건) https://news.nate.com/view/20261228n31495
+- '나솔' 35기 광수, 엑셀방송 출연 의혹→추가 정황까지…"女 BJ에게 수천... (기사 1건) https://news.nate.com/view/20261228n16825
 
 ## 최근 연예 기사
+- 유재석·이서진·신동엽·전현무·김구라·지석진, '2026 SBS 연예대상' 올해의 예능인 선정 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE14S0dfMnVlVGxVNExka29icmYwQVk3MUM0T1BWYUNON1FkVmVrMEFSS3V0dmhsMWprZjU5UzhRZFFpRWFBekxCM2kwaVBlYXlkRzdQc2pqT1BmeWRjMmZFLUNGUWkyc2IzWDZOV0JR?oc=5
 - 연기대상 누구 주나…넘치는 SBS·모자란 KBS·난감한 MBC [MD이슈] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE44OC1WSHEtVVM3c2NaUldwVVdhaFFjNVdYOU9hMnZDbWlBZGhvNGIwNlNpRVE4bFZUY2hYOXlRY09Ndm5qOEsyZ1Y0LVlhdTU0NklCWWJmdm9RTjlxSXJGWE1kalNyQQ?oc=5
+- 에이티즈, 오늘은 예능 대신 ‘가요대전’ 접수 (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2dmJyVEpIbzU1VlFKUzlGaVRvaWQzMkxHN3VvZXNGSjMwOFBubU1ySkJZV3A5WlplSzBNVFV2SUFuaERwM3V2M2FoNWdFWERZeDFsc1lBQmRDbHRqZzVNQlJURQ?oc=5
 - 류승룡X박해준 '정가네', 겨울 녹일 뜨거운 아날로그의 온기… 웰메이드 가족 드라마의 탄생[스한:현장](정힙) (스포츠한국) https://news.google.com/rss/articles/CBMicEFVX3lxTE50NkRUVEZ1TVlWcXFUb0FUU1ZxQThYOWt6eGxLM00wT2JuSnNVUnZhVGxsNFdkNTllNV9Ya0JkY01RMW54N09jWXVkUzFGSU1OREs0V18tR3FnUno2YUlnY04xZ21FWlpLVk8yZG15eXjSAXRBVV95cUxQY3BMaS14eVM3Uk5NQVAtczlHWE44cFEweVdFdnNCMnpDUkc4Z1JKeHNGVzRNYTUxZGNjMDExZ3BmZklwZ1NGUHJJcEVTQndtdkJheV85Yk5VODI0cUllRnl2ZTZXblZWeHJLcElLZ3NMSzBPeg?oc=5
 - 김용빈, 대구콘부터 연예대상까지 종횡무진 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RN1pEdVJBSUFOM20xakh5YVM3TDNWTmc5UVNvempQa21md2ZHWmtJclZ6WXRUX3Ewd0JXcDcxZW1VQzRscHk0UmdZdDNBR0pMaTd2cEpR?oc=5
 - 허경환 결혼과 2세 발표…'2028년 돌잔치' 적어 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XWUZMeHVnZGVuRDliN3BJNDhDTzMxSW00RkcwWktBNUNaeTNkTFkwVjhkRGNXMExkazFRR3E1dml3WnVxQTBoRlB6QQ?oc=5
@@ -51,5 +53,3 @@
 - 드라마 해리포터, 공개 일정·등장인물·시리즈 순서 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5xM3k2RlBOak41dUF6akdWU3FncUZIck40TXRiX3VBMGwyZ2xGaWoxTDBuSlFTYmZSblduVEhEUjBUSEJOczl4MVZWUmZnWGU5RUdtY1ZnS3N5Y3VTNUZFdmtVNTVPS1pzR25NQzdCeFNuUQ?oc=5
 - '고딩형사' 금동현 첫 스크린 도전…윤경호·김혜윤과 호흡 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE11bV94QTNzQndHcE1DbVdwakw1T2MxLVh1NXZWR1BoSGVWUldLRWhXeWtZb1g4bWo1RGUtc1F6dXpHa0xHTGIyek5LZk9DU2daVWhYVGRqZUxsVkpXaXRmelU5WWNsQ2FrTy1oa05B?oc=5
 - 131만 유튜버, 열애 공개 하루 만에 결별…"10세 연하 여친 바람" 주장 (뉴시스) https://news.google.com/rss/articles/CBMieEFVX3lxTFBlY2xSUlppOGJfWjFHRU5DRGxNZGRNUzlkSU12YzZUNzlLM2tIRzBLQ1RGcnU3TWJ0U1dWSXFCS2tFTldEcmdGZkMzSnpRWllTeVYxQzFCcXhqeERWc3RxYWs2eVdiRjJocWNQSjRDQTctZ3VRNUl5N9IBeEFVX3lxTFBlY2xSUlppOGJfWjFHRU5DRGxNZGRNUzlkSU12YzZUNzlLM2tIRzBLQ1RGcnU3TWJ0U1dWSXFCS2tFTldEcmdGZkMzSnpRWllTeVYxQzFCcXhqeERWc3RxYWs2eVdiRjJocWNQSjRDQTctZ3VRNUl5Nw?oc=5
-- [글로벌 뷰티] 드라마 《천천히 강렬하게》가 짚은 시장 진출의 본질… “입점은 끝이 아니라 ‘초반 7일’ 승부의 시작이다” (위런치) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZRmVSbnRGM0pvaEs4bkFwMHpZREdEU3J4YVpDaXE3Ujl1Z1I1VjdCczF2ekNtX0pTT2piSUE3YjhhV0RoWjA5Y0d1YWxjNVVQRWRxb3U4bXctb2VIbTZPS2lNNks?oc=5
-- ‘가족관계증명서’ 110회 줄거리ㆍ111회 예고 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1CLUhFSC1nQzNsSzhQcGQ4ZWJvb0RRWVdWY0tZQmVpTC1UcmRpbXRZdmk1X2JlZXFqMWsxaW43ZEJsSU1ZRXpwdk9XXzlfQmFjV3ZqMkNXRUJVZi1Qb2tYSzdwLTRfQ1N1LTJqcnIzYndFUQ?oc=5

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T04:08:42.977398+09:00",
+ "updated": "2026-12-29T05:08:48.407032+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 82,
+   "count": 80,
    "angles": [
     "효능",
     "에 좋은",
@@ -47,13 +47,19 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 11,
+   "count": 12,
    "angles": [
-    "에 좋은",
     "먹는 법",
+    "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "“천연 혈관 청소부” 밥 지어 먹으면, 혈압 낮아집니다",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/28/2026122802385.html",
+     "t": "2026-12-29T04:31:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "벽에 기대 2분 버텼더니 혈압 이 8.2 떨어졌다…270개 연구가 뒤집은 운동...",
      "link": "https://www.jemin.com/news/articleView.html?idxno=855839",
@@ -77,12 +83,6 @@
      "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119934",
      "t": "2026-12-27T14:54:00+09:00",
      "by": "ccdn.co.kr"
-    },
-    {
-     "title": "대덕구 혈압· 혈당 계 무료 대여로 만성질환 관리 지원",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201753",
-     "t": "2026-12-27T13:06:00+09:00",
-     "by": "ggilbo.com"
     }
    ]
   },
@@ -369,6 +369,40 @@
    ]
   },
   {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 4,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "걷기 실천시 최대 12만 포인트…‘예방형’ 참여지역 100곳으로 확대",
+     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979245",
+     "t": "2026-12-29T04:10:00+09:00",
+     "by": "medicalworldnews.co.kr"
+    },
+    {
+     "title": "빠르게 걷기 vs 오래 걷기… 만성질환 막는 데 더 좋은 것은?",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/28/2026122802389.html",
+     "t": "2026-12-28T18:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "아침엔 뻣뻣, 오후엔 바쁜 허리… 걷기는 언제 하는 게 좋을까 [ 건강 올...",
+     "link": "https://sports.donga.com/life/article/all/20261228/135276480/1",
+     "t": "2026-12-28T14:43:00+09:00",
+     "by": "sports.donga.com"
+    },
+    {
+     "title": "평택시민 10명 중 7명 \"운동 부족\"…걷기·운동 지원 확대",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924367",
+     "t": "2026-12-26T15:31:00+09:00",
+     "by": "newsis.com"
+    }
+   ]
+  },
+  {
    "name": "골다공증",
    "kind": "질환·증상",
    "count": 4,
@@ -525,32 +559,6 @@
      "link": "https://view.asiae.co.kr/article/2026122411055296478",
      "t": "2026-12-26T08:00:00+09:00",
      "by": "view.asiae.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "빠르게 걷기 vs 오래 걷기… 만성질환 막는 데 더 좋은 것은?",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/28/2026122802389.html",
-     "t": "2026-12-28T18:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "아침엔 뻣뻣, 오후엔 바쁜 허리… 걷기는 언제 하는 게 좋을까 [ 건강 올...",
-     "link": "https://sports.donga.com/life/article/all/20261228/135276480/1",
-     "t": "2026-12-28T14:43:00+09:00",
-     "by": "sports.donga.com"
-    },
-    {
-     "title": "평택시민 10명 중 7명 \"운동 부족\"…걷기·운동 지원 확대",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924367",
-     "t": "2026-12-26T15:31:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },

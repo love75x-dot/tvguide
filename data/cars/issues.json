@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-29T04:08:42.977398+09:00",
+ "updated": "2026-12-29T05:08:48.407032+09:00",
  "car": [
   {
    "name": "자율주행",
    "count": 72,
    "items": [
+    {
+     "title": "경기도교육청, ' 자율주행 교육 수료식·대회' 성료…특성화고 자율주행 ...",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=733593",
+     "t": "2026-12-29T04:56:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "' 자율주행 선점' 글로벌 레이스… 현대차도 추격 '가속 페달'",
+     "link": "https://www.mt.co.kr/industry/2026/12/29/2026122819520843854",
+     "t": "2026-12-29T04:10:00+09:00",
+     "by": "mt.co.kr"
+    },
     {
      "title": "카카오모빌리티, 서울시 자율주행 운송플랫폼 민간사업자 재선정",
      "link": "https://www.globale.co.kr/news/articleView.html?idxno=42516",
@@ -22,18 +34,6 @@
      "link": "https://www.donga.com/news/Economy/article/all/20261228/135279054/2",
      "t": "2026-12-29T00:31:00+09:00",
      "by": "donga.com"
-    },
-    {
-     "title": "국토부, 자율주행 실증 전국 확대… 무인 교통서비스 본격 추진",
-     "link": "http://www.ikld.kr/news/articleView.html?idxno=346501",
-     "t": "2026-12-28T22:08:00+09:00",
-     "by": "ikld.kr"
-    },
-    {
-     "title": "[C-휴머노이드①] 자율주행 택시로 출근, 드론으로 배달…'피지컬 AI'가...",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/28/2026122890280.html",
-     "t": "2026-12-28T21:38:00+09:00",
-     "by": "tvchosun.com"
     }
    ]
   },
@@ -78,6 +78,12 @@
    "count": 30,
    "items": [
     {
+     "title": "' 자율주행 선점' 글로벌 레이스… 현대차도 추격 '가속 페달'",
+     "link": "https://www.mt.co.kr/industry/2026/12/29/2026122819520843854",
+     "t": "2026-12-29T04:10:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
      "title": "[글로벌 차(車) 재편] 현대차 ·토요타·폭스바겐, 중국서 40% 급감하자 ‘...",
      "link": "https://www.g-enews.com/view.php?ud=2026122821183646292bd56fbc3c_1",
      "t": "2026-12-29T03:30:00+09:00",
@@ -100,18 +106,12 @@
      "link": "https://www.khan.co.kr/article/202612282048025",
      "t": "2026-12-28T20:48:00+09:00",
      "by": "khan.co.kr"
-    },
-    {
-     "title": "[車업계 이모저모] 글로벌 안전 평가 휩쓴 현대차 그룹·폭스바겐…BYD는...",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156733",
-     "t": "2026-12-28T19:48:00+09:00",
-     "by": "bizwnews.com"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 27,
+   "count": 25,
    "items": [
     {
      "title": "中 전기차 공세에 밀린 美 포드…독일 자동차 생산 100년 만에 접는다",
@@ -142,42 +142,6 @@
      "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065603717094230",
      "t": "2026-12-28T18:10:00+09:00",
      "by": "thedrive.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "로봇",
-   "count": 20,
-   "items": [
-    {
-     "title": "인하대 최지원 학생, '정답 궤적' 없는 로봇 AI 기술 'KISS-IMU'로 퀄컴 펠...",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=733558",
-     "t": "2026-12-28T21:28:00+09:00",
-     "by": "cstimes.com"
-    },
-    {
-     "title": "새만금, 피지컬 AI· 자율주행 ·로봇이 작동하는 도시로…AI 특화 시범도...",
-     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43457",
-     "t": "2026-12-28T18:34:00+09:00",
-     "by": "aitimes.kr"
-    },
-    {
-     "title": "현대위아, 車부품 제조도 로봇에 맡긴다",
-     "link": "https://www.sedaily.com/article/20131798?ref=naver",
-     "t": "2026-12-28T18:02:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "[단독] 현대차·기아, ‘짐꾼’부터 ‘가사도우미’까지…로봇 사업 확...",
-     "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/28/2026122880156.html",
-     "t": "2026-12-28T17:50:00+09:00",
-     "by": "dizzotv.com"
-    },
-    {
-     "title": "쇼는 끝났다…이제는 돈 버는 로봇 경쟁 [미리보는 CES 2027]",
-     "link": "https://www.sedaily.com/article/20131761?ref=naver",
-     "t": "2026-12-28T17:44:00+09:00",
-     "by": "sedaily.com"
     }
    ]
   },
@@ -214,6 +178,42 @@
      "link": "http://www.4th.kr/news/articleView.html?idxno=2125042",
      "t": "2026-12-28T17:40:00+09:00",
      "by": "4th.kr"
+    }
+   ]
+  },
+  {
+   "name": "로봇",
+   "count": 18,
+   "items": [
+    {
+     "title": "[르포]로봇 개와 놀고, AI 안경으로 통역…AI와 사는 도시 중국 선전",
+     "link": "https://www.mt.co.kr/tech/2026/12/29/2026122009385373935",
+     "t": "2026-12-29T04:20:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "인하대 최지원 학생, '정답 궤적' 없는 로봇 AI 기술 'KISS-IMU'로 퀄컴 펠...",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=733558",
+     "t": "2026-12-28T21:28:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "새만금, 피지컬 AI· 자율주행 ·로봇이 작동하는 도시로…AI 특화 시범도...",
+     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43457",
+     "t": "2026-12-28T18:34:00+09:00",
+     "by": "aitimes.kr"
+    },
+    {
+     "title": "현대위아, 車부품 제조도 로봇에 맡긴다",
+     "link": "https://www.sedaily.com/article/20131798?ref=naver",
+     "t": "2026-12-28T18:02:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "[단독] 현대차·기아, ‘짐꾼’부터 ‘가사도우미’까지…로봇 사업 확...",
+     "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/28/2026122880156.html",
+     "t": "2026-12-28T17:50:00+09:00",
+     "by": "dizzotv.com"
     }
    ]
   }

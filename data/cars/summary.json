@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-28T14:08:35.004657+09:00",
+ "updated": "2026-12-28T15:00:40.104866+09:00",
  "hot": [
   {
    "name": "GV90",
-   "count": 11,
+   "count": 10,
    "prev": 6,
    "rise": -25,
    "moto": false,
@@ -68,18 +68,20 @@
    "why": []
   },
   {
-   "name": "필랑트",
+   "name": "PV5",
    "count": 2,
-   "prev": 3,
-   "rise": -14,
+   "prev": 32,
+   "rise": -26,
    "moto": false,
-   "why": []
+   "why": [
+    "판매 1위"
+   ]
   },
   {
-   "name": "아이오닉 5",
-   "count": 2,
-   "prev": 2,
-   "rise": -8,
+   "name": "스타리아",
+   "count": 1,
+   "prev": 0,
+   "rise": -13,
    "moto": false,
    "why": []
   }

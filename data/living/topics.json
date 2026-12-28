@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:08:35.004657+09:00",
+ "updated": "2026-12-28T15:00:40.104866+09:00",
  "topics": [
   {
    "name": "난방",
@@ -85,12 +85,18 @@
   {
    "name": "보일러",
    "kind": "계절 살림",
-   "count": 20,
+   "count": 21,
    "angles": [
     "절약",
     "방법"
    ],
    "items": [
+    {
+     "title": "[숏폼] 보일러 '외출 모드'가 난방비 폭탄 주범?",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=760928",
+     "t": "2026-12-28T14:34:00+09:00",
+     "by": "newsprime.co.kr"
+    },
     {
      "title": "금왕농협-NH농촌봉사단, 보일러 교체 지원",
      "link": "https://www.ccreview.co.kr/news/articleView.html?idxno=366107",
@@ -114,12 +120,6 @@
      "link": "https://www.wikitree.co.kr/articles/1186867",
      "t": "2026-12-28T10:18:00+09:00",
      "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[독자 기고] 전기 보일러· 전기 온수기 효율등급 공백, 열부문 전기 화의 ...",
-     "link": "http://www.e-platform.net/news/articleView.html?idxno=108243",
-     "t": "2026-12-28T09:00:00+09:00",
-     "by": "e-platform.net"
     }
    ]
   },
@@ -306,6 +306,46 @@
    ]
   },
   {
+   "name": "가습기",
+   "kind": "계절 살림",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "가습기 살균제 사망자 위자료 4억원…손해배상 세부기준 공개",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03034006645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-28T14:01:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "가습기 살균제 사망자 위자료 4억원…가족 정신적 고통도 배상",
+     "link": "https://www.yna.co.kr/view/AKR20261228083100001?input=1195m",
+     "t": "2026-12-28T14:00:00+09:00",
+     "by": "yna.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "결로",
+   "kind": "청소·세탁",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "경북과학대, 농산물 결로 ·품질 저하 실시간 예측 기술 실증 성공",
+     "link": "https://www.kukinews.com/article/view/kuk202612280093?mtm_campaign=naver",
+     "t": "2026-12-28T14:14:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "경북과학대, 농산물 결로 ·품질 저하 실시간 관리 기술 현장 실증 성공",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127414",
+     "t": "2026-12-28T14:08:00+09:00",
+     "by": "bbsi.co.kr"
+    }
+   ]
+  },
+  {
    "name": "관리비",
    "kind": "생활비·절약",
    "count": 2,
@@ -388,34 +428,6 @@
    ]
   },
   {
-   "name": "가습기",
-   "kind": "계절 살림",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "가습기 살균제 사망자 위자료 4억원…손해배상 세부기준 공개",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03034006645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-28T14:01:00+09:00",
-     "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "결로",
-   "kind": "청소·세탁",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "경북과학대, 농산물 결로 ·품질 저하 실시간 관리 기술 현장 실증 성공",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127414",
-     "t": "2026-12-28T14:08:00+09:00",
-     "by": "bbsi.co.kr"
-    }
-   ]
-  },
-  {
    "name": "고물가",
    "kind": "생활비·절약",
    "count": 1,
@@ -428,6 +440,20 @@
      "link": "http://www.bizwnews.com/news/articleView.html?idxno=156153",
      "t": "2026-12-27T07:06:00+09:00",
      "by": "bizwnews.com"
+    }
+   ]
+  },
+  {
+   "name": "난방비",
+   "kind": "생활비·절약",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "[숏폼] 보일러 '외출 모드'가 난방비 폭탄 주범?",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=760928",
+     "t": "2026-12-28T14:34:00+09:00",
+     "by": "newsprime.co.kr"
     }
    ]
   },

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T14:08:35.004657+09:00",
+ "updated": "2026-12-28T15:00:40.104866+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 70,
+   "count": 73,
    "angles": [
     "효능",
     "먹는 법",
@@ -12,6 +12,24 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "대웅제약, 서울시 ' 혈당 캐치9988' 성료...\"시민 혈당 개선 확인\"",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143556",
+     "t": "2026-12-28T15:00:00+09:00",
+     "by": "newslock.co.kr"
+    },
+    {
+     "title": "“밥 먹기 전 꼭 먹어라”… 혈당 뚝 떨어뜨리는 ‘최고의 방법’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801667.html",
+     "t": "2026-12-28T14:48:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "'식약처 정확도 기준미달' 에스디바이오센서, 혈당 측정제품 무상교환·...",
+     "link": "https://www.catchnews.kr/news/articleView.html?idxno=132100",
+     "t": "2026-12-28T14:22:00+09:00",
+     "by": "catchnews.kr"
+    },
     {
      "title": "대웅제약·서울시, 당뇨병 예방 맞손…검사 참여자 60% 혈당 개선",
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898612",
@@ -23,24 +41,6 @@
      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200768",
      "t": "2026-12-28T12:08:00+09:00",
      "by": "doctorsnews.co.kr"
-    },
-    {
-     "title": "혈당 측정기 회수 나선 에스디바이오센서, 무상 교환·환불 … 배송비도...",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/28/2026122850136.html",
-     "t": "2026-12-28T11:12:00+09:00",
-     "by": "biz.newdaily.co.kr"
-    },
-    {
-     "title": "에스디바이오센서, 혈당 측정기 무상교환·환불",
-     "link": "http://www.sisacast.kr/news/articleView.html?idxno=103691",
-     "t": "2026-12-28T10:54:00+09:00",
-     "by": "sisacast.kr"
-    },
-    {
-     "title": "에스디바이오센서, '정확도 기준 미달' 혈당 측정 제품 교환·환불",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=244139",
-     "t": "2026-12-28T10:54:00+09:00",
-     "by": "rapportian.com"
     }
    ]
   },
@@ -89,7 +89,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 10,
+   "count": 9,
    "angles": [],
    "items": [
     {
@@ -121,6 +121,46 @@
      "link": "https://www.fnnews.com/news/202612261123560832",
      "t": "2026-12-26T17:01:00+09:00",
      "by": "fnnews.com"
+    }
+   ]
+  },
+  {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "대웅제약·서울시, 당뇨 전단계 혈당관리 '혈당캐치9988' 성료",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=158627",
+     "t": "2026-12-28T14:50:00+09:00",
+     "by": "ziksir.com"
+    },
+    {
+     "title": "서로 영향 주고받는 당뇨와 잇몸병",
+     "link": "http://www.mygoyang.com/news/articleView.html?idxno=91880",
+     "t": "2026-12-28T11:20:00+09:00",
+     "by": "mygoyang.com"
+    },
+    {
+     "title": "당뇨 소모성재료 청구 문턱 낮춘다…혈당관리약국 실무교육 본격화",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=17&nid=337149",
+     "t": "2026-12-28T10:58:00+09:00",
+     "by": "yakup.com"
+    },
+    {
+     "title": "당뇨 전단계 시민 혈당 낮췄다... 대웅제약·서울시 건강 관리 사업 성과",
+     "link": "https://www.insight.co.kr/news/587653",
+     "t": "2026-12-28T09:22:00+09:00",
+     "by": "insight.co.kr"
+    },
+    {
+     "title": "[칼럼] 당뇨 없는 환자의 극단적 저혈당...'히라타병'을 기억할 이유",
+     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60590",
+     "t": "2026-12-28T07:30:00+09:00",
+     "by": "koreahealthlog.com"
     }
    ]
   },
@@ -163,46 +203,6 @@
      "link": "https://www.dailian.co.kr/news/view/1732122/?sc=Naver",
      "t": "2026-12-26T09:00:00+09:00",
      "by": "dailian.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "서로 영향 주고받는 당뇨와 잇몸병",
-     "link": "http://www.mygoyang.com/news/articleView.html?idxno=91880",
-     "t": "2026-12-28T11:20:00+09:00",
-     "by": "mygoyang.com"
-    },
-    {
-     "title": "당뇨 소모성재료 청구 문턱 낮춘다…혈당관리약국 실무교육 본격화",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=17&nid=337149",
-     "t": "2026-12-28T10:58:00+09:00",
-     "by": "yakup.com"
-    },
-    {
-     "title": "당뇨 전단계 시민 혈당 낮췄다... 대웅제약·서울시 건강 관리 사업 성과",
-     "link": "https://www.insight.co.kr/news/587653",
-     "t": "2026-12-28T09:22:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "[칼럼] 당뇨 없는 환자의 극단적 저혈당...'히라타병'을 기억할 이유",
-     "link": "https://www.koreahealthlog.com/news/articleView.html?idxno=60590",
-     "t": "2026-12-28T07:30:00+09:00",
-     "by": "koreahealthlog.com"
-    },
-    {
-     "title": "당뇨 위기 청소년, 지역병원서 케톤산증 막았다",
-     "link": "http://www.bokuennews.com/news/article.html?no=289258",
-     "t": "2026-12-28T06:00:00+09:00",
-     "by": "bokuennews.com"
     }
    ]
   },
@@ -396,41 +396,6 @@
    ]
   },
   {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "대장내시경 안 해도 되나…대변 검사로 대장암 90% 찾아냈다",
-     "link": "https://zdnet.co.kr/view/?no=20261228110912",
-     "t": "2026-12-28T11:20:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "침으로 대장암 위험 예측했더니…검진 참여율 49%서 62%로 증가",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633739",
-     "t": "2026-12-26T12:46:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "“대장암 진단 두 달 만에 사망”… 39세 여성, 의외의 증상 ‘요통’ ...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302639.html",
-     "t": "2026-12-26T06:02:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "‘초가공식품’ 먹으면 대장암 위험?…‘통곡물’ 빵·시리얼의 반전",
-     "link": "https://www.nongmin.com/article/20261221500479",
-     "t": "2026-12-25T14:36:00+09:00",
-     "by": "nongmin.com"
-    }
-   ]
-  },
-  {
    "name": "우울증",
    "kind": "질환·증상",
    "count": 4,
@@ -465,36 +430,30 @@
    ]
   },
   {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 4,
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 3,
    "angles": [
     "효능"
    ],
    "items": [
     {
-     "title": "새해 유산균 매일 먹었다면 이미 늦었다…FDA가 승인한 효능 은 '0'이었다",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855682",
-     "t": "2026-12-28T10:12:00+09:00",
-     "by": "jemin.com"
+     "title": "아침엔 뻣뻣, 오후엔 바쁜 허리… 걷기는 언제 하는 게 좋을까 [ 건강 올...",
+     "link": "https://sports.donga.com/life/article/all/20261228/135276480/1",
+     "t": "2026-12-28T14:43:00+09:00",
+     "by": "sports.donga.com"
     },
     {
-     "title": "휴온스엔, \"김치 유래 유산균 담은 'K-면역 유산균' 선봬\"",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156104",
-     "t": "2026-12-26T14:38:00+09:00",
-     "by": "bizwnews.com"
+     "title": "평택시민 10명 중 7명 \"운동 부족\"…걷기·운동 지원 확대",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924367",
+     "t": "2026-12-26T15:31:00+09:00",
+     "by": "newsis.com"
     },
     {
-     "title": "입안에서 ‘톡톡’ 터지는 유산균…건기식, 기능 성 넘어 ‘먹는 재미’...",
-     "link": "https://biz.heraldcorp.com/article/10979657?ref=naver",
-     "t": "2026-12-26T08:00:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "면역·체지방·스트레스까지…제약바이오, 유산균 차별화 '경쟁'",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1438435",
-     "t": "2026-12-25T15:00:00+09:00",
-     "by": "daily.hankooki.com"
+     "title": "\"밥 먹고 10분 투자했는\" 걷기의 의외의 효과",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582614&class=27&grp=",
+     "t": "2026-12-25T16:57:00+09:00",
+     "by": "joseilbo.com"
     }
    ]
   },
@@ -582,6 +541,34 @@
    ]
   },
   {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "대장내시경 안 해도 되나…대변 검사로 대장암 90% 찾아냈다",
+     "link": "https://zdnet.co.kr/view/?no=20261228110912",
+     "t": "2026-12-28T11:20:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "침으로 대장암 위험 예측했더니…검진 참여율 49%서 62%로 증가",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633739",
+     "t": "2026-12-26T12:46:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "“대장암 진단 두 달 만에 사망”… 39세 여성, 의외의 증상 ‘요통’ ...",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302639.html",
+     "t": "2026-12-26T06:02:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 3,
@@ -606,6 +593,34 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633748",
      "t": "2026-12-25T15:14:00+09:00",
      "by": "mdtoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 3,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "새해 유산균 매일 먹었다면 이미 늦었다…FDA가 승인한 효능 은 '0'이었다",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855682",
+     "t": "2026-12-28T10:12:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "휴온스엔, \"김치 유래 유산균 담은 'K-면역 유산균' 선봬\"",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156104",
+     "t": "2026-12-26T14:38:00+09:00",
+     "by": "bizwnews.com"
+    },
+    {
+     "title": "입안에서 ‘톡톡’ 터지는 유산균…건기식, 기능 성 넘어 ‘먹는 재미’...",
+     "link": "https://biz.heraldcorp.com/article/10979657?ref=naver",
+     "t": "2026-12-26T08:00:00+09:00",
+     "by": "biz.heraldcorp.com"
     }
    ]
   },
@@ -663,28 +678,6 @@
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261226104647M0c",
      "t": "2026-12-26T10:48:00+09:00",
      "by": "yonhapnewstv.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 2,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "평택시민 10명 중 7명 \"운동 부족\"…걷기·운동 지원 확대",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924367",
-     "t": "2026-12-26T15:31:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "\"밥 먹고 10분 투자했는\" 걷기의 의외의 효과",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582614&class=27&grp=",
-     "t": "2026-12-25T16:57:00+09:00",
-     "by": "joseilbo.com"
     }
    ]
   },
@@ -842,6 +835,20 @@
    ]
   },
   {
+   "name": "고지혈증",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "종근당, 먹는 고지혈증 신약 도전하나…PCSK9 특허 공개",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612280116",
+     "t": "2026-12-28T14:46:00+09:00",
+     "by": "sentv.co.kr"
+    }
+   ]
+  },
+  {
    "name": "김치",
    "kind": "식품·제철",
    "count": 1,
@@ -852,20 +859,6 @@
      "link": "http://www.bizwnews.com/news/articleView.html?idxno=156104",
      "t": "2026-12-26T14:38:00+09:00",
      "by": "bizwnews.com"
-    }
-   ]
-  },
-  {
-   "name": "녹차",
-   "kind": "식품·제철",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "매일 마시는 커피와 녹차, 30년 뒤 치아 건강은",
-     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34408",
-     "t": "2026-12-28T08:58:00+09:00",
-     "by": "jhealthmedia.joins.com"
     }
    ]
   }

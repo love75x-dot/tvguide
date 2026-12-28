@@ -1,20 +1,20 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-28 14:08 (한국 시간)
+갱신: 2026-12-28 15:00 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 44건) · 많이 다룬 방향: 절약, 방법, 주의, 추천
 - **김장** (계절 살림, 기사 21건)
-- **보일러** (계절 살림, 기사 20건) · 많이 다룬 방향: 절약, 방법
+- **보일러** (계절 살림, 기사 21건) · 많이 다룬 방향: 절약, 방법
 - **전기요금** (생활비·절약, 기사 8건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의, 방법
 - **정리** (정리·수납, 기사 5건) · 많이 다룬 방향: 방법
 - **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 추천
 - **신혼집** (인테리어·가구, 기사 3건)
+- **가습기** (계절 살림, 기사 2건)
+- **결로** (청소·세탁, 기사 2건)
 - **관리비** (생활비·절약, 기사 2건)
 - **다이소** (주방·생활용품, 기사 2건)
 - **대청소** (청소·세탁, 기사 2건)
 - **먼지** (청소·세탁, 기사 2건) · 많이 다룬 방향: 방법
-- **가습기** (계절 살림, 기사 1건)
-- **결로** (청소·세탁, 기사 1건)
 - **고물가** (생활비·절약, 기사 1건) · 많이 다룬 방향: 추천
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
@@ -33,6 +33,17 @@
 - 할인행사: 블프, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 케이엘에이디, 라이프스타일 종합편집숍 '어멍종합상사' 론칭 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=890748
+- 강원 고성군 죽왕면 가진리, 분산에너지 특화지역 선정···110억 투입 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2508957
+- 화목보일러 작은 부주의가 큰불로... 계룡소방서 안전수칙 당부 (chungnamilbo.co.kr) http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929245
+- 삼척시, 연탄보일러 설치 지원 신청자 모집…가구당 최대 40만 원 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3794412
+- 동서알미늄, 대구 북구에 1000만원 상당 주방용품 기탁 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=566067
+- [숏폼] 보일러 '외출 모드'가 난방비 폭탄 주범? (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=760928
+- [2026 유통 결산·전망①] 홈플러스 멈추고 롯데·신세계는 합산 영업익... (ajunews.com) https://www.ajunews.com/view/20261228130651715
+- ‘2TV 생생정보’ 맛집…1만 원대 국내산 닭·돼지고기 무한리필 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186993
+- 강원도, 주거 취약가구 찾아간다…안전점검·방한용품 지원 (pressian.com) https://www.pressian.com/pages/articles/2026122813192014102?utm_source=naver&utm_medium=search
+- “검은 옷 보풀 자국 신경 쓰인다면”… 세탁 전 뒤집으세요 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=432200
+- 경북과학대, 농산물 결로 ·품질 저하 실시간 예측 기술 실증 성공 (kukinews.com) https://www.kukinews.com/article/view/kuk202612280093?mtm_campaign=naver
 - 생활비 부담 줄인다…새해 달라지는 민생 경제 정책 (idomin.com) https://www.idomin.com/news/articleView.html?idxno=2023242
 - 경북과학대, 농산물 결로 ·품질 저하 실시간 관리 기술 현장 실증 성공 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4127414
 - 명지대 사회봉사단 그린나래 난방 취약계층에 연탄 1000장 전달.. '학생... (veritas-a.com) https://www.veritas-a.com/news/articleView.html?idxno=645198
@@ -40,16 +51,5 @@
 - [NEW YEAR'S ESSAY 2027] 양종집 뉴욕 CIA 조리예술 교수 (forbeskorea.co.kr) https://www.forbeskorea.co.kr/news/articleView.html?idxno=403132
 - [기고] 김장 후 찾아온 어깨 통증, 오십견 아닌 어깨 충돌 증후군일 수... (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=890730
 - 내 집 마련이 사치가 된 나라 (fortunekorea.co.kr) https://www.fortunekorea.co.kr/news/articleView.html?idxno=55277
+- 가습기 살균제 사망자 위자료 4억원…가족 정신적 고통도 배상 (yna.co.kr) https://www.yna.co.kr/view/AKR20261228083100001?input=1195m
 - 중문농협 고향주부모임, 김장 김치 200상자 나눔 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=334460
-- 금왕농협-NH농촌봉사단, 보일러 교체 지원 (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=366107
-- 전국도시형소공인연합회, '산업안전·에너지 홍보캠페인' 영상 공개 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=890735
-- 120억 펜트하우스 장윤정, 집에 냉장고 만 5대…“선물 보관용 따로 있어... (segye.com) https://www.segye.com/newsView/20261228506563?OutUrl=naver
-- 서왕진, “산업용 지역 요금 ·전력시장 지역가격제 재검토 촉구” (jndn.com) http://www.jndn.com/article.php?aid=1798431868445672093
-- 난방 기 사용 늘어나는 겨울철 , 반복되는 안구건조증… 마이봄샘 기능 확... (ikoreanspirit.com) http://www.ikoreanspirit.com/news/articleView.html?idxno=88980
-- [28일 인천 부평구] 신재생에너지 융복합지원사업 완료 등 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261228500246
-- 인천 부평구, 신재생에너지 보급으로 주민 전기요금 절감·에너지 복지... (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=663532
-- 인천 청소업체, 노동자 임금 덜 주고 전무 월급은 노무비로 지급 (hani.co.kr) https://www.hani.co.kr/arti/area/capital/1293942.html
-- 노동자 임금 깎고 노무비로 전무 월급 준 청소업체…미추홀구 ‘수수방... (hani.co.kr) https://www.hani.co.kr/arti/area/capital/1293942.html
-- 오산시 겨울철 위기가구 발굴·나눔 행렬 잇따라 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=925363
-- 3년 넘게 묶인 가정용 전기 료…이전만큼 오르면 4인 가구 월 2990원 더 (segye.com) https://www.segye.com/newsView/20261228505639?OutUrl=naver
-- 지붕 고치고 보일러 손보고…홍천 내면성당 빈첸시오의 사계절 나눔 (kor.theasian.asia) http://kor.theasian.asia/archives/427615

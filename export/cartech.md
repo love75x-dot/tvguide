@@ -1,120 +1,121 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-28 10:08 (한국 시간)
+갱신: 2026-12-28 11:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 53곳)
-   - 위츠, CES 2027서 자율주행 로봇·전기차 충전 솔루션 공개 https://www.etnews.com/20261228000099
-   - 자율주행 차 2000대 어디로… 광주 실증 3사와 손잡은 제주 https://www.fnnews.com/news/202612280932199121
-   - 카카오모빌리티, 서울시 자율주행 사업자 재선정…레벨4 무인 운행 준비 https://zdnet.co.kr/view/?no=20261228095959
-2. **현대차** (언론사 35곳)
-   - 현대차, 인도 경영 체계 재편하고 전동화 경쟁력 높인다 https://www.wikileaks-kr.org/news/articleView.html?idxno=197027
-   - [ETF 열전] 반도체 대신 방산·현대차…나흘 만에 23% 급등 https://www.newsworks.co.kr/news/articleView.html?idxno=908204
-   - 올해 외국인 '셀트리온'…개미는 삼전닉스·현대차 '픽' https://www.newsis.com/view/NISX20261228_0003925218
-3. **차그룹 IIHS** (언론사 15곳)
-   - 현대 차그룹, 3년 연속 美 IIHS '최고 안전상' 최다 수상 https://www.nocutnews.co.kr/news/6627671?utm_source=naver&utm_medium=article&utm_campaign=20261228100201
-   - 현대 차그룹, 3년 연속 美 IIHS 최다 수상...日 · 독일車는? http://www.choicenews.co.kr/news/articleView.html?idxno=174364
-   - 현대 차그룹, 美 IIHS 안전 평가서 18개 차종 선정…3년 연속 글로벌 최다 https://www.sedaily.com/article/20131488?ref=naver
-4. **전기차** (언론사 27곳)
-   - 위츠, CES 2027서 자율주행 로봇·전기차 충전 솔루션 공개 https://www.etnews.com/20261228000099
-   - 제네시스 GV90, '2027 대한민국 올해의 차' 선정…전기차 강세 https://www.gpkorea.com/news/articleView.html?idxno=150024
-   - 현대차, 인도 전략 전기차 '아이오닉 P'에 中 에스볼트 배터리 우선 탑... https://www.theguru.co.kr/news/article.html?no=111563
-5. **반도체** (언론사 27곳)
+1. **자율주행** (언론사 61곳)
+   - 마스오토, 자율주행 화물운송 연간 반복매출 42억원 돌파 https://byline.network/?p=9004111222633483
+   - 박민우 포티투닷 대표 “2027년 자율주행 개발 속도 높일 것” http://autotimes.co.kr/detail.php?number=690529&thread=27
+   - 현대차 자율주행 사업 이끄는 박민우 "개발 속도 끌어올릴 것" https://www.nocutnews.co.kr/news/6627767?utm_source=naver&utm_medium=article&utm_campaign=20261228110902
+2. **IIHS** (언론사 30곳)
+   - 현대차그룹, 美 IIHS 안전 평가서 18개 차종 선정…3년 연속 최다 https://www.nextdaily.co.kr/news/articleView.html?idxno=256390
+   - 현대 차그룹, 美 IIHS 안전성 평가서 3년 연속 최다 수상 https://biz.newdaily.co.kr/site/data/html/2026/12/28/2026122850107.html
+   - 현대차그룹, 美 IIHS 안전평가 3년 연속 1위…총 18개 차종 선정 https://www.pointe.co.kr/news/articleView.html?idxno=89817
+3. **현대차** (언론사 34곳)
+   - 현대차 자율주행 사업 이끄는 박민우 "개발 속도 끌어올릴 것" https://www.nocutnews.co.kr/news/6627767?utm_source=naver&utm_medium=article&utm_campaign=20261228110902
+   - [H-스톡]현대차, 4분기 실적 부진 전망에 5%대 하락 http://www.finomy.com/news/articleView.html?idxno=271155
+   - 현대차·기아 숨고르기…한화證 “내년 하반기 반등” [오늘, 이 종목] https://www.mk.co.kr/article/12244009
+4. **로봇** (언론사 29곳)
+   - 현대 차 보스턴다이나믹스 캐나다 육군에 사족보행 로봇 '스팟' 납품, 폭... https://www.businesspost.co.kr/BP?command=article_view&num=455381
+   - 車 만들듯 로봇 찍어낸다… 완성차 업체들, 내년 휴머노이드 양산 경쟁 https://biz.chosun.com/industry/car/2026/12/28/5ISGQGJGYFGT7IOSGLEJVI3PAY/?utm_source=naver&utm_medium=original&utm_campaign=biz
+   - 기아, CES서 신규 로봇 공개 예고…KGM, 렉스턴 PHEV 첫선 [주간 CAR톡] http://www.joseilbo.com/news/news_read.php?uid=582666&class=17&grp=
+5. **반도체** (언론사 26곳)
+   - 3년 전 버팀목은 폰·가전, 지금은 반도체…이재용의 새해 숙제 https://www.dailian.co.kr/news/view/1732550/?sc=Naver
    - 나우로보틱스, 국산 AI 반도체 기반 산업용 휴머노이드 상용화 추진 https://www.hellot.net/news/article.html?no=117421
    - [ETF 열전] 반도체 대신 방산·현대차…나흘 만에 23% 급등 https://www.newsworks.co.kr/news/articleView.html?idxno=908204
-   - [넥스트-샷] ] "산타, 돌아와"···美 반도체 규제에 中 희토류 보복 카... https://www.womaneconomy.co.kr/news/articleView.html?idxno=262824
-6. **로봇** (언론사 27곳)
-   - 위츠, CES 2027서 자율주행 로봇·전기차 충전 솔루션 공개 https://www.etnews.com/20261228000099
-   - 이젠아카데미, 엔비디아 기반 AI 로봇 에이전트 개발 교육 선보여 https://www.it-b.co.kr/news/articleView.html?idxno=91282
-   - 코윈로보틱스, 미국향 ESS 자동화 공급 이어 피지컬 AI 확장…"로봇에 눈... http://www.newsprime.co.kr/news/article.html?no=760863
+6. **전기차** (언론사 22곳)
+   - 폭스바겐 소형 전기차 2종, 까다로워진 유럽 충돌 평가서 '별 5개' https://www.dizzotv.com/site/data/html_dir/2026/12/28/2026122880048.html
+   - 전기차 정비 시설·장비 기준 마련…고전압 안전교육 의무화 https://www.junggi.co.kr/news/articleView.html?idxno=39057
+   - 완성차 생산도시 인천에 밀려드는 중국 전기차 …BYD 신규 등록 6920대 https://www.viva100.com/article/20261228500329
 
 ## 지금 화제인 차
+- **GV90** 기사 10건
 - **스포티지** 기사 10건 · 출시
 - **코나** 기사 10건
-- **렉스턴** 기사 8건
-- **GV90** 기사 6건
+- **렉스턴** 기사 9건
 - **아이오닉 5** 기사 3건
 - **GV70** 기사 3건
-- **싼타페** 기사 2건
-- **PV5** 기사 2건 · 판매 1위
+- **GLC** 기사 2건
+- **필랑트** 기사 2건
 
 ## 출시 달력
 - PV5: presale 2026-12-22 — 기아 , PV5 카고 하이루프 사전계약…270만원 인상된 4790만원
 - 렉스턴: presale 2026-12-23 — 렉스턴 PHEV 4390만원부터 사전계약… 전기 141㎞ 모델은 4710만원
 - 싼타페: presale 2026-12-23 — 카빌리지, 현대 싼타페 사전계약 기념 특판 기획전 진행
+- 사이버트럭: out 2026-12-28 — 올해 美 전기차 20종 이상 단종· 출시 연기...테슬라 사이버트럭도 생산...
 - G90: tbd  — “화면 하나 때문에?” 제네시스 신형 G90, 내년 1월로 출시 연기
 - 스포티지: tbd  — 기아 대표 SUV '스포티지', 내년 6세대 모델 출시 ... 6년 만에 완전히 바...
 
 ## 지금 오토바이 이슈
-1. **오토바** (언론사 28곳)
-   - MLB 마이애미 19세 유망주, 오토바이 교통사고로 사망 https://www.news1.kr/sports/overseas-baseball/6399974
-   - '19살에 꽃피우지도 못하고…' 156km 던지는 몬테로, 오토바이 사고로 숨... https://www.nocutnews.co.kr/news/6627677?utm_source=naver&utm_medium=article&utm_campaign=20261228100501
-   - [MLB] 마이애미 19세 투수 유망주 몬테로, 오토바이 사고로 사망 https://www.newspim.com/news/view/20261228000168
+1. **오토바** (언론사 30곳)
+   - ‘156㎞ 유망주’ 마이애미 페드로 몬테로, 오토바이 사고로 사망…향년... https://sports.donga.com/sports/article/all/20261228/135274876/1
+   - 19살에 156㎞ 강속구 던진 마이애미 유망주, 오토바이 사고로 사망 https://news.tvchosun.com/site/data/html_dir/2026/12/28/2026122890095.html
+   - 마이애미 19세 유망주 몬테로, 토미 존 수술 재활 중 오토바이 사고로 ... https://www.wikitree.co.kr/articles/1186871
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 64곳)
-   - 코인베이스 해킹 악재 소화한 비트코인…4만 9000달러대 횡보[코인브리... https://www.news1.kr/finance/blockchain-fintech/6399953
-   - 토스 임직원 개인정보 유출 …외부 보안업체 해킹 에 뚫려 http://www.newsfc.co.kr/news/articleView.html?idxno=83471
-   - 네이버클라우드 해킹 여파… 공공 고객사 200여곳 영향권 http://www.the-biz.co.kr/news/articleView.html?idxno=734154
-2. **반도체** (언론사 33곳)
-   - 반도체는 고도화, 서비스는 다변화… 넓어지는 AI 산업 https://www.pressman.kr/news/articleView.html?idxno=105140
-   - 삼성전자 반도체 협력사 해킹 ... 개인정보 1,600건 유출 https://www.ytn.co.kr/_ln/0102_202612280957181855
-   - [특징주] 美 대중 반도체 수출통제 강화 우려에 삼성전자·SK하이닉스 동... https://www.newspim.com/news/view/20261228000192
-3. **보안** (언론사 24곳)
-   - 포티넷, 네트워크·보안 운영 통합 AI 에이전트 출시 https://www.datanet.co.kr/news/articleView.html?idxno=301675
-   - 주인 잃은 주소 품은 '니케'..."런처변조· 보안 위협 아직까지 없어" http://www.hansbiz.co.kr/news/articleView.html?idxno=898658
-   - 포티넷, 네트워크·보안 통합 분석하는 AI 에이전트 '포티에이전트' 출... https://www.hellot.net/news/article.html?no=117419
-4. **HBM4E** (언론사 15곳)
-   - SK하이닉스 세계 첫 HBM4E 양산…삼성도 12단 돌입 https://www.sedaily.com/article/20131513?ref=naver
-   - SK하이닉스, 7세대 HBM4E 개발 완료…세계 최초 8단 양산 개시 http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5238581
-   - SK하이닉스, ‘HBM4E’ 8단 제품 조기 양산 https://theviewers.co.kr/View.aspx?No=4376040
-5. **에이전트** (언론사 12곳)
-   - 포티넷, 네트워크·보안 운영 통합 AI 에이전트 출시 https://www.datanet.co.kr/news/articleView.html?idxno=301675
-   - "30달러면 금융기관 25곳 표적"…AI 에이전트 악용한 사이버 공격 확산 https://zdnet.co.kr/view/?no=20261228100808
-   - 포티넷, 네트워크·보안 통합 분석하는 AI 에이전트 '포티에이전트' 출... https://www.hellot.net/news/article.html?no=117419
-6. **세븐일레븐** (언론사 10곳)
-   - 세븐일레븐, 3000원 딸기 스무디 출시… 즉석음료 시장 공략 https://www.ilyoseoul.co.kr/news/articleView.html?idxno=527097
-   - [Weekly 편의점] CU·GS25·세븐일레븐·이마트24 https://www.startuptoday.co.kr/news/articleView.html?idxno=823122
-   - 세븐일레븐, '세븐셀렉트 딸기듬뿍스무디' 선봬...스무디 라인업 강화 http://www.newslock.co.kr/news/articleView.html?idxno=143484
+1. **유출** (언론사 64곳)
+   - 과자업계도 예외 없이 털려...오리온, 주민번호 등 개인정보 2440건 유출 https://www.newsworker.co.kr/news/articleView.html?idxno=521975
+   - 삼성전자, 외부 협력사 해킹 으로 개인정보 1625건 유출 https://www.businesspost.co.kr/BP?command=article_view&num=455396
+   - [단독] GC녹십자 신약 개발자료 유출 됐나… 해킹 조직 탈취 주장 https://it.chosun.com/news/articleView.html?idxno=3000000004249
+2. **보안** (언론사 28곳)
+   - KT, 5G SA 기반 '앱슬라이싱' 도입···기업 무선 보안 강화 http://www.finomy.com/news/articleView.html?idxno=271137
+   - 포티넷, 네트워크·보안 문제 분석하고 조치하는 AI 에이전트 출시 https://byline.network/?p=9004111222633514
+   - 금융 보안 원, AI 위협 대응 위해 조직개편 단행 https://byline.network/?p=9004111222633509
+3. **반도체** (언론사 25곳)
+   - LG, 로봇 두뇌부터 AI 반도체 까지…피지컬 AI 생태계 구축 가속 https://www.e-science.co.kr/news/articleView.html?idxno=143197
+   - "우리만의 AI 반도체 기준, 우리 기업과 함께 만들었죠" http://www.enewstoday.co.kr/news/articleView.html?idxno=2508446
+   - 美 반도체 규제법 무서명 발효, 의회·中 사이 절충…공은 중국으로 https://www.news1.kr/world/usa-canada/6399963
+4. **에이전트** (언론사 15곳)
+   - AI 에이전트 리모컨으로 변신한 래빗 R1…최대 20대 기기 연결 지원 https://www.digitaltoday.co.kr/news/articleView.html?idxno=725614
+   - 포티넷, 네트워크·보안 문제 분석하고 조치하는 AI 에이전트 출시 https://byline.network/?p=9004111222633514
+   - "시킨 일은 별도 동의 없이도 가능"…개인정보위, AI 에이전트 안내서 ... https://www.mt.co.kr/tech/2026/12/28/2026122809043982254
+5. **온라인 예매** (언론사 9곳)
+   - 새해부터 궁궐·조선왕릉 온라인 예매…QR코드로 바로 입장 https://www.edaily.co.kr/News/Read?newsId=02558406645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 국가유산청, 새해부터 궁궐-조선왕릉 등 관람권 온라인 예매 지원 https://zdnet.co.kr/view/?no=20261228102339
+   - 궁궐·왕릉 내년부터 QR코드로 입장한다…온라인 예매 도입 https://www.joongang.co.kr/article/25491246
+6. **SK하이닉스** (언론사 14곳)
+   - 삼성·SK하이닉스 영업익 1000조 시대…불붙는 HBM 패권 경쟁 https://www.bloter.net/news/articleView.html?idxno=682495
+   - SK하이닉스, HBM4E 8단 조기 양산 돌입…불붙은 HBM4E 경쟁 https://www.nextdaily.co.kr/news/articleView.html?idxno=256387
+   - 대기 규제에 주민 공청회까지…SK하이닉스 美 HBM 거점 인허가 안갯속 https://www.bloter.net/news/articleView.html?idxno=682489
 
 ## 최근 자동차·오토바이 소식
-- 현대차, 인도 경영 체계 재편하고 전동화 경쟁력 높인다 (wikileaks-kr.org) https://www.wikileaks-kr.org/news/articleView.html?idxno=197027
-- 나우로보틱스, 국산 AI 반도체 기반 산업용 휴머노이드 상용화 추진 (hellot.net) https://www.hellot.net/news/article.html?no=117421
-- 안양시, 올 한해 적극 행정 흘린땀 '풍성한 수상'으로 결실 맺어 (ifm.kr) https://news.ifm.kr/news/articleView.html?idxno=488463
-- MLB 마이애미 19세 유망주, 오토바이 교통사고로 사망 (news1.kr) https://www.news1.kr/sports/overseas-baseball/6399974
-- 경기도, 안전·경제·복지 전방위 성과…정부 평가 68건 수상 (tf.co.kr) https://news.tf.co.kr/read/national/2405925.htm
-- '19살에 꽃피우지도 못하고…' 156km 던지는 몬테로, 오토바이 사고로 숨... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6627677?utm_source=naver&utm_medium=article&utm_campaign=20261228100501
-- 세종교육원, 미래형 AI 교육 공간으로 혁신 선도 (viva100.com) https://www.viva100.com/article/20261228500310
-- 위츠, CES 2027서 자율주행 로봇·전기차 충전 솔루션 공개 (etnews.com) https://www.etnews.com/20261228000099
-- 자율주행 차 2000대 어디로… 광주 실증 3사와 손잡은 제주 (fnnews.com) https://www.fnnews.com/news/202612280932199121
-- 카카오모빌리티, 서울시 자율주행 사업자 재선정…레벨4 무인 운행 준비 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261228095959
-- 손으로 창문 연다…고물가에 지친 미국, 2만달러대 ‘깡통 전기픽업’ ... (hani.co.kr) https://www.hani.co.kr/arti/economy/car/1293908.html
-- 카카오모빌리티, 서울시 자율주행 운송플랫폼 사업자 재선정 (biz.chosun.com) https://biz.chosun.com/it-science/ict/2026/12/28/4FOA3FSJPVECFOGIZNHLCRSXAM/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 현대 차그룹, 3년 연속 美 IIHS '최고 안전상' 최다 수상 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6627671?utm_source=naver&utm_medium=article&utm_campaign=20261228100201
-- 이젠아카데미, 엔비디아 기반 AI 로봇 에이전트 개발 교육 선보여 (it-b.co.kr) https://www.it-b.co.kr/news/articleView.html?idxno=91282
-- 카카오모빌리티, 서울 자율주행 플랫폼 사업자 재선정...레벨4 준비 속도 (dizzotv.com) https://www.dizzotv.com/site/data/html_dir/2026/12/28/2026122880027.html
-- 경기도, 올해 대통령 표창 등 69건 수상…경제·행정·안전 등 전분야 성... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122810025163383
-- 현대차그룹, 美 IIHS 충돌 안전 평가 18개 차종 선정...3년 연속 '최다' (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=892108
-- [산업총평 물류] 속도경쟁서 '화물가치' 경쟁으로…달라진 성장축 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898583
-- 금천구, '2027년 금천AI미래교육센터' 겨울방학 특강 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2035689
-- [ETF 열전] 반도체 대신 방산·현대차…나흘 만에 23% 급등 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=908204
+- 현대차그룹, 美 IIHS 안전 평가서 18개 차종 선정…3년 연속 최다 (nextdaily.co.kr) https://www.nextdaily.co.kr/news/articleView.html?idxno=256390
+- 마스오토, 자율주행 화물운송 연간 반복매출 42억원 돌파 (byline.network) https://byline.network/?p=9004111222633483
+- 박민우 포티투닷 대표 “2027년 자율주행 개발 속도 높일 것” (autotimes.co.kr) http://autotimes.co.kr/detail.php?number=690529&thread=27
+- 세종교육원에 피지컬 AI 연수공간 구축…8억6000만원 투입 (news1.kr) https://www.news1.kr/local/sejong-chungbuk/6400123
+- 인하대 최지원 학생 '퀄컴 이노베이션 펠로우십 코리아 2026' 선정.. '정밀... (veritas-a.com) https://www.veritas-a.com/news/articleView.html?idxno=645168
+- 현대차 자율주행 사업 이끄는 박민우 "개발 속도 끌어올릴 것" (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6627767?utm_source=naver&utm_medium=article&utm_campaign=20261228110902
+- 카카오모빌리티, 서울시 자율주행 사업자 재선정···레벨4 상용화 속도 (finomy.com) http://www.finomy.com/news/articleView.html?idxno=271148
+- [이슈 포커스] 중국 車 대약진...디자인권으로 방어 나선 서방 완성차 업... (hellot.net) https://www.hellot.net/news/article.html?no=117426
+- [H-스톡]현대차, 4분기 실적 부진 전망에 5%대 하락 (finomy.com) http://www.finomy.com/news/articleView.html?idxno=271155
+- 경기도, 올해 정부로 부터 68건 수상…특별교부세 42억 원 확보 (sportsseoul.com) https://www.sportsseoul.com/news/read/1659135?ref=naver
+- 제주 먼저 했는데 '광주 1000대' 자율주행 경쟁 (jejusori.net) https://www.jejusori.net/news/articleView.html?idxno=509699
+- 박민우 포티투닷 대표 “개발 속도·제품 완성도 동시 확보” (newstomato.com) http://www.newstomato.com/ReadNews.aspx?no=1325481&inflow=N
+- 1조원 육박했던 공모주 가치 반토막…올해 IPO 대어 5곳의 굴욕 (tf.co.kr) https://news.tf.co.kr/read/economy/2405962.htm
+- 3파전 된 로보택시…카카오모빌리티, 풀스택 역량으로 승부 (mk.co.kr) https://www.mk.co.kr/article/12244010
+- 현대차·기아 숨고르기…한화證 “내년 하반기 반등” [오늘, 이 종목] (mk.co.kr) https://www.mk.co.kr/article/12244009
+- 토요타 GR, '도쿄 오토살롱 2027'서 차세대 랠리카 첫 공개 (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=734189
+- 한화투자 "기아 소프트웨어중심차량으로 재평가 기대, 로보틱스 결합 설... (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455387
+- 현대차그룹, 美 충돌안전 18개 차종 선정… 글로벌 최다 (skyedaily.com) https://m.skyedaily.com/news_view.html?ID=316855
+- 박민우 포티투닷 대표 “2027년은 자율주행 가속의 해” … 현대차·기아... (biz.chosun.com) https://biz.chosun.com/industry/car/2026/12/28/HA6NDVVBOBGKPDGB33OCQRZAZQ/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- 박민우 사장, 자율주행 성과 창출 위해 빠른 실행력·전사적 협업 주문 (seoulfn.com) https://www.seoulfn.com/news/articleView.html?idxno=646950
 
 ## 최근 IT 소식
-- 삼성전자 세일 페스타 내년 1월 1일 개막, 스마트폰 도 첫 포함 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=890691
-- 반도체는 고도화, 서비스는 다변화… 넓어지는 AI 산업 (pressman.kr) https://www.pressman.kr/news/articleView.html?idxno=105140
-- 포티넷, 네트워크·보안 운영 통합 AI 에이전트 출시 (datanet.co.kr) https://www.datanet.co.kr/news/articleView.html?idxno=301675
-- 코인베이스 해킹 악재 소화한 비트코인…4만 9000달러대 횡보[코인브리... (news1.kr) https://www.news1.kr/finance/blockchain-fintech/6399953
-- 토스 임직원 개인정보 유출 …외부 보안업체 해킹 에 뚫려 (newsfc.co.kr) http://www.newsfc.co.kr/news/articleView.html?idxno=83471
-- 네이버클라우드 해킹 여파… 공공 고객사 200여곳 영향권 (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=734154
-- 그래픽카드 , 내가 디자인한다. 일본 PALIT 디자인 공모전 개최 (kbench.com) https://kbench.com/?q=node/284459
-- 다올저축은행, 최고 연 7% 파킹통장 출시⋯상품 라인업 재편 (etoday.co.kr) https://www.etoday.co.kr/news/view/2665718
-- 사냥은 '분신'에 맡긴다…'도깨비의세계', 편의성 높여 장수 게임 겨냥 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898656
-- 단돈 4만원에 금융기관 25곳 노렸다…해킹 의사결정까지 AI가 한다 (newsis.com) https://www.newsis.com/view/NISX20261228_0003925365
-- "30달러면 금융기관 25곳 표적"…AI 에이전트 악용한 사이버 공격 확산 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261228100808
-- 마이크로소프트 “AI로 공격 비용 급락” 금융 호스트 25곳 표적 확인 (hellot.net) https://www.hellot.net/news/article.html?no=117420
-- 中 무어스레드, 'RTX 5090 2배 V램' 차세대 GPU 공개 예고 (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111571
-- 무주택자 누구나…'아르뮤제자이' 무순위 줍줍, 시작 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186850
-- [이상우 뉴스 논평] '모두의 AI '가 드러낸 엇박자 (iminju.net) http://www.iminju.net/news/articleView.html?idxno=174696
-- 카스퍼스키 “동아시아 전력 제어시스템 10대 중 4대 사이버 위협 노출... (biz.chosun.com) https://biz.chosun.com/it-science/ict/2026/12/28/COIWS674VNCJVL6QFYSBX4MPMA/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 주인 잃은 주소 품은 '니케'..."런처변조· 보안 위협 아직까지 없어" (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=898658
-- 카스퍼스키 "동아시아 전력 산업 타깃 위협, 41.82%" (datanet.co.kr) https://www.datanet.co.kr/news/articleView.html?idxno=301672
-- 새해 궁능 관람 편해진다…온라인 예매·모바일 입장권 도입 (newsis.com) https://www.newsis.com/view/NISX20261228_0003925379
-- 레꼴뜨, ‘2026 올해의 우수브랜드 대상’ 주방 가전 부문 2년 연속 1위 선... (kbsm.net) https://www.kbsm.net/news/view.php?idx=547657
+- AI 에이전트 리모컨으로 변신한 래빗 R1…최대 20대 기기 연결 지원 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=725614
+- LG, 로봇 두뇌부터 AI 반도체 까지…피지컬 AI 생태계 구축 가속 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=143197
+- 삼성·SK하이닉스 영업익 1000조 시대…불붙는 HBM 패권 경쟁 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=682495
+- KT, 5G SA 기반 '앱슬라이싱' 도입···기업 무선 보안 강화 (finomy.com) http://www.finomy.com/news/articleView.html?idxno=271137
+- 포티넷, 네트워크·보안 문제 분석하고 조치하는 AI 에이전트 출시 (byline.network) https://byline.network/?p=9004111222633514
+- SK브로드밴드 B tv로 본 올해 시청 트렌드…고화질·정주행· AI 검색 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=143193
+- '피클' 주간 이용자 300만 돌파…뮤즈·에이닷올·버드 급성장 (news1.kr) https://www.news1.kr/it-science/internet-platform/6400132
+- 한국투자증권, MTS ' AI 투자정보' 서비스 누적 조회수 1억회 돌파 (newsmap.co.kr) https://www.newsmap.co.kr/news/articleView.html?idxno=7405
+- 박민우 포티투닷 대표 “2027년 자율주행 개발 속도 높일 것” (autotimes.co.kr) http://autotimes.co.kr/detail.php?number=690529&thread=27
+- 투썸플레이스 임직원 개인정보 해킹 사고, 인사시스템 위탁사 LGCNS 통해... (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455392
+- 사이버 공격자도 'AI'에 맡긴다…30달러로 금융 호스트 25곳 표적 (it-b.co.kr) https://www.it-b.co.kr/news/articleView.html?idxno=91288
+- 트럼프 서명 거부에도 美 칩통제법 내년 1월 1일 발효 (smedaily.co.kr) http://www.smedaily.co.kr/news/articleView.html?idxno=368102
+- 오동석 넥슨 디렉터 "빈딕투스: 디파잉 페이트, 능력치보다 액션 실력 ... (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261228110821
+- 무신사, 개발 직군 통합··· AI 기반 신입 공채 추진 (finomy.com) http://www.finomy.com/news/articleView.html?idxno=271140
+- LG전자, B2B 전용 AI 홈 솔루션 'LG 씽큐 프로' 글로벌 서비스 확대·'라이... (wsobi.com) https://www.wsobi.com/news/articleView.html?idxno=400902
+- 한투증권, AI 투자정보 서비스 누적 조회수 1억 회 돌파 (datanews.co.kr) http://datanews.co.kr/news/article.html?no=148369
+- 현대차 자율주행 사업 이끄는 박민우 "개발 속도 끌어올릴 것" (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6627767?utm_source=naver&utm_medium=article&utm_campaign=20261228110902
+- 충남도민 삶 만족도 6.61점…'10년 뒤 거주 의향'도 상승 (cctoday.co.kr) https://www.cctoday.co.kr/news/articleView.html?idxno=2242884
+- 과자업계도 예외 없이 털려...오리온, 주민번호 등 개인정보 2440건 유출 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=521975
+- 성탄연휴 노린 AI 사이버공격…아시아 곳곳 무단송금· 정보유출 (khan.co.kr) https://www.khan.co.kr/article/202612281110001

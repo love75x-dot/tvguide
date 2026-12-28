@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-28T10:08:46.828957+09:00",
+ "updated": "2026-12-28T11:08:38.795565+09:00",
  "hot": [
+  {
+   "name": "GV90",
+   "count": 10,
+   "prev": 6,
+   "rise": -25,
+   "moto": false,
+   "why": []
+  },
   {
    "name": "스포티지",
    "count": 10,
@@ -21,17 +29,9 @@
   },
   {
    "name": "렉스턴",
-   "count": 8,
+   "count": 9,
    "prev": 101,
    "rise": 28,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "GV90",
-   "count": 6,
-   "prev": 6,
-   "rise": -25,
    "moto": false,
    "why": []
   },
@@ -52,36 +52,36 @@
    "why": []
   },
   {
+   "name": "GLC",
+   "count": 2,
+   "prev": 0,
+   "rise": -15,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "필랑트",
+   "count": 2,
+   "prev": 3,
+   "rise": -14,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "사이버트럭",
+   "count": 2,
+   "prev": 1,
+   "rise": -3,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
+  },
+  {
    "name": "싼타페",
    "count": 2,
    "prev": 14,
    "rise": -47,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "PV5",
-   "count": 2,
-   "prev": 32,
-   "rise": -26,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
-  },
-  {
-   "name": "E클래스",
-   "count": 1,
-   "prev": 0,
-   "rise": null,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "GLC",
-   "count": 1,
-   "prev": 0,
-   "rise": -15,
    "moto": false,
    "why": []
   }
@@ -109,6 +109,14 @@
    "date": "2026-12-23",
    "title": "카빌리지, 현대 싼타페 사전계약 기념 특판 기획전 진행",
    "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57805",
+   "moto": false
+  },
+  {
+   "name": "사이버트럭",
+   "status": "out",
+   "date": "2026-12-28",
+   "title": "올해 美 전기차 20종 이상 단종· 출시 연기...테슬라 사이버트럭도 생산...",
+   "link": "https://zdnet.co.kr/view/?no=20261228095731",
    "moto": false
   },
   {

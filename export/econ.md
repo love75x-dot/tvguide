@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-28 09:10 (한국 시간)
+갱신: 2026-12-28 10:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 33곳)
-   - 용인시 올해의 뉴스 1위 '국가 철도 망 3개 신규 사업 반영' https://www.shinailbo.co.kr/news/articleView.html?idxno=5099634
-   - 김포시, 한강시네폴리스 진입 도로 3구간 30일 개통 https://www.shinailbo.co.kr/news/articleView.html?idxno=5099635
-   - 김포시, 한강시네폴리스 진입 도로 3구간 개통 …30일 0시 풍곡IC 운영 https://www.gukjenews.com/news/articleView.html?idxno=3793969
-2. **부동산 호재** (언론사 14곳)
-   - 노원구, 서울시 정비사업 평가 우수 자치구 선정…재건축 행정 속도 성... https://www.shinailbo.co.kr/news/articleView.html?idxno=5099670
-   - 부산시, 만덕3구역 '입안요청제' 본격화... 공공주도 재개발 https://www.businesskorea.co.kr/news/articleView.html?idxno=284712
-   - 서울 중랑구 중화5구역 공공 재개발 통합심의 통과…1,720세대 조성 https://news.bbsi.co.kr/news/articleView.html?idxno=4127315
-3. **정책브리핑** (언론사 10곳)
+1. **도로·교통·철도 호재** (언론사 35곳)
+   - 팔당대교-와부 등 전국 4개 국도 29부터 순차 개통 https://www.bizwork.co.kr/news/articleView.html?idxno=422158
+   - 고촌서 김포한강로 직결…풍곡IC·진입 도로 3구간 30일 개통 https://www.mt.co.kr/policy/2026/12/28/2026122809303069998
+   - 용인시, 시민이 뽑은 올해의 뉴스 1위···' 철도 지형 변화' http://www.enewstoday.co.kr/news/articleView.html?idxno=2508912
+2. **부동산 호재** (언론사 13곳)
+   - 중랑구 중화5구역 공공 재개발 통합심의 통과…1720가구 조성 http://www.issuenbiz.com/news/articleView.html?idxno=83057
+   - 중화역 일대 최고 38층·1720가구 들어선다…공공 재개발 통합심의 통과 https://www.ajunews.com/view/20261228094224951
+   - 만덕3 재개발 정비계획 본격화…'입안요청제' 적용 두 번째 현장 https://www.nocutnews.co.kr/news/6627660?utm_source=naver&utm_medium=article&utm_campaign=20261228095501
+3. **정책브리핑** (언론사 30곳)
    - 기상청, 지진으로부터 학교 안전 지킨다 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795471&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=
    - 국립수목원-광명시, 정원으로 돌봄과 회복을 잇는다 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795470&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=
    - [12.28.보도참고자료] 한국인 21만 명의 건강정보 연계자료 개방, 만성질환 연구 활성화 기대 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795468&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-28&endDate=2026-12-28&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 38곳)
-   - 시흥시, 지방물가 안정관리 A등급…특교세 5000만원 확보 https://www.shinailbo.co.kr/news/articleView.html?idxno=5099630
-   - 라] 올해 연말정산 부터 초등 저학년 예체능 학원비도 세액공제 http://andongmbc.co.kr/adboard/NewsView86473
-   - 경남도 2027년 달라지는 제도... 혼인지원금 100만원·아동기본 수당 월 ... http://www.newskr.kr/news/articleView.html?idxno=109292
-5. **코스피** (언론사 27곳)
-   - [속보] 코스피 , 1.40% 내린 5,173.20 개장…코스닥도 하락 출발 http://www.yonhapnewstv.co.kr/news/AKR20261228090829wFr
-   - [속보] 코스피 , 1.40% 내린 5,173.20 개장 http://www.yonhapnewstv.co.kr/news/MYH20261228090758gg9
-   - [속보] 코스피 , 1.40% 내린 5173.20에 거래 시작 https://www.kmib.co.kr/article/20261228500047
-6. **기보 현대차** (언론사 13곳)
-   - 기보, 현대차·기아 협력사에 1000억원 규모 보증 지원 https://www.sentv.co.kr/article/view/sentv202612280021
-   - 기보, 현대차·기아 협력사에 1000억원 규모 협약보증 지원 https://www.lawissue.co.kr/view.php?ud=2026122808511186929817d053b9_12
-   - 권형택의 기보, 현대차·기아·기업은행과 협력사에 1000억원 금융지원 http://www.paxetv.com/news/articleView.html?idxno=290381
-7. **철도** (언론사 21곳)
-   - 용인시 올해의 뉴스 1위 '국가 철도 망 3개 신규 사업 반영' https://www.shinailbo.co.kr/news/articleView.html?idxno=5099634
-   - 국토부, 6794억 들여 서해안 고속 철도 시대 연다…홍성~용산 41분·군산... https://www.newsian.co.kr/news/articleView.html?idxno=103932
-   - 부천 경인선 철도 지하화 국가계획 반영…원도심 재편 탄력 https://www.shinailbo.co.kr/news/articleView.html?idxno=5099665
-8. **반도체** (언론사 16곳)
-   - 코스피 프리마켓, 반도체 대형주 하락 출발…삼성전자·SK하이닉스 약세 https://www.jemin.com/news/articleView.html?idxno=855667
-   - 미국 반도체 수출 규제 강화에 코스피 하락? '삼성전자-SK하이닉스 매도... http://www.babytimes.co.kr/news/articleView.html?idxno=75191
-   - “연말 배당락 우려 제한적…반도체보다 비반도체 순환매 주목” https://biz.chosun.com/stock/stock_general/2026/12/28/ECFC73R4JJE7RJTMXS5DQYA72M/?utm_source=naver&utm_medium=original&utm_campaign=biz
-9. **증시** (언론사 14곳)
-   - [AI MY 증시전망] 미 증시 훈풍에 반등 시도…연말 수급 공방 속 제한적... https://www.newspim.com/news/view/20261228000078
-   - 연말 배당락 앞두고 수급 변동성...오늘 증시는? https://www.ytn.co.kr/_ln/0102_202612280900554647
-   - [2027 금융리포트/증시] 다시 팔천피?···증권가가 바라본 정미년 증시... https://www.seoulfn.com/news/articleView.html?idxno=646792
-10. **개인정보 유출** (언론사 7곳)
-   - 투썸플레이스 임직원 개인정보 유출…위탁사 LG CNS 외부 침입 https://www.busan.com/view/busan/view.php?code=2026122809062249344
-   - 투썸플레이스, 전·현직 임직원 개인정보 유출... 급여 정보 포함 https://www.ytn.co.kr/_ln/0102_202612280902250267
-   - 투썸플레이스, 임직원 개인정보 유출…주민번호부터 급여 내역까지 http://www.yonhapnewstv.co.kr/news/AKR20261228085229zdQ
+4. **월급·생활 속 경제** (언론사 28곳)
+   - 경기 시군 중 파주만 'S등급'…4년 연속 물가관리로 특교세 1억 챙겼다 https://www.greened.kr/news/articleView.html?idxno=358724
+   - 수원특례시, 65세 이상 보훈명예 수당 3만원 인상 http://www.enewstoday.co.kr/news/articleView.html?idxno=2508924
+   - 수원 임신부, 1월부터 가사지원 최대 20만 원 받는다… 생활비 절감 '종... https://news-s.kr/view.html?id=L2612280954432cf6
+5. **코스피** (언론사 33곳)
+   - 코스피 , 장 초반 약세…코스닥은 상승 전환 https://view.asiae.co.kr/article/2026122810060977574
+   - 코스피 , 반도체주 약세에 5200선 하회…외국인·기관 매수에도 하락 https://www.fnnews.com/news/202612280957487856
+   - [개장] 연말 배당락 경계감… 코스피 1%대 하락 http://www.hansbiz.co.kr/news/articleView.html?idxno=898664
+6. **LG전자** (언론사 22곳)
+   - LG전자 임직원 봉사단, 올해 4544시간 나눔···62개 조직 참여 https://www.smartbizn.com/news/articleView.html?idxno=163596
+   - LG전자 '라이프스굿 봉사단', 올해 누적 4544시간 봉사 https://www.industrynews.co.kr/news/articleView.html?idxno=92309
+   - “해양 정화부터 장례 지원까지”? LG전자 라이프스굿, 올해 4544시간 봉... https://www.viva100.com/article/20261228500042
+7. **기보 현대차** (언론사 13곳)
+   - 기보, 현대차·기아 협력사에 1000억원 협약보증 "경영안정 지원" http://www.newsroad.co.kr/news/articleView.html?idxno=70336
+   - 기보, 현대차·기아·기업은행과 협약…협력사에 1000억 보증· 금리 우대 https://www.newsian.co.kr/news/articleView.html?idxno=103933
+   - 기보, 현대차·기아 협력사에 1000억원 금융지원 https://www.kfenews.co.kr/news/articleView.html?idxno=670768
+8. **금리** (언론사 18곳)
+   - [채권 금리 POLL] "최근 금리 낙폭 과도해"…반등 내다본 전문가들 https://news.einfomax.co.kr/news/articleView.html?idxno=4451434
+   - 트럼프 "美 최대 적은 中·러시아 아닌 연준…세계 최저 금리 돼야" https://www.news1.kr/world/international-economy/6399923
+   - 한양증권, 신용융자·주담대 금리 180일간 연 4.79%로 인하 https://www.sedaily.com/article/20131502?ref=naver
+9. **반도체** (언론사 16곳)
+   - 장성군, 반도체 클러스터·공공기관 유치 지원 요청 https://www.econovill.com/news/articleView.html?idxno=762400
+   - [ETF 열전] 반도체 대신 방산·현대차…나흘 만에 23% 급등 https://www.newsworks.co.kr/news/articleView.html?idxno=908204
+   - 코스피 , 美 대중 반도체 수출 규제 우려에 1%대 하락 출발 http://www.beyondpost.co.kr/view.php?ud=202612280955041208be44c0aacd_30
+10. **아파트** (언론사 14곳)
+   - 올해 서울 아파트 전셋값 9.88% 상승…11년 만에 최대폭 기록 https://www.widedaily.com/news/articleView.html?idxno=306934
+   - 서울 아파트 월세 물건 20% 급증…세제개편에 집주인 '월세 전환' https://news.sbs.co.kr/news/endPage.do?news_id=N1008912079&plink=ORI&cooper=NAVER
+   - 내년 전국 민간 아파트 분양 18.6만가구...올해보다 3.5% 줄어 https://www.newspim.com/news/view/20261228000225
 
 ## 신청 마감 임박
 - 재외공관 68곳서 청년 77명 파견 요청… 제주도, 최대 6명 추천 (마감 2027-01-07) https://www.fnnews.com/news/202612271429385857
@@ -50,33 +50,33 @@
 - 화성시, 2027년 1단계 희망내일사업 155명 모집…내년 2월부터 근무 (마감 2027-04-23) https://www.gukjenews.com/news/articleView.html?idxno=3793967
 
 ## 최근 24시간 소식
-- “STO로 태양광·풍력 자금조달 추진”…오늘 민주당 토론회 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02112326645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- [ 정책 포커스] 정부, '3대 민생 프로젝트' 추진…2027년 50조원 규모 재정... (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=103674
-- 미국 기업들, 2027년 줄줄이 가격 인상 예고…소비자 부담 가중 우려 (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=411797
-- 금시세·금값 28일 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612280128
-- 미국, 국가채무 이자 지출이 국방비 추월…재정 부담 갈수록 커져 (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=411794
-- 기보, 현대차·기아 협력사에 1000억원 규모 보증 지원 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612280021
-- 용인시 올해의 뉴스 1위 '국가 철도 망 3개 신규 사업 반영' (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5099634
-- 충남도, 국토교통부 '서해선∼경부고속선 연결선 철도건설사업' 기본계... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=735935
-- 노원구, 서울시 정비사업 평가 우수 자치구 선정…재건축 행정 속도 성... (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5099670
-- 화성시 ‘(가칭)마도~송산 고속화도로’ 13.5km 민자적격성 조사 의뢰 (inews24.com) http://www.inews24.com/view/9992285
-- 국토부, 6794억 들여 서해안 고속 철도 시대 연다…홍성~용산 41분·군산... (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103932
-- 부천 경인선 철도 지하화 국가계획 반영…원도심 재편 탄력 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5099665
-- 시흥시, 상하수도요금 복지감면 온라인 신청 서비스 시행 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2508876
-- 美 퇴직연금 업체 사이버 사고…1100만 명 계좌 이용 차질에 자산 보호... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=411799
-- 美 민주당, 중간선거 압승으로 신임 의원 대거 입성…의정 경험 부족 우... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=411798
-- 송파구, 사회복지 담당 공무원 대상 명화 활용 마음 건강 교육 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5099661
-- 시흥시, 지방물가 안정관리 A등급…특교세 5000만원 확보 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5099630
-- [속보] 코스피 , 1.40% 내린 5,173.20 개장…코스닥도 하락 출발 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261228090829wFr
-- [모닝 리포트] "현대차, 실적보다 밸류에이션 매력도 부각이 중요할 202... (newspim.com) https://www.newspim.com/news/view/20261228000093
-- [대전 24시] 대전교통공사 '지하철 타고 빵빵여행'…대표 관광자원으로... (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=398838
-- "연말 배당락 충격 제한적…IT하드웨어·가전 순환매 주목"<한국투자證... (news2day.co.kr) https://www.news2day.co.kr/article/20261228500028
-- [자산관리와 절세] 현금은 노는 돈? 지금 전문가들이 현금을 늘리는 이... (theviewers.co.kr) https://theviewers.co.kr/View.aspx?No=4375994
-- 세계 집값, 16분기째 하락 (choicenews.co.kr) http://www.choicenews.co.kr/news/articleView.html?idxno=174361
-- [속보] 코스피 , 1.40% 내린 5,173.20 개장 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261228090758gg9
-- 라] 올해 연말정산 부터 초등 저학년 예체능 학원비도 세액공제 (andongmbc.co.kr) http://andongmbc.co.kr/adboard/NewsView86473
-- 투썸플레이스도 해킹 피해...임직원 주민번호· 급여 내역까지 털려 (livebiz.today) https://www.livebiz.today/news/articleView.html?idxno=208090
-- 상주시, 보건복지부 의료 급여 사례관리 우수사례 선정 (andongmbc.co.kr) http://andongmbc.co.kr/adboard/NewsView86475
-- 한국주택금융공사, 12월 금융 공공기관 브랜드평판 1위 기록 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=145586
-- [디지털포스트 모닝픽] 네덜란드 법원, 메타 AI 안경 판매 금지 (ilovepc.co.kr) https://www.ilovepc.co.kr/news/articleView.html?idxno=61774
-- 물가 30% 뛴 아르헨…연어 트럭 뒤집히자 500명 몰려, '24t' 싹쓸이 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02105766645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 장성군, 반도체 클러스터·공공기관 유치 지원 요청 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=762400
+- 사천시, 2027년 상반기 사천시 농산물통합상표 ‘마시뜨라’ 사용 신청 ... (viva100.com) https://www.viva100.com/article/20261228500276
+- [주택공급 점검] PF 애로 해소하지만…공사비·규제 부담 '여전' (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451438
+- 재경부 정책 MVP 대상 '청년 일자리 대책 마련' (taxtimes.co.kr) https://www.taxtimes.co.kr/news/article.html?no=278431
+- [주택공급 점검] 전월세 공급, '숫자'와 '체감' 사이 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451440
+- 서해선 KTX, 2035년 홍성-서울 41분 시대 연다 (viva100.com) https://www.viva100.com/article/20261228500292
+- 1550원에 태종대~해운대…부산 관광특화 시내버스 ‘777번’ 신설, 관광... (munhwa.com) https://www.munhwa.com/article/11641587?ref=naver
+- 안양시, 올 한해 적극 행정 흘린땀 '풍성한 수상'으로 결실 맺어 (ifm.kr) https://news.ifm.kr/news/articleView.html?idxno=488463
+- [뉴공 아카이브]퍼니포: ‘조희대 탄핵 심판’ 첫 변론준비기일 D-1… 국... (ddanzi.com) http://www.ddanzi.com/902589808
+- 적금으로 둔갑한 종신보험 … 대출 권유까지 (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=249005
+- LG전자 임직원 봉사단, 올해 4544시간 나눔···62개 조직 참여 (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=163596
+- 억대 부담금 현실화에 집값 출렁…재초환 갈등 최고조 (sedaily.com) https://www.sedaily.com/article/20131515?ref=naver
+- 회계사들 "내년 1분기 경기 개선 전망…AI·통상 변수에 폭 제한" (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02355046645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 생활공간에서 받는 의료서비스 전국 최초 의료집중형 장애인거주시설 ... (korea.kr) https://www.korea.kr/news/reporterView.do?newsId=148977850&call_from=naver_news
+- [단독]돌봄시설 없고 예산 1억7500만원도 반납…장흥군, 장애가정 복지... (mk.co.kr) https://www.mk.co.kr/article/12243948
+- 경상국립대, AI로 투석 환자 일상 돌봄체계 구축 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1439155
+- [주간 뉴욕증시] 올해 마지막 거래 주간…FOMC 의사록·산타 랠리 주목 (newsis.com) https://www.newsis.com/view/NISX20261228_0003925223
+- KB국민은행, 최고 연 4.10% 정기예금 출시 (bizwork.co.kr) https://www.bizwork.co.kr/news/articleView.html?idxno=422160
+- 코스피 , 장 초반 약세…코스닥은 상승 전환 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122810060977574
+- 송도 글로벌타운 3단계 사업, 주거부문 대상 수상 (ikld.kr) http://www.ikld.kr/news/articleView.html?idxno=346433
+- 호찌민 메트로 2호선 첫 지하역 벽체 완성…현대로템 전동차 납기는 202... (the-today.com) https://www.the-today.com/news/articleView.html?idxno=95825
+- 토스뱅크 허진영 리더, 금융재산조사 지원 공로로 복지부 장관 표창 (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=122121
+- 경기 시군 중 파주만 'S등급'…4년 연속 물가관리로 특교세 1억 챙겼다 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=358724
+- 한은 "내년 물가 2% 웃돌고 성장세 견조"… 기준금리 결정에 집값도 변수 (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=328804
+- 용인시, 시민이 뽑은 올해의 뉴스 1위···' 철도 지형 변화' (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2508912
+- 제천시보건소, 2027년 1월부터 '아동의료비 본인부담 100만원 상한제' 시... (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=328803
+- 원주시, 청소년 교육·문화활동에 월 최대 7만 원 지원…내년 1월 4일부... (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612280052
+- 원주시, 고유가 피해 지원금 집행 평가 '최고등급'…특별교부세 1억 5천만... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3794013
+- 수원시, 내년 임신부 가사비 최대 20만원 지원…무료 순환버스도 운행 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=925311
+- '응급실 없는' 보은군…응급의료·소아청소년과 진료 교통비 지원 (news1.kr) https://www.news1.kr/local/sejong-chungbuk/6399965

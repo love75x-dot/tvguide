@@ -1,19 +1,21 @@
 {
- "updated": "2026-12-28T09:10:44.737414+09:00",
+ "updated": "2026-12-28T10:08:46.828957+09:00",
  "hot": [
+  {
+   "name": "스포티지",
+   "count": 10,
+   "prev": 0,
+   "rise": -5,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
+  },
   {
    "name": "코나",
    "count": 10,
    "prev": 0,
-   "rise": -36,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "스포티지",
-   "count": 9,
-   "prev": 0,
-   "rise": -39,
+   "rise": -4,
    "moto": false,
    "why": []
   },
@@ -21,7 +23,15 @@
    "name": "렉스턴",
    "count": 8,
    "prev": 101,
-   "rise": -5,
+   "rise": 28,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "GV90",
+   "count": 6,
+   "prev": 6,
+   "rise": -25,
    "moto": false,
    "why": []
   },
@@ -29,7 +39,7 @@
    "name": "아이오닉 5",
    "count": 3,
    "prev": 2,
-   "rise": -39,
+   "rise": -8,
    "moto": false,
    "why": []
   },
@@ -37,23 +47,15 @@
    "name": "GV70",
    "count": 3,
    "prev": 0,
-   "rise": -34,
+   "rise": 0,
    "moto": false,
    "why": []
   },
   {
    "name": "싼타페",
-   "count": 3,
-   "prev": 13,
-   "rise": -64,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "아반떼",
    "count": 2,
-   "prev": 0,
-   "rise": -38,
+   "prev": 14,
+   "rise": -47,
    "moto": false,
    "why": []
   },
@@ -61,25 +63,25 @@
    "name": "PV5",
    "count": 2,
    "prev": 32,
-   "rise": -51,
+   "rise": -26,
    "moto": false,
    "why": [
     "판매 1위"
    ]
   },
   {
-   "name": "GV90",
+   "name": "E클래스",
    "count": 1,
-   "prev": 6,
-   "rise": -25,
+   "prev": 0,
+   "rise": null,
    "moto": false,
    "why": []
   },
   {
-   "name": "필랑트",
+   "name": "GLC",
    "count": 1,
-   "prev": 3,
-   "rise": -14,
+   "prev": 0,
+   "rise": -15,
    "moto": false,
    "why": []
   }
@@ -115,6 +117,14 @@
    "date": null,
    "title": "“화면 하나 때문에?” 제네시스 신형 G90, 내년 1월로 출시 연기",
    "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065599178879189",
+   "moto": false
+  },
+  {
+   "name": "스포티지",
+   "status": "tbd",
+   "date": null,
+   "title": "기아 대표 SUV '스포티지', 내년 6세대 모델 출시 ... 6년 만에 완전히 바...",
+   "link": "https://www.insight.co.kr/news/587663",
    "moto": false
   }
  ]

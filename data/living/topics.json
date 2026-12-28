@@ -1,15 +1,28 @@
 {
- "updated": "2026-12-28T09:10:44.737414+09:00",
+ "updated": "2026-12-28T10:08:46.828957+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 36,
+   "count": 38,
    "angles": [
     "절약",
+    "추천",
     "방법"
    ],
    "items": [
+    {
+     "title": "이상고온 물러가고 찾아온 한파… 난방 가전·헤비다운 수요 '꿈틀'",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=306935",
+     "t": "2026-12-28T10:04:00+09:00",
+     "by": "widedaily.com"
+    },
+    {
+     "title": "삼성전자, 냉 난방 시스템 'EHS 올인원' 국내 출시",
+     "link": "https://www.bizwork.co.kr/news/articleView.html?idxno=422137",
+     "t": "2026-12-28T10:00:00+09:00",
+     "by": "bizwork.co.kr"
+    },
     {
      "title": "폭설·한파에 유통업계 '겨울 특수'…난방가전·패딩 수요 급증",
      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103927",
@@ -27,18 +40,6 @@
      "link": "https://www.seoul.co.kr/news/economy/industry/2026/12/28/20261228032002?wlog_tag3=naver",
      "t": "2026-12-28T05:04:00+09:00",
      "by": "seoul.co.kr"
-    },
-    {
-     "title": "[발언대] 난방 용품 속 작은 불씨, 방심하면 큰 재앙",
-     "link": "https://www.kwnews.co.kr/article/20261125500390",
-     "t": "2026-12-28T00:02:00+09:00",
-     "by": "kwnews.co.kr"
-    },
-    {
-     "title": "삼성전자 ‘냉 난방 ·온수 결합 히트펌프’ 국내 출시",
-     "link": "https://www.joongang.co.kr/article/25491134",
-     "t": "2026-12-28T00:02:00+09:00",
-     "by": "joongang.co.kr"
     }
    ]
   },
@@ -48,6 +49,12 @@
    "count": 16,
    "angles": [],
    "items": [
+    {
+     "title": "DN솔루션즈, 지역사회 이웃과 ‘사랑의 김장 ’ 나눠… 16년째",
+     "link": "https://siminilbo.co.kr/news/newsview.php?ncode=1160268451818572",
+     "t": "2026-12-28T09:50:00+09:00",
+     "by": "siminilbo.co.kr"
+    },
     {
      "title": "전북 순창농협·주부봉사단, 김장 김치 담가 영농회 나눔",
      "link": "https://www.nongmin.com/article/20261223500450",
@@ -71,12 +78,6 @@
      "link": "https://www.newsis.com/view/NISX20261227_0003924976",
      "t": "2026-12-27T20:13:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "완주지역자활센터 일자리부터 김장 ·주거 개선까지",
-     "link": "https://sjbnews.com/news/news.php?number=896420",
-     "t": "2026-12-27T18:09:00+09:00",
-     "by": "sjbnews.com"
     }
    ]
   },
@@ -204,6 +205,40 @@
    ]
   },
   {
+   "name": "정리",
+   "kind": "정리·수납",
+   "count": 4,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "“포장지 롤 눕힐 곳 없다면”…세로 수납으로 한곳에 정리",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=432056",
+     "t": "2026-12-28T10:00:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "“자식 죽은 집, 과일 깎아 먹더라” 유품 정리 사 경악한 장면",
+     "link": "https://www.joongang.co.kr/article/25491090",
+     "t": "2026-12-27T17:45:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "[위키꿀팁] 딸기 씻는 법과 냉장 보관, '소금물'·식초물 비율 정리",
+     "link": "https://www.wikitree.co.kr/articles/1186535",
+     "t": "2026-12-26T12:38:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[위키꿀팁] '우엉' 갈변 막는 법, 물에 담그는 시간과 손질 순서 정리",
+     "link": "https://www.wikitree.co.kr/articles/1186374",
+     "t": "2026-12-25T12:40:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
    "name": "관리비",
    "kind": "생활비·절약",
    "count": 3,
@@ -309,34 +344,6 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=01079126645682456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-26T00:02:00+09:00",
      "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "정리",
-   "kind": "정리·수납",
-   "count": 3,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "“자식 죽은 집, 과일 깎아 먹더라” 유품 정리 사 경악한 장면",
-     "link": "https://www.joongang.co.kr/article/25491090",
-     "t": "2026-12-27T17:45:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "[위키꿀팁] 딸기 씻는 법과 냉장 보관, '소금물'·식초물 비율 정리",
-     "link": "https://www.wikitree.co.kr/articles/1186535",
-     "t": "2026-12-26T12:38:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[위키꿀팁] '우엉' 갈변 막는 법, 물에 담그는 시간과 손질 순서 정리",
-     "link": "https://www.wikitree.co.kr/articles/1186374",
-     "t": "2026-12-25T12:40:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -509,20 +516,6 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=430345",
      "t": "2026-12-26T02:04:00+09:00",
      "by": "vegannews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "조명",
-   "kind": "인테리어·가구",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "'동네 한 바퀴' 400회, 정몽주·최무선·박인로 고향 영천 조명",
-     "link": "https://www.nc.press/news/articleView.html?idxno=633987",
-     "t": "2026-12-25T09:30:00+09:00",
-     "by": "nc.press"
     }
    ]
   },

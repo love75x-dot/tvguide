@@ -1,16 +1,16 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-28 09:10 (한국 시간)
+갱신: 2026-12-28 10:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 36건) · 많이 다룬 방향: 절약, 방법
+- **난방** (계절 살림, 기사 38건) · 많이 다룬 방향: 절약, 추천, 방법
 - **김장** (계절 살림, 기사 16건)
 - **보일러** (계절 살림, 기사 16건) · 많이 다룬 방향: 절약, 방법
 - **전기요금** (생활비·절약, 기사 11건) · 많이 다룬 방향: 절약, 주의
 - **동파** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의, 방법
+- **정리** (정리·수납, 기사 4건) · 많이 다룬 방향: 방법
 - **관리비** (생활비·절약, 기사 3건)
 - **먼지** (청소·세탁, 기사 3건) · 많이 다룬 방향: 방법
 - **생활비** (생활비·절약, 기사 3건) · 많이 다룬 방향: 절약, 추천
 - **신혼집** (인테리어·가구, 기사 3건)
-- **정리** (정리·수납, 기사 3건) · 많이 다룬 방향: 방법
 - **다이소** (주방·생활용품, 기사 2건)
 - **트리** (인테리어·가구, 기사 2건)
 - **고물가** (생활비·절약, 기사 1건) · 많이 다룬 방향: 추천
@@ -34,6 +34,19 @@
 - 할인행사: 블프, 쓱데이
 
 ## 최근 리빙 소식
+- 레꼴뜨, ‘2026 올해의 우수브랜드 대상’ 주방가전 부문 2년 연속 1위 선... (kbsm.net) https://www.kbsm.net/news/view.php?idx=547657
+- 이상고온 물러가고 찾아온 한파… 난방 가전·헤비다운 수요 '꿈틀' (widedaily.com) https://www.widedaily.com/news/articleView.html?idxno=306935
+- 공기에서 열을 얻어 집을 데운다…가정용 히트펌프 내년부터 고효율 인... (dailyt.co.kr) https://www.dailyt.co.kr/article/view/dlt202612280003
+- [사설] 2026년 에너지 시장의 교훈 (todayenergy.kr) https://www.todayenergy.kr/news/articleView.html?idxno=307533
+- 글라스락, 불필요한 생활 습관 줄이는 역발상 새해 목표 제안 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2035661
+- 퍼실, 코요태 빽가와 두 번째 협업 영상 공개…여행 중 세탁 법 소개 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612280958436993204ead0791_12
+- “포장지 롤 눕힐 곳 없다면”…세로 수납으로 한곳에 정리 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=432056
+- 릴리스 게임즈 '원더 파우스,' 첫 CBT 참가자 모집…동물 변신·이색 도... (thedailypost.kr) https://www.thedailypost.kr/news/articleView.html?idxno=118271
+- 삼성전자, 냉 난방 시스템 'EHS 올인원' 국내 출시 (bizwork.co.kr) https://www.bizwork.co.kr/news/articleView.html?idxno=422137
+- DN솔루션즈, 지역사회 이웃과 ‘사랑의 김장 ’ 나눠… 16년째 (siminilbo.co.kr) https://siminilbo.co.kr/news/newsview.php?ncode=1160268451818572
+- 수와진, 김제 소외계층에 겨울이불 50채 기탁…10년째 나눔 (jeollailbo.com) http://www.jeollailbo.com/news/articleView.html?idxno=820956
+- 래미안안양메가트리아, 입찰 업무 효율 높인다 (aptn.co.kr) https://www.aptn.co.kr/news/articleView.html?idxno=113608
+- 부산시, 겨울철 안전관리 점검…한파쉼터·서면 인파밀집 현장 방문 (newsis.com) https://www.newsis.com/view/NISX20261228_0003925322
 - JB(주), 노후주택 에너지 효율 개선사업 앞장 따뜻한 보금자리 조 (gasnews.com) https://www.gasnews.com/news/articleView.html?idxno=128378
 - 맛없는 된장에 ‘이것’ 섞어보세요… 텁텁한 맛이 180도 달라집니다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186736
 - [독자 기고] 전기 보일러· 전기 온수기 효율등급 공백, 열부문 전기 화의 ... (e-platform.net) http://www.e-platform.net/news/articleView.html?idxno=108243
@@ -41,16 +54,3 @@
 - 롯데호텔앤리조트, 침구 사업 외연 확대…'해온' 차렵이불 출시 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=158555
 - 하이트진로, 서울·부산·인천 쪽방촌에 화재예방용품 전달...주민 겨울... (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=56446
 - 여주 가남읍, 의왕 이어 경기도 두 번째 분산에너지특화지역 선정 (mediagunpo.co.kr) http://www.mediagunpo.co.kr/22305
-- 폭설·한파에 유통업계 '겨울 특수'…난방가전·패딩 수요 급증 (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103927
-- JB주식회사, 주거환경 개선으로 에너지복지 실천 (ikld.kr) http://www.ikld.kr/news/articleView.html?idxno=346448
-- '오늘의집' 日 안방 뚫었다…오하우스, 100만 다운로드·K-리빙 거점 우... (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111562
-- "보일러 얼마 틀지도 않았는데 50만원" 고지서에 화들짝…외출모드 잘못... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122808205651630
-- 321만 가구가 VOD 1.76억시간 시청..SK브로드밴드, 올해 B tv 결산 공개 (kpenews.com) https://kpenews.com/View.aspx?No=4375947
-- '한국인의 밥상' 송년 특집, 새벽·소방관·집배원 밥상 위 감사 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16311573
-- [뉴스워커_롯데호텔앤리조트] '해온 100수 차렵이불' 출시…퀸·싱글 2종 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=521901
-- "술장고에 술 없으면 악몽"…120억 집에 사는 장윤정, 냉장고 5대 '쇼킹... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122806252324966
-- 겨울철 현명한 보일러 사용으로 난방 비 아낄 수 있어 (gasnews.com) https://www.gasnews.com/news/articleView.html?idxno=128365
-- [LG에너지솔루션 리스크] 공장 재가동에도 사내망 복구 지연… 배터리 ... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3088516
-- 박의환 대표 "멕시코 진출 발판, 에이쓰리 '미국시장 '에너지옵스' 도입... (gametoc.co.kr) https://www.gametoc.co.kr/news/articleView.html?idxno=114330
-- [Who Is ?] 이상훈 현대엘리베이터 대표이사 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455155
-- [Who Is ?] 김덕주 신세계인터내셔날 패션부문 대표이사 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=454878

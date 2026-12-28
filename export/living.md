@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-29 05:08 (한국 시간)
+갱신: 2026-12-29 06:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 50건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
+- **난방** (계절 살림, 기사 51건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
 - **김장** (계절 살림, 기사 24건)
 - **보일러** (계절 살림, 기사 23건) · 많이 다룬 방향: 절약, 방법
 - **가습기** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의
@@ -33,6 +33,14 @@
 - 할인행사: 블프, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 재생에너지 계약시장 상한가 어떻게 정하나…민관 비용평가 TF 출범 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01882726645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 침대형 헬스케어·테라피 부스…'AI웰니스홈' 파고드는 세라젬 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261227010010589
+- ‘제2의 월세’ 서울 아파트 관리비 월 31만원 육박… 5년 새 30% 뛰었다 (biz.chosun.com) https://biz.chosun.com/real_estate/real_estate_general/2026/12/29/VKPLUGT6Y5G23NMOY5RTLSKHVA/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- 재생에너지 계약시장 상한가 산정 착수…REC 가중치 개편 검토 (dailian.co.kr) https://www.dailian.co.kr/news/view/1732896/?sc=Naver
+- "집 팔아야 하니 재계약 어렵다"…'반강제' 생애최초 집주인 된 30대 직... (fnnews.com) https://www.fnnews.com/news/202612261051337101
+- 남가주 호텔서 일산화탄소 중독 사고 잇따라… 겨울철 난방 기기 주의 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=514010
+- 재생에너지 계약시장 도입 앞서…정부, 발전원별 가격 산정 착수 (newsis.com) https://www.newsis.com/view/NISX20261228_0003926481
+- 이불솜이 발치에 몰린다면…커버 끈과 크기부터 확인 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=432671
 - [공직자의 창] 교통사고 사망자, 생활도로에 답이 있다 (seoul.co.kr) https://www.seoul.co.kr/news/editOpinion/opinion/government-official-story/2026/12/29/20261229025002?wlog_tag3=naver
 - 찬바람에 난방 까지… 겨울철 메마르는 눈 관리하려면 (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81395
 - CA 주, 데이터센터 증가에 따른 주민 전기 요금 부담 방지 나서 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=513991
@@ -45,11 +53,3 @@
 - [사설]도내 첫 에너지 자급자족 발판을 마련한 고성군 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261228501749
 - 단양 매포읍지역사보協, 취약계층에 난방 비 전달 (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2458832
 - 평창군 미탄면새마을협의회, 취약계층 120가구에 만두 6천여 개 전달 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3794978
-- 금천구, 어린이집·기업들 성금·후원품 기탁 이어져 (siminilbo.co.kr) https://siminilbo.co.kr/news/newsview.php?ncode=1160290084782458
-- [봇규가 다봐드림] 청소 다 했어? 그럼 씻고 자!...걸레까지 찌는 로보락... (hellot.net) https://www.hellot.net/news/article.html?no=117437
-- “물건 그냥 집어갔다”…170년된 파리 백화점, 폐점 날 무슨 일 (joongang.co.kr) https://www.joongang.co.kr/article/25491411
-- [경기119] 가구공장·상가건물 큰 불…아파트 고드름 제거 (obsnews.co.kr) https://www.obsnews.co.kr/news/articleView.html?idxno=1548602
-- "문 열니 트럭 4대 짐이 가득"… 감동클리닝, '경매폐기물 정리 ' 출시 (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93469
-- 대우여객자동차㈜·우리버스㈜, 김장 김치 230박스 전달 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589976
-- 신천지자원봉사단 안동지부, 안동시 시각장애인 등 생활지원센터와 업... (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=773926
-- 발에 가글을 부어보세요… 생활의 지혜가 따로 없네요 [위키 꿀팁 ] (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186744

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-29 05:08 (한국 시간)
+갱신: 2026-12-29 06:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 하정우, ♥차정원과 결혼 후 첫 럽스타…클쓰 사진에 '좋아요' 꾸욱 (기사 1건) https://news.nate.com/view/20261228n30751
 - '이다은♥' 윤남기, 재혼 후 가슴으로 낳은 8세 딸 리은…생각만해도 ... (기사 1건) https://news.nate.com/view/20261228n30487
@@ -23,6 +23,8 @@
 - '나솔' 35기 광수, 엑셀방송 출연 의혹→추가 정황까지…"女 BJ에게 수천... (기사 1건) https://news.nate.com/view/20261228n16825
 
 ## 최근 연예 기사
+- 차정원, 결혼 후 첫 크리스마스 해변에서 럽스타…하정우는 좋아요 (스페셜타임스) https://news.google.com/rss/articles/CBMickFVX3lxTE9CLUxUY2stQ1NqcHd5LUR5ZmlZNTFpVW5jT2NpNGZpSEtTYWNFbGI2Z3pyM0xVNTJUZ2dhUndZMVNCWDNyaGNmTHhlS1NxRWYtZnc0aFV1R3FyeFFYTF9TZWd3NGNwbExZbU9LbHkwQjlsdw?oc=5
+- 2회 만에 시청률 1.1%로 하락… 올해 최저 '불명예' 뒤집어쓴 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IVTl3dmRDRUI3b0VRSnVWSFlzUlBfT2VrOTQ4QkVzQWpfamdqMEkwQ1BKb1NLZ3oyeXRwd2FHT3NBS005VXlZNXhnaE5MM0VFQ1BjUkd3?oc=5
 - 유재석·이서진·신동엽·전현무·김구라·지석진, '2026 SBS 연예대상' 올해의 예능인 선정 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE14S0dfMnVlVGxVNExka29icmYwQVk3MUM0T1BWYUNON1FkVmVrMEFSS3V0dmhsMWprZjU5UzhRZFFpRWFBekxCM2kwaVBlYXlkRzdQc2pqT1BmeWRjMmZFLUNGUWkyc2IzWDZOV0JR?oc=5
 - 연기대상 누구 주나…넘치는 SBS·모자란 KBS·난감한 MBC [MD이슈] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE44OC1WSHEtVVM3c2NaUldwVVdhaFFjNVdYOU9hMnZDbWlBZGhvNGIwNlNpRVE4bFZUY2hYOXlRY09Ndm5qOEsyZ1Y0LVlhdTU0NklCWWJmdm9RTjlxSXJGWE1kalNyQQ?oc=5
 - 에이티즈, 오늘은 예능 대신 ‘가요대전’ 접수 (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2dmJyVEpIbzU1VlFKUzlGaVRvaWQzMkxHN3VvZXNGSjMwOFBubU1ySkJZV3A5WlplSzBNVFV2SUFuaERwM3V2M2FoNWdFWERZeDFsc1lBQmRDbHRqZzVNQlJURQ?oc=5
@@ -39,8 +41,7 @@
 - [조상권의 경제이야기] 반도체 호황과 AI 혁신이 빚은 2026년 경제 드라마 (뉴스N연합) https://news.google.com/rss/articles/CBMiSkFVX3lxTFAwMTFZdFVUQllaZU4yNlFqd0pKd0YzU0hGbHl6dVlmQVFjNzA5VGVXbFlrVHFfaUdTYWtaZTRLWUliTkEtb0JLM3RR?oc=5
 - [연예리포트] 12월 31일 TV에서 무엇을 볼까…연말 특집방송 총정리 (강릉뉴스) https://news.google.com/rss/articles/CBMib0FVX3lxTE5pRklxTGhVSlJxQmdsTmM3dE9tdDJXcWZZSDYtSUZldVZwWHhNeDZkR0xPT0VyWUlSdnlnQTBoOHQ4cFRFM1pUOFZZY0I1Zk5sOWtaRHlGbjl2YW9VUkZfeXd2RkY0UUdpMmFtdkFjdw?oc=5
 - [사극 납시오②] "역사는 국민과 늘 같이"…수백 년 전을 담는 법 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDcGozME0ySDlkMF9kdEF3eXlFai1jNzJ4aGpSd2daWE9MWm5uYmtuTnZvYU9GeEltNDBpUXNVRzdwUkp2N21Obk9LWmxnS3pNVHdVQUFZNTlRbUto0gFXQVVfeXFMT3AxNDUyeVFrazJhV0dydHNUbXhldGZpNHNZaERLZDhTU0RqM1VpdTI0S0JyNS1TSVhubFI2VkJFX2Nyajl5aDRhOGR0cnRMbXZ4SWgzZl9R?oc=5
-- 누가 누구보고 아름답대..송혜교, 수지 시사회 달려간 '특급 의리' (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxPZHNxNEJfYTR5c3ltVkFTem0ycjhxS0NySEFydmI0dXF5Rk11XzVJczBGdkx1clVfR3dsdXpfSzBtcFZfY1V3eWZiTU84c1p4UzY4NEVTRFZmRHZpNHpaWWtQdEV4NklwQkVOWDV5RXZJd0Z5OWU5c3pzdkRIZzd0aHd4Z1I1YmhKRDZ2bDVDT3NTWXfSAacBQVVfeXFMTkxuYk5yWUlhM3M2QzlKUHBVVjBRcWtLUndXbDg4WmV1cWttQUM5eHUzV2JJRDVwYzAwTnQydUZFUVVIdDRLUkh6RFM4MnVlblctdTlTaDhBMlFoVWtVQ1VMT3BNS0ZNem5saHVkZUpzZFJtR2tRcnByLUVVamJDSExmUGVVNVFaVlNaY0FjZUV2Y25STjdQSUZTNDBIT281eXNzWXZlSkk?oc=5
-- [움짤] 수지, 실연 없는 미모 사강 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WZ0ZLSmpuRTBaUG9haXh3LVFkVWotX1hJM2dSTkhTVDJwTXkzcmxmbEZYNHVMcUtmTnFicmF3UUlCMldEbnJWQmNZTXllZjQ2SGtScGJxdDEzZXJOai1iRA?oc=5
+- [움짤] 수지, 실연 없는 미모 사강 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE53Y1dfdi1DcGVpUXI4OUs4VHhiZGtzdEpJMXNYa3VJbWtQRlpaaVpTQlNBVGU2SUxEaVF5TGtmaTcxSUdqOU1uZklXcTNJVDJtVDhLcDk3NUFiMFhGRy04U3BlRUp4UXhZd2RSRzJCMndUeVZH?oc=5
 - 조진웅, 김혜수에 뒤늦은 고백…장기 미제 전담반 결성 예고 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZTkpueXkyWjNzNUFLcmtVMmxDRHk1OXRIQ2RTM3pDSkZyOEpKNm8tYkViTnVCSVBUUXNNbXZ6MmEzcVhTZmpJYVd3Y3Q4ZEtkLVJRQ3lDR00xR2FOaWU5SkdsNzNsdw?oc=5
 - 무형유산 ‘순천 송천달집태우기’ 새 예능보유자에 배종연 선생 인정 > 뉴스 (더코리아) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9lTTE2RmhlMTZGX29yVVd4UnhYQkt2MkRRNVBwWXhSNHVtM1AxdV9BSjI0dF85cUd2MXpyRkhzXzlyQUtnZmVUcG91MA?oc=5
 - 드라마 라이어 집중분석 | 성폭력/강제추행 (로톡) https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvWVV4M1Q2SzlnZnlYU1p5b0JBVTdIQ1U1VmZBVGtmaThydWpNQUF2cnVDNlJtQ2VHblpGWU90bWtRcmw1VDU3THp2WHd1aXc?oc=5
@@ -52,4 +53,3 @@
 - 구준엽, 故 서희원 237평 펜트하우스 138억 매각 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE9jNUFXNnJfUjhDUlZZSG1JRFpUQk9taHlMMXdRY2l1WEhnalNQaXEtRVFaSFVXbWlJMW5zaWx4S2RBbEwtdlJvN3k2c0duS2I0NkxaT1NiMGZXcV9rR3FuSXJNTEF4ME14RlE?oc=5
 - 드라마 해리포터, 공개 일정·등장인물·시리즈 순서 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5xM3k2RlBOak41dUF6akdWU3FncUZIck40TXRiX3VBMGwyZ2xGaWoxTDBuSlFTYmZSblduVEhEUjBUSEJOczl4MVZWUmZnWGU5RUdtY1ZnS3N5Y3VTNUZFdmtVNTVPS1pzR25NQzdCeFNuUQ?oc=5
 - '고딩형사' 금동현 첫 스크린 도전…윤경호·김혜윤과 호흡 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE11bV94QTNzQndHcE1DbVdwakw1T2MxLVh1NXZWR1BoSGVWUldLRWhXeWtZb1g4bWo1RGUtc1F6dXpHa0xHTGIyek5LZk9DU2daVWhYVGRqZUxsVkpXaXRmelU5WWNsQ2FrTy1oa05B?oc=5
-- 131만 유튜버, 열애 공개 하루 만에 결별…"10세 연하 여친 바람" 주장 (뉴시스) https://news.google.com/rss/articles/CBMieEFVX3lxTFBlY2xSUlppOGJfWjFHRU5DRGxNZGRNUzlkSU12YzZUNzlLM2tIRzBLQ1RGcnU3TWJ0U1dWSXFCS2tFTldEcmdGZkMzSnpRWllTeVYxQzFCcXhqeERWc3RxYWs2eVdiRjJocWNQSjRDQTctZ3VRNUl5N9IBeEFVX3lxTFBlY2xSUlppOGJfWjFHRU5DRGxNZGRNUzlkSU12YzZUNzlLM2tIRzBLQ1RGcnU3TWJ0U1dWSXFCS2tFTldEcmdGZkMzSnpRWllTeVYxQzFCcXhqeERWc3RxYWs2eVdiRjJocWNQSjRDQTctZ3VRNUl5Nw?oc=5

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:08:48.407032+09:00",
+ "updated": "2026-12-29T06:08:44.072818+09:00",
  "hot": [
   {
    "name": "렉스턴",
@@ -58,16 +58,6 @@
    ]
   },
   {
-   "name": "셀토스",
-   "count": 3,
-   "prev": 0,
-   "rise": -37,
-   "moto": false,
-   "why": [
-    "리콜"
-   ]
-  },
-  {
    "name": "GV90",
    "count": 3,
    "prev": 4,
@@ -82,6 +72,14 @@
    "count": 3,
    "prev": 0,
    "rise": -32,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "셀토스",
+   "count": 2,
+   "prev": 1,
+   "rise": -37,
    "moto": false,
    "why": []
   },

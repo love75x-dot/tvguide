@@ -1,10 +1,10 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-29 01:08 (한국 시간)
+갱신: 2026-12-29 01:16 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 36곳)
+1. **도로·교통·철도 호재** (언론사 35곳)
    - 3기 신도시 첫 입주 코앞인데… 교통대책 31개 중 착공 4개뿐 https://www.donga.com/news/Economy/article/all/20261228/135279150/2
-   - 국도 확장 구간 30일 개통 …철원 관문 넓어진다 https://www.kado.net/news/articleView.html?idxno=2094226
    - 국도 확장 구간 30일 개통 …춘천~화천 빨라진다 https://www.kado.net/news/articleView.html?idxno=2094236
+   - 국도 확장 구간 30일 개통 …철원 관문 넓어진다 https://www.kado.net/news/articleView.html?idxno=2094226
 2. **부동산 호재** (언론사 15곳)
    - 3기 신도시 첫 입주 코앞인데… 교통대책 31개 중 착공 4개뿐 https://www.donga.com/news/Economy/article/all/20261228/135279150/2
    - 부산시, 청년 일자리부터 관광· 재개발 까지…도시 경쟁력 제고 https://www.industrynews.co.kr/news/articleView.html?idxno=92386
@@ -25,7 +25,7 @@
    - "지역균형발전, 울주에서 완성"…2차 공공기관 유치전 나선 울주군 https://www.tournews21.com/news/articleView.html?idxno=151278
    - 울산 기초지자체, 2차 공공기관 유치 경쟁 본격화 https://www.kmib.co.kr/article/20261228501807
    - 울산 구·군 '이전 공공기관 유치전' 불붙었다 https://www.ksilbo.co.kr/news/articleView.html?idxno=1076332
-7. **반도체** (언론사 16곳)
+7. **반도체** (언론사 15곳)
    - [뉴욕증시 개장] 미국 쿠바 공습·반도체 규제에 하락 출발…삼성전자 ... https://www.thefairnews.co.kr/news/articleView.html?idxno=99155
    - 미 달러화 강세…대중 반도체 규제·쿠바 공습에 위험회피 https://news.einfomax.co.kr/news/articleView.html?idxno=4451566
    - 미국 반도체 규제에 연말 매물 겹쳐…증시 약세, 두산에너빌리티도 하락 https://www.cbci.co.kr/news/articleView.html?idxno=639625
@@ -47,6 +47,10 @@
 - 시교육청, 교육급여 수급 미 신청 자 방문 신청 지원 (마감 2027-02-28) http://www.ujeil.com/news/articleView.html?idxno=397637
 
 ## 최근 24시간 소식
+- 가습기살균제 사망자 위자료 4억원…피해자 가족도 배상 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125080
+- [패트롤] 고양시-군포시-양평군-파주시-포천시 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261229028328970
+- 의왕시, 2026년 10대 뉴스 발표…'위례~과천선 의왕연장 국가철도망 구... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2432037
+- “누가 트럼프 좀 말려봐”…쿠바까지 폭격, 美의회도 못 막나 [이슈+] (ekn.kr) https://www.ekn.kr/web/view.php?key=20261229027578975
 - [박근종 칼럼] 한국은행 새해에도 '긴축'과 ' 금리 인상' 시사, 취약계층... (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=773847
 - 위솝, CU스쿨 유출···점주·근무자 급여 액·4대보험·비밀번호 포함 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029837
 - 열심히 일한 사람이 노후에 더 힘들어지는 사회 (koreatimes.com) https://www.koreatimes.com/article/11637052?utm_source=naver
@@ -73,7 +77,3 @@
 - [은행] KB국민, 수능 응시자 금융캠프 100명 모집…NH농협, 가상자산 통... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2432046
 - [머니 컨설팅]맞벌이 40대 부부를 위한 ‘50:40:10’ 전략 (donga.com) https://www.donga.com/news/Economy/article/all/20261228/135277782/2
 - [신(新)인물탐구(84)] 한진그룹 조원태 회장⑦ 리스크 관리 - 위기를 돌... (news2day.co.kr) https://www.news2day.co.kr/article/20261228500180
-- 부천시, 경인선 철도 지하화 국가계획 최종 반영 (cwn.kr) https://www.cwn.kr/news/articleView.html?idxno=65237
-- 추경호 대구광역시장, 2027년 위한 비전 설명 송년 기자회견 (pressian.com) https://www.pressian.com/pages/articles/2026122823560912711?utm_source=naver&utm_medium=search
-- 서울 아파트 값 2년 9개월만에 하락… 경기는 상승세 (donga.com) https://www.donga.com/news/Economy/article/all/20261228/135279166/2
-- 트럼프의 쿠바 공습…산타랠리 급제동 [박신영의 개장전 요것만] (hankyung.com) https://www.hankyung.com/article/202612297029i

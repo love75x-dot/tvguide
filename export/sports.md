@@ -1,7 +1,7 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-29 01:08 (한국 시간)
+갱신: 2026-12-29 01:16 (한국 시간)
 ## 지금 화제인 선수·팀
-- **이강인** (축구, 기사 66건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
+- **이강인** (축구, 기사 67건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
 - **손흥민** (축구, 기사 58건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **김민재** (축구, 기사 53건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과, 대표팀
 - **신유빈** (기타 종목, 기사 43건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
@@ -44,7 +44,11 @@
    - 신유빈 앞세운 대한항공, 종합탁구 여자 단체전 2연패 https://news.sbs.co.kr/news/endPage.do?news_id=N1008913376&plink=ORI&cooper=NAVER
 
 ## 최근 24시간 스포츠 소식
+- ''HERE WE GO 컨펌' 이강인 5개월 만에 배신 당하나, 시메오네+아틀레티... (sportschosun.com) https://www.sportschosun.com/football/2026-12-28/202612280100163860012274
+- 절대 1강은 없다… 프로배구 남녀부 '왕좌의 게임' (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=566187
+- 수원 kt, '전반 69점 화력쇼' 앞세워 DB전 6연패 탈출… 104-75 완파하고... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437239
 - ‘무관’ 김시우 상금은 ‘톱10’ (kmib.co.kr) https://www.kmib.co.kr/article/20261228501696
+- "강백호표 파워 스윙, ML에서도 통할 것"…美ML스카우트가 분석한 韓빅... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-29/202612290100164170012292
 - ‘신인감독 김연경2’ 종영… 프로팀 창단 목표는 미완 (kmib.co.kr) https://www.kmib.co.kr/article/20261228501829
 - 골잡이가 급한 전북, 1호 영입은 MF…벤투스럽네 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612290108006?pt=nv
 - 드래프트 5순위가 ‘대구의 왕’이 됐다 (kmib.co.kr) https://www.kmib.co.kr/article/20261228501691
@@ -70,7 +74,3 @@
 - 손흥민 다음으로 빛난 韓 프리미어리거 득점 2위, 사실상 EPL 생활 끝...... (sportschosun.com) https://www.sportschosun.com/football/2026-12-28/202612280100163780012268
 - " 이정후 는 기꺼이 처분하려 할 것" 충격 트레이드 주장! '바람의 손자' ... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553820073
 - 강원FC 수비진 개편 첫 퍼즐 '연제운' 정경호 감독과 4년 만에 재회 (kado.net) https://www.kado.net/news/articleView.html?idxno=2094278
-- [오피셜] 와! '낭랑 18세' 김예건 제대로 사고 쳤다…수비수 2명 제치고... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553820425
-- 프로골퍼 김민별 선수, 춘천성심병원에 1000만원 후원 (kado.net) https://www.kado.net/news/articleView.html?idxno=2094287
-- 새해 첫 티샷은 아부다비에서…2027년 골프 시즌 개막 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01102086645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 강릉 구정면 다목적 야외 문화공간 개방 (kado.net) https://www.kado.net/news/articleView.html?idxno=2094251

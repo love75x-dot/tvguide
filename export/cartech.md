@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-29 01:08 (한국 시간)
+갱신: 2026-12-29 01:16 (한국 시간)
 ## 지금 자동차 이슈
 1. **자율주행** (언론사 73곳)
    - BYD, 中 차량 300만대에 도심 자율주행 SW 무료로 푼다 https://www.chosun.com/economy/auto/2026/12/29/AXFPLLPPHJGFDKFNUU5V2FECNA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -51,30 +51,30 @@
    - 라이더유니온 “천룡인 아파트 전국 263곳···몇몇 고급아파트 유별난... https://weekly.khan.co.kr/article/202612281554001
 
 ## 지금 IT 이슈
-1. **개인정보 유출** (언론사 45곳)
-   - 교보증권도 해킹 피해…고객 857명 개인정보 유출 http://www.hansbiz.co.kr/news/articleView.html?idxno=899075
-   - 카카오클라우드, 이용자 개인정보 유출 …K-클라우드 해킹 '비상' https://www.m-i.kr/news/articleView.html?idxno=2036047
-   - 의협 홈페이지 해킹 …근무처·출신 의대 등 개인정보 유출 https://www.hankyung.com/article/2026122869957
-2. **해킹** (언론사 72곳)
+1. **유출** (언론사 85곳)
+   - 위솝, CU스쿨 유출···점주·근무자 급여액·4대보험·비밀번호 포함 https://www.nbntv.co.kr/news/articleView.html?idxno=4029837
    - 카카오클라우드도 해킹 , 개인정보 에 접속 인증키까지 유출 정황 https://byline.network/?p=9004111222633657
-   - 콜센터 솔루션 기업 매트릭스클라우드 해킹 …금융·공공기관 등 고객사... https://www.dailysecu.com/news/articleView.html?idxno=210573
    - 교보증권도 해킹 피해…고객 857명 개인정보 유출 http://www.hansbiz.co.kr/news/articleView.html?idxno=899075
-3. **보안** (언론사 27곳)
+2. **보안** (언론사 27곳)
    - ['26 금융권 결산 上] 보안 강화부터 결제시장 경쟁까지…카드사, 돌파... https://news.tf.co.kr/read/economy/2405987.htm
    - 선관위 보안 점검 조작·허위보고 혐의…현직 공무원 2명 구속영장 청구 http://www.biztribune.co.kr/news/articleView.html?idxno=365244
    - 서울시 정보 보안 공무원에 내부망 ‘흔들’ https://www.khan.co.kr/article/202612282102005
-4. **반도체** (언론사 22곳)
+3. **반도체** (언론사 23곳)
+   - 美 반도체 수출통제 강화에 중국, 한국에 협력 손짓 http://www.4th.kr/news/articleView.html?idxno=2125081
    - [사설] 미중 반도체 -희토류 충돌 현실화, 둑 단단히 쌓아야 https://www.hankookilbo.com/news/article/A2026122815300001156?did=NA
    - [마켓인사이드] 반도체 설비 증설 경쟁…시험대 오를 메모리 슈퍼사이클 https://www.news2day.co.kr/article/20261228500349
-   - [코인 시황] 美 대중 반도체 규제에 쿠바 공습까지…비트코인 4만8000달... https://www.newspim.com/news/view/20261228001146
-5. **배재규 한투운용** (언론사 8곳)
+4. **배재규 한투운용** (언론사 8곳)
    - [마켓H] 'ETF 아버지' 배재규, 한투운용 대표 5연임 내정 http://www.hansbiz.co.kr/news/articleView.html?idxno=899068
    - 배재규 한투운용 대표 5연임 내정…ACE ETF 성장세 이어간다 https://www.econovill.com/news/articleView.html?idxno=762524
    - 배재규 한투운용 사장 5연임 눈앞…35조 펀드 떼고 ETF 승부수 https://www.kukinews.com/article/view/kuk202612280179?mtm_campaign=naver
-6. **모두** (언론사 14곳)
+5. **모두** (언론사 14곳)
    - 靑, '모두의 AI ' 성능 논란에 개선 약속…유료화도 검토 http://www.4th.kr/news/articleView.html?idxno=2125078
    - 세차장 문제 가르치니 주유소 문제 헤매… ‘모두의 AI ’ 언제까지 애국... https://www.chosun.com/economy/tech_it/2026/12/29/75Y2DVKQHJDM5N53IKON746RHU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 청 "'모두의 AI ' 피드백 달라" https://www.kado.net/news/articleView.html?idxno=2094317
+6. **비서** (언론사 13곳)
+   - 스마트폰 쥔 업체가 AI 비서 시장도 쥔다? https://www.chosun.com/economy/tech_it/2026/12/29/M6HLY7J3ZNAZLNKSHQPWF32I4I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+   - AI 비서에 쇼핑·예약 맡길 때 매번 개인정보 동의 필요 없다 https://www.khan.co.kr/article/202612282047005
+   - AI 비서 상담 요청 전화 폭증… 은행 “가이드라인 절실” https://www.segye.com/newsView/20261228513682?OutUrl=naver
 
 ## 최근 자동차·오토바이 소식
 - [분석②] 구글, 제미나이 이용자 10억 명…스페이스X·앤트로픽 지분 가... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=99156
@@ -99,6 +99,7 @@
 - BYD, '신의 눈 C' 도심 주행 보조 평생 무료···300만명 대상 OTA 배포 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2509374
 
 ## 최근 IT 소식
+- 美 반도체 수출통제 강화에 중국, 한국에 협력 손짓 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125081
 - 靑, '모두의 AI ' 성능 논란에 개선 약속…유료화도 검토 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125078
 - 위솝, CU스쿨 유출···점주·근무자 급여액·4대보험·비밀번호 포함 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029837
 - 리테일테크, 랜섬웨어 감염···이름·휴대전화·이메일·주소 노출 우... (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029836
@@ -118,4 +119,3 @@
 - [사설] 미중 반도체 -희토류 충돌 현실화, 둑 단단히 쌓아야 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122815300001156?did=NA
 - 청 "'모두의 AI ' 피드백 달라" (kado.net) https://www.kado.net/news/articleView.html?idxno=2094317
 - 스페이스X 그록 4.8, 화요일 출시 설…AA 60점이면 4.7보다 25점 넘게 뛴다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187123
-- 태백시, 탄탄페이로 민생경제 선순환 확대…특별교부세 3억5,000만원 확보 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261228500667

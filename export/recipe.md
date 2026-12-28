@@ -1,12 +1,14 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-28 18:08 (한국 시간)
+갱신: 2026-12-28 19:08 (한국 시간)
 ## 지금 뜨는 요리
 - **된장전골** (알토란)
 - **산나물소갈비찜** (알토란)
 - **통조림**
 - **봄동비빔국수** (나 혼자 산다)
+- **낙지볶음** (오늘N)
 
 ## 최근 방송·유튜브 레시피 기사
+- 오늘N 맛집 소개, 포항 구룡포시장 겨울 해산물과 철판 낙지볶음…주요... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=639605
 - 아이유, 6집 타이틀곡 '굿 걸 레시피 ' MV 티저 공개 ... 통조림 광고 패러... (insight.co.kr) https://www.insight.co.kr/news/587725
 - '흑백 요리 사3' 일주일 앞으로...논란의 백종원·안성재 품고 가는 넷플... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=522103
 - CJ제일제당, '흑백요리사3' 공식 파트너 참여…콘텐츠 연계 제품 사업 확... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217428

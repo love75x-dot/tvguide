@@ -1,20 +1,20 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-28 18:08 (한국 시간)
+갱신: 2026-12-28 19:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 48건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
+- **김장** (계절 살림, 기사 23건)
 - **보일러** (계절 살림, 기사 23건) · 많이 다룬 방향: 절약, 방법
-- **김장** (계절 살림, 기사 22건)
-- **가습기** (계절 살림, 기사 9건) · 많이 다룬 방향: 주의
-- **전기요금** (생활비·절약, 기사 8건) · 많이 다룬 방향: 절약
-- **동파** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의, 방법
+- **가습기** (계절 살림, 기사 10건) · 많이 다룬 방향: 주의
+- **전기요금** (생활비·절약, 기사 7건) · 많이 다룬 방향: 절약
+- **동파** (계절 살림, 기사 5건) · 많이 다룬 방향: 주의, 방법
 - **생활비** (생활비·절약, 기사 5건) · 많이 다룬 방향: 절약, 추천
 - **정리** (정리·수납, 기사 5건) · 많이 다룬 방향: 방법
 - **결로** (청소·세탁, 기사 3건)
 - **관리비** (생활비·절약, 기사 3건)
+- **먼지** (청소·세탁, 기사 3건) · 많이 다룬 방향: 방법, 주의
 - **신혼집** (인테리어·가구, 기사 3건)
 - **다이소** (주방·생활용품, 기사 2건)
 - **대청소** (청소·세탁, 기사 2건)
-- **먼지** (청소·세탁, 기사 2건) · 많이 다룬 방향: 방법
 - **고물가** (생활비·절약, 기사 1건) · 많이 다룬 방향: 추천
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
@@ -33,6 +33,12 @@
 - 할인행사: 블프, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- [위키 꿀팁 ] 냉장고 뒤 세정제 분무는 위험, ' 청소 기' 노즐로 마른 먼지... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187078
+- 가습기 살균제 사망자 위자료 3억→4억원…피해자 가족 고통도 배상 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634001
+- 고액 체납자 21명 집 뒤졌더니…명품백·현금 3억원 나왔다 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355420?division=NAVER
+- 경남 산청 지리산청학농협 ‘사랑의 김장 김치 나눔’ (nongmin.com) https://www.nongmin.com/article/20261228500298
+- [아듀 2026 지역 정치 결산] ⑤ SOC·에너지·우주산업 도약 (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=933364
+- 충남도, 대설·한파 대비 홍성 현장 점검 및 610곳 집중 관리 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=522114
 - 햇빛이 만드는 새로운 밀양, 에너지 자립도시로 도약 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502840
 - 부평구, 태양광·태양열 보급으로 에너지 복지 확대 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726943
 - 충남도, 겨울철 재난 대응 강화 취약지역 610곳 집중 관리 (breaknews.com) http://www.breaknews.com/1264632
@@ -47,9 +53,3 @@
 - 도로 안전부터 취약계층 난방 까지…한빛원전-함평군, 겨울나기 협력 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=358822
 - 대구 동구, ‘2026년 공모사업 MVP’ 3건 선정…평광지구 생활여건 개조... (kbmaeil.com) https://www.kbmaeil.com/article/20261228500215
 - 가습기 살균제 사망자 위자료 4억원…당초보다 1억원 상향 (goodnews1.com) https://www.goodnews1.com/news/articleView.html?idxno=468019
-- 1인가구 겨울철 불청객 '결로· 곰팡이 '…건강부터 보증금까지 위협 (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=106017
-- [2026 결산·보일러·기기] 공기열 재생에너지 인정… 난방 시장 전환점 맞... (energy-news.co.kr) https://www.energy-news.co.kr/news/articleView.html?idxno=230930
-- 내년 4월 산업용 지역 요금 제 시행…“별도 손실보전보다 총괄원가 준수... (theviewers.co.kr) https://theviewers.co.kr/View.aspx?No=4376809
-- 서형미 수원시의원, 집합건물 관리체계 개선 나서...현장 실태조사 추진 (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=663599
-- 허태정 시장, 쪽방촌 찾아 방한용품 위문꾸러미 전달 (newsis.com) https://www.newsis.com/view/NISX20261228_0003926328
-- 광명소방 " 겨울철 한파·대설 대비 생활 안전수칙 안내" (ajunews.com) https://www.ajunews.com/view/20261228162744578

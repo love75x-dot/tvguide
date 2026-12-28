@@ -1,14 +1,14 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-28 18:08 (한국 시간)
+갱신: 2026-12-28 19:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 84건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법, 부작용
 - **혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 에 좋은, 먹는 법, 부작용
 - **독감** (질환·증상, 기사 9건)
 - **당뇨** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
 - **면역력** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법
+- **우울증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
+- **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **다이어트** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
-- **우울증** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
-- **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 효능, 에 좋은
 - **대상포진** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은
 - **콜레스테롤** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용
 - **감기** (질환·증상, 기사 4건)
@@ -18,6 +18,21 @@
 - **고혈압** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 아침 공복에 브로콜리, 그릭요거트 함께 먹었더니… 위 점막, 체중에 변... (kormedi.com) https://kormedi.com/?p=2932484
+- 부모가 심한 우울증 겪었다면… 자녀 치매 위험 최대 74% 높아져 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72003
+- 동국대 연구팀, 3차원 피부 미세생리시스템으로 인체 피지선 구현 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612281851239908f34b3b3f63_12
+- 옥천군, 겨울철 건강취약계층 찾아가는 돌봄 운영 (breaknews.com) http://www.breaknews.com/1264691
+- [위클리오늘] 산업일반 소식_대원제약, LG생활 건강 (12.28) (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=806958
+- 알레르기 신약 개발 경쟁…복수 면역경로 동시 차단 주목 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125066
+- 건보공단, 건강생활실천지원금제 '예방형' 지역 2배 확대 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289336
+- 영천시의회, 어르신 보건·복지 개선 연구 용역 최종보고회 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3792727
+- 대웅제약, 서울시와 ‘혈당캐치9988’ 혈당관리 시범사업 성료…‘웰다... (socialvalue.kr) https://www.socialvalue.kr/news/view/1065605376825583
+- “혈당 스파이크 막는다” 15kg 뺀 김소영 먹은 ‘완벽한’ 아침 식단 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122802456.html
+- 인공 고관절 수술 수혈 환자, 감염·사망 위험 최대 1.8배 높아 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289334
+- 인공 고관절 수술서 수혈 받은 환자 감염·사망 위험 높아 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425283
+- 운동 해도 몸무게가 줄지 않는다면, 5가지 변화부터 살펴보세요 (elle.co.kr) https://www.elle.co.kr/article/1915605
+- 논산시, 국방연구원 계룡 결정에 유감…'국군복지단' 유치 총력 (newsis.com) https://www.newsis.com/view/NISX20261228_0003926520
+- [논설실의 서가] 중년 건강 좌우하는 간·신장·췌장 회복 프로젝트 (dt.co.kr) https://www.dt.co.kr/article/12102812?ref=naver
 - [4th-health] "의료 AI에 건보 기본수가 신설하고 임상 효과 따라 가산해... (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125053
 - 43kg 효민, 데뷔 때랑 똑같네…‘이 음식’ 먹으며 운동했다고? (kormedi.com) https://kormedi.com/?p=2932477
 - "그 돈이면 든든한 국밥 한 그릇"… 건강 한 한 끼 되려면 (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81402
@@ -33,18 +48,3 @@
 - 고관절 근육 보존했더니 탈구 위험 74% 감소 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289331
 - 건강 증진개발원, '담배 유해성 관리 제도' 홍보 활동 추진 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7200878
 - 세종병원, 건강검진에 AI 더해 뇌동맥류 위험도 살핀다 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103187
-- 대웅제약, 서울시 ' 혈당 캐치9988' 성료···참여 시민 60% 공복 혈당 개... (finomy.com) http://www.finomy.com/news/articleView.html?idxno=271176
-- 신장학회, '콩팥병 예방 ·관리법' 발의 반겨…"국가 관리체계 마련해야... (rapportian.com) https://www.rapportian.com/news/articleView.html?idxno=244173
-- 겨울철 영유아 RSV 감염, 폐렴 진행 위험에 초기 호흡기 증상 주의해야 (ikoreanspirit.com) http://www.ikoreanspirit.com/news/articleView.html?idxno=88988
-- 대웅제약, 서울시 ' 혈당 캐치9988' 성료… 공복 혈당 10명 중 6명 감소 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289326
-- 새해 건강 챙기고 보험료도 아끼고…일상 속 보험 활용법은? (viva100.com) https://www.viva100.com/article/20261228500673
-- 약학정보원, GLP-1 비만치료제 영양·복약관리 정보 제공 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425272
-- 냉장고에 넣었다고 안심? ‘이틀’ 넘기지 말아야 할 음식 4가지 (lady.khan.co.kr) https://lady.khan.co.kr/khlady.html?mode=view&artid=202612281724011&code=9
-- 신윤경 정신건강 전문의 "느린 감상과 독서, 그리고 나만의 '남주닝'으... (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4127529
-- 건강 식의 나라 일본에…'배덕 음식 문화' 확산 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261228010011082
-- 영유아부터 고령층까지 위협하는 겨울철 호흡기 감염증, RSV (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045441
-- “이런 증상 보이면 바로 운전대 놓으세요” 고령 운전자에게 나타나는... (thedrive.co.kr) https://thedrive.co.kr/news/newsview.php?ncode=1065599451181360
-- 김현석 경기도의원, 유치원 건강간식 조례 제정 정책토론회 개최 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/28/20261228500207?wlog_tag3=naver
-- 아스트로젠, 자폐 신약 허가임상 눈앞…"신경계질환 경쟁력 우수" (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/28/2026122814182027435
-- 브레디스헬스케어, 성동구 어르신 인지건강 증진을 위한 건강기능식품 ... (mt.co.kr) https://www.mt.co.kr/industry/2026/12/28/2026122813543396240
-- 건강생활실천지원금제, 걸으면 포인트 적립…예방형 100개 지역으로 확... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=639586

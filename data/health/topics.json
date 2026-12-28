@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:08:41.615695+09:00",
+ "updated": "2026-12-28T19:08:35.101367+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -12,6 +12,12 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "“혈당 스파이크 막는다” 15kg 뺀 김소영 먹은 ‘완벽한’ 아침 식단",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/28/2026122802456.html",
+     "t": "2026-12-28T18:31:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "대웅제약, 서울시 ' 혈당 캐치9988' 성료···참여 시민 60% 공복 혈당 개...",
      "link": "http://www.finomy.com/news/articleView.html?idxno=271176",
@@ -35,12 +41,6 @@
      "link": "https://www.fnnews.com/news/202612281553529425",
      "t": "2026-12-28T16:00:00+09:00",
      "by": "fnnews.com"
-    },
-    {
-     "title": "혈당 확인하며 식사·운동 조절했더니⋯당뇨병 전단계 10명 중 6명 공복...",
-     "link": "https://kormedi.com/?p=2932629",
-     "t": "2026-12-28T15:41:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -207,6 +207,88 @@
    ]
   },
   {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "부모가 심한 우울증 겪었다면… 자녀 치매 위험 최대 74% 높아져",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72003",
+     "t": "2026-12-28T19:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "우울증 뇌, 단백질 '양' 아닌 '짝짓기'가 달랐다",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=100539",
+     "t": "2026-12-28T16:48:00+09:00",
+     "by": "eroun.net"
+    },
+    {
+     "title": "\"우울하면 뇌도 늙을까?\"… 우울증 환자 뇌 노화 속도 달라",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72008",
+     "t": "2026-12-28T16:02:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "여가시간 운동 많이 할수록 우울증·불안장애·PTSD 위험 낮아",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633831",
+     "t": "2026-12-28T07:58:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설...",
+     "link": "https://www.donga.com/news/Health/article/all/20261224/135263243/2",
+     "t": "2026-12-26T13:01:00+09:00",
+     "by": "donga.com"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "부작용",
+    "효능",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "부모가 심한 우울증 겪었다면… 자녀 치매 위험 최대 74% 높아져",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72003",
+     "t": "2026-12-28T19:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "치매 연구 가 주목한 '주 1회 이 습관'…의외로 부엌에 힌트가?",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261222171542J24",
+     "t": "2026-12-28T08:01:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "치매와 별개인 줄 알았던 ‘이 질환’…노년기에 처음 나타났다면 주목...",
+     "link": "https://www.wikitree.co.kr/articles/1185087",
+     "t": "2026-12-27T10:00:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[100세건강] 나이 들어 어두워졌을 뿐?…난청 방치하면 치매 위험",
+     "link": "https://www.news1.kr/bio/welfare-medical/6396630",
+     "t": "2026-12-27T10:00:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "“서툴러도 괜찮아”…주 1회 요리하면, 치매 위험 67% 낮아진다",
+     "link": "https://kormedi.com/?p=2931057",
+     "t": "2026-12-26T23:06:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 6,
@@ -243,88 +325,6 @@
      "link": "https://www.hankyung.com/article/202612249815i",
      "t": "2026-12-27T06:01:00+09:00",
      "by": "hankyung.com"
-    }
-   ]
-  },
-  {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "우울증 뇌, 단백질 '양' 아닌 '짝짓기'가 달랐다",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=100539",
-     "t": "2026-12-28T16:48:00+09:00",
-     "by": "eroun.net"
-    },
-    {
-     "title": "\"우울하면 뇌도 늙을까?\"… 우울증 환자 뇌 노화 속도 달라",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72008",
-     "t": "2026-12-28T16:02:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "여가시간 운동 많이 할수록 우울증·불안장애·PTSD 위험 낮아",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633831",
-     "t": "2026-12-28T07:58:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설...",
-     "link": "https://www.donga.com/news/Health/article/all/20261224/135263243/2",
-     "t": "2026-12-26T13:01:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "자살은 사회적 재난이라더니…치료저항성 우울증 지원은 사각지대",
-     "link": "https://www.news1.kr/bio/welfare-medical/6396745",
-     "t": "2026-12-26T06:00:00+09:00",
-     "by": "news1.kr"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용",
-    "효능",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "치매 연구 가 주목한 '주 1회 이 습관'…의외로 부엌에 힌트가?",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261222171542J24",
-     "t": "2026-12-28T08:01:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "치매와 별개인 줄 알았던 ‘이 질환’…노년기에 처음 나타났다면 주목...",
-     "link": "https://www.wikitree.co.kr/articles/1185087",
-     "t": "2026-12-27T10:00:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[100세건강] 나이 들어 어두워졌을 뿐?…난청 방치하면 치매 위험",
-     "link": "https://www.news1.kr/bio/welfare-medical/6396630",
-     "t": "2026-12-27T10:00:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "“서툴러도 괜찮아”…주 1회 요리하면, 치매 위험 67% 낮아진다",
-     "link": "https://kormedi.com/?p=2931057",
-     "t": "2026-12-26T23:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "나이 들수록 살보다 '이것' 빠지는 게 더 무섭다…치매 위험 42%↑",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61078",
-     "t": "2026-12-26T10:57:00+09:00",
-     "by": "weekly.chosun.com"
     }
    ]
   },

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-28 19:08 (한국 시간)
+갱신: 2026-12-28 20:08 (한국 시간)
 ## 지금 뜨는 요리
 - **된장전골** (알토란)
 - **산나물소갈비찜** (알토란)
@@ -26,4 +26,3 @@
 - '알토란' 된장전골·산나물소갈비찜 레시피 대방출 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3793734
 - 나혼자산다, 덩어리즈 봄동비빔국수 #나혼산 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612260070
 - 김가연, 김장 레시피 공개 했다 피로→♥임요환 조롱에 "내가 고소했냐" (osen.co.kr) http://www.osen.co.kr/article/G1112928001
-- ‘ 편스토랑 ’ 차승원, 3년 끊은 라면 먹었다…김설현이 끓이니 결국 그... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186426

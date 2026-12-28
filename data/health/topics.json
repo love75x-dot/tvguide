@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:08:35.101367+09:00",
+ "updated": "2026-12-28T20:08:43.747255+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -47,13 +47,19 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 11,
+   "count": 12,
    "angles": [
     "에 좋은",
     "먹는 법",
     "부작용"
    ],
    "items": [
+    {
+     "title": "벽에 기대 2분 버텼더니 혈압 이 8.2 떨어졌다…270개 연구가 뒤집은 운동...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855839",
+     "t": "2026-12-28T20:10:00+09:00",
+     "by": "jemin.com"
+    },
     {
      "title": "\"혈압 재듯 근육 기능도 3분 만에 뚝딱\"…네이버·대웅제약도 탐낸 이곳",
      "link": "https://www.mt.co.kr/future/2026/12/28/2026121215063744813",
@@ -77,12 +83,6 @@
      "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119934",
      "t": "2026-12-27T14:54:00+09:00",
      "by": "ccdn.co.kr"
-    },
-    {
-     "title": "대덕구 혈압· 혈당 계 무료 대여로 만성질환 관리 지원",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201753",
-     "t": "2026-12-27T13:06:00+09:00",
-     "by": "ggilbo.com"
     }
    ]
   },
@@ -215,6 +215,12 @@
    ],
    "items": [
     {
+     "title": "두돌 전까지 '이것' 덜 먹었더니…수십년 뒤 우울증 위험 21%↓ [매일비...",
+     "link": "https://www.imaeil.com/page/view/2026122615104833907",
+     "t": "2026-12-28T19:26:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
      "title": "부모가 심한 우울증 겪었다면… 자녀 치매 위험 최대 74% 높아져",
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72003",
      "t": "2026-12-28T19:00:00+09:00",
@@ -237,12 +243,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633831",
      "t": "2026-12-28T07:58:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "우울증, 뇌 노화 앞당기나…55세 이상 환자 뇌 나이 4.3년 많아 [노화설...",
-     "link": "https://www.donga.com/news/Health/article/all/20261224/135263243/2",
-     "t": "2026-12-26T13:01:00+09:00",
-     "by": "donga.com"
     }
    ]
   },
@@ -442,6 +442,41 @@
    ]
   },
   {
+   "name": "골다공증",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "\"골다공증 있는데, 운동 해도 될까?\"… 물리치료사가 알려주는 안전한 운...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72041",
+     "t": "2026-12-28T20:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "초경 늦고 폐경 빠르면 '골다공증' 위험…가임 기간 40년 이상 땐 18%↓",
+     "link": "https://www.sportschosun.com/life/2026-12-28/202612280100158230011856",
+     "t": "2026-12-28T07:19:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "고관절 골절 후 1년 내 사망 위험 9.41배…골다공증 관리 중요?",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217367",
+     "t": "2026-12-27T21:04:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "가임 기간 짧을수록 골다공증 위험 높아… 예방 ·관리 중요 [e건강~쏙]",
+     "link": "https://www.etoday.co.kr/news/view/2665052",
+     "t": "2026-12-26T07:00:00+09:00",
+     "by": "etoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "노로바이러스",
    "kind": "질환·증상",
    "count": 4,
@@ -556,35 +591,6 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71877",
      "t": "2026-12-26T21:00:00+09:00",
      "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "골다공증",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "초경 늦고 폐경 빠르면 '골다공증' 위험…가임 기간 40년 이상 땐 18%↓",
-     "link": "https://www.sportschosun.com/life/2026-12-28/202612280100158230011856",
-     "t": "2026-12-28T07:19:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "고관절 골절 후 1년 내 사망 위험 9.41배…골다공증 관리 중요?",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217367",
-     "t": "2026-12-27T21:04:00+09:00",
-     "by": "thefirstmedia.net"
-    },
-    {
-     "title": "가임 기간 짧을수록 골다공증 위험 높아… 예방 ·관리 중요 [e건강~쏙]",
-     "link": "https://www.etoday.co.kr/news/view/2665052",
-     "t": "2026-12-26T07:00:00+09:00",
-     "by": "etoday.co.kr"
     }
    ]
   },

@@ -1,45 +1,81 @@
 {
- "updated": "2026-12-28T19:08:35.101367+09:00",
+ "updated": "2026-12-28T20:08:43.747255+09:00",
  "all": [
   {
    "name": "유출",
-   "count": 85,
+   "count": 88,
    "items": [
     {
-     "title": "잇따라 뚫리는 국내 클라우드… 이번엔 카카오클라우드서 개인정보 유출",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/28/G56KO25RDFEZJDMZW3DNCWTHVE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-28T19:09:00+09:00",
-     "by": "chosun.com"
+     "title": "동원F&B, 외주 콜센터 서버 해킹 으로 고객 전화번호 5168개 유출",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029826",
+     "t": "2026-12-28T20:16:00+09:00",
+     "by": "nbntv.co.kr"
     },
     {
-     "title": "GC녹십자, 해킹 으로 내부 문서 유출 …“핵심 기술 유출 정황 없어”",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04260726645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-28T19:03:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "카카오클라우드도 뚫렸다… 개인정보 ·인증 정보 유출 정황",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725836",
+     "t": "2026-12-28T20:14:00+09:00",
+     "by": "digitaltoday.co.kr"
     },
     {
-     "title": "동원F&B 고객 전화번호 5168개 유출 됐다",
-     "link": "https://economist.co.kr/article/view/ecn202612280034",
-     "t": "2026-12-28T19:01:00+09:00",
-     "by": "economist.co.kr"
+     "title": "동원F&B \"콜센터 운영 업체 서버 해킹 으로 고객 전화번호 5168개 유출 \"",
+     "link": "https://www.newsis.com/view/NISX20261228_0003926428",
+     "t": "2026-12-28T20:08:00+09:00",
+     "by": "newsis.com"
     },
     {
-     "title": "CU도 뚫렸다… 점주·직원 4.8만명 정보 유출",
-     "link": "https://www.sportsworldi.com/newsView/20261228512716",
-     "t": "2026-12-28T18:59:00+09:00",
-     "by": "sportsworldi.com"
+     "title": "교보증권, 992명 개인정보 유출…긴급 보안 조치",
+     "link": "https://www.newsis.com/view/NISX20261228_0003926613",
+     "t": "2026-12-28T20:07:00+09:00",
+     "by": "newsis.com"
     },
     {
-     "title": "동원F&B 콜센터 대행업체 해킹 당해…전화번호 5168개 유출",
-     "link": "https://www.seoultimes.news/news/article.html?no=2000104101",
-     "t": "2026-12-28T18:58:00+09:00",
-     "by": "seoultimes.news"
+     "title": "“의사 개인정보 유출 ”…‘회원 14만명’ 의협 털렸다",
+     "link": "https://www.mk.co.kr/article/12244527",
+     "t": "2026-12-28T19:58:00+09:00",
+     "by": "mk.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "보안",
+   "count": 27,
+   "items": [
+    {
+     "title": "교보증권, 992명 개인정보 유출…긴급 보안 조치",
+     "link": "https://www.newsis.com/view/NISX20261228_0003926613",
+     "t": "2026-12-28T20:07:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "국세청, 국정원·행안부와 3중 보안 관제 운영…AI 기반 정보보호체계 구...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210571",
+     "t": "2026-12-28T19:24:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "뚫리는 서버, 새는 개인정보 …게임업계 ‘보안 사각지대’ 이대로 괜찮...",
+     "link": "https://www.gameshot.net/common/con_view.php?code=GA6b322fd369777",
+     "t": "2026-12-28T18:52:00+09:00",
+     "by": "gameshot.net"
+    },
+    {
+     "title": "' 보안 부실 관리 은폐 의혹' 선관위 직원 2명 모레 구속심사",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/28/2026122890236.html",
+     "t": "2026-12-28T18:41:00+09:00",
+     "by": "tvchosun.com"
+    },
+    {
+     "title": "선관위 자체 보안 점검 100점 '부실 관리 은폐' 의혹…특검, 직원 2명 영...",
+     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238718",
+     "t": "2026-12-28T18:22:00+09:00",
+     "by": "mbn.mk.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 29,
+   "count": 26,
    "items": [
     {
      "title": "반도체 호황에도 2027년 디스플레이 시장 '제자리 걸음'",
@@ -70,42 +106,6 @@
      "link": "https://www.hankyung.com/article/2026122865471",
      "t": "2026-12-28T17:55:00+09:00",
      "by": "hankyung.com"
-    }
-   ]
-  },
-  {
-   "name": "보안",
-   "count": 28,
-   "items": [
-    {
-     "title": "뚫리는 서버, 새는 개인정보 …게임업계 ‘보안 사각지대’ 이대로 괜찮...",
-     "link": "https://www.gameshot.net/common/con_view.php?code=GA6b322fd369777",
-     "t": "2026-12-28T18:52:00+09:00",
-     "by": "gameshot.net"
-    },
-    {
-     "title": "' 보안 부실 관리 은폐 의혹' 선관위 직원 2명 모레 구속심사",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/28/2026122890236.html",
-     "t": "2026-12-28T18:41:00+09:00",
-     "by": "tvchosun.com"
-    },
-    {
-     "title": "선관위 자체 보안 점검 100점 '부실 관리 은폐' 의혹…특검, 직원 2명 영...",
-     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238718",
-     "t": "2026-12-28T18:22:00+09:00",
-     "by": "mbn.mk.co.kr"
-    },
-    {
-     "title": "특검, '부실 보안 관리 은폐' 선관위 직원 2명 구속영장",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548554",
-     "t": "2026-12-28T18:16:00+09:00",
-     "by": "obsnews.co.kr"
-    },
-    {
-     "title": "금융 보안 원, AI 침해 대응체계 재편… GA·수탁사 보안 지원 강화",
-     "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94705",
-     "t": "2026-12-28T18:14:00+09:00",
-     "by": "insnews.co.kr"
     }
    ]
   },
@@ -146,74 +146,74 @@
    ]
   },
   {
-   "name": "금융권",
+   "name": "모두",
    "count": 12,
    "items": [
     {
-     "title": "금융위, 금융권 양자내성암호 전환 본격화…인터넷뱅킹·카드결제부터 ...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210566",
-     "t": "2026-12-28T19:08:00+09:00",
-     "by": "dailysecu.com"
+     "title": "이해민 \"모두의 AI , 해외 서비스 대체 아닌 국민 접근성 높이는 정책\"",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751823",
+     "t": "2026-12-28T19:37:00+09:00",
+     "by": "polinews.co.kr"
     },
     {
-     "title": "양자컴퓨터 위협에 금융권 암호체계 대전환…인터넷뱅킹·카드결제부터",
-     "link": "https://www.news1.kr/finance/general-finance/6400719",
-     "t": "2026-12-28T18:00:00+09:00",
-     "by": "news1.kr"
+     "title": "‘모두의 AI ’ 109일의 속도전… 출시 전 경고에도 2500억 투입",
+     "link": "https://wemakenews.co.kr/news/view.php?no=27189",
+     "t": "2026-12-28T19:34:00+09:00",
+     "by": "wemakenews.co.kr"
     },
     {
-     "title": "금융권, 조직개편으로 새해 채비… 시너지·자본시장·보안 방점",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011121",
-     "t": "2026-12-28T17:58:00+09:00",
-     "by": "asiatoday.co.kr"
+     "title": "이해민 AI 수석 “모두의 AI 핵심은 격차 방지…성능 개선도”",
+     "link": "https://www.hani.co.kr/arti/politics/politics_general/1294018.html",
+     "t": "2026-12-28T18:04:00+09:00",
+     "by": "hani.co.kr"
     },
     {
-     "title": "이러다 다 털린다..금융권 양자내성암호 전환 추진",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2125058",
-     "t": "2026-12-28T17:44:00+09:00",
-     "by": "4th.kr"
+     "title": "이해민 靑 AI 미래기획수석 \"'모두의 AI ', 피드백 있어야 더욱 발전\"",
+     "link": "https://www.kado.net/news/articleView.html?idxno=2094188",
+     "t": "2026-12-28T17:57:00+09:00",
+     "by": "kado.net"
     },
     {
-     "title": "정부, '금융권·가상자산 PQC 전환' 공식화…'수주·상용화 레퍼런스' 보...",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=760988",
-     "t": "2026-12-28T17:14:00+09:00",
-     "by": "newsprime.co.kr"
+     "title": "이해민 “모두의 AI , 국민 누구나 활용하도록…성능 개선도 추진”",
+     "link": "https://www.viva100.com/article/20261228501051",
+     "t": "2026-12-28T17:54:00+09:00",
+     "by": "viva100.com"
     }
    ]
   },
   {
-   "name": "성장",
+   "name": "비서",
    "count": 11,
    "items": [
     {
-     "title": "매출은 늘었지만, 현실은 ‘속 빈 성장’… 인천 제조업, 내년 ‘생존 경...",
-     "link": "https://www.kyeongin.com/article/1777778",
-     "t": "2026-12-28T19:10:00+09:00",
-     "by": "kyeongin.com"
+     "title": "AI 비서 상담 요청 전화 폭증… 은행 “가이드라인 절실”",
+     "link": "https://www.segye.com/newsView/20261228513682?OutUrl=naver",
+     "t": "2026-12-28T20:01:00+09:00",
+     "by": "segye.com"
     },
     {
-     "title": "'ETF 아버지' 배재규 한투운용 대표 5연임 무게…ETF 성장 성과 주목",
-     "link": "https://www.ajunews.com/view/20261228181847009",
-     "t": "2026-12-28T18:26:00+09:00",
-     "by": "ajunews.com"
+     "title": "AI 비서 주간 이용자 피클 314만·뮤즈 173만…SKT 3위·네이버 4위",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04460806645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-28T19:47:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "성장 기대와 위기 공존···격변의 전남광주 경제",
-     "link": "http://www.mdilbo.com/detail/DDAuq0/761764",
-     "t": "2026-12-28T18:16:00+09:00",
-     "by": "mdilbo.com"
+     "title": "[기획] 피클·버드 대약진… ' AI 비서' 토종의 반란",
+     "link": "https://www.dt.co.kr/article/12102835?ref=naver",
+     "t": "2026-12-28T19:08:00+09:00",
+     "by": "dt.co.kr"
     },
     {
-     "title": "군용 드론 인증제 도입···국내 드론산업 성장과 중소기업 경쟁력 확...",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751799",
-     "t": "2026-12-28T17:30:00+09:00",
-     "by": "polinews.co.kr"
+     "title": "AI 비서에 예약·쇼핑 맡기면…개보위 \"보호 책임은 사업자에\"",
+     "link": "https://www.bloter.net/news/articleView.html?idxno=682567",
+     "t": "2026-12-28T19:01:00+09:00",
+     "by": "bloter.net"
     },
     {
-     "title": "[기획] 실적 반등과 성장 동력을 동시에 잡은 엔씨, 2027년 내년은 '맑음...",
-     "link": "https://game.donga.com/125775/",
-     "t": "2026-12-28T17:04:00+09:00",
-     "by": "game.donga.com"
+     "title": "‘봇테크’ 전성기 끝났나… AI 비서 몰리자 경품 당첨률 ‘뚝’",
+     "link": "https://www.hani.co.kr/arti/economy/it/1294036.html",
+     "t": "2026-12-28T18:48:00+09:00",
+     "by": "hani.co.kr"
     }
    ]
   }

@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-28 19:08 (한국 시간)
+갱신: 2026-12-28 20:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 48건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
+- **난방** (계절 살림, 기사 49건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
 - **김장** (계절 살림, 기사 23건)
 - **보일러** (계절 살림, 기사 23건) · 많이 다룬 방향: 절약, 방법
 - **가습기** (계절 살림, 기사 10건) · 많이 다룬 방향: 주의
@@ -33,6 +33,12 @@
 - 할인행사: 블프, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 허태정 대전시장, 동구 쪽방촌 방문···방한용품 전달과 안부 살펴 (paxetv.com) http://www.paxetv.com/news/articleView.html?idxno=290473
+- 실외기 한 대로 냉 난방 ·온수 끝…'탈탄소 대안' 히트펌프 도입 속도 (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238712
+- 국립목포해양대, 김장김치 180여 상자 지역 복지시설에 지원 (betanews.net) https://www.betanews.net/article/view/beta202612280102
+- “짝 찾느라 뒤적이지 마세요…” 이불·베개 커버 한 세트로 보관 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=432378
+- 강원도, 주거 취약계층 71가구 대설·한파 대비 안전점검 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=331573
+- 청소년 줄고 체험활동 위축…부산 민간 수련시설 절반 휴업 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261229.22004008716
 - [위키 꿀팁 ] 냉장고 뒤 세정제 분무는 위험, ' 청소 기' 노즐로 마른 먼지... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187078
 - 가습기 살균제 사망자 위자료 3억→4억원…피해자 가족 고통도 배상 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634001
 - 고액 체납자 21명 집 뒤졌더니…명품백·현금 3억원 나왔다 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355420?division=NAVER
@@ -47,9 +53,3 @@
 - '고대앞마을'이 디자인 실험실로… 고려대 대학원생들, 지역 생활문제 ... (lkp.news) http://www.lkp.news/news/articleView.html?idxno=87686
 - 롯데호텔앤리조트, 100수 순면 차렵이불로 침구 시장 공략 (finomy.com) http://www.finomy.com/news/articleView.html?idxno=271221
 - [에너지논단] 석탄발전 폐지 및 지원 로드맵을 보고 (energy-news.co.kr) https://www.energy-news.co.kr/news/articleView.html?idxno=230939
-- [위키꿀팁] 버리던 '달걀판'을 잘라 보세요…채소칸에서 마늘이 굴러다... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187059
-- 2.5m 떨어뜨려 쓰라던 가습기 와 공기청정기, 어떻게 한몸이 됐나 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/28/CGS6NG46XVBBRCMT25X4NJZRZ4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- [유통 포커스] 식재료부터 주방·외식까지…기업들, '흑백요리사3'에 올... (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103999
-- 도로 안전부터 취약계층 난방 까지…한빛원전-함평군, 겨울나기 협력 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=358822
-- 대구 동구, ‘2026년 공모사업 MVP’ 3건 선정…평광지구 생활여건 개조... (kbmaeil.com) https://www.kbmaeil.com/article/20261228500215
-- 가습기 살균제 사망자 위자료 4억원…당초보다 1억원 상향 (goodnews1.com) https://www.goodnews1.com/news/articleView.html?idxno=468019

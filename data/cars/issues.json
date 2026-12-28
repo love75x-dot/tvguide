@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-28T19:08:35.101367+09:00",
+ "updated": "2026-12-28T20:08:43.747255+09:00",
  "car": [
   {
    "name": "자율주행",
-   "count": 77,
+   "count": 74,
    "items": [
+    {
+     "title": "[비즈투데이] 카카오모빌리티, 서울시 자율주행 사업 재선정",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548557",
+     "t": "2026-12-28T19:54:00+09:00",
+     "by": "obsnews.co.kr"
+    },
     {
      "title": "경기도교육청, 자동차 정비 넘어 자율주행 기술인재 육성",
      "link": "https://www.sentv.co.kr/article/view/sentv202612280169",
@@ -28,19 +34,25 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794708",
      "t": "2026-12-28T18:22:00+09:00",
      "by": "gukjenews.com"
-    },
-    {
-     "title": "농어촌에도 무인 교통서비스 추진···정부, 자율주행 실증 도시 최대...",
-     "link": "https://dgmbc.com/NewsArticle/881203",
-     "t": "2026-12-28T18:10:00+09:00",
-     "by": "dgmbc.com"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 32,
+   "count": 33,
    "items": [
+    {
+     "title": "[車업계 이모저모] 글로벌 안전 평가 휩쓴 현대차 그룹·폭스바겐…BYD는...",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156733",
+     "t": "2026-12-28T19:48:00+09:00",
+     "by": "bizwnews.com"
+    },
+    {
+     "title": "“이대로 나오면 무조건 산다” 포드 브롱코보다 멋지다는 현대차 ‘볼...",
+     "link": "https://thedrive.co.kr/news/newsview.php?ncode=1065607620481338",
+     "t": "2026-12-28T19:12:00+09:00",
+     "by": "thedrive.co.kr"
+    },
     {
      "title": "박민우 “내년은 자율주행 가속의 해”…현대차 ‘아트리아 AI’, 엔비디...",
      "link": "https://www.seoul.co.kr/news/economy/car/2026/12/28/20261228500244?wlog_tag3=naver",
@@ -58,25 +70,19 @@
      "link": "https://www.g-enews.com/view.php?ud=202612281408018941112616b072_1",
      "t": "2026-12-28T18:00:00+09:00",
      "by": "g-enews.com"
-    },
-    {
-     "title": "[단독] 현대차·기아, ‘짐꾼’부터 ‘가사도우미’까지…로봇 사업 확...",
-     "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/28/2026122880156.html",
-     "t": "2026-12-28T17:50:00+09:00",
-     "by": "dizzotv.com"
-    },
-    {
-     "title": "[헬로스톡] 12/28 주목할 종목 : SK하이닉스·현대차·한전KPS·브릴스",
-     "link": "https://www.hellot.net/news/article.html?no=117439",
-     "t": "2026-12-28T17:44:00+09:00",
-     "by": "hellot.net"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 30,
+   "count": 31,
    "items": [
+    {
+     "title": "전남광주 혁신기업 25곳 CES 참가…AI·반도체 산업 동향 파악",
+     "link": "http://www.kwangju.co.kr/article.php?aid=1798455720806740277",
+     "t": "2026-12-28T20:08:00+09:00",
+     "by": "kwangju.co.kr"
+    },
     {
      "title": "2027 산업 기상도… 반도체만 맑고 철강 4년째 흐림",
      "link": "https://www.hidomin.com/news/articleView.html?idxno=735735",
@@ -100,12 +106,6 @@
      "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80324",
      "t": "2026-12-28T17:26:00+09:00",
      "by": "hanyangeconomy.com"
-    },
-    {
-     "title": "[초점] SK하이닉스, '13조 규모' AI·반도체 펀드 출자…속내는",
-     "link": "http://www.newswatch.kr/news/articleView.html?idxno=82484",
-     "t": "2026-12-28T16:52:00+09:00",
-     "by": "newswatch.kr"
     }
    ]
   },
@@ -182,38 +182,38 @@
    ]
   },
   {
-   "name": "산업",
-   "count": 21,
+   "name": "BYD",
+   "count": 19,
    "items": [
     {
-     "title": "2027 산업 기상도… 반도체만 맑고 철강 4년째 흐림",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=735735",
-     "t": "2026-12-28T18:24:00+09:00",
-     "by": "hidomin.com"
+     "title": "[車업계 이모저모] 글로벌 안전 평가 휩쓴 현대차 그룹·폭스바겐…BYD는...",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156733",
+     "t": "2026-12-28T19:48:00+09:00",
+     "by": "bizwnews.com"
     },
     {
-     "title": "2027년 국내 산업 기상도, AI 수혜에 반도체만 ‘맑음’",
-     "link": "https://magazine.hankyung.com/business/article/202612286410b",
-     "t": "2026-12-28T17:46:00+09:00",
-     "by": "magazine.hankyung.com"
+     "title": "BYD 돌풍 계속될까…지커·샤오펑 가세에 국산차 ‘반격’",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612280058",
+     "t": "2026-12-28T17:50:00+09:00",
+     "by": "sentv.co.kr"
     },
     {
-     "title": "[2026 리와인드] 산업⑥ 전기차 에서 ESS로…K배터리 성장 공식이 바뀌다",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318724",
-     "t": "2026-12-28T17:08:00+09:00",
-     "by": "straightnews.co.kr"
+     "title": "해 넘긴 BYD의 AS 약속…작년 목표도 못 채우고 또 내년 기약",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2125042",
+     "t": "2026-12-28T17:40:00+09:00",
+     "by": "4th.kr"
     },
     {
-     "title": "[2026 결산· 전기차 ·배터리] 전기차 100만대 시대 열렸지만…산업 경쟁...",
-     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230931",
-     "t": "2026-12-28T16:44:00+09:00",
-     "by": "energy-news.co.kr"
+     "title": "BYD, 300만대에 도심 주행 보조 무료 적용… 中서 OTA 배포",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004300",
+     "t": "2026-12-28T17:38:00+09:00",
+     "by": "it.chosun.com"
     },
     {
-     "title": "[In터뷰] 아그니코리아, \"내화 기술 넘어 고위험 산업 화재 안전 솔루션...",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=92352",
-     "t": "2026-12-28T16:34:00+09:00",
-     "by": "industrynews.co.kr"
+     "title": "BYD, 300만 고객에 도심 주행 보조 기능 무료 제공… 자율주행 대중화 속...",
+     "link": "https://www.ddaily.co.kr/page/view/2026122814361481995",
+     "t": "2026-12-28T17:06:00+09:00",
+     "by": "ddaily.co.kr"
     }
    ]
   }
@@ -221,7 +221,7 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 25,
+   "count": 24,
    "items": [
     {
      "title": "배달 오토바이 출입 막는 ‘천룡인 아파트’ 전국 263곳… 서울 강남권...",

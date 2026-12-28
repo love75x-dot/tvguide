@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-29 07:08 (한국 시간)
+갱신: 2026-12-29 08:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 24곳)
-   - 영등포구, 도림천 횡단교량 4년 만에 재건 착공…2028년 5월 개통 https://biz.heraldcorp.com/article/10982275?ref=naver
-   - [되돌아보는 2026] 재건축·교통망 확충 ··· 양천 도시 변화 본격화 http://news.lghellovision.net/news/articleView.html?idxno=566755
-   - 김포시, 서울 출퇴근길 새 연결축…풍곡IC 개통 https://www.sentv.co.kr/article/view/sentv202612280037
-2. **부동산 호재** (언론사 17곳)
-   - [되돌아보는 2026] 재건축 ·교통망 확충 ··· 양천 도시 변화 본격화 http://news.lghellovision.net/news/articleView.html?idxno=566755
-   - LH, '원형지 사업' 2천가구 착공 시기 앞당긴다 http://www.yonhapnewstv.co.kr/news/AKR20261229065929Mp5
-   - 중랑구, 중화5구역 공공 재개발 정비사업 서울시 통합심의 통과 https://www.munhwa.com/article/11641815?ref=naver
-3. **정책브리핑** (언론사 6곳)
-   - 2026년 국제교육교류 성과 한자리에, 유공자 표창 및 국제교육협력 우수사례 공유 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795686&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=
-   - 민관 재생에너지 비용평가 전담반 출범… 계약시장 가격 산정의 투명성 높인다 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795685&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=
-   - 2026년, 국민성장펀드는 총 34.7조원의 자금을 첨단전략산업에 공급하였습니다. https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795681&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 28곳)
-   - [더벨]스타벅스 '탱크데이' 후폭풍, 임금 협상으로 확산 https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612211355595440108957
-   - [2026 올해의 민낯] '프로' 축구선수가 월급 을 못 받는 시대...파주 사태... http://www.osen.co.kr/article/G1112929059
-   - "이주노동자도 연말정산 하세요" https://www.labortoday.co.kr/news/articleView.html?idxno=238455
-5. **쿠바 공습** (언론사 13곳)
-   - [N2 모닝 경제 브리핑-12월 29일] 美 증시, 쿠바 공습·반도체 수출규제... https://www.news2day.co.kr/article/20261228500092
-   - 미국증시, 쿠바 공습에 하락 후 낙폭 축소… 환율 1340원 돌파·금시세·... https://www.topstarnews.net/news/articleView.html?idxno=16312386
-   - 강달러 다시 고개…美 반도체 규제·쿠바 공습 엔화 5개월 최저 https://www.thefairnews.co.kr/news/articleView.html?idxno=99159
-6. **반도체** (언론사 18곳)
-   - [N2 모닝 경제 브리핑-12월 29일] 美 증시, 쿠바 공습·반도체 수출규제... https://www.news2day.co.kr/article/20261228500092
-   - 강달러 다시 고개…美 반도체 규제·쿠바 공습 엔화 5개월 최저 https://www.thefairnews.co.kr/news/articleView.html?idxno=99159
-   - [2027 대전망] 반도체 호황에도 내년 경제성장률 '둔화' 무게 https://news.dealsitetv.com/articles/180496
-7. **코스피** (언론사 16곳)
-   - 김태성 "쿠바 사태 영향 제한적… 내년 코스피 5500~5700선 분기점" https://www.newscj.com/news/articleView.html?idxno=3461455
-   - 엔화도 달러도 예금 잔액 '쑥'…환율 '극과 극' 전망 속 코스피 운명은... https://www.hankyung.com/article/2026122854886
-   - 코스피 7000 회복해도 개인 8조8600억원 손실…'본전'은 7764 https://www.etoday.co.kr/news/view/2666090
-8. **새해** (언론사 16곳)
+1. **도로·교통·철도 호재** (언론사 23곳)
+   - [결산 2026 충북]교통·산업·관광 대전환…미래 성장동력 확보 https://www.newsis.com/view/NISX20261224_0003922936
+   - 강진까지 뚫린 고속도로 ..완도 연결은 언제? https://kjmbc.co.kr/NewsArticle/1552377
+   - 신상진 성남시장, 지속가능 교통정책 ‘결실’…4년 연속 대상 http://www.beyondpost.co.kr/view.php?ud=202612290736352704c878f8fa1_30
+2. **부동산 호재** (언론사 16곳)
+   - 경기도, 1기 신도시 등 노후계획도시 정비사업 속도 높인다…사전 검토... http://www.econonews.co.kr/news/articleView.html?idxno=449336
+   - LH, 3기 신도시 등 1만호 착공 앞당긴다… 중복공사 줄여 119억원 절감 전... https://www.newscj.com/news/articleView.html?idxno=3461458
+   - [중앙신문 12월 29일 아침뉴스] 미국의 쿠바 공습 여파 커져· 재건축 초... https://www.jasm.co.kr/news/view/329356/?sc=Naver
+3. **정책브리핑** (언론사 12곳)
+   - 12월 31일, GMO 완전표시제 시행 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795692&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=
+   - 해썹인증원, UAE 할랄인증기관으로 인정 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795691&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=
+   - [보도참고] '덜 짠', '덜 단' 표시, 이렇게 해보세요 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795690&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=
+4. **월급·생활 속 경제** (언론사 29곳)
+   - 안랩, 연말정산 ·택배 사칭 피싱 주의보…생성형 AI 악용 공격 정교화 http://www.popcornnews.net/news/articleView.html?idxno=145701
+   - 내년 아동 수당 지원대상 확대‥지원금도 인상 https://jejumbc.com/NewsArticle/881425
+   - "노후 자금 10억? 안 모아도 됩니다"... 월급 350만원 직장인, 은퇴 후 월... https://www.fnnews.com/news/202612290702036404
+5. **쿠바 공습** (언론사 23곳)
+   - 외교부, 쿠바 공습 이후 쿠바 내 우리 국민 안전 확인 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795687&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=
+   - [오늘의 신문] 미국 쿠바 공습·대법원장 탄핵 규탄 대학 42곳(KAIST 94.2% ... http://kor.theasian.asia/archives/427700
+   - [3분증시] 뉴욕증시, 반도체 규제와 쿠바 공습에 하락 http://www.yonhapnewstv.co.kr/news/MYH20261229080211RvQ
+6. **반도체** (언론사 25곳)
+   - [동북아 정세 브리핑·12.29] 트럼프 대만 발언 파장·美 반도체 규제 법... http://kor.theasian.asia/archives/427698
+   - [3분증시] 뉴욕증시, 반도체 규제와 쿠바 공습에 하락 http://www.yonhapnewstv.co.kr/news/MYH20261229080211RvQ
+   - [속보] 美 쿠바 타격·대중 반도체 규제 '이중고' … 뉴욕증시 일제히 약... https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950032.html
+7. **코스피** (언론사 18곳)
+   - 코스피 , 배당락에도 반등 전망…“개인 매도 압력 완화” https://www.edaily.co.kr/News/Read?newsId=02476406645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 코스피 , 삼성전자 배당락에 하방 압력…저가 매수세 유입 주목 https://www.slist.kr/news/articleView.html?idxno=793240
+   - 개미들 제대로 물렸다... 코스피 50% 올라야 본전 https://www.smarttoday.co.kr/ko-kr/articles/114946
+8. **증시** (언론사 14곳)
+   - "반도체 밖에서 초과수익 기회 찾을 것"…토스증권이 짚은 2027년 증시 https://www.newsworks.co.kr/news/articleView.html?idxno=908305
+   - 반도체 쏠림 넘어야 산다…2027 증시, 외국인·금리·AI가 분수령 https://www.newsian.co.kr/news/articleView.html?idxno=104022
+   - 美증시 나스닥100 '하락'..반도체장비주 '급등', 테슬라·마이크론 '뚝' http://www.choicenews.co.kr/news/articleView.html?idxno=174387
+9. **새해** (언론사 12곳)
+   - 새해 우량 공모채 러시…대 기업 ·증권사 최대 6조 육박 https://www.financialpost.co.kr/news/articleView.html?idxno=309197
    - [BS모닝] 새해부터 원·달러 환율 기준 바뀐다…은행 외환거래도 공휴일... http://www.segyebiz.com/newsView/20261228514109?OutUrl=naver
    - 새해 은행 대출 문턱 낮아지나…가계부채 관리·실수요자 보호 '과제' https://www.lcnews.co.kr/news/articleView.html?idxno=213740
-   - "올해 쓴 돈, 내년에 모을 돈"…금융서비스로 새해 준비 https://view.asiae.co.kr/article/2026122816291286081
-9. **트럼프 쿠바** (언론사 5곳)
-   - 트럼프 "쿠바 공습, 완전 성공적 공격 무기 파괴" [증시전략] https://biz.sbs.co.kr/article_hub/20000355464?division=NAVER
-   - 트럼프는 왜 쿠바를 때렸나...사태 장기화 가능성도[이태규의 워싱턴 플... https://www.sedaily.com/article/20131889?ref=naver
-   - 트럼프, 쿠바 공습 후 추가 공격 경고…다우·S&P500·나스닥 약보합권 https://www.econovill.com/news/articleView.html?idxno=762531
-10. **공공기관** (언론사 8곳)
-   - [기자수첩] 공공기관 이전, 승부는 지금부터 https://www.daejonilbo.com/news/articleView.html?idxno=2323589
-   - 김영훈 고용노동부 장관 “공공기관 이전은 생존 문제… 노동자 요구에... https://www.segye.com/newsView/20261228512487?OutUrl=naver
-   - 공공기관 지방 가면… 서울 도심 사무실 4만7000평 빌 수도 https://biz.chosun.com/real_estate/real_estate_general/2026/12/29/MMKUM73PXJCO7H5WLW3WBJHADE/?utm_source=naver&utm_medium=original&utm_campaign=biz
+10. **공공기관 이전** (언론사 6곳)
+   - 李대통령 “서울 사무실·주택 비라고 공공기관 이전…머뭇거림 없이 시... https://www.sedaily.com/article/20131900?ref=naver
+   - 李대통령 "아무리 막아도 할 일 한다"…'공공기관 이전' 고수 의지 https://news.tvchosun.com/site/data/html_dir/2026/12/29/2026122990072.html
+   - 세종시 2026년 10대 성과·뉴스 발표… 1위는 ‘중앙행정·공공기관 이전... https://www.munhwa.com/article/11641828?ref=naver
 
 ## 신청 마감 임박
 - 고속도로 개통 첫 연휴, 강진 반값여행 5천8백여 명 신청 (마감 2027-01-03) https://mpmbc.co.kr/NewsArticle/1552291
@@ -51,33 +51,33 @@
 - 시교육청, 교육급여 수급 미 신청 자 방문 신청 지원 (마감 2027-02-28) http://www.ujeil.com/news/articleView.html?idxno=397637
 
 ## 최근 24시간 소식
-- 2026년 국제교육교류 성과 한자리에, 유공자 표창 및 국제교육협력 우수사례 공유 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795686&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=
-- 민관 재생에너지 비용평가 전담반 출범… 계약시장 가격 산정의 투명성 높인다 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795685&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=
-- [격변 2026] 3000스닥 간다더니 성적 ‘낙제점’…코스닥이 남긴 숙제 (dailian.co.kr) https://www.dailian.co.kr/news/view/1732789/?sc=Naver
-- [격변 2026] 5세대 실손부터 車보험 8주룰까지…보상체계 대수술 (dailian.co.kr) https://www.dailian.co.kr/news/view/1732788/?sc=Naver
-- 두 달 새 같은 공고만 7번… 취업준비생 두 번 울리는 ‘유령 공고’ (weekly.donga.com) https://weekly.donga.com/3/all/11/6517459/1
-- 2027 글로벌 금융시장 읽는 4가지 키워드 (shindonga.donga.com) https://shindonga.donga.com/3/all/13/6517441/1
-- [N2 모닝 경제 브리핑-12월 29일] 美 증시, 쿠바 공습·반도체 수출규제... (news2day.co.kr) https://www.news2day.co.kr/article/20261228500092
-- 1300원선까지 내려온 환율…내년 1200원대 안착 가능할까 (dailian.co.kr) https://www.dailian.co.kr/news/view/1732790/?sc=Naver
-- 거래 41% 늘었는데…외국인은 떠나는 코스닥 (dailian.co.kr) https://www.dailian.co.kr/news/view/1732798/?sc=Naver
-- 미국증시, 쿠바 공습에 하락 후 낙폭 축소… 환율 1340원 돌파·금시세·... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16312386
-- [오늘의 주요일정·29일] 조희대 대법원장 탄핵심판 첫 변론준비기일 (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=249003
-- [전국포커스] 허리띠 졸라맨 여수, 청년·돌봄·산단에 힘 싣는다 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3461372
-- [Who Is ?] 송미령 농림축산식품부 장관 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455369
-- [2026 송년기획] 청주 성안길, 한 블록 사이 엇갈린 상권… 빈 점포 채우... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3459523
-- [오늘 재경부 등 경제부처 일정] (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451579
-- 강달러 다시 고개…美 반도체 규제·쿠바 공습 엔화 5개월 최저 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=99159
-- [2027 대전망] 반도체 호황에도 내년 경제성장률 '둔화' 무게 (dealsitetv.com) https://news.dealsitetv.com/articles/180496
-- 美 쿠바 공습에 교민들 불안 … "인명 피해 없지만 생필품·연료난 우려... (newdaily.co.kr) https://www.newdaily.co.kr/site/data/html/2026/12/29/2026122950018.html
-- 김태성 "쿠바 사태 영향 제한적… 내년 코스피 5500~5700선 분기점" (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3461455
-- 베네수→이란→쿠바…트럼프 ‘힘의 정치’ 2026년 (segye.com) https://www.segye.com/newsView/20261228515003?OutUrl=naver
-- 국민성장펀드 첫해 34조7천억 원 지원…목표 30조 원 초과 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=309195
-- 하나은행, 생산적·포용금융 강화 '방점'...전담 조직 확대, 전문성 강화... (fntimes.com) https://www.fntimes.com/html/view.php?ud=2026122816265410785e6e69892f_18
-- 대어급 사라진 IPO 시장, 주관 실적도 지각변동…삼성증권, 사상 첫 연간... (ceoscoredaily.com) https://www.ceoscoredaily.com/page/view/2026122815194030854
-- [Invest]무신사·구다이·소노에 공모 '재수생'들까지…연초부터 붐빌 I... (investchosun.com) https://www.investchosun.com/site/data/html_dir/2026/12/28/2026122880134.html
-- [BS모닝] 새해부터 원·달러 환율 기준 바뀐다…은행 외환거래도 공휴일... (segyebiz.com) http://www.segyebiz.com/newsView/20261228514109?OutUrl=naver
-- [더벨][기로에 선 에어프레미아] 장거리 특화 에어프레미아, 독자 '규모... (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612231724405240102435
-- [VC 리포트] 사표 내밀고 사장 된 김제욱…에이티넘의 두 권력 (dealsite.co.kr) https://dealsite.co.kr/articles/175236
-- [전일 주요공시] 현대로템ㆍDL이앤씨ㆍSNT에너지 등 (etoday.co.kr) https://www.etoday.co.kr/news/view/2666000
-- 日 돌봄 종사자 증가세 회복… 정부는 처우 개선 확대 (bravo.etoday.co.kr) https://bravo.etoday.co.kr/view/atc_view/20863
-- [비바100] 이명래 기능장 “70대도 벽돌 쌓는 건설현장…교육·고용구조... (viva100.com) https://www.viva100.com/article/20261227500466
+- 12월 31일, GMO 완전표시제 시행 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795692&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=
+- 해썹인증원, UAE 할랄인증기관으로 인정 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795691&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=
+- [보도참고] '덜 짠', '덜 단' 표시, 이렇게 해보세요 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795690&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=
+- 안전한 연말연시를 위해, 전국 다중이용시설 화재안전조사 실시 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795689&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=
+- 국립소방연구원, 한국학술지인용색인(KCI) 등재학술지 「소방안전연구」 제7권 발간 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795688&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=
+- 외교부, 쿠바 공습 이후 쿠바 내 우리 국민 안전 확인 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795687&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=
+- [동북아 정세 브리핑·12.29] 트럼프 대만 발언 파장·美 반도체 규제 법... (kor.theasian.asia) http://kor.theasian.asia/archives/427698
+- 연준 긴축 기대에 강달러 부담 ↑⋯"1340원 초반 중심 등락" [ 환율 전망] (etoday.co.kr) https://www.etoday.co.kr/news/view/2666108
+- 안랩, 연말정산 ·택배 사칭 피싱 주의보…생성형 AI 악용 공격 정교화 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=145701
+- 올해 부산시정 성과는…통합LCC 본사 유치·북극항로 운항 (yna.co.kr) https://www.yna.co.kr/view/AKR20261229020800051?input=1195m
+- [2026 행동주의 분석] 옛 LG패션 LF, 오너 지분 60% 육박…자사주 소각은... (dealsite.co.kr) https://dealsite.co.kr/articles/175320
+- 김민석이 되면 더 크게 망한다던 예언, 그대로 됐나: 슬로우레터 12월29... (slownews.kr) https://slownews.kr/171894
+- [개장 전 주요 공시] 유한양행·CJ·CJ ENM·한화오션·앱클론 등 (g-enews.com) https://www.g-enews.com/view.php?ud=202612290758278427923c501012_1
+- [오늘의 신문] 미국 쿠바 공습·대법원장 탄핵 규탄 대학 42곳(KAIST 94.2% ... (kor.theasian.asia) http://kor.theasian.asia/archives/427700
+- 트래블카드 '수수료 제로' 경쟁…재환전은 예외 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733536
+- [공동기획] 2026년 박완수 경남도정...'경제수도·행복도민' 향해 뛰었다 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029804
+- 정국이 웃었다…12월 아이돌 브랜드평판 1위, 지민·카리나 뒤이어 (gpkorea.com) https://www.gpkorea.com/news/articleView.html?idxno=150048
+- 李대통령 “서울 사무실·주택 비라고 공공기관 이전…머뭇거림 없이 시... (sedaily.com) https://www.sedaily.com/article/20131900?ref=naver
+- 박지원 “곽상언·이언주, 탄핵 앞두고 꼭 징계까지 할 필요 있나” [김... (sisain.co.kr) https://www.sisain.co.kr/news/articleView.html?idxno=59058
+- 서울대-HD현대, 5년간 AI 기반 산학협력에 158억원 투자 (etnews.com) https://www.etnews.com/20261229000051
+- 강남구, 2027년 복지예산 6682억 원 확정… 통합돌봄 전담부서 신설 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=331587
+- ‘오늘이 제일 싸다’…비FA 다년 계약 두려워하지 않는 구단 (sports.donga.com) https://sports.donga.com/sports/article/all/20261229/135276801/1
+- 한신포차, 충남 예산에 첫 지역 특화형 매장 개점 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=20261229080232850446a9e4dd7f_30
+- [3분증시] 뉴욕증시, 반도체 규제와 쿠바 공습에 하락 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261229080211RvQ
+- 이마트, 홈플러스 반사이익에 내년 영업익 증가 전망 (fnnews.com) https://www.fnnews.com/news/202612290756179328
+- 1555원 찍었던 환율 1330원대로···내년 1200원대 진입할까 (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=163683
+- [속보] 美 쿠바 타격·대중 반도체 규제 '이중고' … 뉴욕증시 일제히 약... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950032.html
+- 계열사에서 800억원 '하루' 차입…호반건설, 현금 유출 속 자양 PF 대여... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231724
+- [국제금융 브리핑] 미국 쿠바 공습에 달러 강세...트럼프, 추가 공격 가... (tokenpost.kr) https://www.tokenpost.kr/news/economy/461499
+- 포용금융 앞세운 기업은행⋯‘허리 중기’ 금리 는 시중은행보다 높아 (etoday.co.kr) https://www.etoday.co.kr/news/view/2666032

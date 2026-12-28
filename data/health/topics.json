@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T07:08:32.645924+09:00",
+ "updated": "2026-12-29T08:08:42.526829+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 81,
+   "count": 80,
    "angles": [
     "효능",
     "에 좋은",
@@ -45,48 +45,6 @@
    ]
   },
   {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 12,
-   "angles": [
-    "먹는 법",
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "“천연 혈관 청소부” 밥 지어 먹으면, 혈압 낮아집니다",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/28/2026122802385.html",
-     "t": "2026-12-29T04:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "벽에 기대 2분 버텼더니 혈압 이 8.2 떨어졌다…270개 연구가 뒤집은 운동...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855839",
-     "t": "2026-12-28T20:10:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "\"혈압 재듯 근육 기능도 3분 만에 뚝딱\"…네이버·대웅제약도 탐낸 이곳",
-     "link": "https://www.mt.co.kr/future/2026/12/28/2026121215063744813",
-     "t": "2026-12-28T06:00:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "대덕구, 만성질환자 혈압· 혈당 계 무료 대여",
-     "link": "http://www.dtnews24.com/news/articleView.html?idxno=818989",
-     "t": "2026-12-27T18:26:00+09:00",
-     "by": "dtnews24.com"
-    },
-    {
-     "title": "대덕구, 혈압· 혈당 계 무료 대여…만성질환 자가 관리 지원",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119934",
-     "t": "2026-12-27T14:54:00+09:00",
-     "by": "ccdn.co.kr"
-    }
-   ]
-  },
-  {
    "name": "당뇨",
    "kind": "질환·증상",
    "count": 11,
@@ -123,6 +81,48 @@
      "link": "http://www.mygoyang.com/news/articleView.html?idxno=91880",
      "t": "2026-12-28T11:20:00+09:00",
      "by": "mygoyang.com"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 11,
+   "angles": [
+    "먹는 법",
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "“천연 혈관 청소부” 밥 지어 먹으면, 혈압 낮아집니다",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/28/2026122802385.html",
+     "t": "2026-12-29T04:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "벽에 기대 2분 버텼더니 혈압 이 8.2 떨어졌다…270개 연구가 뒤집은 운동...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855839",
+     "t": "2026-12-28T20:10:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "\"혈압 재듯 근육 기능도 3분 만에 뚝딱\"…네이버·대웅제약도 탐낸 이곳",
+     "link": "https://www.mt.co.kr/future/2026/12/28/2026121215063744813",
+     "t": "2026-12-28T06:00:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "대덕구, 만성질환자 혈압· 혈당 계 무료 대여",
+     "link": "http://www.dtnews24.com/news/articleView.html?idxno=818989",
+     "t": "2026-12-27T18:26:00+09:00",
+     "by": "dtnews24.com"
+    },
+    {
+     "title": "대덕구, 혈압· 혈당 계 무료 대여…만성질환 자가 관리 지원",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119934",
+     "t": "2026-12-27T14:54:00+09:00",
+     "by": "ccdn.co.kr"
     }
    ]
   },
@@ -201,48 +201,6 @@
      "link": "https://www.hankyung.com/article/202612249815i",
      "t": "2026-12-27T06:01:00+09:00",
      "by": "hankyung.com"
-    }
-   ]
-  },
-  {
-   "name": "면역력",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "에 좋은",
-    "효능",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "[ 건강 클리닉] 면역력을 높이는 식단",
-     "link": "https://www.veritas-a.com/news/articleView.html?idxno=644958",
-     "t": "2026-12-28T09:00:00+09:00",
-     "by": "veritas-a.com"
-    },
-    {
-     "title": "[기획] '인삼'으로 챙기는 면역력, 건강한 겨울나기의 시작",
-     "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=334406",
-     "t": "2026-12-28T07:00:00+09:00",
-     "by": "aflnews.co.kr"
-    },
-    {
-     "title": "\"영양제 꼬박꼬박 챙기는데\"... 나도 모르게 면역력 흔드는 습관 9가지",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71907",
-     "t": "2026-12-28T07:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "\"상한 거 먹으면 백신 효과 \"…기안84, 면역력 강화 비법에 경악",
-     "link": "https://www.sportschosun.com/entertainment/2026-12-26/202612260100149600011253",
-     "t": "2026-12-26T12:50:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "'아침 최저 -16도'·강풍에 체감온도 '뚝'…면역력 높이는 12월 제철 음식...",
-     "link": "https://www.dailian.co.kr/news/view/1732122/?sc=Naver",
-     "t": "2026-12-26T09:00:00+09:00",
-     "by": "dailian.co.kr"
     }
    ]
   },
@@ -367,34 +325,44 @@
    ]
   },
   {
-   "name": "감기",
+   "name": "면역력",
    "kind": "질환·증상",
-   "count": 4,
-   "angles": [],
+   "count": 5,
+   "angles": [
+    "에 좋은",
+    "효능",
+    "먹는 법"
+   ],
    "items": [
     {
-     "title": "손 부위 피부 장벽기능 이용기술 감기 발생 ↓",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=337157",
-     "t": "2026-12-29T06:08:00+09:00",
-     "by": "yakup.com"
+     "title": "[ 건강 클리닉] 면역력을 높이는 식단",
+     "link": "https://www.veritas-a.com/news/articleView.html?idxno=644958",
+     "t": "2026-12-28T09:00:00+09:00",
+     "by": "veritas-a.com"
     },
     {
-     "title": "인천세종병원, 감기 후 지속되는 기침…여성 건강 위협하는 ‘골반장기...",
-     "link": "https://sports.donga.com/region/article/all/20261228/135275514/1",
-     "t": "2026-12-28T12:48:00+09:00",
-     "by": "sports.donga.com"
+     "title": "[기획] '인삼'으로 챙기는 면역력, 건강한 겨울나기의 시작",
+     "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=334406",
+     "t": "2026-12-28T07:00:00+09:00",
+     "by": "aflnews.co.kr"
     },
     {
-     "title": "[건강꿀팁] 감기와 독감 의 차이와 증상 , '병원'에 가야 하는 기준 7가지",
-     "link": "https://www.wikitree.co.kr/articles/1186658",
-     "t": "2026-12-27T07:10:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "\"영양제 꼬박꼬박 챙기는데\"... 나도 모르게 면역력 흔드는 습관 9가지",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71907",
+     "t": "2026-12-28T07:00:00+09:00",
+     "by": "hidoc.co.kr"
     },
     {
-     "title": "\"감기 걸렸을 때도 영양제 꼬박꼬박 챙겨 먹었는데\"…얼굴색이 왜 이래...",
-     "link": "https://view.asiae.co.kr/article/2026122411055296478",
-     "t": "2026-12-26T08:00:00+09:00",
-     "by": "view.asiae.co.kr"
+     "title": "\"상한 거 먹으면 백신 효과 \"…기안84, 면역력 강화 비법에 경악",
+     "link": "https://www.sportschosun.com/entertainment/2026-12-26/202612260100149600011253",
+     "t": "2026-12-26T12:50:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "'아침 최저 -16도'·강풍에 체감온도 '뚝'…면역력 높이는 12월 제철 음식...",
+     "link": "https://www.dailian.co.kr/news/view/1732122/?sc=Naver",
+     "t": "2026-12-26T09:00:00+09:00",
+     "by": "dailian.co.kr"
     }
    ]
   },
@@ -465,37 +433,28 @@
    ]
   },
   {
-   "name": "콜레스테롤",
+   "name": "감기",
    "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
+   "count": 3,
+   "angles": [],
    "items": [
     {
-     "title": "콜레스테롤 낮추는 최고의 향신료?…전문가들이 생강을 주목하는 이유",
-     "link": "https://kormedi.com/?p=2932210",
-     "t": "2026-12-28T09:06:00+09:00",
-     "by": "kormedi.com"
+     "title": "손 부위 피부 장벽기능 이용기술 감기 발생 ↓",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=337157",
+     "t": "2026-12-29T06:08:00+09:00",
+     "by": "yakup.com"
     },
     {
-     "title": "[롱제비티] 허리둘레만 보면 놓치는 노년층 혈당 ·콜레스테롤",
-     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262815",
-     "t": "2026-12-27T13:38:00+09:00",
-     "by": "womaneconomy.co.kr"
+     "title": "인천세종병원, 감기 후 지속되는 기침…여성 건강 위협하는 ‘골반장기...",
+     "link": "https://sports.donga.com/region/article/all/20261228/135275514/1",
+     "t": "2026-12-28T12:48:00+09:00",
+     "by": "sports.donga.com"
     },
     {
-     "title": "\"오메가3 먹었더니 콜레스테롤 수치 올랐다?\"…약사가 짚은 오해와 주의...",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924237",
-     "t": "2026-12-26T12:34:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "장윤정, 콜레스테롤 수치 낮추려 “1년 안 먹었다”는 음식… 뭐야?",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302008.html",
-     "t": "2026-12-26T08:01:00+09:00",
-     "by": "health.chosun.com"
+     "title": "[건강꿀팁] 감기와 독감 의 차이와 증상 , '병원'에 가야 하는 기준 7가지",
+     "link": "https://www.wikitree.co.kr/articles/1186658",
+     "t": "2026-12-27T07:10:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -582,62 +541,6 @@
    ]
   },
   {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "염증 완화에 도움 된다... 43세 전혜빈이 카레에 넣은 '의외의 식재료'",
-     "link": "https://www.wikitree.co.kr/articles/1186889",
-     "t": "2026-12-28T15:20:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "아침 공복에 양배추, 블루베리 함께 먹었더니…염증, 체중에 변화가?",
-     "link": "https://kormedi.com/?p=2932029",
-     "t": "2026-12-27T19:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "[김연수의 식탁이야기(112)] 눈곱인 줄 알았는데, 눈꺼풀 염증 신호?",
-     "link": "https://www.news2day.co.kr/article/20261224500150",
-     "t": "2026-12-26T07:10:00+09:00",
-     "by": "news2day.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 3,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "새해 유산균 매일 먹었다면 이미 늦었다…FDA가 승인한 효능 은 '0'이었다",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855682",
-     "t": "2026-12-28T10:12:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "휴온스엔, \"김치 유래 유산균 담은 'K-면역 유산균' 선봬\"",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156104",
-     "t": "2026-12-26T14:38:00+09:00",
-     "by": "bizwnews.com"
-    },
-    {
-     "title": "입안에서 ‘톡톡’ 터지는 유산균…건기식, 기능 성 넘어 ‘먹는 재미’...",
-     "link": "https://biz.heraldcorp.com/article/10979657?ref=naver",
-     "t": "2026-12-26T08:00:00+09:00",
-     "by": "biz.heraldcorp.com"
-    }
-   ]
-  },
-  {
    "name": "지방간",
    "kind": "질환·증상",
    "count": 3,
@@ -662,6 +565,35 @@
      "link": "https://kormedi.com/?p=2931971",
      "t": "2026-12-27T10:02:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "콜레스테롤 낮추는 최고의 향신료?…전문가들이 생강을 주목하는 이유",
+     "link": "https://kormedi.com/?p=2932210",
+     "t": "2026-12-28T09:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "[롱제비티] 허리둘레만 보면 놓치는 노년층 혈당 ·콜레스테롤",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262815",
+     "t": "2026-12-27T13:38:00+09:00",
+     "by": "womaneconomy.co.kr"
+    },
+    {
+     "title": "\"오메가3 먹었더니 콜레스테롤 수치 올랐다?\"…약사가 짚은 오해와 주의...",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924237",
+     "t": "2026-12-26T12:34:00+09:00",
+     "by": "newsis.com"
     }
    ]
   },
@@ -758,6 +690,28 @@
    ]
   },
   {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "염증 완화에 도움 된다... 43세 전혜빈이 카레에 넣은 '의외의 식재료'",
+     "link": "https://www.wikitree.co.kr/articles/1186889",
+     "t": "2026-12-28T15:20:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "아침 공복에 양배추, 블루베리 함께 먹었더니…염증, 체중에 변화가?",
+     "link": "https://kormedi.com/?p=2932029",
+     "t": "2026-12-27T19:02:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "오메가3",
    "kind": "영양제",
    "count": 2,
@@ -798,6 +752,28 @@
      "link": "https://news.ifm.kr/news/articleView.html?idxno=488521",
      "t": "2026-12-28T15:26:00+09:00",
      "by": "ifm.kr"
+    }
+   ]
+  },
+  {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "새해 유산균 매일 먹었다면 이미 늦었다…FDA가 승인한 효능 은 '0'이었다",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855682",
+     "t": "2026-12-28T10:12:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "휴온스엔, \"김치 유래 유산균 담은 'K-면역 유산균' 선봬\"",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156104",
+     "t": "2026-12-26T14:38:00+09:00",
+     "by": "bizwnews.com"
     }
    ]
   },

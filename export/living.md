@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-29 07:08 (한국 시간)
+갱신: 2026-12-29 08:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 51건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
 - **김장** (계절 살림, 기사 24건)
@@ -14,8 +14,8 @@
 - **공기청정기** (계절 살림, 기사 2건)
 - **다이소** (주방·생활용품, 기사 2건)
 - **대청소** (청소·세탁, 기사 2건)
+- **건조기** (청소·세탁, 기사 1건)
 - **고물가** (생활비·절약, 기사 1건) · 많이 다룬 방향: 추천
-- **곰팡이** (청소·세탁, 기사 1건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **책상** (가구·인테리어) 클릭 ▲54% · 블로그 후기 3962227
@@ -30,9 +30,14 @@
 - **가습기** (디지털·가전) 클릭 ▲20% · 블로그 후기 646776
 
 ## 대형마트소식
-- 할인행사: 블프, 십일절, 쓱데이
+- 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 재생에너지 계약시장 내년 도입…입찰 상한가격·우대가격 산정 착수 (ajunews.com) https://www.ajunews.com/view/20261228173432867
+- 건조기에 얼음 2개를 넣어보세요… 빨래 난이도가 너무 쉬워졌습니다 [... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187052
+- 웨어밸리, 여성 청소년 물품 기부 이어 마포구 이웃돕기 성금 500만원 전... (datanet.co.kr) https://www.datanet.co.kr/news/articleView.html?idxno=301692
+- 겨울철 난방 비 폭탄 막는 법 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3088915
+- 김정난, 배추 4포기 김장 에 AI까지 동원…박미선 “나를 뭐 하러 불러” (sports.donga.com) https://sports.donga.com/ent/article/all/20261229/135280864/1
 - [Who Is ?] 강규환 현대IFC 대표이사 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455468
 - 재생에너지 계약시장 상한가 어떻게 정하나…민관 비용평가 TF 출범 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01882726645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 침대형 헬스케어·테라피 부스…'AI웰니스홈' 파고드는 세라젬 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261227010010589
@@ -48,8 +53,3 @@
 - [AI 전기 료 전쟁③] 전기 똑같이 쓴 AI 데이터센터, 기본 요금 은 왜 3.3배... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122818314314669a1f309431_1
 - 포스코 포항제철소, 한파 대비 안전관리 강화… 난방 쉼터 마련 (ferrotimes.com) http://www.ferrotimes.com/news/articleView.html?idxno=52287
 - 가습기 살균제 사망자 위자료 4억원…피해자 가족도 배상 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125080
-- [위키 꿀팁 ] '감자' 싹 도려내는 법과 보관 방법, 버려야 하는 상태 정리 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187129
-- ‘상극’ 공기청정기· 가습기 어떻게 한몸에 넣었나 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/29/VDBR75CILNBV3BWU27WG22XUOU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 대우여객·우리버스, 장애인체육 지원· 김장 나눔 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1076294
-- [사설]도내 첫 에너지 자급자족 발판을 마련한 고성군 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261228501749
-- 단양 매포읍지역사보協, 취약계층에 난방 비 전달 (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2458832

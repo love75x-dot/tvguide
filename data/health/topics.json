@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T17:10:56.670129+09:00",
+ "updated": "2026-12-28T18:08:41.615695+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 82,
+   "count": 84,
    "angles": [
     "효능",
     "에 좋은",
@@ -12,6 +12,18 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "대웅제약, 서울시 ' 혈당 캐치9988' 성료···참여 시민 60% 공복 혈당 개...",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=271176",
+     "t": "2026-12-28T17:34:00+09:00",
+     "by": "finomy.com"
+    },
+    {
+     "title": "대웅제약, 서울시 ' 혈당 캐치9988' 성료… 공복 혈당 10명 중 6명 감소",
+     "link": "http://www.bokuennews.com/news/article.html?no=289326",
+     "t": "2026-12-28T17:32:00+09:00",
+     "by": "bokuennews.com"
+    },
     {
      "title": "혈당 측정 넘어 생활 습관 관리 로…1177만 당뇨병 예방시장 잡아라",
      "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=262339",
@@ -29,18 +41,6 @@
      "link": "https://kormedi.com/?p=2932629",
      "t": "2026-12-28T15:41:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "식후 가장 효과적인 운동법?… 혈당 잡는, 살 빼는 골든 타임은 언제일까",
-     "link": "https://sports.khan.co.kr/article/202612281532003?pt=nv",
-     "t": "2026-12-28T15:33:00+09:00",
-     "by": "sports.khan.co.kr"
-    },
-    {
-     "title": "에스디바이오센서, 개인용 혈당 측정 제품 교환 및 환불 실시",
-     "link": "https://www.pharmnews.com/news/articleView.html?idxno=309331",
-     "t": "2026-12-28T15:22:00+09:00",
-     "by": "pharmnews.com"
     }
    ]
   },
@@ -506,6 +506,32 @@
    ]
   },
   {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "빠르게 걷기 vs 오래 걷기… 만성질환 막는 데 더 좋은 것은?",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/28/2026122802389.html",
+     "t": "2026-12-28T18:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "아침엔 뻣뻣, 오후엔 바쁜 허리… 걷기는 언제 하는 게 좋을까 [ 건강 올...",
+     "link": "https://sports.donga.com/life/article/all/20261228/135276480/1",
+     "t": "2026-12-28T14:43:00+09:00",
+     "by": "sports.donga.com"
+    },
+    {
+     "title": "평택시민 10명 중 7명 \"운동 부족\"…걷기·운동 지원 확대",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924367",
+     "t": "2026-12-26T15:31:00+09:00",
+     "by": "newsis.com"
+    }
+   ]
+  },
+  {
    "name": "고혈압",
    "kind": "질환·증상",
    "count": 3,
@@ -675,35 +701,6 @@
    ]
   },
   {
-   "name": "토마토",
-   "kind": "식품·제철",
-   "count": 3,
-   "angles": [
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "“삶의 질 전반적으로 오른다” 토마토 3개월간 매일 먹으면 생기는 일",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801038.html",
-     "t": "2026-12-28T11:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "삶이 힘들다면 토마토를 먹어라?… 3개월간 매일 섭취 해보니",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71505",
-     "t": "2026-12-27T18:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "음주 잦은 때, 유방암 예방 돕는 콩·브로콜리·토마토⋯어떻게 먹을까...",
-     "link": "https://kormedi.com/?p=2931705",
-     "t": "2026-12-25T18:01:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "폐암",
    "kind": "질환·증상",
    "count": 3,
@@ -728,26 +725,6 @@
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261226104647M0c",
      "t": "2026-12-26T10:48:00+09:00",
      "by": "yonhapnewstv.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "아침엔 뻣뻣, 오후엔 바쁜 허리… 걷기는 언제 하는 게 좋을까 [ 건강 올...",
-     "link": "https://sports.donga.com/life/article/all/20261228/135276480/1",
-     "t": "2026-12-28T14:43:00+09:00",
-     "by": "sports.donga.com"
-    },
-    {
-     "title": "평택시민 10명 중 7명 \"운동 부족\"…걷기·운동 지원 확대",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924367",
-     "t": "2026-12-26T15:31:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -820,20 +797,20 @@
    "kind": "질환·증상",
    "count": 2,
    "angles": [
-    "에 좋은"
+    "부작용"
    ],
    "items": [
+    {
+     "title": "유방암 치료 후 '심장 건강 '도 살펴야… 심혈관질환 위험 예측보다 높아",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72034",
+     "t": "2026-12-28T18:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
     {
      "title": "유방암 검진 AI, 영국은 시험 시작…우리 정부도 도입 검토",
      "link": "https://news.ifm.kr/news/articleView.html?idxno=488521",
      "t": "2026-12-28T15:26:00+09:00",
      "by": "ifm.kr"
-    },
-    {
-     "title": "음주 잦은 때, 유방암 예방 돕는 콩·브로콜리·토마토⋯어떻게 먹을까...",
-     "link": "https://kormedi.com/?p=2931705",
-     "t": "2026-12-25T18:01:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -857,6 +834,50 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71888",
      "t": "2026-12-26T12:00:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "토마토",
+   "kind": "식품·제철",
+   "count": 2,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "“삶의 질 전반적으로 오른다” 토마토 3개월간 매일 먹으면 생기는 일",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801038.html",
+     "t": "2026-12-28T11:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "삶이 힘들다면 토마토를 먹어라?… 3개월간 매일 섭취 해보니",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71505",
+     "t": "2026-12-27T18:00:00+09:00",
+     "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "폐렴",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "겨울철 영유아 RSV 감염, 폐렴 진행 위험에 초기 호흡기 증상 주의해야",
+     "link": "http://www.ikoreanspirit.com/news/articleView.html?idxno=88988",
+     "t": "2026-12-28T17:32:00+09:00",
+     "by": "ikoreanspirit.com"
+    },
+    {
+     "title": "[롱제비티] 폐렴 저위험군의 역설, 사망률 2배 가른 알부민",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262834",
+     "t": "2026-12-28T14:34:00+09:00",
+     "by": "womaneconomy.co.kr"
     }
    ]
   },
@@ -885,20 +906,6 @@
      "link": "https://kormedi.com/?p=2930292",
      "t": "2026-12-27T08:06:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "고지혈증",
-   "kind": "질환·증상",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "종근당, 먹는 고지혈증 신약 도전하나…PCSK9 특허 공개",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612280116",
-     "t": "2026-12-28T14:46:00+09:00",
-     "by": "sentv.co.kr"
     }
    ]
   }

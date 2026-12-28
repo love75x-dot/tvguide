@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-28 17:10 (한국 시간)
+갱신: 2026-12-28 18:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 48건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
-- **김장** (계절 살림, 기사 23건)
 - **보일러** (계절 살림, 기사 23건) · 많이 다룬 방향: 절약, 방법
+- **김장** (계절 살림, 기사 22건)
 - **가습기** (계절 살림, 기사 9건) · 많이 다룬 방향: 주의
 - **전기요금** (생활비·절약, 기사 8건) · 많이 다룬 방향: 절약
 - **동파** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의, 방법
@@ -33,6 +33,14 @@
 - 할인행사: 블프, 십일절, 쓱데이
 
 ## 최근 리빙 소식
+- 햇빛이 만드는 새로운 밀양, 에너지 자립도시로 도약 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502840
+- 부평구, 태양광·태양열 보급으로 에너지 복지 확대 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=726943
+- 충남도, 겨울철 재난 대응 강화 취약지역 610곳 집중 관리 (breaknews.com) http://www.breaknews.com/1264632
+- 롯데호텔앤리조트, 일체형 순면 차렵이불 선보여… 올해 1~11월 베딩 매... (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=20261228163447461207f28b58b8_12
+- 충남도, 겨울철 대설·한파·호우 선제 대응..재해우려지역 610곳 집중 관... (idjnews.kr) https://www.idjnews.kr/news/articleView.html?idxno=304941
+- '고대앞마을'이 디자인 실험실로… 고려대 대학원생들, 지역 생활문제 ... (lkp.news) http://www.lkp.news/news/articleView.html?idxno=87686
+- 롯데호텔앤리조트, 100수 순면 차렵이불로 침구 시장 공략 (finomy.com) http://www.finomy.com/news/articleView.html?idxno=271221
+- [에너지논단] 석탄발전 폐지 및 지원 로드맵을 보고 (energy-news.co.kr) https://www.energy-news.co.kr/news/articleView.html?idxno=230939
 - [위키꿀팁] 버리던 '달걀판'을 잘라 보세요…채소칸에서 마늘이 굴러다... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187059
 - 2.5m 떨어뜨려 쓰라던 가습기 와 공기청정기, 어떻게 한몸이 됐나 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/28/CGS6NG46XVBBRCMT25X4NJZRZ4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - [유통 포커스] 식재료부터 주방·외식까지…기업들, '흑백요리사3'에 올... (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=103999
@@ -45,11 +53,3 @@
 - 서형미 수원시의원, 집합건물 관리체계 개선 나서...현장 실태조사 추진 (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=663599
 - 허태정 시장, 쪽방촌 찾아 방한용품 위문꾸러미 전달 (newsis.com) https://www.newsis.com/view/NISX20261228_0003926328
 - 광명소방 " 겨울철 한파·대설 대비 생활 안전수칙 안내" (ajunews.com) https://www.ajunews.com/view/20261228162744578
-- 주택관리공단 서울월계주공1단지, 월계종합사회복지관 겨울나기 김장 김... (siminilbo.co.kr) https://siminilbo.co.kr/news/newsview.php?ncode=1160292010989381
-- 사망자 위자료 1인당 4억… 가습기 살균제 배상 기준 공개 (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238655
-- 롯데그룹, 김장 나누고 보육환경 개선…군 장병에 '청춘책방' 10년째 (hankyung.com) https://www.hankyung.com/article/2026122849951
-- “주방부터 장작 난로까지” 27만km 달린 르노 마스터 캠핑카의 놀라운... (thedrive.co.kr) https://thedrive.co.kr/news/newsview.php?ncode=1065596463566855
-- 계양소방서, 겨울철 전기화재 대비 집중 안전관리 추진 (fpn119.co.kr) http://fpn119.co.kr/261496
-- [119기고] 겨울철 화목보일러, 작은 불씨가 큰불로 번지지 않도록 (fpn119.co.kr) http://fpn119.co.kr/261495
-- 가습기 살균제 피해 배상기준 공개…사망자 위자료 4억원으로 상향 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=247260
-- 철도·고속도로 따라 전력망 깐다… '레일에너지웨이' 추진 본격화 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=318706

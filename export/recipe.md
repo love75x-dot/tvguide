@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-28 17:10 (한국 시간)
+갱신: 2026-12-28 18:08 (한국 시간)
 ## 지금 뜨는 요리
 - **된장전골** (알토란)
 - **산나물소갈비찜** (알토란)
@@ -7,6 +7,7 @@
 - **봄동비빔국수** (나 혼자 산다)
 
 ## 최근 방송·유튜브 레시피 기사
+- 아이유, 6집 타이틀곡 '굿 걸 레시피 ' MV 티저 공개 ... 통조림 광고 패러... (insight.co.kr) https://www.insight.co.kr/news/587725
 - '흑백 요리 사3' 일주일 앞으로...논란의 백종원·안성재 품고 가는 넷플... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=522103
 - CJ제일제당, '흑백요리사3' 공식 파트너 참여…콘텐츠 연계 제품 사업 확... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217428
 - 안성재, '흑백 요리 사3' 앞두고 유튜브 복귀 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612280180
@@ -18,7 +19,6 @@
 - CJ제일제당, ‘흑백요리사3’ 공식 파트너 참여…K-푸드 IP 시너지 확대 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612280024
 - 아이유, 6번째 정규앨범 타이틀곡 ‘굿 걸 레시피 ’ 티저 공개 (swtvnews.com) https://www.swtvnews.com/news/newsview.php?ncode=1065569675461499
 - 아이유의 ‘인공 성격 무첨가’ 통조림…‘굿 걸 레시피 ’ 티저 공개 (etoday.co.kr) https://www.etoday.co.kr/news/view/2665606
-- '흑백 요리 사3' 공개 앞두고 돌아온 안성재…"더 책임감 있는 모습 보일... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122808091298753
 - 알토란, 장한별 된장전골→산나물소갈비찜 레시피 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612270058
 - '알토란' 용인 산나물소갈비찜→장한별 된장전골 레시피 전수 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/307224
 - '알토란' 된장전골·산나물소갈비찜 레시피 대방출 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3793734

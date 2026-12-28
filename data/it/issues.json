@@ -1,39 +1,111 @@
 {
- "updated": "2026-12-28T17:10:56.670129+09:00",
+ "updated": "2026-12-28T18:08:41.615695+09:00",
  "all": [
   {
    "name": "유출",
-   "count": 67,
+   "count": 74,
    "items": [
     {
-     "title": "동원F&B, 콜센터 대행업체 해킹 …고객 전화번호 5168개 유출",
-     "link": "https://www.asiatime.co.kr/article/20261228500408",
-     "t": "2026-12-28T17:14:00+09:00",
-     "by": "asiatime.co.kr"
+     "title": "동원F&B 고객 전화번호 5168개 유출 , 콜센터 대행업체 서버 해킹 당해",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455464",
+     "t": "2026-12-28T18:10:00+09:00",
+     "by": "businesspost.co.kr"
     },
     {
-     "title": "동원F&B, 일부 고객 개인정보 유출 …\"재발 방지 최선\"",
-     "link": "https://theviewers.co.kr/View.aspx?No=4376985",
-     "t": "2026-12-28T17:14:00+09:00",
-     "by": "theviewers.co.kr"
+     "title": "교보증권도 뚫렸다…고객·임직원 992명 개인정보 유출",
+     "link": "https://www.ajunews.com/view/20261228180137947",
+     "t": "2026-12-28T18:10:00+09:00",
+     "by": "ajunews.com"
     },
     {
-     "title": "동원F&B 콜센터 대행사 해킹 …고객 전화번호 5168개 유출",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5081680",
-     "t": "2026-12-28T17:14:00+09:00",
-     "by": "newsinside.kr"
+     "title": "동원F&B 고객 전화번호 5168개 유출",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026122818014116225",
+     "t": "2026-12-28T18:08:00+09:00",
+     "by": "busan.com"
     },
     {
-     "title": "동원F&B, 외부 업체 서버 해킹 …일부 고객 개인정보 유출",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065600453372211",
-     "t": "2026-12-28T17:14:00+09:00",
-     "by": "swtvnews.com"
+     "title": "카카오클라우드 뚫렸다…관리자 계정 탈취에 개인정보 유출",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03998326645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-28T18:00:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "동원F&B 콜센터 위탁업체 해킹 …고객 전화번호 5168개 유출",
-     "link": "https://www.ddaily.co.kr/page/view/2026122817102713615",
-     "t": "2026-12-28T17:13:00+09:00",
-     "by": "ddaily.co.kr"
+     "title": "CU, 이달 들어 두 번재 개인정보 유출 …점주·근무자 4만8000명",
+     "link": "https://www.ajunews.com/view/20261228175744918",
+     "t": "2026-12-28T18:00:00+09:00",
+     "by": "ajunews.com"
+    }
+   ]
+  },
+  {
+   "name": "직원 구속영장",
+   "count": 18,
+   "items": [
+    {
+     "title": "특검, 선관위 직원 2명 구속영장 청구…‘ 보안 관리 부실 은폐’ 혐의",
+     "link": "https://www.kmib.co.kr/article/20261228501320",
+     "t": "2026-12-28T17:58:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "선관위 보안 관리 ‘부실 은폐’ 의혹…특검, 직원 2명 구속영장",
+     "link": "https://www.mk.co.kr/article/12244459",
+     "t": "2026-12-28T17:51:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "특검, ‘ 보안 부실 은폐 의혹’ 선관위 직원 2명 구속영장 청구",
+     "link": "https://www.kukinews.com/article/view/kuk202612280161?mtm_campaign=naver",
+     "t": "2026-12-28T17:40:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "선관위 특검, ' 보안 관리 부실 은폐' 선관위 직원 2명 구속영장",
+     "link": "https://www.hankookilbo.com/news/article/A2026122814470003766?did=NA",
+     "t": "2026-12-28T17:34:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
+     "title": "특검, 선관위 직원 2명 구속영장 청구…\" 보안 관리 부실 사실 은폐\"(종합...",
+     "link": "https://www.news1.kr/society/court-prosecution/6400677",
+     "t": "2026-12-28T17:30:00+09:00",
+     "by": "news1.kr"
+    }
+   ]
+  },
+  {
+   "name": "보안",
+   "count": 34,
+   "items": [
+    {
+     "title": "토스, 보안 솔루션 업체 해킹 에 내부시스템 뚫렸다…임직원 개인정보 유...",
+     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411850",
+     "t": "2026-12-28T18:06:00+09:00",
+     "by": "epnc.co.kr"
+    },
+    {
+     "title": "' 보안 관리 부실 은폐' 선관위 직원 2명 구속기로…30일 심사(종합2보)",
+     "link": "https://www.newsis.com/view/NISX20261228_0003926507",
+     "t": "2026-12-28T18:06:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "“해킹된 로봇의 반란, 출시 전에 막는다”…포항에 ' AI 로봇 보안 거점...",
+     "link": "https://www.etnews.com/20261228000026",
+     "t": "2026-12-28T18:01:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "금융권, 조직개편으로 새해 채비… 시너지·자본시장·보안 방점",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011121",
+     "t": "2026-12-28T17:58:00+09:00",
+     "by": "asiatoday.co.kr"
+    },
+    {
+     "title": "특검, 선관위 직원 2명 구속영장 청구…‘ 보안 관리 부실 은폐’ 혐의",
+     "link": "https://www.kmib.co.kr/article/20261228501320",
+     "t": "2026-12-28T17:58:00+09:00",
+     "by": "kmib.co.kr"
     }
    ]
   },
@@ -42,77 +114,59 @@
    "count": 33,
    "items": [
     {
-     "title": "불붙는 HBM4E 경쟁…심화된 삼성전자·SK하이닉스 주도권 쟁탈전 [ 반도체 ...",
-     "link": "https://www.ddaily.co.kr/page/view/2026122816422564171",
-     "t": "2026-12-28T17:17:00+09:00",
-     "by": "ddaily.co.kr"
+     "title": "美 반도체 수출통제법 발효 초읽기...삼성·SK, 새해부터 中 공장 '설비...",
+     "link": "https://www.ajunews.com/view/20261228151852213",
+     "t": "2026-12-28T18:02:00+09:00",
+     "by": "ajunews.com"
     },
     {
-     "title": "트럼프, 대중 반도체 규제법 서명 번복…미 의회 초당적 반발",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99123",
-     "t": "2026-12-28T17:16:00+09:00",
-     "by": "thefairnews.co.kr"
+     "title": "[단독] \"사즉생\" 외친 이재용, 반도체 대박에도 '이례적 행보'",
+     "link": "https://www.hankyung.com/article/2026122865471",
+     "t": "2026-12-28T17:55:00+09:00",
+     "by": "hankyung.com"
     },
     {
-     "title": "[2026 전자 업계 결산] AI가 키운 반도체 호황…부품·냉각설비로 번진 수...",
-     "link": "https://thetracker.co.kr/View.aspx?No=4376652",
-     "t": "2026-12-28T17:09:00+09:00",
-     "by": "thetracker.co.kr"
+     "title": "[마감시황] 미·중 반도체 전운과 개인 2.1조 '팔자'에 코스피 2% 급락 5...",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284789",
+     "t": "2026-12-28T17:54:00+09:00",
+     "by": "businesskorea.co.kr"
     },
     {
-     "title": "인천 수출 '미국 vs 베트남' 2위 다툼 치열... 반도체 업황 변수",
-     "link": "https://www.joongboo.com/news/articleView.html?idxno=363746365",
-     "t": "2026-12-28T17:02:00+09:00",
-     "by": "joongboo.com"
+     "title": "[단독] 이재용, 반도체 '타운홀 미팅'으로 새해 연다",
+     "link": "https://www.hankyung.com/article/2026122866461",
+     "t": "2026-12-28T17:53:00+09:00",
+     "by": "hankyung.com"
     },
     {
-     "title": "美 반도체 통제법 발효 수순… 삼성·SK 中 공장 장비 반입 변수",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461312",
-     "t": "2026-12-28T17:00:00+09:00",
-     "by": "newscj.com"
-    }
-   ]
-  },
-  {
-   "name": "보안",
-   "count": 28,
-   "items": [
-    {
-     "title": "[알쏭달쏭 군사상식] 양자기술과 국방 보안",
-     "link": "https://kookbang.dema.mil.kr/newsWeb/20261229/8/ATCE_CTGR_0010010000/view.do",
-     "t": "2026-12-28T17:12:00+09:00",
-     "by": "kookbang.dema.mil.kr"
-    },
-    {
-     "title": "'AI 다음은 양자컴'… 보안 위협에 금융권, 양자내성암호 전환 본격화",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892224",
-     "t": "2026-12-28T17:10:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "금융권, 양자컴퓨터發 보안 위협에 PQC 전환 추진",
-     "link": "https://www.mediapen.com/news/view/1147537",
-     "t": "2026-12-28T17:02:00+09:00",
-     "by": "mediapen.com"
-    },
-    {
-     "title": "특검, 선관위 직원 2명 구속영장 청구…\" 보안 관리 부실 은폐\"(종합)",
-     "link": "https://www.newsis.com/view/NISX20261228_0003926387",
-     "t": "2026-12-28T16:59:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "특검, ' 보안 부실관리 은폐' 선관위 공무원 2명 구속영장 청구",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/28/2026122890216.html",
-     "t": "2026-12-28T16:54:00+09:00",
-     "by": "tvchosun.com"
+     "title": "미-중 반도체 분쟁 우려…개인 매도에 코스피 2% '뚝'",
+     "link": "https://biz.sbs.co.kr/article_hub/20000355422?division=NAVER",
+     "t": "2026-12-28T17:46:00+09:00",
+     "by": "biz.sbs.co.kr"
     }
    ]
   },
   {
    "name": "금융권",
-   "count": 19,
+   "count": 13,
    "items": [
+    {
+     "title": "양자컴퓨터 위협에 금융권 암호체계 대전환…인터넷뱅킹·카드결제부터",
+     "link": "https://www.news1.kr/finance/general-finance/6400719",
+     "t": "2026-12-28T18:00:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "금융권, 조직개편으로 새해 채비… 시너지·자본시장·보안 방점",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011121",
+     "t": "2026-12-28T17:58:00+09:00",
+     "by": "asiatoday.co.kr"
+    },
+    {
+     "title": "이러다 다 털린다..금융권 양자내성암호 전환 추진",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2125058",
+     "t": "2026-12-28T17:44:00+09:00",
+     "by": "4th.kr"
+    },
     {
      "title": "정부, '금융권·가상자산 PQC 전환' 공식화…'수주·상용화 레퍼런스' 보...",
      "link": "http://www.newsprime.co.kr/news/article.html?no=760988",
@@ -124,67 +178,25 @@
      "link": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89887",
      "t": "2026-12-28T17:10:00+09:00",
      "by": "ekoreanews.co.kr"
-    },
-    {
-     "title": "'AI 다음은 양자컴'… 보안 위협에 금융권, 양자내성암호 전환 본격화",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892224",
-     "t": "2026-12-28T17:10:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "인터넷뱅킹·카드결제 암호 다 바꾼다…금융권, 양자컴 해킹 대비 착수",
-     "link": "https://www.etnews.com/20261228000414",
-     "t": "2026-12-28T17:10:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "금융권, 양자컴퓨터發 보안 위협에 PQC 전환 추진",
-     "link": "https://www.mediapen.com/news/view/1147537",
-     "t": "2026-12-28T17:02:00+09:00",
-     "by": "mediapen.com"
-    }
-   ]
-  },
-  {
-   "name": "게임",
-   "count": 17,
-   "items": [
-    {
-     "title": "게임 산업 성장세 둔화, 이용자들이 게임 을 떠나는 이유는",
-     "link": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89885",
-     "t": "2026-12-28T17:10:00+09:00",
-     "by": "ekoreanews.co.kr"
-    },
-    {
-     "title": "올해 스팀에서 인기를 얻은 저가 게임 의 성공 비결은",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=358833",
-     "t": "2026-12-28T17:05:00+09:00",
-     "by": "greened.kr"
-    },
-    {
-     "title": "게임 업계, 새해 맞아 신작 출시 ·서비스 개편으로 분위기 반전 노린다",
-     "link": "https://sateconomy.co.kr/news/view/1065597099636321",
-     "t": "2026-12-28T16:56:00+09:00",
-     "by": "sateconomy.co.kr"
-    },
-    {
-     "title": "화면 속 점에서 가상 세계까지, 비디오 게임을 발전시킨 과학기술",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143281",
-     "t": "2026-12-28T16:54:00+09:00",
-     "by": "e-science.co.kr"
-    },
-    {
-     "title": "크리스마스 선물 수요 늘었나... '로블록스' 모바일 게임 양대 앱 마켓 매...",
-     "link": "https://gamefocus.co.kr/detail.php?number=181594",
-     "t": "2026-12-28T16:14:00+09:00",
-     "by": "gamefocus.co.kr"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 13,
+   "count": 10,
    "items": [
+    {
+     "title": "포티투닷, 내년 자율주행 속도·완성도 동시 제고···\"원팀으로 승부...",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509313",
+     "t": "2026-12-28T18:04:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
+     "title": "경기도교육청, 내 손으로 만드는 자율주행 차량 인재 교육 성료",
+     "link": "https://www.nspna.com/news/?mode=view&newsid=842575",
+     "t": "2026-12-28T17:42:00+09:00",
+     "by": "nspna.com"
+    },
     {
      "title": "중국차 '자율주행 데이터 축적' 속도 무섭다, 포티투닷 박민우 '2033년 역...",
      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455436",
@@ -202,18 +214,6 @@
      "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411857",
      "t": "2026-12-28T16:48:00+09:00",
      "by": "epnc.co.kr"
-    },
-    {
-     "title": "박민우 포티투닷 대표 “2027년은 자율주행 입증의 해”…엔비디아·자...",
-     "link": "https://www.venturesquare.net/1140465/",
-     "t": "2026-12-28T16:41:00+09:00",
-     "by": "venturesquare.net"
-    },
-    {
-     "title": "포티투닷, 자율주행 개발 속도전…2029년 독자 기술 양산 목표",
-     "link": "https://www.news2day.co.kr/article/20261228500197",
-     "t": "2026-12-28T16:14:00+09:00",
-     "by": "news2day.co.kr"
     }
    ]
   }

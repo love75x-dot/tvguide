@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-28 17:10 (한국 시간)
+갱신: 2026-12-28 18:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 82건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법, 부작용
+- **혈당** (질환·증상, 기사 84건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법, 부작용
 - **혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 에 좋은, 먹는 법, 부작용
 - **독감** (질환·증상, 기사 9건)
 - **당뇨** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
@@ -14,10 +14,33 @@
 - **감기** (질환·증상, 기사 4건)
 - **노로바이러스** (질환·증상, 기사 4건)
 - **단백질** (영양제, 기사 4건)
+- **걷기** (운동·생활, 기사 3건)
 - **고혈압** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용
-- **골다공증** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 에 좋은
 
 ## 최근 24시간 건강 소식
+- [4th-health] "의료 AI에 건보 기본수가 신설하고 임상 효과 따라 가산해... (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125053
+- 43kg 효민, 데뷔 때랑 똑같네…‘이 음식’ 먹으며 운동했다고? (kormedi.com) https://kormedi.com/?p=2932477
+- "그 돈이면 든든한 국밥 한 그릇"… 건강 한 한 끼 되려면 (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81402
+- [사람&스토리]"AI, 환자·의료진 모두 신뢰할 정신 건강 관리 도구로" (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=933358
+- 빠르게 걷기 vs 오래 걷기… 만성질환 막는 데 더 좋은 것은? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122802389.html
+- 유한양행, 2026년 12월 건강기능식품 브랜드평판 1위 (newslock.co.kr) http://www.newslock.co.kr/news/articleView.html?idxno=143573
+- 유방암 치료 후 '심장 건강 '도 살펴야… 심혈관질환 위험 예측보다 높아 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72034
+- 스파와 피부건강 “짧고 적당한 온도로, 끝난 뒤엔 바로 보습” (busan.com) https://www.busan.com/view/busan/view.php?code=2026122817493247381
+- [의료칼럼] 줄기세포 치료, 언제 받는 게 좋을까 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1558527
+- 콩팥병 예방 부터 투석·이식까지…국가 관리체계 구축 속도 내나 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103189
+- 중장년 남성은 과일 얼마나 먹어야 할까…맞춤형 건강 식단 안내서 발간... (donga.com) https://www.donga.com/news/Health/article/all/20261228/135277953/2
+- 2027년 새해 건강 관리 , 맞춤형 종합건강검진 구성 기준 (livesnews.com) https://www.livesnews.com/news/article.html?no=67559
+- 고관절 근육 보존했더니 탈구 위험 74% 감소 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289331
+- 건강 증진개발원, '담배 유해성 관리 제도' 홍보 활동 추진 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7200878
+- 세종병원, 건강검진에 AI 더해 뇌동맥류 위험도 살핀다 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103187
+- 대웅제약, 서울시 ' 혈당 캐치9988' 성료···참여 시민 60% 공복 혈당 개... (finomy.com) http://www.finomy.com/news/articleView.html?idxno=271176
+- 신장학회, '콩팥병 예방 ·관리법' 발의 반겨…"국가 관리체계 마련해야... (rapportian.com) https://www.rapportian.com/news/articleView.html?idxno=244173
+- 겨울철 영유아 RSV 감염, 폐렴 진행 위험에 초기 호흡기 증상 주의해야 (ikoreanspirit.com) http://www.ikoreanspirit.com/news/articleView.html?idxno=88988
+- 대웅제약, 서울시 ' 혈당 캐치9988' 성료… 공복 혈당 10명 중 6명 감소 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289326
+- 새해 건강 챙기고 보험료도 아끼고…일상 속 보험 활용법은? (viva100.com) https://www.viva100.com/article/20261228500673
+- 약학정보원, GLP-1 비만치료제 영양·복약관리 정보 제공 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425272
+- 냉장고에 넣었다고 안심? ‘이틀’ 넘기지 말아야 할 음식 4가지 (lady.khan.co.kr) https://lady.khan.co.kr/khlady.html?mode=view&artid=202612281724011&code=9
+- 신윤경 정신건강 전문의 "느린 감상과 독서, 그리고 나만의 '남주닝'으... (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4127529
 - 건강 식의 나라 일본에…'배덕 음식 문화' 확산 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261228010011082
 - 영유아부터 고령층까지 위협하는 겨울철 호흡기 감염증, RSV (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045441
 - “이런 증상 보이면 바로 운전대 놓으세요” 고령 운전자에게 나타나는... (thedrive.co.kr) https://thedrive.co.kr/news/newsview.php?ncode=1065599451181360
@@ -25,26 +48,3 @@
 - 아스트로젠, 자폐 신약 허가임상 눈앞…"신경계질환 경쟁력 우수" (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/28/2026122814182027435
 - 브레디스헬스케어, 성동구 어르신 인지건강 증진을 위한 건강기능식품 ... (mt.co.kr) https://www.mt.co.kr/industry/2026/12/28/2026122813543396240
 - 건강생활실천지원금제, 걸으면 포인트 적립…예방형 100개 지역으로 확... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=639586
-- 우울증 뇌, 단백질 '양' 아닌 '짝짓기'가 달랐다 (eroun.net) https://www.eroun.net/news/articleView.html?idxno=100539
-- 인공 고관절 수혈 환자, 감염·사망 위험 1.6~1.8배 높아 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=892216
-- 1인가구 겨울철 불청객 '결로·곰팡이'… 건강 부터 보증금까지 위협 (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=106017
-- 제주대서 박사학위 받은 중국인 부부, 모교와 바이오 공동연구 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=430427
-- 뇌혈관내치료의학회 “은행엽추출물 복합제 급여 삭제 시 환자·건보 부... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612281251185160987
-- 김현석 경기도의원, 유아 건강간식 지원 확대에 따른 영양 ·품질관리 기... (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=663600
-- 혈당 측정 넘어 생활 습관 관리 로…1177만 당뇨병 예방시장 잡아라 (insightkorea.co.kr) https://www.insightkorea.co.kr/news/articleView.html?idxno=262339
-- 시흥시, 65세 이상 취약계층 대상포진 무료 예방 접종 지원 (siminilbo.co.kr) https://siminilbo.co.kr/news/newsview.php?ncode=1160260402727077
-- "면역억제제 듣지 않는 이유 찾았다"… 성균관대·지니너스, 급성 이식... (dailysmart.co.kr) http://www.dailysmart.co.kr/news/articleView.html?idxno=134667
-- 대웅제약·서울시 혈당관리 시범사업…공복혈당 측정자 60.1% 수치 감소 (seoultimes.news) https://www.seoultimes.news/news/article.html?no=2000104081
-- 이수현, 인스타 폭파 선언…“뒤꽁무니 쫓는 인생 건강 하지 않다” (sportsseoul.com) https://www.sportsseoul.com/news/read/1659205?ref=naver
-- [김태열의 생생 건강 S펜] “인공 고관절 수술, 수혈시 감염·사망 위험 높... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10981930?ref=naver
-- 한국인 21만 명의 임상·역학자료 등 건강정보 연계자료 개방 (akomnews.com) https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=69417
-- 건강검진, 증상 없을 때 더 중요… 연말 미수검자 추가신청도 확인해야... (mediafine.co.kr) https://www.mediafine.co.kr/news/articleView.html?idxno=97578
-- 복부 지방, 외모보다 건강의 문제… 새해에는 허리둘레부터 살펴야 (segyebiz.com) http://www.segyebiz.com/newsView/20261228512709?OutUrl=naver
-- 잇따라 등장하는 혈우병 신약, 치료 패러다임 바뀐다…'1회 투여' 시대도... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46547
-- 망양정 일출부터 백암온천까지…울진에서 맞는 따뜻한 정미년 새해 (tf.co.kr) https://news.tf.co.kr/read/national/2406139.htm
-- 홍성우 "RNA 기술 하나로 여러 질환 공략…글로벌 기술이전 이어갈 것" (hankyung.com) https://www.hankyung.com/article/2026122849801
-- [건강한 삶] 올겨울 기승부리는 RSV, 우리 아이는 괜찮을까? (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1340296
-- 논산시, 겨울철 한파 대비 뇌졸중·심근경색증 예방 당부 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=522059
-- 국민 21만명 건강정보 연계…만성 질환 연구 활성화 기대 (1conomynews.co.kr) https://www.1conomynews.co.kr/news/articleView.html?idxno=52381
-- 네츄럴코어, 26종 단백질 포트폴리오 공개 (amnews.co.kr) http://www.amnews.co.kr/news/articleView.html?idxno=76415
-- "우울하면 뇌도 늙을까?"… 우울증 환자 뇌 노화 속도 달라 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72008

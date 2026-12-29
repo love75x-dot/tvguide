@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:08:36.374242+09:00",
+ "updated": "2026-12-29T13:08:49.268628+09:00",
  "topics": [
   {
    "name": "난방",
@@ -47,12 +47,18 @@
   {
    "name": "보일러",
    "kind": "계절 살림",
-   "count": 26,
+   "count": 27,
    "angles": [
     "절약",
     "방법"
    ],
    "items": [
+    {
+     "title": "“돈 아끼려고 보일러 ‘외출’ 눌렀다가 가스비 24만원”…절대 하지 ...",
+     "link": "https://biz.heraldcorp.com/article/10982887?ref=naver",
+     "t": "2026-12-29T12:33:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
     {
      "title": "귀뚜라미 보일러 카톡 채널, 가입자 80만 돌파",
      "link": "https://www.todayenergy.kr/news/articleView.html?idxno=307605",
@@ -76,12 +82,6 @@
      "link": "https://www.imaeil.com/page/view/2026122906552486648",
      "t": "2026-12-29T09:04:00+09:00",
      "by": "imaeil.com"
-    },
-    {
-     "title": "[2026 결산·보일러·기기] 공기열 재생에너지 인정… 난방 시장 전환점 맞...",
-     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230930",
-     "t": "2026-12-28T16:44:00+09:00",
-     "by": "energy-news.co.kr"
     }
    ]
   },
@@ -202,9 +202,87 @@
    ]
   },
   {
+   "name": "결로",
+   "kind": "청소·세탁",
+   "count": 7,
+   "angles": [],
+   "items": [
+    {
+     "title": "경북과학대, 사과 유통 결로 예측 ‘스마트 포장기술’ 현장 실증 성공",
+     "link": "http://www.breaknews.com/1264911",
+     "t": "2026-12-29T12:56:00+09:00",
+     "by": "breaknews.com"
+    },
+    {
+     "title": "경북과학대, 사과 유통 과정 결로 잡는 ‘스마트 포장’ 실증 평가",
+     "link": "https://www.kbsm.net/news/view.php?idx=547851",
+     "t": "2026-12-29T10:44:00+09:00",
+     "by": "kbsm.net"
+    },
+    {
+     "title": "경북과학대, 농산물 결로 예방 스마트 유통기술 실증 성공",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=735797",
+     "t": "2026-12-29T10:42:00+09:00",
+     "by": "hidomin.com"
+    },
+    {
+     "title": "사과 운송 중 결로 예측한다…경북과학대, 스마트 포장 현장 실증",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04624806645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-28T20:28:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "1인가구 겨울철 불청객 '결로· 곰팡이 '…건강부터 보증금까지 위협",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106017",
+     "t": "2026-12-28T16:46:00+09:00",
+     "by": "dailypop.kr"
+    }
+   ]
+  },
+  {
+   "name": "전기요금",
+   "kind": "생활비·절약",
+   "count": 7,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "뉴저지주, 내년 전기요금 인상 압력↑…한시적 가격동결 수단 한계",
+     "link": "https://www.koreadaily.com/article/20261228192448866",
+     "t": "2026-12-29T12:26:00+09:00",
+     "by": "koreadaily.com"
+    },
+    {
+     "title": "예산 산업용 전기요금 , 2027년 4월부터 6% 내려간다",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297973&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "t": "2026-12-28T15:21:00+09:00",
+     "by": "ohmynews.com"
+    },
+    {
+     "title": "인천 부평구, 신재생에너지 보급으로 주민 전기요금 절감·에너지 복지...",
+     "link": "https://www.kmaeil.com/news/articleView.html?idxno=663532",
+     "t": "2026-12-28T13:10:00+09:00",
+     "by": "kmaeil.com"
+    },
+    {
+     "title": "[취재수첩] 갈피 못 잡는 전기요금 체계",
+     "link": "https://www.hankyung.com/article/2026122741481",
+     "t": "2026-12-28T00:10:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "[신재일의 세상읽기] 전기요금 과 나라빚 그리고 한국은행",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=735585",
+     "t": "2026-12-27T21:02:00+09:00",
+     "by": "hidomin.com"
+    }
+   ]
+  },
+  {
    "name": "정리",
    "kind": "정리·수납",
-   "count": 7,
+   "count": 6,
    "angles": [
     "방법"
    ],
@@ -242,84 +320,6 @@
    ]
   },
   {
-   "name": "결로",
-   "kind": "청소·세탁",
-   "count": 6,
-   "angles": [],
-   "items": [
-    {
-     "title": "경북과학대, 사과 유통 과정 결로 잡는 ‘스마트 포장’ 실증 평가",
-     "link": "https://www.kbsm.net/news/view.php?idx=547851",
-     "t": "2026-12-29T10:44:00+09:00",
-     "by": "kbsm.net"
-    },
-    {
-     "title": "경북과학대, 농산물 결로 예방 스마트 유통기술 실증 성공",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=735797",
-     "t": "2026-12-29T10:42:00+09:00",
-     "by": "hidomin.com"
-    },
-    {
-     "title": "사과 운송 중 결로 예측한다…경북과학대, 스마트 포장 현장 실증",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04624806645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-28T20:28:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "1인가구 겨울철 불청객 '결로· 곰팡이 '…건강부터 보증금까지 위협",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106017",
-     "t": "2026-12-28T16:46:00+09:00",
-     "by": "dailypop.kr"
-    },
-    {
-     "title": "경북과학대, 농산물 결로 ·품질 저하 실시간 예측 기술 실증 성공",
-     "link": "https://www.kukinews.com/article/view/kuk202612280093?mtm_campaign=naver",
-     "t": "2026-12-28T14:14:00+09:00",
-     "by": "kukinews.com"
-    }
-   ]
-  },
-  {
-   "name": "전기요금",
-   "kind": "생활비·절약",
-   "count": 6,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "예산 산업용 전기요금 , 2027년 4월부터 6% 내려간다",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297973&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-28T15:21:00+09:00",
-     "by": "ohmynews.com"
-    },
-    {
-     "title": "인천 부평구, 신재생에너지 보급으로 주민 전기요금 절감·에너지 복지...",
-     "link": "https://www.kmaeil.com/news/articleView.html?idxno=663532",
-     "t": "2026-12-28T13:10:00+09:00",
-     "by": "kmaeil.com"
-    },
-    {
-     "title": "[취재수첩] 갈피 못 잡는 전기요금 체계",
-     "link": "https://www.hankyung.com/article/2026122741481",
-     "t": "2026-12-28T00:10:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "[신재일의 세상읽기] 전기요금 과 나라빚 그리고 한국은행",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=735585",
-     "t": "2026-12-27T21:02:00+09:00",
-     "by": "hidomin.com"
-    },
-    {
-     "title": "'AI·데이터'로 숨은 전기요금 잡았다… 논산시, 지방재정대상 대통령상",
-     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929021",
-     "t": "2026-12-27T09:44:00+09:00",
-     "by": "chungnamilbo.co.kr"
-    }
-   ]
-  },
-  {
    "name": "생활비",
    "kind": "생활비·절약",
    "count": 4,
@@ -350,34 +350,6 @@
      "link": "http://www.bizwnews.com/news/articleView.html?idxno=156153",
      "t": "2026-12-27T07:06:00+09:00",
      "by": "bizwnews.com"
-    }
-   ]
-  },
-  {
-   "name": "동파",
-   "kind": "계절 살림",
-   "count": 3,
-   "angles": [
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "\"계량기함에 헌 옷 채우세요\"…강릉시, 수도시설 동파 예방 총력",
-     "link": "https://www.news1.kr/local/kangwon/6401265",
-     "t": "2026-12-29T09:52:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "강추위에 한랭질환·동파 주의…경기지역 화재도 잇따라",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924421",
-     "t": "2026-12-26T17:41:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "과천시 \"강추위에 외출 자제· 동파 주의\"",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924309",
-     "t": "2026-12-26T12:22:00+09:00",
-     "by": "newsis.com"
     }
    ]
   },
@@ -418,6 +390,28 @@
      "link": "https://www.sedaily.com/article/20131258?ref=naver",
      "t": "2026-12-27T13:15:00+09:00",
      "by": "sedaily.com"
+    }
+   ]
+  },
+  {
+   "name": "동파",
+   "kind": "계절 살림",
+   "count": 2,
+   "angles": [
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "\"계량기함에 헌 옷 채우세요\"…강릉시, 수도시설 동파 예방 총력",
+     "link": "https://www.news1.kr/local/kangwon/6401265",
+     "t": "2026-12-29T09:52:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "강추위에 한랭질환·동파 주의…경기지역 화재도 잇따라",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924421",
+     "t": "2026-12-26T17:41:00+09:00",
+     "by": "newsis.com"
     }
    ]
   },

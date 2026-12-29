@@ -1,14 +1,14 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-30 01:08 (한국 시간)
+갱신: 2026-12-30 01:28 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 26곳)
    - 화성특례시 철도 사업 9개 국가계획안 반영…정명근 "사통팔달 철도 망, ... https://www.tournews21.com/news/articleView.html?idxno=151348
    - "강원 '5대 생활권 60분 교통망' 갖춘 AI·청정산업 거점" https://www.kado.net/news/articleView.html?idxno=2094585
    - [사설]울산 광역 교통망, 커진 청사진에 쌓인 숙제 https://www.ksilbo.co.kr/news/articleView.html?idxno=1076409
 2. **부동산 호재** (언론사 16곳)
+   - [ 재개발 ㆍ재건축 속도가 답이다] ⑤금천구, 주민이 끌고 행정이 밀고…... https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291446586560176
    - [로컬이슈]원주 인구 1년새 3,121명 증가⋯ 신도시 쏠림에 균형성장은 숙... https://www.kwnews.co.kr/article/20261229501107
    - 황희, 재건축 부담금 산정에 실거래가격지수 반영 법안 발의 https://www.sentv.co.kr/article/view/sentv202612290165
-   - 이혜원 경기도의원, 양평 국수 역세권 ·동부권 발전방안 모색 http://www.newstown.co.kr/news/articleView.html?idxno=727109
 3. **월급·생활 속 경제** (언론사 43곳)
    - 연봉 8000만원 소득세, 10만원 줄어든다 https://www.chosun.com/economy/economy_general/2026/12/30/T37IHRXU2RAU7LV6XBLEGT2SSQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 소득세 깎아줘도… 중산층 이상 월급 쟁이는 여전히 ‘스텔스 증세’ https://www.chosun.com/economy/economy_general/2026/12/30/L3FG267CGJHJ5MEL2YSIAXS2ZA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -17,7 +17,7 @@
    - 국가 철도 망 21조 반영…경북도, 도로· 철도 사업 유공 시상 https://www.gukjenews.com/news/articleView.html?idxno=3795757
    - 성복임 도의원, "신분당선 군포 연장, 국가 철도 망 추가검토 계기로 속도... http://www.joygm.com/news/articleView.html?idxno=215763
    - ‘세종 연결선’ 등 국가 철도 망 구축계획 확정·고시 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751303&ref=A
-5. **포천 철원** (언론사 11곳)
+5. **포천 철원** (언론사 10곳)
    - 27년 숙원 '포천~철원 15분' 시대 온다 https://www.kado.net/news/articleView.html?idxno=2094603
    - [사설]포천~철원 고속도, 접경지 대변혁 서막 열어야 https://www.kwnews.co.kr/article/20261229501349
    - ‘포천~철원 고속도로 ’ 예타 통과...접경지 교통혁명 신호탄 https://www.kwnews.co.kr/article/20261229501292
@@ -25,18 +25,18 @@
    - 소득세 깎아줘도… 중산층 이상 월급쟁이는 여전히 ‘스텔스 증세’ https://www.chosun.com/economy/economy_general/2026/12/30/L3FG267CGJHJ5MEL2YSIAXS2ZA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 월급쟁이 울리는 스텔스 증세, 찔끔 손질에 그쳤다 https://www.joongang.co.kr/article/25491818
    - '스텔스 증세' 손본다…소득세 물가 연동, 식대 비과세 확대 https://news.cpbc.co.kr/article/1178072?division=NAVER
-7. **소득세** (언론사 15곳)
+7. **소득세** (언론사 16곳)
+   - [사설] 소득세 과세표준 조정, 조세 형평성 확대로 가야 https://www.kmib.co.kr/article/20261229501684
    - 연봉 8000만원 소득세, 10만원 줄어든다 https://www.chosun.com/economy/economy_general/2026/12/30/T37IHRXU2RAU7LV6XBLEGT2SSQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 소득세 깎아줘도… 중산층 이상 월급쟁이는 여전히 ‘스텔스 증세’ https://www.chosun.com/economy/economy_general/2026/12/30/L3FG267CGJHJ5MEL2YSIAXS2ZA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - [사설] 소득세 물가 연동제 도입…이참에 면세자 비율도 줄여야 https://www.sedaily.com/article/20132349?ref=naver
 8. **코스피** (언론사 12곳)
+   - 코스피 , 2026년 마지막 거래일 5200선 지킬까…미·중 갈등·외국인 수급... https://www.jnilbo.com/news/articleView.html?idxno=90000100632
    - “개미, 코스피 7764까지 올라야 본전… 손실 29조 추정” https://www.chosun.com/economy/money/2026/12/30/6W6KXCIAJNBM3MHITAHKVQOSCE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 코스피 1.93% 오르며 5,238…코스닥 3.27% 상승, 삼천당제약 20.3% 올라 https://www.cbci.co.kr/news/articleView.html?idxno=639888
-   - 올해 개미 추정 손실 29조원… 코스피 7764돼야 본전 https://www.kmib.co.kr/article/20261229501866
-9. **공공기관** (언론사 7곳)
-   - 李대통령 “공공기관 지방 이전 정부 역량 총집중” https://www.kjdaily.com/article.php?aid=1798539566696716002
-   - [생방송 심층토론] ‘2차 공공기관 이전…전북 미래를 말한다’ 잠시 뒤... https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751248&ref=A
-   - 李 “공공기관 이전에 역량 집중”… 지역 형평성 문제엔 침묵 https://www.knnews.co.kr/news/articleView.php?idxno=1558679
+9. **연봉** (언론사 8곳)
+   - 연봉 8000만원 소득세, 10만원 줄어든다 https://www.chosun.com/economy/economy_general/2026/12/30/T37IHRXU2RAU7LV6XBLEGT2SSQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+   - LG전자 채용·연봉·복지 총정리… 류재철 대표와 반등 https://www.newsclaim.co.kr/news/articleView.html?idxno=3088902
+   - 크래프톤 채용·연봉·복지 총정리… 김창한 대표와 AI 전환 https://www.newsclaim.co.kr/news/articleView.html?idxno=3088907
 
 ## 신청 마감 임박
 - 고속도로 개통 첫 연휴, 강진 반값여행 5천8백여 명 신청 (마감 2027-01-03) https://mpmbc.co.kr/NewsArticle/1552291
@@ -48,6 +48,12 @@
 - [패트롤] 과천시-군포시-부천시-안양시-의왕시 (마감 2027-04-27) https://www.ekn.kr/web/view.php?key=20261230026009396
 
 ## 최근 24시간 소식
+- "말이 안 돼" 김연경, 유재석 제치고 대상 품었다 "예능인들 존경스러워... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-30/202612300100170580012670
+- 김연경, 유재석·전현무 제치고 대상…강호동 이후 18년 만에 운동선수... (mk.co.kr) https://www.mk.co.kr/article/12245612
+- 김연경, MBC 방송연예대상 '대상'…"예능인 존경" (종합) (news1.kr) https://www.news1.kr/entertain/broadcast-tv/6402250
+- [ 재개발 ㆍ 재건축 속도가 답이다] ⑤금천구, 주민이 끌고 행정이 밀고…... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291446586560176
+- [사설] 소득세 과세표준 조정, 조세 형평성 확대로 가야 (kmib.co.kr) https://www.kmib.co.kr/article/20261229501684
+- 코스피 , 2026년 마지막 거래일 5200선 지킬까…미·중 갈등·외국인 수급... (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000100632
 - 민주당 김민석·한병도, 대법원장 탄핵 및 일몰법안 처리 입장 발표 (breaknews.com) http://www.breaknews.com/1265271
 - PF 부실에 다시 고 금리 …부동산신탁·저축은행 회복 요원 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01266086645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 日서 사온 기술, 16년 만에 역수출… 국산 위장약 ‘케이캡’ 반전 (kmib.co.kr) https://www.kmib.co.kr/article/20261229501969
@@ -72,18 +78,12 @@
 - 서민 내집 마련 돕는 ‘ 정책 주택대출’ 연체액 3년 새 45% 급증 (chosun.com) https://www.chosun.com/economy/stock-finance/2026/12/30/SZ6YCR6NGFD63FE6IPXKGL7JWM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 연 5% 이상 가계대출 1년새 4.8배… 기업도 이자 부담 급증 (kmib.co.kr) https://www.kmib.co.kr/article/20261229502024
 - 화성특례시 철도 사업 9개 국가계획안 반영…정명근 "사통팔달 철도 망, ... (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=151348
-- 항암제 ‘키트루다 피하주사’ 새해부터 건보 적용 (donga.com) https://www.donga.com/news/Health/article/all/20261229/135286703/2
-- [경제계 인사]금융보안원 外 (donga.com) https://www.donga.com/news/Economy/article/all/20261229/135286709/2
-- 금융지주 내년 100원 벌면 60원 주주환원… 7년새 3배로 늘어 (donga.com) https://www.donga.com/news/Economy/article/all/20261229/135286814/2
-- ‘성지’보다 가성비…전훈 지도 달라졌다 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612300030006?pt=nv
-- 수출입 실적 조작해 주식시장 부정 상장 (donga.com) https://www.donga.com/news/Economy/article/all/20261229/135286808/2
-- 한화솔루션 20%대·HD현대에너지솔루션 28%대 상승…신재생에너지 관련... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=639884
 
 
 ---
 
 # 오늘의 글감 · 카테크
-갱신: 2026-12-30 01:08 (한국 시간)
+갱신: 2026-12-30 01:28 (한국 시간)
 ## 지금 자동차 이슈
 1. **자율주행** (언론사 40곳)
    - 美 플러스 AI, T2와 손잡고 일본에 레벨 4 자율주행 트럭 도입 https://www.irobotnews.com/news/articleView.html?idxno=50343
@@ -134,7 +134,7 @@
    - 배달 오토바이 출입 막는 ‘천룡인 아파트’ 전국 263곳… 서울 강남권... https://www.segye.com/newsView/20261228514114?OutUrl=naver
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 75곳)
+1. **해킹** (언론사 74곳)
    - [내일을 열며] ‘오뚝이’ 필요한 AI 해킹 시대 https://www.kmib.co.kr/article/20261229501895
    - 관리자 계정이 ‘ 해킹 급소’…고객사 정보 까지 유출 https://www.joongang.co.kr/article/25491799
    - 법무부 해킹 …39만 8000건 개인정보 유출 https://www.topstarnews.net/news/articleView.html?idxno=16313170
@@ -142,10 +142,10 @@
    - 법무부 해킹 …39만 8000건 개인정보 유출 https://www.topstarnews.net/news/articleView.html?idxno=16313170
    - 오뚜기, 콜센터 솔루션 운영 업체 서버 외부 침입으로 개인정보 유출 http://www.biztribune.co.kr/news/articleView.html?idxno=365279
    - 日 2026년 개인정보 유출 8.7억건… 2025년 18배 https://www.segye.com/newsView/20261229514642?OutUrl=naver
-3. **보안** (언론사 21곳)
+3. **보안** (언론사 20곳)
+   - 엔키화이트햇, 40C3서 DJI 드론 보안 구조 분석 발표 https://zdnet.co.kr/view/?no=20261230004757
    - ' 보안 점수 조작' 선관위 직원들 오늘 영장실질심사 https://www.ytn.co.kr/_ln/0103_202612300018531090
    - 2026 전남일보 10대뉴스〉 수능 부정행위 등 AI 활용 보안 위협 확산 https://www.jnilbo.com/news/articleView.html?idxno=90000099480
-   - 잇달은 클라우드 보안 사고...과기정통부, 주요 CSP 15곳과 간담회 https://zdnet.co.kr/view/?no=20261229230440
 4. **39만8000건 유출** (언론사 9곳)
    - 외국인 체류정보도 털렸다...출입국 홈페이지 개인정보 39만8000건 유출 https://www.fnnews.com/news/202612292013033208
    - 법무부 출입국 홈페이지 해킹 …외국인 개인정보 약 39만8000건 유출 http://www.hansbiz.co.kr/news/articleView.html?idxno=899529
@@ -182,6 +182,9 @@
 - 수소 전략, 10년 뒤 미래가 안 보인다 [기자의 눈] (sedaily.com) https://www.sedaily.com/article/20132387?ref=naver
 
 ## 최근 IT 소식
+- [뉴스이슈&비즈] 삼성디스플레이, AR 안경 시장 첫발…이스라엘 기업과... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=83124
+- 엔키화이트햇, 40C3서 DJI 드론 보안 구조 분석 발표 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261230004757
+- 구글, 클라우드 테스트 환경 침입으로 제미나이 2종 코드 유출 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42533
 - 더 멀리 가는 것만이 정답은 아니다! 속도로 최고 점수에 도전하는 '오... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229794
 - LG디스플레이, 아이폰 에어 2 패널 연 300만 장 공급…삼성 단독설 뒤집... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187498
 - 구글 제미나이 4 코드 유출, 하이드로젠·카본 2종 사본 반출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029925
@@ -199,17 +202,14 @@
 - ' 보안 점수 조작' 선관위 직원들 오늘 영장실질심사 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612300018531090
 - 구글플레이, 31일 한국서 인하 수수료·결제 선택 프로그램 확대 적용 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42532
 - 中 ‘개방형 AI’의 부메랑… 결제망 50여곳 뚫리자 은행 비상 (kmib.co.kr) https://www.kmib.co.kr/article/20261229501871
-- 겉절이 팔고 캐릭터 만드는 호텔...PB 상품 '사활' (ngetnews.com) https://www.ngetnews.com/news/articleView.html?idxno=557527
-- 구글 제미나이 4 코드 사본, 성탄절 연휴에 침입자가 복사…가중치 포함... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187492
-- [금융권 이모저모]기업은행, LG전자 가전 구독료 월 최대 4만원 할인 카... (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=122277
 
 
 ---
 
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-30 01:08 (한국 시간)
+갱신: 2026-12-30 01:28 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 79건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
+- **난방** (계절 살림, 기사 78건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
 - **김장** (계절 살림, 기사 37건)
 - **보일러** (계절 살림, 기사 30건) · 많이 다룬 방향: 절약, 방법
 - **전기요금** (생활비·절약, 기사 15건) · 많이 다룬 방향: 절약
@@ -266,7 +266,7 @@
 ---
 
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-30 01:08 (한국 시간)
+갱신: 2026-12-30 01:28 (한국 시간)
 ## 지금 뜨는 요리
 - **된장전골** (알토란)
 - **산나물소갈비찜** (알토란)
@@ -295,7 +295,7 @@
 ---
 
 # 오늘의 글감 · 건강
-갱신: 2026-12-30 01:08 (한국 시간)
+갱신: 2026-12-30 01:28 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 94건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법, 부작용
 - **독감** (질환·증상, 기사 26건)
@@ -314,6 +314,9 @@
 - **감기** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 연말연시 과음에 '휴일 심장 증후군' 주의…젊은 층도 심방세동 위험 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217612
+- "방광 과팽창 예방 기술 기대"…건국대병원 김아람 교수팀, 부착형 패치... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217613
+- 셀트리온, 자가면역질환 신약 'CT-P77' 한·미 임상 1상 IND 제출…신약... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217609
 - 작년 사망자 80%가 만성 질환 탓… 건강보험 진료비만 100조원 육박 (chosun.com) https://www.chosun.com/national/welfare-medical/2026/12/30/WHYZHWBSJ5EBBLWN3JZ3ZQZHKQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 노쇠는 ‘삶의 마지막 단계 진입구’…초고령 여성 66~86% 위험[신성식의... (joongang.co.kr) https://www.joongang.co.kr/article/25491824
 - [소비자생활] 교원그룹ㆍLG생활 건강 ㆍ이마트ㆍ쿠팡 (smarttimes.co.kr) http://www.smarttimes.co.kr/news/articleView.html?idxno=51817
@@ -341,24 +344,21 @@
 - 무엇을, 어떻게, 얼마나 먹을까…맞춤형 건강 식단 21종 나왔다 (fntimes.com) https://www.fntimes.com/html/view.php?ud=202612291834347929dd55077bc2_18
 - 암 사망률 선진국 중 최저…5년 생존율 74.4%로 높아져 (fntimes.com) https://www.fntimes.com/html/view.php?ud=202612291809076061dd55077bc2_18
 - 포스코 포항제철소, 직원 근골격계 질환 예방 나서…'데일리 요가' 도입 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096008
-- 마흔살 맞은 전주 한벽교 건강 검진 실시 (jjn.co.kr) http://www.jjn.co.kr/news/articleView.html?idxno=1061329
-- 의약품정책연구소 "현장의 답을 정책으로"…약국 온라인 패널 구축 추진 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=552288
-- 의약품정책연구소, 올해 13개 과제 수행…"약국 현장 연구 강화" (dailypharm.com) https://www.dailypharm.com/user/news/346269?REFERER=NP
 
 
 ---
 
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-30 01:08 (한국 시간)
+갱신: 2026-12-30 01:28 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 58건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과, 부상
 - **손흥민** (축구, 기사 49건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **신유빈** (기타 종목, 기사 35건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
 - **이정현** (농구, 기사 35건) · 많이 다룬 방향: 대표팀, 경기 결과
-- **김민재** (축구, 기사 27건) · 많이 다룬 방향: 이적·계약, 부상
+- **김민재** (축구, 기사 28건) · 많이 다룬 방향: 이적·계약, 부상
+- **김연경** (배구, 기사 27건) · 많이 다룬 방향: 대표팀
 - **이강인** (축구, 기사 27건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
-- **KLPGA** (골프, 기사 21건) · 많이 다룬 방향: 경기 결과
-- **김연경** (배구, 기사 20건) · 많이 다룬 방향: 대표팀
+- **KLPGA** (골프, 기사 22건) · 많이 다룬 방향: 경기 결과
 - **V리그** (배구, 기사 15건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
 - **KBL** (농구, 기사 11건) · 많이 다룬 방향: 경기 결과
 - **피겨** (기타 종목, 기사 11건)
@@ -372,7 +372,7 @@
    - 모레노 선임 마무리한 현영민, 26일 만에 전력강화위원장 사임…박충균... https://mhnse.com/news/articleView.html?idxno=1757087
    - 모레노 선임 26일 만에…현영민 전력강화위원장 사임, 대행은 박충균 부... https://www.jemin.com/news/articleView.html?idxno=856098
    - 현영민 대한축구협회 전력강화위원장 사임…박충균 대행 체제 전환 https://isplus.com/article/view/isp202612290116
-2. **K리그** (언론사 27곳)
+2. **K리그** (언론사 26곳)
    - K리그 우승 이끌고도 아내 앞에 무릎 꿇을 뻔…김진수·김정아 3년 만에... https://www.jemin.com/news/articleView.html?idxno=856130
    - 임대 꼬리표 뗀 수원 정호연…이정효와 K리그 1서 새 도전 http://www.yonhapnewstv.co.kr/news/MYH20261229233821S91
    - 김진수, K리그 우승하고도 ♥아내 앞 무릎 꿇을 위기.."큰일 났는데?"[동... https://www.starnewskorea.com/broadcast-show/2026/12/29/2026122922452433340
@@ -388,12 +388,25 @@
    - 잔류 이끈 이정규 감독도 해임… 광주FC, 구단 쇄신 칼 빼 들었다 https://www.sportsworldi.com/newsView/20261230500328
    - ‘1부 잔류 기적 이룬 감독 전격경질’ 광주FC 왜 이럴까?...구단주 광주... http://www.osen.co.kr/article/G1112929650
    - 광주FC, 계속되는 혼란...감독 해임에 고강도 감사 착수 https://www.mk.co.kr/article/12245574
-6. **대한항공** (언론사 16곳)
-   - '와' 인니 국대 '아쿼' 없이 시즌 첫 연승, 심지어 삼성화재-대한항공 상... https://www.mydaily.co.kr/page/view/2026122922003660471
-   - 이것이 혼돈의 카오스다! 남자부 최하위 KB손해보험, 대한항공 제압 https://www.mk.co.kr/article/12245580
-   - '아히 31점·박상하 블로킹 5개' KB손해보험, 대한항공 3-1 제압…시즌 ... https://www.jemin.com/news/articleView.html?idxno=856125
+6. **역대** (언론사 19곳)
+   - 김민재 (30세, 맨체스터 유나이티드) 정말 이뤄질 뻔했다...韓 역대 16호 ... https://www.sportschosun.com/football/2026-12-30/202612300100170470012663
+   - 역대 최대 KLPGA 투어 일정 발표…강원 골퍼들 향방은 https://www.kwnews.co.kr/article/20261229501386
+   - KLPGA , 내년 일정 확정…총상금 '역대 최대' http://www.yonhapnewstv.co.kr/news/MYH20261229233217vk7
 
 ## 최근 24시간 스포츠 소식
+- 잠깐 지성이 형은 빠져 있어...'맨유 악동' 포그바 역대급 소신 발언 "맨... (sportschosun.com) https://www.sportschosun.com/football/2026-12-29/202612290100169600012614
+- [MBC방송연예대상] 김연경 대상 "믿기지 않아"⋯'신인감독2' 5관왕 잔치... (joynews24.com) http://www.joynews24.com/view/9993258
+- 유한킴벌리 좋은느낌·임희정 프로, 생리대 공동 기부 100만 패드 달성 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217606
+- 유재석 10번째 대상 불발..'신인감독2' 김연경, 대상 영예 "말 안 되는 순... (starnewskorea.com) https://www.starnewskorea.com/broadcast-show/2026/12/30/2026122919273682041
+- 김연경, '2026 MBC 방송연예대상' 대상 영예…'신인감독 김연경2' 3관왕[... (celuvmedia.com) http://www.celuvmedia.com/article.php?aid=1798561297533455010
+- 대회당 평균 12억원 KLPGA 상금두배↑ (kmib.co.kr) https://www.kmib.co.kr/article/20261229501914
+- 김민재 (30세, 맨체스터 유나이티드) 정말 이뤄질 뻔했다...韓 역대 16호 ... (sportschosun.com) https://www.sportschosun.com/football/2026-12-30/202612300100170470012663
+- 유재석 제쳤다!..' 배구 여제' 김연경, '2026 MBC 연예 '대상'의 주인공! [... (osen.co.kr) http://www.osen.co.kr/article/G1112929718
+- 김연경, 유재석·전현무 제치고 대상…강호동 이후 18년 만에 운동선수... (mk.co.kr) https://www.mk.co.kr/article/12245612
+- [MBC방송연예대상] 김연경, 유재석 제치고 생애 첫 대상 "꿈 향한 과정 ... (joynews24.com) http://www.joynews24.com/view/9993289
+- 스폰서 '무려 330개' 미쳤다!…女 배구 팀 평균관중 5000명+좌석점유율 9... (xportsnews.com) https://www.xportsnews.com/article/2233483
+- 김연경, '2026 MBC 방송연예대상' 대상 수상 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3796107
+- “프리미엄 당연히 고려” 중견수 가치 천정부지 20대 예비 FA 김지찬 연... (sports.donga.com) https://sports.donga.com/sports/article/all/20261229/135282910/1
 - 싹 바꾼 한화 vs 다 잡은 롯데…극과극 ‘외인 농사’ 누가 웃을까 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612300110006?pt=nv
 - 메츠와 계약한 '前NC 에이스' 라일리…美현지매체 'A등급' 계약 극찬→"... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-30/202612300100170430012661
 - "NC에 300만$ 요구? MLB선 합리적 금액" KBO MVP 韓 복귀 무산→원소속팀... (xportsnews.com) https://www.xportsnews.com/article/2233293
@@ -411,35 +424,21 @@
 - "한국에서 온 뒤 기대에 미흡", SF 이정후 트레이드 락아웃 직후 트레이... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-30/202612290100169620012615
 - ‘성지’보다 가성비…전훈 지도 달라졌다 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612300030006?pt=nv
 - '동상이몽2' 축구선수 김진수, 손흥민 가면 장난 실패 후 반전 영상편지 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=793462
-- '식비 250만원' 김정아, ♥김진수 우승에 또 통 큰 내조[동상이몽2][★밤... (starnewskorea.com) https://www.starnewskorea.com/broadcast-show/2026/12/30/2026122923372994963
-- 프로농구 KCC, 마카오 꺾고 EASL 4연승…플레이오프행 확정 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008915337&plink=ORI&cooper=NAVER
-- '그래도 골글 유격수인데"…美 SI "공격·수비 모두 김하성 보다 바에스... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-29/202612300100170110012644
-- [오피셜] KIA가 선택한 FA 보상선수 끝내 은퇴선언…늦깎이 성공신화 마... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027502
-- [AI상보] '롱·킹 55점 합작' KCC, 마카오 96-92 제압…EASL 4연승·PO 진출... (newspim.com) https://www.newspim.com/news/view/20261229001249
-- '문화·스포츠' 2026 올해의 10대 뉴스 [영상] (ytn.co.kr) https://www.ytn.co.kr/_ln/0106_202612300018285719
-- "여론조작·선동 실체 알려줘 감사"…'학총 폄훼' 꼬집은 충남대생들 (news1.kr) https://www.news1.kr/local/daejeon-chungnam/6402345
-- ‘1부 잔류 기적 이룬 감독 전격경질’ 광주FC 왜 이럴까?...구단주 광주... (osen.co.kr) http://www.osen.co.kr/article/G1112929650
-- "젠슨 황도 엔비디아도 대체 가능해"…美 경영학 석학의 일침 (newsis.com) https://www.newsis.com/view/NISX20261229_0003927766
-- '동상이몽2' 김진수, 3년만에 재출연 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16313182
-- 이다영, '장신 남친 추정 사진' 화제 되자 의미심장한 "?"... 아제르바이... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/30/2026122920202467465
-- ‘FC서울’ 김진수, 시상식서 대형사고..수상소감 ♥아내 패싱 “왜 그... (osen.co.kr) http://www.osen.co.kr/article/G1112929696
-- 2026 전남일보 10대뉴스〉 한국 축구, 북중미월드컵 조별리그 탈락 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000099428
 
 
 ---
 
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-30 01:08 (한국 시간)
+갱신: 2026-12-30 01:28 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - "빡빡이" 최시훈, 에일리와 이혼 발표 일주일 만에 머리 짧게 자르고 ... (기사 2건) https://news.nate.com/view/20261229n34888
-- "파격적" 김민, 신인상 받자마자 돌연 퇴장…전현무·장도연도 당황 ... (기사 4건) https://news.nate.com/view/20261229n33642
+- "파격적" 김민, 신인상 받자마자 돌연 퇴장…전현무·장도연도 당황 ... (기사 5건) https://news.nate.com/view/20261229n33642
 - [포토S] 베스티 다혜, '볼륨감 뽐내는 드레스' (기사 1건) https://news.nate.com/view/20261229n32228
 - 이민정, 딸 울고불고…기내 승객에 사과 "피해를 드려서 죄송합니다"(... (기사 2건) https://news.nate.com/view/20261229n31010
-- 리센느 원이, 신인상 받자 '삼촌' 이선민 포착…눈물 그렁그렁 [2026... (기사 1건) https://news.nate.com/view/20261229n33857
 - 고소영·임창정, 3만 관중 앞 1분 키스…28년 전 잠실서 NG 낼 수 없었던 ... (기사 1건) https://news.nate.com/view/20261229n34523
 - 소지섭, 유독 SBS 대상과는 연 없었다…13년 만의 '고향' 복귀, 올해는 ... (기사 1건) https://news.nate.com/view/20261229n31634
 - '현대家 며느리' 노현정, 결혼 20년 만에 결심했다…드디어 침묵 깨고 내년... (기사 1건) https://news.nate.com/view/20261229n25529
-- 전현무, KBS 태도 논란 MBC서 사과 "함부로 꺼드럭대지 않겠다" [MBC... (기사 3건) https://news.nate.com/view/20261229n34583
+- 전현무, KBS 태도 논란 MBC서 사과 "함부로 꺼드럭대지 않겠다" [MBC... (기사 4건) https://news.nate.com/view/20261229n34583
 - 가인♥조권, 17년만에 재혼 돌아온다…"누나 살아있어줘서 고마워요" [핫피... (기사 1건) https://news.nate.com/view/20261229n30022
 - [공식]김민, '나혼산' 출연료도 전액 기부…독거노인 위해 1000만원 쾌척 (기사 1건) https://news.nate.com/view/20261229n19759
 - "1억 받았다"…화사, 30분 공연 개런티 '4억설'에 이례적 초강수[공식] (기사 1건) https://news.nate.com/view/20261229n30011
@@ -449,11 +448,22 @@
 - "연예인 가족 세습 좀 없애라" '15년 숨긴' KCM♥방예원 첫째 딸, '연예... (기사 1건) https://news.nate.com/view/20261229n10634
 - 하루카가 다시 불지핀 오상욱과 열애설?…포옹→입맞춤에 '추측' 난무 [Oh... (기사 2건) https://news.nate.com/view/20261229n34280
 - [공식] 김신영 떠난 '정오의 희망곡' 새 DJ는 무려 '이소라'…17년 만에 ... (기사 1건) https://news.nate.com/view/20261229n05349
-- '대상 후보' 이서진, '불참 선언' 뚫고 'SBS 연예대상' 참석 (기사 2건) https://news.nate.com/view/20261229n29770
 - '800억 대작' 천천히 강렬하게, 태극기를 거꾸로…4괘까지 엉망 '검수 구멍... (기사 1건) https://news.nate.com/view/20261229n06698
+- 나영석 PD, 우울증·번아웃 고백 "심각하게 병원 가볼 생각 중" (기사 1건) https://news.nate.com/view/20261229n27191
+- 조인성 '세상 혼자 사는 10등신 비율'[엑's HD포토] (기사 1건) https://news.nate.com/view/20261229n28448
 
 ## 최근 연예 기사
+- 유재석 제쳤다!..'배구여제' 김연경, '2026 MBC 연예 '대상'의 주인공! [종합] (OSEN) https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BVVQ4MnprWXZIWVk1NVE5SmtMYk9uZDlVX2RtcE0wakQtR1hacmdKRFBIZk9XaDZoRFRVQ3pwSEs5RVcweHRSVFBwc1M4dU5LNnBr?oc=5
+- [속보]김연경, 유재석 제치고 대상 수상…"믿기지 않아, 예능인들 존경" [MBC 연예대상] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE0yYjdyNEVUVWR1QjREMmktZXh4cGZmUDFiaG1abXJNeUlJWXMxeEo3b1I4bWVlOWdGNzFHR0VSQ0tPQmc3VjBpdXNHaVRXVU9ldUhvc2pJRVpXRlNtYWJtVnRfNkI0R2lETjZtOVZ2OU4?oc=5
+- 김연경, '2026 MBC 방송연예대상' 대상 수상 (www.gukjenews.com) https://news.google.com/rss/articles/CBMibkFVX3lxTFA1c2FJWkw2bVVjaFpWOUY1dUVLN0hkLWxrQS1ad2hwdnNFVFF6eDIwTWlERzZmTTNiUkNRVDZlYzJ0N1lYYXNhZFpMeXF3V3dNdy1jN1gyUlN3cmlUa3hrUXRoR2NoalpsLWtvYkNB?oc=5
+- 하하, 행운 추첨 이어 MBC 올해의 예능인상 수상 (제주교통복지신문) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPdGxRTjRSWl9HS2xGeVdVNVNIaDhUaEcxTHdacS10YW4xaWFNNzBXcWpRZkJWbW9aUUNkMjBtLWsxNE1acUxGN3hPREJnSmh4VmxEd0pqcXp1RTNLc2NXMQ?oc=5
+- 코드 쿤스트, 남자 우수상 "올해는 아닐 줄" (방송연예대상) (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUY185SlB0MVRDNzRaRThWdE91WGROak5CYWRSUkRPV3Fmd21YM09qUjZ4emJBMjJwTjM0dS1ES0FDU0VJX0V6azZZRnZPdy15TlBCY2FtV3l4Z0xOcDkzWg?oc=5
+- [ET포토] 김연경, '올해의 예능인상 수상' (전자신문) https://news.google.com/rss/articles/CBMiTkFVX3lxTE9WSzdFRE1CX1MtaHdhNUYwWlEzTU9HUC1RWm5BdU0xcURlajVmTWZJMUhRRHFPX3dfdlV2TlZDUnUteU9xbDZhVERiTm1Ydw?oc=5
+- '신인감독 김연경2' PD, 올해의 예능상 소감 "김연경 주먹 맞을 때마다 기분 좋다" [MBC연예대상] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qWW9mb3B1U3hLX2R2Y0pvVEVYV2JSb205NHFxRWdXUzNTMjNZbG5Qc3NxcXo0N3Rzb29NcnJyWXQ1dnNSSFNIcnM3YVNIbkpLT2ZSYndhekFoajBjV1YwOWxYWjFOZw?oc=5
+- '신인감독 김연경2', 'MBC 연예대상' 올해의 예능프로그램 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTE45WHROLTVEZF9PLWVHeXEtZXowM0YwR3hreGx6OXdFSDB4b3g2YVBqS0o0Q2lrMEhSdmdDZHZNQ0JnYU5HRWozcExhVkpWMmNWNDVxVjdB?oc=5
+- "김연경, 복싱 배워 주먹 세져"..'신인감독2' 올해의 예능 프로그램[2026 MBC 연예대상] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxOeDBDeWF1ZjVUa1FQVTc3SW56TlM5c0QwOHVSZzJCNlhjemV0OTE2cG5EMDhPT1A5dHpwdnBoeTNaNGxLZHYyM256RU90cU1LbGR5SnNndVBnRHRUcnZZUnU1ZUM5TFZsTEt6dm0xRjZUUTFSNGg4SDBMVktMNnB1Sw?oc=5
 - 하하, '2026 MBC 방송연예대상' 오늘의 예능인상·올해의 예능인상 겹경사 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE1kTTM4U1c5V1JVYVROTkp1TVMyMVM5dk9CSUdWa09XYi04VG1MSjhjdk95UWx0NDBsdm9rbWdwRWN2OUZRaW8taXZ0XzgzOXpoSm5yWTMyU1g2TlB6R1ptazZMaTRCQU9fS0IzSzVn?oc=5
+- 'MBC 방송연예대상' 구성환, 최우수상 수상…반려견 꽃분이 향한 그리움 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OaTQ5YlVqVlBZQXpHbFh3RlRSTjY2Q0FaN3lRdlpzUzZjUmFHTDcxMnJ6TW4xbE0tMFAyVU5uU2p3NUxtQmxkLUtTX2p1NjBVc2FUSGhn?oc=5
 - '결혼·2세 동시발표' 허경환, 수상소감도 잊고 눈물 펑펑 "축하해줄 2명 있어"[MBC 연예대상] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE5zVVcySHNpUmFyWl84WUpzakpNMTZuQVBJX3RVazFsa2hSQTZMS2JrZ0hNbUtGSXhoZnVHRV9wS0k1YXVWSEk1QTVhWjlKR1hLQ0F6aXpBaFVuUUtqdWJvMGZtOTRGbkljSzE5ZS01ZjA?oc=5
 - [MBC방송연예대상] 허경환, 최우수상⋯"이젠 축하해줄 두 명 있다" 눈물 소감 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zaHdZbTdxTGNMM092UmN2WGduV2JROGoySEVOZXEtWTlHT0hUYWZCOENYQjR4NnhrUC1wd3c4d3RpMUNlTnc0WlZaREdCSFk?oc=5
 - 홍진경 "모델로 살아보니 무드 바뀌어…희망 품게 됐다"[MBC 연예대상] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFBZZkx1UTMwYU9oMVY0RzZaRC1OMGpLNE9EY2lEQlpBV0NHOXhOdVpRcDlBc3VLaEdMSkRuNkpqeVlneHgxX2J0UjVpay1aVUduc0dLdFFGRE1fa3hKa08tNWtucGJYZlVnSnRRVnpQTUc?oc=5
@@ -461,25 +471,15 @@
 - 전현무·기안84·김민까지…올해 예능판 뒤흔든 `나 혼자 산다` 주역들 총출동 (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JVDdxWk1fUjVyMGFNdWlzbnRvTmlPRUtXUHU0aE53VGFiSDhPTGg5Mk5UOEVnVXZMRV9xVko1R2FuNks0clhXUkZSMXd0TzdiWU9mSDJad011MnJkNWhsbnlsWHpVdw?oc=5
 - [포토+] 구자욱, '멋진 모습으로 시상식 나들이' (MBC 방송연예대상) (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3RXFOSnBGajE2bmR4b1ZaNHlDb0twTHNvblpuaEljNHJwcy1EZWdZX3ZNSTNsMVBYZlRzeVdJSGlnejJIR1hNcU1iTWpCcjNTN2ZDTlJ4SXhkQQ?oc=5
 - [AI 영상뉴스] 연예, 문화 뉴스 브리핑 (12월 29일) (뉴스핌) https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lakM0Rk5BZzRUdzZld3VwRFg0bUtNN1hSNDJPMUxiNjZmOHd5dGFCR2Z2RmoxWnNyUjY1Rjk0T2VLOHhqVmljVEtUYVVxLWFYU2xVUFUtZjFUd1FR?oc=5
+- '우수상' 김신영, 故 전유성 언급에 눈물..하차한 '정오의 희망곡'도 외쳤다! [2026 MBC 연예대상] (미주중앙일보) https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KWTEzaGtzWEJ6YUt0TjFOTDk5OElqN3B3MmROeVVRci1aZVhDd2xsMm9TZUhGNnlqcFJrM0t6NU1PckpIaGlzdzJfNENIY0Eyejc1OURzQjJJejFfTlo4SzhB?oc=5
 - [MBC방송연예대상] 하하, 마지막 대상 후보 "이게 무슨 일? 준다면 감사히" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4bE52aUdjZVNfYTRFWUpQX3d3Y1luQlBGWmZDRjNqMU53NXVDX21UamlsTkpmNEtyb1dPWEotWDRTdl9aeFFxZlJoeTdsQUE?oc=5
 - 유재석, 올해의 예능인상 "대상? 김연경 예상..'놀뭐' 팀으로 받고파"[2026 MBC 연예대상] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxNZU5GOHhvMXN4a293VDZCSnVucHRrNmZjUktIaFl4dEJqTVVsYXBTZ1ZrSTNFVm54ZlpKaks0cDBheGZ2d0s5elN1N1E4cjlhRV9CVzRZTlBPN2twMEdjRDFYbl83SWllOTF0T1ZiOEdzLU1ELTFnLUFOd1BMZDZXTg?oc=5
 - [MBC방송연예대상] 유재석 "'놀뭐' 시청률 안 나와 울고 싶기도⋯대상, 팀 받았으면" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BTlgwYnRydFFPTmwtbE9yWHFEdnBBM05xZDFpeGttUmZlUDY1RVI3V1FiNEhRbkxuY3lfUDlEQlJDUEdDWDN1RjUyNG9vY3M?oc=5
 - 'MBC 방송연예대상' 김신영, 故 전유성 언급하며 울컥 "하늘에서 보고 계실 것" (한국일보) https://news.google.com/rss/articles/CBMibkFVX3lxTFBsVU0weWtBcEtBdHZ1d2hCS1FnQlFZcHpYcVQ2OVZNZzUzdkFNNW9lSFl2UVBxZEdGQ2dSaWhiX1ktT0ZmQmlRbkttVkRnR0RQd1p1UFkwQ3QwTFFlMllpOGpVcGJneS1abDZJUnJ30gFzQVVfeXFMTk5zWExsX2FMZDlMTnhVeVZkTXJXVnJGUXcyWWg5NnBITElhbGVxb0VfeWFOY2Q5MnducmxSZE1yWGo2ZkNkVFBIUDFpWFpIR1BCYnFIQ0llV01SdWFwQnpIaC1yUUt3T1MtNno0c1NCR1hfSQ?oc=5
 - '방송연예대상' '라디오스타', 공로상 "내년에 1000회 된다" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xb3pjUlB3anAtRnhCQlNCMkptRFUzVzRXVTVuY1R1V3JWMVRXZUpEa1BZS285WGI5NlMzdnRBSjRXR2VFQWZSSkF6Y1ZUQmFVNVc4LW9TeE03SDNLaWVJSg?oc=5
-- 베스티 다혜 '농익은 미모'(mbc연예대상) [포토] (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE42c1d2Y1BKOVEwd3FuWnV6dXZ0Yk1RQmNpTUxoTTFoU3NHQ3pDeGhfZ2tYTlRMdV91Q0xTQjJSX3VQYW1jdzdtVHFWTFRqMWFnbC05RHNwM0p0UUpGc3c2Y29UaWM?oc=5
 - [MBC방송연예대상] 코드쿤스트·김신영, 우수상⋯'나혼자산다' 잔치 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiQ1R2bFFJZ3BKNU9IaHVYME1peEROdFFBQUhKWHRVS2JrYUIybnJWWlh0WXF6emw3VHhFYmctNU1KVE1nUVJzMnRTNmxlODg?oc=5
 - [2026 가요 결산] BTS 귀환부터 아이돌 월간 탈퇴·AI 1위 쇼크까지…격변의 가요계 (아주경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ySXNEV3pHcjlMS0pSZG9oLU9Wa0xoMk5TRzRzc1pZR2JqSzFCRklGZTdLNUJSSHNlc3UxQ3RrbU5ENDBVdmxuOWlhX2JHRVhqOTk2X19GMS11UQ?oc=5
 - 80억 수원 건물주 허경환, 기존 한강뷰 전셋집에서 신혼살림 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9reExXQ19wdmduY0hsRC0tLXByR3Z0SEk2ajA0M3BtQVpVWWhvQXBtLXpub0JYc1diYkNiSll5WEJFSFZiQTNKODhSV0hEcTc4YUpCeVVmZldkMjlYM2RyMdIBeEFVX3lxTE9iNFk1NnJYbXdabW5FQ0FWTWZBeHlyYmlxekkzUlcwZmtnR1FRQ2hBSW9aVzJxOW1NQ0xlRmhfQnJqYUpuMUd4QXEzcXp1UF9fT3NWWUZTcHpVQzFKczNWdGxBd1J2U2s3SWhLWU9hbVg0ek9TYmpLSg?oc=5
 - [MBC방송연예대상] 김신영, 우수상⋯"故 전유성, 하늘에서 보고 있을 것" 울컥 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LcGllMVdXN0hSRlRrdlotWXl0d25FRF9lLVJBUVdYYjFYTDBVR1FzZWFEYkZqeVdTNmxkb1BVQnYtcmo0MnRWYmI1Z3gtc2M?oc=5
-- 베스티 혜연-다혜 '내년에는 수상자로 오고 싶어요'(mbc연예대상) [포토] (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTNFZRTno3NF85cTZtbUVZZVBFQ1BlLVJYNFU3WUppZVF6OUxnTjEyQ2JnSXZQQzFIS2l6NlpnemVHai1IRWxyYWQ2TWE5SkxLX000YmtoYXBKdUZzWjgtalg5YzE?oc=5
 - 김연경, 예능인 다 됐네…대상 질문에 "너무 재미없나요?" [MBC연예대상] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FVlBlS3h6RHltTnoycGhCY2RoRUlpNXJBTTQtNS1CNV9mTXhLZC1oaGVLazA2anJldEtfVEt0OWQ1eFc1MFRXdnY0NFNUaUZJMVlnVUxwVl81OUFQUVFoYzFlbGk1dw?oc=5
 - 김연경 '올해의 예능인상 수상자의 세레모니'(mbc연예대상) [포토] (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRZDdiVFdyYlFZSFVFOEFPY3RGVldfNVI4V1VDN09aZFN2bmZHQjhlWTJONlBZaFVqSWRBdTJncHhMQkx6YVR3Umg4YTEzVWdaYURmbGFYRThQemduQ0RfVzJTaHE?oc=5
-- 손태진·안영미, 라디오 우수상…“청취자 사랑에 감사” [2026 MBC 방송연예대상] (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zOE12YkgxWTgweUE3WGhuV1JDWUhsTDFUT1ZpQ3I4Z21BMDdLNDlob3NTU2lpR0lJYjhNaVZ6X3JHcXE4d1ZmQWVwX25TTG1KS3huSW0xaGdzcjU5RDFLS0pySlFTZw?oc=5
-- [MBC방송연예대상] 안영미-손태진, 라디오 우수상 "청취자들, 밀정처럼 숨지 말길" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VVGFqUngyRGNIdkZjbkhCSzJoZUZ0ci1aT0x2RFFXOXhkeGJjaDZ0NVY1eGxSdDlZclZBa1h4cjZTMEg2QXRrS2ZHNGdxUnM?oc=5
-- 김연경 또 해냈다…올해의 예능인상 수상, 기안84 예감 적중하나 MBC 연예대상 폭발 (제민일보) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GMk9wNWlZODhWbkl2cGtRWnVHUkJVMjgtVHZ4X0s2QjhURVluQjlvRHVUVmZKXzFwaTlFRzA3VW5EY3k4UXhadUYtT3l4cU1hby1ySjE0bl9ZYnB6amEtU1hZOGFOV2c?oc=5
-- 'mbc 연예대상'에서 포토타임 갖는 '신인감독 김연경2' 출연진 [포토] (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYVlRKNlBZR0FCaEotODFjcnJrVlNOXzRWVnlRNVA4bDdsTi1nc25PMktZaTRXUW1sN3lmek5RZjJvdU9EZW5xT3Itclc0TG1tYnZRZUJOYmdyNkNESzVGY2Exa3Y?oc=5
-- [포토] 곽범 ‘연예대상 즐기러 왔어요’ (mhnse.com) https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb3FTXzlWV1ZYUE1uZzhTRjBtVFRuZENydlJSNzk4UmdlM3Y1eHF1SVFPbS1wSllwZHkzX3I4LXJSWXpJNk1CRnVWeDcwTTNJYWpQY2JJb1ZIU3Z2aHpxVGRtZ1VjMXFxaXFLa2x6SHpxRmdyZkpKTjc5U2pYcnJXb3Q4UEdPOWd2UjlzTFY5ajh6NGgtWFFMX2dQc3Y1S29sSHFfemhMUWVUbFFqU2ZPZkwxaGt3STViV2xJ?oc=5
-- 김연경, 올해의 예능인상…"경험 나눠 기뻐" [MBC방송연예대상] (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTE43TTdUa2wxTmFnQUhHX296dUhiMzRDNFp6YnBJc0w4Q082dWFNTmVqdVd1Y0pjMlJnTDZkSHlMNi1RT1czOUhDT3pRWGNrb1E3T2lMeEhHNmxmdTRpMlNDTQ?oc=5
-- 김연경, 'MBC 연예대상' 올해의 예능인상…"대상 욕심 말도 안돼" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wWFIzUDdpOGtqa0c4T25NY0RFRV9qZ2Z2OUNMTGFlbXRmdTY3Vm9RcmFRVkpDbzFaZEo2T0U5VnQ4N2JjRGR0MFVWYlhhVWFzM0hfLTFNSFgtNXlKR2VjdTdweV80dw?oc=5
-- ‘신인감독 김연경2’ 김연경, 올해의 예능인상 “대상 수상은 말 안 돼” [2026 MBC 방송연예대상] (매일경제) https://news.google.com/rss/articles/CBMiRkFVX3lxTE5zRHdyYW0tTVloajhfTlVDOXFlZmprb015VWVCV1E2NC02X2IyU3B2SnhuOFExVENDRjRMcmR6SG8zRkVBNXc?oc=5
-- 송은이 "송혜교 방민자 콘셉트…김숙이 웨이터 가냐고"[MBC 연예대상] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFBGTmJnRlN0OWMxNnBnRWQ5U1p3aFRnNFRjZWlkOEJraFBPY09HUjJuRjYzQzI5V05ad010OTFTSDc5WFZmZVQ3TUxJLTRkZDcySjBwaGlFWGZfeUE1dE9zSkhiQmwxLUhsWVVjZkNLU2I?oc=5

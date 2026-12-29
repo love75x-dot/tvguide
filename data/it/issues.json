@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30T01:08:40.039642+09:00",
+ "updated": "2026-12-30T01:28:53.797673+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 75,
+   "count": 74,
    "items": [
     {
      "title": "[내일을 열며] ‘오뚝이’ 필요한 AI 해킹 시대",
@@ -75,8 +75,14 @@
   },
   {
    "name": "보안",
-   "count": 21,
+   "count": 20,
    "items": [
+    {
+     "title": "엔키화이트햇, 40C3서 DJI 드론 보안 구조 분석 발표",
+     "link": "https://zdnet.co.kr/view/?no=20261230004757",
+     "t": "2026-12-30T01:17:00+09:00",
+     "by": "zdnet.co.kr"
+    },
     {
      "title": "' 보안 점수 조작' 선관위 직원들 오늘 영장실질심사",
      "link": "https://www.ytn.co.kr/_ln/0103_202612300018531090",
@@ -100,12 +106,6 @@
      "link": "https://zdnet.co.kr/view/?no=20261229221027",
      "t": "2026-12-29T22:11:00+09:00",
      "by": "zdnet.co.kr"
-    },
-    {
-     "title": "[이슈] 정부, 연말연시 사이버안보 특별 대응 가동…보안 특화 AI 모델 ...",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751903",
-     "t": "2026-12-29T20:08:00+09:00",
-     "by": "polinews.co.kr"
     }
    ]
   },

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-30 01:08 (한국 시간)
+갱신: 2026-12-30 01:28 (한국 시간)
 ## 지금 자동차 이슈
 1. **자율주행** (언론사 40곳)
    - 美 플러스 AI, T2와 손잡고 일본에 레벨 4 자율주행 트럭 도입 https://www.irobotnews.com/news/articleView.html?idxno=50343
@@ -50,7 +50,7 @@
    - 배달 오토바이 출입 막는 ‘천룡인 아파트’ 전국 263곳… 서울 강남권... https://www.segye.com/newsView/20261228514114?OutUrl=naver
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 75곳)
+1. **해킹** (언론사 74곳)
    - [내일을 열며] ‘오뚝이’ 필요한 AI 해킹 시대 https://www.kmib.co.kr/article/20261229501895
    - 관리자 계정이 ‘ 해킹 급소’…고객사 정보 까지 유출 https://www.joongang.co.kr/article/25491799
    - 법무부 해킹 …39만 8000건 개인정보 유출 https://www.topstarnews.net/news/articleView.html?idxno=16313170
@@ -58,10 +58,10 @@
    - 법무부 해킹 …39만 8000건 개인정보 유출 https://www.topstarnews.net/news/articleView.html?idxno=16313170
    - 오뚜기, 콜센터 솔루션 운영 업체 서버 외부 침입으로 개인정보 유출 http://www.biztribune.co.kr/news/articleView.html?idxno=365279
    - 日 2026년 개인정보 유출 8.7억건… 2025년 18배 https://www.segye.com/newsView/20261229514642?OutUrl=naver
-3. **보안** (언론사 21곳)
+3. **보안** (언론사 20곳)
+   - 엔키화이트햇, 40C3서 DJI 드론 보안 구조 분석 발표 https://zdnet.co.kr/view/?no=20261230004757
    - ' 보안 점수 조작' 선관위 직원들 오늘 영장실질심사 https://www.ytn.co.kr/_ln/0103_202612300018531090
    - 2026 전남일보 10대뉴스〉 수능 부정행위 등 AI 활용 보안 위협 확산 https://www.jnilbo.com/news/articleView.html?idxno=90000099480
-   - 잇달은 클라우드 보안 사고...과기정통부, 주요 CSP 15곳과 간담회 https://zdnet.co.kr/view/?no=20261229230440
 4. **39만8000건 유출** (언론사 9곳)
    - 외국인 체류정보도 털렸다...출입국 홈페이지 개인정보 39만8000건 유출 https://www.fnnews.com/news/202612292013033208
    - 법무부 출입국 홈페이지 해킹 …외국인 개인정보 약 39만8000건 유출 http://www.hansbiz.co.kr/news/articleView.html?idxno=899529
@@ -98,6 +98,9 @@
 - 수소 전략, 10년 뒤 미래가 안 보인다 [기자의 눈] (sedaily.com) https://www.sedaily.com/article/20132387?ref=naver
 
 ## 최근 IT 소식
+- [뉴스이슈&비즈] 삼성디스플레이, AR 안경 시장 첫발…이스라엘 기업과... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=83124
+- 엔키화이트햇, 40C3서 DJI 드론 보안 구조 분석 발표 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261230004757
+- 구글, 클라우드 테스트 환경 침입으로 제미나이 2종 코드 유출 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42533
 - 더 멀리 가는 것만이 정답은 아니다! 속도로 최고 점수에 도전하는 '오... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229794
 - LG디스플레이, 아이폰 에어 2 패널 연 300만 장 공급…삼성 단독설 뒤집... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187498
 - 구글 제미나이 4 코드 유출, 하이드로젠·카본 2종 사본 반출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029925
@@ -115,6 +118,3 @@
 - ' 보안 점수 조작' 선관위 직원들 오늘 영장실질심사 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612300018531090
 - 구글플레이, 31일 한국서 인하 수수료·결제 선택 프로그램 확대 적용 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42532
 - 中 ‘개방형 AI’의 부메랑… 결제망 50여곳 뚫리자 은행 비상 (kmib.co.kr) https://www.kmib.co.kr/article/20261229501871
-- 겉절이 팔고 캐릭터 만드는 호텔...PB 상품 '사활' (ngetnews.com) https://www.ngetnews.com/news/articleView.html?idxno=557527
-- 구글 제미나이 4 코드 사본, 성탄절 연휴에 침입자가 복사…가중치 포함... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187492
-- [금융권 이모저모]기업은행, LG전자 가전 구독료 월 최대 4만원 할인 카... (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=122277

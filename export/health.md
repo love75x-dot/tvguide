@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-30 01:08 (한국 시간)
+갱신: 2026-12-30 01:28 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 94건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법, 부작용
 - **독감** (질환·증상, 기사 26건)
@@ -18,6 +18,9 @@
 - **감기** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 연말연시 과음에 '휴일 심장 증후군' 주의…젊은 층도 심방세동 위험 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217612
+- "방광 과팽창 예방 기술 기대"…건국대병원 김아람 교수팀, 부착형 패치... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217613
+- 셀트리온, 자가면역질환 신약 'CT-P77' 한·미 임상 1상 IND 제출…신약... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217609
 - 작년 사망자 80%가 만성 질환 탓… 건강보험 진료비만 100조원 육박 (chosun.com) https://www.chosun.com/national/welfare-medical/2026/12/30/WHYZHWBSJ5EBBLWN3JZ3ZQZHKQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 노쇠는 ‘삶의 마지막 단계 진입구’…초고령 여성 66~86% 위험[신성식의... (joongang.co.kr) https://www.joongang.co.kr/article/25491824
 - [소비자생활] 교원그룹ㆍLG생활 건강 ㆍ이마트ㆍ쿠팡 (smarttimes.co.kr) http://www.smarttimes.co.kr/news/articleView.html?idxno=51817
@@ -45,6 +48,3 @@
 - 무엇을, 어떻게, 얼마나 먹을까…맞춤형 건강 식단 21종 나왔다 (fntimes.com) https://www.fntimes.com/html/view.php?ud=202612291834347929dd55077bc2_18
 - 암 사망률 선진국 중 최저…5년 생존율 74.4%로 높아져 (fntimes.com) https://www.fntimes.com/html/view.php?ud=202612291809076061dd55077bc2_18
 - 포스코 포항제철소, 직원 근골격계 질환 예방 나서…'데일리 요가' 도입 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096008
-- 마흔살 맞은 전주 한벽교 건강 검진 실시 (jjn.co.kr) http://www.jjn.co.kr/news/articleView.html?idxno=1061329
-- 의약품정책연구소 "현장의 답을 정책으로"…약국 온라인 패널 구축 추진 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=552288
-- 의약품정책연구소, 올해 13개 과제 수행…"약국 현장 연구 강화" (dailypharm.com) https://www.dailypharm.com/user/news/346269?REFERER=NP

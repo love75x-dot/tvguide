@@ -1,14 +1,14 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-30 01:08 (한국 시간)
+갱신: 2026-12-30 01:28 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 26곳)
    - 화성특례시 철도 사업 9개 국가계획안 반영…정명근 "사통팔달 철도 망, ... https://www.tournews21.com/news/articleView.html?idxno=151348
    - "강원 '5대 생활권 60분 교통망' 갖춘 AI·청정산업 거점" https://www.kado.net/news/articleView.html?idxno=2094585
    - [사설]울산 광역 교통망, 커진 청사진에 쌓인 숙제 https://www.ksilbo.co.kr/news/articleView.html?idxno=1076409
 2. **부동산 호재** (언론사 16곳)
+   - [ 재개발 ㆍ재건축 속도가 답이다] ⑤금천구, 주민이 끌고 행정이 밀고…... https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291446586560176
    - [로컬이슈]원주 인구 1년새 3,121명 증가⋯ 신도시 쏠림에 균형성장은 숙... https://www.kwnews.co.kr/article/20261229501107
    - 황희, 재건축 부담금 산정에 실거래가격지수 반영 법안 발의 https://www.sentv.co.kr/article/view/sentv202612290165
-   - 이혜원 경기도의원, 양평 국수 역세권 ·동부권 발전방안 모색 http://www.newstown.co.kr/news/articleView.html?idxno=727109
 3. **월급·생활 속 경제** (언론사 43곳)
    - 연봉 8000만원 소득세, 10만원 줄어든다 https://www.chosun.com/economy/economy_general/2026/12/30/T37IHRXU2RAU7LV6XBLEGT2SSQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 소득세 깎아줘도… 중산층 이상 월급 쟁이는 여전히 ‘스텔스 증세’ https://www.chosun.com/economy/economy_general/2026/12/30/L3FG267CGJHJ5MEL2YSIAXS2ZA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -17,7 +17,7 @@
    - 국가 철도 망 21조 반영…경북도, 도로· 철도 사업 유공 시상 https://www.gukjenews.com/news/articleView.html?idxno=3795757
    - 성복임 도의원, "신분당선 군포 연장, 국가 철도 망 추가검토 계기로 속도... http://www.joygm.com/news/articleView.html?idxno=215763
    - ‘세종 연결선’ 등 국가 철도 망 구축계획 확정·고시 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751303&ref=A
-5. **포천 철원** (언론사 11곳)
+5. **포천 철원** (언론사 10곳)
    - 27년 숙원 '포천~철원 15분' 시대 온다 https://www.kado.net/news/articleView.html?idxno=2094603
    - [사설]포천~철원 고속도, 접경지 대변혁 서막 열어야 https://www.kwnews.co.kr/article/20261229501349
    - ‘포천~철원 고속도로 ’ 예타 통과...접경지 교통혁명 신호탄 https://www.kwnews.co.kr/article/20261229501292
@@ -25,18 +25,18 @@
    - 소득세 깎아줘도… 중산층 이상 월급쟁이는 여전히 ‘스텔스 증세’ https://www.chosun.com/economy/economy_general/2026/12/30/L3FG267CGJHJ5MEL2YSIAXS2ZA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 월급쟁이 울리는 스텔스 증세, 찔끔 손질에 그쳤다 https://www.joongang.co.kr/article/25491818
    - '스텔스 증세' 손본다…소득세 물가 연동, 식대 비과세 확대 https://news.cpbc.co.kr/article/1178072?division=NAVER
-7. **소득세** (언론사 15곳)
+7. **소득세** (언론사 16곳)
+   - [사설] 소득세 과세표준 조정, 조세 형평성 확대로 가야 https://www.kmib.co.kr/article/20261229501684
    - 연봉 8000만원 소득세, 10만원 줄어든다 https://www.chosun.com/economy/economy_general/2026/12/30/T37IHRXU2RAU7LV6XBLEGT2SSQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 소득세 깎아줘도… 중산층 이상 월급쟁이는 여전히 ‘스텔스 증세’ https://www.chosun.com/economy/economy_general/2026/12/30/L3FG267CGJHJ5MEL2YSIAXS2ZA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - [사설] 소득세 물가 연동제 도입…이참에 면세자 비율도 줄여야 https://www.sedaily.com/article/20132349?ref=naver
 8. **코스피** (언론사 12곳)
+   - 코스피 , 2026년 마지막 거래일 5200선 지킬까…미·중 갈등·외국인 수급... https://www.jnilbo.com/news/articleView.html?idxno=90000100632
    - “개미, 코스피 7764까지 올라야 본전… 손실 29조 추정” https://www.chosun.com/economy/money/2026/12/30/6W6KXCIAJNBM3MHITAHKVQOSCE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 코스피 1.93% 오르며 5,238…코스닥 3.27% 상승, 삼천당제약 20.3% 올라 https://www.cbci.co.kr/news/articleView.html?idxno=639888
-   - 올해 개미 추정 손실 29조원… 코스피 7764돼야 본전 https://www.kmib.co.kr/article/20261229501866
-9. **공공기관** (언론사 7곳)
-   - 李대통령 “공공기관 지방 이전 정부 역량 총집중” https://www.kjdaily.com/article.php?aid=1798539566696716002
-   - [생방송 심층토론] ‘2차 공공기관 이전…전북 미래를 말한다’ 잠시 뒤... https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751248&ref=A
-   - 李 “공공기관 이전에 역량 집중”… 지역 형평성 문제엔 침묵 https://www.knnews.co.kr/news/articleView.php?idxno=1558679
+9. **연봉** (언론사 8곳)
+   - 연봉 8000만원 소득세, 10만원 줄어든다 https://www.chosun.com/economy/economy_general/2026/12/30/T37IHRXU2RAU7LV6XBLEGT2SSQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+   - LG전자 채용·연봉·복지 총정리… 류재철 대표와 반등 https://www.newsclaim.co.kr/news/articleView.html?idxno=3088902
+   - 크래프톤 채용·연봉·복지 총정리… 김창한 대표와 AI 전환 https://www.newsclaim.co.kr/news/articleView.html?idxno=3088907
 
 ## 신청 마감 임박
 - 고속도로 개통 첫 연휴, 강진 반값여행 5천8백여 명 신청 (마감 2027-01-03) https://mpmbc.co.kr/NewsArticle/1552291
@@ -48,6 +48,12 @@
 - [패트롤] 과천시-군포시-부천시-안양시-의왕시 (마감 2027-04-27) https://www.ekn.kr/web/view.php?key=20261230026009396
 
 ## 최근 24시간 소식
+- "말이 안 돼" 김연경, 유재석 제치고 대상 품었다 "예능인들 존경스러워... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-30/202612300100170580012670
+- 김연경, 유재석·전현무 제치고 대상…강호동 이후 18년 만에 운동선수... (mk.co.kr) https://www.mk.co.kr/article/12245612
+- 김연경, MBC 방송연예대상 '대상'…"예능인 존경" (종합) (news1.kr) https://www.news1.kr/entertain/broadcast-tv/6402250
+- [ 재개발 ㆍ 재건축 속도가 답이다] ⑤금천구, 주민이 끌고 행정이 밀고…... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291446586560176
+- [사설] 소득세 과세표준 조정, 조세 형평성 확대로 가야 (kmib.co.kr) https://www.kmib.co.kr/article/20261229501684
+- 코스피 , 2026년 마지막 거래일 5200선 지킬까…미·중 갈등·외국인 수급... (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000100632
 - 민주당 김민석·한병도, 대법원장 탄핵 및 일몰법안 처리 입장 발표 (breaknews.com) http://www.breaknews.com/1265271
 - PF 부실에 다시 고 금리 …부동산신탁·저축은행 회복 요원 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01266086645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 日서 사온 기술, 16년 만에 역수출… 국산 위장약 ‘케이캡’ 반전 (kmib.co.kr) https://www.kmib.co.kr/article/20261229501969
@@ -72,9 +78,3 @@
 - 서민 내집 마련 돕는 ‘ 정책 주택대출’ 연체액 3년 새 45% 급증 (chosun.com) https://www.chosun.com/economy/stock-finance/2026/12/30/SZ6YCR6NGFD63FE6IPXKGL7JWM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 연 5% 이상 가계대출 1년새 4.8배… 기업도 이자 부담 급증 (kmib.co.kr) https://www.kmib.co.kr/article/20261229502024
 - 화성특례시 철도 사업 9개 국가계획안 반영…정명근 "사통팔달 철도 망, ... (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=151348
-- 항암제 ‘키트루다 피하주사’ 새해부터 건보 적용 (donga.com) https://www.donga.com/news/Health/article/all/20261229/135286703/2
-- [경제계 인사]금융보안원 外 (donga.com) https://www.donga.com/news/Economy/article/all/20261229/135286709/2
-- 금융지주 내년 100원 벌면 60원 주주환원… 7년새 3배로 늘어 (donga.com) https://www.donga.com/news/Economy/article/all/20261229/135286814/2
-- ‘성지’보다 가성비…전훈 지도 달라졌다 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612300030006?pt=nv
-- 수출입 실적 조작해 주식시장 부정 상장 (donga.com) https://www.donga.com/news/Economy/article/all/20261229/135286808/2
-- 한화솔루션 20%대·HD현대에너지솔루션 28%대 상승…신재생에너지 관련... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=639884

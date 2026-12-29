@@ -1,15 +1,15 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-29 20:10 (한국 시간)
+갱신: 2026-12-29 21:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 91건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법, 부작용
+- **혈당** (질환·증상, 기사 93건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법, 부작용
 - **독감** (질환·증상, 기사 26건)
-- **당뇨** (질환·증상, 기사 20건) · 많이 다룬 방향: 효능, 부작용, 먹는 법, 에 좋은
+- **당뇨** (질환·증상, 기사 19건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
 - **요가** (운동·생활, 기사 9건) · 많이 다룬 방향: 에 좋은, 효능
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능
 - **혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
 - **우울증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
-- **고혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
+- **고혈압** (질환·증상, 기사 5건)
 - **대상포진** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은
 - **면역력** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **염증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 에 좋은
@@ -18,6 +18,9 @@
 - **골다공증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 장윤정 “건강검진서 혈당 이상”…저당 소스 챙기면서 ‘주 5일 술’ 괜... (kormedi.com) https://kormedi.com/?p=2933323
+- "김치에 설탕 넣는 건 좋은 방법 아냐"… 조우종도 "작품이다" 감탄한 이... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1757028
+- 임신성당뇨병환자, '붙이는 혈당 측정기' 쓰니 혈당 더 자주 확인 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103220
 - [특파원 칼럼]인류의 위험한 구원자들 (khan.co.kr) https://www.khan.co.kr/article/202612292000015
 - 송년회·연말 회식 잦은 12월... 다음 날 속 풀어줄 해장 음식 추천 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1202386
 - 셀트리온, 자가면역 신약 'CT-P77' 한·미 임상 신청...신약 5종 진입 절... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156939
@@ -45,6 +48,3 @@
 - 오페브·오크레부스 급여 확대…새해 치료 선택지 넓어진다 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425394
 - ﻿임신성 당뇨 산모, '붙이는 측정기' 만족도 증가 (dailymedi.com) https://www.dailymedi.com/news/news_view.php?wr_id=944139
 - 남원시바이오산업연구원, 시험·수출·창업 성과…경영평가 S등급 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=518932
-- 유방촬영술 판독에 AI 쓰려면 ‘추가 비용’… “건강 불평등 우려” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902954.html
-- 남성암 1위 '전립선암' PSA 검사, 55세부터 고려 권고해야 하는 이유 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=892400
-- 동네약국부터 교회까지…자살 예방 에 민간도 힘 보탰다 (newsis.com) https://www.newsis.com/view/NISX20261229_0003928177

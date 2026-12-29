@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-29 20:10 (한국 시간)
+갱신: 2026-12-29 21:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 79건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
 - **김장** (계절 살림, 기사 35건)
@@ -33,6 +33,9 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 바닥만 닦으면 끝? 새해 청소 때 점검할 곳 5 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72007
+- 감자칼은 '이렇게도' 써보세요…살림 고수들은 200% 활용합니다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184162
+- "김치에 설탕 넣는 건 좋은 방법 아냐"… 조우종도 "작품이다" 감탄한 이... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1757028
 - 치솟는 아파트 관리비 , …5년 새 26% 껑충 (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1340417
 - 하수처리장 방류수 열로 건물 냉 난방 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=433117
 - 김장 부터 취업 지원까지…롯데그룹, 부산서 ‘상생’ 보폭 넓혔다 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261230.22010009420
@@ -50,6 +53,3 @@
 - 평창군, 한파쉼터 운영실태 집중 점검…우체국 7곳도 운영 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3795813
 - 오늘N 맛집 소개, 통일촌 7가지 버섯 두부전골과 60년 씨간장 밥상…주... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=639850
 - 전기안전공사, 전북혁신도시 이전 기관과 85가구에 탄소매트 '쾌척' (e-platform.net) http://www.e-platform.net/news/articleView.html?idxno=108288
-- 보성 벌교농협, ‘2026년 사랑의 김장 담그기 행사’ 진행 (nongmin.com) https://www.nongmin.com/article/20261229500628
-- 센트럴칸타빌어린이집·중소기업청주융합회, 연말 이웃사랑 실천 (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2458964
-- "더는 버틸 수 없다"··· 전기 료 내고도 새해 불 꺼질 홈플러스 아시아... (pointe.co.kr) https://www.pointe.co.kr/news/articleView.html?idxno=89922

@@ -1,10 +1,9 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-29 20:10 (한국 시간)
+갱신: 2026-12-29 21:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '연예인급 미모' KCM 첫째딸, 15살에 틱톡커 데뷔…인플루언서 활동 시작 (기사 2건) https://news.nate.com/view/20261228n28217
 - 31기 옥순, 전남친 영호 열애에 작심 폭로 "결별 세 달 만에…거짓말까지 ... (기사 15건) https://news.nate.com/view/20261228n14178
-- 화사, 대만서 30분 공연에 '4억'설…"젠슨황이 좋아해서 섭외" (기사 3건) https://news.nate.com/view/20261228n27293
-- 카리나, '세계에서 가장 아름다운 얼굴' 2위…로제 8위·장원영 22위·제니... (기사 2건) https://news.nate.com/view/20261228n24527
+- 화사, 대만서 30분 공연에 '4억'설…"젠슨황이 좋아해서 섭외" (기사 4건) https://news.nate.com/view/20261228n27293
 - '결혼' 허경환, 벌써 고부관계 청신호…9살 연하 ♥예비신부 첫 만남에 "... (기사 4건) https://news.nate.com/view/20261228n18185
 - [공식]'통산 20번' 유재석이냐, 최초 대상 이서진이냐…SBS 연예대상 6人... (기사 8건) https://news.nate.com/view/20261228n18794
 - 김민경 맞아? 너무 마른 근황에 신기루 깜짝 "뼈말라 다됐네" (기사 5건) https://news.nate.com/view/20261229n02680
@@ -14,42 +13,43 @@
 - 45세 송혜교, 얼굴이 아역만하네…'얼굴 소멸 직전' (기사 4건) https://news.nate.com/view/20261228n19366
 - '임신 18주' 가비, 모성애가 먼저였나…킬힐 부츠 신고 휘청하기 전부... (기사 2건) https://news.nate.com/view/20261229n03536
 - 장원영은 쳐다보지도 않네…등지고 베스티 춤까지, 中유명인 '민폐' 논... (기사 3건) https://news.nate.com/view/20261229n02797
-- 이효리, 반려견 싸움 말리다 큰 부상…"손가락 신경 끊어지고 손톱도 없어" (기사 1건) https://news.nate.com/view/20261229n04686
 - [공식] 김신영 떠난 '정오의 희망곡' 새 DJ는 무려 '이소라'…17년 만... (기사 1건) https://news.nate.com/view/20261229n05349
 - '800억 대작' 천천히 강렬하게, 태극기를 거꾸로…4괘까지 엉망 '검수 구멍... (기사 7건) https://news.nate.com/view/20261229n06698
-- 승헌쓰 "영상 올려주는 것 감사해야" 발언에 댓글 박제 논란…109만 ... (기사 8건) https://news.nate.com/view/20261229n07615
 - '오상욱 열애설♥' 하루카, 한 달만 또 터진 '럽스타' 의혹…대놓고 포... (기사 2건) https://news.nate.com/view/20261229n05381
 - '탑게이' 홍석천, 6년 함께한 동반자 떠나보내…성소수자들 댓글 폭주 (기사 1건) https://news.nate.com/view/20261229n04619
 - '신세계家' 애니, 제대로 작정했네…밀착 드레스에 드러난 몸매 (기사 1건) https://news.nate.com/view/20261229n09830
+- 박해일, ♥아내·자녀와 보육시설 찾았다…산타 카리나 이은 '산타 박해일' (기사 1건) https://news.nate.com/view/20261229n13866
+- '사망설' 임옥서, 33세에 숨진 채 발견…4개월 전 팬들과 만났는데 (기사 4건) https://news.nate.com/view/20261229n15349
+- '허양임과 이혼' 고지용, 10㎏ 증량 후 달라진 근황…볼살도 돌아왔... (기사 1건) https://news.nate.com/view/20261229n18531
 
 ## 최근 연예 기사
-- [S포토] 빌리 츠키, '요정 츠키' (MBC 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE5QOUJxYVZHQ1RkSTRfSTMyM1hLUnE0c3l2OEh1TDJCOFlYTmEybndjWlBuWVFVOGtxeWxsd1kxSGxiSzk2YWtIMEFpR0prOVc4V242YVpxbHNRLWZheDRiQi12RU9sZkIyelBtaFBsOWZxcnQ1?oc=5
-- 이서진, 연예대상 '불참 선언'부터 했는데…'4번째 도전' 지석진과 경쟁 [엑's 이슈] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uVUxaOHlNZFFFU2h1a0RqbDBFUEEyM0JCS3JQU0Jmd2VLSFJETnk1cTJ4dGw1V3lRQWtGR1d4eWdMNzNfNnpWVmVpX0o2czByMDZtcg?oc=5
-- [S포토] '신인감독 김연경2' 멤버들 (MBC 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE5JM1hXQm0xQ2lFNDFwZjBiZlVtVC1qU1lPSm9QT0l6UFJZMWdEWUpYaWpvRHh2WFk0SkVMd3pXcWJaa1NvVHRtUENkaFZSTkFMOWdZMHlpNnB1STNCZ3NUQ2RmS2hTWlh5M2s3VWFZVUNMN000?oc=5
-- 김연경 'MBC 방송연예대상 대상 후보'[엑's HD포토] (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yczhuR2UtbFQ2STFOUEdmMDdrREt2eUJDREZ3NWJ3UUJVZEhzWi14RFc4UGswZVB3R3NwZkN6QmFuQ3kxNjVXdkJkMEFTd1NRU05xSA?oc=5
-- [S포토] 김숙, '다시 한 번 대상을 향해' (MBC 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE03Z0xfYTN4TUZmbWhsVWVQNmdxbDhCWWwxTGVUTjBYNlE4Mll3MDJfbnVTYVRoRFRxM3k1dWlERWJ6dWxDUTcyc2VtUGZGeHgxa1hGUS02Y1BJTGIzMjZ4NXNqemFwbnhmbHB6R1dLalhtM1pa?oc=5
-- 김재중, 'KBS 연예대상' 인기상 트로피 인증.."나 혼자만의 노력 아냐" (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9iQ29EaTVzYW40OEJad2hfbFBJTGtFN0pNRFpuQmpFTDVvRkw4X0d1ZUVrUEJYS3l4WlJXRFVHc1o2RmNoQ2RMcF9BZVVPOTh4cnBnYm4wTlNvN0EwNGZKaEhtS084NmwzWkgwdlRwemNSVlE?oc=5
-- [S포토] 양세형-김대호-김숙, '임장 전문가들' (MBC 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE81STRNYWY4RUY2dWFSSVBYSG1Bb2tQbkdoVDNyeHk1LVBkTkQzaFBleXgtS1pSVjhyOUFtNkpDaUlMenFWcl81WVdneEVFSW1aZ3ZGNGVKbm9EcXh3WGNiR1pKaXk3Mlp3TmxDZ2JSR3R5eEQw?oc=5
-- [포토S] 김연경, '연예대상 후보' (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE1lMDBwTjlfdy1ZTlg2eUhnekZSb0Qtbk53dENaLU96QW9RamM1UEwzYVJIbllFN3FFMGhlNEZESFlpOUtBNTFJYVZ4MXU3QTFkNHdvWHVyRC1rSUNpeDh2eE1zV3h5c1pkaW5EZzdKYUw?oc=5
-- 김연경, 코트 위 배구 여제에서 예능 대상 후보로 [포토엔HD] (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tYzYxQVozNHRCSDE2OXppM1FlQWI0LVp1MDVqZnV2WUMyUFlwb1cyN0ZKNzFWOTNvQUI2cU5nT2pxZE4xeTYxTnU5UTEyQW8xTnpfTndOSG1YczJydWdsQlBrc3NDT0Rn?oc=5
-- [S포토] 리센느 리브, '우리의 셀피' (MBC 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE44UEtLTXowdldJdlBvZ1UxTGxCeGdKaUdacFdUQ2c2cFQ3YUhDRWhVdkNBWFVSYXhVSlpGQlpQWmMzODNHcTJqa3pwOHBid3VFLUVVc3hHaV8zVXQ5UVpzYlZFNXoxWFVhRFYzUnN4dTNYS2VQ?oc=5
-- [포토S] 기안84, '믿고 보는 예능인' (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFBxaW1WazNuTGNIWTNBTy1xTVBSSkx1VjQtQTNiLUVSTlJrNS1SS3g0Rmd1N3dsalNtSTJhT2I0aVJOR2F5YVVuS3RaVHNIRzc5Q2I0cnJXQS1IajJiUjNpWmJIbWdYRUFpcFVEZnhaOUg?oc=5
-- [S포토] 함께 셀피를 남기는 '전참시' 팀 (MBC 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE9EZjRMbkZsM2tKX2FxS2RzX1JTdWY2N1hJSnRWQXdlNG4xYllFTFZCMGJtMmZSdF8xMHhnaXdMaklwYnBGcVpzLTJqMjd5QWNVRFlGZmRiZkJxTTVsNFdUM3d5aEU0NGF2d0FBME9vZDRUOFZF?oc=5
-- MBC 연예대상에 뜬 리센느 (뉴스1) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fZGtkWUtfa2t5UUF4N1p3NXphc3FTVHJCa3hxQXdvTmZxQ3R3LXJYYWdPcmRvWWcxOFM1NkdJcE9idmc0aFRSMGJXcw?oc=5
-- 2026 MBC 연예대상에 뜬 '전참시' (뉴스1) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBsYmZPRGFGb3N2UnF1bWEydHBVaHd6S2lyaXRGcmJDRE1naDBsWGdkVkJOZjdEX1hYV3kwX1NnZGVid3lBa2tIZGJ2aw?oc=5
-- [사진]리센느 미나미,'연예대상 MC 맡았어요 (Chosunbiz) https://news.google.com/rss/articles/CBMimwFBVV95cUxPT0RyckN3ZjNsdkJ2X1lxQ0hYWFRaVE9zOXJpSXFHZ0RwNElyNGNsS3h3TGVhLXZfNmQ5QlVwOUs2VGJ4UjA1WU9SRENVY1N0dGtqVFZHUG05VWVyVmJWd1FTemJvMmxtcUlYWDF3TTFkT2FpNG91SUU4X1h5SnViSjZWc1NicFhWRmVRbDR4NnNFRmo4SmRPT2E2ONIBrwFBVV95cUxQRUdWc3NiOXp0TVJIYllOZDc1UWpUYlZYZTlyZm5peno2cUFkOXlTTTlqc1IyQ2FaMmN0MGF3endadmFkZWNycW1QUkhtdk8xOFV0ai00S2ZQbWQ0dzhldUItVlhwTDd6QWpETmJFOUVsRmJVa3hSZlZIN1R1UWNSWVQ0Y2k1SDVaNFRpUFpWaHJzZEdRbGlfcnJ2THF0dmVHT2d1dDdFRkZETjlwbnpn?oc=5
-- [포토] 김원훈, MBC연예대상 줄래말래 (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE85Nkp1ODV3aF9JS0ZkMlI3U2pURTBDV1kyS1BGalNyVHgxQktGVW5jZmNYOWdLczVTWVlwMUFham8talBXdk9WYVhxZzdwbDhneWF1RFZzMVBLa2thWDB1VQ?oc=5
-- [S포토] 리센느, '완전체로 연예대상 출격' (MBC 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE5Cek82a1VsYU5ndUN5UDhaMHNYZUctX0VmY25WVHIxYVlLVzdYb0YzdzlmYVlyOGREeHA2UDU1TDBkdGZablpaWVhkaDRudWN0RWNBa2VPMzliWUsxVGlZeWFyT1o1MFQ5cHZmQlRNUHBycGFi?oc=5
-- MBC 방송연예대상 참석한 양세형 (뉴시스) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QLUxZUjBUcEpaVDFfOXRGV0kwNG5MSW5RbE9wZ3RyOEtlYnBFWUlsRmdoVW81endOX1FCVndoZnp3ckZ4TGJPMFFpRUlDNjgxcmYyNF9VVElOc0ltTHA5MnhlV2tvZw?oc=5
-- 리센느 미나미 'MBC 방송연예대상 MC 데뷔!'[엑's HD포토] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tb2xnXzJFWVdiU2FOSTRoQ1ZjeXF2UFdPLTNEZS1vcjB4VzktZTZKM3lEZnVjcXp4RVpoUmFya3FBUUN0N3dfa2pPRmt3cEkxRDZHMg?oc=5
-- [포토] 리센느, 전참시로 방송연예대상 왔어요~ (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxQYkY3eENqVEFkb09KUzd5NU5wdl9BYVdfQ2cwVG9CTTZQaFlSVk9CRy1IS0cxQkRZMG43ZG9MNWV2Yk1xd0dQUDFlYld0RDNvU1ExOXBzNXR6a2JnVEliNlpFN3lTYUI4ZWlRNlZVcDdsbmVHZzNwbjZVcEp2MVZYYlRWX3A?oc=5
-- 결혼할 사람 고를 때 ‘이것’부터…역대 최고치 찍었다 (이데일리) https://news.google.com/rss/articles/CBMigAFBVV95cUxOejF6YWJLOXNkeGFTcGkxYUpQOU9WUWlHZEVHcmhwVThJQlRlR1JJeG1ldjNCSXZBVVdIRzN5RmQxZEtfV0VXblAxQzRLZW9uc2V3SHQ2Uk43QTB5eU5ZRjdGaFRWZ0oyVGl5T1hMNDh0aWE5eFVlSmd2c2ZLcnR4Uw?oc=5
-- MBC 방송연예대상 참석한 전지적 집착 시점 팀 (뉴시스) https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xNWdMbHpGSVJyVkZqZGdYeVVBSUhCSUZPaWREMGhXSU13TkxIQ2RUbTIzazVHVDk3QmNqNEUySlpzb0d0bzA4czZHRC1hcVY5OUhkcnZwN0VIeUpTUk5oRl8xbmNvUQ?oc=5
-- [S포토] 전현무, '유력한 대상 후보' (MBC 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE8xdWN0NGZNUTV2OFI1eGlTZTBqLXhDYjh6MzdNYjBMLVZOMU5CaDQ5ZEFYWnJweHZ6UmZULV9ocDNlcmZ1VENBWTF1aVdVUzhLdktHN2hxS24xZkZDRS1iUk5lUkt1QWNWNlFwRjlDQ0xsdjIx?oc=5
-- [TD포토] 김원훈-김민경-전현무 \'2026 MBC 방송연예대상\' 출격 (티브이데일리) https://news.google.com/rss/articles/CBMia0FVX3lxTFBmZXRYdXh1R1Q2ZFBjVGhnMVJrb3lMSzlubWVUWDl2MDBsakhBaENJbThNazQyQk1jemdmT1dEWU56cWhfSmZ4R0RENHM3eDFBYjd3bUVuWWJobi1CQ21mZ2JjeDB3QWg3eTg0?oc=5
-- MBC 방송연예대상 참석한 돌싱N모솔 팀 (뉴시스) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Bd0VwS184U0JUVlh0cWdFOXhEUUNYeXliTmpuRm1KUWpORnVaa1BBWnBvSkE4V1o4TEVYXzBVRWRDYmp4dlQxUTh4eVBrYUd5V1RRUl9yRXB4VVRiVHdzRHRyY1hDUQ?oc=5
-- MBC 방송연예대상 참석한 전현무 (뉴시스) https://news.google.com/rss/articles/CBMiZkFVX3lxTE80eGlrYkpGY01QYkpGN2hleGFGaGpaTU85cEpUclVtYmZSQUpZbnJYSm14ZHViemRISW4xRzNmUjg5LTU2S29ETlRwSlJwd3ViclNIbU90bmEyQVNSLXcxMzFubE5xZw?oc=5
-- [S포토] 김원훈-김민경-전현무, '전지적 집착 시점'에서 나왔어요 (MBC 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE5sUmxpUFpscnZKRnRMTXlLVUlBeWxKZVJiR3BiM254UkJhLVFSV2J5NExmeGlETWNCVU41MkZ4QnMzeFU4MFRuMFBKVWFzX3hQT2o4MF83Q2dlblZnME1ZMGlfb1Q2SGdEU29zczh4blpqMFN5?oc=5
-- [포토] 김원훈 김민경 전현무, 방송연예대상 왔어요 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxOc2QyT0wzcHh6YV9peUhmY1NTTGh1ZU5HcTlQNzB1NVlMTUJocm9BdzBmM3ZUVXZDYlRVUkVBYjBKXzJ6VnZUSmhXTWtjazJtbTcweWlMVUJvSEZjWmpfdTFpRlZkWGhmM3QtVDJpZWs0dXR0Qm1JdjNXcWM5RUZJU1RMeVc?oc=5
-- [사진]채정안-넉살,'연예대상 영광이에요' (Chosunbiz) https://news.google.com/rss/articles/CBMimwFBVV95cUxOM1pEaUxzRllqNHRRb1lZQ1cwWjYxMHZYdUd5dTlOX19MTDFyblNob2I5Vi13U2JBNjIxbE00VUo2ZzJpTnBjYkdqYzlZMkVXWTZvMk5MNjJDaE1ZWjA1a09mMlFlNUlOZUJfV3diYWRlMlNCZ2E5SDlYcEZUTWdIXy16aW9pTGF6cW5VeEJ2X1JIemk5TTBYeWRNMNIBrwFBVV95cUxOd2tBVnNMVEt1MC1qWmpzbVdzQXJDRjBZdWY3X3lSOU9jRTlfR29zanprUTJjQldhZ28zZ1FrNFlnblA2aGdvdHVnbmtBOUFwZzhNNlVVN001QkdKazVLcENLUnNJN1pkNUtMWEtSNDZBaWR5VDN2RXJldTZLd182RWNSc2hTbmhzazlFem5qY0trZFZldkgzTEdpMHdlTTVnRGE5cEZwTW0waTZ3ay1J?oc=5
-- [HD포토] 프로미스나인 박지원, ‘순백의 메건’ (2026 MBC 방송연예대상) (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5IWngxUWtZV3dmOTVwS01sX1VtbXRONmM1c3JkbkZWWUgtRmFRYTI3M01UbXBjTlFIOEs1UVNGZzUzUGIyOFFhOEpTeHN1ZUtlNTlqNDRfdEJXUkIwMFNjZ0EzeEg1NXBkM2h0cWZVLTl0Zw?oc=5
+- 'MBC 연예대상' 참석한 스타들 (머니투데이) https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4cUlXbzFlZEtBa1JfRE50QWtkNWRNRlVaX0RJRWZzNThrYWV6VXBHWVZESUZ2ZFl6b3F0aURORTBhR3AzUTNDZmhycHJTX1FRR1hoLUxmUjI?oc=5
+- [사진]베스티 혜연-다혜,'역주행 신화에 이어 연예대상 참석' (OSEN) https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rR3VpYVB6aVFhT3E3ZWJ4NkxVRWgtb2RDQlZ5ekYxZEQ1NTJKZ3lETFdwWnJ2bUlxVFNrMWQ3M2VnLS05XzhoUjlrdnEwNEJEcUJJ?oc=5
+- 유재석 '영원한 대상후보'(mbc연예대상) [포토] (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjUTQ5SGFheTdXNTIxVnY1OEVRSWpZNUdTb2FQbFNZZ3FmQmtFSm9UaDJJd0M2V1EzZ19rR29LYlpORG1ab0ZnRUkxcmZJdzVsaXg0ZGE3RWFVRFAxN2RNYmRtazk?oc=5
+- 구자욱 'mbc연예대상에서 포토타임 갖는 308억의 사나이' [포토] (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9INnd5MFVvX3BlNjl0clotLVVWOWMzSjc4TzJsRXVodWg0TWhxYkhPX2EtS3dOdlA4UmJ3UGJRSlNIbU1kUWl4OHluNXM1NWhtMDBZSERTNGVCZ1hRTFJHd2hKMlE?oc=5
+- '환승연애4' 곽민경, 삿포로 겨울 패션도 완벽..설원 속 돋보이는 미모 (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTFAyLVBFX0oyRW9LeHVDUEN0S0JSU3hfeW9jMGdZbFcwcy01R2RKSG5pU3Nic2JCLVpDMXZDX1RCSDItV09ac1Jhb1dDNk9XUWhDb0I2dFN3ajhDMWxwdzNBSWhuNmFQbzRpbk11dkQ2Tk16UkU?oc=5
+- [HD포토] ‘전지적 집착 시점’ 팀 김원훈-김민경-전현무, ‘집착하세요~’ (2026 MBC 방송연예대상) (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5OV18wbEhRRUtZWnhsRTVkTmRmdGJBd3lmdzFpU2lUZFhjdlE1V3IzcUsxS05oeXpVNHBvcVEwSVNPWlNjS2Jrc1k1QU50Xy1od3Y0TmxwOEpIc1B0MlRWd1hGZGFHdzNzTkFUUkx3Vnh2UQ?oc=5
+- '9살 연하♥' 허경환, 결혼 발표 후 첫 공식석상..결혼·임신 축하받아[스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxNa0ZsX2Fvcll2Ul8zMXN3dHI0d1MxRDhKdWxwNE5rbmFzTWdwVy1XSHI1VUFZX1VMX09JV09OTU9kZUFJczhVMUs4ZWdHb3ZaYWdCTnYwbkRmNDM4Z2JxX1BDN0d1ZmJnWXQ0WHd0aHU1U1phcXloSW1YWHI4b3FzeA?oc=5
+- 허경환 '유레카'(mbc연예대상) [포토] (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vZHZrRG9mSmg0Qm91bERfRzJnVXB6cTFfWDlOaXNiUG13cVF2bWs1V3Z3bHN5X3UyY0E0NVB0T1NSbzh5QzMzN0V5X0FIWjNLVHhTMmRjazRFeW5qanJwOTBGVTU?oc=5
+- 'SSG' 이적 구자욱, 시상자로 연예대상 참석[★포토] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxNdGtXX3lHY0RfVVBIbDJHOGRCSk1vMkVKcVVmcWRJR3NmSVZHTkVueVVXRUxmLXoyclBSb1VMb2l1ZlVud01Tei12dDlIa3ctbFkzeERGd2llVXczUTBGWlFjaDFMZVY5MFN6cjNSVFRPeEdDSXNGM1RaYlV2cEsxWA?oc=5
+- 허간민 'MBC 연예대상' 진출[★포토] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxQdVFBbFJoSTdVWXd4eGt1NmUxQWZIbFNVYVBFSTFfRTdHbUxuX0NLYTVEU0VpbGs0SlVKcjF2Q0pTWFdRQm91ZmRIVjY0OFZodU1sMjNzcW5FSEhlUXlHbEpfQjJBLTl4LWpGTDYydlVnWU93WjM5VlpYc01aZXVvcg?oc=5
+- 혜연, 오늘은 트롯다람쥐 아닌 베스티[★포토] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxNMjZFTVdTdVQzNmtzNE9XRjNxSTI5RTVxVTI1OVhEYkVOMGV4RXVqeEN0UHZJUVowM3lMWHB0eURzS3dlY2tQVjJSazJjV01FTk42SS1fUExhaER1STdWRGNXTnlyNElsRUo0OWVyZ1FocHZSeWpRanM5X3RBRlAzRw?oc=5
+- 샤이니 민호, 명실상부 '나혼산' 비주얼담당 (mbc연예대상) [포토] (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kNkNqNHNJYzF4OGtMMGI0OE81Qi0wSTZXb09VRmFWZUtKREVWdDVwY0p2QXpBTU8zMXJTQ05ocS00UDhBSjVRbFNTOFlTQUJVQmg3X0d6VS1pZmhldjhiYnk3ejg?oc=5
+- [포토] 박지현, 훈훈하게 방송연예대상 참석 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BNWg1SXlWc2h0dVdreDY1V2gyZkpFVkFLNHV4bTRDWlhDelpzUVFOS0xOUWFLd1dzSFU3OUp0d1pxSFp3RGNTcEtLQm9KZHM?oc=5
+- 리센느 미나미, MBC 연예대상 첫 외국인 MC (스포츠한국) https://news.google.com/rss/articles/CBMicEFVX3lxTE5ERWRrSWpuSll6Qm5PWHJHclNmdnAzYjcyeVNPaWVDUEJ6REN4dHQtWjRUdXRRN29HckktWnRVd2xZQ2ttLVdNV1lsMzhRUHhIWERqTHg2YnRvNlJGeVg1SnNLMEdkMnhRNTl4UnZVZ1nSAXRBVV95cUxPZkx1WXJ5ZUtxWTRpcHZubnI3YTFRMzdiLTZ5UTc1ZWxnN2NaemxOeVNZNFNYT3Z6ekRzS3V1Mm9iTGd3cGFXNlNoeGQxaTcyaThsaHFxUmNQQk4waXNuMlJDdDJXSTdNRmI4YzIyX0xuTlNjMw?oc=5
+- 유재석 '예능 神'[엑's HD포토] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xWlNFWjRPcVdJaWpudjByTmR4UnpKTjJMWDNhMGxSRlBFMDc0blZRZ2NjcXR5NmIxTFJwNXBsekUxdGxoUm4zNklndE5qb3FMNmJNeQ?oc=5
+- [S포토] 리센느 미나미, '연예대상 MC까지 진출' (MBC 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE9oSFRSdk5QLW5UTFh5aW5KZlpsUFphQnNONjBEODBDYkREdG5LT1pIUjJ6QURNSE1ETDhwejRRTEFnYndhNjdGQW1lZm95MHhiUGw5X2w2MjdJWGZsaXBwbXdCZnhKMEZiSzVoNEJHY0dVMTlM?oc=5
+- 이민정, 딸 기내 울음에 승객 사과 "피해 죄송" (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE1STFRraGgycHFTQU5NRnZQY2I1VFVHY3dJT2dBaEVTWTVDcjBnSG1GTzQ5MXNsa0dDd2p4bm52WERiSmV6Yl80Q3d3ZkNGV0lYRnpxTExVdFlmWU5xSHE2ck8wSHEyMzJtTEE?oc=5
+- [포토] 츠키, 예능 마스코트 (매일경제) https://news.google.com/rss/articles/CBMiU0FVX3lxTE82TUs0YUVuYmJ3QVJUOVJZR3pmeUVvWUxuUGdCMk9seTNiaVgyLWZDcHJoYTJIQmJia3BlRVFqQWc5NVJ3cDVjcUhMYVBfWUhTNy00?oc=5
+- 김민 '한껏 차려입은 자연인'(mbc연예대상) [포토] (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yVGZVcWx0cHJnTXV2V0JjeEZUdnNlZVJ2SlBBcW5mcTU2dUFiN09EVEpNVUoyNXk3M1NkVHlnOGZNT1UteWxPY2RQd3BBVzlFQUFJS21YVjd3Y1lqMW5TRmdMb3Y?oc=5
+- [S포토] 구자욱, '잘생겼다' (MBC 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE1fOTlXWGpVRlgzNEZjYmU1VnVjQUlyc3dkQk9xSEN3Njk5eWIwZUwxelp5ajQ5THp6OFJMdlpEN2N5WFBsMjBMaXhnNUZWODlhMDZIWm83SlNvN2IzUXFJWFJ3dXZoYnYtdDJid3FTR1o2MEMy?oc=5
+- MBC 예능에서 빠질 수 없는 '놀면 뭐하니?'[엑's HD포토] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pd01lVVhkNVA2N3A0MjNGUS0tR09uZTVjdkNDMzRWQW9YZmRBNHRHS090Wk9HUEZCWGJUQ3YySndQNHdjQ0E0OG1ka2NYcEswZHhpUA?oc=5
+- '2026 MBC 방송연예대상' 대상 후보 누구일까? (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE1LX05RcjlhSGlNT1Bqd3V3QjVlQ0hqQ3p6VTVBeE1mRF9IRGdJal92dTBhb3hHMFp2aVBHNG81cy1PLWFPajZwM1JzOXRUTlVNQ0pFS0thM2Y4SFpoaDNad0poTWZlZlVCTkprb19R?oc=5
+- [S포토] 베스티 다혜, '내가 연예대상에 오다니' (MBC 연예대상) (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE11anhqa3ZIOGluVzdjWk54eGROSkxHZnMzMURzN0xHT1FtU0JuZ2JLUmxFTHJVcFNTOUlISEtvQ0JEZlFIUTA1dE42ZU1JdkstQ1ZiTjJHLXBOLVlNME1BVC0yMVNpOTduTUdyMXc3eG5BVHhS?oc=5
+- 미나미, ‘2026 MBC 방송연예대상’의 새로운 뮤즈 [포토엔HD] (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDR2syYVBIMU5tSVM4NDRMWUtXVnBVbW5IMDgzel9aem1HaTdEUDBydmFkenh5MVJPeTNRN2habWRfa2hDM2pyZlZkU0pBY0E5TWlqZlNyaFN6ZUZ0MzVxQjdjbkZMS2dD?oc=5
+- [포토] 장도연-전현무-미나미 '2026 MBC 방송연예대상 이끌어갈 3MC' (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtajVtVzZyTXhlZlh6WFFwU01fTkdOdnI0Y3R4S3MtRkY3LXJHN0hSQjl3Um9Ha25hZmNtbUlMejJrUDg4Q3UxQmFnZjlLRi1tNlZaVmpIM0IwdGdjQzNrZTExTi1nUQ?oc=5
+- 연예대상에서 '놀면 뭐하니?'[★포토] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxQbXI4RWhTTFVLYXVFVjc3TmNWODZMRlB1NHhfNkFOZ1F0VFd4M2c1SUZ2T1N5SE4wcGk4SWtocGE4OGZGT3JmNW1ZZ180QW9qVm9hM1hOMVgzNUNxOXBCWU1pSGdnMEZXS2dJdmNNdUFKcnM3YUhvRzVLQzVBaGlZUg?oc=5
+- [포토] 장도연 전현무 미나미, MBC 방송연예대상의 3MC (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPT0hDZjhqYV9lZUxsTjQxNWp2b29HTl9IdEkyaDFfaHJjQ24tVzB6WEdRWUZScU42c0VzekhoLXNQYlNSaElXVURMNVRlOUVobm5JVTdpNUFkbF9RMHl1dlViM1Izd05rMTNJdVB5V1lXdGpqcHJ4Tm1NdzZ5ekdlSnktRkU?oc=5
+- [HD포토] 리센느 제나, ‘신라공주 납신다 고개를 조아려라’ (2026 MBC 방송연예대상) (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1KLS1HTlFTMEJja2pHZW5xcFpzNkJyRGp2MzVwbDhfZFBlWENfQ29QUXFBZThkbFh4TzZZYVpUam5CTGZONE9CMVphd3VuWHhyTG9EUmY3MVROSU52ZTlrZHJHekZ6S3NBa3pYYTZpSEhQUQ?oc=5
+- MBC 방송연예대상 참석한 코쿤 (뉴시스) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uWGtLbW5VdFQ1NldUWjdBeGhsOS1UYVJmMTdMUk9DUW5VRDI3RjFzQnRwcjdDSnNINUl6Y2xGTC1tTG1wZzdvR090akNtaE5sQ3BUYUU4VlRPNE8wbk9IX3hsLW5zQQ?oc=5
+- MBC 방송연예대상 참석한 나혼산 팀 (뉴시스) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTMDhGX2NIbHJNcWhtdThNcGEwNElEQlhCbWs1WUlGQ0dwdTY4MmwyRXpkdWczekhKNzNfVGdpT0hnSG5ib3pmYkREcmtvTlY3akM0dnBmU0hXeDZVMGwtS1Y0ZTVKZw?oc=5

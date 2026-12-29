@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T20:10:15.737523+09:00",
+ "updated": "2026-12-29T21:08:40.295487+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 91,
+   "count": 93,
    "angles": [
     "에 좋은",
     "효능",
@@ -12,6 +12,18 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "장윤정 “건강검진서 혈당 이상”…저당 소스 챙기면서 ‘주 5일 술’ 괜...",
+     "link": "https://kormedi.com/?p=2933323",
+     "t": "2026-12-29T21:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "임신성당뇨병환자, '붙이는 혈당 측정기' 쓰니 혈당 더 자주 확인",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=103220",
+     "t": "2026-12-29T20:26:00+09:00",
+     "by": "k-health.com"
+    },
     {
      "title": "“혈당 낮아진다” 밥 먹을 때 ‘한 줌’ 곁들이면 좋은 것… 뭐야?",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901274.html",
@@ -29,18 +41,6 @@
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892390",
      "t": "2026-12-29T17:02:00+09:00",
      "by": "getnews.co.kr"
-    },
-    {
-     "title": "임신성 당뇨 산모, 붙이는 혈당 측정기 쓰니…측정 이행률 98%",
-     "link": "https://www.news1.kr/bio/welfare-medical/6402040",
-     "t": "2026-12-29T17:00:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "[건강리포트] 임신성 당뇨병, 손끝 채혈 대신 '붙이는 혈당 측정기'...\"효...",
-     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213787",
-     "t": "2026-12-29T17:00:00+09:00",
-     "by": "lcnews.co.kr"
     }
    ]
   },
@@ -85,11 +85,11 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 20,
+   "count": 19,
    "angles": [
     "효능",
-    "부작용",
     "먹는 법",
+    "부작용",
     "에 좋은"
    ],
    "items": [
@@ -329,10 +329,8 @@
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용"
-   ],
+   "count": 5,
+   "angles": [],
    "items": [
     {
      "title": "경기대 대체의학대학원 연구 팀, 국민 건강 영양조사 활용 고혈압 환자 841...",

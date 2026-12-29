@@ -1,45 +1,44 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-29 20:10 (한국 시간)
+갱신: 2026-12-29 21:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 36곳)
-   - 이광재 하남 의정보고회 30일 개최…철도·하천·교육 성과 보고 https://www.gukjenews.com/news/articleView.html?idxno=3795928
-   - 대전-전주 철도 신설 추진.. "익산역 수요 감소" 반발도 http://www.jmbc.co.kr/news/view/71014
-   - 경기 광주시, 광역교통망 확충 속도.. ‘ GTX -D·환승주차장’ 국가계획... https://sports.donga.com/region/article/all/20261229/135286574/1
-2. **부동산 호재** (언론사 16곳)
-   - 메가프로젝트 호재에도 천안·아산 미분양 ‘빨간불’ https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751079&ref=A
-   - 경기도, 1기 신도시 재정비 속도 높인다... 행정지원 강화 https://www.pointdaily.co.kr/news/articleView.html?idxno=331724
-   - 김석훈·김남국, 안산 신안1단지 재건축 초당적 협력 뜻 모아 https://www.nspna.com/news/?mode=view&newsid=842798
+1. **도로·교통·철도 호재** (언론사 37곳)
+   - [포토뉴스] 제5차 국가 철도 망 경기 철도 사업 29개 반영…후속 추진 본격... https://news-s.kr/view.html?id=L261229150834ad3a
+   - 세종 도심에 KTX 달린다…1조 3천억 고속 철도 연결선 국가계획 반영 https://www.tjb.co.kr/news05/bodo/view/id/107786
+   - (R)[아듀2026②]'수소 트램·공공기관 58곳 충청행'…기대와 숙제 남긴 ... https://www.tjb.co.kr/news05/bodo/view/id/107792
+2. **부동산 호재** (언론사 15곳)
+   - 제주시 노형동에 소규모 재건축 정비사업 추진 https://jejumbc.com/NewsArticle/881615
+   - 서울 중구 '정비사업내편즈', 올해 현안 자문등 17차례 활동 https://siminilbo.co.kr/news/newsview.php?ncode=1160306092432918
+   - 더본코리아 한신포차, 내포 신도시 '지역 특화 매장'…예산 특산물 안주... https://www.newsworks.co.kr/news/articleView.html?idxno=908523
 3. **월급·생활 속 경제** (언론사 49곳)
-   - 국세청, 2026년 귀속 연말정산 혜택 안내…청년·신혼부부·양육 가구 절... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437265
-   - “ 월급 3분의 1은 사회 환원”…이만수 야구 인생 바꾼 ‘장모 가르침’ https://www.khan.co.kr/article/202612292008015
-   - 대구 북구, 지방물가 안정관리 평가 ‘대구 유일 S등급’… 특별교부세... https://www.ksmnews.co.kr/news/view.php?idx=635342
-4. **스텔스 증세** (언론사 14곳)
+   - "9급 초임 월 300만 원" 공무원 보수 인상, 위험 수당 도↑ https://www.edaily.co.kr/News/Read?newsId=05592406645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 李 "물가연동제로 소득세 2.6조 감세 효과…강제 증세 정상화" https://www.mt.co.kr/politics/2026/12/29/2026122920375895409
+   - 李 “ 월급 쟁이 유리지갑 지켜야…직장인 스텔스 증세 이제 끝” https://www.sedaily.com/article/20132363?ref=naver
+4. **철도** (언론사 26곳)
+   - [포토뉴스] 제5차 국가 철도 망 경기 철도 사업 29개 반영…후속 추진 본격... https://news-s.kr/view.html?id=L261229150834ad3a
+   - 세종 도심에 KTX 달린다…1조 3천억 고속 철도 연결선 국가계획 반영 https://www.tjb.co.kr/news05/bodo/view/id/107786
+   - 제5차 국가 철도 망 구축계획 고시..충청 철도 망 확충 https://tjmbc.co.kr/NewsArticle/881646
+5. **스텔스 증세** (언론사 12곳)
+   - 李 “월급쟁이 유리지갑 지켜야…직장인 스텔스 증세 이제 끝” https://www.sedaily.com/article/20132363?ref=naver
    - 이 대통령 "강제 증세의 정상화…직장인 스텔스 증세는 이제 끝" https://www.news1.kr/politics/president/6402273
    - 李 대통령 “직장인 스텔스 증세 방치 못해”…소득세 물가 연동제 본격... https://www.segye.com/newsView/20261229517161?OutUrl=naver
-   - 李 "직장인 스텔스 증세 이제 끝… 물가 연동제, 재정 여력 생겨" https://www.imaeil.com/page/view/2026122916563229195
-5. **철도** (언론사 24곳)
-   - 대전-전주 철도 신설 추진.. "익산역 수요 감소" 반발도 http://www.jmbc.co.kr/news/view/71014
-   - 철도 공단, 34개 군 전용 철도 LTE-R 구축 본격 추진 https://www.redaily.co.kr/news/articleView.html?idxno=18695
-   - 경기도, 국가 철도 망 반영 결과 설명회…추미애 "도민 열정 덕분" https://www.obsnews.co.kr/news/articleView.html?idxno=1548729
-6. **직장인** (언론사 22곳)
+6. **직장인** (언론사 19곳)
+   - 李 “월급쟁이 유리지갑 지켜야…직장인 스텔스 증세 이제 끝” https://www.sedaily.com/article/20132363?ref=naver
+   - 직장인 '세금 부담' 줄인다는데…내 연봉이면 얼마나? https://news.jtbc.co.kr/article/NB12335356?influxDiv=NAVER
    - 이재명 정부 내년부터 소득세 물가 연동제 '시동', 연봉 8500만 원 직장인... https://www.businesspost.co.kr/BP?command=article_view&num=455566
-   - 이 대통령 "강제 증세의 정상화…직장인 스텔스 증세는 이제 끝" https://www.news1.kr/politics/president/6402273
-   - 李 대통령 “직장인 스텔스 증세 방치 못해”…소득세 물가 연동제 본격... https://www.segye.com/newsView/20261229517161?OutUrl=naver
-7. **공공기관** (언론사 14곳)
+7. **공공기관** (언론사 12곳)
    - 李 “공공기관 이전에 역량 집중”… 지역 형평성 문제엔 침묵 https://www.knnews.co.kr/news/articleView.php?idxno=1558679
    - [생방송 심층토론] ‘2차 공공기관 이전…전북 미래를 말한다’ 오늘 밤... https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751061&ref=A
    - 충북 북부권 빠진 공공기관 이전 거센 반발 https://www.ccdn.co.kr/news/articleView.html?idxno=1120576
-8. **소득세** (언론사 15곳)
-   - ‘연봉 8500만원’ 소득세 40만원 줄어…과세기반 더 약화 우려 https://www.hani.co.kr/arti/economy/economy_general/1294244.html
-   - 이재명 정부 내년부터 소득세 물가 연동제 '시동', 연봉 8500만 원 직장인... https://www.businesspost.co.kr/BP?command=article_view&num=455566
-   - 연봉 8500만 원, 소득세 55만 원 덜 낸다 https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000566677
-9. **코스피** (언론사 14곳)
+8. **코스피** (언론사 14곳)
+   - [공시] 12월 30일, 코스피 상장사 35개 종목 자사주 매수 신청 https://www.newstnt.com/news/articleView.html?idxno=736334
+   - “ 코스피 7764 찍어야 개미 본전” https://www.khan.co.kr/article/202612292014025
    - [증시마감] 코스피 , 개인 매수세에 5,200선 탈환…코스닥 3.27% 급등 https://www.ppss.kr/news/articleView.html?idxno=329144
-   - ‘고점 매수’ 개미들 29조 날렸다… 코스피 7764 회복돼야 ‘본전’ https://www.seoul.co.kr/news/economy/securities/2026/12/30/20261230032001?wlog_tag3=naver
-   - 코스피 1.93% 반등해 5천200선 회복…코스닥은 3.27% 급등 https://www.gokorea.kr/news/articleView.html?idxno=890902
+9. **물가** (언론사 14곳)
+   - 李 " 물가 연동제로 소득세 2.6조 감세 효과…강제 증세 정상화" https://www.mt.co.kr/politics/2026/12/29/2026122920375895409
+   - 대구 북구, 지방 물가 안정관리 평가 ‘대구 유일 S등급’… 특별교부세... https://www.ksmnews.co.kr/news/view.php?idx=635342
+   - 이재명 정부 내년부터 소득세 물가 연동제 '시동', 연봉 8500만 원 직장인... https://www.businesspost.co.kr/BP?command=article_view&num=455566
 
 ## 신청 마감 임박
-- “언젠가 배우고 싶었던 꿈, 이제는 현실로”...대구 평생교육이 시민의... (마감 2026-12-31) https://www.pressian.com/pages/articles/2026122913403853154?utm_source=naver&utm_medium=search
 - 고속도로 개통 첫 연휴, 강진 반값여행 5천8백여 명 신청 (마감 2027-01-03) https://mpmbc.co.kr/NewsArticle/1552291
 - 재외공관 68곳서 청년 77명 파견 요청… 제주도, 최대 6명 추천 (마감 2027-01-07) https://www.fnnews.com/news/202612271429385857
 - 경북대, 'AI대학' 첫 신입생 모집 … 삼성전자 채용 연계 전공도 신설 (마감 2027-01-14) https://www.mk.co.kr/article/12243599
@@ -50,33 +49,33 @@
 - 시교육청, 교육급여 수급 미 신청 자 방문 신청 지원 (마감 2027-02-28) http://www.ujeil.com/news/articleView.html?idxno=397637
 
 ## 최근 24시간 소식
-- 대구 북구, 지방 물가 안정관리 평가 ‘대구 유일 S등급’… 특별교부세... (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=635342
-- “ 월급 3분의 1은 사회 환원”…이만수 야구 인생 바꾼 ‘장모 가르침’ (khan.co.kr) https://www.khan.co.kr/article/202612292008015
-- 30일 K리그2 ‘파주’ 퇴출 논의…K리그 ‘역성장’ 기로에 (khan.co.kr) https://www.khan.co.kr/article/202612292007005
-- 대전-전주 철도 신설 추진.. "익산역 수요 감소" 반발도 (jmbc.co.kr) http://www.jmbc.co.kr/news/view/71014
-- 혼인·출산·양육 3종 패키지…국민 선정 올해 기획처 우수 정책 ‘대상... (viva100.com) https://www.viva100.com/article/20261229501173
-- 안성시, 새해부터 민원 처리 장소 달라진다.. ‘부서별 업무’ 재편 (sports.donga.com) https://sports.donga.com/region/article/all/20261229/135286478/1
-- 경기 광주시, 광역교통망 확충 속도.. ‘ GTX -D·환승주차장’ 국가계획... (sports.donga.com) https://sports.donga.com/region/article/all/20261229/135286574/1
-- 월가 큰손, IBM 매수...짐 크레이머도 "지금은 살 때" (coinreaders.com) http://coinreaders.com/281850
-- 철도 공단, 34개 군 전용 철도 LTE-R 구축 본격 추진 (redaily.co.kr) https://www.redaily.co.kr/news/articleView.html?idxno=18695
-- 대구시, 교통망 넓히고 문화·스포츠 키우고…시민 일상 체감형 정책 확... (imaeil.com) https://www.imaeil.com/page/view/2026122814594443233
-- 미국선 '합의금 35억'?…개인정보 줄줄이 털려도 회사에 소송 어려운 이... (hankyung.com) https://www.hankyung.com/article/202612298975g
-- 김원이 의원 "목포 전남대병원 건립, 국비 중심으로…목포대 의대도 여... (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202612290077
-- ‘연봉 8500만원’ 소득세 40만원 줄어…과세기반 더 약화 우려 (hani.co.kr) https://www.hani.co.kr/arti/economy/economy_general/1294244.html
-- 이재명 정부 내년부터 소득세 물가 연동제 '시동', 연봉 8500만 원 직장인... (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455566
-- 울산시, 2027년 생애주기별 지원 확대…셋째아 최대 1,500만 원 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3795912
-- [집플릭스] 2027 새해 부동산 시장 전망과 내 집 마련 전략 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4127795
-- [발표] 서울시, '한양의 수도성곽' 세계유산 등재 제도개선 미비 시 철회... (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1111181
-- 토스증권도 개인정보 유출…임직원 등 997명 정보 털렸다 (etoday.co.kr) https://www.etoday.co.kr/news/view/2666605
-- 연봉 8500만 원, 소득세 55만 원 덜 낸다 (ichannela.com) https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000566677
-- [경제직필]부자 나라 가난한 국민의 배당법 (khan.co.kr) https://www.khan.co.kr/article/202612291957015
-- 반도체에 웃은 한국 경제…내년 '9천피' 재도전 (obsnews.co.kr) https://www.obsnews.co.kr/news/articleView.html?idxno=1548721
-- 경기도, 국가 철도 망 반영 결과 설명회…추미애 "도민 열정 덕분" (obsnews.co.kr) https://www.obsnews.co.kr/news/articleView.html?idxno=1548729
-- 숙원 해결 끝내 불발…여전히 곳곳 '추가 검토' (obsnews.co.kr) https://www.obsnews.co.kr/news/articleView.html?idxno=1548728
-- [ 이슈 체크] ‘회계사‧세무사’ 본 시험 안 쳐도 자격 주던 시절…그 기... (tfmedia.co.kr) https://www.tfmedia.co.kr/news/article.html?no=210213
-- 1만 원대 스케일링… 연말 지나면 사라진다 (ichannela.com) https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000566675
-- 수원시, 철도 망 확충 넘어... 불편 줄여 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612290150
-- '콜센터 해킹'에 오뚜기·팔도·매일유업 등 식품업계 고객정보 유출 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3461752
-- 쿠바 혼란 땐 대규모 난민·中 영향력 확대 우려… 美 부담 가중 [美, 쿠... (segye.com) https://www.segye.com/newsView/20261229514721?OutUrl=naver
-- 안민석 경기도교육감, 교육장 업무 직접 수행하며 현장 중심 교육행정 ... (fieldnews.kr) http://www.fieldnews.kr/news/articleView.html?idxno=34308
-- 병원 문 열고 협력해도 보상…공공정책 급여 내년 1월 도입 (news1.kr) https://www.news1.kr/bio/welfare-medical/6402272
+- 이미 2년 밀렸는데...농업기술원 상주 이전 또 연기? (tbc.co.kr) https://www.tbc.co.kr/news/view?pno=20261215165511AE00194&id=215132
+- 전북도, AI 로봇·K푸드·해상풍력 승부수…미래 10년 메가프로젝트 가... (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=899539
+- 오늘의 운세 12월30일 수요일 띠별 운세 | 연월일시 (ilyosisa.co.kr) https://www.ilyosisa.co.kr/news/article.html?no=259837
+- 국민연금 , KB금융과 400㎾ 규모 태양광 'NPS 햇빛발전소' 건립 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7201133
+- 치료 성과가 정당한 보상으로…홍승권 심평원장의 구상 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425401
+- 트럼프, 쿠바까지 때렸다…증권가 "이란전과 다르다" [분석+] (hankyung.com) https://www.hankyung.com/article/2026122985626
+- 시흥시의회, 민생현장 간담회 33회…시민 건의 후속 논의 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=727080
+- [데일리안 오늘뉴스 종합] 조희대 탄핵심판 내달 12일 2차 준비기일, 靑... (dailian.co.kr) https://www.dailian.co.kr/news/view/1733455/?sc=Naver
+- 고양시 주교동 신청사, 경기도 투자심사 통과...원안 추진 탄력 (mygoyang.com) http://www.mygoyang.com/news/articleView.html?idxno=91904
+- [아듀! 2026] 본업 흔들리고 악재 쌓여…2금융, '가시밭길' 언제까지 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7200435
+- 한국남부발전, 4개 기관 발달장애인과 3인 1조로 겨울 나눔 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=727078
+- 함안군 직원들, 급여 자투리 모아 나눔 실천 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601902
+- KDI대학원, 9년째 한결같은 '지역사회 공헌' (goodmorningcc.com) https://www.goodmorningcc.com/news/articleView.html?idxno=458560
+- BNK경영연구원, 내년 동남권 성장률 2.7% 전망...'반도체 낙수효과' 한계 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156933
+- 정비업계·보험업계 극적 타결…시간당 공임 3.4%·도장재료비 17% 인상... (fntimes.com) https://www.fntimes.com/html/view.php?ud=2026122919315680318a55064dd1_18
+- [포토뉴스] 제5차 국가 철도 망 경기 철도 사업 29개 반영…후속 추진 본격... (news-s.kr) https://news-s.kr/view.html?id=L261229150834ad3a
+- 의령군 적극행정 우수사례 4건 선정 (gnmaeil.com) http://www.gnmaeil.com/news/articleView.html?idxno=601862
+- 中 관영매체 "中관광객, 日 대신 韓 선택"…한국인은 日 여행 1000만명 돌... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=05536646645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 대통령까지 약속했지만···대구만 '무산'된 까닭은? (dgmbc.com) https://dgmbc.com/NewsArticle/881460
+- 李 " 물가 연동제로 소득세 2.6조 감세 효과…강제 증세 정상화" (mt.co.kr) https://www.mt.co.kr/politics/2026/12/29/2026122920375895409
+- 편수 4% 늘고 지연 10배…"통합의 역설" (knn.co.kr) https://news.knn.co.kr/news/article/196436
+- 건보공단, '4대 보험 고액·상습체납자' 15,710명 명단 공개 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733729
+- 세종 도심에 KTX 달린다…1조 3천억 고속 철도 연결선 국가계획 반영 (tjb.co.kr) https://www.tjb.co.kr/news05/bodo/view/id/107786
+- 서울 미아16구역 공공 개발 무산…876가구 공급 계획 백지화 (ajunews.com) https://www.ajunews.com/view/20261229203927275
+- 금리 인상 본격화로 가계대출 이자 부담 가중 (segye.com) https://www.segye.com/newsView/20261229514698?OutUrl=naver
+- 기장군, 고유가 지원금 지급률 98% 기록…행안부 평가서 특별교부세 1억... (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612290160
+- [월드 e 브리핑] 미-쿠바 전쟁에도 '안전자산' 비트코인·금가격 하락 (obsnews.co.kr) https://www.obsnews.co.kr/news/articleView.html?idxno=1548740
+- 수원·광명 '돔구장 유치' 운명은 (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1340441
+- 서울 중구 '정비사업내편즈', 올해 현안 자문등 17차례 활동 (siminilbo.co.kr) https://siminilbo.co.kr/news/newsview.php?ncode=1160306092432918
+- 경남은행 노조, 합병 검토 중단·은행장 퇴진 촉구 (gnnews.co.kr) https://www.gnnews.co.kr/news/articleView.html?idxno=652518

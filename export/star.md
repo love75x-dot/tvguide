@@ -1,8 +1,8 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-30 05:10 (한국 시간)
+갱신: 2026-12-30 06:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - "빡빡이" 최시훈, 에일리와 이혼 발표 일주일 만에 머리 짧게 자르고 ... (기사 2건) https://news.nate.com/view/20261229n34888
-- "파격적" 김민, 신인상 받자마자 돌연 퇴장…전현무·장도연도 당황 ... (기사 7건) https://news.nate.com/view/20261229n33642
+- "파격적" 김민, 신인상 받자마자 돌연 퇴장…전현무·장도연도 당황 ... (기사 15건) https://news.nate.com/view/20261229n33642
 - [포토S] 베스티 다혜, '볼륨감 뽐내는 드레스' (기사 1건) https://news.nate.com/view/20261229n32228
 - 이민정, 딸 울고불고…기내 승객에 사과 "피해를 드려서 죄송합니다"(... (기사 3건) https://news.nate.com/view/20261229n31010
 - 고소영·임창정, 3만 관중 앞 1분 키스…28년 전 잠실서 NG 낼 수 없었던 ... (기사 1건) https://news.nate.com/view/20261229n34523
@@ -12,7 +12,6 @@
 - 가인♥조권, 17년만에 재혼 돌아온다…"누나 살아있어줘서 고마워요" [핫피... (기사 1건) https://news.nate.com/view/20261229n30022
 - [공식]김민, '나혼산' 출연료도 전액 기부…독거노인 위해 1000만원 쾌척 (기사 1건) https://news.nate.com/view/20261229n19759
 - "1억 받았다"…화사, 30분 공연 개런티 '4억설'에 이례적 초강수[공식] (기사 1건) https://news.nate.com/view/20261229n30011
-- 김원훈, 생방송서 최홍만에 주먹 가격·니킥 '술렁'…"시원하다"[MBC 연... (기사 2건) https://news.nate.com/view/20261229n34154
 - "나보다 잘 나가?" 효연, 외모 악플러에 뼈침…유리 '빨리빨리' 재촉 제... (기사 1건) https://news.nate.com/view/20261229n34263
 - [전문]31기 옥순, 영호에 재반격 "풀대출 개원 빚쟁이 우울증 멘헤라 남친... (기사 2건) https://news.nate.com/view/20261229n04276
 - "연예인 가족 세습 좀 없애라" '15년 숨긴' KCM♥방예원 첫째 딸, '연예... (기사 1건) https://news.nate.com/view/20261229n10634
@@ -21,8 +20,23 @@
 - 조인성 '세상 혼자 사는 10등신 비율'[엑's HD포토] (기사 1건) https://news.nate.com/view/20261229n28448
 - '사망설' 임옥서, 33세에 숨진 채 발견…4개월 전 팬들과 만났는데 (기사 1건) https://news.nate.com/view/20261229n15349
 - '김구라子' 그리, '4kg 감량' 확 달라졌다…전후 비교 공개 "식단 안해" (... (기사 2건) https://news.nate.com/view/20261229n34281
+- 김국희, 송혜교보다 4살 어리다고? 20대부터 '할머니 전문'이었다 (기사 1건) https://news.nate.com/view/20261229n32801
 
 ## 최근 연예 기사
+- 하하, 100만원 회식비 당첨에 대상 후보까지 ‘겹경사’ [MBC 연예대상] (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wY0ZqOU1ZNkZhcWJyeHJSS1plQ0Nuazh5ck5FOVk1NlZ6QW1rLWxFQzJnSWJ1X0w1bGptc0FyRzVvcFNzVWxXQ1VJZkxOYnROQ2g2aUU3ZzZlY1hwRG9CM04zQ3FxNkpy?oc=5
+- 송은이, 송혜교 웨이터 패션 시선강탈 “김숙이 일하러 가냐고” [MBC 연예대상] (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTFAtT3djaU5MaUpYRkEwRTJrOXlKeFYzY05JUlpQSkJxT2x2QS1USnlKT1dyRlpwUkNUc0VrUFFSQUJFMEwxUjNKM0h1Y3F5OS11aFRnVks3cmZENHVGcjk2UURiaW9McTJmZ2I2bVd6dmhCNVRXZ2VBS2RUWQ?oc=5
+- 5년 만에 드디어 나온다…‘대통령상’ 원작, 초호화 캐스팅으로 돌아온 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE10eDdXQ09BaWUxZDJzaGFoZWpKLXNxYVBSWVBvSW5tOU5peEVvaEFqUWRiNUFpbXNMS004QlZabUZGTTlwTW1qZGZaVTNuMkRYeHZ3VTRR?oc=5
+- 소문조차 안 난 'KBS 연기대상'..남궁민? 서강준? 누가 받아도 머쓱 [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE0tLTh3NWE5SDFMX2NkQWlBdzFFdmRqR3EwT2M3RUpOQTZRMkltdFlYMmVEZG9wZnBnd183YUtwbGVSOHJkV0daZjJSUUNCeWVmU290UXBrLUlCSUdaREJrWENhLVBvNGRlSEZ6NW14V0VNZWs?oc=5
+- '증조부 친일 논란' 하영의 '승산', 편성도 밀렸는데 "내년 기대작"이라니[스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMiggFBVV95cUxNR1JPdDd3bTE2YkFwYi1uUGtCZDNZQmdiVUZUN0s4RTNnV3ltc21EUllWaFdBM1d3YVQ3VW9HMkQ2U1VYdFZLc2JOOTRKNVpVQTVDcTBnM2FJd3A0VVZJajJhWng4OW9CSEZGZkw1SGs0NGtwQTJqUndjN20zWHZIOVR3?oc=5
+- "무례하다"vs"예능으로 봐" 김민, 한마디 소감 없는 신인상 수상에 '시끌' [MBC연예대상] (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPSE1nTmJ2NVhiN3owVndVQU82Wlh0blpQOU14d25aWmp6aTZjVmZ1WEo4eU8zWl96QUJyRHkyQ3d2enlwM0Z5Ykxla1A1TzZLbFpQQUdvZHFET0g0ZEJ6aW5WUk11QzNyRHRQV1Z1X3IzaUcyaEtKbFd3WXlhaEZWYnpiVm4?oc=5
+- '2026 SBS 연예대상' 오늘 밤 생방송…베스티·리센느 축하무대, 송지효·김도현 시상 (제민일보) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85MHQyODYzYVRGM25rVmxLNllnNURmUURWMGl6amwxYUUtZHdCNzE4WGo3ajZtTFk5NXp4SlJDbjlkaTNCLU9Yb0Y3SnAtQkR2UlBQc3ZLT0E1SFFiREdQV0ZOVEgxQzg?oc=5
+- 베스티 혜연, 눈부신 예쁨 (스포츠한국) https://news.google.com/rss/articles/CBMicEFVX3lxTE1CY1ZTUE1wX0tKNm5jRTcwaFZORWRxalJEaDNkT3ZtT1NZQXJ3OFlpQjk2QkZpVHBlTzFHU1VURm8yaUhiTW1jZktVc01sZWpBaVRzRktnTENpeTRSRDZCM003azFlTmpTTkw1UjNxR2LSAXRBVV95cUxNVGpaTVBNamVaZC1aZkJLcWVlOW5ZSWdoZHRjWm8zNzgyQW0zdF9Ycm9TZlRJdU1HWFRTbzR2b0RheUJBODdtUmo2dmdybGIwMkV0WFVWTkl0UzN4ZDVubnoxMHVOVDh0R3dHclcyMTRIZDRjZQ?oc=5
+- MBC 연예대상 김연경 대상 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yUkdUVVVBdXhVU2FyZkwxdkh3RW16YVZER2hNRHZqZkg4VjFiTjl4bjFxNC1uZVVFVklKc05oM3I0SWpzaDJYT1BoeTZXTTQ4ZjAydlBOTmF5emk0UjRtYkRhdW8?oc=5
+- 시청률 10% 가볍게 돌파하더니… '올해 최고 작품' 선정된 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tU1N6cXRLV1RMblJ0SXNFb09vU1FnMFY1RTlIbGFNUW0wRkNqU3F5NWY5SVhicENQcjNoNFlMbUJIYm9wS2RjcFNPZ3FwMVMyNnh1dmFR?oc=5
+- [issue&] 장애인의 일상 담아낸 예능 … 낯섦을 평범함으로 바꾸다 (중앙일보) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WbERpOWI2WEc4R3lmYUJPYjNEQWx0TzdCcGNsVDV3TFdQWFNkeWtQTlBkN1A5QzlfR3NNQllTWUlmX2V1b3RmMExUc2JjZnk0TGtjc2pB?oc=5
+- 김신영, MBC 연예대상 우수상 쾌거…故 전유성 떠올리며 '울컥' (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE9vNzJkcWg1YlBnbXhDclhYTk9vMjhKYTU2a1F4bmsxZUdvVS1mQXVzNEo5WlZDejU2SV8zd1l4NE5sUmt5TXFraHJ2RHEwOHA1RkVZRUZlZjZzMnFDQ3c4M3BtVVF6MFBacFpUQTV0NzZqYnPSAXhBVV95cUxPS2haaVZxa2N5eHJud2xCRm44ZExUQmpCbUYxR1ZJLW5DZEdOaFRJanpCQzNNelY3WVpacTg0U0M1QlBHQUc3YzlxenJlaDNVeGVSTEhzR25RM2c5R3FRREJ2MmswNUhnbmM1ZEFxYWVYQUQ0YXVZZXQ?oc=5
+- 유재석, '올해의 예능인상' 받고 눈물 고백…"'놀면 뭐하니?' 시청률 안 나와 힘들었다" (제민일보) https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1VzUwRmd2SnAwUExPRFdvTUZ0TUs1Zkk3bFltWGduaEs3ZkJPTWotYVZMRFJzQWlTcG5RV2hmMVRnNThDc1liNTloQ2lDUl9aeURVQjF6djlDaVYzYUY1T3BqNG92cGM?oc=5
+- 김연경, 올해의 예능인상 이어 대상까지…“대상은 말이 안 된다” (뉴스에듀신문) https://news.google.com/rss/articles/CBMibEFVX3lxTE5mVmVPUmYtX1pVc0JUdnhmNEZfbklzekxaSzhNV0VhWXZFVFUxM0Q0OGYyc09lb3R6VVcxdXV1bWhQQzZqeXJEalBmbHZHSUx2bGZmbk82RHVRUzNHUVIyZFNvckloVjc3UTBCcdIBcEFVX3lxTE4yUmJreGl0M2pfNnd5M2FEMFhnRDBBVWdWOTdldExmOGlzdkt6NHdid2J3S25CYVlCWUlSNmJuUXBISVJwWmdRNGdYeklKZDd0VnBCRGtpYi1zZTlCS0VWOFZTZ0hvTUZSdExZdkxjOWU?oc=5
 - 김연경, 女 운동선수 최초 MBC '연예대상'…유재석·전현무 제쳤다 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE9kV2REeE83UFhQV1BJN21yZmZ4RTEyMmw0RW9JNXNBT3RRUk5kckdBNlVXQ0d2dDJNOWlVMjdtbG9lZGJhZklxY2hNaDNFNW1oaENSX2toenVkX19wb0lqN1pqX1BqR3k0OGlBR19HY3NzYWfSAXhBVV95cUxNUjZhVXc2S2wtdE4tc0FDY0x6Nm1tSmd0andRVmtISWRPVDZQRmh5dndtODRiR2VRYXlqUTFhejlMcERlZnFoWGdXWHhsdDZpcS1CUGJvWnZuc1VkRHZIeGZsUWhQVTlNQ1pPaUw5R2h2MzlLMlBwWm0?oc=5
 - 김연경, 女 운동선수 최초 MBC 연예대상 '대상'…"말이 안 되는 순간"(종합) (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE40WTVTaEpyeTVRU05LcU9KTWdlZ1ViWmFhVTVGdS1xWV9nNzgwNjJtUFpIVHpEd0Nzdkx2TzhvSWx5eF96eWd4eF9tU21XV25EM1V5WTJ2a1hWSFFwSHFxMdIBeEFVX3lxTE56amVNUEZHZ2VaeGstTVdzUXVpNHFPdzRVazFuZlBHazhnUng1SkNGd0lQRVVUM1ZLRHBEV1V6amFZdHRtUnNmZ3kzSDN0NGRZY0IyRUFMdGJsUXo0OE5LVE5vNlVXRmZrRUZUU2w1ZTM2d2xrbWFTWQ?oc=5
 - 김연경, MBC 연예대상 '대상' 새 역사…여성 운동선수 최초 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGbXMtYnIxWDBBTzAyMmVuUzk2SENMbVBLRHBiRUQyWW0xS1RpUWgzTVN4QUFIUkRPcnh6VFJ3cEFhOFJURktkNHpfNS1ZU0hlVHNrRnhtMDlMeW11NkprMNIBeEFVX3lxTFBWNDVzcFB4bkJpSVVFUk5iXzg5OFVFeXhxeWxrNEFsSVNsTklKVTNFMmhBZy1NWHRoczNzamNTOGFIeHdMZ2hPbVNwX1pZT1RhUzRrcXFSQk9IMlVybWl0Q0lWWklJT1d1dFJhWHlvQlBDNHp4SC0zUQ?oc=5
@@ -31,6 +45,7 @@
 - 장도연, 수줍은 발걸음 (스포츠한국) https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZYTlaQUZ4OVZFQlI2b1hYaVZ0Wmx2YnFiQ3FRcUJUYTJFQ3JVNXpnVkx0OG50Vm5UV09ra3Z6TnpQOExrT0FON2RGWnRUYUh1emx1emVTWWEteVA0Vk81SWdxTWxydFRETGJjc2tpVjnSAXRBVV95cUxNNDJ5V3gwR3ktcEZkQjdaRnR1Y2pNQmpiel9XMDc4MERvSlNhbGRhSmxLVkd0Mm4zWHFLUW5SNHRCbXhINElZTWpCTTgwUE9jalc5ZldrQkFBMHd0cFl6d3NhdzE5NTFOTEFIT20xbXkzd3VxQg?oc=5
 - 김연경, ‘방송연예대상’ 반전의 대상 수상 “모든 예능인들 존경”(종합) (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlemp5T1NkWUlyTDJpd2dMTDVCYzBWOGpWTElWYUY0TndXUF9ibU1uVUVzdHhmOVpoaUpDVEtrWVRsaklLNlMtOFlEeXVuUFNZb2xRZg?oc=5
 - 김연경, 배구 이어 예능도 정상…MBC 방송연예대상 대상 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9malZoQmFqQmF5SHZKMnJKRUJ3R0FQRTZsWWw0OHh6Um9WX050UGd4YWlnbjd1NjF2QngydGZKd2FrSUl0MHgzOFVxaw?oc=5
+- "원이를 골랐어야" '삼촌' 이선민의 배신? 결국 원이와 반전의 '베스트커플상' [2026 MBC 연예대상] (라디오코리아) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmMTBSS3l2R3dCSDdIRnBDOTh4YUZhR0RTenZPMG1JeW94ZzVvTXRnMDNvcTJiaTJEaWtRZ25KOVNNVVNVRXVkX2R6UmwwSm55dHVnNlVqRFJfOW9GQUJ3QnFNNDQ?oc=5
 - 김연경, 여성 운동선수 최초 MBC 연예대상…"함께해서 행복" (연합뉴스) https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vTkVHREdIWENtVW9QakdTbTF2bThIdkJqakxzOUJfektXZEM2a1dlWFg4N0pQMkd6ODRTdm1ZR0FEY3MybWtEOW9ISUEzcGs5ZUtGSHV4U2NrcUnSAWBBVV95cUxObWlfVVYyYVNmdmtWeU9DLTdVUmlzV3V2ZUUtUS05LXV4MFJnNDZvZHctOExXUDBjQ2s3b2JNTmhNZnNCVDV3UkNVck1SSDJ1dFpTUmhuQlo4VXpJSVJROVY?oc=5
 - 드라마 ‘자백’ 전 회차 재방송 편성…다시 주목 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCVG1kcm44SUN0S2duV1RseFNJRFZTTzFuN1lFSDBwRTNqVzUtbUdMTTRKZE1sTFRWcVpwX1JjSHI5d0hYQ1pOOFRWYw?oc=5
 - 김연경, 'MBC 방송연예대상' 대상 수상 "꿈을 향해 가는 분들께 응원 드리고 파" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DMlhRbG9wNUF5U0NqWGU3TTQxc3B5SUFvLVRBbGhsQU1Wc1Q5TEk0LTY0NUhJbl9JZGloUzZxcDh0NElybVN5Nm1keTdDdGNKbW9qSUxnZC10N19tUnI5aA?oc=5
@@ -38,18 +53,3 @@
 - [영상] '디지털 콘텐츠상 수상' 효연, 셀카로도 웃음 뽑는 예능 우량주(MBC방송연예대상) (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zeUNsSzUtWTlqY0lmdGRwMjVBYTUxdF9QLUtQR2RmRUlvWXBUU09wRlJxRGNyN21jQzhDcmw2Sk80SURZbG0xZHI1ODE4dVViaTRwc0ZzS0szb2k4MzNWTQ?oc=5
 - '나혼산' 구성환, 최우수상 수상 "이주승과 같이 받는 상" (방송연예대상) (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JMmMtSXpPalE1TUJZUzdDa2dyMlMzWjkzY25iWEozMmJub3FJNW9TOVFMaXpobWxVNDFFRGV0UDZaWm1XZldjX0lXMXVaNksxRkJ6dkdERWo1OG5oZzl4LQ?oc=5
 - 기프트 원작 웹툰을 보고, 재능은 정답일까 (브런치) https://news.google.com/rss/articles/CBMiSkFVX3lxTE0tdWVPa1V3X0VsYVJTby1tTXdjZzVoMzBTRkR6bFhKUXNvbnN6NjBsQVBCeGE5ZzBhdWUtMFUwVWw3QmF0Nlg5RWtB?oc=5
-- '방송연예대상' 이소라X홍진경, 최우수상 수상 "모델로 살 수 있겠단 희망 품어" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWQW1iTUU2c3paNERjUlR4V1FUZjBtQ3BLa0VwQUx1Z0FLOXFsWmdvV1FkVV9pQ1JDTUxDOW0yRHlrckJSdzNDWk82WVVOUV92bTVibWExYU80enVpT3dMRA?oc=5
-- AI 아이돌 데뷔 예능 ‘데뷔 못하면 데이터 삭제됩니다’ 30일 공개 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2VVJlYkxRWjBuSVN0TmRCWEl0Z0NIREI3R3BuOFBQNHlhOXN0OW90QUZKQVNxUTBFeHo5NUVrWVZTSVRFaTZZd1J4dDQxYzRXc1JvMGx1ZVg5Tm11RVHSAWNBVV95cUxOQzIzNEZRTGdoNWR0azVGU3pTT0pCaW5vdWNOX0t2MDlPODQ2OWx1TzRVTDZueTJhSW9BaEkzMjZJSE13X1B1eEV1RUtWZE9BTGl0VlYySnNjWHdVT0xaNHVnZmM?oc=5
-- '신인감독' 김연경, 코트 넘어 예능까지 접수…2026 MBC 연예대상 대상 (데일리안) https://news.google.com/rss/articles/CBMiogJBVV95cUxPOG5PQmdScl9rd1UydGNYN3hxNkI3Yk0xOE9WT1NtaWZRZTBsTktveVdpSVNYYThkWXR1S1Bfa0xCb3lIZDJET0hJUFJhOEhOTml5U0FRZ2FqaDQ3cW4xMnlKZ090azV4ZWNmLTd0Q3p6SEladTVBVzcxSHMxSkpTUDJab21xXzhKaEQzSFdFeU05OEJ1VXgzX3ZGaUQxRHJBNERrUUpBbjd5aVpSek1TWU42RFdaNko2UFBTSkdDNnJHQURFNkdLaEVYUHBtbk1laUVGc3ZqcU9zZ01CTGgxZkhCYkJIaXgzUFd4SlZmZmxaSlV1emFYc0E5QktWM0E3dUFQZlZ2TWwyenVaUzhiY3hCcll1bmhJY3hoNE1HT0gtQQ?oc=5
-- 하하, '올해의 예능인상' 수상에 깜짝 "대상 후보인 거냐" (방송연예대상) (iMBC 연예) https://news.google.com/rss/articles/CBMiVEFVX3lxTE94WlRLbldXSmZfWkxidkdUc0laeEx1dkViWVh0bDJ4U091VGJXZ2prakVjc1lNSE9kSDdVemxvX00zcVg3OHVxYUdnbHJ3THRrZ2d2MQ?oc=5
-- 김연경, 연예대상 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFBkNkQwTThzODk4Wi1YVjAtZm9nUzNUdnJLVDRrZE9fcHVXTG1nNlZ5bm92U1ZkTUkxRHN6UGxwU3lGWl9WOUVIOHYwX2RwSkJRWFBveWNoMWpKY3AtZENGN3dvd0dyUkdEZ3NXUTE4clpQdw?oc=5
-- [MBC 연예대상] 김연경, '신인감독'에서 '예능 대상'으로…"함께해서 행복"(종합) (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uOUxEQ2ZQZUUyOGhGZFNpTXc1OEtvWm9wZHRTeTFxWExqMVJ0QjRZVW9UX0hKSUVlWjV0aUF4dUNyWUx5NFdvMW1ldnl4UVB3VUItbHA4cEJwcngx0gFXQVVfeXFMTjhzaUNUaTk3bmVOSHB1b2xwMDhJeXBBZTRhU3RPN0dWd09XU3JpQ21CeldQUWd3a2FQRzdZbk9FWDdmZnU4Y2daUUctNmFTamJFQVNWcmdJ?oc=5
-- ‘결혼·임신’ 허경환 겹경사…♥예비 신부 향한 세레나데? ‘있는데’ 열창 [MBC 방송연예대상] (TV리포트) https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tOWUxYlVlajlKc2I1M2w0clV3bXJCeFk0V0U4d0E3REt4U29NVnROcm02Q054Mjc3MU9WRklyazFHTGVlWnBmTDE0OTZXeWlNamR2MDNNcDhzNmQ3bVHSAWNBVV95cUxQd2o4SEVWbkh1VHBhYnphcDc4Zkd0ano2WTdGTmFTY191NWUxREVkVmlkMlNHX3FZTzY5SmlXbmNCMmNhUjN5bjZGaHNWRzViRkFva0J6Rk9tanhtczY0OTlOMVE?oc=5
-- 김연경 대상·김민 돌발 퇴장… 웃음과 눈물 오간 '2026 MBC 연예대상' [종합] (한국일보) https://news.google.com/rss/articles/CBMibkFVX3lxTFBqTGZhSUYxNG9qS3VwNGhJaTJkR0IxTEdza25VS3JiUWllQmpiWWtsb2tNc3NuTHNMYW5IYVprWHhDaDVsYXFVYjYxX29HUk9uZHNtUm0xYmxkQkNLMC14Y051QVNWaGlIbF9iRHRB0gFzQVVfeXFMTVNDRlJyNWFsdnVuN2lORzNvS3dBQktBT25WcVo1bk1UVEdQcUxraW10WUpGejJlc1N0NFhZNjFTd0NUbHVWeTVybk01UlpUZjU0T0t2UFVUZk5RZ2FvaUNHMFAtZHNZTjNfU0VQMXVDalZ4cw?oc=5
-- 김연경, 유재석 10번째 대상 막았다…18년 만에 운동선수 대상, 최초 여자 선수 역사 썼다 (제민일보) https://news.google.com/rss/articles/CBMiZkFVX3lxTE90RW5KSXotblJoX3JmbGt6NTdUaEpEWUF3YnJabXc1ZXRORGhIb0tpNElWMFo5bGVRb3JvaXBRbXZEalR6U2FOdXBfVXMtSS13T05lWWJnaER3M0dWb1V1Y0hVRmg5dw?oc=5
-- 김연경 첫 연예대상 수상, 유재석 10번째 대상 수상 막았다 (MBC 연예대상) (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Ga3lQOG5NdHhPM2RtVjBjSnlodlZ5WHdEOTVEdFlySGtmLXlYVXpCX2t1Ml9Xa1Q0blJuNl9MVUhNV000SlNnUlE5RU9hWC1mald4STJXaUZOdDBOVDlDanpvVk9hZG5M?oc=5
-- [MBC연예대상] ‘신인감독 김연경2’ 대상부터 프로그램상까지 ‘올킬’ (종합) (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jVi1OV1RmdVp2VWk3aVAwaVdObS1Fd1YxbEJCRlBKZnB2WE9FN2EtcmlraHlDemoxWXpibTg1Y0YzcTVSTl90djQwOGJKblRYaVZkM1BicEhTdjA?oc=5
-- [MBC방송연예대상] 김연경 대상 "믿기지 않아"⋯'신인감독2' 5관왕 잔치(종합) (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DYTJVb0dXVEFKNHpKRXk4d3Rua2JCVEluMDhocnctOUkzSlZUZXZEeURBdEg4WlNUWEZacHpMZkF6dmVjVnVsamxPR3pGMDQ?oc=5
-- '올해의 예능인' 유재석 "'놀뭐?' 힘든 시기에 눈물 흘리고 싶을 때 있었다" (iMBC 연예) https://news.google.com/rss/articles/CBMiVEFVX3lxTE84ekdnN1piVkNMMmFNYWhqeFBISEJVWkdQMTluZHpjZ3M4NmJ5QXprczVpUzhYdjN3bXduWmpTVDNKVUo0bDczT2xRNGNRMjRjVlp0Xw?oc=5
-- 전현무, 올해의 예능인상 받고 “다 내 잘못” 고개 숙여 (제주교통복지신문) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GWVlBcUZfcV9qRHhHaDJaUjc4am5la1JCOTZCYUhfX0tJWUlHXzZUOExReEd0cGFheVBDN3RITnJQa2ZUclJCM1NnVDJZeG1Pb1JxbmowczdNRUNfaHFfZQ?oc=5
-- "말이 안 돼" 김연경, 유재석 제치고 대상 품었다 "예능인들 존경스러워" [MBC연예대상] (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPZU1jYWNMRWh6NzdxMjdvRUxJTUpIWi1hbjlhQVdMYUtWd0F2NGhMbmZnQWNCMHRTdmlIQWlUN3NudHNnRmFMdHpDZ3RkS0Fxa05kWTZIajF2R1llbWxtWjNDVzhZdTB4OGVwTFpXSm1Cd1FQOTFjazdvOEpOdk9UMi0yZk4?oc=5

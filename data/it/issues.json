@@ -1,45 +1,45 @@
 {
- "updated": "2026-12-30T05:10:55.860608+09:00",
+ "updated": "2026-12-30T06:10:57.915999+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 71,
+   "count": 74,
    "items": [
     {
-     "title": "[단독] 12시간 전 알고도 해킹 당한 우리은행… 서비스 중단까지 40시간",
-     "link": "https://www.seoul.co.kr/news/economy/finance/2026/12/30/20261230031004?wlog_tag3=naver",
-     "t": "2026-12-30T05:05:00+09:00",
-     "by": "seoul.co.kr"
+     "title": "\"보안 믿고 맡겼는데\"…클라우드업체 잇단 해킹 에 기업들 불안",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01941766645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-30T06:06:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "클라우드 3사 줄줄이 해킹… 고객사 피해 우려",
-     "link": "https://www.seoul.co.kr/news/economy/IT/2026/12/30/20261230031003?wlog_tag3=naver",
-     "t": "2026-12-30T05:05:00+09:00",
-     "by": "seoul.co.kr"
+     "title": "구글 ‘제미나이 4’ 핵심 코드 해킹으로 유출…美 FBI 수사",
+     "link": "https://www.dt.co.kr/article/12103107?ref=naver",
+     "t": "2026-12-30T06:03:00+09:00",
+     "by": "dt.co.kr"
     },
     {
-     "title": "콜센터 서버 해킹 에… 식품업체 고객 정보 줄줄이 유출",
-     "link": "https://www.donga.com/news/Society/article/all/20261229/135287579/2",
-     "t": "2026-12-30T04:35:00+09:00",
-     "by": "donga.com"
+     "title": "[금융의 미래 ③] AI 해킹 發 뱅크런 올까…방어벽 높이는 은행들",
+     "link": "http://www.newswatch.kr/news/articleView.html?idxno=82503",
+     "t": "2026-12-30T06:00:00+09:00",
+     "by": "newswatch.kr"
     },
     {
-     "title": "구글, 해킹에 '제미나이 코드' 뺏겨…\"빅테크 첫 AI 기술 도난\"",
-     "link": "https://biz.sbs.co.kr/article_hub/20000355722?division=NAVER",
-     "t": "2026-12-30T04:31:00+09:00",
-     "by": "biz.sbs.co.kr"
+     "title": "디지털 '마스터키' 노린다…K-클라우드 도미노 해킹 비상",
+     "link": "https://www.newsis.com/view/NISX20261229_0003928300",
+     "t": "2026-12-30T06:00:00+09:00",
+     "by": "newsis.com"
     },
     {
-     "title": "구글, 해킹에 제미나이 코드 뚫렸다…빅테크 첫 AI 기술 유출",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451788",
-     "t": "2026-12-30T04:10:00+09:00",
-     "by": "einfomax.co.kr"
+     "title": "[김대호 진단] 구글 제미나이가 뚫렸다...AI 해킹 일파만파",
+     "link": "https://www.g-enews.com/view.php?ud=202612300553257385906806b77b_1",
+     "t": "2026-12-30T05:58:00+09:00",
+     "by": "g-enews.com"
     }
    ]
   },
   {
    "name": "개인정보 유출",
-   "count": 25,
+   "count": 24,
    "items": [
     {
      "title": "법무부 해킹 …39만 8000건 개인정보 유출",
@@ -75,37 +75,37 @@
   },
   {
    "name": "보안",
-   "count": 21,
+   "count": 22,
    "items": [
+    {
+     "title": "\"보안 믿고 맡겼는데\"…클라우드업체 잇단 해킹 에 기업들 불안",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01941766645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-30T06:06:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "10년 쓰는 냉장고·TV… AI 시대, 수리만큼 중요해진 ‘ 보안 AS’",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/30/FWKG7XNX2ZBWJCKDKVPIIANJLY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-30T06:02:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "‘ 보안 관리 부실 은폐’ 선관위 직원 2명 오늘 구속기로",
+     "link": "https://www.etoday.co.kr/news/view/2666543",
+     "t": "2026-12-30T06:02:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "' 보안 관리 부실 은폐' 선관위 직원 2명 구속 갈림길…오늘 영장심사",
+     "link": "https://www.news1.kr/society/court-prosecution/6401655",
+     "t": "2026-12-30T06:00:00+09:00",
+     "by": "news1.kr"
+    },
     {
      "title": "[전망 2027·AI와 보안] AI가 흔든 보안 패러다임…AI로 막고 PQC로 잠근...",
      "link": "https://www.g-enews.com/view.php?ud=202612292323238138fda4f5ab74_1",
      "t": "2026-12-30T05:00:00+09:00",
      "by": "g-enews.com"
-    },
-    {
-     "title": "AI에 뚫린 中 금융망...결제통제· 보안 투자 강화",
-     "link": "https://biz.sbs.co.kr/article_hub/20000355726?division=NAVER",
-     "t": "2026-12-30T04:47:00+09:00",
-     "by": "biz.sbs.co.kr"
-    },
-    {
-     "title": "엔키화이트햇, 40C3서 DJI 드론 보안 구조 분석 발표",
-     "link": "https://zdnet.co.kr/view/?no=20261230004757",
-     "t": "2026-12-30T01:17:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "' 보안 점수 조작' 선관위 직원들 오늘 영장실질심사",
-     "link": "https://www.ytn.co.kr/_ln/0103_202612300018531090",
-     "t": "2026-12-30T00:18:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "2026 전남일보 10대뉴스〉 수능 부정행위 등 AI 활용 보안 위협 확산",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000099480",
-     "t": "2026-12-30T00:05:00+09:00",
-     "by": "jnilbo.com"
     }
    ]
   },
@@ -113,6 +113,12 @@
    "name": "카카오",
    "count": 18,
    "items": [
+    {
+     "title": "카카오 게임 즈, '오딘Q'로 흥행 재도전 … 韓·대만·日 동시 공략",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950283.html",
+     "t": "2026-12-30T06:00:00+09:00",
+     "by": "biz.newdaily.co.kr"
+    },
     {
      "title": "카톡이 발목 잡았나…카카오 AI 비서 ‘하츠’ 뒤늦은 공개, 왜 [팩플]",
      "link": "https://www.joongang.co.kr/article/25491855",
@@ -136,12 +142,6 @@
      "link": "https://www.techm.kr/news/articleView.html?idxno=158759",
      "t": "2026-12-29T19:34:00+09:00",
      "by": "techm.kr"
-    },
-    {
-     "title": "카카오, AI 비서 ‘하츠’ 첫선…내년 상반기 정식 출시",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612290158",
-     "t": "2026-12-29T19:10:00+09:00",
-     "by": "sentv.co.kr"
     }
    ]
   },
@@ -182,38 +182,38 @@
    ]
   },
   {
-   "name": "삼성전자",
-   "count": 13,
+   "name": "구글",
+   "count": 17,
    "items": [
     {
-     "title": "[2026 결산] 삼성전자·SK하이닉스, 韓 기업사 새로 쓴 한 해…메모리가...",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=358973",
-     "t": "2026-12-29T22:54:00+09:00",
-     "by": "greened.kr"
+     "title": "구글 ‘제미나이 4’ 핵심 코드 해킹으로 유출…美 FBI 수사",
+     "link": "https://www.dt.co.kr/article/12103107?ref=naver",
+     "t": "2026-12-30T06:03:00+09:00",
+     "by": "dt.co.kr"
     },
     {
-     "title": "삼성전자, 첫 사무용 AI 에이전트 '스피카' 도입…업무 자동화 확대",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036528",
-     "t": "2026-12-29T21:16:00+09:00",
-     "by": "m-i.kr"
+     "title": "[김대호 진단] 구글 제미나이가 뚫렸다...AI 해킹 일파만파",
+     "link": "https://www.g-enews.com/view.php?ud=202612300553257385906806b77b_1",
+     "t": "2026-12-30T05:58:00+09:00",
+     "by": "g-enews.com"
     },
     {
-     "title": "“일하는 방식 송두리째 바꿔야”… 삼성전자, 업무용 AI 에이전트 ‘스...",
-     "link": "https://biz.chosun.com/it-science/ict/2026/12/29/FN5BJC6JDZGTXEJPPKU3M7374U/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-29T18:26:00+09:00",
-     "by": "biz.chosun.com"
+     "title": "구글도 뚫렸다…제미나이 AI 코드 2종 유출",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01872886645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-30T05:56:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "삼성전자, SSAFY 15기 수료… 누적 취업자 1만명 돌파",
-     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3176281",
-     "t": "2026-12-29T18:20:00+09:00",
-     "by": "ttlnews.com"
+     "title": "구글, 최신 AI 모델 2종 코드 도난…실리콘밸리 주요 AI 기업 첫 공개 사...",
+     "link": "https://www.news1.kr/world/international-economy/6402378",
+     "t": "2026-12-30T05:50:00+09:00",
+     "by": "news1.kr"
     },
     {
-     "title": "이재용 삼성전자 회장, 구직자·직장인이 꼽은 '올해의 리더' 2년 연속 ...",
-     "link": "https://www.betanews.net/article/view/beta202612290164",
-     "t": "2026-12-29T18:20:00+09:00",
-     "by": "betanews.net"
+     "title": "구글, 성탄절 해킹으로 '제미나이 4' 코드 유출…FBI 수사 착수",
+     "link": "https://www.yna.co.kr/view/AKR20261230006600091?input=1195m",
+     "t": "2026-12-30T05:43:00+09:00",
+     "by": "yna.co.kr"
     }
    ]
   }

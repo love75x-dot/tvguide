@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:10:55.860608+09:00",
+ "updated": "2026-12-30T06:10:57.915999+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -127,12 +127,18 @@
   {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 10,
+   "count": 11,
    "angles": [
-    "부작용",
-    "에 좋은"
+    "에 좋은",
+    "부작용"
    ],
    "items": [
+    {
+     "title": "혈압 낮추고 싶다면?… 아침에 실천하면 좋은 습관 6가지",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201537",
+     "t": "2026-12-30T05:40:00+09:00",
+     "by": "ggilbo.com"
+    },
     {
      "title": "혈압 오르는 겨울, 소리 없이 커지는 ‘대동맥류’ 주의",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902473.html",
@@ -156,52 +162,6 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=855839",
      "t": "2026-12-28T20:10:00+09:00",
      "by": "jemin.com"
-    },
-    {
-     "title": "\"혈압 재듯 근육 기능도 3분 만에 뚝딱\"…네이버·대웅제약도 탐낸 이곳",
-     "link": "https://www.mt.co.kr/future/2026/12/28/2026121215063744813",
-     "t": "2026-12-28T06:00:00+09:00",
-     "by": "mt.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 9,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "“칼로리 낮아 다이어트 때 딱 좋아”… 두부로 티라미수 만드는 법",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902903.html",
-     "t": "2026-12-30T04:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“사우나에서 스쿼트” 안재현 밝힌 다이어트 법… 심혈관에 부담될 수도",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902207.html",
-     "t": "2026-12-29T17:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“75㎏에서 무려 40㎏대까지 빠졌어요”···수술복 입고 다이어트 식품...",
-     "link": "https://www.khan.co.kr/article/202612291406001",
-     "t": "2026-12-29T14:06:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "[신년사 점검] [롯데건설] 조직 슬림 외친 오일근, '비용 다이어트 ' 결실",
-     "link": "https://www.topdaily.kr/articles/113674",
-     "t": "2026-12-29T13:29:00+09:00",
-     "by": "topdaily.kr"
-    },
-    {
-     "title": "\"마운자로는 원래 당뇨병약\"... '다이어트 효과'에 가려진 진짜 목적 ①",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72044",
-     "t": "2026-12-28T21:00:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -243,6 +203,46 @@
      "link": "https://www.kbsm.net/news/view.php?idx=547864",
      "t": "2026-12-29T14:18:00+09:00",
      "by": "kbsm.net"
+    }
+   ]
+  },
+  {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 8,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "“칼로리 낮아 다이어트 때 딱 좋아”… 두부로 티라미수 만드는 법",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902903.html",
+     "t": "2026-12-30T04:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“사우나에서 스쿼트” 안재현 밝힌 다이어트 법… 심혈관에 부담될 수도",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902207.html",
+     "t": "2026-12-29T17:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“75㎏에서 무려 40㎏대까지 빠졌어요”···수술복 입고 다이어트 식품...",
+     "link": "https://www.khan.co.kr/article/202612291406001",
+     "t": "2026-12-29T14:06:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "[신년사 점검] [롯데건설] 조직 슬림 외친 오일근, '비용 다이어트 ' 결실",
+     "link": "https://www.topdaily.kr/articles/113674",
+     "t": "2026-12-29T13:29:00+09:00",
+     "by": "topdaily.kr"
+    },
+    {
+     "title": "\"마운자로는 원래 당뇨병약\"... '다이어트 효과'에 가려진 진짜 목적 ①",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72044",
+     "t": "2026-12-28T21:00:00+09:00",
+     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -919,26 +919,6 @@
    ]
   },
   {
-   "name": "피로",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "[ 건강 백과] 겨울철 피로와 자극에 취약한 구안와사, 안면마비 치료의 중...",
-     "link": "https://dhnews.co.kr/news/view/1065575268361796",
-     "t": "2026-12-29T10:10:00+09:00",
-     "by": "dhnews.co.kr"
-    },
-    {
-     "title": "[이윤수의 성] 노쇠증후군, 체중감소·피로·허약감 등 3가지 이상이면...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01111926645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-27T06:10:00+09:00",
-     "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
    "name": "고구마",
    "kind": "식품·제철",
    "count": 1,
@@ -949,6 +929,22 @@
      "link": "https://kormedi.com/?p=2930292",
      "t": "2026-12-27T08:06:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "관절염",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "염증성 관절염 환자, 정맥에 '피떡' 잘 생겨… 일반인 대비 위험 2.28배 ...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72124",
+     "t": "2026-12-29T22:00:00+09:00",
+     "by": "hidoc.co.kr"
     }
    ]
   }

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-30 05:10 (한국 시간)
+갱신: 2026-12-30 06:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 79건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
 - **김장** (계절 살림, 기사 37건)
@@ -33,6 +33,7 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 음식물처리기 팔던 앳홈 '약국 화장품' 키운다 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261227010010659
 - [특집]과학수도 대전 혁신 기술, 'CES 2027' 라스베이거스 달군다 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261229010009732
 - “따뜻한 방이 좋겠지?” 겨울 꽃다발은 난방 기 열기 피해야 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=433382
 - 사랑의등불선교회, 노숙자와 장애인 52명에 방한 용품 (koreatimes.com) https://www.koreatimes.com/article/11637208?utm_source=naver
@@ -52,4 +53,3 @@
 - 바닥만 닦으면 끝? 새해 청소 때 점검할 곳 5 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72007
 - 감자칼은 '이렇게도' 써보세요…살림 고수들은 200% 활용합니다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184162
 - "김치에 설탕 넣는 건 좋은 방법 아냐"… 조우종도 "작품이다" 감탄한 이... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1757028
-- 치솟는 아파트 관리비 , …5년 새 26% 껑충 (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1340417

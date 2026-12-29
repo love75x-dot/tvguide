@@ -1,12 +1,12 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-30 05:10 (한국 시간)
+갱신: 2026-12-30 06:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 94건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법
 - **독감** (질환·증상, 기사 27건)
 - **당뇨** (질환·증상, 기사 18건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
-- **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용, 에 좋은
-- **다이어트** (운동·생활, 기사 9건) · 많이 다룬 방향: 효능
+- **혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 에 좋은, 부작용
 - **요가** (운동·생활, 기사 9건) · 많이 다룬 방향: 에 좋은, 효능
+- **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능
 - **우울증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **고혈압** (질환·증상, 기사 5건)
@@ -18,6 +18,23 @@
 - **감기** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 정관장, ’에브리타임’ 앞세워 새해 건강관리 수요 공략 (viva100.com) https://www.viva100.com/article/20261229501068
+- [굿클리닉] 무릎 아프다고 인공관절수술?…단계별 맞춤 치료가 답 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01977846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 패혈증부터 CAR-T 치료까지 집에서…FDA가 그리는 미래 의료는? (monews.co.kr) https://www.monews.co.kr/news/articleView.html?idxno=416628
+- 마운자로 원정 처방 열풍 이후…일본 의사가 본 '치료 공백' (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425368
+- 이수현 ‘300만’ 인스타 계정 폭파 예고…“ 건강 하지 않다고 느꼈다” (kormedi.com) https://kormedi.com/?p=2933491
+- “피 맑아진다” 지금 먹으면 좋은 해산물 있다… 뭐야? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902515.html
+- 감기일까 축농증일까, ‘기간’과 ‘안면 압박감’ 살펴야 (kukinews.com) https://www.kukinews.com/article/view/kuk202612300001?mtm_campaign=naver
+- "혈우병 예방 요법 진화…투여 편의성이 치료 지속성 좌우" (dailypharm.com) https://www.dailypharm.com/user/news/346258?REFERER=NP
+- 자살 예방 부터 재가임종까지…복지 안전망 확대에도 남은 숙제 [2026 헬스... (kukinews.com) https://www.kukinews.com/article/view/kuk202612290115?mtm_campaign=naver
+- 살 빼려고 맞은 위고비, 노화 속도까지 늦추나…인간 수명 연장? (etnews.com) https://www.etnews.com/20261229000434
+- 겨울방학에 챙기는 10대 딸 ‘여성 건강’… 질환 신호 놓치지 말아야 (dt.co.kr) https://www.dt.co.kr/article/12103048?ref=naver
+- 잠 못 드는 2030, 불티나게 팔리는 수면템의 진실 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=551784
+- [시니어 마음건강 처방전] 시니어는 SNS 속에서 더 외로워진다 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309300
+- 연말 최강 한파에 한랭 질환 주의…저체온증 위험 커져 (segye.com) https://www.segye.com/newsView/20261229516085?OutUrl=naver
+- "문턱 낮추고 책임은 강화" 이어지는 건강기능식품 법 개정안 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=552162
+- 암 환자 온열 치료 불확실한데 재정 투입…비급여 퇴출 검토 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01804006645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 혈압 낮추고 싶다면?… 아침에 실천하면 좋은 습관 6가지 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1201537
 - 혈압 오르는 겨울, 소리 없이 커지는 ‘대동맥류’ 주의 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902473.html
 - "인공 고관절 수술 전 빈혈부터 살펴야?"…수혈 환자 합병증 위험 높았... (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81403
 - “ 혈당 널뛰게 한다” 매일 먹는 음식에 들어가 있던 것… 정체는? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901046.html
@@ -31,20 +48,3 @@
 - "방광 과팽창 예방 기술 기대"…건국대병원 김아람 교수팀, 부착형 패치... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217613
 - 셀트리온, 자가면역질환 신약 'CT-P77' 한·미 임상 1상 IND 제출…신약... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217609
 - 작년 사망자 80%가 만성 질환 탓… 건강보험 진료비만 100조원 육박 (chosun.com) https://www.chosun.com/national/welfare-medical/2026/12/30/WHYZHWBSJ5EBBLWN3JZ3ZQZHKQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 노쇠는 ‘삶의 마지막 단계 진입구’…초고령 여성 66~86% 위험[신성식의... (joongang.co.kr) https://www.joongang.co.kr/article/25491824
-- [소비자생활] 교원그룹ㆍLG생활 건강 ㆍ이마트ㆍ쿠팡 (smarttimes.co.kr) http://www.smarttimes.co.kr/news/articleView.html?idxno=51817
-- 쥐꼬리망초 추출물 24주 섭취 시험서 모발 윤기·탄력·굵기 개선 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=73206
-- 대웅제약·서울시 ' 혈당 캐치9988' 종료…공복 혈당 참여자 93.4% " 관리 동기... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217583
-- 은행 달력은 재물운, 병원 달력은 건강…양지병원 2027 새해 달력 눈길 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217589
-- 만성 질환 진료비 97조 원 돌파…전체의 81% 차지 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261229231251Wb4
-- 새해 루테인 매일 먹었다면 이미 늦었다…예방 효과 는 '0', 기준은 '10㎎... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856116
-- ‘바르는 종합영양제’ 내세운 닥터하이퍼스, 첫 와디즈 펀딩 하루 만에... (venturesquare.net) https://www.venturesquare.net/1140851/
-- 부산 영도구, 새해부터 찾아가는 건강 관리 서비스 확대 (inews24.com) http://www.inews24.com/view/9993173
-- 김치찌개부터 프랜차이즈 메뉴까지…헬스매치, 식약처 데이터 기반 영양... (venturesquare.net) https://www.venturesquare.net/1140830/
-- “고기 줄여도 단백질 걱정 없다”…혈관 건강 까지 챙기는 ‘이 음식 ’... (kormedi.com) https://kormedi.com/?p=2932370
-- 의료 AI 건강보험 정식등재 논의…임상 가치 반영한 적정 보상 주문 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=158920
-- 콜레스테롤 낮추는 올리브오일, 하루 얼마나 먹어야 할까? (lady.khan.co.kr) https://lady.khan.co.kr/khlady.html?mode=view&artid=202612292200001&code=9
-- 염증성 관절염 환자, 정맥에 '피떡' 잘 생겨… 일반인 대비 위험 2.28배 ... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72124
-- 장윤정 “건강검진서 혈당 이상”…저당 소스 챙기면서 ‘주 5일 술’ 괜... (kormedi.com) https://kormedi.com/?p=2933323
-- "김치에 설탕 넣는 건 좋은 방법 아냐"… 조우종도 "작품이다" 감탄한 이... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1757028
-- 임신성당뇨병환자, '붙이는 혈당 측정기' 쓰니 혈당 더 자주 확인 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103220

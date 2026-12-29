@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29T22:08:38.999262+09:00",
+ "updated": "2026-12-29T23:10:49.025421+09:00",
  "car": [
   {
    "name": "자율주행",
-   "count": 45,
+   "count": 43,
    "items": [
     {
      "title": "서보스타, 국제 디지털 규범과 AI 자율주행 융합한 차세대 운송로봇 개...",
@@ -39,8 +39,14 @@
   },
   {
    "name": "로봇",
-   "count": 27,
+   "count": 28,
    "items": [
+    {
+     "title": "국제 안전표준 없는 ‘휴머노이드 로봇’…정부, ‘안전가이드’ 선제...",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026122906090408735",
+     "t": "2026-12-29T23:03:00+09:00",
+     "by": "busan.com"
+    },
     {
      "title": "강서구, 전국 최초 ‘인공지능 제설 로봇’[서울25]",
      "link": "https://www.khan.co.kr/article/202612292048025",
@@ -64,12 +70,6 @@
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011323",
      "t": "2026-12-29T18:00:00+09:00",
      "by": "asiatoday.co.kr"
-    },
-    {
-     "title": "정부, '휴머노이드 로봇 안전 가이드' 마련…국제표준보다 앞서",
-     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978935&call_from=naver_news",
-     "t": "2026-12-29T17:28:00+09:00",
-     "by": "korea.kr"
     }
    ]
   },
@@ -111,8 +111,14 @@
   },
   {
    "name": "전기차",
-   "count": 22,
+   "count": 23,
    "items": [
+    {
+     "title": "153에너지, 전기차 배터리 화재 진압 장비· 확산방지 기술 다양하게 확...",
+     "link": "https://www.hankookilbo.com/news/article/A2026122918260005053?did=NA",
+     "t": "2026-12-29T22:30:00+09:00",
+     "by": "hankookilbo.com"
+    },
     {
      "title": "전기차 배터리 0%인데도 달린다?…완전 방전에 숨겨진 비밀",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726002",
@@ -136,12 +142,6 @@
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892387",
      "t": "2026-12-29T17:44:00+09:00",
      "by": "getnews.co.kr"
-    },
-    {
-     "title": "전기차 고장부터 화재 예방까지…제주 첫 전문시설 개소",
-     "link": "https://www.jejumaeil.net/news/articleView.html?idxno=408221",
-     "t": "2026-12-29T17:18:00+09:00",
-     "by": "jejumaeil.net"
     }
    ]
   },
@@ -182,14 +182,26 @@
    ]
   },
   {
-   "name": "볼보 ES90",
-   "count": 9,
+   "name": "ES90",
+   "count": 15,
    "items": [
+    {
+     "title": "볼보, 전기 플래그십 ES90 스탠다드 서스펜션 출시⋯7673만원부터",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603281",
+     "t": "2026-12-29T22:56:00+09:00",
+     "by": "autodaily.co.kr"
+    },
     {
      "title": "볼보 ES90, 에어 서스펜션 빼고 가격↓",
      "link": "https://www.donga.com/news/Economy/article/all/20261229/135287282/2",
      "t": "2026-12-29T19:26:00+09:00",
      "by": "donga.com"
+    },
+    {
+     "title": "볼보자동차코리아, 'ES90 스탠다드 서스펜션 모델' 출시",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7201119",
+     "t": "2026-12-29T19:06:00+09:00",
+     "by": "weekly.hankooki.com"
     },
     {
      "title": "볼보, ES90 일반 서스펜션 공개…수입 전기차 3위 굳힌다",
@@ -198,22 +210,10 @@
      "by": "srtimes.kr"
     },
     {
-     "title": "볼보, ES90 스탠다드 서스펜션 모델 추가…창립 100주년 기념 할인도",
-     "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=207356",
-     "t": "2026-12-29T17:02:00+09:00",
-     "by": "sisaon.co.kr"
-    },
-    {
-     "title": "서스펜션 바꾸고 7000만원 가격대로... 볼보 ES90 선택지 확대",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322872",
-     "t": "2026-12-29T16:24:00+09:00",
-     "by": "wolyo.co.kr"
-    },
-    {
-     "title": "볼보, ES90 에어 서스펜션 빼고 가격 낮춰… 기존 대비 157만원 낮아",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004394",
-     "t": "2026-12-29T16:14:00+09:00",
-     "by": "it.chosun.com"
+     "title": "볼보차코리아, ‘ES90 스탠다드 서스펜션’ 출시 …창립 100주년 기념 300...",
+     "link": "https://www.sportsseoul.com/news/read/1659454?ref=naver",
+     "t": "2026-12-29T17:27:00+09:00",
+     "by": "sportsseoul.com"
     }
    ]
   }
@@ -221,7 +221,7 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 31,
+   "count": 30,
    "items": [
     {
      "title": "도로 경계석 들이받고 안전펜스에 '쾅'…부산서 60대 오토바이 운전자 ...",

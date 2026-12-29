@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-29T22:08:38.999262+09:00",
+ "updated": "2026-12-29T23:10:49.025421+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 77,
+   "count": 78,
    "items": [
+    {
+     "title": "카카오클라우드 해킹 피해...접속 인증번호 등 유출",
+     "link": "https://www.ytn.co.kr/_ln/0102_202612292237134359",
+     "t": "2026-12-29T22:37:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "대한의사협회 해킹 …의사 면허번호·징계 여부까지 유출",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2125178",
+     "t": "2026-12-29T22:36:00+09:00",
+     "by": "4th.kr"
+    },
     {
      "title": "오뚜기 콜센터 서버 해킹 …이용자 개인정보 1621건 유출",
      "link": "https://www.munhwa.com/article/11642105?ref=naver",
@@ -22,18 +34,6 @@
      "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=249062",
      "t": "2026-12-29T21:56:00+09:00",
      "by": "safetimes.co.kr"
-    },
-    {
-     "title": "靑 \"금융권 해킹 , 발생해도 금전 피해 없도록 할 것\"",
-     "link": "https://www.pressian.com/pages/articles/2026122916252068696?utm_source=naver&utm_medium=search",
-     "t": "2026-12-29T21:35:00+09:00",
-     "by": "pressian.com"
-    },
-    {
-     "title": "의협·의료 플랫폼 3곳 해킹 회원 정보 유출 의료계 '비상'",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000100605",
-     "t": "2026-12-29T21:33:00+09:00",
-     "by": "jnilbo.com"
     }
    ]
   },
@@ -78,6 +78,12 @@
    "count": 21,
    "items": [
     {
+     "title": "잇달은 클라우드 보안 사고...과기정통부, 주요 CSP 15곳과 간담회",
+     "link": "https://zdnet.co.kr/view/?no=20261229230440",
+     "t": "2026-12-29T23:05:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
      "title": "센스톤, OT 보안 국제표준 인증 획득...\"국내 보안솔루션 최초\"",
      "link": "https://zdnet.co.kr/view/?no=20261229221027",
      "t": "2026-12-29T22:11:00+09:00",
@@ -100,19 +106,19 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3461734",
      "t": "2026-12-29T19:18:00+09:00",
      "by": "newscj.com"
-    },
-    {
-     "title": "해킹 우려에 靑도 대응...사이버 보안 강화 속도",
-     "link": "http://www.00news.co.kr/news/articleView.html?idxno=109152",
-     "t": "2026-12-29T19:02:00+09:00",
-     "by": "00news.co.kr"
     }
    ]
   },
   {
    "name": "삼성전자",
-   "count": 16,
+   "count": 15,
    "items": [
+    {
+     "title": "[2026 결산] 삼성전자·SK하이닉스, 韓 기업사 새로 쓴 한 해…메모리가...",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=358973",
+     "t": "2026-12-29T22:54:00+09:00",
+     "by": "greened.kr"
+    },
     {
      "title": "삼성전자, 첫 사무용 AI 에이전트 '스피카' 도입…업무 자동화 확대",
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2036528",
@@ -136,12 +142,6 @@
      "link": "https://www.betanews.net/article/view/beta202612290164",
      "t": "2026-12-29T18:20:00+09:00",
      "by": "betanews.net"
-    },
-    {
-     "title": "삼성전자 DX, 사내 업무용 AI 에이전트 도입",
-     "link": "https://www.fnnews.com/news/202612291810219866",
-     "t": "2026-12-29T18:11:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },
@@ -182,38 +182,38 @@
    ]
   },
   {
-   "name": "반도체",
-   "count": 16,
+   "name": "외국인 정보",
+   "count": 8,
    "items": [
     {
-     "title": "中반도체 더 막는다더니…美,中 D램1위 블랙리스트서 뺀 이유",
-     "link": "https://www.hankyung.com/article/202612299456i",
-     "t": "2026-12-29T20:59:00+09:00",
-     "by": "hankyung.com"
+     "title": "법무부 출입국 사이트 3곳 뚫렸다…외국인 정보 39만8000건 유출",
+     "link": "https://biz.chosun.com/topics/law_firm/2026/12/29/UKDTXKWF2VCQ3KRMHWP6NL4GJI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-29T20:06:00+09:00",
+     "by": "biz.chosun.com"
     },
     {
-     "title": "BNK경영연구원, 내년 동남권 성장률 2.7% 전망...'반도체 낙수효과' 한계",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156933",
-     "t": "2026-12-29T20:56:00+09:00",
-     "by": "bizwnews.com"
+     "title": "법무부 출입국 사이트 3곳 해킹 … 외국인 정보 약 39.8만건 유출",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3461748",
+     "t": "2026-12-29T19:44:00+09:00",
+     "by": "newscj.com"
     },
     {
-     "title": "반도체 800조에 들썩인 전남광주 경제…지역경제 훈풍 불까",
-     "link": "https://www.nocutnews.co.kr/news/6628742?utm_source=naver&utm_medium=article&utm_campaign=20261229203719",
-     "t": "2026-12-29T20:38:00+09:00",
-     "by": "nocutnews.co.kr"
+     "title": "법무부 출입국 사이트 줄줄이 뚫렸다…외국인 정보 40만건 유출",
+     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612290174&t=NN",
+     "t": "2026-12-29T19:38:00+09:00",
+     "by": "wowtv.co.kr"
     },
     {
-     "title": "반도체 에 웃은 한국 경제…내년 '9천피' 재도전",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548721",
-     "t": "2026-12-29T19:56:00+09:00",
-     "by": "obsnews.co.kr"
+     "title": "법무부 출입국 홈페이지에 외부 공격…외국인 정보 39만8000건 유출",
+     "link": "https://www.ajunews.com/view/20261229193249183",
+     "t": "2026-12-29T19:36:00+09:00",
+     "by": "ajunews.com"
     },
     {
-     "title": "미국 ' 반도체 수출 규제' 압박에도…\"중국, 美 대두 70만톤 이상 구매\"",
-     "link": "https://www.mt.co.kr/world/2026/12/29/2026122918072357987",
-     "t": "2026-12-29T19:35:00+09:00",
-     "by": "mt.co.kr"
+     "title": "출입국 사이트 공격, 외국인 정보 39만건 '유출'",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=249071",
+     "t": "2026-12-29T19:20:00+09:00",
+     "by": "safetimes.co.kr"
     }
    ]
   }

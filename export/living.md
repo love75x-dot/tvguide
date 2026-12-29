@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-29 22:08 (한국 시간)
+갱신: 2026-12-29 23:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 79건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
 - **김장** (계절 살림, 기사 36건)
@@ -33,6 +33,7 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- [동네뉴스 - 스마트폰 세상보기] 대구 앞산 빨래 터공원 겨울 정원 (yeongnam.com) https://www.yeongnam.com/web/view.php?key=20261229022457689
 - [위키꿀팁] 울 니트 줄었을 때 세탁 하고 모양 잡는 법, '찬물'과 수건 6... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187481
 - 한겨울에도 예외 없다…밤잠 푹 자는 보일러 온도는? (lady.khan.co.kr) https://lady.khan.co.kr/khlady.html?mode=view&artid=202612292210001&code=14
 - 김정난, 첫 김장 배추 4포기 만에 방전…박미선 "우리 집은 100포기" 일침... (tenasia.co.kr) https://www.tenasia.co.kr/article/2026122993984
@@ -52,4 +53,3 @@
 - 단양군 청년단체, 연말 난방 취약가구에 봉사활동 전개 (breaknews.com) http://www.breaknews.com/1265195
 - 대구의료원희망나눔봉사단,취약계층 난방 연료지원 사랑의연탄나눔운동 ... (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=566361
 - 신용보증기금, 대구 동구서 연탄 나눔…가구당 300장씩 지원 (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=103786
-- 전북혁신도시 이전 공공기관, 난방 취약계층에 온기 전한다 (sjbnews.com) https://sjbnews.com/news/news.php?number=896692

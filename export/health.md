@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-29 22:08 (한국 시간)
+갱신: 2026-12-29 23:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 93건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법, 부작용
 - **독감** (질환·증상, 기사 26건)
@@ -8,7 +8,7 @@
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능
 - **혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
 - **우울증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
-- **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
+- **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **고혈압** (질환·증상, 기사 5건)
 - **단백질** (영양제, 기사 5건)
 - **대상포진** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은
@@ -18,6 +18,10 @@
 - **감기** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 새해 루테인 매일 먹었다면 이미 늦었다…예방 효과 는 '0', 기준은 '10㎎... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856116
+- ‘바르는 종합영양제’ 내세운 닥터하이퍼스, 첫 와디즈 펀딩 하루 만에... (venturesquare.net) https://www.venturesquare.net/1140851/
+- 부산 영도구, 새해부터 찾아가는 건강 관리 서비스 확대 (inews24.com) http://www.inews24.com/view/9993173
+- 김치찌개부터 프랜차이즈 메뉴까지…헬스매치, 식약처 데이터 기반 영양... (venturesquare.net) https://www.venturesquare.net/1140830/
 - “고기 줄여도 단백질 걱정 없다”…혈관 건강 까지 챙기는 ‘이 음식 ’... (kormedi.com) https://kormedi.com/?p=2932370
 - 의료 AI 건강보험 정식등재 논의…임상 가치 반영한 적정 보상 주문 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=158920
 - 콜레스테롤 낮추는 올리브오일, 하루 얼마나 먹어야 할까? (lady.khan.co.kr) https://lady.khan.co.kr/khlady.html?mode=view&artid=202612292200001&code=9
@@ -44,7 +48,3 @@
 - 자궁경부암부터 독감까지…새해 예방 접종 지원 강화 (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2323962
 - 서울아산병원, 5년간 중증 심장 질환 치료 성과 공개…‘아웃컴스북’ 첫... (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612291107579457f34b3b3f63_12
 - 국립부경대·한양대, 찢어지면 버리던 전자필름 '공동 연구 ' (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=899465
-- 쓰리에이치랩스, 병풀추출물 '이너시카' 식약처 피부 건강 이중 기능 성 ... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156947
-- 대구의료원희망나눔봉사단,취약계층난방연료지원 사랑의연탄나눔운동 ... (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=566361
-- 강북삼성병원, 임신성 당뇨병 연속 혈당 측정기 임상시험 결과 발표 (medigatenews.com) https://www.medigatenews.com/news/1388706862
-- 앱클론, 혈액암 세포치료제 임상 성공 (hankyung.com) https://www.hankyung.com/article/2026122991941

@@ -1,46 +1,42 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-29 11:10 (한국 시간)
+갱신: 2026-12-29 12:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 26곳)
-   - 광주시, 2027년 예산안 1조5482억… 복지·교통 집중 투자 https://www.discoverynews.kr/news/articleView.html?idxno=1111076
-   - 익산-평택 고속도로 와 경부 고속도로 잇는다…당진-청주 고속도로 인주∼... https://www.segye.com/newsView/20261229506422?OutUrl=naver
-   - 양산도시 철도 31일 개통…양산 북정∼부산 서면 30분 단축 https://www.segye.com/newsView/20261229506420?OutUrl=naver
-2. **부동산 호재** (언론사 16곳)
-   - 성남 삼익상대원, 재건축 통해 최고 20층 282세대 건립 https://www.arunews.com/news/articleView.html?idxno=71366
-   - 청전 시영아파트 재건축 조합 법무사 선정 입찰공고 https://www.arunews.com/news/articleView.html?idxno=71365
-   - [송·신년사] 윤병태 나주시장, 인공태양·혁신도시로 나주 대도약 https://www.newsworker.co.kr/news/articleView.html?idxno=522218
-3. **정책브리핑** (언론사 27곳)
-   - 중견기업의 글로벌 도약 이끌 10대 초격차 기술 확정 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795699&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=
-   - 산업부·노동부, 국제표준에 앞서 「휴머노이드 로봇 안전가이드」 선제 마련 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795698&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=
-   - [12.29.보도참고자료] 국민이 기증한 인체자원, 국제표준에 따라 체계적으로 관리 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795697&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 33곳)
-   - 구리시, '2026년 지방물가 안정관리 평가' 우수기관 선정…특별교부세 ... https://www.eroun.net/news/articleView.html?idxno=100834
-   - 전주시, 농식품바우처 지원금 25% 인상 http://www.jeonmin.co.kr/news/articleView.html?idxno=453045
-   - 與, 직장인 '스텔스 증세' 손질 추진…"소득세 물가연동제 도입 등 검토... https://www.newsis.com/view/NISX20261229_0003927351
-5. **코스피** (언론사 25곳)
-   - 반도체주 회복세에… 코스피 5200선 터치 [fn오전시황] https://www.fnnews.com/news/202612291105290616
-   - '롤러코스터' 장세에 개미 29조 손실… 코스피 7764 넘어야 본전 https://www.newscj.com/news/articleView.html?idxno=3461518
-   - " 코스피 7764 돼야 개인투자자 본전...고점매수에 올해 추정 손실 29조원... https://www.thepublic.kr/news/articleView.html?idxno=333547
-6. **쿠바 공습** (언론사 13곳)
-   - 산타 랠리 기대했는데…쿠바 공습·반도체 규제에 뉴욕증시 하락 https://www.thepublic.kr/news/articleView.html?idxno=333559
-   - [개장 시황] 배당락·미 쿠바 공습에도 코스피 5,200선 회복…코스닥도... https://www.businesskorea.co.kr/news/articleView.html?idxno=284834
-   - [정책리뷰] 트럼프의 쿠바 공습, 韓 경제 영향 제한적? http://www.financialreview.co.kr/news/articleView.html?idxno=47572
-7. **양산도시 철도** (언론사 13곳)
-   - 양산도시 철도 31일 개통…양산 북정∼부산 서면 30분 단축 https://www.segye.com/newsView/20261229506420?OutUrl=naver
-   - 양산도시 철도 31일 개통…북정서 부산 노포까지 55→25분 https://www.edaily.co.kr/News/Read?newsId=03188166645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 양산도시 철도 31일 개통…부산 노포~양산 북정 25분 만에 연결 https://www.etoday.co.kr/news/view/2666142
-8. **세계유산 등재** (언론사 11곳)
-   - '한양도성 수도성곽' 세계유산 등재… 주민 97%가 반대 https://view.asiae.co.kr/article/2026122909171639454
-   - 서울시, 한양의 수도성곽 세계유산 등재 철회도 검토 https://www.arunews.com/news/articleView.html?idxno=71360
-   - 한양도성 세계유산 등재 신청 철회 검토…"주민 부담이 혜택보다 크다" https://www.abcn.kr/news/articleView.html?idxno=96066
-9. **인주 염치** (언론사 10곳)
-   - 인주-염치 고속 도 31일 개통 … 충남 북부 동서축 연결망 강화 https://www.daejonilbo.com/news/articleView.html?idxno=2323803
-   - 당진~청주 고속도로 인주~염치 구간 31일 개통 …통행시간 13분→4분 https://www.etoday.co.kr/news/view/2666148
-   - 당진~청주 고속도로 인주~염치 구간 31일 개통 …통행시간 9분 단축 https://www.ajunews.com/view/20261229081756391
-10. **새해** (언론사 18곳)
-   - 숨은 환급금 찾고 출산 지원금 자동 신청 …새해 알뜰혜택 받아볼까 https://www.mk.co.kr/article/12244923
-   - 새해 첫 달부터 1.6만가구 분양…공급 늘어도 청약 양극화 여전할 듯 https://www.thepublic.kr/news/articleView.html?idxno=333566
-   - 정년연장·상속세 개편…국힘, 새해부터 매주 ‘정책 대안’ 내놓는다 https://www.sedaily.com/article/20132029?ref=naver
+1. **도로·교통·철도 호재** (언론사 38곳)
+   - 수원시, 교통·녹지·생활행정 혁신…시민 생활 편의 높여 https://news.tf.co.kr/read/national/2406485.htm
+   - 추미애 "경기도 철도 망 확충, 도민 삶 바꾸는 핵심 과제" 도민에 설명 http://www.hansbiz.co.kr/news/articleView.html?idxno=899268
+   - [아유경제_부동산] 3기 신도시 첫 입주 인천계양, S-BRT 대신 대장홍대선... http://www.areyou.co.kr/news/articleView.html?idxno=100459
+2. **부동산 호재** (언론사 18곳)
+   - 인천 계양권역 버스공영차고지 착공 …내년 9월 준공 목표 https://www.incheonilbo.com/news/articleView.html?idxno=1340367
+   - 붕괴 위험 좌원상가·영진시장, 재개발 인가…LH, 2028년 착공 목표 https://www.betanews.net/article/view/beta202612290074
+   - [아유경제_부동산] 3기 신도시 첫 입주 인천계양, S-BRT 대신 대장홍대선... http://www.areyou.co.kr/news/articleView.html?idxno=100459
+3. **월급·생활 속 경제** (언론사 44곳)
+   - 고용보험 가입 기준, ‘월 60시간 근무’→‘ 월급 80만원’으로 https://biz.chosun.com/topics/topics_social/2026/12/29/TLVVZ43FHFBY3CHVGALPAWPJ6M/?utm_source=naver&utm_medium=original&utm_campaign=biz
+   - 동결된 뉴욕주 내년 최저임금 …법 개정 통해 인상 가능성 https://www.koreadaily.com/article/20261228191358533
+   - 2027년 달라지는 제도 총정리...최저임금 1만700원·공휴일 119일 https://www.christiantoday.co.kr/news/379622
+4. **주담대 금리** (언론사 13곳)
+   - 주담대 금리 7개월 만에 꺾였지만⋯11월 은행 대출 금리 5.1% 상회 https://www.etoday.co.kr/news/view/2666195
+   - 11월 주담대 금리 4.96%…7개월 만에 ‘하락’ https://www.dailian.co.kr/news/view/1733081/?sc=Naver
+   - 주담대 금리 7개월 만에 내렸다…가계대출 금리 는 5.11%로 상승 https://www.ajunews.com/view/20261229090236557
+5. **가계대출 금리** (언론사 11곳)
+   - 주담대 금리 7개월 만에 내렸다…가계대출 금리 는 5.11%로 상승 https://www.ajunews.com/view/20261229090236557
+   - 주담대 금리 내렸는데…가계대출 금리 3년 9개월 만에 최고 https://www.metroseoul.co.kr/article/20261229500167
+   - 주담대 금리 7개월 만에 하락 … 가계대출 금리 는 5.11%로 상승 https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950139.html
+6. **코스피** (언론사 19곳)
+   - 고점에 83조 베팅한 개미… 코스피 7764 돼야 '본전' https://www.sisajournal.com/news/articleView.html?idxno=399032
+   - 개미 4700억 '사자'에 반도체 반등… 코스피 5220선 등락[장중시황] https://www.news1.kr/finance/market-exr/6401521
+   - 코스피 상승 출발...쿠바 공습·반도체 악재에도 반등 https://www.ytn.co.kr/_ln/0102_202612291205563281
+7. **이전** (언론사 16곳)
+   - 한은, 이전 반대 두 차례 전달…野, 예보 이전 방지법 발의 https://weekly.hankooki.com/news/articleView.html?idxno=7200971
+   - 민주당, 한은 반발에 "어리둥절"…이전 입법 착수 http://www.sisafocus.co.kr/news/articleView.html?idxno=369619
+   - [노현우의 인컴] 트럼프보다 금리 잘 아는 이재명…한은 이전이 시험대 https://news.einfomax.co.kr/news/articleView.html?idxno=4451698
+8. **안정관리 평가** (언론사 8곳)
+   - 계양구 지방물가 안정관리 평가 A등급… 특별교부세 5000만 원 확보 https://www.newsclaim.co.kr/news/articleView.html?idxno=3088969
+   - 창원시, 행안부 주관 '지방물가 안정관리 평가' 우수 선정 https://www.gukjenews.com/news/articleView.html?idxno=3795376
+   - 계양구, 행안부 ‘지방물가 안정관리 평가’ A등급 특교세 확보 결실 https://www.segye.com/newsView/20261229507278?OutUrl=naver
+9. **소상공인 정책금융** (언론사 8곳)
+   - 중기부, 내년 소상공인 정책금융 16.7조 신규 공급…금융 문턱 낮추고 성... https://news.mtn.co.kr/article/2026122910165396789
+   - 중기부, 내년 소상공인 정책금융 16.7조 공급…중·저신용자 지원 확대 https://www.etoday.co.kr/news/view/2666240
+   - 중기부, 내년 소상공인 정책금융 16.7조원 공급… 금융지원 문턱 낮춘다 https://www.viva100.com/article/20261229500046
 
 ## 신청 마감 임박
 - 고속도로 개통 첫 연휴, 강진 반값여행 5천8백여 명 신청 (마감 2027-01-03) https://mpmbc.co.kr/NewsArticle/1552291
@@ -48,36 +44,37 @@
 - 경북대, 'AI대학' 첫 신입생 모집 … 삼성전자 채용 연계 전공도 신설 (마감 2027-01-14) https://www.mk.co.kr/article/12243599
 - 수출 바우처 예산 2배로…역대 최대 3,137억 원·기업당 최대 2.4억 지원 (마감 2027-01-15) https://www.hellot.net/news/article.html?no=117443
 - [인천 24시] 인천시 '오메가 추적징수반' 올해 110억 징수 (마감 2027-01-29) https://www.sisajournal.com/news/articleView.html?idxno=398975
+- [부산은 오늘] 부산시·부산진구·부산동래구 (마감 2027-02-03) http://www.iminju.net/news/articleView.html?idxno=174771
 - 시교육청, 교육급여 수급 미 신청 자 방문 신청 지원 (마감 2027-02-28) http://www.ujeil.com/news/articleView.html?idxno=397637
 
 ## 최근 24시간 소식
-- “내가 팔면 오르던데”…올해도 개미들 ‘매도 징크스’ 통했나 (mk.co.kr) https://www.mk.co.kr/article/12244926
-- 대구 기업 내년 최대 화두는 'AI 전환·내수 회복' (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=518698
-- 대기업은 웃고 중소기업은 무너졌다…산업 전반에 번진 'K자형 양극화' (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=104056
-- 구리시, '2026년 지방 물가 안정관리 평가' 우수기관 선정…특별교부세 ... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=100834
-- 반도체주 회복세에… 코스피 5200선 터치 [fn오전시황] (fnnews.com) https://www.fnnews.com/news/202612291105290616
-- [내년 환율 어디로] '미스터 카오스' 트럼프를 주시하라 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451668
-- [내년 환율 어디로] 1,200원에서 1,500원대까지…평균 1,330원대 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451669
-- [내년 환율 어디로] 5천억弗 경상흑자, 시장에 남는 달러는 얼마 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451666
-- [내년 환율 어디로] 두둑한 배당금의 향방은…4월 역송금 시험대 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451667
-- 괴산 월 20만원 기본소득 앞두고…증평군, 정주 여건 7대 전략으로 대응 (jbnews.com) https://www.jbnews.com/news/articleView.html?idxno=1519049
-- 광주시, 2027년 예산안 1조5482억… 복지·교통 집중 투자 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1111076
-- 공단 약제관리실장에 최남선…이윤학 요양기관지원실로 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=82145
-- 오픈마켓 브랜드평판 2026년 12월 빅데이터…1위 쿠팡·2위 11번가·3위 ... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=639763
-- 부캉이 열풍, BTS공연 제치고 부산 핫이슈 1위 (donga.com) https://www.donga.com/news/Society/article/all/20261229/135281465/1
-- 익산-평택 고속도로 와 경부 고속도로 잇는다…당진-청주 고속도로 인주∼... (segye.com) https://www.segye.com/newsView/20261229506422?OutUrl=naver
-- 전주시, 농식품바우처 지원금 25% 인상 (jeonmin.co.kr) http://www.jeonmin.co.kr/news/articleView.html?idxno=453045
-- 알아두면 유용한 공공서비스는…은행 앱서 숨은 세금 찾고, 출산 축하금... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10982706?ref=naver
-- 전남광주 북구, '고유가 지원금 최우수'... 특교세 2억 원 확보 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=522193
-- 공공기관 지방이전 반발 확산…이재명 "머뭇거림 없이 시행" (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125124
-- 李 대통령 "아무리 막아도 할 일은 한다"…공공기관 지방 이전 정면 돌... (goodmorningcc.com) https://www.goodmorningcc.com/news/articleView.html?idxno=458503
-- [위클리오늘] 동해시, 열린시장실 전면 개편 (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=807168
-- 서울 전세 97주째 상승… 세입자 눈길 끄는 인천 '신검단 로열파크씨티... (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1076365
-- aT, 2027년 외식 트렌드 10대 키워드 발표… '가성비·단골·AI' 주목 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=331634
-- [美 쿠바공습] 서울환시 "커진 상방 리스크…연말 변동성 장세 키울라" (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451665
-- [외환] 9시 이전 마(MAR) '-0.15원' 거래…픽싱 스퀘어 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451664
-- 전남광주 남구 고향사랑기부금 217억 돌파…전년比 3배 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=762590
-- [단독] ‘신의 직장’ KIC 흔들…신입 10명 중 3명 포기, 연수생·본부장... (hankyung.com) https://www.hankyung.com/article/202612285620r
-- 4대 보험료 4146억원 밀렸다…1억원 이상 체납자만 374명 (kukinews.com) https://www.kukinews.com/article/view/kuk202612290068?mtm_campaign=naver
-- 양산도시 철도 31일 개통…양산 북정∼부산 서면 30분 단축 (segye.com) https://www.segye.com/newsView/20261229506420?OutUrl=naver
-- 코오롱글로벌, '북서울 하늘채 시그니프' 내달 분양 (arunews.com) https://www.arunews.com/news/articleView.html?idxno=71363
+- [전병협의 재난안전인문학 칼럼] 브레이크 대신 급가속 페달을 밟아도 ... (breaknews.com) http://www.breaknews.com/1264892
+- 2027년 달라지는 제도 총정리...최저임금 1만700원·공휴일 119일 (christiantoday.co.kr) https://www.christiantoday.co.kr/news/379622
+- 좌초시대가 앞당길 생명경제시대 (catholicpress.kr) http://www.catholicpress.kr/news/view.php?idx=8351
+- 우리 이어 KB도 4% 돌파…은행권, 연말 시중자금 유치 총력 (mediapen.com) https://www.mediapen.com/news/view/1147697
+- 고점에 83조 베팅한 개미… 코스피 7764 돼야 '본전' (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=399032
+- 도서지역 발전 노동자 차별 여전 공공운수노조 “정부가 나서야” (vop.co.kr) https://vop.co.kr/A00001698376.html
+- 기아, 제조 대기업 생산직 만족도 1위 … SK하이닉스·현대차 뒤이어 (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=94567
+- 대졸 취업률 전년 대비 3%p 증가 (cpbc.co.kr) https://news.cpbc.co.kr/article/1178019?division=NAVER
+- 6대 그룹 '올해 정책' 소비자 반응 살펴보니 반도체·AI엔 열광, 친환경... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612290025324605d0a8833aad_23
+- IMF 구제금융 칼바람에 쓰러진 기업, 뿔뿔이 흩어진 가족 고난 버텨냈지... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10982870?ref=naver
+- [성남시 정책 브리핑 ] 성남시, 건축 규제 완화…일조 기준·심의 문턱 낮... (nspna.com) https://www.nspna.com/news/?mode=view&newsid=842611
+- [오전시황] 코스닥 상한가, 소마젠, 파라택시스이더리움, 삼진엘앤디, 플... (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=39087
+- 구속 중에도 멈추지 않는 세비…국회의 ‘무죄추정’은 왜 특별한가 (kor.theasian.asia) http://kor.theasian.asia/archives/427755
+- [신년사] 최진식 중견련 회장, "반도체 호황 넘은 성장 토대 국가적 총... (srtimes.kr) http://www.srtimes.kr/news/articleView.html?idxno=221553
+- 한은, 이전 반대 두 차례 전달…野, 예보 이전 방지법 발의 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7200971
+- 주담대 금리 7개월 만에 꺾였지만⋯11월 은행 대출 금리 5.1% 상회 (etoday.co.kr) https://www.etoday.co.kr/news/view/2666195
+- 미국의 쿠바 공격… 한국 경제 영향은 미미 (skyedaily.com) https://m.skyedaily.com/news_view.html?ID=316927
+- 영남이공대, 쿠팡풀필먼트서비스와 취업 연계 교육 내실화 (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=761083
+- [신년사]최진식 중견련 회장 "반도체 너머 지속 가능한 성장 토대 구축... (taxtimes.co.kr) https://www.taxtimes.co.kr/news/article.html?no=278453
+- [인사] 남양주시 (newspim.com) https://www.newspim.com/news/view/20261229000589
+- 수원시, 교통·녹지·생활행정 혁신…시민 생활 편의 높여 (tf.co.kr) https://news.tf.co.kr/read/national/2406485.htm
+- 전북도약 "공공심야약국 예산 외면…민간 유통만 확대" (dailypharm.com) https://www.dailypharm.com/user/news/346244?REFERER=NP
+- 부여군, 고유가 피해 지원금 집행 평가 '가등급'… 특교세 1.5억 확보 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=522215
+- [부산은 오늘] 부산시·부산진구·부산동래구 (iminju.net) http://www.iminju.net/news/articleView.html?idxno=174771
+- [인사] 경남 창녕군 (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=449370
+- 민주당, 한은 반발에 "어리둥절"…이전 입법 착수 (sisafocus.co.kr) http://www.sisafocus.co.kr/news/articleView.html?idxno=369619
+- 개미 4700억 '사자'에 반도체 반등… 코스피 5220선 등락[장중시황] (news1.kr) https://www.news1.kr/finance/market-exr/6401521
+- [특징주] 외국인 '서진시스템·스피어', 기관 '삼성전자·지아이이노베... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=736191
+- [퇴직 연금 , 월급 이후의 삶①] 500조 쌓였지만… 연금 없는 은퇴의 역설 (ntoday.co.kr) https://www.ntoday.co.kr/news/articleView.html?idxno=132023
+- ‘규제의 상징’ 군사시설 활용… 기업 유치 적극 나선 포천시 (kyeongin.com) https://www.kyeongin.com/article/1777849

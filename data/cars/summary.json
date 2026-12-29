@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:10:56.129439+09:00",
+ "updated": "2026-12-29T12:08:36.374242+09:00",
  "hot": [
   {
    "name": "필랑트",
@@ -68,6 +68,14 @@
    ]
   },
   {
+   "name": "투싼",
+   "count": 3,
+   "prev": 1,
+   "rise": 2,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "GV70",
    "count": 3,
    "prev": 0,
@@ -80,14 +88,6 @@
    "count": 2,
    "prev": 2,
    "rise": -2,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "셀토스",
-   "count": 2,
-   "prev": 1,
-   "rise": 0,
    "moto": false,
    "why": []
   }

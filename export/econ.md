@@ -1,42 +1,42 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-29 15:08 (한국 시간)
+갱신: 2026-12-29 16:11 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 41곳)
-   - 한대희 군포시장,신분당선 반월~광교 연장 '민자사업으로 조기착공 추진... http://www.the-biz.co.kr/news/articleView.html?idxno=734298
-   - 국가 철도 망에 230조원 투입… 역대 최대 투자계획 확정 https://www.newscj.com/news/articleView.html?idxno=3461603
-   - 경기도, 포천~철원 고속도로 건설사업 예비타당성조사 통과 https://www.m-i.kr/news/articleView.html?idxno=2036376
-2. **부동산 호재** (언론사 22곳)
-   - 반포현대, 재초환 부과 시한 하루 전 이의제기 … 재건축 단지 곳곳 소... https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950229.html
-   - 한대희 군포시장,신분당선 반월~광교 연장 '민자사업으로 조기착공 추진... http://www.the-biz.co.kr/news/articleView.html?idxno=734298
-   - 대우건설, 정비사업 8조·해외 LNG 3.2조…수주 곳간 채웠다 https://www.newsis.com/view/NISX20261229_0003927773
-3. **월급·생활 속 경제** (언론사 44곳)
-   - 혼인지원금 100만원부터 4050 낀세대 연금까지…2027년 달라지는 서울생... https://biz.heraldcorp.com/article/10983134?ref=naver
-   - 소득세 과표구간 조정 추진…靑 " 월급 쟁이 유리지갑 보호"(종합) https://www.yna.co.kr/view/AKR20261229098551001?input=1195m
-   - 연봉 5000만원, 세금 19만원 ↓…소득세 구간·식대 비과세 조정안 https://news.tf.co.kr/read/ptoday/2406609.htm
-4. **포천 철원** (언론사 19곳)
-   - 경기도, 포천~철원 고속도로 건설사업 예비타당성조사 통과 https://www.m-i.kr/news/articleView.html?idxno=2036376
-   - 포천∼철원 고속도로 예타 통과…1조3305억원 투입해 2037년 개통 목표 https://www.mediafine.co.kr/news/articleView.html?idxno=97656
-   - 포천~철원 50분 거리가 15분으로…16년 숙원 고속도로 예타 통과 https://www.fnnews.com/news/202612291435075755
-5. **철도** (언론사 24곳)
-   - 국가 철도 망에 230조원 투입… 역대 최대 투자계획 확정 https://www.newscj.com/news/articleView.html?idxno=3461603
-   - 세종 도심~고속 철도 망 연결 확정…국비 1조 3146억 투입 https://www.newspim.com/news/view/20261229000834
-   - [아듀 2026] ④인천 철도 망 확충 '청신호'…교통 혁신 발판 마련 https://news.skbroadband.com/news/articleView.html?idxno=247220
-6. **소득세** (언론사 23곳)
-   - 靑, 직장인 '스텔스 증세' 손본다…소득세 과표구간·식대 비과세 '상향... https://www.mediapen.com/news/view/1147730
-   - 소득세 과표구간 조정 추진…靑 "월급쟁이 유리지갑 보호"(종합) https://www.yna.co.kr/view/AKR20261229098551001?input=1195m
-   - 연봉 5000만원, 세금 19만원 ↓…소득세 구간·식대 비과세 조정안 https://news.tf.co.kr/read/ptoday/2406609.htm
-7. **직장인** (언론사 17곳)
-   - 靑, 직장인 '스텔스 증세' 손본다…소득세 과표구간·식대 비과세 '상향... https://www.mediapen.com/news/view/1147730
-   - 직장인 ‘스텔스 증세’ 손본다… 소득세 물가 연동제 추진에 2.6조 감세 https://www.metroseoul.co.kr/article/20261229500695
-   - 직장인 '스텔스 증세' 손질…연봉 5천이면 세금 10만 원 감소 https://www.obsnews.co.kr/news/articleView.html?idxno=1548673
-8. **쿠바 공습** (언론사 7곳)
-   - “트럼프가 또”…이란 이어 쿠바 공습에 日 엔화 추락 [머니+] https://www.ekn.kr/web/view.php?key=20261229029579210
-   - 코스피 , 쿠바 공습·배당락에도 반등...5,200선 회복 https://www.ytn.co.kr/_ln/0102_202612291433565765
-   - 미국 쿠바 공습에 방산 ETF 급등세…상승률 1·2위 http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005994087
-9. **244건 적발** (언론사 7곳)
-   - 정비사업 조합 위법행위 244건 적발…수사의뢰 38건 https://www.news1.kr/realestate/general/6401704
-   - 정비조합 15곳서 위법 244건 적발…공사비 37% 뛰어도 검증은 '뒷전' https://www.pinpointnews.co.kr/news/articleView.html?idxno=518794
-   - 재건축 · 재개발 사업장 15곳서 위법행위 244건 적발…38건 수사 의뢰 https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065590060468646
+1. **도로·교통·철도 호재** (언론사 48곳)
+   - 정명근 화성특례시장, 철도 망 확충 의지 강조…국가 철도 망 계획안에 9개... http://www.paxetv.com/news/articleView.html?idxno=290543
+   - 경기도 철도 사업 44개 시동…추미애 지사 "신속한 철도 ·엄정한 감리" https://news.tf.co.kr/read/national/2406697.htm
+   - 신현녀 용인시의원, 광역철도 연계 교통정책 토론회 개최 https://www.discoverynews.kr/news/articleView.html?idxno=1111136
+2. **부동산 호재** (언론사 18곳)
+   - '또 3일 컷' 마천2구역 재개발 조합설립인가 https://www.arunews.com/news/articleView.html?idxno=71413
+   - 예산외 지출·업추비 누락…정비사업장 위반사항 적발 http://www.yonhapnewstv.co.kr/news/AKR20261229160909Dbl
+   - 한양1차아파트 재건축 조합 정비기반시설(도로) 용역업체 선정 입찰공고 https://www.arunews.com/news/articleView.html?idxno=71412
+3. **월급·생활 속 경제** (언론사 39곳)
+   - 연봉 5천 직장인, 연 19만원 절세…靑 "월급쟁이 유리지갑 보호" https://www.etoday.co.kr/news/view/2666490
+   - 직장 그만두자 한 달 생활비 159만 원…은퇴한 사람들이 가장 먼저 줄인... https://www.wikitree.co.kr/articles/1186180
+   - '혼인 지원금' 100만원·'낀세대 연금' 신설…새해 달라지는 서울 http://www.inews24.com/view/9993101
+4. **포천 철원** (언론사 17곳)
+   - 포천~철원 고속도로 예타 통과…총사업비·구상연도·소요시간 ‘양측 ... https://www.viva100.com/article/20261229500966
+   - 포천~철원 고속도로 16년 만에 예타 통과…50분 거리 15분으로 https://www.nocutnews.co.kr/news/6628570?utm_source=naver&utm_medium=article&utm_campaign=20261229155616
+   - 우상호 강원지사 "포천∼철원 고속도로 , 꼭 하겠다고 마음먹은 1호 사업... https://news.sbs.co.kr/news/endPage.do?news_id=N1008914776&plink=ORI&cooper=NAVER
+5. **식대 비과세** (언론사 16곳)
+   - [속보]직장인 소득세 부담 줄인다…과표구간 상향·식대 비과세 월 25만... https://www.ikbc.co.kr/article/view/kbc202612290057
+   - 직장인 소득세 과표 조정·식대 비과세 확대 https://www.newsgn.com/news/articleView.html?idxno=593546
+   - 청와대, ‘월급방위대’ 1호 발표... 소득세 과표 상향·식대 비과세 월... https://kookbang.dema.mil.kr/newsWeb/20261229/4/ATCE_CTGR_0030010000/view.do
+6. **소득세** (언론사 27곳)
+   - 정부, 소득세 과표 조정 추진…연봉 5000만원 10만원 절세 http://www.hansbiz.co.kr/news/articleView.html?idxno=899437
+   - '월급쟁이' 소득세 과표 손질…5000만원 연봉자 '19만원' 절감 수준 http://www.newstomato.com/ReadNews.aspx?no=1325686&inflow=N
+   - 정부, 2년마다 소득세 과표구간 조정 추진... '스텔스 증세' 막는다 https://www.hankookilbo.com/news/article/A2026122912350005219?did=NA
+7. **국민연금 공단** (언론사 12곳)
+   - KB금융, 국민연금 공단 'NPS 햇빛발전소' 건립에 3억 지원 http://www.whitepaper.co.kr/news/articleView.html?idxno=270161
+   - KB금융, 건립 지원한 국민연금 공단 'NPS 햇빛발전소' 준공 https://www.newsis.com/view/NISX20261229_0003927966
+   - KB금융, 국민연금 공단 옥상에 태양광 발전소 준공…지역사회 환원 https://www.dt.co.kr/article/12103015?ref=naver
+8. **코스피** (언론사 23곳)
+   - [마켓펄스] '개미의 힘'… 코스피 , 배당락 부담에도 2% 가까이 상승 https://www.ntoday.co.kr/news/articleView.html?idxno=132041
+   - 코스피 , 쿠바 공습·배당락 부담 딛고 '5200선 탈환'…코스닥 3.27%↑ http://www.newsprime.co.kr/news/article.html?no=761158
+   - 삼전닉스 약진에...외국인·기관 '팔자'에도 코스피 5200선 탈환 https://www.financialpost.co.kr/news/articleView.html?idxno=309366
+9. **철도** (언론사 17곳)
+   - 경기도 철도 사업 44개 시동…추미애 지사 "신속한 철도 ·엄정한 감리" https://news.tf.co.kr/read/national/2406697.htm
+   - 정명근 화성특례시장, 철도 망 확충 의지 강조…국가 철도 망 계획안에 9개... http://www.paxetv.com/news/articleView.html?idxno=290543
+   - 군 전용 철도 34개 노선 에 LTE-R 구축… 철도 공단 사업 본격화 https://www.gukjenews.com/news/articleView.html?idxno=3795672
 
 ## 신청 마감 임박
 - 고속도로 개통 첫 연휴, 강진 반값여행 5천8백여 명 신청 (마감 2027-01-03) https://mpmbc.co.kr/NewsArticle/1552291
@@ -48,36 +48,36 @@
 - [인천 24시] 인천시 '오메가 추적징수반' 올해 110억 징수 (마감 2027-01-29) https://www.sisajournal.com/news/articleView.html?idxno=398975
 - "전 국민 15만 원 설날 지원금 ? 사실은…" 진짜 주는 지역 10곳 (마감 2027-02-05) https://www.gukjenews.com/news/articleView.html?idxno=3795542
 - 시교육청, 교육급여 수급 미 신청 자 방문 신청 지원 (마감 2027-02-28) http://www.ujeil.com/news/articleView.html?idxno=397637
-- 위례과천선 3조4175억…사업자 선정 착수 (마감 2027-04-27) https://www.newsis.com/view/NISX20261229_0003927496
+- 과천시, 위례과천선 정거장 3곳 반영 (마감 2027-04-27) https://www.sentv.co.kr/article/view/sentv202612290067
 
 ## 최근 24시간 소식
-- 혼인 지원금 100만원부터 4050 낀세대 연금까지…2027년 달라지는 서울생... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10983134?ref=naver
-- 종부세·대출 '실거주' 중심 재편…새해 달라지는 부동산 제도 (newstomato.com) http://www.newstomato.com/ReadNews.aspx?no=1325675&inflow=N
-- 동남권 경제 '제조업 훈풍·건설업 한파'···성장률 2.7% 전망 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1439788
-- 주담대 금리 ‘찔끔’ 하락했지만…가계대출 금리 고공행진 (mk.co.kr) https://www.mk.co.kr/article/12245048
-- 美 경기 둔화 조짐에 고개 드는 금리 인하론…씨티·골드만 "내년 인하... (ajunews.com) https://www.ajunews.com/view/20261229144459954
-- 靑, 직장인 '스텔스 증세' 손본다…소득세 과표구간·식대 비과세 '상향... (mediapen.com) https://www.mediapen.com/news/view/1147730
-- 한대희 군포시장,신분당선 반월~광교 연장 '민자사업으로 조기착공 추진... (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=734298
-- 국가 철도 망에 230조원 투입… 역대 최대 투자계획 확정 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3461603
-- 규제지역 확대에 내 집 마련 문턱 높아져… 수도권 비규제지역 분양시장... (edu.donga.com) https://edu.donga.com/news/articleView.html?idxno=114703
-- 경기도, 포천~철원 고속도로 건설사업 예비타당성조사 통과 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2036376
-- 첫 통합돌봄 5개년 청사진…전문가 "분절된 돌봄체계 개편은 숙제" (1conomynews.co.kr) https://www.1conomynews.co.kr/news/articleView.html?idxno=52406
-- "김태한 행장 사퇴"…경남은행 합병 갈등 격화 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125139
-- 오뚜기, 위탁업체 해킹에 개인정보 1621건 유출 (newsprime.co.kr) http://www.newsprime.co.kr/news/article.html?no=761144
-- 강유정 "한중 문화교류는 섬세하게 접근"…민관 TF 출범 (hankyung.com) https://www.hankyung.com/article/202612297989i
-- 경기 광주시, 내년 상반기 지역사회서비스 투자사업 500명 모집 (viva100.com) https://www.viva100.com/article/20261229500827
-- 국토부, 조합 15곳서 244건 위반사항 적발 (arunews.com) https://www.arunews.com/news/articleView.html?idxno=71407
-- [기업·소상공인·가계 악소리] 저축 끈 놓지 않았지만…버티는 가계도... (ajunews.com) https://www.ajunews.com/view/20261229143049874
-- 아르헨티나 소고기 소비량, 치솟는 가격에 2000년대 들어 최저치 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261229010011260
-- "경제·안보 묶은 대미 TF 꾸려야"…미중 경쟁·중동 위기 대응 (ftoday.co.kr) http://www.ftoday.co.kr/news/articleView.html?idxno=373103
-- 행복청, '연결을 넘어 상생'... 세종~공주 광역 BRT 운영 협약 체결 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=522235
-- 세종 도심~고속 철도 망 연결 확정…국비 1조 3146억 투입 (newspim.com) https://www.newspim.com/news/view/20261229000834
-- 5년 전 5억 빌린 영끌족, 월 72만원 더 내는데…갈아타기도 막혔다 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=358925
-- 소득세 과표구간 조정 추진…靑 "월급쟁이 유리지갑 보호"(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261229098551001?input=1195m
-- 내년부터 월 보수 80만원 넘으면 고용보험 가입… 보험료율도 인상 (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2323875
-- [수원시 소식] 내년 49개 기관서 돌봄서비스 제공·수원시 장안·팔달·... (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=908443
-- 장동혁 "이재명, 부동산 공약부터 답하라 … 한준호 임명도 '폭력적 지... (newdaily.co.kr) https://www.newdaily.co.kr/site/data/html/2026/12/29/2026122950230.html
-- 연봉 5000만원, 세금 19만원 ↓…소득세 구간·식대 비과세 조정안 (tf.co.kr) https://news.tf.co.kr/read/ptoday/2406609.htm
-- [아듀 2026] ④인천 철도 망 확충 '청신호'…교통 혁신 발판 마련 (skbroadband.com) https://news.skbroadband.com/news/articleView.html?idxno=247220
-- 국내 철도 기업 12곳, 필리핀 수출 계약 성사…코레일 가교 역할 '톡톡' (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1439789
-- 부산시, 올해 시정 핵심성과 베스트 12 선정 (skbroadband.com) https://news.skbroadband.com/news/articleView.html?idxno=247195
+- 한미사이언스 브랜드 ADESII ·텐텐, K-브랜드 정부인증 (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=103769
+- BNK경영연구원 "내년 동남권 경제 2.7% 성장…조선·기계가 견인" (srtimes.kr) http://www.srtimes.kr/news/articleView.html?idxno=221579
+- 예산외 지출·업추비 누락…정비사업장 위반사항 적발 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261229160909Dbl
+- 관리비 빼고도 월세 97만 원…서울 직장인들 주거비 부담 커졌다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185479
+- 11월 은행 대출 금리 4.83%로 상승…중소기업 4.94%·가계 5.11% (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1439839
+- 연봉 5천 직장인, 연 19만원 절세…靑 "월급쟁이 유리지갑 보호" (etoday.co.kr) https://www.etoday.co.kr/news/view/2666490
+- [마켓펄스] '개미의 힘'… 코스피 , 배당락 부담에도 2% 가까이 상승 (ntoday.co.kr) https://www.ntoday.co.kr/news/articleView.html?idxno=132041
+- 제한적인 경제적 영향...시장 눈은 미중 관계와 호르무즈, 미국 이란 협... (fnnews.com) https://www.fnnews.com/news/202612291534063202
+- SK하이닉스, 115만 7,000원 마감…반도체 저가 매수세에 2%대 반등 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856020
+- 보잉 주문 줄자 KAI 꼬리날개 계약 45% 감액…후속 1.1조원도 증산이 변... (inews24.com) http://www.inews24.com/view/9993068
+- [오늘의금시세] 오후 금시세 58만2675원, 연중 저점 근접…금값시세 하... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16312916
+- KB금융, 국민연금 공단 'NPS 햇빛발전소' 건립에 3억 지원 (whitepaper.co.kr) http://www.whitepaper.co.kr/news/articleView.html?idxno=270161
+- 세무사회, 올해도 '핵심 개정세법' 가장 먼저 발간해 무료 배포 (taxtimes.co.kr) https://www.taxtimes.co.kr/news/article.html?no=278466
+- 경기도 철도 사업 44개 시동…추미애 지사 "신속한 철도 ·엄정한 감리" (tf.co.kr) https://news.tf.co.kr/read/national/2406697.htm
+- 정명근 화성특례시장, 철도 망 확충 의지 강조…국가 철도 망 계획안에 9개... (paxetv.com) http://www.paxetv.com/news/articleView.html?idxno=290543
+- 신현녀 용인시의원, 광역철도 연계 교통정책 토론회 개최 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1111136
+- [지방의회 24時] 신현녀 용인시의원, 광역철도 시대 교통정책 해법은? (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=574084
+- 군 전용 철도 34개 노선 에 LTE-R 구축… 철도 공단 사업 본격화 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3795672
+- 2027년 강남 아파트, 매수 심리 위축,,‘옥석 가리기' 장세 열린다 (kpenews.com) https://kpenews.com/View.aspx?No=4378665
+- '또 3일 컷' 마천2구역 재개발 조합설립인가 (arunews.com) https://www.arunews.com/news/articleView.html?idxno=71413
+- 알츠하이머 신약 선택지 늘었다… 투약 부담 줄인 키썬라 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902296.html
+- 수출입 실적 조작해 상장하고 보조금까지…무역 범죄 4666억원 적발 (donga.com) https://www.donga.com/news/Economy/article/all/20261229/135284541/1
+- 직장 그만두자 한 달 생활비 159만 원…은퇴한 사람들이 가장 먼저 줄인... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186180
+- 키트루다 피하주사, 1월부터 건보 적용 (kmedinfo.co.kr) http://www.kmedinfo.co.kr/news/articleView.html?idxno=99806
+- 토스증권, 사내 업무용 시스템서 개인정보 유출…"임직원 등 997명" (fntimes.com) https://www.fntimes.com/html/view.php?ud=2026122915433393720f4390e77d_18
+- '혼인 지원금 ' 100만원·'낀세대 연금' 신설…새해 달라지는 서울 (inews24.com) http://www.inews24.com/view/9993101
+- “정부 믿고 임대사업 했는데” 임대인협회, 등록임대 양도세 특례 폐지... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10983244?ref=naver
+- '아동급식카드' 내밀었다가 결제 거절된 아이들…치킨집 사장님이 한 행... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186424
+- 한국인 자부심 90% 넘었다…행복·삶의 만족도도 조사 이래 최고 (wemakenews.co.kr) https://wemakenews.co.kr/news/view.php?no=27203
+- 정부, 소득세 과표 조정 추진…연봉 5000만원 10만원 절세 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=899437

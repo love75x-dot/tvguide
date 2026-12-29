@@ -1,11 +1,12 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-30 03:10 (한국 시간)
+갱신: 2026-12-30 04:10 (한국 시간)
 ## 지금 뜨는 요리
 - **된장전골** (알토란)
 - **산나물소갈비찜** (알토란)
 - **통조림**
 
 ## 최근 방송·유튜브 레시피 기사
+- “칼로리 낮아 다이어트 때 딱 좋아”… 두부로 티라미수 만드는 법 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902903.html
 - 김신영 '봄동겉절이는 2006년 최고 레시피 '(mbc연예대상) [포토] (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612290209
 - '신인감독 김연경2'·'유퀴즈'·'흑백 요리 사2', 2026년 채널별 화제성 대... (slist.kr) https://www.slist.kr/news/articleView.html?idxno=793410
 - 사과 영상 올린 안성재, 곧장 ‘흑백 요리 사3’ 출격…여론은 여전히 ‘... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261229508406

@@ -1,10 +1,10 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-30 03:10 (한국 시간)
+갱신: 2026-12-30 04:10 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 39곳)
+1. **자율주행** (언론사 38곳)
+   - KAIST 자율주행 AI, 엔비디아 국제대회 혁신상…개발 5단계를 직접 설계... https://www.wikitree.co.kr/articles/1187506
    - 美 플러스 AI, T2와 손잡고 일본에 레벨 4 자율주행 트럭 도입 https://www.irobotnews.com/news/articleView.html?idxno=50343
    - 서보스타, 국제 디지털 규범과 AI 자율주행 융합한 차세대 운송로봇 개... https://www.hankookilbo.com/news/article/A2026122918230001765?did=NA
-   - 국토교통부, 내년 자율주행 실증도시 최대 6곳으로 확대 https://www.klnews.co.kr/news/articleView.html?idxno=324320
 2. **로봇** (언론사 28곳)
    - 이카리스크 랩스, 로봇·드론용 저전력 피지컬 AI 반도체 개발 https://www.irobotnews.com/news/articleView.html?idxno=50344
    - 中 '청소 로봇' 국가 표준 발표..."성능 평가 기준 통일" https://www.irobotnews.com/news/articleView.html?idxno=50339
@@ -50,10 +50,10 @@
    - 배달 오토바이 출입 막는 ‘천룡인 아파트’ 전국 263곳… 서울 강남권... https://www.segye.com/newsView/20261228514114?OutUrl=naver
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 73곳)
+1. **해킹** (언론사 72곳)
+   - 구글, 해킹에 제미나이 코드 뚫렸다…빅테크 첫 AI 기술 유출 https://news.einfomax.co.kr/news/articleView.html?idxno=4451788
+   - 구글, 제미나이 4 모델 코드 유출…크리스마스 연휴 시험 환경 해킹 https://www.jemin.com/news/articleView.html?idxno=856131
    - 법무부 출입국 홈페이지 해킹 ‥외국인 개인정보 39만8천건 유출 https://imnews.imbc.com/news/2026/society/article/10004047_36918.html
-   - [김승주 교수 칼럼] AI 해킹, 공포를 조장할 때가 아니라 대비할 때다 https://www.dailysecu.com/news/articleView.html?idxno=210592
-   - [내일을 열며] ‘오뚝이’ 필요한 AI 해킹 시대 https://www.kmib.co.kr/article/20261229501895
 2. **개인정보 유출** (언론사 26곳)
    - 법무부 해킹 …39만 8000건 개인정보 유출 https://www.topstarnews.net/news/articleView.html?idxno=16313170
    - 오뚜기, 콜센터 솔루션 운영 업체 서버 외부 침입으로 개인정보 유출 http://www.biztribune.co.kr/news/articleView.html?idxno=365279
@@ -76,6 +76,9 @@
    - “일하는 방식 송두리째 바꿔야”… 삼성전자, 업무용 AI 에이전트 ‘스... https://biz.chosun.com/it-science/ict/2026/12/29/FN5BJC6JDZGTXEJPPKU3M7374U/?utm_source=naver&utm_medium=original&utm_campaign=biz
 
 ## 최근 자동차·오토바이 소식
+- 아이디어가 제품으로…경기스케일업팩토리 '5년간 140억원 투자유치' (etnews.com) https://www.etnews.com/20261227000173
+- [전망 2027· 자동차 진단①] 세계 車 판매 2.3% 증가·한국 생산 1.2% 감소... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122920365034492bd56fbc3c_1
+- KAIST 자율주행 AI, 엔비디아 국제대회 혁신상…개발 5단계를 직접 설계... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187506
 - 이카리스크 랩스, 로봇·드론용 저전력 피지컬 AI 반도체 개발 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50344
 - [초점] 에콰도르서 한국산 車 판매 115% 급증…中에 밀린 점유율 회복하... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122923275287089a1f309431_1
 - [초점] 美 사상 최대 무역적자, AI 탓만은 아니다…증가분 절반은 수출... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122923104637299a1f309431_1
@@ -93,11 +96,18 @@
 - HD현대에너지솔루션 27%↑…한화솔루션 19.8%↑ (kjdaily.com) https://www.kjdaily.com/article.php?aid=1798556588696728276
 - [동정] 이희자 춘천시의장 외 (kado.net) https://www.kado.net/news/articleView.html?idxno=2094501
 - 울산 아파트단지 7곳도 배달 오토바이 출입 제한 갈등 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1076447
-- [동정] 김용갑 춘천시의원 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261229501143
-- 반덤핑 풍선효과에 中 증설 압박까지…K-철강 내년 실적도 '가시밭길' (tf.co.kr) https://news.tf.co.kr/read/economy/2406428.htm
-- "이차전지, 전기차 사업구조에서 ESS로 확장하는 전환기" (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=39039
 
 ## 최근 IT 소식
+- 구글, 해킹에 제미나이 코드 뚫렸다…빅테크 첫 AI 기술 유출 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451788
+- 국민의힘 장동혁·정점식, 대법원장 탄핵 및 인사·특검 공세 (breaknews.com) http://www.breaknews.com/1265305
+- 아이디어가 제품으로…경기스케일업팩토리 '5년간 140억원 투자유치' (etnews.com) https://www.etnews.com/20261227000173
+- 올해 전 세계 M&A 6797조원…AI 붐이 동력 (fnnews.com) https://www.fnnews.com/news/202612300256393716
+- 구글, 제미나이 4 모델 코드 유출…크리스마스 연휴 시험 환경 해킹 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856131
+- 외국계 IB가 장악한 초대형 거래 (mt.co.kr) https://www.mt.co.kr/stock/2026/12/30/2026122919394444041
+- 갤럭시 S27 울트라 2027년 2월 공개설…카메라 줄고 배터리 5,700mAh로 커... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187507
+- '볕 들 날' 안보이는 제조업… 자체 감산에 생산설비도 껐다 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/30/2026122919454375548
+- 대만, 드론 5만 대 공공 구매 추진… 탈중국 공급망 전환 (g-enews.com) https://www.g-enews.com/view.php?ud=20261230031510957920990b2dc5_1
+- [인 사] 대구 군위군 (2027년 1월 1일자) (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=318864
 - 백신 상태까지 들여다본 '클로드'…앤트로픽, 정보 수집 인정 (itdaily.kr) https://www.itdaily.kr/news/articleView.html?idxno=244045
 - 솔라나 세이브, 2027년 1월 12일까지 빚 안 갚으면 담보 넉넉해도 포지션... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187505
 - 형을 집으로 데려오기 위한 열한 살 소년의 모험, '웨어 브라더스 고' 4... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229796
@@ -108,13 +118,3 @@
 - 일 디지털청, 공공 파일 공유 6만건 유출 우려…서비스 재개 미정 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261230015701
 - 일 디지털청, 2027년도 예산안 9366억엔 각의 결정 '역대 최대 규모' (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261230014656
 - 과징금 429억 받은 구글 , 수수료율은 제재 전 발표 대로 간다 (kmib.co.kr) https://www.kmib.co.kr/article/20261229501922
-- 넷마블, 내년 신작 13종 출격… PC·콘솔로 무대 넓혀 (kmib.co.kr) https://www.kmib.co.kr/article/20261229501924
-- 클로드 사기 방지 시험, 12월 15~27일 계정 10% 미만 대상…팀·기업·API... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187501
-- [김승주 교수 칼럼] AI 해킹, 공포를 조장할 때가 아니라 대비할 때다 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210592
-- 머스크·저커버그 등 AI 업계 수장 5명, 내년 2월 美 의회 선다 (news1.kr) https://www.news1.kr/world/usa-canada/6402353
-- [뉴스이슈&비즈] 삼성디스플레이, AR 안경 시장 첫발…이스라엘 기업과... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=83124
-- 엔키화이트햇, 40C3서 DJI 드론 보안 구조 분석 발표 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261230004757
-- 구글, 클라우드 테스트 환경 침입으로 제미나이 2종 코드 유출 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42533
-- 더 멀리 가는 것만이 정답은 아니다! 속도로 최고 점수에 도전하는 '오... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229794
-- LG디스플레이, 아이폰 에어 2 패널 연 300만 장 공급…삼성 단독설 뒤집... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187498
-- 구글 제미나이 4 코드 유출, 하이드로젠·카본 2종 사본 반출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029925

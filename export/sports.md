@@ -1,12 +1,12 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-30 03:10 (한국 시간)
+갱신: 2026-12-30 04:10 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 58건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과, 부상
-- **손흥민** (축구, 기사 50건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **김연경** (배구, 기사 36건) · 많이 다룬 방향: 대표팀
+- **손흥민** (축구, 기사 52건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **김연경** (배구, 기사 37건) · 많이 다룬 방향: 대표팀
 - **신유빈** (기타 종목, 기사 35건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
 - **이정현** (농구, 기사 35건) · 많이 다룬 방향: 대표팀, 경기 결과
-- **김민재** (축구, 기사 28건) · 많이 다룬 방향: 이적·계약, 부상
+- **김민재** (축구, 기사 29건) · 많이 다룬 방향: 이적·계약, 부상
 - **이강인** (축구, 기사 28건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과, 부상
 - **KLPGA** (골프, 기사 22건) · 많이 다룬 방향: 경기 결과
 - **V리그** (배구, 기사 15건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
@@ -44,6 +44,14 @@
    - 역대 최대 KLPGA 투어 일정 발표…강원 골퍼들 향방은 https://www.kwnews.co.kr/article/20261229501386
 
 ## 최근 24시간 스포츠 소식
+- 김연경, 女 운동선수 최초 MBC 연예대상 '대상'…"말이 안 되는 순간"(종... (newsis.com) https://www.newsis.com/view/NISX20261230_0003928491
+- 이럴 수가! 토트넘 여전히 쏘니 공백 못 메우나…사령탑 일갈! "달라진 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122917084268029
+- "살 빼려다 전부 잃었다"…'올림픽 톱10' 스키 선수, 거식증+우울증에 병... (xportsnews.com) https://www.xportsnews.com/article/2233349
+- [오피셜] '토트넘은 아직도 손흥민 을 못 잊었다!' 브라이턴전 앞두고 공... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701745
+- '만능 내야수' 구본혁 있는데 박민·박지훈까지 품었다!…LG 내야진 무한... (xportsnews.com) https://www.xportsnews.com/article/2233481
+- '손흥민 동갑내기' 이재성 날벼락, 대표팀 입지마저 휘청거릴까...전반... (sportschosun.com) https://www.sportschosun.com/football/2026-12-30/202612300100170560012669
+- "LEE 평균 수준, 환경 바뀌면 폭발할 수도" SF에서 6년 채우기 힘든 걸까... (osen.co.kr) http://www.osen.co.kr/article/G1112929711
+- 김민재(30) 초대형 반전! 맨유가 1월 영입 타진…그런데 콤파니는 잔류... (sportschosun.com) https://www.sportschosun.com/football/2026-12-30/202612300100170310012653
 - 손흥민·박지성이 새삼 대단하다, '日 축구 전 주장'의 초라한 현실...이... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1756918
 - ' 이강인 부담 덜었다!' 7골 5도움 아틀레티코 에이스 바에나, 부상 딛고... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701746
 - " 이정후 ? 연봉 부담하고 유망주 내줄 각오로 트레이드 시켜야"…'1504억... (xportsnews.com) https://www.xportsnews.com/article/2233430
@@ -66,11 +74,3 @@
 - 김연경 대상·김민 돌발 퇴장… 웃음과 눈물 오간 '2026 MBC 연예대상' [... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026123001310002025?did=NA
 - 김연경, 유재석 10번째 대상 막았다…18년 만에 운동선수 대상, 최초 여... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856143
 - 대한민국 초대박! "김민수 1000억에 바르셀로나 갈 것" 벌써 이런 말까지... (sportschosun.com) https://www.sportschosun.com/football/2026-12-30/202612300100170320012654
-- [MBC연예대상] 신인감독 김연경2’ 대상부터 프로그램상까지 ‘올킬’ ... (isplus.com) https://isplus.com/article/view/isp202612300008
-- 잠깐 지성이 형은 빠져 있어...'맨유 악동' 포그바 역대급 소신 발언 "맨... (sportschosun.com) https://www.sportschosun.com/football/2026-12-29/202612290100169600012614
-- [MBC방송연예대상] 김연경 대상 "믿기지 않아"⋯'신인감독2' 5관왕 잔치... (joynews24.com) http://www.joynews24.com/view/9993258
-- 유한킴벌리 좋은느낌·임희정 프로, 생리대 공동 기부 100만 패드 달성 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217606
-- 유재석 10번째 대상 불발..'신인감독2' 김연경, 대상 영예 "말 안 되는 순... (starnewskorea.com) https://www.starnewskorea.com/broadcast-show/2026/12/30/2026122919273682041
-- 김연경, '2026 MBC 방송연예대상' 대상 영예…'신인감독 김연경2' 3관왕[... (celuvmedia.com) http://www.celuvmedia.com/article.php?aid=1798561297533455010
-- 대회당 평균 12억원 KLPGA 상금두배↑ (kmib.co.kr) https://www.kmib.co.kr/article/20261229501914
-- 김민재 (30세, 맨체스터 유나이티드) 정말 이뤄질 뻔했다...韓 역대 16호 ... (sportschosun.com) https://www.sportschosun.com/football/2026-12-30/202612300100170470012663

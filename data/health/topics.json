@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:10:47.116352+09:00",
+ "updated": "2026-12-30T04:10:49.377295+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -8,10 +8,15 @@
    "angles": [
     "에 좋은",
     "효능",
-    "먹는 법",
-    "부작용"
+    "먹는 법"
    ],
    "items": [
+    {
+     "title": "병원 가려 버스 타던 산골 어르신…AI가 집에서 혈압· 혈당 관리 돕는다",
+     "link": "https://www.mt.co.kr/thebio/2026/12/30/2026121816403855719",
+     "t": "2026-12-30T04:09:00+09:00",
+     "by": "mt.co.kr"
+    },
     {
      "title": "대웅제약·서울시 ' 혈당 캐치9988' 종료…공복 혈당 참여자 93.4% \" 관리 동기...",
      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217583",
@@ -35,12 +40,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901274.html",
      "t": "2026-12-29T19:01:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "강북삼성병원, 임신성 당뇨병 연속 혈당 측정기 임상시험 결과 발표",
-     "link": "https://www.medigatenews.com/news/1388706862",
-     "t": "2026-12-29T18:33:00+09:00",
-     "by": "medigatenews.com"
     }
    ]
   },
@@ -126,6 +125,46 @@
    ]
   },
   {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 9,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "“칼로리 낮아 다이어트 때 딱 좋아”… 두부로 티라미수 만드는 법",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902903.html",
+     "t": "2026-12-30T04:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“사우나에서 스쿼트” 안재현 밝힌 다이어트 법… 심혈관에 부담될 수도",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902207.html",
+     "t": "2026-12-29T17:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“75㎏에서 무려 40㎏대까지 빠졌어요”···수술복 입고 다이어트 식품...",
+     "link": "https://www.khan.co.kr/article/202612291406001",
+     "t": "2026-12-29T14:06:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "[신년사 점검] [롯데건설] 조직 슬림 외친 오일근, '비용 다이어트 ' 결실",
+     "link": "https://www.topdaily.kr/articles/113674",
+     "t": "2026-12-29T13:29:00+09:00",
+     "by": "topdaily.kr"
+    },
+    {
+     "title": "\"마운자로는 원래 당뇨병약\"... '다이어트 효과'에 가려진 진짜 목적 ①",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72044",
+     "t": "2026-12-28T21:00:00+09:00",
+     "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
    "name": "요가",
    "kind": "운동·생활",
    "count": 9,
@@ -167,53 +206,19 @@
    ]
   },
   {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 8,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "“사우나에서 스쿼트” 안재현 밝힌 다이어트 법… 심혈관에 부담될 수도",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902207.html",
-     "t": "2026-12-29T17:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“75㎏에서 무려 40㎏대까지 빠졌어요”···수술복 입고 다이어트 식품...",
-     "link": "https://www.khan.co.kr/article/202612291406001",
-     "t": "2026-12-29T14:06:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "[신년사 점검] [롯데건설] 조직 슬림 외친 오일근, '비용 다이어트 ' 결실",
-     "link": "https://www.topdaily.kr/articles/113674",
-     "t": "2026-12-29T13:29:00+09:00",
-     "by": "topdaily.kr"
-    },
-    {
-     "title": "\"마운자로는 원래 당뇨병약\"... '다이어트 효과'에 가려진 진짜 목적 ①",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72044",
-     "t": "2026-12-28T21:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "송가인, 생일 팬미팅서 눈부신 비주얼 공개… 다이어트 효과 눈길",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468622",
-     "t": "2026-12-28T12:56:00+09:00",
-     "by": "queen.co.kr"
-    }
-   ]
-  },
-  {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 8,
+   "count": 9,
    "angles": [
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "병원 가려 버스 타던 산골 어르신…AI가 집에서 혈압· 혈당 관리 돕는다",
+     "link": "https://www.mt.co.kr/thebio/2026/12/30/2026121816403855719",
+     "t": "2026-12-30T04:09:00+09:00",
+     "by": "mt.co.kr"
+    },
     {
      "title": "70세 이상, 스타틴 끊어도 되나? 평생 심장병 예방 과 혈압 치료 이득 / ...",
      "link": "http://aftertherain.kr/sub/contents/view.php?seq=98703",
@@ -237,12 +242,6 @@
      "link": "http://www.dtnews24.com/news/articleView.html?idxno=818989",
      "t": "2026-12-27T18:26:00+09:00",
      "by": "dtnews24.com"
-    },
-    {
-     "title": "대덕구, 혈압· 혈당 계 무료 대여…만성질환 자가 관리 지원",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119934",
-     "t": "2026-12-27T14:54:00+09:00",
-     "by": "ccdn.co.kr"
     }
    ]
   },

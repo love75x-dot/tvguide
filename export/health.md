@@ -1,12 +1,12 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-30 03:10 (한국 시간)
+갱신: 2026-12-30 04:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 94건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법, 부작용
+- **혈당** (질환·증상, 기사 94건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법
 - **독감** (질환·증상, 기사 27건)
 - **당뇨** (질환·증상, 기사 19건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
+- **다이어트** (운동·생활, 기사 9건) · 많이 다룬 방향: 효능
 - **요가** (운동·생활, 기사 9건) · 많이 다룬 방향: 에 좋은, 효능
-- **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능
-- **혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
+- **혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은
 - **우울증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **고혈압** (질환·증상, 기사 5건)
@@ -18,6 +18,9 @@
 - **감기** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 병원 가려 버스 타던 산골 어르신…AI가 집에서 혈압· 혈당 관리 돕는다 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/30/2026121816403855719
+- “칼로리 낮아 다이어트 때 딱 좋아”… 두부로 티라미수 만드는 법 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902903.html
+- "항암치료 중인데, 송년회 가도 될까?"…이것만 주의하면 된다 [김효경... (dailian.co.kr) https://www.dailian.co.kr/news/view/1733238/?sc=Naver
 - 식물성 식단, 식품 구성별 혈중 대사물질 차이 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=433344
 - 50세 문정희, 선명한 등 근육 '눈길'…10년째 지켜온 운동 습관 (newsis.com) https://www.newsis.com/view/NISX20261229_0003926949
 - 강추위에 독감 유행까지 겹친 올해 연말, 꼭 챙겨야 할 영양소는?···겨... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612300209003?pt=nv
@@ -45,6 +48,3 @@
 - [특파원 칼럼]인류의 위험한 구원자들 (khan.co.kr) https://www.khan.co.kr/article/202612292000015
 - 송년회·연말 회식 잦은 12월... 다음 날 속 풀어줄 해장 음식 추천 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1202386
 - 셀트리온, 자가면역 신약 'CT-P77' 한·미 임상 신청...신약 5종 진입 절... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156939
-- 해돋이 인파 몰릴 새해 첫날 강추위…한랭 질환 자 속출 우려 (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238925
-- 동네 약국부터 종합병원까지…민·관 손잡고 자살 예방 망 넓힌다 (news1.kr) https://www.news1.kr/bio/welfare-medical/6402264
-- [어제보다 행복하기] 규칙적인 운동 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3461736

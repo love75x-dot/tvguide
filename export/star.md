@@ -1,55 +1,55 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-29 13:08 (한국 시간)
+갱신: 2026-12-29 14:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '연예인급 미모' KCM 첫째딸, 15살에 틱톡커 데뷔…인플루언서 활동 시작 (기사 2건) https://news.nate.com/view/20261228n28217
 - 31기 옥순, 전남친 영호 열애에 작심 폭로 "결별 세 달 만에…거짓말까지 ... (기사 12건) https://news.nate.com/view/20261228n14178
 - 카리나, '세계에서 가장 아름다운 얼굴' 2위…로제 8위·장원영 22위·제니... (기사 2건) https://news.nate.com/view/20261228n24527
 - 탑♥나나, 얼굴도 안 가리고…크리스마스 데이트 포착 '달달한 연인' (기사 3건) https://news.nate.com/view/20261228n02084
 - '결혼' 허경환, 벌써 고부관계 청신호…9살 연하 ♥예비신부 첫 만남에 "... (기사 4건) https://news.nate.com/view/20261228n18185
-- [공식]'통산 20번' 유재석이냐, 최초 대상 이서진이냐…SBS 연예대상 6人... (기사 5건) https://news.nate.com/view/20261228n18794
 - "왜 결혼했냐" 김지영 남편 이미지 나락…부부싸움 괜히 공개했다가[Oh!쎈... (기사 4건) https://news.nate.com/view/20261228n02792
 - 김민경 맞아? 너무 마른 근황에 신기루 깜짝 "뼈말라 다됐네" (기사 5건) https://news.nate.com/view/20261229n02680
-- 지드래곤, 스태프 수십명에 '70만원' 선물 쐈다…크리스마스 산타 변... (기사 1건) https://news.nate.com/view/20261229n02398
 - 차은우, 전역 앞두고 또 논란…200억 탈세 의혹부터 증권신고서 파장까지 [... (기사 1건) https://news.nate.com/view/20261229n02420
 - '이광수♥' 이선빈, 웨딩 화보 공개 '드디어?'…전 국민 염원이 된 '결혼' (기사 1건) https://news.nate.com/view/20261229n02558
-- 45세 송혜교, 얼굴이 아역만하네…'얼굴 소멸 직전' (기사 3건) https://news.nate.com/view/20261228n19366
+- 45세 송혜교, 얼굴이 아역만하네…'얼굴 소멸 직전' (기사 4건) https://news.nate.com/view/20261228n19366
 - "가수는 이미 스타인데 모찌가 초등학생" 설현과 만난 어린 동구…타임머신... (기사 1건) https://news.nate.com/view/20261229n02968
 - '임신 18주' 가비, 모성애가 먼저였나…킬힐 부츠 신고 휘청하기 전부... (기사 1건) https://news.nate.com/view/20261229n03536
 - 장원영은 쳐다보지도 않네…등지고 베스티 춤까지, 中유명인 '민폐' 논... (기사 2건) https://news.nate.com/view/20261229n02797
 - '70kg 감량' 미나 시누이, 안타까운 소식 후 17일 만 근황…한층 핼쑥해진... (기사 1건) https://news.nate.com/view/20261229n03509
-- 유인나, 촬영 중 "왜 잘못됐어요?"…김소영 "촬영장서 논란까지 있었다"[핫... (기사 1건) https://news.nate.com/view/20261229n02938
-- 김영철 영어 실력에 美 교포 박준형 돌직구…"미국 할머니 말투야" (기사 1건) https://news.nate.com/view/20261229n03923
 - [공식] 김신영 떠난 '정오의 희망곡' 새 DJ는 무려 '이소라'…17년 만... (기사 1건) https://news.nate.com/view/20261229n05349
 - 송강호 이어 윤여정까지…지드래곤 소속사 갤럭시코퍼레이션 전속계약 ... (기사 1건) https://news.nate.com/view/20261229n06407
+- '800억 대작' 천천히 강렬하게, 태극기를 거꾸로…4괘까지 엉망 '검수 구멍... (기사 6건) https://news.nate.com/view/20261229n06698
+- 블랙핑크 리사, 아찔한 자태…몸에 천만 휘감은 느낌 (기사 1건) https://news.nate.com/view/20261229n05382
+- '송일국 子' 삼둥이, 중2인데 188cm까지 컸다…"아빠와 옷 같이 입어" ('... (기사 1건) https://news.nate.com/view/20261229n07448
+- 승헌쓰 "영상 올려주는 것 감사해야" 발언에 댓글 박제 논란…109만 ... (기사 7건) https://news.nate.com/view/20261229n07615
 
 ## 최근 연예 기사
+- '2026 SBS 연예대상' 베스티-정승환-송지효 등 축하무대·시상자 합류 (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTFBZVnZSVTBpRG83WDNCS1lLczNrVGZvcXVrbDZpemJhMFhnU1Z4UV9mRjY2SVNrd3B2X0ZOYWJFd0dZbm11bHd3aTVwR2ZvUWMwemN0Q3VETnhabWNTeW9DX0JaZ3gtWlp2WEtEWkVRMngzSUh2?oc=5
+- 베스티→송지효·김도현, 'SBS 연예대상' 뜬다 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE1URjE5azVVM0NvczdZR1VqTVo5YkRuWGVGT211TGhTZkZ5b0gzaU11d213N2JzSkR5cFlUbmFkSmMyU2YyUTg4SmRwdlNzUERqdzlqSzQ1Sm5laUFuLWtpVlAyUEQ?oc=5
+- 세계 미모 2위 카리나... 새해에는 어디로 향하나? (금강일보) https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzTzBGZDlvZ1VxNXVpcVJOalg1X3E5aVNVbDc1eXd2Qk1YNjE3QmVud2tZWjBUd2Jfbnl4ZU4wOGxVZ3BMYkw2RVJHYW1YLXdrOVhWb005WldFbWNUSm5VLUttR2FoLThn?oc=5
+- 김풍·샘 킴·정호영, 대만 타이중·난터우 여행…tvN 예능서 공개 (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTFBHNnZMbFVjOXBLX1ZsdGpyOElqNExkUy1yVmhwakIwVW5wMVdTWHBtYTRWSkxYTUtWdF9jbzdmMEctUjhPTExhNlZGTVhzTWUyMGxqc3liSmhKZ1ZFRjdqeWstSDE4RTlxSGkxYlp6QkhNb1Ny?oc=5
+- ‘말자 할매’ 김영희, 데뷔 16년 만 연예대상 품고 ‘옥문아’ 뜬다 (entersia.net) https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pSE12bGgwMWN3TWNoaGVFZUxGZnVtY3RJZjhOc216VEpKUkpwdkFBUjRxMG5VdEhKMjNEd1pYdUhlUl9BdFRQeEJUalpNYTBsTmpZ?oc=5
+- ‘2026 SBS 연예대상’ 베스티·리센느 축하무대→송지효·서인영·미요시 아야카 시상자 출격 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ONEpuSmFGdWQ3VFhYbzBBZmRMT3lydkZ4bm0yQVdtY3R4LU5QOHFqcThRNy1ZRkZlQUhrQ2JCeDdGTGVDUENULUw4ZmdBLW1SdU03Yy0xaWpXTHZBMk1uYzNDeE55QQ?oc=5
+- 김민, '나 혼자 산다' 출연료 전액 기부…독거노인 돕는다 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBLVEtSTmd5QkFkQU9zYWVVNndTZlBjZnZFalg1N0FoaG0xQTZUY0ZBUmZQaDlPMVM0akFwUHRIbFpZNnNNOEg4RGxKNEh0YjFKaTNWU0poM1kxUzB0VFZRdjBXclQ1aDZLQnBRTEZwcV9xYVpP?oc=5
+- 김영희, 데뷔 16년 만에 대상→예능 단독 게스트 나선다…’셀럽파이브’ 송은이와 재회 [공식] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEWG5PMy1qUlozM3ltQ2oxbWRPcnp3ZTZoN25DX3hKZEpDQV8yZE5kSjA5TTRGTExINmM2aGZUMFpPLVVIQnBRV3h2NDNmUnZCNjRrQ1ExZ0ZxcW5RUXBpaEFtRQ?oc=5
+- 김혜윤, 스타트렌드 영화·드라마 여자 1위…2027년 활약 기대 (중앙이코노미뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1yUDduNnFZVm5nV0RJLXU2ZlE2VlI2VkxvWl95dDlhNTRlRXc2U0Z2RXk4MHV1YjhPeUVsR2ZmMGxkbDNSSmZZQ01KTU5JLXRMeHFqbHNYQkZzX3ZnWEhWWll6Ty1ZcktuWDdsZlo2b2d6UQ?oc=5
+- 드라마 '해리포터와 마법사의 돌', 해외 드라마 1위…3일간 4680명 시청 (뉴스핌) https://news.google.com/rss/articles/CBMiXEFVX3lxTE10RVd1M1JuckRGSWRfMm9OdVFuSDd3LU0tcl9kTW1BTUV0U2RLVUMzNVRDQVVLUWV3ajJidUlob2FiMnllVEhIa3hQQjgzN0Q1bUVwS2FiZjVWTzdt?oc=5
+- 김민, ‘나 혼자 산다’ 등 예능·교양 출연료 전액 기부…독거노인 지원 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rM3FnNDJxX1RkZnlmWU9zaUNrbEMzZEZ6WWVYMTFVdmI4ejZ2dW81UVFvbWtvVjV5cW5LZ2NKTUtQY043cDVmMUxPakRWcDJQUllFTURwbHRnNjJqWGFoNFhnMlVCQQ?oc=5
+- 경기도교육청, 중등교사 임용 1차 합격자 3593명 발표 (뉴스1) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBubEFQazdaYms5YUVFYzFQMHh4SnVmdnJCYkxaS0lVTU1PNmtnalNYQTNINVBRVEFRT0xVWDZZblE0WTBsc3B5MHVGOHVLSnhJN0VIUkx3?oc=5
+- “난 여기서 이런 선택을 해버려”…‘예능의 기원’이 터진 이유 [김현덕의 요즘대세] (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuUkRGNm41T0JkRk9ORjJuUXQ4WEZseWtMM2w4SUxZMTEtMmZjVnBSMFR0LTRQMXJRLUpKTkI4am94V3c3VVpTY21yOVBialIweGNJbWVocUM?oc=5
+- 교원그룹 키녹, 반려동물 예능 '언더독' 지원 (중소기업신문) https://news.google.com/rss/articles/CBMibEFVX3lxTFAtbUNxMnlwOEx2bWdoMWhZb0tzcm5RTWM4cnpMRTFJVlNFV2t4dGlYYlpGdEpVR3VsbmFRXzk1bWxCSDl4VG1OcVh2a1RUalZVaWRNWXpDcUE2VkpVWFRPNXVtemI0MnVBWFpVcw?oc=5
+- 에스파 카리나, '세계서 가장 아름다운 얼굴' 2위 (신아일보) https://news.google.com/rss/articles/CBMicEFVX3lxTE1MQlZfc2h4dFdLb0ttdGJZMVlGbEM3eXpxSjJpRFZrc0VEelFnaWdKOElqc1FwczZ0ODJWcUdjMGJiS0N2VzF3LUgyN3ExTUhkQnN3dXhqeWNVR1MzWmUtMEh4N2tpbVZTZDlDZW94Nko?oc=5
 - 쿠팡플레이 인기작 1위…새해 첫날 5화 공개하는 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nQ1puY0ZnQzhTVjliSXIwVVIyaUE5RlpDVE40VDZtMVdCaXJpRmhkNklDckdORVRyRjJITHhBU050Nzg1RlcwaXdPMzM2SFlMdzBXd3Zn?oc=5
 - 39세 女배우, 결혼 발표…상대는 비연예인 "꾸미지 않아도 되는 사람" [MHN:글로벌] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE83VUNCYko1Y0dqLV92VXBodDVYMFBsSXdLcVhIbXhYSDVKd3BGRHZMOTdaeDBLTHdVQURiQW54bzE0eG81RzVYak9qU0FZa1lEZHZmN0ZibmxNVkphcUhqZ3RZTQ?oc=5
 - ‘이광수♥’ 이선빈, 9년째 열애 중 웨딩드레스에 반지까지…강아지 티셔츠도 ‘럽스타’? (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE05SjhUSDY4bUNxd2h0WVJRRHMyX3NPd29UTWZkREhQTmFRbHZDU0VoUDlRSm9MNzluNXE3djhjYWwxTDRfaDk1UE5ZcUJXX1NWejgzUg?oc=5
-- 김영희, 데뷔 16년 만에 대상→예능 단독 게스트 나선다…’셀럽파이브’ 송은이와 재회 [공식] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEWG5PMy1qUlozM3ltQ2oxbWRPcnp3ZTZoN25DX3hKZEpDQV8yZE5kSjA5TTRGTExINmM2aGZUMFpPLVVIQnBRV3h2NDNmUnZCNjRrQ1ExZ0ZxcW5RUXBpaEFtRQ?oc=5
-- 이종석, ‘아시아 넘어 중남미까지’ 2027 팬미팅 투어 개최 (뉴스인사이드) https://news.google.com/rss/articles/CBMibkFVX3lxTE1TSmVUNHpwdmZYeEdqSkxWaEZBRThtSDBTTlZBMGVqM0JJX3FxSDB6R1VyNnNYcHAyS0hOV3JUNjdSSVRKOEVvcmhqeU1fSU5heWk4aGpwd3djWUJYTFdvR2V2WjN5dUZqcmkwU1pB?oc=5
 - ‘현혹’ 수지, 50년 전엔 이랬다…천진린에게 장총 배우던 2차 스틸 공개 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fS3dEME1hUFhJR3pHZnltYVdQMFZwbHhBd0JEV1A5UGMtZF8xYXZoS2lqb0RRWUJ0aGcxX0lELWlYclhCeFE0UGJIYjdTTXFXQVJkeERn?oc=5
 - 수지 1위·허경환 2위·리사 3위…'신인감독 김연경2' 예능 정상[펀덱스] (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTFAyRzFNWlpqcmppT21SWEhscjBOM2JUVUFYQy1YMkh5aTBrclRCTEpaQzJWcEVGV2xWbkExcVp1ZGctdTlraGl0NlhjTmc0TnJsX1pVQ1l3LVR3TUdMTjdRcWp4ZE4xUVQ3SHhGUi1Wd3Qzdw?oc=5
 - 교원그룹 키녹, 유기견 입양 활성화 위한 예능 ‘언더독’ 제작지원 (비욘드포스트) https://news.google.com/rss/articles/CBMifEFVX3lxTE5YTGphYVBIU2w0VFZJWElFdW5mNWxHSmpnaXRhaW03MTZZVDc4VnZLMGNlWDk3SklNaV8tUXVoQWFFaWkxQ1ZIQzFzdzFGWGVGaVZ5bnNIekhHejRtQTgxc2p3ODhYa3VZbTlMV2d0bkc4M0g2d1Z6WmEzNEE?oc=5
 - 이광수와 9년째 열애 중인 이선빈, 웨딩드레스 자태 공개 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE4wNUFNWUUzb1VlME1FZ0tzQUFwN2xvRFhJM0VseGE5NjB2ZjRVNWFUOEtwVEEwTC1TQUhiTXJIbkFPNURSVGpObWRYTkN1S3VERUx0U08zZHp5bjVfLTZqck50Rlp6WGIta2J0YzdrSE5nQQ?oc=5
+- 잘나가던 中 게임시장도 4분기 역성장 전망...숏폼 드라마가 복병 (플레이포럼) https://news.google.com/rss/articles/CBMibEFVX3lxTE1sVzdEckRHd0pvN09ER0hfMjZUaEp4eldZM1FNS2g4VXIweXMwMnpMS2ZtNGZvaFppVEZ2TFRzNG1Ha2FmRGpfdnRzWTBTcHNBV2t2cVg3SUdaNTdIcUVSRjZNaU11MzBrMEZ1Yw?oc=5
 - 김설현 1위·공유 2위·송혜교 3위…'천천히 강렬하게' 드라마 화제성 독주[펀덱스] (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE9MVkhocE1BQ1pIcjZKTVJvbEo1aUswMk44UWZuRWI5VTJYT3M3NkU5S0FPekRxaXoyWS1zYm5VUHF0WnFtUEdzc0NjVWE3bmNseHFaQ2ViM3o4ZVNpWEpaMjdCNEhDa1pRRUQ5bTlRN3ZjZw?oc=5
 - ‘결혼 발표’ 8일 만…’예비 아빠’ 허경환, 오늘(29일) ‘MBC 연예대상’ 무대 오른다 [공식] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhS2paSGx5SGV3NGRBUllneFBIYmNTVXlHbFl1NEdPR19QWlJobmJPbTZrSG5aWm9FRFJGMkdWQzY2bHpYeFg0dkpBV0VlNlFValJYNmxHQzh6aDhlRWJnUVYyWQ?oc=5
-- [2026 SBS 연예대상] 올해 SBS 예능을 빛낸 6인의 얼굴! 유재석-이서진-신동엽-전현무-김구라-지석진, ‘올해의 예능인’ 선정! (한국현대미술신문) https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GSjhidm9YeGxNbUZRTV9mMzBtRlZzSEl2ZFZ6aGE1NFI2RDdIa0l3bVVvT25zTlpINDhNRmJpRTlhY1NxOEtSS293Tk9ObTFiMXR2bXFfOU01Zw?oc=5
+- [2026 SBS 연예대상] 올해 SBS 예능을 빛낸 6인의 얼굴! 유재석-이서진-신동엽-전현무-김구라-지석진, ‘올해의 예능인’ 선정! (시민행정신문) https://news.google.com/rss/articles/CBMibkFVX3lxTE4td3VFOUZwMWlqVXZoZ09SLVRJd21sbjRjUWYyTGFkMnBUSjdsWC0xSlNQaFNDTzRJeWlUNVJ3VDZwVkM0a1hnZDhUTmJFa2dNR3ZFV00zYTlYRVZZanQ4Tk5CUlVSVjFFRkdnVXRn?oc=5
 - 연예계 연말 겹경사…’39세’ 女배우, 깜짝 결혼 발표→상대는 비연예인 [룩@글로벌] (TV리포트) https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DX0dDbnpyb1BiOF9tTzRUTlpQUGw1cTdWREdIT0NTakJUZ2ozQVlBNVl6VkJmXzllZ2VWLXBFLWdSMW0tTm1DTjRKVTF4UmVzcFlxcGNvVzdXdDY3VUxleFhxRdIBaEFVX3lxTE8zQi16OVo4LVJDRGJuNkR4MTlmRS1ZUEl0ckcyd094RzJya0c4MjYwOUV5YlRLZEVPb25aLXY4ckM3aW9ocURYaFppVGZEX1kzMlFfUXhlaTJaNUV2WUxQZW1ReUxLMFhl?oc=5
 - 공개 열애 축하할 틈도 없이 "헤어졌다"…131만 유튜버 딕헌터의 웃픈 고백 (graynews.co.kr) https://news.google.com/rss/articles/CBMiTEFVX3lxTFBlSTlUdEpJMjI5bHZ5TEdsVWNsUFdiSm5rbkZ1MjVoUENhY1JkNlNEaGY3Q1NEdUtTWkRCaURjbDdONlliWjhXWldrQWE?oc=5
 - 허경환, 혼전임신 발표 전 예비신부♥ 존재 티냈다.."나 여친 있네" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxNYklRcE1pTDR2VXQ2ZjZpajdDazFIUV84aTZZTUNpaXRsZE9HXzNMYmxSemJRNVpqbnMzTktaZmYzaUQwUWNiTG9HSFFIZG5FMEZ5Q1JIX1pXRjI2UzY2X1VSMEJGYlF1RUg1bnpiazBlemV1NG5XY0pnN3hpVTRVZHU4X20?oc=5
 - ‘진정성 논란’ 허경환, ‘혼전임신’ 발표 전 이미 여친 고백했다…”나 지금 여자친구가 있네” [RE:뷰] (TV리포트) https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wSnZuRFJGcHRpVlVRaldwcGZKNHZYZ1FPUTJkS3lZNUNidWZwbTdUQS1FY2ZpOVVHaDJLbmU0TVNwenVrdlRSSkVZUnpHb0tRZEpDYVlJYkhaalFHa1FweGd5NNIBaEFVX3lxTE44eWhEMlRqUFlnSThiaGJ4UktwVGRXMXgwNDJOdHlxY29vV01OanBmZ2JVVW02emttYTFpeW5yUnRURWljN3VNZk1wZllIUzEtZ3cxYW44c3pMeVRvem9JM0dlcXZ4aTNz?oc=5
-- [엔터, 지금 뉴시스] 고증·사랑·주식, 다 어긋난 연말…홀로 2위 찍은 미모 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yYmljcWlaYTZVSGxTX3FaYl9XOFE0d0pvWEtLbmFMVVJKR0FaNmdMcFhDUmYzYldPdEUwM210Q3ZTcm9fRGxTU3YtYnFfTW8wcmRKeUJaVXNHQlZ2Q2FaN9IBeEFVX3lxTE5GTW03b1RJWFV1WENUNVhmMEZreXdMaWg1a2k2R25HLWRKZDJxNy1mQ2JpdVNfN3pMSk1YZjlMY2lGeTMteklPa25GbWJ4OTkwSFNYbXc5OFdiaHIwWmUxR0NRUlp2ci1uWmZGU09zMXJzTTItR294dQ?oc=5
-- [강일홍의 오늘연예] 임영웅과 영웅시대 '47억 나눔'…빛나는 장관표창 (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VdXRRQkxBUnNkQjl0dm9waFNOYXlaM2MyUmlmWEpldy1rZENMMllBSkFfU0V6cHAzTTB1Zll1QWJOM0t3MFVQOW1WeGpicWZIeUUwb3MwT3hmX1BV0gFXQVVfeXFMTkFzbXkwMnBWRTRhVzNXM0ZlOXNMVUxxX3RfRThJMHZhLXRwSXJJTjE1WWR4Y1NaTHNnVDVmbWJKZ1RBNEtMWjVUVWUyWDJnRnl4VlFuSnpN?oc=5
-- '오상욱 열애설' 하루카, 흰 패딩 男에 와락 안겨 입맞춤…공개연애 못 참았나 [핫피플] (OSEN) https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkc0FuOTRjUUtZSnJfYy1HNjRmLXpRMXNRLUw3UW81YUY1bDBzalk3SjJVYUg2TVJ4QU5xQ2NkaTNnenY4aG1MRzA2OGQtZkx0YWJF?oc=5
-- 정미애, 신곡 ‘그대의 그말’ 발매… 깊어진 감성 담아 (한스경제) https://news.google.com/rss/articles/CBMibEFVX3lxTE91S1ptRWZaYXVfWUVfLUtTVm9XeVk2bURJMEY0UDdYVnZXSFpURElmZUcyOGVwWTN4bVR6dlE4WWliemRCMjFZUFdoSFJuMW9TV0xGNmpXNVd4RlZpeGJfRjk4X3RwZC0zNXBHadIBb0FVX3lxTE4zREt0RDNTM3pHbUZPdE5yOUlEdnlOUG1EZzNsNGRRdU5uTkp4QkFQVnpicWZNX1FRLUZxbWJUWFpTYmR2Q2JQaUkxWk1CNlNNMzZCa3FVczVpdlhBMDhDOFgtc0RwMzlwZ0xwNGE2OA?oc=5
-- [단독] 송지효, 전 연인과 재회한다..'가경 아빠' 김도현 'SBS 연예대상' 참석 [종합] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxNSzh5ZU00aWRFTTFRQV9GNEdBNUppb2w0clgxWW50U1ZybFVRT0MxaFNWZVdlbU5iM25iSW5Za3dJQi14VElUZ3B2eHFQMVJWamo4MXh2cXpkRHZEWWJzd0Rvd2V2QVAxNEpzNDhKS3Y3VURVQWl3YXMzUVV2ZW0yVA?oc=5
-- ‘더 스팟’ 클레어 데인즈, 뇌수술 참관해 역할 준비 (한스경제) https://news.google.com/rss/articles/CBMia0FVX3lxTE83TjBZU0tHTWtxM0c3SzF3a2VRX3BPcUNsUGRWVWZJUVRQaUQwY04wSzRBd0twSFJLTXk0MDRsMklzNk45azhKVU56RmlyTDd6WHVvUThBNlpyTUtiMklSb3hsWFZGY2k3SHhN0gFvQVVfeXFMUExxbEdlXy13LWZOdDRPUlkzdXJZUi14cmhGNnlubU1uWUhPRXFkT0R5eUszYm9kek1YVzZqYmhURDI0ZmpGXzJHcjktdkFrQWJZQUlQRGpuSjZscFBJSU82U2Vxckd4THZIWm83MVhJ?oc=5
-- 공유·송혜교, ‘시청률 17.5%’ 장나라 또 제쳤다→2주 연속 화제성 ‘1위’ 찍은 韓 드라마 (TV리포트) https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TdHVTZVBvSXlJNU1OR0lZalRPczA2eFdJZlp1dkpaVkFZbUpzVjV6TkQxX1BvS3ZtYVhHa0lqU0R1ODVWb1pDYk1YWkFfNUxFUTQzaHZ0aFBLNnRz0gFiQVVfeXFMTVdLYlF5RGRERmNLNkdvTGs5WlRrZEdGQlItUTV4aGcwNmNMRVg4Rm5sQzN6aDU0VFlBRWRBdk1lOGNoajF2Q1BhcVM0Qk96NVlwdnNfTUZaUmdIYWxWS3ladkE?oc=5
-- 김수호, 뮤지컬 ‘리플리’ 강우영 역으로 첫 무대 올라 (한스경제) https://news.google.com/rss/articles/CBMia0FVX3lxTE9MVVp5ZVVaTzNtbEtKOGUxZ1lqMmFiREdBWVlLWXNkZ0FUNEcwaUNQRVczT19KN09XSVB6VmtmY0hlei1BQ0g4TkE2VVQydDVKR2hRdGhQTVVQbU5fUlYzZmNoTjQtbzNBejBn0gFvQVVfeXFMTXB4djdVMjkwb29Qa1huSTRyVk1WaExncmVJZGhwaE1leTBCOWlzZTl3eWNUdHhfMGFEYmxHajFLMG1DLW5mWjNYMl9xcTBJOVlXd09oS2Z2dThzaTFVNVoxbWU1QzJRYmhMSzVmWGVz?oc=5
-- 에스엠지홀딩스, 극장판 약사의 혼잣말 성우 내한 확정 (한스경제) https://news.google.com/rss/articles/CBMia0FVX3lxTE1FWDY1d3VmejZaR2JVQlh1RHlpcVpMTFAxeVJ1aW1mOV9UYjgzWWdORHJqWEtqRjZBUDdtR2pOR28wWEpMMDM3dldUMjBINWJhNm9oQU55ekpVVUUtM1hvcFQ5aXZRRloxYWFz0gFvQVVfeXFMUEo4Q1I2THlNbkdzU1pJUWJmSnRHYVZITXdESFVuaWxJSWdkMVBQZmpRcVhKdVBsRGJ0U2NseTM4Qmk0YTNReVlMQmhFbTBKOFlqZ2kzaGVwemQ2X0s4MGY1Z3lHcjY3VG9BTk1rcldr?oc=5
-- 쿠팡플레이 일냈다… ‘해리 포터’ 시리즈 공개 직후 해외 드라마 1위+인기작 톱20 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE13Znh1dEJoSjY5d3NMamhQai1objF4M2xPWWFHd2dQVVlFbVNxMmQtTFdDb3JpaGJnVklfUzAtQUVBLTZwQmtJaklHUE5yb0t0d1RCZjFKanloOHc?oc=5
-- 김혜수, 두번째 시그널 종영… 차수현으로 10년 기다림 마무리 (한스경제) https://news.google.com/rss/articles/CBMia0FVX3lxTFBTNU90SEM2aHMzc1FPVEtwUTZIYTBTbTBBTl9hWFphekVQenNqZnBGRHRLay00Y3JGa1pmNGRyVk12enk3cmdMdUREWWZJTWlleHBvdEhRdnV0Q0FJLVdJeGV4cldvUHZweEo40gFvQVVfeXFMTXFMNy00U004UTBNWEpJQm5GSmpuYU1Yb2NpNnc1WkhWTkVhX0xKOTk1TkJJbDF1OElRYU9SV0ROa3cyNkNOdlZSTHQ2TEJpcFlSSkdDMmE4VHZ0U25YWlQ5SjdDQmRQdVV0bl83R3dz?oc=5
-- 가수 알리, 장애 아동 의료비 지원 플리마켓 참여 (한스경제) https://news.google.com/rss/articles/CBMia0FVX3lxTE1VZzlQWGFfamFpMGkwSW5FME1ndE4ybVM3NkF5cF80VHF0dWJ4Si1BQjJxdXN1QnpJRUxsVVJRemJia3ZNNU9rc3BGYjNoTnFMRUc4aWkwaWhKZk1KWk1DRHdpM2J3Sm92WG9N0gFvQVVfeXFMTTdjUURtT2NQWm0wYTQ0ZldhQ1gxRmFZWmFWX0dkWVIwMTFzWEFJbFFTNEtZdDlvTVVvbkNkTDlxd2JxSTFaMkNzUVA3VVVHNHg3aXE5a19iendzN2NVQkdqOGp3azdQOXk5LWo4U05n?oc=5
-- 지우러 가는 길, 5일 합산 좌석판매율 16.4% (한스경제) https://news.google.com/rss/articles/CBMibEFVX3lxTE9lNXduSGNva1dzVmEtR3lYX200S2R5ZHZCOW9KaXlwSTQwNEZSRWlrMHYzenBSMXIxNnZTZlFPaUQxa2NFSjlhMDRmTDZ6LXNvNmN1Z3VsVEoxc2duWm4yMUR5VkxuMUVvYlViVtIBb0FVX3lxTE1oVDNLRWRkNG9MVlB6NzN4SzlWWjNTeWtYOXdRZEpBQWRGdFI1Tm8xdnhVVXViZzFNRTY1c1c3dUxEUkhpajVJUl9OSWhTcU16d3VtOWZpeE5XeVp4Snh6VzdTSV9wRWZDRmlhMGVkVQ?oc=5
-- ‘MBC 방송연예대상’ 오늘(29일) 개최, A2O LITE 축하무대→구자욱 시상자 등판 (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE50TEo4TkE4UHlwVkRUbkxuRlBYMWJmMkpMRE9mM2M3cTlaVk93MTgzNGd6SnA3ZEwzY3E2OE1uUmVkakdYR0VFd3laX2xxZjhsVzlIaE9YakRxUkdWWEhOdEVlaWdfNDk4?oc=5

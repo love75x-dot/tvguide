@@ -1,13 +1,13 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-29 13:08 (한국 시간)
+갱신: 2026-12-29 14:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 84건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법, 부작용
-- **독감** (질환·증상, 기사 26건)
-- **당뇨** (질환·증상, 기사 15건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **혈당** (질환·증상, 기사 85건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법, 부작용
+- **독감** (질환·증상, 기사 27건)
+- **당뇨** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 효능, 먹는 법, 에 좋은
 - **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 에 좋은, 먹는 법, 부작용
+- **다이어트** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능
+- **대상포진** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은
 - **고혈압** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
-- **다이어트** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능
-- **대상포진** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은
 - **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 - **유산균** (영양제, 기사 5건) · 많이 다룬 방향: 먹는 법, 효능
 - **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
@@ -18,33 +18,33 @@
 - **면역력** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은
 
 ## 최근 24시간 건강 소식
-- 대원제약, ‘대원헬스’ 건강 식품 14종 다이소 입점 (fntimes.com) https://www.fntimes.com/html/view.php?ud=2026122913030243727fd637f543_18
-- 만성질환자 진료 97조원 넘어, 사망 79% 차지 (naeil.com) https://www.naeil.com/news/read/613935?ref=naver
-- 클라라 父 코리아나 이승규, 당뇨 합병증 초기…하루 10~20분 걷기부터[... (donga.com) https://www.donga.com/news/Health/article/all/20261229/135282494/2
-- [노쇠 효율적 예방 관리] 노쇠, 당연하지 않아…영양·운동·통합돌봄으... (naeil.com) https://www.naeil.com/news/read/613915?ref=naver
-- [‘145억달러 수출’ K뷰티, 승승장구하려면] “좋은 성분만으론 부족…... (naeil.com) https://www.naeil.com/news/read/613926?ref=naver
-- 판치는 AI 가짜 의사...SNS 광고의 위험한 진화 (00news.co.kr) http://www.00news.co.kr/news/articleView.html?idxno=109135
-- 발 시리다고 핫팩 댔다간…당뇨병 환자 겨울철 저온화상 주의 (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81393
-- 전립선암 국가검진 PSA 선별검사 '55세부터 4년 간격' 제안 (kmedinfo.co.kr) http://www.kmedinfo.co.kr/news/articleView.html?idxno=99798
-- 포스코 포항제철소, 직원 건강관리 위한 데일리 요가 프로그램 운영 (breaknews.com) http://www.breaknews.com/1264914
-- 2026년 식품 ㆍ 외식산업을 가장 뜨겁게 달군 10대 뉴스 (foodnews.co.kr) http://www.foodnews.co.kr/news/articleView.html?idxno=121602
-- 가스공사 괴물신인 이주영의 또 다른 효과 . 대구발 강렬한 세대교체. 신... (sportschosun.com) https://www.sportschosun.com/basketball/2026-12-29/202612290100166380012429
-- 건국대·단국대 연구팀, 근적외선 패치로 방광 용적 추정…동물실험서... (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612291250014912204ead0791_12
-- 투어스 지훈, A형 독감 진단…'가요대제전' 사녹 불참 [공식] (stoo.com) http://www.stoo.com/article.php?aid=110585488472
-- 후천성 혈우병A 치료·시장 동향 2026…일본 에미시주맙 시판후조사 51례... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46571
-- [건강 100세를 위하여] 당화혈색소 5.7~6.4% 당뇨병 전단계...생활습관 개... (ggmedinews.com) http://www.ggmedinews.com/news/articleView.html?idxno=7177
-- 고령화 여파에 만성질환 진료비 97조원 돌파...사망원인 1위는 암 (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81406
-- 셀트리온, FcRn 억제제 시장 도전…자가면역 신약 확대 (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=71133
-- [공식] 투어스 지훈, A형 독감 확진…결국 오늘(29일) '가요대제전' 사전... (xportsnews.com) https://www.xportsnews.com/article/2233250
-- 투어스 지훈, A형 독감 으로 가요대제전 사전녹화 불참 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16312728
-- "혈우병 자유 마인드셋(Hemophilia-Free Mindset)" 과제…유전자치료 지속... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46537
-- 70세 이상, 스타틴 끊어도 되나? 평생 심장병 예방 과 혈압 치료 이득 / ... (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98703
-- 골다공증, 평생 내 뼈를 지키는 치료와 관리법 / 서울아산병원 내분비내... (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98699
-- 작년 만성 질환 진료비 97조원 넘어…전체 진료비의 81% 차지 (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46581
-- 미국 독감 환자 벌써 1000만 명…유럽선 코로나19까지 기승, 국내 상황은... (kormedi.com) https://kormedi.com/?p=2932902
-- 비만약과 손잡는 디지털치료기기…임상 지침 마련 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172768&ref=naverpc
-- 포항제철소, 근로자 건강 위한 데일리 요가·필라테스 강좌 운영 (etoday.co.kr) https://www.etoday.co.kr/news/view/2666321
-- 서울적십자병원, 의료취약계층 예방접종 실시 (whosaeng.com) http://www.whosaeng.com/176563
-- 투어스 지훈, A형 독감 진단 “오늘(29일) ‘가요대제전’ 녹화 불참” (newsen.com) https://www.newsen.com/news_view.php?uid=202612291141300410
-- 고혈압 치료에 한 해 5조원…사망 최다 만성 질환 은? (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355566?division=NAVER
-- [공식] 투어스 지훈, A형 독감 으로 스케줄 취소…'가요대제전' 사녹 불참 (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-29/202612290100166230012419
+- 임신성 당뇨병 산모 '연속 혈당 측정기' 만족도 높다 (medical-tribune.co.kr) http://www.medical-tribune.co.kr/news/articleView.html?idxno=216554
+- 안보현, 연말 맞아 1억 원 기부…소아암·희귀 질환 환아 의료비 지원 (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027345
+- 건강한 젊은 층도 과음 뒤 심방세동…증상 사라져도 진단 필요 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03778566645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 한미사이언스, ADESII·텐텐맛 멀티비타민 K-브랜드 정부인증 획득 (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3176413
+- 동네 약국부터 만성 질환 자 진료 현장까지 … 政, 자살 예방 민관협력 확... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950213.html
+- “75㎏에서 무려 40㎏대까지 빠졌어요”···수술복 입고 다이어트 식품... (khan.co.kr) https://www.khan.co.kr/article/202612291406001
+- 겨울철 화장실 자주 남성...추위 탓 아니라 전립선 질환이 원인일 수도... (hinews.co.kr) https://www.hinews.co.kr/view.php?ud=2026122914014294459284fa285d_48
+- 대구가톨릭대 곽상규 교수, 의료 빅데이터 연구 신뢰성 높인다 (kbmaeil.com) https://www.kbmaeil.com/article/20261229500279
+- 맞춤형 건강 식단 21종 담은 안내서 발간 (nongup.net) https://www.nongup.net/news/articleView.html?idxno=34276
+- 가천대 연구 팀, 산림식물자원 기능성 정보 통합 플랫폼 '네이처온' 개발 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=331668
+- 임신성 당뇨 산모, 붙이는 혈당 측정기도 관리 효과 같아 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=892336
+- 엄태영 의원, 영유아 RSV 예방 사각지대 해소 추진 (ikld.kr) http://www.ikld.kr/news/articleView.html?idxno=346529
+- 한미사이언스 'ADESII'·'텐텐맛 멀티비타민' 정부 인증 K-브랜드로 위상... (babytimes.co.kr) http://www.babytimes.co.kr/news/articleView.html?idxno=75224
+- 의료칼럼·김성중〉"단순 치질인 줄 알았는데"…2030 대장암, 놓치기 쉬... (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000100329
+- 김해시, 내년 2월까지 겨울철 한랭 질환 응급실 감시체계 운영 (yna.co.kr) https://www.yna.co.kr/view/AKR20261229104100052?input=1195m
+- 남동발전 영흥본부, 겨울철 화재·한파 예방 캠페인 (bizwork.co.kr) https://www.bizwork.co.kr/news/articleView.html?idxno=422232
+- 안보현, 소아암·희귀 질환 아동 위해 1억 기부...10년 전 재능기부 인연... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-29/202612290100166540012441
+- 2027년부터 대상포진 무료 예방 접종 '60세 이상' 확대 (dynews.co.kr) https://www.dynews.co.kr/news/articleView.html?idxno=880381
+- 안보현, 소아암 환아 위해 1억 원 기부 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612290171
+- [뷰티업계 11월 동향] LG생활 건강 , 고객 접점 확대·ESG 경영 실천 (wsobi.com) https://www.wsobi.com/news/articleView.html?idxno=400957
+- 밤마다 코골이에 숨까지 멎는다면…수면무호흡증, 노화에 영향 미칠까 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=158810
+- 투어스 지훈, A형 독감 진단… '가요대제전' 녹화 불참 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122913080003321?did=NA
+- 배재대학교 식품영양학과, 정성 담은 밑반찬으로 이웃사랑 실천 (tf.co.kr) https://news.tf.co.kr/read/national/2406525.htm
+- 안보현, 소아암 및 희귀·난치 질환 환아 위해 1억 기부…훈훈 선행 (news1.kr) https://www.news1.kr/entertain/celebrity-topic/6401614
+- 아름다운 설경 뒤 숨은 위험...한라산 해맞이 산행 주의보 (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=773980
+- 안보현, 소아암 환아 위해 1억 기부…10년 전 격투기 재능기부 인연 (mk.co.kr) https://www.mk.co.kr/article/12244979
+- AI 가짜 의사가 추천한 화장품·건강식품 … 식약처, 부당광고 365건 적... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950194.html
+- 안보현, 소아암 및 희귀·난치 질환 아동 위해 1억 기부 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612291341003?pt=nv
+- 손목터널증후군, 내시경 넣어 치료해 부담 줄인다 [장철영의 관절 BEST] (health.chosun.com) https://health.chosun.com/healthyLife/column_view.jsp?idx=12090
+- “백신도 맞았는데” 자궁경부암 걸린 의사, 600번 찾아간 곳 (joongang.co.kr) https://www.joongang.co.kr/article/25491622

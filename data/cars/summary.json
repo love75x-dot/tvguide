@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-29T13:08:49.268628+09:00",
+ "updated": "2026-12-29T14:08:45.522085+09:00",
  "hot": [
   {
-   "name": "필랑트",
+   "name": "렉스턴",
    "count": 9,
-   "prev": 3,
-   "rise": -4,
+   "prev": 103,
+   "rise": 5,
    "moto": false,
    "why": [
     "판매 1위"
    ]
   },
   {
-   "name": "렉스턴",
-   "count": 9,
-   "prev": 103,
-   "rise": 5,
+   "name": "필랑트",
+   "count": 8,
+   "prev": 3,
+   "rise": -4,
    "moto": false,
    "why": [
     "판매 1위"
@@ -34,6 +34,14 @@
    "count": 7,
    "prev": 0,
    "rise": 1,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "투싼",
+   "count": 5,
+   "prev": 1,
+   "rise": 2,
    "moto": false,
    "why": []
   },
@@ -66,14 +74,6 @@
    "why": [
     "판매 1위"
    ]
-  },
-  {
-   "name": "투싼",
-   "count": 3,
-   "prev": 1,
-   "rise": 2,
-   "moto": false,
-   "why": []
   },
   {
    "name": "GV70",

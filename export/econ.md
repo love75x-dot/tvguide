@@ -1,42 +1,42 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-29 13:08 (한국 시간)
+갱신: 2026-12-29 14:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 37곳)
-   - 국가 철도 망계획 103.6조원 확정 https://www.naeil.com/news/read/613914?ref=naver
-   - '제5차 국가 철도 망' 확정···역대 최대 230.5조원 투입·신규 49개 반영 http://www.enewstoday.co.kr/news/articleView.html?idxno=2509567
-   - 철도 망 확충 230조5000억 투입…GTX D·E·F 구축, 전국 교통축 넓힌다 https://www.ziksir.com/news/articleView.html?idxno=158802
-2. **부동산 호재** (언론사 22곳)
-   - 정비사업내편즈, 갈등·기간 줄였지만… 내년 예산 전액 삭감 https://www.arunews.com/news/articleView.html?idxno=71367
-   - LH, 좌원상가·영진시장 재개발 인가 확보…통합심의 후 3개월 만에 본궤... http://www.newsdream.kr/news/articleView.html?idxno=125296
-   - 중구, "예산 삭감 '정비사업 내편즈' 정상 운영 총력" https://www.hg-times.com/news/articleView.html?idxno=308233
-3. **월급·생활 속 경제** (언론사 43곳)
-   - 골프대회 기부부터 월급 끝전까지…유통가 이색 나눔 https://www.naeil.com/news/read/613925?ref=naver
-   - 2027년 공무원 월급 3.9% 인상…9급 공무원 초임 월평균 300만원 시대 https://www.kizmom.com/news/articleView.html?idxno=114972
-   - 내년 지방공무원 보수 3.9% 오른다…업무대행 수당 월 30만원으로 https://www.news1.kr/local/moi/6401066
-4. **주담대 금리** (언론사 13곳)
-   - 11월 가계대출 금리 평균 5.11%로 상승세, 주담대 금리 7개월 만에 하락 전... https://www.newsis.com/view/NISI20261229_0021581573
-   - 주담대 금리 7개월 만에 꺾였지만⋯11월 은행 대출 금리 5.1% 상회 https://www.etoday.co.kr/news/view/2666195
-   - 11월 주담대 금리 4.96%…7개월 만에 ‘하락’ https://www.dailian.co.kr/news/view/1733081/?sc=Naver
-5. **가계대출 금리** (언론사 12곳)
-   - 11월 가계대출 금리 평균 5.11%로 상승세, 주담대 금리 7개월 만에 하락 전... https://www.newsis.com/view/NISI20261229_0021581573
-   - 주담대 금리 내렸는데…가계대출 금리 3년 9개월 만에 최고 https://www.metroseoul.co.kr/article/20261229500167
-   - 주담대 금리 7개월 만에 하락 … 가계대출 금리 는 5.11%로 상승 https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950139.html
-6. **고용보험 가입** (언론사 10곳)
-   - 내년부터 月80만원 이상 벌면 고용보험 가입 https://biz.heraldcorp.com/article/10982770?ref=naver
-   - 고용보험 가입 기준 월 60시간에서 월 80만 원으로…내년 1월 시행 https://www.news1.kr/economy/employment-labor/6401284
-   - 내년부터 고용보험 가입 기준 ‘근로시간→소득’ 전환…월 80만원 이상... https://www.khan.co.kr/article/202612291246001
-7. **철도** (언론사 18곳)
-   - 국가 철도 망계획 103.6조원 확정 https://www.naeil.com/news/read/613914?ref=naver
-   - 인천도시 철도 , 개통 27년 만에 연간 수송 2억 명 시대 https://www.kgnews.co.kr/news/article.html?no=925523
-   - '제5차 국가 철도 망' 확정···역대 최대 230.5조원 투입·신규 49개 반영 http://www.enewstoday.co.kr/news/articleView.html?idxno=2509567
-8. **소상공인 정책금융** (언론사 9곳)
-   - 중기부, 내년 소상공인 정책금융 16.7조원…중·저신용자 지원 확대 https://www.ajunews.com/view/20261229120715396
-   - 중기부, 내년 소상공인 정책금융 16.7조 공급…중·저신용자 지원 확대 https://www.etoday.co.kr/news/view/2666240
-   - 중기부, 내년 소상공인 정책금융 16.7조원 공급… 금융지원 문턱 낮춘다 https://www.viva100.com/article/20261229500046
-9. **코스피** (언론사 17곳)
-   - 코스피 ·코스닥 나란히 2% 강세⋯배당락 우려 딛고 반등 https://www.etoday.co.kr/news/view/2666330
-   - "최대 375% 날았다"··· 코스피 대형주 수익률 'TOP3' 내년 전망은 https://www.newsway.co.kr/news/view?ud=2026122911480841457
-   - 개인 투자자 본전 되려면 코스피 7,764…올해 추정 손실 29조원 https://www.cbci.co.kr/news/articleView.html?idxno=639750
+1. **도로·교통·철도 호재** (언론사 38곳)
+   - 정부, 230조원 투자해 GTX 확대하고 지방 주요 도시 잇는다 https://magazine.hankyung.com/business/article/202612298411b
+   - 정부, 10년간 국가 철도 망에 230조5천억 투입···역대 최대 규모 https://www.ngonews.kr/news/articleView.html?idxno=247380
+   - 제5차 철도 망 신규사업 103.6조원…4차의 2.4배 역대 최대 https://www.news1.kr/realestate/general/6401669
+2. **부동산 호재** (언론사 23곳)
+   - 은마아파트 재건축 조합 신재생에너지 설치 용역업체 선정 입찰공고 https://www.arunews.com/news/articleView.html?idxno=71394
+   - 은마아파트 재건축 조합 주택도시보증공사(HUG) 정비사업비(이주비/사업... https://www.arunews.com/news/articleView.html?idxno=71393
+   - 정비사업조합 위법행위 244건 적발...38건 수사 의뢰 https://www.ytn.co.kr/_ln/0102_202612291405249564
+3. **월급·생활 속 경제** (언론사 38곳)
+   - 안랩, 연말연시 보안 수칙 발표… 연말정산 ·택배 사칭 피싱 주의보 https://www.m-i.kr/news/articleView.html?idxno=2036324
+   - 구리시, 지방물가 안정관리 평가 우수기관 선정...특별교부세 5000만원 ... https://www.kmaeil.com/news/articleView.html?idxno=663699
+   - 2027년 공무원 보수 3.9% 인상…의료업무수당 대상에 역학조사관 추가 https://www.rapportian.com/news/articleView.html?idxno=244211
+4. **철도** (언론사 24곳)
+   - 정부, 10년간 국가 철도 망에 230조5천억 투입···역대 최대 규모 https://www.ngonews.kr/news/articleView.html?idxno=247380
+   - 제5차 철도 망 신규사업 103.6조원…4차의 2.4배 역대 최대 https://www.news1.kr/realestate/general/6401669
+   - 양산도시 철도 31일 첫 운행…부산 노포~양산 북정 25분 https://news.bbsi.co.kr/news/articleView.html?idxno=4127647
+5. **포천 철원** (언론사 11곳)
+   - 포천~철원 고속도로 예타 통과…배로만 가던 장봉도에도 다리 놓인다 https://biz.heraldcorp.com/article/10983010?ref=naver
+   - 포천~철원 고속도로 , 16년 만에 예타 통과…2030년 착공 https://www.newsis.com/view/NISX20261229_0003927610
+   - 포천~철원 고속도로 , 16년 만에 예비타당성조사 통과…2030년 착공 목표 http://www.econonews.co.kr/news/articleView.html?idxno=449394
+6. **244건 적발** (언론사 10곳)
+   - 정비사업조합 위법행위 244건 적발...38건 수사 의뢰 https://www.ytn.co.kr/_ln/0102_202612291405249564
+   - 정비사업장 15곳서 위법행위 244건 적발…11곳은 공사비 검증도 안 받아 https://www.ajunews.com/view/20261229091127577
+   - "공사비 37% 올랐지만 검증 NO"…정비사업 15곳서 위반 244건 적발 https://www.edaily.co.kr/News/Read?newsId=03739206645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+7. **금리** (언론사 19곳)
+   - 은행 대출 금리 4.83%, 넉 달째 상승…주담대는 '하락' http://www.newskr.kr/news/articleView.html?idxno=109372
+   - 11월 예금은행 대출 금리 19bp 상승…커브플래트닝에 고정형 비중 '쑥↑' https://news.einfomax.co.kr/news/articleView.html?idxno=4451712
+   - 주담대 금리 4.96%로 7개월 만에 하락…고정형 0.12%p↓ https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291309518130154
+8. **소득세** (언론사 16곳)
+   - 4년 만에 근로소득세 낮춘다, 소득세 하위 과표구간 2개 상향 https://www.chosun.com/economy/economy_general/2026/12/29/S5B6RQOXZNHVXCPRJD2FWUMB64/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+   - 내년 소득세 과표 5000만~5300만원 세율 24→15% 인하 https://www.seoul.co.kr/news/economy/2026/12/29/20261229500105?wlog_tag3=naver
+   - 靑, 소득세 과표 하위 2개 구간 6~7% 상향… 식대 비과세 월 25만원 https://biz.chosun.com/policy/politics/president_office/2026/12/29/TIE6JC3SQBGIXHARCJYOIN7VAM/?utm_source=naver&utm_medium=original&utm_campaign=biz
+9. **쿠바 공습** (언론사 8곳)
+   - 엔저 막으려 ‘역대 최대’ 221조원 쓴 일본…美 쿠바 공습으로 다시 16... https://biz.heraldcorp.com/article/10983014?ref=naver
+   - 이란전 때와는 다르다…쿠바 공습에도 국내 항공업계 영향은 '제한적' https://www.mt.co.kr/industry/2026/12/29/2026122909320385465
+   - "이번엔 쿠바 공습" 또 다시 긴장감 휩싸인 증시 https://www.mediapen.com/news/view/1147710
 
 ## 신청 마감 임박
 - 고속도로 개통 첫 연휴, 강진 반값여행 5천8백여 명 신청 (마감 2027-01-03) https://mpmbc.co.kr/NewsArticle/1552291
@@ -49,33 +49,33 @@
 - 위례과천선 3조4175억…사업자 선정 착수 (마감 2027-04-27) https://www.newsis.com/view/NISX20261229_0003927496
 
 ## 최근 24시간 소식
-- 안성시, 2027년 조직개편 시행… 부서 재배치·민원 처리체계 개편 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261229500231
-- 반도건설, 온라인 홍보 강화…유튜브 연간 조회수 328% 증가 (inews24.com) http://www.inews24.com/view/9992954
-- 탄소배출권 3만원 시대…기업 감축투자 늘어날까 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=899290
-- 국내 중소기업 내년 수출 전망, 증가가 감소보다 2배 이상 높아 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045504
-- 삼성생명 연금계좌 세액공제 31일 마감… 최대 148만5000원 혜택 안내 (s-journal.co.kr) https://www.s-journal.co.kr/news/articleView.html?idxno=46864
-- 최기영 봉화군수, 농업과 관광으로 새로운 도약 선언 (viva100.com) https://www.viva100.com/article/20261229500466
-- 강준현 의원, 중앙행정기관 44곳 등 세종 이전 적극 추진 (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=366178
-- 지역경제-일자리-문화관광 하나로 엮는다 (naeil.com) https://www.naeil.com/news/read/613891?ref=naver
-- 4개 항만공사 통합에 200억 더 내라니…지역사회“정부의 비용 전가 중... (viva100.com) https://www.viva100.com/article/20261229500492
-- 강남구, 내년 복지 예산 6682억 확정…‘통합 돌봄과’ 신설 (etoday.co.kr) https://www.etoday.co.kr/news/view/2666335
-- 제주도, 내년 1월 소규모 사업장 25곳 노동감독 실시 (jibs.co.kr) https://www.jibs.co.kr/news/articles/articlesDetail/69260?feed=na
-- 부산 금정구, 연말 3관왕… 아동정책·출산보육·고유가 지원금 집행 모... (viva100.com) https://www.viva100.com/article/20261229500493
-- [2026년 자본시장 결산 ③ 주요국 통화 긴축] 중동전쟁 발 유가 급등 →... (naeil.com) https://www.naeil.com/news/read/613933?ref=naver
-- 국가 철도 망계획 103.6조원 확정 (naeil.com) https://www.naeil.com/news/read/613914?ref=naver
-- 인천도시 철도 , 개통 27년 만에 연간 수송 2억 명 시대 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=925523
-- ‘북극항로·동백전 등’ 부산시 올해 시정 베스트 선정 (viva100.com) https://www.viva100.com/article/20261229500453
-- 골프대회 기부부터 월급 끝전까지…유통가 이색 나눔 (naeil.com) https://www.naeil.com/news/read/613925?ref=naver
-- 연금계좌 세액공제 점검할 시기 (naeil.com) https://www.naeil.com/news/read/613930?ref=naver
-- ‘또 털렸CU’…올해 세 번째 개인정보 유출 (naeil.com) https://www.naeil.com/news/read/613979?ref=naver
-- 전남광주통합시의회, 여객기 참사 2주기 행사 대거 불참 (newsis.com) https://www.newsis.com/view/NISX20261229_0003927527
-- 2027년 공무원 월급 3.9% 인상…9급 공무원 초임 월평균 300만원 시대 (kizmom.com) https://www.kizmom.com/news/articleView.html?idxno=114972
-- 지방은행 채권 발행 확 늘었다 (naeil.com) https://www.naeil.com/news/read/613987?ref=naver
-- 현대차 자율주행 드라이버 박민우, 엔비디아와 정면승부 선언 (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=20261229125954511148439a4874_29
-- “AI 배워도 경력없어 막막”…청년 첫 일자리 지원 (naeil.com) https://www.naeil.com/news/read/613934?ref=naver
-- 골드만 CEO, 사모펀드에 ‘시장 탓 말고 팔아라’ (naeil.com) https://www.naeil.com/news/read/613967?ref=naver
-- [표] 은행간 단기 금리 기준 -코리보(29일) (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451703
-- 국민성장펀드 34.7조 지원 결정…중소기업 저리 대출 은 제자리 (naeil.com) https://www.naeil.com/news/read/613889?ref=naver
-- 올해 주식·일반회사채 자금조달 29% 급감 (naeil.com) https://www.naeil.com/news/read/613888?ref=naver
-- 중소기업 63.0% “내년 자금차입여건 악화” (naeil.com) https://www.naeil.com/news/read/613918?ref=naver
-- 돈벼락과 날벼락…격동의 2026 (naeil.com) https://www.naeil.com/news/read/613966?ref=naver
+- 괴산군, 청년신혼부부 정착장려금 외국인까지 확대 (inews365.com) https://www.inews365.com/news/article.html?no=949853
+- 李 대통령 "서울 비라고 공공기관 이전하는 것… 정부 역량 총집중" (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3461588
+- [ 부동산 나들이] LH 'AI 경영시스템 국제표준 인증'·DL '연말 공간 연출... (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=908432
+- [금융 타임머신] ② 원금보장서 손실제한까지…ELS의 23년 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=318760
+- KIC·공제회 노조, 전북 이전 철회 촉구…"정부, 이중잣대 적용" (mtn.co.kr) https://news.mtn.co.kr/article/2026122914051448107
+- [현장+] "협동조합 자율성 짓밟았다"…농협중앙회 노조, 총파업 경고 (1conomynews.co.kr) https://www.1conomynews.co.kr/news/articleView.html?idxno=52399
+- 정부, 10년간 국가 철도 망에 230조5천억 투입···역대 최대 규모 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=247380
+- 정부, 230조원 투자해 GTX 확대하고 지방 주요 도시 잇는다 (magazine.hankyung.com) https://magazine.hankyung.com/business/article/202612298411b
+- 간절함으로 1분 스피치 위해 뛴 추미애 "도민 응원에 뭉클"… 경기도 철... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3795486
+- 사천시, 우주항공·관광 두 축으로 지역경제 살린다 (pk.newdaily.co.kr) https://pk.newdaily.co.kr/site/data/html/2026/12/29/2026122950210.html
+- 토스증권, 전·현직 임직원 997명 개인정보 유출 (smarttoday.co.kr) https://www.smarttoday.co.kr/ko-kr/articles/114960
+- 코스피 , 반도체 저가 매수세에 5200선 탈환 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03772006645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 제5차 철도 망 신규사업 103.6조원…4차의 2.4배 역대 최대 (news1.kr) https://www.news1.kr/realestate/general/6401669
+- 속초시, 부서장 22명 새 보직…"AI·콤팩트시티 힘 싣는다"(종합) (news1.kr) https://www.news1.kr/local/kangwon/6401650
+- 속초시, 민선 9기 첫 조직개편⋯291명 정기인사 단행 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261229500750
+- 노인·장애인 113만명 통합돌봄···재가 임종, 방문재활 도입 (tf.co.kr) https://news.tf.co.kr/read/life/2406546.htm
+- 한미사이언스, ADESII·텐텐맛 멀티비타민 K-브랜드 정부인증 획득 (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=37330
+- [1인 가구 생활팁] 2027년 달라지는 서울생활 (1conomynews.co.kr) https://www.1conomynews.co.kr/news/articleView.html?idxno=52402
+- 은행 대출 금리 4.83%, 넉 달째 상승…주담대는 '하락' (newskr.kr) http://www.newskr.kr/news/articleView.html?idxno=109372
+- 구리시, 지방 물가 안정관리 평가 우수기관 선정...특별교부세 5000만원 ... (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=663699
+- "내년 동남권 경제 2.7% 성장…수도권보다 반도체 낙수효과 제한적" (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=892339
+- 중기부, 내년 소상공인에 정책금융 16조6500억원 푼다…경영 회복 방점 (dailysmart.co.kr) http://www.dailysmart.co.kr/news/articleView.html?idxno=134715
+- 개인투자자 손실, 코스피 7700 넘어야 회복…고점매수에 29조원 손실 (ajunews.com) https://www.ajunews.com/view/20261229135505674
+- 코스피 19% 뛸 때 식품주 시총 2조 증발…오리온·롯데웰푸드만 웃었다 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=899295
+- [김진호의 파리만평] 2026년 12월 29일 코스피 전망 7000대 (financialreview.co.kr) http://www.financialreview.co.kr/news/articleView.html?idxno=47582
+- 롯데칠성, 수익성 회복의 조건은 (sisaweek.com) https://www.sisaweek.com/news/articleView.html?idxno=239774
+- 나우즈 진혁, 울산 현대모비스 경기서 첫 시투 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16312768
+- 안랩, 피싱 공격 피해를 예방 7가지 보안 수칙 제시 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=726029
+- 안랩, 연말연시 보안 수칙 발표… 연말정산 ·택배 사칭 피싱 주의보 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2036324
+- 광명시, 5만석 규모 돔구장 유치 총력...'K-유니버스 아레나' 제시 (hg-times.com) https://www.hg-times.com/news/articleView.html?idxno=308237

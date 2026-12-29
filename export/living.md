@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-29 13:08 (한국 시간)
+갱신: 2026-12-29 14:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 59건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
+- **난방** (계절 살림, 기사 62건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
 - **보일러** (계절 살림, 기사 27건) · 많이 다룬 방향: 절약, 방법
-- **김장** (계절 살림, 기사 25건)
+- **김장** (계절 살림, 기사 26건)
 - **가습기** (계절 살림, 기사 13건) · 많이 다룬 방향: 주의
 - **관리비** (생활비·절약, 기사 8건)
 - **결로** (청소·세탁, 기사 7건)
@@ -34,6 +34,15 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- “사장님, 폐업하지 마세요”… 무인 문구점 몰래 청소한 12세 초등생 표... (biz.chosun.com) https://biz.chosun.com/topics/topics_social/2026/12/29/MYB6ZOZ7ZZHSLHRN7DXCUNZ3DU/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- 귀뚜라미보일러 카톡 가입자 80만명 돌파… 겨울철 AS 대기 줄인다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=518755
+- 다이닝브랜즈그룹, 가족돌봄 청소년에 '따뜻한 한 끼' 선물...사회공헌... (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=248329
+- 신용보증기금, 난방 취약가구에 연탄 6000장 전달 (sisaon.co.kr) https://www.sisaon.co.kr/news/articleView.html?idxno=207334
+- “사장님 힘드실 것 같아서”…무인 문구점 청소한 초등생 표창 (joongang.co.kr) https://www.joongang.co.kr/article/25491623
+- 계룡소방서, 화훼농가 겨울철 난방 기기 화재 예방 당부 (chungnamilbo.co.kr) http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929486
+- 한국나눔연맹, 금산에 1억5700만 원 상당 이불· 김장 김치 기탁 (chungnamilbo.co.kr) http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929470
+- 지역별 요금 제 도입 앞두고 재생·화력 발전업계 규탄…해법은 ‘난망’ (ekn.kr) https://www.ekn.kr/web/view.php?key=20261229027069186
+- 한빛원전, 함평군에 난방 비 2500만원·친환경 제설제 150톤 지원 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261229010011338
 - 집 더 지으려다 전세난 부추길 수도 있는데… 혹시 이주대책 세우셨나요... (thescoop.co.kr) https://www.thescoop.co.kr/news/articleView.html?idxno=312797
 - 경북과학대, 사과 유통 결로 예측 ‘스마트 포장기술’ 현장 실증 성공 (breaknews.com) http://www.breaknews.com/1264911
 - 한샘, 브랜드 앰배서더 '홈크루 Lite' 모집…LG생활건강 '닥터노비드', ... (sisaon.co.kr) https://www.sisaon.co.kr/news/articleView.html?idxno=207340
@@ -45,12 +54,3 @@
 - 한샘, 2027년 상반기 브랜드 앰배서더 ‘홈크루 Lite’ 150명 모집 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=20261229121643513646a9e4dd7f_30
 - 홈플러스 입점 약국 60% 폐업…올해만 27곳 문 닫았다 (dailypharm.com) https://www.dailypharm.com/user/news/346186?REFERER=NP
 - 신혼집 전부 빚이라더니…변우석 닮은꼴♥박세미, 일본서 첫 크리스마스 (tenasia.co.kr) https://www.tenasia.co.kr/article/2026122978694
-- “이웃돕기 성금으로 따뜻한 겨울나기”···강원 고성군 ‘ 난방 유 쿠... (khan.co.kr) https://www.khan.co.kr/article/202612291156001
-- 전기안전공사·국민연금공단·LX, 전북 난방 취약계층 85가구에 탄소매... (m-economynews.com) https://www.m-economynews.com/news/article.html?no=74901
-- 도입 8년 만에 가입자 80만명 넘은 '귀뚜라미보일러 카카오톡 채널' (e2news.com) http://www.e2news.com/news/articleView.html?idxno=337587
-- 2027년 재생에너지 계약시장 '민관 비용평가 전담반' 출범 (todayenergy.kr) https://www.todayenergy.kr/news/articleView.html?idxno=307613
-- 재생에너지 상한가·우대가격 다시 짠다…비용평가 전담반 출범 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122911462191556
-- "뉘집 딸이야"…아무도 시키지 않았는데 무인점포 치운 초등생 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612290060&t=NN
-- 수원시 생활행정, 시민 체감도 높이기 위한 정책 검증대 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261229010009754
-- 영림원소프트랩, 보육원 선물· 김장 ·나무 심기 나눔 전개 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=899219
-- 동국제강, 이치광 대표이사 선임…“현장 목소리 듣고, 제조 경쟁력 제... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10982797?ref=naver

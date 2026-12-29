@@ -1,55 +1,55 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-29 08:08 (한국 시간)
+갱신: 2026-12-29 09:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 하정우, ♥차정원과 결혼 후 첫 럽스타…클쓰 사진에 '좋아요' 꾸욱 (기사 1건) https://news.nate.com/view/20261228n30751
 - '이다은♥' 윤남기, 재혼 후 가슴으로 낳은 8세 딸 리은…생각만해도 ... (기사 1건) https://news.nate.com/view/20261228n30487
-- "아내가 바람났다?"…'결혼지옥' 전남편 놔두고 외국男 동거 '쇼크' [... (기사 4건) https://news.nate.com/view/20261228n31685
+- "아내가 바람났다?"…'결혼지옥' 전남편 놔두고 외국男 동거 '쇼크' [... (기사 5건) https://news.nate.com/view/20261228n31685
 - '은퇴' 조진웅, 마지막 작품서 살아 돌아왔다…김혜수·이제훈과 해피... (기사 8건) https://news.nate.com/view/20261228n32080
 - '연예인급 미모' KCM 첫째딸, 15살에 틱톡커 데뷔…인플루언서 활동 시작 (기사 1건) https://news.nate.com/view/20261228n28217
-- 클라라 父 코리아나 이승규 "동생 4년전 사망, 형수님은 양로원에" 자취 감... (기사 1건) https://news.nate.com/view/20261228n30721
-- 이혼 클라라, 휠체어 탄 이유 밝혔다…녹화 중에도 비명 "허리 못 숙여" (... (기사 1건) https://news.nate.com/view/20261228n30179
 - 조윤희, 딸 로아 입단속 "밖에서 '이동건' 부르지 말라고, '이동차'라고 부... (기사 2건) https://news.nate.com/view/20261228n30679
+- 피아니스트 권영선, 37세로 별세…크리스마스 공연 이틀 만 전해진 비보 (기사 1건) https://news.nate.com/view/20261228n19755
 - '7kg 감량' 조혜정, 뼈말라 대열 합류 [MK포토] (기사 1건) https://news.nate.com/view/20261228n28858
-- '성동일 딸' 성빈, 성균관대 이어 중앙대까지 합격…무용으로 '명문대 4관... (기사 1건) https://news.nate.com/view/20261228n20957
-- 31기 옥순, 전남친 영호 열애에 작심 폭로 "결별 세 달 만에…거짓말까지 ... (기사 5건) https://news.nate.com/view/20261228n14178
+- 31기 옥순, 전남친 영호 열애에 작심 폭로 "결별 세 달 만에…거짓말까지 ... (기사 10건) https://news.nate.com/view/20261228n14178
 - 화사, 대만서 30분 공연에 '4억'설…"젠슨황이 좋아해서 섭외" (기사 2건) https://news.nate.com/view/20261228n27293
-- '금융인♥' 손연재, 둘째 준비 근황…'생명 탄생' 위해 30억 기부 후 3살 ... (기사 1건) https://news.nate.com/view/20261228n28356
-- 김영희, 母 축의금 차별에 눈물…"내가 버는 돈은 종이냐" 울분 [말자쇼][... (기사 1건) https://news.nate.com/view/20261228n32345
 - 카리나, '세계에서 가장 아름다운 얼굴' 2위…로제 8위·장원영 22위·제니... (기사 2건) https://news.nate.com/view/20261228n24527
 - 탑♥나나, 얼굴도 안 가리고…크리스마스 데이트 포착 '달달한 연인' (기사 3건) https://news.nate.com/view/20261228n02084
-- [IS하이컷] 팝핀현준, '입국 금지' 유승준과 어깨동무 인증샷…"내 형제" (기사 1건) https://news.nate.com/view/20261228n28401
 - [공식]'통산 20번' 유재석이냐, 최초 대상 이서진이냐…SBS 연예대상 6人... (기사 4건) https://news.nate.com/view/20261228n18794
 - "왜 결혼했냐" 김지영 남편 이미지 나락…부부싸움 괜히 공개했다가[Oh!쎈... (기사 3건) https://news.nate.com/view/20261228n02792
-- "누가 딘딘이야?" 드디어 만난 연예계 도플갱어…소름 돋는 투샷 (기사 1건) https://news.nate.com/view/20261228n08881
+- 송혜교도 추가 근무 못 참아 "집에 빨리 가고싶어, 다비치 '8282' 듣는다" (기사 2건) https://news.nate.com/view/20261228n30198
+- 클라라, 13년 전 '레깅스 시구 논란'…결국 사과 "몸매 좋아 보이려…죄송" (기사 1건) https://news.nate.com/view/20261228n31207
+- 김수용, '450억 주식 부자설' 해명…"15년간 마이너스, 지금은 본전" (말자... (기사 2건) https://news.nate.com/view/20261228n31842
+- "14년 솔로라 게이설 돌았다" 서태훈, 이태원 다녀온 뒤 연애 뚝 끊긴... (기사 1건) https://news.nate.com/view/20261229n00453
+- 이이경 "최근 어머니 목소리 너무 안 좋아"…알고 보니 (솔로라서2) (기사 1건) https://news.nate.com/view/20261228n30662
+- 전효성 '더 예뻐졌네' [MK포토] (기사 1건) https://news.nate.com/view/20261228n28671
 
 ## 최근 연예 기사
-- 지코, 가수·제작자·예능인 맹활약 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MMTVYZHp5SkVZdmptS01LMHJ2dl9WOS1GT3FWczFEV1NaYkFPLU40Um9BeHRMbjZ2WW1kTGFTNTItSkNIRk9wVWpURW1aUFJvR3BJZjByeFlNM2UzRWZ6YjE0NUg?oc=5
-- [단독]가수 황영웅, 'Q&A 토크' 유튜브 하이프 1위 등극 (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTFBJNElLZ1l6T2d0MjByVTFtNzNLUVZhQUZBX0pkb2NXOU1HaTlvMGJFd3c1UmYwaEx3cVZIaTJ0MElVV3h2LV85OVp1dE1qTDUwUktSeVlaaUwwcS0zNTJmY21ZNUgwMTVwM0hN0gFvQVVfeXFMUHppRWRGUGtWWXlmYTR0MzdISWU4OXBUQnBLM1RJRFFWbEFMazFVeGNpMTJwZ3dCOVBmam5JeEN0eEtwWWJuTldsdUhnWGllUERWQk1aZWpLMktZZUMyTTFGdEFwQjF2cHBfcXpsbm80?oc=5
-- 유재석→이서진, ‘2026 SBS 연예대상’ 대상 후보 6인 공개 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6c19uOFNCUjA1X0k3TWJreFhiWHNJUFYxOC1CY01oRlZBSkF0NktrY1dDY3pQUWZvQTloMy1XbU1zZmU3cVR3V241dElzemlSblpqRDV3d2FhcFE?oc=5
-- 진도군, 엿장수의 삶과 해학 담긴 ‘진도 엿타령’ 무형유산 지정 (지이코노미) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tUlppekVMb2tsOU5zbm40TnRDYU5ja2NKampwYlVqOGNpZGU3emU5OXpVaVc2QzltM1EzRlNvSERHcW5CVWV6YXVmdklZaWpselFZMjJjZjFuZ2hua1NBa3F0TlJNa3c?oc=5
-- 의상 가지고 뭐라고 하는 사람들 보라고 남기는 건데, 치마 의상 입은 영상 올렸다가 온갖 변태새끼들 | SpinSpin 리퀘박스 (Howl.Link) https://news.google.com/rss/articles/CBMiO0FVX3lxTE1BeFhoVlRDdi13U2s0Nk8zcV92VlZDRWZxOWMxX2ZIZjZDQ2dmblVCQ0cydGFGdUZ6ZFJr?oc=5
-- [S기획] 2026년 대한민국을 사로잡은 드라마 흥행작 총결산, 최고의 드라마 TOP3... 시청자들이 열광한 이유는? (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE5acVRLTEpzbUxINFNrS3RBT3ZabndRVmo1cUNvY2tQMHdQX2RTWkF2TmtsRW5uVmxqY1haU3k5dHZtUXIxZmhRMWtaQ01yckxfTFNvdzMycVB5TThpSmFRUmgxOHNrdHpRYXNTeFFySkpxa2Fh?oc=5
-- '인간극장' 시청률 7.6%…82세 해녀 송금연, 물질 3년 더 하겠다는 이유 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE9pRmNPUlBVaWtNY2diWWUwb0g5b2FaUDQ0TWdha29MVHotMTk4WnRlVzZQNUdNQ0RiT3RKUm1WcDVZWkNOWUNNdUpXNlQybVJRRFpzbEgtZW1DQnZfNUtxWkp4TVFZZUk3SGZ2M3FxMnB1dw?oc=5
-- 이한빈, 'DIVE INTO YOU' 두 번째 콘셉트 포토 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EUDNQUjk1d0duMEJFODV6THgySjVlcTlzcGJuSWsxQ05rVW51S2l3cC1qZjhGRDl4Zl9lQkNaNFEwcVhBSjY1OXZpZGJJclFyeUVjZlZ4Zm9sTWFVeHlleE9paFYtdw?oc=5
-- SBS 새 금토드라마 '각성' 이준혁, 가장 치명적이고 숭고한 사제가 온다! 거룩한 히어로 활약 '기대UP' (인천타임스) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnZS1QQU5WZkxoYVM1Wm12TGhLNVlub09adjlrX0VCZEljaHM2VHhrY2pYdDNleGxJbXJDNDc1U3BKdUF6YnRibzN4UVdxN0lqc1VKMGdn?oc=5
-- 개그콘서트, 2026 KBS 연예대상 5관왕 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1CTW1VVl9zZW45R1JKRFhVVkFxb2tHQzZlRW5FVEpQWTk1empoOElxTUdORTBfWkhFc2NpYnoweGZLcURsRmJqTGZnMW5BVXZLQnRHOUlHVGFlWmhfdFozSm5lby1RbE9oYlY1N1RJdGJTdw?oc=5
-- izna 방지민, KBS 연예대상 베스트 커플상 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE9RazZUeU12R05sSm9wS19LS0p1YzhVNDRKWFZNYzA0ejR4R09uZk1lOExpMUtIS0h3UHBaSmN5TFlKVklWVlI1ZjFBZ2U5akdDN21yWTZfNnh4cHo5a0t4bURXNmJEck00SDdtMFVOQzVmdw?oc=5
-- 개그콘서트, KBS 연예대상 5관왕 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yNHJ3bC1sclNnenh5TklPUmFObUZ3TW5RMVVSNl9TVk42T2FoMjZ3ajBTLXFDMHVPaFo5QkEyWUtCVUx5S0JOeEhRVjF3MnpSU3hqYTBjZU9CdGZrRFNSM3BGbVU?oc=5
-- 90초 드라마 광고의 도입·갈등·반전·브랜드 결말 구조 (유스연합) https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vR1plckwyWnQtd2pXOXlXVDdKcFJfdlN6NGd0Q0JWRzBmNVJKM2JQb1Nyd01RRk1Uek9Uc3kwQnE5ZEpXVlJrRlFRODJBaTg0bm84?oc=5
-- '대세' 허남준, 날개 달린 질주…'화폐개혁'으로 쉴 새 없이 달린다 [공식] (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lTGFsOWJnWW9hSTg3VEJ4R1prRG13QXQxZnRzdUEzVC0zMXIwYy1RTmY5RVZQaU9QS2xBYXkzUnVwRGJqLU13T0dkbUQwVHR2eDl1ZUVCX2F5alpuOGlsNA?oc=5
-- ‘현혹’ 예고편 48시간 만에 1317만 회…김영광 순혈 뱀파이어, 왜 특별출연? (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE40YUc4NGt5TU90b3ZTc1ZEQWxCQVlRbnpUTElPUHQ3b3NjU0Vud0l6aU5LREZVeGZlUkE3V1lUd2V6ZU5waVpQVXQ5dElBa2NRak1BRjJR?oc=5
-- '두번째 시그널' 안재홍, 종영 소감 "금주를 기억해 주세요" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE83YmxPZjU2Yk0yWlVFNTBGSnlRdHBLU1Z1cFdMeERNRVlYU08yZ1ZHVUc1TlAzeDNrQnJnRlZTYUFKYmw4TWxkbWpvMzFmdFpVd3BLU29OY2VwRk1qaHZDUFBKd3Bzdw?oc=5
-- SBS 대상 후보, 연예대상 6명·연기대상 4명 공개 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE51Rkt2XzRnNzN0ei1Mc0lFSGN3WmJ0UVlLSkR1U3A5SXFsa0p3a3FLeXB4T0YyMVhXblNzczFTdXlSVGF0ZERQcWVQWQ?oc=5
-- 잔칫날 되기 전부터 씁쓸…KBS 연기대상, 다 애매하네 [엑's 초점] (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6MHppdkRHZ1NDVkFXRG1uSTVObVlmSENCNmhLX096bnZUc3N5cFNZcS0zanAyUjl2ZERBSnlFV19XZHZvWVFzNEVMVm9BazIzNldscw?oc=5
-- '천천히 강렬하게', 시청률 17.5% '굿파트너2' 또 제쳤다...2주 연속 화제성 1위 [공식] (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE4waE5OUUdkQ1ZmWG1VUWJUc1l1emJMNDJfX09mS1hKTUt6aXF4VWdCZTd2OXRJWmpCZUhTSTVWVG9mNHVPaFdtZGZuRkVDNHk3ZDFMcWJ4cXZxTWpHbnJzV0NpUHMzSW9DX2VkbmdDRWFRVUHSAXhBVV95cUxNN1A4RS1jdjVuU2U0Xzl6RzNCaEJFMWdOLUV4X1VpNmZUV0k5SXVyWXp5X1l3WkhzZDJqVFFVc2RNS2s0V3hEbm9qeUNUTEVPS0FhM3VCN05MWlJmUDFITWNyLVZ2ZGpNSVdvMkFxSnR4bXBFa29TVVQ?oc=5
-- ‘신병4’ 자체 최고 시청률 5.2%…30일 극장판 개봉 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HcFJkNTRuekZ2aGRIWkhkYk41TGFxS1NvbmxJel9EZFhfRjExUVRfRE1qaXJYeW9VNjh2NkZpbjRBSnlDdEp3Y21zRQ?oc=5
-- 김영희, ‘말자쇼’로 6년 만에 KBS 연예대상 대상 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MUERFUmktQlc0NGJGWms2XzUyOTQtcXVWS2dlWGRCZW5KX3lkTk9uSXVEd3kwcVVmY2hnU0gzMTNvYXpOdVYybHI1UQ?oc=5
-- [문화연예 플러스] "따뜻한 연말 되길"‥추위 녹이는 스타들의 '나눔' (MBC 뉴스) https://news.google.com/rss/articles/CBMie0FVX3lxTE04WmlwN2h0NlY5bU5zSi03VGxjN25xODVwQWZoWnVZTTdaX0ZwWVRpQXQ2MGhGOXF1NkI1MGIzTV9PWlQxWDl5QnhIcnNpN0ljUjBDeWk1VlZwYVV6R1FHM2lVRG1xckJub3J1WlVGbm5oY1ZzMUhlOENxd9IBe0FVX3lxTFB4Uzk1WXZkc3FVWGNUdHU4MmtYTmY5c2tFZW1EVk1tQi03YU02ck5JUDFxNnhIbTMtdmFKd0h1TmltMFZHOElGUHg3NV9JeEQ4bVVyY2hVWUVRY3pYR2JXM2wzWWRRNEwzYXdXV1p1UTlieXdDZWF3YWI0dw?oc=5
-- [문화연예 플러스] "차세대 K팝 주인공 누구?"‥SM·YG·JYP 신인 그룹 공개 (MBC 뉴스) https://news.google.com/rss/articles/CBMie0FVX3lxTE51VmxGazNxTlZFODV1cGxMb2FsQ3gxdVcwcTZPRHlldy1qLW1zM1FqX05xVjZVOUtRVnBQZS04MWw2RVB6M1VYWlJOZnBKbkpJWFd0QlFFTXJYUGF0cWdpeGZRTko3TXpPV2htM01VRDlNVExGM0xBSHJENNIBe0FVX3lxTFAtbERPdlI5UFpaWWRXT0xvbHZ1RHZ4Sm9lWDIxQXVGc2pwRGxwWFZPODhvWTdKMzQtbTc5U2Fkb1haVmIyOGQ2TVZleFN1RjhUVVhGY0pFT0thZWhTOWNQR0NITDNTYkJkN3JrZnNLVnVSdmpXRWdPS2pjOA?oc=5
-- 'MBC연예대상', 오늘(29일) 개최⋯'2년 연속' 유재석vs김연경 첫 대상 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE40NW16WlVqaUN4RTlIQ1pZeXh3SUdUYnFBUGhJeDFmM2FTdE1NRjZjdHpueDVNRlpGNWNaMUR2LXlQTF9JVWVrSDJyNk83Zjg?oc=5
-- [문화연예 플러스] '신인감독 김연경2' 자체 최고 시청률 종영‥창단까지? (MBC 뉴스) https://news.google.com/rss/articles/CBMie0FVX3lxTE1FbG5XSlRDSTJaaFE0aDNRSTlTT0M0TnhGYnJhaW5NbGlYa1U5TnJPaUd3UDNjUWE4dnRnZDA1dUZHNktfUWszNzRGcHRHeHNSb2FaYXdLWFdWZkNNbGJaclZHOEIxT1hlVzA3cHU5bzBMVkNJN2pzUkdtVdIBe0FVX3lxTE1TcndkQll6SDFQbnc1N0hLT2t2Y0NhSVFfQVFIVWhWM0haX3AySTlOam9RMGxOYkRBT2N0YjNfdENRNzdTdDVVYVY0ZnRRT2JLN256Vkpmc1loUG1YMHgzb2ltcmdhWm03OU1mMGJXUF9RdzBJcUVTbGFGaw?oc=5
-- [잇슈 컬처] ‘완전체’ 핑클, 음악 예능·콘서트로 본격 활동 (KBS 뉴스) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fR0pTQVlpRVVmcWlnWlZKSGtlTXYxUThXYnVMcGZua2JUN3BlVFBhRUZNVGpYUHdxWDh2N1gxOFZ3TFBveEdkakNIU095bUFMN0dqbHFzUGhVYkpLR04zckgzdkFzQQ?oc=5
-- [문화연예 플러스] 테일러 스위프트도 제친 리사‥미 CNBC "올해 아시아 최고 승자" (MBC 뉴스) https://news.google.com/rss/articles/CBMie0FVX3lxTFByN3liQUlCRExUTXFDVTl4Q0U2VlN2emRLUEE4RWR1ZEk1a1JEOWkwQ1FMU2ZEaEUwTEJWVkpDSjBZYnM4VS0xWXNock5oRzVlbGo1WjM3NGNlank4c00xdzVVeVpNejdVUm9rMWYzeHFJRk9abVpicjFTTdIBe0FVX3lxTFBTaG5fUzE0eFdGbXpsMk9rUXJhVl9sU0xPM0JSaXhBTktHVWZkckdjWkZDTFFLVFdDRFNhbURSVmV6YkRaclUtUnlVN1VOcTZiSnBaaGxFR2lCWWRRR2Y1S0w2bTYydVlMZFI5S0F1Q0N0V2Vac2FPZG90WQ?oc=5
-- 베일에 쌓인 대상 후보 ‘MBC 방송연예대상’…오늘 주인공 가린다 [돌파구] (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZOXJ0UzRmSFFUc0ZZWTVhdFBOUGVpV1hPbXU1Y1o5RzdFQUVNZXpuX3J5RjhmZ3lkcmZLNm15amwyclpGRmRybUFpWVo1MkFFdzFzckl1QVhFd3BWVnY2aHZtb2Q2QQ?oc=5
-- 따로 연락 없이 SNS로 결혼 발표…'깔끔한 배려' vs '성의 부족'[이슈N] (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PMHdIUEdRZGMwTnVzakkyencwWkhGbXE5ODBhN3NDTmd0U0tlV0FnQkNhY0RMaklwWUdWVFFQTVEySFl6S2pjQWgyandacEI4Ry1MTmpoazN6a3dlZmxXaNIBeEFVX3lxTFAwdlJET3I1Uml6LTdneHg1NTlKQTVUUGVsNlQ1UjNmTnp2ekI3eks1UENaOEVzMGF1YTM5OTBGVzNXbnBNbHNTQnBMTDZZR0lndVFRdzNCNC1Xem5NMTVvSzdYeGFIVGViRUZJWWI5STdNSVNyd2JYag?oc=5
-- "이제 겨우 자리 잡았는데"…지방 이전 발표에 청년들 '한숨' (뉴스1) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCb0stbkt5V2pZSUZRSEIweFRBLVBFd2VhV0hpQWhiWWF6ODJmQTBRRDlFeUpfcXhOUnZQZjBBZ3lzbXhwVk43NnB5Tk15cjRHQzlRVC1NTWxtbng3c3JtWUhjS2g?oc=5
+- 교원그룹 키녹, 반려동물 예능 ‘언더독’ 제작지원 (매일일보) https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3VWQ4dlpCc2hlLVVmcVh6TjBIbmhyVDkwLWhGN3JNVW5VSWNWWUtTS1gzbnhyX3J5Q3hwbTk1TDBoSlQydTdORHR0cUI5M0VJR180QVFXMkNmR3djSDJkVmJSSGc?oc=5
+- ‘스위니토드’ 윤승우 “♥전재희와 11년 열애 끝 결혼, 키스신 횟수 세며 장난” [인터뷰②] (동아일보) https://news.google.com/rss/articles/CBMidkFVX3lxTE53TFUxajJYc0lidzlkUjJ1QS1JRGdNNWZJR0xzWWdGX3ZqeU5Hd2RiaTR0aGM4ejJoS0UtNVFmUDA5bW8wY1lDMF9nX0gwaW9PajZpMkZnNG0zMXUzZ2J6dnlkRUh1bDNDOHZ0VmwtX1BkQlZEOUHSAWZBVV95cUxOZ3JfcU5wN3lfeWppYWtRS21nMHlBS2d6eXV2QUVMQzJ3OWZVcThKM2cxQXdhV054aVNsbzQyZENQell4SUNHdGRmU01rUFVhbUFscFVoU29zX1hCdUlCVWlLVHZxRUE?oc=5
+- ‘더 시즌즈’ 최장수 MC 성시경, ‘KBS 연예대상’ 올해의 예능인상 (뉴스인사이드) https://news.google.com/rss/articles/CBMibkFVX3lxTE1YMzJmUmJZbk51Tm1Qem1EdjhEUk9NTjBlbVpQNzBMSFhGdTRjdTFlcUs1NDhiWTRhRXZYZkhIVjJGZi1Bb3F6eE0yRG9EMF8yR0F6Tm1JNUVOTkdxWnh6bzNTeXdnNFhKOTdCOXNn?oc=5
+- 양초월·동사성 주연 '오늘은 여우비', 올해 중 현대 로맨스 드라마 평점 1위 (뉴스워커) https://news.google.com/rss/articles/CBMicEFVX3lxTE04cUUzYlhFVHB2S2FtWjFhdE9UZVdoeUk3R1RRTllWM01EZjFWUzAzYW01Q3o0SjJpa25xTndaaEdvN3VlWG42VXFSeHB4aEd1djdiVEhaa1NCaFRQWlhOdlpmTEFSQmx3b1pEU1llQjbSAXRBVV95cUxQYnMzR1F2ZV8wa2ZvZ1JnYU5IdDN2RGJRRmhYam9hdlN3aVVNSzl1WGtpRFR5UmFraXlHbmtoeVN3RnZqQjJXY1plVDZsbXRqMVFxVnR3TTJhLTNmaXJIZnplVEJXV3ZSenVjVHNqelRzUlZrVA?oc=5
+- 3일 동안 4680만 명 봤다…드라마 ‘해리 포터’, HBO 역대 최고 기록 ‘초대박’ (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE0wNXBKb3Z0Z2JWLTVPQkM3VVhIUW9DTHpNWlQtR2ZFdF9DTVlhbFBLRDNUd3NHLWRZZjNVdm9zQ0FQYWYzTXR5akNPbkt2ZHdRaEV1czVzdk5za3B3NFdBUE9MNWZtTFhZTkR2ZEdR?oc=5
+- 종영해도 식지 않는 열기…'100일의 거짓말', 미국 유력 매체 잇단 호평 (YTN star) https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPM3pSVERwanBBblZxS2pOeW1iWnVZYWp1eDRqS0x4QVRoOUtsdlhzWFNPRllQcnRGRjhGRC0yWUlVWjlYMmFWS0E4emY2LXdpQm1pMUpudkpjU3NGWndj?oc=5
+- '오상욱 열애설♥' 하루카, 한 달만 또 터진 '럽스타' 의혹…대놓고 포옹 영상 올렸다 [★해시태그] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXX2I1NTFZTFdZVDFtRmU3bGh6bnFkR2ZsMTBteGg3cnRXSEkwVmtwX2g0bXVqLW9fSWJtOGFSM0t0OC1mM0lxcHZvdzU3THY4dVpYSA?oc=5
+- 조진웅 은퇴작 '두번째 시그널', 종영 성적표 보니..시즌1 못 넘은 시청률 (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5lSTFYSDI4SzhNWVZBeGdZTlR6d2U0Q3hqQWQxTEY0N3VYNGJlYi10S0hoR2VRWWN4bmRqalBWOHpzMC1BRkM5b3Y0TGlFRmQtU0hMV1N3bnh4cnkxV3JId05xRF9iNGFFaHBuMDVpUVJTUVE?oc=5
+- 성시경 "내가 대상후보라니 가당치 않아"..올해의 예능인상 수상 (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxPUUxsMUpERnFOTi1LdnBNZUFWVVUzbkpmYWFvbFBOajN1RjV6ekpPZ1N3b0p4bjZLTVdvM3psWmZGNkE4Ty1WTWVXR3NldHFKVGs1QzRaMnVMRWIxMkZoX2pTNWFpRFZRUEVkTDNjQVZHOW14dnUwcDhWbnhwQkh5N0JKUGNkVWFuM19EbnQtSHhBc0nSAacBQVVfeXFMUElyU05HdURBZ0k0MlZILTI5ZDZnR1RlNnptMmg5VmRyOXhPX0JONkJ1RTU5MnRVRUl6bFZYcnQ5OXJSbXlMU0pxVTVxNmV5QnN0ajIyeTNzLUlWSXFKckRFeklXSEtKbnNXbndBVk5WZFR0TXhJbVNmM01TN01TVEYzRmtXM2xHM0xIOHM1WFhnbzNoeHRuUi1WV3dtRXJnYVViLVBNQ0E?oc=5
+- 김혜윤 차기작 4편 확정…영화와 드라마 넘나든다 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUZ3pIWmhzVHhONnZPdHpIMkw2Q0x0QVBRT0syOHVpSEhYLTdhNjNoQWt1V0RYdi10OGMzSWs0T3doQzFoVVNpZFRzVQ?oc=5
+- 2026 MBC 방송연예대상, 전현무·장도연·미나미 MC 출격 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE55YXNNVHBscm1sUmpnQ1YzMHo5cG9qaDdYSVRVQmhBWWxnN0JYV21DMTdKRTNFNTYxVVZIX1NzZ1BZVEFhd3hkRnRxc0dvcUstTDFaRzVxUEd6RnBtZExvcUwwdUpJdzVCbU1wenhYM3V2QQ?oc=5
+- 성시경, 연예대상 올해의 예능인상… "제가 대상 후보라니 가당치 않다" (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE56dVQ4cFZ4emNNX19nVGtyRkNoVlFVRE9DcUYyZ0hSVURfaVlrVjBSYldoZWNMQW1XVDlxZ0pHZDNiWlNBNlhlZ21sd1VOUFphZWJaM3FXX2lXemxzMGZ3WkU5cw?oc=5
+- 성시경, ‘더 시즌즈’ 최장수 MC·KBS 예능인상 동시 석권 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE9qWlZ4cjFPWkpKeW1tdWRMTHF2Vmc0VWxNT1RHdGotem5KNXRzYl9qSzdNdTl6TFRiQlphaV9VWUtraXY2dWVkUGZ3MWxWR1FwQWIwbVhVZ1l2SjRlRDBRNzAzN2treVJfd2JyX1Y3cVVmZw?oc=5
+- '첫 정규 컴백' 이무진, 새 타이틀곡명은 '실존주의' (스타뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE9YZUgtRFl5SEtXaFpRRThYOUcwRXpVaDRVOEkxS3NsQk9SYWk3N2J5NnFjekZIaTRVNFQ2YlYzbE5VbUdwNXBzclZYbWVlaUJ0R29RR0puV2dvS2toamxxa1ZGZXZlc1JLdjZWcE9HaDh6SWJ5?oc=5
+- 에이티즈 산, 크리스마스 열애설 직접 부인…소속사, 재유포자까지 무관용 형사고소 (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTE5XZWs5ekNnb2JHVjBsYlIzMXJsNWRhcUVqQnFWSzYwZ0E5R2NMN0gwTEdIeDJyenpiWE9yTlE3ZzNjQlJPQ2I3elpVUXBHbWJnekQ0VTZ6cW1iLTFxOXZnYXJFSy1ieEdsZjlv?oc=5
+- 성시경, 음악부터 예능까지 맹활약 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wRFRFM3R0OURGcDFtdFl6LUNhcnJ4a3lxbUpncmY0RlV5ZkVYV2xmdDNUcUJKbUlTcW4xekFQS1pOOTA2V2lqN0xPaEFjeGY0MXd2d0tFaFVsbWI1OGQwNlJnNjg?oc=5
+- ‘개그콘서트’, KBS 연예대상 대상 김영희 포함 5개 부문 수상 (비즈엔터) https://news.google.com/rss/articles/CBMicEFVX3lxTE9ER01JQWdLaFotQzlHUE9UaUxJNVYyV2d0NUtmVjVUYnR0V3NoMHF5amY1UkFXMjlGYlFmbUswTnhvVENSTnVRRFkwRHE0azhLN3VIWWVwRHppaU1vN0pIYi1ld0xlMjluS3NEdGpwanM?oc=5
+- ‘나는 솔로’ 31기 옥순, 영호 새 열애 제보에 SNS 폭로…9월 교제·아파트 요구 주장 (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTE96TW92LVlXYW1YdDZiU1doYVM3M01SZHdheVl1Y3JxbEpMQm1aT09BVFNGVHhEQWd4MUNheTNHeDU1a014Qzh2a21Sd1BqbjdxdmFUSU5iV05yY0pXS2wya1cxdGctTTZ1eVJV?oc=5
+- 앳하트, 1월 18일 컴백 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WdDRuN055R2NXc1V3VnZBSmJGMkFuR3FXZUd3TW1xRG11T1ZlTUx3Z2huRHFPUlQ3OXBvd09UX01QbEN1Z1VJRE5jWHpIcFhKa0pIcHZtaTlBOHRXNlNUeDVyV3U?oc=5
+- ‘MBC 방송연예대상’, 차준환·김설현·구자욱 시상자 출격…대상 주인공은? (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZSWlwVTVyUHpyMFNkNU9ocmtpczM3WU8xTjY4T014RTZQY2t6c3BHX0p6Y3B0M2pUdFl6UkdwcEdLa3B1ZmtzV0RwQ21jRjlyRVRoVW1lNEV0bXJ2NG5NVzQ4NkQ2UQ?oc=5
+- 10년만 돌아온 시즌2...7.4% 시청률로 종영한 '한국 드라마' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE10LU1iVG40MjNUTG52aFFmUjlndHEyTTQtNUx3bmNSOGRHbUVSUXJQOWZ1OHRxTFBQMHpWRGo3ZFByQ0h2UGJkUUFpSFY0YW9PQjBzNW9R?oc=5
+- 데뷔 못하면 데이터 삭제…국내 최초 풀 AI 오디션 예능 ‘데데삭’ 30일 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HMlpDMjk5dHR2MDJ4RnplZ0NWVXJ1dHNuX2JpeHdtMHZ6TW5nbUVBa0hRU0lYM2Ffa0ZMUjRwNW9VaTRnNGl1LTRKYTU1Yjd5dm81TEhDOHVNRXJqZm1DcVN5NFZVUQ?oc=5
+- 시즌 마무리 '신인감독 김연경2'가 남긴 것? 12주 연속 일요일 비드라마 화제성 1위 (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE8tU20tZEhCMXJCWEZ6UEVtc0dHdDM0YjVpaGlZVDcwY0twZXRqYmUxQ2dFOURHTm5kYmI4UFZENkJ4RlZTcWZPT3RkYWo3bXM2cTU2Zjk4U0JOMV9UeXJZVlZ5a0dVdDRKX3NNOFdwaGFrRXVK?oc=5
+- MBC 방송연예대상, 대상·방송시간·라인업 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aU1dqXzh1a2FoVldxUGJ4aWtuMW9VcXhJSTRDSHZIQXBqbHRmSFJaZ1Zzalp5aGxHdXZwZkRQMkpuaVpRLWN0T0VNQ2JDU0J0NHo0N3U0aEo2ZURfajJpdkZFY2o?oc=5
+- ‘두번째 시그널’ 최고 시청률 7.4%… 조우진 무너뜨리고 김혜수·이제훈·조진웅 재회 [차트IS] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE16TXhfcy1rWHd0dGtaTnl0R1F3aUhXemI1NVA1TGxuNUJMUHNTaFlhRzFsVkxzUFlRajBrVG9SOER6SVFCN1VPNTBGeVV1OWkxZ1FHUDF1cWFCVE0?oc=5
+- ‘신인감독 김연경2’ 종영, 12주 연속 일요일 예능 2054 시청률 1위 (천지일보) https://news.google.com/rss/articles/CBMiakFVX3lxTFBWTm0wNzN1Tk9hS20xbnh5dlBDb0p5QTMyVXFVUkhMNkMxS01ncmZJWjdrU2ROWDFfRm1DMHJzdGE4RERtMmY1SmN2c1NZYklGTXZkMTVuT1dUS1Jqd01zQk9zV3ludl80T0E?oc=5
+- ‘런닝맨’ 류현진·이대호 편 4.3%…올해 자체 최고·동시간대 1위 (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTE44S0wyS2VFWTZPbzVhX2FtdDJVUmJQRmViVFJLcUpWcXlHSFpERE9vTUpTZzg0anB3S1l3LVozZWlNUlVQTV9kVEtYeExuOV96ejVVdnpHamdaTUFsbURycVZzcExiQnJtd0ZN?oc=5
+- ‘두번째 시그널’, 조진웅 리스크 딛고 유종의 미…자체 최고 시청률 7.4% 종영 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDaUY1NzJaYzVfNEJlQ092NndoMlpNZFJ4TVZnTUI5N0dHcTI2NUNZWWhCWnh2eHYtbjB1Um9nYWhyY0NpSU5CNGtZdmNIcUZndFliclJkRzVpY25CVXB3SjBNMFhsZw?oc=5
+- 한효주·공명, 13년 만의 재회… “내 손 잡으라 후회 안 하게 해주겠다” (‘너의 그라운드’) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VN3JWNUhBamItS2RiZ21SZkgxc2FHV2tyM2NNTVRWaDBFbVZDYUM1S0tzQTVDQUdXb2o4a21WNzZGb1FsMGl0NGFBc1lwR25Td3lGSTM0aUdvakZOR0RwUnVJdw?oc=5
+- ‘신인감독 김연경2’ 전 회차가 다 레전드‥역대급 스포츠 예능 탄생 (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FSjZDZF85LVNFQ3FXbGJ4aTQ4T3RMWHZRaHlqVlJORExBM0o1bWd6V0pHQ1RyWkRZbjYySjRtSzJfN0NFc2xaVEZlY2NoWTlEVEhQN1N4elRhMXlkYVMyVFNOdk5rcXVN?oc=5

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:08:42.526829+09:00",
+ "updated": "2026-12-29T09:08:42.337352+09:00",
  "hot": [
   {
    "name": "렉스턴",
@@ -38,9 +38,19 @@
    "why": []
   },
   {
+   "name": "GV90",
+   "count": 4,
+   "prev": 4,
+   "rise": -53,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
+  },
+  {
    "name": "싼타페",
-   "count": 5,
-   "prev": 13,
+   "count": 4,
+   "prev": 14,
    "rise": -55,
    "moto": false,
    "why": [
@@ -58,16 +68,6 @@
    ]
   },
   {
-   "name": "GV90",
-   "count": 3,
-   "prev": 4,
-   "rise": -53,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
-  },
-  {
    "name": "GV70",
    "count": 3,
    "prev": 0,
@@ -76,18 +76,18 @@
    "why": []
   },
   {
-   "name": "셀토스",
+   "name": "아이오닉 5",
    "count": 2,
-   "prev": 1,
-   "rise": -37,
+   "prev": 2,
+   "rise": -2,
    "moto": false,
    "why": []
   },
   {
-   "name": "아토 3",
-   "count": 1,
-   "prev": 0,
-   "rise": -38,
+   "name": "셀토스",
+   "count": 2,
+   "prev": 1,
+   "rise": -37,
    "moto": false,
    "why": []
   }

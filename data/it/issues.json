@@ -1,82 +1,136 @@
 {
- "updated": "2026-12-29T08:08:42.526829+09:00",
+ "updated": "2026-12-29T09:08:42.337352+09:00",
  "all": [
   {
-   "name": "유출",
-   "count": 55,
+   "name": "해킹",
+   "count": 40,
    "items": [
     {
-     "title": "동원F&B 콜센터 대행업체 해킹 …고객 전화번호 5168개 유출",
-     "link": "https://www.mt.co.kr/living/2026/12/29/2026122817311313093",
-     "t": "2026-12-29T08:04:00+09:00",
-     "by": "mt.co.kr"
+     "title": "동원F&B, 콜센터 대행업체 서버 해킹 …일부 고객 개인정보 유출",
+     "link": "https://www.cnbizm.com/news/articleView.html?idxno=326239",
+     "t": "2026-12-29T09:10:00+09:00",
+     "by": "cnbizm.com"
     },
     {
-     "title": "동원F&B, 고객 전화번호 5168개 유출 …콜센터 대행사 해킹",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309204",
-     "t": "2026-12-29T08:00:00+09:00",
-     "by": "financialpost.co.kr"
+     "title": "AI 해킹에 中 3대 국유은행 '비상'…2027년 보안 예산 10~15% 증액",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725874",
+     "t": "2026-12-29T09:10:00+09:00",
+     "by": "digitaltoday.co.kr"
     },
     {
-     "title": "카카오클라우드 해킹 … 개인정보 유출 , 관리자 계정 탈취·인증키 유출 ...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210575",
-     "t": "2026-12-29T07:48:00+09:00",
-     "by": "dailysecu.com"
+     "title": "카카오클라우드도 해킹 …관리자 계정 탈취· 개인정보 유출",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004316",
+     "t": "2026-12-29T09:06:00+09:00",
+     "by": "it.chosun.com"
     },
     {
-     "title": "믿었던 삼성전자까지 당했다...1,600건 임직원 정보 유출 [자막뉴스]",
-     "link": "https://www.ytn.co.kr/_ln/0134_202612290734065771",
-     "t": "2026-12-29T07:34:00+09:00",
-     "by": "ytn.co.kr"
+     "title": "의협 홈페이지 해킹 …회원의사 징계 여부·면허번호까지 뚫렸다",
+     "link": "https://www.dailypharm.com/user/news/346218?REFERER=NP",
+     "t": "2026-12-29T09:06:00+09:00",
+     "by": "dailypharm.com"
     },
     {
-     "title": "삼성 갤럭시 스튜디오 헤드폰 유출…에어팟 맥스 대신 소니 WH-1000XM6 닮...",
-     "link": "https://www.wikitree.co.kr/articles/1187142",
-     "t": "2026-12-29T06:08:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "AI 해킹에 뚫린 중국 금융망…결제통제· 보안 투자 강화",
+     "link": "https://www.yna.co.kr/view/AKR20261229032500009?input=1195m",
+     "t": "2026-12-29T09:06:00+09:00",
+     "by": "yna.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "개인정보",
+   "count": 33,
+   "items": [
+    {
+     "title": "동원F&B, 콜센터 대행업체 서버 해킹 …일부 고객 개인정보 유출",
+     "link": "https://www.cnbizm.com/news/articleView.html?idxno=326239",
+     "t": "2026-12-29T09:10:00+09:00",
+     "by": "cnbizm.com"
+    },
+    {
+     "title": "카카오클라우드도 해킹 …관리자 계정 탈취· 개인정보 유출",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004316",
+     "t": "2026-12-29T09:06:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
+     "title": "교보증권도 해킹 사고···고객·임직원 개인정보 유출",
+     "link": "http://www.koreastocknews.com/news/articleView.html?idxno=123110",
+     "t": "2026-12-29T09:00:00+09:00",
+     "by": "koreastocknews.com"
+    },
+    {
+     "title": "증권가로 확산하는 해킹 피해… 교보증권도 992명 개인정보 유출",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365245",
+     "t": "2026-12-29T08:52:00+09:00",
+     "by": "biztribune.co.kr"
+    },
+    {
+     "title": "“악성코드 됐다” 비판까지…클로드, 무단 개인정보 수집 논란",
+     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0800&key=20261229.99099009356",
+     "t": "2026-12-29T08:50:00+09:00",
+     "by": "kookje.co.kr"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 26,
+   "count": 23,
    "items": [
     {
-     "title": "[미리 보는 2027]보안 뚫린 은행들…예산·인력 강화 고삐",
-     "link": "https://news.bizwatch.co.kr/article/finance/2026/12/22/0036",
-     "t": "2026-12-29T08:00:00+09:00",
-     "by": "bizwatch.co.kr"
-    },
-    {
-     "title": "AI 키우고 R&D 살린 과기정통부…사이버 보안은 숙제로",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725678",
-     "t": "2026-12-29T07:30:00+09:00",
+     "title": "AI 해킹에 中 3대 국유은행 '비상'…2027년 보안 예산 10~15% 증액",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725874",
+     "t": "2026-12-29T09:10:00+09:00",
      "by": "digitaltoday.co.kr"
     },
     {
-     "title": "BGF리테일, 보안 강화 약속 열흘 만에 또 뚫렸다…CU 점주·근무자 4만84...",
-     "link": "https://sateconomy.co.kr/news/view/1065554789109650",
-     "t": "2026-12-29T07:30:00+09:00",
-     "by": "sateconomy.co.kr"
+     "title": "[2026 K-산업 결산⑥ 통신] 요금·보안 고친 이통3사, 내년 ' AI 수익화' 본...",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=104029",
+     "t": "2026-12-29T09:06:00+09:00",
+     "by": "newsian.co.kr"
     },
     {
-     "title": "AI 투자의 역설…글로벌 은행권, 기술 예산 사이버 보안 에 돌린다",
-     "link": "https://www.g-enews.com/view.php?ud=202612290718075922fda4f5ab74_1",
-     "t": "2026-12-29T07:30:00+09:00",
-     "by": "g-enews.com"
+     "title": "AI 해킹에 뚫린 중국 금융망…결제통제· 보안 투자 강화",
+     "link": "https://www.yna.co.kr/view/AKR20261229032500009?input=1195m",
+     "t": "2026-12-29T09:06:00+09:00",
+     "by": "yna.co.kr"
     },
     {
-     "title": "[초점] 안랩 AI 플러스, 160분 보안 조사 16분으로 끝낸다",
-     "link": "https://www.itdaily.kr/news/articleView.html?idxno=243951",
-     "t": "2026-12-29T07:00:00+09:00",
-     "by": "itdaily.kr"
+     "title": "금융 보안 원, 금융 AI 서비스 23개 모의 공격…대부분 일반적 수법 방어",
+     "link": "https://www.raonnews.com/news/article.html?no=63983",
+     "t": "2026-12-29T09:02:00+09:00",
+     "by": "raonnews.com"
+    },
+    {
+     "title": "라온시큐어, 금융권·공공기관 '양자내성암호 수혜' 본격화…\"보안 솔루...",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=761026",
+     "t": "2026-12-29T08:58:00+09:00",
+     "by": "newsprime.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 21,
+   "count": 20,
    "items": [
+    {
+     "title": "코스피, 미중 반도체 갈등·쿠바 공습 딛고 반등할까",
+     "link": "https://www.kbmaeil.com/article/20261229500045",
+     "t": "2026-12-29T08:54:00+09:00",
+     "by": "kbmaeil.com"
+    },
+    {
+     "title": "中 AI 반도체 산업 '질적 성장'...한국 업계는?",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174391",
+     "t": "2026-12-29T08:52:00+09:00",
+     "by": "choicenews.co.kr"
+    },
+    {
+     "title": "iM증권 \" 반도체 기판, 내년 공급 부족 심화…삼성전기·대덕전자·심텍...",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145713",
+     "t": "2026-12-29T08:40:00+09:00",
+     "by": "popcornnews.net"
+    },
     {
      "title": "[삼성vsLG 로봇 전쟁] 반도체 , 휴머노이드로 한계 넘는다…밸류체인 승...",
      "link": "https://news.dealsitetv.com/articles/180550",
@@ -88,132 +142,78 @@
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725736",
      "t": "2026-12-29T08:00:00+09:00",
      "by": "digitaltoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "LG유플러스",
+   "count": 12,
+   "items": [
+    {
+     "title": "LG유플러스, 대한민국브랜드대상 장관상 수상…\"고객 중심 경영 인정\"",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02751926645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-29T09:10:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "엔비디아·마이크론 거래대금 370억달러… AI 반도체에 뭉칫돈 몰렸다",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518580",
-     "t": "2026-12-29T07:54:00+09:00",
+     "title": "LG유플러스, 대한민국브랜드대상 장관상…고객 중심 경영 성과",
+     "link": "https://news.tf.co.kr/read/economy/2406295.htm",
+     "t": "2026-12-29T09:09:00+09:00",
+     "by": "tf.co.kr"
+    },
+    {
+     "title": "LG유플러스, 고객 의견 반영한 서비스 개선으로 장관상 수상",
+     "link": "https://www.sidae.com/article/2026122908351026654",
+     "t": "2026-12-29T09:08:00+09:00",
+     "by": "sidae.com"
+    },
+    {
+     "title": "LG유플러스, 대한민국브랜드대상 우수상...고객 의견 반영한 서비스 개...",
+     "link": "https://hbnpress.com/news/view/1065571526977846",
+     "t": "2026-12-29T09:08:00+09:00",
+     "by": "hbnpress.com"
+    },
+    {
+     "title": "LG유플러스, 대한민국브랜드대상 산업통상부 장관상 수상",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518598",
+     "t": "2026-12-29T09:02:00+09:00",
      "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "반도체 통제법에 쿠바 공격까지…위험자산 회피 심리↑ [마켓 브리핑]",
-     "link": "https://biz.sbs.co.kr/article_hub/20000355474?division=NAVER",
-     "t": "2026-12-29T07:32:00+09:00",
-     "by": "biz.sbs.co.kr"
-    },
-    {
-     "title": "[2027 산업전망①] 반도체 , 메모리만 2조달러 …'피크' 우려는 여전",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451591",
-     "t": "2026-12-29T07:10:00+09:00",
-     "by": "einfomax.co.kr"
     }
    ]
   },
   {
-   "name": "뚫렸다",
-   "count": 16,
+   "name": "투자",
+   "count": 14,
    "items": [
     {
-     "title": "AI 해킹에 아시아 금융권 줄줄이 뚫렸다…암호화폐 지갑은 안전할까",
-     "link": "http://coinreaders.com/281711",
-     "t": "2026-12-29T08:10:00+09:00",
-     "by": "coinreaders.com"
+     "title": "[2026 산업 결산③] 석유화학 불황에 사업 재편…고부가 사업 투자 가속",
+     "link": "https://www.newspost.kr/news/articleView.html?idxno=228863",
+     "t": "2026-12-29T09:10:00+09:00",
+     "by": "newspost.kr"
     },
     {
-     "title": "BGF리테일, 보안 강화 약속 열흘 만에 또 뚫렸다…CU 점주·근무자 4만84...",
-     "link": "https://sateconomy.co.kr/news/view/1065554789109650",
-     "t": "2026-12-29T07:30:00+09:00",
-     "by": "sateconomy.co.kr"
-    },
-    {
-     "title": "'말 몇 마디에' 아마존 AI도 뚫렸다…해킹, 봇물 터지나",
-     "link": "https://www.fnnews.com/news/202612290401470551",
-     "t": "2026-12-29T06:04:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "의사 14만 명 개인정보 털렸나… 대한의사협회, 해커에 뚫렸다",
-     "link": "https://www.hankookilbo.com/news/article/A2026122821080000623?did=NA",
-     "t": "2026-12-28T21:18:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "카카오클라우드도 뚫렸다… 개인정보 ·인증 정보 유출 정황",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725836",
-     "t": "2026-12-28T20:14:00+09:00",
-     "by": "digitaltoday.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "비서",
-   "count": 15,
-   "items": [
-    {
-     "title": "[중국 비즈니스 트렌드&동향] 데이터도 매장에서 사고, 결제는 AI 비서가...",
-     "link": "https://platum.kr/archives/302266",
-     "t": "2026-12-29T08:06:00+09:00",
-     "by": "platum.kr"
-    },
-    {
-     "title": "[2027 산업전망④] 네카오·통신3사, 2027년 ' AI 비서' 대전",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451592",
-     "t": "2026-12-29T07:10:00+09:00",
-     "by": "einfomax.co.kr"
-    },
-    {
-     "title": "'저렴한 요금제' 찾아달랬더니…통신3사 중 한 곳에 몰렸다 [ AI 비서 실력...",
-     "link": "https://www.hankyung.com/article/202612285615g",
-     "t": "2026-12-29T06:01:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "\"싼 요금제 찾아줘\" AI 에 물었더니…1~5위 전부 '이 회사' [ AI 비서 실력고...",
-     "link": "https://www.hankyung.com/article/202612285615g",
-     "t": "2026-12-29T06:01:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "장난감 구매부터 식당 예약까지…쏟아지는 AI 비서 써보니",
-     "link": "https://www.mt.co.kr/tech/2026/12/29/2026121810462387867",
-     "t": "2026-12-29T05:30:00+09:00",
-     "by": "mt.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "새해",
-   "count": 13,
-   "items": [
-    {
-     "title": "새해 첫주부터 AA급 공모채 러시…대기업·증권사 최대 6조 육박",
-     "link": "https://www.yna.co.kr/view/AKR20261228146100008?input=1195m",
-     "t": "2026-12-29T07:00:00+09:00",
+     "title": "AI 해킹에 뚫린 중국 금융망…결제통제· 보안 투자 강화",
+     "link": "https://www.yna.co.kr/view/AKR20261229032500009?input=1195m",
+     "t": "2026-12-29T09:06:00+09:00",
      "by": "yna.co.kr"
     },
     {
-     "title": "\"새해 여유자금 여기로\"…고금리 파킹통장 출시 잇달아",
-     "link": "https://www.newsis.com/view/NISX20261228_0003926389",
-     "t": "2026-12-29T07:00:00+09:00",
-     "by": "newsis.com"
+     "title": "뉴패러다임인베스트먼트, '스타트뷰'에 프리A 투자",
+     "link": "https://www.public25.com/news/articleView.html?idxno=61157",
+     "t": "2026-12-29T08:44:00+09:00",
+     "by": "public25.com"
     },
     {
-     "title": "\"올해 쓴 돈, 내년에 모을 돈\"…금융 서비스 로 새해 준비",
-     "link": "https://view.asiae.co.kr/article/2026122816291286081",
-     "t": "2026-12-29T06:50:00+09:00",
-     "by": "view.asiae.co.kr"
+     "title": "퇴직연금 투자 ETF 옥석 가리기(1)",
+     "link": "https://www.globalepic.co.kr/view.php?ud=2026122908262715097cc35ccc5c_29",
+     "t": "2026-12-29T08:44:00+09:00",
+     "by": "globalepic.co.kr"
     },
     {
-     "title": "\"2027년 새해가 두렵다\"…총·실탄 사들이고 생수·식량 쟁인다, 무슨일...",
-     "link": "https://www.imaeil.com/page/view/2026122906395684869",
-     "t": "2026-12-29T06:41:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "[2027 AI 전망] 새해 AI 성패 가를 3대 병목은 ‘메모리·돈·전력’",
-     "link": "https://www.g-enews.com/view.php?ud=2026122901231739820c8c1c064d_1",
-     "t": "2026-12-29T06:16:00+09:00",
-     "by": "g-enews.com"
+     "title": "앤트로픽 연구 결과에 소폭 반등했지만… 여전히 무거운 비트코인 투자...",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518607",
+     "t": "2026-12-29T08:40:00+09:00",
+     "by": "pinpointnews.co.kr"
     }
    ]
   }

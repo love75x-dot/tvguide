@@ -1,10 +1,28 @@
 {
- "updated": "2026-12-29T08:08:42.526829+09:00",
+ "updated": "2026-12-29T09:08:42.337352+09:00",
  "car": [
   {
    "name": "자율주행",
-   "count": 67,
+   "count": 57,
    "items": [
+    {
+     "title": "경기도교육청, 자율주행 인재 양성… 내년 특성화고 3곳 확대",
+     "link": "https://www.metroseoul.co.kr/article/20261228501215",
+     "t": "2026-12-29T09:04:00+09:00",
+     "by": "metroseoul.co.kr"
+    },
+    {
+     "title": "中 네오릭스, 무인배송 자율주행 차 100만대 양산 도전",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725862",
+     "t": "2026-12-29T08:52:00+09:00",
+     "by": "digitaltoday.co.kr"
+    },
+    {
+     "title": "KAIST 자율주행 AI, 가상도로서 3만 차례 훈련…엔비디아 국제대회 혁신...",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94531",
+     "t": "2026-12-29T08:38:00+09:00",
+     "by": "worktoday.co.kr"
+    },
     {
      "title": "“주차부터 도심·고속도로까지 안전하게”..,볼보·엔비디아, 자율주행 ...",
      "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63573",
@@ -16,31 +34,31 @@
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451589",
      "t": "2026-12-29T07:10:00+09:00",
      "by": "einfomax.co.kr"
-    },
-    {
-     "title": "[글로벌 차(車) 재편] 샤오펑, AI 칩 제니스로 2027년 B2B·L4 자율주행 ...",
-     "link": "https://www.g-enews.com/view.php?ud=2026122905240380492bd56fbc3c_1",
-     "t": "2026-12-29T05:32:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "경기도교육청, ' 자율주행 교육 수료식·대회' 성료…특성화고 자율주행 ...",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=733593",
-     "t": "2026-12-29T04:56:00+09:00",
-     "by": "cstimes.com"
-    },
-    {
-     "title": "' 자율주행 선점' 글로벌 레이스… 현대차도 추격 '가속 페달'",
-     "link": "https://www.mt.co.kr/industry/2026/12/29/2026122819520843854",
-     "t": "2026-12-29T04:10:00+09:00",
-     "by": "mt.co.kr"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 33,
+   "count": 34,
    "items": [
+    {
+     "title": "[기업 소식] 현대차 18종 수상·LIG 5000억 조달…기내 독서·요리 예능·...",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106345",
+     "t": "2026-12-29T08:50:00+09:00",
+     "by": "dailypop.kr"
+    },
+    {
+     "title": "실적은 하이브리드로, 몸값은 로봇으로…현대차 '쌍끌이' 성장 전망",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065570325137894",
+     "t": "2026-12-29T08:48:00+09:00",
+     "by": "megaeconomy.co.kr"
+    },
+    {
+     "title": "中 전기차 캐나다 상륙… 현대차 ·기아 '북미 방어선' 위협",
+     "link": "https://www.newspim.com/news/view/20261228000691",
+     "t": "2026-12-29T08:18:00+09:00",
+     "by": "newspim.com"
+    },
     {
      "title": "[자동차 인사이드] 中, 車표준 1000건 넘게 제·개정 추진…현대차·기아...",
      "link": "https://www.g-enews.com/view.php?ud=2026122907484438592bd56fbc3c_1",
@@ -52,31 +70,55 @@
      "link": "https://www.seoulfn.com/news/articleView.html?idxno=647025",
      "t": "2026-12-29T07:11:00+09:00",
      "by": "seoulfn.com"
+    }
+   ]
+  },
+  {
+   "name": "전기차",
+   "count": 27,
+   "items": [
+    {
+     "title": "[2026 자동차 결산] 전기차 캐즘·관세 장벽·중국 공습에 휘청…'생존 ...",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=220992",
+     "t": "2026-12-29T09:00:00+09:00",
+     "by": "srtimes.kr"
     },
     {
-     "title": "[2027 산업전망⑤] 美 자율주행·中 전기차 파상공세…갑갑한 현대차",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451589",
-     "t": "2026-12-29T07:10:00+09:00",
-     "by": "einfomax.co.kr"
+     "title": "고급 전기차 의 대중화…루시드, '6000만원대' 신차 2종 승부수",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725865",
+     "t": "2026-12-29T09:00:00+09:00",
+     "by": "digitaltoday.co.kr"
     },
     {
-     "title": "［자동차 인사이드］ 현대차 체코 공장, 순이익 60% 급감…전기차 3종 생...",
-     "link": "https://www.g-enews.com/view.php?ud=202612290649544592bd56fbc3c_1",
-     "t": "2026-12-29T07:00:00+09:00",
-     "by": "g-enews.com"
+     "title": "폴스타4 흥행에 힘받은 폴스타…韓 전기차 시장 공략 가속",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2035945",
+     "t": "2026-12-29T08:52:00+09:00",
+     "by": "m-i.kr"
     },
     {
-     "title": "실적 우려에 꺾인 현대차…반등 열쇠는 '로봇·SDV'",
-     "link": "https://www.newsis.com/view/NISX20261228_0003926454",
-     "t": "2026-12-29T07:00:00+09:00",
-     "by": "newsis.com"
+     "title": "아이오닉5 N에서 GV90까지…전기차 4년 연속 '올해의 차'",
+     "link": "https://www.gpkorea.com/news/articleView.html?idxno=150047",
+     "t": "2026-12-29T08:22:00+09:00",
+     "by": "gpkorea.com"
+    },
+    {
+     "title": "中 전기차 캐나다 상륙… 현대차 ·기아 '북미 방어선' 위협",
+     "link": "https://www.newspim.com/news/view/20261228000691",
+     "t": "2026-12-29T08:18:00+09:00",
+     "by": "newspim.com"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 30,
+   "count": 27,
    "items": [
+    {
+     "title": "中 AI 반도체 산업 '질적 성장'...한국 업계는?",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174391",
+     "t": "2026-12-29T08:52:00+09:00",
+     "by": "choicenews.co.kr"
+    },
     {
      "title": "[삼성vsLG 로봇 전쟁] 반도체, 휴머노이드로 한계 넘는다…밸류체인 승...",
      "link": "https://news.dealsitetv.com/articles/180550",
@@ -100,84 +142,42 @@
      "link": "http://www.issuenbiz.com/news/articleView.html?idxno=83085",
      "t": "2026-12-29T01:30:00+09:00",
      "by": "issuenbiz.com"
-    },
-    {
-     "title": "반도체 수출만 내년에도 ‘맑음’… 철강-석유화학 4년째 ‘흐림’",
-     "link": "https://www.donga.com/news/Economy/article/all/20261228/135279168/2",
-     "t": "2026-12-29T00:31:00+09:00",
-     "by": "donga.com"
-    }
-   ]
-  },
-  {
-   "name": "전기차",
-   "count": 25,
-   "items": [
-    {
-     "title": "다시 뛰는 전기차, 넓어진 선택지…2026 자동차업계 결산",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=733535",
-     "t": "2026-12-29T08:06:00+09:00",
-     "by": "cstimes.com"
-    },
-    {
-     "title": "[2027 산업전망⑤] 美 자율주행·中 전기차 파상공세…갑갑한 현대차",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451589",
-     "t": "2026-12-29T07:10:00+09:00",
-     "by": "einfomax.co.kr"
-    },
-    {
-     "title": "［자동차 인사이드］ 현대차 체코 공장, 순이익 60% 급감…전기차 3종 생...",
-     "link": "https://www.g-enews.com/view.php?ud=202612290649544592bd56fbc3c_1",
-     "t": "2026-12-29T07:00:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "\"중국發 전기차 쓰나미 넘으려면…직접 보조금 ·상계관세 총동원해야\"[만...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01790886645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-29T05:41:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "中 전기차 공세에 밀린 美 포드…독일 자동차 생산 100년 만에 접는다",
-     "link": "https://www.dailian.co.kr/news/view/1732751/?sc=Naver",
-     "t": "2026-12-29T00:01:00+09:00",
-     "by": "dailian.co.kr"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 22,
+   "count": 25,
    "items": [
     {
-     "title": "마곡에 'AI 제설 로봇' 떴다…강서구 \"전국 첫 시범운영\"",
-     "link": "https://www.yna.co.kr/view/AKR20261229019700004?input=1195m",
-     "t": "2026-12-29T08:09:00+09:00",
-     "by": "yna.co.kr"
+     "title": "강서구, 민·관 협력으로 제설 로봇 도입…예산 절감·실증 거쳐",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795094",
+     "t": "2026-12-29T09:04:00+09:00",
+     "by": "gukjenews.com"
     },
     {
-     "title": "휴머노이드 로봇, 안전조치 하면 펜스 없이 사람과 협업 가능",
-     "link": "https://view.asiae.co.kr/article/2026122907474700174",
-     "t": "2026-12-29T07:47:00+09:00",
+     "title": "폴라리스AI, SK인텔릭스와 웰니스 로봇 협력…새안양신협에 '나무엑스'...",
+     "link": "https://view.asiae.co.kr/article/2026122908571211004",
+     "t": "2026-12-29T08:57:00+09:00",
      "by": "view.asiae.co.kr"
     },
     {
-     "title": "코티나 조립하던 현대차···환갑 앞두고 로봇 사업 속도",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=647025",
-     "t": "2026-12-29T07:11:00+09:00",
-     "by": "seoulfn.com"
+     "title": "폴라리스AI, 새안양신협에 AI 웰니스 로봇 '나무엑스' 공급",
+     "link": "https://www.newspim.com/news/view/20261229000137",
+     "t": "2026-12-29T08:56:00+09:00",
+     "by": "newspim.com"
     },
     {
-     "title": "실적 우려에 꺾인 현대차…반등 열쇠는 '로봇·SDV'",
-     "link": "https://www.newsis.com/view/NISX20261228_0003926454",
-     "t": "2026-12-29T07:00:00+09:00",
-     "by": "newsis.com"
+     "title": "폴라리스AI, SK인텔릭스와 웰니스 로봇 사업 협력…상호금융권 공략",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145718",
+     "t": "2026-12-29T08:54:00+09:00",
+     "by": "popcornnews.net"
     },
     {
-     "title": "휴머노이드 로봇 끼임 사고는 어떻게 막지…안전지침 나왔다",
-     "link": "https://www.nocutnews.co.kr/news/6628167?utm_source=naver&utm_medium=article&utm_campaign=20261229060012",
-     "t": "2026-12-29T06:01:00+09:00",
-     "by": "nocutnews.co.kr"
+     "title": "폴라리스AI, SK인텔릭스와 웰니스 로봇 사업 협력…'나무엑스' 공급",
+     "link": "https://www.mt.co.kr/stock/2026/12/29/2026122908441074744",
+     "t": "2026-12-29T08:50:00+09:00",
+     "by": "mt.co.kr"
     }
    ]
   },

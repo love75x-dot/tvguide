@@ -1,46 +1,64 @@
 {
- "updated": "2026-12-29T17:06:20.927800+09:00",
+ "updated": "2026-12-29T18:08:49.375771+09:00",
  "car": [
   {
    "name": "자율주행",
-   "count": 46,
+   "count": 40,
    "items": [
+    {
+     "title": "[인터뷰] 김시우 TS 자율주행 본부장 “ 자율주행 기술 격차 좁힐 열쇠는...",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026122917551453067",
+     "t": "2026-12-29T17:56:00+09:00",
+     "by": "busan.com"
+    },
+    {
+     "title": "KAIST, 가상 도로서 3만 번 운전한 자율주행 AI",
+     "link": "http://www.gocj.net/news/articleView.html?idxno=155825",
+     "t": "2026-12-29T17:50:00+09:00",
+     "by": "gocj.net"
+    },
+    {
+     "title": "카네기멜런·스탠퍼드와 겨뤘다...KAIST, 엔비디아 자율주행 AI 대회서 혁...",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=208184",
+     "t": "2026-12-29T17:34:00+09:00",
+     "by": "livebiz.today"
+    },
+    {
+     "title": "자율주행 사고대비 車보험도 진화 … SW 안전성·운행 환경까지 따진다",
+     "link": "https://www.mk.co.kr/article/12245265",
+     "t": "2026-12-29T17:26:00+09:00",
+     "by": "mk.co.kr"
+    },
     {
      "title": "카카오모빌리티, 플랫폼 경쟁력 앞세워 자율주행 상용화 속도 높인다",
      "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197126",
      "t": "2026-12-29T17:06:00+09:00",
      "by": "wikileaks-kr.org"
-    },
-    {
-     "title": "쏘카, 자율주행 사업 키운다…서비스 상용화에 데이터 판매도",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026122915444485547",
-     "t": "2026-12-29T16:54:00+09:00",
-     "by": "newsway.co.kr"
-    },
-    {
-     "title": "현대차그룹 자율주행 양산 'D-1년'…박민우 사장 \"내년은 더 힘든 속도전...",
-     "link": "https://www.electimes.com/news/articleView.html?idxno=376708",
-     "t": "2026-12-29T16:20:00+09:00",
-     "by": "electimes.com"
-    },
-    {
-     "title": "원격통제· 자율주행 으로 수색·정찰… 장병 생존성 향상",
-     "link": "https://www.ajunews.com/view/20261229155634324",
-     "t": "2026-12-29T16:04:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "세계는 자율주행 상용화 속도전…한국은 어디쯤 왔나",
-     "link": "https://www.metroseoul.co.kr/article/20261229500784",
-     "t": "2026-12-29T15:48:00+09:00",
-     "by": "metroseoul.co.kr"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 29,
+   "count": 27,
    "items": [
+    {
+     "title": "CES 10번째 찾는 정의선… 자동차 넘어 로봇·AI로 미래 그린다",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011323",
+     "t": "2026-12-29T18:00:00+09:00",
+     "by": "asiatoday.co.kr"
+    },
+    {
+     "title": "정부, '휴머노이드 로봇 안전 가이드' 마련…국제표준보다 앞서",
+     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978935&call_from=naver_news",
+     "t": "2026-12-29T17:28:00+09:00",
+     "by": "korea.kr"
+    },
+    {
+     "title": "[CES 2027] 물건 나르는 차에 로봇까지… 기아 의 구상은?",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=762657",
+     "t": "2026-12-29T17:12:00+09:00",
+     "by": "econovill.com"
+    },
     {
      "title": "강서구, 전국 최초 'AI 제설 로봇' 도입",
      "link": "https://news.tf.co.kr/read/life/2406706.htm",
@@ -52,24 +70,6 @@
      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509661",
      "t": "2026-12-29T15:51:00+09:00",
      "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "전국 최초 ‘AI 제설 로봇’…강서구, 마곡역 2대 첫 투입 [메트로]",
-     "link": "https://www.etoday.co.kr/news/view/2666480",
-     "t": "2026-12-29T15:36:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "로봇까지 전고체 배터리 탑재 기대…2차전지 소재주 들썩",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518813",
-     "t": "2026-12-29T15:02:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "'로봇 수술' 괜찮지만...'AI 일자리 대체'는 걱정",
-     "link": "https://www.ytn.co.kr/_ln/0106_202612291502015929",
-     "t": "2026-12-29T15:02:00+09:00",
-     "by": "ytn.co.kr"
     }
    ]
   },
@@ -111,8 +111,20 @@
   },
   {
    "name": "전기차",
-   "count": 23,
+   "count": 22,
    "items": [
+    {
+     "title": "롯데렌탈, 제주 렌터카에 신형 투싼·BYD 전기차 2종 추가 투입",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892387",
+     "t": "2026-12-29T17:44:00+09:00",
+     "by": "getnews.co.kr"
+    },
+    {
+     "title": "전기차 고장부터 화재 예방까지…제주 첫 전문시설 개소",
+     "link": "https://www.jejumaeil.net/news/articleView.html?idxno=408221",
+     "t": "2026-12-29T17:18:00+09:00",
+     "by": "jejumaeil.net"
+    },
     {
      "title": "현대엔지니어링 전기차 충전망 투자 효과 '시차' 감내, 나태준 당장 적...",
      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455537",
@@ -130,24 +142,48 @@
      "link": "https://www.hankyung.com/article/2026122976551",
      "t": "2026-12-29T16:03:00+09:00",
      "by": "hankyung.com"
+    }
+   ]
+  },
+  {
+   "name": "사륜구동",
+   "count": 17,
+   "items": [
+    {
+     "title": "삼성 화재 \"사륜구동도 빙판길 제동 과신 금물\"...11월 '빙판길' 관심도 ...",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=202612291731341593d0a8833aad_23",
+     "t": "2026-12-29T17:54:00+09:00",
+     "by": "thebigdata.co.kr"
     },
     {
-     "title": "전기차가 2.5초만에 시속 100㎞",
-     "link": "https://www.mk.co.kr/article/12245122",
-     "t": "2026-12-29T16:02:00+09:00",
-     "by": "mk.co.kr"
+     "title": "삼성 화재 분석, 겨울철 눈·빙판길 미끄럼사고율 사륜구동이 가장 높아...",
+     "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256454",
+     "t": "2026-12-29T17:32:00+09:00",
+     "by": "nextdaily.co.kr"
     },
     {
-     "title": "차세대 전기차 'GLB' 상륙…10분 충전으로 260㎞ 질주",
-     "link": "https://www.hankyung.com/article/2026122976651",
-     "t": "2026-12-29T15:56:00+09:00",
-     "by": "hankyung.com"
+     "title": "사륜구동도 빙판길엔 속수무책…겨울철 미끄럼사고 주의",
+     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331698",
+     "t": "2026-12-29T17:30:00+09:00",
+     "by": "pointdaily.co.kr"
+    },
+    {
+     "title": "사륜구동도 빙판길선 못 서...삼성 화재 , \"충분한 안전거리·감속 운행 필...",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70447",
+     "t": "2026-12-29T16:36:00+09:00",
+     "by": "newsroad.co.kr"
+    },
+    {
+     "title": "삼성 화재 \"사륜구동 차량 눈·빙판길 미끄럼사고율 0.79%로 가장 높아\"",
+     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=7469",
+     "t": "2026-12-29T15:30:00+09:00",
+     "by": "newsmap.co.kr"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 20,
+   "count": 18,
    "items": [
     {
      "title": "중국산 전기차에 밀린 현대차, 5대 전략으로 맞서지만",
@@ -180,49 +216,25 @@
      "by": "inews24.com"
     }
    ]
-  },
-  {
-   "name": "볼보 ES90",
-   "count": 10,
-   "items": [
-    {
-     "title": "볼보, ES90 스탠다드 서스펜션 모델 추가…창립 100주년 기념 할인도",
-     "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=207356",
-     "t": "2026-12-29T17:02:00+09:00",
-     "by": "sisaon.co.kr"
-    },
-    {
-     "title": "서스펜션 바꾸고 7000만원 가격대로... 볼보 ES90 선택지 확대",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322872",
-     "t": "2026-12-29T16:24:00+09:00",
-     "by": "wolyo.co.kr"
-    },
-    {
-     "title": "볼보, ES90 에어 서스펜션 빼고 가격 낮춰… 기존 대비 157만원 낮아",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004394",
-     "t": "2026-12-29T16:14:00+09:00",
-     "by": "it.chosun.com"
-    },
-    {
-     "title": "볼보 'ES90' 가격 낮춘 스탠다드 추가…300만원 할인에 '7천만원대'",
-     "link": "https://www.gpkorea.com/news/articleView.html?idxno=150069",
-     "t": "2026-12-29T15:20:00+09:00",
-     "by": "gpkorea.com"
-    },
-    {
-     "title": "볼보, ES90 스탠다드 서스펜션 모델 출시",
-     "link": "https://www.mk.co.kr/article/12245036",
-     "t": "2026-12-29T14:54:00+09:00",
-     "by": "mk.co.kr"
-    }
-   ]
   }
  ],
  "moto": [
   {
    "name": "오토바",
-   "count": 33,
+   "count": 30,
    "items": [
+    {
+     "title": "오토바이 좌회전하다 연석 충돌..운전자 숨져",
+     "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=293427",
+     "t": "2026-12-29T17:32:00+09:00",
+     "by": "busanmbc.co.kr"
+    },
+    {
+     "title": "' 오토바이 천국' 베트남, 전기바이크 열풍",
+     "link": "https://www.hankyung.com/article/2026122991461",
+     "t": "2026-12-29T17:31:00+09:00",
+     "by": "hankyung.com"
+    },
     {
      "title": "무단횡단 70대 치어 숨졌는데…40대 오토바이 운전자, 1·2심 모두 무죄...",
      "link": "https://www.busan.com/view/busan/view.php?code=2026122915010520058",
@@ -240,18 +252,42 @@
      "link": "https://www.kgnews.co.kr/news/article.html?no=925621",
      "t": "2026-12-29T16:30:00+09:00",
      "by": "kgnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "천룡인 아파트",
+   "count": 6,
+   "items": [
+    {
+     "title": "\"배달 오토바이 못 들어와\"...'천룡인 아파트' 263곳 절반이 강남·서초",
+     "link": "http://www.inews24.com/view/9992958",
+     "t": "2026-12-29T13:27:00+09:00",
+     "by": "inews24.com"
     },
     {
-     "title": "부산 범곡교차로서 좌회전하던 오토바이 경계석 충돌···60대 운전자 숨...",
-     "link": "https://idsn.co.kr/news/view/1065594244593815",
-     "t": "2026-12-29T16:00:00+09:00",
-     "by": "idsn.co.kr"
+     "title": "“ 오토바이 세우고 걸어가라”…배달 갑질 ‘천룡인’ 아파트 전국 263곳",
+     "link": "https://www.mk.co.kr/article/12244572",
+     "t": "2026-12-28T21:24:00+09:00",
+     "by": "mk.co.kr"
     },
     {
-     "title": "무단횡단자 치어 숨지게 한 오토바이 운전자, 항소심도 무죄",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000100444",
-     "t": "2026-12-29T15:53:00+09:00",
-     "by": "jnilbo.com"
+     "title": "배달 오토바이 출입 막는 ‘천룡인 아파트’ 전국 263곳… 서울 강남권...",
+     "link": "https://www.segye.com/newsView/20261228514114?OutUrl=naver",
+     "t": "2026-12-28T18:03:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "라이더유니온 “천룡인 아파트 전국 263곳···몇몇 고급아파트 유별난...",
+     "link": "https://weekly.khan.co.kr/article/202612281554001",
+     "t": "2026-12-28T15:54:00+09:00",
+     "by": "weekly.khan.co.kr"
+    },
+    {
+     "title": "강남 89곳, 서초 43곳... 라이더들이 제보한 '천룡인 아파트' 지도",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297995&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "t": "2026-12-28T14:22:00+09:00",
+     "by": "ohmynews.com"
     }
    ]
   }

@@ -1,50 +1,50 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-29 17:06 (한국 시간)
+갱신: 2026-12-29 18:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 92건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법, 부작용
-- **독감** (질환·증상, 기사 27건)
+- **혈당** (질환·증상, 기사 91건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법, 부작용
+- **독감** (질환·증상, 기사 26건)
 - **당뇨** (질환·증상, 기사 21건) · 많이 다룬 방향: 효능, 부작용, 먹는 법, 에 좋은
-- **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **다이어트** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능
-- **요가** (운동·생활, 기사 7건) · 많이 다룬 방향: 에 좋은, 효능
+- **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능
+- **요가** (운동·생활, 기사 8건) · 많이 다룬 방향: 에 좋은, 효능
+- **혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은
 - **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **고혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **대상포진** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은
 - **우울증** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
-- **감기** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **면역력** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 먹는 법
+- **염증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 에 좋은
 - **유산균** (영양제, 기사 5건) · 많이 다룬 방향: 먹는 법, 효능
+- **감기** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **골다공증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
-- **단백질** (영양제, 기사 4건)
 
 ## 최근 24시간 건강 소식
+- 유방촬영술 판독에 AI 쓰려면 ‘추가 비용’… “건강 불평등 우려” (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902954.html
+- 남성암 1위 '전립선암' PSA 검사, 55세부터 고려 권고해야 하는 이유 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=892400
+- 동네약국부터 교회까지…자살 예방 에 민간도 힘 보탰다 (newsis.com) https://www.newsis.com/view/NISX20261229_0003928177
+- 수협중앙회, 내년 1월부터 내수면 어선도 '소형어선전손사고보험' 가입... (suhyupnews.co.kr) https://www.suhyupnews.co.kr/news/articleView.html?idxno=41053
+- 대구광역정신건강복지센터, 내년 2월 말까지 대구수성우체국으로 이전 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095995
+- 청소년·청년이 만드는 '마약제로 대한민국'…예방활동 우수작 11점 선정 (factin.co.kr) https://www.factin.co.kr/news/articleView.html?idxno=7633
+- [ 건강 ] 스키장에서 비틀린 무릎… '전방십자인대파열' 가능성 살펴야 (maxmovie.com) https://www.maxmovie.com/news/articleView.html?idxno=503691
+- 우연이 아닌 건강 의 격차, AI로 해결할 수 있을까 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297801&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- 제주대, 중국 2개 대학과 AI 바이오소재 공동연구 추진 (jejudomin.co.kr) https://www.jejudomin.co.kr/news/articleView.html?idxno=403817
+- “한 해 환자 20만명” 서울아산병원, 심장병 치료 성과 보고서 첫 공개 (kormedi.com) https://kormedi.com/?p=2933584
+- “사우나에서 스쿼트” 안재현 밝힌 다이어트 법… 심혈관에 부담될 수도 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902207.html
+- 의료가 거처를 정하는 사회, 장애인 건강주치의는 무엇을 바꿔야 하는가... (beminor.com) https://www.beminor.com/news/articleView.html?idxno=30892
+- 젊은 사람들만 걸리는 줄 알았는데…6070 파고든 질환 [건강!톡] (hankyung.com) https://www.hankyung.com/article/2026122990757
+- 대한당뇨병학회 박정환 대정부이사 “국민 건강 위한 일에 여야 따로 없... (medigatenews.com) https://www.medigatenews.com/news/3380115129
+- 농진청 "한파 대비해 축사 시설·보온 보강해 피해 예방해야" (news1.kr) https://www.news1.kr/economy/agri-food/6402076
+- 만성 질환 진료비 97조 원 넘어…사망자의 79% (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261229172648ws8
+- 한미사이언스, 화장품·건강식품 6종 K-브랜드 인증 획득 (koreaittimes.com) https://www.koreaittimes.com/news/articleView.html?idxno=160639
+- 임플란트, 충치 없어도 잇몸 염증 주의해야…씹는 습관 따라 사용 기간... (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612291026238122f34b3b3f63_12
+- 경기도의회 의회운영연구회, '시민참여' 판 키운다…기본조례 제정 연구... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=100967
+- [공기업 센터] 한국 식품 안전관리인증원·한전KDN·한국조폐공사 (iminju.net) http://www.iminju.net/news/articleView.html?idxno=174819
+- 여성 위한 기능성 영양제, “이 ‘4가지’는 먹지 마세요” (lady.khan.co.kr) https://lady.khan.co.kr/khlady.html?mode=view&artid=202612291716001&code=14
+- 일상 속 요가로 건강한 일터 만드는 포스코 포항제철소 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261229010009950
+- 증상 없는 만성콩팥병, 심장마비까지? 콩팥이 보내는 이상 신호 (chosun.com) https://www.chosun.com/national/welfare-medical/2026/12/29/KVXST4TCSBA5VBJ32JMS454J2Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 임플란트, 심는 것보다 관리 가 중요…“잇몸뼈 손상되면 재수술 위험” (inews24.com) http://www.inews24.com/view/9993152
+- 포항 남구보건소·해병대교육훈련단, 군 장병 건강관리 맞손 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=566292
+- [건강꿀팁] 눈물·시야 흐림엔 '증상 메모'를 해 보세요…진료실 설명이... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187432
 - 위고비·마운자로 최근 연구서 비만·당뇨 치료 초월한 초대박 효능 발... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187416
 - 화성특례시 만세구보건소, 한파 취약계층 5556명 건강 관리 강화 (siminilbo.co.kr) https://siminilbo.co.kr/news/newsview.php?ncode=1160256732618325
 - [건강술래] 알코올성 췌장염, 가장 확실한 재발 예방 법은? (goodmorningcc.com) https://www.goodmorningcc.com/news/articleView.html?idxno=458541
 - ‘AI 가짜 의사’ 내세운 건강식품·화장품 광고 365건 적발 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902491.html
-- 공복 혈당 정상인데 당화혈색소는 '당뇨병 전단계'..원인 및 예방 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=892390
-- 연구원 수·연구개발비 전국 최하위 제주… KAIST·제주대 공동대학원 출... (fnnews.com) https://www.fnnews.com/news/202612291655077483
-- 임신성 당뇨 산모, 붙이는 혈당 측정기 쓰니…측정 이행률 98% (news1.kr) https://www.news1.kr/bio/welfare-medical/6402040
-- [건강리포트] 임신성 당뇨병, 손끝 채혈 대신 '붙이는 혈당 측정기'..."효... (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213787
-- 치매 환자, 낙상 후 사망 위험 더 높았다… 걸음걸이와 균형 변화도 놓... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72063
-- 부천시, ‘4대 브랜드 스포츠’로 도시 경쟁력 높인다… 시민 건강 ·지역... (kyeonggi.com) https://www.kyeonggi.com/article/20261229580153
-- '6시 내고향' 경기 여주 가지 농가, 다양한 요리에 활용되는 건강 먹거... (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=574100
-- 셀트리온, 자가면역질환 신약 ‘CT-P77’ 한·미 임상 1상 IND 제출 (mediapen.com) https://www.mediapen.com/news/view/1147770
-- 직장공장새마을운동 문경시협의회, 아동 40여 명에 성탄 선물 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095947
-- 안보현, 지난해 이어 올해도 1억 기부…소아암 환아 치료비 지원 (mk.co.kr) https://www.mk.co.kr/article/12245183
-- 포항시 남구보건소·해병대교육훈련단, 군 장병 맞춤형 통합 건강관리 ... (kbmaeil.com) https://www.kbmaeil.com/article/20261229500638
-- 한국해양과학기술원 연구팀, 사회문제해결 R&D 우수성과 선정 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=735903
-- 포스코 포항제철소, 평일 '데일리 요가' 운영…근골격계 질환 예방 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3795721
-- 한미사이언스, '아데시 5종·텐텐맛 멀티비타민' K-브랜드 정부인증 획... (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=309378
-- 건양대 '지역융합 의과학자 양성 연구인턴십' 운영 (newsis.com) https://www.newsis.com/view/NISX20261229_0003928104
-- 충북도, 겨울철 자연재난 예방 캠페인 (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=366240
-- 항암에 자가면역질환 더했다…셀트리온, 韓·美 임상 1상 IND 제출 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065598713884488
-- 대구한의대·에이팜 건강 , 인재 양성·취업 지원 업무협약 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095936
-- 임플란트, 평생 쓰려면 잇몸 주위 염증 관리 가 관건 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=892382
-- [김해소식]겨울철 한랭 질환 응급실감시체계 운영 등 (newsis.com) https://www.newsis.com/view/NISX20261229_0003928081
-- 만성 질환 진료비 100조 육박…건보 진료비 증가분 92% 차지 [헬시타임] (sedaily.com) https://www.sedaily.com/article/20132226?ref=naver
-- 돈 들여 버리던 수산 부산물… 건강기능식품 ·화장품 원료로 (yna.co.kr) https://www.yna.co.kr/view/AKR20261229144900051?input=1195m
-- "52주 후 체중 18.54% 감소"...JW중외제약, 비만 신약 국내 임상 3상 승인 (kdfnews.com) http://www.kdfnews.com/news/articleView.html?idxno=192885
-- 공복 혈당은 정상인데 당화혈색소 높다면⋯당뇨 걱정해야 할까? (kormedi.com) https://kormedi.com/?p=2933383
-- 만성 질환 진료비 97조 3000억…전체 진료비 81% 차지 (busan.com) https://www.busan.com/view/busan/view.php?code=2026122916240933035
-- “매일 먹으면 몸 달라진다”… 한파 속 ‘ 건강 지켜주는’ 식품 3가지 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901734.html

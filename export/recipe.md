@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-29 17:06 (한국 시간)
+갱신: 2026-12-29 18:08 (한국 시간)
 ## 지금 뜨는 요리
 - **된장전골** (알토란)
 - **산나물소갈비찜** (알토란)
@@ -15,7 +15,6 @@
 - '흑백 요리 사3' 일주일 앞으로...논란의 백종원·안성재 품고 가는 넷플... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=522103
 - CJ제일제당, '흑백요리사3' 공식 파트너 참여…콘텐츠 연계 제품 사업 확... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217428
 - 안성재, '흑백 요리 사3' 앞두고 유튜브 복귀 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612280180
-- [오늘의 브랜드] 한샘, 넷플릭스 ‘흑백 요리 사’ 시즌3 공식 스페셜 파... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=159086
 - "인공 성격 무첨가"…아이유, 1월 출격 '굿 걸 레시피 ' MV 티저 (joynews24.com) http://www.joynews24.com/view/9992453
 - 아이유, 신곡 '굿 걸 레시피 ' 티저…통조림 광고 패러디 (news1.kr) https://www.news1.kr/entertain/music/6399796
 - CJ제일제당, ‘흑백 요리 사3’ 공식 파트너 참여…K-푸드 IP 시너지 확대 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612280024

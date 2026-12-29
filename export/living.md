@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-29 17:06 (한국 시간)
+갱신: 2026-12-29 18:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 69건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
+- **난방** (계절 살림, 기사 73건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
 - **김장** (계절 살림, 기사 34건)
 - **보일러** (계절 살림, 기사 29건) · 많이 다룬 방향: 절약, 방법
 - **가습기** (계절 살림, 기사 13건) · 많이 다룬 방향: 주의
@@ -10,9 +10,9 @@
 - **결로** (청소·세탁, 기사 7건)
 - **정리** (정리·수납, 기사 6건) · 많이 다룬 방향: 방법
 - **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 추천
-- **동파** (계절 살림, 기사 3건) · 많이 다룬 방향: 주의
 - **공기청정기** (계절 살림, 기사 2건)
 - **다이소** (주방·생활용품, 기사 2건)
+- **동파** (계절 살림, 기사 2건)
 - **신혼집** (인테리어·가구, 기사 2건)
 - **건조기** (청소·세탁, 기사 1건)
 - **고물가** (생활비·절약, 기사 1건) · 많이 다룬 방향: 추천
@@ -30,27 +30,26 @@
 - **노트북** (디지털·가전) 클릭 ▲14% · 블로그 후기 3519085
 
 ## 대형마트소식
-- 트레이더스 많이 언급된 품목: 연말 홈파티, 장바구니, 스타벅스, 선물세트, CJ제일제당
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 함양 칠성면업사 임채장 대표, 지곡면 어려운 이웃에 목화솜 이불 기탁 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502917
+- 신용보증기금, 난방 취약계층 대상 '사랑의 연탄배달' 봉사활동 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=762575
+- 평창군, 한파쉼터 운영실태 집중 점검…우체국 7곳도 운영 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3795813
+- 오늘N 맛집 소개, 통일촌 7가지 버섯 두부전골과 60년 씨간장 밥상…주... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=639850
+- 전기안전공사, 전북혁신도시 이전 기관과 85가구에 탄소매트 '쾌척' (e-platform.net) http://www.e-platform.net/news/articleView.html?idxno=108288
+- 보성 벌교농협, ‘2026년 사랑의 김장 담그기 행사’ 진행 (nongmin.com) https://www.nongmin.com/article/20261229500628
+- 센트럴칸타빌어린이집·중소기업청주융합회, 연말 이웃사랑 실천 (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2458964
+- "더는 버틸 수 없다"··· 전기 료 내고도 새해 불 꺼질 홈플러스 아시아... (pointe.co.kr) https://www.pointe.co.kr/news/articleView.html?idxno=89922
+- REC 가중치 대체할 우대가격이 재생에너지 투자 향방 가른다 (epj.co.kr) http://www.epj.co.kr/news/articleView.html?idxno=40122
+- 전기안전공사, 난방 취약계층에 탄소매트 전달 (todayenergy.kr) https://www.todayenergy.kr/news/articleView.html?idxno=307672
+- 전북혁신도시 공공기관 3곳, 난방 취약계층에 탄소매트 85개 지원 (jeollailbo.com) http://www.jeollailbo.com/news/articleView.html?idxno=821209
+- 남부발전 등 4개 기관, 발달장애인과 연말 봉사…월동용품 기부 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=518937
+- 고무장갑에 반창고를 ‘쓱’ 붙여보세요… 살림 고수들은 다 아는 방법... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187438
+- 신보, 한파 속 대구 취약계층 20가구에 연탄 6000장 전달 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=145836
+- 신용보증기금, 동구 난방 취약계층 '사랑의 연탄배달' 봉사 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=566306
+- 추경호 대구시장, 청사 청소원 휴게실 찾아 격려 (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=566269
 - 클럽 대신 김장 하는 마당에서 음악을 트는 이유, 노포즈(NO PAUSE) (harpersbazaar.co.kr) https://www.harpersbazaar.co.kr/article/1915666
 - 에너지업계 "산업용 전기요금 인하 부담, 비수도권 발전사에 떠넘기나" (e2news.com) http://www.e2news.com/news/articleView.html?idxno=337602
 - 대한적십자사봉사회 이천시협의회, 보호시설 아동·청소년에 방한용품... (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=925640
 - 당진 송악사회복지관, GS-EPS 후원으로 취약계층 13가구에 김장 김치 (idjnews.kr) https://www.idjnews.kr/news/articleView.html?idxno=305008
-- 1인가구 겨울 난방 고민…"고지서 본 뒤엔 수면양말부터 찾는다" [1인가... (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=106169
-- 공단소방서, 겨울철 한파에 따른 난방 기구 화재 예방 당부 (fpn119.co.kr) http://fpn119.co.kr/261547
-- 기후부 1실·2국·4과 신설…전력·용수·순환경제 역량 결집 (newstomato.com) http://www.newstomato.com/ReadNews.aspx?no=1325648&inflow=N
-- 라면 트리부터 김장 김치까지 이웃에게 전한 연말 선물 (mygoyang.com) http://www.mygoyang.com/news/articleView.html?idxno=91892
-- 서왕진 "산업용 전기요금 인하 부담, 한전·지역 발전사업자에 떠넘겨선... (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376754
-- 두루마리 휴지 냉장고에 넣어보세요…살림꾼도 깜짝 놀라게 됩니다 [위... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187310
-- 고양시, 경로당 난방 ·제설함 살피며 ‘겨울나기’ 대비 (breaknews.com) http://www.breaknews.com/1265048
-- 현금 271억 주고 산 청담동 건물 허물더니…이수만의 승부수 [집코노미... (hankyung.com) https://www.hankyung.com/article/202612298875H
-- 남원 금동에 취약계층 성금·물품 기탁 잇따라…성금 70만 원· 난방 유 지... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3795674
-- 환경산업기술원 내포 이전 반발 … '집적화' 원칙 논란 (safetimes.co.kr) https://www.safetimes.co.kr/news/articleView.html?idxno=249060
-- 신보, 대구지역 난방 취약계층에 연탄 6000장 기부 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=2026122911554823959817d053b9_12
-- 관리비 빼고도 월세 97만 원…서울 직장인들 주거비 부담 커졌다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185479
-- 금산군 연말 온정 이불· 김장 김치·성금 이어져 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=944662
-- 장흥군, 재가 의료급여 대상자 10가구에 난방 용품 지원 (pressian.com) https://www.pressian.com/pages/articles/2026122915303950708?utm_source=naver&utm_medium=search
-- 사랑의네트워크, 복지 사각지대 50가정에 김장 김치 나눔 (siminsori.com) https://www.siminsori.com/news/articleView.html?idxno=403009
-- 영림원소프트랩, 취약계층 김장 지원 73% 확대⋯보육원 아동 선물 나눔 (inews24.com) http://www.inews24.com/view/9993100

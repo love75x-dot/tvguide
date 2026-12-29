@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-29 17:06 (한국 시간)
+갱신: 2026-12-29 18:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 78건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
-- **손흥민** (축구, 기사 53건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
-- **KLPGA** (골프, 기사 48건) · 많이 다룬 방향: 경기 결과, 부상
-- **이강인** (축구, 기사 47건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과, 부상
+- **K리그** (축구, 기사 79건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과, 부상
+- **손흥민** (축구, 기사 52건) · 많이 다룬 방향: 경기 결과, 이적·계약, 대표팀, 부상
 - **신유빈** (기타 종목, 기사 45건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
+- **KLPGA** (골프, 기사 44건) · 많이 다룬 방향: 부상, 경기 결과
+- **이강인** (축구, 기사 42건) · 많이 다룬 방향: 대표팀, 이적·계약, 경기 결과, 부상
 - **이정현** (농구, 기사 41건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
-- **김민재** (축구, 기사 35건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과, 대표팀
+- **김민재** (축구, 기사 35건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과
 - **김연경** (배구, 기사 19건) · 많이 다룬 방향: 대표팀
-- **오현규** (축구, 기사 18건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
+- **오현규** (축구, 기사 17건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **V리그** (배구, 기사 15건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
-- **피겨** (기타 종목, 기사 13건)
 - **KBL** (농구, 기사 12건) · 많이 다룬 방향: 경기 결과
+- **안세영** (기타 종목, 기사 12건)
+- **피겨** (기타 종목, 기사 12건)
 - **이정후** (야구, 기사 11건) · 많이 다룬 방향: 경기 결과
-- **김길리** (기타 종목, 기사 10건)
-- **안세영** (기타 종목, 기사 10건)
+- **김길리** (기타 종목, 기사 9건)
 
 ## 지금 스포츠 이슈
-1. **KLPGA** (언론사 34곳)
+1. **역대** (언론사 37곳)
+   - 2026년 K리그 입장 수입 446억원…1·2부 객단가는 역대 최고 https://www.ajunews.com/view/20261229173036872
+   - 관중 줄었는데 객단가는 역대 최고... K리그 입장 수입 446억 원, 수원·대... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102989
+   - 韓 축구 역대 최고 수비수인데 "나쁜 계약" 역대급 혹평 나왔다…"연봉... https://www.interfootball.co.kr/news/articleView.html?idxno=701723
+2. **K리그** (언론사 32곳)
+   - [속보] 광주FC, ' K리그 1 잔류' 이끈 이정규 감독 경질 https://www.namdonews.com/news/articleView.html?idxno=933459
+   - [공식발표] K리그 2 부산, '전 충북청주' 루이 퀸타 선임… "자랑스러워할... http://www.footballist.co.kr/news/articleView.html?idxno=218333
+   - 2026년 K리그 입장 수입 446억원…1·2부 객단가는 역대 최고 https://www.ajunews.com/view/20261229173036872
+3. **KLPGA 투어** (언론사 13곳)
    - 총상금 368억, 대회당 상금 12.3억…2027 KLPGA 투어, 역대 최대 규모로 ... https://www.sedaily.com/article/20132209?ref=naver
+   - 총상금 368억…2027 KLPGA 투어 역대 최대 규모 https://www.sedaily.com/article/20132209?ref=naver
    - 30개 대회·총상금 368억 원…2027시즌 역대 최대 규모 완성한 KLPGA 투어... https://mhnse.com/news/articleView.html?idxno=1756802
-   - 12년 역사 맥콜 모나용평 오픈 사라졌다… KLPGA 2027년 일정은 역대 최대 https://www.edaily.co.kr/News/Read?newsId=04267286645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-2. **역대** (언론사 38곳)
-   - 2026시즌 K리그 입장 수입 446억 '역대 2위'... K리그 1·2 객단가는 나란... https://www.starnewskorea.com/sports/2026/12/29/2026122916060127900
-   - 2026시즌 K리그 1·2 입장 수입 '446억원'…역대 두 번째 https://www.newsis.com/view/NISX20261229_0003927859
-   - 2026년 K리그 입장 수익 '446억'…공식 집계 이래 역대 두 번째 https://www.news1.kr/sports/soccer/6401972
-3. **K리그** (언론사 27곳)
-   - 2026시즌 K리그 입장 수입 446억 '역대 2위'... K리그 1·2 객단가는 나란... https://www.starnewskorea.com/sports/2026/12/29/2026122916060127900
-   - 프로축구 K리그 2 서울 이랜드, 구단 유스 출신 양재민·양승민 형제와 ... https://www.maniareport.com/view.php?ud=2026122911410419546cf2d78c68_19
+4. **사임 박충균** (언론사 11곳)
+   - 대한축구협회 현영민 전력강화위원장, 1년 8개월 만에 사임…박충균 직... https://www.newspim.com/news/view/20261229001143
+   - 현영민 축구협회 전력강화위원장 사임...박충균 대행 체제 https://www.ytn.co.kr/_ln/0107_202612291757176358
+   - 현영민 축구협회 전력강화위원장 사임, 박충균 직무대행 체제…변성환... https://sports.donga.com/sports/article/all/20261229/135286102/1
+5. **1위** (언론사 19곳)
+   - [줌인] 승강제 경계 허문 ‘단가 경쟁’… K리그 객단가 1위는 2부 대구 https://www.g-enews.com/view.php?ud=202612291738536892c80e3d9589_1
+   - 객단가 1위로 증명된 대구 시민들의 대구FC 사랑 https://www.imaeil.com/page/view/2026122917040610244
    - 대구, K리그 전체 객단가 1위...입장수입 최다는 서울 https://www.ytn.co.kr/_ln/0107_202612291649372985
-4. **프로** (언론사 25곳)
-   - 서울 이랜드, 구단 유스 출신 양재민·양승민 형제와 프로 계약…형은 ... https://www.mediapen.com/news/view/1147827
-   - 하나투어, '프로 동반 골프 기획전' 출시…여행·레슨 결합 상품 운영 http://www.ftoday.co.kr/news/articleView.html?idxno=373125
-   - 유한킴벌리, 임희정 프로와 '좋은느낌' 20만 패드 기부…누적 100만 https://daily.hankooki.com/news/articleView.html?idxno=1439881
-5. **출신 양재민** (언론사 10곳)
-   - 서울 이랜드, 구단 유스 출신 양재민·양승민 형제와 프로 계약…형은 ... https://www.mediapen.com/news/view/1147827
-   - 프로축구 K리그 2 서울 이랜드, 구단 유스 출신 양재민·양승민 형제와 ... https://www.maniareport.com/view.php?ud=2026122911410419546cf2d78c68_19
-   - [공식발표] '수비엔 형, 골문엔 동생' 서울E, 유스 출신 양재민·양승민... http://www.footballist.co.kr/news/articleView.html?idxno=218327
 6. **OK저축은행** (언론사 15곳)
+   - 한국배구연맹, 구단해체 언급한 OK저축은행에 공식 입장 요구 http://www.gndomin.com/news/articleView.html?idxno=502897
+   - “사과해” VS “왜 반말해”… KOVO-OK저축은행, ‘해체설’ 두고 갑론... https://www.munhwa.com/article/11642089?ref=naver
    - “차라리 구단을 없애자는 생각도”…OK저축은행 단장 발언에 KOVO 발칵 https://www.edaily.co.kr/News/Read?newsId=04414886645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - KOVO·OK저축은행의 감정싸움… 리그 흥행은 어디로[인&아웃] https://www.donga.com/news/Sports/article/all/20261229/135283873/1
-   - "언론 플레이 중단하라" OK저축은행, 한국배구연맹 입장문에 전면 반박 http://www.hansbiz.co.kr/news/articleView.html?idxno=899421
 
 ## 최근 24시간 스포츠 소식
-- 서울 이랜드, 구단 유스 출신 양재민·양승민 형제와 프로 계약…형은 ... (mediapen.com) https://www.mediapen.com/news/view/1147827
-- 탁구 주천희, 16년만에 종합선수권 여자단식 2연패…대회 2관왕 (newsis.com) https://www.newsis.com/view/NISX20261229_0003928033
-- [오피셜] 5시즌 만에 외국인 사령탑! 부산아이파크, 루이 퀸타 감독 선임... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701721
-- 객단가 1위로 증명된 대구 시민들의 대구FC 사랑 (imaeil.com) https://www.imaeil.com/page/view/2026122917040610244
-- '10년 310억' NC 김주원 계약이 만든 두 개의 기준선…박성한 몸값도, ML... (spochoo.com) http://www.spochoo.com/news/articleView.html?idxno=133344
-- 부천시, ‘4대 브랜드 스포츠’로 도시 경쟁력 높인다… 시민 건강·지역... (kyeonggi.com) https://www.kyeonggi.com/article/20261229580153
-- '신인감독2'도 신드롬급 흥행..' 배구 황제' 김연경, 연예대상까지 품을... (starnewskorea.com) https://www.starnewskorea.com/star/2026/12/29/2026122916345184220
-- ' 신유빈 에 통한의 역전패' 16년 만의 2연패 눈물로 씻었다…주천희, 종... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6628635?utm_source=naver&utm_medium=article&utm_campaign=20261229165717
-- '16년 만의 2연패' 주천희, 박가현 3-0 완파…개인전 2관왕·태극마크 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856030
-- [인터뷰] '제카' 김건우 "과정까지 아름다운 월즈 우승이 목표" (yna.co.kr) https://www.yna.co.kr/view/AKR20261229142500017?input=1195m
-- 2026시즌 K리그 입장 수입 446억 '역대 2위'... K리그 1·2 객단가는 나란... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/29/2026122916060127900
-- 선덜랜드의 전설 보비 커 별세…16년간 433경기 헌신 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000100501
-- 울산 현대모비스, 1월 3일 홈경기서 보이그룹 NOWZ 진혁 시투 예정 (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553823213
-- 손흥민 있을 때도 이러더니...호날두 없이 무너지고 작심 발언 "우리는... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102980
-- 귀여운 단발 여신 치어리더 이서, 코트에서 돋보이는 미모 [치얼UP영상] (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122815285330615
-- 하나투어, '프로 동반 골프 기획전' 출시…여행·레슨 결합 상품 운영 (ftoday.co.kr) http://www.ftoday.co.kr/news/articleView.html?idxno=373125
-- 손흥민 이 그리울 수 밖에 없는 토트넘…감독이 신입생 향해 직격탄→"지... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701720
-- 2026년 합동평가 유공·생산성대상 시상식 (yna.co.kr) https://www.yna.co.kr/view/PYH20261229175900013?input=1196m
-- 김민재 차관, 2026년 합동평가 유공·생산성대상 시상식 (yna.co.kr) https://www.yna.co.kr/view/PYH20261229175800013?input=1196m
-- ‘고우림♥’ 김연아, 두 번의 임신설 왜 나왔지? 여전한 퀸의 자태 (newsen.com) https://www.newsen.com/news_view.php?uid=202612291635402310
-- A2O LITE, 'MBC 방송연예대상' 축하 무대⋯오늘(29일) 오후 8시 50분 방송 (etoday.co.kr) https://www.etoday.co.kr/news/view/2666542
-- [오피셜]'포항의 미래 책임진다' 포항 스틸러스, '2006년생 동갑' 이서준... (sportschosun.com) https://www.sportschosun.com/football/2026-12-29/202612290100168140012508
-- 243억 투자한 두산, 2027시즌 대권 승부수 (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41952
-- 프로축구 K리그 2 서울 이랜드, 구단 유스 출신 양재민·양승민 형제와 ... (maniareport.com) https://www.maniareport.com/view.php?ud=2026122911410419546cf2d78c68_19
-- 대구, K리그 전체 객단가 1위...입장수입 최다는 서울 (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612291649372985
-- K리그 1 제주 SK, ‘11골 4도움’ 네게바와 한 시즌 만에 결별 (etoday.co.kr) https://www.etoday.co.kr/news/view/2666538
-- 유한킴벌리, 임희정 프로와 '좋은느낌' 20만 패드 기부…누적 100만 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1439881
-- 코트를 가로지른 기적… 농구 역사에 남은 버저비터 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122908520005652?did=NA
-- 2026시즌 K리그 1·2 입장 수입 '446억원'…역대 두 번째 (newsis.com) https://www.newsis.com/view/NISX20261229_0003927859
-- 두산건설, ‘위브’ 25주년…주거 공간 넘어 고객 일상으로 (viva100.com) https://www.viva100.com/article/20261229500913
+- iM금융그룹 2027년 정기인사 명단 (kbanker.co.kr) https://www.kbanker.co.kr/news/articleView.html?idxno=226790
+- '충격적인 극과극 기록' 1600억원의 사나이 사토 내년 25홈런에 198삼진... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-29/202612290100167750012492
+- 천안시티FC, 2027년 예산 약 106억 원 편성…'25인 로스터' 선제 대응, 젊... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102986
+- 한국배구연맹, 구단해체 언급한 OK저축은행에 공식 입장 요구 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502897
+- 유해란·김효주·김세영, 한국선수 3명으로 한해 마감 [ LPGA ] (golfhankook.hankooki.com) https://golfhankook.hankooki.com/news/articleView.html?idxno=20022936
+- '비연예인' 기안84·김연경, '국민MC' 유재석 10번째 대상 막을 수 있을... (xportsnews.com) https://www.xportsnews.com/article/2233304
+- [오피셜] 日 국대 지원 멤버였는데…10개월 만에 방출+'실업 명문' 히타... (xportsnews.com) https://www.xportsnews.com/article/2233342
+- [속보] 광주FC, ' K리그 1 잔류' 이끈 이정규 감독 경질 (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=933459
+- '구자욱 품은' SSG, 문학 마지막 시즌 웃을까 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612290187
+- 방탄소년단 뷔 6위·정국 11위..코르티스 건호·스키즈 현진까지 '세계에... (starnewskorea.com) https://www.starnewskorea.com/music/2026/12/29/2026122917525997441
+- ‘MBC 방송연예대상’ 김연경·유재석·전현무 등 대상 격돌 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/307331
+- 대박! 추억의 토레스가 이강인 을 지도한다고? ATM 차기 사령탑 가능성→... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701724
+- 대한축구협회 현영민 전력강화위원장, 1년 8개월 만에 사임…박충균 직... (newspim.com) https://www.newspim.com/news/view/20261229001143
+- 현영민 축구협회 전력강화위원장 사임...박충균 대행 체제 (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612291757176358
+- 양육비 1억 넘게 밀리더니 … '쇼트트랙' 김동성, 건보료도 체납 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950343.html
+- 손흥민 LAFC는 우승에 사활 걸었는데...라이벌은 끝없는 추락, '단장 공... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102990
+- [오피셜] 포항스틸러스, '2006년생 유망주' 이서준·서혁준 영입…공수... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102985
+- 탁구 주천희, 16년만 종합선수권 여자단식 2연패…태극마크 확보(종합) (newsis.com) https://www.newsis.com/view/NISX20261229_0003928163
+- 현영민 축구협회 전력강화위원장 사임, 박충균 직무대행 체제…변성환... (sports.donga.com) https://sports.donga.com/sports/article/all/20261229/135286102/1
+- “ 손흥민 이 오현규 추천” 韓 프리미어리거 다시 불붙나? “토트넘이 이... (goal.com) https://www.goal.com/kr/뉴스/a/blt945fee1283dbba44
+- [공식발표] K리그 2 부산, '전 충북청주' 루이 퀸타 선임… "자랑스러워할... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218333
+- WSC, 틱톡 세로 생중계 지원 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=899136
+- 2026년 K리그 입장 수입 446억원…1·2부 객단가는 역대 최고 (ajunews.com) https://www.ajunews.com/view/20261229173036872
+- [엠빅뉴스] 1점만 내주면 끝인데 그때부터 시작된 진짜 명승부 (imnews.imbc.com) https://imnews.imbc.com/original/mbig/10003974_29041.html
+- [줌인] 승강제 경계 허문 ‘단가 경쟁’… K리그 객단가 1위는 2부 대구 (g-enews.com) https://www.g-enews.com/view.php?ud=202612291738536892c80e3d9589_1
+- 현영민 전격 사임…대한축구협회 전력강화위 박충균 체제로 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16313017
+- 대한축구협회, 현영민 전력강화위원장 사임…박충균 대행 체제 (dailian.co.kr) https://www.dailian.co.kr/news/view/1733396/?sc=Naver
+- [오피셜] 충북청주서 K리그 적응 끝낸 '포르투갈 지략가' 왔다... 부산, ... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/29/2026122917381199518
+- "군대 가라고? 망명하겠다" 실화냐, 신인왕 초신성 MLB 벽 못 넘고 전격... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-29/202612290100167840012495
+- 관중 줄었는데 객단가는 역대 최고... K리그 입장 수입 446억 원, 수원·대... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102989

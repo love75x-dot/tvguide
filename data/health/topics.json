@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T17:06:20.927800+09:00",
+ "updated": "2026-12-29T18:08:49.375771+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 92,
+   "count": 91,
    "angles": [
     "에 좋은",
     "효능",
@@ -47,7 +47,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 27,
+   "count": 26,
    "angles": [],
    "items": [
     {
@@ -126,12 +126,92 @@
    ]
   },
   {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 10,
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 8,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "“사우나에서 스쿼트” 안재현 밝힌 다이어트 법… 심혈관에 부담될 수도",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902207.html",
+     "t": "2026-12-29T17:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“75㎏에서 무려 40㎏대까지 빠졌어요”···수술복 입고 다이어트 식품...",
+     "link": "https://www.khan.co.kr/article/202612291406001",
+     "t": "2026-12-29T14:06:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "[신년사 점검] [롯데건설] 조직 슬림 외친 오일근, '비용 다이어트 ' 결실",
+     "link": "https://www.topdaily.kr/articles/113674",
+     "t": "2026-12-29T13:29:00+09:00",
+     "by": "topdaily.kr"
+    },
+    {
+     "title": "\"마운자로는 원래 당뇨병약\"... '다이어트 효과'에 가려진 진짜 목적 ①",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72044",
+     "t": "2026-12-28T21:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "송가인, 생일 팬미팅서 눈부신 비주얼 공개… 다이어트 효과 눈길",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468622",
+     "t": "2026-12-28T12:56:00+09:00",
+     "by": "queen.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "요가",
+   "kind": "운동·생활",
+   "count": 8,
    "angles": [
     "에 좋은",
-    "먹는 법"
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "일상 속 요가로 건강한 일터 만드는 포스코 포항제철소",
+     "link": "https://www.joongdo.co.kr/web/view.php?key=20261229010009950",
+     "t": "2026-12-29T17:12:00+09:00",
+     "by": "joongdo.co.kr"
+    },
+    {
+     "title": "포스코 포항제철소, 평일 '데일리 요가' 운영…근골격계 질환 예방",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795721",
+     "t": "2026-12-29T16:46:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "포스코 포항제철소, 일상 속 요가로 건강한 일터 조성",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892377",
+     "t": "2026-12-29T16:20:00+09:00",
+     "by": "getnews.co.kr"
+    },
+    {
+     "title": "포스코 포항제철소, 일상 속 ‘데일리 요가’로 건강한 일터 조성",
+     "link": "https://www.kbsm.net/news/view.php?idx=547864",
+     "t": "2026-12-29T14:18:00+09:00",
+     "by": "kbsm.net"
+    },
+    {
+     "title": "포스코 포항제철소, 직원 건강관리 위한 데일리 요가 프로그램 운영",
+     "link": "http://www.breaknews.com/1264914",
+     "t": "2026-12-29T12:56:00+09:00",
+     "by": "breaknews.com"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "에 좋은"
    ],
    "items": [
     {
@@ -163,87 +243,6 @@
      "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119934",
      "t": "2026-12-27T14:54:00+09:00",
      "by": "ccdn.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 7,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "“75㎏에서 무려 40㎏대까지 빠졌어요”···수술복 입고 다이어트 식품...",
-     "link": "https://www.khan.co.kr/article/202612291406001",
-     "t": "2026-12-29T14:06:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "[신년사 점검] [롯데건설] 조직 슬림 외친 오일근, '비용 다이어트 ' 결실",
-     "link": "https://www.topdaily.kr/articles/113674",
-     "t": "2026-12-29T13:29:00+09:00",
-     "by": "topdaily.kr"
-    },
-    {
-     "title": "\"마운자로는 원래 당뇨병약\"... '다이어트 효과'에 가려진 진짜 목적 ①",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72044",
-     "t": "2026-12-28T21:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "송가인, 생일 팬미팅서 눈부신 비주얼 공개… 다이어트 효과 눈길",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468622",
-     "t": "2026-12-28T12:56:00+09:00",
-     "by": "queen.co.kr"
-    },
-    {
-     "title": "새해 다이어트, 매일 체중계 오른 294명은 2년 뒤 달랐다…기준은 '주 0...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855593",
-     "t": "2026-12-27T22:14:00+09:00",
-     "by": "jemin.com"
-    }
-   ]
-  },
-  {
-   "name": "요가",
-   "kind": "운동·생활",
-   "count": 7,
-   "angles": [
-    "에 좋은",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "포스코 포항제철소, 평일 '데일리 요가' 운영…근골격계 질환 예방",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795721",
-     "t": "2026-12-29T16:46:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "포스코 포항제철소, 일상 속 요가로 건강한 일터 조성",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892377",
-     "t": "2026-12-29T16:20:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "포스코 포항제철소, 일상 속 ‘데일리 요가’로 건강한 일터 조성",
-     "link": "https://www.kbsm.net/news/view.php?idx=547864",
-     "t": "2026-12-29T14:18:00+09:00",
-     "by": "kbsm.net"
-    },
-    {
-     "title": "포스코 포항제철소, 직원 건강관리 위한 데일리 요가 프로그램 운영",
-     "link": "http://www.breaknews.com/1264914",
-     "t": "2026-12-29T12:56:00+09:00",
-     "by": "breaknews.com"
-    },
-    {
-     "title": "포항제철소, 근로자 건강 위한 데일리 요가·필라테스 강좌 운영",
-     "link": "https://www.etoday.co.kr/news/view/2666321",
-     "t": "2026-12-29T11:52:00+09:00",
-     "by": "etoday.co.kr"
     }
    ]
   },
@@ -408,48 +407,6 @@
    ]
   },
   {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "하루 6시간도 못 잤다면 감기 위험 4.2배…164명 실험이 보낸 경고",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856005",
-     "t": "2026-12-29T15:10:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "[뉴컬웰니스] 유자차 감기 예방? 임상 결과 보니… 비타민C·당류의 진실",
-     "link": "https://www.nc.press/news/articleView.html?idxno=634189",
-     "t": "2026-12-29T10:45:00+09:00",
-     "by": "nc.press"
-    },
-    {
-     "title": "손 부위 피부 장벽기능 이용기술 감기 발생 ↓",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=337157",
-     "t": "2026-12-29T06:08:00+09:00",
-     "by": "yakup.com"
-    },
-    {
-     "title": "인천세종병원, 감기 후 지속되는 기침…여성 건강 위협하는 ‘골반장기...",
-     "link": "https://sports.donga.com/region/article/all/20261228/135275514/1",
-     "t": "2026-12-28T12:48:00+09:00",
-     "by": "sports.donga.com"
-    },
-    {
-     "title": "[건강꿀팁] 감기와 독감 의 차이와 증상 , '병원'에 가야 하는 기준 7가지",
-     "link": "https://www.wikitree.co.kr/articles/1186658",
-     "t": "2026-12-27T07:10:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
    "name": "면역력",
    "kind": "질환·증상",
    "count": 5,
@@ -491,6 +448,47 @@
    ]
   },
   {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "임플란트, 충치 없어도 잇몸 염증 주의해야…씹는 습관 따라 사용 기간...",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612291026238122f34b3b3f63_12",
+     "t": "2026-12-29T17:20:00+09:00",
+     "by": "lawissue.co.kr"
+    },
+    {
+     "title": "임플란트, 평생 쓰려면 잇몸 주위 염증 관리 가 관건",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892382",
+     "t": "2026-12-29T16:38:00+09:00",
+     "by": "getnews.co.kr"
+    },
+    {
+     "title": "[닥터 김덕규의 건강과 재생의학] <136> 구강 염증과 아토피 피부염, 면...",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231757",
+     "t": "2026-12-29T09:42:00+09:00",
+     "by": "youthdaily.co.kr"
+    },
+    {
+     "title": "염증 완화에 도움 된다... 43세 전혜빈이 카레에 넣은 '의외의 식재료'",
+     "link": "https://www.wikitree.co.kr/articles/1186889",
+     "t": "2026-12-28T15:20:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "아침 공복에 양배추, 블루베리 함께 먹었더니…염증, 체중에 변화가?",
+     "link": "https://kormedi.com/?p=2932029",
+     "t": "2026-12-27T19:02:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "유산균",
    "kind": "영양제",
    "count": 5,
@@ -528,6 +526,42 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=855682",
      "t": "2026-12-28T10:12:00+09:00",
      "by": "jemin.com"
+    }
+   ]
+  },
+  {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "하루 6시간도 못 잤다면 감기 위험 4.2배…164명 실험이 보낸 경고",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856005",
+     "t": "2026-12-29T15:10:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "[뉴컬웰니스] 유자차 감기 예방? 임상 결과 보니… 비타민C·당류의 진실",
+     "link": "https://www.nc.press/news/articleView.html?idxno=634189",
+     "t": "2026-12-29T10:45:00+09:00",
+     "by": "nc.press"
+    },
+    {
+     "title": "인천세종병원, 감기 후 지속되는 기침…여성 건강 위협하는 ‘골반장기...",
+     "link": "https://sports.donga.com/region/article/all/20261228/135275514/1",
+     "t": "2026-12-28T12:48:00+09:00",
+     "by": "sports.donga.com"
+    },
+    {
+     "title": "[건강꿀팁] 감기와 독감 의 차이와 증상 , '병원'에 가야 하는 기준 7가지",
+     "link": "https://www.wikitree.co.kr/articles/1186658",
+     "t": "2026-12-27T07:10:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -594,40 +628,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302066.html",
      "t": "2026-12-27T08:01:00+09:00",
      "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "임플란트, 평생 쓰려면 잇몸 주위 염증 관리 가 관건",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892382",
-     "t": "2026-12-29T16:38:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "[닥터 김덕규의 건강과 재생의학] <136> 구강 염증과 아토피 피부염, 면...",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231757",
-     "t": "2026-12-29T09:42:00+09:00",
-     "by": "youthdaily.co.kr"
-    },
-    {
-     "title": "염증 완화에 도움 된다... 43세 전혜빈이 카레에 넣은 '의외의 식재료'",
-     "link": "https://www.wikitree.co.kr/articles/1186889",
-     "t": "2026-12-28T15:20:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "아침 공복에 양배추, 블루베리 함께 먹었더니…염증, 체중에 변화가?",
-     "link": "https://kormedi.com/?p=2932029",
-     "t": "2026-12-27T19:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },

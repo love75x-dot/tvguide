@@ -1,83 +1,85 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-29 16:11 (한국 시간)
+갱신: 2026-12-29 17:06 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 48곳)
-   - 정명근 화성특례시장, 철도 망 확충 의지 강조…국가 철도 망 계획안에 9개... http://www.paxetv.com/news/articleView.html?idxno=290543
-   - 경기도 철도 사업 44개 시동…추미애 지사 "신속한 철도 ·엄정한 감리" https://news.tf.co.kr/read/national/2406697.htm
-   - 신현녀 용인시의원, 광역철도 연계 교통정책 토론회 개최 https://www.discoverynews.kr/news/articleView.html?idxno=1111136
-2. **부동산 호재** (언론사 18곳)
-   - '또 3일 컷' 마천2구역 재개발 조합설립인가 https://www.arunews.com/news/articleView.html?idxno=71413
-   - 예산외 지출·업추비 누락…정비사업장 위반사항 적발 http://www.yonhapnewstv.co.kr/news/AKR20261229160909Dbl
-   - 한양1차아파트 재건축 조합 정비기반시설(도로) 용역업체 선정 입찰공고 https://www.arunews.com/news/articleView.html?idxno=71412
-3. **월급·생활 속 경제** (언론사 39곳)
-   - 연봉 5천 직장인, 연 19만원 절세…靑 "월급쟁이 유리지갑 보호" https://www.etoday.co.kr/news/view/2666490
-   - 직장 그만두자 한 달 생활비 159만 원…은퇴한 사람들이 가장 먼저 줄인... https://www.wikitree.co.kr/articles/1186180
-   - '혼인 지원금' 100만원·'낀세대 연금' 신설…새해 달라지는 서울 http://www.inews24.com/view/9993101
-4. **포천 철원** (언론사 17곳)
-   - 포천~철원 고속도로 예타 통과…총사업비·구상연도·소요시간 ‘양측 ... https://www.viva100.com/article/20261229500966
-   - 포천~철원 고속도로 16년 만에 예타 통과…50분 거리 15분으로 https://www.nocutnews.co.kr/news/6628570?utm_source=naver&utm_medium=article&utm_campaign=20261229155616
-   - 우상호 강원지사 "포천∼철원 고속도로 , 꼭 하겠다고 마음먹은 1호 사업... https://news.sbs.co.kr/news/endPage.do?news_id=N1008914776&plink=ORI&cooper=NAVER
-5. **식대 비과세** (언론사 16곳)
-   - [속보]직장인 소득세 부담 줄인다…과표구간 상향·식대 비과세 월 25만... https://www.ikbc.co.kr/article/view/kbc202612290057
-   - 직장인 소득세 과표 조정·식대 비과세 확대 https://www.newsgn.com/news/articleView.html?idxno=593546
-   - 청와대, ‘월급방위대’ 1호 발표... 소득세 과표 상향·식대 비과세 월... https://kookbang.dema.mil.kr/newsWeb/20261229/4/ATCE_CTGR_0030010000/view.do
-6. **소득세** (언론사 27곳)
-   - 정부, 소득세 과표 조정 추진…연봉 5000만원 10만원 절세 http://www.hansbiz.co.kr/news/articleView.html?idxno=899437
-   - '월급쟁이' 소득세 과표 손질…5000만원 연봉자 '19만원' 절감 수준 http://www.newstomato.com/ReadNews.aspx?no=1325686&inflow=N
-   - 정부, 2년마다 소득세 과표구간 조정 추진... '스텔스 증세' 막는다 https://www.hankookilbo.com/news/article/A2026122912350005219?did=NA
-7. **국민연금 공단** (언론사 12곳)
-   - KB금융, 국민연금 공단 'NPS 햇빛발전소' 건립에 3억 지원 http://www.whitepaper.co.kr/news/articleView.html?idxno=270161
-   - KB금융, 건립 지원한 국민연금 공단 'NPS 햇빛발전소' 준공 https://www.newsis.com/view/NISX20261229_0003927966
-   - KB금융, 국민연금 공단 옥상에 태양광 발전소 준공…지역사회 환원 https://www.dt.co.kr/article/12103015?ref=naver
-8. **코스피** (언론사 23곳)
-   - [마켓펄스] '개미의 힘'… 코스피 , 배당락 부담에도 2% 가까이 상승 https://www.ntoday.co.kr/news/articleView.html?idxno=132041
-   - 코스피 , 쿠바 공습·배당락 부담 딛고 '5200선 탈환'…코스닥 3.27%↑ http://www.newsprime.co.kr/news/article.html?no=761158
-   - 삼전닉스 약진에...외국인·기관 '팔자'에도 코스피 5200선 탈환 https://www.financialpost.co.kr/news/articleView.html?idxno=309366
-9. **철도** (언론사 17곳)
-   - 경기도 철도 사업 44개 시동…추미애 지사 "신속한 철도 ·엄정한 감리" https://news.tf.co.kr/read/national/2406697.htm
-   - 정명근 화성특례시장, 철도 망 확충 의지 강조…국가 철도 망 계획안에 9개... http://www.paxetv.com/news/articleView.html?idxno=290543
-   - 군 전용 철도 34개 노선 에 LTE-R 구축… 철도 공단 사업 본격화 https://www.gukjenews.com/news/articleView.html?idxno=3795672
+1. **도로·교통·철도 호재** (언론사 33곳)
+   - 세종시, 고속 철도 세종 연결선 제5차 국가 철도 망 계획 최종 반영 https://www.newsworker.co.kr/news/articleView.html?idxno=522340
+   - KTX세종역 포함 '고속 철도 세종연결선' 국가 계획 확정 http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261229&SEQUENCE=0117
+   - 경기도, 철도 망 신규·추가검토사업 44개 추진 전략 마련… 수도권 이동... https://www.lawissue.co.kr/view.php?ud=202612291525535851d94aa4ada6_12
+2. **부동산 호재** (언론사 16곳)
+   - 국토부, 정비사업장 15곳서 위반사항 244건 적발…38건 수사의뢰 https://www.jasm.co.kr/news/view/329448/?sc=Naver
+   - [아유경제_ 재건축 ] 천호우성 재건축 '사업시행 변경인가' http://www.areyou.co.kr/news/articleView.html?idxno=100475
+   - 포천~철원 고속도로 예타 통과…2030년 착공 ·2037년 개통 목표 https://www.topstarnews.net/news/articleView.html?idxno=16312974
+3. **정책브리핑** (언론사 2곳)
+   - [보도자료] 한성숙 국무총리 주재 세종특별자치시지원위원회 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795863&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=
+   - 중앙행정기관·공공기관 세종이전 앞두고 이주자 정착 지원대책 마련, 세종시 정주기반 개선 방안도 논의 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795861&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=
+4. **월급·생활 속 경제** (언론사 45곳)
+   - 시대의 흐름인가…'공장 먹방' 48만 유튜버, 불경기에 퇴사 결심… 월급 ... http://www.osen.co.kr/article/G1112929372
+   - 월급 쟁이 세금 낮춘다…연봉 5000은 年 19만원 감세 효과 https://www.newstree.kr/article/view/ntr202612290017
+   - 월급 쟁이 유리지갑에 볕들 날 오려나...정부, 소득세 과표구간 조정·식... https://www.livebiz.today/news/articleView.html?idxno=208179
+5. **포천 철원** (언론사 20곳)
+   - 추미애 경기도지사, 포천~철원 고속도로 예타 통과 이끌어…16년 숙원 풀... http://www.fieldnews.kr/news/articleView.html?idxno=34300
+   - 포천~철원 고속도로 예타 통과…2030년 착공·2037년 개통 목표 https://www.topstarnews.net/news/articleView.html?idxno=16312974
+   - 철원군민 숙원 포천~철원 고속도로 예타 통과 https://www.cnbnews.com/news/articleView.html?idxno=1030677
+6. **코스피** (언론사 37곳)
+   - 코스피 , 개인 매수세에 5,200선 회복...코스닥 3.27% 급등 https://www.m-economynews.com/news/article.html?no=74923
+   - 코스피 , 美 쿠바 공습·배당락 딛고 2% 가까이↑ https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291603229860202
+   - '쿠바 공습'에도 코스피 훈풍…코스닥도 상승 마감 http://www.yonhapnewstv.co.kr/news/MYH20261229165859zt4
+7. **국민연금 공단** (언론사 14곳)
+   - KB금융, 국민연금 공단 태양광발전소 건립 지원 https://www.dongponews.net/news/articleView.html?idxno=62614
+   - 국민연금 공단 사옥 옥상에 400㎾ 태양광 발전소 준공 https://www.khan.co.kr/article/202612291658011
+   - 국민연금 공단, 지역주민과 함께 만든 'NPS 햇빛발전소' 준공 http://www.jeollailbo.com/news/articleView.html?idxno=821191
+8. **철도** (언론사 22곳)
+   - 세종시, 고속 철도 세종 연결선 제5차 국가 철도 망 계획 최종 반영 https://www.newsworker.co.kr/news/articleView.html?idxno=522340
+   - 화성특례시, 철도 망 9개 노선 반영… 정명근 “사업 실현까지 챙기겠다... https://siminilbo.co.kr/news/newsview.php?ncode=1160283016655391
+   - 경기도, 철도 망 신규·추가검토사업 44개 추진 전략 마련… 수도권 이동... https://www.lawissue.co.kr/view.php?ud=202612291525535851d94aa4ada6_12
+9. **쿠바 공습** (언론사 10곳)
+   - 코스피 , 美 쿠바 공습·배당락 딛고 2% 가까이↑ https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291603229860202
+   - '쿠바 공습'에도 코스피 훈풍…코스닥도 상승 마감 http://www.yonhapnewstv.co.kr/news/MYH20261229165859zt4
+   - 쿠바 공습 뚫은 美 반도체 훈풍…닛케이, 하루 만에 6만 회복 [Asia 마감... https://www.mt.co.kr/world/2026/12/29/2026122916213632716
+10. **KB금융** (언론사 16곳)
+   - KB금융, 국민연금 공단 태양광발전소 건립 지원 https://www.dongponews.net/news/articleView.html?idxno=62614
+   - KB금융, 국민연금 공단에 'NPS 햇빛발전소' 준공…지역사회 나눔 실천 https://news.bbsi.co.kr/news/articleView.html?idxno=4127750
+   - KB금융, 'NPS 햇빛발전소' 준공 힘 보태…발전수익 에너지 취약계층 환원 https://www.pointe.co.kr/news/articleView.html?idxno=89919
 
 ## 신청 마감 임박
+- “언젠가 배우고 싶었던 꿈, 이제는 현실로”...대구 평생교육이 시민의... (마감 2026-12-31) https://www.pressian.com/pages/articles/2026122913403853154?utm_source=naver&utm_medium=search
 - 고속도로 개통 첫 연휴, 강진 반값여행 5천8백여 명 신청 (마감 2027-01-03) https://mpmbc.co.kr/NewsArticle/1552291
 - 재외공관 68곳서 청년 77명 파견 요청… 제주도, 최대 6명 추천 (마감 2027-01-07) https://www.fnnews.com/news/202612271429385857
 - 창원시, 시설채소 피해농가 10억 특별융자…금리 0% (마감 2027-01-08) https://www.newsis.com/view/NISX20261229_0003927794
-- [2027년 달라지는 것들②] 지방 중소기업 청년, 1월 8일 놓치면 180만원 ... (마감 2027-01-08) http://www.newskr.kr/news/articleView.html?idxno=109374
 - 경북대, 'AI대학' 첫 신입생 모집 … 삼성전자 채용 연계 전공도 신설 (마감 2027-01-14) https://www.mk.co.kr/article/12243599
 - 수출 바우처 예산 2배로…역대 최대 3,137억 원·기업당 최대 2.4억 지원 (마감 2027-01-15) https://www.hellot.net/news/article.html?no=117443
 - [인천 24시] 인천시 '오메가 추적징수반' 올해 110억 징수 (마감 2027-01-29) https://www.sisajournal.com/news/articleView.html?idxno=398975
-- "전 국민 15만 원 설날 지원금 ? 사실은…" 진짜 주는 지역 10곳 (마감 2027-02-05) https://www.gukjenews.com/news/articleView.html?idxno=3795542
 - 시교육청, 교육급여 수급 미 신청 자 방문 신청 지원 (마감 2027-02-28) http://www.ujeil.com/news/articleView.html?idxno=397637
 - 과천시, 위례과천선 정거장 3곳 반영 (마감 2027-04-27) https://www.sentv.co.kr/article/view/sentv202612290067
 
 ## 최근 24시간 소식
-- 한미사이언스 브랜드 ADESII ·텐텐, K-브랜드 정부인증 (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=103769
-- BNK경영연구원 "내년 동남권 경제 2.7% 성장…조선·기계가 견인" (srtimes.kr) http://www.srtimes.kr/news/articleView.html?idxno=221579
-- 예산외 지출·업추비 누락…정비사업장 위반사항 적발 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261229160909Dbl
-- 관리비 빼고도 월세 97만 원…서울 직장인들 주거비 부담 커졌다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1185479
-- 11월 은행 대출 금리 4.83%로 상승…중소기업 4.94%·가계 5.11% (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1439839
-- 연봉 5천 직장인, 연 19만원 절세…靑 "월급쟁이 유리지갑 보호" (etoday.co.kr) https://www.etoday.co.kr/news/view/2666490
-- [마켓펄스] '개미의 힘'… 코스피 , 배당락 부담에도 2% 가까이 상승 (ntoday.co.kr) https://www.ntoday.co.kr/news/articleView.html?idxno=132041
-- 제한적인 경제적 영향...시장 눈은 미중 관계와 호르무즈, 미국 이란 협... (fnnews.com) https://www.fnnews.com/news/202612291534063202
-- SK하이닉스, 115만 7,000원 마감…반도체 저가 매수세에 2%대 반등 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856020
-- 보잉 주문 줄자 KAI 꼬리날개 계약 45% 감액…후속 1.1조원도 증산이 변... (inews24.com) http://www.inews24.com/view/9993068
-- [오늘의금시세] 오후 금시세 58만2675원, 연중 저점 근접…금값시세 하... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16312916
-- KB금융, 국민연금 공단 'NPS 햇빛발전소' 건립에 3억 지원 (whitepaper.co.kr) http://www.whitepaper.co.kr/news/articleView.html?idxno=270161
-- 세무사회, 올해도 '핵심 개정세법' 가장 먼저 발간해 무료 배포 (taxtimes.co.kr) https://www.taxtimes.co.kr/news/article.html?no=278466
-- 경기도 철도 사업 44개 시동…추미애 지사 "신속한 철도 ·엄정한 감리" (tf.co.kr) https://news.tf.co.kr/read/national/2406697.htm
-- 정명근 화성특례시장, 철도 망 확충 의지 강조…국가 철도 망 계획안에 9개... (paxetv.com) http://www.paxetv.com/news/articleView.html?idxno=290543
-- 신현녀 용인시의원, 광역철도 연계 교통정책 토론회 개최 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1111136
-- [지방의회 24時] 신현녀 용인시의원, 광역철도 시대 교통정책 해법은? (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=574084
-- 군 전용 철도 34개 노선 에 LTE-R 구축… 철도 공단 사업 본격화 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3795672
-- 2027년 강남 아파트, 매수 심리 위축,,‘옥석 가리기' 장세 열린다 (kpenews.com) https://kpenews.com/View.aspx?No=4378665
-- '또 3일 컷' 마천2구역 재개발 조합설립인가 (arunews.com) https://www.arunews.com/news/articleView.html?idxno=71413
-- 알츠하이머 신약 선택지 늘었다… 투약 부담 줄인 키썬라 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902296.html
-- 수출입 실적 조작해 상장하고 보조금까지…무역 범죄 4666억원 적발 (donga.com) https://www.donga.com/news/Economy/article/all/20261229/135284541/1
-- 직장 그만두자 한 달 생활비 159만 원…은퇴한 사람들이 가장 먼저 줄인... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186180
-- 키트루다 피하주사, 1월부터 건보 적용 (kmedinfo.co.kr) http://www.kmedinfo.co.kr/news/articleView.html?idxno=99806
-- 토스증권, 사내 업무용 시스템서 개인정보 유출…"임직원 등 997명" (fntimes.com) https://www.fntimes.com/html/view.php?ud=2026122915433393720f4390e77d_18
-- '혼인 지원금 ' 100만원·'낀세대 연금' 신설…새해 달라지는 서울 (inews24.com) http://www.inews24.com/view/9993101
-- “정부 믿고 임대사업 했는데” 임대인협회, 등록임대 양도세 특례 폐지... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10983244?ref=naver
-- '아동급식카드' 내밀었다가 결제 거절된 아이들…치킨집 사장님이 한 행... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186424
-- 한국인 자부심 90% 넘었다…행복·삶의 만족도도 조사 이래 최고 (wemakenews.co.kr) https://wemakenews.co.kr/news/view.php?no=27203
-- 정부, 소득세 과표 조정 추진…연봉 5000만원 10만원 절세 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=899437
+- 세종시, 고속 철도 세종 연결선 제5차 국가 철도 망 계획 최종 반영 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=522340
+- 이해욱 회장 자택 앞 집회 신고까지…'갑질 사태' 이후 커지는 DL 노사 ... (ilyo.co.kr) https://ilyo.co.kr/?ac=article_view&entry_id=514306
+- 시대의 흐름인가…'공장 먹방' 48만 유튜버, 불경기에 퇴사 결심… 월급 ... (osen.co.kr) http://www.osen.co.kr/article/G1112929372
+- 시흥 노동계, 조정식 국회의장에 처우 개선·예산 복원 요청 (siminilbo.co.kr) https://siminilbo.co.kr/news/newsview.php?ncode=1160265590936062
+- [10대 뉴스] 균형발전 내세우면서 제주는 철저히 배제…"정치적 계산" 의... (jejunews.com) http://www.jejunews.com/news/articleView.html?idxno=2229751
+- 리포트팩토리, 자체 디지털 매거진 ‘이티매거진’ 통해 미디어 영역 확... (fashionbiz.co.kr) https://www.fashionbiz.co.kr/article/232189
+- 충청 정치 격동의 2026년… 권력지형 대개편 등 다사다난 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261229010009839
+- 한 돈 112만원 찍었던 금값, 68만원대로 ‘뚝’…내년엔 오를까 (mk.co.kr) https://www.mk.co.kr/article/12245192
+- 피지컬AI부터 해양관광까지…전북도, 4대 메가 프로젝트로 미래 10년 그... (etnews.com) https://www.etnews.com/20261229000430
+- 대구 기업이 꼽은 내년 경제 키워드 1위 'AI 전환' (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095954
+- 국토부, 정비사업장 15곳서 위반사항 244건 적발…38건 수사의뢰 (jasm.co.kr) https://www.jasm.co.kr/news/view/329448/?sc=Naver
+- [증권家] 2027년 1월, 언제 뭘 봐야 하나…삼성전자·CES·한미일 금리 ... (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065599401751309
+- [2026년 해외 10대뉴스]젠슨 황에 울고 웃다..롤러코스터 탄 엔비디아 (etnews.com) https://www.etnews.com/20261228000319
+- 군인 신자들, 어려운 이웃에 연탄 1800장 선물 (cpbc.co.kr) https://news.cpbc.co.kr/article/1178009?division=NAVER
+- '코스닥 새내기' 12년 만에 최저… 지수 반 토막에 16곳은 상장 연기 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122915450003460?did=NA
+- 건보공단, 4대 보험 고액·상습체납자 1만5710명 인적사항 공개 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289401
+- 국민연금 , 전주 사옥에 상생형 ‘햇빛발전소’ 준공…공단이 전력 전량... (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=2026122916592115477cc35ccc5c_29
+- 고용시장에도 반도체 훈풍…SK하이닉스, LG전자 국민연금 가입자 수 추... (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=318830
+- [고흥군정] 공영민 군수, 우주산업 중심지 도약 '2027년 미래 100년 기반... (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=726457
+- 아파트 공공보행통로, 앞으로 개발할 때부터 ‘상시 개방’ 명시해야· (khan.co.kr) https://www.khan.co.kr/article/202612291704001
+- '모두의 돔' 점퍼 입고 최종 등판한 박수현 충남지사 (goodmorningcc.com) https://www.goodmorningcc.com/news/articleView.html?idxno=458539
+- 박명수 기상캐스터 변신... 진짜였다 (영상) (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187426
+- 우리은행, 8년 만에 다산콜재단 금고 되찾았다 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=318835
+- "조금만 나가면 집값 1억 싸다"…내 집 마련에 출근길 멀어진 美직장인... (newsis.com) https://www.newsis.com/view/NISX20261229_0003928140
+- 정부, 공급망 핵심기업 28곳 신규 선정... 대출 한도· 금리 우대 (newspim.com) https://www.newspim.com/news/view/20261229001017
+- 건보공단, 5·6급 직원 4급으로 부풀려 지급…인건비 5192억 더 챙겼다 (news1.kr) https://www.news1.kr/politics/pm-bai-comm/6402033
+- [의학바이오게시판] 식약처, AI 가짜 의사 등 부당광고 365건 적발 外 (dongascience.com) https://www.dongascience.com/news/view/81645
+- 전주시, 청년 1인 소상공인·농어업인 출산 시 최대 90만 원 지원 (jeollailbo.com) http://www.jeollailbo.com/news/articleView.html?idxno=821193
+- 아파트와 빌라 장점 모은 '도심블록형 기본주택' 나온다 (hankyung.com) https://www.hankyung.com/article/2026122990251
+- 선넘은 조합…총회 없이 미술품 계약, 300억 빌리고 신고 안해 (hankyung.com) https://www.hankyung.com/article/2026122990261

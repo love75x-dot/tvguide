@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-30 00:10 (한국 시간)
+갱신: 2026-12-30 01:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 94건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법, 부작용
 - **독감** (질환·증상, 기사 26건)
@@ -18,6 +18,7 @@
 - **감기** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 작년 사망자 80%가 만성 질환 탓… 건강보험 진료비만 100조원 육박 (chosun.com) https://www.chosun.com/national/welfare-medical/2026/12/30/WHYZHWBSJ5EBBLWN3JZ3ZQZHKQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 노쇠는 ‘삶의 마지막 단계 진입구’…초고령 여성 66~86% 위험[신성식의... (joongang.co.kr) https://www.joongang.co.kr/article/25491824
 - [소비자생활] 교원그룹ㆍLG생활 건강 ㆍ이마트ㆍ쿠팡 (smarttimes.co.kr) http://www.smarttimes.co.kr/news/articleView.html?idxno=51817
 - 쥐꼬리망초 추출물 24주 섭취 시험서 모발 윤기·탄력·굵기 개선 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=73206
@@ -47,4 +48,3 @@
 - 마흔살 맞은 전주 한벽교 건강 검진 실시 (jjn.co.kr) http://www.jjn.co.kr/news/articleView.html?idxno=1061329
 - 의약품정책연구소 "현장의 답을 정책으로"…약국 온라인 패널 구축 추진 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=552288
 - 의약품정책연구소, 올해 13개 과제 수행…"약국 현장 연구 강화" (dailypharm.com) https://www.dailypharm.com/user/news/346269?REFERER=NP
-- “혈당 낮아진다” 밥 먹을 때 ‘한 줌’ 곁들이면 좋은 것… 뭐야? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901274.html

@@ -1,10 +1,10 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-30 00:10 (한국 시간)
+갱신: 2026-12-30 01:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 39곳)
+1. **자율주행** (언론사 40곳)
+   - 美 플러스 AI, T2와 손잡고 일본에 레벨 4 자율주행 트럭 도입 https://www.irobotnews.com/news/articleView.html?idxno=50343
    - 서보스타, 국제 디지털 규범과 AI 자율주행 융합한 차세대 운송로봇 개... https://www.hankookilbo.com/news/article/A2026122918230001765?did=NA
    - 국토교통부, 내년 자율주행 실증도시 최대 6곳으로 확대 https://www.klnews.co.kr/news/articleView.html?idxno=324320
-   - '농기계 자율주행 ·통합제어' 아그모, 40억 규모 시리즈A 유치 https://www.mt.co.kr/future/2026/12/29/2026122914364855177
 2. **로봇** (언론사 28곳)
    - 中 '청소 로봇' 국가 표준 발표..."성능 평가 기준 통일" https://www.irobotnews.com/news/articleView.html?idxno=50339
    - 국제 안전표준 없는 ‘휴머노이드 로봇’…정부, ‘안전가이드’ 선제... https://www.busan.com/view/busan/view.php?code=2026122906090408735
@@ -51,31 +51,33 @@
 
 ## 지금 IT 이슈
 1. **해킹** (언론사 75곳)
+   - [내일을 열며] ‘오뚝이’ 필요한 AI 해킹 시대 https://www.kmib.co.kr/article/20261229501895
    - 관리자 계정이 ‘ 해킹 급소’…고객사 정보 까지 유출 https://www.joongang.co.kr/article/25491799
    - 법무부 해킹 …39만 8000건 개인정보 유출 https://www.topstarnews.net/news/articleView.html?idxno=16313170
-   - 오뚜기 콜센터 운영사 서버 해킹 … 고객 개인정보 1621건 유출 https://www.newscj.com/news/articleView.html?idxno=3461677
-2. **개인정보** (언론사 54곳)
+2. **개인정보 유출** (언론사 27곳)
    - 법무부 해킹 …39만 8000건 개인정보 유출 https://www.topstarnews.net/news/articleView.html?idxno=16313170
-   - 오뚜기 콜센터 운영사 서버 해킹 … 고객 개인정보 1621건 유출 https://www.newscj.com/news/articleView.html?idxno=3461677
    - 오뚜기, 콜센터 솔루션 운영 업체 서버 외부 침입으로 개인정보 유출 http://www.biztribune.co.kr/news/articleView.html?idxno=365279
+   - 日 2026년 개인정보 유출 8.7억건… 2025년 18배 https://www.segye.com/newsView/20261229514642?OutUrl=naver
 3. **보안** (언론사 21곳)
    - ' 보안 점수 조작' 선관위 직원들 오늘 영장실질심사 https://www.ytn.co.kr/_ln/0103_202612300018531090
    - 2026 전남일보 10대뉴스〉 수능 부정행위 등 AI 활용 보안 위협 확산 https://www.jnilbo.com/news/articleView.html?idxno=90000099480
    - 잇달은 클라우드 보안 사고...과기정통부, 주요 CSP 15곳과 간담회 https://zdnet.co.kr/view/?no=20261229230440
-4. **카카오** (언론사 17곳)
+4. **39만8000건 유출** (언론사 9곳)
+   - 외국인 체류정보도 털렸다...출입국 홈페이지 개인정보 39만8000건 유출 https://www.fnnews.com/news/202612292013033208
+   - 법무부 출입국 홈페이지 해킹 …외국인 개인정보 약 39만8000건 유출 http://www.hansbiz.co.kr/news/articleView.html?idxno=899529
+   - 법무부 출입국 사이트 3곳 뚫렸다…외국인 정보 39만8000건 유출 https://biz.chosun.com/topics/law_firm/2026/12/29/UKDTXKWF2VCQ3KRMHWP6NL4GJI/?utm_source=naver&utm_medium=original&utm_campaign=biz
+5. **카카오** (언론사 17곳)
    - 카카오, AI 비서 '하츠' 시범 서비스 개시...카톡 답장·송금까지 말 한... https://www.livebiz.today/news/articleView.html?idxno=208192
    - NHN 이어 카카오 클라우드도 해킹 …"AI 해킹 엄중" https://www.obsnews.co.kr/news/articleView.html?idxno=1548723
    - "'메신저'에서 ' AI 플랫폼'으로" 카카오, '하츠' 출시 ...카카오톡 진화 ... https://www.techm.kr/news/articleView.html?idxno=158759
-5. **삼성전자** (언론사 14곳)
+6. **삼성전자** (언론사 14곳)
    - [2026 결산] 삼성전자·SK하이닉스, 韓 기업사 새로 쓴 한 해…메모리가... https://www.greened.kr/news/articleView.html?idxno=358973
    - 삼성전자, 첫 사무용 AI 에이전트 '스피카' 도입…업무 자동화 확대 https://www.m-i.kr/news/articleView.html?idxno=2036528
    - “일하는 방식 송두리째 바꿔야”… 삼성전자, 업무용 AI 에이전트 ‘스... https://biz.chosun.com/it-science/ict/2026/12/29/FN5BJC6JDZGTXEJPPKU3M7374U/?utm_source=naver&utm_medium=original&utm_campaign=biz
-6. **외국인 정보** (언론사 8곳)
-   - 법무부 출입국 사이트 3곳 뚫렸다…외국인 정보 39만8000건 유출 https://biz.chosun.com/topics/law_firm/2026/12/29/UKDTXKWF2VCQ3KRMHWP6NL4GJI/?utm_source=naver&utm_medium=original&utm_campaign=biz
-   - 법무부 출입국 사이트 3곳 해킹 … 외국인 정보 약 39.8만건 유출 https://www.newscj.com/news/articleView.html?idxno=3461748
-   - 법무부 출입국 사이트 줄줄이 뚫렸다…외국인 정보 40만건 유출 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612290174&t=NN
 
 ## 최근 자동차·오토바이 소식
+- 美 플러스 AI, T2와 손잡고 일본에 레벨 4 자율주행 트럭 도입 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50343
+- 나우로보틱스, AI 혁신기술 우수기업 선정… 인천광역시장 표창 수상 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50341
 - 행복도 '반등'의 이면...10명 중 6명 "난 중산층 못돼" (ytn.co.kr) https://www.ytn.co.kr/_ln/0106_202612300032303961
 - [ESG 인사이드 (102)] 2027년, ESG는 시장의 참여 조건이 된다 (上) (news2day.co.kr) https://www.news2day.co.kr/article/20261229500193
 - [연말특집] 로봇신문이 선정한 '2026년 국내 10대 로봇뉴스' (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50332
@@ -94,10 +96,18 @@
 - 12월29일 모닝뉴스 헤드라인 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=514036
 - 中 '청소 로봇' 국가 표준 발표..."성능 평가 기준 통일" (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50339
 - 수소 전략, 10년 뒤 미래가 안 보인다 [기자의 눈] (sedaily.com) https://www.sedaily.com/article/20132387?ref=naver
-- [CAR 브리프] 한국앤컴퍼니ㆍ롯데렌탈ㆍ리본카ㆍ볼보ㆍ아우토크립트ㆍ... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612292313103280241
-- 테슬라 도어핸들 조사 17만 대에서 370만 대로 20배 넘게 확대…불만은... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187486
 
 ## 최근 IT 소식
+- 더 멀리 가는 것만이 정답은 아니다! 속도로 최고 점수에 도전하는 '오... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229794
+- LG디스플레이, 아이폰 에어 2 패널 연 300만 장 공급…삼성 단독설 뒤집... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187498
+- 구글 제미나이 4 코드 유출, 하이드로젠·카본 2종 사본 반출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029925
+- 2026 전남광주 경제 10대 뉴스〉 반도체 ·해상풍력 뜨고 주택·석유화학... (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000100101
+- [2027 해외 유망주] 세레브라스 ② 오픈 AI 의존과 데이터센터 확보는 변... (newspim.com) https://www.newspim.com/news/view/20261230000032
+- [2027 해외 유망주] 세레브라스 ① 고속 추론 시장 급성장 수혜 기대 (newspim.com) https://www.newspim.com/news/view/20261230000031
+- 조선일보 선정 2026년 국제 10대 뉴스 (chosun.com) https://www.chosun.com/international/international_general/2026/12/30/H4VWBDLSIBECLAQDDVQVKZZUNA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 홈플 불 꺼지고, 복합쇼핑몰 갈 길 멀고…지역 유통가 '숨 고르기' (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000099758
+- 연말연시 피싱 기승…신고·예방법? (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16313183
+- [내일을 열며] ‘오뚝이’ 필요한 AI 해킹 시대 (kmib.co.kr) https://www.kmib.co.kr/article/20261229501895
 - 美, 中 창신메모리 軍기업 명단서 제외… 국내 메모리 업계 중장기 경쟁... (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/30/EO73BVLQ6BCEVE6L7S6HG4WJ44/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 올해 건설사 5698곳 폐업, 20년 만에 최대 (chosun.com) https://www.chosun.com/economy/real_estate/2026/12/30/CHBY37TZUFE4XHLD4GQWGWBUEA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 월가 강세론자의 경고…산타랠리 또다른 복병은?[박신영의 개장전 요것... (hankyung.com) https://www.hankyung.com/article/202612309578i
@@ -108,13 +118,3 @@
 - 겉절이 팔고 캐릭터 만드는 호텔...PB 상품 '사활' (ngetnews.com) https://www.ngetnews.com/news/articleView.html?idxno=557527
 - 구글 제미나이 4 코드 사본, 성탄절 연휴에 침입자가 복사…가중치 포함... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187492
 - [금융권 이모저모]기업은행, LG전자 가전 구독료 월 최대 4만원 할인 카... (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=122277
-- 설비 줄여도 공급과잉, 이익 늘어도 빚…석유화학·건설 내년도 ‘흐림... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01095526645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- [내가 쓰는 반도체①] 스냅드래곤이 뭐길래…스마트폰 속 퀄컴의 정체 (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=322914
-- [중국 특징주] 무어스레드, 차세대 AI GPU 공개…10만개 GPU 연결 기술 선... (newspim.com) https://www.newspim.com/news/view/20261230000006
-- HD현대에너지솔루션 27%↑…한화솔루션 19.8%↑ (kjdaily.com) https://www.kjdaily.com/article.php?aid=1798556588696728276
-- 2026 전남일보 10대뉴스〉 수능 부정행위 등 AI 활용 보안 위협 확산 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000099480
-- 데스틴파워·인터엑스 회전율 150% 넘어 (kjdaily.com) https://www.kjdaily.com/article.php?aid=1798556531696729276
-- 관리자 계정이 ‘ 해킹 급소’…고객사 정보 까지 유출 (joongang.co.kr) https://www.joongang.co.kr/article/25491799
-- “아직 축배의 시간 아니다” (joongang.co.kr) https://www.joongang.co.kr/article/25491801
-- 9급 세무·관세·전산직 총정리… 2026 경쟁률·합격선과 과목·가산점 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3088974
-- [석호익 IT칼럼] 정미년 새해의 정보 통신 전망과 우리의 대응 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3461739

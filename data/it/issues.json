@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-30T00:10:48.944572+09:00",
+ "updated": "2026-12-30T01:08:40.039642+09:00",
  "all": [
   {
    "name": "해킹",
    "count": 75,
    "items": [
+    {
+     "title": "[내일을 열며] ‘오뚝이’ 필요한 AI 해킹 시대",
+     "link": "https://www.kmib.co.kr/article/20261229501895",
+     "t": "2026-12-30T00:39:00+09:00",
+     "by": "kmib.co.kr"
+    },
     {
      "title": "관리자 계정이 ‘ 해킹 급소’…고객사 정보 까지 유출",
      "link": "https://www.joongang.co.kr/article/25491799",
@@ -28,18 +34,12 @@
      "link": "https://www.ytn.co.kr/_ln/0102_202612292237134359",
      "t": "2026-12-29T22:37:00+09:00",
      "by": "ytn.co.kr"
-    },
-    {
-     "title": "대한의사협회 해킹 …의사 면허번호·징계 여부까지 유출",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2125178",
-     "t": "2026-12-29T22:36:00+09:00",
-     "by": "4th.kr"
     }
    ]
   },
   {
-   "name": "개인정보",
-   "count": 54,
+   "name": "개인정보 유출",
+   "count": 27,
    "items": [
     {
      "title": "법무부 해킹 …39만 8000건 개인정보 유출",
@@ -48,28 +48,28 @@
      "by": "topstarnews.net"
     },
     {
-     "title": "오뚜기 콜센터 운영사 서버 해킹 … 고객 개인정보 1621건 유출",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461677",
-     "t": "2026-12-29T23:36:00+09:00",
-     "by": "newscj.com"
-    },
-    {
      "title": "오뚜기, 콜센터 솔루션 운영 업체 서버 외부 침입으로 개인정보 유출",
      "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365279",
      "t": "2026-12-29T22:10:00+09:00",
      "by": "biztribune.co.kr"
     },
     {
-     "title": "오뚜기 콜센터 서버 해킹 …이용자 개인정보 1621건 유출",
-     "link": "https://www.munhwa.com/article/11642105?ref=naver",
-     "t": "2026-12-29T22:03:00+09:00",
-     "by": "munhwa.com"
-    },
-    {
      "title": "日 2026년 개인정보 유출 8.7억건… 2025년 18배",
      "link": "https://www.segye.com/newsView/20261229514642?OutUrl=naver",
      "t": "2026-12-29T21:52:00+09:00",
      "by": "segye.com"
+    },
+    {
+     "title": "의협 홈페이지 해킹 … 회원 개인정보 유출",
+     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2323974",
+     "t": "2026-12-29T20:28:00+09:00",
+     "by": "daejonilbo.com"
+    },
+    {
+     "title": "의협 홈페이지 해킹 으로 의사 개인정보 유출 …면허번호·근무처도 포함",
+     "link": "https://biz.chosun.com/topics/topics_social/2026/12/29/6CLYLEJESJFPDACQBMCS6GX27A/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-29T20:23:00+09:00",
+     "by": "biz.chosun.com"
     }
    ]
   },
@@ -106,6 +106,42 @@
      "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751903",
      "t": "2026-12-29T20:08:00+09:00",
      "by": "polinews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "39만8000건 유출",
+   "count": 9,
+   "items": [
+    {
+     "title": "외국인 체류정보도 털렸다...출입국 홈페이지 개인정보 39만8000건 유출",
+     "link": "https://www.fnnews.com/news/202612292013033208",
+     "t": "2026-12-29T20:24:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "법무부 출입국 홈페이지 해킹 …외국인 개인정보 약 39만8000건 유출",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899529",
+     "t": "2026-12-29T20:10:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
+    {
+     "title": "법무부 출입국 사이트 3곳 뚫렸다…외국인 정보 39만8000건 유출",
+     "link": "https://biz.chosun.com/topics/law_firm/2026/12/29/UKDTXKWF2VCQ3KRMHWP6NL4GJI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-29T20:06:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "법무부 출입국 홈페이지 3곳 해킹 …외국인 개인정보 39만8000건 유출",
+     "link": "https://www.etoday.co.kr/news/view/2666596",
+     "t": "2026-12-29T19:44:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "법무부 출입국 홈페이지에 외부 공격…외국인 정보 39만8000건 유출",
+     "link": "https://www.ajunews.com/view/20261229193249183",
+     "t": "2026-12-29T19:36:00+09:00",
+     "by": "ajunews.com"
     }
    ]
   },
@@ -178,42 +214,6 @@
      "link": "https://www.betanews.net/article/view/beta202612290164",
      "t": "2026-12-29T18:20:00+09:00",
      "by": "betanews.net"
-    }
-   ]
-  },
-  {
-   "name": "외국인 정보",
-   "count": 8,
-   "items": [
-    {
-     "title": "법무부 출입국 사이트 3곳 뚫렸다…외국인 정보 39만8000건 유출",
-     "link": "https://biz.chosun.com/topics/law_firm/2026/12/29/UKDTXKWF2VCQ3KRMHWP6NL4GJI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-29T20:06:00+09:00",
-     "by": "biz.chosun.com"
-    },
-    {
-     "title": "법무부 출입국 사이트 3곳 해킹 … 외국인 정보 약 39.8만건 유출",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461748",
-     "t": "2026-12-29T19:44:00+09:00",
-     "by": "newscj.com"
-    },
-    {
-     "title": "법무부 출입국 사이트 줄줄이 뚫렸다…외국인 정보 40만건 유출",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612290174&t=NN",
-     "t": "2026-12-29T19:38:00+09:00",
-     "by": "wowtv.co.kr"
-    },
-    {
-     "title": "법무부 출입국 홈페이지에 외부 공격…외국인 정보 39만8000건 유출",
-     "link": "https://www.ajunews.com/view/20261229193249183",
-     "t": "2026-12-29T19:36:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "출입국 사이트 공격, 외국인 정보 39만건 '유출'",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=249071",
-     "t": "2026-12-29T19:20:00+09:00",
-     "by": "safetimes.co.kr"
     }
    ]
   }

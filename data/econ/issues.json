@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:10:48.944572+09:00",
+ "updated": "2026-12-30T01:08:40.039642+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
@@ -113,9 +113,21 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 44,
+   "count": 43,
    "pinned": true,
    "items": [
+    {
+     "title": "연봉 8000만원 소득세, 10만원 줄어든다",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/30/T37IHRXU2RAU7LV6XBLEGT2SSQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-30T00:53:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "소득세 깎아줘도… 중산층 이상 월급 쟁이는 여전히 ‘스텔스 증세’",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/30/L3FG267CGJHJ5MEL2YSIAXS2ZA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-30T00:48:00+09:00",
+     "by": "chosun.com"
+    },
     {
      "title": "월급 쟁이 울리는 스텔스 증세, 찔끔 손질에 그쳤다",
      "link": "https://www.joongang.co.kr/article/25491818",
@@ -151,43 +163,13 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796080",
      "t": "2026-12-29T23:30:00+09:00",
      "by": "gukjenews.com"
-    },
-    {
-     "title": "쪼그라든 월급 에 세금은 그대로…소득세 기준 손본다",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751350&ref=A",
-     "t": "2026-12-29T23:15:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "9급 초임 등 2027년 공무원 월급 인상",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612290227",
-     "t": "2026-12-29T23:10:00+09:00",
-     "by": "bntnews.co.kr"
     }
    ]
   },
   {
-   "name": "철도",
-   "count": 26,
+   "name": "국가 철도",
+   "count": 13,
    "items": [
-    {
-     "title": "화성특례시 철도 사업 9개 국가계획안 반영…정명근 \"사통팔달 철도 망, ...",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=151348",
-     "t": "2026-12-30T00:32:00+09:00",
-     "by": "tournews21.com"
-    },
-    {
-     "title": "국가 철도공단, 철도 안전망 더 촘촘하게, 지역 온기 더 따뜻하게",
-     "link": "http://www.ccnnews.co.kr/news/articleView.html?idxno=420208",
-     "t": "2026-12-29T23:58:00+09:00",
-     "by": "ccnnews.co.kr"
-    },
-    {
-     "title": "경기도 철도 사업 44개 추진 속도·신규 29개 조기 착수 건의",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089070",
-     "t": "2026-12-29T23:12:00+09:00",
-     "by": "newsclaim.co.kr"
-    },
     {
      "title": "국가 철도 망 21조 반영…경북도, 도로· 철도 사업 유공 시상",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795757",
@@ -195,10 +177,28 @@
      "by": "gukjenews.com"
     },
     {
-     "title": "수원특례시, 철도·교통·녹지 확충…시민 일상의 대전환",
-     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=727113",
-     "t": "2026-12-29T22:53:00+09:00",
-     "by": "newstown.co.kr"
+     "title": "성복임 도의원, \"신분당선 군포 연장, 국가 철도 망 추가검토 계기로 속도...",
+     "link": "http://www.joygm.com/news/articleView.html?idxno=215763",
+     "t": "2026-12-29T22:18:00+09:00",
+     "by": "joygm.com"
+    },
+    {
+     "title": "‘세종 연결선’ 등 국가 철도 망 구축계획 확정·고시",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751303&ref=A",
+     "t": "2026-12-29T22:04:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "경기도, 제5차 국가 철도 망 도민설명회 개최...신규사업 신속 추진",
+     "link": "http://www.joygm.com/news/articleView.html?idxno=215756",
+     "t": "2026-12-29T22:00:00+09:00",
+     "by": "joygm.com"
+    },
+    {
+     "title": "제5차 국가 철도 망 구축계획.. 중부권 동서횡단 철도 반영",
+     "link": "http://andongmbc.co.kr/adboard/NewsView86513",
+     "t": "2026-12-29T21:24:00+09:00",
+     "by": "andongmbc.co.kr"
     }
    ]
   },
@@ -240,8 +240,14 @@
   },
   {
    "name": "스텔스 증세",
-   "count": 8,
+   "count": 9,
    "items": [
+    {
+     "title": "소득세 깎아줘도… 중산층 이상 월급쟁이는 여전히 ‘스텔스 증세’",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/30/L3FG267CGJHJ5MEL2YSIAXS2ZA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-30T00:48:00+09:00",
+     "by": "chosun.com"
+    },
     {
      "title": "월급쟁이 울리는 스텔스 증세, 찔끔 손질에 그쳤다",
      "link": "https://www.joongang.co.kr/article/25491818",
@@ -265,19 +271,25 @@
      "link": "https://news.jtbc.co.kr/article/NB12335400?influxDiv=NAVER",
      "t": "2026-12-29T21:09:00+09:00",
      "by": "jtbc.co.kr"
-    },
-    {
-     "title": "李 “월급쟁이 유리지갑 지켜야…직장인 스텔스 증세 이제 끝”",
-     "link": "https://www.sedaily.com/article/20132363?ref=naver",
-     "t": "2026-12-29T20:37:00+09:00",
-     "by": "sedaily.com"
     }
    ]
   },
   {
    "name": "소득세",
-   "count": 14,
+   "count": 15,
    "items": [
+    {
+     "title": "연봉 8000만원 소득세, 10만원 줄어든다",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/30/T37IHRXU2RAU7LV6XBLEGT2SSQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-30T00:53:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "소득세 깎아줘도… 중산층 이상 월급쟁이는 여전히 ‘스텔스 증세’",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/30/L3FG267CGJHJ5MEL2YSIAXS2ZA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-30T00:48:00+09:00",
+     "by": "chosun.com"
+    },
     {
      "title": "[사설] 소득세 물가 연동제 도입…이참에 면세자 비율도 줄여야",
      "link": "https://www.sedaily.com/article/20132349?ref=naver",
@@ -295,25 +307,19 @@
      "link": "https://www.ngonews.kr/news/articleView.html?idxno=247443",
      "t": "2026-12-29T22:00:00+09:00",
      "by": "ngonews.kr"
-    },
-    {
-     "title": "이 대통령, 소득세 물가 연동제에 \"포퓰리즘 비난도 시작되지만 양극화 ...",
-     "link": "https://www.newsis.com/view/NISX20261229_0003928426",
-     "t": "2026-12-29T21:41:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "소득세 과세표준 하위 2개 구간 손본다",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569863",
-     "t": "2026-12-29T21:34:00+09:00",
-     "by": "idaegu.co.kr"
     }
    ]
   },
   {
    "name": "코스피",
-   "count": 13,
+   "count": 12,
    "items": [
+    {
+     "title": "“개미, 코스피 7764까지 올라야 본전… 손실 29조 추정”",
+     "link": "https://www.chosun.com/economy/money/2026/12/30/6W6KXCIAJNBM3MHITAHKVQOSCE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-30T00:36:00+09:00",
+     "by": "chosun.com"
+    },
     {
      "title": "코스피 1.93% 오르며 5,238…코스닥 3.27% 상승, 삼천당제약 20.3% 올라",
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639888",
@@ -337,48 +343,42 @@
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639886",
      "t": "2026-12-30T00:06:00+09:00",
      "by": "cbci.co.kr"
-    },
-    {
-     "title": "올해 개미들 29조 손실… 코스피 7764 가야 본전 찾아",
-     "link": "https://www.joongang.co.kr/article/25491809",
-     "t": "2026-12-30T00:03:00+09:00",
-     "by": "joongang.co.kr"
     }
    ]
   },
   {
-   "name": "직장인",
-   "count": 13,
+   "name": "공공기관",
+   "count": 7,
    "items": [
     {
-     "title": "\"연봉 8,500만원 직장인, 세금 최대 55만원 줄어든다\"",
-     "link": "https://www.ikbc.co.kr/article/view/kbc202612290094",
-     "t": "2026-12-29T21:41:00+09:00",
-     "by": "ikbc.co.kr"
+     "title": "李대통령 “공공기관 지방 이전 정부 역량 총집중”",
+     "link": "https://www.kjdaily.com/article.php?aid=1798539566696716002",
+     "t": "2026-12-29T22:24:00+09:00",
+     "by": "kjdaily.com"
     },
     {
-     "title": "'직장인 세 부담 낮춘다'는데…\"연봉 8500만 원은 세금 55만 원 줄어\"",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/29/2026122990271.html",
-     "t": "2026-12-29T21:37:00+09:00",
-     "by": "tvchosun.com"
+     "title": "[생방송 심층토론] ‘2차 공공기관 이전…전북 미래를 말한다’ 잠시 뒤...",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751248&ref=A",
+     "t": "2026-12-29T21:49:00+09:00",
+     "by": "kbs.co.kr"
     },
     {
-     "title": "소득세 하위 두 구간 과표 상향…연봉 5000만원 직장인, 세금 19만원 줄...",
-     "link": "https://www.khan.co.kr/article/202612292117015",
-     "t": "2026-12-29T21:17:00+09:00",
-     "by": "khan.co.kr"
+     "title": "李 “공공기관 이전에 역량 집중”… 지역 형평성 문제엔 침묵",
+     "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1558679",
+     "t": "2026-12-29T19:50:00+09:00",
+     "by": "knnews.co.kr"
     },
     {
-     "title": "李 “월급쟁이 유리지갑 지켜야…직장인 스텔스 증세 이제 끝”",
-     "link": "https://www.sedaily.com/article/20132363?ref=naver",
-     "t": "2026-12-29T20:37:00+09:00",
-     "by": "sedaily.com"
+     "title": "[생방송 심층토론] ‘2차 공공기관 이전…전북 미래를 말한다’ 오늘 밤...",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751061&ref=A",
+     "t": "2026-12-29T19:41:00+09:00",
+     "by": "kbs.co.kr"
     },
     {
-     "title": "직장인 '세금 부담' 줄인다는데…내 연봉이면 얼마나?",
-     "link": "https://news.jtbc.co.kr/article/NB12335356?influxDiv=NAVER",
-     "t": "2026-12-29T20:28:00+09:00",
-     "by": "jtbc.co.kr"
+     "title": "충북 북부권 빠진 공공기관 이전 거센 반발",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120576",
+     "t": "2026-12-29T19:40:00+09:00",
+     "by": "ccdn.co.kr"
     }
    ]
   }

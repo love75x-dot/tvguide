@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-30 00:10 (한국 시간)
+갱신: 2026-12-30 01:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 79건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
 - **김장** (계절 살림, 기사 37건)
@@ -33,6 +33,8 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 사랑의등불선교회, 노숙자와 장애인 52명에 방한 용품 (koreatimes.com) https://www.koreatimes.com/article/11637208?utm_source=naver
+- [건강 꿀팁 ] 한쪽 코만 막히면 '식염수'부터 찾지 마세요, 진료가 먼저입... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187497
 - 서왕진 "산업용 전기요금 인하 부담, 한전·지역 발전사업자에 떠넘겨선... (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612300001
 - "수도시설 동파 땐 강릉시에 신고하세요" 겨울철 피해 예방 ·시민 불편... (kado.net) https://www.kado.net/news/articleView.html?idxno=2094510
 - 80억 수원 건물주 허경환, 기존 한강뷰 전셋집에서 신혼살림 (newsis.com) https://www.newsis.com/view/NISX20261229_0003927609
@@ -51,5 +53,3 @@
 - 치솟는 아파트 관리비 , …5년 새 26% 껑충 (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1340417
 - 하수처리장 방류수 열로 건물 냉 난방 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=433117
 - 김장 부터 취업 지원까지…롯데그룹, 부산서 ‘상생’ 보폭 넓혔다 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261230.22010009420
-- [위키꿀팁] 도어락 경고음에 건전지 교체, 문밖 곤란 막기 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187453
-- 아파트 리모델링은 쉬워지고 관리비 집행 투명해져..내년 달라지는 공동... (kpenews.com) https://kpenews.com/View.aspx?No=4379030

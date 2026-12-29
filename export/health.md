@@ -1,10 +1,10 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-29 09:08 (한국 시간)
+갱신: 2026-12-29 09:59 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 81건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법, 부작용
 - **당뇨** (질환·증상, 기사 12건) · 많이 다룬 방향: 부작용
 - **혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
-- **독감** (질환·증상, 기사 9건)
+- **독감** (질환·증상, 기사 8건)
 - **우울증** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능
@@ -12,39 +12,39 @@
 - **걷기** (운동·생활, 기사 4건) · 많이 다룬 방향: 에 좋은
 - **노로바이러스** (질환·증상, 기사 4건)
 - **면역력** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법
+- **폐암** (질환·증상, 기사 4건) · 많이 다룬 방향: 효능
 - **감기** (질환·증상, 기사 3건)
 - **고혈압** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용
 - **골다공증** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용
-- **단백질** (영양제, 기사 3건)
 
 ## 최근 24시간 건강 소식
-- 늘어나는 퇴행성 관절염, 조기 진단과 예방 이 핵심 (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=146079
-- 바이오니아, C형간염 진단키트 유럽 최고 위험등급 인증···글로벌 공급... (hellodd.com) http://www.hellodd.com/news/articleView.html?idxno=114379
-- 셀트리온, 자가면역질환 신약 ‘CT-P77’ 한·미 임상 1상 신청 (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122909055917049
-- 신장 건강 의 숨은 조력자 칼륨…어떤 음식 먹어야 할까? (kormedi.com) https://kormedi.com/?p=2932936
-- 셀트리온, 자가면역질환 신약 CT-P77 韓·美 임상 신청 (press9.kr) https://www.press9.kr/news/articleView.html?idxno=91146
-- 앱클론 CAR-T 치료제, 임상 2상서 완전관해율 67% (hankyung.com) https://www.hankyung.com/article/202612297495i
-- 질병코드 없는 IgA 신병증…고위험 산모 제도 밖으로 내몰아 (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60603
-- [ 건강 핫라인]최신 건강 습관 총정리 (ikunkang.com) https://www.ikunkang.com/news/articleView.html?idxno=51893
-- GNM자연의품격, 네이버 단독 출시 '마그네슘05 플러스 비타민B12'… 6종 ... (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=37307
-- 인천대, 시민 230명 조사 바탕 생활체육 활성화 연구 결과 토론회 개최 (unn.net) https://news.unn.net/news/articleView.html?idxno=603385
-- 한국인 21만 명 건강정보 연계자료 개방…만성 질환 연구 활성화 기대 (ikunkang.com) https://www.ikunkang.com/news/articleView.html?idxno=52070
-- 충남 음식점·숙박업소 139곳 단속…'위생관리 위반 7건' 적발 (bzeronews.com) https://www.bzeronews.com/news/articleView.html?idxno=827343
-- 만성 질환 진료비 97조원 돌파…전체 건보 진료비의 81% 차지 (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231748
-- 수술 후 켈로이드 흉터 치료에 항생제 병용 효과 확인 (kmedinfo.co.kr) http://www.kmedinfo.co.kr/news/articleView.html?idxno=99790
-- 고 조석래 회장 사인으로 신고된 바터팽대부암⋯황달 옅어져도 안심 금... (kormedi.com) https://kormedi.com/?p=2932951
-- 클라라 아버지는 '손에 손잡고' 코리아나 이승규…"당뇨 합병증으로 시... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122906572252164
-- 만성 질환 진료비 97조원 넘어…전체 건강보험 지출의 81.1% (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5100191
-- 질환 조기 발견·의료비 절감 돕는 의료 AI…건보 보상체계 개선 필요 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634008
-- 혈당 낮춘다고 밥 굶었는데 되레 毒… 아침밥 꼭 먹어라 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801737.html
-- 두부·콩 많이 먹는 사람, 만성콩팥병 유병 가능성 33% 낮아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634034
-- 리스큐어·삼양식품, 포스트바이오틱스 혈당 개선 가능성 확인 (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=71122
-- "긁고 또 긁고"… 겨울철 노년층 가려움증, 몸속 질환 신호? (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238766
-- AI 의료·돌봄 시대의 과제…기술 보급 넘어 건강권 보장으로 (eroun.net) https://www.eroun.net/news/articleView.html?idxno=100723
-- 식품 위생관리 기록을 AI 학습 데이터로…더블유피솔루션즈, K-푸드 스마... (venturesquare.net) https://www.venturesquare.net/1140560/
-- 빙판길 한 번의 낙상, 노년기 건강 위협하는 고관절 골절 위험 높여 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02509206645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 송원섭 "34년 기자의 눈…맛집? 간판부터 음식과 어울려"[한판승부] (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6628185?utm_source=naver&utm_medium=article&utm_campaign=20261229080012
-- "채소·과일 즐겨 먹어요"…뇌졸중 위험 40% 낮아 (newsis.com) https://www.newsis.com/view/NISX20261228_0003926456
-- 환자의 불안과 우울을 돌본다… 치료 보조견 ‘수키’의 활약 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122802444.html
-- [주간 데이터동향] 헬스·러닝 즐긴 직장인들...새해 목표 운동은 '수영... (banronbodo.com) https://www.banronbodo.com/news/articleView.html?idxno=33618
-- "같은 비용이면 이 비만약 쓰세요"…전문가 연구결과 봤더니 (hankyung.com) https://www.hankyung.com/article/202612297169H
+- 내츄럴플러스, 눈 건강 을 위한 ‘눈 건강 케어 루테인지아잔틴’ 출시 (segyebiz.com) http://www.segyebiz.com/newsView/20261228509149?OutUrl=naver
+- 영흥발전본부, 겨울철 화재·한파 피해 예방 캠페인 전개 (livesnews.com) https://www.livesnews.com/news/article.html?no=67578
+- 항암제 투여 30분서 1~2분으로…'키트루다 피하주사' 급여 (news1.kr) https://www.news1.kr/bio/pharmaceutical-bio/6401257
+- 잔을 들 때마다 떨리는 손…단순 노화 아닌 ‘본태성 떨림’일 수 있다 (seoul.co.kr) https://www.seoul.co.kr/news/society/health-medical/2026/12/29/20261229500029?wlog_tag3=naver
+- 돈주고 버리던 생선 머리에서 건강기능식품 원료 뽑는다… 수입 소재 대... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122909592493785
+- 셀트리온, 자가면역질환 신약 임상 1상 IND 제출 (hankyung.com) https://www.hankyung.com/article/202612297766i
+- 믹순, 엔하이픈 효과…美 자사몰 판매량 59% 증가 (apparelnews.co.kr) http://www.apparelnews.co.kr/news/news_view/?idx=229910
+- '8만원 혈액 검사'로 폐암 잡는다…DNA 분석 없이 정확도 93% (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261229090540
+- 한국식품안전관리인증원, 건강기능식품 수출 지원...참여기업 수출액 1... (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=328958
+- '제2의 위고비'를 찾아라… 효능 ·안전성·가격이 가를 승패 (forbeskorea.co.kr) https://www.forbeskorea.co.kr/news/articleView.html?idxno=403160
+- 성종혁 에피바이오텍 대표 - 탈모 치료의 빈칸을 채우다 (forbeskorea.co.kr) https://www.forbeskorea.co.kr/news/articleView.html?idxno=403162
+- 피칸 vs 땅콩, 심장과 콜레스테롤엔 뭐가 더 좋을까? (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=582747&class=27&grp=
+- 아기 유산균 전문 '포베라', 한국유통대상 수상···영유아 건강기능 식... (enetnews.co.kr) https://www.enetnews.co.kr/news/articleView.html?idxno=57916
+- 의정부을지대병원, 서현지 교수 영입…감염 질환 진료 강화 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425326
+- 셀트리온, 자가면역질환 신약 한·미 임상 1상 신청 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=82135
+- 셀트리온, 자가면역질환 신약 韓·美 임상 1상 신청 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02922486645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 군산시, 한랭 질환 감시체계 운영…겨울철 건강 피해 예방 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5100250
+- 일본 학교 동아리 ‘지역 이관’… 효과 와 과제 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750518&ref=A
+- 서울아산병원, 중증 심장 질환 치료 성과 담은 아웃컴스북 첫 발간 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3019931
+- 셀트리온, 자가면역질환 신약 한·미 임상 신청···'연내 5종' 목표 달... (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=37315
+- 셀트리온, 자가면역질환 신약 'CT-P77' 韓·美 임상 1상 IND 제출 (dailysmart.co.kr) http://www.dailysmart.co.kr/news/articleView.html?idxno=134679
+- 붙이는 패치로 소변량 확인…신경인성방광 과팽창·요로감염 예방 기대 (whosaeng.com) http://www.whosaeng.com/176554
+- [닥터 김덕규의 건강과 재생의학] <136> 구강 염증과 아토피 피부염, 면... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231757
+- 셀트리온 'CT-P77' 韓·美 임상 1상 IND 제출…자가면역질환 신약 개발 본... (medigatenews.com) https://www.medigatenews.com/news/2027408377
+- 해썹인증원, 건강기능식품 수출 지원…참여기업 수출액 14.7% 증가 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3795111
+- 사망 79% · 진료비 81%가 만성질환 (medical-tribune.co.kr) http://www.medical-tribune.co.kr/news/articleView.html?idxno=216541
+- GS리테일, 취약계층 어르신 건강 한 일상 돕는 사회공헌활동 펼친다 (newsmap.co.kr) https://www.newsmap.co.kr/news/articleView.html?idxno=7430
+- 셀트리온, 자가면역질환 신약 개발 본격화…한·미 임상 1상 신청 (kizmom.com) https://www.kizmom.com/news/articleView.html?idxno=114959
+- 농 식품 부, 올해 개별인정원료 6건 인정·특허 11건 등록, 누적 44건기록 (foodnews.co.kr) http://www.foodnews.co.kr/news/articleView.html?idxno=121596
+- [제약+] 지아이이노베이션, 유한양행에 알레르기 치료제 기술이전 外 (dealsite.co.kr) https://dealsite.co.kr/articles/175460

@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-29 09:08 (한국 시간)
+갱신: 2026-12-29 09:59 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 26곳)
-   - 영등포구, 도림천 횡단교량 재건 공사 착공 https://www.m-i.kr/news/articleView.html?idxno=2036117
-   - 남양주 팔당대교~와부 국도 확장구간 개통 …상습 정체 해소 기대 https://www.kmib.co.kr/article/20261229500043
-   - 철도 없는 3기 신도시 계양 첫 입주…홍지선 “버스 늘리겠다” https://www.edaily.co.kr/News/Read?newsId=02712566645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-2. **부동산 호재** (언론사 17곳)
-   - 경기도, 노후계획도시 정비사업 신속 추진 지원 https://www.metroseoul.co.kr/article/20261229500039
-   - 이인화 서울시의원, 재개발 ·재건축 주민 소통 강화·조합 청산 투명성... https://www.ilyoseoul.co.kr/news/articleView.html?idxno=527150
-   - [인사] 성남시, 황순남 공보관·정연달 공원과장·김인현 신도시 정비과... https://www.cfnews.kr/news/article.html?no=114695
+   - [2026 건설ㆍ부동산 10대 판결] 발주처 탓에 착공 5년 넘게 늦어져도… ... https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612281019436450952
+   - [지금, 경기도는?] 대도시권 광역 교통시행계획에 총 82개, 106조 반영 https://news.ifm.kr/news/articleView.html?idxno=488584
+   - 의왕시 10대 뉴스…'위례~과천선 의왕연장 국가 철도 망 구축계획안 반영... http://www.enewstoday.co.kr/news/articleView.html?idxno=2509419
+2. **부동산 호재** (언론사 16곳)
+   - 정비사업 100조 시대…내년엔 ‘목송분광’으로 수주판 넓어진다 https://www.sedaily.com/article/20131963?ref=naver
+   - [2026 건설ㆍ부동산 10대 판결] 재개발 구역 공영주차장도 일반재산이면... https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612281021102210953
+   - 경기도, 1기 신도시 등 노후계획도시 정비 속도 높인다 https://www.thefairnews.co.kr/news/articleView.html?idxno=99192
 3. **정책브리핑** (언론사 19곳)
    - 중견기업의 글로벌 도약 이끌 10대 초격차 기술 확정 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795699&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=
    - 산업부·노동부, 국제표준에 앞서 「휴머노이드 로봇 안전가이드」 선제 마련 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795698&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=
    - [12.29.보도참고자료] 국민이 기증한 인체자원, 국제표준에 따라 체계적으로 관리 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795697&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-29&endDate=2026-12-29&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 34곳)
-   - ‘ 연말정산 확인하기’ 누르는 순간 털린다…연말연시 피싱 공격 주의보 https://biz.heraldcorp.com/article/10982396?ref=naver
-   - 삼성생명, 연말정산 앞둔 연금계좌 세액공제 핵심 기준 안내 https://www.pointe.co.kr/news/articleView.html?idxno=89861
-   - 삼성생명 “ 연말정산 D-2…연금계좌 세액공제 챙기세요” https://www.etnews.com/20261229000067
-5. **쿠바 공습** (언론사 34곳)
-   - [속보]美 반도체법·쿠바 공습에도 코스피 1%대 상승 출발 https://www.edaily.co.kr/News/Read?newsId=02735526645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 코스피 , 미중 반도체 갈등·쿠바 공습 딛고 반등할까 https://www.kbmaeil.com/article/20261229500045
-   - 뉴욕증시, 미 쿠바 공습·반도체 규제에 하락...국제유가도 내려 http://www.hansbiz.co.kr/news/articleView.html?idxno=899104
-6. **코스피** (언론사 32곳)
-   - 코스피 , 42.09포인트 오른 5181.18 출발…SK하이닉스 3% 강세 https://www.gukjenews.com/news/articleView.html?idxno=3795119
-   - 코스피 , 장 초반 1%대 상승…코스닥도 강세 https://www.yna.co.kr/view/AKR20261229037300008?input=1195m
-   - 코스피 , 장초반 0.85% 상승한 5182.69…코스닥 1.21%↑(2보) https://www.news1.kr/finance/market-exr/6401163
-7. **공공기관** (언론사 15곳)
-   - 공공기관 지방 이전 재차 못 박은 李대통령···"아무리 막아도 할 일 ... https://www.seoulfn.com/news/articleView.html?idxno=647057
-   - 공공기관 174곳 지방으로…일자리·자본 분산해 지역경제 키워야 https://www.ntoday.co.kr/news/articleView.html?idxno=132016
-   - "중앙행정기관·공공기관 이전 확정" 올해 세종시 최고 성과 https://www.news1.kr/local/sejong-chungbuk/6401113
-8. **성과** (언론사 13곳)
-   - 민형배시장, "전남광주, 통합특별시 출범 6개월 성과 발표…2027년 미래... https://www.gukjenews.com/news/articleView.html?idxno=3795103
-   - 충북도 새해 화두 '실사안민'…도민 체감 성과 창출에 역량 집중 https://www.ccreview.co.kr/news/articleView.html?idxno=366149
-   - 부산시, 시민이 뽑은 2026년 시정 성과 12선 선정 https://www.gukjenews.com/news/articleView.html?idxno=3795091
-9. **트럼프** (언론사 12곳)
-   - 트럼프는 왜 쿠바를 공습했나…정권 압박 넘어 중·러 견제까지 [ 이슈 +... https://www.segye.com/newsView/20261229503041?OutUrl=naver
-   - 트럼프 쿠바 공격, 왜 이 시점에…무엇을 얻고, 무엇을 잃었나 https://www.newsverse.kr/news/articleView.html?idxno=12413
-   - [ 이슈 직썰] 동맹·인접국에도 "너나 잘하세요"…쿠바 때린 트럼프, 국제... https://www.ziksir.com/news/articleView.html?idxno=158724
-10. **금리** (언론사 12곳)
-   - 美 금리 인상, 지정학적 갈등에 ‘강달러’…달러에 밀린 금값은 뒷걸음 https://www.chosun.com/economy/money/2026/12/29/S55CHCOCFRC5XHUOGS7JSDWBXA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - 기보, 강원 중소기업에 1000억 보증… 금리 최대 4%포인트 감면 https://www.sentv.co.kr/article/view/sentv202612290012
-   - 트럼프의 금리 압박에 달러·국채 출렁…외국인 자금 돌아올까 https://www.pinpointnews.co.kr/news/articleView.html?idxno=518612
+4. **월급·생활 속 경제** (언론사 31곳)
+   - 고향사랑기부제 연말정산 마감 임박…12월 31일 밤 11시 30분까지, 20만원... https://www.jemin.com/news/articleView.html?idxno=855943
+   - 놓친 세금 찾고 지원금도 챙기고…새해 달라지는 공공서비스 https://www.edaily.co.kr/News/Read?newsId=02978246645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 숨은 환급금 찾고 출산지원금 자동 신청…새해 알뜰혜택 3선 https://www.yna.co.kr/view/AKR20261228107800530?input=1195m
+5. **쿠바 공습** (언론사 26곳)
+   - 배당락·美 쿠바 공습에도 코스피 장 초반 1%대 상승 https://www.newsis.com/view/NISI20261229_0002334387
+   - 쿠바 공습에도 코스피 상승 https://www.newsis.com/view/NISI20261229_0002334395
+   - 환율, 미국 쿠바 공습에 영향은? https://www.newsis.com/view/NISI20261229_0002334403
+6. **코스피** (언론사 37곳)
+   - " 코스피 얼마까지 올라야 본전?"…개인 29조 손실, 손익분기점 7,764 https://www.ikbc.co.kr/article/view/kbc202612290022
+   - 코스피 , 반도체주 반등에 5,200선 회복…개인·외국인 동반 순매수 https://www.ppss.kr/news/articleView.html?idxno=328961
+   - 배당락·美 쿠바 공습에도 코스피 장 초반 1%대 상승 https://www.newsis.com/view/NISI20261229_0002334387
+7. **피싱** (언론사 17곳)
+   - 안랩, 연말 연시 노린 정교해진 피싱 공격 경고 https://www.lawissue.co.kr/view.php?ud=202612290946433612204ead0791_12
+   - 안랩, 연말 연시 피싱 예방 수칙 7가지 공개…출처 불명 링크 주의 https://www.slist.kr/news/articleView.html?idxno=793320
+   - 택배·청첩장·세금 환급 문자 조심하세요… 안랩 “ 연말 연시 피싱 공격... https://biz.chosun.com/it-science/ict/2026/12/29/QGVMT45AJJGNTIOBBCLVXA42N4/?utm_source=naver&utm_medium=original&utm_campaign=biz
+8. **연말정산** (언론사 14곳)
+   - 고향사랑기부제 연말정산 마감 임박…12월 31일 밤 11시 30분까지, 20만원... https://www.jemin.com/news/articleView.html?idxno=855943
+   - " 연말정산 절세 이렇게 하세요" 삼성생명, 연금계좌 세액공제 기준·유... https://www.catchnews.kr/news/articleView.html?idxno=132139
+   - 삼성생명, 연말정산 앞두고 연금계좌 '막차 절세' 수요 대비책 핵심 공... https://www.joongangenews.com/news/articleView.html?idxno=573953
+9. **공공기관** (언론사 14곳)
+   - “세종시 올 최고성과는 ‘행정·공공기관 세종 이전’” https://www.kukinews.com/article/view/kuk202612290028?mtm_campaign=naver
+   - 이 대통령 "서울 사무실·주택 비라고 공공기관 지방 이전하는 것" https://www.hidomin.com/news/articleView.html?idxno=735777
+   - 李대통령, 공공기관 이전 정면돌파…“아무리 막아도 할 일은 한다” https://www.dt.co.kr/article/12102879?ref=naver
+10. **트럼프** (언론사 16곳)
+   - 트럼프 작심발언 “중국·러시아 아닌 ‘가장 크고 위험한 적’은 연준... https://biz.heraldcorp.com/article/10982483?ref=naver
+   - 트럼프 승인 32분 만에 타격 완료…미국의 쿠바 공습 전말 https://www.wikitree.co.kr/articles/1187182
+   - 트럼프, 쿠바 전격 공습…군사 개입 명분에 의문 확산 https://www.mstoday.co.kr/news/articleView.html?idxno=200910
 
 ## 신청 마감 임박
 - 고속도로 개통 첫 연휴, 강진 반값여행 5천8백여 명 신청 (마감 2027-01-03) https://mpmbc.co.kr/NewsArticle/1552291
@@ -51,33 +51,33 @@
 - 시교육청, 교육급여 수급 미 신청 자 방문 신청 지원 (마감 2027-02-28) http://www.ujeil.com/news/articleView.html?idxno=397637
 
 ## 최근 24시간 소식
-- [특별기고] 이재명 정부의 부동산 대책이 대한민국의 마지막 희망이다 (sejungilbo.com) https://www.sejungilbo.com/news/articleView.html?idxno=61748
-- 코스피 , 42.09포인트 오른 5181.18 출발…SK하이닉스 3% 강세 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3795119
-- ‘ 연말정산 확인하기’ 누르는 순간 털린다…연말연시 피싱 공격 주의보 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10982396?ref=naver
-- 삼성생명, 연말정산 앞둔 연금계좌 세액공제 핵심 기준 안내 (pointe.co.kr) https://www.pointe.co.kr/news/articleView.html?idxno=89861
-- 민형배시장, "전남광주, 통합특별시 출범 6개월 성과 발표…2027년 미래... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3795103
-- DL이앤씨, 해운대 ‘e편한세상 센텀 리버루체’ 분양… 30일 당첨자 발표 (biz.chosun.com) https://biz.chosun.com/real_estate/real_estate_general/2026/12/29/7L4IMDNUQJFW5HQB7UPYVU4KSU/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 노후도시 정비 빨라진다…경기도, 사전지원 강화 (viva100.com) https://www.viva100.com/article/20261229500115
-- 서부선 민자사업 끝내 유찰…서울시, 재정사업 전환 추진 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261229500043
-- 연초엔 성과급도 못 줬는데…현대해상, 3년 만에 배당 청신호 (smarttoday.co.kr) https://www.smarttoday.co.kr/ko-kr/articles/114948
-- 삼성생명 "연금계좌 세제 혜택, 미리 확인하세요" (insnews.co.kr) https://www.insnews.co.kr/news/articleView.html?idxno=94709
-- 코스피 , 장 초반 1%대 상승…코스닥도 강세 (yna.co.kr) https://www.yna.co.kr/view/AKR20261229037300008?input=1195m
-- 삼성생명 “ 연말정산 D-2…연금계좌 세액공제 챙기세요” (etnews.com) https://www.etnews.com/20261229000067
-- 국민의힘 전남광주시당 "통합 지원 약속 점검"…5대 정책과제 선정 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6628234?utm_source=naver&utm_medium=article&utm_campaign=20261229090613
-- [단독] ‘용두사미 논란 김병기 의혹’ 공소청 사건관계인 면담 부른다... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10982395?ref=naver
-- 코스피 , 장초반 0.85% 상승한 5182.69…코스닥 1.21%↑(2보) (news1.kr) https://www.news1.kr/finance/market-exr/6401163
-- [속보]美 반도체법·쿠바 공습에도 코스피 1%대 상승 출발 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02735526645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 코스피 , 0.82% 오른 5181.18에 개장…코스닥도 소폭 상승 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355511?division=NAVER
-- [속보] 코스피 , 0.82% 상승한 5181.18로 개장 (fnnews.com) https://www.fnnews.com/news/202612290903524402
-- 코스피 5181.18 출발…시가총액 1·2위 초반 주가 성적표는? (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187188
-- 안랩, 보안 수칙 7가지 공개…"출처 불분명한 링크 열람 자제" (yna.co.kr) https://www.yna.co.kr/view/AKR20261229029600017?input=1195m
-- 충북도 새해 화두 '실사안민'…도민 체감 성과 창출에 역량 집중 (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=366149
-- 경기도, 노후계획도시 정비사업 신속 추진 지원 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261229500039
-- 남양주 경의중앙선 퇴근시간대 열차 교차 운행…시민 대기시간 줄인다 (viva100.com) https://www.viva100.com/article/20261229500108
-- 조정식 국회의장, 시흥도시공사 예산 삭감 문제 '공감' (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=573919
-- '킹산직' 재직자 만족도 1위 기아…SK하이닉스·현대차 뒤이어 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261229500055
-- ​장애인 의무고용률과 부담금 동반 인상 대비 에프앤비네트웍스 ‘한... (gosiweek.com) https://www.gosiweek.com/article/1065588788274095
-- [2026 K- 산업 결산⑥ 통신] 요금·보안 고친 이통3사, 내년 'AI 수익화' 본... (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=104029
-- [ 코스피 ] 42.09포인트(0.82%) 오른 5181.18 출발 (sedaily.com) https://www.sedaily.com/article/20131920?ref=naver
-- " 코스피 7,764 돼야 개미 본전…29조원 손실" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261229090455XAS
-- "난방비 50만원 폭탄 맞았다"…출근길 무심코 누른 보일러 '이 버튼'이 ... (imaeil.com) https://www.imaeil.com/page/view/2026122906552486648
+- '구민 1,931명 직접 선택'... 성동구, 고향사랑기금 1억5000만 원 투입 (hg-times.com) https://www.hg-times.com/news/articleView.html?idxno=308222
+- 정비사업 100조 시대…내년엔 ‘목송분광’으로 수주판 넓어진다 (sedaily.com) https://www.sedaily.com/article/20131963?ref=naver
+- [서울경제TV 강원보도본부 연말 특별기획] 강원 18개 시장·군수, 첫 성... (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612290039
+- [AI 시대, 여성에게 기회인가 위기인가?] ⑥AI도 성차별을 한다...알고리... (womentimes.co.kr) https://www.womentimes.co.kr/news/articleView.html?idxno=109194
+- 안동시, 출산부터 돌봄까지… 2027년 양육지원 대폭 확대 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=735782
+- 안동시, 의료·사회복지 행정 중앙·경북 평가서 두각 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=735783
+- 회계사들이 본 경기, 4분기 BSI 97 '기준치 미달'…내년 소폭 상승 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=582749&class=7&grp=
+- [증시 오늘(29일) 주요 특징주] 현대로템·한화에어로·셀트리온 부각…... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=99194
+- 예보 신입 합격자 23% 입사 포기…세종 이전에 인재 유출 우려 (sedaily.com) https://www.sedaily.com/article/20131960?ref=naver
+- [토크ON] ② 2026 ‘올해의 뉴스’ - 경제·사회 (dgmbc.com) https://dgmbc.com/NewsArticle/881278
+- 양도세·美 규제 이중고…개인, 삼전·하이닉스 1.8조 순매도 (sedaily.com) https://www.sedaily.com/article/20131961?ref=naver
+- '적대적 두 국가' 내세운 北, 34년 전엔 '한 민족'…9번째 남북회담기록... (ajunews.com) https://www.ajunews.com/view/20261222175645592
+- 놓친 세금 찾고 지원금 도 챙기고…새해 달라지는 공공서비스 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02978246645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 반도체·조선 호황에도 中企 수익성 '제자리'…깊어지는 K자형 산업양극... (ajunews.com) https://www.ajunews.com/view/20261229090847574
+- 외식비 부담에 뜬 편의점 샌드위치…이마트24, QWER 팬덤까지 잡는다 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=582748&class=17&grp=
+- [오늘의 외환분석] 쿠바보다 하이닉스…52억弗 배당의 날 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451641
+- 엔비디아 42%↓vs 발레로 2배↑…가치주, ‘닷컴 이후 최대’ 역습 (sedaily.com) https://www.sedaily.com/article/20131959?ref=naver
+- " 코스피 얼마까지 올라야 본전?"…개인 29조 손실, 손익분기점 7,764 (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202612290022
+- 고향사랑기부제 연말정산 마감 임박…12월 31일 밤 11시 30분까지, 20만원... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=855943
+- 은행 앱에서 찾는 숨은 국세 환급금, 내년 3월부터 지방세로 확대 (dailian.co.kr) https://www.dailian.co.kr/news/view/1732955/?sc=Naver
+- 국민연금 공단, AI 기반 안전경영 성과… 국무총리·행안부장관 표창 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=365250
+- SKT, 연말연시 통신량 폭증 대비 비상체계 가동… 2900명 투입 (koreaittimes.com) https://www.koreaittimes.com/news/articleView.html?idxno=160606
+- [2026 건설ㆍ부동산 10대 판결] 발주처 탓에 착공 5년 넘게 늦어져도… ... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612281019436450952
+- ‘한양도성’ 의견 제출 주민 97% 반대…서울시, 등재 철회까지 재검토 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02984806645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [12월 29일 고용24 채용정보] 제7군단·한경국립대학교·부산 동구청·광... (news2day.co.kr) https://www.news2day.co.kr/article/20261229500112
+- 케어링, ‘2026 영등포점 요양보호사 간담회’ 개최…우수 5명 표창 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612280140
+- 사료 한 알씩 물고 가는 강아지…이유를 알면 대처법도 간단합니다 (ajunews.com) https://www.ajunews.com/view/20261229090046551
+- 홈플러스 반사이익 커진다…이마트, 내년 영업익 93% 증가 전망 (peoplewatch.co.kr) https://www.peoplewatch.co.kr/article/view/ppw202612290006
+- [기고] 기술이 앞서가는 시대, 규제도 앞서 혁신해야 (hankyung.com) https://www.hankyung.com/article/202612286718O
+- CES 2027 로봇 혁신상 출품 74% 급증…피지컬 AI 경쟁 본격화 (sedaily.com) https://www.sedaily.com/article/20131954?ref=naver

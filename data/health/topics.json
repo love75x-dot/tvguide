@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:08:42.337352+09:00",
+ "updated": "2026-12-29T09:59:55.182484+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -129,7 +129,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 9,
+   "count": 8,
    "angles": [],
    "items": [
     {
@@ -427,6 +427,40 @@
    ]
   },
   {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "'8만원 혈액 검사'로 폐암 잡는다…DNA 분석 없이 정확도 93%",
+     "link": "https://zdnet.co.kr/view/?no=20261229090540",
+     "t": "2026-12-29T09:58:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "한국 암 생존율 74.4%…폐암 44%·췌장암 17.5%, 연령별 최다 발생 암은?",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311578",
+     "t": "2026-12-28T08:32:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "\"'렉라자' 단독·병용 모두 효과적…폐암 정밀치료 연구 계속돼야\"",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=425169",
+     "t": "2026-12-28T06:06:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "[더 건강한 나] 국내 암 사망 1위 폐암…누가, 언제 검진받나",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261226104647M0c",
+     "t": "2026-12-26T10:48:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    }
+   ]
+  },
+  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 3,
@@ -535,6 +569,62 @@
    ]
   },
   {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "[닥터 김덕규의 건강과 재생의학] <136> 구강 염증과 아토피 피부염, 면...",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231757",
+     "t": "2026-12-29T09:42:00+09:00",
+     "by": "youthdaily.co.kr"
+    },
+    {
+     "title": "염증 완화에 도움 된다... 43세 전혜빈이 카레에 넣은 '의외의 식재료'",
+     "link": "https://www.wikitree.co.kr/articles/1186889",
+     "t": "2026-12-28T15:20:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "아침 공복에 양배추, 블루베리 함께 먹었더니…염증, 체중에 변화가?",
+     "link": "https://kormedi.com/?p=2932029",
+     "t": "2026-12-27T19:02:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 3,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "아기 유산균 전문 '포베라', 한국유통대상 수상···영유아 건강기능 식...",
+     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57916",
+     "t": "2026-12-29T09:54:00+09:00",
+     "by": "enetnews.co.kr"
+    },
+    {
+     "title": "새해 유산균 매일 먹었다면 이미 늦었다…FDA가 승인한 효능 은 '0'이었다",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855682",
+     "t": "2026-12-28T10:12:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "휴온스엔, \"김치 유래 유산균 담은 'K-면역 유산균' 선봬\"",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156104",
+     "t": "2026-12-26T14:38:00+09:00",
+     "by": "bizwnews.com"
+    }
+   ]
+  },
+  {
    "name": "지방간",
    "kind": "질환·증상",
    "count": 3,
@@ -592,34 +682,6 @@
    ]
   },
   {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "한국 암 생존율 74.4%…폐암 44%·췌장암 17.5%, 연령별 최다 발생 암은?",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311578",
-     "t": "2026-12-28T08:32:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "\"'렉라자' 단독·병용 모두 효과적…폐암 정밀치료 연구 계속돼야\"",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=425169",
-     "t": "2026-12-28T06:06:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "[더 건강한 나] 국내 암 사망 1위 폐암…누가, 언제 검진받나",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261226104647M0c",
-     "t": "2026-12-26T10:48:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    }
-   ]
-  },
-  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 2,
@@ -664,28 +726,6 @@
    ]
   },
   {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "염증 완화에 도움 된다... 43세 전혜빈이 카레에 넣은 '의외의 식재료'",
-     "link": "https://www.wikitree.co.kr/articles/1186889",
-     "t": "2026-12-28T15:20:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "아침 공복에 양배추, 블루베리 함께 먹었더니…염증, 체중에 변화가?",
-     "link": "https://kormedi.com/?p=2932029",
-     "t": "2026-12-27T19:02:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "오메가3",
    "kind": "영양제",
    "count": 2,
@@ -726,28 +766,6 @@
      "link": "https://news.ifm.kr/news/articleView.html?idxno=488521",
      "t": "2026-12-28T15:26:00+09:00",
      "by": "ifm.kr"
-    }
-   ]
-  },
-  {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "새해 유산균 매일 먹었다면 이미 늦었다…FDA가 승인한 효능 은 '0'이었다",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855682",
-     "t": "2026-12-28T10:12:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "휴온스엔, \"김치 유래 유산균 담은 'K-면역 유산균' 선봬\"",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156104",
-     "t": "2026-12-26T14:38:00+09:00",
-     "by": "bizwnews.com"
     }
    ]
   },

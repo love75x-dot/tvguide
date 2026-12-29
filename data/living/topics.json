@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T09:08:42.337352+09:00",
+ "updated": "2026-12-29T09:59:55.182484+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 54,
+   "count": 53,
    "angles": [
     "절약",
     "주의",
@@ -92,6 +92,12 @@
    ],
    "items": [
     {
+     "title": "[와글와글] '설명이 필요한' 귀뚜라미 보일러",
+     "link": "http://www.newsdream.kr/news/articleView.html?idxno=125285",
+     "t": "2026-12-29T09:44:00+09:00",
+     "by": "newsdream.kr"
+    },
+    {
      "title": "\" 난방 비 50만원 폭탄 맞았다\"…출근길 무심코 누른 보일러 '이 버튼'이 ...",
      "link": "https://www.imaeil.com/page/view/2026122906552486648",
      "t": "2026-12-29T09:04:00+09:00",
@@ -114,23 +120,23 @@
      "link": "http://www.newsprime.co.kr/news/article.html?no=760928",
      "t": "2026-12-28T14:34:00+09:00",
      "by": "newsprime.co.kr"
-    },
-    {
-     "title": "금왕농협-NH농촌봉사단, 보일러 교체 지원",
-     "link": "https://www.ccreview.co.kr/news/articleView.html?idxno=366107",
-     "t": "2026-12-28T13:52:00+09:00",
-     "by": "ccreview.co.kr"
     }
    ]
   },
   {
    "name": "가습기",
    "kind": "계절 살림",
-   "count": 12,
+   "count": 13,
    "angles": [
     "주의"
    ],
    "items": [
+    {
+     "title": "가습기 살균제 참사 국가 배상 '본격화' … 사망자 위자료 4억",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=249040",
+     "t": "2026-12-29T09:44:00+09:00",
+     "by": "safetimes.co.kr"
+    },
     {
      "title": "가습기 살균제 사망자 위자료 4억원…피해자 가족도 배상",
      "link": "http://www.4th.kr/news/articleView.html?idxno=2125080",
@@ -154,12 +160,6 @@
      "link": "https://www.chosun.com/economy/tech_it/2026/12/28/CGS6NG46XVBBRCMT25X4NJZRZ4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "t": "2026-12-28T17:03:00+09:00",
      "by": "chosun.com"
-    },
-    {
-     "title": "가습기 살균제 사망자 위자료 4억원…당초보다 1억원 상향",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=468019",
-     "t": "2026-12-28T16:50:00+09:00",
-     "by": "goodnews1.com"
     }
    ]
   },
@@ -244,6 +244,84 @@
    ]
   },
   {
+   "name": "관리비",
+   "kind": "생활비·절약",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "'초가성비' 관리비와 '로봇·AI'의 공존",
+     "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113618",
+     "t": "2026-12-29T09:36:00+09:00",
+     "by": "aptn.co.kr"
+    },
+    {
+     "title": "분리배출부터 관리비 까지…내년 아파트 생활 어떻게 달라지나",
+     "link": "https://www.fnnews.com/news/202612290904214348",
+     "t": "2026-12-29T09:17:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "‘제2의 월세’ 서울 아파트 관리비 월 31만원 육박… 5년 새 30% 뛰었다",
+     "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/29/VKPLUGT6Y5G23NMOY5RTLSKHVA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-29T06:02:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "[최승준 변호사의 건설법률 상식-56]건설현장 안전 관리비 와 안전관리계...",
+     "link": "http://www.ikld.kr/news/articleView.html?idxno=346480",
+     "t": "2026-12-28T16:04:00+09:00",
+     "by": "ikld.kr"
+    },
+    {
+     "title": "아파트 공용 관리비 대단지일수록 덜낸다",
+     "link": "https://www.kmib.co.kr/article/20261227501329",
+     "t": "2026-12-28T00:00:00+09:00",
+     "by": "kmib.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "동파",
+   "kind": "계절 살림",
+   "count": 5,
+   "angles": [
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "\"계량기함에 헌 옷 채우세요\"…강릉시, 수도시설 동파 예방 총력",
+     "link": "https://www.news1.kr/local/kangwon/6401265",
+     "t": "2026-12-29T09:52:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "강추위에 한랭질환·동파 주의…경기지역 화재도 잇따라",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924421",
+     "t": "2026-12-26T17:41:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "과천시 \"강추위에 외출 자제· 동파 주의\"",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924309",
+     "t": "2026-12-26T12:22:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "대구 영하 10도 이하 추위에 생활안전 출동 2배 이상…동파·화재 주의",
+     "link": "https://www.news1.kr/local/daegu-gyeongbuk/6399012",
+     "t": "2026-12-26T11:59:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "경기도, 전역 영하 10도 이하로…취약계층 보호· 동파 예방 에 '총력'",
+     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054603",
+     "t": "2026-12-26T11:42:00+09:00",
+     "by": "apnews.kr"
+    }
+   ]
+  },
+  {
    "name": "결로",
    "kind": "청소·세탁",
    "count": 4,
@@ -272,40 +350,6 @@
      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127414",
      "t": "2026-12-28T14:08:00+09:00",
      "by": "bbsi.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "동파",
-   "kind": "계절 살림",
-   "count": 4,
-   "angles": [
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "강추위에 한랭질환·동파 주의…경기지역 화재도 잇따라",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924421",
-     "t": "2026-12-26T17:41:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "과천시 \"강추위에 외출 자제· 동파 주의\"",
-     "link": "https://www.newsis.com/view/NISX20261226_0003924309",
-     "t": "2026-12-26T12:22:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "대구 영하 10도 이하 추위에 생활안전 출동 2배 이상…동파·화재 주의",
-     "link": "https://www.news1.kr/local/daegu-gyeongbuk/6399012",
-     "t": "2026-12-26T11:59:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "경기도, 전역 영하 10도 이하로…취약계층 보호· 동파 예방 에 '총력'",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054603",
-     "t": "2026-12-26T11:42:00+09:00",
-     "by": "apnews.kr"
     }
    ]
   },
@@ -340,32 +384,6 @@
      "link": "http://www.bizwnews.com/news/articleView.html?idxno=156153",
      "t": "2026-12-27T07:06:00+09:00",
      "by": "bizwnews.com"
-    }
-   ]
-  },
-  {
-   "name": "관리비",
-   "kind": "생활비·절약",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "‘제2의 월세’ 서울 아파트 관리비 월 31만원 육박… 5년 새 30% 뛰었다",
-     "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/29/VKPLUGT6Y5G23NMOY5RTLSKHVA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-29T06:02:00+09:00",
-     "by": "biz.chosun.com"
-    },
-    {
-     "title": "[최승준 변호사의 건설법률 상식-56]건설현장 안전 관리비 와 안전관리계...",
-     "link": "http://www.ikld.kr/news/articleView.html?idxno=346480",
-     "t": "2026-12-28T16:04:00+09:00",
-     "by": "ikld.kr"
-    },
-    {
-     "title": "아파트 공용 관리비 대단지일수록 덜낸다",
-     "link": "https://www.kmib.co.kr/article/20261227501329",
-     "t": "2026-12-28T00:00:00+09:00",
-     "by": "kmib.co.kr"
     }
    ]
   },
@@ -406,26 +424,6 @@
      "link": "https://www.sedaily.com/article/20131258?ref=naver",
      "t": "2026-12-27T13:15:00+09:00",
      "by": "sedaily.com"
-    }
-   ]
-  },
-  {
-   "name": "대청소",
-   "kind": "청소·세탁",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "아내의 대청소에 찬물 끼얹는 남편",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297664&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-28T11:21:00+09:00",
-     "by": "ohmynews.com"
-    },
-    {
-     "title": "새해 맞이 대청소 준비한다면...집 정리법과 유용한 생활용품 제안",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=792700",
-     "t": "2026-12-26T09:50:00+09:00",
-     "by": "slist.kr"
     }
    ]
   },
@@ -488,6 +486,20 @@
    ]
   },
   {
+   "name": "대청소",
+   "kind": "청소·세탁",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "아내의 대청소에 찬물 끼얹는 남편",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297664&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+     "t": "2026-12-28T11:21:00+09:00",
+     "by": "ohmynews.com"
+    }
+   ]
+  },
+  {
    "name": "락스",
    "kind": "청소·세탁",
    "count": 1,
@@ -515,20 +527,6 @@
      "link": "https://www.wikitree.co.kr/articles/1187078",
      "t": "2026-12-28T19:12:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "생활용품",
-   "kind": "주방·생활용품",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "새해 맞이 대청소 준비한다면...집 정리법과 유용한 생활용품 제안",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=792700",
-     "t": "2026-12-26T09:50:00+09:00",
-     "by": "slist.kr"
     }
    ]
   },

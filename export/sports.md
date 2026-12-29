@@ -1,12 +1,12 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-30 01:28 (한국 시간)
+갱신: 2026-12-30 02:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 58건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과, 부상
 - **손흥민** (축구, 기사 49건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **신유빈** (기타 종목, 기사 35건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
 - **이정현** (농구, 기사 35건) · 많이 다룬 방향: 대표팀, 경기 결과
+- **김연경** (배구, 기사 34건) · 많이 다룬 방향: 대표팀
 - **김민재** (축구, 기사 28건) · 많이 다룬 방향: 이적·계약, 부상
-- **김연경** (배구, 기사 27건) · 많이 다룬 방향: 대표팀
 - **이강인** (축구, 기사 27건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
 - **KLPGA** (골프, 기사 22건) · 많이 다룬 방향: 경기 결과
 - **V리그** (배구, 기사 15건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
@@ -38,12 +38,26 @@
    - 잔류 이끈 이정규 감독도 해임… 광주FC, 구단 쇄신 칼 빼 들었다 https://www.sportsworldi.com/newsView/20261230500328
    - ‘1부 잔류 기적 이룬 감독 전격경질’ 광주FC 왜 이럴까?...구단주 광주... http://www.osen.co.kr/article/G1112929650
    - 광주FC, 계속되는 혼란...감독 해임에 고강도 감사 착수 https://www.mk.co.kr/article/12245574
-6. **역대** (언론사 19곳)
+6. **역대** (언론사 18곳)
    - 김민재 (30세, 맨체스터 유나이티드) 정말 이뤄질 뻔했다...韓 역대 16호 ... https://www.sportschosun.com/football/2026-12-30/202612300100170470012663
    - 역대 최대 KLPGA 투어 일정 발표…강원 골퍼들 향방은 https://www.kwnews.co.kr/article/20261229501386
    - KLPGA , 내년 일정 확정…총상금 '역대 최대' http://www.yonhapnewstv.co.kr/news/MYH20261229233217vk7
 
 ## 최근 24시간 스포츠 소식
+- 김연경, ‘틈틈이 방송’ 1년 만에 대상…여성 운동선수 최초 [2026 MBC 방... (sportsseoul.com) https://www.sportsseoul.com/news/read/1659598?ref=naver
+- "이변의 주인공=김연경" 생애 첫 대상 수상…'신연경2' 4관왕 돌풍[MBC 연... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027512
+- '은퇴 고민→심장 수술' 中 여자배구 간판스타 드디어 희소식! 발목 수... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027513
+- 내년 출시 10주년 ‘배그 리그’ 11개로 늘린다 (kmib.co.kr) https://www.kmib.co.kr/article/20261229501926
+- "속상해서 술 마셨다!" 한국서 음주 운전 후 '퇴출 굴욕' 쿠니모토, 랴오... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553822910
+- [MBC 연예대상] 김연경, '신인감독'에서 '예능 대상'으로…"함께해서 행... (tf.co.kr) https://news.tf.co.kr/read/entertain/2406865.htm
+- 미니스커트 입고 뽐낸 늘씬한 각선미…日 여자배구 스타의 반전 매력에... (osen.co.kr) http://www.osen.co.kr/article/G1112929704
+- [핌 포커스] 박동원 떠난 안방, 보강은 없다…LG의 위험한 승부수 (newspim.com) https://www.newspim.com/news/view/20261230000035
+- ‘4쿼터 승부처 투입’ 천당과 지옥 오간 LG 신인 손유찬, 조상현 감독 ... () https://m.sports.naver.com/basketball/article/065/0000307062
+- ［종합］‘2026 MBC 방송연예대상’ 김연경, 대상 수상..“믿기지 않아... (breaknews.com) http://www.breaknews.com/1265272
+- 김연경 대상·김민 돌발 퇴장… 웃음과 눈물 오간 '2026 MBC 연예대상' [... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026123001310002025?did=NA
+- 김연경, 유재석 10번째 대상 막았다…18년 만에 운동선수 대상, 최초 여... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856143
+- 대한민국 초대박! "김민수 1000억에 바르셀로나 갈 것" 벌써 이런 말까지... (sportschosun.com) https://www.sportschosun.com/football/2026-12-30/202612300100170320012654
+- [MBC연예대상] 신인감독 김연경2’ 대상부터 프로그램상까지 ‘올킬’ ... (isplus.com) https://isplus.com/article/view/isp202612300008
 - 잠깐 지성이 형은 빠져 있어...'맨유 악동' 포그바 역대급 소신 발언 "맨... (sportschosun.com) https://www.sportschosun.com/football/2026-12-29/202612290100169600012614
 - [MBC방송연예대상] 김연경 대상 "믿기지 않아"⋯'신인감독2' 5관왕 잔치... (joynews24.com) http://www.joynews24.com/view/9993258
 - 유한킴벌리 좋은느낌·임희정 프로, 생리대 공동 기부 100만 패드 달성 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217606
@@ -60,17 +74,3 @@
 - 싹 바꾼 한화 vs 다 잡은 롯데…극과극 ‘외인 농사’ 누가 웃을까 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612300110006?pt=nv
 - 메츠와 계약한 '前NC 에이스' 라일리…美현지매체 'A등급' 계약 극찬→"... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-30/202612300100170430012661
 - "NC에 300만$ 요구? MLB선 합리적 금액" KBO MVP 韓 복귀 무산→원소속팀... (xportsnews.com) https://www.xportsnews.com/article/2233293
-- 안세영 도 주목해야 할 '초대형 이변' 터졌다!…'세계 3위' 야마구치, 17세... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027506
-- 잔류 이끈 이정규 감독도 해임… 광주FC, 구단 쇄신 칼 빼 들었다 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261230500328
-- '타이거즈' 거포, 예상 라인업 7번 3루수 '낙점'…두터운 뎁스→FA 이적 ... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-30/202612300100170270012651
-- 기왕이면 현지 느낌 제대로 데님에 부츠까지…‘풀 착장’ (sports.khan.co.kr) https://sports.khan.co.kr/article/202612300050006?pt=nv
-- 충남아산FC 팬, 사무국 직원과 함께 모은 따뜻한 마음…대한적십자사 충... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261230500291
-- '흥국 킬러' GS칼텍스, 3전 전승→2강 체제 공고히 했다...'꼴찌' KB손보... (osen.co.kr) http://www.osen.co.kr/article/G1112929625
-- 한계는 없다… 마라톤 ‘2시간 벽’ 깨고, 동계올림픽 6관왕 등극 (chosun.com) https://www.chosun.com/international/international_general/2026/12/30/AM65HPBDUNCTZFWQDN56X4KOEA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 야구는 단골, 축구는 귀환…오키나와 겨울이 뜨겁다 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612300040006?pt=nv
-- [TV조선] 국가대표 선발 진출 최종전 (chosun.com) https://www.chosun.com/culture-life/culture_general/2026/12/30/R572AEJYGRCIZGCHVQ2VY4IRPY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 동상이몽2, 김진수♥김정아 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612300002
-- "이 선수, 리시브가 약점이었는데"…감독도 깜짝 "리베로 못지않더라"→... (sportschosun.com) https://www.sportschosun.com/volleyball/2026-12-29/202612300100169970012635
-- "한국에서 온 뒤 기대에 미흡", SF 이정후 트레이드 락아웃 직후 트레이... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-30/202612290100169620012615
-- ‘성지’보다 가성비…전훈 지도 달라졌다 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612300030006?pt=nv
-- '동상이몽2' 축구선수 김진수, 손흥민 가면 장난 실패 후 반전 영상편지 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=793462

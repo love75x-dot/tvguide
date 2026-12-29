@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-30 01:28 (한국 시간)
+갱신: 2026-12-30 02:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **자율주행** (언론사 40곳)
    - 美 플러스 AI, T2와 손잡고 일본에 레벨 4 자율주행 트럭 도입 https://www.irobotnews.com/news/articleView.html?idxno=50343
@@ -13,7 +13,7 @@
    - "내년 동남권 경제 2.7% 성장 전망… 조선·기계 중심 회복" https://www.fnnews.com/news/202612291916539883
    - BNK금융 "내년 동남권 경제 2.7% 성장 전망…전국 수준 하회" http://www.whitepaper.co.kr/news/articleView.html?idxno=270167
    - BNK경영연구원 "내년 동남권 경제 2.7% 성장 전망" http://www.popcornnews.net/news/articleView.html?idxno=145822
-4. **전기차** (언론사 24곳)
+4. **전기차** (언론사 23곳)
    - "이차전지, 전기차 사업구조에서 ESS로 확장하는 전환기" https://www.junggi.co.kr/news/articleView.html?idxno=39039
    - 153에너지, 전기차 배터리 화재 진압 장비· 확산방지 기술 다양하게 확... https://www.hankookilbo.com/news/article/A2026122918260005053?did=NA
    - 전기차 배터리 0%인데도 달린다?…완전 방전에 숨겨진 비밀 https://www.digitaltoday.co.kr/news/articleView.html?idxno=726002
@@ -21,10 +21,10 @@
    - 볼보, 전기 플래그십 ES90 스탠다드 서스펜션 출시⋯7673만원부터 https://www.autodaily.co.kr/news/articleView.html?idxno=603281
    - 볼보 ES90, 에어 서스펜션 빼고 가격↓ https://www.donga.com/news/Economy/article/all/20261229/135287282/2
    - 볼보자동차코리아, 'ES90 스탠다드 서스펜션 모델' 출시 https://weekly.hankooki.com/news/articleView.html?idxno=7201119
-6. **현대차** (언론사 17곳)
-   - 중국산 전기차에 밀린 현대차, 5대 전략으로 맞서지만 https://vop.co.kr/A00001698375.html
-   - 국산 전기차 구매 100명 중 7명만 ‘신기술 때문’…현대차의 숙제 https://www.ekn.kr/web/view.php?key=20261229024509255
-   - 현대차 안방서 무슨 일이…10만 대 줄고 기아에 승용차 1위도 내줬다 https://thedrive.co.kr/news/newsview.php?ncode=1065592603621363
+6. **사륜구동** (언론사 14곳)
+   - "눈길 안전할 줄" 믿었다가 날벼락…사륜구동 뜻밖 결과 https://news.sbs.co.kr/news/endPage.do?news_id=N1008915174&plink=ORI&cooper=NAVER
+   - 눈길에 강하다던 사륜구동의 역설…미끄럼사고 위험 28%↑ http://www.newsprime.co.kr/news/article.html?no=761188
+   - 삼성 화재 "사륜구동도 빙판길 제동 과신 금물"...11월 '빙판길' 관심도 ... https://www.thebigdata.co.kr/view.php?ud=202612291731341593d0a8833aad_23
 
 ## 지금 화제인 차
 - **필랑트** 기사 8건 · 판매 1위
@@ -50,10 +50,10 @@
    - 배달 오토바이 출입 막는 ‘천룡인 아파트’ 전국 263곳… 서울 강남권... https://www.segye.com/newsView/20261228514114?OutUrl=naver
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 74곳)
+1. **해킹** (언론사 73곳)
+   - 법무부 출입국 홈페이지 해킹 ‥외국인 개인정보 39만8천건 유출 https://imnews.imbc.com/news/2026/society/article/10004047_36918.html
+   - [김승주 교수 칼럼] AI 해킹, 공포를 조장할 때가 아니라 대비할 때다 https://www.dailysecu.com/news/articleView.html?idxno=210592
    - [내일을 열며] ‘오뚝이’ 필요한 AI 해킹 시대 https://www.kmib.co.kr/article/20261229501895
-   - 관리자 계정이 ‘ 해킹 급소’…고객사 정보 까지 유출 https://www.joongang.co.kr/article/25491799
-   - 법무부 해킹 …39만 8000건 개인정보 유출 https://www.topstarnews.net/news/articleView.html?idxno=16313170
 2. **개인정보 유출** (언론사 27곳)
    - 법무부 해킹 …39만 8000건 개인정보 유출 https://www.topstarnews.net/news/articleView.html?idxno=16313170
    - 오뚜기, 콜센터 솔루션 운영 업체 서버 외부 침입으로 개인정보 유출 http://www.biztribune.co.kr/news/articleView.html?idxno=365279
@@ -70,12 +70,15 @@
    - 카카오, AI 비서 '하츠' 시범 서비스 개시...카톡 답장·송금까지 말 한... https://www.livebiz.today/news/articleView.html?idxno=208192
    - NHN 이어 카카오 클라우드도 해킹 …"AI 해킹 엄중" https://www.obsnews.co.kr/news/articleView.html?idxno=1548723
    - "'메신저'에서 ' AI 플랫폼'으로" 카카오, '하츠' 출시 ...카카오톡 진화 ... https://www.techm.kr/news/articleView.html?idxno=158759
-6. **삼성전자** (언론사 14곳)
+6. **삼성전자** (언론사 13곳)
    - [2026 결산] 삼성전자·SK하이닉스, 韓 기업사 새로 쓴 한 해…메모리가... https://www.greened.kr/news/articleView.html?idxno=358973
    - 삼성전자, 첫 사무용 AI 에이전트 '스피카' 도입…업무 자동화 확대 https://www.m-i.kr/news/articleView.html?idxno=2036528
    - “일하는 방식 송두리째 바꿔야”… 삼성전자, 업무용 AI 에이전트 ‘스... https://biz.chosun.com/it-science/ict/2026/12/29/FN5BJC6JDZGTXEJPPKU3M7374U/?utm_source=naver&utm_medium=original&utm_campaign=biz
 
 ## 최근 자동차·오토바이 소식
+- [초점] 에콰도르서 한국산 車 판매 115% 급증…中에 밀린 점유율 회복하... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122923275287089a1f309431_1
+- [초점] 美 사상 최대 무역적자, AI 탓만은 아니다…증가분 절반은 수출... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122923104637299a1f309431_1
+- 美, 테슬라 문손잡이 조사 370만대로 확대…대규모 리콜 가능성 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122923083512829a1f309431_1
 - 美 플러스 AI, T2와 손잡고 일본에 레벨 4 자율주행 트럭 도입 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50343
 - 나우로보틱스, AI 혁신기술 우수기업 선정… 인천광역시장 표창 수상 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50341
 - 행복도 '반등'의 이면...10명 중 6명 "난 중산층 못돼" (ytn.co.kr) https://www.ytn.co.kr/_ln/0106_202612300032303961
@@ -93,11 +96,18 @@
 - 반덤핑 풍선효과에 中 증설 압박까지…K-철강 내년 실적도 '가시밭길' (tf.co.kr) https://news.tf.co.kr/read/economy/2406428.htm
 - "이차전지, 전기차 사업구조에서 ESS로 확장하는 전환기" (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=39039
 - [2026강원]미래 먹거리 찾는 영서권, 산업 구조 대전환 (lghellovision.net) http://news.lghellovision.net/news/articleView.html?idxno=567485
-- 12월29일 모닝뉴스 헤드라인 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=514036
-- 中 '청소 로봇' 국가 표준 발표..."성능 평가 기준 통일" (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50339
-- 수소 전략, 10년 뒤 미래가 안 보인다 [기자의 눈] (sedaily.com) https://www.sedaily.com/article/20132387?ref=naver
 
 ## 최근 IT 소식
+- 올해 용달차가 가장 많이 향한 동네는 코엑스 있는 '삼성1동' (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376776
+- 갤럭시 버즈4 프로, 미국서 FDA 허가 보청기로…미디어용 켜면 UHQ 음질은... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187503
+- 법무부 출입국 홈페이지 해킹 ‥외국인 개인정보 39만8천건 유출 (imnews.imbc.com) https://imnews.imbc.com/news/2026/society/article/10004047_36918.html
+- 일 디지털청, 공공 파일 공유 6만건 유출 우려…서비스 재개 미정 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261230015701
+- 일 디지털청, 2027년도 예산안 9366억엔 각의 결정 '역대 최대 규모' (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261230014656
+- 과징금 429억 받은 구글 , 수수료율은 제재 전 발표 대로 간다 (kmib.co.kr) https://www.kmib.co.kr/article/20261229501922
+- 넷마블, 내년 신작 13종 출격… PC·콘솔로 무대 넓혀 (kmib.co.kr) https://www.kmib.co.kr/article/20261229501924
+- 클로드 사기 방지 시험, 12월 15~27일 계정 10% 미만 대상…팀·기업·API... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187501
+- [김승주 교수 칼럼] AI 해킹, 공포를 조장할 때가 아니라 대비할 때다 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210592
+- 머스크·저커버그 등 AI 업계 수장 5명, 내년 2월 美 의회 선다 (news1.kr) https://www.news1.kr/world/usa-canada/6402353
 - [뉴스이슈&비즈] 삼성디스플레이, AR 안경 시장 첫발…이스라엘 기업과... (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=83124
 - 엔키화이트햇, 40C3서 DJI 드론 보안 구조 분석 발표 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261230004757
 - 구글, 클라우드 테스트 환경 침입으로 제미나이 2종 코드 유출 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42533
@@ -108,13 +118,3 @@
 - [2027 해외 유망주] 세레브라스 ② 오픈 AI 의존과 데이터센터 확보는 변... (newspim.com) https://www.newspim.com/news/view/20261230000032
 - [2027 해외 유망주] 세레브라스 ① 고속 추론 시장 급성장 수혜 기대 (newspim.com) https://www.newspim.com/news/view/20261230000031
 - 조선일보 선정 2026년 국제 10대 뉴스 (chosun.com) https://www.chosun.com/international/international_general/2026/12/30/H4VWBDLSIBECLAQDDVQVKZZUNA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 홈플 불 꺼지고, 복합쇼핑몰 갈 길 멀고…지역 유통가 '숨 고르기' (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000099758
-- 연말연시 피싱 기승…신고·예방법? (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16313183
-- [내일을 열며] ‘오뚝이’ 필요한 AI 해킹 시대 (kmib.co.kr) https://www.kmib.co.kr/article/20261229501895
-- 美, 中 창신메모리 軍기업 명단서 제외… 국내 메모리 업계 중장기 경쟁... (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/30/EO73BVLQ6BCEVE6L7S6HG4WJ44/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 올해 건설사 5698곳 폐업, 20년 만에 최대 (chosun.com) https://www.chosun.com/economy/real_estate/2026/12/30/CHBY37TZUFE4XHLD4GQWGWBUEA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 월가 강세론자의 경고…산타랠리 또다른 복병은?[박신영의 개장전 요것... (hankyung.com) https://www.hankyung.com/article/202612309578i
-- 토종 클라우드 4곳, 한 달 새 연쇄 ‘피습’… 정부, 업계 긴급 소집 (kmib.co.kr) https://www.kmib.co.kr/article/20261229501870
-- ' 보안 점수 조작' 선관위 직원들 오늘 영장실질심사 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612300018531090
-- 구글플레이, 31일 한국서 인하 수수료·결제 선택 프로그램 확대 적용 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42532
-- 中 ‘개방형 AI’의 부메랑… 결제망 50여곳 뚫리자 은행 비상 (kmib.co.kr) https://www.kmib.co.kr/article/20261229501871

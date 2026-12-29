@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:28:53.797673+09:00",
+ "updated": "2026-12-30T02:08:44.285367+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
@@ -113,7 +113,7 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 43,
+   "count": 42,
    "pinned": true,
    "items": [
     {
@@ -203,8 +203,80 @@
    ]
   },
   {
-   "name": "포천 철원",
+   "name": "스텔스 증세",
    "count": 10,
+   "items": [
+    {
+     "title": "[사설] 소득세 '스텔스 증세' 일부 개선…상속·증여세도 손봐야",
+     "link": "https://www.hankyung.com/article/2026122992171",
+     "t": "2026-12-30T01:45:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "소득세 깎아줘도… 중산층 이상 월급쟁이는 여전히 ‘스텔스 증세’",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/30/L3FG267CGJHJ5MEL2YSIAXS2ZA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-30T00:48:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "월급쟁이 울리는 스텔스 증세, 찔끔 손질에 그쳤다",
+     "link": "https://www.joongang.co.kr/article/25491818",
+     "t": "2026-12-30T00:08:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "'스텔스 증세' 손본다…소득세 물가 연동, 식대 비과세 확대",
+     "link": "https://news.cpbc.co.kr/article/1178072?division=NAVER",
+     "t": "2026-12-29T23:04:00+09:00",
+     "by": "cpbc.co.kr"
+    },
+    {
+     "title": "유리지갑 터는 '스텔스 증세'…정부, 과표 구간 손질한다",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915176&plink=ORI&cooper=NAVER",
+     "t": "2026-12-29T21:27:00+09:00",
+     "by": "sbs.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "소득세",
+   "count": 17,
+   "items": [
+    {
+     "title": "[사설] 소득세 '스텔스 증세' 일부 개선…상속·증여세도 손봐야",
+     "link": "https://www.hankyung.com/article/2026122992171",
+     "t": "2026-12-30T01:45:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "[사설] 소득세 과세표준 조정, 조세 형평성 확대로 가야",
+     "link": "https://www.kmib.co.kr/article/20261229501684",
+     "t": "2026-12-30T01:12:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "연봉 8000만원 소득세, 10만원 줄어든다",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/30/T37IHRXU2RAU7LV6XBLEGT2SSQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-30T00:53:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "소득세 깎아줘도… 중산층 이상 월급쟁이는 여전히 ‘스텔스 증세’",
+     "link": "https://www.chosun.com/economy/economy_general/2026/12/30/L3FG267CGJHJ5MEL2YSIAXS2ZA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-30T00:48:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "[사설] 소득세 물가 연동제 도입…이참에 면세자 비율도 줄여야",
+     "link": "https://www.sedaily.com/article/20132349?ref=naver",
+     "t": "2026-12-30T00:02:00+09:00",
+     "by": "sedaily.com"
+    }
+   ]
+  },
+  {
+   "name": "포천 철원",
+   "count": 8,
    "items": [
     {
      "title": "27년 숙원 '포천~철원 15분' 시대 온다",
@@ -239,146 +311,74 @@
    ]
   },
   {
-   "name": "스텔스 증세",
-   "count": 9,
+   "name": "직장인",
+   "count": 13,
    "items": [
     {
-     "title": "소득세 깎아줘도… 중산층 이상 월급쟁이는 여전히 ‘스텔스 증세’",
-     "link": "https://www.chosun.com/economy/economy_general/2026/12/30/L3FG267CGJHJ5MEL2YSIAXS2ZA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-30T00:48:00+09:00",
-     "by": "chosun.com"
+     "title": "[사설] 직장인 줄고 프리랜서는 급증…청년 고용정책 다시 짜야",
+     "link": "https://www.hankyung.com/article/2026122992181",
+     "t": "2026-12-30T01:44:00+09:00",
+     "by": "hankyung.com"
     },
     {
-     "title": "월급쟁이 울리는 스텔스 증세, 찔끔 손질에 그쳤다",
-     "link": "https://www.joongang.co.kr/article/25491818",
-     "t": "2026-12-30T00:08:00+09:00",
-     "by": "joongang.co.kr"
+     "title": "\"연봉 8,500만원 직장인, 세금 최대 55만원 줄어든다\"",
+     "link": "https://www.ikbc.co.kr/article/view/kbc202612290094",
+     "t": "2026-12-29T21:41:00+09:00",
+     "by": "ikbc.co.kr"
     },
     {
-     "title": "'스텔스 증세' 손본다…소득세 물가 연동, 식대 비과세 확대",
-     "link": "https://news.cpbc.co.kr/article/1178072?division=NAVER",
-     "t": "2026-12-29T23:04:00+09:00",
-     "by": "cpbc.co.kr"
+     "title": "'직장인 세 부담 낮춘다'는데…\"연봉 8500만 원은 세금 55만 원 줄어\"",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/29/2026122990271.html",
+     "t": "2026-12-29T21:37:00+09:00",
+     "by": "tvchosun.com"
     },
     {
-     "title": "유리지갑 터는 '스텔스 증세'…정부, 과표 구간 손질한다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915176&plink=ORI&cooper=NAVER",
-     "t": "2026-12-29T21:27:00+09:00",
-     "by": "sbs.co.kr"
+     "title": "소득세 하위 두 구간 과표 상향…연봉 5000만원 직장인, 세금 19만원 줄...",
+     "link": "https://www.khan.co.kr/article/202612292117015",
+     "t": "2026-12-29T21:17:00+09:00",
+     "by": "khan.co.kr"
     },
     {
-     "title": "이 대통령 \"월급쟁이 유리지갑 지켜야…'스텔스 증세' 끝\"",
-     "link": "https://news.jtbc.co.kr/article/NB12335400?influxDiv=NAVER",
-     "t": "2026-12-29T21:09:00+09:00",
-     "by": "jtbc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "소득세",
-   "count": 16,
-   "items": [
-    {
-     "title": "[사설] 소득세 과세표준 조정, 조세 형평성 확대로 가야",
-     "link": "https://www.kmib.co.kr/article/20261229501684",
-     "t": "2026-12-30T01:12:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "연봉 8000만원 소득세, 10만원 줄어든다",
-     "link": "https://www.chosun.com/economy/economy_general/2026/12/30/T37IHRXU2RAU7LV6XBLEGT2SSQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-30T00:53:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "소득세 깎아줘도… 중산층 이상 월급쟁이는 여전히 ‘스텔스 증세’",
-     "link": "https://www.chosun.com/economy/economy_general/2026/12/30/L3FG267CGJHJ5MEL2YSIAXS2ZA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-30T00:48:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "[사설] 소득세 물가 연동제 도입…이참에 면세자 비율도 줄여야",
-     "link": "https://www.sedaily.com/article/20132349?ref=naver",
-     "t": "2026-12-30T00:02:00+09:00",
+     "title": "李 “월급쟁이 유리지갑 지켜야…직장인 스텔스 증세 이제 끝”",
+     "link": "https://www.sedaily.com/article/20132363?ref=naver",
+     "t": "2026-12-29T20:37:00+09:00",
      "by": "sedaily.com"
-    },
-    {
-     "title": "'스텔스 증세' 손본다…소득세 물가 연동, 식대 비과세 확대",
-     "link": "https://news.cpbc.co.kr/article/1178072?division=NAVER",
-     "t": "2026-12-29T23:04:00+09:00",
-     "by": "cpbc.co.kr"
     }
    ]
   },
   {
-   "name": "코스피",
-   "count": 12,
+   "name": "김연경",
+   "count": 13,
    "items": [
     {
-     "title": "코스피 , 2026년 마지막 거래일 5200선 지킬까…미·중 갈등·외국인 수급...",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000100632",
-     "t": "2026-12-30T01:10:00+09:00",
-     "by": "jnilbo.com"
+     "title": "김연경, '방송연예대상' 반전의 대상 수상 “모든 예능인들 존경”(종합...",
+     "link": "https://news.jtbc.co.kr/article/NB12335410?influxDiv=NAVER",
+     "t": "2026-12-30T01:57:00+09:00",
+     "by": "jtbc.co.kr"
     },
     {
-     "title": "“개미, 코스피 7764까지 올라야 본전… 손실 29조 추정”",
-     "link": "https://www.chosun.com/economy/money/2026/12/30/6W6KXCIAJNBM3MHITAHKVQOSCE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-30T00:36:00+09:00",
-     "by": "chosun.com"
+     "title": "'신인감독' 김연경, 코트 넘어 예능까지 접수…2026 MBC 연예대상 대상",
+     "link": "https://www.dailian.co.kr/news/view/1733506/?sc=Naver",
+     "t": "2026-12-30T01:53:00+09:00",
+     "by": "dailian.co.kr"
     },
     {
-     "title": "코스피 1.93% 오르며 5,238…코스닥 3.27% 상승, 삼천당제약 20.3% 올라",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639888",
-     "t": "2026-12-30T00:26:00+09:00",
-     "by": "cbci.co.kr"
+     "title": "\"이변의 주인공=김연경\" 생애 첫 대상 수상…'신연경2' 4관왕 돌풍[MBC 연...",
+     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027512",
+     "t": "2026-12-30T01:44:00+09:00",
+     "by": "spotvnews.co.kr"
     },
     {
-     "title": "올해 개미 추정 손실 29조원… 코스피 7764돼야 본전",
-     "link": "https://www.kmib.co.kr/article/20261229501866",
-     "t": "2026-12-30T00:23:00+09:00",
-     "by": "kmib.co.kr"
+     "title": "[MBC 연예대상] 김연경, '신인감독'에서 '예능 대상'으로…\"함께해서 행...",
+     "link": "https://news.tf.co.kr/read/entertain/2406865.htm",
+     "t": "2026-12-30T01:41:00+09:00",
+     "by": "tf.co.kr"
     },
     {
-     "title": "2026 전남일보 10대뉴스〉 코스피 사상 최고 9000선 돌파 후 급락",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000099127",
-     "t": "2026-12-30T00:08:00+09:00",
-     "by": "jnilbo.com"
-    }
-   ]
-  },
-  {
-   "name": "연봉",
-   "count": 8,
-   "items": [
-    {
-     "title": "연봉 8000만원 소득세, 10만원 줄어든다",
-     "link": "https://www.chosun.com/economy/economy_general/2026/12/30/T37IHRXU2RAU7LV6XBLEGT2SSQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-30T00:53:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "LG전자 채용·연봉·복지 총정리… 류재철 대표와 반등",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088902",
-     "t": "2026-12-30T00:02:00+09:00",
-     "by": "newsclaim.co.kr"
-    },
-    {
-     "title": "크래프톤 채용·연봉·복지 총정리… 김창한 대표와 AI 전환",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088907",
-     "t": "2026-12-30T00:02:00+09:00",
-     "by": "newsclaim.co.kr"
-    },
-    {
-     "title": "아모레퍼시픽 채용·연봉·복지 총정리… 서경배 회장과 창립 80년",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088908",
-     "t": "2026-12-30T00:02:00+09:00",
-     "by": "newsclaim.co.kr"
-    },
-    {
-     "title": "두산에너빌리티 채용·연봉·복지 총정리… 박지원 회장과 원전 수주",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088905",
-     "t": "2026-12-30T00:02:00+09:00",
-     "by": "newsclaim.co.kr"
+     "title": "［종합］‘2026 MBC 방송연예대상’ 김연경, 대상 수상..“믿기지 않아...",
+     "link": "http://www.breaknews.com/1265272",
+     "t": "2026-12-30T01:36:00+09:00",
+     "by": "breaknews.com"
     }
    ]
   }

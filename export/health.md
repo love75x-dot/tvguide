@@ -1,8 +1,8 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-30 01:28 (한국 시간)
+갱신: 2026-12-30 02:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 94건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법, 부작용
-- **독감** (질환·증상, 기사 26건)
+- **독감** (질환·증상, 기사 27건)
 - **당뇨** (질환·증상, 기사 19건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
 - **요가** (운동·생활, 기사 9건) · 많이 다룬 방향: 에 좋은, 효능
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능
@@ -18,6 +18,7 @@
 - **감기** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 강추위에 독감 유행까지 겹친 올해 연말, 꼭 챙겨야 할 영양소는?···겨... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612300209003?pt=nv
 - 연말연시 과음에 '휴일 심장 증후군' 주의…젊은 층도 심방세동 위험 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217612
 - "방광 과팽창 예방 기술 기대"…건국대병원 김아람 교수팀, 부착형 패치... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217613
 - 셀트리온, 자가면역질환 신약 'CT-P77' 한·미 임상 1상 IND 제출…신약... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217609
@@ -47,4 +48,3 @@
 - [어제보다 행복하기] 규칙적인 운동 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3461736
 - 무엇을, 어떻게, 얼마나 먹을까…맞춤형 건강 식단 21종 나왔다 (fntimes.com) https://www.fntimes.com/html/view.php?ud=202612291834347929dd55077bc2_18
 - 암 사망률 선진국 중 최저…5년 생존율 74.4%로 높아져 (fntimes.com) https://www.fntimes.com/html/view.php?ud=202612291809076061dd55077bc2_18
-- 포스코 포항제철소, 직원 근골격계 질환 예방 나서…'데일리 요가' 도입 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096008

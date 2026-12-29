@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-29 14:08 (한국 시간)
+갱신: 2026-12-29 15:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 67건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과, 부상
-- **손흥민** (축구, 기사 54건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
+- **K리그** (축구, 기사 68건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과, 부상
+- **손흥민** (축구, 기사 52건) · 많이 다룬 방향: 경기 결과, 이적·계약, 부상, 대표팀
 - **이강인** (축구, 기사 51건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과, 부상
-- **신유빈** (기타 종목, 기사 46건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
 - **이정현** (농구, 기사 46건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
-- **김민재** (축구, 기사 33건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과, 대표팀
-- **KLPGA** (골프, 기사 32건)
-- **김연경** (배구, 기사 21건) · 많이 다룬 방향: 대표팀
-- **오현규** (축구, 기사 19건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
-- **피겨** (기타 종목, 기사 15건)
-- **KBL** (농구, 기사 13건) · 많이 다룬 방향: 경기 결과
+- **신유빈** (기타 종목, 기사 45건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
+- **KLPGA** (골프, 기사 42건)
+- **김민재** (축구, 기사 29건) · 많이 다룬 방향: 이적·계약, 부상, 경기 결과, 대표팀
+- **김연경** (배구, 기사 19건) · 많이 다룬 방향: 대표팀
+- **오현규** (축구, 기사 16건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
+- **피겨** (기타 종목, 기사 14건)
 - **V리그** (배구, 기사 13건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
 - **이정후** (야구, 기사 13건) · 많이 다룬 방향: 경기 결과
-- **김길리** (기타 종목, 기사 11건)
-- **안세영** (기타 종목, 기사 11건) · 많이 다룬 방향: 대표팀
+- **KBL** (농구, 기사 12건) · 많이 다룬 방향: 경기 결과
+- **김길리** (기타 종목, 기사 10건)
+- **안세영** (기타 종목, 기사 10건)
 
 ## 지금 스포츠 이슈
-1. **윤여정** (언론사 38곳)
+1. **윤여정** (언론사 39곳)
+   - 윤여정, 갤럭시코퍼레이션 전속계약 체결... 지드래곤·송강호 한솥밥 ... https://www.insight.co.kr/news/587870
    - 윤여정, 새 소속사 계약 https://www.bntnews.co.kr/article/view/bnt202612290157
    - 윤여정, 송강호와 한솥밥 https://www.topstarnews.net/news/articleView.html?idxno=16312718
-   - “당신 송강호잖아” 윤여정, 전화 한 통에 극 중 부부…이젠 소속사 식... https://www.sportsseoul.com/news/read/1659370?ref=naver
-2. **KLPGA** (언론사 21곳)
-   - 2027 KLPGA 투어, BMW 빼면 1억 증가 “실망하지 마세요, 빈 방 있어요!” https://www.sportsseoul.com/news/read/1659394?ref=naver
-   - 총상금 368억원 ‘역대 최대’… KLPGA , 2027시즌 더 커진다 https://www.hankyung.com/article/202612298417i
-   - “총상금 368억원”... 2027시즌 ‘ KLPGA 투어’ 역대급 ‘돈잔치’ https://www.maniareport.com/view.php?ud=20261229131036538818ef25b590_19
-3. **영입** (언론사 22곳)
-   - " 김민재 영입? 나쁜 계약" 작심 비판 터졌다...獨 국대 제치고 분데스 C... http://www.osen.co.kr/article/G1112929331
-   - [프로축구] ' K리그 1 승격' 수원 삼성, 강원 측면 수비수 강준혁 영입 https://www.newspim.com/news/view/20261229000745
-   - 강원FC 장부성 영입…수비 라인 개편 가속도 https://www.kado.net/news/articleView.html?idxno=2094373
-4. **프로** (언론사 21곳)
-   - K리그 2 이랜드, 구단 유스 출신 양재민·양승민 형제와 프로 계약 https://www.newsis.com/view/NISX20261229_0003927539
-   - 하나투어, 골프 여행에 전문 레슨 더했다…'프로 동반 골프 기획전' 열... https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065588020756449
-   - 프로 배구 수원 현대건설 '레전드' 황연주, 31일 수원체육관서 은퇴식 https://www.kgnews.co.kr/news/article.html?no=925508
-5. **역대** (언론사 21곳)
-   - 총상금 368억원 ‘역대 최대’… KLPGA , 2027시즌 더 커진다 https://www.hankyung.com/article/202612298417i
-   - KLPGA 투어, 내년 총상금 368억원 ‘역대 최대’⋯30개 대회 개최 https://www.etoday.co.kr/news/view/2666368
-   - 고려대학교, 2026학년도 국제동계대학 개강…역대 최대 규모 https://www.cnbizm.com/news/articleView.html?idxno=326277
-6. **수원** (언론사 21곳)
-   - [프로축구] ' K리그 1 승격' 수원 삼성, 강원 측면 수비수 강준혁 영입 https://www.newspim.com/news/view/20261229000745
-   - ‘1부 승격 견인’ 정호연, 수원 삼성 완전 이적 https://www.etoday.co.kr/news/view/2666371
-   - '1부 승격' 수원 삼성, 강원 측면 수비수 강준혁 영입 https://www.news1.kr/sports/soccer/6401619
+2. **KLPGA** (언론사 29곳)
+   - 총상금 368억원…2027시즌 KLPGA 투어, 역대 최대 규모로 열린다 https://www.ajunews.com/view/20261229144336947
+   - KLPGA , 내년 총상금 368억원 '역대 최대' https://www.kyeonggi.com/article/20261229580255
+   - KLPGA , 2027 시즌 일정 발표… 총상금 368억원 '역대 최대' https://www.m-i.kr/news/articleView.html?idxno=2036355
+3. **프로** (언론사 26곳)
+   - 유한킴벌리·임희정 프로, 생리대 누적 100만 패드 기부… 월경 빈곤 해... http://www.biztribune.co.kr/news/articleView.html?idxno=365268
+   - 골프 여행과 레슨을 동시에…하나투어, 프로 동반 패키지 내놨다 https://www.fnnews.com/news/202612291453556089
+   - [골프 인사이드] ‘끊임없는 도전’ 여자골프, ‘방구석 여포’ 프로 야... https://www.news2day.co.kr/article/20261229500166
+4. **영입** (언론사 22곳)
+   - K리그 1 복귀 수원, ‘이정효 애제자’ 정호연 완전이적…강준혁도 영입 https://isplus.com/article/view/isp202612290073
+   - ‘ K리그 1 복귀’ 수원 삼성, 강원서 ‘멀티 풀백’ 강준혁 영입 https://www.etoday.co.kr/news/view/2666403
+   - K리그 1 복귀 수원, '이정효 애제자' 정호연 완전이적 영입(종합) https://www.yna.co.kr/view/AKR20261229041451007?input=1195m
+5. **수원** (언론사 22곳)
+   - K리그 1 복귀 수원, ‘이정효 애제자’ 정호연 완전이적…강준혁도 영입 https://isplus.com/article/view/isp202612290073
+   - ‘ K리그 1 복귀’ 수원 삼성, 강원서 ‘멀티 풀백’ 강준혁 영입 https://www.etoday.co.kr/news/view/2666403
+   - K리그 1 복귀 수원, '이정효 애제자' 정호연 완전이적 영입(종합) https://www.yna.co.kr/view/AKR20261229041451007?input=1195m
+6. **K리그** (언론사 21곳)
+   - K리그 1 인천, 국가대표 출신 베테랑 풀백 이주용과 재계약 https://www.etoday.co.kr/news/view/2666437
+   - K리그 1 복귀 수원, ‘이정효 애제자’ 정호연 완전이적…강준혁도 영입 https://isplus.com/article/view/isp202612290073
+   - K리그 2 천안, 내년 위한 담금질 돌입…'제도 변화 대응' https://www.newsis.com/view/NISX20261229_0003927750
 
 ## 최근 24시간 스포츠 소식
-- 대충격! ' 안세영 죽이기' 15점제, 日 야마구치가 먼저 무너졌다…세계 ... (xportsnews.com) https://www.xportsnews.com/article/2233263
-- " 김민재 영입? 나쁜 계약" 작심 비판 터졌다...獨 국대 제치고 분데스 C... (osen.co.kr) http://www.osen.co.kr/article/G1112929331
-- 2027 KLPGA 투어, BMW 빼면 1억 증가 “실망하지 마세요, 빈 방 있어요!” (sportsseoul.com) https://www.sportsseoul.com/news/read/1659394?ref=naver
-- '맨유 디알로 영입설' 이강인 주전 위태? 훈련 지켜보니 '주전 입지 공고... (sportschosun.com) https://www.sportschosun.com/football/2026-12-29/202612290100166650012445
-- 총상금 368억원 ‘역대 최대’… KLPGA , 2027시즌 더 커진다 (hankyung.com) https://www.hankyung.com/article/202612298417i
-- 43년 식당·40년 약국…정든 간판이 사라진다 (koreadaily.com) https://www.koreadaily.com/article/20261228210720800
-- "약속 지켜서 행복" K리그 우승→A 대표팀 복귀 '에너자이저' FC서울 최준... (sportschosun.com) https://www.sportschosun.com/football/2026-12-29/202612290100166660012446
-- 현대모비스, 1월 3일 홈 LG전 시투자로 나우즈 진혁 선정 (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122913554606775
-- 멈춰 선 韓 EPL 계보, 오현규가 다시 잇는다... 브라이턴 428억 영입전에... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/29/2026122913174320820
-- [프로축구] ' K리그 1 승격' 수원 삼성, 강원 측면 수비수 강준혁 영입 (newspim.com) https://www.newspim.com/news/view/20261229000745
-- " 농구 열기 뜨겁네" 가스공사 새해 경기도 모두 매진 (imaeil.com) https://www.imaeil.com/page/view/2026122914044382819
-- 프로농구 고양 소노 이정현, 데뷔 첫 올스타 투표 1위 영예 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=925540
-- 김연아, 여왕의 품격 나왔다! 머리부터 발끝까지 단아한 크림 슈트룩 (fashionn.com) http://www.fashionn.com/board/read_new.php?table=1024&number=63650
-- ‘전역모 논란’ 박승수, EPL 데뷔 무산되나→‘부진 끝 임대 이적 논의... (sports.donga.com) https://sports.donga.com/sports/article/all/20261229/135283377/1
-- 야구는 미국에서, 축구는 유럽에서 발길 돌렸다…달라진 그들의 ‘겨울... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612291355003?pt=nv
-- 강원FC 장부성 영입…수비 라인 개편 가속도 (kado.net) https://www.kado.net/news/articleView.html?idxno=2094373
-- “총상금 368억원”... 2027시즌 ‘ KLPGA 투어’ 역대급 ‘돈잔치’ (maniareport.com) https://www.maniareport.com/view.php?ud=20261229131036538818ef25b590_19
-- 하나투어, 전문 레슨 결합한 해외 골프 여행 상품 선보여 (kdfnews.com) http://www.kdfnews.com/news/articleView.html?idxno=192870
-- 선덜랜드 전설 미드필더 보비 커, 79세 일기로 별세 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16312762
-- 에이전틱 AI·한류 신규 과목 신설…고려대 2026 국제동계대학 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=736203
-- ‘1부 승격 견인’ 정호연, 수원 삼성 완전 이적 (etoday.co.kr) https://www.etoday.co.kr/news/view/2666371
-- '회피 없이' 조희대 탄핵심판 진행…법조계 "재판관 완전체 결론 의지" (news1.kr) https://www.news1.kr/society/court-prosecution/6401535
-- 고려대 국제동계대학 2500여 명 참가⋯AI·한류 강좌 신설 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261229500270
-- KLPGA 투어, 내년 총상금 368억원 ‘역대 최대’⋯30개 대회 개최 (etoday.co.kr) https://www.etoday.co.kr/news/view/2666368
-- LPGA 대회 공식 편입, 해외 대회 새로 포함…내년 KLPGA 투어, 총상금 36... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612291351003?pt=nv
-- 고려대학교, 2026학년도 국제동계대학 개강…역대 최대 규모 (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=326277
-- K리그 2 이랜드, 구단 유스 출신 양재민·양승민 형제와 프로 계약 (newsis.com) https://www.newsis.com/view/NISX20261229_0003927539
-- '1천골까지 8골' 호날두 "첫 UCL 우승·발롱도르보다 값질 것"(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261229018451007?input=1195m
-- '토트넘+브라이튼' 이렇게 EPL 관심 폭발한 한국인 있었나...'500억' 오현... (sportschosun.com) https://www.sportschosun.com/football/2026-12-29/202612290100165210012355
-- 유한킴벌리 좋은느낌, '생리대 공동 기부' 누적 100만 패드…임희정 프... (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=103749
+- 광주에서도 수원에서도, 이정효의 승격엔 늘 ‘애제자’ 정호연이 있었... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612291508013?pt=nv
+- 한국 유도 레전드 김미정, 스포츠윤리센터 이사장 내정 (newsis.com) https://www.newsis.com/view/NISX20261229_0003927708
+- 외국인 선수 시즌중 교체, 내년엔 '하늘의 별 따기'? MLB 직장폐쇄에 최... (spochoo.com) http://www.spochoo.com/news/articleView.html?idxno=133339
+- 유한킴벌리·임희정 프로, 생리대 누적 100만 패드 기부… 월경 빈곤 해... (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=365268
+- 메가MGC커피, 손흥민 과 4년여 동행 끝낸다…K팝 마케팅 집중 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03978646645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- K리그 1 인천, 국가대표 출신 베테랑 풀백 이주용과 재계약 (etoday.co.kr) https://www.etoday.co.kr/news/view/2666437
+- 프로골퍼 이예원, 사랑의열매 '아너 소사이어티' 가입 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2036379
+- 골프 여행과 레슨을 동시에…하나투어, 프로 동반 패키지 내놨다 (fnnews.com) https://www.fnnews.com/news/202612291453556089
+- 깜짝 소식! MLB 456홈런 치고 멕시코행? '직장 폐쇄→슈퍼스타 이적 ' 실... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553820835
+- [2026 연말 결산①] 금메달 따고도 웃지 못했다…기로에 선 스포츠 병역... (newspim.com) https://www.newspim.com/news/view/20261229000368
+- 양현종 200승·김도영 최연소 100-100…KIA의 2027년 기록 도전 (kjdaily.com) https://www.kjdaily.com/article.php?aid=1798523854696614255
+- 카타르 월드컵 주역이 전부 한국에… K리그1, '18년' 만에 외국인 감독 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187349
+- '1,000골까지 단 8골' 호날두..."발롱도르보다 값진 경험" (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202612290045
+- [SW포커스] “결국 구자욱”…WAR 8위 SSG 외야, 새 날개 달고 비상할까 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261229511023
+- [골프 인사이드] ‘끊임없는 도전’ 여자골프, ‘방구석 여포’ 프로 야... (news2day.co.kr) https://www.news2day.co.kr/article/20261229500166
+- 총상금 368억원…2027시즌 KLPGA 투어, 역대 최대 규모로 열린다 (ajunews.com) https://www.ajunews.com/view/20261229144336947
+- MLB 직장폐쇄에 이토 히로미 돕겠다는 닛폰햄… 코리안 빅 리거 들도 친정... (isplus.com) https://isplus.com/article/view/isp202612290075
+- 윤여정, 갤럭시코퍼레이션 전속계약 체결... 지드래곤·송강호 한솥밥 ... (insight.co.kr) https://www.insight.co.kr/news/587870
+- 임희정, '힘내라 딸들아' 캠페인 통해 여성용품 기부 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2036368
+- [공식발표] '수비엔 형, 골문엔 동생' 서울E, 유스 출신 양재민·양승민... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218327
+- 경기도체육회, 2026 경기도체육상 시상식 개최...체육유공자 92명 포상 (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=663712
+- "나혼자 우승해서 미안해" 女단식2연패 삼성생명 주천희 눈물 펑펑..."전... (sportschosun.com) https://www.sportschosun.com/sports-news/2026-12-29/202612290100167020012457
+- K리그 1 복귀 수원, ‘이정효 애제자’ 정호연 완전이적…강준혁도 영입 (isplus.com) https://isplus.com/article/view/isp202612290073
+- 프로농구 오늘(29일) 경기 일정…정관장 VS LG (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16312798
+- 고향사랑기부 성장세 둔화…'사전 확인'에 연말마다 발목 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261229010011220
+- KLPGA , 내년 총상금 368억원 '역대 최대' (kyeonggi.com) https://www.kyeonggi.com/article/20261229580255
+- KLPGA , 2027 시즌 일정 발표… 총상금 368억원 '역대 최대' (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2036355
+- K리그 2 천안, 내년 위한 담금질 돌입…'제도 변화 대응' (newsis.com) https://www.newsis.com/view/NISX20261229_0003927750
+- 1부 도전 앞둔 대구FC···전훈지는 승격 시작점 '태국 후아힌' 여기에... (dgmbc.com) https://dgmbc.com/NewsArticle/881498
+- 남자 배구 OK저축은행 단장 ‘구단 해체’ 발언 파문 (busan.com) https://www.busan.com/view/busan/view.php?code=2026122914105159420

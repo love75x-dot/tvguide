@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-29T14:08:45.522085+09:00",
+ "updated": "2026-12-29T15:08:50.533436+09:00",
  "hot": [
-  {
-   "name": "렉스턴",
-   "count": 9,
-   "prev": 103,
-   "rise": 5,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
-  },
   {
    "name": "필랑트",
    "count": 8,
@@ -30,18 +20,28 @@
    "why": []
   },
   {
-   "name": "스포티지",
+   "name": "투싼",
    "count": 7,
-   "prev": 0,
-   "rise": 1,
+   "prev": 1,
+   "rise": 2,
    "moto": false,
    "why": []
   },
   {
-   "name": "투싼",
-   "count": 5,
-   "prev": 1,
-   "rise": 2,
+   "name": "렉스턴",
+   "count": 7,
+   "prev": 103,
+   "rise": 5,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
+  },
+  {
+   "name": "스포티지",
+   "count": 7,
+   "prev": 0,
+   "rise": 1,
    "moto": false,
    "why": []
   },
@@ -56,20 +56,20 @@
    ]
   },
   {
-   "name": "싼타페",
+   "name": "PV5",
    "count": 4,
-   "prev": 14,
-   "rise": -33,
+   "prev": 15,
+   "rise": -19,
    "moto": false,
    "why": [
     "판매 1위"
    ]
   },
   {
-   "name": "PV5",
-   "count": 4,
-   "prev": 15,
-   "rise": -19,
+   "name": "싼타페",
+   "count": 3,
+   "prev": 14,
+   "rise": -33,
    "moto": false,
    "why": [
     "판매 1위"

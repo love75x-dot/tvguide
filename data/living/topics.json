@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T14:08:45.522085+09:00",
+ "updated": "2026-12-29T15:08:50.533436+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 62,
+   "count": 64,
    "angles": [
     "절약",
     "주의",
@@ -12,6 +12,18 @@
     "추천"
    ],
    "items": [
+    {
+     "title": "“보일러 잘못 틀면 난방 비 폭탄?”⋯돈 아끼고 건강 지키는 실내 온도...",
+     "link": "https://kormedi.com/?p=2933267",
+     "t": "2026-12-29T15:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "한랭질환부터 난방 기기 화재까지… 겨울철 생활밀착형 보험 주목",
+     "link": "https://www.viva100.com/article/20261229500691",
+     "t": "2026-12-29T14:34:00+09:00",
+     "by": "viva100.com"
+    },
     {
      "title": "신용보증기금, 난방 취약가구에 연탄 6000장 전달",
      "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=207334",
@@ -29,30 +41,30 @@
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011338",
      "t": "2026-12-29T13:22:00+09:00",
      "by": "asiatoday.co.kr"
-    },
-    {
-     "title": "“이웃돕기 성금으로 따뜻한 겨울나기”···강원 고성군 ‘ 난방 유 쿠...",
-     "link": "https://www.khan.co.kr/article/202612291156001",
-     "t": "2026-12-29T11:56:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "전기안전공사·국민연금공단·LX, 전북 난방 취약계층 85가구에 탄소매...",
-     "link": "https://www.m-economynews.com/news/article.html?no=74901",
-     "t": "2026-12-29T11:54:00+09:00",
-     "by": "m-economynews.com"
     }
    ]
   },
   {
    "name": "보일러",
    "kind": "계절 살림",
-   "count": 27,
+   "count": 29,
    "angles": [
     "절약",
     "방법"
    ],
    "items": [
+    {
+     "title": "음성 금왕농협, 취약계층 조합원에 보일러 교체 지원",
+     "link": "https://www.nongmin.com/article/20261229500066",
+     "t": "2026-12-29T15:08:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "“보일러 잘못 틀면 난방 비 폭탄?”⋯돈 아끼고 건강 지키는 실내 온도...",
+     "link": "https://kormedi.com/?p=2933267",
+     "t": "2026-12-29T15:02:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "“돈 아끼려고 보일러 ‘외출’ 눌렀다가 가스비 24만원”…절대 하지 ...",
      "link": "https://biz.heraldcorp.com/article/10982887?ref=naver",
@@ -70,27 +82,21 @@
      "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230955",
      "t": "2026-12-29T10:26:00+09:00",
      "by": "energy-news.co.kr"
-    },
-    {
-     "title": "[와글와글] '설명이 필요한' 귀뚜라미 보일러",
-     "link": "http://www.newsdream.kr/news/articleView.html?idxno=125285",
-     "t": "2026-12-29T09:44:00+09:00",
-     "by": "newsdream.kr"
-    },
-    {
-     "title": "\" 난방 비 50만원 폭탄 맞았다\"…출근길 무심코 누른 보일러 '이 버튼'이 ...",
-     "link": "https://www.imaeil.com/page/view/2026122906552486648",
-     "t": "2026-12-29T09:04:00+09:00",
-     "by": "imaeil.com"
     }
    ]
   },
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 26,
+   "count": 27,
    "angles": [],
    "items": [
+    {
+     "title": "금산군, '연말 나눔 열기'... 이불· 김장 김치·성금 기탁 릴레이",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522262",
+     "t": "2026-12-29T14:36:00+09:00",
+     "by": "newsworker.co.kr"
+    },
     {
      "title": "한국나눔연맹, 금산에 1억5700만 원 상당 이불· 김장 김치 기탁",
      "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929470",
@@ -114,12 +120,6 @@
      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076294",
      "t": "2026-12-29T00:04:00+09:00",
      "by": "ksilbo.co.kr"
-    },
-    {
-     "title": "대우여객자동차㈜·우리버스㈜, 김장 김치 230박스 전달",
-     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=589976",
-     "t": "2026-12-28T21:43:00+09:00",
-     "by": "ulsanpress.net"
     }
    ]
   },
@@ -164,11 +164,57 @@
    ]
   },
   {
+   "name": "전기요금",
+   "kind": "생활비·절약",
+   "count": 11,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "지역별 산업용 전기요금 차등화, 발전업계 반발…“비용 부담 주체 불분...",
+     "link": "https://kidd.co.kr/news/248641",
+     "t": "2026-12-29T15:00:00+09:00",
+     "by": "kidd.co.kr"
+    },
+    {
+     "title": "서왕진 \"산업용 전기요금 인하 부담, 한전·지역 발전사에 떠넘겨선 안...",
+     "link": "https://www.ikbc.co.kr/article/view/kbc202612290044",
+     "t": "2026-12-29T14:52:00+09:00",
+     "by": "ikbc.co.kr"
+    },
+    {
+     "title": "서왕진 의원 \"산업용 전기요금 인하, 한전·지역 발전사업자 부담 전가...",
+     "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=47585",
+     "t": "2026-12-29T14:36:00+09:00",
+     "by": "financialreview.co.kr"
+    },
+    {
+     "title": "서왕진 의원 \"지역별 산업용 전기요금 인하, 비용 분담 대책 마련해야\"",
+     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331669",
+     "t": "2026-12-29T14:18:00+09:00",
+     "by": "pointdaily.co.kr"
+    },
+    {
+     "title": "뉴저지주, 내년 전기요금 인상 압력↑…한시적 가격동결 수단 한계",
+     "link": "https://www.koreadaily.com/article/20261228192448866",
+     "t": "2026-12-29T12:26:00+09:00",
+     "by": "koreadaily.com"
+    }
+   ]
+  },
+  {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 8,
+   "count": 9,
    "angles": [],
    "items": [
+    {
+     "title": "관리비 밀리고 우편물 쌓이면 제보…제천 의림지동 '안심돌봄울타리'",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120426",
+     "t": "2026-12-29T14:20:00+09:00",
+     "by": "ccdn.co.kr"
+    },
     {
      "title": "이번 겨울엔 또 얼마나 나올까…서울 아파트 관리비 따져보니 월 '31만원...",
      "link": "https://www.thepublic.kr/news/articleView.html?idxno=333590",
@@ -192,12 +238,6 @@
      "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113618",
      "t": "2026-12-29T09:36:00+09:00",
      "by": "aptn.co.kr"
-    },
-    {
-     "title": "분리배출부터 관리비 까지…내년 아파트 생활 어떻게 달라지나",
-     "link": "https://www.fnnews.com/news/202612290904214348",
-     "t": "2026-12-29T09:17:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },
@@ -236,46 +276,6 @@
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=106017",
      "t": "2026-12-28T16:46:00+09:00",
      "by": "dailypop.kr"
-    }
-   ]
-  },
-  {
-   "name": "전기요금",
-   "kind": "생활비·절약",
-   "count": 7,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "뉴저지주, 내년 전기요금 인상 압력↑…한시적 가격동결 수단 한계",
-     "link": "https://www.koreadaily.com/article/20261228192448866",
-     "t": "2026-12-29T12:26:00+09:00",
-     "by": "koreadaily.com"
-    },
-    {
-     "title": "예산 산업용 전기요금 , 2027년 4월부터 6% 내려간다",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297973&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-28T15:21:00+09:00",
-     "by": "ohmynews.com"
-    },
-    {
-     "title": "인천 부평구, 신재생에너지 보급으로 주민 전기요금 절감·에너지 복지...",
-     "link": "https://www.kmaeil.com/news/articleView.html?idxno=663532",
-     "t": "2026-12-28T13:10:00+09:00",
-     "by": "kmaeil.com"
-    },
-    {
-     "title": "[취재수첩] 갈피 못 잡는 전기요금 체계",
-     "link": "https://www.hankyung.com/article/2026122741481",
-     "t": "2026-12-28T00:10:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "[신재일의 세상읽기] 전기요금 과 나라빚 그리고 한국은행",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=735585",
-     "t": "2026-12-27T21:02:00+09:00",
-     "by": "hidomin.com"
     }
    ]
   },

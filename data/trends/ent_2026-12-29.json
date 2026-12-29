@@ -310,7 +310,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:08",
+   "last": "15:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -328,15 +328,16 @@
     "11:10",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 1
+    "nate_pop": 3,
+    "nate_int": 2
    },
    "count": 2,
    "inrank": true
@@ -603,7 +604,8 @@
     "'나솔' 31기 영호, 옥순 폭로에 \"억울하겠지만…생각하고 행동하길\" 맞대응",
     "31기 옥순, 전남친 31기 영호 열애 소식에 작심 폭로 \"기괴해서 소름돋아\"",
     "'나솔' 31기 옥순, 또 등판 \"날 특정+몰아가는 31기 영호, 여친과 사고...",
-    "'나솔' 31기 옥순, 얼마나 분했으면…영호에 재반박 \"협박과 부탁 둘다 하..."
+    "'나솔' 31기 옥순, 얼마나 분했으면…영호에 재반박 \"협박과 부탁 둘다 하...",
+    "무슨 이런 민폐가…31기 옥순, 영호 여친 향해 \"연애 티 자제좀\"[스타이슈]"
    ],
    "links": [
     "https://news.nate.com/view/20261228n14178",
@@ -617,7 +619,8 @@
     "https://news.nate.com/view/20261229n04088",
     "https://news.nate.com/view/20261228n21343",
     "https://news.nate.com/view/20261229n14986",
-    "https://news.nate.com/view/20261229n11062"
+    "https://news.nate.com/view/20261229n11062",
+    "https://news.nate.com/view/20261229n18392"
    ],
    "articles": [
     {
@@ -679,10 +682,15 @@
      "title": "'나솔' 31기 옥순, 얼마나 분했으면…영호에 재반박 \"협박과 부탁 둘다 하...",
      "link": "https://news.nate.com/view/20261229n11062",
      "media": "스포티비뉴스"
+    },
+    {
+     "title": "무슨 이런 민폐가…31기 옥순, 영호 여친 향해 \"연애 티 자제좀\"[스타이슈]",
+     "link": "https://news.nate.com/view/20261229n18392",
+     "media": "스타뉴스"
     }
    ],
    "first": "00:08",
-   "last": "14:08",
+   "last": "15:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -700,17 +708,18 @@
     "11:10",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 2
+    "nate_pop": 6,
+    "nate_int": 4
    },
-   "count": 12,
+   "count": 13,
    "inrank": true
   },
   {
@@ -866,7 +875,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:08",
+   "last": "15:08",
    "best": 13,
    "hours": [
     "00:08",
@@ -884,15 +893,15 @@
     "11:10",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 27,
-    "nate_int": 25
+    "nate_int": 34
    },
    "count": 2,
    "inrank": true
@@ -957,7 +966,7 @@
     }
    ],
    "first": "00:08",
-   "last": "14:08",
+   "last": "15:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -975,15 +984,15 @@
     "11:10",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 27
+    "nate_int": 30
    },
    "count": 3,
    "inrank": true
@@ -1309,8 +1318,8 @@
     }
    ],
    "first": "00:08",
-   "last": "14:08",
-   "best": 3,
+   "last": "15:08",
+   "best": 2,
    "hours": [
     "00:08",
     "01:08",
@@ -1319,14 +1328,15 @@
     "03:08",
     "06:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 3,
+    "nate_pop": 2,
     "nate_int": 3
    },
    "count": 4,
@@ -1374,14 +1384,16 @@
     "이서진, 대상 후보됐다…tvN서 상 못받은 한 'SBS 연예대상'서 풀까",
     "\"대상 주기 싫으면…\" 뭇매 사흘 만에…전현무, MBC·SBS 연예대상 '연...",
     "연기대상 누구 주나…넘치는 SBS·모자란 KBS·난감한 MBC [MD이...",
-    "\"길어서 욕 나올 뻔\" 이서진, 올해 'SBS 연예대상' 불참 선언했는데…대..."
+    "\"길어서 욕 나올 뻔\" 이서진, 올해 'SBS 연예대상' 불참 선언했는데…대...",
+    "\"진짜 전현무 맞아?\" '대상 타령' 비판 쇄도 전현무…결국 대상 후보 올랐..."
    ],
    "links": [
     "https://news.nate.com/view/20261228n18794",
     "https://news.nate.com/view/20261228n17590",
     "https://news.nate.com/view/20261228n14272",
     "https://news.nate.com/view/20261229n01110",
-    "https://news.nate.com/view/20261229n07286"
+    "https://news.nate.com/view/20261229n07286",
+    "https://news.nate.com/view/20261229n15096"
    ],
    "articles": [
     {
@@ -1408,10 +1420,15 @@
      "title": "\"길어서 욕 나올 뻔\" 이서진, 올해 'SBS 연예대상' 불참 선언했는데…대...",
      "link": "https://news.nate.com/view/20261229n07286",
      "media": "OSEN"
+    },
+    {
+     "title": "\"진짜 전현무 맞아?\" '대상 타령' 비판 쇄도 전현무…결국 대상 후보 올랐...",
+     "link": "https://news.nate.com/view/20261229n15096",
+     "media": "헤럴드뮤즈"
     }
    ],
    "first": "00:08",
-   "last": "13:08",
+   "last": "15:08",
    "best": 5,
    "hours": [
     "00:08",
@@ -1421,15 +1438,19 @@
     "09:59",
     "11:10",
     "12:08",
-    "13:08"
+    "13:08",
+    "15:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
-   "now": {},
-   "count": 5,
-   "inrank": false
+   "now": {
+    "nate_pop": 7,
+    "nate_int": 9
+   },
+   "count": 6,
+   "inrank": true
   },
   {
    "id": "c31",
@@ -1493,11 +1514,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 33
-   },
+   "now": {},
    "count": 4,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c32",
@@ -2370,7 +2389,7 @@
     }
    ],
    "first": "07:08",
-   "last": "14:08",
+   "last": "15:08",
    "best": 1,
    "hours": [
     "07:08",
@@ -2380,15 +2399,16 @@
     "11:10",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 13
+    "nate_pop": 25,
+    "nate_int": 16
    },
    "count": 5,
    "inrank": true
@@ -2397,20 +2417,27 @@
    "id": "c56",
    "title": "지드래곤, 스태프 수십명에 '70만원' 선물 쐈다…크리스마스 산타 변...",
    "titles": [
-    "지드래곤, 스태프 수십명에 '70만원' 선물 쐈다…크리스마스 산타 변..."
+    "지드래곤, 스태프 수십명에 '70만원' 선물 쐈다…크리스마스 산타 변...",
+    "\"이래서 대감집서 일해야\" 지드래곤, 스태프 전원에 '초고가 이어폰' 선물"
    ],
    "links": [
-    "https://news.nate.com/view/20261229n02398"
+    "https://news.nate.com/view/20261229n02398",
+    "https://news.nate.com/view/20261229n19023"
    ],
    "articles": [
     {
      "title": "지드래곤, 스태프 수십명에 '70만원' 선물 쐈다…크리스마스 산타 변...",
      "link": "https://news.nate.com/view/20261229n02398",
      "media": "스포츠조선"
+    },
+    {
+     "title": "\"이래서 대감집서 일해야\" 지드래곤, 스태프 전원에 '초고가 이어폰' 선물",
+     "link": "https://news.nate.com/view/20261229n19023",
+     "media": "스포츠서울"
     }
    ],
    "first": "07:08",
-   "last": "13:08",
+   "last": "15:08",
    "best": 3,
    "hours": [
     "07:08",
@@ -2419,15 +2446,19 @@
     "09:59",
     "11:10",
     "12:08",
-    "13:08"
+    "13:08",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 1,
-   "inrank": false
+   "now": {
+    "nate_pop": 12,
+    "nate_int": 13
+   },
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c57",
@@ -2512,7 +2543,7 @@
     }
    ],
    "first": "07:08",
-   "last": "14:08",
+   "last": "15:08",
    "best": 11,
    "hours": [
     "07:08",
@@ -2522,14 +2553,15 @@
     "11:10",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 29
+    "nate_int": 35
    },
    "count": 1,
    "inrank": true
@@ -2567,11 +2599,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 37
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c61",
@@ -2611,7 +2641,7 @@
     }
    ],
    "first": "07:08",
-   "last": "14:08",
+   "last": "15:08",
    "best": 6,
    "hours": [
     "07:08",
@@ -2621,15 +2651,16 @@
     "11:10",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 10
+    "nate_pop": 21,
+    "nate_int": 22
    },
    "count": 4,
    "inrank": true
@@ -2667,11 +2698,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 49
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c63",
@@ -2690,7 +2719,7 @@
     }
    ],
    "first": "08:08",
-   "last": "14:08",
+   "last": "15:08",
    "best": 2,
    "hours": [
     "08:08",
@@ -2699,14 +2728,15 @@
     "11:10",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 35
+    "nate_int": 40
    },
    "count": 1,
    "inrank": true
@@ -2716,11 +2746,13 @@
    "title": "장원영은 쳐다보지도 않네…등지고 베스티 춤까지, 中유명인 '민폐' 논...",
    "titles": [
     "장원영은 쳐다보지도 않네…등지고 베스티 춤까지, 中유명인 '민폐' 논...",
-    "장원영 앞에서 갑자기 베스티 챌린지…중국 인플루언서 행동 '눈살' [엑's..."
+    "장원영 앞에서 갑자기 베스티 챌린지…중국 인플루언서 행동 '눈살' [엑's...",
+    "장원영 앞에 두고 카메라만…'성형에 2억' 中 인플루언서 민폐 논란"
    ],
    "links": [
     "https://news.nate.com/view/20261229n02797",
-    "https://news.nate.com/view/20261229n00230"
+    "https://news.nate.com/view/20261229n00230",
+    "https://news.nate.com/view/20261229n14636"
    ],
    "articles": [
     {
@@ -2732,10 +2764,15 @@
      "title": "장원영 앞에서 갑자기 베스티 챌린지…중국 인플루언서 행동 '눈살' [엑's...",
      "link": "https://news.nate.com/view/20261229n00230",
      "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "장원영 앞에 두고 카메라만…'성형에 2억' 中 인플루언서 민폐 논란",
+     "link": "https://news.nate.com/view/20261229n14636",
+     "media": "마이데일리"
     }
    ],
    "first": "08:08",
-   "last": "14:08",
+   "last": "15:08",
    "best": 3,
    "hours": [
     "08:08",
@@ -2744,17 +2781,18 @@
     "11:10",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 17
+    "nate_pop": 28,
+    "nate_int": 24
    },
-   "count": 2,
+   "count": 3,
    "inrank": true
   },
   {
@@ -2774,7 +2812,7 @@
     }
    ],
    "first": "08:08",
-   "last": "14:08",
+   "last": "15:08",
    "best": 8,
    "hours": [
     "08:08",
@@ -2783,14 +2821,15 @@
     "11:10",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 39
+    "nate_int": 46
    },
    "count": 1,
    "inrank": true
@@ -3008,21 +3047,22 @@
     }
    ],
    "first": "09:59",
-   "last": "14:08",
+   "last": "15:08",
    "best": 2,
    "hours": [
     "09:59",
     "11:10",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
+    "nate_pop": 9,
     "nate_int": 5
    },
    "count": 1,
@@ -3058,11 +3098,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 40
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c74",
@@ -3116,14 +3154,15 @@
     }
    ],
    "first": "09:59",
-   "last": "14:08",
+   "last": "15:08",
    "best": 3,
    "hours": [
     "09:59",
     "11:10",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
@@ -3131,7 +3170,7 @@
    ],
    "now": {
     "nate_pop": 10,
-    "nate_int": 4
+    "nate_int": 6
    },
    "count": 6,
    "inrank": true
@@ -3153,21 +3192,22 @@
     }
    ],
    "first": "09:59",
-   "last": "14:08",
+   "last": "15:08",
    "best": 13,
    "hours": [
     "09:59",
     "11:10",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 24
+    "nate_int": 48
    },
    "count": 1,
    "inrank": true
@@ -3202,11 +3242,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 38
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c77",
@@ -3286,7 +3324,8 @@
     "109만 찰스엔터, 조회수보다 댓글이라더니…승헌쓰 영상엔 댓글 못 달아",
     "승헌쓰 \"골탕 먹여 기뻐\" 불똥…'109만 유튜버' 찰스엔터 결국 댓글창 폐...",
     "\"악귀가 들렸나\"·\"자아 비대해\" 승헌쓰, 찰스엔터 편 들었다가 또 뭇매…...",
-    "'찰스엔터 두둔' 승헌쓰, 누리꾼과 기싸움→1억 기부로 논란 무마 \"오해 N..."
+    "'찰스엔터 두둔' 승헌쓰, 누리꾼과 기싸움→1억 기부로 논란 무마 \"오해 N...",
+    "\"고맙게 생각해야\" 시청자 훈계하더니…승헌쓰, 욕먹자 돌연 '1억'? 왜 하..."
    ],
    "links": [
     "https://news.nate.com/view/20261229n07615",
@@ -3295,7 +3334,8 @@
     "https://news.nate.com/view/20261229n13258",
     "https://news.nate.com/view/20261229n09076",
     "https://news.nate.com/view/20261229n10883",
-    "https://news.nate.com/view/20261229n15536"
+    "https://news.nate.com/view/20261229n15536",
+    "https://news.nate.com/view/20261229n16789"
    ],
    "articles": [
     {
@@ -3332,26 +3372,32 @@
      "title": "'찰스엔터 두둔' 승헌쓰, 누리꾼과 기싸움→1억 기부로 논란 무마 \"오해 N...",
      "link": "https://news.nate.com/view/20261229n15536",
      "media": "뉴스엔"
+    },
+    {
+     "title": "\"고맙게 생각해야\" 시청자 훈계하더니…승헌쓰, 욕먹자 돌연 '1억'? 왜 하...",
+     "link": "https://news.nate.com/view/20261229n16789",
+     "media": "헤럴드뮤즈"
     }
    ],
    "first": "11:10",
-   "last": "14:08",
+   "last": "15:08",
    "best": 3,
    "hours": [
     "11:10",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 6
+    "nate_pop": 13,
+    "nate_int": 14
    },
-   "count": 7,
+   "count": 8,
    "inrank": true
   },
   {
@@ -3378,13 +3424,14 @@
     }
    ],
    "first": "11:10",
-   "last": "14:08",
+   "last": "15:08",
    "best": 2,
    "hours": [
     "11:10",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
@@ -3392,7 +3439,7 @@
    ],
    "now": {
     "nate_pop": 4,
-    "nate_int": 8
+    "nate_int": 10
    },
    "count": 2,
    "inrank": true
@@ -3445,20 +3492,21 @@
     }
    ],
    "first": "11:10",
-   "last": "14:08",
+   "last": "15:08",
    "best": 26,
    "hours": [
     "11:10",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 36
+    "nate_int": 41
    },
    "count": 1,
    "inrank": true
@@ -3480,19 +3528,20 @@
     }
    ],
    "first": "11:10",
-   "last": "14:08",
+   "last": "15:08",
    "best": 26,
    "hours": [
     "11:10",
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 31
+    "nate_int": 37
    },
    "count": 1,
    "inrank": true
@@ -3544,20 +3593,21 @@
     }
    ],
    "first": "12:08",
-   "last": "14:08",
+   "last": "15:08",
    "best": 2,
    "hours": [
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 22
+    "nate_pop": 30,
+    "nate_int": 38
    },
    "count": 1,
    "inrank": true
@@ -3608,19 +3658,20 @@
     }
    ],
    "first": "12:08",
-   "last": "14:08",
+   "last": "15:08",
    "best": 21,
    "hours": [
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 28
+    "nate_int": 33
    },
    "count": 1,
    "inrank": true
@@ -3642,18 +3693,19 @@
     }
    ],
    "first": "12:08",
-   "last": "14:08",
+   "last": "15:08",
    "best": 27,
    "hours": [
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 30
+    "nate_int": 36
    },
    "count": 1,
    "inrank": true
@@ -3675,12 +3727,13 @@
     }
    ],
    "first": "12:08",
-   "last": "14:08",
+   "last": "15:08",
    "best": 17,
    "hours": [
     "12:08",
     "13:08",
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_int",
@@ -3688,7 +3741,7 @@
    ],
    "now": {
     "nate_pop": 17,
-    "nate_int": 18
+    "nate_int": 19
    },
    "count": 1,
    "inrank": true
@@ -3720,11 +3773,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 43
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c91",
@@ -3750,19 +3801,20 @@
     }
    ],
    "first": "13:08",
-   "last": "14:08",
-   "best": 12,
+   "last": "15:08",
+   "best": 11,
    "hours": [
     "13:08",
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 23
+    "nate_pop": 11,
+    "nate_int": 12
    },
    "count": 2,
    "inrank": true
@@ -3784,19 +3836,20 @@
     }
    ],
    "first": "13:08",
-   "last": "14:08",
-   "best": 9,
+   "last": "15:08",
+   "best": 7,
    "hours": [
     "13:08",
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 9
+    "nate_pop": 14,
+    "nate_int": 7
    },
    "count": 1,
    "inrank": true
@@ -3892,31 +3945,48 @@
    "id": "c96",
    "title": "'사망설' 임옥서, 33세에 숨진 채 발견…4개월 전 팬들과 만났는데",
    "titles": [
-    "'사망설' 임옥서, 33세에 숨진 채 발견…4개월 전 팬들과 만났는데"
+    "'사망설' 임옥서, 33세에 숨진 채 발견…4개월 전 팬들과 만났는데",
+    "'사망설' 임옥서, 자택서 숨진 채 발견…향년 33세 [Oh!차이나]",
+    "대만 배우 임옥서, 사망설 사실로…경찰 \"타살 혐의점 없어\" [Ce:월드뷰]"
    ],
    "links": [
-    "https://news.nate.com/view/20261229n15349"
+    "https://news.nate.com/view/20261229n15349",
+    "https://news.nate.com/view/20261229n14226",
+    "https://news.nate.com/view/20261229n13636"
    ],
    "articles": [
     {
      "title": "'사망설' 임옥서, 33세에 숨진 채 발견…4개월 전 팬들과 만났는데",
      "link": "https://news.nate.com/view/20261229n15349",
      "media": "스포츠서울"
+    },
+    {
+     "title": "'사망설' 임옥서, 자택서 숨진 채 발견…향년 33세 [Oh!차이나]",
+     "link": "https://news.nate.com/view/20261229n14226",
+     "media": "OSEN"
+    },
+    {
+     "title": "대만 배우 임옥서, 사망설 사실로…경찰 \"타살 혐의점 없어\" [Ce:월드뷰]",
+     "link": "https://news.nate.com/view/20261229n13636",
+     "media": "셀럽미디어"
     }
    ],
    "first": "14:08",
-   "last": "14:08",
+   "last": "15:08",
    "best": 1,
    "hours": [
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
-    "nate_pop"
+    "nate_pop",
+    "nate_int"
    ],
    "now": {
-    "nate_pop": 1
+    "nate_pop": 1,
+    "nate_int": 1
    },
-   "count": 1,
+   "count": 3,
    "inrank": true
   },
   {
@@ -3936,17 +4006,18 @@
     }
    ],
    "first": "14:08",
-   "last": "14:08",
+   "last": "15:08",
    "best": 13,
    "hours": [
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
+    "nate_pop": 19,
     "nate_int": 21
    },
    "count": 1,
@@ -3969,18 +4040,19 @@
     }
    ],
    "first": "14:08",
-   "last": "14:08",
+   "last": "15:08",
    "best": 14,
    "hours": [
-    "14:08"
+    "14:08",
+    "15:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 15,
-    "nate_int": 14
+    "nate_pop": 29,
+    "nate_int": 29
    },
    "count": 1,
    "inrank": true
@@ -4010,8 +4082,198 @@
    "srcs": [
     "nate_int"
    ],
+   "now": {},
+   "count": 1,
+   "inrank": false
+  },
+  {
+   "id": "c100",
+   "title": "74세 이용식 \"손녀 돌보려 20kg 살 빼\" 하와이로 떠났다, 아기 손 잡...",
+   "titles": [
+    "74세 이용식 \"손녀 돌보려 20kg 살 빼\" 하와이로 떠났다, 아기 손 잡..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261229n15938"
+   ],
+   "articles": [
+    {
+     "title": "74세 이용식 \"손녀 돌보려 20kg 살 빼\" 하와이로 떠났다, 아기 손 잡...",
+     "link": "https://news.nate.com/view/20261229n15938",
+     "media": "뉴스엔"
+    }
+   ],
+   "first": "15:08",
+   "last": "15:08",
+   "best": 5,
+   "hours": [
+    "15:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
    "now": {
-    "nate_int": 48
+    "nate_pop": 5,
+    "nate_int": 8
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c101",
+   "title": "'음주운전' 고경표, 동료들 추억에서도 사라졌다…박보검→안은진 이어 ...",
+   "titles": [
+    "'음주운전' 고경표, 동료들 추억에서도 사라졌다…박보검→안은진 이어 ..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261229n18207"
+   ],
+   "articles": [
+    {
+     "title": "'음주운전' 고경표, 동료들 추억에서도 사라졌다…박보검→안은진 이어 ...",
+     "link": "https://news.nate.com/view/20261229n18207",
+     "media": "OSEN"
+    }
+   ],
+   "first": "15:08",
+   "last": "15:08",
+   "best": 16,
+   "hours": [
+    "15:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 16,
+    "nate_int": 18
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c102",
+   "title": "\"술 마시면 男 목소리\" 하리수, 개그 소재로 쓴 연예계 동료에 상처",
+   "titles": [
+    "\"술 마시면 男 목소리\" 하리수, 개그 소재로 쓴 연예계 동료에 상처"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261229n11671"
+   ],
+   "articles": [
+    {
+     "title": "\"술 마시면 男 목소리\" 하리수, 개그 소재로 쓴 연예계 동료에 상처",
+     "link": "https://news.nate.com/view/20261229n11671",
+     "media": "스포츠조선"
+    }
+   ],
+   "first": "15:08",
+   "last": "15:08",
+   "best": 22,
+   "hours": [
+    "15:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 22,
+    "nate_int": 27
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c103",
+   "title": "\"친했던 옥경이 언니 날 몰라봐\"…민해경, 태진아 아내 중증 치매 악화에 ...",
+   "titles": [
+    "\"친했던 옥경이 언니 날 몰라봐\"…민해경, 태진아 아내 중증 치매 악화에 ..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261229n18811"
+   ],
+   "articles": [
+    {
+     "title": "\"친했던 옥경이 언니 날 몰라봐\"…민해경, 태진아 아내 중증 치매 악화에 ...",
+     "link": "https://news.nate.com/view/20261229n18811",
+     "media": "OSEN"
+    }
+   ],
+   "first": "15:08",
+   "last": "15:08",
+   "best": 43,
+   "hours": [
+    "15:08"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 43
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c104",
+   "title": "'허양임과 이혼' 고지용, 10㎏ 증량 후 달라진 근황…볼살도 돌아왔...",
+   "titles": [
+    "'허양임과 이혼' 고지용, 10㎏ 증량 후 달라진 근황…볼살도 돌아왔..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20261229n18531"
+   ],
+   "articles": [
+    {
+     "title": "'허양임과 이혼' 고지용, 10㎏ 증량 후 달라진 근황…볼살도 돌아왔...",
+     "link": "https://news.nate.com/view/20261229n18531",
+     "media": "스포츠경향"
+    }
+   ],
+   "first": "15:08",
+   "last": "15:08",
+   "best": 44,
+   "hours": [
+    "15:08"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 44
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c105",
+   "title": "\"웬디 맞아?\"…뉴스 스튜디오 접수한 깜찍 비주얼",
+   "titles": [
+    "\"웬디 맞아?\"…뉴스 스튜디오 접수한 깜찍 비주얼"
+   ],
+   "links": [
+    "https://news.nate.com/view/20261229n17492"
+   ],
+   "articles": [
+    {
+     "title": "\"웬디 맞아?\"…뉴스 스튜디오 접수한 깜찍 비주얼",
+     "link": "https://news.nate.com/view/20261229n17492",
+     "media": "스포츠서울"
+    }
+   ],
+   "first": "15:08",
+   "last": "15:08",
+   "best": 49,
+   "hours": [
+    "15:08"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 49
    },
    "count": 1,
    "inrank": true
@@ -4145,9 +4407,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "15:08",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2026-12-29T14:08:41.026817+09:00",
+ "updated": "2026-12-29T15:08:45.783621+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

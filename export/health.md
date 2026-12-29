@@ -1,50 +1,50 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-29 14:08 (한국 시간)
+갱신: 2026-12-29 15:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 85건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법, 부작용
-- **독감** (질환·증상, 기사 27건)
-- **당뇨** (질환·증상, 기사 16건) · 많이 다룬 방향: 부작용, 효능, 먹는 법, 에 좋은
-- **혈압** (질환·증상, 기사 12건) · 많이 다룬 방향: 에 좋은, 먹는 법, 부작용
+- **혈당** (질환·증상, 기사 87건) · 많이 다룬 방향: 효능, 에 좋은, 먹는 법, 부작용
+- **독감** (질환·증상, 기사 28건)
+- **당뇨** (질환·증상, 기사 17건) · 많이 다룬 방향: 부작용, 효능, 먹는 법, 에 좋은
+- **혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 에 좋은, 먹는 법, 부작용
 - **다이어트** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능
 - **대상포진** (질환·증상, 기사 6건) · 많이 다룬 방향: 에 좋은
+- **감기** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **고혈압** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
+- **요가** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능
 - **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 - **유산균** (영양제, 기사 5건) · 많이 다룬 방향: 먹는 법, 효능
 - **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
-- **감기** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은
 - **걷기** (운동·생활, 기사 4건) · 많이 다룬 방향: 에 좋은
 - **골다공증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 - **단백질** (영양제, 기사 4건)
-- **면역력** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은
 
 ## 최근 24시간 건강 소식
-- 임신성 당뇨병 산모 '연속 혈당 측정기' 만족도 높다 (medical-tribune.co.kr) http://www.medical-tribune.co.kr/news/articleView.html?idxno=216554
-- 안보현, 연말 맞아 1억 원 기부…소아암·희귀 질환 환아 의료비 지원 (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027345
-- 건강한 젊은 층도 과음 뒤 심방세동…증상 사라져도 진단 필요 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03778566645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 한미사이언스, ADESII·텐텐맛 멀티비타민 K-브랜드 정부인증 획득 (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3176413
-- 동네 약국부터 만성 질환 자 진료 현장까지 … 政, 자살 예방 민관협력 확... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950213.html
-- “75㎏에서 무려 40㎏대까지 빠졌어요”···수술복 입고 다이어트 식품... (khan.co.kr) https://www.khan.co.kr/article/202612291406001
-- 겨울철 화장실 자주 남성...추위 탓 아니라 전립선 질환이 원인일 수도... (hinews.co.kr) https://www.hinews.co.kr/view.php?ud=2026122914014294459284fa285d_48
-- 대구가톨릭대 곽상규 교수, 의료 빅데이터 연구 신뢰성 높인다 (kbmaeil.com) https://www.kbmaeil.com/article/20261229500279
-- 맞춤형 건강 식단 21종 담은 안내서 발간 (nongup.net) https://www.nongup.net/news/articleView.html?idxno=34276
-- 가천대 연구 팀, 산림식물자원 기능성 정보 통합 플랫폼 '네이처온' 개발 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=331668
-- 임신성 당뇨 산모, 붙이는 혈당 측정기도 관리 효과 같아 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=892336
-- 엄태영 의원, 영유아 RSV 예방 사각지대 해소 추진 (ikld.kr) http://www.ikld.kr/news/articleView.html?idxno=346529
-- 한미사이언스 'ADESII'·'텐텐맛 멀티비타민' 정부 인증 K-브랜드로 위상... (babytimes.co.kr) http://www.babytimes.co.kr/news/articleView.html?idxno=75224
-- 의료칼럼·김성중〉"단순 치질인 줄 알았는데"…2030 대장암, 놓치기 쉬... (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000100329
-- 김해시, 내년 2월까지 겨울철 한랭 질환 응급실 감시체계 운영 (yna.co.kr) https://www.yna.co.kr/view/AKR20261229104100052?input=1195m
-- 남동발전 영흥본부, 겨울철 화재·한파 예방 캠페인 (bizwork.co.kr) https://www.bizwork.co.kr/news/articleView.html?idxno=422232
-- 안보현, 소아암·희귀 질환 아동 위해 1억 기부...10년 전 재능기부 인연... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-29/202612290100166540012441
-- 2027년부터 대상포진 무료 예방 접종 '60세 이상' 확대 (dynews.co.kr) https://www.dynews.co.kr/news/articleView.html?idxno=880381
-- 안보현, 소아암 환아 위해 1억 원 기부 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612290171
-- [뷰티업계 11월 동향] LG생활 건강 , 고객 접점 확대·ESG 경영 실천 (wsobi.com) https://www.wsobi.com/news/articleView.html?idxno=400957
-- 밤마다 코골이에 숨까지 멎는다면…수면무호흡증, 노화에 영향 미칠까 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=158810
-- 투어스 지훈, A형 독감 진단… '가요대제전' 녹화 불참 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122913080003321?did=NA
-- 배재대학교 식품영양학과, 정성 담은 밑반찬으로 이웃사랑 실천 (tf.co.kr) https://news.tf.co.kr/read/national/2406525.htm
-- 안보현, 소아암 및 희귀·난치 질환 환아 위해 1억 기부…훈훈 선행 (news1.kr) https://www.news1.kr/entertain/celebrity-topic/6401614
-- 아름다운 설경 뒤 숨은 위험...한라산 해맞이 산행 주의보 (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=773980
-- 안보현, 소아암 환아 위해 1억 기부…10년 전 격투기 재능기부 인연 (mk.co.kr) https://www.mk.co.kr/article/12244979
-- AI 가짜 의사가 추천한 화장품·건강식품 … 식약처, 부당광고 365건 적... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950194.html
-- 안보현, 소아암 및 희귀·난치 질환 아동 위해 1억 기부 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612291341003?pt=nv
-- 손목터널증후군, 내시경 넣어 치료해 부담 줄인다 [장철영의 관절 BEST] (health.chosun.com) https://health.chosun.com/healthyLife/column_view.jsp?idx=12090
-- “백신도 맞았는데” 자궁경부암 걸린 의사, 600번 찾아간 곳 (joongang.co.kr) https://www.joongang.co.kr/article/25491622
+- 하루 6시간도 못 잤다면 감기 위험 4.2배…164명 실험이 보낸 경고 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856005
+- 군산시 한랭질환 응급실 감시체계 운영 (domin.co.kr) https://www.domin.co.kr/news/articleView.html?idxno=1580228
+- 위고비·마운자로, 노화까지 늦춘다?…"생쥐 실험서 효과 확인" (news1.kr) https://www.news1.kr/world/europe/6401775
+- ‘입간판 여신’ 설현, 47kg 슬림 탄탄 몸매 비결은 ‘이 운동 ’? (kormedi.com) https://kormedi.com/?p=2932433
+- "75㎏에서 49㎏로 감량"⋯유튜브 속 여성 건강 전문의, 식약처가 잡아냈... (inews24.com) http://www.inews24.com/view/9993040
+- 충북도, 청주 성안길서 겨울철 자연재난 예방 캠페인 전개 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3795568
+- 대구광역시, 경북지방우정청과 우체국 시설 공동 활용 협약...정신건강... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3795567
+- “보일러 잘못 틀면 난방비 폭탄?”⋯돈 아끼고 건강 지키는 실내 온도... (kormedi.com) https://kormedi.com/?p=2933267
+- “연구로 효과 확인” 새해 결심 달성률 높이는 과학적 방법 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901379.html
+- 안보현, 소아암·희귀 질환 아이들 치료비에 1억원 기부…10년 이어온 나... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856002
+- 안보현, 소아암·난치병 환아들 위해 1억 원 쾌척 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12335314?influxDiv=NAVER
+- 안보현, 소아암·희귀 질환 환아 위해 1억원 쾌척 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000100361
+- 50만~60만원 RSV 예방 주사 국가 지원 길 열리나 (doctorsnews.co.kr) https://www.doctorsnews.co.kr/news/articleView.html?idxno=200799
+- 군산시보건소, 겨울철 한파 한랭 질환 응급실 감시체계 운영 (jeonmin.co.kr) http://www.jeonmin.co.kr/news/articleView.html?idxno=453062
+- 안보현, 소아암·희귀 질환 환아 위해 1억원 기부 (newsis.com) https://www.newsis.com/view/NISX20261229_0003927754
+- [의령군 소식] 적극행정 우수사례-보건소 '식품안전' 우수기관 선정 (kpinews.kr) https://www.kpinews.kr/newsView/1065576974777524
+- 해양과기원 ′수산부산물 재활용 연구′ 우수성과 선정 (busanmbc.co.kr) https://busanmbc.co.kr/01_new/new01_view.asp?idx=293414
+- 임신성 당뇨 산모, 손끝 대신 팔 센서로 혈당 더 꾸준히 잰다 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261229010011447
+- 안보현, 소아암·희귀 질환 아동 위해 1억 원 기부 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=569775
+- 안보현, '신의구슬' 영웅 현실판이었네..소아암 및 희귀·난치 질환 아동... (sportschosun.com) https://www.sportschosun.com/entertainment/2026-12-29/202612290100167010012456
+- 아기 유산균 전문 포베라, 2026년 제31회 한국유통대상 ‘온라인 부문’... (joongang.co.kr) https://www.joongang.co.kr/article/25491643
+- 투어스 지훈, A형 독감 진단⋯MBC '가요대제전' 사녹 불참 (joynews24.com) http://www.joynews24.com/view/9993014
+- 2030년까지 장애인 15만명 통합돌봄 제공, 정신 질환 자 내년 시범사업 (ablenews.co.kr) https://www.ablenews.co.kr/news/articleView.html?idxno=235545
+- 치아 건강 지키는 잇몸치료, 자연치아 보존 어려울 땐 임플란트 고려해... (livesnews.com) https://www.livesnews.com/news/article.html?no=67595
+- 만성질환 진료비 97조 원‥소득별 건강수명 8년 격차 (imnews.imbc.com) https://imnews.imbc.com/news/2026/society/article/10003910_36918.html
+- 안보현, 소아암·희귀 질환 아동 의료비 지원 1억 원 기부 (stoo.com) http://www.stoo.com/article.php?aid=110587568449
+- 한랭질환부터 난방기기 화재까지… 겨울철 생활밀착형 보험 주목 (viva100.com) https://www.viva100.com/article/20261229500691
+- 영천시의회, 완산동 고분군 고도 지정·어르신 복지 정책 연구 결과 공개 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612291214349348c923548bdf_7
+- 한미사이언스 ‘아데시·텐텐맛 멀티비타민’, K-브랜드 정부인증 획득... (socialvalue.kr) https://www.socialvalue.kr/news/view/1065591009229088
+- 식품 연 ‘쥐꼬리망초’ 추출물 모발 탄력 12.2% 개선 확인 (dailian.co.kr) https://www.dailian.co.kr/news/view/1733233/?sc=Naver

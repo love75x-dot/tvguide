@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-29T18:08:49.375771+09:00",
+ "updated": "2026-12-29T19:11:00.528262+09:00",
  "car": [
   {
    "name": "자율주행",
-   "count": 40,
+   "count": 41,
    "items": [
+    {
+     "title": "경기교육청, 미래 자율주행 인재 양성…특성화고 교육 확대",
+     "link": "https://www.globalepic.co.kr/view.php?ud=2026122913123679225f69d33b22_29",
+     "t": "2026-12-29T18:40:00+09:00",
+     "by": "globalepic.co.kr"
+    },
+    {
+     "title": "중국 자율주행 시대 성큼...도로·물류·광산에 제도 정비까지",
+     "link": "https://www.dongponews.net/news/articleView.html?idxno=62619",
+     "t": "2026-12-29T18:30:00+09:00",
+     "by": "dongponews.net"
+    },
     {
      "title": "[인터뷰] 김시우 TS 자율주행 본부장 “ 자율주행 기술 격차 좁힐 열쇠는...",
      "link": "https://www.busan.com/view/busan/view.php?code=2026122917551453067",
@@ -22,25 +34,25 @@
      "link": "https://www.livebiz.today/news/articleView.html?idxno=208184",
      "t": "2026-12-29T17:34:00+09:00",
      "by": "livebiz.today"
-    },
-    {
-     "title": "자율주행 사고대비 車보험도 진화 … SW 안전성·운행 환경까지 따진다",
-     "link": "https://www.mk.co.kr/article/12245265",
-     "t": "2026-12-29T17:26:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "카카오모빌리티, 플랫폼 경쟁력 앞세워 자율주행 상용화 속도 높인다",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197126",
-     "t": "2026-12-29T17:06:00+09:00",
-     "by": "wikileaks-kr.org"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 27,
+   "count": 28,
    "items": [
+    {
+     "title": "강서구, 전국 최초 ‘AI 제설 로봇’ 운영",
+     "link": "https://siminilbo.co.kr/news/newsview.php?ncode=1160290380063917",
+     "t": "2026-12-29T18:38:00+09:00",
+     "by": "siminilbo.co.kr"
+    },
+    {
+     "title": "로봇·우주로…中전기차 기업, 사업 영역 무한 확장",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=05074166645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-29T18:36:00+09:00",
+     "by": "edaily.co.kr"
+    },
     {
      "title": "CES 10번째 찾는 정의선… 자동차 넘어 로봇·AI로 미래 그린다",
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011323",
@@ -58,18 +70,6 @@
      "link": "https://www.econovill.com/news/articleView.html?idxno=762657",
      "t": "2026-12-29T17:12:00+09:00",
      "by": "econovill.com"
-    },
-    {
-     "title": "강서구, 전국 최초 'AI 제설 로봇' 도입",
-     "link": "https://news.tf.co.kr/read/life/2406706.htm",
-     "t": "2026-12-29T16:20:00+09:00",
-     "by": "tf.co.kr"
-    },
-    {
-     "title": "'AI 로봇 해킹' 막는다…대구·경북, 200억 규모 보안 클러스터 시동",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509661",
-     "t": "2026-12-29T15:51:00+09:00",
-     "by": "enewstoday.co.kr"
     }
    ]
   },
@@ -111,8 +111,20 @@
   },
   {
    "name": "전기차",
-   "count": 22,
+   "count": 23,
    "items": [
+    {
+     "title": "로봇·우주로…中전기차 기업, 사업 영역 무한 확장",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=05074166645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-29T18:36:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "볼보, ES90 일반 서스펜션 공개…수입 전기차 3위 굳힌다",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=221596",
+     "t": "2026-12-29T18:28:00+09:00",
+     "by": "srtimes.kr"
+    },
     {
      "title": "롯데렌탈, 제주 렌터카에 신형 투싼·BYD 전기차 2종 추가 투입",
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892387",
@@ -130,25 +142,19 @@
      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455537",
      "t": "2026-12-29T17:04:00+09:00",
      "by": "businesspost.co.kr"
-    },
-    {
-     "title": "중국산 전기차에 밀린 현대차, 5대 전략으로 맞서지만",
-     "link": "https://vop.co.kr/A00001698375.html",
-     "t": "2026-12-29T16:12:00+09:00",
-     "by": "vop.co.kr"
-    },
-    {
-     "title": "신차 네 대 중 한 대는 전기차…내연기관 시대 저문다",
-     "link": "https://www.hankyung.com/article/2026122976551",
-     "t": "2026-12-29T16:03:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },
   {
    "name": "사륜구동",
-   "count": 17,
+   "count": 18,
    "items": [
+    {
+     "title": "눈길에 강하다던 사륜구동의 역설…미끄럼사고 위험 28%↑",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=761188",
+     "t": "2026-12-29T18:46:00+09:00",
+     "by": "newsprime.co.kr"
+    },
     {
      "title": "삼성 화재 \"사륜구동도 빙판길 제동 과신 금물\"...11월 '빙판길' 관심도 ...",
      "link": "https://www.thebigdata.co.kr/view.php?ud=202612291731341593d0a8833aad_23",
@@ -172,12 +178,6 @@
      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70447",
      "t": "2026-12-29T16:36:00+09:00",
      "by": "newsroad.co.kr"
-    },
-    {
-     "title": "삼성 화재 \"사륜구동 차량 눈·빙판길 미끄럼사고율 0.79%로 가장 높아\"",
-     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=7469",
-     "t": "2026-12-29T15:30:00+09:00",
-     "by": "newsmap.co.kr"
     }
    ]
   },
@@ -221,8 +221,20 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 30,
+   "count": 32,
    "items": [
+    {
+     "title": "도로 경계석 들이받고 안전펜스에 '쾅'…부산서 60대 오토바이 운전자 ...",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=135582",
+     "t": "2026-12-29T18:48:00+09:00",
+     "by": "pennmike.com"
+    },
+    {
+     "title": "무단횡단 70대 친 오토바이 운전자, 항소심도 무죄 [자막뉴스]",
+     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000566642",
+     "t": "2026-12-29T18:42:00+09:00",
+     "by": "ichannela.com"
+    },
     {
      "title": "오토바이 좌회전하다 연석 충돌..운전자 숨져",
      "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=293427",
@@ -240,18 +252,6 @@
      "link": "https://www.busan.com/view/busan/view.php?code=2026122915010520058",
      "t": "2026-12-29T16:56:00+09:00",
      "by": "busan.com"
-    },
-    {
-     "title": "무단횡단 70대 사망사고 낸 오토바이 운전자, 항소심도 무죄",
-     "link": "https://news.ifm.kr/news/articleView.html?idxno=488674",
-     "t": "2026-12-29T16:38:00+09:00",
-     "by": "ifm.kr"
-    },
-    {
-     "title": "오토바이 로 무단횡단 70대 치어 숨지게 한 40대…항소심도 무죄",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=925621",
-     "t": "2026-12-29T16:30:00+09:00",
-     "by": "kgnews.co.kr"
     }
    ]
   },

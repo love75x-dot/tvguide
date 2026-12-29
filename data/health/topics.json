@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T18:08:49.375771+09:00",
+ "updated": "2026-12-29T19:11:00.528262+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 91,
+   "count": 93,
    "angles": [
     "에 좋은",
     "효능",
@@ -12,6 +12,18 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "“혈당 낮아진다” 밥 먹을 때 ‘한 줌’ 곁들이면 좋은 것… 뭐야?",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901274.html",
+     "t": "2026-12-29T19:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "강북삼성병원, 임신성 당뇨병 연속 혈당 측정기 임상시험 결과 발표",
+     "link": "https://www.medigatenews.com/news/1388706862",
+     "t": "2026-12-29T18:33:00+09:00",
+     "by": "medigatenews.com"
+    },
     {
      "title": "공복 혈당 정상인데 당화혈색소는 '당뇨병 전단계'..원인 및 예방",
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892390",
@@ -29,18 +41,6 @@
      "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213787",
      "t": "2026-12-29T17:00:00+09:00",
      "by": "lcnews.co.kr"
-    },
-    {
-     "title": "공복 혈당은 정상인데 당화혈색소 높다면⋯당뇨 걱정해야 할까?",
-     "link": "https://kormedi.com/?p=2933383",
-     "t": "2026-12-29T16:34:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "스마트폰 맞춤형 운동 지도, 당뇨병 환자 혈당 조절 돕는다",
-     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34455",
-     "t": "2026-12-29T16:00:00+09:00",
-     "by": "jhealthmedia.joins.com"
     }
    ]
   },
@@ -94,6 +94,12 @@
    ],
    "items": [
     {
+     "title": "﻿임신성 당뇨 산모, '붙이는 측정기' 만족도 증가",
+     "link": "https://www.dailymedi.com/news/news_view.php?wr_id=944139",
+     "t": "2026-12-29T18:18:00+09:00",
+     "by": "dailymedi.com"
+    },
+    {
      "title": "위고비·마운자로 최근 연구서 비만·당뇨 치료 초월한 초대박 효능 발...",
      "link": "https://www.wikitree.co.kr/articles/1187416",
      "t": "2026-12-29T17:06:00+09:00",
@@ -116,12 +122,47 @@
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97659",
      "t": "2026-12-29T15:16:00+09:00",
      "by": "mediafine.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "요가",
+   "kind": "운동·생활",
+   "count": 9,
+   "angles": [
+    "에 좋은",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "포스코 포항제철소, 직원 근골격계 질환 예방 나서…'데일리 요가' 도입",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096008",
+     "t": "2026-12-29T19:12:00+09:00",
+     "by": "kyongbuk.co.kr"
     },
     {
-     "title": "임신성 당뇨 산모, 손끝 대신 팔 센서로 혈당 더 꾸준히 잰다",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011447",
-     "t": "2026-12-29T14:52:00+09:00",
-     "by": "asiatoday.co.kr"
+     "title": "일상 속 요가로 건강한 일터 만드는 포스코 포항제철소",
+     "link": "https://www.joongdo.co.kr/web/view.php?key=20261229010009950",
+     "t": "2026-12-29T17:12:00+09:00",
+     "by": "joongdo.co.kr"
+    },
+    {
+     "title": "포스코 포항제철소, 평일 '데일리 요가' 운영…근골격계 질환 예방",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795721",
+     "t": "2026-12-29T16:46:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "포스코 포항제철소, 일상 속 요가로 건강한 일터 조성",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892377",
+     "t": "2026-12-29T16:20:00+09:00",
+     "by": "getnews.co.kr"
+    },
+    {
+     "title": "포스코 포항제철소, 일상 속 ‘데일리 요가’로 건강한 일터 조성",
+     "link": "https://www.kbsm.net/news/view.php?idx=547864",
+     "t": "2026-12-29T14:18:00+09:00",
+     "by": "kbsm.net"
     }
    ]
   },
@@ -166,47 +207,6 @@
    ]
   },
   {
-   "name": "요가",
-   "kind": "운동·생활",
-   "count": 8,
-   "angles": [
-    "에 좋은",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "일상 속 요가로 건강한 일터 만드는 포스코 포항제철소",
-     "link": "https://www.joongdo.co.kr/web/view.php?key=20261229010009950",
-     "t": "2026-12-29T17:12:00+09:00",
-     "by": "joongdo.co.kr"
-    },
-    {
-     "title": "포스코 포항제철소, 평일 '데일리 요가' 운영…근골격계 질환 예방",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795721",
-     "t": "2026-12-29T16:46:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "포스코 포항제철소, 일상 속 요가로 건강한 일터 조성",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892377",
-     "t": "2026-12-29T16:20:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "포스코 포항제철소, 일상 속 ‘데일리 요가’로 건강한 일터 조성",
-     "link": "https://www.kbsm.net/news/view.php?idx=547864",
-     "t": "2026-12-29T14:18:00+09:00",
-     "by": "kbsm.net"
-    },
-    {
-     "title": "포스코 포항제철소, 직원 건강관리 위한 데일리 요가 프로그램 운영",
-     "link": "http://www.breaknews.com/1264914",
-     "t": "2026-12-29T12:56:00+09:00",
-     "by": "breaknews.com"
-    }
-   ]
-  },
-  {
    "name": "혈압",
    "kind": "질환·증상",
    "count": 8,
@@ -243,6 +243,46 @@
      "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119934",
      "t": "2026-12-27T14:54:00+09:00",
      "by": "ccdn.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "평일 잠 부족했다면 주말엔 1~2시간 더…우울증 위험 25% 낮아",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=103212",
+     "t": "2026-12-29T18:50:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "“부모의 심한 우울증, 자녀 치매 위험 높인다”",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901727.html",
+     "t": "2026-12-29T16:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "두돌 전까지 '이것' 덜 먹었더니…수십년 뒤 우울증 위험 21%↓ [매일비...",
+     "link": "https://www.imaeil.com/page/view/2026122615104833907",
+     "t": "2026-12-28T19:26:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "부모가 심한 우울증 겪었다면… 자녀 치매 위험 최대 74% 높아져",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72003",
+     "t": "2026-12-28T19:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "우울증 뇌, 단백질 '양' 아닌 '짝짓기'가 달랐다",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=100539",
+     "t": "2026-12-28T16:48:00+09:00",
+     "by": "eroun.net"
     }
    ]
   },
@@ -363,46 +403,6 @@
      "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095601",
      "t": "2026-12-27T14:38:00+09:00",
      "by": "kyongbuk.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "“부모의 심한 우울증, 자녀 치매 위험 높인다”",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901727.html",
-     "t": "2026-12-29T16:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "두돌 전까지 '이것' 덜 먹었더니…수십년 뒤 우울증 위험 21%↓ [매일비...",
-     "link": "https://www.imaeil.com/page/view/2026122615104833907",
-     "t": "2026-12-28T19:26:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "부모가 심한 우울증 겪었다면… 자녀 치매 위험 최대 74% 높아져",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72003",
-     "t": "2026-12-28T19:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "우울증 뇌, 단백질 '양' 아닌 '짝짓기'가 달랐다",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=100539",
-     "t": "2026-12-28T16:48:00+09:00",
-     "by": "eroun.net"
-    },
-    {
-     "title": "\"우울하면 뇌도 늙을까?\"… 우울증 환자 뇌 노화 속도 달라",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72008",
-     "t": "2026-12-28T16:02:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -736,6 +736,28 @@
    ]
   },
   {
+   "name": "고지혈증",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "\"40세 전인데 벌써 고지혈증?\"… '이 약' 먹었더니 심장병·뇌졸중 위험...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72085",
+     "t": "2026-12-29T19:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "종근당, 먹는 고지혈증 신약 도전하나…PCSK9 특허 공개",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612280116",
+     "t": "2026-12-28T14:46:00+09:00",
+     "by": "sentv.co.kr"
+    }
+   ]
+  },
+  {
    "name": "노로바이러스",
    "kind": "질환·증상",
    "count": 2,
@@ -917,20 +939,6 @@
      "link": "https://kormedi.com/?p=2930292",
      "t": "2026-12-27T08:06:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "고지혈증",
-   "kind": "질환·증상",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "종근당, 먹는 고지혈증 신약 도전하나…PCSK9 특허 공개",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612280116",
-     "t": "2026-12-28T14:46:00+09:00",
-     "by": "sentv.co.kr"
     }
    ]
   }

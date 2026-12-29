@@ -1,42 +1,42 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-29 18:08 (한국 시간)
+갱신: 2026-12-29 19:11 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 31곳)
-   - 강원도, 2026년 주요성과 발표…AI 데이터센터 착공·SOC 확충 https://www.gukjenews.com/news/articleView.html?idxno=3795836
-   - 포천~철원 고속도로 예타 통과…철원~수도권 이동시간 15분으로 단축 https://www.kukinews.com/article/view/kuk202612290194?mtm_campaign=naver
-   - 포천-철원·창원-진영 고속도로 사업 예타 통과 https://news.bbsi.co.kr/news/articleView.html?idxno=4127789
-2. **부동산 호재** (언론사 17곳)
-   - 강원도, 2026년 주요성과 발표…AI 데이터센터 착공 ·SOC 확충 https://www.gukjenews.com/news/articleView.html?idxno=3795836
-   - 공사비 37% 올라도 검증 안 해... 정비사업장 15곳서 위반 244건 적발 http://www.segyebiz.com/newsView/20261229515843?OutUrl=naver
-   - 거제 고현항 재개발 막판 표류 위기 https://www.knnews.co.kr/news/articleView.php?idxno=1558649
-3. **월급·생활 속 경제** (언론사 44곳)
-   - [기획취재⑦ 농촌협약] 430억 쏟고도 로컬푸드 뒷전…보은 생활물가·인... https://www.bzeronews.com/news/articleView.html?idxno=827383
-   - 李 “스텔스 증세로 가벼워진 유리지갑, 더 방치 못 해”…소득세 물가... https://www.ddaily.co.kr/page/view/2026122918051116828
-   - 내년 직장인 세금, 연봉 8,500만원 최대 55만원↓ https://www.kwnews.co.kr/article/20261229501655
-4. **포천 철원** (언론사 20곳)
-   - 포천~철원 고속도로 예타 통과…철원~수도권 이동시간 15분으로 단축 https://www.kukinews.com/article/view/kuk202612290194?mtm_campaign=naver
-   - 포천-철원·창원-진영 고속도로 사업 예타 통과 https://news.bbsi.co.kr/news/articleView.html?idxno=4127789
-   - '포천~철원 고속도로 ' 예타 통과…'16년 만에' 결실 https://www.joongangenews.com/news/articleView.html?idxno=574108
-5. **코스피** (언론사 22곳)
-   - 배당락 딛고 하루 만에 반등… 코스피 5200선 회복 https://biz.sbs.co.kr/article_hub/20000355675?division=NAVER
-   - [마감시황] 코스피 , 급락 하루 만에 1.93% 반등···배당락일에도 5238선... https://www.polinews.co.kr/news/articleView.html?idxno=751855
-   - 코스피 , 개인 매수세에 5,200선 회복…코스닥도 3%대 급등 https://www.goodnews1.com/news/articleView.html?idxno=468095
-6. **스텔스 증세** (언론사 11곳)
-   - 李 “스텔스 증세로 가벼워진 유리지갑, 더 방치 못 해”…소득세 물가 ... https://www.ddaily.co.kr/page/view/2026122918051116828
-   - 李대통령 “‘스텔스 증세’ 방치 못해…세종 제2집무실도 속도” https://www.dt.co.kr/article/12103074?ref=naver
-   - [속보] 李대통령 “직장인 유리지갑 ‘스텔스 증세’로 가벼워지는 것 ... https://www.seoul.co.kr/news/politics/president/2026/12/29/20261229500226?wlog_tag3=naver
-7. **철도** (언론사 21곳)
-   - 고속 철도 세종 연결선, 제5차 국가 철도 망 구축계획 최종 반영 http://www.cctimes.kr/news/articleView.html?idxno=944697
-   - 올해 개통한다더니···수도권 철도 줄줄이 해 넘겨 https://www.sisajournal-e.com/news/articleView.html?idxno=426088
-   - 인천1호선 검단연장선 안착, 인천도시 철도 연간 이용객 2억명 돌파 http://www.incheonin.com/news/articleView.html?idxno=123380
-8. **국민연금** (언론사 15곳)
-   - [새얼굴]신수호 국민연금 공단 춘천지사장 https://www.kwnews.co.kr/article/20261229501668
-   - 국민연금 공단 'NPS 햇빛발전소' 준공…KB금융 3억 지원 https://www.newsian.co.kr/news/articleView.html?idxno=104094
-   - [은행브리핑] KB금융, 국민연금 공단 태양광 발전소 건립에 3억원 지원 외 https://www.seoulfn.com/news/articleView.html?idxno=647170
-9. **반영** (언론사 17곳)
-   - 소득세는 물가 반영…상속세 공제는 30년째 제자리 https://www.asiatoday.co.kr/kn/view.php?key=20261229010011450
-   - 고속 철도 세종 연결선, 제5차 국가 철도 망 구축계획 최종 반영 http://www.cctimes.kr/news/articleView.html?idxno=944697
-   - 위례과천선, 이제 사업자 선정 단계로… 과천시 "원하는 역 반드시 반영... https://gg.newdaily.co.kr/site/data/html/2026/12/29/2026122950341.html
+   - 경기광주역에 ‘수도권 최대’ 600면 환승주차장 들어선다…GTX-D도 반영 https://www.kyeonggi.com/article/20261229580552
+   - [파발마] 제407호. 2026년 철도 10대 뉴스 https://www.redaily.co.kr/news/articleView.html?idxno=18693
+   - 차량 입환 작업자 또 참변…노후 고속鐵 개량 '청신호' [ 철도 10대 이슈... https://www.redaily.co.kr/news/articleView.html?idxno=18686
+2. **부동산 호재** (언론사 16곳)
+   - 센텀시티·동래 생활권 품은 입지… 대규모 산단 개발 호재 도 https://www.fnnews.com/news/202612291855426143
+   - 강원도 ‘AI데이터센터 착공 ·농어촌기본소득 확대’ 올 최대 성과 https://www.newsis.com/view/NISX20261229_0003928347
+   - 국토부, 재개발 ·재건축 15곳서 위반 244건 적발…38건 수사의뢰 http://www.srtimes.kr/news/articleView.html?idxno=221599
+3. **월급·생활 속 경제** (언론사 47곳)
+   - 경북 2027 농축산유통 예산 1조 1,568억…직불· 수당 세 사업이 45.2% https://www.globalepic.co.kr/view.php?ud=202612291903413616edd3001b09_29
+   - 국립광주과학관 2026년도 임금 협약 체결 http://www.jndn.com/article.php?aid=1798538376445826011
+   - 근로자 稅 부담 낮춘다… 연봉 5000만원 年 최대 19만원 절세 https://www.kmib.co.kr/article/20261229501745
+4. **스텔스 증세** (언론사 14곳)
+   - 직장인 '스텔스 증세' 막는다…소득세 물가 연동제 추진 http://www.4th.kr/news/articleView.html?idxno=2125168
+   - 스텔스 증세 막는다더니 ‘찔끔 감세’...연봉 5천만원, 연 19만원 절세 https://www.mk.co.kr/article/12245380
+   - 직장인 '스텔스 증세' 손본다...소득세 과표구간 조정 https://www.ytn.co.kr/_ln/0101_202612291822241580
+5. **철도** (언론사 22곳)
+   - [파발마] 제407호. 2026년 철도 10대 뉴스 https://www.redaily.co.kr/news/articleView.html?idxno=18693
+   - 차량 입환 작업자 또 참변…노후 고속鐵 개량 '청신호' [ 철도 10대 이슈... https://www.redaily.co.kr/news/articleView.html?idxno=18686
+   - 고속 철도 통합 '일사천리'… 5차 철도 망, 최초 사업만 49개 [ 철도 10대 이... https://www.redaily.co.kr/news/articleView.html?idxno=18684
+6. **코스피** (언론사 21곳)
+   - 코스피 1.93% 반등해 5천200선 회복…코스닥은 3.27% 급등 https://www.gokorea.kr/news/articleView.html?idxno=890902
+   - 개인이 끌어올린 코스피 , 외국인·기관이 끌어올린 코스닥…월말 네고 ... https://www.thepublic.kr/news/articleView.html?idxno=333715
+   - "올해 코스피 서 외인 48조 벌 때 개미 29조 손실" https://www.dailian.co.kr/news/view/1733438/?sc=Naver
+7. **직장인** (언론사 19곳)
+   - [청와대 키노트] 직장인 세금 부담 줄인다…'돌멩이'에 도움 청한 이 대... https://news.bbsi.co.kr/news/articleView.html?idxno=4127696
+   - 직장인 '스텔스 증세' 막는다…소득세 물가 연동제 추진 http://www.4th.kr/news/articleView.html?idxno=2125168
+   - [속보] 월급 안 올라도 통장에 찍히는 돈 늘어난다? 직장인 세금 얼마나... https://www.kyeonggi.com/article/20261229580522
+8. **소득세** (언론사 17곳)
+   - 직장인 '스텔스 증세' 막는다…소득세 물가 연동제 추진 http://www.4th.kr/news/articleView.html?idxno=2125168
+   - 이형일 부총리 " 물가 상승 에 따른 세 부담 완화"…소득세 과표 상향 추... https://www.newspim.com/news/view/20261229001168
+   - 직장인 稅부담 줄인다…소득세 물가 연동 추진 https://www.fnnews.com/news/202612291839403303
+9. **포천 철원** (언론사 8곳)
+   - 포천~철원 고속도로 예타 통과…포천 남북 균형발전 새 전기 https://www.kyeonggi.com/article/20261229580538
+   - 포천~철원 고속도로 예타 통과…접경지 교통망 숨통 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750956&ref=A
+   - 포천~철원 고속도로 예타 통과… 90분 걸리던 길 15분으로 https://www.fnnews.com/news/202612291900090889
 
 ## 신청 마감 임박
 - “언젠가 배우고 싶었던 꿈, 이제는 현실로”...대구 평생교육이 시민의... (마감 2026-12-31) https://www.pressian.com/pages/articles/2026122913403853154?utm_source=naver&utm_medium=search
@@ -47,36 +47,35 @@
 - [완주·남원·순창·장수 24시] 완주군, 2026년 거침없는 대도약 '전북 4... (마감 2027-01-22) https://www.sisajournal.com/news/articleView.html?idxno=399090
 - [인천 24시] 인천시 '오메가 추적징수반' 올해 110억 징수 (마감 2027-01-29) https://www.sisajournal.com/news/articleView.html?idxno=398975
 - 시교육청, 교육급여 수급 미 신청 자 방문 신청 지원 (마감 2027-02-28) http://www.ujeil.com/news/articleView.html?idxno=397637
-- 과천시, 위례과천선 정거장 3곳 반영 (마감 2027-04-27) https://www.sentv.co.kr/article/view/sentv202612290067
 
 ## 최근 24시간 소식
-- "농산물값 불안 풀 근본 해법은 농협 중심의 산지 조직화 강화" [새해 농... (fnnews.com) https://www.fnnews.com/news/202612291807541148
-- 4월부터 쌓인 '실망 여론'…曺 탄핵으로 폭발 (hankyung.com) https://www.hankyung.com/article/2026122992271
-- 고양특례시 주교동 신청사 건립사업, 경기도 지방재정 투자심사 통과 (hbnpress.com) https://hbnpress.com/news/view/1065600137113393
-- 경기도의회 국민의힘, 조희대 대법원장 탄핵철회 촉구 성명 “다수 의석... (hbnpress.com) https://hbnpress.com/news/view/1065599800619223
-- 배당락 딛고 하루 만에 반등… 코스피 5200선 회복 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355675?division=NAVER
-- 쿠바 공습에 7조 배당까지…연말 환율 어디로 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355676?division=NAVER
-- 연금 개혁·정년연장 반기 든 2030, 선거 변수 되나 (hankyung.com) https://www.hankyung.com/article/2026122992241
-- 강원도, 2026년 주요성과 발표…AI 데이터센터 착공·SOC 확충 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3795836
-- 포천~철원 고속도로 예타 통과…철원~수도권 이동시간 15분으로 단축 (kukinews.com) https://www.kukinews.com/article/view/kuk202612290194?mtm_campaign=naver
-- "1.5억 반납해도 괜찮아"…주택연금 해지 '역대 최대' (hankyung.com) https://www.hankyung.com/article/2026122991391
-- 日 정부 올해만 27조엔 썼는데…끝 안보이는 엔저 (sedaily.com) https://www.sedaily.com/article/20132318?ref=naver
-- 공사비 37% 올라도 검증 안 해... 정비사업장 15곳서 위반 244건 적발 (segyebiz.com) http://www.segyebiz.com/newsView/20261229515843?OutUrl=naver
-- 李 “스텔스 증세로 가벼워진 유리지갑, 더 방치 못 해”…소득세 물가 ... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122918051116828
-- 소득세는 물가 반영…상속세 공제는 30년째 제자리 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261229010011450
-- 李대통령 “‘스텔스 증세’ 방치 못해…세종 제2집무실도 속도” (dt.co.kr) https://www.dt.co.kr/article/12103074?ref=naver
-- 쿠바 공습에 방산주 담았다간… [한경 프리미엄9 TODAY] (hankyung.com) https://www.hankyung.com/article/2026122991401
-- 이원택, AI·로봇 등 전북 미래 10년 성장 청사진 제시 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122918014537103
-- 성복임 경기도의원, 신분당선 군포 연장사업 추진 속도 강조 (srtimes.kr) http://www.srtimes.kr/news/articleView.html?idxno=221590
-- 포천-철원·창원-진영 고속도로 사업 예타 통과 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4127789
-- [오늘 뭐했니?] 카카오 (financialreview.co.kr) http://www.financialreview.co.kr/news/articleView.html?idxno=47594
-- [새얼굴]신수호 국민연금 공단 춘천지사장 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261229501668
-- 내년 직장인 세금, 연봉 8,500만원 최대 55만원↓ (kwnews.co.kr) https://www.kwnews.co.kr/article/20261229501655
-- "'주 15시간' 벽 허무는 고용보험" 29일 정부, 국무회의서 개정안 의결…... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=522135
-- [속보] 李대통령 “직장인 유리지갑 ‘스텔스 증세’로 가벼워지는 것 ... (seoul.co.kr) https://www.seoul.co.kr/news/politics/president/2026/12/29/20261229500226?wlog_tag3=naver
-- [마감시황] 코스피 , 급락 하루 만에 1.93% 반등···배당락일에도 5238선... (polinews.co.kr) https://www.polinews.co.kr/news/articleView.html?idxno=751855
-- 국민연금 공단 'NPS 햇빛발전소' 준공…KB금융 3억 지원 (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=104094
-- 고속 철도 세종 연결선, 제5차 국가 철도 망 구축계획 최종 반영 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=944697
-- 수도권 서남부 교통 허브로… 광명의 미래가 달라진다 (cwn.kr) https://www.cwn.kr/news/articleView.html?idxno=65341
-- [신년사] 윤병태 나주시장 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=908480
-- [전망] 2027년 보험업, '손해율은 좋아졌는데' 본업은 여전히 흔들린다 (polinews.co.kr) https://www.polinews.co.kr/news/articleView.html?idxno=751887
+- 청년 예비농업인 1150명 선발...최대 8개월 현장실습 지원 (agrinet.co.kr) https://www.agrinet.co.kr/news/articleView.html?idxno=410038
+- 국민 58% 북한에 비우호적…역대 최고 (hani.co.kr) https://www.hani.co.kr/arti/culture/culture_general/1294238.html
+- 경기광주역에 ‘수도권 최대’ 600면 환승주차장 들어선다…GTX-D도 반영 (kyeonggi.com) https://www.kyeonggi.com/article/20261229580552
+- 키트루다 투여 30분→1분 … 국내 암환자도 알테오젠 기술 혜택 본다 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950356.html
+- "배당 늘고 주가 뛰었는데"...맵스리얼티 '저평가 논란' 이유는 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=05188966645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [파발마] 제407호. 2026년 철도 10대 뉴스 (redaily.co.kr) https://www.redaily.co.kr/news/articleView.html?idxno=18693
+- 오산시, 민생경제 정책 우수 평가로 특교세 1억 5000만 원 확보 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=899512
+- 천원의 아침밥, 대한민국 청년정책 어워즈 최우수상 (agrinet.co.kr) https://www.agrinet.co.kr/news/articleView.html?idxno=410041
+- DB손보 최대주주 측 지분율 30% 돌파…DB Inc.는 지분 매각 (fins.co.kr) http://www.fins.co.kr/news/articleView.html?idxno=111175
+- 수원특례시, 광역철도 망 확충부터 생활밀착형 행정까지 성과 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=899509
+- 차량 입환 작업자 또 참변…노후 고속鐵 개량 '청신호' [ 철도 10대 이슈... (redaily.co.kr) https://www.redaily.co.kr/news/articleView.html?idxno=18686
+- 고속 철도 통합 '일사천리'… 5차 철도 망, 최초 사업만 49개 [ 철도 10대 이... (redaily.co.kr) https://www.redaily.co.kr/news/articleView.html?idxno=18684
+- 서소문고가 붕괴 원인은 노후 강선·시공 변경…해체공사 관리 강화 (redaily.co.kr) https://www.redaily.co.kr/news/articleView.html?idxno=18688
+- "2030 음성시 건설"…음성군, 새해 조직개편 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6628714?utm_source=naver&utm_medium=article&utm_campaign=20261229190518
+- 포천~철원 고속도로 예타 통과…포천 남북 균형발전 새 전기 (kyeonggi.com) https://www.kyeonggi.com/article/20261229580538
+- 복지용 현미 공급, 1월부터 전국 확대 (agrinet.co.kr) https://www.agrinet.co.kr/news/articleView.html?idxno=410040
+- LCK 합의 시한 앞둔 디플러스 기아, 3년 파트너십 발표·회계 채용 공고 (inven.co.kr) https://www.inven.co.kr/webzine/news/?news=325016
+- 포천~철원 고속도로 예타 통과…접경지 교통망 숨통 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750956&ref=A
+- 태안군, 민선 9기 첫 조직개편…3국 1단 체제·정원 38명 증원 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3795883
+- [의정톡톡] 경기도의회 김영희 의원 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045595
+- 경남 도내 사립유치원 회계 부실 적발 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1558655
+- 2027년 9급 공무원 초임, 월 300만원 넘는다 [뉴스 투데이] (segye.com) https://www.segye.com/newsView/20261229514771?OutUrl=naver
+- 포천~철원 고속도로 예타 통과… 90분 걸리던 길 15분으로 (fnnews.com) https://www.fnnews.com/news/202612291900090889
+- 與, '국회 제2차 공공기관 이전 지원 특별위원회' 구성 제안 (goodkyung.com) https://www.goodkyung.com/news/articleView.html?idxno=294959
+- 코스피 1.93% 반등해 5천200선 회복…코스닥은 3.27% 급등 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=890902
+- [청와대 키노트] 직장인 세금 부담 줄인다…'돌멩이'에 도움 청한 이 대... (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4127696
+- LG CNS, 추가 사이버 침해 발생…인사시스템 해킹으로 고객사 임직원 정... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634188
+- [기획] “비정상의 정상화”… 반등 열쇠는 외국인·반도체·美 금리 (dt.co.kr) https://www.dt.co.kr/article/12103090?ref=naver
+- 철도 망 확충에 역대 최대 230.5조…GTX-D·E·F에 21.6조 투입 (seoul.co.kr) https://www.seoul.co.kr/news/economy/2026/12/29/20261229500234?wlog_tag3=naver
+- 부·울·경 올해의 10대 뉴스 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261230.22009009752

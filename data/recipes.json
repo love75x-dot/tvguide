@@ -1,13 +1,45 @@
 {
- "updated": "2026-12-29T18:08:49.375771+09:00",
- "ended": [],
+ "updated": "2026-12-29T19:11:00.528262+09:00",
+ "ended": [
+  "6시 내고향",
+  "생방송 투데이",
+  "오늘N"
+ ],
  "articles": [
+  {
+   "title": "' 생방송 투데이 ' 동죽 칼국수·태국 뿌팟퐁커리 맛집 오늘 소개…어떤 ...",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639848",
+   "t": "2026-12-29T17:56:00+09:00",
+   "show": "생방송 투데이",
+   "by": "cbci.co.kr"
+  },
+  {
+   "title": "' 생방송 투데이 ' 쌍리단길 굴보쌈 칼국수 맛집",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612290141",
+   "t": "2026-12-29T17:06:00+09:00",
+   "show": "생방송 투데이",
+   "by": "bntnews.co.kr"
+  },
+  {
+   "title": "' 6시 내고향 ' 경기 여주 가지 농가, 다양한 요리 에 활용되는 건강 먹거...",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=574100",
+   "t": "2026-12-29T16:58:00+09:00",
+   "show": "6시 내고향",
+   "by": "joongangenews.com"
+  },
   {
    "title": "'신인감독 김연경2'·'유퀴즈'·'흑백 요리 사2', 2026년 채널별 화제성 대...",
    "link": "https://www.slist.kr/news/articleView.html?idxno=793410",
    "t": "2026-12-29T16:42:00+09:00",
    "show": "흑백요리사",
    "by": "slist.kr"
+  },
+  {
+   "title": "' 오늘N ' 한상 잘 차렸습니다, 어머니의 손맛을 이어가는 통일촌 요리 고...",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=574053",
+   "t": "2026-12-29T15:26:00+09:00",
+   "show": "오늘N",
+   "by": "joongangenews.com"
   },
   {
    "title": "사과 영상 올린 안성재, 곧장 ‘흑백 요리 사3’ 출격…여론은 여전히 ‘...",
@@ -36,6 +68,13 @@
    "t": "2026-12-29T07:02:00+09:00",
    "show": null,
    "by": "ajunews.com"
+  },
+  {
+   "title": "오늘N 맛집 소개, 포항 구룡포시장 겨울 해산물과 철판 낙지볶음…주요...",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639605",
+   "t": "2026-12-28T18:10:00+09:00",
+   "show": "오늘N",
+   "by": "cbci.co.kr"
   },
   {
    "title": "아이유, 6집 타이틀곡 '굿 걸 레시피 ' MV 티저 공개 ... 통조림 광고 패러...",
@@ -150,6 +189,46 @@
    "link": "https://www.insight.co.kr/news/587725",
    "title": "아이유, 6집 타이틀곡 '굿 걸 레시피 ' MV 티저 공개 ... 통조림 광고 패러...",
    "t": "2026-12-28T17:40:00+09:00"
+  },
+  {
+   "name": "칼국수",
+   "count": 2,
+   "shows": [
+    "생방송 투데이"
+   ],
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639848",
+   "title": "' 생방송 투데이 ' 동죽 칼국수·태국 뿌팟퐁커리 맛집 오늘 소개…어떤 ...",
+   "t": "2026-12-29T17:56:00+09:00"
+  },
+  {
+   "name": "낙지볶음",
+   "count": 1,
+   "shows": [
+    "오늘N"
+   ],
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639605",
+   "title": "오늘N 맛집 소개, 포항 구룡포시장 겨울 해산물과 철판 낙지볶음…주요...",
+   "t": "2026-12-28T18:10:00+09:00"
+  },
+  {
+   "name": "굴보쌈",
+   "count": 1,
+   "shows": [
+    "생방송 투데이"
+   ],
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612290141",
+   "title": "' 생방송 투데이 ' 쌍리단길 굴보쌈 칼국수 맛집",
+   "t": "2026-12-29T17:06:00+09:00"
+  },
+  {
+   "name": "동죽",
+   "count": 1,
+   "shows": [
+    "생방송 투데이"
+   ],
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639848",
+   "title": "' 생방송 투데이 ' 동죽 칼국수·태국 뿌팟퐁커리 맛집 오늘 소개…어떤 ...",
+   "t": "2026-12-29T17:56:00+09:00"
   }
  ]
 }

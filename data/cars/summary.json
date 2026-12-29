@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-29T18:08:49.375771+09:00",
+ "updated": "2026-12-29T19:11:00.528262+09:00",
  "hot": [
-  {
-   "name": "투싼",
-   "count": 9,
-   "prev": 1,
-   "rise": 2,
-   "moto": false,
-   "why": []
-  },
   {
    "name": "필랑트",
    "count": 8,
@@ -24,6 +16,14 @@
    "count": 8,
    "prev": 0,
    "rise": 0,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "투싼",
+   "count": 7,
+   "prev": 1,
+   "rise": 2,
    "moto": false,
    "why": []
   },
@@ -68,13 +68,11 @@
   },
   {
    "name": "PV5",
-   "count": 4,
-   "prev": 15,
+   "count": 3,
+   "prev": 16,
    "rise": -19,
    "moto": false,
-   "why": [
-    "판매 1위"
-   ]
+   "why": []
   },
   {
    "name": "GV70",

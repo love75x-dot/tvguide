@@ -1,14 +1,13 @@
 {
- "updated": "2026-12-30T06:10:57.915999+09:00",
+ "updated": "2026-12-30T07:10:52.241097+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 94,
+   "count": 91,
    "angles": [
     "에 좋은",
-    "효능",
-    "먹는 법"
+    "효능"
    ],
    "items": [
     {
@@ -46,7 +45,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 27,
+   "count": 26,
    "angles": [],
    "items": [
     {
@@ -287,6 +286,47 @@
    ]
   },
   {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 6,
+   "angles": [
+    "먹는 법",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "hy, 유산균 국산화 50년…\"다음 50년은 건강노화 분야 선도\"",
+     "link": "https://www.jasm.co.kr/news/view/329435/?sc=Naver",
+     "t": "2026-12-30T06:44:00+09:00",
+     "by": "jasm.co.kr"
+    },
+    {
+     "title": "아기 유산균 전문 포베라, 2026년 제31회 한국유통대상 ‘온라인 부문’...",
+     "link": "https://www.joongang.co.kr/article/25491643",
+     "t": "2026-12-29T14:45:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "유산균만 먹으면 될까… 내 몸속 작은 생태계 '장내 미생물'",
+     "link": "https://www.joongboo.com/news/articleView.html?idxno=363746420",
+     "t": "2026-12-29T11:08:00+09:00",
+     "by": "joongboo.com"
+    },
+    {
+     "title": "아기 유산균 전문 포베라, 제품 경쟁력·유통망 확대 성과로 한국유통대...",
+     "link": "https://www.gosiweek.com/article/1065578618531691",
+     "t": "2026-12-29T11:06:00+09:00",
+     "by": "gosiweek.com"
+    },
+    {
+     "title": "아기 유산균 전문 '포베라', 한국유통대상 수상···영유아 건강기능 식...",
+     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57916",
+     "t": "2026-12-29T09:54:00+09:00",
+     "by": "enetnews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "치매",
    "kind": "질환·증상",
    "count": 6,
@@ -361,6 +401,46 @@
      "link": "https://www.dkilbo.com/news/articleView.html?idxno=565970",
      "t": "2026-12-27T17:20:00+09:00",
      "by": "dkilbo.com"
+    }
+   ]
+  },
+  {
+   "name": "골다공증",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "\"골다공증 위험 가른 요소는?\"... 초경 늦고 폐경 빠른 여성, 골다공증 ...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72130",
+     "t": "2026-12-30T07:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "골다공증, 평생 내 뼈를 지키는 치료와 관리법 / 서울아산병원 내분비내...",
+     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98699",
+     "t": "2026-12-29T12:14:00+09:00",
+     "by": "aftertherain.kr"
+    },
+    {
+     "title": "\"골다공증 있는데, 운동 해도 될까?\"… 물리치료사가 알려주는 안전한 운...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72041",
+     "t": "2026-12-28T20:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "초경 늦고 폐경 빠르면 '골다공증' 위험…가임 기간 40년 이상 땐 18%↓",
+     "link": "https://www.sportschosun.com/life/2026-12-28/202612280100158230011856",
+     "t": "2026-12-28T07:19:00+09:00",
+     "by": "sportschosun.com"
+    },
+    {
+     "title": "고관절 골절 후 1년 내 사망 위험 9.41배…골다공증 관리 중요?",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217367",
+     "t": "2026-12-27T21:04:00+09:00",
+     "by": "thefirstmedia.net"
     }
    ]
   },
@@ -525,50 +605,9 @@
    ]
   },
   {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 5,
-   "angles": [
-    "먹는 법",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "아기 유산균 전문 포베라, 2026년 제31회 한국유통대상 ‘온라인 부문’...",
-     "link": "https://www.joongang.co.kr/article/25491643",
-     "t": "2026-12-29T14:45:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "유산균만 먹으면 될까… 내 몸속 작은 생태계 '장내 미생물'",
-     "link": "https://www.joongboo.com/news/articleView.html?idxno=363746420",
-     "t": "2026-12-29T11:08:00+09:00",
-     "by": "joongboo.com"
-    },
-    {
-     "title": "아기 유산균 전문 포베라, 제품 경쟁력·유통망 확대 성과로 한국유통대...",
-     "link": "https://www.gosiweek.com/article/1065578618531691",
-     "t": "2026-12-29T11:06:00+09:00",
-     "by": "gosiweek.com"
-    },
-    {
-     "title": "아기 유산균 전문 '포베라', 한국유통대상 수상···영유아 건강기능 식...",
-     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57916",
-     "t": "2026-12-29T09:54:00+09:00",
-     "by": "enetnews.co.kr"
-    },
-    {
-     "title": "새해 유산균 매일 먹었다면 이미 늦었다…FDA가 승인한 효능 은 '0'이었다",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855682",
-     "t": "2026-12-28T10:12:00+09:00",
-     "by": "jemin.com"
-    }
-   ]
-  },
-  {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 4,
+   "count": 3,
    "angles": [
     "부작용",
     "먹는 법",
@@ -592,46 +631,6 @@
      "link": "https://sports.donga.com/region/article/all/20261228/135275514/1",
      "t": "2026-12-28T12:48:00+09:00",
      "by": "sports.donga.com"
-    },
-    {
-     "title": "[건강꿀팁] 감기와 독감 의 차이와 증상 , '병원'에 가야 하는 기준 7가지",
-     "link": "https://www.wikitree.co.kr/articles/1186658",
-     "t": "2026-12-27T07:10:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "골다공증",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "골다공증, 평생 내 뼈를 지키는 치료와 관리법 / 서울아산병원 내분비내...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98699",
-     "t": "2026-12-29T12:14:00+09:00",
-     "by": "aftertherain.kr"
-    },
-    {
-     "title": "\"골다공증 있는데, 운동 해도 될까?\"… 물리치료사가 알려주는 안전한 운...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72041",
-     "t": "2026-12-28T20:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "초경 늦고 폐경 빠르면 '골다공증' 위험…가임 기간 40년 이상 땐 18%↓",
-     "link": "https://www.sportschosun.com/life/2026-12-28/202612280100158230011856",
-     "t": "2026-12-28T07:19:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "고관절 골절 후 1년 내 사망 위험 9.41배…골다공증 관리 중요?",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217367",
-     "t": "2026-12-27T21:04:00+09:00",
-     "by": "thefirstmedia.net"
     }
    ]
   },

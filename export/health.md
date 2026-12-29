@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-30 02:08 (한국 시간)
+갱신: 2026-12-30 03:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 94건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법, 부작용
 - **독감** (질환·증상, 기사 27건)
@@ -18,6 +18,8 @@
 - **감기** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 식물성 식단, 식품 구성별 혈중 대사물질 차이 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=433344
+- 50세 문정희, 선명한 등 근육 '눈길'…10년째 지켜온 운동 습관 (newsis.com) https://www.newsis.com/view/NISX20261229_0003926949
 - 강추위에 독감 유행까지 겹친 올해 연말, 꼭 챙겨야 할 영양소는?···겨... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612300209003?pt=nv
 - 연말연시 과음에 '휴일 심장 증후군' 주의…젊은 층도 심방세동 위험 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217612
 - "방광 과팽창 예방 기술 기대"…건국대병원 김아람 교수팀, 부착형 패치... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217613
@@ -46,5 +48,3 @@
 - 해돋이 인파 몰릴 새해 첫날 강추위…한랭 질환 자 속출 우려 (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5238925
 - 동네 약국부터 종합병원까지…민·관 손잡고 자살 예방 망 넓힌다 (news1.kr) https://www.news1.kr/bio/welfare-medical/6402264
 - [어제보다 행복하기] 규칙적인 운동 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3461736
-- 무엇을, 어떻게, 얼마나 먹을까…맞춤형 건강 식단 21종 나왔다 (fntimes.com) https://www.fntimes.com/html/view.php?ud=202612291834347929dd55077bc2_18
-- 암 사망률 선진국 중 최저…5년 생존율 74.4%로 높아져 (fntimes.com) https://www.fntimes.com/html/view.php?ud=202612291809076061dd55077bc2_18

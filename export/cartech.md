@@ -1,14 +1,14 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-30 02:08 (한국 시간)
+갱신: 2026-12-30 03:10 (한국 시간)
 ## 지금 자동차 이슈
-1. **자율주행** (언론사 40곳)
+1. **자율주행** (언론사 39곳)
    - 美 플러스 AI, T2와 손잡고 일본에 레벨 4 자율주행 트럭 도입 https://www.irobotnews.com/news/articleView.html?idxno=50343
    - 서보스타, 국제 디지털 규범과 AI 자율주행 융합한 차세대 운송로봇 개... https://www.hankookilbo.com/news/article/A2026122918230001765?did=NA
    - 국토교통부, 내년 자율주행 실증도시 최대 6곳으로 확대 https://www.klnews.co.kr/news/articleView.html?idxno=324320
 2. **로봇** (언론사 28곳)
+   - 이카리스크 랩스, 로봇·드론용 저전력 피지컬 AI 반도체 개발 https://www.irobotnews.com/news/articleView.html?idxno=50344
    - 中 '청소 로봇' 국가 표준 발표..."성능 평가 기준 통일" https://www.irobotnews.com/news/articleView.html?idxno=50339
    - 국제 안전표준 없는 ‘휴머노이드 로봇’…정부, ‘안전가이드’ 선제... https://www.busan.com/view/busan/view.php?code=2026122906090408735
-   - 강서구, 전국 최초 ‘인공지능 제설 로봇’[서울25] https://www.khan.co.kr/article/202612292048025
 3. **동남권 성장** (언론사 14곳)
    - "내년 동남권 경제 2.7% 성장 전망… 조선·기계 중심 회복" https://www.fnnews.com/news/202612291916539883
    - BNK금융 "내년 동남권 경제 2.7% 성장 전망…전국 수준 하회" http://www.whitepaper.co.kr/news/articleView.html?idxno=270167
@@ -21,10 +21,10 @@
    - 볼보, 전기 플래그십 ES90 스탠다드 서스펜션 출시⋯7673만원부터 https://www.autodaily.co.kr/news/articleView.html?idxno=603281
    - 볼보 ES90, 에어 서스펜션 빼고 가격↓ https://www.donga.com/news/Economy/article/all/20261229/135287282/2
    - 볼보자동차코리아, 'ES90 스탠다드 서스펜션 모델' 출시 https://weekly.hankooki.com/news/articleView.html?idxno=7201119
-6. **사륜구동** (언론사 14곳)
-   - "눈길 안전할 줄" 믿었다가 날벼락…사륜구동 뜻밖 결과 https://news.sbs.co.kr/news/endPage.do?news_id=N1008915174&plink=ORI&cooper=NAVER
-   - 눈길에 강하다던 사륜구동의 역설…미끄럼사고 위험 28%↑ http://www.newsprime.co.kr/news/article.html?no=761188
-   - 삼성 화재 "사륜구동도 빙판길 제동 과신 금물"...11월 '빙판길' 관심도 ... https://www.thebigdata.co.kr/view.php?ud=202612291731341593d0a8833aad_23
+6. **반도체** (언론사 17곳)
+   - 이카리스크 랩스, 로봇·드론용 저전력 피지컬 AI 반도체 개발 https://www.irobotnews.com/news/articleView.html?idxno=50344
+   - BNK경영연구원, 내년 동남권 성장률 2.7% 전망...'반도체 낙수효과' 한계 http://www.bizwnews.com/news/articleView.html?idxno=156933
+   - [사설] 절박감 담긴 재계 신년사, 반도체 호황 이후 대비를 https://www.fnnews.com/news/202612291914135592
 
 ## 지금 화제인 차
 - **필랑트** 기사 8건 · 판매 1위
@@ -54,7 +54,7 @@
    - 법무부 출입국 홈페이지 해킹 ‥외국인 개인정보 39만8천건 유출 https://imnews.imbc.com/news/2026/society/article/10004047_36918.html
    - [김승주 교수 칼럼] AI 해킹, 공포를 조장할 때가 아니라 대비할 때다 https://www.dailysecu.com/news/articleView.html?idxno=210592
    - [내일을 열며] ‘오뚝이’ 필요한 AI 해킹 시대 https://www.kmib.co.kr/article/20261229501895
-2. **개인정보 유출** (언론사 27곳)
+2. **개인정보 유출** (언론사 26곳)
    - 법무부 해킹 …39만 8000건 개인정보 유출 https://www.topstarnews.net/news/articleView.html?idxno=16313170
    - 오뚜기, 콜센터 솔루션 운영 업체 서버 외부 침입으로 개인정보 유출 http://www.biztribune.co.kr/news/articleView.html?idxno=365279
    - 日 2026년 개인정보 유출 8.7억건… 2025년 18배 https://www.segye.com/newsView/20261229514642?OutUrl=naver
@@ -76,6 +76,7 @@
    - “일하는 방식 송두리째 바꿔야”… 삼성전자, 업무용 AI 에이전트 ‘스... https://biz.chosun.com/it-science/ict/2026/12/29/FN5BJC6JDZGTXEJPPKU3M7374U/?utm_source=naver&utm_medium=original&utm_campaign=biz
 
 ## 최근 자동차·오토바이 소식
+- 이카리스크 랩스, 로봇·드론용 저전력 피지컬 AI 반도체 개발 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50344
 - [초점] 에콰도르서 한국산 車 판매 115% 급증…中에 밀린 점유율 회복하... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122923275287089a1f309431_1
 - [초점] 美 사상 최대 무역적자, AI 탓만은 아니다…증가분 절반은 수출... (g-enews.com) https://www.g-enews.com/view.php?ud=2026122923104637299a1f309431_1
 - 美, 테슬라 문손잡이 조사 370만대로 확대…대규모 리콜 가능성 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122923083512829a1f309431_1
@@ -95,9 +96,12 @@
 - [동정] 김용갑 춘천시의원 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261229501143
 - 반덤핑 풍선효과에 中 증설 압박까지…K-철강 내년 실적도 '가시밭길' (tf.co.kr) https://news.tf.co.kr/read/economy/2406428.htm
 - "이차전지, 전기차 사업구조에서 ESS로 확장하는 전환기" (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=39039
-- [2026강원]미래 먹거리 찾는 영서권, 산업 구조 대전환 (lghellovision.net) http://news.lghellovision.net/news/articleView.html?idxno=567485
 
 ## 최근 IT 소식
+- 백신 상태까지 들여다본 '클로드'…앤트로픽, 정보 수집 인정 (itdaily.kr) https://www.itdaily.kr/news/articleView.html?idxno=244045
+- 솔라나 세이브, 2027년 1월 12일까지 빚 안 갚으면 담보 넉넉해도 포지션... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187505
+- 형을 집으로 데려오기 위한 열한 살 소년의 모험, '웨어 브라더스 고' 4... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229796
+- 이니시아(INIT), 레이어1 체인 닫는다…이더리움으로 1대1 이전 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856147
 - 올해 용달차가 가장 많이 향한 동네는 코엑스 있는 '삼성1동' (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376776
 - 갤럭시 버즈4 프로, 미국서 FDA 허가 보청기로…미디어용 켜면 UHQ 음질은... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187503
 - 법무부 출입국 홈페이지 해킹 ‥외국인 개인정보 39만8천건 유출 (imnews.imbc.com) https://imnews.imbc.com/news/2026/society/article/10004047_36918.html
@@ -114,7 +118,3 @@
 - 더 멀리 가는 것만이 정답은 아니다! 속도로 최고 점수에 도전하는 '오... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229794
 - LG디스플레이, 아이폰 에어 2 패널 연 300만 장 공급…삼성 단독설 뒤집... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187498
 - 구글 제미나이 4 코드 유출, 하이드로젠·카본 2종 사본 반출 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029925
-- 2026 전남광주 경제 10대 뉴스〉 반도체 ·해상풍력 뜨고 주택·석유화학... (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000100101
-- [2027 해외 유망주] 세레브라스 ② 오픈 AI 의존과 데이터센터 확보는 변... (newspim.com) https://www.newspim.com/news/view/20261230000032
-- [2027 해외 유망주] 세레브라스 ① 고속 추론 시장 급성장 수혜 기대 (newspim.com) https://www.newspim.com/news/view/20261230000031
-- 조선일보 선정 2026년 국제 10대 뉴스 (chosun.com) https://www.chosun.com/international/international_general/2026/12/30/H4VWBDLSIBECLAQDDVQVKZZUNA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news

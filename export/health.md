@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-29 21:08 (한국 시간)
+갱신: 2026-12-29 22:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 93건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법, 부작용
 - **독감** (질환·증상, 기사 26건)
@@ -10,14 +10,18 @@
 - **우울증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **고혈압** (질환·증상, 기사 5건)
+- **단백질** (영양제, 기사 5건)
 - **대상포진** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은
 - **면역력** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 먹는 법
 - **염증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 에 좋은
 - **유산균** (영양제, 기사 5건) · 많이 다룬 방향: 먹는 법, 효능
 - **감기** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **골다공증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- “고기 줄여도 단백질 걱정 없다”…혈관 건강 까지 챙기는 ‘이 음식 ’... (kormedi.com) https://kormedi.com/?p=2932370
+- 의료 AI 건강보험 정식등재 논의…임상 가치 반영한 적정 보상 주문 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=158920
+- 콜레스테롤 낮추는 올리브오일, 하루 얼마나 먹어야 할까? (lady.khan.co.kr) https://lady.khan.co.kr/khlady.html?mode=view&artid=202612292200001&code=9
+- 염증성 관절염 환자, 정맥에 '피떡' 잘 생겨… 일반인 대비 위험 2.28배 ... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72124
 - 장윤정 “건강검진서 혈당 이상”…저당 소스 챙기면서 ‘주 5일 술’ 괜... (kormedi.com) https://kormedi.com/?p=2933323
 - "김치에 설탕 넣는 건 좋은 방법 아냐"… 조우종도 "작품이다" 감탄한 이... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1757028
 - 임신성당뇨병환자, '붙이는 혈당 측정기' 쓰니 혈당 더 자주 확인 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103220
@@ -44,7 +48,3 @@
 - 대구의료원희망나눔봉사단,취약계층난방연료지원 사랑의연탄나눔운동 ... (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=566361
 - 강북삼성병원, 임신성 당뇨병 연속 혈당 측정기 임상시험 결과 발표 (medigatenews.com) https://www.medigatenews.com/news/1388706862
 - 앱클론, 혈액암 세포치료제 임상 성공 (hankyung.com) https://www.hankyung.com/article/2026122991941
-- 여러분에게 치유 음식 이란? (sjbnews.com) https://sjbnews.com/news/news.php?number=896586
-- 오페브·오크레부스 급여 확대…새해 치료 선택지 넓어진다 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425394
-- ﻿임신성 당뇨 산모, '붙이는 측정기' 만족도 증가 (dailymedi.com) https://www.dailymedi.com/news/news_view.php?wr_id=944139
-- 남원시바이오산업연구원, 시험·수출·창업 성과…경영평가 S등급 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=518932

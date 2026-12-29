@@ -1,154 +1,88 @@
 {
- "updated": "2026-12-29T21:08:40.295487+09:00",
+ "updated": "2026-12-29T22:08:38.999262+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 72,
+   "count": 77,
    "items": [
     {
-     "title": "국정원 “내년 AI 활용 해킹 확산…대규모 연쇄 피해 우려”",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751160&ref=A",
-     "t": "2026-12-29T20:49:00+09:00",
-     "by": "kbs.co.kr"
+     "title": "오뚜기 콜센터 서버 해킹 …이용자 개인정보 1621건 유출",
+     "link": "https://www.munhwa.com/article/11642105?ref=naver",
+     "t": "2026-12-29T22:03:00+09:00",
+     "by": "munhwa.com"
     },
     {
-     "title": "법무부 K-ETA·비자포털·하이코리아 잇단 해킹 …외국인 개인정보 39만8...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210591",
-     "t": "2026-12-29T20:30:00+09:00",
-     "by": "dailysecu.com"
+     "title": "콜센터 위탁업체 해킹 에 오뚜기·매일유업 등 고객 전화번호 유출",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=247446",
+     "t": "2026-12-29T21:58:00+09:00",
+     "by": "ngonews.kr"
     },
     {
-     "title": "의협 홈페이지 해킹 … 회원 개인정보 유출",
-     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2323974",
-     "t": "2026-12-29T20:28:00+09:00",
-     "by": "daejonilbo.com"
+     "title": "카카오클라우드 해킹 , 관리자 계정 탈취됐다 … 고객 비밀번호도 유출",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=249062",
+     "t": "2026-12-29T21:56:00+09:00",
+     "by": "safetimes.co.kr"
     },
     {
-     "title": "법무부 출입국 사이트 해킹 , 외국인 개인정보 39만 8000건 유출",
-     "link": "https://www.segye.com/newsView/20261229517472?OutUrl=naver",
-     "t": "2026-12-29T20:27:00+09:00",
-     "by": "segye.com"
+     "title": "靑 \"금융권 해킹 , 발생해도 금전 피해 없도록 할 것\"",
+     "link": "https://www.pressian.com/pages/articles/2026122916252068696?utm_source=naver&utm_medium=search",
+     "t": "2026-12-29T21:35:00+09:00",
+     "by": "pressian.com"
     },
     {
-     "title": "글로우픽, 기존 해킹 과 별개로 8만3858명 개인정보 추가 유출 …2021년부...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210590",
-     "t": "2026-12-29T20:26:00+09:00",
-     "by": "dailysecu.com"
+     "title": "의협·의료 플랫폼 3곳 해킹 회원 정보 유출 의료계 '비상'",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000100605",
+     "t": "2026-12-29T21:33:00+09:00",
+     "by": "jnilbo.com"
     }
    ]
   },
   {
    "name": "개인정보",
-   "count": 55,
+   "count": 57,
    "items": [
+    {
+     "title": "오뚜기, 콜센터 솔루션 운영 업체 서버 외부 침입으로 개인정보 유출",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365279",
+     "t": "2026-12-29T22:10:00+09:00",
+     "by": "biztribune.co.kr"
+    },
+    {
+     "title": "오뚜기 콜센터 서버 해킹 …이용자 개인정보 1621건 유출",
+     "link": "https://www.munhwa.com/article/11642105?ref=naver",
+     "t": "2026-12-29T22:03:00+09:00",
+     "by": "munhwa.com"
+    },
+    {
+     "title": "日 2026년 개인정보 유출 8.7억건… 2025년 18배",
+     "link": "https://www.segye.com/newsView/20261229514642?OutUrl=naver",
+     "t": "2026-12-29T21:52:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "클로드가 스파이웨어?…클로드, 무단 개인정보 수집 논란",
+     "link": "https://biz.sbs.co.kr/article_hub/20000355486?division=NAVER",
+     "t": "2026-12-29T21:30:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
     {
      "title": "법무부 K-ETA·비자포털·하이코리아 잇단 해킹 …외국인 개인정보 39만8...",
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210591",
      "t": "2026-12-29T20:30:00+09:00",
      "by": "dailysecu.com"
-    },
-    {
-     "title": "의협 홈페이지 해킹 … 회원 개인정보 유출",
-     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2323974",
-     "t": "2026-12-29T20:28:00+09:00",
-     "by": "daejonilbo.com"
-    },
-    {
-     "title": "법무부 출입국 사이트 해킹 , 외국인 개인정보 39만 8000건 유출",
-     "link": "https://www.segye.com/newsView/20261229517472?OutUrl=naver",
-     "t": "2026-12-29T20:27:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "글로우픽, 기존 해킹 과 별개로 8만3858명 개인정보 추가 유출 …2021년부...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210590",
-     "t": "2026-12-29T20:26:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "외국인 체류정보도 털렸다...출입국 홈페이지 개인정보 39만8000건 유출",
-     "link": "https://www.fnnews.com/news/202612292013033208",
-     "t": "2026-12-29T20:24:00+09:00",
-     "by": "fnnews.com"
-    }
-   ]
-  },
-  {
-   "name": "누적 취업자",
-   "count": 12,
-   "items": [
-    {
-     "title": "삼성 SSAFY 누적 취업자 1만명 돌파…AI 교육에 H200·클로드 코드 도입",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=574134",
-     "t": "2026-12-29T19:54:00+09:00",
-     "by": "joongangenews.com"
-    },
-    {
-     "title": "삼성전자, SSAFY 15기 수료… 누적 취업자 1만명 돌파",
-     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3176281",
-     "t": "2026-12-29T18:20:00+09:00",
-     "by": "ttlnews.com"
-    },
-    {
-     "title": "삼성청년SW·AI아카데미, 누적 취업자 1만600명…피지컬 AI 시대 실전형...",
-     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43459",
-     "t": "2026-12-29T18:12:00+09:00",
-     "by": "aitimes.kr"
-    },
-    {
-     "title": "삼성 SSAFY, 출범 8년 만에 누적 취업자 1만명 돌파… 피지컬 AI 교육 강...",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461716",
-     "t": "2026-12-29T18:10:00+09:00",
-     "by": "newscj.com"
-    },
-    {
-     "title": "삼성 청년SW·AI아카데미 15기 수료...누적 취업자 1만 명 돌파",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145839",
-     "t": "2026-12-29T17:30:00+09:00",
-     "by": "popcornnews.net"
-    }
-   ]
-  },
-  {
-   "name": "SSAFY",
-   "count": 18,
-   "items": [
-    {
-     "title": "삼성 SSAFY 누적 취업자 1만명 돌파…AI 교육에 H200·클로드 코드 도입",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=574134",
-     "t": "2026-12-29T19:54:00+09:00",
-     "by": "joongangenews.com"
-    },
-    {
-     "title": "삼성전자, SSAFY 15기 수료… 누적 취업자 1만명 돌파",
-     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3176281",
-     "t": "2026-12-29T18:20:00+09:00",
-     "by": "ttlnews.com"
-    },
-    {
-     "title": "삼성 SSAFY, 출범 8년 만에 누적 취업자 1만명 돌파… 피지컬 AI 교육 강...",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461716",
-     "t": "2026-12-29T18:10:00+09:00",
-     "by": "newscj.com"
-    },
-    {
-     "title": "삼성 SSAFY 15기 수료…누적 취업자 1만 명 돌파·누적 취업률 85%",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890892",
-     "t": "2026-12-29T17:28:00+09:00",
-     "by": "gokorea.kr"
-    },
-    {
-     "title": "삼성 SSAFY, 출범 8년 만에 누적 취업자 1만명 돌파... 취업률 85%",
-     "link": "https://www.meconomynews.com/news/articleView.html?idxno=205300",
-     "t": "2026-12-29T17:18:00+09:00",
-     "by": "meconomynews.com"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 20,
+   "count": 21,
    "items": [
+    {
+     "title": "센스톤, OT 보안 국제표준 인증 획득...\"국내 보안솔루션 최초\"",
+     "link": "https://zdnet.co.kr/view/?no=20261229221027",
+     "t": "2026-12-29T22:11:00+09:00",
+     "by": "zdnet.co.kr"
+    },
     {
      "title": "[이슈] 정부, 연말연시 사이버안보 특별 대응 가동…보안 특화 AI 모델 ...",
      "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751903",
@@ -172,18 +106,48 @@
      "link": "http://www.00news.co.kr/news/articleView.html?idxno=109152",
      "t": "2026-12-29T19:02:00+09:00",
      "by": "00news.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "삼성전자",
+   "count": 16,
+   "items": [
+    {
+     "title": "삼성전자, 첫 사무용 AI 에이전트 '스피카' 도입…업무 자동화 확대",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036528",
+     "t": "2026-12-29T21:16:00+09:00",
+     "by": "m-i.kr"
     },
     {
-     "title": "靑, 연말연시 사이버 보안 특별 대응…AI 기반 국가 방어망 강화",
-     "link": "https://www.viva100.com/article/20261229501164",
-     "t": "2026-12-29T18:52:00+09:00",
-     "by": "viva100.com"
+     "title": "“일하는 방식 송두리째 바꿔야”… 삼성전자, 업무용 AI 에이전트 ‘스...",
+     "link": "https://biz.chosun.com/it-science/ict/2026/12/29/FN5BJC6JDZGTXEJPPKU3M7374U/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-29T18:26:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "삼성전자, SSAFY 15기 수료… 누적 취업자 1만명 돌파",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3176281",
+     "t": "2026-12-29T18:20:00+09:00",
+     "by": "ttlnews.com"
+    },
+    {
+     "title": "이재용 삼성전자 회장, 구직자·직장인이 꼽은 '올해의 리더' 2년 연속 ...",
+     "link": "https://www.betanews.net/article/view/beta202612290164",
+     "t": "2026-12-29T18:20:00+09:00",
+     "by": "betanews.net"
+    },
+    {
+     "title": "삼성전자 DX, 사내 업무용 AI 에이전트 도입",
+     "link": "https://www.fnnews.com/news/202612291810219866",
+     "t": "2026-12-29T18:11:00+09:00",
+     "by": "fnnews.com"
     }
    ]
   },
   {
    "name": "카카오",
-   "count": 18,
+   "count": 17,
    "items": [
     {
      "title": "카카오, AI 비서 '하츠' 시범 서비스 개시...카톡 답장·송금까지 말 한...",
@@ -214,6 +178,42 @@
      "link": "https://www.kmib.co.kr/article/20261229501357",
      "t": "2026-12-29T18:49:00+09:00",
      "by": "kmib.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 16,
+   "items": [
+    {
+     "title": "中반도체 더 막는다더니…美,中 D램1위 블랙리스트서 뺀 이유",
+     "link": "https://www.hankyung.com/article/202612299456i",
+     "t": "2026-12-29T20:59:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "BNK경영연구원, 내년 동남권 성장률 2.7% 전망...'반도체 낙수효과' 한계",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156933",
+     "t": "2026-12-29T20:56:00+09:00",
+     "by": "bizwnews.com"
+    },
+    {
+     "title": "반도체 800조에 들썩인 전남광주 경제…지역경제 훈풍 불까",
+     "link": "https://www.nocutnews.co.kr/news/6628742?utm_source=naver&utm_medium=article&utm_campaign=20261229203719",
+     "t": "2026-12-29T20:38:00+09:00",
+     "by": "nocutnews.co.kr"
+    },
+    {
+     "title": "반도체 에 웃은 한국 경제…내년 '9천피' 재도전",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548721",
+     "t": "2026-12-29T19:56:00+09:00",
+     "by": "obsnews.co.kr"
+    },
+    {
+     "title": "미국 ' 반도체 수출 규제' 압박에도…\"중국, 美 대두 70만톤 이상 구매\"",
+     "link": "https://www.mt.co.kr/world/2026/12/29/2026122918072357987",
+     "t": "2026-12-29T19:35:00+09:00",
+     "by": "mt.co.kr"
     }
    ]
   }

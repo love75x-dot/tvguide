@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:08:40.295487+09:00",
+ "updated": "2026-12-29T22:08:38.999262+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -365,6 +365,44 @@
    ]
   },
   {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "“고기 줄여도 단백질 걱정 없다”…혈관 건강 까지 챙기는 ‘이 음식 ’...",
+     "link": "https://kormedi.com/?p=2932370",
+     "t": "2026-12-29T22:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "CJ웰케어, 식이섬유·단백질 담은 저당 웨하스 출시…간식 선택지 확대",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143311",
+     "t": "2026-12-29T10:38:00+09:00",
+     "by": "e-science.co.kr"
+    },
+    {
+     "title": "우울증 뇌, 단백질 '양' 아닌 '짝짓기'가 달랐다",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=100539",
+     "t": "2026-12-28T16:48:00+09:00",
+     "by": "eroun.net"
+    },
+    {
+     "title": "네츄럴코어, 26종 단백질 포트폴리오 공개",
+     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76415",
+     "t": "2026-12-28T16:02:00+09:00",
+     "by": "amnews.co.kr"
+    },
+    {
+     "title": "“단백질·탄수화물 한번에 챙긴다”… 강민경이 먹은 ‘세 가지 식품’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302066.html",
+     "t": "2026-12-27T08:01:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "대상포진",
    "kind": "질환·증상",
    "count": 5,
@@ -598,38 +636,6 @@
    ]
   },
   {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "CJ웰케어, 식이섬유·단백질 담은 저당 웨하스 출시…간식 선택지 확대",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143311",
-     "t": "2026-12-29T10:38:00+09:00",
-     "by": "e-science.co.kr"
-    },
-    {
-     "title": "우울증 뇌, 단백질 '양' 아닌 '짝짓기'가 달랐다",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=100539",
-     "t": "2026-12-28T16:48:00+09:00",
-     "by": "eroun.net"
-    },
-    {
-     "title": "네츄럴코어, 26종 단백질 포트폴리오 공개",
-     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76415",
-     "t": "2026-12-28T16:02:00+09:00",
-     "by": "amnews.co.kr"
-    },
-    {
-     "title": "“단백질·탄수화물 한번에 챙긴다”… 강민경이 먹은 ‘세 가지 식품’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302066.html",
-     "t": "2026-12-27T08:01:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 3,
@@ -682,6 +688,34 @@
      "link": "https://kormedi.com/?p=2931971",
      "t": "2026-12-27T10:02:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "콜레스테롤 낮추는 올리브오일, 하루 얼마나 먹어야 할까?",
+     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612292200001&code=9",
+     "t": "2026-12-29T22:00:00+09:00",
+     "by": "lady.khan.co.kr"
+    },
+    {
+     "title": "콜레스테롤 낮추는 최고의 향신료?…전문가들이 생강을 주목하는 이유",
+     "link": "https://kormedi.com/?p=2932210",
+     "t": "2026-12-28T09:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "[롱제비티] 허리둘레만 보면 놓치는 노년층 혈당 ·콜레스테롤",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262815",
+     "t": "2026-12-27T13:38:00+09:00",
+     "by": "womaneconomy.co.kr"
     }
    ]
   },
@@ -752,6 +786,29 @@
      "link": "https://www.sentv.co.kr/article/view/sentv202612280116",
      "t": "2026-12-28T14:46:00+09:00",
      "by": "sentv.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "관절염",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "염증성 관절염 환자, 정맥에 '피떡' 잘 생겨… 일반인 대비 위험 2.28배 ...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72124",
+     "t": "2026-12-29T22:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "늘어나는 퇴행성 관절염, 조기 진단과 예방 이 핵심",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=146079",
+     "t": "2026-12-29T09:08:00+09:00",
+     "by": "medisobizanews.com"
     }
    ]
   },
@@ -841,28 +898,6 @@
    ]
   },
   {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "콜레스테롤 낮추는 최고의 향신료?…전문가들이 생강을 주목하는 이유",
-     "link": "https://kormedi.com/?p=2932210",
-     "t": "2026-12-28T09:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "[롱제비티] 허리둘레만 보면 놓치는 노년층 혈당 ·콜레스테롤",
-     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262815",
-     "t": "2026-12-27T13:38:00+09:00",
-     "by": "womaneconomy.co.kr"
-    }
-   ]
-  },
-  {
    "name": "토마토",
    "kind": "식품·제철",
    "count": 2,
@@ -923,20 +958,6 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=01111926645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-27T06:10:00+09:00",
      "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "고구마",
-   "kind": "식품·제철",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "“고구마에 ‘이것’ 더하니 찰떡궁합”…혈당 덜 오르고 영양까지 챙긴...",
-     "link": "https://kormedi.com/?p=2930292",
-     "t": "2026-12-27T08:06:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   }

@@ -1,12 +1,12 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-29 21:08 (한국 시간)
+갱신: 2026-12-29 22:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 79건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
-- **김장** (계절 살림, 기사 35건)
-- **보일러** (계절 살림, 기사 29건) · 많이 다룬 방향: 절약, 방법
+- **김장** (계절 살림, 기사 36건)
+- **보일러** (계절 살림, 기사 30건) · 많이 다룬 방향: 절약, 방법
 - **관리비** (생활비·절약, 기사 14건)
+- **전기요금** (생활비·절약, 기사 14건) · 많이 다룬 방향: 절약
 - **가습기** (계절 살림, 기사 13건) · 많이 다룬 방향: 주의
-- **전기요금** (생활비·절약, 기사 13건) · 많이 다룬 방향: 절약
 - **결로** (청소·세탁, 기사 7건)
 - **정리** (정리·수납, 기사 6건) · 많이 다룬 방향: 방법
 - **생활비** (생활비·절약, 기사 4건) · 많이 다룬 방향: 추천
@@ -33,6 +33,13 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- [위키꿀팁] 울 니트 줄었을 때 세탁 하고 모양 잡는 법, '찬물'과 수건 6... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187481
+- 한겨울에도 예외 없다…밤잠 푹 자는 보일러 온도는? (lady.khan.co.kr) https://lady.khan.co.kr/khlady.html?mode=view&artid=202612292210001&code=14
+- 김정난, 첫 김장 배추 4포기 만에 방전…박미선 "우리 집은 100포기" 일침... (tenasia.co.kr) https://www.tenasia.co.kr/article/2026122993984
+- 신용보증기금, 대구 동구 취약계층 20가구에 연탄 6000장 기부 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=2026122911554823959817d053b9_7
+- 코레일 경북본부 봉사단, 취약계층 6가구에 연탄 3000장 전달 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3796015
+- 산업용 전기요금 타도시와 인하폭 차이 새 변수될까 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=589985
+- 가톨릭상지대학교, 2027학년도 정시모집 … “등록금 부담 줄이고 진로... (pressian.com) https://www.pressian.com/pages/articles/2026122921072243348?utm_source=naver&utm_medium=search
 - 바닥만 닦으면 끝? 새해 청소 때 점검할 곳 5 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72007
 - 감자칼은 '이렇게도' 써보세요…살림 고수들은 200% 활용합니다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184162
 - "김치에 설탕 넣는 건 좋은 방법 아냐"… 조우종도 "작품이다" 감탄한 이... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1757028
@@ -46,10 +53,3 @@
 - 대구의료원희망나눔봉사단,취약계층 난방 연료지원 사랑의연탄나눔운동 ... (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=566361
 - 신용보증기금, 대구 동구서 연탄 나눔…가구당 300장씩 지원 (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=103786
 - 전북혁신도시 이전 공공기관, 난방 취약계층에 온기 전한다 (sjbnews.com) https://sjbnews.com/news/news.php?number=896692
-- 따뜻한 겨울, 철저한 난방 용품 안전수칙 준수로 지키자 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=430461
-- 대구의료원 희망나눔봉사단, 취약계층 난방 비 지원 성금 500만원 기탁 (imaeil.com) https://www.imaeil.com/page/view/2026122918130072674
-- 함양 칠성면업사 임채장 대표, 지곡면 어려운 이웃에 목화솜 이불 기탁 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=502917
-- 신용보증기금, 난방 취약계층 대상 '사랑의 연탄배달' 봉사활동 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=762575
-- 평창군, 한파쉼터 운영실태 집중 점검…우체국 7곳도 운영 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3795813
-- 오늘N 맛집 소개, 통일촌 7가지 버섯 두부전골과 60년 씨간장 밥상…주... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=639850
-- 전기안전공사, 전북혁신도시 이전 기관과 85가구에 탄소매트 '쾌척' (e-platform.net) http://www.e-platform.net/news/articleView.html?idxno=108288

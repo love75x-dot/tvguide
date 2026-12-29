@@ -1,42 +1,42 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-30 04:10 (한국 시간)
+갱신: 2026-12-30 05:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 28곳)
-   - 양산선 ‘5년 지각’ 개통…공사비 5558억원서 7962억원으로↑ https://www.kukinews.com/article/view/kuk202612300003?mtm_campaign=naver
-   - 울산 광역 교통망 확충 7조5000억원 규모 국가계획 반영 https://www.ksilbo.co.kr/news/articleView.html?idxno=1076463
-   - 화성특례시 철도 사업 9개 국가계획안 반영…정명근 "사통팔달 철도 망, ... https://www.tournews21.com/news/articleView.html?idxno=151348
-2. **부동산 호재** (언론사 16곳)
+1. **도로·교통·철도 호재** (언론사 29곳)
+   - [사설] 양산선 개통·남해고속도로 확장, 부울경 함께 가는 길 https://www.busan.com/view/busan/view.php?code=2026122917510538645
+   - 정명근 화성시장, 경기남부 광역철도 착공·개통 앞당기기 총력 https://www.ajunews.com/view/20261229214756349
+   - 최북단 접경지 ‘포천~철원’ 고속도로 뚫린다 https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/30/20261230019007?wlog_tag3=naver
+2. **부동산 호재** (언론사 15곳)
+   - 수원시 정비사업 30곳 추진… 신탁방식 속도전에 주민 부담 해소 과제 https://www.thereport.co.kr/news/articleView.html?idxno=94834
+   - 종로 새해 조직개편… 정비사업과 신설 https://www.seoul.co.kr/news/publicnews/seoul_local/news_seoul/2026/12/30/20261230020001?wlog_tag3=naver
    - [ 재개발 ㆍ재건축 속도가 답이다] ⑤금천구, 주민이 끌고 행정이 밀고…... https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291446586560176
-   - [로컬이슈]원주 인구 1년새 3,121명 증가⋯ 신도시 쏠림에 균형성장은 숙... https://www.kwnews.co.kr/article/20261229501107
-   - 황희, 재건축 부담금 산정에 실거래가격지수 반영 법안 발의 https://www.sentv.co.kr/article/view/sentv202612290165
-3. **월급·생활 속 경제** (언론사 41곳)
+3. **월급·생활 속 경제** (언론사 37곳)
+   - 연봉 8500만원 직장인, 내년부터 세금 55만원 덜 낸다 https://www.seoul.co.kr/news/economy/2026/12/30/20261230002003?wlog_tag3=naver
+   - 4년만에 직장인 소득세 낮추기로… 연봉 8500만원때 55만원 덜낸다 https://www.donga.com/news/Economy/article/all/20261230/135287785/2
    - 월급 은 그대로인데 실수령액 늘어난다? 직장인 세금 최대 55만원 줄어 https://weekly.chosun.com/news/articleView.html?idxno=61194
-   - 호르무즈 주변서 선박 피격 급증…中 업체, 1회 위험 수당 3300만원 https://www.fnnews.com/news/202612300132063594
-   - 목포시, 내년부터 '참전유공자 배우자 수당 ' 지급 https://www.jnilbo.com/news/articleView.html?idxno=90000100403
-4. **철도** (언론사 23곳)
+4. **철도** (언론사 17곳)
    - 화성특례시 철도 사업 9개 국가계획안 반영…정명근 "사통팔달 철도 망, ... https://www.tournews21.com/news/articleView.html?idxno=151348
    - 국가 철도공단, 철도 안전망 더 촘촘하게, 지역 온기 더 따뜻하게 http://www.ccnnews.co.kr/news/articleView.html?idxno=420208
    - 경기도 철도 사업 44개 추진 속도·신규 29개 조기 착수 건의 https://www.newsclaim.co.kr/news/articleView.html?idxno=3089070
-5. **스텔스 증세** (언론사 10곳)
-   - [사설] 소득세 '스텔스 증세' 일부 개선…상속·증여세도 손봐야 https://www.hankyung.com/article/2026122992171
-   - 소득세 깎아줘도… 중산층 이상 월급쟁이는 여전히 ‘스텔스 증세’ https://www.chosun.com/economy/economy_general/2026/12/30/L3FG267CGJHJ5MEL2YSIAXS2ZA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - 월급쟁이 울리는 스텔스 증세, 찔끔 손질에 그쳤다 https://www.joongang.co.kr/article/25491818
-6. **소득세** (언론사 17곳)
-   - [사설] 소득세 '스텔스 증세' 일부 개선…상속·증여세도 손봐야 https://www.hankyung.com/article/2026122992171
-   - [사설] 소득세 과세표준 조정, 조세 형평성 확대로 가야 https://www.kmib.co.kr/article/20261229501684
-   - 연봉 8000만원 소득세, 10만원 줄어든다 https://www.chosun.com/economy/economy_general/2026/12/30/T37IHRXU2RAU7LV6XBLEGT2SSQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-7. **김연경** (언론사 16곳)
+5. **김연경** (언론사 16곳)
    - 김연경, 女 운동선수 최초 MBC 연예대상 '대상'…"말이 안 되는 순간"(종... https://www.newsis.com/view/NISX20261230_0003928491
    - "전현무 아닌 김연경이 대상"…기안84 예측 적중했다, 이유는 끝내 '함구... https://www.xportsnews.com/article/2233498
    - 김연경, 2026 MBC 방송연예대상 대상 https://www.topstarnews.net/news/articleView.html?idxno=16313191
-8. **포천 철원** (언론사 7곳)
+6. **포천 철원** (언론사 8곳)
+   - 최북단 접경지 ‘포천~철원’ 고속도로 뚫린다 https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/30/20261230019007?wlog_tag3=naver
    - 27년 숙원 '포천~철원 15분' 시대 온다 https://www.kado.net/news/articleView.html?idxno=2094603
    - [사설]포천~철원 고속도, 접경지 대변혁 서막 열어야 https://www.kwnews.co.kr/article/20261229501349
-   - ‘포천~철원 고속도로 ’ 예타 통과...접경지 교통혁명 신호탄 https://www.kwnews.co.kr/article/20261229501292
-9. **직장인** (언론사 12곳)
-   - 월급은 그대로인데 실수령액 늘어난다? 직장인 세금 최대 55만원 줄어 https://weekly.chosun.com/news/articleView.html?idxno=61194
-   - [사설] 직장인 줄고 프리랜서는 급증…청년 고용정책 다시 짜야 https://www.hankyung.com/article/2026122992181
-   - "연봉 8,500만원 직장인, 세금 최대 55만원 줄어든다" https://www.ikbc.co.kr/article/view/kbc202612290094
+7. **소득세** (언론사 14곳)
+   - 4년만에 직장인 소득세 낮추기로… 연봉 8500만원때 55만원 덜낸다 https://www.donga.com/news/Economy/article/all/20261230/135287785/2
+   - [사설] 소득세 '스텔스 증세' 일부 개선…상속·증여세도 손봐야 https://www.hankyung.com/article/2026122992171
+   - [사설] 소득세 과세표준 조정, 조세 형평성 확대로 가야 https://www.kmib.co.kr/article/20261229501684
+8. **스텔스 증세** (언론사 7곳)
+   - [사설] 소득세 '스텔스 증세' 일부 개선…상속·증여세도 손봐야 https://www.hankyung.com/article/2026122992171
+   - 소득세 깎아줘도… 중산층 이상 월급쟁이는 여전히 ‘스텔스 증세’ https://www.chosun.com/economy/economy_general/2026/12/30/L3FG267CGJHJ5MEL2YSIAXS2ZA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+   - 월급쟁이 울리는 스텔스 증세, 찔끔 손질에 그쳤다 https://www.joongang.co.kr/article/25491818
+9. **코스피** (언론사 11곳)
+   - 코스피 7764까지 올라야… 개인투자자 ‘본전’ 건진다 [경제 레이더] https://www.segye.com/newsView/20261229514702?OutUrl=naver
+   - 코스피 , 2026년 마지막 거래일 5200선 지킬까…미·중 갈등·외국인 수급... https://www.jnilbo.com/news/articleView.html?idxno=90000100632
+   - “개미, 코스피 7764까지 올라야 본전… 손실 29조 추정” https://www.chosun.com/economy/money/2026/12/30/6W6KXCIAJNBM3MHITAHKVQOSCE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 
 ## 신청 마감 임박
 - 고속도로 개통 첫 연휴, 강진 반값여행 5천8백여 명 신청 (마감 2027-01-03) https://mpmbc.co.kr/NewsArticle/1552291
@@ -48,33 +48,33 @@
 - [패트롤] 과천시-군포시-부천시-안양시-의왕시 (마감 2027-04-27) https://www.ekn.kr/web/view.php?key=20261230026009396
 
 ## 최근 24시간 소식
-- 美 10월 주택가격 1.9% 상승 … 상승 률 소폭 둔화 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355717?division=NAVER
-- 병원 가려 버스 타던 산골 어르신…AI가 집에서 혈압·혈당 관리 돕는다 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/30/2026121816403855719
-- 국민의힘 장동혁·정점식, 대법원장 탄핵 및 인사·특검 공세 (breaknews.com) http://www.breaknews.com/1265305
-- 행정수도특별법, 결국 '180표의 벽'… 패스트트랙도 7표가 변수 (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=151360
-- "백성현 시장의 재정혁신 통했다"…논산시 대통령상·12억원 쾌거 (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=151354
-- 김연경, 女 운동선수 최초 MBC 연예대상 '대상'…"말이 안 되는 순간"(종... (newsis.com) https://www.newsis.com/view/NISX20261230_0003928491
-- 주담대 변동 금리 로 아낀 이자 62만원, 6~9개월이면 다 사라진다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01456326645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 한국 수출 12월에도 88% 급증 전망…반도체 정점론 무색 (g-enews.com) https://www.g-enews.com/view.php?ud=2026122923055042089a1f309431_1
-- "승인하시면 올리겠습니다"…혼자서도 분업하는 사람들 (mt.co.kr) https://www.mt.co.kr/tech/2026/12/30/2026122219003171242
-- "반도체 잘나간다는데 우린 왜?"…기업 체감경기 2년 새 최대 폭 악화 (mt.co.kr) https://www.mt.co.kr/economy/2026/12/30/2026122914114430365
-- 과거와는 달라진 연준의 스탠스[MT시평/오건영] (mt.co.kr) https://www.mt.co.kr/opinion/2026/12/30/2026122913173444427
-- [사설]세수 호황인데 생색내기식 과표조정 (mt.co.kr) https://www.mt.co.kr/opinion/2026/12/30/2026122916520334496
-- 후티반군에 뚫린 사우디, 北 드론에 서울은 안전한가? [송승종의 월드리... (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61138
-- 대구공항, 관광객 넘어 기업인 잡는다…중국동방항공과 국제선 활성화 ... (breaknews.com) http://www.breaknews.com/1265284
-- [데스크 칼럼] 평당 1억도 '로또'라니…분양가 상한제의 불편한 진실 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=518656
-- 외국계 IB가 장악한 초대형 거래 (mt.co.kr) https://www.mt.co.kr/stock/2026/12/30/2026122919394444041
-- 500억 쓴다더니… 시민공모 예산 50억뿐 (mt.co.kr) https://www.mt.co.kr/policy/2026/12/30/2026122919405573252
-- 일몰법 3건·파병연장 4건 통과… 민생법 5건은 '필버' 막혔다 (mt.co.kr) https://www.mt.co.kr/politics/2026/12/30/2026122919401163226
-- '볕 들 날' 안보이는 제조업… 자체 감산에 생산설비도 껐다 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/30/2026122919454375548
-- 월급은 그대로인데 실수령액 늘어난다? 직장인 세금 최대 55만원 줄어 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61194
-- 트럼프 "연준은 미국 최대의 적"… 금리 인하 압박 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=514119
-- 미 유엔 대사, 쿠바 공습 옹호…드론·미사일 위협 주장 (tokenpost.kr) https://www.tokenpost.kr/news/economy/461987
-- 양산선 ‘5년 지각’ 개통…공사비 5558억원서 7962억원으로↑ (kukinews.com) https://www.kukinews.com/article/view/kuk202612300003?mtm_campaign=naver
-- 거래처가 '회생' 신청했을 때 '납품 대금'은 어떻게? (jbsori.com) http://www.jbsori.com/news/articleView.html?idxno=18440
-- 7개월 만에 꺾인 주담대 금리 고정·변동형 금리 격차 축소 (mt.co.kr) https://www.mt.co.kr/finance/2026/12/30/2026122919380460140
-- 美 의회, AI 규제 마련 나선다…머스크·올트먼 등 CEO 5명 청문회 출석 (newsis.com) https://www.newsis.com/view/NISX20261230_0003928485
-- 삼성바이오, 노사갈등 해결 실마리… '매출 7조' 도약 채비 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/30/2026122919380923532
-- 국민연금 , 'NPS 햇빛발전소' 준공..."우리가 만든 전기로 지역에 희망을... (jbsori.com) http://www.jbsori.com/news/articleView.html?idxno=18439
-- "전현무 아닌 김연경이 대상"…기안84 예측 적중했다, 이유는 끝내 '함구... (xportsnews.com) https://www.xportsnews.com/article/2233498
-- 울산 광역 교통망 확충 7조5000억원 규모 국가계획 반영 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1076463
+- [사설] 개미 29조 손실, 억지 부양보다 시장 신뢰 회복이 우선 (seoul.co.kr) https://www.seoul.co.kr/news/editOpinion/editorial/2026/12/30/20261230027001?wlog_tag3=naver
+- 한국은행의 세종 이전, 어떻게 생각하세요?[노컷투표] (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6628601?utm_source=naver&utm_medium=article&utm_campaign=20261230051023
+- 500조 시대 연 ETF 속사정은?…‘큰 놈, 알려진 놈만 산다’ (ekn.kr) https://www.ekn.kr/web/view.php?key=20261229029069208
+- [사설] 양산선 개통·남해고속도로 확장, 부울경 함께 가는 길 (busan.com) https://www.busan.com/view/busan/view.php?code=2026122917510538645
+- 알츠하이머 신약 경쟁 2막 레켐비·키썬라 급여 가 분수령 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172777&ref=naverpc
+- 공급 불안 속 올해 67개 품목 약가 인상…내년에도 지속 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172779&ref=naverpc
+- [데스크칼럼]집 빨리 짓고 집값 잡는 법 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01699046645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 정명근 화성시장, 경기남부 광역철도 착공·개통 앞당기기 총력 (ajunews.com) https://www.ajunews.com/view/20261229214756349
+- 서울 아파트 평균 월세 180만원 눈앞…전세 재계약엔 3250만원 더 (news1.kr) https://www.news1.kr/realestate/general/6401681
+- “수출 1조 달러 성과, 새해 경제 전체로 확산” (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2026/12/30/20261230032004?wlog_tag3=naver
+- [기고] 공론화 진짜 숙제는 전력수요다 (seoul.co.kr) https://www.seoul.co.kr/news/editOpinion/opinion/contribution/2026/12/30/20261230025001?wlog_tag3=naver
+- 지정학적 퍼펙트스톰 공포… “매일매일 비상계획” (seoul.co.kr) https://www.seoul.co.kr/news/economy/2026/12/30/20261230029002?wlog_tag3=naver
+- 수원시 정비사업 30곳 추진… 신탁방식 속도전에 주민 부담 해소 과제 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94834
+- 비용에 희생된 창작의 가치… ‘딸깍’에도 필요한 노동의 가치 [AI 창작... (seoul.co.kr) https://www.seoul.co.kr/news/plan/AI-Creation-Reimagine/2026/12/30/20261230016002?wlog_tag3=naver
+- 중국은 미국을 추월할 수 있을까? 3개의 낙관과 6개의 비관 (pressian.com) https://www.pressian.com/pages/articles/2026122814113098726?utm_source=naver&utm_medium=search
+- ‘반도체 소외론’ 전북, 자체 메가프로젝트로 성장동력 찾는다 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/30/20261230019002?wlog_tag3=naver
+- 최북단 접경지 ‘포천~철원’ 고속도로 뚫린다 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/local_govern/news_local/2026/12/30/20261230019007?wlog_tag3=naver
+- 종로 새해 조직개편… 정비사업과 신설 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/seoul_local/news_seoul/2026/12/30/20261230020001?wlog_tag3=naver
+- 지속 성장에 방점… 강북 신년 조직개편 (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/seoul_local/news_seoul/2026/12/30/20261230021001?wlog_tag3=naver
+- 노동법 위반 잡을 ‘노무사 감독관’ 200명 뽑겠다더니…인원 미달 (kmib.co.kr) https://www.kmib.co.kr/article/20261229501634
+- '이정후 가치가 이 정도라고?' 또 트레이드설 떴다, '연봉 보조+유망주... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/30/2026123004244142092
+- [이코노 브리핑 ] 재경부, 2027년 국고채 219.8조 발행 확정 외 (segye.com) https://www.segye.com/newsView/20261229514695?OutUrl=naver
+- 연봉 8500만원 직장인, 내년부터 세금 55만원 덜 낸다 (seoul.co.kr) https://www.seoul.co.kr/news/economy/2026/12/30/20261230002003?wlog_tag3=naver
+- 반포현대, '재초환' 소송 시동… 전국 20여 단지 뒤따를 듯 (lawtimes.co.kr) https://www.lawtimes.co.kr/news/articleView.html?idxno=231777
+- 코스피 7764까지 올라야… 개인투자자 ‘본전’ 건진다 [경제 레이더] (segye.com) https://www.segye.com/newsView/20261229514702?OutUrl=naver
+- 기후재난·농지조사에 흔들린 농심…농정은 대전환 소용돌이 (nongmin.com) https://www.nongmin.com/article/20261228500550
+- [판례공보 일반행정판례읽기] 대법 "사립교원 징계 변호사 동석 거부하... (lawtimes.co.kr) https://www.lawtimes.co.kr/news/articleView.html?idxno=231724
+- "내년 청년 패트롤 150명 선발" 정부, 산업안전 일자리 확대 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01626886645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 과열엔 '레버리지' 기름, 급락엔 뒤늦은 처방…어긋난 타이밍 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6628659?utm_source=naver&utm_medium=article&utm_campaign=20261230050025
+- [오늘의 주요일정] 충북·세종(30일, 수) (news1.kr) https://www.news1.kr/local/sejong-chungbuk/6402144

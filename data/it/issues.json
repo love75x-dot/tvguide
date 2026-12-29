@@ -1,45 +1,45 @@
 {
- "updated": "2026-12-30T04:10:49.377295+09:00",
+ "updated": "2026-12-30T05:10:55.860608+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 72,
+   "count": 71,
    "items": [
+    {
+     "title": "[단독] 12시간 전 알고도 해킹 당한 우리은행… 서비스 중단까지 40시간",
+     "link": "https://www.seoul.co.kr/news/economy/finance/2026/12/30/20261230031004?wlog_tag3=naver",
+     "t": "2026-12-30T05:05:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "클라우드 3사 줄줄이 해킹… 고객사 피해 우려",
+     "link": "https://www.seoul.co.kr/news/economy/IT/2026/12/30/20261230031003?wlog_tag3=naver",
+     "t": "2026-12-30T05:05:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "콜센터 서버 해킹 에… 식품업체 고객 정보 줄줄이 유출",
+     "link": "https://www.donga.com/news/Society/article/all/20261229/135287579/2",
+     "t": "2026-12-30T04:35:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "구글, 해킹에 '제미나이 코드' 뺏겨…\"빅테크 첫 AI 기술 도난\"",
+     "link": "https://biz.sbs.co.kr/article_hub/20000355722?division=NAVER",
+     "t": "2026-12-30T04:31:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
     {
      "title": "구글, 해킹에 제미나이 코드 뚫렸다…빅테크 첫 AI 기술 유출",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451788",
      "t": "2026-12-30T04:10:00+09:00",
      "by": "einfomax.co.kr"
-    },
-    {
-     "title": "구글, 제미나이 4 모델 코드 유출…크리스마스 연휴 시험 환경 해킹",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856131",
-     "t": "2026-12-30T03:42:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "법무부 출입국 홈페이지 해킹 ‥외국인 개인정보 39만8천건 유출",
-     "link": "https://imnews.imbc.com/news/2026/society/article/10004047_36918.html",
-     "t": "2026-12-30T01:59:00+09:00",
-     "by": "imnews.imbc.com"
-    },
-    {
-     "title": "[김승주 교수 칼럼] AI 해킹, 공포를 조장할 때가 아니라 대비할 때다",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210592",
-     "t": "2026-12-30T01:32:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "[내일을 열며] ‘오뚝이’ 필요한 AI 해킹 시대",
-     "link": "https://www.kmib.co.kr/article/20261229501895",
-     "t": "2026-12-30T00:39:00+09:00",
-     "by": "kmib.co.kr"
     }
    ]
   },
   {
    "name": "개인정보 유출",
-   "count": 26,
+   "count": 25,
    "items": [
     {
      "title": "법무부 해킹 …39만 8000건 개인정보 유출",
@@ -75,8 +75,20 @@
   },
   {
    "name": "보안",
-   "count": 20,
+   "count": 21,
    "items": [
+    {
+     "title": "[전망 2027·AI와 보안] AI가 흔든 보안 패러다임…AI로 막고 PQC로 잠근...",
+     "link": "https://www.g-enews.com/view.php?ud=202612292323238138fda4f5ab74_1",
+     "t": "2026-12-30T05:00:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "AI에 뚫린 中 금융망...결제통제· 보안 투자 강화",
+     "link": "https://biz.sbs.co.kr/article_hub/20000355726?division=NAVER",
+     "t": "2026-12-30T04:47:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
     {
      "title": "엔키화이트햇, 40C3서 DJI 드론 보안 구조 분석 발표",
      "link": "https://zdnet.co.kr/view/?no=20261230004757",
@@ -94,18 +106,42 @@
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000099480",
      "t": "2026-12-30T00:05:00+09:00",
      "by": "jnilbo.com"
+    }
+   ]
+  },
+  {
+   "name": "카카오",
+   "count": 18,
+   "items": [
+    {
+     "title": "카톡이 발목 잡았나…카카오 AI 비서 ‘하츠’ 뒤늦은 공개, 왜 [팩플]",
+     "link": "https://www.joongang.co.kr/article/25491855",
+     "t": "2026-12-30T05:00:00+09:00",
+     "by": "joongang.co.kr"
     },
     {
-     "title": "잇달은 클라우드 보안 사고...과기정통부, 주요 CSP 15곳과 간담회",
-     "link": "https://zdnet.co.kr/view/?no=20261229230440",
-     "t": "2026-12-29T23:05:00+09:00",
-     "by": "zdnet.co.kr"
+     "title": "카카오, AI 비서 '하츠' 시범 서비스 개시...카톡 답장·송금까지 말 한...",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=208192",
+     "t": "2026-12-29T20:34:00+09:00",
+     "by": "livebiz.today"
     },
     {
-     "title": "센스톤, OT 보안 국제표준 인증 획득...\"국내 보안솔루션 최초\"",
-     "link": "https://zdnet.co.kr/view/?no=20261229221027",
-     "t": "2026-12-29T22:11:00+09:00",
-     "by": "zdnet.co.kr"
+     "title": "NHN 이어 카카오 클라우드도 해킹 …\"AI 해킹 엄중\"",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548723",
+     "t": "2026-12-29T19:56:00+09:00",
+     "by": "obsnews.co.kr"
+    },
+    {
+     "title": "\"'메신저'에서 ' AI 플랫폼'으로\" 카카오, '하츠' 출시 ...카카오톡 진화 ...",
+     "link": "https://www.techm.kr/news/articleView.html?idxno=158759",
+     "t": "2026-12-29T19:34:00+09:00",
+     "by": "techm.kr"
+    },
+    {
+     "title": "카카오, AI 비서 ‘하츠’ 첫선…내년 상반기 정식 출시",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612290158",
+     "t": "2026-12-29T19:10:00+09:00",
+     "by": "sentv.co.kr"
     }
    ]
   },
@@ -142,42 +178,6 @@
      "link": "https://www.ajunews.com/view/20261229193249183",
      "t": "2026-12-29T19:36:00+09:00",
      "by": "ajunews.com"
-    }
-   ]
-  },
-  {
-   "name": "카카오",
-   "count": 17,
-   "items": [
-    {
-     "title": "카카오, AI 비서 '하츠' 시범 서비스 개시...카톡 답장·송금까지 말 한...",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=208192",
-     "t": "2026-12-29T20:34:00+09:00",
-     "by": "livebiz.today"
-    },
-    {
-     "title": "NHN 이어 카카오 클라우드도 해킹 …\"AI 해킹 엄중\"",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548723",
-     "t": "2026-12-29T19:56:00+09:00",
-     "by": "obsnews.co.kr"
-    },
-    {
-     "title": "\"'메신저'에서 ' AI 플랫폼'으로\" 카카오, '하츠' 출시 ...카카오톡 진화 ...",
-     "link": "https://www.techm.kr/news/articleView.html?idxno=158759",
-     "t": "2026-12-29T19:34:00+09:00",
-     "by": "techm.kr"
-    },
-    {
-     "title": "카카오, AI 비서 ‘하츠’ 첫선…내년 상반기 정식 출시",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612290158",
-     "t": "2026-12-29T19:10:00+09:00",
-     "by": "sentv.co.kr"
-    },
-    {
-     "title": "NHN·KT· 네이버 이어 카카오 클라우드도 뚫렸다… 정부, 업계 긴급 소집",
-     "link": "https://www.kmib.co.kr/article/20261229501357",
-     "t": "2026-12-29T18:49:00+09:00",
-     "by": "kmib.co.kr"
     }
    ]
   },

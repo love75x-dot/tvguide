@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:10:49.377295+09:00",
+ "updated": "2026-12-30T05:10:55.860608+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -11,6 +11,12 @@
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "“ 혈당 널뛰게 한다” 매일 먹는 음식에 들어가 있던 것… 정체는?",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901046.html",
+     "t": "2026-12-30T04:31:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "병원 가려 버스 타던 산골 어르신…AI가 집에서 혈압· 혈당 관리 돕는다",
      "link": "https://www.mt.co.kr/thebio/2026/12/30/2026121816403855719",
@@ -34,12 +40,6 @@
      "link": "https://www.k-health.com/news/articleView.html?idxno=103220",
      "t": "2026-12-29T20:26:00+09:00",
      "by": "k-health.com"
-    },
-    {
-     "title": "“혈당 낮아진다” 밥 먹을 때 ‘한 줌’ 곁들이면 좋은 것… 뭐야?",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901274.html",
-     "t": "2026-12-29T19:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -84,7 +84,7 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 19,
+   "count": 18,
    "angles": [
     "효능",
     "먹는 법",
@@ -121,6 +121,47 @@
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97659",
      "t": "2026-12-29T15:16:00+09:00",
      "by": "mediafine.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 10,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "혈압 오르는 겨울, 소리 없이 커지는 ‘대동맥류’ 주의",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902473.html",
+     "t": "2026-12-30T05:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "병원 가려 버스 타던 산골 어르신…AI가 집에서 혈압· 혈당 관리 돕는다",
+     "link": "https://www.mt.co.kr/thebio/2026/12/30/2026121816403855719",
+     "t": "2026-12-30T04:09:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "70세 이상, 스타틴 끊어도 되나? 평생 심장병 예방 과 혈압 치료 이득 / ...",
+     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98703",
+     "t": "2026-12-29T12:16:00+09:00",
+     "by": "aftertherain.kr"
+    },
+    {
+     "title": "벽에 기대 2분 버텼더니 혈압 이 8.2 떨어졌다…270개 연구가 뒤집은 운동...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=855839",
+     "t": "2026-12-28T20:10:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "\"혈압 재듯 근육 기능도 3분 만에 뚝딱\"…네이버·대웅제약도 탐낸 이곳",
+     "link": "https://www.mt.co.kr/future/2026/12/28/2026121215063744813",
+     "t": "2026-12-28T06:00:00+09:00",
+     "by": "mt.co.kr"
     }
    ]
   },
@@ -202,46 +243,6 @@
      "link": "https://www.kbsm.net/news/view.php?idx=547864",
      "t": "2026-12-29T14:18:00+09:00",
      "by": "kbsm.net"
-    }
-   ]
-  },
-  {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "병원 가려 버스 타던 산골 어르신…AI가 집에서 혈압· 혈당 관리 돕는다",
-     "link": "https://www.mt.co.kr/thebio/2026/12/30/2026121816403855719",
-     "t": "2026-12-30T04:09:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "70세 이상, 스타틴 끊어도 되나? 평생 심장병 예방 과 혈압 치료 이득 / ...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98703",
-     "t": "2026-12-29T12:16:00+09:00",
-     "by": "aftertherain.kr"
-    },
-    {
-     "title": "벽에 기대 2분 버텼더니 혈압 이 8.2 떨어졌다…270개 연구가 뒤집은 운동...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=855839",
-     "t": "2026-12-28T20:10:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "\"혈압 재듯 근육 기능도 3분 만에 뚝딱\"…네이버·대웅제약도 탐낸 이곳",
-     "link": "https://www.mt.co.kr/future/2026/12/28/2026121215063744813",
-     "t": "2026-12-28T06:00:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "대덕구, 만성질환자 혈압· 혈당 계 무료 대여",
-     "link": "http://www.dtnews24.com/news/articleView.html?idxno=818989",
-     "t": "2026-12-27T18:26:00+09:00",
-     "by": "dtnews24.com"
     }
    ]
   },

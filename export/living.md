@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-30 04:10 (한국 시간)
+갱신: 2026-12-30 05:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 78건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
+- **난방** (계절 살림, 기사 79건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
 - **김장** (계절 살림, 기사 37건)
 - **보일러** (계절 살림, 기사 30건) · 많이 다룬 방향: 절약, 방법
 - **전기요금** (생활비·절약, 기사 15건) · 많이 다룬 방향: 절약
@@ -33,6 +33,8 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- [특집]과학수도 대전 혁신 기술, 'CES 2027' 라스베이거스 달군다 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261229010009732
+- “따뜻한 방이 좋겠지?” 겨울 꽃다발은 난방 기 열기 피해야 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=433382
 - 사랑의등불선교회, 노숙자와 장애인 52명에 방한 용품 (koreatimes.com) https://www.koreatimes.com/article/11637208?utm_source=naver
 - [건강 꿀팁 ] 한쪽 코만 막히면 '식염수'부터 찾지 마세요, 진료가 먼저입... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187497
 - 서왕진 "산업용 전기요금 인하 부담, 한전·지역 발전사업자에 떠넘겨선... (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612300001
@@ -51,5 +53,3 @@
 - 감자칼은 '이렇게도' 써보세요…살림 고수들은 200% 활용합니다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184162
 - "김치에 설탕 넣는 건 좋은 방법 아냐"… 조우종도 "작품이다" 감탄한 이... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1757028
 - 치솟는 아파트 관리비 , …5년 새 26% 껑충 (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1340417
-- 하수처리장 방류수 열로 건물 냉 난방 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=433117
-- 김장 부터 취업 지원까지…롯데그룹, 부산서 ‘상생’ 보폭 넓혔다 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261230.22010009420

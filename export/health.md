@@ -1,12 +1,12 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-30 04:10 (한국 시간)
+갱신: 2026-12-30 05:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 94건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법
 - **독감** (질환·증상, 기사 27건)
-- **당뇨** (질환·증상, 기사 19건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
+- **당뇨** (질환·증상, 기사 18건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
+- **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 부작용, 에 좋은
 - **다이어트** (운동·생활, 기사 9건) · 많이 다룬 방향: 효능
 - **요가** (운동·생활, 기사 9건) · 많이 다룬 방향: 에 좋은, 효능
-- **혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은
 - **우울증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **고혈압** (질환·증상, 기사 5건)
@@ -18,6 +18,9 @@
 - **감기** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 혈압 오르는 겨울, 소리 없이 커지는 ‘대동맥류’ 주의 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902473.html
+- "인공 고관절 수술 전 빈혈부터 살펴야?"…수혈 환자 합병증 위험 높았... (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81403
+- “ 혈당 널뛰게 한다” 매일 먹는 음식에 들어가 있던 것… 정체는? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901046.html
 - 병원 가려 버스 타던 산골 어르신…AI가 집에서 혈압· 혈당 관리 돕는다 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/30/2026121816403855719
 - “칼로리 낮아 다이어트 때 딱 좋아”… 두부로 티라미수 만드는 법 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902903.html
 - "항암치료 중인데, 송년회 가도 될까?"…이것만 주의하면 된다 [김효경... (dailian.co.kr) https://www.dailian.co.kr/news/view/1733238/?sc=Naver
@@ -45,6 +48,3 @@
 - 장윤정 “건강검진서 혈당 이상”…저당 소스 챙기면서 ‘주 5일 술’ 괜... (kormedi.com) https://kormedi.com/?p=2933323
 - "김치에 설탕 넣는 건 좋은 방법 아냐"… 조우종도 "작품이다" 감탄한 이... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1757028
 - 임신성당뇨병환자, '붙이는 혈당 측정기' 쓰니 혈당 더 자주 확인 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103220
-- [특파원 칼럼]인류의 위험한 구원자들 (khan.co.kr) https://www.khan.co.kr/article/202612292000015
-- 송년회·연말 회식 잦은 12월... 다음 날 속 풀어줄 해장 음식 추천 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1202386
-- 셀트리온, 자가면역 신약 'CT-P77' 한·미 임상 신청...신약 5종 진입 절... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=156939

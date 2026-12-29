@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-30T04:10:49.377295+09:00",
+ "updated": "2026-12-30T05:10:55.860608+09:00",
  "car": [
   {
    "name": "자율주행",
    "count": 38,
    "items": [
+    {
+     "title": "KAIST ‘ 자율주행 AI’ 엔비디아 대회서 혁신상",
+     "link": "https://www.donga.com/news/People/article/all/20261230/135287559/2",
+     "t": "2026-12-30T04:35:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "KAIST 자율주행 AI, 엔비디아 국제대회 혁신상…개발 5단계를 직접 설계...",
      "link": "https://www.wikitree.co.kr/articles/1187506",
@@ -28,18 +34,12 @@
      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324320",
      "t": "2026-12-29T20:20:00+09:00",
      "by": "klnews.co.kr"
-    },
-    {
-     "title": "'농기계 자율주행 ·통합제어' 아그모, 40억 규모 시리즈A 유치",
-     "link": "https://www.mt.co.kr/future/2026/12/29/2026122914364855177",
-     "t": "2026-12-29T20:00:00+09:00",
-     "by": "mt.co.kr"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 28,
+   "count": 27,
    "items": [
     {
      "title": "이카리스크 랩스, 로봇·드론용 저전력 피지컬 AI 반도체 개발",
@@ -221,8 +221,14 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 31,
+   "count": 32,
    "items": [
+    {
+     "title": "[단독] 배달 오토바이 막은 아파트…“사고 난다”더니 신고 0건",
+     "link": "https://www.joongang.co.kr/article/25491857",
+     "t": "2026-12-30T05:00:00+09:00",
+     "by": "joongang.co.kr"
+    },
     {
      "title": "울산 아파트단지 7곳도 배달 오토바이 출입 제한 갈등",
      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076447",
@@ -246,12 +252,6 @@
      "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=293427",
      "t": "2026-12-29T17:32:00+09:00",
      "by": "busanmbc.co.kr"
-    },
-    {
-     "title": "' 오토바이 천국' 베트남, 전기바이크 열풍",
-     "link": "https://www.hankyung.com/article/2026122991461",
-     "t": "2026-12-29T17:31:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },

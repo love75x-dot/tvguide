@@ -1,12 +1,12 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-30 07:42 (한국 시간)
+갱신: 2026-12-30 08:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 80건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
 - **김장** (계절 살림, 기사 36건)
 - **보일러** (계절 살림, 기사 29건) · 많이 다룬 방향: 절약, 방법
 - **관리비** (생활비·절약, 기사 15건) · 많이 다룬 방향: 절약
-- **전기요금** (생활비·절약, 기사 15건) · 많이 다룬 방향: 절약
-- **가습기** (계절 살림, 기사 13건) · 많이 다룬 방향: 주의
+- **가습기** (계절 살림, 기사 14건) · 많이 다룬 방향: 주의
+- **전기요금** (생활비·절약, 기사 14건) · 많이 다룬 방향: 절약
 - **결로** (청소·세탁, 기사 7건)
 - **정리** (정리·수납, 기사 6건) · 많이 다룬 방향: 방법
 - **동파** (계절 살림, 기사 3건) · 많이 다룬 방향: 주의
@@ -33,6 +33,7 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- ' 가습기 살균제' 성분이 화장품에?···값싼 해외직구의 '함정' (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2509598
 - [Who Is ?] 이현준 쌍용C&E 대표집행임원 사장 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455565
 - [위키꿀팁] 굴 씻는 법과 생굴 냉장 보관, '비누' 없이 씻어 5도 이하로... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187515
 - [Who Is ?] 허민호 신세계까사 대표이사 겸 신세계인터내셔날 코스메틱... (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455494
@@ -52,4 +53,3 @@
 - [동네뉴스 - 스마트폰 세상보기] 대구 앞산 빨래 터공원 겨울 정원 (yeongnam.com) https://www.yeongnam.com/web/view.php?key=20261229022457689
 - [위키꿀팁] 울 니트 줄었을 때 세탁 하고 모양 잡는 법, '찬물'과 수건 6... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187481
 - 한겨울에도 예외 없다…밤잠 푹 자는 보일러 온도는? (lady.khan.co.kr) https://lady.khan.co.kr/khlady.html?mode=view&artid=202612292210001&code=14
-- 김정난, 첫 김장 배추 4포기 만에 방전…박미선 "우리 집은 100포기" 일침... (tenasia.co.kr) https://www.tenasia.co.kr/article/2026122993984

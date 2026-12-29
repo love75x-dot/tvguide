@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T19:11:00.528262+09:00",
+ "updated": "2026-12-29T20:10:15.737523+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 78,
+   "count": 79,
    "angles": [
     "절약",
     "주의",
@@ -12,6 +12,12 @@
     "추천"
    ],
    "items": [
+    {
+     "title": "하수처리장 방류수 열로 건물 냉 난방",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=433117",
+     "t": "2026-12-29T19:28:00+09:00",
+     "by": "vegannews.co.kr"
+    },
     {
      "title": "단양군 청년단체, 연말 난방 취약가구에 봉사활동 전개",
      "link": "http://www.breaknews.com/1265195",
@@ -35,21 +41,21 @@
      "link": "https://www.newsjeju.net/news/articleView.html?idxno=430461",
      "t": "2026-12-29T18:18:00+09:00",
      "by": "newsjeju.net"
-    },
-    {
-     "title": "대구의료원 희망나눔봉사단, 취약계층 난방 비 지원 성금 500만원 기탁",
-     "link": "https://www.imaeil.com/page/view/2026122918130072674",
-     "t": "2026-12-29T18:14:00+09:00",
-     "by": "imaeil.com"
     }
    ]
   },
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 34,
+   "count": 35,
    "angles": [],
    "items": [
+    {
+     "title": "김장 부터 취업 지원까지…롯데그룹, 부산서 ‘상생’ 보폭 넓혔다",
+     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261230.22010009420",
+     "t": "2026-12-29T19:18:00+09:00",
+     "by": "kookje.co.kr"
+    },
     {
      "title": "보성 벌교농협, ‘2026년 사랑의 김장 담그기 행사’ 진행",
      "link": "https://www.nongmin.com/article/20261229500628",
@@ -73,12 +79,6 @@
      "link": "http://www.mygoyang.com/news/articleView.html?idxno=91892",
      "t": "2026-12-29T16:30:00+09:00",
      "by": "mygoyang.com"
-    },
-    {
-     "title": "금산군 연말 온정 이불· 김장 김치·성금 이어져",
-     "link": "http://www.cctimes.kr/news/articleView.html?idxno=944662",
-     "t": "2026-12-29T16:06:00+09:00",
-     "by": "cctimes.kr"
     }
    ]
   },
@@ -124,6 +124,44 @@
    ]
   },
   {
+   "name": "관리비",
+   "kind": "생활비·절약",
+   "count": 14,
+   "angles": [],
+   "items": [
+    {
+     "title": "치솟는 아파트 관리비 , …5년 새 26% 껑충",
+     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1340417",
+     "t": "2026-12-29T19:46:00+09:00",
+     "by": "incheonilbo.com"
+    },
+    {
+     "title": "아파트 리모델링은 쉬워지고 관리비 집행 투명해져..내년 달라지는 공동...",
+     "link": "https://kpenews.com/View.aspx?No=4379030",
+     "t": "2026-12-29T19:12:00+09:00",
+     "by": "kpenews.com"
+    },
+    {
+     "title": "관리비 빼고도 월세 97만 원…서울 직장인들 주거비 부담 커졌다",
+     "link": "https://www.wikitree.co.kr/articles/1185479",
+     "t": "2026-12-29T16:10:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "같은 84㎡인데…아파트 관리비 가장 비싼 지역은?",
+     "link": "https://www.metroseoul.co.kr/article/20261229500873",
+     "t": "2026-12-29T15:56:00+09:00",
+     "by": "metroseoul.co.kr"
+    },
+    {
+     "title": "월세 뛰는데 관리비 까지…서민 주거비 '이중고'",
+     "link": "https://www.asiatime.co.kr/article/20261229500290",
+     "t": "2026-12-29T15:12:00+09:00",
+     "by": "asiatime.co.kr"
+    }
+   ]
+  },
+  {
    "name": "가습기",
    "kind": "계절 살림",
    "count": 13,
@@ -160,44 +198,6 @@
      "link": "https://www.chosun.com/economy/tech_it/2026/12/28/CGS6NG46XVBBRCMT25X4NJZRZ4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "t": "2026-12-28T17:03:00+09:00",
      "by": "chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "관리비",
-   "kind": "생활비·절약",
-   "count": 13,
-   "angles": [],
-   "items": [
-    {
-     "title": "아파트 리모델링은 쉬워지고 관리비 집행 투명해져..내년 달라지는 공동...",
-     "link": "https://kpenews.com/View.aspx?No=4379030",
-     "t": "2026-12-29T19:12:00+09:00",
-     "by": "kpenews.com"
-    },
-    {
-     "title": "관리비 빼고도 월세 97만 원…서울 직장인들 주거비 부담 커졌다",
-     "link": "https://www.wikitree.co.kr/articles/1185479",
-     "t": "2026-12-29T16:10:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "같은 84㎡인데…아파트 관리비 가장 비싼 지역은?",
-     "link": "https://www.metroseoul.co.kr/article/20261229500873",
-     "t": "2026-12-29T15:56:00+09:00",
-     "by": "metroseoul.co.kr"
-    },
-    {
-     "title": "월세 뛰는데 관리비 까지…서민 주거비 '이중고'",
-     "link": "https://www.asiatime.co.kr/article/20261229500290",
-     "t": "2026-12-29T15:12:00+09:00",
-     "by": "asiatime.co.kr"
-    },
-    {
-     "title": "관리비 밀리고 우편물 쌓이면 제보…제천 의림지동 '안심돌봄울타리'",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120426",
-     "t": "2026-12-29T14:20:00+09:00",
-     "by": "ccdn.co.kr"
     }
    ]
   },

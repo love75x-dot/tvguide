@@ -1,11 +1,11 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-29 19:11 (한국 시간)
+갱신: 2026-12-29 20:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 78건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
-- **김장** (계절 살림, 기사 34건)
+- **난방** (계절 살림, 기사 79건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
+- **김장** (계절 살림, 기사 35건)
 - **보일러** (계절 살림, 기사 29건) · 많이 다룬 방향: 절약, 방법
+- **관리비** (생활비·절약, 기사 14건)
 - **가습기** (계절 살림, 기사 13건) · 많이 다룬 방향: 주의
-- **관리비** (생활비·절약, 기사 13건)
 - **전기요금** (생활비·절약, 기사 13건) · 많이 다룬 방향: 절약
 - **결로** (청소·세탁, 기사 7건)
 - **정리** (정리·수납, 기사 6건) · 많이 다룬 방향: 방법
@@ -33,6 +33,9 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 치솟는 아파트 관리비 , …5년 새 26% 껑충 (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1340417
+- 하수처리장 방류수 열로 건물 냉 난방 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=433117
+- 김장 부터 취업 지원까지…롯데그룹, 부산서 ‘상생’ 보폭 넓혔다 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261230.22010009420
 - [위키꿀팁] 도어락 경고음에 건전지 교체, 문밖 곤란 막기 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187453
 - 아파트 리모델링은 쉬워지고 관리비 집행 투명해져..내년 달라지는 공동... (kpenews.com) https://kpenews.com/View.aspx?No=4379030
 - "사장님 폐업하지 마세요"…울산 초등생, 무인 문구점 청소 선행 (iusm.co.kr) https://www.iusm.co.kr/news/articleView.html?idxno=1072128
@@ -50,6 +53,3 @@
 - 보성 벌교농협, ‘2026년 사랑의 김장 담그기 행사’ 진행 (nongmin.com) https://www.nongmin.com/article/20261229500628
 - 센트럴칸타빌어린이집·중소기업청주융합회, 연말 이웃사랑 실천 (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2458964
 - "더는 버틸 수 없다"··· 전기 료 내고도 새해 불 꺼질 홈플러스 아시아... (pointe.co.kr) https://www.pointe.co.kr/news/articleView.html?idxno=89922
-- REC 가중치 대체할 우대가격이 재생에너지 투자 향방 가른다 (epj.co.kr) http://www.epj.co.kr/news/articleView.html?idxno=40122
-- 전기안전공사, 난방 취약계층에 탄소매트 전달 (todayenergy.kr) https://www.todayenergy.kr/news/articleView.html?idxno=307672
-- 전북혁신도시 공공기관 3곳, 난방 취약계층에 탄소매트 85개 지원 (jeollailbo.com) http://www.jeollailbo.com/news/articleView.html?idxno=821209

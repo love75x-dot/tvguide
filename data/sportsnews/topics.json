@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T19:11:00.528262+09:00",
+ "updated": "2026-12-29T20:10:15.737523+09:00",
  "topics": [
   {
    "name": "K리그",
    "kind": "축구",
-   "count": 74,
+   "count": 69,
    "angles": [
     "이적·계약",
     "대표팀",
@@ -12,6 +12,12 @@
     "부상"
    ],
    "items": [
+    {
+     "title": "30일 K리그 2 ‘파주’ 퇴출 논의… K리그 ‘역성장’ 기로에",
+     "link": "https://www.khan.co.kr/article/202612292007005",
+     "t": "2026-12-29T20:07:00+09:00",
+     "by": "khan.co.kr"
+    },
     {
      "title": "광주FC, 관중 1인당 입장 수입 ‘뚝’… K리그 1 최하위",
      "link": "http://www.jndn.com/article.php?aid=1798538552445831105",
@@ -35,12 +41,6 @@
      "link": "https://www.namdonews.com/news/articleView.html?idxno=933459",
      "t": "2026-12-29T18:04:00+09:00",
      "by": "namdonews.com"
-    },
-    {
-     "title": "[공식발표] K리그 2 부산, '전 충북청주' 루이 퀸타 선임… \"자랑스러워할...",
-     "link": "http://www.footballist.co.kr/news/articleView.html?idxno=218333",
-     "t": "2026-12-29T17:50:00+09:00",
-     "by": "footballist.co.kr"
     }
    ]
   },
@@ -55,6 +55,18 @@
     "부상"
    ],
    "items": [
+    {
+     "title": "손흥민 , 해외파 스포츠 인물 관심도 11주 연속 1위",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899516",
+     "t": "2026-12-29T19:52:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
+    {
+     "title": "'장동건♥' 고소영, 손흥민 선수와 오해 풀었다 \"예쁜 아줌마라고 한 적...",
+     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027398",
+     "t": "2026-12-29T19:24:00+09:00",
+     "by": "spotvnews.co.kr"
+    },
     {
      "title": "손흥민 LAFC는 우승에 사활 걸었는데...라이벌은 끝없는 추락, '단장 공...",
      "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102990",
@@ -71,18 +83,6 @@
      "title": "손흥민 있을 때도 이러더니...호날두 없이 무너지고 작심 발언 \"우리는...",
      "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102980",
      "t": "2026-12-29T16:55:00+09:00",
-     "by": "fourfourtwo.co.kr"
-    },
-    {
-     "title": "손흥민 이 그리울 수 밖에 없는 토트넘…감독이 신입생 향해 직격탄→\"지...",
-     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701720",
-     "t": "2026-12-29T16:53:00+09:00",
-     "by": "interfootball.co.kr"
-    },
-    {
-     "title": "손흥민 파트너 빼앗으려다 실패하더니…'10골 8도움' 200억원 대체자 데...",
-     "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102977",
-     "t": "2026-12-29T15:57:00+09:00",
      "by": "fourfourtwo.co.kr"
     }
    ]
@@ -130,50 +130,9 @@
    ]
   },
   {
-   "name": "KLPGA",
-   "kind": "골프",
-   "count": 39,
-   "angles": [
-    "부상",
-    "경기 결과"
-   ],
-   "items": [
-    {
-     "title": "KLPGA 투어, 2027시즌 총상금 368억원 '역대 최대'",
-     "link": "https://view.asiae.co.kr/article/2026122918420405033",
-     "t": "2026-12-29T18:42:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "KLPGA , 내년 정규투어 총상금 368억 원 ‘역대 최대’…30개 대회 개최",
-     "link": "https://www.g-enews.com/view.php?ud=202612291823448973ea14faf6f5_1",
-     "t": "2026-12-29T18:28:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "KLPGA , 2027 시즌 발표...30개 대회 총상금 368억원 최대규모",
-     "link": "https://www.g-enews.com/view.php?ud=202612291818477616622b34b6cc_1",
-     "t": "2026-12-29T18:22:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "KLPGA , 2027시즌 정규투어 확정…총상금 368억원 '역대 최대'",
-     "link": "http://www.gndomin.com/news/articleView.html?idxno=502896",
-     "t": "2026-12-29T18:11:00+09:00",
-     "by": "gndomin.com"
-    },
-    {
-     "title": "[ KLPGA ] 2027시즌 한국여자프로골프 투어, 30개 대회-총 상금 368억 원 '역...",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065598025084710",
-     "t": "2026-12-29T16:38:00+09:00",
-     "by": "swtvnews.com"
-    }
-   ]
-  },
-  {
    "name": "이정현",
    "kind": "농구",
-   "count": 39,
+   "count": 38,
    "angles": [
     "경기 결과",
     "대표팀",
@@ -193,12 +152,6 @@
      "by": "joongangenews.com"
     },
     {
-     "title": "프로농구 고양 소노 이정현, 데뷔 첫 올스타 투표 1위 영예",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=925540",
-     "t": "2026-12-29T14:00:00+09:00",
-     "by": "kgnews.co.kr"
-    },
-    {
      "title": "[오피셜] '역대 최초' 이정현, 고양 소노 출신 올스타 팬투표 1위 달성",
      "link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553820453",
      "t": "2026-12-28T22:44:00+09:00",
@@ -209,18 +162,65 @@
      "link": "http://www.osen.co.kr/article/G1112929177",
      "t": "2026-12-28T22:00:00+09:00",
      "by": "osen.co.kr"
+    },
+    {
+     "title": "팬도 동료도 이정현 ‘픽’… 프로농구 올스타 투표 뒤집은 고양 소노 ‘...",
+     "link": "https://www.segye.com/newsView/20261228517443?OutUrl=naver",
+     "t": "2026-12-28T21:03:00+09:00",
+     "by": "segye.com"
+    }
+   ]
+  },
+  {
+   "name": "KLPGA",
+   "kind": "골프",
+   "count": 37,
+   "angles": [
+    "부상",
+    "경기 결과"
+   ],
+   "items": [
+    {
+     "title": "'선행도 톱클래스' KLPGA 이예원, 1억 고액 기부자 모임 '아너 소사이어...",
+     "link": "https://www.starnewskorea.com/sports/2026/12/29/2026122918482276536",
+     "t": "2026-12-29T19:41:00+09:00",
+     "by": "starnewskorea.com"
+    },
+    {
+     "title": "KLPGA 고지원, 사랑의열매에 2000만원 기부",
+     "link": "https://www.g-enews.com/view.php?ud=202612291930515395622b34b6cc_1",
+     "t": "2026-12-29T19:34:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "KLPGA 내년 상금 368억…올해보다 33억↑ 역대최대",
+     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261230.22015009767",
+     "t": "2026-12-29T19:22:00+09:00",
+     "by": "kookje.co.kr"
+    },
+    {
+     "title": "KLPGA 투어, 2027시즌 총상금 368억원 '역대 최대'",
+     "link": "https://view.asiae.co.kr/article/2026122918420405033",
+     "t": "2026-12-29T18:42:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "KLPGA , 내년 정규투어 총상금 368억 원 ‘역대 최대’…30개 대회 개최",
+     "link": "https://www.g-enews.com/view.php?ud=202612291823448973ea14faf6f5_1",
+     "t": "2026-12-29T18:28:00+09:00",
+     "by": "g-enews.com"
     }
    ]
   },
   {
    "name": "이강인",
    "kind": "축구",
-   "count": 38,
+   "count": 32,
    "angles": [
     "대표팀",
     "이적·계약",
-    "경기 결과",
-    "부상"
+    "부상",
+    "경기 결과"
    ],
    "items": [
     {
@@ -258,7 +258,7 @@
   {
    "name": "김민재",
    "kind": "축구",
-   "count": 32,
+   "count": 30,
    "angles": [
     "이적·계약",
     "부상",
@@ -380,48 +380,6 @@
    ]
   },
   {
-   "name": "오현규",
-   "kind": "축구",
-   "count": 14,
-   "angles": [
-    "이적·계약",
-    "경기 결과",
-    "대표팀"
-   ],
-   "items": [
-    {
-     "title": "“ 손흥민 이 오현규 추천” 韓 프리미어리거 다시 불붙나? “토트넘이 이...",
-     "link": "https://www.goal.com/kr/뉴스/a/blt945fee1283dbba44",
-     "t": "2026-12-29T17:52:00+09:00",
-     "by": "goal.com"
-    },
-    {
-     "title": "'프리미어리거 전멸' 한국 축구 새로운 희망 등장하나…\"오현규, 프리미...",
-     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701719",
-     "t": "2026-12-29T16:28:00+09:00",
-     "by": "interfootball.co.kr"
-    },
-    {
-     "title": "손흥민 이을 '韓 축구 에이스' 오현규, 내달 마침내 PL 무대 입성하나…...",
-     "link": "https://www.goal.com/kr/뉴스/a/blt220d4cec1333c607",
-     "t": "2026-12-29T15:25:00+09:00",
-     "by": "goal.com"
-    },
-    {
-     "title": "터졌다! 韓 축구 초대박! 오현규(25, 브라이턴) 이적 성사 가능성…“베...",
-     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027356",
-     "t": "2026-12-29T15:22:00+09:00",
-     "by": "spotvnews.co.kr"
-    },
-    {
-     "title": "'손흥민 추천+등번호도 없던 오현규의 인생역전' 430억 잭팟 터지나! PL...",
-     "link": "http://www.osen.co.kr/article/G1112929294",
-     "t": "2026-12-29T15:11:00+09:00",
-     "by": "osen.co.kr"
-    }
-   ]
-  },
-  {
    "name": "KBL",
    "kind": "농구",
    "count": 12,
@@ -462,11 +420,59 @@
    ]
   },
   {
+   "name": "오현규",
+   "kind": "축구",
+   "count": 12,
+   "angles": [
+    "이적·계약",
+    "경기 결과",
+    "대표팀"
+   ],
+   "items": [
+    {
+     "title": "“ 손흥민 이 오현규 추천” 韓 프리미어리거 다시 불붙나? “토트넘이 이...",
+     "link": "https://www.goal.com/kr/뉴스/a/blt945fee1283dbba44",
+     "t": "2026-12-29T17:52:00+09:00",
+     "by": "goal.com"
+    },
+    {
+     "title": "'프리미어리거 전멸' 한국 축구 새로운 희망 등장하나…\"오현규, 프리미...",
+     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701719",
+     "t": "2026-12-29T16:28:00+09:00",
+     "by": "interfootball.co.kr"
+    },
+    {
+     "title": "손흥민 이을 '韓 축구 에이스' 오현규, 내달 마침내 PL 무대 입성하나…...",
+     "link": "https://www.goal.com/kr/뉴스/a/blt220d4cec1333c607",
+     "t": "2026-12-29T15:25:00+09:00",
+     "by": "goal.com"
+    },
+    {
+     "title": "터졌다! 韓 축구 초대박! 오현규(25, 브라이턴) 이적 성사 가능성…“베...",
+     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027356",
+     "t": "2026-12-29T15:22:00+09:00",
+     "by": "spotvnews.co.kr"
+    },
+    {
+     "title": "'손흥민 추천+등번호도 없던 오현규의 인생역전' 430억 잭팟 터지나! PL...",
+     "link": "http://www.osen.co.kr/article/G1112929294",
+     "t": "2026-12-29T15:11:00+09:00",
+     "by": "osen.co.kr"
+    }
+   ]
+  },
+  {
    "name": "안세영",
    "kind": "기타 종목",
-   "count": 12,
+   "count": 11,
    "angles": [],
    "items": [
+    {
+     "title": "안세영 에게 불리하다던 15점제, 먼저 당황한 일본",
+     "link": "https://www.dailian.co.kr/news/view/1733234/?sc=Naver",
+     "t": "2026-12-29T19:20:00+09:00",
+     "by": "dailian.co.kr"
+    },
     {
      "title": "\"전설 수산티조차 3연패에 그쳤다\" 안세영, 57연승은 끊겼지만...무려 7...",
      "link": "http://www.osen.co.kr/article/G1112929400",
@@ -486,56 +492,10 @@
      "by": "osen.co.kr"
     },
     {
-     "title": "대충격! ' 안세영 죽이기' 15점제, 日 야마구치가 먼저 무너졌다…세계 ...",
-     "link": "https://www.xportsnews.com/article/2233263",
-     "t": "2026-12-29T14:11:00+09:00",
-     "by": "xportsnews.com"
-    },
-    {
      "title": "' 안세영 대항마' 日 20세 천재도 15점제 어렵다!…비 오듯 땀 쏟더니 1:4...",
      "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027277",
      "t": "2026-12-28T21:47:00+09:00",
      "by": "spotvnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "이정후",
-   "kind": "야구",
-   "count": 11,
-   "angles": [
-    "경기 결과"
-   ],
-   "items": [
-    {
-     "title": "이정후 , 149안타 1490만 원에 1000만 원 더해 2490만 원 기부…8년째 나눔",
-     "link": "https://www.wikitree.co.kr/articles/1187409",
-     "t": "2026-12-29T16:06:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "악뮤·공유· 이정후 , 연말 물들인 ‘어린이 기부’ 릴레이",
-     "link": "https://sports.donga.com/ent/article/all/20261229/135283465/1",
-     "t": "2026-12-29T14:12:00+09:00",
-     "by": "sports.donga.com"
-    },
-    {
-     "title": "\"KBO KIA 김도영, 이정후 넘고 MLB 진출 가능\" 스카우트가 짚은 핵심 변...",
-     "link": "https://www.ftimes.kr/news/articleView.html?idxno=41938",
-     "t": "2026-12-28T21:30:00+09:00",
-     "by": "ftimes.kr"
-    },
-    {
-     "title": "이정후 옆자리 새 주인은 누구…'타율 .170' 베이더 자리 노리는 SF 젊은...",
-     "link": "http://www.osen.co.kr/article/G1112928992",
-     "t": "2026-12-28T20:21:00+09:00",
-     "by": "osen.co.kr"
-    },
-    {
-     "title": "[나눔 트렌드] 메이저리거 이정후 , 크리스마스 맞아 장애어린이 위해 푸...",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=159075",
-     "t": "2026-12-28T19:02:00+09:00",
-     "by": "ibabynews.com"
     }
    ]
   },
@@ -574,6 +534,46 @@
      "link": "http://www.starnewsk.com/news/articleView.html?idxno=62672",
      "t": "2026-12-28T17:36:00+09:00",
      "by": "starnewsk.com"
+    }
+   ]
+  },
+  {
+   "name": "이정후",
+   "kind": "야구",
+   "count": 10,
+   "angles": [
+    "경기 결과"
+   ],
+   "items": [
+    {
+     "title": "이정후 , 149안타 1490만 원에 1000만 원 더해 2490만 원 기부…8년째 나눔",
+     "link": "https://www.wikitree.co.kr/articles/1187409",
+     "t": "2026-12-29T16:06:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "\"KBO KIA 김도영, 이정후 넘고 MLB 진출 가능\" 스카우트가 짚은 핵심 변...",
+     "link": "https://www.ftimes.kr/news/articleView.html?idxno=41938",
+     "t": "2026-12-28T21:30:00+09:00",
+     "by": "ftimes.kr"
+    },
+    {
+     "title": "이정후 옆자리 새 주인은 누구…'타율 .170' 베이더 자리 노리는 SF 젊은...",
+     "link": "http://www.osen.co.kr/article/G1112928992",
+     "t": "2026-12-28T20:21:00+09:00",
+     "by": "osen.co.kr"
+    },
+    {
+     "title": "[나눔 트렌드] 메이저리거 이정후 , 크리스마스 맞아 장애어린이 위해 푸...",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=159075",
+     "t": "2026-12-28T19:02:00+09:00",
+     "by": "ibabynews.com"
+    },
+    {
+     "title": "'대박!' 이정후 , 크리스마스 맞아 장애어린이 위해 2490만 원 기부…8년...",
+     "link": "https://mhnse.com/news/articleView.html?idxno=1755713",
+     "t": "2026-12-28T18:51:00+09:00",
+     "by": "mhnse.com"
     }
    ]
   },
@@ -657,6 +657,46 @@
    ]
   },
   {
+   "name": "KBO",
+   "kind": "야구",
+   "count": 7,
+   "angles": [
+    "이적·계약"
+   ],
+   "items": [
+    {
+     "title": "'박동원 영입' 두산, 10개월 만에 KBO 리그 구단 관심도 1위",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899527",
+     "t": "2026-12-29T20:10:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
+    {
+     "title": "'한 곡만 보여주고 나머지는 따로' NBA 중계 끝나자 록밴드 등장.. KBO 5년...",
+     "link": "http://www.osen.co.kr/article/G1112929380",
+     "t": "2026-12-29T16:41:00+09:00",
+     "by": "osen.co.kr"
+    },
+    {
+     "title": "장기화되는 MLB 직장폐쇄…KBO 영향도 적지 않다?",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750124&ref=A",
+     "t": "2026-12-28T21:49:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "\"KBO KIA 김도영, 이정후 넘고 MLB 진출 가능\" 스카우트가 짚은 핵심 변...",
+     "link": "https://www.ftimes.kr/news/articleView.html?idxno=41938",
+     "t": "2026-12-28T21:30:00+09:00",
+     "by": "ftimes.kr"
+    },
+    {
+     "title": "'충격 반전' KBO에서 대폭망했는데…발라조빅-다익손 영웅 등극! 내년에...",
+     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027106",
+     "t": "2026-12-27T15:22:00+09:00",
+     "by": "spotvnews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "김시우",
    "kind": "골프",
    "count": 7,
@@ -693,44 +733,6 @@
      "link": "https://www.mk.co.kr/article/12243767",
      "t": "2026-12-27T18:10:00+09:00",
      "by": "mk.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "KBO",
-   "kind": "야구",
-   "count": 6,
-   "angles": [],
-   "items": [
-    {
-     "title": "'한 곡만 보여주고 나머지는 따로' NBA 중계 끝나자 록밴드 등장.. KBO 5년...",
-     "link": "http://www.osen.co.kr/article/G1112929380",
-     "t": "2026-12-29T16:41:00+09:00",
-     "by": "osen.co.kr"
-    },
-    {
-     "title": "장기화되는 MLB 직장폐쇄…KBO 영향도 적지 않다?",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750124&ref=A",
-     "t": "2026-12-28T21:49:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "\"KBO KIA 김도영, 이정후 넘고 MLB 진출 가능\" 스카우트가 짚은 핵심 변...",
-     "link": "https://www.ftimes.kr/news/articleView.html?idxno=41938",
-     "t": "2026-12-28T21:30:00+09:00",
-     "by": "ftimes.kr"
-    },
-    {
-     "title": "'충격 반전' KBO에서 대폭망했는데…발라조빅-다익손 영웅 등극! 내년에...",
-     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027106",
-     "t": "2026-12-27T15:22:00+09:00",
-     "by": "spotvnews.co.kr"
-    },
-    {
-     "title": "KBO 진출설 돌았던 161km 파이어볼러…그러나 결국 한국은 아니었다, 日...",
-     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027089",
-     "t": "2026-12-27T13:11:00+09:00",
-     "by": "spotvnews.co.kr"
     }
    ]
   },
@@ -1030,31 +1032,30 @@
    ]
   },
   {
-   "name": "허훈",
-   "kind": "농구",
+   "name": "이예원",
+   "kind": "골프",
    "count": 3,
    "angles": [
-    "대표팀",
     "경기 결과"
    ],
    "items": [
     {
-     "title": "소노 이정현, 데뷔 첫 올스타 투표 1위…유기상·허훈 제쳤다",
-     "link": "https://mhnse.com/news/articleView.html?idxno=1755540",
-     "t": "2026-12-28T17:01:00+09:00",
-     "by": "mhnse.com"
+     "title": "'선행도 톱클래스' KLPGA 이예원, 1억 고액 기부자 모임 '아너 소사이어...",
+     "link": "https://www.starnewskorea.com/sports/2026/12/29/2026122918482276536",
+     "t": "2026-12-29T19:41:00+09:00",
+     "by": "starnewskorea.com"
     },
     {
-     "title": "햄스트링 다친 에이스 허훈의 2주 공백…이상민 KCC 감독 “EASL 원정과 ...",
-     "link": "https://sports.donga.com/sports/article/all/20261227/135270701/1",
-     "t": "2026-12-27T14:08:00+09:00",
-     "by": "sports.donga.com"
+     "title": "프로골퍼 이예원, 사랑의열매 '아너 소사이어티' 가입",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036379",
+     "t": "2026-12-29T15:04:00+09:00",
+     "by": "m-i.kr"
     },
     {
-     "title": "사령관 허훈 빈자리 컸던 KCC “득점이 나와야 신나는 팀인데…”",
-     "link": "https://www.sportsworldi.com/newsView/20261226504288",
-     "t": "2026-12-26T19:12:00+09:00",
-     "by": "sportsworldi.com"
+     "title": "KLPGA 이예원, 사랑의열매 아너 소사이어티 가입",
+     "link": "https://biz.heraldcorp.com/article/10983075?ref=naver",
+     "t": "2026-12-29T14:39:00+09:00",
+     "by": "biz.heraldcorp.com"
     }
    ]
   },
@@ -1088,27 +1089,29 @@
    ]
   },
   {
-   "name": "LPGA",
+   "name": "김효주",
    "kind": "골프",
    "count": 2,
-   "angles": [],
+   "angles": [
+    "경기 결과"
+   ],
    "items": [
+    {
+     "title": "'유해란 세계 3위' 한국 여자골프 3명 톱10…김효주 6위·김세영 9위 연...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856072",
+     "t": "2026-12-29T18:48:00+09:00",
+     "by": "jemin.com"
+    },
     {
      "title": "유해란·김효주·김세영, 한국선수 3명으로 한해 마감 [ LPGA ]",
      "link": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022936",
      "t": "2026-12-29T18:10:00+09:00",
      "by": "golfhankook.hankooki.com"
-    },
-    {
-     "title": "LPGA 대회 공식 편입, 해외 대회 새로 포함…내년 KLPGA 투어, 총상금 36...",
-     "link": "https://sports.khan.co.kr/article/202612291351003?pt=nv",
-     "t": "2026-12-29T13:52:00+09:00",
-     "by": "sports.khan.co.kr"
     }
    ]
   },
   {
-   "name": "김효주",
+   "name": "유해란",
    "kind": "골프",
    "count": 2,
    "angles": [

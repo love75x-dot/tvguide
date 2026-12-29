@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-30 07:10 (한국 시간)
+갱신: 2026-12-30 07:42 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 91건) · 많이 다룬 방향: 에 좋은, 효능
 - **독감** (질환·증상, 기사 26건)
@@ -18,6 +18,8 @@
 - **염증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 햄버거·스테이크 등 칼로리 폭탄 천지, 방심하면 살찌기 딱 좋은 환경... (osen.co.kr) http://www.osen.co.kr/article/G1112929722
+- 소마젠, 모더나 암백신 수혜…지니너스는 첫 기술수출 기대[바이오맥짚... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02397686645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 우리 반려견 ‘진짜 나이’ 보는 법, 건강 관리법 안내 (newsam.co.kr) https://www.newsam.co.kr/news/article.html?no=44804
 - [신년인터뷰] 천기옥 울산 동구청장 "주민 건강 ·돌봄에 집중" (yna.co.kr) https://www.yna.co.kr/view/AKR20261229098200057?input=1195m
 - [건강칼럼] 내 체력은 몇 점일까?…60대보다 체력 떨어지는 40·50대 (kor.theasian.asia) http://kor.theasian.asia/archives/427359
@@ -46,5 +48,3 @@
 - 혈압 낮추고 싶다면?… 아침에 실천하면 좋은 습관 6가지 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1201537
 - 혈압 오르는 겨울, 소리 없이 커지는 ‘대동맥류’ 주의 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902473.html
 - "인공 고관절 수술 전 빈혈부터 살펴야?"…수혈 환자 합병증 위험 높았... (mkhealth.co.kr) https://www.mkhealth.co.kr/news/articleView.html?idxno=81403
-- “ 혈당 널뛰게 한다” 매일 먹는 음식에 들어가 있던 것… 정체는? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901046.html
-- 병원 가려 버스 타던 산골 어르신…AI가 집에서 혈압· 혈당 관리 돕는다 (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/30/2026121816403855719

@@ -1,10 +1,10 @@
 {
- "at": "2026-12-30T07:10:48.883163+09:00",
+ "at": "2026-12-30T07:42:31.262669+09:00",
  "sample": {
   "1": {
    "success": true,
    "tab": "terrestrial-daily",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "market": "전국",
    "ch_group": 1,
    "precision": 1,
@@ -17,24 +17,24 @@
      "rank": 1,
      "channel": "KBS1",
      "program": "KBS1일일드라마(엄마가미쳤어요)",
-     "value": 12.0
+     "value": 11.1
     },
     {
      "rank": 2,
      "channel": "KBS2",
      "program": "KBS2일일드라마(욕망의덫)",
-     "value": 9.2
+     "value": 9.3
     }
    ],
-   "latest_daily": "2026-12-28",
+   "latest_daily": "2026-12-29",
    "latest_weekly": "2026-12-21 ~ 2026-12-27",
-   "latest_daily_raw": "20261228",
+   "latest_daily_raw": "20261229",
    "latest_weekly_raw": "20261221-20261227"
   },
   "2": {
    "success": true,
    "tab": "general-daily",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "market": "전국",
    "ch_group": 2,
    "precision": 3,
@@ -45,26 +45,26 @@
    "data": [
     {
      "rank": 1,
-     "channel": "JTBC",
-     "program": "JTBC뉴스룸",
-     "value": 2.732
+     "channel": "MBN",
+     "program": "전설의사내2부",
+     "value": 3.007
     },
     {
      "rank": 2,
-     "channel": "채널A",
-     "program": "뉴스A",
-     "value": 2.569
+     "channel": "JTBC",
+     "program": "JTBC뉴스룸",
+     "value": 2.857
     }
    ],
-   "latest_daily": "2026-12-28",
+   "latest_daily": "2026-12-29",
    "latest_weekly": "2026-12-21 ~ 2026-12-27",
-   "latest_daily_raw": "20261228",
+   "latest_daily_raw": "20261229",
    "latest_weekly_raw": "20261221-20261227"
   },
   "3": {
    "success": true,
    "tab": "cable-daily",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "market": "전국",
    "ch_group": 3,
    "precision": 3,
@@ -75,20 +75,20 @@
    "data": [
     {
      "rank": 1,
-     "channel": "tvN",
-     "program": "두번째시그널<본>",
-     "value": 7.362
+     "channel": "YTN",
+     "program": "뉴스UP",
+     "value": 1.433
     },
     {
      "rank": 2,
-     "channel": "tvN",
-     "program": "벌거벗은세계사<본>",
-     "value": 2.35
+     "channel": "연합뉴스TV",
+     "program": "뉴스포커스",
+     "value": 1.278
     }
    ],
-   "latest_daily": "2026-12-28",
+   "latest_daily": "2026-12-29",
    "latest_weekly": "2026-12-21 ~ 2026-12-27",
-   "latest_daily_raw": "20261228",
+   "latest_daily_raw": "20261229",
    "latest_weekly_raw": "20261221-20261227"
   }
  }

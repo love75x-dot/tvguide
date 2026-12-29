@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-30 07:10 (한국 시간)
+갱신: 2026-12-30 07:42 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 80건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
 - **김장** (계절 살림, 기사 36건)
@@ -33,6 +33,7 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- [Who Is ?] 이현준 쌍용C&E 대표집행임원 사장 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455565
 - [위키꿀팁] 굴 씻는 법과 생굴 냉장 보관, '비누' 없이 씻어 5도 이하로... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187515
 - [Who Is ?] 허민호 신세계까사 대표이사 겸 신세계인터내셔날 코스메틱... (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455494
 - 삼성·LG 난방 시장 공략에…귀뚜라미·경동나비엔 '다른 승부수' (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1439810
@@ -52,4 +53,3 @@
 - [위키꿀팁] 울 니트 줄었을 때 세탁 하고 모양 잡는 법, '찬물'과 수건 6... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187481
 - 한겨울에도 예외 없다…밤잠 푹 자는 보일러 온도는? (lady.khan.co.kr) https://lady.khan.co.kr/khlady.html?mode=view&artid=202612292210001&code=14
 - 김정난, 첫 김장 배추 4포기 만에 방전…박미선 "우리 집은 100포기" 일침... (tenasia.co.kr) https://www.tenasia.co.kr/article/2026122993984
-- 신용보증기금, 대구 동구 취약계층 20가구에 연탄 6000장 기부 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=2026122911554823959817d053b9_7

@@ -1,22 +1,40 @@
 {
- "updated": "2026-12-30T07:10:52.241097+09:00",
+ "updated": "2026-12-30T07:42:35.002996+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 24,
+   "count": 23,
    "pinned": true,
    "items": [
     {
-     "title": "[신년인터뷰] 박상준 부산 강서구청장 \"부울경 잇는 광역 교통 중심지로...",
-     "link": "https://www.yna.co.kr/view/AKR20261229106000051?input=1195m",
-     "t": "2026-12-30T07:10:00+09:00",
-     "by": "yna.co.kr"
+     "title": "고양시민 83.4% '거주 만족'…'교통·일자리 개선' 요구 ↑",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=574162",
+     "t": "2026-12-30T07:30:00+09:00",
+     "by": "joongangenews.com"
+    },
+    {
+     "title": "추미애, 경기남부 광역철도 주민들로부터 감사장…\"철도사업 44개 반영 교...",
+     "link": "https://view.asiae.co.kr/article/2026123007273869453",
+     "t": "2026-12-30T07:27:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "기차 탈 때 승강장까지 동행…교통약자 도우미 신청",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=433477",
+     "t": "2026-12-30T07:22:00+09:00",
+     "by": "vegannews.co.kr"
     },
     {
      "title": "세종~공주 BRT 내년 1월30일 개통…세종시 운영비 50% 부담",
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2036530",
      "t": "2026-12-30T07:10:00+09:00",
      "by": "m-i.kr"
+    },
+    {
+     "title": "[신년인터뷰] 박상준 부산 강서구청장 \"부울경 잇는 광역 교통 중심지로...",
+     "link": "https://www.yna.co.kr/view/AKR20261229106000051?input=1195m",
+     "t": "2026-12-30T07:10:00+09:00",
+     "by": "yna.co.kr"
     },
     {
      "title": "[신년인터뷰] 유명현 산청군수 \" 도로 ·관광·복지분야 핵심 사업 추진\"",
@@ -35,30 +53,12 @@
      "link": "https://www.munhwa.com/article/11642119?ref=naver",
      "t": "2026-12-30T06:27:00+09:00",
      "by": "munhwa.com"
-    },
-    {
-     "title": "[결산 2026] AI· 철도 망 앞세운 증평군…새 도시 모델 제시",
-     "link": "https://www.news1.kr/local/sejong-chungbuk/6397764",
-     "t": "2026-12-30T06:10:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "[사설] 행정수도 경쟁력 높일 고속 철도 세종 연결선",
-     "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2243032",
-     "t": "2026-12-30T06:00:00+09:00",
-     "by": "cctoday.co.kr"
-    },
-    {
-     "title": "日 도쿄, 아시아 최초의 지하철 개통 [김정한의 역사&오늘]",
-     "link": "https://www.news1.kr/life-culture/general-cultural/6402274",
-     "t": "2026-12-30T06:00:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },
   {
    "name": "부동산 호재",
-   "count": 20,
+   "count": 19,
    "pinned": true,
    "items": [
     {
@@ -98,24 +98,67 @@
      "by": "biz.heraldcorp.com"
     },
     {
-     "title": "서울시, 역세권 민간 도심복합 개발 본격화…용적률 500% 적용",
-     "link": "https://www.dailian.co.kr/news/view/1733394/?sc=Naver",
+     "title": "서울시, 주거중심형 도심복합 개발 기준 마련…용적률 500% 내 원칙",
+     "link": "https://www.news1.kr/realestate/general/6402242",
      "t": "2026-12-30T06:00:00+09:00",
-     "by": "dailian.co.kr"
+     "by": "news1.kr"
     },
     {
-     "title": "주거중심 민간도심복합 개발 , 용적률 500%내로…기반시설 우선확보",
-     "link": "https://www.yna.co.kr/view/AKR20261229163400004?input=1195m",
+     "title": "서울시, 역세권 '민간 도심복합 개발 ' 본격…용적률 최대 500%",
+     "link": "https://view.asiae.co.kr/article/2026122916500735235",
      "t": "2026-12-30T06:00:00+09:00",
-     "by": "yna.co.kr"
+     "by": "view.asiae.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "정책브리핑",
+   "count": 3,
+   "pinned": true,
+   "items": [
+    {
+     "title": "소방 안전 관리부터 시설 점검 보고까지 소방서 방문없이, 이제 정부24에서 해결",
+     "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795907&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+     "t": "2026-12-30T07:42:35.002996+09:00",
+     "by": "정책브리핑"
+    },
+    {
+     "title": "2027년 노인 의료급여 수급권자 건강검진 확대로 건강보험 가입자와 동일 혜택",
+     "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795906&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+     "t": "2026-12-30T07:42:35.002996+09:00",
+     "by": "정책브리핑"
+    },
+    {
+     "title": "받아 쓰던 지구 자전 정보, 이제 직접 만든다",
+     "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795905&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
+     "t": "2026-12-30T07:42:35.002996+09:00",
+     "by": "정책브리핑"
     }
    ]
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 40,
+   "count": 42,
    "pinned": true,
    "items": [
+    {
+     "title": "물가에 털리고 세금에 울던 '유리지갑'…내년엔 숨통 트이나",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318867",
+     "t": "2026-12-30T07:38:00+09:00",
+     "by": "straightnews.co.kr"
+    },
+    {
+     "title": "내년부터 월급 쟁이 세금 줄어든다... 점심값 25만원까지 세금 안 뗀다.",
+     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69279?feed=na",
+     "t": "2026-12-30T07:24:00+09:00",
+     "by": "jibs.co.kr"
+    },
+    {
+     "title": "소득세 물가연동 추진…총급여 8500만원 직장인 최대 55만원 감세",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=793483",
+     "t": "2026-12-30T07:22:00+09:00",
+     "by": "slist.kr"
+    },
     {
      "title": "직장인 세금 줄인다더니…연봉 5천만원, 세금 19만원 덜 낸다",
      "link": "https://biz.sbs.co.kr/article_hub/20000355735?division=NAVER",
@@ -145,31 +188,31 @@
      "link": "http://www.joseilbo.com/news/news_read.php?uid=582821&class=10&grp=",
      "t": "2026-12-30T06:41:00+09:00",
      "by": "joseilbo.com"
-    },
-    {
-     "title": "동일가치노동에 남녀 직군의 임금체계를 달리한 것은 차별이라 본 판결",
-     "link": "https://www.labortoday.co.kr/news/articleView.html?idxno=238486",
-     "t": "2026-12-30T06:34:00+09:00",
-     "by": "labortoday.co.kr"
-    },
-    {
-     "title": "연봉 5천만 원 직장인, 19만 원 덜 낸다",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915440&plink=ORI&cooper=NAVER",
-     "t": "2026-12-30T06:31:00+09:00",
-     "by": "sbs.co.kr"
-    },
-    {
-     "title": "'유리지갑' 세금 100조 시대 눈앞…연봉 5000만원 감세는 19만원뿐",
-     "link": "https://www.mt.co.kr/economy/2026/12/30/2026122921500836554",
-     "t": "2026-12-30T06:30:00+09:00",
-     "by": "mt.co.kr"
     }
    ]
   },
   {
-   "name": "금리",
-   "count": 22,
+   "name": "국채 금리",
+   "count": 14,
    "items": [
+    {
+     "title": "[뉴욕증시 마감] 美 국채 금리 상승·기술주 약세에 하락…나스닥 0.61%↓",
+     "link": "https://www.ajunews.com/view/20261230072455599",
+     "t": "2026-12-30T07:30:00+09:00",
+     "by": "ajunews.com"
+    },
+    {
+     "title": "[채권/외환] 美 국채 금리 연중 최고치 근접…달러, 유로 대비 22개월래 ...",
+     "link": "https://www.newspim.com/news/view/20261230000063",
+     "t": "2026-12-30T07:22:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "뉴욕증시, 국채 금리 상승·제미나이 코드 해킹에 연이틀 하락",
+     "link": "https://biz.chosun.com/international/international_economy/2026/12/30/RPWD3NFALVFGXLAXF7EO7N4VUU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-30T07:16:00+09:00",
+     "by": "biz.chosun.com"
+    },
     {
      "title": "AI 불안에 국채 금리 까지 급등…美증시 이틀 연속 하락",
      "link": "https://www.dailian.co.kr/news/view/1733518/?sc=Naver",
@@ -177,71 +220,23 @@
      "by": "dailian.co.kr"
     },
     {
-     "title": "ECB 세 번 올려 금리 차 좁혔는데…유로 올해 9% 하락, 2015년 이후 최악...",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582826&class=18&grp=",
-     "t": "2026-12-30T07:05:00+09:00",
-     "by": "joseilbo.com"
-    },
-    {
-     "title": "[김용남의 글로벌 부동산 ] 금리 반전 시대, 2027 일본·미국·유럽 부동...",
-     "link": "https://www.newspim.com/news/view/20261229000803",
-     "t": "2026-12-30T07:00:00+09:00",
-     "by": "newspim.com"
-    },
-    {
      "title": "[뉴욕증시] 국채 금리 상승·구글 해킹, 이틀째 하락···반도체·빅테크...",
      "link": "https://www.seoulfn.com/news/articleView.html?idxno=647191",
      "t": "2026-12-30T06:58:00+09:00",
      "by": "seoulfn.com"
-    },
-    {
-     "title": "美 증시, 국채 금리 상승·구글 해킹에 빅테크 줄하락…멀어지는 산타랠...",
-     "link": "https://www.kukinews.com/article/view/kuk202612300007?mtm_campaign=naver",
-     "t": "2026-12-30T06:52:00+09:00",
-     "by": "kukinews.com"
-    }
-   ]
-  },
-  {
-   "name": "김연경",
-   "count": 21,
-   "items": [
-    {
-     "title": "김연경 대상·김민 수상소감 '패싱'→전현무 90도 사과…웃고 울컥한 'M...",
-     "link": "https://www.mydaily.co.kr/page/view/2026122923044889377",
-     "t": "2026-12-30T07:06:00+09:00",
-     "by": "mydaily.co.kr"
-    },
-    {
-     "title": "'배구 여제' 김연경, 유재석 10번째 MBC 대상 막았다…전현무는 사과·허...",
-     "link": "https://www.tenasia.co.kr/article/2026123096024",
-     "t": "2026-12-30T07:01:00+09:00",
-     "by": "tenasia.co.kr"
-    },
-    {
-     "title": "김연경, MBC 연예대상 '대상'…강호동 이후 18년 만 선수 출신",
-     "link": "https://www.hankyung.com/article/2026123096837",
-     "t": "2026-12-30T06:58:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "김연경, 女운동선수 최초 MBC 연예대상...\"꿈을 향한 이들 응원\"",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=793465",
-     "t": "2026-12-30T06:48:00+09:00",
-     "by": "slist.kr"
-    },
-    {
-     "title": "김연경, 신인상 1년 만에 MBC 연예대상 수상",
-     "link": "https://www.etoday.co.kr/news/view/2666618",
-     "t": "2026-12-30T06:46:00+09:00",
-     "by": "etoday.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 16,
+   "count": 15,
    "items": [
+    {
+     "title": "뉴욕증시 나스닥100 '또 하락'..보안주 '활짝', 반도체·AI주 '뚝'",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174418",
+     "t": "2026-12-30T07:32:00+09:00",
+     "by": "choicenews.co.kr"
+    },
     {
      "title": "반도체 ETF 한 달 반등했지만…3개월 수익률은 충격적인 숫자",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519009",
@@ -265,12 +260,78 @@
      "link": "http://www.newskr.kr/news/articleView.html?idxno=109395",
      "t": "2026-12-30T06:54:00+09:00",
      "by": "newskr.kr"
+    }
+   ]
+  },
+  {
+   "name": "뉴욕증시",
+   "count": 12,
+   "items": [
+    {
+     "title": "뉴욕증시 나스닥100 '또 하락'..보안주 '활짝', 반도체·AI주 '뚝'",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174418",
+     "t": "2026-12-30T07:32:00+09:00",
+     "by": "choicenews.co.kr"
+    },
+    {
+     "title": "뉴욕증시, 국채 금리 상승·제미나이 코드 해킹에 연이틀 하락",
+     "link": "https://biz.chosun.com/international/international_economy/2026/12/30/RPWD3NFALVFGXLAXF7EO7N4VUU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-30T07:16:00+09:00",
+     "by": "biz.chosun.com"
+    },
+    {
+     "title": "뉴욕증시 이틀 연속 하락…AI·반도체주 약세 산타랠리 기대 후퇴",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99299",
+     "t": "2026-12-30T07:10:00+09:00",
+     "by": "thefairnews.co.kr"
+    },
+    {
+     "title": "뉴욕증시, 4년 연속 강세 마무리 눈앞…내년에는 조정? [증시전략]",
+     "link": "https://biz.sbs.co.kr/article_hub/20000355733?division=NAVER",
+     "t": "2026-12-30T07:03:00+09:00",
+     "by": "biz.sbs.co.kr"
     },
     {
      "title": "뉴욕증시, 美 10년물 금리 5.07%대 상승·반도체 규제 경계에 이틀째 하...",
      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065562975171501",
      "t": "2026-12-30T06:52:00+09:00",
      "by": "megaeconomy.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "김연경",
+   "count": 14,
+   "items": [
+    {
+     "title": "“현무 씨 미안” 유재석→기안84 예상 적중했다…‘신인감독2’ 김연경...",
+     "link": "https://isplus.com/article/view/isp202612300011",
+     "t": "2026-12-30T07:39:00+09:00",
+     "by": "isplus.com"
+    },
+    {
+     "title": "‘식빵 언니’ 김연경, 이제 예능황제…기안84 이후 두 번째 비연예인,...",
+     "link": "https://biz.heraldcorp.com/article/10983501?ref=naver",
+     "t": "2026-12-30T07:26:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "‘코트 여왕’ 김연경, 예능도 접수했다…MBC 연예대상 대상",
+     "link": "https://sports.khan.co.kr/article/202612300721003?pt=nv",
+     "t": "2026-12-30T07:22:00+09:00",
+     "by": "sports.khan.co.kr"
+    },
+    {
+     "title": "김연경 대상·김민 수상소감 '패싱'→전현무 90도 사과…웃고 울컥한 'M...",
+     "link": "https://www.mydaily.co.kr/page/view/2026122923044889377",
+     "t": "2026-12-30T07:06:00+09:00",
+     "by": "mydaily.co.kr"
+    },
+    {
+     "title": "'배구 여제' 김연경, 유재석 10번째 MBC 대상 막았다…전현무는 사과·허...",
+     "link": "https://www.tenasia.co.kr/article/2026123096024",
+     "t": "2026-12-30T07:01:00+09:00",
+     "by": "tenasia.co.kr"
     }
    ]
   },
@@ -285,18 +346,6 @@
      "by": "biz.heraldcorp.com"
     },
     {
-     "title": "서울시, 역세권 민간 도심복합 개발 본격화…용적률 500% 적용",
-     "link": "https://www.dailian.co.kr/news/view/1733394/?sc=Naver",
-     "t": "2026-12-30T06:00:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "서울시, 민간 도심복합 개발 사업 운영기준 마련···“내실있는 개발 지...",
-     "link": "https://www.khan.co.kr/article/202612300600151",
-     "t": "2026-12-30T06:00:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
      "title": "서울시, 민간 도심복합 개발 사업 기준 마련…주택 공급 촉진",
      "link": "https://www.newsis.com/view/NISX20261229_0003928262",
      "t": "2026-12-30T06:00:00+09:00",
@@ -307,42 +356,18 @@
      "link": "https://view.asiae.co.kr/article/2026122916500735235",
      "t": "2026-12-30T06:00:00+09:00",
      "by": "view.asiae.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "뉴욕증시",
-   "count": 10,
-   "items": [
-    {
-     "title": "뉴욕증시 이틀 연속 하락…AI·반도체주 약세 산타랠리 기대 후퇴",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99299",
-     "t": "2026-12-30T07:10:00+09:00",
-     "by": "thefairnews.co.kr"
     },
     {
-     "title": "뉴욕증시, 4년 연속 강세 마무리 눈앞…내년에는 조정? [증시전략]",
-     "link": "https://biz.sbs.co.kr/article_hub/20000355733?division=NAVER",
-     "t": "2026-12-30T07:03:00+09:00",
-     "by": "biz.sbs.co.kr"
+     "title": "서울시, 민간 도심복합 개발 사업 운영 기준 마련... 역세권 에 양질의 주택...",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127797",
+     "t": "2026-12-30T06:00:00+09:00",
+     "by": "bbsi.co.kr"
     },
     {
-     "title": "뉴욕증시, 반도체주 약세에 이틀째 하락…엔비디아 1.23%↓",
-     "link": "https://news.tf.co.kr/read/world/2406866.htm",
-     "t": "2026-12-30T06:52:00+09:00",
-     "by": "tf.co.kr"
-    },
-    {
-     "title": "뉴욕증시 연이틀 하락…국채 금리 상승·구글 해킹에 나스닥 0.6%↓",
-     "link": "https://www.munhwa.com/article/11642123?ref=naver",
-     "t": "2026-12-30T06:52:00+09:00",
-     "by": "munhwa.com"
-    },
-    {
-     "title": "뉴욕증시, 美 10년물 금리 5.07%대 상승·반도체 규제 경계에 이틀째 하...",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065562975171501",
-     "t": "2026-12-30T06:52:00+09:00",
-     "by": "megaeconomy.co.kr"
+     "title": "서울시, 주거중심형 도심복합 개발 기준 마련…용적률 500% 내 원칙",
+     "link": "https://www.news1.kr/realestate/general/6402242",
+     "t": "2026-12-30T06:00:00+09:00",
+     "by": "news1.kr"
     }
    ]
   },

@@ -1,39 +1,43 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-30 07:10 (한국 시간)
+갱신: 2026-12-30 07:42 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 24곳)
-   - [신년인터뷰] 박상준 부산 강서구청장 "부울경 잇는 광역 교통 중심지로... https://www.yna.co.kr/view/AKR20261229106000051?input=1195m
-   - 세종~공주 BRT 내년 1월30일 개통…세종시 운영비 50% 부담 https://www.m-i.kr/news/articleView.html?idxno=2036530
-   - [신년인터뷰] 유명현 산청군수 " 도로 ·관광·복지분야 핵심 사업 추진" https://www.yna.co.kr/view/AKR20261229071100052?input=1195m
-2. **부동산 호재** (언론사 20곳)
+1. **도로·교통·철도 호재** (언론사 23곳)
+   - 고양시민 83.4% '거주 만족'…'교통·일자리 개선' 요구 ↑ https://www.joongangenews.com/news/articleView.html?idxno=574162
+   - 추미애, 경기남부 광역철도 주민들로부터 감사장…"철도사업 44개 반영 교... https://view.asiae.co.kr/article/2026123007273869453
+   - 기차 탈 때 승강장까지 동행…교통약자 도우미 신청 https://www.vegannews.co.kr/news/article.html?no=433477
+2. **부동산 호재** (언론사 19곳)
    - 건설업계, 목동·송파부터 1기 신도시까지...2027년 정비사업 이어간다 https://www.ceoscoredaily.com/page/view/2026122916303160906
    - 화성 동탄1·2 신도시 에 2028년까지 1만세대 추가 공급 https://www.edaily.co.kr/News/Read?newsId=02246806645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
    - [법률라운지] 재개발 구역 내 일부 건축물에 대한 권리산정기준일 변경의... https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612271327009710873
-3. **월급·생활 속 경제** (언론사 40곳)
-   - 직장인 세금 줄인다더니…연봉 5천만원, 세금 19만원 덜 낸다 https://biz.sbs.co.kr/article_hub/20000355735?division=NAVER
-   - [전국 포커스] 수원시 '반값생활비' 34개 사업 추진… 시민 지갑 가벼워... https://www.newscj.com/news/articleView.html?idxno=3461828
-   - “이달엔 월급 만큼, 내년 초 연봉 절반” 13억 집이 18억 된 동탄, 또 돈... https://biz.heraldcorp.com/article/10983302?ref=naver
-4. **금리** (언론사 22곳)
-   - AI 불안에 국채 금리 까지 급등…美증시 이틀 연속 하락 https://www.dailian.co.kr/news/view/1733518/?sc=Naver
-   - ECB 세 번 올려 금리 차 좁혔는데…유로 올해 9% 하락, 2015년 이후 최악... http://www.joseilbo.com/news/news_read.php?uid=582826&class=18&grp=
-   - [김용남의 글로벌 부동산 ] 금리 반전 시대, 2027 일본·미국·유럽 부동... https://www.newspim.com/news/view/20261229000803
-5. **김연경** (언론사 21곳)
-   - 김연경 대상·김민 수상소감 '패싱'→전현무 90도 사과…웃고 울컥한 'M... https://www.mydaily.co.kr/page/view/2026122923044889377
-   - '배구 여제' 김연경, 유재석 10번째 MBC 대상 막았다…전현무는 사과·허... https://www.tenasia.co.kr/article/2026123096024
-   - 김연경, MBC 연예대상 '대상'…강호동 이후 18년 만 선수 출신 https://www.hankyung.com/article/2026123096837
-6. **반도체** (언론사 16곳)
+3. **정책브리핑** (언론사 3곳)
+   - 소방 안전 관리부터 시설 점검 보고까지 소방서 방문없이, 이제 정부24에서 해결 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795907&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=
+   - 2027년 노인 의료급여 수급권자 건강검진 확대로 건강보험 가입자와 동일 혜택 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795906&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=
+   - 받아 쓰던 지구 자전 정보, 이제 직접 만든다 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795905&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=
+4. **월급·생활 속 경제** (언론사 42곳)
+   - 물가에 털리고 세금에 울던 '유리지갑'…내년엔 숨통 트이나 https://www.straightnews.co.kr/news/articleView.html?idxno=318867
+   - 내년부터 월급 쟁이 세금 줄어든다... 점심값 25만원까지 세금 안 뗀다. https://www.jibs.co.kr/news/articles/articlesDetail/69279?feed=na
+   - 소득세 물가연동 추진…총급여 8500만원 직장인 최대 55만원 감세 https://www.slist.kr/news/articleView.html?idxno=793483
+5. **국채 금리** (언론사 14곳)
+   - [뉴욕증시 마감] 美 국채 금리 상승·기술주 약세에 하락…나스닥 0.61%↓ https://www.ajunews.com/view/20261230072455599
+   - [채권/외환] 美 국채 금리 연중 최고치 근접…달러, 유로 대비 22개월래 ... https://www.newspim.com/news/view/20261230000063
+   - 뉴욕증시, 국채 금리 상승·제미나이 코드 해킹에 연이틀 하락 https://biz.chosun.com/international/international_economy/2026/12/30/RPWD3NFALVFGXLAXF7EO7N4VUU/?utm_source=naver&utm_medium=original&utm_campaign=biz
+6. **반도체** (언론사 15곳)
+   - 뉴욕증시 나스닥100 '또 하락'..보안주 '활짝', 반도체·AI주 '뚝' http://www.choicenews.co.kr/news/articleView.html?idxno=174418
    - 반도체 ETF 한 달 반등했지만…3개월 수익률은 충격적인 숫자 https://www.pinpointnews.co.kr/news/articleView.html?idxno=519009
    - 이승우 "좋은 기업도 비싸면 경계, 외국인 투자원칙 주목… 반도체, 고... https://www.newscj.com/news/articleView.html?idxno=3461834
-   - [뉴욕증시] 국채 금리 상승·구글 해킹, 이틀째 하락···반도체·빅테크... https://www.seoulfn.com/news/articleView.html?idxno=647191
-7. **도심복합 개발** (언론사 7곳)
-   - 서울시, 역세권 민간 도심복합 개발 기준 마련…용적률·용도지역 등 [부... https://biz.heraldcorp.com/article/10983488?ref=naver
-   - 서울시, 역세권 민간 도심복합 개발 본격화…용적률 500% 적용 https://www.dailian.co.kr/news/view/1733394/?sc=Naver
-   - 서울시, 민간 도심복합 개발 사업 운영기준 마련···“내실있는 개발 지... https://www.khan.co.kr/article/202612300600151
-8. **뉴욕증시** (언론사 10곳)
+7. **뉴욕증시** (언론사 12곳)
+   - 뉴욕증시 나스닥100 '또 하락'..보안주 '활짝', 반도체·AI주 '뚝' http://www.choicenews.co.kr/news/articleView.html?idxno=174418
+   - 뉴욕증시, 국채 금리 상승·제미나이 코드 해킹에 연이틀 하락 https://biz.chosun.com/international/international_economy/2026/12/30/RPWD3NFALVFGXLAXF7EO7N4VUU/?utm_source=naver&utm_medium=original&utm_campaign=biz
    - 뉴욕증시 이틀 연속 하락…AI·반도체주 약세 산타랠리 기대 후퇴 https://www.thefairnews.co.kr/news/articleView.html?idxno=99299
-   - 뉴욕증시, 4년 연속 강세 마무리 눈앞…내년에는 조정? [증시전략] https://biz.sbs.co.kr/article_hub/20000355733?division=NAVER
-   - 뉴욕증시, 반도체주 약세에 이틀째 하락…엔비디아 1.23%↓ https://news.tf.co.kr/read/world/2406866.htm
-9. **30대 여성** (언론사 5곳)
+8. **김연경** (언론사 14곳)
+   - “현무 씨 미안” 유재석→기안84 예상 적중했다…‘신인감독2’ 김연경... https://isplus.com/article/view/isp202612300011
+   - ‘식빵 언니’ 김연경, 이제 예능황제…기안84 이후 두 번째 비연예인,... https://biz.heraldcorp.com/article/10983501?ref=naver
+   - ‘코트 여왕’ 김연경, 예능도 접수했다…MBC 연예대상 대상 https://sports.khan.co.kr/article/202612300721003?pt=nv
+9. **도심복합 개발** (언론사 7곳)
+   - 서울시, 역세권 민간 도심복합 개발 기준 마련…용적률·용도지역 등 [부... https://biz.heraldcorp.com/article/10983488?ref=naver
+   - 서울시, 민간 도심복합 개발 사업 기준 마련…주택 공급 촉진 https://www.newsis.com/view/NISX20261229_0003928262
+   - 서울시, 역세권 '민간 도심복합 개발 ' 본격…용적률 최대 500% https://view.asiae.co.kr/article/2026122916500735235
+10. **30대 여성** (언론사 5곳)
    - 30대 여성 고용률 10년간 15%P 늘었지만…남녀 임금 격차는 여전 http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005994689
    - 애 낳으면 그만둔다? 30대 여성 달라졌다...10명 중 7명 '일하는 중' https://www.jibs.co.kr/news/articles/articlesDetail/69278?feed=na
    - 30대 여성 고용률 70% 넘었지만…남성 1만원 벌 때 여성은 7200원 https://biz.heraldcorp.com/article/10983486?ref=naver
@@ -48,33 +52,33 @@
 - [패트롤] 과천시-군포시-부천시-안양시-의왕시 (마감 2027-04-27) https://www.ekn.kr/web/view.php?key=20261230026009396
 
 ## 최근 24시간 소식
-- 고객사 발주 감소에 일감 축소..KAI, 보잉 부품 공급계약 2378억원 감액 (kpenews.com) https://kpenews.com/View.aspx?No=4379335
-- AI 불안에 국채 금리 까지 급등…美증시 이틀 연속 하락 (dailian.co.kr) https://www.dailian.co.kr/news/view/1733518/?sc=Naver
-- 해준금 족쇄 풀린 보험사, 배당 기대 '쑥'…"투자는 선별적으로" (dailian.co.kr) https://www.dailian.co.kr/news/view/1733376/?sc=Naver
-- 반도체 ETF 한 달 반등했지만…3개월 수익률은 충격적인 숫자 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519009
-- 30대 여성 고용률 10년간 15%P 늘었지만…남녀 임금 격차는 여전 (mbnmoney.mbn.co.kr) http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005994689
-- [전문] 대미·대남 입장 밝힌 김정은 北최고인민회의 시정연설 (newspim.com) https://www.newspim.com/news/view/20261230000060
-- 뉴욕증시 이틀 연속 하락…AI·반도체주 약세 산타랠리 기대 후퇴 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=99299
-- ‘주담대 갱신 코앞인데…’ 코픽스 급등에 피말리는 ‘영끌족’ (kmib.co.kr) https://www.kmib.co.kr/article/20261230500111
-- [신년인터뷰] 장기수 천안시장 "미래 성장동력 확보·AI 대전환 주력" (yna.co.kr) https://www.yna.co.kr/view/AKR20261228040600063?input=1195m
-- [신년인터뷰] 변광용 거제시장 "시민 일상 회복·민생 경제 활성화" (yna.co.kr) https://www.yna.co.kr/view/AKR20261224137700052?input=1195m
-- [신년인터뷰] 박동식 사천시장 "우주항공복합도시 조성 본격 실천할 것... (yna.co.kr) https://www.yna.co.kr/view/AKR20261229070700052?input=1195m
-- [신년인터뷰] 박상준 부산 강서구청장 "부울경 잇는 광역 교통 중심지로... (yna.co.kr) https://www.yna.co.kr/view/AKR20261229106000051?input=1195m
-- [신년인터뷰] 정영두 김해시장 "민생 회복, 미래 성장 동력 확보에 집중... (yna.co.kr) https://www.yna.co.kr/view/AKR20261224050500052?input=1195m
-- 세종~공주 BRT 내년 1월30일 개통…세종시 운영비 50% 부담 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2036530
-- [신년인터뷰] 유명현 산청군수 "도로·관광·복지분야 핵심 사업 추진" (yna.co.kr) https://www.yna.co.kr/view/AKR20261229071100052?input=1195m
-- [신년인터뷰] 강기윤 창원시장 "새해 창원사랑상품권 발행 5천500억으로... (yna.co.kr) https://www.yna.co.kr/view/AKR20261228136900052?input=1195m
-- [신년인터뷰] 김태석 부산 사하구청장 "스마트산단 전환으로 지역경제 ... (yna.co.kr) https://www.yna.co.kr/view/AKR20261228122800051?input=1195m
-- [신년인터뷰] 김윤철 합천군수 "기본소득·쌍둥이 양수발전소로 새 도약... (yna.co.kr) https://www.yna.co.kr/view/AKR20261224072400052?input=1195m
-- [신년인터뷰] 성낙인 창녕군수 "생활인구 500만·예산 1조원 시대 열 것... (yna.co.kr) https://www.yna.co.kr/view/AKR20261229116700052?input=1195m
-- [신년인터뷰] 진병영 함양군수 "달라지는 여건, 성장 기회로 삼을 것" (yna.co.kr) https://www.yna.co.kr/view/AKR20261229078700052?input=1195m
-- [신년인터뷰] 윤일현 부산 금정구청장 "미래를 여는 성장 도시로" (yna.co.kr) https://www.yna.co.kr/view/AKR20261224069000051?input=1195m
-- [신년인터뷰] 조규일 진주시장 "우주항공·미래 모빌리티 육성할 것" (yna.co.kr) https://www.yna.co.kr/view/AKR20261229071300052?input=1195m
-- [신년인터뷰] 육동한 춘천시장 "청년 일하며 정착하는 도시 조성" (yna.co.kr) https://www.yna.co.kr/view/AKR20261229157500062?input=1195m
-- [신년인터뷰] 하학열 경남 고성군수 "새해는 모든 분야 성과 거두는 해... (yna.co.kr) https://www.yna.co.kr/view/AKR20261229100300052?input=1195m
-- 경주 공무원 구금 사건 협력업체 무자격…“인신매매성” 계절노동자 제... (newsmin.co.kr) https://www.newsmin.co.kr/news/140213/
-- 재정 지원에도 사업성 확보 난항…모듈러주택 발주 주춤[집슐랭] (sedaily.com) https://www.sedaily.com/article/20132354?ref=naver
-- [격변 2026] 사라진 코스닥 징검다리…코넥스 위상은 역주행 (dailian.co.kr) https://www.dailian.co.kr/news/view/1733290/?sc=Naver
-- [2026 영화 결산③] 투자 한파 속 한국영화…넷플릭스로 향한 감독들 (mediapen.com) https://www.mediapen.com/news/view/1147755
-- 이승우 "좋은 기업도 비싸면 경계, 외국인 투자원칙 주목… 반도체, 고... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3461834
-- [질병이 바뀐다, 보험은②] 암 진료비 12조원 시대…외래진료비 10년 새... (fins.co.kr) http://www.fins.co.kr/news/articleView.html?idxno=111179
+- 소방 안전 관리부터 시설 점검 보고까지 소방서 방문없이, 이제 정부24에서 해결 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795907&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=
+- 2027년 노인 의료급여 수급권자 건강검진 확대로 건강보험 가입자와 동일 혜택 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795906&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=
+- 받아 쓰던 지구 자전 정보, 이제 직접 만든다 (정책브리핑) https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795905&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=
+- 이지혜 딸은 결국 출연 철회했는데…KCM 15세 딸, 얼굴 공개하고 틱톡 데... (osen.co.kr) http://www.osen.co.kr/article/G1112929546
+- 대구 기업 내년 최대 화두는 ‘AI 전환·내수 회복’ (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10983561?ref=naver
+- LACMA·라익스 큐레이터가 심사하는 신진 등용문 열렸다 (sedaily.com) https://www.sedaily.com/article/20132261?ref=naver
+- 키움증권 "이마트, 비용 절감·자회사 실적 개선에 반등 기대" (etoday.co.kr) https://www.etoday.co.kr/news/view/2666627
+- [오늘의 AI] 카카오톡, 말 한마디로 메시지 보내고 송금까지...AI 비서 '... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612300653413496d0a8833aad_23
+- 미주 매출 1조 눈앞…아모레퍼, 뉴욕 오피스 두 배로 확장 [김연하의 킬... (sedaily.com) https://www.sedaily.com/article/20132352?ref=naver
+- “현무 씨 미안” 유재석→기안84 예상 적중했다…‘신인감독2’ 김연경... (isplus.com) https://isplus.com/article/view/isp202612300011
+- 물가 에 털리고 세금에 울던 '유리지갑'…내년엔 숨통 트이나 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=318867
+- [전날 애프터마켓] 삼전·닉스 오름폭 줄어⋯코스닥 로봇주 강세 (etoday.co.kr) https://www.etoday.co.kr/news/view/2666623
+- [Special] 2026 제약 · 의료, 헬스케어 분야 리그테이블 (legaltimes.co.kr) http://www.legaltimes.co.kr/news/articleView.html?idxno=97541
+- 국제 에너지 시장 흔들리자 S-Oil·SK이노베이션 정제마진에 시선 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519016
+- “12월 코스피 방향이 1월 주도주 가른다”…하나證 “상승 땐 실적주,... (biz.chosun.com) https://biz.chosun.com/stock/stock_general/2026/12/30/BOOI3ZWF7ND23JVFWP2UTOGL2Q/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- [오늘의 증시]올해 마지막 거래일…美반도체지수 2%↓ 코스피 '긴장' (newsis.com) https://www.newsis.com/view/NISX20261230_0003928556
+- SK하이닉스, 미국서 3.42% 급락…117달러대로 후퇴한 ADR, 반도체주 동반... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856198
+- 월 5,500만원 췌장암 신약 ‘다락손라십’…국내 도입은 감감무소식 (whosaeng.com) http://www.whosaeng.com/sub_read.html?uid=176585&section=sc2
+- [ 이슈 +]네이버·LG CNS 등 '국내 주요 클라우드' 연쇄 사이버 침해…기업... (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=122284
+- 휘발유값 묶어둔 빗장 풀린다...새해 기름값 다시 오르나 (jibs.co.kr) https://www.jibs.co.kr/news/articles/articlesDetail/69281?feed=na
+- 뉴욕증시 나스닥100 '또 하락'..보안주 '활짝', 반도체·AI주 '뚝' (choicenews.co.kr) http://www.choicenews.co.kr/news/articleView.html?idxno=174418
+- [KFT 모닝 브리프] 2026.12.30 — 오늘 꼭 알아야 할 국내외 경제뉴스 (fntimes.com) https://www.fntimes.com/html/view.php?ud=202612300708463679141825007d_18
+- 함안군, ‘기업 SOS’로 애로 19건 해결…내년 현장 지원 확대 (kukinews.com) https://www.kukinews.com/article/view/kuk202612300010?mtm_campaign=naver
+- 정옥임 "가짜 뉴스 대응을 한준호에 지시? 블랙 코미디"[한판승부] (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6628762?utm_source=naver&utm_medium=article&utm_campaign=20261230073024
+- '쿠바 공습·칩 규제법'에도 개인 저가 매수세에 강세 [마켓 프리뷰] (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355741?division=NAVER
+- “올해 연탄 기부 20% 줄어…나눔의 불씨 필요해” (sedaily.com) https://www.sedaily.com/article/20132142?ref=naver
+- [뉴욕증시 마감] 美 국채 금리 상승·기술주 약세에 하락…나스닥 0.61%↓ (ajunews.com) https://www.ajunews.com/view/20261230072455599
+- [넥스트-샷] "내년엔 좀 다르려나?"···마이크론 4.5% 하락, 끝까지 쉽... (womaneconomy.co.kr) https://www.womaneconomy.co.kr/news/articleView.html?idxno=262883
+- 상반기 AI 열풍·하반기 해킹 공포…올해 증시 주도주는 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=726123
+- [Who Is ?] 이현준 쌍용C&E 대표집행임원 사장 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455565

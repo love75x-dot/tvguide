@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-30T07:10:52.241097+09:00",
+ "updated": "2026-12-30T07:42:35.002996+09:00",
  "all": [
   {
    "name": "해킹",
    "count": 77,
    "items": [
+    {
+     "title": "구글 제미나이 해킹… 제미나이 4 코드 탈취에 알파벳 SEC 공시",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089103",
+     "t": "2026-12-30T07:40:00+09:00",
+     "by": "newsclaim.co.kr"
+    },
+    {
+     "title": "푸드케어 이유식 ‘클레’ 배송시스템 해킹 … 배송지·공동현관 비번 추...",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=159198",
+     "t": "2026-12-30T07:40:00+09:00",
+     "by": "ibabynews.com"
+    },
     {
      "title": "'해킹 포비아' 삼성·한컴 PQC 개발 속도",
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100064",
@@ -22,24 +34,12 @@
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004419",
      "t": "2026-12-30T07:02:00+09:00",
      "by": "it.chosun.com"
-    },
-    {
-     "title": "해킹 피해 땐 못 받은 위자료…통신사에 이메일 보냈더니 70만원",
-     "link": "https://www.hankyung.com/article/202612299084i",
-     "t": "2026-12-30T07:01:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "[1020 AI 생존법 ②] \"아무도 믿지 마라\"…딥페이크· 해킹 시대 대비 '제...",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=104038",
-     "t": "2026-12-30T06:48:00+09:00",
-     "by": "newsian.co.kr"
     }
    ]
   },
   {
    "name": "개인정보 유출",
-   "count": 23,
+   "count": 21,
    "items": [
     {
      "title": "금융권 개인정보 유출 도미노…보안 관리 허점 도마",
@@ -74,14 +74,20 @@
    ]
   },
   {
-   "name": "구글",
-   "count": 28,
+   "name": "제미나 코드",
+   "count": 16,
    "items": [
     {
-     "title": "[속보] 구글 제미나이4 코드 유출 해킹당했다…FBI 수사, AI 보안 문제 부...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639968",
-     "t": "2026-12-30T07:10:00+09:00",
-     "by": "cbci.co.kr"
+     "title": "구글 제미나이 해킹… 제미나이 4 코드 탈취에 알파벳 SEC 공시",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089103",
+     "t": "2026-12-30T07:40:00+09:00",
+     "by": "newsclaim.co.kr"
+    },
+    {
+     "title": "구글도 뚫렸다…'제미나이 4' 코드 유출에 FBI 수사 착수",
+     "link": "https://www.hankyung.com/article/2026123097197",
+     "t": "2026-12-30T07:25:00+09:00",
+     "by": "hankyung.com"
     },
     {
      "title": "성탄절 연휴에 뚫린 구글... AI '제미나이' 코드 유출에 FBI 수사",
@@ -90,28 +96,22 @@
      "by": "ikbc.co.kr"
     },
     {
-     "title": "구글, 성탄절 해킹에 '최신 AI' 코드 털렸다...FBI 수사 착수",
-     "link": "https://www.mt.co.kr/world/2026/12/30/2026123006350381017",
-     "t": "2026-12-30T07:03:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
      "title": "구글 '제미나이' 코드 해킹으로 유출… 알파벳 1.6% 하락",
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004419",
      "t": "2026-12-30T07:02:00+09:00",
      "by": "it.chosun.com"
     },
     {
-     "title": "구글, 제미나이4 코드 해킹당해…\"공격자 신원 조사 중\"",
-     "link": "https://www.sidae.com/article/2026123006595467553",
-     "t": "2026-12-30T07:02:00+09:00",
-     "by": "sidae.com"
+     "title": "구글 ‘제미나이 4’ 코드 해킹으로 유출…FBI 수사 착수",
+     "link": "https://www.segye.com/newsView/20261230501907?OutUrl=naver",
+     "t": "2026-12-30T06:47:00+09:00",
+     "by": "segye.com"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 21,
+   "count": 20,
    "items": [
     {
      "title": "[속보] 구글 제미나이4 코드 유출 해킹당했다…FBI 수사, AI 보안 문제 부...",
@@ -146,38 +146,38 @@
    ]
   },
   {
-   "name": "39만8000건 유출",
-   "count": 9,
+   "name": "뚫렸다",
+   "count": 18,
    "items": [
     {
-     "title": "외국인 체류정보도 털렸다...출입국 홈페이지 개인정보 39만8000건 유출",
-     "link": "https://www.fnnews.com/news/202612292013033208",
-     "t": "2026-12-29T20:24:00+09:00",
-     "by": "fnnews.com"
+     "title": "구글 제미나이도 뚫렸다⋯최신 AI 모델 프로그램 코드 탈취 당해",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603283",
+     "t": "2026-12-30T07:38:00+09:00",
+     "by": "autodaily.co.kr"
     },
     {
-     "title": "법무부 출입국 홈페이지 해킹 …외국인 개인정보 약 39만8000건 유출",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899529",
-     "t": "2026-12-29T20:10:00+09:00",
-     "by": "hansbiz.co.kr"
+     "title": "구글도 뚫렸다…'제미나이 4' 코드 유출에 FBI 수사 착수",
+     "link": "https://www.hankyung.com/article/2026123097197",
+     "t": "2026-12-30T07:25:00+09:00",
+     "by": "hankyung.com"
     },
     {
-     "title": "법무부 출입국 사이트 3곳 뚫렸다…외국인 정보 39만8000건 유출",
-     "link": "https://biz.chosun.com/topics/law_firm/2026/12/29/UKDTXKWF2VCQ3KRMHWP6NL4GJI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-29T20:06:00+09:00",
-     "by": "biz.chosun.com"
+     "title": "[금융, 안전지대는 없다] ③'이상 없다'던 우리은행, 두 달 만에 뚫렸다",
+     "link": "https://theviewers.co.kr/View.aspx?No=4376589",
+     "t": "2026-12-30T07:02:00+09:00",
+     "by": "theviewers.co.kr"
     },
     {
-     "title": "법무부 출입국 홈페이지 3곳 해킹 …외국인 개인정보 39만8000건 유출",
-     "link": "https://www.etoday.co.kr/news/view/2666596",
-     "t": "2026-12-29T19:44:00+09:00",
-     "by": "etoday.co.kr"
+     "title": "구글 뚫렸다…해커에 차세대 AI ‘제미나이4’ 코드 도난",
+     "link": "https://www.mk.co.kr/article/12245656",
+     "t": "2026-12-30T06:59:00+09:00",
+     "by": "mk.co.kr"
     },
     {
-     "title": "법무부 출입국 홈페이지에 외부 공격…외국인 정보 39만8000건 유출",
-     "link": "https://www.ajunews.com/view/20261229193249183",
-     "t": "2026-12-29T19:36:00+09:00",
-     "by": "ajunews.com"
+     "title": "구글도 뚫렸다 ... 성탄절 해킹에 제미나이 코드 유출",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/30/2026123050017.html",
+     "t": "2026-12-30T06:36:00+09:00",
+     "by": "newdaily.co.kr"
     }
    ]
   },
@@ -185,6 +185,12 @@
    "name": "카카오",
    "count": 16,
    "items": [
+    {
+     "title": "올해 한국인 최다 이용 앱 ' 카카오 톡'…챗GPT 첫 10위권 진입",
+     "link": "https://www.kbsm.net/news/view.php?idx=547850",
+     "t": "2026-12-30T07:36:00+09:00",
+     "by": "kbsm.net"
+    },
     {
      "title": "카카오 게임 즈, '오딘Q'로 흥행 재도전 … 韓·대만·日 동시 공략",
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950283.html",
@@ -208,12 +214,6 @@
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548723",
      "t": "2026-12-29T19:56:00+09:00",
      "by": "obsnews.co.kr"
-    },
-    {
-     "title": "\"'메신저'에서 ' AI 플랫폼'으로\" 카카오, '하츠' 출시 ...카카오톡 진화 ...",
-     "link": "https://www.techm.kr/news/articleView.html?idxno=158759",
-     "t": "2026-12-29T19:34:00+09:00",
-     "by": "techm.kr"
     }
    ]
   }

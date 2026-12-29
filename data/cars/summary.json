@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T23:10:49.025421+09:00",
+ "updated": "2026-12-30T00:10:48.944572+09:00",
  "hot": [
   {
    "name": "필랑트",
    "count": 8,
-   "prev": 3,
-   "rise": -4,
+   "prev": 0,
+   "rise": -32,
    "moto": false,
    "why": [
     "판매 1위"
@@ -15,7 +15,7 @@
    "name": "코나",
    "count": 8,
    "prev": 0,
-   "rise": 0,
+   "rise": -31,
    "moto": false,
    "why": []
   },
@@ -23,15 +23,15 @@
    "name": "투싼",
    "count": 7,
    "prev": 1,
-   "rise": 2,
+   "rise": -28,
    "moto": false,
    "why": []
   },
   {
    "name": "렉스턴",
    "count": 7,
-   "prev": 103,
-   "rise": 5,
+   "prev": 13,
+   "rise": -43,
    "moto": false,
    "why": [
     "판매 1위"
@@ -41,15 +41,15 @@
    "name": "스포티지",
    "count": 7,
    "prev": 0,
-   "rise": 1,
+   "rise": -30,
    "moto": false,
    "why": []
   },
   {
    "name": "싼타페",
    "count": 4,
-   "prev": 14,
-   "rise": -33,
+   "prev": 5,
+   "rise": -50,
    "moto": false,
    "why": [
     "판매 1위",
@@ -59,8 +59,8 @@
   {
    "name": "GV90",
    "count": 4,
-   "prev": 4,
-   "rise": -32,
+   "prev": 1,
+   "rise": -59,
    "moto": false,
    "why": [
     "판매 1위"
@@ -69,8 +69,8 @@
   {
    "name": "PV5",
    "count": 3,
-   "prev": 16,
-   "rise": -19,
+   "prev": 6,
+   "rise": -44,
    "moto": false,
    "why": []
   },
@@ -78,7 +78,7 @@
    "name": "GV70",
    "count": 3,
    "prev": 0,
-   "rise": -1,
+   "rise": -35,
    "moto": false,
    "why": []
   },
@@ -86,26 +86,18 @@
    "name": "모닝",
    "count": 1,
    "prev": 0,
-   "rise": -2,
+   "rise": -33,
    "moto": false,
    "why": []
   }
  ],
  "calendar": [
   {
-   "name": "렉스턴",
-   "status": "presale",
-   "date": "2026-12-23",
-   "title": "렉스턴 PHEV 4390만원부터 사전계약… 전기 141㎞ 모델은 4710만원",
-   "link": "http://www.kdfnews.com/news/articleView.html?idxno=192718",
-   "moto": false
-  },
-  {
    "name": "싼타페",
-   "status": "presale",
-   "date": "2026-12-23",
-   "title": "카빌리지, 현대 싼타페 사전계약 기념 특판 기획전 진행",
-   "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57805",
+   "status": "out",
+   "date": "2026-12-29",
+   "title": "현대 차 '일렉시티 수소전기 광역버스' 출시 ·'더 뉴 싼타페' 계약 시작",
+   "link": "https://www.wsobi.com/news/articleView.html?idxno=400978",
    "moto": false
   }
  ]

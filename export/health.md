@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-29 23:10 (한국 시간)
+갱신: 2026-12-30 00:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 93건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법, 부작용
+- **혈당** (질환·증상, 기사 94건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법, 부작용
 - **독감** (질환·증상, 기사 26건)
 - **당뇨** (질환·증상, 기사 19건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
 - **요가** (운동·생활, 기사 9건) · 많이 다룬 방향: 에 좋은, 효능
@@ -18,6 +18,12 @@
 - **감기** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 노쇠는 ‘삶의 마지막 단계 진입구’…초고령 여성 66~86% 위험[신성식의... (joongang.co.kr) https://www.joongang.co.kr/article/25491824
+- [소비자생활] 교원그룹ㆍLG생활 건강 ㆍ이마트ㆍ쿠팡 (smarttimes.co.kr) http://www.smarttimes.co.kr/news/articleView.html?idxno=51817
+- 쥐꼬리망초 추출물 24주 섭취 시험서 모발 윤기·탄력·굵기 개선 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=73206
+- 대웅제약·서울시 ' 혈당 캐치9988' 종료…공복 혈당 참여자 93.4% " 관리 동기... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217583
+- 은행 달력은 재물운, 병원 달력은 건강…양지병원 2027 새해 달력 눈길 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217589
+- 만성 질환 진료비 97조 원 돌파…전체의 81% 차지 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261229231251Wb4
 - 새해 루테인 매일 먹었다면 이미 늦었다…예방 효과 는 '0', 기준은 '10㎎... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856116
 - ‘바르는 종합영양제’ 내세운 닥터하이퍼스, 첫 와디즈 펀딩 하루 만에... (venturesquare.net) https://www.venturesquare.net/1140851/
 - 부산 영도구, 새해부터 찾아가는 건강 관리 서비스 확대 (inews24.com) http://www.inews24.com/view/9993173
@@ -42,9 +48,3 @@
 - 의약품정책연구소 "현장의 답을 정책으로"…약국 온라인 패널 구축 추진 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=552288
 - 의약품정책연구소, 올해 13개 과제 수행…"약국 현장 연구 강화" (dailypharm.com) https://www.dailypharm.com/user/news/346269?REFERER=NP
 - “혈당 낮아진다” 밥 먹을 때 ‘한 줌’ 곁들이면 좋은 것… 뭐야? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901274.html
-- "40세 전인데 벌써 고지혈증?"… '이 약' 먹었더니 심장병·뇌졸중 위험... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72085
-- 만성질환 진료비 97조 원 넘어···남성 비만 심각 (ktv.go.kr) https://www.ktv.go.kr/content/view?content_id=766322
-- 평일 잠 부족했다면 주말엔 1~2시간 더…우울증 위험 25% 낮아 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103212
-- 자궁경부암부터 독감까지…새해 예방 접종 지원 강화 (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2323962
-- 서울아산병원, 5년간 중증 심장 질환 치료 성과 공개…‘아웃컴스북’ 첫... (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612291107579457f34b3b3f63_12
-- 국립부경대·한양대, 찢어지면 버리던 전자필름 '공동 연구 ' (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=899465

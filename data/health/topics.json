@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T23:10:49.025421+09:00",
+ "updated": "2026-12-30T00:10:48.944572+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 93,
+   "count": 94,
    "angles": [
     "에 좋은",
     "효능",
@@ -12,6 +12,12 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "대웅제약·서울시 ' 혈당 캐치9988' 종료…공복 혈당 참여자 93.4% \" 관리 동기...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217583",
+     "t": "2026-12-29T23:28:00+09:00",
+     "by": "thefirstmedia.net"
+    },
     {
      "title": "장윤정 “건강검진서 혈당 이상”…저당 소스 챙기면서 ‘주 5일 술’ 괜...",
      "link": "https://kormedi.com/?p=2933323",
@@ -35,12 +41,6 @@
      "link": "https://www.medigatenews.com/news/1388706862",
      "t": "2026-12-29T18:33:00+09:00",
      "by": "medigatenews.com"
-    },
-    {
-     "title": "공복 혈당 정상인데 당화혈색소는 '당뇨병 전단계'..원인 및 예방",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892390",
-     "t": "2026-12-29T17:02:00+09:00",
-     "by": "getnews.co.kr"
     }
    ]
   },
@@ -790,29 +790,6 @@
    ]
   },
   {
-   "name": "관절염",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "염증성 관절염 환자, 정맥에 '피떡' 잘 생겨… 일반인 대비 위험 2.28배 ...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72124",
-     "t": "2026-12-29T22:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "늘어나는 퇴행성 관절염, 조기 진단과 예방 이 핵심",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=146079",
-     "t": "2026-12-29T09:08:00+09:00",
-     "by": "medisobizanews.com"
-    }
-   ]
-  },
-  {
    "name": "노로바이러스",
    "kind": "질환·증상",
    "count": 2,
@@ -958,6 +935,20 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=01111926645682784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-27T06:10:00+09:00",
      "by": "edaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "고구마",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "“고구마에 ‘이것’ 더하니 찰떡궁합”…혈당 덜 오르고 영양까지 챙긴...",
+     "link": "https://kormedi.com/?p=2930292",
+     "t": "2026-12-27T08:06:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   }

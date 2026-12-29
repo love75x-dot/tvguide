@@ -1,55 +1,55 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-29 23:10 (한국 시간)
+갱신: 2026-12-30 00:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- '연예인급 미모' KCM 첫째딸, 15살에 틱톡커 데뷔…인플루언서 활동 시작 (기사 2건) https://news.nate.com/view/20261228n28217
-- 31기 옥순, 전남친 영호 열애에 작심 폭로 "결별 세 달 만에…거짓말까지 ... (기사 15건) https://news.nate.com/view/20261228n14178
-- 화사, 대만서 30분 공연에 '4억'설…"젠슨황이 좋아해서 섭외" (기사 4건) https://news.nate.com/view/20261228n27293
-- '결혼' 허경환, 벌써 고부관계 청신호…9살 연하 ♥예비신부 첫 만남에 "... (기사 5건) https://news.nate.com/view/20261228n18185
-- [공식]'통산 20번' 유재석이냐, 최초 대상 이서진이냐…SBS 연예대상 6人... (기사 9건) https://news.nate.com/view/20261228n18794
-- 김민경 맞아? 너무 마른 근황에 신기루 깜짝 "뼈말라 다됐네" (기사 5건) https://news.nate.com/view/20261229n02680
-- 지드래곤, 스태프 수십명에 '70만원' 선물 쐈다…크리스마스 산타 변... (기사 2건) https://news.nate.com/view/20261229n02398
-- 이효리, 핑클 컴백·이상순 투병 이슈 속 연말 심경 "체력적으로 힘들어, ... (기사 2건) https://news.nate.com/view/20261229n03032
-- '이광수♥' 이선빈, 웨딩 화보 공개 '드디어?'…전 국민 염원이 된 '결혼' (기사 5건) https://news.nate.com/view/20261229n02558
-- 45세 송혜교, 얼굴이 아역만하네…'얼굴 소멸 직전' (기사 4건) https://news.nate.com/view/20261228n19366
-- '임신 18주' 가비, 모성애가 먼저였나…킬힐 부츠 신고 휘청하기 전부... (기사 2건) https://news.nate.com/view/20261229n03536
-- 장원영은 쳐다보지도 않네…등지고 베스티 춤까지, 中유명인 '민폐' 논... (기사 3건) https://news.nate.com/view/20261229n02797
-- [공식] 김신영 떠난 '정오의 희망곡' 새 DJ는 무려 '이소라'…17년 만... (기사 1건) https://news.nate.com/view/20261229n05349
-- '800억 대작' 천천히 강렬하게, 태극기를 거꾸로…4괘까지 엉망 '검수 구멍... (기사 7건) https://news.nate.com/view/20261229n06698
-- '오상욱 열애설♥' 하루카, 한 달만 또 터진 '럽스타' 의혹…대놓고 포... (기사 3건) https://news.nate.com/view/20261229n05381
-- 박해일, ♥아내·자녀와 보육시설 찾았다…산타 카리나 이은 '산타 박해일' (기사 1건) https://news.nate.com/view/20261229n13866
-- '사망설' 임옥서, 33세에 숨진 채 발견…4개월 전 팬들과 만났는데 (기사 4건) https://news.nate.com/view/20261229n15349
-- '허양임과 이혼' 고지용, 10㎏ 증량 후 달라진 근황…볼살도 돌아왔... (기사 1건) https://news.nate.com/view/20261229n18531
-- [전문] '결혼 7개월 차' 최준희, 결국 새 출발 알렸다…"오랜 고민 끝,... (기사 1건) https://news.nate.com/view/20261229n20593
-- [공식]김민, '나혼산' 출연료도 전액 기부…독거노인 위해 1000만원 쾌... (기사 1건) https://news.nate.com/view/20261229n19759
+- "빡빡이" 최시훈, 에일리와 이혼 발표 일주일 만에 머리 짧게 자르고 ... (기사 1건) https://news.nate.com/view/20261229n34888
+- "파격적" 김민, 신인상 받자마자 돌연 퇴장…전현무·장도연도 당황 ... (기사 3건) https://news.nate.com/view/20261229n33642
+- [포토S] 베스티 다혜, '볼륨감 뽐내는 드레스' (기사 1건) https://news.nate.com/view/20261229n32228
+- 이민정, 딸 울고불고…기내 승객에 사과 "피해를 드려서 죄송합니다"(... (기사 2건) https://news.nate.com/view/20261229n31010
+- 리센느 원이, 신인상 받자 '삼촌' 이선민 포착…눈물 그렁그렁 [2026... (기사 1건) https://news.nate.com/view/20261229n33857
+- 고소영·임창정, 3만 관중 앞 1분 키스…28년 전 잠실서 NG 낼 수 없었던 ... (기사 1건) https://news.nate.com/view/20261229n34523
+- 소지섭, 유독 SBS 대상과는 연 없었다…13년 만의 '고향' 복귀, 올해는 ... (기사 1건) https://news.nate.com/view/20261229n31634
+- '현대家 며느리' 노현정, 결혼 20년 만에 결심했다…드디어 침묵 깨고 내년... (기사 1건) https://news.nate.com/view/20261229n25529
+- 전현무, KBS 태도 논란 MBC서 사과 "함부로 꺼드럭대지 않겠다" [MBC... (기사 2건) https://news.nate.com/view/20261229n34583
+- 가인♥조권, 17년만에 재혼 돌아온다…"누나 살아있어줘서 고마워요" [핫피... (기사 1건) https://news.nate.com/view/20261229n30022
+- [공식]김민, '나혼산' 출연료도 전액 기부…독거노인 위해 1000만원 쾌척 (기사 1건) https://news.nate.com/view/20261229n19759
+- "1억 받았다"…화사, 30분 공연 개런티 '4억설'에 이례적 초강수[공식] (기사 1건) https://news.nate.com/view/20261229n30011
+- 김원훈, 생방송서 최홍만에 주먹 가격·니킥 '술렁'…"시원하다"[MBC 연... (기사 2건) https://news.nate.com/view/20261229n34154
+- "나보다 잘 나가?" 효연, 외모 악플러에 뼈침…유리 '빨리빨리' 재촉 제... (기사 1건) https://news.nate.com/view/20261229n34263
+- [전문]31기 옥순, 영호에 재반격 "풀대출 개원 빚쟁이 우울증 멘헤라 남친... (기사 2건) https://news.nate.com/view/20261229n04276
+- "연예인 가족 세습 좀 없애라" '15년 숨긴' KCM♥방예원 첫째 딸, '연예... (기사 1건) https://news.nate.com/view/20261229n10634
+- 하루카가 다시 불지핀 오상욱과 열애설?…포옹→입맞춤에 '추측' 난무 [Oh... (기사 2건) https://news.nate.com/view/20261229n34280
+- [공식] 김신영 떠난 '정오의 희망곡' 새 DJ는 무려 '이소라'…17년 만에 ... (기사 1건) https://news.nate.com/view/20261229n05349
+- '대상 후보' 이서진, '불참 선언' 뚫고 'SBS 연예대상' 참석 (기사 2건) https://news.nate.com/view/20261229n29770
+- '800억 대작' 천천히 강렬하게, 태극기를 거꾸로…4괘까지 엉망 '검수 구멍... (기사 1건) https://news.nate.com/view/20261229n06698
 
 ## 최근 연예 기사
-- [MBC 연예대상] 전현무 "눈살 찌푸리게 한 일 많았다…제 잘못" (더팩트) https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNNC1YZ3lJbmdHbzRkdGxQMFp2WXg1TDRmYlBHUkpUMzlEaU1ma2hDSEdhbEM0cGE2bi1XdmZVZ3VvaHhnSG1FZGhyR0ZrYWlMSGZWUGpoWkhxLVFp0gFXQVVfeXFMTXczcjdFQlgxeDNWajFpRUlTcmZFbzVQR0haSEFseEF0b3ZmdFk1X0FvV1J4RnBycUNac0xDMmxGMnpvQ3RFdDA4ZFgwelBZck5hNHM1TG9F?oc=5
-- 주우재, 베스트 엔터테이너상…허경환 폭소 [MBC방송연예대상] (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0ZEpQTEVoZHYzRzZOalRLUlE0UHFWcUVfbmI3NXBpMld4cHUyVGRCbnVqYTNkSU9zQ1ZReGlUd2p1VEtsVG5SYmxZUHhNMmpwMmhNM0YwY0FnM3RTc0stNw?oc=5
-- '라디오스타', 공로상 수상…"1000회 앞둬" [MBC방송연예대상] (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzVUxYM1Vxb2ttdXN2SXpTSE1hMTJiRW5xdzNKX1RZb1d3aWs1WWRybDVhR2h4bEVWSDI3UGtUY2h4UFZqZGk4c1hCbjN3ZGpzMm15d29uenVwUnY5dEhYTg?oc=5
-- ‘라디오스타’ 공로상 수상…“내년 1000회 앞둬”[2026 MBC 방송연예대상] (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNdWlidVNqQ0k3RlRqMWx3RFhSc2dJTEoya1JVaXUyTGxrNi1HY3UybElpT01PWnNzZEFqQS11YmV4NVF5TTJzQjR5cjBLNjN0Z1ZmV1FpWDI5cm13c0Y3RUJYQ0diQQ?oc=5
-- 전현무, 수상 소감서 `90도` 사과…"다 제 책임" [MBC 연예대상] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBReno3cWRMYTNKRlVJaDg1Zzg3cmNtNE8taUpURnN4ZXFQUlJEaDZvRkE4M3kxUG1ra2JlNDU1WEI2ZzBVeGJBUW95cUhlNHJwYWR6c1VpWUgyeURCaWpkLVNiSkQ4Zw?oc=5
-- 곽범 '예능 대세'[엑's HD포토] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE02ZGgyS01Fclg4cVBqTmxhTkRSMzFfWXJYTTh1dFRNZHRfOFpyUklFdng2MW50RGpZbm1IU1pTeEpRc0pCY1VHUVkyc3I3Y0RwdUh0MA?oc=5
-- 전현무 "다 내 잘못"…수상에 고개 숙였다 [MBC방송연예대상] (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HaHVHR2FFTVNPVER0OWZuYWFRSW53M0szLUhSeWpTVmhRNm5NVFF0U09Da0JsSVM3WXg4aU11dDI0WkF2dENQWjFnZDFtUWRtLXY3TTBHZzUtejRGeHRmRQ?oc=5
-- 결국 '90도 사과'..전현무, 최근 논란에 고개 숙였다.."다 제 책임" [순간포착] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxObjJiVW8yY05NcU9VNFNHWEpKRkFBNXlGbzl5el9NZHRwR3k2NHI3QlctRThPWFNtM2tXMlRFTWU3MS1SZWhFcncwM25TNThyeUZCSTktc28wMzQ4aktWUGFWVWxVMUFONVZYYlRjUGZwWmpyRXBRVE1jZ09CXzFvV1A1YVBZejZKUlBuU1A5RQ?oc=5
-- [포토+] 포토월 가득 채우는 '전지적 참견 시점' (MBC 방송연예대상) (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTFByZXRPeEF5R29Jb0xiQ1cyeUR6M3V6eXpyd3ZKUjJNNzVuR1pZQmNOYXFjNkp5UHI2S3pHYmliR19lQ3NtdEhpRlRLdjZFTXY2WHlEek1ESUhtdw?oc=5
-- 전현무, 올해의 예능인상 받고 감사 이어 공개사과…“다 제 잘못입니다” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3SUdQQlRxVkhkRTBnVzFhdEVPZzQ1MlhTLXFnbHBscEtGLTdMZGtzT1MwZ2pMenlId2RuLV94X1N2Y2ZVOWZFZ0FSam1MZFlSN3B4OVMwUTd0RHN5OVdmUHVGTUdJdw?oc=5
-- [사진]제베원 김태래,'연예대상 문을 열어요' (Chosunbiz) https://news.google.com/rss/articles/CBMimwFBVV95cUxOWEEwRVVRRXQwOUFpY0ZMWFNGRFlwMGNSbDNsbk9rNWx3X05PaUM3Ym1waVVTc1RoRmM2dXlwUzlIN3ZHU0lPMXdsM0dXeXNiYXZST1hwcGQwZzNHTmpSWFZiTmI5Y1lJRVFiTFBSaUZMMVFwN09JMTRPQ0pIZVhRRW5NZE81Wm9tVUQ1eHBaMWpKV3dvZEZfUGxlb9IBrwFBVV95cUxQNFJxNmVJeURsTHhHN0o1ZWZiazNFVjRUUnNRcXJUMjRDWXd6cnd1UXF0TzB4WWQ5WnNJWHVFT0dnTGtWYzk0OGJJNDAwR1B6WnhQT3htLUM4eDFGZEJFRG9SS0FXakZZQmtqbXY0VXJfajZyVC1ublZpSm5zaktiZFhCT192cmxlOFJjX2pyR2ZOSzZXWHlZY010Z0RmdE04ejZWU0hVcXlmOFY1Y1k0?oc=5
-- 전현무, KBS 태도 논란 MBC서 사과 "함부로 꺼드럭대지 않겠다" [MBC연예대상] (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPVWpxaUpEWWs1X3RyMkFBRU9pXzZmdURIT1hITVdINm03Tmk5TDkyRFM0eWpFWFlWcERVd1Z3VVVzczNNYXBUZmNOZERIbVNDaVNyZUUxM0Z6NF9HeGpKT0JuWHVRSzUtaFY2dG9ucXdRckJFS01fVktfSmdXWkdfMXFhS3Q?oc=5
-- [MBC방송연예대상] 전현무, '나혼산'·연말 시상식 논란 사과 "좋은 예능인 아냐" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE50SVJ5WDFKSkxBZFFDVGl2Z0NGWWVZWF85cGxnMmctSndUaV9rMDloWjUwQzEtNVAwRzREdW5KNjE5YUR3X2E0ZFNnWHFTZFE?oc=5
-- ‘대상 후보’ 전현무 “다 제 잘못, 사과 좀 그만하고 싶다” [2026 MBC 방송연예대상] (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TVmVGU1RuR0ZUZy05Y044aVRUZ29wbGtNdmRMSk44ZnFNYkxucUNwN0dfVzRMamFvbVFHTnpXMnY2ZTdRekdWNzlEMDVQRzdkWnVsOHFIVjNsZVZUZUVVSjNQekJuZw?oc=5
-- [사진]리센느,'MBC 연예대상 참석했어요' (조선일보) https://news.google.com/rss/articles/CBMilwFBVV95cUxPOFBGdEdpNkM0czJnLXhEbkxIaTl5UEtyNUhNNGxROUM5Rm9aMEhuRy0wS0Z0a01yQ0VvTVpYQmNLbHlsM3hadEswYUhxbUZXbGh2amQ2WXk0ZUYwdnhJSFNKV2dKWmFSaTNxYmJFcHdMMlU5c19NT1RkSzJZMU41VjJWOUh0UzFVbDI1RGs5Xzd6cUVOVElr?oc=5
-- "여보 사랑해" 장동민, 멀티플레이어상 수상 [MBC방송연예대상] (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tZ1pacnF4OHRqUklXV1I0aU5rVXprVy1pSjBXRHdSUnJ3ZkVBX3NYcTduNVM4d2k4UFpHWG55LUJQVG5sYlFIWV9FeVcxRkYwS2N0d1ZRWVotaWtsTW9tbQ?oc=5
-- [사진]김원훈,'연예대상 왔어요' (Chosunbiz) https://news.google.com/rss/articles/CBMimwFBVV95cUxNY0pjQkNmZVJ1Q2xZZG1EYUY1OXdrXzBRa2hiX21qSEJhdkFTVDdVZ21qQUFyZHJMakFjUWtHMW5aTUt3Y3ZOWEhrZ0E5ckV1TmEzZjZLX3ROUUJORDRya1QxVHQ2T043dkxmdUpINHhHT0JZekY5Zl94YjlMODVaNVZvNWlPNkJYMWNhMk00XzRvZGxxdmVIdlhmUdIBrwFBVV95cUxQTlNXdzBwZm9JeFhPZTNfVVpJcGN3SWpxd2Jsa0oxQU1seV9vZXZRbUFSNWE0WmpBbFJGUXplYmMzcTA3U0Exb09KMnRSbDJucFR0NkNvamV1OEEwTkx6eWJIeEtfTk5MZEEtMU9mSHl4WW9CNlFRRlhvUWYyUmpPU1NZcWpNLXpNS3ZVNWV1c3IxZ0s0REJTSnRkWDJwNGs0S2ExTU91SFZQY2QyQ0pV?oc=5
-- 리센느 원이 여자 신인상 수상…“음악·예능 한 획 긋겠다” (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aczE5aTJGTnNLb05uUG9xeTlFNWpHaXFkbzVWclEzdDBPU0lQMmNySUtZS01MSDNqX3Z5ZTJJdEQtV2ozblBnT3dsRQ?oc=5
-- [MBC방송연예대상] 장동민, 멀티플레이어상 "예상 못해, 와이프 키즈카페 갔는데" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Kc1BiaDZESVNRM3NBWlZ3ZHdKMVdUMld1c21EV2Y5dFFlSUl5M243QWdhOXp6QktMaDIxbEktbVIwRWROSzBNN1BHN0NXb2s?oc=5
-- [영상] 제로베이스원 김태래, '오늘은 라디오 DJ로 연예대상 출격!'...김석훈 선생님이 제일 보고 싶어요! (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GZ0xUX3gzRmtZUk1fbV9IWHlXZGR3ZnBad05HOWVyUzJ2V2FneG1CbmxGZ0FHSWdsWFVFVGdwSFZXM3pDTXJMOTFMZGhxR1VyV3VBeU1XZDF5T0U?oc=5
-- [조이숏] 연예대상 참석한 역주행의 아이콘 베스티 #shorts (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fdXQ2WlEzM2RrdnJzZ2kxV2ZFX0ZldHI3NkdYS2ZjZDFMYlZvd05xbmZVMm05WGY5WGUzckxWSFRpOXpHck8zNTBNUi1jTXM?oc=5
-- "당황스러워"…김민, MBC 연예대상 신인상 수상 후 소감 없이 퇴장 (데일리안) https://news.google.com/rss/articles/CBMijgJBVV95cUxNbVJ5YjVfeVNsMXZxT0t5WFVQSVhiYmRFbXh5TjB4ZWdkTVZRQ3FyNHByc1F0eFVKQi1jRmF4MHNIckxFbDZ4U2NwRzJyUEVfXzlhengwX3Z0dW9LTlpsRU5KM0h1bm1LMUktYTlkV25IU19uOGZhcmtjWWFMam1RQkNfNFFMeU8tWV8xVDZKN3hpdUNueURqRkZMVTE0eUVMazdaanhwbGl2MDhnOTRBUGFEM0NwazNjMDBoZkg5VDN4UUpqXzNZTFEyM2YtVENqMG1DM2lzdkNPaFBEdXZaci1yT202VUQtMUdrekRrbTBaNV9pN0tLUWFBS05SSUZKQ2NtYmg4N3ZXZUloakE?oc=5
-- 유리, '방송연예대상' 베스트 엔터테이너상 수상 "일상 공개, 왜 고민했나 싶어" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wZXktaFZyU3YzWkJEM0pLM19STnowbGQ4VmVQNkswbDh3ckdFb25FRzlma3FvOEhzWGUzVEQwUmJrNWI1MXdwS3ZjRjl1QmpyeHNVWU84UUY1d1Y1VWlJTQ?oc=5
-- [MBC방송연예대상] 곽범·김원훈·이선민, 인기상 "상욕심 많다" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YOU9RY0N4NWRzakpWTnE4NzIxOUJST0ZlaWU3YnZwMjlDT2tNblhRYmJtODVNWUczQnJPOE1UZzVwTGpQRnNNQjJWaEtpWm8?oc=5
-- 기안84 "전현무, 일단 아니고"…김연경 대상 수상 점쳤다 [MBC 연예대상] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BbzdpamVZaWk2T0xZTTVLeU1MUkpVZ2dwUVc3Z0xXQkhkUGUwQ21VTU9Rby1jTmd2N2c2X3hXTzFrSVlkYzB6MjJaV201UThndDZZY19zNTVENWhQVGRDaHlJTUFQUQ?oc=5
-- [MBC방송연예대상] 주우재, 베스트엔터테이너상 "이도 저도 아닌 포지션인데" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SbUNXUVhQNzhCbnkwR0w0c1ZlUm0yVmF5OXlKX20wVW9pUWJJWmV3dkFfU2xKS0llYm82VzNyZUE5T2xlSjhMcldQbFNxRnc?oc=5
-- [MBC방송연예대상] 유리, 베스트엔터테이너상 "'나혼산' 진작 출연할 걸" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE0yOWFZY2o2UXdFWVFmaXBRNEVhdy1fcHVYOWNIYWlVQ0NyU2ZPX0ZHUkJDMHRwT3BzcEh4RVRKNkZLWmNoUzV4UnZfRDAwSEU?oc=5
-- 김민, MBC 연예대상 남자 신인상 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE9BdVhnZWtHSTk4UEpwU2lPTjNOelBxdTZZVWo2VDBzQVppVlVJVXJLWlFSTlFOV2E4VkwyT0VhSVJPbFBlYkZydC1jLWxyNW1IT1NTaHFUMXFIZEJUQ2UzVjV2VE82SzBNTmJmUU5FR3lOQQ?oc=5
-- 기안84, '올해의 예능인상' 수상 "대상, 김연경이 받을 듯" (방송연예대상) (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuSmRDU0FaR0t6elVmV3A0YjAtUkx1YWs2MHkzOGhsUG9YcU5YNVNKdHNIMm1QNUtZWmQzNnBBaHlHbWFpQ180NkszZG9yVDM5VDNOMEdteUY5Wngzd0hNMA?oc=5
-- 변준형 버저비터에 토마스의 끝내기까지…정관장표 살 떨리는 드라마 (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ObnRJYlRzZ0dIMHRGdHo1Z2VxMl9MTENqQnBBOTY4ZXBFMjhfVGRwQTctNU9adm5iU2xfdC1raTlQaWw0Y081eDF6SDNralh0bHEtZ0hTb2tFUDVFNlBNdThn?oc=5
+- 베스티 다혜 '농익은 미모'(mbc연예대상) [포토] (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE42c1d2Y1BKOVEwd3FuWnV6dXZ0Yk1RQmNpTUxoTTFoU3NHQ3pDeGhfZ2tYTlRMdV91Q0xTQjJSX3VQYW1jdzdtVHFWTFRqMWFnbC05RHNwM0p0UUpGc3c2Y29UaWM?oc=5
+- [MBC방송연예대상] 코드쿤스트·김신영, 우수상⋯'나혼자산다' 잔치 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiQ1R2bFFJZ3BKNU9IaHVYME1peEROdFFBQUhKWHRVS2JrYUIybnJWWlh0WXF6emw3VHhFYmctNU1KVE1nUVJzMnRTNmxlODg?oc=5
+- [포토+] 장도연-전현무-미나미, '저희가 오늘의 MC입니다' (MBC 방송연예대상) (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fZWVLTHdqUnF2U1JPbVNQTnJSTTU1bTNQNjhabERFdFpLQmtRWDlLeTNsVmpHUlp6MjRXc3NKSV9fenJvbktEMmZXN3VRZ2p6MnBXNzBYV3UxQQ?oc=5
+- [2026 가요 결산] BTS 귀환부터 아이돌 월간 탈퇴·AI 1위 쇼크까지…격변의 가요계 (아주경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ySXNEV3pHcjlMS0pSZG9oLU9Wa0xoMk5TRzRzc1pZR2JqSzFCRklGZTdLNUJSSHNlc3UxQ3RrbU5ENDBVdmxuOWlhX2JHRVhqOTk2X19GMS11UQ?oc=5
+- [MBC방송연예대상] 김신영, 우수상⋯"故 전유성, 하늘에서 보고 있을 것" 울컥 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LcGllMVdXN0hSRlRrdlotWXl0d25FRF9lLVJBUVdYYjFYTDBVR1FzZWFEYkZqeVdTNmxkb1BVQnYtcmo0MnRWYmI1Z3gtc2M?oc=5
+- 김연경, 예능인 다 됐네…대상 질문에 "너무 재미없나요?" [MBC연예대상] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FVlBlS3h6RHltTnoycGhCY2RoRUlpNXJBTTQtNS1CNV9mTXhLZC1oaGVLazA2anJldEtfVEt0OWQ1eFc1MFRXdnY0NFNUaUZJMVlnVUxwVl81OUFQUVFoYzFlbGk1dw?oc=5
+- 김연경 '올해의 예능인상 수상자의 세레모니'(mbc연예대상) [포토] (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRZDdiVFdyYlFZSFVFOEFPY3RGVldfNVI4V1VDN09aZFN2bmZHQjhlWTJONlBZaFVqSWRBdTJncHhMQkx6YVR3Umg4YTEzVWdaYURmbGFYRThQemduQ0RfVzJTaHE?oc=5
+- 손태진·안영미, 라디오 우수상…“청취자 사랑에 감사” [2026 MBC 방송연예대상] (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zOE12YkgxWTgweUE3WGhuV1JDWUhsTDFUT1ZpQ3I4Z21BMDdLNDlob3NTU2lpR0lJYjhNaVZ6X3JHcXE4d1ZmQWVwX25TTG1KS3huSW0xaGdzcjU5RDFLS0pySlFTZw?oc=5
+- [MBC방송연예대상] 안영미-손태진, 라디오 우수상 "청취자들, 밀정처럼 숨지 말길" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VVGFqUngyRGNIdkZjbkhCSzJoZUZ0ci1aT0x2RFFXOXhkeGJjaDZ0NVY1eGxSdDlZclZBa1h4cjZTMEg2QXRrS2ZHNGdxUnM?oc=5
+- 김연경 또 해냈다…올해의 예능인상 수상, 기안84 예감 적중하나 MBC 연예대상 폭발 (제민일보) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GMk9wNWlZODhWbkl2cGtRWnVHUkJVMjgtVHZ4X0s2QjhURVluQjlvRHVUVmZKXzFwaTlFRzA3VW5EY3k4UXhadUYtT3l4cU1hby1ySjE0bl9ZYnB6amEtU1hZOGFOV2c?oc=5
+- 김민, 신인상 받고 한마디 없던 이유…"깜빡하고 들어가" [MBC연예대상] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE10dldBcDk3d0FOZkVlemFfRGl3T0xyMlQzenoxVWlxZmZiaVYtVnRIcTMwc2taNm1zdFlRR1Rod25tNENOTFNuSm5tYkFUc1p5LUtXWUpWUkVyMURYSFhrWVd4T056Zw?oc=5
+- 'mbc 연예대상'에서 포토타임 갖는 '신인감독 김연경2' 출연진 [포토] (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYVlRKNlBZR0FCaEotODFjcnJrVlNOXzRWVnlRNVA4bDdsTi1nc25PMktZaTRXUW1sN3lmek5RZjJvdU9EZW5xT3Itclc0TG1tYnZRZUJOYmdyNkNESzVGY2Exa3Y?oc=5
+- [포토] 곽범 ‘연예대상 즐기러 왔어요’ (mhnse.com) https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb3FTXzlWV1ZYUE1uZzhTRjBtVFRuZENydlJSNzk4UmdlM3Y1eHF1SVFPbS1wSllwZHkzX3I4LXJSWXpJNk1CRnVWeDcwTTNJYWpQY2JJb1ZIU3Z2aHpxVGRtZ1VjMXFxaXFLa2x6SHpxRmdyZkpKTjc5U2pYcnJXb3Q4UEdPOWd2UjlzTFY5ajh6NGgtWFFMX2dQc3Y1S29sSHFfemhMUWVUbFFqU2ZPZkwxaGt3STViV2xJ?oc=5
+- 김연경, 올해의 예능인상…"경험 나눠 기뻐" [MBC방송연예대상] (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTE43TTdUa2wxTmFnQUhHX296dUhiMzRDNFp6YnBJc0w4Q082dWFNTmVqdVd1Y0pjMlJnTDZkSHlMNi1RT1czOUhDT3pRWGNrb1E3T2lMeEhHNmxmdTRpMlNDTQ?oc=5
+- 김연경, 'MBC 연예대상' 올해의 예능인상…"대상 욕심 말도 안돼" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9wWFIzUDdpOGtqa0c4T25NY0RFRV9qZ2Z2OUNMTGFlbXRmdTY3Vm9RcmFRVkpDbzFaZEo2T0U5VnQ4N2JjRGR0MFVWYlhhVWFzM0hfLTFNSFgtNXlKR2VjdTdweV80dw?oc=5
+- 송은이 "송혜교 방민자 콘셉트…김숙이 웨이터 가냐고"[MBC 연예대상] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFBGTmJnRlN0OWMxNnBnRWQ5U1p3aFRnNFRjZWlkOEJraFBPY09HUjJuRjYzQzI5V05ad010OTFTSDc5WFZmZVQ3TUxJLTRkZDcySjBwaGlFWGZfeUE1dE9zSkhiQmwxLUhsWVVjZkNLU2I?oc=5
+- 리센느 리브 '짜잔'(mbc연예대상) [포토] (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rd05Ea3dQc3NTNk9PMTFQX1RaTzVkd002Wm94eEtOcm5RbUxPbVBSNWxTU3MycDlldGEwcWtGOHNVY2oxSzNyZFBwNHN4dGdUNnpmd1pMdzczLXdPZldqRVVCSEk?oc=5
+- 허경환, ♥예비 아내 위한 세레나데인가…결혼 발표 8일만 'MBC연예대상' 무대 진출 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxNSFhqa051NEd3MDhDUU1lSU1PMFZFTDJhcFhHdW5oTVJxLU1WRmpRTzJ6eFBiRGIzUkpTa2QwWjRPM2g1aWFKQ1pQRXRVd0R5MzA3R05xRndqQU4taENBZGc3eWVMVGk4SXR5Q0pkbzlzenZTWWtveURpei1IOU5JWUNJZks?oc=5
+- [MBC방송연예대상] 송은이, 프로듀서 MC상⋯"웨이터 같다고? 박민자 콘셉트" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE5WQjRPZFNWUDctQk8xQXZFTkZKc3k3SHR3Q2RaTmF3dl9nN1BUTGgtQW5fWTN0aDdfeUE3RGc4R0RlRGlqX2Z1SkI2WGZoR2s?oc=5
+- 원이·이선민·유영우, 베스트 커플상…'환호' [MBC방송연예대상] (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KSldJRTNVX0NYNDMtdmhqY3JkNlpXRFRCZW1kMzRSV3REcm8zVWpXUmJNcWduMjRRWlBsRlJuNWJRbHNBa1VGVW1va1hjdTdIekRBXzJHQ1hOSzA0ZWZUdQ?oc=5
+- 허경환, '결혼·임신' 발표 8일 만 첫 공식 무대...예비신부 향한 세레나데?→'있는데' 라이브 열창(MBC 연예대상) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XbXRvVEMweUd4TGZBd2h0NE9EYl9uV0ZmM01lT0NYTGpuamdKTGQtcFFoZVJnZTZaSmdrNlNpVFBoellCSmgyaEF4MEdsek1xdkpNWWZKVEJJMzExLVBHUnN0MA?oc=5
+- “좋은 예능인 아니었다”…전현무, 소감 논란에 결국 ‘90도 사과’ (헤럴드경제) https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIQURGTDNoRGpFV1ZLMzJfT1NZRVM0NW1IZ2RWbmR4NWFFUlhDT2dfWXpVOVlHdERJWThIb2lMNnQ5Zm9lWnkxUWstMzRXSHk1Ym4yemVR?oc=5
+- [MBC방송연예대상] 이선민, 원이·유영우와 베스트커플상 "덩어리즈도 사랑해" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ONmpoQzcxeGV0R3lZVnY4ZWJjbDVDdzNBNmR2MEl6a3VfUlpqVlhKR0hGa0ZLR1BtVFJPUnF6Wk9MX3hBUlpTV1pKalQzcTg?oc=5
+- 리센느 원이·이선민·유영우, 'MBC 방송연예대상' 베스트커플상 수상 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1eG5oRmg5QkVUYk1GTnRQWTZwRlZ4RmdpUXdNd2JFRjFJTi1GbVcwU01wOE8wY2k3M0FNODNPMy1iM1pQbnlSeEdVbkFrR0p6blZjVFhB?oc=5
+- '예비 아빠' 허경환, 결혼 발표 8일만 '연예대상' 무대…겹경사 제대로 (MBC 연예대상) (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rdFRBSi1jeXBDQWdLRzhRc2JleVlwSG4wVllqNFBDbnVPNWJjLVhLaHJHWEdIWmpiaXNVLWVvMk5qZW9nNVl2dE4taHFVb0g3cHZ6Zg?oc=5
+- 전현무 '올해의 예능인상' 수상 후 고개 숙였다 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFBxUzB6eTFsYkU1cVB1Mkt5ZVRWbFNFWk45OUpxZTVfX1VNZ1QxMzFJbGd1emhNS21vbjBDZDRyVExXODEtTkdBVnRTSnZVUTNGVmFmSmNGcjlOeXM3aW1kWi1maVdHZ29rcGt3V09R?oc=5
+- [영상] '나 혼자 산다' 예능 다크호스 김민 신인상→덩어리즈 베스트 커플상도 "원해요"(MBC방송연예대상) (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE01LTd6SGhJd241bTNKVnVsNHFEWEIxbjBxbnAxRDNGdGNEMDRKQnlTdzg0RmZHeTh0QlRiQ3hMaTNZb1RpdWV6cEdlajRReFdlUXc4VkItWjk1MlRjZWlvMA?oc=5
+- 전현무 "좋은 예능인 아니었다"…잇단 논란에 '90도' 사과 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xeDZlaGxwdHJmLTlWMFBRUzdmakZ6ci1fUGhiVXJtM2NxQTdXODRHTEVqYzRiekk4N044MFc0dzlhNC0wU3BqcTh4S0RXdzJkdE9vb2x2c1RwQkRDcTUwWdIBeEFVX3lxTE11dFh0MVg2bXJjMThnZWJ0SXNaUUVmRVNLay1ZV2wzQjRWa0tvMi1SYUZsb1hmQVRtR2YtY1Babl85bFdUcUhXN1RTWGVhMlQ5eVR6aGo3MGlDZUp5N3JhU2tGRm1Ibm1KYnJZcDdsSHlkY1JvcW1PNQ?oc=5
+- 전현무, 고개 숙여 공개사과 “올해 눈살 찌푸리게 한 일 많아” (MBC 방송연예대상) (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGUnJ3dlhDdWZKUWRxUjNFLUp4ZS1BRENEVmpuZC02VU94bUdXWE4wQXhjT0lvQkJhY0hKWnJ0eDV6TThJSlBrRV90aVJKelpCZldZcjVoSGZtUDgtTXEtanZEcU5xelB0?oc=5
+- 김민, 신인상 받고 한마디 없이 무대 떠났다…전현무도 `당황` [MBC연예대상] (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YNjNtS3RqTjhiWGZyYi1FdXFrU0VLUnNYYUgyc3ZhNkFHTS01YzFKazdPNXZadHdGX1oxVVRBV2tzNDVPWWRGaUhOWUZLaUZrRWlJLThDR2lJcEY0Q0I2Qw?oc=5

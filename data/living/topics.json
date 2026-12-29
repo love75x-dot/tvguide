@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:10:49.025421+09:00",
+ "updated": "2026-12-30T00:10:48.944572+09:00",
  "topics": [
   {
    "name": "난방",
@@ -47,9 +47,15 @@
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 36,
+   "count": 37,
    "angles": [],
    "items": [
+    {
+     "title": "\"술집 여자나 하는 것\"… 김장 하다 들킨 며느리 '타투'에 시댁 발칵",
+     "link": "https://www.newsis.com/view/NISX20261229_0003926880",
+     "t": "2026-12-30T00:00:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "김정난, 첫 김장 배추 4포기 만에 방전…박미선 \"우리 집은 100포기\" 일침...",
      "link": "https://www.tenasia.co.kr/article/2026122993984",
@@ -73,12 +79,6 @@
      "link": "https://www.harpersbazaar.co.kr/article/1915666",
      "t": "2026-12-29T17:00:00+09:00",
      "by": "harpersbazaar.co.kr"
-    },
-    {
-     "title": "당진 송악사회복지관, GS-EPS 후원으로 취약계층 13가구에 김장 김치",
-     "link": "https://www.idjnews.kr/news/articleView.html?idxno=305008",
-     "t": "2026-12-29T16:48:00+09:00",
-     "by": "idjnews.kr"
     }
    ]
   },
@@ -124,6 +124,46 @@
    ]
   },
   {
+   "name": "전기요금",
+   "kind": "생활비·절약",
+   "count": 15,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "서왕진 \"산업용 전기요금 인하 부담, 한전·지역 발전사업자에 떠넘겨선...",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612300001",
+     "t": "2026-12-30T00:06:00+09:00",
+     "by": "sentv.co.kr"
+    },
+    {
+     "title": "산업용 전기요금 타도시와 인하폭 차이 새 변수될까",
+     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=589985",
+     "t": "2026-12-29T21:42:00+09:00",
+     "by": "ulsanpress.net"
+    },
+    {
+     "title": "에너지업계 \"산업용 전기요금 인하 부담, 비수도권 발전사에 떠넘기나\"",
+     "link": "http://www.e2news.com/news/articleView.html?idxno=337602",
+     "t": "2026-12-29T16:58:00+09:00",
+     "by": "e2news.com"
+    },
+    {
+     "title": "서왕진 \"산업용 전기요금 인하 부담, 한전·지역 발전사업자에 떠넘겨선...",
+     "link": "https://www.electimes.com/news/articleView.html?idxno=376754",
+     "t": "2026-12-29T16:30:00+09:00",
+     "by": "electimes.com"
+    },
+    {
+     "title": "지역별 산업용 전기요금 차등화, 발전업계 반발…“비용 부담 주체 불분...",
+     "link": "https://kidd.co.kr/news/248641",
+     "t": "2026-12-29T15:00:00+09:00",
+     "by": "kidd.co.kr"
+    }
+   ]
+  },
+  {
    "name": "관리비",
    "kind": "생활비·절약",
    "count": 14,
@@ -158,46 +198,6 @@
      "link": "https://www.asiatime.co.kr/article/20261229500290",
      "t": "2026-12-29T15:12:00+09:00",
      "by": "asiatime.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "전기요금",
-   "kind": "생활비·절약",
-   "count": 14,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "산업용 전기요금 타도시와 인하폭 차이 새 변수될까",
-     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=589985",
-     "t": "2026-12-29T21:42:00+09:00",
-     "by": "ulsanpress.net"
-    },
-    {
-     "title": "에너지업계 \"산업용 전기요금 인하 부담, 비수도권 발전사에 떠넘기나\"",
-     "link": "http://www.e2news.com/news/articleView.html?idxno=337602",
-     "t": "2026-12-29T16:58:00+09:00",
-     "by": "e2news.com"
-    },
-    {
-     "title": "서왕진 \"산업용 전기요금 인하 부담, 한전·지역 발전사업자에 떠넘겨선...",
-     "link": "https://www.electimes.com/news/articleView.html?idxno=376754",
-     "t": "2026-12-29T16:30:00+09:00",
-     "by": "electimes.com"
-    },
-    {
-     "title": "지역별 산업용 전기요금 차등화, 발전업계 반발…“비용 부담 주체 불분...",
-     "link": "https://kidd.co.kr/news/248641",
-     "t": "2026-12-29T15:00:00+09:00",
-     "by": "kidd.co.kr"
-    },
-    {
-     "title": "서왕진 \"산업용 전기요금 인하 부담, 한전·지역 발전사에 떠넘겨선 안...",
-     "link": "https://www.ikbc.co.kr/article/view/kbc202612290044",
-     "t": "2026-12-29T14:52:00+09:00",
-     "by": "ikbc.co.kr"
     }
    ]
   },
@@ -354,6 +354,34 @@
    ]
   },
   {
+   "name": "동파",
+   "kind": "계절 살림",
+   "count": 3,
+   "angles": [
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "\"수도시설 동파 땐 강릉시에 신고하세요\" 겨울철 피해 예방 ·시민 불편...",
+     "link": "https://www.kado.net/news/articleView.html?idxno=2094510",
+     "t": "2026-12-30T00:05:00+09:00",
+     "by": "kado.net"
+    },
+    {
+     "title": "강릉시, 겨울철 수도계량기 동파 예방 수칙 집중 홍보",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509608",
+     "t": "2026-12-29T15:45:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
+     "title": "\"계량기함에 헌 옷 채우세요\"…강릉시, 수도시설 동파 예방 총력",
+     "link": "https://www.news1.kr/local/kangwon/6401265",
+     "t": "2026-12-29T09:52:00+09:00",
+     "by": "news1.kr"
+    }
+   ]
+  },
+  {
    "name": "공기청정기",
    "kind": "계절 살림",
    "count": 2,
@@ -390,26 +418,6 @@
      "link": "https://www.sedaily.com/article/20131258?ref=naver",
      "t": "2026-12-27T13:15:00+09:00",
      "by": "sedaily.com"
-    }
-   ]
-  },
-  {
-   "name": "동파",
-   "kind": "계절 살림",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "강릉시, 겨울철 수도계량기 동파 예방 수칙 집중 홍보",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509608",
-     "t": "2026-12-29T15:45:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "\"계량기함에 헌 옷 채우세요\"…강릉시, 수도시설 동파 예방 총력",
-     "link": "https://www.news1.kr/local/kangwon/6401265",
-     "t": "2026-12-29T09:52:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },

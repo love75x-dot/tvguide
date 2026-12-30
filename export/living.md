@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-30 11:10 (한국 시간)
+갱신: 2026-12-30 12:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 69건) · 많이 다룬 방향: 주의, 절약, 방법, 추천
 - **김장** (계절 살림, 기사 35건)
@@ -7,7 +7,7 @@
 - **전기요금** (생활비·절약, 기사 18건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 16건) · 많이 다룬 방향: 절약
 - **가습기** (계절 살림, 기사 14건) · 많이 다룬 방향: 주의
-- **페인트** (인테리어·가구, 기사 8건)
+- **페인트** (인테리어·가구, 기사 9건)
 - **결로** (청소·세탁, 기사 7건)
 - **정리** (정리·수납, 기사 6건) · 많이 다룬 방향: 방법
 - **동파** (계절 살림, 기사 3건) · 많이 다룬 방향: 주의
@@ -33,23 +33,23 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- KCC, 사회공헌으로 소비자 접점 확대..오늘의집과 은평천사원 생활공간... (g-enews.com) https://www.g-enews.com/view.php?ud=202612301132266242aa6f4cdad_1
+- " 난방 비 부담 덜고 에너지 복지 높인다"… 문경시, 도시가스 보급률 62.... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2509829
+- KCC, 오늘의집과 은평천사원 아동 생활공간 개선 지원 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=20261230115530691567191f6c6e_12
+- 민폐 도시에 혜택... 이대로는 '수도권 일극집중' 못 깬다 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298071&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- 건물 냉 난방 동시 가동, 운전 기록으로 포착 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=433621
+- 한전, 미래세대 에너지 절약 습관 형성 지원 (kfenews.co.kr) https://www.kfenews.co.kr/news/articleView.html?idxno=670930
+- 보은군, 월 15만~25만 원 청년농촌보금자리 입주자 28세대 모집 (inews365.com) https://www.inews365.com/news/article.html?no=950049
+- 인천시의 '환경보건 안심집 만들기'에 3개 기업 1억1,600만원 후원 (incheonin.com) http://www.incheonin.com/news/articleView.html?idxno=123391
+- KCC, 오늘의집과 은평천사원 생활공간 개선... 친환경 수성페인트 '숲으... (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=892451
+- KCC, 은평천사원에 페인트 지원…아이들 생활공간 새 단장 (the-pr.co.kr) https://www.the-pr.co.kr/news/articleView.html?idxno=63940
+- 홈플러스 입점업체도 철수하게 생겼다…"1월10일 셧다운" (hankyung.com) https://www.hankyung.com/article/202612300302g
+- [양삼열의 생활 속 풍수이야기·253] 봉안(奉安)시설과 자연장지 (kbsm.net) https://www.kbsm.net/news/view.php?idx=548090
+- KCC, '숲으로올인원'으로 은평천사원 아동 생활공간 새 단장 지원 (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=103808
+- "집콕엔 욕실 사용 빈번" 욕실로 옮겨간 가전 경쟁 (fnnews.com) https://www.fnnews.com/news/202612300740318210
+- “솜이불과 겨울 패드 같이 빨아도 될까?”…이불은 한 장씩 세탁 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=433608
+- 인천시 ‘환경보건 안심집’ 후원 기업 3곳으로 늘어…1억 1600만 원 기탁 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=925713
 - '청룡·백상' 휩쓴 '세계의 주인' 서수빈, 뮤지컬 ' 빨래 '로 첫 무대 도전 (joynews24.com) http://www.joynews24.com/view/9993468
 - 겨울만 되면 창문에 물이 줄줄… 제습기 사기 전에 바꿔야 할 건 따로 있... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187546
 - 홈플러스 전단채 피해자들, 김병주 불기소에 반발…항고장 제출 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026123011064206053
 - [산업계 동향] KCC·트리니티항공·삼표 (iminju.net) http://www.iminju.net/news/articleView.html?idxno=174846
-- KCC, 오늘의집과 함께 은평천사원 아동 생활환경 개선 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065578623788140
-- KCC, 오늘의집과 협업… 은평천사원 아동 생활공간 개선 지원 (ilyoseoul.co.kr) https://www.ilyoseoul.co.kr/news/articleView.html?idxno=527221
-- 이들 웃음꽃 피우는 200평의 '기적'… KCC '숲으로올인원', 오늘의집과 ... (startuptoday.co.kr) https://www.startuptoday.co.kr/news/articleView.html?idxno=823454
-- 인천시, 환경보건 안심집 사업 기업 후원 확대...지역기업 3곳 동참 (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=663821
-- 200평 규모 아동 생활공간 새 단장… KCC, 오늘의집과 주거환경 개선 나... (ilyoseoul.co.kr) https://www.ilyoseoul.co.kr/news/articleView.html?idxno=527223
-- 도매시장법인협회, 김치· 김장 재료 3억5000만원 상당 나눔 (amnews.co.kr) http://www.amnews.co.kr/news/articleView.html?idxno=76446
-- 함께 쓰는 방에도 '나만의 공간'…KCC·오늘의집, 은평천사원 새단장 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=582847&class=17&grp=
-- [기자의 눈] 반복되는 에너지 신년기획, 내후년에는 달라지길 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261230020109322
-- [시선집중] 김성환 "가정용 전기요금 인상? 아직까지 계획 없어...검토도... () https://n.news.naver.com/mnews/article/214/0001545295?sid=100
-- 단전 막아 달라 했더니···홈플러스, 결국 전 매장 잠정 폐쇄 결정 (pointe.co.kr) https://www.pointe.co.kr/news/articleView.html?idxno=89949
-- 홈플러스, 입점업체도 영업 중단 위기…시설관리업체 1월 10일 업무 종료... (etnews.com) https://www.etnews.com/20261230000184
-- 로만 인테리어 , 크리스마스 맞아 해운대 보육원 박애원에 후원·봉사활... (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065576461382248
-- 김진규 검단구청장, 한파 속 취약계층 찾아 방한용품 전달 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187595
-- 남동소방서, 겨울철 부주의 화재 예방 ‘4대 안전수칙’ 집중 홍보 (fpn119.co.kr) http://fpn119.co.kr/261563
-- 기후장관 “가정용 전기요금 인상 계획 현재로선 없다” (hani.co.kr) https://www.hani.co.kr/arti/science/science_general/1294278.html
-- 월급서 1000원도 안 되는 돈 모았더니…250가구에 겨울 이불이 (segye.com) https://www.segye.com/newsView/20261230505595?OutUrl=naver

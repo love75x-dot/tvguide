@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:10:49.220984+09:00",
+ "updated": "2026-12-30T12:08:39.948955+09:00",
  "topics": [
   {
    "name": "난방",
@@ -12,6 +12,18 @@
     "추천"
    ],
    "items": [
+    {
+     "title": "\" 난방 비 부담 덜고 에너지 복지 높인다\"… 문경시, 도시가스 보급률 62....",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509829",
+     "t": "2026-12-30T12:00:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
+     "title": "건물 냉 난방 동시 가동, 운전 기록으로 포착",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=433621",
+     "t": "2026-12-30T11:44:00+09:00",
+     "by": "vegannews.co.kr"
+    },
     {
      "title": "겨울철 실내 난방 에 메마르는 눈… '안구건조증' 원인별 안과 진단이 우...",
      "link": "https://www.rapportian.com/news/articleView.html?idxno=244236",
@@ -29,18 +41,6 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=856213",
      "t": "2026-12-30T09:12:00+09:00",
      "by": "jemin.com"
-    },
-    {
-     "title": "삼성·LG 난방 시장 공략에…귀뚜라미·경동나비엔 '다른 승부수'",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1439810",
-     "t": "2026-12-30T07:00:00+09:00",
-     "by": "daily.hankooki.com"
-    },
-    {
-     "title": "“따뜻한 방이 좋겠지?” 겨울 꽃다발은 난방 기 열기 피해야",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=433382",
-     "t": "2026-12-30T04:24:00+09:00",
-     "by": "vegannews.co.kr"
     }
    ]
   },
@@ -246,9 +246,15 @@
   {
    "name": "페인트",
    "kind": "인테리어·가구",
-   "count": 8,
+   "count": 9,
    "angles": [],
    "items": [
+    {
+     "title": "KCC, 은평천사원에 페인트 지원…아이들 생활공간 새 단장",
+     "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63940",
+     "t": "2026-12-30T11:32:00+09:00",
+     "by": "the-pr.co.kr"
+    },
     {
      "title": "KCC, 은평천사원 아동 생활공간 약 200평 개선에 페인트 지원",
      "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143422",
@@ -272,12 +278,6 @@
      "link": "https://www.smartbizn.com/news/articleView.html?idxno=163832",
      "t": "2026-12-30T09:38:00+09:00",
      "by": "smartbizn.com"
-    },
-    {
-     "title": "KCC·오늘의집, 은평천사원 아동 생활공간 새단장…친환경 페인트 지원",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94612",
-     "t": "2026-12-30T09:30:00+09:00",
-     "by": "worktoday.co.kr"
     }
    ]
   },
@@ -651,6 +651,22 @@
    ]
   },
   {
+   "name": "절약",
+   "kind": "생활비·절약",
+   "count": 1,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "한전, 미래세대 에너지 절약 습관 형성 지원",
+     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670930",
+     "t": "2026-12-30T11:44:00+09:00",
+     "by": "kfenews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "제습기",
    "kind": "계절 살림",
    "count": 1,
@@ -691,23 +707,6 @@
      "link": "https://kormedi.com/?p=2933014",
      "t": "2026-12-29T11:06:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "히터",
-   "kind": "계절 살림",
-   "count": 1,
-   "angles": [
-    "방법",
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "[위키꿀팁] 히터 뒤 벽에 '알루미늄 포일' 판을 대 보세요, 닿으면 위험...",
-     "link": "https://www.wikitree.co.kr/articles/1186701",
-     "t": "2026-12-27T12:42:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   }

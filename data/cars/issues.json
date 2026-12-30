@@ -1,46 +1,94 @@
 {
- "updated": "2026-12-30T11:10:49.220984+09:00",
+ "updated": "2026-12-30T12:08:39.948955+09:00",
  "car": [
   {
    "name": "현대차",
-   "count": 52,
+   "count": 57,
    "items": [
     {
-     "title": "美 판매 둔화에 리콜 1000억 지급까지 … 현대차 미국 전략 '삼중고'",
-     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=83155",
-     "t": "2026-12-30T11:02:00+09:00",
-     "by": "issuenbiz.com"
+     "title": "현대차·기아, 美서 엔진 결함 1000억 합의… “위법 확정 아냐”",
+     "link": "https://www.munhwa.com/article/11642296?ref=naver",
+     "t": "2026-12-30T12:04:00+09:00",
+     "by": "munhwa.com"
     },
     {
-     "title": "美 주정부 \"결함 숨기고 시간 끌어\"…현대차·기아 \"위법 확정 아냐\"",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309485",
-     "t": "2026-12-30T10:58:00+09:00",
-     "by": "financialpost.co.kr"
+     "title": "현대차 , 연말 폐장일 상승분 반납…31만 6,000원 거래",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856235",
+     "t": "2026-12-30T11:44:00+09:00",
+     "by": "jemin.com"
     },
     {
-     "title": "현대차·기아, 美 50개주와 '엔진 결함' 분쟁 1065억원에 합의",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=149069",
-     "t": "2026-12-30T10:54:00+09:00",
-     "by": "opinionnews.co.kr"
+     "title": "현대차·기아 '엔진 결함' 미 50개 주정부와 1065억 합의",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=249093",
+     "t": "2026-12-30T11:44:00+09:00",
+     "by": "safetimes.co.kr"
     },
     {
-     "title": "현대차·기아, 美 엔진결함 분쟁에 1064억원 합의···보증 범위 확대",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163855",
-     "t": "2026-12-30T10:44:00+09:00",
-     "by": "smartbizn.com"
+     "title": "현대차·기아, 美 엔진 결함 1천억 합의",
+     "link": "https://biz.sbs.co.kr/article_hub/20000355833?division=NAVER",
+     "t": "2026-12-30T11:39:00+09:00",
+     "by": "biz.sbs.co.kr"
     },
     {
-     "title": "현대차·기아, 美 엔진 결함 논란에 1065억원 합의…보증·수리 지원 강...",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036722",
-     "t": "2026-12-30T10:42:00+09:00",
-     "by": "m-i.kr"
+     "title": "기아, 반세기 만에 현대차 제치고 내수 승용차 1위 [2026 자동차 시장 결...",
+     "link": "https://biz.heraldcorp.com/article/10984016?ref=naver",
+     "t": "2026-12-30T11:35:00+09:00",
+     "by": "biz.heraldcorp.com"
+    }
+   ]
+  },
+  {
+   "name": "로봇",
+   "count": 33,
+   "items": [
+    {
+     "title": "순천시, '중국 AI·로봇 기업 협약'... 첨단산업 협력",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522495",
+     "t": "2026-12-30T12:00:00+09:00",
+     "by": "newsworker.co.kr"
+    },
+    {
+     "title": "1000억달러 몰린 로봇·피지컬 AI…수익성 시험대",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726342",
+     "t": "2026-12-30T11:54:00+09:00",
+     "by": "digitaltoday.co.kr"
+    },
+    {
+     "title": "피지컬 AI 로봇 해킹 막는다... 안랩, 'EPS for ROS' 출시",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148364",
+     "t": "2026-12-30T11:44:00+09:00",
+     "by": "boannews.com"
+    },
+    {
+     "title": "인하대, 바이오·로봇 분야 잇단 수상...대학원생부터 교수진까지 연구...",
+     "link": "https://www.ajunews.com/view/20261230110727611",
+     "t": "2026-12-30T11:40:00+09:00",
+     "by": "ajunews.com"
+    },
+    {
+     "title": "팀코어, CES 2027서 AI 자율주행 로봇 글로벌 시장 공략",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284961",
+     "t": "2026-12-30T11:22:00+09:00",
+     "by": "businesskorea.co.kr"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 25,
+   "count": 24,
    "items": [
+    {
+     "title": "하루라도 더 빨리…사활 건 자율주행 전쟁 [2026 자동차 시장 결산]",
+     "link": "https://biz.heraldcorp.com/article/10984020?ref=naver",
+     "t": "2026-12-30T11:35:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "팀코어, CES 2027서 AI 자율주행 로봇 글로벌 시장 공략",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284961",
+     "t": "2026-12-30T11:22:00+09:00",
+     "by": "businesskorea.co.kr"
+    },
     {
      "title": "출판단지·운정중앙역·야당역 잇는다… 자율주행 버스 '파주로' 오늘 첫...",
      "link": "https://www.greened.kr/news/articleView.html?idxno=359016",
@@ -58,54 +106,6 @@
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726279",
      "t": "2026-12-30T10:08:00+09:00",
      "by": "digitaltoday.co.kr"
-    },
-    {
-     "title": "파주시, 자율주행 대중교통 시대 연다.. ‘파주로’ 첫 운행",
-     "link": "https://sports.donga.com/region/article/all/20261230/135288651/1",
-     "t": "2026-12-30T10:03:00+09:00",
-     "by": "sports.donga.com"
-    },
-    {
-     "title": "스마트레이더시스템, CES서 방산· 자율주행 공략",
-     "link": "https://www.newspim.com/news/view/20261230000312",
-     "t": "2026-12-30T09:54:00+09:00",
-     "by": "newspim.com"
-    }
-   ]
-  },
-  {
-   "name": "로봇",
-   "count": 29,
-   "items": [
-    {
-     "title": "\"주차 스트레스 끝?\"…김포공항서 로봇이 무인 발레파킹",
-     "link": "https://www.hankyung.com/article/202612300107i",
-     "t": "2026-12-30T11:09:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "안랩, 피지컬 AI 보안 시장 정조준…로봇 주행 경로 조작 막는다",
-     "link": "https://www.newsis.com/view/NISX20261230_0003928900",
-     "t": "2026-12-30T11:08:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "김포공항서 로봇이 대신 주차…재난현장엔 ‘이동형 병원’ 찾아간다",
-     "link": "https://www.segye.com/newsView/20261230505845?OutUrl=naver",
-     "t": "2026-12-30T11:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "김포공항서 로봇이 대신 주차… 의료취약지엔 이동형 병원",
-     "link": "https://www.ajunews.com/view/20261230093230029",
-     "t": "2026-12-30T11:02:00+09:00",
-     "by": "ajunews.com"
-    },
-    {
-     "title": "김포공항서 로봇이 대신 주차한다…재난현장엔 ‘이동형 병원’",
-     "link": "https://www.dailian.co.kr/news/view/1733620/?sc=Naver",
-     "t": "2026-12-30T11:01:00+09:00",
-     "by": "dailian.co.kr"
     }
    ]
   },
@@ -113,6 +113,18 @@
    "name": "중고차",
    "count": 26,
    "items": [
+    {
+     "title": "롯데렌터카 T car, 올해 중고차 구매 1위는 '그랜저'… 신차 보다 40% 저렴",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036785",
+     "t": "2026-12-30T12:08:00+09:00",
+     "by": "m-i.kr"
+    },
+    {
+     "title": "아반떼부터 벤츠 E클래스까지…연말 중고차 가격 ‘뚝’",
+     "link": "https://www.dt.co.kr/article/12103172?ref=naver",
+     "t": "2026-12-30T11:35:00+09:00",
+     "by": "dt.co.kr"
+    },
     {
      "title": "롯데렌터카 T car, 올해 중고차 판매가 신차 출고가 대비 평균 40% 낮아",
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892444",
@@ -130,90 +142,78 @@
      "link": "http://www.newsdream.kr/news/articleView.html?idxno=125401",
      "t": "2026-12-30T11:06:00+09:00",
      "by": "newsdream.kr"
-    },
-    {
-     "title": "KB캐피탈, KB차차차로 본 올해 중고차 판매 1위는 '그랜저'",
-     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=316178",
-     "t": "2026-12-30T10:42:00+09:00",
-     "by": "fetv.co.kr"
-    },
-    {
-     "title": "[뉴스워커_KB캐피탈] KB차차차 2026년 중고차 판매 1위 그랜저…상위 5위...",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522410",
-     "t": "2026-12-30T10:28:00+09:00",
-     "by": "newsworker.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "전기차",
-   "count": 22,
-   "items": [
-    {
-     "title": "베트남, 내연기관車 줄고 전기차 판매 급증…3년 사이 순수EV 판매 6배 ...",
-     "link": "https://www.insidevina.com/news/articleView.html?idxno=44858",
-     "t": "2026-12-30T11:08:00+09:00",
-     "by": "insidevina.com"
-    },
-    {
-     "title": "케이카 \"12월 중고차 시세 하락세 지속…전기차는 선방\"",
-     "link": "http://www.newsdream.kr/news/articleView.html?idxno=125401",
-     "t": "2026-12-30T11:06:00+09:00",
-     "by": "newsdream.kr"
-    },
-    {
-     "title": "'전기차·중국산' 돌풍에… 통념 무너진 '2026 자동차 시장' [CarTalk]",
-     "link": "https://www.hankookilbo.com/news/article/A2026122712040004644?did=NA",
-     "t": "2026-12-30T11:00:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "소비자원 \" 전기차 휴대용 충전기, 멀티탭 연결 시 화재 위험\"",
-     "link": "https://www.yna.co.kr/view/AKR20261230057400030?input=1195m",
-     "t": "2026-12-30T10:53:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "한화 건설부문, 이브이시스와 천장형 전기차 충전 인프라 '맞손'",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174445",
-     "t": "2026-12-30T10:52:00+09:00",
-     "by": "choicenews.co.kr"
     }
    ]
   },
   {
    "name": "소비",
-   "count": 22,
+   "count": 26,
    "items": [
     {
-     "title": "11월 생산 0.6% 반등…소비·설비투자는 두 달째 감소",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908569",
-     "t": "2026-12-30T11:12:00+09:00",
-     "by": "newsworks.co.kr"
+     "title": "수출은 ‘후끈’ 내수는 ‘썰렁’… 소비·투자 두달째 감소",
+     "link": "https://www.munhwa.com/article/11642303?ref=naver",
+     "t": "2026-12-30T12:05:00+09:00",
+     "by": "munhwa.com"
     },
     {
-     "title": "11월 산업생산 0.6% 상승… 소비·투자 2개월 연속 마이너스",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3461880",
-     "t": "2026-12-30T11:00:00+09:00",
-     "by": "newscj.com"
+     "title": "11월 산업생산 0.6%↑…지갑 닫히며 소비는 두 달째 감소",
+     "link": "https://biz.sbs.co.kr/article_hub/20000355834?division=NAVER",
+     "t": "2026-12-30T11:42:00+09:00",
+     "by": "biz.sbs.co.kr"
     },
     {
-     "title": "4분기 소매판매 감소 가시화…정부 소비 전망 부담",
-     "link": "http://www.inews24.com/view/9993457",
-     "t": "2026-12-30T10:57:00+09:00",
-     "by": "inews24.com"
+     "title": "고금리·고물가에 닫힌 지갑…車부터 먹거리까지 소비 다 줄었다",
+     "link": "https://www.joongang.co.kr/article/25492013",
+     "t": "2026-12-30T11:23:00+09:00",
+     "by": "joongang.co.kr"
     },
     {
-     "title": "생산은 늘었지만 소비는 두 달째 뒷걸음…11월 경기 회복 '엇박자'",
-     "link": "https://www.nocutnews.co.kr/news/6628932?utm_source=naver&utm_medium=article&utm_campaign=20261230105226",
-     "t": "2026-12-30T10:53:00+09:00",
-     "by": "nocutnews.co.kr"
+     "title": "11월 산업활동 엇갈린 흐름…생산 늘고 소비·투자 줄어",
+     "link": "https://kidd.co.kr/news/248651",
+     "t": "2026-12-30T11:20:00+09:00",
+     "by": "kidd.co.kr"
     },
     {
-     "title": "산업부, SK에너지 폐식용유 바이오디젤로 SAF 생산 임시허가...12월 소비...",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202612301030232252d0a8833aad_23",
-     "t": "2026-12-30T10:50:00+09:00",
-     "by": "thebigdata.co.kr"
+     "title": "수출 호조에도 내수는 한겨울…소비·설비투자 두 달째 뒷걸음",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=159008",
+     "t": "2026-12-30T11:18:00+09:00",
+     "by": "ziksir.com"
+    }
+   ]
+  },
+  {
+   "name": "전기차",
+   "count": 24,
+   "items": [
+    {
+     "title": "전기차 늘어나는 아파트..건설사, 충전 전력 배분도 자동화",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2125206",
+     "t": "2026-12-30T11:52:00+09:00",
+     "by": "4th.kr"
+    },
+    {
+     "title": "전기차 충전기 방치하면 소유권 넘긴다…새해 보조금 '운영 책임' 강화",
+     "link": "https://www.electimes.com/news/articleView.html?idxno=376783",
+     "t": "2026-12-30T11:42:00+09:00",
+     "by": "electimes.com"
+    },
+    {
+     "title": "\" 전기차 휴대용 충전기 멀티탭 연결 금물\"…30분 만에 과열·연기",
+     "link": "https://news.tf.co.kr/read/economy/2407038.htm",
+     "t": "2026-12-30T11:15:00+09:00",
+     "by": "tf.co.kr"
+    },
+    {
+     "title": "[단독] 중국산 車에 날개 날아준 정부 … 올 1~9월 中 전기차 에 혈세 13...",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050098.html",
+     "t": "2026-12-30T11:14:00+09:00",
+     "by": "biz.newdaily.co.kr"
+    },
+    {
+     "title": "베트남, 내연기관車 줄고 전기차 판매 급증…3년 사이 순수EV 판매 6배 ...",
+     "link": "https://www.insidevina.com/news/articleView.html?idxno=44858",
+     "t": "2026-12-30T11:08:00+09:00",
+     "by": "insidevina.com"
     }
    ]
   }
@@ -221,8 +221,14 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 42,
+   "count": 41,
    "items": [
+    {
+     "title": "전기 배달 오토바이 ‘200만원 지원’…골목 소음 잡는다",
+     "link": "https://www.hani.co.kr/arti/society/environment/1294301.html",
+     "t": "2026-12-30T11:44:00+09:00",
+     "by": "hani.co.kr"
+    },
     {
      "title": "전기 오토바이 살피는 김성환 기후에너지환경부 장관",
      "link": "https://www.newspim.com/news/view/20261230000575",
@@ -246,12 +252,6 @@
      "link": "https://www.yna.co.kr/view/PYH20261230063300013?input=1196m",
      "t": "2026-12-30T10:36:00+09:00",
      "by": "yna.co.kr"
-    },
-    {
-     "title": "광명서 ‘전기 오토바이 ’ 탄 배민 라이더 늘린다",
-     "link": "https://biz.heraldcorp.com/article/10983834?ref=naver",
-     "t": "2026-12-30T10:32:00+09:00",
-     "by": "biz.heraldcorp.com"
     }
    ]
   },

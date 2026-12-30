@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-30 19:10 (한국 시간)
+갱신: 2026-12-30 20:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 75건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
-- **김장** (계절 살림, 기사 37건)
+- **김장** (계절 살림, 기사 39건)
 - **전기요금** (생활비·절약, 기사 26건) · 많이 다룬 방향: 절약, 주의
 - **관리비** (생활비·절약, 기사 20건) · 많이 다룬 방향: 절약
 - **보일러** (계절 살림, 기사 20건) · 많이 다룬 방향: 절약, 방법
@@ -33,6 +33,8 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 새마을지도자이호동부녀회, 사랑의 김장 김치 나눔 행사 개최 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=430565
+- 김장 하다 드러난 ‘우정 타투’…“술집 여자나 하는걸” 시댁 발칵 (munhwa.com) https://www.munhwa.com/article/11642402?ref=naver
 - [위키 꿀팁 ] '헌 달력' 접어 보세요…연말정산 영수증 정리 함 안 사도 됩... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187808
 - 고성군, 저소득 취약계층 100가구에 난방 유 쿠폰 지원 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=331877
 - 도민 소득 증대와 생활비 부담 완화 통해 ‘체감성장’ 실현 (sjbnews.com) https://sjbnews.com/news/news.php?number=896784
@@ -51,5 +53,3 @@
 - ' 전기요금 1억 7천만 원 연체' 춘천 호텔 단전 (chmbc.co.kr) https://chmbc.co.kr/article/14210942
 - “물 한 모금도 힘들던 날”⋯암 치료 부작용 이겨내는 식생활 지침 11가... (kormedi.com) https://kormedi.com/?p=2934042
 - 안전강사봉사회, 진도군에 난방 용품 기탁 (jndn.com) http://www.jndn.com/article.php?aid=1798620990445886109
-- 전기요금 1억 7600만원 체납…춘천 한 호텔 결국 단전 (news1.kr) https://www.news1.kr/local/kangwon/6403618
-- 전기요금 1억 7600만원 5개월 체납…춘천 호텔 결국 단전 (news1.kr) https://www.news1.kr/local/kangwon/6403618

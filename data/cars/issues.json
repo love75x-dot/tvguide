@@ -1,111 +1,75 @@
 {
- "updated": "2026-12-30T09:10:49.617889+09:00",
+ "updated": "2026-12-30T10:10:56.229973+09:00",
  "car": [
   {
-   "name": "자율주행",
-   "count": 29,
-   "items": [
-    {
-     "title": "파주시, 레벨3 자율주행 버스 개통...평일 하루 6회 운행",
-     "link": "https://www.wikitree.co.kr/articles/1187557",
-     "t": "2026-12-30T09:14:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[파주 소식] 출판단지~야당역 자율주행 버스 운행 시작",
-     "link": "https://www.sidae.com/article/2026123008480950503",
-     "t": "2026-12-30T08:56:00+09:00",
-     "by": "sidae.com"
-    },
-    {
-     "title": "운전대 놓는 시대 성큼… 자율주행 경쟁 새해 분수령",
-     "link": "https://zdnet.co.kr/view/?no=20261229160341",
-     "t": "2026-12-30T08:54:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "미래 모빌리티 시대 연다… 자율주행 버스 ‘파주로’ 본격 운행",
-     "link": "https://www.sedaily.com/article/20132409?ref=naver",
-     "t": "2026-12-30T08:36:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "자율주행 버스 '파주로' 운행 시작…정원 최대 14명",
-     "link": "https://www.newsis.com/view/NISX20261230_0003928647",
-     "t": "2026-12-30T08:32:00+09:00",
-     "by": "newsis.com"
-    }
-   ]
-  },
-  {
    "name": "현대차",
-   "count": 25,
+   "count": 41,
    "items": [
     {
-     "title": "현대차·기아, 美 50개 주정부와 엔진 결함 분쟁 8000만달러에 합의",
-     "link": "https://www.etoday.co.kr/news/view/2666713",
-     "t": "2026-12-30T09:14:00+09:00",
-     "by": "etoday.co.kr"
+     "title": "“결함 숨기고 시간 끌었다”? 현대차·기아 美서 1066억 합의",
+     "link": "https://www.viva100.com/article/20261230500347",
+     "t": "2026-12-30T10:10:00+09:00",
+     "by": "viva100.com"
     },
     {
-     "title": "현대차·기아, 미 50개 주·워싱턴DC와 '엔진결함' 1천억 원 합의",
-     "link": "https://imnews.imbc.com/news/2026/world/article/10004122_36925.html",
-     "t": "2026-12-30T09:07:00+09:00",
-     "by": "imnews.imbc.com"
+     "title": "현대차·기아, 美 엔진 결함 리콜 지연 분쟁…1065억원에 합의",
+     "link": "https://www.asiatime.co.kr/article/20261230500084",
+     "t": "2026-12-30T10:08:00+09:00",
+     "by": "asiatime.co.kr"
     },
     {
-     "title": "‘엔진결함’ 현대차·기아, 미 주정부·워싱턴DC와 1000억원 소송 합의",
-     "link": "https://www.dt.co.kr/article/12103119?ref=naver",
-     "t": "2026-12-30T09:01:00+09:00",
-     "by": "dt.co.kr"
+     "title": "현대차·기아, 美 엔진 결함 분쟁 1000억대 합의…“위법 인정 아냐”",
+     "link": "https://www.kukinews.com/article/view/kuk202612300053?mtm_campaign=naver",
+     "t": "2026-12-30T10:08:00+09:00",
+     "by": "kukinews.com"
     },
     {
-     "title": "현대차·기아, '엔진 결함 리콜 지연' 미 50개 주정부와 8,000만달러 합의",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=221610",
-     "t": "2026-12-30T08:52:00+09:00",
-     "by": "srtimes.kr"
+     "title": "현대차·기아, 엔진 이상 문제로 미 50개 주와 1000억 합의",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=647210",
+     "t": "2026-12-30T10:02:00+09:00",
+     "by": "seoulfn.com"
     },
     {
-     "title": "현대차·기아, 美 50개주·워싱턴DC와 ‘엔진결함’ 1000억원에 합의…“...",
-     "link": "https://biz.heraldcorp.com/article/10983612?ref=naver",
-     "t": "2026-12-30T08:49:00+09:00",
-     "by": "biz.heraldcorp.com"
+     "title": "현대차·기아, 美 50개 주와 엔진 결함 분쟁 1065억원에 매듭",
+     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89940",
+     "t": "2026-12-30T09:52:00+09:00",
+     "by": "pointe.co.kr"
     }
    ]
   },
   {
-   "name": "로봇",
-   "count": 25,
+   "name": "자율주행",
+   "count": 28,
    "items": [
     {
-     "title": "안랩, 피지컬 AI 시대 로봇 보안 시장 공략…전용 솔루션 'EPS for ROS' 출시",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145897",
-     "t": "2026-12-30T09:16:00+09:00",
-     "by": "popcornnews.net"
+     "title": "파주 자율주행 버스 '파주로' 30일부터 무료 운행 시작…하루 6회 운행",
+     "link": "https://www.news1.kr/local/gyeonggi/6402710",
+     "t": "2026-12-30T10:09:00+09:00",
+     "by": "news1.kr"
     },
     {
-     "title": "주차장 짐 옮기던 로봇, 이번엔 아파트 주방까지…호반그룹, AI 조리 로...",
-     "link": "https://www.sportsseoul.com/news/read/1659629?ref=naver",
-     "t": "2026-12-30T08:41:00+09:00",
-     "by": "sportsseoul.com"
+     "title": "웨이모, 美 펜실베이니아주 달린다…겨울철 자율주행 시험대",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726279",
+     "t": "2026-12-30T10:08:00+09:00",
+     "by": "digitaltoday.co.kr"
     },
     {
-     "title": "현대위아·포티투닷, 현대차그룹 AI 전환의 두 축..제조·로봇 시장 겨냥",
-     "link": "https://kpenews.com/View.aspx?No=4379412",
-     "t": "2026-12-30T08:40:00+09:00",
-     "by": "kpenews.com"
+     "title": "파주시, 자율주행 대중교통 시대 연다.. ‘파주로’ 첫 운행",
+     "link": "https://sports.donga.com/region/article/all/20261230/135288651/1",
+     "t": "2026-12-30T10:03:00+09:00",
+     "by": "sports.donga.com"
     },
     {
-     "title": "NH투자증권 \"현대차·기아, 로봇 사업 수익화 가시화…기업가치 재평가...",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145869",
-     "t": "2026-12-30T07:46:00+09:00",
-     "by": "popcornnews.net"
+     "title": "스마트레이더시스템, CES서 방산· 자율주행 공략",
+     "link": "https://www.newspim.com/news/view/20261230000312",
+     "t": "2026-12-30T09:54:00+09:00",
+     "by": "newspim.com"
     },
     {
-     "title": "[CES 2027] 로봇이 보고 만지고 웃는다…LG 부품 기술의 진화",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145079",
-     "t": "2026-12-30T07:00:00+09:00",
-     "by": "popcornnews.net"
+     "title": "파주시, 자율주행 버스 '파주로' 12월 30일 운행 시작",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=412929",
+     "t": "2026-12-30T09:38:00+09:00",
+     "by": "fntoday.co.kr"
     }
    ]
   },
@@ -114,106 +78,142 @@
    "count": 22,
    "items": [
     {
-     "title": "중고차값 줄줄이 떨어지는데…하이브리드보다 선방한 전기차",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322931",
-     "t": "2026-12-30T09:16:00+09:00",
-     "by": "wolyo.co.kr"
+     "title": "KB차차차, 올해 중고차 판매 1위는 현대 그랜저…수입 전기차는 테슬라...",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=221639",
+     "t": "2026-12-30T09:58:00+09:00",
+     "by": "srtimes.kr"
     },
     {
-     "title": "케이카, 중고차 시세 하락세 지속…전기차 1.9% 내려 선방",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=793548",
-     "t": "2026-12-30T08:54:00+09:00",
+     "title": "전기차 멀티탭 충전 '아찔'···30분 만에 93.8℃ 치솟고 연기 발생",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509936",
+     "t": "2026-12-30T09:45:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
+     "title": "美 당국, 테슬라 전기차 도어 손잡이 조사 확대…370만 대 대상",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=412915",
+     "t": "2026-12-30T09:38:00+09:00",
+     "by": "fntoday.co.kr"
+    },
+    {
+     "title": "중고차 시세 두 달 연속 2%대 하락…전기차, 하이브리드 대비 선방",
+     "link": "https://www.news1.kr/industry/auto-industry/6402600",
+     "t": "2026-12-30T09:37:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "연말 중고차 시장 찬바람…인기 차종도 가격 하락, 전기차는 선방",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02797846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-30T09:32:00+09:00",
+     "by": "edaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "로봇",
+   "count": 22,
+   "items": [
+    {
+     "title": "링크솔루션, 대전 3D프린팅 파운드리 가동…로봇·AI 핵심 부품 양산 추...",
+     "link": "https://view.asiae.co.kr/article/2026123010052545794",
+     "t": "2026-12-30T10:05:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "'올해 투자만 139건' 오픈AI부터 로봇까지…엔비디아가 점찍은 AI 기업들",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726267",
+     "t": "2026-12-30T09:38:00+09:00",
+     "by": "digitaltoday.co.kr"
+    },
+    {
+     "title": "안랩, 피지컬 AI 로봇 보안 시장 공략…‘안랩 EPS for ROS’ 출시",
+     "link": "https://www.metroseoul.co.kr/article/20261230500083",
+     "t": "2026-12-30T09:36:00+09:00",
+     "by": "metroseoul.co.kr"
+    },
+    {
+     "title": "세오로보틱스, 'CES 2027'서 자율 차선도색 로봇 선봬",
+     "link": "https://www.etnews.com/20261229000412",
+     "t": "2026-12-30T09:31:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "안랩, 피지컬 AI 시대 로봇 보안 시장 공략…전용 솔루션 'EPS for ROS' 출시",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145897",
+     "t": "2026-12-30T09:16:00+09:00",
+     "by": "popcornnews.net"
+    }
+   ]
+  },
+  {
+   "name": "중고차",
+   "count": 21,
+   "items": [
+    {
+     "title": "“아빠는 그랜저, 아들은 아반떼”…올해 가장 많이 팔린 중고차 는",
+     "link": "https://www.mk.co.kr/article/12245824",
+     "t": "2026-12-30T10:08:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "2026 중고차 '왕중왕'은 그랜저…현대·기아가 TOP5 싹쓸이",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036623",
+     "t": "2026-12-30T10:02:00+09:00",
+     "by": "m-i.kr"
+    },
+    {
+     "title": "KB차차차, 올해 중고차 판매 1위는 현대 그랜저…수입 전기차는 테슬라...",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=221639",
+     "t": "2026-12-30T09:58:00+09:00",
+     "by": "srtimes.kr"
+    },
+    {
+     "title": "롯데렌터카 T car, 중고차 신차 보다 평균 40% 저렴…'그랜저' 1위",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=793588",
+     "t": "2026-12-30T09:56:00+09:00",
      "by": "slist.kr"
     },
     {
-     "title": "[수소차의 역설] 세계는 전기차로 달리는데 한국은 왜 수소에 투자하는...",
-     "link": "https://www.newspenguin.com/news/articleView.html?idxno=22652",
-     "t": "2026-12-30T08:48:00+09:00",
-     "by": "newspenguin.com"
-    },
-    {
-     "title": "차 안 바꿔도 보조금 준다…中, 전기차 내수 부양 총력",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02505926645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-30T08:11:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "하이브리드는 비싸지고 전기차는 싸졌다… 中이 바꾼 車 가격 공식",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004374",
-     "t": "2026-12-30T06:30:00+09:00",
-     "by": "it.chosun.com"
+     "title": "롯데 중고차 '검정 그랜저' 대세…20대 아반떼·40대 카니발·50대 G80",
+     "link": "http://www.inews24.com/view/9993374",
+     "t": "2026-12-30T09:51:00+09:00",
+     "by": "inews24.com"
     }
    ]
   },
   {
-   "name": "동남권 성장",
-   "count": 11,
+   "name": "투자",
+   "count": 16,
    "items": [
     {
-     "title": "\"내년 동남권 경제 2.7% 성장 전망… 조선·기계 중심 회복\"",
-     "link": "https://www.fnnews.com/news/202612291916539883",
-     "t": "2026-12-29T19:18:00+09:00",
-     "by": "fnnews.com"
+     "title": "'올해 투자만 139건' 오픈AI부터 로봇까지…엔비디아가 점찍은 AI 기업들",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726267",
+     "t": "2026-12-30T09:38:00+09:00",
+     "by": "digitaltoday.co.kr"
     },
     {
-     "title": "BNK금융 \"내년 동남권 경제 2.7% 성장 전망…전국 수준 하회\"",
-     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=270167",
-     "t": "2026-12-29T16:48:00+09:00",
-     "by": "whitepaper.co.kr"
+     "title": "생산 반등했지만 소비·투자 두달째 감소…고금리·고물가에 닫히는 지...",
+     "link": "https://www.news1.kr/economy/trend/6402586",
+     "t": "2026-12-30T09:35:00+09:00",
+     "by": "news1.kr"
     },
     {
-     "title": "BNK경영연구원 \"내년 동남권 경제 2.7% 성장 전망\"",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145822",
-     "t": "2026-12-29T16:28:00+09:00",
-     "by": "popcornnews.net"
+     "title": "페블러스, 32억 브리지 투자 유치…피지컬 AI 데이터 사업 확대",
+     "link": "https://www.sedaily.com/article/20132439?ref=naver",
+     "t": "2026-12-30T09:18:00+09:00",
+     "by": "sedaily.com"
     },
     {
-     "title": "BNK경영연구원, 내년 동남권 경제 2.7% 성장…전국 수준은 밑돌 듯",
-     "link": "https://www.seoultimes.news/news/article.html?no=2000104135",
-     "t": "2026-12-29T16:26:00+09:00",
-     "by": "seoultimes.news"
+     "title": "[종합] 11월 산업생산 반등에도 소비·투자 두 달째 뒷걸음…내수 회복...",
+     "link": "https://www.ajunews.com/view/20261230090903917",
+     "t": "2026-12-30T09:16:00+09:00",
+     "by": "ajunews.com"
     },
     {
-     "title": "BNK경영연구원 \"내년 동남권 경제 2.7% 성장…조선·기계가 견인\"",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=221579",
-     "t": "2026-12-29T16:10:00+09:00",
-     "by": "srtimes.kr"
-    }
-   ]
-  },
-  {
-   "name": "ES90",
-   "count": 13,
-   "items": [
-    {
-     "title": "볼보, 전기 플래그십 ES90 스탠다드 서스펜션 출시⋯7673만원부터",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603281",
-     "t": "2026-12-29T22:56:00+09:00",
-     "by": "autodaily.co.kr"
-    },
-    {
-     "title": "볼보 ES90, 에어 서스펜션 빼고 가격↓",
-     "link": "https://www.donga.com/news/Economy/article/all/20261229/135287282/2",
-     "t": "2026-12-29T19:26:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "볼보자동차코리아, 'ES90 스탠다드 서스펜션 모델' 출시",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7201119",
-     "t": "2026-12-29T19:06:00+09:00",
-     "by": "weekly.hankooki.com"
-    },
-    {
-     "title": "볼보, ES90 일반 서스펜션 공개…수입 전기차 3위 굳힌다",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=221596",
-     "t": "2026-12-29T18:28:00+09:00",
-     "by": "srtimes.kr"
-    },
-    {
-     "title": "볼보차코리아, ‘ES90 스탠다드 서스펜션’ 출시 …창립 100주년 기념 300...",
-     "link": "https://www.sportsseoul.com/news/read/1659454?ref=naver",
-     "t": "2026-12-29T17:27:00+09:00",
-     "by": "sportsseoul.com"
+     "title": "11월 산업생산 0.6% 상승에도…소비·투자 2개월 연속 뒷걸음(종합)",
+     "link": "https://view.asiae.co.kr/article/2026123009011942053",
+     "t": "2026-12-30T09:01:00+09:00",
+     "by": "view.asiae.co.kr"
     }
    ]
   }
@@ -221,37 +221,37 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 36,
+   "count": 39,
    "items": [
+    {
+     "title": "광명서 전기 오토바이 로 배달하면 실적 따라 지역화폐 준다",
+     "link": "https://www.news1.kr/economy/env-policy/6402658",
+     "t": "2026-12-30T09:41:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "배달 오토바이 국비보조금 확대",
+     "link": "https://www.naeil.com/news/read/614028?ref=naver",
+     "t": "2026-12-30T09:32:00+09:00",
+     "by": "naeil.com"
+    },
+    {
+     "title": "배달 오토바이 전기로 바꾸면 보조금 200만원 이상…광명시의 녹색대전...",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02794566645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-30T09:31:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "광명 배달라이더 전기 오토바이 구매 시 200만원 이상 보조금",
+     "link": "https://www.newsis.com/view/NISX20261230_0003928791",
+     "t": "2026-12-30T09:30:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "광주서 무면허 중학생이 몰던 오토바이 , 대형 화물차와 충돌",
      "link": "https://kjmbc.co.kr/NewsArticle/1552569",
      "t": "2026-12-30T08:26:00+09:00",
      "by": "kjmbc.co.kr"
-    },
-    {
-     "title": "부산 동구서 오토바이 사고로 60대 운전자 숨져",
-     "link": "https://news.knn.co.kr/news/article/196446",
-     "t": "2026-12-30T08:06:00+09:00",
-     "by": "knn.co.kr"
-    },
-    {
-     "title": "[이 시각 세계] 승객 112명에 가축· 오토바이 까지‥화물차 전복 41명 숨...",
-     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10004098_37012.html",
-     "t": "2026-12-30T07:17:00+09:00",
-     "by": "imnews.imbc.com"
-    },
-    {
-     "title": "음식 배달 나섰다가…부산서 경계석 들이받은 60대 오토바이 운전자 숨...",
-     "link": "https://www.munhwa.com/article/11642133?ref=naver",
-     "t": "2026-12-30T07:12:00+09:00",
-     "by": "munhwa.com"
-    },
-    {
-     "title": "[단독] 배달 오토바이 막은 아파트…“사고 난다”더니 신고 0건",
-     "link": "https://www.joongang.co.kr/article/25491857",
-     "t": "2026-12-30T05:00:00+09:00",
-     "by": "joongang.co.kr"
     }
    ]
   },
@@ -288,6 +288,42 @@
      "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297995&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
      "t": "2026-12-28T14:22:00+09:00",
      "by": "ohmynews.com"
+    }
+   ]
+  },
+  {
+   "name": "전기 이륜차",
+   "count": 5,
+   "items": [
+    {
+     "title": "배달 전기 이륜차 에 최대 50% 보조금…광명서 첫 시동",
+     "link": "https://view.asiae.co.kr/article/2026123009594407975",
+     "t": "2026-12-30T09:59:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "배민, 광명서 '녹색배달' 속도…2030년까지 전기 이륜차 300대 보급",
+     "link": "https://www.peoplewatch.co.kr/article/view/ppw202612300003",
+     "t": "2026-12-30T09:58:00+09:00",
+     "by": "peoplewatch.co.kr"
+    },
+    {
+     "title": "배민, 광명시와 '녹색배달' 확산 맞손… 2030년까지 전기 이륜차 300대 이...",
+     "link": "https://www.globalepic.co.kr/view.php?ud=2026123009522056464ee4ea3d05_29",
+     "t": "2026-12-30T09:54:00+09:00",
+     "by": "globalepic.co.kr"
+    },
+    {
+     "title": "배달용 전기 이륜차 보조금 최대 50%…광명서 첫 실증",
+     "link": "https://www.ajunews.com/view/20261230083600783",
+     "t": "2026-12-30T09:32:00+09:00",
+     "by": "ajunews.com"
+    },
+    {
+     "title": "베트남, 내년 2월부터 '전기 이륜차 ' 부품 수입관세 0% 인하…빈패스트 ...",
+     "link": "https://www.insidevina.com/news/articleView.html?idxno=44844",
+     "t": "2026-12-28T14:38:00+09:00",
+     "by": "insidevina.com"
     }
    ]
   }

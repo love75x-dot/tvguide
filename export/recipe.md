@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-30 09:10 (한국 시간)
+갱신: 2026-12-30 10:10 (한국 시간)
 ## 지금 뜨는 요리
 - **된장전골** (알토란)
 - **산나물소갈비찜** (알토란)
@@ -15,7 +15,6 @@
 - 아이유의 파격 변신, '굿 걸 레시피 ' 뮤직비디오 티저 공개 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16312717
 - 안성재, 백종원 옆 굳은 표정..와인 바꿔치기 논란 후 '흑백 요리 사3' 첫... (osen.co.kr) http://www.osen.co.kr/article/G1112929323
 - 감자 으깨 프라이팬에 구웠더니…9700만뷰 터진 '마법의 레시피 ' (ajunews.com) https://www.ajunews.com/view/20261228173950880
-- 아이유, 6집 타이틀곡 '굿 걸 레시피 ' MV 티저 공개 ... 통조림 광고 패러... (insight.co.kr) https://www.insight.co.kr/news/587725
 - CJ제일제당, '흑백요리사3' 공식 파트너 참여…콘텐츠 연계 제품 사업 확... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217428
 - "인공 성격 무첨가"…아이유, 1월 출격 '굿 걸 레시피 ' MV 티저 (joynews24.com) http://www.joynews24.com/view/9992453
 - 아이유, 신곡 '굿 걸 레시피 ' 티저…통조림 광고 패러디 (news1.kr) https://www.news1.kr/entertain/music/6399796

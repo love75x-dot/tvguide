@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T09:10:49.617889+09:00",
+ "updated": "2026-12-30T10:10:56.229973+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 80,
+   "count": 74,
    "angles": [
     "주의",
     "절약",
@@ -12,6 +12,12 @@
     "추천"
    ],
    "items": [
+    {
+     "title": "전기안전공사, 전북 난방 취약계층 85가구에 온기 전달",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899612",
+     "t": "2026-12-30T09:24:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
     {
      "title": "새해 찬바람 맞고 난방 방 들어가면 볼이 화끈…기준은 '7~10일'이었다",
      "link": "https://www.jemin.com/news/articleView.html?idxno=856213",
@@ -35,19 +41,13 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=433117",
      "t": "2026-12-29T19:28:00+09:00",
      "by": "vegannews.co.kr"
-    },
-    {
-     "title": "단양군 청년단체, 연말 난방 취약가구에 봉사활동 전개",
-     "link": "http://www.breaknews.com/1265195",
-     "t": "2026-12-29T18:56:00+09:00",
-     "by": "breaknews.com"
     }
    ]
   },
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 36,
+   "count": 35,
    "angles": [],
    "items": [
     {
@@ -85,7 +85,7 @@
   {
    "name": "보일러",
    "kind": "계절 살림",
-   "count": 28,
+   "count": 23,
    "angles": [
     "절약",
     "방법"
@@ -164,6 +164,46 @@
    ]
   },
   {
+   "name": "전기요금",
+   "kind": "생활비·절약",
+   "count": 16,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "김성환 “가정용 전기요금 , 아직까지 올릴 계획 없다”",
+     "link": "https://www.sedaily.com/article/20132475?ref=naver",
+     "t": "2026-12-30T10:05:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "김성환 “가정용 전기요금 , 현재까진 인상 계획 없어”",
+     "link": "https://biz.heraldcorp.com/article/10983758?ref=naver",
+     "t": "2026-12-30T10:03:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
+    {
+     "title": "김성환 기후장관 \"우유팩 납작하게 눌러 배출…가정용 전기요금 인상 계...",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=307047",
+     "t": "2026-12-30T09:48:00+09:00",
+     "by": "widedaily.com"
+    },
+    {
+     "title": "서왕진 \"산업용 전기요금 인하 부담, 한전·지역 발전사업자에 떠넘겨선...",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612300001",
+     "t": "2026-12-30T00:06:00+09:00",
+     "by": "sentv.co.kr"
+    },
+    {
+     "title": "산업용 전기요금 타도시와 인하폭 차이 새 변수될까",
+     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=589985",
+     "t": "2026-12-29T21:42:00+09:00",
+     "by": "ulsanpress.net"
+    }
+   ]
+  },
+  {
    "name": "가습기",
    "kind": "계절 살림",
    "count": 14,
@@ -204,42 +244,40 @@
    ]
   },
   {
-   "name": "전기요금",
-   "kind": "생활비·절약",
-   "count": 14,
-   "angles": [
-    "절약"
-   ],
+   "name": "페인트",
+   "kind": "인테리어·가구",
+   "count": 8,
+   "angles": [],
    "items": [
     {
-     "title": "서왕진 \"산업용 전기요금 인하 부담, 한전·지역 발전사업자에 떠넘겨선...",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612300001",
-     "t": "2026-12-30T00:06:00+09:00",
-     "by": "sentv.co.kr"
+     "title": "KCC, 은평천사원 아동 생활공간 약 200평 개선에 페인트 지원",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143422",
+     "t": "2026-12-30T10:10:00+09:00",
+     "by": "e-science.co.kr"
     },
     {
-     "title": "산업용 전기요금 타도시와 인하폭 차이 새 변수될까",
-     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=589985",
-     "t": "2026-12-29T21:42:00+09:00",
-     "by": "ulsanpress.net"
+     "title": "KCC, 오늘의집과 은평천사원 생활공간 개선…친환경 페인트 지원",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612301001222361de3f0aa1be_7",
+     "t": "2026-12-30T10:02:00+09:00",
+     "by": "thepowernews.co.kr"
     },
     {
-     "title": "에너지업계 \"산업용 전기요금 인하 부담, 비수도권 발전사에 떠넘기나\"",
-     "link": "http://www.e2news.com/news/articleView.html?idxno=337602",
-     "t": "2026-12-29T16:58:00+09:00",
-     "by": "e2news.com"
+     "title": "KCC, 오늘의집과 은평천사원 생활환경 개선…친환경 페인트로 사회공헌...",
+     "link": "https://www.dailyt.co.kr/article/view/dlt202612300006",
+     "t": "2026-12-30T09:58:00+09:00",
+     "by": "dailyt.co.kr"
     },
     {
-     "title": "서왕진 \"산업용 전기요금 인하 부담, 한전·지역 발전사업자에 떠넘겨선...",
-     "link": "https://www.electimes.com/news/articleView.html?idxno=376754",
-     "t": "2026-12-29T16:30:00+09:00",
-     "by": "electimes.com"
+     "title": "KCC, 은평천사원 아동 생활공간 새단장 지원···친환경 페인트 제공",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163832",
+     "t": "2026-12-30T09:38:00+09:00",
+     "by": "smartbizn.com"
     },
     {
-     "title": "지역별 산업용 전기요금 차등화, 발전업계 반발…“비용 부담 주체 불분...",
-     "link": "https://kidd.co.kr/news/248641",
-     "t": "2026-12-29T15:00:00+09:00",
-     "by": "kidd.co.kr"
+     "title": "KCC·오늘의집, 은평천사원 아동 생활공간 새단장…친환경 페인트 지원",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94612",
+     "t": "2026-12-30T09:30:00+09:00",
+     "by": "worktoday.co.kr"
     }
    ]
   },
@@ -432,26 +470,6 @@
      "link": "https://www.mydaily.co.kr/page/view/2026122721384764427",
      "t": "2026-12-27T21:40:00+09:00",
      "by": "mydaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "페인트",
-   "kind": "인테리어·가구",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "KCC, 오늘의집과 아동복지시설 환경 개선…친환경 페인트 지원",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519064",
-     "t": "2026-12-30T08:44:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "KCC, 오늘의집과 아동 생활공간 새단장…친환경 페인트 지원",
-     "link": "https://www.etoday.co.kr/news/view/2666673",
-     "t": "2026-12-30T08:38:00+09:00",
-     "by": "etoday.co.kr"
     }
    ]
   },

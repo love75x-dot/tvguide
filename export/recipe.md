@@ -1,11 +1,12 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-30 12:29 (한국 시간)
+갱신: 2026-12-30 13:11 (한국 시간)
 ## 지금 뜨는 요리
 - **된장전골** (알토란)
 - **산나물소갈비찜** (알토란)
 - **통조림**
 
 ## 최근 방송·유튜브 레시피 기사
+- 아이유, 새 앨범 타이틀곡 ‘굿 걸 레시피 ’ KBS 가요 심의 부적격 판정 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612301238003?pt=nv
 - 아이유 정규 6집 타이틀곡 '굿 걸 레시피 ', KBS 방송 부적격 판정…"비속... (news1.kr) https://www.news1.kr/entertain/music/6402982
 - KBS 가요심의서 아이유 '굿 걸 레시피 ' 부적격…신보 12곡 중 11곡은 적격 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856237
 - 아이유 컴백 앞두고…신곡 ‘굿 걸 레시피 ’ KBS 가요심의 부적격 (mk.co.kr) https://www.mk.co.kr/article/12245878

@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30T12:29:07.438067+09:00",
+ "updated": "2026-12-30T13:11:00.187558+09:00",
  "hot": [
   {
    "name": "그랜저",
-   "count": 20,
+   "count": 21,
    "prev": 0,
    "rise": -1,
    "moto": false,
@@ -33,14 +33,6 @@
    ]
   },
   {
-   "name": "투싼",
-   "count": 8,
-   "prev": 1,
-   "rise": 6,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "아반떼",
    "count": 7,
    "prev": 1,
@@ -49,6 +41,14 @@
    "why": [
     "중고차 시세"
    ]
+  },
+  {
+   "name": "투싼",
+   "count": 7,
+   "prev": 1,
+   "rise": 6,
+   "moto": false,
+   "why": []
   },
   {
    "name": "E클래스",
@@ -106,6 +106,14 @@
    "date": "2026-12-29",
    "title": "현대 차 '일렉시티 수소전기 광역버스' 출시 ·'더 뉴 싼타페' 계약 시작",
    "link": "https://www.wsobi.com/news/articleView.html?idxno=400978",
+   "moto": false
+  },
+  {
+   "name": "GLC",
+   "status": "out",
+   "date": "2026-12-30",
+   "title": "벤츠코리아, 차세대 전기차 CLA·GLC·GLB 잇따라 출시 …전동화 박차",
+   "link": "https://www.news1.kr/industry/auto-industry/6403013",
    "moto": false
   }
  ]

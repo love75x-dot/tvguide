@@ -1,16 +1,16 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-30 12:29 (한국 시간)
+갱신: 2026-12-30 13:11 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 68건) · 많이 다룬 방향: 주의, 절약, 방법, 추천
-- **김장** (계절 살림, 기사 35건)
-- **보일러** (계절 살림, 기사 20건) · 많이 다룬 방향: 절약, 방법
+- **난방** (계절 살림, 기사 69건) · 많이 다룬 방향: 주의, 절약, 방법, 추천
+- **김장** (계절 살림, 기사 34건)
+- **보일러** (계절 살림, 기사 19건) · 많이 다룬 방향: 절약, 방법
 - **전기요금** (생활비·절약, 기사 18건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 16건) · 많이 다룬 방향: 절약
 - **가습기** (계절 살림, 기사 14건) · 많이 다룬 방향: 주의
 - **페인트** (인테리어·가구, 기사 9건)
 - **결로** (청소·세탁, 기사 7건)
 - **정리** (정리·수납, 기사 6건) · 많이 다룬 방향: 방법
-- **동파** (계절 살림, 기사 3건) · 많이 다룬 방향: 주의
+- **동파** (계절 살림, 기사 4건) · 많이 다룬 방향: 주의
 - **생활비** (생활비·절약, 기사 3건)
 - **공기청정기** (계절 살림, 기사 2건)
 - **다이소** (주방·생활용품, 기사 2건)
@@ -33,6 +33,11 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 강화 향림당 한약방 송중석 원장 난방 비 610만원 후원 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045660
+- 인천시, '환경보건 안심집' 후원기업 3곳으로 늘어 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1111245
+- 인천시 환경보건 안심집 후원 기업 3곳으로 확대 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3796568
+- 출근길 복도가 ‘물바다’…한파에 수도·계량기 동파 '비상' (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03476806645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 신천지자원봉사단, 국가유공자 생활 지원·세대 교류 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1111233
 - 청년농촌보금자리 임대주택 입주자 모집 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=944829
 - 취·양수장 개선에 2027년 788억원…낙동강에 87% 집중 (energydaily.co.kr) https://www.energydaily.co.kr/news/articleView.html?idxno=206697
 - 기후부, 태양광 보급 전담조직 신설… 2030년 재생에너지 100GW 달성 지원 (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=92534
@@ -48,8 +53,3 @@
 - KCC, 오늘의집과 은평천사원 생활공간 개선... 친환경 수성페인트 '숲으... (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=892451
 - KCC, 은평천사원에 페인트 지원…아이들 생활공간 새 단장 (the-pr.co.kr) https://www.the-pr.co.kr/news/articleView.html?idxno=63940
 - 홈플러스 입점업체도 철수하게 생겼다…"1월10일 셧다운" (hankyung.com) https://www.hankyung.com/article/202612300302g
-- [양삼열의 생활 속 풍수이야기·253] 봉안(奉安)시설과 자연장지 (kbsm.net) https://www.kbsm.net/news/view.php?idx=548090
-- KCC, '숲으로올인원'으로 은평천사원 아동 생활공간 새 단장 지원 (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=103808
-- "집콕엔 욕실 사용 빈번" 욕실로 옮겨간 가전 경쟁 (fnnews.com) https://www.fnnews.com/news/202612300740318210
-- “솜이불과 겨울 패드 같이 빨아도 될까?”…이불은 한 장씩 세탁 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=433608
-- 인천시 ‘환경보건 안심집’ 후원 기업 3곳으로 늘어…1억 1600만 원 기탁 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=925713

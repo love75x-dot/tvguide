@@ -1,12 +1,12 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-30 22:08 (한국 시간)
+갱신: 2026-12-30 23:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 87건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
+- **혈당** (질환·증상, 기사 86건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
 - **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 효능
-- **당뇨** (질환·증상, 기사 22건) · 많이 다룬 방향: 먹는 법, 부작용, 효능, 에 좋은
-- **콜레스테롤** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
+- **당뇨** (질환·증상, 기사 23건) · 많이 다룬 방향: 먹는 법, 부작용, 효능, 에 좋은
+- **콜레스테롤** (질환·증상, 기사 18건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
+- **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법
 - **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 먹는 법, 부작용
-- **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법
 - **유산균** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법, 효능
 - **다이어트** (운동·생활, 기사 9건) · 많이 다룬 방향: 효능
 - **요가** (운동·생활, 기사 9건) · 많이 다룬 방향: 에 좋은
@@ -18,6 +18,13 @@
 - **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 똑같이 5㎏ 뺐는데 단백질 손실은 2배… 다이어트 '이렇게' 하지 마세요 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61076
+- 같은 지중해식 식단인데 당뇨 발병률 31% 차이…무엇이 달랐나 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61074
+- 매일유업, 구내식당 '썬화이버 밥' 추적연구..LDL 콜레스테롤 23mg/dL 감소 (breaknews.com) http://www.breaknews.com/1265726
+- 교원 빨간펜, 온 가족 영양 쉐이크 '에브리 채움' 출시 (breaknews.com) http://www.breaknews.com/1265719
+- 건보공단, '2028년도 환산지수 산출 및 개편 연구 ' 착수보고회 개최 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309383
+- 반려동물 근감소증 치료제 시제품 개발…동물용 그린바이오 지원 104건 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=73247
+- “남편과만 관계했는데”…자궁경부암 검진 후 “성병 2개?” 남편 외도... (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/30/20261230500273?wlog_tag3=naver
 - LG생활 건강 실크테라피, 41주년 신제품 '블루 펩타이드 에센스' 출시...... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612301320565120d0a8833aad_23
 - “1월부터 진짜 운동 한다”⋯초보자도 부담없는 근력 운동 3가지 (kormedi.com) https://kormedi.com/?p=2932717
 - 출산 후 엄마 건강은 잘 챙기는데… 아빠는 괜찮을까? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002500.html
@@ -41,10 +48,3 @@
 - 출생 직후 꼭 확인해야 할 신생아 건강 이상 신호 7가지 (chosun.com) https://www.chosun.com/medical/2026/12/30/BUHTF5HHURASVMENXFEGQXQPBA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 내년 하반기 한의사의 어르신 건강관리 시범사업 시행 (akomnews.com) https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=69448
 - 전남광주 덮친 겨울 추위…고령층 건강관리 '비상' (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=933573
-- 자원봉사 운동 30여 년을 했는데 이루지 못한 꿈 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298524&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- 태아 조혈모세포, 단백질 합성 속도 6배 넘어도 비정상 단백질은 2배 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634298
-- 광어 머리가 건강 식품 …제주 수산부산물 고부가가치화 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856349
-- 정신 질환 자 통합돌봄 앞두고 우려…예산·발굴·서비스 '삼중 과제' (ntoday.co.kr) https://www.ntoday.co.kr/news/articleView.html?idxno=132083
-- 새해 피부 위해 비타민 E 400IU 매일 먹었다면 이미 늦었다…기준은 '15㎎... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856321
-- 살만 빠지는 줄 알았는데 “노화까지 늦춘다고?”…비만치료제 뜻밖의... (sedaily.com) https://www.sedaily.com/article/20132836?ref=naver
-- 만성 질환 진료비 1년새 2.8조원 늘었다 (hankyung.com) https://www.hankyung.com/article/2026123019601

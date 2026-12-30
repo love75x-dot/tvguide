@@ -1,15 +1,15 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-30 22:08 (한국 시간)
+갱신: 2026-12-30 23:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **전기차** (언론사 31곳)
+   - 중국, 헌 차 없어도 전기차 구매자에 6% 보조…휘발유차는 지원 0원으로... https://www.wikitree.co.kr/articles/1187844
    - [월드 e 브리핑] 중국, 내년에도 내수 살리기… 전기차 ·로봇 구매 지원... https://www.obsnews.co.kr/news/articleView.html?idxno=1548883
    - 美 전기차 시장 반등 시동…현대차·기아, 재도약 기회 잡을까 https://www.edaily.co.kr/News/Read?newsId=05002006645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - " 전기차 휴대용 충전기, 멀티탭에 꽂지 마세요"… 낡은 멀티탭서 30분 만... https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050374.html
 2. **로봇** (언론사 31곳)
    - [2026 대구 산업 이슈] 관세로 열고 로봇으로 반전…‘대동 쇼크’로 닫... https://www.yeongnam.com/web/view.php?key=20261230025489899
    - [월드 e 브리핑] 중국, 내년에도 내수 살리기… 전기차 ·로봇 구매 지원... https://www.obsnews.co.kr/news/articleView.html?idxno=1548883
    - 로보틱스 코인 7.53% 급락…비트텐서 8%대 하락에 AI·로봇 테마 흔들 https://www.pinpointnews.co.kr/news/articleView.html?idxno=519414
-3. **자율주행** (언론사 24곳)
+3. **자율주행** (언론사 23곳)
    - [미리보는 CES 2027] 미래차 기술 상용화 경쟁… 자율주행 넘어 맞춤형 모... https://www.ajunews.com/view/20261230150235364
    - 광주미래차모빌리티진흥원장에 정광복 자율주행 기술개발혁신사업단장 https://www.thepowernews.co.kr/view.php?ud=202612301622536213caa2b7671d_7
    - 미중 자율주행 의 질주와 뒤처져가는 대한민국 https://www.ulsanpress.net/news/articleView.html?idxno=590103
@@ -17,10 +17,10 @@
    - 현대차·기아, 미국 '엔진결함' 1,065억원 합의 https://www.hankookilbo.com/news/article/A2026123018080000488?did=NA
    - 美 전기차 시장 반등 시동…현대차·기아, 재도약 기회 잡을까 https://www.edaily.co.kr/News/Read?newsId=05002006645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
    - 보조금 수혜·CATL과 배터리 협업… 中서 다시 뛰는 현대차 https://www.asiatoday.co.kr/kn/view.php?key=20261231010012117
-5. **투자** (언론사 16곳)
+5. **투자** (언론사 17곳)
+   - 서울대기술지주, 올해 스타트업 33곳에 113억원 투자 https://www.etoday.co.kr/news/view/2667046
    - 리벨리온에만 올해 두 차례 투자…서울대기술지주, 33개 스타트업에 113... https://www.venturesquare.net/1141063/
    - 내년도 ‘보릿고개’ 철강·석화…해결책은 투자·감축 https://www.khan.co.kr/article/202612302032005
-   - 100억 투자도 소용없었다… 성장보다 생존이 어려워진 K-스타트업, 셈법... http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/30/2026123080154.html
 6. **중고차** (언론사 14곳)
    - [車산업 HOT 뉴스] 연말 비수기·연식 변경 앞둔 중고차 시세 하락세 지... http://www.bizwnews.com/news/articleView.html?idxno=157036
    - 2026년 중고차 인기 조합, '검정 그랜저 가솔린' https://www.econovill.com/news/articleView.html?idxno=762942
@@ -44,42 +44,50 @@
    - 배민, 전기 오토바이 전환 속도…광명시에 300대 보급 http://www.inews24.com/view/9993653
    - 무단횡단 사고로 보행자 사망? 오토바이 운전자, 전방주시 소홀 증명 안... https://lawtalknews.co.kr/article/4H21616H0ZDW
    - [자막뉴스] 배달 오토바이 막은 청담 아파트…"사고 위험하다"더니 신고... https://news.sbs.co.kr/news/endPage.do?news_id=N1008916227&plink=ORI&cooper=NAVER
-2. **전기 이륜차** (언론사 11곳)
+2. **전기 이륜차** (언론사 12곳)
+   - 배민, 정부·광명시와 녹색배달 확산 나서…2030년까지 전기 이륜차 300대... http://www.thefirstmedia.net/news/articleView.html?idxno=217670
    - 광명 배달용 전기 이륜차 , 2030년까지 300대 이상 보급 https://www.vegannews.co.kr/news/article.html?no=433933
    - 녹색배달 광명시 ‘첫 시동’…2030년까지 전기 이륜차 300대 보급 https://www.newstree.kr/article/view/ntr202612300016
-   - 배민, 광명시와 '녹색배달' 앞장…"배달 전기 이륜차 300대 보급" https://biz.sbs.co.kr/article_hub/20000355956?division=NAVER
-3. **기후부 광명시** (언론사 4곳)
+3. **전기이륜차 300대** (언론사 4곳)
+   - 배민, '부릉' 소리 없는 배달 '시동'…광명에 전기이륜차 300대 보급 https://www.newsworks.co.kr/news/articleView.html?idxno=908685
    - 배민·기후부·광명시, 2030년까지 전기이륜차 300대 보급 협력 https://www.pointe.co.kr/news/articleView.html?idxno=89973
    - 배민, 기후부·광명시와 '녹색배달' 협약…2030년까지 전기이륜차 300대... https://www.updownnews.co.kr/news/articleView.html?idxno=320226
-   - 배민-기후부-광명시, 전기 이륜차 보급 확대 손잡는다 https://www.epnc.co.kr/news/articleView.html?idxno=411988
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 49곳)
-   - 삼진제약도 뚫렸다 … 한 달 새 주요 제약사 4곳 해킹 피해 https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050423.html
-   - 공사현장 안전부터 AI 해킹 차단까지…경북교육청, 겨울방학 총력 https://www.gukjenews.com/news/articleView.html?idxno=3796481
-   - 구글 차세대 AI '제미나이4' 코드 해킹 당해 https://www.fnnews.com/news/202612302122580041
-2. **유출** (언론사 47곳)
+1. **해킹** (언론사 50곳)
+   - AI 해킹 와이오밍 비상사태, 크리스마스에 개인정보 털렸다…주방위군... https://www.jemin.com/news/articleView.html?idxno=856399
+   - 자동차 해킹 ·백도어 차단 나선다…조인철 의원, 자동차 사이버보안 강... https://wemakenews.co.kr/news/view.php?no=27216
+   - 노란우산, 주민등록번호·상담내역까지 해킹 http://www.hansbiz.co.kr/news/articleView.html?idxno=900039
+2. **유출** (언론사 45곳)
    - AI가 AI를 뚫었다…제미나이 코드 유출 에 빅테크들 ‘비상’ https://www.khan.co.kr/article/202612302037005
    - 방미통위, '연계정보 1323만건 유출' 티빙에 과태료 1125만원 https://news.tf.co.kr/read/economy/2407377.htm
    - 삼진제약, 업무서버 불법 접근 확인…개인정보 유출 우려 안내 https://www.medipana.com/news/articleView.html?idxno=425514
-3. **보안** (언론사 29곳)
+3. **보안** (언론사 27곳)
    - 용인시의사회, 비대면 진료 중개 플랫폼 보안 점검·대책 건의 https://www.medigatenews.com/news/4235554908
    - 조계종, 연말연시 사이버 위협 대응 긴급 보안 조치 시행 http://www.bulkyo21.com/news/articleView.html?idxno=66088
    - 고려대 오학주 교수, 아마존 연구상 수상…AI 보안 패치 검증 연구 https://www.lawissue.co.kr/view.php?ud=20261230201132288204ead0791_12
-4. **카카오 게임** (언론사 12곳)
+4. **카카오 게임** (언론사 10곳)
    - 카카오 게임 즈 '오딘Q', 판타지 영화급 3부작으로 흥행 예열 https://www.gamevu.co.kr/news/articleView.html?idxno=63629
    - 카카오 게임 즈, 신작 MMO ‘오딘Q’ 실사 영상 공개…3부작 예고 https://byline.network/?p=9004111222633993
    - 카카오 게임 즈, 신작 오딘Q 브랜드 필름 공개 https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1786671
-5. **네이버** (언론사 17곳)
-   - [브런치 경제] “사무실에서 신을 슬리퍼 구매해줘”… 네이버 ‘버드’... https://www.womennews.co.kr/news/articleView.html?idxno=286271
-   - 네이버, 전략 수정 불가피… AI 성과 부담 커졌다 https://www.dt.co.kr/article/12103290?ref=naver
-   - ﻿공정위, 네이버 · 카카오 ·구글 등 7개 플랫폼 불공정약관 자율 시정 https://www.mdtoday.co.kr/news/articleView.html?idxno=634356
-6. **사이버** (언론사 13곳)
-   - 조계종, 연말연시 사이버 위협 대응 긴급 보안 조치 시행 http://www.bulkyo21.com/news/articleView.html?idxno=66088
-   - AI발 사이버 위협에 금융권 비상…유럽·파키스탄 은행 서비스 중단 https://www.mt.co.kr/world/2026/12/30/2026123019505867821
-   - 자동차 사이버 보안 사고 2년새 67% 증가⋯與 '자동차 사이버 보안 강화법... https://www.goodkyung.com/news/articleView.html?idxno=295001
+5. **네이버 두나무** (언론사 9곳)
+   - "혁신성장 발목 잡는 결정"… 네이버 ·두나무 결합 불허에 여권까지 쓴소... https://www.newsis.com/view/NISX20261230_0003930321
+   - 네이버 -두나무 합병 무산…디지털자산 산업·투자사 '직격탄' https://news.mtn.co.kr/article/2026123017420547857
+   - 네이버 ·두나무 합병 무산에 '슈퍼앱' 꿈도 좌초…투자자도 날벼락 https://www.hankookilbo.com/news/article/A2026123015580003309?did=NA
+6. **반도체** (언론사 13곳)
+   - 한미 반도체 , 임직원에 733억 자사주..시총 2.7배 성장 나눈다 https://kpenews.com/View.aspx?No=4380912
+   - 한미 반도체 , 임직원에 733억원 규모 자사주 지급 https://www.fetv.co.kr/news/articleView.html?idxno=316239
+   - '역대급 엔저'에 긴장했던 K- 반도체 …"과거와는 다르다" 전망 나오는 이... https://www.newsis.com/view/NISX20261230_0003929578
 
 ## 최근 자동차·오토바이 소식
+- 중국, 헌 차 없어도 전기차 구매자에 6% 보조…휘발유차는 지원 0원으로... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187844
+- 배민, 정부·광명시와 녹색배달 확산 나서…2030년까지 전기 이륜차 300대... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217670
+- [12월30일 인사종합] 행정안전부 외 (dt.co.kr) https://www.dt.co.kr/article/12103300?ref=naver
+- 자동차 해킹·백도어 차단 나선다…조인철 의원, 자동차 사이버보안 강... (wemakenews.co.kr) https://wemakenews.co.kr/news/view.php?no=27216
+- [ 자동차 ] 현대차그룹, 美 IIHS 충돌 안전 평가 3년 연속 최다 수상…KGM,... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2434700
+- [정책 돋보기] 익산 전북과학고, KAIST 부설 영재학교로…전북 학생 입학... (dtnews24.com) http://www.dtnews24.com/news/articleView.html?idxno=819150
+- 서울대기술지주, 올해 스타트업 33곳에 113억원 투자 (etoday.co.kr) https://www.etoday.co.kr/news/view/2667046
+- 배민, '부릉' 소리 없는 배달 '시동'…광명에 전기이륜차 300대 보급 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=908685
 - 가덕도신공항건설공단, 2035년 개항 맞춰 AI 기술 20개 도입 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=727236
 - 인하대 로봇특성화대학사업단 교수진, 산업·학술 분야 잇단 수상 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733890
 - 경북도, 제조기업 'AI 전환' 박차 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=570042
@@ -92,33 +100,25 @@
 - 올해 44% 급증한 中 자동차 수출, 내년엔 4분의 1 토막 (etoday.co.kr) https://www.etoday.co.kr/news/view/2667123
 - 경북도, 대·중소기업 ‘AI 동반성장’으로 제조현장 혁신 본격화 (tk.newdaily.co.kr) https://tk.newdaily.co.kr/site/data/html/2026/12/30/2026123050413.html
 - 中 자동차 수출, 무역장벽에 제동…EU 쿼터·브라질 관세 인상 부담 (ajunews.com) https://www.ajunews.com/view/20261230205907494
-- 광명 배달용 전기 이륜차 , 2030년까지 300대 이상 보급 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=433933
-- 충주시, 이동석 시장, 6145억원 투자유치 성과 (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=366354
-- [미리보는 이데일리 신문] 킹달러 VS 킹위안…G2 통화전쟁 격화 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=05664566645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- [월드 e 브리핑] 중국, 내년에도 내수 살리기… 전기차 ·로봇 구매 지원... (obsnews.co.kr) https://www.obsnews.co.kr/news/articleView.html?idxno=1548883
-- 中 자동차 수출, 무역장벽에 발목…"내년 증가율 10% 안팎" (yna.co.kr) https://www.yna.co.kr/view/AKR20261230176700083?input=1195m
-- [CAR 브리프] KGM ㆍ롯데렌탈ㆍ케이카ㆍ에스오에스랩ㆍEVSISㆍ한성자동차... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612302012257660449
-- 내년도 ‘보릿고개’ 철강·석화…해결책은 투자·감축 (khan.co.kr) https://www.khan.co.kr/article/202612302032005
-- 100억 투자도 소용없었다… 성장보다 생존이 어려워진 K-스타트업, 셈법... (digitalchosun.dizzo.com) http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/30/2026123080154.html
 
 ## 최근 IT 소식
+- [오늘과 내일/홍수영]올해 당신의 세금이 이런 데 쓰였습니다 (donga.com) https://www.donga.com/news/Opinion/article/all/20261230/135294473/2
+- [유럽스타트업열전] 무너지고, 팔리고, 날아올랐다: 2026년 결정적 장면... (bizhankook.com) https://bizhankook.com/articles/2026-european-startup-key-moments.html
+- "혁신성장 발목 잡는 결정"… 네이버 ·두나무 결합 불허에 여권까지 쓴소... (newsis.com) https://www.newsis.com/view/NISX20261230_0003930321
+- 이세계 전생 애니를 통째로 보는 느낌, '아주르 프로밀리아' (gameshot.net) https://www.gameshot.net/common/con_view.php?code=GA6b34cacb91f4c
+- AI 해킹 와이오밍 비상사태, 크리스마스에 개인정보 털렸다…주방위군... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856399
+- [12월30일 인사종합] 행정안전부 외 (dt.co.kr) https://www.dt.co.kr/article/12103300?ref=naver
+- 자동차 해킹 ·백도어 차단 나선다…조인철 의원, 자동차 사이버보안 강... (wemakenews.co.kr) https://wemakenews.co.kr/news/view.php?no=27216
+- 러, 새해 휴전 직전 우크라 공습…젤렌스키 "北 미사일도 사용"(종합) (yna.co.kr) https://www.yna.co.kr/view/AKR20261230128051009?input=1195m
+- 광주 AI교육원, 113개교 ‘디지털 수업’ 환경 개선 (geconomy.co.kr) https://www.geconomy.co.kr/news/article.html?no=327269
+- 한미 반도체 , 임직원에 733억 자사주..시총 2.7배 성장 나눈다 (kpenews.com) https://kpenews.com/View.aspx?No=4380912
+- 구글, 픽셀10 ‘카메라 코치’ 출시 1년여 만에 접는다…2027년 1월 31일 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187842
+- 엔비디아 최대 고객이 최대 적으로…구글 내년 AI칩 생산량 엔비디아 맞... (hankyung.com) https://www.hankyung.com/article/202612302195i
+- [인터뷰] 프라이버시 보호형 디파이, 규제 준수와 양립할 수 있나? (koreaittimes.com) https://www.koreaittimes.com/news/articleView.html?idxno=160685
+- 삼성전자·SK하이닉스 거래대금 1.4조원 줄었다 (kjdaily.com) https://www.kjdaily.com/article.php?aid=1798637336696790276
+- 인구↑∙고용 1위∙청렴 1등급…충북 음성군, 3박자 잡았다 (segye.com) https://www.segye.com/newsView/20261230518625?OutUrl=naver
+- 노란우산, 주민등록번호·상담내역까지 해킹 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=900039
+- [공정위 파국전선:멈춰 선 네이버·두나무⑰] 메이드 인 코리아 스테이... (econovill.com) https://www.econovill.com/news/articleView.html?idxno=762968
 - 용인시의사회, 비대면 진료 중개 플랫폼 보안 점검·대책 건의 (medigatenews.com) https://www.medigatenews.com/news/4235554908
 - 조계종, 연말연시 사이버 위협 대응 긴급 보안 조치 시행 (bulkyo21.com) http://www.bulkyo21.com/news/articleView.html?idxno=66088
 - 갤럭시 워치6 One UI 9 워치, 한국 이어 유럽·인도 배포…1.9GB 대형 업데... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187838
-- 삼진제약도 뚫렸다 … 한 달 새 주요 제약사 4곳 해킹 피해 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050423.html
-- 벤처 업계 , 내년 1분기 전망 94.2...16.9포인트 하락 (etoday.co.kr) https://www.etoday.co.kr/news/view/2667097
-- 층간소음이 두부를 강하게 만든다! 1인 개발 신작 '윗집 뭐하냐: 두부 키... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229846
-- 공사현장 안전부터 AI 해킹 차단까지…경북교육청, 겨울방학 총력 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3796481
-- 코레일, 설 명절 철도수송 준비 본격화… 내달 7일 예매 시작 (ikld.kr) http://www.ikld.kr/news/articleView.html?idxno=346628
-- [2026년 공공기술기반 시장연계 창업탐색 지원사업(TeX-Corps) 건국대학교... (magazine.hankyung.com) https://magazine.hankyung.com/job-joy/article/202612302232d
-- [리뷰] 씨게이트 원터치 포터블 USB-C 4TB: 손바닥 위 4TB, 백업부터 데... (cnet.co.kr) https://www.cnet.co.kr/view/?no=20261230202712
-- [일상 속 디자인 기행] 알고리즘 시대, 살아남는 브랜드는 '존중'을 판다 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=570030
-- “내 얼굴에 어울리는 스타일 보여줘”…퍼펙트, 챗GPT에 AI 뷰티·패션... (venturesquare.net) https://www.venturesquare.net/1141072/
-- 파이코인(PI) 시세 2027년 1월이 고비?…가격 흔들 3대 변수는 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=640187
-- 스팀 2026 매출 최상위 12자리 중 신작 은 5편뿐…기존작 7편이 상위권 지... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187827
-- 리벨리온에만 올해 두 차례 투자…서울대기술지주, 33개 스타트업에 113... (venturesquare.net) https://www.venturesquare.net/1141063/
-- 구글 차세대 AI '제미나이4' 코드 해킹 당해 (fnnews.com) https://www.fnnews.com/news/202612302122580041
-- 퇴직연금 사업 힘 싣는 은행권…증권사로 향하는 자금 잡는다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519322
-- 금융권, 해킹 위협에 공동전선…실시간 정보 공유 나선다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519281
-- [브런치 경제] “사무실에서 신을 슬리퍼 구매해줘”… 네이버 ‘버드’... (womennews.co.kr) https://www.womennews.co.kr/news/articleView.html?idxno=286271
-- 현대차그룹, 보스턴다이내믹스에 1조원 추가 수혈 추진 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000004521

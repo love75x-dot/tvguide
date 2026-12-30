@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-30 22:08 (한국 시간)
+갱신: 2026-12-30 23:10 (한국 시간)
 ## 지금 뜨는 요리
 - **통조림**
 
@@ -9,7 +9,6 @@
 - 컴백 앞둔 아이유, 신곡 '굿 걸 레시피 ' KBS 부적격 판정에 "가사 수정중... (tvdaily.co.kr) http://www.tvdaily.co.kr/read.php3?aid=17986118921815489010
 - 아이유 신곡 '굿 걸 레시피 ', KBS 방송 부적격 판정에 "가사 수정" (news1.kr) https://www.news1.kr/entertain/music/6403294
 - '욕설·비속어 지적' 아이유 '굿 걸 레시피 ', 부적격 판정 직후 가사 수... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1758061
-- 아이유 '굿 걸 레시피 ' KBS 방송 부적격…원곡도 바꿔야 할까 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6629129?utm_source=naver&utm_medium=article&utm_campaign=20261230145328
 - KBS 가요심의서 아이유 '굿 걸 레시피 ' 부적격…신보 12곡 중 11곡은 적격 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856237
 - CJ제일제당·한샘, 시즌3로 이어가는 '흑백 요리 사' 특수 [뉴스Q] (newsq.co.kr) https://www.newsq.co.kr/news/articleView.html?idxno=501544
 - "남은 밥, 볶지 말고 구워보세요"…해외서 난리 난 레시피 (ajunews.com) https://www.ajunews.com/view/20261229165223660

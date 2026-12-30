@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-30 22:08 (한국 시간)
+갱신: 2026-12-30 23:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 75건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
+- **난방** (계절 살림, 기사 77건) · 많이 다룬 방향: 주의, 절약, 방법, 추천
 - **김장** (계절 살림, 기사 38건)
 - **전기요금** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약, 주의
 - **관리비** (생활비·절약, 기사 20건) · 많이 다룬 방향: 절약
@@ -33,6 +33,8 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 야외 토끼, 겨울철 난방 방 출입 반복은 피해야 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=433991
+- 청양군, 한파 쉼터 360곳 실태 점검… 난방 ·안전·접근성 점검 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=736541
 - 인천시, '환경보건 안심집' 3개 기업 1억 1600만 원 기탁 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733898
 - 전기요금 1억7천만원 체납한 춘천 근화동 A호텔, 결국 단전 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261230501837
 - 포항시시설관리공단, 공영주차장 한파 대비 현장점검… 90명에 방한용품... (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=635532
@@ -51,5 +53,3 @@
 - “잎끝이 바싹 말라요”…아레카야자, 난방 바람 피하고 흙 확인 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=433855
 - KCC·오늘의집, 은평천사원 아동 생활공간 개선…'비포&애프터' 100회 특... (srtimes.kr) http://www.srtimes.kr/news/articleView.html?idxno=221728
 - 전기요금 장기 체납 춘천 잭슨나인호텔 결국 단전…연말 투숙객 불편 잇... (kado.net) https://www.kado.net/news/articleView.html?idxno=2094816
-- 박수현 충남도지사, 이동노동자 쉼터 한파 대비 점검… 난방 ·안전관리 ... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797015
-- 충남도, 겨울철 취약계층 생활안전 강화…교통복지·지역사회 나눔 확대 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=334608

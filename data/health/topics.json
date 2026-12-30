@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T22:08:35.145156+09:00",
+ "updated": "2026-12-30T23:10:52.879024+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 87,
+   "count": 86,
    "angles": [
     "에 좋은",
     "먹는 법",
@@ -87,7 +87,7 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 22,
+   "count": 23,
    "angles": [
     "먹는 법",
     "부작용",
@@ -95,6 +95,12 @@
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "같은 지중해식 식단인데 당뇨 발병률 31% 차이…무엇이 달랐나",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61074",
+     "t": "2026-12-30T23:06:00+09:00",
+     "by": "weekly.chosun.com"
+    },
     {
      "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
      "link": "https://www.wikitree.co.kr/articles/1187811",
@@ -118,25 +124,25 @@
      "link": "https://www.rapportian.com/news/articleView.html?idxno=244271",
      "t": "2026-12-30T16:30:00+09:00",
      "by": "rapportian.com"
-    },
-    {
-     "title": "﻿임신성 당뇨 산모, '붙이는 측정기' 만족도 증가",
-     "link": "https://www.dailymedi.com/news/news_view.php?wr_id=944139",
-     "t": "2026-12-29T18:18:00+09:00",
-     "by": "dailymedi.com"
     }
    ]
   },
   {
    "name": "콜레스테롤",
    "kind": "질환·증상",
-   "count": 17,
+   "count": 18,
    "angles": [
     "먹는 법",
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "매일유업, 구내식당 '썬화이버 밥' 추적연구..LDL 콜레스테롤 23mg/dL 감소",
+     "link": "http://www.breaknews.com/1265726",
+     "t": "2026-12-30T22:54:00+09:00",
+     "by": "breaknews.com"
+    },
     {
      "title": "매일유업, 구내식당 식이섬유 연구 공개…혈당·콜레스테롤 변화 관찰",
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=574291",
@@ -160,12 +166,46 @@
      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029995",
      "t": "2026-12-30T14:46:00+09:00",
      "by": "nbntv.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 11,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "똑같이 5㎏ 뺐는데 단백질 손실은 2배… 다이어트 '이렇게' 하지 마세요",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61076",
+     "t": "2026-12-30T23:08:00+09:00",
+     "by": "weekly.chosun.com"
     },
     {
-     "title": "매일유업, 구내식당서 식이섬유 제공…\"임직원 콜레스테롤 수치 개선\"",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=159052",
-     "t": "2026-12-30T14:30:00+09:00",
-     "by": "ziksir.com"
+     "title": "태아 조혈모세포, 단백질 합성 속도 6배 넘어도 비정상 단백질은 2배",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634298",
+     "t": "2026-12-30T18:26:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "[줌인] 매일유업, 단백질 넘어 혈당관리 시장으로…일상 식사에 주목",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106470",
+     "t": "2026-12-30T16:52:00+09:00",
+     "by": "dailypop.kr"
+    },
+    {
+     "title": "교원 빨간펜, 단백질·칼슘·프로바이오틱스 담은 건기식 선보여",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612301406205066204ead0791_12",
+     "t": "2026-12-30T14:08:00+09:00",
+     "by": "lawissue.co.kr"
+    },
+    {
+     "title": "\"단백질·칼슘·유산균을 한 포에\" 교원빨간펜, 건기식 '에브리채움' 출...",
+     "link": "https://www.catchnews.kr/news/articleView.html?idxno=132225",
+     "t": "2026-12-30T10:38:00+09:00",
+     "by": "catchnews.kr"
     }
    ]
   },
@@ -207,46 +247,6 @@
      "link": "http://aftertherain.kr/sub/contents/view.php?seq=98710",
      "t": "2026-12-30T12:32:00+09:00",
      "by": "aftertherain.kr"
-    }
-   ]
-  },
-  {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 10,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "태아 조혈모세포, 단백질 합성 속도 6배 넘어도 비정상 단백질은 2배",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634298",
-     "t": "2026-12-30T18:26:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "[줌인] 매일유업, 단백질 넘어 혈당관리 시장으로…일상 식사에 주목",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106470",
-     "t": "2026-12-30T16:52:00+09:00",
-     "by": "dailypop.kr"
-    },
-    {
-     "title": "교원 빨간펜, 단백질·칼슘·프로바이오틱스 담은 건기식 선보여",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612301406205066204ead0791_12",
-     "t": "2026-12-30T14:08:00+09:00",
-     "by": "lawissue.co.kr"
-    },
-    {
-     "title": "\"단백질·칼슘·유산균을 한 포에\" 교원빨간펜, 건기식 '에브리채움' 출...",
-     "link": "https://www.catchnews.kr/news/articleView.html?idxno=132225",
-     "t": "2026-12-30T10:38:00+09:00",
-     "by": "catchnews.kr"
-    },
-    {
-     "title": "노년층 단백질 섭취 부족 여부 6~8분 만에 확인…새 평가도구 개발",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634227",
-     "t": "2026-12-30T08:36:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },
@@ -300,6 +300,12 @@
    ],
    "items": [
     {
+     "title": "똑같이 5㎏ 뺐는데 단백질 손실은 2배… 다이어트 '이렇게' 하지 마세요",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61076",
+     "t": "2026-12-30T23:08:00+09:00",
+     "by": "weekly.chosun.com"
+    },
+    {
      "title": "다이어트 하려고 아침 굶었는데…체중 감량 효과 없다?",
      "link": "https://www.segye.com/newsView/20261230512399?OutUrl=naver",
      "t": "2026-12-30T21:02:00+09:00",
@@ -322,12 +328,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902207.html",
      "t": "2026-12-29T17:31:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "“75㎏에서 무려 40㎏대까지 빠졌어요”···수술복 입고 다이어트 식품...",
-     "link": "https://www.khan.co.kr/article/202612291406001",
-     "t": "2026-12-29T14:06:00+09:00",
-     "by": "khan.co.kr"
     }
    ]
   },

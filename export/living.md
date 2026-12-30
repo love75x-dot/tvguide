@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-30 21:08 (한국 시간)
+갱신: 2026-12-30 22:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 75건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
-- **김장** (계절 살림, 기사 39건)
-- **전기요금** (생활비·절약, 기사 26건) · 많이 다룬 방향: 절약, 주의
+- **김장** (계절 살림, 기사 38건)
+- **전기요금** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약, 주의
 - **관리비** (생활비·절약, 기사 20건) · 많이 다룬 방향: 절약
 - **보일러** (계절 살림, 기사 19건) · 많이 다룬 방향: 절약, 방법
 - **가습기** (계절 살림, 기사 14건) · 많이 다룬 방향: 주의
@@ -33,7 +33,11 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 인천시, '환경보건 안심집' 3개 기업 1억 1600만 원 기탁 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733898
+- 전기요금 1억7천만원 체납한 춘천 근화동 A호텔, 결국 단전 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261230501837
+- 포항시시설관리공단, 공영주차장 한파 대비 현장점검… 90명에 방한용품... (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=635532
 - 전기요금 미납액이 1억7600만원? 강원 춘천 호텔서 무슨 일이 (hankyung.com) https://www.hankyung.com/article/2026123021967
+- 전기요금 미납액이 1억7600만원?…춘천 호텔서 무슨 일이 (hankyung.com) https://www.hankyung.com/article/2026123021967
 - 택배 상자를 '이렇게' 접어 신발장에 두면...살림 요령이 있었네요 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184465
 - 한전, 요금 체납..춘천 한 호텔 단전 (g1tv.co.kr) https://www.g1tv.co.kr/news?mid=1_207_6&newsid=353101
 - [문화와 삶] 김장 머스트 고 온 (khan.co.kr) https://www.khan.co.kr/article/202612302011015
@@ -49,7 +53,3 @@
 - 전기요금 장기 체납 춘천 잭슨나인호텔 결국 단전…연말 투숙객 불편 잇... (kado.net) https://www.kado.net/news/articleView.html?idxno=2094816
 - 박수현 충남도지사, 이동노동자 쉼터 한파 대비 점검… 난방 ·안전관리 ... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797015
 - 충남도, 겨울철 취약계층 생활안전 강화…교통복지·지역사회 나눔 확대 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=334608
-- 창녕군 성산면, 복지위기가구 안부 살피는 '겨울안심 캠페인' 실시 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=503200
-- 남해군 '2027년 청년 창업둥지 사업' 참여자 모집 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=503186
-- 홈플러스, 내달 셧다운 가능성에 입점업체도 영업 중단 위기 (etoday.co.kr) https://www.etoday.co.kr/news/view/2667111
-- "공사 없이 스마트홈으로 바꾼다"… 불가리아 'Shelly', 한국 시장 상륙 (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93533

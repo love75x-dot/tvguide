@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-30 21:08 (한국 시간)
+갱신: 2026-12-30 22:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 87건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
 - **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 효능
@@ -18,6 +18,14 @@
 - **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- LG생활 건강 실크테라피, 41주년 신제품 '블루 펩타이드 에센스' 출시...... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612301320565120d0a8833aad_23
+- “1월부터 진짜 운동 한다”⋯초보자도 부담없는 근력 운동 3가지 (kormedi.com) https://kormedi.com/?p=2932717
+- 출산 후 엄마 건강은 잘 챙기는데… 아빠는 괜찮을까? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002500.html
+- "새해 해돋이 갈 때 꼭 챙기세요"… 저체온증 예방 하는 필수 보온템 5가... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71886
+- 건보공단, 2028년도 환산지수 산출·개편 연구 착수 및 '2025 건강검진 통... (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733886
+- 아누아, '배리어 리부트' 3종...베라펙트, 고 효능 스킨케어 브랜드 도약 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=793723
+- 곽상규 대가대 교수, 의료 빅데이터 연구 신뢰 높이는 평가 지침 제시 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=570034
+- 비만 치료제 노화도 늦추나…위고비, 심장 나이 최대 4년 낮췄다 (hankyung.com) https://www.hankyung.com/article/2026123022147
 - 다이어트 하려고 아침 굶었는데…체중 감량 효과 없다? (segye.com) https://www.segye.com/newsView/20261230512399?OutUrl=naver
 - 내년 복지부 R&D 예산 1조562억원…연구중심병원 육성 42%·의사과학자 ... (medigatenews.com) https://www.medigatenews.com/news/2772639087
 - 한국철강협회, 철강업 현장 위험요인 다룬 안전교육 영상 11편 제작 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612302032368222204ead0791_12
@@ -40,11 +48,3 @@
 - 새해 피부 위해 비타민 E 400IU 매일 먹었다면 이미 늦었다…기준은 '15㎎... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856321
 - 살만 빠지는 줄 알았는데 “노화까지 늦춘다고?”…비만치료제 뜻밖의... (sedaily.com) https://www.sedaily.com/article/20132836?ref=naver
 - 만성 질환 진료비 1년새 2.8조원 늘었다 (hankyung.com) https://www.hankyung.com/article/2026123019601
-- “물 한 모금도 힘들던 날”⋯암 치료 부작용 이겨내는 식생활 지침 11가... (kormedi.com) https://kormedi.com/?p=2934042
-- 풍향계/ 우암산 아래에서 우암을 다시 보다 (dynews.co.kr) https://www.dynews.co.kr/news/articleView.html?idxno=880528
-- 매일유업, 구내식당 식이섬유 연구 공개…혈당·콜레스테롤 변화 관찰 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=574291
-- 한국철강협회, 철강업 특화 안전교육 영상 11편 공개…AI로 사고 위험 재... (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=159134
-- 수분 섭취 줄어드는 겨울철, 오히려 '요로결석' 위험 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289439
-- 월성원자력본부, 지역사회와 소통 강화···주민 건강 ·복지 지원 성과... (tk.newdaily.co.kr) https://tk.newdaily.co.kr/site/data/html/2026/12/30/2026123050369.html
-- '6시 내고향' 영암 다육식물 농가, 다채로운 색상과 독특한 매력 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=574380
-- 부스트랩, '비건이펙트'를 '베라펙트'로…고 효능 화장품 공략 (kpinews.kr) https://www.kpinews.kr/newsView/1065601815659556

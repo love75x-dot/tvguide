@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30T21:08:46.512942+09:00",
+ "updated": "2026-12-30T22:08:35.145156+09:00",
  "car": [
   {
    "name": "전기차",
-   "count": 32,
+   "count": 31,
    "items": [
     {
      "title": "[월드 e 브리핑] 중국, 내년에도 내수 살리기… 전기차 ·로봇 구매 지원...",
@@ -39,8 +39,14 @@
   },
   {
    "name": "로봇",
-   "count": 30,
+   "count": 31,
    "items": [
+    {
+     "title": "[2026 대구 산업 이슈] 관세로 열고 로봇으로 반전…‘대동 쇼크’로 닫...",
+     "link": "https://www.yeongnam.com/web/view.php?key=20261230025489899",
+     "t": "2026-12-30T21:36:00+09:00",
+     "by": "yeongnam.com"
+    },
     {
      "title": "[월드 e 브리핑] 중국, 내년에도 내수 살리기… 전기차 ·로봇 구매 지원...",
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548883",
@@ -64,12 +70,6 @@
      "link": "https://www.busan.com/view/busan/view.php?code=2026123017475628369",
      "t": "2026-12-30T17:50:00+09:00",
      "by": "busan.com"
-    },
-    {
-     "title": "혁신상 휩쓴 K기업… 中 추격 뚫고 'AI·로봇' 주도권 굳힌다",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261231010012104",
-     "t": "2026-12-30T17:46:00+09:00",
-     "by": "asiatoday.co.kr"
     }
    ]
   },
@@ -147,8 +147,14 @@
   },
   {
    "name": "투자",
-   "count": 17,
+   "count": 16,
    "items": [
+    {
+     "title": "리벨리온에만 올해 두 차례 투자…서울대기술지주, 33개 스타트업에 113...",
+     "link": "https://www.venturesquare.net/1141063/",
+     "t": "2026-12-30T21:25:00+09:00",
+     "by": "venturesquare.net"
+    },
     {
      "title": "내년도 ‘보릿고개’ 철강·석화…해결책은 투자·감축",
      "link": "https://www.khan.co.kr/article/202612302032005",
@@ -172,12 +178,6 @@
      "link": "http://www.breaknews.com/1265585",
      "t": "2026-12-30T17:56:00+09:00",
      "by": "breaknews.com"
-    },
-    {
-     "title": "[신년사] 오세현 아산시장 \"삼성 113조 투자, 아산 100년 도약 발판으로...",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=761365",
-     "t": "2026-12-30T17:54:00+09:00",
-     "by": "newsprime.co.kr"
     }
    ]
   },
@@ -221,7 +221,7 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 30,
+   "count": 28,
    "items": [
     {
      "title": "배민, 전기 오토바이 전환 속도…광명시에 300대 보급",

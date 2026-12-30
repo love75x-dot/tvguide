@@ -1,17 +1,16 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-31 04:08 (한국 시간)
+갱신: 2026-12-31 04:24 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- '속옷 CEO' 송지효, 작정한 노출…역대급 파격 드레스 포착 (기사 2건) https://news.nate.com/view/20261230n32086
+- '속옷 CEO' 송지효, 작정한 노출…역대급 파격 드레스 포착 (기사 3건) https://news.nate.com/view/20261230n32086
 - '조매력♥' 송하예, 결혼 한달만 임신 발표…알고보니 혼전임신 "행복... (기사 2건) https://news.nate.com/view/20261230n33600
 - 이서진, 시상식 길어서 싫다더니…'첫 대상 도전'에 결국 참석 [SBS ... (기사 13건) https://news.nate.com/view/20261230n33572
 - [ST포토] 문근영, 다이어트 성공 (기사 1건) https://news.nate.com/view/20261230n31548
 - 공효진·강하늘, '동백꽃' 후 7년 만에 재회…"반갑다" [MBC연기대상... (기사 1건) https://news.nate.com/view/20261230n34757
-- '우수상' 한고은, '7년 백수' 남편♥ 언급…"늘 나보다 먼저 일어나, 고... (기사 1건) https://news.nate.com/view/20261230n34432
+- '우수상' 한고은, '7년 백수' 남편♥ 언급…"늘 나보다 먼저 일어나, 고... (기사 2건) https://news.nate.com/view/20261230n34432
 - '최우수상' 함은정, 모친상 후 시댁에 감사의 '눈물'…"가족 되어주셔"[M... (기사 4건) https://news.nate.com/view/20261230n35120
 - 백진희, ♥헨리와 1월 결혼 앞두고 여자조연상 수상에 '울컥'…"빛이 닿... (기사 1건) https://news.nate.com/view/20261230n34111
 - 이지혜, 딸 특별무대 연예인 자녀 특혜 논란으로 취소됐지만…리센느 공... (기사 3건) https://news.nate.com/view/20261230n34672
 - [TD포토] 품절녀 지예은 '반짜이는 결혼 반지' (기사 1건) https://news.nate.com/view/20261230n31977
-- "돈 쉽게 버네" 플라이투더스카이 '날먹' 논란, 14만 원 콘서트에서 CD 틀... (기사 1건) https://news.nate.com/view/20261230n02479
 - 박위, 구독자 92만 '뚝'→영상 내리더니…사과문 댓글도 '증발' (기사 1건) https://news.nate.com/view/20261230n21415
 - [단독]박나래, 매니저 갑질 의혹 벗었다…공소청 '혐의없음' (기사 2건) https://news.nate.com/view/20261230n10903
 - 가수 비, 2억 받고 '인종 학살 미화 공연?'…미얀마 공연에 논란 증폭 (기사 1건) https://news.nate.com/view/20261230n25521
@@ -21,18 +20,18 @@
 - 옥택연, '4살 연하♥' 아내와 마트 목격담…"수수하고 맑은 미인, 덕분에 ... (기사 1건) https://news.nate.com/view/20261230n21700
 - 한서희 "마약한 내 모습, 산송장 같더라…필로폰 투약 가장 후회" ('하이코... (기사 1건) https://news.nate.com/view/20261230n02348
 - '득남' 배성재 "♥김다영, 나 때문에 잘 다니던 SBS 퇴사" 적극 외조 약... (기사 1건) https://news.nate.com/view/20261230n34392
+- "고딩엄빠 중 가장 성공"…17살에 아빠 된 24채 건물주, 서장훈도 '흐뭇' (기사 1건) https://news.nate.com/view/20261230n15865
 
 ## 최근 연예 기사
 - "일상 공개 달갑지 않았는데.." 린, 리얼리티 우수상 쾌거 [2026 SBS 연예대상] (미주중앙일보) https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zbG9UTkRyYkFJdU5nQkhSM0t2cjBNMTE5QVhUQUNsRzNsRzd6OFduT3ZQdzRiTWpJXzZVWVNOc0dsQnlYRWNrb1Zia2RVTXc4VEREVFZjOFJESjJSQjZUOG13?oc=5
 - 연예대상 시상자 참석 감격'베스티 혜연-다혜,’ (라디오코리아) https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SUkptRVpXRTZkSjVKQTZUSlpLd2xHbUdqRHByVlN1alFueXlmZWk0T05IMXFmOGpOakEtT3BmMENxMkc0U1F5M2d6anNxV0EtNWRqeWZMLXBhbm9NNUh3?oc=5
-- '배구여제' 김연경,유재석 제쳤다!.. '2026 MBC 연예 '대상'의 주인공! (라디오코리아) https://news.google.com/rss/articles/CBMiX0FVX3lxTFBWeFpwODY5MXZTRDdhREEwR0RTOW55QVRsazBQZU1HQ09vWmdsdHIxLWJmbTV4UkMxRlU4LTV3RERnb3VWRnhMdWVXLTFCQVBVbHpIMm9lTVBWeWpSc2RF?oc=5
-- [2026 MBC 연예대상]나보다 잘 나가? 효연, 외모 악플러에 뼈침..유리 '빨리빨리' 재촉 제스처 폭소 (라디오코리아) https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tWU5UOTF3eDlQV1ZfY3B4TWYwaEpsSEdBWEtfRTVzQncxUGVCLUlDbmUyNlZlTGxsNFJ2UkI2VGVSYW5nNTBnMGtmOXIwSlc2elBycGtsQ1lYc2plWGVF?oc=5
+- '배구여제' 김연경,유재석 제쳤다!.. '2026 MBC 연예 '대상'의 주인공! (라디오코리아) https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IMnZFXzUybkdVZnA2WjFGY2FWZDdtTUUza2ZJamVabVFxVkJkdWJwMjh2VVdpVUktOWgxbVo0cmpNYUt4RGdKQzV0a2ZpRndwYTY5MW1RWlg0QW51VFlTc0plR3c?oc=5
+- [2026 MBC 연예대상]나보다 잘 나가? 효연, 외모 악플러에 뼈침..유리 '빨리빨리' 재촉 제스처 폭소 (라디오코리아) https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pUy1XeUgySzFJM0JpMVdzSmJIU0NMRnhiTi1WQWdhZXN1b1JWcjlhbmlkaUhmX1VTTUxvNEY1c25JcTNVcnl4RV9yMTdpWVRQQnVyNkQtN3dkY2JhTlNNUnMyZGw?oc=5
 - 여배우와 농구장서 만나더니...'결별설' 美 테니스 스타, 전 여친 비키니 사진에 '좋아요'→취소했지만 팬들이 '캡처 완료' (머니투데이) https://news.google.com/rss/articles/CBMiakFVX3lxTE11MURBeGpBdDVsYWRhdlh0b0FHZk5YYTYxdnVMRHp4cnhja0JLQlN4YjI0dHc4UGd4UUFwdzFRRGd6X1FGUFhsNTFpMzgySTZzbGNxNXdZa1ZvVFA5MW14Slg3djVvSjQwY1HSAW9BVV95cUxNa3U3N2RsSU9FVGJJbjRaRlJfZjZFaE9kSEJRaVlzT0gtd3VCVnM3eERjY3RMX3lhUGNLQWE4S2FaM0ptSEF2S1pSQjdaM25XRE9iRHdCbklFazFpamY4c2ppLW92SmpVYlZXUlV2TzQ?oc=5
 - 2027년 첫 베트남 프라임타임 드라마 (Vietnam.vn) https://news.google.com/rss/articles/CBMiakFVX3lxTE5SbnEtRFZ4VUNJVGdnWkdtRnZ4OU9vdmFsRnV1UXFlb2FITFhMQUpyVUtaS3dUd3ZqbXJwRzBUVy1uX3IxVnVkS1JLdnFhbm9fNW1yb3Z2bjVBZEptejZCZ2hXdnZ1N2VyQWc?oc=5
 - '2026 SBS 연기대상' 오늘 밤 8시 50분 생방송…신동엽·표지훈·전소영 3MC, 대상 후보는 임지연·소지섭·장나라·김지원 (제민일보) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ONHlDLXAySDl4dTMtT0FpRHhJVlptM3g5QWx6RGFMa1hUYXFQdmkwVVVieTdSaGVrUWlNaDZRc3ZSbnVkdURqcjdBa3JEcVVmdjRTenE1ZXZLMVlMWnc1eWg2TlVydw?oc=5
 - 지성, 11년 만에 MBC 연기대상 두 번째 대상…‘판사 이한영’ 13회 13.6% (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTFBsakhPOW9PdFluaDdLbnVWazJySEVlU2NXVWlkUFVidTBuVlBYbUVvN2w4WnVJWnQzUGtGVmx0d0VIR1dwQmdUeml0LUVmU2Q4MVZVMzNLUUhHdVRnbkNQa19SaGVMR0pXeTE0?oc=5
 - 유재석, 9번째 SBS 연예대상…"사라질 때 감사히, 조용히 떠날 것" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGTTlmaDFVaDlfbUpGTGJqcE5pSWQ4cHdLTGVQdXh5TzBSM2toM2pTNF9lOUxFenVYMmJQNkJNN3FJMm9Da2huYm9ZTGpvZnJIbjBES01kNVhnVlREOWhfMNIBeEFVX3lxTE0taFNhSHNqd3h2bFNKTTdIdzVMWTRoeFJCZHViRDlWOEtIRWNEekxsZ2E3U1hhaHlETDAyVGN1U2YtcjJwcnMwbVlUR1NMbm1lV09zR0xSMnJXaHpQVDVvUHJVbTU3eHRBM2FVZy1IRWZGaUdHZ1hHSQ?oc=5
-- 'SBS연예대상' 김구라, "올해의 예능인상 내 스스로 납득이 안 가···그래도 이유 찾아보면" (SBS연예뉴스) https://news.google.com/rss/articles/CBMibEFVX3lxTE5SVEtNT3VkUE94c3d6YWlkd0RLZFU5QVJkd1hkRlcyN1BWdE9sVUREald3emg4aFFySGJqMTNuQ3ZqdDIzS2JHSy1iczNGYXhBYlNmdklSeU5fcFBmYzZYLVdNOWdvQUxHZ0RDONIBbEFVX3lxTE5SVEtNT3VkUE94c3d6YWlkd0RLZFU5QVJkd1hkRlcyN1BWdE9sVUREald3emg4aFFySGJqMTNuQ3ZqdDIzS2JHSy1iczNGYXhBYlNmdklSeU5fcFBmYzZYLVdNOWdvQUxHZ0RDOA?oc=5
 - 베스티 혜연-다혜,’연예대상 시상자 참석 감격’ [O! STAR 숏폼] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxOb1gxNmJLOFBBalFaam9UcnNIZS1ZaWpCLWgwQjlNT2hRTVZINHpocWRXR3o4MnBReXJSWUp0YVV3cGtJT2d6R3hVcHhiWVd0NDhEelplWUJ5Q2VzZGxFcDBuOW5GWm9aZHcyekkxR1FBNE50NDZWVUJQYWxWU0drNjJ3MndXc1RFb0N5UW5GYw?oc=5
 - 유재석, 9번째 SBS 연예대상…지상파3사 통합시 20개 ‘대기록’ (미주중앙일보) https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pTGg0eDR4TEFYMzRIbE1sZmgzQUxFRWgxbU9tcm9tZDRtM1JONjRsNnQzVm4xb0lZZVprS0lwRzFrdDFZQzJuVU1PejByMjFZQVFocWN6TXFWZXpVRE5vSUdB?oc=5
 - 시상식 깜짝 등장 구자욱,’야구선수야? 연예인이야?’ [O! STAR 숏폼] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxPWWdydWpXSXRtVEVGQXZBc0hzWFMtU2NkX05OdU5sQndIbHpqcVFyd3VINGE5QUxqV3VRSWdHOHdlT0xOTVJJU3VVV1g2dktuem1uTUs0VVVUbVNSakdtNW82MXBTeXJ6dmxVX3dPX0p0eXZxMFpTeTQxU3kyQWtFUVAwTUR4Sl94bHZWTGhIUQ?oc=5
@@ -44,6 +43,7 @@
 - 유재석, 'SBS 연예대상' 대상 영예… '런닝맨' 최고 인기 프로그램상 수상 [종합] (한국일보) https://news.google.com/rss/articles/CBMibkFVX3lxTE5nU2RlZEY0cFpOM0V5aE8zdmxQeFRTSXMwZW9KS1V1ZWlsVlF0cDdiYlkwaXdrX045MmNqczhTTzZxWEc5VUM5SGQ5aVBWMEpNSnhrVFdQeFFwX0cycF9wTW5PTjZFVnZqRmZ0ek9B0gFzQVVfeXFMT3k2Vk5ldDJ6ajlrQVpvcjBzYUFzUG9UbnEySFNobWZMaXk0RUFFZjhQTXNxNFZTR2xaam1sUjNBdVR4MXQ2MUVQb3N1UE4xRThCZEplTlJnbm1EQW9DMlI3X1RtVTFmZFVQb2VNSC1lQkpqWQ?oc=5
 - 대만 야구장 씹어먹던 韓치어리더, 결국 드라마까지 진출?…"내년엔 예능·드라마 연기도 도전하고 싶다" (스포츠조선) https://news.google.com/rss/articles/CBMifkFVX3lxTE1xb1VRdGVvaHhjWlN0Q3ZHTncyY3c5X256Q0dPWWNHb012MEZoUDFjM0hvSGp2RFRVRUFKSUx2OFktM3hySDE2RkdybGppMUF4T212WmRpZHhWck9RTFJUYl93cXZPZkFLbFN3MXY5YUtxSHk0LTJiOUlmM2hUUQ?oc=5
 - 송은이, '2026 MBC 방송연예대상' 프로듀서 MC상…후속 감사 인사 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE16U3I2bVlrVGY3QmpqZlhTTUJ2ZGxRaFNQTEZwMktfeWFiczNFampBZ200NVlrblROYTgxU2ZjTFh4S18wREkzei1xbndsZmxjM1VuTlpGSk5UVEs1SllKOE1sM3BHRWF5YWFXcnJR?oc=5
+- 지성, ‘판사 이한영’으로 MBC 연기대상 왕좌…11년 만에 대상 수상 (쿠키뉴스) https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zZUc2Y002aWU5NG9IcmNFRWl1M2d2YVpJV0VTMEF3NkFSdnhzMy1hc1dSMWozUjVKM080VWV4RGR6MXJweGR1c25ZWkkxTEVpU1hlUHBJckw2Z2owQmpZNDZqYw?oc=5
 - 유재석, 9번째 SBS 연예대상…"허락하는 순간까지 최선 다할 것" (연합뉴스) https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HYVRwbm1DMkRnemtOMm5HMjV2NUUwREpraGpveGhhWlprVTgzcmd2VTg2aExsOVpsVnVyRzBSbFZBUmRjMndaQWNncTNvanV1NWY3Vk5QeEVsNDTSAWBBVV95cUxNcVFEM1pPOHJYMHFLMHo4aWZKWmFsQVlaN01QNXRNcnFLVWpsNEpmUl9waEV6NEhoOV9meXdpQ2dPdkFYTUNOcm5Zb29zZ2RacDBxZHBvenJGaHBjRnZwOHo?oc=5
 - 지성, MBC 연기대상 수상…'킬미힐미' 이후 11년 만에 두 번째(종합) (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE15d29vOEYyR3lJZm9hTlRuZnMyZXVCYTNvTFJQTVRIQjZZYWJZOFpHVzhMc2NrbmF3UGJPY0hPdTZZNkE4SHlrNWFxT2pld3FIczViQVNla1I1Zk9iMVdXZtIBeEFVX3lxTFBrZGU1OS16X3hkWTVWWno0Q1ZmQzl4SVUwOXBhazh1OEp5MnRmUllNczlrQURMWlgzeGotcjJyU3k1ZVNvSVN4LVJRY2Rrd2FXbFh5NnFxMmxnWlVmV0V3M1h5b1RjWGJiNHBXWUlyQ3UtVzlhdG81LQ?oc=5
 - 지성, ‘판사 이한영’으로 두 번째 MBC 연기대상… 작품도 4관왕 (천지일보) https://news.google.com/rss/articles/CBMiakFVX3lxTE1wTENpMEJFdEI4UkxjcEJDMTZkTVMydkJiY0EtS093NVU5b2ZvNXpUenlGTi1YX0NuYkpIb3VCVjlWNDRPdngycU5XbUFzUzRPZXc5aVc4Ukpuc01IelpzN1VUNEtrQmxhYWc?oc=5

@@ -1,7 +1,7 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-31 04:08 (한국 시간)
+갱신: 2026-12-31 04:24 (한국 시간)
 ## 지금 자동차 이슈
-1. **로봇** (언론사 31곳)
+1. **로봇** (언론사 30곳)
    - 中 충칭 병원, 휴머노이드 로봇으로 항암치료제 시술 모니터링 https://www.irobotnews.com/news/articleView.html?idxno=50364
    - [박찬용의 물건만담] 꿈속 ‘짐꾼 로봇’, 이제 사무실에 하나 사다놓을... https://www.chosun.com/opinion/specialist_column/2026/12/30/JSBRWA537JHVNAOQFFDGJNYHIQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - [2026 대구 산업 이슈] 관세로 열고 로봇으로 반전…‘대동 쇼크’로 닫... https://www.yeongnam.com/web/view.php?key=20261230025489899
@@ -14,13 +14,13 @@
    - 광주미래차모빌리티진흥원장에 정광복 자율주행 기술개발혁신사업단장 https://www.thepowernews.co.kr/view.php?ud=202612301622536213caa2b7671d_7
    - 미중 자율주행 의 질주와 뒤처져가는 대한민국 https://www.ulsanpress.net/news/articleView.html?idxno=590103
 4. **현대차** (언론사 24곳)
+   - 현대차·기아 '주춤'… 새해 승부수 ' 신차 ' https://www.mt.co.kr/industry/2026/12/31/2026123019262769462
    - 현대차 ·도요타·혼다, 美 자동차 시장서 디트로이트 '빅3' 사상 첫 추월... https://www.the-today.com/news/articleView.html?idxno=95959
    - 현대차·기아, 미국 '엔진결함' 1,065억원 합의 https://www.hankookilbo.com/news/article/A2026123018080000488?did=NA
-   - 美 전기차 시장 반등 시동…현대차·기아, 재도약 기회 잡을까 https://www.edaily.co.kr/News/Read?newsId=05002006645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-5. **투자** (언론사 17곳)
+5. **투자** (언론사 18곳)
+   - 헝가리 배터리협회장 보조금 분쟁 경고, 삼성SDI·SK온 등 한국계 투자 ... https://www.g-enews.com/view.php?ud=2026123021392650872bd56fbc3c_1
    - 상반기 최대실적 찍던 ‘농슬라’ 벼랑 끝… 무리한 투자 毒됐다 https://www.kmib.co.kr/article/20261230502019
    - 서울대기술지주, 올해 스타트업 33곳에 113억원 투자 https://www.etoday.co.kr/news/view/2667046
-   - 리벨리온에만 올해 두 차례 투자…서울대기술지주, 33개 스타트업에 113... https://www.venturesquare.net/1141063/
 6. **중고차** (언론사 14곳)
    - 중고차 몸값 떨어진다, 전기차만 빼고… https://www.joongang.co.kr/article/25492219
    - [車산업 HOT 뉴스] 연말 비수기·연식 변경 앞둔 중고차 시세 하락세 지... http://www.bizwnews.com/news/articleView.html?idxno=157036
@@ -74,12 +74,14 @@
    - 네이버 ·두나무 합병 무산… K핀테크 미래에 ‘찬물’ https://www.chosun.com/economy/tech_it/2026/12/31/PMG7OQ2MCFB35IPFW6PHS2TT5Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - "혁신성장 발목 잡는 결정"… 네이버 ·두나무 결합 불허에 여권까지 쓴소... https://www.newsis.com/view/NISX20261230_0003930321
    - 네이버 -두나무 합병 무산…디지털자산 산업·투자사 '직격탄' https://news.mtn.co.kr/article/2026123017420547857
-6. **사이버** (언론사 14곳)
-   - 프랑스 총리 "AI 활용한 전례 없는 사이버 공격 물결 직면" https://www.news1.kr/world/europe/6403809
-   - 인도중앙은행, 은행권에 24개 초과 AI 사이버 모의훈련 요구 https://www.g-enews.com/view.php?ud=2026123022260942088c1ed9d56c_1
-   - 조계종, 연말연시 사이버 위협 대응 긴급 보안 조치 시행 http://www.bulkyo21.com/news/articleView.html?idxno=66088
+6. **구글** (언론사 15곳)
+   - 흔들리는 엔비디아 제국...구글로 눈 돌리는 고객들 https://biz.sbs.co.kr/article_hub/20000355993?division=NAVER
+   - AI 선두 '구글'도 뚫렸다… 제미나이 2종 코드 유출 https://www.mt.co.kr/world/2026/12/31/2026123019123634550
+   - 구글 최첨단 AI ‘설계도’ 털렸다 https://www.chosun.com/economy/tech_it/2026/12/31/4XSXA2RNKRBC5KNX6MRVCGDY6I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 
 ## 최근 자동차·오토바이 소식
+- 현대차·기아 '주춤'… 새해 승부수 ' 신차 ' (mt.co.kr) https://www.mt.co.kr/industry/2026/12/31/2026123019262769462
+- 헝가리 배터리협회장 보조금 분쟁 경고, 삼성SDI·SK온 등 한국계 투자 ... (g-enews.com) https://www.g-enews.com/view.php?ud=2026123021392650872bd56fbc3c_1
 - 쏘렌토 대 싼타페…불붙는 새해 패밀리카 경쟁 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01462886645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - [전망 2027·자동차 진단②] 조립 넘어 제조 거점으로…중국차 해외 생산... (g-enews.com) https://www.g-enews.com/view.php?ud=2026123018482275012bd56fbc3c_1
 - [전망 2027·배터리 지형도②] 배터리 팩 5% 반등·美 규제 강화…한국 ... (g-enews.com) https://www.g-enews.com/view.php?ud=2026123018015911782bd56fbc3c_1
@@ -98,10 +100,10 @@
 - 중고차 몸값 떨어진다, 전기차만 빼고… (joongang.co.kr) https://www.joongang.co.kr/article/25492219
 - 잠정 관세 한 달…中 특수강봉강 수입 90% 급감, 철강업계 숨통 트이나 (tf.co.kr) https://news.tf.co.kr/read/economy/2406936.htm
 - 백화점은 웃지만 대형마트는 주춤…내년 유통업계 온도 차 (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=39059
-- [경제포커스] 우리가 알던 車의 종말, 한국은 모른다 (chosun.com) https://www.chosun.com/opinion/economic_focus/2026/12/30/DMQ6UK5YR5E3LF3F3WTLYW5FBU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- [박찬용의 물건만담] 꿈속 ‘짐꾼 로봇’, 이제 사무실에 하나 사다놓을... (chosun.com) https://www.chosun.com/opinion/specialist_column/2026/12/30/JSBRWA537JHVNAOQFFDGJNYHIQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 
 ## 최근 IT 소식
+- [사설] 반도체 는 날았지만 민생은 힘겨웠던 2026년 한국 경제 (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301714578700430
+- 흔들리는 엔비디아 제국...구글로 눈 돌리는 고객들 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355993?division=NAVER
 - 삼전닉스 '장기 계약' 전략… 내년 D램값 천장 닫는다 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/31/2026123019274831155
 - 나홀로 일주일만에 18억 매출… AI 로 다시 쓰는 기업 성공 방정식 (mt.co.kr) https://www.mt.co.kr/future/2026/12/31/2026122215010010887
 - AI 구독료 100만원 내면 75만원은 인프라로…지역에 남는 건 '고용 수십... (mt.co.kr) https://www.mt.co.kr/tech/2026/12/31/2026122110414288822
@@ -120,5 +122,3 @@
 - 야수 수집과 캠프 건설을 결합한 '비스트 서바이버' 스팀 얼리 액세스 ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229853
 - SK하이닉스, GPU 위에 D램 얹는 sHBM 2027년 시제품 목표…청주서 검증 착... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187864
 - 한 번 구매하면 모든 추가 콘텐츠 무료! RTS '마스터 오브 시빌라이제이... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229857
-- [탐방] '서브컬처 삼국지' 속 한국은? 코믹마켓 C109 기업 부스 (gameple.co.kr) https://www.gameple.co.kr/news/articleView.html?idxno=217402
-- 프랑스 총리, AI발 해킹 경고…"전례 없는 사이버공격 물결" (yna.co.kr) https://www.yna.co.kr/view/AKR20261231001500081?input=1195m

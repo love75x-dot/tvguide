@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-31T01:10:44.784208+09:00",
+ "updated": "2026-12-31T02:10:56.678179+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 42,
+   "count": 39,
    "items": [
+    {
+     "title": "프랑스 총리, AI발 해킹 경고…\"전례 없는 사이버공격 물결\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231001500081?input=1195m",
+     "t": "2026-12-31T01:22:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "해킹 표적 된 냉장고·TV… ‘ 보안 AS’ 새 과제로",
      "link": "https://www.chosun.com/economy/tech_it/2026/12/31/RGHOSIIBRFE7TPIUYTAKBTYW2Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
@@ -28,18 +34,12 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=856399",
      "t": "2026-12-30T22:58:00+09:00",
      "by": "jemin.com"
-    },
-    {
-     "title": "자동차 해킹 ·백도어 차단 나선다…조인철 의원, 자동차 사이버보안 강...",
-     "link": "https://wemakenews.co.kr/news/view.php?no=27216",
-     "t": "2026-12-30T22:52:00+09:00",
-     "by": "wemakenews.co.kr"
     }
    ]
   },
   {
    "name": "유출",
-   "count": 35,
+   "count": 32,
    "items": [
     {
      "title": "[긴급진단]AI 해킹 글로벌 금융권 비상… 개인정보 유출 700만명 넘어",
@@ -110,9 +110,27 @@
    ]
   },
   {
-   "name": "카카오 게임",
-   "count": 10,
+   "name": "게임",
+   "count": 20,
    "items": [
+    {
+     "title": "2,200만장 판 메챠 카멜레온, 신작 대전 게임 도 예고",
+     "link": "https://www.inven.co.kr/webzine/news/?news=325053",
+     "t": "2026-12-31T01:17:00+09:00",
+     "by": "inven.co.kr"
+    },
+    {
+     "title": "[오딘Q] 게임 넘어 한 편의 영화로 승부한다",
+     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=114411",
+     "t": "2026-12-31T01:00:00+09:00",
+     "by": "gametoc.co.kr"
+    },
+    {
+     "title": "[핫 게임 ] 넷마블, '쿵야 레스토랑즈' 게임 공모전 시상…펄어비스, 성장...",
+     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2434690",
+     "t": "2026-12-30T23:28:00+09:00",
+     "by": "webeconomy.co.kr"
+    },
     {
      "title": "카카오 게임 즈, 신작 MMORPG 오딘Q 브랜드 필름 3부작 예고",
      "link": "https://www.lawissue.co.kr/view.php?ud=202612301734202259817d053b9_12",
@@ -120,28 +138,10 @@
      "by": "lawissue.co.kr"
     },
     {
-     "title": "카카오 게임 즈 '오딘Q', 판타지 영화급 3부작으로 흥행 예열",
-     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63629",
-     "t": "2026-12-30T18:42:00+09:00",
-     "by": "gamevu.co.kr"
-    },
-    {
-     "title": "카카오 게임 즈, 신작 MMO ‘오딘Q’ 실사 영상 공개…3부작 예고",
-     "link": "https://byline.network/?p=9004111222633993",
-     "t": "2026-12-30T18:34:00+09:00",
-     "by": "byline.network"
-    },
-    {
-     "title": "카카오 게임 즈, 신작 오딘Q 브랜드 필름 공개",
-     "link": "https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1786671",
-     "t": "2026-12-30T18:28:00+09:00",
-     "by": "gamemeca.com"
-    },
-    {
-     "title": "게임 광고 넘어 판타지 영화로… 카카오 게임 즈 ‘오딘Q’ 3부작 브랜드...",
-     "link": "https://gamefocus.co.kr/detail.php?number=181637",
-     "t": "2026-12-30T17:50:00+09:00",
-     "by": "gamefocus.co.kr"
+     "title": "[해보니] 직접 플레이 해 골랐다…기자 픽 2026 모바일 게임 7선",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369699",
+     "t": "2026-12-30T20:40:00+09:00",
+     "by": "sisafocus.co.kr"
     }
    ]
   },

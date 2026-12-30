@@ -1,8 +1,8 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-31 01:10 (한국 시간)
+갱신: 2026-12-31 02:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 87건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
-- **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 효능
+- **독감** (질환·증상, 기사 27건) · 많이 다룬 방향: 부작용, 효능
 - **당뇨** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 부작용, 효능, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 18건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법
@@ -18,6 +18,7 @@
 - **수면** (운동·생활, 기사 5건) · 많이 다룬 방향: 먹는 법, 부작용
 
 ## 최근 24시간 건강 소식
+- “아침으로 먹으면 살 빠집니다”… 내과 의사 추천한 ‘최고의 메뉴’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123001864.html
 - 노화 늦추는 것, 과학적으로 가능한 일일까? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002560.html
 - "당뇨 없어도 혈당 관리해야"…내분비내과 교수가 꼽은 3주 생활 습관 (newsis.com) https://www.newsis.com/view/NISX20261230_0003928907
 - “소방은 재정 빨대” “문과라 치료제 성능 몰라” “사랑하는 사이 아... (chosun.com) https://www.chosun.com/culture-life/culture_general/2026/12/31/ICDP2PAMIZEIPLWO4ETKAO7POM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -37,6 +38,7 @@
 - 건보공단, '2028년도 환산지수 산출 및 개편 연구 ' 착수보고회 개최 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309383
 - 반려동물 근감소증 치료제 시제품 개발…동물용 그린바이오 지원 104건 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=73247
 - “남편과만 관계했는데”…자궁경부암 검진 후 “성병 2개?” 남편 외도... (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/30/20261230500273?wlog_tag3=naver
+- “남편과만 관계했는데”…자궁경부암 검진 후 “성병 2개” 걸린 여성... (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/30/20261230500273?wlog_tag3=naver
 - LG생활 건강 실크테라피, 41주년 신제품 '블루 펩타이드 에센스' 출시...... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612301320565120d0a8833aad_23
 - “1월부터 진짜 운동 한다”⋯초보자도 부담없는 근력 운동 3가지 (kormedi.com) https://kormedi.com/?p=2932717
 - 출산 후 엄마 건강은 잘 챙기는데… 아빠는 괜찮을까? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002500.html
@@ -46,5 +48,3 @@
 - 곽상규 대가대 교수, 의료 빅데이터 연구 신뢰 높이는 평가 지침 제시 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=570034
 - 비만 치료제 노화도 늦추나…위고비, 심장 나이 최대 4년 낮췄다 (hankyung.com) https://www.hankyung.com/article/2026123022147
 - 살만 빠지는 줄 알았는데…위고비 맞았더니 '반전 효과' (hankyung.com) https://www.hankyung.com/article/2026123022147
-- 다이어트 하려고 아침 굶었는데…체중 감량 효과 없다? (segye.com) https://www.segye.com/newsView/20261230512399?OutUrl=naver
-- 내년 복지부 R&D 예산 1조562억원…연구중심병원 육성 42%·의사과학자 ... (medigatenews.com) https://www.medigatenews.com/news/2772639087

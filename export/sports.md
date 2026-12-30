@@ -1,21 +1,21 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-31 01:10 (한국 시간)
+갱신: 2026-12-31 02:10 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 130건) · 많이 다룬 방향: 이적·계약, 부상, 대표팀, 경기 결과
-- **손흥민** (축구, 기사 34건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀, 이적·계약
+- **손흥민** (축구, 기사 36건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀, 이적·계약
 - **이정현** (농구, 기사 32건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **김민재** (축구, 기사 27건) · 많이 다룬 방향: 이적·계약, 대표팀
+- **이강인** (축구, 기사 25건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **KLPGA** (골프, 기사 24건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **신유빈** (기타 종목, 기사 24건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
-- **이강인** (축구, 기사 23건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **김연경** (배구, 기사 16건) · 많이 다룬 방향: 대표팀
-- **V리그** (배구, 기사 14건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
+- **V리그** (배구, 기사 15건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
 - **안세영** (기타 종목, 기사 12건)
 - **피겨** (기타 종목, 기사 12건)
+- **KBO** (야구, 기사 8건) · 많이 다룬 방향: 이적·계약
 - **김길리** (기타 종목, 기사 8건)
 - **이정후** (야구, 기사 8건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **KBL** (농구, 기사 7건) · 많이 다룬 방향: 경기 결과
-- **KBO** (야구, 기사 7건) · 많이 다룬 방향: 이적·계약
 
 ## 지금 스포츠 이슈
 1. **K리그** (언론사 53곳)
@@ -44,6 +44,18 @@
    - [442.live] '라이선스 박탈' 파주, K리그 서 영영 사라지나…연맹 "7일 이... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103046
 
 ## 최근 24시간 스포츠 소식
+- '축구계 역사상 최고 대우 제시'… 이강인 영입한 시메오네, 알 힐랄이 파... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123100315193734
+- 삼성 사전에 '5년 초과 계약'은 없다?…구자욱 5년이 최장, 김지찬엔 몇... (maniareport.com) https://www.maniareport.com/view.php?ud=20261231013314831091b55a0d56_19
+- 37세 기성용, 포항과 이별 결정… 현역 연장 vs UEFA A급 지도자 변신 (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41981
+- [오피셜] 형은 손흥민 막으러 가는데 동생은 이한범 지도하러 온다...브... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103062
+- 신년특집〉1부 리그 지켜낸 광주FC…새해엔 구단 생존 시험대 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000100979
+- "한국 구단에서도 영입 제안 왔지만 거절했다" 日 통산 124홈런 거포, 우... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553827654
+- [프로배구] 힘을 합쳐도 모자랄 판에…V리그의 부끄러운 집안싸움 (newspim.com) https://www.newspim.com/news/view/20261231000020
+- [오피셜] " 손흥민 보다 10배 더 할 수 있는 선수"…'韓 축구 NEW 에이스' ... (xportsnews.com) https://www.xportsnews.com/article/2233869
+- [프로축구] 기성용, 포항과 1년 6개월 동행 마침표..."소중하고 값진 경... (newspim.com) https://www.newspim.com/news/view/20261231000014
+- 한화 떠난 오웬 화이트, 대만 푸방行?… 'MLB 3시즌·KBO 경력' 힌트에 대... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-31/202612310100177510013172
+- "깊은 애도 전한다" 88 서울 올림픽서 韓 김성문 꺾고 金…레슬링 전설... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553827586
+- "영향력 유지 어려움" 이강인 날벼락, 반년 만에 포지션 대형 경쟁자 찾... (sportschosun.com) https://www.sportschosun.com/football/2026-12-31/202612310100177620013185
 - 김주원 이어 박건우까지… NC 집안단속 (kmib.co.kr) https://www.kmib.co.kr/article/20261230502044
 - KBS 김영희, MBC 김연경… 연예대상 품은 새 얼굴 (kmib.co.kr) https://www.kmib.co.kr/article/20261230501981
 - ‘임금 체불’ 파주, 내년 K리그 못 뛴다 (kmib.co.kr) https://www.kmib.co.kr/article/20261230502038
@@ -62,15 +74,3 @@
 - '충격' 패패패→꼴찌 추락 위기에도, 감독대행 왜 1순위 특급재능 격하... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123021161084403
 - [PL STAR] '돈나룸마보다 내가 낫지'... 손흥민 과 동갑 골키퍼, 괴력 선방... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701828
 - "술집 여자 같다, 노출증 있나?" 댓글 폭력에 울었던 '173cm' 비치발리볼... (xportsnews.com) https://www.xportsnews.com/article/2233835
-- [오피셜] '제2의 손정범' 나올까, 명문 오산고 출신 민시영·이성윤·정... (xportsnews.com) https://www.xportsnews.com/article/2233849
-- " 안세영 등 빅4 깨고 싶다" 日 배드민턴 요정 선전포고!…일본 챔피언 ... (xportsnews.com) https://www.xportsnews.com/article/2233822
-- [IN PRESS] '선수단 임금 8억 4000만원 체불' 파주, K리그 라이선스 박탈... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701827
-- 하효림·이예은·이예담 등 스타덤 오른 '감독 김연경의 새끼들'…女배... (sportschosun.com) https://www.sportschosun.com/volleyball/2026-12-30/202612310100176990013138
-- 6일 만에 370억 폭탄 투하…원태인·라일리 놓친 NC, 김주원 이어 박건우... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-30/202612300100173370012886
-- 필승 원더독스 이예담 셀카 공개… 김신영·김연경 의자와 '신인감독 김... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089329
-- 파올라 에고누 이탈리아 여자배구 390점 1위… 베로 발리 밀라노 6연승 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089328
-- [SPO ISSUE] '라이선스 취소' 파주의 황당한 역제안…연맹이 체불 임금 ... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027718
-- "40번 기성용 이렇게 인사드립니다" 새해 38세 '기라드'의 고별사.. 포항... (sportschosun.com) https://www.sportschosun.com/football/2026-12-31/202612310100177460013164
-- '308억' 구자욱 떠난 삼성, 이 선수 역할 더 중요해진다…"골든글러브 받... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553825830
-- "한국에 다시 돌아올 수도" 메가, 끝내 현대건설과 작별→인도네시아 귀... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553827550
-- "지난 시즌 '실바 몰빵배구' 인정"…김지원 "올시즌은 NO→중앙·레프트... (sportschosun.com) https://www.sportschosun.com/volleyball/2026-12-30/202612310100176870013131

@@ -1,9 +1,9 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2026-12-31 01:10 (한국 시간)
+갱신: 2026-12-31 02:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - '속옷 CEO' 송지효, 작정한 노출…역대급 파격 드레스 포착 (기사 2건) https://news.nate.com/view/20261230n32086
 - '조매력♥' 송하예, 결혼 한달만 임신 발표…알고보니 혼전임신 "행복... (기사 2건) https://news.nate.com/view/20261230n33600
-- 이서진, 시상식 길어서 싫다더니…'첫 대상 도전'에 결국 참석 [SBS ... (기사 10건) https://news.nate.com/view/20261230n33572
+- 이서진, 시상식 길어서 싫다더니…'첫 대상 도전'에 결국 참석 [SBS ... (기사 13건) https://news.nate.com/view/20261230n33572
 - [ST포토] 문근영, 다이어트 성공 (기사 1건) https://news.nate.com/view/20261230n31548
 - 공효진·강하늘, '동백꽃' 후 7년 만에 재회…"반갑다" [MBC연기대상... (기사 1건) https://news.nate.com/view/20261230n34757
 - '우수상' 한고은, '7년 백수' 남편♥ 언급…"늘 나보다 먼저 일어나, 고... (기사 1건) https://news.nate.com/view/20261230n34432
@@ -11,45 +11,45 @@
 - 백진희, ♥헨리와 1월 결혼 앞두고 여자조연상 수상에 '울컥'…"빛이 닿... (기사 1건) https://news.nate.com/view/20261230n34111
 - 이지혜, 딸 특별무대 연예인 자녀 특혜 논란으로 취소됐지만…리센느 공... (기사 3건) https://news.nate.com/view/20261230n34672
 - [TD포토] 품절녀 지예은 '반짜이는 결혼 반지' (기사 1건) https://news.nate.com/view/20261230n31977
-- "돈 쉽게 버네" 플라이투더스카이 '날먹' 논란, 14만 원 콘서트에서 CD 틀... (기사 1건) https://news.nate.com/view/20261230n02479
 - 박위, 구독자 92만 '뚝'→영상 내리더니…사과문 댓글도 '증발' (기사 1건) https://news.nate.com/view/20261230n21415
 - [단독]박나래, 매니저 갑질 의혹 벗었다…공소청 '혐의없음' (기사 2건) https://news.nate.com/view/20261230n10903
 - 가수 비, 2억 받고 '인종 학살 미화 공연?'…미얀마 공연에 논란 증폭 (기사 1건) https://news.nate.com/view/20261230n25521
 - 브아걸 가인, '프로포폴 자숙' 7년간 母 '호프집' 운영…"이러다 죽겠구나 ... (기사 1건) https://news.nate.com/view/20261230n33413
 - "전부 대본이었다" 서인영·가인 '라스 기싸움', 10년 만에 드러난 반전 진... (기사 1건) https://news.nate.com/view/20261230n31243
 - [속보] 아이유 신보 타이틀곡, KBS서 방송 부적격 판정…"욕설·비속어 ... (기사 1건) https://news.nate.com/view/20261230n11320
-- "석 달 방송하고 대상?" 김연경에 대상 안긴 MBC…도마 위 오른 선정 기... (기사 2건) https://news.nate.com/view/20261230n11426
 - 옥택연, '4살 연하♥' 아내와 마트 목격담…"수수하고 맑은 미인, 덕분에 ... (기사 1건) https://news.nate.com/view/20261230n21700
 - 한서희 "마약한 내 모습, 산송장 같더라…필로폰 투약 가장 후회" ('하이코... (기사 1건) https://news.nate.com/view/20261230n02348
+- '득남' 배성재 "♥김다영, 나 때문에 잘 다니던 SBS 퇴사" 적극 외조 약... (기사 1건) https://news.nate.com/view/20261230n34392
+- "고딩엄빠 중 가장 성공"…17살에 아빠 된 24채 건물주, 서장훈도 '흐뭇' (기사 1건) https://news.nate.com/view/20261230n15865
 
 ## 최근 연예 기사
+- 유재석, 9번째 SBS 연예대상…"사라질 때 감사히, 조용히 떠날 것" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGTTlmaDFVaDlfbUpGTGJqcE5pSWQ4cHdLTGVQdXh5TzBSM2toM2pTNF9lOUxFenVYMmJQNkJNN3FJMm9Da2huYm9ZTGpvZnJIbjBES01kNVhnVlREOWhfMNIBeEFVX3lxTE0taFNhSHNqd3h2bFNKTTdIdzVMWTRoeFJCZHViRDlWOEtIRWNEekxsZ2E3U1hhaHlETDAyVGN1U2YtcjJwcnMwbVlUR1NMbm1lV09zR0xSMnJXaHpQVDVvUHJVbTU3eHRBM2FVZy1IRWZGaUdHZ1hHSQ?oc=5
+- 베스티 혜연-다혜,’연예대상 시상자 참석 감격’ [O! STAR 숏폼] (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxPeHFlT21WM2ZRbUh4QjZ5SFljUmhaZVBxdlhpYmdrR3ZnRTdraXdabmJSeE5PaUswZnNqZ0k1T2R5Zm56SUczYWNOVm1IbHZEUW9VTWdMQUVpODVzMXVpbW5WeTliSFllLWlheGhxRnZBVjJLZkhsUjVvSEszdEVlRlpIU0FxMHVoUHZLQUFaTGZlRknSAacBQVVfeXFMTmFPX3NMWGpFVGVORDlicjF6LWJQVWMwbElSOGF4azBOQUp3R1pNM0FObXduVV9uZzU4WWtPRGhkUmxxTEpHODl6WlExel8teHJlTHlTVVNEMmptM2EyZy16M0o0MEFtUjNtcUl1N3JEQjJTeGJXbjc5bkY5RWhid3dVVHFxX0xMbmVPOTM5NjlpMlkzblc1OHdNNDUyY2dGNFdqRXdYSUU?oc=5
+- 유재석, 9번째 SBS 연예대상…지상파 3사 통합시 20개 ‘대기록’ (미주중앙일보) https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pTGg0eDR4TEFYMzRIbE1sZmgzQUxFRWgxbU9tcm9tZDRtM1JONjRsNnQzVm4xb0lZZVprS0lwRzFrdDFZQzJuVU1PejByMjFZQVFocWN6TXFWZXpVRE5vSUdB?oc=5
+- 시상식 깜짝 등장 구자욱,’야구선수야? 연예인이야?’ [O! STAR 숏폼] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxPWWdydWpXSXRtVEVGQXZBc0hzWFMtU2NkX05OdU5sQndIbHpqcVFyd3VINGE5QUxqV3VRSWdHOHdlT0xOTVJJU3VVV1g2dktuem1uTUs0VVVUbVNSakdtNW82MXBTeXJ6dmxVX3dPX0p0eXZxMFpTeTQxU3kyQWtFUVAwTUR4Sl94bHZWTGhIUQ?oc=5
+- 지성, 두 번째 대상 품었다…올해의 드라마상에도 웃지 못한 '21세기 대군부인' (MBC 연기대상)[종합] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OVjVYNUFIdzllRWJsSl9fMGVFR3paQXN4S3dLNjhfSXpXa2hmZ0tLRFZDQmJ6MUFsdURkWHcwWS0wQ2ROWFpjaVAtSjI3cENNdkpNWg?oc=5
+- [SBS 연예대상] “언젠가 조용히 사라지겠다” 유재석, 통산 22번째 대상 (종합) (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sSlpBNmlRX01Ob2NfcnZLODB5Q012ZktMdkl1RHBmTHhGVF8wZVUwRW9uOTBvUE1sNi1WS2lLVm1MZ0RHUEpzVnkyd3dWYkJQOGthUzJrajNtSWM?oc=5
+- 대만 야구장 씹어먹던 韓치어리더, 결국 드라마까지 진출?…"내년엔 예능·드라마 연기도 도전하고 싶다" (스포츠조선) https://news.google.com/rss/articles/CBMifkFVX3lxTE1xb1VRdGVvaHhjWlN0Q3ZHTncyY3c5X256Q0dPWWNHb012MEZoUDFjM0hvSGp2RFRVRUFKSUx2OFktM3hySDE2RkdybGppMUF4T212WmRpZHhWck9RTFJUYl93cXZPZkFLbFN3MXY5YUtxSHk0LTJiOUlmM2hUUQ?oc=5
+- 송은이, '2026 MBC 방송연예대상' 프로듀서 MC상…후속 감사 인사 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE16U3I2bVlrVGY3QmpqZlhTTUJ2ZGxRaFNQTEZwMktfeWFiczNFampBZ200NVlrblROYTgxU2ZjTFh4S18wREkzei1xbndsZmxjM1VuTlpGSk5UVEs1SllKOE1sM3BHRWF5YWFXcnJR?oc=5
+- 지성, ‘판사 이한영’으로 MBC 연기대상 왕좌…11년 만에 대상 수상 (쿠키뉴스) https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zZUc2Y002aWU5NG9IcmNFRWl1M2d2YVpJV0VTMEF3NkFSdnhzMy1hc1dSMWozUjVKM080VWV4RGR6MXJweGR1c25ZWkkxTEVpU1hlUHBJckw2Z2owQmpZNDZqYw?oc=5
+- 유재석, 9번째 SBS 연예대상…"허락하는 순간까지 최선 다할 것" (연합뉴스) https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HYVRwbm1DMkRnemtOMm5HMjV2NUUwREpraGpveGhhWlprVTgzcmd2VTg2aExsOVpsVnVyRzBSbFZBUmRjMndaQWNncTNvanV1NWY3Vk5QeEVsNDTSAWBBVV95cUxNcVFEM1pPOHJYMHFLMHo4aWZKWmFsQVlaN01QNXRNcnFLVWpsNEpmUl9waEV6NEhoOV9meXdpQ2dPdkFYTUNOcm5Zb29zZ2RacDBxZHBvenJGaHBjRnZwOHo?oc=5
+- 지성, MBC 연기대상 수상…'킬미힐미' 이후 11년 만에 두 번째(종합) (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE15d29vOEYyR3lJZm9hTlRuZnMyZXVCYTNvTFJQTVRIQjZZYWJZOFpHVzhMc2NrbmF3UGJPY0hPdTZZNkE4SHlrNWFxT2pld3FIczViQVNla1I1Zk9iMVdXZtIBeEFVX3lxTFBrZGU1OS16X3hkWTVWWno0Q1ZmQzl4SVUwOXBhazh1OEp5MnRmUllNczlrQURMWlgzeGotcjJyU3k1ZVNvSVN4LVJRY2Rrd2FXbFh5NnFxMmxnWlVmV0V3M1h5b1RjWGJiNHBXWUlyQ3UtVzlhdG81LQ?oc=5
+- 지성, ‘판사 이한영’으로 두 번째 MBC 연기대상… 작품도 4관왕 (천지일보) https://news.google.com/rss/articles/CBMiakFVX3lxTE1wTENpMEJFdEI4UkxjcEJDMTZkTVMydkJiY0EtS093NVU5b2ZvNXpUenlGTi1YX0NuYkpIb3VCVjlWNDRPdngycU5XbUFzUzRPZXc5aVc4Ukpuc01IelpzN1VUNEtrQmxhYWc?oc=5
+- KBS 김영희, MBC 김연경⋯ 연예대상 품은 새 얼굴 (국민일보) https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vV3NfSVFjNnpXNk5SYWxaNWVOb3gtSWJxMXFmZGhxUVgxUlNWbGhwdFE4bTZweFR0LTRlNVlmdVBjc0hYNTM3REJTRzB0SVVMLXQwcnM1bk8?oc=5
+- ‘21세기 대군부인’, 2026 MBC 연기대상 올해의 드라마상 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE85UHc4NGczNy04NmRVdS1QcmhvbkdxSXFWUnl3Yy1GQ19BYktwQW5DWVpsN0VyUndEY2R2WXZ5WUtYb3ZYZllhR2d4dw?oc=5
 - 김구라, 올해의 예능인상 수상! (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMifkFVX3lxTE5TMk05cVJFcHhDbXBybVNGTDNmaExZdE1wX3hiQUNTX0RBd3hudDVRYjZTOUNpd0RRYW5FYzZzNXNZY2hFYkNQTi1NaEh5eUkzLVlQeGJuYnFpaGxBclllZlAxZWdxdG5Pem9PNUQzVS01dEU5UHpRYU5vT3QwQQ?oc=5
 - 유재석, 통산 22번째 대상 금자탑…"언젠가 조용히 사라지겠다" [SBS 연예대상] (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaVDRqUW04VVhFZzVfT0tMcThMT3NobWRySWxJTFp0aU1vZFVmWm1iczllX2xhU0wyZnhmQV9pcmgzbVBMVHZUODBVT3F2Wm54SGdYelZJNTEzQQ?oc=5
 - '옥점추' 보고 싶은 드라마 1위, 구독할까?…버티컬 OTT 소비자 6가지 유형 (ER 이코노믹리뷰) https://news.google.com/rss/articles/CBMibEFVX3lxTE1HMjdTSG50dHNYM1hralUzanFLdVFGQjZ4TnF4alBEbjUwUUNGcllUdi00Q292WGFQRk1SMzM5M3VzekZ5T1QwaFBBYWY5eWlRYmNMUzFaYXdLVjZOR3ZkRkEweVpBZE54MXV0bQ?oc=5
 - 유재석, SBS연예대상 '대상' 영예…"언젠가 감사 안고 조용히 사라질 것"(종합) (뉴스1) https://news.google.com/rss/articles/CBMiYEFVX3lxTE92Zjktd3hjSnRwQVJNMVVoYTdHM0hsX0VscmhUTlVuRkNTWjJwQjB1ckJ2bFVzbV9sR0NpeXdKUkhnUTZZblFLbkVtME1WZXJ1QkJIRWN2TEplTWJJbldvaA?oc=5
+- 유재석, 9번째 'SBS 연예대상' 대상 영예… "모든 순간에 감사한 요즘" (한국일보) https://news.google.com/rss/articles/CBMibkFVX3lxTE4yMXJsTG1Md1htangyMktZV09hVmhtRkxjTFBDa1RaWEdQZVpNRl82aldnb3MwWXIwUk55NllEcl8yWk0zbW1zeWU0MklYWVdGTmJtR3g0d2lON3VRR3VsOEVjbEFQMVhTV2dOUFhn0gFzQVVfeXFMUHgtRTRYOFpJaHVsTkxKRkpRV3JBeHBXMFBOX2ltR05EdVB0d2U1QWlMZzU3V1dENnk2M1ZTZmUxTTFwLUdSY0dNMWhyQkhNZUZ6TzY5bTlmT2NjUU5CbWNXMFlDR18xT2dfT2RNajRILTdYRQ?oc=5
+- 유재석, 'SBS 연예대상' 대상 수상…통산 22번째 "언젠가 조용히 사라질 것" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Mc25GVXN2VjduUHFVTWo1T2l3YW85aVNmT201MExkWThOcDhpWllyb2dhRHlIeUtOMVhiTVlxODB1UkhmZ25uek91ZDVRUHVsMDZnZ3lIT2RiSFpod0hkLQ?oc=5
 - 연예대상도 접수, 시상식 셀카 달인 리센느 [O! STAR 숏폼] (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxOVk9zRWJtRUlZUkdKLU9ZNjJYN056U0VfS3pHSkxjWGZPTXRZczdlNGhlRWJVQVBvbHJQNnlHR2dIc1hTeThoNEZZWU1yR0ViVUZyYVFSd3pwaFN3ZmNfTnpKRzFLTS1yYXVjS1JhTktka0Z6ZHJEZjkyb1E1Z3RBbldDUjVCYmtRV0JWemV4SUZQS3PSAacBQVVfeXFMTTM0WDVqbUFITk5oa0l3bGptbXdhbXpKTnBVQUx4d0QzSExUcnh6YUUxdV8wUjNTNHMzUU5zMW1QaWtBdVZNV0k0OVA2czRua2hDZE1kSURDQlQwbmJyRjFVRGF1ZDJndHRSU09vMTQtc2U3d0VhZmYyRG5rOThPSW9HbGFScmdNS25jQ3FQdUhTNGt0V1hUU183LUxJZFdqek1sVTNieUk?oc=5
-- ‘100일의 거짓말’ 송지효♥김도현, ‘상해 약속’ 상암서 지켰다…‘SBS 연예대상’ 뭉클 재회 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uTlROUDlxVmhET2d0Y1VTUENJdUx6U1lJOF9XZktNQm9RUDVFNTFwQTJOSmprd1A0ckowWXM5T3dNQkRvTFhQNWVZZFJCVWQwODJJOEpGRzVfSUNUQlHSAWNBVV95cUxNMXFRc0NBSUVaXzhzV19qY29UUXVRMURtYkVaT0R6a2t0LWxfWXJzd3N1aVZqVXZzVkljVFd6Y2h2NlNBcWotVFd0RTRJU1hsVmRnMk9rN0h1cG42S3BQcUFIOHM?oc=5
+- 공효진 서현진 최우수연기상 수상…서현진 “드라마만은 아니었다” (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBhZnVqMXJYT1RqbDNEWklnTGYwbGRoNFp4R0NIV1IzR01NQlZJbTNBTW52TUpUYm5kLWNiVmRPMk5LMWlNUVFkWE1pbw?oc=5
+- '2026 SBS 연예대상' 유재석, 대상 수상⋯"허락하는 순간까지 최선 다할 것" (이투데이) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qWFBDYThxUENjdzNDSU5fUk9WdzQwRVJlRXpLVHFHMnNOMEQzeG9zMG84Z04xb214Y1RBOWE1Rm1zR0hBeVk1TFlnQTBCY28zbFpJOQ?oc=5
 - ‘채무 변제’ 논란 마음고생했나…이상민, 울컥 포착 [2026 SBS 연예대상] (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WSEJxWVhzcExoTUlDS3VaSDZNaTZsYnV3ZzFObldQd3BKN2hxOS0wV3NOY1hjWVcwR2otU1I5MkdEVGRkMTY5c3dqNEV6MS1ZRHB3T0VuZXc5R1BQTzZ5UFNic1Mwdw?oc=5
+- 지성, 11년 만에 MBC 연기대상…"'판사 이한영' 모두에 주는 상" (연합뉴스) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvYS0xUlU1RjZ6ZjgtLTRyTUhPR0FhZTBsdi1IQnc3WUhmNEMyUTRvSDE0NHljQ3FHbVpDZktBM0trWkw2NTE3WF9TVnBnSVctSHhiVFo0ZktrRnfSAWBBVV95cUxPYXZUclVhZ0pGMWRydzZyOTVXTE90ZzhNQVRsMmFwcTBiSlJWQjViVUdIbnJSUXpNTEhTTUpQQ3kwMnB0a1FvSTBqVWNqbzU3VUFRdGkxbmhwaEtVTTVGUF8?oc=5
+- '2026 MBC 연기대상' 지성, '판사 이한영'으로 11년 만에 두 번째 대상…지상파 통산 세 번째 (제민일보) https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tNWdtZnFfTmo2QjRVMWNSNVpwUGVQTHl1N2FKM1JCV1ZldDQzZnVpMzZ2V2hPcVV4VEtzVHhxMVB6Q01zcVBqNFZQeF84LUpJblc3WF91QmMwOEtkei1OQ3VhRlBmZw?oc=5
 - 시청률 1위 ‘대군부인’, 연기상은 0개…대상은 11년 만에 지성 (헤럴드경제) https://news.google.com/rss/articles/CBMiVkFVX3lxTE12M2g2QU41bi00OXBmaFFGUUhaMDN0NzI1N3JRYU1DTnNyNkNvSHJKSmZLLUpYR2VCNHJvbFVza2N1bVQyWllsYUxLU1ZnMS1xZFVZMFp3?oc=5
-- 대상은 유재석..9번째 SBS 연예대상 대상, "나경은씨 고마워" 울컥 [2026 SBS 연예대상] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxOb0paa2xWOTJGdFZuSlJSajhkYzl1ZFF3V3JjU0tLMktvY1dnbGpzc29uMWlFM0VyTkpsYThmR2tMYkZVQ1FhUllGNjlWamdYZWlqVE93RlktNkl2WUtELUVTdTNheWZNSXYwdTFZMTVBZlptUnpZc01HSVR5VnA5SA?oc=5
-- [속보] SBS 연예대상 대상 유재석 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JVm1Vb0JsdlF0TWtLY3VfdXBiclBsOEsxWGphYTItQ0NJeHhBQ3VsNW5LbGYtV3RwbFc1d3A5RGFaOGRsS3piZ0pVRXlYdnRVc2puekx6R0J2c0ItY1d3b2NwblM?oc=5
-- 전현무, 올해의 예능인상 수상! (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMifkFVX3lxTFB6eFV1cnhFem9FeWtENUd0Q0VyQXpXX0FVNk9ST0k3NGdLVEt1TlYtczJGQnp4V1VPeGl5VHBnRTRMUXdmSDNuNDU3RHV6SzFvTGZnRGJ4ZUI5OURuTGx6cjdrWWlkRzVBMmZsZEswZWlpOENNczRHbFVzX0VIZw?oc=5
-- 유재석, 2년 만에 'SBS 연예대상' 대상…지상파 통산 20번째 (비즈엔터) https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zaUNWTzVFaVU5czV2VTdEUG1XdFJiTElzSURsdWNGdWxsNUJXYzYyZUV3aFNHS2tyUWJkVE5jLUlWbTNJbmg1bUJMdGl1bkNyMC1nNnFR?oc=5
-- "연예인 子라 고생" 차태현, '언급 금지령 해제' 수찬이 부르고 울컥 [2026 SBS 연예대상] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxNaDBZZ0FjcTlQa1V6TGI1c2dxdVpDZHBCVmplaGZhOFA0RHllLTFLcHhhUnpHclM0a1g1VWZIRkZrTklIWW5takl4LXN4MlRlUFNkNTZtS2p4QXhfU0lwdnhzVE83VWYwQzd1dF9PbmZkZmQwZ2ZENHlRUkNjTXpWeGhKNG5zVmxkbzJIZF9EMA?oc=5
-- ‘역사 왜곡 논란’ 딛고 올해의 드라마상…‘21세기 대군부인’ 수상에 누리꾼 설왕설래 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FbVg5NUtHSFRSdDU0VkQ0RnlKSzJhaTRxU3J3UVpLTmwwMTFGZW9UUEVxTjB2YkphMnRMLWM0TWpxQllKcmZITFkzTElCUnlPV0V5NEpFRlAwR0l3UWfSAWNBVV95cUxOaWJOQzRrVGR3bnhiVEoyaFBmM3c4MWswc1V4dFUybUlYS2ZwSWZVMmxfS1RpVGxGdzc1SklTbFNENnN2ZXpvVlRVQlNodUVsbk9kSV9MM01FaFhnYVpQNEotMGc?oc=5
-- ［2026 MBC 연기대상］지성, 11년만 대상..“내 연기로 받을 수 없어” (브레이크뉴스) https://news.google.com/rss/articles/CBMiR0FVX3lxTE1LcVNkWjRHdDlWZ2lMWGMwV0ZXUXM3SU9qbjJ2Znl1WVBKbE1XN0FhdGQyZURjZkV2SHJNRGFGMjI5SzlYcG8w?oc=5
-- 최우수상 두 번 받더니 MC로…이세영, 김성주와 MBC 연기대상 진행 (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTFBVRk5ETldHdG1JMUhGT29CdS1QRnZoSVlGU3hoLTVyOWk3TkRkeHdDZFVORGdHMlJUTERxU0RvVmdpdVFaVTFySU05UnR1YUN3RTJRSkRaYndoRWRrZG4wZGtQQk1VSjIzV284?oc=5
-- 소녀시대 효연,’레드카펫에서도 예능감 폭발’ [O! STAR 숏폼] (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ydUdLZTkwbEhjYVNnU0szMk53T2V3alpqNHJCYW5UTnNMNFp0WE1HVFlDZ2dCN25VeklQeWx5VGtHR2lWUjdMU2EwdWxBb1lmYmF0Tw?oc=5
-- 유연석, 한날 연기·연예대상 최우수상 "유재석, 건강하기만" [SBS 연예대상] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE54bU0xcUdiZjgxU3pMdjFFVmJQZENVWVFQaWlRV1hnTTZHYWhBSE9aZlpTMklCRXhBcWpRa2p1VmdoWEVSNVhOLVR4MGFRYnFSalgwS3hwMlpBLW51cDN5Qm93RQ?oc=5
-- 지성, 11년 만에 MBC 대상…'우리 보영이'부터 단역까지 다 챙겼다 [종합] (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LSVQzRzhKcFQ5SFhRRm1uNGlBV1hDcUsyamlJOFFSdWY4UnFMN1pwbVZMYl9FM25XdjBOcF9hYzlhd0Ricm1MQ093OXNKcU9mMVVSMnVCaHhOQQ?oc=5
-- 지성, 'MBC 연기대상' 대상 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1icllyVkVtN2dydDJQMnhoc1RZN1NhdGRjbkVwX0tUUmpGbVZNSFBVRmxrQ0VLRVFqUFRMQnFWVFlGMGx2dUdrN0hGbm1JcTRmYjlZMUR1OWRuYld6aUNLSEJuYU5kOV8wLTBUbkhRN0liQQ?oc=5
-- 조진웅 ‘두번째 시그널’ 종영…최종회 7.4% (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE54a2dIY29rdDVGWnBjdlJ6RTU5Z0psUmwyVUJ4b0NuUFFCMFFKSGVERVlOWmt4VDZxV3kzVzFVdUVIUDBzTjdnNFpLSQ?oc=5
-- 유재석 "주말 예능 24년째, 익숙함에 따른 나태함 경계하겠다" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5waVo4cDBTcFFsdnB6TExiWlFuamlQNVo2M0R6NXB0bUVGaGFud1ZnVlVCVDJmYV9vc2NuR0JfbHQxWEx6QnMwUmlBM25Zb0NKazlnX0JaTnNMd2pIZUF6TtIBeEFVX3lxTE9ERHZOMU8welo1NUQ4b0JYMDVjVUZVcDYyVVVCSFFpbmpSbHJkdjlKZS1haHRwQzlUWElnQUY5c3hqdWdMYkgwQjl2Y2ktTlVXY3NNUG5GMWxwZjBPWTdLa1J4Rk54R2RaM1JOVlNhSlhaWlZaRDFabA?oc=5
-- [MBC연기대상] 지성, 11년 만의 대상⋯'21세기 대군부인' 올해의 드라마(종합) (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xYVlMOUVOUWNRNWdQOWdjSWJ1MW8xaWxha1JmRGlDcDBuaWRuaHRndXZ6TGNBTWRrc2xGWHFZU25tb0JPZmxFaVh0OE5SUDA?oc=5
-- “아쉽고 죄송”…아이유·변우석 ‘대군부인’ 올해의 드라마상 [MBC 연예대상] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE11TTRDMHBtU3FYVHZubDJvRUhEWmFkV0JpS0tYMmJ1a2thcnNydTNoQzlHbXdpMnZmWV83Sjh1aTBEQ2JqWU5CaHFxdjVQZi1odDVZeEZvczVSdU0?oc=5
-- 차태현→유연석, 최우수상 “재석이형, 건강만 해!” [2026 SBS 연예대상] (매일경제) https://news.google.com/rss/articles/CBMiRkFVX3lxTE45N3F2WVQtVFFKQnZRNEV1Umt4bmVPNkVJOFZJSXlrRkN5ajFTMTRBTEhnalNXZXdtOTBtMDlEaGRtVlh1OWc?oc=5
-- 역사 왜곡 논란 '21세기 대군부인', MBC서 '올해의 드라마상' (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xZ1BpZHA4VmtLcno4QlFiMGdtRzlaSHBCM2hmaHpOYmN1YVZ4WHdVMFlMN1pzc2FRdGQ3alZwaXBHcWRheEZfemFXYTZtOFY5Nk12d1hsR251UQ?oc=5
-- '21세기 대군부인', 고증 논란에도 올해의 드라마상…주연 배우 불참 속 "아쉽고 죄송" [MBC 연기대상] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RQVFkV3ZDVTU3alNkTXJEX0tMb2FqR0M2ZTJWS2d1bDJpY05YSFF6eG5wU1ZwallXdVpGMGRaMndWbjZiUnlUV1lxcG5ybHREbG9xTg?oc=5
-- 응옥푸옥과 투안응우옌이 열애 중이라는 소문이 돌고 있는데, 두 사람의 관계는 과연 어떤 것일까요? (Vietnam.vn) https://news.google.com/rss/articles/CBMimgFBVV95cUxQZDZyZXExb2MtOHNDcUFRNkhGQ0JZaVM2MllGUlNZZmh0c1Z2VnRyVHczaVJfVm51OTVjZndCb3lGdHFXaUJwTzgydk5kSXc3RGlVMmc5YlVCd29rejh2TDNQaVUzRzZkdDgwMHNGZk5WQjJQczREY3c0dU0zYjg1VVp6b1pXMjNqaUVJTURzcEswdHVMdWlEWjFn?oc=5
-- 윤선우-박세영-함은정, 일일드라마 부문 최우수 연기상 (연기대상) (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TNDB3VVhacXRJa2cyMHZIYnZKVW1yYllFalNZbXFmZWx6Wnk3VHd6TmZraUM2UlVUNkdBblRiYzNUeXA3UVpqUlZzcHB0Y3dOLU1jZFRxbnVQVklpbGxkSg?oc=5
-- 연예대상 초대받은 구자욱, 박재현은 1박2일...콘텐츠 파워 입증한 프로야구 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwUjNCbFlCWDdqOWNEZkNGbUI3YndVamtCek5Jei1aYS10alRoOGs5V0kxdGZPYkV6aktoNkYtaVlpOGxYUkM3d2Nra2sxd3R0ekNqaG1Pc1A2N0E?oc=5
+- '연예대상' 허경환, 우수상 수상 "어제 너무 울어서…" (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPd0NxTkRqd0R4VWMwNDcyejdUcHpLakZCdkFVTmtWejBVTG90ckhQX3hiNU1wX0p3V3NuRG85c2JHbDF4TGFMVjFtRGhiMThmTnRYVmxmX2xFdW1kelVacA?oc=5
+- 대상은 유재석!..9번째 SBS 연예대상 대상 '울컥' [2026 SBS 연예대상] (스타뉴스) https://news.google.com/rss/articles/CBMigAFBVV95cUxOb0paa2xWOTJGdFZuSlJSajhkYzl1ZFF3V3JjU0tLMktvY1dnbGpzc29uMWlFM0VyTkpsYThmR2tMYkZVQ1FhUllGNjlWamdYZWlqVE93RlktNkl2WUtELUVTdTNheWZNSXYwdTFZMTVBZlptUnpZc01HSVR5VnA5SA?oc=5
+- [SBS연예대상] 유재석, 통산 22번째 대상 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oWDNVT0ZrSnJGdGZsMklza29RQVNtdnY5V0pkWjlwNlNZNHBqckpBOW5HMktZajNvZHJPMk5XVzVvMndmUWU4UnpqSTBmLWM?oc=5

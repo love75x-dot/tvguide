@@ -1,11 +1,29 @@
 {
- "updated": "2026-12-31T01:10:44.784208+09:00",
+ "updated": "2026-12-31T02:10:56.678179+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 26,
+   "count": 24,
    "pinned": true,
    "items": [
+    {
+     "title": "군포시, 국토부 지속가능 교통도시 평가 대상",
+     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=727268",
+     "t": "2026-12-31T01:49:00+09:00",
+     "by": "newstown.co.kr"
+    },
+    {
+     "title": "[김병철 시선⑮] 용인 처인구 철도 구상, 경전철 환승으로 잇는다",
+     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=727265",
+     "t": "2026-12-31T01:45:00+09:00",
+     "by": "newstown.co.kr"
+    },
+    {
+     "title": "용인특례시, 경기남부 광역철도 신규 반영…이상일 \"처인구 철도 포기 없...",
+     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=727264",
+     "t": "2026-12-31T01:44:00+09:00",
+     "by": "newstown.co.kr"
+    },
     {
      "title": "[사설] 철원~포천 고속 도 조기 착공 힘 모아야",
      "link": "https://www.kado.net/news/articleView.html?idxno=2094886",
@@ -31,34 +49,16 @@
      "by": "gjdream.com"
     },
     {
-     "title": "영천시, 도시 철도 1호선 도심 연장 사업 신규 확정",
+     "title": "영천시, 도시철도 1호선 도심 연장 사업 신규 확정",
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899945",
      "t": "2026-12-30T23:50:00+09:00",
      "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "광명시흥선·GTX-D·구일역 환승센터···광명 광역철도 망 본궤도",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=271557",
-     "t": "2026-12-30T23:36:00+09:00",
-     "by": "finomy.com"
-    },
-    {
-     "title": "노원구 건의 '백사터널' 국가계획 반영…동북권 교통난 해소 기대",
-     "link": "https://www.cnbizm.com/news/articleView.html?idxno=326474",
-     "t": "2026-12-30T23:34:00+09:00",
-     "by": "cnbizm.com"
-    },
-    {
-     "title": "서울시의회 차인영 의원 \"서부선 재정사업 전환 속도 내야… 착공 까지 끝...",
-     "link": "https://www.cnbizm.com/news/articleView.html?idxno=326476",
-     "t": "2026-12-30T23:34:00+09:00",
-     "by": "cnbizm.com"
     }
    ]
   },
   {
    "name": "부동산 호재",
-   "count": 15,
+   "count": 14,
    "pinned": true,
    "items": [
     {
@@ -138,9 +138,15 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 45,
+   "count": 44,
    "pinned": true,
    "items": [
+    {
+     "title": "구미시, 기간제근로자 공정수당·적정임금 2027년부터 시행",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2036689",
+     "t": "2026-12-31T01:56:00+09:00",
+     "by": "m-i.kr"
+    },
     {
      "title": "‘임금 체불’ 파주, 내년 K리그 못 뛴다",
      "link": "https://www.kmib.co.kr/article/20261230502038",
@@ -172,65 +178,29 @@
      "by": "chosun.com"
     },
     {
-     "title": "받아야 할 장애 수당 , 5년 넘게 못 받았다…제주시 종합감사서 드러난 행...",
-     "link": "https://www.mediajeju.com/news/articleView.html?idxno=368215",
-     "t": "2026-12-31T00:16:00+09:00",
-     "by": "mediajeju.com"
-    },
-    {
      "title": "[SPO ISSUE] '라이선스 취소' 파주의 황당한 역제안…연맹이 체불 임금 ...",
      "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027718",
      "t": "2026-12-31T00:16:00+09:00",
      "by": "spotvnews.co.kr"
     },
     {
-     "title": "강원 생활임금 4.5% 인상…'청년 335적금' 5년 만기 신설",
-     "link": "https://www.kado.net/news/articleView.html?idxno=2094823",
-     "t": "2026-12-31T00:05:00+09:00",
-     "by": "kado.net"
-    }
-   ]
-  },
-  {
-   "name": "철도",
-   "count": 23,
-   "items": [
-    {
-     "title": "양산도시 철도 오늘 개통…부산·양산 교통망 완성",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076580",
-     "t": "2026-12-31T00:04:00+09:00",
-     "by": "ksilbo.co.kr"
-    },
-    {
-     "title": "스히폴공항역은 터미널 아래서 항공· 철도 잇는다",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=434008",
-     "t": "2026-12-31T00:04:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "전남광주 철도 망 18조 원 규모 확정",
-     "link": "http://www.gjdream.com/news/articleView.html?idxno=675516",
-     "t": "2026-12-31T00:00:00+09:00",
-     "by": "gjdream.com"
-    },
-    {
-     "title": "영천시, 도시 철도 1호선 도심 연장 사업 신규 확정",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899945",
-     "t": "2026-12-30T23:50:00+09:00",
-     "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "차인영 서울시의원, 서부선 도시 철도 재정사업 전환 촉구",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331900",
-     "t": "2026-12-30T23:22:00+09:00",
-     "by": "pointdaily.co.kr"
+     "title": "받아야 할 장애 수당 , 5년 넘게 못 받았다…제주시 종합감사서 드러난 행...",
+     "link": "https://www.mediajeju.com/news/articleView.html?idxno=368215",
+     "t": "2026-12-31T00:16:00+09:00",
+     "by": "mediajeju.com"
     }
    ]
   },
   {
    "name": "코스피",
-   "count": 22,
+   "count": 23,
    "items": [
+    {
+     "title": "[뉴스이슈&비즈] 9,000 찍고 5,177로 직하강… 코스피 , '용두사미'의 한...",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=83198",
+     "t": "2026-12-31T01:30:00+09:00",
+     "by": "issuenbiz.com"
+    },
     {
      "title": "삼성바이오로직스 8.3%·에코프로비엠 9.4% 상승… 코스피 1.16% 하락·코스...",
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640177",
@@ -254,48 +224,78 @@
      "link": "https://www.kado.net/news/articleView.html?idxno=2094919",
      "t": "2026-12-31T00:08:00+09:00",
      "by": "kado.net"
-    },
-    {
-     "title": "두산에너빌리티, 보합권에서 2026년 거래 마무리… 코스피 1%대 하락",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640176",
-     "t": "2026-12-31T00:06:00+09:00",
-     "by": "cbci.co.kr"
     }
    ]
   },
   {
-   "name": "반영",
-   "count": 18,
+   "name": "철도",
+   "count": 20,
    "items": [
     {
-     "title": "경주~울산 광역전철, 제5차 국가철도망 구축계획 반영",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899922",
-     "t": "2026-12-30T23:50:00+09:00",
-     "by": "hansbiz.co.kr"
+     "title": "[김병철 시선⑮] 용인 처인구 철도 구상, 경전철 환승으로 잇는다",
+     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=727265",
+     "t": "2026-12-31T01:45:00+09:00",
+     "by": "newstown.co.kr"
     },
     {
-     "title": "중랑구, ‘지하철 6호선 남양주 연장’ 광역 교통계획에 반영",
-     "link": "https://siminilbo.co.kr/news/newsview.php?ncode=1160283445302550",
-     "t": "2026-12-30T23:16:00+09:00",
-     "by": "siminilbo.co.kr"
+     "title": "용인특례시, 경기남부 광역철도 신규 반영…이상일 \"처인구 철도 포기 없...",
+     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=727264",
+     "t": "2026-12-31T01:44:00+09:00",
+     "by": "newstown.co.kr"
     },
     {
-     "title": "구리시, 광역철도 3개 노선 국가계획 반영.. ‘철도교통망’ 청신호",
-     "link": "https://sports.donga.com/region/article/all/20261230/135294692/1",
-     "t": "2026-12-30T23:13:00+09:00",
-     "by": "sports.donga.com"
+     "title": "양산도시 철도 오늘 개통…부산·양산 교통망 완성",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076580",
+     "t": "2026-12-31T00:04:00+09:00",
+     "by": "ksilbo.co.kr"
     },
     {
-     "title": "동남권 초광역 교통시대 활짝…경주~울산 광역전철 국가철도망 반영",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3797203",
-     "t": "2026-12-30T23:08:00+09:00",
-     "by": "gukjenews.com"
+     "title": "스히폴공항역은 터미널 아래서 항공· 철도 잇는다",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=434008",
+     "t": "2026-12-31T00:04:00+09:00",
+     "by": "vegannews.co.kr"
     },
     {
-     "title": "사천우주항공선 최종 반영… 9779억 투입",
-     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=601957",
-     "t": "2026-12-30T23:06:00+09:00",
-     "by": "gnmaeil.com"
+     "title": "전남광주 철도 망 18조 원 규모 확정",
+     "link": "http://www.gjdream.com/news/articleView.html?idxno=675516",
+     "t": "2026-12-31T00:00:00+09:00",
+     "by": "gjdream.com"
+    }
+   ]
+  },
+  {
+   "name": "새해",
+   "count": 16,
+   "items": [
+    {
+     "title": "정명근 화성시장 \"새해 가장 듣고 싶은 말은 '우리 동네 이렇게 달라졌...",
+     "link": "https://www.kpinews.kr/newsView/1065544178317450",
+     "t": "2026-12-31T02:00:00+09:00",
+     "by": "kpinews.kr"
+    },
+    {
+     "title": "추미애 경기지사 \"새해에는 도민의 소망 실현 위해 더 부지런히 뛰겠다...",
+     "link": "https://www.kpinews.kr/newsView/1065540258730394",
+     "t": "2026-12-31T01:25:00+09:00",
+     "by": "kpinews.kr"
+    },
+    {
+     "title": "신년특집〉혼인 지원금 최대 100만원…새해 달라지는 전남광주",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000096891",
+     "t": "2026-12-31T01:00:00+09:00",
+     "by": "jnilbo.com"
+    },
+    {
+     "title": "새해에도 물가 상승 예고…기업들이 계획한 인상률은?",
+     "link": "https://www.radiokorea.com/news/article.php?uid=514179",
+     "t": "2026-12-31T00:46:00+09:00",
+     "by": "radiokorea.com"
+    },
+    {
+     "title": "새해 채권시장에 ‘미래대응기금’ 67조원 들어올 듯",
+     "link": "https://www.chosun.com/economy/money/2026/12/31/H7CRGCXC2VFHXN2FLKVZPFDQ4Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-31T00:36:00+09:00",
+     "by": "chosun.com"
     }
    ]
   },
@@ -336,38 +336,38 @@
    ]
   },
   {
-   "name": "새해",
+   "name": "반영",
    "count": 15,
    "items": [
     {
-     "title": "신년특집〉혼인 지원금 최대 100만원…새해 달라지는 전남광주",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000096891",
-     "t": "2026-12-31T01:00:00+09:00",
-     "by": "jnilbo.com"
+     "title": "용인특례시, 경기남부 광역철도 신규 반영…이상일 \"처인구 철도 포기 없...",
+     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=727264",
+     "t": "2026-12-31T01:44:00+09:00",
+     "by": "newstown.co.kr"
     },
     {
-     "title": "새해에도 물가 상승 예고…기업들이 계획한 인상률은?",
-     "link": "https://www.radiokorea.com/news/article.php?uid=514179",
-     "t": "2026-12-31T00:46:00+09:00",
-     "by": "radiokorea.com"
+     "title": "경주~울산 광역전철, 제5차 국가철도망 구축계획 반영",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899922",
+     "t": "2026-12-30T23:50:00+09:00",
+     "by": "hansbiz.co.kr"
     },
     {
-     "title": "새해 채권시장에 ‘미래대응기금’ 67조원 들어올 듯",
-     "link": "https://www.chosun.com/economy/money/2026/12/31/H7CRGCXC2VFHXN2FLKVZPFDQ4Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-31T00:36:00+09:00",
-     "by": "chosun.com"
+     "title": "중랑구, ‘지하철 6호선 남양주 연장’ 광역 교통계획에 반영",
+     "link": "https://siminilbo.co.kr/news/newsview.php?ncode=1160283445302550",
+     "t": "2026-12-30T23:16:00+09:00",
+     "by": "siminilbo.co.kr"
     },
     {
-     "title": "새해 카운트다운 어디서 하지?…수도권 카운트다운 명소 13곳",
-     "link": "https://www.wikitree.co.kr/articles/1186833",
-     "t": "2026-12-31T00:28:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "구리시, 광역철도 3개 노선 국가계획 반영.. ‘철도교통망’ 청신호",
+     "link": "https://sports.donga.com/region/article/all/20261230/135294692/1",
+     "t": "2026-12-30T23:13:00+09:00",
+     "by": "sports.donga.com"
     },
     {
-     "title": "金·유로·엔 삼킨 ‘킹달러 블랙홀’… 새해 증시 외국인 수급이 최대...",
-     "link": "https://www.kmib.co.kr/article/20261230502024",
-     "t": "2026-12-31T00:24:00+09:00",
-     "by": "kmib.co.kr"
+     "title": "동남권 초광역 교통시대 활짝…경주~울산 광역전철 국가철도망 반영",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3797203",
+     "t": "2026-12-30T23:08:00+09:00",
+     "by": "gukjenews.com"
     }
    ]
   },

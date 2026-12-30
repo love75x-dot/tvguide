@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T07:08:29.236492+09:00",
+ "at": "2026-12-31T08:08:32.906018+09:00",
  "sample": {
   "1": {
    "success": true,
    "tab": "terrestrial-daily",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "market": "전국",
    "ch_group": 1,
    "precision": 1,
@@ -17,24 +17,24 @@
      "rank": 1,
      "channel": "KBS1",
      "program": "KBS1일일드라마(엄마가미쳤어요)",
-     "value": 11.1
+     "value": 12.1
     },
     {
      "rank": 2,
      "channel": "KBS2",
      "program": "KBS2일일드라마(욕망의덫)",
-     "value": 9.3
+     "value": 8.8
     }
    ],
-   "latest_daily": "2026-12-29",
+   "latest_daily": "2026-12-30",
    "latest_weekly": "2026-12-21 ~ 2026-12-27",
-   "latest_daily_raw": "20261229",
+   "latest_daily_raw": "20261230",
    "latest_weekly_raw": "20261221-20261227"
   },
   "2": {
    "success": true,
    "tab": "general-daily",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "market": "전국",
    "ch_group": 2,
    "precision": 3,
@@ -45,26 +45,26 @@
    "data": [
     {
      "rank": 1,
-     "channel": "MBN",
-     "program": "전설의사내2부",
-     "value": 3.007
+     "channel": "JTBC",
+     "program": "JTBC뉴스룸",
+     "value": 2.931
     },
     {
      "rank": 2,
-     "channel": "JTBC",
-     "program": "JTBC뉴스룸",
-     "value": 2.857
+     "channel": "TV CHOSUN",
+     "program": "TV조선뉴스9",
+     "value": 2.686
     }
    ],
-   "latest_daily": "2026-12-29",
+   "latest_daily": "2026-12-30",
    "latest_weekly": "2026-12-21 ~ 2026-12-27",
-   "latest_daily_raw": "20261229",
+   "latest_daily_raw": "20261230",
    "latest_weekly_raw": "20261221-20261227"
   },
   "3": {
    "success": true,
    "tab": "cable-daily",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "market": "전국",
    "ch_group": 3,
    "precision": 3,
@@ -75,20 +75,20 @@
    "data": [
     {
      "rank": 1,
-     "channel": "YTN",
-     "program": "뉴스UP",
-     "value": 1.433
+     "channel": "ENA",
+     "program": "나는SOLO<본>",
+     "value": 2.304
     },
     {
      "rank": 2,
-     "channel": "연합뉴스TV",
-     "program": "뉴스포커스",
-     "value": 1.278
+     "channel": "SBS Plus",
+     "program": "나는SOLO",
+     "value": 2.019
     }
    ],
-   "latest_daily": "2026-12-29",
+   "latest_daily": "2026-12-30",
    "latest_weekly": "2026-12-21 ~ 2026-12-27",
-   "latest_daily_raw": "20261229",
+   "latest_daily_raw": "20261230",
    "latest_weekly_raw": "20261221-20261227"
   }
  }

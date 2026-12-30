@@ -1,11 +1,11 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-31 07:08 (한국 시간)
+갱신: 2026-12-31 08:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 74건) · 많이 다룬 방향: 주의, 절약, 방법, 추천
+- **난방** (계절 살림, 기사 73건) · 많이 다룬 방향: 주의, 절약, 방법, 추천
 - **김장** (계절 살림, 기사 37건)
 - **전기요금** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약, 주의
 - **관리비** (생활비·절약, 기사 20건) · 많이 다룬 방향: 절약
-- **보일러** (계절 살림, 기사 19건) · 많이 다룬 방향: 절약, 방법
+- **보일러** (계절 살림, 기사 18건) · 많이 다룬 방향: 절약, 방법
 - **가습기** (계절 살림, 기사 14건) · 많이 다룬 방향: 주의
 - **페인트** (인테리어·가구, 기사 12건)
 - **결로** (청소·세탁, 기사 7건)
@@ -33,6 +33,10 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 춘천사랑 시니어 아카데미, 동절기 집중 돌봄 펼친다 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261231029499876
+- 이마트·홈플러스·롯데마트·코스트코 휴무일, 1월 1일(금) '신정' 대형... (lecturernews.com) https://www.lecturernews.com/news/articleView.html?idxno=216137
+- 경기도, 공동주택관리 감사 사례집 10년 연속 발간 (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=449509
+- 경기도, 공동주택관리 감사 사례집 발간 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026123107224858859
 - “겨울 이불, 통에 꽉 채워도 될까?”… 세탁 기별 적정량 달라 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434230
 - "술집 여자나 하는 짓"... 김장 하다 며느리 타투 본 시어머니의 막말 [어... (fnnews.com) https://www.fnnews.com/news/202612310615430510
 - [단독] 홈플러스 믿고 1억5600만원 보냈다가…사장님 '피눈물' (hankyung.com) https://www.hankyung.com/article/202612301596g
@@ -49,7 +53,3 @@
 - [집다운 집으로]아이들의 따뜻한 겨울위해 힘모아 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1076582
 - [고흥군] 감염병 예방관리 평가 장려상…재생에너지 설비 450곳 보급 (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2434380
 - KCC, 은평천사원 아동 공간 새 단장 지원...오늘의집 영상에 담긴 변화 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=157017
-- 수건에 거품 남았다면 한 번에 넣은 빨래 양부터 확인 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434000
-- 야외 토끼, 겨울철 난방 방 출입 반복은 피해야 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=433991
-- 청양군, 한파 쉼터 360곳 실태 점검… 난방 ·안전·접근성 점검 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=736541
-- 인천시, '환경보건 안심집' 3개 기업 1억 1600만 원 기탁 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733898

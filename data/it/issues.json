@@ -1,82 +1,94 @@
 {
- "updated": "2026-12-31T07:08:32.708638+09:00",
+ "updated": "2026-12-31T08:08:37.739498+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 29,
+   "count": 31,
    "items": [
     {
-     "title": "잇단 해킹에 열린 기업 지갑…보안 업계 는 웃었다[2026 리뷰｜보안]",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026122915583683419",
-     "t": "2026-12-31T07:08:00+09:00",
-     "by": "newsway.co.kr"
+     "title": "국정원 \"내년 '자율 해킹 AI' 국민 일상까지 위협힐 것\" 전망",
+     "link": "http://www.breaknews.com/1265747",
+     "t": "2026-12-31T08:12:00+09:00",
+     "by": "breaknews.com"
     },
     {
-     "title": "구글 이어 앤트로픽에도 해킹 시도…침입은 실패",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752605&ref=A",
-     "t": "2026-12-31T07:04:00+09:00",
-     "by": "kbs.co.kr"
+     "title": "구글 제미나이 해킹 파문…AI 핵심기술 어디까지 털렸나",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2125279",
+     "t": "2026-12-31T08:12:00+09:00",
+     "by": "4th.kr"
     },
     {
-     "title": "반도체 넘어 AI 모델까지 탈취 표적…구글 '제미나이 4' 해킹 의 파장",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143513",
-     "t": "2026-12-31T07:00:00+09:00",
-     "by": "e-science.co.kr"
+     "title": "날로 대담해지는 '데이터 납치·감금'…\" 해킹 공포에 보안株 뜬다\"",
+     "link": "https://www.hankyung.com/article/2026123125526",
+     "t": "2026-12-31T08:08:00+09:00",
+     "by": "hankyung.com"
     },
     {
-     "title": "노란우산 해킹 피해 확대…주민등록번호·여권번호·건강 상담 정보 까지...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210622",
-     "t": "2026-12-31T06:22:00+09:00",
-     "by": "dailysecu.com"
+     "title": "구글 이어 앤트로픽도 해킹 표적...AI 기술 탈취 우려에 사이버 보안 주 ...",
+     "link": "https://www.m-economynews.com/news/article.html?no=74983",
+     "t": "2026-12-31T08:08:00+09:00",
+     "by": "m-economynews.com"
     },
     {
-     "title": "[2026년 한국 경제 뒤흔든 7대 사건] AI 해킹 에 뚫린 금융 빗장…은행부...",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097989",
-     "t": "2026-12-31T06:02:00+09:00",
-     "by": "shinailbo.co.kr"
+     "title": "은행권 15조 순익에도…부실· 해킹 에 경영 부담",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=733843",
+     "t": "2026-12-31T08:06:00+09:00",
+     "by": "cstimes.com"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 28,
+   "count": 24,
    "items": [
+    {
+     "title": "날로 대담해지는 '데이터 납치·감금'…\" 해킹 공포에 보안株 뜬다\"",
+     "link": "https://www.hankyung.com/article/2026123125526",
+     "t": "2026-12-31T08:08:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "구글 이어 앤트로픽도 해킹 표적...AI 기술 탈취 우려에 사이버 보안 주 ...",
+     "link": "https://www.m-economynews.com/news/article.html?no=74983",
+     "t": "2026-12-31T08:08:00+09:00",
+     "by": "m-economynews.com"
+    },
+    {
+     "title": "구글 이어 앤트로픽도 해킹 시도...침입 차단·사이버 보안 주 급등",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612310725229517",
+     "t": "2026-12-31T07:25:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "구글 이어 앤트로픽도 해킹 표적 됐다 … AI 기술 탈취 위협에 보안 주 ...",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/31/2026123150014.html",
+     "t": "2026-12-31T07:20:00+09:00",
+     "by": "newdaily.co.kr"
+    },
     {
      "title": "잇단 해킹에 열린 기업 지갑…보안 업계 는 웃었다[2026 리뷰｜보안]",
      "link": "https://www.newsway.co.kr/news/view?ud=2026122915583683419",
      "t": "2026-12-31T07:08:00+09:00",
      "by": "newsway.co.kr"
-    },
-    {
-     "title": "보안 후폭풍 딛고…통신3사, AI 인프라로 성장 승부수[2026 리뷰｜통신]",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026122815030158055",
-     "t": "2026-12-31T07:04:00+09:00",
-     "by": "newsway.co.kr"
-    },
-    {
-     "title": "[2027 IT 산업 대전망] 보안, 제도 개편·투자 확대…산업 성장으로 이어...",
-     "link": "https://www.itdaily.kr/news/articleView.html?idxno=243953",
-     "t": "2026-12-31T07:00:00+09:00",
-     "by": "itdaily.kr"
-    },
-    {
-     "title": "“통제 벗어난 AI, 먼 얘기 아냐… 보안 총력전 펼쳐야” [차 한잔 나누...",
-     "link": "https://www.segye.com/newsView/20261230515470?OutUrl=naver",
-     "t": "2026-12-31T06:03:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "내부 빗장 걸어도 털린다…유통가 '외주 보안' 사각지대",
-     "link": "https://news.mtn.co.kr/article/2026123019005444679",
-     "t": "2026-12-31T06:02:00+09:00",
-     "by": "mtn.co.kr"
     }
    ]
   },
   {
-   "name": "개인정보 유출",
-   "count": 13,
+   "name": "유출",
+   "count": 22,
    "items": [
+    {
+     "title": "삼진제약도 업무 서버 해킹 … \" 개인정보 유출 정황\"",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=146176",
+     "t": "2026-12-31T08:04:00+09:00",
+     "by": "medisobizanews.com"
+    },
+    {
+     "title": "[금융권 해킹 ⑦] 우리은행 1.4만 유출 ...정진완의 '책임경영' 시험대",
+     "link": "https://www.dailybrief.co.kr/news/articleView.html?idxno=7738",
+     "t": "2026-12-31T07:56:00+09:00",
+     "by": "dailybrief.co.kr"
+    },
     {
      "title": "개인정보 유출 신고 3.4배 폭증…6개월 앞당긴 보안 AI 승부수 통할까",
      "link": "https://www.kukinews.com/article/view/kuk202612300222?mtm_campaign=naver",
@@ -84,136 +96,124 @@
      "by": "kukinews.com"
     },
     {
+     "title": "금융권은 AI 해킹 , 클라우드는 연쇄 유출 …공장까지 멈춘 2026년",
+     "link": "https://www.news1.kr/it-science/security-hacking/6396776",
+     "t": "2026-12-31T06:01:00+09:00",
+     "by": "news1.kr"
+    },
+    {
      "title": "[줌인IT] 대규모 개인정보 유출 …이후를 대비할 때",
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004416",
      "t": "2026-12-31T06:00:00+09:00",
      "by": "it.chosun.com"
-    },
-    {
-     "title": "개인정보 유출 누적 노출 9,100만···국민 수 1.8배, 2027년엔 '보상·책...",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42553",
-     "t": "2026-12-31T05:22:00+09:00",
-     "by": "globale.co.kr"
-    },
-    {
-     "title": "글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출 …최대 13만4천여 명...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210610",
-     "t": "2026-12-31T03:52:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "[긴급진단]AI 해킹 글로벌 금융권 비상… 개인정보 유출 700만명 넘어",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089312",
-     "t": "2026-12-31T00:00:00+09:00",
-     "by": "newsclaim.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 19,
+   "count": 22,
    "items": [
     {
-     "title": "수출통제법 발효 앞두고 반도체 주 일제히 하락",
-     "link": "https://www.yna.co.kr/view/AKR20261231012500009?input=1195m",
-     "t": "2026-12-31T07:03:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "중국에 판 韓 반도체 장비, 수리도 美 허락받아야 하나",
-     "link": "https://weekly.donga.com/3/all/11/6520333/1",
-     "t": "2026-12-31T07:02:00+09:00",
-     "by": "weekly.donga.com"
-    },
-    {
-     "title": "[2027 해외 유망주] 화펑시험관제기술① AI 반도체 자립 물결에 '테스트...",
-     "link": "https://www.newspim.com/news/view/20261230001019",
-     "t": "2026-12-31T07:00:00+09:00",
-     "by": "newspim.com"
-    },
-    {
-     "title": "반도체 넘어 AI 모델까지 탈취 표적…구글 '제미나이 4' 해킹 의 파장",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143513",
-     "t": "2026-12-31T07:00:00+09:00",
-     "by": "e-science.co.kr"
-    },
-    {
-     "title": "동부·코오롱·계룡건설, 반도체 투자 ‘낙수효과’...생산 부속시설 수...",
-     "link": "https://www.ceoscoredaily.com/page/view/2026123015580228092",
-     "t": "2026-12-31T07:00:00+09:00",
-     "by": "ceoscoredaily.com"
-    }
-   ]
-  },
-  {
-   "name": "네이버",
-   "count": 19,
-   "items": [
-    {
-     "title": "네이버 ·두나무 합병 무산…골드뱅킹 1조원 넘게 증발 [한강로 경제브리...",
-     "link": "https://www.segye.com/newsView/20261230518072?OutUrl=naver",
-     "t": "2026-12-31T07:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "네이버 페이, 간편결제 브랜드평판 1위…삼성페이·토스페이 順",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519449",
-     "t": "2026-12-31T06:58:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "[브랜드평판] 네이버 페이, 간편결제 12월 1위... 삼성페이, 토스페이 뒤...",
-     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57981",
-     "t": "2026-12-31T06:12:00+09:00",
-     "by": "enetnews.co.kr"
-    },
-    {
-     "title": "네이버 · 카카오 ·구글 등… 정보유출 면책 약관 손질",
-     "link": "https://www.segye.com/newsView/20261230515231?OutUrl=naver",
-     "t": "2026-12-31T06:04:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "[네이버-두나무 M&A] 두나무 못 품은 네이버…20조 종합금융 플랫폼 청사...",
-     "link": "https://dealsite.co.kr/articles/175605",
-     "t": "2026-12-31T06:02:00+09:00",
+     "title": "[2027 정미년 전망] K- 반도체 장비, 수출 장벽 더 높아졌지만…정부 지원...",
+     "link": "https://dealsite.co.kr/articles/175157",
+     "t": "2026-12-31T08:02:00+09:00",
      "by": "dealsite.co.kr"
+    },
+    {
+     "title": "[2027 산업 전망 - 건설] 반도체 부터 원전까지…건설 업계 빅4사, CEO 선택...",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231781",
+     "t": "2026-12-31T08:00:00+09:00",
+     "by": "youthdaily.co.kr"
+    },
+    {
+     "title": "[신년특집]2027년 산업 기상도, 반도체만 '맑음'…내년 산업계 양극화 심...",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333460",
+     "t": "2026-12-31T07:52:00+09:00",
+     "by": "thepublic.kr"
+    },
+    {
+     "title": "[2026 건설 결산] 반도체 ·토목이 공사 실적 견인…주택 부진에 지방업...",
+     "link": "https://thetracker.co.kr/View.aspx?No=4380103",
+     "t": "2026-12-31T07:49:00+09:00",
+     "by": "thetracker.co.kr"
+    },
+    {
+     "title": "금리 인하 기대 살아나면 성장주 반등…한미 반도체 ·이수페타시스에 시...",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519456",
+     "t": "2026-12-31T07:20:00+09:00",
+     "by": "pinpointnews.co.kr"
     }
    ]
   },
   {
    "name": "구글",
-   "count": 19,
+   "count": 22,
    "items": [
     {
-     "title": "구글 이어 앤트로픽에도 해킹 시도…침입은 실패",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752605&ref=A",
-     "t": "2026-12-31T07:04:00+09:00",
-     "by": "kbs.co.kr"
+     "title": "구글 제미나이 해킹 파문…AI 핵심기술 어디까지 털렸나",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2125279",
+     "t": "2026-12-31T08:12:00+09:00",
+     "by": "4th.kr"
     },
     {
-     "title": "구글 이어 앤트로픽도 털릴 뻔...침입 시도 탐지해 차단",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612310007&t=NN",
-     "t": "2026-12-31T07:03:00+09:00",
-     "by": "wowtv.co.kr"
+     "title": "구글 이어 앤트로픽도 해킹 표적...AI 기술 탈취 우려에 사이버 보안 주 ...",
+     "link": "https://www.m-economynews.com/news/article.html?no=74983",
+     "t": "2026-12-31T08:08:00+09:00",
+     "by": "m-economynews.com"
     },
     {
-     "title": "반도체 넘어 AI 모델까지 탈취 표적…구글 '제미나이 4' 해킹 의 파장",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143513",
-     "t": "2026-12-31T07:00:00+09:00",
-     "by": "e-science.co.kr"
+     "title": "카카오 톡, 한국 앱 월평균 이용자수 1위...2위는 구글",
+     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=114378",
+     "t": "2026-12-31T08:00:00+09:00",
+     "by": "gametoc.co.kr"
     },
     {
-     "title": "네이버 · 카카오 ·구글 등… 정보유출 면책 약관 손질",
-     "link": "https://www.segye.com/newsView/20261230515231?OutUrl=naver",
-     "t": "2026-12-31T06:04:00+09:00",
-     "by": "segye.com"
+     "title": "구글 이어 앤스로픽도 AI 모델 해킹 포착, 코드 탈취 실패",
+     "link": "https://www.fnnews.com/news/202612310739445846",
+     "t": "2026-12-31T07:46:00+09:00",
+     "by": "fnnews.com"
     },
     {
-     "title": "구글 최첨단 AI 모델, 성탄절 연휴에 '해킹'당해",
-     "link": "https://www.voakorea.com/a/google-hack/8241947.html",
-     "t": "2026-12-31T05:17:00+09:00",
-     "by": "voakorea.com"
+     "title": "구글 이어 앤트로픽도 해킹 시도...침입 차단·사이버 보안 주 급등",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612310725229517",
+     "t": "2026-12-31T07:25:00+09:00",
+     "by": "ytn.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "게임",
+   "count": 16,
+   "items": [
+    {
+     "title": "[2027 산업 전망 - 게임] K-게임 신작 대공세 예고…반등 열쇠는 '수익성...",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231815",
+     "t": "2026-12-31T08:02:00+09:00",
+     "by": "youthdaily.co.kr"
+    },
+    {
+     "title": "[2026 서브컬처 결산] ② '모바일 가챠 게임 '은 옛말…PC·콘솔로 플랫폼...",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322906",
+     "t": "2026-12-31T07:56:00+09:00",
+     "by": "wolyo.co.kr"
+    },
+    {
+     "title": "해외 저변 넓히고 모바일서 재격돌…K 게임 , 달라진 성장 공식[2026 리뷰｜...",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026122814393624525",
+     "t": "2026-12-31T07:10:00+09:00",
+     "by": "newsway.co.kr"
+    },
+    {
+     "title": "[2026 산업계 결산] ⑦기존작 힘 빠진 게임 사…‘개발자 CEO’로 반등 모...",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301106566670323",
+     "t": "2026-12-31T05:40:00+09:00",
+     "by": "dnews.co.kr"
+    },
+    {
+     "title": "2,200만장 판 메챠 카멜레온, 신작 대전 게임 도 예고",
+     "link": "https://www.inven.co.kr/webzine/news/?news=325053",
+     "t": "2026-12-31T01:17:00+09:00",
+     "by": "inven.co.kr"
     }
    ]
   }

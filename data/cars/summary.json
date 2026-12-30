@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:08:32.708638+09:00",
+ "updated": "2026-12-31T08:08:37.739498+09:00",
  "hot": [
   {
    "name": "필랑트",
@@ -70,6 +70,22 @@
    "why": []
   },
   {
+   "name": "쏘렌토",
+   "count": 2,
+   "prev": 2,
+   "rise": -28,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "모델 Y",
+   "count": 2,
+   "prev": 1,
+   "rise": -34,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "E클래스",
    "count": 2,
    "prev": 0,
@@ -78,22 +94,6 @@
    "why": [
     "중고차 시세"
    ]
-  },
-  {
-   "name": "아반떼",
-   "count": 2,
-   "prev": 1,
-   "rise": -30,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "코나",
-   "count": 1,
-   "prev": 8,
-   "rise": -29,
-   "moto": false,
-   "why": []
   }
  ],
  "calendar": [

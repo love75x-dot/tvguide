@@ -1,23 +1,33 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-31 07:08 (한국 시간)
+갱신: 2026-12-31 08:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 86건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
+- **혈당** (질환·증상, 기사 85건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
 - **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 효능
-- **당뇨** (질환·증상, 기사 23건) · 많이 다룬 방향: 먹는 법, 부작용, 효능, 에 좋은
+- **당뇨** (질환·증상, 기사 22건) · 많이 다룬 방향: 먹는 법, 부작용, 효능, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 18건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
 - **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법
 - **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 먹는 법, 부작용
 - **다이어트** (운동·생활, 기사 10건) · 많이 다룬 방향: 효능
 - **유산균** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법, 효능
+- **감기** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **요가** (운동·생활, 기사 9건) · 많이 다룬 방향: 에 좋은
-- **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **우울증** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
 - **혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 부작용
-- **골다공증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
+- **우울증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **대장암** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
-- **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
+- **골다공증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
+- **대상포진** (질환·증상, 기사 4건) · 많이 다룬 방향: 에 좋은
 
 ## 최근 24시간 건강 소식
+- 새해 비타민B6 50㎎ 매일 먹었다면 이미 넘었다…기준은 '1.3㎎·유럽 상... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856458
+- [슈퍼푸드이야기]여성 Y존 건강 관리에 황칠나무 수액 추출물 주목받는 ... (ikunkang.com) https://www.ikunkang.com/news/articleView.html?idxno=51895
+- 스마트폰 오래 쓰면 정신 건강 나빠진다?…전날 기분 따라 SNS 영향 달라 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634429
+- 체중 관리 앱 사용했더니 허리둘레 2.4㎝ 감소…18개월 후에도 효과 유지 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634426
+- 영유아 RSV 예방 접종 비용 국가·지자체 지원 추진 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634362
+- RSV 백신, 접종 1년 지나도 입원 위험 42% 감소…두 차례 유행철까지 효... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634425
+- 건강검진 수검자 3명 중 1명 유질환자…대사증후군 위험요인 보유자도 ... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634377
+- 550만 당뇨병 시대, '아는 것' 넘어 '지속 관리 '로... "체크아웃 열쇠는... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72096
+- “먹는 재미” 문근영 맞아? 확 달라진 얼굴…살 빼고 개미허리 됐다[O... (osen.co.kr) http://www.osen.co.kr/article/G1112930337
+- 새해 기침 8주 넘었다면 이미 늦었다…감기 아닌 '3가지' 신호였다 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856449
 - 일반 카메라로 유방암 생존자 재활 효과 확인…움직임의 질까지 평가한... (ikunkang.com) https://www.ikunkang.com/news/articleView.html?idxno=52106
 - 고려은단 비타민 1위 수성… 종근당 건강 45% 뛰며 맹추격 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519453
 - 50세 이상 10명 중 6명 골감소…새해 뼈 건강 관리 필요 (ikunkang.com) https://www.ikunkang.com/news/articleView.html?idxno=52105
@@ -38,13 +48,3 @@
 - “식욕 조절 효과도”… 최화정이 꼭 구비한다는 ‘이 음식 ’, 뭘까? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123001901.html
 - “1년 만에 25kg 감량”… 53세 교장 선생님이 끊은 ‘최악의 음식’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123001844.html
 - 연말 모임 앞두고 미 전역 ‘4중 바이러스’ 비상 … 독감 감염 1,000만 ... (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=514246
-- “아침으로 먹으면 살 빠집니다”… 내과 의사 추천한 ‘최고의 메뉴’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123001864.html
-- 노화 늦추는 것, 과학적으로 가능한 일일까? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002560.html
-- "당뇨 없어도 혈당 관리해야"…내분비내과 교수가 꼽은 3주 생활 습관 (newsis.com) https://www.newsis.com/view/NISX20261230_0003928907
-- “소방은 재정 빨대” “문과라 치료제 성능 몰라” “사랑하는 사이 아... (chosun.com) https://www.chosun.com/culture-life/culture_general/2026/12/31/ICDP2PAMIZEIPLWO4ETKAO7POM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- [Dr.이은봉의 의학 연구 다이제스트] 청소년기에 과일·생선 많이 먹으... (chosun.com) https://www.chosun.com/medical/2026/12/31/DELRUICQO5GN7DFVAKCOP4AAEY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 김설향 교수의 건강 하게 오래 살기 (koreatimes.com) https://www.koreatimes.com/article/11637345?utm_source=naver
-- 새해 비타민D 5000IU 매일 먹었다면 이미 넘었다…기준은 '600IU·상한 400... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856409
-- 악몽에서 깨우고, 자해 충동 막는다… ‘정신질환 보조견’이 환자 삶 ... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002850.html
-- [ 유순집 의정부을지대학교병원 내분비내과 교수]비만 치료 정상화, 환... (lghellovision.net) http://news.lghellovision.net/news/articleView.html?idxno=566732
-- '14kg 감량' 한혜연, 형광 주황 패딩까지 소화하네··· 다이어트 효과 ... (osen.co.kr) http://www.osen.co.kr/article/G1112930290

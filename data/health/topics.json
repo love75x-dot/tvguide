@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T07:08:32.708638+09:00",
+ "updated": "2026-12-31T08:08:37.739498+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 86,
+   "count": 85,
    "angles": [
     "에 좋은",
     "먹는 법",
@@ -87,7 +87,7 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 23,
+   "count": 22,
    "angles": [
     "먹는 법",
     "부작용",
@@ -332,6 +332,48 @@
    ]
   },
   {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "새해 기침 8주 넘었다면 이미 늦었다…감기 아닌 '3가지' 신호였다",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856449",
+     "t": "2026-12-31T07:14:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "[기고] 겨울철 반복되는 감기 증상, 초기부터 회복기까지 단계별 관리 ...",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890971",
+     "t": "2026-12-30T14:04:00+09:00",
+     "by": "gokorea.kr"
+    },
+    {
+     "title": "겨울철 반복되는 아이 감기, 원인 바이러스에 따른 증상 과 회복기 관리...",
+     "link": "https://dhnews.co.kr/news/view/1065597781655614",
+     "t": "2026-12-30T10:04:00+09:00",
+     "by": "dhnews.co.kr"
+    },
+    {
+     "title": "겨울철 유행성 감기, 일반 감기와 무엇이 다를까? 아이의 증상 별 대처와...",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=2026122915550535366cf2d78c68_30",
+     "t": "2026-12-30T10:02:00+09:00",
+     "by": "beyondpost.co.kr"
+    },
+    {
+     "title": "열 내린 뒤에도 기침하는 아이...겨울철 유행성 감기, 증상 구분부터 회...",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=2026122917084411456cf2d78c68_7",
+     "t": "2026-12-30T10:02:00+09:00",
+     "by": "thepowernews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "요가",
    "kind": "운동·생활",
    "count": 9,
@@ -368,88 +410,6 @@
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892377",
      "t": "2026-12-29T16:20:00+09:00",
      "by": "getnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "[기고] 겨울철 반복되는 감기 증상, 초기부터 회복기까지 단계별 관리 ...",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890971",
-     "t": "2026-12-30T14:04:00+09:00",
-     "by": "gokorea.kr"
-    },
-    {
-     "title": "겨울철 반복되는 아이 감기, 원인 바이러스에 따른 증상 과 회복기 관리...",
-     "link": "https://dhnews.co.kr/news/view/1065597781655614",
-     "t": "2026-12-30T10:04:00+09:00",
-     "by": "dhnews.co.kr"
-    },
-    {
-     "title": "겨울철 유행성 감기, 일반 감기와 무엇이 다를까? 아이의 증상 별 대처와...",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=2026122915550535366cf2d78c68_30",
-     "t": "2026-12-30T10:02:00+09:00",
-     "by": "beyondpost.co.kr"
-    },
-    {
-     "title": "열 내린 뒤에도 기침하는 아이...겨울철 유행성 감기, 증상 구분부터 회...",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=2026122917084411456cf2d78c68_7",
-     "t": "2026-12-30T10:02:00+09:00",
-     "by": "thepowernews.co.kr"
-    },
-    {
-     "title": "열나고 기침하는데 감기 일까, 독감일까? [출근길인터뷰]",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261230080657EHb",
-     "t": "2026-12-30T08:08:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "자꾸 깜빡하는 기억력 저하, 나이 탓일까…우울증·수면 부족·먹는 약도...",
-     "link": "https://www.kukinews.com/article/view/kuk202612300242?mtm_campaign=naver",
-     "t": "2026-12-30T23:40:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "평일 잠 부족했다면 주말엔 1~2시간 더…우울증 위험 25% 낮아",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=103212",
-     "t": "2026-12-29T18:50:00+09:00",
-     "by": "k-health.com"
-    },
-    {
-     "title": "“부모의 심한 우울증, 자녀 치매 위험 높인다”",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901727.html",
-     "t": "2026-12-29T16:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "두돌 전까지 '이것' 덜 먹었더니…수십년 뒤 우울증 위험 21%↓ [매일비...",
-     "link": "https://www.imaeil.com/page/view/2026122615104833907",
-     "t": "2026-12-28T19:26:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "부모가 심한 우울증 겪었다면… 자녀 치매 위험 최대 74% 높아져",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72003",
-     "t": "2026-12-28T19:00:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -495,42 +455,42 @@
    ]
   },
   {
-   "name": "골다공증",
+   "name": "우울증",
    "kind": "질환·증상",
-   "count": 5,
+   "count": 7,
    "angles": [
     "부작용"
    ],
    "items": [
     {
-     "title": "골절 위험 큰 '골다공증', 겨울철 낙상에 더 주의해야",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=146152",
-     "t": "2026-12-30T12:52:00+09:00",
-     "by": "medisobizanews.com"
+     "title": "자꾸 깜빡하는 기억력 저하, 나이 탓일까…우울증·수면 부족·먹는 약도...",
+     "link": "https://www.kukinews.com/article/view/kuk202612300242?mtm_campaign=naver",
+     "t": "2026-12-30T23:40:00+09:00",
+     "by": "kukinews.com"
     },
     {
-     "title": "\"골다공증 위험 가른 요소는?\"... 초경 늦고 폐경 빠른 여성, 골다공증 ...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72130",
-     "t": "2026-12-30T07:00:00+09:00",
+     "title": "평일 잠 부족했다면 주말엔 1~2시간 더…우울증 위험 25% 낮아",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=103212",
+     "t": "2026-12-29T18:50:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "“부모의 심한 우울증, 자녀 치매 위험 높인다”",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901727.html",
+     "t": "2026-12-29T16:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "두돌 전까지 '이것' 덜 먹었더니…수십년 뒤 우울증 위험 21%↓ [매일비...",
+     "link": "https://www.imaeil.com/page/view/2026122615104833907",
+     "t": "2026-12-28T19:26:00+09:00",
+     "by": "imaeil.com"
+    },
+    {
+     "title": "부모가 심한 우울증 겪었다면… 자녀 치매 위험 최대 74% 높아져",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72003",
+     "t": "2026-12-28T19:00:00+09:00",
      "by": "hidoc.co.kr"
-    },
-    {
-     "title": "골다공증, 평생 내 뼈를 지키는 치료와 관리법 / 서울아산병원 내분비내...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98699",
-     "t": "2026-12-29T12:14:00+09:00",
-     "by": "aftertherain.kr"
-    },
-    {
-     "title": "\"골다공증 있는데, 운동 해도 될까?\"… 물리치료사가 알려주는 안전한 운...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72041",
-     "t": "2026-12-28T20:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "초경 늦고 폐경 빠르면 '골다공증' 위험…가임 기간 40년 이상 땐 18%↓",
-     "link": "https://www.sportschosun.com/life/2026-12-28/202612280100158230011856",
-     "t": "2026-12-28T07:19:00+09:00",
-     "by": "sportschosun.com"
     }
    ]
   },
@@ -575,42 +535,36 @@
    ]
   },
   {
-   "name": "치매",
+   "name": "골다공증",
    "kind": "질환·증상",
-   "count": 5,
+   "count": 4,
    "angles": [
     "부작용"
    ],
    "items": [
     {
-     "title": "‘이 병’ 겪으면 1년 뒤 치매 위험 2배 훌쩍… 서울대병원 교수가 짚은...",
-     "link": "https://kormedi.com/?p=2933459",
-     "t": "2026-12-30T10:14:00+09:00",
-     "by": "kormedi.com"
+     "title": "골절 위험 큰 '골다공증', 겨울철 낙상에 더 주의해야",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=146152",
+     "t": "2026-12-30T12:52:00+09:00",
+     "by": "medisobizanews.com"
     },
     {
-     "title": "치매 환자, 낙상 후 사망 위험 더 높았다… 걸음걸이와 균형 변화도 놓...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72063",
-     "t": "2026-12-29T17:00:00+09:00",
+     "title": "\"골다공증 위험 가른 요소는?\"... 초경 늦고 폐경 빠른 여성, 골다공증 ...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72130",
+     "t": "2026-12-30T07:00:00+09:00",
      "by": "hidoc.co.kr"
     },
     {
-     "title": "“부모의 심한 우울증, 자녀 치매 위험 높인다”",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901727.html",
-     "t": "2026-12-29T16:01:00+09:00",
-     "by": "health.chosun.com"
+     "title": "골다공증, 평생 내 뼈를 지키는 치료와 관리법 / 서울아산병원 내분비내...",
+     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98699",
+     "t": "2026-12-29T12:14:00+09:00",
+     "by": "aftertherain.kr"
     },
     {
-     "title": "부모가 심한 우울증 겪었다면… 자녀 치매 위험 최대 74% 높아져",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72003",
-     "t": "2026-12-28T19:00:00+09:00",
+     "title": "\"골다공증 있는데, 운동 해도 될까?\"… 물리치료사가 알려주는 안전한 운...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72041",
+     "t": "2026-12-28T20:00:00+09:00",
      "by": "hidoc.co.kr"
-    },
-    {
-     "title": "치매 연구 가 주목한 '주 1회 이 습관'…의외로 부엌에 힌트가?",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261222171542J24",
-     "t": "2026-12-28T08:01:00+09:00",
-     "by": "yonhapnewstv.co.kr"
     }
    ]
   },
@@ -749,6 +703,40 @@
      "link": "https://news.ifm.kr/news/articleView.html?idxno=488521",
      "t": "2026-12-28T15:26:00+09:00",
      "by": "ifm.kr"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "‘이 병’ 겪으면 1년 뒤 치매 위험 2배 훌쩍… 서울대병원 교수가 짚은...",
+     "link": "https://kormedi.com/?p=2933459",
+     "t": "2026-12-30T10:14:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "치매 환자, 낙상 후 사망 위험 더 높았다… 걸음걸이와 균형 변화도 놓...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72063",
+     "t": "2026-12-29T17:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "“부모의 심한 우울증, 자녀 치매 위험 높인다”",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901727.html",
+     "t": "2026-12-29T16:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "부모가 심한 우울증 겪었다면… 자녀 치매 위험 최대 74% 높아져",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72003",
+     "t": "2026-12-28T19:00:00+09:00",
+     "by": "hidoc.co.kr"
     }
    ]
   },

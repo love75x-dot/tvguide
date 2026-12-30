@@ -1,11 +1,11 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-30 20:45 (한국 시간)
+갱신: 2026-12-30 21:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 75건) · 많이 다룬 방향: 절약, 주의, 방법, 추천
 - **김장** (계절 살림, 기사 39건)
 - **전기요금** (생활비·절약, 기사 26건) · 많이 다룬 방향: 절약, 주의
 - **관리비** (생활비·절약, 기사 20건) · 많이 다룬 방향: 절약
-- **보일러** (계절 살림, 기사 20건) · 많이 다룬 방향: 절약, 방법
+- **보일러** (계절 살림, 기사 19건) · 많이 다룬 방향: 절약, 방법
 - **가습기** (계절 살림, 기사 14건) · 많이 다룬 방향: 주의
 - **페인트** (인테리어·가구, 기사 12건)
 - **결로** (청소·세탁, 기사 7건)
@@ -33,6 +33,9 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 전기요금 미납액이 1억7600만원? 강원 춘천 호텔서 무슨 일이 (hankyung.com) https://www.hankyung.com/article/2026123021967
+- 택배 상자를 '이렇게' 접어 신발장에 두면...살림 요령이 있었네요 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184465
+- 한전, 요금 체납..춘천 한 호텔 단전 (g1tv.co.kr) https://www.g1tv.co.kr/news?mid=1_207_6&newsid=353101
 - [문화와 삶] 김장 머스트 고 온 (khan.co.kr) https://www.khan.co.kr/article/202612302011015
 - 새마을지도자이호동부녀회, 사랑의 김장 김치 나눔 행사 개최 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=430565
 - 김장 하다 드러난 ‘우정 타투’…“술집 여자나 하는걸” 시댁 발칵 (munhwa.com) https://www.munhwa.com/article/11642402?ref=naver
@@ -50,6 +53,3 @@
 - 남해군 '2027년 청년 창업둥지 사업' 참여자 모집 (gndomin.com) http://www.gndomin.com/news/articleView.html?idxno=503186
 - 홈플러스, 내달 셧다운 가능성에 입점업체도 영업 중단 위기 (etoday.co.kr) https://www.etoday.co.kr/news/view/2667111
 - "공사 없이 스마트홈으로 바꾼다"… 불가리아 'Shelly', 한국 시장 상륙 (woodkorea.co.kr) https://www.woodkorea.co.kr/news/articleView.html?idxno=93533
-- 코레일 경북본부 봉사단, 연탄 3000장 기부로 에너지 취약계층 따뜻한 ... (dkilbo.com) https://www.dkilbo.com/news/articleView.html?idxno=566554
-- ' 전기요금 1억 7천만 원 연체' 춘천 호텔 단전 (chmbc.co.kr) https://chmbc.co.kr/article/14210942
-- “물 한 모금도 힘들던 날”⋯암 치료 부작용 이겨내는 식생활 지침 11가... (kormedi.com) https://kormedi.com/?p=2934042

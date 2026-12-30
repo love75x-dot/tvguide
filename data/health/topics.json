@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:45:25.686835+09:00",
+ "updated": "2026-12-30T21:08:46.512942+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -292,6 +292,46 @@
    ]
   },
   {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 9,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "다이어트 하려고 아침 굶었는데…체중 감량 효과 없다?",
+     "link": "https://www.segye.com/newsView/20261230512399?OutUrl=naver",
+     "t": "2026-12-30T21:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "비만약 써도 일반 다이어트 식습관 따라 했더니… 혈당 , 체중에 변화가...",
+     "link": "https://kormedi.com/?p=2933993",
+     "t": "2026-12-30T19:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "“칼로리 낮아 다이어트 때 딱 좋아”… 두부로 티라미수 만드는 법",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902903.html",
+     "t": "2026-12-30T04:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“사우나에서 스쿼트” 안재현 밝힌 다이어트 법… 심혈관에 부담될 수도",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902207.html",
+     "t": "2026-12-29T17:31:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "“75㎏에서 무려 40㎏대까지 빠졌어요”···수술복 입고 다이어트 식품...",
+     "link": "https://www.khan.co.kr/article/202612291406001",
+     "t": "2026-12-29T14:06:00+09:00",
+     "by": "khan.co.kr"
+    }
+   ]
+  },
+  {
    "name": "요가",
    "kind": "운동·생활",
    "count": 9,
@@ -415,46 +455,6 @@
    ]
   },
   {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 8,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "비만약 써도 일반 다이어트 식습관 따라 했더니… 혈당 , 체중에 변화가...",
-     "link": "https://kormedi.com/?p=2933993",
-     "t": "2026-12-30T19:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“칼로리 낮아 다이어트 때 딱 좋아”… 두부로 티라미수 만드는 법",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902903.html",
-     "t": "2026-12-30T04:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“사우나에서 스쿼트” 안재현 밝힌 다이어트 법… 심혈관에 부담될 수도",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902207.html",
-     "t": "2026-12-29T17:31:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“75㎏에서 무려 40㎏대까지 빠졌어요”···수술복 입고 다이어트 식품...",
-     "link": "https://www.khan.co.kr/article/202612291406001",
-     "t": "2026-12-29T14:06:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "[신년사 점검] [롯데건설] 조직 슬림 외친 오일근, '비용 다이어트 ' 결실",
-     "link": "https://www.topdaily.kr/articles/113674",
-     "t": "2026-12-29T13:29:00+09:00",
-     "by": "topdaily.kr"
-    }
-   ]
-  },
-  {
    "name": "우울증",
    "kind": "질환·증상",
    "count": 7,
@@ -497,7 +497,7 @@
   {
    "name": "골다공증",
    "kind": "질환·증상",
-   "count": 6,
+   "count": 5,
    "angles": [
     "부작용"
    ],

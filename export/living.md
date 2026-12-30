@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-31 06:08 (한국 시간)
+갱신: 2026-12-31 07:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 74건) · 많이 다룬 방향: 주의, 절약, 방법, 추천
-- **김장** (계절 살림, 기사 36건)
+- **김장** (계절 살림, 기사 37건)
 - **전기요금** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약, 주의
 - **관리비** (생활비·절약, 기사 20건) · 많이 다룬 방향: 절약
 - **보일러** (계절 살림, 기사 19건) · 많이 다룬 방향: 절약, 방법
@@ -33,6 +33,9 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- “겨울 이불, 통에 꽉 채워도 될까?”… 세탁 기별 적정량 달라 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434230
+- "술집 여자나 하는 짓"... 김장 하다 며느리 타투 본 시어머니의 막말 [어... (fnnews.com) https://www.fnnews.com/news/202612310615430510
+- [단독] 홈플러스 믿고 1억5600만원 보냈다가…사장님 '피눈물' (hankyung.com) https://www.hankyung.com/article/202612301596g
 - 폐업 식당 집기, 이젠 당근서 거래…황학동 주방거리는 울상 (sedaily.com) https://www.sedaily.com/article/20132839?ref=naver
 - 전기요금 얼마나 아끼려고…아파트 소화전서 휴대전화 충전 [어떻게 생... (fnnews.com) https://www.fnnews.com/news/202612302144395079
 - [2027 전망] 가정용 히트펌프 인증 신설… 난방 전기화 속도 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434134
@@ -50,6 +53,3 @@
 - 야외 토끼, 겨울철 난방 방 출입 반복은 피해야 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=433991
 - 청양군, 한파 쉼터 360곳 실태 점검… 난방 ·안전·접근성 점검 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=736541
 - 인천시, '환경보건 안심집' 3개 기업 1억 1600만 원 기탁 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733898
-- 전기요금 1억7천만원 체납한 춘천 근화동 A호텔, 결국 단전 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261230501837
-- 포항시시설관리공단, 공영주차장 한파 대비 현장점검… 90명에 방한용품... (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=635532
-- 전기요금 미납액이 1억7600만원? 강원 춘천 호텔서 무슨 일이 (hankyung.com) https://www.hankyung.com/article/2026123021967

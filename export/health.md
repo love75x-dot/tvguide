@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-31 06:08 (한국 시간)
+갱신: 2026-12-31 07:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 86건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
 - **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 효능
@@ -14,10 +14,17 @@
 - **우울증** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
 - **혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 부작용
 - **골다공증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
-- **면역력** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 먹는 법
+- **대장암** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 일반 카메라로 유방암 생존자 재활 효과 확인…움직임의 질까지 평가한... (ikunkang.com) https://www.ikunkang.com/news/articleView.html?idxno=52106
+- 고려은단 비타민 1위 수성… 종근당 건강 45% 뛰며 맹추격 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519453
+- 50세 이상 10명 중 6명 골감소…새해 뼈 건강 관리 필요 (ikunkang.com) https://www.ikunkang.com/news/articleView.html?idxno=52105
+- 수술 어렵다는 말에 막막한 ‘대장암 간 전이’⋯무턱대고 절망할 필요... (kormedi.com) https://kormedi.com/?p=2934092
+- 떡국 먹을 때 혈당 걱정된다면?... 먹는 순서부터 바꿔보세요 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72002
+- 항암제 ICER 6000만원 돌파...일반약제도 4000만원 넘었다 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3020130
+- 감칠맛은 깊고 영양은 풍부…겨울 바다의 별미 숭어와 굴 (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34450
 - ​당뇨병약 두 종류 함께 사용했더니… 심장 주변 지방 23% 줄어 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002285.html
 - 치아 20개 미만이면 노쇠 위험 높다... 중년층에서 연관성 뚜렷 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72100
 - 건강 과 친환경 소비 담은 설 선물…이마트 자연주의, 프리미엄 식품 확... (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=143532
@@ -41,10 +48,3 @@
 - 악몽에서 깨우고, 자해 충동 막는다… ‘정신질환 보조견’이 환자 삶 ... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002850.html
 - [ 유순집 의정부을지대학교병원 내분비내과 교수]비만 치료 정상화, 환... (lghellovision.net) http://news.lghellovision.net/news/articleView.html?idxno=566732
 - '14kg 감량' 한혜연, 형광 주황 패딩까지 소화하네··· 다이어트 효과 ... (osen.co.kr) http://www.osen.co.kr/article/G1112930290
-- 자꾸 깜빡하는 기억력 저하, 나이 탓일까…우울증·수면 부족·먹는 약도... (kukinews.com) https://www.kukinews.com/article/view/kuk202612300242?mtm_campaign=naver
-- [이슈]“괜찮아 안주없이 술만 마시면 살안쪄”…진짜일까 (munhwa.com) https://www.munhwa.com/article/11642420?ref=naver
-- 부스트랩, 비건이펙트서 ‘베라펙트’로 리브랜딩…고 효능 스킨케어 시... (venturesquare.net) https://www.venturesquare.net/1141146/
-- 똑같이 5㎏ 뺐는데 단백질 손실은 2배… 다이어트 '이렇게' 하지 마세요 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61076
-- 같은 지중해식 식단인데 당뇨 발병률 31% 차이…무엇이 달랐나 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61074
-- 매일유업, 구내식당 '썬화이버 밥' 추적연구..LDL 콜레스테롤 23mg/dL 감소 (breaknews.com) http://www.breaknews.com/1265726
-- 교원 빨간펜, 온 가족 영양 쉐이크 '에브리 채움' 출시 (breaknews.com) http://www.breaknews.com/1265719

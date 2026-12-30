@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-30 12:08 (한국 시간)
+갱신: 2026-12-30 12:29 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 69건) · 많이 다룬 방향: 주의, 절약, 방법, 추천
+- **난방** (계절 살림, 기사 68건) · 많이 다룬 방향: 주의, 절약, 방법, 추천
 - **김장** (계절 살림, 기사 35건)
 - **보일러** (계절 살림, 기사 20건) · 많이 다룬 방향: 절약, 방법
 - **전기요금** (생활비·절약, 기사 18건) · 많이 다룬 방향: 절약
@@ -33,6 +33,10 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 청년농촌보금자리 임대주택 입주자 모집 (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=944829
+- 취·양수장 개선에 2027년 788억원…낙동강에 87% 집중 (energydaily.co.kr) https://www.energydaily.co.kr/news/articleView.html?idxno=206697
+- 기후부, 태양광 보급 전담조직 신설… 2030년 재생에너지 100GW 달성 지원 (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=92534
+- [Biz&Law] 위닉스, 美 헤파 성능 집단소송 합의… 보상금 최대 146억원 (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=734362
 - KCC, 사회공헌으로 소비자 접점 확대..오늘의집과 은평천사원 생활공간... (g-enews.com) https://www.g-enews.com/view.php?ud=202612301132266242aa6f4cdad_1
 - " 난방 비 부담 덜고 에너지 복지 높인다"… 문경시, 도시가스 보급률 62.... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2509829
 - KCC, 오늘의집과 은평천사원 아동 생활공간 개선 지원 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=20261230115530691567191f6c6e_12
@@ -49,7 +53,3 @@
 - "집콕엔 욕실 사용 빈번" 욕실로 옮겨간 가전 경쟁 (fnnews.com) https://www.fnnews.com/news/202612300740318210
 - “솜이불과 겨울 패드 같이 빨아도 될까?”…이불은 한 장씩 세탁 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=433608
 - 인천시 ‘환경보건 안심집’ 후원 기업 3곳으로 늘어…1억 1600만 원 기탁 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=925713
-- '청룡·백상' 휩쓴 '세계의 주인' 서수빈, 뮤지컬 ' 빨래 '로 첫 무대 도전 (joynews24.com) http://www.joynews24.com/view/9993468
-- 겨울만 되면 창문에 물이 줄줄… 제습기 사기 전에 바꿔야 할 건 따로 있... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187546
-- 홈플러스 전단채 피해자들, 김병주 불기소에 반발…항고장 제출 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026123011064206053
-- [산업계 동향] KCC·트리니티항공·삼표 (iminju.net) http://www.iminju.net/news/articleView.html?idxno=174846

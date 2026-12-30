@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-30 12:08 (한국 시간)
+갱신: 2026-12-30 12:29 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 88건) · 많이 다룬 방향: 에 좋은, 효능, 먹는 법
 - **독감** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 효능
@@ -18,6 +18,10 @@
 - **면역력** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 먹는 법
 
 ## 최근 24시간 건강 소식
+- 고 효능 스킨케어 수요 잡는다… 비건이펙트, '베라펙트'로 리브랜딩 (kr.aving.net) https://kr.aving.net/news/articleView.html?idxno=1818682
+- 2027년, 내 몸에 맞는 건강관리와 질병 예방 법 / 서울대병원 가정의학과... (aftertherain.kr) http://aftertherain.kr/sub/contents/view.php?seq=98708
+- 전북대 6개 연구기관과 학연 공동연구 성과 공유.. '13개 과제 성과 심포... (veritas-a.com) https://www.veritas-a.com/news/articleView.html?idxno=645558
+- 번아웃 아닌 ‘조기정신증’ … 2030女 10명 중 1명 ‘위험신호’ (munhwa.com) https://www.munhwa.com/article/11642332?ref=naver
 - 클린 뷰티에서 고 효능 스킨케어로... 비건이펙트, '베라펙트'로 새 출발 (meconomynews.com) https://www.meconomynews.com/news/articleView.html?idxno=205337
 - 식물성 식품 원료 검증과 제품화 지원의 차이 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=433635
 - 美 심혈관 질환 예방 지침 개정…위험평가 30세부터, 소아 선별검사도 포... (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=552324
@@ -44,7 +48,3 @@
 - 마크헬츠 "찰스리버와 혈관 유전자치료제 GLP 계약…내년 IND 신청" (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=337248
 - [기고문] 지친 한 해를 비우고, 건강 한 새해를 채우는 연말연시 건강 관... (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=146151
 - 임신 중 독감 , 약보다 치료 미루는 게 위험 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289421
-- 건보공단, 2028년도 환산지수 산출 및 개편 연구 착수 (akomnews.com) https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=69439
-- 태안군, AI·IoT 기반 어르신 건강 관리 '성과'…건강군 비율 24.5%p 상승 (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2459059
-- 태안군, ICT융합 방문 건강 관리 사업 마무리 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1202460
-- 독감 환자 4만7553명 분석…마황탕 처방과 입원 감소 연관 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03191446645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article

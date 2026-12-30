@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-30T12:08:39.948955+09:00",
+ "updated": "2026-12-30T12:29:07.438067+09:00",
  "car": [
   {
    "name": "현대차",
    "count": 57,
    "items": [
+    {
+     "title": "[Biz&Law] 현대차·기아, 美 검찰과 엔진 결함 8000만달러 합의",
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=734371",
+     "t": "2026-12-30T12:14:00+09:00",
+     "by": "the-biz.co.kr"
+    },
     {
      "title": "현대차·기아, 美서 엔진 결함 1000억 합의… “위법 확정 아냐”",
      "link": "https://www.munhwa.com/article/11642296?ref=naver",
@@ -28,12 +34,6 @@
      "link": "https://biz.sbs.co.kr/article_hub/20000355833?division=NAVER",
      "t": "2026-12-30T11:39:00+09:00",
      "by": "biz.sbs.co.kr"
-    },
-    {
-     "title": "기아, 반세기 만에 현대차 제치고 내수 승용차 1위 [2026 자동차 시장 결...",
-     "link": "https://biz.heraldcorp.com/article/10984016?ref=naver",
-     "t": "2026-12-30T11:35:00+09:00",
-     "by": "biz.heraldcorp.com"
     }
    ]
   },
@@ -41,6 +41,12 @@
    "name": "로봇",
    "count": 33,
    "items": [
+    {
+     "title": "드론·로봇으로 눈 돌린 고려아연… 복합동박에 주목하는 이유",
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=734364",
+     "t": "2026-12-30T12:18:00+09:00",
+     "by": "the-biz.co.kr"
+    },
     {
      "title": "순천시, '중국 AI·로봇 기업 협약'... 첨단산업 협력",
      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522495",
@@ -64,12 +70,6 @@
      "link": "https://www.ajunews.com/view/20261230110727611",
      "t": "2026-12-30T11:40:00+09:00",
      "by": "ajunews.com"
-    },
-    {
-     "title": "팀코어, CES 2027서 AI 자율주행 로봇 글로벌 시장 공략",
-     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284961",
-     "t": "2026-12-30T11:22:00+09:00",
-     "by": "businesskorea.co.kr"
     }
    ]
   },
@@ -111,8 +111,14 @@
   },
   {
    "name": "중고차",
-   "count": 26,
+   "count": 27,
    "items": [
+    {
+     "title": "연말 중고차 시세 하락세…테슬라·중국 전기차 희비",
+     "link": "https://www.metroseoul.co.kr/article/20261230500313",
+     "t": "2026-12-30T12:26:00+09:00",
+     "by": "metroseoul.co.kr"
+    },
     {
      "title": "롯데렌터카 T car, 올해 중고차 구매 1위는 '그랜저'… 신차 보다 40% 저렴",
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2036785",
@@ -136,12 +142,42 @@
      "link": "https://biz.heraldcorp.com/article/10983913?ref=naver",
      "t": "2026-12-30T11:07:00+09:00",
      "by": "biz.heraldcorp.com"
+    }
+   ]
+  },
+  {
+   "name": "전기차",
+   "count": 26,
+   "items": [
+    {
+     "title": "연말 중고차 시세 하락세…테슬라·중국 전기차 희비",
+     "link": "https://www.metroseoul.co.kr/article/20261230500313",
+     "t": "2026-12-30T12:26:00+09:00",
+     "by": "metroseoul.co.kr"
     },
     {
-     "title": "케이카 \"12월 중고차 시세 하락세 지속…전기차는 선방\"",
-     "link": "http://www.newsdream.kr/news/articleView.html?idxno=125401",
-     "t": "2026-12-30T11:06:00+09:00",
-     "by": "newsdream.kr"
+     "title": "전기차 멀티탭에 연결했더니… 충전 30분 만에 연기",
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=734358",
+     "t": "2026-12-30T12:16:00+09:00",
+     "by": "the-biz.co.kr"
+    },
+    {
+     "title": "전기차 늘어나는 아파트..건설사, 충전 전력 배분도 자동화",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2125206",
+     "t": "2026-12-30T11:52:00+09:00",
+     "by": "4th.kr"
+    },
+    {
+     "title": "전기차 충전기 방치하면 소유권 넘긴다…새해 보조금 '운영 책임' 강화",
+     "link": "https://www.electimes.com/news/articleView.html?idxno=376783",
+     "t": "2026-12-30T11:42:00+09:00",
+     "by": "electimes.com"
+    },
+    {
+     "title": "\" 전기차 휴대용 충전기 멀티탭 연결 금물\"…30분 만에 과열·연기",
+     "link": "https://news.tf.co.kr/read/economy/2407038.htm",
+     "t": "2026-12-30T11:15:00+09:00",
+     "by": "tf.co.kr"
     }
    ]
   },
@@ -178,42 +214,6 @@
      "link": "https://www.ziksir.com/news/articleView.html?idxno=159008",
      "t": "2026-12-30T11:18:00+09:00",
      "by": "ziksir.com"
-    }
-   ]
-  },
-  {
-   "name": "전기차",
-   "count": 24,
-   "items": [
-    {
-     "title": "전기차 늘어나는 아파트..건설사, 충전 전력 배분도 자동화",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2125206",
-     "t": "2026-12-30T11:52:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "전기차 충전기 방치하면 소유권 넘긴다…새해 보조금 '운영 책임' 강화",
-     "link": "https://www.electimes.com/news/articleView.html?idxno=376783",
-     "t": "2026-12-30T11:42:00+09:00",
-     "by": "electimes.com"
-    },
-    {
-     "title": "\" 전기차 휴대용 충전기 멀티탭 연결 금물\"…30분 만에 과열·연기",
-     "link": "https://news.tf.co.kr/read/economy/2407038.htm",
-     "t": "2026-12-30T11:15:00+09:00",
-     "by": "tf.co.kr"
-    },
-    {
-     "title": "[단독] 중국산 車에 날개 날아준 정부 … 올 1~9월 中 전기차 에 혈세 13...",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050098.html",
-     "t": "2026-12-30T11:14:00+09:00",
-     "by": "biz.newdaily.co.kr"
-    },
-    {
-     "title": "베트남, 내연기관車 줄고 전기차 판매 급증…3년 사이 순수EV 판매 6배 ...",
-     "link": "https://www.insidevina.com/news/articleView.html?idxno=44858",
-     "t": "2026-12-30T11:08:00+09:00",
-     "by": "insidevina.com"
     }
    ]
   }

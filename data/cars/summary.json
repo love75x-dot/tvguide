@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:08:40.623892+09:00",
+ "updated": "2026-12-31T04:08:45.074293+09:00",
  "hot": [
   {
    "name": "필랑트",
@@ -41,6 +41,17 @@
    "why": []
   },
   {
+   "name": "싼타페",
+   "count": 4,
+   "prev": 3,
+   "rise": -45,
+   "moto": false,
+   "why": [
+    "판매 1위",
+    "출시"
+   ]
+  },
+  {
    "name": "GV90",
    "count": 4,
    "prev": 1,
@@ -59,21 +70,10 @@
    "why": []
   },
   {
-   "name": "싼타페",
-   "count": 3,
-   "prev": 3,
-   "rise": -45,
-   "moto": false,
-   "why": [
-    "판매 1위",
-    "출시"
-   ]
-  },
-  {
    "name": "E클래스",
    "count": 2,
    "prev": 0,
-   "rise": null,
+   "rise": -39,
    "moto": false,
    "why": [
     "중고차 시세"
@@ -88,9 +88,9 @@
    "why": []
   },
   {
-   "name": "EV5",
+   "name": "쏘렌토",
    "count": 1,
-   "prev": 0,
+   "prev": 2,
    "rise": -28,
    "moto": false,
    "why": []

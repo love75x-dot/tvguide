@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-31 03:08 (한국 시간)
+갱신: 2026-12-31 04:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 87건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
 - **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 효능
@@ -18,6 +18,8 @@
 - **수면** (운동·생활, 기사 5건) · 많이 다룬 방향: 먹는 법, 부작용
 
 ## 최근 24시간 건강 소식
+- “식욕 조절 효과도”… 최화정이 꼭 구비한다는 ‘이 음식 ’, 뭘까? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123001901.html
+- “1년 만에 25kg 감량”… 53세 교장 선생님이 끊은 ‘최악의 음식’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123001844.html
 - 연말 모임 앞두고 미 전역 ‘4중 바이러스’ 비상 … 독감 감염 1,000만 ... (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=514246
 - “아침으로 먹으면 살 빠집니다”… 내과 의사 추천한 ‘최고의 메뉴’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123001864.html
 - 노화 늦추는 것, 과학적으로 가능한 일일까? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002560.html
@@ -46,5 +48,3 @@
 - "새해 해돋이 갈 때 꼭 챙기세요"… 저체온증 예방 하는 필수 보온템 5가... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71886
 - 건보공단, 2028년도 환산지수 산출·개편 연구 착수 및 '2025 건강검진 통... (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733886
 - 아누아, '배리어 리부트' 3종...베라펙트, 고 효능 스킨케어 브랜드 도약 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=793723
-- 곽상규 대가대 교수, 의료 빅데이터 연구 신뢰 높이는 평가 지침 제시 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=570034
-- 비만 치료제 노화도 늦추나…위고비, 심장 나이 최대 4년 낮췄다 (hankyung.com) https://www.hankyung.com/article/2026123022147

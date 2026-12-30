@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-31T03:08:40.623892+09:00",
+ "updated": "2026-12-31T04:08:45.074293+09:00",
  "all": [
   {
    "name": "해킹",
    "count": 39,
    "items": [
+    {
+     "title": "글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출 …최대 13만4천여 명...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210610",
+     "t": "2026-12-31T03:52:00+09:00",
+     "by": "dailysecu.com"
+    },
     {
      "title": "프랑스 총리, AI발 해킹 경고…\"전례 없는 사이버공격 물결\"",
      "link": "https://www.yna.co.kr/view/AKR20261231001500081?input=1195m",
@@ -28,19 +34,25 @@
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210609",
      "t": "2026-12-30T23:22:00+09:00",
      "by": "dailysecu.com"
-    },
-    {
-     "title": "AI 해킹 와이오밍 비상사태, 크리스마스에 개인정보 털렸다…주방위군...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856399",
-     "t": "2026-12-30T22:58:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },
   {
    "name": "유출",
-   "count": 32,
+   "count": 33,
    "items": [
+    {
+     "title": "AI 선두 '구글'도 뚫렸다… 제미나이 2종 코드 유출",
+     "link": "https://www.mt.co.kr/world/2026/12/31/2026123019123634550",
+     "t": "2026-12-31T04:00:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출 …최대 13만4천여 명...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210610",
+     "t": "2026-12-31T03:52:00+09:00",
+     "by": "dailysecu.com"
+    },
     {
      "title": "[긴급진단]AI 해킹 글로벌 금융권 비상… 개인정보 유출 700만명 넘어",
      "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089312",
@@ -58,18 +70,6 @@
      "link": "https://news.tf.co.kr/read/economy/2407377.htm",
      "t": "2026-12-30T19:49:00+09:00",
      "by": "tf.co.kr"
-    },
-    {
-     "title": "삼진제약, 업무서버 불법 접근 확인…개인정보 유출 우려 안내",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=425514",
-     "t": "2026-12-30T19:14:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "법무부, 출입국 홈페이지 전면 개편…개인정보 유출 후속 조치",
-     "link": "https://www.ajunews.com/view/20261230190532397",
-     "t": "2026-12-30T19:10:00+09:00",
-     "by": "ajunews.com"
     }
    ]
   },
@@ -183,8 +183,14 @@
   },
   {
    "name": "사이버",
-   "count": 13,
+   "count": 14,
    "items": [
+    {
+     "title": "프랑스 총리 \"AI 활용한 전례 없는 사이버 공격 물결 직면\"",
+     "link": "https://www.news1.kr/world/europe/6403809",
+     "t": "2026-12-31T03:56:00+09:00",
+     "by": "news1.kr"
+    },
     {
      "title": "인도중앙은행, 은행권에 24개 초과 AI 사이버 모의훈련 요구",
      "link": "https://www.g-enews.com/view.php?ud=2026123022260942088c1ed9d56c_1",
@@ -208,12 +214,6 @@
      "link": "https://www.goodkyung.com/news/articleView.html?idxno=295001",
      "t": "2026-12-30T18:02:00+09:00",
      "by": "goodkyung.com"
-    },
-    {
-     "title": "경북교육청 AI 악용 사이버 공격 대응 보안 체계 강화",
-     "link": "https://www.kbmaeil.com/article/20261230500379",
-     "t": "2026-12-30T17:36:00+09:00",
-     "by": "kbmaeil.com"
     }
    ]
   }

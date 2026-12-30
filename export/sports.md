@@ -1,11 +1,11 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-31 03:08 (한국 시간)
+갱신: 2026-12-31 04:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 130건) · 많이 다룬 방향: 이적·계약, 부상, 대표팀, 경기 결과
-- **손흥민** (축구, 기사 37건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀, 이적·계약
+- **K리그** (축구, 기사 131건) · 많이 다룬 방향: 이적·계약, 부상, 대표팀, 경기 결과
+- **손흥민** (축구, 기사 39건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **이정현** (농구, 기사 32건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **김민재** (축구, 기사 28건) · 많이 다룬 방향: 이적·계약, 대표팀
-- **이강인** (축구, 기사 25건) · 많이 다룬 방향: 이적·계약, 대표팀
+- **이강인** (축구, 기사 26건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **KLPGA** (골프, 기사 24건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **신유빈** (기타 종목, 기사 24건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
 - **김연경** (배구, 기사 16건) · 많이 다룬 방향: 대표팀
@@ -18,10 +18,10 @@
 - **KBL** (농구, 기사 7건) · 많이 다룬 방향: 경기 결과
 
 ## 지금 스포츠 이슈
-1. **K리그** (언론사 53곳)
+1. **K리그** (언론사 54곳)
+   - [오피셜] '충격' 파주FC, 클럽라이선스 취소→2027시즌 K리그 참가 자격... https://www.goal.com/kr/뉴스/a/bltc029143d768a7fb0
    - ‘임금 체불’ 파주, 내년 K리그 못 뛴다 https://www.kmib.co.kr/article/20261230502038
    - [IN PRESS] '선수단 임금 8억 4000만원 체불' 파주, K리그 라이선스 박탈... https://www.interfootball.co.kr/news/articleView.html?idxno=701827
-   - 8억 체불 파주, 1년 만에 프로 퇴출… K리그 사상 첫 라이선스 취소 https://www.nocutnews.co.kr/news/6629387?utm_source=naver&utm_medium=article&utm_campaign=20261231001033
 2. **한국전력** (언론사 23곳)
    - '구단 해체 낭설' 어수선한 OK저축은행 3연패…한국전력, 4연승 선두 굳... https://www.nocutnews.co.kr/news/6629386?utm_source=naver&utm_medium=article&utm_campaign=20261231000533
    - [SD 수원 인터뷰] ‘4연승 선두’ 한국전력 석진욱 감독, “웜업존의 B팀... https://sports.donga.com/sports/article/all/20261230/135294419/1
@@ -44,6 +44,12 @@
    - [442.live] '라이선스 박탈' 파주, K리그 서 영영 사라지나…연맹 "7일 이... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103046
 
 ## 최근 24시간 스포츠 소식
+- "못하면 열심히라도 하든지!" 최고참 임명옥의 유쾌한 '새해 일침'... 이... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/31/2026123101475715055
+- ‘1골 1도움’ 스완지 엄지성, ‘10-10’도 보인다… “스타맨” (sportsworldi.com) https://www.sportsworldi.com/newsView/20261230512515
+- 손흥민 , 토트넘 전격 컴백? "SON, 어떤 역할이라도 맡고 싶어 해"…"은퇴... (xportsnews.com) https://www.xportsnews.com/article/2233843
+- [오피셜] '충격' 파주FC, 클럽라이선스 취소→2027시즌 K리그 참가 자격... (goal.com) https://www.goal.com/kr/뉴스/a/bltc029143d768a7fb0
+- '굿바이 강인' 현실화 되나...이강인 '새 스승' 후보 공개! '아틀레티코... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123018390105182
+- 스완지 감독 '오피셜' 폭탄 발언, ' 손흥민 후계자' 엄지성 빅리그 진출... (sportschosun.com) https://www.sportschosun.com/football/2026-12-31/202612310100177430013161
 - 김민재 (30, 맨체스터 유나이티드) 韓 16호 프리미어리거 등극 꿈 아니다... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1758606
 - 여배우와 농구장서 만나더니...'결별설' 美 테니스 스타, 전 여친 비키니... (osen.co.kr) http://www.osen.co.kr/article/G1112930309
 - T1 , 패션 브랜드 OHTNYC와 협업 컬렉션 'STARBOUND' 출시…31일 더현대 서... (xportsnews.com) https://www.xportsnews.com/article/2233554
@@ -68,9 +74,3 @@
 - '40번 기성용 이렇게 인사드립니다'…계약 만료로 포항과 공식 결별 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856415
 - '맨유-아스날-첼시-토트넘 모두 김민재 소식에 좌절'…바이에른 뮌헨 재... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123100441684380
 - 예브쿠로프 러시아 국방부 차관, 타라소바 추모식 참석 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797268
-- 삼성 우승부터 1,200만 관중, 300억 계약까지...뜨거웠던 2026 프로야구 (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202612310101408173
-- "1위 도로공사·2위 GS와 우리 차이는 범실" 마나베 IBK 감독이 꺼낸 새... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/31/2026123019234017465
-- 왕옌청, 오타니와 격돌한다?…'대만 vs 일본 평가전' 소집 가능성 커졌... (xportsnews.com) https://www.xportsnews.com/article/2233763
-- 환희·눈물 그리고 과제…뜨거웠던 한국 스포츠 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH202612310054112of
-- ACLE 8강·극적 잔류 뒤에 감춰진 ‘빚나는 영광’ (sports.khan.co.kr) https://sports.khan.co.kr/article/202612310045006?pt=nv
-- 기성용, 포항과 1년 6개월 동행 마무리…"스틸야드 함성 가슴에 간직" (fnnews.com) https://www.fnnews.com/news/202612310041128435

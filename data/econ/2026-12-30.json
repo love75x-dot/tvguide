@@ -1,7 +1,745 @@
 {
  "date": "2026-12-30",
- "updated": "2026-12-30T20:10:56.133286+09:00",
+ "updated": "2026-12-30T20:45:25.686835+09:00",
  "articles": [
+  {
+   "title": "(R)'충남대·공주대 통합 또 좌초?'… 대학평의원회 재심의 부결",
+   "link": "https://www.tjb.co.kr/news05/bodo/view/id/107820",
+   "t": "2026-12-30T20:44:00+09:00",
+   "by": "tjb.co.kr",
+   "tags": [
+    "지원금·복지"
+   ],
+   "end": null
+  },
+  {
+   "title": "[월드 e 브리핑] 중국, 내년에도 내수 살리기…전기차·로봇 구매 지원...",
+   "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548883",
+   "t": "2026-12-30T20:44:00+09:00",
+   "by": "obsnews.co.kr",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "15년 만의 양산선…버스 절반 25분 연결",
+   "link": "https://news.knn.co.kr/news/article/196505",
+   "t": "2026-12-30T20:44:00+09:00",
+   "by": "knn.co.kr",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null
+  },
+  {
+   "title": "2027 정미년 새해맞이 명소는?",
+   "link": "https://news.knn.co.kr/news/article/196504",
+   "t": "2026-12-30T20:44:00+09:00",
+   "by": "knn.co.kr",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null
+  },
+  {
+   "title": "삼성전자 두고 엇갈린 외인·기관… 기관은 9,761억 원 샀다",
+   "link": "https://www.tokenpost.kr/news/economy/462436",
+   "t": "2026-12-30T20:42:00+09:00",
+   "by": "tokenpost.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "코스피 , 올해 22.9% 상승해 G20 1위…코스닥은 15.8% 하락",
+   "link": "https://www.press9.kr/news/articleView.html?idxno=91274",
+   "t": "2026-12-30T20:42:00+09:00",
+   "by": "press9.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "경주 아화역~북울산역 광역전철 국가철도망 계획 반영",
+   "link": "http://www.phmbc.co.kr/www/news/desk_news?idx=206149&mode=view",
+   "t": "2026-12-30T20:42:00+09:00",
+   "by": "phmbc.co.kr",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null
+  },
+  {
+   "title": "희귀질환 77개 산정특례 확대…내년부터 급여 진료비 7% 부담",
+   "link": "https://www.medipana.com/news/articleView.html?idxno=425530",
+   "t": "2026-12-30T20:42:00+09:00",
+   "by": "medipana.com",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "'9천' 찍었던 코스피 5177.8로 마감...연간 상승률 22.9%",
+   "link": "https://www.ytn.co.kr/_ln/0102_202612302041038852",
+   "t": "2026-12-30T20:41:00+09:00",
+   "by": "ytn.co.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "강릉시 민생안정 지원금 신청 률 95.4%, 미신청자 9천 명",
+   "link": "https://www.mbceg.co.kr/post/143472",
+   "t": "2026-12-30T20:40:00+09:00",
+   "by": "mbceg.co.kr",
+   "tags": [
+    "지원금·복지"
+   ],
+   "end": null
+  },
+  {
+   "title": "ETF 순자산 413조원…일평균 거래대금 4배 증가",
+   "link": "https://www.press9.kr/news/articleView.html?idxno=91278",
+   "t": "2026-12-30T20:40:00+09:00",
+   "by": "press9.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "정미년 새해, 갈등을 넘어 국정 안정과 국민 통합의 길로",
+   "link": "https://www.ksmnews.co.kr/news/view.php?idx=635514",
+   "t": "2026-12-30T20:40:00+09:00",
+   "by": "ksmnews.co.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "대전여상, 국가직 지역인재 9급 8명 합격…공기업·금융권도 진출",
+   "link": "https://www.newstnt.com/news/articleView.html?idxno=736517",
+   "t": "2026-12-30T20:40:00+09:00",
+   "by": "newstnt.com",
+   "tags": [
+    "세금·연금"
+   ],
+   "end": null
+  },
+  {
+   "title": "취임 100일 홍지선 국토부 장관 \"3기 신도시 적기 입주 총력…GTX 창릉역...",
+   "link": "https://www.etoday.co.kr/news/view/2667122",
+   "t": "2026-12-30T20:40:00+09:00",
+   "by": "etoday.co.kr",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "[경제전망대] 국가 곳간을 건드는 결정 신중해야",
+   "link": "https://www.kyeongin.com/article/1778038",
+   "t": "2026-12-30T20:38:00+09:00",
+   "by": "kyeongin.com",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "사천시, 2027년 정미년 새해 '시민 생활에 힘이 되는' 제도·시책 확대",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3797126",
+   "t": "2026-12-30T20:38:00+09:00",
+   "by": "gukjenews.com",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "상반기 급전찾는 서민 급증… 대부업 대출 잔액 8000억 ↑ [경제 레이더]",
+   "link": "https://www.segye.com/newsView/20261230515219?OutUrl=naver",
+   "t": "2026-12-30T20:37:00+09:00",
+   "by": "segye.com",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null
+  },
+  {
+   "title": "1년간 23% 상승, 고점 대비 43% 하락…서킷브레이커 11회[숫자로 본 2026...",
+   "link": "https://www.khan.co.kr/article/202612302037025",
+   "t": "2026-12-30T20:37:00+09:00",
+   "by": "khan.co.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "김정재, 국감 우수의원 2관왕…의정 성과 인정",
+   "link": "https://www.ksmnews.co.kr/news/view.php?idx=635519",
+   "t": "2026-12-30T20:36:00+09:00",
+   "by": "ksmnews.co.kr",
+   "tags": [
+    "부동산"
+   ],
+   "end": null
+  },
+  {
+   "title": "산업硏, 「K자형 산업·기업 양극화의 특징과 정책 방향」 보고서",
+   "link": "http://www.ifs.or.kr/bbs/board.php?bo_table=research&wr_id=11434",
+   "t": "2026-12-30T20:36:00+09:00",
+   "by": "ifs.or.kr",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null
+  },
+  {
+   "title": "은행은 성과급 잔치, 차주는 이자 부담…엇갈린 금융권 표정",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=333937",
+   "t": "2026-12-30T20:36:00+09:00",
+   "by": "thepublic.kr",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null
+  },
+  {
+   "title": "9천 찍었던 코스피 …5,170선으로 올해 증시 마침표",
+   "link": "http://www.yonhapnewstv.co.kr/news/MYH20261230203522eeA",
+   "t": "2026-12-30T20:36:00+09:00",
+   "by": "yonhapnewstv.co.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "LCK, '임금 체불' 디플러스 기아 참가권 매각 권한 확보",
+   "link": "https://www.yna.co.kr/view/AKR20261230176100017?input=1195m",
+   "t": "2026-12-30T20:36:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "북울산~부산 광역 전철 31일 개통…'3000원에 부산 간다'",
+   "link": "https://www.bzeronews.com/news/articleView.html?idxno=827496",
+   "t": "2026-12-30T20:34:00+09:00",
+   "by": "bzeronews.com",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "추미애 지사 “민생 지키고 교통망 넓히고… 북부엔 축산 클러스터”",
+   "link": "https://www.kyeongin.com/article/1778031",
+   "t": "2026-12-30T20:34:00+09:00",
+   "by": "kyeongin.com",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "추미애 지사, 신년사서 교통·주거·첨단산업 발전 강조…\"도민 소망 앞...",
+   "link": "http://www.econonews.co.kr/news/articleView.html?idxno=449504",
+   "t": "2026-12-30T20:34:00+09:00",
+   "by": "econonews.co.kr",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "‘9000피’ 찍었던 롤러 코스피 43.2% 하락 마감",
+   "link": "https://www.segye.com/newsView/20261230515447?OutUrl=naver",
+   "t": "2026-12-30T20:33:00+09:00",
+   "by": "segye.com",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "[인천권역 사회적기업 창업지원사업] 오페라를 향기로 경험하는 융복합...",
+   "link": "https://magazine.hankyung.com/job-joy/article/202612302162d",
+   "t": "2026-12-30T20:32:00+09:00",
+   "by": "magazine.hankyung.com",
+   "tags": [
+    "지원금·복지"
+   ],
+   "end": null
+  },
+  {
+   "title": "[인사] 경기도 광명시",
+   "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089288",
+   "t": "2026-12-30T20:32:00+09:00",
+   "by": "newsclaim.co.kr",
+   "tags": [
+    "부동산"
+   ],
+   "end": null
+  },
+  {
+   "title": "두 달째 ‘소비 한파’ 6년 전보다 매서워",
+   "link": "https://www.khan.co.kr/article/202612302032015",
+   "t": "2026-12-30T20:32:00+09:00",
+   "by": "khan.co.kr",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null
+  },
+  {
+   "title": "이상일 용인시장 경강선 배제 유감",
+   "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089289",
+   "t": "2026-12-30T20:32:00+09:00",
+   "by": "newsclaim.co.kr",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "‘세계유산’ 문턱 넘은 태릉CC···6800가구 급물살",
+   "link": "https://www.khan.co.kr/article/202612302032025",
+   "t": "2026-12-30T20:32:00+09:00",
+   "by": "khan.co.kr",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null
+  },
+  {
+   "title": "바닥 모르는 금값 추락… 골드뱅킹서 자금 ‘썰물’",
+   "link": "https://www.segye.com/newsView/20261230515445?OutUrl=naver",
+   "t": "2026-12-30T20:31:00+09:00",
+   "by": "segye.com",
+   "tags": [
+    "금리·물가",
+    "주식·환율"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "[인천권역 사회적기업 창업지원사업] 장애음 인식 AI 기반 말하기·듣기...",
+   "link": "https://magazine.hankyung.com/job-joy/article/202612302160d",
+   "t": "2026-12-30T20:30:00+09:00",
+   "by": "magazine.hankyung.com",
+   "tags": [
+    "지원금·복지"
+   ],
+   "end": null
+  },
+  {
+   "title": "30일 기업 주요 공시… SK하이닉스 9조3135억 장비·삼성SDI 1조821억 지분...",
+   "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089295",
+   "t": "2026-12-30T20:30:00+09:00",
+   "by": "newsclaim.co.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "[인도증시] 유가 하락 호재 반납하고 반락 마감…11년 만에 연간 하락 전...",
+   "link": "https://www.newspim.com/news/view/20261230001238",
+   "t": "2026-12-30T20:29:00+09:00",
+   "by": "newspim.com",
+   "tags": [
+    "금리·물가",
+    "주식·환율"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "\"이득은 없고 고통만 가중\"...태릉CC 주택 공급 발표에 '싸늘'",
+   "link": "https://www.ytn.co.kr/_ln/0115_202612302029023013",
+   "t": "2026-12-30T20:29:00+09:00",
+   "by": "ytn.co.kr",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null
+  },
+  {
+   "title": "국회 연금 특위, 빈손 종료… 국힘 \"청년 어깨에 하루 580억 빚\"",
+   "link": "https://www.hankookilbo.com/news/article/A2026123018410000160?did=NA",
+   "t": "2026-12-30T20:28:00+09:00",
+   "by": "hankookilbo.com",
+   "tags": [
+    "세금·연금"
+   ],
+   "end": null
+  },
+  {
+   "title": "글래스노드, 과거 폭락 7차례 중 6차례서 3개월 안에 저점 깨졌다며 재...",
+   "link": "https://www.wikitree.co.kr/articles/1187818",
+   "t": "2026-12-30T20:26:00+09:00",
+   "by": "wikitree.co.kr",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null
+  },
+  {
+   "title": "李대통령, 누리꾼 비판에 직접 등판…“소득세 찔끔 감면? 2.6조원”",
+   "link": "https://www.munhwa.com/article/11642403?ref=naver",
+   "t": "2026-12-30T20:26:00+09:00",
+   "by": "munhwa.com",
+   "tags": [
+    "금리·물가",
+    "세금·연금",
+    "월급·생활경제"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "충북 철도 신규 4개 사업 13조 312억, 국가 철도 망 반영",
+   "link": "https://www.globalepic.co.kr/view.php?ud=202612302024156991edd302bd6f_29",
+   "t": "2026-12-30T20:26:00+09:00",
+   "by": "globalepic.co.kr",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "'임금 체불' 파주FC, 라이선스 취소‥내년 K리그2 참가 불가",
+   "link": "https://imnews.imbc.com/news/2026/sports/article/10004308_36946.html",
+   "t": "2026-12-30T20:25:00+09:00",
+   "by": "imnews.imbc.com",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "[앵커리포트] 구천피 환호 끝...종가 고점 대비 -43%",
+   "link": "http://www.yonhapnewstv.co.kr/news/MYH20261230202358pO8",
+   "t": "2026-12-30T20:24:00+09:00",
+   "by": "yonhapnewstv.co.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "충남도, 국가철도망 에 5개 노선 반영…19조 6943억 원 규모",
+   "link": "https://www.newstnt.com/news/articleView.html?idxno=736513",
+   "t": "2026-12-30T20:24:00+09:00",
+   "by": "newstnt.com",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "내일 '제야의 종' 타종 행사...버스· 지하철 새벽 연장 운행",
+   "link": "http://www.yonhapnewstv.co.kr/news/MYH20261230202246SLS",
+   "t": "2026-12-30T20:23:00+09:00",
+   "by": "yonhapnewstv.co.kr",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null
+  },
+  {
+   "title": "[조희대 탄핵] 탄핵소추단 '투트랙' 간담회…국회 \"격려금 2억 추가\", 서...",
+   "link": "https://www.polinews.co.kr/news/articleView.html?idxno=752004",
+   "t": "2026-12-30T20:23:00+09:00",
+   "by": "polinews.co.kr",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "[2026 ETF 결산] 순자산 413조·하루 거래 21조...자본시장 판도 바꾼 ETF",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519420",
+   "t": "2026-12-30T20:22:00+09:00",
+   "by": "pinpointnews.co.kr",
+   "tags": [
+    "부동산",
+    "주식·환율"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "영국 주택 가격 3년 만에 하락… \"주택담보대출 금리 상승과 소비심리 ...",
+   "link": "https://www.newspim.com/news/view/20261230001237",
+   "t": "2026-12-30T20:22:00+09:00",
+   "by": "newspim.com",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "[왕초보무역] 첫 수출 환희가 역마진으로 바뀌는 순간… ‘계약 구조’...",
+   "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=6&item=&no=102979",
+   "t": "2026-12-30T20:20:00+09:00",
+   "by": "weeklytrade.co.kr",
+   "tags": [
+    "월급·생활경제",
+    "주식·환율"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "홍지선 국토부 장관 “3기 신도시 최단기 착공모델 적극 활용해야”",
+   "link": "http://www.segyebiz.com/newsView/20261230517626?OutUrl=naver",
+   "t": "2026-12-30T20:20:00+09:00",
+   "by": "segyebiz.com",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "동해선 광역 전철, 태화강역서 북울산역까지 연장… 31일 운행 시작",
+   "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331888",
+   "t": "2026-12-30T20:20:00+09:00",
+   "by": "pointdaily.co.kr",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "[패트롤] 광명시-김포시-부천시-시흥시-안양시",
+   "link": "https://www.ekn.kr/web/view.php?key=20261230023009787",
+   "t": "2026-12-30T20:20:00+09:00",
+   "by": "ekn.kr",
+   "tags": [
+    "교통·개발",
+    "월급·생활경제"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "천안 문성동 순환형 공공임대주택 22호 짓는다",
+   "link": "http://www.cctimes.kr/news/articleView.html?idxno=944942",
+   "t": "2026-12-30T20:20:00+09:00",
+   "by": "cctimes.kr",
+   "tags": [
+    "부동산 호재"
+   ],
+   "end": null
+  },
+  {
+   "title": "건보공단, 2028년도 건강보험 수가 산출체계 개편 연구 착수",
+   "link": "https://www.lawissue.co.kr/view.php?ud=202612301949562904f34b3b3f63_12",
+   "t": "2026-12-30T20:20:00+09:00",
+   "by": "lawissue.co.kr",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "교도소서 일한 피보호감호자 \" 최저임금 달라\"…재판소원 전원재판부행",
+   "link": "https://news.tf.co.kr/read/life/2407375.htm",
+   "t": "2026-12-30T20:20:00+09:00",
+   "by": "tf.co.kr",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "(주)호진인베스트, ‘2026 대한민국 고객감동&혁신경영 브랜드대상’ 수...",
+   "link": "https://www.kbsm.net/news/view.php?idx=548221",
+   "t": "2026-12-30T20:18:00+09:00",
+   "by": "kbsm.net",
+   "tags": [
+    "경제 이슈",
+    "주식·환율"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "가는 해 놔주고 丁未年 희망으로 맞이하자",
+   "link": "http://www.cctimes.kr/news/articleView.html?idxno=944915",
+   "t": "2026-12-30T20:18:00+09:00",
+   "by": "cctimes.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "충북 철도 사업 8건 국가계획 반영",
+   "link": "http://www.cctimes.kr/news/articleView.html?idxno=944918",
+   "t": "2026-12-30T20:18:00+09:00",
+   "by": "cctimes.kr",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "추미애 경기도지사, 2027년 도민 행복에 방점...교통·주거·산업 대전환...",
+   "link": "https://www.ajunews.com/view/20261230200814460",
+   "t": "2026-12-30T20:18:00+09:00",
+   "by": "ajunews.com",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "\"오송역 기능 훼손 … KTX 세종역 신설 반대\"",
+   "link": "http://www.cctimes.kr/news/articleView.html?idxno=944917",
+   "t": "2026-12-30T20:18:00+09:00",
+   "by": "cctimes.kr",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "유럽 주식시장 올해 상승세…Stoxx 600 12%, FTSE 100 11% ↑",
+   "link": "https://www.newsis.com/view/NISX20261230_0003930236",
+   "t": "2026-12-30T20:17:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "추미애, “철도망 반영 시작으로 도민 삶에 직접 변화 만들어내자”",
+   "link": "http://www.beyondpost.co.kr/view.php?ud=2026123020061999114c878f8fa1_30",
+   "t": "2026-12-30T20:16:00+09:00",
+   "by": "beyondpost.co.kr",
+   "tags": [
+    "교통·개발",
+    "부동산"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "시진핑 31일 신년사 발표…2027년 중국 경제·외교 향방 주목",
+   "link": "https://www.newspim.com/news/view/20261230001236",
+   "t": "2026-12-30T20:16:00+09:00",
+   "by": "newspim.com",
+   "tags": [
+    "부동산"
+   ],
+   "end": null
+  },
+  {
+   "title": "충남대, 공주대 통합 대학평의원회 문턱서 또 좌절(종합)",
+   "link": "https://www.newsis.com/view/NISX20261230_0003930246",
+   "t": "2026-12-30T20:15:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "지원금·복지"
+   ],
+   "end": null
+  },
+  {
+   "title": "[간추린 단신] 3분기 충북 지역내총생산 전국 1위…역대 최고 성장률 외",
+   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752292&ref=A",
+   "t": "2026-12-30T20:15:00+09:00",
+   "by": "kbs.co.kr",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null
+  },
+  {
+   "title": "맥쿼리인프라, 잠실 돔구장·전시장에 8000억 투자",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900034",
+   "t": "2026-12-30T20:14:00+09:00",
+   "by": "hansbiz.co.kr",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null
+  },
+  {
+   "title": "조원태 “과거로 돌아가도 아시아나 인수, 대한항공이 유일한 적임자”",
+   "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050404.html",
+   "t": "2026-12-30T20:14:00+09:00",
+   "by": "biz.newdaily.co.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "똑같은 1억원…25세와 60세, 주식 비중도 같아야 할까",
+   "link": "https://biz.heraldcorp.com/article/10984670?ref=naver",
+   "t": "2026-12-30T20:13:00+09:00",
+   "by": "biz.heraldcorp.com",
+   "tags": [
+    "금리·물가",
+    "월급·생활경제",
+    "주식·환율"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "울진, 고속도로·동서횡단 철도 국가계획 반영…교통 거점 도약",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3797100",
+   "t": "2026-12-30T20:12:00+09:00",
+   "by": "gukjenews.com",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "“더 오래 일하는데 수입은 되레 줄어”…‘탈출형 창업자’ 되지 않으...",
+   "link": "https://www.mk.co.kr/article/12246479",
+   "t": "2026-12-30T20:12:00+09:00",
+   "by": "mk.co.kr",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
   {
    "title": "종합병원·의원 심층진료, 중환자실 재활치료 등 환자에게 필요한 의료서비스 강화 추진",
    "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796098&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
@@ -21,7 +759,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "활동기한 만료 D-1…합의점 못 찾은 연금 구조개혁",
@@ -44,7 +783,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[2026 증시 결산] 코스피 5177로 마침표...G20 상승률 1위 이면에 가려진...",
@@ -54,7 +794,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "5년째 반성문 쓰는 증권사…센터장도 “참으로 곤혹스러운 증시”",
@@ -64,7 +805,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[단독] 한남뉴타운, 신분당선 보광역 지켰다...조합 갈등 봉합",
@@ -74,7 +816,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "이 대통령, 과표 조정 감세 2조6000억원…나라살림에도 큰돈",
@@ -84,7 +827,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "파주는 퇴출, 광주는 해체설…위기의 K리그 '시도민 구단'",
@@ -94,7 +838,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "집값은 주춤, 전셋값은 상승…2027년 서울 부동산은?",
@@ -104,7 +849,8 @@
    "tags": [
     "부동산"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[2026 경기 10대 뉴스] 호황과 위기 교차… 격변의 한 해 마침표",
@@ -114,7 +860,8 @@
    "tags": [
     "부동산"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[세상을 보며] 일일반출록 - 차상호 (정치부장)",
@@ -135,7 +882,8 @@
    "tags": [
     "부동산 호재"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "“주식계좌만 봐도 웃음났는데” 9천피 누린 개미들…결국 피눈물 엔딩",
@@ -145,7 +893,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "4천 출발해 9천 찍고 5천 마무리…되짚어본 '롤러 코스피 '",
@@ -155,7 +904,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "AI 패권전쟁이 키운 ‘킹달러·킹위안’…세계 경제 뒤흔든다",
@@ -212,7 +962,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "세계유산평가 완료…태릉 내년 2월 개발 확정",
@@ -222,7 +973,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "'프루자클라'·'텍베일리', 1월 1일부터 건강보험 급여 적용",
@@ -232,7 +984,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "쿠바 폭탄 떨어지자 美 차기 대선에 불…루비오의 ‘대권 승부수’",
@@ -242,7 +995,8 @@
    "tags": [
     "경제 이슈"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "5천 겨우 넘겨 마감한 2026 증시…4천에서 9천으로, 다시 5천으로",
@@ -252,7 +1006,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "오화경 저축은행중앙회장 “새해 서민금융 공급 여력 늘릴 것” [신년사...",
@@ -262,7 +1017,8 @@
    "tags": [
     "부동산"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "올해 10대 기후재난 피해 1,363억 달러…미국 폭풍·유럽 폭염 최악",
@@ -272,7 +1028,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "김한종 군수 \"뼈아픈 실패 딛고 청렴·민생 쇄신으로 증명할 것\"",
@@ -282,7 +1039,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "이천IC 정체 숨통 트인다…영동선 고담·대월 하이패스IC 상행선 개통",
@@ -292,7 +1050,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[간추린 단신] 전남광주 5개 사업 제5차 국가 철도 망 반영 외",
@@ -326,7 +1085,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "양산도시 철도 개통…부산 1·2호선 잇는 새 교통축 열렸다",
@@ -359,7 +1119,8 @@
    "tags": [
     "부동산 호재"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "추미애 \"경기도 제안 노선 29개 반영\"…국가 철도 망 체감 변화 강조",
@@ -380,7 +1141,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[이슈5] 유아용 침대에 '전동 흔들림' 기능이…결국 리콜 外",
@@ -390,7 +1152,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "추경호 대구시, 간부 68명 인사 단행…'경제 대개조' 실행체제 구축",
@@ -400,7 +1163,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[사설]양극화 해소 급한데 이어지는 감세 기조, 원칙이 뭔가",
@@ -445,7 +1209,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[네트워크 현장] 목포시, 내년부터 공영버스 노선 일부 조정 외",
@@ -455,7 +1220,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "김명식 진천군수 “성장의 결실을 군민 삶으로…새로운 도약 준비”",
@@ -465,7 +1231,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "'보호감호' 노동에 최저임금 적용?...헌재, 재판소원 심리",
@@ -475,7 +1242,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "코스피 , 마지막 거래일 1.16% 하락…5천177.80 마감·연간 22.9% 상승",
@@ -485,7 +1253,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "인쇄업계, 용지값 담합 피해 회복 위해 2억원 기금 조성",
@@ -495,7 +1264,8 @@
    "tags": [
     "세금·연금"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[여기는 진주] 국토부, ‘사천 우주항공선’ 등 국가철도망 사업 고시 ...",
@@ -505,7 +1275,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "충북도, 고속 철도 세종연결선 국가계획 반영 반발",
@@ -560,7 +1331,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "‘9천피’ 찍었던 코스피 , 5177.8로 올해 마감… 삼성전자·SK하이닉스도...",
@@ -594,7 +1366,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "올해 ETF 순자산 413조원 돌파…글로벌 성장률 2배",
@@ -638,7 +1411,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "“조선·기계 호조에 내년 동남권 경제 2.7% 성장”",
@@ -659,7 +1433,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "진보당 경남도당 \"대동발 연쇄도산 위기…정부·경남도 나서야\"",
@@ -669,7 +1444,8 @@
    "tags": [
     "지원금·복지"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[주식마감] '이차전지 소재 사업 경쟁력 강화 기대'에 강원에너지 상한...",
@@ -679,7 +1455,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "이달희 의원, 국감 우수의원 선정…지역의료 살리고 국민 노후자금 지킨...",
@@ -689,7 +1466,8 @@
    "tags": [
     "세금·연금"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[올댓차이나] 홍콩 증시, 中 정책 기대에 이틀째 상승 마감…H주 1.12%↑",
@@ -699,7 +1477,8 @@
    "tags": [
     "부동산"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "ETF 순자산 413조·거래대금 4배…평균수익률 0.34%",
@@ -721,7 +1500,8 @@
    "tags": [
     "부동산"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "'분양 청탁' 임대아파트 뇌물로 받은 전 공무원 기소",
@@ -731,7 +1511,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "충남대·공주대 통합 무산 위기…“심각한 재정 위기 우려”",
@@ -741,7 +1522,8 @@
    "tags": [
     "지원금·복지"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "자산 24조 쿠바 군부 기업집단 '가에사', 美 압박에 외화 가뭄",
@@ -751,7 +1533,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[코인시황] 비트코인, 4만8000달러선 회복…\"폭등의 시대 저무나\"",
@@ -772,7 +1555,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "코스피 22.9%↑ 상승률 G20 1위…AI·반도체가 이끌었다",
@@ -782,7 +1566,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "SK하이닉스 네덜란드 회사에서 반도체 생산장비 도입, 9조3천억 원 규모",
@@ -792,7 +1577,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "홍지선 국토장관, 취임 100일 현장 행보…주거·교통· 철도 현장 3곳 점...",
@@ -813,7 +1599,8 @@
    "tags": [
     "경제 이슈"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "대동발 연쇄 경영위기 막아라…대구시, 500억 긴급 특별보증 투입",
@@ -823,7 +1610,8 @@
    "tags": [
     "지원금·복지"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[신년사] 남인순 국회부의장 \"2027년 민생경제 회복 최우선\"",
@@ -868,7 +1656,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[인도 특징주] 2년 연속 '매도' 나선 外人...\"2027년에도 유입 지속 기대...",
@@ -878,7 +1667,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[2026 대구·경북 10대 뉴스]공공기관 이전·국립의대 유치한 TK, 성장동...",
@@ -923,7 +1713,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "해 넘긴 특별법 ‘우주항공 수도’ 사천 흔들",
@@ -933,7 +1724,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "경남 4개 노선, 국가철도망 구축 확정",
@@ -965,7 +1757,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "산은, 첨단·지역산업에 6조원 공급…중기 금리 최대 1.4%p 우대",
@@ -975,7 +1768,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "박완수 지사, 평화통일 기반 조성 유공자 포상·격려",
@@ -995,7 +1789,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "\"체불 해결 우선\" 외쳤지만…K리그 퇴출 파주, 구단 존폐 '빨간불'",
@@ -1005,7 +1800,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "아쉬움 가득했던 병오년…도약 위한 발판으로",
@@ -1015,7 +1811,8 @@
    "tags": [
     "경제 이슈"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[여기는 원주] 상동광산 선광장 24시간 가동…텅스텐 공급 확대 외",
@@ -1025,7 +1822,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "소득세 ‘찔끔 감세’ 지적에 발끈한 정부…“5년간 13조원 감세”",
@@ -1035,7 +1833,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "9000 찍었던 코스피 , 6개월 만에 반토막",
@@ -1045,7 +1844,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "BTS 제치고…올해 부산 최대 핫 이슈 는 ‘부캉이 열풍’",
@@ -1078,7 +1878,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[마켓H] 삼성·SK 웃을 때 HD현대 울었다…시총 43조 증발",
@@ -1088,7 +1889,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "시흥도시공사, 헬스비 공제자료 자동 전송",
@@ -1121,7 +1923,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "남동구, 퇴원 의료 급여 수급권자 지역 정착 지원 강화",
@@ -1131,7 +1934,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "프로연맹, ‘임금 체불’ 파주 프런티어FC에 철퇴! 라이선스 취소 결정",
@@ -1141,7 +1945,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "양산선 개통…부산~양산 20분 시대 열린다",
@@ -1161,7 +1966,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "경남도, 2026년 도정 성과 발표… 철도 ·산업·복지 성과 확대",
@@ -1204,7 +2010,8 @@
    "tags": [
     "지원금·복지"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "5억 빌라, 33억 됐다…재개발 고수가 찍은 ‘서울 빌라’ 19곳",
@@ -1226,7 +2033,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "경기도교육청, 2027년 생활임금 1만 2,990원 확정…130원 인상",
@@ -1271,7 +2079,8 @@
    "tags": [
     "세금·연금"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "김원기 의정부시장, 2027년 시정 청사진 공개… 광역철도 확충·자족도시...",
@@ -1292,7 +2101,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "‘임금 체불’ 파주FC 프로 라이선스 취소…1년 만에 K리그2 퇴출",
@@ -1302,7 +2112,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[같이 경제 ] 생산·투자 ‘기대’, 소비는 ‘한파’…명암 뚜렷",
@@ -1323,7 +2134,8 @@
    "tags": [
     "금리·물가"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "단종레·외국인 차익거래가 키운 ETF 시장…거래대금 2.9배 급증",
@@ -1333,7 +2145,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "집 팔지도 않았는데 2억 내라고?…'재초환' 고지서 진짜 날아왔다",
@@ -1343,7 +2156,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "올해 경남 일터서 6일마다 1명이 퇴근하지 못했다",
@@ -1353,7 +2167,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[식판 경제 학 후식편-식판에 담긴 영감] ① 식판 초대석",
@@ -1374,7 +2189,8 @@
    "tags": [
     "세금·연금"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "메모리 생산 대응 속도…SK하이닉스, 2년간 9.3조원 ASML 'DUV 확보'",
@@ -1775,6 +2591,16 @@
    ],
    "end": null,
    "gov": false
+  },
+  {
+   "title": "국민연금 , 기금운용 전문가 20명 공개모집",
+   "link": "https://sjbnews.com/news/news.php?number=896840",
+   "t": "2026-12-30T19:02:00+09:00",
+   "by": "sjbnews.com",
+   "tags": [
+    "세금·연금"
+   ],
+   "end": null
   },
   {
    "title": "전북 이전 공공기관 15곳 맞춤 지원 잰걸음",
@@ -2652,7 +3478,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "보신각 '제야의 종' 타종 행사…내일 종로 일대 등 교통통제",
@@ -3595,6 +4422,16 @@
    ],
    "end": null,
    "gov": false
+  },
+  {
+   "title": "고성군, 2027년 상반기 정기인사 단행",
+   "link": "http://www.gndomin.com/news/articleView.html?idxno=503194",
+   "t": "2026-12-30T18:23:00+09:00",
+   "by": "gndomin.com",
+   "tags": [
+    "부동산 호재"
+   ],
+   "end": null
   },
   {
    "title": "사설-공공기관 2차 이전계획 원점에서 재검토를",
@@ -7052,7 +7889,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "경기 광주 철도사업 3건, 이제는 선택과 집중",
@@ -7442,6 +8280,16 @@
    ],
    "end": null,
    "gov": false
+  },
+  {
+   "title": "5차 국가철도망에 GTX D·E·KTX 연장 확정",
+   "link": "https://www.kyeongin.com/article/1777987",
+   "t": "2026-12-30T17:28:00+09:00",
+   "by": "kyeongin.com",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null
   },
   {
    "title": "한국은행 세종 이전 '입법·행정 투트랙'…강준현·조상호 공조",
@@ -10043,787 +10891,6 @@
    ],
    "end": null,
    "gov": false
-  },
-  {
-   "title": "LH, 고양창릉 S-2블록 1057호 입주자 모집…지분적립형 284호 공급",
-   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796917",
-   "t": "2026-12-30T16:56:00+09:00",
-   "by": "gukjenews.com",
-   "tags": [
-    "교통·개발"
-   ],
-   "end": null
-  },
-  {
-   "title": "초대 공소청장 후보에 이정현…李대통령, 공석 1년6개월만 지명",
-   "link": "https://www.segye.com/newsView/20261230515337?OutUrl=naver",
-   "t": "2026-12-30T16:56:00+09:00",
-   "by": "segye.com",
-   "tags": [
-    "교통·개발"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "충남도, 제5차 국가 철도 망 구축계획에 5개 노선 19조 6,943억 원 반영 확...",
-   "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522604",
-   "t": "2026-12-30T16:56:00+09:00",
-   "by": "newsworker.co.kr",
-   "tags": [
-    "교통·개발"
-   ],
-   "end": null
-  },
-  {
-   "title": "해남군, 올해 AI·에너지 산업 성장 기반 확충에 매진",
-   "link": "https://www.m-i.kr/news/articleView.html?idxno=2036996",
-   "t": "2026-12-30T16:56:00+09:00",
-   "by": "m-i.kr",
-   "tags": [
-    "교통·개발"
-   ],
-   "end": null
-  },
-  {
-   "title": "\"부풀린 인건비 5192억 원, 누가 알고 결정했나?\" 건보공단 이사장 등 2...",
-   "link": "http://www.newsmp.com/news/articleView.html?idxno=260246",
-   "t": "2026-12-30T16:56:00+09:00",
-   "by": "newsmp.com",
-   "tags": [
-    "월급·생활경제"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "큐로셀 '림카토' 보험 급여 적용 후 첫 환자 투여 완료",
-   "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892529",
-   "t": "2026-12-30T16:56:00+09:00",
-   "by": "getnews.co.kr",
-   "tags": [
-    "월급·생활경제"
-   ],
-   "end": null
-  },
-  {
-   "title": "삼성전자, 2027년형 '오디세이' 게이밍 모니터 6종 공개…LG유플러스, '천...",
-   "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=207383",
-   "t": "2026-12-30T16:56:00+09:00",
-   "by": "sisaon.co.kr",
-   "tags": [
-    "월급·생활경제"
-   ],
-   "end": null
-  },
-  {
-   "title": "[공식발표] '임금 체불' 파주, 2027시즌 K리그 참가 자격 박탈…'직원 횡...",
-   "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701795",
-   "t": "2026-12-30T16:55:00+09:00",
-   "by": "interfootball.co.kr",
-   "tags": [
-    "월급·생활경제"
-   ],
-   "end": null
-  },
-  {
-   "title": "[2026 결산] 같은 경북 안에서도 바다와 산, 공단과 농촌이 마주한 현실...",
-   "link": "http://www.breaknews.com/1265558",
-   "t": "2026-12-30T16:54:00+09:00",
-   "by": "breaknews.com",
-   "tags": [
-    "교통·개발",
-    "월급·생활경제",
-    "지원금·복지"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "영암군, 지역경제·물가관리 등 3개 분야서 재정 인센티브 1억5600만원 확...",
-   "link": "https://www.thepowernews.co.kr/view.php?ud=202612301630421722caa2b7671d_7",
-   "t": "2026-12-30T16:54:00+09:00",
-   "by": "thepowernews.co.kr",
-   "tags": [
-    "금리·물가",
-    "월급·생활경제",
-    "지원금·복지"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "충남대 통합 신청 서 제출안, 대학평의원회 문턱서 또 좌절",
-   "link": "https://www.newsis.com/view/NISX20261230_0003929995",
-   "t": "2026-12-30T16:54:00+09:00",
-   "by": "newsis.com",
-   "tags": [
-    "지원금·복지"
-   ],
-   "end": null
-  },
-  {
-   "title": "추미애 지사, 민생사수예산 한 푼도 꼼꼼히...\"도민 삶의 변화 만들어야...",
-   "link": "https://www.ajunews.com/view/20261230163435775",
-   "t": "2026-12-30T16:54:00+09:00",
-   "by": "ajunews.com",
-   "tags": [
-    "교통·개발",
-    "부동산"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "[2027 신년사] 오화경 저축은행중앙회장이 꺼내든 '차등 규제·조달 다변...",
-   "link": "https://www.fetv.co.kr/news/articleView.html?idxno=316224",
-   "t": "2026-12-30T16:54:00+09:00",
-   "by": "fetv.co.kr",
-   "tags": [
-    "부동산"
-   ],
-   "end": null
-  },
-  {
-   "title": "\"의심에도 편견이 있었다\"…신영증권 애널리스트 17명의 반성",
-   "link": "https://www.asiatime.co.kr/article/20261230500437",
-   "t": "2026-12-30T16:54:00+09:00",
-   "by": "asiatime.co.kr",
-   "tags": [
-    "금리·물가",
-    "주식·환율"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "[코인시황] 비트코인 4만8000달러선 '주춤'…새해 축포 쏠까",
-   "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908652",
-   "t": "2026-12-30T16:54:00+09:00",
-   "by": "newsworks.co.kr",
-   "tags": [
-    "금리·물가"
-   ],
-   "end": null
-  },
-  {
-   "title": "서희건설, 이번에는 남양주 재건축 시공권 포기....득일까 실일까?",
-   "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83542",
-   "t": "2026-12-30T16:54:00+09:00",
-   "by": "newsfc.co.kr",
-   "tags": [
-    "금리·물가",
-    "부동산 호재"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "'스텔스 증세' 손본다…직장인 세 부담 덜까",
-   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1202644",
-   "t": "2026-12-30T16:54:00+09:00",
-   "by": "ggilbo.com",
-   "tags": [
-    "금리·물가",
-    "세금·연금",
-    "월급·생활경제"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "'절세 바구니' IRP·연금저축·ISA… 노후 수익률 1%P 더 높여주는 비법",
-   "link": "https://www.mk.co.kr/article/12246182",
-   "t": "2026-12-30T16:54:00+09:00",
-   "by": "mk.co.kr",
-   "tags": [
-    "금리·물가"
-   ],
-   "end": null
-  },
-  {
-   "title": "[오늘의 주목주] '노사 갈등 해소 기대감' 삼성바이오로직스 주가 8%대 ...",
-   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455641",
-   "t": "2026-12-30T16:54:00+09:00",
-   "by": "businesspost.co.kr",
-   "tags": [
-    "주식·환율"
-   ],
-   "end": null
-  },
-  {
-   "title": "배당락 이겨낸 코스피 , 5200선 회복…'저가 매수' 유입",
-   "link": "https://www.asiatime.co.kr/article/20261230500439",
-   "t": "2026-12-30T16:54:00+09:00",
-   "by": "asiatime.co.kr",
-   "tags": [
-    "주식·환율"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "“비행기표 또 오르려나”…SAF 의무화에 항공업계, 고민커지는 이유",
-   "link": "https://www.mk.co.kr/article/12246184",
-   "t": "2026-12-30T16:54:00+09:00",
-   "by": "mk.co.kr",
-   "tags": [
-    "주식·환율"
-   ],
-   "end": null
-  },
-  {
-   "title": "2조6천억 감세, 면세 노동자 684만 명은 0원",
-   "link": "https://newscham.net/130370/",
-   "t": "2026-12-30T16:54:00+09:00",
-   "by": "newscham.net",
-   "tags": [
-    "교통·개발",
-    "세금·연금",
-    "월급·생활경제",
-    "정부 정책"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "인천시, 민선 9기 100대 시정과제 및 공약 204개 최종 확정",
-   "link": "http://www.breaknews.com/1265556",
-   "t": "2026-12-30T16:54:00+09:00",
-   "by": "breaknews.com",
-   "tags": [
-    "교통·개발"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "추미애 \" 철도 29개 노선 반영, 교통혁명 시작… 도민 삶 바꾸겠다\"",
-   "link": "https://gg.newdaily.co.kr/site/data/html/2026/12/30/2026123050311.html",
-   "t": "2026-12-30T16:54:00+09:00",
-   "by": "gg.newdaily.co.kr",
-   "tags": [
-    "교통·개발"
-   ],
-   "end": null
-  },
-  {
-   "title": "설 기차표 1월 7일부터 예매... 무표 승차 땐 운임 3배",
-   "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929822",
-   "t": "2026-12-30T16:54:00+09:00",
-   "by": "chungnamilbo.co.kr",
-   "tags": [
-    "교통·개발"
-   ],
-   "end": null
-  },
-  {
-   "title": "금융권, AI 위험관리도 공시…생물다양성까지 확대",
-   "link": "http://www.4th.kr/news/articleView.html?idxno=2125251",
-   "t": "2026-12-30T16:54:00+09:00",
-   "by": "4th.kr",
-   "tags": [
-    "경제 이슈",
-    "교통·개발",
-    "부동산 호재"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "당진~청주 고속도로 인주~염치 31일 개통 ..경부·서부내륙 직통 연결",
-   "link": "https://www.idjnews.kr/news/articleView.html?idxno=305012",
-   "t": "2026-12-30T16:54:00+09:00",
-   "by": "idjnews.kr",
-   "tags": [
-    "교통·개발"
-   ],
-   "end": null
-  },
-  {
-   "title": "천안 문성동에 공공임대주택 22호 짓는다",
-   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1202645",
-   "t": "2026-12-30T16:54:00+09:00",
-   "by": "ggilbo.com",
-   "tags": [
-    "부동산 호재"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "경원선 연천~백마고지 전철화 확정…접경지역 발전 기대",
-   "link": "https://www.seoul.co.kr/news/publicnews/2026/12/30/20261230500225?wlog_tag3=naver",
-   "t": "2026-12-30T16:54:00+09:00",
-   "by": "seoul.co.kr",
-   "tags": [
-    "부동산 호재"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "신약 개발 '웃음 ' 약가 인하 '울상'…희비 교차한 K제약·바이오 [2026 결...",
-   "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=207385",
-   "t": "2026-12-30T16:54:00+09:00",
-   "by": "sisaon.co.kr",
-   "tags": [
-    "월급·생활경제"
-   ],
-   "end": null
-  },
-  {
-   "title": "강유정 문체부 장관 \"DK 임금체불, 전수조사 하겠다\"",
-   "link": "https://www.insight.co.kr/news/588056",
-   "t": "2026-12-30T16:54:00+09:00",
-   "by": "insight.co.kr",
-   "tags": [
-    "월급·생활경제"
-   ],
-   "end": null
-  },
-  {
-   "title": "김민수·박동원·엄지성, 12월 넷째 주 체육계 주요 관심 인물",
-   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899979",
-   "t": "2026-12-30T16:54:00+09:00",
-   "by": "hansbiz.co.kr",
-   "tags": [
-    "경제 이슈"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "조원태 회장 \"과거로 돌아가도 아시아나 인수…통합 시너지·항공우주에...",
-   "link": "https://news.tf.co.kr/read/economy/2407291.htm",
-   "t": "2026-12-30T16:53:00+09:00",
-   "by": "tf.co.kr",
-   "tags": [
-    "주식·환율"
-   ],
-   "end": null
-  },
-  {
-   "title": "대한체육회 노조, 충북 이전 계획에 반발…“더 이상의 일방통행은 NO”",
-   "link": "https://sports.donga.com/sports/article/all/20261230/135292175/1",
-   "t": "2026-12-30T16:53:00+09:00",
-   "by": "sports.donga.com",
-   "tags": [
-    "정부 정책"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "2026년 충청권 10대 뉴스",
-   "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2459240",
-   "t": "2026-12-30T16:52:00+09:00",
-   "by": "ccdailynews.com",
-   "tags": [
-    "교통·개발",
-    "지원금·복지"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "'연매출 4조 돌파' 축배 들자 신세계百에 날라든 주주서한 [이슈파이팅...",
-   "link": "https://news.mtn.co.kr/article/2026123016464313633",
-   "t": "2026-12-30T16:52:00+09:00",
-   "by": "mtn.co.kr",
-   "tags": [
-    "경제 이슈",
-    "부동산"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "[신년사] 오화경 저축은행중앙회장, \"새로운 성장 기반 마련…시장 신뢰...",
-   "link": "http://www.bizwnews.com/news/articleView.html?idxno=157049",
-   "t": "2026-12-30T16:52:00+09:00",
-   "by": "bizwnews.com",
-   "tags": [
-    "부동산"
-   ],
-   "end": null
-  },
-  {
-   "title": "2026년 전국 10대 뉴스",
-   "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2459248",
-   "t": "2026-12-30T16:52:00+09:00",
-   "by": "ccdailynews.com",
-   "tags": [
-    "금리·물가"
-   ],
-   "end": null
-  },
-  {
-   "title": "김상욱 시장, 국토부 2차관에 'KTX-이음 울산 추가 정차' 등 건의",
-   "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298746&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-   "t": "2026-12-30T16:52:00+09:00",
-   "by": "ohmynews.com",
-   "tags": [
-    "교통·개발"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "광주미래차모빌리티진흥원장에 정광복 자율주행기술 개발 혁신사업단장",
-   "link": "https://www.thepowernews.co.kr/view.php?ud=202612301622536213caa2b7671d_7",
-   "t": "2026-12-30T16:52:00+09:00",
-   "by": "thepowernews.co.kr",
-   "tags": [
-    "교통·개발"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "사천시, 사천우주항공선 제5차 국가 철도 망 계획 최종 반영",
-   "link": "https://www.metroseoul.co.kr/article/20261230501035",
-   "t": "2026-12-30T16:52:00+09:00",
-   "by": "metroseoul.co.kr",
-   "tags": [
-    "교통·개발"
-   ],
-   "end": null
-  },
-  {
-   "title": "2026년 대구경북 정치권 관통한 네 글자 ‘TK패싱’",
-   "link": "https://www.kbmaeil.com/article/20261230500695",
-   "t": "2026-12-30T16:52:00+09:00",
-   "by": "kbmaeil.com",
-   "tags": [
-    "교통·개발"
-   ],
-   "end": null
-  },
-  {
-   "title": "강남 대청마을 1구역, 신통기획 재개발 서울시 심의 앞둬",
-   "link": "https://www.globalepic.co.kr/view.php?ud=20261230164856907837600e7ec7_29",
-   "t": "2026-12-30T16:52:00+09:00",
-   "by": "globalepic.co.kr",
-   "tags": [
-    "부동산 호재"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "천안시, 문성동 도시재생 사업 정부 공모 추가 선정",
-   "link": "https://www.news1.kr/local/daejeon-chungnam/6403504",
-   "t": "2026-12-30T16:52:00+09:00",
-   "by": "news1.kr",
-   "tags": [
-    "부동산 호재"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "[더뮤지컬] <인트라 무로스> 트라우마 성벽을 허무는 연극의 재현",
-   "link": "https://ch.yes24.com/Article/View/83456",
-   "t": "2026-12-30T16:52:00+09:00",
-   "by": "ch.yes24.com",
-   "tags": [
-    "월급·생활경제"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "계룡시, 2026년 지방물가 안정관리 평가 A등급 선정",
-   "link": "http://www.gocj.net/news/articleView.html?idxno=155885",
-   "t": "2026-12-30T16:52:00+09:00",
-   "by": "gocj.net",
-   "tags": [
-    "월급·생활경제"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "울산 환경뉴스 1위, '내와리 산업 폐기물 불법매립 행정대집행'",
-   "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298750&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-   "t": "2026-12-30T16:52:00+09:00",
-   "by": "ohmynews.com",
-   "tags": [
-    "경제 이슈"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "대한체육회 노조, 충북 이전 추진 반발…\"더 이상의 일방통행은 안 돼\"",
-   "link": "https://www.ajunews.com/view/20261230165024871",
-   "t": "2026-12-30T16:52:00+09:00",
-   "by": "ajunews.com",
-   "tags": [
-    "정부 정책"
-   ],
-   "end": null
-  },
-  {
-   "title": "충북범도민비대위, 세종연결선 국가철도망 반영 규탄",
-   "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2459220",
-   "t": "2026-12-30T16:52:00+09:00",
-   "by": "ccdailynews.com",
-   "tags": [
-    "정부 정책"
-   ],
-   "end": null
-  },
-  {
-   "title": "'연매출 4조 돌파' 축배 들자 신세계百에 날아든 주주서한 [ 이슈 파이팅...",
-   "link": "https://news.mtn.co.kr/article/2026123016464313633",
-   "t": "2026-12-30T16:52:00+09:00",
-   "by": "mtn.co.kr",
-   "tags": [
-    "경제 이슈"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "충남대·공주대 통합 또 좌초?… 대학평의원회 재심의 부결",
-   "link": "https://www.munhwa.com/article/11642377?ref=naver",
-   "t": "2026-12-30T16:51:00+09:00",
-   "by": "munhwa.com",
-   "tags": [
-    "지원금·복지"
-   ],
-   "end": null
-  },
-  {
-   "title": "[인사] 공정거래위원회 외",
-   "link": "https://www.hankookilbo.com/news/article/A2026123016410005339?did=NA",
-   "t": "2026-12-30T16:51:00+09:00",
-   "by": "hankookilbo.com",
-   "tags": [
-    "부동산"
-   ],
-   "end": null
-  },
-  {
-   "title": "충남대·국립공주대 통합 사실상 무산…충남대 대평의 재심의서 또 '부...",
-   "link": "https://www.ajunews.com/view/20261230164734846",
-   "t": "2026-12-30T16:50:00+09:00",
-   "by": "ajunews.com",
-   "tags": [
-    "지원금·복지"
-   ],
-   "end": null
-  },
-  {
-   "title": "대구시, 대동·대동모빌리티 회생 여파 협력사에 500억 특별보증",
-   "link": "https://www.dkilbo.com/news/articleView.html?idxno=566421",
-   "t": "2026-12-30T16:50:00+09:00",
-   "by": "dkilbo.com",
-   "tags": [
-    "지원금·복지"
-   ],
-   "end": null
-  },
-  {
-   "title": "영주시, 2027년 1월부터 산후조리비 지원 확대…최대 150만 원",
-   "link": "https://www.dkilbo.com/news/articleView.html?idxno=566500",
-   "t": "2026-12-30T16:50:00+09:00",
-   "by": "dkilbo.com",
-   "tags": [
-    "지원금·복지"
-   ],
-   "end": null
-  },
-  {
-   "title": "농어민 지방세 감면 2029년까지 연장…임이자 의원 발의 내용 국회 통과",
-   "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096141",
-   "t": "2026-12-30T16:50:00+09:00",
-   "by": "kyongbuk.co.kr",
-   "tags": [
-    "부동산"
-   ],
-   "end": null
-  },
-  {
-   "title": "전남광주 어음부도율 '롤러코스터'…왜?",
-   "link": "https://www.namdonews.com/news/articleView.html?idxno=933547",
-   "t": "2026-12-30T16:50:00+09:00",
-   "by": "namdonews.com",
-   "tags": [
-    "금리·물가"
-   ],
-   "end": null
-  },
-  {
-   "title": "구미시, 2027년 중소기업 1900억 원 통큰 융자 지원…창업기업 우대 확대",
-   "link": "https://www.dkilbo.com/news/articleView.html?idxno=566425",
-   "t": "2026-12-30T16:50:00+09:00",
-   "by": "dkilbo.com",
-   "tags": [
-    "금리·물가"
-   ],
-   "end": null
-  },
-  {
-   "title": "[WIKI ENERGY] 효성중공업, 초고압 변압기 수출 랠리·북미 AI 전력망 특...",
-   "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197196",
-   "t": "2026-12-30T16:50:00+09:00",
-   "by": "wikileaks-kr.org",
-   "tags": [
-    "주식·환율"
-   ],
-   "end": null
-  },
-  {
-   "title": "중소기업48.8% 내년 수출 올해 대비 '변화 없을 것' 예상",
-   "link": "https://www.dkilbo.com/news/articleView.html?idxno=566429",
-   "t": "2026-12-30T16:50:00+09:00",
-   "by": "dkilbo.com",
-   "tags": [
-    "주식·환율"
-   ],
-   "end": null
-  },
-  {
-   "title": "전주~서울 시외버스 국민연금 공단 경유…혁신도시 수도권 접근성 개선",
-   "link": "https://www.betanews.net/article/view/beta202612300101",
-   "t": "2026-12-30T16:50:00+09:00",
-   "by": "betanews.net",
-   "tags": [
-    "세금·연금"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "국민연금 , 한 달 새 기금 73조 또 줄었다…1664조→1591조",
-   "link": "https://www.newsis.com/view/NISX20261230_0003929992",
-   "t": "2026-12-30T16:50:00+09:00",
-   "by": "newsis.com",
-   "tags": [
-    "세금·연금"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "구리시, 6호선 연장· GTX -E 확정…수도권 동북부 사통팔달 철도 중심도시...",
-   "link": "https://www.kukinews.com/article/view/kuk202612300178?mtm_campaign=naver",
-   "t": "2026-12-30T16:50:00+09:00",
-   "by": "kukinews.com",
-   "tags": [
-    "교통·개발"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "교통망 확충·정비사업 맞물린 서울 동북권…아파트 거래 비중 37% 달해",
-   "link": "https://www.lawissue.co.kr/view.php?ud=20261230164803952867191f6c6e_12",
-   "t": "2026-12-30T16:50:00+09:00",
-   "by": "lawissue.co.kr",
-   "tags": [
-    "교통·개발"
-   ],
-   "end": null
-  },
-  {
-   "title": "신한은행, 잠실 마이스 5조원 금융주선…민자사업 역대 최대",
-   "link": "https://www.newsis.com/view/NISX20261230_0003930002",
-   "t": "2026-12-30T16:50:00+09:00",
-   "by": "newsis.com",
-   "tags": [
-    "교통·개발"
-   ],
-   "end": null
-  },
-  {
-   "title": "[송·신년사] 황인호 대전 동구청장, 민선 9기 49개 공약 실천... 주민 체...",
-   "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=522608",
-   "t": "2026-12-30T16:50:00+09:00",
-   "by": "newsworker.co.kr",
-   "tags": [
-    "부동산 호재"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "李, 소득세 과표 ‘찔끔 인상’ 비판에 “2.6조원 감세…작은 돈 아냐”",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=04628086645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "t": "2026-12-30T16:50:00+09:00",
-   "by": "edaily.co.kr",
-   "tags": [
-    "월급·생활경제"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "[ 이슈 플러스] NHN·네이버 이어 카카오까지…클라우드 3사 다 털렸다",
-   "link": "https://news.dealsitetv.com/articles/180743",
-   "t": "2026-12-30T16:50:00+09:00",
-   "by": "dealsitetv.com",
-   "tags": [
-    "경제 이슈"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "강릉아산병원 상급병원 지정 탈락, 강릉 보선 쟁점 부상…정부 지원 유...",
-   "link": "https://www.kukinews.com/article/view/kuk202612300179?mtm_campaign=naver",
-   "t": "2026-12-30T16:50:00+09:00",
-   "by": "kukinews.com",
-   "tags": [
-    "정부 정책"
-   ],
-   "end": null
-  },
-  {
-   "title": "경남교육청, '교육과정·공간 활용 우수학교' 6곳 첫 인증",
-   "link": "https://www.newspim.com/news/view/20261230001121",
-   "t": "2026-12-30T16:48:00+09:00",
-   "by": "newspim.com",
-   "tags": [
-    "지원금·복지"
-   ],
-   "end": null
-  },
-  {
-   "title": "[2026 경제 10대 뉴스] 반도체 성과 빛났지만…'K-양극화' 그늘 짙어져",
-   "link": "https://www.cnbizm.com/news/articleView.html?idxno=326432",
-   "t": "2026-12-30T16:48:00+09:00",
-   "by": "cnbizm.com",
-   "tags": [
-    "금리·물가",
-    "부동산",
-    "주식·환율"
-   ],
-   "end": null,
-   "gov": false
-  },
-  {
-   "title": "반도체 열풍에 9672조원 오갔는데… 연말 코스피는 '거래 가뭄'",
-   "link": "https://www.mt.co.kr/stock/2026/12/30/2026123014062765822",
-   "t": "2026-12-30T16:48:00+09:00",
-   "by": "mt.co.kr",
-   "tags": [
-    "금리·물가"
-   ],
-   "end": null
-  },
-  {
-   "title": "국고채 금리 대체로 하락…외인 선물 매수 영향(종합)",
-   "link": "https://www.yna.co.kr/view/AKR20261230148551008?input=1195m",
-   "t": "2026-12-30T16:48:00+09:00",
-   "by": "yna.co.kr",
-   "tags": [
-    "금리·물가"
-   ],
-   "end": null
   }
  ]
 }

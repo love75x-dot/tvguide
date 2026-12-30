@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-30 20:10 (한국 시간)
+갱신: 2026-12-30 20:45 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 87건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
 - **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 효능
@@ -18,6 +18,8 @@
 - **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 한국철강협회, 철강업 현장 위험요인 다룬 안전교육 영상 11편 제작 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612302032368222204ead0791_12
+- 김정은, 트럼프엔 " 좋은 감정"...트럼프 '화염과 분노' 언급 (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612302022501256
 - 건보공단, ‘2025 건강검진 통계연보’ 발간…일반검진 수검률 75.2% (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612301941551963f34b3b3f63_12
 - 대구한의대, 지역 강소기업 ㈜에이팜 건강 과 맞손 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=635399
 - "같은 단백질인데 결과는 딴판"… 대사증후군 키운 '이 음식 ' (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72028
@@ -46,5 +48,3 @@
 - 부스트랩, '비건이펙트'를 '베라펙트'로…고 효능 화장품 공략 (kpinews.kr) https://www.kpinews.kr/newsView/1065601815659556
 - 동네의원 만성질환 관리 통합…한의원 50곳서 어르신 건강 관리 시범사업 (whosaeng.com) http://www.whosaeng.com/176615
 - 일반 카메라로 유방암 재활 효과 잡았다 (news1.kr) https://www.news1.kr/bio/welfare-medical/6403623
-- 가설 세우고 연구설계·실험까지 스스로…‘AI 과학자’ 2035년 개발 (sedaily.com) https://www.sedaily.com/article/20132812?ref=naver
-- 고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article

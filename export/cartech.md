@@ -1,27 +1,27 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-30 20:10 (한국 시간)
+갱신: 2026-12-30 20:45 (한국 시간)
 ## 지금 자동차 이슈
-1. **전기차** (언론사 31곳)
+1. **전기차** (언론사 32곳)
+   - [월드 e 브리핑] 중국, 내년에도 내수 살리기… 전기차 ·로봇 구매 지원... https://www.obsnews.co.kr/news/articleView.html?idxno=1548883
    - 美 전기차 시장 반등 시동…현대차·기아, 재도약 기회 잡을까 https://www.edaily.co.kr/News/Read?newsId=05002006645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
    - " 전기차 휴대용 충전기, 멀티탭에 꽂지 마세요"… 낡은 멀티탭서 30분 만... https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050374.html
-   - 르노 수출 절반 채운 스웨덴 전기차 `폴스타`…내년엔 '부산산' 국내 출... https://www.gpkorea.com/news/articleView.html?idxno=150100
-2. **로봇** (언론사 30곳)
+2. **로봇** (언론사 31곳)
+   - [월드 e 브리핑] 중국, 내년에도 내수 살리기… 전기차 ·로봇 구매 지원... https://www.obsnews.co.kr/news/articleView.html?idxno=1548883
    - 로보틱스 코인 7.53% 급락…비트텐서 8%대 하락에 AI·로봇 테마 흔들 https://www.pinpointnews.co.kr/news/articleView.html?idxno=519414
    - [초점] 2027년 화두는 '피지컬 AI'…삼성·SK·현대차·LG, 로봇·인프라... https://www.newsian.co.kr/news/articleView.html?idxno=104173
-   - 스마트 물류·로봇 부품 진출…동남권 기업 4곳, 사업재편 승인 https://www.busan.com/view/busan/view.php?code=2026123017475628369
 3. **자율주행** (언론사 24곳)
    - [미리보는 CES 2027] 미래차 기술 상용화 경쟁… 자율주행 넘어 맞춤형 모... https://www.ajunews.com/view/20261230150235364
    - 광주미래차모빌리티진흥원장에 정광복 자율주행 기술개발혁신사업단장 https://www.thepowernews.co.kr/view.php?ud=202612301622536213caa2b7671d_7
    - 미중 자율주행 의 질주와 뒤처져가는 대한민국 https://www.ulsanpress.net/news/articleView.html?idxno=590103
-4. **현대차** (언론사 25곳)
+4. **현대차** (언론사 24곳)
    - 현대차·기아, 미국 '엔진결함' 1,065억원 합의 https://www.hankookilbo.com/news/article/A2026123018080000488?did=NA
    - 美 전기차 시장 반등 시동…현대차·기아, 재도약 기회 잡을까 https://www.edaily.co.kr/News/Read?newsId=05002006645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
    - 보조금 수혜·CATL과 배터리 협업… 中서 다시 뛰는 현대차 https://www.asiatoday.co.kr/kn/view.php?key=20261231010012117
 5. **투자** (언론사 17곳)
+   - 내년도 ‘보릿고개’ 철강·석화…해결책은 투자·감축 https://www.khan.co.kr/article/202612302032005
    - 100억 투자도 소용없었다… 성장보다 생존이 어려워진 K-스타트업, 셈법... http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/30/2026123080154.html
    - 중국 AI 기업, 순천 콘텐츠 산업에 투자 의향…스마트도시 협력 확대 https://www.betanews.net/article/view/beta202612300087
-   - 충주시, 9개 기업에서 6,145억 원 투자 끌어내며 400여 개 일자리 창출 ... http://www.breaknews.com/1265585
-6. **중고차** (언론사 15곳)
+6. **중고차** (언론사 14곳)
    - [車산업 HOT 뉴스] 연말 비수기·연식 변경 앞둔 중고차 시세 하락세 지... http://www.bizwnews.com/news/articleView.html?idxno=157036
    - 2026년 중고차 인기 조합, '검정 그랜저 가솔린' https://www.econovill.com/news/articleView.html?idxno=762942
    - 신차 보다 40% 저렴… 롯데렌터카 T car, '생애주기 중고차' 뚜렷 https://www.newsmap.co.kr/news/articleView.html?idxno=7549
@@ -60,13 +60,13 @@
    - [사설] 총 든 AI 해킹 , 낡은 방패로는 못 막아 https://www.knnews.co.kr/news/articleView.php?idxno=1558797
    - AI에 뚫릴라… 경남 공공기관 해킹 주의보 https://www.knnews.co.kr/news/articleView.php?idxno=1558778
 2. **유출** (언론사 49곳)
+   - AI가 AI를 뚫었다…제미나이 코드 유출 에 빅테크들 ‘비상’ https://www.khan.co.kr/article/202612302037005
    - 방미통위, '연계정보 1323만건 유출' 티빙에 과태료 1125만원 https://news.tf.co.kr/read/economy/2407377.htm
    - 삼진제약, 업무서버 불법 접근 확인…개인정보 유출 우려 안내 https://www.medipana.com/news/articleView.html?idxno=425514
-   - 법무부, 출입국 홈페이지 전면 개편…개인정보 유출 후속 조치 https://www.ajunews.com/view/20261230190532397
-3. **보안** (언론사 28곳)
+3. **보안** (언론사 29곳)
+   - 고려대 오학주 교수, 아마존 연구상 수상…AI 보안 패치 검증 연구 https://www.lawissue.co.kr/view.php?ud=20261230201132288204ead0791_12
    - 한미·녹십자 이어 삼진제약도 해킹 …제약업계 보안 비상 https://www.medipana.com/news/articleView.html?idxno=425515
    - 페이퍼컷 인쇄관리 서버서 취약점 연계 공격 확인… 보안 결함 7건 긴급... https://www.dailysecu.com/news/articleView.html?idxno=210608
-   - AI 해킹 시대, 보안 솔루션 도입 우선 순위는?… https://www.dailysecu.com/news/articleView.html?idxno=210606
 4. **카카오 게임** (언론사 14곳)
    - 카카오 게임 즈 '오딘Q', 판타지 영화급 3부작으로 흥행 예열 https://www.gamevu.co.kr/news/articleView.html?idxno=63629
    - 카카오 게임 즈, 신작 MMO ‘오딘Q’ 실사 영상 공개…3부작 예고 https://byline.network/?p=9004111222633993
@@ -81,6 +81,10 @@
    - 바른정보기술, '공공기관 출입자 정보 관리 시스템' 조달청 혁신제품 지... https://www.mt.co.kr/industry/2026/12/30/2026123012450597132
 
 ## 최근 자동차·오토바이 소식
+- [월드 e 브리핑] 중국, 내년에도 내수 살리기… 전기차 ·로봇 구매 지원... (obsnews.co.kr) https://www.obsnews.co.kr/news/articleView.html?idxno=1548883
+- 中 자동차 수출, 무역장벽에 발목…"내년 증가율 10% 안팎" (yna.co.kr) https://www.yna.co.kr/view/AKR20261230176700083?input=1195m
+- [CAR 브리프] KGM ㆍ롯데렌탈ㆍ케이카ㆍ에스오에스랩ㆍEVSISㆍ한성자동차... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612302012257660449
+- 내년도 ‘보릿고개’ 철강·석화…해결책은 투자·감축 (khan.co.kr) https://www.khan.co.kr/article/202612302032005
 - 100억 투자도 소용없었다… 성장보다 생존이 어려워진 K-스타트업, 셈법... (digitalchosun.dizzo.com) http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/30/2026123080154.html
 - 추경호 대구시, 간부 68명 인사 단행…'경제 대개조' 실행체제 구축 (inews24.com) http://www.inews24.com/view/9993698
 - 정명근 화성시장 송년사…"올 한 해 화성에 가장 잘 어울리는 말은 '드... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797047
@@ -97,29 +101,25 @@
 - 동남권 기업 4곳 사업재편 승인받아 (busan.com) https://www.busan.com/view/busan/view.php?code=2026123018154847473
 - 현대車 등 아시아車 빅3, 美서 '디트로이트 빅3' 첫 추월 (fnnews.com) https://www.fnnews.com/news/202612301817295682
 - 정광복, 광주미래차모빌리티진흥원장 선임 (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=933574
-- 정명근 화성특례시장 "2026년 화성에 가장 잘 어울리는 말은 '드디어'"…... (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=574369
-- 뉴스경남 선정 2026 대한민국 10대 뉴스 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=593749
-- 오천피에 웃고 오천피에 울고…10년 같았던 1년 [핫클립] (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752049&ref=A
-- [車산업 HOT 뉴스] 연말 비수기·연식 변경 앞둔 중고차 시세 하락세 지... (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=157036
 
 ## 최근 IT 소식
+- 한컴 자회사 청리움, 가평에 18홀 골프장 조성…2029년 착공 추진 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612302038061284204ead0791_12
+- [해보니] 직접 플레이 해 골랐다…기자 픽 2026 모바일 게임 7선 (sisafocus.co.kr) http://www.sisafocus.co.kr/news/articleView.html?idxno=369699
+- 채널코퍼레이션, 개인용 AI 에이전트 ‘모모’로 기업 상담 연계 확대 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612302037187529204ead0791_12
+- 사천시, 2027년 정미년 새해 '시민 생활에 힘이 되는' 제도·시책 확대 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797126
+- AI가 AI를 뚫었다…제미나이 코드 유출 에 빅테크들 ‘비상’ (khan.co.kr) https://www.khan.co.kr/article/202612302037005
+- 충북 '역대급' 성장 기반 다져…민생 회복은 한계 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6629369?utm_source=naver&utm_medium=article&utm_campaign=20261230202231
+- [2026 ETF 결산] 순자산 413조·하루 거래 21조...자본시장 판도 바꾼 ETF (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519420
+- 고려대 오학주 교수, 아마존 연구상 수상…AI 보안 패치 검증 연구 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=20261230201132288204ead0791_12
 - 코인베이스, 솔라나 입금 자동 중단 장치 도입…8,750만 달러 털린 뒤 취... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187815
 - [기고]글로벌 AI 시대, ‘모두의 AI ’가 필요한 이유 (khan.co.kr) https://www.khan.co.kr/article/202612302004015
 - AI 등장에 누구나 해킹 우려…기준 마련 시급 (obsnews.co.kr) https://www.obsnews.co.kr/news/articleView.html?idxno=1548863
 - [사설] 총 든 AI 해킹 , 낡은 방패로는 못 막아 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1558797
 - AI발 사이버 위협에 금융권 비상…유럽·파키스탄 은행 서비스 중단 (mt.co.kr) https://www.mt.co.kr/world/2026/12/30/2026123019505867821
+- AI 해킹당하기 전에 접속부터 막았다…세계 금융권 비상 (mt.co.kr) https://www.mt.co.kr/world/2026/12/30/2026123019505867821
 - 방미통위, '연계정보 1323만건 유출' 티빙에 과태료 1125만원 (tf.co.kr) https://news.tf.co.kr/read/economy/2407377.htm
 - ‘부산대 맞춤법 검사기’ 유료구독 추진 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261231.22004010042
 - 같은 민원 3회 반복 땐 상담종료…AI에 사과·공감 금지 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261231.22004010020
 - 여덟 머리 뱀이 삼킨 태양을 되찾아라! 수묵화풍 액션 '노 웨이 백: 더 ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229842
 - '리니지'와 '아이온'으로 웃은 엔씨, 2027년엔 신작 10종으로 글로벌 시... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229784
 - [주식마감] '이차전지 소재 사업 경쟁력 강화 기대'에 강원에너지 상한... (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1202648
-- 제논, 개인용 AI 에이전트 베타 서비스 공개…내년 2월 정식 출시 (etnews.com) https://www.etnews.com/20261230000463
-- 포티투마루, 병무청 등 6개 공공기관 AX 지원…구독형 반복 매출 확대 (etnews.com) https://www.etnews.com/20261230000464
-- [알파분석] 2027년, AI 는 빚을 갚고 비트코인은 가치를 증명해야 한다 (tokenpost.kr) https://www.tokenpost.kr/news/insights/462401
-- AI에 뚫릴라… 경남 공공기관 해킹 주의보 (knnews.co.kr) https://www.knnews.co.kr/news/articleView.php?idxno=1558778
-- 한미·녹십자 이어 삼진제약도 해킹 …제약업계 보안 비상 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425515
-- K-방산에 병역인력 힘 보탠다… 방산업체 신청 인원 전원 배정 (goodmorningcc.com) https://www.goodmorningcc.com/news/articleView.html?idxno=458621
-- 삼진제약, 업무서버 불법 접근 확인…개인정보 유출 우려 안내 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425514
-- 하나은행 인니법인서 14억 비정상 이체 … 해외법인까지 번진 해킹 공포 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050397.html
-- 하나은행 인니법인서 14억 비정상 이체 … 해외법인 해킹 가능성 조사 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050397.html

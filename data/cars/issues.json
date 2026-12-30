@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-30T20:10:56.133286+09:00",
+ "updated": "2026-12-30T20:45:25.686835+09:00",
  "car": [
   {
    "name": "전기차",
-   "count": 31,
+   "count": 32,
    "items": [
+    {
+     "title": "[월드 e 브리핑] 중국, 내년에도 내수 살리기… 전기차 ·로봇 구매 지원...",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548883",
+     "t": "2026-12-30T20:44:00+09:00",
+     "by": "obsnews.co.kr"
+    },
     {
      "title": "美 전기차 시장 반등 시동…현대차·기아, 재도약 기회 잡을까",
      "link": "https://www.edaily.co.kr/News/Read?newsId=05002006645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
@@ -28,19 +34,19 @@
      "link": "http://www.paxetv.com/news/articleView.html?idxno=290646",
      "t": "2026-12-30T17:08:00+09:00",
      "by": "paxetv.com"
-    },
-    {
-     "title": "[사실은 이렇습니다] (설명) 정부는 국내 전기차 산업생태계의 경쟁력을...",
-     "link": "https://www.korea.kr/briefing/actuallyView.do?newsId=148979051&call_from=naver_news",
-     "t": "2026-12-30T17:00:00+09:00",
-     "by": "korea.kr"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 30,
+   "count": 31,
    "items": [
+    {
+     "title": "[월드 e 브리핑] 중국, 내년에도 내수 살리기… 전기차 ·로봇 구매 지원...",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548883",
+     "t": "2026-12-30T20:44:00+09:00",
+     "by": "obsnews.co.kr"
+    },
     {
      "title": "로보틱스 코인 7.53% 급락…비트텐서 8%대 하락에 AI·로봇 테마 흔들",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519414",
@@ -64,12 +70,6 @@
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261231010012104",
      "t": "2026-12-30T17:46:00+09:00",
      "by": "asiatoday.co.kr"
-    },
-    {
-     "title": "로보컵 2026 인천 가정서비스 리그 4위…인하대 로봇 연구 역량 입증",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=736446",
-     "t": "2026-12-30T17:32:00+09:00",
-     "by": "newstnt.com"
     }
    ]
   },
@@ -111,7 +111,7 @@
   },
   {
    "name": "현대차",
-   "count": 25,
+   "count": 24,
    "items": [
     {
      "title": "현대차·기아, 미국 '엔진결함' 1,065억원 합의",
@@ -150,6 +150,12 @@
    "count": 17,
    "items": [
     {
+     "title": "내년도 ‘보릿고개’ 철강·석화…해결책은 투자·감축",
+     "link": "https://www.khan.co.kr/article/202612302032005",
+     "t": "2026-12-30T20:32:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
      "title": "100억 투자도 소용없었다… 성장보다 생존이 어려워진 K-스타트업, 셈법...",
      "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/30/2026123080154.html",
      "t": "2026-12-30T20:08:00+09:00",
@@ -172,18 +178,12 @@
      "link": "http://www.newsprime.co.kr/news/article.html?no=761365",
      "t": "2026-12-30T17:54:00+09:00",
      "by": "newsprime.co.kr"
-    },
-    {
-     "title": "페블러스, 32억 원 브리지 투자 유치…피지컬 AI 합성데이터 시장 공략",
-     "link": "https://www.venturesquare.net/1140966/",
-     "t": "2026-12-30T17:33:00+09:00",
-     "by": "venturesquare.net"
     }
    ]
   },
   {
    "name": "중고차",
-   "count": 15,
+   "count": 14,
    "items": [
     {
      "title": "[車산업 HOT 뉴스] 연말 비수기·연식 변경 앞둔 중고차 시세 하락세 지...",

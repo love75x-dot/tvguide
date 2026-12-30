@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-30 18:10 (한국 시간)
+갱신: 2026-12-30 19:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 38곳)
-   - 태화강~북울산 광역철도 건설사업 개통식 https://www.ulsanpress.net/news/articleView.html?idxno=590148
-   - 양산 도시 철도 시대 개막…‘양산북정~부산노포’ 25분 https://www.newsis.com/view/NISX20261230_0003930159
-   - 전남광주통합특별시, 국가 철도 망에 5개 사업 확정…총사업비 11조2337억... https://www.pinpointnews.co.kr/news/articleView.html?idxno=519333
-2. **부동산 호재** (언론사 21곳)
-   - 광주 신가동 4718세대 재개발 , 새 시공사에 삼성물산 선정 http://www.dailypop.kr/news/articleView.html?idxno=106448
-   - 반포현대 재건축 부담금 1인당 2억1850만원 통지…강남권 첫 사례 https://www.newsworks.co.kr/news/articleView.html?idxno=908672
-   - 천안 원도심 재개발 이주민 '삶의 터전' 지킨다…공공임대주택 22호 조성 https://www.ccdn.co.kr/news/articleView.html?idxno=1120807
-3. **월급·생활 속 경제** (언론사 47곳)
-   - 제천시, 내년 설부터 효도 수당 20만원 지급 …연간 총 60만원 https://www.mt.co.kr/society/2026/12/30/2026123017550941238
-   - '보호감호' 보상금, 최저임금 보다 낮아도 되나…헌재 심판대에 https://www.yna.co.kr/view/AKR20261230166000004?input=1195m
-   - 목포시, 지역경제 활성화 평가 대상…지방물가 'S등급' 동시 달성 https://www.pinpointnews.co.kr/news/articleView.html?idxno=519358
-4. **코스피** (언론사 25곳)
-   - 내년 코스피 4300~8700 ‘역대급 안개’…“그래도 반·전 주목” https://www.sedaily.com/article/20132844?ref=naver
-   - 9천피 찍고 반토막…외국인 떠난 '롤러 코스피 ' https://biz.sbs.co.kr/article_hub/20000355961?division=NAVER
-   - [마감시황] 코스피 1.16% 내린 5177.80 마감···외인·기관 1조1657억 순... http://www.weeklytoday.com/news/articleView.html?idxno=807403
-5. **철도** (언론사 20곳)
-   - 양산 도시 철도 시대 개막…‘양산북정~부산노포’ 25분 https://www.newsis.com/view/NISX20261230_0003930159
-   - 전남광주통합특별시, 국가 철도 망에 5개 사업 확정…총사업비 11조2337억... https://www.pinpointnews.co.kr/news/articleView.html?idxno=519333
-   - 구리시 ‘제5차 국가 철도 망’에 핵심 노선 3개 대거 포함... 지역교통체... https://www.kyeonggi.com/article/20261230580459
-6. **신한은행 잠실** (언론사 10곳)
-   - 신한은행, 잠실 복합공간 4조9806억원 금융주선 완료…해외 진출 스타트... http://www.dailypop.kr/news/articleView.html?idxno=106474
-   - 신한은행, 잠실 스포츠·MICE 복합개발 자금조달 마무리 http://www.popcornnews.net/news/articleView.html?idxno=146012
-   - 신한은행, 잠실 스포츠·MICE 개발사업 4조9806억원 금융주선 완료 https://www.pointdaily.co.kr/news/articleView.html?idxno=331869
-7. **임금 체불** (언론사 8곳)
-   - K리그2 파주 프런티어FC, 임금 체불로 첫 라이선스 박탈 https://www.topstarnews.net/news/articleView.html?idxno=16313924
-   - '임금 체불'로 라이선스 취소된 파주 "책임 통감… 급여 최우선 해결" https://www.news1.kr/sports/soccer/6403621
-   - ‘구마유시·무릎’과 만난 강유정 장관…‘이스포츠 임금 체불 논란’... https://www.ddaily.co.kr/page/view/2026123017104198018
-8. **민선 9기** (언론사 8곳)
-   - 인천시, 민선 9기 '204개 공약·100대 시정과제' 최종 확정…56조5천 억 ... https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045742
-   - 인천시, 민선 9기 '100대 시정과제·204개 공약' 확정, 56조5000억 투입 https://news.ifm.kr/news/articleView.html?idxno=488783
-   - 인천시, 민선 9기 공약 204개 최종 확정…총사업비 56조 5371억 원 https://www.joongdo.co.kr/web/view.php?key=20261230010010408
-9. **파주** (언론사 15곳)
-   - ‘상환 의무 면제’ 요구한 파주, 끝내 융자 무산…“일방적으로 상환 ... https://sports.khan.co.kr/article/202612301810003?pt=nv
-   - 파주 FC 사상 첫 K리그 라이선스 취소, 광주는 해산 위기…한국 프로축... http://www.spochoo.com/news/articleView.html?idxno=133375
-   - 파주 ‘라이선스 취소’ 사태가 드러낸 K리그의 민낯… 연맹도 고개 숙... https://www.sportsworldi.com/newsView/20261230516690
+1. **도로·교통·철도 호재** (언론사 29곳)
+   - 충남도, 경부·서부내륙고속도로 직통 연결…교통 접근성 개선 https://www.gukjenews.com/news/articleView.html?idxno=3797042
+   - [기획] "인천, '사통팔달' 광역 교통ㆍ물류 허브로 도약한다" https://www.gukjenews.com/news/articleView.html?idxno=3797037
+   - 영천 도심까지 대구 1호선 연장…제5차 국가 철도 망 계획 반영 https://www.gukjenews.com/news/articleView.html?idxno=3796581
+2. **부동산 호재** (언론사 20곳)
+   - 하계5단지 재정비사업 착공 [동네방네] https://www.edaily.co.kr/News/Read?newsId=05293926645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 안양시, 평촌 신도시 6개 구역 특별정비구역 지정 완료 https://www.sportsseoul.com/news/read/1659826?ref=naver
+   - 홍지선 국토장관 “최단기 착공모델 적극 활용해 3기 신도시 적기 입주... https://biz.heraldcorp.com/article/10984622?ref=naver
+3. **월급·생활 속 경제** (언론사 35곳)
+   - [위키꿀팁] '헌 달력' 접어 보세요… 연말정산 영수증 정리함 안 사도 됩... https://www.wikitree.co.kr/articles/1187808
+   - 도민 소득 증대와 생활비 부담 완화 통해 ‘체감성장’ 실현 https://sjbnews.com/news/news.php?number=896784
+   - 최저임금 61% 받은 보호감호자…근로보상금 적정성 헌재 심판대에 https://www.ajunews.com/view/20261230185123383
+4. **철도** (언론사 24곳)
+   - 영천 도심까지 대구 1호선 연장…제5차 국가 철도 망 계획 반영 https://www.gukjenews.com/news/articleView.html?idxno=3796581
+   - 양산도시 철도 개통…북정~부산 노포 이동시간 30분 단축 http://www.breaknews.com/1265640
+   - 음성군, 중부내륙선 지선 제5차 국가 철도 망 구축계획 최종 확정·고시 http://www.breaknews.com/1265621
+5. **코스피** (언론사 20곳)
+   - 올해 G20 중 상승률 1위 찍은 코스피…개미에겐 '역대급 롤러코스터' https://www.hidomin.com/news/articleView.html?idxno=736136
+   - [마감시황] 올해 마지막 거래일 코스피 1.16% 하락…5,177.80 마감 https://www.namdonews.com/news/articleView.html?idxno=933582
+   - [2026년 증시 결산] 美·日 증시 제친 코스피 …AI 반도체 타고 2년 연속... https://www.ajunews.com/view/20261230165549903
+6. **반영** (언론사 16곳)
+   - 영천 도심까지 대구 1호선 연장…제5차 국가 철도 망 계획 반영 https://www.gukjenews.com/news/articleView.html?idxno=3796581
+   - 추미애 경기지사, 국가철도망 29개 노선 반영 성과...교통 격차 해소로... https://www.news2day.co.kr/article/20261230500302
+   - 영주 동서횡단철도, 영천 도시철도연장… 국가 계획 최종 반영 https://www.imaeil.com/page/view/2026123014424972761
+7. **추미애** (언론사 15곳)
+   - 추미애 지사 "철도망 확충 성과…도민 삶의 변화 이끌어야" http://www.enewstoday.co.kr/news/articleView.html?idxno=2510388
+   - 추미애 "새해, 도민의 소망이 이뤄지는 경기도로" https://www.edaily.co.kr/News/Read?newsId=05277526645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+   - 추미애 경기도지사, 월간회의서 내년도 민생 예산 철저한 집행 당부 https://www.m-i.kr/news/articleView.html?idxno=2037071
+8. **파주** (언론사 13곳)
+   - 파주 프런티어 FC, 내년 K리그 못 뛴다…연맹, 라이선스 취소 https://www.kyeonggi.com/article/20261230580499
+   - K리그 무대 잃은 파주 선수들… 프로축구연맹 “선수 보호가 최우선” https://www.sportsworldi.com/newsView/20261230517063
+   - K리그서 퇴출된 파주, 입장문 발표…"임금 미지급 문제 최우선 해결" [오... https://isplus.com/article/view/isp202612300142
+9. **성과** (언론사 13곳)
+   - 추미애 지사 "철도망 확충 성과…도민 삶의 변화 이끌어야" http://www.enewstoday.co.kr/news/articleView.html?idxno=2510388
+   - 인천시의회 윤재상 의원, 강화군 관련 예산 확보 성과 발표 https://www.gukjenews.com/news/articleView.html?idxno=3797033
+   - 추미애 경기지사, 국가철도망 29개 노선 반영 성과...교통 격차 해소로... https://www.news2day.co.kr/article/20261230500302
 
 ## 신청 마감 임박
+- 충남대 통합안 평의회서 부결… 신청 서 제출도 '불투명' (마감 2026-12-31) https://www.joongdo.co.kr/web/view.php?key=20261230010010346
 - 고속도로 개통 첫 연휴, 강진 반값여행 5천8백여 명 신청 (마감 2027-01-03) https://mpmbc.co.kr/NewsArticle/1552291
-- 국민연금 공단, 기금운용 전문인력 20명 모집…1월 13일까지 접수 (마감 2027-01-13) http://www.jeollailbo.com/news/articleView.html?idxno=821343
 - 경남TP·경남창조경제혁신센터·큐네스티, 지역 창업기업 육성 협력 (마감 2027-01-15) https://www.kukinews.com/article/view/kuk202612290208?mtm_campaign=naver
 - 수출 바우처 예산 2배로…역대 최대 3,137억 원·기업당 최대 2.4억 지원 (마감 2027-01-15) https://www.hellot.net/news/article.html?no=117443
 - [완주·남원·순창·장수 24시] 완주군, 2026년 거침없는 대도약 '전북 4... (마감 2027-01-22) https://www.sisajournal.com/news/articleView.html?idxno=399090
@@ -48,33 +48,33 @@
 - 시교육청, 교육급여 수급 미 신청 자 방문 신청 지원 (마감 2027-02-28) http://www.ujeil.com/news/articleView.html?idxno=397637
 
 ## 최근 24시간 소식
-- 생애 첫 집 LTV 美 84%·英 80%…韓은 66% 불과 (sedaily.com) https://www.sedaily.com/article/20132843?ref=naver
-- 내년 코스피 4300~8700 ‘역대급 안개’…“그래도 반·전 주목” (sedaily.com) https://www.sedaily.com/article/20132844?ref=naver
-- 비트코인 내년 상반기도 4만~5만弗 박스권…美 연준·양자 내성 대응이... (sedaily.com) https://www.sedaily.com/article/20132842?ref=naver
-- 9000 찍고 4600선 밀려 ‘롤러코스피’…반도체 물린 개미 울었다 (sedaily.com) https://www.sedaily.com/article/20132841?ref=naver
-- 양산 도시 철도 시대 개막…‘양산북정~부산노포’ 25분 (newsis.com) https://www.newsis.com/view/NISX20261230_0003930159
-- 태화강~북울산 광역철도 건설사업 개통식 (ulsanpress.net) https://www.ulsanpress.net/news/articleView.html?idxno=590148
-- 대구시, 2027년 상반기 간부급 인사 단행 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=569960
-- 도청 이전 10년… 불 꺼지는 예천 구도심 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=736133
-- 국회 탄핵소추단 "조희대 측 묵비권 수준…격려금 추가 문건 확보" (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=569959
-- 곰의 물속 먹이 찾기, 뜨는 사과와 가라앉는 당근 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=433839
-- [포토] 환호와 탄식이 교차한 2026…‘개미의 꿈’은 계속된다 (hankyung.com) https://www.hankyung.com/article/2026123020241
-- '보호감호' 보상금, 최저임금 보다 낮아도 되나…헌재 심판대에 (yna.co.kr) https://www.yna.co.kr/view/AKR20261230166000004?input=1195m
-- 주택공급 정보 한곳에 모은 디지털 상황판 시범 공개 추진 (tokenpost.kr) https://www.tokenpost.kr/news/economy/462374
-- 진안군, 2027년 후계농업경영인 모집…청년창업형 월 최대 110만원 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519377
-- 전남광주 광산구, 고유가 피해 지원금 집행 평가 최우수…특교세 1억5000... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519371
-- 완도군, 고유가 피해 지원금 집행 우수 지자체…특별교부세 5000만원 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519370
-- 삼익악기 '주가 침체' 탈출구 어디에 (sisaweek.com) https://www.sisaweek.com/news/articleView.html?idxno=239808
-- [마감] 삼성SDS, 로봇 플랫폼 공개 기대…두나무 투자 부담은 변수 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=899993
-- [오늘의 원화] 달러-원 1,333.0원…2.7원 올라 (tokenpost.kr) https://www.tokenpost.kr/news/insights/462373
-- 삼성SDI, 스텔란티스 지분 1조821억원에 인수…미국 배터리 공장 ESS 전환... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16313940
-- 임실군, 산타축제서 고향사랑기부 540만원…유튜브 구독도 865명 늘었다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519385
-- 전남광주통합특별시, 국가 철도 망에 5개 사업 확정…총사업비 11조2337억... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519333
-- 김상욱 울산시장 "KTX-이음 추가 정차·복합환승센터 국비 확대를" (iusm.co.kr) https://www.iusm.co.kr/news/articleView.html?idxno=1072158
-- 구리시 ‘제5차 국가 철도 망’에 핵심 노선 3개 대거 포함... 지역교통체... (kyeonggi.com) https://www.kyeonggi.com/article/20261230580459
-- 해남군, 국도비 4435억 역대 최대…AI·에너지 거점 도약 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519389
-- 공항 철도 , 연말 지역사회에 온기…임직원 나눔 활동 (redaily.co.kr) https://www.redaily.co.kr/news/articleView.html?idxno=18707
-- 정광복 광주미래차모빌리티진흥원장 임명 (jndn.com) http://www.jndn.com/article.php?aid=1798621754445899003
-- “고용 갈등부터 이색 채용공고까지”...에너지업계 인사관리 들여다보... (m-economynews.com) https://www.m-economynews.com/news/article.html?no=74969
-- 목포시, 지역경제 활성화 평가 대상…지방물가 'S등급' 동시 달성 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519358
-- 순천시, 지역경제 활성화·지방물가 평가 우수…특별교부세 5000만원 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519356
+- 메모리 생산 대응 속도…SK하이닉스, 2년간 9.3조원 ASML 'DUV 확보' (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=309648
+- 충남도, 경부·서부내륙고속도로 직통 연결…교통 접근성 개선 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797042
+- [사설] 동해선 북울산 연장, KTX-이음 증편으로 이어져야 (iusm.co.kr) https://www.iusm.co.kr/news/articleView.html?idxno=1072173
+- [기획] "인천, '사통팔달' 광역 교통ㆍ물류 허브로 도약한다" (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797037
+- 정명근 화성시장 송년사…"올 한 해 화성에 가장 잘 어울리는 말은 '드... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797047
+- 사천시, 2027년 달라지는 제도·시책 발표 (kfenews.co.kr) https://www.kfenews.co.kr/news/articleView.html?idxno=670941
+- [ 이슈 +] "명단에 없어도 걸린다"...EU 가상자산 사업자 제재, 법인 지목... (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=365390
+- [위키꿀팁] '헌 달력' 접어 보세요… 연말정산 영수증 정리함 안 사도 됩... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187808
+- 영천 도심까지 대구 1호선 연장…제5차 국가 철도 망 계획 반영 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3796581
+- [신년사] 이상식 충북도의장 "도민의 삶 지키고 충북 미래 열겠다" (bzeronews.com) https://www.bzeronews.com/news/articleView.html?idxno=827247
+- 2027년 1월 1일부터 치아 없는 65세 이상도 임플란트 2개 건강보험 적용 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979293
+- ‘롤러코스터 장세’의 한 해…G20 중 최고상승률이지만 체감은 ‘뚝’ (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752115&ref=A
+- [농(農)이 여는 로컬의 미래] 함께 차린 '밥상'에서 싹튼 돌봄…농촌 공... (agrinet.co.kr) https://www.agrinet.co.kr/news/articleView.html?idxno=410042
+- 추미애 지사 "철도망 확충 성과…도민 삶의 변화 이끌어야" (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2510388
+- 경기도의회 안전행정위 이철형 의원 "복싱으로 다진 뚝심… 시작한 일 ... (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045678
+- [축산 신년기획] 배합사료 개체별 맞춤 급여 …'한우 군사사육' 가능성 ... (agrinet.co.kr) https://www.agrinet.co.kr/news/articleView.html?idxno=410020
+- [축산 신년기획] ​​​​​​​사료비 '뚝' 출하 성적 '쑥'…'자가TMR' ... (agrinet.co.kr) https://www.agrinet.co.kr/news/articleView.html?idxno=410019
+- 대법, '1호 재판취소' 사건 주심 배당... 헌재는 재판소원 1건 본안 회부 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026123017190002796?did=NA
+- '역대급 엔저'에 긴장했던 K-반도체…"과거와는 다르다" 전망 나오는 이... (newsis.com) https://www.newsis.com/view/NISX20261230_0003929578
+- [신년사] 김명식 진천군수 "2027년, 군민 일상 바꾸는 실질적 변화 시작... (bzeronews.com) https://www.bzeronews.com/news/articleView.html?idxno=827439
+- [사설] 다사다난했던 병오년(丙午年)을 보내며 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045649
+- 살면서 이 정도 가격은 처음 봤다…3년 만에 북한 시장에 무슨 일이 (sedaily.com) https://www.sedaily.com/article/20132872?ref=naver
+- 유치 넘어 ‘안착’으로…전북도, 이전 공공기관 15곳 맞춤 지원 속도 (segye.com) https://www.segye.com/newsView/20261230517210?OutUrl=naver
+- [2026 증시 결산] 사상 최고에서 반 토막까지…연간 상승률 22.9% (ekn.kr) https://www.ekn.kr/web/view.php?key=20261230020239528
+- 공무원연맹 "국회, 정년 연장 책임 회피···존재 이유 뭔가" (laborplus.co.kr) https://www.laborplus.co.kr/news/articleView.html?idxno=42081
+- 홍지선 국토장관 “최단기 착공모델 적극 활용해 3기 신도시 적기 입주... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10984622?ref=naver
+- [건설소식] 삼성물산 건설부문·호반그룹·부영그룹·IPARK현대산업개발... (sports.hankooki.com) https://sports.hankooki.com/news/articleView.html?idxno=6946153
+- 산은, AI 4조 특별자금 출시…중소·중견기업 최대 1.40%p 금리 우대 (news1.kr) https://www.news1.kr/finance/bank/6403684
+- 제주항공, 항공기 구매 선급금 마련 위해 780억원 단기차입 (viva100.com) https://www.viva100.com/article/20261230501093
+- [오늘의길목]제2차 공공기관 이전, 전북의 새로운 성장동력으로 (sjbnews.com) https://sjbnews.com/news/news.php?number=896821

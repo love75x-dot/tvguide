@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-30T18:08:18.223819+09:00",
+ "generated": "2026-12-30T19:08:20.330420+09:00",
  "channels": [
   {
    "id": "kbs1",
    "name": "KBS1",
    "ok": true,
-   "updated": "2026-12-30T18:08:18.223819+09:00",
+   "updated": "2026-12-30T19:08:20.330420+09:00",
    "programs": [
     {
      "start": "2026-12-30T05:00:00+09:00",
@@ -1147,7 +1147,7 @@
    "id": "kbs2",
    "name": "KBS2",
    "ok": true,
-   "updated": "2026-12-30T18:08:18.223819+09:00",
+   "updated": "2026-12-30T19:08:20.330420+09:00",
    "programs": [
     {
      "start": "2026-12-30T05:00:00+09:00",
@@ -1862,7 +1862,7 @@
    "id": "mbc",
    "name": "MBC",
    "ok": true,
-   "updated": "2026-12-30T18:08:18.223819+09:00",
+   "updated": "2026-12-30T19:08:20.330420+09:00",
    "programs": [
     {
      "start": "2026-12-30T05:00:00+09:00",
@@ -2591,7 +2591,7 @@
    "id": "sbs",
    "name": "SBS",
    "ok": true,
-   "updated": "2026-12-30T18:08:18.223819+09:00",
+   "updated": "2026-12-30T19:08:20.330420+09:00",
    "programs": [
     {
      "start": "2026-12-30T05:00:00+09:00",
@@ -3331,7 +3331,7 @@
     {
      "start": "2027-01-03T18:00:00+09:00",
      "end": "2027-01-03T20:00:00+09:00",
-     "title": "런닝맨",
+     "title": "신년특집 런닝맨",
      "genre": null,
      "type": null
     },
@@ -3376,7 +3376,7 @@
    "id": "jtbc",
    "name": "JTBC",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='jtbc.co.kr', port=443): Max retries exceeded with url: /schedule/jtbc/20261230 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jtbc.co.kr', port=443) at 0x7f2d5537eb40>, 'Connection to jtbc.co.kr timed out. (connect timeout=20)'))",
+   "error": "HTTPSConnectionPool(host='jtbc.co.kr', port=443): Max retries exceeded with url: /schedule/jtbc/20261230 (Caused by ConnectTimeoutError(<HTTPSConnection(host='jtbc.co.kr', port=443) at 0x7f10cde0a5d0>, 'Connection to jtbc.co.kr timed out. (connect timeout=20)'))",
    "updated": "2026-12-30T17:07:58.791103+09:00",
    "programs": [
     {
@@ -4134,7 +4134,7 @@
    "id": "tvchosun",
    "name": "TV조선",
    "ok": true,
-   "updated": "2026-12-30T18:08:18.223819+09:00",
+   "updated": "2026-12-30T19:08:20.330420+09:00",
    "programs": [
     {
      "start": "2026-12-30T00:50:00+09:00",
@@ -4996,7 +4996,7 @@
    "id": "channela",
    "name": "채널A",
    "ok": true,
-   "updated": "2026-12-30T18:08:18.223819+09:00",
+   "updated": "2026-12-30T19:08:20.330420+09:00",
    "programs": [
     {
      "start": "2026-12-30T00:50:00+09:00",
@@ -6145,7 +6145,7 @@
    "id": "mbn",
    "name": "MBN",
    "ok": true,
-   "updated": "2026-12-30T18:08:18.223819+09:00",
+   "updated": "2026-12-30T19:08:20.330420+09:00",
    "programs": [
     {
      "start": "2026-12-30T02:30:00+09:00",
@@ -6909,7 +6909,7 @@
    "id": "tvn",
    "name": "tvN",
    "ok": true,
-   "updated": "2026-12-30T18:08:18.223819+09:00",
+   "updated": "2026-12-30T19:08:20.330420+09:00",
    "programs": [
     {
      "start": "2026-12-27T06:10:00+09:00",
@@ -7722,7 +7722,7 @@
    "id": "ena",
    "name": "ENA",
    "ok": true,
-   "updated": "2026-12-30T18:08:18.223819+09:00",
+   "updated": "2026-12-30T19:08:20.330420+09:00",
    "programs": [
     {
      "start": "2026-12-30T00:45:00+09:00",

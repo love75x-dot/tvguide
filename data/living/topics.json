@@ -1,17 +1,23 @@
 {
- "updated": "2026-12-30T08:10:43.258448+09:00",
+ "updated": "2026-12-30T09:10:49.617889+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
    "count": 80,
    "angles": [
-    "절약",
     "주의",
+    "절약",
     "방법",
     "추천"
    ],
    "items": [
+    {
+     "title": "새해 찬바람 맞고 난방 방 들어가면 볼이 화끈…기준은 '7~10일'이었다",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856213",
+     "t": "2026-12-30T09:12:00+09:00",
+     "by": "jemin.com"
+    },
     {
      "title": "삼성·LG 난방 시장 공략에…귀뚜라미·경동나비엔 '다른 승부수'",
      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1439810",
@@ -35,12 +41,6 @@
      "link": "http://www.breaknews.com/1265195",
      "t": "2026-12-29T18:56:00+09:00",
      "by": "breaknews.com"
-    },
-    {
-     "title": "대구의료원희망나눔봉사단,취약계층 난방 연료지원 사랑의연탄나눔운동 ...",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=566361",
-     "t": "2026-12-29T18:36:00+09:00",
-     "by": "dkilbo.com"
     }
    ]
   },
@@ -85,7 +85,7 @@
   {
    "name": "보일러",
    "kind": "계절 살림",
-   "count": 29,
+   "count": 28,
    "angles": [
     "절약",
     "방법"
@@ -126,11 +126,17 @@
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 15,
+   "count": 16,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "[단독] 與, 청년주택 '제2의 월세' 관리비 손본다",
+     "link": "https://view.asiae.co.kr/article/2026123007520519287",
+     "t": "2026-12-30T09:06:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
     {
      "title": "조경공사 하자분쟁 줄이려면…유지 관리비 별도 반영해야",
      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291704130150221",
@@ -154,12 +160,6 @@
      "link": "https://www.wikitree.co.kr/articles/1185479",
      "t": "2026-12-29T16:10:00+09:00",
      "by": "wikitree.co.kr"
-    },
-    {
-     "title": "같은 84㎡인데…아파트 관리비 가장 비싼 지역은?",
-     "link": "https://www.metroseoul.co.kr/article/20261229500873",
-     "t": "2026-12-29T15:56:00+09:00",
-     "by": "metroseoul.co.kr"
     }
    ]
   },
@@ -436,6 +436,26 @@
    ]
   },
   {
+   "name": "페인트",
+   "kind": "인테리어·가구",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "KCC, 오늘의집과 아동복지시설 환경 개선…친환경 페인트 지원",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519064",
+     "t": "2026-12-30T08:44:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
+     "title": "KCC, 오늘의집과 아동 생활공간 새단장…친환경 페인트 지원",
+     "link": "https://www.etoday.co.kr/news/view/2666673",
+     "t": "2026-12-30T08:38:00+09:00",
+     "by": "etoday.co.kr"
+    }
+   ]
+  },
+  {
    "name": "건조기",
    "kind": "청소·세탁",
    "count": 1,
@@ -579,6 +599,20 @@
    ]
   },
   {
+   "name": "이사",
+   "kind": "정리·수납",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "“전세 발목에 냉장고 수명도 2년 더”… 가전양판점 ‘이사 대목’도 ...",
+     "link": "https://www.dt.co.kr/article/12103118?ref=naver",
+     "t": "2026-12-30T09:00:00+09:00",
+     "by": "dt.co.kr"
+    }
+   ]
+  },
+  {
    "name": "인테리어",
    "kind": "인테리어·가구",
    "count": 1,
@@ -619,20 +653,6 @@
      "link": "https://kormedi.com/?p=2933014",
      "t": "2026-12-29T11:06:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "프라이팬",
-   "kind": "주방·생활용품",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "먹고 남은 귤껍질을 프라이팬에 올려 보세요... 주방 일이 한결 쉬워졌...",
-     "link": "https://www.wikitree.co.kr/articles/1185430",
-     "t": "2026-12-27T08:20:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },

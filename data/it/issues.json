@@ -1,154 +1,172 @@
 {
- "updated": "2026-12-30T08:10:43.258448+09:00",
+ "updated": "2026-12-30T09:10:49.617889+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 77,
+   "count": 66,
    "items": [
     {
-     "title": "구글도 해킹에 당했다... 차세대 AI모델 코드 유출[글로벌AI브리핑]",
-     "link": "https://www.fnnews.com/news/202612300743236499",
-     "t": "2026-12-30T08:04:00+09:00",
-     "by": "fnnews.com"
+     "title": "구글, 해킹에 최첨단 AI ‘제미나이’ 코드 털렸다",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/30/HYD5LMZMOVEJHLWI3AVVZOIYSY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-30T09:16:00+09:00",
+     "by": "chosun.com"
     },
     {
-     "title": "어드밴텍, 3개월 새 두 차례 해킹 표적…韓 고객 정보 유출 에 늑장 대응...",
-     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411936",
-     "t": "2026-12-30T08:00:00+09:00",
-     "by": "epnc.co.kr"
+     "title": "구글, 성탄절 해킹에 '제미나이 4' 코드 털렸다",
+     "link": "https://www.hankyung.com/article/202612300056i",
+     "t": "2026-12-30T09:11:00+09:00",
+     "by": "hankyung.com"
     },
     {
-     "title": "구글, 성탄절 해킹에 제미나이 털렸다...코드 탈취돼 '발칵'",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300014&t=NN",
-     "t": "2026-12-30T07:52:00+09:00",
-     "by": "wowtv.co.kr"
+     "title": "' 해킹 공화국' 된 韓, 이재명 칼 빼들었다…'사이버 차르'가 해법될까",
+     "link": "https://www.bloter.net/news/articleView.html?idxno=682764",
+     "t": "2026-12-30T09:09:00+09:00",
+     "by": "bloter.net"
     },
     {
-     "title": "구글 제미나이 해킹… 제미나이 4 코드 탈취에 알파벳 SEC 공시",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089103",
-     "t": "2026-12-30T07:40:00+09:00",
-     "by": "newsclaim.co.kr"
+     "title": "토스증권도 해킹 피해… 개인정보 997명 유출",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899597",
+     "t": "2026-12-30T09:06:00+09:00",
+     "by": "hansbiz.co.kr"
     },
     {
-     "title": "푸드케어 이유식 ‘클레’ 배송시스템 해킹 … 배송지·공동현관 비번 추...",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=159198",
-     "t": "2026-12-30T07:40:00+09:00",
-     "by": "ibabynews.com"
+     "title": "구글마저 해킹 에 뚫렸다…AI 모델 ‘제미나이 4’ 코드 유출",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612300029",
+     "t": "2026-12-30T08:48:00+09:00",
+     "by": "sentv.co.kr"
     }
    ]
   },
   {
-   "name": "개인정보",
-   "count": 50,
+   "name": "제미나 코드",
+   "count": 24,
    "items": [
     {
-     "title": "'상생' 강조한 오리온, 협력사 포털 뚫렸다…개인정보 2440건 유출",
-     "link": "https://www.sportschosun.com/life/2026-12-29/202612280100162430012178",
-     "t": "2026-12-30T08:00:00+09:00",
-     "by": "sportschosun.com"
+     "title": "구글, 해킹에 최첨단 AI ‘제미나이’ 코드 털렸다",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/30/HYD5LMZMOVEJHLWI3AVVZOIYSY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-30T09:16:00+09:00",
+     "by": "chosun.com"
     },
     {
-     "title": "'악성코드? 계정단속?'…클로드, 무단 개인정보 수집 논란",
-     "link": "https://www.kbsm.net/news/view.php?idx=547860",
-     "t": "2026-12-30T07:38:00+09:00",
-     "by": "kbsm.net"
+     "title": "구글, 성탄절 해킹에 '제미나이 4' 코드 털렸다",
+     "link": "https://www.hankyung.com/article/202612300056i",
+     "t": "2026-12-30T09:11:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "구글마저 해킹 에 뚫렸다…AI 모델 ‘제미나이 4’ 코드 유출",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612300029",
+     "t": "2026-12-30T08:48:00+09:00",
+     "by": "sentv.co.kr"
+    },
+    {
+     "title": "글 '제미나이 4' 코드 성탄절 해킹 유출...미 AI 모델 첫 사례·FBI 수사",
+     "link": "https://www.ytn.co.kr/_ln/0104_202612300846453656",
+     "t": "2026-12-30T08:46:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "구글 ‘제미나이’ 코드 털렸다… AI 핵심 ‘가중치’도 유출됐나",
+     "link": "https://biz.heraldcorp.com/article/10983577?ref=naver",
+     "t": "2026-12-30T08:07:00+09:00",
+     "by": "biz.heraldcorp.com"
+    }
+   ]
+  },
+  {
+   "name": "개인정보 유출",
+   "count": 16,
+   "items": [
+    {
+     "title": "토스증권도 해킹 피해… 개인정보 997명 유출",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899597",
+     "t": "2026-12-30T09:06:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
+    {
+     "title": "개인정보 유출 ·먹거리 담합…소비자 울린 유통가",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=733698",
+     "t": "2026-12-30T08:14:00+09:00",
+     "by": "cstimes.com"
     },
     {
      "title": "금융권 개인정보 유출 도미노…보안 관리 허점 도마",
      "link": "https://www.econovill.com/news/articleView.html?idxno=762710",
      "t": "2026-12-30T06:36:00+09:00",
      "by": "econovill.com"
-    },
-    {
-     "title": "법무부 출입국 홈페이지 해킹 ‥외국인 개인정보 39만8천건 유출",
-     "link": "https://imnews.imbc.com/news/2026/society/article/10004047_36918.html",
-     "t": "2026-12-30T01:59:00+09:00",
-     "by": "imnews.imbc.com"
     },
     {
      "title": "법무부 해킹 …39만 8000건 개인정보 유출",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313170",
      "t": "2026-12-29T23:58:00+09:00",
      "by": "topstarnews.net"
-    }
-   ]
-  },
-  {
-   "name": "제미나 코드",
-   "count": 21,
-   "items": [
-    {
-     "title": "구글 ‘제미나이’ 코드 털렸다… AI 핵심 ‘가중치’도 유출됐나",
-     "link": "https://biz.heraldcorp.com/article/10983577?ref=naver",
-     "t": "2026-12-30T08:07:00+09:00",
-     "by": "biz.heraldcorp.com"
     },
     {
-     "title": "구글 ‘제미나이’ AI 모델 코드 해킹당해...美 FBI 수사 착수",
-     "link": "https://www.m-economynews.com/news/article.html?no=74937",
-     "t": "2026-12-30T08:02:00+09:00",
-     "by": "m-economynews.com"
-    },
-    {
-     "title": "해커 표적 된 최첨단 AI⋯구글 ‘제미나이 4’ 코드 유출",
-     "link": "https://www.etoday.co.kr/news/view/2666638",
-     "t": "2026-12-30T08:02:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "성탄절에 뚫린 구글…'제미나이' 코드 탈취에 FBI 수사 착수",
-     "link": "https://www.dailian.co.kr/news/view/1733522/?sc=Naver",
-     "t": "2026-12-30T08:01:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "[체크포인트] '제미나이 4' 코드 탈취...美 10년물 국채금리 5% 돌파",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309403",
-     "t": "2026-12-30T07:58:00+09:00",
-     "by": "financialpost.co.kr"
+     "title": "오뚜기, 콜센터 솔루션 운영 업체 서버 외부 침입으로 개인정보 유출",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365279",
+     "t": "2026-12-29T22:10:00+09:00",
+     "by": "biztribune.co.kr"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 19,
+   "count": 24,
    "items": [
     {
-     "title": "[미국 특징주] 사이버 보안 '구글 제미나이 유출' 소식에 재차 뜀박질",
-     "link": "https://www.newspim.com/news/view/20261230000090",
-     "t": "2026-12-30T08:05:00+09:00",
-     "by": "newspim.com"
+     "title": "안랩, 피지컬 AI 시대 로봇 보안 시장 공략…전용 솔루션 'EPS for ROS' 출시",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145897",
+     "t": "2026-12-30T09:16:00+09:00",
+     "by": "popcornnews.net"
     },
     {
-     "title": "내년 정보보호 공시 대폭 확대…기업 보안 투자 확대 주목",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725881",
-     "t": "2026-12-30T08:00:00+09:00",
-     "by": "digitaltoday.co.kr"
-    },
-    {
-     "title": "[속보] 구글 제미나이4 코드 유출 해킹당했다…FBI 수사, AI 보안 문제 부...",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=639968",
-     "t": "2026-12-30T07:10:00+09:00",
-     "by": "cbci.co.kr"
-    },
-    {
-     "title": "금융권 개인정보 유출 도미노…보안 관리 허점 도마",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=762710",
-     "t": "2026-12-30T06:36:00+09:00",
-     "by": "econovill.com"
-    },
-    {
-     "title": "\"보안 믿고 맡겼는데\"…클라우드업체 잇단 해킹 에 기업들 불안",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01941766645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-30T06:06:00+09:00",
+     "title": "파라메타, 지갑에 양자내성암호 적용…기존 서명과 결합해 보안 강화",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02712566645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-30T09:13:00+09:00",
      "by": "edaily.co.kr"
+    },
+    {
+     "title": "안랩, 로봇용 보안 제품 출시 …주행 경로· AI 모델 변조 차단",
+     "link": "https://www.yna.co.kr/view/AKR20261230032600017?input=1195m",
+     "t": "2026-12-30T09:11:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "안랩, 피지컬 AI 보안 사업 확대…로봇 전용 보안 솔루션 출시",
+     "link": "https://www.ajunews.com/view/20261230090539909",
+     "t": "2026-12-30T09:08:00+09:00",
+     "by": "ajunews.com"
+    },
+    {
+     "title": "안랩, 로봇 보안 지킨다…전용 솔루션 출시",
+     "link": "https://www.etoday.co.kr/news/view/2666696",
+     "t": "2026-12-30T09:04:00+09:00",
+     "by": "etoday.co.kr"
     }
    ]
   },
   {
    "name": "뚫렸다",
-   "count": 19,
+   "count": 20,
    "items": [
+    {
+     "title": "구글 AI 테스트 환경 뚫렸다…'제미나이 4' 모델 2종 코드 유출",
+     "link": "https://www.itdaily.kr/news/articleView.html?idxno=244053",
+     "t": "2026-12-30T09:06:00+09:00",
+     "by": "itdaily.kr"
+    },
+    {
+     "title": "구글마저 해킹 에 뚫렸다…AI 모델 ‘제미나이 4’ 코드 유출",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612300029",
+     "t": "2026-12-30T08:48:00+09:00",
+     "by": "sentv.co.kr"
+    },
+    {
+     "title": "오뚜기도 뚫렸다…콜센터 협력사 해킹 으로 고객 개인정보 1621건 유출",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333754",
+     "t": "2026-12-30T08:36:00+09:00",
+     "by": "thepublic.kr"
+    },
     {
      "title": "'상생' 강조한 오리온, 협력사 포털 뚫렸다…개인정보 2440건 유출",
      "link": "https://www.sportschosun.com/life/2026-12-29/202612280100162430012178",
@@ -160,60 +178,42 @@
      "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603283",
      "t": "2026-12-30T07:38:00+09:00",
      "by": "autodaily.co.kr"
-    },
-    {
-     "title": "구글도 뚫렸다…'제미나이 4' 코드 유출에 FBI 수사 착수",
-     "link": "https://www.hankyung.com/article/2026123097197",
-     "t": "2026-12-30T07:25:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "[금융, 안전지대는 없다] ③'이상 없다'던 우리은행, 두 달 만에 뚫렸다",
-     "link": "https://theviewers.co.kr/View.aspx?No=4376589",
-     "t": "2026-12-30T07:02:00+09:00",
-     "by": "theviewers.co.kr"
-    },
-    {
-     "title": "구글 뚫렸다…해커에 차세대 AI ‘제미나이4’ 코드 도난",
-     "link": "https://www.mk.co.kr/article/12245656",
-     "t": "2026-12-30T06:59:00+09:00",
-     "by": "mk.co.kr"
     }
    ]
   },
   {
-   "name": "반도체",
-   "count": 16,
+   "name": "삼성전자",
+   "count": 11,
    "items": [
     {
-     "title": "軍 꼬리표 뗀 창신… 반도체 전망은? [비즈 나우]",
-     "link": "https://biz.sbs.co.kr/article_hub/20000355743?division=NAVER",
-     "t": "2026-12-30T07:47:00+09:00",
-     "by": "biz.sbs.co.kr"
+     "title": "'CES 2027' 삼성전자, 차세대 '오디세이 게이밍 모니터' 신제품 선봬",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100742",
+     "t": "2026-12-30T09:16:00+09:00",
+     "by": "shinailbo.co.kr"
     },
     {
-     "title": "반도체株, CXMT발 악재에 휘청…월가는 “마이크론 70% 상승 여력” [ MU...",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02355046645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-30T07:23:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "삼성전자 CES 2027서 '오디세이' 게이밍 모니터 신제품 6종 공개, 게임별...",
+     "link": "https://www.huffingtonpost.kr/article/263358",
+     "t": "2026-12-30T09:08:00+09:00",
+     "by": "huffingtonpost.kr"
     },
     {
-     "title": "[더벨][티맵모빌리티 매각] FI 몫 빼고 2000억, 차기 투자축은 반도체 소...",
-     "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612290932256440107650",
-     "t": "2026-12-30T07:02:00+09:00",
-     "by": "thebell.co.kr"
+     "title": "[주간 CEO풍향계]노태문 삼성전자 사장 관심도 1위...강태영 NH농협은행...",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=20261230084817376d0a8833aad_23",
+     "t": "2026-12-30T09:06:00+09:00",
+     "by": "thebigdata.co.kr"
     },
     {
-     "title": "[2026 키워드-칩플레이션] 반도체 호황의 그늘, 가전·모바일 덮친 원가...",
-     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=316102",
-     "t": "2026-12-30T07:00:00+09:00",
-     "by": "fetv.co.kr"
+     "title": "삼성전자, CES서 2027년형 '오디세이 게이밍 모니터' 6종 공개",
+     "link": "https://www.fnnews.com/news/202612300846383929",
+     "t": "2026-12-30T09:02:00+09:00",
+     "by": "fnnews.com"
     },
     {
-     "title": "반도체 가 이끈 '수출 1조달러' 시대…K산업 성적표",
-     "link": "http://www.yonhapnewstv.co.kr/news/MYH20261230065224UTP",
-     "t": "2026-12-30T06:53:00+09:00",
-     "by": "yonhapnewstv.co.kr"
+     "title": "삼성전자, 2027년 전사 영업이익률 60% 넘는다",
+     "link": "http://www.datanews.co.kr/news/article.html?no=148380",
+     "t": "2026-12-30T08:48:00+09:00",
+     "by": "datanews.co.kr"
     }
    ]
   }

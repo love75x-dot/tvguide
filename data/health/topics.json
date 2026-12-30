@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T04:24:14.651395+09:00",
+ "updated": "2026-12-31T05:08:44.872944+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 87,
+   "count": 86,
    "angles": [
     "에 좋은",
     "먹는 법",
@@ -691,6 +691,40 @@
    ]
   },
   {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "650만명 받은 대장암 검사…고위험군 1기 절반이나 놓쳤다고?",
+     "link": "https://www.segye.com/newsView/20261231500803?OutUrl=naver",
+     "t": "2026-12-31T05:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "진씨커, 대장암 재발 조기검출 '스케일업 팁스' 선정",
+     "link": "https://www.biospectator.com/view/news_view.php?varAtcId=30853",
+     "t": "2026-12-30T10:18:00+09:00",
+     "by": "biospectator.com"
+    },
+    {
+     "title": "의료칼럼·김성중〉\"단순 치질인 줄 알았는데\"…2030 대장암, 놓치기 쉬...",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000100329",
+     "t": "2026-12-29T13:54:00+09:00",
+     "by": "jnilbo.com"
+    },
+    {
+     "title": "대장내시경 안 해도 되나…대변 검사로 대장암 90% 찾아냈다",
+     "link": "https://zdnet.co.kr/view/?no=20261228110912",
+     "t": "2026-12-28T11:20:00+09:00",
+     "by": "zdnet.co.kr"
+    }
+   ]
+  },
+  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 4,
@@ -776,32 +810,6 @@
      "link": "https://www.sentv.co.kr/article/view/sentv202612280116",
      "t": "2026-12-28T14:46:00+09:00",
      "by": "sentv.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "진씨커, 대장암 재발 조기검출 '스케일업 팁스' 선정",
-     "link": "https://www.biospectator.com/view/news_view.php?varAtcId=30853",
-     "t": "2026-12-30T10:18:00+09:00",
-     "by": "biospectator.com"
-    },
-    {
-     "title": "의료칼럼·김성중〉\"단순 치질인 줄 알았는데\"…2030 대장암, 놓치기 쉬...",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000100329",
-     "t": "2026-12-29T13:54:00+09:00",
-     "by": "jnilbo.com"
-    },
-    {
-     "title": "대장내시경 안 해도 되나…대변 검사로 대장암 90% 찾아냈다",
-     "link": "https://zdnet.co.kr/view/?no=20261228110912",
-     "t": "2026-12-28T11:20:00+09:00",
-     "by": "zdnet.co.kr"
     }
    ]
   },

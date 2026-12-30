@@ -1,46 +1,52 @@
 {
- "updated": "2026-12-31T04:24:14.651395+09:00",
+ "updated": "2026-12-31T05:08:44.872944+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 39,
+   "count": 35,
    "items": [
+    {
+     "title": "대학 연쇄 해킹 에 홍익대, 통합로그인 이중인증 전면 의무화…학생·교...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210613",
+     "t": "2026-12-31T05:08:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "[분석] 잇따른 국내 해킹, 원인은 무엇인가…KISA가 분석한 랜섬웨어·정...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210612",
+     "t": "2026-12-31T05:04:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "이공계 취업교육 플랫폼 '렛유인' 해킹 …회원관리 기능 접근통제 미흡으...",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210611",
+     "t": "2026-12-31T04:56:00+09:00",
+     "by": "dailysecu.com"
+    },
+    {
+     "title": "구글 최신AI ‘제미나이4’ 해킹에 털렸다… FBI, 수사 착수",
+     "link": "https://www.donga.com/news/Economy/article/all/20261231/135294785/2",
+     "t": "2026-12-31T04:35:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출 …최대 13만4천여 명...",
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210610",
      "t": "2026-12-31T03:52:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "프랑스 총리, AI발 해킹 경고…\"전례 없는 사이버공격 물결\"",
-     "link": "https://www.yna.co.kr/view/AKR20261231001500081?input=1195m",
-     "t": "2026-12-31T01:22:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "해킹 표적 된 냉장고·TV… ‘ 보안 AS’ 새 과제로",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/31/RGHOSIIBRFE7TPIUYTAKBTYW2Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-31T00:35:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "[긴급진단]AI 해킹 글로벌 금융권 비상… 개인정보 유출 700만명 넘어",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089312",
-     "t": "2026-12-31T00:00:00+09:00",
-     "by": "newsclaim.co.kr"
-    },
-    {
-     "title": "분석 글로벌 데이터 분석 플랫폼 '믹스패널' 해킹 …국내 웹·앱 서비스 ...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210609",
-     "t": "2026-12-30T23:22:00+09:00",
      "by": "dailysecu.com"
     }
    ]
   },
   {
    "name": "유출",
-   "count": 33,
+   "count": 29,
    "items": [
+    {
+     "title": "구글 보안까지 뚫렸다… ‘제미나이 4’ 코드 유출",
+     "link": "https://www.seoul.co.kr/news/international/2026/12/31/20261231013004?wlog_tag3=naver",
+     "t": "2026-12-31T05:03:00+09:00",
+     "by": "seoul.co.kr"
+    },
     {
      "title": "AI 선두 '구글'도 뚫렸다… 제미나이 2종 코드 유출",
      "link": "https://www.mt.co.kr/world/2026/12/31/2026123019123634550",
@@ -64,19 +70,19 @@
      "link": "https://www.khan.co.kr/article/202612302037005",
      "t": "2026-12-30T20:37:00+09:00",
      "by": "khan.co.kr"
-    },
-    {
-     "title": "방미통위, '연계정보 1323만건 유출' 티빙에 과태료 1125만원",
-     "link": "https://news.tf.co.kr/read/economy/2407377.htm",
-     "t": "2026-12-30T19:49:00+09:00",
-     "by": "tf.co.kr"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 28,
+   "count": 29,
    "items": [
+    {
+     "title": "구글 보안까지 뚫렸다… ‘제미나이 4’ 코드 유출",
+     "link": "https://www.seoul.co.kr/news/international/2026/12/31/20261231013004?wlog_tag3=naver",
+     "t": "2026-12-31T05:03:00+09:00",
+     "by": "seoul.co.kr"
+    },
     {
      "title": "해킹 표적 된 냉장고·TV… ‘ 보안 AS’ 새 과제로",
      "link": "https://www.chosun.com/economy/tech_it/2026/12/31/RGHOSIIBRFE7TPIUYTAKBTYW2Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
@@ -100,12 +106,6 @@
      "link": "http://www.bulkyo21.com/news/articleView.html?idxno=66088",
      "t": "2026-12-30T22:10:00+09:00",
      "by": "bulkyo21.com"
-    },
-    {
-     "title": "고려대 오학주 교수, 아마존 연구상 수상…AI 보안 패치 검증 연구",
-     "link": "https://www.lawissue.co.kr/view.php?ud=20261230201132288204ead0791_12",
-     "t": "2026-12-30T20:14:00+09:00",
-     "by": "lawissue.co.kr"
     }
    ]
   },
@@ -183,8 +183,20 @@
   },
   {
    "name": "구글",
-   "count": 15,
+   "count": 17,
    "items": [
+    {
+     "title": "구글 보안까지 뚫렸다… ‘제미나이 4’ 코드 유출",
+     "link": "https://www.seoul.co.kr/news/international/2026/12/31/20261231013004?wlog_tag3=naver",
+     "t": "2026-12-31T05:03:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "구글 최신AI ‘제미나이4’ 해킹에 털렸다… FBI, 수사 착수",
+     "link": "https://www.donga.com/news/Economy/article/all/20261231/135294785/2",
+     "t": "2026-12-31T04:35:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "흔들리는 엔비디아 제국...구글로 눈 돌리는 고객들",
      "link": "https://biz.sbs.co.kr/article_hub/20000355993?division=NAVER",
@@ -202,18 +214,6 @@
      "link": "https://www.chosun.com/economy/tech_it/2026/12/31/4XSXA2RNKRBC5KNX6MRVCGDY6I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "t": "2026-12-31T00:58:00+09:00",
      "by": "chosun.com"
-    },
-    {
-     "title": "수조 들인 구글 AI ‘설계도’... 해커가 탈취, 中·러로 가나",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/31/4XSXA2RNKRBC5KNX6MRVCGDY6I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-31T00:58:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "구글, 픽셀10 ‘카메라 코치’ 출시 1년여 만에 접는다…2027년 1월 31일 ...",
-     "link": "https://www.wikitree.co.kr/articles/1187842",
-     "t": "2026-12-30T22:38:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   }

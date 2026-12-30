@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-31 04:24 (한국 시간)
+갱신: 2026-12-31 05:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **로봇** (언론사 30곳)
    - 中 충칭 병원, 휴머노이드 로봇으로 항암치료제 시술 모니터링 https://www.irobotnews.com/news/articleView.html?idxno=50364
@@ -9,18 +9,18 @@
    - [고영경의 마켓 나우] 일본차 아성 흔드는 중국 전기차 립프로깅 https://www.joongang.co.kr/article/25492232
    - 중고차 몸값 떨어진다, 전기차만 빼고… https://www.joongang.co.kr/article/25492219
    - 중국, 헌 차 없어도 전기차 구매자에 6% 보조…휘발유차는 지원 0원으로... https://www.wikitree.co.kr/articles/1187844
-3. **자율주행** (언론사 22곳)
+3. **현대차** (언론사 27곳)
+   - 현대차 독일법인장 “중국차 공세는 기회…아시아 브랜드로 시선 끌어” https://www.hani.co.kr/arti/economy/car/1294441.html
+   - 현대차 위해 테슬라 FSD 막자? 한미 술렁이는 박용진 발언 https://www.joongang.co.kr/article/25492286
+   - 현대차 등 아시아 빅3, 美서 '디트로이트 빅3' 첫 추월 https://biz.sbs.co.kr/article_hub/20000355996?division=NAVER
+4. **자율주행** (언론사 21곳)
    - [미리보는 CES 2027] 미래차 기술 상용화 경쟁… 자율주행 넘어 맞춤형 모... https://www.ajunews.com/view/20261230150235364
    - 광주미래차모빌리티진흥원장에 정광복 자율주행 기술개발혁신사업단장 https://www.thepowernews.co.kr/view.php?ud=202612301622536213caa2b7671d_7
    - 미중 자율주행 의 질주와 뒤처져가는 대한민국 https://www.ulsanpress.net/news/articleView.html?idxno=590103
-4. **현대차** (언론사 24곳)
-   - 현대차·기아 '주춤'… 새해 승부수 ' 신차 ' https://www.mt.co.kr/industry/2026/12/31/2026123019262769462
-   - 현대차 ·도요타·혼다, 美 자동차 시장서 디트로이트 '빅3' 사상 첫 추월... https://www.the-today.com/news/articleView.html?idxno=95959
-   - 현대차·기아, 미국 '엔진결함' 1,065억원 합의 https://www.hankookilbo.com/news/article/A2026123018080000488?did=NA
-5. **투자** (언론사 18곳)
+5. **투자** (언론사 19곳)
+   - 호텔 스타트업 더휴식, 메리어트 전략적 투자 유치 [투자 ABC] https://www.sedaily.com/article/20132773?ref=naver
    - 헝가리 배터리협회장 보조금 분쟁 경고, 삼성SDI·SK온 등 한국계 투자 ... https://www.g-enews.com/view.php?ud=2026123021392650872bd56fbc3c_1
    - 상반기 최대실적 찍던 ‘농슬라’ 벼랑 끝… 무리한 투자 毒됐다 https://www.kmib.co.kr/article/20261230502019
-   - 서울대기술지주, 올해 스타트업 33곳에 113억원 투자 https://www.etoday.co.kr/news/view/2667046
 6. **중고차** (언론사 14곳)
    - 중고차 몸값 떨어진다, 전기차만 빼고… https://www.joongang.co.kr/article/25492219
    - [車산업 HOT 뉴스] 연말 비수기·연식 변경 앞둔 중고차 시세 하락세 지... http://www.bizwnews.com/news/articleView.html?idxno=157036
@@ -54,18 +54,18 @@
    - 배민, 기후부·광명시와 '녹색배달' 협약…2030년까지 전기이륜차 300대... https://www.updownnews.co.kr/news/articleView.html?idxno=320226
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 39곳)
-   - 글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출 …최대 13만4천여 명... https://www.dailysecu.com/news/articleView.html?idxno=210610
-   - 프랑스 총리, AI발 해킹 경고…"전례 없는 사이버공격 물결" https://www.yna.co.kr/view/AKR20261231001500081?input=1195m
-   - 해킹 표적 된 냉장고·TV… ‘ 보안 AS’ 새 과제로 https://www.chosun.com/economy/tech_it/2026/12/31/RGHOSIIBRFE7TPIUYTAKBTYW2Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-2. **유출** (언론사 33곳)
+1. **해킹** (언론사 35곳)
+   - 대학 연쇄 해킹 에 홍익대, 통합로그인 이중인증 전면 의무화…학생·교... https://www.dailysecu.com/news/articleView.html?idxno=210613
+   - [분석] 잇따른 국내 해킹, 원인은 무엇인가…KISA가 분석한 랜섬웨어·정... https://www.dailysecu.com/news/articleView.html?idxno=210612
+   - 이공계 취업교육 플랫폼 '렛유인' 해킹 …회원관리 기능 접근통제 미흡으... https://www.dailysecu.com/news/articleView.html?idxno=210611
+2. **유출** (언론사 29곳)
+   - 구글 보안까지 뚫렸다… ‘제미나이 4’ 코드 유출 https://www.seoul.co.kr/news/international/2026/12/31/20261231013004?wlog_tag3=naver
    - AI 선두 '구글'도 뚫렸다… 제미나이 2종 코드 유출 https://www.mt.co.kr/world/2026/12/31/2026123019123634550
    - 글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출 …최대 13만4천여 명... https://www.dailysecu.com/news/articleView.html?idxno=210610
-   - [긴급진단]AI 해킹 글로벌 금융권 비상… 개인정보 유출 700만명 넘어 https://www.newsclaim.co.kr/news/articleView.html?idxno=3089312
-3. **보안** (언론사 28곳)
+3. **보안** (언론사 29곳)
+   - 구글 보안까지 뚫렸다… ‘제미나이 4’ 코드 유출 https://www.seoul.co.kr/news/international/2026/12/31/20261231013004?wlog_tag3=naver
    - 해킹 표적 된 냉장고·TV… ‘ 보안 AS’ 새 과제로 https://www.chosun.com/economy/tech_it/2026/12/31/RGHOSIIBRFE7TPIUYTAKBTYW2Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - ' 보안 점수 조작' 선관위 직원들 오늘 구속 심사 https://www.ytn.co.kr/_ln/0103_202612310003509156
-   - 용인시의사회, 비대면 진료 중개 플랫폼 보안 점검·대책 건의 https://www.medigatenews.com/news/4235554908
 4. **게임** (언론사 20곳)
    - 2,200만장 판 메챠 카멜레온, 신작 대전 게임 도 예고 https://www.inven.co.kr/webzine/news/?news=325053
    - [오딘Q] 게임 넘어 한 편의 영화로 승부한다 https://www.gametoc.co.kr/news/articleView.html?idxno=114411
@@ -74,12 +74,24 @@
    - 네이버 ·두나무 합병 무산… K핀테크 미래에 ‘찬물’ https://www.chosun.com/economy/tech_it/2026/12/31/PMG7OQ2MCFB35IPFW6PHS2TT5Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - "혁신성장 발목 잡는 결정"… 네이버 ·두나무 결합 불허에 여권까지 쓴소... https://www.newsis.com/view/NISX20261230_0003930321
    - 네이버 -두나무 합병 무산…디지털자산 산업·투자사 '직격탄' https://news.mtn.co.kr/article/2026123017420547857
-6. **구글** (언론사 15곳)
+6. **구글** (언론사 17곳)
+   - 구글 보안까지 뚫렸다… ‘제미나이 4’ 코드 유출 https://www.seoul.co.kr/news/international/2026/12/31/20261231013004?wlog_tag3=naver
+   - 구글 최신AI ‘제미나이4’ 해킹에 털렸다… FBI, 수사 착수 https://www.donga.com/news/Economy/article/all/20261231/135294785/2
    - 흔들리는 엔비디아 제국...구글로 눈 돌리는 고객들 https://biz.sbs.co.kr/article_hub/20000355993?division=NAVER
-   - AI 선두 '구글'도 뚫렸다… 제미나이 2종 코드 유출 https://www.mt.co.kr/world/2026/12/31/2026123019123634550
-   - 구글 최첨단 AI ‘설계도’ 털렸다 https://www.chosun.com/economy/tech_it/2026/12/31/4XSXA2RNKRBC5KNX6MRVCGDY6I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 
 ## 최근 자동차·오토바이 소식
+- [주간 거래소 외국인] AI 열풍에 전력기기까지…효성중공업·HD현대일렉... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519429
+- [주간 거래소 기관] 삼성전자·SK하이닉스 쓸어 담았다…셀트리온·삼성... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519428
+- 현대차 독일법인장 “중국차 공세는 기회…아시아 브랜드로 시선 끌어” (hani.co.kr) https://www.hani.co.kr/arti/economy/car/1294441.html
+- 판매 마진 14%…중국차, 독일 딜러 잡으니 고객이 따라왔다 (hani.co.kr) https://www.hani.co.kr/arti/economy/car/1294439.html
+- 호텔 스타트업 더휴식, 메리어트 전략적 투자 유치 [투자 ABC] (sedaily.com) https://www.sedaily.com/article/20132773?ref=naver
+- 머니투데이 오프라인 헤드라인-31일 (mt.co.kr) https://www.mt.co.kr/society/2026/12/31/2026123022534610690
+- 외주 개발로 매출 100억 넘긴 이곳…AI챗봇 서비스 선보인 이유 (mt.co.kr) https://www.mt.co.kr/future/2026/12/31/2026122209075847682
+- [2026 완성차 5사 성적표/⑤끝]한국GM, 수출 늘수록 남 좋은 일?…관세·... (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=122370
+- 현대차 위해 테슬라 FSD 막자? 한미 술렁이는 박용진 발언 (joongang.co.kr) https://www.joongang.co.kr/article/25492286
+- 오라클, 브로드컴서 대출받아 오픈AI칩 산다...'탈엔비디아' 가속 外 [글... (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355998?division=NAVER
+- 현대차 등 아시아 빅3, 美서 '디트로이트 빅3' 첫 추월 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355996?division=NAVER
+- 가덕도 신공항, ‘AI 스마트공항’ 24개 과제 추진 (donga.com) https://www.donga.com/news/Society/article/all/20261230/135293509/2
 - 현대차·기아 '주춤'… 새해 승부수 ' 신차 ' (mt.co.kr) https://www.mt.co.kr/industry/2026/12/31/2026123019262769462
 - 헝가리 배터리협회장 보조금 분쟁 경고, 삼성SDI·SK온 등 한국계 투자 ... (g-enews.com) https://www.g-enews.com/view.php?ud=2026123021392650872bd56fbc3c_1
 - 쏘렌토 대 싼타페…불붙는 새해 패밀리카 경쟁 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01462886645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
@@ -88,37 +100,25 @@
 - 中 충칭 병원, 휴머노이드 로봇으로 항암치료제 시술 모니터링 (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50364
 - [분석] 대동은 숨기지 않았다, 우리가 읽지 않았다 (farminsight.net) https://www.farminsight.net/news/articleView.html?idxno=17465
 - 정명근 화성시장 "새해 가장 듣고 싶은 말은 '우리 동네 이렇게 달라졌... (kpinews.kr) https://www.kpinews.kr/newsView/1065544178317450
-- '농슬라'라는 신기루, 3년 전부터 울린 경고음 (farminsight.net) https://www.farminsight.net/news/articleView.html?idxno=17464
-- 테슬라, 3년 만에 연간 인도량 증가 전망…유럽이 회복 견인 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=682892
-- 12월 30일 장 마감 후 주요 공시 (seoulfn.com) https://www.seoulfn.com/news/articleView.html?idxno=647349
-- 부산발 딥테크 씨아이티(CIT), FLY ASIA와 함께 AI 반도체 패키징 '구리의... (kr.aving.net) https://kr.aving.net/news/articleView.html?idxno=1818344
-- 방사청, 무인수색차량 Block-I 체계개발 완료…수색·정찰 수행 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797243
-- [미네르바의 눈] 물류단상(物流斷想): ‘무인트럭 상용화’, 앞당길 방... (news2day.co.kr) https://www.news2day.co.kr/article/20261230500262
-- [취재일기] ‘말산업 등’으로 묶어 한국원자력안전재단 옮긴다는 정부 (joongang.co.kr) https://www.joongang.co.kr/article/25492239
-- 호수 덮는 부유쓰레기, AI 무인로봇 수거 방안 제시 (kado.net) https://www.kado.net/news/articleView.html?idxno=2094872
-- [고영경의 마켓 나우] 일본차 아성 흔드는 중국 전기차 립프로깅 (joongang.co.kr) https://www.joongang.co.kr/article/25492232
-- 중고차 몸값 떨어진다, 전기차만 빼고… (joongang.co.kr) https://www.joongang.co.kr/article/25492219
-- 잠정 관세 한 달…中 특수강봉강 수입 90% 급감, 철강업계 숨통 트이나 (tf.co.kr) https://news.tf.co.kr/read/economy/2406936.htm
-- 백화점은 웃지만 대형마트는 주춤…내년 유통업계 온도 차 (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=39059
 
 ## 최근 IT 소식
-- [사설] 반도체 는 날았지만 민생은 힘겨웠던 2026년 한국 경제 (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301714578700430
-- 흔들리는 엔비디아 제국...구글로 눈 돌리는 고객들 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355993?division=NAVER
-- 삼전닉스 '장기 계약' 전략… 내년 D램값 천장 닫는다 (mt.co.kr) https://www.mt.co.kr/industry/2026/12/31/2026123019274831155
-- 나홀로 일주일만에 18억 매출… AI 로 다시 쓰는 기업 성공 방정식 (mt.co.kr) https://www.mt.co.kr/future/2026/12/31/2026122215010010887
-- AI 구독료 100만원 내면 75만원은 인프라로…지역에 남는 건 '고용 수십... (mt.co.kr) https://www.mt.co.kr/tech/2026/12/31/2026122110414288822
-- AI 선두 '구글'도 뚫렸다… 제미나이 2종 코드 유출 (mt.co.kr) https://www.mt.co.kr/world/2026/12/31/2026123019123634550
-- 61조 원 향하는 인도 대형가전 시장…샤오미 가세 채비에 삼성은 절전·... (g-enews.com) https://www.g-enews.com/view.php?ud=202612301921228132fbbec65dfb_1
-- 프랑스 총리 "AI 활용한 전례 없는 사이버 공격 물결 직면" (news1.kr) https://www.news1.kr/world/europe/6403809
-- 글로우픽, 117만 계정 해킹 이어 별도 개인정보 유출 …최대 13만4천여 명... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210610
-- [전망 2027·피지컬AI 리포트②] 엔비디아 로봇 플랫폼 확대…셰플러 수... (g-enews.com) https://www.g-enews.com/view.php?ud=2026123018134960562bd56fbc3c_1
-- ‘신세계家 3세’ 애니, 명품 지갑 속 현금 2000원…부모님 당부 때문 (sports.donga.com) https://sports.donga.com/ent/article/all/20261230/135294935/1
-- 알파벳, 제미나이 코드 탈취를 ‘중대 사고’로 공시하고 재무 영향은 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187866
-- “한 앱 소리만 낮추려면”… 윈도우 볼륨 믹서에서 따로 조절 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434103
-- [2027 세계 경제안보 질서 대전환②] 수출길 막힌 중동, 석유 의존 줄일... (g-enews.com) https://www.g-enews.com/view.php?ud=202612301835376557fbbec65dfb_1
-- [연말특집] 로봇신문이 선정한 '2026년 해외 10대 로봇뉴스' (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50345
-- “인물은 그대로, 배경만 밝게”…라이트룸 클래식 일괄 조정 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434081
-- 인도중앙은행, 은행권에 24개 초과 AI 사이버 모의훈련 요구 (g-enews.com) https://www.g-enews.com/view.php?ud=2026123022260942088c1ed9d56c_1
-- 야수 수집과 캠프 건설을 결합한 '비스트 서바이버' 스팀 얼리 액세스 ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229853
-- SK하이닉스, GPU 위에 D램 얹는 sHBM 2027년 시제품 목표…청주서 검증 착... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187864
-- 한 번 구매하면 모든 추가 콘텐츠 무료! RTS '마스터 오브 시빌라이제이... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229857
+- [주간 코스닥 외국인] 반도체 도 옥석 가리기…태성·샘씨엔에스 사고 테... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519431
+- [주간 코스닥 기관] 에코프로 형제부터 대주전자재료까지…2차전지 소재... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519430
+- [주간 거래소 외국인] AI 열풍에 전력기기까지…효성중공업·HD현대일렉... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519429
+- [주간 거래소 기관] 삼성전자·SK하이닉스 쓸어 담았다…셀트리온·삼성... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519428
+- 대학 연쇄 해킹 에 홍익대, 통합로그인 이중인증 전면 의무화…학생·교... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210613
+- 코스피 23% 뛰었는데 내 계좌는 왜…삼성전자·SK하이닉스 고점에 산 개... (segye.com) https://www.segye.com/newsView/20261231500836?OutUrl=naver
+- 조선소서 용접하고 장바구니 결제까지…채팅창 밖으로 나온 AI (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01489126645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [분석] 잇따른 국내 해킹, 원인은 무엇인가…KISA가 분석한 랜섬웨어·정... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210612
+- 구글 보안까지 뚫렸다… ‘제미나이 4’ 코드 유출 (seoul.co.kr) https://www.seoul.co.kr/news/international/2026/12/31/20261231013004?wlog_tag3=naver
+- [경제 단신] 삼성, CES서 차세대 게이밍 모니터 공개 외 (segye.com) https://www.segye.com/newsView/20261230515068?OutUrl=naver
+- [단독] 모두의 AI ‘에이닷올’ 답변 출처 논란… 검색 순위 높은 문서... (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/31/NVDKD5HNTZET3B4JNBD2IRDPRI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 외주 개발로 매출 100억 넘긴 이곳… AI 챗봇 서비스 선보인 이유 (mt.co.kr) https://www.mt.co.kr/future/2026/12/31/2026122209075847682
+- [2026 결산-⑪방산] 수출 수주 '반토막'…한화-KAI 인수 논란·LIG 비리 의... (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5100644
+- 이공계 취업교육 플랫폼 '렛유인' 해킹 …회원관리 기능 접근통제 미흡으... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210611
+- 오라클, 브로드컴서 대출받아 오픈AI칩 산다...'탈엔비디아' 가속 外 [글... (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355998?division=NAVER
+- [정해균의 Zoom-人] 인물로 돌아본 2026년…올해 대한민국 경제·산 업계 ... (newsinside.kr) https://www.newsinside.kr/news/articleView.html?idxno=5083044
+- 오픈AI 칩에 21조원 쏟아붓는 오라클…한미 반도체 도 주목받는 이유는? (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519422
+- 메모리 대란의 나비효과…삼성전기 AI용 MLCC로 웃는 이유 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065620375397698
+- 구글 최신AI ‘제미나이4’ 해킹에 털렸다… FBI, 수사 착수 (donga.com) https://www.donga.com/news/Economy/article/all/20261231/135294785/2
+- 세계 정상 오른 화이트해커의 고민... "후배 어떻게 길러야 하나" (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122910220005101?did=NA

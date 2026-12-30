@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-31 04:24 (한국 시간)
+갱신: 2026-12-31 05:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 87건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
+- **혈당** (질환·증상, 기사 86건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
 - **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 효능
 - **당뇨** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 부작용, 효능, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 18건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
@@ -18,6 +18,9 @@
 - **수면** (운동·생활, 기사 5건) · 많이 다룬 방향: 먹는 법, 부작용
 
 ## 최근 24시간 건강 소식
+- 650만명 받은 대장암 검사…고위험군 1기 절반이나 놓쳤다고? (segye.com) https://www.segye.com/newsView/20261231500803?OutUrl=naver
+- [건강포커스] 고강도 인터벌 트레이닝 효과 는…"우울감·불안·분노 줄어... (yna.co.kr) https://www.yna.co.kr/view/AKR20261230150500009?input=1195m
+- “0~5세, 면역 골든타임”…약사 엄마가 아침마다 먹인 이 음식 (joongang.co.kr) https://www.joongang.co.kr/article/25492275
 - “식욕 조절 효과도”… 최화정이 꼭 구비한다는 ‘이 음식 ’, 뭘까? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123001901.html
 - “1년 만에 25kg 감량”… 53세 교장 선생님이 끊은 ‘최악의 음식’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123001844.html
 - 연말 모임 앞두고 미 전역 ‘4중 바이러스’ 비상 … 독감 감염 1,000만 ... (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=514246
@@ -45,6 +48,3 @@
 - LG생활 건강 실크테라피, 41주년 신제품 '블루 펩타이드 에센스' 출시...... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612301320565120d0a8833aad_23
 - “1월부터 진짜 운동 한다”⋯초보자도 부담없는 근력 운동 3가지 (kormedi.com) https://kormedi.com/?p=2932717
 - 출산 후 엄마 건강은 잘 챙기는데… 아빠는 괜찮을까? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002500.html
-- "새해 해돋이 갈 때 꼭 챙기세요"… 저체온증 예방 하는 필수 보온템 5가... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71886
-- 건보공단, 2028년도 환산지수 산출·개편 연구 착수 및 '2025 건강검진 통... (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733886
-- 아누아, '배리어 리부트' 3종...베라펙트, 고 효능 스킨케어 브랜드 도약 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=793723

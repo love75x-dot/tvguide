@@ -1,17 +1,17 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-30 14:10 (한국 시간)
+갱신: 2026-12-30 15:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 69건) · 많이 다룬 방향: 주의, 절약, 방법, 추천
-- **김장** (계절 살림, 기사 34건)
+- **김장** (계절 살림, 기사 35건)
 - **보일러** (계절 살림, 기사 19건) · 많이 다룬 방향: 절약, 방법
 - **전기요금** (생활비·절약, 기사 18건) · 많이 다룬 방향: 절약
 - **관리비** (생활비·절약, 기사 17건) · 많이 다룬 방향: 절약
 - **가습기** (계절 살림, 기사 14건) · 많이 다룬 방향: 주의
-- **페인트** (인테리어·가구, 기사 10건)
+- **페인트** (인테리어·가구, 기사 11건)
 - **결로** (청소·세탁, 기사 7건)
 - **정리** (정리·수납, 기사 6건) · 많이 다룬 방향: 방법
 - **동파** (계절 살림, 기사 4건) · 많이 다룬 방향: 주의
-- **생활비** (생활비·절약, 기사 3건)
+- **생활비** (생활비·절약, 기사 4건)
 - **공기청정기** (계절 살림, 기사 2건)
 - **신혼집** (인테리어·가구, 기사 2건)
 - **이사** (정리·수납, 기사 2건)
@@ -33,6 +33,16 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 청양군, 내년 3월 15일까지 한파 쉼터 360개소 집중 점검 실시 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=522519
+- 고흥군, 재생에너지 설비 450곳 보급 완료 (newspim.com) https://www.newspim.com/news/view/20261230000897
+- 박찬대 인천시장, 취약계층 주거환경 개선에 민관 협력 강화...안심집 1... (ajunews.com) https://www.ajunews.com/view/20261230114404772
+- 경북개발공사·대구도시개발공사, 신공항 예정지 360가구에 방한용품 지... (imaeil.com) https://www.imaeil.com/page/view/2026123011452444934
+- KCC, 오늘의집과 손잡고 아동복지시설 새단장… 친환경 페인트 지원 (s-journal.co.kr) https://www.s-journal.co.kr/news/articleView.html?idxno=46917
+- 포항시시설관리공단, 한파 대비 옥외근로자 현장점검… 방한용품 90개 전... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=101066
+- 신한은행·체인지메이커, 취약계층 120가구에 김장 김치… 가구당 6.5kg (viva100.com) https://www.viva100.com/article/20261230500680
+- 보은군, 청년농촌보금자리 임대주택 28세대 모집 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=736452
+- 전북도, 2027년 162개 시책 바뀐다…도민 생활비·소득 지원 확대 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=726630
+- 홈플러스 사실상 폐점 위기…1월 10일 입점업체 영업도 중단 (sedaily.com) https://www.sedaily.com/article/20132613?ref=naver
 - 포항북부소방서, 겨울철 난방 용품 화재 예방 안전수칙 준수 당부 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=736023
 - [르포] 기약 없이 홈플러스에 남아 버티는 상인들 (kpinews.kr) https://www.kpinews.kr/newsView/1065599489668783
 - [119기고] 겨울철 난방 용 전열기기, 안전한 사용이 먼저입니다 (fpn119.co.kr) http://fpn119.co.kr/261589
@@ -43,13 +53,3 @@
 - 인천시 '환경보건 안심집' 후원 기업 3곳으로 확대…1억 1600만 원 기탁 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20261230010010191
 - 단양군 하수도 관리비 63억 낮췄다 (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2324068
 - 매년 100억원 지원에도 28억원 자본잠식…안갯속 광주FC 살림 (thevaluenews.co.kr) http://www.thevaluenews.co.kr/news/view.php?idx=204886
-- 한전, 전남지역 에너지 절약 우수학교 8곳 선정 총 650만 원 상금 수여 (pressian.com) https://www.pressian.com/pages/articles/2026123013031658391?utm_source=naver&utm_medium=search
-- 내셔널그리드, 뉴욕주 요금 인상 추진 (koreadaily.com) https://www.koreadaily.com/article/20261229204223693
-- 냉장고가 알아서 전력 아낀다… 전기 료 잡는 ‘AI 집사’? (ichannela.com) https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000566760
-- KB금융, 국민연금공단 'NPS 햇빛발전소' 건립 지원…재생에너지 수익 지... (polinews.co.kr) https://www.polinews.co.kr/news/articleView.html?idxno=751966
-- KCC, 친환경 페인트로 아이들에게 쾌적한 생활공간 선물 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=309536
-- 인천시, 지역기업 3곳과 '환경보건 안심집' 확대 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261230500239
-- [에너지 리포트] 수익성 하락에 LMP까지...태양광 사업자 '설상가상' (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1440152
-- 모나리자, 거실부터 주방 까지 다용도 청소 용품 주목…위생 용품 3종 제안 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519210
-- 며느리 ‘우정 타투’ 본 시모 “술집 여자나 하는 것” 막말…문신이 ... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10984089?ref=naver
-- 아파트 주방까지 들어온 피지컬 AI..조리 자동화 경쟁 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125220

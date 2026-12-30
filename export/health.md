@@ -1,50 +1,50 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-30 14:10 (한국 시간)
+갱신: 2026-12-30 15:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 89건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
-- **독감** (질환·증상, 기사 29건) · 많이 다룬 방향: 부작용, 효능
+- **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 효능
 - **당뇨** (질환·증상, 기사 18건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
-- **콜레스테롤** (질환·증상, 기사 11건) · 많이 다룬 방향: 먹는 법, 에 좋은
-- **혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은, 부작용
+- **콜레스테롤** (질환·증상, 기사 13건) · 많이 다룬 방향: 먹는 법, 에 좋은
+- **요가** (운동·생활, 기사 9건) · 많이 다룬 방향: 에 좋은
+- **유산균** (영양제, 기사 9건) · 많이 다룬 방향: 먹는 법, 효능
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **단백질** (영양제, 기사 8건) · 많이 다룬 방향: 먹는 법
-- **요가** (운동·생활, 기사 8건) · 많이 다룬 방향: 에 좋은
-- **유산균** (영양제, 기사 8건) · 많이 다룬 방향: 먹는 법, 효능
+- **혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 부작용
 - **고혈압** (질환·증상, 기사 7건)
 - **다이어트** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능
 - **우울증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **골다공증** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
-- **대상포진** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은
 - **면역력** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 먹는 법
+- **염증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 에 좋은
 
 ## 최근 24시간 건강 소식
-- 건강검진 10명 중 6명 이상 신호…'양호' 판정 10%도 안 돼 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=899851
-- 매일유업, '썬화이버 밥' 건강 증진 결과 공개···LDL 23mg/dL↓ (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=247520
-- K2 Safety, 건설현장 근로자 대상 한랭 질환 예방 캠페인 실시 (dt.co.kr) https://www.dt.co.kr/article/12103198?ref=naver
-- 교원 빨간펜, 단백질·칼슘·프로바이오틱스 담은 건기식 선보여 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612301406205066204ead0791_12
-- 매일유업, 식이섬유 섭취 임직원 건강 지표 추적…LDL 콜레스테롤 23㎎/d... (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612301403299577204ead0791_12
-- [기고] 겨울철 반복되는 감기 증상, 초기부터 회복기까지 단계별 관리 ... (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=890971
-- “기운 없을 땐 초콜릿?”⋯오히려 더 지친다, 피로 덜어주는 음식 4가... (kormedi.com) https://kormedi.com/?p=2933538
-- 매일유업, 구내식당서 식이섬유 섭취 연구…LDL 콜레스테롤 평균 20% 감... (etnews.com) https://www.etnews.com/20261230000291
-- 살짝 넘어졌을 뿐인데 고관절 골절…나이 들수록 위험 더 커진다 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634331
-- "혈액암에 뇌졸중까지 겹치면"…사망 위험 2배 (newsis.com) https://www.newsis.com/view/NISX20261230_0003929439
-- “한 끼라도 덜 먹으면 살 빠지겠지”…아침 굶었다가 뜻밖의 결과 (mk.co.kr) https://www.mk.co.kr/article/12245960
-- "밥에 한스푼 넣어 혈당·콜레스테롤 관리" 매일유업 '셀렉스 썬화이버... (catchnews.kr) https://www.catchnews.kr/news/articleView.html?idxno=132232
-- “고 효능 스킨케어 브랜드로 도약” 비건이펙트, ‘베라펙트’로 새 출... (sports.donga.com) https://sports.donga.com/economy/article/all/20261230/135290495/1
-- 비건이펙트, 브랜드명 '베라펙트'로 새 출발… 고 효능 스킨케어 도약 (globalepic.co.kr) https://www.globalepic.co.kr/view.php?ud=2026123013442768854ee4ea3d05_29
-- 130명 추진위 출범·서명 운동 돌입…의정부시, 국제스케이트장 유치 본... (inews24.com) http://www.inews24.com/view/9993205
-- 남들은 춥다는데 나만 화끈… 겨울밤 잠을 깨우는 갱년기 증상 (edu.donga.com) https://edu.donga.com/news/articleView.html?idxno=114725
-- "무엇을 얼마나 먹을까"…농촌진흥청, 맞춤형 건강식단 21종 공개 (srtimes.kr) http://www.srtimes.kr/news/articleView.html?idxno=221674
-- 림프종 진단 후 뇌졸중 발생시, 사망 위험 껑충 (whosaeng.com) http://www.whosaeng.com/176596
-- KMI한국의학연구소, 광주 북구에 겨울나기 성금 1000만원 기탁 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733820
-- 인천 검단구, 한파 취약계층에 방한 이불 180채·예방물품 300개 지원 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2036782
-- [브레인클래스] 바삭하고 노릇할수록 위험하다? 뇌 건강 을 위협하는 당... (brainmedia.co.kr) http://www.brainmedia.co.kr/BrainTraining/25812
-- [뉴로카운슬링] 노화인가, 우울인가, 치매인가 (brainmedia.co.kr) http://www.brainmedia.co.kr/Insight/25809
-- [헬스의 정석] 근력운동에 관해 이런 거 궁금하지 않았나요? (brainmedia.co.kr) http://www.brainmedia.co.kr/Opinion/25811
-- 건보공단, 2028년 환산지수 산출·개편 연구 착수 (newsis.com) https://www.newsis.com/view/NISX20261230_0003929393
-- 매일유업, 식이섬유 섭취 연구서 혈당·콜레스테롤 수치 변화 확인 (thetracker.co.kr) https://thetracker.co.kr/View.aspx?No=4380082
-- 단백질부터 유산균까지 한 번에…교원 빨간펜, 가족 영양식 시장 공략 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=143489
-- “댕냥이도 ‘그린바이오’로 건강하게”… 정부 지원 속 치료제 개발 ... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261230509559
-- ‘가장 흔한 혈액암’ 진단 후 뇌졸중 덮치면⋯사망 위험 2.3배 (kormedi.com) https://kormedi.com/?p=2933897
-- 지난해 건강검진 수검자 3명 중 2명 질환 보유·의심 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5100885
-- 교원 빨간펜, 건강기능식품 '에브리 채움' 출시…제품군 확대 (newsinside.kr) https://www.newsinside.kr/news/articleView.html?idxno=5082760
+- 조윈·써니바이오, AI 암 예방 솔루션 라이선싱 계약 (etnews.com) https://www.etnews.com/20261230000348
+- 건강검진 받은 남성 10명 중 8명 대사증후군 위험요인…청년 4명 중 1명... (etnews.com) https://www.etnews.com/20261230000346
+- 잇몸병, 단순한 구강 질환 넘어 전신 건강에도 영향…조기 진단·관리 중... (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=159073
+- “할머니 돼서도 할 것”…박소담, 갑상선암 극복 후 푹 빠진 ‘이 운동... (kormedi.com) https://kormedi.com/?p=2932461
+- 국가 일반건강검진 3명 중 2명꼴로 질환있거나 의심...정상 판정 35.9% (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46622
+- 매일유업, 썬화이버 건강 관리 가능성 확인…임직원 건강지표 분석 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261230500386
+- 산후운동·한약까지 포함…영주시, 산후조리비 150만원 시대 (segye.com) https://www.segye.com/newsView/20261230511905?OutUrl=naver
+- 유한양행, 신약 후보물질 합성 전 효능 ·물성 예측...AI 플랫폼 구축 (asiaa.co.kr) https://www.asiaa.co.kr/news/articleView.html?idxno=278315
+- 퓨어바이탈랩, 초록우산에 1000만 원 상당 유산균 후원 (busan.com) https://www.busan.com/view/busan/view.php?code=2026123014461278065
+- K2 Safety, 한랭 질환 예방 캠페인 전개… 건설 근로자 지원 (magazine.hankyung.com) https://magazine.hankyung.com/business/article/202612301180b
+- [ 건강 칼럼] 밤마다 뒤척이는 불면증, 잠만의 문제가 아닌 몸 전체를 함... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=99399
+- 삼성서울병원 연구진 “림프종 진단 뒤 뇌졸중 오면 사망 위험 2.28배” (etoday.co.kr) https://www.etoday.co.kr/news/view/2666790
+- [건강 칼럼] 설 연휴 전 맞은 보툴리눔 톡신, 이마는 달라졌는데 사각턱... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=99397
+- 매일유업, '셀렉스 썬화이버' 추적연구로 혈당 ·콜레스테롤 개선 확인 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029995
+- 셀트리온, 자가면역질환 신약 'CT-P77' 韓·美 임상 1상 신청 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950153.html
+- 매일유업, 식이섬유 활용 임직원 건강지표 추적 연구 결과 공개 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1030799
+- 양산시, 새해 한파 대비 천성산 해맞이 공식행사 원효암으로 옮겨 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=727171
+- 위고비 다음 수는 '아밀린'…노보 '글렘웨이' 美 승인, 효능 대신 '가격... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=100540
+- [ 건강 칼럼] 사고 당일엔 멀쩡했는데, 며칠 뒤 목이 굳는 이유 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=99398
+- 교원 빨간펜, 건강기능식품 '에브리 채움' 내년 1월 출시 (newspim.com) https://www.newspim.com/news/view/20261230000857
+- 매일유업, 구내식당서 식이섬유 제공…"임직원 콜레스테롤 수치 개선" (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=159052
+- [요즘, 건강] 새해 건강 목표에 '뼈'도 넣으셨나요? (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=899861
+- 세라젬, 순환 건강 관리 제품 판매 확대···체어 11월 114% 증가 (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=163915
+- 창립 20주년 맞는 유럽혈우병학회…2027년 혈우병 치료의 새로운 방향은 (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46560
+- 심근경색 오기 수년 전…AI, 심장 CT서 숨은 위험 신호 찾아냈다 (newsis.com) https://www.newsis.com/view/NISX20261230_0003929478
+- 체력 약한 노년층, 만성질환자 치과 임플란트 전 확인할 점은?? (ikoreanspirit.com) http://www.ikoreanspirit.com/news/articleView.html?idxno=89003
+- 포스코 포항제철소, 출퇴근 전후 '데일리 요가'로 직원 건강 챙긴다 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1030823
+- 뮨라이트, 광치료 반려동물 AI 식기, CES 2027 혁신상 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026123014170001419?did=NA
+- 연말연초 체형 관리 수요 속 지방분해주사 활용 범위와 부작용 주의점 (livesnews.com) https://www.livesnews.com/news/article.html?no=67649
+- 매일유업, 구내식당에 '썬화이버 밥' 도입…임직원 건강 지표 개선 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5101023

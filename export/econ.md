@@ -1,45 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-30 13:11 (한국 시간)
+갱신: 2026-12-30 14:10 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 36곳)
-   - 대구도시 철도 1호선 영천 도심까지 연장 확정… 광역 교통망 확충 청신호 https://www.kbsm.net/news/view.php?idx=548067
-   - ‘제5차 국가 철도 망 계획’에 충남 5개 노선 반영 https://www.kukinews.com/article/view/kuk202612300119?mtm_campaign=naver
-   - 경남 철도 망 확충 청신호…신규 4개 노선 확정 https://www.mhj21.com/news/articleView.html?idxno=255583
-2. **부동산 호재** (언론사 19곳)
-   - 하우징헤럴드 선정 2026 정비사업 10大 뉴스 https://www.housingherald.co.kr/news/articleView.html?idxno=63820
-   - 강민석 IPARK현대산업개발 대표이사, 목련마을 재건축 현장 점검... 설계... https://www.getnews.co.kr/news/articleView.html?idxno=892469
-   - 여당도 재초환< 재건축 초과이익환수제> 개정안 냈다…‘폐지’와 ‘현실... https://www.naeil.com/news/read/614100?ref=naver
-3. **월급·생활 속 경제** (언론사 51곳)
-   - 근로장려금 환수금, 내년 6월 정산 때 결정…자녀장려금부터 차감 https://www.cbci.co.kr/news/articleView.html?idxno=640084
-   - 월급 석 달치 밀리면 유죄 확정 전에도 대출 제한…상습체불 사업주 503... https://biz.heraldcorp.com/article/10984126?ref=naver
-   - 경기도교육청, 내년도 생활임금 12,990원... 최저임금 의 121.4% 수준 https://www.getnews.co.kr/news/articleView.html?idxno=892466
+   - 인천 광역 ·고속 철도 망 확충 본격화… GTX-D·E부터 영종~강화 고속도로... https://biz.heraldcorp.com/article/10984222?ref=naver
+   - 경기도 철도 29개 국가 철도 망 계획안 반영…후속 절차 본격화 https://www.newsworks.co.kr/news/articleView.html?idxno=908608
+   - 파주시 지하철 3호선 연장 등 4개 사업, 5차 국가 철도 망 계획에 반영 https://www.news1.kr/local/gyeonggi/6403128
+2. **부동산 호재** (언론사 15곳)
+   - KCH에너지, 명동 제2지구 도시정비형 재개발 2,100억원 브릿지론 체결 https://biz.heraldcorp.com/article/10984226?ref=naver
+   - '광주 첫 래미안' 들어선다… 삼성물산, 2조원 규모 재개발 수주 http://www.newswell.co.kr/news/articleView.html?idxno=24942
+   - 광명3구역, 구역지정 임박… 공공 재개발 본격 착수 https://www.arunews.com/news/articleView.html?idxno=71456
+3. **월급·생활 속 경제** (언론사 48곳)
+   - 내년 최저임금 인상, 자영업자 상황은 https://www.newsis.com/view/NISI20261230_0002336764
+   - 영덕군, 공무원·공무직 노조와 단체·임금협약 체결 https://www.hidomin.com/news/articleView.html?idxno=736017
+   - 시계 팔아 월급 줬다더니…공형진, 1015만원 건보료 체납에 “분할 납부... https://www.sportsseoul.com/news/read/1659766?ref=naver
 4. **철도** (언론사 26곳)
-   - 대구도시 철도 1호선 영천 도심까지 연장 확정… 광역 교통망 확충 청신호 https://www.kbsm.net/news/view.php?idx=548067
-   - 경남 철도 망 확충 청신호…신규 4개 노선 확정 https://www.mhj21.com/news/articleView.html?idxno=255583
-   - 전남광주 철도 5개 노선, 국가 철도 망 최종 반영…11조 2천억 투입 http://www.jeollailbo.com/news/articleView.html?idxno=821282
-5. **반영** (언론사 18곳)
-   - ‘제5차 국가철도망 계획’에 충남 5개 노선 반영 https://www.kukinews.com/article/view/kuk202612300119?mtm_campaign=naver
-   - 영주시, 11년 숙원 중부권 동서횡단철도 국가 계획 반영 쾌거..."철도교통... https://www.kbsm.net/news/view.php?idx=548095
-   - 전남광주 철도 5개 노선, 국가 철도 망 최종 반영…11조 2천억 투입 http://www.jeollailbo.com/news/articleView.html?idxno=821282
-6. **대부업 대출** (언론사 9곳)
-   - 대부업 대출 잔액 14조 육박…이용자 70% "생활비 필요해서" https://www.hankookilbo.com/news/article/A2026123011390005626?did=NA
-   - 대부업 대출 14조 육박…증가분 96% 대형사에 집중 https://www.dailian.co.kr/news/view/1733781/?sc=Naver
-   - 대부업 대출 3년 만에 최대…신용 대출 73%는 '생활비' https://www.asiatime.co.kr/article/20261230500078
-7. **평가** (언론사 16곳)
-   - 대전시 '버팀이음 프로젝트' 고용부 평가 A등급 https://www.shinailbo.co.kr/news/articleView.html?idxno=5100703
-   - 퇴직연금사업자 평가 대수술…보험사 운용·관리 역량 시험대 http://www.fins.co.kr/news/articleView.html?idxno=111193
-   - 대구 서구, 지방 물가안정 평가 A등급···특교세 5천만원 확보 https://www.kbsm.net/news/view.php?idx=548115
-8. **새해** (언론사 16곳)
-   - 美 반도체 수출통제법 새해 발효…삼성·SK 중국 공장, 멈추진 않지만 ... https://www.todayeconomic.com/news/article.html?no=33514
-   - 부산 시민의 종, 2027년 새해 희망 울린다 https://www.mhj21.com/news/articleView.html?idxno=255585
-   - 사천시민 새해 달라지는 제도… 상품권·보훈·돌봄 지원 확대 https://view.asiae.co.kr/article/2026123012431159573
-9. **도수치료** (언론사 11곳)
+   - 구리시, '5개 철도 노선 시대' 개막…6호선 연장·GTX-E 확정 https://www.eroun.net/news/articleView.html?idxno=101076
+   - 파주시 지하철 3호선 연장 등 4개 사업, 5차 국가 철도 망 계획에 반영 https://www.news1.kr/local/gyeonggi/6403128
+   - 경기도 철도 29개 국가 철도 망 계획안 반영…후속 절차 본격화 https://www.newsworks.co.kr/news/articleView.html?idxno=908608
+5. **반영** (언론사 19곳)
+   - 파주시 지하철 3호선 연장 등 4개 사업, 5차 국가 철도 망 계획에 반영 https://www.news1.kr/local/gyeonggi/6403128
+   - 경기도 철도 29개 국가 철도 망 계획안 반영…후속 절차 본격화 https://www.newsworks.co.kr/news/articleView.html?idxno=908608
+   - '사천우주항공선' 제5차 국가철도망 구축계획에 최종 반영 http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261230.99099009895
+6. **찔끔** (언론사 15곳)
+   - '찔끔 감세 누구 놀리나' 반응에…이 대통령 "2.6조가 찔끔?" https://news.jtbc.co.kr/article/NB12335487?influxDiv=NAVER
+   - [속보] 李대통령, '찔끔 감세' 지적에 "그 찔끔으로 2.6조, 나라살림에 ... http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300094&t=NN
+   - 李대통령, 소득세 과표 ‘찔끔’ 조정 지적에 “2.6조 원 감면…나라살... https://www.dt.co.kr/article/12103191?ref=naver
+7. **IPARK현대산업개발 도시정비** (언론사 7곳)
+   - IPARK현대산업개발, 도시정비 6조8216억 수주…역대 최대 실적 경신 https://www.mediapen.com/news/view/1148019
+   - IPARK현대산업개발 도시정비 6조 8216억 수주…전년보다 42% 늘어 https://www.segye.com/newsView/20261230510478?OutUrl=naver
+   - IPARK현대산업개발, 도시정비 수주 6조8216억원…역대 최대 실적 https://www.ziksir.com/news/articleView.html?idxno=159045
+8. **도수치료** (언론사 11곳)
+   - 도수치료 관리 급여 개선, 수술·골절·6세 미만 사경 연 48회 인정 http://www.medical-tribune.co.kr/news/articleView.html?idxno=216577
+   - 도수치료 관리 급여 기준 완화…새로운 수술·골절 땐 연 최대 48회 인정 https://www.hemophilia.co.kr/news/articleView.html?idxno=46614
    - 자동차보험 도수치료 집중심사 대상에…진료비 관리 강화 http://www.fins.co.kr/news/articleView.html?idxno=111194
-   - 교통사고 후 받은 도수치료…내년부터 자동차보험 집중심사 https://www.edaily.co.kr/News/Read?newsId=03499766645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - 자동차보험 도수치료, 내년 선별집중심사 대상 추가 https://www.insnews.co.kr/news/articleView.html?idxno=94756
+9. **새해** (언론사 13곳)
+   - AI 주문 밀린 TSMC, 새해 또 가격 올린다 https://www.econovill.com/news/articleView.html?idxno=762837
+   - 허리띠 졸라맨 시흥시… 임병택 시장 "새해, 시민 일상에 분명한 변화" https://www.newsfreezone.co.kr/news/articleView.html?idxno=726581
+   - 1분만에 투여 끝…세계 1위 항암제 '키트루다', 새해 건보 적용 https://www.dongascience.com/news/view/81661
 
 ## 신청 마감 임박
 - 고속도로 개통 첫 연휴, 강진 반값여행 5천8백여 명 신청 (마감 2027-01-03) https://mpmbc.co.kr/NewsArticle/1552291
+- [위클리오늘] 고양시, 국가 철도 망 계획안 도민설명회 참석 (마감 2027-01-12) http://www.weeklytoday.com/news/articleView.html?idxno=807358
 - 충남경제진흥원, 글로벌 강소기업 10개사 내외 모집…1월 15일까지 (마감 2027-01-15) https://www.gukjenews.com/news/articleView.html?idxno=3796469
 - 경남TP·경남창조경제혁신센터·큐네스티, 지역 창업기업 육성 협력 (마감 2027-01-15) https://www.kukinews.com/article/view/kuk202612290208?mtm_campaign=naver
 - 수출 바우처 예산 2배로…역대 최대 3,137억 원·기업당 최대 2.4억 지원 (마감 2027-01-15) https://www.hellot.net/news/article.html?no=117443
@@ -50,33 +51,33 @@
 - 인천 남동구, 도로열선부터 주차·주거·의료복지까지 생활밀착 행정 확... (마감 2027-03-05) https://www.g-enews.com/view.php?ud=2026123011102957559ae5042aca_1
 
 ## 최근 24시간 소식
-- 반도체마저 두 달째 생산 감소…소비·투자 동반 후퇴에 기업심리 2년 만... (todayeconomic.com) https://www.todayeconomic.com/news/article.html?no=33515
-- 대구도시 철도 1호선 영천 도심까지 연장 확정… 광역 교통망 확충 청신호 (kbsm.net) https://www.kbsm.net/news/view.php?idx=548067
-- [송년특집-대구 5대 뉴스] 묵은 숙제와 새로운 희망을 안고 한 해 보낸 ... (kbsm.net) https://www.kbsm.net/news/view.php?idx=548116
-- ‘제5차 국가철도망 계획’에 충남 5개 노선 반영 (kukinews.com) https://www.kukinews.com/article/view/kuk202612300119?mtm_campaign=naver
-- 하우징헤럴드 선정 2026 정비사업 10大 뉴스 (housingherald.co.kr) https://www.housingherald.co.kr/news/articleView.html?idxno=63820
-- 자동차보험 도수치료 집중심사 대상에…진료비 관리 강화 (fins.co.kr) http://www.fins.co.kr/news/articleView.html?idxno=111194
-- [의료계 연말연시③]이웃돕기 성금부터 환자 의료비까지 (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979224
-- 문성하·박춘아 부부…발달장애인 자립 돕는 '희·노·사' "끝까지 간다... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1757884
-- 2027년 증시, ‘연중 우상향’ vs ‘상저하고’… 핵심 업종·관심주는?... (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300025&t=NN
-- 근로장려금 환수금, 내년 6월 정산 때 결정…자녀장려금부터 차감 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=640084
-- 시흥시의회, 민생현장 간담회…복지·원도심·상권 현안 점검 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5100705
-- [위클리오늘] 의정부시, 자일산림욕장 잣나무 숲 산책로 개방 (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=807349
-- 전주시, 서울행 시외버스 국민연금 공단 정차 추진…내년 1월 11일 운행 ... (pressian.com) https://www.pressian.com/pages/articles/2026123012472421758?utm_source=naver&utm_medium=search
-- 관절ㆍ안과 등 전문병원 96곳 지정⋯내년 120곳 운영 (etoday.co.kr) https://www.etoday.co.kr/news/view/2666888
-- 한은, 올해 기준금리 세차례 인상…내년에도 긴축 유지 (naeil.com) https://www.naeil.com/news/read/614136?ref=naver
-- 카니발, 내년 객실 3분의 2 벌써 예약 (naeil.com) https://www.naeil.com/news/read/614122?ref=naver
-- “중학생도 하이닉스 얘기할 때 알아챘어야”…애널리스트의 반성문 [줍... (sedaily.com) https://www.sedaily.com/article/20132577?ref=naver
-- [2026년 자본시장 결산 ④ ETF 성장과 위축] ETF, 개인투자자 주요 주식... (naeil.com) https://www.naeil.com/news/read/614137?ref=naver
-- 美 반도체 수출통제법 새해 발효…삼성·SK 중국 공장, 멈추진 않지만 ... (todayeconomic.com) https://www.todayeconomic.com/news/article.html?no=33514
-- 대외 불확실성에도 중소기업 37.2%..."내년 수출 늘어날 것" (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=736011
-- 조상호 세종시장, 행정수도특별법 제정 및 5대 핵심과제 발표 (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=366302
-- [2027 신년특집] 떠나는 대신 남았다...전북에서 내일을 만드는 청년들 (jeollailbo.com) http://www.jeollailbo.com/news/articleView.html?idxno=821245
-- 비트코인·XRP 울고 지캐시 웃고…2026년 암호화폐 시장 희비 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=726316
-- [경제, 알고 보면] 주담대 3억원, 금리 1%p 오르면 월 19만원 더 낸다··... (polinews.co.kr) https://www.polinews.co.kr/news/articleView.html?idxno=751955
-- 대전시 '버팀이음 프로젝트' 고용부 평가 A등급 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5100703
-- 임실군, 취약계층 먹거리 복지 강화…2027년 농식품바우처 신청 접수 (jeollailbo.com) http://www.jeollailbo.com/news/articleView.html?idxno=821253
-- 민생 속도전에도 꼬인 정국 출구 안 보인다 (naeil.com) https://www.naeil.com/news/read/614147?ref=naver
-- 연준 의사록 공개 앞두고 미 국채 금리 껑충 (naeil.com) https://www.naeil.com/news/read/614121?ref=naver
-- 근로소득세 과표구간 3년 만에 상향…직장인 세 부담 완화 (sedaily.com) https://www.sedaily.com/article/20132576?ref=naver
-- 급등락 ETF, 개미가 지켰다 (naeil.com) https://www.naeil.com/news/read/614148?ref=naver
+- 태릉CC 개발 첫 관문 넘었다…정부 "도심 주택공급 본격화" (iminju.net) http://www.iminju.net/news/articleView.html?idxno=174871
+- AI 주문 밀린 TSMC, 새해 또 가격 올린다 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=762837
+- [기자수첩] 대출 줄었지만 가볍지 않은 빚 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261230500557
+- '일장춘몽' 9000피…1월에 갇힌 지수·고점에 남겨진 개미 (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=734378
+- [EZ 진단] 보령, ETC 영업 분리로 수익성 반전 노려…'책임경영' 시험대 (ezyeconomy.com) https://www.ezyeconomy.com/news/articleView.html?idxno=243383
+- 구리시, '5개 철도 노선 시대' 개막…6호선 연장·GTX-E 확정 (eroun.net) https://www.eroun.net/news/articleView.html?idxno=101076
+- 파주시 지하철 3호선 연장 등 4개 사업, 5차 국가 철도 망 계획에 반영 (news1.kr) https://www.news1.kr/local/gyeonggi/6403128
+- 경기도 철도 29개 국가 철도 망 계획안 반영…후속 절차 본격화 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=908608
+- 인천 광역 ·고속 철도 망 확충 본격화… GTX-D·E부터 영종~강화 고속도로... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10984222?ref=naver
+- '사천우주항공선' 제5차 국가철도망 구축계획에 최종 반영 (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261230.99099009895
+- 이천 고담·대월 하이패스IC 인천방향 30일 우선 개통 …SK하이닉스 접근... (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=925786
+- IPARK현대산업개발, 도시정비 6조8216억 수주…역대 최대 실적 경신 (mediapen.com) https://www.mediapen.com/news/view/1148019
+- 허리띠 졸라맨 시흥시… 임병택 시장 "새해, 시민 일상에 분명한 변화" (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=726581
+- 내년 최저임금 인상, 자영업자 상황은 (newsis.com) https://www.newsis.com/view/NISI20261230_0002336765
+- '야수의 심장' 서학개미, '반도체3X'만 500억 달러 (wowtv.co.kr) https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300062&t=NNv
+- 2028년 수가협상 앞두고…건보공단, 환산지수 산출방식 손본다 (news1.kr) https://www.news1.kr/bio/welfare-medical/6403134
+- 경기 정점은 4년 전…반도체가 버틴 경제, 서민 살림은 여전히 ‘냉골’ (dt.co.kr) https://www.dt.co.kr/article/12103197?ref=naver
+- 정점식 “대법원장 탄핵엔 침묵, 총리·비서실장은 실종…李정권은 ‘나... (donga.com) https://www.donga.com/news/Politics/article/all/20261230/135290681/1
+- 베트남, 올해 국가예산 세입 첫 3,000조 동 돌파…3,134조 동 추정 (insidevina.com) https://www.insidevina.com/news/articleView.html?idxno=44861
+- 포천시, 소흘읍 고모리·직동리 발전 밑그림 그린다 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045673
+- 마산↔창원↔진해 철도 로 신항 신공항까지 원 스톱 망 구축 (pennmike.com) https://www.pennmike.com/news/articleView.html?idxno=135643
+- 파주시 핵심 철도 사업 4건, 제5차 국가 철도 망 계획 모두 반영…수도권 ... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=101075
+- 충남 철도망 대전환…제5차 국가철도망 구축계획에 19조 6943억원 반영 (sisanews24.co.kr) http://www.sisanews24.co.kr/20251
+- 노인 의료 급여 환자도 혈액·혈압·구강검진 지원 … 내년 10만명 혜택 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050222.html
+- 홍승권 심평원장 "인공지능으로 건강보험 심사·평가 정확성 높일 것" (mt.co.kr) https://www.mt.co.kr/thebio/2026/12/30/2026123014034294948
+- 도수치료 관리 급여 개선, 수술·골절·6세 미만 사경 연 48회 인정 (medical-tribune.co.kr) http://www.medical-tribune.co.kr/news/articleView.html?idxno=216577
+- [함께가자 우리ESG] HJ중공업, 취약계층에 성금 6000만원 기탁 (newslock.co.kr) http://www.newslock.co.kr/news/articleView.html?idxno=143718
+- 도수치료 관리 급여 기준 완화…새로운 수술·골절 땐 연 최대 48회 인정 (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46614
+- 경남 철도 지도 확 바뀐다…6조 4895억 원 규모 철도 사업 4개 노선 국가계... (tf.co.kr) https://news.tf.co.kr/read/national/2407157.htm
+- 광주 군공항 이전 본격화… 민간공항 이전 2027년 말 명문화 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122920110000675?did=NA

@@ -1,19 +1,19 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-30 13:11 (한국 시간)
+갱신: 2026-12-30 14:10 (한국 시간)
 ## 지금 뜨는 요리
 - **된장전골** (알토란)
 - **산나물소갈비찜** (알토란)
 - **통조림**
 
 ## 최근 방송·유튜브 레시피 기사
+- 아이유 '굿 걸 레시피 ', KBS 방송 부적격 판정…왜? (enews.imbc.com) http://enews.imbc.com/News/RetrieveNewsInfo/529948
+- 아이유 신곡 ‘굿 걸 레시피 ’, KBS 방송 부적격…욕설·비속어 사용 (etoday.co.kr) https://www.etoday.co.kr/news/view/2666895
 - 아이유, 새 앨범 타이틀곡 ‘굿 걸 레시피 ’ KBS 가요 심의 부적격 판정 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612301238003?pt=nv
 - 아이유 정규 6집 타이틀곡 '굿 걸 레시피 ', KBS 방송 부적격 판정…"비속... (news1.kr) https://www.news1.kr/entertain/music/6402982
 - KBS 가요심의서 아이유 '굿 걸 레시피 ' 부적격…신보 12곡 중 11곡은 적격 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856237
 - 아이유 컴백 앞두고…신곡 ‘굿 걸 레시피 ’ KBS 가요심의 부적격 (mk.co.kr) https://www.mk.co.kr/article/12245878
 - CJ제일제당·한샘, 시즌3로 이어가는 '흑백 요리 사' 특수 [뉴스Q] (newsq.co.kr) https://www.newsq.co.kr/news/articleView.html?idxno=501544
 - "남은 밥, 볶지 말고 구워보세요"…해외서 난리 난 레시피 (ajunews.com) https://www.ajunews.com/view/20261229165223660
-- “칼로리 낮아 다이어트 때 딱 좋아”… 두부로 티라미수 만드는 법 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902903.html
-- 김신영 '봄동겉절이는 2006년 최고 레시피 '(mbc연예대상) [포토] (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612290209
 - '신인감독 김연경2'·'유퀴즈'·'흑백 요리 사2', 2026년 채널별 화제성 대... (slist.kr) https://www.slist.kr/news/articleView.html?idxno=793410
 - 사과 영상 올린 안성재, 곧장 ‘흑백 요리 사3’ 출격…여론은 여전히 ‘... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261229508406
 - 아이유의 파격 변신, '굿 걸 레시피 ' 뮤직비디오 티저 공개 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16312717

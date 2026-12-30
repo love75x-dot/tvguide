@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T17:10:53.603491+09:00",
+ "updated": "2026-12-30T18:10:53.050118+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 72,
+   "count": 73,
    "angles": [
     "절약",
     "주의",
@@ -12,6 +12,12 @@
     "추천"
    ],
    "items": [
+    {
+     "title": "안전강사봉사회, 진도군에 난방 용품 기탁",
+     "link": "http://www.jndn.com/article.php?aid=1798620990445886109",
+     "t": "2026-12-30T18:00:00+09:00",
+     "by": "jndn.com"
+    },
     {
      "title": "강화도 향림당 한약방, 어르신 겨울나기 난방 비 610만 원 쾌척",
      "link": "https://www.jasm.co.kr/news/view/329541/?sc=Naver",
@@ -35,19 +41,13 @@
      "link": "https://www.christiantoday.co.kr/news/379659",
      "t": "2026-12-30T15:40:00+09:00",
      "by": "christiantoday.co.kr"
-    },
-    {
-     "title": "롯데마트, '끝전' 모아 이웃에 온정… 난방 용품 등 지원",
-     "link": "https://news.bizwatch.co.kr/article/consumer/2026/12/30/0018",
-     "t": "2026-12-30T15:40:00+09:00",
-     "by": "bizwatch.co.kr"
     }
    ]
   },
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 39,
+   "count": 37,
    "angles": [],
    "items": [
     {
@@ -85,12 +85,30 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 21,
+   "count": 24,
    "angles": [
     "절약",
     "주의"
    ],
    "items": [
+    {
+     "title": "' 전기요금 1억 7천만 원 연체' 춘천 호텔 단전",
+     "link": "https://chmbc.co.kr/article/14210942",
+     "t": "2026-12-30T18:06:00+09:00",
+     "by": "chmbc.co.kr"
+    },
+    {
+     "title": "전기요금 1억 7600만원 체납…춘천 한 호텔 결국 단전",
+     "link": "https://www.news1.kr/local/kangwon/6403618",
+     "t": "2026-12-30T17:55:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "누전위험은 지도로, 예상 전기요금 은 사진 한 장으로",
+     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=231042",
+     "t": "2026-12-30T17:30:00+09:00",
+     "by": "energy-news.co.kr"
+    },
     {
      "title": "전기안전공사, AI로 누전 위험· 전기요금 안내",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519355",
@@ -102,24 +120,46 @@
      "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726643",
      "t": "2026-12-30T16:28:00+09:00",
      "by": "newsfreezone.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "관리비",
+   "kind": "생활비·절약",
+   "count": 20,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "대구 공동주택 13개 단지서 위반 314건… 관리비 로 회장 선물까지",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096159",
+     "t": "2026-12-30T17:44:00+09:00",
+     "by": "kyongbuk.co.kr"
     },
     {
-     "title": "'한 건물 세 호텔' 갈등에 전기요금 1억7천 체납…결국 단전",
-     "link": "https://www.yna.co.kr/view/AKR20261230143800062?input=1195m",
-     "t": "2026-12-30T16:27:00+09:00",
-     "by": "yna.co.kr"
+     "title": "관리비 꼬박꼬박 냈는데…홈플러스 입점업체, 새해 셧다운 예고에 분통",
+     "link": "https://www.kukinews.com/article/view/kuk202612300169?mtm_campaign=naver",
+     "t": "2026-12-30T16:46:00+09:00",
+     "by": "kukinews.com"
     },
     {
-     "title": "[시선집중] 김성환 \"가정용 전기요금 인상? 아직까지 계획 없어...검토도...",
-     "link": "https://n.news.naver.com/mnews/article/214/0001545295?sid=100",
-     "t": "2026-12-30T10:45:00+09:00",
-     "by": ""
+     "title": "통영시, 난임 시술비 횟수 제한 없이 지원… 산모건강 관리비 150만 원",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=159270",
+     "t": "2026-12-30T16:02:00+09:00",
+     "by": "ibabynews.com"
     },
     {
-     "title": "기후장관 “가정용 전기요금 인상 계획 현재로선 없다”",
-     "link": "https://www.hani.co.kr/arti/science/science_general/1294278.html",
-     "t": "2026-12-30T10:26:00+09:00",
-     "by": "hani.co.kr"
+     "title": "단양군 하수도 관리비 63억 낮췄다",
+     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2324068",
+     "t": "2026-12-30T13:57:00+09:00",
+     "by": "daejonilbo.com"
+    },
+    {
+     "title": "[단독] 與, 청년주택 '제2의 월세' 관리비 손본다",
+     "link": "https://view.asiae.co.kr/article/2026123007520519287",
+     "t": "2026-12-30T09:06:00+09:00",
+     "by": "view.asiae.co.kr"
     }
    ]
   },
@@ -161,46 +201,6 @@
      "link": "https://biz.heraldcorp.com/article/10982887?ref=naver",
      "t": "2026-12-29T12:33:00+09:00",
      "by": "biz.heraldcorp.com"
-    }
-   ]
-  },
-  {
-   "name": "관리비",
-   "kind": "생활비·절약",
-   "count": 19,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "관리비 꼬박꼬박 냈는데…홈플러스 입점업체, 새해 셧다운 예고에 분통",
-     "link": "https://www.kukinews.com/article/view/kuk202612300169?mtm_campaign=naver",
-     "t": "2026-12-30T16:46:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "통영시, 난임 시술비 횟수 제한 없이 지원… 산모건강 관리비 150만 원",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=159270",
-     "t": "2026-12-30T16:02:00+09:00",
-     "by": "ibabynews.com"
-    },
-    {
-     "title": "단양군 하수도 관리비 63억 낮췄다",
-     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2324068",
-     "t": "2026-12-30T13:57:00+09:00",
-     "by": "daejonilbo.com"
-    },
-    {
-     "title": "[단독] 與, 청년주택 '제2의 월세' 관리비 손본다",
-     "link": "https://view.asiae.co.kr/article/2026123007520519287",
-     "t": "2026-12-30T09:06:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "조경공사 하자분쟁 줄이려면…유지 관리비 별도 반영해야",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291704130150221",
-     "t": "2026-12-30T06:22:00+09:00",
-     "by": "dnews.co.kr"
     }
    ]
   },
@@ -323,7 +323,7 @@
   {
    "name": "정리",
    "kind": "정리·수납",
-   "count": 6,
+   "count": 5,
    "angles": [
     "방법"
    ],
@@ -456,6 +456,26 @@
    ]
   },
   {
+   "name": "곰팡이",
+   "kind": "청소·세탁",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "서울시 '희망의 집수리'에 민관 협력 더해져… 곰팡이 가득했던 독거노인...",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892481",
+     "t": "2026-12-30T17:18:00+09:00",
+     "by": "getnews.co.kr"
+    },
+    {
+     "title": "1인가구 겨울철 불청객 '결로· 곰팡이 '…건강부터 보증금까지 위협",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106017",
+     "t": "2026-12-28T16:46:00+09:00",
+     "by": "dailypop.kr"
+    }
+   ]
+  },
+  {
    "name": "공기청정기",
    "kind": "계절 살림",
    "count": 2,
@@ -546,20 +566,6 @@
      "link": "https://www.wikitree.co.kr/articles/1187052",
      "t": "2026-12-29T08:00:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "곰팡이",
-   "kind": "청소·세탁",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "1인가구 겨울철 불청객 '결로· 곰팡이 '…건강부터 보증금까지 위협",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106017",
-     "t": "2026-12-28T16:46:00+09:00",
-     "by": "dailypop.kr"
     }
    ]
   },

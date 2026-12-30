@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-30T17:10:53.603491+09:00",
+ "updated": "2026-12-30T18:10:53.050118+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 88,
+   "count": 89,
    "angles": [
     "에 좋은",
     "먹는 법",
     "효능"
    ],
    "items": [
+    {
+     "title": "매일유업, 구내식당 식이섬유 연구 공개…혈당·콜레스테롤 변화 관찰",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=574291",
+     "t": "2026-12-30T18:00:00+09:00",
+     "by": "joongangenews.com"
+    },
     {
      "title": "매일유업, '셀렉스 썬화이버' 추적연구로 혈당 ·콜레스테롤 개선 확인",
      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029995",
@@ -34,12 +40,6 @@
      "link": "https://kormedi.com/?p=2931796",
      "t": "2026-12-30T13:06:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "임신성당뇨병, 연속 혈당 측정기 활용… 혈당 조절 수준 비슷하고 채혈 부담...",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=103240",
-     "t": "2026-12-30T13:06:00+09:00",
-     "by": "k-health.com"
     }
    ]
   },
@@ -87,7 +87,7 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 20,
+   "count": 21,
    "angles": [
     "부작용",
     "효능",
@@ -95,6 +95,12 @@
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-30T17:49:00+09:00",
+     "by": "edaily.co.kr"
+    },
     {
      "title": "내년부터 동네의원도 ‘10분 진료’…고혈압·당뇨 환자 ‘건강생활실천...",
      "link": "https://www.joongang.co.kr/article/25492134",
@@ -118,25 +124,25 @@
      "link": "https://www.wikitree.co.kr/articles/1187416",
      "t": "2026-12-29T17:06:00+09:00",
      "by": "wikitree.co.kr"
-    },
-    {
-     "title": "임신성 당뇨 산모, 붙이는 혈당 측정기 쓰니…측정 이행률 98%",
-     "link": "https://www.news1.kr/bio/welfare-medical/6402040",
-     "t": "2026-12-29T17:00:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },
   {
    "name": "콜레스테롤",
    "kind": "질환·증상",
-   "count": 16,
+   "count": 17,
    "angles": [
     "먹는 법",
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "매일유업, 구내식당 식이섬유 연구 공개…혈당·콜레스테롤 변화 관찰",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=574291",
+     "t": "2026-12-30T18:00:00+09:00",
+     "by": "joongangenews.com"
+    },
     {
      "title": "식약처 인정 원료인데…콜레스테롤에 좋다는 ‘홍국’ 유럽서 29일부터...",
      "link": "https://kormedi.com/?p=2933221",
@@ -160,12 +166,6 @@
      "link": "https://www.ziksir.com/news/articleView.html?idxno=159052",
      "t": "2026-12-30T14:30:00+09:00",
      "by": "ziksir.com"
-    },
-    {
-     "title": "매일유업, 식이섬유 섭취 임직원 건강 지표 추적…LDL 콜레스테롤 23㎎/d...",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612301403299577204ead0791_12",
-     "t": "2026-12-30T14:04:00+09:00",
-     "by": "lawissue.co.kr"
     }
    ]
   },
@@ -211,6 +211,47 @@
    ]
   },
   {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 10,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-30T17:49:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "[매일건강] 찬바람 불수록 올라가는 혈압…겨울철 심장의 경고",
+     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1072146",
+     "t": "2026-12-30T16:06:00+09:00",
+     "by": "iusm.co.kr"
+    },
+    {
+     "title": "담배는 5년째 줄었는데 혈압 ·혈당은 왜… 40대 흡연율 21.9%의 그늘 [헬...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/30/20261230500119?wlog_tag3=naver",
+     "t": "2026-12-30T11:40:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "혈압 낮추고 싶다면?… 아침에 실천하면 좋은 습관 6가지",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201537",
+     "t": "2026-12-30T05:40:00+09:00",
+     "by": "ggilbo.com"
+    },
+    {
+     "title": "혈압 오르는 겨울, 소리 없이 커지는 ‘대동맥류’ 주의",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902473.html",
+     "t": "2026-12-30T05:01:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "고혈압",
    "kind": "질환·증상",
    "count": 9,
@@ -218,6 +259,12 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-30T17:49:00+09:00",
+     "by": "edaily.co.kr"
+    },
     {
      "title": "내년부터 동네의원도 ‘10분 진료’…고혈압·당뇨 환자 ‘건강생활실천...",
      "link": "https://www.joongang.co.kr/article/25492134",
@@ -241,12 +288,6 @@
      "link": "https://www.etoday.co.kr/news/view/2666399",
      "t": "2026-12-30T10:00:00+09:00",
      "by": "etoday.co.kr"
-    },
-    {
-     "title": "경기대 대체의학대학원 연구 팀, 국민 건강 영양조사 활용 고혈압 환자 841...",
-     "link": "https://www.hankyung.com/article/202612298683O",
-     "t": "2026-12-29T15:37:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },
@@ -327,47 +368,6 @@
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892377",
      "t": "2026-12-29T16:20:00+09:00",
      "by": "getnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "[매일건강] 찬바람 불수록 올라가는 혈압…겨울철 심장의 경고",
-     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1072146",
-     "t": "2026-12-30T16:06:00+09:00",
-     "by": "iusm.co.kr"
-    },
-    {
-     "title": "담배는 5년째 줄었는데 혈압 ·혈당은 왜… 40대 흡연율 21.9%의 그늘 [헬...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/30/20261230500119?wlog_tag3=naver",
-     "t": "2026-12-30T11:40:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "혈압 낮추고 싶다면?… 아침에 실천하면 좋은 습관 6가지",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201537",
-     "t": "2026-12-30T05:40:00+09:00",
-     "by": "ggilbo.com"
-    },
-    {
-     "title": "혈압 오르는 겨울, 소리 없이 커지는 ‘대동맥류’ 주의",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902473.html",
-     "t": "2026-12-30T05:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "병원 가려 버스 타던 산골 어르신…AI가 집에서 혈압· 혈당 관리 돕는다",
-     "link": "https://www.mt.co.kr/thebio/2026/12/30/2026121816403855719",
-     "t": "2026-12-30T04:09:00+09:00",
-     "by": "mt.co.kr"
     }
    ]
   },
@@ -798,6 +798,35 @@
    ]
   },
   {
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "효능",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "일반 카메라로 유방암 재활 효과 잡았다",
+     "link": "https://www.news1.kr/bio/welfare-medical/6403623",
+     "t": "2026-12-30T17:53:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "유방암 치료 후 '심장 건강 '도 살펴야… 심혈관질환 위험 예측보다 높아",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72034",
+     "t": "2026-12-28T18:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "유방암 검진 AI, 영국은 시험 시작…우리 정부도 도입 검토",
+     "link": "https://news.ifm.kr/news/articleView.html?idxno=488521",
+     "t": "2026-12-28T15:26:00+09:00",
+     "by": "ifm.kr"
+    }
+   ]
+  },
+  {
    "name": "폐암",
    "kind": "질환·증상",
    "count": 3,
@@ -848,28 +877,6 @@
      "link": "https://dhnews.co.kr/news/view/1065575268361796",
      "t": "2026-12-29T10:10:00+09:00",
      "by": "dhnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "유방암",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "유방암 치료 후 '심장 건강 '도 살펴야… 심혈관질환 위험 예측보다 높아",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72034",
-     "t": "2026-12-28T18:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "유방암 검진 AI, 영국은 시험 시작…우리 정부도 도입 검토",
-     "link": "https://news.ifm.kr/news/articleView.html?idxno=488521",
-     "t": "2026-12-28T15:26:00+09:00",
-     "by": "ifm.kr"
     }
    ]
   },
@@ -939,28 +946,6 @@
    ]
   },
   {
-   "name": "토마토",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "“삶의 질 전반적으로 오른다” 토마토 3개월간 매일 먹으면 생기는 일",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801038.html",
-     "t": "2026-12-28T11:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "삶이 힘들다면 토마토를 먹어라?… 3개월간 매일 섭취 해보니",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71505",
-     "t": "2026-12-27T18:00:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
    "name": "폐렴",
    "kind": "질환·증상",
    "count": 2,
@@ -993,6 +978,22 @@
      "link": "https://edu.donga.com/news/articleView.html?idxno=114725",
      "t": "2026-12-30T13:46:00+09:00",
      "by": "edu.donga.com"
+    }
+   ]
+  },
+  {
+   "name": "관절염",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "염증성 관절염 환자, 정맥에 '피떡' 잘 생겨… 일반인 대비 위험 2.28배 ...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72124",
+     "t": "2026-12-29T22:00:00+09:00",
+     "by": "hidoc.co.kr"
     }
    ]
   }

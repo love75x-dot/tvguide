@@ -1,15 +1,15 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-30 17:10 (한국 시간)
+갱신: 2026-12-30 18:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 88건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
+- **혈당** (질환·증상, 기사 89건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
 - **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 효능
-- **당뇨** (질환·증상, 기사 20건) · 많이 다룬 방향: 부작용, 효능, 먹는 법, 에 좋은
-- **콜레스테롤** (질환·증상, 기사 16건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
+- **당뇨** (질환·증상, 기사 21건) · 많이 다룬 방향: 부작용, 효능, 먹는 법, 에 좋은
+- **콜레스테롤** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
 - **유산균** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법, 효능
+- **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 부작용
 - **고혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
 - **단백질** (영양제, 기사 9건) · 많이 다룬 방향: 먹는 법
 - **요가** (운동·생활, 기사 9건) · 많이 다룬 방향: 에 좋은
-- **혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은, 부작용
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **다이어트** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능
 - **우울증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
@@ -18,33 +18,33 @@
 - **염증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 에 좋은
 
 ## 최근 24시간 건강 소식
-- '무가당 코코아'가 단 음식 욕구 정말 줄여주나요... 과학적 근거 보니 (insight.co.kr) https://www.insight.co.kr/news/588041
-- 내년부터 동네의원도 ‘10분 진료’…고혈압·당뇨 환자 ‘건강생활실천... (joongang.co.kr) https://www.joongang.co.kr/article/25492134
-- 50세 이상 10명 중 6명 '골감소증'…겨울 일조량 적어 뼈 건강에 악영향 (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60650
-- 식약처 인정 원료인데…콜레스테롤에 좋다는 ‘홍국’ 유럽서 29일부터... (kormedi.com) https://kormedi.com/?p=2933221
-- 축과원, '우리 강아지의 진짜 나이와 건강 하게 나이드는 법' 발간 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=334610
-- 한약 '마황탕', 독감 발열시간 단축과 입원율 감소 기여 입증 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425488
-- 나이 들면 적게 먹으라던데… 그래도 ‘이 음식’ 함부로 줄이지 마세요 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002195.html
-- 술자리 귀갓길 '깜빡 잠' 조심…한랭 질환 자 벌써 100명 넘었다 [헬스&라... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026123009530388924
-- 청라빛안과 전종화 대표원장, 한림 눈 건강 심포지엄서 ‘노안 교정 점안... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002752.html
-- [줌인] 매일유업, 단백질 넘어 혈당관리 시장으로…일상 식사에 주목 (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=106470
-- 림프종 진단 후 뇌졸중 겪으면 암 사망 위험 2배 ↑ (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34465
-- 홍삼과 고들빼기가 합하면 …(재)남해안권발효식품산업지원센터, 순천 ... (seoul.co.kr) https://www.seoul.co.kr/news/publicnews/2026/12/30/20261230500223?wlog_tag3=naver
-- 유한양행, AI 기반 신약 후보물질 최적화 추진…'연구 효율 향상' (100ssd.co.kr) https://www.100ssd.co.kr/news/articleView.html?idxno=215782
-- hy, 특허 유산균 HY7714가 화장품 원료로…'아이오셀'에 피부 건강 의 비... (hankyung.com) https://www.hankyung.com/article/2026123003961
-- 새해 뼈 건강부터 살펴야…50세 이상 10명 중 6명 '골감소' (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425484
-- 담배 많이 피우는데 뱃살까지…한국 40대 남성 '건강 최악' (hankyung.com) https://www.hankyung.com/article/202612301602i
-- 올해 스케일링 건보 적용 31일까지…구강유산균M18 연구 결과 는 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=433787
-- 매일유업 "셀렉스 썬화이버, 일상 건강 관리 가능성 확인" (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1440306
-- [光클릭] 교원ㆍ코웨이ㆍLG생활 건강 ㆍ현대백화점 (smarttimes.co.kr) http://www.smarttimes.co.kr/news/articleView.html?idxno=51838
-- 내년 식품·외식 트렌드 고물가에 소량·건강 소비 부상 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519316
-- [생활과건강]서울 강서구, 배회감지기에 24시간 응급 관제 추가…‘보호... (nspna.com) https://www.nspna.com/news/?mode=view&newsid=842943
-- 뇌졸중, 초기 대응이 후유증 좌우…고혈압·당뇨 등 위험인자 관리 중요 (rapportian.com) https://www.rapportian.com/news/articleView.html?idxno=244271
-- 새해 건강 관리 , 뼈부터 챙기자…50세 이상 10명 중 6명 골밀도 저하 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612300136
-- 공주시, 산림재해 예방 에 21억5500만 원 투입…지역 복지안전망 강화 (aflnews.co.kr) https://www.aflnews.co.kr/news/articleView.html?idxno=334593
-- 영양 풍부하고 바로 먹을 수 있다... 연말 고마운 사람에게 선물하기 딱... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187289
-- 한미약품, 심초음파학회서 심혈관질환 치료 전략 공유 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425478
-- [저출산 극복, 난임의사에게 길을 묻다 07] “좋은 배아를 이식했는데 ... (sports.donga.com) https://sports.donga.com/life/article/all/20261230/135290726/1
-- K2 Safety, 한랭 질환 예방 캠페인 진행 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612301623003?pt=nv
-- K2 Safety, 사계절 현장 안전 지킨다…한랭질환 예방 캠페인 전개 (businesskorea.co.kr) https://www.businesskorea.co.kr/news/articleView.html?idxno=284997
-- 조윈 “질환별로 건강 관리 제품 공급” (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10984433?ref=naver
+- 새해 피부 위해 비타민 E 400IU 매일 먹었다면 이미 늦었다…기준은 '15㎎... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856321
+- 살만 빠지는 줄 알았는데 “노화까지 늦춘다고?”…비만치료제 뜻밖의... (sedaily.com) https://www.sedaily.com/article/20132836?ref=naver
+- 만성 질환 진료비 1년새 2.8조원 늘었다 (hankyung.com) https://www.hankyung.com/article/2026123019601
+- “물 한 모금도 힘들던 날”⋯암 치료 부작용 이겨내는 식생활 지침 11가... (kormedi.com) https://kormedi.com/?p=2934042
+- 풍향계/ 우암산 아래에서 우암을 다시 보다 (dynews.co.kr) https://www.dynews.co.kr/news/articleView.html?idxno=880528
+- 매일유업, 구내식당 식이섬유 연구 공개…혈당·콜레스테롤 변화 관찰 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=574291
+- 한국철강협회, 철강업 특화 안전교육 영상 11편 공개…AI로 사고 위험 재... (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=159134
+- 수분 섭취 줄어드는 겨울철, 오히려 '요로결석' 위험 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289439
+- 월성원자력본부, 지역사회와 소통 강화···주민 건강 ·복지 지원 성과... (tk.newdaily.co.kr) https://tk.newdaily.co.kr/site/data/html/2026/12/30/2026123050369.html
+- '6시 내고향' 영암 다육식물 농가, 다채로운 색상과 독특한 매력 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=574380
+- 부스트랩, '비건이펙트'를 '베라펙트'로…고 효능 화장품 공략 (kpinews.kr) https://www.kpinews.kr/newsView/1065601815659556
+- 동네의원 만성질환 관리 통합…한의원 50곳서 어르신 건강 관리 시범사업 (whosaeng.com) http://www.whosaeng.com/176615
+- 일반 카메라로 유방암 재활 효과 잡았다 (news1.kr) https://www.news1.kr/bio/welfare-medical/6403623
+- 가설 세우고 연구설계·실험까지 스스로…‘AI 과학자’ 2035년 개발 (sedaily.com) https://www.sedaily.com/article/20132812?ref=naver
+- 고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- AI 가짜 의사가 수술 대신 식품 추천…식약처, 온라인 부당광고 365건 적... (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=569951
+- 순창군, 올해 스포츠대회 51개·전지훈련 30팀 유치…“경제 효과 51억 원... (ichannela.com) https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000566820
+- 적게 먹고 건강하게… 맛과 영양 챙기는 '2027년 식품 소비 트렌드' (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3462100
+- 부산 중구, 4년 연속 방문건강 관리 사업 우수 지자체 선정 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3796972
+- 일반건강검진 수검률 2년 연속 감소… 암·영유아 검진은 증가 (viva100.com) https://www.viva100.com/article/20261230501056
+- 만성질환 진료비 100조 원 시대, 장애인의 건강권은 어디에 있는가 (ablenews.co.kr) https://www.ablenews.co.kr/news/articleView.html?idxno=235555
+- 가격 떨어져도 영양은 그대로, 샤인머스캣의 재발견 3가지 / 몸값 낮아진... (topclass.chosun.com) http://topclass.chosun.com/news/articleView.html?idxno=37252
+- [오늘의 신상] LG생활 건강 헤어 에센스부터 오비맥주 라이트 맥주까지 (kdfnews.com) http://www.kdfnews.com/news/articleView.html?idxno=192968
+- 제약업계, 영양식·관절 건기식으로 시니어 시장 공략 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125229
+- 에이치엘사이언스, 과기부 '우수기업연구소' 2회 연속 지정 (etnews.com) https://www.etnews.com/20261230000443
+- 통영시, 2027년 '더 건강한 시민' 위한 도시 기반 다져 (newsgn.com) https://www.newsgn.com/news/articleView.html?idxno=593709
+- 겨울 보물, 김의 유래와 효능 3가지 / 김이 '김'인 이유 아세요? (topclass.chosun.com) http://topclass.chosun.com/news/articleView.html?idxno=37274
+- 고당사업 환자 내년부터 만관제 참여...건강보험 연계 공식화 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3020078
+- 에이치엘사이언스 중앙연구소, 과기부 '우수기업연구소' 2회 연속 지정 (hankyung.com) https://www.hankyung.com/article/202612301700O
+- 국민 간병비 낮추고 동네의원 진료 강화한다[달라지는 건강보험] (etoday.co.kr) https://www.etoday.co.kr/news/view/2666748

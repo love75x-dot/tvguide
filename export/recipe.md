@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-30 17:10 (한국 시간)
+갱신: 2026-12-30 18:10 (한국 시간)
 ## 지금 뜨는 요리
 - **통조림**
 
@@ -11,11 +11,9 @@
 - ‘삐삐’로 선 넘지 말라던 아이유…‘굿 걸 레시피 ’는 당장 KBS서 못 ... (sportsseoul.com) https://www.sportsseoul.com/news/read/1659781?ref=naver
 - 아이유 '굿 걸 레시피 ' KBS 방송 부적격…원곡도 바꿔야 할까 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6629129?utm_source=naver&utm_medium=article&utm_campaign=20261230145328
 - 아이유 신곡 '굿 걸 레시피 ', KBS 방송 부적격 (newsis.com) https://www.newsis.com/view/NISX20261230_0003929533
-- 아이유 신곡 '굿 걸 레시피 ', KBS 방송 부적격 판정... "욕설·비속어 가... (insight.co.kr) https://www.insight.co.kr/news/588024
 - "저속한 가사" 아이유, 컴백 코앞인데…신곡 '굿 걸 레시피 ' KBS 심의 부... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027572
+- 아이유 신곡 '굿 걸 레시피 ', KBS 방송 부적격 판정... "욕설·비속어 가... (insight.co.kr) https://www.insight.co.kr/news/588024
 - 아이유 '굿 걸 레시피 ', KBS 방송 부적격 판정…왜? (enews.imbc.com) http://enews.imbc.com/News/RetrieveNewsInfo/529948
-- 아이유 신곡 ‘굿 걸 레시피 ’, KBS 방송 부적격…욕설·비속어 사용 (etoday.co.kr) https://www.etoday.co.kr/news/view/2666895
-- 아이유, 새 앨범 타이틀곡 ‘굿 걸 레시피 ’ KBS 가요 심의 부적격 판정 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612301238003?pt=nv
 - KBS 가요심의서 아이유 '굿 걸 레시피 ' 부적격…신보 12곡 중 11곡은 적격 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856237
 - CJ제일제당·한샘, 시즌3로 이어가는 '흑백 요리 사' 특수 [뉴스Q] (newsq.co.kr) https://www.newsq.co.kr/news/articleView.html?idxno=501544
 - "남은 밥, 볶지 말고 구워보세요"…해외서 난리 난 레시피 (ajunews.com) https://www.ajunews.com/view/20261229165223660

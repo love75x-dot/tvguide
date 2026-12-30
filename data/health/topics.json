@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:10:52.879024+09:00",
+ "updated": "2026-12-31T00:08:38.692706+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -251,6 +251,46 @@
    ]
   },
   {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 10,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "'14kg 감량' 한혜연, 형광 주황 패딩까지 소화하네··· 다이어트 효과 ...",
+     "link": "http://www.osen.co.kr/article/G1112930290",
+     "t": "2026-12-30T23:59:00+09:00",
+     "by": "osen.co.kr"
+    },
+    {
+     "title": "똑같이 5㎏ 뺐는데 단백질 손실은 2배… 다이어트 '이렇게' 하지 마세요",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61076",
+     "t": "2026-12-30T23:08:00+09:00",
+     "by": "weekly.chosun.com"
+    },
+    {
+     "title": "다이어트 하려고 아침 굶었는데…체중 감량 효과 없다?",
+     "link": "https://www.segye.com/newsView/20261230512399?OutUrl=naver",
+     "t": "2026-12-30T21:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "비만약 써도 일반 다이어트 식습관 따라 했더니… 혈당 , 체중에 변화가...",
+     "link": "https://kormedi.com/?p=2933993",
+     "t": "2026-12-30T19:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "“칼로리 낮아 다이어트 때 딱 좋아”… 두부로 티라미수 만드는 법",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902903.html",
+     "t": "2026-12-30T04:01:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "유산균",
    "kind": "영양제",
    "count": 10,
@@ -288,46 +328,6 @@
      "link": "https://www.jasm.co.kr/news/view/329435/?sc=Naver",
      "t": "2026-12-30T06:44:00+09:00",
      "by": "jasm.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 9,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "똑같이 5㎏ 뺐는데 단백질 손실은 2배… 다이어트 '이렇게' 하지 마세요",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61076",
-     "t": "2026-12-30T23:08:00+09:00",
-     "by": "weekly.chosun.com"
-    },
-    {
-     "title": "다이어트 하려고 아침 굶었는데…체중 감량 효과 없다?",
-     "link": "https://www.segye.com/newsView/20261230512399?OutUrl=naver",
-     "t": "2026-12-30T21:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "비만약 써도 일반 다이어트 식습관 따라 했더니… 혈당 , 체중에 변화가...",
-     "link": "https://kormedi.com/?p=2933993",
-     "t": "2026-12-30T19:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“칼로리 낮아 다이어트 때 딱 좋아”… 두부로 티라미수 만드는 법",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902903.html",
-     "t": "2026-12-30T04:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "“사우나에서 스쿼트” 안재현 밝힌 다이어트 법… 심혈관에 부담될 수도",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902207.html",
-     "t": "2026-12-29T17:31:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -457,11 +457,17 @@
   {
    "name": "우울증",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 8,
    "angles": [
     "부작용"
    ],
    "items": [
+    {
+     "title": "자꾸 깜빡하는 기억력 저하, 나이 탓일까…우울증·수면 부족·먹는 약도...",
+     "link": "https://www.kukinews.com/article/view/kuk202612300242?mtm_campaign=naver",
+     "t": "2026-12-30T23:40:00+09:00",
+     "by": "kukinews.com"
+    },
     {
      "title": "평일 잠 부족했다면 주말엔 1~2시간 더…우울증 위험 25% 낮아",
      "link": "https://www.k-health.com/news/articleView.html?idxno=103212",
@@ -485,12 +491,6 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72003",
      "t": "2026-12-28T19:00:00+09:00",
      "by": "hidoc.co.kr"
-    },
-    {
-     "title": "우울증 뇌, 단백질 '양' 아닌 '짝짓기'가 달랐다",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=100539",
-     "t": "2026-12-28T16:48:00+09:00",
-     "by": "eroun.net"
     }
    ]
   },
@@ -576,6 +576,47 @@
    ]
   },
   {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 5,
+   "angles": [
+    "먹는 법",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "자꾸 깜빡하는 기억력 저하, 나이 탓일까…우울증·수면 부족·먹는 약도...",
+     "link": "https://www.kukinews.com/article/view/kuk202612300242?mtm_campaign=naver",
+     "t": "2026-12-30T23:40:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
+     "link": "https://www.wikitree.co.kr/articles/1187811",
+     "t": "2026-12-30T19:36:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[ 건강 칼럼] 겨울철 반복되는 피로감과 무기력, 수면 습관부터 점검해야",
+     "link": "https://idsn.co.kr/news/view/1065572096950205",
+     "t": "2026-12-29T10:18:00+09:00",
+     "by": "idsn.co.kr"
+    },
+    {
+     "title": "겨울철 암 환자 컨디션 관리, 소화·수면·면역 균형부터 챙겨야",
+     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=37256",
+     "t": "2026-12-28T09:00:00+09:00",
+     "by": "biotimes.co.kr"
+    },
+    {
+     "title": "비만 치료제, 수면의 질도 올렸다… \"수면무호흡증 위험 33%↓\"",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71919",
+     "t": "2026-12-28T06:00:00+09:00",
+     "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
    "name": "치매",
    "kind": "질환·증상",
    "count": 5,
@@ -646,41 +687,6 @@
      "link": "http://www.seouland.com/arti/society/society_general/25230.html",
      "t": "2026-12-28T11:38:00+09:00",
      "by": "seouland.com"
-    }
-   ]
-  },
-  {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 4,
-   "angles": [
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
-     "link": "https://www.wikitree.co.kr/articles/1187811",
-     "t": "2026-12-30T19:36:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[ 건강 칼럼] 겨울철 반복되는 피로감과 무기력, 수면 습관부터 점검해야",
-     "link": "https://idsn.co.kr/news/view/1065572096950205",
-     "t": "2026-12-29T10:18:00+09:00",
-     "by": "idsn.co.kr"
-    },
-    {
-     "title": "겨울철 암 환자 컨디션 관리, 소화·수면·면역 균형부터 챙겨야",
-     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=37256",
-     "t": "2026-12-28T09:00:00+09:00",
-     "by": "biotimes.co.kr"
-    },
-    {
-     "title": "비만 치료제, 수면의 질도 올렸다… \"수면무호흡증 위험 33%↓\"",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71919",
-     "t": "2026-12-28T06:00:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -883,6 +889,28 @@
    ]
   },
   {
+   "name": "비타민D",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "새해 비타민D 5000IU 매일 먹었다면 이미 넘었다…기준은 '600IU·상한 400...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856409",
+     "t": "2026-12-31T00:10:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "몸에 좋다던 비타민D... 과하게 섭취했다의 기준은?",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582657&class=27&grp=",
+     "t": "2026-12-28T08:15:00+09:00",
+     "by": "joseilbo.com"
+    }
+   ]
+  },
+  {
    "name": "지방간",
    "kind": "질환·증상",
    "count": 2,
@@ -980,22 +1008,6 @@
      "link": "https://edu.donga.com/news/articleView.html?idxno=114725",
      "t": "2026-12-30T13:46:00+09:00",
      "by": "edu.donga.com"
-    }
-   ]
-  },
-  {
-   "name": "관절염",
-   "kind": "질환·증상",
-   "count": 1,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "염증성 관절염 환자, 정맥에 '피떡' 잘 생겨… 일반인 대비 위험 2.28배 ...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72124",
-     "t": "2026-12-29T22:00:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   }

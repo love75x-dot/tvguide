@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T23:10:52.879024+09:00",
+ "updated": "2026-12-31T00:08:38.692706+09:00",
  "hot": [
   {
    "name": "필랑트",
    "count": 9,
    "prev": 0,
-   "rise": 8,
+   "rise": -22,
    "moto": false,
    "why": [
     "판매 1위"
@@ -14,8 +14,8 @@
   {
    "name": "렉스턴",
    "count": 8,
-   "prev": 17,
-   "rise": -10,
+   "prev": 9,
+   "rise": -40,
    "moto": false,
    "why": [
     "판매 1위"
@@ -25,7 +25,7 @@
    "name": "그랜저",
    "count": 7,
    "prev": 0,
-   "rise": -1,
+   "rise": -34,
    "moto": false,
    "why": [
     "중고차 시세",
@@ -35,8 +35,8 @@
   {
    "name": "투싼",
    "count": 7,
-   "prev": 1,
-   "rise": 6,
+   "prev": 0,
+   "rise": -30,
    "moto": false,
    "why": []
   },
@@ -44,7 +44,7 @@
    "name": "GV90",
    "count": 4,
    "prev": 1,
-   "rise": -38,
+   "rise": -59,
    "moto": false,
    "why": [
     "판매 1위"
@@ -53,16 +53,16 @@
   {
    "name": "PV5",
    "count": 3,
-   "prev": 7,
-   "rise": -11,
+   "prev": 2,
+   "rise": -38,
    "moto": false,
    "why": []
   },
   {
    "name": "싼타페",
    "count": 3,
-   "prev": 6,
-   "rise": -25,
+   "prev": 3,
+   "rise": -45,
    "moto": false,
    "why": [
     "판매 1위",
@@ -83,7 +83,7 @@
    "name": "아반떼",
    "count": 2,
    "prev": 1,
-   "rise": 1,
+   "rise": -30,
    "moto": false,
    "why": []
   },
@@ -91,7 +91,7 @@
    "name": "EV5",
    "count": 1,
    "prev": 0,
-   "rise": 1,
+   "rise": -28,
    "moto": false,
    "why": []
   }

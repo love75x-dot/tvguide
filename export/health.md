@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-30 23:10 (한국 시간)
+갱신: 2026-12-31 00:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 86건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
 - **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 효능
@@ -7,17 +7,24 @@
 - **콜레스테롤** (질환·증상, 기사 18건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법
 - **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 먹는 법, 부작용
+- **다이어트** (운동·생활, 기사 10건) · 많이 다룬 방향: 효능
 - **유산균** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법, 효능
-- **다이어트** (운동·생활, 기사 9건) · 많이 다룬 방향: 효능
 - **요가** (운동·생활, 기사 9건) · 많이 다룬 방향: 에 좋은
 - **혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은, 부작용
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **우울증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
+- **우울증** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
 - **골다공증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 - **면역력** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
+- **수면** (운동·생활, 기사 5건) · 많이 다룬 방향: 먹는 법, 부작용
 
 ## 최근 24시간 건강 소식
+- 새해 비타민D 5000IU 매일 먹었다면 이미 넘었다…기준은 '600IU·상한 400... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856409
+- 악몽에서 깨우고, 자해 충동 막는다… ‘정신질환 보조견’이 환자 삶 ... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002850.html
+- [ 유순집 의정부을지대학교병원 내분비내과 교수]비만 치료 정상화, 환... (lghellovision.net) http://news.lghellovision.net/news/articleView.html?idxno=566732
+- '14kg 감량' 한혜연, 형광 주황 패딩까지 소화하네··· 다이어트 효과 ... (osen.co.kr) http://www.osen.co.kr/article/G1112930290
+- 자꾸 깜빡하는 기억력 저하, 나이 탓일까…우울증·수면 부족·먹는 약도... (kukinews.com) https://www.kukinews.com/article/view/kuk202612300242?mtm_campaign=naver
+- [이슈]“괜찮아 안주없이 술만 마시면 살안쪄”…진짜일까 (munhwa.com) https://www.munhwa.com/article/11642420?ref=naver
+- 부스트랩, 비건이펙트서 ‘베라펙트’로 리브랜딩…고 효능 스킨케어 시... (venturesquare.net) https://www.venturesquare.net/1141146/
 - 똑같이 5㎏ 뺐는데 단백질 손실은 2배… 다이어트 '이렇게' 하지 마세요 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61076
 - 같은 지중해식 식단인데 당뇨 발병률 31% 차이…무엇이 달랐나 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61074
 - 매일유업, 구내식당 '썬화이버 밥' 추적연구..LDL 콜레스테롤 23mg/dL 감소 (breaknews.com) http://www.breaknews.com/1265726
@@ -33,6 +40,7 @@
 - 아누아, '배리어 리부트' 3종...베라펙트, 고 효능 스킨케어 브랜드 도약 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=793723
 - 곽상규 대가대 교수, 의료 빅데이터 연구 신뢰 높이는 평가 지침 제시 (idaegu.co.kr) https://www.idaegu.co.kr/news/articleView.html?idxno=570034
 - 비만 치료제 노화도 늦추나…위고비, 심장 나이 최대 4년 낮췄다 (hankyung.com) https://www.hankyung.com/article/2026123022147
+- 살만 빠지는 줄 알았는데…위고비 맞았더니 '반전 효과' (hankyung.com) https://www.hankyung.com/article/2026123022147
 - 다이어트 하려고 아침 굶었는데…체중 감량 효과 없다? (segye.com) https://www.segye.com/newsView/20261230512399?OutUrl=naver
 - 내년 복지부 R&D 예산 1조562억원…연구중심병원 육성 42%·의사과학자 ... (medigatenews.com) https://www.medigatenews.com/news/2772639087
 - 한국철강협회, 철강업 현장 위험요인 다룬 안전교육 영상 11편 제작 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612302032368222204ead0791_12
@@ -40,11 +48,3 @@
 - 건보공단, ‘2025 건강검진 통계연보’ 발간…일반검진 수검률 75.2% (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612301941551963f34b3b3f63_12
 - 대구한의대, 지역 강소기업 ㈜에이팜 건강 과 맞손 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=635399
 - "같은 단백질인데 결과는 딴판"… 대사증후군 키운 '이 음식 ' (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72028
-- 담배로 돼지열병 백신을?…반려동물 근감소증 치료제까지 개발 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10984642?ref=naver
-- 고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187811
-- 비만약 써도 일반 다이어트 식습관 따라 했더니… 혈당 , 체중에 변화가... (kormedi.com) https://kormedi.com/?p=2933993
-- "건강 챙기려 매일 갈아 마셨는데"…채소주스, 신장 망가뜨린다는 연구... (fnnews.com) https://www.fnnews.com/news/202612301445340987
-- “칼로리 싹 태운다” 설현 푹 빠진 운동, 뭐야? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002583.html
-- 출생 직후 꼭 확인해야 할 신생아 건강 이상 신호 7가지 (chosun.com) https://www.chosun.com/medical/2026/12/30/BUHTF5HHURASVMENXFEGQXQPBA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 내년 하반기 한의사의 어르신 건강관리 시범사업 시행 (akomnews.com) https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=69448
-- 전남광주 덮친 겨울 추위…고령층 건강관리 '비상' (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=933573

@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-30 23:10 (한국 시간)
+갱신: 2026-12-31 00:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 77건) · 많이 다룬 방향: 주의, 절약, 방법, 추천
-- **김장** (계절 살림, 기사 38건)
+- **난방** (계절 살림, 기사 74건) · 많이 다룬 방향: 주의, 절약, 방법, 추천
+- **김장** (계절 살림, 기사 37건)
 - **전기요금** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약, 주의
 - **관리비** (생활비·절약, 기사 20건) · 많이 다룬 방향: 절약
 - **보일러** (계절 살림, 기사 19건) · 많이 다룬 방향: 절약, 방법
@@ -33,6 +33,13 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 삼척시, 저소득층 연탄보일러 설치비 최대 40만원 지원 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261230500545
+- 관리비 한 번으로 100년⋯강릉공원묘원, 새로운 장묘 문화 선보인다 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261230500548
+- 홈플러스 내달 '셧다운' 원주점 상인들 막막 (kado.net) https://www.kado.net/news/articleView.html?idxno=2094866
+- [집다운 집으로]아이들의 따뜻한 겨울위해 힘모아 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1076582
+- [고흥군] 감염병 예방관리 평가 장려상…재생에너지 설비 450곳 보급 (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2434380
+- KCC, 은평천사원 아동 공간 새 단장 지원...오늘의집 영상에 담긴 변화 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=157017
+- 수건에 거품 남았다면 한 번에 넣은 빨래 양부터 확인 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434000
 - 야외 토끼, 겨울철 난방 방 출입 반복은 피해야 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=433991
 - 청양군, 한파 쉼터 360곳 실태 점검… 난방 ·안전·접근성 점검 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=736541
 - 인천시, '환경보건 안심집' 3개 기업 1억 1600만 원 기탁 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733898
@@ -46,10 +53,3 @@
 - 새마을지도자이호동부녀회, 사랑의 김장 김치 나눔 행사 개최 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=430565
 - 김장 하다 드러난 ‘우정 타투’…“술집 여자나 하는걸” 시댁 발칵 (munhwa.com) https://www.munhwa.com/article/11642402?ref=naver
 - [위키 꿀팁 ] '헌 달력' 접어 보세요…연말정산 영수증 정리 함 안 사도 됩... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187808
-- 고성군, 저소득 취약계층 100가구에 난방 유 쿠폰 지원 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=331877
-- 도민 소득 증대와 생활비 부담 완화 통해 ‘체감성장’ 실현 (sjbnews.com) https://sjbnews.com/news/news.php?number=896784
-- 멀쩡하다고 계속 썼는데 “세균 540억개?”…화학과 교수도 집에 오래 ... (sedaily.com) https://www.sedaily.com/article/20132870?ref=naver
-- [2026 울산 남구의회 결산] 생활밀착형 입법, 현장 중심소통 의정 (iusm.co.kr) https://www.iusm.co.kr/news/articleView.html?idxno=1072168
-- “잎끝이 바싹 말라요”…아레카야자, 난방 바람 피하고 흙 확인 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=433855
-- KCC·오늘의집, 은평천사원 아동 생활공간 개선…'비포&애프터' 100회 특... (srtimes.kr) http://www.srtimes.kr/news/articleView.html?idxno=221728
-- 전기요금 장기 체납 춘천 잭슨나인호텔 결국 단전…연말 투숙객 불편 잇... (kado.net) https://www.kado.net/news/articleView.html?idxno=2094816

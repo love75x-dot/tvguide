@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-31 02:10 (한국 시간)
+갱신: 2026-12-31 03:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **로봇** (언론사 31곳)
    - [박찬용의 물건만담] 꿈속 ‘짐꾼 로봇’, 이제 사무실에 하나 사다놓을... https://www.chosun.com/opinion/specialist_column/2026/12/30/JSBRWA537JHVNAOQFFDGJNYHIQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -74,12 +74,13 @@
    - 네이버 ·두나무 합병 무산… K핀테크 미래에 ‘찬물’ https://www.chosun.com/economy/tech_it/2026/12/31/PMG7OQ2MCFB35IPFW6PHS2TT5Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - "혁신성장 발목 잡는 결정"… 네이버 ·두나무 결합 불허에 여권까지 쓴소... https://www.newsis.com/view/NISX20261230_0003930321
    - 네이버 -두나무 합병 무산…디지털자산 산업·투자사 '직격탄' https://news.mtn.co.kr/article/2026123017420547857
-6. **반도체** (언론사 13곳)
-   - AI·반도체에 '롤러코스피'…강원성장주 주목 https://www.kado.net/news/articleView.html?idxno=2094919
-   - 한미 반도체 , 임직원에 733억 자사주..시총 2.7배 성장 나눈다 https://kpenews.com/View.aspx?No=4380912
-   - 한미 반도체 , 임직원에 733억원 규모 자사주 지급 https://www.fetv.co.kr/news/articleView.html?idxno=316239
+6. **사이버** (언론사 13곳)
+   - 인도중앙은행, 은행권에 24개 초과 AI 사이버 모의훈련 요구 https://www.g-enews.com/view.php?ud=2026123022260942088c1ed9d56c_1
+   - 조계종, 연말연시 사이버 위협 대응 긴급 보안 조치 시행 http://www.bulkyo21.com/news/articleView.html?idxno=66088
+   - AI발 사이버 위협에 금융권 비상…유럽·파키스탄 은행 서비스 중단 https://www.mt.co.kr/world/2026/12/30/2026123019505867821
 
 ## 최근 자동차·오토바이 소식
+- [분석] 대동은 숨기지 않았다, 우리가 읽지 않았다 (farminsight.net) https://www.farminsight.net/news/articleView.html?idxno=17465
 - 정명근 화성시장 "새해 가장 듣고 싶은 말은 '우리 동네 이렇게 달라졌... (kpinews.kr) https://www.kpinews.kr/newsView/1065544178317450
 - '농슬라'라는 신기루, 3년 전부터 울린 경고음 (farminsight.net) https://www.farminsight.net/news/articleView.html?idxno=17464
 - 테슬라, 3년 만에 연간 인도량 증가 전망…유럽이 회복 견인 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=682892
@@ -99,9 +100,14 @@
 - 상반기 최대실적 찍던 ‘농슬라’ 벼랑 끝… 무리한 투자 毒됐다 (kmib.co.kr) https://www.kmib.co.kr/article/20261230502019
 - “구찌 최상위 고객들은 미쳤다”[횡설수설/이정은] (donga.com) https://www.donga.com/news/Opinion/article/all/20261230/135294477/2
 - 반도체 도시 전남광주, 첨단기술 담은 도시 설계를 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1798639800806831131
-- 중국, 헌 차 없어도 전기차 구매자에 6% 보조…휘발유차는 지원 0원으로... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187844
 
 ## 최근 IT 소식
+- 알파벳, 제미나이 코드 탈취를 ‘중대 사고’로 공시하고 재무 영향은 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187866
+- “한 앱 소리만 낮추려면”… 윈도우 볼륨 믹서에서 따로 조절 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434103
+- [2027 세계 경제안보 질서 대전환②] 수출길 막힌 중동, 석유 의존 줄일... (g-enews.com) https://www.g-enews.com/view.php?ud=202612301835376557fbbec65dfb_1
+- [연말특집] 로봇신문이 선정한 '2026년 해외 10대 로봇뉴스' (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50345
+- “인물은 그대로, 배경만 밝게”…라이트룸 클래식 일괄 조정 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434081
+- 인도중앙은행, 은행권에 24개 초과 AI 사이버 모의훈련 요구 (g-enews.com) https://www.g-enews.com/view.php?ud=2026123022260942088c1ed9d56c_1
 - 야수 수집과 캠프 건설을 결합한 '비스트 서바이버' 스팀 얼리 액세스 ... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229853
 - SK하이닉스, GPU 위에 D램 얹는 sHBM 2027년 시제품 목표…청주서 검증 착... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187864
 - 한 번 구매하면 모든 추가 콘텐츠 무료! RTS '마스터 오브 시빌라이제이... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229857
@@ -113,12 +119,6 @@
 - 고철 더미를 요새로 만들어라! 기지 방어 로그라이트 '정크홀드' 한국어... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229851
 - [오딘Q] 게임 넘어 한 편의 영화로 승부한다 (gametoc.co.kr) https://www.gametoc.co.kr/news/articleView.html?idxno=114411
 - 구글 최첨단 AI ‘설계도’ 털렸다 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/31/4XSXA2RNKRBC5KNX6MRVCGDY6I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 수조 들인 구글 AI ‘설계도’... 해커가 탈취, 中·러로 가나 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/31/4XSXA2RNKRBC5KNX6MRVCGDY6I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - ‘가중치’까지 유출됐다면… “AI 두뇌 통째 훔친 격” (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/31/QGQBKYJY2RB5RHDJMOR6STH3TI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 심상치 않은 달러 질주…엔비디아 겨냥한 삼각 동맹[박신영의 개장전 요... (hankyung.com) https://www.hankyung.com/article/202612312332i
-- AI가 알아서 돈 옮기고 보험 가입까지 (chosun.com) https://www.chosun.com/economy/stock-finance/2026/12/31/2U7RC4ZKP5DZ5P6CZVY6UDWT7E/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 해킹 표적 된 냉장고·TV… ‘ 보안 AS’ 새 과제로 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/31/RGHOSIIBRFE7TPIUYTAKBTYW2Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 전기차 수요 믿었는데… 니켈 투자 기업들 한숨 (chosun.com) https://www.chosun.com/economy/industry-company/2026/12/31/7SZO7RNKNVEXLNNAUHZIKDIECY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 네이버 ·두나무 합병 무산… K핀테크 미래에 ‘찬물’ (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/31/PMG7OQ2MCFB35IPFW6PHS2TT5Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- “세차장 걸어가세요”라던 모두의 AI … 보름 만에 얼마나 달라졌나 (donga.com) https://www.donga.com/news/Economy/article/all/20261230/135293051/2
-- 젠슨 황 복귀에도 엔비디아 AI 독주 ‘균열’… 빅테크 이탈 움직임 (donga.com) https://www.donga.com/news/Economy/article/all/20261230/135293775/2
-- 법무부, 출입국·이민행정 시스템 전면 개편…3년간 320억원 투입 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797248

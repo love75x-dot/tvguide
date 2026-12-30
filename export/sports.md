@@ -1,10 +1,10 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-31 02:10 (한국 시간)
+갱신: 2026-12-31 03:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 130건) · 많이 다룬 방향: 이적·계약, 부상, 대표팀, 경기 결과
-- **손흥민** (축구, 기사 36건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀, 이적·계약
+- **손흥민** (축구, 기사 37건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀, 이적·계약
 - **이정현** (농구, 기사 32건) · 많이 다룬 방향: 대표팀, 경기 결과
-- **김민재** (축구, 기사 27건) · 많이 다룬 방향: 이적·계약, 대표팀
+- **김민재** (축구, 기사 28건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **이강인** (축구, 기사 25건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **KLPGA** (골프, 기사 24건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **신유빈** (기타 종목, 기사 24건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
@@ -44,6 +44,12 @@
    - [442.live] '라이선스 박탈' 파주, K리그 서 영영 사라지나…연맹 "7일 이... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103046
 
 ## 최근 24시간 스포츠 소식
+- 김민재 (30, 맨체스터 유나이티드) 韓 16호 프리미어리거 등극 꿈 아니다... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1758606
+- 여배우와 농구장서 만나더니...'결별설' 美 테니스 스타, 전 여친 비키니... (osen.co.kr) http://www.osen.co.kr/article/G1112930309
+- T1 , 패션 브랜드 OHTNYC와 협업 컬렉션 'STARBOUND' 출시…31일 더현대 서... (xportsnews.com) https://www.xportsnews.com/article/2233554
+- [연말특집] 로봇신문이 선정한 '2026년 해외 10대 로봇뉴스' (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50345
+- 2020년 1275억이었는데! 손흥민 대굴욕...韓 몸값 4위까지 추락→2026시즌... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701830
+- 김도영 삼진 잡은 대만 은행 직원, 실업리그 씹어먹었다…4승무패 ERA 2.... (sportschosun.com) https://www.sportschosun.com/baseball/2026-12-30/202612310100177350013158
 - '축구계 역사상 최고 대우 제시'… 이강인 영입한 시메오네, 알 힐랄이 파... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123100315193734
 - 삼성 사전에 '5년 초과 계약'은 없다?…구자욱 5년이 최장, 김지찬엔 몇... (maniareport.com) https://www.maniareport.com/view.php?ud=20261231013314831091b55a0d56_19
 - 37세 기성용, 포항과 이별 결정… 현역 연장 vs UEFA A급 지도자 변신 (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41981
@@ -68,9 +74,3 @@
 - 환희·눈물 그리고 과제…뜨거웠던 한국 스포츠 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH202612310054112of
 - ACLE 8강·극적 잔류 뒤에 감춰진 ‘빚나는 영광’ (sports.khan.co.kr) https://sports.khan.co.kr/article/202612310045006?pt=nv
 - 기성용, 포항과 1년 6개월 동행 마무리…"스틸야드 함성 가슴에 간직" (fnnews.com) https://www.fnnews.com/news/202612310041128435
-- 선수단 ‘임금 체불’ 파주FC, 1년 만에 프로축구서 퇴출 (chosun.com) https://www.chosun.com/national/national_general/2026/12/31/TEXGVURDRRCULBJ227Z7NIFKME/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- '최강야구' 언급에, 김연경 소환까지…하루만에 또 입장문, 팬들 피로감... (sportschosun.com) https://www.sportschosun.com/volleyball/2026-12-31/202612310100177500013169
-- “메이저 챔피언은 대접이 달라요… 새해 더 잘하려고 올해는 85점” (chosun.com) https://www.chosun.com/national/people/2026/12/31/LCM4745OKBAVFHOP64GQKSIUZ4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- '충격' 패패패→꼴찌 추락 위기에도, 감독대행 왜 1순위 특급재능 격하... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123021161084403
-- [PL STAR] '돈나룸마보다 내가 낫지'... 손흥민 과 동갑 골키퍼, 괴력 선방... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701828
-- "술집 여자 같다, 노출증 있나?" 댓글 폭력에 울었던 '173cm' 비치발리볼... (xportsnews.com) https://www.xportsnews.com/article/2233835

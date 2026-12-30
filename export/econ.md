@@ -1,10 +1,10 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-31 02:10 (한국 시간)
+갱신: 2026-12-31 03:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 24곳)
+1. **도로·교통·철도 호재** (언론사 25곳)
+   - [패트롤] 인천시-인천시의회-인천시교육청-인천경제청-인천교통공사 https://www.ekn.kr/web/view.php?key=20261231026129824
+   - 추미애 지사 " 철도 망 반영 시작으로 도민 삶에 직접 변화 만들어내자" https://www.webeconomy.co.kr/news/articleView.html?idxno=2435112
    - 군포시, 국토부 지속가능 교통도시 평가 대상 http://www.newstown.co.kr/news/articleView.html?idxno=727268
-   - [김병철 시선⑮] 용인 처인구 철도 구상, 경전철 환승으로 잇는다 http://www.newstown.co.kr/news/articleView.html?idxno=727265
-   - 용인특례시, 경기남부 광역철도 신규 반영…이상일 "처인구 철도 포기 없... http://www.newstown.co.kr/news/articleView.html?idxno=727264
 2. **부동산 호재** (언론사 14곳)
    - [LH] 고양창릉 1057호 공급·3기 신도시 첫 지분적립형 분양주택 284호…... https://www.webeconomy.co.kr/news/articleView.html?idxno=2434684
    - 올해 마지막날 착공하는 영등포 쪽방촌… ‘기대·걱정 공존’ https://www.kmib.co.kr/article/20261230501985
@@ -21,22 +21,22 @@
    - [뉴스이슈&비즈] 9,000 찍고 5,177로 직하강… 코스피 , '용두사미'의 한... http://www.issuenbiz.com/news/articleView.html?idxno=83198
    - 삼성바이오로직스 8.3%·에코프로비엠 9.4% 상승… 코스피 1.16% 하락·코스... https://www.cbci.co.kr/news/articleView.html?idxno=640177
    - ‘1만피 춘몽’… 고점 대비 반 토막 난 코스피 씁쓸한 폐장 https://www.kmib.co.kr/article/20261230502026
-6. **철도** (언론사 20곳)
+6. **철도** (언론사 21곳)
+   - 추미애 지사 " 철도 망 반영 시작으로 도민 삶에 직접 변화 만들어내자" https://www.webeconomy.co.kr/news/articleView.html?idxno=2435112
    - [김병철 시선⑮] 용인 처인구 철도 구상, 경전철 환승으로 잇는다 http://www.newstown.co.kr/news/articleView.html?idxno=727265
    - 용인특례시, 경기남부 광역철도 신규 반영…이상일 "처인구 철도 포기 없... http://www.newstown.co.kr/news/articleView.html?idxno=727264
-   - 양산도시 철도 오늘 개통…부산·양산 교통망 완성 https://www.ksilbo.co.kr/news/articleView.html?idxno=1076580
-7. **새해** (언론사 16곳)
-   - 정명근 화성시장 "새해 가장 듣고 싶은 말은 '우리 동네 이렇게 달라졌... https://www.kpinews.kr/newsView/1065544178317450
-   - 추미애 경기지사 "새해에는 도민의 소망 실현 위해 더 부지런히 뛰겠다... https://www.kpinews.kr/newsView/1065540258730394
-   - 신년특집〉혼인 지원금 최대 100만원…새해 달라지는 전남광주 https://www.jnilbo.com/news/articleView.html?idxno=90000096891
+7. **반영** (언론사 16곳)
+   - 추미애 지사 " 철도 망 반영 시작으로 도민 삶에 직접 변화 만들어내자" https://www.webeconomy.co.kr/news/articleView.html?idxno=2435112
+   - 용인특례시, 경기남부 광역철도 신규 반영…이상일 "처인구 철도 포기 없... http://www.newstown.co.kr/news/articleView.html?idxno=727264
+   - 경주~울산 광역전철, 제5차 국가철도망 구축계획 반영 http://www.hansbiz.co.kr/news/articleView.html?idxno=899922
 8. **임금 체불** (언론사 8곳)
    - ‘임금 체불’ 파주, 내년 K리그 못 뛴다 https://www.kmib.co.kr/article/20261230502038
    - 선수단 ‘임금 체불’ 파주FC, 1년 만에 프로축구서 퇴출 https://www.chosun.com/national/national_general/2026/12/31/TEXGVURDRRCULBJ227Z7NIFKME/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 강유정 장관, e스포츠 선수 7명과 임금 체불 문제 논의…"문체부가 가장... https://www.xportsnews.com/article/2233562
-9. **반영** (언론사 15곳)
-   - 용인특례시, 경기남부 광역철도 신규 반영…이상일 "처인구 철도 포기 없... http://www.newstown.co.kr/news/articleView.html?idxno=727264
-   - 경주~울산 광역전철, 제5차 국가철도망 구축계획 반영 http://www.hansbiz.co.kr/news/articleView.html?idxno=899922
-   - 중랑구, ‘지하철 6호선 남양주 연장’ 광역 교통계획에 반영 https://siminilbo.co.kr/news/newsview.php?ncode=1160283445302550
+9. **새해** (언론사 15곳)
+   - 정명근 화성시장 "새해 가장 듣고 싶은 말은 '우리 동네 이렇게 달라졌... https://www.kpinews.kr/newsView/1065544178317450
+   - 추미애 경기지사 "새해에는 도민의 소망 실현 위해 더 부지런히 뛰겠다... https://www.kpinews.kr/newsView/1065540258730394
+   - 신년특집〉혼인 지원금 최대 100만원…새해 달라지는 전남광주 https://www.jnilbo.com/news/articleView.html?idxno=90000096891
 10. **파주** (언론사 13곳)
    - ‘임금 체불’ 파주, 내년 K리그 못 뛴다 https://www.kmib.co.kr/article/20261230502038
    - [IN PRESS] '선수단 임금 8억 4000만원 체불' 파주, K리그 라이선스 박탈... https://www.interfootball.co.kr/news/articleView.html?idxno=701827
@@ -49,6 +49,16 @@
 - [완주·남원·순창·장수 24시] 완주군, 2026년 거침없는 대도약 '전북 4... (마감 2027-01-22) https://www.sisajournal.com/news/articleView.html?idxno=399090
 
 ## 최근 24시간 소식
+- 日 10년물 국채 금리 연말 기준 31년 만에 최고 (g-enews.com) https://www.g-enews.com/view.php?ud=2026123020270983969a1f309431_1
+- [초점] 유럽 증시가 미국 앞섰는데…원화로 따지니 역전 (g-enews.com) https://www.g-enews.com/view.php?ud=2026123020220270209a1f309431_1
+- [패트롤] 인천시-인천시의회-인천시교육청-인천도시공사-인천문화재단 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261231027509831
+- [패트롤] 인천시-인천시의회-인천시교육청-인천경제청-인천교통공사 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261231026129824
+- [패트롤] 인천 검단구-계양구-남동구-미추홀구-부평구 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261231023109851
+- “밀입국 장사 막히자 납치·몸값 요구”…국경 범죄조직의 변신 (koreadaily.com) https://www.koreadaily.com/article/20261230093927938
+- [패트롤] 여주시-용인시-이천시-평택시-경기광주시-성남시 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261231022069838
+- [연말특집] 로봇신문이 선정한 '2026년 해외 10대 로봇뉴스' (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50345
+- 김찬진 제물포구청장, 인천발 KTX 인천역 정차 추진 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2037089
+- 추미애 지사 " 철도 망 반영 시작으로 도민 삶에 직접 변화 만들어내자" (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2435112
 - 크라켄, 평소 즉시 처리하던 브라질·멕시코·아르헨티나 은행 이체가 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187865
 - 오산시, 고유가 피해지원부터 위기가구 발굴까지 민생·복지 지원 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2037106
 - 오산시, 현장소통부터 지역화폐까지 하반기 10대 시정뉴스 소개 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2037109
@@ -69,13 +79,3 @@
 - 2026년 주식시장 폐장일, 2027년 개장일 시간은? (wikitree.co.kr) https://www.wikitree.co.kr/articles/1186857
 - [사설] 반도체가 올리고 정치가 뒤흔든 2026년 증시 (kmib.co.kr) https://www.kmib.co.kr/article/20261230501826
 - [ESG] 한화손보, 가족돌봄여성에 1억6400만원…LG유플러스, 취약계층 4천... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2434681
-- 민주당 김민석·한병도, 조 대법원장 탄핵심판·일몰법 처리 총력 (breaknews.com) http://www.breaknews.com/1265732
-- ‘임금 체불’ 파주, 내년 K리그 못 뛴다 (kmib.co.kr) https://www.kmib.co.kr/article/20261230502038
-- 신년특집〉혼인 지원금 최대 100만원…새해 달라지는 전남광주 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000096891
-- 미 국채가 하락…FOMC 의사록 경계감 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4451989
-- 9천피 찍고 반토막…롤러코스터 탄 올해 한국 증시 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261231004906IaO
-- [뉴욕증시 개장] 서학개미 17조원 보유 엔비디아 1.5% 하락…사이버보안... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=99452
-- 입양견이 밥을 남긴다면 이전 사료와 식사 시간 유지 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434033
-- 새해에도 물가 상승 예고…기업들이 계획한 인상률은? (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=514179
-- “소방은 재정 빨대” “문과라 치료제 성능 몰라” “사랑하는 사이 아... (chosun.com) https://www.chosun.com/culture-life/culture_general/2026/12/31/ICDP2PAMIZEIPLWO4ETKAO7POM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 뉴욕 증시, FOMC 의사록 주시하며 동반 상승 출발 (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612310044040622

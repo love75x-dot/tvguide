@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-31 02:10 (한국 시간)
+갱신: 2026-12-31 03:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 74건) · 많이 다룬 방향: 주의, 절약, 방법, 추천
 - **김장** (계절 살림, 기사 37건)
@@ -33,6 +33,7 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- [연말특집] 로봇신문이 선정한 '2026년 해외 10대 로봇뉴스' (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50345
 - “겉은 말랐는데 솔기만 축축”… 겨울 실내 빨래 , 겹친 천부터 펼치세요 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434074
 - 커튼 주름 안쪽 먼지, 펼쳐 약하게 털고 청소기로 마무리 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434045
 - [위키꿀팁] 신 김치는 '작은 통'에 덜어 쓰세요, 곰팡이는 긁어먹지 마... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187855
@@ -52,4 +53,3 @@
 - 전기요금 미납액이 1억7600만원?…춘천 호텔서 무슨 일이 (hankyung.com) https://www.hankyung.com/article/2026123021967
 - 택배 상자를 '이렇게' 접어 신발장에 두면...살림 요령이 있었네요 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184465
 - 한전, 요금 체납..춘천 한 호텔 단전 (g1tv.co.kr) https://www.g1tv.co.kr/news?mid=1_207_6&newsid=353101
-- [문화와 삶] 김장 머스트 고 온 (khan.co.kr) https://www.khan.co.kr/article/202612302011015

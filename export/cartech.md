@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-31 00:08 (한국 시간)
+갱신: 2026-12-31 01:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **로봇** (언론사 31곳)
    - [박찬용의 물건만담] 꿈속 ‘짐꾼 로봇’, 이제 사무실에 하나 사다놓을... https://www.chosun.com/opinion/specialist_column/2026/12/30/JSBRWA537JHVNAOQFFDGJNYHIQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
@@ -54,32 +54,35 @@
    - 배민, 기후부·광명시와 '녹색배달' 협약…2030년까지 전기이륜차 300대... https://www.updownnews.co.kr/news/articleView.html?idxno=320226
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 48곳)
+1. **해킹** (언론사 42곳)
+   - 해킹 표적 된 냉장고·TV… ‘ 보안 AS’ 새 과제로 https://www.chosun.com/economy/tech_it/2026/12/31/RGHOSIIBRFE7TPIUYTAKBTYW2Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - [긴급진단]AI 해킹 글로벌 금융권 비상… 개인정보 유출 700만명 넘어 https://www.newsclaim.co.kr/news/articleView.html?idxno=3089312
    - 분석 글로벌 데이터 분석 플랫폼 '믹스패널' 해킹 …국내 웹·앱 서비스 ... https://www.dailysecu.com/news/articleView.html?idxno=210609
-   - AI 해킹 와이오밍 비상사태, 크리스마스에 개인정보 털렸다…주방위군... https://www.jemin.com/news/articleView.html?idxno=856399
-2. **유출** (언론사 40곳)
+2. **유출** (언론사 35곳)
    - [긴급진단]AI 해킹 글로벌 금융권 비상… 개인정보 유출 700만명 넘어 https://www.newsclaim.co.kr/news/articleView.html?idxno=3089312
    - AI가 AI를 뚫었다…제미나이 코드 유출 에 빅테크들 ‘비상’ https://www.khan.co.kr/article/202612302037005
    - 방미통위, '연계정보 1323만건 유출' 티빙에 과태료 1125만원 https://news.tf.co.kr/read/economy/2407377.htm
 3. **보안** (언론사 28곳)
+   - 해킹 표적 된 냉장고·TV… ‘ 보안 AS’ 새 과제로 https://www.chosun.com/economy/tech_it/2026/12/31/RGHOSIIBRFE7TPIUYTAKBTYW2Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - ' 보안 점수 조작' 선관위 직원들 오늘 구속 심사 https://www.ytn.co.kr/_ln/0103_202612310003509156
    - 용인시의사회, 비대면 진료 중개 플랫폼 보안 점검·대책 건의 https://www.medigatenews.com/news/4235554908
-   - 조계종, 연말연시 사이버 위협 대응 긴급 보안 조치 시행 http://www.bulkyo21.com/news/articleView.html?idxno=66088
 4. **카카오 게임** (언론사 10곳)
    - 카카오 게임 즈, 신작 MMORPG 오딘Q 브랜드 필름 3부작 예고 https://www.lawissue.co.kr/view.php?ud=202612301734202259817d053b9_12
    - 카카오 게임 즈 '오딘Q', 판타지 영화급 3부작으로 흥행 예열 https://www.gamevu.co.kr/news/articleView.html?idxno=63629
    - 카카오 게임 즈, 신작 MMO ‘오딘Q’ 실사 영상 공개…3부작 예고 https://byline.network/?p=9004111222633993
-5. **네이버 두나무** (언론사 8곳)
+5. **네이버 두나무** (언론사 9곳)
+   - 네이버 ·두나무 합병 무산… K핀테크 미래에 ‘찬물’ https://www.chosun.com/economy/tech_it/2026/12/31/PMG7OQ2MCFB35IPFW6PHS2TT5Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - "혁신성장 발목 잡는 결정"… 네이버 ·두나무 결합 불허에 여권까지 쓴소... https://www.newsis.com/view/NISX20261230_0003930321
    - 네이버 -두나무 합병 무산…디지털자산 산업·투자사 '직격탄' https://news.mtn.co.kr/article/2026123017420547857
-   - 네이버 ·두나무 합병 무산에 '슈퍼앱' 꿈도 좌초…투자자도 날벼락 https://www.hankookilbo.com/news/article/A2026123015580003309?did=NA
 6. **반도체** (언론사 13곳)
    - AI·반도체에 '롤러코스피'…강원성장주 주목 https://www.kado.net/news/articleView.html?idxno=2094919
    - 한미 반도체 , 임직원에 733억 자사주..시총 2.7배 성장 나눈다 https://kpenews.com/View.aspx?No=4380912
    - 한미 반도체 , 임직원에 733억원 규모 자사주 지급 https://www.fetv.co.kr/news/articleView.html?idxno=316239
 
 ## 최근 자동차·오토바이 소식
+- 부산발 딥테크 씨아이티(CIT), FLY ASIA와 함께 AI 반도체 패키징 '구리의... (kr.aving.net) https://kr.aving.net/news/articleView.html?idxno=1818344
+- 방사청, 무인수색차량 Block-I 체계개발 완료…수색·정찰 수행 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797243
+- [미네르바의 눈] 물류단상(物流斷想): ‘무인트럭 상용화’, 앞당길 방... (news2day.co.kr) https://www.news2day.co.kr/article/20261230500262
 - [취재일기] ‘말산업 등’으로 묶어 한국원자력안전재단 옮긴다는 정부 (joongang.co.kr) https://www.joongang.co.kr/article/25492239
 - 호수 덮는 부유쓰레기, AI 무인로봇 수거 방안 제시 (kado.net) https://www.kado.net/news/articleView.html?idxno=2094872
 - [고영경의 마켓 나우] 일본차 아성 흔드는 중국 전기차 립프로깅 (joongang.co.kr) https://www.joongang.co.kr/article/25492232
@@ -97,28 +100,25 @@
 - [12월30일 인사종합] 행정안전부 외 (dt.co.kr) https://www.dt.co.kr/article/12103300?ref=naver
 - 자동차 해킹·백도어 차단 나선다…조인철 의원, 자동차 사이버보안 강... (wemakenews.co.kr) https://wemakenews.co.kr/news/view.php?no=27216
 - [ 자동차 ] 현대차그룹, 美 IIHS 충돌 안전 평가 3년 연속 최다 수상…KGM,... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2434700
-- [정책 돋보기] 익산 전북과학고, KAIST 부설 영재학교로…전북 학생 입학... (dtnews24.com) http://www.dtnews24.com/news/articleView.html?idxno=819150
-- 서울대기술지주, 올해 스타트업 33곳에 113억원 투자 (etoday.co.kr) https://www.etoday.co.kr/news/view/2667046
-- 배민, '부릉' 소리 없는 배달 '시동'…광명에 전기이륜차 300대 보급 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=908685
 
 ## 최근 IT 소식
+- [ESG] 한화손보, 가족돌봄여성에 1억6400만원…LG유플러스, 취약계층 4천... (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2434681
+- 고철 더미를 요새로 만들어라! 기지 방어 로그라이트 '정크홀드' 한국어... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229851
+- [오딘Q] 게임 넘어 한 편의 영화로 승부한다 (gametoc.co.kr) https://www.gametoc.co.kr/news/articleView.html?idxno=114411
+- 구글 최첨단 AI ‘설계도’ 털렸다 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/31/4XSXA2RNKRBC5KNX6MRVCGDY6I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- ‘가중치’까지 유출됐다면… “AI 두뇌 통째 훔친 격” (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/31/QGQBKYJY2RB5RHDJMOR6STH3TI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 심상치 않은 달러 질주…엔비디아 겨냥한 삼각 동맹[박신영의 개장전 요... (hankyung.com) https://www.hankyung.com/article/202612312332i
+- AI가 알아서 돈 옮기고 보험 가입까지 (chosun.com) https://www.chosun.com/economy/stock-finance/2026/12/31/2U7RC4ZKP5DZ5P6CZVY6UDWT7E/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 해킹 표적 된 냉장고·TV… ‘ 보안 AS’ 새 과제로 (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/31/RGHOSIIBRFE7TPIUYTAKBTYW2Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 전기차 수요 믿었는데… 니켈 투자 기업들 한숨 (chosun.com) https://www.chosun.com/economy/industry-company/2026/12/31/7SZO7RNKNVEXLNNAUHZIKDIECY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 네이버 ·두나무 합병 무산… K핀테크 미래에 ‘찬물’ (chosun.com) https://www.chosun.com/economy/tech_it/2026/12/31/PMG7OQ2MCFB35IPFW6PHS2TT5Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- “세차장 걸어가세요”라던 모두의 AI … 보름 만에 얼마나 달라졌나 (donga.com) https://www.donga.com/news/Economy/article/all/20261230/135293051/2
+- 젠슨 황 복귀에도 엔비디아 AI 독주 ‘균열’… 빅테크 이탈 움직임 (donga.com) https://www.donga.com/news/Economy/article/all/20261230/135293775/2
+- 법무부, 출입국·이민행정 시스템 전면 개편…3년간 320억원 투입 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797248
+- 큐원 오디오4 TTS, 영어 음성 평가 2곳 1위…중국어는 3위, API는 중국 전... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187852
 - 페스카로 회전율 107.4%…한컴위드 89.2% (kjdaily.com) https://www.kjdaily.com/article.php?aid=1798643365696792276
 - 중국 무비자 연장…2027년 재모객 시동 건 여행사? [주간 여행산업 동향... (traveltimes.co.kr) https://www.traveltimes.co.kr/news/articleView.html?idxno=501018
 - 아이폰 iOS 27엔 애플 인텔리전스 끄기 스위치가 없다…시리·알림 요약... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187851
 - AI·반도체에 '롤러코스피'…강원성장주 주목 (kado.net) https://www.kado.net/news/articleView.html?idxno=2094919
 - 노타, 엑시노스 2700 최적화도 맡았나...삼성전자에 AI SW 또 공급 (fetv.co.kr) https://www.fetv.co.kr/news/articleView.html?idxno=316242
 - [송년사] 이재영 증평군수 "'견인불발(堅忍不拔)'의 정신으로 굳은 의지... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=736397
-- [목요칼럼]부탁이 공짜가 된 시대 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1076531
-- ' 보안 점수 조작' 선관위 직원들 오늘 구속 심사 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612310003509156
-- 인공지능(AI) 속도조절론의 뒤 풍경[아침을 열며] (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026123009440002129?did=NA
-- 경찰간부후보생 제76기 경위 공채… 최종 50명과 순환식 체력검사 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089192
-- [긴급진단]AI 해킹 글로벌 금융권 비상… 개인정보 유출 700만명 넘어 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089312
-- 백화점은 웃지만 대형마트는 주춤…내년 유통 업계 온도 차 (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=39059
-- "외국인 263조 폭탄 버텼다"…역대급 변동성 뚫은 코스피, 내년 반등 열... (newsis.com) https://www.newsis.com/view/NISX20261230_0003929386
-- [더페어 돋보기] 100만 기 우주 데이터센터 열린다…HBM·우주항공 소재... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=99436
-- 개인 AI 가 묻고 기업 AI 가 답한다…채널코퍼레이션, ‘모모’로 개인용... (venturesquare.net) https://www.venturesquare.net/1141189/
-- [2026 글로벌 머신비전 결산] “AI 열풍 속 하드웨어의 대반격”… 2026년... (hellot.net) https://www.hellot.net/news/article.html?no=117495
-- 간판·책 속 글꼴, 사진 한 장으로 찾는다…산돌, AI 폰트 검색 앱 출시 (venturesquare.net) https://www.venturesquare.net/1141177/
-- 아게르냐, 암하라어 키보드 안드로이드 누적 신규 사용자 약 370만 명 (koreaittimes.com) https://www.koreaittimes.com/news/articleView.html?idxno=160686
-- 러, 새해 휴전 직전 우크라 공습…젤렌스키 “北 미사일도 사용” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752499&ref=A
-- 크래프톤 배틀그라운드, 해외 10개 지역 다수서 이용률 1위…PC·모바일... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187849

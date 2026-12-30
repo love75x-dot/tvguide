@@ -1,9 +1,9 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-31 00:08 (한국 시간)
+갱신: 2026-12-31 01:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 86건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
+- **혈당** (질환·증상, 기사 87건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
 - **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 효능
-- **당뇨** (질환·증상, 기사 23건) · 많이 다룬 방향: 먹는 법, 부작용, 효능, 에 좋은
+- **당뇨** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 부작용, 효능, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 18건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법
 - **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 먹는 법, 부작용
@@ -18,6 +18,11 @@
 - **수면** (운동·생활, 기사 5건) · 많이 다룬 방향: 먹는 법, 부작용
 
 ## 최근 24시간 건강 소식
+- 노화 늦추는 것, 과학적으로 가능한 일일까? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002560.html
+- "당뇨 없어도 혈당 관리해야"…내분비내과 교수가 꼽은 3주 생활 습관 (newsis.com) https://www.newsis.com/view/NISX20261230_0003928907
+- “소방은 재정 빨대” “문과라 치료제 성능 몰라” “사랑하는 사이 아... (chosun.com) https://www.chosun.com/culture-life/culture_general/2026/12/31/ICDP2PAMIZEIPLWO4ETKAO7POM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- [Dr.이은봉의 의학 연구 다이제스트] 청소년기에 과일·생선 많이 먹으... (chosun.com) https://www.chosun.com/medical/2026/12/31/DELRUICQO5GN7DFVAKCOP4AAEY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 김설향 교수의 건강 하게 오래 살기 (koreatimes.com) https://www.koreatimes.com/article/11637345?utm_source=naver
 - 새해 비타민D 5000IU 매일 먹었다면 이미 넘었다…기준은 '600IU·상한 400... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856409
 - 악몽에서 깨우고, 자해 충동 막는다… ‘정신질환 보조견’이 환자 삶 ... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002850.html
 - [ 유순집 의정부을지대학교병원 내분비내과 교수]비만 치료 정상화, 환... (lghellovision.net) http://news.lghellovision.net/news/articleView.html?idxno=566732
@@ -43,8 +48,3 @@
 - 살만 빠지는 줄 알았는데…위고비 맞았더니 '반전 효과' (hankyung.com) https://www.hankyung.com/article/2026123022147
 - 다이어트 하려고 아침 굶었는데…체중 감량 효과 없다? (segye.com) https://www.segye.com/newsView/20261230512399?OutUrl=naver
 - 내년 복지부 R&D 예산 1조562억원…연구중심병원 육성 42%·의사과학자 ... (medigatenews.com) https://www.medigatenews.com/news/2772639087
-- 한국철강협회, 철강업 현장 위험요인 다룬 안전교육 영상 11편 제작 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612302032368222204ead0791_12
-- 김정은, 트럼프엔 " 좋은 감정"...트럼프 '화염과 분노' 언급 (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612302022501256
-- 건보공단, ‘2025 건강검진 통계연보’ 발간…일반검진 수검률 75.2% (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612301941551963f34b3b3f63_12
-- 대구한의대, 지역 강소기업 ㈜에이팜 건강 과 맞손 (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=635399
-- "같은 단백질인데 결과는 딴판"… 대사증후군 키운 '이 음식 ' (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72028

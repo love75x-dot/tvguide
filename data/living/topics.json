@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:08:38.692706+09:00",
+ "updated": "2026-12-31T01:10:44.784208+09:00",
  "topics": [
   {
    "name": "난방",
@@ -85,7 +85,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 28,
+   "count": 27,
    "angles": [
     "절약",
     "주의"
@@ -433,6 +433,34 @@
    ]
   },
   {
+   "name": "곰팡이",
+   "kind": "청소·세탁",
+   "count": 3,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[위키꿀팁] 신 김치는 '작은 통'에 덜어 쓰세요, 곰팡이는 긁어먹지 마...",
+     "link": "https://www.wikitree.co.kr/articles/1187855",
+     "t": "2026-12-31T00:40:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "서울시 '희망의 집수리'에 민관 협력 더해져… 곰팡이 가득했던 독거노인...",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892481",
+     "t": "2026-12-30T17:18:00+09:00",
+     "by": "getnews.co.kr"
+    },
+    {
+     "title": "1인가구 겨울철 불청객 '결로· 곰팡이 '…건강부터 보증금까지 위협",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106017",
+     "t": "2026-12-28T16:46:00+09:00",
+     "by": "dailypop.kr"
+    }
+   ]
+  },
+  {
    "name": "이사",
    "kind": "정리·수납",
    "count": 3,
@@ -488,26 +516,6 @@
    ]
   },
   {
-   "name": "곰팡이",
-   "kind": "청소·세탁",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "서울시 '희망의 집수리'에 민관 협력 더해져… 곰팡이 가득했던 독거노인...",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892481",
-     "t": "2026-12-30T17:18:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "1인가구 겨울철 불청객 '결로· 곰팡이 '…건강부터 보증금까지 위협",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106017",
-     "t": "2026-12-28T16:46:00+09:00",
-     "by": "dailypop.kr"
-    }
-   ]
-  },
-  {
    "name": "공기청정기",
    "kind": "계절 살림",
    "count": 2,
@@ -524,6 +532,29 @@
      "link": "https://www.chosun.com/economy/tech_it/2026/12/28/CGS6NG46XVBBRCMT25X4NJZRZ4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "t": "2026-12-28T17:03:00+09:00",
      "by": "chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "먼지",
+   "kind": "청소·세탁",
+   "count": 2,
+   "angles": [
+    "방법",
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "커튼 주름 안쪽 먼지, 펼쳐 약하게 털고 청소기로 마무리",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=434045",
+     "t": "2026-12-31T01:10:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "[위키 꿀팁 ] 냉장고 뒤 세정제 분무는 위험, ' 청소 기' 노즐로 마른 먼지...",
+     "link": "https://www.wikitree.co.kr/articles/1187078",
+     "t": "2026-12-28T19:12:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -626,23 +657,6 @@
    ]
   },
   {
-   "name": "먼지",
-   "kind": "청소·세탁",
-   "count": 1,
-   "angles": [
-    "방법",
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "[위키 꿀팁 ] 냉장고 뒤 세정제 분무는 위험, ' 청소 기' 노즐로 마른 먼지...",
-     "link": "https://www.wikitree.co.kr/articles/1187078",
-     "t": "2026-12-28T19:12:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
    "name": "신발장",
    "kind": "정리·수납",
    "count": 1,
@@ -709,6 +723,20 @@
      "link": "https://kormedi.com/?p=2933014",
      "t": "2026-12-29T11:06:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "커튼",
+   "kind": "인테리어·가구",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "커튼 주름 안쪽 먼지, 펼쳐 약하게 털고 청소기로 마무리",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=434045",
+     "t": "2026-12-31T01:10:00+09:00",
+     "by": "vegannews.co.kr"
     }
    ]
   }

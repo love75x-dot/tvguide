@@ -1,121 +1,125 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-30 15:08 (한국 시간)
+갱신: 2026-12-30 16:10 (한국 시간)
 ## 지금 자동차 이슈
-1. **현대차** (언론사 48곳)
-   - [Biz&Law] 현대차, 美 엔진 결함 집단소송 원고 취하… 기아와 희비 엇갈... http://www.the-biz.co.kr/news/articleView.html?idxno=734386
-   - ﻿현대차·기아, 미 50개 주정부·워싱턴DC와 '엔진결함' 소송 1000억대 ... https://www.mdtoday.co.kr/news/articleView.html?idxno=634335
-   - 현대차 , 美 3위 포드 턱밑 추격…격차 36만대→13만대 https://www.mydaily.co.kr/page/view/2026123011124139310
-2. **로봇** (언론사 37곳)
-   - 순천시, 中 AI·로봇 기업과 첨단산업 협력 https://www.shinailbo.co.kr/news/articleView.html?idxno=5101091
-   - [AI·NET 임팩트 2026] “통신망이 로봇 두뇌”…산업현장 피지컬 AI 적용... https://www.etnews.com/20261230000344
-   - 공항 주차는 로봇이, 재난현장에는 이동형 병원 찾아간다 https://www.daejonilbo.com/news/articleView.html?idxno=2324180
-3. **전기차** (언론사 31곳)
-   - 전기차 세금 감면 최대 193만 원 축소… 보조금 은 43만 대로 https://sports.donga.com/economy/article/all/20261230/135290993/1
-   - 연말 중고차 가격 떨어지는데…몸값 지킨 전기차 https://www.joongang.co.kr/article/25492077
-   - ‘중고차’ 가격 줄줄이 하락 VS 순수 전기차 시세 방어력 우세 https://sports.khan.co.kr/article/202612301447023?pt=nv
-4. **자율주행** (언론사 24곳)
-   - 금융망→클라우드→ 자율주행 까지…올해 마지막 장에 보안이 불붙은 순... https://www.pinpointnews.co.kr/news/articleView.html?idxno=519263
-   - 파주시, GTX-A 연계 자율주행 버스 '파주로' 운행 개시 https://www.kmaeil.com/news/articleView.html?idxno=663879
-   - 파주시, 자율주행 버스 '파주로' 운행 시작…출판단지·운정중앙역·야당... http://www.queen.co.kr/news/articleView.html?idxno=468755
-5. **소비** (언론사 24곳)
+1. **로봇** (언론사 38곳)
+   - 로봇 학습데이터 직접 만든다…페블러스, 32억 투자 유치 https://www.mt.co.kr/future/2026/12/30/2026123009353442735
+   - 기아 'PBV·로봇 시너지' 쉽지 않다, 송호성 유럽에 공들이는데 현대 차... https://www.businesspost.co.kr/BP?command=article_view&num=455619
+   - [ET단상] 중국발 전기차·로봇 공세, 정부 지원책 시급 https://www.etnews.com/20261230000096
+2. **현대차** (언론사 35곳)
+   - '엔진 결함' 현대차·기아, 美 50개주 등과 1000억원대 합의 https://www.wolyo.co.kr/news/articleView.html?idxno=322982
+   - [더파워 ISSUE] 현대차 HB20·크레타, 브라질서 오닉스·야리스 크로스 ... https://www.thepowernews.co.kr/view.php?ud=202612301538018547de3f0aa1be_7
+   - [거래소 기관] 삼성바이오로직스·현대차·현대모비스 담고 삼성전자·... https://www.pinpointnews.co.kr/news/articleView.html?idxno=519301
+3. **전기차** (언론사 34곳)
+   - [ET단상] 중국발 전기차·로봇 공세, 정부 지원책 시급 https://www.etnews.com/20261230000096
+   - 내수 진작 나선 中, 전기차 신규 구매에 260만원 보조금 https://www.news1.kr/world/northeast-asia/6403344
+   - 전기차로 몸집 키운 中 자동차 산업···기술 패권 경쟁 돌입 https://www.the-today.com/news/articleView.html?idxno=95947
+4. **자율주행** (언론사 23곳)
+   - 물류업계 파고든 자율주행 트럭…인력난·비용 절감 돌파구 https://www.metroseoul.co.kr/article/20261230500761
+   - 한밭대, 피지컬 AI 기반 자율주행 인재 양성 https://www.goodmorningcc.com/news/articleView.html?idxno=458609
+   - [산업 직썰] 자율주행 패권 경쟁 격화…K미래차, '기술 추격' 승부수 https://www.ziksir.com/news/articleView.html?idxno=159026
+5. **소비** (언론사 23곳)
+   - 암울한 연말 소비 침체 생산 활동 지표로…소비·설비투자 두달째 감소 https://www.imaeil.com/page/view/2026123014265894790
+   - [ST PICK]수출 호조에도 얼어붙은 내수…11월 소비·설비투자 두 달째 감... http://www.smarttimes.co.kr/news/articleView.html?idxno=51843
    - 11월 생산 반등에도…고금리·고물가에 소비·외식 2개월 연속 뒷걸음질 https://www.hani.co.kr/arti/economy/economy_general/1294335.html
-   - 전산업생산 0.6% 반등… 건설·서비스 견인, 소비는 뒷걸음 https://m.skyedaily.com/news_view.html?ID=317043
-   - '산업생산 반등에도 얼어붙은 소비'... 11월 소매판매 올해 최저 http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929750
-6. **중고차** (언론사 23곳)
-   - KB차차차, 올해 가장 많이 팔린 중고차 ‘현대 그랜저’ https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065591441120630
-   - 연말 중고차 가격 떨어지는데…몸값 지킨 전기차 https://www.joongang.co.kr/article/25492077
-   - ‘중고차’ 가격 줄줄이 하락 VS 순수 전기차 시세 방어력 우세 https://sports.khan.co.kr/article/202612301447023?pt=nv
+6. **투자** (언론사 18곳)
+   - 로봇 학습데이터 직접 만든다…페블러스, 32억 투자 유치 https://www.mt.co.kr/future/2026/12/30/2026123009353442735
+   - "A·B 테스트 결과 미리 본다"…달파, 470억 투자 유치해 '소셜 월드모델... http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/30/2026123080111.html
+   - 철강업계, 정부에 저탄소 설비 투자 지원 한 목소리…내년 1분기 첫 기본... https://www.ajunews.com/view/20261230114127769
 
 ## 지금 화제인 차
-- **그랜저** 기사 15건 · 중고차 시세, 판매 1위
-- **렉스턴** 기사 12건 · 판매 1위
+- **렉스턴** 기사 10건 · 판매 1위
+- **그랜저** 기사 8건 · 중고차 시세, 판매 1위
 - **필랑트** 기사 8건 · 판매 1위
-- **아반떼** 기사 7건 · 중고차 시세
 - **투싼** 기사 7건
+- **E클래스** 기사 4건 · 중고차 시세
+- **아반떼** 기사 4건 · 중고차 시세
 - **GV90** 기사 4건 · 판매 1위
-- **카니발** 기사 3건 · 중고차 시세, 판매 1위
-- **E클래스** 기사 3건 · 중고차 시세
+- **PV5** 기사 3건
 
 ## 출시 달력
 - 싼타페: out 2026-12-29 — 현대 차 '일렉시티 수소전기 광역버스' 출시 ·'더 뉴 싼타페' 계약 시작
 - GLC: out 2026-12-30 — 벤츠코리아, 차세대 전기차 CLA·GLC·GLB 잇따라 출시 …전동화 박차
 
 ## 지금 오토바이 이슈
-1. **오토바** (언론사 36곳)
+1. **오토바** (언론사 35곳)
+   - 무단횡단 사고로 보행자 사망? 오토바이 운전자, 전방주시 소홀 증명 안... https://lawtalknews.co.kr/article/4H21616H0ZDW
    - [자막뉴스] 배달 오토바이 막은 청담 아파트…"사고 위험하다"더니 신고... https://news.sbs.co.kr/news/endPage.do?news_id=N1008916227&plink=ORI&cooper=NAVER
    - 오토바이 막은 아파트...배달 늦으니 "음식 식었다" 항의 https://www.mt.co.kr/society/2026/12/30/2026123010541077717
-   - 광주서 무면허 중학생이 몰던 오토바이 , 대형 화물차와 충돌 https://ysmbc.co.kr/NewsArticle/1552606
-2. **전기 이륜차** (언론사 12곳)
+2. **전기 이륜차** (언론사 9곳)
+   - 배민, 광명시 등과 녹색배달 협약...전기 이륜차 2030년까지 300대 이상 보... https://www.koreareport.co.kr/news/articleView.html?idxno=56584
    - 배민-기후부-광명시, 전기 이륜차 보급 확대 손잡는다 https://www.epnc.co.kr/news/articleView.html?idxno=411988
    - 배민 '녹색배달' 확대, 2030년까지 전기 이륜차 300대 이상 보급 http://www.newswell.co.kr/news/articleView.html?idxno=24940
-   - 광명시, 배달용 전기 이륜차 2030년까지 300대 이상 보급 https://www.livesnews.com/news/article.html?no=67654
+3. **녹색배달** (언론사 7곳)
+   - 전기오토바이로 배달하면 건당 800원…녹색배달 확산 http://www.4th.kr/news/articleView.html?idxno=2125219
+   - 배민, 광명시 등과 녹색배달 협약...전기 이륜차 2030년까지 300대 이상 보... https://www.koreareport.co.kr/news/articleView.html?idxno=56584
+   - 기후부, 배달 오토바이도 전기차 로…광명서 '녹색배달' 첫발 https://www.discoverynews.kr/news/articleView.html?idxno=1111283
 
 ## 지금 IT 이슈
 1. **유출** (언론사 57곳)
-   - 노란우산 해킹 피해 더 컸다…여권 정보 ·사업장 매출도 유출 https://www.sisajournal.com/news/articleView.html?idxno=399223
-   - 법무부, 출입국 홈페이지 개인정보 39만 8천 건 유출 추정 http://www.breaknews.com/1265490
-   - 고객 정보 잇단 유출 … 식품업계, 개인정보 관리 사각지대 http://www.the-biz.co.kr/news/articleView.html?idxno=734391
-2. **네이버 두나무** (언론사 28곳)
-   - 13개월 만에 제동 걸린 네이버 ·두나무의 20조 규모 '빅딜' https://www.smartbizn.com/news/articleView.html?idxno=163925
-   - 공정위, 네이버 -두나무 합병 불허…경쟁 제한 우려 https://www.jasm.co.kr/news/view/329523/?sc=Naver
-   - 네이버 ·두나무 '빅딜' 끝내 무산…공정위, 독과점 우려에 제동 https://www.mdtoday.co.kr/news/articleView.html?idxno=634341
-3. **해킹** (언론사 46곳)
-   - 노란우산 해킹 피해 더 컸다…여권 정보 ·사업장 매출도 유출 https://www.sisajournal.com/news/articleView.html?idxno=399223
-   - 네오위즈 피망도 해킹 …회원 5만6926명 개인정보 유출 https://www.dt.co.kr/article/12103160?ref=naver
-   - AI 해킹 비상…中 공안 "기업 자금 도난" 경보, 美는 주방위군까지 https://www.ddaily.co.kr/page/view/2026123014334332207
-4. **공정위 네이버** (언론사 21곳)
-   - 공정위, 네이버 파이낸셜·두나무 기업결합 불허…간편결제·가상자산 시... https://news.bbsi.co.kr/news/articleView.html?idxno=4127943
-   - 공정위, 네이버 -두나무 합병 불허…경쟁 제한 우려 https://www.jasm.co.kr/news/view/329523/?sc=Naver
-   - "공룡 탄생 안 된다"…공정위, 네이버 파이낸셜·두나무 빅딜 '전격 불허... https://www.newsquest.co.kr/news/articleView.html?idxno=307985
-5. **보안** (언론사 28곳)
-   - 금융망→클라우드→자율주행까지…올해 마지막 장에 보안이 불붙은 순... https://www.pinpointnews.co.kr/news/articleView.html?idxno=519263
-   - 숭실대 정보 보안 동아리 ASC 전국 1위…과기정통부 장관상 수상 https://www.newspim.com/news/view/20261230000938
-   - [시큐리티 포커스] 크립토랩 'PQC 서비스 '· '로봇 전용 보안 솔루션 출... https://www.newsworks.co.kr/news/articleView.html?idxno=908533
-6. **반도체** (언론사 18곳)
-   - 스마트폰 두뇌 옆으로 옮겨간 메모리… 모바일 반도체 발열 잡기 경쟁 http://www.the-biz.co.kr/news/articleView.html?idxno=734375
-   - 케이런벤처스 합류한 전상민 이사, 첫 승부수는 전력 반도체 https://www.newstopkorea.com/ko-kr/articles/50067
-   - [生기업TALK] BNK금융그룹, AX전환 본격화...국내 AI 반도체 전문기업 퓨... http://www.sisacast.kr/news/articleView.html?idxno=103751
+   - 오뚜기, 콜센터 서버 뚫렸다···전화번호 등 유출 http://www.finomy.com/news/articleView.html?idxno=271349
+   - [2026 결산 - 사회] 해킹 · 개인정보 유출 시민들 불안감↑...공공기관 이... https://www.hanyangeconomy.com/news/articleView.html?idxno=80344
+   - 엽떡부터 동원F&B·에이피알까지…식품·뷰티업계, 개인정보 유출 비상 https://theviewers.co.kr/View.aspx?No=4380430
+2. **해킹** (언론사 49곳)
+   - “ 해킹 징후 감지하고도 뚫렸다”…우리은행, 서비스 중단까지 무려 7시... https://www.ddaily.co.kr/page/view/2026123015550483847
+   - 자동차 제작사 사이버 보안 , 인증 받아도 매년 심사...해킹 사고 대응 미... https://www.livebiz.today/news/articleView.html?idxno=208241
+   - [2026 결산 - 사회] 해킹 · 개인정보 유출 시민들 불안감↑...공공기관 이... https://www.hanyangeconomy.com/news/articleView.html?idxno=80344
+3. **보안** (언론사 29곳)
+   - 국토부, 자동차 사이버 보안 강화…관리체계 인증 뒤에도 매년 사후심사 https://www.cstimes.com/news/articleView.html?idxno=733866
+   - 자동차 제작사 사이버 보안 , 인증 받아도 매년 심사...해킹 사고 대응 미... https://www.livebiz.today/news/articleView.html?idxno=208241
+   - 우리은행 베트남, 개인 인터넷뱅킹 종료…"이용률 저조하고 보안 우려" https://www.wolyo.co.kr/news/articleView.html?idxno=322985
+4. **승차권 예매** (언론사 13곳)
+   - 코레일, 설 연휴 승차권 1월 7일부터 예매 http://mcnews.co.kr/87095
+   - 설 연휴 승차권 1월 7일부터 예매…일반 예매는 11일~13일 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751942&ref=A
+   - 코레일, 설 연휴 승차권 예매 일정 공개…마일리지 적립도 https://www.g-enews.com/view.php?ud=2026123014374754881d2373fc0f_1
+5. **네이버 두나무** (언론사 12곳)
+   - 제휴로도 시너지 낼 수 있어서 불허?… 네이버 ·두나무 결합 막은 공정위... https://www.segye.com/newsView/20261230509446?OutUrl=naver
+   - 공정위, 네이버 ·두나무 합병 전격 불허…"경쟁 제한 우려 원천 차단" http://www.newsroad.co.kr/news/articleView.html?idxno=70519
+   - 공정위, 네이버 ·두나무 합병 불허…시장 독과점 우려(종합) https://www.yna.co.kr/view/AKR20261230081551002?input=1195m
+6. **공정위 네이버** (언론사 10곳)
+   - 공정위, 네이버·카카오·구글 등 7개사 불공정약관 10개 유형 시정 https://www.pointe.co.kr/news/articleView.html?idxno=89970
+   - 공정위, 네이버 ·두나무 합병 전격 불허…"경쟁 제한 우려 원천 차단" http://www.newsroad.co.kr/news/articleView.html?idxno=70519
+   - 공정위, 네이버 ·두나무 합병 불허…시장 독과점 우려(종합) https://www.yna.co.kr/view/AKR20261230081551002?input=1195m
 
 ## 최근 자동차·오토바이 소식
-- 11월 생산 반등에도…고금리·고물가에 소비·외식 2개월 연속 뒷걸음질 (hani.co.kr) https://www.hani.co.kr/arti/economy/economy_general/1294335.html
-- "GPS 음영 지역 공간 데이터화"…베스텔라랩, T2 획득으로 피지컬 AI 공략... (digitalchosun.dizzo.com) http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/30/2026123080115.html
-- "A·B 테스트 결과 미리 본다"…달파, 470억 투자 유치해 '소셜 월드모델... (digitalchosun.dizzo.com) http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/30/2026123080111.html
-- '올해의 인천세관인' 이화 주무관 선정...탈루세액 추징 및 불법 외환거... (breaknews.com) http://www.breaknews.com/1265488
-- 금융망→클라우드→ 자율주행 까지…올해 마지막 장에 보안이 불붙은 순... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519263
-- AI가 사람 대신 인터넷 쓰는 시대…망 중립성 원칙도 달라져야 하나 (fnnews.com) https://www.fnnews.com/news/202612301443261704
-- 순천시, 中 AI·로봇 기업과 첨단산업 협력 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5101091
-- 정광복 제8대 광주미래차진흥원장 취임 (newspim.com) https://www.newspim.com/news/view/20261230000942
-- 주차로봇부터 이동형 병원까지…국토부, 규제특례 29건 승인 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6629136?utm_source=naver&utm_medium=article&utm_campaign=20261230150128
-- 케이런벤처스 합류한 전상민 이사, 첫 승부수는 전력반도체 (newstopkorea.com) https://www.newstopkorea.com/ko-kr/articles/50067
-- 광주미래차모빌리티진흥원 8대 원장에 정광복 임명 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6629138?utm_source=naver&utm_medium=article&utm_campaign=20261230150128
-- [인사] 기후에너지환경부 외 (viva100.com) https://www.viva100.com/article/20261230500792
-- 철강업계, 정부에 저탄소 설비 투자 지원 한 목소리…내년 1분기 첫 기본... (ajunews.com) https://www.ajunews.com/view/20261230114127769
-- KB차차차, 올해 가장 많이 팔린 중고차 ‘현대 그랜저’ (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065591441120630
-- [2027년 달라지는 것들] 은행 문 30분 늦게 열고 최저임금 1만700원…결혼... (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=104153
-- [AI·NET 임팩트 2026] “통신망이 로봇 두뇌”…산업현장 피지컬 AI 적용... (etnews.com) https://www.etnews.com/20261230000344
-- 아반떼·카니발에 벤츠 E클래스까지... 해 바뀌기 전 줄줄이 떨어진 인... (insight.co.kr) https://www.insight.co.kr/news/588011
-- 2022년 9월 경기 고점 찍고 수축…“회복 여부는 아직” (ekn.kr) https://www.ekn.kr/web/view.php?key=20261230025399638
-- 지난해 자동차검사 293만대 부적합… 전체 21.2% (ikld.kr) http://www.ikld.kr/news/articleView.html?idxno=346602
-- [기고] 美 '거대한 환적 사기' 보고서 발표 4개월…한국의 대응 과제는 (newspim.com) https://www.newspim.com/news/view/20261230000941
+- 무단횡단 사고로 보행자 사망? 오토바이 운전자, 전방주시 소홀 증명 안... (lawtalknews.co.kr) https://lawtalknews.co.kr/article/4H21616H0ZDW
+- 추경호 대구광역시장, 정미년 1월 1일 자 국·과장급 인사...경제·공항... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3796837
+- 서울대학교기술지주, 2026년 투자금 약 113억 원…포트폴리오 글로벌 성... (unn.net) https://news.unn.net/news/articleView.html?idxno=603575
+- 물류업계 파고든 자율주행 트럭…인력난·비용 절감 돌파구 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261230500761
+- 한밭대, 피지컬 AI 기반 자율주행 인재 양성 (goodmorningcc.com) https://www.goodmorningcc.com/news/articleView.html?idxno=458609
+- “인간은 저능하고, 빅테크가 인류의 골수 빨아먹을 것”…메타 AI 수장... (dt.co.kr) https://www.dt.co.kr/article/12103237?ref=naver
+- “내년도 쉽지 않다” 철강·석화업계 연쇄 간담회…해법은 철강은 ‘투... (khan.co.kr) https://www.khan.co.kr/article/202612301607001
+- 연말 중고차값 '뚝'…벤츠 E클래스 전월비 7.3% 하락·테슬라 선방 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065596275500016
+- "3분기 만에 작년 물량 넘었다"…에스오에스랩, 로봇용 라이다 공급 195... (digitalchosun.dizzo.com) http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/30/2026123080137.html
+- TS, "자동차 5대 중 1대 검사서 부적합…노후·고주행 차량 일수록 취약... (efnews.co.kr) http://www.efnews.co.kr/news/articleView.html?idxno=135191
+- 로봇 학습데이터 직접 만든다…페블러스, 32억 투자 유치 (mt.co.kr) https://www.mt.co.kr/future/2026/12/30/2026123009353442735
+- “렉스턴 구매할 분 조심하세요” KGM 신차 기대감에 찬물 끼얹은 차주... (thedrive.co.kr) https://thedrive.co.kr/news/newsview.php?ncode=1065596322928830
+- 기아 'PBV·로봇 시너지' 쉽지 않다, 송호성 유럽에 공들이는데 현대 차... (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455619
+- '엔진 결함' 현대차·기아, 美 50개주 등과 1000억원대 합의 (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=322982
+- HL만도·DH오토웨어, 멕시코 대형 금융그룹과 회동…북미 공급망 지원 논... (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111667
+- [ET단상] 중국발 전기차·로봇 공세, 정부 지원책 시급 (etnews.com) https://www.etnews.com/20261230000096
+- K-AI 네트워크 기술력 입증…사업화·수출 기반 다진다 (etnews.com) https://www.etnews.com/20261230000294
+- [더파워 ISSUE] 현대차 HB20·크레타, 브라질서 오닉스·야리스 크로스 ... (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612301538018547de3f0aa1be_7
+- [산업 직썰] 자율주행 패권 경쟁 격화…K미래차, '기술 추격' 승부수 (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=159026
+- [현장] 김형철 NIA 원장 "AI 네트워크, 통신 수단 넘어 스스로 판단하는... (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=309578
 
 ## 최근 IT 소식
-- NH농협은행, '2026 농협은행 10대 명작' 선정 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4127952
-- 밀리의서재는 왜 책 읽는 장소까지 추천할까? (ditoday.com) https://ditoday.com/%eb%b0%80%eb%a6%ac%ec%9d%98%ec%84%9c%ec%9e%ac%eb%8a%94-%ec%99%9c-%ec%b1%85-%ec%9d%bd%eb%8a%94-%ec%9e%a5%ec%86%8c%ea%b9%8c%ec%a7%80-%ec%b6%94%ec%b2%9c%ed%95%a0%ea%b9%8c/
-- 노란우산 해킹 피해 더 컸다…여권 정보 ·사업장 매출도 유출 (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=399223
-- 법무부, 출입국 홈페이지 개인정보 39만 8천 건 유출 추정 (breaknews.com) http://www.breaknews.com/1265490
-- 토큰값 오르고 신뢰 떨어지고… 느려지는 AI의 인간 대체 시계 (thescoop.co.kr) https://www.thescoop.co.kr/news/articleView.html?idxno=312812
-- 설 귀성길 KTX 마일리지 5% 적립…코레일 1월 7일 예매 시작 (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2459176
-- 설 연휴 열차 승차권, 내년 1월 7일부터 예매 (newsis.com) https://www.newsis.com/view/NISX20261230_0003929610
-- 스마트폰 두뇌 옆으로 옮겨간 메모리… 모바일 반도체 발열 잡기 경쟁 (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=734375
-- NE능률, AI 기반 영어 시험지 제작 서비스 ‘수능FLOW’ 베타 출시 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612301504133731f34b3b3f63_12
-- 고객 정보 잇단 유출 … 식품업계, 개인정보 관리 사각지대 (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=734391
-- AI 해킹도구 아르텍스 개발사 "혁신 금지돼선 안돼" (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202612301508316070
-- 공정위, 네이버셜·두나무 결합 불허...'핀테크 공룡' 탄생 무산 (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=413125
-- 13개월 만에 제동 걸린 네이버 ·두나무의 20조 규모 '빅딜' (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=163925
-- 펀드·ETF 수익률부터 보수까지 검색...한국펀드평가, '모두의 펀드' 출... (mt.co.kr) https://www.mt.co.kr/stock/2026/12/30/2026123014565438886
-- 산돌, AI 폰트 검색 탑재한 산돌구름 앱 출시 (ditoday.com) https://ditoday.com/%ec%82%b0%eb%8f%8c-ai-%ed%8f%b0%ed%8a%b8-%ea%b2%80%ec%83%89-%ed%83%91%ec%9e%ac%ed%95%9c-%ec%82%b0%eb%8f%8c%ea%b5%ac%eb%a6%84-%ec%95%b1-%ec%b6%9c%ec%8b%9c/
-- NH농협은행, 고객 사랑받은 상품· 서비스 '2026년 10대 명작' 선정 (delighti.co.kr) https://www.delighti.co.kr/news/articleView.html?idxno=127621
-- 순대국만으론 부족했다…큰맘할매순대국, 철판요리·이색 메뉴 선봬 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065592993417687
-- [동영상] 헬기 3대 띄워 하늘에서 게임 하기ㄷㄷ (game.donga.com) https://game.donga.com/125798/
-- [IT 투데이] 쿠팡 로켓페이, 편의점 3사 등서 시범 운영 外 (dealsitetv.com) https://news.dealsitetv.com/articles/180717
-- 김제시 장애 인활동지원기관 2곳 최우수 선정…전국 3위·16위 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3796749
+- 종합격투기, 올림픽 정식 종목 1차 후보 제외 (mk.co.kr) https://www.mk.co.kr/article/12246114
+- "구글 너마저"... 빅테크 AI '제미나이4' 코드 해킹당해 (magazine.hankyung.com) https://magazine.hankyung.com/business/article/202612301477b
+- 북유럽 신화 ‘에다’를 실사로…‘오딘Q’, 브랜드 필름 하이라이트 공... (gameshot.net) https://www.gameshot.net/common/con_view.php?code=GA6b34ad962164f
+- 카카오 게임 즈, ‘오딘Q’ 브랜드 필름 공개…북유럽 신화 실사 구현 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261230500423
+- KT, '냅냅' 고객 전용 '타임딜' 운영-포인트 할인 혜택 (techholic.co.kr) http://www.techholic.co.kr/news/articleView.html?idxno=224251
+- 카카오 게임 즈, 신작 ‘오딘Q’ 브랜드 필름으로 이용자 시선몰이 나서 (mk.co.kr) https://www.mk.co.kr/article/12246100
+- 배경훈 부총리 "최상위 AI 확보는 기술 경쟁이자 시간 경쟁" (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261230155524
+- 글로벌 AI 4사, 연말 나란히 악재 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000004478
+- 이메일 뒤질 필요 없다… 갤럭시 S27, 이메일 속 예약·약속 알아서 찾아... (kbench.com) https://kbench.com/?q=node/284545
+- 서울대학교기술지주, 2026년 투자금 약 113억 원…포트폴리오 글로벌 성... (unn.net) https://news.unn.net/news/articleView.html?idxno=603575
+- 추경호 대구광역시장, 정미년 1월 1일 자 국·과장급 인사...경제·공항... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3796837
+- 국토부, 자동차 사이버 보안 강화…관리체계 인증 뒤에도 매년 사후심사 (cstimes.com) https://www.cstimes.com/news/articleView.html?idxno=733866
+- 美 블랙리스트 족쇄 풀린 CXMT…K 반도체 , 中 추격 경계령 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026123010571906075
+- “ 해킹 징후 감지하고도 뚫렸다”…우리은행, 서비스 중단까지 무려 7시... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026123015550483847
+- '위메이드' 매각 또 연기···경영권 이전 내년 1월로 (sisajournal-e.com) https://www.sisajournal-e.com/news/articleView.html?idxno=426108
+- 카카오 게임 즈, 본체 적자 93억·연결 748억… 반등 열쇠는 자회사 (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=734343
+- '명일방주 : 엔드필드' 1주년 ... 예측불허의 '새 지역' 공개 (tgdaily.co.kr) https://www.tgdaily.co.kr/news/articleView.html?idxno=408832
+- "3분기 만에 작년 물량 넘었다"…에스오에스랩, 로봇용 라이다 공급 195... (digitalchosun.dizzo.com) http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/30/2026123080137.html
+- 카카오 게임 즈, 신작 '오딘Q' 세계관 담은 실사 영상 공개 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2510270
+- 게임주 반등은 내년 하반기?... 쇼츠· AI 에 밀린 게임업계 생존법 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519306

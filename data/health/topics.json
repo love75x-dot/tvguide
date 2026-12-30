@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:08:39.178774+09:00",
+ "updated": "2026-12-30T16:10:56.104981+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -46,7 +46,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 28,
+   "count": 27,
    "angles": [
     "부작용",
     "효능"
@@ -130,12 +130,19 @@
   {
    "name": "콜레스테롤",
    "kind": "질환·증상",
-   "count": 13,
+   "count": 15,
    "angles": [
     "먹는 법",
-    "에 좋은"
+    "에 좋은",
+    "부작용"
    ],
    "items": [
+    {
+     "title": "매일유업, ‘썬화이버 밥’ 섭취 임직원 LDL 콜레스테롤 평균 23㎎/㎗ 감...",
+     "link": "https://www.swtvnews.com/news/newsview.php?ncode=1065591269317204",
+     "t": "2026-12-30T15:30:00+09:00",
+     "by": "swtvnews.com"
+    },
     {
      "title": "매일유업, '셀렉스 썬화이버' 추적연구로 혈당 ·콜레스테롤 개선 확인",
      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029995",
@@ -159,12 +166,6 @@
      "link": "https://www.etnews.com/20261230000291",
      "t": "2026-12-30T14:01:00+09:00",
      "by": "etnews.com"
-    },
-    {
-     "title": "\"밥에 한스푼 넣어 혈당·콜레스테롤 관리\" 매일유업 '셀렉스 썬화이버...",
-     "link": "https://www.catchnews.kr/news/articleView.html?idxno=132232",
-     "t": "2026-12-30T13:50:00+09:00",
-     "by": "catchnews.kr"
     }
    ]
   },
@@ -250,6 +251,47 @@
    ]
   },
   {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "[매일건강] 찬바람 불수록 올라가는 혈압…겨울철 심장의 경고",
+     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1072146",
+     "t": "2026-12-30T16:06:00+09:00",
+     "by": "iusm.co.kr"
+    },
+    {
+     "title": "담배는 5년째 줄었는데 혈압 ·혈당은 왜… 40대 흡연율 21.9%의 그늘 [헬...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/30/20261230500119?wlog_tag3=naver",
+     "t": "2026-12-30T11:40:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "혈압 낮추고 싶다면?… 아침에 실천하면 좋은 습관 6가지",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201537",
+     "t": "2026-12-30T05:40:00+09:00",
+     "by": "ggilbo.com"
+    },
+    {
+     "title": "혈압 오르는 겨울, 소리 없이 커지는 ‘대동맥류’ 주의",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902473.html",
+     "t": "2026-12-30T05:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "병원 가려 버스 타던 산골 어르신…AI가 집에서 혈압· 혈당 관리 돕는다",
+     "link": "https://www.mt.co.kr/thebio/2026/12/30/2026121816403855719",
+     "t": "2026-12-30T04:09:00+09:00",
+     "by": "mt.co.kr"
+    }
+   ]
+  },
+  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 8,
@@ -328,47 +370,6 @@
      "link": "https://kormedi.com/?p=2932370",
      "t": "2026-12-29T22:06:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "담배는 5년째 줄었는데 혈압 ·혈당은 왜… 40대 흡연율 21.9%의 그늘 [헬...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/30/20261230500119?wlog_tag3=naver",
-     "t": "2026-12-30T11:40:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "혈압 낮추고 싶다면?… 아침에 실천하면 좋은 습관 6가지",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201537",
-     "t": "2026-12-30T05:40:00+09:00",
-     "by": "ggilbo.com"
-    },
-    {
-     "title": "혈압 오르는 겨울, 소리 없이 커지는 ‘대동맥류’ 주의",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902473.html",
-     "t": "2026-12-30T05:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "병원 가려 버스 타던 산골 어르신…AI가 집에서 혈압· 혈당 관리 돕는다",
-     "link": "https://www.mt.co.kr/thebio/2026/12/30/2026121816403855719",
-     "t": "2026-12-30T04:09:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "70세 이상, 스타틴 끊어도 되나? 평생 심장병 예방 과 혈압 치료 이득 / ...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98703",
-     "t": "2026-12-29T12:16:00+09:00",
-     "by": "aftertherain.kr"
     }
    ]
   },

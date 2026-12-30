@@ -1,15 +1,15 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-30 15:08 (한국 시간)
+갱신: 2026-12-30 16:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 89건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
-- **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 효능
+- **독감** (질환·증상, 기사 27건) · 많이 다룬 방향: 부작용, 효능
 - **당뇨** (질환·증상, 기사 18건) · 많이 다룬 방향: 효능, 먹는 법, 부작용, 에 좋은
-- **콜레스테롤** (질환·증상, 기사 13건) · 많이 다룬 방향: 먹는 법, 에 좋은
+- **콜레스테롤** (질환·증상, 기사 15건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
 - **요가** (운동·생활, 기사 9건) · 많이 다룬 방향: 에 좋은
 - **유산균** (영양제, 기사 9건) · 많이 다룬 방향: 먹는 법, 효능
+- **혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은, 부작용
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **단백질** (영양제, 기사 8건) · 많이 다룬 방향: 먹는 법
-- **혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 부작용
 - **고혈압** (질환·증상, 기사 7건)
 - **다이어트** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능
 - **우울증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
@@ -18,33 +18,33 @@
 - **염증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 전북대, 6개 연구기관과 학연 공동연구 성과 심포지엄 개최…13개 과제... (unn.net) https://news.unn.net/news/articleView.html?idxno=603581
+- “수유 중인 엄마, 30분만 걸어도”…모유 속 아기 건강에 좋은 물질 늘... (kormedi.com) https://kormedi.com/?p=2932143
+- [매일건강] 찬바람 불수록 올라가는 혈압…겨울철 심장의 경고 (iusm.co.kr) https://www.iusm.co.kr/news/articleView.html?idxno=1072146
+- 전북대, 학연 공동연구 성과 공유…지역혁신 연구협력 강화 (etnews.com) https://www.etnews.com/20261230000386
+- 교원 빨간펜, 패밀리 건강기능식품 시장 공략 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=309581
+- 대전 초등학교 급식실 화재… 대전교육청, 학교 화재 예방대책 강화 (newsfreezone.co.kr) https://www.newsfreezone.co.kr/news/articleView.html?idxno=726645
+- [ET시론] 새해, 연구 결실을 농업인의 삶으로 (etnews.com) https://www.etnews.com/20261230000065
+- 췌장 물혹, 암 아니라며 방치했다간 큰코다친다…수술 고민해야 할 '3가... (greened.kr) https://www.greened.kr/news/articleView.html?idxno=359066
+- 한국 돌아온 장윤주, 영국 언니들 몸매 자극 효과 ? 복근과 레깅스 자태... (newsen.com) https://www.newsen.com/news_view.php?uid=202612301559022110
+- 고물가가 바꾼 식문화…새해 소비 키워드는 '실속·건강' (mediaus.co.kr) https://www.mediaus.co.kr/news/articleView.html?idxno=319870
+- 비건이펙트, ‘베라펙트'로 이름 바꿨다…’비건' 떼고 고 효능 스킨케어... (dailyt.co.kr) https://www.dailyt.co.kr/article/view/dlt202612300019
+- 제주 어르신 중증·고난도 질환 전문진료 접근성 강화 (mediajeju.com) https://www.mediajeju.com/news/articleView.html?idxno=368209
+- 한미약품, 'KSE 2026'서 '아모프렐' 등 소개… "심혈관 질환 예방 ·치료 옵... (medisobizanews.com) http://www.medisobizanews.com/news/articleView.html?idxno=146170
+- "림프종 진단 후 뇌졸중, 암 사망 위험 2배 이상 높아" (doctorsnews.co.kr) https://www.doctorsnews.co.kr/news/articleView.html?idxno=200828
+- 복지부, 보건의료 연구개발사업 116개 과제 수행기관 모집 (akomnews.com) https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=69447
+- 복지부, 562억원 규모 보건의료 연구개발 과제 수행기관 모집 (yna.co.kr) https://www.yna.co.kr/view/AKR20261230130600530?input=1195m
+- 세라젬, ‘셀트론 순환 체어’ 11월 판매량 114% 증가… 겨울철 순환 건강 ... (socialvalue.kr) https://www.socialvalue.kr/news/view/1065595038245927
+- 락티브, 오은영 박사 배합 ‘하트톡’ 3종 구성 ‘꽉찬영양 선물세트’... (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=2026123015235766919aeda69934_30
+- 그린벳, 고양이 요로 질환 검사통계 공개…항생제 내성 주목 (news1.kr) https://www.news1.kr/industry/general-industry/6403309
+- 매일유업, ‘썬화이버 밥’ 섭취 임직원 LDL 콜레스테롤 평균 23㎎/㎗ 감... (swtvnews.com) https://www.swtvnews.com/news/newsview.php?ncode=1065591269317204
+- 교원 빨간펜, 온 가족 건기식 '에브리 채움' 출시··· 건강 관리 사업 확... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=163939
+- 한국철강협회, 현장 위험요인 담은 안전교육 영상 11편 공개 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=331827
+- 비건이펙트, '베라펙트'로 브랜드명 변경…고 효능 스킨케어 브랜드로 도... (ftoday.co.kr) http://www.ftoday.co.kr/news/articleView.html?idxno=373204
+- 교원 빨간펜, 온 가족 영양 한 포에…'에브리 채움' 출시 (insightkorea.co.kr) https://www.insightkorea.co.kr/news/articleView.html?idxno=262517
+- [건강 100세] "디스크 수술이 필요 없다는데요?" 'AI 의사'가 파는 치료... (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096046
+- [Ai 클로드] 2026 혈우사회 10대 뉴스…치료의 진보, 제도는 어디까지 따... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46616
+- 비건이펙트, '베라펙트'로 브랜드명 변경…고 효능 스킨케어 시장 공략 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2036937
+- 구내식당 밥에 식이섬유 넣은 매일유업... 1년 6개월 뒤 직원들 건강 검... (insight.co.kr) https://www.insight.co.kr/news/588014
+- 비건이펙트, 베라펙트로 브랜드 리뉴얼…고 효능 스킨케어 시장 공략 확... (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=143516
 - 조윈·써니바이오, AI 암 예방 솔루션 라이선싱 계약 (etnews.com) https://www.etnews.com/20261230000348
-- 건강검진 받은 남성 10명 중 8명 대사증후군 위험요인…청년 4명 중 1명... (etnews.com) https://www.etnews.com/20261230000346
-- 잇몸병, 단순한 구강 질환 넘어 전신 건강에도 영향…조기 진단·관리 중... (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=159073
-- “할머니 돼서도 할 것”…박소담, 갑상선암 극복 후 푹 빠진 ‘이 운동... (kormedi.com) https://kormedi.com/?p=2932461
-- 국가 일반건강검진 3명 중 2명꼴로 질환있거나 의심...정상 판정 35.9% (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46622
-- 매일유업, 썬화이버 건강 관리 가능성 확인…임직원 건강지표 분석 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261230500386
-- 산후운동·한약까지 포함…영주시, 산후조리비 150만원 시대 (segye.com) https://www.segye.com/newsView/20261230511905?OutUrl=naver
-- 유한양행, 신약 후보물질 합성 전 효능 ·물성 예측...AI 플랫폼 구축 (asiaa.co.kr) https://www.asiaa.co.kr/news/articleView.html?idxno=278315
-- 퓨어바이탈랩, 초록우산에 1000만 원 상당 유산균 후원 (busan.com) https://www.busan.com/view/busan/view.php?code=2026123014461278065
-- K2 Safety, 한랭 질환 예방 캠페인 전개… 건설 근로자 지원 (magazine.hankyung.com) https://magazine.hankyung.com/business/article/202612301180b
-- [ 건강 칼럼] 밤마다 뒤척이는 불면증, 잠만의 문제가 아닌 몸 전체를 함... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=99399
-- 삼성서울병원 연구진 “림프종 진단 뒤 뇌졸중 오면 사망 위험 2.28배” (etoday.co.kr) https://www.etoday.co.kr/news/view/2666790
-- [건강 칼럼] 설 연휴 전 맞은 보툴리눔 톡신, 이마는 달라졌는데 사각턱... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=99397
-- 매일유업, '셀렉스 썬화이버' 추적연구로 혈당 ·콜레스테롤 개선 확인 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4029995
-- 셀트리온, 자가면역질환 신약 'CT-P77' 韓·美 임상 1상 신청 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950153.html
-- 매일유업, 식이섬유 활용 임직원 건강지표 추적 연구 결과 공개 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1030799
-- 양산시, 새해 한파 대비 천성산 해맞이 공식행사 원효암으로 옮겨 (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=727171
-- 위고비 다음 수는 '아밀린'…노보 '글렘웨이' 美 승인, 효능 대신 '가격... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=100540
-- [ 건강 칼럼] 사고 당일엔 멀쩡했는데, 며칠 뒤 목이 굳는 이유 (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=99398
-- 교원 빨간펜, 건강기능식품 '에브리 채움' 내년 1월 출시 (newspim.com) https://www.newspim.com/news/view/20261230000857
-- 매일유업, 구내식당서 식이섬유 제공…"임직원 콜레스테롤 수치 개선" (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=159052
-- [요즘, 건강] 새해 건강 목표에 '뼈'도 넣으셨나요? (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=899861
-- 세라젬, 순환 건강 관리 제품 판매 확대···체어 11월 114% 증가 (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=163915
-- 창립 20주년 맞는 유럽혈우병학회…2027년 혈우병 치료의 새로운 방향은 (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46560
-- 심근경색 오기 수년 전…AI, 심장 CT서 숨은 위험 신호 찾아냈다 (newsis.com) https://www.newsis.com/view/NISX20261230_0003929478
-- 체력 약한 노년층, 만성질환자 치과 임플란트 전 확인할 점은?? (ikoreanspirit.com) http://www.ikoreanspirit.com/news/articleView.html?idxno=89003
-- 포스코 포항제철소, 출퇴근 전후 '데일리 요가'로 직원 건강 챙긴다 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1030823
-- 뮨라이트, 광치료 반려동물 AI 식기, CES 2027 혁신상 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026123014170001419?did=NA
-- 연말연초 체형 관리 수요 속 지방분해주사 활용 범위와 부작용 주의점 (livesnews.com) https://www.livesnews.com/news/article.html?no=67649
-- 매일유업, 구내식당에 '썬화이버 밥' 도입…임직원 건강 지표 개선 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5101023

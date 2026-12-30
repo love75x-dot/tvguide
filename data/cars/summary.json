@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-30T15:08:39.178774+09:00",
+ "updated": "2026-12-30T16:10:56.104981+09:00",
  "hot": [
   {
-   "name": "그랜저",
-   "count": 15,
-   "prev": 0,
-   "rise": -1,
+   "name": "렉스턴",
+   "count": 10,
+   "prev": 17,
+   "rise": null,
    "moto": false,
    "why": [
-    "중고차 시세",
     "판매 1위"
    ]
   },
   {
-   "name": "렉스턴",
-   "count": 12,
-   "prev": 17,
-   "rise": -10,
+   "name": "그랜저",
+   "count": 8,
+   "prev": 0,
+   "rise": null,
    "moto": false,
    "why": [
+    "중고차 시세",
     "판매 1위"
    ]
   },
@@ -26,54 +26,23 @@
    "name": "필랑트",
    "count": 8,
    "prev": 0,
-   "rise": 8,
+   "rise": null,
    "moto": false,
    "why": [
     "판매 1위"
-   ]
-  },
-  {
-   "name": "아반떼",
-   "count": 7,
-   "prev": 1,
-   "rise": 1,
-   "moto": false,
-   "why": [
-    "중고차 시세"
    ]
   },
   {
    "name": "투싼",
    "count": 7,
    "prev": 1,
-   "rise": 6,
+   "rise": null,
    "moto": false,
    "why": []
   },
   {
-   "name": "GV90",
-   "count": 4,
-   "prev": 1,
-   "rise": -38,
-   "moto": false,
-   "why": [
-    "판매 1위"
-   ]
-  },
-  {
-   "name": "카니발",
-   "count": 3,
-   "prev": 0,
-   "rise": 1,
-   "moto": false,
-   "why": [
-    "중고차 시세",
-    "판매 1위"
-   ]
-  },
-  {
    "name": "E클래스",
-   "count": 3,
+   "count": 4,
    "prev": 0,
    "rise": null,
    "moto": false,
@@ -82,10 +51,38 @@
    ]
   },
   {
+   "name": "아반떼",
+   "count": 4,
+   "prev": 1,
+   "rise": null,
+   "moto": false,
+   "why": [
+    "중고차 시세"
+   ]
+  },
+  {
+   "name": "GV90",
+   "count": 4,
+   "prev": 1,
+   "rise": null,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
+  },
+  {
+   "name": "PV5",
+   "count": 3,
+   "prev": 7,
+   "rise": null,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "싼타페",
    "count": 3,
    "prev": 6,
-   "rise": -25,
+   "rise": null,
    "moto": false,
    "why": [
     "판매 1위",
@@ -93,10 +90,10 @@
    ]
   },
   {
-   "name": "PV5",
-   "count": 2,
-   "prev": 7,
-   "rise": -11,
+   "name": "카니발",
+   "count": 1,
+   "prev": 0,
+   "rise": null,
    "moto": false,
    "why": []
   }

@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-31 05:08 (한국 시간)
+갱신: 2026-12-31 06:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 74건) · 많이 다룬 방향: 주의, 절약, 방법, 추천
 - **김장** (계절 살림, 기사 36건)
-- **전기요금** (생활비·절약, 기사 27건) · 많이 다룬 방향: 절약, 주의
+- **전기요금** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약, 주의
 - **관리비** (생활비·절약, 기사 20건) · 많이 다룬 방향: 절약
 - **보일러** (계절 살림, 기사 19건) · 많이 다룬 방향: 절약, 방법
 - **가습기** (계절 살림, 기사 14건) · 많이 다룬 방향: 주의
@@ -33,6 +33,8 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 폐업 식당 집기, 이젠 당근서 거래…황학동 주방거리는 울상 (sedaily.com) https://www.sedaily.com/article/20132839?ref=naver
+- 전기요금 얼마나 아끼려고…아파트 소화전서 휴대전화 충전 [어떻게 생... (fnnews.com) https://www.fnnews.com/news/202612302144395079
 - [2027 전망] 가정용 히트펌프 인증 신설… 난방 전기화 속도 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434134
 - [연말특집] 로봇신문이 선정한 '2026년 해외 10대 로봇뉴스' (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50345
 - “겉은 말랐는데 솔기만 축축”… 겨울 실내 빨래 , 겹친 천부터 펼치세요 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434074
@@ -51,5 +53,3 @@
 - 전기요금 1억7천만원 체납한 춘천 근화동 A호텔, 결국 단전 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261230501837
 - 포항시시설관리공단, 공영주차장 한파 대비 현장점검… 90명에 방한용품... (ksmnews.co.kr) https://www.ksmnews.co.kr/news/view.php?idx=635532
 - 전기요금 미납액이 1억7600만원? 강원 춘천 호텔서 무슨 일이 (hankyung.com) https://www.hankyung.com/article/2026123021967
-- 전기요금 미납액이 1억7600만원?…춘천 호텔서 무슨 일이 (hankyung.com) https://www.hankyung.com/article/2026123021967
-- 택배 상자를 '이렇게' 접어 신발장에 두면...살림 요령이 있었네요 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1184465

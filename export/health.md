@@ -1,23 +1,30 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-31 05:08 (한국 시간)
+갱신: 2026-12-31 06:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 86건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
 - **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 효능
-- **당뇨** (질환·증상, 기사 24건) · 많이 다룬 방향: 먹는 법, 부작용, 효능, 에 좋은
+- **당뇨** (질환·증상, 기사 23건) · 많이 다룬 방향: 먹는 법, 부작용, 효능, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 18건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
-- **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법
+- **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법
 - **고혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 먹는 법, 부작용
 - **다이어트** (운동·생활, 기사 10건) · 많이 다룬 방향: 효능
 - **유산균** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법, 효능
 - **요가** (운동·생활, 기사 9건) · 많이 다룬 방향: 에 좋은
-- **혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은, 부작용
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **우울증** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
+- **혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 부작용
 - **골다공증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 - **면역력** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 먹는 법
-- **수면** (운동·생활, 기사 5건) · 많이 다룬 방향: 먹는 법, 부작용
+- **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- ​당뇨병약 두 종류 함께 사용했더니… 심장 주변 지방 23% 줄어 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002285.html
+- 치아 20개 미만이면 노쇠 위험 높다... 중년층에서 연관성 뚜렷 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72100
+- 건강 과 친환경 소비 담은 설 선물…이마트 자연주의, 프리미엄 식품 확... (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=143532
+- 이마트, 설 선물도 '웰니스'에 초점...자연주의 건강 먹거리 라인업 강... (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=145998
+- 2027년 기능성 식품 키워드는 '단백질+장 건강' (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=552325
+- "운동하는 사람, 우울·불안 위험 낮았다"…51만명 유전 분석 결과 (kpanews.co.kr) https://www.kpanews.co.kr/news/articleView.html?idxno=552314
+- [Cooking&Food] 한국서 성공하면 아시아도 통한다글로벌 식품기업의 실험... (joongang.co.kr) https://www.joongang.co.kr/article/25492290
 - 650만명 받은 대장암 검사…고위험군 1기 절반이나 놓쳤다고? (segye.com) https://www.segye.com/newsView/20261231500803?OutUrl=naver
 - [건강포커스] 고강도 인터벌 트레이닝 효과 는…"우울감·불안·분노 줄어... (yna.co.kr) https://www.yna.co.kr/view/AKR20261230150500009?input=1195m
 - “0~5세, 면역 골든타임”…약사 엄마가 아침마다 먹인 이 음식 (joongang.co.kr) https://www.joongang.co.kr/article/25492275
@@ -41,10 +48,3 @@
 - 같은 지중해식 식단인데 당뇨 발병률 31% 차이…무엇이 달랐나 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61074
 - 매일유업, 구내식당 '썬화이버 밥' 추적연구..LDL 콜레스테롤 23mg/dL 감소 (breaknews.com) http://www.breaknews.com/1265726
 - 교원 빨간펜, 온 가족 영양 쉐이크 '에브리 채움' 출시 (breaknews.com) http://www.breaknews.com/1265719
-- 건보공단, '2028년도 환산지수 산출 및 개편 연구 ' 착수보고회 개최 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309383
-- 반려동물 근감소증 치료제 시제품 개발…동물용 그린바이오 지원 104건 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=73247
-- “남편과만 관계했는데”…자궁경부암 검진 후 “성병 2개?” 남편 외도... (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/30/20261230500273?wlog_tag3=naver
-- “남편과만 관계했는데”…자궁경부암 검진 후 “성병 2개” 걸린 여성... (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/30/20261230500273?wlog_tag3=naver
-- LG생활 건강 실크테라피, 41주년 신제품 '블루 펩타이드 에센스' 출시...... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612301320565120d0a8833aad_23
-- “1월부터 진짜 운동 한다”⋯초보자도 부담없는 근력 운동 3가지 (kormedi.com) https://kormedi.com/?p=2932717
-- 출산 후 엄마 건강은 잘 챙기는데… 아빠는 괜찮을까? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002500.html

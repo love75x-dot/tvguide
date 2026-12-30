@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:08:44.872944+09:00",
+ "updated": "2026-12-31T06:08:39.898331+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -87,7 +87,7 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 24,
+   "count": 23,
    "angles": [
     "먹는 법",
     "부작용",
@@ -172,11 +172,17 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 11,
+   "count": 12,
    "angles": [
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "2027년 기능성 식품 키워드는 '단백질+장 건강'",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552325",
+     "t": "2026-12-31T05:52:00+09:00",
+     "by": "kpanews.co.kr"
+    },
     {
      "title": "똑같이 5㎏ 뺐는데 단백질 손실은 2배… 다이어트 '이렇게' 하지 마세요",
      "link": "https://weekly.chosun.com/news/articleView.html?idxno=61076",
@@ -200,12 +206,6 @@
      "link": "https://www.lawissue.co.kr/view.php?ud=202612301406205066204ead0791_12",
      "t": "2026-12-30T14:08:00+09:00",
      "by": "lawissue.co.kr"
-    },
-    {
-     "title": "\"단백질·칼슘·유산균을 한 포에\" 교원빨간펜, 건기식 '에브리채움' 출...",
-     "link": "https://www.catchnews.kr/news/articleView.html?idxno=132225",
-     "t": "2026-12-30T10:38:00+09:00",
-     "by": "catchnews.kr"
     }
    ]
   },
@@ -372,47 +372,6 @@
    ]
   },
   {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-30T17:49:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "[매일건강] 찬바람 불수록 올라가는 혈압…겨울철 심장의 경고",
-     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1072146",
-     "t": "2026-12-30T16:06:00+09:00",
-     "by": "iusm.co.kr"
-    },
-    {
-     "title": "담배는 5년째 줄었는데 혈압 ·혈당은 왜… 40대 흡연율 21.9%의 그늘 [헬...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/30/20261230500119?wlog_tag3=naver",
-     "t": "2026-12-30T11:40:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "혈압 낮추고 싶다면?… 아침에 실천하면 좋은 습관 6가지",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201537",
-     "t": "2026-12-30T05:40:00+09:00",
-     "by": "ggilbo.com"
-    },
-    {
-     "title": "혈압 오르는 겨울, 소리 없이 커지는 ‘대동맥류’ 주의",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902473.html",
-     "t": "2026-12-30T05:01:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 8,
@@ -495,6 +454,47 @@
    ]
   },
   {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-30T17:49:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "[매일건강] 찬바람 불수록 올라가는 혈압…겨울철 심장의 경고",
+     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1072146",
+     "t": "2026-12-30T16:06:00+09:00",
+     "by": "iusm.co.kr"
+    },
+    {
+     "title": "담배는 5년째 줄었는데 혈압 ·혈당은 왜… 40대 흡연율 21.9%의 그늘 [헬...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/30/20261230500119?wlog_tag3=naver",
+     "t": "2026-12-30T11:40:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "혈압 낮추고 싶다면?… 아침에 실천하면 좋은 습관 6가지",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201537",
+     "t": "2026-12-30T05:40:00+09:00",
+     "by": "ggilbo.com"
+    },
+    {
+     "title": "혈압 오르는 겨울, 소리 없이 커지는 ‘대동맥류’ 주의",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902473.html",
+     "t": "2026-12-30T05:01:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
    "name": "골다공증",
    "kind": "질환·증상",
    "count": 5,
@@ -571,47 +571,6 @@
      "title": "\"영양제 꼬박꼬박 챙기는데\"... 나도 모르게 면역력 흔드는 습관 9가지",
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71907",
      "t": "2026-12-28T07:00:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 5,
-   "angles": [
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "자꾸 깜빡하는 기억력 저하, 나이 탓일까…우울증·수면 부족·먹는 약도...",
-     "link": "https://www.kukinews.com/article/view/kuk202612300242?mtm_campaign=naver",
-     "t": "2026-12-30T23:40:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
-     "link": "https://www.wikitree.co.kr/articles/1187811",
-     "t": "2026-12-30T19:36:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[ 건강 칼럼] 겨울철 반복되는 피로감과 무기력, 수면 습관부터 점검해야",
-     "link": "https://idsn.co.kr/news/view/1065572096950205",
-     "t": "2026-12-29T10:18:00+09:00",
-     "by": "idsn.co.kr"
-    },
-    {
-     "title": "겨울철 암 환자 컨디션 관리, 소화·수면·면역 균형부터 챙겨야",
-     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=37256",
-     "t": "2026-12-28T09:00:00+09:00",
-     "by": "biotimes.co.kr"
-    },
-    {
-     "title": "비만 치료제, 수면의 질도 올렸다… \"수면무호흡증 위험 33%↓\"",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71919",
-     "t": "2026-12-28T06:00:00+09:00",
      "by": "hidoc.co.kr"
     }
    ]
@@ -721,6 +680,40 @@
      "link": "https://zdnet.co.kr/view/?no=20261228110912",
      "t": "2026-12-28T11:20:00+09:00",
      "by": "zdnet.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 4,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "자꾸 깜빡하는 기억력 저하, 나이 탓일까…우울증·수면 부족·먹는 약도...",
+     "link": "https://www.kukinews.com/article/view/kuk202612300242?mtm_campaign=naver",
+     "t": "2026-12-30T23:40:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
+     "link": "https://www.wikitree.co.kr/articles/1187811",
+     "t": "2026-12-30T19:36:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[ 건강 칼럼] 겨울철 반복되는 피로감과 무기력, 수면 습관부터 점검해야",
+     "link": "https://idsn.co.kr/news/view/1065572096950205",
+     "t": "2026-12-29T10:18:00+09:00",
+     "by": "idsn.co.kr"
+    },
+    {
+     "title": "겨울철 암 환자 컨디션 관리, 소화·수면·면역 균형부터 챙겨야",
+     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=37256",
+     "t": "2026-12-28T09:00:00+09:00",
+     "by": "biotimes.co.kr"
     }
    ]
   },
@@ -839,34 +832,6 @@
      "link": "https://news.ifm.kr/news/articleView.html?idxno=488521",
      "t": "2026-12-28T15:26:00+09:00",
      "by": "ifm.kr"
-    }
-   ]
-  },
-  {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "'8만원 혈액 검사'로 폐암 잡는다…DNA 분석 없이 정확도 93%",
-     "link": "https://zdnet.co.kr/view/?no=20261229090540",
-     "t": "2026-12-29T09:58:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "한국 암 생존율 74.4%…폐암 44%·췌장암 17.5%, 연령별 최다 발생 암은?",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311578",
-     "t": "2026-12-28T08:32:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "\"'렉라자' 단독·병용 모두 효과적…폐암 정밀치료 연구 계속돼야\"",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=425169",
-     "t": "2026-12-28T06:06:00+09:00",
-     "by": "medipana.com"
     }
    ]
   },
@@ -1002,6 +967,26 @@
      "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262834",
      "t": "2026-12-28T14:34:00+09:00",
      "by": "womaneconomy.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "폐암",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "'8만원 혈액 검사'로 폐암 잡는다…DNA 분석 없이 정확도 93%",
+     "link": "https://zdnet.co.kr/view/?no=20261229090540",
+     "t": "2026-12-29T09:58:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "한국 암 생존율 74.4%…폐암 44%·췌장암 17.5%, 연령별 최다 발생 암은?",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311578",
+     "t": "2026-12-28T08:32:00+09:00",
+     "by": "topstarnews.net"
     }
    ]
   },

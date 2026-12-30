@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-30 10:10 (한국 시간)
+갱신: 2026-12-30 11:10 (한국 시간)
 ## 지금 뜨는 요리
 - **된장전골** (알토란)
 - **산나물소갈비찜** (알토란)
@@ -22,5 +22,5 @@
 - 아이유, 6번째 정규앨범 타이틀곡 ‘굿 걸 레시피 ’ 티저 공개 (swtvnews.com) https://www.swtvnews.com/news/newsview.php?ncode=1065569675461499
 - 아이유의 ‘인공 성격 무첨가’ 통조림…‘굿 걸 레시피 ’ 티저 공개 (etoday.co.kr) https://www.etoday.co.kr/news/view/2665606
 - 알토란, 장한별 된장전골→산나물소갈비찜 레시피 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612270058
-- '알토란' 용인 산나물소갈비찜→장한별 된장전골 레시피 전수 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/307224
-- '알토란' 된장전골·산나물소갈비찜 레시피 대방출 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3793734
+- ' 알토란 ' 용인 산나물소갈비찜→장한별 된장전골 레시피 전수 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/307224
+- ' 알토란 ' 된장전골·산나물소갈비찜 레시피 대방출 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3793734

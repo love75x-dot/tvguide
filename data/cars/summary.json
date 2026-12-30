@@ -1,24 +1,14 @@
 {
- "updated": "2026-12-30T10:10:56.229973+09:00",
+ "updated": "2026-12-30T11:10:49.220984+09:00",
  "hot": [
   {
    "name": "그랜저",
-   "count": 15,
+   "count": 19,
    "prev": 0,
    "rise": -1,
    "moto": false,
    "why": [
     "중고차 시세",
-    "판매 1위"
-   ]
-  },
-  {
-   "name": "렉스턴",
-   "count": 9,
-   "prev": 15,
-   "rise": -10,
-   "moto": false,
-   "why": [
     "판매 1위"
    ]
   },
@@ -33,6 +23,16 @@
    ]
   },
   {
+   "name": "렉스턴",
+   "count": 8,
+   "prev": 17,
+   "rise": -10,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
+  },
+  {
    "name": "투싼",
    "count": 8,
    "prev": 1,
@@ -41,24 +41,8 @@
    "why": []
   },
   {
-   "name": "코나",
-   "count": 5,
-   "prev": 3,
-   "rise": 3,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "스포티지",
-   "count": 5,
-   "prev": 2,
-   "rise": 3,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "아반떼",
-   "count": 4,
+   "count": 6,
    "prev": 1,
    "rise": 1,
    "moto": false,
@@ -68,7 +52,7 @@
   },
   {
    "name": "E클래스",
-   "count": 4,
+   "count": 5,
    "prev": 0,
    "rise": null,
    "moto": false,
@@ -97,6 +81,22 @@
    "why": [
     "판매 1위"
    ]
+  },
+  {
+   "name": "코나",
+   "count": 4,
+   "prev": 4,
+   "rise": 3,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "스포티지",
+   "count": 4,
+   "prev": 3,
+   "rise": 3,
+   "moto": false,
+   "why": []
   }
  ],
  "calendar": [

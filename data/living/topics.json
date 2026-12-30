@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T16:10:56.104981+09:00",
+ "updated": "2026-12-30T17:10:53.603491+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 71,
+   "count": 72,
    "angles": [
     "절약",
     "주의",
@@ -12,6 +12,12 @@
     "추천"
    ],
    "items": [
+    {
+     "title": "강화도 향림당 한약방, 어르신 겨울나기 난방 비 610만 원 쾌척",
+     "link": "https://www.jasm.co.kr/news/view/329541/?sc=Naver",
+     "t": "2026-12-30T16:26:00+09:00",
+     "by": "jasm.co.kr"
+    },
     {
      "title": "적십자사, 대부금융협회 등 난방 용품 기부금 4500만원 전달",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3796811",
@@ -35,21 +41,33 @@
      "link": "https://news.bizwatch.co.kr/article/consumer/2026/12/30/0018",
      "t": "2026-12-30T15:40:00+09:00",
      "by": "bizwatch.co.kr"
-    },
-    {
-     "title": "포항북부소방서, 겨울철 난방 용품 화재 예방 안전수칙 준수 당부",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=736023",
-     "t": "2026-12-30T14:14:00+09:00",
-     "by": "hidomin.com"
     }
    ]
   },
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 36,
+   "count": 39,
    "angles": [],
    "items": [
+    {
+     "title": "중문농협농가주부모임, 김장 김치 20박스 기탁",
+     "link": "https://www.newsjeju.net/news/articleView.html?idxno=430545",
+     "t": "2026-12-30T17:12:00+09:00",
+     "by": "newsjeju.net"
+    },
+    {
+     "title": "새마을지도자중앙동부녀회, 사랑의 김장 김치 나눔 사업 추진",
+     "link": "https://www.newsjeju.net/news/articleView.html?idxno=430541",
+     "t": "2026-12-30T17:02:00+09:00",
+     "by": "newsjeju.net"
+    },
+    {
+     "title": "전남선관위 직원들, 성금 200만원 기부… 순천 취약계층 김장 김치 나눔...",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=157086",
+     "t": "2026-12-30T16:56:00+09:00",
+     "by": "bizwnews.com"
+    },
     {
      "title": "김장 문화의 변화",
      "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2459210",
@@ -61,24 +79,47 @@
      "link": "https://www.viva100.com/article/20261230500680",
      "t": "2026-12-30T14:22:00+09:00",
      "by": "viva100.com"
+    }
+   ]
+  },
+  {
+   "name": "전기요금",
+   "kind": "생활비·절약",
+   "count": 21,
+   "angles": [
+    "절약",
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "전기안전공사, AI로 누전 위험· 전기요금 안내",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519355",
+     "t": "2026-12-30T17:00:00+09:00",
+     "by": "pinpointnews.co.kr"
     },
     {
-     "title": "도매시장법인협회, 김치· 김장 재료 3억5000만원 상당 나눔",
-     "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76446",
-     "t": "2026-12-30T10:58:00+09:00",
-     "by": "amnews.co.kr"
+     "title": "가스값이 전기요금 좌우한다… 가스공사 사장, 현장 돌며 '저렴한 공급...",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726643",
+     "t": "2026-12-30T16:28:00+09:00",
+     "by": "newsfreezone.co.kr"
     },
     {
-     "title": "\"술집 여자나 하는 것\"… 김장 하다 들킨 며느리 '타투'에 시댁 발칵",
-     "link": "https://www.newsis.com/view/NISX20261229_0003926880",
-     "t": "2026-12-30T00:00:00+09:00",
-     "by": "newsis.com"
+     "title": "'한 건물 세 호텔' 갈등에 전기요금 1억7천 체납…결국 단전",
+     "link": "https://www.yna.co.kr/view/AKR20261230143800062?input=1195m",
+     "t": "2026-12-30T16:27:00+09:00",
+     "by": "yna.co.kr"
     },
     {
-     "title": "김정난, 첫 김장 배추 4포기 만에 방전…박미선 \"우리 집은 100포기\" 일침...",
-     "link": "https://www.tenasia.co.kr/article/2026122993984",
-     "t": "2026-12-29T22:02:00+09:00",
-     "by": "tenasia.co.kr"
+     "title": "[시선집중] 김성환 \"가정용 전기요금 인상? 아직까지 계획 없어...검토도...",
+     "link": "https://n.news.naver.com/mnews/article/214/0001545295?sid=100",
+     "t": "2026-12-30T10:45:00+09:00",
+     "by": ""
+    },
+    {
+     "title": "기후장관 “가정용 전기요금 인상 계획 현재로선 없다”",
+     "link": "https://www.hani.co.kr/arti/science/science_general/1294278.html",
+     "t": "2026-12-30T10:26:00+09:00",
+     "by": "hani.co.kr"
     }
    ]
   },
@@ -126,11 +167,17 @@
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 18,
+   "count": 19,
    "angles": [
     "절약"
    ],
    "items": [
+    {
+     "title": "관리비 꼬박꼬박 냈는데…홈플러스 입점업체, 새해 셧다운 예고에 분통",
+     "link": "https://www.kukinews.com/article/view/kuk202612300169?mtm_campaign=naver",
+     "t": "2026-12-30T16:46:00+09:00",
+     "by": "kukinews.com"
+    },
     {
      "title": "통영시, 난임 시술비 횟수 제한 없이 지원… 산모건강 관리비 150만 원",
      "link": "https://www.ibabynews.com/news/articleView.html?idxno=159270",
@@ -154,52 +201,6 @@
      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291704130150221",
      "t": "2026-12-30T06:22:00+09:00",
      "by": "dnews.co.kr"
-    },
-    {
-     "title": "치솟는 아파트 관리비 , …5년 새 26% 껑충",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1340417",
-     "t": "2026-12-29T19:46:00+09:00",
-     "by": "incheonilbo.com"
-    }
-   ]
-  },
-  {
-   "name": "전기요금",
-   "kind": "생활비·절약",
-   "count": 18,
-   "angles": [
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "[시선집중] 김성환 \"가정용 전기요금 인상? 아직까지 계획 없어...검토도...",
-     "link": "https://n.news.naver.com/mnews/article/214/0001545295?sid=100",
-     "t": "2026-12-30T10:45:00+09:00",
-     "by": ""
-    },
-    {
-     "title": "기후장관 “가정용 전기요금 인상 계획 현재로선 없다”",
-     "link": "https://www.hani.co.kr/arti/science/science_general/1294278.html",
-     "t": "2026-12-30T10:26:00+09:00",
-     "by": "hani.co.kr"
-    },
-    {
-     "title": "김성환 “가정용 전기요금 , 아직까지 올릴 계획 없다”",
-     "link": "https://www.sedaily.com/article/20132475?ref=naver",
-     "t": "2026-12-30T10:05:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "김성환 “가정용 전기요금 , 현재까진 인상 계획 없어”",
-     "link": "https://biz.heraldcorp.com/article/10983758?ref=naver",
-     "t": "2026-12-30T10:03:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "김성환 기후장관 \"우유팩 납작하게 눌러 배출…가정용 전기요금 인상 계...",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=307047",
-     "t": "2026-12-30T09:48:00+09:00",
-     "by": "widedaily.com"
     }
    ]
   },

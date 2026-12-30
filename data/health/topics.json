@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T16:10:56.104981+09:00",
+ "updated": "2026-12-30T17:10:53.603491+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 89,
+   "count": 88,
    "angles": [
     "에 좋은",
     "먹는 법",
@@ -46,12 +46,18 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 27,
+   "count": 28,
    "angles": [
     "부작용",
     "효능"
    ],
    "items": [
+    {
+     "title": "한약 '마황탕', 독감 발열시간 단축과 입원율 감소 기여 입증",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=425488",
+     "t": "2026-12-30T17:02:00+09:00",
+     "by": "medipana.com"
+    },
     {
      "title": "‘마황탕’ 독감 환자의 입원 감소 기여 확인",
      "link": "https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=69441",
@@ -75,26 +81,32 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72094",
      "t": "2026-12-30T08:00:00+09:00",
      "by": "hidoc.co.kr"
-    },
-    {
-     "title": "강추위에 독감 유행까지 겹친 올해 연말, 꼭 챙겨야 할 영양소는?···겨...",
-     "link": "https://sports.khan.co.kr/article/202612300209003?pt=nv",
-     "t": "2026-12-30T02:10:00+09:00",
-     "by": "sports.khan.co.kr"
     }
    ]
   },
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 18,
+   "count": 20,
    "angles": [
+    "부작용",
     "효능",
     "먹는 법",
-    "부작용",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "내년부터 동네의원도 ‘10분 진료’…고혈압·당뇨 환자 ‘건강생활실천...",
+     "link": "https://www.joongang.co.kr/article/25492134",
+     "t": "2026-12-30T17:09:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "뇌졸중, 초기 대응이 후유증 좌우…고혈압·당뇨 등 위험인자 관리 중요",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=244271",
+     "t": "2026-12-30T16:30:00+09:00",
+     "by": "rapportian.com"
+    },
     {
      "title": "﻿임신성 당뇨 산모, '붙이는 측정기' 만족도 증가",
      "link": "https://www.dailymedi.com/news/news_view.php?wr_id=944139",
@@ -112,31 +124,25 @@
      "link": "https://www.news1.kr/bio/welfare-medical/6402040",
      "t": "2026-12-29T17:00:00+09:00",
      "by": "news1.kr"
-    },
-    {
-     "title": "공복 혈당은 정상인데 당화혈색소 높다면⋯당뇨 걱정해야 할까?",
-     "link": "https://kormedi.com/?p=2933383",
-     "t": "2026-12-29T16:34:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "'솔로라서2' 클라라, 코리아나 이승규 당뇨 합병증에 충격 \"걸음도 느려...",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97659",
-     "t": "2026-12-29T15:16:00+09:00",
-     "by": "mediafine.co.kr"
     }
    ]
   },
   {
    "name": "콜레스테롤",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 16,
    "angles": [
     "먹는 법",
     "에 좋은",
     "부작용"
    ],
    "items": [
+    {
+     "title": "식약처 인정 원료인데…콜레스테롤에 좋다는 ‘홍국’ 유럽서 29일부터...",
+     "link": "https://kormedi.com/?p=2933221",
+     "t": "2026-12-30T17:05:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "매일유업, ‘썬화이버 밥’ 섭취 임직원 LDL 콜레스테롤 평균 23㎎/㎗ 감...",
      "link": "https://www.swtvnews.com/news/newsview.php?ncode=1065591269317204",
@@ -160,12 +166,127 @@
      "link": "https://www.lawissue.co.kr/view.php?ud=202612301403299577204ead0791_12",
      "t": "2026-12-30T14:04:00+09:00",
      "by": "lawissue.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 10,
+   "angles": [
+    "먹는 법",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "hy, 특허 유산균 HY7714가 화장품 원료로…'아이오셀'에 피부 건강 의 비...",
+     "link": "https://www.hankyung.com/article/2026123003961",
+     "t": "2026-12-30T16:44:00+09:00",
+     "by": "hankyung.com"
     },
     {
-     "title": "매일유업, 구내식당서 식이섬유 섭취 연구…LDL 콜레스테롤 평균 20% 감...",
-     "link": "https://www.etnews.com/20261230000291",
-     "t": "2026-12-30T14:01:00+09:00",
-     "by": "etnews.com"
+     "title": "퓨어바이탈랩, 초록우산에 1000만 원 상당 유산균 후원",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026123014461278065",
+     "t": "2026-12-30T14:52:00+09:00",
+     "by": "busan.com"
+    },
+    {
+     "title": "아기 유산균 브랜드 포베라, 한국유통대상 온라인 부문 수상",
+     "link": "https://www.livesnews.com/news/article.html?no=67624",
+     "t": "2026-12-30T11:56:00+09:00",
+     "by": "livesnews.com"
+    },
+    {
+     "title": "\"단백질·칼슘·유산균을 한 포에\" 교원빨간펜, 건기식 '에브리채움' 출...",
+     "link": "https://www.catchnews.kr/news/articleView.html?idxno=132225",
+     "t": "2026-12-30T10:38:00+09:00",
+     "by": "catchnews.kr"
+    },
+    {
+     "title": "hy, 유산균 국산화 50년…\"다음 50년은 건강노화 분야 선도\"",
+     "link": "https://www.jasm.co.kr/news/view/329435/?sc=Naver",
+     "t": "2026-12-30T06:44:00+09:00",
+     "by": "jasm.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "내년부터 동네의원도 ‘10분 진료’…고혈압·당뇨 환자 ‘건강생활실천...",
+     "link": "https://www.joongang.co.kr/article/25492134",
+     "t": "2026-12-30T17:09:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "뇌졸중, 초기 대응이 후유증 좌우…고혈압·당뇨 등 위험인자 관리 중요",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=244271",
+     "t": "2026-12-30T16:30:00+09:00",
+     "by": "rapportian.com"
+    },
+    {
+     "title": "고혈압과 고지혈증, 우리가 알고 있는 건강 상식은 과연 맞을까? / 삼성...",
+     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98710",
+     "t": "2026-12-30T12:32:00+09:00",
+     "by": "aftertherain.kr"
+    },
+    {
+     "title": "건강검진 4명 중 1명 고혈압ㆍ고 혈당 등 대사증후군⋯80대 절반 넘어",
+     "link": "https://www.etoday.co.kr/news/view/2666399",
+     "t": "2026-12-30T10:00:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "경기대 대체의학대학원 연구 팀, 국민 건강 영양조사 활용 고혈압 환자 841...",
+     "link": "https://www.hankyung.com/article/202612298683O",
+     "t": "2026-12-29T15:37:00+09:00",
+     "by": "hankyung.com"
+    }
+   ]
+  },
+  {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 9,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "[줌인] 매일유업, 단백질 넘어 혈당관리 시장으로…일상 식사에 주목",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106470",
+     "t": "2026-12-30T16:52:00+09:00",
+     "by": "dailypop.kr"
+    },
+    {
+     "title": "교원 빨간펜, 단백질·칼슘·프로바이오틱스 담은 건기식 선보여",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612301406205066204ead0791_12",
+     "t": "2026-12-30T14:08:00+09:00",
+     "by": "lawissue.co.kr"
+    },
+    {
+     "title": "\"단백질·칼슘·유산균을 한 포에\" 교원빨간펜, 건기식 '에브리채움' 출...",
+     "link": "https://www.catchnews.kr/news/articleView.html?idxno=132225",
+     "t": "2026-12-30T10:38:00+09:00",
+     "by": "catchnews.kr"
+    },
+    {
+     "title": "노년층 단백질 섭취 부족 여부 6~8분 만에 확인…새 평가도구 개발",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634227",
+     "t": "2026-12-30T08:36:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "[약식동원] 탕으로 즐기는 단백질 식재료 잉어",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=337122",
+     "t": "2026-12-30T08:30:00+09:00",
+     "by": "yakup.com"
     }
    ]
   },
@@ -206,47 +327,6 @@
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892377",
      "t": "2026-12-29T16:20:00+09:00",
      "by": "getnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 9,
-   "angles": [
-    "먹는 법",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "퓨어바이탈랩, 초록우산에 1000만 원 상당 유산균 후원",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026123014461278065",
-     "t": "2026-12-30T14:52:00+09:00",
-     "by": "busan.com"
-    },
-    {
-     "title": "아기 유산균 브랜드 포베라, 한국유통대상 온라인 부문 수상",
-     "link": "https://www.livesnews.com/news/article.html?no=67624",
-     "t": "2026-12-30T11:56:00+09:00",
-     "by": "livesnews.com"
-    },
-    {
-     "title": "\"단백질·칼슘·유산균을 한 포에\" 교원빨간펜, 건기식 '에브리채움' 출...",
-     "link": "https://www.catchnews.kr/news/articleView.html?idxno=132225",
-     "t": "2026-12-30T10:38:00+09:00",
-     "by": "catchnews.kr"
-    },
-    {
-     "title": "hy, 유산균 국산화 50년…\"다음 50년은 건강노화 분야 선도\"",
-     "link": "https://www.jasm.co.kr/news/view/329435/?sc=Naver",
-     "t": "2026-12-30T06:44:00+09:00",
-     "by": "jasm.co.kr"
-    },
-    {
-     "title": "아기 유산균 전문 포베라, 2026년 제31회 한국유통대상 ‘온라인 부문’...",
-     "link": "https://www.joongang.co.kr/article/25491643",
-     "t": "2026-12-29T14:45:00+09:00",
-     "by": "joongang.co.kr"
     }
    ]
   },
@@ -330,84 +410,6 @@
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261230080657EHb",
      "t": "2026-12-30T08:08:00+09:00",
      "by": "yonhapnewstv.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 8,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "교원 빨간펜, 단백질·칼슘·프로바이오틱스 담은 건기식 선보여",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612301406205066204ead0791_12",
-     "t": "2026-12-30T14:08:00+09:00",
-     "by": "lawissue.co.kr"
-    },
-    {
-     "title": "\"단백질·칼슘·유산균을 한 포에\" 교원빨간펜, 건기식 '에브리채움' 출...",
-     "link": "https://www.catchnews.kr/news/articleView.html?idxno=132225",
-     "t": "2026-12-30T10:38:00+09:00",
-     "by": "catchnews.kr"
-    },
-    {
-     "title": "노년층 단백질 섭취 부족 여부 6~8분 만에 확인…새 평가도구 개발",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634227",
-     "t": "2026-12-30T08:36:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "[약식동원] 탕으로 즐기는 단백질 식재료 잉어",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=337122",
-     "t": "2026-12-30T08:30:00+09:00",
-     "by": "yakup.com"
-    },
-    {
-     "title": "“고기 줄여도 단백질 걱정 없다”…혈관 건강 까지 챙기는 ‘이 음식 ’...",
-     "link": "https://kormedi.com/?p=2932370",
-     "t": "2026-12-29T22:06:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [],
-   "items": [
-    {
-     "title": "고혈압과 고지혈증, 우리가 알고 있는 건강 상식은 과연 맞을까? / 삼성...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98710",
-     "t": "2026-12-30T12:32:00+09:00",
-     "by": "aftertherain.kr"
-    },
-    {
-     "title": "건강검진 4명 중 1명 고혈압ㆍ고 혈당 등 대사증후군⋯80대 절반 넘어",
-     "link": "https://www.etoday.co.kr/news/view/2666399",
-     "t": "2026-12-30T10:00:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "경기대 대체의학대학원 연구 팀, 국민 건강 영양조사 활용 고혈압 환자 841...",
-     "link": "https://www.hankyung.com/article/202612298683O",
-     "t": "2026-12-29T15:37:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "고혈압 치료에 한 해 5조원…사망 최다 만성 질환 은?",
-     "link": "https://biz.sbs.co.kr/article_hub/20000355566?division=NAVER",
-     "t": "2026-12-29T11:50:00+09:00",
-     "by": "biz.sbs.co.kr"
-    },
-    {
-     "title": "당뇨병, 치료자 조절률 40.5%∙∙∙고혈압 78.9%와 벌어진 치료 후 관리",
-     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=37314",
-     "t": "2026-12-29T11:28:00+09:00",
-     "by": "biotimes.co.kr"
     }
    ]
   },

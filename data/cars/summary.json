@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:10:56.104981+09:00",
+ "updated": "2026-12-30T17:10:53.603491+09:00",
  "hot": [
   {
    "name": "렉스턴",
@@ -12,23 +12,23 @@
    ]
   },
   {
+   "name": "필랑트",
+   "count": 9,
+   "prev": 0,
+   "rise": null,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
+  },
+  {
    "name": "그랜저",
-   "count": 8,
+   "count": 7,
    "prev": 0,
    "rise": null,
    "moto": false,
    "why": [
     "중고차 시세",
-    "판매 1위"
-   ]
-  },
-  {
-   "name": "필랑트",
-   "count": 8,
-   "prev": 0,
-   "rise": null,
-   "moto": false,
-   "why": [
     "판매 1위"
    ]
   },
@@ -41,26 +41,6 @@
    "why": []
   },
   {
-   "name": "E클래스",
-   "count": 4,
-   "prev": 0,
-   "rise": null,
-   "moto": false,
-   "why": [
-    "중고차 시세"
-   ]
-  },
-  {
-   "name": "아반떼",
-   "count": 4,
-   "prev": 1,
-   "rise": null,
-   "moto": false,
-   "why": [
-    "중고차 시세"
-   ]
-  },
-  {
    "name": "GV90",
    "count": 4,
    "prev": 1,
@@ -71,12 +51,32 @@
    ]
   },
   {
+   "name": "E클래스",
+   "count": 3,
+   "prev": 0,
+   "rise": null,
+   "moto": false,
+   "why": [
+    "중고차 시세"
+   ]
+  },
+  {
    "name": "PV5",
    "count": 3,
    "prev": 7,
    "rise": null,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "아반떼",
+   "count": 3,
+   "prev": 1,
+   "rise": null,
+   "moto": false,
+   "why": [
+    "중고차 시세"
+   ]
   },
   {
    "name": "싼타페",

@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-31 08:08 (한국 시간)
+갱신: 2026-12-31 09:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 139건) · 많이 다룬 방향: 이적·계약, 부상, 대표팀, 경기 결과
+- **K리그** (축구, 기사 142건) · 많이 다룬 방향: 이적·계약, 부상, 대표팀, 경기 결과
 - **손흥민** (축구, 기사 43건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **김민재** (축구, 기사 33건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
 - **이정현** (농구, 기사 32건) · 많이 다룬 방향: 대표팀, 경기 결과
-- **김민재** (축구, 기사 30건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **이강인** (축구, 기사 30건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **KLPGA** (골프, 기사 26건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **신유빈** (기타 종목, 기사 24건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
-- **김연경** (배구, 기사 22건) · 많이 다룬 방향: 대표팀
+- **김연경** (배구, 기사 23건) · 많이 다룬 방향: 대표팀
 - **V리그** (배구, 기사 16건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
-- **안세영** (기타 종목, 기사 14건)
+- **안세영** (기타 종목, 기사 15건)
+- **KBL** (농구, 기사 13건) · 많이 다룬 방향: 경기 결과
 - **피겨** (기타 종목, 기사 12건)
 - **KBO** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약
-- **KBL** (농구, 기사 8건) · 많이 다룬 방향: 경기 결과
+- **이정후** (야구, 기사 9건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **김길리** (기타 종목, 기사 8건)
-- **김도영** (야구, 기사 8건) · 많이 다룬 방향: 경기 결과
 
 ## 지금 스포츠 이슈
-1. **K리그** (언론사 48곳)
+1. **K리그** (언론사 44곳)
+   - [공식발표] '17억 6천' 이승우, 2년 연속 K리그 연봉킹! 2026시즌 K리그 ... http://www.footballist.co.kr/news/articleView.html?idxno=218362
+   - [오피셜] 세징야 20억 5000만원→이승우 17억6000만원… K리그 외인·한국... https://www.xportsnews.com/article/2233890
    - '임금 체불' 파주, 사상 첫 K리그 자격 박탈 https://news.sbs.co.kr/news/endPage.do?news_id=N1008917296&plink=ORI&cooper=NAVER
-   - 기성용, 계약 끝난 K리그 1 포항 떠난다…다음 여정은? [오피셜] https://isplus.com/article/view/isp202612310007
-   - '8억4천만원 임금 체불' 파주 프런티어, K리그 사상 첫 라이선스 취소…... https://www.jemin.com/news/articleView.html?idxno=856441
-2. **한국전력** (언론사 25곳)
+2. **한국전력** (언론사 26곳)
+   - IBK기업은행, 정관장 꺾고 2연패 탈출…한국전력은 4연승 선두 수성 https://www.m-i.kr/news/articleView.html?idxno=2037142
    - [게임노트] '26점 쇼 타임' 한국전력, OK저축은행에 3-0 완승으로 4연승... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378749
    - '와 미쳤다' 한국전력 이러다 진짜 우승까지 가나…그러나 배구도사 만... https://www.mydaily.co.kr/page/view/2026123021241232294
-   - 한국전력, 승승승승! OK저축은행 3-0 완파... 선두 질주 https://www.stnsports.co.kr/news/articleView.html?idxno=327110
-3. **이태석** (언론사 22곳)
+3. **기성용** (언론사 22곳)
+   - 포항 떠난 기성용, 현역 연장할까 은퇴할까 https://www.asiatoday.co.kr/kn/view.php?key=20261231010012193
+   - “스틸야드서 흘렸던 땀방울 소중한 추억“ 베테랑 미드필더 기성용, 포... https://www.sportsworldi.com/newsView/20261231502521
+   - 기성용, 계약 끝난 포항 떠났다…향후 거취 주목 https://www.mediapen.com/news/view/1148161
+4. **이태석** (언론사 20곳)
    - “파란 유니폼은 상상 못 했는데”… 대표팀 수비수 이태석, 수원 삼성... https://www.sportsworldi.com/newsView/20261231502146
    - 국대 측면 수비수 이태석, 수원 삼성 품으로… K리그 복귀 http://www.yonhapnewstv.co.kr/news/MYH20261230233217J3R
    - 이태석, 수원 삼성 이적‥유럽 진출 1년 만에 K리그 복귀 https://imnews.imbc.com/news/2026/sports/article/10004309_36946.html
-4. **기성용** (언론사 20곳)
+5. **농구 영신** (언론사 9곳)
+   - ' 농구 영신' 사상 첫 1·2위 대결…정관장-삼성, 31일 밤 9시 30분 안양 https://www.jemin.com/news/articleView.html?idxno=856465
+   - [AI프리뷰] 31일 KBL 정관장-삼성전, 첫 ' 농구 영신' 맞대결 승자는 https://www.newspim.com/news/view/20261230000992
+   - 이디야커피, KBL ' 농구 영신' 참여... 농구 팬들과 새해맞이 현장 마케팅 http://www.popcornnews.net/news/articleView.html?idxno=146044
+6. **계약** (언론사 16곳)
+   - 370억 폭풍 투자, 13년 ‘원클럽맨’ 계약은 아직…4년 전 FA 미아, 권희... http://www.osen.co.kr/article/G1112930360
    - 기성용, 계약 끝난 포항 떠났다…향후 거취 주목 https://www.mediapen.com/news/view/1148161
    - 기성용, 계약 끝난 K리그 1 포항 떠난다…다음 여정은? [오피셜] https://isplus.com/article/view/isp202612310007
-   - 기성용이 또 한 번 작별 인사를 건넸다…포항과 1년 6개월 만에 이별 "함... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103070
-5. **엔하이픈 성훈** (언론사 9곳)
-   - [잇슈 컬처] 엔하이픈 성훈, 통일부장관상 수상…“K팝 영향력을 공익으... https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752593&ref=A
-   - 엔하이픈 성훈, 통일부장관상 수상…스포츠·헌혈 캠페인 공로 인정 https://www.ppss.kr/news/articleView.html?idxno=329362
-   - 엔하이픈 성훈, 통일부장관상 수상 https://www.bntnews.co.kr/article/view/bnt202612300226
-6. **계약** (언론사 15곳)
-   - 기성용, 계약 끝난 포항 떠났다…향후 거취 주목 https://www.mediapen.com/news/view/1148161
-   - 기성용, 계약 끝난 K리그 1 포항 떠난다…다음 여정은? [오피셜] https://isplus.com/article/view/isp202612310007
-   - 삼성 사전에 '5년 초과 계약'은 없다?…구자욱 5년이 최장, 김지찬엔 몇... https://www.maniareport.com/view.php?ud=20261231013314831091b55a0d56_19
 
 ## 최근 24시간 스포츠 소식
-- 이디야커피, KBL ' 농구 영신'서 농구 팬들과 새해맞이 (slist.kr) https://www.slist.kr/news/articleView.html?idxno=793808
-- [동두천 소식] 동두천시, '국제스케이트장 유치' 추진 본격화 외 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2510398
-- ‘韓 축구 충격!’ 메시 1위, 손흥민 은 4위···포디움 입성 실패, 2026시... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612310808003?pt=nv
-- 미국은 12명뿐인데 한국 은 30명…KLPGA 힘 보탠 한국 여자 골프, 2026년 세... (seoul.co.kr) https://www.seoul.co.kr/news/sport/golf/2026/12/31/20261231500007?wlog_tag3=naver
-- 김영희·김연경은 처음, 유재석은 22번째…2026 연예대상이 쓴 새 역사 ... (xportsnews.com) https://www.xportsnews.com/article/2233872
-- [문성환의 스포츠인사이트] 2026년, 한국 스포츠는 무엇을 남겼는가 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=899178
-- 향수부터 시계까지, 새로운 아이템들과 맞는 새해 (esquirekorea.co.kr) https://www.esquirekorea.co.kr/article/1915398
-- '백만불짜리 눈웃음' 최석화 치어리더, 이 눈웃음에 반하지 [치얼UP영상... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122612260604680
-- [게임노트] '이주아 19점 활약 속 연패 탈출' IBK기업은행, 정관장에 3-1... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378750
-- 멈출 줄 모르는 김민수의 활약! 멀티골+상대 퇴장 유도… ' 코리안 더비... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315353
-- 1200억 넘어갔던 시절도 있었는데...'충격 폭락' 손흥민 몸값 200억도 안... (sportschosun.com) https://www.sportschosun.com/football/2026-12-31/202612310100177670013191
-- '임금 체불' 파주, 사상 첫 K리그 자격 박탈 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008917296&plink=ORI&cooper=NAVER
-- 아이딧, 무한상사 OST 오늘 발매 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202612310025
-- 타티아아 타라소바 영정과 관 호위하는 의장대 (newsis.com) https://www.newsis.com/view/NISI20261231_0002337676
-- 작전판 내팽개친 감독 김연경이 몽땅 이해된 순간 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298485&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- "김민수, 레인저스에 오래 머물지 않을 것"...'韓 20살 초신성' 재능 미... (osen.co.kr) http://www.osen.co.kr/article/G1112930223
-- 타티아나 타라소바 영결식 촬영하는 모스크바 시민 (newsis.com) https://www.newsis.com/view/NISI20261231_0002337675
-- FC서울 떠난 린가드의 씁쓸한 결말…자동 연장 조건 충족 실패→코린치... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701836
-- “파란 유니폼은 상상 못 했는데”… 대표팀 수비수 이태석, 수원 삼성... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261231502146
-- '메이저 3승' 유해란·'1000만 달러 사나이' 김시우… 한국 골프 빛낸 선... (stoo.com) http://www.stoo.com/article.php?aid=110609070776
-- '깜짝 반전' 김민재 , 대한민국 2호 맨체스터 유나이티드 입성 예상 밖 전... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553827490
-- [SPO ISSUE] '프로 진출 1년 만에 라이선스 박탈' 늘리는 데만 급급했나... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027722
-- '초유의 라이선스 취소'…칼 빼든 프로축구연맹의 달라진 기조 (news1.kr) https://www.news1.kr/sports/soccer/6403733
-- '308억 꼬리표' 달릴 구자욱, 2027년 무게감 만만찮다...144경기 풀로 뛸... (maniareport.com) https://www.maniareport.com/view.php?ud=2026123101372955691b55a0d56_19
-- '4250억 어떻게 거절해' 이강인 배신해도 할 말 없다...'명장' 시메오네... (sportschosun.com) https://www.sportschosun.com/football/2026-12-31/202612310100177630013187
-- 아이딧, '무한상사: 하와수 네버다이' 첫 OST 맡았다 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16314618
-- 22득점 이주영·라건아+알루마 40득점…한국가스공사, 3연승으로 2026년... (dgmbc.com) https://dgmbc.com/NewsArticle/881914
-- EPL 누빈 미드필더 김보경, 안양서 은퇴… 17년 프로 생활 마무리 (sportsworldi.com) https://www.sportsworldi.com/newsView/20261231502043
-- 김종대 “미국이 쿠바 때리면, 중국이 대만 때려도 할 말 없어” [김은... (sisain.co.kr) https://www.sisain.co.kr/news/articleView.html?idxno=59093
-- 기성용, 계약 끝난 포항 떠났다…향후 거취 주목 (mediapen.com) https://www.mediapen.com/news/view/1148161
+- '코트 복귀 시기는 미정' 데팔코 무릎 수술…답답한 日 SV리그 JTEKT (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123109133331642
+- 롯데 한동희…내년엔 한방보다 타점 욕심 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612310915006?pt=nv
+- [공식발표] '17억 6천' 이승우, 2년 연속 K리그 연봉킹! 2026시즌 K리그 ... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218362
+- [오피셜] 세징야 20억 5000만원→이승우 17억6000만원… K리그 외인·한국... (xportsnews.com) https://www.xportsnews.com/article/2233890
+- 포항 떠난 기성용, 현역 연장할까 은퇴할까 (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261231010012193
+- 370억 폭풍 투자, 13년 ‘원클럽맨’ 계약은 아직…4년 전 FA 미아, 권희... (osen.co.kr) http://www.osen.co.kr/article/G1112930360
+- 이정후 2026시즌 타율 0.276·10홈런 12도루… 우익수 전환 성적표와 202... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089370
+- 황희찬 이달의 골 수상… 김민재 EPL 이적설·오현규 브라이턴 토트넘 ... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089371
+- [공식발표] 이승우, 올해도 17억 6000만 원으로 국내 연봉킹! 그런데 그... (osen.co.kr) http://www.osen.co.kr/article/G1112930363
+- 국제스케이트장 유치 총력…동두천시, 전담팀 본격 가동 (kmib.co.kr) https://www.kmib.co.kr/article/20261231500072
+- ' 농구 영신' 사상 첫 1·2위 대결…정관장-삼성, 31일 밤 9시 30분 안양 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856465
+- 레인저스FC 김민수 첫 멀티골 폭발, 최근 6 경기 6골… '2027년 한국축구... (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=163977
+- 김포시청 테니스팀 김동주, 2027년도 테니스 국가대표 최종 선발 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797355
+- 그 순간 모두 ‘입틀막’…2026 잊지 못할 장면 셋 [스포츠 연말 결산] (hani.co.kr) https://www.hani.co.kr/arti/sports/sports_general/1294452.html
+- 뭉크도 놀랐을 ‘환희의 절규’들 뒤로…아듀 2026! [스포츠 연말 결산... (hani.co.kr) https://www.hani.co.kr/arti/sports/sports_general/1294451.html
+- 서울연극대상 첫 시상…올해의 작품 베스트 3 선정 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797360
+- 이디야커피, 프로농구 연말 특별경기서 팬 대상 행사 진행 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612310900341285204ead0791_12
+- 딸이 AI에 상담→日 명문 감독 체포→자진 사퇴…일본인 1000명에게 물었... (xportsnews.com) https://www.xportsnews.com/article/2233889
+- [AI프리뷰] 31일 KOVO 우리카드-현대캐피탈전., 연패탈출 기로에 선 두 ... (newspim.com) https://www.newspim.com/news/view/20261230001048
+- [AI프리뷰] 31일 KOVO 현대건설-한국도로공사전, '세트 득실 1-6' 현대건... (newspim.com) https://www.newspim.com/news/view/20261230001081
+- [AI프리뷰] 31일 KBL 정관장-삼성전, 첫 ' 농구 영신' 맞대결 승자는 (newspim.com) https://www.newspim.com/news/view/20261230000992
+- [AI프리뷰] 31일 KBL 수원 KT-고양 소노전, '상대 승률 80%' KT, 소노의 4... (newspim.com) https://www.newspim.com/news/view/20261230001028
+- [2026년 10대 뉴스] 게임· e스포츠 _GTA6 출시부터 붉은사막 흥행까지…격... (ezyeconomy.com) https://www.ezyeconomy.com/news/articleView.html?idxno=243394
+- “내년엔 피지컬+득점력 보완해 대표팀 데뷔하고 싶어...내 목표는 분데... (seoul.co.kr) https://www.seoul.co.kr/news/sport/soccer/2026/12/31/20261231500010?wlog_tag3=naver
+- IBK기업은행, 정관장 꺾고 2연패 탈출…한국전력은 4연승 선두 수성 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2037142
+- 세계 3위 꺾고 일본을 놀라게 했던 17세 고교생…결승서 부상, 결국 휠체... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1759289
+- [패트롤] 구미시-김천시-상주시-문경시-성주군 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261231020379806
+- 이디야커피, KBL ' 농구 영신' 참여... 농구 팬들과 새해맞이 현장 마케팅 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=146044
+- '맨유 이적설 일축' 뮌헨, 김민재 와 재계약 협상 준비 (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41984
+- 이디야커피, 농구 팬들과 '새해 카운트다운' (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5101263

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T08:08:37.739498+09:00",
+ "updated": "2026-12-31T09:10:46.507087+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 73,
+   "count": 72,
    "angles": [
     "주의",
     "절약",
@@ -166,7 +166,7 @@
   {
    "name": "보일러",
    "kind": "계절 살림",
-   "count": 18,
+   "count": 16,
    "angles": [
     "절약",
     "방법"
@@ -361,6 +361,46 @@
    ]
   },
   {
+   "name": "동파",
+   "kind": "계절 살림",
+   "count": 5,
+   "angles": [
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "[오늘(31일) 날씨] 올해 마지막 퇴근길 '눈' 온다… 동파 대비 필요",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1735499",
+     "t": "2026-12-31T08:24:00+09:00",
+     "by": "ebn.co.kr"
+    },
+    {
+     "title": "출근길 복도가 ‘물바다’…한파에 수도·계량기 동파 '비상'",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03476806645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-30T12:47:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "\"수도시설 동파 땐 강릉시에 신고하세요\" 겨울철 피해 예방 ·시민 불편...",
+     "link": "https://www.kado.net/news/articleView.html?idxno=2094510",
+     "t": "2026-12-30T00:05:00+09:00",
+     "by": "kado.net"
+    },
+    {
+     "title": "강릉시, 겨울철 수도계량기 동파 예방 수칙 집중 홍보",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509608",
+     "t": "2026-12-29T15:45:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
+     "title": "\"계량기함에 헌 옷 채우세요\"…강릉시, 수도시설 동파 예방 총력",
+     "link": "https://www.news1.kr/local/kangwon/6401265",
+     "t": "2026-12-29T09:52:00+09:00",
+     "by": "news1.kr"
+    }
+   ]
+  },
+  {
    "name": "생활비",
    "kind": "생활비·절약",
    "count": 5,
@@ -395,40 +435,6 @@
      "link": "https://www.idomin.com/news/articleView.html?idxno=2023242",
      "t": "2026-12-28T14:10:00+09:00",
      "by": "idomin.com"
-    }
-   ]
-  },
-  {
-   "name": "동파",
-   "kind": "계절 살림",
-   "count": 4,
-   "angles": [
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "출근길 복도가 ‘물바다’…한파에 수도·계량기 동파 '비상'",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03476806645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-30T12:47:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "\"수도시설 동파 땐 강릉시에 신고하세요\" 겨울철 피해 예방 ·시민 불편...",
-     "link": "https://www.kado.net/news/articleView.html?idxno=2094510",
-     "t": "2026-12-30T00:05:00+09:00",
-     "by": "kado.net"
-    },
-    {
-     "title": "강릉시, 겨울철 수도계량기 동파 예방 수칙 집중 홍보",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509608",
-     "t": "2026-12-29T15:45:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "\"계량기함에 헌 옷 채우세요\"…강릉시, 수도시설 동파 예방 총력",
-     "link": "https://www.news1.kr/local/kangwon/6401265",
-     "t": "2026-12-29T09:52:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },

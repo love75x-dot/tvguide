@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-31T08:08:37.739498+09:00",
+ "updated": "2026-12-31T09:10:46.507087+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 85,
+   "count": 79,
    "angles": [
     "에 좋은",
     "먹는 법",
     "효능"
    ],
    "items": [
+    {
+     "title": "'썬화이버 밥' 먹었더니 혈당·LDL↓…매일유업, 임직원 건강증진 연구 ...",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333971",
+     "t": "2026-12-31T09:14:00+09:00",
+     "by": "thepublic.kr"
+    },
     {
      "title": "떡국 먹을 때 혈당 걱정된다면?... 먹는 순서부터 바꿔보세요",
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72002",
@@ -34,12 +40,6 @@
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=574291",
      "t": "2026-12-30T18:00:00+09:00",
      "by": "joongangenews.com"
-    },
-    {
-     "title": "매일유업, '셀렉스 썬화이버' 추적연구로 혈당 ·콜레스테롤 개선 확인",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029995",
-     "t": "2026-12-30T14:46:00+09:00",
-     "by": "nbntv.co.kr"
     }
    ]
   },
@@ -130,11 +130,11 @@
   {
    "name": "콜레스테롤",
    "kind": "질환·증상",
-   "count": 18,
+   "count": 17,
    "angles": [
     "먹는 법",
-    "에 좋은",
-    "부작용"
+    "부작용",
+    "에 좋은"
    ],
    "items": [
     {
@@ -206,47 +206,6 @@
      "link": "https://www.lawissue.co.kr/view.php?ud=202612301406205066204ead0791_12",
      "t": "2026-12-30T14:08:00+09:00",
      "by": "lawissue.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 10,
-   "angles": [
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
-     "link": "https://www.wikitree.co.kr/articles/1187811",
-     "t": "2026-12-30T19:36:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-30T17:49:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "내년부터 동네의원도 ‘10분 진료’…고혈압·당뇨 환자 ‘건강생활실천...",
-     "link": "https://www.joongang.co.kr/article/25492134",
-     "t": "2026-12-30T17:09:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "뇌졸중, 초기 대응이 후유증 좌우…고혈압·당뇨 등 위험인자 관리 중요",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=244271",
-     "t": "2026-12-30T16:30:00+09:00",
-     "by": "rapportian.com"
-    },
-    {
-     "title": "고혈압과 고지혈증, 우리가 알고 있는 건강 상식은 과연 맞을까? / 삼성...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98710",
-     "t": "2026-12-30T12:32:00+09:00",
-     "by": "aftertherain.kr"
     }
    ]
   },
@@ -374,6 +333,47 @@
    ]
   },
   {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "먹는 법",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
+     "link": "https://www.wikitree.co.kr/articles/1187811",
+     "t": "2026-12-30T19:36:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-30T17:49:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "내년부터 동네의원도 ‘10분 진료’…고혈압·당뇨 환자 ‘건강생활실천...",
+     "link": "https://www.joongang.co.kr/article/25492134",
+     "t": "2026-12-30T17:09:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "뇌졸중, 초기 대응이 후유증 좌우…고혈압·당뇨 등 위험인자 관리 중요",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=244271",
+     "t": "2026-12-30T16:30:00+09:00",
+     "by": "rapportian.com"
+    },
+    {
+     "title": "고혈압과 고지혈증, 우리가 알고 있는 건강 상식은 과연 맞을까? / 삼성...",
+     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98710",
+     "t": "2026-12-30T12:32:00+09:00",
+     "by": "aftertherain.kr"
+    }
+   ]
+  },
+  {
    "name": "요가",
    "kind": "운동·생활",
    "count": 9,
@@ -410,6 +410,46 @@
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892377",
      "t": "2026-12-29T16:20:00+09:00",
      "by": "getnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "10시간 자도 여전히 피곤하다면?…수면무호흡증·우울증· 비타민 부족 의...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634398",
+     "t": "2026-12-31T08:28:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "자꾸 깜빡하는 기억력 저하, 나이 탓일까…우울증·수면 부족·먹는 약도...",
+     "link": "https://www.kukinews.com/article/view/kuk202612300242?mtm_campaign=naver",
+     "t": "2026-12-30T23:40:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "평일 잠 부족했다면 주말엔 1~2시간 더…우울증 위험 25% 낮아",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=103212",
+     "t": "2026-12-29T18:50:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "“부모의 심한 우울증, 자녀 치매 위험 높인다”",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901727.html",
+     "t": "2026-12-29T16:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "두돌 전까지 '이것' 덜 먹었더니…수십년 뒤 우울증 위험 21%↓ [매일비...",
+     "link": "https://www.imaeil.com/page/view/2026122615104833907",
+     "t": "2026-12-28T19:26:00+09:00",
+     "by": "imaeil.com"
     }
    ]
   },
@@ -455,46 +495,6 @@
    ]
   },
   {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "자꾸 깜빡하는 기억력 저하, 나이 탓일까…우울증·수면 부족·먹는 약도...",
-     "link": "https://www.kukinews.com/article/view/kuk202612300242?mtm_campaign=naver",
-     "t": "2026-12-30T23:40:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "평일 잠 부족했다면 주말엔 1~2시간 더…우울증 위험 25% 낮아",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=103212",
-     "t": "2026-12-29T18:50:00+09:00",
-     "by": "k-health.com"
-    },
-    {
-     "title": "“부모의 심한 우울증, 자녀 치매 위험 높인다”",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901727.html",
-     "t": "2026-12-29T16:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "두돌 전까지 '이것' 덜 먹었더니…수십년 뒤 우울증 위험 21%↓ [매일비...",
-     "link": "https://www.imaeil.com/page/view/2026122615104833907",
-     "t": "2026-12-28T19:26:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "부모가 심한 우울증 겪었다면… 자녀 치매 위험 최대 74% 높아져",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72003",
-     "t": "2026-12-28T19:00:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
    "name": "대장암",
    "kind": "질환·증상",
    "count": 5,
@@ -531,6 +531,47 @@
      "link": "https://zdnet.co.kr/view/?no=20261228110912",
      "t": "2026-12-28T11:20:00+09:00",
      "by": "zdnet.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "\"'이곳'에선 스마트폰 보지 마라\"…뇌과학자가 꼽은 의외의 치매 예방법...",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916440&plink=ORI&cooper=NAVER",
+     "t": "2026-12-31T09:00:00+09:00",
+     "by": "sbs.co.kr"
+    },
+    {
+     "title": "‘이 병’ 겪으면 1년 뒤 치매 위험 2배 훌쩍… 서울대병원 교수가 짚은...",
+     "link": "https://kormedi.com/?p=2933459",
+     "t": "2026-12-30T10:14:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "치매 환자, 낙상 후 사망 위험 더 높았다… 걸음걸이와 균형 변화도 놓...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72063",
+     "t": "2026-12-29T17:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "“부모의 심한 우울증, 자녀 치매 위험 높인다”",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901727.html",
+     "t": "2026-12-29T16:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "부모가 심한 우울증 겪었다면… 자녀 치매 위험 최대 74% 높아져",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72003",
+     "t": "2026-12-28T19:00:00+09:00",
+     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -611,6 +652,12 @@
    ],
    "items": [
     {
+     "title": "대원제약 대원헬스, '꿀잠젤리' 출시…수면 건강 제품군 확대",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=425543",
+     "t": "2026-12-31T08:58:00+09:00",
+     "by": "medipana.com"
+    },
+    {
      "title": "자꾸 깜빡하는 기억력 저하, 나이 탓일까…우울증·수면 부족·먹는 약도...",
      "link": "https://www.kukinews.com/article/view/kuk202612300242?mtm_campaign=naver",
      "t": "2026-12-30T23:40:00+09:00",
@@ -627,12 +674,6 @@
      "link": "https://idsn.co.kr/news/view/1065572096950205",
      "t": "2026-12-29T10:18:00+09:00",
      "by": "idsn.co.kr"
-    },
-    {
-     "title": "겨울철 암 환자 컨디션 관리, 소화·수면·면역 균형부터 챙겨야",
-     "link": "https://www.biotimes.co.kr/news/articleView.html?idxno=37256",
-     "t": "2026-12-28T09:00:00+09:00",
-     "by": "biotimes.co.kr"
     }
    ]
   },
@@ -707,40 +748,6 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "‘이 병’ 겪으면 1년 뒤 치매 위험 2배 훌쩍… 서울대병원 교수가 짚은...",
-     "link": "https://kormedi.com/?p=2933459",
-     "t": "2026-12-30T10:14:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "치매 환자, 낙상 후 사망 위험 더 높았다… 걸음걸이와 균형 변화도 놓...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72063",
-     "t": "2026-12-29T17:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "“부모의 심한 우울증, 자녀 치매 위험 높인다”",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901727.html",
-     "t": "2026-12-29T16:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "부모가 심한 우울증 겪었다면… 자녀 치매 위험 최대 74% 높아져",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72003",
-     "t": "2026-12-28T19:00:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
    "name": "걷기",
    "kind": "운동·생활",
    "count": 3,
@@ -795,35 +802,6 @@
    ]
   },
   {
-   "name": "면역력",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "에 좋은",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "열량 낮고 면역력 높이는 데 도움 된다... 추운 겨울 집에서 먹으면 좋...",
-     "link": "https://www.wikitree.co.kr/articles/1187257",
-     "t": "2026-12-29T16:30:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[엄마기자의 육아일기] 면역력이냐, 위생이냐 … ‘무균 육아’ 딜레마",
-     "link": "http://www.kwangju.co.kr/article.php?aid=1798510800806734389",
-     "t": "2026-12-29T11:26:00+09:00",
-     "by": "kwangju.co.kr"
-    },
-    {
-     "title": "[ 건강 클리닉] 면역력을 높이는 식단",
-     "link": "https://www.veritas-a.com/news/articleView.html?idxno=644958",
-     "t": "2026-12-28T09:00:00+09:00",
-     "by": "veritas-a.com"
-    }
-   ]
-  },
-  {
    "name": "피로",
    "kind": "질환·증상",
    "count": 3,
@@ -850,46 +828,25 @@
    ]
   },
   {
-   "name": "비타민D",
-   "kind": "영양제",
+   "name": "면역력",
+   "kind": "질환·증상",
    "count": 2,
    "angles": [
+    "에 좋은",
     "먹는 법"
    ],
    "items": [
     {
-     "title": "새해 비타민D 5000IU 매일 먹었다면 이미 넘었다…기준은 '600IU·상한 400...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856409",
-     "t": "2026-12-31T00:10:00+09:00",
-     "by": "jemin.com"
+     "title": "열량 낮고 면역력 높이는 데 도움 된다... 추운 겨울 집에서 먹으면 좋...",
+     "link": "https://www.wikitree.co.kr/articles/1187257",
+     "t": "2026-12-29T16:30:00+09:00",
+     "by": "wikitree.co.kr"
     },
     {
-     "title": "몸에 좋다던 비타민D... 과하게 섭취했다의 기준은?",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582657&class=27&grp=",
-     "t": "2026-12-28T08:15:00+09:00",
-     "by": "joseilbo.com"
-    }
-   ]
-  },
-  {
-   "name": "지방간",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "초가공식품 많이 먹을수록 지방간 위험↑…살쪄서 생긴 것만은 아냐",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=103175",
-     "t": "2026-12-28T15:14:00+09:00",
-     "by": "k-health.com"
-    },
-    {
-     "title": "저항성 고혈압 대체 치료제·지방간 개선 연구, 국가연구개발 우수성과...",
-     "link": "https://www.ikunkang.com/news/articleView.html?idxno=52065",
-     "t": "2026-12-28T09:06:00+09:00",
-     "by": "ikunkang.com"
+     "title": "[엄마기자의 육아일기] 면역력이냐, 위생이냐 … ‘무균 육아’ 딜레마",
+     "link": "http://www.kwangju.co.kr/article.php?aid=1798510800806734389",
+     "t": "2026-12-29T11:26:00+09:00",
+     "by": "kwangju.co.kr"
     }
    ]
   },
@@ -959,22 +916,19 @@
    ]
   },
   {
-   "name": "폐암",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
+   "name": "강황",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [
+    "에 좋은",
+    "먹는 법"
+   ],
    "items": [
     {
-     "title": "'8만원 혈액 검사'로 폐암 잡는다…DNA 분석 없이 정확도 93%",
-     "link": "https://zdnet.co.kr/view/?no=20261229090540",
-     "t": "2026-12-29T09:58:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "한국 암 생존율 74.4%…폐암 44%·췌장암 17.5%, 연령별 최다 발생 암은?",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16311578",
-     "t": "2026-12-28T08:32:00+09:00",
-     "by": "topstarnews.net"
+     "title": "노란색 카레에 후추 쳐서 먹으면…강황이 체중 감량에 도움 되는 이유",
+     "link": "https://kormedi.com/?p=2934258",
+     "t": "2026-12-31T09:06:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -989,6 +943,36 @@
      "link": "https://edu.donga.com/news/articleView.html?idxno=114725",
      "t": "2026-12-30T13:46:00+09:00",
      "by": "edu.donga.com"
+    }
+   ]
+  },
+  {
+   "name": "관절염",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "염증성 관절염 환자, 정맥에 '피떡' 잘 생겨… 일반인 대비 위험 2.28배 ...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72124",
+     "t": "2026-12-29T22:00:00+09:00",
+     "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "김치",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "\"김치에 설탕 넣는 건 좋은 방법 아냐\"… 조우종도 \"작품이다\" 감탄한 이...",
+     "link": "https://mhnse.com/news/articleView.html?idxno=1757028",
+     "t": "2026-12-29T20:42:00+09:00",
+     "by": "mhnse.com"
     }
    ]
   }

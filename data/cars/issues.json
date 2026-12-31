@@ -1,10 +1,22 @@
 {
- "updated": "2026-12-31T08:08:37.739498+09:00",
+ "updated": "2026-12-31T09:10:46.507087+09:00",
  "car": [
   {
    "name": "로봇",
-   "count": 33,
+   "count": 31,
    "items": [
+    {
+     "title": "中 둥펑차, 휴머노이드 로봇 시범 생산한다!",
+     "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63586",
+     "t": "2026-12-31T09:04:00+09:00",
+     "by": "dailycar.co.kr"
+    },
+    {
+     "title": "팅크웨어, 애플 특허료 수백억 기대…美 기업과 로봇 시장 진출",
+     "link": "https://dealsite.co.kr/articles/175593",
+     "t": "2026-12-31T09:02:00+09:00",
+     "by": "dealsite.co.kr"
+    },
     {
      "title": "[분석] 피지컬 AI 시대 ··· 로봇 전용 보안기술 개발 경쟁",
      "link": "https://www.datasom.co.kr/news/articleView.html?idxno=211522",
@@ -22,25 +34,19 @@
      "link": "https://www.newsway.co.kr/news/view?ud=2026123014083130209",
      "t": "2026-12-31T06:06:00+09:00",
      "by": "newsway.co.kr"
-    },
-    {
-     "title": "재계 리더들의 새해 특명, AI·로봇을 선점하라",
-     "link": "https://www.sidae.com/article/2026123013275295277",
-     "t": "2026-12-31T06:00:00+09:00",
-     "by": "sidae.com"
-    },
-    {
-     "title": "中 충칭 병원, 휴머노이드 로봇으로 항암치료제 시술 모니터링",
-     "link": "https://www.irobotnews.com/news/articleView.html?idxno=50364",
-     "t": "2026-12-31T03:30:00+09:00",
-     "by": "irobotnews.com"
     }
    ]
   },
   {
    "name": "현대차",
-   "count": 31,
+   "count": 28,
    "items": [
+    {
+     "title": "현대차·기아, 美 엔진 결함· 리콜 지연 합의…최소 1148억원 지급",
+     "link": "http://www.newscape.co.kr/news/articleView.html?idxno=126871",
+     "t": "2026-12-31T08:56:00+09:00",
+     "by": "newscape.co.kr"
+    },
     {
      "title": "현대차·기아, 엔진 결함 논란 미 전역에 8000만 달러 합의",
      "link": "https://www.koreadaily.com/article/20261230145933191",
@@ -64,19 +70,19 @@
      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301134500640340",
      "t": "2026-12-31T05:22:00+09:00",
      "by": "dnews.co.kr"
-    },
-    {
-     "title": "현대차 독일법인장 “중국차 공세는 기회…아시아 브랜드로 시선 끌어”",
-     "link": "https://www.hani.co.kr/arti/economy/car/1294441.html",
-     "t": "2026-12-31T05:02:00+09:00",
-     "by": "hani.co.kr"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 28,
+   "count": 25,
    "items": [
+    {
+     "title": "\" 전기차 사면 260만원 준다\"…돈 뿌리는 중국 '파격 지원' [차이나 워치...",
+     "link": "https://www.hankyung.com/article/202612301679i",
+     "t": "2026-12-31T08:50:00+09:00",
+     "by": "hankyung.com"
+    },
     {
      "title": "한국교통안전공단 \" 전기차 휴대용 충전기, 멀티탭 연결하면 화재 위험 ...",
      "link": "https://www.cstimes.com/news/articleView.html?idxno=733922",
@@ -100,19 +106,25 @@
      "link": "https://www.newsis.com/view/NISX20261230_0003929713",
      "t": "2026-12-31T06:00:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "[고영경의 마켓 나우] 일본차 아성 흔드는 중국 전기차 립프로깅",
-     "link": "https://www.joongang.co.kr/article/25492232",
-     "t": "2026-12-31T00:06:00+09:00",
-     "by": "joongang.co.kr"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 17,
+   "count": 18,
    "items": [
+    {
+     "title": "중국 ‘우린 공짜’, 2027년 한국 자율주행 ‘골든타임’온다[손재철 인...",
+     "link": "https://sports.khan.co.kr/article/202612310905013?pt=nv",
+     "t": "2026-12-31T09:07:00+09:00",
+     "by": "sports.khan.co.kr"
+    },
+    {
+     "title": "테슬라 이어 샤오펑·니오도 완성차 자율주행 반도체 내재화 속도↑",
+     "link": "https://zdnet.co.kr/view/?no=20261230104059",
+     "t": "2026-12-31T08:31:00+09:00",
+     "by": "zdnet.co.kr"
+    },
     {
      "title": "[규제Watch-2026] '좋은규제'… 자율주행 빗장 풀었지만 입법은 '늑장'",
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098226",
@@ -130,24 +142,48 @@
      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301134500640340",
      "t": "2026-12-31T05:22:00+09:00",
      "by": "dnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 18,
+   "items": [
+    {
+     "title": "반도체 공장 늘어도 국산 장비는 ‘흐림’…끊긴 낙수효과, 새해 산업정...",
+     "link": "https://www.ekn.kr/web/view.php?key=20261231027019692",
+     "t": "2026-12-31T09:08:00+09:00",
+     "by": "ekn.kr"
     },
     {
-     "title": "[미리보는 CES 2027] 미래차 기술 상용화 경쟁… 자율주행 넘어 맞춤형 모...",
-     "link": "https://www.ajunews.com/view/20261230150235364",
-     "t": "2026-12-30T18:02:00+09:00",
-     "by": "ajunews.com"
+     "title": "[애널픽] 코스피 연초 반등 모색…반도체 실적·美 지표 관건",
+     "link": "https://theviewers.co.kr/View.aspx?No=4381117",
+     "t": "2026-12-31T09:06:00+09:00",
+     "by": "theviewers.co.kr"
     },
     {
-     "title": "광주미래차모빌리티진흥원장에 정광복 자율주행 기술개발혁신사업단장",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612301622536213caa2b7671d_7",
-     "t": "2026-12-30T16:52:00+09:00",
-     "by": "thepowernews.co.kr"
+     "title": "대신證 \"5200선 밑돈 코스피…새해 반도체 실적·CES가 첫 시험대\"",
+     "link": "https://www.news1.kr/finance/general-stock/6403954",
+     "t": "2026-12-31T09:03:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "대신증권 \"연초 코스피 첫 시험대⋯반도체 실적ㆍCES 주목\"",
+     "link": "https://www.etoday.co.kr/news/view/2667187",
+     "t": "2026-12-31T08:40:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "\"연초 코스피, 반도체 실적·미중 갈등이 첫 시험대\"",
+     "link": "https://www.yna.co.kr/view/AKR20261231025000008?input=1195m",
+     "t": "2026-12-31T08:34:00+09:00",
+     "by": "yna.co.kr"
     }
    ]
   },
   {
    "name": "투자",
-   "count": 18,
+   "count": 17,
    "items": [
     {
      "title": "호텔 스타트업 더휴식, 메리어트 전략적 투자 유치 [투자 ABC]",
@@ -180,78 +216,42 @@
      "by": "venturesquare.net"
     }
    ]
-  },
-  {
-   "name": "수출",
-   "count": 17,
-   "items": [
-    {
-     "title": "[2027 산업 대전망] ④세계 재무장의 역설…한국 방산, 높아진 수출 문턱...",
-     "link": "https://www.smarttoday.co.kr/ko-kr/articles/114991",
-     "t": "2026-12-31T08:02:00+09:00",
-     "by": "smarttoday.co.kr"
-    },
-    {
-     "title": "중국차, 멕시코 점유율 16.7% 3위…내수 보조금 업고 수출 22% 확대 전망",
-     "link": "https://www.g-enews.com/view.php?ud=2026123107130348492bd56fbc3c_1",
-     "t": "2026-12-31T07:26:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "[IMF 30년]① '덩치'서 '체력'으로…수출 1조달러 한국 다시 시험대",
-     "link": "https://www.news1.kr/industry/general-industry/6403259",
-     "t": "2026-12-31T06:30:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "中 자동차 수출, 무역장벽에 발목…\"내년 증가율 10% 안팎\"",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=210235",
-     "t": "2026-12-31T06:24:00+09:00",
-     "by": "tfmedia.co.kr"
-    },
-    {
-     "title": "성큼 다가온 'AI 시대' 속...훈풍 타고 수출 1조까지",
-     "link": "https://www.ytn.co.kr/_ln/0102_202612310614077682",
-     "t": "2026-12-31T06:14:00+09:00",
-     "by": "ytn.co.kr"
-    }
-   ]
   }
  ],
  "moto": [
   {
    "name": "오토바",
-   "count": 28,
+   "count": 30,
    "items": [
     {
-     "title": "부산지법, 음주 무면허로 오토바이 몰다 신고 당하자 술타기 30대 '집유...",
-     "link": "https://www.lawissue.co.kr/view.php?ud=2026123021375596559a8c8bf58f_12",
-     "t": "2026-12-31T06:02:00+09:00",
+     "title": "30일 부산 강서구서 오토바이 연석 들이받아 10대 운전자와 동승자 2명 ...",
+     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261231.99099010262",
+     "t": "2026-12-31T09:09:00+09:00",
+     "by": "kookje.co.kr"
+    },
+    {
+     "title": "중앙연석 들이받은 오토바이 70m 미끄러져…부산서 10대 남녀 사망",
+     "link": "https://www.news1.kr/local/busan-gyeongnam/6403978",
+     "t": "2026-12-31T09:07:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "한밤중 오토바이 타던 10대 남녀 참변…부산서 2명 숨져",
+     "link": "https://news.tf.co.kr/read/national/2407422.htm",
+     "t": "2026-12-31T08:56:00+09:00",
+     "by": "tf.co.kr"
+    },
+    {
+     "title": "부산 강서구 송정동 도로서 오토바이 교통사망사고",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612310837265239a8c8bf58f_12",
+     "t": "2026-12-31T08:48:00+09:00",
      "by": "lawissue.co.kr"
     },
     {
-     "title": "배민, 전기 오토바이 전환 속도…광명시에 300대 보급",
-     "link": "http://www.inews24.com/view/9993653",
-     "t": "2026-12-30T16:17:00+09:00",
-     "by": "inews24.com"
-    },
-    {
-     "title": "무단횡단 사고로 보행자 사망? 오토바이 운전자, 전방주시 소홀 증명 안...",
-     "link": "https://lawtalknews.co.kr/article/4H21616H0ZDW",
-     "t": "2026-12-30T16:08:00+09:00",
-     "by": "lawtalknews.co.kr"
-    },
-    {
-     "title": "[자막뉴스] 배달 오토바이 막은 청담 아파트…\"사고 위험하다\"더니 신고...",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916227&plink=ORI&cooper=NAVER",
-     "t": "2026-12-30T14:34:00+09:00",
-     "by": "sbs.co.kr"
-    },
-    {
-     "title": "오토바이 막은 아파트...배달 늦으니 \"음식 식었다\" 항의",
-     "link": "https://www.mt.co.kr/society/2026/12/30/2026123010541077717",
-     "t": "2026-12-30T14:29:00+09:00",
-     "by": "mt.co.kr"
+     "title": "부산서 오토바이 가 연석 들이받아 10대 2명 사망",
+     "link": "https://www.yna.co.kr/view/AKR20261231027200051?input=1195m",
+     "t": "2026-12-31T08:45:00+09:00",
+     "by": "yna.co.kr"
     }
    ]
   },

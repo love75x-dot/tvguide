@@ -1,17 +1,17 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-31 08:08 (한국 시간)
+갱신: 2026-12-31 09:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 73건) · 많이 다룬 방향: 주의, 절약, 방법, 추천
+- **난방** (계절 살림, 기사 72건) · 많이 다룬 방향: 주의, 절약, 방법, 추천
 - **김장** (계절 살림, 기사 37건)
 - **전기요금** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약, 주의
 - **관리비** (생활비·절약, 기사 20건) · 많이 다룬 방향: 절약
-- **보일러** (계절 살림, 기사 18건) · 많이 다룬 방향: 절약, 방법
+- **보일러** (계절 살림, 기사 16건) · 많이 다룬 방향: 절약, 방법
 - **가습기** (계절 살림, 기사 14건) · 많이 다룬 방향: 주의
 - **페인트** (인테리어·가구, 기사 12건)
 - **결로** (청소·세탁, 기사 7건)
 - **정리** (정리·수납, 기사 6건) · 많이 다룬 방향: 방법
+- **동파** (계절 살림, 기사 5건) · 많이 다룬 방향: 주의
 - **생활비** (생활비·절약, 기사 5건)
-- **동파** (계절 살림, 기사 4건) · 많이 다룬 방향: 주의
 - **곰팡이** (청소·세탁, 기사 3건) · 많이 다룬 방향: 방법
 - **이사** (정리·수납, 기사 3건)
 - **절약** (생활비·절약, 기사 3건) · 많이 다룬 방향: 절약, 방법
@@ -33,6 +33,15 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- AI에 KTX 예매 맡긴다…KT 이음큐브, 교통까지 생활 속으로 (dailian.co.kr) https://www.dailian.co.kr/news/view/1734222/?sc=Naver
+- NRG에너지, 텍사스에 가스발전소 건설…AI 하이퍼스케일러와 15년 계약 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4452024
+- 순금·명품 경품부터 적립 혜택까지…롯데홈쇼핑·홈앤쇼핑, 새해맞이 ... (news2day.co.kr) https://www.news2day.co.kr/article/20261231500034
+- 2027년 새해부터 달라지는 환경·기후에너지 제도와 정책 (womentimes.co.kr) https://www.womentimes.co.kr/news/articleView.html?idxno=109281
+- 청주시, 2027년 생활정책 추진…대상포진 무료접종 확대 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797328
+- 경기도, 아파트 부당 관리 사례집 발간 (breaknews.com) http://www.breaknews.com/1265752
+- [유통갤러리] 롯데홈쇼핑, 1월 한 달간 순금·건강·굿즈 집중 편성 外 (theviewers.co.kr) https://theviewers.co.kr/View.aspx?No=4381106
+- [오늘(31일) 날씨] 올해 마지막 퇴근길 '눈' 온다… 동파 대비 필요 (ebn.co.kr) https://www.ebn.co.kr/news/articleView.html?idxno=1735499
+- 경기도, 공동주택관리 감사 사례집 발간…10년 연속 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1111327
 - 춘천사랑 시니어 아카데미, 동절기 집중 돌봄 펼친다 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261231029499876
 - 이마트·홈플러스·롯데마트·코스트코 휴무일, 1월 1일(금) '신정' 대형... (lecturernews.com) https://www.lecturernews.com/news/articleView.html?idxno=216137
 - 경기도, 공동주택관리 감사 사례집 10년 연속 발간 (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=449509
@@ -44,12 +53,3 @@
 - 전기요금 얼마나 아끼려고…아파트 소화전서 휴대전화 충전 [어떻게 생... (fnnews.com) https://www.fnnews.com/news/202612302144395079
 - [2027 전망] 가정용 히트펌프 인증 신설… 난방 전기화 속도 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434134
 - [연말특집] 로봇신문이 선정한 '2026년 해외 10대 로봇뉴스' (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50345
-- “겉은 말랐는데 솔기만 축축”… 겨울 실내 빨래 , 겹친 천부터 펼치세요 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434074
-- 커튼 주름 안쪽 먼지, 펼쳐 약하게 털고 청소기로 마무리 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434045
-- [위키꿀팁] 신 김치는 '작은 통'에 덜어 쓰세요, 곰팡이는 긁어먹지 마... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187855
-- 삼척시, 저소득층 연탄보일러 설치비 최대 40만원 지원 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261230500545
-- 관리비 한 번으로 100년⋯강릉공원묘원, 새로운 장묘 문화 선보인다 (kwnews.co.kr) https://www.kwnews.co.kr/article/20261230500548
-- 홈플러스 내달 '셧다운' 원주점 상인들 막막 (kado.net) https://www.kado.net/news/articleView.html?idxno=2094866
-- [집다운 집으로]아이들의 따뜻한 겨울위해 힘모아 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1076582
-- [고흥군] 감염병 예방관리 평가 장려상…재생에너지 설비 450곳 보급 (webeconomy.co.kr) https://www.webeconomy.co.kr/news/articleView.html?idxno=2434380
-- KCC, 은평천사원 아동 공간 새 단장 지원...오늘의집 영상에 담긴 변화 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=157017

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:08:49.932846+09:00",
+ "updated": "2026-12-31T22:09:44.801762+09:00",
  "all": [
   {
    "name": "개인정보 유출",
@@ -111,8 +111,14 @@
   },
   {
    "name": "보안",
-   "count": 19,
+   "count": 20,
    "items": [
+    {
+     "title": "레이디버드 브라우저, 윈도우 알파 나왔지만 개발진은 알파 보안 보장을...",
+     "link": "https://www.wikitree.co.kr/articles/1188154",
+     "t": "2026-12-31T22:10:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "[단독] 선관위, 보안 점검도 안 하고…\"95점, 100점\" 허위 보고",
      "link": "https://news.jtbc.co.kr/article/NB12335736?influxDiv=NAVER",
@@ -136,12 +142,6 @@
      "link": "https://www.bloter.net/news/articleView.html?idxno=682939",
      "t": "2026-12-31T18:00:00+09:00",
      "by": "bloter.net"
-    },
-    {
-     "title": "'협력사 해킹 에 공장 셧다운까지'…전자업계, 공급망 보안 강화 과제",
-     "link": "https://www.ajunews.com/view/20261231153532012",
-     "t": "2026-12-31T17:48:00+09:00",
-     "by": "ajunews.com"
     }
    ]
   },

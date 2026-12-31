@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T21:08:49.932846+09:00",
+ "updated": "2026-12-31T22:09:44.801762+09:00",
  "car": [
   {
    "name": "LG전자",
-   "count": 39,
+   "count": 38,
    "items": [
     {
      "title": "LG전자, AI가 차량 기능 통합하는 전장 솔루션 '온스파이어' 공개",
@@ -39,8 +39,20 @@
   },
   {
    "name": "트럼프",
-   "count": 34,
+   "count": 36,
    "items": [
+    {
+     "title": "트럼프, 중국산 차 美시장 진입 금지법 서명…\"정제구리 관세 15%\"",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=247702",
+     "t": "2026-12-31T21:26:00+09:00",
+     "by": "ngonews.kr"
+    },
+    {
+     "title": "트럼프, 중국차 美 시장 진입 제한하는 법안에 서명",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3462595",
+     "t": "2026-12-31T21:16:00+09:00",
+     "by": "newscj.com"
+    },
     {
      "title": "트럼프, 중국 자동차 미국 시장 진입 금지법 서명…사실상 무기한 봉쇄...",
      "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=136&item=&no=102989",
@@ -58,18 +70,6 @@
      "link": "http://www.4th.kr/news/articleView.html?idxno=2125347",
      "t": "2026-12-31T19:22:00+09:00",
      "by": "4th.kr"
-    },
-    {
-     "title": "트럼프, '中 자동차 미 판매 금지법' 서명…정련 구리에 15% 관세(종합)",
-     "link": "https://www.newsis.com/view/NISX20261231_0003931881",
-     "t": "2026-12-31T19:10:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "트럼프, 2042년까지 중국차 美 판매 금지‥중국 \"보호무역\" 반발",
-     "link": "https://imnews.imbc.com/news/2026/world/article/10004524_36925.html",
-     "t": "2026-12-31T18:25:00+09:00",
-     "by": "imnews.imbc.com"
     }
    ]
   },
@@ -111,7 +111,7 @@
   },
   {
    "name": "현대차",
-   "count": 22,
+   "count": 21,
    "items": [
     {
      "title": "내연기관 시대 끝?···현대차·기아 전동화 전략에 남은 '엔진의 가치...",
@@ -220,6 +220,42 @@
  ],
  "moto": [
   {
+   "name": "오토바 사고",
+   "count": 14,
+   "items": [
+    {
+     "title": "헬멧 안 쓰고 달리다 중앙 연석에 '쾅'… 오토바이 사고에 10대 2명 참변",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190258.html",
+     "t": "2026-12-31T21:26:00+09:00",
+     "by": "tvchosun.com"
+    },
+    {
+     "title": "10대 잇단 오토바이 사고…2명 사망·2명 부상",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753333&ref=A",
+     "t": "2026-12-31T19:43:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "부산 10대 몰던 오토바이 사고 잇따라 4명 사상",
+     "link": "https://news.knn.co.kr/news/article/196547",
+     "t": "2026-12-31T17:36:00+09:00",
+     "by": "knn.co.kr"
+    },
+    {
+     "title": "10대 운전하던 오토바이 사고 잇따라..2명 사망, 2명 중경상",
+     "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=293481",
+     "t": "2026-12-31T14:32:00+09:00",
+     "by": "busanmbc.co.kr"
+    },
+    {
+     "title": "부산서 잇단 10대 ' 오토바이 사고'…고교생 2명 숨지고 중학생 2명 부상",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=247645",
+     "t": "2026-12-31T11:42:00+09:00",
+     "by": "ngonews.kr"
+    }
+   ]
+  },
+  {
    "name": "전기 이륜차",
    "count": 13,
    "items": [
@@ -252,42 +288,6 @@
      "link": "https://www.newstree.kr/article/view/ntr202612300016",
      "t": "2026-12-30T17:50:00+09:00",
      "by": "newstree.kr"
-    }
-   ]
-  },
-  {
-   "name": "오토바 사고",
-   "count": 13,
-   "items": [
-    {
-     "title": "10대 잇단 오토바이 사고…2명 사망·2명 부상",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753333&ref=A",
-     "t": "2026-12-31T19:43:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "부산 10대 몰던 오토바이 사고 잇따라 4명 사상",
-     "link": "https://news.knn.co.kr/news/article/196547",
-     "t": "2026-12-31T17:36:00+09:00",
-     "by": "knn.co.kr"
-    },
-    {
-     "title": "10대 운전하던 오토바이 사고 잇따라..2명 사망, 2명 중경상",
-     "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=293481",
-     "t": "2026-12-31T14:32:00+09:00",
-     "by": "busanmbc.co.kr"
-    },
-    {
-     "title": "부산서 잇단 10대 ' 오토바이 사고'…고교생 2명 숨지고 중학생 2명 부상",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=247645",
-     "t": "2026-12-31T11:42:00+09:00",
-     "by": "ngonews.kr"
-    },
-    {
-     "title": "부산서 오토바이 사고 잇따라…10대 2명 숨지고 3명 부상",
-     "link": "https://www.munhwa.com/article/11642597?ref=naver",
-     "t": "2026-12-31T11:26:00+09:00",
-     "by": "munhwa.com"
     }
    ]
   },

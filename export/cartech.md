@@ -1,19 +1,19 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-31 21:08 (한국 시간)
+갱신: 2026-12-31 22:09 (한국 시간)
 ## 지금 자동차 이슈
-1. **LG전자** (언론사 39곳)
+1. **LG전자** (언론사 38곳)
    - LG전자, AI가 차량 기능 통합하는 전장 솔루션 '온스파이어' 공개 https://www.press9.kr/news/articleView.html?idxno=91317
    - LG전자, CES 2027서 AI 전장 솔루션 공개… 차량용 SW 사업 강화 http://www.biztribune.co.kr/news/articleView.html?idxno=365419
    - LG전자, AI 자동차 시장 공략 본격화…통합 전장 솔루션 '온스파이어' 공... https://www.dizzotv.com/site/data/html_dir/2026/12/31/2026123180024.html
-2. **트럼프** (언론사 34곳)
+2. **트럼프** (언론사 36곳)
+   - 트럼프, 중국산 차 美시장 진입 금지법 서명…"정제구리 관세 15%" https://www.ngonews.kr/news/articleView.html?idxno=247702
+   - 트럼프, 중국차 美 시장 진입 제한하는 법안에 서명 https://www.newscj.com/news/articleView.html?idxno=3462595
    - 트럼프, 중국 자동차 미국 시장 진입 금지법 서명…사실상 무기한 봉쇄... https://weeklytrade.co.kr/news/view.html?section=1&category=136&item=&no=102989
-   - 중국차 미국 시장서 2042년 퇴출…트럼프, 판매 금지법 서명 https://www.etnews.com/20261231000156
-   - 트럼프, 중국산 자동차 2042년까지 봉쇄…미 시장 진입 원천 차단 http://www.4th.kr/news/articleView.html?idxno=2125347
 3. **CES** (언론사 24곳)
    - 60돌 맞은 CES, 가전 넘어 AI·우주·정책 격전장으로 https://it.chosun.com/news/articleView.html?idxno=3000000004593
    - LG전자, CES 2027서 AI 전장 솔루션 공개… 차량용 SW 사업 강화 http://www.biztribune.co.kr/news/articleView.html?idxno=365419
    - LG전자, CES 2027서 AI 전장 솔루션 '온스파이어' 첫선 https://www.livebiz.today/news/articleView.html?idxno=208290
-4. **현대차** (언론사 22곳)
+4. **현대차** (언론사 21곳)
    - 내연기관 시대 끝?···현대차·기아 전동화 전략에 남은 '엔진의 가치... https://www.womaneconomy.co.kr/news/articleView.html?idxno=262900
    - 美 테네시주, 현대차·기아 제소…엔진 화재 고지 미흡 주장 https://www.mydaily.co.kr/page/view/2026123111594206024
    - 기아, 51년 만에 안방 1위…브리사 이후 처음으로 현대차 넘었다 https://www.todayeconomic.com/news/article.html?no=33539
@@ -40,14 +40,14 @@
 - 싼타페: out 2026-12-29 — 현대 차 '일렉시티 수소전기 광역버스' 출시 ·'더 뉴 싼타페' 계약 시작
 
 ## 지금 오토바이 이슈
-1. **전기 이륜차** (언론사 13곳)
+1. **오토바 사고** (언론사 14곳)
+   - 헬멧 안 쓰고 달리다 중앙 연석에 '쾅'… 오토바이 사고에 10대 2명 참변 https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190258.html
+   - 10대 잇단 오토바이 사고…2명 사망·2명 부상 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753333&ref=A
+   - 부산 10대 몰던 오토바이 사고 잇따라 4명 사상 https://news.knn.co.kr/news/article/196547
+2. **전기 이륜차** (언론사 13곳)
    - 경기 광명서 전기 이륜차 로 배달하면 지역화폐 제공 http://www.mbn.co.kr/pages/vod/programContents.php?progCode=683&menuCode=4385&bcastSeqNo=1437387
    - [경기] 광명시, 전기 이륜차 전환에 최대 256만 원 지원 https://www.ytn.co.kr/_ln/0115_202612311015117332
    - 배민, 정부·광명시와 녹색배달 확산 나서…2030년까지 전기 이륜차 300대... http://www.thefirstmedia.net/news/articleView.html?idxno=217670
-2. **오토바 사고** (언론사 13곳)
-   - 10대 잇단 오토바이 사고…2명 사망·2명 부상 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753333&ref=A
-   - 부산 10대 몰던 오토바이 사고 잇따라 4명 사상 https://news.knn.co.kr/news/article/196547
-   - 10대 운전하던 오토바이 사고 잇따라..2명 사망, 2명 중경상 https://busanmbc.co.kr/01_new/new01_view.asp?idx=293481
 3. **배민** (언론사 14곳)
    - 배민, 정부·광명시와 녹색배달 확산 나서…2030년까지 전기 이륜차 300대... http://www.thefirstmedia.net/news/articleView.html?idxno=217670
    - 배민, '부릉' 소리 없는 배달 '시동'…광명에 전기이륜차 300대 보급 https://www.newsworks.co.kr/news/articleView.html?idxno=908685
@@ -70,10 +70,10 @@
    - hy·KFC 잇단 해킹 …급여·근로계약 정보 까지 유출 http://www.4th.kr/news/articleView.html?idxno=2125351
    - 볼보자동차코리아 DMS 해킹 당해…고객 이름·전화번호·생년월일 등 유... http://www.srtimes.kr/news/articleView.html?idxno=221849
    - AI가 김정은 살찌운다…북한, 해킹 으로 10조원어치 코인 탈취 https://www.mk.co.kr/article/12247460
-4. **보안** (언론사 19곳)
+4. **보안** (언론사 20곳)
+   - 레이디버드 브라우저, 윈도우 알파 나왔지만 개발진은 알파 보안 보장을... https://www.wikitree.co.kr/articles/1188154
    - [단독] 선관위, 보안 점검도 안 하고…"95점, 100점" 허위 보고 https://news.jtbc.co.kr/article/NB12335736?influxDiv=NAVER
    - "차량 보안, 업데이트 경로부터 바꿔야"…아우토크립트, CES 2027서 양자 ... http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/31/2026123180128.html
-   - 보안부터 AI ·태양광·역세권 개발까지…금융권 주요 이슈 한눈에 http://www.dailypop.kr/news/articleView.html?idxno=106532
 5. **반도체** (언론사 18곳)
    - 美 허가만 기다리는 삼성·SK…中 반도체 공장 불확실성 고조 https://www.mdtoday.co.kr/news/articleView.html?idxno=634591
    - 삼전닉스 中 공장, 美 반도체 장비 반입 허가 연내 갱신 불투명 https://www.mt.co.kr/industry/2026/12/31/2026123118030774978
@@ -84,6 +84,11 @@
    - [게이트 오브 게이츠] 이용자 의견 반영해 게임 성 다듬는다 https://www.gametoc.co.kr/news/articleView.html?idxno=114423
 
 ## 최근 자동차·오토바이 소식
+- 경복궁서 스마트폰으로 AI 해설 듣는다 (segye.com) https://www.segye.com/newsView/20261231509658?OutUrl=naver
+- 헬멧 안 쓰고 달리다 중앙 연석에 '쾅'… 오토바이 사고에 10대 2명 참변 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190258.html
+- 트럼프, 중국산 차 美시장 진입 금지법 서명…"정제구리 관세 15%" (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=247702
+- 국회서 공동주택 미래혁신 토론회… “사후 처벌 넘어 예방·평가 중심... (news-s.kr) https://news-s.kr/view.html?id=L2612312035436200
+- 트럼프, 중국차 美 시장 진입 제한하는 법안에 서명 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3462595
 - 볼보 자동차 코리아 DMS 해킹 당해…고객 이름·전화번호·생년월일 등 유... (srtimes.kr) http://www.srtimes.kr/news/articleView.html?idxno=221849
 - 안양시의회 2027년 시민 신뢰·현장 중심 의정 강화 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089537
 - [월드 e 브리핑] 미 12월 FOMC서 금리인상 공감대…'빅스텝' 언급도 (obsnews.co.kr) https://www.obsnews.co.kr/news/articleView.html?idxno=1549005
@@ -99,13 +104,13 @@
 - 10대 잇단 오토바이 사고…2명 사망·2명 부상 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753333&ref=A
 - 트럼프, 중국산 자동차 2042년까지 봉쇄…미 시장 진입 원천 차단 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125347
 - ‘ESS 바람’ 탄 K배터리…‘본업’ 전기차 에선 중국에 밀려 ‘후진’ (khan.co.kr) https://www.khan.co.kr/article/202612311918005
-- 미국 2027년 1월부터 수입 정제구리에 관세 15% 부과, 2028년 30%로 인상 (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455736
-- LG전자, AI가 차량 기능 통합하는 전장 솔루션 '온스파이어' 공개 (press9.kr) https://www.press9.kr/news/articleView.html?idxno=91317
-- 트럼프, '中 자동차 미 판매 금지법' 서명…정련 구리에 15% 관세(종합) (newsis.com) https://www.newsis.com/view/NISX20261231_0003931881
-- 새해 전기차 가격, 5천만원이 가른다 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000356196?division=NAVER
-- 공정위 "한 본사에 묶인 대리점일수록 불공정행위 경험 많아"..2배 이상... (breaknews.com) http://www.breaknews.com/1266055
 
 ## 최근 IT 소식
+- 레이디버드 브라우저, 윈도우 알파 나왔지만 개발진은 알파 보안 보장을... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188154
+- AI 에 업무 맡겨도 중요 결정은 사람이…카카오, AI 윤리 원칙 마련 (mk.co.kr) https://www.mk.co.kr/article/12247484
+- 메인보드부터 UMPC까지 직접 시연…MSI, 1월 ‘엠익데’ 개최 (cnet.co.kr) https://www.cnet.co.kr/view/?no=20261231213217
+- 대웅그룹, 부사장 4인 인사…'신약 R&D 역량 극대화' 임효영 영입 (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=122433
+- 코인베이스 경보는 8분 만에 울렸지만, 엔지니어 검토를 기다리다 정지... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188145
 - 머스크, 그록 5 베타 소수에 개방…“공개 모델 모두 넘었다”면서 점수... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188144
 - 러 방공체계 퇴출한 튀르키예 "美, 빨리 제재 풀어달라" (news1.kr) https://www.news1.kr/world/europe/6405065
 - 아스페시 재킷과 모토로라 폴더블폰의 공통점은…‘알칸타라’ (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04172166645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
@@ -121,8 +126,3 @@
 - KFC코리아 개인정보 유출 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16315306
 - “장사 잘되게 좀 빌어줘” 올해 사장님들은 AI 와 무슨 대화를 나눴나 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612312027003?pt=nv
 - 내 차를 해외에서 멈춰 세운다면?…강대식, 자동차 국가안보법 발의 (breaknews.com) http://www.breaknews.com/1266115
-- 첫째 낳으면 1000만원… 18세도 청년월세 혜택 [2027 새해 달라집니다] (seoul.co.kr) https://www.seoul.co.kr/news/economy/2027/01/01/20270101015001?wlog_tag3=naver
-- 한국MSD도 개인정보 유출 … 빅파마 이용 글로벌 임상 플랫폼마저 뚫렸... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150294.html
-- [단독] 선관위, 보안 점검도 안 하고…"95점, 100점" 허위 보고 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12335736?influxDiv=NAVER
-- AI 무장 해커 전성시대...서방권 전체가 악몽 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125348
-- [단독] 시흥산업진흥원 옛 그룹웨어 해킹 ...직원 3명 이메일 정보 유출 (kyeonggi.com) https://www.kyeonggi.com/article/20261231580253

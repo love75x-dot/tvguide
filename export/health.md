@@ -1,11 +1,11 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-31 21:08 (한국 시간)
+갱신: 2026-12-31 22:09 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 44건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용, 효능
 - **독감** (질환·증상, 기사 40건) · 많이 다룬 방향: 효능, 부작용
 - **당뇨** (질환·증상, 기사 18건) · 많이 다룬 방향: 먹는 법, 부작용, 효능, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
-- **수면** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법
+- **수면** (운동·생활, 기사 14건) · 많이 다룬 방향: 먹는 법
 - **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법
 - **고혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 먹는 법, 부작용
 - **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 효능
@@ -18,6 +18,10 @@
 - **염증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 유산소·근력운동 모두 하는 사람, 주관적 업무능력 높아 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103267
+- 스마트워치 수면 측정 정확할까? 애플워치 등 8종 비교해보니 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72212
+- 심뇌혈관·당뇨 사망 줄었는데 알츠하이머 사망은 증가··· 인지건강 관... (khan.co.kr) https://www.khan.co.kr/article/202612312115001
+- '초록우산·플레이브 손잡았다'…남자 고교생 HPV 예방 접종 지원 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=247712
 - 전이성 대장암 신약에 건보 적용…‘약값 걱정’ 2000명, 한시름 놨다 (khan.co.kr) https://www.khan.co.kr/article/202612312015015
 - "술은 어른에게 배워라?"… 부모 허락에 술 맛본 아이, '몰래 음주' 위험... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72058
 - 농 식품 부, 우리 농산물이 기능 성 제품 되기까지 '전 주기 지원' (ikpnews.net) http://www.ikpnews.net/news/articleView.html?idxno=72425
@@ -44,7 +48,3 @@
 - 분당서울대병원 김광일 교수, EBS '명의'서 가속노화의 원인 분석…혈관... (lecturernews.com) https://www.lecturernews.com/news/articleView.html?idxno=216131
 - 롯데홈쇼핑, 새해 '양손가득 쇼핑' 특집전…순금· 건강 ·K-굿즈 선봬 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=908852
 - 올썸, 잠옷 소재와 침실 온도에 따른 수면 연구 결과 소개 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=891168
-- '숨이 턱' 막히는 고강도 운동 …"우울감·불안·분노 줄인다" (hankyung.com) https://www.hankyung.com/article/2026123141367
-- 대원헬스, 수면 건기식 제품군 확대…올리브영서 소비자 접점 강화 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065601894534947
-- 투어스 지훈, 독감 여파로 'MBC 가요대제전' 생방송 불참 [공식] (starnewskorea.com) https://www.starnewskorea.com/music/2026/12/31/2026123117092817274
-- 영주시보건소, 농한기 맞아 '건강100세 행복대학' 운영 (eroun.net) https://www.eroun.net/news/articleView.html?idxno=101194

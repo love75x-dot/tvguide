@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:08:49.932846+09:00",
+ "updated": "2026-12-31T22:09:44.801762+09:00",
  "topics": [
   {
    "name": "난방",
@@ -46,7 +46,7 @@
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 36,
+   "count": 35,
    "angles": [],
    "items": [
     {
@@ -558,6 +558,28 @@
    ]
   },
   {
+   "name": "먼지",
+   "kind": "청소·세탁",
+   "count": 2,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "“선반 먼지, 왜 위 칸부터 닦을까?” 아래쪽 재청소 줄이는 순서",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=434702",
+     "t": "2026-12-31T21:20:00+09:00",
+     "by": "vegannews.co.kr"
+    },
+    {
+     "title": "커튼 주름 안쪽 먼지, 펼쳐 약하게 털고 청소기로 마무리",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=434045",
+     "t": "2026-12-31T01:10:00+09:00",
+     "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "건조기",
    "kind": "청소·세탁",
    "count": 1,
@@ -612,20 +634,6 @@
      "link": "https://kpenews.com/View.aspx?No=4379030",
      "t": "2026-12-29T19:12:00+09:00",
      "by": "kpenews.com"
-    }
-   ]
-  },
-  {
-   "name": "먼지",
-   "kind": "청소·세탁",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "커튼 주름 안쪽 먼지, 펼쳐 약하게 털고 청소기로 마무리",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=434045",
-     "t": "2026-12-31T01:10:00+09:00",
-     "by": "vegannews.co.kr"
     }
    ]
   },

@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-31 21:08 (한국 시간)
+갱신: 2026-12-31 22:09 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 69건) · 많이 다룬 방향: 주의, 절약, 방법
-- **김장** (계절 살림, 기사 36건)
+- **김장** (계절 살림, 기사 35건)
 - **전기요금** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약, 주의
 - **관리비** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약
 - **페인트** (인테리어·가구, 기사 12건)
@@ -33,6 +33,9 @@
 - 할인행사: 십일절, 블프, 넾다세일
 
 ## 최근 리빙 소식
+- [위키꿀팁] 이불은 '면 시트'로 싸 두세요…이불장 열기 겁나던 봄이 달... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188156
+- 커피 찌꺼기, 다시백에 담아 '여기' 붙여보세요… 살림꾼도 이마를 탁 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188143
+- “선반 먼지, 왜 위 칸부터 닦을까?” 아래쪽 재청소 줄이는 순서 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434702
 - [위키 꿀팁 ] '헌 수건' 깐 욕조에 오븐 선반 눕혀 보세요…밤새 기름때가... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188142
 - 부천시, 내년 2월까지 수도계량기 동파 대응체계 가동 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3798211
 - 영종구, 도시가스 미공급 지역 가구에 난방 비 지원 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3798201
@@ -50,6 +53,3 @@
 - [2027 신년특집] 기관장에게 듣는다 - ① 한국로봇산업진흥원 조영훈 원... (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50375
 - ‘60년 명가’ 한국가구, 본업 적자 눈덩이…식품 의존 심화 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612310076
 - 동아대 태권도학과 스승·제자 30여 명, 취약계층 위한 김장 나눔 (unn.net) https://news.unn.net/news/articleView.html?idxno=603523
-- 집콕 트라우마 탈출, 뇌기억 수정과 예측 불일치에 있다 (tfmedia.co.kr) https://www.tfmedia.co.kr/news/article.html?no=210255
-- "가구당 1450만원 쏜다"…美 데이터센터 주민 반발에 현금 공세도 (mt.co.kr) https://www.mt.co.kr/world/2026/12/31/2026123116184860431
-- [위키 꿀팁 ] '실리콘 주걱' 눕혀 냄비 테두리 훑어 보세요…솔 없이 끝납... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188104

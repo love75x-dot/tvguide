@@ -1,11 +1,23 @@
 {
- "updated": "2026-12-31T19:08:40.087352+09:00",
+ "updated": "2026-12-31T20:08:45.655292+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 24,
+   "count": 23,
    "pinned": true,
    "items": [
+    {
+     "title": "강원도 철도 7개 사업 국가계획 확정…총사업비 19조원 규모",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798134",
+     "t": "2026-12-31T19:24:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "강원 철도 7개 사업 국가철도망 반영",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753229&ref=A",
+     "t": "2026-12-31T19:13:00+09:00",
+     "by": "kbs.co.kr"
+    },
     {
      "title": "5시간 남은 '붉은 양의 해'…아침 7시까지 교통 통제",
      "link": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5239310",
@@ -41,26 +53,32 @@
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2037406",
      "t": "2026-12-31T18:46:00+09:00",
      "by": "m-i.kr"
-    },
-    {
-     "title": "장세일 영광군수, ‘기본소득’으로 군민 살림 챙기고 철도로 미래 준비",
-     "link": "https://www.geconomy.co.kr/news/article.html?no=327286",
-     "t": "2026-12-31T18:38:00+09:00",
-     "by": "geconomy.co.kr"
-    },
-    {
-     "title": "오산시 \"분당선 연장, 제5차 국가 철도 망 구축계획 최종 반영\"",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=891180",
-     "t": "2026-12-31T18:36:00+09:00",
-     "by": "gokorea.kr"
     }
    ]
   },
   {
    "name": "부동산 호재",
-   "count": 11,
+   "count": 7,
    "pinned": true,
    "items": [
+    {
+     "title": "서울 전셋값 100주째 상승… 재건축 이사철 분산한다",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2037426",
+     "t": "2026-12-31T20:00:00+09:00",
+     "by": "m-i.kr"
+    },
+    {
+     "title": "6300가구 ‘미니 신도시 급’ 청주 가경 아이파크",
+     "link": "https://www.khan.co.kr/article/202612311919015",
+     "t": "2026-12-31T19:19:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "5만 명 수용 돔구장 품는 북항…“착공 속도”",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753233&ref=A",
+     "t": "2026-12-31T19:14:00+09:00",
+     "by": "kbs.co.kr"
+    },
     {
      "title": "[인사] 무안군, 2027년 상반기 정기인사… 신도시 지원단장에 김지열",
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2037438",
@@ -80,34 +98,16 @@
      "by": "khan.co.kr"
     },
     {
-     "title": "서울시, 2027년 전월세 안정 대책 발표… 주택 3만 호 착공 추진",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=332011",
-     "t": "2026-12-31T18:40:00+09:00",
-     "by": "pointdaily.co.kr"
-    },
-    {
-     "title": "배 2척 버티기…끝내 해 넘긴 수영만요트장 재개발 착공",
-     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20270101.22006010419",
-     "t": "2026-12-31T18:40:00+09:00",
-     "by": "kookje.co.kr"
-    },
-    {
      "title": "보안부터 AI·태양광· 역세권 개발 까지…금융권 주요 이슈 한눈에",
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=106532",
      "t": "2026-12-31T18:16:00+09:00",
      "by": "dailypop.kr"
     },
     {
-     "title": "안양 평촌 신도시 특별정비구역 추가 지정",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548960",
-     "t": "2026-12-31T17:54:00+09:00",
-     "by": "obsnews.co.kr"
-    },
-    {
-     "title": "올해 수도권 민간주택 착공 목표 미달…용적률 완화 기다리는 1.8만가구",
-     "link": "https://www.newspim.com/news/view/20261231000808",
-     "t": "2026-12-31T17:30:00+09:00",
-     "by": "newspim.com"
+     "title": "센텀시티·동래 생활권 품은 입지… 대규모 산단 개발 호재 도",
+     "link": "https://www.fnnews.com/news/202612291855426143",
+     "t": "2026-12-29T18:57:00+09:00",
+     "by": "fnnews.com"
     }
    ]
   },
@@ -144,9 +144,33 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 33,
+   "count": 27,
    "pinned": true,
    "items": [
+    {
+     "title": "\"연봉보다 식사\"…직장인들 홀린 최고 복지는 '밥심'",
+     "link": "https://www.hankyung.com/article/2026123142657",
+     "t": "2026-12-31T19:52:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "세금 깎아줘도 실수령액 줄어…' 월급 방위대' 1호 대책 무색",
+     "link": "https://www.sidae.com/article/2026123117480176626",
+     "t": "2026-12-31T19:40:00+09:00",
+     "by": "sidae.com"
+    },
+    {
+     "title": "한돈협회·한돈자조금, 2026년 종무식 개최…이기홍 위원장 출무수당 1억...",
+     "link": "https://www.farminsight.net/news/articleView.html?idxno=17474",
+     "t": "2026-12-31T19:40:00+09:00",
+     "by": "farminsight.net"
+    },
+    {
+     "title": "온누리 10% 할인·휴게소 2000원 커피…내년 생활비 혜택 쏟아진다",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190230.html",
+     "t": "2026-12-31T19:12:00+09:00",
+     "by": "tvchosun.com"
+    },
     {
      "title": "이달 소비자물가 3.1% ↑‥8개월 연속 3%대",
      "link": "https://www.usmbc.co.kr/NewsArticle/882065",
@@ -170,37 +194,31 @@
      "link": "http://www.joseilbo.com/news/news_read.php?uid=582962&class=33&grp=",
      "t": "2026-12-31T18:58:00+09:00",
      "by": "joseilbo.com"
-    },
-    {
-     "title": "[오피셜] 미쳤다! 이승우, 연봉 1억 7,000만 원 인상, K리그 韓 선수 1위...",
-     "link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553829549",
-     "t": "2026-12-31T18:46:00+09:00",
-     "by": "sportalkorea.com"
-    },
-    {
-     "title": "최저임금 1만700원으로…지역 국립대 신입생 등록금 무료(의약학계열 제...",
-     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20270101.22010010327",
-     "t": "2026-12-31T18:40:00+09:00",
-     "by": "kookje.co.kr"
-    },
-    {
-     "title": "급여 체불 ‘파주 FC’ 수뇌부 줄사퇴...남은 건 15억 빚과 빈 구단",
-     "link": "https://www.kyeonggi.com/article/20261231580221",
-     "t": "2026-12-31T18:38:00+09:00",
-     "by": "kyeonggi.com"
-    },
-    {
-     "title": "\"연봉 4000만원 못 받아도 괜찮아\"…구직자들 속내 알고 보니",
-     "link": "https://www.hankyung.com/article/2026123141837",
-     "t": "2026-12-31T18:14:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },
   {
    "name": "새해",
-   "count": 39,
+   "count": 31,
    "items": [
+    {
+     "title": "새해 은행 대출 문턱 낮아진다…KB국민·우리·하나 대출 제한 완화",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753365&ref=A",
+     "t": "2026-12-31T19:55:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "새해부터 휘발유 최고가격제 해제…L당 20원 인하 전망",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5083947",
+     "t": "2026-12-31T19:50:00+09:00",
+     "by": "newsinside.kr"
+    },
+    {
+     "title": "새해 첫 주 증시, 이것만은 꼭 챙겨야…삼성전자 실적부터 CES까지 [증시...",
+     "link": "https://biz.heraldcorp.com/article/10985580?ref=naver",
+     "t": "2026-12-31T19:40:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
     {
      "title": "[사설] 역경 딛고 선 국제신문, 희망찬 부산의 새해 이끈다",
      "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1700&key=20270101.22027010618",
@@ -212,33 +230,21 @@
      "link": "https://www.newsis.com/view/NISX20261231_0003931409",
      "t": "2026-12-31T19:00:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "\"2026 잘가!\" 보신각 인파…새해 첫 종, 누가 울리나",
-     "link": "https://news.jtbc.co.kr/article/NB12335742?influxDiv=NAVER",
-     "t": "2026-12-31T18:52:00+09:00",
-     "by": "jtbc.co.kr"
-    },
-    {
-     "title": "‘휘발유 최고가격제’ 새해부터 해제…업계 “등유·경유도 풀려야”",
-     "link": "https://www.dt.co.kr/article/12103373?ref=naver",
-     "t": "2026-12-31T18:49:00+09:00",
-     "by": "dt.co.kr"
-    },
-    {
-     "title": "\"가입하고 까맣게 잊었네\"…새해 '잠자는 11조원' 일어난다",
-     "link": "https://www.mt.co.kr/living/2026/12/31/2026123116151862794",
-     "t": "2026-12-31T18:49:00+09:00",
-     "by": "mt.co.kr"
     }
    ]
   },
   {
-   "name": "휘발유",
-   "count": 27,
+   "name": "휘발유 최고가격제",
+   "count": 15,
    "items": [
     {
-     "title": "휘발유 최고가격 해제… 2027년 1월 1일 0시부터 경유·등유는 동결",
+     "title": "새해부터 휘발유 최고가격제 해제…L당 20원 인하 전망",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5083947",
+     "t": "2026-12-31T19:50:00+09:00",
+     "by": "newsinside.kr"
+    },
+    {
+     "title": "휘발유 최고가격제 해제… 2027년 1월 1일 0시부터 경유·등유는 동결",
      "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089524",
      "t": "2026-12-31T19:06:00+09:00",
      "by": "newsclaim.co.kr"
@@ -248,12 +254,6 @@
      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1440805",
      "t": "2026-12-31T19:02:00+09:00",
      "by": "daily.hankooki.com"
-    },
-    {
-     "title": "주유소 휘발유 가격, L당 20원 떨어지나",
-     "link": "https://www.hankyung.com/article/2026123142161",
-     "t": "2026-12-31T18:51:00+09:00",
-     "by": "hankyung.com"
     },
     {
      "title": "‘휘발유 최고가격제’ 새해부터 해제…업계 “등유·경유도 풀려야”",
@@ -270,8 +270,44 @@
    ]
   },
   {
+   "name": "해제",
+   "count": 23,
+   "items": [
+    {
+     "title": "새해부터 휘발유 최고가격제 해제…L당 20원 인하 전망",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5083947",
+     "t": "2026-12-31T19:50:00+09:00",
+     "by": "newsinside.kr"
+    },
+    {
+     "title": "휘발유 최고가격 해제… 2027년 1월 1일 0시부터 경유·등유는 동결",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089524",
+     "t": "2026-12-31T19:06:00+09:00",
+     "by": "newsclaim.co.kr"
+    },
+    {
+     "title": "휘발유 최고가격제 해제… 2027년 1월 1일 0시부터 경유·등유는 동결",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089524",
+     "t": "2026-12-31T19:06:00+09:00",
+     "by": "newsclaim.co.kr"
+    },
+    {
+     "title": "휘발유 최고가격제 1월1일부터 해제…공급가 하락 전망",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1440805",
+     "t": "2026-12-31T19:02:00+09:00",
+     "by": "daily.hankooki.com"
+    },
+    {
+     "title": "‘휘발유 최고가격제’ 새해부터 해제…업계 “등유·경유도 풀려야”",
+     "link": "https://www.dt.co.kr/article/12103373?ref=naver",
+     "t": "2026-12-31T18:49:00+09:00",
+     "by": "dt.co.kr"
+    }
+   ]
+  },
+  {
    "name": "개인정보 유출",
-   "count": 12,
+   "count": 11,
    "items": [
     {
      "title": "KFC코리아·hy서 잇단 개인정보 유출…임직원 등 피해",
@@ -306,9 +342,21 @@
    ]
   },
   {
-   "name": "급여 계좌번호",
-   "count": 7,
+   "name": "KFC코리아",
+   "count": 16,
    "items": [
+    {
+     "title": "KFC코리아 이어 hy… 식품업계, 연이어 개인정보 유출사고",
+     "link": "http://www.segyebiz.com/newsView/20261231514188?OutUrl=naver",
+     "t": "2026-12-31T19:20:00+09:00",
+     "by": "segyebiz.com"
+    },
+    {
+     "title": "KFC코리아 그룹웨어 헤킹..임직원 급여 정보·계좌번호 유출",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726823",
+     "t": "2026-12-31T19:00:00+09:00",
+     "by": "digitaltoday.co.kr"
+    },
     {
      "title": "KFC코리아 사내 시스템 뚫렸다…임직원 급여 ·계좌번호까지 유출",
      "link": "https://www.mt.co.kr/living/2026/12/31/2026123117144758210",
@@ -316,35 +364,35 @@
      "by": "mt.co.kr"
     },
     {
-     "title": "KFC코리아도 뚫렸다…임직원 급여 ·계좌번호 등 유출",
-     "link": "https://www.sidae.com/article/2026123118004088926",
-     "t": "2026-12-31T18:02:00+09:00",
-     "by": "sidae.com"
+     "title": "KFC코리아·hy서 잇단 개인정보 유출…임직원 등 피해",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918726&plink=ORI&cooper=NAVER",
+     "t": "2026-12-31T18:47:00+09:00",
+     "by": "sbs.co.kr"
     },
     {
-     "title": "KFC코리아, 임직원 급여 ·계좌번호 등 개인정보 유출",
-     "link": "https://news.tf.co.kr/read/economy/2407833.htm",
-     "t": "2026-12-31T17:58:00+09:00",
-     "by": "tf.co.kr"
-    },
-    {
-     "title": "KFC코리아, 전현직 임직원 개인정보 유출… 급여 ·계좌번호 포함",
-     "link": "https://www.yna.co.kr/view/AKR20261231146500030?input=1195m",
-     "t": "2026-12-31T17:51:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "KFC코리아, 개인정보 유출…임직원 급여 ·계좌번호까지",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=221845",
-     "t": "2026-12-31T17:48:00+09:00",
-     "by": "srtimes.kr"
+     "title": "KFC코리아ㆍhy 개인정보 유출",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94939",
+     "t": "2026-12-31T18:46:00+09:00",
+     "by": "thereport.co.kr"
     }
    ]
   },
   {
    "name": "철도",
-   "count": 13,
+   "count": 14,
    "items": [
+    {
+     "title": "강원도 철도 7개 사업 국가 계획 확정…총사업비 19조원 규모",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798134",
+     "t": "2026-12-31T19:24:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "강원 철도 7개 사업 국가철도망 반영",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753229&ref=A",
+     "t": "2026-12-31T19:13:00+09:00",
+     "by": "kbs.co.kr"
+    },
     {
      "title": "GTX-D 원주 연장·원주~춘천 전철 5차 국가 철도 망 반영…\"사업 신속 추진...",
      "link": "https://www.news1.kr/local/kangwon/6405000",
@@ -362,54 +410,6 @@
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2037304",
      "t": "2026-12-31T18:56:00+09:00",
      "by": "m-i.kr"
-    },
-    {
-     "title": "나동연 시장, 양산도시 철도 개통일에 출근길 이용",
-     "link": "https://www.imaeil.com/page/view/2026123117041115345",
-     "t": "2026-12-31T18:48:00+09:00",
-     "by": "imaeil.com"
-    },
-    {
-     "title": "장세일 영광군수, ‘기본소득’으로 군민 살림 챙기고 철도로 미래 준비",
-     "link": "https://www.geconomy.co.kr/news/article.html?no=327286",
-     "t": "2026-12-31T18:38:00+09:00",
-     "by": "geconomy.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "미래",
-   "count": 13,
-   "items": [
-    {
-     "title": "[신년사] 윤희신 태안군수 \"미래가 모이고 사람이 머무는 태안 만들겠다...",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2037308",
-     "t": "2026-12-31T18:58:00+09:00",
-     "by": "m-i.kr"
-    },
-    {
-     "title": "손배찬 시장 \"평화도 경제도 파주로\"…미래 성장 기반 확충",
-     "link": "https://www.nocutnews.co.kr/news/6629906?utm_source=naver&utm_medium=article&utm_campaign=20261231184742",
-     "t": "2026-12-31T18:48:00+09:00",
-     "by": "nocutnews.co.kr"
-    },
-    {
-     "title": "장세일 영광군수, ‘기본소득’으로 군민 살림 챙기고 철도로 미래 준비",
-     "link": "https://www.geconomy.co.kr/news/article.html?no=327286",
-     "t": "2026-12-31T18:38:00+09:00",
-     "by": "geconomy.co.kr"
-    },
-    {
-     "title": "이현재 하남시장, 잘한 일과 부족했던 일 모두 돌아보며 하남의 미래 준...",
-     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=34375",
-     "t": "2026-12-31T18:08:00+09:00",
-     "by": "fieldnews.kr"
-    },
-    {
-     "title": "김찬술 '든든 대덕, 구민이 중심' 미래 50년 기반 다짐",
-     "link": "http://www.gocj.net/news/articleView.html?idxno=155947",
-     "t": "2026-12-31T17:54:00+09:00",
-     "by": "gocj.net"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:08:40.087352+09:00",
+ "updated": "2026-12-31T20:08:45.655292+09:00",
  "all": [
   {
    "name": "개인정보 유출",
@@ -75,8 +75,20 @@
   },
   {
    "name": "해킹",
-   "count": 26,
+   "count": 27,
    "items": [
+    {
+     "title": "[단독] 시흥산업진흥원 옛 그룹웨어 해킹 ...직원 3명 이메일 정보 유출",
+     "link": "https://www.kyeonggi.com/article/20261231580253",
+     "t": "2026-12-31T20:04:00+09:00",
+     "by": "kyeonggi.com"
+    },
+    {
+     "title": "[단독]볼보차코리아 해킹 에 뚫렸다…고객 이름·연락처 유출 가능성",
+     "link": "https://www.mt.co.kr/industry/2026/12/31/2026123119480969084",
+     "t": "2026-12-31T20:00:00+09:00",
+     "by": "mt.co.kr"
+    },
     {
      "title": "AI 에이전트가 해킹 통로로…기억·판단까지 지키는 시대",
      "link": "https://www.sedaily.com/article/20133307?ref=naver",
@@ -94,18 +106,6 @@
      "link": "https://www.the-today.com/news/articleView.html?idxno=96005",
      "t": "2026-12-31T17:52:00+09:00",
      "by": "the-today.com"
-    },
-    {
-     "title": "KFC코리아, 해킹 으로 임직원부터 협력사까지 개인정보 유출",
-     "link": "https://www.viva100.com/article/20261231500560",
-     "t": "2026-12-31T17:50:00+09:00",
-     "by": "viva100.com"
-    },
-    {
-     "title": "'협력사 해킹 에 공장 셧다운까지'…전자업계, 공급망 보안 강화 과제",
-     "link": "https://www.ajunews.com/view/20261231153532012",
-     "t": "2026-12-31T17:48:00+09:00",
-     "by": "ajunews.com"
     }
    ]
   },
@@ -150,6 +150,12 @@
    "count": 18,
    "items": [
     {
+     "title": "\"차량 보안, 업데이트 경로부터 바꿔야\"…아우토크립트, CES 2027서 양자 ...",
+     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/31/2026123180128.html",
+     "t": "2026-12-31T19:36:00+09:00",
+     "by": "digitalchosun.dizzo.com"
+    },
+    {
      "title": "보안부터 AI ·태양광·역세권 개발까지…금융권 주요 이슈 한눈에",
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=106532",
      "t": "2026-12-31T18:16:00+09:00",
@@ -172,48 +178,42 @@
      "link": "https://biz.sbs.co.kr/article_hub/20000356178?division=NAVER",
      "t": "2026-12-31T17:23:00+09:00",
      "by": "biz.sbs.co.kr"
-    },
-    {
-     "title": "[이 주의 차트in] V3에서 로봇 보안까지… 안랩의 변신에 쏠린 시선",
-     "link": "https://www.pressman.kr/news/articleView.html?idxno=105194",
-     "t": "2026-12-31T16:16:00+09:00",
-     "by": "pressman.kr"
     }
    ]
   },
   {
-   "name": "카카오",
-   "count": 17,
+   "name": "반도체",
+   "count": 18,
    "items": [
     {
-     "title": "카카오, AI 단독 결제·계약 막는다…자율형 에이전트 안전장치 강화",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=574476",
-     "t": "2026-12-31T18:00:00+09:00",
-     "by": "joongangenews.com"
+     "title": "美 허가만 기다리는 삼성·SK…中 반도체 공장 불확실성 고조",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634591",
+     "t": "2026-12-31T19:46:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "네이버·카카오, AI 투자 결실 맺나…내년 수익화 시험대",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612310068",
-     "t": "2026-12-31T17:50:00+09:00",
-     "by": "sentv.co.kr"
+     "title": "삼전닉스 中 공장, 美 반도체 장비 반입 허가 연내 갱신 불투명",
+     "link": "https://www.mt.co.kr/industry/2026/12/31/2026123118030774978",
+     "t": "2026-12-31T19:04:00+09:00",
+     "by": "mt.co.kr"
     },
     {
-     "title": "\" AI 가 어디까지 행동할 것인가\"…카카오, 자율 에이전트 시대 새로운 AI ...",
-     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43512",
-     "t": "2026-12-31T17:20:00+09:00",
-     "by": "aitimes.kr"
+     "title": "반도체 소부장 안성캠퍼스 최종 승인…K- 반도체 밸류체인 핵심 후방기지...",
+     "link": "https://view.asiae.co.kr/article/2026123117221963700",
+     "t": "2026-12-31T17:22:00+09:00",
+     "by": "view.asiae.co.kr"
     },
     {
-     "title": "카카오, AI 윤리 기준 새로 짰다…자율 에이전트 통제 강화",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892641",
-     "t": "2026-12-31T17:08:00+09:00",
-     "by": "getnews.co.kr"
+     "title": "[초기술강국 α 알파코리아] 반도체 신화 넘어 …'초기술' 향한 담대한 ...",
+     "link": "https://www.mk.co.kr/article/12247232",
+     "t": "2026-12-31T17:16:00+09:00",
+     "by": "mk.co.kr"
     },
     {
-     "title": "[테크 NOW] 네이버 ㆍ 카카오",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612311644078260545",
-     "t": "2026-12-31T17:00:00+09:00",
-     "by": "dnews.co.kr"
+     "title": "2027년 코스피 9,300선 도전하나…증권가 반도체 실적 회복에 기대",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856534",
+     "t": "2026-12-31T16:52:00+09:00",
+     "by": "jemin.com"
     }
    ]
   }

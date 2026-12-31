@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-31 19:08 (한국 시간)
+갱신: 2026-12-31 20:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 69건) · 많이 다룬 방향: 주의, 절약, 방법
+- **난방** (계절 살림, 기사 68건) · 많이 다룬 방향: 주의, 절약, 방법
 - **김장** (계절 살림, 기사 36건)
-- **전기요금** (생활비·절약, 기사 27건) · 많이 다룬 방향: 절약, 주의
+- **전기요금** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약, 주의
 - **관리비** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약
 - **페인트** (인테리어·가구, 기사 12건)
 - **보일러** (계절 살림, 기사 9건) · 많이 다룬 방향: 절약, 방법
@@ -33,6 +33,9 @@
 - 할인행사: 십일절, 블프, 넾다세일
 
 ## 최근 리빙 소식
+- AI로 ‘누전위험· 전기요금 등 전기안전 정보’ 한눈에…전기안전공사... (busan.com) https://www.busan.com/view/busan/view.php?code=2026123120001180605
+- 서울 전셋값 100주째 상승… 재건축 이사철 분산한다 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2037426
+- 겨울철 화목보일러 화재 잇따라…“과열·불티 조심” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753334&ref=A
 - [건강꿀팁] 겨울 철 실내 적정 온도와 습도, 한랭질환 증상과 대처법 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188128
 - 재생에너지 계약시장, 발전원별 입찰 상한가격 산정 추진 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434628
 - 밤새 수도꼭지 얼마나 틀어놔야 할까…우리집 동파 예 방법 (nongmin.com) https://www.nongmin.com/article/20261231500323
@@ -50,6 +53,3 @@
 - 난방 한 방, 이불 아래가 축축하다면…매트리스 통풍부터 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434565
 - 피싱사기 조직 범죄수익 은닉…'자금 세탁 책' 베트남인 실형 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6629826?utm_source=naver&utm_medium=article&utm_campaign=20261231165741
 - NH농협은행, 겨울철 취약계층 식생활 부담 덜어준다 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=146131
-- 교보생명, 관악구 겨울나기 식료품 100가구분 마련…전국 7개 권역서 봉... (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=106519
-- 도농상생국민운동본부, 김장 김치로 따뜻한 연말 나눔 실천 (nongmin.com) https://www.nongmin.com/article/20261231500352
-- 교보생명, 저소득 다문화가정 100가구에 겨울나기 물품 전달 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797985

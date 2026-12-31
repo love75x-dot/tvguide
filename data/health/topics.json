@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:08:40.087352+09:00",
+ "updated": "2026-12-31T20:08:45.655292+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -536,46 +536,6 @@
    ]
   },
   {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "10시간 자도 여전히 피곤하다면?…수면무호흡증·우울증· 비타민 부족 의...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634398",
-     "t": "2026-12-31T08:28:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "자꾸 깜빡하는 기억력 저하, 나이 탓일까…우울증·수면 부족·먹는 약도...",
-     "link": "https://www.kukinews.com/article/view/kuk202612300242?mtm_campaign=naver",
-     "t": "2026-12-30T23:40:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "평일 잠 부족했다면 주말엔 1~2시간 더…우울증 위험 25% 낮아",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=103212",
-     "t": "2026-12-29T18:50:00+09:00",
-     "by": "k-health.com"
-    },
-    {
-     "title": "“부모의 심한 우울증, 자녀 치매 위험 높인다”",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901727.html",
-     "t": "2026-12-29T16:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "두돌 전까지 '이것' 덜 먹었더니…수십년 뒤 우울증 위험 21%↓ [매일비...",
-     "link": "https://www.imaeil.com/page/view/2026122615104833907",
-     "t": "2026-12-28T19:26:00+09:00",
-     "by": "imaeil.com"
-    }
-   ]
-  },
-  {
    "name": "치매",
    "kind": "질환·증상",
    "count": 5,
@@ -618,40 +578,6 @@
    ]
   },
   {
-   "name": "골다공증",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "골절 위험 큰 '골다공증', 겨울철 낙상에 더 주의해야",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=146152",
-     "t": "2026-12-30T12:52:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "\"골다공증 위험 가른 요소는?\"... 초경 늦고 폐경 빠른 여성, 골다공증 ...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72130",
-     "t": "2026-12-30T07:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "골다공증, 평생 내 뼈를 지키는 치료와 관리법 / 서울아산병원 내분비내...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98699",
-     "t": "2026-12-29T12:14:00+09:00",
-     "by": "aftertherain.kr"
-    },
-    {
-     "title": "\"골다공증 있는데, 운동 해도 될까?\"… 물리치료사가 알려주는 안전한 운...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72041",
-     "t": "2026-12-28T20:00:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 4,
@@ -682,6 +608,68 @@
      "link": "https://www.youthdaily.co.kr/news/article.html?no=231757",
      "t": "2026-12-29T09:42:00+09:00",
      "by": "youthdaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "10시간 자도 여전히 피곤하다면?…수면무호흡증·우울증· 비타민 부족 의...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634398",
+     "t": "2026-12-31T08:28:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "자꾸 깜빡하는 기억력 저하, 나이 탓일까…우울증·수면 부족·먹는 약도...",
+     "link": "https://www.kukinews.com/article/view/kuk202612300242?mtm_campaign=naver",
+     "t": "2026-12-30T23:40:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "평일 잠 부족했다면 주말엔 1~2시간 더…우울증 위험 25% 낮아",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=103212",
+     "t": "2026-12-29T18:50:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "“부모의 심한 우울증, 자녀 치매 위험 높인다”",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901727.html",
+     "t": "2026-12-29T16:01:00+09:00",
+     "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "골다공증",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "골절 위험 큰 '골다공증', 겨울철 낙상에 더 주의해야",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=146152",
+     "t": "2026-12-30T12:52:00+09:00",
+     "by": "medisobizanews.com"
+    },
+    {
+     "title": "\"골다공증 위험 가른 요소는?\"... 초경 늦고 폐경 빠른 여성, 골다공증 ...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72130",
+     "t": "2026-12-30T07:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "골다공증, 평생 내 뼈를 지키는 치료와 관리법 / 서울아산병원 내분비내...",
+     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98699",
+     "t": "2026-12-29T12:14:00+09:00",
+     "by": "aftertherain.kr"
     }
    ]
   },

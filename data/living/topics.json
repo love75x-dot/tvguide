@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T19:08:40.087352+09:00",
+ "updated": "2026-12-31T20:08:45.655292+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 69,
+   "count": 68,
    "angles": [
     "주의",
     "절약",
@@ -84,12 +84,18 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 27,
+   "count": 28,
    "angles": [
     "절약",
     "주의"
    ],
    "items": [
+    {
+     "title": "AI로 ‘누전위험· 전기요금 등 전기안전 정보’ 한눈에…전기안전공사...",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026123120001180605",
+     "t": "2026-12-31T20:09:00+09:00",
+     "by": "busan.com"
+    },
     {
      "title": "\" 전기요금 아껴 건물 살 기세\"…소화전함 열었더니 '충전 100%'",
      "link": "https://news.jtbc.co.kr/article/NB12335651?influxDiv=NAVER",
@@ -110,12 +116,6 @@
     },
     {
      "title": "전기요금 미납액이 1억7600만원? 강원 춘천 호텔서 무슨 일이",
-     "link": "https://www.hankyung.com/article/2026123021967",
-     "t": "2026-12-30T21:14:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "전기요금 미납액이 1억7600만원?…춘천 호텔서 무슨 일이",
      "link": "https://www.hankyung.com/article/2026123021967",
      "t": "2026-12-30T21:14:00+09:00",
      "by": "hankyung.com"
@@ -564,29 +564,6 @@
    ]
   },
   {
-   "name": "먼지",
-   "kind": "청소·세탁",
-   "count": 2,
-   "angles": [
-    "방법",
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "커튼 주름 안쪽 먼지, 펼쳐 약하게 털고 청소기로 마무리",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=434045",
-     "t": "2026-12-31T01:10:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "[위키 꿀팁 ] 냉장고 뒤 세정제 분무는 위험, ' 청소 기' 노즐로 마른 먼지...",
-     "link": "https://www.wikitree.co.kr/articles/1187078",
-     "t": "2026-12-28T19:12:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
    "name": "건조기",
    "kind": "청소·세탁",
    "count": 1,
@@ -641,6 +618,20 @@
      "link": "https://kpenews.com/View.aspx?No=4379030",
      "t": "2026-12-29T19:12:00+09:00",
      "by": "kpenews.com"
+    }
+   ]
+  },
+  {
+   "name": "먼지",
+   "kind": "청소·세탁",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "커튼 주름 안쪽 먼지, 펼쳐 약하게 털고 청소기로 마무리",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=434045",
+     "t": "2026-12-31T01:10:00+09:00",
+     "by": "vegannews.co.kr"
     }
    ]
   },

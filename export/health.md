@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-31 19:08 (한국 시간)
+갱신: 2026-12-31 20:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 44건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용, 효능
 - **독감** (질환·증상, 기사 40건) · 많이 다룬 방향: 효능, 부작용
@@ -14,10 +14,14 @@
 - **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법, 부작용
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **대장암** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
-- **우울증** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **염증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- "술은 어른에게 배워라?"… 부모 허락에 술 맛본 아이, '몰래 음주' 위험... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72058
+- 농 식품 부, 우리 농산물이 기능 성 제품 되기까지 '전 주기 지원' (ikpnews.net) http://www.ikpnews.net/news/articleView.html?idxno=72425
+- 심혈관질환 위험 30% 이상 낮추려면…하루 80~87분 운동해야 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634581
+- 전주시, 내년 2월까지 한랭 질환 감시체계 운영 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753238&ref=A
 - [건강꿀팁] 겨울철 실내 적정 온도와 습도, 한랭 질환 증상과 대처법 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188128
 - 새해 운동 의욕만 앞섰다간⋯소변이 콜라색으로 변한다고? (kormedi.com) https://kormedi.com/?p=2934780
 - 아침에 사과, 생선 함께 먹었더니…염증, 체중에 어떤 변화가? (kormedi.com) https://kormedi.com/?p=2934589
@@ -44,7 +48,3 @@
 - 투어스 지훈, 독감 여파로 'MBC 가요대제전' 생방송 불참 [공식] (starnewskorea.com) https://www.starnewskorea.com/music/2026/12/31/2026123117092817274
 - 영주시보건소, 농한기 맞아 '건강100세 행복대학' 운영 (eroun.net) https://www.eroun.net/news/articleView.html?idxno=101194
 - 함께 자면 더 뒤척인다는데… 뇌파 재보니 ‘렘수면 10％↑’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101376.html
-- 실험종료 비글에 건강 선물…녹십자수의약품 2년째 후원 (news1.kr) https://www.news1.kr/industry/general-industry/6404817
-- 영암군 드림스타트, 아동 113명 대상 소방안전·응급처치 교육… 소방키... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=159338
-- 투어스 지훈, A형 독감 여파로 결국 '2026 MBC 가요대제전' 불참 (news1.kr) https://www.news1.kr/entertain/celebrity-topic/6404830
-- 투어스 지훈, A형 독감 여파 생방송 결국 '불참' (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3798018

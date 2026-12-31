@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T18:11:02.138730+09:00",
+ "updated": "2026-12-31T19:08:40.087352+09:00",
  "car": [
   {
    "name": "LG전자",
-   "count": 55,
+   "count": 50,
    "items": [
     {
      "title": "LG전자, CES 2027서 AI 전장 솔루션 공개… 차량용 SW 사업 강화",
@@ -39,8 +39,20 @@
   },
   {
    "name": "트럼프",
-   "count": 30,
+   "count": 31,
    "items": [
+    {
+     "title": "트럼프, '中 자동차 미 판매 금지법' 서명…정련 구리에 15% 관세(종합)",
+     "link": "https://www.newsis.com/view/NISX20261231_0003931881",
+     "t": "2026-12-31T19:10:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "트럼프, 2042년까지 중국차 美 판매 금지‥중국 \"보호무역\" 반발",
+     "link": "https://imnews.imbc.com/news/2026/world/article/10004524_36925.html",
+     "t": "2026-12-31T18:25:00+09:00",
+     "by": "imnews.imbc.com"
+    },
     {
      "title": "트럼프, 중국차 美판매 금지법 서명…中 \"시장경제 위배\" 반발",
      "link": "https://www.ikbc.co.kr/article/view/kbc202612310068",
@@ -58,18 +70,6 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=856535",
      "t": "2026-12-31T16:56:00+09:00",
      "by": "jemin.com"
-    },
-    {
-     "title": "중국차 미국 시장서 2042년까지 퇴출…트럼프, 판매 금지법 서명",
-     "link": "https://www.joongang.co.kr/article/25492494",
-     "t": "2026-12-31T16:40:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "중국산 자동차 , 미국 못 간다…트럼프, 관련 법안 서명",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918562&plink=ORI&cooper=NAVER",
-     "t": "2026-12-31T16:37:00+09:00",
-     "by": "sbs.co.kr"
     }
    ]
   },
@@ -147,8 +147,14 @@
   },
   {
    "name": "전기차",
-   "count": 17,
+   "count": 18,
    "items": [
+    {
+     "title": "새해 전기차 가격, 5천만원이 가른다",
+     "link": "https://biz.sbs.co.kr/article_hub/20000356196?division=NAVER",
+     "t": "2026-12-31T18:28:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
     {
      "title": "[아듀 2026년] 美 관세·中 전기차 공세…대전환 기로에 섰던 K-자동차",
      "link": "https://www.ajunews.com/view/20261231153738027",
@@ -172,12 +178,6 @@
      "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=149129",
      "t": "2026-12-31T12:32:00+09:00",
      "by": "opinionnews.co.kr"
-    },
-    {
-     "title": "전기차 호황 때 손잡았는데…북미서 홀로서기 나선 K배터리 3사",
-     "link": "https://www.dailian.co.kr/news/view/1734408/?sc=Naver",
-     "t": "2026-12-31T12:03:00+09:00",
-     "by": "dailian.co.kr"
     }
    ]
   },
@@ -324,30 +324,6 @@
      "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030780",
      "t": "2026-12-30T16:18:00+09:00",
      "by": "cnbnews.com"
-    }
-   ]
-  },
-  {
-   "name": "오토바 운전자",
-   "count": 3,
-   "items": [
-    {
-     "title": "무단횡단 사고로 보행자 사망? 오토바이 운전자, 전방주시 소홀 증명 안...",
-     "link": "https://lawtalknews.co.kr/article/4H21616H0ZDW",
-     "t": "2026-12-30T16:08:00+09:00",
-     "by": "lawtalknews.co.kr"
-    },
-    {
-     "title": "도로 경계석 들이받고 안전펜스에 '쾅'…부산서 60대 오토바이 운전자 ...",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=135582",
-     "t": "2026-12-29T18:48:00+09:00",
-     "by": "pennmike.com"
-    },
-    {
-     "title": "무단횡단 70대 친 오토바이 운전자, 항소심도 무죄 [자막뉴스]",
-     "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000566642",
-     "t": "2026-12-29T18:42:00+09:00",
-     "by": "ichannela.com"
     }
    ]
   },

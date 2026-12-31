@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-31T18:11:02.138730+09:00",
+ "updated": "2026-12-31T19:08:40.087352+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 68,
+   "count": 69,
    "angles": [
     "주의",
     "절약",
     "방법"
    ],
    "items": [
+    {
+     "title": "반려조 날아다니는 겨울 실내, 난방 기 접촉 주의",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=434623",
+     "t": "2026-12-31T18:54:00+09:00",
+     "by": "vegannews.co.kr"
+    },
     {
      "title": "난방 한 방, 이불 아래가 축축하다면…매트리스 통풍부터",
      "link": "https://www.vegannews.co.kr/news/article.html?no=434565",
@@ -34,12 +40,6 @@
      "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2459338",
      "t": "2026-12-31T13:12:00+09:00",
      "by": "ccdailynews.com"
-    },
-    {
-     "title": "서민 난방 부담 던다..SK가스·E1, 1월 LPG 가격 동결",
-     "link": "https://kpenews.com/View.aspx?No=4381703",
-     "t": "2026-12-31T12:08:00+09:00",
-     "by": "kpenews.com"
     }
    ]
   },
@@ -49,6 +49,12 @@
    "count": 36,
    "angles": [],
    "items": [
+    {
+     "title": "중문농협희망드림봉사단, 김장 김치 10박스 기탁",
+     "link": "https://www.newsjeju.net/news/articleView.html?idxno=430611",
+     "t": "2026-12-31T18:56:00+09:00",
+     "by": "newsjeju.net"
+    },
     {
      "title": "동아대 태권도학과 스승·제자 30여 명, 취약계층 위한 김장 나눔",
      "link": "https://news.unn.net/news/articleView.html?idxno=603523",
@@ -72,12 +78,6 @@
      "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096206",
      "t": "2026-12-31T13:06:00+09:00",
      "by": "kyongbuk.co.kr"
-    },
-    {
-     "title": "대한노인회 충북 진천군지회 노인봉사단, 김장 김치 후원받아 독거노인...",
-     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215536",
-     "t": "2026-12-31T11:34:00+09:00",
-     "by": "100ssd.co.kr"
     }
    ]
   },
@@ -242,9 +242,50 @@
    ]
   },
   {
+   "name": "동파",
+   "kind": "계절 살림",
+   "count": 7,
+   "angles": [
+    "방법",
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "밤새 수도꼭지 얼마나 틀어놔야 할까…우리집 동파 예 방법",
+     "link": "https://www.nongmin.com/article/20261231500323",
+     "t": "2026-12-31T19:00:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "부천시, 수도계량기 동파 예방 대책 가동…24시간 대응체계 운영",
+     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=727294",
+     "t": "2026-12-31T11:12:00+09:00",
+     "by": "newstown.co.kr"
+    },
+    {
+     "title": "[오늘(31일) 날씨] 올해 마지막 퇴근길 '눈' 온다… 동파 대비 필요",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1735499",
+     "t": "2026-12-31T08:24:00+09:00",
+     "by": "ebn.co.kr"
+    },
+    {
+     "title": "출근길 복도가 ‘물바다’…한파에 수도·계량기 동파 '비상'",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03476806645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-30T12:47:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "\"수도시설 동파 땐 강릉시에 신고하세요\" 겨울철 피해 예방 ·시민 불편...",
+     "link": "https://www.kado.net/news/articleView.html?idxno=2094510",
+     "t": "2026-12-30T00:05:00+09:00",
+     "by": "kado.net"
+    }
+   ]
+  },
+  {
    "name": "가습기",
    "kind": "계절 살림",
-   "count": 6,
+   "count": 5,
    "angles": [
     "주의"
    ],
@@ -278,46 +319,6 @@
      "link": "https://www.chosun.com/economy/tech_it/2026/12/29/VDBR75CILNBV3BWU27WG22XUOU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "t": "2026-12-29T00:34:00+09:00",
      "by": "chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "동파",
-   "kind": "계절 살림",
-   "count": 6,
-   "angles": [
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "부천시, 수도계량기 동파 예방 대책 가동…24시간 대응체계 운영",
-     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=727294",
-     "t": "2026-12-31T11:12:00+09:00",
-     "by": "newstown.co.kr"
-    },
-    {
-     "title": "[오늘(31일) 날씨] 올해 마지막 퇴근길 '눈' 온다… 동파 대비 필요",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1735499",
-     "t": "2026-12-31T08:24:00+09:00",
-     "by": "ebn.co.kr"
-    },
-    {
-     "title": "출근길 복도가 ‘물바다’…한파에 수도·계량기 동파 '비상'",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03476806645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-30T12:47:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "\"수도시설 동파 땐 강릉시에 신고하세요\" 겨울철 피해 예방 ·시민 불편...",
-     "link": "https://www.kado.net/news/articleView.html?idxno=2094510",
-     "t": "2026-12-30T00:05:00+09:00",
-     "by": "kado.net"
-    },
-    {
-     "title": "강릉시, 겨울철 수도계량기 동파 예방 수칙 집중 홍보",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509608",
-     "t": "2026-12-29T15:45:00+09:00",
-     "by": "enewstoday.co.kr"
     }
    ]
   },

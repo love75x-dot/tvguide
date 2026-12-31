@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-31T18:11:02.138730+09:00",
- "ended": [],
+ "updated": "2026-12-31T19:08:40.087352+09:00",
+ "ended": [
+  "6시 내고향",
+  "오늘N"
+ ],
  "articles": [
+  {
+   "title": "아이유, '굿 걸 레시피 ' 댄스 챌린지 '좋아요' 50만회",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16315258",
+   "t": "2026-12-31T18:58:00+09:00",
+   "show": null,
+   "by": "topstarnews.net"
+  },
   {
    "title": "배우 차승원의 '1등 레시피 ' 우리집 식탁으로",
    "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309846",
@@ -31,6 +41,34 @@
    "by": "newsclaim.co.kr"
   },
   {
+   "title": "오늘N 맛집 소개, 40년 손맛 반찬과 연탄 고추장불고기 보리밥상…주요...",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640145",
+   "t": "2026-12-30T18:00:00+09:00",
+   "show": "오늘N",
+   "by": "cbci.co.kr"
+  },
+  {
+   "title": "' 오늘N ' 우리동네 반찬장인, 전라도식 애호박찌개와 봄동 물김치",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=574370",
+   "t": "2026-12-30T17:42:00+09:00",
+   "show": "오늘N",
+   "by": "joongangenews.com"
+  },
+  {
+   "title": "' 오늘N ' 밥 잘 주는 민박집, 엄마와 요리 사 아들이 차려주는 주문도 섬...",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=574373",
+   "t": "2026-12-30T17:42:00+09:00",
+   "show": "오늘N",
+   "by": "joongangenews.com"
+  },
+  {
+   "title": "' 오늘N ' 맛집 어디? 용인 20종 반찬 무한리필 보리밥",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16313837",
+   "t": "2026-12-30T17:06:00+09:00",
+   "show": "오늘N",
+   "by": "topstarnews.net"
+  },
+  {
    "title": "KBS 가요심의서 아이유 '굿 걸 레시피 ' 부적격…신보 12곡 중 11곡은 적격",
    "link": "https://www.jemin.com/news/articleView.html?idxno=856237",
    "t": "2026-12-30T11:50:00+09:00",
@@ -45,11 +83,25 @@
    "by": "ajunews.com"
   },
   {
+   "title": "' 6시 내고향 ' 경기 여주 가지 농가, 다양한 요리 에 활용되는 건강 먹거...",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=574100",
+   "t": "2026-12-29T16:58:00+09:00",
+   "show": "6시 내고향",
+   "by": "joongangenews.com"
+  },
+  {
    "title": "'신인감독 김연경2'·'유퀴즈'·'흑백 요리 사2', 2026년 채널별 화제성 대...",
    "link": "https://www.slist.kr/news/articleView.html?idxno=793410",
    "t": "2026-12-29T16:42:00+09:00",
    "show": "흑백요리사",
    "by": "slist.kr"
+  },
+  {
+   "title": "' 오늘N ' 한상 잘 차렸습니다, 어머니의 손맛을 이어가는 통일촌 요리 고...",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=574053",
+   "t": "2026-12-29T15:26:00+09:00",
+   "show": "오늘N",
+   "by": "joongangenews.com"
   },
   {
    "title": "아이유의 파격 변신, '굿 걸 레시피 ' 뮤직비디오 티저 공개",
@@ -66,5 +118,26 @@
    "by": "ajunews.com"
   }
  ],
- "dishes": []
+ "dishes": [
+  {
+   "name": "물김치",
+   "count": 1,
+   "shows": [
+    "오늘N"
+   ],
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=574370",
+   "title": "' 오늘N ' 우리동네 반찬장인, 전라도식 애호박찌개와 봄동 물김치",
+   "t": "2026-12-30T17:42:00+09:00"
+  },
+  {
+   "name": "고추장불고기",
+   "count": 1,
+   "shows": [
+    "오늘N"
+   ],
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640145",
+   "title": "오늘N 맛집 소개, 40년 손맛 반찬과 연탄 고추장불고기 보리밥상…주요...",
+   "t": "2026-12-30T18:00:00+09:00"
+  }
+ ]
 }

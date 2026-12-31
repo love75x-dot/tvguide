@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2027-01-01 06:10 (한국 시간)
+갱신: 2027-01-01 07:08 (한국 시간)
 ## 지금 뜨는 요리
 - **재차** (흑백요리사)
 
@@ -13,4 +13,3 @@
 - "남은 밥, 볶지 말고 구워보세요"…해외서 난리 난 레시피 (ajunews.com) https://www.ajunews.com/view/20261229165223660
 - '신인감독 김연경2'·'유퀴즈'·'흑백 요리 사2', 2026년 채널별 화제성 대... (slist.kr) https://www.slist.kr/news/articleView.html?idxno=793410
 - 아이유의 파격 변신, '굿 걸 레시피 ' 뮤직비디오 티저 공개 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16312717
-- 감자 으깨 프라이팬에 구웠더니…9700만뷰 터진 '마법의 레시피 ' (ajunews.com) https://www.ajunews.com/view/20261228173950880

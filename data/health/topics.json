@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:10:50.349642+09:00",
+ "updated": "2027-01-01T07:08:39.358459+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -171,6 +171,46 @@
    ]
   },
   {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 14,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "단백질 높은 견과류 7가지... \"땅콩 대신 뭘 먹을까?\"",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71994",
+     "t": "2027-01-01T07:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "[사이테크+] 설탕보다 10만배 달콤한 단백질 타우마틴은 어떻게 단맛을...",
+     "link": "https://www.yna.co.kr/view/AKR20261230128400009?input=1195m",
+     "t": "2027-01-01T01:00:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "아미코젠, 독자 단백질 기술로 제약용 특수효소 등 생산… 세계특허 잇...",
+     "link": "https://www.hankookilbo.com/news/article/A2026123114190003493?did=NA",
+     "t": "2026-12-31T15:21:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
+     "title": "'육류,비만 원인 아니다'...'탄수화물·단백질·지방' 균형 식단은?",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=13&nid=337282",
+     "t": "2026-12-31T10:30:00+09:00",
+     "by": "yakup.com"
+    },
+    {
+     "title": "2027년 기능성 식품 키워드는 '단백질+장 건강'",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552325",
+     "t": "2026-12-31T05:52:00+09:00",
+     "by": "kpanews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 14,
@@ -207,46 +247,6 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=03119286645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-31T15:20:00+09:00",
      "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 13,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "[사이테크+] 설탕보다 10만배 달콤한 단백질 타우마틴은 어떻게 단맛을...",
-     "link": "https://www.yna.co.kr/view/AKR20261230128400009?input=1195m",
-     "t": "2027-01-01T01:00:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "아미코젠, 독자 단백질 기술로 제약용 특수효소 등 생산… 세계특허 잇...",
-     "link": "https://www.hankookilbo.com/news/article/A2026123114190003493?did=NA",
-     "t": "2026-12-31T15:21:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "'육류,비만 원인 아니다'...'탄수화물·단백질·지방' 균형 식단은?",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=13&nid=337282",
-     "t": "2026-12-31T10:30:00+09:00",
-     "by": "yakup.com"
-    },
-    {
-     "title": "2027년 기능성 식품 키워드는 '단백질+장 건강'",
-     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552325",
-     "t": "2026-12-31T05:52:00+09:00",
-     "by": "kpanews.co.kr"
-    },
-    {
-     "title": "똑같이 5㎏ 뺐는데 단백질 손실은 2배… 다이어트 '이렇게' 하지 마세요",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61076",
-     "t": "2026-12-30T23:08:00+09:00",
-     "by": "weekly.chosun.com"
     }
    ]
   },
@@ -812,6 +812,26 @@
    ]
   },
   {
+   "name": "땅콩",
+   "kind": "식품·제철",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "단백질 높은 견과류 7가지... \"땅콩 대신 뭘 먹을까?\"",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71994",
+     "t": "2027-01-01T07:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "피칸 vs 땅콩, 심장과 콜레스테롤엔 뭐가 더 좋을까?",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582747&class=27&grp=",
+     "t": "2026-12-29T09:54:00+09:00",
+     "by": "joseilbo.com"
+    }
+   ]
+  },
+  {
    "name": "면역력",
    "kind": "질환·증상",
    "count": 2,
@@ -922,20 +942,6 @@
      "link": "https://kormedi.com/?p=2934258",
      "t": "2026-12-31T09:06:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "김치",
-   "kind": "식품·제철",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "\"김치에 설탕 넣는 건 좋은 방법 아냐\"… 조우종도 \"작품이다\" 감탄한 이...",
-     "link": "https://mhnse.com/news/articleView.html?idxno=1757028",
-     "t": "2026-12-29T20:42:00+09:00",
-     "by": "mhnse.com"
     }
    ]
   }

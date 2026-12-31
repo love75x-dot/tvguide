@@ -1,12 +1,12 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-01 06:10 (한국 시간)
+갱신: 2027-01-01 07:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 48건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **독감** (질환·증상, 기사 40건) · 많이 다룬 방향: 효능, 부작용
 - **당뇨** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 부작용, 효능, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
+- **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 먹는 법
 - **수면** (운동·생활, 기사 14건) · 많이 다룬 방향: 먹는 법
-- **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법
 - **고혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 먹는 법, 부작용
 - **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 효능
 - **요가** (운동·생활, 기사 10건) · 많이 다룬 방향: 에 좋은
@@ -18,6 +18,14 @@
 - **염증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 식물성 식단, 가공 수준보다 식품 구성 살펴야 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434820
+- 유세윤도 “암으로 갈 뻔, 최근에 제거했다”…50대 남성 암 발생 1위 ‘... (sedaily.com) https://www.sedaily.com/article/20133361?ref=naver
+- 단백질 높은 견과류 7가지... "땅콩 대신 뭘 먹을까?" (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71994
+- 교원 빨간펜, 온 가족 위한 영양 쉐이크 '에브리 채움' 선봬 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=157070
+- 대한민국 오미자의 메카 문경…가공식품·음료·식품산업으로 세계화 나... (imaeil.com) https://www.imaeil.com/page/view/2026122417144760116
+- [건강 칼럼] 겨울철 기침·가래·숨참, 만성 호흡기질환 악화 신호일 수... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01636726648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 한 살 더 먹는 떡국, 혈당까지 올라가지 않으려면 (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34424
+- 또래보다 유독 기력 떨어진다면? 노화 아닌 '노쇠' 의심해야 (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34457
 - 새해 '역노화' NMN 매일 먹었다면 이미 늦었다…15개 실험이 뒤집었다 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856651
 - 새해 건강 목록에 ‘청력검사’를 넣어야 하는 이유… 난청과 치매의 연... (kukinews.com) https://www.kukinews.com/article/view/kuk202612310172?mtm_campaign=naver
 - [칼럼] 2027년, 인크레틴 기반 치료의 새로운 지평 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309402
@@ -40,11 +48,3 @@
 - 기미부터 만성노화까지... 새해 더마 화장품 경쟁 '후끈' [최기자의 화장... (meconomynews.com) https://www.meconomynews.com/news/articleView.html?idxno=205396
 - 새해 운동 의욕이 근육 손상 부른다… '횡문근융해증' 유발할 수도 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217760
 - 새해 전립선 위해 쏘팔메토 매일 먹었다면 이미 늦었다…27개 연구 가 뒤... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856595
-- 유산소·근력운동 모두 하는 사람, 주관적 업무능력 높아 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103267
-- 스마트워치 수면 측정 정확할까? 애플워치 등 8종 비교해보니 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72212
-- 심뇌혈관·당뇨 사망 줄었는데 알츠하이머 사망은 증가··· 인지건강 관... (khan.co.kr) https://www.khan.co.kr/article/202612312115001
-- '초록우산·플레이브 손잡았다'…남자 고교생 HPV 예방 접종 지원 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=247712
-- 전이성 대장암 신약에 건보 적용…‘약값 걱정’ 2000명, 한시름 놨다 (khan.co.kr) https://www.khan.co.kr/article/202612312015015
-- "술은 어른에게 배워라?"… 부모 허락에 술 맛본 아이, '몰래 음주' 위험... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72058
-- 농 식품 부, 우리 농산물이 기능 성 제품 되기까지 '전 주기 지원' (ikpnews.net) http://www.ikpnews.net/news/articleView.html?idxno=72425
-- 심혈관질환 위험 30% 이상 낮추려면…하루 80~87분 운동해야 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634581

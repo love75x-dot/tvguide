@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2027-01-01 06:10 (한국 시간)
+갱신: 2027-01-01 07:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 66건) · 많이 다룬 방향: 주의, 절약, 방법
 - **김장** (계절 살림, 기사 34건)
@@ -14,8 +14,8 @@
 - **난방비** (생활비·절약, 기사 3건)
 - **생활비** (생활비·절약, 기사 3건)
 - **이사** (정리·수납, 기사 3건)
+- **정리** (정리·수납, 기사 3건) · 많이 다룬 방향: 방법
 - **곰팡이** (청소·세탁, 기사 2건) · 많이 다룬 방향: 방법
-- **다이소** (주방·생활용품, 기사 2건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **기저귀** (출산·육아) 클릭 ▲200% · 블로그 후기 1379361
@@ -33,6 +33,10 @@
 - 할인행사: 십일절, 블프, 넾다세일
 
 ## 최근 리빙 소식
+- 차석호 함안군수 "재정 비상 상황…선택과 집중으로 재정비 중" (news1.kr) https://www.news1.kr/local/busan-gyeongnam/6403240
+- [사설] 원칙 지키는 에너지정책으로 미래에 대비하자 (e2news.com) http://www.e2news.com/news/articleView.html?idxno=337712
+- '2027 K-에너지 리부트'…수출 1조 달러 너머, 전력이 경쟁력이다 (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376615
+- 새해 첫날부터 청소하고 싶어진다면 '5분 정리 '부터 (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34423
 - 신춘문예-소설 [2027 신년특집] (segye.com) https://www.segye.com/newsView/20261215520100?OutUrl=naver
 - "밥하고 빨래하던 시대는 끝?"⋯LG가 그리는 '가사노동 해방'의 미래[르... (inews24.com) http://www.inews24.com/view/9994116
 - "서울 신축을 이 가격에?"…연봉 1억4000만원 부부도 기회 [집 나와라 뚝... (fnnews.com) https://www.fnnews.com/news/202612311425027333
@@ -49,7 +53,3 @@
 - 영종구, 도시가스 미공급 지역 가구에 난방 비 지원 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3798201
 - 내년 6.5만가구 갱신계약 만료…서울시 “전월세 안정 총력” (mk.co.kr) https://www.mk.co.kr/article/12247451
 - AI로 ‘누전위험· 전기요금 등 전기안전 정보’ 한눈에…전기안전공사... (busan.com) https://www.busan.com/view/busan/view.php?code=2026123120001180605
-- 서울 전셋값 100주째 상승… 재건축 이사철 분산한다 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2037426
-- 겨울철 화목보일러 화재 잇따라…“과열·불티 조심” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753334&ref=A
-- [건강꿀팁] 겨울 철 실내 적정 온도와 습도, 한랭질환 증상과 대처법 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188128
-- 재생에너지 계약시장, 발전원별 입찰 상한가격 산정 추진 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434628

@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2027-01-01 06:10 (한국 시간)
+갱신: 2027-01-01 07:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 3곳)
-   - [신년사]임오경 의원, 새해 '민생경제 회복'·광명 광역 교통망 확충 총... https://www.etnews.com/20270101000017
-   - [신년사] 구재용 서해구청장 "재정 정상화·교통망 확충 총력" https://www.wikitree.co.kr/articles/1188095
-   - [2027 신년기획] 박종혁 인천시의회 의장, 광역 철도 망·미래산업 지원으... https://www.ekn.kr/web/view.php?key=20270101029560358
-2. **부동산 호재** (언론사 6곳)
-   - 안병윤 예천군수 " 신도시 ·원도심 상생 성장으로 도약"[신년사] https://www.newsis.com/view/NISX20261231_0003931889
-   - “아직 보상도 안 끝났는데”…LH ‘내년 착공’ 가능할까 https://www.ekn.kr/web/view.php?key=20261231024029730
+1. **도로·교통·철도 호재** (언론사 7곳)
+   - KTX 개통 이후 아파트값 40%대 상승…지방 중소도시 교통망 효과는 https://www.dailian.co.kr/news/view/1733981/?sc=Naver
+   - [2027 신년사] 김한종 장성군수, 철도 망 확충 핵심 과제로… 새해 예산 ... https://www.newscj.com/news/articleView.html?idxno=3462131
+   - [2027 신년사] 이우천 군포시의회 의장 "선교통 후입주 원칙 점검… 시민... https://www.newscj.com/news/articleView.html?idxno=3461200
+2. **부동산 호재** (언론사 4곳)
+   - [2027 신년사] 유병욱 시흥도시공사 사장, 월곶 역세권 개발 로 미래 성장... https://www.newscj.com/news/articleView.html?idxno=3462486
    - [신년사]성용순 대전 동구의회 의장 "새해 공공기관 유치·대전 역세권 ... https://www.news1.kr/local/daejeon-chungnam/6404434
+   - 센텀시티·동래 생활권 품은 입지… 대규모 산단 개발 호재 도 https://www.fnnews.com/news/202612291855426143
 3. **정책브리핑** (언론사 3곳)
    - 종합병원·의원 심층진료, 중환자실 재활치료 등 환자에게 필요한 의료서비스 강화 추진 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796098&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=
    - 새 수술·골절 환자 도수치료 연 최대 48회 인정…내년 1월부터 https://www.korea.kr/news/policyNewsView.do?newsId=148979054&call_from=naver_news
    - 66세 이상 의료 급여 수급권자 건강검진 확대…건보 가입자와 동일 https://www.korea.kr/news/policyNewsView.do?newsId=148979041&call_from=naver_news
-4. **월급·생활 속 경제** (언론사 24곳)
-   - 정은경 “2027년 153조원 투입…아동기본수당·간병 급여 화 시범사업 본... https://biz.heraldcorp.com/article/10985834?ref=naver
-   - 한 평에 1억원… 월급 32% 오를 때 서울 분양가 138% 뛰었다 https://www.news1.kr/realestate/general/6404562
-   - 새해 미국인들 "물가 안정·평화"...트럼프는 '미국 우선주의' https://www.ytn.co.kr/_ln/0104_202701010604090926
-5. **새해** (언론사 33곳)
-   - 새해 은행 대출 문턱 낮아진다 https://www.econovill.com/news/articleView.html?idxno=763125
-   - [정책 이슈 알려줘] 퀵기사·캐디 오르고 학습지 교사 내렸다…새해 달... https://www.segye.com/newsView/20261231513440?OutUrl=naver
-   - 청년 50만명 AI 이용권, 결혼하면 100만원…새해 달라지는 혜택은 [서울... https://www.kukinews.com/article/view/kuk202612310098?mtm_campaign=naver
-6. **성장** (언론사 25곳)
-   - [5대 금융회장 전망] ⑥ "올해도 순익 성장…배당·자사주 소각 확대" https://www.yna.co.kr/view/AKR20261231164400002?input=1195m
-   - [5대 금융회장 전망] ① "4% 성장, AI 투자에 달렸다…코스피 최고 9,000대... https://www.yna.co.kr/view/AKR20261231112600002?input=1195m
-   - [2027 대전환-경제] 반도체 빼면 1%대…4% 성장이 놓친 '민생 청구서' https://www.newsworks.co.kr/news/articleView.html?idxno=908279
-7. **신년사** (언론사 16곳)
-   - 구자열 원주시장 신년사 "반값 정책으로 생활비 경감"…AI혁신과·서울사... https://www.nocutnews.co.kr/news/6628942?utm_source=naver&utm_medium=article&utm_campaign=20270101060050
-   - 李대통령 신년사 “양극화는 재난…민생역전 새 역사 쓰겠다” https://www.joongang.co.kr/article/25492616
-   - 2027년 건강보험심사평가원장 신년사 https://www.pharmnews.com/news/articleView.html?idxno=309390
-8. **시대** (언론사 16곳)
-   - '가평~원주' 28분 시대..리조트·전원주택·물류센터 지각변동 https://realty.chosun.com/site/data/html_dir/2026/12/30/2026123002854.html
-   - [칼럼] 난청 15억 명 시대, 세계는 어떻게 대응하나…한국이 서 있는 자... https://www.asiatoday.co.kr/kn/view.php?key=20261231010012340
-   - 재생에너지 20년 장기계약 시대, 발전사업자는 수익 안정성·정부는 발... https://www.businesspost.co.kr/BP?command=article_view&num=455590
-9. **민생** (언론사 16곳)
+4. **월급·생활 속 경제** (언론사 29곳)
+   - [새해 달라지는 것] 혼인지원금 100만원 신설…지역의사 490명 선발 https://www.nongmin.com/article/20261230500419
+   - 서기원은 회사통장, 김정남은 월급 통장, 강성묵은 수출대금: KB·신한·하... https://www.huffingtonpost.kr/article/263411
+   - 구미시, 새해부터 기간제근로자 공정수당·적정임금 시행 https://www.news1.kr/local/daegu-gyeongbuk/6403148
+5. **새해** (언론사 34곳)
+   - 232조원 던지더니 매도세 '주춤'...외국인, 새해에 돌아올까 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202701010006&t=NN
+   - 오태완 의령군수 "새해 군정 화두는 '정착'…생활인구 250만명 목표" https://www.news1.kr/local/busan-gyeongnam/6404747
+   - 정미년 새해 밝았다, 보신각에 모인 2만명 새해맞이 https://www.insight.co.kr/news/588188
+6. **성장** (언론사 21곳)
+   - [신년사] 공영민 고흥군수, 미래 100년 성장 기반 구축…2027년 실행 본격... https://www.joongangenews.com/news/articleView.html?idxno=574565
+   - [2027 신년사] 유병욱 시흥도시공사 사장, 월곶 역세권 개발 로 미래 성장... https://www.newscj.com/news/articleView.html?idxno=3462486
+   - 강성진 경제학회장 "한은 4.1% 성장 전망에 깜짝…낙수효과도 의문" https://www.news1.kr/economy/trend/6405071
+7. **반도체** (언론사 18곳)
+   - 삼성·SK 800조 투자, 용인보다 86% 넓은 산단…'호남 반도체 신화' 쓴다 https://www.news1.kr/local/gwangju-jeonnam/6403547
+   - [2027 신년사] 임지락 화순군수, 반도체 배후 산업거점 육성·첨단의료복... https://www.newscj.com/news/articleView.html?idxno=3462160
+   - [2027 증시 전망] 반도체 독주 이어질까…새해 눈여겨볼 유망 업종은 https://www.goodkyung.com/news/articleView.html?idxno=294877
+8. **금리** (언론사 16곳)
+   - [2027 금융전망] 카드업계, 고 금리 장기화에 수익성 ‘비상’…올해도 ... https://www.ceoscoredaily.com/page/view/2026122916342834860
+   - [글로벌 마켓 뷰] 이란 재공격 검토에 유가·금리 급등…뉴욕증시 4거래... https://www.moneystorm.kr/news/articleView.html?idxno=10274
+   - 뉴욕 증시, 이란 공격 검토에 하락...국채 금리 , 구릿값 급등 [데일리국... https://www.sedaily.com/article/20133360?ref=naver
+9. **민생** (언론사 15곳)
+   - [2027 신년사] 차준택 부평구청장, 굴포천 2단계 복원·민생 강화 https://www.newscj.com/news/articleView.html?idxno=3462293
+   - [협치 사라진 정치]①반복되는 여야 극한 대치…민생·경제는 뒷전 https://www.newsis.com/view/NISX20261229_0003927186
    - 김장호 구미시장 "민생의 든든한 버팀목 될 것"[신년사] https://www.newsis.com/view/NISX20261231_0003931947
-   - [2027 대전환-경제] 반도체 빼면 1%대…4% 성장이 놓친 '민생 청구서' https://www.newsworks.co.kr/news/articleView.html?idxno=908279
-   - 이 대통령, 신년사서 '양극화 극복' 강조…"이제 민생 역전의 시간" http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5239348
-10. **미래** (언론사 16곳)
-   - 박완수 경남도지사 "대한민국의 미래 선도하겠다"[신년사] https://www.newsis.com/view/NISX20261231_0003931990
-   - 김원기 의정부시장 "의정부 미래 준비에 재원 집중"[신년사] https://www.newsis.com/view/NISX20261231_0003931514
-   - [신년사] 박완수 경남지사 "우주항공·피지컬AI·SMR 키워 미래 50년 준비... https://www.news1.kr/local/busan-gyeongnam/6404657
+10. **신년사** (언론사 14곳)
+   - 구자열 원주시장 신년사 "반값 정책으로 생활비 경감"…AI혁신과·서울사... https://www.nocutnews.co.kr/news/6628942?utm_source=naver&utm_medium=article&utm_campaign=20270101060050
+   - 2027년 건강보험심사평가원장 신년사 https://www.pharmnews.com/news/articleView.html?idxno=309390
+   - 홍승권 심평원장 “환자 치료 성과 중심으로 심사ㆍ평가 혁신” [신년사... https://www.etoday.co.kr/news/view/2667370
 
 ## 신청 마감 임박
 - 내년부터 부모님 모시고 살면 1인당 60만원… ‘효도수당’ 지자체 어디... (마감 2027-01-15) https://www.munhwa.com/article/11642415?ref=naver
@@ -49,33 +49,33 @@
 - 충남대·공주대 통합 ‘물 건너 갔나’…요건 미비 통합 신청 서 제출 (마감 2027-02-28) https://www.seoul.co.kr/news/society/2026/12/31/20261231500225?wlog_tag3=naver
 
 ## 최근 24시간 소식
-- 정은경 “2027년 153조원 투입…아동기본수당·간병 급여화 시범사업 본... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10985834?ref=naver
-- 롤러 코스피 에 증권사 실적도 '출렁'…올해도 순익 24% 급감 전망 (yna.co.kr) https://www.yna.co.kr/view/AKR20261231077600008?input=1195m
-- 오가노이드주, 오가노이드사이언스 9%대…토모큐브 5%대·강스템바이오... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=640521
-- 오젬픽부터 림카토까지, 2026년 건보 문턱 넘은 신약들 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=82228
-- CDMO 인허가 지원, HLB 합병서류 오류, 46호 국산 신약 경쟁… (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=82239
-- 환자를 향한 진심으로… 유방·갑상선암 수술 1만6000례 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=82101
-- [2027 신년사] 제약바이오는 혁신, 의약계는 직능 수호 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=82020
-- 中企 수출바우처 2배 늘리고 직접융자 줄이고…양극화·부처 중복은 과... (news1.kr) https://www.news1.kr/industry/sb-founded/6400205
-- "혼인하면 100만원, 지방 취업 땐 최대 1800만원"···일상이 바뀐다 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94913
-- 서울 주택 인허가·착공·분양 일제히 증가…준공은 22% 감소[코주부] (sedaily.com) https://www.sedaily.com/article/20133290?ref=naver
-- 새해 은행 대출 문턱 낮아진다 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=763125
-- 한화에어로스페이스·한국항공우주 내림…방산주서 엠앤씨솔루션만 10%... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=640520
-- 코스피 39% 빠질 때 46% 뛰었다…사이버보안 ETF '군계일학' (ebn.co.kr) https://www.ebn.co.kr/news/articleView.html?idxno=1735520
-- 타임폴리오 미국 지수 액티브 ETF, 4년 연속 지수 초과 수익 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=763124
-- 박완수 경남도지사 "대한민국의 미래 선도하겠다"[신년사] (newsis.com) https://www.newsis.com/view/NISX20261231_0003931990
-- [신년사]황인호 대전 동구청장 "2027년 실질적인 변화와 성과 만들겠다... (news1.kr) https://www.news1.kr/local/daejeon-chungnam/6404480
-- 한 평에 1억원… 월급 32% 오를 때 서울 분양가 138% 뛰었다 (news1.kr) https://www.news1.kr/realestate/general/6404562
-- 서비스업 육성·청년 일 경험 확대… 내수 온기 살린다 [2027 신년특집-韓... (segye.com) https://www.segye.com/newsView/20261215520102?OutUrl=naver
-- 작년 회사채 AAA만 '나홀로' 증가…"자금조달 다변화·특수요인 탓" (yna.co.kr) https://www.yna.co.kr/view/AKR20261231084400008?input=1195m
-- 전쟁·AI가 바꾼 돈 흐름…‘킹달러’속 존재감 키우는 ‘킹위안’ (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01548166648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 한올바이오파마ㆍ셀트리온, 유가증권시장 2026년 주가상승률 Top100 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=260291
-- 의협, 회원정보 해킹 유출 관련 경찰 고소장 접수ㆍ사고 대응 TF 가동 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=260286
-- 한파에도 보신각 1만명 운집…"올해도 무탈하길" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20270101060321FVy
-- 우판권에 엇갈린 제네릭 시장 진입, 특허 회피하고도 10.6개월 지연 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=260288
-- [정책 이슈 알려줘] 퀵기사·캐디 오르고 학습지 교사 내렸다…새해 달... (segye.com) https://www.segye.com/newsView/20261231513440?OutUrl=naver
-- 대립·폭주의 한국정치… ‘입법 교착의 벽’ 넘어라 [2027 신년특집-87체... (segye.com) https://www.segye.com/newsView/20261217520813?OutUrl=naver
-- [신년사]전문학 대전 서구청장 "구민주권·행복도시 서구 실현에 역량 ... (news1.kr) https://www.news1.kr/local/daejeon-chungnam/6404508
-- 청년 50만명 AI 이용권, 결혼하면 100만원…새해 달라지는 혜택은 [서울... (kukinews.com) https://www.kukinews.com/article/view/kuk202612310098?mtm_campaign=naver
-- 올해도 총량제에 금리까지 뛰는데…새해 가계 이자 부담 줄일 방안은 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01525206648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 美국채 5%·AI열풍이 부른 킹달러의 역설…돈 몰리지만 신뢰는 흔들려 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01515366648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 232조원 던지더니 매도세 '주춤'...외국인, 새해에 돌아올까 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202701010006&t=NN
+- [2027 포워드] 금융(상) 은행 밖에서 성장동력 찾는 4대 금융지주 (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=319008
+- [신년사] 공영민 고흥군수, 미래 100년 성장 기반 구축…2027년 실행 본격... (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=574565
+- [신년사] 정영두 김해시장 "시민 삶이 시정 판단 기준…성과로 보답할 ... (yna.co.kr) https://www.yna.co.kr/view/AKR20261231091600052?input=1195m
+- 강석주 통영시장 "인구감소지역 지정을 변화의 마중물로 활용" (news1.kr) https://www.news1.kr/local/busan-gyeongnam/6403224
+- 변광용 거제시장 "조선업 성과 지역사회로 확산하는 구조 만들어야" (news1.kr) https://www.news1.kr/local/busan-gyeongnam/6403204
+- 조철기 충남도의회 의장 "도민 목소리 담고 의회 역량강화 힘쓸 것" [신... (newsis.com) https://www.newsis.com/view/NISX20261231_0003931719
+- 오태완 의령군수 "새해 군정 화두는 '정착'…생활인구 250만명 목표" (news1.kr) https://www.news1.kr/local/busan-gyeongnam/6404747
+- 하학열 고성군수 "고성인으로서 자부심 느끼는 도시 만들겠다" (news1.kr) https://www.news1.kr/local/busan-gyeongnam/6403231
+- 청년 예비농업인 육성·정착 지원 확대 (jmbc.co.kr) http://www.jmbc.co.kr/news/view/71077
+- 정미년 새해 밝았다, 보신각에 모인 2만명 새해맞이 (insight.co.kr) https://www.insight.co.kr/news/588188
+- [통장잔GO] 30만원·연 7%, 2억원·연 3.3%…새해 여윳돈 어디 파킹통장... (dailian.co.kr) https://www.dailian.co.kr/news/view/1734555/?sc=Naver
+- 초보인데 "5개월간 3000만 원"… 급여 공개 눈길 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008918988&plink=ORI&cooper=NAVER
+- [ 이슈 체크] 세계 부자 1위 머스크…이재용 95위·정몽구 472위 등 韓 6명... (tfmedia.co.kr) https://www.tfmedia.co.kr/news/article.html?no=210258
+- 고삐 풀린 물가 …사이버보안, ETF 최고 수익률 [한강로 경제브리핑] (segye.com) https://www.segye.com/newsView/20261231514105?OutUrl=naver
+- 노도강 거래 50% 늘 때 강남3구 34% 줄었다 (segye.com) https://www.segye.com/newsView/20261231510263?OutUrl=naver
+- KTX 개통 이후 아파트값 40%대 상승…지방 중소도시 교통망 효과는 (dailian.co.kr) https://www.dailian.co.kr/news/view/1733981/?sc=Naver
+- 삼성·SK 800조 투자, 용인보다 86% 넓은 산단…'호남 반도체 신화' 쓴다 (news1.kr) https://www.news1.kr/local/gwangju-jeonnam/6403547
+- 성낙인 창녕군수 "예산 1조·생활인구 500만 시대 열겠다" (news1.kr) https://www.news1.kr/local/busan-gyeongnam/6404878
+- 서울 입주물량 30% 감소…5분의 1은 반포 한 단지에 (dealsitetv.com) https://news.dealsitetv.com/articles/180615
+- [현대코퍼레이션50년-32]한국 최초 해외 공단 개발 성공시키다 (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612311348284654570d99e4c8_23
+- [2026 국민의힘 10대 뉴스-上] 정책 공방부터 장외투쟁까지…정부·여당... (asiatime.co.kr) https://www.asiatime.co.kr/article/20261230500138
+- Adieu 2026… 병오년 건설· 부동산 10대 뉴스는 (mtn.co.kr) https://news.mtn.co.kr/article/2026123122091365046
+- 신현송 총재 "추가 하락 여력 있다"⋯'정미년' 환율 향방은 (etoday.co.kr) https://www.etoday.co.kr/news/view/2667343
+- 뉴욕증시 4일 연속 하락…이란 긴장에 다우 441P↓ (kbmaeil.com) https://www.kbmaeil.com/article/20270101500030
+- [2027 신년사] 장명영 담양군의회 의장 "정책의 출발점은 언제나 군민의... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3462066
+- [천지일보 이슈종합] 대학생 공동행동 2차 총궐기 예고·국민 65.1% 대학... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3462649
+- 아이컨그린 "2027년 안전벨트 매라…美 AI 쏠림 투자 경계" (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01751526648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- “청담동도 가능했다”…10년 전 5억 아파트들[부동산 취재로그] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01754806648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [2027 신년사] 유형숙 제물포구의장 "화합과 상생" (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3462374

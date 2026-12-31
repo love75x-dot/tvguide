@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:08:41.174292+09:00",
+ "updated": "2026-12-31T15:10:41.975858+09:00",
  "topics": [
   {
    "name": "난방",
@@ -46,7 +46,7 @@
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 37,
+   "count": 36,
    "angles": [],
    "items": [
     {
@@ -165,7 +165,7 @@
   {
    "name": "가습기",
    "kind": "계절 살림",
-   "count": 13,
+   "count": 12,
    "angles": [
     "주의"
    ],
@@ -199,47 +199,6 @@
      "link": "https://www.chosun.com/economy/tech_it/2026/12/29/VDBR75CILNBV3BWU27WG22XUOU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "t": "2026-12-29T00:34:00+09:00",
      "by": "chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "보일러",
-   "kind": "계절 살림",
-   "count": 12,
-   "angles": [
-    "절약",
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "겨울철 난방 비 절약 방법 총정리...보일러 적정온도부터 외출모드까지",
-     "link": "https://www.christiantoday.co.kr/news/379659",
-     "t": "2026-12-30T15:40:00+09:00",
-     "by": "christiantoday.co.kr"
-    },
-    {
-     "title": "한겨울에도 예외 없다…밤잠 푹 자는 보일러 온도는?",
-     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612292210001&code=14",
-     "t": "2026-12-29T22:10:00+09:00",
-     "by": "lady.khan.co.kr"
-    },
-    {
-     "title": "음성 금왕농협, 취약계층 조합원에 보일러 교체 지원",
-     "link": "https://www.nongmin.com/article/20261229500066",
-     "t": "2026-12-29T15:08:00+09:00",
-     "by": "nongmin.com"
-    },
-    {
-     "title": "“보일러 잘못 틀면 난방 비 폭탄?”⋯돈 아끼고 건강 지키는 실내 온도...",
-     "link": "https://kormedi.com/?p=2933267",
-     "t": "2026-12-29T15:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "“돈 아끼려고 보일러 ‘외출’ 눌렀다가 가스비 24만원”…절대 하지 ...",
-     "link": "https://biz.heraldcorp.com/article/10982887?ref=naver",
-     "t": "2026-12-29T12:33:00+09:00",
-     "by": "biz.heraldcorp.com"
     }
    ]
   },
@@ -282,40 +241,43 @@
    ]
   },
   {
-   "name": "결로",
-   "kind": "청소·세탁",
-   "count": 6,
-   "angles": [],
+   "name": "보일러",
+   "kind": "계절 살림",
+   "count": 11,
+   "angles": [
+    "절약",
+    "방법"
+   ],
    "items": [
     {
-     "title": "경북과학대, 사과 유통 결로 예측 ‘스마트 포장기술’ 현장 실증 성공",
-     "link": "http://www.breaknews.com/1264911",
-     "t": "2026-12-29T12:56:00+09:00",
-     "by": "breaknews.com"
+     "title": "겨울철 난방 비 절약 방법 총정리...보일러 적정온도부터 외출모드까지",
+     "link": "https://www.christiantoday.co.kr/news/379659",
+     "t": "2026-12-30T15:40:00+09:00",
+     "by": "christiantoday.co.kr"
     },
     {
-     "title": "경북과학대, 사과 유통 과정 결로 잡는 ‘스마트 포장’ 실증 평가",
-     "link": "https://www.kbsm.net/news/view.php?idx=547851",
-     "t": "2026-12-29T10:44:00+09:00",
-     "by": "kbsm.net"
+     "title": "한겨울에도 예외 없다…밤잠 푹 자는 보일러 온도는?",
+     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612292210001&code=14",
+     "t": "2026-12-29T22:10:00+09:00",
+     "by": "lady.khan.co.kr"
     },
     {
-     "title": "경북과학대, 농산물 결로 예방 스마트 유통기술 실증 성공",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=735797",
-     "t": "2026-12-29T10:42:00+09:00",
-     "by": "hidomin.com"
+     "title": "음성 금왕농협, 취약계층 조합원에 보일러 교체 지원",
+     "link": "https://www.nongmin.com/article/20261229500066",
+     "t": "2026-12-29T15:08:00+09:00",
+     "by": "nongmin.com"
     },
     {
-     "title": "사과 운송 중 결로 예측한다…경북과학대, 스마트 포장 현장 실증",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04624806645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-28T20:28:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "“보일러 잘못 틀면 난방 비 폭탄?”⋯돈 아끼고 건강 지키는 실내 온도...",
+     "link": "https://kormedi.com/?p=2933267",
+     "t": "2026-12-29T15:02:00+09:00",
+     "by": "kormedi.com"
     },
     {
-     "title": "1인가구 겨울철 불청객 '결로· 곰팡이 '…건강부터 보증금까지 위협",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106017",
-     "t": "2026-12-28T16:46:00+09:00",
-     "by": "dailypop.kr"
+     "title": "“돈 아끼려고 보일러 ‘외출’ 눌렀다가 가스비 24만원”…절대 하지 ...",
+     "link": "https://biz.heraldcorp.com/article/10982887?ref=naver",
+     "t": "2026-12-29T12:33:00+09:00",
+     "by": "biz.heraldcorp.com"
     }
    ]
   },
@@ -360,9 +322,47 @@
    ]
   },
   {
+   "name": "결로",
+   "kind": "청소·세탁",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "경북과학대, 사과 유통 결로 예측 ‘스마트 포장기술’ 현장 실증 성공",
+     "link": "http://www.breaknews.com/1264911",
+     "t": "2026-12-29T12:56:00+09:00",
+     "by": "breaknews.com"
+    },
+    {
+     "title": "경북과학대, 사과 유통 과정 결로 잡는 ‘스마트 포장’ 실증 평가",
+     "link": "https://www.kbsm.net/news/view.php?idx=547851",
+     "t": "2026-12-29T10:44:00+09:00",
+     "by": "kbsm.net"
+    },
+    {
+     "title": "경북과학대, 농산물 결로 예방 스마트 유통기술 실증 성공",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=735797",
+     "t": "2026-12-29T10:42:00+09:00",
+     "by": "hidomin.com"
+    },
+    {
+     "title": "사과 운송 중 결로 예측한다…경북과학대, 스마트 포장 현장 실증",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04624806645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-28T20:28:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "1인가구 겨울철 불청객 '결로· 곰팡이 '…건강부터 보증금까지 위협",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106017",
+     "t": "2026-12-28T16:46:00+09:00",
+     "by": "dailypop.kr"
+    }
+   ]
+  },
+  {
    "name": "생활비",
    "kind": "생활비·절약",
-   "count": 5,
+   "count": 4,
    "angles": [],
    "items": [
     {
@@ -388,44 +388,6 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794480",
      "t": "2026-12-28T15:34:00+09:00",
      "by": "gukjenews.com"
-    },
-    {
-     "title": "생활비 부담 줄인다…새해 달라지는 민생 경제 정책",
-     "link": "https://www.idomin.com/news/articleView.html?idxno=2023242",
-     "t": "2026-12-28T14:10:00+09:00",
-     "by": "idomin.com"
-    }
-   ]
-  },
-  {
-   "name": "난방비",
-   "kind": "생활비·절약",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "AI로 난방수요 예측..아파트 난방비 10% 줄였다",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2125304",
-     "t": "2026-12-31T11:26:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "LH, AI로 아파트 난방비 잡는다… 실증 결과 평균 10.4% 절감",
-     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160708",
-     "t": "2026-12-31T11:18:00+09:00",
-     "by": "koreaittimes.com"
-    },
-    {
-     "title": "AI가 난방비 10% 줄였다…LH, 내년 신축 아파트로 확대",
-     "link": "https://www.fntimes.com/html/view.php?ud=202612311023345961048b718333_18",
-     "t": "2026-12-31T10:28:00+09:00",
-     "by": "fntimes.com"
-    },
-    {
-     "title": "[숏폼] 보일러 '외출 모드'가 난방비 폭탄 주범?",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=760928",
-     "t": "2026-12-28T14:34:00+09:00",
-     "by": "newsprime.co.kr"
     }
    ]
   },
@@ -523,6 +485,32 @@
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=106017",
      "t": "2026-12-28T16:46:00+09:00",
      "by": "dailypop.kr"
+    }
+   ]
+  },
+  {
+   "name": "난방비",
+   "kind": "생활비·절약",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "AI로 난방수요 예측..아파트 난방비 10% 줄였다",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2125304",
+     "t": "2026-12-31T11:26:00+09:00",
+     "by": "4th.kr"
+    },
+    {
+     "title": "LH, AI로 아파트 난방비 잡는다… 실증 결과 평균 10.4% 절감",
+     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160708",
+     "t": "2026-12-31T11:18:00+09:00",
+     "by": "koreaittimes.com"
+    },
+    {
+     "title": "AI가 난방비 10% 줄였다…LH, 내년 신축 아파트로 확대",
+     "link": "https://www.fntimes.com/html/view.php?ud=202612311023345961048b718333_18",
+     "t": "2026-12-31T10:28:00+09:00",
+     "by": "fntimes.com"
     }
    ]
   },

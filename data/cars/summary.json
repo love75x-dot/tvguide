@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T14:08:41.174292+09:00",
+ "updated": "2026-12-31T15:10:41.975858+09:00",
  "hot": [
   {
    "name": "렉스턴",
    "count": 9,
    "prev": 10,
-   "rise": -11,
+   "rise": null,
    "moto": false,
    "why": [
     "판매 1위"
@@ -15,7 +15,7 @@
    "name": "필랑트",
    "count": 9,
    "prev": 0,
-   "rise": 17,
+   "rise": null,
    "moto": false,
    "why": [
     "판매 1위"
@@ -25,7 +25,7 @@
    "name": "그랜저",
    "count": 8,
    "prev": 0,
-   "rise": 1,
+   "rise": null,
    "moto": false,
    "why": [
     "중고차 시세",
@@ -36,7 +36,7 @@
    "name": "투싼",
    "count": 7,
    "prev": 0,
-   "rise": 4,
+   "rise": null,
    "moto": false,
    "why": []
   },
@@ -44,7 +44,7 @@
    "name": "PV5",
    "count": 4,
    "prev": 2,
-   "rise": -10,
+   "rise": null,
    "moto": false,
    "why": []
   },
@@ -90,12 +90,14 @@
    ]
   },
   {
-   "name": "모델 Y",
+   "name": "E클래스",
    "count": 2,
-   "prev": 1,
+   "prev": 0,
    "rise": null,
    "moto": false,
-   "why": []
+   "why": [
+    "중고차 시세"
+   ]
   }
  ],
  "calendar": [

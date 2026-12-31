@@ -1,20 +1,20 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-31 14:08 (한국 시간)
+갱신: 2026-12-31 15:10 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 70건) · 많이 다룬 방향: 주의, 절약, 방법
-- **김장** (계절 살림, 기사 37건)
+- **김장** (계절 살림, 기사 36건)
 - **전기요금** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약, 주의
 - **관리비** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약
-- **가습기** (계절 살림, 기사 13건) · 많이 다룬 방향: 주의
-- **보일러** (계절 살림, 기사 12건) · 많이 다룬 방향: 절약, 방법
+- **가습기** (계절 살림, 기사 12건) · 많이 다룬 방향: 주의
 - **페인트** (인테리어·가구, 기사 12건)
-- **결로** (청소·세탁, 기사 6건)
+- **보일러** (계절 살림, 기사 11건) · 많이 다룬 방향: 절약, 방법
 - **동파** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의
-- **생활비** (생활비·절약, 기사 5건)
-- **난방비** (생활비·절약, 기사 4건)
+- **결로** (청소·세탁, 기사 5건)
+- **생활비** (생활비·절약, 기사 4건)
 - **절약** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 방법
 - **정리** (정리·수납, 기사 4건) · 많이 다룬 방향: 방법
 - **곰팡이** (청소·세탁, 기사 3건) · 많이 다룬 방향: 방법
+- **난방비** (생활비·절약, 기사 3건)
 - **이사** (정리·수납, 기사 3건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
@@ -33,6 +33,12 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 국세청 `26년 마지막 과장급 인사 단행…부이사관 인사 6명 포함 총 134명 (sejungilbo.com) https://www.sejungilbo.com/news/articleView.html?idxno=61820
+- 드론 없애려 쿠바 때렸다던 트럼프, 주방용품 공장 공격?…CIA "드론, 美... (pressian.com) https://www.pressian.com/pages/articles/2026123111595640875?utm_source=naver&utm_medium=search
+- [똑똑한유통] 스타벅스 누룽지 라떼 전국 출시, 아워홈 차승원 제육볶음... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261231026140112
+- 한준호, 연말연시 대설·한파·인파 밀집에 "총력 대응" (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=399359
+- [똑똑한소비] 쿠팡, 이마트, CU, 롯데홈쇼핑, 신세계면세점, 쇼피, 이케... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261231025150088
+- 귀뚜라미보일러, 카카오톡 채널 가입자 80만명 돌파… 24시간 A/S 접수 (womennews.co.kr) https://www.womennews.co.kr/news/articleView.html?idxno=286347
 - 홈플러스 앞으로 10일 안에... 최악의 소식이 전해졌다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188029
 - 교보생명, 관악구 저소득 다문화가정 100가구에 겨울나기 물품 지원 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=2026123110370866429817d053b9_12
 - 패딩· 난방 가전 판매 '쑥'…뒤늦은 한파에 겨울 장사 '활기' (sisaon.co.kr) https://www.sisaon.co.kr/news/articleView.html?idxno=207399
@@ -47,9 +53,3 @@
 - 제천농협, 제천지역 경로당에 난방 비 5370만원 '기탁' (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2459338
 - "자식보다 낫다"…의성 어르신들이 이어온 11년 김장 나눔 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096206
 - [위키 꿀팁 ] '아이스팩' 수건에 싸 얼리세요, 정전 땐 냉기만 늦추니 주... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188010
-- 포천시 소흘읍, 메이그린이 기부한 생활 용품 경로당 40개소에 전달 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2037290
-- 보령시, 농공단지 하수도 요금 부과 갈등… 입주업체는 직접 관리 요구 (mediawatch.kr) https://www.mediawatch.kr/news/article.html?no=262287
-- 유통업계, 연말 맞아 '나눔 손길' 확대..먹거리 넘어 생활·돌봄까지 (kpenews.com) https://kpenews.com/View.aspx?No=4381722
-- 최대 700만원 혜택…'2027 삼성전자 세일 페스타 (삼세페)' 조건 총 정리 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188004
-- 서민 난방 부담 던다..SK가스·E1, 1월 LPG 가격 동결 (kpenews.com) https://kpenews.com/View.aspx?No=4381703
-- 대한노인회 충북 진천군지회 노인봉사단, 김장 김치 후원받아 독거노인... (100ssd.co.kr) https://www.100ssd.co.kr/news/articleView.html?idxno=215536

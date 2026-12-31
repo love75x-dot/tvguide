@@ -1,17 +1,17 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-31 10:08 (한국 시간)
+갱신: 2026-12-31 11:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 72건) · 많이 다룬 방향: 주의, 절약, 방법
-- **김장** (계절 살림, 기사 37건)
-- **전기요금** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약, 주의
-- **관리비** (생활비·절약, 기사 20건) · 많이 다룬 방향: 절약
-- **보일러** (계절 살림, 기사 16건) · 많이 다룬 방향: 절약, 방법
+- **난방** (계절 살림, 기사 71건) · 많이 다룬 방향: 주의, 절약, 방법
+- **김장** (계절 살림, 기사 36건)
+- **전기요금** (생활비·절약, 기사 29건) · 많이 다룬 방향: 절약, 주의
+- **관리비** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약
 - **가습기** (계절 살림, 기사 14건) · 많이 다룬 방향: 주의
+- **보일러** (계절 살림, 기사 14건) · 많이 다룬 방향: 절약, 방법
 - **페인트** (인테리어·가구, 기사 12건)
 - **결로** (청소·세탁, 기사 7건)
 - **동파** (계절 살림, 기사 5건) · 많이 다룬 방향: 주의
 - **생활비** (생활비·절약, 기사 5건)
-- **정리** (정리·수납, 기사 5건) · 많이 다룬 방향: 방법
+- **정리** (정리·수납, 기사 4건) · 많이 다룬 방향: 방법
 - **곰팡이** (청소·세탁, 기사 3건) · 많이 다룬 방향: 방법
 - **이사** (정리·수납, 기사 3건)
 - **절약** (생활비·절약, 기사 3건) · 많이 다룬 방향: 절약, 방법
@@ -33,6 +33,18 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 성금 70억원에 김장 1만포기…롯데의 따뜻한 연말 (mk.co.kr) https://www.mk.co.kr/article/12246781
+- 정관장, 소방공무원 약 2만 명에 건강제품 기부…응원과 에너지 전해 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4030029
+- 민간임대주택 관리비 장부 보관·열람 근거 마련 (aptn.co.kr) https://www.aptn.co.kr/news/articleView.html?idxno=113627
+- 경남에너지, 연말 지역사회에 온기…25년째 이어온 나눔 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10985130?ref=naver
+- [싱글족의 알쓸신잡] 겨울철 세입자가 꼭 알아야 할 주거생활 상식 (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=103857
+- 제천농협, 경로당 난방 비 5,370만원 전달 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797556
+- 경기도, 공동주택관리 감사 사례집 발간···반복되는 위법·부당행위... (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=663982
+- KT 이음큐브, KTX 예매·결제까지 … 생활밀착형 AI 서비스 강화 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150080.html
+- 성금 기탁· 김장 나눔… 롯데, 전방위 사회공헌 (weekly.donga.com) https://weekly.donga.com/3/all/11/6521026/1
+- AI가 난방비 10% 줄였다…LH, 내년 신축 아파트로 확대 (fntimes.com) https://www.fntimes.com/html/view.php?ud=202612311023345961048b718333_18
+- " 전기요금 아껴 건물 살 기세"…소화전함 열었더니 '충전 100%' (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12335651?influxDiv=NAVER
+- 교보생명, 다문화가정 100가구에 김치·라면…7개 권역 봉사도 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=574472
 - 교보생명, 연말 맞아 다문화가정 100가구에 김치·식료품 전달 (ftoday.co.kr) http://www.ftoday.co.kr/news/articleView.html?idxno=373260
 - 제주사랑의열매, 도내 취약계층 가정에 난방 비 4억 4천여만 원 지원 (mediajeju.com) https://www.mediajeju.com/news/articleView.html?idxno=368138
 - 부영그룹 제주부영청소년수련원, 소방훈련·심폐소생술 교육 실시 (newsinside.kr) https://www.newsinside.kr/news/articleView.html?idxno=5083439
@@ -41,15 +53,3 @@
 - KT, '이음큐브'에 KTX 예매·결제 기능 탑재…생활밀착형 AI 강화 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=726695
 - LH 내년부터 신축 공동주택 AI 난방제어 기술 확대 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089393
 - KT '이음큐브'로 KTX 예매·결제까지…생활밀착형 AI 확대 (news1.kr) https://www.news1.kr/it-science/cc-newmedia/6404004
-- ' 빨래 ' 나영 역에 서수빈 확정…뮤지컬 첫 무대 (news1.kr) https://www.news1.kr/life-culture/performance-exhibition/6403207
-- 김장 ·효배달 이어 소방관까지…정관장, 사업장 거점 중심 '지역 밀착 나... (onews.tv) https://www.onews.tv/news/articleView.html?idxno=294997
-- '건물 속 버려지는 열의 재활용' 분산형 복합 수열에너지 기술 개발 (engjournal.co.kr) http://www.engjournal.co.kr/news/articleView.html?idxno=4122
-- [녹색] 농진청 "온실 틈새만 막아도 난방 비 20% 절감" (ytn.co.kr) https://www.ytn.co.kr/_ln/0115_202612310926137370
-- “ 주방용품 , 뭘 챙길까”…취사 숙소 짐 줄이는 확인 목록 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434317
-- AI에 KTX 예매 맡긴다…KT 이음큐브, 교통까지 생활 속으로 (dailian.co.kr) https://www.dailian.co.kr/news/view/1734222/?sc=Naver
-- NRG에너지, 텍사스에 가스발전소 건설…AI 하이퍼스케일러와 15년 계약 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4452024
-- 순금·명품 경품부터 적립 혜택까지…롯데홈쇼핑·홈앤쇼핑, 새해맞이 ... (news2day.co.kr) https://www.news2day.co.kr/article/20261231500034
-- 2027년 새해부터 달라지는 환경·기후에너지 제도와 정책 (womentimes.co.kr) https://www.womentimes.co.kr/news/articleView.html?idxno=109281
-- 청주시, 2027년 생활정책 추진…대상포진 무료접종 확대 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797328
-- 경기도, 아파트 부당 관리 사례집 발간 (breaknews.com) http://www.breaknews.com/1265752
-- [유통갤러리] 롯데홈쇼핑, 1월 한 달간 순금·건강·굿즈 집중 편성 外 (theviewers.co.kr) https://theviewers.co.kr/View.aspx?No=4381106

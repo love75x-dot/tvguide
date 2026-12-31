@@ -1,50 +1,50 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-31 10:08 (한국 시간)
+갱신: 2026-12-31 11:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 70건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
-- **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 효능
-- **당뇨** (질환·증상, 기사 21건) · 많이 다룬 방향: 먹는 법, 부작용, 효능, 에 좋은
+- **혈당** (질환·증상, 기사 61건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
+- **독감** (질환·증상, 기사 30건) · 많이 다룬 방향: 효능, 부작용
+- **당뇨** (질환·증상, 기사 20건) · 많이 다룬 방향: 먹는 법, 부작용, 효능, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
-- **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법
-- **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 효능
-- **유산균** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법, 효능
+- **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법
+- **다이어트** (운동·생활, 기사 12건) · 많이 다룬 방향: 효능
+- **유산균** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법
 - **감기** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **고혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 먹는 법, 부작용
 - **요가** (운동·생활, 기사 9건) · 많이 다룬 방향: 에 좋은
+- **혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은, 먹는 법, 부작용
 - **우울증** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
-- **혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 에 좋은, 부작용
+- **수면** (운동·생활, 기사 7건) · 많이 다룬 방향: 먹는 법
 - **대장암** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
-- **수면** (운동·생활, 기사 5건) · 많이 다룬 방향: 먹는 법
 - **유방암** (질환·증상, 기사 5건) · 많이 다룬 방향: 효능, 부작용
 
 ## 최근 24시간 건강 소식
+- 살 빼면 예뻐지는 거 아니야?…30대 이후 다이어트 때 챙겨야 할 영양소 (lady.khan.co.kr) https://lady.khan.co.kr/khlady.html?mode=view&artid=202612311108001&code=7
+- 심층진료 확대·중환자실 재활치료 지원…새해 달라지는 의료서비스는 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103257
+- 건강기능식품 산업 더 큰 미래로 도약 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289495
+- 영양사 가치 제고, 국민 식생활 실천 지원 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289494
+- C형간염 치료받은 환자, 췌장암 발생 위험 16% 낮았다 (kormedi.com) https://kormedi.com/?p=2934276
+- ‘8kg 감량’ 박지윤, 라면도 특별하게 먹는다… 넣은 재료 보니? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101133.html
+- 다발성 자궁근종일 때 로봇 자궁근종절제술... 효능 에서 한계까지 (ikunkang.com) https://www.ikunkang.com/news/articleView.html?idxno=52107
+- 대원제약, '꿀잠젤리' 출시…올리브영서 수면 건강 제품군 확대 (press9.kr) https://www.press9.kr/news/articleView.html?idxno=91291
+- 인천도시공사, 검암역세권 1023세대 공공주택 통합심의 통과...건설현장... (ajunews.com) https://www.ajunews.com/view/20261231103542288
+- 한약 ‘마황탕’, 독감 환자 발열시간 단축 이어 입원율 감소 가능성도... (whosaeng.com) http://www.whosaeng.com/176622
+- 대원제약, 수면 건기식 제형 다변화...꿀잠샷 이어 꿀잠젤리 출시 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=143550
+- 지난 절기 독감 백신 효과 제한적…이번 절기는 어떨까 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103255
+- 혈압 약 복용 시 가바 섭취 전 상담 필요 (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=334814
+- 교원그룹, 문화체험 이어 건강 지원…지역아동센터 아동에 나눔 (kdfnews.com) http://www.kdfnews.com/news/articleView.html?idxno=192989
+- [약식동원] 프로안토시아니딘이 혈압조절 포도씨추출물 (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=12&nid=337132
+- 교원그룹, 어린이 건강기능식품 '브레이니 아이+' 기부 (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1030954
+- 새해맞이 무리한 운동, 횡문근융해증 주의해야 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3020162
+- '육류,비만 원인 아니다'...'탄수화물·단백질·지방' 균형 식단은? (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=13&nid=337282
+- 교원그룹, 어린이 건강기능식품 140박스 기부…취약계층 아동 건강 지원 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=143548
+- 정관장, 소방공무원 2만명에 홍삼·비타민 등 건강 제품 기부 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187943
+- 1월 1일 피해야 할 음식 … '이것'도 안 된다고? (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1202708
+- 유통업계, 새해맞이 쇼핑 행사 풍성… 건강 ·겨울용품부터 순금까지 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5101317
+- [뉴스워커_교원그룹] 어린이 건강기능식품 기부…지역아동센터 아동 70... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=522714
+- 교원그룹, 지역아동센터 아동 70명에 건강기능식품 기부 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202612311008436873204ead0791_12
+- 롯데홈쇼핑, 새해 소비심리 겨냥...순금· 건강 상품 편성 확대 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=143536
 - KT알파 쇼핑, 새해 건강 수요 공략… 건강 식품·헬스케어 상품 편성 확대 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065575161989250
 - 새해 운동, 무리하다간 '횡문근융해증' … 콜라색 소변 볼땐 진료를 (100ssd.co.kr) https://www.100ssd.co.kr/news/articleView.html?idxno=215790
 - 새해 3월부터 학생이 건강검진 병원 직접 선택 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02220566645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - "한 번에 걷기" vs "나눠 걷기"… 혈당 잡는 승자는? (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261230232405
 - [건강 칼럼] 민트실리프팅, 당기는 것 만큼 녹는 실이 남기는 콜라겐 중... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=99470
-- HER2 넘어 TROP2로…유방암 ADC 치료 대상 넓어진다 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026123107460288582
-- 엔젠바이오, '지엘핏' 누적 검사 1000건…비만·대사질환 사업 확대 (dailian.co.kr) https://www.dailian.co.kr/news/view/1734282/?sc=Naver
-- 닥터나우, 비대면 만성질환 진료 1.7배 증가…야간·주말 이용 40% 육박 (biotimes.co.kr) https://www.biotimes.co.kr/news/articleView.html?idxno=37369
-- 셀렉스 썬화이버, 건강 관리 가능성 확인 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289461
-- 한미약품, 'KSE 2026'서 환자 특성별 심혈관 질환 치료 전략 공유 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309385
-- 다이어트 한약 '성분·배합 동일'…택배 재주문 될까 (consumuch.com) https://www.consumuch.com/news/articleView.html?idxno=79735
-- 일반 식품 을 '갱년기 영양제'로 광고…구매대행업체 영업정지 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103254
-- 교원그룹, 초록우산에 2800만원 상당 어린이 건강기능식품 기부 (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=20261231094406216746a9e4dd7f_30
-- 고강도 인터벌 운동 , 청년 우울·불안 낮춘다 (goodnews1.com) https://www.goodnews1.com/news/articleView.html?idxno=468150
-- 퍼플랩스헬스케어, 초록우산에 2200만원 상당 유산균 기부 (fnnews.com) https://www.fnnews.com/news/202612310932109803
-- 맛과 향에 건강 을 더하다, 변화하는 차(茶) 시장 - 올데이티 신은총 대... (handmk.com) https://www.handmk.com/news/articleView.html?idxno=46422
-- 대원제약, 수면 건기식 라인업 확대…올리브영 '올영픽' 참여 (hitnews.co.kr) https://www.hitnews.co.kr/news/articleView.html?idxno=82223
-- KT알파 쇼핑, 새해 건강 상품 집중 편성...10% 할인·10% 적립 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612310822456058204ead0791_7
-- 우리아이들의료재단, 성북구에 쌀 400포·영양제 기부 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289455
-- 교원그룹, 초록우산에 어린이 건강기능식품 기부 (newspim.com) https://www.newspim.com/news/view/20261231000144
-- 농진청, 반려견 노화· 건강 관리 안내서 발간…'신체 나이'로 맞춤 관리 (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=92540
-- 교원그룹, 지역아동센터에 어린이 건강기능식품 2800만원 상당 기부 (newsinside.kr) https://www.newsinside.kr/news/articleView.html?idxno=5083423
-- 췌장 물혹, 암 아니어도 추적 필요…크기·모양·췌관 변화 살펴야 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02059846645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 교원그룹 어린이 건강기능식품 140박스 기부 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089384
-- 교원그룹, 여행 넘어 건강 까지 챙긴다…취약계층 아동 지원 확대 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065572323884989
-- 교원그룹, 지역아동센터 아동 70명에 건강기능식품 지원 (newsquest.co.kr) https://www.newsquest.co.kr/news/articleView.html?idxno=308025
-- C형간염 치료 환자, 췌장암 위험도 16% 낮았다 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425547
-- "새해에도 작심삼일?"…뇌는 원래 운동 보다 '소파'를 좋아한다 [헬스톡... (fnnews.com) https://www.fnnews.com/news/202612310910347996
-- 매일유업, 식이섬유 섭취 임직원 건강지표 개선 (handmk.com) https://www.handmk.com/news/articleView.html?idxno=46470
-- '썬화이버 밥' 먹었더니 혈당·LDL↓…매일유업, 임직원 건강증진 연구 ... (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=333971

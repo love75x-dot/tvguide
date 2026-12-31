@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T10:08:40.723181+09:00",
+ "updated": "2026-12-31T11:08:35.432566+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 70,
+   "count": 61,
    "angles": [
     "에 좋은",
     "먹는 법",
@@ -46,12 +46,24 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 28,
+   "count": 30,
    "angles": [
-    "부작용",
-    "효능"
+    "효능",
+    "부작용"
    ],
    "items": [
+    {
+     "title": "한약 ‘마황탕’, 독감 환자 발열시간 단축 이어 입원율 감소 가능성도...",
+     "link": "http://www.whosaeng.com/176622",
+     "t": "2026-12-31T10:52:00+09:00",
+     "by": "whosaeng.com"
+    },
+    {
+     "title": "지난 절기 독감 백신 효과 제한적…이번 절기는 어떨까",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=103255",
+     "t": "2026-12-31T10:38:00+09:00",
+     "by": "k-health.com"
+    },
     {
      "title": "연말 모임 앞두고 미 전역 ‘4중 바이러스’ 비상 … 독감 감염 1,000만 ...",
      "link": "https://www.radiokorea.com/news/article.php?uid=514246",
@@ -69,25 +81,13 @@
      "link": "https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=69441",
      "t": "2026-12-30T11:38:00+09:00",
      "by": "akomnews.com"
-    },
-    {
-     "title": "임신 중 독감 , 약보다 치료 미루는 게 위험",
-     "link": "http://www.bokuennews.com/news/article.html?no=289421",
-     "t": "2026-12-30T11:14:00+09:00",
-     "by": "bokuennews.com"
-    },
-    {
-     "title": "독감 환자 4만7553명 분석…마황탕 처방과 입원 감소 연관",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03191446645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-30T11:07:00+09:00",
-     "by": "edaily.co.kr"
     }
    ]
   },
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 21,
+   "count": 20,
    "angles": [
     "먹는 법",
     "부작용",
@@ -172,11 +172,17 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 12,
+   "count": 13,
    "angles": [
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "'육류,비만 원인 아니다'...'탄수화물·단백질·지방' 균형 식단은?",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=13&nid=337282",
+     "t": "2026-12-31T10:30:00+09:00",
+     "by": "yakup.com"
+    },
     {
      "title": "2027년 기능성 식품 키워드는 '단백질+장 건강'",
      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552325",
@@ -200,23 +206,23 @@
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=106470",
      "t": "2026-12-30T16:52:00+09:00",
      "by": "dailypop.kr"
-    },
-    {
-     "title": "교원 빨간펜, 단백질·칼슘·프로바이오틱스 담은 건기식 선보여",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612301406205066204ead0791_12",
-     "t": "2026-12-30T14:08:00+09:00",
-     "by": "lawissue.co.kr"
     }
    ]
   },
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 11,
+   "count": 12,
    "angles": [
     "효능"
    ],
    "items": [
+    {
+     "title": "살 빼면 예뻐지는 거 아니야?…30대 이후 다이어트 때 챙겨야 할 영양소",
+     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612311108001&code=7",
+     "t": "2026-12-31T11:09:00+09:00",
+     "by": "lady.khan.co.kr"
+    },
     {
      "title": "다이어트 한약 '성분·배합 동일'…택배 재주문 될까",
      "link": "https://www.consumuch.com/news/articleView.html?idxno=79735",
@@ -240,22 +246,15 @@
      "link": "https://www.segye.com/newsView/20261230512399?OutUrl=naver",
      "t": "2026-12-30T21:02:00+09:00",
      "by": "segye.com"
-    },
-    {
-     "title": "비만약 써도 일반 다이어트 식습관 따라 했더니… 혈당 , 체중에 변화가...",
-     "link": "https://kormedi.com/?p=2933993",
-     "t": "2026-12-30T19:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
   {
    "name": "유산균",
    "kind": "영양제",
-   "count": 11,
+   "count": 10,
    "angles": [
-    "먹는 법",
-    "효능"
+    "먹는 법"
    ],
    "items": [
     {
@@ -414,6 +413,48 @@
    ]
   },
   {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "에 좋은",
+    "먹는 법",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "혈압 약 복용 시 가바 섭취 전 상담 필요",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=334814",
+     "t": "2026-12-31T10:38:00+09:00",
+     "by": "yakup.com"
+    },
+    {
+     "title": "고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-30T17:49:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "[매일건강] 찬바람 불수록 올라가는 혈압…겨울철 심장의 경고",
+     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1072146",
+     "t": "2026-12-30T16:06:00+09:00",
+     "by": "iusm.co.kr"
+    },
+    {
+     "title": "담배는 5년째 줄었는데 혈압 ·혈당은 왜… 40대 흡연율 21.9%의 그늘 [헬...",
+     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/30/20261230500119?wlog_tag3=naver",
+     "t": "2026-12-30T11:40:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "혈압 낮추고 싶다면?… 아침에 실천하면 좋은 습관 6가지",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201537",
+     "t": "2026-12-30T05:40:00+09:00",
+     "by": "ggilbo.com"
+    }
+   ]
+  },
+  {
    "name": "우울증",
    "kind": "질환·증상",
    "count": 8,
@@ -454,43 +495,42 @@
    ]
   },
   {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 8,
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 7,
    "angles": [
-    "에 좋은",
-    "부작용"
+    "먹는 법"
    ],
    "items": [
     {
-     "title": "고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-30T17:49:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "대원제약, '꿀잠젤리' 출시…올리브영서 수면 건강 제품군 확대",
+     "link": "https://www.press9.kr/news/articleView.html?idxno=91291",
+     "t": "2026-12-31T10:56:00+09:00",
+     "by": "press9.kr"
     },
     {
-     "title": "[매일건강] 찬바람 불수록 올라가는 혈압…겨울철 심장의 경고",
-     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1072146",
-     "t": "2026-12-30T16:06:00+09:00",
-     "by": "iusm.co.kr"
+     "title": "대원제약, 수면 건기식 제형 다변화...꿀잠샷 이어 꿀잠젤리 출시",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143550",
+     "t": "2026-12-31T10:48:00+09:00",
+     "by": "e-science.co.kr"
     },
     {
-     "title": "담배는 5년째 줄었는데 혈압 ·혈당은 왜… 40대 흡연율 21.9%의 그늘 [헬...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/30/20261230500119?wlog_tag3=naver",
-     "t": "2026-12-30T11:40:00+09:00",
-     "by": "seoul.co.kr"
+     "title": "대원제약, 수면 건기식 라인업 확대…올리브영 '올영픽' 참여",
+     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82223",
+     "t": "2026-12-31T09:38:00+09:00",
+     "by": "hitnews.co.kr"
     },
     {
-     "title": "혈압 낮추고 싶다면?… 아침에 실천하면 좋은 습관 6가지",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201537",
-     "t": "2026-12-30T05:40:00+09:00",
-     "by": "ggilbo.com"
+     "title": "대원제약 대원헬스, '꿀잠젤리' 출시…수면 건강 제품군 확대",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=425543",
+     "t": "2026-12-31T08:58:00+09:00",
+     "by": "medipana.com"
     },
     {
-     "title": "혈압 오르는 겨울, 소리 없이 커지는 ‘대동맥류’ 주의",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902473.html",
-     "t": "2026-12-30T05:01:00+09:00",
-     "by": "health.chosun.com"
+     "title": "자꾸 깜빡하는 기억력 저하, 나이 탓일까…우울증·수면 부족·먹는 약도...",
+     "link": "https://www.kukinews.com/article/view/kuk202612300242?mtm_campaign=naver",
+     "t": "2026-12-30T23:40:00+09:00",
+     "by": "kukinews.com"
     }
    ]
   },
@@ -531,46 +571,6 @@
      "link": "https://zdnet.co.kr/view/?no=20261228110912",
      "t": "2026-12-28T11:20:00+09:00",
      "by": "zdnet.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 5,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "대원제약, 수면 건기식 라인업 확대…올리브영 '올영픽' 참여",
-     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82223",
-     "t": "2026-12-31T09:38:00+09:00",
-     "by": "hitnews.co.kr"
-    },
-    {
-     "title": "대원제약 대원헬스, '꿀잠젤리' 출시…수면 건강 제품군 확대",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=425543",
-     "t": "2026-12-31T08:58:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "자꾸 깜빡하는 기억력 저하, 나이 탓일까…우울증·수면 부족·먹는 약도...",
-     "link": "https://www.kukinews.com/article/view/kuk202612300242?mtm_campaign=naver",
-     "t": "2026-12-30T23:40:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
-     "link": "https://www.wikitree.co.kr/articles/1187811",
-     "t": "2026-12-30T19:36:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[ 건강 칼럼] 겨울철 반복되는 피로감과 무기력, 수면 습관부터 점검해야",
-     "link": "https://idsn.co.kr/news/view/1065572096950205",
-     "t": "2026-12-29T10:18:00+09:00",
-     "by": "idsn.co.kr"
     }
    ]
   },
@@ -954,6 +954,26 @@
    ]
   },
   {
+   "name": "홍삼",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "정관장, 소방공무원 2만명에 홍삼·비타민 등 건강 제품 기부",
+     "link": "https://www.wikitree.co.kr/articles/1187943",
+     "t": "2026-12-31T10:28:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "홍삼과 고들빼기가 합하면 …(재)남해안권발효식품산업지원센터, 순천 ...",
+     "link": "https://www.seoul.co.kr/news/publicnews/2026/12/30/20261230500223?wlog_tag3=naver",
+     "t": "2026-12-30T16:50:00+09:00",
+     "by": "seoul.co.kr"
+    }
+   ]
+  },
+  {
    "name": "강황",
    "kind": "식품·제철",
    "count": 1,
@@ -983,20 +1003,6 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72124",
      "t": "2026-12-29T22:00:00+09:00",
      "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "김치",
-   "kind": "식품·제철",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "\"김치에 설탕 넣는 건 좋은 방법 아냐\"… 조우종도 \"작품이다\" 감탄한 이...",
-     "link": "https://mhnse.com/news/articleView.html?idxno=1757028",
-     "t": "2026-12-29T20:42:00+09:00",
-     "by": "mhnse.com"
     }
    ]
   }

@@ -1,7 +1,7 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-31 22:09 (한국 시간)
+갱신: 2026-12-31 23:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **LG전자** (언론사 38곳)
+1. **LG전자** (언론사 36곳)
    - LG전자, AI가 차량 기능 통합하는 전장 솔루션 '온스파이어' 공개 https://www.press9.kr/news/articleView.html?idxno=91317
    - LG전자, CES 2027서 AI 전장 솔루션 공개… 차량용 SW 사업 강화 http://www.biztribune.co.kr/news/articleView.html?idxno=365419
    - LG전자, AI 자동차 시장 공략 본격화…통합 전장 솔루션 '온스파이어' 공... https://www.dizzotv.com/site/data/html_dir/2026/12/31/2026123180024.html
@@ -58,32 +58,34 @@
    - "보조금·인센티브로 배달 오토바이 전기로 바꾼다" 배달의민족, 기후부... https://www.catchnews.kr/news/articleView.html?idxno=132244
 
 ## 지금 IT 이슈
-1. **개인정보 유출** (언론사 22곳)
+1. **개인정보 유출** (언론사 21곳)
+   - 연말 유통가 또 보안 도미노…hy·KFC·소노 개인정보 유출 https://www.mydaily.co.kr/page/view/2026123123041014327
    - KFC코리아 개인정보 유출 https://www.topstarnews.net/news/articleView.html?idxno=16315306
    - 한국MSD도 개인정보 유출 … 빅파마 이용 글로벌 임상 플랫폼마저 뚫렸... https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150294.html
-   - KFC코리아ㆍhy 개인정보 유출 https://www.thereport.co.kr/news/articleView.html?idxno=94939
-2. **박종복 은행연합회장** (언론사 18곳)
+2. **보안** (언론사 32곳)
+   - 선관위 보안 부실 의혹 수사 '제동'…직원 2명 구속영장 기각 https://www.ngonews.kr/news/articleView.html?idxno=247723
+   - 연말 유통가 또 보안 도미노…hy·KFC·소노 개인정보 유출 https://www.mydaily.co.kr/page/view/2026123123041014327
+   - ‘ 보안 관리 부실 은폐’ 선관위 직원 2명 구속영장 기각 https://www.sedaily.com/article/20133349?ref=naver
+3. **박종복 은행연합회장** (언론사 16곳)
    - [2027 신년사] 박종복 은행연합회장 "개인정보 유출사고 계기로 정보보... http://www.newslock.co.kr/news/articleView.html?idxno=143836
    - [신년사] 박종복 은행연합회장, "신뢰·미래·혁신으로 금융 경쟁력 높... http://www.bizwnews.com/news/articleView.html?idxno=157190
    - 박종복 은행연합회장 " AI 보안 강화하고 수익원 넓혀야" https://www.bloter.net/news/articleView.html?idxno=682939
-3. **해킹** (언론사 29곳)
+4. **해킹** (언론사 27곳)
    - hy·KFC 잇단 해킹 …급여·근로계약 정보 까지 유출 http://www.4th.kr/news/articleView.html?idxno=2125351
    - 볼보자동차코리아 DMS 해킹 당해…고객 이름·전화번호·생년월일 등 유... http://www.srtimes.kr/news/articleView.html?idxno=221849
    - AI가 김정은 살찌운다…북한, 해킹 으로 10조원어치 코인 탈취 https://www.mk.co.kr/article/12247460
-4. **보안** (언론사 20곳)
-   - 레이디버드 브라우저, 윈도우 알파 나왔지만 개발진은 알파 보안 보장을... https://www.wikitree.co.kr/articles/1188154
-   - [단독] 선관위, 보안 점검도 안 하고…"95점, 100점" 허위 보고 https://news.jtbc.co.kr/article/NB12335736?influxDiv=NAVER
-   - "차량 보안, 업데이트 경로부터 바꿔야"…아우토크립트, CES 2027서 양자 ... http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/31/2026123180128.html
-5. **반도체** (언론사 18곳)
+5. **반도체** (언론사 19곳)
+   - 중국 반도체 기업, 미국 제재 앞두고도 외국산 장비 의존 여전 https://news.appstory.co.kr/daily19854
    - 美 허가만 기다리는 삼성·SK…中 반도체 공장 불확실성 고조 https://www.mdtoday.co.kr/news/articleView.html?idxno=634591
    - 삼전닉스 中 공장, 美 반도체 장비 반입 허가 연내 갱신 불투명 https://www.mt.co.kr/industry/2026/12/31/2026123118030774978
-   - 반도체 소부장 안성캠퍼스 최종 승인…K- 반도체 밸류체인 핵심 후방기지... https://view.asiae.co.kr/article/2026123117221963700
-6. **게임** (언론사 17곳)
+6. **게임** (언론사 18곳)
+   - 용의자가 거짓말을 하고 앞선 대화도 기억한다! AI 추리 게임 '디텍티브... https://www.gamechosun.co.kr/webzine/article/view.php?no=229906
    - 웹젠 '게이트 오브 게이츠', CBT 의견 반영해 게임 성 전면 보완 https://www.sportschosun.com/entertainment/2026-12-31/202612310100180300013634
    - 작업 표시줄이 게임 공간으로… 반려동물 키우는 스팀 신작 '나노펫' 내... https://www.ggilbo.com/news/articleView.html?idxno=1201827
-   - [게이트 오브 게이츠] 이용자 의견 반영해 게임 성 다듬는다 https://www.gametoc.co.kr/news/articleView.html?idxno=114423
 
 ## 최근 자동차·오토바이 소식
+- 테슬라 인도량 3년 만에 10% 반등 전망…그런데 대당 이익은 7,590달러로... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188160
+- [광화문에서/김도형]車 운반선 호황의 역설… 한국 車에 드리운 그늘 (donga.com) https://www.donga.com/news/Opinion/article/all/20261231/135300579/2
 - 경복궁서 스마트폰으로 AI 해설 듣는다 (segye.com) https://www.segye.com/newsView/20261231509658?OutUrl=naver
 - 헬멧 안 쓰고 달리다 중앙 연석에 '쾅'… 오토바이 사고에 10대 2명 참변 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190258.html
 - 트럼프, 중국산 차 美시장 진입 금지법 서명…"정제구리 관세 15%" (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=247702
@@ -102,27 +104,25 @@
 - 중국차 미국 시장서 2042년 퇴출…트럼프, 판매 금지법 서명 (etnews.com) https://www.etnews.com/20261231000156
 - [베트남 주간 이슈] 교역 1조 달러 첫 돌파에도 70억 달러 적자…VAT 10% ... (insidevina.com) https://www.insidevina.com/news/articleView.html?idxno=44879
 - 10대 잇단 오토바이 사고…2명 사망·2명 부상 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753333&ref=A
-- 트럼프, 중국산 자동차 2042년까지 봉쇄…미 시장 진입 원천 차단 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125347
-- ‘ESS 바람’ 탄 K배터리…‘본업’ 전기차 에선 중국에 밀려 ‘후진’ (khan.co.kr) https://www.khan.co.kr/article/202612311918005
 
 ## 최근 IT 소식
-- 레이디버드 브라우저, 윈도우 알파 나왔지만 개발진은 알파 보안 보장을... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188154
-- AI 에 업무 맡겨도 중요 결정은 사람이…카카오, AI 윤리 원칙 마련 (mk.co.kr) https://www.mk.co.kr/article/12247484
-- 메인보드부터 UMPC까지 직접 시연…MSI, 1월 ‘엠익데’ 개최 (cnet.co.kr) https://www.cnet.co.kr/view/?no=20261231213217
-- 대웅그룹, 부사장 4인 인사…'신약 R&D 역량 극대화' 임효영 영입 (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=122433
-- 코인베이스 경보는 8분 만에 울렸지만, 엔지니어 검토를 기다리다 정지... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188145
-- 머스크, 그록 5 베타 소수에 개방…“공개 모델 모두 넘었다”면서 점수... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188144
-- 러 방공체계 퇴출한 튀르키예 "美, 빨리 제재 풀어달라" (news1.kr) https://www.news1.kr/world/europe/6405065
-- 아스페시 재킷과 모토로라 폴더블폰의 공통점은…‘알칸타라’ (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04172166645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- hy·KFC 잇단 해킹 …급여·근로계약 정보 까지 유출 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125351
-- 인기 폭발 AI 비서…넘어야 할 산 많네 [CEO 라운지] (mk.co.kr) https://www.mk.co.kr/article/12242233
-- 키보드 소리만 듣고 비밀번호 맞히는 AI... 방송업계 '비상' (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1201834
-- 볼보자동차코리아 DMS 해킹 당해…고객 이름·전화번호·생년월일 등 유... (srtimes.kr) http://www.srtimes.kr/news/articleView.html?idxno=221849
-- 네이버 AI ‘버드’, 자영업자 비서로 변신…대화만으로 매장 관리·매출... (news-s.kr) https://news-s.kr/view.html?id=L26123120354640d7
-- AI가 김정은 살찌운다…북한, 해킹 으로 10조원어치 코인 탈취 (mk.co.kr) https://www.mk.co.kr/article/12247460
-- 볼보코리아 딜러시스템 해킹 …고객 정보 유출 우려 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125350
-- 볼보 고객 정보 털렸나…이름·전화번호·생년월일 유출 우려 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026123120354937613
-- [단독] 현대차·기아 협력사, 다크웹에 등장…해커 "5.3TB 데이터 탈취"... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210638
-- KFC코리아 개인정보 유출 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16315306
-- “장사 잘되게 좀 빌어줘” 올해 사장님들은 AI 와 무슨 대화를 나눴나 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612312027003?pt=nv
-- 내 차를 해외에서 멈춰 세운다면?…강대식, 자동차 국가안보법 발의 (breaknews.com) http://www.breaknews.com/1266115
+- 선관위 보안 부실 의혹 수사 '제동'…직원 2명 구속영장 기각 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=247723
+- 연말 유통가 또 보안 도미노…hy·KFC·소노 개인정보 유출 (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123123041014327
+- ‘ 보안 관리 부실 은폐’ 선관위 직원 2명 구속영장 기각 (sedaily.com) https://www.sedaily.com/article/20133349?ref=naver
+- ‘ 보안 관리 부실 은폐’ 혐의 선관위 직원 2명 구속영장 기각 (chosun.com) https://www.chosun.com/national/court_law/2026/12/31/YUI2BIHRXFBAPBT7US4RHCYIM4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 용의자가 거짓말을 하고 앞선 대화도 기억한다! AI 추리 게임 '디텍티브... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229906
+- 컴투스 송병준의 30년 전 창업동아리, 기업가치 8.7조원… 서울대 후배... (s-journal.co.kr) https://www.s-journal.co.kr/news/articleView.html?idxno=46974
+- 해커에 털린 구글…"이젠 AI가 보안 위협" 주장도 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261231225807NNb
+- '부실 보안 관리 은폐' 현직 선관위 직원 2명 구속영장 기각 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008918917&plink=ORI&cooper=NAVER
+- ' 보안 관리 부실 은폐' 선관위 직원 2명 구속 면했다 (mt.co.kr) https://www.mt.co.kr/society/2026/12/31/2026123121461877302
+- 또 구속 실패… 보안 관리 부실 은폐 선관위 직원 2명, 영장 기각 (munhwa.com) https://www.munhwa.com/article/11642653?ref=naver
+- '선거 전산망 보안 부실 은폐' 선관위 직원 2명 구속영장 기각 (news1.kr) https://www.news1.kr/society/court-prosecution/6404948
+- ' 보안 점수 조작' 선관위 직원들 구속영장 기각 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202612312251386364
+- 키위피알, 중소기업 글로벌 언론 홍보 지원…해외 시장 진출 돕는다 (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=413745
+- ' 보안 관리 부실 은폐' 혐의 선관위 직원 2명 구속 면해 (newsis.com) https://www.newsis.com/view/NISX20261231_0003931161
+- [속보]‘ 보안 관리 부실 은폐·허위보고 의혹’ 선관위 직원 구속영장 기... (khan.co.kr) https://www.khan.co.kr/article/202612312248001
+- ‘ 보안 부실 은폐’ 선관위 직원 2명, 구속영장 기각 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753582&ref=A
+- [속보] '선거시스템 보안 부실 은폐' 선관위 직원 2명 구속영장 기각 (fnnews.com) https://www.fnnews.com/news/202612312243347619
+- 챗GPT , 아이폰 앱도 만드는데 보낸 메시지는 못 고친다… 챗 ·워크 통합 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188158
+- 2027년 ‘ 아이폰 20’ 나오나…애플, AI 안경도 출격 채비 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=04473926645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 중국 반도체 기업, 미국 제재 앞두고도 외국산 장비 의존 여전 (appstory.co.kr) https://news.appstory.co.kr/daily19854

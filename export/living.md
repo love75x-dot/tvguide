@@ -1,21 +1,21 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-31 12:10 (한국 시간)
+갱신: 2026-12-31 13:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 70건) · 많이 다룬 방향: 주의, 절약, 방법
-- **김장** (계절 살림, 기사 37건)
-- **전기요금** (생활비·절약, 기사 29건) · 많이 다룬 방향: 절약, 주의
+- **난방** (계절 살림, 기사 71건) · 많이 다룬 방향: 주의, 절약, 방법
+- **김장** (계절 살림, 기사 38건)
+- **전기요금** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약, 주의
 - **관리비** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약
 - **가습기** (계절 살림, 기사 14건) · 많이 다룬 방향: 주의
-- **보일러** (계절 살림, 기사 14건) · 많이 다룬 방향: 절약, 방법
+- **보일러** (계절 살림, 기사 13건) · 많이 다룬 방향: 절약, 방법
 - **페인트** (인테리어·가구, 기사 12건)
 - **결로** (청소·세탁, 기사 7건)
 - **동파** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의
 - **생활비** (생활비·절약, 기사 5건)
 - **난방비** (생활비·절약, 기사 4건)
+- **정리** (정리·수납, 기사 4건) · 많이 다룬 방향: 방법
 - **곰팡이** (청소·세탁, 기사 3건) · 많이 다룬 방향: 방법
 - **이사** (정리·수납, 기사 3건)
 - **절약** (생활비·절약, 기사 3건) · 많이 다룬 방향: 절약, 방법
-- **정리** (정리·수납, 기사 3건) · 많이 다룬 방향: 방법
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **영양제** (생활·건강) 클릭 ▲67% · 블로그 후기 6562890
@@ -33,6 +33,15 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- “다이소 잡으러 집 앞까지 왔다”…이마트, 에브리데이에 와우샵 입점 (mk.co.kr) https://www.mk.co.kr/article/12246841
+- 영월군새마을부녀회, 이웃돕기 성금 200만원 '기탁'…저소득 가구 지원 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797755
+- 제천농협, 제천지역 경로당에 난방 비 5370만원 '기탁' (ccdailynews.com) https://www.ccdailynews.com/news/articleView.html?idxno=2459338
+- "자식보다 낫다"…의성 어르신들이 이어온 11년 김장 나눔 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096206
+- [위키 꿀팁 ] '아이스팩' 수건에 싸 얼리세요, 정전 땐 냉기만 늦추니 주... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188010
+- 포천시 소흘읍, 메이그린이 기부한 생활 용품 경로당 40개소에 전달 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2037290
+- 보령시, 농공단지 하수도 요금 부과 갈등… 입주업체는 직접 관리 요구 (mediawatch.kr) https://www.mediawatch.kr/news/article.html?no=262287
+- 유통업계, 연말 맞아 '나눔 손길' 확대..먹거리 넘어 생활·돌봄까지 (kpenews.com) https://kpenews.com/View.aspx?No=4381722
+- 최대 700만원 혜택…'2027 삼성전자 세일 페스타 (삼세페)' 조건 총 정리 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188004
 - 서민 난방 부담 던다..SK가스·E1, 1월 LPG 가격 동결 (kpenews.com) https://kpenews.com/View.aspx?No=4381703
 - 대한노인회 충북 진천군지회 노인봉사단, 김장 김치 후원받아 독거노인... (100ssd.co.kr) https://www.100ssd.co.kr/news/articleView.html?idxno=215536
 - 라헨느코리아, 에너지 취약계층에 3,500만원 상당 전기매트 매칭기부 (dhnews.co.kr) https://dhnews.co.kr/news/view/1065579857354100
@@ -44,12 +53,3 @@
 - 샤워 후 수건 며칠까지 써도 될까... 세탁 횟수보다 중요한 '이것' (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=329441
 - 성금 70억원에 김장 1만포기…롯데의 따뜻한 연말 (mk.co.kr) https://www.mk.co.kr/article/12246781
 - 정관장, 소방공무원 약 2만 명에 건강제품 기부…응원과 에너지 전해 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4030029
-- 민간임대주택 관리비 장부 보관·열람 근거 마련 (aptn.co.kr) https://www.aptn.co.kr/news/articleView.html?idxno=113627
-- 경남에너지, 연말 지역사회에 온기…25년째 이어온 나눔 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10985130?ref=naver
-- [싱글족의 알쓸신잡] 겨울철 세입자가 꼭 알아야 할 주거생활 상식 (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=103857
-- 제천농협, 경로당 난방 비 5,370만원 전달 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797556
-- 경기도, 공동주택관리 감사 사례집 발간···반복되는 위법·부당행위... (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=663982
-- KT 이음큐브, KTX 예매·결제까지 … 생활밀착형 AI 서비스 강화 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150080.html
-- 성금 기탁· 김장 나눔… 롯데, 전방위 사회공헌 (weekly.donga.com) https://weekly.donga.com/3/all/11/6521026/1
-- AI가 난방비 10% 줄였다…LH, 내년 신축 아파트로 확대 (fntimes.com) https://www.fntimes.com/html/view.php?ud=202612311023345961048b718333_18
-- " 전기요금 아껴 건물 살 기세"…소화전함 열었더니 '충전 100%' (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12335651?influxDiv=NAVER

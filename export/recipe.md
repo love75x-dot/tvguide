@@ -1,6 +1,10 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-31 12:10 (한국 시간)
+갱신: 2026-12-31 13:10 (한국 시간)
+## 지금 뜨는 요리
+- **제육볶음** (편스토랑)
+
 ## 최근 방송·유튜브 레시피 기사
+- 아워홈, 편스토랑 연계 냉동 제품 '차승원의 진짜 제육볶음' 선봬…최대... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519632
 - 송혜교·공유 '천천히 강렬하게' 시청경험률 35%…'흑백 요리 사3' 기대감... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16314885
 - 아이유 신곡 ‘굿 걸 레시피 ’ KBS 부적격 판정…컴백 앞뒀는데 왜? (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10984736?ref=naver
 - 아이유 정규 6집 '굿 걸 레시피 ' 가사 수정… 6년 만 지상파 음방 무대 ... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089324

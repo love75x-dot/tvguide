@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:55:04.050875+09:00",
+ "updated": "2026-12-31T17:08:47.521163+09:00",
  "car": [
   {
    "name": "LG전자",
@@ -39,8 +39,14 @@
   },
   {
    "name": "트럼프",
-   "count": 27,
+   "count": 28,
    "items": [
+    {
+     "title": "트럼프, 새해 첫날부터 정련 구리 '15% 관세'…2028년 30% 인상",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856535",
+     "t": "2026-12-31T16:56:00+09:00",
+     "by": "jemin.com"
+    },
     {
      "title": "중국차 미국 시장서 2042년까지 퇴출…트럼프, 판매 금지법 서명",
      "link": "https://www.joongang.co.kr/article/25492494",
@@ -64,48 +70,6 @@
      "link": "https://www.econovill.com/news/articleView.html?idxno=763073",
      "t": "2026-12-31T16:28:00+09:00",
      "by": "econovill.com"
-    },
-    {
-     "title": "트럼프, 중국차 美판매 금지법 서명…정제구리 관세 15% 부과도(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261231084051009?input=1195m",
-     "t": "2026-12-31T16:18:00+09:00",
-     "by": "yna.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "회장실 신설",
-   "count": 13,
-   "items": [
-    {
-     "title": "한국앤컴퍼니그룹, 컨트롤타워 강화...회장실 신설·법무실 확대",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2037321",
-     "t": "2026-12-31T14:10:00+09:00",
-     "by": "m-i.kr"
-    },
-    {
-     "title": "한국앤컴퍼니, 회장실 신설· 법무실 확대 개편⋯지주사 컨트롤타워 역...",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603307",
-     "t": "2026-12-31T13:50:00+09:00",
-     "by": "autodaily.co.kr"
-    },
-    {
-     "title": "한국앤컴퍼니그룹 회장실 신설, 실장에 방범석 전략고문 임명",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455691",
-     "t": "2026-12-31T13:26:00+09:00",
-     "by": "businesspost.co.kr"
-    },
-    {
-     "title": "조현범, 경영 행보 본격화...한타그룹 회장실 신설·법무실 확대",
-     "link": "https://www.sedaily.com/article/20133000?ref=naver",
-     "t": "2026-12-31T10:07:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "한국앤컴퍼니그룹 \"컨트롤타워 강화\"···회장실 신설하고 법무실 확대",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=647376",
-     "t": "2026-12-31T10:05:00+09:00",
-     "by": "seoulfn.com"
     }
    ]
   },
@@ -146,8 +110,44 @@
    ]
   },
   {
-   "name": "전기차",
+   "name": "로봇",
    "count": 18,
+   "items": [
+    {
+     "title": "규제에 묶인 ‘드론 철가방’…비용에 막힌 ‘로봇 기사님’ [규제를 넘...",
+     "link": "https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2026/12/31/20261231500179?wlog_tag3=naver",
+     "t": "2026-12-31T16:42:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "규제에 묶인 ‘드론 철가방’…비용에 막힌 ‘로봇 기사님’",
+     "link": "https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2026/12/31/20261231500179?wlog_tag3=naver",
+     "t": "2026-12-31T16:42:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "생명 구할 로봇도 규제 앞에 멈췄다…‘규제 대전환’ 메스를 들자",
+     "link": "https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2026/12/31/20261231500188?wlog_tag3=naver",
+     "t": "2026-12-31T16:33:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "[CES 2027] 개막 D-7 中서 등장한 미녀 로봇 '노라'",
+     "link": "http://www.inews24.com/view/9994094",
+     "t": "2026-12-31T16:31:00+09:00",
+     "by": "inews24.com"
+    },
+    {
+     "title": "한국IT직업전문학교, 피지컬AI학과 신설…AI·로봇 융합 인재 양성",
+     "link": "https://www.ekn.kr/web/view.php?key=20261231026360204",
+     "t": "2026-12-31T15:50:00+09:00",
+     "by": "ekn.kr"
+    }
+   ]
+  },
+  {
+   "name": "전기차",
+   "count": 16,
    "items": [
     {
      "title": "전기차 휴대용 충전기, 멀티탭 연결하면 화재 위험 커진다",
@@ -182,38 +182,38 @@
    ]
   },
   {
-   "name": "로봇",
-   "count": 18,
+   "name": "넘어",
+   "count": 14,
    "items": [
     {
-     "title": "규제에 묶인 ‘드론 철가방’…비용에 막힌 ‘로봇 기사님’ [규제를 넘...",
-     "link": "https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2026/12/31/20261231500179?wlog_tag3=naver",
-     "t": "2026-12-31T16:42:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "생명 구할 로봇도 규제 앞에 멈췄다…‘규제 대전환’ 메스를 들자",
-     "link": "https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2026/12/31/20261231500188?wlog_tag3=naver",
-     "t": "2026-12-31T16:33:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "[CES 2027] 개막 D-7 中서 등장한 미녀 로봇 '노라'",
-     "link": "http://www.inews24.com/view/9994094",
-     "t": "2026-12-31T16:31:00+09:00",
-     "by": "inews24.com"
-    },
-    {
-     "title": "한국IT직업전문학교, 피지컬AI학과 신설…AI·로봇 융합 인재 양성",
-     "link": "https://www.ekn.kr/web/view.php?key=20261231026360204",
-     "t": "2026-12-31T15:50:00+09:00",
-     "by": "ekn.kr"
+     "title": "60돌 맞은 CES, 가전 넘어 AI·우주·정책 격전장으로",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004593",
+     "t": "2026-12-31T16:30:00+09:00",
+     "by": "it.chosun.com"
     },
     {
      "title": "中 지리차, 2027년 공장·매장에 AI 로봇 투입…자동차 넘어 로봇 기업으...",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726764",
      "t": "2026-12-31T15:36:00+09:00",
      "by": "digitaltoday.co.kr"
+    },
+    {
+     "title": "황영규 “국내 데이터 수집비, 미국의 10배” [규제를 넘어, AI 미래를 열...",
+     "link": "https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2026/12/31/20261231500125?wlog_tag3=naver",
+     "t": "2026-12-31T15:02:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "[CES 2027] LG전자, 부품 넘어 ‘AI 통합 전장’으로…CES서 ‘LG 온스파...",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612311313366560526",
+     "t": "2026-12-31T13:22:00+09:00",
+     "by": "dnews.co.kr"
+    },
+    {
+     "title": "LG전자, 부품 넘어 AI 통합 전장 승부수…‘온스파이어’ CES 2027서 공개",
+     "link": "https://www.asiatime.co.kr/article/20261231500193",
+     "t": "2026-12-31T12:30:00+09:00",
+     "by": "asiatime.co.kr"
     }
    ]
   }
@@ -221,7 +221,7 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 31,
+   "count": 30,
    "items": [
     {
      "title": "10대 운전하던 오토바이 사고 잇따라..2명 사망, 2명 중경상",

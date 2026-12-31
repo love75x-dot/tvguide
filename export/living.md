@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-31 16:55 (한국 시간)
+갱신: 2026-12-31 17:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 68건) · 많이 다룬 방향: 주의, 절약, 방법
 - **김장** (계절 살림, 기사 35건)
@@ -7,7 +7,7 @@
 - **관리비** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약
 - **페인트** (인테리어·가구, 기사 12건)
 - **보일러** (계절 살림, 기사 9건) · 많이 다룬 방향: 절약, 방법
-- **가습기** (계절 살림, 기사 7건) · 많이 다룬 방향: 주의
+- **가습기** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의
 - **동파** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의
 - **결로** (청소·세탁, 기사 4건)
 - **절약** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 방법
@@ -33,6 +33,8 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 난방 한 방, 이불 아래가 축축하다면…매트리스 통풍부터 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434565
+- 피싱사기 조직 범죄수익 은닉…'자금 세탁 책' 베트남인 실형 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6629826?utm_source=naver&utm_medium=article&utm_campaign=20261231165741
 - NH농협은행, 겨울철 취약계층 식생활 부담 덜어준다 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=146131
 - 교보생명, 관악구 겨울나기 식료품 100가구분 마련…전국 7개 권역서 봉... (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=106519
 - 도농상생국민운동본부, 김장 김치로 따뜻한 연말 나눔 실천 (nongmin.com) https://www.nongmin.com/article/20261231500352
@@ -51,5 +53,3 @@
 - [똑똑한유통] 스타벅스 누룽지 라떼 전국 출시, 아워홈 차승원 제육볶음... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261231026140112
 - 한준호, 연말연시 대설·한파·인파 밀집에 "총력 대응" (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=399359
 - [똑똑한소비] 쿠팡, 이마트, CU, 롯데홈쇼핑, 신세계면세점, 쇼피, 이케... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261231025150088
-- 귀뚜라미보일러, 카카오톡 채널 가입자 80만명 돌파… 24시간 A/S 접수 (womennews.co.kr) https://www.womennews.co.kr/news/articleView.html?idxno=286347
-- 홈플러스 앞으로 10일 안에... 최악의 소식이 전해졌다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188029

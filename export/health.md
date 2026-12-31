@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-31 16:55 (한국 시간)
+갱신: 2026-12-31 17:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 46건) · 많이 다룬 방향: 먹는 법, 에 좋은, 효능
 - **독감** (질환·증상, 기사 38건) · 많이 다룬 방향: 효능, 부작용
@@ -18,6 +18,7 @@
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 함께 자면 더 뒤척인다는데… 뇌파 재보니 ‘렘수면 10％↑’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101376.html
 - 실험종료 비글에 건강 선물…녹십자수의약품 2년째 후원 (news1.kr) https://www.news1.kr/industry/general-industry/6404817
 - 영암군 드림스타트, 아동 113명 대상 소방안전·응급처치 교육… 소방키... (ibabynews.com) https://www.ibabynews.com/news/articleView.html?idxno=159338
 - 투어스 지훈, A형 독감 여파로 결국 '2026 MBC 가요대제전' 불참 (news1.kr) https://www.news1.kr/entertain/celebrity-topic/6404830
@@ -47,4 +48,3 @@
 - 비만약으로 체중 감량했는데 그대로… 근육형 종아리 개선 방법은? (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634544
 - 새해부터 전이성 대장암 3차 치료제도 건보 적용···희귀질환 77개 본... (khan.co.kr) https://www.khan.co.kr/article/202612311556001
 - “비싼 약값에 치료 포기했는데”···새해부터 전이성 대장암 3차 치료... (khan.co.kr) https://www.khan.co.kr/article/202612311556001
-- 민형배 전남광주시장 “통합과 반도체 클러스터의 효과 를 시민이 체감할... (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612311510176758caa2b7671d_7

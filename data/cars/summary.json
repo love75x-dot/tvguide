@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:55:04.050875+09:00",
+ "updated": "2026-12-31T17:08:47.521163+09:00",
  "hot": [
   {
    "name": "그랜저",
@@ -31,18 +31,26 @@
    "why": []
   },
   {
+   "name": "PV5",
+   "count": 4,
+   "prev": 2,
+   "rise": -10,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "필랑트",
-   "count": 5,
-   "prev": 4,
+   "count": 4,
+   "prev": 5,
    "rise": 17,
    "moto": false,
    "why": []
   },
   {
-   "name": "PV5",
-   "count": 4,
-   "prev": 2,
-   "rise": -10,
+   "name": "GV90",
+   "count": 3,
+   "prev": 3,
+   "rise": null,
    "moto": false,
    "why": []
   },
@@ -84,17 +92,6 @@
    "moto": false,
    "why": [
     "중고차 시세"
-   ]
-  },
-  {
-   "name": "싼타페",
-   "count": 2,
-   "prev": 4,
-   "rise": null,
-   "moto": false,
-   "why": [
-    "출시",
-    "판매 1위"
    ]
   }
  ],

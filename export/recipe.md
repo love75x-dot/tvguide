@@ -1,11 +1,10 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-31 16:55 (한국 시간)
+갱신: 2026-12-31 17:08 (한국 시간)
 ## 최근 방송·유튜브 레시피 기사
 - 배우 차승원의 '1등 레시피 ' 우리집 식탁으로 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=309846
 - 송혜교·공유 '천천히 강렬하게' 시청경험률 35%…'흑백 요리 사3' 기대감... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16314885
 - 아이유 신곡 ‘굿 걸 레시피 ’ KBS 부적격 판정…컴백 앞뒀는데 왜? (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10984736?ref=naver
 - 아이유 정규 6집 '굿 걸 레시피 ' 가사 수정… 6년 만 지상파 음방 무대 ... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089324
-- 아이유 신곡 ‘굿 걸 레시피 ’, KBS 부적격 판정…가사 어땠길래 (joongang.co.kr) https://www.joongang.co.kr/article/25492161
 - KBS 가요심의서 아이유 '굿 걸 레시피 ' 부적격…신보 12곡 중 11곡은 적격 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856237
 - "남은 밥, 볶지 말고 구워보세요"…해외서 난리 난 레시피 (ajunews.com) https://www.ajunews.com/view/20261229165223660
 - '신인감독 김연경2'·'유퀴즈'·'흑백 요리 사2', 2026년 채널별 화제성 대... (slist.kr) https://www.slist.kr/news/articleView.html?idxno=793410

@@ -1,13 +1,13 @@
 # 오늘의 글감 · 스포츠
-갱신: 2027-01-01 07:08 (한국 시간)
+갱신: 2027-01-01 07:39 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 134건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
 - **손흥민** (축구, 기사 33건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **안세영** (기타 종목, 기사 24건) · 많이 다룬 방향: 경기 결과
-- **김민재** (축구, 기사 22건) · 많이 다룬 방향: 이적·계약, 대표팀
-- **이강인** (축구, 기사 22건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
+- **김민재** (축구, 기사 23건) · 많이 다룬 방향: 이적·계약, 대표팀
+- **이강인** (축구, 기사 23건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
 - **KLPGA** (골프, 기사 17건) · 많이 다룬 방향: 경기 결과, 이적·계약
-- **KBL** (농구, 기사 12건) · 많이 다룬 방향: 대표팀
+- **KBL** (농구, 기사 13건) · 많이 다룬 방향: 대표팀, 경기 결과
 - **구자욱** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **최민정** (기타 종목, 기사 11건)
 - **KBO** (야구, 기사 10건) · 많이 다룬 방향: 이적·계약, 경기 결과
@@ -30,10 +30,10 @@
    - 48개국으로 늘어난 월드컵, 32강 문턱도 넘지 못한 한국 [2026 한국 축구... https://www.kukinews.com/article/view/kuk202612290150?mtm_campaign=naver
    - [오피셜] 파격적인 행보! '월드컵 32강' 탈 K리그급 명장 모셨다...울산... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553830609
    - [오피셜] '파격' 울산이 43년 전통을 깼다! '월드컵 32강' 명장 포포비치... https://www.spotvnews.co.kr/news/articleView.html?idxno=1027996
-4. **현대캐피탈** (언론사 13곳)
+4. **현대캐피탈 우리카드** (언론사 8곳)
    - '레오·장추안 31점 합작' 현대캐피탈, 우리카드 3-0 제압…4위서 2위 도... https://www.jemin.com/news/articleView.html?idxno=856666
    - [게임노트] '허수봉 보호장비 착용하고 복귀' 현대캐피탈, 우리카드에 ... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378777
-   - 현대캐피탈 2위 도약·도로공사 5연승…황연주는 눈물의 은퇴식 https://news.sbs.co.kr/news/endPage.do?news_id=N1008918901&plink=ORI&cooper=NAVER
+   - 현대캐피탈, 우리카드 완파 '2위 도약'…도로공사는 풀세트 접전 끝 5연... https://www.hankookilbo.com/news/article/A2026123121550001177?did=NA
 5. **도로공사** (언론사 12곳)
    - [핌in수원] 도망치고 싶었던 봄, 선두에 오른 겨울…도로공사 김영래 감... https://www.newspim.com/news/view/20261231001092
    - '황연주 매치' 풀세트 대접전 승자는 도로공사 '5연승 질주', 현대건설 ... http://www.osen.co.kr/article/G1112930891
@@ -44,6 +44,17 @@
    - '새해 첫승·첫골' 노리는 이강인...2027년 첫 경기 부터 주전 경쟁 '후끈... https://news.tf.co.kr/read/soccer/2407919.htm
 
 ## 최근 24시간 스포츠 소식
+- 이강인 날벼락! 시메오네 믿고 아틀레티코 왔는데…구단 수뇌부 '내부 ... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103129
+- '깜찍 애교' 치어리더 이서, 초미니로 발랄하게 [치얼UP영상] (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123010223166038
+- 173cm 시원한 각선미, 흥부자 치어리더 이호은 [치얼UP영상] (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122912545785592
+- ' FA 총액 1000억 돌파' 역대급 스토브리그…벌써부터 뜨거워지는 프로야... (stoo.com) http://www.stoo.com/article.php?aid=110610223528
+- [게임노트] '이것이 뒷심이다' 한국도로공사, 현대건설에 3-2 승리로 5연... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378778
+- KBL 최초 기록까지 ‘2스틸’→감독이 뺐다→토마스 “다음에 다시”…... (sportsseoul.com) https://www.sportsseoul.com/news/read/1660022?ref=naver
+- '월드컵 우승' 외치던 日 현실 자각했나...신임 감독 , 모리야스 감독 떠... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103128
+- 미쳤다! 김민재, 독일-일본 국가대표 수비수 모두 제쳤다…獨 매체 전반... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1028082
+- kt, 내부 FA 김민혁과 4년 총액 20억 원에 계약...2027 FA 시장 계약총액 ... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378773
+- '비공개 옵트아웃? MLB 재도전?' 11년 307억 시작 노시환의 열쇠는 오직... (maniareport.com) https://www.maniareport.com/view.php?ud=20270101061154911991b55a0d56_19
+- 韓 최초!’ FA 1000억 돌파, 이 선수가 해내다니…‘4년 20억’ 극적 버... (osen.co.kr) http://www.osen.co.kr/article/G1112930969
 - KT의 1순위 듀오가 살아난다! '국가대표 포워드 듀오' 문정현과 이동근... (rookie.co.kr) http://www.rookie.co.kr/news/articleView.html?idxno=133623
 - 김민수 6 경기 6골에 스페인 아스 “새로운 손흥민”…BBC·감독도 호평했... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188183
 - 데이터로 예측한 새해 KBO 순위, KT가 또 1위…'308억 구자욱' 품은 SSG는... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1761638
@@ -63,14 +74,3 @@
 - '한국축구 신뢰 회복에 최선, 차기 축구협회장 선거 신속하고 공정하게... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123118245038326
 - [신년기획] 한국 야구, '일본·대만 뚫고' LA 올림픽 갈 수 있나? 직행은... (xportsnews.com) https://www.xportsnews.com/article/2234270
 - 농구 영신서 쿼드러플급 활약… 정관장 토마스 "다음에 스틸 10개 하겠다... (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=900438
-- [게임노트] '허수봉 보호장비 착용하고 복귀' 현대캐피탈, 우리카드에 ... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378777
-- 신동빈·한성숙부터 임영웅·안유진까지…‘의기양양’ 양띠 인물열전 (mk.co.kr) https://www.mk.co.kr/article/12247588
-- 한시적 복귀엔 선 그었지만… 이정후 ·송성문 등 빅리거, 키움 캠프 갈까 (news1.kr) https://www.news1.kr/sports/overseas-baseball/6404960
-- 국가대표 에이스 이강인 →김민수vs양현준 '코리안 더비'…2027년 韓 웃게... (sportschosun.com) https://www.sportschosun.com/football/2026-12-31/202612300100172740012842
-- '올해도?' 이정후만 '맑음' 김하성 '관측 불가능' 김혜성과 송성문은 '안... (maniareport.com) https://www.maniareport.com/view.php?ud=20270101062402698791b55a0d56_19
-- 울산, '호주 국가대표 사령탑 출신' 포포비치 감독 선임...K리그1 외국인... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378770
-- [오피셜] 160cm '작은 거인' 우승 팀 FC서울 전격 이적...대전하나 떠난... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553830037
-- [기록] 4분 14초 만에 실화냐? 삼성 맥컬러, 역대 외국선수 최단 시간 5... () https://m.sports.naver.com/basketball/article/065/0000307167
-- [스포츠&라이프] 프로 스포츠를 뜨겁게 달구는 '응원가'의 조건 (imaeil.com) https://www.imaeil.com/page/view/2026122818004726979
-- 女골프 세계랭킹 톱100에 한국 30명…20년째 ‘1위 독주’ (sedaily.com) https://www.sedaily.com/article/20133152?ref=naver
-- [연말특집] 2026년 라디오코리아가 뛰어다닌 취재현장 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=514414

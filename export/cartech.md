@@ -1,23 +1,23 @@
 # 오늘의 글감 · 카테크
-갱신: 2027-01-01 07:08 (한국 시간)
+갱신: 2027-01-01 07:39 (한국 시간)
 ## 지금 자동차 이슈
 1. **LG전자** (언론사 35곳)
    - LG전자, AI 통합 전장 솔루션 CES서 공개 https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101032003?wlog_tag3=naver
    - LG전자, CES서 AI 전장 솔루션 ‘온스파이어’ 공개 https://www.donga.com/news/Economy/article/all/20261231/135300109/2
    - LG전자, AI가 차량 기능 통합하는 전장 솔루션 '온스파이어' 공개 https://www.press9.kr/news/articleView.html?idxno=91317
-2. **트럼프** (언론사 39곳)
-   - 트럼프, 美 공장 신·증설 시 車 관세 10%로 인하…현대차 포함될까 https://www.news1.kr/world/usa-canada/6405136
-   - 미국 민주당 주도 새 의회 트럼프 관세 철폐 추진 : 한국 정부·기업 대... https://www.huffingtonpost.kr/article/263382
-   - 美서 만들지도 팔지도 못한다… 트럼프, 중국차에 최소 15년 ‘빗장’ https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101029004?wlog_tag3=naver
+2. **트럼프** (언론사 41곳)
+   - 트럼프, 캐나다 차 관세 35%로 인상…“한국도 막대한 흑자국” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753691&ref=A
+   - 트럼프, 캐나다 車 관세 35%로 인상...“韓도 미국서 막대한 흑자” https://www.sedaily.com/article/20133364?ref=naver
+   - 트럼프, 캐나다 車 관세 35%로 인상하면서 "韓도 막대한 흑자국" https://www.nocutnews.co.kr/news/6629971?utm_source=naver&utm_medium=article&utm_campaign=20270101073449
 3. **CES** (언론사 22곳)
    - [CES 미리보기] ① 60주년 맞는 CES…'답하는 AI' 넘어 '행동하는 AI'로 https://www.ddaily.co.kr/page/view/2026122915230435183
    - 60돌 맞은 CES, 가전 넘어 AI·우주·정책 격전장으로 https://it.chosun.com/news/articleView.html?idxno=3000000004593
    - LG전자, CES 2027서 AI 전장 솔루션 공개… 차량용 SW 사업 강화 http://www.biztribune.co.kr/news/articleView.html?idxno=365419
-4. **로봇** (언론사 20곳)
+4. **로봇** (언론사 19곳)
+   - 말 한마디 못하는데 500만원?…2만명 사로잡은 '느린 로봇' https://www.mt.co.kr/tech/2027/01/01/2026122621391047530
    - 춤추던 로봇, 새해엔 ‘실용성’ 승부 https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101030001?wlog_tag3=naver
    - 규제에 묶인 ‘드론 철가방’… 비용에 막힌 ‘로봇 기사님’ [2027 신년... https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2027/01/01/20270101004004?wlog_tag3=naver
-   - 반도체發 투자 여력, 피지컬 AI·로봇에 집중 투입해야 https://www.edaily.co.kr/News/Read?newsId=01433366648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-5. **전기차** (언론사 19곳)
+5. **전기차** (언론사 18곳)
    - 전기차 세제 혜택 올해 ⅓ 줄어든다…하이브리드차는 종료 https://www.yna.co.kr/view/AKR20261231146900003?input=1195m
    - [주력산업 2027] 전기차 부진 메꿀 美 ESS 호황… 부활 가능성 커진 K-배... https://biz.chosun.com/industry/company/2027/01/01/MXNGWRJ5X5H7NLWO6NQFIX74CM/?utm_source=naver&utm_medium=original&utm_campaign=biz
    - 2026 자동차 시장, '캐즘' 넘은 전기차가 신차 4대 중 1대...경유차는 반... https://www.livebiz.today/news/articleView.html?idxno=208293
@@ -59,31 +59,44 @@
 
 ## 지금 IT 이슈
 1. **개인정보 유출** (언론사 21곳)
+   - [신년사] 박종복 은행연합회장 "개인정보 유출 계기 정보보호체계 전반... http://www.the-biz.co.kr/news/articleView.html?idxno=734436
    - 프랑스, 여권·운전면허 발급 사이트 전면 중단… 개인정보 유출 정황 https://www.ddaily.co.kr/page/view/2027010105145260439
    - 프랑스 정부 신분증 발급 시스템 해킹 … 개인정보 유출 정황 https://www.newsis.com/view/NISX20270101_0003932059
-   - 연말 유통가 또 보안 도미노…hy·KFC·소노 개인정보 유출 https://www.mydaily.co.kr/page/view/2026123123041014327
-2. **보안** (언론사 37곳)
+2. **보안** (언론사 36곳)
+   - [뚫는AI 막는AI] ④ "창과 방패의 싸움"…효율이냐 보안 이냐 AX의 딜레마 https://www.yna.co.kr/view/AKR20261229178800003?input=1195m
    - 결제망 밖에서도 ‘경고음’⋯카드사 보안 전략 재편 https://www.etoday.co.kr/news/view/2666061
    - [2027 해외 유망주] AI 해킹 고도화 수혜 '심신복테크'① 보안 ·AI 인프라... https://www.newspim.com/news/view/20261231000825
-   - 마이크로소프트, 보안 특화 AI로 취약점 탐지 비용 낮춘다 https://www.digitaltoday.co.kr/news/articleView.html?idxno=726831
-3. **해킹** (언론사 29곳)
-   - [2027 해외 유망주] AI 해킹 고도화 수혜 '심신복테크'① 보안 ·AI 인프라... https://www.newspim.com/news/view/20261231000825
-   - 의협, 회원 정보 해킹 유출 관련 경찰 고소장 접수ㆍ사고 대응 TF 가동 http://www.newsmp.com/news/articleView.html?idxno=260286
-   - [5대 금융회장 전망] ④ AI 해킹의 진화…"고객 금융자산 피해 우려" https://www.yna.co.kr/view/AKR20261231163200002?input=1195m
-4. **새해** (언론사 22곳)
-   - 유메타랩 호리 AI , 새해 소망 풀어주는 '2027 다 이루어질지니' 이벤트 https://www.public25.com/news/articleView.html?idxno=61488
-   - 새해 통신사 멤버십 재산정… VIP 사라지나 https://it.chosun.com/news/articleView.html?idxno=3000000004561
-   - TSMC 가격 인상설에 커지는 기회…삼성, 새해 美 2나노 승부수 https://www.fnnews.com/news/202612301158166546
-5. **배경훈 부총리** (언론사 11곳)
+3. **해킹** (언론사 30곳)
+   - 아이폰 3억5000만대 해킹 위험…지금 업데이트하세요 https://www.mk.co.kr/article/12247610
+   - AI 해킹 에 뚫린 싱가포르…공항·금융 고객 정보 연쇄 유출 https://zdnet.co.kr/view/?no=20261231144924
+   - [ AI 세계속으로]해킹 막으려 만든 AI 가 해커 손에…제미나이 해킹으로 벌... https://view.asiae.co.kr/article/2026123010154487023
+4. **배경훈 부총리** (언론사 11곳)
    - 배경훈 부총리 “피지컬 AI 세계 1강 도전”… AI 중심대학 67곳으로 확대 https://www.sedaily.com/article/20133201?ref=naver
    - [신년사] 배경훈 부총리 "프론티어 AI 개발 착수…피지컬 AI 세계 1강 도전... https://www.fnnews.com/news/202612311613220973
    - [2027 신년사] 배경훈 부총리 "프론티어 AI 개발·피지컬 AI 국산화 본격... https://it.chosun.com/news/articleView.html?idxno=3000000004630
-6. **개발** (언론사 18곳)
-   - [기획] 1.6조 쏟고도 길어지는 신작 공백…게임업계 개발 전략 재편 https://www.sentv.co.kr/article/view/sentv202612300102
-   - ‘AI 석학’ 스튜어트 러셀 교수, 대형언어모델 개발 경쟁은 “10조 달러... https://www.khan.co.kr/article/202701010600001
-   - [신년사] 배경훈 부총리 "프론티어 AI 개발 착수…피지컬 AI 세계 1강 도전... https://www.fnnews.com/news/202612311613220973
+5. **새해** (언론사 21곳)
+   - 유메타랩 호리 AI , 새해 소망 풀어주는 '2027 다 이루어질지니' 이벤트 https://www.public25.com/news/articleView.html?idxno=61488
+   - 새해 통신사 멤버십 재산정… VIP 사라지나 https://it.chosun.com/news/articleView.html?idxno=3000000004561
+   - TSMC 가격 인상설에 커지는 기회…삼성, 새해 美 2나노 승부수 https://www.fnnews.com/news/202612301158166546
+6. **박종복 은행연합회장** (언론사 10곳)
+   - [신년사] 박종복 은행연합회장 "개인정보 유출 계기 정보보호체계 전반... http://www.the-biz.co.kr/news/articleView.html?idxno=734436
+   - [신년사] 박종복 은행연합회장, 해킹·보이스피싱 막고 기업 자금공급 ... https://www.seoultimes.news/news/article.html?no=2000104260
+   - [2027 신년사] 박종복 은행연합회장 "개인정보 유출사고 계기로 정보보... http://www.newslock.co.kr/news/articleView.html?idxno=143836
 
 ## 최근 자동차·오토바이 소식
+- [르포]"컴퓨터를 샀는데 막내가 됐다"…반려로봇과 사는 日 가족 (mt.co.kr) https://www.mt.co.kr/tech/2027/01/01/2026122709473442846
+- [오늘의 AI] 머스크 '그록 5', 일부 이용자에 먼저 열렸다...앱 주소만 넣... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202701010658433009d0a8833aad_23
+- 트럼프, 캐나다 차 관세 35%로 인상…“한국도 막대한 흑자국” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753691&ref=A
+- 트럼프, 캐나다 車 관세 35%로 인상...“韓도 미국서 막대한 흑자” (sedaily.com) https://www.sedaily.com/article/20133364?ref=naver
+- 트럼프, 캐나다 車 관세 35%로 인상하면서 "韓도 막대한 흑자국" (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6629971?utm_source=naver&utm_medium=article&utm_campaign=20270101073449
+- 최대호 안양시장 "도시의 가능성을 현실로" (dailian.co.kr) https://www.dailian.co.kr/news/view/1734704/?sc=Naver
+- 말 한마디 못하는데 500만원?…2만명 사로잡은 '느린 로봇' (mt.co.kr) https://www.mt.co.kr/tech/2027/01/01/2026122621391047530
+- 로보 리무진부터 전동화까지…CES서 펼쳐지는 미래 모빌리티 각축 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026123015301988272
+- 트럼프, 캐나다 車 관세 35%로 인상…"韓도 막대한 흑자국" 거론 (yna.co.kr) https://www.yna.co.kr/view/AKR20270101015300071?input=1195m
+- 장기수 충남 천안시장 "2027년, 새로운 도약 원년 삼을 것"[신년사] (newsis.com) https://www.newsis.com/view/NISX20261231_0003931142
+- 오세현 아산시장 "어제보다 내일이 나은 아산 만들 것"[신년사] (newsis.com) https://www.newsis.com/view/NISX20261231_0003931173
+- [뚫는AI 막는AI] ① 제조업 해킹 공포…반도체 공장 멈추면 시간당 1천억... (yna.co.kr) https://www.yna.co.kr/view/AKR20261228126500003?input=1195m
+- [신년기획] 대한민국 전력 대전환, 전문가 10인에게 묻다①같은 1kWh도 값... (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376675
 - 테슬라 상하이 공장, 첫 100만 대에 32개월 걸렸는데 올해는 364일 만에 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188184
 - 트럼프, 美 공장 신·증설 시 車 관세 10%로 인하…현대차 포함될까 (news1.kr) https://www.news1.kr/world/usa-canada/6405136
 - 수출 반짝했지만 중국에 쫓겨…한국차, 2027년 글로벌 경쟁력 시험대 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6629748?utm_source=naver&utm_medium=article&utm_campaign=20270101070052
@@ -91,38 +104,25 @@
 - 저가부터 프리미엄·PHEV까지…새해도 중국車, 韓공습 거세진다 (newsis.com) https://www.newsis.com/view/NISX20261208_0003900509
 - 올해 5G SA 시대 열린다⋯이통3사 특화 서비스 경쟁 본격화 (inews24.com) http://www.inews24.com/view/9994120
 - [이면+]'효성發 한국타이어 소문'은 요란했으나…노신사는 묵묵히 바벨... (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=122434
-- 강성진 경제학회장 "한은 4.1% 성장 전망에 깜짝…낙수효과도 의문" (news1.kr) https://www.news1.kr/economy/trend/6405071
-- 당근·카카오T·네이버페이…일상 바꾼 '양띠 플랫폼' (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026123117325312332
-- 미국 민주당 주도 새 의회 트럼프 관세 철폐 추진 : 한국 정부·기업 대... (huffingtonpost.kr) https://www.huffingtonpost.kr/article/263382
-- 서기원은 회사통장, 김정남은 월급통장, 강성묵은 수출대금: KB·신한·하... (huffingtonpost.kr) https://www.huffingtonpost.kr/article/263411
-- [시선집중] 美 정제 구리 관세 15% 발효…"2025년 관세 부담 90%는 미국 ... (the-today.com) https://www.the-today.com/news/articleView.html?idxno=96021
-- 기아차 계기판 결함 9만3000대 리콜 (koreadaily.com) https://www.koreadaily.com/article/20261231134717702
-- "이게 BMW라고?" 싹 바뀐 얼굴…한 번 충전에 611㎞ 달리는 'iX3'[시승기] (mt.co.kr) https://www.mt.co.kr/industry/2027/01/01/2026123108313287387
-- "벌써 이 정도?" 앞서가는 중국...사람 없이 운전도, 밥 배달도 '척척' (mt.co.kr) https://www.mt.co.kr/tech/2027/01/01/2026123109023485936
-- 김성환 기후장관 "재생E 대보급·K-GX 통한 사회 전반 탈탄소 전환 속도... (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376880
-- 김성환 “재생에너지·원전 조화…2040년 석탄발전 폐지 해법 담겠다”... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01531766648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- [2027 신년사] 김성환 기후장관 "12차 전기본, 재생에너지·원전 조화" (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4452161
-- [신년사] 김성환 기후장관 "재생에너지·원전 조화…2040년 석탄발전 폐... (ajunews.com) https://www.ajunews.com/view/20261231152119971
-- 실손보험료 평균 9.2% 인상…새해부터 달라지는 보험제도는 (mtn.co.kr) https://news.mtn.co.kr/article/2026123014492871824
 
 ## 최근 IT 소식
-- [신년사] 허용주 대한기계설비건설협회 회장 (e2news.com) http://www.e2news.com/news/articleView.html?idxno=337311
-- [신년사] 공영민 고흥군수, 미래 100년 성장 기반 구축…2027년 실행 본격... (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=574565
-- AI 발전 왜 이렇게 빠르지? …작년 업계 바꾼 기술 3개 [테크토크] (view.asiae.co.kr) https://view.asiae.co.kr/article/2026122910343395848
-- [시승기] “연비 운전 없이 27.1km/L라고?”…뷰익 엘렉트라 E7 (ceoscoredaily.com) https://www.ceoscoredaily.com/page/view/2026123010370179504
-- [기획] 1.6조 쏟고도 길어지는 신작 공백…게임업계 개발 전략 재편 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612300102
-- K- 게임 , 글로벌 PC 시장서 존재감 확대… ‘스팀’ 최상위권 ‘싹쓸이’ (ceoscoredaily.com) https://www.ceoscoredaily.com/page/view/2026123114390662679
-- [2027 신년사] 윤병태 나주시장 "글로벌 에너지 특화도시 힘차게 열겠다... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3462581
-- 결제망 밖에서도 ‘경고음’⋯카드사 보안 전략 재편 (etoday.co.kr) https://www.etoday.co.kr/news/view/2666061
-- [ 네이버 -두나무 M&A] 은행 품은 카카오 ·토스, 거래소 못 품은 이해진 (dealsite.co.kr) https://dealsite.co.kr/articles/175625
-- "올해는 나의 해"…'양띠' 중견·중기 경영인 누구? (newsis.com) https://www.newsis.com/view/NISX20261231_0003931082
-- 삼전닉스는 62조 뿌린다는데…우리 회사도 보너스 주나요? [이광식의 칩... (hankyung.com) https://www.hankyung.com/article/202612314112i
-- 1400㎞, 62.2점…숫자로 본 이소영의 100일[중기+] (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10985439?ref=naver
-- “로봇산업은 이제 제조업… 자금력 갖춘 삼성전자 승산 있다” (weekly.donga.com) https://weekly.donga.com/3/all/11/6521299/1
-- 한 시간씩 불평하던 잡스, 이재용을 집으로 불렀다 [백서원의 나우앤덴... (dailian.co.kr) https://www.dailian.co.kr/news/view/1734313/?sc=Naver
-- AI 로 넓힌 사업 영토…통신 3사, 2027년 성장 방정식 뚜렷 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=146073
-- 똘똘한 '비서' 뒀더니...'딸깍' 한 번에 '뚝딱', 돈도 시간도 아꼈다 (mt.co.kr) https://www.mt.co.kr/tech/2027/01/01/2026123109433526214
-- [달라지는 금융정책] ① 대출액 4억·DSR 35% 넘으면 '고위험'...주담대 ... (newspim.com) https://www.newspim.com/news/view/20261230000642
-- 유메타랩 호리 AI , 새해 소망 풀어주는 '2027 다 이루어질지니' 이벤트 (public25.com) https://www.public25.com/news/articleView.html?idxno=61488
-- [금융CEO 맞수①] KB 이재근 vs 신한 진옥동, 5년 만의 재대결… 이번엔... (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=733956
-- 망고부스트, 올해 매출 1000억 노린다…' AI 팩토리·온프레미스' 쌍끌이 (fetv.co.kr) https://www.fetv.co.kr/news/articleView.html?idxno=316310
+- 아이폰 3억5000만대 해킹 위험…지금 업데이트하세요 (mk.co.kr) https://www.mk.co.kr/article/12247610
+- AI 해킹 에 뚫린 싱가포르…공항·금융 고객 정보 연쇄 유출 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261231144924
+- 첫 쇳물도 '콸콸'...뜨겁게 다시 뛰는 산업 현장 (ytn.co.kr) https://www.ytn.co.kr/_ln/0102_202701010740570044
+- [오늘의 AI ] 머스크 '그록 5', 일부 이용자에 먼저 열렸다...앱 주소만 넣... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202701010658433009d0a8833aad_23
+- 머스크 자산 1260조원…세계 최고 부자와 2위 격차는? (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519836
+- 삼성·SK하이닉스 중국 공장 장비반입…미국 연간 허가 연내 갱신 불투... (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=891187
+- 미래에셋·한국금융지주, 올해 실적 방어할까…증권주 옥석 가리기 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519834
+- [신년사] 박종복 은행연합회장 "개인정보 유출 계기 정보보호체계 전반... (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=734436
+- [ AI 세계속으로]해킹 막으려 만든 AI 가 해커 손에…제미나이 해킹으로 벌... (view.asiae.co.kr) https://view.asiae.co.kr/article/2026123010154487023
+- [새해 다시 뛰는 건설] 내실경영·선별수주 경향 짙어질듯 (newsdream.kr) http://www.newsdream.kr/news/articleView.html?idxno=125418
+- [신년사] 홍의락 한국가스공사 사장 (e2news.com) http://www.e2news.com/news/articleView.html?idxno=337613
+- MSI 코리아, 오프라인 체험 '익스피리언스 데이' 참가 모집 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1786752
+- 초기 흥행 아쉬운 카카오 멤버십, 정식 출시 전 제휴처·혜택 확대 숙제 (newspim.com) https://www.newspim.com/news/view/20261231000419
+- [신년사] 박경국 한국가스안전공사 사장 (e2news.com) http://www.e2news.com/news/articleView.html?idxno=337518
+- 데이터센터 전력 수요 폭증…HD현대일렉트릭·LS ELECTRIC 주목하라 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519831
+- [뚫는 AI 막는 AI ] ③ AI 가 24시간 직접 공격…에이전트도 해킹 표적 (yna.co.kr) https://www.yna.co.kr/view/AKR20261224155600017?input=1195m
+- [뚫는AI 막는AI] ② 금융 '철통보안' 흔들…송금·결제도 안심 못해 (yna.co.kr) https://www.yna.co.kr/view/AKR20261230171700002?input=1195m
+- [뚫는AI 막는AI] ① 제조업 해킹 공포…반도체 공장 멈추면 시간당 1천억... (yna.co.kr) https://www.yna.co.kr/view/AKR20261228126500003?input=1195m
+- [뚫는AI 막는AI] ④ "창과 방패의 싸움"…효율이냐 보안 이냐 AX의 딜레마 (yna.co.kr) https://www.yna.co.kr/view/AKR20261229178800003?input=1195m
+- [뚫는AI 막는AI] ⑥ 공격에도 멈추지 않는 사회를 만들려면 (yna.co.kr) https://www.yna.co.kr/view/AKR20261229095300091?input=1195m

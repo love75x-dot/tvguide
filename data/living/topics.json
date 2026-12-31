@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:08:39.358459+09:00",
+ "updated": "2027-01-01T07:39:34.948300+09:00",
  "topics": [
   {
    "name": "난방",
@@ -201,6 +201,47 @@
    ]
   },
   {
+   "name": "동파",
+   "kind": "계절 살림",
+   "count": 9,
+   "angles": [
+    "방법",
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "33초간 종이컵 '졸졸'…한파에 수도 동파 막으려면",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918991&plink=ORI&cooper=NAVER",
+     "t": "2027-01-01T07:23:00+09:00",
+     "by": "sbs.co.kr"
+    },
+    {
+     "title": "부천시, 내년 2월까지 수도계량기 동파 대응체계 가동",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798211",
+     "t": "2026-12-31T20:38:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "밤새 수도꼭지 얼마나 틀어놔야 할까…우리집 동파 예 방법",
+     "link": "https://www.nongmin.com/article/20261231500323",
+     "t": "2026-12-31T19:00:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "부천시, 수도계량기 동파 예방 대책 가동…24시간 대응체계 운영",
+     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=727294",
+     "t": "2026-12-31T11:12:00+09:00",
+     "by": "newstown.co.kr"
+    },
+    {
+     "title": "[오늘(31일) 날씨] 올해 마지막 퇴근길 '눈' 온다… 동파 대비 필요",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1735499",
+     "t": "2026-12-31T08:24:00+09:00",
+     "by": "ebn.co.kr"
+    }
+   ]
+  },
+  {
    "name": "보일러",
    "kind": "계절 살림",
    "count": 9,
@@ -238,47 +279,6 @@
      "link": "https://biz.heraldcorp.com/article/10982887?ref=naver",
      "t": "2026-12-29T12:33:00+09:00",
      "by": "biz.heraldcorp.com"
-    }
-   ]
-  },
-  {
-   "name": "동파",
-   "kind": "계절 살림",
-   "count": 8,
-   "angles": [
-    "방법",
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "부천시, 내년 2월까지 수도계량기 동파 대응체계 가동",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798211",
-     "t": "2026-12-31T20:38:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "밤새 수도꼭지 얼마나 틀어놔야 할까…우리집 동파 예 방법",
-     "link": "https://www.nongmin.com/article/20261231500323",
-     "t": "2026-12-31T19:00:00+09:00",
-     "by": "nongmin.com"
-    },
-    {
-     "title": "부천시, 수도계량기 동파 예방 대책 가동…24시간 대응체계 운영",
-     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=727294",
-     "t": "2026-12-31T11:12:00+09:00",
-     "by": "newstown.co.kr"
-    },
-    {
-     "title": "[오늘(31일) 날씨] 올해 마지막 퇴근길 '눈' 온다… 동파 대비 필요",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1735499",
-     "t": "2026-12-31T08:24:00+09:00",
-     "by": "ebn.co.kr"
-    },
-    {
-     "title": "출근길 복도가 ‘물바다’…한파에 수도·계량기 동파 '비상'",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03476806645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-30T12:47:00+09:00",
-     "by": "edaily.co.kr"
     }
    ]
   },

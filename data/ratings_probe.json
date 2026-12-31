@@ -1,10 +1,10 @@
 {
- "at": "2027-01-01T07:08:35.102778+09:00",
+ "at": "2027-01-01T07:39:29.801886+09:00",
  "sample": {
   "1": {
    "success": true,
    "tab": "terrestrial-daily",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "market": "전국",
    "ch_group": 1,
    "precision": 1,
@@ -17,24 +17,24 @@
      "rank": 1,
      "channel": "KBS1",
      "program": "KBS1일일드라마(엄마가미쳤어요)",
-     "value": 12.1
+     "value": 9.3
     },
     {
      "rank": 2,
-     "channel": "KBS2",
-     "program": "KBS2일일드라마(욕망의덫)",
-     "value": 8.8
+     "channel": "KBS1",
+     "program": "인간극장",
+     "value": 7.0
     }
    ],
-   "latest_daily": "2026-12-30",
+   "latest_daily": "2026-12-31",
    "latest_weekly": "2026-12-21 ~ 2026-12-27",
-   "latest_daily_raw": "20261230",
+   "latest_daily_raw": "20261231",
    "latest_weekly_raw": "20261221-20261227"
   },
   "2": {
    "success": true,
    "tab": "general-daily",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "market": "전국",
    "ch_group": 2,
    "precision": 3,
@@ -45,26 +45,26 @@
    "data": [
     {
      "rank": 1,
-     "channel": "JTBC",
-     "program": "JTBC뉴스룸",
-     "value": 2.931
+     "channel": "TV CHOSUN",
+     "program": "미스터트롯4-2부",
+     "value": 10.75
     },
     {
      "rank": 2,
      "channel": "TV CHOSUN",
-     "program": "TV조선뉴스9",
-     "value": 2.686
+     "program": "미스터트롯4-3부",
+     "value": 10.279
     }
    ],
-   "latest_daily": "2026-12-30",
+   "latest_daily": "2026-12-31",
    "latest_weekly": "2026-12-21 ~ 2026-12-27",
-   "latest_daily_raw": "20261230",
+   "latest_daily_raw": "20261231",
    "latest_weekly_raw": "20261221-20261227"
   },
   "3": {
    "success": true,
    "tab": "cable-daily",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "market": "전국",
    "ch_group": 3,
    "precision": 3,
@@ -75,20 +75,20 @@
    "data": [
     {
      "rank": 1,
-     "channel": "ENA",
-     "program": "나는SOLO<본>",
-     "value": 2.304
+     "channel": "tvN",
+     "program": "피땀눈물쇼트트랙도전기무쇠소녀단3<본>",
+     "value": 1.798
     },
     {
      "rank": 2,
-     "channel": "SBS Plus",
-     "program": "나는SOLO",
-     "value": 2.019
+     "channel": "ENA",
+     "program": "나는SOLO그후사랑은계속된다<본>",
+     "value": 1.399
     }
    ],
-   "latest_daily": "2026-12-30",
+   "latest_daily": "2026-12-31",
    "latest_weekly": "2026-12-21 ~ 2026-12-27",
-   "latest_daily_raw": "20261230",
+   "latest_daily_raw": "20261231",
    "latest_weekly_raw": "20261221-20261227"
   }
  }

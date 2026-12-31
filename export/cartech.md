@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2027-01-01 01:11 (한국 시간)
+갱신: 2027-01-01 02:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **LG전자** (언론사 35곳)
    - LG전자, CES서 AI 전장 솔루션 ‘온스파이어’ 공개 https://www.donga.com/news/Economy/article/all/20261231/135300109/2
@@ -13,7 +13,7 @@
    - 60돌 맞은 CES, 가전 넘어 AI·우주·정책 격전장으로 https://it.chosun.com/news/articleView.html?idxno=3000000004593
    - LG전자, CES 2027서 AI 전장 솔루션 공개… 차량용 SW 사업 강화 http://www.biztribune.co.kr/news/articleView.html?idxno=365419
    - LG전자, CES 2027서 AI 전장 솔루션 '온스파이어' 첫선 https://www.livebiz.today/news/articleView.html?idxno=208290
-4. **로봇** (언론사 21곳)
+4. **로봇** (언론사 20곳)
    - 샤오펑, 로봇 이익 3~4년 뒤 자동차 넘는다지만…2027년 1월 양산 후 갈... https://www.wikitree.co.kr/articles/1188164
    - “로봇이 인간 고용하는 세상 온다”…제조업 ‘머신 에르고노믹스’로... https://www.sedaily.com/article/20133250?ref=naver
    - [초기술강국 α 알파코리아] AI가 세포 관리, 로봇이 시료 운송 … 삼성... https://www.mk.co.kr/article/12247213
@@ -22,9 +22,9 @@
    - 美 테네시주, 현대차·기아 제소…엔진 화재 고지 미흡 주장 https://www.mydaily.co.kr/page/view/2026123111594206024
    - 기아, 51년 만에 안방 1위…브리사 이후 처음으로 현대차 넘었다 https://www.todayeconomic.com/news/article.html?no=33539
 6. **전기차** (언론사 18곳)
+   - 美, 휴머노이드 산업현장 실전배치 가속… 中은 전기차 공급망 업고 출... https://www.donga.com/news/It/article/all/20261231/135300756/2
    - 中 전기차 정책 유턴… 수출혜택 축소전 ‘저가 밀어내기’ 우려 https://www.donga.com/news/Economy/article/all/20261231/135300179/2
    - ‘ESS 바람’ 탄 K배터리…‘본업’ 전기차 에선 중국에 밀려 ‘후진’ https://www.khan.co.kr/article/202612311918005
-   - 새해 전기차 가격, 5천만원이 가른다 https://biz.sbs.co.kr/article_hub/20000356196?division=NAVER
 
 ## 지금 화제인 차
 - **그랜저** 기사 7건 · 중고차 시세, 판매 1위
@@ -70,20 +70,22 @@
    - [2027 신년사] 박종복 은행연합회장 "개인정보 유출사고 계기로 정보보... http://www.newslock.co.kr/news/articleView.html?idxno=143836
    - [신년사] 박종복 은행연합회장, "신뢰·미래·혁신으로 금융 경쟁력 높... http://www.bizwnews.com/news/articleView.html?idxno=157190
    - 박종복 은행연합회장 " AI 보안 강화하고 수익원 넓혀야" https://www.bloter.net/news/articleView.html?idxno=682939
-4. **해킹** (언론사 25곳)
+4. **해킹** (언론사 23곳)
+   - 세계 덮친 ‘AI 둠스데이’ 공포… 해킹 불안에 “현금-식량 챙기자” https://www.donga.com/news/It/article/all/20270101/135300913/2
    - “AI 악용한 해킹 대비 보안 역량 강화를” https://www.donga.com/news/Economy/article/all/20261231/135299802/2
    - 美 NSA “양자내성암호화 시급”… 구글 이어 앤트로픽까지 해킹 시도 https://www.kmib.co.kr/article/20261231501761
-   - hy·KFC 잇단 해킹 …급여·근로계약 정보 까지 유출 http://www.4th.kr/news/articleView.html?idxno=2125351
 5. **배경훈 부총리** (언론사 10곳)
    - [신년사] 배경훈 부총리 "프론티어 AI 개발 착수…피지컬 AI 세계 1강 도전... https://www.fnnews.com/news/202612311613220973
-   - [2027 신년사] 배경훈 부총리 "프론티어 AI 개발·피지컬 AI 국산화 본격... https://it.chosun.com/news/articleView.html?idxno=3000000004630
    - 배경훈 부총리 " AI 강국 굳힌다…프론티어 AI 개발 착수” https://zdnet.co.kr/view/?no=20261231182209
+   - 배경훈 부총리 "프론티어 AI 개발 본격 착수"…글로벌 AI 강국 도약 https://news.mtn.co.kr/article/2026123118191924529
 6. **반도체** (언론사 18곳)
    - 발목잡힌 中공장 장비 반입, 속 타는 K 반도체 https://www.donga.com/news/Economy/article/all/20261231/135300094/2
    - 외국 장비 없인 멈추는 중국 반도체 …중고 기계까지 뜯는다 https://www.g-enews.com/view.php?ud=2026123123425851898c1ed9d56c_1
    - 중국 반도체 기업, 미국 제재 앞두고도 외국산 장비 의존 여전 https://news.appstory.co.kr/daily19854
 
 ## 최근 자동차·오토바이 소식
+- 자율주행 믿고 술 마셨다간 낭패 …어바인 경찰 경고 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=514349
+- 美, 휴머노이드 산업현장 실전배치 가속… 中은 전기차 공급망 업고 출... (donga.com) https://www.donga.com/news/It/article/all/20261231/135300756/2
 - "캐나다 극진 대접한 中, 뒤에선 美에 '중견국 공동관리' 제안" (yna.co.kr) https://www.yna.co.kr/view/AKR20270101001300071?input=1195m
 - 중국차 독주 막아라… 새해엔 글로벌 ‘EREV 대전’ (kmib.co.kr) https://www.kmib.co.kr/article/20261231501667
 - 순천시 "중국 인공지능 기업과 함께 스마트도시 구상" (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000100876
@@ -102,10 +104,14 @@
 - [Rebuild Korea 신년기획 | 총론]반도체가 벌어준 시간, 한국경제의 선택 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026122307270038769
 - ['27 경찰] 새해 최대 화두는 '범죄피해자'…AI 치안 강화도 박차 (tf.co.kr) https://news.tf.co.kr/read/life/2407902.htm
 - 여객·화물 수요 증가로 성장 이어져…유가와 공급경쟁이 변수 (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=39078
-- 국가미래연구원, 2027년 경제전망 -국내 경제성장률 3.52% (ifs.or.kr) http://www.ifs.or.kr/bbs/board.php?bo_table=research&wr_id=11435
-- [2027년 신년 특집] ① 새해 한국경제 전망과 정책과제 - 국미연 예측 성... (ifs.or.kr) http://www.ifs.or.kr/bbs/board.php?bo_table=News&wr_id=56167
 
 ## 최근 IT 소식
+- 프로어 팬 없는 냉각칩 G3, 2.75mm·7g 그대로 냉각 용량 33% 늘려 10W 처... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188174
+- [2027 신년기획] 김진규 인천 검단구청장, 자치구 출범 넘어 미래 100년 ... (ekn.kr) https://www.ekn.kr/web/view.php?key=20270101021290340
+- 선관위 특검, 400억 납품 특혜 의혹 장비업체 대표 조사 (donga.com) https://www.donga.com/news/Society/article/all/20261231/135300717/2
+- 세계 덮친 ‘AI 둠스데이’ 공포… 해킹 불안에 “현금-식량 챙기자” (donga.com) https://www.donga.com/news/It/article/all/20270101/135300913/2
+- 메타, 호주서 스마트안경 5종 리콜…‘너무 따뜻’이 ‘화상 위험’으로... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188173
+- [2027 해외 유망주] 월트 디즈니 ① 월가, 눈높이 줄상향...AI가 못 베끼... (newspim.com) https://www.newspim.com/news/view/20270101000033
 - 칩플레이션에 모바일 D램 1분기 최대 21% 뛴다…스마트폰 평균가 16.6% 오... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188170
 - 김나영 디지털뉴트리션 대표, 개인 맞춤형 AI 사운드로 건강관리 문턱 ... (venturesquare.net) https://www.venturesquare.net/1141427/
 - ' 보안 부실 은폐' 혐의 선관위 직원 2명 구속영장 기각 (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5239346
@@ -120,9 +126,3 @@
 - 비영리 비트코인 지갑 Bither, 2027년 운영 종료…AI 시대 보안 비용 감... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188167
 - 美 NSA “양자내성암호화 시급”… 구글 이어 앤트로픽까지 해킹 시도 (kmib.co.kr) https://www.kmib.co.kr/article/20261231501761
 - “대체 어디까지 추락하나”…비트코인 투자자들 ‘집단 멘붕’, 사상 ... (segye.com) https://www.segye.com/newsView/20270101500315?OutUrl=naver
-- 외국 장비 없인 멈추는 중국 반도체 …중고 기계까지 뜯는다 (g-enews.com) https://www.g-enews.com/view.php?ud=2026123123425851898c1ed9d56c_1
-- [사설] 갈라파고스 규제에 멈춰 선 디지털 금융 혁신 (joongang.co.kr) https://www.joongang.co.kr/article/25492591
-- 선관위 직원 구속영장 기각… 법원 "방어권을 보장할 필요가 있다" 특검... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089566
-- [신년사] 최인수 에너지신문 발행인 (energy-news.co.kr) https://www.energy-news.co.kr/news/articleView.html?idxno=231111
-- 경험, 의존했거나 무시했거나…증권사 연구원들의 '양극화 반성' (dailian.co.kr) https://www.dailian.co.kr/news/view/1734475/?sc=Naver
-- 삼성전자·SK하이닉스, 중국 공장 장비 반입 허가 갱신 난항 (kjdaily.com) https://www.kjdaily.com/article.php?aid=1798729637696862276

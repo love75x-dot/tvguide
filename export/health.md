@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-01 01:11 (한국 시간)
+갱신: 2027-01-01 02:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 44건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용, 효능
 - **독감** (질환·증상, 기사 40건) · 많이 다룬 방향: 효능, 부작용
@@ -18,6 +18,7 @@
 - **염증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 새해 뼈 위해 비타민K2 매일 먹었다면 이미 늦었다…기준은 '여성 90㎍·... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856619
 - 김나영 디지털뉴트리션 대표, 개인 맞춤형 AI 사운드로 건강 관리 문턱 ... (venturesquare.net) https://www.venturesquare.net/1141427/
 - [사이테크+] 설탕보다 10만배 달콤한 단백질 타우마틴은 어떻게 단맛을... (yna.co.kr) https://www.yna.co.kr/view/AKR20261230128400009?input=1195m
 - [날씨] 수도권, 체감온도 영하 20℃ 강추위· · ·한랭 질환 주의보 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3798307
@@ -47,4 +48,3 @@
 - 순천 성가롤로병원·코레일 전남본부, 심뇌혈관 질환 예방 ·응급대응 협... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6629905?utm_source=naver&utm_medium=article&utm_campaign=20261231184742
 - 경희대병원 이상열 교수, 새해 해돋이 나섰다가 저 혈당 위험…당뇨병 환... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217743
 - 고려대 안암병원 "새해 운동, 강도보다 꾸준함이 중요" (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217740
-- 전주서원시니어클럽 '구강건강관리 프로젝트' 진행 (hyunbulnews.com) https://www.hyunbulnews.com/news/articleView.html?idxno=507217

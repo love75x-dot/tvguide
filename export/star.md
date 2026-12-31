@@ -1,12 +1,11 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2027-01-01 01:11 (한국 시간)
+갱신: 2027-01-01 02:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 연기대상 초유의 돌발 상황…진기주, 시상 도중 잠들어 일동 '당황'[... (기사 1건) https://news.nate.com/view/20261231n27964
 - 손현주, 우수상 받고 SBS에 뼈 있는 한마디…"상 하나 만드는 거 별... (기사 5건) https://news.nate.com/view/20261231n30759
 - 소지섭, 상 떨어뜨리며 넘어질 뻔…방송사고 아닌 '손현주 도발' 퍼... (기사 1건) https://news.nate.com/view/20261231n30832
-- 前연인 하니 보고있는데…김준수 축하 공연, 특별한 인연 송중기도 ... (기사 7건) https://news.nate.com/view/20261231n29056
+- 前연인 하니 보고있는데…김준수 축하 공연, 특별한 인연 송중기도 ... (기사 10건) https://news.nate.com/view/20261231n29056
 - 김지원, '대선배' 손현주에 전부 양보…기싸움 사라진 역대급 '훈훈... (기사 1건) https://news.nate.com/view/20261231n30120
-- [속보] 남궁민·장혁, 공동 대상 터졌다…남궁민, 26년 만에 '트리플크라... (기사 2건) https://news.nate.com/view/20261231n30693
 - 야노시호는 진짜 꾸벅, 진기주는 잠든 척…KBS 시상식 휩쓴 '졸음 소동'... (기사 1건) https://news.nate.com/view/20261231n29836
 - 소지섭·윤경호는 '기립박수' 환호했는데…'차예련 논란' 의식? →주상욱... (기사 2건) https://news.nate.com/view/20261231n29301
 - '냉동미남' 김래원 뭐하고 사나 봤더니…시상식 깜짝 등장 '복귀' 예고 [순... (기사 1건) https://news.nate.com/view/20261231n30541
@@ -17,10 +16,40 @@
 - '결별 소식' 임지연·정은채, 볼살이 쏙 들어갔네…한층 야윈 듯한 연말 근... (기사 1건) https://news.nate.com/view/20261231n27893
 - 함은정 결혼생활 공개됐다…"시어머니가 차려준 생일상 싹 다 먹어" [KBS... (기사 1건) https://news.nate.com/view/20261231n29613
 - '살 더 빠졌나?' 손나은, 뼈말라 팔뚝 눈길 [MK포토] (기사 1건) https://news.nate.com/view/20261231n26334
-- '44세' 한가인, 편의점 김밥 데워 먹는 줄 몰랐다…"처음 들어" 충격 (자유... (기사 1건) https://news.nate.com/view/20261231n28787
-- 유재석 대상…전무후무한 통산 22번째 대기록 "모든 순간 감사해" [SBS ... (기사 5건) https://news.nate.com/view/20261231n00455
+- 유재석 대상…전무후무한 통산 22번째 대기록 "모든 순간 감사해" [SBS ... (기사 8건) https://news.nate.com/view/20261231n00455
 - [속보] 이혜영, 이상민과 공방 입 열었다…"부정확한 표현 사과, 경제적 피... (기사 2건) https://news.nate.com/view/20261231n14236
-- 故 구하라 금고 도둑, 이대로 묻히나…"공소시효 2주" vs "3년 더" (기사 1건) https://news.nate.com/view/20261231n17442
+- 뷔·장원영, 새해 앞두고 불거진 열애설…SNS서 추측 확산 (기사 2건) https://news.nate.com/view/20261231n14090
+- '친형' 멜로망스 김민석 외친 김우석→"아빠 소지섭 감사" 눈물 쏟은 서... (기사 1건) https://news.nate.com/view/20261231n29452
+- [SBS연기대상] '김부장', 이견 없는 '올해의 드라마'…소지섭 "많은 사랑... (기사 3건) https://news.nate.com/view/20261231n30785
 
 ## 최근 연예 기사
-
+- 'SBS 연기대상' 소지섭, 신인상 받은 SBS서 대상 영예… '김부장'으로 거둔 결실 [종합] (한국일보) https://news.google.com/rss/articles/CBMibkFVX3lxTFBTang3OVRlYzl0SVBQYWdfaUNyTlZXY3p1bWNpc2xIdE05UFlYeUtPR0ppTU96MW54Mlo2M2pOUERyb3gwdE5LdGhKYU8waXZZSTkwc1RRR2swbUpxVTRKTExybVlFSmdRQmkwa19B0gFzQVVfeXFMTWk4X2JxWGZ6VTNFTFVEdzlkRUZ6MUctN1N3MWpnY0t0cTkyU3VacDZUR0NBeER1c3ZacXY4TVdnSzFZRUNtcFJpdm90OG9OdHlXQm4zamhHRDhzVGZEbzlVOUI2amFmdlc2LTgzZTg0M2JDOA?oc=5
+- '김부장' 소지섭 대상…"마지막일 것 같아 받고 싶었다" [SBS 연기대상] (한국경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tNk5JUjBxNWwtd01namM4ZzdCYjNlNnNTc29MUlVCR0dFWE9lR1pHMENUMFoxdVo3OTViZTdBQVBLZ1NtLWRhdzlVR3pyU05CWTNhZXJqWlVWUQ?oc=5
+- 자타공인 '김부장'의 해…'대상' 소지섭→올해의 드라마상까지 8관왕 ‘올킬’[SBS 연기대상(종합)] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE9mb3RKbk1KMGt6T1dfNmNPRlMxRVZmOW5lcTQwVEYyNGFudEJlaEt3SVM2S01MaUFHdnRYT1JtWDRRcGdKQjVJNWx3bENNQWNrTklLUlcxaUVFMm5MOVlZVExTcGpIUlRDMUJxTnBNRmM?oc=5
+- 디스패치 1월 1일 열애설 뜰까…역대 커플은? (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTE10V3lKS0NVYjRjNUN0NmNjN3loMzVFUDFaSTRGMXhDLTFndzYtOTJZT2FqbFZaRWowNVh6NnFaaFdaT3VhYnFwT1pXV0ZjOER1NlJSWk91SjV5bVY1OHAwbzhR?oc=5
+- 지성·남궁민·장혁·소지섭 관통하는 공통점 [2026 연기대상] (www.newsq.co.kr) https://news.google.com/rss/articles/CBMiakFVX3lxTE41TFo2NDF6bmYtaExyV1hiYVBiSGJOUFZaTmJkU2hvU0FWZXZwakFleXhEYndPT0ZWbllkNlZvUXRxS29RVVhvVjBfSm9JbVE3bUd3dWpBaXhfNTNaTjZiampmQjF6ZXR3c3c?oc=5
+- 소지섭, 13년 만에 돌아와 생애 첫 SBS 대상 터졌다…순간 27.1% '김부장' 올해의 드라마까지 싹쓸이 (제민일보) https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2b0F0d1ZncHViWEZrYi03YURvTmQycTBDSVNqa2lpTnFkNVpORVpWX09mT0I5Mk1GUjMyTG1faGowNFd4T3RKLUJPUWVZVEYweW5PNmFTRnc0Nm8tSmdpbTdTZDVzdw?oc=5
+- SBS 연기대상 ‘김부장’ 올해의 드라마상 수상 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlNFlzVzZNUHdPQWZ5clVXdXNHMEtiUE02SEpJQWcwdTM5V25wSkhPTnlSYUpJUUhUOWFFUGh3SXZ6cWwzMW5qbG1QRQ?oc=5
+- [SBS연기대상] '김부장' 소지섭, 데뷔 첫 SBS 대상 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JcFN5Q21qZnV0bjZoWWI4cU5jSnA4LThBZ2VjbUlCT3pGc1c5V1BjVjdiMmx0S1JRMkF5TWh3VEtfdjV2QlMtZXZfU1lEZXc?oc=5
+- 유연석 “올해 한국 드라마 70주년…존경의 박수 보낸다” [2026 SBS 연기대상] (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ORFkyUS1IUFUwUUgzbXBYTzBVMVVBQU1XVXFadHk0ZS1laVBaVXhMd0g3cUtHRTlxYl9VZ21GWHc2TE1NazNodzdZNmRPRVMxZ2cyOTJMZ3ZsUUt5MmFaYk5UVFRkZw?oc=5
+- 'SBS 연기대상' 올해의 드라마상, '김부장'···"모든 이들의 노력이 모여서 김부장이 만들어졌다" (SBS연예뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFBheEdheEpXM0RrQ0hNRXNyZnBJWFh2X2RNYWxlMWVublhUN0otVDZQWGhfaGNTc09WVkJWYjZuWEZTU0drOGhkTFpLZlNPeG90bkNlS0ZpRWtuOXFZelFzZF9SWDFQWm9adEQtZzR30gFsQVVfeXFMT2k0Qm05OGFXS24wUkJ2d3gxTk5SbGRhdzdxUWw0R3lnRS1LY3VfS2V1Y3pIendWbmJ5QnhaRW5yaW5wUnEwN2pFRVpUaVJlSDdyeHBwRjdSRTRDOTlNNzdfZVZjdjNyTXQzWlQ5?oc=5
+- 역시 '김부장', 올해의 드라마상까지…소지섭 "생각보다 상이 무거워" [SBS 연기대상] (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTE5iMTl3dnp1X0pPTVRpejYwRlNjUEJ1WE9pLUtCbUFwdmpZdzI1Y01raTFYZDB6YUxWdEU0UVo4Vl85TUJrU3lHNHk2VkEtcmd1cl92RQ?oc=5
+- 문무 12회 자체 최고 시청률 6%…13회 1월 2일 방송 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KNjBQQUxTbVE2Z01jOVZFa19xWmJuaVVabk5zaFpfc1EyOVRwVUlSYlc0djI3cGJud0pZWEotaEN4QWE5RzRSeS0zVQ?oc=5
+- 이민호·김지원, 13년 전 ‘상속자들’ 소환…“유라헬 안녕, 더 예뻐졌다?” [SBS 연기대상] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE81UE9wbGk0dXozR1I4U1lQWGRnUTdGOEtnUWdJVmNmRVFOTlJUVGJFZjJhT2E3aTNKQWV2Znpxa0NLQ1JBbTd2VDZrT3ZfM0pnLUhmeG5kZHNQN0E?oc=5
+- 남궁민·장혁, 공동 대상···남지현 3관왕[2026 KBS 연기대상][종합] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxNWm5COUR3a19LMmhWeW0yQ05VelI5TGVZaWd3N093bEVTb3dlNU44cGxuUXJyMl9SWjQ3OU5ZeldXMDhKbjlZdE9yODlrZ0VhV3g5Nk5zZ01kRTNXWG8wbkd4YzNocnFlZHJ6NHNiaXVUcUpaWnJBOFExbzFKdlIyUm1CbzVVZmVFU2gtREJPNA?oc=5
+- SBS 연기대상, 2026 드라마 성과 돌아보고 2027 기대작 소개 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE03VFJnaXBpRGxGbjI3U1VfcnM2cnItbERSNlJrMGx3SVUzQkxoS05OUUdTaUNZQkhSVEhXeWxDYk04M2dBWWd4dnJFQQ?oc=5
+- 공유, 새 드라마 촬영장 단체 셀카…장르 불문 현장 소통 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE1tN2JUc3JOQVRNSXduRmVUR01aOGFkVC13UC1SS1dDdFRIdnN3Mjh0RlE2dl9JNWxVMFpKNG5FODlXN2ZYNExGU1EwcnpCMHpfdWFkODVscXl4cEw2SUdKS19rR0ZrMnR0dFhfY3RWMTRWUQ?oc=5
+- 남궁민, 男배우 최초 지상파 3사 대상 석권…‘단역’에서 드라마사의 주인공으로 [왓IS] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UOFJzOF85QTlXM25SVkpPY0hhdmhHQzBNZG96MzdlQzk1V3M1ek53LW5mUU5aUUZGNHNDaWt6T3JiN1lCYUtZWWh6SHJibHFycjJGYUFycXp6LXM?oc=5
+- 김용빈 방귀 대소동…새해 예능서 벌어진 해프닝 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pRERSUjdLbUxWNUhMZEpjaWhwbklxNVpySmR2Xzh3N3R2WVlsM0VIZk5IWGNuNUxPdFFKaG01SmJUSDZoTzc4a2ZPNA?oc=5
+- '9세 연하♥' 허경환, 결혼 철통 보안이었나…절친 양상국도 "몰랐다" (하하PD) (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNZTROUkJ5c29FR3IxLXZCZ1BOQ2ZLU09rcVMtaVBGcE9jcmdXUFVWODF4NE81OEMwNVJJb2J2ZmpLaGVIektHLTltQkU0dWdaOTYtRA?oc=5
+- 와 , 갑자기 야구 드라마가 풍년?! (울산저널i) https://news.google.com/rss/articles/CBMic0FVX3lxTE1oR2ZEa2t6UW95ZUhwZ0xuekZZd05rbGFObUNmZnNfVlA2RzdTdC1YWTVXS2RNQ1FZNEt0bThYQlVtUWdFWHV1a1NCaHdwa0ZDWFBKUDNEa1pXdzF2aHQ0cWF5NUhWMnZKeFkwQVY1WVpYOVU?oc=5
+- 2027년 1월 1일 디스패치 첫 열애설 주인공은? 역대 커플·보도 시간 보니 (아주경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lN0xrLVdwTW0zOUhMWk1oWTFEUGJUREM4eUdvdkRkeXBuLWRyVERXWHl6TFEyUEd6bFc0Z2g4QnAyTWRha3UtQi1FTGR4cTlxNlZSM3lwSGJFdw?oc=5
+- KBS 연기대상에 남궁민·장혁…"연기 특별하고 절실해" (연합뉴스) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xdVdmRkVxQXhvRGtGZVF4bUpzRzVVZ0RfNzE5bHZQd1lHOU9QNmY5b3lWa09pVVhZQ19MSDZUWkhFeERnQVlpUUMzeDJlSWhhWnVnTFJzd2NmWTDSAWBBVV95cUxNMnNPVWlTWXZYWXNPdDc1dlZ6M20yYmQzOFlJenpkWjBnOU1HT1U4Nmx1T0tOVVNjUXMxZmJLVktkdWRxcHdGQldiWExJblMtTXVyUF9kUmE1dFdnU1lWYVc?oc=5
+- 'KBS 연기대상', 또 공동 대상… 지상파 3사 석권 남궁민·2번째 대상 장혁 [종합] (한국일보) https://news.google.com/rss/articles/CBMic0FVX3lxTFAxNG9JMUdYWk5kLTFBcVoyZHAzb3B5WF9OQ29YV1lYWHkwcFBwZG1iYjJWblZCUXpxU3l0TTZ1b3oxN0VsWFczaVp5NXhoTzI1N1EzTmRGYmlkNG1nR2ctNzdyMmtsTnhDVDlqMnJtTFlKUmPSAXNBVV95cUxQMTRvSTFHWFpOZC0xQXFaMmRwM29weVhfTkNvWFdZWFh5MHBQcGRtYmIyVm5WQlF6cVN5dE02dW96MTdFbFhXM2laeTV4aE8yNTdRM05kRmJpZDRtZ0dnLTc3cjJrbE54Q1Q5ajJybUxZSlJj?oc=5
+- ‘닥터X’에 팀워크상 뺏긴 ‘김부장’ 올해의 드라마상 쾌거 “이 상이 더 무겁네요” [SBS 연기대상] (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE1zbXpCWEQ5Rl8yclEwaHVHRHR0RkluR3l5MlFGajJ3QThCd251bUctV2h1blVhNVBNcVpnOUNCV0dxWklZU0NkdnFJN2pWbUt4ZTRfTnBXSlE4Y1VMbVBKQnZEbFI1RWlTT1Z1TkJrNGFBWkRlcnNnRHFaTQ?oc=5
+- 지석진 예능인상 수상 “3년 만에 다시 큰 상” (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mWFlCejlhQ3pTYkhDZTF6TDkxTXFDdTZpcVFjTG0xME50NXlfLURydFNUNkRhSkw0T2o1MVA0U3hMZ0ZuZXlIeUV0TQ?oc=5
+- [KBS 연기대상] 남궁민·장혁 공동 대상…그랜드슬램 달성에 서강준·남지현 3관왕 (종합) (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GR3pILXhKYTBweU5UQmp1SXpkN3YwWXVTWFA3REJYdjRJRHEyRGlWU3RUbnVsZHhCRFpEQ0dVT2tmYVNTcHA0S045VlB1c0hHeE42Q2h6RFItYVU?oc=5
+- [SBS연기대상] '김부장', 이견 없는 '올해의 드라마'…소지섭 "많은 사랑 감사" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZVlBJSm1jWkxUMGlUbWNmVlVfQlBRRjFIemZZWlFuRU85Qk05Z3BIdnU3aVNJUmVjOURrQjJ1NTNJTkNWX0dxT09WM056bFk?oc=5
+- 소지섭 '김부장', 올해의 드라마상 [2026 SBS 연기대상] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5ib241eE1MNXVKa0hMaW5kSE1lLVQyTmdZRW5tTEQ3MlRyeG52ejVlRHJfNndld2N3NTZFOWQ2TU91UDlWc3BHbDJqOWxEeDM1X2k0V05zZGk3S0FQeWlXbDBKcEZrUDBmWmpYdmNGNzFPZTQ?oc=5
+- 남궁민, 男배우 최초 방송3사 연기대상 그랜드슬램 "드라마가 하루의 위로가 되길" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE52ZXV4RklhYkVuSjVGVG1ONWJnUFd6WUpabTBqR0t0UWJsRTU3SVpLOWJVbXg4UWZyN2tWRE43YjRHNi1CNEFFUDgxMGhoZTdFUmlzY1pyODk5RnZ4bXR2Y0pjVE1BZw?oc=5
+- 남궁민, 장혁과 공동 대상 3사 그랜드슬램 달성 “아픈 부친께 상 바쳐”(종합)[KBS 연기대상] (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CMVppMHJKUHRpQkpPV3Q1UUg1ZFVYbEhDOVFKVjBseVVmdHVfMHFLVkhIbHFkd0NvLVY4QzQ1SjhIeE5fcGk2cDdJbDIxR3BnaUhIWEJWWlQtazhvVEtmQWo1dU1yX2xh?oc=5

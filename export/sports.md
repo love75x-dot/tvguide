@@ -1,21 +1,21 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-31 20:08 (한국 시간)
+갱신: 2026-12-31 21:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 146건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과, 부상
-- **손흥민** (축구, 기사 35건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
-- **김민재** (축구, 기사 22건) · 많이 다룬 방향: 이적·계약, 대표팀
-- **이강인** (축구, 기사 22건) · 많이 다룬 방향: 이적·계약, 대표팀
-- **KLPGA** (골프, 기사 20건) · 많이 다룬 방향: 경기 결과, 이적·계약
+- **K리그** (축구, 기사 136건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
+- **손흥민** (축구, 기사 31건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
+- **김민재** (축구, 기사 21건) · 많이 다룬 방향: 이적·계약, 대표팀
+- **이강인** (축구, 기사 19건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **페이커** (기타 종목, 기사 19건)
-- **신유빈** (기타 종목, 기사 16건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
-- **안세영** (기타 종목, 기사 14건)
+- **KLPGA** (골프, 기사 17건) · 많이 다룬 방향: 경기 결과, 이적·계약
+- **안세영** (기타 종목, 기사 16건)
 - **KBO** (야구, 기사 13건) · 많이 다룬 방향: 이적·계약
-- **김연경** (배구, 기사 10건) · 많이 다룬 방향: 대표팀
+- **신유빈** (기타 종목, 기사 12건) · 많이 다룬 방향: 경기 결과, 부상
+- **구자욱** (야구, 기사 9건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **김연경** (배구, 기사 9건) · 많이 다룬 방향: 대표팀
 - **V리그** (배구, 기사 8건) · 많이 다룬 방향: 부상, 경기 결과
-- **구자욱** (야구, 기사 8건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **이정현** (농구, 기사 7건) · 많이 다룬 방향: 대표팀
-- **T1** (기타 종목, 기사 6건)
+- **정지윤** (배구, 기사 7건) · 많이 다룬 방향: 경기 결과
 - **김도영** (야구, 기사 6건)
+- **오현규** (축구, 기사 6건) · 많이 다룬 방향: 경기 결과, 이적·계약
 
 ## 지금 스포츠 이슈
 1. **김민혁** (언론사 31곳)
@@ -26,51 +26,51 @@
    - ‘페이커’ 이상혁, 연말 또 기부…마음 씀씀이도 월드클래스 https://www.edaily.co.kr/News/Read?newsId=03716246645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
    - T1 '페이커' 이상혁, 강서구 취약계층 위해 3,000만원 기부 https://www.khgames.co.kr/news/articleView.html?idxno=311857
    - 경기장 밖에서도 빛나는 '페이커' 이상혁, 따뜻한 겨울나기에 3,000만 원... https://www.gamechosun.co.kr/webzine/article/view.php?no=229886
-3. **K리그** (언론사 25곳)
+3. **울산** (언론사 24곳)
+   - [오피셜] '파격' 울산이 43년 전통을 깼다! '월드컵 32강' 명장 포포비치... https://www.spotvnews.co.kr/news/articleView.html?idxno=1027996
+   - '첫 이적' 결심한 박대원, 울산이 품었다…"명문 구단에 합류하게 돼 기... https://mhnse.com/news/articleView.html?idxno=1760815
+   - 울산 HD, 구단 사상 최초 외국인 사령탑 토니 포포비치 선임 “진심으로... https://sports.donga.com/sports/article/all/20261231/135300592/1
+4. **계약** (언론사 24곳)
+   - 기성용, 포항과 계약 종료…은퇴 등 거취에 관심 http://www.yonhapnewstv.co.kr/news/MYH20261231201948OyV
+   - KT, 창단 멤버 김민혁과 4년 최대 20억 FA 계약… KBO FA 시장 사상 최초 ... https://www.mediapen.com/news/view/1148360
+   - 프로야구 FA 시장 사상 첫 1000억 시대…김민혁, KT와 4년 20억원 계약 https://www.edaily.co.kr/News/Read?newsId=03457126645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+5. **K리그** (언론사 21곳)
    - [오피셜] 미쳤다! 이승우, 연봉 1억 7,000만 원 인상, K리그 韓 선수 1위... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553829549
    - K리그 1 부천, 공격수 안재준과 다시 동행 “더 좋은 모습으로” https://www.sportsworldi.com/newsView/20261231512617
    - K리그 2 충북청주, 공격수 홍석준 영입… 4개월 만에 친정팀 복귀 https://www.sportsworldi.com/newsView/20261231512148
-4. **작은 거인** (언론사 12곳)
-   - [오피셜] "선택에 망설임은 없었다" FC서울, '160cm 작은 거인' 김현욱 영... https://www.interfootball.co.kr/news/articleView.html?idxno=701864
-   - [공식발표] FC서울, 베테랑 공격자원 김현욱 영입…'검붉은 작은 거인이... https://www.mydaily.co.kr/page/view/2026123117105684479
-   - FC서울, ‘작은 거인’ 김현욱 영입…“선택에 망설임 없었다” https://www.sportsseoul.com/news/read/1659982?ref=naver
-5. **울산** (언론사 23곳)
-   - 토니 포포비치, 울산 HD 첫 외국인 감독으로 부임 https://www.topstarnews.net/news/articleView.html?idxno=16315341
-   - K리그1 울산, 호주 국가대표 사령탑 출신 포포비치 감독 선임 https://www.yna.co.kr/view/AKR20261231159100007?input=1195m
-   - 포포비치, 웨스턴 시드니 창단 첫해 우승·ACL 정상 경력 안고 울산 사령... https://www.wikitree.co.kr/articles/1188133
 6. **한국전력** (언론사 15곳)
    - '승승승승 미쳤다' 1위팀 한국전력 왜 이리 잘나가나…석진욱 상승세 비... https://www.mydaily.co.kr/page/view/2026123111324075180
    - 남자배구 한국전력, 파죽의 4연승으로 선두 굳히기… '해체설 진화' OK저... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437330
    - 한국전력, '해체 논란' OK저축은행 꺾고 4연승 선두 질주…여자부 기업... https://www.fnnews.com/news/202612302252550961
 
 ## 최근 24시간 스포츠 소식
-- 김민혁 kt 잔류에 1천18억원… 프로야구 FA 시장, 사상 첫 1천억원 돌파 (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437363
-- [오피셜] 벤투의 전북 현대, 韓 국대 미드필더와 함께한다...해외 진출설... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553830340
-- "고수익 보장 가짜 사이트에 속아 억대 뜯겨".. 투자 사기 '주의' (jmbc.co.kr) http://www.jmbc.co.kr/news/view/71084
-- 김민혁이 연 FA 1천억 시대…송진우 7억에서 구자욱 308억까지 (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5239323
-- '갑작스러운 경질' 광주 이정규 감독 본인 등판! 장문의 입장문 내며 "근... (goal.com) https://www.goal.com/kr/뉴스/a/bltf27a5c2311ecdc2a
-- 아직도 손흥민 공백 메우지 못한 토트넘, 득점력 보강 위해 '15 경기 13골... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103109
-- 韓 축구 대형 호재! '특급 조커' 오현규, 베식타스 주전 골잡이로 거듭... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701873
-- [사진]현대건설, 좋아 (osen.co.kr) http://www.osen.co.kr/article/G1112930733
-- [사진]정지윤 강타 (osen.co.kr) http://www.osen.co.kr/article/G1112930727
-- [사진]정지윤, 나이스 (osen.co.kr) http://www.osen.co.kr/article/G1112930728
-- [사진]정지윤, 내가 받았다 (osen.co.kr) http://www.osen.co.kr/article/G1112930730
-- [사진]김다인, '이건 몰랐지' (osen.co.kr) http://www.osen.co.kr/article/G1112930731
-- [사진]김다인, 표정으로 말해요 (osen.co.kr) http://www.osen.co.kr/article/G1112930732
-- [사진]김세빈, 속공이다 (osen.co.kr) http://www.osen.co.kr/article/G1112930734
-- [사진]정지윤, 득점 좋아 (osen.co.kr) http://www.osen.co.kr/article/G1112930729
-- [사진]강소휘, 블로킹 피해 강타 (osen.co.kr) http://www.osen.co.kr/article/G1112930726
-- [사진]은퇴식 앞둔 황연주 (osen.co.kr) http://www.osen.co.kr/article/G1112930722
-- [사진]정지윤, 신난다 (osen.co.kr) http://www.osen.co.kr/article/G1112930723
-- [사진]배유나, 아쉽네 (osen.co.kr) http://www.osen.co.kr/article/G1112930725
-- [사진]강서우, '다시' (osen.co.kr) http://www.osen.co.kr/article/G1112930724
-- 토니 포포비치, 울산 HD 첫 외국인 감독으로 부임 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16315341
-- 한때 이정후 동료였는데 어쩌다…시즌 중 트레이드→또 트레이드설 휩싸... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027961
-- '이럴 수가' 빙판길 꽈당→타율 .116 대충격, 66억 김하성 부활 가능한가... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123113220177856
-- '무려 1000억 콸콸콸!'…역대급 FA 시장, 어떻게 가능했나? '닥치고 우승... (xportsnews.com) https://www.xportsnews.com/article/2234101
-- 서울 이랜드, '중원의 언성 히어로' 윤석주와 재계약 체결 (stoo.com) http://www.stoo.com/article.php?aid=110645276372
-- K리그1 울산, 호주 국가대표 사령탑 출신 포포비치 감독 선임 (yna.co.kr) https://www.yna.co.kr/view/AKR20261231159100007?input=1195m
-- 포포비치, 웨스턴 시드니 창단 첫해 우승·ACL 정상 경력 안고 울산 사령... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188133
-- 광주FC 이정규 감독 "해임 정당성 인정 못 해"…사외이사들도 반발 (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202612310074
-- ‘항저우 금메달리스트’ 안재준, “부천에서 다시 좋은 모습 보여드리... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1760807
-- 주천희, 7년 기다림 끝난다…신유빈과 세계 정상 도전 (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=41995
+- "화내서 미안해" 돌풍의 삼성 이렇게 잘하고 있는데... '식버지'는 왜 반... (rookie.co.kr) http://www.rookie.co.kr/news/articleView.html?idxno=133615
+- '대전보다 66억 덜 쓰고 우승' FC서울…연봉킹은 세징야 20억 5천 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856578
+- [AI그래픽] 31일 KOVO 우리카드-현대캐피탈전, 현대캐피탈 블로킹 11-6 우... (newspim.com) https://www.newspim.com/news/view/20261231001079
+- "허벅지야 밥 먹자"..설인아·한지현, 덕유산 10KM 트레일런 도전 [무쇠... (starnewskorea.com) https://www.starnewskorea.com/broadcast-show/2026/12/31/2026123120355490479
+- 청춘의 패기, 관록의 투혼… 꿈, 羊껏 펼쳐라 (segye.com) https://www.segye.com/newsView/20261231510226?OutUrl=naver
+- '허수봉 돌아오니 셧아웃!' 레오 66.7% 맹폭+블로킹 11개 압도… 현대캐... (sportschosun.com) https://www.sportschosun.com/volleyball/2026-12-31/202612310100180620013666
+- 레오·장추안 폭발한 현대캐피탈, 우리카드 완파하고 2위 도약 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16315409
+- 양현종 200승· 안세영 12승… ‘도장깨기’ 도전은 계속된다 (segye.com) https://www.segye.com/newsView/20261231510227?OutUrl=naver
+- 올림픽 없어도 뜨겁다… 태극전사들, 예열 완료 (segye.com) https://www.segye.com/newsView/20261231510224?OutUrl=naver
+- [AI상보] '레오·장추안 31점 합작' 현대캐피탈, 우리카드 3-0 셧아웃승…... (newspim.com) https://www.newspim.com/news/view/20261231001076
+- 레오·장추안 31점 합작 현대캐피탈, 우리카드 4연패 몰고 2연패 탈출 2... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123120564538284
+- [공식발표] 서울 이랜드, 윤석주와 재계약…'묵묵함으로 승격 길 닦는다... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123117582921519
+- [오피셜] '파격' 울산이 43년 전통을 깼다! '월드컵 32강' 명장 포포비치... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027996
+- [사진]강소휘, 추격하자 (osen.co.kr) http://www.osen.co.kr/article/G1112930845
+- [사진]강소휘, 블로킹 넘기자 (osen.co.kr) http://www.osen.co.kr/article/G1112930846
+- [사진]강소휘, 내가 해결한다 (osen.co.kr) http://www.osen.co.kr/article/G1112930847
+- [사진]김예인 치어리더, 미소 머금고 (osen.co.kr) http://www.osen.co.kr/article/G1112930844
+- [사진]마미, 이 악물고 (osen.co.kr) http://www.osen.co.kr/article/G1112930848
+- [사진]정지윤-이윤정, '네트를 사이에 두고' (osen.co.kr) http://www.osen.co.kr/article/G1112930827
+- [사진]조던 강타 (osen.co.kr) http://www.osen.co.kr/article/G1112930826
+- [사진]도로공사, 신난다 (osen.co.kr) http://www.osen.co.kr/article/G1112930824
+- [사진]이예림, 세트 끝냈다 (osen.co.kr) http://www.osen.co.kr/article/G1112930830
+- [사진]정지윤, 내가 해결사 (osen.co.kr) http://www.osen.co.kr/article/G1112930828
+- [사진]김세인 강타 (osen.co.kr) http://www.osen.co.kr/article/G1112930829
+- [사진]이예림, 틀어서 (osen.co.kr) http://www.osen.co.kr/article/G1112930825
+- [사진]김세빈, 득점이야 (osen.co.kr) http://www.osen.co.kr/article/G1112930823
+- [특별대담] 대전의 심장 '캡틴' 주민규…"이제는 우승이다" (tjb.co.kr) https://www.tjb.co.kr/news05/bodo/view/id/107859
+- 2026년 '연봉킹'은 전북 이승우‥최다 지출은 대전 (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nwdesk/article/10004566_37004.html
+- 광주FC 해임 후폭풍…감독·사외이사 동시 반발 (news1.kr) https://www.news1.kr/local/gwangju-jeonnam/6405053
+- '우승 주역' 정승원, 돌연 작별 선언‥"주어진 소임 다했다" (imnews.imbc.com) https://imnews.imbc.com/replay/2026/nwdesk/article/10004565_37004.html

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:08:45.655292+09:00",
+ "updated": "2026-12-31T21:08:49.932846+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -211,46 +211,6 @@
    ]
   },
   {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 12,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "새해 다이어트 D-1… \"내일부터 참는다?\", 오히려 과식 유발할 수도",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72223",
-     "t": "2026-12-31T19:02:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "살 빼면 예뻐지는 거 아니야?…30대 이후 다이어트 때 챙겨야 할 영양소",
-     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612311108001&code=7",
-     "t": "2026-12-31T11:09:00+09:00",
-     "by": "lady.khan.co.kr"
-    },
-    {
-     "title": "다이어트 한약 '성분·배합 동일'…택배 재주문 될까",
-     "link": "https://www.consumuch.com/news/articleView.html?idxno=79735",
-     "t": "2026-12-31T09:48:00+09:00",
-     "by": "consumuch.com"
-    },
-    {
-     "title": "'14kg 감량' 한혜연, 형광 주황 패딩까지 소화하네··· 다이어트 효과 ...",
-     "link": "http://www.osen.co.kr/article/G1112930290",
-     "t": "2026-12-30T23:59:00+09:00",
-     "by": "osen.co.kr"
-    },
-    {
-     "title": "똑같이 5㎏ 뺐는데 단백질 손실은 2배… 다이어트 '이렇게' 하지 마세요",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61076",
-     "t": "2026-12-30T23:08:00+09:00",
-     "by": "weekly.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "단백질",
    "kind": "영양제",
    "count": 12,
@@ -328,6 +288,46 @@
      "link": "https://www.joongang.co.kr/article/25492134",
      "t": "2026-12-30T17:09:00+09:00",
      "by": "joongang.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 11,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "새해 다이어트 D-1… \"내일부터 참는다?\", 오히려 과식 유발할 수도",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72223",
+     "t": "2026-12-31T19:02:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "살 빼면 예뻐지는 거 아니야?…30대 이후 다이어트 때 챙겨야 할 영양소",
+     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612311108001&code=7",
+     "t": "2026-12-31T11:09:00+09:00",
+     "by": "lady.khan.co.kr"
+    },
+    {
+     "title": "다이어트 한약 '성분·배합 동일'…택배 재주문 될까",
+     "link": "https://www.consumuch.com/news/articleView.html?idxno=79735",
+     "t": "2026-12-31T09:48:00+09:00",
+     "by": "consumuch.com"
+    },
+    {
+     "title": "'14kg 감량' 한혜연, 형광 주황 패딩까지 소화하네··· 다이어트 효과 ...",
+     "link": "http://www.osen.co.kr/article/G1112930290",
+     "t": "2026-12-30T23:59:00+09:00",
+     "by": "osen.co.kr"
+    },
+    {
+     "title": "똑같이 5㎏ 뺐는데 단백질 손실은 2배… 다이어트 '이렇게' 하지 마세요",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61076",
+     "t": "2026-12-30T23:08:00+09:00",
+     "by": "weekly.chosun.com"
     }
    ]
   },
@@ -412,9 +412,49 @@
    ]
   },
   {
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "전이성 대장암 신약에 건보 적용…‘약값 걱정’ 2000명, 한시름 놨다",
+     "link": "https://www.khan.co.kr/article/202612312015015",
+     "t": "2026-12-31T20:15:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "“암 최악 조합 매일 먹었다”…그 한의사가 놓친 대장암 신호",
+     "link": "https://www.joongang.co.kr/article/25492479",
+     "t": "2026-12-31T16:06:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "새해부터 전이성 대장암 3차 치료제도 건보 적용···희귀질환 77개 본...",
+     "link": "https://www.khan.co.kr/article/202612311556001",
+     "t": "2026-12-31T15:56:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "“비싼 약값에 치료 포기했는데”···새해부터 전이성 대장암 3차 치료...",
+     "link": "https://www.khan.co.kr/article/202612311556001",
+     "t": "2026-12-31T15:56:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "\"우리 집안 암, 우연일까 유전일까\"...난소암, 대장암 확인해야 [헬스체...",
+     "link": "https://www.fnnews.com/news/202612311105507920",
+     "t": "2026-12-31T11:18:00+09:00",
+     "by": "fnnews.com"
+    }
+   ]
+  },
+  {
    "name": "혈압",
    "kind": "질환·증상",
-   "count": 10,
+   "count": 9,
    "angles": [
     "에 좋은",
     "먹는 법",
@@ -492,46 +532,6 @@
      "link": "https://www.thepowernews.co.kr/view.php?ud=2026122917084411456cf2d78c68_7",
      "t": "2026-12-30T10:02:00+09:00",
      "by": "thepowernews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "“암 최악 조합 매일 먹었다”…그 한의사가 놓친 대장암 신호",
-     "link": "https://www.joongang.co.kr/article/25492479",
-     "t": "2026-12-31T16:06:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "새해부터 전이성 대장암 3차 치료제도 건보 적용···희귀질환 77개 본...",
-     "link": "https://www.khan.co.kr/article/202612311556001",
-     "t": "2026-12-31T15:56:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "“비싼 약값에 치료 포기했는데”···새해부터 전이성 대장암 3차 치료...",
-     "link": "https://www.khan.co.kr/article/202612311556001",
-     "t": "2026-12-31T15:56:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "\"우리 집안 암, 우연일까 유전일까\"...난소암, 대장암 확인해야 [헬스체...",
-     "link": "https://www.fnnews.com/news/202612311105507920",
-     "t": "2026-12-31T11:18:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "수술 어렵다는 말에 막막한 ‘대장암 간 전이’⋯무턱대고 절망할 필요...",
-     "link": "https://kormedi.com/?p=2934092",
-     "t": "2026-12-31T07:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -702,35 +702,6 @@
    ]
   },
   {
-   "name": "코로나",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "독감 도 코로나도 아닌데 아프다?… 美 뒤덮은 '미스터리 바이러스'의 실...",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004564",
-     "t": "2026-12-31T16:16:00+09:00",
-     "by": "it.chosun.com"
-    },
-    {
-     "title": "미국 독감 환자 벌써 1000만 명…유럽선 코로나19까지 기승, 국내 상황은...",
-     "link": "https://kormedi.com/?p=2932902",
-     "t": "2026-12-29T12:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "남원시, 코로나19 무료 예방접종 독려…고위험군 접종 당부",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794835",
-     "t": "2026-12-28T21:02:00+09:00",
-     "by": "gukjenews.com"
-    }
-   ]
-  },
-  {
    "name": "피로",
    "kind": "질환·증상",
    "count": 3,
@@ -880,6 +851,26 @@
      "link": "https://www.catchnews.kr/news/articleView.html?idxno=132225",
      "t": "2026-12-30T10:38:00+09:00",
      "by": "catchnews.kr"
+    }
+   ]
+  },
+  {
+   "name": "코로나",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "독감 도 코로나도 아닌데 아프다?… 美 뒤덮은 '미스터리 바이러스'의 실...",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004564",
+     "t": "2026-12-31T16:16:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
+     "title": "미국 독감 환자 벌써 1000만 명…유럽선 코로나19까지 기승, 국내 상황은...",
+     "link": "https://kormedi.com/?p=2932902",
+     "t": "2026-12-29T12:06:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },

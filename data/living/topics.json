@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-31T20:08:45.655292+09:00",
+ "updated": "2026-12-31T21:08:49.932846+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 68,
+   "count": 69,
    "angles": [
     "주의",
     "절약",
     "방법"
    ],
    "items": [
+    {
+     "title": "영종구, 도시가스 미공급 지역 가구에 난방 비 지원",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798201",
+     "t": "2026-12-31T20:14:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "반려조 날아다니는 겨울 실내, 난방 기 접촉 주의",
      "link": "https://www.vegannews.co.kr/news/article.html?no=434623",
@@ -34,12 +40,6 @@
      "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=207399",
      "t": "2026-12-31T13:36:00+09:00",
      "by": "sisaon.co.kr"
-    },
-    {
-     "title": "제천농협, 제천지역 경로당에 난방 비 5370만원 '기탁'",
-     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2459338",
-     "t": "2026-12-31T13:12:00+09:00",
-     "by": "ccdailynews.com"
     }
    ]
   },
@@ -244,12 +244,18 @@
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 7,
+   "count": 8,
    "angles": [
     "방법",
     "주의"
    ],
    "items": [
+    {
+     "title": "부천시, 내년 2월까지 수도계량기 동파 대응체계 가동",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798211",
+     "t": "2026-12-31T20:38:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "밤새 수도꼭지 얼마나 틀어놔야 할까…우리집 동파 예 방법",
      "link": "https://www.nongmin.com/article/20261231500323",
@@ -273,12 +279,6 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=03476806645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-30T12:47:00+09:00",
      "by": "edaily.co.kr"
-    },
-    {
-     "title": "\"수도시설 동파 땐 강릉시에 신고하세요\" 겨울철 피해 예방 ·시민 불편...",
-     "link": "https://www.kado.net/news/articleView.html?idxno=2094510",
-     "t": "2026-12-30T00:05:00+09:00",
-     "by": "kado.net"
     }
    ]
   },
@@ -319,38 +319,6 @@
      "link": "https://www.chosun.com/economy/tech_it/2026/12/29/VDBR75CILNBV3BWU27WG22XUOU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "t": "2026-12-29T00:34:00+09:00",
      "by": "chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "결로",
-   "kind": "청소·세탁",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "경북과학대, 사과 유통 결로 예측 ‘스마트 포장기술’ 현장 실증 성공",
-     "link": "http://www.breaknews.com/1264911",
-     "t": "2026-12-29T12:56:00+09:00",
-     "by": "breaknews.com"
-    },
-    {
-     "title": "경북과학대, 사과 유통 과정 결로 잡는 ‘스마트 포장’ 실증 평가",
-     "link": "https://www.kbsm.net/news/view.php?idx=547851",
-     "t": "2026-12-29T10:44:00+09:00",
-     "by": "kbsm.net"
-    },
-    {
-     "title": "경북과학대, 농산물 결로 예방 스마트 유통기술 실증 성공",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=735797",
-     "t": "2026-12-29T10:42:00+09:00",
-     "by": "hidomin.com"
-    },
-    {
-     "title": "사과 운송 중 결로 예측한다…경북과학대, 스마트 포장 현장 실증",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04624806645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-28T20:28:00+09:00",
-     "by": "edaily.co.kr"
     }
    ]
   },
@@ -420,6 +388,32 @@
      "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93469",
      "t": "2026-12-28T22:16:00+09:00",
      "by": "woodkorea.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "결로",
+   "kind": "청소·세탁",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "경북과학대, 사과 유통 결로 예측 ‘스마트 포장기술’ 현장 실증 성공",
+     "link": "http://www.breaknews.com/1264911",
+     "t": "2026-12-29T12:56:00+09:00",
+     "by": "breaknews.com"
+    },
+    {
+     "title": "경북과학대, 사과 유통 과정 결로 잡는 ‘스마트 포장’ 실증 평가",
+     "link": "https://www.kbsm.net/news/view.php?idx=547851",
+     "t": "2026-12-29T10:44:00+09:00",
+     "by": "kbsm.net"
+    },
+    {
+     "title": "경북과학대, 농산물 결로 예방 스마트 유통기술 실증 성공",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=735797",
+     "t": "2026-12-29T10:42:00+09:00",
+     "by": "hidomin.com"
     }
    ]
   },

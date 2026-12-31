@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T20:08:45.655292+09:00",
+ "updated": "2026-12-31T21:08:49.932846+09:00",
  "car": [
   {
    "name": "LG전자",
-   "count": 44,
+   "count": 39,
    "items": [
     {
      "title": "LG전자, AI가 차량 기능 통합하는 전장 솔루션 '온스파이어' 공개",
@@ -75,7 +75,7 @@
   },
   {
    "name": "CES",
-   "count": 25,
+   "count": 24,
    "items": [
     {
      "title": "60돌 맞은 CES, 가전 넘어 AI·우주·정책 격전장으로",
@@ -220,42 +220,6 @@
  ],
  "moto": [
   {
-   "name": "오토바 사고",
-   "count": 14,
-   "items": [
-    {
-     "title": "10대 잇단 오토바이 사고…2명 사망·2명 부상",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753333&ref=A",
-     "t": "2026-12-31T19:43:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "부산 10대 몰던 오토바이 사고 잇따라 4명 사상",
-     "link": "https://news.knn.co.kr/news/article/196547",
-     "t": "2026-12-31T17:36:00+09:00",
-     "by": "knn.co.kr"
-    },
-    {
-     "title": "10대 운전하던 오토바이 사고 잇따라..2명 사망, 2명 중경상",
-     "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=293481",
-     "t": "2026-12-31T14:32:00+09:00",
-     "by": "busanmbc.co.kr"
-    },
-    {
-     "title": "부산서 잇단 10대 ' 오토바이 사고'…고교생 2명 숨지고 중학생 2명 부상",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=247645",
-     "t": "2026-12-31T11:42:00+09:00",
-     "by": "ngonews.kr"
-    },
-    {
-     "title": "부산서 오토바이 사고 잇따라…10대 2명 숨지고 3명 부상",
-     "link": "https://www.munhwa.com/article/11642597?ref=naver",
-     "t": "2026-12-31T11:26:00+09:00",
-     "by": "munhwa.com"
-    }
-   ]
-  },
-  {
    "name": "전기 이륜차",
    "count": 13,
    "items": [
@@ -288,6 +252,42 @@
      "link": "https://www.newstree.kr/article/view/ntr202612300016",
      "t": "2026-12-30T17:50:00+09:00",
      "by": "newstree.kr"
+    }
+   ]
+  },
+  {
+   "name": "오토바 사고",
+   "count": 13,
+   "items": [
+    {
+     "title": "10대 잇단 오토바이 사고…2명 사망·2명 부상",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753333&ref=A",
+     "t": "2026-12-31T19:43:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "부산 10대 몰던 오토바이 사고 잇따라 4명 사상",
+     "link": "https://news.knn.co.kr/news/article/196547",
+     "t": "2026-12-31T17:36:00+09:00",
+     "by": "knn.co.kr"
+    },
+    {
+     "title": "10대 운전하던 오토바이 사고 잇따라..2명 사망, 2명 중경상",
+     "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=293481",
+     "t": "2026-12-31T14:32:00+09:00",
+     "by": "busanmbc.co.kr"
+    },
+    {
+     "title": "부산서 잇단 10대 ' 오토바이 사고'…고교생 2명 숨지고 중학생 2명 부상",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=247645",
+     "t": "2026-12-31T11:42:00+09:00",
+     "by": "ngonews.kr"
+    },
+    {
+     "title": "부산서 오토바이 사고 잇따라…10대 2명 숨지고 3명 부상",
+     "link": "https://www.munhwa.com/article/11642597?ref=naver",
+     "t": "2026-12-31T11:26:00+09:00",
+     "by": "munhwa.com"
     }
    ]
   },

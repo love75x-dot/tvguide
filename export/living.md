@@ -1,21 +1,21 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-31 16:08 (한국 시간)
+갱신: 2026-12-31 16:55 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 69건) · 많이 다룬 방향: 주의, 절약, 방법
-- **김장** (계절 살림, 기사 36건)
+- **난방** (계절 살림, 기사 68건) · 많이 다룬 방향: 주의, 절약, 방법
+- **김장** (계절 살림, 기사 35건)
 - **전기요금** (생활비·절약, 기사 27건) · 많이 다룬 방향: 절약, 주의
 - **관리비** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약
 - **페인트** (인테리어·가구, 기사 12건)
-- **보일러** (계절 살림, 기사 10건) · 많이 다룬 방향: 절약, 방법
-- **가습기** (계절 살림, 기사 9건) · 많이 다룬 방향: 주의
+- **보일러** (계절 살림, 기사 9건) · 많이 다룬 방향: 절약, 방법
+- **가습기** (계절 살림, 기사 7건) · 많이 다룬 방향: 주의
 - **동파** (계절 살림, 기사 6건) · 많이 다룬 방향: 주의
-- **결로** (청소·세탁, 기사 5건)
+- **결로** (청소·세탁, 기사 4건)
 - **절약** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 방법
 - **정리** (정리·수납, 기사 4건) · 많이 다룬 방향: 방법
-- **곰팡이** (청소·세탁, 기사 3건) · 많이 다룬 방향: 방법
 - **난방비** (생활비·절약, 기사 3건)
 - **생활비** (생활비·절약, 기사 3건)
 - **이사** (정리·수납, 기사 3건)
+- **곰팡이** (청소·세탁, 기사 2건) · 많이 다룬 방향: 방법
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **영양제** (생활·건강) 클릭 ▲67% · 블로그 후기 6562890
@@ -33,6 +33,11 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- NH농협은행, 겨울철 취약계층 식생활 부담 덜어준다 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=146131
+- 교보생명, 관악구 겨울나기 식료품 100가구분 마련…전국 7개 권역서 봉... (dailypop.kr) http://www.dailypop.kr/news/articleView.html?idxno=106519
+- 도농상생국민운동본부, 김장 김치로 따뜻한 연말 나눔 실천 (nongmin.com) https://www.nongmin.com/article/20261231500352
+- 교보생명, 저소득 다문화가정 100가구에 겨울나기 물품 전달 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797985
+- 경기도, 공동주택 관리 투명성 높인다... 감사 사례집 발간 (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=331980
 - 공동주택 예산제도의 특징과 예산 편성･집행 시 유의사항 (hapt.co.kr) https://www.hapt.co.kr/news/articleView.html?idxno=170408
 - 연말연시 대설·한파에 도로 결빙 대비…인파 밀집 때 이동 통제 (idsn.co.kr) https://idsn.co.kr/news/view/1065596131234688
 - 강릉 서울안과의원, 의료취약계층 위해‘찾아가는 의료봉사· 난방 비 후... (kwnews.co.kr) https://www.kwnews.co.kr/article/20261231500420
@@ -48,8 +53,3 @@
 - [똑똑한소비] 쿠팡, 이마트, CU, 롯데홈쇼핑, 신세계면세점, 쇼피, 이케... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261231025150088
 - 귀뚜라미보일러, 카카오톡 채널 가입자 80만명 돌파… 24시간 A/S 접수 (womennews.co.kr) https://www.womennews.co.kr/news/articleView.html?idxno=286347
 - 홈플러스 앞으로 10일 안에... 최악의 소식이 전해졌다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188029
-- 교보생명, 관악구 저소득 다문화가정 100가구에 겨울나기 물품 지원 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=2026123110370866429817d053b9_12
-- 패딩· 난방 가전 판매 '쑥'…뒤늦은 한파에 겨울 장사 '활기' (sisaon.co.kr) https://www.sisaon.co.kr/news/articleView.html?idxno=207399
-- [초점] 가습기 용 보존처리제품 승인 경과조치 추진…기존 유통제품 적용... (energydaily.co.kr) https://www.energydaily.co.kr/news/articleView.html?idxno=206747
-- 장정민 옹진군수, 장봉도 복지시설·취약가구 찾아 연말 현장 소통 (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=664026
-- 한파 쉼터 매주 60곳씩 현장 점검, 청양군 내년 3월까지 집중 관리 (breaknews.com) http://www.breaknews.com/1265884

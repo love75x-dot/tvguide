@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T16:08:50.818781+09:00",
+ "updated": "2026-12-31T16:55:04.050875+09:00",
  "hot": [
   {
    "name": "그랜저",
-   "count": 8,
+   "count": 7,
    "prev": 0,
-   "rise": null,
+   "rise": 1,
    "moto": false,
    "why": [
     "중고차 시세",
@@ -14,27 +14,27 @@
   },
   {
    "name": "렉스턴",
-   "count": 8,
+   "count": 7,
    "prev": 11,
-   "rise": null,
+   "rise": -11,
    "moto": false,
    "why": [
     "판매 1위"
    ]
   },
   {
-   "name": "필랑트",
+   "name": "투싼",
    "count": 7,
-   "prev": 2,
-   "rise": null,
+   "prev": 0,
+   "rise": 4,
    "moto": false,
    "why": []
   },
   {
-   "name": "투싼",
-   "count": 7,
-   "prev": 0,
-   "rise": null,
+   "name": "필랑트",
+   "count": 5,
+   "prev": 4,
+   "rise": 17,
    "moto": false,
    "why": []
   },
@@ -42,9 +42,19 @@
    "name": "PV5",
    "count": 4,
    "prev": 2,
-   "rise": null,
+   "rise": -10,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "모델 Y",
+   "count": 3,
+   "prev": 1,
+   "rise": null,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
   },
   {
    "name": "아반떼",
@@ -54,24 +64,6 @@
    "moto": false,
    "why": [
     "중고차 시세"
-   ]
-  },
-  {
-   "name": "GV90",
-   "count": 3,
-   "prev": 2,
-   "rise": null,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "모델 Y",
-   "count": 2,
-   "prev": 1,
-   "rise": null,
-   "moto": false,
-   "why": [
-    "판매 1위"
    ]
   },
   {
@@ -92,6 +84,17 @@
    "moto": false,
    "why": [
     "중고차 시세"
+   ]
+  },
+  {
+   "name": "싼타페",
+   "count": 2,
+   "prev": 4,
+   "rise": null,
+   "moto": false,
+   "why": [
+    "출시",
+    "판매 1위"
    ]
   }
  ],

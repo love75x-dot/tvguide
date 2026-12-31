@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-31 16:08 (한국 시간)
+갱신: 2026-12-31 16:55 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 180건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
-- **손흥민** (축구, 기사 44건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀, 이적·계약
-- **이정현** (농구, 기사 32건) · 많이 다룬 방향: 대표팀, 경기 결과
-- **KLPGA** (골프, 기사 28건) · 많이 다룬 방향: 경기 결과, 이적·계약
-- **신유빈** (기타 종목, 기사 27건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
-- **김민재** (축구, 기사 26건) · 많이 다룬 방향: 이적·계약, 대표팀
-- **이강인** (축구, 기사 26건) · 많이 다룬 방향: 대표팀, 이적·계약
-- **V리그** (배구, 기사 15건) · 많이 다룬 방향: 경기 결과, 부상
-- **김연경** (배구, 기사 15건) · 많이 다룬 방향: 대표팀
-- **KBO** (야구, 기사 14건) · 많이 다룬 방향: 이적·계약
-- **페이커** (기타 종목, 기사 14건)
+- **K리그** (축구, 기사 168건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀, 부상
+- **손흥민** (축구, 기사 42건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **KLPGA** (골프, 기사 26건) · 많이 다룬 방향: 경기 결과, 이적·계약
+- **이강인** (축구, 기사 26건) · 많이 다룬 방향: 이적·계약, 대표팀
+- **이정현** (농구, 기사 26건) · 많이 다룬 방향: 대표팀
+- **김민재** (축구, 기사 23건) · 많이 다룬 방향: 이적·계약, 대표팀
+- **신유빈** (기타 종목, 기사 23건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
+- **페이커** (기타 종목, 기사 16건)
+- **KBO** (야구, 기사 13건) · 많이 다룬 방향: 이적·계약
+- **김연경** (배구, 기사 13건) · 많이 다룬 방향: 대표팀
 - **안세영** (기타 종목, 기사 13건)
-- **KBL** (농구, 기사 12건) · 많이 다룬 방향: 경기 결과
-- **피겨** (기타 종목, 기사 12건)
+- **V리그** (배구, 기사 12건) · 많이 다룬 방향: 경기 결과, 부상
 - **엄지성** (축구, 기사 11건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
+- **피겨** (기타 종목, 기사 11건)
+- **KBL** (농구, 기사 10건)
 
 ## 지금 스포츠 이슈
-1. **K리그** (언론사 40곳)
-   - '연봉 총액 896억 시대' K리그 2... 양적 팽창에 가려진 부실 운영의 민낯 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299035&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-   - K리그 1 부천, 포항으로 떠났던 공격수 안재준 재영입…3년 계약 https://www.yna.co.kr/view/AKR20261231119500007?input=1195m
-   - K리그 연봉킹은 '2부리거' 세징야, 무려 20억 5천만원…국내 선수는 이승... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103089
-2. **김민혁** (언론사 24곳)
+1. **K리그** (언론사 37곳)
+   - [오피셜] " K리그 대표 명문 구단에 합류하게 돼 기쁘다"…울산 HD, 전천... https://www.interfootball.co.kr/news/articleView.html?idxno=701861
+   - K리그 1 부천, 공격수 안재준 영입…2년 반 만에 다시 동행 https://www.newsis.com/view/NISX20261231_0003931555
+   - '160㎝ 작은 거인' 김현욱, K리그 1 서울 합류...10시즌 K리그 누빈 베테... https://www.maniareport.com/view.php?ud=202612311329228433dad9f33a29_19
+2. **김민혁** (언론사 26곳)
+   - FA 김민혁, 4년 20억원에 kt 잔류...2026년 마지막 날 FA 계약 총액 1000억... https://www.seoul.co.kr/news/sport/baseball/2026/12/31/20261231500183?wlog_tag3=naver
+   - 'KT 창단 멤버' 김민혁, 4년 최대 20억에 잔류... FA 총액 사상 첫 1,000억... https://www.hankookilbo.com/news/article/A2026123114560001557?did=NA
    - kt 김민혁 4년 20억에 잔류…프로야구 FA 시장 최초 1000억 돌파 https://www.sedaily.com/article/20133175?ref=naver
-   - 프로야구 FA 총액 1천억 원 돌파…kt 김민혁 20억 원에 잔류 https://news.sbs.co.kr/news/endPage.do?news_id=N1008918524&plink=ORI&cooper=NAVER
-   - 창단 멤버 김민혁, kt 잔류…5시즌 연속 세 자릿수 안타 친 콘택트 외야... https://www.wikitree.co.kr/articles/1188081
-3. **계약** (언론사 24곳)
-   - 프로야구 KT, 외야수 김민혁과 4년 최대 20억 FA 계약 http://www.hansbiz.co.kr/news/articleView.html?idxno=900354
-   - 부천 복귀한 안재준, 포항 떠나 3년 계약…공격 강화 카드 https://www.topstarnews.net/news/articleView.html?idxno=16315066
-   - K리그 1 부천, 포항으로 떠났던 공격수 안재준 재영입…3년 계약 https://www.yna.co.kr/view/AKR20261231119500007?input=1195m
-4. **스포츠윤리센터 이사장** (언론사 12곳)
+3. **페이커 이상혁** (언론사 13곳)
+   - T1 '페이커' 이상혁, 강서구 취약계층 위해 3,000만원 기부 https://www.khgames.co.kr/news/articleView.html?idxno=311857
+   - 경기장 밖에서도 빛나는 '페이커' 이상혁, 따뜻한 겨울나기에 3,000만 원... https://www.gamechosun.co.kr/webzine/article/view.php?no=229886
+   - '페이커' 이상혁, 이웃 돕기에 3000만원 기부…"팬들 사랑에 보답" https://www.kado.net/news/articleView.html?idxno=2094973
+4. **계약** (언론사 24곳)
+   - FA 김민혁, 4년 20억원에 kt 잔류...2026년 마지막 날 FA 계약 총액 1000억... https://www.seoul.co.kr/news/sport/baseball/2026/12/31/20261231500183?wlog_tag3=naver
+   - 충북청주FC, 글로벌 스포츠 브랜드 험멜코리아와 공식 용품 후원 계약 ... https://www.sportschosun.com/football/2026-12-31/202612310100179290013525
+   - '일본 사회인에 패배' 한국 야구 FA 1천억 돌파…초대형 계약에 "일본서... https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190191.html
+5. **스포츠윤리센터 이사장** (언론사 12곳)
+   - 스포츠윤리센터 이사장에 '올림픽 유도 金' 김미정 https://www.hankyung.com/article/2026123140041
    - 올림픽 유도 금메달리스트 김미정, 스포츠윤리센터 이사장 선임 https://www.donga.com/news/Sports/article/all/20261231/135298398/1
    - 스포츠윤리센터 이사장에 ‘바르셀로나 유도 금메달’ 김미정 https://www.seoul.co.kr/news/sport/2026/12/31/20261231500167?wlog_tag3=naver
-   - '올림픽 유도 금메달리스트' 김미정, 스포츠윤리센터 이사장 임명 https://news.sbs.co.kr/news/endPage.do?news_id=N1008918319&plink=ORI&cooper=NAVER
-5. **OK저축은행** (언론사 18곳)
-   - 그날 이사회에서 벌어진 일, 배구연맹-OK저축은행 이게 맞나 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299028&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-   - OK저축은행-KOVO, 정면충돌 왜? [ V리그 ] https://www.newsq.co.kr/news/articleView.html?idxno=501572
-   - [오피셜] 남자배구 OK저축은행, 캐스퍼 부오리넨 감독 선임 https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553828646
-6. **페이커 이상혁** (언론사 11곳)
-   - '페이커' 이상혁, 이웃 돕기에 3000만원 기부…"팬들 사랑에 보답" https://www.kado.net/news/articleView.html?idxno=2094973
-   - ‘페이커’ 이상혁, 강서구에 3000만원 기부…“이웃들에 보탬 되길” https://economist.co.kr/article/view/ecn202612310032
-   - '페이커' 이상혁, 연말에도 따뜻한 나눔…취약계층 위해 3000만원 기부 https://www.sportsworldi.com/newsView/20261231511232
+6. **수비수 박대원** (언론사 11곳)
+   - '양발 쓰는 멀티 수비수' 박대원, K리그 1 울산 입단 https://www.maniareport.com/view.php?ud=202612311329061493dad9f33a29_19
+   - K리그 1 울산, 멀티 수비수 박대원 영입…중앙·측면 보강 https://www.news1.kr/sports/soccer/6404584
+   - [오피셜]양발에 멀티 자원! 울산, 전천후 수비수 박대원 영입..."정상의... https://www.sportschosun.com/football/2026-12-31/202612310100178940013486
 
 ## 최근 24시간 스포츠 소식
-- [오피셜]충격 '공식발표', 대한민국 국가대표 공격수 버려두고 떠났다.... (sportschosun.com) https://www.sportschosun.com/football/2026-12-31/202612310100178910013483
-- kt 김민혁 4년 20억에 잔류…프로야구 FA 시장 최초 1000억 돌파 (sedaily.com) https://www.sedaily.com/article/20133175?ref=naver
-- 프로야구 FA 총액 1천억 원 돌파…kt 김민혁 20억 원에 잔류 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008918524&plink=ORI&cooper=NAVER
-- 2026년 마지막 날 열린 1000억원 시대… 프로야구 FA 시장 새 역사 (donga.com) https://www.donga.com/news/Sports/article/all/20261231/135298574/1
-- 광주FC 팬들 향한 민 시장의 '역따봉'…시 "무슨 뜻이냐는 취지" (namdonews.com) https://www.namdonews.com/news/articleView.html?idxno=933603
-- 창단 멤버 김민혁, kt 잔류…5시즌 연속 세 자릿수 안타 친 콘택트 외야... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188081
-- '연봉 총액 896억 시대' K리그 2... 양적 팽창에 가려진 부실 운영의 민낯 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299035&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- [오피셜] 화성FC, 차세대 스트라이커 김결 수원서 품었다…"2027시즌 반드... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103092
-- 올림픽 유도 금메달리스트 김미정, 스포츠윤리센터 이사장 선임 (donga.com) https://www.donga.com/news/Sports/article/all/20261231/135298398/1
-- ‘무쇠소녀단3’ 설인아, 숏컷 ‘남장 형사’ 비하인드 대방출 (sports.khan.co.kr) https://sports.khan.co.kr/article/202612311604003?pt=nv
-- '4년 최대 20억' 김민혁, KT 잔류… KBO FA 사상 첫 1,000억 돌파 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856524
-- [오피셜] 충격 이적 ! "리그 최고의 타자" 오스틴, "최대 연봉 41억"에 美... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553829797
-- [단독]'대한민국 국가대표 미드필더' 김진규, 벤투 감독 지도 받는다...... (sportschosun.com) https://www.sportschosun.com/football/2026-12-31/202612310100179230013516
-- [오피셜] 전남드래곤즈, 'K리그2 베스트11' 데니손·'홈그로운' 사무엘·... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701860
-- 김동현, IBSF 선수위원회 공동위원장 선출…2030년까지 집행위 합류 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16315071
-- [오피셜] "끝까지 묵묵히 준비하니 기회가 찾아왔다"… 중원의 '언성 히... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315379
-- 프로야구 KT, 외야수 김민혁과 4년 최대 20억 FA 계약 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=900354
-- 조용익 부천시장 2027년 정미년(丁未年) 신년사, 시민 선택 ‘화광동진... (breaknews.com) http://www.breaknews.com/1265962
-- 정관장, 창단 첫 농구 영신… 김종국 콘서트 등 진행 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=900348
-- 부천 복귀한 안재준, 포항 떠나 3년 계약…공격 강화 카드 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16315066
-- 이럴수가! 양키스 이적 후 타격도 망한 '역대 최악의 수비수' 라모스, 벌... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553829631
-- '압도적 인기' 이강인, 허웅-김도영- 손흥민 넘어 '42주 연속' 스타랭킹 ... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/31/2026123114543510076
-- '페이커' 이상혁, 이웃 돕기에 3000만원 기부…"팬들 사랑에 보답" (kado.net) https://www.kado.net/news/articleView.html?idxno=2094973
-- 봅슬레이 김동현, 국제연맹 선수위 공동위원장 당선 (yna.co.kr) https://www.yna.co.kr/view/AKR20261231121200007?input=1195m
-- "일본 국대 진입 목표" 재일교포 유망주, CIES 선정 세계 2위…"유럽 5대... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701859
-- 115억원 쓴 수원 삼성은 우승…차두리의 화성, 전남보다 16억원 덜 쓰고... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612311540003?pt=nv
-- [오피셜] 깜짝! '공식발표' 대한민국 국가대표 수비수 초대형 호재 터지... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027842
-- K리그 1 부천, 포항으로 떠났던 공격수 안재준 재영입…3년 계약 (yna.co.kr) https://www.yna.co.kr/view/AKR20261231119500007?input=1195m
-- '무려 45주 만에' 삐약이 신유빈, 박정아 드디어 넘었다... 스타랭킹 1위... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/31/2026123114544999549
-- 스포츠윤리센터 이사장에 ‘바르셀로나 유도 금메달’ 김미정 (seoul.co.kr) https://www.seoul.co.kr/news/sport/2026/12/31/20261231500167?wlog_tag3=naver
+- '올림픽 봅슬레이 銀' 김동현, IBSF 선수위 공동위원장 당선 (newsis.com) https://www.newsis.com/view/NISX20261231_0003931579
+- [초박빙 열전] 이정후 VS 안세영, 12월 네티즌 어워즈 스포츠대상 8위 다... (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=640365
+- ‘리그 오브 레전드’ 프로구단 DRX, 싱가포르 상장 추진 [시그널] (sedaily.com) https://www.sedaily.com/article/20133043?ref=naver
+- '승점 1점당 1억 6576만원' 강원FC, 적게 쓰고 높이 날았다...2026시즌 K리... (goal.com) https://www.goal.com/kr/뉴스/a/blt2a47be14ce3d4a25
+- 日 선수들의 유럽 진출 ‘교두보’, 이번엔 감독까지…모리야스, 벨기에... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612311651003?pt=nv
+- 고등학생이 혼자 만든 축구 커리어 시뮬레이션 '벤치에서 발롱까지' 양... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229892
+- '서울이 키운 인재, 경쟁 구단의 핵심으로'... 겨울 이적시장서 주목받... (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299073&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- 민형배 시장, 광주FC 팬들에 '역따봉' 논란 확산 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299117&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- [오피셜] 외인 에이스 잃은 전남, 충남아산 에이스 데려왔다… 'K리그2 ... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315383
+- 스포츠윤리센터 이사장에 '올림픽 유도 金' 김미정 (hankyung.com) https://www.hankyung.com/article/2026123140041
+- FC서울, ‘작은 거인’ 김현욱 영입…“선택에 망설임 없었다” (sportsseoul.com) https://www.sportsseoul.com/news/read/1659982?ref=naver
+- "제 축구 인생이 마무리가 될 것 같은데..." 기성용, 포항과 작별하며 남... (osen.co.kr) http://www.osen.co.kr/article/G1112930374
+- 김포시, 시청 테니스팀 김동주 2027년 국가대표 발탁…김포FC는 운영 정... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=327129
+- 아이딧 장용훈X 김민재 X박성현X백준혁, ‘무한상사: 하와수 네버다이’ ... (sports.khan.co.kr) https://sports.khan.co.kr/article/202612311642003?pt=nv
+- '전 롯데' 가르시아 시장 출마설? 공교롭게도 같은 날엔 오타니 멕시코... (isplus.com) https://isplus.com/article/view/isp202612310093
+- 올림픽 봅슬레이 ‘은’ 김동현, 국제연맹 선수위 공동위원장 당선 (hani.co.kr) https://www.hani.co.kr/arti/sports/sports_general/1294546.html
+- [송년기획-대구의 왕] '스포츠도시, 대구' 최다관중과 객단가 1위, 그리... (dgmbc.com) https://dgmbc.com/NewsArticle/881854
+- '승승승승 미쳤다' 1위팀 한국전력 왜 이리 잘나가나…석진욱 상승세 비... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123111324075180
+- ‘평창 봅슬레이 銀’ 김동현, IBSF 선수위원회 공동위원장 당선 (mk.co.kr) https://www.mk.co.kr/article/12247086
+- 모리야스, 일본인 최초 벨기에 1부 신트트라위던 감독 유력 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16315108
+- 배구 선수 이다영, 깜짝 럽스타?…180cm도 아담해 보이는 장신男 품에 쏙... (osen.co.kr) http://www.osen.co.kr/article/G1112930497
+- '평창 올림픽 은메달' 김동현, IBSF 선수위 공동위원장 당선 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008918559&plink=ORI&cooper=NAVER
+- 프로야구 FA 시장 사상 첫 1천억 돌파 (mk.co.kr) https://www.mk.co.kr/article/12247079
+- 순한 양이라고요? 필드에선 무서운 양띠 골퍼죠 (mk.co.kr) https://www.mk.co.kr/article/12247078
+- 손흥민 곁 떠나 새로운 도전! '90년생' 젊은 지도자 감독 데뷔 임박…LA... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553829859
+- 우수한 치어리더 '맥심 표지 모델까지 한 몸매'...엇박에 통통 튀는 매력... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122910061199519
+- 부천, 포항으로 떠났던 공격수 안재준 재영입 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008918558&plink=ORI&cooper=NAVER
+- 온화한 성품에 남다른 끈기로 … 새해 기량 '양껏' 펼친다 (mk.co.kr) https://www.mk.co.kr/article/12247074
+- [오피셜] " K리그 대표 명문 구단에 합류하게 돼 기쁘다"…울산 HD, 전천... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701861
+- T1 '페이커' 이상혁, 강서구 취약계층 위해 3,000만원 기부 (khgames.co.kr) https://www.khgames.co.kr/news/articleView.html?idxno=311857

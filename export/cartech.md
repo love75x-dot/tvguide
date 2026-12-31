@@ -1,46 +1,46 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-31 16:08 (한국 시간)
+갱신: 2026-12-31 16:55 (한국 시간)
 ## 지금 자동차 이슈
-1. **LG전자** (언론사 54곳)
+1. **LG전자** (언론사 55곳)
+   - LG전자, CES 2027서 AI 전장 솔루션 공개… 차량용 SW 사업 강화 http://www.biztribune.co.kr/news/articleView.html?idxno=365419
    - LG전자, AI 자동차 시장 공략 본격화…통합 전장 솔루션 '온스파이어' 공... https://www.dizzotv.com/site/data/html_dir/2026/12/31/2026123180024.html
    - LG전자, AI가 차량 기능 총괄하는 ‘LG 온스파이어’ CES서 공개 https://economist.co.kr/article/view/ecn202612310035
-   - LG전자, CES 2027서 AI 전장 솔루션 '온스파이어' 첫선 https://www.livebiz.today/news/articleView.html?idxno=208290
-2. **회장실 신설** (언론사 18곳)
+2. **트럼프** (언론사 27곳)
+   - 중국차 미국 시장서 2042년까지 퇴출…트럼프, 판매 금지법 서명 https://www.joongang.co.kr/article/25492494
+   - 중국산 자동차 , 미국 못 간다…트럼프, 관련 법안 서명 https://news.sbs.co.kr/news/endPage.do?news_id=N1008918562&plink=ORI&cooper=NAVER
+   - 트럼프, 중국차 판매금지법 서명…美서 생산·판매 전면 금지 https://www.dailian.co.kr/news/view/1734527/?sc=Naver
+3. **회장실 신설** (언론사 13곳)
    - 한국앤컴퍼니그룹, 컨트롤타워 강화...회장실 신설·법무실 확대 https://www.m-i.kr/news/articleView.html?idxno=2037321
    - 한국앤컴퍼니, 회장실 신설· 법무실 확대 개편⋯지주사 컨트롤타워 역... https://www.autodaily.co.kr/news/articleView.html?idxno=603307
    - 한국앤컴퍼니그룹 회장실 신설, 실장에 방범석 전략고문 임명 https://www.businesspost.co.kr/BP?command=article_view&num=455691
-3. **트럼프** (언론사 23곳)
-   - 트럼프, 중국차 미국 반입 금지 법안 서명... 최소 2024년까지 차단 https://www.fnnews.com/news/202612311520274096
-   - 트럼프, 中 자동차 美 진입 2042년까지 막는다…장기 봉쇄법 서명 https://www.ajunews.com/view/20261231141753789
-   - 트럼프, 중국차 미국 판매 금지법 서명…정제구리에는 15% 관세 http://www.yonhapnewstv.co.kr/news/AKR20261231144733KPk
 4. **현대차** (언론사 22곳)
    - 내연기관 시대 끝?···현대차·기아 전동화 전략에 남은 '엔진의 가치... https://www.womaneconomy.co.kr/news/articleView.html?idxno=262900
    - 美 테네시주, 현대차·기아 제소…엔진 화재 고지 미흡 주장 https://www.mydaily.co.kr/page/view/2026123111594206024
    - 기아, 51년 만에 안방 1위…브리사 이후 처음으로 현대차 넘었다 https://www.todayeconomic.com/news/article.html?no=33539
-5. **로봇** (언론사 19곳)
-   - 한국IT직업전문학교, 피지컬AI학과 신설…AI·로봇 융합 인재 양성 https://www.ekn.kr/web/view.php?key=20261231026360204
-   - 中 지리차, 2027년 공장·매장에 AI 로봇 투입…자동차 넘어 로봇 기업으... https://www.digitaltoday.co.kr/news/articleView.html?idxno=726764
-   - 최진 “로봇 쓰임새 늘어나는데 건건이 허가…규제 샌드박스 감당할 수... https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2026/12/31/20261231500104?wlog_tag3=naver
-6. **전기차** (언론사 18곳)
+5. **전기차** (언론사 18곳)
    - 전기차 휴대용 충전기, 멀티탭 연결하면 화재 위험 커진다 https://www.hidomin.com/news/articleView.html?idxno=736171
    - 中 전기차 90%…2027년 전기차 시장 전망 https://www.digitaltoday.co.kr/news/articleView.html?idxno=726740
    - [차이나 리포트] 2026년 中 경제 잇단 신기록… 택배 2천억건· 전기차 충... http://www.opinionnews.co.kr/news/articleView.html?idxno=149129
+6. **로봇** (언론사 18곳)
+   - 규제에 묶인 ‘드론 철가방’…비용에 막힌 ‘로봇 기사님’ [규제를 넘... https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2026/12/31/20261231500179?wlog_tag3=naver
+   - 생명 구할 로봇도 규제 앞에 멈췄다…‘규제 대전환’ 메스를 들자 https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2026/12/31/20261231500188?wlog_tag3=naver
+   - [CES 2027] 개막 D-7 中서 등장한 미녀 로봇 '노라' http://www.inews24.com/view/9994094
 
 ## 지금 화제인 차
-- **그랜저** 기사 8건 · 중고차 시세, 판매 1위
-- **렉스턴** 기사 8건 · 판매 1위
-- **필랑트** 기사 7건
+- **그랜저** 기사 7건 · 중고차 시세, 판매 1위
+- **렉스턴** 기사 7건 · 판매 1위
 - **투싼** 기사 7건
+- **필랑트** 기사 5건
 - **PV5** 기사 4건
+- **모델 Y** 기사 3건 · 판매 1위
 - **아반떼** 기사 3건 · 중고차 시세
-- **GV90** 기사 3건
-- **모델 Y** 기사 2건 · 판매 1위
+- **캐스퍼** 기사 2건 · 중고차 시세
 
 ## 출시 달력
 - 싼타페: out 2026-12-29 — 현대 차 '일렉시티 수소전기 광역버스' 출시 ·'더 뉴 싼타페' 계약 시작
 
 ## 지금 오토바이 이슈
-1. **오토바** (언론사 34곳)
+1. **오토바** (언론사 31곳)
    - 10대 운전하던 오토바이 사고 잇따라..2명 사망, 2명 중경상 https://busanmbc.co.kr/01_new/new01_view.asp?idx=293481
    - "헬멧 안 쓰고 달렸다가"...10대들의 오토바이 참변 https://news.jtbc.co.kr/article/NB12335676?influxDiv=NAVER
    - 부산서 잇단 10대 ' 오토바이 사고'…고교생 2명 숨지고 중학생 2명 부상 https://www.ngonews.kr/news/articleView.html?idxno=247645
@@ -54,71 +54,71 @@
    - 배민, 기후부·광명시와 '녹색배달' 협약…2030년까지 전기이륜차 300대... https://www.updownnews.co.kr/news/articleView.html?idxno=320226
 
 ## 지금 IT 이슈
-1. **박종복 은행연합회장** (언론사 21곳)
+1. **박종복 은행연합회장** (언론사 18곳)
+   - 박종복 은행연합회장, 대출모집인 정보 유출에 보안체계 재점검 주문 https://www.businessplus.kr/news/articleView.html?idxno=122429
+   - 박종복 은행연합회장 "신뢰·미래·혁신으로 은행산업 경쟁력 높여야" https://news.bbsi.co.kr/news/articleView.html?idxno=4128115
    - 박종복 은행연합회장 "신뢰·미래·혁신으로 도약…새로운 성장동력 확... http://www.newsroad.co.kr/news/articleView.html?idxno=70600
-   - 박종복 은행연합회장 "조달비용 상승…안정적 수익기반 확보 중요" https://www.wikileaks-kr.org/news/articleView.html?idxno=197289
-   - 박종복 은행연합회장 “ 개인정보 유출 계기로 정보 보호 체계 전면 재점... http://www.segyebiz.com/newsView/20261231511113?OutUrl=naver
-2. **에이전트** (언론사 21곳)
-   - 카카오, AI ·기술윤리 보고서 발간...에이전트 안전 관리 기준 담아 https://www.thebigdata.co.kr/view.php?ud=202612311028348890a47484cf8_23
-   - 카카오, 자체 AI 에이전트 ‘하츠’로 시장 진출 속도전 https://www.munhwa.com/article/11642617?ref=naver
-   - 카카오, AI 에이전트 출시 맞춰 ‘ AI 안전·윤리 기준 강화’ https://www.munhwa.com/article/11642616?ref=naver
-3. **해킹** (언론사 25곳)
-   - [단독] 세아그룹 보안 포털 해킹 …계열사 임직원·퇴직자 개인정보 유출 https://www.dailysecu.com/news/articleView.html?idxno=210633
-   - 전 세계 위협한 AI 해킹 도구 '아르텍스'… 개발사 "혁신 금지돼선 안돼... https://www.newscj.com/news/articleView.html?idxno=3462428
-   - 월가가 짚은 내년 3대 지정학적 위험…전쟁·해킹·미중 AI 경쟁 https://www.news1.kr/world/international-economy/6404713
-4. **보안** (언론사 25곳)
+2. **해킹** (언론사 27곳)
+   - 실손·자동차보험 개편, 카드사 고금리 충격...금융권 덮친 해킹 사태 [... http://www.joseilbo.com/news/news_read.php?uid=582958&class=18&grp=
+   - 2026년 세계 가상화폐 해킹 피해 12조원... '사상 최대' https://www.fnnews.com/news/202612311622239676
+   - [단독] 구글 클라우드 국내 총판 에이클런 해킹 …파트너사 정보 유출 ·포... https://www.dailysecu.com/news/articleView.html?idxno=210635
+3. **개인정보 유출** (언론사 13곳)
+   - 투숙 날짜부터 차량번호까지…소노인터내셔널 개인정보 유출 https://www.sisajournal.com/news/articleView.html?idxno=399412
+   - 소노인터내셔널, 고객 개인정보 유출 …내부 시스템 설정 오류로 발생 http://www.yonhapnewstv.co.kr/news/AKR20261231164852A27
+   - 소노인터내셔널, 고객 개인정보 유출 …"재발 방지 위해 최선"(종합) https://www.yna.co.kr/view/AKR20261231124451030?input=1195m
+4. **보안** (언론사 23곳)
+   - [이 주의 차트in] V3에서 로봇 보안까지… 안랩의 변신에 쏠린 시선 https://www.pressman.kr/news/articleView.html?idxno=105194
    - [단독] 세아그룹 보안 포털 해킹 …계열사 임직원·퇴직자 개인정보 유출 https://www.dailysecu.com/news/articleView.html?idxno=210633
    - 현대오토에버 '자동차 사이버 보안 규제 강화'로 기회 커진다, 신계영 '내... https://www.businesspost.co.kr/BP?command=article_view&num=455717
-   - 팔로알토 'AI 빅딜' 행보…AI 보안 주도할까 https://www.epnc.co.kr/news/articleView.html?idxno=412027
-5. **황성엽 금투협회장** (언론사 11곳)
-   - 황성엽 금투협회장 "모험자본 공급 확대하고 국민자산관리 역량 강화" ... http://www.ftoday.co.kr/news/articleView.html?idxno=373281
-   - [신년사] 황성엽 금투협회장, 자본시장 대전환 예고…모험자본 범위 확... https://www.greened.kr/news/articleView.html?idxno=359150
-   - 황성엽 금투협회장 “자본시장 문제 해결하는 엔진 될 것” https://biz.heraldcorp.com/article/10985481?ref=naver
-6. **게임** (언론사 20곳)
-   - 금리 불확실성에 개발비 부담까지 떠안는 게임 업계, 투자전략 재점검 https://www.polinews.co.kr/news/articleView.html?idxno=752089
-   - 판호 개방에도 특별석 없다···韓게임, 中 진출·성공 해법 절실 https://www.globale.co.kr/news/articleView.html?idxno=42572
-   - " 게임 광고 맞아!?" 카카오 게임 즈, 북유럽 신화 실사로 구현한 '오딘Q' ... https://www.insight.co.kr/news/588168
+5. **에이전트** (언론사 19곳)
+   - 카카오, AI 에이전트 안전 기준 강화 https://www.kfenews.co.kr/news/articleView.html?idxno=671053
+   - 카카오, AI 에이전트 자율성에 안전장치… 결제·계약 시 사람 승인 의무... https://biz.chosun.com/it-science/ict/2026/12/31/NWJ3TOTYSFDQ3PC46XHLASCPKU/?utm_source=naver&utm_medium=original&utm_campaign=biz
+   - AI 에이전트 ‘버드’ 키우는 네이버, 건당 6원에 웹사이트 조작하는 모... https://biz.chosun.com/it-science/ict/2026/12/31/ZL2PPZV2ZJEYRB7OY2JF4QVALA/?utm_source=naver&utm_medium=original&utm_campaign=biz
+6. **게임** (언론사 21곳)
+   - 러시아, 우크라이나 게임 사 잇따라 '불온단체' 지정 https://it.chosun.com/news/articleView.html?idxno=3000000004620
+   - 카카오 게임 즈, '오딘Q'로 아시아 동시 공략… 한국·대만·일본 사전예약... http://www.biztribune.co.kr/news/articleView.html?idxno=365446
+   - 해외 게임·플랫폼사 국내대리인 의무 강화…중소 게임사 세액공제 https://www.news1.kr/it-science/game-review/6404768
 
 ## 최근 자동차·오토바이 소식
-- 한국앤컴퍼니그룹, 회장실 신설해 혁신 드라이브…방범석·류창범 실장... (dizzotv.com) https://www.dizzotv.com/site/data/html_dir/2026/12/31/2026123180026.html
-- LG전자, AI 자동차 시장 공략 본격화…통합 전장 솔루션 '온스파이어' 공... (dizzotv.com) https://www.dizzotv.com/site/data/html_dir/2026/12/31/2026123180024.html
-- 현대오토에버 ' 자동차 사이버보안 규제 강화'로 기회 커진다, 신계영 '내... (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455717
-- "내년에 차 바꿀까?"... 코나·스포티지부터 제네시스까지 2027년 출격하... (insight.co.kr) https://www.insight.co.kr/news/588175
-- "사고 보니 설명과 달라"...중고차 계약 전 확인해야 할 것은? (tjb.co.kr) https://www.tjb.co.kr/news05/bodo/view/id/107849
-- 쏘렌토 앞선 모델 Y, 수입차 최초 ‘국내 판매 1위’ 눈앞 (sedaily.com) https://www.sedaily.com/article/20133165?ref=naver
-- 육송(주) 기술연구소, 과기정통부 ‘우수 기업부설연구소’ 지정 (fpn119.co.kr) http://fpn119.co.kr/261648
-- 2027년 재계 키워드는 'AI 실전'…4대 그룹 총수, 미래 먹거리 선점 나선... (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=574598
-- '인천발 KTX 시대' 개막…도심엔 자율주행 버스 (skbroadband.com) https://news.skbroadband.com/news/articleView.html?idxno=247492
-- [격변의 車판②] 로보택시도 핸즈프리도 노선 재편 중···반등 시동 건... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2510622
-- 한국IT직업전문학교, 피지컬AI학과 신설…AI·로봇 융합 인재 양성 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261231026360204
-- “CVT 가속감 싫어요” 트레일블레이저, 8단 자동변속기로 전 (thedrive.co.kr) https://thedrive.co.kr/news/newsview.php?ncode=1065595152967036
-- 카카오모빌리티, '카카오 T 바이크 ' 노후 기기 교체에 300억원 투입 (livebiz.today) https://www.livebiz.today/news/articleView.html?idxno=208292
-- LG전자, AI가 차량 기능 총괄하는 ‘LG 온스파이어’ CES서 공개 (economist.co.kr) https://economist.co.kr/article/view/ecn202612310035
-- LG전자, CES 2027서 AI 전장 솔루션 '온스파이어' 첫선 (livebiz.today) https://www.livebiz.today/news/articleView.html?idxno=208290
-- 오준호 “세계가 아직 정하지 않은 휴머노이드 표준… 한국이 선점할 기... (seoul.co.kr) https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2026/12/31/20261231500165?wlog_tag3=naver
-- 中 지리차, 2027년 공장·매장에 AI 로봇 투입…자동차 넘어 로봇 기업으... (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=726764
-- 새해 코스피 반등의 조건은...반도체 업황·美 금리가 관건 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=359224
-- 美 합작공장 홀로서기 나선 K배터리…위기? 기회? (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125325
-- 대신증권 "새해초 코스피는 반도체 실적회복 기대와 미중 갈등 향방에 ... (delighti.co.kr) https://www.delighti.co.kr/news/articleView.html?idxno=127689
+- 탄소배출권 허브 싱가포르, 아세안 전력망 확장 나선다 (kor.theasian.asia) http://kor.theasian.asia/archives/428406
+- [신년사] 오세훈 "세계 5위 서울, 성장의 결실 시민에게 돌려줄 것" (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054812
+- 오세훈 "세계 5위 서울, 골목 가게에 손님 늘어야" (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2037403
+- 카카오T 바이크 , 낡은 한국 자전거를 신형 중국 자전거로? (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=309851
+- 카메이트, 레이부터 테슬라 모델 Y까지 신차 9종 '재고 특판 핫세일' 진... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=413873
+- 서울시의회 교통위원회 한신 위원장, (사)한국배터리기술인협회 방문, ... (fntoday.co.kr) https://www.fntoday.co.kr/news/articleView.html?idxno=413696
+- [신년사] 오세현 아산시장 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1440764
+- [송년사] 정명근 화성시장, "기다림 끝에 찾아온 변화, 체험 행정" (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=900350
+- 규제에 묶인 ‘드론 철가방’…비용에 막힌 ‘로봇 기사님’ [규제를 넘... (seoul.co.kr) https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2026/12/31/20261231500179?wlog_tag3=naver
+- 中, 美 중국 자동차 시장 진입 금지법에 "강력 반대" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261231163920vRF
+- 아는소방 김선용 의장, '2026 올해를 빛낸 브랜드 대상' 수상 (job-post.co.kr) https://www.job-post.co.kr/news/articleView.html?idxno=248970
+- 중국차 미국 시장서 2042년까지 퇴출…트럼프, 판매 금지법 서명 (joongang.co.kr) https://www.joongang.co.kr/article/25492494
+- 중국산 자동차 , 미국 못 간다…트럼프, 관련 법안 서명 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008918562&plink=ORI&cooper=NAVER
+- 생명 구할 로봇도 규제 앞에 멈췄다…‘규제 대전환’ 메스를 들자 (seoul.co.kr) https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2026/12/31/20261231500188?wlog_tag3=naver
+- [CES 2027] 개막 D-7 中서 등장한 미녀 로봇 '노라' (inews24.com) http://www.inews24.com/view/9994094
+- 트럼프, 중국차 판매금지법 서명…美서 생산·판매 전면 금지 (dailian.co.kr) https://www.dailian.co.kr/news/view/1734527/?sc=Naver
+- 60돌 맞은 CES, 가전 넘어 AI·우주·정책 격전장으로 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000004593
+- LG전자, CES 2027서 AI 전장 솔루션 공개… 차량용 SW 사업 강화 (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=365419
+- [신년사] 안양시의회 윤해동 의장 직무대리, 2027년 신뢰·현장·미래 의... (newstown.co.kr) http://www.newstown.co.kr/news/articleView.html?idxno=727371
+- 트럼프, 중국차 美판매 금지법 서명…현대차그룹 반사이익 얻나 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=763073
 
 ## 최근 IT 소식
-- [NOW AI] "연결돼야 돈 된다"…피클·버드·하츠, 생태계 확장 사활 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=682945
-- "WGBI 편입도 무색…" 외국인 채권 매수 '반토막', 주식 267兆 팔았다 [f... (fnnews.com) https://www.fnnews.com/news/202612310913375352
-- [코인인사이트] 올해 비트코인 성적표는…하락 길어지고 낙폭 작아져 (yna.co.kr) https://www.yna.co.kr/view/AKR20261231124600002?input=1195m
-- [단독] 세아그룹 보안 포털 해킹 …계열사 임직원·퇴직자 개인정보 유출 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210633
-- [경제일보] 정상호 롯데카드 대표, 경영 정상화 속 성장 기반 확충… 자... (ajunews.com) https://www.ajunews.com/view/20261231081525811
-- [2026 결산] 삼성전자·SK하이닉스, 내년 합산 영업익 '1000조' 전망…승... (greened.kr) https://www.greened.kr/news/articleView.html?idxno=359233
-- [신년사] 신학기 Sh수협은행장 "혁신과 확장으로 100년 은행 도약할 것" (paxetv.com) http://www.paxetv.com/news/articleView.html?idxno=290698
-- 소노인터내셔널, 고객 개인정보 유출 …"내부 시스템 설정 오류" (yna.co.kr) https://www.yna.co.kr/view/AKR20261231124400030?input=1195m
-- 2026년 애플에 무슨 일 있었나…대형 신제품 3종·CEO 교체·가격 인상 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=726725
-- 알칸타라, 2026년 패션·전자기기·공간 디자인 협업 '눈길'…'재킷에서... (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=892629
-- 말 한마디로 KTX 예매·결제까지…'모두의 AI ' 생활밀착형 경쟁 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125331
-- [주간 게임 주 동향] NHN '나 홀로 독주' 속 새해 반등 기회 '주목' (khgames.co.kr) https://www.khgames.co.kr/news/articleView.html?idxno=311853
-- [NOW AI]4.6조 풀리는데 엔비디아만 웃나…프론티어AI, 국내 기업 몫은? (bloter.net) https://www.bloter.net/news/articleView.html?idxno=682982
-- KT ‘모두의 AI ’ 이음큐브 15일 출시 …TV·전화로도 이용 (sedaily.com) https://www.sedaily.com/article/20133171?ref=naver
-- 웹젠, '게이트 오브 게이츠' 개발자 노트 공개…내년 상반기 출시 준비 (dizzotv.com) https://www.dizzotv.com/site/data/html_dir/2026/12/31/2026123180060.html
-- 전 세계 위협한 AI 해킹 도구 '아르텍스'… 개발사 "혁신 금지돼선 안돼... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3462428
-- 월가가 짚은 내년 3대 지정학적 위험…전쟁·해킹·미중 AI 경쟁 (news1.kr) https://www.news1.kr/world/international-economy/6404713
-- 네이버 ·두나무 결합 불허…1조 베팅한 하나금융, 투자 실익 확보 과제... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519730
-- [유통레이더] 쿠팡, G마켓, 11번가, 홈플러스익스프레스, bhc, 라네즈, 하... (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1440538
-- KB국민카드, 3040 겨냥 'KB프라임 체크카드' 출시 ...업계 첫 비자 시그니... (updownnews.co.kr) https://www.updownnews.co.kr/news/articleView.html?idxno=320240
+- 현금 찾고 식량 쟁인다…북미·유럽에 덮친 ‘AI 둠스데이’ 공포 (donga.com) https://www.donga.com/news/Inter/article/all/20261231/135296820/1
+- 박종복 은행연합회장, 대출모집인 정보 유출에 보안체계 재점검 주문 (businessplus.kr) https://www.businessplus.kr/news/articleView.html?idxno=122429
+- [신년사] 윤진식 한국무역협회장 "민간 통상외교 강화" (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=900316
+- 중수청 출범·메가프로젝트 첫 삽…10대 장면으로 돌아본 청와대 1년 (mt.co.kr) https://www.mt.co.kr/politics/2026/12/31/2026123110471445490
+- 송병준 컴투스 의장, 30년 전 세운 창업동아리서 후배 창업가 격려 (dailian.co.kr) https://www.dailian.co.kr/news/view/1734564/?sc=Naver
+- '10평 땅에 쌓은 3층집'…집값 치솟은 日 '협소주택' 인기 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000356161?division=NAVER
+- 아이텍, 3분기 누적 영업이익 583% 껑충… 넥스플렉스 인수로 쌍끌이 성... (nbntv.kr) https://www.nbntv.kr/news/articleView.html?idxno=341395
+- 투숙 날짜부터 차량번호까지…소노인터내셔널 개인정보 유출 (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=399412
+- "'AI 3강' 한국 영향력, 우리 기업 성장 기회로 연결하겠다" [신년인터뷰... (fnnews.com) https://www.fnnews.com/news/202612311651510803
+- 진천군, 민생경제 3개 분야 정부 평가 우수···특교세 5억 원 확보 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2510756
+- 고등학생이 혼자 만든 축구 커리어 시뮬레이션 '벤치에서 발롱까지' 양... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229892
+- 투자 유치만 603억 달파, 인간 행동 예측 '소셜 월드모델'로 AI 판 뒤집기 (sisajournal-e.com) https://www.sisajournal-e.com/news/articleView.html?idxno=426155
+- 카카오, AI 에이전트 안전 기준 강화 (kfenews.co.kr) https://www.kfenews.co.kr/news/articleView.html?idxno=671053
+- 2027년 코스피 9,300선 도전하나…증권가 반도체 실적 회복에 기대 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856534
+- 박종복 은행연합회장 "신뢰·미래·혁신으로 은행산업 경쟁력 높여야" (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4128115
+- 中 스마트폰 보조금 폐지 … 시장 위축에 韓기업 긴장 (mk.co.kr) https://www.mk.co.kr/article/12247107
+- 소노인터내셔널, 고객 개인정보 유출 …내부 시스템 설정 오류로 발생 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261231164852A27
+- 네이버 버드, 소상공인 매장 관리 비서로 진화 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=892633
+- 카카오, '2026 카카오 그룹 AI ·기술윤리 보고서' 발간 (worktoday.co.kr) http://www.worktoday.co.kr/news/articleView.html?idxno=94696
+- 실손·자동차보험 개편, 카드사 고금리 충격...금융권 덮친 해킹 사태 [... (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=582958&class=18&grp=

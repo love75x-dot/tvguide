@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-31T16:08:50.818781+09:00",
+ "updated": "2026-12-31T16:55:04.050875+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 47,
+   "count": 46,
    "angles": [
-    "에 좋은",
     "먹는 법",
+    "에 좋은",
     "효능"
    ],
    "items": [
@@ -46,41 +46,41 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 33,
+   "count": 38,
    "angles": [
     "효능",
     "부작용"
    ],
    "items": [
     {
-     "title": "투어스 지훈, A형 독감 여파…오늘(31일) '가요대제전' 불참 [공식]",
-     "link": "http://www.stoo.com/article.php?aid=110631640019",
-     "t": "2026-12-31T16:10:00+09:00",
-     "by": "stoo.com"
+     "title": "투어스 지훈, A형 독감 여파로 결국 '2026 MBC 가요대제전' 불참",
+     "link": "https://www.news1.kr/entertain/celebrity-topic/6404830",
+     "t": "2026-12-31T16:48:00+09:00",
+     "by": "news1.kr"
     },
     {
-     "title": "투어스 지훈, A형 독감 여파… 'MBC 가요대제전' 불참 [전문]",
-     "link": "http://www.tvdaily.co.kr/read.php3?aid=17987003761815711010",
-     "t": "2026-12-31T16:07:00+09:00",
-     "by": "tvdaily.co.kr"
+     "title": "투어스 지훈, A형 독감 여파 생방송 결국 '불참'",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798018",
+     "t": "2026-12-31T16:46:00+09:00",
+     "by": "gukjenews.com"
     },
     {
-     "title": "‘A형 독감 ’ 투어스 지훈, 결국 오늘(31일) ‘가요대제전’ 불참 “치...",
-     "link": "https://www.newsen.com/news_view.php?uid=202612311531090410",
-     "t": "2026-12-31T15:45:00+09:00",
-     "by": "newsen.com"
+     "title": "투어스 지훈, A형 독감 여파…‘가요대제전’ 불참",
+     "link": "https://www.mk.co.kr/article/12247049",
+     "t": "2026-12-31T16:24:00+09:00",
+     "by": "mk.co.kr"
     },
     {
-     "title": "한약 ‘마황탕’, 독감 환자 발열시간 단축 이어 입원율 감소 가능성도...",
-     "link": "http://www.whosaeng.com/176622",
-     "t": "2026-12-31T10:52:00+09:00",
-     "by": "whosaeng.com"
+     "title": "투어스 지훈, 독감 여파로 'MBC 가요대제전' 생방송 불참…\"휴식·안정 ...",
+     "link": "http://www.celuvmedia.com/article.php?aid=1798700463533594007",
+     "t": "2026-12-31T16:20:00+09:00",
+     "by": "celuvmedia.com"
     },
     {
-     "title": "지난 절기 독감 백신 효과 제한적…이번 절기는 어떨까",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=103255",
-     "t": "2026-12-31T10:38:00+09:00",
-     "by": "k-health.com"
+     "title": "독감 도 코로나도 아닌데 아프다?… 美 뒤덮은 '미스터리 바이러스'의 실...",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004564",
+     "t": "2026-12-31T16:16:00+09:00",
+     "by": "it.chosun.com"
     }
    ]
   },
@@ -172,7 +172,7 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 13,
+   "count": 12,
    "angles": [
     "먹는 법"
    ],
@@ -497,7 +497,7 @@
   {
    "name": "대장암",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 8,
    "angles": [
     "부작용"
    ],
@@ -515,6 +515,12 @@
      "by": "khan.co.kr"
     },
     {
+     "title": "“비싼 약값에 치료 포기했는데”···새해부터 전이성 대장암 3차 치료...",
+     "link": "https://www.khan.co.kr/article/202612311556001",
+     "t": "2026-12-31T15:56:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
      "title": "\"우리 집안 암, 우연일까 유전일까\"...난소암, 대장암 확인해야 [헬스체...",
      "link": "https://www.fnnews.com/news/202612311105507920",
      "t": "2026-12-31T11:18:00+09:00",
@@ -525,19 +531,13 @@
      "link": "https://kormedi.com/?p=2934092",
      "t": "2026-12-31T07:02:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "650만명 받은 대장암 검사…고위험군 1기 절반이나 놓쳤다고?",
-     "link": "https://www.segye.com/newsView/20261231500803?OutUrl=naver",
-     "t": "2026-12-31T05:02:00+09:00",
-     "by": "segye.com"
     }
    ]
   },
   {
    "name": "우울증",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 6,
    "angles": [
     "부작용"
    ],
@@ -740,6 +740,35 @@
    ]
   },
   {
+   "name": "코로나",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용",
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "독감 도 코로나도 아닌데 아프다?… 美 뒤덮은 '미스터리 바이러스'의 실...",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004564",
+     "t": "2026-12-31T16:16:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
+     "title": "미국 독감 환자 벌써 1000만 명…유럽선 코로나19까지 기승, 국내 상황은...",
+     "link": "https://kormedi.com/?p=2932902",
+     "t": "2026-12-29T12:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "남원시, 코로나19 무료 예방접종 독려…고위험군 접종 당부",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794835",
+     "t": "2026-12-28T21:02:00+09:00",
+     "by": "gukjenews.com"
+    }
+   ]
+  },
+  {
    "name": "피로",
    "kind": "질환·증상",
    "count": 3,
@@ -830,28 +859,6 @@
    ]
   },
   {
-   "name": "대상포진",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "2027년부터 대상포진 무료 예방 접종 '60세 이상' 확대",
-     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=880381",
-     "t": "2026-12-29T13:52:00+09:00",
-     "by": "dynews.co.kr"
-    },
-    {
-     "title": "시흥시, 65세 이상 취약계층 대상포진 무료 예방 접종 지원",
-     "link": "https://siminilbo.co.kr/news/newsview.php?ncode=1160260402727077",
-     "t": "2026-12-28T16:40:00+09:00",
-     "by": "siminilbo.co.kr"
-    }
-   ]
-  },
-  {
    "name": "면역력",
    "kind": "질환·증상",
    "count": 2,
@@ -891,29 +898,6 @@
      "link": "https://www.catchnews.kr/news/articleView.html?idxno=132225",
      "t": "2026-12-30T10:38:00+09:00",
      "by": "catchnews.kr"
-    }
-   ]
-  },
-  {
-   "name": "코로나",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "미국 독감 환자 벌써 1000만 명…유럽선 코로나19까지 기승, 국내 상황은...",
-     "link": "https://kormedi.com/?p=2932902",
-     "t": "2026-12-29T12:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "남원시, 코로나19 무료 예방접종 독려…고위험군 접종 당부",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794835",
-     "t": "2026-12-28T21:02:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   },
@@ -965,6 +949,22 @@
      "link": "https://mhnse.com/news/articleView.html?idxno=1757028",
      "t": "2026-12-29T20:42:00+09:00",
      "by": "mhnse.com"
+    }
+   ]
+  },
+  {
+   "name": "대상포진",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "2027년부터 대상포진 무료 예방 접종 '60세 이상' 확대",
+     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=880381",
+     "t": "2026-12-29T13:52:00+09:00",
+     "by": "dynews.co.kr"
     }
    ]
   }

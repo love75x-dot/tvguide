@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T16:08:50.818781+09:00",
+ "updated": "2026-12-31T16:55:04.050875+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 69,
+   "count": 68,
    "angles": [
     "주의",
     "절약",
@@ -46,9 +46,15 @@
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 36,
+   "count": 35,
    "angles": [],
    "items": [
+    {
+     "title": "도농상생국민운동본부, 김장 김치로 따뜻한 연말 나눔 실천",
+     "link": "https://www.nongmin.com/article/20261231500352",
+     "t": "2026-12-31T16:19:00+09:00",
+     "by": "nongmin.com"
+    },
     {
      "title": "주거환경 개선부터 김장 나눔까지... 신천지자원봉사단 1년 발자취",
      "link": "https://www.job-post.co.kr/news/articleView.html?idxno=248872",
@@ -72,12 +78,6 @@
      "link": "https://www.mk.co.kr/article/12246781",
      "t": "2026-12-31T11:04:00+09:00",
      "by": "mk.co.kr"
-    },
-    {
-     "title": "성금 기탁· 김장 나눔… 롯데, 전방위 사회공헌",
-     "link": "https://weekly.donga.com/3/all/11/6521026/1",
-     "t": "2026-12-31T10:30:00+09:00",
-     "by": "weekly.donga.com"
     }
    ]
   },
@@ -203,7 +203,7 @@
   {
    "name": "보일러",
    "kind": "계절 살림",
-   "count": 10,
+   "count": 9,
    "angles": [
     "절약",
     "방법"
@@ -244,7 +244,7 @@
   {
    "name": "가습기",
    "kind": "계절 살림",
-   "count": 9,
+   "count": 7,
    "angles": [
     "주의"
    ],
@@ -324,7 +324,7 @@
   {
    "name": "결로",
    "kind": "청소·세탁",
-   "count": 5,
+   "count": 4,
    "angles": [],
    "items": [
     {
@@ -350,12 +350,6 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=04624806645683112&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-28T20:28:00+09:00",
      "by": "edaily.co.kr"
-    },
-    {
-     "title": "1인가구 겨울철 불청객 '결로· 곰팡이 '…건강부터 보증금까지 위협",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106017",
-     "t": "2026-12-28T16:46:00+09:00",
-     "by": "dailypop.kr"
     }
    ]
   },
@@ -425,34 +419,6 @@
      "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93469",
      "t": "2026-12-28T22:16:00+09:00",
      "by": "woodkorea.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "곰팡이",
-   "kind": "청소·세탁",
-   "count": 3,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "[위키꿀팁] 신 김치는 '작은 통'에 덜어 쓰세요, 곰팡이는 긁어먹지 마...",
-     "link": "https://www.wikitree.co.kr/articles/1187855",
-     "t": "2026-12-31T00:40:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "서울시 '희망의 집수리'에 민관 협력 더해져… 곰팡이 가득했던 독거노인...",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892481",
-     "t": "2026-12-30T17:18:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "1인가구 겨울철 불청객 '결로· 곰팡이 '…건강부터 보증금까지 위협",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106017",
-     "t": "2026-12-28T16:46:00+09:00",
-     "by": "dailypop.kr"
     }
    ]
   },
@@ -531,6 +497,28 @@
      "link": "https://www.dt.co.kr/article/12103118?ref=naver",
      "t": "2026-12-30T09:00:00+09:00",
      "by": "dt.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "곰팡이",
+   "kind": "청소·세탁",
+   "count": 2,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[위키꿀팁] 신 김치는 '작은 통'에 덜어 쓰세요, 곰팡이는 긁어먹지 마...",
+     "link": "https://www.wikitree.co.kr/articles/1187855",
+     "t": "2026-12-31T00:40:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "서울시 '희망의 집수리'에 민관 협력 더해져… 곰팡이 가득했던 독거노인...",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892481",
+     "t": "2026-12-30T17:18:00+09:00",
+     "by": "getnews.co.kr"
     }
    ]
   },

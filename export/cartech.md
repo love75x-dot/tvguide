@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2027-01-01 05:09 (한국 시간)
+갱신: 2027-01-01 06:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **LG전자** (언론사 35곳)
    - LG전자, AI 통합 전장 솔루션 CES서 공개 https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101032003?wlog_tag3=naver
@@ -9,22 +9,22 @@
    - 美서 만들지도 팔지도 못한다… 트럼프, 중국차에 최소 15년 ‘빗장’ https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101029004?wlog_tag3=naver
    - 트럼프, 중국산 자동차 최소 15년간 금지…새 법안 서명 https://www.radiokorea.com/news/article.php?uid=514406
    - 트럼프의 연말 기습에 인플레 비상…팔란티어, 2배 성장할 사업은?[박신... https://www.hankyung.com/article/202701014475i
-3. **로봇** (언론사 22곳)
+3. **CES** (언론사 23곳)
+   - [CES 미리보기] ① 60주년 맞는 CES…'답하는 AI' 넘어 '행동하는 AI'로 https://www.ddaily.co.kr/page/view/2026122915230435183
+   - 60돌 맞은 CES, 가전 넘어 AI·우주·정책 격전장으로 https://it.chosun.com/news/articleView.html?idxno=3000000004593
+   - LG전자, CES 2027서 AI 전장 솔루션 공개… 차량용 SW 사업 강화 http://www.biztribune.co.kr/news/articleView.html?idxno=365419
+4. **로봇** (언론사 20곳)
    - 춤추던 로봇, 새해엔 ‘실용성’ 승부 https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101030001?wlog_tag3=naver
    - 규제에 묶인 ‘드론 철가방’… 비용에 막힌 ‘로봇 기사님’ [2027 신년... https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2027/01/01/20270101004004?wlog_tag3=naver
    - 반도체發 투자 여력, 피지컬 AI·로봇에 집중 투입해야 https://www.edaily.co.kr/News/Read?newsId=01433366648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-4. **전기차** (언론사 18곳)
-   - 美, 휴머노이드 산업현장 실전배치 가속… 中은 전기차 공급망 업고 출... https://www.donga.com/news/It/article/all/20261231/135300756/2
-   - 中 전기차 정책 유턴… 수출혜택 축소전 ‘저가 밀어내기’ 우려 https://www.donga.com/news/Economy/article/all/20261231/135300179/2
-   - ‘ESS 바람’ 탄 K배터리…‘본업’ 전기차 에선 중국에 밀려 ‘후진’ https://www.khan.co.kr/article/202612311918005
-5. **현대차** (언론사 17곳)
-   - 내연기관 시대 끝?···현대차·기아 전동화 전략에 남은 '엔진의 가치... https://www.womaneconomy.co.kr/news/articleView.html?idxno=262900
-   - 美 테네시주, 현대차·기아 제소…엔진 화재 고지 미흡 주장 https://www.mydaily.co.kr/page/view/2026123111594206024
-   - 기아, 51년 만에 안방 1위…브리사 이후 처음으로 현대차 넘었다 https://www.todayeconomic.com/news/article.html?no=33539
-6. **장기수 천안시장** (언론사 8곳)
-   - <신년사> 장기수 천안시장 http://www.breaknews.com/1266152
-   - [신년사] 장기수 천안시장 "도시의 변화가 시민의 행복으로 이어지는 천... https://www.newstnt.com/news/articleView.html?idxno=736618
-   - [2027 신년사] 장기수 천안시장, 미래 성장과 시민 행복을 향한 새로운 ... https://www.jeonmae.co.kr/news/articleView.html?idxno=1327973
+5. **전기차** (언론사 19곳)
+   - 전기차 세제 혜택 올해 ⅓ 줄어든다…하이브리드차는 종료 https://www.yna.co.kr/view/AKR20261231146900003?input=1195m
+   - [주력산업 2027] 전기차 부진 메꿀 美 ESS 호황… 부활 가능성 커진 K-배... https://biz.chosun.com/industry/company/2027/01/01/MXNGWRJ5X5H7NLWO6NQFIX74CM/?utm_source=naver&utm_medium=original&utm_campaign=biz
+   - 2026 자동차 시장, '캐즘' 넘은 전기차가 신차 4대 중 1대...경유차는 반... https://www.livebiz.today/news/articleView.html?idxno=208293
+6. **새해** (언론사 17곳)
+   - 실손보험료 평균 9.2% 인상…새해부터 달라지는 보험제도는 https://news.mtn.co.kr/article/2026123014492871824
+   - "작년엔 9000까지 갔는데"…PER 3.5 코스피, 새해 반등 열쇠는 '126조 삼성... https://www.fnnews.com/news/202612311021198269
+   - 실손 오르고 車보험도 들썩…새해 보험료 '도미노 인상' 오나 https://biz.sbs.co.kr/article_hub/20000355690?division=NAVER
 
 ## 지금 화제인 차
 - **그랜저** 기사 7건 · 중고차 시세, 판매 1위
@@ -58,71 +58,71 @@
    - "보조금·인센티브로 배달 오토바이 전기로 바꾼다" 배달의민족, 기후부... https://www.catchnews.kr/news/articleView.html?idxno=132244
 
 ## 지금 IT 이슈
-1. **개인정보 유출** (언론사 22곳)
+1. **개인정보 유출** (언론사 21곳)
    - 프랑스, 여권·운전면허 발급 사이트 전면 중단… 개인정보 유출 정황 https://www.ddaily.co.kr/page/view/2027010105145260439
    - 프랑스 정부 신분증 발급 시스템 해킹 … 개인정보 유출 정황 https://www.newsis.com/view/NISX20270101_0003932059
    - 연말 유통가 또 보안 도미노…hy·KFC·소노 개인정보 유출 https://www.mydaily.co.kr/page/view/2026123123041014327
-2. **보안** (언론사 35곳)
-   - 맥 오피스, 1월 31일까지 업데이터 4.87 안 올리면 앱은 열려도 보안 패... https://www.wikitree.co.kr/articles/1188180
-   - [신년특집] "AI가 직접 일한다" 금융권 AI 에이전트 도입 속도전…보안... https://www.getnews.co.kr/news/articleView.html?idxno=892664
-   - ' 보안 부실 은폐' 혐의 선관위 직원 2명 구속영장 기각 http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5239346
-3. **박종복 은행연합회장** (언론사 15곳)
+2. **보안** (언론사 37곳)
+   - [신년사] 이동철 여신금융협회장, 카드사 종합금융플랫폼 도약·보안 강... https://www.seoultimes.news/news/article.html?no=2000104258
+   - '선관위 보안 부실 은폐' 현직 공무원 2명 구속영장 또 기각 https://www.hankookilbo.com/news/article/A2026123113590002346?did=NA
+   - 美 백악관 "AI발 사이버 위협 감소… 보안 인프라 강화" https://www.fnnews.com/news/202701010543076867
+3. **해킹** (언론사 28곳)
+   - 의협, 회원 정보 해킹 유출 관련 경찰 고소장 접수ㆍ사고 대응 TF 가동 http://www.newsmp.com/news/articleView.html?idxno=260286
+   - [5대 금융회장 전망] ④ AI 해킹의 진화…"고객 금융자산 피해 우려" https://www.yna.co.kr/view/AKR20261231163200002?input=1195m
+   - “佛 마트 냉장고 해킹 남 일 아냐”… 노후 장비·유지보수 부실 韓 산... https://biz.chosun.com/it-science/ict/2027/01/01/5Y7BO276AJGLNJX5T2VI3JA4TE/?utm_source=naver&utm_medium=original&utm_campaign=biz
+4. **배경훈 부총리** (언론사 11곳)
+   - 배경훈 부총리 “피지컬 AI 세계 1강 도전”… AI 중심대학 67곳으로 확대 https://www.sedaily.com/article/20133201?ref=naver
+   - [신년사] 배경훈 부총리 "프론티어 AI 개발 착수…피지컬 AI 세계 1강 도전... https://www.fnnews.com/news/202612311613220973
+   - [2027 신년사] 배경훈 부총리 "프론티어 AI 개발·피지컬 AI 국산화 본격... https://it.chosun.com/news/articleView.html?idxno=3000000004630
+5. **새해** (언론사 21곳)
+   - 새해 첫 쇳물도 '콸콸'...산업 현장도 다시 뛴다 https://www.ytn.co.kr/_ln/0102_202701010604007287
+   - ﻿새해 첫 순위표는 '주머니에 들어가는 AI'﻿ [정원훈의 AI 트렌드] https://it.chosun.com/news/articleView.html?idxno=3000000004637
+   - 구글플레이 수수료 30%→25%… 게임 주, 새해 수익성 훈풍 부나 https://www.etoday.co.kr/news/view/2667387
+6. **박종복 은행연합회장** (언론사 10곳)
+   - [신년사] 박종복 은행연합회장, 해킹·보이스피싱 막고 기업 자금공급 ... https://www.seoultimes.news/news/article.html?no=2000104260
    - [2027 신년사] 박종복 은행연합회장 "개인정보 유출사고 계기로 정보보... http://www.newslock.co.kr/news/articleView.html?idxno=143836
    - [신년사] 박종복 은행연합회장, "신뢰·미래·혁신으로 금융 경쟁력 높... http://www.bizwnews.com/news/articleView.html?idxno=157190
-   - 박종복 은행연합회장 " AI 보안 강화하고 수익원 넓혀야" https://www.bloter.net/news/articleView.html?idxno=682939
-4. **해킹** (언론사 25곳)
-   - 해킹 에 떨었던 은행들, 'AI'로 무장하고 '포용' 앞장선다 https://www.nocutnews.co.kr/news/6629856?utm_source=naver&utm_medium=article&utm_campaign=20270101050051
-   - 이재근 KB금융 회장 "올해 'ONE KB·리딩 플랫폼' 대전환… AI 해킹 선제 대... https://www.news1.kr/finance/general-finance/6404138
-   - 프랑스 정부 신분증 발급 시스템 해킹 … 개인정보 유출 정황 https://www.newsis.com/view/NISX20270101_0003932059
-5. **배경훈 부총리** (언론사 10곳)
-   - [신년사] 배경훈 부총리 "프론티어 AI 개발 착수…피지컬 AI 세계 1강 도전... https://www.fnnews.com/news/202612311613220973
-   - 배경훈 부총리 " AI 강국 굳힌다…프론티어 AI 개발 착수” https://zdnet.co.kr/view/?no=20261231182209
-   - 배경훈 부총리 "프론티어 AI 개발 본격 착수"…글로벌 AI 강국 도약 https://news.mtn.co.kr/article/2026123118191924529
-6. **반도체** (언론사 19곳)
-   - 새해 美 반도체 세액공제 종료⋯EU 냉매·배터리 규제 강화 http://www.inews24.com/view/9994012
-   - 잠들지 않는 K 반도체 … "3년전 '적자 악몽' 생각나, 작년 호황만 같길" https://www.hankookilbo.com/news/article/A2026122311150005125?did=NA
-   - '어게인 9000피'? 코스피 새해 전망 보니… " 반도체 품고 코스닥 보세요... https://www.hankookilbo.com/news/article/A2026122415120003873?did=NA
 
 ## 최근 자동차·오토바이 소식
-- AI 올라탄 피처폰 강자들…진화된 기술로 새 전성기 (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101032002?wlog_tag3=naver
-- LG전자, AI 통합 전장 솔루션 CES서 공개 (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101032003?wlog_tag3=naver
-- 춤추던 로봇, 새해엔 ‘실용성’ 승부 (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101030001?wlog_tag3=naver
-- 美서 만들지도 팔지도 못한다… 트럼프, 중국차에 최소 15년 ‘빗장’ (seoul.co.kr) https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101029004?wlog_tag3=naver
-- 대기업 홀로 AI 써선 경쟁력 한계… 협력사와 데이터·인프라 공유해야 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01456326648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 규제에 묶인 ‘드론 철가방’… 비용에 막힌 ‘로봇 기사님’ [2027 신년... (seoul.co.kr) https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2027/01/01/20270101004004?wlog_tag3=naver
-- 특례 두 번 받고도… 국내서 한 대도 못 판 ‘ 자율주행 충전로봇’ [202... (seoul.co.kr) https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2027/01/01/20270101004003?wlog_tag3=naver
-- ‘규제 대전환’ 메스를 들자 [2027 신년기획: 규제를 넘어, AI 미래를 열... (seoul.co.kr) https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2027/01/01/20270101001005?wlog_tag3=naver
-- 반도체發 투자 여력, 피지컬 AI·로봇에 집중 투입해야 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01433366648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- [한국경제, NEXT 20] 자동차 는 로봇으로, 조선은 AI로…제조업의 경계가... (ajunews.com) https://www.ajunews.com/view/20261221110451719
-- [한국경제, NEXT 20] 2047년, 우리가 살아갈 세상…AI가 가르치고 로봇이... (ajunews.com) https://www.ajunews.com/view/20261230110907640
-- 4대 그룹 총수 새해 화두는 'AI 전환·신사업 가속'…미래 주도권 총력전 (newsis.com) https://www.newsis.com/view/NISX20261231_0003931684
-- 트럼프, 중국산 자동차 최소 15년간 금지…새 법안 서명 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=514406
-- 중국 기업 '로봇 뇌'에 1.2조 뭉칫돈 몰렸다…투자자들 왜 줄섰나 (mt.co.kr) https://www.mt.co.kr/future/2027/01/01/2026123111535119262
-- 30년 전 이건희 회장의 통찰과 AI 혁명 [AI가 바꾸는 세상] (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026123010380004332?did=NA
-- 체리, 수출 200만 대 넘어 체화 지능·영국 톱10으로 2027년 정면 승부 (g-enews.com) https://www.g-enews.com/view.php?ud=2026123121463835202bd56fbc3c_1
-- [전망 2027·피지컬AI 리포트③] 자동차·물류·가정으로 넓어진 로봇 시... (g-enews.com) https://www.g-enews.com/view.php?ud=2026123120380022632bd56fbc3c_1
-- [전망 2027·자동차 진단③] 폭스바겐·토요타의 중국 기술 탑재, 한국차... (g-enews.com) https://www.g-enews.com/view.php?ud=202612312004495732bd56fbc3c_1
-- [2027 정미년 신년사] 윤해동 안양시의회 의장직무대리 (ekn.kr) https://www.ekn.kr/web/view.php?key=20270101023250370
-- 방위사업청, 무인수색차량 블록-I 체계개발 완료...유·무인 복합전투체... (g-enews.com) https://www.g-enews.com/view.php?ud=20270101030755785020990b2dc5_1
+- 김성환 기후장관 "재생E 대보급·K-GX 통한 사회 전반 탈탄소 전환 속도... (electimes.com) https://www.electimes.com/news/articleView.html?idxno=376880
+- 김성환 “재생에너지·원전 조화…2040년 석탄발전 폐지 해법 담겠다”... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01531766648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [2027 신년사] 김성환 기후장관 "12차 전기본, 재생에너지·원전 조화" (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4452161
+- [신년사] 김성환 기후장관 "재생에너지·원전 조화…2040년 석탄발전 폐... (ajunews.com) https://www.ajunews.com/view/20261231152119971
+- 실손보험료 평균 9.2% 인상…새해부터 달라지는 보험제도는 (mtn.co.kr) https://news.mtn.co.kr/article/2026123014492871824
+- 김성환 기후부 장관 “재생에너지 대보급으로 에너지 대전환 가속화”... (dailian.co.kr) https://www.dailian.co.kr/news/view/1734532/?sc=Naver
+- [2027 신년사] 기후부 장관 “기후위기 대응은 국가적 전환이자 도약의... (biz.chosun.com) https://biz.chosun.com/policy/policy_sub/2027/01/01/64OF6ME4YZAHREPFPFABZ4NC4A/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- [신년사] 김성환 기후부 장관 “12차 전기본에 재생에너지·원전 조화…... (etnews.com) https://www.etnews.com/20261231000168
+- 전기차 세제 혜택 올해 ⅓ 줄어든다…하이브리드차는 종료 (yna.co.kr) https://www.yna.co.kr/view/AKR20261231146900003?input=1195m
+- 김성환 “12차 전기본에 2040년 석탄발전 폐지 해법 담는다”[2027 신년사... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10985832?ref=naver
+- [주력산업 2027] 전기차 부진 메꿀 美 ESS 호황… 부활 가능성 커진 K-배... (biz.chosun.com) https://biz.chosun.com/industry/company/2027/01/01/MXNGWRJ5X5H7NLWO6NQFIX74CM/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- 반도체만 맑은 '2027 산업기상도'…中 추격·美 압박 '리스크' (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6629663?utm_source=naver&utm_medium=article&utm_campaign=20270101060051
+- "작년엔 9000까지 갔는데"…PER 3.5 코스피, 새해 반등 열쇠는 '126조 삼성... (fnnews.com) https://www.fnnews.com/news/202612311021198269
+- [2027 신차 ] BMW i3·벤츠 전기 C클래스 출격… 中 공세도 지속 (biz.chosun.com) https://biz.chosun.com/industry/car/2027/01/01/MM4PWKFP6NGVNPQ4D2BUZGEDUE/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- 2026 자동차 시장, '캐즘' 넘은 전기차가 신차 4대 중 1대...경유차는 반... (livebiz.today) https://www.livebiz.today/news/articleView.html?idxno=208293
+- [신년사]기후장관 "역대 최대 해상풍력 착공…12차 전기본에 재생·원전... (newsis.com) https://www.newsis.com/view/NISX20261231_0003931519
+- [신년사] 김성환 기후장관 "역대 최대 GW 해풍 착공" (tf.co.kr) https://news.tf.co.kr/read/economy/2407773.htm
+- 기후장관 " 신차 10대 중 3대 전기차 전환…역대 최대 해상풍력 착공"[신... (etoday.co.kr) https://www.etoday.co.kr/news/view/2667470
+- 기후장관 "올해 신차 30% 전기차 로 전환…에너지 대전환 가속화" (mt.co.kr) https://www.mt.co.kr/economy/2027/01/01/2026123117021632960
+- [신년사] 김성환 "재생에너지·원전 조화… 신차 30% 전기차 전환" (yna.co.kr) https://www.yna.co.kr/view/AKR20261231123900530?input=1195m
 
 ## 최근 IT 소식
-- 프랑스, 여권·운전면허 발급 사이트 전면 중단… 개인정보 유출 정황 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2027010105145260439
-- 하나금융 함영주 "Hana DNA 정착 원년…포용·디지털·혁신·초격차" (news1.kr) https://www.news1.kr/finance/general-finance/6404613
-- 맥 오피스, 1월 31일까지 업데이터 4.87 안 올리면 앱은 열려도 보안 패... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188180
-- 유럽·아시아 은행권 덮친 연말 사이버 사고…은행 접속 막히고 무단 이... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2027010105044956595
-- 와인 따르기도 어려운 K로봇… 데이터 장벽에 AI 학습 ‘스톱’ [2027 신... (seoul.co.kr) https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2027/01/01/20270101002005?wlog_tag3=naver
-- ‘규제 대전환’ 메스를 들자 [2027 신년기획: 규제를 넘어, AI 미래를 열... (seoul.co.kr) https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2027/01/01/20270101001005?wlog_tag3=naver
-- [한국경제, NEXT 20] 2047년, 우리가 살아갈 세상… AI 가 가르치고 로봇이... (ajunews.com) https://www.ajunews.com/view/20261230110907640
-- 한 총리 “올해 민생개선·양극화 완화 집중…‘사람 살리는 정부’ 될... (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753624&ref=A
-- 해킹 에 떨었던 은행들, 'AI'로 무장하고 '포용' 앞장선다 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6629856?utm_source=naver&utm_medium=article&utm_campaign=20270101050051
-- [시론] 단비가 그친 뒤에도 (sedaily.com) https://www.sedaily.com/article/20133037?ref=naver
-- 4대 그룹 총수 새해 화두는 ' AI 전환·신사업 가속'…미래 주도권 총력전 (newsis.com) https://www.newsis.com/view/NISX20261231_0003931684
-- 이재근 KB금융 회장 "올해 'ONE KB·리딩 플랫폼' 대전환… AI 해킹 선제 대... (news1.kr) https://www.news1.kr/finance/general-finance/6404138
-- 중국 기업 '로봇 뇌'에 1.2조 뭉칫돈 몰렸다…투자자들 왜 줄섰나 (mt.co.kr) https://www.mt.co.kr/future/2027/01/01/2026123111535119262
-- 글로벌 투자 붐 탄 한국 수출…커지는 '변동성·지정학' 그림자 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=309948
-- 한 총리 신년사 "3대 민생 프로젝트에 50조 투입…민생 개선 역량 집중... (news1.kr) https://www.news1.kr/politics/president/6404759
-- [2027 포워드] 갈등과 격변 속 맞는 '붉은 양의 해'…대한민국의 새해 좌... (straightnews.co.kr) https://www.straightnews.co.kr/news/articleView.html?idxno=318996
-- 새해 美 반도체 세액공제 종료⋯EU 냉매·배터리 규제 강화 (inews24.com) http://www.inews24.com/view/9994012
-- 2027년 재계 빛낼 '양띠 경영인'…장인화·신동빈·류재철 등 활약 기대 (newsis.com) https://www.newsis.com/view/NISX20261229_0003927938
-- 프랑스 정부 신분증 발급 시스템 해킹 … 개인정보 유출 정황 (newsis.com) https://www.newsis.com/view/NISX20270101_0003932059
-- 작업마다 센서로 데이터화…숙련공 경험 학습한 AI, 불량 60% 줄였다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01374326648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- "혼인하면 100만원, 지방 취업 땐 최대 1800만원"···일상이 바뀐다 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94913
+- [시선집중] 하나은행 인니법인 14억100만원 이상이체…"피해 없다"면서... (the-today.com) https://www.the-today.com/news/articleView.html?idxno=96018
+- 한국 AI 투자, 미국의 161분의 1…벌어지는 AI 격차 (newspim.com) https://www.newspim.com/news/view/20261231000389
+- 의협, 회원 정보 해킹 유출 관련 경찰 고소장 접수ㆍ사고 대응 TF 가동 (newsmp.com) http://www.newsmp.com/news/articleView.html?idxno=260286
+- 새해 첫 쇳물도 '콸콸'...산업 현장도 다시 뛴다 (ytn.co.kr) https://www.ytn.co.kr/_ln/0102_202701010604007287
+- 아이폰 20주년 ' 아이폰 20 프로', 4면 곡면·작아진 본체로 승부할까 (news1.kr) https://www.news1.kr/it-science/mobile/6404557
+- "우리 올해도 같이 하자"…게이머와 함께 나이 드는 장수 IP의 힘 (dailian.co.kr) https://www.dailian.co.kr/news/view/1734452/?sc=Naver
+- 경제계 “수출 1조 달러에 안주할 때 아냐…산업 혁신·균형성장으로 재... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=202612311047302691570d99e4c8_23
+- 삼성바이오로직스, AI· 반도체 악재에도 승승장구[종목e슈] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01535046648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [5대 금융회장 전망] ④ AI 해킹의 진화…"고객 금융자산 피해 우려" (yna.co.kr) https://www.yna.co.kr/view/AKR20261231163200002?input=1195m
+- 배경훈 부총리 “피지컬 AI 세계 1강 도전”… AI 중심대학 67곳으로 확대 (sedaily.com) https://www.sedaily.com/article/20133201?ref=naver
+- [ AI 쇼핑 전쟁] ① 검색 대신 AI 에 묻는다… AI 경유 쇼핑몰 방문 190% 급... (biz.chosun.com) https://biz.chosun.com/distribution/channel/2027/01/01/3KOIRPNIMRFSBPGVOKW5PDD6NM/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- 넥슨·엔씨 새 판 짜는데… 게임 업계 전문경영인 체제 향배는? (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026123108150889218
+- “佛 마트 냉장고 해킹 남 일 아냐”… 노후 장비·유지보수 부실 韓 산... (biz.chosun.com) https://biz.chosun.com/it-science/ict/2027/01/01/5Y7BO276AJGLNJX5T2VI3JA4TE/?utm_source=naver&utm_medium=original&utm_campaign=biz
+- 반도체 만 맑은 '2027 산업기상도'…中 추격·美 압박 '리스크' (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6629663?utm_source=naver&utm_medium=article&utm_campaign=20270101060051
+- ﻿새해 첫 순위표는 '주머니에 들어가는 AI'﻿ [정원훈의 AI 트렌드] (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000004637
+- [신년인터뷰] 박경국 한국가스안전공사 사장…"현장 중심으로 가스사고... (energy-news.co.kr) https://www.energy-news.co.kr/news/articleView.html?idxno=231080
+- [미디어 핫토픽] 손안에 들어온 AI 콘텐츠 (yeongnam.com) https://www.yeongnam.com/web/view.php?key=20261231028039959
+- [직썰 2027 전망] 소비 회복에도 양극화 변수…유통가, 업태별 희비 갈린... (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=158813
+- [신년사] 은행연합회, 2027년 생산적 금융· AI 혁신·디지털자산 대응 강... (lcnews.co.kr) https://www.lcnews.co.kr/news/articleView.html?idxno=213892

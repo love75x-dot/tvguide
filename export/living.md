@@ -1,10 +1,10 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2027-01-01 05:09 (한국 시간)
+갱신: 2027-01-01 06:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 67건) · 많이 다룬 방향: 주의, 절약, 방법
+- **난방** (계절 살림, 기사 66건) · 많이 다룬 방향: 주의, 절약, 방법
 - **김장** (계절 살림, 기사 34건)
-- **전기요금** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약, 주의
-- **관리비** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약
+- **전기요금** (생활비·절약, 기사 29건) · 많이 다룬 방향: 절약, 주의
+- **관리비** (생활비·절약, 기사 20건) · 많이 다룬 방향: 절약
 - **페인트** (인테리어·가구, 기사 12건)
 - **보일러** (계절 살림, 기사 9건) · 많이 다룬 방향: 절약, 방법
 - **동파** (계절 살림, 기사 8건) · 많이 다룬 방향: 방법, 주의
@@ -33,6 +33,11 @@
 - 할인행사: 십일절, 블프, 넾다세일
 
 ## 최근 리빙 소식
+- 신춘문예-소설 [2027 신년특집] (segye.com) https://www.segye.com/newsView/20261215520100?OutUrl=naver
+- "밥하고 빨래하던 시대는 끝?"⋯LG가 그리는 '가사노동 해방'의 미래[르... (inews24.com) http://www.inews24.com/view/9994116
+- "서울 신축을 이 가격에?"…연봉 1억4000만원 부부도 기회 [집 나와라 뚝... (fnnews.com) https://www.fnnews.com/news/202612311425027333
+- 내 삶과 기업 현장 바꾸는 2027년…주거·세금 지원 늘고 전기요금 차등 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261231026387856
+- 재생에너지 20년 장기계약 시대, 발전사업자는 수익 안정성·정부는 발... (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455590
 - 농촌 공동생활홈, 겨울 난방 비 나누는 공동주거 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434783
 - "발전기 돌리는 90년 된 구옥"…김민 동두천 집, 시세와 가치는 (newsis.com) https://www.newsis.com/view/NISX20261230_0003928848
 - 치킨집 '돈쭐'부터 CES 출장길까지…현장·실리·혁신으로 여는 추경호... (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=736221
@@ -48,8 +53,3 @@
 - 겨울철 화목보일러 화재 잇따라…“과열·불티 조심” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753334&ref=A
 - [건강꿀팁] 겨울 철 실내 적정 온도와 습도, 한랭질환 증상과 대처법 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188128
 - 재생에너지 계약시장, 발전원별 입찰 상한가격 산정 추진 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434628
-- 밤새 수도꼭지 얼마나 틀어놔야 할까…우리집 동파 예 방법 (nongmin.com) https://www.nongmin.com/article/20261231500323
-- 서울시 “전세 100주 연속 상승·내년 갱신권 만료 6.5만 가구” 정부에... (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612311846465420561
-- 중문농협희망드림봉사단, 김장 김치 10박스 기탁 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=430611
-- 반려조 날아다니는 겨울 실내, 난방 기 접촉 주의 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434623
-- “하얀 알갱이 남았나?” 겨울철 가루세제 잔류 확인법 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434616

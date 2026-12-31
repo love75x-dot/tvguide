@@ -1,19 +1,31 @@
 {
- "updated": "2027-01-01T05:09:43.095375+09:00",
+ "updated": "2027-01-01T06:10:50.349642+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 46,
+   "count": 48,
    "angles": [
+    "부작용",
     "먹는 법",
     "에 좋은",
-    "부작용",
     "효능"
    ],
    "items": [
     {
+     "title": "[요즘, 건강] 새해 첫 일출 보려다 아찔…저 혈당 주의보",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900146",
+     "t": "2027-01-01T06:00:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
+    {
      "title": "똑같은 점심 먹었는데 혈당 확 뛰었다…아침에 뭘 했길래?",
+     "link": "https://www.segye.com/newsView/20270101500855?OutUrl=naver",
+     "t": "2027-01-01T05:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "똑같은 점심 먹었는데 혈당 2배로 뛰었네…대체 아침에 뭘 했길래?",
      "link": "https://www.segye.com/newsView/20270101500855?OutUrl=naver",
      "t": "2027-01-01T05:02:00+09:00",
      "by": "segye.com"
@@ -29,18 +41,6 @@
      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217743",
      "t": "2026-12-31T18:36:00+09:00",
      "by": "thefirstmedia.net"
-    },
-    {
-     "title": "\"한 번에 걷기\" vs \"나눠 걷기\"… 혈당 잡는 승자는?",
-     "link": "https://zdnet.co.kr/view/?no=20261230232405",
-     "t": "2026-12-31T10:00:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "'썬화이버 밥' 먹었더니 혈당·LDL↓…매일유업, 임직원 건강증진 연구 ...",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=333971",
-     "t": "2026-12-31T09:14:00+09:00",
-     "by": "thepublic.kr"
     }
    ]
   },
@@ -538,13 +538,19 @@
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 5,
+   "count": 6,
    "angles": [
     "부작용",
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "새해 건강 목록에 ‘청력검사’를 넣어야 하는 이유… 난청과 치매의 연...",
+     "link": "https://www.kukinews.com/article/view/kuk202612310172?mtm_campaign=naver",
+     "t": "2027-01-01T06:02:00+09:00",
+     "by": "kukinews.com"
+    },
     {
      "title": "하루 3800보 걷는 사람…치매 위험 25% 낮았다",
      "link": "https://kormedi.com/?p=2933805",
@@ -568,12 +574,6 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72063",
      "t": "2026-12-29T17:00:00+09:00",
      "by": "hidoc.co.kr"
-    },
-    {
-     "title": "“부모의 심한 우울증, 자녀 치매 위험 높인다”",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901727.html",
-     "t": "2026-12-29T16:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -895,6 +895,20 @@
    ]
   },
   {
+   "name": "NMN",
+   "kind": "영양제",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "새해 '역노화' NMN 매일 먹었다면 이미 늦었다…15개 실험이 뒤집었다",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856651",
+     "t": "2027-01-01T06:12:00+09:00",
+     "by": "jemin.com"
+    }
+   ]
+  },
+  {
    "name": "강황",
    "kind": "식품·제철",
    "count": 1,
@@ -922,22 +936,6 @@
      "link": "https://mhnse.com/news/articleView.html?idxno=1757028",
      "t": "2026-12-29T20:42:00+09:00",
      "by": "mhnse.com"
-    }
-   ]
-  },
-  {
-   "name": "대상포진",
-   "kind": "질환·증상",
-   "count": 1,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "2027년부터 대상포진 무료 예방 접종 '60세 이상' 확대",
-     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=880381",
-     "t": "2026-12-29T13:52:00+09:00",
-     "by": "dynews.co.kr"
     }
    ]
   }

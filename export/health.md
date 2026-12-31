@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-01 05:09 (한국 시간)
+갱신: 2027-01-01 06:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 46건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용, 효능
+- **혈당** (질환·증상, 기사 48건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **독감** (질환·증상, 기사 40건) · 많이 다룬 방향: 효능, 부작용
 - **당뇨** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 부작용, 효능, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
@@ -14,11 +14,18 @@
 - **대장암** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
 - **혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 에 좋은, 먹는 법, 부작용
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **염증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 새해 '역노화' NMN 매일 먹었다면 이미 늦었다…15개 실험이 뒤집었다 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856651
+- 새해 건강 목록에 ‘청력검사’를 넣어야 하는 이유… 난청과 치매의 연... (kukinews.com) https://www.kukinews.com/article/view/kuk202612310172?mtm_campaign=naver
+- [칼럼] 2027년, 인크레틴 기반 치료의 새로운 지평 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309402
+- [요즘, 건강] 새해 첫 일출 보려다 아찔…저 혈당 주의보 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=900146
+- 2027년 건강보험심사평가원장 신년사 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309390
+- “기상 악화로 인한 안전사고 예방 ” 군산시, 2027년 탁류길 해돋이 문... (pressian.com) https://www.pressian.com/pages/articles/2026123117514902844?utm_source=naver&utm_medium=search
 - 똑같은 점심 먹었는데 혈당 확 뛰었다…아침에 뭘 했길래? (segye.com) https://www.segye.com/newsView/20270101500855?OutUrl=naver
+- 똑같은 점심 먹었는데 혈당 2배로 뛰었네…대체 아침에 뭘 했길래? (segye.com) https://www.segye.com/newsView/20270101500855?OutUrl=naver
 - "와인 먼저 마시면 숙취 없다?" 다 부질없었다… 연구 로 밝혀진 숙취의... (fnnews.com) https://www.fnnews.com/news/202612311547535777
 - “떡 양 줄이고 ‘이것’ 넣어라” 김소형 박사가 만든 ‘ 혈당 관리 떡... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002421.html
 - 농림축산식품부 장관 송미령 신년사 (newsam.co.kr) https://www.newsam.co.kr/news/article.html?no=44819
@@ -41,10 +48,3 @@
 - "술은 어른에게 배워라?"… 부모 허락에 술 맛본 아이, '몰래 음주' 위험... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72058
 - 농 식품 부, 우리 농산물이 기능 성 제품 되기까지 '전 주기 지원' (ikpnews.net) http://www.ikpnews.net/news/articleView.html?idxno=72425
 - 심혈관질환 위험 30% 이상 낮추려면…하루 80~87분 운동해야 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634581
-- 전주시, 내년 2월까지 한랭 질환 감시체계 운영 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753238&ref=A
-- [건강꿀팁] 겨울철 실내 적정 온도와 습도, 한랭 질환 증상과 대처법 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188128
-- 새해 운동 의욕만 앞섰다간⋯소변이 콜라색으로 변한다고? (kormedi.com) https://kormedi.com/?p=2934780
-- 아침에 사과, 생선 함께 먹었더니…염증, 체중에 어떤 변화가? (kormedi.com) https://kormedi.com/?p=2934589
-- 새해 다이어트 D-1… "내일부터 참는다?", 오히려 과식 유발할 수도 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72223
-- 운동 쉬면 불안한 사람들? 우리 몸에 '휴식' 필요한 진짜 이유 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=582963&class=27&grp=
-- 식품 연, 쥐꼬리망초 추출물 모발 건강 개선 효과 확인 (newsfarm.co.kr) http://www.newsfarm.co.kr/news/articleView.html?idxno=103443

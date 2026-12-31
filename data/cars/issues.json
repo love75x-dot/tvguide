@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:08:36.788782+09:00",
+ "updated": "2027-01-01T04:08:32.009748+09:00",
  "car": [
   {
    "name": "LG전자",
@@ -111,8 +111,14 @@
   },
   {
    "name": "로봇",
-   "count": 20,
+   "count": 21,
    "items": [
+    {
+     "title": "[전망 2027·피지컬AI 리포트③] 자동차·물류·가정으로 넓어진 로봇 시...",
+     "link": "https://www.g-enews.com/view.php?ud=2026123120380022632bd56fbc3c_1",
+     "t": "2027-01-01T03:40:00+09:00",
+     "by": "g-enews.com"
+    },
     {
      "title": "샤오펑, 로봇 이익 3~4년 뒤 자동차 넘는다지만…2027년 1월 양산 후 갈...",
      "link": "https://www.wikitree.co.kr/articles/1188164",
@@ -136,48 +142,6 @@
      "link": "https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2026/12/31/20261231500179?wlog_tag3=naver",
      "t": "2026-12-31T16:42:00+09:00",
      "by": "seoul.co.kr"
-    },
-    {
-     "title": "규제에 묶인 ‘드론 철가방’…비용에 막힌 ‘로봇 기사님’",
-     "link": "https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2026/12/31/20261231500179?wlog_tag3=naver",
-     "t": "2026-12-31T16:42:00+09:00",
-     "by": "seoul.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "현대차",
-   "count": 18,
-   "items": [
-    {
-     "title": "내연기관 시대 끝?···현대차·기아 전동화 전략에 남은 '엔진의 가치...",
-     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262900",
-     "t": "2026-12-31T15:30:00+09:00",
-     "by": "womaneconomy.co.kr"
-    },
-    {
-     "title": "美 테네시주, 현대차·기아 제소…엔진 화재 고지 미흡 주장",
-     "link": "https://www.mydaily.co.kr/page/view/2026123111594206024",
-     "t": "2026-12-31T15:24:00+09:00",
-     "by": "mydaily.co.kr"
-    },
-    {
-     "title": "기아, 51년 만에 안방 1위…브리사 이후 처음으로 현대차 넘었다",
-     "link": "https://www.todayeconomic.com/news/article.html?no=33539",
-     "t": "2026-12-31T15:16:00+09:00",
-     "by": "todayeconomic.com"
-    },
-    {
-     "title": "트럼프, 2042년까지 중국차 美 진입 차단...현대차·기아 반사이익 기대",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=574535",
-     "t": "2026-12-31T13:34:00+09:00",
-     "by": "joongangenews.com"
-    },
-    {
-     "title": "중국차, 2042년까지 美서 못 판다…트럼프 서명, 현대차·기아엔 호재?",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=02735526645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-31T13:14:00+09:00",
-     "by": "edaily.co.kr"
     }
    ]
   },
@@ -214,6 +178,42 @@
      "link": "https://www.ajunews.com/view/20261231153738027",
      "t": "2026-12-31T18:02:00+09:00",
      "by": "ajunews.com"
+    }
+   ]
+  },
+  {
+   "name": "현대차",
+   "count": 17,
+   "items": [
+    {
+     "title": "내연기관 시대 끝?···현대차·기아 전동화 전략에 남은 '엔진의 가치...",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262900",
+     "t": "2026-12-31T15:30:00+09:00",
+     "by": "womaneconomy.co.kr"
+    },
+    {
+     "title": "美 테네시주, 현대차·기아 제소…엔진 화재 고지 미흡 주장",
+     "link": "https://www.mydaily.co.kr/page/view/2026123111594206024",
+     "t": "2026-12-31T15:24:00+09:00",
+     "by": "mydaily.co.kr"
+    },
+    {
+     "title": "기아, 51년 만에 안방 1위…브리사 이후 처음으로 현대차 넘었다",
+     "link": "https://www.todayeconomic.com/news/article.html?no=33539",
+     "t": "2026-12-31T15:16:00+09:00",
+     "by": "todayeconomic.com"
+    },
+    {
+     "title": "트럼프, 2042년까지 중국차 美 진입 차단...현대차·기아 반사이익 기대",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=574535",
+     "t": "2026-12-31T13:34:00+09:00",
+     "by": "joongangenews.com"
+    },
+    {
+     "title": "중국차, 2042년까지 美서 못 판다…트럼프 서명, 현대차·기아엔 호재?",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02735526645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-31T13:14:00+09:00",
+     "by": "edaily.co.kr"
     }
    ]
   }

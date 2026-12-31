@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:08:36.788782+09:00",
+ "updated": "2027-01-01T04:08:32.009748+09:00",
  "all": [
   {
    "name": "개인정보 유출",
@@ -39,8 +39,14 @@
   },
   {
    "name": "보안",
-   "count": 34,
+   "count": 35,
    "items": [
+    {
+     "title": "[신년특집] \"AI가 직접 일한다\" 금융권 AI 에이전트 도입 속도전…보안...",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892664",
+     "t": "2027-01-01T04:02:00+09:00",
+     "by": "getnews.co.kr"
+    },
     {
      "title": "' 보안 부실 은폐' 혐의 선관위 직원 2명 구속영장 기각",
      "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5239346",
@@ -64,12 +70,6 @@
      "link": "https://www.wikitree.co.kr/articles/1188167",
      "t": "2027-01-01T00:30:00+09:00",
      "by": "wikitree.co.kr"
-    },
-    {
-     "title": "크렘린 연계 기술, 러시아 그림자 전쟁의 보안 위협으로 부상",
-     "link": "https://www.tokenpost.kr/news/economy/463146",
-     "t": "2027-01-01T00:08:00+09:00",
-     "by": "tokenpost.kr"
     }
    ]
   },
@@ -114,6 +114,12 @@
    "count": 25,
    "items": [
     {
+     "title": "네덜란드 은행들 해킹 우려에 잇단 서비스 중단",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753620&ref=A",
+     "t": "2027-01-01T03:24:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
      "title": "AI 에이전트의 계약 공격 1회 비용 1.22달러…해킹 건수가 2.7배로 뛰었다",
      "link": "https://www.wikitree.co.kr/articles/1188177",
      "t": "2027-01-01T03:10:00+09:00",
@@ -136,12 +142,6 @@
      "link": "https://www.donga.com/news/Economy/article/all/20261231/135299802/2",
      "t": "2027-01-01T00:31:00+09:00",
      "by": "donga.com"
-    },
-    {
-     "title": "美 NSA “양자내성암호화 시급”… 구글 이어 앤트로픽까지 해킹 시도",
-     "link": "https://www.kmib.co.kr/article/20261231501761",
-     "t": "2027-01-01T00:28:00+09:00",
-     "by": "kmib.co.kr"
     }
    ]
   },

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2027-01-01 03:08 (한국 시간)
+갱신: 2027-01-01 04:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **LG전자** (언론사 34곳)
    - LG전자, CES서 AI 전장 솔루션 ‘온스파이어’ 공개 https://www.donga.com/news/Economy/article/all/20261231/135300109/2
@@ -13,18 +13,18 @@
    - 60돌 맞은 CES, 가전 넘어 AI·우주·정책 격전장으로 https://it.chosun.com/news/articleView.html?idxno=3000000004593
    - LG전자, CES 2027서 AI 전장 솔루션 공개… 차량용 SW 사업 강화 http://www.biztribune.co.kr/news/articleView.html?idxno=365419
    - LG전자, CES 2027서 AI 전장 솔루션 '온스파이어' 첫선 https://www.livebiz.today/news/articleView.html?idxno=208290
-4. **로봇** (언론사 20곳)
+4. **로봇** (언론사 21곳)
+   - [전망 2027·피지컬AI 리포트③] 자동차·물류·가정으로 넓어진 로봇 시... https://www.g-enews.com/view.php?ud=2026123120380022632bd56fbc3c_1
    - 샤오펑, 로봇 이익 3~4년 뒤 자동차 넘는다지만…2027년 1월 양산 후 갈... https://www.wikitree.co.kr/articles/1188164
    - “로봇이 인간 고용하는 세상 온다”…제조업 ‘머신 에르고노믹스’로... https://www.sedaily.com/article/20133250?ref=naver
-   - [초기술강국 α 알파코리아] AI가 세포 관리, 로봇이 시료 운송 … 삼성... https://www.mk.co.kr/article/12247213
-5. **현대차** (언론사 18곳)
-   - 내연기관 시대 끝?···현대차·기아 전동화 전략에 남은 '엔진의 가치... https://www.womaneconomy.co.kr/news/articleView.html?idxno=262900
-   - 美 테네시주, 현대차·기아 제소…엔진 화재 고지 미흡 주장 https://www.mydaily.co.kr/page/view/2026123111594206024
-   - 기아, 51년 만에 안방 1위…브리사 이후 처음으로 현대차 넘었다 https://www.todayeconomic.com/news/article.html?no=33539
-6. **전기차** (언론사 18곳)
+5. **전기차** (언론사 18곳)
    - 美, 휴머노이드 산업현장 실전배치 가속… 中은 전기차 공급망 업고 출... https://www.donga.com/news/It/article/all/20261231/135300756/2
    - 中 전기차 정책 유턴… 수출혜택 축소전 ‘저가 밀어내기’ 우려 https://www.donga.com/news/Economy/article/all/20261231/135300179/2
    - ‘ESS 바람’ 탄 K배터리…‘본업’ 전기차 에선 중국에 밀려 ‘후진’ https://www.khan.co.kr/article/202612311918005
+6. **현대차** (언론사 17곳)
+   - 내연기관 시대 끝?···현대차·기아 전동화 전략에 남은 '엔진의 가치... https://www.womaneconomy.co.kr/news/articleView.html?idxno=262900
+   - 美 테네시주, 현대차·기아 제소…엔진 화재 고지 미흡 주장 https://www.mydaily.co.kr/page/view/2026123111594206024
+   - 기아, 51년 만에 안방 1위…브리사 이후 처음으로 현대차 넘었다 https://www.todayeconomic.com/news/article.html?no=33539
 
 ## 지금 화제인 차
 - **그랜저** 기사 7건 · 중고차 시세, 판매 1위
@@ -62,18 +62,18 @@
    - 연말 유통가 또 보안 도미노…hy·KFC·소노 개인정보 유출 https://www.mydaily.co.kr/page/view/2026123123041014327
    - KFC코리아 개인정보 유출 https://www.topstarnews.net/news/articleView.html?idxno=16315306
    - 한국MSD도 개인정보 유출 … 빅파마 이용 글로벌 임상 플랫폼마저 뚫렸... https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150294.html
-2. **보안** (언론사 34곳)
+2. **보안** (언론사 35곳)
+   - [신년특집] "AI가 직접 일한다" 금융권 AI 에이전트 도입 속도전…보안... https://www.getnews.co.kr/news/articleView.html?idxno=892664
    - ' 보안 부실 은폐' 혐의 선관위 직원 2명 구속영장 기각 http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5239346
    - [금융뒷담] 금감원 보안 전수점검에 금융권 ‘부글’ https://www.kmib.co.kr/article/20261231501659
-   - “AI 악용한 해킹 대비 보안 역량 강화를” https://www.donga.com/news/Economy/article/all/20261231/135299802/2
 3. **박종복 은행연합회장** (언론사 15곳)
    - [2027 신년사] 박종복 은행연합회장 "개인정보 유출사고 계기로 정보보... http://www.newslock.co.kr/news/articleView.html?idxno=143836
    - [신년사] 박종복 은행연합회장, "신뢰·미래·혁신으로 금융 경쟁력 높... http://www.bizwnews.com/news/articleView.html?idxno=157190
    - 박종복 은행연합회장 " AI 보안 강화하고 수익원 넓혀야" https://www.bloter.net/news/articleView.html?idxno=682939
 4. **해킹** (언론사 25곳)
+   - 네덜란드 은행들 해킹 우려에 잇단 서비스 중단 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753620&ref=A
    - AI 에이전트의 계약 공격 1회 비용 1.22달러…해킹 건수가 2.7배로 뛰었다 https://www.wikitree.co.kr/articles/1188177
    - 네덜란드 은행들도 해킹 우려에 비상…서비스 제한 잇따라 https://www.yna.co.kr/view/AKR20270101004300098?input=1195m
-   - 세계 덮친 ‘AI 둠스데이’ 공포… 해킹 불안에 “현금-식량 챙기자” https://www.donga.com/news/It/article/all/20270101/135300913/2
 5. **배경훈 부총리** (언론사 10곳)
    - [신년사] 배경훈 부총리 "프론티어 AI 개발 착수…피지컬 AI 세계 1강 도전... https://www.fnnews.com/news/202612311613220973
    - [2027 신년사] 배경훈 부총리 "프론티어 AI 개발·피지컬 AI 국산화 본격... https://it.chosun.com/news/articleView.html?idxno=3000000004630
@@ -84,6 +84,11 @@
    - 외국 장비 없인 멈추는 중국 반도체 …중고 기계까지 뜯는다 https://www.g-enews.com/view.php?ud=2026123123425851898c1ed9d56c_1
 
 ## 최근 자동차·오토바이 소식
+- 체리, 수출 200만 대 넘어 체화 지능·영국 톱10으로 2027년 정면 승부 (g-enews.com) https://www.g-enews.com/view.php?ud=2026123121463835202bd56fbc3c_1
+- [전망 2027·피지컬AI 리포트③] 자동차·물류·가정으로 넓어진 로봇 시... (g-enews.com) https://www.g-enews.com/view.php?ud=2026123120380022632bd56fbc3c_1
+- [전망 2027·자동차 진단③] 폭스바겐·토요타의 중국 기술 탑재, 한국차... (g-enews.com) https://www.g-enews.com/view.php?ud=202612312004495732bd56fbc3c_1
+- [2027 정미년 신년사] 윤해동 안양시의회 의장직무대리 (ekn.kr) https://www.ekn.kr/web/view.php?key=20270101023250370
+- 방위사업청, 무인수색차량 블록-I 체계개발 완료...유·무인 복합전투체... (g-enews.com) https://www.g-enews.com/view.php?ud=20270101030755785020990b2dc5_1
 - <신년사> 장기수 천안시장 (breaknews.com) http://www.breaknews.com/1266152
 - 외환위기 30년, 세번째 ‘7’의 해 …이번에도 ‘불의 기운’ 은 약해질... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10985827?ref=naver
 - 자율주행 믿고 술 마셨다간 낭패 …어바인 경찰 경고 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=514349
@@ -99,13 +104,12 @@
 - [윤희숙의 퍼스펙티브] 권력자가 절박함·진정성 안 보이면 구조개혁은... (joongang.co.kr) https://www.joongang.co.kr/article/25492587
 - 샤오펑, 로봇 이익 3~4년 뒤 자동차 넘는다지만…2027년 1월 양산 후 갈... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188164
 - [신년사] 윤해동 안양시의장 직무대리 "서류보다 주민 목소리로 답하겠... (newspim.com) https://www.newspim.com/news/view/20261231000597
-- [신년사] 장기수 천안시장 "도시의 변화가 시민의 행복으로 이어지는 천... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=736618
-- [Rebuild Korea 신년기획 | ①제조업]대기업 칸막이 허물고 신산업 개척 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026121014374097256
-- [테크 2027] 車업계, AI 투자 승부수… 기술선점 넘어 수익화 경쟁 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000004048
-- 올해 건설투자, 6년 만에 반등 예상… 체감상 '회복'은 먼 얘기될 듯 (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111720
-- [Rebuild Korea 신년기획 | 총론]반도체가 벌어준 시간, 한국경제의 선택 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026122307270038769
 
 ## 최근 IT 소식
+- [신년특집] "AI가 직접 일한다" 금융권 AI 에이전트 도입 속도전…보안... (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=892664
+- 맑은 날에도 방심 금물…‘살얼음’에 차 미끄러지면 핸들은 어느 쪽으... (nongmin.com) https://www.nongmin.com/article/20261230500313
+- [전망 2027·자동차 진단③] 폭스바겐·토요타의 중국 기술 탑재, 한국차... (g-enews.com) https://www.g-enews.com/view.php?ud=202612312004495732bd56fbc3c_1
+- 네덜란드 은행들 해킹 우려에 잇단 서비스 중단 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753620&ref=A
 - AI 에이전트의 계약 공격 1회 비용 1.22달러…해킹 건수가 2.7배로 뛰었다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188177
 - 네덜란드 은행들도 해킹 우려에 비상…서비스 제한 잇따라 (yna.co.kr) https://www.yna.co.kr/view/AKR20270101004300098?input=1195m
 - [2027 신년기획] 한국경제 4% 성장 도전… 반도체 쏠림 심화 (kfenews.co.kr) https://www.kfenews.co.kr/news/articleView.html?idxno=671091
@@ -122,7 +126,3 @@
 - [신년사] 배경훈 부총리 "프론티어 AI 개발 착수…피지컬 AI 세계 1강 도전... (fnnews.com) https://www.fnnews.com/news/202612311613220973
 - 트럼프의 연말 기습에 인플레 비상…팔란티어, 2배 성장할 사업은?[박신... (hankyung.com) https://www.hankyung.com/article/202701014475i
 - ‘팔방미인’ AI 비서 찾는다면 빅테크로… KTX 예매는 ‘모두의 AI ’만 (chosun.com) https://www.chosun.com/economy/tech_it/2027/01/01/O6DMEQA7BZABNENMXLLV7BW57M/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 초지능 AI, ‘공장 일꾼’ 휴머노이드… 새해 AI는 세상을 어떻게 바꿀... (chosun.com) https://www.chosun.com/economy/tech_it/2027/01/01/B2EWXVLBO5CCFAEGLSCYA5BPIY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- “AI 악용한 해킹 대비 보안 역량 강화를” (donga.com) https://www.donga.com/news/Economy/article/all/20261231/135299802/2
-- 발목잡힌 中공장 장비 반입, 속 타는 K 반도체 (donga.com) https://www.donga.com/news/Economy/article/all/20261231/135300094/2
-- 갤럭시 S27, 프로 합류로 4종 체제…6.47인치에 2억 화소 카메라 탑재 거... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188165

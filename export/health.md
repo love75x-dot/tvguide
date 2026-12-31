@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-31 10:01 (한국 시간)
+갱신: 2026-12-31 10:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 70건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
 - **독감** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 효능
@@ -18,6 +18,8 @@
 - **유방암** (질환·증상, 기사 5건) · 많이 다룬 방향: 효능, 부작용
 
 ## 최근 24시간 건강 소식
+- KT알파 쇼핑, 새해 건강 수요 공략… 건강 식품·헬스케어 상품 편성 확대 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065575161989250
+- 새해 운동, 무리하다간 '횡문근융해증' … 콜라색 소변 볼땐 진료를 (100ssd.co.kr) https://www.100ssd.co.kr/news/articleView.html?idxno=215790
 - 새해 3월부터 학생이 건강검진 병원 직접 선택 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02220566645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - "한 번에 걷기" vs "나눠 걷기"… 혈당 잡는 승자는? (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261230232405
 - [건강 칼럼] 민트실리프팅, 당기는 것 만큼 녹는 실이 남기는 콜라겐 중... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=99470
@@ -46,5 +48,3 @@
 - "새해에도 작심삼일?"…뇌는 원래 운동 보다 '소파'를 좋아한다 [헬스톡... (fnnews.com) https://www.fnnews.com/news/202612310910347996
 - 매일유업, 식이섬유 섭취 임직원 건강지표 개선 (handmk.com) https://www.handmk.com/news/articleView.html?idxno=46470
 - '썬화이버 밥' 먹었더니 혈당·LDL↓…매일유업, 임직원 건강증진 연구 ... (thepublic.kr) https://www.thepublic.kr/news/articleView.html?idxno=333971
-- 넛지헬스케어, '캐시워크 건강생활 리포트' 공개…키워드 'H.A.B.I.T' (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1440461
-- 파주시, 제2경찰서 신설 추진...내년 1월 범시민 서명 운동 돌입 (kmaeil.com) https://www.kmaeil.com/news/articleView.html?idxno=663933

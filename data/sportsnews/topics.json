@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T10:01:29.537025+09:00",
+ "updated": "2026-12-31T10:08:40.723181+09:00",
  "topics": [
   {
    "name": "K리그",
    "kind": "축구",
-   "count": 157,
+   "count": 160,
    "angles": [
     "이적·계약",
     "대표팀",
@@ -12,6 +12,24 @@
     "경기 결과"
    ],
    "items": [
+    {
+     "title": "'20.5억' 세징야, 2년 연속 K리그 연봉킹…국내 1위 이승우 17.6억",
+     "link": "https://www.news1.kr/sports/soccer/6404106",
+     "t": "2026-12-31T10:09:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "이승우, 2년 연속 K리그 국내 연봉킹…전체 1위는 '20억5000만원' 세징야",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6946186",
+     "t": "2026-12-31T10:04:00+09:00",
+     "by": "sports.hankooki.com"
+    },
+    {
+     "title": "프로축구 K리그 1 '연봉킹'은 이승우…17억 6000만원",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190085.html",
+     "t": "2026-12-31T10:00:00+09:00",
+     "by": "tvchosun.com"
+    },
     {
      "title": "전북 벤투에 이어 미쳤다…호주 국가 대표팀 감독인데 K리그 온다는 '이...",
      "link": "https://www.wikitree.co.kr/articles/1187912",
@@ -23,24 +41,6 @@
      "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190081.html",
      "t": "2026-12-31T09:51:00+09:00",
      "by": "tvchosun.com"
-    },
-    {
-     "title": "[축구] 이태석, 1년여 만에 K리그 복귀… 1부 승격 수원 삼성 입단",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3462252",
-     "t": "2026-12-31T09:46:00+09:00",
-     "by": "newscj.com"
-    },
-    {
-     "title": "K리그 사령탑 원한다...충남아산서 다시 능력 입증한 안드레 감독, 한국...",
-     "link": "https://www.sportschosun.com/football/2026-12-31/202612310100178070013317",
-     "t": "2026-12-31T09:46:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "[프로축구] 이승우, 17억6000만원으로 K리그 1 '연봉킹'...외국인 1위는 세...",
-     "link": "https://www.newspim.com/news/view/20261231000215",
-     "t": "2026-12-31T09:43:00+09:00",
-     "by": "newspim.com"
     }
    ]
   },
@@ -455,6 +455,46 @@
    ]
   },
   {
+   "name": "KBO",
+   "kind": "야구",
+   "count": 12,
+   "angles": [
+    "이적·계약"
+   ],
+   "items": [
+    {
+     "title": "MLB 올스타·164km 괴물…거물급 외인들의 KBO 러시",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930509",
+     "t": "2026-12-31T10:07:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "'한화 외야수' 문현빈 모교로 향했다! \"한 3년은 해야지\" KBO 대표 수비 ...",
+     "link": "https://www.starnewskorea.com/sports/2026/12/31/2026122602165068471",
+     "t": "2026-12-31T05:53:00+09:00",
+     "by": "starnewskorea.com"
+    },
+    {
+     "title": "KBO 출신 외인, 대만행 러시 이어진다! '前 한화' 화이트도 푸방행 가능...",
+     "link": "https://www.starnewskorea.com/sports/2026/12/31/2026123023180649308",
+     "t": "2026-12-31T05:15:00+09:00",
+     "by": "starnewskorea.com"
+    },
+    {
+     "title": "'구자욱 308억-원태인 195억' 위험한 KBO 거품, 日보다 더 줬다?... 진짜...",
+     "link": "https://www.starnewskorea.com/sports/2026/12/31/2026123000563284172",
+     "t": "2026-12-31T04:49:00+09:00",
+     "by": "starnewskorea.com"
+    },
+    {
+     "title": "한화 떠난 오웬 화이트, 대만 푸방行?… 'MLB 3시즌·KBO 경력' 힌트에 대...",
+     "link": "https://www.sportschosun.com/baseball/2026-12-31/202612310100177510013172",
+     "t": "2026-12-31T01:23:00+09:00",
+     "by": "sportschosun.com"
+    }
+   ]
+  },
+  {
    "name": "피겨",
    "kind": "기타 종목",
    "count": 12,
@@ -489,46 +529,6 @@
      "link": "https://www.hani.co.kr/arti/society/obituary/1294007.html",
      "t": "2026-12-28T17:58:00+09:00",
      "by": "hani.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "KBO",
-   "kind": "야구",
-   "count": 11,
-   "angles": [
-    "이적·계약"
-   ],
-   "items": [
-    {
-     "title": "'한화 외야수' 문현빈 모교로 향했다! \"한 3년은 해야지\" KBO 대표 수비 ...",
-     "link": "https://www.starnewskorea.com/sports/2026/12/31/2026122602165068471",
-     "t": "2026-12-31T05:53:00+09:00",
-     "by": "starnewskorea.com"
-    },
-    {
-     "title": "KBO 출신 외인, 대만행 러시 이어진다! '前 한화' 화이트도 푸방행 가능...",
-     "link": "https://www.starnewskorea.com/sports/2026/12/31/2026123023180649308",
-     "t": "2026-12-31T05:15:00+09:00",
-     "by": "starnewskorea.com"
-    },
-    {
-     "title": "'구자욱 308억-원태인 195억' 위험한 KBO 거품, 日보다 더 줬다?... 진짜...",
-     "link": "https://www.starnewskorea.com/sports/2026/12/31/2026123000563284172",
-     "t": "2026-12-31T04:49:00+09:00",
-     "by": "starnewskorea.com"
-    },
-    {
-     "title": "한화 떠난 오웬 화이트, 대만 푸방行?… 'MLB 3시즌·KBO 경력' 힌트에 대...",
-     "link": "https://www.sportschosun.com/baseball/2026-12-31/202612310100177510013172",
-     "t": "2026-12-31T01:23:00+09:00",
-     "by": "sportschosun.com"
-    },
-    {
-     "title": "'와 어떻게 아직도 뛰어?' KBO에서 실패했는데, 8년째 재계약 초대박",
-     "link": "https://www.sportschosun.com/baseball/2026-12-30/202612310100177190013150",
-     "t": "2026-12-31T00:05:00+09:00",
-     "by": "sportschosun.com"
     }
    ]
   },
@@ -851,6 +851,46 @@
    ]
   },
   {
+   "name": "유해란",
+   "kind": "골프",
+   "count": 6,
+   "angles": [
+    "경기 결과"
+   ],
+   "items": [
+    {
+     "title": "유해란 타이틀방어, 매킬로이 마스터스 3연패, 셰플러 그랜드슬램… 20...",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163999",
+     "t": "2026-12-31T10:08:00+09:00",
+     "by": "smartbizn.com"
+    },
+    {
+     "title": "스코티 셰플러 상금 414억 우즈 추월… 김시우 세계랭킹 12위·유해란 메...",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089387",
+     "t": "2026-12-31T09:50:00+09:00",
+     "by": "newsclaim.co.kr"
+    },
+    {
+     "title": "'메이저 3승' 유해란·'1000만 달러 사나이' 김시우… 한국 골프 빛낸 선...",
+     "link": "http://www.stoo.com/article.php?aid=110609070776",
+     "t": "2026-12-31T07:32:00+09:00",
+     "by": "stoo.com"
+    },
+    {
+     "title": "유해란, 세계랭킹 3위로 2026년 유종의 미…7년 만의 '한 시즌 메이저대...",
+     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027490",
+     "t": "2026-12-29T22:49:00+09:00",
+     "by": "spotvnews.co.kr"
+    },
+    {
+     "title": "'유해란 세계 3위' 한국 여자골프 3명 톱10…김효주 6위·김세영 9위 연...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856072",
+     "t": "2026-12-29T18:48:00+09:00",
+     "by": "jemin.com"
+    }
+   ]
+  },
+  {
    "name": "LPGA",
    "kind": "골프",
    "count": 5,
@@ -967,46 +1007,6 @@
      "link": "https://basketkorea.com/news/newsview.php?ncode=1065613199019866",
      "t": "2026-12-30T20:49:00+09:00",
      "by": "basketkorea.com"
-    }
-   ]
-  },
-  {
-   "name": "유해란",
-   "kind": "골프",
-   "count": 5,
-   "angles": [
-    "경기 결과"
-   ],
-   "items": [
-    {
-     "title": "스코티 셰플러 상금 414억 우즈 추월… 김시우 세계랭킹 12위·유해란 메...",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089387",
-     "t": "2026-12-31T09:50:00+09:00",
-     "by": "newsclaim.co.kr"
-    },
-    {
-     "title": "'메이저 3승' 유해란·'1000만 달러 사나이' 김시우… 한국 골프 빛낸 선...",
-     "link": "http://www.stoo.com/article.php?aid=110609070776",
-     "t": "2026-12-31T07:32:00+09:00",
-     "by": "stoo.com"
-    },
-    {
-     "title": "유해란, 세계랭킹 3위로 2026년 유종의 미…7년 만의 '한 시즌 메이저대...",
-     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027490",
-     "t": "2026-12-29T22:49:00+09:00",
-     "by": "spotvnews.co.kr"
-    },
-    {
-     "title": "'유해란 세계 3위' 한국 여자골프 3명 톱10…김효주 6위·김세영 9위 연...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856072",
-     "t": "2026-12-29T18:48:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "유해란·김효주·김세영, 한국선수 3명으로 한해 마감 [ LPGA ]",
-     "link": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022936",
-     "t": "2026-12-29T18:10:00+09:00",
-     "by": "golfhankook.hankooki.com"
     }
    ]
   },

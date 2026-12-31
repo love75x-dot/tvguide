@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-31 10:01 (한국 시간)
+갱신: 2026-12-31 10:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 72건) · 많이 다룬 방향: 주의, 절약, 방법
 - **김장** (계절 살림, 기사 37건)
@@ -33,6 +33,8 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 교보생명, 연말 맞아 다문화가정 100가구에 김치·식료품 전달 (ftoday.co.kr) http://www.ftoday.co.kr/news/articleView.html?idxno=373260
+- 제주사랑의열매, 도내 취약계층 가정에 난방 비 4억 4천여만 원 지원 (mediajeju.com) https://www.mediajeju.com/news/articleView.html?idxno=368138
 - 부영그룹 제주부영청소년수련원, 소방훈련·심폐소생술 교육 실시 (newsinside.kr) https://www.newsinside.kr/news/articleView.html?idxno=5083439
 - 교보생명, 저소득 다문화가정 100가구에 겨울나기 물품 지원 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10985003?ref=naver
 - 트럼프가 민 의원 낙선에 27억 쓴 태양광 단체…광고 상당수엔 에너지 ... (segye.com) https://www.segye.com/newsView/20261231504304?OutUrl=naver
@@ -51,5 +53,3 @@
 - 청주시, 2027년 생활정책 추진…대상포진 무료접종 확대 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797328
 - 경기도, 아파트 부당 관리 사례집 발간 (breaknews.com) http://www.breaknews.com/1265752
 - [유통갤러리] 롯데홈쇼핑, 1월 한 달간 순금·건강·굿즈 집중 편성 外 (theviewers.co.kr) https://theviewers.co.kr/View.aspx?No=4381106
-- [오늘(31일) 날씨] 올해 마지막 퇴근길 '눈' 온다… 동파 대비 필요 (ebn.co.kr) https://www.ebn.co.kr/news/articleView.html?idxno=1735499
-- 경기도, 공동주택관리 감사 사례집 발간…10년 연속 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1111327

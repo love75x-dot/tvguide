@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:01:29.537025+09:00",
+ "updated": "2026-12-31T10:08:40.723181+09:00",
  "hot": [
   {
    "name": "렉스턴",
@@ -55,7 +55,7 @@
    "name": "GV90",
    "count": 4,
    "prev": 1,
-   "rise": null,
+   "rise": -41,
    "moto": false,
    "why": [
     "판매 1위"
@@ -65,7 +65,7 @@
    "name": "PV5",
    "count": 3,
    "prev": 2,
-   "rise": null,
+   "rise": -10,
    "moto": false,
    "why": []
   },
@@ -73,7 +73,7 @@
    "name": "쏘렌토",
    "count": 2,
    "prev": 2,
-   "rise": null,
+   "rise": 6,
    "moto": false,
    "why": []
   },
@@ -81,7 +81,7 @@
    "name": "모델 Y",
    "count": 2,
    "prev": 1,
-   "rise": null,
+   "rise": -2,
    "moto": false,
    "why": []
   },
@@ -89,7 +89,7 @@
    "name": "E클래스",
    "count": 2,
    "prev": 0,
-   "rise": null,
+   "rise": 2,
    "moto": false,
    "why": [
     "중고차 시세"

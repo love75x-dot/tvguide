@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-31 15:10 (한국 시간)
+갱신: 2026-12-31 16:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 30곳)
-   - 신상진 성남시장 "경기남부 광역철도 판교역 확정...시민 역량 결실" https://www.incheonilbo.com/news/articleView.html?idxno=1340604
-   - [창원소식] 진해구, 군 철도 수송 현안 논의…CTX-진해선 추진 협력 http://www.breaknews.com/1265942
-   - 용인~서울 출퇴근길 숨통 트이나...2층 광역버스 달린다 https://www.pointdaily.co.kr/news/articleView.html?idxno=331960
-2. **부동산 호재** (언론사 19곳)
-   - 7년 기다린 3기 신도시 계양 첫 입주…직접 가봤습니다[영상] https://www.edaily.co.kr/News/Read?newsId=03076646645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - iH, 검암역세권 S-2BL 공공주택 1023세대 통합심의 통과…2030년 준공 목... https://www.greened.kr/news/articleView.html?idxno=359217
-   - 롯데건설, 광명 하안주공 재건축 수주 가시권…1조4909억원 규모 https://www.ppss.kr/news/articleView.html?idxno=329495
+1. **도로·교통·철도 호재** (언론사 28곳)
+   - 오산 분당선 연장, 국가 철도 망 계획에 다시 반영…오산시, 예타·세교 연... https://www.news2day.co.kr/article/20261231500159
+   - 이상일 용인시장, 새해 인구 150만 광역 시 도약 청사진 제시 https://www.gukjenews.com/news/articleView.html?idxno=3797962
+   - 철도 망 확충 탄력, 반도체 상생은 과제…박관열 광주시정 6개월 성적표 https://ilyo.co.kr/?ac=article_view&entry_id=514353
+2. **부동산 호재** (언론사 8곳)
+   - 부산시, '5만명 돔아레나' 북항 유치 쾌거···2030년 착공 목표 https://www.pointe.co.kr/news/articleView.html?idxno=90005
+   - [현장] 선교통 후입주라더니…셔틀버스로 출근하는 3기 신도시 https://www.dailian.co.kr/news/view/1734511/?sc=Naver
+   - 부산시, '북항에 스포츠 공연 복합형 돔아레나 생긴다!… 2030년 착공 목... http://www.queen.co.kr/news/articleView.html?idxno=468850
 3. **정책브리핑** (언론사 3곳)
    - 종합병원·의원 심층진료, 중환자실 재활치료 등 환자에게 필요한 의료서비스 강화 추진 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796098&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=
    - 새 수술·골절 환자 도수치료 연 최대 48회 인정…내년 1월부터 https://www.korea.kr/news/policyNewsView.do?newsId=148979054&call_from=naver_news
    - 66세 이상 의료 급여 수급권자 건강검진 확대…건보 가입자와 동일 https://www.korea.kr/news/policyNewsView.do?newsId=148979041&call_from=naver_news
-4. **월급·생활 속 경제** (언론사 35곳)
-   - SW기술자 월평균임금 892만원…평균의 함정과 직무 양극화 https://www.goodkyung.com/news/articleView.html?idxno=295037
-   - [영상] 실업급여 월 200만원 시대…'일하는 게 손해' 사실일까 https://www.yna.co.kr/view/AKR20261231109400797?input=1195m
-   - [신년사] 정은경 장관 “복지 급여 자동 지급 추진…지역·필수의료 강화... https://biz.chosun.com/science-chosun/medicine-health/2026/12/31/NOVDPTWRBJCZ7IS7NA2FLUECXI/?utm_source=naver&utm_medium=original&utm_campaign=biz
-5. **아파트** (언론사 30곳)
-   - 서울 아파트 값 5주째 하락···올해 누계는 8.55% ↑ http://www.whitepaper.co.kr/news/articleView.html?idxno=270256
-   - 서울 아파트 값 5주째 하락…올해 8.55%↑·강남 3구는↓ https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000566964
-   - 대구 아파트 값 보합 전환…경북은 하락폭 확대 https://www.sidae.com/article/2026123114232590248
-6. **새해** (언론사 30곳)
-   - [2027 이렇게 바뀐다-미래세대] 새해 혼인신고 부부에 100만원…청년 첫... https://www.newsworks.co.kr/news/articleView.html?idxno=908788
-   - 충북도, 새해 달라지는 8개 분야 52개 제도·시책 발표 https://www.nocutnews.co.kr/news/6629730?utm_source=naver&utm_medium=article&utm_campaign=20261231150440
-   - 연간 헤드라인·코어 물가 2.7% 상승 ...새해 디스인플레는 근원 물가 가 더... https://www.updownnews.co.kr/news/articleView.html?idxno=320235
-7. **셀트리온 스테키마** (언론사 9곳)
-   - 셀트리온, 스테키마 AI 제형 국내 허가 http://www.kmedinfo.co.kr/news/articleView.html?idxno=99874
-   - "환자 편의성·제품 경쟁력 강화"…셀트리온, '스테키마' 자가주사제 국... https://www.youthdaily.co.kr/news/article.html?no=231873
-   - 셀트리온, 스테키마 자동주사제 국내 허가 획득…투여 방식 다양화 https://www.seoultimes.news/news/article.html?no=2000104240
-8. **부산** (언론사 14곳)
-   - 부산 야구팬 숙원 풀리나! 정부, 북항 4만석 돔구장 낙점…롯데 홈경기... http://www.spochoo.com/news/articleView.html?idxno=133396
-   - 부산·인천, 스포츠·공연 복합형 돔구장 후보지로 선정 http://www.seouleconews.com/news/articleView.html?idxno=95985
-   - 부산 북항·인천 문학경기장에 돔구장 추진…2034년 준공 목표 https://www.straightnews.co.kr/news/articleView.html?idxno=319042
-9. **철도** (언론사 13곳)
-   - 조용호 오산시장, 분당선 연장 국가 철도 망 최종 반영...35만 자속도시 기... https://www.ajunews.com/view/20261231145829904
-   - [신년사] 추미애 경기지사 "도민의 소망이 경기도의 성과"… 철도 ·주거... https://www.tournews21.com/news/articleView.html?idxno=151482
-   - 원주 철도 사업 2건 국가계획 '최종 반영'… GTX-D 연결·원주~춘천 단선... https://www.gukjenews.com/news/articleView.html?idxno=3797414
-10. **미래** (언론사 13곳)
-   - [신년사] 김병내 남구청장, 호남 반도체 산업 연계…미래 성장 기반 확... https://www.joongangenews.com/news/articleView.html?idxno=574582
-   - 황영규 “국내 데이터 수집비, 미국의 10배” [규제를 넘어, AI 미래를 열... https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2026/12/31/20261231500125?wlog_tag3=naver
-   - "한국은 세계 미래의 예고편…삼성·하이닉스發 'AI 부르주아' 등장" [IT... https://www.mt.co.kr/tech/2026/12/31/2026123114101490646
+4. **월급·생활 속 경제** (언론사 30곳)
+   - '연봉 총액 896억 시대' K리그2... 양적 팽창에 가려진 부실 운영의 민낯 https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299035&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+   - 배추·무값 내렸는데 가공식품 '들썩'…끝나지 않은 고물가 https://www.hankyung.com/article/202612313830g
+   - 50대 이상 적정 생활비 는 202만원… 국민연금공단 국민연금연구원, 2025년... http://www.biztribune.co.kr/news/articleView.html?idxno=365441
+5. **새해** (언론사 36곳)
+   - [ 정책 브리핑 ] 돈 되는 정보들…정부, '새해에 달라지는 정책' 소개 https://www.niceeconomy.co.kr/news/articleView.html?idxno=92525
+   - 새해 은행 대출 빗장 푼다…서울 아파트 주담대 한도 5500만원 늘어 https://www.donga.com/news/Economy/article/all/20261231/135298464/1
+   - [신년사] 황인호 동구청장, '준비에서 실천으로'...새해 일상의 변화 예... https://www.wikitree.co.kr/articles/1188079
+6. **아파트** (언론사 16곳)
+   - 새해 은행 대출 빗장 푼다…서울 아파트 주담대 한도 5500만원 늘어 https://www.donga.com/news/Economy/article/all/20261231/135298464/1
+   - 1~11월 서울 아파트 거래 17% 줄었는데…6억원 이하는 10% 늘어 https://www.etoday.co.kr/news/view/2667472
+   - 서울 아파트 거래 17% 줄었는데…오히려 50% 늘어난 '이곳' 어디? https://news.jtbc.co.kr/article/NB12335714?influxDiv=NAVER
+7. **대출** (언론사 15곳)
+   - 새해 은행 대출 빗장 푼다…서울 아파트 주담대 한도 5500만원 늘어 https://www.donga.com/news/Economy/article/all/20261231/135298464/1
+   - 은행 대출 숨통 트이지만…고금리·DSR에 실수요자 '냉가슴' https://www.pinpointnews.co.kr/news/articleView.html?idxno=519705
+   - “드디어 대출 숨통 트이나요”...새해 은행 대출 문턱 낮아진다 https://www.mk.co.kr/article/12247027
+8. **철도** (언론사 14곳)
+   - 오산 분당선 연장, 국가 철도 망 계획에 다시 반영…오산시, 예타·세교 연... https://www.news2day.co.kr/article/20261231500159
+   - 세종시, 고속 철도 세종연결선 국가 철도 망 구축 계획 반영 https://www.ccreview.co.kr/news/articleView.html?idxno=366418
+   - [인사] 국가 철도 공단 https://news.tf.co.kr/read/economy/2407762.htm
+9. **반도체** (언론사 14곳)
+   - 반도체 성공 신화 뛰어넘을 '알파 기술'에 한국 미래 달렸다 https://www.mk.co.kr/article/12247033
+   - 철도망 확충 탄력, 반도체 상생은 과제…박관열 광주시정 6개월 성적표 https://ilyo.co.kr/?ac=article_view&entry_id=514353
+   - 이상일 용인특례시장, 2027년 글로벌 반도체 중심도시 도약 가속 https://www.newstnt.com/news/articleView.html?idxno=736673
+10. **돔구장** (언론사 14곳)
+   - 대구 국민의힘 의원들 "답정너식 돔구장 후보지 선정 의혹" 평가 자료 공... https://www.nocutnews.co.kr/news/6629783?utm_source=naver&utm_medium=article&utm_campaign=20261231160941
+   - 북항 돔구장 선정 환영… 시민단체 “해양비즈니스·사직 상생 병행해야... https://sports.donga.com/region/article/all/20261231/135298830/1
+   - [충남 24시] 충남도, 천안·아산 '복합 돔구장' 유치 고배…문체부, 31일... https://www.sisajournal.com/news/articleView.html?idxno=399316
 
 ## 신청 마감 임박
 - 충남대 통합안 평의회서 부결… 신청 서 제출도 '불투명' (마감 2026-12-31) https://www.joongdo.co.kr/web/view.php?key=20261230010010346
@@ -48,37 +48,36 @@
 - 경남TP·경남창조경제혁신센터·큐네스티, 지역 창업기업 육성 협력 (마감 2027-01-15) https://www.kukinews.com/article/view/kuk202612290208?mtm_campaign=naver
 - [완주·남원·순창·장수 24시] 완주군, 2026년 거침없는 대도약 '전북 4... (마감 2027-01-22) https://www.sisajournal.com/news/articleView.html?idxno=399090
 - 제주시, 후계농업경영인 대상자 모집...1월 27일까지 온라인 신청 (마감 2027-01-27) https://www.headlinejeju.co.kr/news/articleView.html?idxno=604715
-- 상주시농업기술센터, 2027년 농업기술보급 시범사업 신청 접수 (마감 2027-02-01) http://www.breaknews.com/1265893
 - 영종구, 도시가스 미공급 지역 취약계층에 난방비 30만원 지원 (마감 2027-02-26) https://www.thepowernews.co.kr/view.php?ud=2026123112121687783dfcd109a8_7
 
 ## 최근 24시간 소식
-- [2027 이렇게 바뀐다-미래세대] 새해 혼인신고 부부에 100만원…청년 첫... (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=908788
-- 서울시는 백서로 박원순 비판…오세훈은 신년사로 이재명 정부 겨냥 (hani.co.kr) https://www.hani.co.kr/arti/area/capital/1294523.html
-- “전세 없으니 어떡해요”...서울 임대차 거래 70%가 월세 (mk.co.kr) https://www.mk.co.kr/article/12246962
-- 신상진 성남시장 "경기남부 광역철도 판교역 확정...시민 역량 결실" (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1340604
-- 이광재, 당선 첫 의정보고회…“하남갑은 나의 일터, 성과로 증명하겠다... (inews24.com) http://www.inews24.com/view/9994101
-- 셀트리온, 스테키마 AI 제형 국내 허가 (kmedinfo.co.kr) http://www.kmedinfo.co.kr/news/articleView.html?idxno=99874
-- 삼성SDS 성과급 '연봉 2~3%' 쇼크…노조 "산정 근거 공개하라" (bloter.net) https://www.bloter.net/news/articleView.html?idxno=682971
-- [Q4 전망] "영업익 837%↑·조선소 풀가동" HJ중공업…"군산조선소 석 달... (economytalk.kr) https://www.economytalk.kr/news/articleView.html?idxno=426200
-- [단독] 日정치권, 또 라인야후서 네이버 지분 빼라(?)…보안 이슈 해소에... (fnnews.com) https://www.fnnews.com/news/202612311330265968
-- 교직원공제회, 지방이전 철회 결의…대의원 96.3% 찬성·반대 '0표' (ajunews.com) https://www.ajunews.com/view/20261231145747903
-- [2026 코스피 ] 삼성전기 시총 35위→8위 '껑충'…조선·방산·원전주는 ... (smarttoday.co.kr) https://www.smarttoday.co.kr/ko-kr/articles/115008
-- 고양시, 4일 '민선 9기' 새 행정체계 가동…AI·첨단산업·생활밀착형 소... (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7201415
-- [단독] 여주시, 여주역 복합환승센터 신청조차 안 했다…4만명 기준 법... (kyeonggi.com) https://www.kyeonggi.com/article/20261231580131
-- [송년사] 한상민 양주시의회 의장 "교통·교육 기반 강화해 양주 도약 이... (newspim.com) https://www.newspim.com/news/view/20261231000646
-- [영상] 추미애 경기도지사 "도민이 삶의 변화를 체감하는 행정 펼쳐야" (paxetv.com) http://www.paxetv.com/news/articleView.html?idxno=290674
-- 용인시, 민선 9기 공약 206건 확정…균형발전·시민생활에 61% 집중 (thereport.co.kr) https://www.thereport.co.kr/news/articleView.html?idxno=94921
-- 홍성군, 올해 군정 10대 성과 발표…효도택시·교통망 확충 (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7201524
-- SW기술자 월평균임금 892만원…평균의 함정과 직무 양극화 (goodkyung.com) https://www.goodkyung.com/news/articleView.html?idxno=295037
-- 메디코펫, 노르웨이산 원료 단독 도입…'퓨어 오메가3' 출시 (news1.kr) https://www.news1.kr/industry/general-industry/6404357
-- 익산, 2027년 달라지는 생활 시책…출산·복지 지원 확대 (jeollailbo.com) http://www.jeollailbo.com/news/articleView.html?idxno=821422
-- 2027년 부천시민 혜택 달라진다…부천페이 2월 최대 6만5000원 적립 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=359198
-- 서울 아파트 값 5주째 하락···올해 누계는 8.55% ↑ (whitepaper.co.kr) http://www.whitepaper.co.kr/news/articleView.html?idxno=270256
-- 충남신보, 아산시·하나은행과 소상공인 특례보증 200억원 지원…출연금... (weekly.hankooki.com) https://weekly.hankooki.com/news/articleView.html?idxno=7201507
-- 강남구, 체납관리단 운영 평가 A등급 받아… 서울시 자치구 중 가장 많... (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=468848
-- [신년사] 김병내 남구청장, 호남 반도체 산업 연계…미래 성장 기반 확... (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=574582
-- 성남시, 경기남부 광역철도 국가철도망 확정 환영 (newsroad.co.kr) http://www.newsroad.co.kr/news/articleView.html?idxno=70590
-- 조용익 부천시장 "2027년 GTX 철도망 ·AI 산업 육성…부천 대전환 추진" (greened.kr) https://www.greened.kr/news/articleView.html?idxno=359215
-- 차준택 부평구청장 "2027년 굴포천 2단계 복원· GTX -B 추진…민생 강화" (greened.kr) https://www.greened.kr/news/articleView.html?idxno=359204
-- 오세훈 서울시장, "2027년, 서울과 시민이 함께 새로운 전성기 열겠다" (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2510688
-- 서울 아파트 값 5주째 하락…올해 8.55%↑·강남 3구는↓ (ichannela.com) https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000566964
+- [ 정책 브리핑 ] 돈 되는 정보들…정부, '새해에 달라지는 정책' 소개 (niceeconomy.co.kr) https://www.niceeconomy.co.kr/news/articleView.html?idxno=92525
+- 새해 은행 대출 빗장 푼다…서울 아파트 주담대 한도 5500만원 늘어 (donga.com) https://www.donga.com/news/Economy/article/all/20261231/135298464/1
+- [더벨][thebell note] '코스닥 상장사' 여섯 글자의 무게 (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612232028059680103425
+- [더벨][삼성바이오로직스, 폴리펩타이드 인수] 거래종결 해 넘긴다…남... (thebell.co.kr) https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612311410399560107556
+- 누가 이 작은 불빛을 꺼뜨리려 하는가? / 송승연 (beminor.com) https://www.beminor.com/news/articleView.html?idxno=30908
+- 배추·무값 내렸는데 가공식품 '들썩'…끝나지 않은 고 물가 (hankyung.com) https://www.hankyung.com/article/202612313830g
+- 장동혁 "2027년, 회복·희망의 해로…행동으로 잘못된 정치 바꿀 것" (mt.co.kr) https://www.mt.co.kr/politics/2026/12/31/2026123115574150024
+- 2027년 달라지는 법…변호사 비밀유지권 신설·형사재판 절차 손질 (dailian.co.kr) https://www.dailian.co.kr/news/view/1734486/?sc=Naver
+- '연봉 총액 896억 시대' K리그2... 양적 팽창에 가려진 부실 운영의 민낯 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299035&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- 오세훈 시장 신년사 "올해 서울 세계 5위 도시로 도약... 2027년에 '장풍... (insight.co.kr) https://www.insight.co.kr/news/588167
+- 50대 이상 적정 생활비는 202만원… 국민연금공단 국민연금연구원, 2025년... (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=365441
+- 대구 국민의힘 의원들 "답정너식 돔구장 후보지 선정 의혹" 평가 자료 공... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6629783?utm_source=naver&utm_medium=article&utm_campaign=20261231160941
+- 김찬진 인천 제물포구청장, 2027년 도약 원년 선언…원도심 경쟁력 강화 (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=736677
+- 가치 기반 의료·AI 심사 혁신 추진 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289517
+- 김선진 KBI국인산업 대표, '국민교육발전 유공' 대통령 표창 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=157210
+- 반도체 성공 신화 뛰어넘을 '알파 기술'에 한국 미래 달렸다 (mk.co.kr) https://www.mk.co.kr/article/12247033
+- 마지막날 원/달러 환율 1,325.9원…올해 상고하저 '출렁' (yna.co.kr) https://www.yna.co.kr/view/AKR20261231126600002?input=1195m
+- [울산소식]농협중앙회 울산, 자원봉사 유공 '행안부 표창' 등 (newsis.com) https://www.newsis.com/view/NISX20261231_0003931611
+- 전남광주통합특별시, 고유가 피해 지원금 집행 평가 최고 등급 (paxetv.com) http://www.paxetv.com/news/articleView.html?idxno=290696
+- 은행 대출 숨통 트이지만…고금리·DSR에 실수요자 '냉가슴' (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519705
+- "국민을 졸로 보지 마라"… '무치지치'의 2026년, 말(言)로 되짚은 한국... (ifm.kr) https://news.ifm.kr/news/articleView.html?idxno=488852
+- ' 전세 의 월세화' 뚜렷…11월 서울 임대차 10건 중 7건 월세 (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=399398
+- 미래의료 준비하는 중심 역할 수행 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289463
+- 오산 분당선 연장, 국가 철도 망 계획에 다시 반영…오산시, 예타·세교 연... (news2day.co.kr) https://www.news2day.co.kr/article/20261231500159
+- 전성수 서초구청장 "2027년 신뢰로 완성되는 서초 구정 펼칠 것" (mt.co.kr) https://www.mt.co.kr/policy/2026/12/31/2026123116031526883
+- 이형덕 의장 "민생 위한 여야 간 타협 힘 다하겠다" (public25.com) https://www.public25.com/news/articleView.html?idxno=61499
+- [신년사] 황인호 동구청장, '준비에서 실천으로'...새해 일상의 변화 예... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188079
+- 거센 풍랑 속 든든한 버팀목으로 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289462
+- 치과의사 대표단체로 역량 집중 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289465
+- [코인뉴스] 연준 긴축에도 비트코인 5만 달러 회복 (dailian.co.kr) https://www.dailian.co.kr/news/view/1734548/?sc=Naver

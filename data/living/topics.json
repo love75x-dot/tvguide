@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-31T15:10:41.975858+09:00",
+ "updated": "2026-12-31T16:08:50.818781+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 70,
+   "count": 69,
    "angles": [
     "주의",
     "절약",
     "방법"
    ],
    "items": [
+    {
+     "title": "강릉 서울안과의원, 의료취약계층 위해‘찾아가는 의료봉사· 난방 비 후...",
+     "link": "https://www.kwnews.co.kr/article/20261231500420",
+     "t": "2026-12-31T15:50:00+09:00",
+     "by": "kwnews.co.kr"
+    },
     {
      "title": "패딩· 난방 가전 판매 '쑥'…뒤늦은 한파에 겨울 장사 '활기'",
      "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=207399",
@@ -34,12 +40,6 @@
      "link": "http://www.newstown.co.kr/news/articleView.html?idxno=727314",
      "t": "2026-12-31T11:20:00+09:00",
      "by": "newstown.co.kr"
-    },
-    {
-     "title": "제천농협, 경로당 난방 비 5,370만원 전달",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3797556",
-     "t": "2026-12-31T10:42:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   },
@@ -84,7 +84,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 28,
+   "count": 27,
    "angles": [
     "절약",
     "주의"
@@ -131,6 +131,12 @@
    ],
    "items": [
     {
+     "title": "경기도, 공동주택관리 감사 사례집 발간… 관리비 부당 집행·위법행위 ...",
+     "link": "https://www.newstnt.com/news/articleView.html?idxno=736604",
+     "t": "2026-12-31T15:14:00+09:00",
+     "by": "newstnt.com"
+    },
+    {
      "title": "민간임대주택 관리비 장부 보관·열람 근거 마련",
      "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113627",
      "t": "2026-12-31T11:04:00+09:00",
@@ -153,52 +159,6 @@
      "link": "https://www.kukinews.com/article/view/kuk202612300169?mtm_campaign=naver",
      "t": "2026-12-30T16:46:00+09:00",
      "by": "kukinews.com"
-    },
-    {
-     "title": "통영시, 난임 시술비 횟수 제한 없이 지원… 산모건강 관리비 150만 원",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=159270",
-     "t": "2026-12-30T16:02:00+09:00",
-     "by": "ibabynews.com"
-    }
-   ]
-  },
-  {
-   "name": "가습기",
-   "kind": "계절 살림",
-   "count": 12,
-   "angles": [
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "[초점] 가습기 용 보존처리제품 승인 경과조치 추진…기존 유통제품 적용...",
-     "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=206747",
-     "t": "2026-12-31T13:34:00+09:00",
-     "by": "energydaily.co.kr"
-    },
-    {
-     "title": "' 가습기 살균제' 성분이 화장품에?···값싼 해외직구의 '함정'",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509598",
-     "t": "2026-12-30T08:00:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "가습기 살균제 참사 국가 배상 '본격화' … 사망자 위자료 4억",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=249040",
-     "t": "2026-12-29T09:44:00+09:00",
-     "by": "safetimes.co.kr"
-    },
-    {
-     "title": "가습기 살균제 사망자 위자료 4억원…피해자 가족도 배상",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2125080",
-     "t": "2026-12-29T01:16:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "‘상극’ 공기청정기· 가습기 어떻게 한몸에 넣었나",
-     "link": "https://www.chosun.com/economy/tech_it/2026/12/29/VDBR75CILNBV3BWU27WG22XUOU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2026-12-29T00:34:00+09:00",
-     "by": "chosun.com"
     }
    ]
   },
@@ -243,7 +203,7 @@
   {
    "name": "보일러",
    "kind": "계절 살림",
-   "count": 11,
+   "count": 10,
    "angles": [
     "절약",
     "방법"
@@ -278,6 +238,46 @@
      "link": "https://biz.heraldcorp.com/article/10982887?ref=naver",
      "t": "2026-12-29T12:33:00+09:00",
      "by": "biz.heraldcorp.com"
+    }
+   ]
+  },
+  {
+   "name": "가습기",
+   "kind": "계절 살림",
+   "count": 9,
+   "angles": [
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "[초점] 가습기 용 보존처리제품 승인 경과조치 추진…기존 유통제품 적용...",
+     "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=206747",
+     "t": "2026-12-31T13:34:00+09:00",
+     "by": "energydaily.co.kr"
+    },
+    {
+     "title": "' 가습기 살균제' 성분이 화장품에?···값싼 해외직구의 '함정'",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509598",
+     "t": "2026-12-30T08:00:00+09:00",
+     "by": "enewstoday.co.kr"
+    },
+    {
+     "title": "가습기 살균제 참사 국가 배상 '본격화' … 사망자 위자료 4억",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=249040",
+     "t": "2026-12-29T09:44:00+09:00",
+     "by": "safetimes.co.kr"
+    },
+    {
+     "title": "가습기 살균제 사망자 위자료 4억원…피해자 가족도 배상",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2125080",
+     "t": "2026-12-29T01:16:00+09:00",
+     "by": "4th.kr"
+    },
+    {
+     "title": "‘상극’ 공기청정기· 가습기 어떻게 한몸에 넣었나",
+     "link": "https://www.chosun.com/economy/tech_it/2026/12/29/VDBR75CILNBV3BWU27WG22XUOU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2026-12-29T00:34:00+09:00",
+     "by": "chosun.com"
     }
    ]
   },
@@ -356,38 +356,6 @@
      "link": "http://www.dailypop.kr/news/articleView.html?idxno=106017",
      "t": "2026-12-28T16:46:00+09:00",
      "by": "dailypop.kr"
-    }
-   ]
-  },
-  {
-   "name": "생활비",
-   "kind": "생활비·절약",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "도민 소득 증대와 생활비 부담 완화 통해 ‘체감성장’ 실현",
-     "link": "https://sjbnews.com/news/news.php?number=896784",
-     "t": "2026-12-30T19:01:00+09:00",
-     "by": "sjbnews.com"
-    },
-    {
-     "title": "전북도, 2027년 162개 시책 바뀐다…도민 생활비·소득 지원 확대",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726630",
-     "t": "2026-12-30T14:22:00+09:00",
-     "by": "newsfreezone.co.kr"
-    },
-    {
-     "title": "[2027 달라지는 부산①] 시민의 일상은 어떻게 바뀌나… 생활비 부담 낮...",
-     "link": "https://www.viva100.com/article/20261228501066",
-     "t": "2026-12-29T08:38:00+09:00",
-     "by": "viva100.com"
-    },
-    {
-     "title": "수원시, 생활비 절감 종합계획 수립…4대 목표·3대 전략 추진",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794480",
-     "t": "2026-12-28T15:34:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   },
@@ -511,6 +479,32 @@
      "link": "https://www.fntimes.com/html/view.php?ud=202612311023345961048b718333_18",
      "t": "2026-12-31T10:28:00+09:00",
      "by": "fntimes.com"
+    }
+   ]
+  },
+  {
+   "name": "생활비",
+   "kind": "생활비·절약",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "도민 소득 증대와 생활비 부담 완화 통해 ‘체감성장’ 실현",
+     "link": "https://sjbnews.com/news/news.php?number=896784",
+     "t": "2026-12-30T19:01:00+09:00",
+     "by": "sjbnews.com"
+    },
+    {
+     "title": "전북도, 2027년 162개 시책 바뀐다…도민 생활비·소득 지원 확대",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726630",
+     "t": "2026-12-30T14:22:00+09:00",
+     "by": "newsfreezone.co.kr"
+    },
+    {
+     "title": "[2027 달라지는 부산①] 시민의 일상은 어떻게 바뀌나… 생활비 부담 낮...",
+     "link": "https://www.viva100.com/article/20261228501066",
+     "t": "2026-12-29T08:38:00+09:00",
+     "by": "viva100.com"
     }
    ]
   },

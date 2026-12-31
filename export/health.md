@@ -1,50 +1,50 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-31 15:10 (한국 시간)
+갱신: 2026-12-31 16:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 52건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
-- **독감** (질환·증상, 기사 30건) · 많이 다룬 방향: 효능, 부작용
+- **혈당** (질환·증상, 기사 47건) · 많이 다룬 방향: 에 좋은, 먹는 법, 효능
+- **독감** (질환·증상, 기사 33건) · 많이 다룬 방향: 효능, 부작용
 - **당뇨** (질환·증상, 기사 18건) · 많이 다룬 방향: 먹는 법, 부작용, 효능, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법
 - **고혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 먹는 법, 부작용
 - **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 효능
+- **수면** (운동·생활, 기사 10건) · 많이 다룬 방향: 먹는 법
 - **요가** (운동·생활, 기사 10건) · 많이 다룬 방향: 에 좋은
 - **유산균** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법
 - **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법, 부작용
-- **수면** (운동·생활, 기사 9건) · 많이 다룬 방향: 먹는 법
 - **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **우울증** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
-- **대장암** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
-- **유방암** (질환·증상, 기사 5건) · 많이 다룬 방향: 효능, 부작용
+- **대장암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
+- **우울증** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
+- **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 밥 대신 입에 달고 사는데 “눈앞에서 당장 치워라”…췌장염 위험 확 ... (sedaily.com) https://www.sedaily.com/article/20133174?ref=naver
+- 새해 간 위해 밀크씨슬 매일 먹었다면 이미 늦었다…NIH 연구 2건이 뒤집... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856527
+- 배추·무값 내렸는데 가공 식품 '들썩'…끝나지 않은 고물가 (hankyung.com) https://www.hankyung.com/article/202612313830g
+- 투어스 지훈, A형 독감 여파…오늘(31일) '가요대제전' 불참 [공식] (stoo.com) http://www.stoo.com/article.php?aid=110631640019
+- 연말 술자리 늘수록 치아도 위험…구강건조·침식 주의 (bokuennews.com) http://www.bokuennews.com/news/article.html?no=289524
+- 투어스 지훈, A형 독감 여파… 'MBC 가요대제전' 불참 [전문] (tvdaily.co.kr) http://www.tvdaily.co.kr/read.php3?aid=17987003761815711010
+- <신제품·신기술>일동제약, 색소침착 치료제 ‘멜로덤크림’ (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10985571?ref=naver
+- <신제품·신기술>교원 빨간펜, 영양균형 건기식 ‘에브리 채움’ (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10985574?ref=naver
+- “암 최악 조합 매일 먹었다”…그 한의사가 놓친 대장암 신호 (joongang.co.kr) https://www.joongang.co.kr/article/25492479
+- 하루 3800보 걷는 사람…치매 위험 25% 낮았다 (kormedi.com) https://kormedi.com/?p=2933805
+- "술자리 잦은, 여성 직장인 주목"… 회사 규모 따라 '건강검진' 결과 달... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72201
+- 비만약으로 체중 감량했는데 그대로… 근육형 종아리 개선 방법은? (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634544
+- 새해부터 전이성 대장암 3차 치료제도 건보 적용···희귀질환 77개 본... (khan.co.kr) https://www.khan.co.kr/article/202612311556001
+- 민형배 전남광주시장 “통합과 반도체 클러스터의 효과 를 시민이 체감할... (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202612311510176758caa2b7671d_7
+- RNA 치료제, 혈전 예방 까지 영역 확장…中 신약 美 임상 진입 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425617
+- ‘A형 독감 ’ 투어스 지훈, 결국 오늘(31일) ‘가요대제전’ 불참 “치... (newsen.com) https://www.newsen.com/news_view.php?uid=202612311531090410
+- 리가켐바이오 독자개발 ADC, 美·韓 주요 암센터서 환자 모집 개시 (medicopharma.co.kr) https://www.medicopharma.co.kr/news/articleView.html?idxno=71155
+- [반려동물 건강이야기] 대변 보기 힘든 수컷 개...변비 아닌 전립선 질환 ... (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103265
+- "부산 장애인 건강 검진 수검률 63%…비장애인보다 낮아" (yna.co.kr) https://www.yna.co.kr/view/AKR20261231117900051?input=1195m
+- 양주소방서, 겨울철 한랭 질환 ㆍ화재 주의 당부 (fpn119.co.kr) http://fpn119.co.kr/261646
+- 혈액투석 환자, 신체적 삶의 질 낮을수록 감염 사망 위험 높아 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634502
+- 졸음운전 부르는 수면무호흡증···한일 전문가 머리 맞댄다 (womaneconomy.co.kr) https://www.womaneconomy.co.kr/news/articleView.html?idxno=262912
+- AI와 대화하면 외로움 줄어들지만…정신건강 오히려 악화시킬 수도 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634504
+- 아미코젠, 독자 단백질 기술로 제약용 특수효소 등 생산… 세계특허 잇... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026123114190003493?did=NA
+- 대원제약, 수면 건기식 ‘꿀잠젤리’ 출시…올리브영 단독 기획세트 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=03119286645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 국내 간암 환자 60%, 'B형 간염'…치료 패러다임 바꿀 신약 나올까 (sportschosun.com) https://www.sportschosun.com/life/2026-12-31/202612310100179080013501
 - 전남광주시, '출범 원년 종무식'... 통합·반도체 효과 체감 다짐 (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=522886
 - 항염·항균 작용까지 한다… 겨울에 집에서 마시면 좋은 ' 건강 음료' (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187974
 - 오후부터 전국 눈·비, 새해 첫날 '한파'...만성질환자 건강 관리 주의 (rapportian.com) https://www.rapportian.com/news/articleView.html?idxno=244297
 - 휴림황칠, 황칠나무 추출물로 치주 질환 원인균 잡는 치약 ‘올치’ 완판... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026123114150001874?did=NA
-- [2026 송년 르포] "이웃이 건강 하고 행복하길"… 세밑 시장서 만난 새해... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3462378
-- "퇴행성 관절염에도 운동 은 필수"… 무릎 지키는 올바른 운동 법 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72084
-- 비건이펙트, 브랜드명 ‘베라펙트’로 변경…고 효능 스킨케어 브랜드 도... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10985461?ref=naver
-- 암 환자 6명 중 1명 ‘유전성 암 관련 변이’…가족 검사, 10명 중 3명에... (segye.com) https://www.segye.com/newsView/20261231510204?OutUrl=naver
-- 교원그룹, 건강 ·돌봄으로 사회공헌 확대 (kpinews.kr) https://www.kpinews.kr/newsView/1065586138882877
-- 제주, 혼인신고 부부 총 100만원 지급...건강주치의 대상 확대 (headlinejeju.co.kr) https://www.headlinejeju.co.kr/news/articleView.html?idxno=604731
-- 암 환자 6명 중 1명 유전성 암 관련 변이 … 가족 검사 참여는 30% 그쳐 (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150196.html
-- 아이유, 소아암 어린이·홀몸노인·여성 노숙인 위해 3억원 기부…올해... (imaeil.com) https://www.imaeil.com/page/view/2026123114344684920
-- 러닝 후 무릎 통증 지속된다면 원인 질환 찾아 치료해야 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=20261231143250175337600e7ec7_7
-- 강남구, 2027 새해 해맞이 행사 전면 취소…대설·한파 안전사고 예방 (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=326509
-- 광주연구원, 통합 2년 차 '전남광주 10대 과제' 선정 (yna.co.kr) https://www.yna.co.kr/view/AKR20261231102600054?input=1195m
-- 남원시, 한랭질환 예방수칙 준수 당부…고령층·취약계층 주의 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797795
-- 새해 혼인신고 부부에 100만원...건강주치의 대상 확대·생활임금 인상 (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=430582
-- 서울시립대 교원창업기업, 유니레버와 공동연구 (fnnews.com) https://www.fnnews.com/news/202612311406510579
-- 영양군, 2027년 군민건강검진비 지원 40세 이상으로 확대… 1인당 최대 ... (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2510643
-- [31일 서울 강북구] 청암산악회·청암봉사단, 이웃돕기 성금 기탁 등 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261231500257
-- “왜 내가? 평생 술-담배 멀리했는데”…중년 여성의 고혈압, 남성보다... (kormedi.com) https://kormedi.com/?p=2934340
-- 대원제약 대원헬스, 자두 맛 '꿀잠젤리' 출시…수면 제품군 확대 (news1.kr) https://www.news1.kr/bio/pharmaceutical-bio/6404455
-- "출근 전후 회사에서 요가를"...포스코 포항제철소, 건강한 일터 조성 (mt.co.kr) https://www.mt.co.kr/policy/2026/12/31/2026123113371967088
-- 대원제약, 수면 건강기능식품 라인업 확대…'꿀잠젤리' 출시 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634523
-- 인하대병원, 영종구정신건강복지센터 3년간 운영…치료·재활 연계 강화 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=20261231121020153dfcd109a8_7
-- 새해에는 근력 운동을…근력 운동한 사람, 응급실 갈 일 적다 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12335684?influxDiv=NAVER
-- 림프종 진단 후 6개월 내 ‘이 합병증’ 주의··· 사망 위험 2배 이상... (khan.co.kr) https://www.khan.co.kr/article/202612311355001
-- [DK센텔리안=종합] 피부 노화·기미 관리 신제품 출시 (datasom.co.kr) https://www.datasom.co.kr/news/articleView.html?idxno=211533
-- 림프종 환자, 뇌졸중 겪으면 사망 위험 2배 이상…암 치료 초기부터 관... (seoul.co.kr) https://www.seoul.co.kr/news/society/health-medical/2026/12/31/20261231500119?wlog_tag3=naver
-- 교원그룹, 초록우산에 2800만원 상당 건강기능식품 기부 (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=83234

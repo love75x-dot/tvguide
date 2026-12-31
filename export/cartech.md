@@ -1,40 +1,40 @@
 # 오늘의 글감 · 카테크
-갱신: 2026-12-31 13:10 (한국 시간)
+갱신: 2026-12-31 14:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **LG전자** (언론사 40곳)
-   - 류재철의 LG전자, CES 2027서 AI 통합 전장 솔루션 'LG 온스파이어' 공개 http://www.paxetv.com/news/articleView.html?idxno=290685
-   - LG전자, 부품 넘어 AI 통합 전장 승부수…‘온스파이어’ CES 2027서 공개 https://www.asiatime.co.kr/article/20261231500193
-   - LG전자, CES 2027서 'LG 온스파이어' 공개 http://www.bizwnews.com/news/articleView.html?idxno=157118
-2. **회장실 신설** (언론사 20곳)
+1. **LG전자** (언론사 45곳)
+   - LG전자, 자동차 설계부터 AI 심는다…CES서 ‘온스파이어’ 첫선 https://www.newstree.kr/article/view/ntr202612310012
+   - “인공지능 자동차 시대 정조준”..LG전자, CES서 AI 통합 전장 ‘온스파... https://www.dailycar.co.kr/content/news.html?type=view&autoId=63593
+   - LG전자, AI 중심 통합 전장 솔루션 'LG 온스파이어' CES 2027서 공개 https://www.koreareport.co.kr/news/articleView.html?idxno=56631
+2. **회장실 신설** (언론사 22곳)
+   - 한국앤컴퍼니, 회장실 신설· 법무실 확대 개편⋯지주사 컨트롤타워 역... https://www.autodaily.co.kr/news/articleView.html?idxno=603307
+   - 한국앤컴퍼니그룹 회장실 신설, 실장에 방범석 전략고문 임명 https://www.businesspost.co.kr/BP?command=article_view&num=455691
    - 조현범, 경영 행보 본격화...한타그룹 회장실 신설·법무실 확대 https://www.sedaily.com/article/20133000?ref=naver
-   - 한국앤컴퍼니그룹 "컨트롤타워 강화"···회장실 신설하고 법무실 확대 https://www.seoulfn.com/news/articleView.html?idxno=647376
-   - 한국앤컴퍼니그룹, 회장실 신설·법무실 확대..지주사 컨트롤타워 강화 http://www.breaknews.com/1265777
-3. **현대차** (언론사 27곳)
+3. **현대차** (언론사 23곳)
+   - 트럼프, 2042년까지 중국차 美 진입 차단...현대차·기아 반사이익 기대 https://www.joongangenews.com/news/articleView.html?idxno=574535
+   - 중국차, 2042년까지 美서 못 판다…트럼프 서명, 현대차·기아엔 호재? https://www.edaily.co.kr/News/Read?newsId=02735526645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
    - 중국차에 15년간 빗장 거는 미국… 현대차 ·기아에 호재 https://www.greened.kr/news/articleView.html?idxno=359190
-   - “벤츠·아우디까지 제쳤는데” 현대차 가 받아 든 뼈아픈 성적표…이유... https://thedrive.co.kr/news/newsview.php?ncode=1065584336998660
-   - [모빌로그] 현대차 그룹, 美 충돌 안전 평가 3년 연속 최다 수상 外 https://news.dealsitetv.com/articles/180789
-4. **CES** (언론사 26곳)
-   - 류재철의 LG전자, CES 2027서 AI 통합 전장 솔루션 'LG 온스파이어' 공개 http://www.paxetv.com/news/articleView.html?idxno=290685
-   - LG전자, 부품 넘어 AI 통합 전장 승부수…‘온스파이어’ CES 2027서 공개 https://www.asiatime.co.kr/article/20261231500193
-   - LG전자, CES 2027서 'LG 온스파이어' 공개 http://www.bizwnews.com/news/articleView.html?idxno=157118
-5. **전기차** (언론사 22곳)
+4. **전기차** (언론사 21곳)
+   - 전기차 휴대용 충전기, 멀티탭 연결하면 화재 위험 커진다 https://www.hidomin.com/news/articleView.html?idxno=736171
    - 中 전기차 90%…2027년 전기차 시장 전망 https://www.digitaltoday.co.kr/news/articleView.html?idxno=726740
    - [차이나 리포트] 2026년 中 경제 잇단 신기록… 택배 2천억건· 전기차 충... http://www.opinionnews.co.kr/news/articleView.html?idxno=149129
-   - 전기차 호황 때 손잡았는데…북미서 홀로서기 나선 K배터리 3사 https://www.dailian.co.kr/news/view/1734408/?sc=Naver
-6. **로봇** (언론사 21곳)
+5. **로봇** (언론사 20곳)
+   - 현대차그룹, 로봇에 또 1조 투자하나…아틀라스 양산 채비 https://www.newspim.com/news/view/20261231000507
    - [상생성장 투게더코리아]AI·로봇 대응…재계, 국경·업종 넘는 '초동맹... https://www.m-i.kr/news/articleView.html?idxno=2035495
    - [상생·성장 투게더코리아] AI·로봇이 바꾸는 건설현장…공사비·인력... https://www.m-i.kr/news/articleView.html?idxno=2034790
-   - 현대차그룹, CES 2027서 '피지컬 AI' 완성도 드러낸다…PBV·로봇·로보택... https://www.pinpointnews.co.kr/news/articleView.html?idxno=519635
+6. **트럼프** (언론사 17곳)
+   - 트럼프, '중국車 美진입 금지법' 서명…내년 구리 15% 관세도 부과 https://view.asiae.co.kr/article/2026123114051624106
+   - 트럼프, 中 자동차 美 시장서 최소 15년 퇴출 … 현지 생산까지 원천 봉... https://www.newdaily.co.kr/site/data/html/2026/12/31/2026123150175.html
+   - 트럼프, '中 자동차 미 판매 금지법' 서명…정련 구리에 15% 관세 https://www.newsis.com/view/NISX20261231_0003931180
 
 ## 지금 화제인 차
-- **렉스턴** 기사 10건 · 판매 1위
+- **렉스턴** 기사 9건 · 판매 1위
 - **필랑트** 기사 9건 · 판매 1위
 - **그랜저** 기사 8건 · 중고차 시세, 판매 1위
 - **투싼** 기사 7건
 - **PV5** 기사 4건
-- **싼타페** 기사 4건 · 판매 1위, 출시
 - **GV90** 기사 4건 · 판매 1위
-- **캐스퍼** 기사 2건 · 중고차 시세
+- **아반떼** 기사 3건 · 중고차 시세
+- **싼타페** 기사 3건 · 판매 1위, 출시
 
 ## 출시 달력
 - 싼타페: out 2026-12-29 — 현대 차 '일렉시티 수소전기 광역버스' 출시 ·'더 뉴 싼타페' 계약 시작
@@ -54,71 +54,71 @@
    - 배민, 기후부·광명시와 '녹색배달' 협약…2030년까지 전기이륜차 300대... https://www.updownnews.co.kr/news/articleView.html?idxno=320226
 
 ## 지금 IT 이슈
-1. **박종복 은행연합회장** (언론사 46곳)
-   - [신년사] 박종복 은행연합회장 "AI 보안 고도화로 신뢰 회복" https://www.wolyo.co.kr/news/articleView.html?idxno=323031
-   - 박종복 은행연합회장 "AI로 금융보안 고도화…소비자 보호 강화" [신년사... https://biz.sbs.co.kr/article_hub/20000356108?division=NAVER
-   - [신년사] 박종복 은행연합회장 " AI ·디지털자산 대응해야"..신사업 발굴... https://kpenews.com/View.aspx?No=4381746
-2. **보안** (언론사 26곳)
-   - [신년사] 박종복 은행연합회장 "AI 보안 고도화로 신뢰 회복" https://www.wolyo.co.kr/news/articleView.html?idxno=323031
-   - 하나은행 인도네시아 법인서 14억원대 금융사고…해외 금융망 보안 관리... https://www.dailyt.co.kr/article/view/dlt202612310007
-   - 'AI 해킹' 이슈에 한미 보안 주 '들썩'…"2027년이 진짜 시험대" https://www.g-enews.com/view.php?ud=202612311259123784153ddfb15a_1
-3. **해킹** (언론사 23곳)
-   - 'AI 해킹' 이슈에 한미 보안 주 '들썩'…"2027년이 진짜 시험대" https://www.g-enews.com/view.php?ud=202612311259123784153ddfb15a_1
-   - 구글 이어 앤트로픽도 해킹 표적…AI 핵심기술 탈취 시도 잇따라 https://www.etnews.com/20261231000094
-   - 프랑스 총리 AI발 해킹 경고…"전례 없는 사이버공격 직면" https://www.newsis.com/view/NISX20261231_0003931039
-4. **황성엽 금투협회장** (언론사 11곳)
-   - [신년사] 황성엽 금투협회장 “ 업계 와 ‘줄탁동시’로 코리아 프리미엄... https://www.g-enews.com/view.php?ud=20261231113333162923c501012_1
-   - 황성엽 금투협회장 "'줄탁동시'로 기업 성장·국민 자산 증식 선순환" https://www.mt.co.kr/stock/2026/12/31/2026123110255831049
-   - [신년사] 황성엽 금투협회장 "혁신기업 성장 과실, 국민의 부로" https://theviewers.co.kr/View.aspx?No=4381424
-5. **새해** (언론사 19곳)
-   - "D램값 반토막 나도 매출총이익률 80%"⋯새해 메모리 호황 지속 전망 http://www.inews24.com/view/9994032
-   - 새해 3GW 규모 발전설비 가동 채비…전력수급 안정에 힘 보탠다 https://www.m-i.kr/news/articleView.html?idxno=2036830
-   - 새해 달라지는 정책 350건… 국내생산 세액공제·첨단산업 지원 확대 https://www.newscj.com/news/articleView.html?idxno=3462338
-6. **에이전트** (언론사 15곳)
-   - AI 가 멋대로 결제·계약 못하게…카카오, AI 에이전트 안전 기준 강화 https://zdnet.co.kr/view/?no=20261231125628
-   - [송년뉴스㉒] '새로운 내부자', AI 에이전트 ··· 최소권한 원칙 통제... https://www.datanet.co.kr/news/articleView.html?idxno=301811
-   - 요기요, AI 에이전트 '피클'과 대화형 음식 주문 환경 구축 https://daily.hankooki.com/news/articleView.html?idxno=1440582
+1. **박종복 은행연합회장** (언론사 33곳)
+   - [신년사] 박종복 은행연합회장 "기존 사업방식 벗어나 혁신해야" https://theviewers.co.kr/View.aspx?No=4381842
+   - [신년사] 박종복 은행연합회장 "기업 성장성 중심 생산적 금융 확대해야... https://www.g-enews.com/view.php?ud=202612311009588629cd0bfacc1c_1
+   - 박종복 은행연합회장 "조달비용↑·경쟁 심화…수익기반 확보해야" https://news.bizwatch.co.kr/article/finance/2026/12/31/0009
+2. **에이전트** (언론사 22곳)
+   - 카카오, AI 에이전트 안전 기준 강화…결제·계약 시 사람 승인 필수 https://news.tf.co.kr/read/economy/2407638.htm
+   - AI 대화로 배달 주문 후 결제까지…요기요, AI 에이전트 ‘피클’과 맞... https://www.donga.com/news/Economy/article/all/20261231/135297831/1
+   - 카카오, 새 AI 윤리 원칙 'SPIRIT' 공개...자율 에이전트 관리 강화 http://www.newslock.co.kr/news/articleView.html?idxno=143820
+3. **해킹** (언론사 25곳)
+   - 해킹 한 번에 매출 8600억원 증발… 호주 최대 슈퍼마켓의 악몽 https://it.chosun.com/news/articleView.html?idxno=3000000004598
+   - [2026 보안 결산] AI가 바꾼 해킹 공식…대전환 맞은 보안산업 https://www.ajunews.com/view/20261231130717622
+   - 구글 '제미나이 4' 코드 털렸다… 같은 시기 앤트로픽도 해킹 표적 https://www.thepublic.kr/news/articleView.html?idxno=333990
+4. **황성엽 금투협회장** (언론사 13곳)
+   - [신년사] 황성엽 금투협회장 "자본시장 대전환…생산적 금융·국민 자산... https://www.getnews.co.kr/news/articleView.html?idxno=892601
+   - 황성엽 금투협회장 "국민이 장기투자 결실 누려야…'코리아 프리미엄' ... https://news.ifm.kr/news/articleView.html?idxno=488858
+   - [2027 신년사]황성엽 금투협회장 "자본시장 선순환 구조 구축" https://www.press9.kr/news/articleView.html?idxno=91304
+5. **보안** (언론사 24곳)
+   - FBI·CIA도 뚫렸다...AI가 들춰낸 수십년 묵은 보안 허점 https://www.mk.co.kr/article/12246872
+   - ASUS, 구형 노트북 239개 모델 사용 중단 권고…심각한 보안 취약점 발견 https://kbench.com/?q=node/284575
+   - ' 보안 점수 조작' 선관위 직원들 구속 심사...묵묵부답 출석 https://www.ytn.co.kr/_ln/0103_202612311400376616
+6. **게임** (언론사 18곳)
+   - 2026년 글로벌 흥행 새 역사 쓴 K 게임 …다음 과제는 '산업 양극화' https://www.asiatoday.co.kr/kn/view.php?key=20261231010012344
+   - 스마일게이트 희망스튜디오, 게임 IP로 꽃피우는 나눔 문화 https://sports.hankooki.com/news/articleView.html?idxno=6946204
+   - 대작 흥행과 구조조정의 공존…격변의 한 해 보낸 게임 업계 https://www.thepublic.kr/news/articleView.html?idxno=333987
 
 ## 최근 자동차·오토바이 소식
-- [산업 직썰] 中 조선소, 자동차 운반선 수주 94% 독식…현대글로비스, 中... (ziksir.com) https://www.ziksir.com/news/articleView.html?idxno=159201
-- 中 전기차 90%…2027년 전기차 시장 전망 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=726740
-- "2042년까지 못 들어온다"…트럼프, 중국산 자동차 에 '빗장' (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612310051&t=NN
-- 류재철의 LG전자, CES 2027서 AI 통합 전장 솔루션 'LG 온스파이어' 공개 (paxetv.com) http://www.paxetv.com/news/articleView.html?idxno=290685
-- [진단_IT솔루션 ⑪SK인텔릭스] 현금흐름 개선과 해외사업 확대... AI 웰니... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=522851
-- 트럼프, 중국차 미국 판매 금지법 서명…정제구리 관세 15% 부과도 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753027&ref=A
-- 농기계 1위 대동, 외형 키우다 위기 (naeil.com) https://www.naeil.com/news/read/614229?ref=naver
-- [전격시사] 박용진 규제합리화위원회 부위원장 - “안전성 전제로 FSD 국... (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753026&ref=A
-- “고장 없는 차의 배신?” 토요타, CR 종합평가에서 기아에도 밀려 (thedrive.co.kr) https://thedrive.co.kr/news/newsview.php?ncode=1065585424228626
-- [상생성장 투게더코리아]국경 넘는 기술 동맹…韓 자동차, 글로벌 협업... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2035351
-- [상생성장 투게더코리아]국경·업종 허문다…재계, '동반성장'으로 새 ... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2035518
-- [상생성장 투게더코리아]도로에서 달 표면까지…車 기술로 쏘아 올린 '... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2035520
-- [상생성장 투게더코리아]노동집약에서 기술집약으로…中企, 고부가가치... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2034581
-- 새해 벽두부터 뛰는 이재용·최태원·정의선…AI 주도권 확보 '사활' (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2036859
-- [상생성장 투게더코리아]지상망·우주망 하나로…한화·KT·SK·LG, 'K-위성... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2035628
-- [상생성장 투게더코리아]AI·로봇 대응…재계, 국경·업종 넘는 '초동맹... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2035495
-- [상생·성장 투게더코리아] AI·로봇이 바꾸는 건설현장…공사비·인력... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2034790
-- [상생성장 투게더코리아]물류망에 AI 운전대 달다…K-물류, 기술 연대로... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2035511
-- [상생·성장 투게더코리아] 공급 절벽 현실화…인허가·착공·준공 모두... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2034739
-- [상생성장 투게더코리아]높아지는 무역·기술 장벽…K-철강·중공업, 공... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2035612
+- 우주데이터센터는 넣고 머스크는 빼고⋯올해 등장한 이색 ETF (etoday.co.kr) https://www.etoday.co.kr/news/view/2667394
+- 트럼프, '중국車 美진입 금지법' 서명…내년 구리 15% 관세도 부과 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026123114051624106
+- LG전자, 자동차 설계부터 AI 심는다…CES서 ‘온스파이어’ 첫선 (newstree.kr) https://www.newstree.kr/article/view/ntr202612310012
+- [Biz-inside,China] 산속 터널·옛 제철소·바닷속까지...中, 전력 따라 ... (joongang.co.kr) https://www.joongang.co.kr/article/25492435
+- 中 물량공세 맞선 K로봇…몸체부터 두뇌까지 CES 총출동 (dailian.co.kr) https://www.dailian.co.kr/news/view/1734424/?sc=Naver
+- “인공지능 자동차 시대 정조준”..LG전자, CES서 AI 통합 전장 ‘온스파... (dailycar.co.kr) https://www.dailycar.co.kr/content/news.html?type=view&autoId=63593
+- 트럼프, 中 자동차 美 시장서 최소 15년 퇴출 … 현지 생산까지 원천 봉... (newdaily.co.kr) https://www.newdaily.co.kr/site/data/html/2026/12/31/2026123150175.html
+- 트럼프, '中 자동차 미 판매 금지법' 서명…정련 구리에 15% 관세 (newsis.com) https://www.newsis.com/view/NISX20261231_0003931180
+- 2026년 DI에서 놓치면 안되는 인터뷰 기사는? (ditoday.com) https://ditoday.com/2026%eb%85%84-di%ec%97%90%ec%84%9c-%eb%86%93%ec%b9%98%eb%a9%b4-%ec%95%88%eb%90%98%eb%8a%94-%ec%9d%b8%ed%84%b0%eb%b7%b0-%ea%b8%b0%ec%82%ac%eb%8a%94/
+- [금주의 파주시] 파주보건소, 한의약 건강 증진 프로그램 성황리 종료 ... (joongboo.com) https://www.joongboo.com/news/articleView.html?idxno=363746664
+- [2026년 10대 뉴스] 산업_석화 감축부터 美 제철소 착공, 전기료 차등까... (ezyeconomy.com) https://www.ezyeconomy.com/news/articleView.html?idxno=243416
+- [신년사] 장기수 천안시장 "성장·행복·변화로 천안대전환…미래 10년 ... (goodmorningcc.com) https://www.goodmorningcc.com/news/articleView.html?idxno=458651
+- 카카오톡으로 몸집 키운 카카오, 16년 만에 '두 회사'로 (epnc.co.kr) https://www.epnc.co.kr/news/articleView.html?idxno=411938
+- 반도체 다음 주도주는…증권가가 꼽은 새해 유망 업종 (ajunews.com) https://www.ajunews.com/view/20261231135015710
+- [신년사] AI 시대, 스마트 인프라 기반 구축…'회원 섬기는 협회' 흔들림... (koit.co.kr) https://www.koit.co.kr/news/articleView.html?idxno=210739
+- 전기차 휴대용 충전기, 멀티탭 연결하면 화재 위험 커진다 (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=736171
+- “중국차, 2042년까지 팔면 안돼”…트럼프, 美시장 진입 금지 법안 서명 (dt.co.kr) https://www.dt.co.kr/article/12103345?ref=naver
+- 대형 플랫폼 사이에서 존재감 키운 '내팔'···2027년이 기대되는 이유 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2510634
+- LG전자, AI 중심 통합 전장 솔루션 'LG 온스파이어' CES 2027서 공개 (koreareport.co.kr) https://www.koreareport.co.kr/news/articleView.html?idxno=56631
+- [데이터 뉴스룸] 국내 대표 기업 50곳 영업이익 1년 새 415兆 늘어…삼성... (greened.kr) https://www.greened.kr/news/articleView.html?idxno=359202
 
 ## 최근 IT 소식
-- [신년사] 박종복 은행연합회장 "AI 보안 고도화로 신뢰 회복" (wolyo.co.kr) https://www.wolyo.co.kr/news/articleView.html?idxno=323031
-- "D램값 반토막 나도 매출총이익률 80%"⋯새해 메모리 호황 지속 전망 (inews24.com) http://www.inews24.com/view/9994032
-- 벤처캐피탈협회장 "벤처투자, 질적인 성장할때"[신년사] (newsis.com) https://www.newsis.com/view/NISX20261231_0003931146
-- BNB체인, 블록당 가스 한도 1억 이상으로…신규 레이어1 메인넷은 내년... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856504
-- 김정남 신한은행장 취임...고객 신뢰·AI 전환 강조 (consumernews.co.kr) https://www.consumernews.co.kr/news/articleView.html?idxno=771737
-- 하나은행 인도네시아 법인서 14억원대 금융사고…해외 금융망 보안 관리... (dailyt.co.kr) https://www.dailyt.co.kr/article/view/dlt202612310007
-- 'AI 해킹' 이슈에 한미 보안 주 '들썩'…"2027년이 진짜 시험대" (g-enews.com) https://www.g-enews.com/view.php?ud=202612311259123784153ddfb15a_1
-- 흩어진 해커톤 정보 한곳에…네이트, 개발자 플랫폼 ‘nPossible’ 출시 (hankyung.com) https://www.hankyung.com/article/202612313346O
-- 가미보 "GTA VI 출시 후 7만원 이상 게임 판매 30% 증가" (khgames.co.kr) https://www.khgames.co.kr/news/articleView.html?idxno=311845
-- 이자이익 의존도 89% 국내은행… AI ·비은행 금융 확산에 수익기반 흔들 (naeil.com) https://www.naeil.com/news/read/614188?ref=naver
-- [진단_IT솔루션 ⑪SK인텔릭스] 현금흐름 개선과 해외사업 확대... AI 웰니... (newsworker.co.kr) https://www.newsworker.co.kr/news/articleView.html?idxno=522851
-- 박종복 은행연합회장 "AI로 금융보안 고도화…소비자 보호 강화" [신년사... (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000356108?division=NAVER
-- 오라클, 21조원 빌려 오픈AI 자체 칩 산다 (naeil.com) https://www.naeil.com/news/read/614196?ref=naver
-- 암호화했다더니…주민·여권번호 다 털려 (naeil.com) https://www.naeil.com/news/read/614266?ref=naver
-- [전격시사] 박용진 규제합리화위원회 부위원장 - “안전성 전제로 FSD 국... (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753026&ref=A
-- 공문 초안 쓰고 한글 문서 읽는 공공기관용 AI '참 AI ' 출시 (platum.kr) https://platum.kr/archives/302639
-- 로템 vs LIG, '전투용 로봇개' 진검승부…軍 무인전력 선점 경쟁 본격화 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2036880
-- 새해 3GW 규모 발전설비 가동 채비…전력수급 안정에 힘 보탠다 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2036830
-- [혁신을 일구는 사람들 42 조형국 한양티이씨 대표] 45년 전기·소방기술... (naeil.com) https://www.naeil.com/news/read/614230?ref=naver
-- AI 가 멋대로 결제·계약 못하게…카카오, AI 에이전트 안전 기준 강화 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261231125628
+- 카카오, AI 에이전트 안전 기준 강화…결제·계약 시 사람 승인 필수 (tf.co.kr) https://news.tf.co.kr/read/economy/2407638.htm
+- 전략 신작 마스터 오브 시빌라이제이션, 킥스타터 펀딩 개시 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver&gid=1786691
+- FBI·CIA도 뚫렸다...AI가 들춰낸 수십년 묵은 보안 허점 (mk.co.kr) https://www.mk.co.kr/article/12246872
+- 해킹 한 번에 매출 8600억원 증발… 호주 최대 슈퍼마켓의 악몽 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000004598
+- [온실가스 100만톤클럽 시즌4] 감축실적 널뛰는 석유화학, 온열질환 9만... (newspenguin.com) https://www.newspenguin.com/news/articleView.html?idxno=22665
+- 올해 수도권 집값 상승률 1위 '동탄'…연말에도 신고가 행진 (newsis.com) https://www.newsis.com/view/NISX20261231_0003931179
+- 우주데이터센터는 넣고 머스크는 빼고⋯올해 등장한 이색 ETF (etoday.co.kr) https://www.etoday.co.kr/news/view/2667394
+- [신년사] 박종복 은행연합회장 "기존 사업방식 벗어나 혁신해야" (theviewers.co.kr) https://theviewers.co.kr/View.aspx?No=4381842
+- [ AI 트렌드] 요기요, '피클' 손잡고 대화형 주문·결제 구축 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=309808
+- [신년사 그 후②] 미래에셋증권, '3.0 원년' 디지털자산·IMA 확대...손익... (thebigdata.co.kr) https://www.thebigdata.co.kr/view.php?ud=2026123112554159610ecbf9426b_23
+- CISA 등 5개 기관, “긴급 위협 아니다”면서 P-256 암호 금지는 8년 앞당... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188028
+- AI 대화로 배달 주문 후 결제까지…요기요, AI 에이전트 ‘피클’과 맞... (donga.com) https://www.donga.com/news/Economy/article/all/20261231/135297831/1
+- 요기요 앱 안 켜도 음식 주문…요기요, AI 비서 ‘피클’과 맞손 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026123113134684304
+- 카카오게임즈 'POE 2', 유저들이 직접 만든 인기 툴 12선 (gamevu.co.kr) https://www.gamevu.co.kr/news/articleView.html?idxno=63642
+- ASUS, 구형 노트북 239개 모델 사용 중단 권고…심각한 보안 취약점 발견 (kbench.com) https://kbench.com/?q=node/284575
+- [Biz-inside,China] 산속 터널·옛 제철소·바닷속까지...中, 전력 따라 ... (joongang.co.kr) https://www.joongang.co.kr/article/25492435
+- 마인드피씨, 맞춤 견적과 체계적인 사후관리로 온라인 조립PC 구매 편의... (gosiweek.com) https://www.gosiweek.com/article/1065571911407554
+- 中 물량공세 맞선 K로봇…몸체부터 두뇌까지 CES 총출동 (dailian.co.kr) https://www.dailian.co.kr/news/view/1734424/?sc=Naver
+- "벤처도 연기금 돈 받아야"…김학균 벤처캐피탈협회장, 코스닥 스케일업... (fnnews.com) https://www.fnnews.com/news/202612311340595841
+- 카카오, AI 윤리 체계 재정비…이용자 권한·안전성 강화 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2037319

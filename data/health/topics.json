@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T13:10:41.591270+09:00",
+ "updated": "2026-12-31T14:08:41.174292+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 59,
+   "count": 58,
    "angles": [
     "에 좋은",
     "먹는 법",
@@ -210,6 +210,47 @@
    ]
   },
   {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 11,
+   "angles": [
+    "먹는 법",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "“왜 내가? 평생 술-담배 멀리했는데”…중년 여성의 고혈압, 남성보다...",
+     "link": "https://kormedi.com/?p=2934340",
+     "t": "2026-12-31T14:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "\"혈압 재려 팔 조일 필요 없다?\"... 스마트워치로 고혈압 환자 찾아낸다",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72183",
+     "t": "2026-12-31T13:02:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
+     "link": "https://www.wikitree.co.kr/articles/1187811",
+     "t": "2026-12-30T19:36:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-30T17:49:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "내년부터 동네의원도 ‘10분 진료’…고혈압·당뇨 환자 ‘건강생활실천...",
+     "link": "https://www.joongang.co.kr/article/25492134",
+     "t": "2026-12-30T17:09:00+09:00",
+     "by": "joongang.co.kr"
+    }
+   ]
+  },
+  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 11,
@@ -250,43 +291,42 @@
    ]
   },
   {
-   "name": "고혈압",
-   "kind": "질환·증상",
+   "name": "요가",
+   "kind": "운동·생활",
    "count": 10,
    "angles": [
-    "먹는 법",
-    "부작용"
+    "에 좋은"
    ],
    "items": [
     {
-     "title": "\"혈압 재려 팔 조일 필요 없다?\"... 스마트워치로 고혈압 환자 찾아낸다",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72183",
-     "t": "2026-12-31T13:02:00+09:00",
-     "by": "hidoc.co.kr"
+     "title": "\"출근 전후 회사에서 요가를\"...포스코 포항제철소, 건강한 일터 조성",
+     "link": "https://www.mt.co.kr/policy/2026/12/31/2026123113371967088",
+     "t": "2026-12-31T14:00:00+09:00",
+     "by": "mt.co.kr"
     },
     {
-     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
-     "link": "https://www.wikitree.co.kr/articles/1187811",
-     "t": "2026-12-30T19:36:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "포스코 포항제철소, 출퇴근 전후 '데일리 요가'로 직원 건강 챙긴다",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030823",
+     "t": "2026-12-30T14:22:00+09:00",
+     "by": "cnbnews.com"
     },
     {
-     "title": "고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-30T17:49:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "포스코 포항제철소, 직원 근골격계 질환 예방 나서…'데일리 요가' 도입",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096008",
+     "t": "2026-12-29T19:12:00+09:00",
+     "by": "kyongbuk.co.kr"
     },
     {
-     "title": "내년부터 동네의원도 ‘10분 진료’…고혈압·당뇨 환자 ‘건강생활실천...",
-     "link": "https://www.joongang.co.kr/article/25492134",
-     "t": "2026-12-30T17:09:00+09:00",
-     "by": "joongang.co.kr"
+     "title": "일상 속 요가로 건강한 일터 만드는 포스코 포항제철소",
+     "link": "https://www.joongdo.co.kr/web/view.php?key=20261229010009950",
+     "t": "2026-12-29T17:12:00+09:00",
+     "by": "joongdo.co.kr"
     },
     {
-     "title": "뇌졸중, 초기 대응이 후유증 좌우…고혈압·당뇨 등 위험인자 관리 중요",
-     "link": "https://www.rapportian.com/news/articleView.html?idxno=244271",
-     "t": "2026-12-30T16:30:00+09:00",
-     "by": "rapportian.com"
+     "title": "포스코 포항제철소, 평일 '데일리 요가' 운영…근골격계 질환 예방",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795721",
+     "t": "2026-12-29T16:46:00+09:00",
+     "by": "gukjenews.com"
     }
    ]
   },
@@ -373,42 +413,42 @@
    ]
   },
   {
-   "name": "요가",
+   "name": "수면",
    "kind": "운동·생활",
    "count": 9,
    "angles": [
-    "에 좋은"
+    "먹는 법"
    ],
    "items": [
     {
-     "title": "포스코 포항제철소, 출퇴근 전후 '데일리 요가'로 직원 건강 챙긴다",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030823",
-     "t": "2026-12-30T14:22:00+09:00",
-     "by": "cnbnews.com"
+     "title": "대원제약 대원헬스, 자두 맛 '꿀잠젤리' 출시…수면 제품군 확대",
+     "link": "https://www.news1.kr/bio/pharmaceutical-bio/6404455",
+     "t": "2026-12-31T14:00:00+09:00",
+     "by": "news1.kr"
     },
     {
-     "title": "포스코 포항제철소, 직원 근골격계 질환 예방 나서…'데일리 요가' 도입",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096008",
-     "t": "2026-12-29T19:12:00+09:00",
-     "by": "kyongbuk.co.kr"
+     "title": "대원제약, 수면 건강기능식품 라인업 확대…'꿀잠젤리' 출시",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634523",
+     "t": "2026-12-31T13:56:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "일상 속 요가로 건강한 일터 만드는 포스코 포항제철소",
-     "link": "https://www.joongdo.co.kr/web/view.php?key=20261229010009950",
-     "t": "2026-12-29T17:12:00+09:00",
-     "by": "joongdo.co.kr"
+     "title": "대원제약, '꿀잠젤리' 출시…올리브영서 수면 건강 제품군 확대",
+     "link": "https://www.press9.kr/news/articleView.html?idxno=91291",
+     "t": "2026-12-31T10:56:00+09:00",
+     "by": "press9.kr"
     },
     {
-     "title": "포스코 포항제철소, 평일 '데일리 요가' 운영…근골격계 질환 예방",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795721",
-     "t": "2026-12-29T16:46:00+09:00",
-     "by": "gukjenews.com"
+     "title": "대원제약, 수면 건기식 제형 다변화...꿀잠샷 이어 꿀잠젤리 출시",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143550",
+     "t": "2026-12-31T10:48:00+09:00",
+     "by": "e-science.co.kr"
     },
     {
-     "title": "포스코 포항제철소, 일상 속 요가로 건강한 일터 조성",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892377",
-     "t": "2026-12-29T16:20:00+09:00",
-     "by": "getnews.co.kr"
+     "title": "대원제약, 수면 건기식 라인업 확대…올리브영 '올영픽' 참여",
+     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82223",
+     "t": "2026-12-31T09:38:00+09:00",
+     "by": "hitnews.co.kr"
     }
    ]
   },
@@ -491,46 +531,6 @@
      "link": "https://www.imaeil.com/page/view/2026122615104833907",
      "t": "2026-12-28T19:26:00+09:00",
      "by": "imaeil.com"
-    }
-   ]
-  },
-  {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 7,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "대원제약, '꿀잠젤리' 출시…올리브영서 수면 건강 제품군 확대",
-     "link": "https://www.press9.kr/news/articleView.html?idxno=91291",
-     "t": "2026-12-31T10:56:00+09:00",
-     "by": "press9.kr"
-    },
-    {
-     "title": "대원제약, 수면 건기식 제형 다변화...꿀잠샷 이어 꿀잠젤리 출시",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143550",
-     "t": "2026-12-31T10:48:00+09:00",
-     "by": "e-science.co.kr"
-    },
-    {
-     "title": "대원제약, 수면 건기식 라인업 확대…올리브영 '올영픽' 참여",
-     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82223",
-     "t": "2026-12-31T09:38:00+09:00",
-     "by": "hitnews.co.kr"
-    },
-    {
-     "title": "대원제약 대원헬스, '꿀잠젤리' 출시…수면 건강 제품군 확대",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=425543",
-     "t": "2026-12-31T08:58:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "자꾸 깜빡하는 기억력 저하, 나이 탓일까…우울증·수면 부족·먹는 약도...",
-     "link": "https://www.kukinews.com/article/view/kuk202612300242?mtm_campaign=naver",
-     "t": "2026-12-30T23:40:00+09:00",
-     "by": "kukinews.com"
     }
    ]
   },

@@ -1,9 +1,45 @@
 {
- "updated": "2027-01-01T07:39:34.948300+09:00",
+ "updated": "2027-01-01T08:08:38.688032+09:00",
  "all": [
   {
+   "name": "보안",
+   "count": 37,
+   "items": [
+    {
+     "title": "[시큐리티핫이슈] 오펜시브 보안 확산 속 AI 모의해킹 격전지로",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726828",
+     "t": "2027-01-01T08:00:00+09:00",
+     "by": "digitaltoday.co.kr"
+    },
+    {
+     "title": "안랩, AI 에이전트부터 로봇까지…차세대 보안 시장 정조준",
+     "link": "https://www.g-enews.com/view.php?ud=2026123109441167663d7a510102_1",
+     "t": "2027-01-01T08:00:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "[뚫는AI 막는AI] ④ \"창과 방패의 싸움\"…효율이냐 보안 이냐 AX의 딜레마",
+     "link": "https://www.yna.co.kr/view/AKR20261229178800003?input=1195m",
+     "t": "2027-01-01T07:13:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "결제망 밖에서도 ‘경고음’⋯카드사 보안 전략 재편",
+     "link": "https://www.etoday.co.kr/news/view/2666061",
+     "t": "2027-01-01T07:02:00+09:00",
+     "by": "etoday.co.kr"
+    },
+    {
+     "title": "[2027 해외 유망주] AI 해킹 고도화 수혜 '심신복테크'① 보안 ·AI 인프라...",
+     "link": "https://www.newspim.com/news/view/20261231000825",
+     "t": "2027-01-01T07:00:00+09:00",
+     "by": "newspim.com"
+    }
+   ]
+  },
+  {
    "name": "개인정보 유출",
-   "count": 21,
+   "count": 19,
    "items": [
     {
      "title": "[신년사] 박종복 은행연합회장 \"개인정보 유출 계기 정보보호체계 전반...",
@@ -38,45 +74,15 @@
    ]
   },
   {
-   "name": "보안",
-   "count": 36,
-   "items": [
-    {
-     "title": "[뚫는AI 막는AI] ④ \"창과 방패의 싸움\"…효율이냐 보안 이냐 AX의 딜레마",
-     "link": "https://www.yna.co.kr/view/AKR20261229178800003?input=1195m",
-     "t": "2027-01-01T07:13:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "결제망 밖에서도 ‘경고음’⋯카드사 보안 전략 재편",
-     "link": "https://www.etoday.co.kr/news/view/2666061",
-     "t": "2027-01-01T07:02:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "[2027 해외 유망주] AI 해킹 고도화 수혜 '심신복테크'① 보안 ·AI 인프라...",
-     "link": "https://www.newspim.com/news/view/20261231000825",
-     "t": "2027-01-01T07:00:00+09:00",
-     "by": "newspim.com"
-    },
-    {
-     "title": "마이크로소프트, 보안 특화 AI로 취약점 탐지 비용 낮춘다",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726831",
-     "t": "2027-01-01T06:46:00+09:00",
-     "by": "digitaltoday.co.kr"
-    },
-    {
-     "title": "마이크로소프트, 보안 특화 AI 모델 'MAI Cyber 2 Flash' MDASH에 투입",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856653",
-     "t": "2027-01-01T06:24:00+09:00",
-     "by": "jemin.com"
-    }
-   ]
-  },
-  {
    "name": "해킹",
    "count": 30,
    "items": [
+    {
+     "title": "아이폰 3억5,000만 대 노리는 신종 해킹 '다운포어' 포착…웹 접속만으...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856672",
+     "t": "2027-01-01T08:08:00+09:00",
+     "by": "jemin.com"
+    },
     {
      "title": "아이폰 3억5000만대 해킹 위험…지금 업데이트하세요",
      "link": "https://www.mk.co.kr/article/12247610",
@@ -100,19 +106,19 @@
      "link": "https://www.yna.co.kr/view/AKR20261224155600017?input=1195m",
      "t": "2027-01-01T07:13:00+09:00",
      "by": "yna.co.kr"
-    },
-    {
-     "title": "[뚫는AI 막는AI] ① 제조업 해킹 공포…반도체 공장 멈추면 시간당 1천억...",
-     "link": "https://www.yna.co.kr/view/AKR20261228126500003?input=1195m",
-     "t": "2027-01-01T07:13:00+09:00",
-     "by": "yna.co.kr"
     }
    ]
   },
   {
    "name": "배경훈 부총리",
-   "count": 11,
+   "count": 12,
    "items": [
+    {
+     "title": "배경훈 부총리 “미래 책임질 신 성장동력 발굴·육성” [신년사]",
+     "link": "https://www.dailian.co.kr/news/view/1734595/?sc=Naver",
+     "t": "2027-01-01T08:01:00+09:00",
+     "by": "dailian.co.kr"
+    },
     {
      "title": "배경훈 부총리 “피지컬 AI 세계 1강 도전”… AI 중심대학 67곳으로 확대",
      "link": "https://www.sedaily.com/article/20133201?ref=naver",
@@ -136,12 +142,6 @@
      "link": "https://zdnet.co.kr/view/?no=20261231182209",
      "t": "2027-01-01T00:02:00+09:00",
      "by": "zdnet.co.kr"
-    },
-    {
-     "title": "배경훈 부총리 \"프론티어 AI 개발 본격 착수\"…글로벌 AI 강국 도약",
-     "link": "https://news.mtn.co.kr/article/2026123118191924529",
-     "t": "2027-01-01T00:02:00+09:00",
-     "by": "mtn.co.kr"
     }
    ]
   },
@@ -149,6 +149,12 @@
    "name": "새해",
    "count": 21,
    "items": [
+    {
+     "title": "새해 달라지는 금융제도...포용금융 확대·디지털 금융 고도화",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726805",
+     "t": "2027-01-01T08:04:00+09:00",
+     "by": "digitaltoday.co.kr"
+    },
     {
      "title": "유메타랩 호리 AI , 새해 소망 풀어주는 '2027 다 이루어질지니' 이벤트",
      "link": "https://www.public25.com/news/articleView.html?idxno=61488",
@@ -172,12 +178,6 @@
      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=104267",
      "t": "2027-01-01T06:46:00+09:00",
      "by": "newsian.co.kr"
-    },
-    {
-     "title": "새해 첫 쇳물도 '콸콸'...산업 현장도 다시 뛴다",
-     "link": "https://www.ytn.co.kr/_ln/0102_202701010604007287",
-     "t": "2027-01-01T06:04:00+09:00",
-     "by": "ytn.co.kr"
     }
    ]
   },

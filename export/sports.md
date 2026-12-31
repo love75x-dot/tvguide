@@ -1,9 +1,9 @@
 # 오늘의 글감 · 스포츠
-갱신: 2027-01-01 07:39 (한국 시간)
+갱신: 2027-01-01 08:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 134건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
-- **손흥민** (축구, 기사 33건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
-- **안세영** (기타 종목, 기사 24건) · 많이 다룬 방향: 경기 결과
+- **K리그** (축구, 기사 138건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
+- **손흥민** (축구, 기사 34건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **안세영** (기타 종목, 기사 25건) · 많이 다룬 방향: 경기 결과
 - **김민재** (축구, 기사 23건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **이강인** (축구, 기사 23건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
 - **KLPGA** (골프, 기사 17건) · 많이 다룬 방향: 경기 결과, 이적·계약
@@ -22,55 +22,55 @@
    - '안양에서 처음 농구 영신 열렸다' 입석까지 모두 팔리며 5,500명 운집…정... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378775
    - 안양서도 이어진 농구 영신 '흥행 불패'…5천500명 매진 열기 https://news.sbs.co.kr/news/endPage.do?news_id=N1008919111&plink=ORI&cooper=NAVER
    - 1위팀은 다르네…남달랐던 2026 농구 영신, 정관장팬 함박웃음[안양에서... https://sports.hankooki.com/news/articleView.html?idxno=6946271
-2. **포포비치** (언론사 26곳)
+2. **포포비치** (언론사 21곳)
    - 울산, '호주 국가대표 사령탑 출신' 포포비치 감독 선임...K리그1 외국인... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378770
    - 프로축구 울산, 제15대 사령탑에 포포비치 감독 선임…창단 첫 외국인 ... https://isplus.com/article/view/isp202701010012
    - 울산, 첫 외국인 감독 포포비치 선임 https://www.donga.com/news/Sports/article/all/20270101/135300650/2
-3. **월드컵 32강** (언론사 9곳)
-   - 48개국으로 늘어난 월드컵, 32강 문턱도 넘지 못한 한국 [2026 한국 축구... https://www.kukinews.com/article/view/kuk202612290150?mtm_campaign=naver
-   - [오피셜] 파격적인 행보! '월드컵 32강' 탈 K리그급 명장 모셨다...울산... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553830609
-   - [오피셜] '파격' 울산이 43년 전통을 깼다! '월드컵 32강' 명장 포포비치... https://www.spotvnews.co.kr/news/articleView.html?idxno=1027996
-4. **현대캐피탈 우리카드** (언론사 8곳)
+3. **현대캐피탈 우리카드** (언론사 8곳)
    - '레오·장추안 31점 합작' 현대캐피탈, 우리카드 3-0 제압…4위서 2위 도... https://www.jemin.com/news/articleView.html?idxno=856666
    - [게임노트] '허수봉 보호장비 착용하고 복귀' 현대캐피탈, 우리카드에 ... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378777
    - 현대캐피탈, 우리카드 완파 '2위 도약'…도로공사는 풀세트 접전 끝 5연... https://www.hankookilbo.com/news/article/A2026123121550001177?did=NA
-5. **도로공사** (언론사 12곳)
+4. **새해** (언론사 15곳)
+   - 새해에도 '지옥 훈련'…2027년, LA향해 도약 http://www.yonhapnewstv.co.kr/news/MYH20270101080450yoH
+   - [샷!] 배경화면엔 부적, 첫 곡은 신중히…새해 행운을 부르는 주문 https://www.yna.co.kr/view/AKR20261231129800505?input=1195m
+   - 데이터로 예측한 새해 KBO 순위, KT가 또 1위…'308억 구자욱' 품은 SSG는... https://mhnse.com/news/articleView.html?idxno=1761638
+5. **도로공사** (언론사 11곳)
    - [핌in수원] 도망치고 싶었던 봄, 선두에 오른 겨울…도로공사 김영래 감... https://www.newspim.com/news/view/20261231001092
    - '황연주 매치' 풀세트 대접전 승자는 도로공사 '5연승 질주', 현대건설 ... http://www.osen.co.kr/article/G1112930891
    - '서브 1위·통산 5868득점' 황연주 은퇴식…도로공사, 현대건설 꺾고 5연... https://www.jemin.com/news/articleView.html?idxno=856601
-6. **새해** (언론사 14곳)
-   - 데이터로 예측한 새해 KBO 순위, KT가 또 1위…'308억 구자욱' 품은 SSG는... https://mhnse.com/news/articleView.html?idxno=1761638
-   - "새해 복 많이 받으세요!" 또박또박 한국어로 인사한 모레노 감독..."한... http://www.osen.co.kr/article/G1112930399
-   - '새해 첫승·첫골' 노리는 이강인...2027년 첫 경기 부터 주전 경쟁 '후끈... https://news.tf.co.kr/read/soccer/2407919.htm
+6. **국가대표** (언론사 11곳)
+   - 미쳤다! 김민재, 독일-일본 국가대표 수비수 모두 제쳤다…獨 매체 전반... https://www.spotvnews.co.kr/news/articleView.html?idxno=1028082
+   - KT의 1순위 듀오가 살아난다! '국가대표 포워드 듀오' 문정현과 이동근... http://www.rookie.co.kr/news/articleView.html?idxno=133623
+   - 국가대표 에이스 이강인 →김민수vs양현준 '코리안 더비'…2027년 韓 웃게... https://www.sportschosun.com/football/2026-12-31/202612300100172740012842
 
 ## 최근 24시간 스포츠 소식
+- ‘ K리그 위기론’ 짚은 권오갑 총재…신뢰 회복 위한 다섯 가지 과제 제... (kukinews.com) https://www.kukinews.com/article/view/kuk202612310161?mtm_campaign=naver
+- "질적 성장→한 단계 더 도약할 것" 권오갑 프로연맹 총재의 약속…2027... (sportschosun.com) https://www.sportschosun.com/football/2027-01-01/202701010100002690000019
+- [신년사] 권오갑 프로축구연맹 총재 "위기 속 한 단계 도약하는 K리그 ..... (headlinejeju.co.kr) https://www.headlinejeju.co.kr/news/articleView.html?idxno=604728
+- [코트 위 힙합] ‘Break Bread’ 언쟁 뒤 3연승, 문정현과 배스의 변함없... (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065557730446390
+- 새해에도 '지옥 훈련'…2027년, LA향해 도약 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20270101080450yoH
+- "가장 충격적인 사건은 안세영 의 패배" 얼마나 잘했으면... BWF도 혀 내두... (starnewskorea.com) https://www.starnewskorea.com/sports/2027/01/01/2027010106522877111
+- K리그 권오갑 총재 신년사 “구단 운영 기준 강화하고 심판 판정 신뢰 ... (sportsworldi.com) https://www.sportsworldi.com/newsView/20261231515313
+- '붉은 양의 해' 맞이하는 양띠 스포츠 스타들, 2027년 활약 예고 [ST스포... (stoo.com) http://www.stoo.com/article.php?aid=110631017019
+- 매 경기 역사 쓰고 있는 ‘최리’ 임명옥 “이 나이 되도록 경쟁력 유지... (mk.co.kr) https://www.mk.co.kr/article/12247559
+- [GOAL 인터뷰] ‘이정규 감독이 밝힌 경질’ 광주 홈페이지 등판, “직접... (goal.com) https://www.goal.com/kr/뉴스/a/bltce34d7d2f76e4ae6
+- "군대 안 갑니다"에 뿔나고 "딸, 뽀뽀는 커서 해"에 빵 터진... 2026년 스... (starnewskorea.com) https://www.starnewskorea.com/sports/2027/01/01/2026122914133644718
+- 모레노 감독 , 신년 인사…"기쁨 가득한 새해되길" (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH202701010759478Mm
+- [샷!] 배경화면엔 부적, 첫 곡은 신중히…새해 행운을 부르는 주문 (yna.co.kr) https://www.yna.co.kr/view/AKR20261231129800505?input=1195m
+- [신년사] 권오갑 프로축구연맹 총재 "재정 건전화 제도 강화" (yna.co.kr) https://www.yna.co.kr/view/AKR20261231107700007?input=1195m
+- 권오갑 축구연맹 총재 "재정·회계 문제 실망 드려 죄송"…5대 과제 제시 (news1.kr) https://www.news1.kr/sports/soccer/6404882
+- '2027년 신년사' 권오갑 K리그 총재 '구단 재정건전화·판정 신뢰 회복·... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218386
+- '양처럼 세계 초원을 누빈다'…'양띠 골프스타' (view.asiae.co.kr) https://view.asiae.co.kr/article/2026123110324832121
+- [라이프 한컷] 기다리던 '2027 화천산천어축제' 9일 개막 (koscaj.com) https://www.koscaj.com/news/articleView.html?idxno=328327
+- 도란, ‘2026 비스테이지 어워즈 with FLO’ 대상 1위 [b+PICK] (joongang.co.kr) https://www.joongang.co.kr/article/25492621
+- 손흥민과 달라도 너무 다른 결말…'맨유·아스널·바르사 출신' MLS 진출... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103130
+- 이용수 축구협회장 직무대행, 신년사 발표 "차기회장 선거 공정하게 치... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378771
+- "응원이 큰 힘 됐다" 챠노 토쿠마사, 27세에 현역 은퇴하며 작별 인사 (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437369
+- 대전하나시티즌, 30주년 기념 '2027시즌 신규 유니폼' 공개 (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2324384
+- 2027년 빅 이벤트는 없어도 스포츠는 풍성 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753713&ref=A
+- "듀오링고가 초과 근무 중" 韓 오기도 전에 한국어 '열공'! 포항 이끌 불... (osen.co.kr) http://www.osen.co.kr/article/G1112930889
+- [스포츠+] 2027년, 삼성라이온즈 '놓칠 수 없는 첫 경기' 모음집 (dgmbc.com) https://dgmbc.com/NewsArticle/880780
 - 이강인 날벼락! 시메오네 믿고 아틀레티코 왔는데…구단 수뇌부 '내부 ... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103129
 - '깜찍 애교' 치어리더 이서, 초미니로 발랄하게 [치얼UP영상] (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123010223166038
 - 173cm 시원한 각선미, 흥부자 치어리더 이호은 [치얼UP영상] (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026122912545785592
 - ' FA 총액 1000억 돌파' 역대급 스토브리그…벌써부터 뜨거워지는 프로야... (stoo.com) http://www.stoo.com/article.php?aid=110610223528
-- [게임노트] '이것이 뒷심이다' 한국도로공사, 현대건설에 3-2 승리로 5연... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378778
-- KBL 최초 기록까지 ‘2스틸’→감독이 뺐다→토마스 “다음에 다시”…... (sportsseoul.com) https://www.sportsseoul.com/news/read/1660022?ref=naver
-- '월드컵 우승' 외치던 日 현실 자각했나...신임 감독 , 모리야스 감독 떠... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103128
-- 미쳤다! 김민재, 독일-일본 국가대표 수비수 모두 제쳤다…獨 매체 전반... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1028082
-- kt, 내부 FA 김민혁과 4년 총액 20억 원에 계약...2027 FA 시장 계약총액 ... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378773
-- '비공개 옵트아웃? MLB 재도전?' 11년 307억 시작 노시환의 열쇠는 오직... (maniareport.com) https://www.maniareport.com/view.php?ud=20270101061154911991b55a0d56_19
-- 韓 최초!’ FA 1000억 돌파, 이 선수가 해내다니…‘4년 20억’ 극적 버... (osen.co.kr) http://www.osen.co.kr/article/G1112930969
-- KT의 1순위 듀오가 살아난다! '국가대표 포워드 듀오' 문정현과 이동근... (rookie.co.kr) http://www.rookie.co.kr/news/articleView.html?idxno=133623
-- 김민수 6 경기 6골에 스페인 아스 “새로운 손흥민”…BBC·감독도 호평했... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188183
-- 데이터로 예측한 새해 KBO 순위, KT가 또 1위…'308억 구자욱' 품은 SSG는... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1761638
-- KBL 새 역사에 2스틸만 남았는데 대체 왜! 일찍 뺀 감독 "몰라서 미안"→... (starnewskorea.com) https://www.starnewskorea.com/sports/2027/01/01/2026123123434829397
-- [게임 리포트] 더 이상 눈치 보지 않는다! ‘전체 1순위’ 이동근, 자신... (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065551083460779
-- 흥행이 안 될 수 없는 조합, 농구영신+뷰잉파티 “더 많은 사람들이 KBL... () https://m.sports.naver.com/basketball/article/065/0000307168
-- [SW포커스] ‘로드 투 LA’ 본격 시동… 안세영·오상욱·임시현, 다시 ... (sportsworldi.com) https://www.sportsworldi.com/newsView/20270101500305
-- 회장 선거부터 모레노호 출범·아시안컵까지…한국 축구, 악몽 딛고 202... (stoo.com) http://www.stoo.com/article.php?aid=110624999534
-- '레오·장추안 31점 합작' 현대캐피탈, 우리카드 3-0 제압…4위서 2위 도... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856666
-- 여자 월드컵, 유니버시아드, 올림픽 예선, 아시안컵...‘붉은 양의 해’... (mk.co.kr) https://www.mk.co.kr/article/12247557
-- “로봇산업은 이제 제조업… 자금력 갖춘 삼성전자 승산 있다” (weekly.donga.com) https://weekly.donga.com/3/all/11/6521299/1
-- [루키 신년 인터뷰 ①] 12년 만에 돌아온 김상식 감독의 진심 "우리의 목... (rookie.co.kr) http://www.rookie.co.kr/news/articleView.html?idxno=133458
-- "새해 복 많이 받으세요!" 또박또박 한국어로 인사한 모레노 감독..."한... (osen.co.kr) http://www.osen.co.kr/article/G1112930399
-- 57연승에도 만족 못 한 안세영…15점제 시대, 다시 기록 사냥 (news1.kr) https://www.news1.kr/sports/general-sport/6404857
-- 차범근의 아시안컵, 전설의 '시작' [신년특집-손차박 마지막 스토리①] (newdaily.co.kr) https://www.newdaily.co.kr/site/data/html/2026/12/31/2026123150282.html
-- KFA 이용수 직무대행 신년사 “신뢰 회복, 차기 회장 선거 신속·공정하... (sportsseoul.com) https://www.sportsseoul.com/news/read/1659987?ref=naver
-- '한국축구 신뢰 회복에 최선, 차기 축구협회장 선거 신속하고 공정하게... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123118245038326
-- [신년기획] 한국 야구, '일본·대만 뚫고' LA 올림픽 갈 수 있나? 직행은... (xportsnews.com) https://www.xportsnews.com/article/2234270
-- 농구 영신서 쿼드러플급 활약… 정관장 토마스 "다음에 스틸 10개 하겠다... (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=900438

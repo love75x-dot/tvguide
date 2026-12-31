@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2027-01-01 07:39 (한국 시간)
+갱신: 2027-01-01 08:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 66건) · 많이 다룬 방향: 주의, 절약, 방법
-- **김장** (계절 살림, 기사 34건)
+- **난방** (계절 살림, 기사 65건) · 많이 다룬 방향: 주의, 절약, 방법
+- **김장** (계절 살림, 기사 33건)
 - **전기요금** (생활비·절약, 기사 29건) · 많이 다룬 방향: 절약, 주의
 - **관리비** (생활비·절약, 기사 20건) · 많이 다룬 방향: 절약
 - **페인트** (인테리어·가구, 기사 12건)
@@ -33,6 +33,8 @@
 - 할인행사: 십일절, 블프, 넾다세일
 
 ## 최근 리빙 소식
+- "소재지·면적·가격 필수 기재"…당근으로 집 팔다 최대 500만원 문다 (newsis.com) https://www.newsis.com/view/NISX20261229_0003927051
+- 양천구, 올해 달라지는 양천생활 52선 공개 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2037470
 - [신년특집] 수요지와 거리 따지던 데이터센터, 이제는 전력확보가 관건 (e2news.com) http://www.e2news.com/news/articleView.html?idxno=337577
 - 33초간 종이컵 '졸졸'…한파에 수도 동파 막으려면 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008918991&plink=ORI&cooper=NAVER
 - [위키꿀팁] 연근 갈변 '식초물' 1리터 1큰술, 5~10분 담근 뒤 헹구는 법 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188185
@@ -51,5 +53,3 @@
 - 치킨집 '돈쭐'부터 CES 출장길까지…현장·실리·혁신으로 여는 추경호... (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=736221
 - [위키꿀팁] 이불은 '면 시트'로 싸 두세요…이불장 열기 겁나던 봄이 달... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188156
 - 커피 찌꺼기, 다시백에 담아 '여기' 붙여보세요… 살림꾼도 이마를 탁 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188143
-- “선반 먼지, 왜 위 칸부터 닦을까?” 아래쪽 재청소 줄이는 순서 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434702
-- [위키 꿀팁 ] '헌 수건' 깐 욕조에 오븐 선반 눕혀 보세요…밤새 기름때가... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188142

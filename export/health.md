@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-01 07:39 (한국 시간)
+갱신: 2027-01-01 08:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 48건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **혈당** (질환·증상, 기사 49건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **독감** (질환·증상, 기사 40건) · 많이 다룬 방향: 효능, 부작용
 - **당뇨** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 부작용, 효능, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
@@ -18,6 +18,13 @@
 - **염증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- “새해 떡국, 혈당 걱정된다면?”…김소형 한의사, 떡 줄이고 넣은 ‘이... (kormedi.com) https://kormedi.com/?p=2932417
+- 새해 건강 , 뼈 관리부터… 50세 이상 60% 골감소 (dongascience.com) https://www.dongascience.com/news/view/81698
+- 올해는 정말 먹지 말아볼까…2027년, 건강 위해 끊어야 할 음식들[미담... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10985625?ref=naver
+- "위고비보다 마운자로?"... 질병 예방 효과에 '가성비'까지 따져보니 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72136
+- 새해에는 새 운동 ① 발레핏 (woman.chosun.com) http://woman.chosun.com/news/articleView.html?idxno=127060
+- 운동 의 결과만큼 중요한 과정…2027년 피티니스 주요 트렌드 '오토텔릭... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123015590214652
+- 새해 떡국 먹는 이유…떡국 먹는 날 의미는 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202701010057
 - 식물성 식단, 가공 수준보다 식품 구성 살펴야 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434820
 - 유세윤도 “암으로 갈 뻔, 최근에 제거했다”…50대 남성 암 발생 1위 ‘... (sedaily.com) https://www.sedaily.com/article/20133361?ref=naver
 - 단백질 높은 견과류 7가지... "땅콩 대신 뭘 먹을까?" (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71994
@@ -41,10 +48,3 @@
 - 김나영 디지털뉴트리션 대표, 개인 맞춤형 AI 사운드로 건강 관리 문턱 ... (venturesquare.net) https://www.venturesquare.net/1141427/
 - [사이테크+] 설탕보다 10만배 달콤한 단백질 타우마틴은 어떻게 단맛을... (yna.co.kr) https://www.yna.co.kr/view/AKR20261230128400009?input=1195m
 - [날씨] 수도권, 체감온도 영하 20℃ 강추위· · ·한랭 질환 주의보 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3798307
-- 송미령 농림축산식품부장관 (livesnews.com) https://www.livesnews.com/news/article.html?no=67704
-- [신년사] 건강보험심사평가원 홍승권 원장 (dailypharm.com) https://www.dailypharm.com/user/news/346279?REFERER=NP
-- [신년사] 송미령 농식품장관 "'무엇이 달라졌는가'에 답하는 한 해로" (imaeil.com) https://www.imaeil.com/page/view/2026123114550075789
-- [신년사] 송미령 농림축산식품부 장관 "변화의 씨앗에서 풍성한 결실로... (foodnews.co.kr) http://www.foodnews.co.kr/news/articleView.html?idxno=121663
-- 기미부터 만성노화까지... 새해 더마 화장품 경쟁 '후끈' [최기자의 화장... (meconomynews.com) https://www.meconomynews.com/news/articleView.html?idxno=205396
-- 새해 운동 의욕이 근육 손상 부른다… '횡문근융해증' 유발할 수도 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217760
-- 새해 전립선 위해 쏘팔메토 매일 먹었다면 이미 늦었다…27개 연구 가 뒤... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856595

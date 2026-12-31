@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-01 04:08 (한국 시간)
+갱신: 2027-01-01 05:09 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 45건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용, 효능
+- **혈당** (질환·증상, 기사 46건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용, 효능
 - **독감** (질환·증상, 기사 40건) · 많이 다룬 방향: 효능, 부작용
 - **당뇨** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 부작용, 효능, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
@@ -18,6 +18,8 @@
 - **염증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 똑같은 점심 먹었는데 혈당 확 뛰었다…아침에 뭘 했길래? (segye.com) https://www.segye.com/newsView/20270101500855?OutUrl=naver
+- "와인 먼저 마시면 숙취 없다?" 다 부질없었다… 연구 로 밝혀진 숙취의... (fnnews.com) https://www.fnnews.com/news/202612311547535777
 - “떡 양 줄이고 ‘이것’ 넣어라” 김소형 박사가 만든 ‘ 혈당 관리 떡... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002421.html
 - 농림축산식품부 장관 송미령 신년사 (newsam.co.kr) https://www.newsam.co.kr/news/article.html?no=44819
 - 새해 뼈 위해 비타민K2 매일 먹었다면 이미 늦었다…기준은 '여성 90㎍·... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856619
@@ -46,5 +48,3 @@
 - 새해 다이어트 D-1… "내일부터 참는다?", 오히려 과식 유발할 수도 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72223
 - 운동 쉬면 불안한 사람들? 우리 몸에 '휴식' 필요한 진짜 이유 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=582963&class=27&grp=
 - 식품 연, 쥐꼬리망초 추출물 모발 건강 개선 효과 확인 (newsfarm.co.kr) http://www.newsfarm.co.kr/news/articleView.html?idxno=103443
-- 산탄 70개 박힌 '귀동이' 치료…VIP동물의료센터의 따뜻한 1년 (news1.kr) https://www.news1.kr/industry/general-industry/6404994
-- 순천 성가롤로병원·코레일 전남본부, 심뇌혈관 질환 예방 ·응급대응 협... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6629905?utm_source=naver&utm_medium=article&utm_campaign=20261231184742

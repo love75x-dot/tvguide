@@ -1,10 +1,22 @@
 {
- "updated": "2027-01-01T04:08:32.009748+09:00",
+ "updated": "2027-01-01T05:09:43.095375+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 20,
+   "count": 22,
    "items": [
+    {
+     "title": "프랑스, 여권·운전면허 발급 사이트 전면 중단… 개인정보 유출 정황",
+     "link": "https://www.ddaily.co.kr/page/view/2027010105145260439",
+     "t": "2027-01-01T05:15:00+09:00",
+     "by": "ddaily.co.kr"
+    },
+    {
+     "title": "프랑스 정부 신분증 발급 시스템 해킹 … 개인정보 유출 정황",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932059",
+     "t": "2027-01-01T04:54:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "연말 유통가 또 보안 도미노…hy·KFC·소노 개인정보 유출",
      "link": "https://www.mydaily.co.kr/page/view/2026123123041014327",
@@ -22,18 +34,6 @@
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150294.html",
      "t": "2026-12-31T20:22:00+09:00",
      "by": "biz.newdaily.co.kr"
-    },
-    {
-     "title": "KFC코리아ㆍhy 개인정보 유출",
-     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94939",
-     "t": "2026-12-31T18:46:00+09:00",
-     "by": "thereport.co.kr"
-    },
-    {
-     "title": "KFC코리아, 그룹웨어 해킹 으로 임직원 및 협력사 개인정보 유출",
-     "link": "https://www.boannews.com/news/articleView.html?idxno=148383",
-     "t": "2026-12-31T18:38:00+09:00",
-     "by": "boannews.com"
     }
    ]
   },
@@ -41,6 +41,12 @@
    "name": "보안",
    "count": 35,
    "items": [
+    {
+     "title": "맥 오피스, 1월 31일까지 업데이터 4.87 안 올리면 앱은 열려도 보안 패...",
+     "link": "https://www.wikitree.co.kr/articles/1188180",
+     "t": "2027-01-01T05:08:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "[신년특집] \"AI가 직접 일한다\" 금융권 AI 에이전트 도입 속도전…보안...",
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892664",
@@ -64,12 +70,6 @@
      "link": "https://www.donga.com/news/Economy/article/all/20261231/135299802/2",
      "t": "2027-01-01T00:31:00+09:00",
      "by": "donga.com"
-    },
-    {
-     "title": "비영리 비트코인 지갑 Bither, 2027년 운영 종료…AI 시대 보안 비용 감...",
-     "link": "https://www.wikitree.co.kr/articles/1188167",
-     "t": "2027-01-01T00:30:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -114,6 +114,24 @@
    "count": 25,
    "items": [
     {
+     "title": "해킹 에 떨었던 은행들, 'AI'로 무장하고 '포용' 앞장선다",
+     "link": "https://www.nocutnews.co.kr/news/6629856?utm_source=naver&utm_medium=article&utm_campaign=20270101050051",
+     "t": "2027-01-01T05:01:00+09:00",
+     "by": "nocutnews.co.kr"
+    },
+    {
+     "title": "이재근 KB금융 회장 \"올해 'ONE KB·리딩 플랫폼' 대전환… AI 해킹 선제 대...",
+     "link": "https://www.news1.kr/finance/general-finance/6404138",
+     "t": "2027-01-01T05:00:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "프랑스 정부 신분증 발급 시스템 해킹 … 개인정보 유출 정황",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932059",
+     "t": "2027-01-01T04:54:00+09:00",
+     "by": "newsis.com"
+    },
+    {
      "title": "네덜란드 은행들 해킹 우려에 잇단 서비스 중단",
      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753620&ref=A",
      "t": "2027-01-01T03:24:00+09:00",
@@ -124,24 +142,6 @@
      "link": "https://www.wikitree.co.kr/articles/1188177",
      "t": "2027-01-01T03:10:00+09:00",
      "by": "wikitree.co.kr"
-    },
-    {
-     "title": "네덜란드 은행들도 해킹 우려에 비상…서비스 제한 잇따라",
-     "link": "https://www.yna.co.kr/view/AKR20270101004300098?input=1195m",
-     "t": "2027-01-01T02:57:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "세계 덮친 ‘AI 둠스데이’ 공포… 해킹 불안에 “현금-식량 챙기자”",
-     "link": "https://www.donga.com/news/It/article/all/20270101/135300913/2",
-     "t": "2027-01-01T01:43:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "“AI 악용한 해킹 대비 보안 역량 강화를”",
-     "link": "https://www.donga.com/news/Economy/article/all/20261231/135299802/2",
-     "t": "2027-01-01T00:31:00+09:00",
-     "by": "donga.com"
     }
    ]
   },
@@ -156,12 +156,6 @@
      "by": "fnnews.com"
     },
     {
-     "title": "[2027 신년사] 배경훈 부총리 \"프론티어 AI 개발·피지컬 AI 국산화 본격...",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004630",
-     "t": "2027-01-01T00:02:00+09:00",
-     "by": "it.chosun.com"
-    },
-    {
      "title": "배경훈 부총리 \" AI 강국 굳힌다…프론티어 AI 개발 착수”",
      "link": "https://zdnet.co.kr/view/?no=20261231182209",
      "t": "2027-01-01T00:02:00+09:00",
@@ -172,6 +166,12 @@
      "link": "https://news.mtn.co.kr/article/2026123118191924529",
      "t": "2027-01-01T00:02:00+09:00",
      "by": "mtn.co.kr"
+    },
+    {
+     "title": "[2027 신년사] 배경훈 부총리 \"프론티어 AI 개발·피지컬 AI 국산화 본격...",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004630",
+     "t": "2027-01-01T00:02:00+09:00",
+     "by": "it.chosun.com"
     },
     {
      "title": "배경훈 부총리 “피지컬 AI 세계 1강 도전…올해 프론티어 AI 개발도 본...",
@@ -186,34 +186,34 @@
    "count": 19,
    "items": [
     {
+     "title": "새해 美 반도체 세액공제 종료⋯EU 냉매·배터리 규제 강화",
+     "link": "http://www.inews24.com/view/9994012",
+     "t": "2027-01-01T05:00:00+09:00",
+     "by": "inews24.com"
+    },
+    {
+     "title": "잠들지 않는 K 반도체 … \"3년전 '적자 악몽' 생각나, 작년 호황만 같길\"",
+     "link": "https://www.hankookilbo.com/news/article/A2026122311150005125?did=NA",
+     "t": "2027-01-01T04:31:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
+     "title": "'어게인 9000피'? 코스피 새해 전망 보니… \" 반도체 품고 코스닥 보세요...",
+     "link": "https://www.hankookilbo.com/news/article/A2026122415120003873?did=NA",
+     "t": "2027-01-01T04:31:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
+     "title": "새 반도체 공장 줄줄이... '낙수효과' 소부장도 \"새해엔 더 달린다\"",
+     "link": "https://www.hankookilbo.com/news/article/A2026122822060004343?did=NA",
+     "t": "2027-01-01T04:30:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
      "title": "[2027 신년기획] 한국경제 4% 성장 도전… 반도체 쏠림 심화",
      "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=671091",
      "t": "2027-01-01T02:56:00+09:00",
      "by": "kfenews.co.kr"
-    },
-    {
-     "title": "발목잡힌 中공장 장비 반입, 속 타는 K 반도체",
-     "link": "https://www.donga.com/news/Economy/article/all/20261231/135300094/2",
-     "t": "2027-01-01T00:31:00+09:00",
-     "by": "donga.com"
-    },
-    {
-     "title": "외국 장비 없인 멈추는 중국 반도체 …중고 기계까지 뜯는다",
-     "link": "https://www.g-enews.com/view.php?ud=2026123123425851898c1ed9d56c_1",
-     "t": "2027-01-01T00:20:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "중국 반도체 기업, 미국 제재 앞두고도 외국산 장비 의존 여전",
-     "link": "https://news.appstory.co.kr/daily19854",
-     "t": "2026-12-31T22:36:00+09:00",
-     "by": "appstory.co.kr"
-    },
-    {
-     "title": "美 허가만 기다리는 삼성·SK…中 반도체 공장 불확실성 고조",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634591",
-     "t": "2026-12-31T19:46:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   }

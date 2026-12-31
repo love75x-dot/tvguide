@@ -1,10 +1,16 @@
 {
- "updated": "2027-01-01T04:08:32.009748+09:00",
+ "updated": "2027-01-01T05:09:43.095375+09:00",
  "car": [
   {
    "name": "LG전자",
-   "count": 34,
+   "count": 35,
    "items": [
+    {
+     "title": "LG전자, AI 통합 전장 솔루션 CES서 공개",
+     "link": "https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101032003?wlog_tag3=naver",
+     "t": "2027-01-01T05:07:00+09:00",
+     "by": "seoul.co.kr"
+    },
     {
      "title": "LG전자, CES서 AI 전장 솔루션 ‘온스파이어’ 공개",
      "link": "https://www.donga.com/news/Economy/article/all/20261231/135300109/2",
@@ -28,19 +34,25 @@
      "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/31/2026123180024.html",
      "t": "2026-12-31T16:04:00+09:00",
      "by": "dizzotv.com"
-    },
-    {
-     "title": "LG전자, AI가 차량 기능 총괄하는 ‘LG 온스파이어’ CES서 공개",
-     "link": "https://economist.co.kr/article/view/ecn202612310035",
-     "t": "2026-12-31T15:44:00+09:00",
-     "by": "economist.co.kr"
     }
    ]
   },
   {
    "name": "트럼프",
-   "count": 36,
+   "count": 38,
    "items": [
+    {
+     "title": "美서 만들지도 팔지도 못한다… 트럼프, 중국차에 최소 15년 ‘빗장’",
+     "link": "https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101029004?wlog_tag3=naver",
+     "t": "2027-01-01T05:06:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "트럼프, 중국산 자동차 최소 15년간 금지…새 법안 서명",
+     "link": "https://www.radiokorea.com/news/article.php?uid=514406",
+     "t": "2027-01-01T05:00:00+09:00",
+     "by": "radiokorea.com"
+    },
     {
      "title": "트럼프의 연말 기습에 인플레 비상…팔란티어, 2배 성장할 사업은?[박신...",
      "link": "https://www.hankyung.com/article/202701014475i",
@@ -58,90 +70,42 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3462595",
      "t": "2026-12-31T21:16:00+09:00",
      "by": "newscj.com"
-    },
-    {
-     "title": "트럼프, 중국 자동차 미국 시장 진입 금지법 서명…사실상 무기한 봉쇄...",
-     "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=136&item=&no=102989",
-     "t": "2026-12-31T19:56:00+09:00",
-     "by": "weeklytrade.co.kr"
-    },
-    {
-     "title": "중국차 미국 시장서 2042년 퇴출…트럼프, 판매 금지법 서명",
-     "link": "https://www.etnews.com/20261231000156",
-     "t": "2026-12-31T19:52:00+09:00",
-     "by": "etnews.com"
-    }
-   ]
-  },
-  {
-   "name": "CES",
-   "count": 23,
-   "items": [
-    {
-     "title": "60돌 맞은 CES, 가전 넘어 AI·우주·정책 격전장으로",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004593",
-     "t": "2026-12-31T16:30:00+09:00",
-     "by": "it.chosun.com"
-    },
-    {
-     "title": "LG전자, CES 2027서 AI 전장 솔루션 공개… 차량용 SW 사업 강화",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=365419",
-     "t": "2026-12-31T16:28:00+09:00",
-     "by": "biztribune.co.kr"
-    },
-    {
-     "title": "LG전자, CES 2027서 AI 전장 솔루션 '온스파이어' 첫선",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=208290",
-     "t": "2026-12-31T15:40:00+09:00",
-     "by": "livebiz.today"
-    },
-    {
-     "title": "LG전자 내년 CES에서 AI 통합 전장 솔루션 공개, 완성차 맞춤형 사업 확...",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=455706",
-     "t": "2026-12-31T15:30:00+09:00",
-     "by": "businesspost.co.kr"
-    },
-    {
-     "title": "LG전자, CES 2027서 첨단 미래차 솔루션 '온스파이어' 공개",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7201534",
-     "t": "2026-12-31T15:26:00+09:00",
-     "by": "weekly.hankooki.com"
     }
    ]
   },
   {
    "name": "로봇",
-   "count": 21,
+   "count": 22,
    "items": [
     {
-     "title": "[전망 2027·피지컬AI 리포트③] 자동차·물류·가정으로 넓어진 로봇 시...",
-     "link": "https://www.g-enews.com/view.php?ud=2026123120380022632bd56fbc3c_1",
-     "t": "2027-01-01T03:40:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "샤오펑, 로봇 이익 3~4년 뒤 자동차 넘는다지만…2027년 1월 양산 후 갈...",
-     "link": "https://www.wikitree.co.kr/articles/1188164",
-     "t": "2027-01-01T00:10:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "“로봇이 인간 고용하는 세상 온다”…제조업 ‘머신 에르고노믹스’로...",
-     "link": "https://www.sedaily.com/article/20133250?ref=naver",
-     "t": "2026-12-31T17:38:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "[초기술강국 α 알파코리아] AI가 세포 관리, 로봇이 시료 운송 … 삼성...",
-     "link": "https://www.mk.co.kr/article/12247213",
-     "t": "2026-12-31T17:15:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "규제에 묶인 ‘드론 철가방’…비용에 막힌 ‘로봇 기사님’ [규제를 넘...",
-     "link": "https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2026/12/31/20261231500179?wlog_tag3=naver",
-     "t": "2026-12-31T16:42:00+09:00",
+     "title": "춤추던 로봇, 새해엔 ‘실용성’ 승부",
+     "link": "https://www.seoul.co.kr/news/economy/industry/2027/01/01/20270101030001?wlog_tag3=naver",
+     "t": "2027-01-01T05:06:00+09:00",
      "by": "seoul.co.kr"
+    },
+    {
+     "title": "규제에 묶인 ‘드론 철가방’… 비용에 막힌 ‘로봇 기사님’ [2027 신년...",
+     "link": "https://www.seoul.co.kr/news/plan/BeyondRegulation-FutureAI/2027/01/01/20270101004004?wlog_tag3=naver",
+     "t": "2027-01-01T05:03:00+09:00",
+     "by": "seoul.co.kr"
+    },
+    {
+     "title": "반도체發 투자 여력, 피지컬 AI·로봇에 집중 투입해야",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01433366648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2027-01-01T05:03:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "[한국경제, NEXT 20] 자동차 는 로봇으로, 조선은 AI로…제조업의 경계가...",
+     "link": "https://www.ajunews.com/view/20261221110451719",
+     "t": "2027-01-01T05:02:00+09:00",
+     "by": "ajunews.com"
+    },
+    {
+     "title": "[한국경제, NEXT 20] 2047년, 우리가 살아갈 세상…AI가 가르치고 로봇이...",
+     "link": "https://www.ajunews.com/view/20261230110907640",
+     "t": "2027-01-01T05:02:00+09:00",
+     "by": "ajunews.com"
     }
    ]
   },
@@ -214,6 +178,42 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=02735526645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-31T13:14:00+09:00",
      "by": "edaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "장기수 천안시장",
+   "count": 8,
+   "items": [
+    {
+     "title": "<신년사> 장기수 천안시장",
+     "link": "http://www.breaknews.com/1266152",
+     "t": "2027-01-01T02:26:00+09:00",
+     "by": "breaknews.com"
+    },
+    {
+     "title": "[신년사] 장기수 천안시장 \"도시의 변화가 시민의 행복으로 이어지는 천...",
+     "link": "https://www.newstnt.com/news/articleView.html?idxno=736618",
+     "t": "2027-01-01T00:08:00+09:00",
+     "by": "newstnt.com"
+    },
+    {
+     "title": "[2027 신년사] 장기수 천안시장, 미래 성장과 시민 행복을 향한 새로운 ...",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1327973",
+     "t": "2026-12-31T14:16:00+09:00",
+     "by": "jeonmae.co.kr"
+    },
+    {
+     "title": "[신년사] 장기수 천안시장 \"성장·행복·변화로 천안대전환…미래 10년 ...",
+     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=458651",
+     "t": "2026-12-31T14:00:00+09:00",
+     "by": "goodmorningcc.com"
+    },
+    {
+     "title": "[신년사] 장기수 천안시장 \"천안의 다음 10년, 그리고 다음 세대의 삶을...",
+     "link": "https://www.pressian.com/pages/articles/2026123111462533547?utm_source=naver&utm_medium=search",
+     "t": "2026-12-31T13:49:00+09:00",
+     "by": "pressian.com"
     }
    ]
   }

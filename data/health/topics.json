@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T17:08:47.521163+09:00",
+ "updated": "2026-12-31T18:11:02.138730+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 46,
+   "count": 44,
    "angles": [
     "먹는 법",
     "에 좋은",
@@ -46,12 +46,18 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 38,
+   "count": 39,
    "angles": [
     "효능",
     "부작용"
    ],
    "items": [
+    {
+     "title": "투어스 지훈, 독감 여파로 'MBC 가요대제전' 생방송 불참 [공식]",
+     "link": "https://www.starnewskorea.com/music/2026/12/31/2026123117092817274",
+     "t": "2026-12-31T17:26:00+09:00",
+     "by": "starnewskorea.com"
+    },
     {
      "title": "투어스 지훈, A형 독감 여파로 결국 '2026 MBC 가요대제전' 불참",
      "link": "https://www.news1.kr/entertain/celebrity-topic/6404830",
@@ -75,12 +81,6 @@
      "link": "http://www.celuvmedia.com/article.php?aid=1798700463533594007",
      "t": "2026-12-31T16:20:00+09:00",
      "by": "celuvmedia.com"
-    },
-    {
-     "title": "독감 도 코로나도 아닌데 아프다?… 美 뒤덮은 '미스터리 바이러스'의 실...",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004564",
-     "t": "2026-12-31T16:16:00+09:00",
-     "by": "it.chosun.com"
     }
    ]
   },
@@ -166,6 +166,46 @@
      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029995",
      "t": "2026-12-30T14:46:00+09:00",
      "by": "nbntv.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 13,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "“잠 잘 못 자는 사람, 근력 운동 해라” 수면 전문의 추천 동작 3가지",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801778.html",
+     "t": "2026-12-31T18:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "올썸, 잠옷 소재와 침실 온도에 따른 수면 연구 결과 소개",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=891168",
+     "t": "2026-12-31T17:50:00+09:00",
+     "by": "gokorea.kr"
+    },
+    {
+     "title": "대원헬스, 수면 건기식 제품군 확대…올리브영서 소비자 접점 강화",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065601894534947",
+     "t": "2026-12-31T17:34:00+09:00",
+     "by": "megaeconomy.co.kr"
+    },
+    {
+     "title": "대원제약, 수면 건기식 ‘꿀잠젤리’ 출시…올리브영 단독 기획세트",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03119286645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-31T15:20:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "대원제약 대원헬스, 자두 맛 '꿀잠젤리' 출시…수면 제품군 확대",
+     "link": "https://www.news1.kr/bio/pharmaceutical-bio/6404455",
+     "t": "2026-12-31T14:00:00+09:00",
+     "by": "news1.kr"
     }
    ]
   },
@@ -287,46 +327,6 @@
      "link": "https://www.segye.com/newsView/20261230512399?OutUrl=naver",
      "t": "2026-12-30T21:02:00+09:00",
      "by": "segye.com"
-    }
-   ]
-  },
-  {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 10,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "대원제약, 수면 건기식 ‘꿀잠젤리’ 출시…올리브영 단독 기획세트",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03119286645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-31T15:20:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "대원제약 대원헬스, 자두 맛 '꿀잠젤리' 출시…수면 제품군 확대",
-     "link": "https://www.news1.kr/bio/pharmaceutical-bio/6404455",
-     "t": "2026-12-31T14:00:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "대원제약, 수면 건강기능식품 라인업 확대…'꿀잠젤리' 출시",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634523",
-     "t": "2026-12-31T13:56:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "대원제약, '꿀잠젤리' 출시…올리브영서 수면 건강 제품군 확대",
-     "link": "https://www.press9.kr/news/articleView.html?idxno=91291",
-     "t": "2026-12-31T10:56:00+09:00",
-     "by": "press9.kr"
-    },
-    {
-     "title": "대원제약, 수면 건기식 제형 다변화...꿀잠샷 이어 꿀잠젤리 출시",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143550",
-     "t": "2026-12-31T10:48:00+09:00",
-     "by": "e-science.co.kr"
     }
    ]
   },
@@ -651,67 +651,6 @@
    ]
   },
   {
-   "name": "유방암",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "효능",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "HER2 넘어 TROP2로…유방암 ADC 치료 대상 넓어진다",
-     "link": "https://view.asiae.co.kr/article/2026123107460288582",
-     "t": "2026-12-31T09:59:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "일반 카메라로 유방암 생존자 재활 효과 확인…움직임의 질까지 평가한...",
-     "link": "https://www.ikunkang.com/news/articleView.html?idxno=52106",
-     "t": "2026-12-31T07:10:00+09:00",
-     "by": "ikunkang.com"
-    },
-    {
-     "title": "일반 카메라로 유방암 재활 효과 잡았다",
-     "link": "https://www.news1.kr/bio/welfare-medical/6403623",
-     "t": "2026-12-30T17:53:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "유방암 치료 후 '심장 건강 '도 살펴야… 심혈관질환 위험 예측보다 높아",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72034",
-     "t": "2026-12-28T18:00:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "\"한 번에 걷기\" vs \"나눠 걷기\"… 혈당 잡는 승자는?",
-     "link": "https://zdnet.co.kr/view/?no=20261230232405",
-     "t": "2026-12-31T10:00:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "부여 원도심 석탑로, 백제문화제 연계 ' 걷기 좋은 거리로'",
-     "link": "https://www.jbnews.com/news/articleView.html?idxno=1519130",
-     "t": "2026-12-30T11:42:00+09:00",
-     "by": "jbnews.com"
-    },
-    {
-     "title": "빠르게 걷기 vs 오래 걷기… 만성질환 막는 데 더 좋은 것은?",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/28/2026122802389.html",
-     "t": "2026-12-28T18:01:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 3,
@@ -736,6 +675,34 @@
      "link": "https://www.youthdaily.co.kr/news/article.html?no=231757",
      "t": "2026-12-29T09:42:00+09:00",
      "by": "youthdaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "HER2 넘어 TROP2로…유방암 ADC 치료 대상 넓어진다",
+     "link": "https://view.asiae.co.kr/article/2026123107460288582",
+     "t": "2026-12-31T09:59:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "일반 카메라로 유방암 생존자 재활 효과 확인…움직임의 질까지 평가한...",
+     "link": "https://www.ikunkang.com/news/articleView.html?idxno=52106",
+     "t": "2026-12-31T07:10:00+09:00",
+     "by": "ikunkang.com"
+    },
+    {
+     "title": "일반 카메라로 유방암 재활 효과 잡았다",
+     "link": "https://www.news1.kr/bio/welfare-medical/6403623",
+     "t": "2026-12-30T17:53:00+09:00",
+     "by": "news1.kr"
     }
    ]
   },
@@ -811,6 +778,26 @@
      "link": "https://edu.donga.com/news/articleView.html?idxno=114725",
      "t": "2026-12-30T13:46:00+09:00",
      "by": "edu.donga.com"
+    }
+   ]
+  },
+  {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "\"한 번에 걷기\" vs \"나눠 걷기\"… 혈당 잡는 승자는?",
+     "link": "https://zdnet.co.kr/view/?no=20261230232405",
+     "t": "2026-12-31T10:00:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "부여 원도심 석탑로, 백제문화제 연계 ' 걷기 좋은 거리로'",
+     "link": "https://www.jbnews.com/news/articleView.html?idxno=1519130",
+     "t": "2026-12-30T11:42:00+09:00",
+     "by": "jbnews.com"
     }
    ]
   },

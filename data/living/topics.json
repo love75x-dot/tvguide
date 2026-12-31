@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:08:47.521163+09:00",
+ "updated": "2026-12-31T18:11:02.138730+09:00",
  "topics": [
   {
    "name": "난방",
@@ -46,9 +46,15 @@
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 35,
+   "count": 36,
    "angles": [],
    "items": [
+    {
+     "title": "동아대 태권도학과 스승·제자 30여 명, 취약계층 위한 김장 나눔",
+     "link": "https://news.unn.net/news/articleView.html?idxno=603523",
+     "t": "2026-12-31T17:44:00+09:00",
+     "by": "unn.net"
+    },
     {
      "title": "도농상생국민운동본부, 김장 김치로 따뜻한 연말 나눔 실천",
      "link": "https://www.nongmin.com/article/20261231500352",
@@ -72,12 +78,6 @@
      "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215536",
      "t": "2026-12-31T11:34:00+09:00",
      "by": "100ssd.co.kr"
-    },
-    {
-     "title": "성금 70억원에 김장 1만포기…롯데의 따뜻한 연말",
-     "link": "https://www.mk.co.kr/article/12246781",
-     "t": "2026-12-31T11:04:00+09:00",
-     "by": "mk.co.kr"
     }
    ]
   },
@@ -610,6 +610,22 @@
      "link": "https://www.chosun.com/economy/tech_it/2026/12/29/VDBR75CILNBV3BWU27WG22XUOU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "t": "2026-12-29T00:34:00+09:00",
      "by": "chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "냄비",
+   "kind": "주방·생활용품",
+   "count": 1,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[위키 꿀팁 ] '실리콘 주걱' 눕혀 냄비 테두리 훑어 보세요…솔 없이 끝납...",
+     "link": "https://www.wikitree.co.kr/articles/1188104",
+     "t": "2026-12-31T17:12:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },

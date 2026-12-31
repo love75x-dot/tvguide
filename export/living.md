@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-31 17:08 (한국 시간)
+갱신: 2026-12-31 18:11 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 68건) · 많이 다룬 방향: 주의, 절약, 방법
-- **김장** (계절 살림, 기사 35건)
+- **김장** (계절 살림, 기사 36건)
 - **전기요금** (생활비·절약, 기사 27건) · 많이 다룬 방향: 절약, 주의
 - **관리비** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약
 - **페인트** (인테리어·가구, 기사 12건)
@@ -30,9 +30,15 @@
 - **러그** (가구·인테리어) 클릭 ▲7% · 블로그 후기 392820
 
 ## 대형마트소식
-- 할인행사: 블프, 십일절
+- 할인행사: 십일절, 블프, 넾다세일
 
 ## 최근 리빙 소식
+- ‘60년 명가’ 한국가구, 본업 적자 눈덩이…식품 의존 심화 (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202612310076
+- 동아대 태권도학과 스승·제자 30여 명, 취약계층 위한 김장 나눔 (unn.net) https://news.unn.net/news/articleView.html?idxno=603523
+- 집콕 트라우마 탈출, 뇌기억 수정과 예측 불일치에 있다 (tfmedia.co.kr) https://www.tfmedia.co.kr/news/article.html?no=210255
+- "가구당 1450만원 쏜다"…美 데이터센터 주민 반발에 현금 공세도 (mt.co.kr) https://www.mt.co.kr/world/2026/12/31/2026123116184860431
+- [위키 꿀팁 ] '실리콘 주걱' 눕혀 냄비 테두리 훑어 보세요…솔 없이 끝납... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188104
+- 신인상 휩쓴 서수빈, 뮤지컬 무대로...명작 ' 빨래 ' 33차 프로덕션 새 얼... (nc.press) https://www.nc.press/news/articleView.html?idxno=634354
 - 난방 한 방, 이불 아래가 축축하다면…매트리스 통풍부터 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434565
 - 피싱사기 조직 범죄수익 은닉…'자금 세탁 책' 베트남인 실형 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6629826?utm_source=naver&utm_medium=article&utm_campaign=20261231165741
 - NH농협은행, 겨울철 취약계층 식생활 부담 덜어준다 (popcornnews.net) http://www.popcornnews.net/news/articleView.html?idxno=146131
@@ -47,9 +53,3 @@
 - 어항 유휴공간에 재생에너지 설치 추진…주민참여·수익환원 지원 (energydaily.co.kr) https://www.energydaily.co.kr/news/articleView.html?idxno=206754
 - 홈플러스, 1월 전 매장 '셧다운' 예고… 입점업체에 철수 통보 (imaeil.com) https://www.imaeil.com/page/view/2026123115211516494
 - KT, '이음큐브' KTX 예매·결제 지원...생활밀착형 서비스 확대 (ftoday.co.kr) http://www.ftoday.co.kr/news/articleView.html?idxno=373280
-- 경기도, 공동주택관리 감사 사례집 발간… 관리비 부당 집행·위법행위 ... (newstnt.com) https://www.newstnt.com/news/articleView.html?idxno=736604
-- 국세청 `26년 마지막 과장급 인사 단행…부이사관 인사 6명 포함 총 134명 (sejungilbo.com) https://www.sejungilbo.com/news/articleView.html?idxno=61820
-- 드론 없애려 쿠바 때렸다던 트럼프, 주방용품 공장 공격?…CIA "드론, 美... (pressian.com) https://www.pressian.com/pages/articles/2026123111595640875?utm_source=naver&utm_medium=search
-- [똑똑한유통] 스타벅스 누룽지 라떼 전국 출시, 아워홈 차승원 제육볶음... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261231026140112
-- 한준호, 연말연시 대설·한파·인파 밀집에 "총력 대응" (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=399359
-- [똑똑한소비] 쿠팡, 이마트, CU, 롯데홈쇼핑, 신세계면세점, 쇼피, 이케... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261231025150088

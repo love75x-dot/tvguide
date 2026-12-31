@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2026-12-31 17:08 (한국 시간)
+갱신: 2026-12-31 18:11 (한국 시간)
 ## 최근 방송·유튜브 레시피 기사
 - 배우 차승원의 '1등 레시피 ' 우리집 식탁으로 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=309846
 - 송혜교·공유 '천천히 강렬하게' 시청경험률 35%…'흑백 요리 사3' 기대감... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16314885

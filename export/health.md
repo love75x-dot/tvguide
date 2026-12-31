@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2026-12-31 23:08 (한국 시간)
+갱신: 2027-01-01 00:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 44건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용, 효능
 - **독감** (질환·증상, 기사 40건) · 많이 다룬 방향: 효능, 부작용
@@ -18,6 +18,14 @@
 - **염증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- [날씨] 수도권, 체감온도 영하 20℃ 강추위· · ·한랭 질환 주의보 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3798307
+- 송미령 농림축산식품부장관 (livesnews.com) https://www.livesnews.com/news/article.html?no=67704
+- [신년사] 건강보험심사평가원 홍승권 원장 (dailypharm.com) https://www.dailypharm.com/user/news/346279?REFERER=NP
+- [신년사] 송미령 농식품장관 "'무엇이 달라졌는가'에 답하는 한 해로" (imaeil.com) https://www.imaeil.com/page/view/2026123114550075789
+- [신년사] 송미령 농림축산식품부 장관 "변화의 씨앗에서 풍성한 결실로... (foodnews.co.kr) http://www.foodnews.co.kr/news/articleView.html?idxno=121663
+- 기미부터 만성노화까지... 새해 더마 화장품 경쟁 '후끈' [최기자의 화장... (meconomynews.com) https://www.meconomynews.com/news/articleView.html?idxno=205396
+- 새해 운동 의욕이 근육 손상 부른다… '횡문근융해증' 유발할 수도 (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217760
+- 새해 전립선 위해 쏘팔메토 매일 먹었다면 이미 늦었다…27개 연구 가 뒤... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856595
 - 유산소·근력운동 모두 하는 사람, 주관적 업무능력 높아 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103267
 - 스마트워치 수면 측정 정확할까? 애플워치 등 8종 비교해보니 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72212
 - 심뇌혈관·당뇨 사망 줄었는데 알츠하이머 사망은 증가··· 인지건강 관... (khan.co.kr) https://www.khan.co.kr/article/202612312115001
@@ -40,11 +48,3 @@
 - 전주서원시니어클럽 '구강건강관리 프로젝트' 진행 (hyunbulnews.com) https://www.hyunbulnews.com/news/articleView.html?idxno=507217
 - 교원그룹, 지역아동센터 아동에 2800만원 상당 건강기능식품 기부 (breaknews.com) http://www.breaknews.com/1266067
 - 투어스 지훈, A형 독감 에 ‘2026 가요대제전’ 생방송도 불참..“안정 필... (osen.co.kr) http://www.osen.co.kr/article/G1112930592
-- 새해맞이 운동 계획, 의욕 앞서다 근육까지 녹는다? (kmedinfo.co.kr) http://www.kmedinfo.co.kr/news/articleView.html?idxno=99875
-- 내년에 새 사람 되려면, 무기력증엔 의외로 ‘이 영양제’가 큰 도움이... (gqkorea.co.kr) https://www.gqkorea.co.kr/2026/12/31/%eb%82%b4%eb%85%84%ec%97%90-%ec%83%88-%ec%82%ac%eb%9e%8c-%eb%90%98%eb%a0%a4%eb%a9%b4-%eb%ac%b4%ea%b8%b0%eb%a0%a5%ec%a6%9d%ec%97%94-%ec%9d%98%ec%99%b8%eb%a1%9c-%ec%9d%b4-%ec%98%81%ec%96%91%ec%a0%9c/?utm_source=naver&utm_medium=partnership
-- 나주시, 전국 규모 체육대회·전지훈련으로 지역경제 80억원 효과 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519792
-- “잠 잘 못 자는 사람, 근력 운동 해라” 수면 전문의 추천 동작 3가지 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801778.html
-- "너무 많이 먹으면 안 돼요" 새해 식단 계획에 참고하면 좋은 영양 정보... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72184
-- 분당서울대병원 김광일 교수, EBS '명의'서 가속노화의 원인 분석…혈관... (lecturernews.com) https://www.lecturernews.com/news/articleView.html?idxno=216131
-- 롯데홈쇼핑, 새해 '양손가득 쇼핑' 특집전…순금· 건강 ·K-굿즈 선봬 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=908852
-- 올썸, 잠옷 소재와 침실 온도에 따른 수면 연구 결과 소개 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=891168

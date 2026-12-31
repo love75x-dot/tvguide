@@ -1,8 +1,8 @@
 # 오늘의 글감 · 스포츠
-갱신: 2027-01-01 02:08 (한국 시간)
+갱신: 2027-01-01 03:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 132건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
-- **손흥민** (축구, 기사 27건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
+- **손흥민** (축구, 기사 28건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
 - **김민재** (축구, 기사 21건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **안세영** (기타 종목, 기사 20건)
 - **KLPGA** (골프, 기사 17건) · 많이 다룬 방향: 경기 결과, 이적·계약
@@ -44,6 +44,10 @@
    - 해외 진출 고민한 김진규, 전북에 남는다…재계약 합의 https://www.yna.co.kr/view/AKR20261231166900007?input=1195m
 
 ## 최근 24시간 스포츠 소식
+- 韓 축구 날벼락! 드디어 첫 골 넣었는데, 이대로 16호 프리미어 리거 가... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701883
+- 미쳤다! 'EPL 레전드 손흥민 ' 데포처럼 '토트넘 복귀' 깜짝 오피셜 뜰까... (sportschosun.com) https://www.sportschosun.com/football/2026-12-31/202701010100002270013701
+- [오피셜] 전격 은퇴 '공식발표'…日 프로야구 최초 기록 세웠는데→'육... (xportsnews.com) https://www.xportsnews.com/article/2233957
+- 日 축구사 최초 역사 임박! 유럽 1부리그 감독 탄생한다…모리야스 전 ... (xportsnews.com) https://www.xportsnews.com/article/2234302
 - 정승원, 공식 입장문 게재 "26년 11월 26일, 구단 사무실에서 계약 해지... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553830703
 - [오피셜] 이강인 과 ATM, 리그 2위 탈환할 절호의 기회!...'레알 수문장'... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701882
 - '73승 2패' 안세영 독주 끝낼 기회 왔다? 中 벌써부터 기대 가득...20년 ... (osen.co.kr) http://www.osen.co.kr/article/G1112930952
@@ -70,7 +74,3 @@
 - 신년특집〉하나 된 전남광주, e스포츠 로 관광산업 판 키울까 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000101034
 - '금메달리스트의 과감한 일탈' 육상 여신, 가슴만 겨우 가린 파격 패션... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027830
 - ' 농구 영신 첫 트리플더블' 토마스 23점·14R·10A…정관장, 삼성 100-64 대... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856608
-- [신년기획] '308억 대박' 구자욱-'MLB 도전' 곽빈, KBO리그 주목할 한국... (xportsnews.com) https://www.xportsnews.com/article/2234080
-- 日미녀 배구스타, 연말 인사에서도 미모 폭발…伊리그에서 글로벌 팬심... (sportschosun.com) https://www.sportschosun.com/volleyball/2026-12-31/202701010100002140013690
-- 정승원, FC서울과 이미 계약 해지 "사실관계 바로잡고자 입장문 발표...... (goal.com) https://www.goal.com/kr/뉴스/a/bltcc69a65ed1ce6654
-- 이용수 대한축구협회장 직무대행 신년사 "차기 회장 선거, 신속·공정하... (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=900442

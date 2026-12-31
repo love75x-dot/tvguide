@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:08:49.443543+09:00",
+ "updated": "2027-01-01T03:08:36.788782+09:00",
  "all": [
   {
    "name": "개인정보 유출",
@@ -39,7 +39,7 @@
   },
   {
    "name": "보안",
-   "count": 36,
+   "count": 34,
    "items": [
     {
      "title": "' 보안 부실 은폐' 혐의 선관위 직원 2명 구속영장 기각",
@@ -111,8 +111,20 @@
   },
   {
    "name": "해킹",
-   "count": 23,
+   "count": 25,
    "items": [
+    {
+     "title": "AI 에이전트의 계약 공격 1회 비용 1.22달러…해킹 건수가 2.7배로 뛰었다",
+     "link": "https://www.wikitree.co.kr/articles/1188177",
+     "t": "2027-01-01T03:10:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "네덜란드 은행들도 해킹 우려에 비상…서비스 제한 잇따라",
+     "link": "https://www.yna.co.kr/view/AKR20270101004300098?input=1195m",
+     "t": "2027-01-01T02:57:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "세계 덮친 ‘AI 둠스데이’ 공포… 해킹 불안에 “현금-식량 챙기자”",
      "link": "https://www.donga.com/news/It/article/all/20270101/135300913/2",
@@ -130,18 +142,6 @@
      "link": "https://www.kmib.co.kr/article/20261231501761",
      "t": "2027-01-01T00:28:00+09:00",
      "by": "kmib.co.kr"
-    },
-    {
-     "title": "hy·KFC 잇단 해킹 …급여·근로계약 정보 까지 유출",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2125351",
-     "t": "2026-12-31T21:02:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "볼보자동차코리아 DMS 해킹 당해…고객 이름·전화번호·생년월일 등 유...",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=221849",
-     "t": "2026-12-31T20:58:00+09:00",
-     "by": "srtimes.kr"
     }
    ]
   },
@@ -156,6 +156,12 @@
      "by": "fnnews.com"
     },
     {
+     "title": "[2027 신년사] 배경훈 부총리 \"프론티어 AI 개발·피지컬 AI 국산화 본격...",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004630",
+     "t": "2027-01-01T00:02:00+09:00",
+     "by": "it.chosun.com"
+    },
+    {
      "title": "배경훈 부총리 \" AI 강국 굳힌다…프론티어 AI 개발 착수”",
      "link": "https://zdnet.co.kr/view/?no=20261231182209",
      "t": "2027-01-01T00:02:00+09:00",
@@ -168,12 +174,6 @@
      "by": "mtn.co.kr"
     },
     {
-     "title": "[2027 신년사] 배경훈 부총리 \"프론티어 AI 개발·피지컬 AI 국산화 본격...",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004630",
-     "t": "2027-01-01T00:02:00+09:00",
-     "by": "it.chosun.com"
-    },
-    {
      "title": "배경훈 부총리 “피지컬 AI 세계 1강 도전…올해 프론티어 AI 개발도 본...",
      "link": "https://www.mk.co.kr/article/12247121",
      "t": "2027-01-01T00:01:00+09:00",
@@ -183,8 +183,14 @@
   },
   {
    "name": "반도체",
-   "count": 18,
+   "count": 19,
    "items": [
+    {
+     "title": "[2027 신년기획] 한국경제 4% 성장 도전… 반도체 쏠림 심화",
+     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=671091",
+     "t": "2027-01-01T02:56:00+09:00",
+     "by": "kfenews.co.kr"
+    },
     {
      "title": "발목잡힌 中공장 장비 반입, 속 타는 K 반도체",
      "link": "https://www.donga.com/news/Economy/article/all/20261231/135300094/2",
@@ -208,12 +214,6 @@
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634591",
      "t": "2026-12-31T19:46:00+09:00",
      "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "삼전닉스 中 공장, 美 반도체 장비 반입 허가 연내 갱신 불투명",
-     "link": "https://www.mt.co.kr/industry/2026/12/31/2026123118030774978",
-     "t": "2026-12-31T19:04:00+09:00",
-     "by": "mt.co.kr"
     }
    ]
   }

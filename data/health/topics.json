@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T11:08:35.432566+09:00",
+ "updated": "2026-12-31T12:10:42.154552+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 61,
+   "count": 59,
    "angles": [
     "에 좋은",
     "먹는 법",
@@ -87,7 +87,7 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 20,
+   "count": 19,
    "angles": [
     "먹는 법",
     "부작용",
@@ -543,6 +543,12 @@
    ],
    "items": [
     {
+     "title": "\"우리 집안 암, 우연일까 유전일까\"...난소암, 대장암 확인해야 [헬스체...",
+     "link": "https://www.fnnews.com/news/202612311105507920",
+     "t": "2026-12-31T11:18:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
      "title": "수술 어렵다는 말에 막막한 ‘대장암 간 전이’⋯무턱대고 절망할 필요...",
      "link": "https://kormedi.com/?p=2934092",
      "t": "2026-12-31T07:02:00+09:00",
@@ -565,12 +571,6 @@
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000100329",
      "t": "2026-12-29T13:54:00+09:00",
      "by": "jnilbo.com"
-    },
-    {
-     "title": "대장내시경 안 해도 되나…대변 검사로 대장암 90% 찾아냈다",
-     "link": "https://zdnet.co.kr/view/?no=20261228110912",
-     "t": "2026-12-28T11:20:00+09:00",
-     "by": "zdnet.co.kr"
     }
    ]
   },
@@ -723,40 +723,6 @@
    ]
   },
   {
-   "name": "대상포진",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "2027년부터 대상포진 무료 예방 접종 '60세 이상' 확대",
-     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=880381",
-     "t": "2026-12-29T13:52:00+09:00",
-     "by": "dynews.co.kr"
-    },
-    {
-     "title": "시흥시, 65세 이상 취약계층 대상포진 무료 예방 접종 지원",
-     "link": "https://siminilbo.co.kr/news/newsview.php?ncode=1160260402727077",
-     "t": "2026-12-28T16:40:00+09:00",
-     "by": "siminilbo.co.kr"
-    },
-    {
-     "title": "강북구, 내년부터 65세 이상 구민에 대상포진 예방 접종비 지원",
-     "link": "https://www.cnbizm.com/news/articleView.html?idxno=326134",
-     "t": "2026-12-28T11:52:00+09:00",
-     "by": "cnbizm.com"
-    },
-    {
-     "title": "[서울&] 강북구, 내년부터 65세 이상 전 구민에 대상포진 예방 접종 지원...",
-     "link": "http://www.seouland.com/arti/society/society_general/25230.html",
-     "t": "2026-12-28T11:38:00+09:00",
-     "by": "seouland.com"
-    }
-   ]
-  },
-  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 4,
@@ -862,6 +828,28 @@
      "link": "https://edu.donga.com/news/articleView.html?idxno=114725",
      "t": "2026-12-30T13:46:00+09:00",
      "by": "edu.donga.com"
+    }
+   ]
+  },
+  {
+   "name": "대상포진",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "2027년부터 대상포진 무료 예방 접종 '60세 이상' 확대",
+     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=880381",
+     "t": "2026-12-29T13:52:00+09:00",
+     "by": "dynews.co.kr"
+    },
+    {
+     "title": "시흥시, 65세 이상 취약계층 대상포진 무료 예방 접종 지원",
+     "link": "https://siminilbo.co.kr/news/newsview.php?ncode=1160260402727077",
+     "t": "2026-12-28T16:40:00+09:00",
+     "by": "siminilbo.co.kr"
     }
    ]
   },

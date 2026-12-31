@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-31T11:08:35.432566+09:00",
+ "updated": "2026-12-31T12:10:42.154552+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 71,
+   "count": 70,
    "angles": [
     "주의",
     "절약",
     "방법"
    ],
    "items": [
+    {
+     "title": "서민 난방 부담 던다..SK가스·E1, 1월 LPG 가격 동결",
+     "link": "https://kpenews.com/View.aspx?No=4381703",
+     "t": "2026-12-31T12:08:00+09:00",
+     "by": "kpenews.com"
+    },
+    {
+     "title": "영종구, 도시가스 미공급 가구에 겨울 난방 비 30만 원 지원",
+     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=727314",
+     "t": "2026-12-31T11:20:00+09:00",
+     "by": "newstown.co.kr"
+    },
     {
      "title": "제천농협, 경로당 난방 비 5,370만원 전달",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3797556",
@@ -28,27 +40,21 @@
      "link": "https://www.ytn.co.kr/_ln/0115_202612310926137370",
      "t": "2026-12-31T09:26:00+09:00",
      "by": "ytn.co.kr"
-    },
-    {
-     "title": "[2027 전망] 가정용 히트펌프 인증 신설… 난방 전기화 속도",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=434134",
-     "t": "2026-12-31T03:50:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "야외 토끼, 겨울철 난방 방 출입 반복은 피해야",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=433991",
-     "t": "2026-12-30T23:00:00+09:00",
-     "by": "vegannews.co.kr"
     }
    ]
   },
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 36,
+   "count": 37,
    "angles": [],
    "items": [
+    {
+     "title": "대한노인회 충북 진천군지회 노인봉사단, 김장 김치 후원받아 독거노인...",
+     "link": "https://www.100ssd.co.kr/news/articleView.html?idxno=215536",
+     "t": "2026-12-31T11:34:00+09:00",
+     "by": "100ssd.co.kr"
+    },
     {
      "title": "성금 70억원에 김장 1만포기…롯데의 따뜻한 연말",
      "link": "https://www.mk.co.kr/article/12246781",
@@ -72,12 +78,6 @@
      "link": "https://www.fnnews.com/news/202612310615430510",
      "t": "2026-12-31T06:43:00+09:00",
      "by": "fnnews.com"
-    },
-    {
-     "title": "[문화와 삶] 김장 머스트 고 온",
-     "link": "https://www.khan.co.kr/article/202612302011015",
-     "t": "2026-12-30T20:11:00+09:00",
-     "by": "khan.co.kr"
     }
    ]
   },
@@ -322,11 +322,17 @@
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 5,
+   "count": 6,
    "angles": [
     "주의"
    ],
    "items": [
+    {
+     "title": "부천시, 수도계량기 동파 예방 대책 가동…24시간 대응체계 운영",
+     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=727294",
+     "t": "2026-12-31T11:12:00+09:00",
+     "by": "newstown.co.kr"
+    },
     {
      "title": "[오늘(31일) 날씨] 올해 마지막 퇴근길 '눈' 온다… 동파 대비 필요",
      "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1735499",
@@ -350,12 +356,6 @@
      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509608",
      "t": "2026-12-29T15:45:00+09:00",
      "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "\"계량기함에 헌 옷 채우세요\"…강릉시, 수도시설 동파 예방 총력",
-     "link": "https://www.news1.kr/local/kangwon/6401265",
-     "t": "2026-12-29T09:52:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },
@@ -398,36 +398,34 @@
    ]
   },
   {
-   "name": "정리",
-   "kind": "정리·수납",
+   "name": "난방비",
+   "kind": "생활비·절약",
    "count": 4,
-   "angles": [
-    "방법"
-   ],
+   "angles": [],
    "items": [
     {
-     "title": "[위키 꿀팁 ] '헌 달력' 접어 보세요…연말정산 영수증 정리 함 안 사도 됩...",
-     "link": "https://www.wikitree.co.kr/articles/1187808",
-     "t": "2026-12-30T19:10:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "AI로 난방수요 예측..아파트 난방비 10% 줄였다",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2125304",
+     "t": "2026-12-31T11:26:00+09:00",
+     "by": "4th.kr"
     },
     {
-     "title": "[위키 꿀팁 ] '감자' 싹 도려내는 법과 보관 방법, 버려야 하는 상태 정리",
-     "link": "https://www.wikitree.co.kr/articles/1187129",
-     "t": "2026-12-29T00:40:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "LH, AI로 아파트 난방비 잡는다… 실증 결과 평균 10.4% 절감",
+     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160708",
+     "t": "2026-12-31T11:18:00+09:00",
+     "by": "koreaittimes.com"
     },
     {
-     "title": "\"문 열니 트럭 4대 짐이 가득\"… 감동클리닝, '경매폐기물 정리 ' 출시",
-     "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93469",
-     "t": "2026-12-28T22:16:00+09:00",
-     "by": "woodkorea.co.kr"
+     "title": "AI가 난방비 10% 줄였다…LH, 내년 신축 아파트로 확대",
+     "link": "https://www.fntimes.com/html/view.php?ud=202612311023345961048b718333_18",
+     "t": "2026-12-31T10:28:00+09:00",
+     "by": "fntimes.com"
     },
     {
-     "title": "철거몽, 폐업 사업장 집기류 매입부터 철거까지 통합 정리 서비스 제공",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076235",
-     "t": "2026-12-28T11:40:00+09:00",
-     "by": "ksilbo.co.kr"
+     "title": "[숏폼] 보일러 '외출 모드'가 난방비 폭탄 주범?",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=760928",
+     "t": "2026-12-28T14:34:00+09:00",
+     "by": "newsprime.co.kr"
     }
    ]
   },
@@ -515,6 +513,34 @@
    ]
   },
   {
+   "name": "정리",
+   "kind": "정리·수납",
+   "count": 3,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[위키 꿀팁 ] '헌 달력' 접어 보세요…연말정산 영수증 정리 함 안 사도 됩...",
+     "link": "https://www.wikitree.co.kr/articles/1187808",
+     "t": "2026-12-30T19:10:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[위키 꿀팁 ] '감자' 싹 도려내는 법과 보관 방법, 버려야 하는 상태 정리",
+     "link": "https://www.wikitree.co.kr/articles/1187129",
+     "t": "2026-12-29T00:40:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "\"문 열니 트럭 4대 짐이 가득\"… 감동클리닝, '경매폐기물 정리 ' 출시",
+     "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93469",
+     "t": "2026-12-28T22:16:00+09:00",
+     "by": "woodkorea.co.kr"
+    }
+   ]
+  },
+  {
    "name": "공기청정기",
    "kind": "계절 살림",
    "count": 2,
@@ -531,26 +557,6 @@
      "link": "https://www.chosun.com/economy/tech_it/2026/12/28/CGS6NG46XVBBRCMT25X4NJZRZ4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "t": "2026-12-28T17:03:00+09:00",
      "by": "chosun.com"
-    }
-   ]
-  },
-  {
-   "name": "난방비",
-   "kind": "생활비·절약",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "AI가 난방비 10% 줄였다…LH, 내년 신축 아파트로 확대",
-     "link": "https://www.fntimes.com/html/view.php?ud=202612311023345961048b718333_18",
-     "t": "2026-12-31T10:28:00+09:00",
-     "by": "fntimes.com"
-    },
-    {
-     "title": "[숏폼] 보일러 '외출 모드'가 난방비 폭탄 주범?",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=760928",
-     "t": "2026-12-28T14:34:00+09:00",
-     "by": "newsprime.co.kr"
     }
    ]
   },
@@ -602,20 +608,6 @@
      "link": "https://www.wikitree.co.kr/articles/1187377",
      "t": "2026-12-30T15:30:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "대청소",
-   "kind": "청소·세탁",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "아내의 대청소에 찬물 끼얹는 남편",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297664&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-     "t": "2026-12-28T11:21:00+09:00",
-     "by": "ohmynews.com"
     }
    ]
   },

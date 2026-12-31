@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2026-12-31 11:08 (한국 시간)
+갱신: 2026-12-31 12:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 173건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
-- **손흥민** (축구, 기사 46건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀, 이적·계약
+- **K리그** (축구, 기사 180건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
+- **손흥민** (축구, 기사 48건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **김민재** (축구, 기사 33건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
+- **이강인** (축구, 기사 32건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **이정현** (농구, 기사 32건) · 많이 다룬 방향: 대표팀, 경기 결과
-- **이강인** (축구, 기사 31건) · 많이 다룬 방향: 이적·계약, 대표팀
-- **KLPGA** (골프, 기사 27건) · 많이 다룬 방향: 경기 결과, 이적·계약
+- **KLPGA** (골프, 기사 29건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **신유빈** (기타 종목, 기사 27건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상
-- **김연경** (배구, 기사 24건) · 많이 다룬 방향: 대표팀
-- **KBL** (농구, 기사 19건) · 많이 다룬 방향: 경기 결과
-- **안세영** (기타 종목, 기사 17건)
+- **김연경** (배구, 기사 22건) · 많이 다룬 방향: 대표팀
+- **KBL** (농구, 기사 18건) · 많이 다룬 방향: 경기 결과
 - **V리그** (배구, 기사 16건) · 많이 다룬 방향: 경기 결과, 부상, 대표팀
-- **엄지성** (축구, 기사 14건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
+- **안세영** (기타 종목, 기사 16건)
+- **엄지성** (축구, 기사 13건) · 많이 다룬 방향: 대표팀, 경기 결과, 이적·계약
 - **KBO** (야구, 기사 12건) · 많이 다룬 방향: 이적·계약
 - **피겨** (기타 종목, 기사 12건)
-- **김도영** (야구, 기사 9건) · 많이 다룬 방향: 경기 결과
+- **쇼트트랙** (기타 종목, 기사 9건)
 
 ## 지금 스포츠 이슈
-1. **K리그** (언론사 38곳)
-   - K리그 1 부천, 유망주 골키퍼 홍진혁 영입 https://www.newsis.com/view/NISX20261231_0003930846
-   - FC안양 최장수 주장 이창용, K리그 1 무대서 재계약 https://www.topstarnews.net/news/articleView.html?idxno=16314882
-   - 이승우, 2년 연속 K리그 국내 연봉 킹… 17억6천만원 최고 대우 https://www.m-i.kr/news/articleView.html?idxno=2037216
+1. **K리그** (언론사 41곳)
+   - 2026년 K리그 , ‘이 팀’이 돈 제일 많이 썼다...연봉 1위는 이승우 https://www.mk.co.kr/article/12246824
+   - 강원FC, 올해 선수단 연봉 91억여 원 지출, K리그 9번째 https://www.mbceg.co.kr/post/143489
+   - '17억 6000만 원' 전북 이승우, K리그 연봉 킹 등극…외국인 1위는 대구... https://www.goal.com/kr/뉴스/a/blt9aead621310236e4
 2. **농구 영신** (언론사 16곳)
+   - 이디야커피, ' 농구 영신'서 팬들과 새해맞이… 스포츠 마케팅 접점 넓힌... https://www.ilyoseoul.co.kr/news/articleView.html?idxno=527301
    - 이디야커피, KBL 연말 특별경기 ' 농구 영신' 참여…스포츠 마케팅 확대 http://www.dailysmart.co.kr/news/articleView.html?idxno=134799
    - 이디야커피, KBL ' 농구 영신' 참여… 농구 팬들과 함께 새해맞이 https://www.nbntv.co.kr/news/articleView.html?idxno=4030036
-   - 이디야커피, KBL 연말 특별경기 ' 농구 영신' 참여 http://www.finomy.com/news/articleView.html?idxno=271621
-3. **한국전력** (언론사 24곳)
-   - [배구] 한국전력, OK저축은행 제압하고 4연승 질주 https://www.newscj.com/news/articleView.html?idxno=3462268
-   - IBK기업은행, 정관장 꺾고 2연패 탈출…한국전력은 4연승 선두 수성 https://www.m-i.kr/news/articleView.html?idxno=2037142
-   - [게임노트] '26점 쇼 타임' 한국전력, OK저축은행에 3-0 완승으로 4연승... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378749
-4. **기성용** (언론사 28곳)
+3. **기성용** (언론사 28곳)
+   - '포항과 작별' 기성용, 은퇴냐 현역이냐…향후 거취 관심 https://www.sidae.com/article/2026123110570258522
    - 기성용, 포항과 1년 6개월 만에 결별…현역 연장 여부 관심 https://www.etoday.co.kr/news/view/2667319
    - [공식발표] "축구 인생 마무리 될 것 같은데" 기성용, 포항과 작별…은... http://www.osen.co.kr/article/G1112930384
-   - 기성용, K리그 1 포항과 결별…거취 관심 https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190081.html
-5. **구단** (언론사 16곳)
-   - ‘구단 최장수 주장’ 이창용, 안양과 재계약⋯6년째 동행 https://www.etoday.co.kr/news/view/2667340
-   - 구단 정체성 담은 시즌 유니폼부터 스페셜 유니폼까지… 충북청주 FC, 글... https://www.besteleven.com/news/articleView.html?idxno=315368
-   - 시즌중 계약 해지 해놓고… 잔여 연봉 안주는 구단[현장에서] https://www.munhwa.com/article/11642511?ref=naver
-6. **축구** (언론사 15곳)
-   - 韓 축구 미래가 밝다! "엄지성? 월드클래스 같아" 스완지 감독의 극찬…... https://www.interfootball.co.kr/news/articleView.html?idxno=701843
-   - 국내 축구 연봉 1위는 이승우 17억…대전, 연봉 최다 지출 구단 https://www.hani.co.kr/arti/sports/soccer/1294468.html
-   - [공식발표] '안양 최장수 캡틴' 이창용 재계약, 6시즌째 동행 "내 축구 ... http://www.footballist.co.kr/news/articleView.html?idxno=218365
+4. **한국전력** (언론사 19곳)
+   - [현장 인터뷰] '속공 성공률 85.71%' 한국전력 MB 전진선..."영석스쿨 덕... https://www.newspim.com/news/view/20261231000392
+   - [배구] 한국전력, OK저축은행 제압하고 4연승 질주 https://www.newscj.com/news/articleView.html?idxno=3462268
+   - IBK기업은행, 정관장 꺾고 2연패 탈출…한국전력은 4연승 선두 수성 https://www.m-i.kr/news/articleView.html?idxno=2037142
+5. **축구** (언론사 17곳)
+   - 모레노 감독이 한국 축구 팬들에게 전한 새해 인사... "한 가족처럼 모... https://www.starnewskorea.com/sports/2026/12/31/2026123111130840477
+   - '이게 진짜 가성비 축구' 163억으로 우승한 서울, 91억으로 4위 오른 강... http://www.osen.co.kr/article/G1112930393
+   - [오피셜]'안양 역대 최장수 주장' 이창용, 재계약 체결..."내 축구 인생... https://www.sportschosun.com/football/2026-12-31/202612310100178350013343
+6. **스포츠** (언론사 15곳)
+   - 이디야커피, ' 농구 영신'서 팬들과 새해맞이… 스포츠 마케팅 접점 넓힌... https://www.ilyoseoul.co.kr/news/articleView.html?idxno=527301
+   - 이디야커피, KBL 연말 특별경기 ' 농구 영신' 참여…스포츠 마케팅 확대 http://www.dailysmart.co.kr/news/articleView.html?idxno=134799
+   - 딸이 AI에 폭행 피해 상담→요미우리 감독 사퇴…日 2026 연예·스포츠 ... https://www.newsis.com/view/NISX20261231_0003930815
 
 ## 최근 24시간 스포츠 소식
-- ‘구단 최장수 주장’ 이창용, 안양과 재계약⋯6년째 동행 (etoday.co.kr) https://www.etoday.co.kr/news/view/2667340
-- "착잡한 심정" 프로축구연맹, 파주 라이선스 취소에 공식 사과... 선수단... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/31/2026123109452433781
-- 광주FC 감독·TD 경질 이유 공개…'갑질 의혹·이적료 수수료' 논란 (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202612310030
-- 오늘의뉴스 - 연금계좌 최대 148만5000원 절세에서 모두의카드 환급 확대... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16314887
-- K리그 1 부천, 유망주 골키퍼 홍진혁 영입 (newsis.com) https://www.newsis.com/view/NISX20261231_0003930846
-- [공식발표] 화성, '매탄고 주장 출신' CB 모경빈 임대 '수비진 새로운 활... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218371
-- "한국도 하는데 왜 일본은" 쓴소리 나왔다…한국은 환호했는데, 일본은... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1027811
-- 이디야커피, KBL 연말 특별경기 ' 농구 영신' 참여…스포츠 마케팅 확대 (dailysmart.co.kr) http://www.dailysmart.co.kr/news/articleView.html?idxno=134799
-- 충남철인3종협회, 선수들의 빛나는 성과 뒤에 숨은 헌신 (metroseoul.co.kr) https://www.metroseoul.co.kr/article/20261231500048
-- 구단 정체성 담은 시즌 유니폼부터 스페셜 유니폼까지… 충북청주 FC, 글... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315368
-- 이디야커피, KBL ' 농구 영신' 참여… 농구 팬들과 함께 새해맞이 (nbntv.co.kr) https://www.nbntv.co.kr/news/articleView.html?idxno=4030036
-- FC안양 최장수 주장 이창용, K리그 1 무대서 재계약 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16314882
-- 이승우, 2년 연속 K리그 국내 연봉 킹… 17억6천만원 최고 대우 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2037216
-- [식음료브리핑] 삼양라운드스퀘어, 삼양맨 영상 13일 만에 200만뷰 외 (seoulfn.com) https://www.seoulfn.com/news/articleView.html?idxno=647371
-- 딸이 AI에 폭행 피해 상담→요미우리 감독 사퇴…日 2026 연예·스포츠 ... (newsis.com) https://www.newsis.com/view/NISX20261231_0003930815
-- BBC "엄지성과 재계약해야", 英 언론 "김민수는 공격 중심"...태극전사들... (tf.co.kr) https://news.tf.co.kr/read/soccer/2407560.htm
-- 세계쿠킹베이커리, '서울푸드 호텔 컬리너리 챌린지' 2년 연속 종합 챔... (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=891097
-- 이디야커피, 프로농구 연말 축제 참여…팬들과 새해맞이 현장 이벤트 (e-science.co.kr) https://www.e-science.co.kr/news/articleView.html?idxno=143558
-- 대구의 왕 세징야, 연봉도 왕…국내선수 1위는 이승우 (seoul.co.kr) https://www.seoul.co.kr/news/sport/soccer/2026/12/31/20261231500056?wlog_tag3=naver
-- 이승우 17억6000만원 ‘ K리그 국내 연봉킹’ (munhwa.com) https://www.munhwa.com/article/11642513?ref=naver
-- '부캉이' 찾았던 북항, 롯데 새 보금자리로 선정…스포츠·공연 복합형... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123110504200001
-- 시즌중 계약 해지 해놓고… 잔여 연봉 안주는 구단[현장에서] (munhwa.com) https://www.munhwa.com/article/11642511?ref=naver
-- [프로축구] "선수와 직원들을 보호해 달라"…' K리그 퇴출 ' 파주 제라드... (newspim.com) https://www.newspim.com/news/view/20261231000356
-- 이디야커피, KBL '농구영신' 행사 참여…안양 정관장과 스포츠 마케팅 ... (kdfnews.com) http://www.kdfnews.com/news/articleView.html?idxno=192993
-- ‘박승수 결장’ 뉴캐슬, 노팅엄과 2-2 무승부 (etoday.co.kr) https://www.etoday.co.kr/news/view/2667322
-- 충북청주FC, 100년 역사 '험멜' 입는다 (ccreview.co.kr) https://www.ccreview.co.kr/news/articleView.html?idxno=366389
-- [공식발표] 국내 선수 최고 연봉 이승우 17억 6000만원→전체 1위는 세징... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123110444641228
-- 신유빈 '라이벌' 될까… 중국 국적 포기하고 한국 선택한 차세대 에이스... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187965
-- 추경호 대구광역시장, 대구FC 다이아몬드엔젤 회원들과 소통하는 시간 ... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797547
-- 모래판·코트·물살 누빈 증평 체육인, 송년 무대 주인공 되다 (jbnews.com) https://www.jbnews.com/news/articleView.html?idxno=1519184
+- "중앙부터 측면까지 가능하다" 울산 HD, ‘양발 빌드업’ 전천후 수비수... (monsterzym.com) https://news.monsterzym.com/index.php?mid=sports_asia&type=main&document_srl=10456764
+- 2020년 후 7년 KLPGA '몰아치기 버디' 최강자는 황유민… '의외의 강자'... (golfdigest.co.kr) https://www.golfdigest.co.kr/news/articleView.html?idxno=47131
+- "한국전 패하고 억울해서 은퇴 고민"…김연경 못 넘어 '눈물 쏟은' 198cm... (xportsnews.com) https://www.xportsnews.com/article/2233926
+- 동두천시, 국제스케이트장 유치 본격화 (naeil.com) https://www.naeil.com/news/read/614308?ref=naver
+- [오피셜] 울산 HD, 전천후 수비수 박대원 영입 (goal.com) https://www.goal.com/kr/뉴스/a/blt89c2549381888e6d
+- 2026년 K리그 , ‘이 팀’이 돈 제일 많이 썼다...연봉 1위는 이승우 (mk.co.kr) https://www.mk.co.kr/article/12246824
+- 강원FC, 올해 선수단 연봉 91억여 원 지출, K리그 9번째 (mbceg.co.kr) https://www.mbceg.co.kr/post/143489
+- '6개월 만에 또 33% 증발' "많이 힘들었다" 고백 3주 만에…손흥민, 몸값... (osen.co.kr) http://www.osen.co.kr/article/G1112930376
+- '올림픽 유도 金' 김미정, 스포츠윤리센터 이사장 임명 (newsis.com) https://www.newsis.com/view/NISX20261231_0003930981
+- [공식발표] FC안양, '창단 첫 우승·승격 주역' 캡틴 이창용과 동행 이어... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123111002798136
+- '17억 6000만 원' 전북 이승우, K리그 연봉 킹 등극…외국인 1위는 대구... (goal.com) https://www.goal.com/kr/뉴스/a/blt9aead621310236e4
+- [현장 인터뷰] '속공 성공률 85.71%' 한국전력 MB 전진선..."영석스쿨 덕... (newspim.com) https://www.newspim.com/news/view/20261231000392
+- 스포츠윤리센터 이사장에 김미정 용인대 교수 임명 (fnnews.com) https://www.fnnews.com/news/202612311152028129
+- 제1회 STA 서울연극대상...베스트 3·연출·연기·희곡 부문 시상 (abcn.kr) https://www.abcn.kr/news/articleView.html?idxno=96130
+- 대구 농구 팬들 “ 농구 인기 치솟는데 돔구장 고배 아쉬워” (yeongnam.com) https://www.yeongnam.com/web/view.php?key=20261231023130002
+- 손흥민 떠나고 이강인과 절친 먹더니…아틀레티코 오자마자 몸값 반토막... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103081
+- '바르셀로나 금메달리스트' 김미정 용인대 교수, 스포츠윤리센터 신임 ... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/31/2026123111503737945
+- 통일교 한학자 '정교유착' 사건 대법으로…특검, 항소심 법리 오해 주장 (news1.kr) https://www.news1.kr/society/court-prosecution/6404310
+- FC서울, 대전보다 66억 덜 쓰고 K리그 우승…국내 연봉 1위 이승우 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261231115305Iph
+- [민주 식품가] 이디야커피·삼양식품·정관장 (iminju.net) http://www.iminju.net/news/articleView.html?idxno=174930
+- 김미정 전 유도 대표팀 감독, 스포츠윤리센터 이사장 임명 (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123111454579402
+- ‘뮌헨이 주목한 유망주’ 모경빈, K리그2 화성 임대 이적 (etoday.co.kr) https://www.etoday.co.kr/news/view/2667355
+- 두산건설 위브 골프단, ‘성과?소통’으로 채운 한 해…?김민솔 신인 3관... (viva100.com) https://www.viva100.com/article/20261231500294
+- "삶에 영향을 미치는 약속을 이행하고 보호해달라" 파주 라이선스 박탈... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218373
+- 모레노 감독이 한국 축구 팬들에게 전한 새해 인사... "한 가족처럼 모... (starnewskorea.com) https://www.starnewskorea.com/sports/2026/12/31/2026123111130840477
+- KBO 에 '화수분 야구'가 사라졌다…노장선수에 205억이나 쓴 두산과 KIA, ... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1759630
+- [굿모닝! 31일 유통가 소식] 쿠팡·11번가·이디야커피·코웨이·부스트... (goodkyung.com) https://www.goodkyung.com/news/articleView.html?idxno=295030
+- 손흥민 결국 토트넘 돌아가나…깜짝 보도 등장, 10년의 동행 끝나지 않... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103083
+- [프로축구] 안양, 구단 역대 최장기 주장 이창용과 재계약 (newspim.com) https://www.newspim.com/news/view/20261231000415
+- '금·은·은·은·금' 최다 메달에 세계신기록까지, 김윤지가 열고 장민... (isplus.com) https://isplus.com/article/view/isp202612310046

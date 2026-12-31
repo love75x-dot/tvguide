@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-31T09:10:46.507087+09:00",
+ "updated": "2026-12-31T10:01:29.537025+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 79,
+   "count": 70,
    "angles": [
     "에 좋은",
     "먹는 법",
     "효능"
    ],
    "items": [
+    {
+     "title": "\"한 번에 걷기\" vs \"나눠 걷기\"… 혈당 잡는 승자는?",
+     "link": "https://zdnet.co.kr/view/?no=20261230232405",
+     "t": "2026-12-31T10:00:00+09:00",
+     "by": "zdnet.co.kr"
+    },
     {
      "title": "'썬화이버 밥' 먹었더니 혈당·LDL↓…매일유업, 임직원 건강증진 연구 ...",
      "link": "https://www.thepublic.kr/news/articleView.html?idxno=333971",
@@ -34,12 +40,6 @@
      "link": "https://kormedi.com/?p=2933993",
      "t": "2026-12-30T19:02:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "매일유업, 구내식당 식이섬유 연구 공개…혈당·콜레스테롤 변화 관찰",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=574291",
-     "t": "2026-12-30T18:00:00+09:00",
-     "by": "joongangenews.com"
     }
    ]
   },
@@ -87,7 +87,7 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 22,
+   "count": 21,
    "angles": [
     "먹는 법",
     "부작용",
@@ -212,11 +212,17 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 10,
+   "count": 11,
    "angles": [
     "효능"
    ],
    "items": [
+    {
+     "title": "다이어트 한약 '성분·배합 동일'…택배 재주문 될까",
+     "link": "https://www.consumuch.com/news/articleView.html?idxno=79735",
+     "t": "2026-12-31T09:48:00+09:00",
+     "by": "consumuch.com"
+    },
     {
      "title": "'14kg 감량' 한혜연, 형광 주황 패딩까지 소화하네··· 다이어트 효과 ...",
      "link": "http://www.osen.co.kr/article/G1112930290",
@@ -240,24 +246,24 @@
      "link": "https://kormedi.com/?p=2933993",
      "t": "2026-12-30T19:02:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "“칼로리 낮아 다이어트 때 딱 좋아”… 두부로 티라미수 만드는 법",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902903.html",
-     "t": "2026-12-30T04:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
   {
    "name": "유산균",
    "kind": "영양제",
-   "count": 10,
+   "count": 11,
    "angles": [
     "먹는 법",
     "효능"
    ],
    "items": [
+    {
+     "title": "퍼플랩스헬스케어, 초록우산에 2200만원 상당 유산균 기부",
+     "link": "https://www.fnnews.com/news/202612310932109803",
+     "t": "2026-12-31T09:40:00+09:00",
+     "by": "fnnews.com"
+    },
     {
      "title": "hy, 특허 유산균 HY7714가 화장품 원료로…'아이오셀'에 피부 건강 의 비...",
      "link": "https://www.hankyung.com/article/2026123003961",
@@ -281,12 +287,6 @@
      "link": "https://www.catchnews.kr/news/articleView.html?idxno=132225",
      "t": "2026-12-30T10:38:00+09:00",
      "by": "catchnews.kr"
-    },
-    {
-     "title": "hy, 유산균 국산화 50년…\"다음 50년은 건강노화 분야 선도\"",
-     "link": "https://www.jasm.co.kr/news/view/329435/?sc=Naver",
-     "t": "2026-12-30T06:44:00+09:00",
-     "by": "jasm.co.kr"
     }
    ]
   },
@@ -535,6 +535,87 @@
    ]
   },
   {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 5,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "대원제약, 수면 건기식 라인업 확대…올리브영 '올영픽' 참여",
+     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82223",
+     "t": "2026-12-31T09:38:00+09:00",
+     "by": "hitnews.co.kr"
+    },
+    {
+     "title": "대원제약 대원헬스, '꿀잠젤리' 출시…수면 건강 제품군 확대",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=425543",
+     "t": "2026-12-31T08:58:00+09:00",
+     "by": "medipana.com"
+    },
+    {
+     "title": "자꾸 깜빡하는 기억력 저하, 나이 탓일까…우울증·수면 부족·먹는 약도...",
+     "link": "https://www.kukinews.com/article/view/kuk202612300242?mtm_campaign=naver",
+     "t": "2026-12-30T23:40:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
+     "link": "https://www.wikitree.co.kr/articles/1187811",
+     "t": "2026-12-30T19:36:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[ 건강 칼럼] 겨울철 반복되는 피로감과 무기력, 수면 습관부터 점검해야",
+     "link": "https://idsn.co.kr/news/view/1065572096950205",
+     "t": "2026-12-29T10:18:00+09:00",
+     "by": "idsn.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "효능",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "HER2 넘어 TROP2로…유방암 ADC 치료 대상 넓어진다",
+     "link": "https://view.asiae.co.kr/article/2026123107460288582",
+     "t": "2026-12-31T09:59:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "일반 카메라로 유방암 생존자 재활 효과 확인…움직임의 질까지 평가한...",
+     "link": "https://www.ikunkang.com/news/articleView.html?idxno=52106",
+     "t": "2026-12-31T07:10:00+09:00",
+     "by": "ikunkang.com"
+    },
+    {
+     "title": "일반 카메라로 유방암 재활 효과 잡았다",
+     "link": "https://www.news1.kr/bio/welfare-medical/6403623",
+     "t": "2026-12-30T17:53:00+09:00",
+     "by": "news1.kr"
+    },
+    {
+     "title": "유방암 치료 후 '심장 건강 '도 살펴야… 심혈관질환 위험 예측보다 높아",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72034",
+     "t": "2026-12-28T18:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "유방암 검진 AI, 영국은 시험 시작…우리 정부도 도입 검토",
+     "link": "https://news.ifm.kr/news/articleView.html?idxno=488521",
+     "t": "2026-12-28T15:26:00+09:00",
+     "by": "ifm.kr"
+    }
+   ]
+  },
+  {
    "name": "치매",
    "kind": "질환·증상",
    "count": 5,
@@ -572,6 +653,38 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72003",
      "t": "2026-12-28T19:00:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "걷기",
+   "kind": "운동·생활",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "\"한 번에 걷기\" vs \"나눠 걷기\"… 혈당 잡는 승자는?",
+     "link": "https://zdnet.co.kr/view/?no=20261230232405",
+     "t": "2026-12-31T10:00:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
+     "title": "부여 원도심 석탑로, 백제문화제 연계 ' 걷기 좋은 거리로'",
+     "link": "https://www.jbnews.com/news/articleView.html?idxno=1519130",
+     "t": "2026-12-30T11:42:00+09:00",
+     "by": "jbnews.com"
+    },
+    {
+     "title": "빠르게 걷기 vs 오래 걷기… 만성질환 막는 데 더 좋은 것은?",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/28/2026122802389.html",
+     "t": "2026-12-28T18:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "아침엔 뻣뻣, 오후엔 바쁜 허리… 걷기는 언제 하는 게 좋을까 [ 건강 올...",
+     "link": "https://sports.donga.com/life/article/all/20261228/135276480/1",
+     "t": "2026-12-28T14:43:00+09:00",
+     "by": "sports.donga.com"
     }
    ]
   },
@@ -644,40 +757,6 @@
    ]
   },
   {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 4,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "대원제약 대원헬스, '꿀잠젤리' 출시…수면 건강 제품군 확대",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=425543",
-     "t": "2026-12-31T08:58:00+09:00",
-     "by": "medipana.com"
-    },
-    {
-     "title": "자꾸 깜빡하는 기억력 저하, 나이 탓일까…우울증·수면 부족·먹는 약도...",
-     "link": "https://www.kukinews.com/article/view/kuk202612300242?mtm_campaign=naver",
-     "t": "2026-12-30T23:40:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
-     "link": "https://www.wikitree.co.kr/articles/1187811",
-     "t": "2026-12-30T19:36:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[ 건강 칼럼] 겨울철 반복되는 피로감과 무기력, 수면 습관부터 점검해야",
-     "link": "https://idsn.co.kr/news/view/1065572096950205",
-     "t": "2026-12-29T10:18:00+09:00",
-     "by": "idsn.co.kr"
-    }
-   ]
-  },
-  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 4,
@@ -709,67 +788,6 @@
      "link": "https://www.wikitree.co.kr/articles/1186889",
      "t": "2026-12-28T15:20:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "유방암",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "효능",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "일반 카메라로 유방암 생존자 재활 효과 확인…움직임의 질까지 평가한...",
-     "link": "https://www.ikunkang.com/news/articleView.html?idxno=52106",
-     "t": "2026-12-31T07:10:00+09:00",
-     "by": "ikunkang.com"
-    },
-    {
-     "title": "일반 카메라로 유방암 재활 효과 잡았다",
-     "link": "https://www.news1.kr/bio/welfare-medical/6403623",
-     "t": "2026-12-30T17:53:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "유방암 치료 후 '심장 건강 '도 살펴야… 심혈관질환 위험 예측보다 높아",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72034",
-     "t": "2026-12-28T18:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "유방암 검진 AI, 영국은 시험 시작…우리 정부도 도입 검토",
-     "link": "https://news.ifm.kr/news/articleView.html?idxno=488521",
-     "t": "2026-12-28T15:26:00+09:00",
-     "by": "ifm.kr"
-    }
-   ]
-  },
-  {
-   "name": "걷기",
-   "kind": "운동·생활",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "부여 원도심 석탑로, 백제문화제 연계 ' 걷기 좋은 거리로'",
-     "link": "https://www.jbnews.com/news/articleView.html?idxno=1519130",
-     "t": "2026-12-30T11:42:00+09:00",
-     "by": "jbnews.com"
-    },
-    {
-     "title": "빠르게 걷기 vs 오래 걷기… 만성질환 막는 데 더 좋은 것은?",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/28/2026122802389.html",
-     "t": "2026-12-28T18:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "아침엔 뻣뻣, 오후엔 바쁜 허리… 걷기는 언제 하는 게 좋을까 [ 건강 올...",
-     "link": "https://sports.donga.com/life/article/all/20261228/135276480/1",
-     "t": "2026-12-28T14:43:00+09:00",
-     "by": "sports.donga.com"
     }
    ]
   },
@@ -824,6 +842,26 @@
      "link": "https://dhnews.co.kr/news/view/1065575268361796",
      "t": "2026-12-29T10:10:00+09:00",
      "by": "dhnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "갱년기",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "일반 식품 을 '갱년기 영양제'로 광고…구매대행업체 영업정지",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=103254",
+     "t": "2026-12-31T09:46:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "남들은 춥다는데 나만 화끈… 겨울밤 잠을 깨우는 갱년기 증상",
+     "link": "https://edu.donga.com/news/articleView.html?idxno=114725",
+     "t": "2026-12-30T13:46:00+09:00",
+     "by": "edu.donga.com"
     }
    ]
   },
@@ -929,20 +967,6 @@
      "link": "https://kormedi.com/?p=2934258",
      "t": "2026-12-31T09:06:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "갱년기",
-   "kind": "질환·증상",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "남들은 춥다는데 나만 화끈… 겨울밤 잠을 깨우는 갱년기 증상",
-     "link": "https://edu.donga.com/news/articleView.html?idxno=114725",
-     "t": "2026-12-30T13:46:00+09:00",
-     "by": "edu.donga.com"
     }
    ]
   },

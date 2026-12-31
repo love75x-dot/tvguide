@@ -1,9 +1,45 @@
 {
- "updated": "2026-12-31T09:10:46.507087+09:00",
+ "updated": "2026-12-31T10:01:29.537025+09:00",
  "car": [
   {
+   "name": "회장실 신설",
+   "count": 18,
+   "items": [
+    {
+     "title": "한국앤컴퍼니그룹, 회장실 신설·법무실 확대..지주사 컨트롤타워 강화",
+     "link": "http://www.breaknews.com/1265777",
+     "t": "2026-12-31T09:54:00+09:00",
+     "by": "breaknews.com"
+    },
+    {
+     "title": "한국앤컴퍼니그룹, 회장실 신설·법무실 확대···지주사 역할 강화",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163994",
+     "t": "2026-12-31T09:40:00+09:00",
+     "by": "smartbizn.com"
+    },
+    {
+     "title": "한국앤컴퍼니그룹, '회장실' 신설·'법무실' 확대 개편…방범석·류창범...",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=221752",
+     "t": "2026-12-31T09:38:00+09:00",
+     "by": "srtimes.kr"
+    },
+    {
+     "title": "“새해 조직 혁신 고삐”… 한국앤컴퍼니, 회장실 신설·법무 조직도 ‘...",
+     "link": "https://www.viva100.com/article/20261231500094",
+     "t": "2026-12-31T09:34:00+09:00",
+     "by": "viva100.com"
+    },
+    {
+     "title": "'경영복귀' 조현범 회장실 신설…그룹 혁신 직접 챙긴다",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02076246645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-31T09:28:00+09:00",
+     "by": "edaily.co.kr"
+    }
+   ]
+  },
+  {
    "name": "로봇",
-   "count": 31,
+   "count": 27,
    "items": [
     {
      "title": "中 둥펑차, 휴머노이드 로봇 시범 생산한다!",
@@ -39,8 +75,14 @@
   },
   {
    "name": "현대차",
-   "count": 28,
+   "count": 26,
    "items": [
+    {
+     "title": "[MTN NOW] 자율주행 실증차 15배로…현대차, 독자 AI 개발 속도전",
+     "link": "https://news.mtn.co.kr/article/2026123014531560900",
+     "t": "2026-12-31T10:02:00+09:00",
+     "by": "mtn.co.kr"
+    },
     {
      "title": "현대차·기아, 美 엔진 결함· 리콜 지연 합의…최소 1148억원 지급",
      "link": "http://www.newscape.co.kr/news/articleView.html?idxno=126871",
@@ -64,55 +106,97 @@
      "link": "https://www.kpinews.kr/newsView/1065562277212878",
      "t": "2026-12-31T06:39:00+09:00",
      "by": "kpinews.kr"
-    },
-    {
-     "title": "[CES 2027 프리뷰]② 현대차ㆍ토요타 대신 웨이모ㆍ죽스… 자율주행 기업...",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301134500640340",
-     "t": "2026-12-31T05:22:00+09:00",
-     "by": "dnews.co.kr"
     }
    ]
   },
   {
    "name": "전기차",
-   "count": 25,
+   "count": 24,
    "items": [
+    {
+     "title": "국내 최장 주행거리 전기차는?…1회 충전 739km",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026122914225639606",
+     "t": "2026-12-31T10:02:00+09:00",
+     "by": "newsway.co.kr"
+    },
+    {
+     "title": "수입 전기차 두 배 팔렸는데…국내 자동차 산업도 웃었을까",
+     "link": "https://www.gpkorea.com/news/articleView.html?idxno=150120",
+     "t": "2026-12-31T10:02:00+09:00",
+     "by": "gpkorea.com"
+    },
+    {
+     "title": "신차 보다 눈길 끈 '낡은 전기차'…상하이서 본 中 전동화의 저력[르포]",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026123013064773531",
+     "t": "2026-12-31T09:38:00+09:00",
+     "by": "newsway.co.kr"
+    },
+    {
+     "title": "[2026 산업계 HOT6 ⑥] 전기차 시장 판도 바뀌었다…테슬라 독주 속 중국...",
+     "link": "https://kidd.co.kr/news/248661",
+     "t": "2026-12-31T09:26:00+09:00",
+     "by": "kidd.co.kr"
+    },
     {
      "title": "\" 전기차 사면 260만원 준다\"…돈 뿌리는 중국 '파격 지원' [차이나 워치...",
      "link": "https://www.hankyung.com/article/202612301679i",
      "t": "2026-12-31T08:50:00+09:00",
      "by": "hankyung.com"
+    }
+   ]
+  },
+  {
+   "name": "LG전자",
+   "count": 20,
+   "items": [
+    {
+     "title": "[미리보는 CES 2027] LG전자, AI 통합 전장 솔루션 공개",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452060",
+     "t": "2026-12-31T10:02:00+09:00",
+     "by": "einfomax.co.kr"
     },
     {
-     "title": "한국교통안전공단 \" 전기차 휴대용 충전기, 멀티탭 연결하면 화재 위험 ...",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=733922",
-     "t": "2026-12-31T07:06:00+09:00",
-     "by": "cstimes.com"
+     "title": "\"친구 차 옆에 주차해 줘\" 말 한마디면 끝…LG전자, 차량용 AI '온스파이...",
+     "link": "https://www.fnnews.com/news/202612310929524466",
+     "t": "2026-12-31T10:02:00+09:00",
+     "by": "fnnews.com"
     },
     {
-     "title": "SK온 서산공장 증설 또 연기… 현대차 ·기아 전기차 생산 늘었는데 왜?",
-     "link": "https://www.news1.kr/industry/general-industry/6403436",
-     "t": "2026-12-31T07:00:00+09:00",
-     "by": "news1.kr"
+     "title": "LG전자, AI 친화 모빌리티 통합 솔루션 공개",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726694",
+     "t": "2026-12-31T10:02:00+09:00",
+     "by": "digitaltoday.co.kr"
     },
     {
-     "title": "[주력산업 2027] 전기차 질주에도 내수 정체·수출 둔화… 승부처는 ‘S...",
-     "link": "https://biz.chosun.com/industry/car/2026/12/31/ZQOLQ2PN2RFIJBK2W5D7V35OJQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-31T06:01:00+09:00",
+     "title": "LG전자, CES 2027서 AI 통합 전장 솔루션 ‘온스파이어’ 공개",
+     "link": "https://biz.chosun.com/it-science/ict/2026/12/31/S65ELOBKWRHX7CX3O5KEXO2FHM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "t": "2026-12-31T10:01:00+09:00",
      "by": "biz.chosun.com"
     },
     {
-     "title": "새해 전기차 보조금 지급 기준 '5300만→5000만원'…완성차 가격 전략 시...",
-     "link": "https://www.newsis.com/view/NISX20261230_0003929713",
-     "t": "2026-12-31T06:00:00+09:00",
-     "by": "newsis.com"
+     "title": "LG전자, 통합 전장 설루션 '온스파이어'로 AI 중심車 시대 연다",
+     "link": "https://www.nocutnews.co.kr/news/6629448?utm_source=naver&utm_medium=article&utm_campaign=20261231100038",
+     "t": "2026-12-31T10:01:00+09:00",
+     "by": "nocutnews.co.kr"
     }
    ]
   },
   {
    "name": "자율주행",
-   "count": 18,
+   "count": 17,
    "items": [
+    {
+     "title": "[MTN NOW] 자율주행 실증차 15배로…현대차, 독자 AI 개발 속도전",
+     "link": "https://news.mtn.co.kr/article/2026123014531560900",
+     "t": "2026-12-31T10:02:00+09:00",
+     "by": "mtn.co.kr"
+    },
+    {
+     "title": "5 자율주행 트랙터 임대 확대…AI 병해충 진단 372종으로[새해 달라지는...",
+     "link": "https://www.newsis.com/view/NISX20261230_0003929543",
+     "t": "2026-12-31T10:00:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "중국 ‘우린 공짜’, 2027년 한국 자율주행 ‘골든타임’온다[손재철 인...",
      "link": "https://sports.khan.co.kr/article/202612310905013?pt=nv",
@@ -130,90 +214,6 @@
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098226",
      "t": "2026-12-31T06:16:00+09:00",
      "by": "shinailbo.co.kr"
-    },
-    {
-     "title": "자율주행 차 3000대 풀리는데…운전자 없는 로보택시, 사람들 탈까",
-     "link": "https://news.mtn.co.kr/article/2026123015434917231",
-     "t": "2026-12-31T06:02:00+09:00",
-     "by": "mtn.co.kr"
-    },
-    {
-     "title": "[CES 2027 프리뷰]② 현대차ㆍ토요타 대신 웨이모ㆍ죽스… 자율주행 기업...",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612301134500640340",
-     "t": "2026-12-31T05:22:00+09:00",
-     "by": "dnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "반도체",
-   "count": 18,
-   "items": [
-    {
-     "title": "반도체 공장 늘어도 국산 장비는 ‘흐림’…끊긴 낙수효과, 새해 산업정...",
-     "link": "https://www.ekn.kr/web/view.php?key=20261231027019692",
-     "t": "2026-12-31T09:08:00+09:00",
-     "by": "ekn.kr"
-    },
-    {
-     "title": "[애널픽] 코스피 연초 반등 모색…반도체 실적·美 지표 관건",
-     "link": "https://theviewers.co.kr/View.aspx?No=4381117",
-     "t": "2026-12-31T09:06:00+09:00",
-     "by": "theviewers.co.kr"
-    },
-    {
-     "title": "대신證 \"5200선 밑돈 코스피…새해 반도체 실적·CES가 첫 시험대\"",
-     "link": "https://www.news1.kr/finance/general-stock/6403954",
-     "t": "2026-12-31T09:03:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "대신증권 \"연초 코스피 첫 시험대⋯반도체 실적ㆍCES 주목\"",
-     "link": "https://www.etoday.co.kr/news/view/2667187",
-     "t": "2026-12-31T08:40:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "\"연초 코스피, 반도체 실적·미중 갈등이 첫 시험대\"",
-     "link": "https://www.yna.co.kr/view/AKR20261231025000008?input=1195m",
-     "t": "2026-12-31T08:34:00+09:00",
-     "by": "yna.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "투자",
-   "count": 17,
-   "items": [
-    {
-     "title": "호텔 스타트업 더휴식, 메리어트 전략적 투자 유치 [투자 ABC]",
-     "link": "https://www.sedaily.com/article/20132773?ref=naver",
-     "t": "2026-12-31T05:01:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "헝가리 배터리협회장 보조금 분쟁 경고, 삼성SDI·SK온 등 한국계 투자 ...",
-     "link": "https://www.g-enews.com/view.php?ud=2026123021392650872bd56fbc3c_1",
-     "t": "2026-12-31T04:10:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "상반기 최대실적 찍던 ‘농슬라’ 벼랑 끝… 무리한 투자 毒됐다",
-     "link": "https://www.kmib.co.kr/article/20261230502019",
-     "t": "2026-12-30T23:22:00+09:00",
-     "by": "kmib.co.kr"
-    },
-    {
-     "title": "서울대기술지주, 올해 스타트업 33곳에 113억원 투자",
-     "link": "https://www.etoday.co.kr/news/view/2667046",
-     "t": "2026-12-30T22:16:00+09:00",
-     "by": "etoday.co.kr"
-    },
-    {
-     "title": "리벨리온에만 올해 두 차례 투자…서울대기술지주, 33개 스타트업에 113...",
-     "link": "https://www.venturesquare.net/1141063/",
-     "t": "2026-12-30T21:25:00+09:00",
-     "by": "venturesquare.net"
     }
    ]
   }
@@ -221,37 +221,37 @@
  "moto": [
   {
    "name": "오토바",
-   "count": 30,
+   "count": 32,
    "items": [
     {
-     "title": "30일 부산 강서구서 오토바이 연석 들이받아 10대 운전자와 동승자 2명 ...",
-     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261231.99099010262",
-     "t": "2026-12-31T09:09:00+09:00",
-     "by": "kookje.co.kr"
+     "title": "부산서 10대 탄 오토바이 사고 잇따라…2명 사망·2명 부상",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917783&plink=ORI&cooper=NAVER",
+     "t": "2026-12-31T10:00:00+09:00",
+     "by": "sbs.co.kr"
     },
     {
-     "title": "중앙연석 들이받은 오토바이 70m 미끄러져…부산서 10대 남녀 사망",
-     "link": "https://www.news1.kr/local/busan-gyeongnam/6403978",
-     "t": "2026-12-31T09:07:00+09:00",
-     "by": "news1.kr"
+     "title": "부산서 10대 오토바이 사고 잇따라…2명 사망·2명 부상",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752810&ref=A",
+     "t": "2026-12-31T09:56:00+09:00",
+     "by": "kbs.co.kr"
     },
     {
-     "title": "한밤중 오토바이 타던 10대 남녀 참변…부산서 2명 숨져",
-     "link": "https://news.tf.co.kr/read/national/2407422.htm",
-     "t": "2026-12-31T08:56:00+09:00",
-     "by": "tf.co.kr"
+     "title": "부산 강서구서 한밤중 달리던 오토바이 연석 충돌…10대 2명 사망",
+     "link": "https://www.newspim.com/news/view/20261231000192",
+     "t": "2026-12-31T09:55:00+09:00",
+     "by": "newspim.com"
     },
     {
-     "title": "부산 강서구 송정동 도로서 오토바이 교통사망사고",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612310837265239a8c8bf58f_12",
-     "t": "2026-12-31T08:48:00+09:00",
-     "by": "lawissue.co.kr"
-    },
-    {
-     "title": "부산서 오토바이 가 연석 들이받아 10대 2명 사망",
-     "link": "https://www.yna.co.kr/view/AKR20261231027200051?input=1195m",
-     "t": "2026-12-31T08:45:00+09:00",
+     "title": "부산서 10대 탄 오토바이 사고 잇따라…2명 사망·2명 부상(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261231027201051?input=1195m",
+     "t": "2026-12-31T09:51:00+09:00",
      "by": "yna.co.kr"
+    },
+    {
+     "title": "부산서 10대 오토바이 사고 잇따라…2명 사망·2명 부상(종합)",
+     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261231.99099010271",
+     "t": "2026-12-31T09:49:00+09:00",
+     "by": "kookje.co.kr"
     }
    ]
   },

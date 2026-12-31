@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2026-12-31 09:10 (한국 시간)
+갱신: 2026-12-31 10:01 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 72건) · 많이 다룬 방향: 주의, 절약, 방법, 추천
+- **난방** (계절 살림, 기사 72건) · 많이 다룬 방향: 주의, 절약, 방법
 - **김장** (계절 살림, 기사 37건)
 - **전기요금** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약, 주의
 - **관리비** (생활비·절약, 기사 20건) · 많이 다룬 방향: 절약
@@ -9,9 +9,9 @@
 - **가습기** (계절 살림, 기사 14건) · 많이 다룬 방향: 주의
 - **페인트** (인테리어·가구, 기사 12건)
 - **결로** (청소·세탁, 기사 7건)
-- **정리** (정리·수납, 기사 6건) · 많이 다룬 방향: 방법
 - **동파** (계절 살림, 기사 5건) · 많이 다룬 방향: 주의
 - **생활비** (생활비·절약, 기사 5건)
+- **정리** (정리·수납, 기사 5건) · 많이 다룬 방향: 방법
 - **곰팡이** (청소·세탁, 기사 3건) · 많이 다룬 방향: 방법
 - **이사** (정리·수납, 기사 3건)
 - **절약** (생활비·절약, 기사 3건) · 많이 다룬 방향: 절약, 방법
@@ -33,6 +33,17 @@
 - 할인행사: 블프, 십일절
 
 ## 최근 리빙 소식
+- 부영그룹 제주부영청소년수련원, 소방훈련·심폐소생술 교육 실시 (newsinside.kr) https://www.newsinside.kr/news/articleView.html?idxno=5083439
+- 교보생명, 저소득 다문화가정 100가구에 겨울나기 물품 지원 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10985003?ref=naver
+- 트럼프가 민 의원 낙선에 27억 쓴 태양광 단체…광고 상당수엔 에너지 ... (segye.com) https://www.segye.com/newsView/20261231504304?OutUrl=naver
+- KT, '이음큐브'에 KTX 예매·결제 기능 탑재…생활밀착형 AI 강화 (digitaltoday.co.kr) https://www.digitaltoday.co.kr/news/articleView.html?idxno=726695
+- LH 내년부터 신축 공동주택 AI 난방제어 기술 확대 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089393
+- KT '이음큐브'로 KTX 예매·결제까지…생활밀착형 AI 확대 (news1.kr) https://www.news1.kr/it-science/cc-newmedia/6404004
+- ' 빨래 ' 나영 역에 서수빈 확정…뮤지컬 첫 무대 (news1.kr) https://www.news1.kr/life-culture/performance-exhibition/6403207
+- 김장 ·효배달 이어 소방관까지…정관장, 사업장 거점 중심 '지역 밀착 나... (onews.tv) https://www.onews.tv/news/articleView.html?idxno=294997
+- '건물 속 버려지는 열의 재활용' 분산형 복합 수열에너지 기술 개발 (engjournal.co.kr) http://www.engjournal.co.kr/news/articleView.html?idxno=4122
+- [녹색] 농진청 "온실 틈새만 막아도 난방 비 20% 절감" (ytn.co.kr) https://www.ytn.co.kr/_ln/0115_202612310926137370
+- “ 주방용품 , 뭘 챙길까”…취사 숙소 짐 줄이는 확인 목록 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434317
 - AI에 KTX 예매 맡긴다…KT 이음큐브, 교통까지 생활 속으로 (dailian.co.kr) https://www.dailian.co.kr/news/view/1734222/?sc=Naver
 - NRG에너지, 텍사스에 가스발전소 건설…AI 하이퍼스케일러와 15년 계약 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4452024
 - 순금·명품 경품부터 적립 혜택까지…롯데홈쇼핑·홈앤쇼핑, 새해맞이 ... (news2day.co.kr) https://www.news2day.co.kr/article/20261231500034
@@ -42,14 +53,3 @@
 - [유통갤러리] 롯데홈쇼핑, 1월 한 달간 순금·건강·굿즈 집중 편성 外 (theviewers.co.kr) https://theviewers.co.kr/View.aspx?No=4381106
 - [오늘(31일) 날씨] 올해 마지막 퇴근길 '눈' 온다… 동파 대비 필요 (ebn.co.kr) https://www.ebn.co.kr/news/articleView.html?idxno=1735499
 - 경기도, 공동주택관리 감사 사례집 발간…10년 연속 (discoverynews.kr) https://www.discoverynews.kr/news/articleView.html?idxno=1111327
-- 춘천사랑 시니어 아카데미, 동절기 집중 돌봄 펼친다 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261231029499876
-- 이마트·홈플러스·롯데마트·코스트코 휴무일, 1월 1일(금) '신정' 대형... (lecturernews.com) https://www.lecturernews.com/news/articleView.html?idxno=216137
-- 경기도, 공동주택관리 감사 사례집 10년 연속 발간 (econonews.co.kr) http://www.econonews.co.kr/news/articleView.html?idxno=449509
-- 경기도, 공동주택관리 감사 사례집 발간 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026123107224858859
-- “겨울 이불, 통에 꽉 채워도 될까?”… 세탁 기별 적정량 달라 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434230
-- "술집 여자나 하는 짓"... 김장 하다 며느리 타투 본 시어머니의 막말 [어... (fnnews.com) https://www.fnnews.com/news/202612310615430510
-- [단독] 홈플러스 믿고 1억5600만원 보냈다가…사장님 '피눈물' (hankyung.com) https://www.hankyung.com/article/202612301596g
-- 폐업 식당 집기, 이젠 당근서 거래…황학동 주방거리는 울상 (sedaily.com) https://www.sedaily.com/article/20132839?ref=naver
-- 전기요금 얼마나 아끼려고…아파트 소화전서 휴대전화 충전 [어떻게 생... (fnnews.com) https://www.fnnews.com/news/202612302144395079
-- [2027 전망] 가정용 히트펌프 인증 신설… 난방 전기화 속도 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434134
-- [연말특집] 로봇신문이 선정한 '2026년 해외 10대 로봇뉴스' (irobotnews.com) https://www.irobotnews.com/news/articleView.html?idxno=50345

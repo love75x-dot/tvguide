@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:10:46.507087+09:00",
+ "updated": "2026-12-31T10:01:29.537025+09:00",
  "topics": [
   {
    "name": "난방",
@@ -8,10 +8,15 @@
    "angles": [
     "주의",
     "절약",
-    "방법",
-    "추천"
+    "방법"
    ],
    "items": [
+    {
+     "title": "[녹색] 농진청 \"온실 틈새만 막아도 난방 비 20% 절감\"",
+     "link": "https://www.ytn.co.kr/_ln/0115_202612310926137370",
+     "t": "2026-12-31T09:26:00+09:00",
+     "by": "ytn.co.kr"
+    },
     {
      "title": "[2027 전망] 가정용 히트펌프 인증 신설… 난방 전기화 속도",
      "link": "https://www.vegannews.co.kr/news/article.html?no=434134",
@@ -35,12 +40,6 @@
      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331877",
      "t": "2026-12-30T19:06:00+09:00",
      "by": "pointdaily.co.kr"
-    },
-    {
-     "title": "“잎끝이 바싹 말라요”…아레카야자, 난방 바람 피하고 흙 확인",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=433855",
-     "t": "2026-12-30T18:44:00+09:00",
-     "by": "vegannews.co.kr"
     }
    ]
   },
@@ -50,6 +49,12 @@
    "count": 37,
    "angles": [],
    "items": [
+    {
+     "title": "김장 ·효배달 이어 소방관까지…정관장, 사업장 거점 중심 '지역 밀착 나...",
+     "link": "https://www.onews.tv/news/articleView.html?idxno=294997",
+     "t": "2026-12-31T09:38:00+09:00",
+     "by": "onews.tv"
+    },
     {
      "title": "\"술집 여자나 하는 짓\"... 김장 하다 며느리 타투 본 시어머니의 막말 [어...",
      "link": "https://www.fnnews.com/news/202612310615430510",
@@ -73,12 +78,6 @@
      "link": "https://www.munhwa.com/article/11642402?ref=naver",
      "t": "2026-12-30T19:49:00+09:00",
      "by": "munhwa.com"
-    },
-    {
-     "title": "중문농협농가주부모임, 김장 김치 20박스 기탁",
-     "link": "https://www.newsjeju.net/news/articleView.html?idxno=430545",
-     "t": "2026-12-30T17:12:00+09:00",
-     "by": "newsjeju.net"
     }
    ]
   },
@@ -321,46 +320,6 @@
    ]
   },
   {
-   "name": "정리",
-   "kind": "정리·수납",
-   "count": 6,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "[위키 꿀팁 ] '헌 달력' 접어 보세요…연말정산 영수증 정리 함 안 사도 됩...",
-     "link": "https://www.wikitree.co.kr/articles/1187808",
-     "t": "2026-12-30T19:10:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[위키 꿀팁 ] '감자' 싹 도려내는 법과 보관 방법, 버려야 하는 상태 정리",
-     "link": "https://www.wikitree.co.kr/articles/1187129",
-     "t": "2026-12-29T00:40:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "\"문 열니 트럭 4대 짐이 가득\"… 감동클리닝, '경매폐기물 정리 ' 출시",
-     "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93469",
-     "t": "2026-12-28T22:16:00+09:00",
-     "by": "woodkorea.co.kr"
-    },
-    {
-     "title": "철거몽, 폐업 사업장 집기류 매입부터 철거까지 통합 정리 서비스 제공",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076235",
-     "t": "2026-12-28T11:40:00+09:00",
-     "by": "ksilbo.co.kr"
-    },
-    {
-     "title": "“수건 올 풀림”…잡아당기지 말고 튀어나온 실만 정리",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=432080",
-     "t": "2026-12-28T10:46:00+09:00",
-     "by": "vegannews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "동파",
    "kind": "계절 살림",
    "count": 5,
@@ -435,6 +394,46 @@
      "link": "https://www.idomin.com/news/articleView.html?idxno=2023242",
      "t": "2026-12-28T14:10:00+09:00",
      "by": "idomin.com"
+    }
+   ]
+  },
+  {
+   "name": "정리",
+   "kind": "정리·수납",
+   "count": 5,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[위키 꿀팁 ] '헌 달력' 접어 보세요…연말정산 영수증 정리 함 안 사도 됩...",
+     "link": "https://www.wikitree.co.kr/articles/1187808",
+     "t": "2026-12-30T19:10:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[위키 꿀팁 ] '감자' 싹 도려내는 법과 보관 방법, 버려야 하는 상태 정리",
+     "link": "https://www.wikitree.co.kr/articles/1187129",
+     "t": "2026-12-29T00:40:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "\"문 열니 트럭 4대 짐이 가득\"… 감동클리닝, '경매폐기물 정리 ' 출시",
+     "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93469",
+     "t": "2026-12-28T22:16:00+09:00",
+     "by": "woodkorea.co.kr"
+    },
+    {
+     "title": "철거몽, 폐업 사업장 집기류 매입부터 철거까지 통합 정리 서비스 제공",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076235",
+     "t": "2026-12-28T11:40:00+09:00",
+     "by": "ksilbo.co.kr"
+    },
+    {
+     "title": "“수건 올 풀림”…잡아당기지 말고 튀어나온 실만 정리",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=432080",
+     "t": "2026-12-28T10:46:00+09:00",
+     "by": "vegannews.co.kr"
     }
    ]
   },
@@ -701,6 +700,20 @@
      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065576461382248",
      "t": "2026-12-30T10:34:00+09:00",
      "by": "megaeconomy.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "재활용",
+   "kind": "정리·수납",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "'건물 속 버려지는 열의 재활용' 분산형 복합 수열에너지 기술 개발",
+     "link": "http://www.engjournal.co.kr/news/articleView.html?idxno=4122",
+     "t": "2026-12-31T09:30:00+09:00",
+     "by": "engjournal.co.kr"
     }
    ]
   },

@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2026-12-31 09:10 (한국 시간)
+갱신: 2026-12-31 10:01 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 29곳)
-   - 고양특례시, 1월 4일 민선9기 조직개편 시행… 첨단산업·교통 혁신 속도 http://www.ttlnews.com/news/articleView.html?idxno=3176953
-   - 경북도, 철도 신규사업 11개 국가계획 반영… 비수도권에서 가장 많아 https://www.kmib.co.kr/article/20261231500076
-   - 충청권 동서 교통망 확충 본격 시동 https://www.naeil.com/news/read/614190?ref=naver
-2. **부동산 호재** (언론사 12곳)
-   - [뉴스+]반포현대가 연 ' 재건축 초과이익환수제 현실화'…강남 재건축 '부... https://www.businessplus.kr/news/articleView.html?idxno=122378
-   - 이기재 양천구청장, 새해 신년사 발표…철도망· 재건축 현안 속도 낸다 https://www.onews.tv/news/articleView.html?idxno=294989
-   - [부동산 프리즘] 강남 재건축 첫 재초환 현실화…반포현대 1인당 2억1850... https://www.moneystorm.kr/news/articleView.html?idxno=10248
-3. **정책브리핑** (언론사 25곳)
+1. **도로·교통·철도 호재** (언론사 36곳)
+   - 고속도로 휴게소에 2000원 커피…수원·인천발 KTX 개통 추진 [2027년 이... https://www.sedaily.com/article/20132919?ref=naver
+   - [2026 핫클릭 ③] 인천3호선·용현서창선 등 제2차 인천도시 철도 망계획... https://www.incheontoday.com/news/articleView.html?idxno=328461
+   - 고속도로 휴게소 커피 2000원에 마신다… 편의점은 24시간 운영 https://www.mt.co.kr/estate/2026/12/31/2026123109325497875
+2. **부동산 호재** (언론사 17곳)
+   - '강남 1호' 반포현대 재초환 부담금 1인당 2.2억... 재건축 부담금 폐지 ... https://www.livebiz.today/news/articleView.html?idxno=208266
+   - 오승철 하남시의원, 교산 신도시 이주기업 대책 협의체 구성 제안…"LH 책... https://www.incheonilbo.com/news/articleView.html?idxno=1340570
+   - 안양시, 평촌 신도시 6개 구역 모두 특별정비구역 지정 https://news.sbs.co.kr/news/endPage.do?news_id=N1008917751&plink=ORI&cooper=NAVER
+3. **정책브리핑** (언론사 40곳)
    - 2025년도 기술무역 규모 436억 달러로 5년 연속 증가 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796165&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-31&endDate=2026-12-31&srchWord=&period=
    - 국민권익위원회 인사 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796163&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-31&endDate=2026-12-31&srchWord=&period=
    - 여름 이어 겨울에도 한국어와 한국 역사·문화 한 번에… 법무부, 이주배경 아동·청소년 방학 캠프 운영 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796168&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-31&endDate=2026-12-31&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 44곳)
-   - [공식발표] 이승우, 올해도 17억 6000만 원으로 국내 연봉킹! 그런데 그... http://www.osen.co.kr/article/G1112930363
-   - 재경차관 “정책 노력으로 올해 물가상승률 주요국 대비 비교적 안정” https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752740&ref=A
-   - 생활비 월 최대 5만원 할인…KB국민카드, '프라임 체크카드' 출시 https://www.newsquest.co.kr/news/articleView.html?idxno=308021
-5. **물가** (언론사 37곳)
-   - 올해 소비자 물가 2.7% 상승 …3년 만에 최고, 고유가 영향 http://www.issuenbiz.com/news/articleView.html?idxno=83213
-   - 올해 소비자 물가 2.7% 올라...고유가·서비스 등에 3년만에 최고 https://www.womennews.co.kr/news/articleView.html?idxno=286318
-   - 올해 물가 경남 3.2%·인천 2.4% 올라... 지역 격차 0.8%p https://www.lawtv.kr/news/articleView.html?idxno=61871
-6. **새해** (언론사 24곳)
-   - 보신각부터 롯데타워까지… 새해 맞이 행사장 일대 ‘교통 통제’ https://biz.chosun.com/topics/topics_social/2026/12/31/LEILGU7R3FHNTBLQINRIWPEZXQ/?utm_source=naver&utm_medium=original&utm_campaign=biz
-   - 부산시, 정미년 새해 달라지는 제도·시책 50가지 공개 https://www.gukjenews.com/news/articleView.html?idxno=3797296
-   - 고유가에 올해 물가 2.7% 상승 …새해도 물가 불안 지속 우려 https://www.straightnews.co.kr/news/articleView.html?idxno=318986
-7. **금리** (언론사 21곳)
-   - 미 연준, 대다수가 금리 인상에 찬성…'빅스텝'도 거론 https://www.sidae.com/article/2026123109045124380
-   - 미 연준 12월 의사록, 추가 금리 인상 공감대…50bp 인상론도 https://www.ngonews.kr/news/articleView.html?idxno=247584
-   - 서울시, 노후주택 수리비 1200만원 지원하고 연 0.7% 금리로 6000만원 대... https://biz.chosun.com/real_estate/real_estate_general/2026/12/31/JP7PJVCJKZHFXDN5UY2LHDGIBY/?utm_source=naver&utm_medium=original&utm_campaign=biz
-8. **연준** (언론사 19곳)
-   - 美 연준 ‘빅스텝’ 거론에 다우 5만선 붕괴 [뉴욕증시] https://www.mk.co.kr/article/12246683
-   - 미 연준, 대다수가 금리 인상에 찬성…'빅스텝'도 거론 https://www.sidae.com/article/2026123109045124380
-   - 미 연준 12월 의사록, 추가 금리 인상 공감대…50bp 인상론도 https://www.ngonews.kr/news/articleView.html?idxno=247584
-9. **반도체** (언론사 18곳)
-   - [애널픽] 코스피 연초 반등 모색…반도체 실적·美 지표 관건 https://theviewers.co.kr/View.aspx?No=4381117
-   - 대신證 "5200선 밑돈 코스피 …새해 반도체 실적·CES가 첫 시험대" https://www.news1.kr/finance/general-stock/6403954
-   - 전남광주 철도 망 11조대 확정…반도체부터 우주산업까지 잇는다 https://www.mt.co.kr/policy/2026/12/31/2026123020385179256
-10. **코스피** (언론사 16곳)
-   - 코스피 자사주 매입 여력 내년 시총 17% 전망…삼전닉스 빼면 5~6% https://www.raonnews.com/news/article.html?no=64058
-   - [애널픽] 코스피 연초 반등 모색…반도체 실적·美 지표 관건 https://theviewers.co.kr/View.aspx?No=4381117
-   - 삼전닉스가 띄우고 끌어내렸다…요동친 올해 코스피 https://www.edaily.co.kr/News/Read?newsId=02000806645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+4. **월급·생활 속 경제** (언론사 43곳)
+   - 4인가구 생계 급여 222만원으로… 저소득 노인 기초연금 38만원 [새해 달... https://www.fnnews.com/news/202612301635318923
+   - 연차 5일 반차로 쪼개 쓴다…아동기본수당 월 최대 60만원 [2027년 이렇게... https://www.sedaily.com/article/20132921?ref=naver
+   - [새해바뀌는것] 아동수당 월 최대 60만원·출산 땐 2000만원…취업 청년... https://view.asiae.co.kr/article/2026122815404713921
+5. **물가** (언론사 34곳)
+   - 한은 "내년 1월 물가 3% 내외 상승 전망" http://www.enewstoday.co.kr/news/articleView.html?idxno=2510503
+   - 12월 물가 상승 률 2.9%…"1월 3%로 높은 수준 지속" https://www.asiatoday.co.kr/kn/view.php?key=20261231010012221
+   - 중동전쟁 여파에 연간 물가 2.7% 상승 …3년 만에 최고 https://www.fntoday.co.kr/news/articleView.html?idxno=413493
+6. **새해** (언론사 22곳)
+   - 청년월세 지원 18세부터…월세 세액공제 한도 1400만원 [새해 달라지는... https://www.fnnews.com/news/202612301542416452
+   - 4인가구 생계 급여 222만원으로… 저소득 노인 기초연금 38만원 [새해 달... https://www.fnnews.com/news/202612301635318923
+   - 유아 무상교육 3~5세 확대⋯어린이집 급ㆍ간식비 지원 [새해 달라지는 ... https://www.etoday.co.kr/news/view/2666561
+7. **코스피** (언론사 19곳)
+   - 올해 코스피 올랐는데 개미들은 망연자실 http://www.smedaily.co.kr/news/articleView.html?idxno=368304
+   - ['26 송년] 거침없이 달렸던 코스피 …새해엔 '황소의 기운' 다시 한번 https://news.tf.co.kr/read/photomovie/2406379.htm
+   - 대신證 "새해 코스피 반등 기대…삼성전자 실적·CES 주목" https://www.ajunews.com/view/20261231095104080
+8. **철도** (언론사 16곳)
+   - [2026 핫클릭 ③] 인천3호선·용현서창선 등 제2차 인천도시 철도 망계획... https://www.incheontoday.com/news/articleView.html?idxno=328461
+   - [연말결산] 지역 넘나드는 철도 망‥트램 시너지 '관건' https://www.usmbc.co.kr/NewsArticle/881879
+   - 경북도, 철도 망 11개 신규사업 국가계획 반영…22조1626억 규모 https://www.kukinews.com/article/view/kuk202612310032?mtm_campaign=naver
+9. **산재보험료율 동결** (언론사 8곳)
+   - 내년 산재보험료율 1.47%로 4년 연속 동결 https://www.safetynews.co.kr/news/articleView.html?idxno=252389
+   - 내년 산재보험료율 1.47% 동결 https://www.naeil.com/news/read/614186?ref=naver
+   - 2027년 업종별 평균 산재보험료율(1.47%) 동결 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796178&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-31&endDate=2026-12-31&srchWord=&period=
+10. **증시** (언론사 13곳)
+   - 12년만에 최저치 기록한 IPO…무신사 등 대어들 증시 입성 준비 https://www.m-i.kr/news/articleView.html?idxno=2036876
+   - 새해 첫 증시 1월 4일 오전 10시 개장…평소보다 1시간 늦춰 https://www.news2day.co.kr/article/20261231500067
+   - 2027년 한미 증시 전망 '극과 극'…새해 방향 가를 'AI· 금리 ' http://www.newsprime.co.kr/news/article.html?no=761398
 
 ## 신청 마감 임박
 - 충남대 통합안 평의회서 부결… 신청 서 제출도 '불투명' (마감 2026-12-31) https://www.joongdo.co.kr/web/view.php?key=20261230010010346
@@ -51,33 +51,33 @@
 - [완주·남원·순창·장수 24시] 완주군, 2026년 거침없는 대도약 '전북 4... (마감 2027-01-22) https://www.sisajournal.com/news/articleView.html?idxno=399090
 
 ## 최근 24시간 소식
-- 늙어 가는 제조업? 피지컬 AI로 살리는 길 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298334&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- 창녕군, 2027년 농식품 바우처 지원사업 신청 접수 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5101213
-- "FOMC 의사록 새 내용 없어, 달러 상승 폭 제한적"<유진투자證> (news2day.co.kr) https://www.news2day.co.kr/article/20261231500035
-- 올해 소비자 물가 2.7% 상승 …3년 만에 최고, 고유가 영향 (issuenbiz.com) http://www.issuenbiz.com/news/articleView.html?idxno=83213
-- 성동 67.5%↓ 도봉 65.8%↑…서울 아파트 ‘6억 이하’만 거래 늘었다 (chosun.com) https://www.chosun.com/economy/real_estate/2026/12/31/PUKSNAA6MJBZ5NIUW347IKBRMQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- [오늘 일본은] 닛케이, 사상 첫 6만선에서 한 해 마감…연간 상승폭 역... (pointe.co.kr) https://www.pointe.co.kr/news/articleView.html?idxno=89982
-- BNK證 “카카오, 플랫폼 유지ㆍAI 수익성이 관건⋯목표주가 유지” (etoday.co.kr) https://www.etoday.co.kr/news/view/2667203
-- 빗썸, 내년 1월 6일 테더마켓 개설…거래 수수료 무료 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065571625199206
-- 경북도, 철도 신규사업 11개 국가계획 반영… 비수도권에서 가장 많아 (kmib.co.kr) https://www.kmib.co.kr/article/20261231500076
-- 충청권 동서 교통망 확충 본격 시동 (naeil.com) https://www.naeil.com/news/read/614190?ref=naver
-- 고양특례시, 1월 4일 민선9기 조직개편 시행… 첨단산업·교통 혁신 속도 (ttlnews.com) http://www.ttlnews.com/news/articleView.html?idxno=3176953
-- 주민공동시설에 완성형 인프라까지… 대전 문창동 민간임대아파트 실수... (nongup.net) https://www.nongup.net/news/articleView.html?idxno=34282
-- 대만 화동종곡 열차, 두 산맥 사이 달린다 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434312
-- 신대구부산 고속도로 ㈜, 밀양 인재 육성 장학금 기탁 (shinailbo.co.kr) https://www.shinailbo.co.kr/news/articleView.html?idxno=5101212
-- 보신각부터 롯데타워까지… 새해 맞이 행사장 일대 ‘교통 통제’ (biz.chosun.com) https://biz.chosun.com/topics/topics_social/2026/12/31/LEILGU7R3FHNTBLQINRIWPEZXQ/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- 올해 직장인 장점 키워드 1위 '식사·식대'…채용은 AI 역량 중시 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261231500044
-- 위암 신약 나와도 표적검사는 절반…정밀의료 사각지대 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425545
-- 이노폴리스벤처협회, 대전정착형 청년일자리 사업 종료… ‘청끌기업’... (fnnews.com) https://www.fnnews.com/news/202612301303251727
-- 올해 소비자 물가 2.7% 올라...고유가·서비스 등에 3년만에 최고 (womennews.co.kr) https://www.womennews.co.kr/news/articleView.html?idxno=286318
-- 신용보증기금, IBK기업은행과 해외진출 기업 생산적 금융 지원 맞손 (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10984880?ref=naver
-- 경북 철도 신규사업 11개 국가계획 반영…22조1천626억 규모 (yna.co.kr) https://www.yna.co.kr/view/AKR20261231032600053?input=1195m
-- 부산시, 정미년 새해 달라지는 제도·시책 50가지 공개 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3797296
-- 전남광주, 고유가 피해 지원금 평가서 40억원 확보 (econovill.com) https://www.econovill.com/news/articleView.html?idxno=763004
-- [2026 증시 결산③] 400조원 시대 연 ETF…거래는 4배, 수익률은 0%대 (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=104194
-- [심양섭의 정론직격] 이재명은 감옥을 두려워하지 말고 국민을 두려워하... (pennmike.com) https://www.pennmike.com/news/articleView.html?idxno=135710
-- 11월 주택 인허가 80% 급감…지방 미분양은 다시 늘었다 (asiatime.co.kr) https://www.asiatime.co.kr/article/20261231500039
-- [2026 증시 결산②] 25년 만에 1200 넘었는데…700대로 추락한 코스닥 (newsian.co.kr) https://www.newsian.co.kr/news/articleView.html?idxno=104193
-- 美 연준 ‘빅스텝’ 거론에 다우 5만선 붕괴 [뉴욕증시] (mk.co.kr) https://www.mk.co.kr/article/12246683
-- 미 연준, 대다수가 금리 인상에 찬성…'빅스텝'도 거론 (sidae.com) https://www.sidae.com/article/2026123109045124380
-- 잠실의 미래 현금흐름에 베팅한 맥쿼리…8000억 투자 약정 [fn마켓워치] (fnnews.com) https://www.fnnews.com/news/202612310858375794
+- 청년월세 지원 18세부터…월세 세액공제 한도 1400만원 [새해 달라지는... (fnnews.com) https://www.fnnews.com/news/202612301542416452
+- 고속도로 휴게소에 2000원 커피…수원·인천발 KTX 개통 추진 [2027년 이... (sedaily.com) https://www.sedaily.com/article/20132919?ref=naver
+- SNS 조회수 180만회 터졌다…속옷 화보 찍은 30대 여성 정치인, 日 ‘발... (mk.co.kr) https://www.mk.co.kr/article/12246718
+- 소상공인 은행 대출이자 최대 3%p 지원 [새해 달라지는 것들] (fnnews.com) https://www.fnnews.com/news/202612301538560704
+- 아이 낳으면 최대 2000만원…노부부 기초연금 월 12만원 더 받는다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02194326645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 반차는 권리, 알바도 고용보험…달라지는 일터 [2027 이렇게 달라집니다... (economist.co.kr) https://economist.co.kr/article/view/ecn202612300007
+- 농어촌 기본소득 36개 군으로 는다…천원의 아침밥 지원 확대 [2027년 이... (sedaily.com) https://www.sedaily.com/article/20132918?ref=naver
+- 4인가구 생계 급여 222만원으로… 저소득 노인 기초연금 38만원 [새해 달... (fnnews.com) https://www.fnnews.com/news/202612301635318923
+- 연차 5일 반차로 쪼개 쓴다…아동기본수당 월 최대 60만원 [2027년 이렇게... (sedaily.com) https://www.sedaily.com/article/20132921?ref=naver
+- [아듀 '26] 2년 만에 터진 천만…세계가 주목한 'K무비' (tf.co.kr) https://news.tf.co.kr/read/entertain/2407366.htm
+- 탈북민 지방거주장려금 3배 오른다…1인 세대 최대 960만원 (news1.kr) https://www.news1.kr/nk/inter-korean/6403356
+- 유아 무상교육 3~5세 확대⋯어린이집 급ㆍ간식비 지원 [새해 달라지는 ... (etoday.co.kr) https://www.etoday.co.kr/news/view/2666561
+- '월 80만원' 벌면 고용보험 가입…연차 5일까지 '반차'로[새해 달라지는... (newsis.com) https://www.newsis.com/view/NISX20261231_0003930639
+- 청년 취업시 최대 1800만원⋯건설ㆍ조선업은 600만원 추가 [새해 달라지... (etoday.co.kr) https://www.etoday.co.kr/news/view/2666574
+- 새해 혼인신고 부부에 100만원…지방 국립대 신입생 등록금 무료 (yna.co.kr) https://www.yna.co.kr/view/AKR20261230180500002?input=1195m
+- 내년 혼인 지원금 100만원…저신용자 최대 200만원 긴급 대출 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355985?division=NAVER
+- 초급간부 월평균 보수 300만원⋯예비군 훈련비도 대폭 인상[새해 달라지... (etoday.co.kr) https://www.etoday.co.kr/news/view/2666956
+- 근로장려금 최대 360만원, 월세세액공제 연간 1400만원까지[경제분야 20... (khan.co.kr) https://www.khan.co.kr/article/202612311000111
+- [2027 달라지는 것] 4인 가족이면 월 60만원…'농어촌 기본소득' 36개 군... (newspim.com) https://www.newspim.com/news/view/20261230000711
+- [신년사] 오세훈 시장 "새로운 전성기 열 것…화두는 장풍파랑" (yna.co.kr) https://www.yna.co.kr/view/AKR20261231035300004?input=1195m
+- 세금 아끼는 청년 ISA…주가 빠지면 예금만 못해 (sidae.com) https://www.sidae.com/article/2026123013324714403
+- 한은 "내년 1월 물가 3% 내외 상승 전망" (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2510503
+- 26센트 인상에 담긴 최저임금의 정치경제학 (fortunekorea.co.kr) https://www.fortunekorea.co.kr/news/articleView.html?idxno=55332
+- 15차 석유 최고가격 발표 일주일 앞당겨…연내 해제 수순 밟나 (e-platform.net) http://www.e-platform.net/news/articleView.html?idxno=108359
+- 12월 물가 상승 률 2.9%…"1월 3%로 높은 수준 지속" (asiatoday.co.kr) https://www.asiatoday.co.kr/kn/view.php?key=20261231010012221
+- 새해엔 급전 대출금리 12.5%→4.5%…한도 200만원, 만기 10년으로 (mt.co.kr) https://www.mt.co.kr/finance/2026/12/31/2026123109295355230
+- 저신용자에 연 4.5% 급전 대출 …햇살론 이자 절반 돌려준다[새해 달라지... (newsis.com) https://www.newsis.com/view/NISX20261231_0003930525
+- 12년만에 최저치 기록한 IPO…무신사 등 대어들 증시 입성 준비 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2036876
+- [ETF 열전-2026 결산③] 220조원 거래된 '곱버스'…연간 수익률 -82% (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=908710
+- 올해 코스피 올랐는데 개미들은 망연자실 (smedaily.co.kr) http://www.smedaily.co.kr/news/articleView.html?idxno=368304

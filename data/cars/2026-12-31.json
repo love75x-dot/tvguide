@@ -1,15 +1,927 @@
 {
  "date": "2026-12-31",
- "updated": "2026-12-31T09:10:46.507087+09:00",
+ "updated": "2026-12-31T10:01:29.537025+09:00",
  "articles": [
+  {
+   "title": "국내 최장 주행거리 전기차는?…1회 충전 739km",
+   "link": "https://www.newsway.co.kr/news/view?ud=2026122914225639606",
+   "t": "2026-12-31T10:02:00+09:00",
+   "by": "newsway.co.kr",
+   "tags": [
+    "기아",
+    "수입차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "수입 전기차 두 배 팔렸는데…국내 자동차 산업도 웃었을까",
+   "link": "https://www.gpkorea.com/news/articleView.html?idxno=150120",
+   "t": "2026-12-31T10:02:00+09:00",
+   "by": "gpkorea.com",
+   "tags": [
+    "KGM·르노·GM",
+    "전기차",
+    "업계 이슈",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[미리보는 CES 2027] LG전자, AI 통합 전장 솔루션 공개",
+   "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452060",
+   "t": "2026-12-31T10:02:00+09:00",
+   "by": "einfomax.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"친구 차 옆에 주차해 줘\" 말 한마디면 끝…LG전자, 차량용 AI '온스파이...",
+   "link": "https://www.fnnews.com/news/202612310929524466",
+   "t": "2026-12-31T10:02:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[MTN NOW] 자율주행 실증차 15배로…현대차, 독자 AI 개발 속도전",
+   "link": "https://news.mtn.co.kr/article/2026123014531560900",
+   "t": "2026-12-31T10:02:00+09:00",
+   "by": "mtn.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG전자, AI 친화 모빌리티 통합 솔루션 공개",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726694",
+   "t": "2026-12-31T10:02:00+09:00",
+   "by": "digitaltoday.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "천안시, 내년 '천안대전환' 본격화 국비·본예산 역대 최대 규모",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3797476",
+   "t": "2026-12-31T10:02:00+09:00",
+   "by": "gukjenews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "본사 의존도 높을수록 '갑질'에 취약… 자동차 대리점 10곳 중 6곳 불공정...",
+   "link": "https://www.ajunews.com/view/20261231091359960",
+   "t": "2026-12-31T10:02:00+09:00",
+   "by": "ajunews.com",
+   "tags": [
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "ESG 선언에서 경영시스템으로, ISO53001의 과제 [ESG 세상]",
+   "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298616&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+   "t": "2026-12-31T10:01:00+09:00",
+   "by": "ohmynews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG전자, CES 2027서 AI 통합 전장 솔루션 ‘온스파이어’ 공개",
+   "link": "https://biz.chosun.com/it-science/ict/2026/12/31/S65ELOBKWRHX7CX3O5KEXO2FHM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "t": "2026-12-31T10:01:00+09:00",
+   "by": "biz.chosun.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG전자, 통합 전장 설루션 '온스파이어'로 AI 중심車 시대 연다",
+   "link": "https://www.nocutnews.co.kr/news/6629448?utm_source=naver&utm_medium=article&utm_campaign=20261231100038",
+   "t": "2026-12-31T10:01:00+09:00",
+   "by": "nocutnews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG전자, CES서 AI 통합 전장 ‘LG 온스파이어’ 공개…부품 넘어 플랫폼...",
+   "link": "https://www.mk.co.kr/article/12246664",
+   "t": "2026-12-31T10:01:00+09:00",
+   "by": "mk.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG전자, CES서 AI 전장 솔루션 'LG 온스파이어' 공개",
+   "link": "https://zdnet.co.kr/view/?no=20261231082520",
+   "t": "2026-12-31T10:01:00+09:00",
+   "by": "zdnet.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG전자, CES서 AI 통합 전장 솔루션 '온스파이어' 공개",
+   "link": "https://news.tf.co.kr/read/economy/2407417.htm",
+   "t": "2026-12-31T10:01:00+09:00",
+   "by": "tf.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"차량 수리비 20% 안 넘네\"…피해자만 연 1조원 덤터기",
+   "link": "https://www.hankyung.com/article/202612312830i",
+   "t": "2026-12-31T10:01:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "중고차·시세"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "부산서 10대 탄 오토바이 사고 잇따라…2명 사망·2명 부상",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917783&plink=ORI&cooper=NAVER",
+   "t": "2026-12-31T10:00:00+09:00",
+   "by": "sbs.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "회장실로 모은 조현범표 혁신 구상",
+   "link": "http://www.00news.co.kr/news/articleView.html?idxno=109187",
+   "t": "2026-12-31T10:00:00+09:00",
+   "by": "00news.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG전자 CES 2027서 AI 통합 전장 솔루션 'LG 온스파이어' 공개",
+   "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089383",
+   "t": "2026-12-31T10:00:00+09:00",
+   "by": "newsclaim.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[CES 2027] 은석현 LG전자 사장 \"AI, 차량 부가기능 넘어 핵심으로\"",
+   "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309699",
+   "t": "2026-12-31T10:00:00+09:00",
+   "by": "financialpost.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[CES 2027] 자동차 '두뇌' 경쟁…SDV 넘어 AI로 주행 ·편의기능 통합",
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2125283",
+   "t": "2026-12-31T10:00:00+09:00",
+   "by": "4th.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG전자, 'CES 2027'서 AI 통합 전장 솔루션 공개…미래차 시장 공략",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519513",
+   "t": "2026-12-31T10:00:00+09:00",
+   "by": "pinpointnews.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG전자, CES 2027서 전장 새 이름 'LG 온스파이어' 선보인다",
+   "link": "http://www.newsdream.kr/news/articleView.html?idxno=125431",
+   "t": "2026-12-31T10:00:00+09:00",
+   "by": "newsdream.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG전자, 내달 CES서 AI 자동차 설루션 'LG 온스파이어' 공개",
+   "link": "https://www.yna.co.kr/view/AKR20261231033800003?input=1195m",
+   "t": "2026-12-31T10:00:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG전자, CES 2027서 '온스파이어' 첫선…AI 중심 자동차 시장 공략",
+   "link": "https://www.businessplus.kr/news/articleView.html?idxno=122375",
+   "t": "2026-12-31T10:00:00+09:00",
+   "by": "businessplus.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "성장할 中企 AI로 찾는다…점프업 확대·지분투자형 R&D 신설",
+   "link": "https://www.news1.kr/industry/sb-founded/6403965",
+   "t": "2026-12-31T10:00:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "5 자율주행 트랙터 임대 확대…AI 병해충 진단 372종으로[새해 달라지는...",
+   "link": "https://www.newsis.com/view/NISX20261230_0003929543",
+   "t": "2026-12-31T10:00:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG전자, 베일 벗은 '온스파이어'…AI로 전장사업 판 키운다",
+   "link": "https://www.dailian.co.kr/news/view/1734192/?sc=Naver",
+   "t": "2026-12-31T10:00:00+09:00",
+   "by": "dailian.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG전자, CES 2027서 AI 통합 전장 설루션 '온스파이어' 선봬",
+   "link": "https://www.sidae.com/article/2026123108353917110",
+   "t": "2026-12-31T10:00:00+09:00",
+   "by": "sidae.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "CCTV에 찍힌 내 얼굴, 동의 없이 AI 학습에 쓰일 수 있다[새해 달라지는...",
+   "link": "https://www.newsis.com/view/NISX20261230_0003929111",
+   "t": "2026-12-31T10:00:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG전자, 고객 맞춤형 AI 통합 전장 솔루션 'LG 온스파이어' 공개",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=763007",
+   "t": "2026-12-31T10:00:00+09:00",
+   "by": "econovill.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "'CES 2027' LG전자, AI 통합 전장 솔루션 'LG 온스파이어' 공개",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101247",
+   "t": "2026-12-31T10:00:00+09:00",
+   "by": "shinailbo.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG전자, AIDV 겨냥 통합 전장 'LG 온스파이어' 공개",
+   "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=278407",
+   "t": "2026-12-31T10:00:00+09:00",
+   "by": "asiaa.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "LG전자, 운전자 의도 읽는 AI 전장 솔루션 CES서 공개",
+   "link": "https://www.ekn.kr/web/view.php?key=20261231027019887",
+   "t": "2026-12-31T10:00:00+09:00",
+   "by": "ekn.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "대리점 17% \"본사 불공정행위 경험\"… 자동차판매 업 최다",
+   "link": "https://www.yna.co.kr/view/AKR20261231028500002?input=1195m",
+   "t": "2026-12-31T10:00:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "한 곳에 묶이니 갑질 2배…플랫폼·본사 종속에 불공정 커졌다",
+   "link": "https://view.asiae.co.kr/article/2026123108275353688",
+   "t": "2026-12-31T10:00:00+09:00",
+   "by": "view.asiae.co.kr",
+   "tags": [
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "공정위, 2026년도 대리점거래 서면실태조사 결과 발표",
+   "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001368",
+   "t": "2026-12-31T10:00:00+09:00",
+   "by": "intn.co.kr",
+   "tags": [
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "사고로 떨어진 차값 48만원, 보상은 2만원?…\"보험 약관 손봐야\"",
+   "link": "https://www.newsis.com/view/NISX20261230_0003930323",
+   "t": "2026-12-31T10:00:00+09:00",
+   "by": "newsis.com",
+   "tags": [
+    "중고차·시세"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "\"현행 자동차보험, 사고차량 시세 하락 손해 4%만 보상\"",
+   "link": "https://www.yna.co.kr/view/AKR20261231042100003?input=1195m",
+   "t": "2026-12-31T10:00:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "중고차·시세"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "한국앤컴퍼니, '조현범 혁신 컨트롤타워' 띄운다…AI·모빌리티 신사업...",
+   "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574510243055",
+   "t": "2026-12-31T09:58:00+09:00",
+   "by": "megaeconomy.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "부산서 10대 오토바이 사고 잇따라…2명 사망·2명 부상",
+   "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752810&ref=A",
+   "t": "2026-12-31T09:56:00+09:00",
+   "by": "kbs.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "부산 강서구서 한밤중 달리던 오토바이 연석 충돌…10대 2명 사망",
+   "link": "https://www.newspim.com/news/view/20261231000192",
+   "t": "2026-12-31T09:55:00+09:00",
+   "by": "newspim.com",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "한국앤컴퍼니그룹, 회장실 신설·법무실 확대..지주사 컨트롤타워 강화",
+   "link": "http://www.breaknews.com/1265777",
+   "t": "2026-12-31T09:54:00+09:00",
+   "by": "breaknews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "부산서 10대 탄 오토바이 사고 잇따라…2명 사망·2명 부상(종합)",
+   "link": "https://www.yna.co.kr/view/AKR20261231027201051?input=1195m",
+   "t": "2026-12-31T09:51:00+09:00",
+   "by": "yna.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "내년도 보조금 으로 소비 떠받치는 中…890억위안 조기 투입",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02151686645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-12-31T09:49:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [
+    "보조금"
+   ],
+   "moto": false
+  },
+  {
+   "title": "부산서 10대 오토바이 사고 잇따라…2명 사망·2명 부상(종합)",
+   "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261231.99099010271",
+   "t": "2026-12-31T09:49:00+09:00",
+   "by": "kookje.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "삼성SDI, 美 배터리사업 '독자생존' 승부수..스텔란티스 합작 청산 1조 ...",
+   "link": "https://kpenews.com/View.aspx?No=4381211",
+   "t": "2026-12-31T09:46:00+09:00",
+   "by": "kpenews.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[2027 금융 무엇이 바뀌나] 非은행권 'PF 한도' 신설·중금리 인정 폭 확...",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519480",
+   "t": "2026-12-31T09:46:00+09:00",
+   "by": "pinpointnews.co.kr",
+   "tags": [
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "부산 대연동서 오토바이 와 승용차 충돌…10대 2명 다쳐",
+   "link": "http://www.yonhapnewstv.co.kr/news/AKR20261231094249Oyh",
+   "t": "2026-12-31T09:43:00+09:00",
+   "by": "yonhapnewstv.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "환율, 1330원대 초반서 등락…美 추가 긴축·연말 환전 수요 변수",
+   "link": "https://www.news2day.co.kr/article/20261231500057",
+   "t": "2026-12-31T09:42:00+09:00",
+   "by": "news2day.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "12월 4주차 해외 ESG 핫클립",
+   "link": "https://www.impacton.net/news/articleView.html?idxno=31294",
+   "t": "2026-12-31T09:40:00+09:00",
+   "by": "impacton.net",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "12월 4주차 국내 ESG 핫클립",
+   "link": "https://www.impacton.net/news/articleView.html?idxno=31293",
+   "t": "2026-12-31T09:40:00+09:00",
+   "by": "impacton.net",
+   "tags": [
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "한국앤컴퍼니그룹, 회장실 신설·법무실 확대···지주사 역할 강화",
+   "link": "https://www.smartbizn.com/news/articleView.html?idxno=163994",
+   "t": "2026-12-31T09:40:00+09:00",
+   "by": "smartbizn.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "만트럭버스코리아, 소비자 선정 상용차 브랜드 2년 연속 대상",
+   "link": "https://biz.heraldcorp.com/article/10984942?ref=naver",
+   "t": "2026-12-31T09:38:00+09:00",
+   "by": "biz.heraldcorp.com",
+   "tags": [
+    "신차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "신차 보다 눈길 끈 '낡은 전기차'…상하이서 본 中 전동화의 저력[르포]",
+   "link": "https://www.newsway.co.kr/news/view?ud=2026123013064773531",
+   "t": "2026-12-31T09:38:00+09:00",
+   "by": "newsway.co.kr",
+   "tags": [
+    "신차",
+    "현대",
+    "기아",
+    "전기차"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "한국앤컴퍼니그룹, '회장실' 신설·'법무실' 확대 개편…방범석·류창범...",
+   "link": "http://www.srtimes.kr/news/articleView.html?idxno=221752",
+   "t": "2026-12-31T09:38:00+09:00",
+   "by": "srtimes.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "부산 강서구서 오토바이 연석 충격…10대 남녀 2명 사망",
+   "link": "http://www.yonhapnewstv.co.kr/news/AKR20261231093327nbq",
+   "t": "2026-12-31T09:34:00+09:00",
+   "by": "yonhapnewstv.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "“새해 조직 혁신 고삐”… 한국앤컴퍼니, 회장실 신설·법무 조직도 ‘...",
+   "link": "https://www.viva100.com/article/20261231500094",
+   "t": "2026-12-31T09:34:00+09:00",
+   "by": "viva100.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[단독] 중국서 스케쳐스 유아동화 1706켤레 리콜 … 한국은 리콜 계획 없...",
+   "link": "https://www.ibabynews.com/news/articleView.html?idxno=159208",
+   "t": "2026-12-31T09:34:00+09:00",
+   "by": "ibabynews.com",
+   "tags": [
+    "리콜·결함"
+   ],
+   "cars": [],
+   "flags": [
+    "리콜"
+   ],
+   "moto": false
+  },
+  {
+   "title": "[산업진단] 2007년 새해 산업정책, 돈은 늘었지만···공장 투자 가를 ...",
+   "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751953",
+   "t": "2026-12-31T09:30:00+09:00",
+   "by": "polinews.co.kr",
+   "tags": [
+    "전기차",
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "부산 강서구서 오토바이 함께 탄 10대 남녀, 교통사고로 숨져",
+   "link": "https://www.pennmike.com/news/articleView.html?idxno=135714",
+   "t": "2026-12-31T09:30:00+09:00",
+   "by": "pennmike.com",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "車공장서 드론 생산·해저 로봇업체가 잠수정 공급… ‘군수기지’ 탈바...",
+   "link": "https://www.munhwa.com/article/11642466?ref=naver",
+   "t": "2026-12-31T09:30:00+09:00",
+   "by": "munhwa.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "부산서 밤사이 10대 오토바이 사고 잇따라…2명 사망·2명 부상",
+   "link": "https://news.tf.co.kr/read/national/2407448.htm",
+   "t": "2026-12-31T09:28:00+09:00",
+   "by": "tf.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "'경영복귀' 조현범 회장실 신설…그룹 혁신 직접 챙긴다",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=02076246645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "t": "2026-12-31T09:28:00+09:00",
+   "by": "edaily.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "한국앤컴퍼니그룹, 회장실 신설·법무실 확대···컨트롤타워 강화",
+   "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510495",
+   "t": "2026-12-31T09:28:00+09:00",
+   "by": "enewstoday.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[2026 산업계 HOT6 ⑥] 전기차 시장 판도 바뀌었다…테슬라 독주 속 중국...",
+   "link": "https://kidd.co.kr/news/248661",
+   "t": "2026-12-31T09:26:00+09:00",
+   "by": "kidd.co.kr",
+   "tags": [
+    "현대",
+    "기아",
+    "전기차",
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "한국앤컴퍼니그룹, 지주사 컨트롤타워 강화…회장실 신설·법무실 확대",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101274",
+   "t": "2026-12-31T09:26:00+09:00",
+   "by": "shinailbo.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "한국앤컴퍼니그룹, 회장실장 방범석·법무실장 류창범 임명",
+   "link": "https://www.seoultimes.news/news/article.html?no=2000104221",
+   "t": "2026-12-31T09:23:00+09:00",
+   "by": "seoultimes.news",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "한국앤컴퍼니그룹, 회장실 신설·법무실 확대...지주사 기능 강화",
+   "link": "http://www.popcornnews.net/news/articleView.html?idxno=146060",
+   "t": "2026-12-31T09:22:00+09:00",
+   "by": "popcornnews.net",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[GAM] \"아날로그 반도체주, AI 위험 낮은 기대주로 평가\"",
+   "link": "https://www.newspim.com/news/view/20261231000182",
+   "t": "2026-12-31T09:22:00+09:00",
+   "by": "newspim.com",
+   "tags": [
+    "판매·순위"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "[2026 재계 이슈 키워드] AI에 웃고 캐즘에 울고…재계 관통한 '생존공식...",
+   "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065571599335034",
+   "t": "2026-12-31T09:20:00+09:00",
+   "by": "megaeconomy.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "중고차 시장, 그랜저 1위... 2~5위는? [뉴스큐]",
+   "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501563",
+   "t": "2026-12-31T09:20:00+09:00",
+   "by": "newsq.co.kr",
+   "tags": [
+    "판매·순위"
+   ],
+   "cars": [
+    "그랜저"
+   ],
+   "flags": [
+    "판매 1위",
+    "중고차 시세"
+   ],
+   "moto": false
+  },
+  {
+   "title": "한국앤컴퍼니그룹, 회장실 신설…판사 출신 법무실장 영입",
+   "link": "https://www.news2day.co.kr/article/20261231500045",
+   "t": "2026-12-31T09:16:00+09:00",
+   "by": "news2day.co.kr",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
+  {
+   "title": "부산 강서구서 오토바이 가 중앙 연석 들이받아…10대 2명 숨져",
+   "link": "https://www.nocutnews.co.kr/news/6629418?utm_source=naver&utm_medium=article&utm_campaign=20261231091337",
+   "t": "2026-12-31T09:14:00+09:00",
+   "by": "nocutnews.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "한국앤컴퍼니, 그룹 경영체계 개편…회장실 신설·법무실 확대",
+   "link": "https://www.handmk.com/news/articleView.html?idxno=46468",
+   "t": "2026-12-31T09:14:00+09:00",
+   "by": "handmk.com",
+   "tags": [
+    "업계 이슈"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": false
+  },
   {
    "title": "[미리보는 CES 2027] 최다 로보틱스 기업 참가…두산·HL 차별점은",
    "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452023",
    "t": "2026-12-31T09:12:00+09:00",
    "by": "einfomax.co.kr",
    "tags": [
-    "업계 이슈",
-    "리콜·결함"
+    "리콜·결함",
+    "업계 이슈"
    ],
    "cars": [],
    "flags": [],
@@ -44,6 +956,18 @@
    "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261231.99099010262",
    "t": "2026-12-31T09:09:00+09:00",
    "by": "kookje.co.kr",
+   "tags": [
+    "오토바이"
+   ],
+   "cars": [],
+   "flags": [],
+   "moto": true
+  },
+  {
+   "title": "오토바이 막아 배달 늦었더니 \"음식 식었다\"…배달기사들 '분통'",
+   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190071.html",
+   "t": "2026-12-31T09:09:00+09:00",
+   "by": "tvchosun.com",
    "tags": [
     "오토바이"
    ],
@@ -213,8 +1137,8 @@
    "t": "2026-12-31T09:00:00+09:00",
    "by": "seoulfn.com",
    "tags": [
-    "신차",
-    "KGM·르노·GM"
+    "KGM·르노·GM",
+    "신차"
    ],
    "cars": [
     "렉스턴"
@@ -340,8 +1264,8 @@
    "t": "2026-12-31T08:50:00+09:00",
    "by": "hankyung.com",
    "tags": [
-    "전기차",
-    "업계 이슈"
+    "업계 이슈",
+    "전기차"
    ],
    "cars": [],
    "flags": [],
@@ -513,11 +1437,11 @@
    "t": "2026-12-31T08:31:00+09:00",
    "by": "zdnet.co.kr",
    "tags": [
-    "신차",
-    "현대",
     "기아",
     "수입차",
-    "업계 이슈"
+    "신차",
+    "업계 이슈",
+    "현대"
    ],
    "cars": [],
    "flags": [],
@@ -592,8 +1516,8 @@
    "by": "autotimes.co.kr",
    "tags": [
     "신차",
-    "전기차",
-    "업계 이슈"
+    "업계 이슈",
+    "전기차"
    ],
    "cars": [],
    "flags": [],

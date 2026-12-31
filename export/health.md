@@ -1,12 +1,12 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-01 00:08 (한국 시간)
+갱신: 2027-01-01 01:11 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 44건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용, 효능
 - **독감** (질환·증상, 기사 40건) · 많이 다룬 방향: 효능, 부작용
 - **당뇨** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 부작용, 효능, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
 - **수면** (운동·생활, 기사 14건) · 많이 다룬 방향: 먹는 법
-- **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법
+- **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법
 - **고혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 먹는 법, 부작용
 - **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 효능
 - **요가** (운동·생활, 기사 10건) · 많이 다룬 방향: 에 좋은
@@ -18,6 +18,8 @@
 - **염증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 김나영 디지털뉴트리션 대표, 개인 맞춤형 AI 사운드로 건강 관리 문턱 ... (venturesquare.net) https://www.venturesquare.net/1141427/
+- [사이테크+] 설탕보다 10만배 달콤한 단백질 타우마틴은 어떻게 단맛을... (yna.co.kr) https://www.yna.co.kr/view/AKR20261230128400009?input=1195m
 - [날씨] 수도권, 체감온도 영하 20℃ 강추위· · ·한랭 질환 주의보 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3798307
 - 송미령 농림축산식품부장관 (livesnews.com) https://www.livesnews.com/news/article.html?no=67704
 - [신년사] 건강보험심사평가원 홍승권 원장 (dailypharm.com) https://www.dailypharm.com/user/news/346279?REFERER=NP
@@ -46,5 +48,3 @@
 - 경희대병원 이상열 교수, 새해 해돋이 나섰다가 저 혈당 위험…당뇨병 환... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217743
 - 고려대 안암병원 "새해 운동, 강도보다 꾸준함이 중요" (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217740
 - 전주서원시니어클럽 '구강건강관리 프로젝트' 진행 (hyunbulnews.com) https://www.hyunbulnews.com/news/articleView.html?idxno=507217
-- 교원그룹, 지역아동센터 아동에 2800만원 상당 건강기능식품 기부 (breaknews.com) http://www.breaknews.com/1266067
-- 투어스 지훈, A형 독감 에 ‘2026 가요대제전’ 생방송도 불참..“안정 필... (osen.co.kr) http://www.osen.co.kr/article/G1112930592

@@ -1,10 +1,16 @@
 {
- "updated": "2027-01-01T00:08:40.009124+09:00",
+ "updated": "2027-01-01T01:11:34.827903+09:00",
  "car": [
   {
    "name": "LG전자",
-   "count": 36,
+   "count": 35,
    "items": [
+    {
+     "title": "LG전자, CES서 AI 전장 솔루션 ‘온스파이어’ 공개",
+     "link": "https://www.donga.com/news/Economy/article/all/20261231/135300109/2",
+     "t": "2027-01-01T00:31:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "LG전자, AI가 차량 기능 통합하는 전장 솔루션 '온스파이어' 공개",
      "link": "https://www.press9.kr/news/articleView.html?idxno=91317",
@@ -28,12 +34,6 @@
      "link": "https://economist.co.kr/article/view/ecn202612310035",
      "t": "2026-12-31T15:44:00+09:00",
      "by": "economist.co.kr"
-    },
-    {
-     "title": "LG전자, CES 2027서 AI 전장 솔루션 '온스파이어' 첫선",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=208290",
-     "t": "2026-12-31T15:40:00+09:00",
-     "by": "livebiz.today"
     }
    ]
   },
@@ -41,6 +41,12 @@
    "name": "트럼프",
    "count": 36,
    "items": [
+    {
+     "title": "트럼프의 연말 기습에 인플레 비상…팔란티어, 2배 성장할 사업은?[박신...",
+     "link": "https://www.hankyung.com/article/202701014475i",
+     "t": "2027-01-01T00:37:00+09:00",
+     "by": "hankyung.com"
+    },
     {
      "title": "트럼프, 중국산 차 美시장 진입 금지법 서명…\"정제구리 관세 15%\"",
      "link": "https://www.ngonews.kr/news/articleView.html?idxno=247702",
@@ -64,18 +70,12 @@
      "link": "https://www.etnews.com/20261231000156",
      "t": "2026-12-31T19:52:00+09:00",
      "by": "etnews.com"
-    },
-    {
-     "title": "트럼프, 중국산 자동차 2042년까지 봉쇄…미 시장 진입 원천 차단",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2125347",
-     "t": "2026-12-31T19:22:00+09:00",
-     "by": "4th.kr"
     }
    ]
   },
   {
    "name": "CES",
-   "count": 24,
+   "count": 23,
    "items": [
     {
      "title": "60돌 맞은 CES, 가전 넘어 AI·우주·정책 격전장으로",
@@ -183,8 +183,14 @@
   },
   {
    "name": "전기차",
-   "count": 17,
+   "count": 18,
    "items": [
+    {
+     "title": "中 전기차 정책 유턴… 수출혜택 축소전 ‘저가 밀어내기’ 우려",
+     "link": "https://www.donga.com/news/Economy/article/all/20261231/135300179/2",
+     "t": "2027-01-01T00:31:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "‘ESS 바람’ 탄 K배터리…‘본업’ 전기차 에선 중국에 밀려 ‘후진’",
      "link": "https://www.khan.co.kr/article/202612311918005",
@@ -208,12 +214,6 @@
      "link": "https://www.hidomin.com/news/articleView.html?idxno=736171",
      "t": "2026-12-31T13:58:00+09:00",
      "by": "hidomin.com"
-    },
-    {
-     "title": "中 전기차 90%…2027년 전기차 시장 전망",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726740",
-     "t": "2026-12-31T13:10:00+09:00",
-     "by": "digitaltoday.co.kr"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:08:40.009124+09:00",
+ "updated": "2027-01-01T01:11:34.827903+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -213,11 +213,17 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 12,
+   "count": 13,
    "angles": [
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "[사이테크+] 설탕보다 10만배 달콤한 단백질 타우마틴은 어떻게 단맛을...",
+     "link": "https://www.yna.co.kr/view/AKR20261230128400009?input=1195m",
+     "t": "2027-01-01T01:00:00+09:00",
+     "by": "yna.co.kr"
+    },
     {
      "title": "아미코젠, 독자 단백질 기술로 제약용 특수효소 등 생산… 세계특허 잇...",
      "link": "https://www.hankookilbo.com/news/article/A2026123114190003493?did=NA",
@@ -241,12 +247,6 @@
      "link": "https://weekly.chosun.com/news/articleView.html?idxno=61076",
      "t": "2026-12-30T23:08:00+09:00",
      "by": "weekly.chosun.com"
-    },
-    {
-     "title": "태아 조혈모세포, 단백질 합성 속도 6배 넘어도 비정상 단백질은 2배",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634298",
-     "t": "2026-12-30T18:26:00+09:00",
-     "by": "mdtoday.co.kr"
     }
    ]
   },

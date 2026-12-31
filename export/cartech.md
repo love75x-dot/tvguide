@@ -1,15 +1,15 @@
 # 오늘의 글감 · 카테크
-갱신: 2027-01-01 00:08 (한국 시간)
+갱신: 2027-01-01 01:11 (한국 시간)
 ## 지금 자동차 이슈
-1. **LG전자** (언론사 36곳)
+1. **LG전자** (언론사 35곳)
+   - LG전자, CES서 AI 전장 솔루션 ‘온스파이어’ 공개 https://www.donga.com/news/Economy/article/all/20261231/135300109/2
    - LG전자, AI가 차량 기능 통합하는 전장 솔루션 '온스파이어' 공개 https://www.press9.kr/news/articleView.html?idxno=91317
    - LG전자, CES 2027서 AI 전장 솔루션 공개… 차량용 SW 사업 강화 http://www.biztribune.co.kr/news/articleView.html?idxno=365419
-   - LG전자, AI 자동차 시장 공략 본격화…통합 전장 솔루션 '온스파이어' 공... https://www.dizzotv.com/site/data/html_dir/2026/12/31/2026123180024.html
 2. **트럼프** (언론사 36곳)
+   - 트럼프의 연말 기습에 인플레 비상…팔란티어, 2배 성장할 사업은?[박신... https://www.hankyung.com/article/202701014475i
    - 트럼프, 중국산 차 美시장 진입 금지법 서명…"정제구리 관세 15%" https://www.ngonews.kr/news/articleView.html?idxno=247702
    - 트럼프, 중국차 美 시장 진입 제한하는 법안에 서명 https://www.newscj.com/news/articleView.html?idxno=3462595
-   - 트럼프, 중국 자동차 미국 시장 진입 금지법 서명…사실상 무기한 봉쇄... https://weeklytrade.co.kr/news/view.html?section=1&category=136&item=&no=102989
-3. **CES** (언론사 24곳)
+3. **CES** (언론사 23곳)
    - 60돌 맞은 CES, 가전 넘어 AI·우주·정책 격전장으로 https://it.chosun.com/news/articleView.html?idxno=3000000004593
    - LG전자, CES 2027서 AI 전장 솔루션 공개… 차량용 SW 사업 강화 http://www.biztribune.co.kr/news/articleView.html?idxno=365419
    - LG전자, CES 2027서 AI 전장 솔루션 '온스파이어' 첫선 https://www.livebiz.today/news/articleView.html?idxno=208290
@@ -21,10 +21,10 @@
    - 내연기관 시대 끝?···현대차·기아 전동화 전략에 남은 '엔진의 가치... https://www.womaneconomy.co.kr/news/articleView.html?idxno=262900
    - 美 테네시주, 현대차·기아 제소…엔진 화재 고지 미흡 주장 https://www.mydaily.co.kr/page/view/2026123111594206024
    - 기아, 51년 만에 안방 1위…브리사 이후 처음으로 현대차 넘었다 https://www.todayeconomic.com/news/article.html?no=33539
-6. **전기차** (언론사 17곳)
+6. **전기차** (언론사 18곳)
+   - 中 전기차 정책 유턴… 수출혜택 축소전 ‘저가 밀어내기’ 우려 https://www.donga.com/news/Economy/article/all/20261231/135300179/2
    - ‘ESS 바람’ 탄 K배터리…‘본업’ 전기차 에선 중국에 밀려 ‘후진’ https://www.khan.co.kr/article/202612311918005
    - 새해 전기차 가격, 5천만원이 가른다 https://biz.sbs.co.kr/article_hub/20000356196?division=NAVER
-   - [아듀 2026년] 美 관세·中 전기차 공세…대전환 기로에 섰던 K-자동차 https://www.ajunews.com/view/20261231153738027
 
 ## 지금 화제인 차
 - **그랜저** 기사 7건 · 중고차 시세, 판매 1위
@@ -62,28 +62,34 @@
    - 연말 유통가 또 보안 도미노…hy·KFC·소노 개인정보 유출 https://www.mydaily.co.kr/page/view/2026123123041014327
    - KFC코리아 개인정보 유출 https://www.topstarnews.net/news/articleView.html?idxno=16315306
    - 한국MSD도 개인정보 유출 … 빅파마 이용 글로벌 임상 플랫폼마저 뚫렸... https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150294.html
-2. **보안** (언론사 34곳)
-   - 크렘린 연계 기술, 러시아 그림자 전쟁의 보안 위협으로 부상 https://www.tokenpost.kr/news/economy/463146
-   - 배경훈 "피지컬 AI 세계 1강 도전…보안 AI 신속 개발" https://www.edaily.co.kr/News/Read?newsId=01095526648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-   - ‘ 보안 관리 부실 은폐’ 현직 선관위 직원 2명 구속영장 기각 https://biz.chosun.com/topics/law_firm/2026/12/31/Y6ZVAP6R25G3ZE6ZYTG5HAOK6Y/?utm_source=naver&utm_medium=original&utm_campaign=biz
+2. **보안** (언론사 36곳)
+   - ' 보안 부실 은폐' 혐의 선관위 직원 2명 구속영장 기각 http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5239346
+   - [금융뒷담] 금감원 보안 전수점검에 금융권 ‘부글’ https://www.kmib.co.kr/article/20261231501659
+   - “AI 악용한 해킹 대비 보안 역량 강화를” https://www.donga.com/news/Economy/article/all/20261231/135299802/2
 3. **박종복 은행연합회장** (언론사 15곳)
    - [2027 신년사] 박종복 은행연합회장 "개인정보 유출사고 계기로 정보보... http://www.newslock.co.kr/news/articleView.html?idxno=143836
    - [신년사] 박종복 은행연합회장, "신뢰·미래·혁신으로 금융 경쟁력 높... http://www.bizwnews.com/news/articleView.html?idxno=157190
    - 박종복 은행연합회장 " AI 보안 강화하고 수익원 넓혀야" https://www.bloter.net/news/articleView.html?idxno=682939
-4. **해킹** (언론사 24곳)
+4. **해킹** (언론사 25곳)
+   - “AI 악용한 해킹 대비 보안 역량 강화를” https://www.donga.com/news/Economy/article/all/20261231/135299802/2
+   - 美 NSA “양자내성암호화 시급”… 구글 이어 앤트로픽까지 해킹 시도 https://www.kmib.co.kr/article/20261231501761
    - hy·KFC 잇단 해킹 …급여·근로계약 정보 까지 유출 http://www.4th.kr/news/articleView.html?idxno=2125351
-   - 볼보자동차코리아 DMS 해킹 당해…고객 이름·전화번호·생년월일 등 유... http://www.srtimes.kr/news/articleView.html?idxno=221849
-   - AI가 김정은 살찌운다…북한, 해킹 으로 10조원어치 코인 탈취 https://www.mk.co.kr/article/12247460
-5. **배경훈 부총리** (언론사 9곳)
+5. **배경훈 부총리** (언론사 10곳)
+   - [신년사] 배경훈 부총리 "프론티어 AI 개발 착수…피지컬 AI 세계 1강 도전... https://www.fnnews.com/news/202612311613220973
    - [2027 신년사] 배경훈 부총리 "프론티어 AI 개발·피지컬 AI 국산화 본격... https://it.chosun.com/news/articleView.html?idxno=3000000004630
    - 배경훈 부총리 " AI 강국 굳힌다…프론티어 AI 개발 착수” https://zdnet.co.kr/view/?no=20261231182209
-   - 배경훈 부총리 "프론티어 AI 개발 본격 착수"…글로벌 AI 강국 도약 https://news.mtn.co.kr/article/2026123118191924529
-6. **반도체** (언론사 17곳)
+6. **반도체** (언론사 18곳)
+   - 발목잡힌 中공장 장비 반입, 속 타는 K 반도체 https://www.donga.com/news/Economy/article/all/20261231/135300094/2
    - 외국 장비 없인 멈추는 중국 반도체 …중고 기계까지 뜯는다 https://www.g-enews.com/view.php?ud=2026123123425851898c1ed9d56c_1
    - 중국 반도체 기업, 미국 제재 앞두고도 외국산 장비 의존 여전 https://news.appstory.co.kr/daily19854
-   - 美 허가만 기다리는 삼성·SK…中 반도체 공장 불확실성 고조 https://www.mdtoday.co.kr/news/articleView.html?idxno=634591
 
 ## 최근 자동차·오토바이 소식
+- "캐나다 극진 대접한 中, 뒤에선 美에 '중견국 공동관리' 제안" (yna.co.kr) https://www.yna.co.kr/view/AKR20270101001300071?input=1195m
+- 중국차 독주 막아라… 새해엔 글로벌 ‘EREV 대전’ (kmib.co.kr) https://www.kmib.co.kr/article/20261231501667
+- 순천시 "중국 인공지능 기업과 함께 스마트도시 구상" (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000100876
+- 트럼프의 연말 기습에 인플레 비상…팔란티어, 2배 성장할 사업은?[박신... (hankyung.com) https://www.hankyung.com/article/202701014475i
+- 中 전기차 정책 유턴… 수출혜택 축소전 ‘저가 밀어내기’ 우려 (donga.com) https://www.donga.com/news/Economy/article/all/20261231/135300179/2
+- LG전자, CES서 AI 전장 솔루션 ‘온스파이어’ 공개 (donga.com) https://www.donga.com/news/Economy/article/all/20261231/135300109/2
 - [2027전망]LCK, 대격변 스토브리그에 5라운드 복귀…안방 롤드컵 탈환 정... (fomos.kr) https://www.fomos.kr/redirect/news_view?news_cate_id=39&entry_id=158629
 - [사설] 갈라파고스 규제에 멈춰 선 디지털 금융 혁신 (joongang.co.kr) https://www.joongang.co.kr/article/25492591
 - [윤희숙의 퍼스펙티브] 권력자가 절박함·진정성 안 보이면 구조개혁은... (joongang.co.kr) https://www.joongang.co.kr/article/25492587
@@ -98,14 +104,21 @@
 - 여객·화물 수요 증가로 성장 이어져…유가와 공급경쟁이 변수 (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=39078
 - 국가미래연구원, 2027년 경제전망 -국내 경제성장률 3.52% (ifs.or.kr) http://www.ifs.or.kr/bbs/board.php?bo_table=research&wr_id=11435
 - [2027년 신년 특집] ① 새해 한국경제 전망과 정책과제 - 국미연 예측 성... (ifs.or.kr) http://www.ifs.or.kr/bbs/board.php?bo_table=News&wr_id=56167
-- [신년사]최대호 안양시장, '계왕개래'…도시 혁신과 미래산업에 역점 (etnews.com) https://www.etnews.com/20261231000241
-- [전규열의 세계는 창업 중 : 글로벌 편] AI에는 돈이 넘치는데‧‧‧202... (polinews.co.kr) https://www.polinews.co.kr/news/articleView.html?idxno=752132
-- 테슬라 인도량 3년 만에 10% 반등 전망…그런데 대당 이익은 7,590달러로... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188160
-- [광화문에서/김도형]車 운반선 호황의 역설… 한국 車에 드리운 그늘 (donga.com) https://www.donga.com/news/Opinion/article/all/20261231/135300579/2
-- 경복궁서 스마트폰으로 AI 해설 듣는다 (segye.com) https://www.segye.com/newsView/20261231509658?OutUrl=naver
-- 헬멧 안 쓰고 달리다 중앙 연석에 '쾅'… 오토바이 사고에 10대 2명 참변 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190258.html
 
 ## 최근 IT 소식
+- 칩플레이션에 모바일 D램 1분기 최대 21% 뛴다…스마트폰 평균가 16.6% 오... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188170
+- 김나영 디지털뉴트리션 대표, 개인 맞춤형 AI 사운드로 건강관리 문턱 ... (venturesquare.net) https://www.venturesquare.net/1141427/
+- ' 보안 부실 은폐' 혐의 선관위 직원 2명 구속영장 기각 (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5239346
+- [금융뒷담] 금감원 보안 전수점검에 금융권 ‘부글’ (kmib.co.kr) https://www.kmib.co.kr/article/20261231501659
+- [신년사] 배경훈 부총리 "프론티어 AI 개발 착수…피지컬 AI 세계 1강 도전... (fnnews.com) https://www.fnnews.com/news/202612311613220973
+- 트럼프의 연말 기습에 인플레 비상…팔란티어, 2배 성장할 사업은?[박신... (hankyung.com) https://www.hankyung.com/article/202701014475i
+- ‘팔방미인’ AI 비서 찾는다면 빅테크로… KTX 예매는 ‘모두의 AI ’만 (chosun.com) https://www.chosun.com/economy/tech_it/2027/01/01/O6DMEQA7BZABNENMXLLV7BW57M/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 초지능 AI, ‘공장 일꾼’ 휴머노이드… 새해 AI는 세상을 어떻게 바꿀... (chosun.com) https://www.chosun.com/economy/tech_it/2027/01/01/B2EWXVLBO5CCFAEGLSCYA5BPIY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- “AI 악용한 해킹 대비 보안 역량 강화를” (donga.com) https://www.donga.com/news/Economy/article/all/20261231/135299802/2
+- 발목잡힌 中공장 장비 반입, 속 타는 K 반도체 (donga.com) https://www.donga.com/news/Economy/article/all/20261231/135300094/2
+- 갤럭시 S27, 프로 합류로 4종 체제…6.47인치에 2억 화소 카메라 탑재 거... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188165
+- 비영리 비트코인 지갑 Bither, 2027년 운영 종료…AI 시대 보안 비용 감... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188167
+- 美 NSA “양자내성암호화 시급”… 구글 이어 앤트로픽까지 해킹 시도 (kmib.co.kr) https://www.kmib.co.kr/article/20261231501761
 - “대체 어디까지 추락하나”…비트코인 투자자들 ‘집단 멘붕’, 사상 ... (segye.com) https://www.segye.com/newsView/20270101500315?OutUrl=naver
 - 외국 장비 없인 멈추는 중국 반도체 …중고 기계까지 뜯는다 (g-enews.com) https://www.g-enews.com/view.php?ud=2026123123425851898c1ed9d56c_1
 - [사설] 갈라파고스 규제에 멈춰 선 디지털 금융 혁신 (joongang.co.kr) https://www.joongang.co.kr/article/25492591
@@ -113,16 +126,3 @@
 - [신년사] 최인수 에너지신문 발행인 (energy-news.co.kr) https://www.energy-news.co.kr/news/articleView.html?idxno=231111
 - 경험, 의존했거나 무시했거나…증권사 연구원들의 '양극화 반성' (dailian.co.kr) https://www.dailian.co.kr/news/view/1734475/?sc=Naver
 - 삼성전자·SK하이닉스, 중국 공장 장비 반입 허가 갱신 난항 (kjdaily.com) https://www.kjdaily.com/article.php?aid=1798729637696862276
-- 크렘린 연계 기술, 러시아 그림자 전쟁의 보안 위협으로 부상 (tokenpost.kr) https://www.tokenpost.kr/news/economy/463146
-- [신년사] 에너지 기관장의 새해 메시지 ③ (energy-news.co.kr) https://www.energy-news.co.kr/news/articleView.html?idxno=231105
-- 새해 황금연휴에 세우는 2027년 재테크 전략은 (smartbizn.com) https://www.smartbizn.com/news/articleView.html?idxno=163967
-- [Rebuild Korea 신년기획 | ②인터뷰]정만기 한국산업연합포럼 회장 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026121320361646259
-- [테크 2027] AI 안경 시장 판 커진다…메타 수성·삼성 추격·애플 출격 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000003862
-- [2027 신년사] 배경훈 부총리 "프론티어 AI 개발·피지컬 AI 국산화 본격... (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000004630
-- 배경훈 부총리 " AI 강국 굳힌다…프론티어 AI 개발 착수” (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261231182209
-- 배경훈 부총리 "프론티어 AI 개발 본격 착수"…글로벌 AI 강국 도약 (mtn.co.kr) https://news.mtn.co.kr/article/2026123118191924529
-- [2027 it피플] 강대현 '던파' 살리기, 이승면 투자 재편… 시험대 오른 ... (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000004270
-- 배경훈 "피지컬 AI 세계 1강 도전…보안 AI 신속 개발" (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01095526648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- [2027 it피플] 통신 CEO, AI 사업 성과 검증…서로 다른 승부수 던졌다 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000004096
-- 머스크가 버린 파랑새, 주운 사람이 임자일까 [손혁의 IP 전략 노트] (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000004524
-- [2027 it피플] 최수연·정신아, AI 비서 시대에도 '국민 플랫폼' 지켜낼... (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000004025

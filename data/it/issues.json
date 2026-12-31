@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:08:40.009124+09:00",
+ "updated": "2027-01-01T01:11:34.827903+09:00",
  "all": [
   {
    "name": "개인정보 유출",
@@ -39,37 +39,37 @@
   },
   {
    "name": "보안",
-   "count": 34,
+   "count": 36,
    "items": [
+    {
+     "title": "' 보안 부실 은폐' 혐의 선관위 직원 2명 구속영장 기각",
+     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5239346",
+     "t": "2027-01-01T01:08:00+09:00",
+     "by": "mbn.mk.co.kr"
+    },
+    {
+     "title": "[금융뒷담] 금감원 보안 전수점검에 금융권 ‘부글’",
+     "link": "https://www.kmib.co.kr/article/20261231501659",
+     "t": "2027-01-01T00:48:00+09:00",
+     "by": "kmib.co.kr"
+    },
+    {
+     "title": "“AI 악용한 해킹 대비 보안 역량 강화를”",
+     "link": "https://www.donga.com/news/Economy/article/all/20261231/135299802/2",
+     "t": "2027-01-01T00:31:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "비영리 비트코인 지갑 Bither, 2027년 운영 종료…AI 시대 보안 비용 감...",
+     "link": "https://www.wikitree.co.kr/articles/1188167",
+     "t": "2027-01-01T00:30:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "크렘린 연계 기술, 러시아 그림자 전쟁의 보안 위협으로 부상",
      "link": "https://www.tokenpost.kr/news/economy/463146",
      "t": "2027-01-01T00:08:00+09:00",
      "by": "tokenpost.kr"
-    },
-    {
-     "title": "배경훈 \"피지컬 AI 세계 1강 도전…보안 AI 신속 개발\"",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=01095526648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2027-01-01T00:02:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "‘ 보안 관리 부실 은폐’ 현직 선관위 직원 2명 구속영장 기각",
-     "link": "https://biz.chosun.com/topics/law_firm/2026/12/31/Y6ZVAP6R25G3ZE6ZYTG5HAOK6Y/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2026-12-31T23:59:00+09:00",
-     "by": "biz.chosun.com"
-    },
-    {
-     "title": "‘선거시스템 보안 부실 은폐’ 선관위 직원 2명 구속 면해",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04644486645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-31T23:33:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "' 보안 부실 은폐' 선관위 공무원 2명 구속 불발…특검 영장 또 기각",
-     "link": "https://news.tf.co.kr/read/life/2407847.htm",
-     "t": "2026-12-31T23:28:00+09:00",
-     "by": "tf.co.kr"
     }
    ]
   },
@@ -111,8 +111,20 @@
   },
   {
    "name": "해킹",
-   "count": 24,
+   "count": 25,
    "items": [
+    {
+     "title": "“AI 악용한 해킹 대비 보안 역량 강화를”",
+     "link": "https://www.donga.com/news/Economy/article/all/20261231/135299802/2",
+     "t": "2027-01-01T00:31:00+09:00",
+     "by": "donga.com"
+    },
+    {
+     "title": "美 NSA “양자내성암호화 시급”… 구글 이어 앤트로픽까지 해킹 시도",
+     "link": "https://www.kmib.co.kr/article/20261231501761",
+     "t": "2027-01-01T00:28:00+09:00",
+     "by": "kmib.co.kr"
+    },
     {
      "title": "hy·KFC 잇단 해킹 …급여·근로계약 정보 까지 유출",
      "link": "http://www.4th.kr/news/articleView.html?idxno=2125351",
@@ -130,25 +142,19 @@
      "link": "https://www.mk.co.kr/article/12247460",
      "t": "2026-12-31T20:40:00+09:00",
      "by": "mk.co.kr"
-    },
-    {
-     "title": "볼보코리아 딜러시스템 해킹 …고객 정보 유출 우려",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2125350",
-     "t": "2026-12-31T20:38:00+09:00",
-     "by": "4th.kr"
-    },
-    {
-     "title": "[단독] 시흥산업진흥원 옛 그룹웨어 해킹 ...직원 3명 이메일 정보 유출",
-     "link": "https://www.kyeonggi.com/article/20261231580253",
-     "t": "2026-12-31T20:04:00+09:00",
-     "by": "kyeonggi.com"
     }
    ]
   },
   {
    "name": "배경훈 부총리",
-   "count": 9,
+   "count": 10,
    "items": [
+    {
+     "title": "[신년사] 배경훈 부총리 \"프론티어 AI 개발 착수…피지컬 AI 세계 1강 도전...",
+     "link": "https://www.fnnews.com/news/202612311613220973",
+     "t": "2027-01-01T00:45:00+09:00",
+     "by": "fnnews.com"
+    },
     {
      "title": "[2027 신년사] 배경훈 부총리 \"프론티어 AI 개발·피지컬 AI 국산화 본격...",
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004630",
@@ -172,19 +178,19 @@
      "link": "https://www.mk.co.kr/article/12247121",
      "t": "2027-01-01T00:01:00+09:00",
      "by": "mk.co.kr"
-    },
-    {
-     "title": "[신년사] 배경훈 부총리 “프론티어 AI 개발 본격 착수…피지컬 AI 세계...",
-     "link": "https://www.ddaily.co.kr/page/view/2026123118530974070",
-     "t": "2027-01-01T00:01:00+09:00",
-     "by": "ddaily.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 17,
+   "count": 18,
    "items": [
+    {
+     "title": "발목잡힌 中공장 장비 반입, 속 타는 K 반도체",
+     "link": "https://www.donga.com/news/Economy/article/all/20261231/135300094/2",
+     "t": "2027-01-01T00:31:00+09:00",
+     "by": "donga.com"
+    },
     {
      "title": "외국 장비 없인 멈추는 중국 반도체 …중고 기계까지 뜯는다",
      "link": "https://www.g-enews.com/view.php?ud=2026123123425851898c1ed9d56c_1",
@@ -208,12 +214,6 @@
      "link": "https://www.mt.co.kr/industry/2026/12/31/2026123118030774978",
      "t": "2026-12-31T19:04:00+09:00",
      "by": "mt.co.kr"
-    },
-    {
-     "title": "반도체 소부장 안성캠퍼스 최종 승인…K- 반도체 밸류체인 핵심 후방기지...",
-     "link": "https://view.asiae.co.kr/article/2026123117221963700",
-     "t": "2026-12-31T17:22:00+09:00",
-     "by": "view.asiae.co.kr"
     }
    ]
   }

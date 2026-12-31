@@ -1,55 +1,26 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2027-01-01 00:08 (한국 시간)
+갱신: 2027-01-01 01:11 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 연기대상 초유의 돌발 상황…진기주, 시상 도중 잠들어 일동 '당황'[... (기사 1건) https://news.nate.com/view/20261231n27964
-- 손현주, 우수상 받고 SBS에 뼈 있는 한마디…"상 하나 만드는 거 별... (기사 4건) https://news.nate.com/view/20261231n30759
+- 손현주, 우수상 받고 SBS에 뼈 있는 한마디…"상 하나 만드는 거 별... (기사 5건) https://news.nate.com/view/20261231n30759
 - 소지섭, 상 떨어뜨리며 넘어질 뻔…방송사고 아닌 '손현주 도발' 퍼... (기사 1건) https://news.nate.com/view/20261231n30832
-- 前연인 하니 보고있는데…김준수 축하 공연, 특별한 인연 송중기도 ... (기사 2건) https://news.nate.com/view/20261231n29056
+- 前연인 하니 보고있는데…김준수 축하 공연, 특별한 인연 송중기도 ... (기사 7건) https://news.nate.com/view/20261231n29056
 - 김지원, '대선배' 손현주에 전부 양보…기싸움 사라진 역대급 '훈훈... (기사 1건) https://news.nate.com/view/20261231n30120
-- [속보] 남궁민·장혁, 공동 대상 터졌다…남궁민, 26년 만에 '트리플크라... (기사 1건) https://news.nate.com/view/20261231n30693
+- [속보] 남궁민·장혁, 공동 대상 터졌다…남궁민, 26년 만에 '트리플크라... (기사 2건) https://news.nate.com/view/20261231n30693
 - 야노시호는 진짜 꾸벅, 진기주는 잠든 척…KBS 시상식 휩쓴 '졸음 소동'... (기사 1건) https://news.nate.com/view/20261231n29836
 - 소지섭·윤경호는 '기립박수' 환호했는데…'차예련 논란' 의식? →주상욱... (기사 2건) https://news.nate.com/view/20261231n29301
 - '냉동미남' 김래원 뭐하고 사나 봤더니…시상식 깜짝 등장 '복귀' 예고 [순... (기사 1건) https://news.nate.com/view/20261231n30541
 - "보아가 다시 데뷔한 줄"…이수만 걸그룹 아이찡, 대놓고 '리틀보아' 샤... (기사 1건) https://news.nate.com/view/20261231n29391
 - 이세희, 조연상 수상 후 횡설수설…결국 신동엽 "혼잣말 그만 하시고" [S... (기사 1건) https://news.nate.com/view/20261231n29874
 - [TD포토] 김지원 '순백의 여신' (기사 1건) https://news.nate.com/view/20261231n27122
-- 'KBS 연기대상' 송중기, '태후' 이후 11년 만에 복귀…박지현과 로맨스 [... (기사 3건) https://news.nate.com/view/20261231n29212
 - 안은진, 무반주 '체포하겠어' 생방송으로 선보였다···'♥서강준'도 함... (기사 1건) https://news.nate.com/view/20261231n28677
 - '결별 소식' 임지연·정은채, 볼살이 쏙 들어갔네…한층 야윈 듯한 연말 근... (기사 1건) https://news.nate.com/view/20261231n27893
 - 함은정 결혼생활 공개됐다…"시어머니가 차려준 생일상 싹 다 먹어" [KBS... (기사 1건) https://news.nate.com/view/20261231n29613
 - '살 더 빠졌나?' 손나은, 뼈말라 팔뚝 눈길 [MK포토] (기사 1건) https://news.nate.com/view/20261231n26334
 - '44세' 한가인, 편의점 김밥 데워 먹는 줄 몰랐다…"처음 들어" 충격 (자유... (기사 1건) https://news.nate.com/view/20261231n28787
-- 유재석 대상…전무후무한 통산 22번째 대기록 "모든 순간 감사해" [SBS ... (기사 2건) https://news.nate.com/view/20261231n00455
+- 유재석 대상…전무후무한 통산 22번째 대기록 "모든 순간 감사해" [SBS ... (기사 5건) https://news.nate.com/view/20261231n00455
 - [속보] 이혜영, 이상민과 공방 입 열었다…"부정확한 표현 사과, 경제적 피... (기사 2건) https://news.nate.com/view/20261231n14236
+- 故 구하라 금고 도둑, 이대로 묻히나…"공소시효 2주" vs "3년 더" (기사 1건) https://news.nate.com/view/20261231n17442
 
 ## 최근 연예 기사
-- '9세 연하♥' 허경환, 결혼 철통 보안이었나…절친 양상국도 "몰랐다" (하하PD) (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNZTROUkJ5c29FR3IxLXZCZ1BOQ2ZLU09rcVMtaVBGcE9jcmdXUFVWODF4NE81OEMwNVJJb2J2ZmpLaGVIektHLTltQkU0dWdaOTYtRA?oc=5
-- 와 , 갑자기 야구 드라마가 풍년?! (울산저널i) https://news.google.com/rss/articles/CBMic0FVX3lxTE1oR2ZEa2t6UW95ZUhwZ0xuekZZd05rbGFObUNmZnNfVlA2RzdTdC1YWTVXS2RNQ1FZNEt0bThYQlVtUWdFWHV1a1NCaHdwa0ZDWFBKUDNEa1pXdzF2aHQ0cWF5NUhWMnZKeFkwQVY1WVpYOVU?oc=5
-- ‘닥터X’에 팀워크상 뺏긴 ‘김부장’ 올해의 드라마상 쾌거 “이 상이 더 무겁네요” [SBS 연기대상] (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tRG9yVG1NOVZBazU0NDRXVDY1cjFTY0h0SEtURXp2dFMxNHdleEplMHROVGpzMjBTYmRvZjF4c2tlRW01dmY0cDFtVkFzNGk2VV95TTdVWjFrQ2syNDFYNHdPT0JWYkRM?oc=5
-- 지석진 예능인상 수상 “3년 만에 다시 큰 상” (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mWFlCejlhQ3pTYkhDZTF6TDkxTXFDdTZpcVFjTG0xME50NXlfLURydFNUNkRhSkw0T2o1MVA0U3hMZ0ZuZXlIeUV0TQ?oc=5
-- [KBS 연기대상] 남궁민·장혁 공동 대상…그랜드슬램 달성에 서강준·남지현 3관왕 (종합) (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GR3pILXhKYTBweU5UQmp1SXpkN3YwWXVTWFA3REJYdjRJRHEyRGlWU3RUbnVsZHhCRFpEQ0dVT2tmYVNTcHA0S045VlB1c0hHeE42Q2h6RFItYVU?oc=5
-- [SBS연기대상] '김부장', 이견 없는 '올해의 드라마'…소지섭 "많은 사랑 감사" (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZVlBJSm1jWkxUMGlUbWNmVlVfQlBRRjFIemZZWlFuRU85Qk05Z3BIdnU3aVNJUmVjOURrQjJ1NTNJTkNWX0dxT09WM056bFk?oc=5
-- 소지섭 '김부장', 올해의 드라마상 [2026 SBS 연기대상] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5ib241eE1MNXVKa0hMaW5kSE1lLVQyTmdZRW5tTEQ3MlRyeG52ejVlRHJfNndld2N3NTZFOWQ2TU91UDlWc3BHbDJqOWxEeDM1X2k0V05zZGk3S0FQeWlXbDBKcEZrUDBmWmpYdmNGNzFPZTQ?oc=5
-- 남궁민, 男배우 최초 방송3사 연기대상 그랜드슬램 "드라마가 하루의 위로가 되길" (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE52ZXV4RklhYkVuSjVGVG1ONWJnUFd6WUpabTBqR0t0UWJsRTU3SVpLOWJVbXg4UWZyN2tWRE43YjRHNi1CNEFFUDgxMGhoZTdFUmlzY1pyODk5RnZ4bXR2Y0pjVE1BZw?oc=5
-- 남궁민, 장혁과 공동 대상 3사 그랜드슬램 달성 “아픈 부친께 상 바쳐”(종합)[KBS 연기대상] (뉴스엔) https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CMVppMHJKUHRpQkpPV3Q1UUg1ZFVYbEhDOVFKVjBseVVmdHVfMHFLVkhIbHFkd0NvLVY4QzQ1SjhIeE5fcGk2cDdJbDIxR3BnaUhIWEJWWlQtazhvVEtmQWo1dU1yX2xh?oc=5
-- 김희정, KBS 연기대상 일일드라마 우수상…‘붉은 진주’·‘엄마가 미쳤어요’ (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE05Q2NPaUdHNjVMWlY0aW0tWjgza0JfR0hBUEtMOWZvbU9lMkVRTTlTT3I0a0NvSHBvc1FnSmdwNW9uZ1dYWk9MMGtKVQ?oc=5
-- HBO 판타지 드라마 순서: 《왕좌의 게임》 다음 《하우스 오브 드래곤》 (Martin Cid Magazine) https://news.google.com/rss/articles/CBMipwFBVV95cUxNX0ZCTEs3UHlQVm53WXpLQXJ6RlFSOXlTUUF2ZjNURzdwa1hIOXJZQ2VyaVB5TklObjJtVjdYVXRCblRaNVR6YWlMSzFqLVRCOVU0cUkya0VsaVkwZkQyT082UVQ2c3lRUDd6eTliRXlyVUJZcFRmZ1VTRjU5TWRxMzBBRGFxY0hnNmJJd0FpUC13SXlIZVo3RmowRVd5ek9SaVNSbTY2Zw?oc=5
-- 남궁민, KBS 첫 대상…“입원하신 아버지께 이 상 바칩니다” [KBS 연기대상] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE83a1d1d0g4Wk8xZC1lM3hXMy16bC1UWjgyTVlQSDhtTmFsLXZqLWo3TF9TdlNjRWxoWHQ4VjRGbk5SWVRNeTZuNmkzT3dGSlhUbkxodW5WWnZpLTg?oc=5
-- 'KBS 연기대상' 하석진·서강준·남지현, 나란히 '최우수상'… "상에 걸맞게 연기할 것" (한국일보) https://news.google.com/rss/articles/CBMibkFVX3lxTFBIMTQwc3RUQzZWaXFVS0lCX2x3WVRTd1VfQXgzbWtKeE9MUDl3TEtXT29NSU9YWlhxaWd2Y1FFeFJIZm9XN2xkOUpxckhiQmQ0ZV85bjR1dHgycGZLSE9Palc4dkF3TkZqT2ZOT1F30gFzQVVfeXFMTzczQXJ4QkNPeWlaSWFjUUZKajZSZHU4Mlp3SVNjZWRrSHlkUWJVQUxySUZSWFZ2OW04QXhUcnQxZ2dJMmp5RFcxbU41ZFJfM2U4X1RfWWZ5eVhTQjFkdE1uWUpNVmdoaGZqUVUtb0JINlpZSQ?oc=5
-- 2027년 첫 열애설에 ‘뷔·장원영’ 소환…’ㄱㅌㅎ♥ㅈㅇㅇ’ 초성글 확산 (mhnse.com) https://news.google.com/rss/articles/CBMiY0FVX3lxTE16RzA0dndGYWNpWmFKaFBwVU9WeHlQdVpSdFNhWUFKN2h4eC02TU1mWE1lMzhSR0E3LVhtS3pSWnVnV0JFU3R0VUxkNWg1aUVybGFpbGNvY0t1NDN4M0tJaFd0VQ?oc=5
-- [뉴스워커_웨이브] 2027년 1월 콘텐츠 라인업 공개…예능·드라마·영화 선보인다 (뉴스워커) https://news.google.com/rss/articles/CBMicEFVX3lxTE9pNHNORUVBQlpMSkVQRDVwYWZrUjNLZjUxdFdmMXJQWVhMUFZWeVR1MVVacFE5cUpSWHQ0WDNXX0ZzeXRfNVl4QW5LNEZ2cTNGajMzTjdvc0p4RUlwNm16cl9PQnVrOFlfWjdVQlBnWmLSAXRBVV95cUxOSzRWQmlmZVhJU1JvWENHYWNzODQwNkRmSXlDODN3Qkp6U3Q3MlJmSEpXTVJva1A0RC1MWHl5RWg2ZmlpUUFFMDNENlItWFVNblEyT1RFNjNSR0U1WktVZGFodGlDZTVLbGFFTnNYbDF6dVFITg?oc=5
-- ‘문무’ 이현욱, 집에서 보던 연기대상서 우수상 품었다…박기웅과 공동 수상 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE02d0dRWDBMSmk2eUZ1OFNHR1haa2VtdVV2OUVHUnhPRUV1Xzg1RFBITkYzR3Y4Y0dVZlp2TEdJbmtJbzhJZ3U3bUFzUnVtWV9McGZyT0dR?oc=5
-- 장나라, 위트 있는 브이 (스포츠한국) https://news.google.com/rss/articles/CBMicEFVX3lxTFAtSEptRXFEb0VTZDZKai0wc2x6eVN3dWVTbEcxaFBtZThuMXd4TENJbVhOeFRDM2RodEI2RWk0blJ0cG44Y2pFSVBjcWhhZUxDN1IzbERfSkRCcy1haHMyY19UWS1qZHBaXzBGMkFvbEfSAXRBVV95cUxOTExkX29HMzJKaGF4NzF2Z25RQXZLbXJKVFBGakxYVHUyanI2YThEcG5FTW1nOVdUUkFLUW5xM3FkZ1Q4aFRzM2ZKUU5YZ1dyeTRqZnZqd3g2cGxSUlZlX0p0N19mZkgyZlkwWXhpVDBTd0pzYg?oc=5
-- '김부장' 손나은 "생전 엄마가 보고 싶어하셨던 모습" 눈물의 수상소감 (한국일보) https://news.google.com/rss/articles/CBMibkFVX3lxTE41bGVWTVFqNFR3SXFaeWJRcjdnRTdodHFvY0h1NF9ESlZ6eXBoNy1TYWpFQml6aEhYejdIb1dES0hMNnNjVFdjdm9Va3ZwVHZmSFp0M3BRdjZxbTVweVBFOEZwaW91ODNVZ05KQjB30gFzQVVfeXFMTjdES1ZjWEkwc1BGMkFtSm1NeDE1dE1ZYjczY2wza2stV0FBVnlmRWNnTnRKaHlPdVUzNHY5Ym16MWN4bHYtNXJVcXlrU2o4YW0tT1VtSDA0WXk4SjhFb3N4Znk4RWtFc093UUhsZ2NSM2I0Yw?oc=5
-- '시청률 1%대' 서강준·안은진, 결국 웃었다..나란히 우수상→최우수상 영예 [2026 KBS 연기대상] (스포탈코리아) https://news.google.com/rss/articles/CBMiggFBVV95cUxPOU92Vk9MT1NxOUMxS0dxbzZiV1VQN0Q5Z3NNR2tEQ3VKM3JDZFZvOURYUUFKX2Y1a0JFZ1ljUTI5WDY3OC1Xd1RqdFZXR0Y5Z0dLdzRrNmFiMXVCMlUtMG10RHVEc1VUT0tPbzR1a01WajN0RFdtVWhSRzZjbmtkeVhn?oc=5
-- 허성태, ‘PD들이 뽑은 올해의 배우상’ 수상 (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MVjhGYm9VNTVCNE5mTW9ETjdlVER0ZjF0VmthRDRmUDNFaW9BakF2Wnd5cmVZUEJpb281ZlVZSXo0NkE3TkY4SldjU3JNNV94WXpMQ292Q05ocW5kM0HSAWNBVV95cUxNbVNha2RUVnk0OG1OMEdlMktWOUhzZDBKelhaUzdKVlMwNnlWZG52Wk9GZWcwSDMweEFBTWJBUDF4NmRRcWVoT0hWS3N0bkIyaVFwVzRvcUdhOUF3NlJNeHd2dHM?oc=5
-- ‘천천히 강렬하게’ 속 PD 뇌물 사건, 당시 신문 찾아보니…‘교제비’에서 ‘PR비’까지 (미디어오늘) https://news.google.com/rss/articles/CBMicEFVX3lxTE51M2RCbHNWSVJ5NF84eEt1RjBibzVieEpNUUVPWkJOenJ0blFXT2w1R0JtUWlyMllaX2xLWFg4bk5FRnpuVU1lSzA5N0s1X1p4d1EwejI0Z25MZ0VjcTRqbXdjXzNFWnYyZGl3ZC1aOFM?oc=5
-- [TD영상] 안은진X조아람X이주안, '드라마 볼 때 그 감정 또 느껴져...' 현실연애들 보여줬던 '너 말고 다른 연애' (티브이데일리) https://news.google.com/rss/articles/CBMia0FVX3lxTE5qUjlHOExZM2wtU1UwODdnUldwbHU3SEN3XzcwQm1ibU9WemdlWlpNV2JkOWtkRFpMRWlnbnJjMDlGT1pzZ29zSVA1VVRYeGNZZnk1aERWTl9oUTBKd2VzMU55aEM1RnN3bk40?oc=5
-- MC몽, 결혼 취소? 화들짝.."맹세코 내가 올린 글 아냐" 해킹 피해 [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1JUTB2VEdUb0R1eTkxTF80bURxMUJUWGZtQTkxVkNLYXF1c2QyMUZrd0wzODRPcmczUDc5SkdJYTJfRXJoT2dPS3JJSWxUcWxsd2ZDUGJqZGpUWG1QNEdlOHZqN3RDZ05zNVNtU2xRYWpMdkE?oc=5
-- ‘유도 여왕’ 김미정, 스포츠윤리센터 새 수장 됐다 (펜앤마이크) https://news.google.com/rss/articles/CBMia0FVX3lxTE52VjFSSnp4OE1DTV9YSENuVkZhVk5xREtfbTdGQTk0RmRVdEpCOU1XSEtUVExFYXpSMHd3RDZNNmpyLTEtWEMzNGF4WWRnd0xIS2JfSnVidGd0U25jcmpCNWhFa0NZZVYwckNB0gFvQVVfeXFMTkItZm5PX1M4QjdSVVp6RHhFeC1yaXpLaE01aVl2TlUzTzhHYXl0N3ZBYWhwaWpwUzVGQkRRdnFLcE02VEVaX29lMkI5ajBBSENTbEszeEJCU0JfQ1g2RGU1NnRNSlpmWlJBZktfd2tr?oc=5
-- ‘2026 KBS 연기대상’ 진기주, 시상식 방송사고? 드라마 홍보! (스포츠경향) https://news.google.com/rss/articles/CBMiXkFVX3lxTE84ejZuTF81QXVPQ0FFZVdmVFMxeElabExoY1VNdG9ZSjRSQlhFM2Z2aUtpUTA2OFJRS1FvUG5NVGJxT3NuTXZGQWdZOHJBTGxPTmRabmJ1enVTRkhmYXfSAWNBVV95cUxNNXFHcHhnd000ZzlybGgzc1BoLTB5bkdOU255MlpNRWR5bjB2OVZZdjVpWkQ1NTBPak1DcXE1TWRRemJBWlRoU2QzeGpBOFA5a0dzZ2F6c21WUWdjTkdfejgtbjA?oc=5
-- [KBS연기대상] 2027년 송중기 '러브 클라우드'→채종협 '무명의 등불' 온다 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxRWMxejlQWVp3U2I1SGhuUnRERVNOX0wxNU5jWGJwOTI3R2tyRE5nYUlUR2FiWlgybGZHTnZJZFpwWHRFWXlRU0M5M2RmNEk?oc=5
-- 퍼펙트 크라운이 올해의 TV 시리즈상을 수상했습니다. (Vietnam.vn) https://news.google.com/rss/articles/CBMigAFBVV95cUxPd0g2dko5UnhNMTVwMnVDampjZFlxYkRyQ2hPVXhFWTlDMndfQmZSMkJrVkl3TUdDZC04dGN2ZEE0dU5vbnAxQXhTekhtLWRWZl9nTS1jWDBONHVma0VmX3hoalF1Ulo0eXFWbEt3Wl9wdVRzN2tvcXJ6a2VxVFB1Nw?oc=5
-- 'KBS 연기대상' 시상 도중 잠든 모습 보인 진기주... 사상 초유 돌발 상황에 모두 당황 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OaktnZTFjVWFaR0lRemZpLVNtQi0zMlRUSUVDQUVlby1QYjI0Tk9DU01zSkRMQ0xFNVpGeVN1dUY4VHhUZHV1cTVWSzItZmJIckd0LTVn?oc=5
-- 김준수·하니, 결별 10년 만에 한자리에…시상식서 재회 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jYV9LbWE1SDd6cUtCMnFkQldWTndtbjV6MzFLRXV1LXZ6U00xTWw2alhCajYzVG5iUmM2dWlEcnpsclBoVXIxLXRaVTBoYk0zWE8zcTdheDRkLVpZRTFDOdIBeEFVX3lxTE9URGhRYnRiOG1GOWQ3NkFxZXhtTllPbjIwblRvNDVmZjFRaTRPaTRnLVI5TzhyZ1RIVVVaWVBfaDRpd3VESXdnc1QtUnV5c0RCRXliTndsY0I4aHJPQXVoR3VOUF9mZFFYaktMZ3ZlVmhFRXppelFLdQ?oc=5
-- 'KBS 연기대상' 윤종훈, 수상 소감 중 아내 한은서 본명 언급… 남다른 사랑꾼 (한국일보) https://news.google.com/rss/articles/CBMibkFVX3lxTE9mSVhLNDR5RDR3LTladmlZVVIxc0NDTHNwd2RHX3RuNnBmOHpITEtxeDdNZ05OYllyYlYtbFctcmFrR0ctSXBjVXpvNjBSNmxWQ1Q1eEFHSmlYNy1wNUZueThFZnYxSUN0aW9yN2Jn0gFzQVVfeXFMTjZXakI5T1VQTEd6OFdCUnB0UXh6UHR3czZoNmhUc0dDX19tWTBuaHVneGx1aGEtZEpIQUtPTXBsZlJ0VlFJV3hkRTdsX2t5SGhfM0F3bl9SeWswVm9ZN0VSeWV1QXphdm1fWWo1M3FVYjdaQQ?oc=5
+

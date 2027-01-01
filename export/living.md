@@ -1,10 +1,10 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2027-01-01 16:08 (한국 시간)
+갱신: 2027-01-01 17:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 49건) · 많이 다룬 방향: 주의, 방법, 절약
-- **김장** (계절 살림, 기사 26건)
-- **전기요금** (생활비·절약, 기사 25건) · 많이 다룬 방향: 절약, 주의
-- **관리비** (생활비·절약, 기사 13건) · 많이 다룬 방향: 방법, 절약
+- **난방** (계절 살림, 기사 43건) · 많이 다룬 방향: 주의, 방법, 절약
+- **김장** (계절 살림, 기사 23건)
+- **전기요금** (생활비·절약, 기사 23건) · 많이 다룬 방향: 절약, 주의
+- **관리비** (생활비·절약, 기사 12건) · 많이 다룬 방향: 방법, 절약
 - **페인트** (인테리어·가구, 기사 12건)
 - **동파** (계절 살림, 기사 8건) · 많이 다룬 방향: 방법, 주의
 - **정리** (정리·수납, 기사 6건) · 많이 다룬 방향: 절약, 방법
@@ -33,6 +33,10 @@
 - 할인행사: 십일절, 블프, 넾다세일
 
 ## 최근 리빙 소식
+- [위키꿀팁] 버리려던 '수건'을 접어 깔아 보세요…바닥 보호용으로 쓸 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188301
+- 양천구, '2027 달라지는 양천생활' 52선 공개 (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=326576
+- 드라이 맡겼는데 볼륨이 죽었다, 패딩 망치는 세탁 습관 3가지 (segye.com) https://www.segye.com/newsView/20261229509871?OutUrl=naver
+- 홈플러스 자금난에 입점업체도 영업 중단 위기..10일부터 전 매장 잠정... (kpenews.com) https://kpenews.com/View.aspx?No=4382940
 - 전기 차 지원 43만대·우유팩 분리배출...새 기후·에너지·환경 제도는 (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1440295
 - [당신의 로(老)드맵] ➂ 인천 어르신 한 달 생활비 137만4000원…어디에... (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1340602
 - [인터뷰] 송재도 에경연 원장 “지역별 전기요금 제 조속히 도입해야…전... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261231026077851
@@ -49,7 +53,3 @@
 - “2027년엔 혜택 꼭 챙기세요”… 양천구, 달라지는 양천생활 52선 공개... (segye.com) https://www.segye.com/newsView/20270101504540?OutUrl=naver
 - 관리비 차감 회계처리방법의 문제점(1) (aptn.co.kr) https://www.aptn.co.kr/news/articleView.html?idxno=113644
 - [신년인터뷰] 홍의락 한국가스공사 사장 "연결과 균형으로 에너지 미래... (energydaily.co.kr) https://www.energydaily.co.kr/news/articleView.html?idxno=206581
-- 겨울철 화목보일러 화재 잇따라…“과열·불티 조심” (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753831&ref=A
-- 양천구, 새해 달라지는 생활정책 52선 공개…교육·복지부터 전기료 지... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10985886?ref=naver
-- 라헨느코리아, 에너지 취약계층에 3,500만원 상당 전기매트 기부...따뜻... (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=2026123112590941549aeda69934_7
-- 하이오커피, 에너지 취약계층 겨울나기 지원…부산연탄은행에 1,000만 원... (e2news.com) http://www.e2news.com/news/articleView.html?idxno=337707

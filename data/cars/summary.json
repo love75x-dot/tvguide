@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01T16:08:43.734795+09:00",
+ "updated": "2027-01-01T17:10:41.966039+09:00",
  "hot": [
   {
    "name": "필랑트",
-   "count": 9,
+   "count": 10,
    "prev": 7,
    "rise": 14,
    "moto": false,
@@ -48,21 +48,13 @@
   },
   {
    "name": "쏘렌토",
-   "count": 2,
+   "count": 3,
    "prev": 1,
    "rise": 3,
    "moto": false,
    "why": [
     "판매 1위"
    ]
-  },
-  {
-   "name": "GV90",
-   "count": 2,
-   "prev": 3,
-   "rise": -33,
-   "moto": false,
-   "why": []
   },
   {
    "name": "아반떼",
@@ -91,6 +83,14 @@
    "why": [
     "중고차 시세"
    ]
+  },
+  {
+   "name": "투싼",
+   "count": 2,
+   "prev": 5,
+   "rise": 2,
+   "moto": false,
+   "why": []
   }
  ],
  "calendar": [

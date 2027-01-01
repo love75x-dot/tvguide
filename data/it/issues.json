@@ -1,10 +1,16 @@
 {
- "updated": "2027-01-01T16:08:43.734795+09:00",
+ "updated": "2027-01-01T17:10:41.966039+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 36,
+   "count": 37,
    "items": [
+    {
+     "title": "볼보자동차코리아 해킹 피해…고객 개인정보 유출 가능성",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190131.html",
+     "t": "2027-01-01T16:29:00+09:00",
+     "by": "tvchosun.com"
+    },
     {
      "title": "경기 장애인기회소득 1만 5천여 명 개인정보 유출",
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1549043",
@@ -28,19 +34,25 @@
      "link": "https://www.mk.co.kr/article/12247714",
      "t": "2027-01-01T15:05:00+09:00",
      "by": "mk.co.kr"
-    },
-    {
-     "title": "해커 놀이터 된 서울대, 또 털렸다…이번엔 구글 이메일 개인정보 유출",
-     "link": "https://www.mk.co.kr/article/12247714",
-     "t": "2027-01-01T15:05:00+09:00",
-     "by": "mk.co.kr"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 40,
+   "count": 42,
    "items": [
+    {
+     "title": "[서울중앙지법 판결]'부실 보안 관리 은폐' 현직 선관위 직원 2명, 구속영...",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202701011644493657b50722e900_12",
+     "t": "2027-01-01T17:06:00+09:00",
+     "by": "lawissue.co.kr"
+    },
+    {
+     "title": "안랩, 피지컬 AI 보안 시장 진출…로봇 해킹·오작동 막는다",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900501",
+     "t": "2027-01-01T16:46:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
     {
      "title": "서울대 구글 메일 개인정보 유출 …대학가 사이버 보안 비상",
      "link": "https://www.etnews.com/20270101000088",
@@ -58,60 +70,48 @@
      "link": "http://www.yonhapnewstv.co.kr/news/AKR2027010113394488e",
      "t": "2027-01-01T13:40:00+09:00",
      "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "아이폰 업데이트 미루고 있는 분들 서두르세요... 보안 전문가들이 내놓...",
-     "link": "https://www.insight.co.kr/news/588219",
-     "t": "2027-01-01T13:36:00+09:00",
-     "by": "insight.co.kr"
-    },
-    {
-     "title": "서울대 구글 메일 이용자 개인정보 유출 … 한 달여 만에 또 보안 사고",
-     "link": "https://www.hankookilbo.com/news/article/A2027010112490005578?did=NA",
-     "t": "2027-01-01T13:04:00+09:00",
-     "by": "hankookilbo.com"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 39,
+   "count": 40,
    "items": [
+    {
+     "title": "\"전 세계서 한국만 안 털렸다?\"…클로드 해킹 논란에 정부 대응 주목",
+     "link": "https://wemakenews.co.kr/news/view.php?no=27236",
+     "t": "2027-01-01T17:12:00+09:00",
+     "by": "wemakenews.co.kr"
+    },
+    {
+     "title": "안랩, 피지컬 AI 보안 시장 진출…로봇 해킹·오작동 막는다",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900501",
+     "t": "2027-01-01T16:46:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
+    {
+     "title": "아이폰마저 해킹 위험…바로 업데이트하세요",
+     "link": "https://www.mk.co.kr/article/12247757",
+     "t": "2027-01-01T16:41:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "볼보자동차코리아 해킹 피해…고객 개인정보 유출 가능성",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190131.html",
+     "t": "2027-01-01T16:29:00+09:00",
+     "by": "tvchosun.com"
+    },
     {
      "title": "서울대·연세대·경희대 줄줄이 뚫렸다…대학가 해킹 '빨간불'",
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900520",
      "t": "2027-01-01T15:30:00+09:00",
      "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "대학가 잇단 해킹 사고…서울대 구글메일 개인정보 도 유출",
-     "link": "https://www.kukinews.com/article/view/kuk202701010026?mtm_campaign=naver",
-     "t": "2027-01-01T15:20:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "여권 신청도, 계좌 개설도 막혔다… AI 해킹 에 유럽 일상 마비",
-     "link": "https://www.chosun.com/international/international_general/2027/01/01/M5EHHCDPA5HSXAHIJIUP2PJZVY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2027-01-01T15:05:00+09:00",
-     "by": "chosun.com"
-    },
-    {
-     "title": "서울대 또 개인정보 유출 …메일 유지보수 업체 해킹 논란",
-     "link": "https://www.cwn.kr/news/articleView.html?idxno=65497",
-     "t": "2027-01-01T14:26:00+09:00",
-     "by": "cwn.kr"
-    },
-    {
-     "title": "서울대, 외부 협력사 해킹 에 개인정보 노출…대학가 사이버 보안 비상",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856750",
-     "t": "2027-01-01T14:26:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },
   {
    "name": "새해",
-   "count": 22,
+   "count": 21,
    "items": [
     {
      "title": "오석진 대전교육감, 새해 첫날 연탄 나눔 봉사…장태산서 해맞이",
@@ -147,7 +147,7 @@
   },
   {
    "name": "반도체",
-   "count": 22,
+   "count": 20,
    "items": [
     {
      "title": "반도체 만 쫓던 개미들…올해 유망 투자처는 따로 있다?",
@@ -183,8 +183,14 @@
   },
   {
    "name": "시대",
-   "count": 15,
+   "count": 16,
    "items": [
+    {
+     "title": "[신년사] 이동철 여신금융협회장, 사람이 아닌 AI 가 결제하는 시대…카...",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=329581",
+     "t": "2027-01-01T16:53:00+09:00",
+     "by": "ppss.kr"
+    },
     {
      "title": "“코스피 1만 시대 꿈꿨는데”…5100선으로 밀린 코스피, 올해는 웃을까",
      "link": "https://www.mk.co.kr/article/12247696",
@@ -208,12 +214,6 @@
      "link": "https://bizhankook.com/articles/korean-manufacturing-ai-exports-1-trillion.html",
      "t": "2027-01-01T10:58:00+09:00",
      "by": "bizhankook.com"
-    },
-    {
-     "title": "[2027 산업 기상도] 토큰증권 원년·모험자본 20% 시대…증권사, 수익원...",
-     "link": "https://www.goodkyung.com/news/articleView.html?idxno=295018",
-     "t": "2027-01-01T10:00:00+09:00",
-     "by": "goodkyung.com"
     }
    ]
   }

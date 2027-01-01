@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T16:08:43.734795+09:00",
+ "updated": "2027-01-01T17:10:41.966039+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 41,
+   "count": 37,
    "angles": [
     "부작용",
     "먹는 법",
@@ -46,7 +46,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 20,
+   "count": 19,
    "angles": [
     "효능",
     "부작용"
@@ -207,48 +207,6 @@
    ]
   },
   {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 12,
-   "angles": [
-    "먹는 법",
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "동네의원서 혈압·당뇨 관리 시 연 최대 8만 원…한의원도 어르신 건강관...",
-     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979312",
-     "t": "2027-01-01T09:10:00+09:00",
-     "by": "medicalworldnews.co.kr"
-    },
-    {
-     "title": "심뇌혈관·당뇨 사망 줄었는데 알츠하이머 사망은 증가··· 인지건강 관...",
-     "link": "https://www.khan.co.kr/article/202612312115001",
-     "t": "2026-12-31T21:15:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "\"당뇨 없어도 혈당 관리해야\"…내분비내과 교수가 꼽은 3주 생활 습관",
-     "link": "https://www.newsis.com/view/NISX20261230_0003928907",
-     "t": "2026-12-31T01:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "같은 지중해식 식단인데 당뇨 발병률 31% 차이…무엇이 달랐나",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61074",
-     "t": "2026-12-30T23:06:00+09:00",
-     "by": "weekly.chosun.com"
-    },
-    {
-     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
-     "link": "https://www.wikitree.co.kr/articles/1187811",
-     "t": "2026-12-30T19:36:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
    "name": "다이어트",
    "kind": "운동·생활",
    "count": 10,
@@ -285,6 +243,47 @@
      "link": "http://www.osen.co.kr/article/G1112930290",
      "t": "2026-12-30T23:59:00+09:00",
      "by": "osen.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "먹는 법",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "동네의원서 혈압·당뇨 관리 시 연 최대 8만 원…한의원도 어르신 건강관...",
+     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979312",
+     "t": "2027-01-01T09:10:00+09:00",
+     "by": "medicalworldnews.co.kr"
+    },
+    {
+     "title": "심뇌혈관·당뇨 사망 줄었는데 알츠하이머 사망은 증가··· 인지건강 관...",
+     "link": "https://www.khan.co.kr/article/202612312115001",
+     "t": "2026-12-31T21:15:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "\"당뇨 없어도 혈당 관리해야\"…내분비내과 교수가 꼽은 3주 생활 습관",
+     "link": "https://www.newsis.com/view/NISX20261230_0003928907",
+     "t": "2026-12-31T01:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "같은 지중해식 식단인데 당뇨 발병률 31% 차이…무엇이 달랐나",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61074",
+     "t": "2026-12-30T23:06:00+09:00",
+     "by": "weekly.chosun.com"
+    },
+    {
+     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
+     "link": "https://www.wikitree.co.kr/articles/1187811",
+     "t": "2026-12-30T19:36:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -450,46 +449,6 @@
    ]
   },
   {
-   "name": "요가",
-   "kind": "운동·생활",
-   "count": 6,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "\"출근 전후 회사에서 요가를\"...포스코 포항제철소, 건강한 일터 조성",
-     "link": "https://www.mt.co.kr/policy/2026/12/31/2026123113371967088",
-     "t": "2026-12-31T14:00:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "포스코 포항제철소, 출퇴근 전후 '데일리 요가'로 직원 건강 챙긴다",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030823",
-     "t": "2026-12-30T14:22:00+09:00",
-     "by": "cnbnews.com"
-    },
-    {
-     "title": "포스코 포항제철소, 직원 근골격계 질환 예방 나서…'데일리 요가' 도입",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096008",
-     "t": "2026-12-29T19:12:00+09:00",
-     "by": "kyongbuk.co.kr"
-    },
-    {
-     "title": "일상 속 요가로 건강한 일터 만드는 포스코 포항제철소",
-     "link": "https://www.joongdo.co.kr/web/view.php?key=20261229010009950",
-     "t": "2026-12-29T17:12:00+09:00",
-     "by": "joongdo.co.kr"
-    },
-    {
-     "title": "포스코 포항제철소, 평일 '데일리 요가' 운영…근골격계 질환 예방",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795721",
-     "t": "2026-12-29T16:46:00+09:00",
-     "by": "gukjenews.com"
-    }
-   ]
-  },
-  {
    "name": "유산균",
    "kind": "영양제",
    "count": 6,
@@ -528,9 +487,43 @@
    ]
   },
   {
+   "name": "요가",
+   "kind": "운동·생활",
+   "count": 4,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "\"출근 전후 회사에서 요가를\"...포스코 포항제철소, 건강한 일터 조성",
+     "link": "https://www.mt.co.kr/policy/2026/12/31/2026123113371967088",
+     "t": "2026-12-31T14:00:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "포스코 포항제철소, 출퇴근 전후 '데일리 요가'로 직원 건강 챙긴다",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030823",
+     "t": "2026-12-30T14:22:00+09:00",
+     "by": "cnbnews.com"
+    },
+    {
+     "title": "포스코 포항제철소, 직원 근골격계 질환 예방 나서…'데일리 요가' 도입",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096008",
+     "t": "2026-12-29T19:12:00+09:00",
+     "by": "kyongbuk.co.kr"
+    },
+    {
+     "title": "일상 속 요가로 건강한 일터 만드는 포스코 포항제철소",
+     "link": "https://www.joongdo.co.kr/web/view.php?key=20261229010009950",
+     "t": "2026-12-29T17:12:00+09:00",
+     "by": "joongdo.co.kr"
+    }
+   ]
+  },
+  {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 5,
+   "count": 4,
    "angles": [
     "부작용",
     "먹는 법",
@@ -560,40 +553,6 @@
      "link": "https://kormedi.com/?p=2933459",
      "t": "2026-12-30T10:14:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "치매 환자, 낙상 후 사망 위험 더 높았다… 걸음걸이와 균형 변화도 놓...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72063",
-     "t": "2026-12-29T17:00:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "아침에 사과, 생선 함께 먹었더니…염증, 체중에 어떤 변화가?",
-     "link": "https://kormedi.com/?p=2934589",
-     "t": "2026-12-31T19:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "임플란트, 충치 없어도 잇몸 염증 주의해야…씹는 습관 따라 사용 기간...",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612291026238122f34b3b3f63_12",
-     "t": "2026-12-29T17:20:00+09:00",
-     "by": "lawissue.co.kr"
-    },
-    {
-     "title": "임플란트, 평생 쓰려면 잇몸 주위 염증 관리 가 관건",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892382",
-     "t": "2026-12-29T16:38:00+09:00",
-     "by": "getnews.co.kr"
     }
    ]
   },
@@ -786,25 +745,24 @@
    ]
   },
   {
-   "name": "면역력",
+   "name": "염증",
    "kind": "질환·증상",
    "count": 2,
    "angles": [
-    "에 좋은",
-    "먹는 법"
+    "부작용"
    ],
    "items": [
     {
-     "title": "새해에 집에서 허벅지-종아리 근육 키웠더니... 혈당, 면역력에 변화가...",
-     "link": "https://kormedi.com/?p=2934958",
-     "t": "2027-01-01T14:16:00+09:00",
+     "title": "아침에 사과, 생선 함께 먹었더니…염증, 체중에 어떤 변화가?",
+     "link": "https://kormedi.com/?p=2934589",
+     "t": "2026-12-31T19:02:00+09:00",
      "by": "kormedi.com"
     },
     {
-     "title": "열량 낮고 면역력 높이는 데 도움 된다... 추운 겨울 집에서 먹으면 좋...",
-     "link": "https://www.wikitree.co.kr/articles/1187257",
-     "t": "2026-12-29T16:30:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "임플란트, 충치 없어도 잇몸 염증 주의해야…씹는 습관 따라 사용 기간...",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612291026238122f34b3b3f63_12",
+     "t": "2026-12-29T17:20:00+09:00",
+     "by": "lawissue.co.kr"
     }
    ]
   },
@@ -904,6 +862,22 @@
      "link": "https://mhnse.com/news/articleView.html?idxno=1757028",
      "t": "2026-12-29T20:42:00+09:00",
      "by": "mhnse.com"
+    }
+   ]
+  },
+  {
+   "name": "대상포진",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "동작구, 2027년 '어르신 대상포진 무료 예방 접종' 시행",
+     "link": "https://www.cnbizm.com/news/articleView.html?idxno=326560",
+     "t": "2027-01-01T14:14:00+09:00",
+     "by": "cnbizm.com"
     }
    ]
   }

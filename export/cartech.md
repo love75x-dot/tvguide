@@ -1,10 +1,10 @@
 # 오늘의 글감 · 카테크
-갱신: 2027-01-02 02:08 (한국 시간)
+갱신: 2027-01-02 03:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **트럼프** (언론사 60곳)
+1. **트럼프** (언론사 62곳)
+   - 트럼프 "단합 안 되면 시간 낭비"…민주당 의회 출범 앞두고 압박 https://www.edaily.co.kr/News/Read?newsId=01095526648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
    - 트럼프 “압도적 초강대국으로서 마땅히 누려야 할 지위 확고히 할 것” https://biz.chosun.com/international/international_general/2027/01/02/ACRV3THEI5DGZPNM5635FQUAIU/?utm_source=naver&utm_medium=original&utm_campaign=biz
    - 트럼프, 캐나다 車 관세 25%→35% 올리며 “韓 막대한 흑자” 언급 https://www.donga.com/news/Inter/article/all/20270101/135304528/2
-   - 트럼프, 집권 3년 차 새해 메시지…"압도적 초강대국 지위 확고히, 질주... https://www.fnnews.com/news/202701020113407042
 2. **인상** (언론사 56곳)
    - 테슬라 모델3·모델Y 4개 트림 최대 170만원 인상…보급형은 동결 https://www.gukjenews.com/news/articleView.html?idxno=3798846
    - 테슬라 , 새해 첫날 모델3·Y 최대 170만 원 인상…모델Y 기본형은 4999만... https://www.wikitree.co.kr/articles/1188367
@@ -21,10 +21,10 @@
    - 中이 산업 잡는 방식은 ’90% 장악‘… 바둑서 집 넓히듯 자동차·반도체... https://www.chosun.com/culture-life/book/2027/01/02/R2LRYVK2URB4HGOI4YEHGDC4IE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - [경제 직썰] 수출 절반이 반도체…올해 성장률 전망 1.4%p 격차 https://www.ziksir.com/news/articleView.html?idxno=159296
    - [AI, 전남광주에 묻다] 800조 반도체 프로젝트…미래 산업 생태계 ‘성큼... http://www.kwangju.co.kr/article.php?aid=1798806600806826277
-6. **전기차** (언론사 31곳)
+6. **전기차** (언론사 32곳)
+   - 전기차 비중 98% 노르웨이서 테슬라 뒷걸음…기아는 신기록 https://www.g-enews.com/view.php?ud=2027010123293331129a1f309431_1
    - 루시드, 5만 달러 미만 전기차로 승부수…2027년 반등 모색 https://www.thefairnews.co.kr/news/articleView.html?idxno=99582
    - 테슬라, 새해 첫날 가격 기습 인상… 전기차 세제 혜택은 축소 https://www.ekn.kr/web/view.php?key=20270101026570462
-   - [속보] 테슬라, 전기차 가격 기습 인상⋯최대 170만원 http://www.inews24.com/view/9994397
 
 ## 지금 화제인 차
 - **모델 Y** 기사 27건 · 판매 1위
@@ -72,6 +72,9 @@
    - 새해 첫날부터 달력 뚫고 나오는 AI···韓 금융 365일이 달라진다 https://www.womaneconomy.co.kr/news/articleView.html?idxno=262941
 
 ## 최근 자동차·오토바이 소식
+- 운휴 부담 줄인 상용차 서비스 통했다… 만트럭버스코리아, '소비자가 ... (kr.aving.net) https://kr.aving.net/news/articleView.html?idxno=1818755
+- 전기차 비중 98% 노르웨이서 테슬라 뒷걸음…기아는 신기록 (g-enews.com) https://www.g-enews.com/view.php?ud=2027010123293331129a1f309431_1
+- 트럼프 "단합 안 되면 시간 낭비"…민주당 의회 출범 앞두고 압박 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01095526648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 트럼프 “압도적 초강대국으로서 마땅히 누려야 할 지위 확고히 할 것” (biz.chosun.com) https://biz.chosun.com/international/international_general/2027/01/02/ACRV3THEI5DGZPNM5635FQUAIU/?utm_source=naver&utm_medium=original&utm_campaign=biz
 - [초점] 美 자동차 관세 10% 조건에 기존 공장 가동률도 포함 (g-enews.com) https://www.g-enews.com/view.php?ud=2027010123363538059a1f309431_1
 - [view] 마냥 웃을 수만은 없는 ‘수출 1.2조 달러’ (joongang.co.kr) https://www.joongang.co.kr/article/25492767
@@ -81,6 +84,7 @@
 - 중국, 미국 자동차 금지법에 보복 예고…구체적 조치·시점은 미공개 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634634
 - 미국, 중국 차 진입 막고 캐나다산엔 35% 관세 (joongang.co.kr) https://www.joongang.co.kr/article/25492760
 - 정의선, 새해 첫 무대는 CES 2027…현대차 로봇 사업 확장 시험대 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000100121
+- 트럼프, 미국 공장 증설 기업에 자동차 관세 10% 혜택…현대차도 수혜 ... (voakorea.com) https://www.voakorea.com/a/8242691.html
 - 트럼프, 집권 3년 차 새해 메시지…"압도적 초강대국 지위 확고히, 질주... (fnnews.com) https://www.fnnews.com/news/202701020113407042
 - 테슬라 모델3·모델Y 4개 트림 최대 170만원 인상…보급형은 동결 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3798846
 - 테슬라 , 새해 첫날 모델3·Y 최대 170만 원 인상…모델Y 기본형은 4999만... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188367
@@ -88,12 +92,9 @@
 - 트럼프, 美 공장 신·증설 車기업에 관세 10% 우대… 한국 기업도 적용될... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3462968
 - 지난해 수출 1조1931억달러 신기록 (chosun.com) https://www.chosun.com/economy/economy_general/2027/01/02/P7QDISPS5FEZZO2OUWVCSZSUYI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 윤해동 안양시의회 의장 직무대리 "시민 신뢰·현장 중심 의정 펼칠 것... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2037463
-- 테슬라, 새해 첫날 기습 인상…모델3·모델Y 최대 170만원 (joongang.co.kr) https://www.joongang.co.kr/article/25492747
-- 中이 산업 잡는 방식은 ’90% 장악‘… 바둑서 집 넓히듯 자동차·반도체... (chosun.com) https://www.chosun.com/culture-life/book/2027/01/02/R2LRYVK2URB4HGOI4YEHGDC4IE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 6월 항쟁 40년, IMF 30년… 2027년엔 또 무슨 일이 있을까 (chosun.com) https://www.chosun.com/national/weekend/2027/01/02/PEA3KCQ5XVBGFOMCSVI4YMYC4I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 대한민국, 꿈꾸던 어른이 되었나요 (chosun.com) https://www.chosun.com/national/weekend/2027/01/02/MLYL5XILVJBEVLW7LLW3AKAA3E/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 
 ## 최근 IT 소식
+- 비트코인 ETF, 첫 연간 순유출 72억 9,000만 달러…연초 유입분 모두 지... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188371
 - 삼성 첫 안드로이드 노트북 원UI 화면 첫선…폰 앱 스트리밍·멀티 컨트... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188370
 - 챗GPT 스카이다이브가 윈도우에 먼저 왔다…마이크로소프트 코파일럿은... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188369
 - '파판7'·'갓 오브 워'·'포켓몬' 신작 몰린 2027년…국내 게임 사도 1분... (xportsnews.com) https://www.xportsnews.com/article/2234360
@@ -113,4 +114,3 @@
 - 구글도 앤트로픽도 공격받았다…해커들은 왜 AI 기업을 노리나 (hellot.net) https://www.hellot.net/news/article.html?no=117500
 - AI 투자 더 늘어난다…데이터센터 암초에도 K 반도체 는 ‘이상 무’ (joongang.co.kr) https://www.joongang.co.kr/article/25492714
 - 이란 혁명수비대 "美, 군사적 패배 후 경제 붕괴 노려…오판시 감당 못... (newsis.com) https://www.newsis.com/view/NISX20270101_0003932459
-- 피클, 뮤즈, 버드, 모두아이…각축 벌이는 AI 비서들 (junggi.co.kr) https://www.junggi.co.kr/news/articleView.html?idxno=39090

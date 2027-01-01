@@ -18,20 +18,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
+   "last": "03:08",
    "best": 1,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 1,
-    "nate_int": 1
+    "nate_pop": 2,
+    "nate_int": 3
    },
    "count": 1,
    "inrank": true
@@ -60,12 +61,13 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
+   "last": "03:08",
    "best": 2,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_pop",
@@ -123,20 +125,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
+   "last": "03:08",
    "best": 3,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 3
+    "nate_pop": 5,
+    "nate_int": 5
    },
    "count": 5,
    "inrank": true
@@ -165,12 +168,13 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
+   "last": "03:08",
    "best": 4,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_pop",
@@ -178,7 +182,7 @@
    ],
    "now": {
     "nate_pop": 11,
-    "nate_int": 12
+    "nate_int": 9
    },
    "count": 2,
    "inrank": true
@@ -200,20 +204,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
+   "last": "03:08",
    "best": 5,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 6
+    "nate_pop": 9,
+    "nate_int": 7
    },
    "count": 1,
    "inrank": true
@@ -235,20 +240,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
+   "last": "03:08",
    "best": 6,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 8
+    "nate_pop": 7,
+    "nate_int": 10
    },
    "count": 1,
    "inrank": true
@@ -270,12 +276,13 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
+   "last": "03:08",
    "best": 6,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_pop",
@@ -283,7 +290,7 @@
    ],
    "now": {
     "nate_pop": 12,
-    "nate_int": 10
+    "nate_int": 14
    },
    "count": 1,
    "inrank": true
@@ -305,20 +312,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
-   "best": 2,
+   "last": "03:08",
+   "best": 1,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 2
+    "nate_pop": 1,
+    "nate_int": 1
    },
    "count": 1,
    "inrank": true
@@ -340,20 +348,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
+   "last": "03:08",
    "best": 5,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 11
+    "nate_pop": 10,
+    "nate_int": 8
    },
    "count": 1,
    "inrank": true
@@ -386,11 +395,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 33
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c11",
@@ -409,12 +416,13 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
+   "last": "03:08",
    "best": 11,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_pop",
@@ -422,7 +430,7 @@
    ],
    "now": {
     "nate_pop": 14,
-    "nate_int": 18
+    "nate_int": 16
    },
    "count": 1,
    "inrank": true
@@ -444,20 +452,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
+   "last": "03:08",
    "best": 12,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 22
+    "nate_pop": 22,
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -479,20 +488,20 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
+   "last": "03:08",
    "best": 9,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 35
+    "nate_pop": 27
    },
    "count": 1,
    "inrank": true
@@ -514,20 +523,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
+   "last": "03:08",
    "best": 5,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 7
+    "nate_pop": 6,
+    "nate_int": 11
    },
    "count": 1,
    "inrank": true
@@ -560,11 +570,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 36
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c16",
@@ -583,20 +591,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
+   "last": "03:08",
    "best": 16,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 19
+    "nate_pop": 17,
+    "nate_int": 22
    },
    "count": 1,
    "inrank": true
@@ -618,19 +627,20 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
+   "last": "03:08",
    "best": 17,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 26
+    "nate_pop": 28
    },
    "count": 1,
    "inrank": true
@@ -652,20 +662,20 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
+   "last": "03:08",
    "best": 15,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 25
+    "nate_int": 28
    },
    "count": 1,
    "inrank": true
@@ -694,20 +704,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
+   "last": "03:08",
    "best": 6,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 9
+    "nate_pop": 8,
+    "nate_int": 6
    },
    "count": 2,
    "inrank": true
@@ -729,12 +740,13 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
+   "last": "03:08",
    "best": 22,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_pop",
@@ -742,7 +754,7 @@
    ],
    "now": {
     "nate_pop": 30,
-    "nate_int": 28
+    "nate_int": 26
    },
    "count": 1,
    "inrank": true
@@ -764,12 +776,13 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
+   "last": "03:08",
    "best": 12,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_pop",
@@ -777,7 +790,7 @@
    ],
    "now": {
     "nate_pop": 25,
-    "nate_int": 29
+    "nate_int": 23
    },
    "count": 1,
    "inrank": true
@@ -810,11 +823,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 44
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c23",
@@ -844,11 +855,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 34
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c24",
@@ -867,20 +876,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
+   "last": "03:08",
    "best": 10,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 17
+    "nate_pop": 13,
+    "nate_int": 12
    },
    "count": 1,
    "inrank": true
@@ -902,20 +912,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
-   "best": 25,
+   "last": "03:08",
+   "best": 23,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 31
+    "nate_pop": 23,
+    "nate_int": 25
    },
    "count": 1,
    "inrank": true
@@ -948,11 +959,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 46
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c27",
@@ -1006,19 +1015,20 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
+   "last": "03:08",
    "best": 14,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 37
+    "nate_int": 30
    },
    "count": 6,
    "inrank": true
@@ -1050,11 +1060,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 41
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c29",
@@ -1141,11 +1149,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 32
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c32",
@@ -1164,20 +1170,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
+   "last": "03:08",
    "best": 26,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 27
+    "nate_pop": 29,
+    "nate_int": 29
    },
    "count": 1,
    "inrank": true
@@ -1199,20 +1206,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
-   "best": 16,
+   "last": "03:08",
+   "best": 13,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 20
+    "nate_pop": 18,
+    "nate_int": 13
    },
    "count": 1,
    "inrank": true
@@ -1234,12 +1242,13 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
+   "last": "03:08",
    "best": 15,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_int",
@@ -1247,7 +1256,7 @@
    ],
    "now": {
     "nate_pop": 15,
-    "nate_int": 21
+    "nate_int": 15
    },
    "count": 1,
    "inrank": true
@@ -1269,20 +1278,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
+   "last": "03:08",
    "best": 16,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 16
+    "nate_pop": 19,
+    "nate_int": 19
    },
    "count": 1,
    "inrank": true
@@ -1314,11 +1324,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 50
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c37",
@@ -1396,20 +1404,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
-   "best": 23,
+   "last": "03:08",
+   "best": 20,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 23
+    "nate_pop": 20,
+    "nate_int": 21
    },
    "count": 1,
    "inrank": true
@@ -1460,20 +1469,21 @@
     }
    ],
    "first": "00:08",
-   "last": "02:08",
-   "best": 5,
+   "last": "03:08",
+   "best": 2,
    "hours": [
     "00:08",
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 5
+    "nate_pop": 4,
+    "nate_int": 2
    },
    "count": 1,
    "inrank": true
@@ -1505,11 +1515,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 39
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c43",
@@ -1535,19 +1543,20 @@
     }
    ],
    "first": "01:10",
-   "last": "02:08",
+   "last": "03:08",
    "best": 14,
    "hours": [
     "01:10",
-    "02:08"
+    "02:08",
+    "03:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 18,
-    "nate_int": 14
+    "nate_pop": 16,
+    "nate_int": 18
    },
    "count": 2,
    "inrank": true
@@ -1578,11 +1587,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 40
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c45",
@@ -1609,11 +1616,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 42
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c46",
@@ -1640,11 +1645,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 43
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c47",
@@ -1671,11 +1674,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 49
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   }
  ],
  "snapshots": [
@@ -1702,9 +1703,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "03:08",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 60
   }
  ],
- "updated": "2027-01-02T02:08:32.045852+09:00",
+ "updated": "2027-01-02T03:08:37.947819+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-02 02:08 (한국 시간)
+갱신: 2027-01-02 03:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 32건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **독감** (질환·증상, 기사 20건) · 많이 다룬 방향: 효능, 부작용
@@ -18,6 +18,7 @@
 - **칼슘** (영양제, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 런던 지하철 제빙 열차, 급전 레일 결빙 위험 낮춘다 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=435325
 - 나주시 지난해 전국 체육대회 29개 개최 74억 경제 효과 거둬 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000101675
 - [이호빈의 건강노트] 50세 이상 10명 중 6명 ‘골밀도 저하’…새해엔 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123021312028881
 - “남들보다 피부 빨리 늙는다”… 식탁서 치워야 할 ‘흔한 음식’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122800908.html
@@ -47,4 +48,3 @@
 - [명의] 장기 나이로 건강 상태를 체크한다?! (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=468856
 - 장애인 사망률 비장애인의 5배…건강검진도 덜 받아 (hani.co.kr) https://www.hani.co.kr/arti/area/yeongnam/1294685.html
 - 장애인 사망률 비장애인의 5배…성인은 2.5개 만성 질환 앓이 (hani.co.kr) https://www.hani.co.kr/arti/area/yeongnam/1294685.html
-- 80대도 근력 키울 수 있어요… 집에서 소소하게 실천하는 근력운동 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101577.html

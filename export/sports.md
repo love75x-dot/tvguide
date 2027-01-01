@@ -1,15 +1,15 @@
 # 오늘의 글감 · 스포츠
-갱신: 2027-01-02 02:08 (한국 시간)
+갱신: 2027-01-02 03:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 112건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
-- **손흥민** (축구, 기사 30건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **손흥민** (축구, 기사 31건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **안세영** (기타 종목, 기사 20건) · 많이 다룬 방향: 경기 결과
 - **김민재** (축구, 기사 19건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **이강인** (축구, 기사 19건) · 많이 다룬 방향: 경기 결과, 이적·계약
+- **이정후** (야구, 기사 12건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **KBO** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
-- **이정후** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 대표팀
+- **V리그** (배구, 기사 8건) · 많이 다룬 방향: 경기 결과
 - **페이커** (기타 종목, 기사 8건)
-- **V리그** (배구, 기사 7건) · 많이 다룬 방향: 경기 결과
 - **정지윤** (배구, 기사 7건) · 많이 다룬 방향: 경기 결과
 - **강소휘** (배구, 기사 6건) · 많이 다룬 방향: 경기 결과
 - **KBL** (농구, 기사 5건) · 많이 다룬 방향: 대표팀
@@ -38,12 +38,19 @@
    - 오드리아나 19점… SOOP, GS칼텍스 꺾고 2연승 https://www.donga.com/news/Sports/article/all/20270102/135304310/2
    - '철벽 블로킹' 앞세운 SOOP…새해 첫 경기서 GS칼텍스 제압 [TF사진관] https://news.tf.co.kr/read/photomovie/2408012.htm
    - 여자배구 '최하위' SOOP, 2위 GS칼텍스 3-2로 꺾는 대이변… 감격의 창단... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437377
-6. **영입** (언론사 22곳)
+6. **영입** (언론사 23곳)
+   - 강원FC, 중원에 '정교한 한 방' 장착... 박장한결 영입 https://www.stnsports.co.kr/news/articleView.html?idxno=327163
    - 미쳤다! 맨유, 김민재 영입 문의했는데…1월에 적으로 만나, 뮌헨은 재... https://www.sportschosun.com/football/2027-01-01/202701020100004720000200
    - [오피셜] 강원FC, '195cm 크로아티아 센터백' 마트코 영입…수비진 높이... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103179
-   - [오피셜] 서울 이랜드, '베테랑 골키퍼' 구상민 영입! 골문에 경험 더한... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103169
 
 ## 최근 24시간 스포츠 소식
+- KIA에서 잘 나가던 시절이 그립다…국가대표 유격수의 회상, 퇴출 당해... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1028158
+- 손흥민 드디어 웃을 수 있나…MLS 입성 3년 차에 찾아온 우승 적기 "LAFC... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701951
+- 서브 461개·우승 반지 6개... 꽃사슴' 황연주, V리그 역사에 이름 새겼... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=327164
+- 연봉 무려 51억→3년 연속 삭감→'20억 싹둑' 은퇴 고민…38세에 다시 39... (xportsnews.com) https://www.xportsnews.com/article/2234422
+- '7G 6골 2도움' 엄지성, 새해 첫 경기 부터 골 폭발…스완지 5 경기 무승 ... (newspim.com) https://www.newspim.com/news/view/20270102000003
+- 강원FC, 중원에 '정교한 한 방' 장착... 박장한결 영입 (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=327163
+- '1502억 몸값' 이정후 , 트레이드설 터졌다... 샌프란시스코와 갈림길 (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=327162
 - '소름 돋는다'… 샌프란시스코 빙의한 LG 트윈스, 2027 '홀수의 기적' 재... (maniareport.com) https://www.maniareport.com/view.php?ud=20270102020721833791b55a0d56_19
 - 이강인 새해 축포 쏠까? 우승 싸움 아직 안 끝났다! 아틀레티코, 라리가... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010117293418075
 - [오피셜] 안세영 초대형 세계신기록 보인다! '세계 최초' 50억 성큼…역... (xportsnews.com) https://www.xportsnews.com/article/2234504
@@ -67,10 +74,3 @@
 - 하남시체육회, '2026 체육인의 날' 개최… 체육 발전 성과 공유 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2037552
 - 또 안세영 이 해냈다! '73승 2패' 완벽 시즌 덕분…배드민턴 사상 첫 300만... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010117430805705
 - 팬티만 입고 샤워장 닦으며 일군 7년, 한순간에 날린 '카르텔 꼬리표'..... (sportschosun.com) https://www.sportschosun.com/football/2027-01-02/202701020100005390000239
-- '신생팀 미쳤다' 현건-GS 연이어 격파 '창단 첫 연승'..."2026년, 2027년 다... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010122511923373
-- 대한민국, 꿈꾸던 어른이 되었나요 (chosun.com) https://www.chosun.com/national/weekend/2027/01/02/MLYL5XILVJBEVLW7LLW3AKAA3E/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- " 김민재 이적 거부권 행사합니다" 진짜 맨유 갈뻔했다! 드디어 전말 드... (xportsnews.com) https://www.xportsnews.com/article/2234497
-- "女 스포츠 수입 세계 2위 될 거야!"…'1억1600만 필리핀 영웅', 테니스... (xportsnews.com) https://www.xportsnews.com/article/2234445
-- [오피셜] “나와 잘 맞을 것 같아 기대 돼”…강원, 2004년생 미드필더... (goal.com) https://www.goal.com/kr/뉴스/a/blt8d957d1d1bf40dc1
-- "또 마이너 계약했으면 짐만 쌌을 것"…'ML 1라운더 출신' NC 새 外人→최... (sportschosun.com) https://www.sportschosun.com/baseball/2027-01-01/202701020100004690000198
-- "잘 못 했 음" 한마디면 끝이다 → 팬들은 1도 관심없는 기싸움, V리그 ... (sportschosun.com) https://www.sportschosun.com/volleyball/2027-01-02/202701020100005350000237

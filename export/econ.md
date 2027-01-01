@@ -1,5 +1,5 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2027-01-02 02:08 (한국 시간)
+갱신: 2027-01-02 03:08 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 12곳)
    - 충남, 올해 56개 기업서 71조원 투자 유치…삼성 아산 신규 라인 착공 https://www.ekn.kr/web/view.php?key=20270101025480012
@@ -11,11 +11,11 @@
    - 트럼프, 민주당 의회 출범 직전 ‘워싱턴 개조’ 속도…골프장 재개발 ... https://biz.heraldcorp.com/article/10986111?ref=naver
 3. **정책브리핑** (언론사 1곳)
    - 이 대통령 "함께 도약하는 K-성장 시대로…이제 민생 역전의 시간" https://www.korea.kr/news/policyNewsView.do?newsId=148979163&call_from=naver_news
-4. **월급·생활 속 경제** (언론사 28곳)
+4. **월급·생활 속 경제** (언론사 29곳)
+   - '라디오 DJ 데뷔' 이엘, 사원증에 월급 까지.."자신감 생겨" ('나혼산') http://www.osen.co.kr/article/G1112931309
    - 정부, 2027년 물가 2.4% 전망…설 민생안정대책 1월 마련 https://www.gukjenews.com/news/articleView.html?idxno=3798880
    - 보이지 않는 ‘세금’ 직장인 사회보험료 월급 의 10% 첫 돌파 https://www.chosun.com/national/labor/2027/01/02/W2LBQDRDYBGUNAAH7GP73WIAZ4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-   - 이엘, 진짜 사원증 공개 " 월급 받고 주차 등록, 소속감 생겨 좋아" https://www.sportschosun.com/entertainment/2027-01-02/202701020100005440000242
-5. **새해** (언론사 39곳)
+5. **새해** (언론사 38곳)
    - [사진 한 잔] 새해를 맞이하는 법 https://www.joongang.co.kr/article/25492734
    - [더페어 돋보기] 금리 ·AI 수익화·신주도주·주주환원…2027년 새해 증시... https://www.thefairnews.co.kr/news/articleView.html?idxno=99445
    - 공영민 고흥군수, 새해 첫날 우주산업 클러스터 현장 점검 https://gj.newdaily.co.kr/site/data/html/2027/01/01/2027010150044.html
@@ -45,6 +45,11 @@
 - 충남대·공주대 통합 ‘물 건너 갔나’…요건 미비 통합 신청 서 제출 (마감 2027-02-28) https://www.seoul.co.kr/news/society/2026/12/31/20261231500225?wlog_tag3=naver
 
 ## 최근 24시간 소식
+- '라디오 DJ 데뷔' 이엘, 사원증에 월급 까지.."자신감 생겨" ('나혼산') (osen.co.kr) http://www.osen.co.kr/article/G1112931309
+- 美 상반기 금리 세 차례 인상론…첫 고비는 8일 고용지표 (g-enews.com) https://www.g-enews.com/view.php?ud=2027010123265524939a1f309431_1
+- 中 위안화 환율 지수서 유로가 달러 제쳤다 (g-enews.com) https://www.g-enews.com/view.php?ud=2027010123394670959a1f309431_1
+- '여소야대' 미국 새 의회 출범 앞둬...민주당은 결전 태세 (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202701020219301099
+- 비트코인 ETF, 첫 연간 순유출 72억 9,000만 달러…연초 유입분 모두 지... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188371
 - 집 한 채면 든든하다는 착각 버려야"…100세 시대 노후 설계법 (newsis.com) https://www.newsis.com/view/NISX20270101_0003932211
 - 성과급으로 연봉 뛰어도, 주택담보대출 기준 은 평균소득 적용 (joongang.co.kr) https://www.joongang.co.kr/article/25492766
 - 66세 이상 의료 급여 수급권자 검진 5개 추가…건보 가입자와 동일 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3798883
@@ -70,8 +75,3 @@
 - [패트롤] 광명시-군포시-시흥시-안양시-의왕시 (ekn.kr) https://www.ekn.kr/web/view.php?key=20270102022590474
 - [편집자 레터] 환난 중에도 꽃은 핀다 (chosun.com) https://www.chosun.com/culture-life/book/2027/01/02/NYDVHKN4WFC2ZJA3JQQPMKBALU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 팬티만 입고 샤워장 닦으며 일군 7년, 한순간에 날린 '카르텔 꼬리표'..... (sportschosun.com) https://www.sportschosun.com/football/2027-01-02/202701020100005390000239
-- 6월 항쟁 40년, IMF 30년… 2027년엔 또 무슨 일이 있을까 (chosun.com) https://www.chosun.com/national/weekend/2027/01/02/PEA3KCQ5XVBGFOMCSVI4YMYC4I/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 김밥값 5.4% 올라 외식 메뉴 중 상승 률 최고… 올해도 외식 물가 오름세... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3462972
-- [사진 한 잔] 새해를 맞이하는 법 (joongang.co.kr) https://www.joongang.co.kr/article/25492734
-- 온 열다섯째 이야기, 분노와 저항을 넘어 지속과 전환으로(1) (tongilnews.com) http://www.tongilnews.com/news/articleView.html?idxno=218754
-- [신경진의 민감(敏感) 중국어] 상안 (joongang.co.kr) https://www.joongang.co.kr/article/25492733

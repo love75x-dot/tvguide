@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2027-01-01 13:10 (한국 시간)
+갱신: 2027-01-01 14:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 171건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
-- **손흥민** (축구, 기사 36건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **K리그** (축구, 기사 173건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
+- **손흥민** (축구, 기사 38건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **이강인** (축구, 기사 25건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
 - **안세영** (기타 종목, 기사 23건) · 많이 다룬 방향: 경기 결과
 - **김민재** (축구, 기사 22건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **KLPGA** (골프, 기사 18건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **KBL** (농구, 기사 13건) · 많이 다룬 방향: 대표팀, 부상, 경기 결과
 - **KBO** (야구, 기사 13건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
-- **쇼트트랙** (기타 종목, 기사 13건) · 많이 다룬 방향: 대표팀
 - **구자욱** (야구, 기사 10건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **최민정** (기타 종목, 기사 10건)
 - **김연경** (배구, 기사 9건) · 많이 다룬 방향: 대표팀
-- **김길리** (기타 종목, 기사 8건)
+- **V리그** (배구, 기사 8건) · 많이 다룬 방향: 경기 결과
 - **이정후** (야구, 기사 8건) · 많이 다룬 방향: 이적·계약, 부상
-- **V리그** (배구, 기사 7건) · 많이 다룬 방향: 경기 결과
+- **김도영** (야구, 기사 7건) · 많이 다룬 방향: 경기 결과
+- **오현규** (축구, 기사 7건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **정지윤** (배구, 기사 7건) · 많이 다룬 방향: 경기 결과
 
 ## 지금 스포츠 이슈
 1. **농구 영신** (언론사 19곳)
    - [ 농구 ] 안양서도 ' 농구 영신' 흥행 열기… 5500명 매진 https://www.newscj.com/news/articleView.html?idxno=3462822
    - 안양 아레나 ' 농구 영신' '흥행 불패'…5500명 입석까지 매진 https://www.jasm.co.kr/news/view/329691/?sc=Naver
    - [ 농구 ] 정관장, ' 농구 영신' 최초 1·2위 맞대결 대승… 4연승으로 새해 ... https://www.newscj.com/news/articleView.html?idxno=3462813
-2. **새해** (언론사 23곳)
-   - '韓 최고 재능' 이강인 새해 주전 박탈 대위기! "알바레스와 데이비드 ... https://www.sportschosun.com/football/2027-01-01/202701010100003420000103
-   - "올해 소망은 다 이뤄지길"…강릉 바다 물들인 새해 첫 태양 https://www.kado.net/news/articleView.html?idxno=2095036
-   - ‘ K리그 새해 중점 추진 과제’ 판정 신뢰 회복+재정 건전화 제도 강화... https://www.goal.com/kr/뉴스/a/blt57fd8aa4252fdb50
-3. **K리그** (언론사 23곳)
+2. **새해** (언론사 24곳)
+   - "무거운 마음으로 새해 인사 드립니다"… 연맹 권오갑 총재 신년사, K리... https://www.besteleven.com/news/articleView.html?idxno=315399
+   - 새해 벽두부터 빅매치 성사, 헤난 "과거 잊고 우리 경기에 집중" vs 토미... https://www.starnewskorea.com/sports/2027/01/01/2027010113305590437
+   - "살 빼랬지" 사령탑 호통에 다이어트로 응답한 LG '범바오', 새해 앞두고... https://www.sportschosun.com/baseball/2027-01-01/202701010100003530000110
+3. **K리그** (언론사 24곳)
+   - 대전, K리그 1 95경기 뛴 미드필더 문민서 영입 https://www.nocutnews.co.kr/news/6630065?utm_source=naver&utm_medium=article&utm_campaign=20270101132452
+   - ' K리그 1 챔피언' 서울, 강원서 198㎝ 수비수 박호영 영입 https://www.newsis.com/view/NISX20270101_0003932297
    - K리그 1 대전, 광주서 미드필더 문민서 영입 https://www.newsis.com/view/NISX20270101_0003932262
-   - '15점제·KBO 하한제· K리그 14개 구단'…2027년 스포츠 판이 바뀐다 https://www.jemin.com/news/articleView.html?idxno=856735
-   - [공식발표] 서울 이랜드, ' K리그 2 역대 최다 클린시트' 베테랑 수문장 구... https://www.mydaily.co.kr/page/view/2027010110314105050
-4. **영입** (언론사 21곳)
-   - 'K리그1 승격' 수원, 미드필더 박태준 영입…이정효 감독과 재회 https://www.newsis.com/view/NISX20270101_0003932263
-   - K리그 1 대전, 광주서 미드필더 문민서 영입 https://www.newsis.com/view/NISX20270101_0003932262
-   - 프로축구 화성FC, 수원 삼성서 센터백 모경빈 임대 영입 https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045795
-5. **포포비치 선임** (언론사 10곳)
-   - 울산, 첫 외국인 사령탑 포포비치 선임... '벤투 나와라' https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299196&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-   - 울산, 호주 출신 포포비치 감독 선임…창단 첫 외인 감독 https://www.nocutnews.co.kr/news/6629982?utm_source=naver&utm_medium=article&utm_campaign=20270101082649
-   - '변화' 선언한 울산, 호주 '명장' 포포비치 감독 선임 https://www.newdaily.co.kr/site/data/html/2027/01/01/2027010150018.html
+4. **영입** (언론사 22곳)
+   - 대전, 광주서 MF 문민서 영입…"왕성한 활동량·공격 가담 강점" https://www.news1.kr/sports/soccer/6405314
+   - FC서울, 198cm 장신 수비수 박호영 영입 https://www.sportsworldi.com/newsView/20270101506200
+   - 대전, K리그 1 95경기 뛴 미드필더 문민서 영입 https://www.nocutnews.co.kr/news/6630065?utm_source=naver&utm_medium=article&utm_campaign=20270101132452
+5. **프리미어12** (언론사 17곳)
+   - '한국 야구 비상' 일본 이렇게나 힘주다니, 프리미어12에 빅리거 소집 가... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553831671
+   - ‘프리미어12’에 오타니 뜰까…日사령탑 “올림픽 진출권 걸려, 빅리거... https://www.donga.com/news/Sports/article/all/20270101/135302024/1
+   - '韓 초비상' 日 오타니, 야마모토 프리미어12 다 부른다고? "출전하고 싶... https://www.spotvnews.co.kr/news/articleView.html?idxno=1028111
 6. **꽃사슴 황연주** (언론사 10곳)
    - 은퇴한 여자배구 '꽃사슴' 황연주, 통산 서브 461개 신기록상 https://www.newsis.com/view/NISX20270101_0003932176
    - 여자 배구 레전드 ‘꽃사슴’ 황연주, 서브 신기록상 수상 [KOVO] https://www.kukinews.com/article/view/kuk202701010008?mtm_campaign=naver
    - '통산 서브 461개 금자탑'…'꽃사슴' 황연주, V - 리그 역대 7번째 신기록... https://sports.hankooki.com/news/articleView.html?idxno=6946277
 
 ## 최근 24시간 스포츠 소식
-- 'MVP 후보였는데 이렇게 떠난다고?' 정승원 "서울과 상호 합의로 계약 종... (osen.co.kr) http://www.osen.co.kr/article/G1112931042
-- 11월 열릴 프리미어12, 오타니 나서나…日 감독 "빅리거 합류 추진 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2027010113090002404?did=NA
-- 'K리그1 승격' 수원, 미드필더 박태준 영입…이정효 감독과 재회 (newsis.com) https://www.newsis.com/view/NISX20270101_0003932263
-- '한국 국가대표 ' 백승호는 명단 제외였는데 일본 선수는 지단까지 소환... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103145
-- 정승원 직접 입 열었다, FC서울과 계약해지 합의서 공개... "선수로서 의... (starnewskorea.com) https://www.starnewskorea.com/sports/2027/01/01/2027010112130836089
-- "탈삼진 부족에 발목 잡혔지만…" 12억원에 KBO 리그行, 美 매체는 반등을... (sportschosun.com) https://www.sportschosun.com/baseball/2027-01-01/202701010100003460000106
-- '6 경기 6골' 김민수 맹활약에 스코틀랜드 들썩…양현준의 셀틱과 격돌 (news2day.co.kr) https://www.news2day.co.kr/article/20270101500028
-- 일본, 국내파 구상 접고 프리미어12에 메이저리거 부른다…LA 올림픽 티... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188254
-- 옌스 카스트로프, 시속 104㎞ 중거리포로 묀헨글라트바흐 올해의 골 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16315979
-- K리그 1 대전, 광주서 미드필더 문민서 영입 (newsis.com) https://www.newsis.com/view/NISX20270101_0003932262
-- "17·4·10·57·2·59" 로또 번호 아닙니다... 2026 한국 스포츠가 쓴 '기... (starnewskorea.com) https://www.starnewskorea.com/sports/2027/01/01/2026122916071578975
-- [오피셜] 지난해 '영플레이어상' 최종 후보 올랐던 미드필더 문민서, 대... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315398
-- KBO 2028 감독 대이동? 꽃범호·호부지·설종진 마지막 시즌…박진만·김... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010111355332390
-- '15점제·KBO 하한제· K리그 14개 구단'…2027년 스포츠 판이 바뀐다 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856735
-- ‘명문 구단으로 도약’ 제주SK FC, 배정한 제7대 대표이사 선임 (sportsworldi.com) https://www.sportsworldi.com/newsView/20270101504787
-- 일본 야구, 프리미어12에 메이저리거 합류 추진…LA올림픽 직행권 정조... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437372
-- 프로축구 화성FC, 수원 삼성서 센터백 모경빈 임대 영입 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045795
-- 프로야구 kt위즈, 내부 FA 김민혁과 4년·총액 20억원에 계약 체결 (kihoilbo.co.kr) https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045794
-- '韓 최고 재능' 이강인 새해 주전 박탈 대위기! "알바레스와 데이비드 ... (sportschosun.com) https://www.sportschosun.com/football/2027-01-01/202701010100003420000103
-- '잔류 팀에서 2위 팀으로' 광주의 영플레이어 문민서, 대전 유니폼 입는... (maniareport.com) https://www.maniareport.com/view.php?ud=2027010111190091156cf2d78c68_19
-- "올해 소망은 다 이뤄지길"…강릉 바다 물들인 새해 첫 태양 (kado.net) https://www.kado.net/news/articleView.html?idxno=2095036
-- '공신력 끝판왕' 확인! 맨체스터 유나이티드 이러다 공격수 뺏긴다...에... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103144
-- [축구] 대전, 광주서 뛰던 미드필더 문민서 영입 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3462827
-- 강원FC, 크로아티아 출신 195㎝ 장신 수비수 마트코 영입 (mediafine.co.kr) https://www.mediafine.co.kr/news/articleView.html?idxno=97809
-- [ 농구 ] 안양서도 ' 농구 영신' 흥행 열기… 5500명 매진 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3462822
-- “다른 팀에 있으면 영입하고 싶은 선수”…이정효, 결국 박태준 데려왔... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02128726648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 백인 사위도 설날 세배, 타코엔 한국식 양념 (koreadaily.com) https://www.koreadaily.com/article/20261231193343854
-- 일본이 프리미어 12에 메이저리거 부른다고?...정작 이구치 감독 은 "빅리... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1761937
-- 원태인 영입 실패→김주원 310억→박건우 60억→외인 뉴페이스 3인방까... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010110250467868
-- [공식발표] 서울 이랜드, ' K리그 2 역대 최다 클린시트' 베테랑 수문장 구... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010110314105050
+- '하루에 두 명' 강원FC 폭풍영입…마트코·박장한결 품고 중원과 수비 동... (osen.co.kr) http://www.osen.co.kr/article/G1112931053
+- '한국 야구 비상' 일본 이렇게나 힘주다니, 프리미어12에 빅리거 소집 가... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553831671
+- '확 바뀌었다'...충남아산, 2027시즌 코칭·지원스태프 구성 완료! '변성... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701920
+- 옷 잘 입는 남자 26명이 고른, 사길 잘했다고 생각하는 시계 (gqkorea.co.kr) https://www.gqkorea.co.kr/2027/01/01/%ec%98%b7-%ec%9e%98-%ec%9e%85%eb%8a%94-%eb%82%a8%ec%9e%90-26%eb%aa%85%ec%9d%b4-%ea%b3%a0%eb%a5%b8-%ec%82%ac%ea%b8%b8-%ec%9e%98%ed%96%88%eb%8b%a4%ea%b3%a0-%ec%83%9d%ea%b0%81%ed%95%98%eb%8a%94/?utm_source=naver&utm_medium=partnership
+- 이승엽은 "일본서 확신을 얻었다"고 했다…한국 야구가 그를 대표팀 감... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1761979
+- 서브 461개·우승 6회…황연주, 22시즌의 대장정 마침표 (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=42017
+- [오피셜] ‘제2의 네이마르 날벼락’ 무리뉴 감독 심기 건드리고 레알 ... (goal.com) https://www.goal.com/kr/뉴스/a/blt6da0156fdc292620
+- “야마모토와 사사키가 할아버지 장례식장에…” 日계 30세 외야수 폭풍... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010111433173828
+- 손흥민 갈 땐 욕하더니... 손흥민 떠나고서야 합류하나? 토트넘, 손흥민 ... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103147
+- [오피셜] 195cm 크로아티아 센터백 합류했다… 강원 FC, 크로아티아·오... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315400
+- "출전 금지시켜야" 김연아 분노 잊었나…'도핑 파문' 러시아 그 선수 "다... (xportsnews.com) https://www.xportsnews.com/article/2234358
+- 충북청주FC, 험멜코리아와 2년간 용품 후원 계약 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=900507
+- '5연승 끝' 대한항공, 사령탑은 아쉬움 잊었다…"지난 경기 결과에 연연... (xportsnews.com) https://www.xportsnews.com/article/2234357
+- '승점 1점 차' 삼성화재와 맞대결…헤난 감독 "상대에 몰두하지 말고 우... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010113363506419
+- 중국 돌아갔던 왕빈, 잘 돌아왔다…틸리카이넨 감독 “출격 준비하고 있... (sports.khan.co.kr) https://sports.khan.co.kr/article/202701011343003?pt=nv
+- '1200억→142억' 손흥민 몸값 210억 미만으로 하락… 전성기 대비 9분의... (ftimes.kr) https://www.ftimes.kr/news/articleView.html?idxno=42011
+- '3초 남기고 위닝 3점포' 이래서 전체 1번이구나, 3.9→10.7점 대반전 어... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010110463973902
+- ‘프리미어12’에 오타니 뜰까…日사령탑 “올림픽 진출권 걸려, 빅리거... (donga.com) https://www.donga.com/news/Sports/article/all/20270101/135302024/1
+- 대전, 광주서 MF 문민서 영입…"왕성한 활동량·공격 가담 강점" (news1.kr) https://www.news1.kr/sports/soccer/6405314
+- 무서운 기세 김민수, 모레노호의 새로운 기대주 될까 (segye.com) https://www.segye.com/newsView/20270101506090?OutUrl=naver
+- "무거운 마음으로 새해 인사 드립니다"… 연맹 권오갑 총재 신년사, K리... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315399
+- 오현규(25, 브라이튼) 공식발표는 없다...블라호비치 이적설에 잔류 가... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701917
+- [오피셜] ‘브라질 출신 3인방’ 데니손·멜로·빅토르에 사무엘·오하람... (goal.com) https://www.goal.com/kr/뉴스/a/bltdbb8965ac32832d0
+- FC서울, 198cm 장신 수비수 박호영 영입 (sportsworldi.com) https://www.sportsworldi.com/newsView/20270101506200
+- '韓 초비상' 日 오타니, 야마모토 프리미어12 다 부른다고? "출전하고 싶... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1028111
+- 새해 벽두부터 빅매치 성사, 헤난 "과거 잊고 우리 경기에 집중" vs 토미... (starnewskorea.com) https://www.starnewskorea.com/sports/2027/01/01/2027010113305590437
+- [오피셜] 무려 22시즌·서브 461개! V리그 원년부터 뛰었던 '꽃사슴' 황연... (starnewskorea.com) https://www.starnewskorea.com/sports/2027/01/01/2027010113284144414
+- 허웅, 스포츠대상 36개월 연속 1위…김연아와 2,792표 차 [연말 결선] (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=640500
+- 'FA 1000억 시대' 韓 야구의 냉혹한 현실, 日·대만에 밀린 아시아 3위·... (starnewskorea.com) https://www.starnewskorea.com/sports/2027/01/01/2027010111562347538
+- '아시아 쿼터' 왕빈이 돌아왔다! 삼성화재 사령탑 화색 "출격 준비하고... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010113275191683

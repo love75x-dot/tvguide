@@ -1,6 +1,14 @@
 {
- "updated": "2027-01-01T13:10:55.637292+09:00",
+ "updated": "2027-01-01T14:08:44.025446+09:00",
  "hot": [
+  {
+   "name": "필랑트",
+   "count": 8,
+   "prev": 7,
+   "rise": 14,
+   "moto": false,
+   "why": []
+  },
   {
    "name": "그랜저",
    "count": 7,
@@ -13,22 +21,6 @@
    ]
   },
   {
-   "name": "투싼",
-   "count": 7,
-   "prev": 0,
-   "rise": 2,
-   "moto": false,
-   "why": []
-  },
-  {
-   "name": "필랑트",
-   "count": 6,
-   "prev": 7,
-   "rise": 14,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "렉스턴",
    "count": 6,
    "prev": 9,
@@ -38,9 +30,17 @@
   },
   {
    "name": "그랑 콜레오스",
-   "count": 4,
+   "count": 5,
    "prev": 0,
    "rise": -1,
+   "moto": false,
+   "why": []
+  },
+  {
+   "name": "투싼",
+   "count": 5,
+   "prev": 2,
+   "rise": 2,
    "moto": false,
    "why": []
   },

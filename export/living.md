@@ -1,8 +1,8 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2027-01-01 13:10 (한국 시간)
+갱신: 2027-01-01 14:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 56건) · 많이 다룬 방향: 주의, 절약, 방법
-- **김장** (계절 살림, 기사 32건)
+- **난방** (계절 살림, 기사 53건) · 많이 다룬 방향: 주의, 절약, 방법
+- **김장** (계절 살림, 기사 31건)
 - **전기요금** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약, 주의
 - **관리비** (생활비·절약, 기사 16건) · 많이 다룬 방향: 방법, 절약
 - **페인트** (인테리어·가구, 기사 12건)
@@ -33,6 +33,7 @@
 - 할인행사: 십일절, 블프, 넾다세일
 
 ## 최근 리빙 소식
+- 운동복 전사 로고, 세탁 뒤 갈라지는 원인 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434929
 - '솔로라서2' 송선미, 10년 차 솔로 라이프 공개...살림꾼 딸 요리에 '흐... (nc.press) https://www.nc.press/news/articleView.html?idxno=634378
 - [위키꿀팁] 2027년 '소한'은 1월 5일, 소한 음식과 풍습 정리 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188251
 - 전기 아껴 쓴 집이 손해 볼 수도…아파트 전기 료, 나누는 방식이 가른다 (segye.com) https://www.segye.com/newsView/20270101505152?OutUrl=naver
@@ -52,4 +53,3 @@
 - 양천구, “새해 놓치지 말아야 할 혜택은?”…달라지는 양천생활 52선 공... (siminilbo.co.kr) https://siminilbo.co.kr/news/newsview.php?ncode=1160263136336510
 - 주현영, 집 공개…“돈 아끼려고 시작한 정리 ” 수준급 수납 실력 (sports.donga.com) https://sports.donga.com/ent/article/all/20270101/135301337/1
 - "소재지·면적·가격 필수 기재"…당근으로 집 팔다 최대 500만원 문다 (newsis.com) https://www.newsis.com/view/NISX20261229_0003927051
-- 양천구, 올해 달라지는 양천생활 52선 공개 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2037470

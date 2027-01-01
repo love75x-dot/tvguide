@@ -1,11 +1,11 @@
 # 오늘의 글감 · 스포츠
-갱신: 2027-01-02 00:08 (한국 시간)
+갱신: 2027-01-02 01:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 111건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
-- **손흥민** (축구, 기사 29건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
-- **안세영** (기타 종목, 기사 18건) · 많이 다룬 방향: 경기 결과
-- **김민재** (축구, 기사 17건) · 많이 다룬 방향: 이적·계약, 대표팀
-- **이강인** (축구, 기사 17건) · 많이 다룬 방향: 이적·계약, 경기 결과
+- **K리그** (축구, 기사 112건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
+- **손흥민** (축구, 기사 30건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **안세영** (기타 종목, 기사 19건) · 많이 다룬 방향: 경기 결과
+- **김민재** (축구, 기사 18건) · 많이 다룬 방향: 이적·계약, 대표팀
+- **이강인** (축구, 기사 18건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **KBO** (야구, 기사 10건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **이정후** (야구, 기사 10건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **페이커** (기타 종목, 기사 8건)
@@ -44,6 +44,21 @@
    - 대전하나시티즌, '영플레이어 후보' 문민서 영입 https://www.tjb.co.kr/news05/bodo/view/id/107871
 
 ## 최근 24시간 스포츠 소식
+- "일본 최고 아닌 세계 최고 되고 싶어" 日 여자배구 25세 간판스타의 당... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1028152
+- “2027년에는 또 어떤 시간들이…” 의미심장했던 최주환, 왜 방출 요청... (osen.co.kr) http://www.osen.co.kr/article/G1112931217
+- '배수진' 왕옌청, 2027이 한화와 마지막 동행?... 맹활약 시 NPB 1군 유력... (maniareport.com) https://www.maniareport.com/view.php?ud=20270102005938999191b55a0d56_19
+- ' 이강인 과 악연' 맹활약 인정받았다…유럽 5대리그 올해의 팀 선정 (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010121425856931
+- "시멘트 바닥에서 배구했다! 말도 안 된다"… 182cm 미녀 국대 충격 고백... (xportsnews.com) https://www.xportsnews.com/article/2234482
+- 'LG 재계약 불가' ML 112승 투수, 美매체 "빅리그 커리어 끝난다"고?…웨... (sportschosun.com) https://www.sportschosun.com/baseball/2027-01-01/202701020100005010000216
+- “남친에게 새해 인사말 써줘, 손흥민 사진과 함께” (chosun.com) https://www.chosun.com/national/national_general/2027/01/03/KAP5M5RILRBJPHXQAQFW54KYCY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- K리그도 ‘외국인 감독 시대’ (chosun.com) https://www.chosun.com/sports/football/2027/01/02/3DJUWI2CWNABLBXORVP333FQW4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 하남시체육회, '2026 체육인의 날' 개최… 체육 발전 성과 공유 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2037552
+- 또 안세영 이 해냈다! '73승 2패' 완벽 시즌 덕분…배드민턴 사상 첫 300만... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010117430805705
+- 팬티만 입고 샤워장 닦으며 일군 7년, 한순간에 날린 '카르텔 꼬리표'..... (sportschosun.com) https://www.sportschosun.com/football/2027-01-02/202701020100005390000239
+- '신생팀 미쳤다' 현건-GS 연이어 격파 '창단 첫 연승'..."2026년, 2027년 다... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010122511923373
+- 대한민국, 꿈꾸던 어른이 되었나요 (chosun.com) https://www.chosun.com/national/weekend/2027/01/02/MLYL5XILVJBEVLW7LLW3AKAA3E/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- " 김민재 이적 거부권 행사합니다" 진짜 맨유 갈뻔했다! 드디어 전말 드... (xportsnews.com) https://www.xportsnews.com/article/2234497
+- "女 스포츠 수입 세계 2위 될 거야!"…'1억1600만 필리핀 영웅', 테니스... (xportsnews.com) https://www.xportsnews.com/article/2234445
 - [오피셜] “나와 잘 맞을 것 같아 기대 돼”…강원, 2004년생 미드필더... (goal.com) https://www.goal.com/kr/뉴스/a/blt8d957d1d1bf40dc1
 - "또 마이너 계약했으면 짐만 쌌을 것"…'ML 1라운더 출신' NC 새 外人→최... (sportschosun.com) https://www.sportschosun.com/baseball/2027-01-01/202701020100004690000198
 - "잘 못 했 음" 한마디면 끝이다 → 팬들은 1도 관심없는 기싸움, V리그 ... (sportschosun.com) https://www.sportschosun.com/volleyball/2027-01-02/202701020100005350000237
@@ -59,18 +74,3 @@
 - '이러니 일본축구가 무섭지' 日 신임 감독의 파격 선언 "수비하기 싫다... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1028145
 - 138년 올드펌 더비 사상 첫 '코리안 더비' 온다!…김민수 vs 양현준 (tf.co.kr) https://news.tf.co.kr/read/soccer/2407990.htm
 - '대상+올해 예능상' 김연경과 원더독스, '제8구단' 창단 꿈으로 이어질... (starnewskorea.com) https://www.starnewskorea.com/sports/2027/01/02/2026123011131750580
-- ‘빠르고 강렬하게’ 거세지는 스포츠의 쇼츠화 [유병철의 스포츠 렉시... (tf.co.kr) https://news.tf.co.kr/read/sports/2408005.htm
-- 이강인 찬스 다 날려먹더니...쇠를로트, 결국 방출 신세 "튀르키예 명문... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103180
-- 김지찬, 생애 첫 FA보다 전 경기 출장…삼성 새 시즌 중심으로 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634632
-- 아이딧, 한층 대담해진 퍼포먼스 (가요대제전) (enews.imbc.com) http://enews.imbc.com/News/RetrieveNewsInfo/530246
-- [공식발표] “보내주신 비판 무겁게 새기겠다” 고개 숙인 이용수 축구... (goal.com) https://www.goal.com/kr/뉴스/a/blt9a9fa89110d42820
-- [단독] '차세대 특급 미드필더' 김민우, 대전 떠나 '승격팀' 수원FC 임대... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701944
-- [오피셜] 강원FC, '195cm 크로아티아 센터백' 마트코 영입…수비진 높이... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103179
-- [동아시론/ 안세영 ]양 떼만큼 겹겹인 경제 파고… 30년 전 외환위기 잊었... (donga.com) https://www.donga.com/news/Opinion/article/all/20270101/135304235/2
-- [아시아 오늘의 역사·1.2] 뤼순항 함락(1905)·독립운동가 김경천 별세... (kor.theasian.asia) http://kor.theasian.asia/archives/428185
-- 이강인 새해 첫 경기부터 벤치로 밀리나…시메오네 전술 훈련서 변화→... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010112183705648
-- 무려 10년 만에 돌아온 '무한상사', 5세대 아이돌 손잡았다…아이딧 장... (tenasia.co.kr) https://www.tenasia.co.kr/article/2027010150524
-- 91억 원 써서 승점 55점…강원FC, K리그 1 최고 가성비 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754267&ref=A
-- '13명 결별' 광주FC…리영직 "처음 들었습니다"·아이데일은 결승골 20일... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856803
-- 中 축구 드디어 해냈다 '최고 재능' 왕위둥, 42억 규모 사실상 합의…조... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553832046
-- “축구 인생서 가장 기쁜 순간 중 하나” 전남드래곤즈, '브라질 듀오' ... (sportsworldi.com) https://www.sportsworldi.com/newsView/20270101508554

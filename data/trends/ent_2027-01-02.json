@@ -18,10 +18,11 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 1,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
@@ -58,18 +59,19 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 2,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 2
+    "nate_pop": 3,
+    "nate_int": 4
    },
    "count": 2,
    "inrank": true
@@ -119,17 +121,18 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 3,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
+    "nate_pop": 4,
     "nate_int": 3
    },
    "count": 5,
@@ -139,33 +142,41 @@
    "id": "c4",
    "title": "김종국, ♥9세 연하 아내 꽁꽁 숨긴 이유 있었다…\"지금 편하게 살지 ...",
    "titles": [
-    "김종국, ♥9세 연하 아내 꽁꽁 숨긴 이유 있었다…\"지금 편하게 살지 ..."
+    "김종국, ♥9세 연하 아내 꽁꽁 숨긴 이유 있었다…\"지금 편하게 살지 ...",
+    "김종국, ♥아내 철저히 숨기는 이유 \"자기 삶 살게하려고, 지금 편하게 산..."
    ],
    "links": [
-    "https://news.nate.com/view/20270101n13769"
+    "https://news.nate.com/view/20270101n13769",
+    "https://news.nate.com/view/20270101n04758"
    ],
    "articles": [
     {
      "title": "김종국, ♥9세 연하 아내 꽁꽁 숨긴 이유 있었다…\"지금 편하게 살지 ...",
      "link": "https://news.nate.com/view/20270101n13769",
      "media": "스타뉴스"
+    },
+    {
+     "title": "김종국, ♥아내 철저히 숨기는 이유 \"자기 삶 살게하려고, 지금 편하게 산...",
+     "link": "https://news.nate.com/view/20270101n04758",
+     "media": "스포츠조선"
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 4,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 4,
-    "nate_int": 4
+    "nate_pop": 7,
+    "nate_int": 11
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -185,18 +196,19 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 5,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 7
+    "nate_pop": 6,
+    "nate_int": 5
    },
    "count": 1,
    "inrank": true
@@ -218,17 +230,18 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 6,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
+    "nate_pop": 9,
     "nate_int": 10
    },
    "count": 1,
@@ -251,17 +264,18 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 6,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
+    "nate_pop": 10,
     "nate_int": 6
    },
    "count": 1,
@@ -284,16 +298,19 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
-   "best": 8,
+   "last": "01:10",
+   "best": 2,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
-    "nate_pop"
+    "nate_pop",
+    "nate_int"
    ],
    "now": {
-    "nate_pop": 8
+    "nate_pop": 2,
+    "nate_int": 2
    },
    "count": 1,
    "inrank": true
@@ -315,18 +332,19 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 5,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
-    "nate_int": 5
+    "nate_pop": 12,
+    "nate_int": 12
    },
    "count": 1,
    "inrank": true
@@ -348,18 +366,19 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 8,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 8
+    "nate_pop": 26,
+    "nate_int": 27
    },
    "count": 1,
    "inrank": true
@@ -381,10 +400,11 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 11,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
@@ -392,7 +412,7 @@
    ],
    "now": {
     "nate_pop": 11,
-    "nate_int": 16
+    "nate_int": 14
    },
    "count": 1,
    "inrank": true
@@ -414,18 +434,19 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 12,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 12,
-    "nate_int": 20
+    "nate_pop": 17,
+    "nate_int": 15
    },
    "count": 1,
    "inrank": true
@@ -447,18 +468,18 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 9,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 9
+    "nate_int": 18
    },
    "count": 1,
    "inrank": true
@@ -480,18 +501,19 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
-   "best": 14,
+   "last": "01:10",
+   "best": 5,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 15
+    "nate_pop": 5,
+    "nate_int": 9
    },
    "count": 1,
    "inrank": true
@@ -513,18 +535,19 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 11,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 15,
-    "nate_int": 11
+    "nate_pop": 21,
+    "nate_int": 13
    },
    "count": 1,
    "inrank": true
@@ -546,18 +569,19 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 16,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 16,
-    "nate_int": 21
+    "nate_pop": 22,
+    "nate_int": 17
    },
    "count": 1,
    "inrank": true
@@ -579,18 +603,19 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 17,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 18
+    "nate_pop": 18,
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -612,18 +637,19 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
-   "best": 17,
+   "last": "01:10",
+   "best": 15,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 18,
-    "nate_int": 17
+    "nate_pop": 15,
+    "nate_int": 19
    },
    "count": 1,
    "inrank": true
@@ -632,33 +658,41 @@
    "id": "c19",
    "title": "전현무, 새해부터 한턱 제대로 쐈다…사비로 스튜디오 의자 '싹' 교체 [나...",
    "titles": [
-    "전현무, 새해부터 한턱 제대로 쐈다…사비로 스튜디오 의자 '싹' 교체 [나..."
+    "전현무, 새해부터 한턱 제대로 쐈다…사비로 스튜디오 의자 '싹' 교체 [나...",
+    "전현무 '나혼산'에 의자 쐈다…본인만 편하게 옵션 추가하고 생색"
    ],
    "links": [
-    "https://news.nate.com/view/20270101n15652"
+    "https://news.nate.com/view/20270101n15652",
+    "https://news.nate.com/view/20270101n15615"
    ],
    "articles": [
     {
      "title": "전현무, 새해부터 한턱 제대로 쐈다…사비로 스튜디오 의자 '싹' 교체 [나...",
      "link": "https://news.nate.com/view/20270101n15652",
      "media": "스타뉴스"
+    },
+    {
+     "title": "전현무 '나혼산'에 의자 쐈다…본인만 편하게 옵션 추가하고 생색",
+     "link": "https://news.nate.com/view/20270101n15615",
+     "media": "뉴스엔"
     }
    ],
    "first": "00:08",
-   "last": "00:08",
-   "best": 20,
+   "last": "01:10",
+   "best": 8,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 33
+    "nate_pop": 8,
+    "nate_int": 8
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -678,18 +712,18 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 22,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 22
+    "nate_int": 25
    },
    "count": 1,
    "inrank": true
@@ -711,18 +745,18 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 12,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 12
+    "nate_int": 33
    },
    "count": 1,
    "inrank": true
@@ -744,18 +778,18 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 13,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 24,
-    "nate_int": 13
+    "nate_int": 34
    },
    "count": 1,
    "inrank": true
@@ -777,18 +811,19 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 24,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 24
+    "nate_pop": 30,
+    "nate_int": 26
    },
    "count": 1,
    "inrank": true
@@ -810,18 +845,19 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
-   "best": 27,
+   "last": "01:10",
+   "best": 14,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 27,
-    "nate_int": 34
+    "nate_pop": 14,
+    "nate_int": 16
    },
    "count": 1,
    "inrank": true
@@ -843,18 +879,19 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 25,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 25
+    "nate_pop": 27,
+    "nate_int": 28
    },
    "count": 1,
    "inrank": true
@@ -876,18 +913,18 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 19,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 19
+    "nate_int": 32
    },
    "count": 1,
    "inrank": true
@@ -900,14 +937,16 @@
     "'김부장' 소지섭, 13년 만에 SBS 연기대상 '대상' 수상…\"정말 받고 싶었...",
     "장나라도 대상 아니었다…\"부끄럽지 않은 배우 될 것\" 소감 중 울컥[SBS ...",
     "대상은 '김부장' 소지섭 \"정말 받고 싶었다…마지막 기회 느낌\"(2026 SB...",
-    "이변은 없었다…소지섭, '김부장'으로 대상 수상 \"마지막 기회라고 생각\"..."
+    "이변은 없었다…소지섭, '김부장'으로 대상 수상 \"마지막 기회라고 생각\"...",
+    "장나라가 울컥하며 부른 '현이 씨'…최우수상 받고 마지막에 부른 이름"
    ],
    "links": [
     "https://news.nate.com/view/20270101n03448",
     "https://news.nate.com/view/20270101n00949",
     "https://news.nate.com/view/20270101n00781",
     "https://news.nate.com/view/20270101n00897",
-    "https://news.nate.com/view/20270101n00848"
+    "https://news.nate.com/view/20270101n00848",
+    "https://news.nate.com/view/20270101n03666"
    ],
    "articles": [
     {
@@ -934,23 +973,28 @@
      "title": "이변은 없었다…소지섭, '김부장'으로 대상 수상 \"마지막 기회라고 생각\"...",
      "link": "https://news.nate.com/view/20270101n00848",
      "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "장나라가 울컥하며 부른 '현이 씨'…최우수상 받고 마지막에 부른 이름",
+     "link": "https://news.nate.com/view/20270101n03666",
+     "media": "스포츠서울"
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 14,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 30,
-    "nate_int": 14
+    "nate_int": 35
    },
-   "count": 5,
+   "count": 6,
    "inrank": true
   },
   {
@@ -970,16 +1014,17 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 27,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 27
+    "nate_int": 38
    },
    "count": 1,
    "inrank": true
@@ -1009,11 +1054,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 28
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c30",
@@ -1040,11 +1083,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 30
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c31",
@@ -1063,16 +1104,17 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
-   "best": 35,
+   "last": "01:10",
+   "best": 30,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 35
+    "nate_int": 30
    },
    "count": 1,
    "inrank": true
@@ -1094,16 +1136,19 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
-   "best": 36,
+   "last": "01:10",
+   "best": 29,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
-    "nate_int"
+    "nate_int",
+    "nate_pop"
    ],
    "now": {
-    "nate_int": 36
+    "nate_pop": 29,
+    "nate_int": 31
    },
    "count": 1,
    "inrank": true
@@ -1125,16 +1170,19 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
-   "best": 37,
+   "last": "01:10",
+   "best": 19,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
-    "nate_int"
+    "nate_int",
+    "nate_pop"
    ],
    "now": {
-    "nate_int": 37
+    "nate_pop": 19,
+    "nate_int": 29
    },
    "count": 1,
    "inrank": true
@@ -1156,16 +1204,19 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
-   "best": 39,
+   "last": "01:10",
+   "best": 23,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
-    "nate_int"
+    "nate_int",
+    "nate_pop"
    ],
    "now": {
-    "nate_int": 39
+    "nate_pop": 24,
+    "nate_int": 23
    },
    "count": 1,
    "inrank": true
@@ -1187,16 +1238,19 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
-   "best": 40,
+   "last": "01:10",
+   "best": 20,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
-    "nate_int"
+    "nate_int",
+    "nate_pop"
    ],
    "now": {
-    "nate_int": 40
+    "nate_pop": 20,
+    "nate_int": 22
    },
    "count": 1,
    "inrank": true
@@ -1218,16 +1272,17 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 41,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 41
+    "nate_int": 50
    },
    "count": 1,
    "inrank": true
@@ -1249,16 +1304,17 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 43,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 43
+    "nate_int": 49
    },
    "count": 1,
    "inrank": true
@@ -1288,11 +1344,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 44
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c39",
@@ -1311,16 +1365,17 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
+   "last": "01:10",
    "best": 45,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 45
+    "nate_int": 48
    },
    "count": 1,
    "inrank": true
@@ -1350,11 +1405,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 46
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c41",
@@ -1373,16 +1426,19 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
-   "best": 48,
+   "last": "01:10",
+   "best": 23,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
-    "nate_int"
+    "nate_int",
+    "nate_pop"
    ],
    "now": {
-    "nate_int": 48
+    "nate_pop": 23,
+    "nate_int": 37
    },
    "count": 1,
    "inrank": true
@@ -1404,16 +1460,88 @@
     }
    ],
    "first": "00:08",
-   "last": "00:08",
-   "best": 50,
+   "last": "01:10",
+   "best": 41,
    "hours": [
-    "00:08"
+    "00:08",
+    "01:10"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 50
+    "nate_int": 41
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c43",
+   "title": "이엘, 주차장 차 안에서 립스틱 하나로 화장 끝 \"수염도 그려?\" 코쿤 당황(...",
+   "titles": [
+    "이엘, 주차장 차 안에서 립스틱 하나로 화장 끝 \"수염도 그려?\" 코쿤 당황(...",
+    "'나 혼자 산다' 이엘, 3층 집 공개에 코쿤 놀란 이유···\"내 삶과 똑같아..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20270101n15813",
+    "https://news.nate.com/view/20270101n15730"
+   ],
+   "articles": [
+    {
+     "title": "이엘, 주차장 차 안에서 립스틱 하나로 화장 끝 \"수염도 그려?\" 코쿤 당황(...",
+     "link": "https://news.nate.com/view/20270101n15813",
+     "media": "뉴스엔"
+    },
+    {
+     "title": "'나 혼자 산다' 이엘, 3층 집 공개에 코쿤 놀란 이유···\"내 삶과 똑같아...",
+     "link": "https://news.nate.com/view/20270101n15730",
+     "media": "이투데이"
+    }
+   ],
+   "first": "01:10",
+   "last": "01:10",
+   "best": 28,
+   "hours": [
+    "01:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 28,
+    "nate_int": 36
+   },
+   "count": 2,
+   "inrank": true
+  },
+  {
+   "id": "c44",
+   "title": "'투샷이 작품이네'…김준수, 16년 만의 KBS 무대→송중기와 훈훈한 만남...",
+   "titles": [
+    "'투샷이 작품이네'…김준수, 16년 만의 KBS 무대→송중기와 훈훈한 만남..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20270101n15379"
+   ],
+   "articles": [
+    {
+     "title": "'투샷이 작품이네'…김준수, 16년 만의 KBS 무대→송중기와 훈훈한 만남...",
+     "link": "https://news.nate.com/view/20270101n15379",
+     "media": "MHN스포츠"
+    }
+   ],
+   "first": "01:10",
+   "last": "01:10",
+   "best": 43,
+   "hours": [
+    "01:10"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 43
    },
    "count": 1,
    "inrank": true
@@ -1427,9 +1555,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "01:10",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2027-01-02T00:08:33.582616+09:00",
+ "updated": "2027-01-02T01:10:40.464606+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

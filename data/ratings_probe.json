@@ -1,10 +1,10 @@
 {
- "at": "2027-01-02T07:08:31.687515+09:00",
+ "at": "2027-01-02T08:10:43.006410+09:00",
  "sample": {
   "1": {
    "success": true,
    "tab": "terrestrial-daily",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "market": "전국",
    "ch_group": 1,
    "precision": 1,
@@ -15,26 +15,26 @@
    "data": [
     {
      "rank": 1,
-     "channel": "KBS1",
-     "program": "KBS1일일드라마(엄마가미쳤어요)",
-     "value": 9.3
+     "channel": "SBS",
+     "program": "SBS금토드라마(굿파트너2)",
+     "value": 17.1
     },
     {
      "rank": 2,
      "channel": "KBS1",
-     "program": "인간극장",
-     "value": 7.0
+     "program": "KBS1일일드라마(엄마가미쳤어요)",
+     "value": 11.4
     }
    ],
-   "latest_daily": "2026-12-31",
+   "latest_daily": "2027-01-01",
    "latest_weekly": "2026-12-21 ~ 2026-12-27",
-   "latest_daily_raw": "20261231",
+   "latest_daily_raw": "20270101",
    "latest_weekly_raw": "20261221-20261227"
   },
   "2": {
    "success": true,
    "tab": "general-daily",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "market": "전국",
    "ch_group": 2,
    "precision": 3,
@@ -46,25 +46,25 @@
     {
      "rank": 1,
      "channel": "TV CHOSUN",
-     "program": "미스터트롯4-2부",
-     "value": 10.75
+     "program": "미스앤미스터불타는금요일2부",
+     "value": 3.768
     },
     {
      "rank": 2,
      "channel": "TV CHOSUN",
-     "program": "미스터트롯4-3부",
-     "value": 10.279
+     "program": "미스터트롯4<재>",
+     "value": 3.482
     }
    ],
-   "latest_daily": "2026-12-31",
+   "latest_daily": "2027-01-01",
    "latest_weekly": "2026-12-21 ~ 2026-12-27",
-   "latest_daily_raw": "20261231",
+   "latest_daily_raw": "20270101",
    "latest_weekly_raw": "20261221-20261227"
   },
   "3": {
    "success": true,
    "tab": "cable-daily",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "market": "전국",
    "ch_group": 3,
    "precision": 3,
@@ -76,19 +76,19 @@
     {
      "rank": 1,
      "channel": "tvN",
-     "program": "피땀눈물쇼트트랙도전기무쇠소녀단3<본>",
-     "value": 1.798
+     "program": "그냥사람친구<본>",
+     "value": 5.373
     },
     {
      "rank": 2,
-     "channel": "ENA",
-     "program": "나는SOLO그후사랑은계속된다<본>",
-     "value": 1.399
+     "channel": "tvN",
+     "program": "그냥사람친구",
+     "value": 1.94
     }
    ],
-   "latest_daily": "2026-12-31",
+   "latest_daily": "2027-01-01",
    "latest_weekly": "2026-12-21 ~ 2026-12-27",
-   "latest_daily_raw": "20261231",
+   "latest_daily_raw": "20270101",
    "latest_weekly_raw": "20261221-20261227"
   }
  }

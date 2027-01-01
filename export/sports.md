@@ -1,9 +1,9 @@
 # 오늘의 글감 · 스포츠
-갱신: 2027-01-02 07:08 (한국 시간)
+갱신: 2027-01-02 08:10 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 113건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
 - **손흥민** (축구, 기사 34건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **안세영** (기타 종목, 기사 22건) · 많이 다룬 방향: 경기 결과
+- **안세영** (기타 종목, 기사 23건) · 많이 다룬 방향: 경기 결과
 - **이강인** (축구, 기사 22건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **김민재** (축구, 기사 20건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **KBO** (야구, 기사 12건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
@@ -23,27 +23,48 @@
    - 새해 첫날부터 구슬땀…쉼표 없는 태극전사들 https://news.sbs.co.kr/news/endPage.do?news_id=N1008919881&plink=ORI&cooper=NAVER
    - 새해 첫날부터 구슬땀…쉼표 없는 태극전사들 https://news.sbs.co.kr/news/endPage.do?news_id=N1008919729&plink=ORI&cooper=NAVER
 2. **SOOP** (언론사 32곳)
+   - ‘페퍼 첫 시즌보다 낫다’ SOOP, 탈꼴찌·전 구단 상대 승리 정조준 https://www.dailian.co.kr/news/view/1734812/?sc=Naver
    - '대한항공 2위 탈환·SOOP 창단 첫 연승'…새해 첫날 V리그 뒤흔든 반전... https://www.nocutnews.co.kr/news/6630167?utm_source=naver&utm_medium=article&utm_campaign=20270102070400
    - SOOP, 역사적 '2연승' https://www.newdaily.co.kr/site/data/html/2027/01/01/2027010150081.html
-   - GS 입단→리베로상+챔프전 우승→SOOP '낌짝' 트레이드...친정팀 꺾은 유... https://www.mydaily.co.kr/page/view/2027010203124093210
-3. **대한항공** (언론사 25곳)
+3. **대한항공** (언론사 26곳)
+   - [게임노트] '자존심 대결에서 이겼다' 대한항공, 삼성화재에 3-0 완승으... https://www.thesportstimes.co.kr/news/articleView.html?idxno=378795
    - '대한항공 2위 탈환·SOOP 창단 첫 연승'…새해 첫날 V리그 뒤흔든 반전... https://www.nocutnews.co.kr/news/6630167?utm_source=naver&utm_medium=article&utm_campaign=20270102070400
    - 대한항공, 새해 첫 경기 승리…2위 탈환 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754360&ref=A
-   - 프로농구 현대모비스 SK 98-73 대파… 원주 DB 21점차 역전승·대한항공... https://www.newsclaim.co.kr/news/articleView.html?idxno=3089668
 4. **GS칼텍스** (언론사 21곳)
    - [핌in장충] '권민지 대신 유서연' GS칼텍스 이영택 감독 "결과적으로 내... https://www.newspim.com/news/view/20270101000203
    - 오드리아나 19점… SOOP, GS칼텍스 꺾고 2연승 https://www.donga.com/news/Sports/article/all/20270102/135304310/2
    - '철벽 블로킹' 앞세운 SOOP…새해 첫 경기서 GS칼텍스 제압 [TF사진관] https://news.tf.co.kr/read/photomovie/2408012.htm
-5. **영입** (언론사 20곳)
-   - [오피셜] 서울 이랜드, ‘베테랑 골키퍼’ 구상민 영입…서진석·윤석주... https://www.goal.com/kr/뉴스/a/bltf46c1459f9122f5f
-   - 강원FC, 중원에 '정교한 한 방' 장착... 박장한결 영입 https://www.stnsports.co.kr/news/articleView.html?idxno=327163
-   - 미쳤다! 맨유, 김민재 영입 문의했는데…1월에 적으로 만나, 뮌헨은 재... https://www.sportschosun.com/football/2027-01-01/202701020100004720000200
+5. **영입** (언론사 21곳)
+   - [오피셜]우승 도전하는 대전, 올 겨울 첫 영입은 '차세대 미드필더' 문민... https://www.sportschosun.com/football/2027-01-02/202701020100005160000225
+   - '최주환이 잘했으면 데이비슨 영입도 없었다' 자진 방출 요청? 키움은 자... https://www.starnewskorea.com/sports/2027/01/02/2027010207003878986
+   - 강원, '195㎝ 큰 키 자랑하는' 크로아티아 중앙수비수 마트코비치 영입 https://www.thesportstimes.co.kr/news/articleView.html?idxno=378793
 6. **미드필더** (언론사 12곳)
+   - [오피셜]우승 도전하는 대전, 올 겨울 첫 영입은 '차세대 미드필더' 문민... https://www.sportschosun.com/football/2027-01-02/202701020100005160000225
    - '김민수와 함께 리그 우승하겠다'…레인저스 핵심 미드필더, 이적 제안... https://www.mydaily.co.kr/page/view/2027010122191746968
    - [오피셜] 천안시티, 브라질 출신 미드필더 단레이와 호주 출신 공격수 ... https://www.goal.com/kr/뉴스/a/bltb0ff68c2f402ed2c
-   - [오피셜] “나와 잘 맞을 것 같아 기대 돼”…강원, 2004년생 미드필더... https://www.goal.com/kr/뉴스/a/blt8d957d1d1bf40dc1
 
 ## 최근 24시간 스포츠 소식
+- 개막 앞두고 외인 선수 절반 빠진다고? 한화 뜻밖의 변수…왕옌청·페어... (osen.co.kr) http://www.osen.co.kr/article/G1112931299
+- 옵션 미충족에 연봉 삭감 위기…'방출 요구' 꺼낸 최주환, 키움과 불편... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6630168?utm_source=naver&utm_medium=article&utm_campaign=20270102080901
+- [오피셜] ‘韓 국대’ 옌스 ‘104㎞/h 중거리포’ 인정할 수밖에 없다·... (sports.khan.co.kr) https://sports.khan.co.kr/article/202701020808003?pt=nv
+- HWG 컨펌! "맨유 시절로 돌아가고파" 꿈 못 이뤘다...'9경기 연속 명단 ... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701958
+- [게임노트] '자존심 대결에서 이겼다' 대한항공, 삼성화재에 3-0 완승으... (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378795
+- 용인FC, 2027시즌 신규 코칭스태프 선임…선수단 경쟁력 강화 나서 (sportsworldi.com) https://www.sportsworldi.com/newsView/20270101508573
+- [오피셜] "나와 잘 맞을 것 같아"...연령별 대표팀 출신 박장한결, 강원... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553832319
+- 라일리 떠나고 페디 재결합 불발, 그래도 NC 안목 통하나? 'ML 1R 출신' 우... (osen.co.kr) http://www.osen.co.kr/article/G1112931316
+- ‘페퍼 첫 시즌보다 낫다’ SOOP, 탈꼴찌·전 구단 상대 승리 정조준 (dailian.co.kr) https://www.dailian.co.kr/news/view/1734812/?sc=Naver
+- [금주의 관심인물] '예능도 제패' 김연경·'검찰총장 후보' 이정현 (yna.co.kr) https://www.yna.co.kr/view/AKR20270101046100505?input=1195m
+- ‘더 재밌게, 더 빠르게’…새해 달라지는 세계 골프계 (view.asiae.co.kr) https://view.asiae.co.kr/article/2026123111100410844
+- 화이트 산타 치어리더...센터는 미모도 이름도 '우수한' [치얼UP영상] (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123115172803614
+- 안세영 , 팬클럽의 따뜻한 새해 응원 속 2027시즌 첫 출격 예고 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000102442
+- 삼성라이온즈, 이재용 회장과 제일기획의 첫우승[윤호의 야구章]① (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10986119?ref=naver
+- 지난 시즌 34세트→올해 벌써 57세트! "내가 안되더라도..." 22세 주전 세... (starnewskorea.com) https://www.starnewskorea.com/sports/2027/01/02/2027010115195971172
+- [게임 리포트] 양동근 감독의 용병술, 프림 선발 카드 적중 (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065616285953406
+- [오피셜]우승 도전하는 대전, 올 겨울 첫 영입은 '차세대 미드필더' 문민... (sportschosun.com) https://www.sportschosun.com/football/2027-01-02/202701020100005160000225
+- 자이언츠서 방출→1년 만에 끝내 은퇴 선언…'초특급 유망주' 日 우타 외... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553832170
+- '최주환이 잘했으면 데이비슨 영입도 없었다' 자진 방출 요청? 키움은 자... (starnewskorea.com) https://www.starnewskorea.com/sports/2027/01/02/2027010207003878986
+- 김민수 연봉 13억~14억 추정… 소속팀 레인저스 2030년 계약·활약상 6골 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089686
+- 강원, '195㎝ 큰 키 자랑하는' 크로아티아 중앙수비수 마트코비치 영입 (thesportstimes.co.kr) https://www.thesportstimes.co.kr/news/articleView.html?idxno=378793
 - 배정한 대표이사, 전략기획·대외협력·마케팅 거쳐…2027년 1월 1일 제주... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188379
 - ‘英 독점’ 맨체스터 유나이티드, 움직였다! 수비진 강화 위해 협상 착... (sports.khan.co.kr) https://sports.khan.co.kr/article/202701020707003?pt=nv
 - '대한항공 2위 탈환·SOOP 창단 첫 연승'…새해 첫날 V리그 뒤흔든 반전... (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6630167?utm_source=naver&utm_medium=article&utm_campaign=20270102070400
@@ -53,24 +74,3 @@
 - [영상] 2027년 정미년 스포츠 스타들 인사 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754361&ref=A
 - 전도연·전지현·이병헌·송중기…2027년 안방극장 달굴 톱스타들 [신년... (news1.kr) https://www.news1.kr/entertain/broadcast-tv/6404044
 - '프림 27점 폭발' 현대모비스, SK 98-73 대파…2027년 첫 승 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856838
-- 올림픽 없지만…충청 U대회·여자월드컵·아시안컵으로 뜨거울 정미년 (news1.kr) https://www.news1.kr/sports/general-sport/6405025
-- 대한항공, 새해 첫 경기 승리…2위 탈환 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754360&ref=A
-- 첫 해보다 먼저 뛴 태극전사들…LA 향한 열띤 담금질 현장 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754359&ref=A
-- [오피셜] "상상이 현실로, 아직도 실감이 나지 않아"...198cm 장신 수비수... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553832237
-- 손흥민 FA 후보 거론… LAFC 계약 2027년까지·연장 옵션 2개·이적료 35... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089671
-- 프로농구 현대모비스 SK 98-73 대파… 원주 DB 21점차 역전승·대한항공... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089668
-- 군대 가더니 다이어트 확실하네…‘체중 논란’ 김범석, 홀쭉해진 반전... (osen.co.kr) http://www.osen.co.kr/article/G1112931311
-- '어쩌나' 이러면 LG 팬들도 안타까운데…'재계약 불발' 40세 다승왕 이렇... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010200362706232
-- "너는 때려야 돼" 대한항공 살리는 마법 서브, '예비 FA' 정한용 '오늘이... (starnewskorea.com) https://www.starnewskorea.com/sports/2027/01/02/2027010123095831768
-- SOOP, 역사적 '2연승' (newdaily.co.kr) https://www.newdaily.co.kr/site/data/html/2027/01/01/2027010150081.html
-- 새해 첫날부터 구슬땀…쉼표 없는 태극전사들 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008919881&plink=ORI&cooper=NAVER
-- GS 입단→리베로상+챔프전 우승→SOOP '낌짝' 트레이드...친정팀 꺾은 유... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010203124093210
-- ‘유현조·서교림 코치’가 1년 내내 똑같은 모자만 쓴 이유[양준호의 ... (sedaily.com) https://www.sedaily.com/article/20133233?ref=naver
-- 프로야구 감독 은 '금값'…10개 구단 사령탑 몸값만 '211억' (news1.kr) https://www.news1.kr/sports/baseball/6403030
-- '158cm 동거남과 찐사랑'…日 피겨 최고 미녀 스타, 연인과 아이스댄스... (xportsnews.com) https://www.xportsnews.com/article/2234512
-- [오피셜] 손흥민이 대단한 거였다...에이징 커브 너무하다! 맨유에서 피... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103191
-- 이강인도 "그리즈만 축구화 닦는 수준" 혹평받았는데...함께 PSG 떠난 하... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701954
-- ◇오늘의 경기(2일) (yna.co.kr) https://www.yna.co.kr/view/AKR20261231148951007?input=1195m
-- FA B등급 김민수·최재훈, 새해에도 팀 못 찾았다 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16316194
-- 9R 지명→KS 타율 5할→12년 만의 우승까지…삼성 가을 영웅의 새해 인사... (osen.co.kr) http://www.osen.co.kr/article/G1112931222
-- 'CY상 3회' ML 225승 살아있는 전설, 아시아 진출설도 돌았는데…커리어... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1028139

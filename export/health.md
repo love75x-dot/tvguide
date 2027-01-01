@@ -1,23 +1,28 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-02 07:08 (한국 시간)
+갱신: 2027-01-02 08:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 32건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **독감** (질환·증상, 기사 20건) · 많이 다룬 방향: 효능, 부작용
+- **독감** (질환·증상, 기사 19건) · 많이 다룬 방향: 효능, 부작용
 - **콜레스테롤** (질환·증상, 기사 16건) · 많이 다룬 방향: 먹는 법, 부작용
-- **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 먹는 법
+- **단백질** (영양제, 기사 15건) · 많이 다룬 방향: 먹는 법
 - **수면** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법
 - **고혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 먹는 법, 부작용
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능
 - **당뇨** (질환·증상, 기사 8건) · 많이 다룬 방향: 먹는 법, 부작용
 - **대장암** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
-- **감기** (질환·증상, 기사 6건)
 - **유산균** (영양제, 기사 6건)
 - **혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 먹는 법
+- **감기** (질환·증상, 기사 5건)
 - **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **유방암** (질환·증상, 기사 4건) · 많이 다룬 방향: 효능
 - **칼슘** (영양제, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- “혈당 잡고 근육 지킨다”…아침에 ‘이 반찬’ 먹었더니 포만감까지... (kormedi.com) https://kormedi.com/?p=2933926
+- “집밥 먹는데도 살찐다” 이선민이 저지른 ‘치명적인 실수’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801880.html
+- 몸에도 지구에도 좋은 최고 단백질은 '두부' (dongascience.com) https://www.dongascience.com/news/view/81696
+- 미수(米壽)의 새해 소망…나누고 건강하게, 배움을 멈추지 않는 삶 (kor.theasian.asia) http://kor.theasian.asia/archives/428660
+- "발에 상처 났는데 하나도 안 아파?"…오히려 위험하다는 '이 병' (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01144726648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 주름 개선 넘어 ‘저속노화’…K뷰티가 주목한 성분들 [2027 K뷰티 원료 ... (economist.co.kr) https://economist.co.kr/article/view/ecn202612300026
 - 주먹밥에 참치·햄 대신 넣으세요… 단백질·식이섬유 더합니다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101646.html
 - “고령자는 백신 효과 떨어진다는데”… 그래도 예방 접종해야 하는 이유 (weekly.donga.com) https://weekly.donga.com/3/all/11/6521446/1
@@ -43,8 +48,3 @@
 - 전국 34개 주 독감 확산…사망자 9,700명 넘어 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=514445
 - 가슴에 ‘작은 멍울’ 생긴 60대 여성… 유방암 아닌 ‘폐암 4기’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801140.html
 - 새해부터 ‘이것’ 평생 금지…“자유 국가에서 왜” vs “좋은 일” 난... (seoul.co.kr) https://www.seoul.co.kr/news/international/2027/01/01/20270101500169?wlog_tag3=naver
-- '명의' 김광일 교수와 알아보는 가속노화의 원인과 노화 방지 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/307491
-- “툭하면 피나는 잇몸, 대수롭지 않게 여겼는데”…무서운 ‘이 암’과... (sedaily.com) https://www.sedaily.com/article/20133457?ref=naver
-- 전문가 꿀팁, 2027년 운동 꾸준히 하는 10가지 방법 (gqkorea.co.kr) https://www.gqkorea.co.kr/2027/01/01/%ec%a0%84%eb%ac%b8%ea%b0%80-%ea%bf%80%ed%8c%81-2027%eb%85%84-%ec%9a%b4%eb%8f%99-%ea%be%b8%ec%a4%80%ed%9e%88-%ed%95%98%eb%8a%94-10%ea%b0%80%ec%a7%80-%eb%b0%a9%eb%b2%95/?utm_source=naver&utm_medium=partnership
-- [메디컬 인사이트 169회] 입안의 이상신호 '구강암'의 증상과 치료법 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202701012040013566
-- 가속노화 원인 찾는 ‘명의’, 혈관·AI 심전도·콩팥 장기 나이 검사 소... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187962

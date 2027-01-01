@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:08:35.576355+09:00",
+ "updated": "2027-01-02T08:10:47.860269+09:00",
  "topics": [
   {
    "name": "K리그",
@@ -90,11 +90,17 @@
   {
    "name": "안세영",
    "kind": "기타 종목",
-   "count": 22,
+   "count": 23,
    "angles": [
     "경기 결과"
    ],
    "items": [
+    {
+     "title": "안세영 , 팬클럽의 따뜻한 새해 응원 속 2027시즌 첫 출격 예고",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000102442",
+     "t": "2027-01-02T07:54:00+09:00",
+     "by": "jnilbo.com"
+    },
     {
      "title": "' 안세영 상대 9전 전패' 완패한 日 미녀 스타, 15점제 우승으로 자신감...",
      "link": "http://www.osen.co.kr/article/G1112931140",
@@ -118,12 +124,6 @@
      "link": "https://www.mydaily.co.kr/page/view/2027010117430805705",
      "t": "2027-01-02T00:41:00+09:00",
      "by": "mydaily.co.kr"
-    },
-    {
-     "title": "[동아시론/ 안세영 ]양 떼만큼 겹겹인 경제 파고… 30년 전 외환위기 잊었...",
-     "link": "https://www.donga.com/news/Opinion/article/all/20270101/135304235/2",
-     "t": "2027-01-01T23:16:00+09:00",
-     "by": "donga.com"
     }
    ]
   },
@@ -613,6 +613,44 @@
    ]
   },
   {
+   "name": "김연경",
+   "kind": "배구",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "[금주의 관심인물] '예능도 제패' 김연경·'검찰총장 후보' 이정현",
+     "link": "https://www.yna.co.kr/view/AKR20270101046100505?input=1195m",
+     "t": "2027-01-02T08:00:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "'대상+올해 예능상' 김연경과 원더독스, '제8구단' 창단 꿈으로 이어질...",
+     "link": "https://www.starnewskorea.com/sports/2027/01/02/2026123011131750580",
+     "t": "2027-01-02T00:01:00+09:00",
+     "by": "starnewskorea.com"
+    },
+    {
+     "title": "2026년 희비 엇갈린 한국 농구와 한국 배구 …‘이현중 있고, 김연경 없고...",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752442&ref=A",
+     "t": "2026-12-30T22:08:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "김연경 MBC 연예대상 대상, 여성 운동선수 최초…신인상 1년 만에 5관왕",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856389",
+     "t": "2026-12-30T21:56:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "김연경, 유재석·전현무 제치고 MBC 연예대상 새 역사",
+     "link": "https://www.ftimes.kr/news/articleView.html?idxno=41967",
+     "t": "2026-12-30T19:12:00+09:00",
+     "by": "ftimes.kr"
+    }
+   ]
+  },
+  {
    "name": "쇼트트랙",
    "kind": "기타 종목",
    "count": 5,
@@ -766,34 +804,34 @@
    ]
   },
   {
-   "name": "김연경",
-   "kind": "배구",
+   "name": "이정현",
+   "kind": "농구",
    "count": 4,
    "angles": [],
    "items": [
     {
-     "title": "'대상+올해 예능상' 김연경과 원더독스, '제8구단' 창단 꿈으로 이어질...",
-     "link": "https://www.starnewskorea.com/sports/2027/01/02/2026123011131750580",
-     "t": "2027-01-02T00:01:00+09:00",
-     "by": "starnewskorea.com"
+     "title": "[금주의 관심인물] '예능도 제패' 김연경·'검찰총장 후보' 이정현",
+     "link": "https://www.yna.co.kr/view/AKR20270101046100505?input=1195m",
+     "t": "2027-01-02T08:00:00+09:00",
+     "by": "yna.co.kr"
     },
     {
-     "title": "2026년 희비 엇갈린 한국 농구와 한국 배구 …‘이현중 있고, 김연경 없고...",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8752442&ref=A",
-     "t": "2026-12-30T22:08:00+09:00",
-     "by": "kbs.co.kr"
+     "title": "'16년 만에 멈춘 금광불괴의 여정' 이정현 \"언젠가는 멈출거라 생각했는...",
+     "link": "https://m.sports.naver.com/basketball/article/065/0000307185",
+     "t": "2027-01-01T14:17:00+09:00",
+     "by": ""
     },
     {
-     "title": "김연경 MBC 연예대상 대상, 여성 운동선수 최초…신인상 1년 만에 5관왕",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856389",
-     "t": "2026-12-30T21:56:00+09:00",
-     "by": "jemin.com"
+     "title": "'16년 만에 멈춘 금강불괴의 여정' 이정현 \"언젠가는 멈출거라 생각했는...",
+     "link": "https://m.sports.naver.com/basketball/article/065/0000307185",
+     "t": "2027-01-01T14:17:00+09:00",
+     "by": ""
     },
     {
-     "title": "김연경, 유재석·전현무 제치고 MBC 연예대상 새 역사",
-     "link": "https://www.ftimes.kr/news/articleView.html?idxno=41967",
-     "t": "2026-12-30T19:12:00+09:00",
-     "by": "ftimes.kr"
+     "title": "李정부 초대 검찰총장 후보에 이정현…공소취소 '마지막 퍼즐' 우려도",
+     "link": "https://www.news1.kr/society/court-prosecution/6403466",
+     "t": "2026-12-30T16:57:00+09:00",
+     "by": "news1.kr"
     }
    ]
   },
@@ -829,32 +867,6 @@
      "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1027604",
      "t": "2026-12-30T20:31:00+09:00",
      "by": "spotvnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "이정현",
-   "kind": "농구",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "'16년 만에 멈춘 금광불괴의 여정' 이정현 \"언젠가는 멈출거라 생각했는...",
-     "link": "https://m.sports.naver.com/basketball/article/065/0000307185",
-     "t": "2027-01-01T14:17:00+09:00",
-     "by": ""
-    },
-    {
-     "title": "'16년 만에 멈춘 금강불괴의 여정' 이정현 \"언젠가는 멈출거라 생각했는...",
-     "link": "https://m.sports.naver.com/basketball/article/065/0000307185",
-     "t": "2027-01-01T14:17:00+09:00",
-     "by": ""
-    },
-    {
-     "title": "李정부 초대 검찰총장 후보에 이정현…공소취소 '마지막 퍼즐' 우려도",
-     "link": "https://www.news1.kr/society/court-prosecution/6403466",
-     "t": "2026-12-30T16:57:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },

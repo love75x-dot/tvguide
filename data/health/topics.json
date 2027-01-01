@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:08:35.576355+09:00",
+ "updated": "2027-01-02T08:10:47.860269+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -11,6 +11,12 @@
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "“혈당 잡고 근육 지킨다”…아침에 ‘이 반찬’ 먹었더니 포만감까지...",
+     "link": "https://kormedi.com/?p=2933926",
+     "t": "2027-01-02T08:02:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "김밥 한 줄 먹고 혈당 180 찍었는데…췌장암 최대 위험 요인은 따로 있...",
      "link": "https://www.segye.com/newsView/20270102500387?OutUrl=naver",
@@ -34,19 +40,13 @@
      "link": "https://www.sportschosun.com/life/2027-01-01/202701010100003550000112",
      "t": "2027-01-01T12:55:00+09:00",
      "by": "sportschosun.com"
-    },
-    {
-     "title": "\"떡 절반 줄이고 '이것' 듬뿍 넣으세요\"…새해 떡국 혈당·나트륨 폭탄 ...",
-     "link": "https://www.fnnews.com/news/202701011012062499",
-     "t": "2027-01-01T11:34:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 20,
+   "count": 19,
    "angles": [
     "효능",
     "부작용"
@@ -128,11 +128,17 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 14,
+   "count": 15,
    "angles": [
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "몸에도 지구에도 좋은 최고 단백질은 '두부'",
+     "link": "https://www.dongascience.com/news/view/81696",
+     "t": "2027-01-02T08:00:00+09:00",
+     "by": "dongascience.com"
+    },
     {
      "title": "주먹밥에 참치·햄 대신 넣으세요… 단백질·식이섬유 더합니다",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101646.html",
@@ -156,12 +162,6 @@
      "link": "https://www.yna.co.kr/view/AKR20261230128400009?input=1195m",
      "t": "2027-01-01T01:00:00+09:00",
      "by": "yna.co.kr"
-    },
-    {
-     "title": "아미코젠, 독자 단백질 기술로 제약용 특수효소 등 생산… 세계특허 잇...",
-     "link": "https://www.hankookilbo.com/news/article/A2026123114190003493?did=NA",
-     "t": "2026-12-31T15:21:00+09:00",
-     "by": "hankookilbo.com"
     }
    ]
   },
@@ -368,44 +368,6 @@
    ]
   },
   {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [],
-   "items": [
-    {
-     "title": "새해 기침 8주 넘었다면 이미 늦었다…감기 아닌 '3가지' 신호였다",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856449",
-     "t": "2026-12-31T07:14:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "[기고] 겨울철 반복되는 감기 증상, 초기부터 회복기까지 단계별 관리 ...",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890971",
-     "t": "2026-12-30T14:04:00+09:00",
-     "by": "gokorea.kr"
-    },
-    {
-     "title": "겨울철 반복되는 아이 감기, 원인 바이러스에 따른 증상 과 회복기 관리...",
-     "link": "https://dhnews.co.kr/news/view/1065597781655614",
-     "t": "2026-12-30T10:04:00+09:00",
-     "by": "dhnews.co.kr"
-    },
-    {
-     "title": "겨울철 유행성 감기, 일반 감기와 무엇이 다를까? 아이의 증상 별 대처와...",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=2026122915550535366cf2d78c68_30",
-     "t": "2026-12-30T10:02:00+09:00",
-     "by": "beyondpost.co.kr"
-    },
-    {
-     "title": "열 내린 뒤에도 기침하는 아이...겨울철 유행성 감기, 증상 구분부터 회...",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=2026122917084411456cf2d78c68_7",
-     "t": "2026-12-30T10:02:00+09:00",
-     "by": "thepowernews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "유산균",
    "kind": "영양제",
    "count": 6,
@@ -480,6 +442,44 @@
      "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1072146",
      "t": "2026-12-30T16:06:00+09:00",
      "by": "iusm.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "새해 기침 8주 넘었다면 이미 늦었다…감기 아닌 '3가지' 신호였다",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856449",
+     "t": "2026-12-31T07:14:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "[기고] 겨울철 반복되는 감기 증상, 초기부터 회복기까지 단계별 관리 ...",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890971",
+     "t": "2026-12-30T14:04:00+09:00",
+     "by": "gokorea.kr"
+    },
+    {
+     "title": "겨울철 반복되는 아이 감기, 원인 바이러스에 따른 증상 과 회복기 관리...",
+     "link": "https://dhnews.co.kr/news/view/1065597781655614",
+     "t": "2026-12-30T10:04:00+09:00",
+     "by": "dhnews.co.kr"
+    },
+    {
+     "title": "겨울철 유행성 감기, 일반 감기와 무엇이 다를까? 아이의 증상 별 대처와...",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=2026122915550535366cf2d78c68_30",
+     "t": "2026-12-30T10:02:00+09:00",
+     "by": "beyondpost.co.kr"
+    },
+    {
+     "title": "열 내린 뒤에도 기침하는 아이...겨울철 유행성 감기, 증상 구분부터 회...",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=2026122917084411456cf2d78c68_7",
+     "t": "2026-12-30T10:02:00+09:00",
+     "by": "thepowernews.co.kr"
     }
    ]
   },
@@ -830,6 +830,20 @@
    ]
   },
   {
+   "name": "두부",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "몸에도 지구에도 좋은 최고 단백질은 '두부'",
+     "link": "https://www.dongascience.com/news/view/81696",
+     "t": "2027-01-02T08:00:00+09:00",
+     "by": "dongascience.com"
+    }
+   ]
+  },
+  {
    "name": "땅콩",
    "kind": "식품·제철",
    "count": 1,
@@ -840,20 +854,6 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71994",
      "t": "2027-01-01T07:00:00+09:00",
      "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "러닝",
-   "kind": "운동·생활",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "러닝 후 무릎 통증 지속된다면 원인 질환 찾아 치료해야",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=20261231143250175337600e7ec7_7",
-     "t": "2026-12-31T14:36:00+09:00",
-     "by": "thepowernews.co.kr"
     }
    ]
   }

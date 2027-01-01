@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:08:35.576355+09:00",
+ "updated": "2027-01-02T08:10:47.860269+09:00",
  "hot": [
   {
    "name": "모델 Y",
@@ -65,6 +65,14 @@
    "why": []
   },
   {
+   "name": "셀토스",
+   "count": 2,
+   "prev": 1,
+   "rise": -29,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "아반떼",
    "count": 2,
    "prev": 1,
@@ -81,16 +89,6 @@
    "rise": -44,
    "moto": false,
    "why": []
-  },
-  {
-   "name": "E클래스",
-   "count": 2,
-   "prev": 0,
-   "rise": -17,
-   "moto": false,
-   "why": [
-    "중고차 시세"
-   ]
   }
  ],
  "calendar": [

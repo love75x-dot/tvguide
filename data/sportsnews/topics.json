@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T21:33:30.019699+09:00",
+ "updated": "2027-01-01T22:08:35.582134+09:00",
  "topics": [
   {
    "name": "K리그",
    "kind": "축구",
-   "count": 123,
+   "count": 118,
    "angles": [
     "이적·계약",
     "대표팀",
@@ -56,6 +56,12 @@
    ],
    "items": [
     {
+     "title": "[오피셜] ' 손흥민 의 찰칵 세리머니가 행운의 부적'…토트넘 임대 공격수...",
+     "link": "https://www.mydaily.co.kr/page/view/2027010120431628714",
+     "t": "2027-01-01T22:02:00+09:00",
+     "by": "mydaily.co.kr"
+    },
+    {
      "title": "손흥민 이 이적료 0원이라니…MLS 역대 최고 이적료 경신한 지 2년도 안 ...",
      "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701937",
      "t": "2027-01-01T21:10:00+09:00",
@@ -78,24 +84,24 @@
      "link": "https://www.xportsnews.com/article/2234443",
      "t": "2027-01-01T19:00:00+09:00",
      "by": "xportsnews.com"
-    },
-    {
-     "title": "\"역대 최고 판매액 경신할 듯\" 손흥민 수준의 파급효과 예고, 김민수 극...",
-     "link": "https://www.xportsnews.com/article/2234437",
-     "t": "2027-01-01T17:41:00+09:00",
-     "by": "xportsnews.com"
     }
    ]
   },
   {
    "name": "김민재",
    "kind": "축구",
-   "count": 19,
+   "count": 20,
    "angles": [
     "이적·계약",
     "대표팀"
    ],
    "items": [
+    {
+     "title": "뮌헨 콤파니 감독, 김민재 잔류 원한다…새 계약 보상도 환영해 맨유 영...",
+     "link": "https://www.wikitree.co.kr/articles/1188325",
+     "t": "2027-01-01T21:38:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "\" 김민재 는 없어서는 안 될 존재\" 콤파니 감독의 입장 확고하다…맨유 영...",
      "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701935",
@@ -119,12 +125,6 @@
      "link": "https://www.xportsnews.com/article/2234404",
      "t": "2027-01-01T15:22:00+09:00",
      "by": "xportsnews.com"
-    },
-    {
-     "title": "'손흥민→김민재→이강인' 황금세대 마지막 메이저 대회 가능성…모레...",
-     "link": "https://www.sportschosun.com/football/2027-01-01/202612300100171940012797",
-     "t": "2027-01-01T12:29:00+09:00",
-     "by": "sportschosun.com"
     }
    ]
   },
@@ -212,7 +212,7 @@
   {
    "name": "KBO",
    "kind": "야구",
-   "count": 11,
+   "count": 10,
    "angles": [
     "이적·계약",
     "경기 결과",
@@ -572,46 +572,6 @@
    ]
   },
   {
-   "name": "김도영",
-   "kind": "야구",
-   "count": 5,
-   "angles": [
-    "이적·계약"
-   ],
-   "items": [
-    {
-     "title": "'유격수 전향' 김도영, 장종훈 이어 역대 두 번째·이대호 이어 역대 네...",
-     "link": "https://isplus.com/article/view/isp202701010052",
-     "t": "2027-01-01T19:20:00+09:00",
-     "by": "isplus.com"
-    },
-    {
-     "title": "‘307억 계약 첫 해’ 노시환, 김도영 유격수 도전→4년 만에 3루수 왕좌...",
-     "link": "http://www.osen.co.kr/article/G1112931085",
-     "t": "2027-01-01T17:11:00+09:00",
-     "by": "osen.co.kr"
-    },
-    {
-     "title": "김도영·안현민 ‘양의 해’ 빛낼 스타 주목···베테랑 지소연, 월드컵...",
-     "link": "https://sports.khan.co.kr/article/202701011604003?pt=nv",
-     "t": "2027-01-01T16:05:00+09:00",
-     "by": "sports.khan.co.kr"
-    },
-    {
-     "title": "'붉은 양의 해' 그야말로 김도영을 위한 1년이 오나…' KBO 새 역사' 재도...",
-     "link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553831464",
-     "t": "2027-01-01T12:02:00+09:00",
-     "by": "sportalkorea.com"
-    },
-    {
-     "title": "눈부셨던 김도영·이현중…암울했던 한국 축구 [2026 스포츠 연말 결산...",
-     "link": "https://isplus.com/article/view/isp202612310140",
-     "t": "2026-12-31T17:50:00+09:00",
-     "by": "isplus.com"
-    }
-   ]
-  },
-  {
    "name": "김연경",
    "kind": "배구",
    "count": 5,
@@ -722,6 +682,40 @@
      "link": "https://economist.co.kr/article/view/ecn202612300041",
      "t": "2026-12-30T17:27:00+09:00",
      "by": "economist.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "김도영",
+   "kind": "야구",
+   "count": 4,
+   "angles": [
+    "이적·계약"
+   ],
+   "items": [
+    {
+     "title": "'유격수 전향' 김도영, 장종훈 이어 역대 두 번째·이대호 이어 역대 네...",
+     "link": "https://isplus.com/article/view/isp202701010052",
+     "t": "2027-01-01T19:20:00+09:00",
+     "by": "isplus.com"
+    },
+    {
+     "title": "‘307억 계약 첫 해’ 노시환, 김도영 유격수 도전→4년 만에 3루수 왕좌...",
+     "link": "http://www.osen.co.kr/article/G1112931085",
+     "t": "2027-01-01T17:11:00+09:00",
+     "by": "osen.co.kr"
+    },
+    {
+     "title": "김도영·안현민 ‘양의 해’ 빛낼 스타 주목···베테랑 지소연, 월드컵...",
+     "link": "https://sports.khan.co.kr/article/202701011604003?pt=nv",
+     "t": "2027-01-01T16:05:00+09:00",
+     "by": "sports.khan.co.kr"
+    },
+    {
+     "title": "눈부셨던 김도영·이현중…암울했던 한국 축구 [2026 스포츠 연말 결산...",
+     "link": "https://isplus.com/article/view/isp202612310140",
+     "t": "2026-12-31T17:50:00+09:00",
+     "by": "isplus.com"
     }
    ]
   },

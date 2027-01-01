@@ -1,12 +1,12 @@
 # 오늘의 글감 · 스포츠
-갱신: 2027-01-01 21:33 (한국 시간)
+갱신: 2027-01-01 22:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 123건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
+- **K리그** (축구, 기사 118건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
 - **손흥민** (축구, 기사 30건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
-- **김민재** (축구, 기사 19건) · 많이 다룬 방향: 이적·계약, 대표팀
+- **김민재** (축구, 기사 20건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **안세영** (기타 종목, 기사 18건) · 많이 다룬 방향: 경기 결과
 - **이강인** (축구, 기사 17건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **KBO** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
+- **KBO** (야구, 기사 10건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **이정후** (야구, 기사 9건) · 많이 다룬 방향: 이적·계약
 - **페이커** (기타 종목, 기사 8건)
 - **정지윤** (배구, 기사 7건) · 많이 다룬 방향: 경기 결과
@@ -15,35 +15,47 @@
 - **V리그** (배구, 기사 6건) · 많이 다룬 방향: 경기 결과
 - **강소휘** (배구, 기사 6건) · 많이 다룬 방향: 경기 결과
 - **구자욱** (야구, 기사 5건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **김도영** (야구, 기사 5건) · 많이 다룬 방향: 이적·계약
+- **김연경** (배구, 기사 5건) · 많이 다룬 방향: 대표팀
 
 ## 지금 스포츠 이슈
 1. **새해 첫날** (언론사 19곳)
    - 새해 첫날부터 구슬땀…쉼표 없는 태극전사들 https://news.sbs.co.kr/news/endPage.do?news_id=N1008919729&plink=ORI&cooper=NAVER
    - 대한항공, 새해 첫날 삼성화재 완파...SOOP, 창단 첫 2연승 https://www.ytn.co.kr/_ln/0107_202701012041595330
    - 새해 첫날부터 웃었다…SOOP 수퍼스, 시즌 첫 연승 http://www.kwangju.co.kr/article.php?aid=1798803000806853008
-2. **SOOP** (언론사 28곳)
+2. **SOOP** (언론사 29곳)
+   - '카리스마 넘치는 작전 지시'…SOOP 초대 사령탑 김세진 감독 [TF사진관... https://news.tf.co.kr/read/photomovie/2408013.htm
+   - '철벽 블로킹' 앞세운 SOOP…새해 첫 경기서 GS칼텍스 제압 [TF사진관] https://news.tf.co.kr/read/photomovie/2408012.htm
    - '최하위 반란' SOOP, 풀세트 접전 끝 창단 첫 연승 https://news.sbs.co.kr/news/endPage.do?news_id=N1008919735&plink=ORI&cooper=NAVER
-   - 대한항공, 새해 첫날 삼성화재 완파...SOOP, 창단 첫 2연승 https://www.ytn.co.kr/_ln/0107_202701012041595330
-   - [스포츠 영상] 꼴찌 SOOP, 챔피언 꺾고 첫 연승‥'우릴 우습게 보지 마!... https://imnews.imbc.com/replay/2027/nwdesk/article/10004745_37004.html
-3. **농구 영신** (언론사 15곳)
-   - 아듀 2026! 헬로 2027! 농구 영신, 5,527명 관중 속 성황리에 마쳐 https://basketkorea.com/news/newsview.php?ncode=1065599843165118
-   - [ 농구 ] 안양서도 ' 농구 영신' 흥행 열기… 5500명 매진 https://www.newscj.com/news/articleView.html?idxno=3462822
-   - 안양 아레나 ' 농구 영신' '흥행 불패'…5500명 입석까지 매진 https://www.jasm.co.kr/news/view/329691/?sc=Naver
-4. **대한항공** (언론사 22곳)
+3. **대한항공** (언론사 23곳)
+   - 대한항공, 새해 첫 경기 승리…2위 탈환 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754170&ref=A
    - 대한항공, 새해 첫날 삼성화재 완파...SOOP, 창단 첫 2연승 https://www.ytn.co.kr/_ln/0107_202701012041595330
    - 프로배구 대한항공, 삼성화재 3-0 제압…하루 만에 2위 복귀 https://www.g-enews.com/view.php?ud=202701011918002833056c162803_1
-   - 대한항공, 새해 첫날 삼성화재 완파…선두 한국전력 턱밑 추격 https://www.kukinews.com/article/view/kuk202701010034?mtm_campaign=naver
-5. **영입** (언론사 26곳)
+4. **농구 영신** (언론사 14곳)
+   - 아듀 2026! 헬로 2027! 농구 영신, 5,527명 관중 속 성황리에 마쳐 https://basketkorea.com/news/newsview.php?ncode=1065599843165118
+   - [ 농구 ] 안양서도 ' 농구 영신' 흥행 열기… 5500명 매진 https://www.newscj.com/news/articleView.html?idxno=3462822
+   - [AI상보] '토마스 트리플더블' 정관장, ' 농구 영신'서 삼성 100-64 압승…3... https://www.newspim.com/news/view/20261231001097
+5. **영입** (언론사 24곳)
    - [오피셜] 서울 이랜드, '베테랑 골키퍼' 구상민 영입! 골문에 경험 더한... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103169
    - 대전하나시티즌, '영플레이어 후보' 문민서 영입 https://www.tjb.co.kr/news05/bodo/view/id/107871
    - [오피셜]전남 드래곤즈, '브라질 듀오' 멜로·빅토르 동시 영입…공격진... https://www.sportschosun.com/football/2027-01-01/202701010100004450000185
-6. **GS칼텍스** (언론사 19곳)
+6. **GS칼텍스** (언론사 20곳)
+   - '철벽 블로킹' 앞세운 SOOP…새해 첫 경기서 GS칼텍스 제압 [TF사진관] https://news.tf.co.kr/read/photomovie/2408012.htm
    - 여자배구 '최하위' SOOP, 2위 GS칼텍스 3-2로 꺾는 대이변… 감격의 창단... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437377
    - SOOP, 거침없는 반격... 5세트 혈투 끝 3-2 승리, GS칼텍스 꺾고 새해부... https://www.stnsports.co.kr/news/articleView.html?idxno=327157
-   - V리그 ‘꼴찌’ SOOP, 갈 길 바쁜 GS칼텍스 잡고 창단 첫 연승 https://www.chosun.com/sports/volleyball/2027/01/01/WWEL6T3ADFF6BBYJCWJ6DR2F3M/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 
 ## 최근 24시간 스포츠 소식
+- 대한민국 국가대표 중원 핵심인데…황인범 또 벤치 출발, 팀 내 최저 평... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701939
+- [오피셜] ' 손흥민 의 찰칵 세리머니가 행운의 부적'…토트넘 임대 공격수... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010120431628714
+- [영상] 2027년 정미년 스포츠 스타들 인사 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754175&ref=A
+- '우레이 후계자' 中 축구 신성, 조규성의 동료 된다? 왕위둥, 미트윌란... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315410
+- 대한항공, 새해 첫 경기 승리…2위 탈환 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754170&ref=A
+- 첫해보다 먼저 뛴 태극전사들…LA 향한 열띤 담금질 현장 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754160&ref=A
+- '붉은 양의 해' 새벽 부터 달린다…LA 올림픽 향해 달리는 국가대표 선... (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190197.html
+- '카리스마 넘치는 작전 지시'…SOOP 초대 사령탑 김세진 감독 [TF사진관... (tf.co.kr) https://news.tf.co.kr/read/photomovie/2408013.htm
+- '철벽 블로킹' 앞세운 SOOP…새해 첫 경기서 GS칼텍스 제압 [TF사진관] (tf.co.kr) https://news.tf.co.kr/read/photomovie/2408012.htm
+- 포체티노는 2연승에도 배고프다…맨유, '튀르키예 폭격' 블라호비치 영... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701938
+- 월드컵 결승서 멱살잡이하던 파레데스, 남미 축구의 왕 됐다… 메시마저... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315409
+- 뮌헨 콤파니 감독, 김민재 잔류 원한다…새 계약 보상도 환영해 맨유 영... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188325
 - 강추위 속 새해 첫 해맞이…“건강하고 행복한 한 해 되길” (dgmbc.com) https://dgmbc.com/NewsArticle/882210
 - '최하위 반란' SOOP, 풀세트 접전 끝 창단 첫 연승 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008919735&plink=ORI&cooper=NAVER
 - 코트에서 새해맞이…만원 관중 '열기 후끈' (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008919730&plink=ORI&cooper=NAVER
@@ -62,15 +74,3 @@
 - 대전하나시티즌, '영플레이어 후보' 문민서 영입 (tjb.co.kr) https://www.tjb.co.kr/news05/bodo/view/id/107871
 - 대한항공, 새해 첫날 삼성화재 완파...SOOP, 창단 첫 2연승 (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202701012041595330
 - "시간이 점점 짧아집니다"…손흥민의 2027은? (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12335909?influxDiv=NAVER
-- [스포츠 영상] 꼴찌 SOOP, 챔피언 꺾고 첫 연승‥'우릴 우습게 보지 마!... (imnews.imbc.com) https://imnews.imbc.com/replay/2027/nwdesk/article/10004745_37004.html
-- "도대체 누가 저의 해임을 결정한 것입니까?"… 광주 FC 사령탑이었던 ... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315405
-- 새해 첫날부터 웃었다…SOOP 수퍼스, 시즌 첫 연승 (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1798803000806853008
-- 여자배구 '최하위' SOOP, 2위 GS칼텍스 3-2로 꺾는 대이변… 감격의 창단... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437377
-- 새해 첫날부터 진천은 맹훈련‥최민정도 굵은 땀 (imnews.imbc.com) https://imnews.imbc.com/replay/2027/nwdesk/article/10004742_37004.html
-- 50m 5초대 주력에 압도적인 운동 능력, 日 열도 들썩이게 했던 1라운드 ... (osen.co.kr) http://www.osen.co.kr/article/G1112931244
-- [오피셜] 김민재, 유럽 최고의 팀에서 뛰고 있다! '분데스 4위' 뮌헨, UE... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103164
-- SOOP, 거침없는 반격... 5세트 혈투 끝 3-2 승리, GS칼텍스 꺾고 새해부... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=327157
-- 공격 성공률 28%로 창단 첫 2연승! 김세진 감독 비결 대체 뭐길래... "박... (starnewskorea.com) https://www.starnewskorea.com/sports/2027/01/01/2027010115194243459
-- 일본 축구 또 월드컵 우승 도전 선언…모리야스 후임 오이와 감독의 당... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701936
-- [김기자의 V토크] 파이팅도 두 배, 기쁨도 두 배 SOOP 리베로 유가람 (joongang.co.kr) https://www.joongang.co.kr/article/25492702
-- '구단 첫 해트트릭' 안재준, 친정팀 부천에 돌아왔다…강원서 GK 홍진혁... (sportschosun.com) https://www.sportschosun.com/football/2027-01-01/202701010100004440000184

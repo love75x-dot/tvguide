@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:33:30.019699+09:00",
+ "updated": "2027-01-01T22:08:35.582134+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -87,11 +87,10 @@
   {
    "name": "콜레스테롤",
    "kind": "질환·증상",
-   "count": 17,
+   "count": 16,
    "angles": [
     "먹는 법",
-    "부작용",
-    "에 좋은"
+    "부작용"
    ],
    "items": [
     {
@@ -129,7 +128,7 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 14,
+   "count": 13,
    "angles": [
     "먹는 법"
    ],
@@ -665,28 +664,6 @@
    ]
   },
   {
-   "name": "관절염",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "\"퇴행성 관절염에도 운동 은 필수\"… 무릎 지키는 올바른 운동 법",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72084",
-     "t": "2026-12-31T15:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "염증성 관절염 환자, 정맥에 '피떡' 잘 생겨… 일반인 대비 위험 2.28배 ...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72124",
-     "t": "2026-12-29T22:00:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
    "name": "요가",
    "kind": "운동·생활",
    "count": 2,
@@ -808,6 +785,20 @@
      "link": "http://aftertherain.kr/sub/contents/view.php?seq=98710",
      "t": "2026-12-30T12:32:00+09:00",
      "by": "aftertherain.kr"
+    }
+   ]
+  },
+  {
+   "name": "관절염",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "\"퇴행성 관절염에도 운동 은 필수\"… 무릎 지키는 올바른 운동 법",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72084",
+     "t": "2026-12-31T15:00:00+09:00",
+     "by": "hidoc.co.kr"
     }
    ]
   },

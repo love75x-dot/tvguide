@@ -1,10 +1,10 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-01 21:33 (한국 시간)
+갱신: 2027-01-01 22:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 33건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **독감** (질환·증상, 기사 19건) · 많이 다룬 방향: 효능, 부작용
-- **콜레스테롤** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
-- **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 먹는 법
+- **콜레스테롤** (질환·증상, 기사 16건) · 많이 다룬 방향: 먹는 법, 부작용
+- **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법
 - **수면** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법
 - **다이어트** (운동·생활, 기사 9건) · 많이 다룬 방향: 효능
 - **혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
@@ -18,6 +18,8 @@
 - **칼슘** (영양제, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- '명의' 김광일 교수와 알아보는 가속노화의 원인과 노화 방지 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/307491
+- “툭하면 피나는 잇몸, 대수롭지 않게 여겼는데”…무서운 ‘이 암’과... (sedaily.com) https://www.sedaily.com/article/20133457?ref=naver
 - 전문가 꿀팁, 2027년 운동 꾸준히 하는 10가지 방법 (gqkorea.co.kr) https://www.gqkorea.co.kr/2027/01/01/%ec%a0%84%eb%ac%b8%ea%b0%80-%ea%bf%80%ed%8c%81-2027%eb%85%84-%ec%9a%b4%eb%8f%99-%ea%be%b8%ec%a4%80%ed%9e%88-%ed%95%98%eb%8a%94-10%ea%b0%80%ec%a7%80-%eb%b0%a9%eb%b2%95/?utm_source=naver&utm_medium=partnership
 - [메디컬 인사이트 169회] 입안의 이상신호 '구강암'의 증상과 치료법 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202701012040013566
 - 가속노화 원인 찾는 ‘명의’, 혈관·AI 심전도·콩팥 장기 나이 검사 소... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187962
@@ -46,5 +48,3 @@
 - "암으로 갈 뻔했다" 털어놓은 유세윤…뜻밖의 건강이상 고백 (fnnews.com) https://www.fnnews.com/news/202701011414517855
 - 새해 의욕이 앞선 과부하 운동 , 근육이 무너지는 ‘횡문근융해증’ 부른... (seoul.co.kr) https://www.seoul.co.kr/news/society/health-medical/2027/01/01/20270101500124?wlog_tag3=naver
 - 새해 건강관리, 뼈 건강부터… 50세 이상 10명 중 6명 골감소 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02197606648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- '담배 끊고 딱 20분 지났는데'…몸에 나타난 놀라운 변화 [ 건강 !톡] (hankyung.com) https://www.hankyung.com/article/202612301221H
-- '담배 끊고 딱 20분 지났는데'…우리 몸에 나타난 변화 [ 건강 !톡] (hankyung.com) https://www.hankyung.com/article/202612301221H

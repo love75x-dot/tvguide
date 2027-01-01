@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:33:30.019699+09:00",
+ "updated": "2027-01-01T22:08:35.582134+09:00",
  "all": [
   {
    "name": "개인정보 유출",
@@ -78,6 +78,12 @@
    "count": 37,
    "items": [
     {
+     "title": "[2027 보안리더] 이원태 \"보안 부채 민낯...대한민국 사이버보안 리셋해...",
+     "link": "https://zdnet.co.kr/view/?no=20270101215023",
+     "t": "2027-01-01T21:51:00+09:00",
+     "by": "zdnet.co.kr"
+    },
+    {
      "title": "[서울중앙지법 판결]'부실 보안 관리 은폐' 현직 선관위 직원 2명, 구속영...",
      "link": "https://www.lawissue.co.kr/view.php?ud=202701011644493657b50722e900_12",
      "t": "2027-01-01T17:06:00+09:00",
@@ -100,12 +106,6 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=856750",
      "t": "2027-01-01T14:26:00+09:00",
      "by": "jemin.com"
-    },
-    {
-     "title": "서울대 구글 메일 이용자 개인정보 유출 …\"긴급 보안 조치\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR2027010113394488e",
-     "t": "2027-01-01T13:40:00+09:00",
-     "by": "yonhapnewstv.co.kr"
     }
    ]
   },
@@ -147,7 +147,7 @@
   },
   {
    "name": "새해",
-   "count": 19,
+   "count": 17,
    "items": [
     {
      "title": "새해 첫날 강추위에도 분주한 K-수출 전진기지‥이 시각 평택항",
@@ -183,8 +183,14 @@
   },
   {
    "name": "반도체",
-   "count": 16,
+   "count": 17,
    "items": [
+    {
+     "title": "규제지역 동탄·기흥 거래절벽에 처인구 풍선효과… 반도체 배후 주거지...",
+     "link": "https://www.sedaily.com/article/20133456?ref=naver",
+     "t": "2027-01-01T21:45:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "[CES 2027] 로봇 상용화 경쟁…반도체·부품·SW로 확산",
      "link": "https://www.itdaily.kr/news/articleView.html?idxno=244085",
@@ -208,12 +214,6 @@
      "link": "https://theopiniontimes.news/%ec%88%98%ec%b6%9c-%ec%82%ac%ec%83%81-%ec%b5%9c%eb%8c%80-%eb%b0%98%eb%8f%84%ec%b2%b4-%ed%98%b8%ed%99%a9-%ec%98%a8%ea%b8%b0-%ea%b0%80%ea%b3%84%ec%97%94-%ec%96%b8%ec%a0%9c/",
      "t": "2027-01-01T17:32:00+09:00",
      "by": "theopiniontimes.news"
-    },
-    {
-     "title": "반도체 만 쫓던 개미들…올해 유망 투자처는 따로 있다?",
-     "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202701010033&t=NN",
-     "t": "2027-01-01T13:59:00+09:00",
-     "by": "wowtv.co.kr"
     }
    ]
   }

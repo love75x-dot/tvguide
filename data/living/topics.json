@@ -1,16 +1,22 @@
 {
- "updated": "2027-01-01T18:10:42.822501+09:00",
+ "updated": "2027-01-01T19:10:50.130154+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 40,
+   "count": 36,
    "angles": [
     "주의",
     "방법",
     "절약"
    ],
    "items": [
+    {
+     "title": "쪽방촌 혹한기 상담에서 난방 기와 환기를 함께 보는 까닭",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=435103",
+     "t": "2027-01-01T19:00:00+09:00",
+     "by": "vegannews.co.kr"
+    },
     {
      "title": "농촌 공동생활홈, 겨울 난방 비 나누는 공동주거",
      "link": "https://www.vegannews.co.kr/news/article.html?no=434783",
@@ -34,12 +40,6 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=434565",
      "t": "2026-12-31T17:04:00+09:00",
      "by": "vegannews.co.kr"
-    },
-    {
-     "title": "강릉 서울안과의원, 의료취약계층 위해‘찾아가는 의료봉사· 난방 비 후...",
-     "link": "https://www.kwnews.co.kr/article/20261231500420",
-     "t": "2026-12-31T15:50:00+09:00",
-     "by": "kwnews.co.kr"
     }
    ]
   },
@@ -643,6 +643,20 @@
      "title": "커튼 주름 안쪽 먼지, 펼쳐 약하게 털고 청소기로 마무리",
      "link": "https://www.vegannews.co.kr/news/article.html?no=434045",
      "t": "2026-12-31T01:10:00+09:00",
+     "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "환기",
+   "kind": "계절 살림",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "쪽방촌 혹한기 상담에서 난방 기와 환기를 함께 보는 까닭",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=435103",
+     "t": "2027-01-01T19:00:00+09:00",
      "by": "vegannews.co.kr"
     }
    ]

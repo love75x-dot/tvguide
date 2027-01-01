@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2027-01-01 18:10 (한국 시간)
+갱신: 2027-01-01 19:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 40건) · 많이 다룬 방향: 주의, 방법, 절약
+- **난방** (계절 살림, 기사 36건) · 많이 다룬 방향: 주의, 방법, 절약
 - **전기요금** (생활비·절약, 기사 23건) · 많이 다룬 방향: 절약, 주의
 - **김장** (계절 살림, 기사 22건)
 - **관리비** (생활비·절약, 기사 12건) · 많이 다룬 방향: 방법, 절약
@@ -34,6 +34,8 @@
 - 할인행사: 십일절, 블프, 넾다세일
 
 ## 최근 리빙 소식
+- “유독 세균 많이 나오는 곳” 냉장고 청소 때 놓치면 안 돼 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002065.html
+- 쪽방촌 혹한기 상담에서 난방 기와 환기를 함께 보는 까닭 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=435103
 - 10년째 동결된 수도 요금 … 정부, 인상카드 '만지작' (mk.co.kr) https://www.mk.co.kr/article/12247802
 - [위키꿀팁] 버리려던 '수건'을 접어 깔아 보세요…바닥 보호용으로 쓸 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188301
 - 양천구, '2027 달라지는 양천생활' 52선 공개 (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=326576
@@ -52,5 +54,3 @@
 - 전기 아껴 쓴 집이 손해 볼 수도…아파트 전기 료, 나누는 방식이 가른다 (segye.com) https://www.segye.com/newsView/20270101505152?OutUrl=naver
 - 스마트폰 넘어 냉장고 ·세탁기까지… 샤오미, 인도서 삼성·LG에 도전 (the-biz.co.kr) http://www.the-biz.co.kr/news/articleView.html?idxno=734344
 - 납작해진 구스이불, 햇볕에 털면 살아날까? 겨울잠 깨운 깃털이불 관리... (khan.co.kr) https://www.khan.co.kr/article/202701011100011
-- “2027년엔 혜택 꼭 챙기세요”… 양천구, 달라지는 양천생활 52선 공개... (segye.com) https://www.segye.com/newsView/20270101504540?OutUrl=naver
-- 관리비 차감 회계처리방법의 문제점(1) (aptn.co.kr) https://www.aptn.co.kr/news/articleView.html?idxno=113644

@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T18:10:42.822501+09:00",
+ "updated": "2027-01-01T19:10:50.130154+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 37,
+   "count": 35,
    "angles": [
     "부작용",
     "먹는 법",
@@ -247,47 +247,6 @@
    ]
   },
   {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 9,
-   "angles": [
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "동네의원서 혈압·당뇨 관리 시 연 최대 8만 원…한의원도 어르신 건강관...",
-     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979312",
-     "t": "2027-01-01T09:10:00+09:00",
-     "by": "medicalworldnews.co.kr"
-    },
-    {
-     "title": "심뇌혈관·당뇨 사망 줄었는데 알츠하이머 사망은 증가··· 인지건강 관...",
-     "link": "https://www.khan.co.kr/article/202612312115001",
-     "t": "2026-12-31T21:15:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "\"당뇨 없어도 혈당 관리해야\"…내분비내과 교수가 꼽은 3주 생활 습관",
-     "link": "https://www.newsis.com/view/NISX20261230_0003928907",
-     "t": "2026-12-31T01:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "같은 지중해식 식단인데 당뇨 발병률 31% 차이…무엇이 달랐나",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61074",
-     "t": "2026-12-30T23:06:00+09:00",
-     "by": "weekly.chosun.com"
-    },
-    {
-     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
-     "link": "https://www.wikitree.co.kr/articles/1187811",
-     "t": "2026-12-30T19:36:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
    "name": "혈압",
    "kind": "질환·증상",
    "count": 9,
@@ -367,6 +326,47 @@
      "link": "https://www.joongang.co.kr/article/25492134",
      "t": "2026-12-30T17:09:00+09:00",
      "by": "joongang.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 8,
+   "angles": [
+    "먹는 법",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "동네의원서 혈압·당뇨 관리 시 연 최대 8만 원…한의원도 어르신 건강관...",
+     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979312",
+     "t": "2027-01-01T09:10:00+09:00",
+     "by": "medicalworldnews.co.kr"
+    },
+    {
+     "title": "심뇌혈관·당뇨 사망 줄었는데 알츠하이머 사망은 증가··· 인지건강 관...",
+     "link": "https://www.khan.co.kr/article/202612312115001",
+     "t": "2026-12-31T21:15:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "\"당뇨 없어도 혈당 관리해야\"…내분비내과 교수가 꼽은 3주 생활 습관",
+     "link": "https://www.newsis.com/view/NISX20261230_0003928907",
+     "t": "2026-12-31T01:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "같은 지중해식 식단인데 당뇨 발병률 31% 차이…무엇이 달랐나",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61074",
+     "t": "2026-12-30T23:06:00+09:00",
+     "by": "weekly.chosun.com"
+    },
+    {
+     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
+     "link": "https://www.wikitree.co.kr/articles/1187811",
+     "t": "2026-12-30T19:36:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -557,34 +557,6 @@
    ]
   },
   {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "10시간 자도 여전히 피곤하다면?…수면무호흡증·우울증· 비타민 부족 의...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634398",
-     "t": "2026-12-31T08:28:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "자꾸 깜빡하는 기억력 저하, 나이 탓일까…우울증·수면 부족·먹는 약도...",
-     "link": "https://www.kukinews.com/article/view/kuk202612300242?mtm_campaign=naver",
-     "t": "2026-12-30T23:40:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "평일 잠 부족했다면 주말엔 1~2시간 더…우울증 위험 25% 낮아",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=103212",
-     "t": "2026-12-29T18:50:00+09:00",
-     "by": "k-health.com"
-    }
-   ]
-  },
-  {
    "name": "유방암",
    "kind": "질환·증상",
    "count": 3,
@@ -679,28 +651,6 @@
    ]
   },
   {
-   "name": "고지혈증",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "고혈압과 고지혈증, 우리가 알고 있는 건강 상식은 과연 맞을까? / 삼성...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98710",
-     "t": "2026-12-30T12:32:00+09:00",
-     "by": "aftertherain.kr"
-    },
-    {
-     "title": "\"40세 전인데 벌써 고지혈증?\"… '이 약' 먹었더니 심장병·뇌졸중 위험...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72085",
-     "t": "2026-12-29T19:00:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
    "name": "골다공증",
    "kind": "질환·증상",
    "count": 2,
@@ -741,6 +691,26 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72124",
      "t": "2026-12-29T22:00:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "우울증",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "10시간 자도 여전히 피곤하다면?…수면무호흡증·우울증· 비타민 부족 의...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634398",
+     "t": "2026-12-31T08:28:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "자꾸 깜빡하는 기억력 저하, 나이 탓일까…우울증·수면 부족·먹는 약도...",
+     "link": "https://www.kukinews.com/article/view/kuk202612300242?mtm_campaign=naver",
+     "t": "2026-12-30T23:40:00+09:00",
+     "by": "kukinews.com"
     }
    ]
   },
@@ -826,6 +796,20 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71994",
      "t": "2027-01-01T07:00:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "고지혈증",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "고혈압과 고지혈증, 우리가 알고 있는 건강 상식은 과연 맞을까? / 삼성...",
+     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98710",
+     "t": "2026-12-30T12:32:00+09:00",
+     "by": "aftertherain.kr"
     }
    ]
   },

@@ -1,11 +1,23 @@
 {
- "updated": "2027-01-01T18:10:42.822501+09:00",
+ "updated": "2027-01-01T19:10:50.130154+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 8,
+   "count": 10,
    "pinned": true,
    "items": [
+    {
+     "title": "[인사] 국가 철도 공단",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=734058",
+     "t": "2027-01-01T18:58:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "양주시, 철도 망 구축 총력…3호선 연장·교외선 전철화 추가검토",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798776",
+     "t": "2027-01-01T18:16:00+09:00",
+     "by": "gukjenews.com"
+    },
     {
      "title": "[2027 신년사] 박종혁 인천시의회 의장 “균형발전·민생경제 회복·광역...",
      "link": "https://www.livesnews.com/news/article.html?no=67732",
@@ -41,24 +53,12 @@
      "link": "https://www.econovill.com/news/articleView.html?idxno=763135",
      "t": "2027-01-01T13:16:00+09:00",
      "by": "econovill.com"
-    },
-    {
-     "title": "[2027 신년사] 김진규 검단구청장 “2027년 자족도시 도약”… 교통·교...",
-     "link": "https://www.livesnews.com/news/article.html?no=67727",
-     "t": "2027-01-01T11:56:00+09:00",
-     "by": "livesnews.com"
-    },
-    {
-     "title": "[2027 신년기획] 강화의 미래 100년, 경제특구·광역교통·역사관광으로...",
-     "link": "https://www.livesnews.com/news/article.html?no=67726",
-     "t": "2027-01-01T11:38:00+09:00",
-     "by": "livesnews.com"
     }
    ]
   },
   {
    "name": "부동산 호재",
-   "count": 4,
+   "count": 3,
    "pinned": true,
    "items": [
     {
@@ -78,18 +78,12 @@
      "link": "https://www.hani.co.kr/arti/area/capital/1294660.html",
      "t": "2027-01-01T14:28:00+09:00",
      "by": "hani.co.kr"
-    },
-    {
-     "title": "센텀시티·동래 생활권 품은 입지… 대규모 산단 개발 호재 도",
-     "link": "https://www.fnnews.com/news/202612291855426143",
-     "t": "2026-12-29T18:57:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },
   {
    "name": "정책브리핑",
-   "count": 3,
+   "count": 2,
    "pinned": true,
    "items": [
     {
@@ -103,20 +97,26 @@
      "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796098&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=",
      "t": "2026-12-30T20:10:56.133286+09:00",
      "by": "정책브리핑"
-    },
-    {
-     "title": "새 수술·골절 환자 도수치료 연 최대 48회 인정…내년 1월부터",
-     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148979054&call_from=naver_news",
-     "t": "2026-12-30T18:11:00+09:00",
-     "by": "korea.kr"
     }
    ]
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 30,
+   "count": 29,
    "pinned": true,
    "items": [
+    {
+     "title": "국민연금공단 \"노후 준비 1순위 국민연금· 생활비 1순위 기초연금\"",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=734059",
+     "t": "2027-01-01T18:58:00+09:00",
+     "by": "cstimes.com"
+    },
+    {
+     "title": "안 오르는 게 없다… 외식 물가 김밥 5.4%·국민연금 10% 인상",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089642",
+     "t": "2027-01-01T18:40:00+09:00",
+     "by": "newsclaim.co.kr"
+    },
     {
      "title": "“침체 피하지만 성장세 둔화… 고금리·고물가는 여전”",
      "link": "https://www.koreatimes.com/article/11637590?utm_source=naver",
@@ -152,90 +152,78 @@
      "link": "http://www.bizwnews.com/news/articleView.html?idxno=156831",
      "t": "2027-01-01T15:52:00+09:00",
      "by": "bizwnews.com"
-    },
-    {
-     "title": "월급 300만원 직장인, 새해 국민연금 7500원 더 낸다",
-     "link": "https://www.seoul.co.kr/news/society/2027/01/01/20270101500125?wlog_tag3=naver",
-     "t": "2027-01-01T15:17:00+09:00",
-     "by": "seoul.co.kr"
-    },
-    {
-     "title": "40년 숨만 쉬고 모아야 서울 새 아파트 한 채... 월급 쟁이 내 집 꿈 멀어...",
-     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69385?feed=na",
-     "t": "2027-01-01T15:12:00+09:00",
-     "by": "jibs.co.kr"
     }
    ]
   },
   {
    "name": "새해",
-   "count": 32,
+   "count": 33,
    "items": [
     {
-     "title": "AI는 호황인데 내 지갑은 불황…새해 스마트폰·PC값 더 뛴다",
-     "link": "https://www.joongang.co.kr/article/25492692",
-     "t": "2027-01-01T18:05:00+09:00",
-     "by": "joongang.co.kr"
+     "title": "공연 티켓값도 부담되는데…새해 문화비 소득공제 챙겨볼까[이혜진의 온...",
+     "link": "https://www.sedaily.com/article/20133099?ref=naver",
+     "t": "2027-01-01T19:01:00+09:00",
+     "by": "sedaily.com"
     },
     {
-     "title": "새해부터 유가·구리값· 금리 급등…트럼프發 인플레 공포 확산",
-     "link": "https://www.hankyung.com/article/2027010152391",
-     "t": "2027-01-01T18:03:00+09:00",
-     "by": "hankyung.com"
+     "title": "새해 삼성닉스 반등 온다?…물린 개미들 주목할 분석 나왔다",
+     "link": "https://www.kyeonggi.com/article/20270101580113",
+     "t": "2027-01-01T18:57:00+09:00",
+     "by": "kyeonggi.com"
     },
     {
-     "title": "새해부터 비싸진 테슬라… 車값 최대 170만원 오르고 세제 혜택 줄어",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004662",
-     "t": "2027-01-01T17:48:00+09:00",
-     "by": "it.chosun.com"
+     "title": "[신년사]안병윤 예천군수, 새해 ‘군민과 함께 성장하는 예천’…5대 군...",
+     "link": "https://tk.newdaily.co.kr/site/data/html/2027/01/01/2027010150069.html",
+     "t": "2027-01-01T18:38:00+09:00",
+     "by": "tk.newdaily.co.kr"
     },
     {
-     "title": "새해 첫 생명 맞이한 위성곤 지사…출산·양육 지원 약속",
-     "link": "https://www.newsjeju.net/news/articleView.html?idxno=430638",
-     "t": "2027-01-01T17:40:00+09:00",
-     "by": "newsjeju.net"
+     "title": "휘발유 가격 상한, 새해 첫날 해제…기름값 오를까?",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798709",
+     "t": "2027-01-01T18:16:00+09:00",
+     "by": "gukjenews.com"
     },
     {
-     "title": "해 넘긴 원가 부담···새해 장바구니도 무겁다",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510977",
-     "t": "2027-01-01T17:35:00+09:00",
-     "by": "enewstoday.co.kr"
+     "title": "금투협, 새해 법인지급결제 허용 건의…퇴직연금 투자형 전환 추진",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=157146",
+     "t": "2027-01-01T18:16:00+09:00",
+     "by": "bizwnews.com"
     }
    ]
   },
   {
-   "name": "성장",
-   "count": 14,
+   "name": "통합",
+   "count": 15,
    "items": [
     {
-     "title": "[신년사] 이민근 안산시장, 성장의 결실 시민 일상으로…새로운 100년 도...",
-     "link": "https://www.nspna.com/news/?mode=view&newsid=842979",
-     "t": "2027-01-01T17:54:00+09:00",
-     "by": "nspna.com"
+     "title": "[신년사]이재명 대통령 \"통합과 공존, 포용의 정치실현에 앞장\"",
+     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=930118",
+     "t": "2027-01-01T19:10:00+09:00",
+     "by": "chungnamilbo.co.kr"
     },
     {
-     "title": "[신년사]차준택 부평구청장 “성장의 판을 키우는 미래도시 부평”",
-     "link": "https://www.etnews.com/20270101000095",
-     "t": "2027-01-01T17:32:00+09:00",
-     "by": "etnews.com"
+     "title": "원희룡 \"대안 제시 없이 통합 외치는 건 실체없다\" [뉴스캐비닛]",
+     "link": "https://www.imaeil.com/page/view/2027010118453620799",
+     "t": "2027-01-01T18:46:00+09:00",
+     "by": "imaeil.com"
     },
     {
-     "title": "[신년사]이민근 안산시장, 경제자유구역·제조혁신으로 성장 가속",
-     "link": "https://www.etnews.com/20270101000094",
-     "t": "2027-01-01T17:15:00+09:00",
-     "by": "etnews.com"
+     "title": "李 대통령 강조 ‘통합·공존·포용의 정치’, 말 아닌 행동으로 [논설...",
+     "link": "https://www.segye.com/newsView/20270101507177?OutUrl=naver",
+     "t": "2027-01-01T16:09:00+09:00",
+     "by": "segye.com"
     },
     {
-     "title": "김민석 “모두의 성장”·장동혁 “법치 재건”… 엇갈린 여야 신년사",
-     "link": "https://www.womennews.co.kr/news/articleView.html?idxno=286386",
-     "t": "2027-01-01T16:44:00+09:00",
-     "by": "womennews.co.kr"
+     "title": "오세훈, 국힘 서울시당 신년인사회서 \"당 통합·화합 역할 할 것\" [뉴시...",
+     "link": "https://www.newsis.com/view/NISX20270101_0003932344",
+     "t": "2027-01-01T15:17:00+09:00",
+     "by": "newsis.com"
     },
     {
-     "title": "[신년인터뷰] 최원용 평택시장 \"도시 성장의 성과, 시민께 돌려드린다\"",
-     "link": "http://www.breaknews.com/1266316",
-     "t": "2027-01-01T16:26:00+09:00",
-     "by": "breaknews.com"
+     "title": "박형덕 동두천시장 신년사 통해 \"통합과 협력으로 시정 이끌 것\"",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045811",
+     "t": "2027-01-01T14:54:00+09:00",
+     "by": "kihoilbo.co.kr"
     }
    ]
   },
@@ -243,6 +231,18 @@
    "name": "민생",
    "count": 14,
    "items": [
+    {
+     "title": "[신년사]강승수 구미시의회 의장 \"민생 안정·지역경제 회복에 역량 집...",
+     "link": "https://view.asiae.co.kr/article/2027010118403664155",
+     "t": "2027-01-01T18:40:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "[신년사]김진구 미추홀구의회 의장, '민생 최우선'…재정 건전성 강화",
+     "link": "https://www.etnews.com/20270101000099",
+     "t": "2027-01-01T18:32:00+09:00",
+     "by": "etnews.com"
+    },
     {
      "title": "이철우 지사, 2027년 'AI·민생·세계화'로 대한민국 변화 선도",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798573",
@@ -260,24 +260,12 @@
      "link": "https://www.kbmaeil.com/article/20270101500149",
      "t": "2027-01-01T16:18:00+09:00",
      "by": "kbmaeil.com"
-    },
-    {
-     "title": "[신년사] 李대통령 \"이제부터 민생 역전의 시간\"…3대 민생 프로젝트 가...",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=319072",
-     "t": "2027-01-01T16:14:00+09:00",
-     "by": "straightnews.co.kr"
-    },
-    {
-     "title": "경북도 새해 도정 방향 AI·민생·세계화…'희망찬 경북' 추진한다",
-     "link": "https://www.nocutnews.co.kr/news/6630112?utm_source=naver&utm_medium=article&utm_campaign=20270101153653",
-     "t": "2027-01-01T15:37:00+09:00",
-     "by": "nocutnews.co.kr"
     }
    ]
   },
   {
    "name": "도약",
-   "count": 14,
+   "count": 13,
    "items": [
     {
      "title": "이기형 김포시장 “2027년 김포 大도약 원년”…서울 5호선·민생경제 등...",
@@ -312,74 +300,74 @@
    ]
   },
   {
-   "name": "최대호 안양시장",
-   "count": 7,
+   "name": "신년사",
+   "count": 11,
    "items": [
     {
-     "title": "[신년사] 최대호 안양시장 “도시의 가능성을 현실로…더 큰 도약 이끌...",
-     "link": "https://www.nspna.com/news/?mode=view&newsid=842975",
-     "t": "2027-01-01T17:54:00+09:00",
-     "by": "nspna.com"
+     "title": "김민석 “모두의 성장”·장동혁 “법치 재건”… 엇갈린 여야 신년사",
+     "link": "https://www.womennews.co.kr/news/articleView.html?idxno=286386",
+     "t": "2027-01-01T16:44:00+09:00",
+     "by": "womennews.co.kr"
     },
     {
-     "title": "[신년사] 최대호 안양시장 \"시민의 행복·안양의 발전 위해 역량 집중\"",
-     "link": "https://www.newspim.com/news/view/20270101000124",
-     "t": "2027-01-01T17:52:00+09:00",
-     "by": "newspim.com"
+     "title": "[칼럼] 이재명 대통령 신년사에 담긴 금융의 존재 이유",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065595612378644",
+     "t": "2027-01-01T16:04:00+09:00",
+     "by": "megaeconomy.co.kr"
     },
     {
-     "title": "[2027 신년사] 최대호 안양시장, 경부선 7.5㎞ 지하화·박달스마트시티...",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3462875",
-     "t": "2027-01-01T15:52:00+09:00",
-     "by": "newscj.com"
+     "title": "[기자수첩] 이재명 대통령 신년사에 담긴 금융의 존재 이유",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065595612378644",
+     "t": "2027-01-01T16:04:00+09:00",
+     "by": "megaeconomy.co.kr"
     },
     {
-     "title": "[신년사] 최대호 안양시장 신년사 \"도시의 가능성을 현실로…안양의 더...",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892688",
-     "t": "2027-01-01T13:10:00+09:00",
-     "by": "getnews.co.kr"
+     "title": "<신년사> 조철기 충남도의회 의장 2027년 신년사",
+     "link": "http://www.breaknews.com/1266304",
+     "t": "2027-01-01T15:16:00+09:00",
+     "by": "breaknews.com"
     },
     {
-     "title": "최대호 안양시장 신년사 “안양의 더 큰 도약 이끌 것”",
-     "link": "https://www.viva100.com/article/20270101500087",
-     "t": "2027-01-01T13:00:00+09:00",
-     "by": "viva100.com"
+     "title": "박형덕 동두천시장 신년사 통해 \"통합과 협력으로 시정 이끌 것\"",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045811",
+     "t": "2027-01-01T14:54:00+09:00",
+     "by": "kihoilbo.co.kr"
     }
    ]
   },
   {
-   "name": "국힘 서울시당",
-   "count": 7,
+   "name": "성장",
+   "count": 11,
    "items": [
     {
-     "title": "오세훈, 국힘 서울시당 신년인사회서 \"당 통합·화합 역할 할 것\" [뉴시...",
-     "link": "https://www.newsis.com/view/NISX20270101_0003932344",
-     "t": "2027-01-01T15:17:00+09:00",
-     "by": "newsis.com"
+     "title": "[신년사]안병윤 예천군수, 새해 ‘군민과 함께 성장하는 예천’…5대 군...",
+     "link": "https://tk.newdaily.co.kr/site/data/html/2027/01/01/2027010150069.html",
+     "t": "2027-01-01T18:38:00+09:00",
+     "by": "tk.newdaily.co.kr"
     },
     {
-     "title": "오세훈과 따로 모인 국힘 서울시당…통합 외쳤지만 곳곳에 빈자리",
-     "link": "https://www.mk.co.kr/article/12247706",
-     "t": "2027-01-01T14:43:00+09:00",
-     "by": "mk.co.kr"
+     "title": "[신년사] 이민근 안산시장, 성장의 결실 시민 일상으로…새로운 100년 도...",
+     "link": "https://www.nspna.com/news/?mode=view&newsid=842979",
+     "t": "2027-01-01T17:54:00+09:00",
+     "by": "nspna.com"
     },
     {
-     "title": "오세훈, 국힘 서울시당 신년인사회서 \"당 통합·화합 역할 할 것\"",
-     "link": "https://www.newsis.com/view/NISX20270101_0003932329",
-     "t": "2027-01-01T14:21:00+09:00",
-     "by": "newsis.com"
+     "title": "[신년사]차준택 부평구청장 “성장의 판을 키우는 미래도시 부평”",
+     "link": "https://www.etnews.com/20270101000095",
+     "t": "2027-01-01T17:32:00+09:00",
+     "by": "etnews.com"
     },
     {
-     "title": "국힘 서울시당 단배식 온 오세훈 \"통합·화합 위해 역할 할 것\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20270101141725Wj2",
-     "t": "2027-01-01T14:18:00+09:00",
-     "by": "yonhapnewstv.co.kr"
+     "title": "[신년사]이민근 안산시장, 경제자유구역·제조혁신으로 성장 가속",
+     "link": "https://www.etnews.com/20270101000094",
+     "t": "2027-01-01T17:15:00+09:00",
+     "by": "etnews.com"
     },
     {
-     "title": "국힘 서울시당 자체 단배식…오세훈 “반목 대신 통합, 저부터 앞장”",
-     "link": "https://www.seoul.co.kr/news/politics/2027/01/01/20270101500107?wlog_tag3=naver",
-     "t": "2027-01-01T14:15:00+09:00",
-     "by": "seoul.co.kr"
+     "title": "김민석 “모두의 성장”·장동혁 “법치 재건”… 엇갈린 여야 신년사",
+     "link": "https://www.womennews.co.kr/news/articleView.html?idxno=286386",
+     "t": "2027-01-01T16:44:00+09:00",
+     "by": "womennews.co.kr"
     }
    ]
   }

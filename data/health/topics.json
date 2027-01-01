@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T12:43:38.561933+09:00",
+ "updated": "2027-01-01T13:10:55.637292+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 47,
+   "count": 48,
    "angles": [
     "부작용",
     "먹는 법",
@@ -12,6 +12,12 @@
     "효능"
    ],
    "items": [
+    {
+     "title": "위기이자 기회인 '당뇨병 전단계'…떡국에 밥 말았다면 ' 혈당 폭탄'",
+     "link": "https://www.sportschosun.com/life/2027-01-01/202701010100003550000112",
+     "t": "2027-01-01T12:55:00+09:00",
+     "by": "sportschosun.com"
+    },
     {
      "title": "\"떡 절반 줄이고 '이것' 듬뿍 넣으세요\"…새해 떡국 혈당·나트륨 폭탄 ...",
      "link": "https://www.fnnews.com/news/202701011012062499",
@@ -35,12 +41,6 @@
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900146",
      "t": "2027-01-01T06:00:00+09:00",
      "by": "hansbiz.co.kr"
-    },
-    {
-     "title": "똑같은 점심 먹었는데 혈당 확 뛰었다…아침에 뭘 했길래?",
-     "link": "https://www.segye.com/newsView/20270101500855?OutUrl=naver",
-     "t": "2027-01-01T05:02:00+09:00",
-     "by": "segye.com"
     }
    ]
   },
@@ -130,10 +130,10 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 16,
+   "count": 15,
    "angles": [
-    "먹는 법",
     "효능",
+    "먹는 법",
     "부작용"
    ],
    "items": [
@@ -252,11 +252,17 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 11,
+   "count": 12,
    "angles": [
     "효능"
    ],
    "items": [
+    {
+     "title": "새해 다이어트, 의욕만 앞서면 '근육'까지 잃는다",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=103278",
+     "t": "2027-01-01T13:06:00+09:00",
+     "by": "k-health.com"
+    },
     {
      "title": "새해 다이어트 D-1… \"내일부터 참는다?\", 오히려 과식 유발할 수도",
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72223",
@@ -280,12 +286,6 @@
      "link": "http://www.osen.co.kr/article/G1112930290",
      "t": "2026-12-30T23:59:00+09:00",
      "by": "osen.co.kr"
-    },
-    {
-     "title": "똑같이 5㎏ 뺐는데 단백질 손실은 2배… 다이어트 '이렇게' 하지 마세요",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61076",
-     "t": "2026-12-30T23:08:00+09:00",
-     "by": "weekly.chosun.com"
     }
    ]
   },
@@ -413,46 +413,6 @@
    ]
   },
   {
-   "name": "요가",
-   "kind": "운동·생활",
-   "count": 8,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "\"출근 전후 회사에서 요가를\"...포스코 포항제철소, 건강한 일터 조성",
-     "link": "https://www.mt.co.kr/policy/2026/12/31/2026123113371967088",
-     "t": "2026-12-31T14:00:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "포스코 포항제철소, 출퇴근 전후 '데일리 요가'로 직원 건강 챙긴다",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030823",
-     "t": "2026-12-30T14:22:00+09:00",
-     "by": "cnbnews.com"
-    },
-    {
-     "title": "포스코 포항제철소, 직원 근골격계 질환 예방 나서…'데일리 요가' 도입",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096008",
-     "t": "2026-12-29T19:12:00+09:00",
-     "by": "kyongbuk.co.kr"
-    },
-    {
-     "title": "일상 속 요가로 건강한 일터 만드는 포스코 포항제철소",
-     "link": "https://www.joongdo.co.kr/web/view.php?key=20261229010009950",
-     "t": "2026-12-29T17:12:00+09:00",
-     "by": "joongdo.co.kr"
-    },
-    {
-     "title": "포스코 포항제철소, 평일 '데일리 요가' 운영…근골격계 질환 예방",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795721",
-     "t": "2026-12-29T16:46:00+09:00",
-     "by": "gukjenews.com"
-    }
-   ]
-  },
-  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 7,
@@ -490,6 +450,46 @@
      "link": "https://www.thepowernews.co.kr/view.php?ud=2026122917084411456cf2d78c68_7",
      "t": "2026-12-30T10:02:00+09:00",
      "by": "thepowernews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "요가",
+   "kind": "운동·생활",
+   "count": 7,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "\"출근 전후 회사에서 요가를\"...포스코 포항제철소, 건강한 일터 조성",
+     "link": "https://www.mt.co.kr/policy/2026/12/31/2026123113371967088",
+     "t": "2026-12-31T14:00:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "포스코 포항제철소, 출퇴근 전후 '데일리 요가'로 직원 건강 챙긴다",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030823",
+     "t": "2026-12-30T14:22:00+09:00",
+     "by": "cnbnews.com"
+    },
+    {
+     "title": "포스코 포항제철소, 직원 근골격계 질환 예방 나서…'데일리 요가' 도입",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096008",
+     "t": "2026-12-29T19:12:00+09:00",
+     "by": "kyongbuk.co.kr"
+    },
+    {
+     "title": "일상 속 요가로 건강한 일터 만드는 포스코 포항제철소",
+     "link": "https://www.joongdo.co.kr/web/view.php?key=20261229010009950",
+     "t": "2026-12-29T17:12:00+09:00",
+     "by": "joongdo.co.kr"
+    },
+    {
+     "title": "포스코 포항제철소, 평일 '데일리 요가' 운영…근골격계 질환 예방",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3795721",
+     "t": "2026-12-29T16:46:00+09:00",
+     "by": "gukjenews.com"
     }
    ]
   },

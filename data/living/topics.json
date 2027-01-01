@@ -1,16 +1,22 @@
 {
- "updated": "2027-01-01T22:08:35.582134+09:00",
+ "updated": "2027-01-01T23:10:45.360308+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 35,
+   "count": 36,
    "angles": [
     "주의",
     "방법",
     "절약"
    ],
    "items": [
+    {
+     "title": "휴게시설 난방 기준은 18~28℃…겨울 고정 온도는 아냐",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=435212",
+     "t": "2027-01-01T22:34:00+09:00",
+     "by": "vegannews.co.kr"
+    },
     {
      "title": "쪽방촌 혹한기 상담에서 난방 기와 환기를 함께 보는 까닭",
      "link": "https://www.vegannews.co.kr/news/article.html?no=435103",
@@ -33,12 +39,6 @@
      "title": "반려조 날아다니는 겨울 실내, 난방 기 접촉 주의",
      "link": "https://www.vegannews.co.kr/news/article.html?no=434623",
      "t": "2026-12-31T18:54:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "난방 한 방, 이불 아래가 축축하다면…매트리스 통풍부터",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=434565",
-     "t": "2026-12-31T17:04:00+09:00",
      "by": "vegannews.co.kr"
     }
    ]
@@ -481,29 +481,6 @@
    ]
   },
   {
-   "name": "보일러",
-   "kind": "계절 살림",
-   "count": 2,
-   "angles": [
-    "방법",
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "겨울철 난방 비 절약 방법 총정리...보일러 적정온도부터 외출모드까지",
-     "link": "https://www.christiantoday.co.kr/news/379659",
-     "t": "2026-12-30T15:40:00+09:00",
-     "by": "christiantoday.co.kr"
-    },
-    {
-     "title": "한겨울에도 예외 없다…밤잠 푹 자는 보일러 온도는?",
-     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612292210001&code=14",
-     "t": "2026-12-29T22:10:00+09:00",
-     "by": "lady.khan.co.kr"
-    }
-   ]
-  },
-  {
    "name": "냄비",
    "kind": "주방·생활용품",
    "count": 1,
@@ -530,6 +507,23 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=434565",
      "t": "2026-12-31T17:04:00+09:00",
      "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "보일러",
+   "kind": "계절 살림",
+   "count": 1,
+   "angles": [
+    "방법",
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "겨울철 난방 비 절약 방법 총정리...보일러 적정온도부터 외출모드까지",
+     "link": "https://www.christiantoday.co.kr/news/379659",
+     "t": "2026-12-30T15:40:00+09:00",
+     "by": "christiantoday.co.kr"
     }
    ]
   },

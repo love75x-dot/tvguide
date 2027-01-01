@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-01 22:08 (한국 시간)
+갱신: 2027-01-01 23:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 33건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **독감** (질환·증상, 기사 19건) · 많이 다룬 방향: 효능, 부작용
@@ -14,10 +14,12 @@
 - **감기** (질환·증상, 기사 6건)
 - **유산균** (영양제, 기사 6건)
 - **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **유방암** (질환·증상, 기사 3건) · 많이 다룬 방향: 효능
+- **유방암** (질환·증상, 기사 4건) · 많이 다룬 방향: 효능
 - **칼슘** (영양제, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 가슴에 ‘작은 멍울’ 생긴 60대 여성… 유방암 아닌 ‘폐암 4기’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801140.html
+- 새해부터 ‘이것’ 평생 금지…“자유 국가에서 왜” vs “좋은 일” 난... (seoul.co.kr) https://www.seoul.co.kr/news/international/2027/01/01/20270101500169?wlog_tag3=naver
 - '명의' 김광일 교수와 알아보는 가속노화의 원인과 노화 방지 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/307491
 - “툭하면 피나는 잇몸, 대수롭지 않게 여겼는데”…무서운 ‘이 암’과... (sedaily.com) https://www.sedaily.com/article/20133457?ref=naver
 - 전문가 꿀팁, 2027년 운동 꾸준히 하는 10가지 방법 (gqkorea.co.kr) https://www.gqkorea.co.kr/2027/01/01/%ec%a0%84%eb%ac%b8%ea%b0%80-%ea%bf%80%ed%8c%81-2027%eb%85%84-%ec%9a%b4%eb%8f%99-%ea%be%b8%ec%a4%80%ed%9e%88-%ed%95%98%eb%8a%94-10%ea%b0%80%ec%a7%80-%eb%b0%a9%eb%b2%95/?utm_source=naver&utm_medium=partnership
@@ -46,5 +48,3 @@
 - 허리 통증 사라졌다고 다 나은 것 아니다… 치료 후 ‘운동재활’ 중요 (segyebiz.com) http://www.segyebiz.com/newsView/20270101507045?OutUrl=naver
 - 독감 환자 4.7만 명 분석…마황탕 처방 시 입원율 34% 감소 (cwn.kr) https://www.cwn.kr/news/articleView.html?idxno=65499
 - "암으로 갈 뻔했다" 털어놓은 유세윤…뜻밖의 건강이상 고백 (fnnews.com) https://www.fnnews.com/news/202701011414517855
-- 새해 의욕이 앞선 과부하 운동 , 근육이 무너지는 ‘횡문근융해증’ 부른... (seoul.co.kr) https://www.seoul.co.kr/news/society/health-medical/2027/01/01/20270101500124?wlog_tag3=naver
-- 새해 건강관리, 뼈 건강부터… 50세 이상 10명 중 6명 골감소 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02197606648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article

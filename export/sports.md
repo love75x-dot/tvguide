@@ -1,10 +1,10 @@
 # 오늘의 글감 · 스포츠
-갱신: 2027-01-01 22:08 (한국 시간)
+갱신: 2027-01-01 23:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 118건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
-- **손흥민** (축구, 기사 30건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
-- **김민재** (축구, 기사 20건) · 많이 다룬 방향: 이적·계약, 대표팀
+- **K리그** (축구, 기사 114건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
+- **손흥민** (축구, 기사 29건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **안세영** (기타 종목, 기사 18건) · 많이 다룬 방향: 경기 결과
+- **김민재** (축구, 기사 17건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **이강인** (축구, 기사 17건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **KBO** (야구, 기사 10건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **이정후** (야구, 기사 9건) · 많이 다룬 방향: 이적·계약
@@ -15,7 +15,7 @@
 - **V리그** (배구, 기사 6건) · 많이 다룬 방향: 경기 결과
 - **강소휘** (배구, 기사 6건) · 많이 다룬 방향: 경기 결과
 - **구자욱** (야구, 기사 5건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **김연경** (배구, 기사 5건) · 많이 다룬 방향: 대표팀
+- **오현규** (축구, 기사 5건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
 
 ## 지금 스포츠 이슈
 1. **새해 첫날** (언론사 19곳)
@@ -44,6 +44,16 @@
    - SOOP, 거침없는 반격... 5세트 혈투 끝 3-2 승리, GS칼텍스 꺾고 새해부... https://www.stnsports.co.kr/news/articleView.html?idxno=327157
 
 ## 최근 24시간 스포츠 소식
+- [아시아 오늘의 역사·1.2] 뤼순항 함락(1905)·독립운동가 김경천 별세... (kor.theasian.asia) http://kor.theasian.asia/archives/428185
+- 이강인 새해 첫 경기부터 벤치로 밀리나…시메오네 전술 훈련서 변화→... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010112183705648
+- 무려 10년 만에 돌아온 '무한상사', 5세대 아이돌 손잡았다…아이딧 장... (tenasia.co.kr) https://www.tenasia.co.kr/article/2027010150524
+- '13명 결별' 광주FC…리영직 "처음 들었습니다"·아이데일은 결승골 20일... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856803
+- 中 축구 드디어 해냈다 '최고 재능' 왕위둥, 42억 규모 사실상 합의…조... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553832046
+- “축구 인생서 가장 기쁜 순간 중 하나” 전남드래곤즈, '브라질 듀오' ... (sportsworldi.com) https://www.sportsworldi.com/newsView/20270101508554
+- 권혁규 천만다행! ' 손흥민 스승' 밑에서 부활 기회 잡았다…"키 큰 선수... (sportschosun.com) https://www.sportschosun.com/football/2027-01-01/202701010100004770000204
+- 울산 HD, 창단 44년 만에 첫 외국인 감독 선임 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754235&ref=A
+- “아이들 줄 세워 뺨 때리더라”…분노한 히딩크, 유소년 코치 멱살 잡... (etnews.com) https://www.etnews.com/20270101000104
+- 한국전 대활약→'MLB 493 경기 ' 감독이 콕 집었다…日 대표팀 핵심 도약 ... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553831784
 - 대한민국 국가대표 중원 핵심인데…황인범 또 벤치 출발, 팀 내 최저 평... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701939
 - [오피셜] ' 손흥민 의 찰칵 세리머니가 행운의 부적'…토트넘 임대 공격수... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010120431628714
 - [영상] 2027년 정미년 스포츠 스타들 인사 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754175&ref=A
@@ -64,13 +74,3 @@
 - ‘완패’ SK 전희철 감독의 일침 “ 프로 선수의 자세가 아니다” (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065615090741146
 - [신년특집] 대구시, 생활 기반시설 확충해 안전하고 편리한 도시 만든다 (kbsm.net) https://www.kbsm.net/news/view.php?idx=548093
 - 손흥민 이 이적료 0원이라니…MLS 역대 최고 이적료 경신한 지 2년도 안 ... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701937
-- ‘부천의 사무라이’ 카즈, 한글 편지로 작별 인사…“평생 잊지 않겠습... (sportsseoul.com) https://www.sportsseoul.com/news/read/1660123?ref=naver
-- [오피셜] "나와 잘 맞을 것 같아 새 시즌 기대"… 미드필더 보강 노렸던... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315406
-- 붉게 타오른 정미년 첫 해...전해진 소망과 바람 (cjb.co.kr) https://www.cjb.co.kr/home/sub.php?menukey=61&mod=view&P_NO=270101501&PRO_CODE=4
-- 광주FC, 이번엔 무통보 방출 논란…13명 결별 발표에 리영직 "처음 들었... (stoo.com) http://www.stoo.com/article.php?aid=110658235220
-- [오피셜] “상상만 했던 일이 현실이 되니 아직도 실감 안 나”…프로축... (goal.com) https://www.goal.com/kr/뉴스/a/blt8b0a40eddb2cb01d
-- 손흥민 , 한때 몸값 1270억→MLS행 1년 반 만에 140억..."하락 이유는 나이... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103163
-- " 김민재 는 없어서는 안 될 존재" 콤파니 감독의 입장 확고하다…맨유 영... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701935
-- 대전하나시티즌, '영플레이어 후보' 문민서 영입 (tjb.co.kr) https://www.tjb.co.kr/news05/bodo/view/id/107871
-- 대한항공, 새해 첫날 삼성화재 완파...SOOP, 창단 첫 2연승 (ytn.co.kr) https://www.ytn.co.kr/_ln/0107_202701012041595330
-- "시간이 점점 짧아집니다"…손흥민의 2027은? (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12335909?influxDiv=NAVER

@@ -1,10 +1,28 @@
 {
- "updated": "2027-01-01T15:10:50.321214+09:00",
+ "updated": "2027-01-01T16:08:43.734795+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 33,
+   "count": 36,
    "items": [
+    {
+     "title": "경기 장애인기회소득 1만 5천여 명 개인정보 유출",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1549043",
+     "t": "2027-01-01T15:58:00+09:00",
+     "by": "obsnews.co.kr"
+    },
+    {
+     "title": "메가존소프트, 고객사 정산 담당자 개인정보 유출 …계열서 열흘 새 두 ...",
+     "link": "https://news-s.kr/view.html?id=L270101153151de1b",
+     "t": "2027-01-01T15:36:00+09:00",
+     "by": "news-s.kr"
+    },
+    {
+     "title": "대학가 잇단 해킹 사고…서울대 구글메일 개인정보 도 유출",
+     "link": "https://www.kukinews.com/article/view/kuk202701010026?mtm_campaign=naver",
+     "t": "2027-01-01T15:20:00+09:00",
+     "by": "kukinews.com"
+    },
     {
      "title": "서울대 또 개인정보 유출 …이번엔 구글 메일 이용자 정보 털렸다",
      "link": "https://www.mk.co.kr/article/12247714",
@@ -12,34 +30,16 @@
      "by": "mk.co.kr"
     },
     {
-     "title": "서울대 구글 메일 개인정보 유출 …대학가 사이버 보안 비상",
-     "link": "https://www.etnews.com/20270101000088",
-     "t": "2027-01-01T14:39:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "서울대 또 개인정보 유출 …메일 유지보수 업체 해킹 논란",
-     "link": "https://www.cwn.kr/news/articleView.html?idxno=65497",
-     "t": "2027-01-01T14:26:00+09:00",
-     "by": "cwn.kr"
-    },
-    {
-     "title": "서울대 또 개인정보 유출 ... 이메일 서비스 유지보수 업체 해킹",
-     "link": "https://vop.co.kr/A00001698450.html",
-     "t": "2027-01-01T14:20:00+09:00",
-     "by": "vop.co.kr"
-    },
-    {
-     "title": "경기도 장애인기회소득 참여자 1만5천여명 개인정보 유출",
-     "link": "https://www.yna.co.kr/view/AKR20270101044700061?input=1195m",
-     "t": "2027-01-01T14:04:00+09:00",
-     "by": "yna.co.kr"
+     "title": "해커 놀이터 된 서울대, 또 털렸다…이번엔 구글 이메일 개인정보 유출",
+     "link": "https://www.mk.co.kr/article/12247714",
+     "t": "2027-01-01T15:05:00+09:00",
+     "by": "mk.co.kr"
     }
    ]
   },
   {
    "name": "보안",
-   "count": 41,
+   "count": 40,
    "items": [
     {
      "title": "서울대 구글 메일 개인정보 유출 …대학가 사이버 보안 비상",
@@ -78,6 +78,18 @@
    "count": 39,
    "items": [
     {
+     "title": "서울대·연세대·경희대 줄줄이 뚫렸다…대학가 해킹 '빨간불'",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900520",
+     "t": "2027-01-01T15:30:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
+    {
+     "title": "대학가 잇단 해킹 사고…서울대 구글메일 개인정보 도 유출",
+     "link": "https://www.kukinews.com/article/view/kuk202701010026?mtm_campaign=naver",
+     "t": "2027-01-01T15:20:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
      "title": "여권 신청도, 계좌 개설도 막혔다… AI 해킹 에 유럽 일상 마비",
      "link": "https://www.chosun.com/international/international_general/2027/01/01/M5EHHCDPA5HSXAHIJIUP2PJZVY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "t": "2027-01-01T15:05:00+09:00",
@@ -94,25 +106,25 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=856750",
      "t": "2027-01-01T14:26:00+09:00",
      "by": "jemin.com"
-    },
-    {
-     "title": "서울대 또 개인정보 유출 ... 이메일 서비스 유지보수 업체 해킹",
-     "link": "https://vop.co.kr/A00001698450.html",
-     "t": "2027-01-01T14:20:00+09:00",
-     "by": "vop.co.kr"
-    },
-    {
-     "title": "제미나이 코드 유출에 흔들린 AI판…해킹·방어전 '격화'",
-     "link": "https://zdnet.co.kr/view/?no=20270101111743",
-     "t": "2027-01-01T14:01:00+09:00",
-     "by": "zdnet.co.kr"
     }
    ]
   },
   {
    "name": "새해",
-   "count": 23,
+   "count": 22,
    "items": [
+    {
+     "title": "오석진 대전교육감, 새해 첫날 연탄 나눔 봉사…장태산서 해맞이",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798636",
+     "t": "2027-01-01T15:22:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "새해 ETF 뭐 담을까?…작년 1월에만 40% 가까이 급등, 증권가 주목하는 ...",
+     "link": "https://biz.heraldcorp.com/article/10986008?ref=naver",
+     "t": "2027-01-01T15:20:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
     {
      "title": "AI 비서가 전한 \"새해 복 많이 받으세요\"…인간관계까지 맡기는 시대",
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=891215",
@@ -130,24 +142,12 @@
      "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83574",
      "t": "2027-01-01T12:54:00+09:00",
      "by": "newsfc.co.kr"
-    },
-    {
-     "title": "[신년사] 박종복 은행연합회장, 새해 화두로 '신뢰·미래·혁신' 제시......",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=334028",
-     "t": "2027-01-01T11:42:00+09:00",
-     "by": "thepublic.kr"
-    },
-    {
-     "title": "[써보고서] 덕담부터 모닝콜까지…'모두의 AI '와 맞은 새해 첫날",
-     "link": "https://zdnet.co.kr/view/?no=20270101101404",
-     "t": "2027-01-01T10:25:00+09:00",
-     "by": "zdnet.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 23,
+   "count": 22,
    "items": [
     {
      "title": "반도체 만 쫓던 개미들…올해 유망 투자처는 따로 있다?",

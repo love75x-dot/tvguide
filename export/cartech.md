@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2027-01-02 03:08 (한국 시간)
+갱신: 2027-01-02 04:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **트럼프** (언론사 62곳)
    - 트럼프 "단합 안 되면 시간 낭비"…민주당 의회 출범 앞두고 압박 https://www.edaily.co.kr/News/Read?newsId=01095526648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
@@ -50,7 +50,7 @@
    - 볼보코리아, 딜러관리시스템 해킹 …고객 개인정보 유출 조사중 https://www.jasm.co.kr/news/view/329724/?sc=Naver
    - 볼보코리아 딜러관리시스템 해킹 …고객 개인정보 유출 가능성 조사 https://www.cbci.co.kr/news/articleView.html?idxno=640654
    - 서울대 이어 연세대 미래캠퍼스도 개인정보 유출 https://byline.network/?p=9004111222634018
-2. **해킹** (언론사 56곳)
+2. **해킹** (언론사 55곳)
    - 볼보코리아, 딜러관리시스템 해킹 …고객 개인정보 유출 조사중 https://www.jasm.co.kr/news/view/329724/?sc=Naver
    - 볼보차코리아 딜러관리시스템 해킹 …고객 정보 유출 가능성 제기 https://weekly.hankooki.com/news/articleView.html?idxno=7201650
    - 볼보코리아 딜러관리시스템 해킹 …고객 개인정보 유출 가능성 조사 https://www.cbci.co.kr/news/articleView.html?idxno=640654
@@ -62,7 +62,7 @@
    - 美 쿠바 공습 후 첫 메시지 낸 라울 카스트로 "모든 장애 물 극복할 것" https://www.nocutnews.co.kr/news/6630155?utm_source=naver&utm_medium=article&utm_campaign=20270101204355
    - 라울 카스트로 "모든 장애 극복"…미국 퇴진 압박에 쿠바 항전 선언, 주... https://www.topstarnews.net/news/articleView.html?idxno=16316140
    - 라울 카스트로 "모든 장애 물 극복할 것"…美 공습 후 국민 단결 촉구 https://news.tf.co.kr/read/world/2408008.htm
-5. **반도체** (언론사 19곳)
+5. **반도체** (언론사 18곳)
    - [Rebuild Korea 신년기획 | ④자본시장] 반도체 쏠림과 차세대 성장기업 ... https://www.newsway.co.kr/news/view?ud=2026121015235345952
    - AI 투자 더 늘어난다…데이터센터 암초에도 K 반도체 는 ‘이상 무’ https://www.joongang.co.kr/article/25492714
    - 라이칭더 "대만산 반도체 는 중국산 아니다"…트럼프 발언에 TSMC 미국 투... https://www.jemin.com/news/articleView.html?idxno=856805
@@ -72,6 +72,7 @@
    - 새해 첫날부터 달력 뚫고 나오는 AI···韓 금융 365일이 달라진다 https://www.womaneconomy.co.kr/news/articleView.html?idxno=262941
 
 ## 최근 자동차·오토바이 소식
+- LG전자 ‘온스파이어’로 차량 AI 5개 영역 통합…CES 2027 초청 고객사... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188374
 - 운휴 부담 줄인 상용차 서비스 통했다… 만트럭버스코리아, '소비자가 ... (kr.aving.net) https://kr.aving.net/news/articleView.html?idxno=1818755
 - 전기차 비중 98% 노르웨이서 테슬라 뒷걸음…기아는 신기록 (g-enews.com) https://www.g-enews.com/view.php?ud=2027010123293331129a1f309431_1
 - 트럼프 "단합 안 되면 시간 낭비"…민주당 의회 출범 앞두고 압박 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01095526648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
@@ -91,9 +92,12 @@
 - 트럼프 "압도적 초강대국 미국 지위 확고히 할 것" (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202701020110464314
 - 트럼프, 美 공장 신·증설 車기업에 관세 10% 우대… 한국 기업도 적용될... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3462968
 - 지난해 수출 1조1931억달러 신기록 (chosun.com) https://www.chosun.com/economy/economy_general/2027/01/02/P7QDISPS5FEZZO2OUWVCSZSUYI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 윤해동 안양시의회 의장 직무대리 "시민 신뢰·현장 중심 의정 펼칠 것... (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2037463
 
 ## 최근 IT 소식
+- 시민들 일상 위협하는 AI해킹…미국 5개주서 '사이버 비상사태' 선포 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008919848&plink=ORI&cooper=NAVER
+- 차기 美 하원의장 "첨단 AI 개발, 잠시 멈춰야"… 업계 는 "속도조절" 맞서 (fnnews.com) https://www.fnnews.com/news/202701020300087308
+- 점점 커지는 AI해킹 위협…미국 5개주서 비상사태 선포 (yna.co.kr) https://www.yna.co.kr/view/AKR20270102003100071?input=1195m
+- K2 전차·지원 차량 133대 직접 조립하는 폴란드…부품은 누가 공급할까 (g-enews.com) https://www.g-enews.com/view.php?ud=202701011757404550fbbec65dfb_1
 - 비트코인 ETF, 첫 연간 순유출 72억 9,000만 달러…연초 유입분 모두 지... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188371
 - 삼성 첫 안드로이드 노트북 원UI 화면 첫선…폰 앱 스트리밍·멀티 컨트... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188370
 - 챗GPT 스카이다이브가 윈도우에 먼저 왔다…마이크로소프트 코파일럿은... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188369
@@ -110,7 +114,3 @@
 - 우주항공 ETF 33.3%↑…전력 레버리지 ETN 40.9%↑ (kjdaily.com) https://www.kjdaily.com/article.php?aid=1798815899696869276
 - [Rebuild Korea 신년기획 | ⑤인터뷰]황성엽 금융투자협회장 (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026120921390672358
 - [Rebuild Korea 신년기획 | ④자본시장] 반도체 쏠림과 차세대 성장기업 ... (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026121015235345952
-- NHN·네이버·카카오까지 공격…전세계 클라우드는 초비상 (theguru.co.kr) https://www.theguru.co.kr/news/article.html?no=111781
-- 구글도 앤트로픽도 공격받았다…해커들은 왜 AI 기업을 노리나 (hellot.net) https://www.hellot.net/news/article.html?no=117500
-- AI 투자 더 늘어난다…데이터센터 암초에도 K 반도체 는 ‘이상 무’ (joongang.co.kr) https://www.joongang.co.kr/article/25492714
-- 이란 혁명수비대 "美, 군사적 패배 후 경제 붕괴 노려…오판시 감당 못... (newsis.com) https://www.newsis.com/view/NISX20270101_0003932459

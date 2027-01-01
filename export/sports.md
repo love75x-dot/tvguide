@@ -1,13 +1,13 @@
 # 오늘의 글감 · 스포츠
-갱신: 2027-01-02 03:08 (한국 시간)
+갱신: 2027-01-02 04:08 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 112건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
-- **손흥민** (축구, 기사 31건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **손흥민** (축구, 기사 32건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **이강인** (축구, 기사 21건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **안세영** (기타 종목, 기사 20건) · 많이 다룬 방향: 경기 결과
 - **김민재** (축구, 기사 19건) · 많이 다룬 방향: 이적·계약, 대표팀
-- **이강인** (축구, 기사 19건) · 많이 다룬 방향: 경기 결과, 이적·계약
+- **KBO** (야구, 기사 12건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **이정후** (야구, 기사 12건) · 많이 다룬 방향: 이적·계약, 대표팀
-- **KBO** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 경기 결과, 대표팀
 - **V리그** (배구, 기사 8건) · 많이 다룬 방향: 경기 결과
 - **페이커** (기타 종목, 기사 8건)
 - **정지윤** (배구, 기사 7건) · 많이 다룬 방향: 경기 결과
@@ -44,6 +44,12 @@
    - [오피셜] 강원FC, '195cm 크로아티아 센터백' 마트코 영입…수비진 높이... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103179
 
 ## 최근 24시간 스포츠 소식
+- 새해 첫 경기 선발 예상! 이강인 향한 기대감, "득점력 부족? LEE 책임감... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103185
+- "삼성화재 해체하라" 황당한 관중 난입, 경기 방해는 아니라지만 '재발... (starnewskorea.com) https://www.starnewskorea.com/sports/2027/01/02/2027010113412929156
+- "벽 부수고, TV 던지고, 동료 폭행했다" 프랑스 국대 GK '충격 고백'…"... (xportsnews.com) https://www.xportsnews.com/article/2234494
+- 연평균 30억원이 기본?... KBO 리그 몸값 '뉴노멀'에 이의 있습니다 (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61262
+- '세상에' 이강인 초대형 악재...'새해 첫 경기' 선발 자리 뺏기나? 시메... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010118480694010
+- 흥부 듀오 계속되나? LAFC, 손흥민 -부앙가 조합에 기대감..."아직 최고의... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103184
 - KIA에서 잘 나가던 시절이 그립다…국가대표 유격수의 회상, 퇴출 당해... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1028158
 - 손흥민 드디어 웃을 수 있나…MLS 입성 3년 차에 찾아온 우승 적기 "LAFC... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701951
 - 서브 461개·우승 반지 6개... 꽃사슴' 황연주, V리그 역사에 이름 새겼... (stnsports.co.kr) https://www.stnsports.co.kr/news/articleView.html?idxno=327164
@@ -68,9 +74,3 @@
 - '배수진' 왕옌청, 2027이 한화와 마지막 동행?... 맹활약 시 NPB 1군 유력... (maniareport.com) https://www.maniareport.com/view.php?ud=20270102005938999191b55a0d56_19
 - ' 이강인 과 악연' 맹활약 인정받았다…유럽 5대리그 올해의 팀 선정 (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010121425856931
 - "시멘트 바닥에서 배구했다! 말도 안 된다"… 182cm 미녀 국대 충격 고백... (xportsnews.com) https://www.xportsnews.com/article/2234482
-- 'LG 재계약 불가' ML 112승 투수, 美매체 "빅리그 커리어 끝난다"고?…웨... (sportschosun.com) https://www.sportschosun.com/baseball/2027-01-01/202701020100005010000216
-- “남친에게 새해 인사말 써줘, 손흥민 사진과 함께” (chosun.com) https://www.chosun.com/national/national_general/2027/01/03/KAP5M5RILRBJPHXQAQFW54KYCY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- K리그도 ‘외국인 감독 시대’ (chosun.com) https://www.chosun.com/sports/football/2027/01/02/3DJUWI2CWNABLBXORVP333FQW4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 하남시체육회, '2026 체육인의 날' 개최… 체육 발전 성과 공유 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2037552
-- 또 안세영 이 해냈다! '73승 2패' 완벽 시즌 덕분…배드민턴 사상 첫 300만... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010117430805705
-- 팬티만 입고 샤워장 닦으며 일군 7년, 한순간에 날린 '카르텔 꼬리표'..... (sportschosun.com) https://www.sportschosun.com/football/2027-01-02/202701020100005390000239

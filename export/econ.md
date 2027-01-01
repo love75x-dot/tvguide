@@ -1,20 +1,20 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2027-01-02 03:08 (한국 시간)
+갱신: 2027-01-02 04:08 (한국 시간)
 ## 지금 이슈
 1. **도로·교통·철도 호재** (언론사 12곳)
    - 충남, 올해 56개 기업서 71조원 투자 유치…삼성 아산 신규 라인 착공 https://www.ekn.kr/web/view.php?key=20270101025480012
    - 대구 평광동~백암삼거리 도로 개설 국비 확보 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754185&ref=A
    - 부산 울산 경주 잇는 ' 광역 교통망 확장' 기대 http://www.phmbc.co.kr/www/news/desk_news?idx=206187&mode=view
-2. **부동산 호재** (언론사 6곳)
+2. **부동산 호재** (언론사 5곳)
    - 트럼프 행정부 '민주당 의회' 출범 직전 골프장 재개발 승인 https://www.ytn.co.kr/_ln/0104_202701012222367771
    - 충남, 올해 56개 기업서 71조원 투자 유치…삼성 아산 신규 라인 착공 https://www.ekn.kr/web/view.php?key=20270101025480012
    - 트럼프, 민주당 의회 출범 직전 ‘워싱턴 개조’ 속도…골프장 재개발 ... https://biz.heraldcorp.com/article/10986111?ref=naver
 3. **정책브리핑** (언론사 1곳)
    - 이 대통령 "함께 도약하는 K-성장 시대로…이제 민생 역전의 시간" https://www.korea.kr/news/policyNewsView.do?newsId=148979163&call_from=naver_news
-4. **월급·생활 속 경제** (언론사 29곳)
+4. **월급·생활 속 경제** (언론사 30곳)
+   - '라디오 DJ 데뷔' 이엘, 월급 받고 차량 등록까지 "마음이 안정돼" https://www.mt.co.kr/entertainment/2027/01/02/2027010203300768902
+   - "37억 압구정 아파트 있는데 생활비 는 부족"…'자녀 Loan' 남의 일 아니... https://www.news1.kr/society/general-society/6405244
    - '라디오 DJ 데뷔' 이엘, 사원증에 월급 까지.."자신감 생겨" ('나혼산') http://www.osen.co.kr/article/G1112931309
-   - 정부, 2027년 물가 2.4% 전망…설 민생안정대책 1월 마련 https://www.gukjenews.com/news/articleView.html?idxno=3798880
-   - 보이지 않는 ‘세금’ 직장인 사회보험료 월급 의 10% 첫 돌파 https://www.chosun.com/national/labor/2027/01/02/W2LBQDRDYBGUNAAH7GP73WIAZ4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 5. **새해** (언론사 38곳)
    - [사진 한 잔] 새해를 맞이하는 법 https://www.joongang.co.kr/article/25492734
    - [더페어 돋보기] 금리 ·AI 수익화·신주도주·주주환원…2027년 새해 증시... https://www.thefairnews.co.kr/news/articleView.html?idxno=99445
@@ -45,6 +45,11 @@
 - 충남대·공주대 통합 ‘물 건너 갔나’…요건 미비 통합 신청 서 제출 (마감 2027-02-28) https://www.seoul.co.kr/news/society/2026/12/31/20261231500225?wlog_tag3=naver
 
 ## 최근 24시간 소식
+- '민주당 장악' 美 의회 3일 출범…트럼프 군사·관세 정책 제동 예고 (newsis.com) https://www.newsis.com/view/NISX20270102_0003932473
+- '라디오 DJ 데뷔' 이엘, 월급 받고 차량 등록까지 "마음이 안정돼" (mt.co.kr) https://www.mt.co.kr/entertainment/2027/01/02/2027010203300768902
+- 대설에 활동지원사 못 오면 계약 기관에 대체 요청 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=435344
+- [제언] 농업계 반발 속 되살아난 '새만금 블랙홀'… 이번엔 다른 길을 가... (farminsight.net) https://www.farminsight.net/news/articleView.html?idxno=17480
+- 북한 해커, 가상자산 9조 3,000억 원 털었다…국정원 “제재 우회 외화벌... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188373
 - '라디오 DJ 데뷔' 이엘, 사원증에 월급 까지.."자신감 생겨" ('나혼산') (osen.co.kr) http://www.osen.co.kr/article/G1112931309
 - 美 상반기 금리 세 차례 인상론…첫 고비는 8일 고용지표 (g-enews.com) https://www.g-enews.com/view.php?ud=2027010123265524939a1f309431_1
 - 中 위안화 환율 지수서 유로가 달러 제쳤다 (g-enews.com) https://www.g-enews.com/view.php?ud=2027010123394670959a1f309431_1
@@ -70,8 +75,3 @@
 - '여소야대' 美 새의회 모레 출범…민주 결전 태세, 공화 딜레마 (yna.co.kr) https://www.yna.co.kr/view/AKR20270102000800071?input=1195m
 - 보이지 않는 ‘세금’ 직장인 사회보험료 월급의 10% 첫 돌파 (chosun.com) https://www.chosun.com/national/labor/2027/01/02/W2LBQDRDYBGUNAAH7GP73WIAZ4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 - 존리의 일침…“10% 벌었다고 팔고 10% 잃었다고 손절? 그건 투자가 아니... (kbmaeil.com) https://www.kbmaeil.com/article/20270102500003
-- 11년 만에 가장 센 달러 (chosun.com) https://www.chosun.com/economy/money/2027/01/02/FX5QMAFTIFCCBHZFIVJ7JPCWGQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 이엘, 진짜 사원증 공개 " 월급 받고 주차 등록, 소속감 생겨 좋아" (sportschosun.com) https://www.sportschosun.com/entertainment/2027-01-02/202701020100005440000242
-- [패트롤] 광명시-군포시-시흥시-안양시-의왕시 (ekn.kr) https://www.ekn.kr/web/view.php?key=20270102022590474
-- [편집자 레터] 환난 중에도 꽃은 핀다 (chosun.com) https://www.chosun.com/culture-life/book/2027/01/02/NYDVHKN4WFC2ZJA3JQQPMKBALU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- 팬티만 입고 샤워장 닦으며 일군 7년, 한순간에 날린 '카르텔 꼬리표'..... (sportschosun.com) https://www.sportschosun.com/football/2027-01-02/202701020100005390000239

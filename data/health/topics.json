@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:08:41.690262+09:00",
+ "updated": "2027-01-02T04:08:42.407235+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -206,46 +206,6 @@
    ]
   },
   {
-   "name": "다이어트",
-   "kind": "운동·생활",
-   "count": 9,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "새해 다이어트, 의욕만 앞서면 '근육'까지 잃는다",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=103278",
-     "t": "2027-01-01T13:06:00+09:00",
-     "by": "k-health.com"
-    },
-    {
-     "title": "새해 다이어트 D-1… \"내일부터 참는다?\", 오히려 과식 유발할 수도",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72223",
-     "t": "2026-12-31T19:02:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "살 빼면 예뻐지는 거 아니야?…30대 이후 다이어트 때 챙겨야 할 영양소",
-     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612311108001&code=7",
-     "t": "2026-12-31T11:09:00+09:00",
-     "by": "lady.khan.co.kr"
-    },
-    {
-     "title": "다이어트 한약 '성분·배합 동일'…택배 재주문 될까",
-     "link": "https://www.consumuch.com/news/articleView.html?idxno=79735",
-     "t": "2026-12-31T09:48:00+09:00",
-     "by": "consumuch.com"
-    },
-    {
-     "title": "'14kg 감량' 한혜연, 형광 주황 패딩까지 소화하네··· 다이어트 효과 ...",
-     "link": "http://www.osen.co.kr/article/G1112930290",
-     "t": "2026-12-30T23:59:00+09:00",
-     "by": "osen.co.kr"
-    }
-   ]
-  },
-  {
    "name": "혈압",
    "kind": "질환·증상",
    "count": 9,
@@ -325,6 +285,46 @@
      "link": "https://www.joongang.co.kr/article/25492134",
      "t": "2026-12-30T17:09:00+09:00",
      "by": "joongang.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "다이어트",
+   "kind": "운동·생활",
+   "count": 8,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "새해 다이어트, 의욕만 앞서면 '근육'까지 잃는다",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=103278",
+     "t": "2027-01-01T13:06:00+09:00",
+     "by": "k-health.com"
+    },
+    {
+     "title": "새해 다이어트 D-1… \"내일부터 참는다?\", 오히려 과식 유발할 수도",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72223",
+     "t": "2026-12-31T19:02:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "살 빼면 예뻐지는 거 아니야?…30대 이후 다이어트 때 챙겨야 할 영양소",
+     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612311108001&code=7",
+     "t": "2026-12-31T11:09:00+09:00",
+     "by": "lady.khan.co.kr"
+    },
+    {
+     "title": "다이어트 한약 '성분·배합 동일'…택배 재주문 될까",
+     "link": "https://www.consumuch.com/news/articleView.html?idxno=79735",
+     "t": "2026-12-31T09:48:00+09:00",
+     "by": "consumuch.com"
+    },
+    {
+     "title": "'14kg 감량' 한혜연, 형광 주황 패딩까지 소화하네··· 다이어트 효과 ...",
+     "link": "http://www.osen.co.kr/article/G1112930290",
+     "t": "2026-12-30T23:59:00+09:00",
+     "by": "osen.co.kr"
     }
    ]
   },
@@ -825,20 +825,6 @@
    ]
   },
   {
-   "name": "두부",
-   "kind": "식품·제철",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "“칼로리 낮아 다이어트 때 딱 좋아”… 두부로 티라미수 만드는 법",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902903.html",
-     "t": "2026-12-30T04:01:00+09:00",
-     "by": "health.chosun.com"
-    }
-   ]
-  },
-  {
    "name": "땅콩",
    "kind": "식품·제철",
    "count": 1,
@@ -849,6 +835,20 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71994",
      "t": "2027-01-01T07:00:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "러닝",
+   "kind": "운동·생활",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "러닝 후 무릎 통증 지속된다면 원인 질환 찾아 치료해야",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=20261231143250175337600e7ec7_7",
+     "t": "2026-12-31T14:36:00+09:00",
+     "by": "thepowernews.co.kr"
     }
    ]
   }

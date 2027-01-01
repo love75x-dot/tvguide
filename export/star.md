@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2027-01-02 04:08 (한국 시간)
+갱신: 2027-01-02 05:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 고아라, 새해 첫날 '♥열애' 암시?…손 꼭 맞잡은 럽스타 공개 '술렁' (기사 1건) https://news.nate.com/view/20270101n14938
 - '치과의사♥' 전혜빈, 결혼 7년 만에 이혼·삼혼 사주 충격…"子와 단... (기사 2건) https://news.nate.com/view/20270101n14117
@@ -17,14 +17,15 @@
 - '박성광♥' 이솔이, 새해부터 몸매 망언…비현실적 개미허리 과시하며 "복... (기사 1건) https://news.nate.com/view/20270101n10612
 - 채림 前남편 가오쯔치, 15세 연하 여친에 공개 청혼…재혼 임박 [해외이슈] (기사 1건) https://news.nate.com/view/20270101n11135
 - 전현무, 새해부터 한턱 제대로 쐈다…사비로 스튜디오 의자 '싹' 교체 [나... (기사 2건) https://news.nate.com/view/20270101n15652
+- '연탄 피부' 황정음, 리프팅 시술로 되살아난 미모 근황…"옛날엔 많이 예... (기사 1건) https://news.nate.com/view/20270101n12155
 - [공식] 비, '미얀마 피 묻은 돈' 논란 적극 해명…"새해맞이 순수 민간 문... (기사 1건) https://news.nate.com/view/20270101n07141
 - 송혜교·공유도 도착 즉시 내리는데…차승원, 밴 머무는 배우에 일침 "현장... (기사 1건) https://news.nate.com/view/20270101n07182
 - "드레스 입고, 등에 문신까지 했는데" 김유정, 연말 시상 '상 퍼주기'에도 ... (기사 1건) https://news.nate.com/view/20270101n06393
-- "조은정♥사랑해" 소지섭, 데뷔 30년 만에 SBS 첫 대상…김부장은 8관왕 ... (기사 6건) https://news.nate.com/view/20270101n03448
 
 ## 최근 연예 기사
-- 악마판사 시즌2 아닌 ‘지옥에서 온 판사2’ 2027년 방송 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wY09NN0c3c2Fxb1oxZWJReWwyT2JfS2VMUE9UT2x6TEZ6amx6bEg0ekg1N2RSR1czUmVoN0gzdHJOX0NBcURXZTd1NA?oc=5
+- 이게 진짜 방영된다니… 2027년 공개되는 ‘미스터리 법의학’ 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFA2a2J5UXlPNjdKU0RqcnRCcE51SHo3Zy1qa1A5dERtV0pkZjVRTHdQbm9KT0ZEQkZZUHU4TmZYZ0NlY25DUW1nYk5KdzVZVzAtLW9sRXFn?oc=5
 - 결혼 앞둔 백진희, 아버지되는 윤선우… 겹경사 쏟아진 시상식 (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxPZGp0N2ZqYzRzcWxTbng5NU1nTThUS2dmSm9Zd2xiWkJBLUtaOFpIb3dWaFo5bDBXY2pEQTZPRHdrRHZpMVNPaDk2b0F4X0FQb0JoQWZYTHNiYlJyQXlUbWVBMWpNQVVURVA1VnJXdndKZzY1S0Nxbmo0LTJ6NFJMN0pON3BiTU41OEctMWRjSQ?oc=5
+- 악마판사 시즌2 아닌 ‘지옥에서 온 판사2’ 2027년 방송 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wY09NN0c3c2Fxb1oxZWJReWwyT2JfS2VMUE9UT2x6TEZ6amx6bEg0ekg1N2RSR1czUmVoN0gzdHJOX0NBcURXZTd1NA?oc=5
 - 벌써 12년째 열애 중…이정재·임세령, 새해도 함께 맞았다 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE5FcUtUWWdYZnF2ZF82ZjRyS2xzQ2FQRTdjcnpMZUhDMmNZdzBObWxQejZjZXFOZXFDcENSV2JHVEJJN0FDNlc2SVVacmVVcGpDZVpjVlpwNWZ0SmpLQmdoNFF6ZXVXWUhFU2lfRTF5MnBGQ1nSAXhBVV95cUxQa19IYjNSTDhzNi1aenFJbXlhblBGREpXRC1MX19kUkR0ajAyQk9vbkhzOHhwSkg2YWZYWmF2alh3UEpVTHFhMGoteTMxM0VlTE1tSnNhbHJGRUYweS1hVUxzRnFnSnJubFNxblUwSUlLLW8xVWNNczY?oc=5
 - 고아라, 바르셀로나 여행 사진 공개…손 맞잡은 사진에 관심 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTFBKTVhLOFBjcDVXSzBZUzQxcjVRY1QwQ0ZBNW9rRzJiMkhEdXN6NFAwR21Ddm9Qb1drMHVSY0hTMjlpdjJfRW9ZdzZLSUhWOE8zV2prQkFtdzZHX2hpaTVDUFJQUnp1NEp4SUxJRg?oc=5
 - "배우로서 부끄럽다"…아이유·변우석 동반불참 '대군부인', 시청률 1위에도 고개숙인 사과 (조선일보) https://news.google.com/rss/articles/CBMilAFBVV95cUxOakhXN1FTN18tTTh1bkxuZnNuVzUzNDNib2ZpRHg1ekg3UmRIcGVCa1Z0ckhUeWllLXF5dnFpN1hKcXUzWEt3TDVpcXVhTmdGU3A2akhncUlNMi1nSzlYODRIRWpUUm5ZYjB1bDh0aVd5Si1PWURWZWdrS3M4cjlkU2s4TEJXMWZseUhaN1Y4YlcwTWdS?oc=5
@@ -40,6 +41,7 @@
 - ‘사랑비’ 윤아 "나는 부자집 딸 역할 할 수 없나…" (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RRmx2SU4wX1ZfWU1kTHFKNGk4b3luY1JKbGY3UmRnUHBwQnBuWWxpTEpOTGtHUVZkNWktcFVvNHJyMXdZZHFlc2RQTWtXM2wxaVBkNA?oc=5
 - 대만 현지 예능 프로그램에 나와 한국서 받은 레이저 시술 사연을 공개한 배우 양천희. 사진=TVBS 캡처 (전자신문) https://news.google.com/rss/articles/CBMilghBVV95cUxOOFcwRzhaaElIT1F0Wk5ISXNsTFhVaHIzZ1UzVUdySVQ0cTNUbE9oNGxPbnNyUGV1UDVsdnZEVjFINnNKNXFib2RoTk5za0VvTE5QUmVVSmtpTUdaWFMxVURaOWhqSndybWRwTkhDV3dhbDByRWVkUHhlMHZRZnBQSGgxeXVFM0h4NXBNMVVMNUh4LVd2NEQwUHp4ZEZfaEpEVm83bC12QjVXRmpFcHJLc213azRZcURzM1Rkc0VHcVV0RGJ4alBpX2V0MVJ4ZUhoX0J4UGhJU3BLVnJrVUY3bFVtMGNGcFMwa0FmT1lWbzk2TzRzNkJneldPZ1o2dm1FbkZGckhrdTA2cnRUaVE1OFFyWWUtYV9vc0tpMy1RREZoY19VMm1ZUENicV9PR3ZUR2Vzc2YtdTBFcHQwZTdULUlqSDltMFlvMkxCblFBSEFMU0dZU1V2NTV5S21COXFWRi1JUTRpb3U4TFV0ZTZLWXVCdU52dkNvNVQ4YndPc21LRlZyZjBWNmRwbnBxbDhwTWd1S3FLZDF3VmRaa3BhNXdJanlNVUdRM2Z1ZjRRNEhENTg1cGtXYWV0OF81ZThISzFPTF9qT3VRQnlOSVpuV1NsNmxOUndUd3JmaExVUHdWWDAzcmZoNW02Y0RtMUROdUVZRzRGSWlIWWZUeFllV1RUMkF3NzMteDNqYzZCbHRwY05wWjNuSEhCVENpb1dnTXVBNUZPcHlIVGM0M0RSMGVxa3g0RVFac0hVZDhCQmwzOUNkaFUxX2FpWWYtdW8ydFZjM1JSbEtZVW1qX2JxZ1BMdXRJYnNPbVI5b1JraEpjMFpDNnAzdlNyN0ZtaURNclNSa3BydlFXbWttQl9Iazg0UFBwSEdLX0xjWlhMQ210NlJrVmJVS1ZDM1pLcE55OWFFdDlPTmdxQXZxX0tWWk5TSWZ2MTlhdlZHb2pUUWIzVzNKYlBLcW0xYWEyUFVXYTBtTjNlQmc1ZU1PSWV6SlBWR1ZCeU1yMC05RGFzOXJ6SHdRN0dYbnRKNF9rbGN3RUtTZ2ZEUzBnVm1FeDZsSEFiN2hFZE9MaXZCS0tSZEpQcUlCZHZsTENlTnhKVGdsY3pZaHp6bUFldjA0NWlYWE42ME9zaDFfU2Rwcnl0QzJ6Z0tjRmx5V25wZWVqbzJfNF9RR3dHZjVNWEVTMmFHLWlpX0RiNHN1QV9sQlVIQkJMRjdXZjBrXzY1QkN5QWpacExSbUs0NnZQNnlsUmRPT1JyZzNtRzVpRDhDTmdYbEZfVnRiVFN3M1BDQjNmR01KcERNNnBhdG9SNVZHVUE1ZzU1NnRrOTVWOUVXdnlRZGNIVVY2ZlN0Z0dYNlZpUXJnLTdVSExtbF8wLTcxc29IZXZqWENwUQ?oc=5
 - 고아라, 새해 첫날 남성 손 잡고 `하트`…`3세 연하` BTS 슈가 열애설 재점화 (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sb1gyWGQ1M095aW1DSHlIZUpzQmhKTlR4SmtRdDJSRmVDaVRheXNHNVNhdFJXVERlZ25jaktESzBpV0tJMExvMlJ2ZHI1U2Y5RjJkVFcwbDR6OWFvYUZ4dA?oc=5
+- 이민호 김지원 상속자들 재회…“유라헬 더 예뻐졌네?” (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1PYlhWMkxrOVdPVmh0NGFxOXFLUzVvcXJCallEa2pjSzhfaWlraU1zQ3FUNFVGRzJiRFc1WDMzVEw4ZDFhRWRwX0U2dw?oc=5
 - “제우스 리스크는 그 친구 몫” 권해효, 전국환에게 박해진 이용하려는 은밀한 속내 공개↘ (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYUVIRHhqRTY3cXE4OFVTNlJNMnFEZ0tSVml1aENSWjVud25VQklOb29ZUDVNU3RCa1ktTXdyNzVZVmF4RWJEQUR4c2gwRmNaRVBBdzNYM2haNHI5NXF1TUI5emlzbk9tcm9LSXlfeVlROXUzMXphN201d3ByMFBkWkRUUF9STngt?oc=5
 - 고아라, 새해 첫날 ‘열애 암시’…손 꼭 맞잡은 럽스타에 하트까지 (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sQkdPbnRhcjI1ZG4zcC15V3lsNnZjR0ZEcnNzU2JmeFIyOFB6MFFGcjJpdFNCdy00dDF1ZjZmeDZLYmdzSWxRYjB4TUhodDUzY3NsaEhUcms?oc=5
 - '나혼산' 이엘, 냉털 우동으로 0.5 배속 저녁식사...여유로운 하루 마무리 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCd2J0T3hEV25BeHFZRk9mQldVVW96T2Z2cjJEUEU2UXVXR0psMGZoeE12QW16MHZzQ3FxaFJoYmdjcGZkRGxtQ2JaNGdYXzc1ZWM2SklBLUJlRVJMcDRxY3hxcFRUQQ?oc=5
@@ -51,5 +53,3 @@
 - '대상+올해 예능상' 김연경과 원더독스, '제8구단' 창단 꿈으로 이어질까 (머니투데이) https://news.google.com/rss/articles/CBMiakFVX3lxTE5jOWZzbXlUZGRLczBFN3RqMUt3M0h3YU1CVGRmenp1blZPeXc0Wnc5Wjh0ODl3UmlHREJwTEZPMWppOEpub0k4cTMzT0xBSk1mcFIxN3JTbWF2Z0V5M1RFRU1tQmFxbDR3X3fSAW9BVV95cUxOUFBnV1FzZUlrVng2OUFGd1B1U3RRaC16dEIwLXBvMDlJVF9lRlZFLWp5dFVCaE13Q3B6ckxPZUxtVzZGcWJucElaN1JCUmsxQ1hhOEYxZ1RKVFlFUmkzbE5ubkNvbjhrWVlsM1VIUXc?oc=5
 - 오의식, '뜨거운 안녕'서 또 빛난 생활 연기…유쾌함 속 뭉클한 진심 (케이트렌디뉴스) https://news.google.com/rss/articles/CBMicEFVX3lxTE03QThNbGc3MWFpZUt3UGxzVzh1RlRpM0FfRXA2WTVUQ3ExcWcwOF9LdTFwMHotSURXclFfOGNKdGdodWx5dExMUVdNV3VGRE90OGJnX25wSmp5ZTBXWndrS215eDZURExOaFhfZFRyNnE?oc=5
 - 춘길, '천년을 빌려준다면' 선곡해 애절한 노래...짙은 감성 보이스 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE53bkhEUG90OU03X0JjaUx2dHM0amZFam83WXU2c0k1OGhNNnN1Rno0NGhUUFRjcnVXT01mYTVrUVprMjFJeDVPVlZyZzNpY3VGUDJaS2RhV092N3liNTc2QWJFckZ6UQ?oc=5
-- 김우빈, 새해 첫날부터 따뜻한 선행 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTE5wVmljRGwxOGJMek1sbjFYRjRqMTBqdVB3UEJQOGxwcldaQ1BSM0hXNm1Fa2tsbV81VHlERkk0ZE5pLVNxU2N5eU91ZWI2YUJUWUduQnQ4bjdxam5LRi1yOHFoVmxEb2ZaSU1QNGZYU3JJNzhl?oc=5
-- 윤태화, '청춘의 꿈'으로 무대...명랑한 음색으로 관객들 사로잡아 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBCNW5iT3NuNnJVRVVBWU1fQ3d6MkNzR3lBOEQwa0x5dDVmckZSSVlyeWh3V3FBRk93d0J0TjZaMm9rd09YZ012clpsSkhpYzZQQXU2Y2RHWm1IYklNWnpVeE5yT3Bwdw?oc=5

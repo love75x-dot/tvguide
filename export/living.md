@@ -1,7 +1,7 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2027-01-02 04:08 (한국 시간)
+갱신: 2027-01-02 05:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 36건) · 많이 다룬 방향: 주의, 방법, 절약
+- **난방** (계절 살림, 기사 35건) · 많이 다룬 방향: 주의, 방법, 절약
 - **전기요금** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약, 주의
 - **김장** (계절 살림, 기사 20건)
 - **페인트** (인테리어·가구, 기사 12건)
@@ -34,6 +34,8 @@
 - 할인행사: 십일절, 블프, 넾다세일
 
 ## 최근 리빙 소식
+- 한파에 세탁 기 결빙 막으려면?..."호스 물 빼고 탈수 돌리고" (ytn.co.kr) https://www.ytn.co.kr/_ln/0102_202701020459057449
+- 세탁 뒤 유연제가 남았다면”…세제함 캡 막힘부터 확인 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=435380
 - 정부, 10년넘게 동결된 수도 요금 인상 검토 (donga.com) https://www.donga.com/news/Society/article/all/20270101/135304394/2
 - [위키 꿀팁 ] 버리려던 '페트병'을 잘라 보세요…칫솔·면도기 밑으로 물... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188355
 - 이엘, 인왕산 자락 고급 인테리어 집 공개... "고양이 밥그릇 매일 소독... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1762376
@@ -52,5 +54,3 @@
 - 쪽방촌 혹한기 상담에서 난방 기와 환기를 함께 보는 까닭 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=435103
 - 계파 초월한 원칙주의자, 독자행보 고집하는 이유는 (hankyung.com) https://www.hankyung.com/article/2027010152491
 - 10년째 동결된 수도 요금 … 정부, 인상카드 '만지작' (mk.co.kr) https://www.mk.co.kr/article/12247802
-- [위키꿀팁] 버리려던 '수건'을 접어 깔아 보세요…바닥 보호용으로 쓸 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188301
-- 양천구, '2027 달라지는 양천생활' 52선 공개 (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=326576

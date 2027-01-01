@@ -1,23 +1,29 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-01 11:10 (한국 시간)
+갱신: 2027-01-01 12:11 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 47건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
-- **독감** (질환·증상, 기사 30건) · 많이 다룬 방향: 효능, 부작용
-- **당뇨** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
+- **독감** (질환·증상, 기사 25건) · 많이 다룬 방향: 효능, 부작용
 - **콜레스테롤** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
+- **당뇨** (질환·증상, 기사 16건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
 - **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법
 - **수면** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법
-- **고혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 먹는 법, 부작용
 - **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 효능
-- **요가** (운동·생활, 기사 10건) · 많이 다룬 방향: 에 좋은
 - **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법, 부작용
+- **고혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 먹는 법, 부작용
 - **대장암** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
+- **요가** (운동·생활, 기사 8건) · 많이 다룬 방향: 에 좋은
 - **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법
 - **유산균** (영양제, 기사 7건)
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **우울증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- "떡 절반 줄이고 '이것' 듬뿍 넣으세요"…새해 떡국 혈당·나트륨 폭탄 ... (fnnews.com) https://www.fnnews.com/news/202701011012062499
+- 학생 건강검진, 3월부터 원하는 병원서 받는다 (hani.co.kr) https://www.hani.co.kr/arti/society/schooling/1294649.html
+- 세계 인구 100억 시대 코앞…"식량· 건강 해법, 한국 수산물서 찾자" (mt.co.kr) https://www.mt.co.kr/thebio/2027/01/01/2027010110325166573
+- 신년 계획 첫 순위 건강 위한 체중 감량…의욕 앞서면 근육 녹는다 (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60663
+- 임신 중 RSV 백신 접종…아기 중증 입원 예방 효과 78.5% (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103272
+- 암 환자 가족 검사했더니…절반서 ‘암 위험 유전자’ 발견 (seoul.co.kr) https://www.seoul.co.kr/news/society/2027/01/01/20270101500065?wlog_tag3=naver
 - “이 얼굴이 64세?” 서정희, 62세에 배운 ‘이 운동’에 푹…얼마나 좋... (kormedi.com) https://kormedi.com/?p=2934531
 - "70대 체력은 60대에 준비"… '심폐 체력' 끌어올리는 러닝머신 운동 법... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72140
 - 1월 1일 새해 첫날 먹으면 ‘복 달아나는’ 음식 8가지 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187752
@@ -42,9 +48,3 @@
 - "위고비보다 마운자로?"... 질병 예방 효과에 '가성비'까지 따져보니 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72136
 - 새해에는 새 운동 ① 발레핏 (woman.chosun.com) http://woman.chosun.com/news/articleView.html?idxno=127060
 - 운동 의 결과만큼 중요한 과정…2027년 피티니스 주요 트렌드 '오토텔릭... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123015590214652
-- 운동 의 결과만큼 중요한 과정…2027년 피트니스 주요 트렌드 '오토텔릭... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123015590214652
-- 새해 떡국 먹는 이유…떡국 먹는 날 의미는 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202701010057
-- 식물성 식단, 가공 수준보다 식품 구성 살펴야 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434820
-- 유세윤도 “암으로 갈 뻔, 최근에 제거했다”…50대 남성 암 발생 1위 ‘... (sedaily.com) https://www.sedaily.com/article/20133361?ref=naver
-- 단백질 높은 견과류 7가지... "땅콩 대신 뭘 먹을까?" (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71994
-- 교원 빨간펜, 온 가족 위한 영양 쉐이크 '에브리 채움' 선봬 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=157070

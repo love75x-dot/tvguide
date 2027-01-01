@@ -1,11 +1,11 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2027-01-02 06:08 (한국 시간)
+갱신: 2027-01-02 07:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 35건) · 많이 다룬 방향: 주의, 방법, 절약
 - **전기요금** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약, 주의
 - **김장** (계절 살림, 기사 20건)
 - **페인트** (인테리어·가구, 기사 12건)
-- **관리비** (생활비·절약, 기사 10건) · 많이 다룬 방향: 방법, 절약
+- **관리비** (생활비·절약, 기사 9건) · 많이 다룬 방향: 방법
 - **동파** (계절 살림, 기사 7건) · 많이 다룬 방향: 방법
 - **정리** (정리·수납, 기사 6건) · 많이 다룬 방향: 절약, 방법
 - **절약** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 방법
@@ -34,6 +34,10 @@
 - 할인행사: 십일절, 블프, 넾다세일
 
 ## 최근 리빙 소식
+- 울란바토르 게르촌 난방 전환, 전력망 제약도 변수 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=435443
+- '나 혼자 산다' 이엘, 인왕산 집에서 로봇 청소기 애정 각별 (mediafine.co.kr) https://www.mediafine.co.kr/news/articleView.html?idxno=97849
+- AI가 알아서 집안일 척척…삼성·LG전자가 그리는 AI홈은?[CES 프리뷰③] (newsis.com) https://www.newsis.com/view/NISX20261231_0003931405
+- 주방 가위 손잡이 안쪽에 난 '톱니'... 용도가 뭔지 아는 사람 많지 않습... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188078
 - 이마트·홈플러스·롯데마트·코스트코 휴무일, 1월 2일(토) 대형마트 영... (lecturernews.com) https://www.lecturernews.com/news/articleView.html?idxno=216205
 - 한파에 세탁 기 결빙 막으려면?..."호스 물 빼고 탈수 돌리고" (ytn.co.kr) https://www.ytn.co.kr/_ln/0102_202701020459057449
 - 세탁 뒤 유연제가 남았다면”…세제함 캡 막힘부터 확인 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=435380
@@ -50,7 +54,3 @@
 - [신년특집] 경북도, AI로 행정을 바꾸고 산업·민생의 새 활로 찾는다 (kbsm.net) https://www.kbsm.net/news/view.php?idx=548339
 - 홈플러스 울산 2곳도 10일부터 잠정 폐쇄 (usmbc.co.kr) https://www.usmbc.co.kr/NewsArticle/882244
 - 생산비용 상승에 ‘수도 요금 인상’ 만지작…10년 동결 끝나나 (donga.com) https://www.donga.com/news/Society/article/all/20270101/135303573/1
-- [위키꿀팁] 버리려던 '종이 완충재'를 접어 보세요…문 선반의 병이 안... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188307
-- “유독 세균 많이 나오는 곳” 냉장고 청소 때 놓치면 안 돼 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002065.html
-- 쪽방촌 혹한기 상담에서 난방 기와 환기를 함께 보는 까닭 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=435103
-- 계파 초월한 원칙주의자, 독자행보 고집하는 이유는 (hankyung.com) https://www.hankyung.com/article/2027010152491

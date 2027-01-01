@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:08:27.976977+09:00",
+ "updated": "2027-01-02T07:08:35.576355+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -128,11 +128,17 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 13,
+   "count": 14,
    "angles": [
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "주먹밥에 참치·햄 대신 넣으세요… 단백질·식이섬유 더합니다",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101646.html",
+     "t": "2027-01-02T07:01:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "건강 한 60㎏ 노인 하루 60~72g… 겨울철 최소 두 끼는 '단백질 반찬' 올려...",
      "link": "https://www.newsis.com/view/NISX20261231_0003930904",
@@ -156,12 +162,6 @@
      "link": "https://www.hankookilbo.com/news/article/A2026123114190003493?did=NA",
      "t": "2026-12-31T15:21:00+09:00",
      "by": "hankookilbo.com"
-    },
-    {
-     "title": "'육류,비만 원인 아니다'...'탄수화물·단백질·지방' 균형 식단은?",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=13&nid=337282",
-     "t": "2026-12-31T10:30:00+09:00",
-     "by": "yakup.com"
     }
    ]
   },
@@ -368,44 +368,6 @@
    ]
   },
   {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 7,
-   "angles": [],
-   "items": [
-    {
-     "title": "유산균은 입안서 톡톡, 홍삼은 짜 먹고…아이들 입맛 잡기 경쟁",
-     "link": "https://www.segye.com/newsView/20270102500623?OutUrl=naver",
-     "t": "2027-01-02T06:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "퍼플랩스헬스케어, 초록우산에 2200만원 상당 유산균 기부",
-     "link": "https://www.fnnews.com/news/202612310932109803",
-     "t": "2026-12-31T09:40:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "hy, 특허 유산균 HY7714가 화장품 원료로…'아이오셀'에 피부 건강 의 비...",
-     "link": "https://www.hankyung.com/article/2026123003961",
-     "t": "2026-12-30T16:44:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "퓨어바이탈랩, 초록우산에 1000만 원 상당 유산균 후원",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026123014461278065",
-     "t": "2026-12-30T14:52:00+09:00",
-     "by": "busan.com"
-    },
-    {
-     "title": "아기 유산균 브랜드 포베라, 한국유통대상 온라인 부문 수상",
-     "link": "https://www.livesnews.com/news/article.html?no=67624",
-     "t": "2026-12-30T11:56:00+09:00",
-     "by": "livesnews.com"
-    }
-   ]
-  },
-  {
    "name": "감기",
    "kind": "질환·증상",
    "count": 6,
@@ -440,6 +402,44 @@
      "link": "https://www.thepowernews.co.kr/view.php?ud=2026122917084411456cf2d78c68_7",
      "t": "2026-12-30T10:02:00+09:00",
      "by": "thepowernews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 6,
+   "angles": [],
+   "items": [
+    {
+     "title": "유산균은 입안서 톡톡, 홍삼은 짜 먹고…아이들 입맛 잡기 경쟁",
+     "link": "https://www.segye.com/newsView/20270102500623?OutUrl=naver",
+     "t": "2027-01-02T06:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "퍼플랩스헬스케어, 초록우산에 2200만원 상당 유산균 기부",
+     "link": "https://www.fnnews.com/news/202612310932109803",
+     "t": "2026-12-31T09:40:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "hy, 특허 유산균 HY7714가 화장품 원료로…'아이오셀'에 피부 건강 의 비...",
+     "link": "https://www.hankyung.com/article/2026123003961",
+     "t": "2026-12-30T16:44:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "퓨어바이탈랩, 초록우산에 1000만 원 상당 유산균 후원",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026123014461278065",
+     "t": "2026-12-30T14:52:00+09:00",
+     "by": "busan.com"
+    },
+    {
+     "title": "아기 유산균 브랜드 포베라, 한국유통대상 온라인 부문 수상",
+     "link": "https://www.livesnews.com/news/article.html?no=67624",
+     "t": "2026-12-30T11:56:00+09:00",
+     "by": "livesnews.com"
     }
    ]
   },
@@ -560,35 +560,6 @@
    ]
   },
   {
-   "name": "골다공증",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용",
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "골다공증, 골밀도보다 골절 예방이 우선",
-     "link": "https://sports.khan.co.kr/article/202701020526003?pt=nv",
-     "t": "2027-01-02T05:27:00+09:00",
-     "by": "sports.khan.co.kr"
-    },
-    {
-     "title": "골절 위험 큰 '골다공증', 겨울철 낙상에 더 주의해야",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=146152",
-     "t": "2026-12-30T12:52:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "\"골다공증 위험 가른 요소는?\"... 초경 늦고 폐경 빠른 여성, 골다공증 ...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72130",
-     "t": "2026-12-30T07:00:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
    "name": "칼슘",
    "kind": "영양제",
    "count": 3,
@@ -697,6 +668,29 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71994",
      "t": "2027-01-01T07:00:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "골다공증",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "골다공증, 골밀도보다 골절 예방이 우선",
+     "link": "https://sports.khan.co.kr/article/202701020526003?pt=nv",
+     "t": "2027-01-02T05:27:00+09:00",
+     "by": "sports.khan.co.kr"
+    },
+    {
+     "title": "골절 위험 큰 '골다공증', 겨울철 낙상에 더 주의해야",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=146152",
+     "t": "2026-12-30T12:52:00+09:00",
+     "by": "medisobizanews.com"
     }
    ]
   },

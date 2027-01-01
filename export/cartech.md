@@ -1,30 +1,30 @@
 # 오늘의 글감 · 카테크
-갱신: 2027-01-01 12:11 (한국 시간)
+갱신: 2027-01-01 12:43 (한국 시간)
 ## 지금 자동차 이슈
 1. **트럼프** (언론사 59곳)
+   - 캐나다에 35% 車 관세 꺼내든 트럼프…한국에도 "막대한 흑자" https://www.sisajournal.com/news/articleView.html?idxno=399433
    - 트럼프, 캐나다차 관세 25→35%…부품까지 겨눴다 http://www.joseilbo.com/news/news_read.php?uid=582974&class=1&grp=
    - 대미 흑자 1444억달러…“등쳐먹는다” 캐나다 때린 트럼프, 한국도 거... https://www.hani.co.kr/arti/economy/marketing/1294652.html
-   - 트럼프, 캐나다산 車엔 35%·美 공장 신·증설 땐 일부 수입차 10%… 관세... https://www.seoul.co.kr/news/economy/car/2027/01/01/20270101500081?wlog_tag3=naver
-2. **반도체** (언론사 32곳)
+2. **반도체** (언론사 33곳)
+   - 반도체 업고 '수출 1조달러 클럽' 가입한 한국…쏠림 넘은 체질 개선 과... https://www.jnilbo.com/news/articleView.html?idxno=90000102092
+   - [신년사] 김성진 전력거래소 이사장 "전남광주, 반도체 등 미래산업도시... https://news.tf.co.kr/read/national/2407960.htm
+   - 반도체 날개 달고 수출 '세계 4위'…올해도 고공행진할까 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202701010026&t=NN
+3. **수출** (언론사 32곳)
+   - 반도체 업고 '수출 1조달러 클럽' 가입한 한국…쏠림 넘은 체질 개선 과... https://www.jnilbo.com/news/articleView.html?idxno=90000102092
    - 반도체 날개 달고 수출 '세계 4위'…올해도 고공행진할까 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202701010026&t=NN
    - 작년 수출 1조2천억달러…반도체 날개 단 韓경제, 세계 4위 수출 강국 눈... https://news.ifm.kr/news/articleView.html?idxno=488931
-   - 지난해 수출 1조1931억달러 역대 최대…반도체 208% 급증 https://www.thepowernews.co.kr/view.php?ud=202701011206203331de3f0aa1be_7
-3. **수출** (언론사 31곳)
-   - 반도체 날개 달고 수출 '세계 4위'…올해도 고공행진할까 http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202701010026&t=NN
-   - 작년 수출 1조2천억달러…반도체 날개 단 韓경제, 세계 4위 수출 강국 눈... https://news.ifm.kr/news/articleView.html?idxno=488931
-   - 지난해 수출 1조1931억달러 역대 최대…반도체 208% 급증 https://www.thepowernews.co.kr/view.php?ud=202701011206203331de3f0aa1be_7
-4. **새해** (언론사 26곳)
+4. **새해** (언론사 27곳)
+   - 새해 대한민국 경제 불확실성 고조...진정한 경제대국 진입 시험대 https://sateconomy.co.kr/news/view/1065583712347753
    - 새해 한국 경제에 바란다 http://www.ifs.or.kr/bbs/board.php?bo_table=News&wr_id=56171
    - 2027년 수출도 반도체가 이끌까…새해 업종별 온도차·변수 주목 https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437371
-   - 르노코리아 , 새해 그랑 콜레오스·필랑트 특별할부 제공 https://www.etnews.com/20270101000069
-5. **주택공급 전격전** (언론사 13곳)
+5. **최대호 안양시장** (언론사 13곳)
+   - 최대호 안양시장 “도시의 가능성을 현실로…‘계왕개래’ 자세로 대도... https://www.kyeonggi.com/article/20270101580059
+   - [신년사]최대호 안양시장 "도시의 가능성을 현실로"…AI·철도·첨단산업... https://www.tournews21.com/news/articleView.html?idxno=151526
+   - “도시의 가능성을 현실로”… 최대호 안양시장, ‘애니웨이 안양’ 선... https://www.sedaily.com/article/20133400?ref=naver
+6. **주택공급 전격전** (언론사 13곳)
    - [신년사] 홍지선 국토부 장관 “올해 주택공급 전격전…공공·민간 역량... https://www.g-enews.com/view.php?ud=2027010111354154792aa6f4cdad_1
    - 홍지선 장관, 공공·민간 주택공급 전격전…공적주택 21만8000가구 https://www.gukjenews.com/news/articleView.html?idxno=3798516
    - 홍지선 국토장관 "주택공급 전격전‥공공·민간 역량 총동원" https://imnews.imbc.com/news/2027/econo/article/10004647_36932.html
-6. **홍지선** (언론사 24곳)
-   - [신년사] 홍지선 국토부 장관 “올해 주택공급 전격전…공공·민간 역량... https://www.g-enews.com/view.php?ud=2027010111354154792aa6f4cdad_1
-   - 공공·민간 역량 총동원하겠다…홍지선 국토장관 새해 “주택공급 전격... https://www.kmib.co.kr/article/20270101500162
-   - 홍지선 국토부 장관 "국민이 체감하는 민생 역전 이루겠다" https://news.bbsi.co.kr/news/articleView.html?idxno=4128181
 
 ## 지금 화제인 차
 - **그랜저** 기사 7건 · 중고차 시세, 판매 1위
@@ -58,32 +58,40 @@
    - "보조금·인센티브로 배달 오토바이 전기로 바꾼다" 배달의민족, 기후부... https://www.catchnews.kr/news/articleView.html?idxno=132244
 
 ## 지금 IT 이슈
-1. **보안** (언론사 42곳)
+1. **보안** (언론사 44곳)
+   - 서울대 또 개인정보 유출 …대학가 보안 비상 http://news.ebs.co.kr/ebsnews/allView/60806034/N
+   - 서울대 구글 메일 유출 … 해킹 사고 발생 후 한 달여 만에 또 보안 사고 https://www.mediafine.co.kr/news/articleView.html?idxno=97822
    - 서울대 이메일 개인정보 또 유출 …대학가 보안 위협 확산 https://www.sentv.co.kr/article/view/sentv202701010020
-   - 삼진제약도 해킹 피해…대웅·한미·녹십자 등 제약업계 보안 비상 https://www.mdtoday.co.kr/news/articleView.html?idxno=634503
-   - AI시대 핵심 화두 '보안'…삼성SDS부터 안랩까지 새 시장 열린다 https://www.peoplewatch.co.kr/article/view/ppw202612290010
-2. **개인정보 유출** (언론사 21곳)
+2. **개인정보 유출** (언론사 22곳)
+   - 서울대 또 개인정보 유출 …대학가 보안 비상 http://news.ebs.co.kr/ebsnews/allView/60806034/N
    - 서울대 구글메일 개인정보 유출 …도서관 해킹 한 달여 만 https://www.fnnews.com/news/202701011131324334
    - 서울대 구글 메일 이용자 개인정보 유출 ... 대학가 해킹 '비상' https://www.getnews.co.kr/news/articleView.html?idxno=892681
-   - 소노인터내셔널 개인정보 유출 …고객 이름·호텔 투숙 기록·차량번호 ... https://www.dailysecu.com/news/articleView.html?idxno=210649
-3. **해킹** (언론사 37곳)
+3. **해킹** (언론사 38곳)
+   - 서울대 구글 메일 유출 … 해킹 사고 발생 후 한 달여 만에 또 보안 사고 https://www.mediafine.co.kr/news/articleView.html?idxno=97822
    - 서울대 구글메일 개인정보 유출 …도서관 해킹 한 달여 만 https://www.fnnews.com/news/202701011131324334
    - 서울대 구글 메일 이용자 개인정보 유출 ... 대학가 해킹 '비상' https://www.getnews.co.kr/news/articleView.html?idxno=892681
-   - 서울대 이번엔 이메일 정보 유출 …대학가 잇단 해킹 비상(종합) https://www.seoul.co.kr/news/society/2027/01/01/20270101500077?wlog_tag3=naver
 4. **새해** (언론사 27곳)
    - [신년사] 박종복 은행연합회장, 새해 화두로 '신뢰·미래·혁신' 제시...... https://www.thepublic.kr/news/articleView.html?idxno=334028
    - [써보고서] 덕담부터 모닝콜까지…'모두의 AI '와 맞은 새해 첫날 https://zdnet.co.kr/view/?no=20270101101404
    - 급여·계좌번호까지 털렸다…새해에도 식품·외식업계 '보안 비상' https://www.etnews.com/20270101000050
-5. **반도체** (언론사 24곳)
+5. **반도체** (언론사 25곳)
+   - 美 반도체 규제에 中 보복 카드?…삼전·닉스 '초긴장' http://www.newsfc.co.kr/news/articleView.html?idxno=83572
    - [새해 다시 뛰는 IT] 귀해진 반도체, 비싸진 완제품 http://www.newsdream.kr/news/articleView.html?idxno=125422
    - 노태문 삼성전자 사장, KEA 신임 회장 취임…"가전·모바일· 반도체 에 A... https://www.joongangenews.com/news/articleView.html?idxno=574628
-   - 수출 1조 달러 절반이 반도체 …메모리값 꺾이는데 '다음 먹거리'는 https://www.news1.kr/economy/trend/6405267
 6. **시대** (언론사 14곳)
    - 수출 1조달러 시대 열었지만…증가분 75% 반도체 에 쏠렸다 http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005996581
    - 반세기 키워온 한국 제조업, AI 만나 수출 1조 달러 시대 열었다 https://bizhankook.com/articles/korean-manufacturing-ai-exports-1-trillion.html
    - [2027 산업 기상도] 토큰증권 원년·모험자본 20% 시대…증권사, 수익원... https://www.goodkyung.com/news/articleView.html?idxno=295018
 
 ## 최근 자동차·오토바이 소식
+- 남아공·르완다, 26년 만에 미국 '무 관세 특혜' 종료…다른 아프리카국... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856733
+- 반도체 업고 '수출 1조달러 클럽' 가입한 한국…쏠림 넘은 체질 개선 과... (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000102092
+- [초점] 무역 흑자 4000억 달러ⵈ 웃지 못하는 이유 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089615
+- 전기차 세제 혜택 확 줄어든다…하이브리드는 '0원' (view.asiae.co.kr) https://view.asiae.co.kr/article/2027010112301609103
+- 새해 대한민국 경제 불확실성 고조...진정한 경제대국 진입 시험대 (sateconomy.co.kr) https://sateconomy.co.kr/news/view/1065583712347753
+- [신년사] 김성진 전력거래소 이사장 "전남광주, 반도체 등 미래산업도시... (tf.co.kr) https://news.tf.co.kr/read/national/2407960.htm
+- 캐나다에 35% 車 관세 꺼내든 트럼프…한국에도 "막대한 흑자" (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=399433
+- 최대호 안양시장 “도시의 가능성을 현실로…‘계왕개래’ 자세로 대도... (kyeonggi.com) https://www.kyeonggi.com/article/20270101580059
 - [신년사]최대호 안양시장 "도시의 가능성을 현실로"…AI·철도·첨단산업... (tournews21.com) https://www.tournews21.com/news/articleView.html?idxno=151526
 - 반도체 날개 달고 수출 '세계 4위'…올해도 고공행진할까 (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202701010026&t=NN
 - 작년 수출 1조2천억달러…반도체 날개 단 韓경제, 세계 4위 수출 강국 눈... (ifm.kr) https://news.ifm.kr/news/articleView.html?idxno=488931
@@ -93,19 +101,19 @@
 - 트럼프, 캐나다차 관세 25→35%…부품까지 겨눴다 (joseilbo.com) http://www.joseilbo.com/news/news_read.php?uid=582974&class=1&grp=
 - 지난해 수출 1조1931억달러 역대 최대…반도체 208% 급증 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202701011206203331de3f0aa1be_7
 - 대미 흑자 1444억달러…“등쳐먹는다” 캐나다 때린 트럼프, 한국도 거... (hani.co.kr) https://www.hani.co.kr/arti/economy/marketing/1294652.html
+- 대미 흑자 1444억달러…트럼프 “ 관세 무기로 막대한 흑자” (hani.co.kr) https://www.hani.co.kr/arti/economy/marketing/1294652.html
 - 강서구, 마곡에 '움직이는 로봇 광고판' 12대 시범 투입 (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=326553
 - 박승원 광명시장, 2027년 자족형 경제도시 도약과 AI기본사회 실현에 총... (fieldnews.kr) http://www.fieldnews.kr/news/articleView.html?idxno=34390
-- “세금혜택 싹둑” 친환경차 구매부담 커지나 (magazine.hankyung.com) https://magazine.hankyung.com/business/article/202701014921b
-- 트럼프, 캐나다산 車엔 35%·美 공장 신·증설 땐 일부 수입차 10%… 관세... (seoul.co.kr) https://www.seoul.co.kr/news/economy/car/2027/01/01/20270101500081?wlog_tag3=naver
-- [인사이트 뉴스] 반도체가 끌어올린 한국 수출 1조1931억달러…세계 4위... (moneystorm.kr) https://www.moneystorm.kr/news/articleView.html?idxno=10291
-- 고객 이탈까지 내다본다…2027년 AI 화두는 ‘행동 예측’ (sedaily.com) https://www.sedaily.com/article/20133272?ref=naver
-- 당진 등록 자동차 11만6787대 5년 새 1만5000대 늘어 (idjnews.kr) https://www.idjnews.kr/news/articleView.html?idxno=305123
-- 새해 한국 경제에 바란다 (ifs.or.kr) http://www.ifs.or.kr/bbs/board.php?bo_table=News&wr_id=56171
-- [신년기획 / 붉은 양의 승부사들 ③] 주력사업의 경계를 허물다···일흔... (seoulfn.com) https://www.seoulfn.com/news/articleView.html?idxno=647391
-- 2027년 수출도 반도체가 이끌까…새해 업종별 온도차·변수 주목 (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437371
-- 수출 1조 달러 절반이 반도체…메모리값 꺾이는데 '다음 먹거리'는 (news1.kr) https://www.news1.kr/economy/trend/6405267
 
 ## 최근 IT 소식
+- [신년사] 정명근 화성시장, “2027년 시민 행복 실현 하겠다” (nspna.com) https://www.nspna.com/news/?mode=view&newsid=842965
+- 서울대 또 개인정보 유출 …대학가 보안 비상 (ebs.co.kr) http://news.ebs.co.kr/ebsnews/allView/60806034/N
+- 서울대 구글 메일 유출 … 해킹 사고 발생 후 한 달여 만에 또 보안 사고 (mediafine.co.kr) https://www.mediafine.co.kr/news/articleView.html?idxno=97822
+- 美 반도체 규제에 中 보복 카드?…삼전·닉스 '초긴장' (newsfc.co.kr) http://www.newsfc.co.kr/news/articleView.html?idxno=83572
+- 코레일 2027년 설 승차권 노선별 일정·결제 기한 총정리 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3798560
+- [초점] 2027년 의료개혁부터 약가개편까지...보건의료계 새판 짜인다 (bosa.co.kr) https://www.bosa.co.kr/news/articleView.html?idxno=3020236
+- 인공지능은 무엇을 학습했는가?…2027년 AI 데이터 투명성이 새로운 경... (aitimes.kr) https://www.aitimes.kr/news/articleView.html?idxno=43521
+- 대일 희토류 45% 급감·이트륨 98% 증발…일본 조인 中 ‘자원 무기화’... (dt.co.kr) https://www.dt.co.kr/article/12103408?ref=naver
 - LG U+, 통신사 브랜딩의 진화...고객 참여 루프로 1년 성적표 증명 (lkp.news) http://www.lkp.news/news/articleView.html?idxno=87835
 - 서울대 구글메일 개인정보 유출 …도서관 해킹 한 달여 만 (fnnews.com) https://www.fnnews.com/news/202701011131324334
 - 전화시스템 정상 복구 (koreatimes.com) https://www.koreatimes.com/article/11637578?utm_source=naver
@@ -118,11 +126,3 @@
 - 서울대 구글 메일 이용자 개인정보 유출 ... 대학가 해킹 '비상' (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=892681
 - [취재노트] 쇼핑도 이제 ' AI '… 소상공인은 살아남을 수 있을까 (newsworks.co.kr) https://www.newsworks.co.kr/news/articleView.html?idxno=908828
 - [IT큐레이션] "2027년, 난 여기서 에이전트에게 맡기는 선택을 해버려" (econovill.com) https://www.econovill.com/news/articleView.html?idxno=763106
-- [자본시장 개혁 시험대②] 3월 주총 첫 성적표···자사주 표심 주목 (seoulfn.com) https://www.seoulfn.com/news/articleView.html?idxno=647301
-- [새해 다시 뛰는 IT] 귀해진 반도체, 비싸진 완제품 (newsdream.kr) http://www.newsdream.kr/news/articleView.html?idxno=125422
-- 노태문 삼성전자 사장, KEA 신임 회장 취임…"가전·모바일· 반도체 에 A... (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=574628
-- 버지니아주, 사이버 비상사태 선포…미국 5개 주로 늘어 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634610
-- 수출 1조 달러 절반이 반도체 …메모리값 꺾이는데 '다음 먹거리'는 (news1.kr) https://www.news1.kr/economy/trend/6405267
-- [2027 신년사] 김진규 검단구청장 “2027년 자족도시 도약”… 교통·교... (livesnews.com) https://www.livesnews.com/news/article.html?no=67727
-- 서울대 이번엔 이메일 정보 유출 …대학가 잇단 해킹 비상(종합) (seoul.co.kr) https://www.seoul.co.kr/news/society/2027/01/01/20270101500077?wlog_tag3=naver
-- AI가 피부 상태 읽고 맞춤형 립스틱 만든다… 국내 뷰티업계, CES서 기술... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3462778

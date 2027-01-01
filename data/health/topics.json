@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:11:43.466341+09:00",
+ "updated": "2027-01-01T12:43:38.561933+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -47,7 +47,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 25,
+   "count": 22,
    "angles": [
     "효능",
     "부작용"
@@ -290,48 +290,6 @@
    ]
   },
   {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 10,
-   "angles": [
-    "에 좋은",
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "동네의원서 혈압·당뇨 관리 시 연 최대 8만 원…한의원도 어르신 건강관...",
-     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979312",
-     "t": "2027-01-01T09:10:00+09:00",
-     "by": "medicalworldnews.co.kr"
-    },
-    {
-     "title": "\"혈압 재려 팔 조일 필요 없다?\"... 스마트워치로 고혈압 환자 찾아낸다",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72183",
-     "t": "2026-12-31T13:02:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "혈압 약 복용 시 가바 섭취 전 상담 필요",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=334814",
-     "t": "2026-12-31T10:38:00+09:00",
-     "by": "yakup.com"
-    },
-    {
-     "title": "고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-30T17:49:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "[매일건강] 찬바람 불수록 올라가는 혈압…겨울철 심장의 경고",
-     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1072146",
-     "t": "2026-12-30T16:06:00+09:00",
-     "by": "iusm.co.kr"
-    }
-   ]
-  },
-  {
    "name": "고혈압",
    "kind": "질환·증상",
    "count": 9,
@@ -409,6 +367,48 @@
      "link": "https://www.fnnews.com/news/202612311105507920",
      "t": "2026-12-31T11:18:00+09:00",
      "by": "fnnews.com"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "먹는 법",
+    "에 좋은",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "동네의원서 혈압·당뇨 관리 시 연 최대 8만 원…한의원도 어르신 건강관...",
+     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979312",
+     "t": "2027-01-01T09:10:00+09:00",
+     "by": "medicalworldnews.co.kr"
+    },
+    {
+     "title": "\"혈압 재려 팔 조일 필요 없다?\"... 스마트워치로 고혈압 환자 찾아낸다",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72183",
+     "t": "2026-12-31T13:02:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "혈압 약 복용 시 가바 섭취 전 상담 필요",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=334814",
+     "t": "2026-12-31T10:38:00+09:00",
+     "by": "yakup.com"
+    },
+    {
+     "title": "고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-30T17:49:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "[매일건강] 찬바람 불수록 올라가는 혈압…겨울철 심장의 경고",
+     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1072146",
+     "t": "2026-12-30T16:06:00+09:00",
+     "by": "iusm.co.kr"
     }
    ]
   },
@@ -608,34 +608,6 @@
    ]
   },
   {
-   "name": "골다공증",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "골절 위험 큰 '골다공증', 겨울철 낙상에 더 주의해야",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=146152",
-     "t": "2026-12-30T12:52:00+09:00",
-     "by": "medisobizanews.com"
-    },
-    {
-     "title": "\"골다공증 위험 가른 요소는?\"... 초경 늦고 폐경 빠른 여성, 골다공증 ...",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72130",
-     "t": "2026-12-30T07:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "골다공증, 평생 내 뼈를 지키는 치료와 관리법 / 서울아산병원 내분비내...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98699",
-     "t": "2026-12-29T12:14:00+09:00",
-     "by": "aftertherain.kr"
-    }
-   ]
-  },
-  {
    "name": "염증",
    "kind": "질환·증상",
    "count": 3,
@@ -775,6 +747,28 @@
      "title": "\"40세 전인데 벌써 고지혈증?\"… '이 약' 먹었더니 심장병·뇌졸중 위험...",
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72085",
      "t": "2026-12-29T19:00:00+09:00",
+     "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "골다공증",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "골절 위험 큰 '골다공증', 겨울철 낙상에 더 주의해야",
+     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=146152",
+     "t": "2026-12-30T12:52:00+09:00",
+     "by": "medisobizanews.com"
+    },
+    {
+     "title": "\"골다공증 위험 가른 요소는?\"... 초경 늦고 폐경 빠른 여성, 골다공증 ...",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72130",
+     "t": "2026-12-30T07:00:00+09:00",
      "by": "hidoc.co.kr"
     }
    ]

@@ -1,10 +1,22 @@
 {
- "updated": "2027-01-01T12:11:43.466341+09:00",
+ "updated": "2027-01-01T12:43:38.561933+09:00",
  "all": [
   {
    "name": "보안",
-   "count": 42,
+   "count": 44,
    "items": [
+    {
+     "title": "서울대 또 개인정보 유출 …대학가 보안 비상",
+     "link": "http://news.ebs.co.kr/ebsnews/allView/60806034/N",
+     "t": "2027-01-01T12:50:00+09:00",
+     "by": "ebs.co.kr"
+    },
+    {
+     "title": "서울대 구글 메일 유출 … 해킹 사고 발생 후 한 달여 만에 또 보안 사고",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97822",
+     "t": "2027-01-01T12:46:00+09:00",
+     "by": "mediafine.co.kr"
+    },
     {
      "title": "서울대 이메일 개인정보 또 유출 …대학가 보안 위협 확산",
      "link": "https://www.sentv.co.kr/article/view/sentv202701010020",
@@ -22,25 +34,19 @@
      "link": "https://www.peoplewatch.co.kr/article/view/ppw202612290010",
      "t": "2027-01-01T11:02:00+09:00",
      "by": "peoplewatch.co.kr"
-    },
-    {
-     "title": "‘선관위 보안 부실 은폐’ 의혹 공무원 2명 구속영장 또 기각…18건 중...",
-     "link": "https://www.segye.com/newsView/20270101504457?OutUrl=naver",
-     "t": "2027-01-01T10:50:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "급여·계좌번호까지 털렸다…새해에도 식품·외식업계 '보안 비상'",
-     "link": "https://www.etnews.com/20270101000050",
-     "t": "2027-01-01T10:10:00+09:00",
-     "by": "etnews.com"
     }
    ]
   },
   {
    "name": "개인정보 유출",
-   "count": 21,
+   "count": 22,
    "items": [
+    {
+     "title": "서울대 또 개인정보 유출 …대학가 보안 비상",
+     "link": "http://news.ebs.co.kr/ebsnews/allView/60806034/N",
+     "t": "2027-01-01T12:50:00+09:00",
+     "by": "ebs.co.kr"
+    },
     {
      "title": "서울대 구글메일 개인정보 유출 …도서관 해킹 한 달여 만",
      "link": "https://www.fnnews.com/news/202701011131324334",
@@ -64,19 +70,19 @@
      "link": "https://www.kmib.co.kr/article/20270101500165",
      "t": "2027-01-01T11:49:00+09:00",
      "by": "kmib.co.kr"
-    },
-    {
-     "title": "서울대 또 개인정보 유출 … 도서관 해킹 한 달여 만",
-     "link": "https://biz.chosun.com/topics/topics_social/2027/01/01/WAK5HDHVIZFDRGXD52SGDBGZOA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2027-01-01T11:48:00+09:00",
-     "by": "biz.chosun.com"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 37,
+   "count": 38,
    "items": [
+    {
+     "title": "서울대 구글 메일 유출 … 해킹 사고 발생 후 한 달여 만에 또 보안 사고",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97822",
+     "t": "2027-01-01T12:46:00+09:00",
+     "by": "mediafine.co.kr"
+    },
     {
      "title": "서울대 구글메일 개인정보 유출 …도서관 해킹 한 달여 만",
      "link": "https://www.fnnews.com/news/202701011131324334",
@@ -100,12 +106,6 @@
      "link": "https://www.kmib.co.kr/article/20270101500165",
      "t": "2027-01-01T11:49:00+09:00",
      "by": "kmib.co.kr"
-    },
-    {
-     "title": "서울대 또 개인정보 유출 … 도서관 해킹 한 달여 만",
-     "link": "https://biz.chosun.com/topics/topics_social/2027/01/01/WAK5HDHVIZFDRGXD52SGDBGZOA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-     "t": "2027-01-01T11:48:00+09:00",
-     "by": "biz.chosun.com"
     }
    ]
   },
@@ -147,8 +147,14 @@
   },
   {
    "name": "반도체",
-   "count": 24,
+   "count": 25,
    "items": [
+    {
+     "title": "美 반도체 규제에 中 보복 카드?…삼전·닉스 '초긴장'",
+     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83572",
+     "t": "2027-01-01T12:34:00+09:00",
+     "by": "newsfc.co.kr"
+    },
     {
      "title": "[새해 다시 뛰는 IT] 귀해진 반도체, 비싸진 완제품",
      "link": "http://www.newsdream.kr/news/articleView.html?idxno=125422",
@@ -172,12 +178,6 @@
      "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005996581",
      "t": "2027-01-01T11:18:00+09:00",
      "by": "mbnmoney.mbn.co.kr"
-    },
-    {
-     "title": "[CES 미리보기] ③ 에이전틱·피지컬 AI 확산…반도체부터 TV까지 격전",
-     "link": "https://www.ddaily.co.kr/page/view/2026123014314791262",
-     "t": "2027-01-01T10:01:00+09:00",
-     "by": "ddaily.co.kr"
     }
    ]
   },

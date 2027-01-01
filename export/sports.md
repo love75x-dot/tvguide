@@ -1,16 +1,16 @@
 # 오늘의 글감 · 스포츠
-갱신: 2027-01-01 12:11 (한국 시간)
+갱신: 2027-01-01 12:43 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 167건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
-- **손흥민** (축구, 기사 37건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
+- **K리그** (축구, 기사 169건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
+- **손흥민** (축구, 기사 36건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **이강인** (축구, 기사 26건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
-- **안세영** (기타 종목, 기사 24건) · 많이 다룬 방향: 경기 결과
+- **안세영** (기타 종목, 기사 23건) · 많이 다룬 방향: 경기 결과
 - **김민재** (축구, 기사 22건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **KLPGA** (골프, 기사 18건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **KBL** (농구, 기사 13건) · 많이 다룬 방향: 대표팀, 부상, 경기 결과
 - **쇼트트랙** (기타 종목, 기사 13건) · 많이 다룬 방향: 대표팀
-- **KBO** (야구, 기사 11건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **최민정** (기타 종목, 기사 11건)
+- **KBO** (야구, 기사 10건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **구자욱** (야구, 기사 10건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **김길리** (기타 종목, 기사 9건)
 - **김연경** (배구, 기사 9건) · 많이 다룬 방향: 대표팀
@@ -19,31 +19,49 @@
 
 ## 지금 스포츠 이슈
 1. **농구 영신** (언론사 19곳)
+   - [ 농구 ] 안양서도 ' 농구 영신' 흥행 열기… 5500명 매진 https://www.newscj.com/news/articleView.html?idxno=3462822
    - 안양 아레나 ' 농구 영신' '흥행 불패'…5500명 입석까지 매진 https://www.jasm.co.kr/news/view/329691/?sc=Naver
    - [ 농구 ] 정관장, ' 농구 영신' 최초 1·2위 맞대결 대승… 4연승으로 새해 ... https://www.newscj.com/news/articleView.html?idxno=3462813
-   - "산만했다" 4분 14초 만에 허무하게 끝나버린 맥컬러의 농구 영신 http://www.rookie.co.kr/news/articleView.html?idxno=133647
 2. **K리그** (언론사 24곳)
+   - [공식발표] 서울 이랜드, ' K리그 2 역대 최다 클린시트' 베테랑 수문장 구... https://www.mydaily.co.kr/page/view/2027010110314105050
+   - 2027 K리그 외국인 감독 전성시대… 한국 축구 경쟁력 강화 기대 http://www.hansbiz.co.kr/news/articleView.html?idxno=900489
    - 198㎝ 수비수 박호영, K리그 1 챔피언 FC서울 합류 https://www.topstarnews.net/news/articleView.html?idxno=16315961
-   - K리그 1 제주, 신임 대표에 배정한 선임…SK에너지 임원 첫 겸직 https://www.news1.kr/sports/soccer/6405280
-   - K리그 1 챔피언 서울, 강원서 뛴 198㎝ 수비수 박호영 영입 https://www.yna.co.kr/view/AKR20270101039300007?input=1195m
 3. **새해** (언론사 23곳)
+   - "올해 소망은 다 이뤄지길"…강릉 바다 물들인 새해 첫 태양 https://www.kado.net/news/articleView.html?idxno=2095036
    - ‘ K리그 새해 중점 추진 과제’ 판정 신뢰 회복+재정 건전화 제도 강화... https://www.goal.com/kr/뉴스/a/blt57fd8aa4252fdb50
    - [ 농구 ] 정관장, ' 농구 영신' 최초 1·2위 맞대결 대승… 4연승으로 새해 ... https://www.newscj.com/news/articleView.html?idxno=3462813
-   - 새해 반등 노리는 사발렌카, 페더러 지도한 코치와 의기투합 https://www.news1.kr/sports/general-sport/6405265
-4. **포포비치 선임** (언론사 10곳)
+4. **영입** (언론사 20곳)
+   - [축구] 대전, 광주서 뛰던 미드필더 문민서 영입 https://www.newscj.com/news/articleView.html?idxno=3462827
+   - 강원FC, 크로아티아 출신 195㎝ 장신 수비수 마트코 영입 https://www.mediafine.co.kr/news/articleView.html?idxno=97809
+   - “다른 팀에 있으면 영입하고 싶은 선수”…이정효, 결국 박태준 데려왔... https://www.edaily.co.kr/News/Read?newsId=02128726648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+5. **포포비치 선임** (언론사 10곳)
    - 울산, 첫 외국인 사령탑 포포비치 선임... '벤투 나와라' https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299196&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
    - 울산, 호주 출신 포포비치 감독 선임…창단 첫 외인 감독 https://www.nocutnews.co.kr/news/6629982?utm_source=naver&utm_medium=article&utm_campaign=20270101082649
    - '변화' 선언한 울산, 호주 '명장' 포포비치 감독 선임 https://www.newdaily.co.kr/site/data/html/2027/01/01/2027010150018.html
-5. **꽃사슴 황연주** (언론사 10곳)
+6. **꽃사슴 황연주** (언론사 10곳)
    - 은퇴한 여자배구 '꽃사슴' 황연주, 통산 서브 461개 신기록상 https://www.newsis.com/view/NISX20270101_0003932176
    - 여자 배구 레전드 ‘꽃사슴’ 황연주, 서브 신기록상 수상 [KOVO] https://www.kukinews.com/article/view/kuk202701010008?mtm_campaign=naver
    - '통산 서브 461개 금자탑'…'꽃사슴' 황연주, V - 리그 역대 7번째 신기록... https://sports.hankooki.com/news/articleView.html?idxno=6946277
-6. **영입** (언론사 18곳)
-   - 대전하나시티즌, 광주FC 출신 미드필더 문민서 영입…중원 강화 https://www.mediafine.co.kr/news/articleView.html?idxno=97808
-   - “믿음에 보답할 수 있도록”…대전하나시티즌, 미드필더 문민서 영입 https://www.sportsworldi.com/newsView/20270101505119
-   - K리그 1 챔피언 서울, 강원서 뛴 198㎝ 수비수 박호영 영입 https://www.yna.co.kr/view/AKR20270101039300007?input=1195m
 
 ## 최근 24시간 스포츠 소식
+- "올해 소망은 다 이뤄지길"…강릉 바다 물들인 새해 첫 태양 (kado.net) https://www.kado.net/news/articleView.html?idxno=2095036
+- '공신력 끝판왕' 확인! 맨체스터 유나이티드 이러다 공격수 뺏긴다...에... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103144
+- [축구] 대전, 광주서 뛰던 미드필더 문민서 영입 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3462827
+- 강원FC, 크로아티아 출신 195㎝ 장신 수비수 마트코 영입 (mediafine.co.kr) https://www.mediafine.co.kr/news/articleView.html?idxno=97809
+- [ 농구 ] 안양서도 ' 농구 영신' 흥행 열기… 5500명 매진 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3462822
+- “다른 팀에 있으면 영입하고 싶은 선수”…이정효, 결국 박태준 데려왔... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02128726648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 백인 사위도 설날 세배, 타코엔 한국식 양념 (koreadaily.com) https://www.koreadaily.com/article/20261231193343854
+- 일본이 프리미어 12에 메이저리거 부른다고?...정작 이구치 감독 은 "빅리... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1761937
+- 원태인 영입 실패→김주원 310억→박건우 60억→외인 뉴페이스 3인방까... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010110250467868
+- [공식발표] 서울 이랜드, ' K리그 2 역대 최다 클린시트' 베테랑 수문장 구... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010110314105050
+- [오피셜] "어렸을 때부터 FC 서울에서 뛰는 내 모습을 상상했다"… 198cm... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315397
+- '불혹의 골잡이' 호날두, 올해 35골… 통산 1000골까지 단 8골 (ggilbo.com) https://www.ggilbo.com/news/articleView.html?idxno=1201879
+- 김지수에 잔인한 희망고문...4 경기 연속 명단 포함→0 경기 ! 브렌트포드... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701915
+- [공식발표] 천안, '우승 DNA+득점왕 2회' 해리소여 그리고 '브라질 출신... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218395
+- '손흥민→김민재→이강인' 황금세대 마지막 메이저 대회 가능성…모레... (sportschosun.com) https://www.sportschosun.com/football/2027-01-01/202612300100171940012797
+- 급하면 최전방까지...FC서울, 198㎝ 장신 수비수 박호영 영입 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02125446648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 2027 K리그 외국인 감독 전성시대… 한국 축구 경쟁력 강화 기대 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=900489
+- [오피셜] 맨유 탈출해 승승장구하는 아모림 좌절...러브콜 보내며 영입... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103143
 - 대전하나시티즌, 광주FC 출신 미드필더 문민서 영입…중원 강화 (mediafine.co.kr) https://www.mediafine.co.kr/news/articleView.html?idxno=97808
 - “믿음에 보답할 수 있도록”…대전하나시티즌, 미드필더 문민서 영입 (sportsworldi.com) https://www.sportsworldi.com/newsView/20270101505119
 - 198㎝ 수비수 박호영, K리그 1 챔피언 FC서울 합류 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16315961
@@ -56,21 +74,3 @@
 - [공식발표] 구단 역사상 최초, 모기업 현직 임원이 직접 이끈다... 제주... (starnewskorea.com) https://www.starnewskorea.com/sports/2027/01/01/2027010111584211426
 - 반등 노리는 사발렌카, 페더러 옛 코치와 동행 (newsis.com) https://www.newsis.com/view/NISX20270101_0003932250
 - K리그 1 제주, 신임 대표에 배정한 선임…SK에너지 임원 첫 겸직 (news1.kr) https://www.news1.kr/sports/soccer/6405280
-- K리그 1 챔피언 서울, 강원서 뛴 198㎝ 수비수 박호영 영입 (yna.co.kr) https://www.yna.co.kr/view/AKR20270101039300007?input=1195m
-- '붉은 양의 해' 그야말로 김도영을 위한 1년이 오나…' KBO 새 역사' 재도... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553831464
-- ‘ K리그 새해 중점 추진 과제’ 판정 신뢰 회복+재정 건전화 제도 강화... (goal.com) https://www.goal.com/kr/뉴스/a/blt57fd8aa4252fdb50
-- [현장 인터뷰] "뺄까?"에 "아니요"…김영래 감독이 찜한 도로공사 '당찬... (newspim.com) https://www.newspim.com/news/view/20270101000037
-- '맨유와 공식 합의' 레알 마드리드, 16세 유망주 JJ 가브리엘 영입 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856726
-- 박태준, 수원 삼성 합류…이정효 감독과 세 번째 동행 (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16315951
-- [오피셜] 김영광 넘어선 K리그 2 역대 최다 클린시트 주인공 품었다... 서... (starnewskorea.com) https://www.starnewskorea.com/sports/2027/01/01/2027010111534847091
-- [오피셜] 윌리안·툰가라 떠나보낸 천안 대체자 왔다...'브라질 MF' 단레... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103142
-- ‘FC서울 우승 주역’ 정승원 “11월에 계약 해지 합의” 충격 고백···... (sports.khan.co.kr) https://sports.khan.co.kr/article/202701011156003?pt=nv
-- KIA 김태군, 3년 뒤에도 현역? “당연하죠” (kjdaily.com) https://www.kjdaily.com/article.php?aid=1798771491696863255
-- [ 농구 ] 정관장, ' 농구 영신' 최초 1·2위 맞대결 대승… 4연승으로 새해 ... (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3462813
-- “김민수는 지금 아무도 막을 수 없어...재능 처음부터 알았어” 감탄,... (goal.com) https://www.goal.com/kr/뉴스/a/bltfe3cf8d1ea1124fe
-- 손흥민 얼마나 대단했는지 이제 알겠나…토트넘 18경기 19골 굴욕, 베테... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103136
-- [오피셜] '왕조 건설' 선언한 FC서울, 198cm 거인까지 품었다…장신 수비... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103141
-- K리그 강원, 크로아티아 장신 수비수 영입 (seoul.co.kr) https://www.seoul.co.kr/news/sport/soccer/2027/01/01/20270101500076?wlog_tag3=naver
-- [오피셜] 강투지 떠난 자리 채운다...강원, 크로아티아 센터백 마트코 ... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701913
-- 미드필더 박태준, 성남·광주 이어 수원서 이정효 감독과 호흡 (yna.co.kr) https://www.yna.co.kr/view/AKR20270101037900007?input=1195m
-- 주전 센터백 줄줄이 이탈…강원FC, 195㎝ 수비수 마트코 영입 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02112326648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article

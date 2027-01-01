@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:11:43.466341+09:00",
+ "updated": "2027-01-01T12:43:38.561933+09:00",
  "topics": [
   {
    "name": "난방",
@@ -84,7 +84,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 29,
+   "count": 28,
    "angles": [
     "절약",
     "주의"
@@ -243,9 +243,50 @@
    ]
   },
   {
+   "name": "정리",
+   "kind": "정리·수납",
+   "count": 5,
+   "angles": [
+    "방법",
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "[위키꿀팁] 2027년 '소한'은 1월 5일, 소한 음식과 풍습 정리",
+     "link": "https://www.wikitree.co.kr/articles/1188251",
+     "t": "2027-01-01T12:40:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "주현영, 집 공개…“돈 아끼려고 시작한 정리 ” 수준급 수납 실력",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135301337/1",
+     "t": "2027-01-01T08:13:00+09:00",
+     "by": "sports.donga.com"
+    },
+    {
+     "title": "새해 첫날부터 청소하고 싶어진다면 '5분 정리 '부터",
+     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34423",
+     "t": "2027-01-01T06:22:00+09:00",
+     "by": "jhealthmedia.joins.com"
+    },
+    {
+     "title": "최대 700만원 혜택…'2027 삼성전자 세일 페스타 (삼세페)' 조건 총 정리",
+     "link": "https://www.wikitree.co.kr/articles/1188004",
+     "t": "2026-12-31T12:14:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[위키 꿀팁 ] '헌 달력' 접어 보세요…연말정산 영수증 정리 함 안 사도 됩...",
+     "link": "https://www.wikitree.co.kr/articles/1187808",
+     "t": "2026-12-30T19:10:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
    "name": "보일러",
    "kind": "계절 살림",
-   "count": 5,
+   "count": 4,
    "angles": [
     "절약",
     "방법"
@@ -274,12 +315,6 @@
      "link": "https://kormedi.com/?p=2933267",
      "t": "2026-12-29T15:02:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "“돈 아끼려고 보일러 ‘외출’ 눌렀다가 가스비 24만원”…절대 하지 ...",
-     "link": "https://biz.heraldcorp.com/article/10982887?ref=naver",
-     "t": "2026-12-29T12:33:00+09:00",
-     "by": "biz.heraldcorp.com"
     }
    ]
   },
@@ -315,41 +350,6 @@
      "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670930",
      "t": "2026-12-30T11:44:00+09:00",
      "by": "kfenews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "정리",
-   "kind": "정리·수납",
-   "count": 4,
-   "angles": [
-    "절약",
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "주현영, 집 공개…“돈 아끼려고 시작한 정리 ” 수준급 수납 실력",
-     "link": "https://sports.donga.com/ent/article/all/20270101/135301337/1",
-     "t": "2027-01-01T08:13:00+09:00",
-     "by": "sports.donga.com"
-    },
-    {
-     "title": "새해 첫날부터 청소하고 싶어진다면 '5분 정리 '부터",
-     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34423",
-     "t": "2027-01-01T06:22:00+09:00",
-     "by": "jhealthmedia.joins.com"
-    },
-    {
-     "title": "최대 700만원 혜택…'2027 삼성전자 세일 페스타 (삼세페)' 조건 총 정리",
-     "link": "https://www.wikitree.co.kr/articles/1188004",
-     "t": "2026-12-31T12:14:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[위키 꿀팁 ] '헌 달력' 접어 보세요…연말정산 영수증 정리 함 안 사도 됩...",
-     "link": "https://www.wikitree.co.kr/articles/1187808",
-     "t": "2026-12-30T19:10:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },

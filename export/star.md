@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2027-01-01 21:10 (한국 시간)
+갱신: 2027-01-01 21:33 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 손현주, 우수상 받고 SBS에 뼈 있는 한마디…"상 하나 만드는 거 별... (기사 21건) https://news.nate.com/view/20261231n30759
 - [TD포토] 김지원 '순백의 여신' (기사 2건) https://news.nate.com/view/20261231n27122
@@ -12,7 +12,6 @@
 - 비, '출연료 2억' 공연 취소 요구에도 미얀마 입국…UN 감시관까지 나섰... (기사 5건) https://news.nate.com/view/20261231n14882
 - MC몽, 내일 결혼인데 본인 SNS엔 '없던 일로'…"맹세코 제가 올린 ... (기사 3건) https://news.nate.com/view/20270101n03563
 - '양재웅 파혼 NO' 안희연, 우수상 받더니 온몸 떨며 소감 "기다려줘서... (기사 1건) https://news.nate.com/view/20270101n03521
-- 찰스엔터 "신중하게 언행" 2차 사과 영상 올렸다, 승헌쓰 거친 발언에 고개... (기사 1건) https://news.nate.com/view/20270101n03105
 - '장혁♥고구려' 시상식이 장난인가…19개 中 8개 공동수상 남발 '권위↓' ... (기사 1건) https://news.nate.com/view/20270101n05947
 - '남창희♥' 한강 아이유, 아들맘 된다…"1월 13일 출산" 유재석도 축하 [핫... (기사 3건) https://news.nate.com/view/20270101n06236
 - 영하 18도 한강에 리센느 등장…꽝꽝 언 라면 들고 덜덜 떨며 기상캐스... (기사 1건) https://news.nate.com/view/20270101n06875
@@ -21,8 +20,15 @@
 - "드레스 입고, 등에 문신까지 했는데" 김유정, 연말 시상 '상 퍼주기'... (기사 1건) https://news.nate.com/view/20270101n06393
 - '하트시그널4' 이주미, 변호사 로펌 퇴사…"분명 리스크 있겠지만" (터틀이... (기사 1건) https://news.nate.com/view/20270101n03863
 - 이하늬, 딸과 투샷 최초 공개…등에 업고 등산 "둘째 업고 다시 가야죠"[스... (기사 1건) https://news.nate.com/view/20270101n09474
+- 박하선, 스태프에 명품 뿌렸다…연말 선물이 C사라니 어마어마한 재력 (기사 2건) https://news.nate.com/view/20270101n11616
 
 ## 최근 연예 기사
+- '멜로드라마의 여왕'은 모든 명성을 잃었다. (Vietnam.vn) https://news.google.com/rss/articles/CBMibkFVX3lxTE5fV3lFT1FXaHJwN3g0Nk0wV0VxNng4eDR5X1YwaV95OUttYmk1cDhHeDZON1p2bmF0ckFRcExuQzdYVHYwUWYtNXYwZkZfeEl2cS1nM3NkM0llYXdUVlQ0bkhOcGJtMHNSZXNZNlh3?oc=5
+- 고아라, 새해 첫날 '♥열애' 암시?..손 꼭 맞잡은 럽스타 공개 '술렁' (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPLUQ3T1M5M191ZjE4TzNzcnZ6QVlfSW82SHNxSE5TV2xUcDQtT3RNaHhaUDMwaGFOcHU2NjN2TC1wTjAwekIwb0ZRbkU2RWdIMF9pSmZsOS05TjVxRXV6aWdYOFYwMXhYQVVVZHc3RzdTYjJfSkpiRHFHbFdxN0NKNmVJcE0?oc=5
+- MBC ‘가족관계증명서’ 성이언 가창 OST 발매 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5NVVp0cl9Fc1RwdHQ3akZsMktmTkxqRHR1WXhxRHZMOW5ReXJXNTAwOG5JdnIwMjRYRlFHcEtqekJsWW9SMEowRlJqT29oOEpuRm1LYXUzRnRtZmdWRW0zS0JUWkNOWjZUWV92cHN2dVBZQQ?oc=5
+- 고아라, 새해 첫날 열애 암시?…의문의 손 꼭 잡고 `♥` (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwaVRyeGFDSXFNcGRWVEh0RHRraEJPZFJYb3B6d1YybUIwUWtUNV91Z3Q4Wm52Q0xxcy1JMGlPcjRqUTlNV0tBN2hCY2JiZmthY0lzTlMweE9JTktORWJvaGw4RFhrQQ?oc=5
+- 안희연 연기대상 우수상 수상 “많이 받은 만큼 갚겠다” (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1OWUV5Sk8yQk9JUGRYSTEwVXNEcEM3T09uOEZCdkhLT21VUG9feGRMZXdCYWE4MDA4REFUN0YxcHFtdWttU2dYNFhfZw?oc=5
+- 진해는 온통 의문의 "사랑해" 낙서 천지...여섯 명 이름 추가로 발견 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xMkpLdlRuQm43WnVfTTNSUDhYYlJ5ZUxVaHZwdlpPQUU1UEYxMFpaT2YwWXVaTkoycml3T1hoTWxQSzNzMHRWTDFQS2pYSWRkNjZ3UjlUdDcteFRDZXZ4MXdhc3gwdw?oc=5
 - 임영웅, 데뷔 후 첫 '더 시즌즈' 출격한 이유 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFAxNEs2RjVEUHRBNW85cGQ2RFIzUjdVN2t5T2hVNktOLWRFYl92Wlc4LXpfRkZKNTZSUEZDUE1kSGFhS0lJaXZ5RUR1NFFrQ2gxQ3I0UVA1Slg1TS1PeFhZMUZ5dUNPa2NRZlotNm1R?oc=5
 - 이쯤 되면 “김종국, 전생에 독립투사”..아내도 특급 보안, 유령신부 될만 [핫피플] (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxNbVVfeC1jQncwR056WGh4NFQ2N3ItWm91VXlrUFJScE1vVmJtRGNwRnRpZDhRSDZuVjRYRDlrQlNWaXpqVDFaX0RwZTdTQnhEODc3QkRPUVBtVlhGYnl6ZGI3bUxoSWhlWDQ1YVN4cGNBbDFlZFBYX196WVk5anNlVFA5UzFGZnhsc1lmcGRjTVdNTVnSAacBQVVfeXFMT2d6a2RHMm0zWXg2dFMyNnF4bVFBTnVSYTNmQ3libm9TLWhfb1p4eTBHUnd1MzRuemxQbW5UQm5uUEFiX0lJTXJLa1Voby05SXdMMkRuU0FSZ3BJWnI5aUtPWWNvZDhlLUVNT0lIRGRka0JqZFpkc2V0NjRJYTZrZnM0OVBtLWc4SmZaWWJrNEllNy0tZkpLZGJuWTRBMGhQX1BiZ29oYXM?oc=5
 - “열애 발표?” 고아라, 새해 첫날부터 깜짝 사진 공개…팬들 궁금증 폭발 (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCUVRsZGNUWHVxV1FhWXJ6LWRrUUpVRVdLNmQzOUhCOUpQMUp3Qk1NQXRKOHZYbnEybFQ0Y1ZLcFRfS0RyRUJNTUg2WThpUDBLLTItWDFwalA?oc=5
@@ -38,18 +44,12 @@
 - 핑계고 차승원 딸 조소과 근황… 김도훈 "다시 태어나면 딸로" (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE1qMDE2eC1aWU5ycnVqSEJvUVlOaTFLWWEwNGtNRHMxMEdmaTZ5T19OaFBQMUd4QXZHbnQ3X2k1Q0xzZUZpQmZXVVFDSm9FbV85WjJMVWtUWXhYTGVsUlZJMncyUHZ6Z0VjWVVyZmp0MA?oc=5
 - '미스터트롯4' 비현역 권태하 예심 진…삼인전은 현역 완승 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZUUd0eGMzODNiTk50QXdweXRfZVJORi1wbDItMmxwTkFRZFdjWnhzMXFUcEFDM2dZUk1pNXRWNzl6bG1rWUdyVDNKNXFxTmZQY0JiODNWbkRQOHZ4a1FDd18ycGt6Z0JHVnc?oc=5
 - 이정재 임세령 새해 맞이, '특별한 날'… GD·장동건·고소영까지 떴다 (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTFB4WUttanAzcVlyTGIxb084aFNOWTdYM0pOQnhWY0lDOUR2SXBfX3A3Ny10SVU1dUw2eFc0S2ZldUtKdVpYUFhaMXRqcjFqLUVMenRYWnd6eW42TFJ5N0dkY1FqTkRwV01lbkdxdjVOaw?oc=5
-- 이정재♥임세령, 공개 열애 12주년⋯올해도 함께 맞은 새해 (이투데이) https://news.google.com/rss/articles/CBMid0FVX3lxTE45ZkxUczZRTnppd2gxYl9DcUYwX2V1UzVfUHcxUjUyRW9MME13NGpveEdiV2J5UUFCZjZkVURSVjhORHB4Mm1Kc2xtWWI4clBWWmhDNXFka0pnMTgwY0daa2J1cUxJM2c3NFVfSHpIN0FwRG5mbEhJ?oc=5
 - '이관희♥' 유시은, 깜짝 결혼 발표하더니..물오른 '예비 신부' 비주얼 (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTFBBOGtNM3g5dFBFbkxWX0c5di14UUlGLWV2bnRGeXNIZnpLejRwYU1CcERQSExvTl81RDdUQ1FjcURlNnFIQzhRbFRZdVladE56Sm1EMHRIRHpyZm5hVzRUODRNbExXUnBqd1FISS0tN0lRVFk?oc=5
 - ‘불후의 명곡’ 16년 만에 첫 국악인 전설…김영임, 2일 새해 첫 무대 연다 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxdG1wRHN2bVVXbkVmQlZzUHZqUWJ4dDE0dW5ydnctODFSQjJGOGk4MktTSU1UUVBZa1piZjlGR2NZSnN5MVEtSGlNdzYwUDdpVVIwMEN3?oc=5
-- 딸은 함께 못했지만...이지혜, '특혜 논란' 잊고 리센느 폭풍 응원 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFA2N3VfUWVxRFIweGY3ckVYVXhFRU9JcDhKbTJsVGYxWmhCNXNWNy1rUC1UdmE2WmxWZXRTNmx0eWZxN0JxNGx1b0N4SzNtaEFDS3hoM3NPTDFHN1ZlTkQyWnRUSGtsWUxHZTZCOTF4Y3dSb3fSAXhBVV95cUxNYTQtWVpldWdldFFQd0ZqclNjZUZVMkdRSVcyT0F6V0lKVUdPbDNwZk54amhlVkVJNVJuZDBucTZ0VGxHTGw5cTNTTHRheU9UM3J0RXdncWF4Z0ZVWl82ZmxyTTZwU3B2Q01saUVjVWpDS3pFQkI3RXY?oc=5
-- '대상' 김연경, 화끈한 트로피 입맞춤 "과분한 사랑, 또 다른 도전 향해" (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTFBMWmlrc2JKZlA0RW92dVAxR001NFdnS3lJdF95YzMyd0NZZG44RnNlYno0TjF6Yy1YM1R6XzRDX2xYZFpZN0JycjFKQi1JbTZtRXl1WnFyc1NjbGo1MHhBMHpmakZhZzNMN0twRUpEaGIycm8?oc=5
 - 키퍼 서덜랜드, 우버 기사 폭행 경범죄 기소 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE9STl9OcktCTUFVQzNrSjFDT3hLX094R2NwWWhuSWVHT2ZCclI2dExCT2NrQkdmb29LRVhabmhxcGlZcGVzenVoSUpqbW45MmdoUkpOYlVEU2R4RDZaNDFLTEpMRGZYWWpHN3c?oc=5
 - 조춘청랑 징보란 방한에 후속작 성하청랑 제작 공식화 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FSjRJbFROTGFpeFh4cWhxTzBlZmNtb1paZXEtN1BvcXlYTjRqVGxEbW5vV2I1bTZLMGR1SzdKZ1RscGYzWExaMVVFcw?oc=5
-- '복면가왕' 황금마스크 5회, 99명 전원 선택 '사상 첫 만점 무대'…김범수 기립박수 (제민일보) https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DTndFRF8yaUFYVzR1UEozdFU1bjl5ekY5V09fTEdrNzlTMUZIYTBMMkZLMHYzWTk3TGU1TVA0ZHBHcjhhQm8tcU85UDZ6Y0lPNGstaE1iRjBjRHVKOE9xUkpETHAyeVk?oc=5
+- 최우수상 두 번 받더니 MC로…이세영, 김성주와 MBC 연기대상 진행 (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTFBVRk5ETldHdG1JMUhGT29CdS1QRnZoSVlGU3hoLTVyOWk3TkRkeHdDZFVORGdHMlJUTERxU0RvVmdpdVFaVTFySU05UnR1YUN3RTJRSkRaYndoRWRrZG4wZGtQQk1VSjIzV284?oc=5
 - '기프트' 김우빈, 시청률 상승세 이끈 S급 장악력 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBrcHdidmQ0ZzFwWGF3dVZvLWpuaVZfN29XT2tjcWs5NTZ3dFl0bDJyWWhXRWlBbUNyUV9pRjJNYVg4SE9malBJaWlsU2N5S1lUVlZlRVdUWnR0QjJJZTAxeUJTT21KQlNHdUF0UnByT0NjRW_SAXhBVV95cUxOUGJoQUtXaXpCZzhGQnJBZE5tTG51Z0l4SXVSV2VMNld2T1dfMkFucHNUem5oY2RvOUx6UjJPLVkzS00yNEh5aHN5c3JOV0tvQmdPanRpcVN3cGRNNlZmLUg3M0RwcjRjOVZlQkVRR1l5dmFpa0JDVXE?oc=5
+- 임세령 공개 열애 12주년…이정재와 새해 함께 맞아 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DQ3d5TXZDRTJfVnlPai1yS3lxYlVvbXR0QUh4UjR1Vk1QRDR3SnFfVnBTQ1F2UTJfNEI4bUdVMU5NaXhKU0p3WmdwSQ?oc=5
 - 이정재♥임세령, 벌써 공개 열애 12주년..지드래곤·장동건♥고소영과 새해맞이[스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5FTFVHdldwZnliWWtJWEk1N0NtMEFPenZ6Y3BVQ3NPX2pKQXZXWWgxSU4xZXlYQlZEZzdmalZTdW15OU1ZZFJmX3IxVU9MTVMySTVvTFl1QmhhQXV3bm5KcmJTUlVsSUVnaC1sRDFyUlpNQWM?oc=5
-- 지성, 'MBC 연기대상' 대상…최고 시청률 아이유·변우석은 불참에 무관 [종합] (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFAzSjdiQ2ZqTGoyekhhR3NqdHluUVhxc2VQOGZUZWItZWU4X3hpTnpiUFl2RHdfZmFZaWtSZ3UzRDVuMWgzcGZJM1Bfel9hSmJ3YzJXeVBrQjhZWUZabHJIbEpXaFVZNWwtZ25mX2NJTHZHUGvSAXhBVV95cUxOUnVBUDhwQmYzX3BmWlp6U192aW81WklpY1AtZzRIc3RMZDZ4SDdqdmlITUticUNiV1dWeTJrZk04amdXbGtSSXcxQWFKV0xRZHAxaFEwZmhJejFJalR3Q08zMXExQzg5T2lYVUhjMDM3X0hXajQ0dUM?oc=5
 - 벌써 12년째 열애 중…이정재·임세령, 새해도 함께 맞았다 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE5FcUtUWWdYZnF2ZF82ZjRyS2xzQ2FQRTdjcnpMZUhDMmNZdzBObWxQejZjZXFOZXFDcENSV2JHVEJJN0FDNlc2SVVacmVVcGpDZVpjVlpwNWZ0SmpLQmdoNFF6ZXVXWUhFU2lfRTF5MnBGQ1nSAXhBVV95cUxQa19IYjNSTDhzNi1aenFJbXlhblBGREpXRC1MX19kUkR0ajAyQk9vbkhzOHhwSkg2YWZYWmF2alh3UEpVTHFhMGoteTMxM0VlTE1tSnNhbHJGRUYweS1hVUxzRnFnSnJubFNxblUwSUlLLW8xVWNNczY?oc=5
-- 기프트, 시청률 8.1%로 자체 최고 기록 경신 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9GOFg5T0k4dDNObTYwblFvLTctY3czNkJHbnlDYUNScWlQNkRlZUttc0tIbU9LWkRQY3p2UjMwbGJlSUFJYlo2ZDRmTQ?oc=5
-- 김설현 ‘디 어워즈’ 컨셉? 천천히 강렬하게 별이 떨어지네! (뉴스엔) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zaWtKejl3MVdrVEhRT25Ta3ZhanBVb1JERXRVMC1BLW9ia0g3MHJDaFBqcVBnLTloZGJPcVdsNGtFRnZnNkgtaDNQb0pFdWYwQWExc1NxNkJOZGk0NGRFaDhfS0YwZw?oc=5
-- '사교육 없이' 전교 1등…국·수·영 1등급·의대 2곳 합격 (뉴시스) https://news.google.com/rss/articles/CBMieEFVX3lxTFBIX3ZwajUxWkpfSXpsczJPcVBKQ1ZDeEU5Q0N1VWNSOVc1R09CLUlndXVLRFRKbmVhR3VCc2FFOTRnUndaWHNlamtuSmpWdHJWRjNLd2JEbHlYTHNTcDdmTnduUTQySm04TlpQalBnRkYxbXUtU0l1cNIBeEFVX3lxTFBIX3ZwajUxWkpfSXpsczJPcVBKQ1ZDeEU5Q0N1VWNSOVc1R09CLUlndXVLRFRKbmVhR3VCc2FFOTRnUndaWHNlamtuSmpWdHJWRjNLd2JEbHlYTHNTcDdmTnduUTQySm04TlpQalBnRkYxbXUtU0l1cA?oc=5

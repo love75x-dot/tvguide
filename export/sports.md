@@ -1,8 +1,8 @@
 # 오늘의 글감 · 스포츠
-갱신: 2027-01-01 21:10 (한국 시간)
+갱신: 2027-01-01 21:33 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 124건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
-- **손흥민** (축구, 기사 33건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **K리그** (축구, 기사 123건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
+- **손흥민** (축구, 기사 30건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
 - **김민재** (축구, 기사 19건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **안세영** (기타 종목, 기사 18건) · 많이 다룬 방향: 경기 결과
 - **이강인** (축구, 기사 17건) · 많이 다룬 방향: 이적·계약, 경기 결과
@@ -19,13 +19,13 @@
 
 ## 지금 스포츠 이슈
 1. **새해 첫날** (언론사 19곳)
+   - 새해 첫날부터 구슬땀…쉼표 없는 태극전사들 https://news.sbs.co.kr/news/endPage.do?news_id=N1008919729&plink=ORI&cooper=NAVER
    - 대한항공, 새해 첫날 삼성화재 완파...SOOP, 창단 첫 2연승 https://www.ytn.co.kr/_ln/0107_202701012041595330
    - 새해 첫날부터 웃었다…SOOP 수퍼스, 시즌 첫 연승 http://www.kwangju.co.kr/article.php?aid=1798803000806853008
-   - 새해 첫날부터 진천은 맹훈련‥최민정도 굵은 땀 https://imnews.imbc.com/replay/2027/nwdesk/article/10004742_37004.html
-2. **SOOP** (언론사 27곳)
+2. **SOOP** (언론사 28곳)
+   - '최하위 반란' SOOP, 풀세트 접전 끝 창단 첫 연승 https://news.sbs.co.kr/news/endPage.do?news_id=N1008919735&plink=ORI&cooper=NAVER
    - 대한항공, 새해 첫날 삼성화재 완파...SOOP, 창단 첫 2연승 https://www.ytn.co.kr/_ln/0107_202701012041595330
    - [스포츠 영상] 꼴찌 SOOP, 챔피언 꺾고 첫 연승‥'우릴 우습게 보지 마!... https://imnews.imbc.com/replay/2027/nwdesk/article/10004745_37004.html
-   - 새해 첫날부터 웃었다…SOOP 수퍼스, 시즌 첫 연승 http://www.kwangju.co.kr/article.php?aid=1798803000806853008
 3. **농구 영신** (언론사 15곳)
    - 아듀 2026! 헬로 2027! 농구 영신, 5,527명 관중 속 성황리에 마쳐 https://basketkorea.com/news/newsview.php?ncode=1065599843165118
    - [ 농구 ] 안양서도 ' 농구 영신' 흥행 열기… 5500명 매진 https://www.newscj.com/news/articleView.html?idxno=3462822
@@ -35,15 +35,20 @@
    - 프로배구 대한항공, 삼성화재 3-0 제압…하루 만에 2위 복귀 https://www.g-enews.com/view.php?ud=202701011918002833056c162803_1
    - 대한항공, 새해 첫날 삼성화재 완파…선두 한국전력 턱밑 추격 https://www.kukinews.com/article/view/kuk202701010034?mtm_campaign=naver
 5. **영입** (언론사 26곳)
+   - [오피셜] 서울 이랜드, '베테랑 골키퍼' 구상민 영입! 골문에 경험 더한... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103169
    - 대전하나시티즌, '영플레이어 후보' 문민서 영입 https://www.tjb.co.kr/news05/bodo/view/id/107871
    - [오피셜]전남 드래곤즈, '브라질 듀오' 멜로·빅토르 동시 영입…공격진... https://www.sportschosun.com/football/2027-01-01/202701010100004450000185
-   - [오피셜] 강원FC, '차세대 MF' 박장한결 영입…중원에 섬세함 더했다 https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103158
 6. **GS칼텍스** (언론사 19곳)
    - 여자배구 '최하위' SOOP, 2위 GS칼텍스 3-2로 꺾는 대이변… 감격의 창단... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437377
    - SOOP, 거침없는 반격... 5세트 혈투 끝 3-2 승리, GS칼텍스 꺾고 새해부... https://www.stnsports.co.kr/news/articleView.html?idxno=327157
    - V리그 ‘꼴찌’ SOOP, 갈 길 바쁜 GS칼텍스 잡고 창단 첫 연승 https://www.chosun.com/sports/volleyball/2027/01/01/WWEL6T3ADFF6BBYJCWJ6DR2F3M/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
 
 ## 최근 24시간 스포츠 소식
+- 강추위 속 새해 첫 해맞이…“건강하고 행복한 한 해 되길” (dgmbc.com) https://dgmbc.com/NewsArticle/882210
+- '최하위 반란' SOOP, 풀세트 접전 끝 창단 첫 연승 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008919735&plink=ORI&cooper=NAVER
+- 코트에서 새해맞이…만원 관중 '열기 후끈' (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008919730&plink=ORI&cooper=NAVER
+- 새해 첫날부터 구슬땀…쉼표 없는 태극전사들 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008919729&plink=ORI&cooper=NAVER
+- [오피셜] 서울 이랜드, '베테랑 골키퍼' 구상민 영입! 골문에 경험 더한... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103169
 - ‘완패’ SK 전희철 감독의 일침 “ 프로 선수의 자세가 아니다” (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065615090741146
 - [신년특집] 대구시, 생활 기반시설 확충해 안전하고 편리한 도시 만든다 (kbsm.net) https://www.kbsm.net/news/view.php?idx=548093
 - 손흥민 이 이적료 0원이라니…MLS 역대 최고 이적료 경신한 지 2년도 안 ... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701937
@@ -69,8 +74,3 @@
 - 일본 축구 또 월드컵 우승 도전 선언…모리야스 후임 오이와 감독의 당... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701936
 - [김기자의 V토크] 파이팅도 두 배, 기쁨도 두 배 SOOP 리베로 유가람 (joongang.co.kr) https://www.joongang.co.kr/article/25492702
 - '구단 첫 해트트릭' 안재준, 친정팀 부천에 돌아왔다…강원서 GK 홍진혁... (sportschosun.com) https://www.sportschosun.com/football/2027-01-01/202701010100004440000184
-- V리그 ‘꼴찌’ SOOP, 갈 길 바쁜 GS칼텍스 잡고 창단 첫 연승 (chosun.com) https://www.chosun.com/sports/volleyball/2027/01/01/WWEL6T3ADFF6BBYJCWJ6DR2F3M/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-- "유학 온 20대 여성 2명 참변".. 가해 남성은 불내고 숨져 (jmbc.co.kr) http://www.jmbc.co.kr/news/view/71100
-- [오피셜] '변성환호' 사단 구성 완료...충남아산, 2027시즌 이끌 코칭·지... (goal.com) https://www.goal.com/kr/뉴스/a/blt4aee1dca2eac0d05
-- ‘막내팀’ SOOP, 새해 첫날 창단 첫 연승…GS 선두 탈환 저지 (donga.com) https://www.donga.com/news/Sports/article/all/20270101/135303570/1
-- 정미년 새벽 밝힌 태극전사들 “양처럼 뛰어 더 높은 곳으로" (mbn.co.kr) http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5239391

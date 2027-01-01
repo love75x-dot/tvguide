@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:10:55.878227+09:00",
+ "updated": "2027-01-01T21:33:30.019699+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
@@ -58,9 +58,15 @@
   },
   {
    "name": "부동산 호재",
-   "count": 4,
+   "count": 5,
    "pinned": true,
    "items": [
+    {
+     "title": "트럼프, 민주당 의회 출범 직전 ‘워싱턴 개조’ 속도…골프장 재개발 ...",
+     "link": "https://biz.heraldcorp.com/article/10986111?ref=naver",
+     "t": "2027-01-01T21:13:00+09:00",
+     "by": "biz.heraldcorp.com"
+    },
     {
      "title": "트럼프 행정부, '민주당 의회' 출범 직전 골프장 재개발 승인",
      "link": "https://www.yna.co.kr/view/AKR20270101065800009?input=1195m",
@@ -102,14 +108,26 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 25,
+   "count": 26,
    "pinned": true,
    "items": [
+    {
+     "title": "연봉 5% 올려준다고 냅다 이직?…사직서 던지기 전 알아야 할 ‘이직의...",
+     "link": "https://www.kyeonggi.com/article/20270101580123",
+     "t": "2027-01-01T21:22:00+09:00",
+     "by": "kyeonggi.com"
+    },
     {
      "title": "대구 올해 출생아 최대 2000만원…양육 수당 도 월 30만원",
      "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096261",
      "t": "2027-01-01T21:10:00+09:00",
      "by": "kyongbuk.co.kr"
+    },
+    {
+     "title": "아동 수당 개편·청년 335적금..강원, 새해 달라지는 점은?",
+     "link": "https://www.g1tv.co.kr/news?mid=1_207_6&newsid=353182",
+     "t": "2027-01-01T21:06:00+09:00",
+     "by": "g1tv.co.kr"
     },
     {
      "title": "연차 5일은 반일로 나눠 쓴다… 자영업자·프리랜서 육아수당 150만원",
@@ -140,25 +158,25 @@
      "link": "https://view.asiae.co.kr/article/2027010116553968186",
      "t": "2027-01-01T20:00:00+09:00",
      "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "'2026시즌 8골 4도움' 이승우, 국내선수 연봉킹 17억 6천만 원…공격포인...",
-     "link": "http://www.osen.co.kr/article/G1112931092",
-     "t": "2027-01-01T19:38:00+09:00",
-     "by": "osen.co.kr"
-    },
-    {
-     "title": "아동기본수당·청년 두배적금…새해 달라지는 충북 제도·시책",
-     "link": "http://www.cctimes.kr/news/articleView.html?idxno=944999",
-     "t": "2027-01-01T19:30:00+09:00",
-     "by": "cctimes.kr"
     }
    ]
   },
   {
    "name": "새해",
-   "count": 39,
+   "count": 40,
    "items": [
+    {
+     "title": "유럽중앙은행, 물가 잡지 못한 채 새해 맞아…3월 추가 금리 인상 가능...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856799",
+     "t": "2027-01-01T21:12:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "아동 수당 개편·청년 335적금..강원, 새해 달라지는 점은?",
+     "link": "https://www.g1tv.co.kr/news?mid=1_207_6&newsid=353182",
+     "t": "2027-01-01T21:06:00+09:00",
+     "by": "g1tv.co.kr"
+    },
     {
      "title": "2027년 새해, 무엇이 달라지나",
      "link": "https://www.tbc.co.kr/news/view?pno=20261230161013AE00954&id=215258",
@@ -176,24 +194,12 @@
      "link": "https://imnews.imbc.com/replay/2027/nwdesk/article/10004738_37004.html",
      "t": "2027-01-01T20:24:00+09:00",
      "by": "imnews.imbc.com"
-    },
-    {
-     "title": "[신년사] 이근수 대구 북구청장, 새해 '동행비상'···산단·교통망 키...",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1031098",
-     "t": "2027-01-01T20:12:00+09:00",
-     "by": "cnbnews.com"
-    },
-    {
-     "title": "새해부터 이런 혜택이? 2027년 달라지는 제도 보니",
-     "link": "https://news.jtbc.co.kr/article/NB12335877?influxDiv=NAVER",
-     "t": "2027-01-01T19:49:00+09:00",
-     "by": "jtbc.co.kr"
     }
    ]
   },
   {
    "name": "통합",
-   "count": 13,
+   "count": 12,
    "items": [
     {
      "title": "장명영 담양군의회 의장 “민생·재정 효율·광역 통합 대응으로 도약 ...",
@@ -208,13 +214,13 @@
      "by": "chungnamilbo.co.kr"
     },
     {
-     "title": "원희룡 \"대안 제시 없이 통합 외치는 건 실체없다\" [금요비대위]",
+     "title": "원희룡 \"대안 제시 없이 통합 외치는 건 실체없다\" [뉴스캐비닛]",
      "link": "https://www.imaeil.com/page/view/2027010118453620799",
      "t": "2027-01-01T18:46:00+09:00",
      "by": "imaeil.com"
     },
     {
-     "title": "원희룡 \"대안 제시 없이 통합 외치는 건 실체없다\" [뉴스캐비닛]",
+     "title": "원희룡 \"대안 제시 없이 통합 외치는 건 실체없다\" [금요비대위]",
      "link": "https://www.imaeil.com/page/view/2027010118453620799",
      "t": "2027-01-01T18:46:00+09:00",
      "by": "imaeil.com"
@@ -260,42 +266,6 @@
      "link": "https://view.asiae.co.kr/article/2027010118403664155",
      "t": "2027-01-01T18:40:00+09:00",
      "by": "view.asiae.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "도약",
-   "count": 12,
-   "items": [
-    {
-     "title": "장명영 담양군의회 의장 “민생·재정 효율·광역 통합 대응으로 도약 ...",
-     "link": "http://www.breaknews.com/1266360",
-     "t": "2027-01-01T20:24:00+09:00",
-     "by": "breaknews.com"
-    },
-    {
-     "title": "[신년사] 강기윤 창원시장 \"새 도약으로 시민 웃는 원년 만들겠다\"",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1031086",
-     "t": "2027-01-01T20:12:00+09:00",
-     "by": "cnbnews.com"
-    },
-    {
-     "title": "[신년사] 박동식 시장 \"우주항공복합도시 조성…더 큰 사천 도약\"",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1031092",
-     "t": "2027-01-01T20:12:00+09:00",
-     "by": "cnbnews.com"
-    },
-    {
-     "title": "[신년사] 김윤철 군수 \"소통·공감·화합으로 도약하는 합천 열 것\"",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1031138",
-     "t": "2027-01-01T20:06:00+09:00",
-     "by": "cnbnews.com"
-    },
-    {
-     "title": "조상호 세종시장 \"중앙부처 이전 확정…행정수도 완성 도약의 한 해\"",
-     "link": "http://www.cctimes.kr/news/articleView.html?idxno=944990",
-     "t": "2027-01-01T19:30:00+09:00",
-     "by": "cctimes.kr"
     }
    ]
   },
@@ -368,6 +338,42 @@
      "link": "https://www.etnews.com/20270101000095",
      "t": "2027-01-01T17:32:00+09:00",
      "by": "etnews.com"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 11,
+   "items": [
+    {
+     "title": "[신년사]'메이드 인 용인' 반도체 시대 개막…이상일 시장, 대도약 시동",
+     "link": "https://www.etnews.com/20270101000103",
+     "t": "2027-01-01T19:50:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "9천피 다시 갈까…반도체·금리가 가를 새해 증시",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20270101194742WjH",
+     "t": "2027-01-01T19:48:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "반도체 특수 업은 화성특례시, 울산 광역 시 1년 예산 제쳤다",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=02266486648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2027-01-01T19:35:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "반도체 호황 믿고 꺼낸 '기본사회'…200조 기금 소진땐 감당 불가",
+     "link": "https://www.hankyung.com/article/2027010152551",
+     "t": "2027-01-01T18:05:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "반도체 호황에 세금 100조 더 걷히자…李, 5년 만에 꺼낸 카드",
+     "link": "https://www.hankyung.com/article/2027010152551",
+     "t": "2027-01-01T18:05:00+09:00",
+     "by": "hankyung.com"
     }
    ]
   }

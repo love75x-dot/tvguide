@@ -1,5 +1,5 @@
 # 오늘의 글감 · 스포츠
-갱신: 2027-01-02 05:10 (한국 시간)
+갱신: 2027-01-02 05:48 (한국 시간)
 ## 지금 화제인 선수·팀
 - **K리그** (축구, 기사 113건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
 - **손흥민** (축구, 기사 32건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
@@ -15,7 +15,7 @@
 - **KBL** (농구, 기사 5건) · 많이 다룬 방향: 대표팀
 - **KLPGA** (골프, 기사 5건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **구자욱** (야구, 기사 5건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **쇼트트랙** (기타 종목, 기사 5건)
+- **김도영** (야구, 기사 5건) · 많이 다룬 방향: 이적·계약
 
 ## 지금 스포츠 이슈
 1. **새해 첫날** (언론사 19곳)
@@ -39,11 +39,15 @@
    - 오드리아나 19점… SOOP, GS칼텍스 꺾고 2연승 https://www.donga.com/news/Sports/article/all/20270102/135304310/2
    - '철벽 블로킹' 앞세운 SOOP…새해 첫 경기서 GS칼텍스 제압 [TF사진관] https://news.tf.co.kr/read/photomovie/2408012.htm
 6. **영입** (언론사 23곳)
+   - [오피셜] 서울 이랜드, ‘베테랑 골키퍼’ 구상민 영입…서진석·윤석주... https://www.goal.com/kr/뉴스/a/bltf46c1459f9122f5f
    - 강원FC, 중원에 '정교한 한 방' 장착... 박장한결 영입 https://www.stnsports.co.kr/news/articleView.html?idxno=327163
    - 미쳤다! 맨유, 김민재 영입 문의했는데…1월에 적으로 만나, 뮌헨은 재... https://www.sportschosun.com/football/2027-01-01/202701020100004720000200
-   - [오피셜] 강원FC, '195cm 크로아티아 센터백' 마트코 영입…수비진 높이... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103179
 
 ## 최근 24시간 스포츠 소식
+- "한 번은 이겨야 하지 않나" 1R 출신 국대 리베로, 트레이드 4개월 만에... (starnewskorea.com) https://www.starnewskorea.com/sports/2027/01/02/2027010115195156568
+- 롯데서 사이클링히트 폭발→트레이드→복덩이로 불렸는데, 왜 아직도 F... (osen.co.kr) http://www.osen.co.kr/article/G1112931181
+- '2027 KIA 최대 화두’ 천하의 베츠도 고생했던 유격수 전환, 김도영은 ... (maniareport.com) https://www.maniareport.com/view.php?ud=20270102053619314291b55a0d56_19
+- [오피셜] 서울 이랜드, ‘베테랑 골키퍼’ 구상민 영입…서진석·윤석주... (goal.com) https://www.goal.com/kr/뉴스/a/bltf46c1459f9122f5f
 - [오피셜] "韓·中 축구 수준 비슷하다"던 K리그 특급 공격수의 근황…제... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553832065
 - 안세영 우승만 11번, 2026년 10개국 15개 도시 찍었다... 출전 대회 개최... (starnewskorea.com) https://www.starnewskorea.com/sports/2027/01/02/2026123108015061131
 - [오피셜] 손흥민처럼 될 줄 알았는데…'칠레 축구의 전설' 산체스, MLS서... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701949
@@ -70,7 +74,3 @@
 - 이강인 새해 축포 쏠까? 우승 싸움 아직 안 끝났다! 아틀레티코, 라리가... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010117293418075
 - [오피셜] 안세영 초대형 세계신기록 보인다! '세계 최초' 50억 성큼…역... (xportsnews.com) https://www.xportsnews.com/article/2234504
 - '미쳤다' 1번부터 9번까지 '도미니카공화국급 타선'… 2027년 KBO 투수들... (maniareport.com) https://www.maniareport.com/view.php?ud=20270102015247361191b55a0d56_19
-- 하계유니버시아드-쇼트트랙 선수권 등 국내 개최 (donga.com) https://www.donga.com/news/Sports/article/all/20270102/135304313/3
-- 오드리아나 19점… SOOP, GS칼텍스 꺾고 2연승 (donga.com) https://www.donga.com/news/Sports/article/all/20270102/135304310/2
-- [핌 포커스] 문동주·엄상백에 김민우까지…한화가 기다리는 '천군만마... (newspim.com) https://www.newspim.com/news/view/20270102000002
-- 미쳤다! 맨유, 김민재 영입 문의했는데…1월에 적으로 만나, 뮌헨은 재... (sportschosun.com) https://www.sportschosun.com/football/2027-01-01/202701020100004720000200

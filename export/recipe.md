@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2027-01-02 05:10 (한국 시간)
+갱신: 2027-01-02 05:48 (한국 시간)
 ## 지금 뜨는 요리
 - **재차** (흑백요리사)
 
@@ -10,4 +10,3 @@
 - 송혜교·공유 '천천히 강렬하게' 시청경험률 35%…'흑백 요리 사3' 기대감... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16314885
 - 아이유 신곡 ‘굿 걸 레시피 ’ KBS 부적격 판정…컴백 앞뒀는데 왜? (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10984736?ref=naver
 - KBS 가요심의서 아이유 '굿 걸 레시피 ' 부적격…신보 12곡 중 11곡은 적격 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856237
-- "남은 밥, 볶지 말고 구워보세요"…해외서 난리 난 레시피 (ajunews.com) https://www.ajunews.com/view/20261229165223660

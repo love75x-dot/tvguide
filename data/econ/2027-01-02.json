@@ -1,7 +1,78 @@
 {
  "date": "2027-01-02",
- "updated": "2027-01-02T05:10:48.278038+09:00",
+ "updated": "2027-01-02T05:48:22.405823+09:00",
  "articles": [
+  {
+   "title": "美정부 전산망 노리는 AI 해킹…버지니아 등 5개 주 비상사태 선포",
+   "link": "https://www.news1.kr/world/usa-canada/6405486",
+   "t": "2027-01-02T05:46:00+09:00",
+   "by": "news1.kr",
+   "tags": [
+    "월급·생활경제"
+   ],
+   "end": null
+  },
+  {
+   "title": "국제 금값 16% 하락에 국내는 24%…월가 \"올해 최대 40% 반등 여지\"",
+   "link": "https://www.the-today.com/news/articleView.html?idxno=96038",
+   "t": "2027-01-02T05:40:00+09:00",
+   "by": "the-today.com",
+   "tags": [
+    "금리·물가"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "모비스 2%대 상승·덕성은 소폭 내려…초전도체주 종목별 희비",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640676",
+   "t": "2027-01-02T05:36:00+09:00",
+   "by": "cbci.co.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "AI 투자 성과 입증이 2027년 아시아 최대 변수…\"실패 땐 증시·설비투자...",
+   "link": "https://www.the-today.com/news/articleView.html?idxno=96037",
+   "t": "2027-01-02T05:32:00+09:00",
+   "by": "the-today.com",
+   "tags": [
+    "부동산"
+   ],
+   "end": null
+  },
+  {
+   "title": "'6억대' 동작구 아파트 ...고령층은 많지만 [권준호의 요·아·정]",
+   "link": "https://www.fnnews.com/news/202612310819401412",
+   "t": "2027-01-02T05:31:00+09:00",
+   "by": "fnnews.com",
+   "tags": [
+    "부동산"
+   ],
+   "end": null
+  },
+  {
+   "title": "기대 낮춘 증권가...새해 증시 변수는 '금리·AI'",
+   "link": "https://www.ytn.co.kr/_ln/0102_202701020526515947",
+   "t": "2027-01-02T05:26:00+09:00",
+   "by": "ytn.co.kr",
+   "tags": [
+    "주식·환율"
+   ],
+   "end": null
+  },
+  {
+   "title": "전남광주시, 광주미래차모빌리티진흥원 제8대 원장에 정광복씨 선임",
+   "link": "http://www.breaknews.com/1266379",
+   "t": "2027-01-02T05:24:00+09:00",
+   "by": "breaknews.com",
+   "tags": [
+    "교통·개발"
+   ],
+   "end": null
+  },
   {
    "title": "이엘 \"출입증 생기고 월급 도 받아\"…신입 라디오 DJ 일상 [RE:TV]",
    "link": "https://www.news1.kr/entertain/broadcast-tv/6405430",
@@ -10,7 +81,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "새해 과제 산적...민주, 민심 회복·당내 통합 관건",
@@ -20,7 +92,8 @@
    "tags": [
     "부동산"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "[강대웅의 정문일침(頂門一鍼)] 조용호 시장에게 거는 새해 기대, 경제...",
@@ -30,7 +103,8 @@
    "tags": [
     "부동산"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "'1만피' 꿈에서 깬 증권가…새해 코스피 반등의 조건은",
@@ -52,7 +126,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "변호사 비밀유지권 보장… 대형 상장社 전자주총 실시",
@@ -61,6 +136,17 @@
    "by": "lawtimes.co.kr",
    "tags": [
     "월급·생활경제"
+   ],
+   "end": null,
+   "gov": false
+  },
+  {
+   "title": "강삼영 강원교육감의 교육 혁신, 학력은 높이고 배움의 격차는 줄인다",
+   "link": "https://www.ajunews.com/view/20270102000039398",
+   "t": "2027-01-02T05:02:00+09:00",
+   "by": "ajunews.com",
+   "tags": [
+    "정부 정책"
    ],
    "end": null
   },
@@ -72,7 +158,8 @@
    "tags": [
     "부동산"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "신현송 첫 신년사…세종 이전 놓고 어떤 메시지 낼까[한은 미리보기]",
@@ -94,7 +181,8 @@
    "tags": [
     "주식·환율"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "'與 심장부' 광주의 변심…\"40년 살았지만 이렇게 정 떨어진 건 처음\"",
@@ -104,7 +192,8 @@
    "tags": [
     "부동산"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "5대 금융 회장 새해 화두 '고객 보호'…해킹·고 금리 에 '안전판'",
@@ -138,7 +227,8 @@
    "tags": [
     "월급·생활경제"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "공항버스와 직행 열차, 숙소까지 짐 끌 거리로 비교",
@@ -148,7 +238,8 @@
    "tags": [
     "교통·개발"
    ],
-   "end": null
+   "end": null,
+   "gov": false
   },
   {
    "title": "전남광주 철도 5개 노선, 제5차 국가 철도 망 반영…총 11조2337억원 규모",
@@ -343,7 +434,8 @@
    "t": "2027-01-02T01:42:00+09:00",
    "by": "donga.com",
    "tags": [
-    "금리·물가"
+    "금리·물가",
+    "정부 정책"
    ],
    "end": null,
    "gov": false
@@ -495,6 +587,16 @@
    "gov": false
   },
   {
+   "title": "李, 신년사서 “함께 도약하는 K성장 시대로”",
+   "link": "https://www.chosun.com/politics/politics_general/2027/01/02/XVHD4DLGTNFEJMPB3F4NK5BGSE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "t": "2027-01-02T00:50:00+09:00",
+   "by": "chosun.com",
+   "tags": [
+    "정부 정책"
+   ],
+   "end": null
+  },
+  {
    "title": "11년 만에 가장 센 달러",
    "link": "https://www.chosun.com/economy/money/2027/01/02/FX5QMAFTIFCCBHZFIVJ7JPCWGQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
    "t": "2027-01-02T00:45:00+09:00",
@@ -560,6 +662,16 @@
    ],
    "end": null,
    "gov": false
+  },
+  {
+   "title": "“주인공 될 수 없던 운명… ‘아름답다’ 탄성 터질 종이 세계에 내놓...",
+   "link": "https://www.chosun.com/national/weekend/2027/01/02/EKM4NCHUKVEBTHEGJ5ZTRXN3V4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "t": "2027-01-02T00:31:00+09:00",
+   "by": "chosun.com",
+   "tags": [
+    "정부 정책"
+   ],
+   "end": null
   },
   {
    "title": "김밥값 5.4% 올라 외식 메뉴 중 상승 률 최고… 올해도 외식 물가 오름세...",
@@ -741,6 +853,16 @@
    "gov": false
   },
   {
+   "title": "[사설] 다시 '기본사회' 띄우기…지속 가능성 먼저 따져봐야",
+   "link": "https://www.hankyung.com/article/2027010152431",
+   "t": "2027-01-02T00:08:00+09:00",
+   "by": "hankyung.com",
+   "tags": [
+    "정부 정책"
+   ],
+   "end": null
+  },
+  {
    "title": "12월 공매도 비중 10% 이상 173→76종목",
    "link": "https://www.kjdaily.com/article.php?aid=1798815904696871276",
    "t": "2027-01-02T00:06:00+09:00",
@@ -861,7 +983,8 @@
    "t": "2027-01-02T00:01:00+09:00",
    "by": "tf.co.kr",
    "tags": [
-    "경제 이슈"
+    "경제 이슈",
+    "정부 정책"
    ],
    "end": null,
    "gov": false

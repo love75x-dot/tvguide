@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2027-01-02 05:10 (한국 시간)
+갱신: 2027-01-02 05:48 (한국 시간)
 ## 지금 자동차 이슈
 1. **트럼프** (언론사 62곳)
    - "미국이 전세계 가장 핫한 나라"…트럼프의 자화자찬 신년 메시지 https://news.sbs.co.kr/news/endPage.do?news_id=N1008919860&plink=ORI&cooper=NAVER
@@ -51,9 +51,9 @@
    - 볼보코리아 딜러관리시스템 해킹 …고객 개인정보 유출 가능성 조사 https://www.cbci.co.kr/news/articleView.html?idxno=640654
    - 서울대 이어 연세대 미래캠퍼스도 개인정보 유출 https://byline.network/?p=9004111222634018
 2. **해킹** (언론사 56곳)
+   - 美정부 전산망 노리는 AI 해킹 …버지니아 등 5개 주 비상사태 선포 https://www.news1.kr/world/usa-canada/6405486
+   - AI 해킹 위협 확산...미국 5개 주에서 비상사태 선포 https://www.ytn.co.kr/_ln/0104_202701020534014135
    - 정보 유출·해킹 홍역 치른 韓통신 3사…새해 AI 사업 '박차' https://www.nocutnews.co.kr/news/6629820?utm_source=naver&utm_medium=article&utm_campaign=20270102050100
-   - 5대 금융 회장 새해 화두 '고객 보호'…해킹·고금리에 '안전판' https://www.news1.kr/finance/general-finance/6404492
-   - 볼보코리아, 딜러관리시스템 해킹 …고객 개인정보 유출 조사중 https://www.jasm.co.kr/news/view/329724/?sc=Naver
 3. **보안** (언론사 36곳)
    - AI 해킹에 비상사태 선포한 美 5개 주…주정부 보안 역량 한계 드러나 https://www.g-enews.com/view.php?ud=202701011622243127fda4f5ab74_1
    - [2027 보안리더] 이원태 "보안 부채 민낯...대한민국 사이버보안 리셋해... https://zdnet.co.kr/view/?no=20270101215023
@@ -66,12 +66,14 @@
    - 정보 유출·해킹 홍역 치른 韓통신 3사…새해 AI 사업 '박차' https://www.nocutnews.co.kr/news/6629820?utm_source=naver&utm_medium=article&utm_campaign=20270102050100
    - '1만피' 꿈에서 깬 증권가…새해 코스피 반등의 조건은 https://www.nocutnews.co.kr/news/6629853?utm_source=naver&utm_medium=article&utm_campaign=20270102050101
    - 5대 금융 회장 새해 화두 '고객 보호'…해킹·고금리에 '안전판' https://www.news1.kr/finance/general-finance/6404492
-6. **반도체** (언론사 18곳)
+6. **반도체** (언론사 17곳)
    - [Rebuild Korea 신년기획 | ④자본시장] 반도체 쏠림과 차세대 성장기업 ... https://www.newsway.co.kr/news/view?ud=2026121015235345952
    - AI 투자 더 늘어난다…데이터센터 암초에도 K 반도체 는 ‘이상 무’ https://www.joongang.co.kr/article/25492714
    - 라이칭더 "대만산 반도체 는 중국산 아니다"…트럼프 발언에 TSMC 미국 투... https://www.jemin.com/news/articleView.html?idxno=856805
 
 ## 최근 자동차·오토바이 소식
+- 로봇으로 맞붙는 車부품사들…현대모비스·HL만도, CES서 새 먹거리 경쟁 (newsis.com) https://www.newsis.com/view/NISX20261231_0003931476
+- 전남광주시, 광주미래차모빌리티진흥원 제8대 원장에 정광복씨 선임 (breaknews.com) http://www.breaknews.com/1266379
 - 올해 예산·정책 속 기후행동은?…새해엔 나도 실천해볼까 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6629851?utm_source=naver&utm_medium=article&utm_campaign=20270102050101
 - '1만피' 꿈에서 깬 증권가…새해 코스피 반등의 조건은 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6629853?utm_source=naver&utm_medium=article&utm_campaign=20270102050101
 - 관세 이어 통관 문턱 높인 멕시코…한국의 북미 수출 새 변수 (g-enews.com) https://www.g-enews.com/view.php?ud=202701012058036064fda4f5ab74_1
@@ -90,10 +92,13 @@
 - 미국, 중국 차 진입 막고 캐나다산엔 35% 관세 (joongang.co.kr) https://www.joongang.co.kr/article/25492760
 - 정의선, 새해 첫 무대는 CES 2027…현대차 로봇 사업 확장 시험대 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000100121
 - 트럼프, 미국 공장 증설 기업에 자동차 관세 10% 혜택…현대차도 수혜 ... (voakorea.com) https://www.voakorea.com/a/8242691.html
-- 트럼프, 집권 3년 차 새해 메시지…"압도적 초강대국 지위 확고히, 질주... (fnnews.com) https://www.fnnews.com/news/202701020113407042
-- 테슬라 모델3·모델Y 4개 트림 최대 170만원 인상…보급형은 동결 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3798846
 
 ## 최근 IT 소식
+- 美정부 전산망 노리는 AI 해킹 …버지니아 등 5개 주 비상사태 선포 (news1.kr) https://www.news1.kr/world/usa-canada/6405486
+- 문일현 중국정법대 교수 "시진핑 4기, 한국에 '대만 불개입' 확약 요구할... (news1.kr) https://www.news1.kr/world/northeast-asia/6404319
+- AI 해킹 위협 확산...미국 5개 주에서 비상사태 선포 (ytn.co.kr) https://www.ytn.co.kr/_ln/0104_202701020534014135
+- 화려하거나 알뜰하거나...2026년 희비 가른 '양극화 소비' (ytn.co.kr) https://www.ytn.co.kr/_ln/0102_202701020529339020
+- 맥북 네오 2세대, 2027년 2~3월 A19 프로·램 12GB 탑재설…외관은 색상만... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188377
 - 제미나이, 신호 끊겨도 Gemma 4로 답한다…2.6GB 오프라인 채팅 코드 발... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188376
 - 정보 유출·해킹 홍역 치른 韓통신 3사…새해 AI 사업 '박차' (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6629820?utm_source=naver&utm_medium=article&utm_campaign=20270102050100
 - '1만피' 꿈에서 깬 증권가…새해 코스피 반등의 조건은 (nocutnews.co.kr) https://www.nocutnews.co.kr/news/6629853?utm_source=naver&utm_medium=article&utm_campaign=20270102050101
@@ -109,8 +114,3 @@
 - K2 전차·지원 차량 133대 직접 조립하는 폴란드…부품은 누가 공급할까 (g-enews.com) https://www.g-enews.com/view.php?ud=202701011757404550fbbec65dfb_1
 - 비트코인 ETF, 첫 연간 순유출 72억 9,000만 달러…연초 유입분 모두 지... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188371
 - 삼성 첫 안드로이드 노트북 원UI 화면 첫선…폰 앱 스트리밍·멀티 컨트... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188370
-- 챗GPT 스카이다이브가 윈도우에 먼저 왔다…마이크로소프트 코파일럿은... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188369
-- '파판7'·'갓 오브 워'·'포켓몬' 신작 몰린 2027년…국내 게임 사도 1분... (xportsnews.com) https://www.xportsnews.com/article/2234360
-- 2027년 코스피 9000선 열리나…증권사 8곳 전망은 4300~9000 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000100308
-- 볼보코리아, 딜러관리시스템 해킹 …고객 개인정보 유출 조사중 (jasm.co.kr) https://www.jasm.co.kr/news/view/329724/?sc=Naver
-- [신년사] 이동철 여신금융협회장 "디지털 금융 혁신·생산적 금융 대전... (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=92651

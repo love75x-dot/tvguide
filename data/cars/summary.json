@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T23:10:45.360308+09:00",
+ "updated": "2027-01-02T00:08:37.587821+09:00",
  "hot": [
   {
    "name": "모델 Y",
    "count": 24,
    "prev": 0,
-   "rise": -2,
+   "rise": -33,
    "moto": false,
    "why": [
     "판매 1위"
@@ -15,7 +15,7 @@
    "name": "모델 3",
    "count": 19,
    "prev": 0,
-   "rise": -6,
+   "rise": -38,
    "moto": false,
    "why": []
   },
@@ -23,7 +23,7 @@
    "name": "그랜저",
    "count": 7,
    "prev": 0,
-   "rise": 1,
+   "rise": -32,
    "moto": false,
    "why": [
     "중고차 시세",
@@ -34,23 +34,23 @@
    "name": "필랑트",
    "count": 6,
    "prev": 8,
-   "rise": 14,
+   "rise": -28,
    "moto": false,
    "why": []
   },
   {
    "name": "렉스턴",
    "count": 6,
-   "prev": 9,
-   "rise": -23,
+   "prev": 7,
+   "rise": -55,
    "moto": false,
    "why": []
   },
   {
    "name": "쏘렌토",
    "count": 3,
-   "prev": 1,
-   "rise": 3,
+   "prev": 0,
+   "rise": -34,
    "moto": false,
    "why": [
     "판매 1위"
@@ -60,7 +60,7 @@
    "name": "그랑 콜레오스",
    "count": 3,
    "prev": 0,
-   "rise": -1,
+   "rise": -35,
    "moto": false,
    "why": []
   },
@@ -68,7 +68,7 @@
    "name": "아반떼",
    "count": 2,
    "prev": 1,
-   "rise": 3,
+   "rise": -32,
    "moto": false,
    "why": [
     "중고차 시세"
@@ -77,8 +77,8 @@
   {
    "name": "PV5",
    "count": 2,
-   "prev": 4,
-   "rise": -13,
+   "prev": 3,
+   "rise": -44,
    "moto": false,
    "why": []
   },
@@ -86,7 +86,7 @@
    "name": "E클래스",
    "count": 2,
    "prev": 0,
-   "rise": 10,
+   "rise": -17,
    "moto": false,
    "why": [
     "중고차 시세"

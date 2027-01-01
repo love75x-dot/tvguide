@@ -1,8 +1,8 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-01 23:10 (한국 시간)
+갱신: 2027-01-02 00:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 33건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **독감** (질환·증상, 기사 19건) · 많이 다룬 방향: 효능, 부작용
+- **혈당** (질환·증상, 기사 32건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **독감** (질환·증상, 기사 20건) · 많이 다룬 방향: 효능, 부작용
 - **콜레스테롤** (질환·증상, 기사 16건) · 많이 다룬 방향: 먹는 법, 부작용
 - **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법
 - **수면** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법
@@ -18,6 +18,11 @@
 - **칼슘** (영양제, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- “남들보다 피부 빨리 늙는다”… 식탁서 치워야 할 ‘흔한 음식’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122800908.html
+- "수치 높다고 고기·곡류 끊지 마세요"…서울대 교수의 새해 건강관리 ... (newsis.com) https://www.newsis.com/view/NISX20270101_0003932163
+- 돼지 체외 수정란 이식 후 임신율 6.3%→33.3%…수퇘지 사전 선별 효과 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=73267
+- 압구정노인복지관, '자비 나눔 건강 밥상' 개최 (bulkyo21.com) http://www.bulkyo21.com/news/articleView.html?idxno=66101
+- 전국 34개 주 독감 확산…사망자 9,700명 넘어 (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=514445
 - 가슴에 ‘작은 멍울’ 생긴 60대 여성… 유방암 아닌 ‘폐암 4기’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801140.html
 - 새해부터 ‘이것’ 평생 금지…“자유 국가에서 왜” vs “좋은 일” 난... (seoul.co.kr) https://www.seoul.co.kr/news/international/2027/01/01/20270101500169?wlog_tag3=naver
 - '명의' 김광일 교수와 알아보는 가속노화의 원인과 노화 방지 (enter.etoday.co.kr) https://enter.etoday.co.kr/news/view/307491
@@ -43,8 +48,3 @@
 - 80대도 근력 키울 수 있어요… 집에서 소소하게 실천하는 근력운동 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101577.html
 - "증상 없어 더 무섭다"… 50대 이상 2명 중 1명 앓는 '골감소증' 경고등... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122913514769144
 - 운동 할 때 좋아하는 음악 들으면 덜 힘들고 운동 능력도 향상 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634596
-- 건강에 좋대서 먹었는데, ‘가짜’ 있다고?…발사믹 식초 구분하는 3가... (kormedi.com) https://kormedi.com/?p=2933578
-- 50세 이상 10명 중 6명 골밀도 저하…새해 건강 관리 , 뼈부터 챙겨야 (seoul.co.kr) https://www.seoul.co.kr/news/society/health-medical/2027/01/01/20270101500135?wlog_tag3=naver
-- 허리 통증 사라졌다고 다 나은 것 아니다… 치료 후 ‘운동재활’ 중요 (segyebiz.com) http://www.segyebiz.com/newsView/20270101507045?OutUrl=naver
-- 독감 환자 4.7만 명 분석…마황탕 처방 시 입원율 34% 감소 (cwn.kr) https://www.cwn.kr/news/articleView.html?idxno=65499
-- "암으로 갈 뻔했다" 털어놓은 유세윤…뜻밖의 건강이상 고백 (fnnews.com) https://www.fnnews.com/news/202701011414517855

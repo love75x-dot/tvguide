@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T23:10:45.360308+09:00",
+ "updated": "2027-01-02T00:08:37.587821+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 33,
+   "count": 32,
    "angles": [
     "부작용",
     "먹는 법",
@@ -46,12 +46,18 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 19,
+   "count": 20,
    "angles": [
     "효능",
     "부작용"
    ],
    "items": [
+    {
+     "title": "전국 34개 주 독감 확산…사망자 9,700명 넘어",
+     "link": "https://www.radiokorea.com/news/article.php?uid=514445",
+     "t": "2027-01-01T23:20:00+09:00",
+     "by": "radiokorea.com"
+    },
     {
      "title": "독감 환자 4.7만 명 분석…마황탕 처방 시 입원율 34% 감소",
      "link": "https://www.cwn.kr/news/articleView.html?idxno=65499",
@@ -75,12 +81,6 @@
      "link": "https://www.news1.kr/entertain/celebrity-topic/6404830",
      "t": "2026-12-31T16:48:00+09:00",
      "by": "news1.kr"
-    },
-    {
-     "title": "투어스 지훈, A형 독감 여파 생방송 결국 '불참'",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798018",
-     "t": "2026-12-31T16:46:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   },

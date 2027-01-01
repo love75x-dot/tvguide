@@ -1,21 +1,21 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2027-01-01 08:08 (한국 시간)
+갱신: 2027-01-01 09:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 65건) · 많이 다룬 방향: 주의, 절약, 방법
+- **난방** (계절 살림, 기사 62건) · 많이 다룬 방향: 주의, 절약, 방법
 - **김장** (계절 살림, 기사 33건)
 - **전기요금** (생활비·절약, 기사 29건) · 많이 다룬 방향: 절약, 주의
 - **관리비** (생활비·절약, 기사 20건) · 많이 다룬 방향: 절약
 - **페인트** (인테리어·가구, 기사 12건)
 - **동파** (계절 살림, 기사 9건) · 많이 다룬 방향: 방법, 주의
-- **보일러** (계절 살림, 기사 9건) · 많이 다룬 방향: 절약, 방법
+- **보일러** (계절 살림, 기사 8건) · 많이 다룬 방향: 절약, 방법
 - **절약** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 방법
+- **정리** (정리·수납, 기사 4건) · 많이 다룬 방향: 절약, 방법
 - **가습기** (계절 살림, 기사 3건)
 - **결로** (청소·세탁, 기사 3건)
 - **난방비** (생활비·절약, 기사 3건)
-- **생활비** (생활비·절약, 기사 3건)
 - **이사** (정리·수납, 기사 3건)
-- **정리** (정리·수납, 기사 3건) · 많이 다룬 방향: 방법
 - **곰팡이** (청소·세탁, 기사 2건) · 많이 다룬 방향: 방법
+- **다이소** (주방·생활용품, 기사 2건)
 
 ## 지금 후기 쓰기 좋은 상품 (어제 클릭 상승)
 - **기저귀** (출산·육아) 클릭 ▲200% · 블로그 후기 1379361
@@ -33,6 +33,13 @@
 - 할인행사: 십일절, 블프, 넾다세일
 
 ## 최근 리빙 소식
+- 라헨느코리아, 에너지 취약계층에 3,500만원 상당 전기매트 기부...따뜻... (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=2026123112590941549aeda69934_7
+- 하이오커피, 에너지 취약계층 겨울나기 지원…부산연탄은행에 1,000만 원... (e2news.com) http://www.e2news.com/news/articleView.html?idxno=337707
+- [신년 인터뷰] 한국가스공사 홍의락 사장 "에너지 공공성 지키며 대한민... (gasnews.com) https://www.gasnews.com/news/articleView.html?idxno=128422
+- 하이오커피, 부산 범일동에 연탄 1만 장 선물...에너지 취약계층 겨울나... (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=20261231144048254637600e7ec7_30
+- “매장 비워라” 터질 게 터졌다… 전기 료도 못 내는 홈플러스 매각은 진... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10985869?ref=naver
+- 양천구, “새해 놓치지 말아야 할 혜택은?”…달라지는 양천생활 52선 공... (siminilbo.co.kr) https://siminilbo.co.kr/news/newsview.php?ncode=1160263136336510
+- 주현영, 집 공개…“돈 아끼려고 시작한 정리 ” 수준급 수납 실력 (sports.donga.com) https://sports.donga.com/ent/article/all/20270101/135301337/1
 - "소재지·면적·가격 필수 기재"…당근으로 집 팔다 최대 500만원 문다 (newsis.com) https://www.newsis.com/view/NISX20261229_0003927051
 - 양천구, 올해 달라지는 양천생활 52선 공개 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2037470
 - [신년특집] 수요지와 거리 따지던 데이터센터, 이제는 전력확보가 관건 (e2news.com) http://www.e2news.com/news/articleView.html?idxno=337577
@@ -46,10 +53,3 @@
 - 신춘문예-소설 [2027 신년특집] (segye.com) https://www.segye.com/newsView/20261215520100?OutUrl=naver
 - "밥하고 빨래하던 시대는 끝?"⋯LG가 그리는 '가사노동 해방'의 미래[르... (inews24.com) http://www.inews24.com/view/9994116
 - "서울 신축을 이 가격에?"…연봉 1억4000만원 부부도 기회 [집 나와라 뚝... (fnnews.com) https://www.fnnews.com/news/202612311425027333
-- 내 삶과 기업 현장 바꾸는 2027년…주거·세금 지원 늘고 전기요금 차등 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261231026387856
-- 재생에너지 20년 장기계약 시대, 발전사업자는 수익 안정성·정부는 발... (businesspost.co.kr) https://www.businesspost.co.kr/BP?command=article_view&num=455590
-- 농촌 공동생활홈, 겨울 난방 비 나누는 공동주거 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434783
-- "발전기 돌리는 90년 된 구옥"…김민 동두천 집, 시세와 가치는 (newsis.com) https://www.newsis.com/view/NISX20261230_0003928848
-- 치킨집 '돈쭐'부터 CES 출장길까지…현장·실리·혁신으로 여는 추경호... (hidomin.com) https://www.hidomin.com/news/articleView.html?idxno=736221
-- [위키꿀팁] 이불은 '면 시트'로 싸 두세요…이불장 열기 겁나던 봄이 달... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188156
-- 커피 찌꺼기, 다시백에 담아 '여기' 붙여보세요… 살림꾼도 이마를 탁 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188143

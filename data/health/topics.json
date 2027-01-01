@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T08:08:38.688032+09:00",
+ "updated": "2027-01-01T09:08:31.176072+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 49,
+   "count": 50,
    "angles": [
     "부작용",
     "먹는 법",
@@ -12,6 +12,12 @@
     "효능"
    ],
    "items": [
+    {
+     "title": "공복 혈당 은 정상인데 당화혈색소는 ‘전단계’?",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=01968006648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2027-01-01T09:07:00+09:00",
+     "by": "edaily.co.kr"
+    },
     {
      "title": "“새해 떡국, 혈당 걱정된다면?”…김소형 한의사, 떡 줄이고 넣은 ‘이...",
      "link": "https://kormedi.com/?p=2932417",
@@ -35,12 +41,6 @@
      "link": "https://www.segye.com/newsView/20270101500855?OutUrl=naver",
      "t": "2027-01-01T05:02:00+09:00",
      "by": "segye.com"
-    },
-    {
-     "title": "“떡 양 줄이고 ‘이것’ 넣어라” 김소형 박사가 만든 ‘ 혈당 관리 떡...",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002421.html",
-     "t": "2027-01-01T03:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   },
@@ -702,6 +702,32 @@
    ]
   },
   {
+   "name": "칼슘",
+   "kind": "영양제",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "뼈 건강에 칼슘만 챙겼다면?... 놓치지 말아야 할 '이 영양소'",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72112",
+     "t": "2027-01-01T09:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "교원 빨간펜, 단백질·칼슘·프로바이오틱스 담은 건기식 선보여",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612301406205066204ead0791_12",
+     "t": "2026-12-30T14:08:00+09:00",
+     "by": "lawissue.co.kr"
+    },
+    {
+     "title": "\"단백질·칼슘·유산균을 한 포에\" 교원빨간펜, 건기식 '에브리채움' 출...",
+     "link": "https://www.catchnews.kr/news/articleView.html?idxno=132225",
+     "t": "2026-12-30T10:38:00+09:00",
+     "by": "catchnews.kr"
+    }
+   ]
+  },
+  {
    "name": "피로",
    "kind": "질환·증상",
    "count": 3,
@@ -851,26 +877,6 @@
      "link": "http://www.kwangju.co.kr/article.php?aid=1798510800806734389",
      "t": "2026-12-29T11:26:00+09:00",
      "by": "kwangju.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "칼슘",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "교원 빨간펜, 단백질·칼슘·프로바이오틱스 담은 건기식 선보여",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612301406205066204ead0791_12",
-     "t": "2026-12-30T14:08:00+09:00",
-     "by": "lawissue.co.kr"
-    },
-    {
-     "title": "\"단백질·칼슘·유산균을 한 포에\" 교원빨간펜, 건기식 '에브리채움' 출...",
-     "link": "https://www.catchnews.kr/news/articleView.html?idxno=132225",
-     "t": "2026-12-30T10:38:00+09:00",
-     "by": "catchnews.kr"
     }
    ]
   },

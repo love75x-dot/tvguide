@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:08:38.688032+09:00",
+ "updated": "2027-01-01T09:08:31.176072+09:00",
  "hot": [
   {
    "name": "그랜저",
@@ -29,6 +29,14 @@
    "why": []
   },
   {
+   "name": "필랑트",
+   "count": 4,
+   "prev": 7,
+   "rise": -22,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "모델 Y",
    "count": 4,
    "prev": 0,
@@ -37,6 +45,14 @@
    "why": [
     "판매 1위"
    ]
+  },
+  {
+   "name": "그랑 콜레오스",
+   "count": 2,
+   "prev": 0,
+   "rise": -1,
+   "moto": false,
+   "why": []
   },
   {
    "name": "GV90",
@@ -50,7 +66,7 @@
    "name": "아반떼",
    "count": 2,
    "prev": 1,
-   "rise": -30,
+   "rise": 3,
    "moto": false,
    "why": [
     "중고차 시세"
@@ -65,14 +81,6 @@
    "why": []
   },
   {
-   "name": "필랑트",
-   "count": 2,
-   "prev": 7,
-   "rise": -22,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "E클래스",
    "count": 2,
    "prev": 0,
@@ -81,14 +89,6 @@
    "why": [
     "중고차 시세"
    ]
-  },
-  {
-   "name": "코나",
-   "count": 1,
-   "prev": 8,
-   "rise": -30,
-   "moto": false,
-   "why": []
   }
  ],
  "calendar": [

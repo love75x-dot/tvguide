@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T08:08:38.688032+09:00",
+ "updated": "2027-01-01T09:08:31.176072+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 65,
+   "count": 62,
    "angles": [
     "주의",
     "절약",
@@ -244,7 +244,7 @@
   {
    "name": "보일러",
    "kind": "계절 살림",
-   "count": 9,
+   "count": 8,
    "angles": [
     "절약",
     "방법"
@@ -314,6 +314,41 @@
      "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670930",
      "t": "2026-12-30T11:44:00+09:00",
      "by": "kfenews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "정리",
+   "kind": "정리·수납",
+   "count": 4,
+   "angles": [
+    "절약",
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "주현영, 집 공개…“돈 아끼려고 시작한 정리 ” 수준급 수납 실력",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135301337/1",
+     "t": "2027-01-01T08:13:00+09:00",
+     "by": "sports.donga.com"
+    },
+    {
+     "title": "새해 첫날부터 청소하고 싶어진다면 '5분 정리 '부터",
+     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34423",
+     "t": "2027-01-01T06:22:00+09:00",
+     "by": "jhealthmedia.joins.com"
+    },
+    {
+     "title": "최대 700만원 혜택…'2027 삼성전자 세일 페스타 (삼세페)' 조건 총 정리",
+     "link": "https://www.wikitree.co.kr/articles/1188004",
+     "t": "2026-12-31T12:14:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "[위키 꿀팁 ] '헌 달력' 접어 보세요…연말정산 영수증 정리 함 안 사도 됩...",
+     "link": "https://www.wikitree.co.kr/articles/1187808",
+     "t": "2026-12-30T19:10:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -396,32 +431,6 @@
    ]
   },
   {
-   "name": "생활비",
-   "kind": "생활비·절약",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "도민 소득 증대와 생활비 부담 완화 통해 ‘체감성장’ 실현",
-     "link": "https://sjbnews.com/news/news.php?number=896784",
-     "t": "2026-12-30T19:01:00+09:00",
-     "by": "sjbnews.com"
-    },
-    {
-     "title": "전북도, 2027년 162개 시책 바뀐다…도민 생활비·소득 지원 확대",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726630",
-     "t": "2026-12-30T14:22:00+09:00",
-     "by": "newsfreezone.co.kr"
-    },
-    {
-     "title": "[2027 달라지는 부산①] 시민의 일상은 어떻게 바뀌나… 생활비 부담 낮...",
-     "link": "https://www.viva100.com/article/20261228501066",
-     "t": "2026-12-29T08:38:00+09:00",
-     "by": "viva100.com"
-    }
-   ]
-  },
-  {
    "name": "이사",
    "kind": "정리·수납",
    "count": 3,
@@ -444,34 +453,6 @@
      "link": "https://www.dt.co.kr/article/12103118?ref=naver",
      "t": "2026-12-30T09:00:00+09:00",
      "by": "dt.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "정리",
-   "kind": "정리·수납",
-   "count": 3,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "새해 첫날부터 청소하고 싶어진다면 '5분 정리 '부터",
-     "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34423",
-     "t": "2027-01-01T06:22:00+09:00",
-     "by": "jhealthmedia.joins.com"
-    },
-    {
-     "title": "최대 700만원 혜택…'2027 삼성전자 세일 페스타 (삼세페)' 조건 총 정리",
-     "link": "https://www.wikitree.co.kr/articles/1188004",
-     "t": "2026-12-31T12:14:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[위키 꿀팁 ] '헌 달력' 접어 보세요…연말정산 영수증 정리 함 안 사도 됩...",
-     "link": "https://www.wikitree.co.kr/articles/1187808",
-     "t": "2026-12-30T19:10:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -560,6 +541,26 @@
    ]
   },
   {
+   "name": "생활비",
+   "kind": "생활비·절약",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "도민 소득 증대와 생활비 부담 완화 통해 ‘체감성장’ 실현",
+     "link": "https://sjbnews.com/news/news.php?number=896784",
+     "t": "2026-12-30T19:01:00+09:00",
+     "by": "sjbnews.com"
+    },
+    {
+     "title": "전북도, 2027년 162개 시책 바뀐다…도민 생활비·소득 지원 확대",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726630",
+     "t": "2026-12-30T14:22:00+09:00",
+     "by": "newsfreezone.co.kr"
+    }
+   ]
+  },
+  {
    "name": "냄비",
    "kind": "주방·생활용품",
    "count": 1,
@@ -586,6 +587,22 @@
      "link": "https://kpenews.com/View.aspx?No=4379030",
      "t": "2026-12-29T19:12:00+09:00",
      "by": "kpenews.com"
+    }
+   ]
+  },
+  {
+   "name": "수납",
+   "kind": "정리·수납",
+   "count": 1,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "주현영, 집 공개…“돈 아끼려고 시작한 정리 ” 수준급 수납 실력",
+     "link": "https://sports.donga.com/ent/article/all/20270101/135301337/1",
+     "t": "2027-01-01T08:13:00+09:00",
+     "by": "sports.donga.com"
     }
    ]
   },

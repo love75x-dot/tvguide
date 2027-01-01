@@ -1,10 +1,16 @@
 {
- "updated": "2027-01-01T08:08:38.688032+09:00",
+ "updated": "2027-01-01T09:08:31.176072+09:00",
  "all": [
   {
    "name": "보안",
    "count": 37,
    "items": [
+    {
+     "title": "한미·녹십자도 뚫렸다…제약·바이오, 사이버 보안 강화 잰걸음",
+     "link": "https://www.sedaily.com/article/20133182?ref=naver",
+     "t": "2027-01-01T09:01:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "[시큐리티핫이슈] 오펜시브 보안 확산 속 AI 모의해킹 격전지로",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726828",
@@ -28,18 +34,48 @@
      "link": "https://www.etoday.co.kr/news/view/2666061",
      "t": "2027-01-01T07:02:00+09:00",
      "by": "etoday.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "해킹",
+   "count": 31,
+   "items": [
+    {
+     "title": "해킹 섭렵한 AI 가 통제 불능되면…올해 사이버 해킹 더 독해진다",
+     "link": "https://biz.heraldcorp.com/article/10985389?ref=naver",
+     "t": "2027-01-01T08:41:00+09:00",
+     "by": "biz.heraldcorp.com"
     },
     {
-     "title": "[2027 해외 유망주] AI 해킹 고도화 수혜 '심신복테크'① 보안 ·AI 인프라...",
-     "link": "https://www.newspim.com/news/view/20261231000825",
-     "t": "2027-01-01T07:00:00+09:00",
-     "by": "newspim.com"
+     "title": "반도체 멈추면 시간당 1천억 손실…제조업 해킹 공포 확산",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000102020",
+     "t": "2027-01-01T08:32:00+09:00",
+     "by": "jnilbo.com"
+    },
+    {
+     "title": "아이폰 3억5,000만 대 노리는 신종 해킹 '다운포어' 포착…웹 접속만으...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856672",
+     "t": "2027-01-01T08:08:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "아이폰 3억5000만대 해킹 위험…지금 업데이트하세요",
+     "link": "https://www.mk.co.kr/article/12247610",
+     "t": "2027-01-01T07:42:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "AI 해킹 에 뚫린 싱가포르…공항·금융 고객 정보 연쇄 유출",
+     "link": "https://zdnet.co.kr/view/?no=20261231144924",
+     "t": "2027-01-01T07:41:00+09:00",
+     "by": "zdnet.co.kr"
     }
    ]
   },
   {
    "name": "개인정보 유출",
-   "count": 19,
+   "count": 16,
    "items": [
     {
      "title": "[신년사] 박종복 은행연합회장 \"개인정보 유출 계기 정보보호체계 전반...",
@@ -74,38 +110,38 @@
    ]
   },
   {
-   "name": "해킹",
-   "count": 30,
+   "name": "새해",
+   "count": 25,
    "items": [
     {
-     "title": "아이폰 3억5,000만 대 노리는 신종 해킹 '다운포어' 포착…웹 접속만으...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856672",
-     "t": "2027-01-01T08:08:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "아이폰 3억5000만대 해킹 위험…지금 업데이트하세요",
-     "link": "https://www.mk.co.kr/article/12247610",
-     "t": "2027-01-01T07:42:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "AI 해킹 에 뚫린 싱가포르…공항·금융 고객 정보 연쇄 유출",
-     "link": "https://zdnet.co.kr/view/?no=20261231144924",
-     "t": "2027-01-01T07:41:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "[ AI 세계속으로]해킹 막으려 만든 AI 가 해커 손에…제미나이 해킹으로 벌...",
-     "link": "https://view.asiae.co.kr/article/2026123010154487023",
-     "t": "2027-01-01T07:30:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "[뚫는 AI 막는 AI ] ③ AI 가 24시간 직접 공격…에이전트도 해킹 표적",
-     "link": "https://www.yna.co.kr/view/AKR20261224155600017?input=1195m",
-     "t": "2027-01-01T07:13:00+09:00",
+     "title": "\"새해 인사도 AI 가 보낸다\"…인간관계까지 대행하는 AI 비서 시대",
+     "link": "https://www.yna.co.kr/view/AKR20261231155700004?input=1195m",
+     "t": "2027-01-01T09:00:00+09:00",
      "by": "yna.co.kr"
+    },
+    {
+     "title": "[2027 신년기획] '붉은 양의 해' 밝았다…재계 양띠 경영인들의 새해 승...",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=83218",
+     "t": "2027-01-01T09:00:00+09:00",
+     "by": "issuenbiz.com"
+    },
+    {
+     "title": "증권가, 새해 코스피 상단 8000~9000선 전망…금리와 AI에 달렸다",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1439421",
+     "t": "2027-01-01T09:00:00+09:00",
+     "by": "daily.hankooki.com"
+    },
+    {
+     "title": "새해 경제 성장 청신호…AI 인프라 활성화 기대",
+     "link": "https://www.koit.co.kr/news/articleView.html?idxno=210651",
+     "t": "2027-01-01T08:18:00+09:00",
+     "by": "koit.co.kr"
+    },
+    {
+     "title": "새해 달라지는 금융제도...포용금융 확대·디지털 금융 고도화",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726805",
+     "t": "2027-01-01T08:04:00+09:00",
+     "by": "digitaltoday.co.kr"
     }
    ]
   },
@@ -132,88 +168,52 @@
      "by": "fnnews.com"
     },
     {
+     "title": "배경훈 부총리 \"프론티어 AI 개발 본격 착수\"…글로벌 AI 강국 도약",
+     "link": "https://news.mtn.co.kr/article/2026123118191924529",
+     "t": "2027-01-01T00:02:00+09:00",
+     "by": "mtn.co.kr"
+    },
+    {
      "title": "[2027 신년사] 배경훈 부총리 \"프론티어 AI 개발·피지컬 AI 국산화 본격...",
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004630",
      "t": "2027-01-01T00:02:00+09:00",
      "by": "it.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "반도체",
+   "count": 20,
+   "items": [
+    {
+     "title": "K- 반도체 투톱, 올해 영업이익 첫 ‘합산 1000조’ 넘본다",
+     "link": "https://www.ekn.kr/web/view.php?key=20261229027387731",
+     "t": "2027-01-01T09:02:00+09:00",
+     "by": "ekn.kr"
     },
     {
-     "title": "배경훈 부총리 \" AI 강국 굳힌다…프론티어 AI 개발 착수”",
-     "link": "https://zdnet.co.kr/view/?no=20261231182209",
-     "t": "2027-01-01T00:02:00+09:00",
+     "title": "반도체 멈추면 시간당 1천억 손실…제조업 해킹 공포 확산",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000102020",
+     "t": "2027-01-01T08:32:00+09:00",
+     "by": "jnilbo.com"
+    },
+    {
+     "title": "美·中 반도체 전쟁 재점화…삼성·SK, 中 공장 운영 '살얼음판'",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900448",
+     "t": "2027-01-01T08:30:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
+    {
+     "title": "'피지컬 AI'로 옮겨붙은 칩 전쟁…온디바이스·로보틱스 반도체 각축전",
+     "link": "https://zdnet.co.kr/view/?no=20261231190353",
+     "t": "2027-01-01T08:01:00+09:00",
      "by": "zdnet.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "새해",
-   "count": 21,
-   "items": [
-    {
-     "title": "새해 달라지는 금융제도...포용금융 확대·디지털 금융 고도화",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726805",
-     "t": "2027-01-01T08:04:00+09:00",
-     "by": "digitaltoday.co.kr"
     },
     {
-     "title": "유메타랩 호리 AI , 새해 소망 풀어주는 '2027 다 이루어질지니' 이벤트",
-     "link": "https://www.public25.com/news/articleView.html?idxno=61488",
-     "t": "2027-01-01T07:00:00+09:00",
-     "by": "public25.com"
-    },
-    {
-     "title": "새해 통신사 멤버십 재산정… VIP 사라지나",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004561",
-     "t": "2027-01-01T07:00:00+09:00",
-     "by": "it.chosun.com"
-    },
-    {
-     "title": "TSMC 가격 인상설에 커지는 기회…삼성, 새해 美 2나노 승부수",
-     "link": "https://www.fnnews.com/news/202612301158166546",
-     "t": "2027-01-01T06:59:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "[신년사] 금융권 협회장들이 꼽은 새해 과제…신뢰 회복·생산적금융·A...",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=104267",
-     "t": "2027-01-01T06:46:00+09:00",
-     "by": "newsian.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "박종복 은행연합회장",
-   "count": 10,
-   "items": [
-    {
-     "title": "[신년사] 박종복 은행연합회장 \"개인정보 유출 계기 정보보호체계 전반...",
-     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=734436",
-     "t": "2027-01-01T07:30:00+09:00",
-     "by": "the-biz.co.kr"
-    },
-    {
-     "title": "[신년사] 박종복 은행연합회장, 해킹·보이스피싱 막고 기업 자금공급 ...",
-     "link": "https://www.seoultimes.news/news/article.html?no=2000104260",
-     "t": "2027-01-01T06:00:00+09:00",
-     "by": "seoultimes.news"
-    },
-    {
-     "title": "[2027 신년사] 박종복 은행연합회장 \"개인정보 유출사고 계기로 정보보...",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143836",
-     "t": "2026-12-31T18:58:00+09:00",
-     "by": "newslock.co.kr"
-    },
-    {
-     "title": "[신년사] 박종복 은행연합회장, \"신뢰·미래·혁신으로 금융 경쟁력 높...",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=157190",
-     "t": "2026-12-31T18:12:00+09:00",
-     "by": "bizwnews.com"
-    },
-    {
-     "title": "박종복 은행연합회장 \" AI 보안 강화하고 수익원 넓혀야\"",
-     "link": "https://www.bloter.net/news/articleView.html?idxno=682939",
-     "t": "2026-12-31T18:00:00+09:00",
-     "by": "bloter.net"
+     "title": "올해 코스피 4000~9000 전망…주도주는 여전히 ' 반도체 '[붉은양랠리 올까...",
+     "link": "https://www.newsis.com/view/NISX20261231_0003931251",
+     "t": "2027-01-01T08:00:00+09:00",
+     "by": "newsis.com"
     }
    ]
   }

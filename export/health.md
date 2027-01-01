@@ -1,7 +1,7 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-01 08:08 (한국 시간)
+갱신: 2027-01-01 09:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 49건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **혈당** (질환·증상, 기사 50건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
 - **독감** (질환·증상, 기사 40건) · 많이 다룬 방향: 효능, 부작용
 - **당뇨** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 부작용, 효능, 에 좋은
 - **콜레스테롤** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
@@ -18,6 +18,12 @@
 - **염증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 갑자기 시력 떨어지는 ‘이 병’⋯재발 위험 68% 낮춘 약 나왔다 (kormedi.com) https://kormedi.com/?p=2934919
+- 공복 혈당 은 정상인데 당화혈색소는 ‘전단계’? (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01968006648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 뼈 건강에 칼슘만 챙겼다면?... 놓치지 말아야 할 '이 영양소' (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72112
+- “새해엔 꼭 금연 실천해 건강하세요”…광진구, 맞춤형 금연클리닉 연... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10985874?ref=naver
+- 맞춤형 립 제조·피부 노화 30초 진단…K-뷰티, 2027 CES 출격 (yna.co.kr) https://www.yna.co.kr/view/AKR20270101017800030?input=1195m
+- 새해 비타민 C 세럼 20% 넘게 발랐다면 이미 늦었다…기준은 '10~20%·3개월... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856673
 - “새해 떡국, 혈당 걱정된다면?”…김소형 한의사, 떡 줄이고 넣은 ‘이... (kormedi.com) https://kormedi.com/?p=2932417
 - 새해 건강 , 뼈 관리부터… 50세 이상 60% 골감소 (dongascience.com) https://www.dongascience.com/news/view/81698
 - 올해는 정말 먹지 말아볼까…2027년, 건강 위해 끊어야 할 음식들[미담... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10985625?ref=naver
@@ -42,9 +48,3 @@
 - 똑같은 점심 먹었는데 혈당 확 뛰었다…아침에 뭘 했길래? (segye.com) https://www.segye.com/newsView/20270101500855?OutUrl=naver
 - 똑같은 점심 먹었는데 혈당 2배로 뛰었네…대체 아침에 뭘 했길래? (segye.com) https://www.segye.com/newsView/20270101500855?OutUrl=naver
 - "와인 먼저 마시면 숙취 없다?" 다 부질없었다… 연구 로 밝혀진 숙취의... (fnnews.com) https://www.fnnews.com/news/202612311547535777
-- “떡 양 줄이고 ‘이것’ 넣어라” 김소형 박사가 만든 ‘ 혈당 관리 떡... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002421.html
-- 농림축산식품부 장관 송미령 신년사 (newsam.co.kr) https://www.newsam.co.kr/news/article.html?no=44819
-- 새해 뼈 위해 비타민K2 매일 먹었다면 이미 늦었다…기준은 '여성 90㎍·... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856619
-- 김나영 디지털뉴트리션 대표, 개인 맞춤형 AI 사운드로 건강 관리 문턱 ... (venturesquare.net) https://www.venturesquare.net/1141427/
-- [사이테크+] 설탕보다 10만배 달콤한 단백질 타우마틴은 어떻게 단맛을... (yna.co.kr) https://www.yna.co.kr/view/AKR20261230128400009?input=1195m
-- [날씨] 수도권, 체감온도 영하 20℃ 강추위· · ·한랭 질환 주의보 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3798307

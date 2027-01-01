@@ -1,41 +1,40 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2027-01-01 20:10 (한국 시간)
+갱신: 2027-01-01 21:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 13곳)
+1. **도로·교통·철도 호재** (언론사 14곳)
+   - 부산 울산 경주 잇는 ' 광역 교통망 확장' 기대 http://www.phmbc.co.kr/www/news/desk_news?idx=206187&mode=view
+   - [신년사] 이근수 대구 북구청장, 새해 '동행비상'···산단·교통망 키... https://www.cnbnews.com/news/articleView.html?idxno=1031098
    - 구리도시공사, 대중교통 이용 장려·에너지 절약 ESG 캠페인 전개 http://www.breaknews.com/1266356
-   - iM금융, 수도권 고객 접점 넓힌다... 지하철 1호선 종각역에 ‘iM금융센터... https://futurechosun.com/?p=171279
-   - 반도체 특수 업은 화성특례시, 울산 광역 시 1년 예산 제쳤다 https://www.edaily.co.kr/News/Read?newsId=02266486648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 2. **부동산 호재** (언론사 4곳)
+   - 트럼프 행정부, '민주당 의회' 출범 직전 골프장 재개발 승인 https://www.yna.co.kr/view/AKR20270101065800009?input=1195m
    - 걷는 사람 없는 혁 신도시 의 민낯…상가 텅텅 비었다 http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5239396
    - 천정부지로 뛰는 재건축 비용 … 강남 은마, 가구당 9억 필요 https://www.mk.co.kr/article/12247843
-   - 서울시의회 주택공간위, 국내 첫 공공임대 재정비 하계5단지 착공식 참... https://www.cnbizm.com/news/articleView.html?idxno=326590
-3. **정책브리핑** (언론사 2곳)
+3. **정책브리핑** (언론사 1곳)
    - 이 대통령 "함께 도약하는 K-성장 시대로…이제 민생 역전의 시간" https://www.korea.kr/news/policyNewsView.do?newsId=148979163&call_from=naver_news
-   - 종합병원·의원 심층진료, 중환자실 재활치료 등 환자에게 필요한 의료서비스 강화 추진 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796098&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=
-4. **월급·생활 속 경제** (언론사 27곳)
-   - 2027년 혼인신고 100만원 혼인지원금… 하반기 정부24·주민센터서 신청 https://www.newsclaim.co.kr/news/articleView.html?idxno=3089647
-   - '2026시즌 8골 4도움' 이승우, 국내선수 연봉킹 17억 6천만 원…공격포인... http://www.osen.co.kr/article/G1112931092
-   - 아동기본수당·청년 두배적금…새해 달라지는 충북 제도·시책 http://www.cctimes.kr/news/articleView.html?idxno=944999
-5. **새해** (언론사 37곳)
-   - 새해부터 이런 혜택이? 2027년 달라지는 제도 보니 https://news.jtbc.co.kr/article/NB12335877?influxDiv=NAVER
-   - 여야 원내대표 새해 메시지…韓 '약속 이행' vs 鄭 '혁신·단결' https://www.daejonilbo.com/news/articleView.html?idxno=2324428
-   - 9천피 다시 갈까…반도체·금리가 가를 새해 증시 http://www.yonhapnewstv.co.kr/news/MYH20270101194742WjH
+4. **월급·생활 속 경제** (언론사 25곳)
+   - 대구 올해 출생아 최대 2000만원…양육 수당 도 월 30만원 https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096261
+   - 연차 5일은 반일로 나눠 쓴다… 자영업자·프리랜서 육아수당 150만원 https://view.asiae.co.kr/article/2027010117051082928
+   - 2027년 월세 세액공제 1400만원·부양가족 300만원… 이번 연말정산 엔 종... https://www.newsclaim.co.kr/news/articleView.html?idxno=3089650
+5. **새해** (언론사 39곳)
+   - 2027년 새해, 무엇이 달라지나 https://www.tbc.co.kr/news/view?pno=20261230161013AE00954&id=215258
+   - 새해 달라지는 정책 350건...청년 일자리·주거 복지 지원 확대 https://www.lifein.news/news/articleView.html?idxno=20653
+   - 새해 '삼전·닉스'는 과연?‥"AI '묻지마 투자'는 끝" https://imnews.imbc.com/replay/2027/nwdesk/article/10004738_37004.html
 6. **통합** (언론사 13곳)
+   - 장명영 담양군의회 의장 “민생·재정 효율·광역 통합 대응으로 도약 ... http://www.breaknews.com/1266360
    - [신년사]이재명 대통령 "통합과 공존, 포용의 정치실현에 앞장" http://www.chungnamilbo.co.kr/news/articleView.html?idxno=930118
-   - 원희룡 "대안 제시 없이 통합 외치는 건 실체없다" [뉴스캐비닛] https://www.imaeil.com/page/view/2027010118453620799
    - 원희룡 "대안 제시 없이 통합 외치는 건 실체없다" [금요비대위] https://www.imaeil.com/page/view/2027010118453620799
-7. **민생** (언론사 13곳)
+7. **민생** (언론사 12곳)
+   - [신년특집] 경북도, AI로 행정을 바꾸고 산업·민생의 새 활로 찾는다 https://www.kbsm.net/news/view.php?idx=548339
+   - 장명영 담양군의회 의장 “민생·재정 효율·광역 통합 대응으로 도약 ... http://www.breaknews.com/1266360
    - 정희용 국회의원, 2027년 민생 대안 제시와 지역 현안 대응 방침 https://www.m-i.kr/news/articleView.html?idxno=2037456
-   - 김장호 구미시장, 2027년 신년사서 민생·도시공간 정책 제시 https://www.m-i.kr/news/articleView.html?idxno=2037454
-   - [신년사]강승수 구미시의회 의장 "민생 안정·지역경제 회복에 역량 집... https://view.asiae.co.kr/article/2027010118403664155
 8. **도약** (언론사 12곳)
-   - [신년사] 김윤철 군수 "소통·공감·화합으로 도약하는 합천 열 것" https://www.cnbnews.com/news/articleView.html?idxno=1031138
-   - 조상호 세종시장 "중앙부처 이전 확정…행정수도 완성 도약의 한 해" http://www.cctimes.kr/news/articleView.html?idxno=944990
-   - 이기형 김포시장 “2027년 김포 大도약 원년”…서울 5호선·민생경제 등... https://www.asiatime.co.kr/article/20270101500029
+   - 장명영 담양군의회 의장 “민생·재정 효율·광역 통합 대응으로 도약 ... http://www.breaknews.com/1266360
+   - [신년사] 강기윤 창원시장 "새 도약으로 시민 웃는 원년 만들겠다" https://www.cnbnews.com/news/articleView.html?idxno=1031086
+   - [신년사] 박동식 시장 "우주항공복합도시 조성…더 큰 사천 도약" https://www.cnbnews.com/news/articleView.html?idxno=1031092
 9. **의장** (언론사 11곳)
+   - 장명영 담양군의회 의장 “민생·재정 효율·광역 통합 대응으로 도약 ... http://www.breaknews.com/1266360
    - 서창수 의왕시의회 의장, 신년사서 광역철도 확충과 도시개발 점검 https://www.m-i.kr/news/articleView.html?idxno=2037506
    - 강승수 구미시의회 의장, 신년사서 광역 교통망 확충 사업 점검 https://www.m-i.kr/news/articleView.html?idxno=2037455
-   - [신년사] 서창수 의왕시의회 의장 http://www.enewstoday.co.kr/news/articleView.html?idxno=2510986
 10. **성장** (언론사 11곳)
    - 장기수 천안시장 신년사, 성장·행복·변화로 천안대전환 시작 http://www.gocj.net/news/articleView.html?idxno=155957
    - "걱정 없이 장 보는 새해 되길"‥성장 온기 확산될까 https://imnews.imbc.com/replay/2027/nwdesk/article/10004720_37004.html
@@ -47,33 +46,33 @@
 - 충남대·공주대 통합 ‘물 건너 갔나’…요건 미비 통합 신청 서 제출 (마감 2027-02-28) https://www.seoul.co.kr/news/society/2026/12/31/20261231500225?wlog_tag3=naver
 
 ## 최근 24시간 소식
-- 장기수 천안시장 신년사, 성장·행복·변화로 천안대전환 시작 (gocj.net) http://www.gocj.net/news/articleView.html?idxno=155957
-- [신년사] 나동연 시장 "승풍파랑 의지로 대도약 양산 만들어갈 것" (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1031106
-- [신년사] 이상호 태백시장 "수도권 1시간대 KTX 시대를 열겠다" (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1031111
-- [신년사] 안병구 시장 "도전과 실행으로 더 빛나는 밀양 만들겠다" (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1031100
-- 모기업 차입금 상환하다 급여 밀렸다…에이디이스포츠, 자금 유출 막고... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188313
-- 2027년 혼인신고 100만원 혼인 지원금 … 하반기 정부24·주민센터서 신청 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089647
-- [신년사] 김윤철 군수 "소통·공감·화합으로 도약하는 합천 열 것" (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1031138
-- [신년사] 진병영 함양군수 "금석위개 자세로 변화 체감 군정 실현" (cnbnews.com) https://www.cnbnews.com/news/articleView.html?idxno=1031137
-- 2027년 국가건강검진 대상자 홀수년생… 흉부 X선 50세·출생연도별 무... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089645
-- 취업 경험 없는 청년도 첫 취업 지원… 저소득층 월 65만원, 지방 취업 ... (view.asiae.co.kr) https://view.asiae.co.kr/article/2027010116553968186
-- AI·기후위기‥40년 전 헌법이 예상치 못했던 것들 (imnews.imbc.com) https://imnews.imbc.com/replay/2027/nwdesk/article/10004725_37004.html
-- [신년사]김병삼 영천시장 (lghellovision.net) http://news.lghellovision.net/news/articleView.html?idxno=567548
-- 구리도시공사, 대중교통 이용 장려·에너지 절약 ESG 캠페인 전개 (breaknews.com) http://www.breaknews.com/1266356
-- 지난해 외국인 코스피 232조 순매도…연말엔 매도세 주춤 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=891235
-- [신년사]'메이드 인 용인' 반도체 시대 개막…이상일 시장, 대도약 시동 (etnews.com) https://www.etnews.com/20270101000103
-- iM금융, 수도권 고객 접점 넓힌다... 지하철 1호선 종각역에 ‘iM금융센터... (futurechosun.com) https://futurechosun.com/?p=171279
-- 새해부터 이런 혜택이? 2027년 달라지는 제도 보니 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12335877?influxDiv=NAVER
-- 여야 원내대표 새해 메시지…韓 '약속 이행' vs 鄭 '혁신·단결' (daejonilbo.com) https://www.daejonilbo.com/news/articleView.html?idxno=2324428
-- 9천피 다시 갈까…반도체·금리가 가를 새해 증시 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20270101194742WjH
-- 한국인들 日·中에 돈 쓰러 갈 때…외국인이 빈자리 채웠다 [트래블톡] (hankyung.com) https://www.hankyung.com/article/202612312796g
-- "걱정 없이 장 보는 새해 되길"‥성장 온기 확산될까 (imnews.imbc.com) https://imnews.imbc.com/replay/2027/nwdesk/article/10004720_37004.html
-- [신년사]이근수 대구시 북구청장, 새해 ‘동행비상’ 화두…5대 구정 전... (tk.newdaily.co.kr) https://tk.newdaily.co.kr/site/data/html/2027/01/01/2027010150075.html
-- 백영현 포천시장 “2027년 시정 운영 핵심 가치는 民心同行” (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10986097?ref=naver
-- 새해 초등생 아이돌봄도 이용료 최대 85% 지원 (eroun.net) https://www.eroun.net/news/articleView.html?idxno=101382
-- ‘이 3종목 다 사둘 걸’…시총 톱10 판 뒤집은 신흥 강자, 뭔가 보니 [... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10985587?ref=naver
-- 역사적 사이클 무너진 비트코인…2027년에도 하락세 이어질까 (coinreaders.com) http://coinreaders.com/282494
-- [신년사]전진선 양평군수, '100년 미래' 향한 산업·관광 대전환 (etnews.com) https://www.etnews.com/20270101000100
-- 반도체 특수 업은 화성특례시, 울산 광역 시 1년 예산 제쳤다 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02266486648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 7개국 정상, 새해 무엇을 말했나 (eroun.net) https://www.eroun.net/news/articleView.html?idxno=101383
-- 한보총, 2026 산업 안전보건 10대 뉴스 선정…1위에 위험성평가 미실시 과... (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=202701011924412146be44c0aacd_30
+- 대구 올해 출생아 최대 2000만원…양육수당도 월 30만원 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096261
+- 남미 흔들리는 우파 정권, 멀어지는 '돈로주의' (obsnews.co.kr) https://www.obsnews.co.kr/news/articleView.html?idxno=1549073
+- 다카이치, 신년사서 "국민 불안 희망으로"…국익 수호 강조 (obsnews.co.kr) https://www.obsnews.co.kr/news/articleView.html?idxno=1549079
+- 이·프 등 주요국 재정 확대…"선거용 돈 풀기" (obsnews.co.kr) https://www.obsnews.co.kr/news/articleView.html?idxno=1549072
+- 정해숙 건보공단 대구경북본부장 취임…장기요양 전문가 발탁 (kyongbuk.co.kr) https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096259
+- 울산시, 고유가 피해 지원금 집행 우수 기관 선정 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1076618
+- 2027년 새해, 무엇이 달라지나 (tbc.co.kr) https://www.tbc.co.kr/news/view?pno=20261230161013AE00954&id=215258
+- [분석] 1년 전 1,000만원 넣었다면…금 746만원·비트코인 520만원·코스... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=99599
+- 이현재 하남시장의 적토성산(積土成山), 33만 시민과 함께 '자족경제' 기... (ajunews.com) https://www.ajunews.com/view/20270101204941361
+- "요즘 곡소리 납니다"…잘나가던 강남 성형외과에 무슨 일이 [이슈+] (hankyung.com) https://www.hankyung.com/article/202612301539H
+- "1월 수익률이 상반기 증시 주도… SK하닉·삼성전자·대한항공 주목" (skyedaily.com) https://m.skyedaily.com/news_view.html?ID=317107
+- 치매 혈액검사 프리시비티AD2 양성 적중률 94.3%… 알츠하이머 진단 오진... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089661
+- 2027 포항경제 전망 기상 ‘구름’…이차전지에 반등 기대 (kbmaeil.com) https://www.kbmaeil.com/article/20270101500173
+- [신년특집] 경북도, AI로 행정을 바꾸고 산업·민생의 새 활로 찾는다 (kbsm.net) https://www.kbsm.net/news/view.php?idx=548339
+- 금연 20분 변화·금연 효과… 무료 금연클리닉·금연구독 플러스 1월 8일... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089658
+- 제주 김밥값 7.4% 올라... 전국 두 번째 (jibs.co.kr) https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2027010118081364343?feed=na
+- 사회적기업에 투자금 최대 3배·3억원 지원…우수기업 '행복한일터' 인... (view.asiae.co.kr) https://view.asiae.co.kr/article/2027010117390816491
+- LG AI연구원, LG CNS 위탁 시스템 해킹으로 임직원 정보 유출 (globale.co.kr) https://www.globale.co.kr/news/articleView.html?idxno=42578
+- 금값 17% 빠진 해에도…테더골드(XAUT) 보유 지갑 2배·고객 물량 73% 늘... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856794
+- 잘 팔리니 또 올리나…테슬라, 한국서만 세 번째 가격 인상 (greened.kr) https://www.greened.kr/news/articleView.html?idxno=359281
+- 부산 울산 경주 잇는 ' 광역 교통망 확장' 기대 (phmbc.co.kr) http://www.phmbc.co.kr/www/news/desk_news?idx=206187&mode=view
+- R)'2027 충북' 이렇게 달라집니다 (mbccb.co.kr) http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20270101&SEQUENCE=0113
+- 퇴직연금 '푸른씨앗' 100인 미만 기업으로 확대… 비정규직 청년 정규직... (view.asiae.co.kr) https://view.asiae.co.kr/article/2027010117341010995
+- [신년사]김학홍 문경시장 (lghellovision.net) http://news.lghellovision.net/news/articleView.html?idxno=567554
+- 설 연휴 열차표 7일부터 풀린다 (joongdo.co.kr) https://www.joongdo.co.kr/web/view.php?key=20270101010000042
+- 새해 달라지는 정책 350건...청년 일자리·주거 복지 지원 확대 (lifein.news) https://www.lifein.news/news/articleView.html?idxno=20653
+- 2027년 청년문화패스 달라진다…19~20세→19~34세 확대 (ntoday.co.kr) https://www.ntoday.co.kr/news/articleView.html?idxno=132130
+- 우상호 강원지사의 2027년 구상, 기업은 강원으로 성과는 도민에게 (ajunews.com) https://www.ajunews.com/view/20270101200829338
+- 연차 5일은 반일로 나눠 쓴다… 자영업자·프리랜서 육아수당 150만원 (view.asiae.co.kr) https://view.asiae.co.kr/article/2027010117051082928
+- "팬들 위해" 무대 오른 비…"피 묻은 돈 받았다" 후폭풍 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12335901?influxDiv=NAVER

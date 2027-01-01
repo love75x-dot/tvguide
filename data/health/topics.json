@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T20:10:44.002063+09:00",
+ "updated": "2027-01-01T21:10:55.878227+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 35,
+   "count": 33,
    "angles": [
     "부작용",
     "먹는 법",
@@ -812,20 +812,6 @@
    ]
   },
   {
-   "name": "김치",
-   "kind": "식품·제철",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "\"김치에 설탕 넣는 건 좋은 방법 아냐\"… 조우종도 \"작품이다\" 감탄한 이...",
-     "link": "https://mhnse.com/news/articleView.html?idxno=1757028",
-     "t": "2026-12-29T20:42:00+09:00",
-     "by": "mhnse.com"
-    }
-   ]
-  },
-  {
    "name": "대상포진",
    "kind": "질환·증상",
    "count": 1,
@@ -852,6 +838,20 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902903.html",
      "t": "2026-12-30T04:01:00+09:00",
      "by": "health.chosun.com"
+    }
+   ]
+  },
+  {
+   "name": "땅콩",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "단백질 높은 견과류 7가지... \"땅콩 대신 뭘 먹을까?\"",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71994",
+     "t": "2027-01-01T07:00:00+09:00",
+     "by": "hidoc.co.kr"
     }
    ]
   }

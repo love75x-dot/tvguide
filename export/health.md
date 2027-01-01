@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-01 19:10 (한국 시간)
+갱신: 2027-01-01 20:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 35건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **독감** (질환·증상, 기사 19건) · 많이 다룬 방향: 효능, 부작용
@@ -14,10 +14,14 @@
 - **감기** (질환·증상, 기사 6건)
 - **유산균** (영양제, 기사 6건)
 - **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **요가** (운동·생활, 기사 3건) · 많이 다룬 방향: 에 좋은
 - **유방암** (질환·증상, 기사 3건) · 많이 다룬 방향: 효능
+- **칼슘** (영양제, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 허리디스크와 다리 저림, 60대 남성 사례로 본 진단·치료·생활 관리 (sports.khan.co.kr) https://sports.khan.co.kr/article/202701011945003?pt=nv
+- 美 이어 英서도 허가 지연…희귀 폐질환 신약의 시련 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425662
+- 인하대학교 손세진 교수팀, 약물 전달 방식에 따라 면역치료 효과·안전... (lecturernews.com) https://www.lecturernews.com/news/articleView.html?idxno=216201
+- 아침에 견과류, 그릭요거트 함께 먹었더니... 체중에 어떤 변화가? (kormedi.com) https://kormedi.com/?p=2935034
 - 백남종 서울대병원장 “올해는 기장중입자치료센터가 문을 여는 해” (kormedi.com) https://kormedi.com/?p=2935052
 - [산재] "3D프린터 사용하다가 육종암 걸린 과학고 교사, 공무상 재해" (legaltimes.co.kr) http://www.legaltimes.co.kr/news/articleView.html?idxno=97656
 - ‘고관절 인공관절 수술’ 후 탈구 걱정?…‘이렇게’ 했더니 위험 뚝 (nongmin.com) https://www.nongmin.com/article/20261228500435
@@ -44,7 +48,3 @@
 - 고흥군, 통합돌봄·자살 예방 연계한 지역사회 건강안전망 강화 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=574643
 - 새해에는 뼛속까지 꽉 채우는 건강 관리 목표 어때요? [ 건강 돋보기] (khan.co.kr) https://www.khan.co.kr/article/202701011424001
 - 윤이나+'빛이나', 연세의료원 소아청소년 치료비 기탁...누적 기부금 1억... (g-enews.com) https://www.g-enews.com/view.php?ud=202701011403522226daecd3dad5_1
-- LAX 국제터미널서 홍역 노출 확인 -- 27일 150번 게이트 이용객, 증상 살... (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=514434
-- 새해에 집에서 허벅지-종아리 근육 키웠더니... 혈당, 면역력에 변화가... (kormedi.com) https://kormedi.com/?p=2934958
-- 동작구, 2027년 '어르신 대상포진 무료 예방 접종' 시행 (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=326560
-- 새해 달팽이 뮤신 96% 발랐다면 이미 늦었다…근거는 '연구 10건'이었다 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856747

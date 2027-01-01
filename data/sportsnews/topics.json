@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T19:10:50.130154+09:00",
+ "updated": "2027-01-01T20:10:44.002063+09:00",
  "topics": [
   {
    "name": "K리그",
    "kind": "축구",
-   "count": 130,
+   "count": 126,
    "angles": [
     "이적·계약",
     "대표팀",
@@ -47,7 +47,7 @@
   {
    "name": "손흥민",
    "kind": "축구",
-   "count": 36,
+   "count": 34,
    "angles": [
     "경기 결과",
     "대표팀",
@@ -90,7 +90,7 @@
   {
    "name": "이강인",
    "kind": "축구",
-   "count": 20,
+   "count": 19,
    "angles": [
     "이적·계약",
     "경기 결과"
@@ -131,7 +131,7 @@
   {
    "name": "안세영",
    "kind": "기타 종목",
-   "count": 19,
+   "count": 18,
    "angles": [
     "경기 결과"
    ],
@@ -215,9 +215,16 @@
    "count": 11,
    "angles": [
     "이적·계약",
+    "경기 결과",
     "대표팀"
    ],
    "items": [
+    {
+     "title": "KBO MVP 폰세, 토론토 5선발 도전…좌타자 피OPS 1.010이 걸림돌",
+     "link": "https://www.wikitree.co.kr/articles/1188311",
+     "t": "2027-01-01T19:40:00+09:00",
+     "by": "wikitree.co.kr"
+    },
     {
      "title": "[ 프로야구 ] 美 현지 \"NC 우드포드, '경쟁 수준 낮은' KBO 등판 통해 커리...",
      "link": "https://www.newspim.com/news/view/20270101000198",
@@ -241,53 +248,6 @@
      "link": "https://www.mydaily.co.kr/page/view/2027010111355332390",
      "t": "2027-01-01T13:00:00+09:00",
      "by": "mydaily.co.kr"
-    },
-    {
-     "title": "'15점제·KBO 하한제· K리그 14개 구단'…2027년 스포츠 판이 바뀐다",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856735",
-     "t": "2027-01-01T12:58:00+09:00",
-     "by": "jemin.com"
-    }
-   ]
-  },
-  {
-   "name": "KLPGA",
-   "kind": "골프",
-   "count": 11,
-   "angles": [
-    "경기 결과",
-    "이적·계약"
-   ],
-   "items": [
-    {
-     "title": "[ KLPGA ] 2026시즌 '다승왕' 서교림, 롯데 모자 쓴다…유현조·황유민·최...",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065578728558361",
-     "t": "2027-01-01T11:34:00+09:00",
-     "by": "swtvnews.com"
-    },
-    {
-     "title": "'LIV 파산' 요동친 세계 골프…KLPGA 달군 '솔림대전'",
-     "link": "https://www.hankyung.com/article/202612313748i",
-     "t": "2026-12-31T16:17:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "팜스프링스 골프웨어, KLPGA 황연서와 의류 후원 계약",
-     "link": "https://www.g-enews.com/view.php?ud=20261230203254953622b34b6cc_1",
-     "t": "2026-12-30T20:38:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "KLPGA 임희정, 여성 청소년들에게 생리대 20만 패드 공동기부",
-     "link": "https://www.g-enews.com/view.php?ud=202612302030259135622b34b6cc_1",
-     "t": "2026-12-30T20:34:00+09:00",
-     "by": "g-enews.com"
-    },
-    {
-     "title": "'총상금 368억' 판 커지는 KLPGA 투어, LPGA 대회 BMW 챔피언십 공식 합류",
-     "link": "https://feedapi.cloud.sbs.co.kr/feed-api/article_hub/G20000002608",
-     "t": "2026-12-30T17:02:00+09:00",
-     "by": "feedapi.cloud.sbs.co.kr"
     }
    ]
   },
@@ -366,6 +326,87 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=03417766645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-31T16:58:00+09:00",
      "by": "edaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "KLPGA",
+   "kind": "골프",
+   "count": 7,
+   "angles": [
+    "경기 결과",
+    "이적·계약"
+   ],
+   "items": [
+    {
+     "title": "'LIV 파산' 요동친 세계 골프…KLPGA 달군 '솔림대전'",
+     "link": "https://www.hankyung.com/article/202612313748i",
+     "t": "2026-12-31T16:17:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "팜스프링스 골프웨어, KLPGA 황연서와 의류 후원 계약",
+     "link": "https://www.g-enews.com/view.php?ud=20261230203254953622b34b6cc_1",
+     "t": "2026-12-30T20:38:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "KLPGA 임희정, 여성 청소년들에게 생리대 20만 패드 공동기부",
+     "link": "https://www.g-enews.com/view.php?ud=202612302030259135622b34b6cc_1",
+     "t": "2026-12-30T20:34:00+09:00",
+     "by": "g-enews.com"
+    },
+    {
+     "title": "'총상금 368억' 판 커지는 KLPGA 투어, LPGA 대회 BMW 챔피언십 공식 합류",
+     "link": "https://feedapi.cloud.sbs.co.kr/feed-api/article_hub/G20000002608",
+     "t": "2026-12-30T17:02:00+09:00",
+     "by": "feedapi.cloud.sbs.co.kr"
+    },
+    {
+     "title": "KLPGA 투어 뛰는 이예원, 사랑의열매에 1억 원 기부 ‘아너 소사이어티’...",
+     "link": "https://www.viva100.com/article/20261230501016",
+     "t": "2026-12-30T16:54:00+09:00",
+     "by": "viva100.com"
+    }
+   ]
+  },
+  {
+   "name": "V리그",
+   "kind": "배구",
+   "count": 7,
+   "angles": [
+    "경기 결과"
+   ],
+   "items": [
+    {
+     "title": "V리그 ‘꼴찌’ SOOP, 갈 길 바쁜 GS칼텍스 잡고 창단 첫 연승",
+     "link": "https://www.chosun.com/sports/volleyball/2027/01/01/WWEL6T3ADFF6BBYJCWJ6DR2F3M/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2027-01-01T20:07:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "[ V리그 ] SOOP. GS칼텍스에 풀세트 승리 '창단 첫 연승'…오드리아나·이...",
+     "link": "https://swtvnews.com/news/newsview.php?ncode=1065606671031543",
+     "t": "2027-01-01T19:36:00+09:00",
+     "by": "swtvnews.com"
+    },
+    {
+     "title": "[오피셜] 무려 22시즌·서브 461개! V리그 원년부터 뛰었던 '꽃사슴' 황연...",
+     "link": "https://www.starnewskorea.com/sports/2027/01/01/2027010113284144414",
+     "t": "2027-01-01T13:31:00+09:00",
+     "by": "starnewskorea.com"
+    },
+    {
+     "title": "[ V리그 ] '모마 끝냈다' 선두 도로공사, 현대건설에 풀세트 승리 '5연승'",
+     "link": "https://swtvnews.com/news/newsview.php?ncode=1065616673956471",
+     "t": "2026-12-31T22:00:00+09:00",
+     "by": "swtvnews.com"
+    },
+    {
+     "title": "[ V리그 ] 기업은행, 정관장 꺾고 연패 탈출…빅토리아·이주아·최정민 5...",
+     "link": "https://swtvnews.com/news/newsview.php?ncode=1065615804362701",
+     "t": "2026-12-30T21:38:00+09:00",
+     "by": "swtvnews.com"
     }
    ]
   },
@@ -490,6 +531,46 @@
    ]
   },
   {
+   "name": "김도영",
+   "kind": "야구",
+   "count": 6,
+   "angles": [
+    "이적·계약"
+   ],
+   "items": [
+    {
+     "title": "'유격수 전향' 김도영, 장종훈 이어 역대 두 번째·이대호 이어 역대 네...",
+     "link": "https://isplus.com/article/view/isp202701010052",
+     "t": "2027-01-01T19:20:00+09:00",
+     "by": "isplus.com"
+    },
+    {
+     "title": "‘307억 계약 첫 해’ 노시환, 김도영 유격수 도전→4년 만에 3루수 왕좌...",
+     "link": "http://www.osen.co.kr/article/G1112931085",
+     "t": "2027-01-01T17:11:00+09:00",
+     "by": "osen.co.kr"
+    },
+    {
+     "title": "김도영·안현민 ‘양의 해’ 빛낼 스타 주목···베테랑 지소연, 월드컵...",
+     "link": "https://sports.khan.co.kr/article/202701011604003?pt=nv",
+     "t": "2027-01-01T16:05:00+09:00",
+     "by": "sports.khan.co.kr"
+    },
+    {
+     "title": "'붉은 양의 해' 그야말로 김도영을 위한 1년이 오나…' KBO 새 역사' 재도...",
+     "link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553831464",
+     "t": "2027-01-01T12:02:00+09:00",
+     "by": "sportalkorea.com"
+    },
+    {
+     "title": "눈부셨던 김도영·이현중…암울했던 한국 축구 [2026 스포츠 연말 결산...",
+     "link": "https://isplus.com/article/view/isp202612310140",
+     "t": "2026-12-31T17:50:00+09:00",
+     "by": "isplus.com"
+    }
+   ]
+  },
+  {
    "name": "오현규",
    "kind": "축구",
    "count": 6,
@@ -532,46 +613,6 @@
    ]
   },
   {
-   "name": "V리그",
-   "kind": "배구",
-   "count": 5,
-   "angles": [
-    "경기 결과"
-   ],
-   "items": [
-    {
-     "title": "[오피셜] 무려 22시즌·서브 461개! V리그 원년부터 뛰었던 '꽃사슴' 황연...",
-     "link": "https://www.starnewskorea.com/sports/2027/01/01/2027010113284144414",
-     "t": "2027-01-01T13:31:00+09:00",
-     "by": "starnewskorea.com"
-    },
-    {
-     "title": "[ V리그 ] '모마 끝냈다' 선두 도로공사, 현대건설에 풀세트 승리 '5연승'",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065616673956471",
-     "t": "2026-12-31T22:00:00+09:00",
-     "by": "swtvnews.com"
-    },
-    {
-     "title": "[ V리그 ] 기업은행, 정관장 꺾고 연패 탈출…빅토리아·이주아·최정민 5...",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065615804362701",
-     "t": "2026-12-30T21:38:00+09:00",
-     "by": "swtvnews.com"
-    },
-    {
-     "title": "관중 더 오는데... V리그 구단들은 왜 주말 경기 확대 반대하나",
-     "link": "https://www.hankookilbo.com/news/article/A2026123014320002897?did=NA",
-     "t": "2026-12-30T16:37:00+09:00",
-     "by": "hankookilbo.com"
-    },
-    {
-     "title": "[ V리그 ] GS칼텍스, 흥국생명전 시즌 3연승 '2위'…선두 도로공사 턱밑 추...",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065611117716998",
-     "t": "2026-12-29T20:42:00+09:00",
-     "by": "swtvnews.com"
-    }
-   ]
-  },
-  {
    "name": "구자욱",
    "kind": "야구",
    "count": 5,
@@ -609,46 +650,6 @@
      "link": "http://www.osen.co.kr/article/G1112930474",
      "t": "2026-12-31T17:11:00+09:00",
      "by": "osen.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "김도영",
-   "kind": "야구",
-   "count": 5,
-   "angles": [
-    "이적·계약"
-   ],
-   "items": [
-    {
-     "title": "‘307억 계약 첫 해’ 노시환, 김도영 유격수 도전→4년 만에 3루수 왕좌...",
-     "link": "http://www.osen.co.kr/article/G1112931085",
-     "t": "2027-01-01T17:11:00+09:00",
-     "by": "osen.co.kr"
-    },
-    {
-     "title": "김도영·안현민 ‘양의 해’ 빛낼 스타 주목···베테랑 지소연, 월드컵...",
-     "link": "https://sports.khan.co.kr/article/202701011604003?pt=nv",
-     "t": "2027-01-01T16:05:00+09:00",
-     "by": "sports.khan.co.kr"
-    },
-    {
-     "title": "'붉은 양의 해' 그야말로 김도영을 위한 1년이 오나…' KBO 새 역사' 재도...",
-     "link": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553831464",
-     "t": "2027-01-01T12:02:00+09:00",
-     "by": "sportalkorea.com"
-    },
-    {
-     "title": "눈부셨던 김도영·이현중…암울했던 한국 축구 [2026 스포츠 연말 결산...",
-     "link": "https://isplus.com/article/view/isp202612310140",
-     "t": "2026-12-31T17:50:00+09:00",
-     "by": "isplus.com"
-    },
-    {
-     "title": "이강인 비상, 김도영 부활… 韓스포츠 이끈 ‘다섯개의 별’ [2026 한국 ...",
-     "link": "https://www.segye.com/newsView/20261229517601?OutUrl=naver",
-     "t": "2026-12-29T21:04:00+09:00",
-     "by": "segye.com"
     }
    ]
   },
@@ -855,34 +856,6 @@
    ]
   },
   {
-   "name": "야구 대표팀",
-   "kind": "야구",
-   "count": 3,
-   "angles": [
-    "대표팀"
-   ],
-   "items": [
-    {
-     "title": "일본 야구 대표팀 감독 , 프리미어12에 메이저리거 합류 추진…오타니도...",
-     "link": "https://www.mediapen.com/news/view/1148447",
-     "t": "2027-01-01T15:38:00+09:00",
-     "by": "mediapen.com"
-    },
-    {
-     "title": "일본 야구 대표팀 감독 \"프리미어12에 빅리거 합류 추진\"...한국 대표팀 ...",
-     "link": "https://www.ytn.co.kr/_ln/0107_202701011137121878",
-     "t": "2027-01-01T11:37:00+09:00",
-     "by": "ytn.co.kr"
-    },
-    {
-     "title": "오타니·야마모토도 프리미어12 나서나…일본 야구 대표팀 감독 \"빅리거...",
-     "link": "https://www.newsis.com/view/NISX20270101_0003932205",
-     "t": "2027-01-01T11:32:00+09:00",
-     "by": "newsis.com"
-    }
-   ]
-  },
-  {
    "name": "원태인",
    "kind": "야구",
    "count": 3,
@@ -937,34 +910,6 @@
    ]
   },
   {
-   "name": "축구 대표팀",
-   "kind": "축구",
-   "count": 3,
-   "angles": [
-    "대표팀"
-   ],
-   "items": [
-    {
-     "title": "모레노 축구 대표팀 감독, 한국 축구팬들에 새해 인사 “기쁨 가득한 한...",
-     "link": "https://www.mediapen.com/news/view/1148427",
-     "t": "2027-01-01T11:36:00+09:00",
-     "by": "mediapen.com"
-    },
-    {
-     "title": "\"모두가 하나로 뭉치길\"…모레노 축구 대표팀 감독 신년 인사",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190072.html",
-     "t": "2027-01-01T10:59:00+09:00",
-     "by": "tvchosun.com"
-    },
-    {
-     "title": "모리야스 전 日 축구 대표팀 감독, 러브콜 쇄도…벨기에 1부팀 사령탑 유...",
-     "link": "https://www.newspim.com/news/view/20261231000841",
-     "t": "2026-12-31T17:35:00+09:00",
-     "by": "newspim.com"
-    }
-   ]
-  },
-  {
    "name": "허수봉",
    "kind": "배구",
    "count": 3,
@@ -1014,6 +959,28 @@
    ]
   },
   {
+   "name": "야구 대표팀",
+   "kind": "야구",
+   "count": 2,
+   "angles": [
+    "대표팀"
+   ],
+   "items": [
+    {
+     "title": "일본 야구 대표팀 감독 , 프리미어12에 메이저리거 합류 추진…오타니도...",
+     "link": "https://www.mediapen.com/news/view/1148447",
+     "t": "2027-01-01T15:38:00+09:00",
+     "by": "mediapen.com"
+    },
+    {
+     "title": "일본 야구 대표팀 감독 \"프리미어12에 빅리거 합류 추진\"...한국 대표팀 ...",
+     "link": "https://www.ytn.co.kr/_ln/0107_202701011137121878",
+     "t": "2027-01-01T11:37:00+09:00",
+     "by": "ytn.co.kr"
+    }
+   ]
+  },
+  {
    "name": "옌스 카스트로프",
    "kind": "축구",
    "count": 2,
@@ -1036,22 +1003,38 @@
    ]
   },
   {
-   "name": "이예원",
-   "kind": "골프",
+   "name": "축구 대표팀",
+   "kind": "축구",
    "count": 2,
+   "angles": [
+    "대표팀"
+   ],
+   "items": [
+    {
+     "title": "모레노 축구 대표팀 감독, 한국 축구팬들에 새해 인사 “기쁨 가득한 한...",
+     "link": "https://www.mediapen.com/news/view/1148427",
+     "t": "2027-01-01T11:36:00+09:00",
+     "by": "mediapen.com"
+    },
+    {
+     "title": "모리야스 전 日 축구 대표팀 감독, 러브콜 쇄도…벨기에 1부팀 사령탑 유...",
+     "link": "https://www.newspim.com/news/view/20261231000841",
+     "t": "2026-12-31T17:35:00+09:00",
+     "by": "newspim.com"
+    }
+   ]
+  },
+  {
+   "name": "김하성",
+   "kind": "야구",
+   "count": 1,
    "angles": [],
    "items": [
     {
-     "title": "KLPGA 투어 뛰는 이예원, 사랑의열매에 1억 원 기부 ‘아너 소사이어티’...",
-     "link": "https://www.viva100.com/article/20261230501016",
-     "t": "2026-12-30T16:54:00+09:00",
-     "by": "viva100.com"
-    },
-    {
-     "title": "'선행도 톱클래스' KLPGA 이예원, 1억 고액 기부자 모임 '아너 소사이어...",
-     "link": "https://www.starnewskorea.com/sports/2026/12/29/2026122918482276536",
-     "t": "2026-12-29T19:41:00+09:00",
-     "by": "starnewskorea.com"
+     "title": "'이럴 수가' 빙판길 꽈당→타율 .116 대충격, 66억 김하성 부활 가능한가...",
+     "link": "https://www.mydaily.co.kr/page/view/2026123113220177856",
+     "t": "2026-12-31T19:41:00+09:00",
+     "by": "mydaily.co.kr"
     }
    ]
   }

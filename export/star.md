@@ -1,32 +1,44 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2027-01-01 19:10 (한국 시간)
+갱신: 2027-01-01 20:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 손현주, 우수상 받고 SBS에 뼈 있는 한마디…"상 하나 만드는 거 별... (기사 21건) https://news.nate.com/view/20261231n30759
 - 前연인 하니 보고있는데…김준수 축하 공연, 특별한 인연 송중기도 ... (기사 15건) https://news.nate.com/view/20261231n29056
-- 소지섭·윤경호는 '기립박수' 환호했는데…'차예련 논란' 의식? →주상욱... (기사 3건) https://news.nate.com/view/20261231n29301
 - [TD포토] 김지원 '순백의 여신' (기사 2건) https://news.nate.com/view/20261231n27122
 - 'KBS 연기대상' 송중기, '태후' 이후 11년 만에 복귀…박지현과 로맨스 [... (기사 6건) https://news.nate.com/view/20261231n29212
 - 안은진, 무반주 '체포하겠어' 생방송으로 선보였다···'♥서강준'도 함... (기사 4건) https://news.nate.com/view/20261231n28677
-- '살 더 빠졌나?' 손나은, 뼈말라 팔뚝 눈길 [MK포토] (기사 1건) https://news.nate.com/view/20261231n26334
 - 유재석 대상…전무후무한 통산 22번째 대기록 "모든 순간 감사해" [SBS ... (기사 12건) https://news.nate.com/view/20261231n00455
 - 뷔·장원영, 새해 앞두고 불거진 열애설…SNS서 추측 확산 (기사 6건) https://news.nate.com/view/20261231n14090
+- '친형' 멜로망스 김민석 외친 김우석→"아빠 소지섭 감사" 눈물 쏟은 서... (기사 2건) https://news.nate.com/view/20261231n29452
 - [SBS연기대상] '김부장', 이견 없는 '올해의 드라마'…소지섭 "많은 사랑... (기사 6건) https://news.nate.com/view/20261231n30785
 - 비, '출연료 2억' 공연 취소 요구에도 미얀마 입국…UN 감시관까지 나섰... (기사 5건) https://news.nate.com/view/20261231n14882
 - MC몽, 내일 결혼인데 본인 SNS엔 '없던 일로'…"맹세코 제가 올린 ... (기사 3건) https://news.nate.com/view/20270101n03563
 - '양재웅 파혼 NO' 안희연, 우수상 받더니 온몸 떨며 소감 "기다려줘서... (기사 1건) https://news.nate.com/view/20270101n03521
 - 찰스엔터 "신중하게 언행" 2차 사과 영상 올렸다, 승헌쓰 거친 발언에 고개... (기사 1건) https://news.nate.com/view/20270101n03105
-- KCM, '넷째 임신' ♥방예원에 미안함…"15년 만 하고픈 일 시작했는데" (... (기사 1건) https://news.nate.com/view/20270101n03050
 - '장혁♥고구려' 시상식이 장난인가…19개 中 8개 공동수상 남발 '권위↓' ... (기사 1건) https://news.nate.com/view/20270101n05947
 - '남창희♥' 한강 아이유, 아들맘 된다…"1월 13일 출산" 유재석도 축하 [핫... (기사 3건) https://news.nate.com/view/20270101n06236
 - [단독] 이관희♥유시은, 연내 결혼…'솔로지옥' 1호 부부 탄생 (기사 3건) https://news.nate.com/view/20270101n07787
 - 영하 18도 한강에 리센느 등장…꽝꽝 언 라면 들고 덜덜 떨며 기상캐스... (기사 1건) https://news.nate.com/view/20270101n06875
 - '166cm 48kg' 임지연, 몸매가 다 했다…아무나 소화 못 할 슬림핏 (기사 1건) https://news.nate.com/view/20270101n05034
+- [공식] 비, '미얀마 피 묻은 돈' 논란 적극 해명…"새해맞이 순수 민간... (기사 1건) https://news.nate.com/view/20270101n07141
+- "드레스 입고, 등에 문신까지 했는데" 김유정, 연말 시상 '상 퍼주기'... (기사 1건) https://news.nate.com/view/20270101n06393
 
 ## 최근 연예 기사
+- 이정재♥임세령, 공개 열애 12주년⋯올해도 함께 맞은 새해 (이투데이) https://news.google.com/rss/articles/CBMid0FVX3lxTE45ZkxUczZRTnppd2gxYl9DcUYwX2V1UzVfUHcxUjUyRW9MME13NGpveEdiV2J5UUFCZjZkVURSVjhORHB4Mm1Kc2xtWWI4clBWWmhDNXFka0pnMTgwY0daa2J1cUxJM2c3NFVfSHpIN0FwRG5mbEhJ?oc=5
+- '이관희♥' 유시은, 깜짝 결혼 발표하더니..물오른 '예비 신부' 비주얼 (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTFBBOGtNM3g5dFBFbkxWX0c5di14UUlGLWV2bnRGeXNIZnpLejRwYU1CcERQSExvTl81RDdUQ1FjcURlNnFIQzhRbFRZdVladE56Sm1EMHRIRHpyZm5hVzRUODRNbExXUnBqd1FISS0tN0lRVFk?oc=5
+- 키퍼 서덜랜드, 우버 기사 폭행 경범죄 기소 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE9STl9OcktCTUFVQzNrSjFDT3hLX094R2NwWWhuSWVHT2ZCclI2dExCT2NrQkdmb29LRVhabmhxcGlZcGVzenVoSUpqbW45MmdoUkpOYlVEU2R4RDZaNDFLTEpMRGZYWWpHN3c?oc=5
+- 이정재♥임세령, 벌써 공개 열애 12주년..지드래곤·장동건♥고소영과 새해맞이[스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5FTFVHdldwZnliWWtJWEk1N0NtMEFPenZ6Y3BVQ3NPX2pKQXZXWWgxSU4xZXlYQlZEZzdmalZTdW15OU1ZZFJmX3IxVU9MTVMySTVvTFl1QmhhQXV3bm5KcmJTUlVsSUVnaC1sRDFyUlpNQWM?oc=5
+- 벌써 12년째 열애 중…이정재·임세령, 새해도 함께 맞았다 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE5FcUtUWWdYZnF2ZF82ZjRyS2xzQ2FQRTdjcnpMZUhDMmNZdzBObWxQejZjZXFOZXFDcENSV2JHVEJJN0FDNlc2SVVacmVVcGpDZVpjVlpwNWZ0SmpLQmdoNFF6ZXVXWUhFU2lfRTF5MnBGQ1nSAXhBVV95cUxQa19IYjNSTDhzNi1aenFJbXlhblBGREpXRC1MX19kUkR0ajAyQk9vbkhzOHhwSkg2YWZYWmF2alh3UEpVTHFhMGoteTMxM0VlTE1tSnNhbHJGRUYweS1hVUxzRnFnSnJubFNxblUwSUlLLW8xVWNNczY?oc=5
+- 기프트, 시청률 8.1%로 자체 최고 기록 경신 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9GOFg5T0k4dDNObTYwblFvLTctY3czNkJHbnlDYUNScWlQNkRlZUttc0tIbU9LWkRQY3p2UjMwbGJlSUFJYlo2ZDRmTQ?oc=5
+- 김설현 ‘디 어워즈’ 컨셉? 천천히 강렬하게 별이 떨어지네! (뉴스엔) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zaWtKejl3MVdrVEhRT25Ta3ZhanBVb1JERXRVMC1BLW9ia0g3MHJDaFBqcVBnLTloZGJPcVdsNGtFRnZnNkgtaDNQb0pFdWYwQWExc1NxNkJOZGk0NGRFaDhfS0YwZw?oc=5
+- 너의 그라운드, 첫 방송 후 드라마 화제성 전체 1위 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1SRzdWYnFTaDM2b3lUU2lhYmhseTZmZldjWlhzXzRQNE9leGVZaFFZTnRYaDVVTGFCNmMwUmFGTUR3dVU1dVZYQTM1cw?oc=5
+- '9살 차이' 이관희-유시은, 결혼 발표 "단 한 번도 실망시킨 적 없어" (노컷뉴스) https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzNGJuX01FOTFwekVZcXFuLWg1NU1ld0VEUzIzbUttZnJ5TGtnWnhTVzJ4bGhvUjVJbGpLcjloQURWZDA2OXdhRkFBSHdnaWZnaWc?oc=5
+- 이정재♥임세령, 열애 인정 딱 12년…지드래곤까지 함께한 새해 첫날 [엑's 이슈] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JcDJWUkZRbU9aU0R2UmRqdFVpX3VWdmtyT0hobXlMcF9FbjdZWjRkcXRWOTZaM2RtWnhJLUMxaG5tYlduM2pWNXkxbm9GVDNZMmQxVw?oc=5
+- 디스패치, 새해 열애설 4년 연속 침묵 깰까 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LSWlVSUhldGlGT2gtUjJGU2w4cGItM2RrNmQxV0xUQ3FxUU5GQUV5UDd6LVFpWl9TMU1Oemktc0tyTWZ5N2pCMmdaWQ?oc=5
+- ‘너의 그라운드’ 정다은 ‘GIFT’ 먼저 공개…OST Part.3, 오늘 밤 3회 방송 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IYk4wNjMtWXlBaXZXQzF5dkVnSlpMdmdyYkxIZXlzd1FtV0tnZURlRGNKa0Y5SVl4WUlCMkU4NnlINmhoQmdHb004VFBxclFndldZLXZ3?oc=5
 - 윤경호, '야인시대' 보조 출연에서 SBS 연기대상 우수연기상까지…25년 연기 인생의 결실 (케이트렌디뉴스) https://news.google.com/rss/articles/CBMicEFVX3lxTE9QM1dWTGZ0X05jYjd3c2hVZmg5Q2dWRk5idlBNZk1MOThuZHMwMlByb2lZY2I2MkJpeXIxbV9XcjhzZDI3eDYzazRER2NxU2tDSjNvbjA0eUVDRHpXcG9pdnZpaUE2OTlGVEI1MjRuM0I?oc=5
 - “계속 기가 빨렸다”…나솔사계 30기 상철, 장미에게 거절 의사 (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTFBsVWhRMHZwUDNmWmZNdUFjQTRTamJpQ1NRWXJJcFpiREI3UmY5X05yQ2xOYWhsRFZkcGU3aTRIUkhzMEV3V0pnbnp5eDJBc0FkUmQ4MTAyVDVZdHVpUHlFLVlHUlZ3WTN0NU40?oc=5
 - 고소영♥장동건→GD·대성→이정재♥임세령 '황금 인맥' 또 뭉쳤다! (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxNZkNCbDJaSGhBbnloT3NVb3NmWDU1dEVpS0tBSnpGZVBxbm96cThienZXSUZGMkFwUGZoWEV3b0NNcmhfR3hpWFBYODJKWEFaNU8zSllCcUlDYXpEWWhiUW1LYUpfRzQ1TVhkSlVpZGN6dzVEZVgxdXVFYVNELVg2YkFlRGM0anRSN3pHdGQ3RQ?oc=5
-- MBC 일일드라마 '가족관계증명서' 1월 1일 결방 (www.gukjenews.com) https://news.google.com/rss/articles/CBMibkFVX3lxTE55U0l1YTJhdy0zQ0lvclpOYThtcW1iLWFTMU1OTDBzUzNnUXA0c0hSc2t6bF9LamFyNktfZ0s0VWpfeGN1VUROZkpqcHVRd1dLZnU1b0R6MkhmY3NRM1lCOVpWTFlIb1Y0cG83MzFB?oc=5
+- MBC 일일드라마 '가족관계증명서' 1월 1일 결방 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE55U0l1YTJhdy0zQ0lvclpOYThtcW1iLWFTMU1OTDBzUzNnUXA0c0hSc2t6bF9LamFyNktfZ0s0VWpfeGN1VUROZkpqcHVRd1dLZnU1b0R6MkhmY3NRM1lCOVpWTFlIb1Y0cG83MzFB?oc=5
 - '나 혼자 산다' 이엘, 인왕산 자락 새집 최초 공개 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE45QU5fT2hmOTRteDY4RDlJTHoyZlEtS2tiMG9tY3NSMGRieHJIbHlGdzhPSTljbm0yeVZMSzhVdmtvemlTSkt1WWNrb2NFbVpkVHVzcERrY3dydm9BcUhYZzlDQndrLVEyQ3NvRHNn?oc=5
 - 이관희 유시은 결혼발표, 열애 고백 다섯 달 만…솔로지옥 첫 부부 기대 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYUWdwcXlpUV9iLUpHRG9fTGc4bmJVaWhROTJLRVVYdmNGRzBwNUF5VWVLd3Vxcjg4dzcySEhqMTZOT2o3aERjS21zQQ?oc=5
 - 김남길·이유미, 꿈속 자경단 ‘샌드맨’ 된다…SBS 새 드라마 ‘악몽’, 티저 공개 (브릿지경제) https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzbmJPZW9PcWxyekxqYVZIYXBOMkZMcHgwTEN5SFpfRVB4RTczRG9hRjc3OHlTbk9meGRrNjFWVFEwVWYtTUhQWjVyanFKYVVmT25iUk5NUkFhdw?oc=5
@@ -35,21 +47,9 @@
 - 재혼 서인영,공자왈 맹자왈 아닌데 “인생 내리막길 참 무서운데 산은 좋아”(산독기) (뉴스엔) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wT2I3Z21rQ3lHOE8tNTZweFlvQmFEakp3RGJhaTdrUl8xQmFfZWR5T2Q0WlhybzR0cnNfRjN3X3Q5RFAzNXBLT3FteUlBZG80ODVBd0hwSHQ1OVljZmJlVnVhNDhVQQ?oc=5
 - '대상' 김연경, 작전판 투척 사과…"지도자 무게감 컸다" (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE56OFFpUGpYTVpLVEFCdTAzVGx3dGdLVVhLSFd4U004NGhwNTlRY1Q1bGpNRVEyRjF6NzNzY2ZnaGZqVXdLTnFEdU8tWmxtaGgtZmN4VlI0UERpTGJXbmFhRdIBeEFVX3lxTFBXc1ZiNERES1c5b2t3R3NXSlY4ZDdxMi1hQ0FnMDU3ZE9DRWxqSXRFQVhLZ2dLMWNlY29lU1pjS3FoSlJVUjNRNVJzclluN1djVVJRWEdNRzM0MnItbE45YmdoUWlhYWxHS2xsbnB6T2xfejlIUURkMw?oc=5
 - 박신혜, 휴정 끝 [지옥에서 온 판사2] (스타뉴스) https://news.google.com/rss/articles/CBMiggFBVV95cUxPYll3SHMxWTVhRnBBenkzdFFnTG1sMWNIT0tYMXdLZl9HLVh1bThKbkhBZDZScFJMTFVCdGZVb29ZYlAxc3N1Ym1mUTFkYkdiRlBSQmI3VGxJcEhoQ1ZvdVFxMWhrY0NpeHVYSUFlemdfaW9qOFl0dzQ1QUluOHh5Ul9n?oc=5
-- 이정재♥임세령, 결혼 없이 벌써 12년…장동건♥고소영·GD·대성까지 `초호화 새해 파티` (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BRkZhX0EyaWJLMGhlc25WNnhDLUNGWnhGeXlGX1kxMV9RajBaa3d4RWk4MHJGUzBpU28wUy1ZNGVjZkNUdm5IY0EzRlZHakxDM2dXM1dtZzhzY2Z3MUZHNg?oc=5
+- 이정재♥임세령, 결혼 없이 벌써 12년…장동건♥고소영·GD·대성까지 `초호화 새해 파티` (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTE56WWU5UEltd3BvaURoSUZBZkVBdm5rT0JOT2FwX1VFaENLYk5PNFFFbE1aX3JfSVlGRDJGS3RRRVNzc1h1eklRNlo2MlpycTdyc1NVdTlEbEU4UFFGZ2hTNjBidVprZw?oc=5
 - 이정재♥임세령, 벌써 공개 열애 12년차…지인들과 함께 ‘미소’ 가득 [MHN:피드] (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfNG5Xa3lPTDlJaUFpOGV5bUhVZkJ5aUdBUVhUcWRTdFNIOXpGaXh5WGdCVk5RdFNpZUIta2F0VkU3eWNXZXhQSDBzM1k5ZG56NEFQMUtYTWdKaklTTTdZMm5LUQ?oc=5
 - 이정재·임세령, 공개 열애 12주년…지인들과 새해 맞이 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ORDU0aVF6czRXWUthM1FZMVlVVTJaNnVCcUFPZEc3NGxuT01tRXZtRHl1WTNJNU5CYUxjTWlTV3c1Z3hSX1RTcy1xZlk1U0I4YUc1UkxvU0NpYWI2NlZFZ9IBeEFVX3lxTE9Oc2RZejRGVUJtV2FTTDNUdVprQ01Cb1VvOGVpVXAzR1hmb2pXdlBhMGt4cWxrRDBjSlFMVGhBaXM5V2F3eXZJUm9EY0RucU1kcmJLUTFhWTE3Umxzd1BnQ1hWd3NqMHpTMmZfSGp6MG9reWd2SlJTNA?oc=5
-- 이관희♥유시은, 새해 첫날 결혼 깜짝 발표⋯'솔로지옥' 1호 부부 탄생 예고 (이투데이) https://news.google.com/rss/articles/CBMibkFVX3lxTFByWDM2b0RWa2t4RHhiZjJkVHhud2xOX2J1TElxMTZPaEkySXA3cUNZaExWWUs0ZWcyUEZ6TDZDbVNFU3czR2NLM1hOZkJjalIxYkpaZ0VILWMzMmNIRS1VdUtqMDRtWmNVQU1pTjBB?oc=5
+- 이관희♥유시은, 새해 첫날 결혼 깜짝 발표⋯'솔로지옥' 1호 부부 탄생 예고 (이투데이) https://news.google.com/rss/articles/CBMibkFVX3lxTE1jLTluV2trWVo4TWFRWEdGNko0MHNISFhZQ0N3ZU1lWF9fWThLZ1NwTDI0cnhJVzk3QjM1N0xoVFZsQ19VcG00THFVb09EWHphQkNTTWRtVHRVRURwZVdQYTcxTHRZQzNrLWtMbHJ3?oc=5
 - '솔로지옥3' 이관희·유시은, 교제 1년만 결혼 발표.."내가 원했던 이상형" (파이낸셜뉴스) https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQaTVyam92c0JKSE5vcXdBcGdlbVNiLWkyM2JGeUFUMHVzWXNlSk14Um9IVWEtNHdWU3U3di04MU1zd2xHVURqZVZ2ZkxCVWxHY3owSGJJanZwUQ?oc=5
 - 허경환 최우수상 눈물에 개그맨 동기들 ‘연기설’ 제기 (스페셜경제) https://news.google.com/rss/articles/CBMibEFVX3lxTE91cHN4blBwVDNfWk5jamNMMkZYMUVSdldDaFk1M2ZtYklzWTFRQUhPdnozaUYwWkNpTHJ3Y3FfT2lSaG54R25yMFkxVTgxTjJCVHVQeXk2NTVWVWoxaC00MTFuR2Y2Wmdxb0xVUg?oc=5
-- 긴 무명과 공백기를 딛고… 김영희, 눈물의 첫 연예대상 (금강일보) https://news.google.com/rss/articles/CBMiakFVX3lxTE5JU0FaOFBnZndwS0VtXzNSNTdwQkF0bTJWS0RxV195TUliWndEcHN5LTBfWkFldTBFbHpIS3FuaDdrem8tZ0xnMTl6MUowNjlHVWZjZFpJbmlLZXhZeUlLM3luNzA1V0VBQVE?oc=5
-- 이관희♥유시은, 결혼 발표하더니 벌써 2세 얘기까지..“그런데 우리 딩크 아니야?” [Oh!쎈 이슈] (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GWTlLNnRTcXltWEQybWoyWDBJNEpDR0Jxdm5QQTYxdDczOUlJek5IVkF0LXpUN21WdnJGbnFsWEo0TWFJajlBdUZ5U0RFaGlQaDdmOQ?oc=5
-- ‘쪼개기 시상’ 지적 나온 SBS, 장나라의 눈물은 빛났던 이유 [왓IS] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVYlRYTXZ1dnZrVnZ3bmlodkRUN2o4c255azhNRjZPQ2dWb0dzSFRsQXdOVlI5cmQyb1A0LWdpYzBaVWszTlNQTFZrTmdJa041ZGpYTnpyOFIzclU?oc=5
-- 송가인, 신곡·OST부터 광고·예능까지…2026년 종횡무진 활약 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE9WWGlFdXZLX2lqdExlYTRkeXVzVHV0ZzVPWUtjSzJseVdNbklUSVlGaTBuQWVXLUhQN2FoUEFRLUFwM3VESHBTSHBYQ0ZHTmpFU24xOTc1QVBhbnE3THpuV0ExRzgtQjhmdWhXWFhn?oc=5
-- 마시마 유, '2026 SBS 연예대상' 여자 우수상…'골때녀' 활약 결실 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE94MHY4Smc5WnN1V0VxYzUxLXc1Q0FlN2RhM2FxdUo0Qko0SFNyMTdjMGEyN0h5M2p2akJFc0Jtc0xJdGNheDlOMGZicl9XMjRteW9MbjZvVlhJVEs1SVd1OURWRUhPU2RvcmZpR2d3?oc=5
-- 허경환 결혼·2세 깜짝 발표…유재석과 새벽 예능인 회동 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KVHZFOTIxSi1NeGdGcVUtTnREdUxyU2R4THI0QUVoYi1NWG01ZkYzdHdqYy1NNGduSURhUksycXQ3SllON1pSOF9MQQ?oc=5
-- 유재석·하하·허경환·주우재, 턱시도 차림으로 새벽 회식…유재석 뒤늦게 야식에 눈 떴다 (스타패션) https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRaUY5RXQ3ZnJEZEp4ZHRuQ3BFQzFHWTd2TmI5QUtiVWJRQTh0NVctLUwxLUNrdDNOV1JTcFAwczd4VEV5dVJEUFNyajliNmhZRmFBNFdYMlF2WjVrVlM4?oc=5
-- 이찬원, '2027 카운트다운 쇼' MC…'진또배기'로 새해 첫 무대 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE1LN0RMN3dubGszME5ya3BtaUU5NVNQSzZ3ZUlZTUpOUzQyLUN5WU9VY3dGay1zNUZOQXVrdFdCbWtQZXZGZnJqaUZ0M2JGUGJQelVYWGZFMkVaSXZDTXJVR1N0Qndzcm9XQl9mMzdR?oc=5
-- "제주 기름 닦자"…아이브 리즈부터 김장훈까지, 연예계도 동참 (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GeUI2NTZybkxrRENOS1RBMnJFX0JXRWxHNWRaY1NjSDlSU3haNUV4U0lCTkcyNmlPQnhnTzhtNUVjbkQ0X1hKVXJFUkFwY2ZRcFhER096bXB3c0YtTWN3bTFn?oc=5
-- 큐브엔터 아티스트들, 2027년 새해 인사…새로운 도약 예고 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZbGZnNXlJVkxFQm54YnF2dndJcnFvYVBkNzBQWVA2WjdldjBpQzZTYVhCM1ZFZHJsVEItaGM4R2RINTZDWDNMUHU4QWJXdGNaM2xQQ0d5ZHRZZkhOMnVXVlBCSVdwZnoxdEZ6T2tn?oc=5
-- 배우 반효정, 1,257회 로또 '황금손' 출연…이웃 나눔 소신 전해 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE1tSE9TZy1UNy15d3ZqY2pnUFlpY1NoazJvT21nRnNmZjhyRjV3NjVyeVJYLXktTGZVZWQtN1RrczNtTGY5bkJWallzN2QzU1F0dUt0UUgwWmZkLU5jTTNzSjF5OTVLNzhBdVV2eTZB?oc=5
-- ‘신병 더 무비’, 드라마 먼저 봐야 할까 (브런치) https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tWExQazRqVE8zejhNWFlvVlk0b3NyU3pEcXc3UzNlMk0zYVBlZ0xLQTJhcFd5WG9Ka2tma2tGZFNVQWpLbmxPc2pZUQ?oc=5

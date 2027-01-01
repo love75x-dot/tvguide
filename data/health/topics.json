@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:10:50.130154+09:00",
+ "updated": "2027-01-01T20:10:44.002063+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -529,34 +529,6 @@
    ]
   },
   {
-   "name": "요가",
-   "kind": "운동·생활",
-   "count": 3,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "\"출근 전후 회사에서 요가를\"...포스코 포항제철소, 건강한 일터 조성",
-     "link": "https://www.mt.co.kr/policy/2026/12/31/2026123113371967088",
-     "t": "2026-12-31T14:00:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "포스코 포항제철소, 출퇴근 전후 '데일리 요가'로 직원 건강 챙긴다",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030823",
-     "t": "2026-12-30T14:22:00+09:00",
-     "by": "cnbnews.com"
-    },
-    {
-     "title": "포스코 포항제철소, 직원 근골격계 질환 예방 나서…'데일리 요가' 도입",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096008",
-     "t": "2026-12-29T19:12:00+09:00",
-     "by": "kyongbuk.co.kr"
-    }
-   ]
-  },
-  {
    "name": "유방암",
    "kind": "질환·증상",
    "count": 3,
@@ -651,6 +623,26 @@
    ]
   },
   {
+   "name": "견과류",
+   "kind": "식품·제철",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "아침에 견과류, 그릭요거트 함께 먹었더니... 체중에 어떤 변화가?",
+     "link": "https://kormedi.com/?p=2935034",
+     "t": "2027-01-01T19:13:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "단백질 높은 견과류 7가지... \"땅콩 대신 뭘 먹을까?\"",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71994",
+     "t": "2027-01-01T07:00:00+09:00",
+     "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
    "name": "골다공증",
    "kind": "질환·증상",
    "count": 2,
@@ -691,6 +683,26 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72124",
      "t": "2026-12-29T22:00:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "요가",
+   "kind": "운동·생활",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "\"출근 전후 회사에서 요가를\"...포스코 포항제철소, 건강한 일터 조성",
+     "link": "https://www.mt.co.kr/policy/2026/12/31/2026123113371967088",
+     "t": "2026-12-31T14:00:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "포스코 포항제철소, 출퇴근 전후 '데일리 요가'로 직원 건강 챙긴다",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030823",
+     "t": "2026-12-30T14:22:00+09:00",
+     "by": "cnbnews.com"
     }
    ]
   },
@@ -782,20 +794,6 @@
      "link": "https://kormedi.com/?p=2934258",
      "t": "2026-12-31T09:06:00+09:00",
      "by": "kormedi.com"
-    }
-   ]
-  },
-  {
-   "name": "견과류",
-   "kind": "식품·제철",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "단백질 높은 견과류 7가지... \"땅콩 대신 뭘 먹을까?\"",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71994",
-     "t": "2027-01-01T07:00:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },

@@ -1,75 +1,75 @@
 {
- "updated": "2027-01-01T19:10:50.130154+09:00",
+ "updated": "2027-01-01T20:10:44.002063+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 40,
+   "count": 42,
    "items": [
+    {
+     "title": "서울대 또 개인정보 유출 … 이름·소속·이메일 등 유출",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3462922",
+     "t": "2027-01-01T19:40:00+09:00",
+     "by": "newscj.com"
+    },
+    {
+     "title": "볼보코리아 딜러관리시스템 해킹 …고객 개인정보 유출 우려",
+     "link": "https://view.asiae.co.kr/article/2027010119393502035",
+     "t": "2027-01-01T19:39:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "서울대 또 개인정보 유출 …학생 1,974명 학적 정보 도 2년 가까이 노출",
+     "link": "https://www.ikbc.co.kr/article/view/kbc202701010042",
+     "t": "2027-01-01T19:34:00+09:00",
+     "by": "ikbc.co.kr"
+    },
+    {
+     "title": "서울대 구글 메일 이용자 개인정보 유출 …한 달 만에 또 해킹",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=891232",
+     "t": "2027-01-01T19:34:00+09:00",
+     "by": "gokorea.kr"
+    },
     {
      "title": "서울대, 한 달 만에 또 개인정보 유출 …메일 업체 해킹",
      "link": "https://www.etoday.co.kr/news/view/2667580",
      "t": "2027-01-01T18:46:00+09:00",
      "by": "etoday.co.kr"
-    },
-    {
-     "title": "서울대, 한달만 또 개인정보 유출 …구글 메일·깃허브 잇단 구멍",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000102246",
-     "t": "2027-01-01T18:38:00+09:00",
-     "by": "jnilbo.com"
-    },
-    {
-     "title": "서울대 잇단 개인정보 유출 …자유전공학부 1974명 정보 2년 가까이 노출...",
-     "link": "https://www.news1.kr/society/incident-accident/6405437",
-     "t": "2027-01-01T18:28:00+09:00",
-     "by": "news1.kr"
-    },
-    {
-     "title": "서울대 구글메일 이용자 개인정보 유출",
-     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20270101.99099000027",
-     "t": "2027-01-01T18:18:00+09:00",
-     "by": "kookje.co.kr"
-    },
-    {
-     "title": "서울대 구글 메일 해킹 …이용자 이름·소속 등 개인정보 유출",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190146.html",
-     "t": "2027-01-01T18:02:00+09:00",
-     "by": "tvchosun.com"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 41,
+   "count": 47,
    "items": [
     {
-     "title": "서울대 이메일 해킹 …학적 정보 노출도 2년 가까이 몰라(종합)",
-     "link": "https://www.newsis.com/view/NISX20270101_0003932419",
-     "t": "2027-01-01T19:08:00+09:00",
-     "by": "newsis.com"
+     "title": "볼보코리아, 고객 개인정보 해킹 유출 가능성에…\"진심으로 사과\"",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=794196",
+     "t": "2027-01-01T20:12:00+09:00",
+     "by": "slist.kr"
     },
     {
-     "title": "서울대, 한 달 만에 또 개인정보 유출 …메일 업체 해킹",
-     "link": "https://www.etoday.co.kr/news/view/2667580",
-     "t": "2027-01-01T18:46:00+09:00",
+     "title": "볼보코리아 딜러 관리 시스템 해킹 …고객 정보 유출 가능성",
+     "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2324430",
+     "t": "2027-01-01T20:09:00+09:00",
+     "by": "daejonilbo.com"
+    },
+    {
+     "title": "볼보코리아, 고객 정보 유출 가능성…딜러관리시스템 해킹 발생",
+     "link": "https://www.etoday.co.kr/news/view/2667584",
+     "t": "2027-01-01T20:00:00+09:00",
      "by": "etoday.co.kr"
     },
     {
-     "title": "서울대 메일 업체 해킹 …학적 정보 노출도 2년간 방치(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20270101035351004?input=1195m",
-     "t": "2027-01-01T18:34:00+09:00",
-     "by": "yna.co.kr"
+     "title": "볼보코리아 고객 개인정보 해킹 유출 가능성…\"진심으로 사과\"",
+     "link": "https://www.hankookilbo.com/news/article/A2027010119410003030?did=NA",
+     "t": "2027-01-01T20:00:00+09:00",
+     "by": "hankookilbo.com"
     },
     {
-     "title": "서울대, 유지보수 업체 해킹 에 이메일 사용자 목록 유출",
-     "link": "https://zdnet.co.kr/view/?no=20270101170547",
-     "t": "2027-01-01T18:07:00+09:00",
-     "by": "zdnet.co.kr"
-    },
-    {
-     "title": "서울대 구글 메일 해킹 …이용자 이름·소속 등 개인정보 유출",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190146.html",
-     "t": "2027-01-01T18:02:00+09:00",
-     "by": "tvchosun.com"
+     "title": "볼보자동차코리아 고객 정보 유출 가능성… 해킹 사고 조사",
+     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20270101.99099000031",
+     "t": "2027-01-01T19:52:00+09:00",
+     "by": "kookje.co.kr"
     }
    ]
   },
@@ -110,8 +110,80 @@
    ]
   },
   {
+   "name": "라울 카스트",
+   "count": 11,
+   "items": [
+    {
+     "title": "라울 카스트로 \"모든 장애 물 극복할 것\"…美 공습 후 국민 단결 촉구",
+     "link": "https://news.tf.co.kr/read/world/2408008.htm",
+     "t": "2027-01-01T19:41:00+09:00",
+     "by": "tf.co.kr"
+    },
+    {
+     "title": "쿠바 실세 라울 카스트로, 美 공습 후 첫 메시지…“단결해 극복”",
+     "link": "https://www.sedaily.com/article/20133448?ref=naver",
+     "t": "2027-01-01T19:31:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "쿠바 실세 라울 카스트로 \"모든 장애 물 극복할 것\"… 미 공습 후 첫 메시...",
+     "link": "https://www.hankookilbo.com/news/article/A2027010118560004052?did=NA",
+     "t": "2027-01-01T19:29:00+09:00",
+     "by": "hankookilbo.com"
+    },
+    {
+     "title": "라울 카스트로, 美 쿠바 공습 후 첫 공개 메시지...\"단결해 모든 장애 물...",
+     "link": "https://www.fnnews.com/news/202701011904144574",
+     "t": "2027-01-01T19:27:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "쿠바 실질적 일인자 라울 카스트로 \"의무와 원칙으로 모든 장애 극복할...",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3462921",
+     "t": "2027-01-01T19:14:00+09:00",
+     "by": "newscj.com"
+    }
+   ]
+  },
+  {
+   "name": "새해",
+   "count": 21,
+   "items": [
+    {
+     "title": "새해 첫날 강추위에도 분주한 K-수출 전진기지‥이 시각 평택항",
+     "link": "https://imnews.imbc.com/replay/2027/nwdesk/article/10004719_37004.html",
+     "t": "2027-01-01T19:44:00+09:00",
+     "by": "imnews.imbc.com"
+    },
+    {
+     "title": "캐릭터는 2배, 스테이지는 3배! '무한회랑 택틱스' 새해 첫 대규모 업데...",
+     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229923",
+     "t": "2027-01-01T19:14:00+09:00",
+     "by": "gamechosun.co.kr"
+    },
+    {
+     "title": "새해 첫날부터 달력 뚫고 나오는 AI···韓 금융 365일이 달라진다",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262941",
+     "t": "2027-01-01T18:40:00+09:00",
+     "by": "womaneconomy.co.kr"
+    },
+    {
+     "title": "AI는 호황인데 내 지갑은 불황…새해 스마트폰·PC값 더 뛴다",
+     "link": "https://www.joongang.co.kr/article/25492692",
+     "t": "2027-01-01T18:05:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "오석진 대전교육감, 새해 첫날 연탄 나눔 봉사…장태산서 해맞이",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798636",
+     "t": "2027-01-01T15:22:00+09:00",
+     "by": "gukjenews.com"
+    }
+   ]
+  },
+  {
    "name": "반도체",
-   "count": 20,
+   "count": 18,
    "items": [
     {
      "title": "반도체 칩 이어 자동차 갈등…美 제재에 中 보복 예고",
@@ -142,78 +214,6 @@
      "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83572",
      "t": "2027-01-01T12:34:00+09:00",
      "by": "newsfc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "새해",
-   "count": 19,
-   "items": [
-    {
-     "title": "새해 첫날부터 달력 뚫고 나오는 AI···韓 금융 365일이 달라진다",
-     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262941",
-     "t": "2027-01-01T18:40:00+09:00",
-     "by": "womaneconomy.co.kr"
-    },
-    {
-     "title": "AI는 호황인데 내 지갑은 불황…새해 스마트폰·PC값 더 뛴다",
-     "link": "https://www.joongang.co.kr/article/25492692",
-     "t": "2027-01-01T18:05:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "오석진 대전교육감, 새해 첫날 연탄 나눔 봉사…장태산서 해맞이",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798636",
-     "t": "2027-01-01T15:22:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "새해 ETF 뭐 담을까?…작년 1월에만 40% 가까이 급등, 증권가 주목하는 ...",
-     "link": "https://biz.heraldcorp.com/article/10986008?ref=naver",
-     "t": "2027-01-01T15:20:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "AI 비서가 전한 \"새해 복 많이 받으세요\"…인간관계까지 맡기는 시대",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=891215",
-     "t": "2027-01-01T13:40:00+09:00",
-     "by": "gokorea.kr"
-    }
-   ]
-  },
-  {
-   "name": "사장",
-   "count": 15,
-   "items": [
-    {
-     "title": "노태문 사장, 전자정보통신산업진흥회장 취임",
-     "link": "https://www.hankyung.com/article/2027010152101",
-     "t": "2027-01-01T17:31:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "김성수 SK브로드밴드 사장 \"창립 30주년, AI로 'New 브로드밴드' 만들자...",
-     "link": "https://www.betanews.net/article/view/beta202701010043",
-     "t": "2027-01-01T17:26:00+09:00",
-     "by": "betanews.net"
-    },
-    {
-     "title": "[신년설계] 문성종 제주관광공사 사장 \"관광의 궁극적인 목적은 도민의...",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798676",
-     "t": "2027-01-01T16:24:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "홍의락 가스공사 사장 \"12차 전기본, 원전·재생에 가스 더한 새 판 짜야...",
-     "link": "https://view.asiae.co.kr/article/2027010116060036680",
-     "t": "2027-01-01T16:06:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "[신년사] 김성수 SK브로드밴드 사장 \"AI로 사업구조 혁신\"…미래 성장동...",
-     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=34397",
-     "t": "2027-01-01T16:02:00+09:00",
-     "by": "fieldnews.kr"
     }
    ]
   }

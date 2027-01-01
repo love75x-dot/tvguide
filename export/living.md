@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2027-01-02 01:10 (한국 시간)
+갱신: 2027-01-02 02:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 36건) · 많이 다룬 방향: 주의, 방법, 절약
 - **전기요금** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약, 주의
@@ -34,6 +34,7 @@
 - 할인행사: 십일절, 블프, 넾다세일
 
 ## 최근 리빙 소식
+- 정부, 10년넘게 동결된 수도 요금 인상 검토 (donga.com) https://www.donga.com/news/Society/article/all/20270101/135304394/2
 - [위키 꿀팁 ] 버리려던 '페트병'을 잘라 보세요…칫솔·면도기 밑으로 물... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188355
 - 이엘, 인왕산 자락 고급 인테리어 집 공개... "고양이 밥그릇 매일 소독... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1762376
 - 생수병부터 반찬통까지 뒤집어 보세요… 매일 쓰면서도 몰랐던 알파벳의... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188335
@@ -53,4 +54,3 @@
 - 10년째 동결된 수도 요금 … 정부, 인상카드 '만지작' (mk.co.kr) https://www.mk.co.kr/article/12247802
 - [위키꿀팁] 버리려던 '수건'을 접어 깔아 보세요…바닥 보호용으로 쓸 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188301
 - 양천구, '2027 달라지는 양천생활' 52선 공개 (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=326576
-- 드라이 맡겼는데 볼륨이 죽었다, 패딩 망치는 세탁 습관 3가지 (segye.com) https://www.segye.com/newsView/20261229509871?OutUrl=naver

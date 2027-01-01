@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-02 01:10 (한국 시간)
+갱신: 2027-01-02 02:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 32건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **독감** (질환·증상, 기사 20건) · 많이 다룬 방향: 효능, 부작용
@@ -18,6 +18,8 @@
 - **칼슘** (영양제, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 나주시 지난해 전국 체육대회 29개 개최 74억 경제 효과 거둬 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000101675
+- [이호빈의 건강노트] 50세 이상 10명 중 6명 ‘골밀도 저하’…새해엔 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2026123021312028881
 - “남들보다 피부 빨리 늙는다”… 식탁서 치워야 할 ‘흔한 음식’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122800908.html
 - "수치 높다고 고기·곡류 끊지 마세요"…서울대 교수의 새해 건강관리 ... (newsis.com) https://www.newsis.com/view/NISX20270101_0003932163
 - 돼지 체외 수정란 이식 후 임신율 6.3%→33.3%…수퇘지 사전 선별 효과 (youngnong.co.kr) https://www.youngnong.co.kr/news/articleView.html?idxno=73267
@@ -46,5 +48,3 @@
 - 장애인 사망률 비장애인의 5배…건강검진도 덜 받아 (hani.co.kr) https://www.hani.co.kr/arti/area/yeongnam/1294685.html
 - 장애인 사망률 비장애인의 5배…성인은 2.5개 만성 질환 앓이 (hani.co.kr) https://www.hani.co.kr/arti/area/yeongnam/1294685.html
 - 80대도 근력 키울 수 있어요… 집에서 소소하게 실천하는 근력운동 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101577.html
-- "증상 없어 더 무섭다"… 50대 이상 2명 중 1명 앓는 '골감소증' 경고등... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122913514769144
-- 운동 할 때 좋아하는 음악 들으면 덜 힘들고 운동 능력도 향상 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634596

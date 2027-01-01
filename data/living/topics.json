@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:08:31.176072+09:00",
+ "updated": "2027-01-01T10:10:49.783333+09:00",
  "topics": [
   {
    "name": "난방",
@@ -125,7 +125,7 @@
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 20,
+   "count": 18,
    "angles": [
     "절약"
    ],
@@ -216,6 +216,12 @@
      "by": "sbs.co.kr"
     },
     {
+     "title": "33초 종이컵에 '졸졸'…한파에 수도 동파 막으려면",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918991&plink=ORI&cooper=NAVER",
+     "t": "2027-01-01T07:23:00+09:00",
+     "by": "sbs.co.kr"
+    },
+    {
      "title": "부천시, 내년 2월까지 수도계량기 동파 대응체계 가동",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798211",
      "t": "2026-12-31T20:38:00+09:00",
@@ -232,19 +238,13 @@
      "link": "http://www.newstown.co.kr/news/articleView.html?idxno=727294",
      "t": "2026-12-31T11:12:00+09:00",
      "by": "newstown.co.kr"
-    },
-    {
-     "title": "[오늘(31일) 날씨] 올해 마지막 퇴근길 '눈' 온다… 동파 대비 필요",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1735499",
-     "t": "2026-12-31T08:24:00+09:00",
-     "by": "ebn.co.kr"
     }
    ]
   },
   {
    "name": "보일러",
    "kind": "계절 살림",
-   "count": 8,
+   "count": 7,
    "angles": [
     "절약",
     "방법"
@@ -353,32 +353,6 @@
    ]
   },
   {
-   "name": "가습기",
-   "kind": "계절 살림",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "[초점] 가습기 용 보존처리제품 승인 경과조치 추진…기존 유통제품 적용...",
-     "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=206747",
-     "t": "2026-12-31T13:34:00+09:00",
-     "by": "energydaily.co.kr"
-    },
-    {
-     "title": "' 가습기 살균제' 성분이 화장품에?···값싼 해외직구의 '함정'",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509598",
-     "t": "2026-12-30T08:00:00+09:00",
-     "by": "enewstoday.co.kr"
-    },
-    {
-     "title": "가습기 살균제 참사 국가 배상 '본격화' … 사망자 위자료 4억",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=249040",
-     "t": "2026-12-29T09:44:00+09:00",
-     "by": "safetimes.co.kr"
-    }
-   ]
-  },
-  {
    "name": "결로",
    "kind": "청소·세탁",
    "count": 3,
@@ -453,6 +427,26 @@
      "link": "https://www.dt.co.kr/article/12103118?ref=naver",
      "t": "2026-12-30T09:00:00+09:00",
      "by": "dt.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "가습기",
+   "kind": "계절 살림",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "[초점] 가습기 용 보존처리제품 승인 경과조치 추진…기존 유통제품 적용...",
+     "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=206747",
+     "t": "2026-12-31T13:34:00+09:00",
+     "by": "energydaily.co.kr"
+    },
+    {
+     "title": "' 가습기 살균제' 성분이 화장품에?···값싼 해외직구의 '함정'",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2509598",
+     "t": "2026-12-30T08:00:00+09:00",
+     "by": "enewstoday.co.kr"
     }
    ]
   },

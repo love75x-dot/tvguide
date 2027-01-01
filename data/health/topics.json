@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:08:31.176072+09:00",
+ "updated": "2027-01-01T10:10:49.783333+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -47,7 +47,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 40,
+   "count": 38,
    "angles": [
     "효능",
     "부작용"
@@ -88,7 +88,7 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 17,
+   "count": 18,
    "angles": [
     "먹는 법",
     "부작용",
@@ -96,6 +96,12 @@
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "동네의원서 혈압·당뇨 관리 시 연 최대 8만 원…한의원도 어르신 건강관...",
+     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979312",
+     "t": "2027-01-01T09:10:00+09:00",
+     "by": "medicalworldnews.co.kr"
+    },
     {
      "title": "심뇌혈관·당뇨 사망 줄었는데 알츠하이머 사망은 증가··· 인지건강 관...",
      "link": "https://www.khan.co.kr/article/202612312115001",
@@ -119,12 +125,6 @@
      "link": "https://www.wikitree.co.kr/articles/1187811",
      "t": "2026-12-30T19:36:00+09:00",
      "by": "wikitree.co.kr"
-    },
-    {
-     "title": "고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-30T17:49:00+09:00",
-     "by": "edaily.co.kr"
     }
    ]
   },
@@ -372,42 +372,44 @@
    ]
   },
   {
-   "name": "유산균",
-   "kind": "영양제",
+   "name": "혈압",
+   "kind": "질환·증상",
    "count": 10,
    "angles": [
-    "먹는 법"
+    "에 좋은",
+    "먹는 법",
+    "부작용"
    ],
    "items": [
     {
-     "title": "퍼플랩스헬스케어, 초록우산에 2200만원 상당 유산균 기부",
-     "link": "https://www.fnnews.com/news/202612310932109803",
-     "t": "2026-12-31T09:40:00+09:00",
-     "by": "fnnews.com"
+     "title": "동네의원서 혈압·당뇨 관리 시 연 최대 8만 원…한의원도 어르신 건강관...",
+     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979312",
+     "t": "2027-01-01T09:10:00+09:00",
+     "by": "medicalworldnews.co.kr"
     },
     {
-     "title": "hy, 특허 유산균 HY7714가 화장품 원료로…'아이오셀'에 피부 건강 의 비...",
-     "link": "https://www.hankyung.com/article/2026123003961",
-     "t": "2026-12-30T16:44:00+09:00",
-     "by": "hankyung.com"
+     "title": "\"혈압 재려 팔 조일 필요 없다?\"... 스마트워치로 고혈압 환자 찾아낸다",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72183",
+     "t": "2026-12-31T13:02:00+09:00",
+     "by": "hidoc.co.kr"
     },
     {
-     "title": "퓨어바이탈랩, 초록우산에 1000만 원 상당 유산균 후원",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026123014461278065",
-     "t": "2026-12-30T14:52:00+09:00",
-     "by": "busan.com"
+     "title": "혈압 약 복용 시 가바 섭취 전 상담 필요",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=334814",
+     "t": "2026-12-31T10:38:00+09:00",
+     "by": "yakup.com"
     },
     {
-     "title": "아기 유산균 브랜드 포베라, 한국유통대상 온라인 부문 수상",
-     "link": "https://www.livesnews.com/news/article.html?no=67624",
-     "t": "2026-12-30T11:56:00+09:00",
-     "by": "livesnews.com"
+     "title": "고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-30T17:49:00+09:00",
+     "by": "edaily.co.kr"
     },
     {
-     "title": "\"단백질·칼슘·유산균을 한 포에\" 교원빨간펜, 건기식 '에브리채움' 출...",
-     "link": "https://www.catchnews.kr/news/articleView.html?idxno=132225",
-     "t": "2026-12-30T10:38:00+09:00",
-     "by": "catchnews.kr"
+     "title": "[매일건강] 찬바람 불수록 올라가는 혈압…겨울철 심장의 경고",
+     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1072146",
+     "t": "2026-12-30T16:06:00+09:00",
+     "by": "iusm.co.kr"
     }
    ]
   },
@@ -452,44 +454,42 @@
    ]
   },
   {
-   "name": "혈압",
-   "kind": "질환·증상",
+   "name": "유산균",
+   "kind": "영양제",
    "count": 9,
    "angles": [
-    "에 좋은",
-    "먹는 법",
-    "부작용"
+    "먹는 법"
    ],
    "items": [
     {
-     "title": "\"혈압 재려 팔 조일 필요 없다?\"... 스마트워치로 고혈압 환자 찾아낸다",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72183",
-     "t": "2026-12-31T13:02:00+09:00",
-     "by": "hidoc.co.kr"
+     "title": "퍼플랩스헬스케어, 초록우산에 2200만원 상당 유산균 기부",
+     "link": "https://www.fnnews.com/news/202612310932109803",
+     "t": "2026-12-31T09:40:00+09:00",
+     "by": "fnnews.com"
     },
     {
-     "title": "혈압 약 복용 시 가바 섭취 전 상담 필요",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=334814",
-     "t": "2026-12-31T10:38:00+09:00",
-     "by": "yakup.com"
+     "title": "hy, 특허 유산균 HY7714가 화장품 원료로…'아이오셀'에 피부 건강 의 비...",
+     "link": "https://www.hankyung.com/article/2026123003961",
+     "t": "2026-12-30T16:44:00+09:00",
+     "by": "hankyung.com"
     },
     {
-     "title": "고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-30T17:49:00+09:00",
-     "by": "edaily.co.kr"
+     "title": "퓨어바이탈랩, 초록우산에 1000만 원 상당 유산균 후원",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026123014461278065",
+     "t": "2026-12-30T14:52:00+09:00",
+     "by": "busan.com"
     },
     {
-     "title": "[매일건강] 찬바람 불수록 올라가는 혈압…겨울철 심장의 경고",
-     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1072146",
-     "t": "2026-12-30T16:06:00+09:00",
-     "by": "iusm.co.kr"
+     "title": "아기 유산균 브랜드 포베라, 한국유통대상 온라인 부문 수상",
+     "link": "https://www.livesnews.com/news/article.html?no=67624",
+     "t": "2026-12-30T11:56:00+09:00",
+     "by": "livesnews.com"
     },
     {
-     "title": "담배는 5년째 줄었는데 혈압 ·혈당은 왜… 40대 흡연율 21.9%의 그늘 [헬...",
-     "link": "https://www.seoul.co.kr/news/life/health-news/2026/12/30/20261230500119?wlog_tag3=naver",
-     "t": "2026-12-30T11:40:00+09:00",
-     "by": "seoul.co.kr"
+     "title": "\"단백질·칼슘·유산균을 한 포에\" 교원빨간펜, 건기식 '에브리채움' 출...",
+     "link": "https://www.catchnews.kr/news/articleView.html?idxno=132225",
+     "t": "2026-12-30T10:38:00+09:00",
+     "by": "catchnews.kr"
     }
    ]
   },
@@ -578,40 +578,6 @@
    ]
   },
   {
-   "name": "염증",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "아침에 사과, 생선 함께 먹었더니…염증, 체중에 어떤 변화가?",
-     "link": "https://kormedi.com/?p=2934589",
-     "t": "2026-12-31T19:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "임플란트, 충치 없어도 잇몸 염증 주의해야…씹는 습관 따라 사용 기간...",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612291026238122f34b3b3f63_12",
-     "t": "2026-12-29T17:20:00+09:00",
-     "by": "lawissue.co.kr"
-    },
-    {
-     "title": "임플란트, 평생 쓰려면 잇몸 주위 염증 관리 가 관건",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892382",
-     "t": "2026-12-29T16:38:00+09:00",
-     "by": "getnews.co.kr"
-    },
-    {
-     "title": "[닥터 김덕규의 건강과 재생의학] <136> 구강 염증과 아토피 피부염, 면...",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231757",
-     "t": "2026-12-29T09:42:00+09:00",
-     "by": "youthdaily.co.kr"
-    }
-   ]
-  },
-  {
    "name": "우울증",
    "kind": "질환·증상",
    "count": 4,
@@ -674,6 +640,34 @@
    ]
   },
   {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "아침에 사과, 생선 함께 먹었더니…염증, 체중에 어떤 변화가?",
+     "link": "https://kormedi.com/?p=2934589",
+     "t": "2026-12-31T19:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "임플란트, 충치 없어도 잇몸 염증 주의해야…씹는 습관 따라 사용 기간...",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612291026238122f34b3b3f63_12",
+     "t": "2026-12-29T17:20:00+09:00",
+     "by": "lawissue.co.kr"
+    },
+    {
+     "title": "임플란트, 평생 쓰려면 잇몸 주위 염증 관리 가 관건",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892382",
+     "t": "2026-12-29T16:38:00+09:00",
+     "by": "getnews.co.kr"
+    }
+   ]
+  },
+  {
    "name": "유방암",
    "kind": "질환·증상",
    "count": 3,
@@ -724,32 +718,6 @@
      "link": "https://www.catchnews.kr/news/articleView.html?idxno=132225",
      "t": "2026-12-30T10:38:00+09:00",
      "by": "catchnews.kr"
-    }
-   ]
-  },
-  {
-   "name": "피로",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "“기운 없을 땐 초콜릿?”⋯오히려 더 지친다, 피로 덜어주는 음식 4가...",
-     "link": "https://kormedi.com/?p=2933538",
-     "t": "2026-12-30T14:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "피로와 빈혈 막는 필수 영양 소 ‘철분’…붉은 고기보다 더 많은 식품 ...",
-     "link": "https://kormedi.com/?p=2933652",
-     "t": "2026-12-30T09:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "[ 건강 백과] 겨울철 피로와 자극에 취약한 구안와사, 안면마비 치료의 중...",
-     "link": "https://dhnews.co.kr/news/view/1065575268361796",
-     "t": "2026-12-29T10:10:00+09:00",
-     "by": "dhnews.co.kr"
     }
    ]
   },
@@ -838,26 +806,6 @@
    ]
   },
   {
-   "name": "땅콩",
-   "kind": "식품·제철",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "단백질 높은 견과류 7가지... \"땅콩 대신 뭘 먹을까?\"",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71994",
-     "t": "2027-01-01T07:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "피칸 vs 땅콩, 심장과 콜레스테롤엔 뭐가 더 좋을까?",
-     "link": "http://www.joseilbo.com/news/news_read.php?uid=582747&class=27&grp=",
-     "t": "2026-12-29T09:54:00+09:00",
-     "by": "joseilbo.com"
-    }
-   ]
-  },
-  {
    "name": "면역력",
    "kind": "질환·증상",
    "count": 2,
@@ -896,6 +844,26 @@
      "title": "미국 독감 환자 벌써 1000만 명…유럽선 코로나19까지 기승, 국내 상황은...",
      "link": "https://kormedi.com/?p=2932902",
      "t": "2026-12-29T12:06:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "피로",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "“기운 없을 땐 초콜릿?”⋯오히려 더 지친다, 피로 덜어주는 음식 4가...",
+     "link": "https://kormedi.com/?p=2933538",
+     "t": "2026-12-30T14:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "피로와 빈혈 막는 필수 영양 소 ‘철분’…붉은 고기보다 더 많은 식품 ...",
+     "link": "https://kormedi.com/?p=2933652",
+     "t": "2026-12-30T09:06:00+09:00",
      "by": "kormedi.com"
     }
    ]
@@ -948,6 +916,20 @@
      "link": "https://kormedi.com/?p=2934258",
      "t": "2026-12-31T09:06:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "견과류",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "단백질 높은 견과류 7가지... \"땅콩 대신 뭘 먹을까?\"",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71994",
+     "t": "2027-01-01T07:00:00+09:00",
+     "by": "hidoc.co.kr"
     }
    ]
   }

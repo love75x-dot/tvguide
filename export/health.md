@@ -1,23 +1,35 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-01 14:08 (한국 시간)
+갱신: 2027-01-01 15:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 47건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **독감** (질환·증상, 기사 21건) · 많이 다룬 방향: 효능, 부작용
+- **혈당** (질환·증상, 기사 44건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **독감** (질환·증상, 기사 19건) · 많이 다룬 방향: 효능, 부작용
 - **콜레스테롤** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
-- **당뇨** (질환·증상, 기사 14건) · 많이 다룬 방향: 먹는 법, 부작용, 효능
 - **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법
+- **당뇨** (질환·증상, 기사 13건) · 많이 다룬 방향: 먹는 법, 부작용, 효능
 - **수면** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법
 - **다이어트** (운동·생활, 기사 10건) · 많이 다룬 방향: 효능
 - **고혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 먹는 법, 부작용
 - **혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
 - **대장암** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
-- **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법
-- **요가** (운동·생활, 기사 7건) · 많이 다룬 방향: 에 좋은
-- **유산균** (영양제, 기사 7건)
+- **감기** (질환·증상, 기사 6건)
+- **요가** (운동·생활, 기사 6건) · 많이 다룬 방향: 에 좋은
+- **유산균** (영양제, 기사 6건)
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **우울증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- "암으로 갈 뻔했다" 털어놓은 유세윤…뜻밖의 건강이상 고백 (fnnews.com) https://www.fnnews.com/news/202701011414517855
+- 새해 의욕이 앞선 과부하 운동 , 근육이 무너지는 ‘횡문근융해증’ 부른... (seoul.co.kr) https://www.seoul.co.kr/news/society/health-medical/2027/01/01/20270101500124?wlog_tag3=naver
+- 새해 건강관리, 뼈 건강부터… 50세 이상 10명 중 6명 골감소 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02197606648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- '담배 끊고 딱 20분 지났는데'…몸에 나타난 놀라운 변화 [ 건강 !톡] (hankyung.com) https://www.hankyung.com/article/202612301221H
+- 올해 운동 시작하려는 초보자를 위한 근력 운동 가이드 (gqkorea.co.kr) https://www.gqkorea.co.kr/2027/01/01/%ec%98%ac%ed%95%b4-%ec%9a%b4%eb%8f%99-%ec%8b%9c%ec%9e%91%ed%95%98%eb%a0%a4%eb%8a%94-%ec%b4%88%eb%b3%b4%ec%9e%90%eb%a5%bc-%ec%9c%84%ed%95%9c-%ea%b7%bc%eb%a0%a5-%ec%9a%b4%eb%8f%99-%ea%b0%80%ec%9d%b4/?utm_source=naver&utm_medium=partnership
+- 고흥군, 통합돌봄·자살 예방 연계한 지역사회 건강안전망 강화 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=574643
+- 새해에는 뼛속까지 꽉 채우는 건강 관리 목표 어때요? [ 건강 돋보기] (khan.co.kr) https://www.khan.co.kr/article/202701011424001
+- 윤이나+'빛이나', 연세의료원 소아청소년 치료비 기탁...누적 기부금 1억... (g-enews.com) https://www.g-enews.com/view.php?ud=202701011403522226daecd3dad5_1
+- LAX 국제터미널서 홍역 노출 확인 -- 27일 150번 게이트 이용객, 증상 살... (radiokorea.com) https://www.radiokorea.com/news/article.php?uid=514434
+- 새해에 집에서 허벅지-종아리 근육 키웠더니... 혈당, 면역력에 변화가... (kormedi.com) https://kormedi.com/?p=2934958
+- 동작구, 2027년 '어르신 대상포진 무료 예방 접종' 시행 (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=326560
+- 새해 달팽이 뮤신 96% 발랐다면 이미 늦었다…근거는 '연구 10건'이었다 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856747
 - 전신건강과 구강위생 관리 최신 지견 공유 (dentalnews.or.kr) https://www.dentalnews.or.kr/news/article.html?no=49242
 - 새해 다이어트, 의욕만 앞서면 '근육'까지 잃는다 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103278
 - 위기이자 기회인 '당뇨병 전단계'…떡국에 밥 말았다면 ' 혈당 폭탄' (sportschosun.com) https://www.sportschosun.com/life/2027-01-01/202701010100003550000112
@@ -36,15 +48,3 @@
 - 백남종 서울대병원장 “중증·희귀·난치 질환 최종치료기관 위상 강화" (medigatenews.com) https://www.medigatenews.com/news/1088182501
 - 의료취약지 주민 10명 중 8명 "중증 질환 진료 부족" (dgmbc.com) https://dgmbc.com/NewsArticle/880832
 - 말 어눌해지고 팔다리 힘 빠진다면…멀쩡해져도 뇌졸중 ‘위험’ (sedaily.com) https://www.sedaily.com/article/20133078?ref=naver
-- '스포츠 도시 나주' 전국대회 29개 7만명 방문…지역 상권 80억 효과 (view.asiae.co.kr) https://view.asiae.co.kr/article/2027010110015128334
-- 교원그룹, 어린이 건강기능식품 기부…사회공헌 활동 확대 (m-i.kr) https://www.m-i.kr/news/articleView.html?idxno=2037492
-- 새해 운동 , 거창할 필요 없다… 아파트 계단부터 오르자 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101494.html
-- [손동국 원장의 건강 라이프] 겨울철 입안이 자꾸 마른다? '구강건조증'과... (sisacast.kr) http://www.sisacast.kr/news/articleView.html?idxno=103904
-- 동네의원서 혈압·당뇨 관리 시 연 최대 8만 원…한의원도 어르신 건강관... (medicalworldnews.co.kr) https://medicalworldnews.co.kr/news/view.php?idx=1510979312
-- 갑자기 시력 떨어지는 ‘이 병’⋯재발 위험 68% 낮춘 약 나왔다 (kormedi.com) https://kormedi.com/?p=2934919
-- 공복 혈당 은 정상인데 당화혈색소는 ‘전단계’? (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01968006648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 뼈 건강에 칼슘만 챙겼다면?... 놓치지 말아야 할 '이 영양소' (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72112
-- “새해엔 꼭 금연 실천해 건강하세요”…광진구, 맞춤형 금연클리닉 연... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10985874?ref=naver
-- 맞춤형 립 제조·피부 노화 30초 진단…K-뷰티, 2027 CES 출격 (yna.co.kr) https://www.yna.co.kr/view/AKR20270101017800030?input=1195m
-- 새해 비타민 C 세럼 20% 넘게 발랐다면 이미 늦었다…기준은 '10~20%·3개월... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856673
-- “새해 떡국, 혈당 걱정된다면?”…김소형 한의사, 떡 줄이고 넣은 ‘이... (kormedi.com) https://kormedi.com/?p=2932417

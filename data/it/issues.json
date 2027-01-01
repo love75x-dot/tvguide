@@ -1,39 +1,39 @@
 {
- "updated": "2027-01-01T14:08:44.025446+09:00",
+ "updated": "2027-01-01T15:10:50.321214+09:00",
  "all": [
   {
    "name": "개인정보 유출",
-   "count": 30,
+   "count": 33,
    "items": [
+    {
+     "title": "서울대 또 개인정보 유출 …이번엔 구글 메일 이용자 정보 털렸다",
+     "link": "https://www.mk.co.kr/article/12247714",
+     "t": "2027-01-01T15:05:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "서울대 구글 메일 개인정보 유출 …대학가 사이버 보안 비상",
+     "link": "https://www.etnews.com/20270101000088",
+     "t": "2027-01-01T14:39:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "서울대 또 개인정보 유출 …메일 유지보수 업체 해킹 논란",
+     "link": "https://www.cwn.kr/news/articleView.html?idxno=65497",
+     "t": "2027-01-01T14:26:00+09:00",
+     "by": "cwn.kr"
+    },
+    {
+     "title": "서울대 또 개인정보 유출 ... 이메일 서비스 유지보수 업체 해킹",
+     "link": "https://vop.co.kr/A00001698450.html",
+     "t": "2027-01-01T14:20:00+09:00",
+     "by": "vop.co.kr"
+    },
     {
      "title": "경기도 장애인기회소득 참여자 1만5천여명 개인정보 유출",
      "link": "https://www.yna.co.kr/view/AKR20270101044700061?input=1195m",
      "t": "2027-01-01T14:04:00+09:00",
      "by": "yna.co.kr"
-    },
-    {
-     "title": "서울대 구글 메일 이용자 개인정보 유출 …유지보수 업체 해킹",
-     "link": "https://www.sidae.com/article/2027010113483418902",
-     "t": "2027-01-01T13:57:00+09:00",
-     "by": "sidae.com"
-    },
-    {
-     "title": "서울대 구글 메일 이용자 개인정보 유출 …\"긴급 보안 조치\"",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR2027010113394488e",
-     "t": "2027-01-01T13:40:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "서울대 구글 메일 개인정보 유출 …한달여 만에 또 해킹",
-     "link": "https://view.asiae.co.kr/article/2027010113361845842",
-     "t": "2027-01-01T13:36:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "서울대 구글 이메일 해킹 ... 이름·소속 등 개인정보 유출",
-     "link": "https://www.chosun.com/national/national_general/2027/01/01/XAHVTFAHC5DPTIEGP476AGBZUM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2027-01-01T13:19:00+09:00",
-     "by": "chosun.com"
     }
    ]
   },
@@ -41,6 +41,18 @@
    "name": "보안",
    "count": 41,
    "items": [
+    {
+     "title": "서울대 구글 메일 개인정보 유출 …대학가 사이버 보안 비상",
+     "link": "https://www.etnews.com/20270101000088",
+     "t": "2027-01-01T14:39:00+09:00",
+     "by": "etnews.com"
+    },
+    {
+     "title": "서울대, 외부 협력사 해킹 에 개인정보 노출…대학가 사이버 보안 비상",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856750",
+     "t": "2027-01-01T14:26:00+09:00",
+     "by": "jemin.com"
+    },
     {
      "title": "서울대 구글 메일 이용자 개인정보 유출 …\"긴급 보안 조치\"",
      "link": "http://www.yonhapnewstv.co.kr/news/AKR2027010113394488e",
@@ -58,60 +70,48 @@
      "link": "https://www.hankookilbo.com/news/article/A2027010112490005578?did=NA",
      "t": "2027-01-01T13:04:00+09:00",
      "by": "hankookilbo.com"
-    },
-    {
-     "title": "서울대 구글 연동 메일 이용자 개인정보 유출 …“긴급 보안 조치”",
-     "link": "https://www.hani.co.kr/arti/society/society_general/1294654.html",
-     "t": "2027-01-01T12:56:00+09:00",
-     "by": "hani.co.kr"
-    },
-    {
-     "title": "서울대 또 개인정보 유출 …대학가 보안 비상",
-     "link": "http://news.ebs.co.kr/ebsnews/allView/60806034/N",
-     "t": "2027-01-01T12:50:00+09:00",
-     "by": "ebs.co.kr"
     }
    ]
   },
   {
    "name": "해킹",
-   "count": 38,
+   "count": 39,
    "items": [
+    {
+     "title": "여권 신청도, 계좌 개설도 막혔다… AI 해킹 에 유럽 일상 마비",
+     "link": "https://www.chosun.com/international/international_general/2027/01/01/M5EHHCDPA5HSXAHIJIUP2PJZVY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2027-01-01T15:05:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "서울대 또 개인정보 유출 …메일 유지보수 업체 해킹 논란",
+     "link": "https://www.cwn.kr/news/articleView.html?idxno=65497",
+     "t": "2027-01-01T14:26:00+09:00",
+     "by": "cwn.kr"
+    },
+    {
+     "title": "서울대, 외부 협력사 해킹 에 개인정보 노출…대학가 사이버 보안 비상",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856750",
+     "t": "2027-01-01T14:26:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "서울대 또 개인정보 유출 ... 이메일 서비스 유지보수 업체 해킹",
+     "link": "https://vop.co.kr/A00001698450.html",
+     "t": "2027-01-01T14:20:00+09:00",
+     "by": "vop.co.kr"
+    },
     {
      "title": "제미나이 코드 유출에 흔들린 AI판…해킹·방어전 '격화'",
      "link": "https://zdnet.co.kr/view/?no=20270101111743",
      "t": "2027-01-01T14:01:00+09:00",
      "by": "zdnet.co.kr"
-    },
-    {
-     "title": "서울대 구글 메일 이용자 개인정보 유출 …유지보수 업체 해킹",
-     "link": "https://www.sidae.com/article/2027010113483418902",
-     "t": "2027-01-01T13:57:00+09:00",
-     "by": "sidae.com"
-    },
-    {
-     "title": "서울대 메일도 털렸다…연세대·경희대 등 대학가 해킹 잇따라",
-     "link": "https://www.womennews.co.kr/news/articleView.html?idxno=286385",
-     "t": "2027-01-01T13:37:00+09:00",
-     "by": "womennews.co.kr"
-    },
-    {
-     "title": "서울대 구글 메일 개인정보 유출 …한달여 만에 또 해킹",
-     "link": "https://view.asiae.co.kr/article/2027010113361845842",
-     "t": "2027-01-01T13:36:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "서울대 구글 이메일 해킹 ... 이름·소속 등 개인정보 유출",
-     "link": "https://www.chosun.com/national/national_general/2027/01/01/XAHVTFAHC5DPTIEGP476AGBZUM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2027-01-01T13:19:00+09:00",
-     "by": "chosun.com"
     }
    ]
   },
   {
    "name": "새해",
-   "count": 26,
+   "count": 23,
    "items": [
     {
      "title": "AI 비서가 전한 \"새해 복 많이 받으세요\"…인간관계까지 맡기는 시대",

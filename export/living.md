@@ -1,16 +1,16 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2027-01-01 14:08 (한국 시간)
+갱신: 2027-01-01 15:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 53건) · 많이 다룬 방향: 주의, 절약, 방법
-- **김장** (계절 살림, 기사 31건)
-- **전기요금** (생활비·절약, 기사 28건) · 많이 다룬 방향: 절약, 주의
-- **관리비** (생활비·절약, 기사 16건) · 많이 다룬 방향: 방법, 절약
+- **난방** (계절 살림, 기사 51건) · 많이 다룬 방향: 주의, 방법, 절약
+- **김장** (계절 살림, 기사 30건)
+- **전기요금** (생활비·절약, 기사 25건) · 많이 다룬 방향: 절약, 주의
+- **관리비** (생활비·절약, 기사 15건) · 많이 다룬 방향: 방법, 절약
 - **페인트** (인테리어·가구, 기사 12건)
 - **동파** (계절 살림, 기사 9건) · 많이 다룬 방향: 방법, 주의
-- **정리** (정리·수납, 기사 5건) · 많이 다룬 방향: 방법, 절약
-- **보일러** (계절 살림, 기사 4건) · 많이 다룬 방향: 절약, 방법
+- **정리** (정리·수납, 기사 6건) · 많이 다룬 방향: 절약, 방법
 - **절약** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 방법
 - **난방비** (생활비·절약, 기사 3건)
+- **생활비** (생활비·절약, 기사 3건)
 - **이사** (정리·수납, 기사 3건)
 - **가습기** (계절 살림, 기사 2건)
 - **곰팡이** (청소·세탁, 기사 2건) · 많이 다룬 방향: 방법
@@ -33,6 +33,12 @@
 - 할인행사: 십일절, 블프, 넾다세일
 
 ## 최근 리빙 소식
+- [당신의 로(老)드맵] ➂ 인천 어르신 한 달 생활비 137만4000원…어디에... (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1340602
+- [인터뷰] 송재도 에경연 원장 “지역별 전기요금 제 조속히 도입해야…전... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261231026077851
+- 양천구, 새해 달라지는 생활정책 52선 공개…교육·복지 지원 확대 (megaeconomy.co.kr) https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065592214100082
+- [단독] 10년 동결 수돗물값 오르나…정부, 광역상수도 요금 ‘만지작’ (mk.co.kr) https://www.mk.co.kr/article/12247708
+- “불필요한 소비 줄이고자” 주현영 집 정리 에 진심인 연예인(주연은) (newsen.com) https://www.newsen.com/news_view.php?uid=202701011421571910
+- "이걸 왜 이제 알았지"…다이소서 반응 터진 1000원짜리 '살림 필수템' (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187692
 - 운동복 전사 로고, 세탁 뒤 갈라지는 원인 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=434929
 - '솔로라서2' 송선미, 10년 차 솔로 라이프 공개...살림꾼 딸 요리에 '흐... (nc.press) https://www.nc.press/news/articleView.html?idxno=634378
 - [위키꿀팁] 2027년 '소한'은 1월 5일, 소한 음식과 풍습 정리 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188251
@@ -47,9 +53,3 @@
 - 라헨느코리아, 에너지 취약계층에 3,500만원 상당 전기매트 기부...따뜻... (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=2026123112590941549aeda69934_7
 - 하이오커피, 에너지 취약계층 겨울나기 지원…부산연탄은행에 1,000만 원... (e2news.com) http://www.e2news.com/news/articleView.html?idxno=337707
 - [신년 인터뷰] 한국가스공사 홍의락 사장 "에너지 공공성 지키며 대한민... (gasnews.com) https://www.gasnews.com/news/articleView.html?idxno=128422
-- 하이오커피, 부산 범일동에 연탄 1만 장 선물...에너지 취약계층 겨울나... (beyondpost.co.kr) http://www.beyondpost.co.kr/view.php?ud=20261231144048254637600e7ec7_30
-- “매장 비워라” 터질 게 터졌다… 전기 료도 못 내는 홈플러스 매각은 진... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10985869?ref=naver
-- 홈플러스 울산 2곳 오는 10일 잠정 폐쇄 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753796&ref=A
-- 양천구, “새해 놓치지 말아야 할 혜택은?”…달라지는 양천생활 52선 공... (siminilbo.co.kr) https://siminilbo.co.kr/news/newsview.php?ncode=1160263136336510
-- 주현영, 집 공개…“돈 아끼려고 시작한 정리 ” 수준급 수납 실력 (sports.donga.com) https://sports.donga.com/ent/article/all/20270101/135301337/1
-- "소재지·면적·가격 필수 기재"…당근으로 집 팔다 최대 500만원 문다 (newsis.com) https://www.newsis.com/view/NISX20261229_0003927051

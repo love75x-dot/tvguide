@@ -1,14 +1,14 @@
 {
- "updated": "2027-01-01T14:08:44.025446+09:00",
+ "updated": "2027-01-01T15:10:50.321214+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 53,
+   "count": 51,
    "angles": [
     "주의",
-    "절약",
-    "방법"
+    "방법",
+    "절약"
    ],
    "items": [
     {
@@ -46,7 +46,7 @@
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 31,
+   "count": 30,
    "angles": [],
    "items": [
     {
@@ -84,12 +84,18 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 28,
+   "count": 25,
    "angles": [
     "절약",
     "주의"
    ],
    "items": [
+    {
+     "title": "[인터뷰] 송재도 에경연 원장 “지역별 전기요금 제 조속히 도입해야…전...",
+     "link": "https://www.ekn.kr/web/view.php?key=20261231026077851",
+     "t": "2027-01-01T15:00:00+09:00",
+     "by": "ekn.kr"
+    },
     {
      "title": "내 삶과 기업 현장 바꾸는 2027년…주거·세금 지원 늘고 전기요금 차등",
      "link": "https://www.ekn.kr/web/view.php?key=20261231026387856",
@@ -113,19 +119,13 @@
      "link": "https://www.fnnews.com/news/202612302144395079",
      "t": "2026-12-31T05:30:00+09:00",
      "by": "fnnews.com"
-    },
-    {
-     "title": "전기요금 1억7천만원 체납한 춘천 근화동 A호텔, 결국 단전",
-     "link": "https://www.kwnews.co.kr/article/20261230501837",
-     "t": "2026-12-30T21:53:00+09:00",
-     "by": "kwnews.co.kr"
     }
    ]
   },
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 16,
+   "count": 15,
    "angles": [
     "방법",
     "절약"
@@ -245,12 +245,18 @@
   {
    "name": "정리",
    "kind": "정리·수납",
-   "count": 5,
+   "count": 6,
    "angles": [
-    "방법",
-    "절약"
+    "절약",
+    "방법"
    ],
    "items": [
+    {
+     "title": "“불필요한 소비 줄이고자” 주현영 집 정리 에 진심인 연예인(주연은)",
+     "link": "https://www.newsen.com/news_view.php?uid=202701011421571910",
+     "t": "2027-01-01T14:42:00+09:00",
+     "by": "newsen.com"
+    },
     {
      "title": "[위키꿀팁] 2027년 '소한'은 1월 5일, 소한 음식과 풍습 정리",
      "link": "https://www.wikitree.co.kr/articles/1188251",
@@ -274,47 +280,6 @@
      "link": "https://www.wikitree.co.kr/articles/1188004",
      "t": "2026-12-31T12:14:00+09:00",
      "by": "wikitree.co.kr"
-    },
-    {
-     "title": "[위키 꿀팁 ] '헌 달력' 접어 보세요…연말정산 영수증 정리 함 안 사도 됩...",
-     "link": "https://www.wikitree.co.kr/articles/1187808",
-     "t": "2026-12-30T19:10:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "보일러",
-   "kind": "계절 살림",
-   "count": 4,
-   "angles": [
-    "절약",
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "겨울철 난방 비 절약 방법 총정리...보일러 적정온도부터 외출모드까지",
-     "link": "https://www.christiantoday.co.kr/news/379659",
-     "t": "2026-12-30T15:40:00+09:00",
-     "by": "christiantoday.co.kr"
-    },
-    {
-     "title": "한겨울에도 예외 없다…밤잠 푹 자는 보일러 온도는?",
-     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612292210001&code=14",
-     "t": "2026-12-29T22:10:00+09:00",
-     "by": "lady.khan.co.kr"
-    },
-    {
-     "title": "음성 금왕농협, 취약계층 조합원에 보일러 교체 지원",
-     "link": "https://www.nongmin.com/article/20261229500066",
-     "t": "2026-12-29T15:08:00+09:00",
-     "by": "nongmin.com"
-    },
-    {
-     "title": "“보일러 잘못 틀면 난방 비 폭탄?”⋯돈 아끼고 건강 지키는 실내 온도...",
-     "link": "https://kormedi.com/?p=2933267",
-     "t": "2026-12-29T15:02:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -376,6 +341,32 @@
      "link": "https://www.fntimes.com/html/view.php?ud=202612311023345961048b718333_18",
      "t": "2026-12-31T10:28:00+09:00",
      "by": "fntimes.com"
+    }
+   ]
+  },
+  {
+   "name": "생활비",
+   "kind": "생활비·절약",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "[당신의 로(老)드맵] ➂ 인천 어르신 한 달 생활비 137만4000원…어디에...",
+     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1340602",
+     "t": "2027-01-01T15:00:00+09:00",
+     "by": "incheonilbo.com"
+    },
+    {
+     "title": "도민 소득 증대와 생활비 부담 완화 통해 ‘체감성장’ 실현",
+     "link": "https://sjbnews.com/news/news.php?number=896784",
+     "t": "2026-12-30T19:01:00+09:00",
+     "by": "sjbnews.com"
+    },
+    {
+     "title": "전북도, 2027년 162개 시책 바뀐다…도민 생활비·소득 지원 확대",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726630",
+     "t": "2026-12-30T14:22:00+09:00",
+     "by": "newsfreezone.co.kr"
     }
    ]
   },
@@ -490,22 +481,25 @@
    ]
   },
   {
-   "name": "생활비",
-   "kind": "생활비·절약",
+   "name": "보일러",
+   "kind": "계절 살림",
    "count": 2,
-   "angles": [],
+   "angles": [
+    "방법",
+    "절약"
+   ],
    "items": [
     {
-     "title": "도민 소득 증대와 생활비 부담 완화 통해 ‘체감성장’ 실현",
-     "link": "https://sjbnews.com/news/news.php?number=896784",
-     "t": "2026-12-30T19:01:00+09:00",
-     "by": "sjbnews.com"
+     "title": "겨울철 난방 비 절약 방법 총정리...보일러 적정온도부터 외출모드까지",
+     "link": "https://www.christiantoday.co.kr/news/379659",
+     "t": "2026-12-30T15:40:00+09:00",
+     "by": "christiantoday.co.kr"
     },
     {
-     "title": "전북도, 2027년 162개 시책 바뀐다…도민 생활비·소득 지원 확대",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726630",
-     "t": "2026-12-30T14:22:00+09:00",
-     "by": "newsfreezone.co.kr"
+     "title": "한겨울에도 예외 없다…밤잠 푹 자는 보일러 온도는?",
+     "link": "https://lady.khan.co.kr/khlady.html?mode=view&artid=202612292210001&code=14",
+     "t": "2026-12-29T22:10:00+09:00",
+     "by": "lady.khan.co.kr"
     }
    ]
   },

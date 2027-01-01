@@ -1,16 +1,22 @@
 {
- "updated": "2027-01-01T14:08:44.025446+09:00",
+ "updated": "2027-01-01T15:10:50.321214+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 47,
+   "count": 44,
    "angles": [
     "부작용",
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "새해에 집에서 허벅지-종아리 근육 키웠더니... 혈당, 면역력에 변화가...",
+     "link": "https://kormedi.com/?p=2934958",
+     "t": "2027-01-01T14:16:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "위기이자 기회인 '당뇨병 전단계'…떡국에 밥 말았다면 ' 혈당 폭탄'",
      "link": "https://www.sportschosun.com/life/2027-01-01/202701010100003550000112",
@@ -34,19 +40,13 @@
      "link": "https://kormedi.com/?p=2932417",
      "t": "2027-01-01T08:06:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "[요즘, 건강] 새해 첫 일출 보려다 아찔…저 혈당 주의보",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900146",
-     "t": "2027-01-01T06:00:00+09:00",
-     "by": "hansbiz.co.kr"
     }
    ]
   },
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 21,
+   "count": 19,
    "angles": [
     "효능",
     "부작용"
@@ -127,48 +127,6 @@
    ]
   },
   {
-   "name": "당뇨",
-   "kind": "질환·증상",
-   "count": 14,
-   "angles": [
-    "먹는 법",
-    "부작용",
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "동네의원서 혈압·당뇨 관리 시 연 최대 8만 원…한의원도 어르신 건강관...",
-     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979312",
-     "t": "2027-01-01T09:10:00+09:00",
-     "by": "medicalworldnews.co.kr"
-    },
-    {
-     "title": "심뇌혈관·당뇨 사망 줄었는데 알츠하이머 사망은 증가··· 인지건강 관...",
-     "link": "https://www.khan.co.kr/article/202612312115001",
-     "t": "2026-12-31T21:15:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "\"당뇨 없어도 혈당 관리해야\"…내분비내과 교수가 꼽은 3주 생활 습관",
-     "link": "https://www.newsis.com/view/NISX20261230_0003928907",
-     "t": "2026-12-31T01:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "같은 지중해식 식단인데 당뇨 발병률 31% 차이…무엇이 달랐나",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61074",
-     "t": "2026-12-30T23:06:00+09:00",
-     "by": "weekly.chosun.com"
-    },
-    {
-     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
-     "link": "https://www.wikitree.co.kr/articles/1187811",
-     "t": "2026-12-30T19:36:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
    "name": "단백질",
    "kind": "영양제",
    "count": 13,
@@ -205,6 +163,48 @@
      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552325",
      "t": "2026-12-31T05:52:00+09:00",
      "by": "kpanews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 13,
+   "angles": [
+    "먹는 법",
+    "부작용",
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "동네의원서 혈압·당뇨 관리 시 연 최대 8만 원…한의원도 어르신 건강관...",
+     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979312",
+     "t": "2027-01-01T09:10:00+09:00",
+     "by": "medicalworldnews.co.kr"
+    },
+    {
+     "title": "심뇌혈관·당뇨 사망 줄었는데 알츠하이머 사망은 증가··· 인지건강 관...",
+     "link": "https://www.khan.co.kr/article/202612312115001",
+     "t": "2026-12-31T21:15:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "\"당뇨 없어도 혈당 관리해야\"…내분비내과 교수가 꼽은 3주 생활 습관",
+     "link": "https://www.newsis.com/view/NISX20261230_0003928907",
+     "t": "2026-12-31T01:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "같은 지중해식 식단인데 당뇨 발병률 31% 차이…무엇이 달랐나",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61074",
+     "t": "2026-12-30T23:06:00+09:00",
+     "by": "weekly.chosun.com"
+    },
+    {
+     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
+     "link": "https://www.wikitree.co.kr/articles/1187811",
+     "t": "2026-12-30T19:36:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -414,11 +414,8 @@
   {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "부작용",
-    "먹는 법"
-   ],
+   "count": 6,
+   "angles": [],
    "items": [
     {
      "title": "새해 기침 8주 넘었다면 이미 늦었다…감기 아닌 '3가지' 신호였다",
@@ -455,7 +452,7 @@
   {
    "name": "요가",
    "kind": "운동·생활",
-   "count": 7,
+   "count": 6,
    "angles": [
     "에 좋은"
    ],
@@ -495,7 +492,7 @@
   {
    "name": "유산균",
    "kind": "영양제",
-   "count": 7,
+   "count": 6,
    "angles": [],
    "items": [
     {
@@ -795,6 +792,29 @@
    ]
   },
   {
+   "name": "면역력",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "에 좋은",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "새해에 집에서 허벅지-종아리 근육 키웠더니... 혈당, 면역력에 변화가...",
+     "link": "https://kormedi.com/?p=2934958",
+     "t": "2027-01-01T14:16:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "열량 낮고 면역력 높이는 데 도움 된다... 추운 겨울 집에서 먹으면 좋...",
+     "link": "https://www.wikitree.co.kr/articles/1187257",
+     "t": "2026-12-29T16:30:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
    "name": "피로",
    "kind": "질환·증상",
    "count": 2,
@@ -890,20 +910,6 @@
      "link": "https://mhnse.com/news/articleView.html?idxno=1757028",
      "t": "2026-12-29T20:42:00+09:00",
      "by": "mhnse.com"
-    }
-   ]
-  },
-  {
-   "name": "두부",
-   "kind": "식품·제철",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "“칼로리 낮아 다이어트 때 딱 좋아”… 두부로 티라미수 만드는 법",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902903.html",
-     "t": "2026-12-30T04:01:00+09:00",
-     "by": "health.chosun.com"
     }
    ]
   }

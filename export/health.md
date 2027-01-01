@@ -1,24 +1,29 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-01 17:10 (한국 시간)
+갱신: 2027-01-01 18:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 37건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **독감** (질환·증상, 기사 19건) · 많이 다룬 방향: 효능, 부작용
 - **콜레스테롤** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
-- **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법
+- **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 먹는 법
 - **수면** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법
-- **다이어트** (운동·생활, 기사 10건) · 많이 다룬 방향: 효능
+- **다이어트** (운동·생활, 기사 9건) · 많이 다룬 방향: 효능
 - **당뇨** (질환·증상, 기사 9건) · 많이 다룬 방향: 먹는 법, 부작용
 - **혈압** (질환·증상, 기사 9건) · 많이 다룬 방향: 먹는 법, 에 좋은, 부작용
 - **고혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 먹는 법, 부작용
 - **대장암** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
 - **감기** (질환·증상, 기사 6건)
 - **유산균** (영양제, 기사 6건)
-- **요가** (운동·생활, 기사 4건) · 많이 다룬 방향: 에 좋은
-- **치매** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **요가** (운동·생활, 기사 3건) · 많이 다룬 방향: 에 좋은
 - **우울증** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- 비타민 부족하면 치매로 오해할 수 있다니⋯대체 무슨 일? (kormedi.com) https://kormedi.com/?p=2934988
+- “해독 효과 ”… 박은영 먹은 ‘줄기가 별미인’ 채소, 뭐야? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801897.html
+- 건강 한 60㎏ 노인 하루 60~72g… 겨울철 최소 두 끼는 '단백질 반찬' 올려... (newsis.com) https://www.newsis.com/view/NISX20261231_0003930904
+- [명의] 장기 나이로 건강 상태를 체크한다?! (queen.co.kr) http://www.queen.co.kr/news/articleView.html?idxno=468856
 - 장애인 사망률 비장애인의 5배…건강검진도 덜 받아 (hani.co.kr) https://www.hani.co.kr/arti/area/yeongnam/1294685.html
+- 장애인 사망률 비장애인의 5배…성인은 2.5개 만성 질환 앓이 (hani.co.kr) https://www.hani.co.kr/arti/area/yeongnam/1294685.html
 - 80대도 근력 키울 수 있어요… 집에서 소소하게 실천하는 근력운동 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101577.html
 - "증상 없어 더 무섭다"… 50대 이상 2명 중 1명 앓는 '골감소증' 경고등... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2026122913514769144
 - 운동 할 때 좋아하는 음악 들으면 덜 힘들고 운동 능력도 향상 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634596
@@ -43,8 +48,3 @@
 - 새해 다이어트, 의욕만 앞서면 '근육'까지 잃는다 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103278
 - 위기이자 기회인 '당뇨병 전단계'…떡국에 밥 말았다면 ' 혈당 폭탄' (sportschosun.com) https://www.sportschosun.com/life/2027-01-01/202701010100003550000112
 - 中 첫 국산 B형 유전자치료제 '달나코진 폰파르보벡', 첫 상업 처방 6주... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46665
-- 위고비 맞고 실명할 수도 있다더니…'이런 눈' 가진 사람, 위험 46배 [매... (imaeil.com) https://www.imaeil.com/page/view/2027010107550278577
-- "떡 절반 줄이고 '이것' 듬뿍 넣으세요"…새해 떡국 혈당·나트륨 폭탄 ... (fnnews.com) https://www.fnnews.com/news/202701011012062499
-- 학생 건강검진, 3월부터 원하는 병원서 받는다 (hani.co.kr) https://www.hani.co.kr/arti/society/schooling/1294649.html
-- 세계 인구 100억 시대 코앞…"식량· 건강 해법, 한국 수산물서 찾자" (mt.co.kr) https://www.mt.co.kr/thebio/2027/01/01/2027010110325166573
-- 신년 계획 첫 순위 건강 위한 체중 감량…의욕 앞서면 근육 녹는다 (koreahealthlog.com) https://www.koreahealthlog.com/news/articleView.html?idxno=60663

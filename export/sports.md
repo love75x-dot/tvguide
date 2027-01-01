@@ -1,76 +1,76 @@
 # 오늘의 글감 · 스포츠
-갱신: 2027-01-01 17:10 (한국 시간)
+갱신: 2027-01-01 18:10 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 156건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
-- **손흥민** (축구, 기사 37건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
-- **김민재** (축구, 기사 19건) · 많이 다룬 방향: 이적·계약, 대표팀
-- **안세영** (기타 종목, 기사 19건)
-- **이강인** (축구, 기사 19건) · 많이 다룬 방향: 이적·계약, 대표팀
+- **K리그** (축구, 기사 142건) · 많이 다룬 방향: 이적·계약, 대표팀, 부상, 경기 결과
+- **손흥민** (축구, 기사 35건) · 많이 다룬 방향: 경기 결과, 대표팀, 부상, 이적·계약
+- **안세영** (기타 종목, 기사 18건)
+- **이강인** (축구, 기사 18건) · 많이 다룬 방향: 이적·계약
+- **김민재** (축구, 기사 17건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **KLPGA** (골프, 기사 15건) · 많이 다룬 방향: 경기 결과, 이적·계약
 - **KBO** (야구, 기사 10건) · 많이 다룬 방향: 이적·계약, 대표팀
 - **이정후** (야구, 기사 9건) · 많이 다룬 방향: 이적·계약
-- **구자욱** (야구, 기사 8건) · 많이 다룬 방향: 이적·계약, 경기 결과
 - **페이커** (기타 종목, 기사 8건)
-- **V리그** (배구, 기사 7건) · 많이 다룬 방향: 경기 결과
-- **김연경** (배구, 기사 7건) · 많이 다룬 방향: 대표팀
 - **정지윤** (배구, 기사 7건) · 많이 다룬 방향: 경기 결과
 - **KBL** (농구, 기사 6건) · 많이 다룬 방향: 대표팀
+- **V리그** (배구, 기사 6건) · 많이 다룬 방향: 경기 결과
 - **강소휘** (배구, 기사 6건) · 많이 다룬 방향: 경기 결과
+- **김도영** (야구, 기사 6건) · 많이 다룬 방향: 이적·계약
+- **구자욱** (야구, 기사 5건) · 많이 다룬 방향: 이적·계약, 경기 결과
 
 ## 지금 스포츠 이슈
-1. **농구 영신** (언론사 18곳)
+1. **농구 영신** (언론사 16곳)
    - 아듀 2026! 헬로 2027! 농구 영신, 5,527명 관중 속 성황리에 마쳐 https://basketkorea.com/news/newsview.php?ncode=1065599843165118
    - [ 농구 ] 안양서도 ' 농구 영신' 흥행 열기… 5500명 매진 https://www.newscj.com/news/articleView.html?idxno=3462822
    - 안양 아레나 ' 농구 영신' '흥행 불패'…5500명 입석까지 매진 https://www.jasm.co.kr/news/view/329691/?sc=Naver
-2. **영입** (언론사 29곳)
-   - 페디 재결합 포기→ML 7시즌 투수 영입, 美 언론 평가 어땠나? "수준 낮... https://www.spotvnews.co.kr/news/articleView.html?idxno=1028119
-   - “사랑 받는 선수 될 수 있도록” 강원FC, 박장한결·마트코 영입 https://www.sportsworldi.com/newsView/20270101507163
-   - FC서울, 198cm 장신 센터백 박호영 영입 https://www.mediapen.com/news/view/1148471
-3. **프리미어12** (언론사 18곳)
+2. **영입** (언론사 30곳)
+   - [오피셜] 프로축구 부천, ‘돌아온 흑표범’ 공격수 안재준 영입…‘대... https://www.goal.com/kr/뉴스/a/blt2341e1a234765e7a
+   - 강원FC, FC서울 출신 미드필더 박장한결 영입…새 시즌 중원 보강 https://www.gukjenews.com/news/articleView.html?idxno=3798748
+   - 강원FC, 크로아티아 중앙수비수 마트코 영입…195cm 신체 조건 https://www.gukjenews.com/news/articleView.html?idxno=3798750
+3. **새해** (언론사 23곳)
+   - ‘알바노 36점’ DB, 21점 차 뒤집고 새해 첫날 4연패 탈출 https://www.chosun.com/sports/basketball/2027/01/01/W2MEZGHKHRFADGMNEPLTB6ZXF4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+   - 남자배구 대한항공, 새해 첫날 라이벌 삼성화재 3-0 완파… 하루 만에 2... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437374
+   - [BK 리뷰] 베프 듀오 맹폭 현대모비스, SK 완파‥새해 첫 승 https://basketkorea.com/news/newsview.php?ncode=1065602985272175
+4. **K리그** (언론사 21곳)
+   - '198cm 장신 제공권' K리그 1 디펜딩 챔피언 FC서울, 강원 중앙 수비수 박... https://www.maniareport.com/view.php?ud=2027010112100122076cf2d78c68_19
+   - 권오갑 프로축구연맹 총재, K리그 신뢰 회복 위한 5대 과제 제시 https://view.asiae.co.kr/article/2027010117551552020
+   - 권오갑 K리그 총재, 관중 319만 목표 미달 인정…재정·판정·유스 등 5대... https://www.wikitree.co.kr/articles/1188304
+5. **프리미어12** (언론사 16곳)
+   - 프리미어12·아시안컵 … 올림픽 없어도 뜨거운 K스포츠 https://www.mk.co.kr/article/12247844
    - 이승엽? 김태형? 韓 초비상! 프리미어12에 오타니+야마모토 나온다고?…... https://www.xportsnews.com/article/2234354
    - 일본 야구 대표팀 감독 , 프리미어12에 메이저리거 합류 추진…오타니도... https://www.mediapen.com/news/view/1148447
-   - '한국 야구 비상' 일본 이렇게나 힘주다니, 프리미어12에 빅리거 소집 가... https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553831671
-4. **새해** (언론사 20곳)
-   - 프로배구 대한항공, 새해 첫날 삼성화재 꺾고 2위 탈환 https://news.tvchosun.com/site/data/html_dir/2027/01/01/2027010190129.html
-   - [AI상보] '케트진스키 18점' 대한항공, 삼성화재 3-0 완파...새해 첫 승·... https://www.newspim.com/news/view/20270101000179
-   - 케트진스키 18점 폭발, 대한항공 새해 첫날 삼성화재 완파 https://www.topstarnews.net/news/articleView.html?idxno=16316016
-5. **K리그** (언론사 20곳)
-   - 이승우 17억6000만 원… K리그 최고 연봉자는 세징야 https://www.ftimes.kr/news/articleView.html?idxno=42018
-   - [오피셜] "개인 목표도, 팀 목표도 승격"… K리그 통산 227경기 출전한 ... https://www.besteleven.com/news/articleView.html?idxno=315402
-   - ‘ K리그 2 최다 클린시트’ 수문장 품었다 서울 이랜드, 베테랑 골키퍼 ... https://news.monsterzym.com/index.php?mid=sports_asia&type=main&document_srl=10456779
-6. **꽃사슴 황연주** (언론사 10곳)
-   - 은퇴한 여자배구 '꽃사슴' 황연주, 통산 서브 461개 신기록상 https://www.newsis.com/view/NISX20270101_0003932176
-   - 여자 배구 레전드 ‘꽃사슴’ 황연주, 서브 신기록상 수상 [KOVO] https://www.kukinews.com/article/view/kuk202701010008?mtm_campaign=naver
-   - '통산 서브 461개 금자탑'…'꽃사슴' 황연주, V - 리그 역대 7번째 신기록... https://sports.hankooki.com/news/articleView.html?idxno=6946277
+6. **대한항공** (언론사 16곳)
+   - 남자배구 대한항공, 새해 첫날 라이벌 삼성화재 3-0 완파… 하루 만에 2... https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437374
+   - 대한항공, 삼성화재 3-0 완파…새해 첫날 2위 탈환 https://www.gukjenews.com/news/articleView.html?idxno=3798745
+   - 대한항공, 삼성화재 3-0 완파하고 2위 탈환…선두 한국전력 추격 https://www.mediafine.co.kr/news/articleView.html?idxno=97839
 
 ## 최근 24시간 스포츠 소식
-- 페이커,아이유 이상형에 남동생 반응 “처음 누나 자랑스럽다”(냉부해... (newsen.com) https://www.newsen.com/news_view.php?uid=202701011611571210
-- ‘307억 계약 첫 해’ 노시환, 김도영 유격수 도전→4년 만에 3루수 왕좌... (osen.co.kr) http://www.osen.co.kr/article/G1112931085
-- 페디 재결합 포기→ML 7시즌 투수 영입, 美 언론 평가 어땠나? "수준 낮... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1028119
-- [사진]오드리아나 '귀여운 미소' (osen.co.kr) http://www.osen.co.kr/article/G1112931156
-- [사진]오드리아타 '강타' (osen.co.kr) http://www.osen.co.kr/article/G1112931155
-- [사진]오드리아나 '득점 좋아' (osen.co.kr) http://www.osen.co.kr/article/G1112931157
-- [사진]한다혜 '1세트 잡자' (osen.co.kr) http://www.osen.co.kr/article/G1112931153
-- [사진]기뻐하는 SOOP (osen.co.kr) http://www.osen.co.kr/article/G1112931154
-- [사진]서브에이스 넣은 전하리 (osen.co.kr) http://www.osen.co.kr/article/G1112931152
-- [단독] 전북 풀백 유망주 황승준, 서울 이랜드 유니폼 입는다...측면 수... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701931
-- 포효하는 GS칼텍스 타나차 (newsis.com) https://www.newsis.com/view/NISI20270101_0021583152
-- 득점 기뻐하는 GS칼텍스 (newsis.com) https://www.newsis.com/view/NISI20270101_0021583154
-- 대한항공, 삼성화재 3-0 완파하고 2위 탈환…선두 한국전력 추격 (mediafine.co.kr) https://www.mediafine.co.kr/news/articleView.html?idxno=97839
-- [사진]김세진 감독 '1세트 잡는다' (osen.co.kr) http://www.osen.co.kr/article/G1112931147
-- [사진]전하리 '좋았어' (osen.co.kr) http://www.osen.co.kr/article/G1112931149
-- [사진]전하리 '서브에이스 성공' (osen.co.kr) http://www.osen.co.kr/article/G1112931148
-- [사진]박수빈 '하혜진 받아' (osen.co.kr) http://www.osen.co.kr/article/G1112931145
-- [사진]이영택 감독 '마음에 안드네' (osen.co.kr) http://www.osen.co.kr/article/G1112931146
-- [사진]유서연 '강타' (osen.co.kr) http://www.osen.co.kr/article/G1112931144
-- [사진]서브 넣는 김효임 (osen.co.kr) http://www.osen.co.kr/article/G1112931150
-- [사진]미소짓는 김세진 감독 (osen.co.kr) http://www.osen.co.kr/article/G1112931143
-- [사진]유서연 '나만 믿어' (osen.co.kr) http://www.osen.co.kr/article/G1112931142
-- 프로야구 FA 시장 '1000억 시대'... 비 FA -초대형 계약도 속출 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299281&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- 양띠 GS칼텍스 실바, 양 모자쓰고 입장 (newsis.com) https://www.newsis.com/view/NISI20270101_0021583148
-- 일본 열도가 들썩인다...또 빅리거 탄생한다! 이탈리아 파르마, 日 2005년... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103153
-- 아듀 2026! 헬로 2027! 농구 영신, 5,527명 관중 속 성황리에 마쳐 (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065599843165118
-- 정한용 서브 두 방에 삼성화재 흔들…대한항공, 하루 만에 2위 탈환 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=02233686648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 4연패 탈출, 화력 보여준 DB 이규섭 감독 "최성원, 스스로 증명했다. 잘... () https://m.sports.naver.com/basketball/article/065/0000307189
-- '두 달만의 30점+' LG 또 울린 이선 알바노 "이길 수 있는 농구 위해 뭐... (rookie.co.kr) http://www.rookie.co.kr/news/articleView.html?idxno=133689
-- 김포시청 테니스팀 김동주 선수 ' 국가대표 확정' (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=925876
+- "마이애미에서 야구하면 기분이 좋지 않다" 돈 더 많이 줬는데 거절했다... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1028128
+- SOOP 박은서, 가볍게 (newsis.com) https://www.newsis.com/view/NISI20270101_0021583188
+- 스파이크하는 SOOP 하혜진 (newsis.com) https://www.newsis.com/view/NISI20270101_0021583191
+- SOOP 오드리아나, 빈틈으로 (newsis.com) https://www.newsis.com/view/NISI20270101_0021583195
+- 기뻐하는 최가은 (newsis.com) https://www.newsis.com/view/NISI20270101_0021583190
+- SOOP 오드리아나, 우월한 높이 (newsis.com) https://www.newsis.com/view/NISI20270101_0021583196
+- 힘으로 누르는 GS칼텍스 (newsis.com) https://www.newsis.com/view/NISI20270101_0021583194
+- SOOP 박수빈, 서브 (newsis.com) https://www.newsis.com/view/NISI20270101_0021583187
+- 수비하는 박은서 (newsis.com) https://www.newsis.com/view/NISI20270101_0021583200
+- 포효하는 SOOP 오드리아나 (newsis.com) https://www.newsis.com/view/NISI20270101_0021583189
+- SOOP 이즈쉬에, '높이로 눌러' (newsis.com) https://www.newsis.com/view/NISI20270101_0021583197
+- 스파이크하는 SOOP 오드리아나 (newsis.com) https://www.newsis.com/view/NISI20270101_0021583199
+- [오피셜] 프로축구 부천, ‘돌아온 흑표범’ 공격수 안재준 영입…‘대... (goal.com) https://www.goal.com/kr/뉴스/a/blt2341e1a234765e7a
+- 무기력한 0-3 완패, 사령탑 표정도 어두웠다…"준비했던 대로 흘러가지... (xportsnews.com) https://www.xportsnews.com/article/2234425
+- '198cm 장신 제공권' K리그 1 디펜딩 챔피언 FC서울, 강원 중앙 수비수 박... (maniareport.com) https://www.maniareport.com/view.php?ud=2027010112100122076cf2d78c68_19
+- ‘알바노 36점’ DB, 21점 차 뒤집고 새해 첫날 4연패 탈출 (chosun.com) https://www.chosun.com/sports/basketball/2027/01/01/W2MEZGHKHRFADGMNEPLTB6ZXF4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- '1년 만에 백업에서 국대까지' 韓 젊은 포수 대표 주자 된 허인서…'소... (sportalkorea.com) https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553831519
+- [오피셜] 안산 감독 지냈던 이관우, 용인FC 수석코치로 합류... '스승' 최... (starnewskorea.com) https://www.starnewskorea.com/sports/2027/01/01/2027010117530269112
+- 리영직 공개 반발 "아웃이라는 말 한번도 들어본 적 없다"…광주FC 또 무... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1028134
+- '헌법 수호' 맹세 대통령이 '헌법 1조'에 상처 … '법과 원칙' 교직된 '... (newdaily.co.kr) https://www.newdaily.co.kr/site/data/html/2026/12/31/2026123150230.html
+- 골 결정력 문제로 골머리 앓고 있는 토트넘, 이적료 '1320억' 동원해 바... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103155
+- [사진]오드리아나 '득점에 두 팔 번쩍' (osen.co.kr) http://www.osen.co.kr/article/G1112931202
+- [사진]공 받아내는 김지원 (osen.co.kr) http://www.osen.co.kr/article/G1112931199
+- [사진]타나차 '아쉽다' (osen.co.kr) http://www.osen.co.kr/article/G1112931200
+- 이럴수가! 16년 만에 나란히 멈춘 농구 철인들, 일단 드로잔은 '결별 엔... (starnewskorea.com) https://www.starnewskorea.com/sports/2027/01/01/2026122907311264147
+- 남자배구 대한항공, 새해 첫날 라이벌 삼성화재 3-0 완파… 하루 만에 2... (dailysportshankook.co.kr) https://www.dailysportshankook.co.kr/news/articleView.html?idxno=437374
+- [BK 리뷰] 베프 듀오 맹폭 현대모비스, SK 완파‥새해 첫 승 (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065602985272175
+- 기성용 “연봉 130억에 보너스 따로” 역대급 제안 최초 공개, 농담이 진... (newsen.com) https://www.newsen.com/news_view.php?uid=202701011504552110
+- [사진]GS칼텍스 '5세트까지 가보자' (osen.co.kr) http://www.osen.co.kr/article/G1112931195
+- [사진]GS칼텍스 '반드시 살린다' (osen.co.kr) http://www.osen.co.kr/article/G1112931196

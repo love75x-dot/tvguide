@@ -1,13 +1,23 @@
 {
- "updated": "2027-01-01T17:10:41.966039+09:00",
+ "updated": "2027-01-01T18:10:42.822501+09:00",
  "hot": [
   {
    "name": "필랑트",
-   "count": 10,
-   "prev": 7,
+   "count": 9,
+   "prev": 8,
    "rise": 14,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "모델 Y",
+   "count": 7,
+   "prev": 0,
+   "rise": -2,
+   "moto": false,
+   "why": [
+    "판매 1위"
+   ]
   },
   {
    "name": "그랜저",
@@ -17,16 +27,6 @@
    "moto": false,
    "why": [
     "중고차 시세",
-    "판매 1위"
-   ]
-  },
-  {
-   "name": "모델 Y",
-   "count": 6,
-   "prev": 0,
-   "rise": -2,
-   "moto": false,
-   "why": [
     "판매 1위"
    ]
   },
@@ -57,6 +57,14 @@
    ]
   },
   {
+   "name": "모델 3",
+   "count": 2,
+   "prev": 0,
+   "rise": -6,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "아반떼",
    "count": 2,
    "prev": 1,
@@ -83,14 +91,6 @@
    "why": [
     "중고차 시세"
    ]
-  },
-  {
-   "name": "투싼",
-   "count": 2,
-   "prev": 5,
-   "rise": 2,
-   "moto": false,
-   "why": []
   }
  ],
  "calendar": [

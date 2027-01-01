@@ -1,46 +1,46 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2027-01-01 17:10 (한국 시간)
+갱신: 2027-01-01 18:10 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 11곳)
+1. **도로·교통·철도 호재** (언론사 8곳)
    - [2027 신년사] 박종혁 인천시의회 의장 “균형발전·민생경제 회복·광역... https://www.livesnews.com/news/article.html?no=67732
-   - 충북도, 18조원 철도망 구축으로 교통 혁신 가속화 https://www.viva100.com/article/20270101500148
+   - 충북도, 18조원 철도 망 구축으로 교통 혁신 가속화 https://www.viva100.com/article/20270101500148
    - 아산시, '인주~염치 구간 고속도로 ' 개통 , 통행시간 단축효과 http://www.ccnnews.co.kr/news/articleView.html?idxno=420397
 2. **부동산 호재** (언론사 4곳)
+   - 천정부지로 뛰는 재건축 비용 … 강남 은마, 가구당 9억 필요 https://www.mk.co.kr/article/12247843
    - 서울시의회 주택공간위, 국내 첫 공공임대 재정비 하계5단지 착공식 참... https://www.cnbizm.com/news/articleView.html?idxno=326590
-   - ‘길 하나 차이’ 계양·대장 신도시 기업 유치, 희비 엇갈린 이유 https://www.hani.co.kr/arti/area/capital/1294660.html
-   - 동대문구, 전농8구역 18년 만에 사업시행인가…1728가구 재개발 본궤도 https://www.cnbizm.com/news/articleView.html?idxno=326565
-3. **정책브리핑** (언론사 4곳)
+   - ‘길 하나 차이’ 계양·대장신도시 기업 유치, 희비 엇갈린 이유 https://www.hani.co.kr/arti/area/capital/1294660.html
+3. **정책브리핑** (언론사 3곳)
    - 이 대통령 "함께 도약하는 K-성장 시대로…이제 민생 역전의 시간" https://www.korea.kr/news/policyNewsView.do?newsId=148979163&call_from=naver_news
    - 종합병원·의원 심층진료, 중환자실 재활치료 등 환자에게 필요한 의료서비스 강화 추진 https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796098&pageIndex=1&repCodeType=&repCode=&startDate=2025-12-30&endDate=2026-12-30&srchWord=&period=
    - 새 수술·골절 환자 도수치료 연 최대 48회 인정…내년 1월부터 https://www.korea.kr/news/policyNewsView.do?newsId=148979054&call_from=naver_news
-4. **월급·생활 속 경제** (언론사 34곳)
+4. **월급·생활 속 경제** (언론사 30곳)
+   - “침체 피하지만 성장세 둔화… 고금리·고물가는 여전” https://www.koreatimes.com/article/11637590?utm_source=naver
+   - 2026년 귀속 연말정산 간소화 조회 방법·안 뜨는 항목 총정리 https://www.gukjenews.com/news/articleView.html?idxno=3798744
    - “노후에 월 200만원은 있어야죠” 50대 이상에 물었더니…최소 생활비 ... https://www.sedaily.com/article/20133433?ref=naver
-   - 대구시, 양육지원급여 개편…새해 출생아부터 적용 https://www.nocutnews.co.kr/news/6630119?utm_source=naver&utm_medium=article&utm_campaign=20270101163853
-   - 디플러스 기아 ' 월급 체불' 후폭풍... LCK가 칼 빼들었다, 스포츠ESG 책임... https://www.stnsports.co.kr/news/articleView.html?idxno=327155
-5. **새해** (언론사 33곳)
-   - 공영민 고흥군수, 새해 첫 행보 ‘우주산업 현장’… 국가 산단 연내 보상... https://www.geconomy.co.kr/news/article.html?no=327306
-   - 엇갈리는 정치권 신년메시지...새해에도 여야 대치 https://www.ytn.co.kr/_ln/0101_202701011641557113
-   - 대구시, 양육지원급여 개편…새해 출생아부터 적용 https://www.nocutnews.co.kr/news/6630119?utm_source=naver&utm_medium=article&utm_campaign=20270101163853
-6. **민생** (언론사 18곳)
+5. **새해** (언론사 32곳)
+   - AI는 호황인데 내 지갑은 불황…새해 스마트폰·PC값 더 뛴다 https://www.joongang.co.kr/article/25492692
+   - 새해부터 유가·구리값· 금리 급등…트럼프發 인플레 공포 확산 https://www.hankyung.com/article/2027010152391
+   - 새해부터 비싸진 테슬라… 車값 최대 170만원 오르고 세제 혜택 줄어 https://it.chosun.com/news/articleView.html?idxno=3000000004662
+6. **성장** (언론사 14곳)
+   - [신년사] 이민근 안산시장, 성장의 결실 시민 일상으로…새로운 100년 도... https://www.nspna.com/news/?mode=view&newsid=842979
+   - [신년사]차준택 부평구청장 “성장의 판을 키우는 미래도시 부평” https://www.etnews.com/20270101000095
+   - [신년사]이민근 안산시장, 경제자유구역·제조혁신으로 성장 가속 https://www.etnews.com/20270101000094
+7. **민생** (언론사 14곳)
    - 이철우 지사, 2027년 'AI·민생·세계화'로 대한민국 변화 선도 https://www.gukjenews.com/news/articleView.html?idxno=3798573
    - [신년인터뷰] 반인숙 안성시의장, 민생·균형발전으로 새해 연다 http://www.breaknews.com/1266329
    - 강승수 구미시의회 의장 “민생 안정·미래산업 육성에 의정 역량 집중... https://www.kbmaeil.com/article/20270101500149
-7. **최대호 안양시장** (언론사 8곳)
+8. **도약** (언론사 14곳)
+   - 이기형 김포시장 “2027년 김포 大도약 원년”…서울 5호선·민생경제 등... https://www.asiatime.co.kr/article/20270101500029
+   - [신년사] 박승원 광명시장 "AI·첨단산업으로 도약...시민의 시대 열겠다... https://www.newspim.com/news/view/20270101000137
+   - 경북도 AI 기반 행정·산업 혁신으로 새로운 도약 이끈다 https://www.kbsm.net/news/view.php?idx=548334
+9. **최대호 안양시장** (언론사 7곳)
+   - [신년사] 최대호 안양시장 “도시의 가능성을 현실로…더 큰 도약 이끌... https://www.nspna.com/news/?mode=view&newsid=842975
+   - [신년사] 최대호 안양시장 "시민의 행복·안양의 발전 위해 역량 집중" https://www.newspim.com/news/view/20270101000124
    - [2027 신년사] 최대호 안양시장, 경부선 7.5㎞ 지하화·박달스마트시티... https://www.newscj.com/news/articleView.html?idxno=3462875
-   - [신년사] 최대호 안양시장 신년사 "도시의 가능성을 현실로…안양의 더... https://www.getnews.co.kr/news/articleView.html?idxno=892688
-   - 최대호 안양시장 신년사 “안양의 더 큰 도약 이끌 것” https://www.viva100.com/article/20270101500087
-8. **오세훈** (언론사 14곳)
-   - "문재인 당내 분란 안타깝다"… 장동혁 오세훈 내홍 속 윤상현 계엄 사... https://www.newsclaim.co.kr/news/articleView.html?idxno=3089628
+10. **국힘 서울시당** (언론사 7곳)
    - 오세훈, 국힘 서울시당 신년인사회서 "당 통합·화합 역할 할 것" [뉴시... https://www.newsis.com/view/NISX20270101_0003932344
    - 오세훈과 따로 모인 국힘 서울시당…통합 외쳤지만 곳곳에 빈자리 https://www.mk.co.kr/article/12247706
-9. **성장** (언론사 14곳)
-   - 김민석 “모두의 성장”·장동혁 “법치 재건”… 엇갈린 여야 신년사 https://www.womennews.co.kr/news/articleView.html?idxno=286386
-   - [신년인터뷰] 최원용 평택시장 "도시 성장의 성과, 시민께 돌려드린다" http://www.breaknews.com/1266316
-   - 한대희 군포시장, 2027년 '대전환 실행의 해' 선언…도시 성장 기반 재편 http://www.fieldnews.kr/news/articleView.html?idxno=34400
-10. **신년사** (언론사 13곳)
-   - 김민석 “모두의 성장”·장동혁 “법치 재건”… 엇갈린 여야 신년사 https://www.womennews.co.kr/news/articleView.html?idxno=286386
-   - [칼럼] 이재명 대통령 신년사에 담긴 금융의 존재 이유 https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065595612378644
-   - [기자수첩] 이재명 대통령 신년사에 담긴 금융의 존재 이유 https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065595612378644
+   - 오세훈, 국힘 서울시당 신년인사회서 "당 통합·화합 역할 할 것" https://www.newsis.com/view/NISX20270101_0003932329
 
 ## 신청 마감 임박
 - 내년부터 부모님 모시고 살면 1인당 60만원… ‘효도수당’ 지자체 어디... (마감 2027-01-15) https://www.munhwa.com/article/11642415?ref=naver
@@ -49,33 +49,33 @@
 - 충남대·공주대 통합 ‘물 건너 갔나’…요건 미비 통합 신청 서 제출 (마감 2027-02-28) https://www.seoul.co.kr/news/society/2026/12/31/20261231500225?wlog_tag3=naver
 
 ## 최근 24시간 소식
-- '북서울 하늘채 시그니프' 1242가구 (hankyung.com) https://www.hankyung.com/article/2027010151721
-- 박상수 삼척시장 "2027년, 다시 삼척의 시대 본격 실현 ··· 시민이 체... (gw.newdaily.co.kr) https://gw.newdaily.co.kr/site/data/html/2027/01/01/2027010150060.html
-- 서울시의회 주택공간위, 국내 첫 공공임대 재정비 하계5단지 착공식 참... (cnbizm.com) https://www.cnbizm.com/news/articleView.html?idxno=326590
-- 익산시, 2027년 달라지는 생활 시책 총정리...'출산, 양육부터 지역경제... (jeonmin.co.kr) http://www.jeonmin.co.kr/news/articleView.html?idxno=453182
-- 고흥군, 2027년 우주산업 대도약 시동…국가 우주산업 중심지 도약 본격... (ppss.kr) https://www.ppss.kr/news/articleView.html?idxno=329585
-- 이철우 지사, 2027년 'AI·민생·세계화'로 대한민국 변화 선도 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3798573
-- 10년간 연말 금리 전망과 수익 상관관계 (shindonga.donga.com) https://shindonga.donga.com/3/all/13/6520006/1
-- SK하이닉스 하루 만에 1조 넘게 팔더니…개미들 돌연 '변심' [한경우의 ... (hankyung.com) https://www.hankyung.com/article/2026123130196
-- 푸드스탬프 부정수급 근절 칼 빼들었다 (koreatimes.com) https://www.koreatimes.com/article/11637551?utm_source=naver
-- 전문가 10명 중 8명 "전월세 5% 이상 뛴다"…서울시 4대 대책 내놨다 (mt.co.kr) https://www.mt.co.kr/estate/2027/01/01/2027010116214498569
-- 뉴욕 통근 철도 분실물 접수처는 노선 별로 다르다 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=435039
-- [신년사]오태완 의령군수, "의령의 힘 키우고, 군민의 짐 덜겠다" (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2510971
-- 하이브, 연예매체 사업도 뛰어들까…골든디스크 주관 HLL인수 추진 (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2027010111300302939
-- [국회입법] 김위상의원 등 12인, 고용보험법 일부개정법률안 발의 (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=20270101162718911b50722e900_12
-- [2026 리그테이블] ①삼성증권, IPO 사상 첫 1위... ‘엘리스’ 주관하며... (thevaluenews.co.kr) http://www.thevaluenews.co.kr/news/view.php?idx=204966
-- 용인특례시, 민선 9기 공약사업 206건 실천계획 확정·공개 (kgnews.co.kr) https://www.kgnews.co.kr/news/article.html?no=925878
-- [질병이 바뀐다, 보험은④·끝] 80세 이상 3명 중 1명 장기요양 인정…여... (fins.co.kr) http://www.fins.co.kr/news/articleView.html?idxno=111226
-- “연봉 15% 오를거 아니면 이직마세요”…사표 꿈꾸는 직장인에 쓴소리 (mk.co.kr) https://www.mk.co.kr/article/12247770
-- [단독] 주주 편에 서겠다더니…주총 안건 10건 중 9건꼴 찬성 (hankyung.com) https://www.hankyung.com/article/202612224642r
-- 서울선 1만원으로 칼국수도 못 먹는다… 김밥 가격 전년比 5.4%↑ (biz.chosun.com) https://biz.chosun.com/topics/topics_social/2027/01/01/MXYAVDI3BRBBBNF4XIETZJK6G4/?utm_source=naver&utm_medium=original&utm_campaign=biz
-- [신년사] 오태완 의령군수 "올해 화두는 정착…자생력 키울 것" (view.asiae.co.kr) https://view.asiae.co.kr/article/2027010115554130045
-- 공영민 고흥군수, 새해 첫 행보 ‘우주산업 현장’… 국가 산단 연내 보상... (geconomy.co.kr) https://www.geconomy.co.kr/news/article.html?no=327306
-- 김민석 “모두의 성장”·장동혁 “법치 재건”… 엇갈린 여야 신년사 (womennews.co.kr) https://www.womennews.co.kr/news/articleView.html?idxno=286386
-- “노후에 월 200만원은 있어야죠” 50대 이상에 물었더니…최소 생활비... (sedaily.com) https://www.sedaily.com/article/20133433?ref=naver
-- 휘발유 최고가격제 10개월 만에 해제... 경유·등유는 유지 (vop.co.kr) https://vop.co.kr/A00001698452.html
-- 오늘의 프리미엄9 콘텐츠 다이제스트(1월 1일) (hankyung.com) https://www.hankyung.com/article/202701015116i
-- 유럽 증시, 2년 연속 뉴욕증시 눌렀다…"AI 영향 덜 받아" (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008919634&plink=ORI&cooper=NAVER
-- 엇갈리는 정치권 신년메시지...새해에도 여야 대치 (ytn.co.kr) https://www.ytn.co.kr/_ln/0101_202701011641557113
-- 경남교육청, 2027학년도 학교기본운영비 단가 5% 인상… 안정적인 학교... (mhns.co.kr) https://www.mhns.co.kr/news/articleView.html?idxno=774189
-- 전기차 세제 혜택 최대 193만원 줄어…완성차 가격 경쟁 불붙나 (industrynews.co.kr) https://www.industrynews.co.kr/news/articleView.html?idxno=92642
+- "이재명 정부 부동산 정책 100점 만점에 41점" (hankyung.com) https://www.hankyung.com/article/2027010152171
+- 내 집 마련 적기…"빠를수록 좋다" "하반기" 팽팽 (hankyung.com) https://www.hankyung.com/article/2027010152181
+- [신년사] 오태완 의령군수, "의령의 힘을 키우고, 군민의 짐을 덜어주는... (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3798764
+- 가장 가파르게 오른 외식은 '김밥'...만원 이하 메뉴는 3개뿐 (ytn.co.kr) https://www.ytn.co.kr/_ln/0102_202701011807594132
+- 기성용, 100억 넘는 중국 러브콜 거절…♥한혜진 "아이고 아까워라" (한... (xportsnews.com) https://www.xportsnews.com/article/2234440
+- AI는 호황인데 내 지갑은 불황…새해 스마트폰·PC값 더 뛴다 (joongang.co.kr) https://www.joongang.co.kr/article/25492692
+- 반도체 호황 믿고 꺼낸 '기본사회'…200조 기금 소진땐 감당 불가 (hankyung.com) https://www.hankyung.com/article/2027010152551
+- 새해부터 유가·구리값· 금리 급등…트럼프發 인플레 공포 확산 (hankyung.com) https://www.hankyung.com/article/2027010152391
+- '나홀로 사장' 30%가 月 200만원도 못번다 (hankyung.com) https://www.hankyung.com/article/2027010152341
+- “침체 피하지만 성장세 둔화… 고 금리 ·고물가는 여전” (koreatimes.com) https://www.koreatimes.com/article/11637590?utm_source=naver
+- 김진구 인천 미추홀구의장 “신청사 건립·민생경제 회복 등 주요 현안... (asiatime.co.kr) https://www.asiatime.co.kr/article/20270101500031
+- 이기형 김포시장 “2027년 김포 大도약 원년”…서울 5호선·민생경제 등... (asiatime.co.kr) https://www.asiatime.co.kr/article/20270101500029
+- 4·29 아픔을 화합의 선율로… 사랑을 연주한 20년 (koreatimes.com) https://www.koreatimes.com/article/11637589?utm_source=naver
+- 박종혁 인천시의장, 15조9천억 예산 점검 및 7대 과제 제시 (asiatime.co.kr) https://www.asiatime.co.kr/article/20270101500025
+- '프랑스 명문대 출신' 스텔라장, 4개 언어 구사한다더니…"커리어 영향... (tenasia.co.kr) https://www.tenasia.co.kr/article/2027010147714
+- '헌법 수호' 맹세 대통령이 '헌법 1조'에 상처 … '법과 원칙' 교직된 '... (newdaily.co.kr) https://www.newdaily.co.kr/site/data/html/2026/12/31/2026123150230.html
+- 치킨값 못 낸 아이에게 베푼 사장님…돈쭐에 기부로 화답 (sidae.com) https://www.sidae.com/article/2027010117210190644
+- 동백전 캐시백 11%·수정산터널 무료… 올해 달라지는 부산생활 (kmib.co.kr) https://www.kmib.co.kr/article/20270101500327
+- 이재호 인천 연수구청장 "원도심 정비·송도 KTX 시대 연다" (asiatime.co.kr) https://www.asiatime.co.kr/article/20270101500020
+- 행동주의 펀드 주총 반대율, 국민연금 보다 낮았다 (hankyung.com) https://www.hankyung.com/article/2027010152221
+- [신년사] 박승원 광명시장 "AI·첨단산업으로 도약...시민의 시대 열겠다... (newspim.com) https://www.newspim.com/news/view/20270101000137
+- [신년사] 서창수 의왕시의장 "시민과 함께 의왕의 더 큰 내일 열겠다" (newspim.com) https://www.newspim.com/news/view/20270101000138
+- [KBS여론조사]① 텃밭서 대통령·민주당 지지도 ‘동시 추락’ (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754097&ref=A
+- AI 수혜주 '보는 눈' 바뀐 월가 (hankyung.com) https://www.hankyung.com/article/2027010152271
+- 경북도 AI 기반 행정·산업 혁신으로 새로운 도약 이끈다 (kbsm.net) https://www.kbsm.net/news/view.php?idx=548334
+- [데일리안 오늘뉴스 종합] 수출 사상 첫 1조달러 돌파…이 대통령 “양... (dailian.co.kr) https://www.dailian.co.kr/news/view/1734798/?sc=Naver
+- 신년 여론조사 국정지지율 30%대…총선 견제론 우세에도 여야 지지도는... (theopiniontimes.news) https://theopiniontimes.news/%ec%8b%a0%eb%85%84-%ec%97%ac%eb%a1%a0%ec%a1%b0%ec%82%ac-%ea%b5%ad%ec%a0%95%ec%a7%80%ec%a7%80%ec%9c%a8-%ec%b4%9d%ec%84%a0-%ea%b2%ac%ec%a0%9c%eb%a1%a0-%ec%97%ac%ec%95%bc-%ec%a0%91%ec%a0%84/
+- [신년사] 추미애 경기지사 “도민의 소망이 경기도의 길…더 부지런히 ... (nspna.com) https://www.nspna.com/news/?mode=view&newsid=842976
+- [신년사] 김장호 구미시장 “시민과 함께 대도약 구미시대 열겠다” (nspna.com) https://www.nspna.com/news/?mode=view&newsid=842981
+- [신년사] 이민근 안산시장, 성장의 결실 시민 일상으로…새로운 100년 도... (nspna.com) https://www.nspna.com/news/?mode=view&newsid=842979

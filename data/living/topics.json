@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T17:10:41.966039+09:00",
+ "updated": "2027-01-01T18:10:42.822501+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 43,
+   "count": 40,
    "angles": [
     "주의",
     "방법",
@@ -40,44 +40,6 @@
      "link": "https://www.kwnews.co.kr/article/20261231500420",
      "t": "2026-12-31T15:50:00+09:00",
      "by": "kwnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "김장",
-   "kind": "계절 살림",
-   "count": 23,
-   "angles": [],
-   "items": [
-    {
-     "title": "중문농협희망드림봉사단, 김장 김치 10박스 기탁",
-     "link": "https://www.newsjeju.net/news/articleView.html?idxno=430611",
-     "t": "2026-12-31T18:56:00+09:00",
-     "by": "newsjeju.net"
-    },
-    {
-     "title": "동아대 태권도학과 스승·제자 30여 명, 취약계층 위한 김장 나눔",
-     "link": "https://news.unn.net/news/articleView.html?idxno=603523",
-     "t": "2026-12-31T17:44:00+09:00",
-     "by": "unn.net"
-    },
-    {
-     "title": "도농상생국민운동본부, 김장 김치로 따뜻한 연말 나눔 실천",
-     "link": "https://www.nongmin.com/article/20261231500352",
-     "t": "2026-12-31T16:19:00+09:00",
-     "by": "nongmin.com"
-    },
-    {
-     "title": "주거환경 개선부터 김장 나눔까지... 신천지자원봉사단 1년 발자취",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=248872",
-     "t": "2026-12-31T13:24:00+09:00",
-     "by": "job-post.co.kr"
-    },
-    {
-     "title": "\"자식보다 낫다\"…의성 어르신들이 이어온 11년 김장 나눔",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096206",
-     "t": "2026-12-31T13:06:00+09:00",
-     "by": "kyongbuk.co.kr"
     }
    ]
   },
@@ -119,6 +81,44 @@
      "link": "https://www.fnnews.com/news/202612302144395079",
      "t": "2026-12-31T05:30:00+09:00",
      "by": "fnnews.com"
+    }
+   ]
+  },
+  {
+   "name": "김장",
+   "kind": "계절 살림",
+   "count": 22,
+   "angles": [],
+   "items": [
+    {
+     "title": "중문농협희망드림봉사단, 김장 김치 10박스 기탁",
+     "link": "https://www.newsjeju.net/news/articleView.html?idxno=430611",
+     "t": "2026-12-31T18:56:00+09:00",
+     "by": "newsjeju.net"
+    },
+    {
+     "title": "동아대 태권도학과 스승·제자 30여 명, 취약계층 위한 김장 나눔",
+     "link": "https://news.unn.net/news/articleView.html?idxno=603523",
+     "t": "2026-12-31T17:44:00+09:00",
+     "by": "unn.net"
+    },
+    {
+     "title": "도농상생국민운동본부, 김장 김치로 따뜻한 연말 나눔 실천",
+     "link": "https://www.nongmin.com/article/20261231500352",
+     "t": "2026-12-31T16:19:00+09:00",
+     "by": "nongmin.com"
+    },
+    {
+     "title": "주거환경 개선부터 김장 나눔까지... 신천지자원봉사단 1년 발자취",
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=248872",
+     "t": "2026-12-31T13:24:00+09:00",
+     "by": "job-post.co.kr"
+    },
+    {
+     "title": "\"자식보다 낫다\"…의성 어르신들이 이어온 11년 김장 나눔",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096206",
+     "t": "2026-12-31T13:06:00+09:00",
+     "by": "kyongbuk.co.kr"
     }
    ]
   },

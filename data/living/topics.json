@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T10:10:49.783333+09:00",
+ "updated": "2027-01-01T11:10:45.408516+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 62,
+   "count": 59,
    "angles": [
     "주의",
     "절약",
@@ -125,11 +125,18 @@
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 18,
+   "count": 16,
    "angles": [
+    "방법",
     "절약"
    ],
    "items": [
+    {
+     "title": "관리비 차감 회계처리방법의 문제점(1)",
+     "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113644",
+     "t": "2027-01-01T10:34:00+09:00",
+     "by": "aptn.co.kr"
+    },
     {
      "title": "경기도, 공동주택관리 감사 사례집 발간… 관리비 부당 집행·위법행위 ...",
      "link": "https://www.newstnt.com/news/articleView.html?idxno=736604",
@@ -153,12 +160,6 @@
      "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096159",
      "t": "2026-12-30T17:44:00+09:00",
      "by": "kyongbuk.co.kr"
-    },
-    {
-     "title": "관리비 꼬박꼬박 냈는데…홈플러스 입점업체, 새해 셧다운 예고에 분통",
-     "link": "https://www.kukinews.com/article/view/kuk202612300169?mtm_campaign=naver",
-     "t": "2026-12-30T16:46:00+09:00",
-     "by": "kukinews.com"
     }
    ]
   },
@@ -244,7 +245,7 @@
   {
    "name": "보일러",
    "kind": "계절 살림",
-   "count": 7,
+   "count": 6,
    "angles": [
     "절약",
     "방법"
@@ -349,32 +350,6 @@
      "link": "https://www.wikitree.co.kr/articles/1187808",
      "t": "2026-12-30T19:10:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "결로",
-   "kind": "청소·세탁",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "경북과학대, 사과 유통 결로 예측 ‘스마트 포장기술’ 현장 실증 성공",
-     "link": "http://www.breaknews.com/1264911",
-     "t": "2026-12-29T12:56:00+09:00",
-     "by": "breaknews.com"
-    },
-    {
-     "title": "경북과학대, 사과 유통 과정 결로 잡는 ‘스마트 포장’ 실증 평가",
-     "link": "https://www.kbsm.net/news/view.php?idx=547851",
-     "t": "2026-12-29T10:44:00+09:00",
-     "by": "kbsm.net"
-    },
-    {
-     "title": "경북과학대, 농산물 결로 예방 스마트 유통기술 실증 성공",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=735797",
-     "t": "2026-12-29T10:42:00+09:00",
-     "by": "hidomin.com"
     }
    ]
   },
@@ -493,26 +468,6 @@
    ]
   },
   {
-   "name": "매트리스",
-   "kind": "인테리어·가구",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "난방 한 방, 이불 아래가 축축하다면…매트리스 통풍부터",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=434565",
-     "t": "2026-12-31T17:04:00+09:00",
-     "by": "vegannews.co.kr"
-    },
-    {
-     "title": "“기생충 기어다녀” 유시은, 이관희 15년 쓴 침대에 경악...매트리스 수...",
-     "link": "https://kormedi.com/?p=2933014",
-     "t": "2026-12-29T11:06:00+09:00",
-     "by": "kormedi.com"
-    }
-   ]
-  },
-  {
    "name": "먼지",
    "kind": "청소·세탁",
    "count": 2,
@@ -555,6 +510,20 @@
    ]
   },
   {
+   "name": "결로",
+   "kind": "청소·세탁",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "경북과학대, 사과 유통 결로 예측 ‘스마트 포장기술’ 현장 실증 성공",
+     "link": "http://www.breaknews.com/1264911",
+     "t": "2026-12-29T12:56:00+09:00",
+     "by": "breaknews.com"
+    }
+   ]
+  },
+  {
    "name": "냄비",
    "kind": "주방·생활용품",
    "count": 1,
@@ -581,6 +550,20 @@
      "link": "https://kpenews.com/View.aspx?No=4379030",
      "t": "2026-12-29T19:12:00+09:00",
      "by": "kpenews.com"
+    }
+   ]
+  },
+  {
+   "name": "매트리스",
+   "kind": "인테리어·가구",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "난방 한 방, 이불 아래가 축축하다면…매트리스 통풍부터",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=434565",
+     "t": "2026-12-31T17:04:00+09:00",
+     "by": "vegannews.co.kr"
     }
    ]
   },
@@ -681,20 +664,6 @@
      "link": "http://www.newsprime.co.kr/news/article.html?no=761451",
      "t": "2026-12-31T13:24:00+09:00",
      "by": "newsprime.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "침대",
-   "kind": "인테리어·가구",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "“기생충 기어다녀” 유시은, 이관희 15년 쓴 침대에 경악...매트리스 수...",
-     "link": "https://kormedi.com/?p=2933014",
-     "t": "2026-12-29T11:06:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },

@@ -1,23 +1,27 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-01 10:10 (한국 시간)
+갱신: 2027-01-01 11:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 50건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
-- **독감** (질환·증상, 기사 38건) · 많이 다룬 방향: 효능, 부작용
-- **당뇨** (질환·증상, 기사 18건) · 많이 다룬 방향: 먹는 법, 부작용, 효능, 에 좋은
+- **혈당** (질환·증상, 기사 47건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은, 효능
+- **독감** (질환·증상, 기사 30건) · 많이 다룬 방향: 효능, 부작용
+- **당뇨** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 효능, 부작용
 - **콜레스테롤** (질환·증상, 기사 17건) · 많이 다룬 방향: 먹는 법, 부작용, 에 좋은
-- **단백질** (영양제, 기사 14건) · 많이 다룬 방향: 먹는 법
-- **수면** (운동·생활, 기사 14건) · 많이 다룬 방향: 먹는 법
+- **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법
+- **수면** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법
 - **고혈압** (질환·증상, 기사 11건) · 많이 다룬 방향: 먹는 법, 부작용
 - **다이어트** (운동·생활, 기사 11건) · 많이 다룬 방향: 효능
 - **요가** (운동·생활, 기사 10건) · 많이 다룬 방향: 에 좋은
 - **혈압** (질환·증상, 기사 10건) · 많이 다룬 방향: 에 좋은, 먹는 법, 부작용
 - **대장암** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
-- **유산균** (영양제, 기사 9건) · 많이 다룬 방향: 먹는 법
-- **감기** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **감기** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법
+- **유산균** (영양제, 기사 7건)
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **우울증** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용
 
 ## 최근 24시간 건강 소식
+- “이 얼굴이 64세?” 서정희, 62세에 배운 ‘이 운동’에 푹…얼마나 좋... (kormedi.com) https://kormedi.com/?p=2934531
+- "70대 체력은 60대에 준비"… '심폐 체력' 끌어올리는 러닝머신 운동 법... (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72140
+- 1월 1일 새해 첫날 먹으면 ‘복 달아나는’ 음식 8가지 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187752
+- 백남종 서울대병원장 "지역완결형 필수의료 주도…난치암 치료역량 집중... (mt.co.kr) https://www.mt.co.kr/thebio/2027/01/01/2027010109135262226
 - 백남종 서울대병원장 “중증·희귀·난치 질환 최종치료기관 위상 강화" (medigatenews.com) https://www.medigatenews.com/news/1088182501
 - 의료취약지 주민 10명 중 8명 "중증 질환 진료 부족" (dgmbc.com) https://dgmbc.com/NewsArticle/880832
 - 말 어눌해지고 팔다리 힘 빠진다면…멀쩡해져도 뇌졸중 ‘위험’ (sedaily.com) https://www.sedaily.com/article/20133078?ref=naver
@@ -44,7 +48,3 @@
 - 유세윤도 “암으로 갈 뻔, 최근에 제거했다”…50대 남성 암 발생 1위 ‘... (sedaily.com) https://www.sedaily.com/article/20133361?ref=naver
 - 단백질 높은 견과류 7가지... "땅콩 대신 뭘 먹을까?" (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=71994
 - 교원 빨간펜, 온 가족 위한 영양 쉐이크 '에브리 채움' 선봬 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=157070
-- 대한민국 오미자의 메카 문경…가공식품·음료·식품산업으로 세계화 나... (imaeil.com) https://www.imaeil.com/page/view/2026122417144760116
-- [건강 칼럼] 겨울철 기침·가래·숨참, 만성 호흡기질환 악화 신호일 수... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01636726648593456&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 한 살 더 먹는 떡국, 혈당까지 올라가지 않으려면 (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34424
-- 또래보다 유독 기력 떨어진다면? 노화 아닌 '노쇠' 의심해야 (jhealthmedia.joins.com) https://jhealthmedia.joins.com/news/articleView.html?idxno=34457

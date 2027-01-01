@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T10:10:49.783333+09:00",
+ "updated": "2027-01-01T11:10:45.408516+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 50,
+   "count": 47,
    "angles": [
     "부작용",
     "먹는 법",
@@ -47,7 +47,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 38,
+   "count": 30,
    "angles": [
     "효능",
     "부작용"
@@ -88,12 +88,11 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 18,
+   "count": 17,
    "angles": [
     "먹는 법",
-    "부작용",
     "효능",
-    "에 좋은"
+    "부작용"
    ],
    "items": [
     {
@@ -173,7 +172,7 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 14,
+   "count": 13,
    "angles": [
     "먹는 법"
    ],
@@ -213,7 +212,7 @@
   {
    "name": "수면",
    "kind": "운동·생활",
-   "count": 14,
+   "count": 13,
    "angles": [
     "먹는 법"
    ],
@@ -454,53 +453,12 @@
    ]
   },
   {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 9,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "퍼플랩스헬스케어, 초록우산에 2200만원 상당 유산균 기부",
-     "link": "https://www.fnnews.com/news/202612310932109803",
-     "t": "2026-12-31T09:40:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "hy, 특허 유산균 HY7714가 화장품 원료로…'아이오셀'에 피부 건강 의 비...",
-     "link": "https://www.hankyung.com/article/2026123003961",
-     "t": "2026-12-30T16:44:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "퓨어바이탈랩, 초록우산에 1000만 원 상당 유산균 후원",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026123014461278065",
-     "t": "2026-12-30T14:52:00+09:00",
-     "by": "busan.com"
-    },
-    {
-     "title": "아기 유산균 브랜드 포베라, 한국유통대상 온라인 부문 수상",
-     "link": "https://www.livesnews.com/news/article.html?no=67624",
-     "t": "2026-12-30T11:56:00+09:00",
-     "by": "livesnews.com"
-    },
-    {
-     "title": "\"단백질·칼슘·유산균을 한 포에\" 교원빨간펜, 건기식 '에브리채움' 출...",
-     "link": "https://www.catchnews.kr/news/articleView.html?idxno=132225",
-     "t": "2026-12-30T10:38:00+09:00",
-     "by": "catchnews.kr"
-    }
-   ]
-  },
-  {
    "name": "감기",
    "kind": "질환·증상",
-   "count": 8,
+   "count": 7,
    "angles": [
     "부작용",
-    "먹는 법",
-    "에 좋은"
+    "먹는 법"
    ],
    "items": [
     {
@@ -532,6 +490,44 @@
      "link": "https://www.thepowernews.co.kr/view.php?ud=2026122917084411456cf2d78c68_7",
      "t": "2026-12-30T10:02:00+09:00",
      "by": "thepowernews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 7,
+   "angles": [],
+   "items": [
+    {
+     "title": "퍼플랩스헬스케어, 초록우산에 2200만원 상당 유산균 기부",
+     "link": "https://www.fnnews.com/news/202612310932109803",
+     "t": "2026-12-31T09:40:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "hy, 특허 유산균 HY7714가 화장품 원료로…'아이오셀'에 피부 건강 의 비...",
+     "link": "https://www.hankyung.com/article/2026123003961",
+     "t": "2026-12-30T16:44:00+09:00",
+     "by": "hankyung.com"
+    },
+    {
+     "title": "퓨어바이탈랩, 초록우산에 1000만 원 상당 유산균 후원",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026123014461278065",
+     "t": "2026-12-30T14:52:00+09:00",
+     "by": "busan.com"
+    },
+    {
+     "title": "아기 유산균 브랜드 포베라, 한국유통대상 온라인 부문 수상",
+     "link": "https://www.livesnews.com/news/article.html?no=67624",
+     "t": "2026-12-30T11:56:00+09:00",
+     "by": "livesnews.com"
+    },
+    {
+     "title": "\"단백질·칼슘·유산균을 한 포에\" 교원빨간펜, 건기식 '에브리채움' 출...",
+     "link": "https://www.catchnews.kr/news/articleView.html?idxno=132225",
+     "t": "2026-12-30T10:38:00+09:00",
+     "by": "catchnews.kr"
     }
    ]
   },

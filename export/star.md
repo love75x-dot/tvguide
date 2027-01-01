@@ -1,55 +1,55 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2027-01-01 10:10 (한국 시간)
+갱신: 2027-01-01 11:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
-- 연기대상 초유의 돌발 상황…진기주, 시상 도중 잠들어 일동 '당황'[... (기사 1건) https://news.nate.com/view/20261231n27964
-- 손현주, 우수상 받고 SBS에 뼈 있는 한마디…"상 하나 만드는 거 별... (기사 15건) https://news.nate.com/view/20261231n30759
-- 前연인 하니 보고있는데…김준수 축하 공연, 특별한 인연 송중기도 ... (기사 12건) https://news.nate.com/view/20261231n29056
+- 연기대상 초유의 돌발 상황…진기주, 시상 도중 잠들어 일동 '당황'[... (기사 2건) https://news.nate.com/view/20261231n27964
+- 손현주, 우수상 받고 SBS에 뼈 있는 한마디…"상 하나 만드는 거 별... (기사 16건) https://news.nate.com/view/20261231n30759
+- 前연인 하니 보고있는데…김준수 축하 공연, 특별한 인연 송중기도 ... (기사 14건) https://news.nate.com/view/20261231n29056
 - 김지원, '대선배' 손현주에 전부 양보…기싸움 사라진 역대급 '훈훈... (기사 1건) https://news.nate.com/view/20261231n30120
 - 소지섭·윤경호는 '기립박수' 환호했는데…'차예련 논란' 의식? →주상욱... (기사 3건) https://news.nate.com/view/20261231n29301
-- '냉동미남' 김래원 뭐하고 사나 봤더니…시상식 깜짝 등장 '복귀' 예고 [순... (기사 1건) https://news.nate.com/view/20261231n30541
-- 안은진, 무반주 '체포하겠어' 생방송으로 선보였다···'♥서강준'도 함... (기사 2건) https://news.nate.com/view/20261231n28677
+- 안은진, 무반주 '체포하겠어' 생방송으로 선보였다···'♥서강준'도 함... (기사 3건) https://news.nate.com/view/20261231n28677
 - 유재석 대상…전무후무한 통산 22번째 대기록 "모든 순간 감사해" [SBS ... (기사 12건) https://news.nate.com/view/20261231n00455
 - 뷔·장원영, 새해 앞두고 불거진 열애설…SNS서 추측 확산 (기사 2건) https://news.nate.com/view/20261231n14090
 - [SBS연기대상] '김부장', 이견 없는 '올해의 드라마'…소지섭 "많은 사랑... (기사 6건) https://news.nate.com/view/20261231n30785
 - 비, '출연료 2억' 공연 취소 요구에도 미얀마 입국…UN 감시관까지 나섰... (기사 5건) https://news.nate.com/view/20261231n14882
-- 에이티즈 우영·베일리 이렇게 과감했나…백허그까지 아찔한 커플 댄스 ('... (기사 2건) https://news.nate.com/view/20261231n29716
 - [TD포토] 경수진 '손예진과 싱크로율 99%' (기사 1건) https://news.nate.com/view/20261231n22090
 - 상 퍼주려다 사상 초유 '단일 후보'…정은채 "뭐가 됐든 감사" 최우... (기사 2건) https://news.nate.com/view/20270101n00218
-- 연기대상서 만난 소녀시대…서현, 수영에 "언니 안녕~" [KBS 연기대상] (기사 1건) https://news.nate.com/view/20261231n30251
-- 이영애, 생방송 중 대본에 없는 멘트…김영광 당황 "이어지는 부분이 없... (기사 1건) https://news.nate.com/view/20261231n30466
 - 표지훈, '굿파트너2' 팀워크 자랑하려다 머쓱…박해진 "촬영 많이 없었다... (기사 1건) https://news.nate.com/view/20261231n30252
 - MC몽, 내일 결혼인데 본인 SNS엔 '없던 일로'…"맹세코 제가 올린 ... (기사 2건) https://news.nate.com/view/20270101n03563
 - '양재웅 파혼 NO' 안희연, 우수상 받더니 온몸 떨며 소감 "기다려줘서... (기사 1건) https://news.nate.com/view/20270101n03521
 - 찰스엔터 "신중하게 언행" 2차 사과 영상 올렸다, 승헌쓰 거친 발언에 고개... (기사 1건) https://news.nate.com/view/20270101n03105
+- KCM, '넷째 임신' ♥방예원에 미안함…"15년 만 하고픈 일 시작했는데" (... (기사 1건) https://news.nate.com/view/20270101n03050
+- 이경실, 코 성형했다…수술 전 20대 사진 쿨하게 공개 "콧방울 달라" (마이... (기사 1건) https://news.nate.com/view/20270101n03484
+- 이용규 '음주운전 집유 구형'인데…♥유하나, "잘 달려왔다" 눈치 없는 연... (기사 1건) https://news.nate.com/view/20270101n02302
+- 임지연♥허남준, 따뜻 포옹…'베커'상 이어 '최우수연기상' 2관왕 쾌거 [... (기사 1건) https://news.nate.com/view/20270101n00547
 
 ## 최근 연예 기사
+- 배성재 베스트 진행자상 수상, SBS 연예대상서 ‘골때녀’ 새 시즌 언급 (CBC뉴스) https://news.google.com/rss/articles/CBMiaEFVX3lxTE45WFhmVjZlTXlXZDFQZk9lVXdzQTZaVTYzMTIwSWJWU0thaE5nbWZneUlMTkhOUldUc0JvT3NoUFQxVFQ3QkRUTXZQb1g5c3lvVTExQVgwODJMcE1hc3JzTWRjelA0dTF5?oc=5
+- '그알' 대전 지성오 강도살인 사건...감춰진 시나리오 조명 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yVGZQY1ZKYUNHVHRTeEpLQXV6Y2l1ZWtRem1DOEpfVDc0TTlNdFJiNnZWMzBUeGRsWEc1UEZZbE12QldQVGJtWHlHRnhtdi0tdldXZHpjYUZ2Rm90WDdiZTZqdl9IUQ?oc=5
+- KBS MBC 욕 먹었는데‥줄 사람 너무 많았던 SBS 연기대상 연말 시상식 압도적 1위 (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE54NmVTSWVRVlVXeU84UDhPSDM2Q3ltZzB6bXVtQTFjekdmc1Jra0t6TktONm55d1EyM3piWkxmdzU2dU1fRDVoNy1raGJHM2F3d2JBNVVnREJGeGlqbWp5MU50eWhRb3dTRmY2MGVHS2Q0WDgtX0g1dXhUNA?oc=5
+- 장혁, '대길에서 연개소문까지 16년' [영상] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE9hV2ZhWmMzRU1hU2FFQ2VlLUt0eFp0dURnOXk1UGNOMWtzaXZaNTlKYU1sMWw1dmgwbUNPaXVNUkVOQkYtNXFaSktxckl3RTctOW0zRjB4alNkaHM4UHREN2U4dHJSMmlCVXptUVVYVzN3MTA?oc=5
+- 김현이 추모, 장나라 울컥… 촬영장 가다 떠난 액션배우 (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE1peF9aMmpWaXQ4UTBWSE1URlItUjJULW4xMW5hYzRPWnpvdXNnbDBUNVdOMXpwTVRkOWZlSER0WTFKQkxlTVJPZkpmamFHVHhtY1hESUVVdEZMWDFQNklpRDhMRG4xZUhJQnN5YUdDUQ?oc=5
+- 샤이니 온유, 대만 '새해맞이 콘서트' 피날레 장식 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QZjhETVB3NzNndjFHcHZldkQzb0EwTVBHSGRRU2NmM1luTUtyemlDLTdyUUxhTThqUWN6MGVETG5PZDN0NDh3Smp4RkxYOFdYMWVaRWs2bzg3WHdGNS1idjNZWFM3UQ?oc=5
+- 2027년 '1호 커플' 나올까..비♥김태희→현빈♥손예진, 신년 열애설 재조명 [Oh!쎈 이슈] (OSEN) https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zNWRiUjZEdVJvTmg5cEtPZVZ5b0d2OEtRYjZCYW9JYVpHNUQ5Z3Z1Z250aDJiazdBU3NKVU9jYU4wNHhFeTJjWmpma3ZpN3g4b1AxNw?oc=5
+- 르세라핌, ‘BOOMPALA’ 퍼포 필름 1억뷰...연말연시 역주행 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TRllXX09DVmM4ZUZPSGVwSzY0YmxLbWV6bFg3RU56OXpfZDEyOGRDNmVNeGRLUk1ZUnpkM3ZQcWlMMExpOTk3NzhDc0sxZmlFeTF3MURTcWpQV3dORXd3QWhJbldEZw?oc=5
+- ‘로또 6/45’ 반효정, 황금손 출연 “작은 것이라도 나눌 수 있으면 좋겠다” (iMBC 연예) https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6Vjh4eW9zYUxvelZjVDNXS194MFo4Nnl4MzJlQnRXU1Vfa214ajRFb0FYMDQxeURPbjRvS3J4Z2NWUlktQmxlOUo4TjBjR1hXS2dzOENWakV1cS11SDc4NQ?oc=5
+- 스키즈, 美 CNN 새해전야 특집방송으로 2026 대미 장식 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yM044XzFsYVN1b0o3MFA4SE8tMzRCdXd3U0lYb1R2MncwQ3luZHVmeWsxUHg2cXpJRktFdTNYVWlBYmUwMEJIdWlTajZDMDhKNE93MnVCSnktTHMtLUJ1dW44cUZuZw?oc=5
+- 22번째 연예대상 유재석 ‘최초’ 김연경·김영희까지…3사 연예대상 역대 진기록 총정리 (뉴스엔) https://news.google.com/rss/articles/CBMiZkFVX3lxTE42OThKbTNBMW1jWVEyVXJTQnB1cm9LU21QbV9oMzZLQkdNd21IdWZNR1FPVkdsSy1zakplaGRSNjdYLTF5TFJHRkszUUV0RWd2OG5KcE02YlJVNzEyYjJjY0Q5Nmp2dw?oc=5
+- '공개 열애' 이하이♥도끼, 결혼설 나온 이유 있었네…새해 첫날부터 볼뽀뽀 '럽스타' 폭주 (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE5GNldwSjk0b0tic3dwdzdXUmlmX0dXcFVXcV9yYklMV2xjamRfa00tbjhlelFnV0V3S1lfVlU5RkxsbFBEb2x6ODFXemtGWFZ2dWJncEtzMVF6eGlIUXplMGt1MGZfQ3BGcC1wcVFKamk?oc=5
+- '퍼포 강자' 앤팀, 日 '홍백가합전' 2년 연속 맹활약 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNZkp2bTkxNDIySXZqcUR1a0hTYi1CQkdSRXZaOUlrU3Z1RW5kZ0hLS3QzZGl5MU9NQi02cEhxUFphTTJuUTJvQ3Rvd3BwaHBPMzN2RmxpR2NDU1doTFFnbDRPdHBlQQ?oc=5
+- 에스파 윈터, 1월 1일 생일 맞아 2억원 기부 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tM05tbUo0T0k1T29VMDN0bmpydGFwNVlLUFZTM3VwdUVXUEliSWZBcXBvYXR5VkJUN2Y5bXA5c2xkRGVOek9Uc0ZvVm1DZV9IN0FoRXI3VzlkeklvUzZjeEpmU01WQQ?oc=5
+- 방탄소년단, 따뜻한 새해 인사 “행복한 순간 가득하길” (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFB5Vnp4S3NvNjF5VUpRQ0hGYnBHSjlHN2wxX2tlaFdFdTBZZDBSelBpMzlXcWlJcVpROWNuNDVScGRBeG5nV0RiWHRQanRLWExtdTlkTU1xMldPOXlLUTR2bzVxcFpkc3hLTHRaOFFLZkdTUENi?oc=5
+- [칼럼] 조아윤 변호사의 씨네라마 넷플릭스 드라마 '천천히 강렬하게' 12살 민자의 시대적 비극 너머, 미성년자 노동의 법적 쟁점 (파이낸스투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTFBJcFIxVnE5UExTNmg1XzVaNldqcXA0dWdGQVhrM0c5ei1VTm4yUnJFNnlNN1ZGVE9RVmVmckJXUUdvNHVscG1yWUlQT210RjJncllkOFNUQU5aOFd6OW9YM1NLMWFlblpkaUpCYg?oc=5
+- [최정아의 연예It수다] ‘또재석’이라고? 또 보고싶은 유재석인가 (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTE56ZjdvLUJudFlyTE1EMngzWnJyVTdtN3ExZ3AxMjVteDYzTUFaTTRoNGVSbm56eHoxbXNxd19yMjRXRk5rQ09ObXBocC0zbjJ6aEVvaGUtSjFOOVNfVUJxVjFB?oc=5
+- "1월 2일 결혼은 없던 일"…MC몽, 발표 2주 만에 파혼설→"해킹입니다" 해명 (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE1MeXBtTU1sQmQ4UG42THdTYU03NkRPeFhzRlVDYWNoTWljMlNDVnhGb2VreGFGdlNKd0JVSlRHVUhSYlZuaVpoQVJwN0liOEFKVGxoNlBGYTJGbl9saEJMeW1MYw?oc=5
+- 남궁민·장혁, ‘2026 KBS 연기대상’ 공동 대상…남궁민 지상파 3사 석권 (메디컬투데이) https://news.google.com/rss/articles/CBMibEFVX3lxTE83a1dkQ1pWZDh6VnBMbEV0TkgyMGtIY1NkRUdGSFhUbS1EQU4waUNDcVN4UHR3ZkxfMGN0R1YxM3pFVnFza3VMYlE2aWdLdGRleGlyb09pc3RELWV5UHIyT292X1dXRHZWNTI2UQ?oc=5
+- 후보가 단 한명뿐?…SBS 연기 최우수상 '단독 후보'로 트로피 받는 일까지 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE50R2dzWmhUbGVFcWVIZXZGS0dFWVRvUFdIM1c1TVJfcWRmblVoQlJKZ3pWQ0k0Q2FvR3NzQ3RuNy0yaGhYX1VBbDNsQzRjRlNZaGRkakJn?oc=5
+- 디스패치 신년 특종 재개할까…뷔·장원영 거론에 관심 (파이트타임즈) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ua0xlTXFxd19IU3kzZnFkLWprR3BfY3FOcW5aUEwxc01xYV84czlPQ19RQktGR2dRS3diYXdmTjJ1N25wNjYxSWlFY3RmWW04NUNzdnFTaDdKM0phLUpZZHhEbFZtUQ?oc=5
+- 주싱욱 수상 소감서 사라진 차예련…4년 만의 침묵 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE1ncTluM2VwZzF3a1RNQlJoMVc3NG9USks3RWFJaTZZSDFIVHJsWUNDTzk0eGhKSlVMMGU3RFlWUFNBYkMwOG9iOVhXc3Nhd0pmYnJMcWs4eUp3QWdURmV1M25ITkVvMGh1TkE?oc=5
+- MC몽, 결혼 D-1 '파혼설'…"맹세코 해킹" 반박 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTFBHOWpSOVNqb01wRkxHcUhjbldIU19wRDVyM3ZnZnozYm5PTjI0eWJMck0zTDRtQXZUTHdGaXktcllEc1pFNHF3U0EySDhER0lTR3ZXeVEybHJoWXpJaVJJeVlDUGRXSTl1aEE?oc=5
+- '20주년' 소녀시대·카라→'30주년 예열' 핑클…'레전드 걸그룹'의 귀환[초점S] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE1TbFhJSjFDSUhJakE5c2hIMGtzNzV0Y0k1emtSZTF5VV9BaXA4ZDFFeVV1NEdLcENVNnBKaElCYnJIUGJUZ2xhQzJiNWduaFdRSDRwNzY4QnNvQ1VNZ0U3bS03X1FhSHkxcDd2RHNuOHI?oc=5
+- 야구 드라마 또 나온다‥김래원 4년만 컴백 ‘풀카운트’ 제2의 ‘스토브리그’ 되나 (뉴스엔) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBakw1N0RDSDhpME9lVFpZUHpSVHFMYVp3c3hwUGlTLUhrelpCUVRmakwzYkFwWEJqdy1yR05sUGRxSUV5dEpuLXJWRVhoWUJVcEppQndRbmt4TGJISW1zZ3loWS1TQQ?oc=5
+- 연우·설인아, 1000m 후반 추월로 조 1위…질주한 한국 예능 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pS3ZlUHNFMkJ2M2QxQV94OGVZZEdDa215Vk0xd1pxODNqa2NsVHBVRzBZckJXLTFxTmliZTFuQnRLQlpOZk02cmhlQVZWejlWR3JSSEh3?oc=5
+- 장나라, 최우수상 품고 "지승현 큰 희생 감수" (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE84S2plcVR2TWJiUlhhNm5kNnVmQW1JMF9sNmNOcU9iZ2d5R2x3YWFlR1o3aUtudGZNbUw5SHdGN3Q2eGtKVFg5YUlvbzdFbFRQT2toaHd0R0huU2FuRExTWHNkOS0wajR1NFE?oc=5
 - ‘포핸즈’부터 ‘천천히 강렬하게’까지…스튜디오드래곤의 빛난 2026년 (스포츠월드) https://news.google.com/rss/articles/CBMiYkFVX3lxTE44dDVxb1pCSEh1UU01SlkwbDYtc3hXU2pxTWN3eUdoWS1nZk4tQUZWMXZRT3ExZnd2SzVsS2FJNWJVX1Q0MEUzeTZ0U0dIeFBjRzJxVDU3ZzJEeDkwSVh6S2Z3?oc=5
 - 23.1% 찍고 제대로 휩쓸었다…SBS 연기대상 8관왕 싹쓸이한 역대급 '한국 드라마' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TYWtENUFvTDUwLTJFaXhxNkZWMHZCWjY4QlY0ZGh2UWlabG9SdDVkaHhhSWhXeXhUU1JsN0tndmo0THJKTlpBT1hUT2VLSkVldlV3TW53?oc=5
-- MC몽, 결혼식 하나? 하루 남았는데.."결혼은 없던 일" 황급히 다시 해명 "해킹" [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE12MWcxT2xOYkNGY21ucU1VM2M0SmV1NUQ0UTRoTnVTSGtLc2tiSXFMSnI1N1hyNWlYZUpfdWtyOXZHY2ZtMUVsbGs1bUFlclhuWTVWeFo0M25ETkpXLW1GVWtQN3l6Sk1Nd2VaTzF0RU42Ulk?oc=5
-- 최우수상만 세 번 받았는데…26년 만에 마침내 SBS 연기대상 거머쥔 '배우' (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pYjgxN0dMSnBZTVUwMzlEZVl3NlVQTWlSbGlEeXpWMFZZTWlKTm5BWVNUcFJGVjRYb1RfYngwVWZ6LUxlUE8xa1pVcHVKOFUxa2dMa1NB?oc=5
-- 윤계상·최대훈 ‘피라밋’, 3조원대 금융사기…박경수 작가 신작 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UVUFZTWo0bGt2ZHJyeFVWVWdiVFBlRVJBNVpMSU1jcXNXZWFXVzhiaDNPN2tpUXFyMzFJT0NIcmZIYncwWDBPT3NuSl9mR1h2WE1rek9ObmhfRW10My1iSEczQmo2Zw?oc=5
-- 소지섭, 연기 인생 30년 만에 첫 SBS 대상…“오늘만큼은 정말 받고 싶었다” (베타뉴스) https://news.google.com/rss/articles/CBMiY0FVX3lxTE5rVDJyZ0xpc2trcEdoT3Jjc0dXT2xTaldha2d2ajVpZ2NfVWsxTU16LUNwVXB4ZVBweG05Zmxielk2X1Y4akp4UDRlU19Vem8ydUFnbHViSlFiWnJMZG9OeU9qVQ?oc=5
-- 2027년 새해 '첫 ♥열애설' 주인공 누구…비♥김태희→현빈♥손예진 역대 커플 보니[이슈S] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE5JdlI5YjBfWnc3OHYyZnNfcG9ZNnRSbnJndTA5dTFYWFZ0UjEwbENyNERBZndKNkY0Y2dudDVMSXBjTzFDbFptWEFJNWNHd3B0RGlNQ2U2YUN1bXh4ZkgzNmVKVGpuWWhST2tZTkc3R1M?oc=5
-- '기프트' 김우빈, 시청률 상승세 이끈 S급 장악력 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFBrcHdidmQ0ZzFwWGF3dVZvLWpuaVZfN29XT2tjcWs5NTZ3dFl0bDJyWWhXRWlBbUNyUV9pRjJNYVg4SE9malBJaWlsU2N5S1lUVlZlRVdUWnR0QjJJZTAxeUJTT21KQlNHdUF0UnByT0NjRW_SAXhBVV95cUxOUGJoQUtXaXpCZzhGQnJBZE5tTG51Z0l4SXVSV2VMNld2T1dfMkFucHNUem5oY2RvOUx6UjJPLVkzS00yNEh5aHN5c3JOV0tvQmdPanRpcVN3cGRNNlZmLUg3M0RwcjRjOVZlQkVRR1l5dmFpa0JDVXE?oc=5
-- 김영희 첫 대상·김연경 최초·유재석 22번째..2026년 '연예대상' 빛낸 대상 수상자들 [스타이슈] (스타뉴스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5XdzFrQW13QnJwN3dOUk1UMXJjemRKTGY4eVl4bVpJWjJQTktZVDBLal9HYVVQbjVwTkhwM3pNckJ4ZHZueFFqdHVweUNYWldranpOSEN5dDhvSUpNRFhLeC1TSXBPQ1A5US1XUGpoU2E4M28?oc=5
-- '예비 아빠' 허경환, 최우수상 눈물 의미 밝혔다 "하고 싶은 말 많았는데.."(놀뭐) (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxPNjJIdjhKb3JodWJQcERTUGt1dHhuaEkwY1BjYWxtMEQ3NnNMUVl1ZGpTcmEzRk5fbVBNTUhxQjRFMGhtbjBrZW9Cd21PU0M5VDhPdUJPaEF4R1NWdGRwbXpCRWNzNVc3QmxyanVsdmJ6dG92SVNLaWFTR29RLXZyUHhUVkI?oc=5
-- 결혼식 이틀 앞두고 파혼? MC몽, 해킹 피해 고백 “맹세코 내가 올린 글 아냐” (뉴스엔) https://news.google.com/rss/articles/CBMie0FVX3lxTE5sZUN3bVBpNGp5WmRSSVVJNVR4cERzd1JMWnE0UUItMm1lSkhzc3lSUkZLcWpQbUZtcjFpRlhybVItY290SGl2WFJOTkhQZ2FUVW90MERSN0FTM1lzZmhmU1JZSGNTYi1iSjhSVWZneWdScjA0bnJtZnh1OA?oc=5
-- 소지섭, 드라마 ‘김부장’으로 2026 SBS 연기대상 첫 수상…‘닥터X: 하얀 마피아의 시대’ 김지원 수상 (한국강사신문) https://news.google.com/rss/articles/CBMicEFVX3lxTE1oZGtfVWQ2T2FrZlZvQ3V6OE9IczlmY0lfV0NMMkhxXzJZQ3hNUDY0Q2Mza21tdGVlLTRFUU9aaVR6cldMaDEwSGRIclV6SUtTXzcyVWE4a2lvbE90OWs4SHNrMDBVUDJvcW8zSl9MZkg?oc=5
-- '굿파트너2' 장나라 위기에 김혜윤 적진 침투 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE9pMUFhSm9mWndjMjFsQ09sakx5Qm1Xc3BvalROU3Y2cFU5QUNSem02WmtwUVk3UUk5S0RIYlZueXRyYlJLWWJObTZPX1FXVUxYdHJKLWhSZGR0QVRmNmlkcHB1cmV6VC02SFRONGI2YUlTMGvSAXhBVV95cUxQTW1EQVM0TFNPRUxHU0tISnFfM3hXd2hQRkNVdE1xWXViYWFtOFRnMDMwNTBiMHNYYk9UazR4RW5HeHI2SnhhMWxLbGF1X3AtZElLbE9velpTM0tOX2JaQ1p1aVBRaHlqOVdQZGxlck5aNUhEVFlRYXk?oc=5
-- 슈퍼주니어-D&E, ‘SALT & PEPPER’ MV 티저 공개 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VZ1dScVBXYi04Z1dhNXhGcVJOUGl1bEFFWU10UHpTc3ptT01PVjd3azZlbGZiN2U0d0hYN0t2T2w5S3k3T0lHR3JSMzFLeHd6LTV1V2FXSlVsNXpyYnB6YTk3bmVyQQ?oc=5
-- 송하예 조매력 임신 발표 “아기가 찾아왔다” (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pckt5RGZuMEFscXVzOWxJamh3S1A2Z21jVGQ0ei1BdmhJTWpnU25tbDlBeWp2WElCN0ljdmVGdUtfSVJzVHI3QmRkUQ?oc=5
-- `1월 1일 ♥열애설`, 6년 만에 드디어?…2027년 새해 주인공은 [MD이슈] (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRd2JWQmJWdUVVaGxOX3RwQmR5clc5Z0JXcXp3c0JOSE9Md2VLUGdmMEZlN2c0bmpaVko4YTZKWmt4QzJuV1drWWF5N0NCTHk3QllZZmRSVjZGQzdDRVR6MTNlRk11dw?oc=5
-- "유라헬 더 예뻐졌네?"…이민호, 김지원과 13년 만에 재회 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE81RlY0RjVYLWhVb05JTGFVM2kwdG1kMHA3eUdsZTBrYUo3T0hJbWd6b3REZWpraTJVTTdCVWxISTg5SHFoVWRpQTQ0Wk8zWm9LM3hYOXFHdEloUWJTellvZFBpei1fR2hvRERxbTQ5SVFzNmvSAXhBVV95cUxQSW1jcFpBUGVjU0FzOWFtLXo1ODZvaWR1WndLRi1ldWt0TXN4czNCUXA1OUN6UDd1eF9FejkyeU1qZGVVRk84VlhwVUFmSHdYMkc2X3BZRjNmUlBjSGRsNndNQTFWN3VybWVLUHVxclRBU2s1bThBWDE?oc=5
-- 드라마 악몽, 김남길·이유미 티 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VUXR3NlU0dmJNaVNiVVVkMy1yTHFscFJTN2dyYkwyZFRpU2hJUk5yRWVmdV9qR29kN25EaTNPZnpjSmxBV1g5Z0RldGRwMWVLZ3pwX25ybkN6OG1pSnR4VTZqUjA?oc=5
-- [단독] 한예리, 결혼 후 첫 복귀작은 드라마 ‘더 센스’ (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBdndaTUlkWnFTcnZkN2pLMzdxeGRldEJWMi11TDNIUmtNVFdxT3ZtQVhid2pBaEFFa19CRzdCY19adWJDRVJsYWg2RHdNVzM2S0dKRQ?oc=5
-- 김종국, ♥아내 철저히 숨기는 이유 "자기 삶 살게하려고, 지금 편하게 산다" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxObG1lUHVvWlh5S0lTNXhmMmRJUTcwMG93RWhUcHdJeDVwdE16OTVlTU1nZmJiOGlrNHdXb3FBNVp2SzdKdVVETk41b2doTHNZSlBVeHN0T0R6ZXVxZ2ZwODRNck5qUHR0cGhfM0ZTdlBPUjlGVzZiZzJmeGc0dTJYMFl1bTY?oc=5
-- ‘놀뭐’ 허경환, 최우수상 눈물 비하인드…하하 상금 100만원 쾌척 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hVTM2U1dBcWJvSWU5TTVSZkR2UjRKak83eS12aFJLNTdKVi1JLUlhdmtUdk5jdVR1eHJtRWNDZm9Oa2NtbFFQY05sN1JTR3VsVjlVOGhHWURQVG9GNVE0M2RMVVlwQQ?oc=5
-- 2049 1위 찍더니…최고 3.16%→연말 안방극장 집어삼킨 韓 예능 (‘지구마불 세계여행4’) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHQlNlXzlveW1TQkt2bTRFa3dTTHRnay10c3FyVjhKU0x0QmFCTThWSEw0eGhCLURZUm1ZVDl5MldaMWdjb1BjWU9reXRCUVk1ZDV1VGlIa0VfTmVweG1mUlVRbw?oc=5
-- 세븐틴 정한, 푸마 아‧태평양 앰버서더 발탁 (스포츠한국) https://news.google.com/rss/articles/CBMicEFVX3lxTE0teU9RUVFlQ3VScm5wX3RYZmgwT2dDWS1ENVNMX0M1OXlzUThLVGlIUElIX3V3ampjT0RhUnN5Q0stY0FUa3dQVklnbzRUeDQ2YjZnOVlJNllxbVVPZzVIN3NGczQ0cWVrSmFlVDB6X0LSAXRBVV95cUxPOElzd0lkZ25YeGZuQ2JVa1drNjdBUTBEWmZRdmlWbjBuelRuUU5TU0QwS1N3R3VQWmN5YlY3emNsS2c1Rkk3d1F1b2tFWlU5MDJtRk1mejZoN09scDFXTDFSa3p6Mms5NlNqMDRUY3RFMGF5Mw?oc=5
-- 놀면뭐하니, 연예대상 뒤풀이 (bnt뉴스) https://news.google.com/rss/articles/CBMiZEFVX3lxTE95a2J1ck90RGZtcUg0c1R2ZXVabEJCc3B1UDc2R0dET3hZZWxuSDZ4ekIwb0VFcmNlSkdLSGtjR25DejlNLVBHRmVOM0xCZjg3NnE0LWhkQW1MSVRTbG8zdjV4MGM?oc=5
-- ‘연예특종’ 김승우-김남주 등 톱스타 자녀 입학식 현장 포착 (JTBC) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MTHRaeW1Bd2s2VmJSN0tGcS12T2JKSi02YkdIZEQ5NkNEdVlncmoySENCd29IVXNHNUc1RmFpLVhRbTZ5LXhaUGJDN2lIWFFaa3Fjbw?oc=5
-- 핑클, 22년 만의 정식 완전체 컴백…티저에 담긴 “꿈의 무대가 현실이 되는 순간” (스타패션) https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iaXZYSDhXU25ZMjg0RkR1T2NhLUZYckdwTFMyTk5hT3V6SHRMTXhDY1Rxdm01T2VWQThCY09zZmczRW83Qk05OU9YNmwycEJvQzl1RjRCWWNHX2FkQlJn?oc=5
-- 김수로·김성진·박호산·박명훈, 새해 첫날 '아침마당' 출격 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE1pc2RJYWJ5TGZfY0UzaUFMSmpyNlN4YUVmQmw2em1qZWZzdW9xUDF2YVg2R1Y3eXVUaTRORWQ1Z3luYUxsLTVKTVNDREROLXZHWGxIWElBRy1wNV9LeG9BbTJoRTE3T2JDR1FwQ1Jn?oc=5
-- SBS 연초부터 일내나… ‘시청률 퀸’ 복귀로 벌써 반응 터진 한국 드라마 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE43V1dzZ2VDQXdBZk51Qkc2UWdHZUFRb0M3THRzWFY0ZHlaVnhTUkYzVW0wM2xUdUFEbkxNU1Fwb3FoeE9WcUtWTlhWY0Z2dGVpZGdDdnBR?oc=5
-- 가수 윤수현, 새해 첫날 '아침마당'서 깜짝 결혼 발표 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTE02Zk9SdnVQbF91OE00aGpUeGtNR2FURTBpNHRWWkZyT3VPdkJPY3IyaGtRQ0RNMkpIYnl1QXV3WDNKdS0wRVA2dWRVY1FKc3l4c0dXTGFmbGplT0VPb2ZRejBCeWNQdW15bVN4YTdn?oc=5
-- "결혼 없던 일로" MC몽, 이틀 앞두고 파혼설 확산…알고보니 '해킹'이었다[이슈S] (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE14ZmZGWFVEbkdLVHJ3YzJOc2Q3N0s4YlZKTC1vZHBybzd4VjVUNEI1QkhOUGpQX2FvM2ZzWE1abmIwTEMwSnI0V2pSamRNYlV4Zm1oa1JNNk9WMS1ELXJmQnMtUmZkaXNjdHp6cjhSSTY?oc=5
+- 박주현, ♥송민호 열애설 후…남다른 생존력 “떨어져도 먹고 살아야 해” (앳스타일) https://news.google.com/rss/articles/CBMia0FVX3lxTE5EMF9JNk5NVnp4VXFXVEFkbTQ0dVNuV1ZWWV8yN2puUDRobS12Z3R3ckdiVDR5TjJad3JVbkloY1g1RURqZUI1MDlfVEtfMHVQVm8zRWNValo5S00zRVQwRkhmNnlxSUJxRXlB0gFuQVVfeXFMTUswTXZicmNyU1gxQ1ByMmpBNG9WWFBzTi10M215cUJUUGFkSkx5WllQcVZyTW5ZWlFQRlc5UEZGbTVnRkEwamY5YTRLc0dfdFlvRTNZVzZHN285Tkx4NFA1NExOVVg0MlJtNGlOLVE?oc=5

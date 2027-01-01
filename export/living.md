@@ -1,5 +1,5 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2027-01-02 05:48 (한국 시간)
+갱신: 2027-01-02 06:08 (한국 시간)
 ## 지금 뜨는 살림 소재
 - **난방** (계절 살림, 기사 35건) · 많이 다룬 방향: 주의, 방법, 절약
 - **전기요금** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약, 주의
@@ -34,6 +34,7 @@
 - 할인행사: 십일절, 블프, 넾다세일
 
 ## 최근 리빙 소식
+- 이마트·홈플러스·롯데마트·코스트코 휴무일, 1월 2일(토) 대형마트 영... (lecturernews.com) https://www.lecturernews.com/news/articleView.html?idxno=216205
 - 한파에 세탁 기 결빙 막으려면?..."호스 물 빼고 탈수 돌리고" (ytn.co.kr) https://www.ytn.co.kr/_ln/0102_202701020459057449
 - 세탁 뒤 유연제가 남았다면”…세제함 캡 막힘부터 확인 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=435380
 - 정부, 10년넘게 동결된 수도 요금 인상 검토 (donga.com) https://www.donga.com/news/Society/article/all/20270101/135304394/2
@@ -53,4 +54,3 @@
 - “유독 세균 많이 나오는 곳” 냉장고 청소 때 놓치면 안 돼 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002065.html
 - 쪽방촌 혹한기 상담에서 난방 기와 환기를 함께 보는 까닭 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=435103
 - 계파 초월한 원칙주의자, 독자행보 고집하는 이유는 (hankyung.com) https://www.hankyung.com/article/2027010152491
-- 10년째 동결된 수도 요금 … 정부, 인상카드 '만지작' (mk.co.kr) https://www.mk.co.kr/article/12247802

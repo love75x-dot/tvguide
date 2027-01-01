@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:48:22.405823+09:00",
+ "updated": "2027-01-02T06:08:27.976977+09:00",
  "all": [
   {
    "name": "새해 첫날",
@@ -39,8 +39,14 @@
   },
   {
    "name": "SOOP",
-   "count": 29,
+   "count": 30,
    "items": [
+    {
+     "title": "'전신 1년차 성적? SOOP은 3R만에 넘었다'...성장 빠른 '당돌한' 막내구...",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6946294",
+     "t": "2027-01-02T06:00:00+09:00",
+     "by": "sports.hankooki.com"
+    },
     {
      "title": "[핌in장충] '창단 첫 연승' SOOP 김세진 감독 \"승패에 대한 부담은 나만...",
      "link": "https://www.newspim.com/news/view/20270101000204",
@@ -64,12 +70,6 @@
      "link": "https://news.tf.co.kr/read/photomovie/2408012.htm",
      "t": "2027-01-01T21:42:00+09:00",
      "by": "tf.co.kr"
-    },
-    {
-     "title": "'최하위 반란' SOOP, 풀세트 접전 끝 창단 첫 연승",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919735&plink=ORI&cooper=NAVER",
-     "t": "2027-01-01T21:25:00+09:00",
-     "by": "sbs.co.kr"
     }
    ]
   },
@@ -106,42 +106,6 @@
      "link": "https://www.ytn.co.kr/_ln/0107_202701011918107772",
      "t": "2027-01-01T19:18:00+09:00",
      "by": "ytn.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "농구 영신",
-   "count": 14,
-   "items": [
-    {
-     "title": "아듀 2026! 헬로 2027! 농구 영신, 5,527명 관중 속 성황리에 마쳐",
-     "link": "https://basketkorea.com/news/newsview.php?ncode=1065599843165118",
-     "t": "2027-01-01T17:00:00+09:00",
-     "by": "basketkorea.com"
-    },
-    {
-     "title": "[ 농구 ] 안양서도 ' 농구 영신' 흥행 열기… 5500명 매진",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3462822",
-     "t": "2027-01-01T12:36:00+09:00",
-     "by": "newscj.com"
-    },
-    {
-     "title": "[AI상보] '토마스 트리플더블' 정관장, ' 농구 영신'서 삼성 100-64 압승…3...",
-     "link": "https://www.newspim.com/news/view/20261231001097",
-     "t": "2026-12-31T23:51:00+09:00",
-     "by": "newspim.com"
-    },
-    {
-     "title": "5527명이 즐겼다! 정관장-삼성 농구 영신, 전석 매진 + 입석 판매로 흥행...",
-     "link": "https://m.sports.naver.com/basketball/article/065/0000307157",
-     "t": "2026-12-31T23:44:00+09:00",
-     "by": ""
-    },
-    {
-     "title": "프로농구 정관장, 5527명 앞 ' 농구 영신'에서 삼성 100-64 완파",
-     "link": "https://www.news1.kr/sports/basketball/6405099",
-     "t": "2026-12-31T23:42:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },
@@ -214,6 +178,42 @@
      "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103169",
      "t": "2027-01-01T21:15:00+09:00",
      "by": "fourfourtwo.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "농구 영신",
+   "count": 11,
+   "items": [
+    {
+     "title": "아듀 2026! 헬로 2027! 농구 영신, 5,527명 관중 속 성황리에 마쳐",
+     "link": "https://basketkorea.com/news/newsview.php?ncode=1065599843165118",
+     "t": "2027-01-01T17:00:00+09:00",
+     "by": "basketkorea.com"
+    },
+    {
+     "title": "[ 농구 ] 안양서도 ' 농구 영신' 흥행 열기… 5500명 매진",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3462822",
+     "t": "2027-01-01T12:36:00+09:00",
+     "by": "newscj.com"
+    },
+    {
+     "title": "[AI상보] '토마스 트리플더블' 정관장, ' 농구 영신'서 삼성 100-64 압승…3...",
+     "link": "https://www.newspim.com/news/view/20261231001097",
+     "t": "2026-12-31T23:51:00+09:00",
+     "by": "newspim.com"
+    },
+    {
+     "title": "5527명이 즐겼다! 정관장-삼성 농구 영신, 전석 매진 + 입석 판매로 흥행...",
+     "link": "https://m.sports.naver.com/basketball/article/065/0000307157",
+     "t": "2026-12-31T23:44:00+09:00",
+     "by": ""
+    },
+    {
+     "title": "프로농구 정관장, 5527명 앞 ' 농구 영신'에서 삼성 100-64 완파",
+     "link": "https://www.news1.kr/sports/basketball/6405099",
+     "t": "2026-12-31T23:42:00+09:00",
+     "by": "news1.kr"
     }
    ]
   }

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-02 05:48 (한국 시간)
+갱신: 2027-01-02 06:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 32건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **독감** (질환·증상, 기사 20건) · 많이 다룬 방향: 효능, 부작용
@@ -10,14 +10,17 @@
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능
 - **당뇨** (질환·증상, 기사 8건) · 많이 다룬 방향: 먹는 법, 부작용
 - **대장암** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
+- **유산균** (영양제, 기사 7건)
 - **감기** (질환·증상, 기사 6건)
-- **유산균** (영양제, 기사 6건)
 - **혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 먹는 법
 - **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **유방암** (질환·증상, 기사 4건) · 많이 다룬 방향: 효능
 - **골다공증** (질환·증상, 기사 3건) · 많이 다룬 방향: 부작용, 에 좋은
 
 ## 최근 24시간 건강 소식
+- 유산균은 입안서 톡톡, 홍삼은 짜 먹고…아이들 입맛 잡기 경쟁 (segye.com) https://www.segye.com/newsView/20270102500623?OutUrl=naver
+- [한동하의 본초여담] 약을 과량으로 잘못 사용했으나 오히려 효과가 좋... (fnnews.com) https://www.fnnews.com/news/202612311411290321
+- [AI와 휴먼 공존시대-물류] '휴머노이드·자율주행'…위험한 일은 로봇... (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=331976
 - 골다공증, 골밀도보다 골절 예방이 우선 (sports.khan.co.kr) https://sports.khan.co.kr/article/202701020526003?pt=nv
 - 겨울철 한파, 뇌졸중 위험↑…응급 대처와 예방 (sports.khan.co.kr) https://sports.khan.co.kr/article/202701020525003?pt=nv
 - 김밥 한 줄 먹고 혈당 180 찍었는데…췌장암 최대 위험 요인은 따로 있... (segye.com) https://www.segye.com/newsView/20270102500387?OutUrl=naver
@@ -45,6 +48,3 @@
 - 아침에 견과류, 그릭요거트 함께 먹었더니... 체중에 어떤 변화가? (kormedi.com) https://kormedi.com/?p=2935034
 - 백남종 서울대병원장 “올해는 기장중입자치료센터가 문을 여는 해” (kormedi.com) https://kormedi.com/?p=2935052
 - [산재] "3D프린터 사용하다가 육종암 걸린 과학고 교사, 공무상 재해" (legaltimes.co.kr) http://www.legaltimes.co.kr/news/articleView.html?idxno=97656
-- ‘고관절 인공관절 수술’ 후 탈구 걱정?…‘이렇게’ 했더니 위험 뚝 (nongmin.com) https://www.nongmin.com/article/20261228500435
-- 주 2회 고강도 인터벌 운동 , 10주 만에 우울감·불안·분노 감소 (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634595
-- 비타민 부족하면 치매로 오해할 수 있다니⋯대체 무슨 일? (kormedi.com) https://kormedi.com/?p=2934988

@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02T10:08:54.905368+09:00",
+ "updated": "2027-01-02T10:55:37.209438+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 33,
+   "count": 32,
    "angles": [
     "주의",
     "방법",
@@ -84,12 +84,18 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 18,
+   "count": 17,
    "angles": [
     "절약",
     "주의"
    ],
    "items": [
+    {
+     "title": "美 데이터센터 별도 전기요금 제 시행…전력망 비용 부담 강화",
+     "link": "https://zdnet.co.kr/view/?no=20270102083608",
+     "t": "2027-01-02T10:11:00+09:00",
+     "by": "zdnet.co.kr"
+    },
     {
      "title": "[인터뷰] 송재도 에경연 원장 “지역별 전기요금 제 조속히 도입해야…전...",
      "link": "https://www.ekn.kr/web/view.php?key=20261231026077851",
@@ -113,12 +119,6 @@
      "link": "https://news.jtbc.co.kr/article/NB12335651?influxDiv=NAVER",
      "t": "2026-12-31T10:28:00+09:00",
      "by": "jtbc.co.kr"
-    },
-    {
-     "title": "전기요금 얼마나 아끼려고…아파트 소화전서 휴대전화 충전 [어떻게 생...",
-     "link": "https://www.fnnews.com/news/202612302144395079",
-     "t": "2026-12-31T05:30:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },
@@ -165,11 +165,17 @@
   {
    "name": "동파",
    "kind": "계절 살림",
-   "count": 7,
+   "count": 8,
    "angles": [
     "방법"
    ],
    "items": [
+    {
+     "title": "전북 최대 19.4㎝ 폭설…계량기 동파 , 지붕 낙하·정전까지",
+     "link": "https://view.asiae.co.kr/article/2027010210524130297",
+     "t": "2027-01-02T10:52:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
     {
      "title": "33초간 종이컵 '졸졸'…한파에 수도 동파 막으려면",
      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918991&plink=ORI&cooper=NAVER",
@@ -193,12 +199,6 @@
      "link": "https://www.nongmin.com/article/20261231500323",
      "t": "2026-12-31T19:00:00+09:00",
      "by": "nongmin.com"
-    },
-    {
-     "title": "부천시, 수도계량기 동파 예방 대책 가동…24시간 대응체계 운영",
-     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=727294",
-     "t": "2026-12-31T11:12:00+09:00",
-     "by": "newstown.co.kr"
     }
    ]
   },
@@ -240,44 +240,6 @@
      "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34423",
      "t": "2027-01-01T06:22:00+09:00",
      "by": "jhealthmedia.joins.com"
-    }
-   ]
-  },
-  {
-   "name": "페인트",
-   "kind": "인테리어·가구",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "KCC, 은평천사원 아동 생활공간 개선 지원…페인트·도구세트 제공",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6946136",
-     "t": "2026-12-30T15:50:00+09:00",
-     "by": "sports.hankooki.com"
-    },
-    {
-     "title": "KCC, 오늘의집과 손잡고 아동복지시설 새단장… 친환경 페인트 지원",
-     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46917",
-     "t": "2026-12-30T14:34:00+09:00",
-     "by": "s-journal.co.kr"
-    },
-    {
-     "title": "KCC, 친환경 페인트로 아이들에게 쾌적한 생활공간 선물",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309536",
-     "t": "2026-12-30T13:36:00+09:00",
-     "by": "financialpost.co.kr"
-    },
-    {
-     "title": "KCC, 은평천사원에 페인트 지원…아이들 생활공간 새 단장",
-     "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63940",
-     "t": "2026-12-30T11:32:00+09:00",
-     "by": "the-pr.co.kr"
-    },
-    {
-     "title": "KCC, 은평천사원 아동 생활공간 약 200평 개선에 페인트 지원",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143422",
-     "t": "2026-12-30T10:10:00+09:00",
-     "by": "e-science.co.kr"
     }
    ]
   },
@@ -349,6 +311,38 @@
    ]
   },
   {
+   "name": "페인트",
+   "kind": "인테리어·가구",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "KCC, 은평천사원 아동 생활공간 개선 지원…페인트·도구세트 제공",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6946136",
+     "t": "2026-12-30T15:50:00+09:00",
+     "by": "sports.hankooki.com"
+    },
+    {
+     "title": "KCC, 오늘의집과 손잡고 아동복지시설 새단장… 친환경 페인트 지원",
+     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46917",
+     "t": "2026-12-30T14:34:00+09:00",
+     "by": "s-journal.co.kr"
+    },
+    {
+     "title": "KCC, 친환경 페인트로 아이들에게 쾌적한 생활공간 선물",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309536",
+     "t": "2026-12-30T13:36:00+09:00",
+     "by": "financialpost.co.kr"
+    },
+    {
+     "title": "KCC, 은평천사원에 페인트 지원…아이들 생활공간 새 단장",
+     "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63940",
+     "t": "2026-12-30T11:32:00+09:00",
+     "by": "the-pr.co.kr"
+    }
+   ]
+  },
+  {
    "name": "난방비",
    "kind": "생활비·절약",
    "count": 3,
@@ -371,32 +365,6 @@
      "link": "https://www.fntimes.com/html/view.php?ud=202612311023345961048b718333_18",
      "t": "2026-12-31T10:28:00+09:00",
      "by": "fntimes.com"
-    }
-   ]
-  },
-  {
-   "name": "인테리어",
-   "kind": "인테리어·가구",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "이엘, 인왕산 자락 고급 인테리어 집 공개... \"고양이 밥그릇 매일 소독...",
-     "link": "https://mhnse.com/news/articleView.html?idxno=1762376",
-     "t": "2027-01-02T00:02:00+09:00",
-     "by": "mhnse.com"
-    },
-    {
-     "title": "\"현관에 택배상자 두면 돈 나간다?\"…새해 복 부르는 풍수 인테리어",
-     "link": "https://www.newsis.com/view/NISX20261230_0003929939",
-     "t": "2027-01-02T00:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "로만 인테리어 , 크리스마스 맞아 해운대 보육원 박애원에 후원·봉사활...",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065576461382248",
-     "t": "2026-12-30T10:34:00+09:00",
-     "by": "megaeconomy.co.kr"
     }
    ]
   },
@@ -461,6 +429,26 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=434045",
      "t": "2026-12-31T01:10:00+09:00",
      "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "인테리어",
+   "kind": "인테리어·가구",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "이엘, 인왕산 자락 고급 인테리어 집 공개... \"고양이 밥그릇 매일 소독...",
+     "link": "https://mhnse.com/news/articleView.html?idxno=1762376",
+     "t": "2027-01-02T00:02:00+09:00",
+     "by": "mhnse.com"
+    },
+    {
+     "title": "\"현관에 택배상자 두면 돈 나간다?\"…새해 복 부르는 풍수 인테리어",
+     "link": "https://www.newsis.com/view/NISX20261230_0003929939",
+     "t": "2027-01-02T00:00:00+09:00",
+     "by": "newsis.com"
     }
    ]
   },
@@ -622,6 +610,20 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=434045",
      "t": "2026-12-31T01:10:00+09:00",
      "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "트리",
+   "kind": "인테리어·가구",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "트리 치울 때 '휴지심'을 이용해보세요…살림이 한결 편해지는 고수들의...",
+     "link": "https://www.wikitree.co.kr/articles/1187753",
+     "t": "2027-01-02T10:12:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },

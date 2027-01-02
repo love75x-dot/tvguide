@@ -1,10 +1,22 @@
 {
- "updated": "2027-01-02T10:08:54.905368+09:00",
+ "updated": "2027-01-02T10:55:37.209438+09:00",
  "car": [
   {
    "name": "인상",
-   "count": 56,
+   "count": 58,
    "items": [
+    {
+     "title": "새해부터 이슈 몰고 다니는 테슬라…로봇 축구·차값 인상·FSD까지",
+     "link": "https://www.sidae.com/article/2027010210142658416",
+     "t": "2027-01-02T10:37:00+09:00",
+     "by": "sidae.com"
+    },
+    {
+     "title": "테슬라 국내 가격 인상 최대 170만원…세제 혜택 축소까지 구매 부담은...",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316358",
+     "t": "2027-01-02T10:30:00+09:00",
+     "by": "topstarnews.net"
+    },
     {
      "title": "테슬라, 새해 첫날 전기차 가격 인상…최대 170만 원 올라",
      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128213",
@@ -22,24 +34,12 @@
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=891253",
      "t": "2027-01-02T08:36:00+09:00",
      "by": "gokorea.kr"
-    },
-    {
-     "title": "트럼프 대통령, 캐나다산 자동차 관세 35%로 인상 지시...무역 갈등 고조",
-     "link": "https://www.voakorea.com/a/8242817.html",
-     "t": "2027-01-02T06:09:00+09:00",
-     "by": "voakorea.com"
-    },
-    {
-     "title": "테슬라 모델3·모델Y 4개 트림 최대 170만원 인상…보급형은 동결",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798846",
-     "t": "2027-01-02T01:14:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   },
   {
    "name": "트럼프",
-   "count": 53,
+   "count": 52,
    "items": [
     {
      "title": "트럼프, 미국에 車공장 신·증설 기업 '10% 우대관세'",
@@ -75,8 +75,14 @@
   },
   {
    "name": "새해",
-   "count": 49,
+   "count": 50,
    "items": [
+    {
+     "title": "새해부터 이슈 몰고 다니는 테슬라…로봇 축구·차값 인상·FSD까지",
+     "link": "https://www.sidae.com/article/2027010210142658416",
+     "t": "2027-01-02T10:37:00+09:00",
+     "by": "sidae.com"
+    },
     {
      "title": "테슬라, 새해 첫날 전기차 가격 인상…최대 170만 원 올라",
      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128213",
@@ -100,12 +106,6 @@
      "link": "https://biz.chosun.com/policy/policy_sub/2027/01/02/KN344WSXJJEZRGS6F4G7VIBBCA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
      "t": "2027-01-02T06:01:00+09:00",
      "by": "biz.chosun.com"
-    },
-    {
-     "title": "'1만피' 꿈에서 깬 증권가…새해 코스피 반등의 조건은",
-     "link": "https://www.nocutnews.co.kr/news/6629853?utm_source=naver&utm_medium=article&utm_campaign=20270102050101",
-     "t": "2027-01-02T05:02:00+09:00",
-     "by": "nocutnews.co.kr"
     }
    ]
   },
@@ -113,6 +113,12 @@
    "name": "수출",
    "count": 39,
    "items": [
+    {
+     "title": "中 저가 수출에...국내 기업 반덤핑 조사 신청 15건 '역대 최대'",
+     "link": "https://www.newspost.kr/news/articleView.html?idxno=229022",
+     "t": "2027-01-02T10:32:00+09:00",
+     "by": "newspost.kr"
+    },
     {
      "title": "'효자' 반도체가 밀어올린 수출 1조2천억 달러…새해 전망은?",
      "link": "https://www.jasm.co.kr/news/view/329723/?sc=Naver",
@@ -136,12 +142,6 @@
      "link": "https://biz.chosun.com/policy/policy_sub/2027/01/02/KN344WSXJJEZRGS6F4G7VIBBCA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
      "t": "2027-01-02T06:01:00+09:00",
      "by": "biz.chosun.com"
-    },
-    {
-     "title": "관세 이어 통관 문턱 높인 멕시코…한국의 북미 수출 새 변수",
-     "link": "https://www.g-enews.com/view.php?ud=202701012058036064fda4f5ab74_1",
-     "t": "2027-01-02T05:00:00+09:00",
-     "by": "g-enews.com"
     }
    ]
   },
@@ -221,7 +221,7 @@
  "moto": [
   {
    "name": "오토바 사고",
-   "count": 14,
+   "count": 8,
    "items": [
     {
      "title": "헬멧 안 쓰고 달리다 중앙 연석에 '쾅'… 오토바이 사고에 10대 2명 참변",

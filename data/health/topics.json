@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:08:54.905368+09:00",
+ "updated": "2027-01-02T10:55:37.209438+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -85,9 +85,49 @@
    ]
   },
   {
+   "name": "수면",
+   "kind": "운동·생활",
+   "count": 13,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "스마트워치 수면 측정 정확할까? 애플워치 등 8종 비교해보니",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72212",
+     "t": "2026-12-31T22:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "“잠 잘 못 자는 사람, 근력 운동 해라” 수면 전문의 추천 동작 3가지",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801778.html",
+     "t": "2026-12-31T18:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "올썸, 잠옷 소재와 침실 온도에 따른 수면 연구 결과 소개",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=891168",
+     "t": "2026-12-31T17:50:00+09:00",
+     "by": "gokorea.kr"
+    },
+    {
+     "title": "대원헬스, 수면 건기식 제품군 확대…올리브영서 소비자 접점 강화",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065601894534947",
+     "t": "2026-12-31T17:34:00+09:00",
+     "by": "megaeconomy.co.kr"
+    },
+    {
+     "title": "대원제약, 수면 건기식 ‘꿀잠젤리’ 출시…올리브영 단독 기획세트",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=03119286645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-31T15:20:00+09:00",
+     "by": "edaily.co.kr"
+    }
+   ]
+  },
+  {
    "name": "콜레스테롤",
    "kind": "질환·증상",
-   "count": 14,
+   "count": 13,
    "angles": [
     "먹는 법",
     "부작용"
@@ -128,7 +168,7 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 13,
+   "count": 12,
    "angles": [
     "먹는 법"
    ],
@@ -162,46 +202,6 @@
      "link": "https://www.yna.co.kr/view/AKR20261230128400009?input=1195m",
      "t": "2027-01-01T01:00:00+09:00",
      "by": "yna.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "수면",
-   "kind": "운동·생활",
-   "count": 13,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "스마트워치 수면 측정 정확할까? 애플워치 등 8종 비교해보니",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72212",
-     "t": "2026-12-31T22:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "“잠 잘 못 자는 사람, 근력 운동 해라” 수면 전문의 추천 동작 3가지",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801778.html",
-     "t": "2026-12-31T18:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "올썸, 잠옷 소재와 침실 온도에 따른 수면 연구 결과 소개",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=891168",
-     "t": "2026-12-31T17:50:00+09:00",
-     "by": "gokorea.kr"
-    },
-    {
-     "title": "대원헬스, 수면 건기식 제품군 확대…올리브영서 소비자 접점 강화",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065601894534947",
-     "t": "2026-12-31T17:34:00+09:00",
-     "by": "megaeconomy.co.kr"
-    },
-    {
-     "title": "대원제약, 수면 건기식 ‘꿀잠젤리’ 출시…올리브영 단독 기획세트",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=03119286645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-31T15:20:00+09:00",
-     "by": "edaily.co.kr"
     }
    ]
   },
@@ -287,46 +287,6 @@
    ]
   },
   {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "전이성 대장암 신약에 건보 적용…‘약값 걱정’ 2000명, 한시름 놨다",
-     "link": "https://www.khan.co.kr/article/202612312015015",
-     "t": "2026-12-31T20:15:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "“암 최악 조합 매일 먹었다”…그 한의사가 놓친 대장암 신호",
-     "link": "https://www.joongang.co.kr/article/25492479",
-     "t": "2026-12-31T16:06:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "새해부터 전이성 대장암 3차 치료제도 건보 적용···희귀질환 77개 본...",
-     "link": "https://www.khan.co.kr/article/202612311556001",
-     "t": "2026-12-31T15:56:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "“비싼 약값에 치료 포기했는데”···새해부터 전이성 대장암 3차 치료...",
-     "link": "https://www.khan.co.kr/article/202612311556001",
-     "t": "2026-12-31T15:56:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "\"우리 집안 암, 우연일까 유전일까\"...난소암, 대장암 확인해야 [헬스체...",
-     "link": "https://www.fnnews.com/news/202612311105507920",
-     "t": "2026-12-31T11:18:00+09:00",
-     "by": "fnnews.com"
-    }
-   ]
-  },
-  {
    "name": "고혈압",
    "kind": "질환·증상",
    "count": 7,
@@ -368,40 +328,42 @@
    ]
   },
   {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 6,
-   "angles": [],
+   "name": "대장암",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "부작용"
+   ],
    "items": [
     {
-     "title": "유산균은 입안서 톡톡, 홍삼은 짜 먹고…아이들 입맛 잡기 경쟁",
-     "link": "https://www.segye.com/newsView/20270102500623?OutUrl=naver",
-     "t": "2027-01-02T06:02:00+09:00",
-     "by": "segye.com"
+     "title": "전이성 대장암 신약에 건보 적용…‘약값 걱정’ 2000명, 한시름 놨다",
+     "link": "https://www.khan.co.kr/article/202612312015015",
+     "t": "2026-12-31T20:15:00+09:00",
+     "by": "khan.co.kr"
     },
     {
-     "title": "퍼플랩스헬스케어, 초록우산에 2200만원 상당 유산균 기부",
-     "link": "https://www.fnnews.com/news/202612310932109803",
-     "t": "2026-12-31T09:40:00+09:00",
+     "title": "“암 최악 조합 매일 먹었다”…그 한의사가 놓친 대장암 신호",
+     "link": "https://www.joongang.co.kr/article/25492479",
+     "t": "2026-12-31T16:06:00+09:00",
+     "by": "joongang.co.kr"
+    },
+    {
+     "title": "새해부터 전이성 대장암 3차 치료제도 건보 적용···희귀질환 77개 본...",
+     "link": "https://www.khan.co.kr/article/202612311556001",
+     "t": "2026-12-31T15:56:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "“비싼 약값에 치료 포기했는데”···새해부터 전이성 대장암 3차 치료...",
+     "link": "https://www.khan.co.kr/article/202612311556001",
+     "t": "2026-12-31T15:56:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "\"우리 집안 암, 우연일까 유전일까\"...난소암, 대장암 확인해야 [헬스체...",
+     "link": "https://www.fnnews.com/news/202612311105507920",
+     "t": "2026-12-31T11:18:00+09:00",
      "by": "fnnews.com"
-    },
-    {
-     "title": "hy, 특허 유산균 HY7714가 화장품 원료로…'아이오셀'에 피부 건강 의 비...",
-     "link": "https://www.hankyung.com/article/2026123003961",
-     "t": "2026-12-30T16:44:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "퓨어바이탈랩, 초록우산에 1000만 원 상당 유산균 후원",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026123014461278065",
-     "t": "2026-12-30T14:52:00+09:00",
-     "by": "busan.com"
-    },
-    {
-     "title": "아기 유산균 브랜드 포베라, 한국유통대상 온라인 부문 수상",
-     "link": "https://www.livesnews.com/news/article.html?no=67624",
-     "t": "2026-12-30T11:56:00+09:00",
-     "by": "livesnews.com"
     }
    ]
   },
@@ -446,44 +408,40 @@
    ]
   },
   {
-   "name": "치매",
-   "kind": "질환·증상",
+   "name": "유산균",
+   "kind": "영양제",
    "count": 5,
-   "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은"
-   ],
+   "angles": [],
    "items": [
     {
-     "title": "비타민 부족하면 치매로 오해할 수 있다니⋯대체 무슨 일?",
-     "link": "https://kormedi.com/?p=2934988",
-     "t": "2027-01-01T18:02:00+09:00",
-     "by": "kormedi.com"
+     "title": "유산균은 입안서 톡톡, 홍삼은 짜 먹고…아이들 입맛 잡기 경쟁",
+     "link": "https://www.segye.com/newsView/20270102500623?OutUrl=naver",
+     "t": "2027-01-02T06:02:00+09:00",
+     "by": "segye.com"
     },
     {
-     "title": "새해 건강 목록에 ‘청력검사’를 넣어야 하는 이유… 난청과 치매의 연...",
-     "link": "https://www.kukinews.com/article/view/kuk202612310172?mtm_campaign=naver",
-     "t": "2027-01-01T06:02:00+09:00",
-     "by": "kukinews.com"
+     "title": "퍼플랩스헬스케어, 초록우산에 2200만원 상당 유산균 기부",
+     "link": "https://www.fnnews.com/news/202612310932109803",
+     "t": "2026-12-31T09:40:00+09:00",
+     "by": "fnnews.com"
     },
     {
-     "title": "하루 3800보 걷는 사람…치매 위험 25% 낮았다",
-     "link": "https://kormedi.com/?p=2933805",
-     "t": "2026-12-31T16:01:00+09:00",
-     "by": "kormedi.com"
+     "title": "hy, 특허 유산균 HY7714가 화장품 원료로…'아이오셀'에 피부 건강 의 비...",
+     "link": "https://www.hankyung.com/article/2026123003961",
+     "t": "2026-12-30T16:44:00+09:00",
+     "by": "hankyung.com"
     },
     {
-     "title": "\"'이곳'에선 스마트폰 보지 마라\"…뇌과학자가 꼽은 의외의 치매 예방법...",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916440&plink=ORI&cooper=NAVER",
-     "t": "2026-12-31T09:00:00+09:00",
-     "by": "sbs.co.kr"
+     "title": "퓨어바이탈랩, 초록우산에 1000만 원 상당 유산균 후원",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026123014461278065",
+     "t": "2026-12-30T14:52:00+09:00",
+     "by": "busan.com"
     },
     {
-     "title": "‘이 병’ 겪으면 1년 뒤 치매 위험 2배 훌쩍… 서울대병원 교수가 짚은...",
-     "link": "https://kormedi.com/?p=2933459",
-     "t": "2026-12-30T10:14:00+09:00",
-     "by": "kormedi.com"
+     "title": "아기 유산균 브랜드 포베라, 한국유통대상 온라인 부문 수상",
+     "link": "https://www.livesnews.com/news/article.html?no=67624",
+     "t": "2026-12-30T11:56:00+09:00",
+     "by": "livesnews.com"
     }
    ]
   },
@@ -522,28 +480,38 @@
    ]
   },
   {
-   "name": "칼슘",
-   "kind": "영양제",
-   "count": 3,
-   "angles": [],
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "부작용",
+    "먹는 법",
+    "에 좋은"
+   ],
    "items": [
     {
-     "title": "뼈 건강에 칼슘만 챙겼다면?... 놓치지 말아야 할 '이 영양소'",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72112",
-     "t": "2027-01-01T09:00:00+09:00",
-     "by": "hidoc.co.kr"
+     "title": "비타민 부족하면 치매로 오해할 수 있다니⋯대체 무슨 일?",
+     "link": "https://kormedi.com/?p=2934988",
+     "t": "2027-01-01T18:02:00+09:00",
+     "by": "kormedi.com"
     },
     {
-     "title": "교원 빨간펜, 단백질·칼슘·프로바이오틱스 담은 건기식 선보여",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612301406205066204ead0791_12",
-     "t": "2026-12-30T14:08:00+09:00",
-     "by": "lawissue.co.kr"
+     "title": "새해 건강 목록에 ‘청력검사’를 넣어야 하는 이유… 난청과 치매의 연...",
+     "link": "https://www.kukinews.com/article/view/kuk202612310172?mtm_campaign=naver",
+     "t": "2027-01-01T06:02:00+09:00",
+     "by": "kukinews.com"
     },
     {
-     "title": "\"단백질·칼슘·유산균을 한 포에\" 교원빨간펜, 건기식 '에브리채움' 출...",
-     "link": "https://www.catchnews.kr/news/articleView.html?idxno=132225",
-     "t": "2026-12-30T10:38:00+09:00",
-     "by": "catchnews.kr"
+     "title": "하루 3800보 걷는 사람…치매 위험 25% 낮았다",
+     "link": "https://kormedi.com/?p=2933805",
+     "t": "2026-12-31T16:01:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "\"'이곳'에선 스마트폰 보지 마라\"…뇌과학자가 꼽은 의외의 치매 예방법...",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916440&plink=ORI&cooper=NAVER",
+     "t": "2026-12-31T09:00:00+09:00",
+     "by": "sbs.co.kr"
     }
    ]
   },
@@ -755,6 +723,26 @@
      "link": "https://www.medipana.com/news/articleView.html?idxno=425545",
      "t": "2026-12-31T09:10:00+09:00",
      "by": "medipana.com"
+    }
+   ]
+  },
+  {
+   "name": "칼슘",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "뼈 건강에 칼슘만 챙겼다면?... 놓치지 말아야 할 '이 영양소'",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72112",
+     "t": "2027-01-01T09:00:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "교원 빨간펜, 단백질·칼슘·프로바이오틱스 담은 건기식 선보여",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612301406205066204ead0791_12",
+     "t": "2026-12-30T14:08:00+09:00",
+     "by": "lawissue.co.kr"
     }
    ]
   },

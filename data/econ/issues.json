@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T19:08:45.620627+09:00",
+ "updated": "2027-01-02T20:10:47.607378+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
@@ -101,9 +101,21 @@
   },
   {
    "name": "정책브리핑",
-   "count": 1,
+   "count": 3,
    "pinned": true,
    "items": [
+    {
+     "title": "중동상황 관련 관계기관 합동 긴급 경제상황점검회의 개최",
+     "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796309&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-02&endDate=2027-01-02&srchWord=&period=",
+     "t": "2027-01-02T09:00:00+09:00",
+     "by": "정책브리핑"
+    },
+    {
+     "title": "임웅순 외교부장관, 중동 지역 재외국민 안전 긴급 점검",
+     "link": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796308&pageIndex=1&repCodeType=&repCode=&startDate=2026-01-02&endDate=2027-01-02&srchWord=&period=",
+     "t": "2027-01-02T09:00:00+09:00",
+     "by": "정책브리핑"
+    },
     {
      "title": "이 대통령 \"함께 도약하는 K-성장 시대로…이제 민생 역전의 시간\"",
      "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148979163&call_from=naver_news",
@@ -114,7 +126,7 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 22,
+   "count": 21,
    "pinned": true,
    "items": [
     {
@@ -160,17 +172,23 @@
      "by": "news1.kr"
     },
     {
-     "title": "\"노후는 69.8세부터\"…최소 생활비 월 144만원인데 국민연금 평균은 70만...",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=101384",
-     "t": "2027-01-02T14:10:00+09:00",
-     "by": "eroun.net"
+     "title": "\"새해 첫 월급 부터 줄어든다\"… 월급 300만원 직장인, 국민연금 얼마 더...",
+     "link": "https://www.fnnews.com/news/202701020935427218",
+     "t": "2027-01-02T14:01:00+09:00",
+     "by": "fnnews.com"
     }
    ]
   },
   {
    "name": "새해",
-   "count": 46,
+   "count": 42,
    "items": [
+    {
+     "title": "외국인 '232조' 매도 폭탄 버티다 무너진 코스피 …새해 증시 버팀목 될...",
+     "link": "https://www.etnews.com/20270102000041",
+     "t": "2027-01-02T19:41:00+09:00",
+     "by": "etnews.com"
+    },
     {
      "title": "[사람과 세상] 천태종 새해 핵심 종책은?…천태종 총무부원장 월도스님...",
      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128205",
@@ -194,12 +212,6 @@
      "link": "https://www.newspim.com/news/view/20270101000209",
      "t": "2027-01-02T17:05:00+09:00",
      "by": "newspim.com"
-    },
-    {
-     "title": "돈은 더 벌었는데 주담대 한도가…연봉·성과금 1억에도 대출 깎는 새해...",
-     "link": "https://www.etnews.com/20270102000030",
-     "t": "2027-01-02T16:51:00+09:00",
-     "by": "etnews.com"
     }
    ]
   },
@@ -207,6 +219,12 @@
    "name": "이란 공습",
    "count": 21,
    "items": [
+    {
+     "title": "美 이란 공습 재개에 국제유가 급등⋯정부, 휘발유 최고가격제 재도입 ...",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603319",
+     "t": "2027-01-02T19:36:00+09:00",
+     "by": "autodaily.co.kr"
+    },
     {
      "title": "미국·이스라엘 이란 공습 재개…국제유가 1월 4일 개장 분수령",
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640741",
@@ -230,12 +248,6 @@
      "link": "https://www.pennmike.com/news/articleView.html?idxno=135840",
      "t": "2027-01-02T15:16:00+09:00",
      "by": "pennmike.com"
-    },
-    {
-     "title": "이틀 새 18% 폭락 악몽 또 오나...이란 공습에 떨고 있는 개미들",
-     "link": "https://www.jibs.co.kr/news/articles/articlesDetail/69414?feed=na",
-     "t": "2027-01-02T15:11:00+09:00",
-     "by": "jibs.co.kr"
     }
    ]
   },
@@ -276,9 +288,15 @@
    ]
   },
   {
-   "name": "휘발유",
-   "count": 13,
+   "name": "휘발유 최고가격제",
+   "count": 7,
    "items": [
+    {
+     "title": "美 이란 공습 재개에 국제유가 급등⋯정부, 휘발유 최고가격제 재도입 ...",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603319",
+     "t": "2027-01-02T19:36:00+09:00",
+     "by": "autodaily.co.kr"
+    },
     {
      "title": "이란전 재개에 정부 비상…휘발유 최고가격제 부활 검토",
      "link": "http://www.4th.kr/news/articleView.html?idxno=2125378",
@@ -298,52 +316,10 @@
      "by": "mediapen.com"
     },
     {
-     "title": "[박준규의 이슈언박싱] 휘발유 가격 족쇄 풀자마자 이란 공습…새해 기...",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=135840",
-     "t": "2027-01-02T15:16:00+09:00",
-     "by": "pennmike.com"
-    },
-    {
      "title": "휘발유 최고가격제 풀자마자 이란 공습…정부 ‘출구전략’ 시험대",
      "link": "https://www.sedaily.com/article/20133509?ref=naver",
      "t": "2027-01-02T14:26:00+09:00",
      "by": "sedaily.com"
-    }
-   ]
-  },
-  {
-   "name": "코스피",
-   "count": 13,
-   "items": [
-    {
-     "title": "\" 코스피 아직 바닥 아냐…가을 무렵 주식 비중 50% 이상으로\"",
-     "link": "https://www.newsis.com/view/NISX20270102_0003932684",
-     "t": "2027-01-02T18:37:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "코스피 떨어질 때 16%나 올랐는데 아직도 싸다?…증권가가 주목한 '이 업...",
-     "link": "https://view.asiae.co.kr/article/2026123013223152102",
-     "t": "2027-01-02T17:29:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "새해 벽두부터 중동발 악재…비트코인 급락, 4일 개장 코스피 초긴장",
-     "link": "https://www.kbmaeil.com/article/20270102500106",
-     "t": "2027-01-02T14:50:00+09:00",
-     "by": "kbmaeil.com"
-    },
-    {
-     "title": "새해 벽두부터 이란發 악재…코스피 5000선 지킬까",
-     "link": "https://www.joongang.co.kr/article/25492829",
-     "t": "2027-01-02T13:57:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "이란 공습에 이틀 새 18% 폭락했던 코스피…지난해 악몽 되풀이?",
-     "link": "https://www.newspim.com/news/view/20270102000080",
-     "t": "2027-01-02T13:35:00+09:00",
-     "by": "newspim.com"
     }
    ]
   },
@@ -380,6 +356,42 @@
      "link": "https://www.pharmnews.com/news/articleView.html?idxno=309416",
      "t": "2027-01-02T13:48:00+09:00",
      "by": "pharmnews.com"
+    }
+   ]
+  },
+  {
+   "name": "금리",
+   "count": 12,
+   "items": [
+    {
+     "title": "[ 금리 ·물가 예측] 연준 금리 상단 5% 도달 확률 하루 새 20%p 올라 57%",
+     "link": "http://coinreaders.com/282642",
+     "t": "2027-01-02T19:32:00+09:00",
+     "by": "coinreaders.com"
+    },
+    {
+     "title": "\"4~5%대 중 금리 시대 온다\"…빚투도 '100% 현금 보유'도 경계",
+     "link": "https://www.newsis.com/view/NISX20270102_0003932683",
+     "t": "2027-01-02T19:31:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "올해 서울 집값 '상저하고' 무게...세금·금리 주목해야",
+     "link": "https://www.ytn.co.kr/_ln/0102_202701021724276139",
+     "t": "2027-01-02T17:24:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "올해 서울 집값 '상저하고'...세금· 금리 가 변수",
+     "link": "https://www.ytn.co.kr/_ln/0102_202701021519432376",
+     "t": "2027-01-02T15:19:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "[주末머니]\"국고채 금리 하락, 과도해…3년물 3.60%대 매수\"",
+     "link": "https://view.asiae.co.kr/article/2026123014202962058",
+     "t": "2027-01-02T15:12:00+09:00",
+     "by": "view.asiae.co.kr"
     }
    ]
   }

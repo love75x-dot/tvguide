@@ -102,7 +102,7 @@
     }
    ],
    "first": "00:08",
-   "last": "19:08",
+   "last": "20:10",
    "best": 1,
    "hours": [
     "00:08",
@@ -126,15 +126,16 @@
     "16:08",
     "17:08",
     "17:59",
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 25,
-    "nate_int": 25
+    "nate_pop": 23,
+    "nate_int": 26
    },
    "count": 13,
    "inrank": true
@@ -388,7 +389,7 @@
     }
    ],
    "first": "00:08",
-   "last": "19:08",
+   "last": "20:10",
    "best": 6,
    "hours": [
     "00:08",
@@ -410,14 +411,15 @@
     "16:08",
     "17:08",
     "17:59",
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 45
+    "nate_int": 44
    },
    "count": 2,
    "inrank": true
@@ -886,7 +888,7 @@
     }
    ],
    "first": "00:08",
-   "last": "19:08",
+   "last": "20:10",
    "best": 17,
    "hours": [
     "00:08",
@@ -903,14 +905,15 @@
     "10:08",
     "11:08",
     "12:10",
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 48
+    "nate_int": 50
    },
    "count": 2,
    "inrank": true
@@ -1011,11 +1014,13 @@
    "title": "'연탄 피부' 황정음, 리프팅 시술로 되살아난 미모 근황…\"옛날엔 많이 예...",
    "titles": [
     "'연탄 피부' 황정음, 리프팅 시술로 되살아난 미모 근황…\"옛날엔 많이 예...",
-    "황정음, 성형 후회하더니 또 시술?→확 달라진 얼굴 \"웃을 때 어색해\" [M..."
+    "황정음, 성형 후회하더니 또 시술?→확 달라진 얼굴 \"웃을 때 어색해\" [M...",
+    "'정석원♥' 백지영, 코 구축 왔다…결국 성형 수술 \"딸이 얼굴 무서워지냐..."
    ],
    "links": [
     "https://news.nate.com/view/20270101n12155",
-    "https://news.nate.com/view/20270102n06357"
+    "https://news.nate.com/view/20270102n06357",
+    "https://news.nate.com/view/20270102n09202"
    ],
    "articles": [
     {
@@ -1027,11 +1032,16 @@
      "title": "황정음, 성형 후회하더니 또 시술?→확 달라진 얼굴 \"웃을 때 어색해\" [M...",
      "link": "https://news.nate.com/view/20270102n06357",
      "media": "MHN스포츠"
+    },
+    {
+     "title": "'정석원♥' 백지영, 코 구축 왔다…결국 성형 수술 \"딸이 얼굴 무서워지냐...",
+     "link": "https://news.nate.com/view/20270102n09202",
+     "media": "OSEN"
     }
    ],
    "first": "00:08",
-   "last": "19:08",
-   "best": 22,
+   "last": "20:10",
+   "best": 10,
    "hours": [
     "00:08",
     "01:10",
@@ -1041,16 +1051,18 @@
     "06:08",
     "17:08",
     "17:59",
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 32
+    "nate_pop": 10,
+    "nate_int": 11
    },
-   "count": 2,
+   "count": 3,
    "inrank": true
   },
   {
@@ -1189,7 +1201,7 @@
     }
    ],
    "first": "00:08",
-   "last": "19:08",
+   "last": "20:10",
    "best": 2,
    "hours": [
     "00:08",
@@ -1213,15 +1225,16 @@
     "16:08",
     "17:08",
     "17:59",
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 12
+    "nate_pop": 27,
+    "nate_int": 17
    },
    "count": 3,
    "inrank": true
@@ -1956,7 +1969,7 @@
     }
    ],
    "first": "00:08",
-   "last": "19:08",
+   "last": "20:10",
    "best": 1,
    "hours": [
     "00:08",
@@ -1979,7 +1992,8 @@
     "16:08",
     "17:08",
     "17:59",
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_int",
@@ -2016,7 +2030,7 @@
     }
    ],
    "first": "00:08",
-   "last": "19:08",
+   "last": "20:10",
    "best": 5,
    "hours": [
     "00:08",
@@ -2029,15 +2043,16 @@
     "16:08",
     "17:08",
     "17:59",
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 8,
-    "nate_int": 10
+    "nate_pop": 13,
+    "nate_int": 16
    },
    "count": 2,
    "inrank": true
@@ -2374,7 +2389,7 @@
     }
    ],
    "first": "08:10",
-   "last": "19:08",
+   "last": "20:10",
    "best": 1,
    "hours": [
     "08:10",
@@ -2389,7 +2404,8 @@
     "16:08",
     "17:08",
     "17:59",
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_pop",
@@ -2432,7 +2448,7 @@
     }
    ],
    "first": "08:10",
-   "last": "19:08",
+   "last": "20:10",
    "best": 3,
    "hours": [
     "08:10",
@@ -2447,14 +2463,15 @@
     "16:08",
     "17:08",
     "17:59",
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 40
+    "nate_int": 49
    },
    "count": 3,
    "inrank": true
@@ -2517,7 +2534,7 @@
     }
    ],
    "first": "08:10",
-   "last": "19:08",
+   "last": "20:10",
    "best": 5,
    "hours": [
     "08:10",
@@ -2532,14 +2549,15 @@
     "16:08",
     "17:08",
     "17:59",
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 29
+    "nate_int": 30
    },
    "count": 1,
    "inrank": true
@@ -2552,14 +2570,16 @@
     "MC몽, 오늘(2일) 결혼하는 거 맞죠?…파혼설에 해킹 주장까지 [MD이슈]",
     "MC몽, 돌연 '파혼설'에 해킹 주장…오늘(2일) 결혼[스타이슈]",
     "\"결국 1월 2일 결혼 취소?\" MC몽, 해킹 주장하더니…실제 결혼 '감감무소...",
-    "[단독] MC몽, 미모의 신부와 감격의 백년가약…마이크 든 결혼식 포착..."
+    "[단독] MC몽, 미모의 신부와 감격의 백년가약…마이크 든 결혼식 포착...",
+    "MC몽, 호텔 결혼식 현장 공개…파혼 루머 씻고 47세 새신랑으로 [Oh!쎈 ..."
    ],
    "links": [
     "https://news.nate.com/view/20270102n01092",
     "https://news.nate.com/view/20270102n01304",
     "https://news.nate.com/view/20270102n01053",
     "https://news.nate.com/view/20270102n06958",
-    "https://news.nate.com/view/20270102n08305"
+    "https://news.nate.com/view/20270102n08305",
+    "https://news.nate.com/view/20270102n08823"
    ],
    "articles": [
     {
@@ -2586,10 +2606,15 @@
      "title": "[단독] MC몽, 미모의 신부와 감격의 백년가약…마이크 든 결혼식 포착...",
      "link": "https://news.nate.com/view/20270102n08305",
      "media": "일간스포츠"
+    },
+    {
+     "title": "MC몽, 호텔 결혼식 현장 공개…파혼 루머 씻고 47세 새신랑으로 [Oh!쎈 ...",
+     "link": "https://news.nate.com/view/20270102n08823",
+     "media": "OSEN"
     }
    ],
    "first": "08:10",
-   "last": "19:08",
+   "last": "20:10",
    "best": 2,
    "hours": [
     "08:10",
@@ -2604,17 +2629,18 @@
     "16:08",
     "17:08",
     "17:59",
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 2,
-    "nate_int": 3
+    "nate_pop": 5,
+    "nate_int": 4
    },
-   "count": 5,
+   "count": 6,
    "inrank": true
   },
   {
@@ -2641,7 +2667,7 @@
     }
    ],
    "first": "08:10",
-   "last": "19:08",
+   "last": "20:10",
    "best": 7,
    "hours": [
     "08:10",
@@ -2656,14 +2682,15 @@
     "16:08",
     "17:08",
     "17:59",
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 37
+    "nate_int": 40
    },
    "count": 2,
    "inrank": true
@@ -2760,7 +2787,7 @@
     }
    ],
    "first": "09:08",
-   "last": "19:08",
+   "last": "20:10",
    "best": 1,
    "hours": [
     "09:08",
@@ -2774,15 +2801,15 @@
     "16:08",
     "17:08",
     "17:59",
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 26,
-    "nate_int": 26
+    "nate_int": 28
    },
    "count": 2,
    "inrank": true
@@ -2960,7 +2987,7 @@
     }
    ],
    "first": "10:08",
-   "last": "19:08",
+   "last": "20:10",
    "best": 12,
    "hours": [
     "10:08",
@@ -2973,15 +3000,16 @@
     "16:08",
     "17:08",
     "17:59",
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 27,
-    "nate_int": 21
+    "nate_pop": 30,
+    "nate_int": 27
    },
    "count": 1,
    "inrank": true
@@ -3203,30 +3231,35 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_int": 35
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c68",
    "title": "'차량 성관계 의혹' 박나래, 실제 자동차 내부 보니…\"키 작아 발 닿을...",
    "titles": [
-    "'차량 성관계 의혹' 박나래, 실제 자동차 내부 보니…\"키 작아 발 닿을..."
+    "'차량 성관계 의혹' 박나래, 실제 자동차 내부 보니…\"키 작아 발 닿을...",
+    "\"키 작아 발 안닿아\" 박나래, 차량 성관계 의혹 새국면…녹취·내부사진 공..."
    ],
    "links": [
-    "https://news.nate.com/view/20270102n04848"
+    "https://news.nate.com/view/20270102n04848",
+    "https://news.nate.com/view/20270102n08368"
    ],
    "articles": [
     {
      "title": "'차량 성관계 의혹' 박나래, 실제 자동차 내부 보니…\"키 작아 발 닿을...",
      "link": "https://news.nate.com/view/20270102n04848",
      "media": "스포츠조선"
+    },
+    {
+     "title": "\"키 작아 발 안닿아\" 박나래, 차량 성관계 의혹 새국면…녹취·내부사진 공...",
+     "link": "https://news.nate.com/view/20270102n08368",
+     "media": "스포티비뉴스"
     }
    ],
    "first": "12:10",
-   "last": "19:08",
+   "last": "20:10",
    "best": 2,
    "hours": [
     "12:10",
@@ -3236,17 +3269,18 @@
     "16:08",
     "17:08",
     "17:59",
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 6,
-    "nate_int": 5
+    "nate_pop": 9,
+    "nate_int": 7
    },
-   "count": 1,
+   "count": 2,
    "inrank": true
   },
   {
@@ -3306,7 +3340,7 @@
     }
    ],
    "first": "12:10",
-   "last": "19:08",
+   "last": "20:10",
    "best": 7,
    "hours": [
     "12:10",
@@ -3316,15 +3350,16 @@
     "16:08",
     "17:08",
     "17:59",
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 15,
-    "nate_int": 18
+    "nate_pop": 22,
+    "nate_int": 21
    },
    "count": 2,
    "inrank": true
@@ -3346,7 +3381,7 @@
     }
    ],
    "first": "13:10",
-   "last": "19:08",
+   "last": "20:10",
    "best": 8,
    "hours": [
     "13:10",
@@ -3355,14 +3390,15 @@
     "16:08",
     "17:08",
     "17:59",
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 24,
+    "nate_pop": 19,
     "nate_int": 20
    },
    "count": 1,
@@ -3400,11 +3436,9 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 50
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c73",
@@ -3485,14 +3519,15 @@
     }
    ],
    "first": "15:10",
-   "last": "19:08",
-   "best": 11,
+   "last": "20:10",
+   "best": 10,
    "hours": [
     "15:10",
     "16:08",
     "17:08",
     "17:59",
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_pop",
@@ -3500,7 +3535,7 @@
    ],
    "now": {
     "nate_pop": 11,
-    "nate_int": 11
+    "nate_int": 10
    },
    "count": 1,
    "inrank": true
@@ -3522,22 +3557,22 @@
     }
    ],
    "first": "15:10",
-   "last": "19:08",
+   "last": "20:10",
    "best": 10,
    "hours": [
     "15:10",
     "16:08",
     "17:08",
     "17:59",
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 19,
-    "nate_int": 23
+    "nate_int": 32
    },
    "count": 1,
    "inrank": true
@@ -3591,21 +3626,22 @@
     }
    ],
    "first": "15:10",
-   "last": "19:08",
+   "last": "20:10",
    "best": 22,
    "hours": [
     "15:10",
     "16:08",
     "17:08",
     "17:59",
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 38
+    "nate_int": 36
    },
    "count": 1,
    "inrank": true
@@ -3658,21 +3694,22 @@
     }
    ],
    "first": "16:08",
-   "last": "19:08",
+   "last": "20:10",
    "best": 20,
    "hours": [
     "16:08",
     "17:08",
     "17:59",
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 24
+    "nate_pop": 29,
+    "nate_int": 34
    },
    "count": 1,
    "inrank": true
@@ -3705,11 +3742,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 43
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c82",
@@ -3728,18 +3763,19 @@
     }
    ],
    "first": "19:08",
-   "last": "19:08",
-   "best": 3,
+   "last": "20:10",
+   "best": 2,
    "hours": [
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
-    "nate_int": 4
+    "nate_pop": 2,
+    "nate_int": 3
    },
    "count": 1,
    "inrank": true
@@ -3761,17 +3797,18 @@
     }
    ],
    "first": "19:08",
-   "last": "19:08",
+   "last": "20:10",
    "best": 9,
    "hours": [
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 9,
+    "nate_pop": 12,
     "nate_int": 13
    },
    "count": 1,
@@ -3794,18 +3831,19 @@
     }
    ],
    "first": "19:08",
-   "last": "19:08",
-   "best": 20,
+   "last": "20:10",
+   "best": 15,
    "hours": [
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 30
+    "nate_pop": 15,
+    "nate_int": 18
    },
    "count": 1,
    "inrank": true
@@ -3827,18 +3865,18 @@
     }
    ],
    "first": "19:08",
-   "last": "19:08",
+   "last": "20:10",
    "best": 30,
    "hours": [
-    "19:08"
+    "19:08",
+    "20:10"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 30,
-    "nate_int": 41
+    "nate_int": 42
    },
    "count": 1,
    "inrank": true
@@ -3868,8 +3906,105 @@
    "srcs": [
     "nate_int"
    ],
+   "now": {},
+   "count": 1,
+   "inrank": false
+  },
+  {
+   "id": "c87",
+   "title": "유혜정·서용빈, '이혼 20년만' 재회…딸 '긴급 수술'→응급실 쓰리샷 ...",
+   "titles": [
+    "유혜정·서용빈, '이혼 20년만' 재회…딸 '긴급 수술'→응급실 쓰리샷 ..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20270102n08214"
+   ],
+   "articles": [
+    {
+     "title": "유혜정·서용빈, '이혼 20년만' 재회…딸 '긴급 수술'→응급실 쓰리샷 ...",
+     "link": "https://news.nate.com/view/20270102n08214",
+     "media": "OSEN"
+    }
+   ],
+   "first": "20:10",
+   "last": "20:10",
+   "best": 3,
+   "hours": [
+    "20:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
    "now": {
-    "nate_int": 44
+    "nate_pop": 3,
+    "nate_int": 6
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c88",
+   "title": "아이유, '이관개방증' 시술 효과無…\"마지막 공연 될수도, 무서웠다\" ...",
+   "titles": [
+    "아이유, '이관개방증' 시술 효과無…\"마지막 공연 될수도, 무서웠다\" ..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20270102n08906"
+   ],
+   "articles": [
+    {
+     "title": "아이유, '이관개방증' 시술 효과無…\"마지막 공연 될수도, 무서웠다\" ...",
+     "link": "https://news.nate.com/view/20270102n08906",
+     "media": "OSEN"
+    }
+   ],
+   "first": "20:10",
+   "last": "20:10",
+   "best": 4,
+   "hours": [
+    "20:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 4,
+    "nate_int": 8
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c89",
+   "title": "빅토리아, 세월은 못 속이나…中 연말 무대서 불거진 '고속 노화' 논란",
+   "titles": [
+    "빅토리아, 세월은 못 속이나…中 연말 무대서 불거진 '고속 노화' 논란"
+   ],
+   "links": [
+    "https://news.nate.com/view/20270102n08207"
+   ],
+   "articles": [
+    {
+     "title": "빅토리아, 세월은 못 속이나…中 연말 무대서 불거진 '고속 노화' 논란",
+     "link": "https://news.nate.com/view/20270102n08207",
+     "media": "MK스포츠"
+    }
+   ],
+   "first": "20:10",
+   "last": "20:10",
+   "best": 6,
+   "hours": [
+    "20:10"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 6,
+    "nate_int": 9
    },
    "count": 1,
    "inrank": true
@@ -4051,9 +4186,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "20:10",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2027-01-02T19:08:42.133084+09:00",
+ "updated": "2027-01-02T20:10:43.619844+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

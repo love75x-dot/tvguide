@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T19:08:45.620627+09:00",
+ "updated": "2027-01-02T20:10:47.607378+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -84,10 +84,8 @@
   {
    "name": "수면",
    "kind": "운동·생활",
-   "count": 13,
-   "angles": [
-    "먹는 법"
-   ],
+   "count": 12,
+   "angles": [],
    "items": [
     {
      "title": "스마트워치 수면 측정 정확할까? 애플워치 등 8종 비교해보니",
@@ -244,10 +242,9 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 6,
    "angles": [
-    "부작용",
-    "먹는 법"
+    "부작용"
    ],
    "items": [
     {
@@ -353,34 +350,6 @@
    ]
   },
   {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "“왜 내가? 평생 술-담배 멀리했는데”…중년 여성의 고혈압, 남성보다...",
-     "link": "https://kormedi.com/?p=2934340",
-     "t": "2026-12-31T14:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "\"혈압 재려 팔 조일 필요 없다?\"... 스마트워치로 고혈압 환자 찾아낸다",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72183",
-     "t": "2026-12-31T13:02:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
-     "link": "https://www.wikitree.co.kr/articles/1187811",
-     "t": "2026-12-30T19:36:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
    "name": "우울증",
    "kind": "질환·증상",
    "count": 3,
@@ -461,6 +430,26 @@
      "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=334814",
      "t": "2026-12-31T10:38:00+09:00",
      "by": "yakup.com"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "“왜 내가? 평생 술-담배 멀리했는데”…중년 여성의 고혈압, 남성보다...",
+     "link": "https://kormedi.com/?p=2934340",
+     "t": "2026-12-31T14:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "\"혈압 재려 팔 조일 필요 없다?\"... 스마트워치로 고혈압 환자 찾아낸다",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72183",
+     "t": "2026-12-31T13:02:00+09:00",
+     "by": "hidoc.co.kr"
     }
    ]
   },

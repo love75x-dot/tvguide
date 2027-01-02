@@ -1,23 +1,28 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-02 19:08 (한국 시간)
+갱신: 2027-01-02 20:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 19건) · 많이 다룬 방향: 부작용
 - **독감** (질환·증상, 기사 15건) · 많이 다룬 방향: 효능
-- **수면** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법
+- **수면** (운동·생활, 기사 12건)
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법
 - **대장암** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
 - **다이어트** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능
-- **당뇨** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법
+- **당뇨** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **견과류** (식품·제철, 기사 3건) · 많이 다룬 방향: 에 좋은
-- **고혈압** (질환·증상, 기사 3건) · 많이 다룬 방향: 먹는 법
 - **우울증** (질환·증상, 기사 3건) · 많이 다룬 방향: 효능
 - **유방암** (질환·증상, 기사 3건) · 많이 다룬 방향: 효능
 - **혈압** (질환·증상, 기사 3건) · 많이 다룬 방향: 먹는 법
+- **고혈압** (질환·증상, 기사 2건)
 - **골다공증** (질환·증상, 기사 2건) · 많이 다룬 방향: 에 좋은
 - **관절염** (질환·증상, 기사 2건)
 
 ## 최근 24시간 건강 소식
+- 새해 첫날 강추위에 한랭 질환 자 53명… 산에서만 42명 발생 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3463103
+- 어제(1일) 하루에만 환자 53명 나왔다… 올겨울 최다 기록한 '이 질환 ' (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188464
+- "물 대신 가당음료?"… 신장결석 위험 높인다 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72137
+- 교원 빨간펜, 건강기능식품 ‘에브리 채움’ 출시 (naeil.com) https://www.naeil.com/news/read/614360?ref=naver
+- 서울시립대, 인공지능 독성예측 기술 국제 공동연구 (naeil.com) https://www.naeil.com/news/read/614318?ref=naver
 - 아침에 감자, 고구마 번갈아 먹었더니... 혈당, 체중에 어떤 변화가? (kormedi.com) https://kormedi.com/?p=2935155
 - 인천시, 한파특보 속 비상 대응…한랭 질환 자 10명 발생 (newsis.com) https://www.newsis.com/view/NISX20270102_0003932776
 - 건강한 식단 정보 활용하세요 (ikoreanspirit.com) http://www.ikoreanspirit.com/news/articleView.html?idxno=89026
@@ -43,8 +48,3 @@
 - 학습지 넘어 가족 건강 까지…교원 빨간펜의 변신 (newsis.com) https://www.newsis.com/view/NISX20261230_0003930169
 - 고개 30도 숙이면 목 부담 4배…‘거북목’ 예방 하려면 (segye.com) https://www.segye.com/newsView/20270102504540?OutUrl=naver
 - 구내식당 밥에 식이섬유 더했더니… 매일유업 직원들 ‘나쁜 콜레스테... (sportsworldi.com) https://www.sportsworldi.com/newsView/20270102504575
-- 2027년 국민건강보험공단 이사장 신년사 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309416
-- 침·추나요법 연구 , 세계 의료진과 공유… 자생한방병원 학술지 ‘PIM’... (sportsworldi.com) https://www.sportsworldi.com/newsView/20270102503616
-- 건강 은 왜 개헌의 문제일까 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299184&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
-- 송혜교의 루틴에서 발견한 ‘화장 잘 먹는 피부’의 조건 (wkorea.com) https://www.wkorea.com/2027/01/02/%ec%86%a1%ed%98%9c%ea%b5%90%ec%9d%98-%ec%b4%ac%ec%98%81-%ec%a0%84-%eb%a3%a8%ed%8b%b4%ec%97%90%ec%84%9c-%eb%b0%9c%ea%b2%ac%ed%95%9c-%ed%99%94%ec%9e%a5-%ec%9e%98-%eb%a8%b9%eb%8a%94-%ed%94%bc/?utm_source=naver&utm_medium=partnership
-- 당뇨 전 단계, 모두 당뇨병 되는 것 아니지만… '이런 경우'라면 주의 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101629.html

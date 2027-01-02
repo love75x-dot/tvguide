@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2027-01-02 22:08 (한국 시간)
+갱신: 2027-01-02 23:10 (한국 시간)
 ## 지금 자동차 이슈
 1. **인상** (언론사 55곳)
    - 테슬라, 해바뀌자 모델Y· 모델3 최대 170만원 인상 https://www.munhwa.com/article/11642776?ref=naver
@@ -41,30 +41,30 @@
 - GV80: out 2027-01-02 — [ 출시 그후] 제네시스 GV80 하이브리드, 695만원 더 낼 가치 있을까
 
 ## 지금 IT 이슈
-1. **개인정보 유출** (언론사 28곳)
-   - 고려대 교직원 개인정보 유출 ...주민번호에 연락처도 https://www.ytn.co.kr/_ln/0103_202701022154134533
-   - 고려대 해킹 에 교직원 개인정보 유출 …주민번호·계좌번호도 https://www.newsis.com/view/NISX20270102_0003932812
-   - 시흥산업진흥원 이메일 해킹 …직원·업무 관계자 개인정보 유출 https://www.gokorea.kr/news/articleView.html?idxno=891287
-2. **해킹** (언론사 52곳)
-   - 연세대·경희대 이어 서울대까지…대학가 해킹 비상 https://www.segye.com/newsView/20270101505696?OutUrl=naver
-   - 고려대 해킹 에 교직원 개인정보 유출 …주민번호·계좌번호도 https://www.newsis.com/view/NISX20270102_0003932812
-   - 97년생 ‘서울대 1등 해커’의 승부수…“수천 번 모의 해킹 으로 취약점... https://www.mk.co.kr/article/12246874
-3. **반도체** (언론사 28곳)
+1. **개인정보 유출** (언론사 31곳)
+   - 고려대도 주민등록번호 등 교수·교직원 개인정보 유출 https://www.yna.co.kr/view/AKR20270102073000004?input=1195m
+   - 고려대, 해킹 으로 교직원 개인정보 유출 …주민번호·계좌번호까지 http://www.yonhapnewstv.co.kr/news/AKR20270102230642v93
+   - 고려대 해킹 으로 교직원 개인정보 유출 ‥주민번호·계좌번호 포함 https://imnews.imbc.com/news/2027/society/article/10004874_36918.html
+2. **해킹** (언론사 55곳)
+   - 12월 코인 해킹 피해 2억 610만 달러로 25% 감소…코인베이스 1건이 39% 차... https://www.wikitree.co.kr/articles/1188497
+   - 고려대, 해킹 으로 교직원 개인정보 유출 …주민번호·계좌번호까지 http://www.yonhapnewstv.co.kr/news/AKR20270102230642v93
+   - 고려대 정보 시스템 해킹 …교수·직원 주민번호·계좌번호 유출 https://www.news1.kr/society/incident-accident/6405803
+3. **반도체** (언론사 27곳)
    - '대중국 반도체 수출통제법' 서명도 거부도 안 한 트럼프의 계산은 https://www.sisajournal.com/news/articleView.html?idxno=399243
    - [케이스스터디] “6,153시간 걸리던 반도체 설계, 398시간에 끝냈다”…... https://www.hellot.net/news/article.html?no=117516
    - 작년 집값·전셋값 상승률 전국 1위 '동탄'… 반도체 훈풍 올해도? https://www.newsis.com/view/NISX20261215_0003910292
-4. **라울 카스트** (언론사 13곳)
-   - 美 쿠바 공습 후 첫 메시지 낸 라울 카스트로 "모든 장애 물 극복할 것" https://www.nocutnews.co.kr/news/6630155?utm_source=naver&utm_medium=article&utm_campaign=20270101204355
-   - 라울 카스트로 "모든 장애 극복"…미국 퇴진 압박에 쿠바 항전 선언, 주... https://www.topstarnews.net/news/articleView.html?idxno=16316140
-   - 라울 카스트로 "모든 장애 물 극복할 것"…美 공습 후 국민 단결 촉구 https://news.tf.co.kr/read/world/2408008.htm
-5. **비상사태 선포** (언론사 12곳)
+4. **비상사태 선포** (언론사 12곳)
    - 미국 버지니아주, 사이버 비상사태 선포…AI 활용 해킹에 공공기관 보안 ... http://www.econonews.co.kr/news/articleView.html?idxno=449651
    - AI 해킹에 美 5개주 비상사태 선포…실업수당·퇴직연금 계좌 먹통 https://news.tvchosun.com/site/data/html_dir/2027/01/02/2027010290010.html
-   - AI 해킹에 美 5개 주 ‘사이버 비상사태’ 선포...주방위군 투입까지 https://www.kyeonggi.com/article/20270102580003
-6. **보안** (언론사 23곳)
+   - AI 해킹 에 뚫린 美…5개 주 '비상사태' 선포, 주방위군 투입 https://www.mt.co.kr/world/2027/01/02/2027010206581519352
+5. **보안** (언론사 23곳)
    - 숭실대, 자동차 디지털키 보안 취약점 분석 https://www.naeil.com/news/read/614341?ref=naver
    - 사이버 공격 고도화에 보안 시장 확대…파이오링크 수혜 '모락모락' https://www.pinpointnews.co.kr/news/articleView.html?idxno=519978
    - 현대오토에버, 그룹 보안 ·AI 데이터센터까지…2027년 기업가치 달라진... https://www.pinpointnews.co.kr/news/articleView.html?idxno=519962
+6. **카스트 장애** (언론사 11곳)
+   - 美 쿠바 공습 후 첫 메시지 낸 라울 카스트로 "모든 장애 물 극복할 것" https://www.nocutnews.co.kr/news/6630155?utm_source=naver&utm_medium=article&utm_campaign=20270101204355
+   - 쿠바 실권자 카스트로 “모든 장애 물 극복할 수 있어”…美 공습 후 첫... http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0400&key=20270101.99099000034
+   - 라울 카스트로 "모든 장애 극복"…미국 퇴진 압박에 쿠바 항전 선언, 주... https://www.topstarnews.net/news/articleView.html?idxno=16316140
 
 ## 최근 자동차·오토바이 소식
 - 부산서 오토바이 연석 충돌…탑승한 10대 남녀 숨져 (munhwa.com) https://www.munhwa.com/article/11642803?ref=naver
@@ -89,6 +89,19 @@
 - 日 하코네 역전 마라톤 지원 차량 모두 전기차로⋯ 토요타, 렉서스 TZ 투... (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=603318
 
 ## 최근 IT 소식
+- 12월 코인 해킹 피해 2억 610만 달러로 25% 감소…코인베이스 1건이 39% 차... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188497
+- 고려대도 주민등록번호 등 교수·교직원 개인정보 유출 (yna.co.kr) https://www.yna.co.kr/view/AKR20270102073000004?input=1195m
+- 고려대, 해킹 으로 교직원 개인정보 유출 …주민번호·계좌번호까지 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20270102230642v93
+- [단독] 랩지노믹스 뚫렸다…환자 주민번호·검사 정보 줄줄이 유출 (hankyung.com) https://www.hankyung.com/article/202701026162i
+- KB카드, 체크카드에 프리미엄 입혔다…업계 최초 '비자 시그니처' 적용 (apnews.kr) https://www.apnews.kr/news/articleView.html?idxno=3054843
+- 고려대 정보 시스템 해킹 …교수·직원 주민번호·계좌번호 유출 (news1.kr) https://www.news1.kr/society/incident-accident/6405803
+- ' 정보 보호 명문' 고려대마저… 해킹 에 주민번호·계좌번호 유출 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20270102224419
+- 고려대 해킹 으로 교직원 개인정보 유출 ‥주민번호·계좌번호 포함 (imnews.imbc.com) https://imnews.imbc.com/news/2027/society/article/10004874_36918.html
+- 고려대, 교직원 주민번호·계좌번호 유출 ... 턴잇인 이어 연말 대학가 보... (boannews.com) https://www.boannews.com/news/articleView.html?idxno=148393
+- “어~느새~부터 디지털은 안 멋져~”…다시 아날로그로 돌아가는 은행들 (mk.co.kr) https://www.mk.co.kr/article/12248073
+- 고려대 교직원 개인정보 유출 … 사고 발생 12일 만에 인지 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3463113
+- 창업 3년도 안 됐는데 ‘1000억 뭉칫돈’…초기 스타트업에 관심 몰린 이... (mk.co.kr) https://www.mk.co.kr/article/12248072
+- 고려대, 해킹 으로 교직원 연락처·주민번호 등 개인정보 유출 돼 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754627&ref=A
 - Alby 클라우드 지갑 뚫려 약 2억 원 추적…자체 설치 허브도 “일단 꺼 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188488
 - 김학균 벤처캐피탈협회 회장 "코스닥 스케일업·역외펀드 활성화 필요"... (fntimes.com) https://www.fntimes.com/html/view.php?ud=2027010221570777288a55064dd1_18
 - 고려대 교직원 개인정보 유출 ...주민번호에 연락처도 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202701022154134533
@@ -96,16 +109,3 @@
 - 사토시, 엔비디아 GPU 5장으로 초기 채굴했다…암호학자가 시간 오류 4건... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188482
 - 앤트로픽, 클로드 채팅 제목을 2년 넘게 Sift에 보냈다…프롬프트 원문... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188481
 - [AI, 전남광주에 묻다] AI가 바꾸는 지방의회…의정활동도 디지털 대전... (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1798891200806827277
-- 연세대·경희대 이어 서울대까지…대학가 해킹 비상 (segye.com) https://www.segye.com/newsView/20270101505696?OutUrl=naver
-- 유행보다 ‘내 취향’…달라진 소비 기준 [무엇이든 물어보세요, 매코미... (mk.co.kr) https://www.mk.co.kr/article/12242394
-- 고려대 해킹 에 교직원 개인정보 유출 …주민번호·계좌번호도 (newsis.com) https://www.newsis.com/view/NISX20270102_0003932812
-- 97년생 ‘서울대 1등 해커’의 승부수…“수천 번 모의 해킹 으로 취약점... (mk.co.kr) https://www.mk.co.kr/article/12246874
-- “초고속 인터넷이라더니 왜이리 느려터졌지”…문제는 우리집 구조라... (mk.co.kr) https://www.mk.co.kr/article/12248056
-- [단독] 고려대 정보 시스템 해킹 …교수·강사·직원 주민등록번호·계좌... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210671
-- [단독] 고려대 정보 시스템 침해사고…교수·강사·직원 주민등록번호·... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210671
-- [헬로즈업] “AI가 직접 계측기 제어한다”… 에머슨 NI, 400종 하드웨어... (hellot.net) https://www.hellot.net/news/article.html?no=117519
-- 카드 대신 말판으로 덱을 구축한다! 이색 로그라이크 '스고로쿠 드리프... (gamechosun.co.kr) https://www.gamechosun.co.kr/webzine/article/view.php?no=229957
-- 붉은사막, 스팀 신작 중 유일하게 3억 달러 넘겼다…바이오하자드 레퀴... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188472
-- 시흥산업진흥원 이메일 해킹 …직원·업무 관계자 개인정보 유출 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=891287
-- 미국은 군사 대응, 프랑스는 차단…AI 해킹 대응, 우리 정부는 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12335973?influxDiv=NAVER
-- 숭실대, 자동차 디지털키 보안 취약점 분석 (naeil.com) https://www.naeil.com/news/read/614341?ref=naver

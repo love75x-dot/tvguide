@@ -1,14 +1,14 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-02 22:08 (한국 시간)
+갱신: 2027-01-02 23:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 19건) · 많이 다룬 방향: 부작용
 - **독감** (질환·증상, 기사 16건) · 많이 다룬 방향: 효능
 - **수면** (운동·생활, 기사 12건)
-- **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법
+- **단백질** (영양제, 기사 10건) · 많이 다룬 방향: 먹는 법
 - **대장암** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
-- **다이어트** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
-- **당뇨** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
+- **다이어트** (운동·생활, 기사 5건) · 많이 다룬 방향: 효능
+- **당뇨** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용
 - **견과류** (식품·제철, 기사 3건) · 많이 다룬 방향: 에 좋은
 - **우울증** (질환·증상, 기사 3건) · 많이 다룬 방향: 효능
 - **유방암** (질환·증상, 기사 3건) · 많이 다룬 방향: 효능
@@ -18,6 +18,10 @@
 - **관절염** (질환·증상, 기사 2건)
 
 ## 최근 24시간 건강 소식
+- 액션 영화 속 영웅들은 맨몸 운동 을 한다, 그 이유 (gqkorea.co.kr) https://www.gqkorea.co.kr/2027/01/02/%ec%95%a1%ec%85%98-%ec%98%81%ed%99%94-%ec%86%8d-%ec%98%81%ec%9b%85%eb%93%a4%ec%9d%80-%eb%a7%a8%eb%aa%b8-%ec%9a%b4%eb%8f%99%ec%9d%84-%ed%95%9c%eb%8b%a4-%ea%b7%b8-%ec%9d%b4%ec%9c%a0/?utm_source=naver&utm_medium=partnership
+- 약값 똑같이 월 33만원인데…평생 건강 이득은 마운자로가 한 수 위 [헬... (seoul.co.kr) https://www.seoul.co.kr/news/life/health-news/2026/12/31/20261231500223?wlog_tag3=naver
+- CSL베링 혈우병 B 유전자치료제 'CSL222', 청소년(12~17세) 3상 유럽 4개... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46672
+- 연이은 임상 사망 사건 뒤 중국 희귀 질환 유전자치료 안전성·고비용·8... (hemophilia.co.kr) https://www.hemophilia.co.kr/news/articleView.html?idxno=46674
 - 몸에 좋다고 매일 먹었는데… 약사가 “간 망가진다” 경고한 ‘이 영양... (kormedi.com) https://kormedi.com/?p=2935261
 - 버려지는 수산물로 건강기능식품 ·화장품 원료 개발 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754568&ref=A
 - ‘48kg’ 김고은, 물구나무에 두 다리 엑스자로 척⋯‘이것’ 체중 관리... (kormedi.com) https://kormedi.com/?p=2935056
@@ -44,7 +48,3 @@
 - 새해 첫날 한랭 질환 자 53명 발생…강원 태백서만 10명 (view.asiae.co.kr) https://view.asiae.co.kr/article/2027010217090255159
 - 다이어트부터 저축까지…새해 결심을 오래 지키는 방법은? (bbc.com) https://www.bbc.com/korean/articles/cxzddyr2prrlo?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D
 - 젊은 대장암 환자에게 더 흔했다… 그냥 넘기면 안 될 3가지 증상 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101580.html
-- 새해 첫날 한랭 질환 자 53명 속출…올겨울 하루 최다 (ekn.kr) https://www.ekn.kr/web/view.php?key=20270102026280526
-- 서아프리카 식물 유래 단백질은 어떻게 단맛 낼까…원리 밝혀져 (segye.com) https://www.segye.com/newsView/20270102505433?OutUrl=naver
-- 어르신 치아 건강, 동네 치과가 챙긴다 (bulkyo21.com) http://www.bulkyo21.com/news/articleView.html?idxno=66108
-- “장 염증 줄여준다” 과일·채소를 더 먹어야 할 이유 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902803.html

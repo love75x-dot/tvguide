@@ -1,15 +1,15 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2027-01-02 22:08 (한국 시간)
+갱신: 2027-01-02 23:10 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 고아라, 새해 첫날 '♥열애' 암시?…손 꼭 맞잡은 럽스타 공개 '술렁' (기사 13건) https://news.nate.com/view/20270101n14938
 - '변요한♥' 티파니, 결혼 후 신혼집서 이런 모습까지…가운 입고 샴페인 '... (기사 2건) https://news.nate.com/view/20270101n13704
 - '박성광♥' 이솔이, 새해부터 몸매 망언…비현실적 개미허리 과시하며 "복... (기사 2건) https://news.nate.com/view/20270101n10612
 - '연탄 피부' 황정음, 리프팅 시술로 되살아난 미모 근황…"옛날엔 많이 예... (기사 3건) https://news.nate.com/view/20270101n12155
 - 송혜교·공유도 도착 즉시 내리는데…차승원, 밴 머무는 배우에 일침 "현장... (기사 3건) https://news.nate.com/view/20270101n07182
-- '최정훈♥' 한지민, 3년째 열애 중 마주한 해외 결혼식에 감탄…"너무 로맨... (기사 21건) https://news.nate.com/view/20270101n15174
+- '최정훈♥' 한지민, 3년째 열애 중 마주한 해외 결혼식에 감탄…"너무 로맨... (기사 22건) https://news.nate.com/view/20270101n15174
 - 김지원 "2027년 모두 절대 실패하지 않습니다"…새해 인사 (기사 2건) https://news.nate.com/view/20270101n10603
 - 비, 하룻밤 2억설에 걸린 24년 명성…"피 묻은 돈" 후폭풍 잠재울수 있을까 (기사 1건) https://news.nate.com/view/20270102n01524
-- "몽이가 결혼합니다" MC몽, 미모의 ♥비연예인과 오늘(2일) 결혼 [뮤즈이... (기사 6건) https://news.nate.com/view/20270102n01092
+- "몽이가 결혼합니다" MC몽, 미모의 ♥비연예인과 오늘(2일) 결혼 [뮤즈이... (기사 7건) https://news.nate.com/view/20270102n01092
 - [속보]'현대家 며느리' 노현정, 20년만 친정 KBS 컴백…'옥문아' 출... (기사 2건) https://news.nate.com/view/20270102n02211
 - 있지 유나, 비키니에 데님 걸치고 과감한 일탈…청순·섹시 다 잡은 2026년... (기사 1건) https://news.nate.com/view/20270102n02979
 - '차량 성관계 의혹' 박나래, 실제 자동차 내부 보니…"키 작아 발 닿을... (기사 2건) https://news.nate.com/view/20270102n04848
@@ -20,10 +20,30 @@
 - 조현아, 3천만 원→1억으로 불린 재테크 여왕…투자 조언 건넨다 ('전참시'... (기사 1건) https://news.nate.com/view/20270102n07014
 - 장원영, 이런 사진 공개해도 돼?…목욕 중인 사진 깜짝 공개 [MD★스... (기사 1건) https://news.nate.com/view/20270102n08338
 - 70억짜리 톱스타 이혼, 한 회 쓰고 버려…'굿파트너2'의 무례한 사이다 (기사 1건) https://news.nate.com/view/20270102n08271
-- 트와이스 쯔위도 JYP 떠나나…자필 편지 "개인 활동 시작" [종합] (기사 1건) https://news.nate.com/view/20270102n08545
+- 유혜정·서용빈, '이혼 20년만' 재회…딸 '긴급 수술'→응급실 쓰리샷 ... (기사 1건) https://news.nate.com/view/20270102n08214
 
 ## 최근 연예 기사
+- 어정요, 티빙 드라마 순위 6위까지…다시 주목받은 이유 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCTjVWaHg3bFVFdUhmSHNYU3ZNZW9tYmhVZW15Y0htNGYwN1YwMzN1b0Q4TUJ3TmZCQ2h1ZFY0dFQyNldrd2hJVDRvcw?oc=5
+- 김혜윤, 박해진 섭외 정중한 거절 “카메라 울렁증 있어” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ROWxURDVQbWVXN3FsSWhsd3lhOGhtdlpSUllNSncyRldsQWdEMFVDeHhtc3puQ0NaeGF0eENTQzBwd0pENHNtNkhtOV9KaXdRZzdveUlkS2JJaVRSMUpqZ3lVM0tGQQ?oc=5
+- “8층으로 안내해 주세요” 장나라, 박해진에게 민형사 사건 모두 전달★ (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTE5IZlhLQ0l2T01pelA3Q1NtRWtrUlJUT0VKN2x2WmhoTWxyMkhnQlJvNHJOdWtMWTIzQWpsb2pHWHZodktWRnE2MkJaWmlOWHIwdEMyUnExbG51ZUxqMnNsOWRhLTlsZEpVXzZFbVZ6M25rWWE0VmVF?oc=5
+- "식장 알아보고 다닌다고" 박보영♥공명, 열애 인정 두 달 전 결혼설? (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxQR21CRGEyRmJtTlN1aTJqWG1kLVhHSEEyTWtndzhHOFZmYnJtT2V4N3RfUmtlN01vUFZ4dEE3ekhURnFqbGdsczJtMDhfVTZHQ2pQWGtBUTNuNk83Z0VEdzVWbVFBZEtjTFRZNVJ5dFU5ejU3aVk4Z2ZDUmYzWHEzY18ydlA?oc=5
+- '아는 형님' 베스티, 15년 차 걸그룹의 악바리 예능 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE5Ha3czNnZJcVYwT2lINGxFQ2lJQnloZWV5UmZLam1YcTZmYzdfZW9IYUQ0Ylh3RlRwWXZ2aTVrVlhqZHEtVk1KTWt6QTlGSGxEREJCMkVwTHpablQwQmJscDMtTVdLRUJNMElUb284WmxzQQ?oc=5
+- “이렇게 돼서 유감입니다” 장나라, 구치소에 수감된 권해효에게 마지막 인사↘ (programs.sbs.co.kr) https://news.google.com/rss/articles/CBMid0FVX3lxTFBRZFNQZDFaV3RoVDFRTkk2U0VNRDFqZ1NMeG9CNDIzQ2ZpWV9RWVZzdHlmc09ULS12Y3JpS0UyLXhCQW5KbXpZamctRnhVbzVidXlIcUhOU0I3SzBGanpQVXJIV0RXWDZoRndMMlBObWtpQ0RkdXRZ?oc=5
+- 김혜윤, 고부갈등 이혼 만류 “당사자들 자발적 이혼 맞냐” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE83UDlHaVphdzhzcno0eGp4a3c4VlFSc3FmenFTX055U25TSmNMaExfMS1mWEEydmhYbUlaODNPdXpLeFY2VXJmeTkwMy1pQzE1UnFEcDdnX1JxUG9pR0ZXSzdwWko3Zw?oc=5
+- ‘열애 인정’ 박보영♥공명, 벌써 결혼설까지…두 달 앞서 나온 예식장 소문 (스포츠서울) https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVNERTc2E0Tlh2TEZPcGx3TWN3MktBQ3UyeGxiTWlUak5vcUF4NWZPREsxTGR3aGIxNU5NU1lzb0lNa0hYeFhYMG02MUxTVlV3MGRLLUc3N18?oc=5
+- 박보영인 줄 알았는데 트와이스 모모였다?…공명과의 열애 보도 ‘인물 착각 의혹’ (매일경제) https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YcDdObllZZXNSZXZXSGRvelNoc1ZGcXhkY3pUbmVfNkRVZEk5aG5xMUtiMk5NTHFjVEFPaTdlVVd3WVdXLS1Zb1YxNEdjX21aa2pySjdhTQ?oc=5
+- 박보영·공명 열애설…4세 연상연하 배우 커플 탄생하나 (파이트타임즈) https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wcUk5RDA5ZkF2QjdibTJza28xa0txcFJnbzJOeWVENXRqdllhLWJ3c0VEdG9GUVNUNDN6ZU1MaFRPbF9ZME9vVGk0am9VcmRKdU1QWHBaS01OeTViQ3lUWEdsYzE?oc=5
+- 장나라, 권해효 면회→마지막 인사...“母가 원망하지 말라고 했다” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE8tNkVkb1lKc0RPWnRYR01VaHg3MDlSVUhCdkRpZkZXNllLS2dVYVJlVEd4MENvOUxWQWl1Y29LbXBiX3JHNDNSaXBFRGJ1LU5LckZDc0VUeFBSQ3gzNXVWQ1FSUkRqdw?oc=5
+- 장원영, 욕조 사진 공개…편안한 분위기 속 시선 집중 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE1qQlRRXzBmZFR2RG1VclcydVNmSGI2TGNRSUtrcDVnRllLUWRfbV9hQ1pVNjVRQmpRWTNuSkU5WUFjVGNBOUhSUlVNY0VQeHg4MmVaNTN4b2RpbGhtQkRyS0pzcVB1SV8yM25PdDg3TW9FaGM?oc=5
+- 박보영♥공명 결국 열애 인정, 4살 연상연하 커플 탄생에 새해부터 난리 난 이유 : 네이버 블로그 (Howl.link) https://news.google.com/rss/articles/CBMiO0FVX3lxTFAtUi1RbFk5eFh6NjVLdDA3Y29Kb0ZpQ2JDenFuQ0M5SDRCRUlBYnQtVWlfaF9iOUhGa3Bv?oc=5
+- 박보영 공명 열애 인정…결혼식장 알아봤나 (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE4wSXExWkJ6LVZ5dnlvRlotby0yaERuWjRsM1RCYS1pR0pLdEVXU0daNl9OUVY4OUZDTENKcG82Sk93NTBvc3g1MlQ0aDFQMlNZWF9RRTVDYTY0SzNHYnkxYWVWQkhUZmpFUnBucVBtYw?oc=5
+- '열애 인정' 박보영♥공명 "결혼식장 알아보고 다녀"..결혼설이 먼저였다 (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTFBjR3NiZTlzaVpTZE9QVHVOUUVJUFRRM2xmLXdVM3JzMzJFdDlFbWNTQzNETGtXLWRGRmF1LXZ0WTA1NTkwREdYbVc0THdxUDhnYTVGelJteWoyYm9BZW9jS1NaTUhZbGNOUkdDaGlCZHI?oc=5
+- ‘굿파트너2’ 전국환, 연행되는 권해효 외면...“내 딸 배신한 대가 치러야” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UaWp0RGZOUmhjZnQ5MFZ2aWo4TVRLX2t0a2RWRXJ5dVZENloxUHoxc09IRmRQRjRyRXZZNkkyMEhvRnYzXzVfR00zYnJ6Z0V6MnoxTllRel9xazFsQWhCZ3lWOTFEQQ?oc=5
+- 영화·드라마까지 삼키는 AI…공정이용인가, 저작권 침해인가 (포쓰저널) https://news.google.com/rss/articles/CBMiZEFVX3lxTE45dUNxOWhqVERKaV9rNERWTlRnbDhFRWxMbDRrNENiSzA1bzNldGpER2FER01aRVViMTlmTGFJVXBsU01KaE9teHJFQXJCcGNvM1NVZXN6em80X3V0anFRV1JnUVQ?oc=5
+- 박보영-공명, 열애 인정 "선후배 사이서 알아가는 단계" (스타데일리뉴스) https://news.google.com/rss/articles/CBMidEFVX3lxTE9tQ0lZSHY2bXZmNUk5MkRHc1p0bjlpX2M1Y1lKNFdYZXItbWRPa2ttbXpkQkl0ZEkwQ0xTODdwUVR3ZkFkY1YwTnNUX3JxOUhWYmF5dlFTZ3U2ZFlFTjdPbmQ2MmtNcVl2Zm1yLWM4QXliQzJo?oc=5
+- 이정재, ‘12년 열애’ ♥임세령과 여전히 애틋…장동건♥고소영과 연말모임 (앳스타일) https://news.google.com/rss/articles/CBMia0FVX3lxTE56WjN0a2FkM1NOaEJBa1l1djB2TkZjOFc1ZGdndUpocU8zckhvMHBDelJNS3BfSXpkR3c5YklfWU5jZnd2VVA3TFBrclczRWpBZ0o0MXlLMThRY2ZxejNWRlBNcnVvT2ROWk9J0gFuQVVfeXFMUFBYaWhsa2R3UUFCQ1p4T1JzWWJ4clV3YVM0QlBNcFVYZTFISnE1M0VITmRGNmJMRzFRSEpqbDhrOHFueHVnRXB3UF9aUVVoYmZlZ29wVjI4TE1nLUt2Qk5zSDZ0bjZaa3F5cDFETmc?oc=5
 - ‘문무’ 이현욱 동생 오승훈, 측천무후 이용해 당고종 환심 “아우로 여겨주마” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IYmlVTWdEeDd4aW8xekdydnFYb1Z6YlVubzBHUlZxT0ZSX3RhQ01mYUNQMXk3eHJTTEppRWRvdXEyMjZWa21Lc2lKbno0QVVnd0VLV25TYUNRMXFILUtyc1VEeDVtUQ?oc=5
+- [단독]가수 임영웅, 누적 스트리밍 151억 7,700만 돌파…‘트로트 황태자’ (더퍼블릭) https://news.google.com/rss/articles/CBMia0FVX3lxTE1zTjYyaTZHNDhNQ0pZUE1XZkFoN19fbUY0WjRxVXFwQ1hjSUpnRHdfdjhaeUJxckpkSDI1QWV5N0ZFQmlTbDFhQTdBWnVUdVRGZUFUb2FXN1lXeGc2X2RMMWdMZkV4MXlUdzBV0gFvQVVfeXFMUHpiNk1HcE9BT1FHVTZ4dUluV085anU2NExUN2N3alNXaHdXYThlaW9GZ0dfQkE1dE9Vb1RQN3NQSzFCbEQ4Mlk1YXZLVjNERkNzajBnck5JWklOOXpZZVdSQUt4YnFMUU5uaklMbGJV?oc=5
 - "유라헬 더 예뻐졌네?"…이민호, 김지원과 13년 만에 재회 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE81RlY0RjVYLWhVb05JTGFVM2kwdG1kMHA3eUdsZTBrYUo3T0hJbWd6b3REZWpraTJVTTdCVWxISTg5SHFoVWRpQTQ0Wk8zWm9LM3hYOXFHdEloUWJTellvZFBpei1fR2hvRERxbTQ5SVFzNmvSAXhBVV95cUxQSW1jcFpBUGVjU0FzOWFtLXo1ODZvaWR1WndLRi1ldWt0TXN4czNCUXA1OUN6UDd1eF9FejkyeU1qZGVVRk84VlhwVUFmSHdYMkc2X3BZRjNmUlBjSGRsNndNQTFWN3VybWVLUHVxclRBU2s1bThBWDE?oc=5
 - 연개소문 장혁, 보장왕 홍경인에 “태자는 고복남” 압박 (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sN1JZbmFLT2loT2trWHlvd2tPakNCTEpLNEdQeDhvdjFNZE1sTTdHY0RjZF9jUHVnZW5MMElGREY4dFM4dnFCQ1lhczZuNzI1YmJtNzB6ZE5Pa0o4LXdyUVo5X2dFdw?oc=5
 - ‘사랑이 온다’ 류승수·진경 사랑의 도피, 안희연 결국 진실 알았다…하석진 품에서 오열 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GTDFieXNoSkE0SHVZaUl5b0tscVV6dGd5X2R6a0xRbkhZel9hV2VXcTNJYlZNQ1ZBMmtpdEhrbXF2Zlo2V25CWUlNT1JyZUxoTDg0WWl3?oc=5
@@ -33,23 +53,3 @@
 - '굿파트너2' 합석 칼거절 장나라, 박해진과 단둘이…관계 돌변 (OBC 뉴스) https://news.google.com/rss/articles/CBMiakFVX3lxTE9NbzdiLWdRS0hOLVFEOF9pTnlhU1YxeWJud3FYbUtqS09XT1JpeUFIRkZzUVVSZ1RnOUNEbWI4MmdEQl95VUQxZ1NTTm8ycm5xSTY1cDFEb2JhRDhtLUZ1QXdSX3Z2ektCNEE?oc=5
 - 이부영,제60회 가수의날 '대한민국 프로페셔날 예능인 대상' 수상 (글로벌뉴스통신GNA) https://news.google.com/rss/articles/CBMidEFVX3lxTE43b2s3aXV6dWY4VXk2RUFsNmJ6c2RNVXYyN1ZXUVduQjdnSnpqWm9NdFMwLTY2SHBCSzB0RnA4aWltU1hFRndMdEkwVjJEMHMzNVhLdlc5VHNVek1SbWFmQkl6ekloMlRiWFBmazhmUDVTdDJl?oc=5
 - [단독] ‘열애 인정 후 첫 행보’ 공명, 박보영 언급無 “좋은 모습으로 인사”…크리스마스이브·‘핑계고’ 소환 [종합] (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PeEstMWZ6YmZFNVVqYXEwVVgyQk54UE1iMzROMlZXd1N4dms2N0JNNGhjOWlHVEZ6MjVKUEVMcnBZaVVwX3c4X0lNLXFtNmhhZHZzOFVTRmxSbGM?oc=5
-- ‘기프트’ 김우빈, 6월 계약 만료?...권상엽 “후반기 리그는 내가 맡기로” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9meFNwWTQtVGVVM1FPdEFjT0lKT3owcGFYc2sxbmh2TFE5SnRuNGdPbUpqWHAtVlJ5anJYTXg0cndFSzJMMVFvX0FfdFQ3U20wazIzQmQ1X09mcmNRb3E5U1pueEkzZw?oc=5
-- 박세영, 4년 만의 복귀작으로 최우수상…123부작 연장 끝 15일 종영 (www.diarypoint.com) https://news.google.com/rss/articles/CBMia0FVX3lxTE05YTdwVDA5Qnl0ZzJaRkM1Mkt5WXlwajUwODBPRktoVEllMEFhWG9ZcS1QMVJBcTFGQndXS21Oa2hvZ0ZYQ0lUNWtxRDRvVjJrd2tpbEI1V3R0cHlYNzRxYkxrWTEzbmQ3dktN?oc=5
-- 벌써 12년째 열애 중…이정재·임세령, 새해도 함께 맞았다 (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTE5FcUtUWWdYZnF2ZF82ZjRyS2xzQ2FQRTdjcnpMZUhDMmNZdzBObWxQejZjZXFOZXFDcENSV2JHVEJJN0FDNlc2SVVacmVVcGpDZVpjVlpwNWZ0SmpLQmdoNFF6ZXVXWUhFU2lfRTF5MnBGQ1nSAXhBVV95cUxQa19IYjNSTDhzNi1aenFJbXlhblBGREpXRC1MX19kUkR0ajAyQk9vbkhzOHhwSkg2YWZYWmF2alh3UEpVTHFhMGoteTMxM0VlTE1tSnNhbHJGRUYweS1hVUxzRnFnSnJubFNxblUwSUlLLW8xVWNNczY?oc=5
-- 크리스마스이브도 함께였다…박보영♥️공명, 새해 벽두부터 터진 열애설 (Howl.link) https://news.google.com/rss/articles/CBMiO0FVX3lxTE1hS1c5MlB3RFlxbGc5c1B3aFYtOGxsMEhfdGgya2lsbGdiTEtzY3dJRjhNS1hkVzdrNlhv?oc=5
-- “공부하세요” 노현정, 20년 만에 예능으로 돌아온다 (글로벌이코노믹) https://news.google.com/rss/articles/CBMijAFBVV95cUxQeVZldThFSUE5aXBjc1dRRDdqZ3ZRNDZ0am9URFRFSXVmeXBzUk9fZVpxOXgzNnZveF85VEJEX3JWcmtVLS1TXzNOTkZmamJKQ1JHN09nai1CYmhQMFFYM2NSWUViYUlRNkpvVENPSFQ3QkNJeDVabWVaNmNkSlVFZFBjNzdnMjY5WHN4RA?oc=5
-- “불가마 5분씩 6번”…서범준·채종협, 극과 극 사우나로 시청률 6.2% (https://www.diarypoint.com/) https://news.google.com/rss/articles/CBMia0FVX3lxTE5jNlpKMGNrYndLMVhCVTM2RTZMVXBzdDdMSTdnNi15ZjE0NHUxMmsxSHlqSjZGcUVDdkpvbjZabWdqdmhkdi1GNU9tYUZodWtBckEyV2hNSW5nOGFLTmo3UzR1M3I3OE5Sczhv?oc=5
-- 박수오·김민서, 심이영 원망 폭주 “언제까지 버텨야 하는거야” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DS0hXTHBodUQtQ3oxN180a2ltelVLZ2xxV3Z6NE1nRi1YM1JBUmY5ZTMxV08tN01tZEZzSXVaQTMzcld6SmNCbFgxekktZ3NDZUNDcXBiQ19uZGVqQ25QcGJZZEYwQQ?oc=5
-- 공명, ♥박보영과 열애 인정 당일 공식 석상…"감사드린다" (머니투데이) https://news.google.com/rss/articles/CBMic0FVX3lxTFAwaHFnTDVyNXNEVTV5VUpEOUppcVp3b0Vyc3ZTNjRPaWhoNWdOVGdoOFdQdVBTWTZZRERFcWVRQVpkck85Y2JWLVlibGxLYmdRcFZTVU5SU2VjVmd2NUE0Mzh0cGthSXNxbkpRczB5ek5LZjTSAXhBVV95cUxOS3pBdEtmeFkyVHBlMmZ5eE5QekY5dzZhcHhiQkxadnpTdFRHM29UdmVTc2NRaXl3eXFWV2s3bjhYVHc3WHV4enRMYndLMXZITXhZRlI5c3J0bmo3ZEdlOXpQM21xeGdHVmY0ZkJYT2ZTem92bmxFLXI?oc=5
-- "앞으로 좋은 모습" 공명, 열애 인정 당일 종방연 등장..♥박보영 언급 無 [핫피플] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxQbDBIU051WkFrem45d3J2cE5iSS1lS1hsUTEtWXdlWEN3VW9DUzg4X3NNZ2ZuNlA3cFVfUi1WOVBxMHhfS21VZS1ZMTQ4b2hSdl81UTIxeUh0SUhOUFlNLUtOaVpIVFVZOWt3eTl1WWJESjRIWE1TbTItTjF1ZVhrd2JNV1RjVmczUkR1OUZ1Zw?oc=5
-- `하시4` 이후신, 인플루언서 ♥김민영과 열애중…"같이 맞는 두 번째 새해" (마이데일리) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzNllEQnJ2QTl0dDFVbW9hd3dZaUdoS2htWUVIY0JGU1hnWV8wdDd2M04wejd0TTVXSksxdGp5a242Y0hCQzlKcGZBTWphMndhVkExWEhHbHdHZTBJU1RDa3VNWHpJUQ?oc=5
-- 연예인 투자 성적표…주식·코인으로 웃고 울었다 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pZlRqZXVTLVJpV0hZUlRRRzJZNVhWcE5zSmd6enBQbW9GTE5rbXhLbzRZTFpsUjlQeWhURGpIUmZ0cXczWlNvMUw1RQ?oc=5
-- '굿파트너2' 김석훈 향한 반격 준비하는 장나라·박해진 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFBxd01LYmhtUUF3N3ZEZDNtWVl0Q1pfSHRCdS1YRDVaZ25od18tWlR5a2NXbTQyQ1d1OGRsOG5VRmxRaWZSZ1lnRVNKcW1oVEJLZm5QWHhlaUhTWGxycTRBY0ZWamdOdXZPVFNHUm1B?oc=5
-- 최정훈과 공개 열애 중인 한지민, 겐트서 결혼식에 감탄 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE1EM2JYdnU2WnVPZldTa1VYZFNlYzE2bDY0V3ZsaUFjMmRDN1ljNjhEQWt2QlV0X01GWTVqZHNmbjl0SnAxMmJkLTF5TQ?oc=5
-- "배우로서 부끄럽다"…아이유·변우석 동반불참 '대군부인', 시청률 1위에도 고개숙인 사과 (조선일보) https://news.google.com/rss/articles/CBMilAFBVV95cUxOakhXN1FTN18tTTh1bkxuZnNuVzUzNDNib2ZpRHg1ekg3UmRIcGVCa1Z0ckhUeWllLXF5dnFpN1hKcXUzWEt3TDVpcXVhTmdGU3A2akhncUlNMi1nSzlYODRIRWpUUm5ZYjB1bDh0aVd5Si1PWURWZWdrS3M4cjlkU2s4TEJXMWZseUhaN1Y4YlcwTWdS?oc=5
-- 허경환, 결혼·임신 극비였다…"유재석만 귀뜸, 동료들 기사로 알아" [MD리뷰] (마이데일리) https://news.google.com/rss/articles/CBMiYEFVX3lxTE43eGduN09nLXllSzNFb3ZwUzVfVTlWUmF2YUxqUDVDRmo0Wm5fUHJKT29FVnlZTE5uazgxQkI2amJTd3JrcHMyV0d0ZHpmaDBiUUdOeXhTUVdyUWtvNm1fTg?oc=5
-- ‘공명♥’ 박보영, 열애 인정 후 심경고백 “조금 쑥스럽기도” [전문] (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTFBMVVRiYk82NWdDVUVJVFNjOTUxNGtaV1U5NnNLTTdvZ1ViQjNIcU1QMlN0aV9XMXp2Q2dub25vY0JKV0FqdzNna0R2dWJ4THhldFVBN1BXRVFOdl95QmZsRzBMSnhMMlhhSjd1X3J3?oc=5
-- 진경·류승수, 사랑의 야반도주? 가출 강행 “먼 곳에서 늘 기도할게” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SaUx0YXUtcTNEc0NjNUdZQk9GSVVzai1ickFfdGtJNkFUTlktaWtYZE5TV2xGa2pyX3hoLTROcGo3LUI5N1NxaDZuT3dhUXpCaGk4ZTRYTVhCZ21kR0hRY09nS2JLdw?oc=5
-- "마음에 걸려"…'♥공명' 박보영, 직접 열애 밝혔다 (티브이데일리) https://news.google.com/rss/articles/CBMia0FVX3lxTE1kYzlnU1BPV1ExNDdhYVpDSEhNMVQ1YzNwNUtCcm9BU1dxNW9Kdl8zWkl5bExCQTA2Y0l1Y1g1T0otazc5aTc0UWhmaE9oMURha1dBU0syM3dLc1BNRTlzMTFiRTdRa1hFS0Fn?oc=5
-- '♥박보영' 공명 '열애 인정 후 너의 그라운드 종방연 참석'[엑's 숏폼] (엑스포츠뉴스) https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oc2JWajVHbFY5c2h3ZkhySGw1cE5lRnNjRFd1akFPT05yYWFEcGZ4M2dmZTBoeFFUUXZzNGlxTVZhLTFpb2FyYnZzUVNiS083a0dSRA?oc=5
-- '문무' 이현욱·김강우 부자 갈등 최고조 (국제뉴스) https://news.google.com/rss/articles/CBMibkFVX3lxTFBZRERxblRkRUdUX1EydUtLQlhJblR2T2hHcXhxcGFqYjI4Uk93QkRpS3hsNG9sNExZNXRfbVp3cXlUV1NjU1BudEVRb0FGVEhwZmNlOVdoc1l4TkxTLVk3eVNUWTcxY1Z3N2NSS093?oc=5

@@ -1,5 +1,5 @@
 # 오늘의 글감 · 요리레시피
-갱신: 2027-01-02 22:08 (한국 시간)
+갱신: 2027-01-02 23:10 (한국 시간)
 ## 최근 방송·유튜브 레시피 기사
 - [찾아라! 성공 레시피 ] 가상자산의 중심으로 가다 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20261231224840fpt
 - 이연복, ‘목란 1호’로 출격…‘흑백 요리 사3’ 백수저 10팀 공개 (tvreport.co.kr) https://www.tvreport.co.kr/2309576

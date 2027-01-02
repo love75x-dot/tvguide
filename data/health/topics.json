@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T22:08:40.885567+09:00",
+ "updated": "2027-01-02T23:10:53.165067+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -122,7 +122,7 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 11,
+   "count": 10,
    "angles": [
     "먹는 법"
    ],
@@ -200,9 +200,51 @@
    ]
   },
   {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 6,
+   "angles": [
+    "부작용",
+    "에 좋은",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "노인, 빈혈 놔두면 안 되겠네… 치매 위험 높았다",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901854.html",
+     "t": "2027-01-02T15:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "뇌 노화 늦추려면 식단부터 바꿔라…치매 예방에 도움 되는 5가지 두뇌...",
+     "link": "https://kormedi.com/?p=2935119",
+     "t": "2027-01-02T11:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "비타민 부족하면 치매로 오해할 수 있다니⋯대체 무슨 일?",
+     "link": "https://kormedi.com/?p=2934988",
+     "t": "2027-01-01T18:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "새해 건강 목록에 ‘청력검사’를 넣어야 하는 이유… 난청과 치매의 연...",
+     "link": "https://www.kukinews.com/article/view/kuk202612310172?mtm_campaign=naver",
+     "t": "2027-01-01T06:02:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "하루 3800보 걷는 사람…치매 위험 25% 낮았다",
+     "link": "https://kormedi.com/?p=2933805",
+     "t": "2026-12-31T16:01:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 6,
+   "count": 5,
    "angles": [
     "효능"
    ],
@@ -242,7 +284,7 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 6,
+   "count": 5,
    "angles": [
     "부작용"
    ],
@@ -276,48 +318,6 @@
      "link": "https://www.newsis.com/view/NISX20261230_0003928907",
      "t": "2026-12-31T01:00:00+09:00",
      "by": "newsis.com"
-    }
-   ]
-  },
-  {
-   "name": "치매",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "부작용",
-    "에 좋은",
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "노인, 빈혈 놔두면 안 되겠네… 치매 위험 높았다",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901854.html",
-     "t": "2027-01-02T15:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "뇌 노화 늦추려면 식단부터 바꿔라…치매 예방에 도움 되는 5가지 두뇌...",
-     "link": "https://kormedi.com/?p=2935119",
-     "t": "2027-01-02T11:06:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "비타민 부족하면 치매로 오해할 수 있다니⋯대체 무슨 일?",
-     "link": "https://kormedi.com/?p=2934988",
-     "t": "2027-01-01T18:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "새해 건강 목록에 ‘청력검사’를 넣어야 하는 이유… 난청과 치매의 연...",
-     "link": "https://www.kukinews.com/article/view/kuk202612310172?mtm_campaign=naver",
-     "t": "2027-01-01T06:02:00+09:00",
-     "by": "kukinews.com"
-    },
-    {
-     "title": "하루 3800보 걷는 사람…치매 위험 25% 낮았다",
-     "link": "https://kormedi.com/?p=2933805",
-     "t": "2026-12-31T16:01:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -598,26 +598,6 @@
    ]
   },
   {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "'좋은 콜레스테롤' HDL, 단백질 유연성이 콜레스테롤 제거 능력 좌우할...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634650",
-     "t": "2027-01-02T12:54:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "매일유업, 구내식당 '썬화이버 밥' 추적연구..LDL 콜레스테롤 23mg/dL 감소",
-     "link": "http://www.breaknews.com/1265726",
-     "t": "2026-12-30T22:54:00+09:00",
-     "by": "breaknews.com"
-    }
-   ]
-  },
-  {
    "name": "홍삼",
    "kind": "영양제",
    "count": 2,
@@ -753,6 +733,20 @@
      "link": "https://www.cnbizm.com/news/articleView.html?idxno=326560",
      "t": "2027-01-01T14:14:00+09:00",
      "by": "cnbizm.com"
+    }
+   ]
+  },
+  {
+   "name": "두부",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "몸에도 지구에도 좋은 최고 단백질은 '두부'",
+     "link": "https://www.dongascience.com/news/view/81696",
+     "t": "2027-01-02T08:00:00+09:00",
+     "by": "dongascience.com"
     }
    ]
   }

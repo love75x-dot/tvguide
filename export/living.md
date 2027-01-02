@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2027-01-02 22:08 (한국 시간)
+갱신: 2027-01-02 23:10 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 19건) · 많이 다룬 방향: 주의
+- **난방** (계절 살림, 기사 17건) · 많이 다룬 방향: 주의
 - **관리비** (생활비·절약, 기사 13건) · 많이 다룬 방향: 방법
-- **김장** (계절 살림, 기사 11건)
+- **김장** (계절 살림, 기사 12건)
 - **동파** (계절 살림, 기사 8건) · 많이 다룬 방향: 방법
 - **전기요금** (생활비·절약, 기사 6건) · 많이 다룬 방향: 절약, 주의
 - **정리** (정리·수납, 기사 6건) · 많이 다룬 방향: 절약, 방법
@@ -33,6 +33,9 @@
 - 할인행사: 십일절, 블프
 
 ## 최근 리빙 소식
+- 울산라온로타리클럽, 지역 시각장애인 이웃에 양모이불 8채 전달 (ksilbo.co.kr) https://www.ksilbo.co.kr/news/articleView.html?idxno=1076630
+- 형지엘리트, 5년째 이어온 김장 나눔...적십자 '회원유공장 은장' 수상 (bizwnews.com) http://www.bizwnews.com/news/articleView.html?idxno=157174
+- [위키 꿀팁 ] '우유팩' 펼쳐 음식물통 밑에 깔아 보세요…물받이 살 일 없... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188489
 - 전주시, 수도계량기 동파 대비 24시간 비상 대응 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754571&ref=A
 - 안산소방 "한파 속 난방 기기 화재·한랭질환 예방 당부" (ajunews.com) https://www.ajunews.com/view/20270102205619684
 - 패딩 세탁 에 김장하고 남은 '이것'을 써봤더니… 5분 만에 구정물 나오... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187294
@@ -50,6 +53,3 @@
 - 데이터센터 들어서고 우리 집 전기 료 올랐다면… (fortunekorea.co.kr) https://www.fortunekorea.co.kr/news/articleView.html?idxno=55352
 - 이엘, 무명 시절부터 꿈꿔 온 집 공개…인왕산 자락 새 보금자리 (tvreport.co.kr) https://www.tvreport.co.kr/2309538
 - 이엘, 3층집 얼마나 넓길래…“ 냉장고 너무 많아 깜짝” (sports.donga.com) https://sports.donga.com/ent/article/all/20270102/135305083/1
-- 전북 최대 19.4㎝ 폭설…계량기 동파 , 지붕 낙하·정전까지 (view.asiae.co.kr) https://view.asiae.co.kr/article/2027010210524130297
-- 휴대폰 구매 꿀팁… "공짜폰"엔 6개월 고가요금제와 연 5.9% 할부가 붙는... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089718
-- 고흥군 태양광 등 재생에너지 설비 450개소 보급 완료 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000100941

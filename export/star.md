@@ -6,13 +6,12 @@
 - 차승원 미모의 딸, 연예계 아닌 미술계로…어느덧 25세 "조소과 전공" (핑... (기사 3건) https://news.nate.com/view/20270101n07966
 - '연탄 피부' 황정음, 리프팅 시술로 되살아난 미모 근황…"옛날엔 많이 예... (기사 2건) https://news.nate.com/view/20270101n12155
 - 송혜교·공유도 도착 즉시 내리는데…차승원, 밴 머무는 배우에 일침 "현장... (기사 3건) https://news.nate.com/view/20270101n07182
-- '최정훈♥' 한지민, 3년째 열애 중 마주한 해외 결혼식에 감탄…"너무 로맨... (기사 16건) https://news.nate.com/view/20270101n15174
+- '최정훈♥' 한지민, 3년째 열애 중 마주한 해외 결혼식에 감탄…"너무 로맨... (기사 18건) https://news.nate.com/view/20270101n15174
 - 김지원 "2027년 모두 절대 실패하지 않습니다"…새해 인사 (기사 2건) https://news.nate.com/view/20270101n10603
 - "임신하고 이렇게까지…" 이하늬, 초췌한 얼굴 'D라인' 공개…속내 고... (기사 17건) https://news.nate.com/view/20270102n01249
 - 채리나, 지인 사망한 '강남 칼부림' 생존자였다…남편은 간 44% 절제 (기사 3건) https://news.nate.com/view/20270102n00747
-- 화사, 30분 공연에 1억 받더니…두 무릎 뒤덮은 '멍 자국' 깜짝 (기사 1건) https://news.nate.com/view/20270102n01489
 - 비, 하룻밤 2억설에 걸린 24년 명성…"피 묻은 돈" 후폭풍 잠재울수 있을까 (기사 1건) https://news.nate.com/view/20270102n01524
-- "몽이가 결혼합니다" MC몽, 미모의 ♥비연예인과 오늘(2일) 결혼 [뮤즈이... (기사 4건) https://news.nate.com/view/20270102n01092
+- "몽이가 결혼합니다" MC몽, 미모의 ♥비연예인과 오늘(2일) 결혼 [뮤즈이... (기사 5건) https://news.nate.com/view/20270102n01092
 - 김희애, 이번엔 23살 연하남…'밀회'→'부부의 세계' 잇는 파격 로맨스 韓 ... (기사 2건) https://news.nate.com/view/20270102n01604
 - [속보]'현대家 며느리' 노현정, 20년만 친정 KBS 컴백…'옥문아' 출... (기사 2건) https://news.nate.com/view/20270102n02211
 - 베스티 다혜, 얼마나 살이 빠졌길래…5kg 증량 약속에 짬뽕·소주까지 (기사 1건) https://news.nate.com/view/20270102n01776
@@ -21,6 +20,7 @@
 - '헤르미온느 현실판' 엠마 왓슨, 옥스퍼드대 석사 취득…"꿈같은 일" [MH... (기사 1건) https://news.nate.com/view/20270102n02977
 - '차량 성관계 의혹' 박나래, 실제 자동차 내부 보니…"키 작아 발 닿을... (기사 1건) https://news.nate.com/view/20270102n04848
 - 임영웅, 성시경 시청자 다 속인 대국민 사기극…현봉식 당장 데뷔할 노래 ... (기사 2건) https://news.nate.com/view/20270102n01221
+- '대상' 유재석, 또 사고쳤다…시청률 4.8% 폭발→'3억 8천만' 쾌척한 韓 예... (기사 1건) https://news.nate.com/view/20270102n05324
 
 ## 최근 연예 기사
 - 장원영·뷔 아닌 박보영♥공명이었다…2027년 첫 연예계 커플 탄생 [종합] (www.xportsnews.com) https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjbjdNbGFxRVgtYUxWUlpmakNfWm9WRmhxTDF1Mk93TWVRTzJ4emdnNk1MRkctbEkwVmFxdE5xYWY5R2d3X0R5VXBXNDlxV05mSTdkaQ?oc=5

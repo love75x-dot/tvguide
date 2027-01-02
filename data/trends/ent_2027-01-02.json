@@ -1814,7 +1814,9 @@
     "'소속사 이적이 오작교?' 박보영♥공명, 4살 차 커플 탄생",
     "박보영♥공명 열애 인정 \"서로 호감, 조심스럽게 알아가는 단계\" [공식]",
     "박보영·공명, 스타 커플 탄생 \"호감 갖고 알아가는 단계\"",
-    "공명, 이하늬 만나고 이상형 변했다더니…'4살 연상' ♥박보영과 열애 [엑..."
+    "공명, 이하늬 만나고 이상형 변했다더니…'4살 연상' ♥박보영과 열애 [엑...",
+    "'뽀블리' 박보영과 연하男 공명, 즉각 시인한 '속사정' [이슈&톡]",
+    "이하늬가 이상형이라더니…'4살 연상' 박보영과 열애 인정한 공명, 과거 발..."
    ],
    "links": [
     "https://news.nate.com/view/20270101n15174",
@@ -1832,7 +1834,9 @@
     "https://news.nate.com/view/20270102n04032",
     "https://news.nate.com/view/20270102n05577",
     "https://news.nate.com/view/20270102n05572",
-    "https://news.nate.com/view/20270102n05711"
+    "https://news.nate.com/view/20270102n05711",
+    "https://news.nate.com/view/20270102n06486",
+    "https://news.nate.com/view/20270102n08345"
    ],
    "articles": [
     {
@@ -1914,6 +1918,16 @@
      "title": "공명, 이하늬 만나고 이상형 변했다더니…'4살 연상' ♥박보영과 열애 [엑...",
      "link": "https://news.nate.com/view/20270102n05711",
      "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "'뽀블리' 박보영과 연하男 공명, 즉각 시인한 '속사정' [이슈&톡]",
+     "link": "https://news.nate.com/view/20270102n06486",
+     "media": "티브이데일리"
+    },
+    {
+     "title": "이하늬가 이상형이라더니…'4살 연상' 박보영과 열애 인정한 공명, 과거 발...",
+     "link": "https://news.nate.com/view/20270102n08345",
+     "media": "헤럴드경제"
     }
    ],
    "first": "00:08",
@@ -1946,10 +1960,10 @@
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 1,
+    "nate_pop": 2,
     "nate_int": 1
    },
-   "count": 16,
+   "count": 18,
    "inrank": true
   },
   {
@@ -2458,7 +2472,7 @@
     "nate_int": 49
    },
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c52",
@@ -2510,13 +2524,15 @@
     "\"몽이가 결혼합니다\" MC몽, 미모의 ♥비연예인과 오늘(2일) 결혼 [뮤즈이...",
     "MC몽, 오늘(2일) 결혼하는 거 맞죠?…파혼설에 해킹 주장까지 [MD이슈]",
     "MC몽, 돌연 '파혼설'에 해킹 주장…오늘(2일) 결혼[스타이슈]",
-    "\"결국 1월 2일 결혼 취소?\" MC몽, 해킹 주장하더니…실제 결혼 '감감무소..."
+    "\"결국 1월 2일 결혼 취소?\" MC몽, 해킹 주장하더니…실제 결혼 '감감무소...",
+    "[단독] MC몽, 미모의 신부와 감격의 백년가약…마이크 든 결혼식 포착..."
    ],
    "links": [
     "https://news.nate.com/view/20270102n01092",
     "https://news.nate.com/view/20270102n01304",
     "https://news.nate.com/view/20270102n01053",
-    "https://news.nate.com/view/20270102n06958"
+    "https://news.nate.com/view/20270102n06958",
+    "https://news.nate.com/view/20270102n08305"
    ],
    "articles": [
     {
@@ -2538,6 +2554,11 @@
      "title": "\"결국 1월 2일 결혼 취소?\" MC몽, 해킹 주장하더니…실제 결혼 '감감무소...",
      "link": "https://news.nate.com/view/20270102n06958",
      "media": "헤럴드뮤즈"
+    },
+    {
+     "title": "[단독] MC몽, 미모의 신부와 감격의 백년가약…마이크 든 결혼식 포착...",
+     "link": "https://news.nate.com/view/20270102n08305",
+     "media": "일간스포츠"
     }
    ],
    "first": "08:10",
@@ -2562,10 +2583,10 @@
     "nate_int"
    ],
    "now": {
-    "nate_pop": 3,
-    "nate_int": 4
+    "nate_pop": 1,
+    "nate_int": 6
    },
-   "count": 4,
+   "count": 5,
    "inrank": true
   },
   {
@@ -2613,7 +2634,7 @@
     "nate_int"
    ],
    "now": {
-    "nate_int": 28
+    "nate_int": 29
    },
    "count": 2,
    "inrank": true

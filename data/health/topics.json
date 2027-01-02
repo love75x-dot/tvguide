@@ -4,7 +4,7 @@
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 20,
+   "count": 19,
    "angles": [
     "부작용"
    ],
@@ -440,25 +440,55 @@
    "name": "콜레스테롤",
    "kind": "질환·증상",
    "count": 3,
-   "angles": [],
+   "angles": [
+    "효능"
+   ],
    "items": [
     {
-     "title": "'좋은 콜레스테롤' HDL, 단백질 유연성이 콜레스테롤 제거 능력 좌우할...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634650",
-     "t": "2027-01-02T12:54:00+09:00",
-     "by": "mdtoday.co.kr"
+     "title": "가슴에 ‘작은 멍울’ 생긴 60대 여성… 유방암 아닌 ‘폐암 4기’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801140.html",
+     "t": "2027-01-01T23:01:00+09:00",
+     "by": "health.chosun.com"
     },
     {
-     "title": "매일유업, 구내식당 '썬화이버 밥' 추적연구..LDL 콜레스테롤 23mg/dL 감소",
-     "link": "http://www.breaknews.com/1265726",
-     "t": "2026-12-30T22:54:00+09:00",
-     "by": "breaknews.com"
+     "title": "HER2 넘어 TROP2로…유방암 ADC 치료 대상 넓어진다",
+     "link": "https://view.asiae.co.kr/article/2026123107460288582",
+     "t": "2026-12-31T09:59:00+09:00",
+     "by": "view.asiae.co.kr"
     },
     {
-     "title": "매일유업, 구내식당 식이섬유 연구 공개…혈당·콜레스테롤 변화 관찰",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=574291",
-     "t": "2026-12-30T18:00:00+09:00",
-     "by": "joongangenews.com"
+     "title": "일반 카메라로 유방암 생존자 재활 효과 확인…움직임의 질까지 평가한...",
+     "link": "https://www.ikunkang.com/news/articleView.html?idxno=52106",
+     "t": "2026-12-31T07:10:00+09:00",
+     "by": "ikunkang.com"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "동네의원서 혈압·당뇨 관리 시 연 최대 8만 원…한의원도 어르신 건강관...",
+     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979312",
+     "t": "2027-01-01T09:10:00+09:00",
+     "by": "medicalworldnews.co.kr"
+    },
+    {
+     "title": "\"혈압 재려 팔 조일 필요 없다?\"... 스마트워치로 고혈압 환자 찾아낸다",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72183",
+     "t": "2026-12-31T13:02:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "혈압 약 복용 시 가바 섭취 전 상담 필요",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=334814",
+     "t": "2026-12-31T10:38:00+09:00",
+     "by": "yakup.com"
     }
    ]
   },
@@ -631,6 +661,26 @@
      "link": "https://www.fnnews.com/news/202612310932109803",
      "t": "2026-12-31T09:40:00+09:00",
      "by": "fnnews.com"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "'좋은 콜레스테롤' HDL, 단백질 유연성이 콜레스테롤 제거 능력 좌우할...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634650",
+     "t": "2027-01-02T12:54:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "매일유업, 구내식당 '썬화이버 밥' 추적연구..LDL 콜레스테롤 23mg/dL 감소",
+     "link": "http://www.breaknews.com/1265726",
+     "t": "2026-12-30T22:54:00+09:00",
+     "by": "breaknews.com"
     }
    ]
   },

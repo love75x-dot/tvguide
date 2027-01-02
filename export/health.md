@@ -1,14 +1,14 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-02 13:10 (한국 시간)
+갱신: 2027-01-02 14:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 23건) · 많이 다룬 방향: 부작용, 먹는 법
+- **혈당** (질환·증상, 기사 21건) · 많이 다룬 방향: 부작용
 - **독감** (질환·증상, 기사 16건) · 많이 다룬 방향: 효능
-- **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법
 - **수면** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법
-- **콜레스테롤** (질환·증상, 기사 11건) · 많이 다룬 방향: 먹는 법
+- **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법
 - **당뇨** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 먹는 법
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능
 - **대장암** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
+- **콜레스테롤** (질환·증상, 기사 7건) · 많이 다룬 방향: 먹는 법
 - **고혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 먹는 법, 부작용
 - **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용, 먹는 법
 - **혈압** (질환·증상, 기사 5건) · 많이 다룬 방향: 먹는 법
@@ -18,6 +18,12 @@
 - **우울증** (질환·증상, 기사 3건) · 많이 다룬 방향: 효능
 
 ## 최근 24시간 건강 소식
+- 학습지 넘어 가족 건강 까지…교원 빨간펜의 변신 (newsis.com) https://www.newsis.com/view/NISX20261230_0003930169
+- 고개 30도 숙이면 목 부담 4배…‘거북목’ 예방 하려면 (segye.com) https://www.segye.com/newsView/20270102504540?OutUrl=naver
+- 구내식당 밥에 식이섬유 더했더니… 매일유업 직원들 ‘나쁜 콜레스테... (sportsworldi.com) https://www.sportsworldi.com/newsView/20270102504575
+- 2027년 국민건강보험공단 이사장 신년사 (pharmnews.com) https://www.pharmnews.com/news/articleView.html?idxno=309416
+- 침·추나요법 연구 , 세계 의료진과 공유… 자생한방병원 학술지 ‘PIM’... (sportsworldi.com) https://www.sportsworldi.com/newsView/20270102503616
+- 건강 은 왜 개헌의 문제일까 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299184&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
 - 송혜교의 루틴에서 발견한 ‘화장 잘 먹는 피부’의 조건 (wkorea.com) https://www.wkorea.com/2027/01/02/%ec%86%a1%ed%98%9c%ea%b5%90%ec%9d%98-%ec%b4%ac%ec%98%81-%ec%a0%84-%eb%a3%a8%ed%8b%b4%ec%97%90%ec%84%9c-%eb%b0%9c%ea%b2%ac%ed%95%9c-%ed%99%94%ec%9e%a5-%ec%9e%98-%eb%a8%b9%eb%8a%94-%ed%94%bc/?utm_source=naver&utm_medium=partnership
 - 당뇨 전 단계, 모두 당뇨병 되는 것 아니지만… '이런 경우'라면 주의 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101629.html
 - 귤껍질 속 하얀 줄 다 떼고 먹었는데…정작 몸에 좋은 성분 은 다 버리고... (khan.co.kr) https://www.khan.co.kr/article/202701021300001
@@ -42,9 +48,3 @@
 - 노화는 '엉덩이'에서 드러난다… 둔근 키워주는 '이 동작' 해보자 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101547.html
 - "면봉으로 귀 닦기 위험하다?"… 샤워 후 피해야 할 습관 5가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72093
 - [신년사] 국민건강보험공단 강청희 이사장 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172839&ref=naverpc
-- [신년사] "건강보험 50주년…모두의 건강복지플랫폼으로 새로운 50년 열... (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=11&nid=337303
-- 눈 속 이물감·눈물 흐름·충혈·눈부심 등이 주요 증상 추운 날씨에 실... (segye.com) https://www.segye.com/newsView/20270102503067?OutUrl=naver
-- [건강 100세를 위하여] 소량의 음주는 간 건강에 좋은가? (ggmedinews.com) http://www.ggmedinews.com/news/articleView.html?idxno=7189
-- 한파에 꽁꽁 언 몸…속부터 따뜻하게 해주는 음식 8가지 (kormedi.com) https://kormedi.com/?p=2935110
-- 이준석 "'조희대 탄핵 반대' 대학생 고작 10%, 레밍 효과 ?...괴물 꼰대 소... (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202701020012
-- “올해는 꼭 운동” 지키려면 목표부터 바꿔보세요 (segye.com) https://www.segye.com/newsView/20261231511616?OutUrl=naver

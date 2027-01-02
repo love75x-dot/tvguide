@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-02T13:10:52.808280+09:00",
+ "updated": "2027-01-02T14:08:52.158145+09:00",
  "car": [
   {
    "name": "인상",
-   "count": 58,
+   "count": 57,
    "items": [
     {
      "title": "테슬라, 6개월 만에 또 가격 인상…모델3 롱레인지 반 년새 810만원 올랐...",
@@ -39,7 +39,7 @@
   },
   {
    "name": "트럼프",
-   "count": 50,
+   "count": 49,
    "items": [
     {
      "title": "트럼프, 미국에 車공장 신·증설 기업 '10% 우대관세'",
@@ -75,7 +75,7 @@
   },
   {
    "name": "새해",
-   "count": 48,
+   "count": 47,
    "items": [
     {
      "title": "새해부터 이슈 몰고 다니는 테슬라…로봇 축구·차값 인상·FSD까지",
@@ -111,7 +111,7 @@
   },
   {
    "name": "수출",
-   "count": 37,
+   "count": 36,
    "items": [
     {
      "title": "中 저가 수출에...국내 기업 반덤핑 조사 신청 15건 '역대 최대'",
@@ -147,8 +147,14 @@
   },
   {
    "name": "전기차",
-   "count": 32,
+   "count": 30,
    "items": [
+    {
+     "title": "올해 전기차 사면 최대 193만원 더 낸다…구매 부담 확대",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900591",
+     "t": "2027-01-02T13:50:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
     {
      "title": "테슬라, 한국 전기차 가격 최대 170만원 올려…중국산 FSD 도입 여부 주...",
      "link": "https://www.jemin.com/news/articleView.html?idxno=856886",
@@ -172,18 +178,12 @@
      "link": "https://www.chosun.com/economy/auto/2027/01/02/BCWUI5UVKZH3NN3V3W4REH5VR4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "t": "2027-01-02T10:04:00+09:00",
      "by": "chosun.com"
-    },
-    {
-     "title": "3년 새 900만원 가까이 싸진 전기차···낮아진 구매 문턱",
-     "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=426118",
-     "t": "2027-01-02T10:00:00+09:00",
-     "by": "sisajournal-e.com"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 31,
+   "count": 30,
    "items": [
     {
      "title": "올해 공적주택 21만8000가구 공급…호남 반도체 산단·공공기관 이전도...",

@@ -1,13 +1,12 @@
 {
- "updated": "2027-01-02T13:10:52.808280+09:00",
+ "updated": "2027-01-02T14:08:52.158145+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 23,
+   "count": 21,
    "angles": [
-    "부작용",
-    "먹는 법"
+    "부작용"
    ],
    "items": [
     {
@@ -83,46 +82,6 @@
    ]
   },
   {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 13,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "'좋은 콜레스테롤' HDL, 단백질 유연성이 콜레스테롤 제거 능력 좌우할...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634650",
-     "t": "2027-01-02T12:54:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "몸에도 지구에도 좋은 최고 단백질은 '두부'",
-     "link": "https://www.dongascience.com/news/view/81696",
-     "t": "2027-01-02T08:00:00+09:00",
-     "by": "dongascience.com"
-    },
-    {
-     "title": "주먹밥에 참치·햄 대신 넣으세요… 단백질·식이섬유 더합니다",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101646.html",
-     "t": "2027-01-02T07:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "건강 한 60㎏ 노인 하루 60~72g… 겨울철 최소 두 끼는 '단백질 반찬' 올려...",
-     "link": "https://www.newsis.com/view/NISX20261231_0003930904",
-     "t": "2027-01-01T18:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "단백질 높은 견과류 7가지... \"땅콩 대신 뭘 먹을까?\"",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71994",
-     "t": "2027-01-01T07:00:00+09:00",
-     "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 13,
@@ -163,9 +122,9 @@
    ]
   },
   {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 11,
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 12,
    "angles": [
     "먹는 법"
    ],
@@ -177,28 +136,28 @@
      "by": "mdtoday.co.kr"
     },
     {
-     "title": "매일유업, 구내식당 '썬화이버 밥' 추적연구..LDL 콜레스테롤 23mg/dL 감소",
-     "link": "http://www.breaknews.com/1265726",
-     "t": "2026-12-30T22:54:00+09:00",
-     "by": "breaknews.com"
+     "title": "몸에도 지구에도 좋은 최고 단백질은 '두부'",
+     "link": "https://www.dongascience.com/news/view/81696",
+     "t": "2027-01-02T08:00:00+09:00",
+     "by": "dongascience.com"
     },
     {
-     "title": "매일유업, 구내식당 식이섬유 연구 공개…혈당·콜레스테롤 변화 관찰",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=574291",
-     "t": "2026-12-30T18:00:00+09:00",
-     "by": "joongangenews.com"
+     "title": "주먹밥에 참치·햄 대신 넣으세요… 단백질·식이섬유 더합니다",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101646.html",
+     "t": "2027-01-02T07:01:00+09:00",
+     "by": "health.chosun.com"
     },
     {
-     "title": "식약처 인정 원료인데…콜레스테롤에 좋다는 ‘홍국’ 유럽서 29일부터...",
-     "link": "https://kormedi.com/?p=2933221",
-     "t": "2026-12-30T17:05:00+09:00",
-     "by": "kormedi.com"
+     "title": "건강 한 60㎏ 노인 하루 60~72g… 겨울철 최소 두 끼는 '단백질 반찬' 올려...",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930904",
+     "t": "2027-01-01T18:00:00+09:00",
+     "by": "newsis.com"
     },
     {
-     "title": "매일유업, ‘썬화이버 밥’ 섭취 임직원 LDL 콜레스테롤 평균 23㎎/㎗ 감...",
-     "link": "https://www.swtvnews.com/news/newsview.php?ncode=1065591269317204",
-     "t": "2026-12-30T15:30:00+09:00",
-     "by": "swtvnews.com"
+     "title": "단백질 높은 견과류 7가지... \"땅콩 대신 뭘 먹을까?\"",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71994",
+     "t": "2027-01-01T07:00:00+09:00",
+     "by": "hidoc.co.kr"
     }
    ]
   },
@@ -320,6 +279,46 @@
      "link": "https://www.khan.co.kr/article/202612311556001",
      "t": "2026-12-31T15:56:00+09:00",
      "by": "khan.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "'좋은 콜레스테롤' HDL, 단백질 유연성이 콜레스테롤 제거 능력 좌우할...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634650",
+     "t": "2027-01-02T12:54:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "매일유업, 구내식당 '썬화이버 밥' 추적연구..LDL 콜레스테롤 23mg/dL 감소",
+     "link": "http://www.breaknews.com/1265726",
+     "t": "2026-12-30T22:54:00+09:00",
+     "by": "breaknews.com"
+    },
+    {
+     "title": "매일유업, 구내식당 식이섬유 연구 공개…혈당·콜레스테롤 변화 관찰",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=574291",
+     "t": "2026-12-30T18:00:00+09:00",
+     "by": "joongangenews.com"
+    },
+    {
+     "title": "식약처 인정 원료인데…콜레스테롤에 좋다는 ‘홍국’ 유럽서 29일부터...",
+     "link": "https://kormedi.com/?p=2933221",
+     "t": "2026-12-30T17:05:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "매일유업, ‘썬화이버 밥’ 섭취 임직원 LDL 콜레스테롤 평균 23㎎/㎗ 감...",
+     "link": "https://www.swtvnews.com/news/newsview.php?ncode=1065591269317204",
+     "t": "2026-12-30T15:30:00+09:00",
+     "by": "swtvnews.com"
     }
    ]
   },
@@ -595,46 +594,6 @@
    ]
   },
   {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "새해 기침 8주 넘었다면 이미 늦었다…감기 아닌 '3가지' 신호였다",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856449",
-     "t": "2026-12-31T07:14:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "[기고] 겨울철 반복되는 감기 증상, 초기부터 회복기까지 단계별 관리 ...",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890971",
-     "t": "2026-12-30T14:04:00+09:00",
-     "by": "gokorea.kr"
-    }
-   ]
-  },
-  {
-   "name": "갱년기",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "일반 식품 을 '갱년기 영양제'로 광고…구매대행업체 영업정지",
-     "link": "https://www.k-health.com/news/articleView.html?idxno=103254",
-     "t": "2026-12-31T09:46:00+09:00",
-     "by": "k-health.com"
-    },
-    {
-     "title": "남들은 춥다는데 나만 화끈… 겨울밤 잠을 깨우는 갱년기 증상",
-     "link": "https://edu.donga.com/news/articleView.html?idxno=114725",
-     "t": "2026-12-30T13:46:00+09:00",
-     "by": "edu.donga.com"
-    }
-   ]
-  },
-  {
    "name": "관절염",
    "kind": "질환·증상",
    "count": 2,
@@ -717,26 +676,6 @@
    ]
   },
   {
-   "name": "칼슘",
-   "kind": "영양제",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "뼈 건강에 칼슘만 챙겼다면?... 놓치지 말아야 할 '이 영양소'",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72112",
-     "t": "2027-01-01T09:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "교원 빨간펜, 단백질·칼슘·프로바이오틱스 담은 건기식 선보여",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612301406205066204ead0791_12",
-     "t": "2026-12-30T14:08:00+09:00",
-     "by": "lawissue.co.kr"
-    }
-   ]
-  },
-  {
    "name": "NMN",
    "kind": "영양제",
    "count": 1,
@@ -746,6 +685,20 @@
      "title": "새해 '역노화' NMN 매일 먹었다면 이미 늦었다…15개 실험이 뒤집었다",
      "link": "https://www.jemin.com/news/articleView.html?idxno=856651",
      "t": "2027-01-01T06:12:00+09:00",
+     "by": "jemin.com"
+    }
+   ]
+  },
+  {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "새해 기침 8주 넘었다면 이미 늦었다…감기 아닌 '3가지' 신호였다",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856449",
+     "t": "2026-12-31T07:14:00+09:00",
      "by": "jemin.com"
     }
    ]
@@ -764,6 +717,36 @@
      "link": "https://kormedi.com/?p=2934258",
      "t": "2026-12-31T09:06:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "갱년기",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "일반 식품 을 '갱년기 영양제'로 광고…구매대행업체 영업정지",
+     "link": "https://www.k-health.com/news/articleView.html?idxno=103254",
+     "t": "2026-12-31T09:46:00+09:00",
+     "by": "k-health.com"
+    }
+   ]
+  },
+  {
+   "name": "거북목",
+   "kind": "질환·증상",
+   "count": 1,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "고개 30도 숙이면 목 부담 4배…‘거북목’ 예방 하려면",
+     "link": "https://www.segye.com/newsView/20270102504540?OutUrl=naver",
+     "t": "2027-01-02T13:58:00+09:00",
+     "by": "segye.com"
     }
    ]
   },

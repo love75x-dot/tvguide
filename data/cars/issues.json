@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:10:56.338185+09:00",
+ "updated": "2027-01-02T13:10:52.808280+09:00",
  "car": [
   {
    "name": "인상",
@@ -39,7 +39,7 @@
   },
   {
    "name": "트럼프",
-   "count": 51,
+   "count": 50,
    "items": [
     {
      "title": "트럼프, 미국에 車공장 신·증설 기업 '10% 우대관세'",
@@ -111,7 +111,7 @@
   },
   {
    "name": "수출",
-   "count": 38,
+   "count": 37,
    "items": [
     {
      "title": "中 저가 수출에...국내 기업 반덤핑 조사 신청 15건 '역대 최대'",
@@ -147,8 +147,14 @@
   },
   {
    "name": "전기차",
-   "count": 33,
+   "count": 32,
    "items": [
+    {
+     "title": "테슬라, 한국 전기차 가격 최대 170만원 올려…중국산 FSD 도입 여부 주...",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856886",
+     "t": "2027-01-02T12:54:00+09:00",
+     "by": "jemin.com"
+    },
     {
      "title": "'韓침공' BYD·지커 작년 국내 11개월 판매, 현대차 ·기아 中현지 전기차...",
      "link": "https://www.newsis.com/view/NISX20261210_0003904243",
@@ -172,48 +178,42 @@
      "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=426118",
      "t": "2027-01-02T10:00:00+09:00",
      "by": "sisajournal-e.com"
-    },
-    {
-     "title": "배터리 구독… 전기차 3000만원에 탄다",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=368298",
-     "t": "2027-01-02T10:00:00+09:00",
-     "by": "smedaily.co.kr"
     }
    ]
   },
   {
-   "name": "최대호 안양시장",
-   "count": 11,
+   "name": "반도체",
+   "count": 31,
    "items": [
     {
-     "title": "[신년사] 최대호 안양시장 “도시의 가능성을 현실로…더 큰 도약 이끌...",
-     "link": "https://www.nspna.com/news/?mode=view&newsid=842975",
-     "t": "2027-01-01T17:54:00+09:00",
-     "by": "nspna.com"
+     "title": "올해 공적주택 21만8000가구 공급…호남 반도체 산단·공공기관 이전도...",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000102514",
+     "t": "2027-01-02T12:33:00+09:00",
+     "by": "jnilbo.com"
     },
     {
-     "title": "[신년사] 최대호 안양시장 \"시민의 행복·안양의 발전 위해 역량 집중\"",
-     "link": "https://www.newspim.com/news/view/20270101000124",
-     "t": "2027-01-01T17:52:00+09:00",
-     "by": "newspim.com"
+     "title": "AI 투자에 반도체 ‘맑음’, 기계·철강 등은 ‘흐림’",
+     "link": "https://kidd.co.kr/news/248664",
+     "t": "2027-01-02T09:06:00+09:00",
+     "by": "kidd.co.kr"
     },
     {
-     "title": "[2027 신년사] 최대호 안양시장, 경부선 7.5㎞ 지하화·박달스마트시티...",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3462875",
-     "t": "2027-01-01T15:52:00+09:00",
-     "by": "newscj.com"
+     "title": "‘왕의 귀환’ 젠슨 황, CES 무대 오른다…AI 반도체 패권 경쟁 더 뜨거...",
+     "link": "https://biz.heraldcorp.com/article/10985808?ref=naver",
+     "t": "2027-01-02T09:01:00+09:00",
+     "by": "biz.heraldcorp.com"
     },
     {
-     "title": "[신년사] 최대호 안양시장 신년사 \"도시의 가능성을 현실로…안양의 더...",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892688",
-     "t": "2027-01-01T13:10:00+09:00",
-     "by": "getnews.co.kr"
+     "title": "[4만달러 시대②]반도체 다음 단계로…미래 먹거리 키워야",
+     "link": "https://www.press9.kr/news/articleView.html?idxno=90075",
+     "t": "2027-01-02T09:00:00+09:00",
+     "by": "press9.kr"
     },
     {
-     "title": "최대호 안양시장 신년사 “안양의 더 큰 도약 이끌 것”",
-     "link": "https://www.viva100.com/article/20270101500087",
-     "t": "2027-01-01T13:00:00+09:00",
-     "by": "viva100.com"
+     "title": "[동북아 정세 브리핑] 中 AI법에 대외 반격 조항·美 반도체 수출통제 강...",
+     "link": "http://kor.theasian.asia/archives/428668",
+     "t": "2027-01-02T08:26:00+09:00",
+     "by": "kor.theasian.asia"
     }
    ]
   }

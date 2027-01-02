@@ -1,14 +1,13 @@
 {
- "updated": "2027-01-02T12:10:56.338185+09:00",
+ "updated": "2027-01-02T13:10:52.808280+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 25,
+   "count": 23,
    "angles": [
     "부작용",
-    "먹는 법",
-    "에 좋은"
+    "먹는 법"
    ],
    "items": [
     {
@@ -84,6 +83,46 @@
    ]
   },
   {
+   "name": "단백질",
+   "kind": "영양제",
+   "count": 13,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "'좋은 콜레스테롤' HDL, 단백질 유연성이 콜레스테롤 제거 능력 좌우할...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634650",
+     "t": "2027-01-02T12:54:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "몸에도 지구에도 좋은 최고 단백질은 '두부'",
+     "link": "https://www.dongascience.com/news/view/81696",
+     "t": "2027-01-02T08:00:00+09:00",
+     "by": "dongascience.com"
+    },
+    {
+     "title": "주먹밥에 참치·햄 대신 넣으세요… 단백질·식이섬유 더합니다",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101646.html",
+     "t": "2027-01-02T07:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "건강 한 60㎏ 노인 하루 60~72g… 겨울철 최소 두 끼는 '단백질 반찬' 올려...",
+     "link": "https://www.newsis.com/view/NISX20261231_0003930904",
+     "t": "2027-01-01T18:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "단백질 높은 견과류 7가지... \"땅콩 대신 뭘 먹을까?\"",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71994",
+     "t": "2027-01-01T07:00:00+09:00",
+     "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
    "name": "수면",
    "kind": "운동·생활",
    "count": 13,
@@ -124,54 +163,19 @@
    ]
   },
   {
-   "name": "단백질",
-   "kind": "영양제",
-   "count": 12,
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 11,
    "angles": [
     "먹는 법"
    ],
    "items": [
     {
-     "title": "몸에도 지구에도 좋은 최고 단백질은 '두부'",
-     "link": "https://www.dongascience.com/news/view/81696",
-     "t": "2027-01-02T08:00:00+09:00",
-     "by": "dongascience.com"
+     "title": "'좋은 콜레스테롤' HDL, 단백질 유연성이 콜레스테롤 제거 능력 좌우할...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634650",
+     "t": "2027-01-02T12:54:00+09:00",
+     "by": "mdtoday.co.kr"
     },
-    {
-     "title": "주먹밥에 참치·햄 대신 넣으세요… 단백질·식이섬유 더합니다",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101646.html",
-     "t": "2027-01-02T07:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "건강 한 60㎏ 노인 하루 60~72g… 겨울철 최소 두 끼는 '단백질 반찬' 올려...",
-     "link": "https://www.newsis.com/view/NISX20261231_0003930904",
-     "t": "2027-01-01T18:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "단백질 높은 견과류 7가지... \"땅콩 대신 뭘 먹을까?\"",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71994",
-     "t": "2027-01-01T07:00:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "[사이테크+] 설탕보다 10만배 달콤한 단백질 타우마틴은 어떻게 단맛을...",
-     "link": "https://www.yna.co.kr/view/AKR20261230128400009?input=1195m",
-     "t": "2027-01-01T01:00:00+09:00",
-     "by": "yna.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 11,
-   "angles": [
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
     {
      "title": "매일유업, 구내식당 '썬화이버 밥' 추적연구..LDL 콜레스테롤 23mg/dL 감소",
      "link": "http://www.breaknews.com/1265726",
@@ -195,12 +199,47 @@
      "link": "https://www.swtvnews.com/news/newsview.php?ncode=1065591269317204",
      "t": "2026-12-30T15:30:00+09:00",
      "by": "swtvnews.com"
+    }
+   ]
+  },
+  {
+   "name": "당뇨",
+   "kind": "질환·증상",
+   "count": 9,
+   "angles": [
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "당뇨 전 단계, 모두 당뇨병 되는 것 아니지만… '이런 경우'라면 주의",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101629.html",
+     "t": "2027-01-02T13:01:00+09:00",
+     "by": "health.chosun.com"
     },
     {
-     "title": "매일유업, '셀렉스 썬화이버' 추적연구로 혈당 ·콜레스테롤 개선 확인",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029995",
-     "t": "2026-12-30T14:46:00+09:00",
-     "by": "nbntv.co.kr"
+     "title": "동네의원서 혈압·당뇨 관리 시 연 최대 8만 원…한의원도 어르신 건강관...",
+     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979312",
+     "t": "2027-01-01T09:10:00+09:00",
+     "by": "medicalworldnews.co.kr"
+    },
+    {
+     "title": "심뇌혈관·당뇨 사망 줄었는데 알츠하이머 사망은 증가··· 인지건강 관...",
+     "link": "https://www.khan.co.kr/article/202612312115001",
+     "t": "2026-12-31T21:15:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "\"당뇨 없어도 혈당 관리해야\"…내분비내과 교수가 꼽은 3주 생활 습관",
+     "link": "https://www.newsis.com/view/NISX20261230_0003928907",
+     "t": "2026-12-31T01:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "같은 지중해식 식단인데 당뇨 발병률 31% 차이…무엇이 달랐나",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61074",
+     "t": "2026-12-30T23:06:00+09:00",
+     "by": "weekly.chosun.com"
     }
    ]
   },
@@ -245,50 +284,49 @@
    ]
   },
   {
-   "name": "당뇨",
+   "name": "대장암",
    "kind": "질환·증상",
    "count": 8,
    "angles": [
-    "먹는 법",
     "부작용"
    ],
    "items": [
     {
-     "title": "동네의원서 혈압·당뇨 관리 시 연 최대 8만 원…한의원도 어르신 건강관...",
-     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979312",
-     "t": "2027-01-01T09:10:00+09:00",
-     "by": "medicalworldnews.co.kr"
+     "title": "유세윤도 제거한 대장암 '씨앗'…작아도 안심 못 하는 이유[한 장으로 ...",
+     "link": "https://www.mt.co.kr/thebio/2027/01/02/2027010209594097267",
+     "t": "2027-01-02T12:10:00+09:00",
+     "by": "mt.co.kr"
     },
     {
-     "title": "심뇌혈관·당뇨 사망 줄었는데 알츠하이머 사망은 증가··· 인지건강 관...",
-     "link": "https://www.khan.co.kr/article/202612312115001",
-     "t": "2026-12-31T21:15:00+09:00",
+     "title": "전이성 대장암 신약에 건보 적용…‘약값 걱정’ 2000명, 한시름 놨다",
+     "link": "https://www.khan.co.kr/article/202612312015015",
+     "t": "2026-12-31T20:15:00+09:00",
      "by": "khan.co.kr"
     },
     {
-     "title": "\"당뇨 없어도 혈당 관리해야\"…내분비내과 교수가 꼽은 3주 생활 습관",
-     "link": "https://www.newsis.com/view/NISX20261230_0003928907",
-     "t": "2026-12-31T01:00:00+09:00",
-     "by": "newsis.com"
+     "title": "“암 최악 조합 매일 먹었다”…그 한의사가 놓친 대장암 신호",
+     "link": "https://www.joongang.co.kr/article/25492479",
+     "t": "2026-12-31T16:06:00+09:00",
+     "by": "joongang.co.kr"
     },
     {
-     "title": "같은 지중해식 식단인데 당뇨 발병률 31% 차이…무엇이 달랐나",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61074",
-     "t": "2026-12-30T23:06:00+09:00",
-     "by": "weekly.chosun.com"
+     "title": "새해부터 전이성 대장암 3차 치료제도 건보 적용···희귀질환 77개 본...",
+     "link": "https://www.khan.co.kr/article/202612311556001",
+     "t": "2026-12-31T15:56:00+09:00",
+     "by": "khan.co.kr"
     },
     {
-     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
-     "link": "https://www.wikitree.co.kr/articles/1187811",
-     "t": "2026-12-30T19:36:00+09:00",
-     "by": "wikitree.co.kr"
+     "title": "“비싼 약값에 치료 포기했는데”···새해부터 전이성 대장암 3차 치료...",
+     "link": "https://www.khan.co.kr/article/202612311556001",
+     "t": "2026-12-31T15:56:00+09:00",
+     "by": "khan.co.kr"
     }
    ]
   },
   {
    "name": "고혈압",
    "kind": "질환·증상",
-   "count": 7,
+   "count": 6,
    "angles": [
     "먹는 법",
     "부작용"
@@ -323,46 +361,6 @@
      "link": "https://www.joongang.co.kr/article/25492134",
      "t": "2026-12-30T17:09:00+09:00",
      "by": "joongang.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "대장암",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "전이성 대장암 신약에 건보 적용…‘약값 걱정’ 2000명, 한시름 놨다",
-     "link": "https://www.khan.co.kr/article/202612312015015",
-     "t": "2026-12-31T20:15:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "“암 최악 조합 매일 먹었다”…그 한의사가 놓친 대장암 신호",
-     "link": "https://www.joongang.co.kr/article/25492479",
-     "t": "2026-12-31T16:06:00+09:00",
-     "by": "joongang.co.kr"
-    },
-    {
-     "title": "새해부터 전이성 대장암 3차 치료제도 건보 적용···희귀질환 77개 본...",
-     "link": "https://www.khan.co.kr/article/202612311556001",
-     "t": "2026-12-31T15:56:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "“비싼 약값에 치료 포기했는데”···새해부터 전이성 대장암 3차 치료...",
-     "link": "https://www.khan.co.kr/article/202612311556001",
-     "t": "2026-12-31T15:56:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "\"우리 집안 암, 우연일까 유전일까\"...난소암, 대장암 확인해야 [헬스체...",
-     "link": "https://www.fnnews.com/news/202612311105507920",
-     "t": "2026-12-31T11:18:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },
@@ -637,29 +635,6 @@
    ]
   },
   {
-   "name": "골다공증",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [
-    "에 좋은",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "골다공증, 골밀도보다 골절 예방이 우선",
-     "link": "https://sports.khan.co.kr/article/202701020526003?pt=nv",
-     "t": "2027-01-02T05:27:00+09:00",
-     "by": "sports.khan.co.kr"
-    },
-    {
-     "title": "골절 위험 큰 '골다공증', 겨울철 낙상에 더 주의해야",
-     "link": "http://www.medisobizanews.com/news/articleView.html?idxno=146152",
-     "t": "2026-12-30T12:52:00+09:00",
-     "by": "medisobizanews.com"
-    }
-   ]
-  },
-  {
    "name": "관절염",
    "kind": "질환·증상",
    "count": 2,
@@ -807,16 +782,18 @@
    ]
   },
   {
-   "name": "고지혈증",
+   "name": "골다공증",
    "kind": "질환·증상",
    "count": 1,
-   "angles": [],
+   "angles": [
+    "에 좋은"
+   ],
    "items": [
     {
-     "title": "고혈압과 고지혈증, 우리가 알고 있는 건강 상식은 과연 맞을까? / 삼성...",
-     "link": "http://aftertherain.kr/sub/contents/view.php?seq=98710",
-     "t": "2026-12-30T12:32:00+09:00",
-     "by": "aftertherain.kr"
+     "title": "골다공증, 골밀도보다 골절 예방이 우선",
+     "link": "https://sports.khan.co.kr/article/202701020526003?pt=nv",
+     "t": "2027-01-02T05:27:00+09:00",
+     "by": "sports.khan.co.kr"
     }
    ]
   },
@@ -847,6 +824,20 @@
      "link": "https://www.dongascience.com/news/view/81696",
      "t": "2027-01-02T08:00:00+09:00",
      "by": "dongascience.com"
+    }
+   ]
+  },
+  {
+   "name": "땅콩",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "단백질 높은 견과류 7가지... \"땅콩 대신 뭘 먹을까?\"",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71994",
+     "t": "2027-01-01T07:00:00+09:00",
+     "by": "hidoc.co.kr"
     }
    ]
   }

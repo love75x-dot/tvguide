@@ -1,15 +1,15 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-02 12:10 (한국 시간)
+갱신: 2027-01-02 13:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **혈당** (질환·증상, 기사 23건) · 많이 다룬 방향: 부작용, 먹는 법
 - **독감** (질환·증상, 기사 16건) · 많이 다룬 방향: 효능
+- **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법
 - **수면** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법
-- **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법
-- **콜레스테롤** (질환·증상, 기사 11건) · 많이 다룬 방향: 먹는 법, 부작용
+- **콜레스테롤** (질환·증상, 기사 11건) · 많이 다룬 방향: 먹는 법
+- **당뇨** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용, 먹는 법
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능
-- **당뇨** (질환·증상, 기사 8건) · 많이 다룬 방향: 먹는 법, 부작용
-- **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 먹는 법, 부작용
-- **대장암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
+- **대장암** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
+- **고혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 먹는 법, 부작용
 - **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용, 먹는 법
 - **혈압** (질환·증상, 기사 5건) · 많이 다룬 방향: 먹는 법
 - **유방암** (질환·증상, 기사 4건) · 많이 다룬 방향: 효능
@@ -18,8 +18,15 @@
 - **우울증** (질환·증상, 기사 3건) · 많이 다룬 방향: 효능
 
 ## 최근 24시간 건강 소식
+- 송혜교의 루틴에서 발견한 ‘화장 잘 먹는 피부’의 조건 (wkorea.com) https://www.wkorea.com/2027/01/02/%ec%86%a1%ed%98%9c%ea%b5%90%ec%9d%98-%ec%b4%ac%ec%98%81-%ec%a0%84-%eb%a3%a8%ed%8b%b4%ec%97%90%ec%84%9c-%eb%b0%9c%ea%b2%ac%ed%95%9c-%ed%99%94%ec%9e%a5-%ec%9e%98-%eb%a8%b9%eb%8a%94-%ed%94%bc/?utm_source=naver&utm_medium=partnership
+- 당뇨 전 단계, 모두 당뇨병 되는 것 아니지만… '이런 경우'라면 주의 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101629.html
+- 귤껍질 속 하얀 줄 다 떼고 먹었는데…정작 몸에 좋은 성분 은 다 버리고... (khan.co.kr) https://www.khan.co.kr/article/202701021300001
+- 스트레스 받으면 오히려 더 걷는다고?… 연구 결과 는 달랐다 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72189
+- '좋은 콜레스테롤' HDL, 단백질 유연성이 콜레스테롤 제거 능력 좌우할... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634650
+- 기온 급강하에 몸도 비상…주의해야 할 질환 '총정리' (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103287
 - 세븐일렉 '헬스앤유' 해킹…건강 측정 기록부터 AI 상담·탈퇴 회원 정보... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210665
 - 개그맨 유세윤 대장서 발견된 '암 씨앗', 놓쳤다면…[한 장으로 보는 건... (mt.co.kr) https://www.mt.co.kr/thebio/2027/01/02/2027010209594097267
+- 유세윤도 제거한 대장암 '씨앗'…작아도 안심 못 하는 이유[한 장으로 ... (mt.co.kr) https://www.mt.co.kr/thebio/2027/01/02/2027010209594097267
 - “견과류, 종류에 따라 영양은 천차만별”…가장 몸에 좋은 견과류 1위... (kormedi.com) https://kormedi.com/?p=2934226
 - 미워할 수 없는 사람들, 인간관계가 노화에 미치는 영향 (bbc.com) https://www.bbc.com/korean/articles/cmkgg41ye469o?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D
 - 화장실 가기 힘들 때, 연구로 증명된 '변비 완화 식품' 3가지 먹어보자 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101567.html
@@ -41,10 +48,3 @@
 - 한파에 꽁꽁 언 몸…속부터 따뜻하게 해주는 음식 8가지 (kormedi.com) https://kormedi.com/?p=2935110
 - 이준석 "'조희대 탄핵 반대' 대학생 고작 10%, 레밍 효과 ?...괴물 꼰대 소... (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202701020012
 - “올해는 꼭 운동” 지키려면 목표부터 바꿔보세요 (segye.com) https://www.segye.com/newsView/20261231511616?OutUrl=naver
-- “그저 피곤한 줄 알았는데”…김인석, 29세에 발견한 암 [ 건강 팩트체크... (donga.com) https://www.donga.com/news/Health/article/all/20261231/135299804/2
-- 가공 식품 장보기 잦아졌다…고를 땐 ‘가격’부터[食세계] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01262806648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 중성지방 높다면 기름진 음식뿐 아니라 탄수화물·당류도 줄여야 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01203766648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 혼자 사는 것보다 혼자 먹는 게 문제?…혼밥과 당뇨병의 뜻밖의 연관성 (kizmom.com) https://www.kizmom.com/news/articleView.html?idxno=115041
-- 근육 읽고 AI가 코칭…차세대 운동복 나온다 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20270101174241
-- "빨간 홍합만 골라 먹었는데"…알고 보니 전부 암컷?[씨뷰어] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01200486648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- “라면에 넣는다” 백진희, 혈관에 좋은 ‘알싸한 채소’ 먹던데? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801733.html

@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02T12:10:56.338185+09:00",
+ "updated": "2027-01-02T13:10:52.808280+09:00",
  "topics": [
   {
    "name": "K리그",
    "kind": "축구",
-   "count": 130,
+   "count": 133,
    "angles": [
     "이적·계약",
     "대표팀",
@@ -12,6 +12,24 @@
     "경기 결과"
    ],
    "items": [
+    {
+     "title": "[오피셜] '벤투호 전북' 2호 영입 성공... '멀티 날개' 박철우 \" K리그 대...",
+     "link": "https://www.starnewskorea.com/sports/2027/01/02/2027010213005648386",
+     "t": "2027-01-02T13:07:00+09:00",
+     "by": "starnewskorea.com"
+    },
+    {
+     "title": "[공식발표] 'K리그1 막강 중원 완성'...제주 '국가대표 출신 MF' 김동현 ...",
+     "link": "https://www.mydaily.co.kr/page/view/2027010210494450279",
+     "t": "2027-01-02T12:36:00+09:00",
+     "by": "mydaily.co.kr"
+    },
+    {
+     "title": "K리그 1 부천, 안양서 뛰던 베테랑 MF 김정현 영입",
+     "link": "https://www.newsis.com/view/NISX20270102_0003932643",
+     "t": "2027-01-02T12:21:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "K리그1 제주, 국가대표 출신 미드필더 김동현 영입",
      "link": "https://www.newsis.com/view/NISX20270102_0003932635",
@@ -23,24 +41,6 @@
      "link": "https://www.sportsworldi.com/newsView/20270102503974",
      "t": "2027-01-02T12:03:00+09:00",
      "by": "sportsworldi.com"
-    },
-    {
-     "title": "K리그 1 강원, 2004년생 미드필더 손휘 품었다",
-     "link": "https://www.newsis.com/view/NISX20270102_0003932626",
-     "t": "2027-01-02T11:49:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "프로축구 K리그 1 서울, 공격수 이건희 영입",
-     "link": "https://www.newsis.com/view/NISX20270102_0003932605",
-     "t": "2027-01-02T11:24:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "[오피셜]골문 불안 씻는다! 승격에 목숨 건 서울 이랜드, ' K리그 2 최다 클...",
-     "link": "https://www.sportschosun.com/football/2027-01-02/202701020100005200000228",
-     "t": "2027-01-02T11:18:00+09:00",
-     "by": "sportschosun.com"
     }
    ]
   },
@@ -213,12 +213,18 @@
   {
    "name": "이정후",
    "kind": "야구",
-   "count": 14,
+   "count": 15,
    "angles": [
     "이적·계약",
     "대표팀"
    ],
    "items": [
+    {
+     "title": "‘ 이정후 팀 사장’ 버스터 포지, 명예의 전당 첫 도전서 헌액 눈앞",
+     "link": "https://www.joongang.co.kr/article/25492825",
+     "t": "2027-01-02T12:58:00+09:00",
+     "by": "joongang.co.kr"
+    },
     {
      "title": "대충격! 이정후 돈 퍼줄 땐 언제고 이제와 부담스럽다? → 1500억 메가딜...",
      "link": "https://www.sportschosun.com/baseball/2027-01-02/202701020100006050000301",
@@ -242,12 +248,6 @@
      "link": "https://www.starnewskorea.com/sports/2027/01/02/2027010200542916984",
      "t": "2027-01-02T01:31:00+09:00",
      "by": "starnewskorea.com"
-    },
-    {
-     "title": "' 이정후 가 트레이드 예상 명단 들었다' SF 방침 바뀌었나…'연봉 보조해...",
-     "link": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028101",
-     "t": "2027-01-02T00:16:00+09:00",
-     "by": "spotvnews.co.kr"
     }
    ]
   },
@@ -334,6 +334,47 @@
    ]
   },
   {
+   "name": "엄지성",
+   "kind": "축구",
+   "count": 10,
+   "angles": [
+    "경기 결과",
+    "대표팀"
+   ],
+   "items": [
+    {
+     "title": "엄지성, 새해 첫날부터 골...5 경기 연속 공격포인트",
+     "link": "https://www.ytn.co.kr/_ln/0107_202701021252246496",
+     "t": "2027-01-02T12:52:00+09:00",
+     "by": "ytn.co.kr"
+    },
+    {
+     "title": "'누구도 막을 수 없다!' 엄지성, 최근 7 경기 6골+5 경기 연속 공격포인트...",
+     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701968",
+     "t": "2027-01-02T12:43:00+09:00",
+     "by": "interfootball.co.kr"
+    },
+    {
+     "title": "스완지 엄지성, 정미년 '새해 첫 골'로 5연속 공격포인트(종합)",
+     "link": "https://www.newsis.com/view/NISX20270102_0003932569",
+     "t": "2027-01-02T10:09:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "엄지성, 정미년 새해 첫 골 작렬…5연속 공격포인트",
+     "link": "https://www.newsis.com/view/NISX20270102_0003932535",
+     "t": "2027-01-02T09:49:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "뜨거운 엄지성·김민수 ‘아시안컵 연기 아쉽네’",
+     "link": "https://www.dailian.co.kr/news/view/1734825/?sc=Naver",
+     "t": "2027-01-02T09:31:00+09:00",
+     "by": "dailian.co.kr"
+    }
+   ]
+  },
+  {
    "name": "페이커",
    "kind": "기타 종목",
    "count": 9,
@@ -368,47 +409,6 @@
      "link": "https://www.xportsnews.com/article/2233964",
      "t": "2026-12-31T17:00:00+09:00",
      "by": "xportsnews.com"
-    }
-   ]
-  },
-  {
-   "name": "엄지성",
-   "kind": "축구",
-   "count": 8,
-   "angles": [
-    "경기 결과",
-    "대표팀"
-   ],
-   "items": [
-    {
-     "title": "스완지 엄지성, 정미년 '새해 첫 골'로 5연속 공격포인트(종합)",
-     "link": "https://www.newsis.com/view/NISX20270102_0003932569",
-     "t": "2027-01-02T10:09:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "엄지성, 정미년 새해 첫 골 작렬…5연속 공격포인트",
-     "link": "https://www.newsis.com/view/NISX20270102_0003932535",
-     "t": "2027-01-02T09:49:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "뜨거운 엄지성·김민수 ‘아시안컵 연기 아쉽네’",
-     "link": "https://www.dailian.co.kr/news/view/1734825/?sc=Naver",
-     "t": "2027-01-02T09:31:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "'7G 6골 2도움' 엄지성, 새해 첫 경기 부터 골 폭발…스완지 5 경기 무승 ...",
-     "link": "https://www.newspim.com/news/view/20270102000003",
-     "t": "2027-01-02T02:28:00+09:00",
-     "by": "newspim.com"
-    },
-    {
-     "title": "폭풍 질주에 원더골까지…엄지성 '엄지 척'",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917079&plink=ORI&cooper=NAVER",
-     "t": "2026-12-30T21:19:00+09:00",
-     "by": "sbs.co.kr"
     }
    ]
   },

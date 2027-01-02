@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-02 15:10 (한국 시간)
+갱신: 2027-01-02 16:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 20건) · 많이 다룬 방향: 부작용
 - **독감** (질환·증상, 기사 16건) · 많이 다룬 방향: 효능
@@ -10,14 +10,17 @@
 - **대장암** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
 - **고혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 먹는 법, 부작용
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
-- **콜레스테롤** (질환·증상, 기사 5건) · 많이 다룬 방향: 먹는 법
-- **혈압** (질환·증상, 기사 5건) · 많이 다룬 방향: 먹는 법
 - **유방암** (질환·증상, 기사 4건) · 많이 다룬 방향: 효능
+- **콜레스테롤** (질환·증상, 기사 4건)
+- **혈압** (질환·증상, 기사 4건) · 많이 다룬 방향: 먹는 법
 - **견과류** (식품·제철, 기사 3건) · 많이 다룬 방향: 에 좋은
 - **우울증** (질환·증상, 기사 3건) · 많이 다룬 방향: 효능
 - **유산균** (영양제, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- “장 염증 줄여준다” 과일·채소를 더 먹어야 할 이유 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902803.html
+- FDA 혁신치료제 지정에도 매각 검토…마이크로바이옴 선도 기업의 속사... (g-enews.com) https://www.g-enews.com/view.php?ud=202701011626234757fda4f5ab74_1
+- [Med. report] 50세 이상 10명 중 6명 골감소·골다공증…새해 뼈 건강 점... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217796
 - 노인, 빈혈 놔두면 안 되겠네… 치매 위험 높았다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901854.html
 - 백남종 서울대병원장 "올해 부산 기장중입자치료센터 개원" (wikileaks-kr.org) https://www.wikileaks-kr.org/news/articleView.html?idxno=197332
 - 학습지 넘어 가족 건강 까지…교원 빨간펜의 변신 (newsis.com) https://www.newsis.com/view/NISX20261230_0003930169
@@ -45,6 +48,3 @@
 - 생애 첫 1000일 설탕 제한…성인기 콩팥건강과도 연관 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103286
 - “은행 달력은 재물운, 병원 달력은 건강운” (sportsworldi.com) https://www.sportsworldi.com/newsView/20270102503338
 - 뇌 노화 늦추려면 식단부터 바꿔라…치매 예방에 도움 되는 5가지 두뇌... (kormedi.com) https://kormedi.com/?p=2935119
-- 레미마졸람 활용 위루술 65명 모두 성공…양산부산대병원 연구 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425675
-- "마음 아플 땐 움직여라"…우울증 완화 효과 본 '이 운동 ' (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261231165740LjM
-- 노화는 '엉덩이'에서 드러난다… 둔근 키워주는 '이 동작' 해보자 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101547.html

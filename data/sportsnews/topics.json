@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02T15:10:55.653808+09:00",
+ "updated": "2027-01-02T16:08:47.557274+09:00",
  "topics": [
   {
    "name": "K리그",
    "kind": "축구",
-   "count": 136,
+   "count": 137,
    "angles": [
     "이적·계약",
     "대표팀",
@@ -12,6 +12,18 @@
     "경기 결과"
    ],
    "items": [
+    {
+     "title": "K리그 1 강원, 부산서 뛴 미드필더 손휘·센터백 김동욱 영입",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008920352&plink=ORI&cooper=NAVER",
+     "t": "2027-01-02T15:53:00+09:00",
+     "by": "sbs.co.kr"
+    },
+    {
+     "title": "K리그 1 전북, 박철우 영입하며 측면 수비 보강",
+     "link": "https://www.newsis.com/view/NISX20270102_0003932692",
+     "t": "2027-01-02T15:21:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "K리그 1 강원, 부산서 뛴 미드필더 손휘·센터백 김동욱 영입(종합)",
      "link": "https://www.yna.co.kr/view/AKR20270102030351007?input=1195m",
@@ -29,18 +41,6 @@
      "link": "https://www.news1.kr/sports/soccer/6405647",
      "t": "2027-01-02T14:37:00+09:00",
      "by": "news1.kr"
-    },
-    {
-     "title": "[오피셜] '벤투호 전북' 2호 영입 성공... '멀티 날개' 박철우 \" K리그 대...",
-     "link": "https://www.starnewskorea.com/sports/2027/01/02/2027010213005648386",
-     "t": "2027-01-02T13:07:00+09:00",
-     "by": "starnewskorea.com"
-    },
-    {
-     "title": "[공식발표] 'K리그1 막강 중원 완성'...제주 '국가대표 출신 MF' 김동현 ...",
-     "link": "https://www.mydaily.co.kr/page/view/2027010210494450279",
-     "t": "2027-01-02T12:36:00+09:00",
-     "by": "mydaily.co.kr"
     }
    ]
   },
@@ -297,11 +297,18 @@
   {
    "name": "V리그",
    "kind": "배구",
-   "count": 11,
+   "count": 12,
    "angles": [
-    "경기 결과"
+    "경기 결과",
+    "대표팀"
    ],
    "items": [
+    {
+     "title": "고개 갸웃한 마나베 감독 \" V리그 오버넷 로컬룰, 잘 납득되지 않아\"",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900595",
+     "t": "2027-01-02T15:30:00+09:00",
+     "by": "hansbiz.co.kr"
+    },
     {
      "title": "황연주, V리그 서브 461개 기록 안고 은퇴…서브 부문 첫 신기록상 수상",
      "link": "https://www.wikitree.co.kr/articles/1188401",
@@ -325,12 +332,6 @@
      "link": "https://www.stnsports.co.kr/news/articleView.html?idxno=327164",
      "t": "2027-01-02T02:45:00+09:00",
      "by": "stnsports.co.kr"
-    },
-    {
-     "title": "\"잘 못 했 음\" 한마디면 끝이다 → 팬들은 1도 관심없는 기싸움, V리그 ...",
-     "link": "https://www.sportschosun.com/volleyball/2027-01-02/202701020100005350000237",
-     "t": "2027-01-02T00:20:00+09:00",
-     "by": "sportschosun.com"
     }
    ]
   },
@@ -416,11 +417,18 @@
   {
    "name": "KBL",
    "kind": "농구",
-   "count": 7,
+   "count": 8,
    "angles": [
+    "경기 결과",
     "대표팀"
    ],
    "items": [
+    {
+     "title": "[기록] 대기록 작성한 이재도, KBL 역대 14번째 700스틸 달성",
+     "link": "https://m.sports.naver.com/basketball/article/065/0000307224",
+     "t": "2027-01-02T15:29:00+09:00",
+     "by": ""
+    },
     {
      "title": "[AI프리뷰] 2일 KBL 대구 한국가스공사-KT전...이주영 vs 이동근, 신인 대...",
      "link": "https://www.newspim.com/news/view/20270101000165",
@@ -444,12 +452,6 @@
      "link": "http://www.rookie.co.kr/news/articleView.html?idxno=133627",
      "t": "2026-12-31T23:00:00+09:00",
      "by": "rookie.co.kr"
-    },
-    {
-     "title": "이디야, 한 해 끝날 밤 ' KBL 농구 축제' 참여... 소비자들과 함께 새해 맞...",
-     "link": "http://www.newsbrite.net/news/articleView.html?idxno=202413",
-     "t": "2026-12-31T22:38:00+09:00",
-     "by": "newsbrite.net"
     }
    ]
   },

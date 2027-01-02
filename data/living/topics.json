@@ -1,14 +1,12 @@
 {
- "updated": "2027-01-02T15:10:55.653808+09:00",
+ "updated": "2027-01-02T16:08:47.557274+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 27,
+   "count": 23,
    "angles": [
-    "주의",
-    "방법",
-    "절약"
+    "주의"
    ],
    "items": [
     {
@@ -46,7 +44,7 @@
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 18,
+   "count": 17,
    "angles": [],
    "items": [
     {
@@ -125,7 +123,7 @@
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 13,
+   "count": 12,
    "angles": [
     "방법"
    ],
@@ -318,26 +316,6 @@
    ]
   },
   {
-   "name": "다이소",
-   "kind": "주방·생활용품",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "“다이소 잡으러 집 앞까지 왔다”…이마트, 에브리데이에 와우샵 입점",
-     "link": "https://www.mk.co.kr/article/12246841",
-     "t": "2026-12-31T13:15:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "다이소 일냈다…2027년 맞아 가구 위치 옮길 때 좋은 1000원짜리 '신상품...",
-     "link": "https://www.wikitree.co.kr/articles/1187377",
-     "t": "2026-12-30T15:30:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
    "name": "먼지",
    "kind": "청소·세탁",
    "count": 2,
@@ -380,29 +358,6 @@
    ]
   },
   {
-   "name": "절약",
-   "kind": "생활비·절약",
-   "count": 2,
-   "angles": [
-    "절약",
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "정읍사랑상품권, 70만원 구매 시 9만8000원 절약 혜택",
-     "link": "https://view.asiae.co.kr/article/2026123113124607049",
-     "t": "2026-12-31T13:20:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "겨울철 난방 비 절약 방법 총정리...보일러 적정온도부터 외출모드까지",
-     "link": "https://www.christiantoday.co.kr/news/379659",
-     "t": "2026-12-30T15:40:00+09:00",
-     "by": "christiantoday.co.kr"
-    }
-   ]
-  },
-  {
    "name": "가습기",
    "kind": "계절 살림",
    "count": 1,
@@ -433,6 +388,20 @@
    ]
   },
   {
+   "name": "다이소",
+   "kind": "주방·생활용품",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "“다이소 잡으러 집 앞까지 왔다”…이마트, 에브리데이에 와우샵 입점",
+     "link": "https://www.mk.co.kr/article/12246841",
+     "t": "2026-12-31T13:15:00+09:00",
+     "by": "mk.co.kr"
+    }
+   ]
+  },
+  {
    "name": "매트리스",
    "kind": "인테리어·가구",
    "count": 1,
@@ -443,23 +412,6 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=434565",
      "t": "2026-12-31T17:04:00+09:00",
      "by": "vegannews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "보일러",
-   "kind": "계절 살림",
-   "count": 1,
-   "angles": [
-    "방법",
-    "절약"
-   ],
-   "items": [
-    {
-     "title": "겨울철 난방 비 절약 방법 총정리...보일러 적정온도부터 외출모드까지",
-     "link": "https://www.christiantoday.co.kr/news/379659",
-     "t": "2026-12-30T15:40:00+09:00",
-     "by": "christiantoday.co.kr"
     }
    ]
   },
@@ -522,6 +474,22 @@
    ]
   },
   {
+   "name": "절약",
+   "kind": "생활비·절약",
+   "count": 1,
+   "angles": [
+    "절약"
+   ],
+   "items": [
+    {
+     "title": "정읍사랑상품권, 70만원 구매 시 9만8000원 절약 혜택",
+     "link": "https://view.asiae.co.kr/article/2026123113124607049",
+     "t": "2026-12-31T13:20:00+09:00",
+     "by": "view.asiae.co.kr"
+    }
+   ]
+  },
+  {
    "name": "조명",
    "kind": "인테리어·가구",
    "count": 1,
@@ -560,20 +528,6 @@
      "link": "https://www.wikitree.co.kr/articles/1187753",
      "t": "2027-01-02T10:12:00+09:00",
      "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "페인트",
-   "kind": "인테리어·가구",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "KCC, 은평천사원 아동 생활공간 개선 지원…페인트·도구세트 제공",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6946136",
-     "t": "2026-12-30T15:50:00+09:00",
-     "by": "sports.hankooki.com"
     }
    ]
   },

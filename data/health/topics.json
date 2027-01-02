@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T15:10:55.653808+09:00",
+ "updated": "2027-01-02T16:08:47.557274+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -366,86 +366,6 @@
    ]
   },
   {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "'좋은 콜레스테롤' HDL, 단백질 유연성이 콜레스테롤 제거 능력 좌우할...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634650",
-     "t": "2027-01-02T12:54:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "매일유업, 구내식당 '썬화이버 밥' 추적연구..LDL 콜레스테롤 23mg/dL 감소",
-     "link": "http://www.breaknews.com/1265726",
-     "t": "2026-12-30T22:54:00+09:00",
-     "by": "breaknews.com"
-    },
-    {
-     "title": "매일유업, 구내식당 식이섬유 연구 공개…혈당·콜레스테롤 변화 관찰",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=574291",
-     "t": "2026-12-30T18:00:00+09:00",
-     "by": "joongangenews.com"
-    },
-    {
-     "title": "식약처 인정 원료인데…콜레스테롤에 좋다는 ‘홍국’ 유럽서 29일부터...",
-     "link": "https://kormedi.com/?p=2933221",
-     "t": "2026-12-30T17:05:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "매일유업, ‘썬화이버 밥’ 섭취 임직원 LDL 콜레스테롤 평균 23㎎/㎗ 감...",
-     "link": "https://www.swtvnews.com/news/newsview.php?ncode=1065591269317204",
-     "t": "2026-12-30T15:30:00+09:00",
-     "by": "swtvnews.com"
-    }
-   ]
-  },
-  {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "동네의원서 혈압·당뇨 관리 시 연 최대 8만 원…한의원도 어르신 건강관...",
-     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979312",
-     "t": "2027-01-01T09:10:00+09:00",
-     "by": "medicalworldnews.co.kr"
-    },
-    {
-     "title": "\"혈압 재려 팔 조일 필요 없다?\"... 스마트워치로 고혈압 환자 찾아낸다",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72183",
-     "t": "2026-12-31T13:02:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "혈압 약 복용 시 가바 섭취 전 상담 필요",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=334814",
-     "t": "2026-12-31T10:38:00+09:00",
-     "by": "yakup.com"
-    },
-    {
-     "title": "고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-30T17:49:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "[매일건강] 찬바람 불수록 올라가는 혈압…겨울철 심장의 경고",
-     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1072146",
-     "t": "2026-12-30T16:06:00+09:00",
-     "by": "iusm.co.kr"
-    }
-   ]
-  },
-  {
    "name": "유방암",
    "kind": "질환·증상",
    "count": 4,
@@ -476,6 +396,72 @@
      "link": "https://www.news1.kr/bio/welfare-medical/6403623",
      "t": "2026-12-30T17:53:00+09:00",
      "by": "news1.kr"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [],
+   "items": [
+    {
+     "title": "'좋은 콜레스테롤' HDL, 단백질 유연성이 콜레스테롤 제거 능력 좌우할...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634650",
+     "t": "2027-01-02T12:54:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "매일유업, 구내식당 '썬화이버 밥' 추적연구..LDL 콜레스테롤 23mg/dL 감소",
+     "link": "http://www.breaknews.com/1265726",
+     "t": "2026-12-30T22:54:00+09:00",
+     "by": "breaknews.com"
+    },
+    {
+     "title": "매일유업, 구내식당 식이섬유 연구 공개…혈당·콜레스테롤 변화 관찰",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=574291",
+     "t": "2026-12-30T18:00:00+09:00",
+     "by": "joongangenews.com"
+    },
+    {
+     "title": "식약처 인정 원료인데…콜레스테롤에 좋다는 ‘홍국’ 유럽서 29일부터...",
+     "link": "https://kormedi.com/?p=2933221",
+     "t": "2026-12-30T17:05:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 4,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "동네의원서 혈압·당뇨 관리 시 연 최대 8만 원…한의원도 어르신 건강관...",
+     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979312",
+     "t": "2027-01-01T09:10:00+09:00",
+     "by": "medicalworldnews.co.kr"
+    },
+    {
+     "title": "\"혈압 재려 팔 조일 필요 없다?\"... 스마트워치로 고혈압 환자 찾아낸다",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72183",
+     "t": "2026-12-31T13:02:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "혈압 약 복용 시 가바 섭취 전 상담 필요",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=334814",
+     "t": "2026-12-31T10:38:00+09:00",
+     "by": "yakup.com"
+    },
+    {
+     "title": "고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-30T17:49:00+09:00",
+     "by": "edaily.co.kr"
     }
    ]
   },
@@ -588,6 +574,28 @@
    ]
   },
   {
+   "name": "골다공증",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [
+    "에 좋은"
+   ],
+   "items": [
+    {
+     "title": "[Med. report] 50세 이상 10명 중 6명 골감소·골다공증…새해 뼈 건강 점...",
+     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=217796",
+     "t": "2027-01-02T15:26:00+09:00",
+     "by": "thefirstmedia.net"
+    },
+    {
+     "title": "골다공증, 골밀도보다 골절 예방이 우선",
+     "link": "https://sports.khan.co.kr/article/202701020526003?pt=nv",
+     "t": "2027-01-02T05:27:00+09:00",
+     "by": "sports.khan.co.kr"
+    }
+   ]
+  },
+  {
    "name": "관절염",
    "kind": "질환·증상",
    "count": 2,
@@ -624,6 +632,26 @@
      "link": "https://www.k-health.com/news/articleView.html?idxno=103265",
      "t": "2026-12-31T15:34:00+09:00",
      "by": "k-health.com"
+    }
+   ]
+  },
+  {
+   "name": "염증",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "“장 염증 줄여준다” 과일·채소를 더 먹어야 할 이유",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902803.html",
+     "t": "2027-01-02T16:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "아침에 사과, 생선 함께 먹었더니…염증, 체중에 어떤 변화가?",
+     "link": "https://kormedi.com/?p=2934589",
+     "t": "2026-12-31T19:02:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -739,22 +767,6 @@
    ]
   },
   {
-   "name": "골다공증",
-   "kind": "질환·증상",
-   "count": 1,
-   "angles": [
-    "에 좋은"
-   ],
-   "items": [
-    {
-     "title": "골다공증, 골밀도보다 골절 예방이 우선",
-     "link": "https://sports.khan.co.kr/article/202701020526003?pt=nv",
-     "t": "2027-01-02T05:27:00+09:00",
-     "by": "sports.khan.co.kr"
-    }
-   ]
-  },
-  {
    "name": "대상포진",
    "kind": "질환·증상",
    "count": 1,
@@ -795,20 +807,6 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71994",
      "t": "2027-01-01T07:00:00+09:00",
      "by": "hidoc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "러닝",
-   "kind": "운동·생활",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "러닝 후 무릎 통증 지속된다면 원인 질환 찾아 치료해야",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=20261231143250175337600e7ec7_7",
-     "t": "2026-12-31T14:36:00+09:00",
-     "by": "thepowernews.co.kr"
     }
    ]
   }

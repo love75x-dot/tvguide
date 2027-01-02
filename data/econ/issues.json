@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:55:37.209438+09:00",
+ "updated": "2027-01-02T11:08:34.466711+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
@@ -58,9 +58,15 @@
   },
   {
    "name": "부동산 호재",
-   "count": 4,
+   "count": 5,
    "pinned": true,
    "items": [
+    {
+     "title": "제천 첫 아파트 재건축 본궤도… 청전·시영 1,183 가구 새 단지로",
+     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=930126",
+     "t": "2027-01-02T11:00:00+09:00",
+     "by": "chungnamilbo.co.kr"
+    },
     {
      "title": "'5만명 수용 북항 돔 아레나' 확정… 호재 품은 '롯데캐슬 드메르' 가치 ...",
      "link": "https://www.thegolftimes.co.kr/news/articleView.html?idxno=82530",
@@ -102,9 +108,15 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 31,
+   "count": 28,
    "pinned": true,
    "items": [
+    {
+     "title": "월급 그대로인데 실수령액 줄어든다…저축계획 다시 짜려면 [머니 트레...",
+     "link": "https://www.sedaily.com/article/20133428?ref=naver",
+     "t": "2027-01-02T11:01:00+09:00",
+     "by": "sedaily.com"
+    },
     {
      "title": "휘발유 최고가 풀자마자 중동발 악재…서민 물가 다시 '흔들'",
      "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=319087",
@@ -146,19 +158,25 @@
      "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089700",
      "t": "2027-01-02T08:38:00+09:00",
      "by": "newsclaim.co.kr"
-    },
-    {
-     "title": "[2027 달라지는 산업] 車세금부터 최저임금 까지…정미년에 새롭게 바뀌...",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=323086",
-     "t": "2027-01-02T08:16:00+09:00",
-     "by": "wolyo.co.kr"
     }
    ]
   },
   {
    "name": "새해",
-   "count": 35,
+   "count": 36,
    "items": [
+    {
+     "title": "美 이란 공습에 새해 코스피 비상…고유가에 AI 투자 둔화 우려까지",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452215",
+     "t": "2027-01-02T11:00:00+09:00",
+     "by": "einfomax.co.kr"
+    },
+    {
+     "title": "[짠富테크] 배당소득 전액 비과세 ISA 나온다…새해 달라지는 절세법",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=908785",
+     "t": "2027-01-02T11:00:00+09:00",
+     "by": "newsworks.co.kr"
+    },
     {
      "title": "유가 내렸지만 새해 소비자 물가 3%대 위협…“근원 물가 오름세 지속 전...",
      "link": "https://www.segye.com/newsView/20270101507288?OutUrl=naver",
@@ -176,18 +194,6 @@
      "link": "https://www.radiokorea.com/news/article.php?uid=514465",
      "t": "2027-01-02T10:20:00+09:00",
      "by": "radiokorea.com"
-    },
-    {
-     "title": "박찬대 인천시장, “ 새해에는 ‘내 삶에서 만나는 인천시대’ 열겠다”",
-     "link": "https://biz.heraldcorp.com/article/10986178?ref=naver",
-     "t": "2027-01-02T10:20:00+09:00",
-     "by": "biz.heraldcorp.com"
-    },
-    {
-     "title": "쿠바 때리고 새해 첫날 이란까지 … 다시 '힘의 외교' 꺼내든 트럼프 [글...",
-     "link": "https://www.newdaily.co.kr/site/data/html/2027/01/02/2027010250016.html",
-     "t": "2027-01-02T10:14:00+09:00",
-     "by": "newdaily.co.kr"
     }
    ]
   },
@@ -228,9 +234,57 @@
    ]
   },
   {
-   "name": "코스피",
-   "count": 14,
+   "name": "이란 공습",
+   "count": 9,
    "items": [
+    {
+     "title": "美 이란 공습에 새해 코스피 비상…고유가에 AI 투자 둔화 우려까지",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452215",
+     "t": "2027-01-02T11:00:00+09:00",
+     "by": "einfomax.co.kr"
+    },
+    {
+     "title": "휘발유 최고가격 풀자마자 美 이란 공습…정부 출구전략 꼬이나",
+     "link": "https://www.newsis.com/view/NISX20270102_0003932599",
+     "t": "2027-01-02T11:00:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "[뉴스클레임 사설] 미국·이란 공습 재개… 전쟁 멈출 해법은 의회와 외...",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089715",
+     "t": "2027-01-02T10:58:00+09:00",
+     "by": "newsclaim.co.kr"
+    },
+    {
+     "title": "휘발유 경유 가격 하락…33주째 내린 기름값, 이란 공습 변수에 다시 오...",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316363",
+     "t": "2027-01-02T10:40:00+09:00",
+     "by": "topstarnews.net"
+    },
+    {
+     "title": "트럼프 이란 공습 재개… 요르단 미사일 대응에 1월 4일 증시 비상",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089712",
+     "t": "2027-01-02T10:20:00+09:00",
+     "by": "newsclaim.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "코스피",
+   "count": 15,
+   "items": [
+    {
+     "title": "美 이란 공습에 새해 코스피 비상…고유가에 AI 투자 둔화 우려까지",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452215",
+     "t": "2027-01-02T11:00:00+09:00",
+     "by": "einfomax.co.kr"
+    },
+    {
+     "title": "\"1월 코스피 4800~5600 전망\"…유안타證 \"외인 투매 진정·기관 매수세 ...",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582994&class=18&grp=",
+     "t": "2027-01-02T10:59:00+09:00",
+     "by": "joseilbo.com"
+    },
     {
      "title": "\"새해엔 주식 오른다더니\"… 코스피 46년 기록에 담긴 반전",
      "link": "https://www.newsis.com/view/NISX20270102_0003932518",
@@ -248,54 +302,6 @@
      "link": "https://www.sisajournal.com/news/articleView.html?idxno=399136",
      "t": "2027-01-02T10:00:00+09:00",
      "by": "sisajournal.com"
-    },
-    {
-     "title": "봄꿈으로 끝난 국장 9000선… 종가 5177.80와 롤러 코스피 의 미래 [주간 증...",
-     "link": "https://www.thescoop.co.kr/news/articleView.html?idxno=312845",
-     "t": "2027-01-02T09:59:00+09:00",
-     "by": "thescoop.co.kr"
-    },
-    {
-     "title": "새해부터 '날벼락'...코스피, '초비상'",
-     "link": "https://magazine.hankyung.com/business/article/202701025720b",
-     "t": "2027-01-02T09:45:00+09:00",
-     "by": "magazine.hankyung.com"
-    }
-   ]
-  },
-  {
-   "name": "이란",
-   "count": 14,
-   "items": [
-    {
-     "title": "트럼프, 이란 최고지도자 겨냥한 대규모 군사작전 단행",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202701021047439721204ead0791_12",
-     "t": "2027-01-02T10:50:00+09:00",
-     "by": "lawissue.co.kr"
-    },
-    {
-     "title": "휘발유 경유 가격 하락…33주째 내린 기름값, 이란 공습 변수에 다시 오...",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16316363",
-     "t": "2027-01-02T10:40:00+09:00",
-     "by": "topstarnews.net"
-    },
-    {
-     "title": "美 이란 공격에 월가 '블랙 먼데이' 오나…유가·국채 금리 동반 급등 경...",
-     "link": "https://www.newspim.com/news/view/20270102000036",
-     "t": "2027-01-02T10:24:00+09:00",
-     "by": "newspim.com"
-    },
-    {
-     "title": "트럼프 이란 공습 재개… 요르단 미사일 대응에 1월 4일 증시 비상",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089712",
-     "t": "2027-01-02T10:20:00+09:00",
-     "by": "newsclaim.co.kr"
-    },
-    {
-     "title": "쿠바 때리고 새해 첫날 이란까지 … 다시 '힘의 외교' 꺼내든 트럼프 [글...",
-     "link": "https://www.newdaily.co.kr/site/data/html/2027/01/02/2027010250016.html",
-     "t": "2027-01-02T10:14:00+09:00",
-     "by": "newdaily.co.kr"
     }
    ]
   },
@@ -336,38 +342,38 @@
    ]
   },
   {
-   "name": "반도체",
+   "name": "금리",
    "count": 13,
    "items": [
     {
-     "title": "반도체 주도력 굳건…전력·로봇 기대주",
-     "link": "https://www.mk.co.kr/article/12242071",
-     "t": "2027-01-02T10:01:00+09:00",
-     "by": "mk.co.kr"
+     "title": "[2027 분양시장 전망] 민간아파트 18만6000가구 공급 예정…금리·분양가...",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1439928",
+     "t": "2027-01-02T11:02:00+09:00",
+     "by": "daily.hankooki.com"
     },
     {
-     "title": "반도체 수출이 끌고 온라인 소비가 받친다…삼성전자· SK하이닉스 눈여...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519898",
-     "t": "2027-01-02T08:30:00+09:00",
-     "by": "pinpointnews.co.kr"
+     "title": "美 이란 공격에 월가 '블랙 먼데이' 오나…유가·국채 금리 동반 급등 경...",
+     "link": "https://www.newspim.com/news/view/20270102000036",
+     "t": "2027-01-02T10:24:00+09:00",
+     "by": "newspim.com"
     },
     {
-     "title": "'효자' 반도체가 밀어올린 수출 1조2천억 달러…새해 전망은?",
-     "link": "https://www.jasm.co.kr/news/view/329723/?sc=Naver",
-     "t": "2027-01-02T07:38:00+09:00",
-     "by": "jasm.co.kr"
+     "title": "새해 전국 주택시장 전망…집값 내리고 모기지 금리는 7%대?",
+     "link": "https://www.radiokorea.com/news/article.php?uid=514465",
+     "t": "2027-01-02T10:20:00+09:00",
+     "by": "radiokorea.com"
     },
     {
-     "title": "1월 4일 증시 개장… 국제유가 80달러·트럼프 관세·AI 반도체· 금리 4대...",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089690",
-     "t": "2027-01-02T07:34:00+09:00",
+     "title": "정기예금 금리 높은 곳… 시중은행 예금 금리 TOP 10 최고 연 4.25%",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089708",
+     "t": "2027-01-02T09:38:00+09:00",
      "by": "newsclaim.co.kr"
     },
     {
-     "title": "'산업 구조조정' 이끌었던 주형환 \"반도체 호황 때 개혁해야…기회는 올...",
-     "link": "https://www.news1.kr/economy/trend/6404649",
-     "t": "2027-01-02T07:00:00+09:00",
-     "by": "news1.kr"
+     "title": "[시세] 알고랜드(ALGO) 4.89% 하락한 0.1067달러…유가·금리 압박",
+     "link": "http://coinreaders.com/282580",
+     "t": "2027-01-02T09:32:00+09:00",
+     "by": "coinreaders.com"
     }
    ]
   }

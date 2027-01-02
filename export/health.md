@@ -1,23 +1,28 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-02 10:55 (한국 시간)
+갱신: 2027-01-02 11:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **독감** (질환·증상, 기사 19건) · 많이 다룬 방향: 효능, 부작용
+- **혈당** (질환·증상, 기사 27건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **독감** (질환·증상, 기사 18건) · 많이 다룬 방향: 효능, 부작용
 - **수면** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법
-- **콜레스테롤** (질환·증상, 기사 13건) · 많이 다룬 방향: 먹는 법, 부작용
 - **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법
+- **콜레스테롤** (질환·증상, 기사 12건) · 많이 다룬 방향: 먹는 법, 부작용
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능
 - **당뇨** (질환·증상, 기사 8건) · 많이 다룬 방향: 먹는 법, 부작용
 - **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 먹는 법, 부작용
 - **대장암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
 - **혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 먹는 법
 - **유산균** (영양제, 기사 5건)
+- **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용, 먹는 법
 - **유방암** (질환·증상, 기사 4건) · 많이 다룬 방향: 효능
-- **치매** (질환·증상, 기사 4건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **우울증** (질환·증상, 기사 3건) · 많이 다룬 방향: 효능
 - **홍삼** (영양제, 기사 3건)
-- **감기** (질환·증상, 기사 2건)
 
 ## 최근 24시간 건강 소식
+- “은행 달력은 재물운, 병원 달력은 건강운” (sportsworldi.com) https://www.sportsworldi.com/newsView/20270102503338
+- 뇌 노화 늦추려면 식단부터 바꿔라…치매 예방에 도움 되는 5가지 두뇌... (kormedi.com) https://kormedi.com/?p=2935119
+- 레미마졸람 활용 위루술 65명 모두 성공…양산부산대병원 연구 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425675
+- "마음 아플 땐 움직여라"…우울증 완화 효과 본 '이 운동 ' (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20261231165740LjM
+- 노화는 '엉덩이'에서 드러난다… 둔근 키워주는 '이 동작' 해보자 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101547.html
 - "면봉으로 귀 닦기 위험하다?"… 샤워 후 피해야 할 습관 5가지 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72093
 - [신년사] 국민건강보험공단 강청희 이사장 (medicaltimes.com) https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172839&ref=naverpc
 - [신년사] "건강보험 50주년…모두의 건강복지플랫폼으로 새로운 50년 열... (yakup.com) https://www.yakup.com/news/index.html?mode=view&cat=11&nid=337303
@@ -43,8 +48,3 @@
 - “집밥 먹는데도 살찐다” 이선민이 저지른 ‘치명적인 실수’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801880.html
 - 몸에도 지구에도 좋은 최고 단백질은 '두부' (dongascience.com) https://www.dongascience.com/news/view/81696
 - 미수(米壽)의 새해 소망…나누고 건강하게, 배움을 멈추지 않는 삶 (kor.theasian.asia) http://kor.theasian.asia/archives/428660
-- "발에 상처 났는데 하나도 안 아파?"…오히려 위험하다는 '이 병' (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01144726648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 주름 개선 넘어 ‘저속노화’…K뷰티가 주목한 성분들 [2027 K뷰티 원료 ... (economist.co.kr) https://economist.co.kr/article/view/ecn202612300026
-- 주먹밥에 참치·햄 대신 넣으세요… 단백질·식이섬유 더합니다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101646.html
-- “고령자는 백신 효과 떨어진다는데”… 그래도 예방 접종해야 하는 이유 (weekly.donga.com) https://weekly.donga.com/3/all/11/6521446/1
-- [위클리 건강] 혼자 살아서? 혼자 먹어서?…당뇨병과 '혼밥'의 역설 (yna.co.kr) https://www.yna.co.kr/view/AKR20261229125600530?input=1195m

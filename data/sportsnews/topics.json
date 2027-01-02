@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02T10:55:37.209438+09:00",
+ "updated": "2027-01-02T11:08:34.466711+09:00",
  "topics": [
   {
    "name": "K리그",
    "kind": "축구",
-   "count": 124,
+   "count": 125,
    "angles": [
     "이적·계약",
     "대표팀",
@@ -12,6 +12,12 @@
     "경기 결과"
    ],
    "items": [
+    {
+     "title": "'1부 2번째 시즌' 부천, ' K리그 236경기 베테랑' 미드필더 김정현 영입",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6946297",
+     "t": "2027-01-02T11:02:00+09:00",
+     "by": "sports.hankooki.com"
+    },
     {
      "title": "K리그1 제주, 코스타 감독과 대표팀 서 만났던 MF 김동현 영입",
      "link": "https://www.yna.co.kr/view/AKR20270102034100007?input=1195m",
@@ -34,12 +40,6 @@
      "title": "K리그 1 부천, 베테랑 미드필더 김정현 영입…2년 계약",
      "link": "https://www.yna.co.kr/view/AKR20270102031700007?input=1195m",
      "t": "2027-01-02T10:31:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "K리그 1 강원, 부산서 뛴 미드필더 손휘 영입",
-     "link": "https://www.yna.co.kr/view/AKR20270102030300007?input=1195m",
-     "t": "2027-01-02T10:18:00+09:00",
      "by": "yna.co.kr"
     }
    ]
@@ -88,6 +88,48 @@
    ]
   },
   {
+   "name": "이강인",
+   "kind": "축구",
+   "count": 26,
+   "angles": [
+    "경기 결과",
+    "이적·계약",
+    "대표팀"
+   ],
+   "items": [
+    {
+     "title": "'韓 국가대표 에이스' 이강인 , PSG 입단한 것만으로도 대단하다...엔리케...",
+     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701966",
+     "t": "2027-01-02T11:10:00+09:00",
+     "by": "interfootball.co.kr"
+    },
+    {
+     "title": "'맨체스터 유나이티드 탈출할래!' 이강인 과 함께 뛰고 싶다...맨유 DF 리...",
+     "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103201",
+     "t": "2027-01-02T11:00:00+09:00",
+     "by": "fourfourtwo.co.kr"
+    },
+    {
+     "title": "[오피셜] ' 이강인 직속후배 일단 포기' 일본 특급 유망주 사토, 발렌시아...",
+     "link": "http://www.footballist.co.kr/news/articleView.html?idxno=218402",
+     "t": "2027-01-02T09:07:00+09:00",
+     "by": "footballist.co.kr"
+    },
+    {
+     "title": "이강인 입지에도 영향 미칠까? \"팀에 도움 된다면 어떤 선수든 환영\"…...",
+     "link": "https://www.besteleven.com/news/articleView.html?idxno=315416",
+     "t": "2027-01-02T08:34:00+09:00",
+     "by": "besteleven.com"
+    },
+    {
+     "title": "이강인도 \"그리즈만 축구화 닦는 수준\" 혹평받았는데...함께 PSG 떠난 하...",
+     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701954",
+     "t": "2027-01-02T06:15:00+09:00",
+     "by": "interfootball.co.kr"
+    }
+   ]
+  },
+  {
    "name": "안세영",
    "kind": "기타 종목",
    "count": 25,
@@ -124,47 +166,6 @@
      "link": "https://www.starnewskorea.com/sports/2027/01/02/2026123108015061131",
      "t": "2027-01-02T05:03:00+09:00",
      "by": "starnewskorea.com"
-    }
-   ]
-  },
-  {
-   "name": "이강인",
-   "kind": "축구",
-   "count": 25,
-   "angles": [
-    "경기 결과",
-    "이적·계약"
-   ],
-   "items": [
-    {
-     "title": "'맨체스터 유나이티드 탈출할래!' 이강인 과 함께 뛰고 싶다...맨유 DF 리...",
-     "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103201",
-     "t": "2027-01-02T11:00:00+09:00",
-     "by": "fourfourtwo.co.kr"
-    },
-    {
-     "title": "[오피셜] ' 이강인 직속후배 일단 포기' 일본 특급 유망주 사토, 발렌시아...",
-     "link": "http://www.footballist.co.kr/news/articleView.html?idxno=218402",
-     "t": "2027-01-02T09:07:00+09:00",
-     "by": "footballist.co.kr"
-    },
-    {
-     "title": "이강인 입지에도 영향 미칠까? \"팀에 도움 된다면 어떤 선수든 환영\"…...",
-     "link": "https://www.besteleven.com/news/articleView.html?idxno=315416",
-     "t": "2027-01-02T08:34:00+09:00",
-     "by": "besteleven.com"
-    },
-    {
-     "title": "이강인도 \"그리즈만 축구화 닦는 수준\" 혹평받았는데...함께 PSG 떠난 하...",
-     "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701954",
-     "t": "2027-01-02T06:15:00+09:00",
-     "by": "interfootball.co.kr"
-    },
-    {
-     "title": "새해 첫 경기 선발 예상! 이강인 향한 기대감, \"득점력 부족? LEE 책임감...",
-     "link": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103185",
-     "t": "2027-01-02T04:10:00+09:00",
-     "by": "fourfourtwo.co.kr"
     }
    ]
   },

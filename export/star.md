@@ -1,5 +1,5 @@
 # 오늘의 글감 · 연예·방송
-갱신: 2027-01-02 10:55 (한국 시간)
+갱신: 2027-01-02 11:08 (한국 시간)
 ## 연예 실시간 (네이트 랭킹에 지금 올라 있는 이야기)
 - 고아라, 새해 첫날 '♥열애' 암시?…손 꼭 맞잡은 럽스타 공개 '술렁' (기사 10건) https://news.nate.com/view/20270101n14938
 - '치과의사♥' 전혜빈, 결혼 7년 만에 이혼·삼혼 사주 충격…"子와 단... (기사 3건) https://news.nate.com/view/20270101n14117
@@ -11,7 +11,8 @@
 - 이정재♥임세령, 열애 공개 12주년…장동건♥고소영·GD와 새해맞이 (기사 2건) https://news.nate.com/view/20270101n12869
 - 에프엑스 빅토리아 맞아? 숏컷+레드립 못 알아볼 깜짝 근황 (기사 1건) https://news.nate.com/view/20270101n12537
 - 이서진, 한지민 태우고 '차 사고' 냈다…경고음 무시에 결국 "작살나" ('그... (기사 2건) https://news.nate.com/view/20270101n14990
-- 차승원 미모의 딸, 연예계 아닌 미술계로…어느덧 25세 "조소과 전공" (핑... (기사 2건) https://news.nate.com/view/20270101n07966
+- 차승원 미모의 딸, 연예계 아닌 미술계로…어느덧 25세 "조소과 전공" (핑... (기사 3건) https://news.nate.com/view/20270101n07966
+- '박성광♥' 이솔이, 새해부터 몸매 망언…비현실적 개미허리 과시하며 "복... (기사 1건) https://news.nate.com/view/20270101n10612
 - 전현무, 새해부터 한턱 제대로 쐈다…사비로 스튜디오 의자 '싹' 교체 [나... (기사 2건) https://news.nate.com/view/20270101n15652
 - 송혜교·공유도 도착 즉시 내리는데…차승원, 밴 머무는 배우에 일침 "현장... (기사 3건) https://news.nate.com/view/20270101n07182
 - 차승원, 친자논란 속 子 지켜냈는데…돌연 "부모한테 좀 잘해라" 버럭 (기사 1건) https://news.nate.com/view/20270101n11978
@@ -20,29 +21,30 @@
 - "임신하고 이렇게까지…" 이하늬, 초췌한 얼굴 'D라인' 공개…속내 고... (기사 1건) https://news.nate.com/view/20270102n01249
 - 채리나, 지인 사망한 '강남 칼부림' 생존자였다…남편은 간 44% 절제 (기사 3건) https://news.nate.com/view/20270102n00747
 - 화사, 30분 공연에 1억 받더니…두 무릎 뒤덮은 '멍 자국' 깜짝 (기사 1건) https://news.nate.com/view/20270102n01489
-- 비, 하룻밤 2억설에 걸린 24년 명성…"피 묻은 돈" 후폭풍 잠재울수 있을까 (기사 1건) https://news.nate.com/view/20270102n01524
 
 ## 최근 연예 기사
+- 박보영·공명, 2027년 첫 열애설 주인공…4살 차 커플 탄생하나 (파이낸셜포스트) https://news.google.com/rss/articles/CBMidEFVX3lxTFBRa24taFlDZ1FvS3lQNFgtbXdtNHhzZzU0SDF1V0lObXp4Q2VCNDQ1MkpXTkNENXhYUFU3SExsa2dNdm83SGN1VE5SakoxS25PRkVlUnVnbS0zcUpRUHBzTXNBU2o1NktoUXdpUVJZYVlZdVh6?oc=5
 - "저 다 컸네요?" 박보영, 공명과 열애설..첫 열애설 '19살차' 김희원 재조명 [Oh!쎈 이슈] (조선일보) https://news.google.com/rss/articles/CBMijwFBVV95cUxQS2dyUnc4WEUtb3R1TVBsSnZaX2ZpR24yd25OTFFLeGxCWHZXS1lEbVYtTG9PR2tYYXkyS2h5YmRLVlR5WkZmaVV2QVE4aGl6dGpWamp5UFlETmxoNW82ZDB1SjctZ1p1OUt2Tk0wRWptN2dSV29ydThTMmhYZ3R1djJpTzhIdC1KdDZDLWFTZw?oc=5
 - 2027년 새해 첫 열애설 박보영♥공명…‘4살 연상연하’ 커플 탄생 (스포츠동아) https://news.google.com/rss/articles/CBMibkFVX3lxTE9iZ3AzbTRCWWJ1UUpNaEJnLWNwR1ozSFFzejdyWWRTS2xjaTYtd3lwVmdSSTRFNWQ5MEFRdzBDU2dKdEMzam12bFBlSmVFbm5QYTNFUHRraDVmR0FBT0dfUmdKNlBpaUY4dURnUXJB?oc=5
 - ‘굿파트너2’ 장나라·박해진 손잡았다…최고 19.3% (매일경제) https://news.google.com/rss/articles/CBMiZkFVX3lxTE9paGlocTFfLS1ZZUtGM2lMajVUaGtoMmZGOURpdGd5aWVkOG5ueHNybEpjemt2UTFId2dhblcyYV9kZGkxeXp5TFBlRk04S1pfVmR3OVF1SUpqeDRMbmJuMko0TnUxZw?oc=5
+- 팬에게 화환 보낸 그 배우, 본업도 대박…8회 만에 시청률 두 배 뛴 韓 드라마 (‘기프트’) (MHN스포츠) https://news.google.com/rss/articles/CBMiY0FVX3lxTE05dVF3SWJ4ZlJyOFVwVUhmaUNEbUxtc1NwSWI4QVVFemg3bzAtTjFYRm5NVzVBTU1HMTk4MlVqcy1tblVHcTdYS3lOZ2NoYlA1UG1pUzhlcjVEQTlFTDVpNnB1QQ?oc=5
 - 공명, 박보영과 한솥밥 먹더니 깜짝 열애설…4살 차이 연상연하 커플 탄생? (Chosunbiz) https://news.google.com/rss/articles/CBMihAFBVV95cUxOTmlCaDUwLWQ2S0tXdTZRVUsxQUl1T05wV3lpYXFITG9BNjRMS2hUUEpfdmp4YXFmNkVQaXJOM0hvQXF4N1dtb29kbjVZZVRtNS1QdnlxcE5BZ2tIQzdfekRPellwcTY0dHNXdENmd0pwMzJRblRkOWs5cXJTZmxJSHAwc1PSAZgBQVVfeXFMT0ZTU0ZQb2dIa1ROcnIxRDBIMGVDMlYyMF9xNkNBZUY1VkN0TnJJQzAxTlczRHhMUjFRb2I0TzdWc2ZrdzRjeUxhWU0xeGNXVzBPYldMeHBwWFFpRDd2Vm1vb1l3UHBRZ1JXV0ZwenNQUFBpMEpSeGdQMmg5YTA3UGQ5TXZJaS1YdWhGaUxYd19WQWhCeDR5Vmc?oc=5
 - 박보영-공명 열애설⋯새해 첫 커플 탄생? 크리스마스 이브 데이트 (조이뉴스24) https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kdE9sb3dfRmdUaFNQaWV3QlNZZ2lxWm5EUUVqWC1Wb1FVcmN2ak1DTTM4MVJBMkpUT2FWQkpmM0RVVnZJOUxYRW1XX0RFanM?oc=5
-- ‘너의 그라운드’ 한효주 승부수 통했다…공명 재기 성공에 시청률 반등 (www.frame-less.co.kr) https://news.google.com/rss/articles/CBMibkFVX3lxTE93NzFhb2hFNGZHbEV3RFVtVjB4NVpRVzM4SEJWYWYxRTVaYlFTcXEtTWM4cDBiblRYQ0ZVYlR5SHF2RDgtbHZMdC1oT0EwNmYxWTVfWDVZU2lJUGt0SFBRTV84RXVmTG5GWGc3VDJR?oc=5
+- ‘너의 그라운드’ 한효주 승부수 통했다…공명 재기 성공에 시청률 반등 (https://www.frame-less.co.kr/) https://news.google.com/rss/articles/CBMibkFVX3lxTE93NzFhb2hFNGZHbEV3RFVtVjB4NVpRVzM4SEJWYWYxRTVaYlFTcXEtTWM4cDBiblRYQ0ZVYlR5SHF2RDgtbHZMdC1oT0EwNmYxWTVfWDVZU2lJUGt0SFBRTV84RXVmTG5GWGc3VDJR?oc=5
 - 개리, '런닝맨' 하차 후 연예계 떠난 이유 "40살 은퇴가 꿈, 전성기 안 왔다" (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxOaXFZQXFHX1ZFdlBHQ0tWczM3VXllYm80ZHc5Y3dVYW1JWGU3aVpSS1VFS0M5amNUd0lUV1BBa3NWZXJwLXdTUE9vb3NEOXNxSVNKWkhkR295LTJ3UzFjS1pTUDNKeUlCZjNYYkJLSjdnbXFMMzV0SDdQSDFLbUY1aVNzTjM?oc=5
-- 팬에게 화환 보낸 그 배우, 본업도 대박…8회 만에 시청률 두 배 뛴 韓 드라마 (‘기프트’) (mhnse.com) https://news.google.com/rss/articles/CBMiY0FVX3lxTE05dVF3SWJ4ZlJyOFVwVUhmaUNEbUxtc1NwSWI4QVVFemg3bzAtTjFYRm5NVzVBTU1HMTk4MlVqcy1tblVHcTdYS3lOZ2NoYlA1UG1pUzhlcjVEQTlFTDVpNnB1QQ?oc=5
 - ‘4살 연상연하’ 박보영♥공명, 새해 첫 커플 탄생했다..크리스마스도 함께 보낸 연인 (스포츠조선) https://news.google.com/rss/articles/CBMihAFBVV95cUxOMjA0VlBuUFdPb0FYdzVKVDFaRkVwZmpNZGxEMHpwTlJxRWt4OHlmbVc2N2NSV1EtM1ZKU1lqYTFMZS1MMDFNSE9lWUhjOXlZYnNkU0pBY2ZIVHJJdlVHUi1qQTNIY2d6Mnd4RkdtZUZpc2pTZ0NfeF9XbHYzaG9acmxkcHQ?oc=5
 - [왓IS] 새해 첫날 손깍지 사진...고아라, 스스로 불지핀 열애설 (일간스포츠) https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iUEJIdFJQN2dpZ0MzTmF6WGVSUlQ5cnRWZlFJNnRCTG9BRnNhUGloZ1JRT1EtekdUdXZmX0p2QldGbWxjWTNEUFNmTFJIXzJXblprTnZQUXlTc3c?oc=5
 - “사형 선고나 마찬가지”…‘나솔사계’ 장미, 거절 뒤에도 30기 상철 1순위 꼽아 (www.diarypoint.com) https://news.google.com/rss/articles/CBMia0FVX3lxTE1FWjRIQmNDMVN2OTk0TjB6YXRXak5wU2FsZjR2U2hrLWVFOFd5aHY3QnNYNjM4d2V6clBpX1l4Q0pQc3c0LWdNVUVDZ25VMmFTNXhDcFdidmN0ckJwZ3NWakJvdWloU09ubDVn?oc=5
 - 직전보다 1.0%p 오른 2.6%…역대 시즌 최고 찍은 한국 예능 (위키트리) https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ma1YtVkZ1clVEVkV5a2VFWnVKSVk5bk1samFGM2JLMHlMVHhiQWZOMmlQY0FVT3JJNkRrR2lVSWFybjJCMGtrbWVRczl6T2dtZkd6dzdn?oc=5
 - '1월1일 열애설' 고아라, 수줍은 고백일까 새해 액땜일까 [핫피플] (Chosunbiz) https://news.google.com/rss/articles/CBMikwFBVV95cUxQeDZtX2M1bzlvZlV4a0k4OEdRVnRfU2tqVjRTaGR6bFg2bWFLSkNCelFyUDFFSmg1U1B0aDR5WUZkTGJacUpPa1FYb1lIMmotc0hncXpNWEc4VGRZM1NBbVZyYnRNeEZXN1Z6bmQwdkNONWduR2dqNnVJUlB0QzJSRkotd01lYXVwUUlEZXJzMjEzcFXSAacBQVVfeXFMTkxZcHY2WUVLa05qdHpheFZxZzlSZmc1TUgwTlJrUDdvN2UxWnRlcS1Pa2ltQm1hdW5sN2ZpR0o1SDJxS3pTWjk0WlFDRURPNzd5UnBWZmcyd0tUSi1MaFoyb2tGek55SVIyVzJWUjdvZlZUQ0dOYW1hMEpSc2VPZTFkZnBneXZKZkdYQ0IzRDJNN1c0LWpwS1JEakZTLUY5YmZvUU9CRm8?oc=5
 - 이정재♥임세령, 공개 열애 12주년도 달달...GD·장동건·고소영과 신년맞이 (SPOTV NEWS) https://news.google.com/rss/articles/CBMicEFVX3lxTE52aFZWODZXYm5iNXZJOFFwcGx2c194VUxmSFN6WVFxVW5KSk5qT01vZWlvYmw2bHNFZWhEUDNJMU9LWEdKSFRwSGc5SnlPcUdkU3prY1QycVBiX3ZsNmRwZEduTy13eVhZQXBiajJtMmE?oc=5
-- ‘굿파트너2’ 박해진의 선택은 장나라였다…권해효 무너뜨릴 결정적 증거 확보 (www.frame-less.co.kr) https://news.google.com/rss/articles/CBMibkFVX3lxTE1vV2tYb1prNnNQZHNXd2syWlRwRXUtYXAweE9GcXc2aER0UWQ3Y3RvTUttT2ppU3hwcmo0N3NUV09xLVJfbEN3RlE3bURGUFNBZWhScjN6NU9fcFAwSGFIVDI2X3pUbzlwY1NDOHRB?oc=5
+- 임세령·이정재 공개 열애 12년…새해도 나란히 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBcDdsbW1NWGxaNHZqWHVLeGM2ZFVYdllWejFTSG01U2xIcHVWemkyMzFQY1ZOT1JycHp0V1pCdEF4R3Zyemd2c1Noaw?oc=5
 - 고아라 슈가 열애설 재조명… 새해 첫날 바르셀로나 '손잡은 사진' 발칵 (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE5UaGxYcml5N0RfQ25pMXdma3JQUXBhMy1nOVMyVGg1QksxdW5PVFo1dll5dFNrRHpfSUpqTU1kNTRWM3psWV8zZnFJTnpyVktiZlRLNlFrdnl5VUVtVWM4bHZoOHl2WlNzd0VlMlRFSQ?oc=5
 - '너의 그라운드' 시청률 1.9%…한효주, 공명 재기 도와 9개 구단 영입 경쟁 (톱스타뉴스) https://news.google.com/rss/articles/CBMickFVX3lxTE9RRUtFX1VMelJDMk8xSU0wX184QkxqU29IaEF6NFBpRFpnZ0xkSEcwTktPay1sZ1JpRkJ4d1YwbVhlOE5MTFVGdFRvWTh6MTE2eElUcG1aZlE1OWlKM2I3bTllTzJCYXR1YmhRV1VaVWFlUQ?oc=5
-- ‘굿파트너2’ 시청률 17.1%, 리봄·태수 공조 통했다 (비즈엔터) https://news.google.com/rss/articles/CBMicEFVX3lxTFBPclJid2VBcExhNVF1OTdPMjNXWFctY2dhcFNzS1JHelZidHY0LUk2ZTNZYXZmLXJUd3V0RjF1YWsyVGdRV0xDUzN2YW02WjZiZjdxSXNvUTh5dkMwamkxbUtsaHUzMUdXOVdpYVQ3cnk?oc=5
+- ‘굿파트너2’ 시청률 17.1%, 리봄·태수 공조 통했다 (비즈엔터) https://news.google.com/rss/articles/CBMicEFVX3lxTE91WHFZVF9LUXAtcW8xallzdWxrWjMxSDdQVDdadnZWRk1GRXdLdmFaZWdSX3Fqa1RuTkM2Vy1TZ3Q4RkloRzNuZjhjNmxCMmlzQk92LXJ6Ul9Mb1pXRDNYSkFWTmVGQjJRY1NMX3pPU18?oc=5
 - 잭클린 유병권, '라스' 평정하고 '놀토' 출격...“결혼이 인생의 목표” (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTE96NFMxRFVNc0EwZXJTSVhjdktuOTc0V0FKbkNvWHR2RkFGbnhmUlVYMXVkS210MlQ2aWVwb21YbTJEX3VYZzhySmgyS3BGNVJleFpwT2Q2V0hKaTZyMkRZRm03cWpEQQ?oc=5
 - 딘딘 장원영 커넥션, 떡볶이로 통했다…'공개 러브콜' (내외일보) https://news.google.com/rss/articles/CBMib0FVX3lxTE5mTFJEeGRjNTBDTENoTkhJQXJVUnNoQ3BDRjBDWHdsRlRVM1M3N0djdXlEWVI3UksyeGR1aHFFQTcxOWUzTVNKZEJ1VXViWllRenVSbjdteWFfTnAyUzV2a0t5eHBQSUtYTVFyZUJWQQ?oc=5
+- 서범준 "어머니가 남대문시장서 아동복 장사"…남다른 인연 공개 (뉴시스) https://news.google.com/rss/articles/CBMieEFVX3lxTFBmQWZJaUlBUUlUV3IwYUo2aGpCbHdVWC1heUJrYTY4WjdBZ0VTem5xVVJSWEhtcTNRdU95RGF4WVFmNnNCaXlXWUtnZ1A3WnV3QlFZUDFmMllSdVNfekRKaW5GVW53NVZKdkFuZUVWYWFlQ0RKR3Z4RdIBeEFVX3lxTFBmQWZJaUlBUUlUV3IwYUo2aGpCbHdVWC1heUJrYTY4WjdBZ0VTem5xVVJSWEhtcTNRdU95RGF4WVFmNnNCaXlXWUtnZ1A3WnV3QlFZUDFmMllSdVNfekRKaW5GVW53NVZKdkFuZUVWYWFlQ0RKR3Z4RQ?oc=5
 - MC몽, 9월 2일 서울 호텔서 비연예인과 결혼 (스페셜타임스) https://news.google.com/rss/articles/CBMic0FVX3lxTE5PdXljMmxkWC11YThCS3MxWlhpMzgza21qendNbklMRjNHTkxRdTlyMk9leDBUYUlTNWdDaE9xZzZqellqSko0Y1BRRldtei1wUEVOLTZTRnM0dUd1WS1PRHFlQUwtYnctS0tIMGVyeDhuNUE?oc=5
 - 김종국, 비연예인 아내 공개 안 한 이유…"지금 편하게 살잖아" (뉴스1) https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YOUJnUEUzVnpWd2ZkeE5PaFBzcWNKWmxGdEZyaHdLMFMxNEM4VGJ4X3V6OEx4eWJuYnltc0ZUYVk0ZXB4RU44M2VzZV9MTHI1d1FydDNkeWpDRXM1b1J6TWl2NUw?oc=5
 - 핑클 컴백쇼부터 아이브 일본 공연까지…연예계 새해 일정 (재경일보) https://news.google.com/rss/articles/CBMiS0FVX3lxTE9md1NQamhlY3lVQ1N5R3FvY0YtTGx5VGQ1Q0xKQXVCLUtpTEJEdDUwbTFuemZhTk0ydjhVRUxEYmtSd3BEQ3IxUmw1UQ?oc=5
@@ -51,5 +53,3 @@
 - 고아라, 새해 첫날 맞잡은 손 사진 공개…열애설 솔솔 (뉴시스) https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zemRIbmZjbFQ5eE04OWhBeVc3ekZvVEdZbmpGYzBTUXc5c0FjTnpncEl1WXE3S0RDbXh2S1h1MnpTNU02aEw1ZzZsOUx5NExRWWxHVmpDLXpPY19xdGFzX9IBeEFVX3lxTE9UUjlCVkZrNGFNQkNuV0k4RGJ0bmFCUFlmaTVVSVV6MW9MT1IzOEtDRkM3cXgyaGNNVWJxYWlJSXNkX1NJWHluQ3d1X1Y2T3FWdzVocm9uU0xzX1RSY2xmSF9kYThPczhtRHZOQWlBLUtwMkU1RU1OUQ?oc=5
 - 이서진, 주차장에서 긁은 렌터카…무릎까지 꿇었다 (앳스타일) https://news.google.com/rss/articles/CBMia0FVX3lxTE43bnY3b1RobDcwb0ZYRFN1ZWRiRFFjenJxRzNOeWhRQTBnZnFPeGIwZnQ3U21SeEJ0OUxZNGJaTzcxSVFLX3VZTzloMjczdnhCRVgzeGwwWmtSbkM3OXpjNEFBSEZRUjFwOU9Z0gFuQVVfeXFMT1gzU0hXbFQ1OHdHcTVkTGZOdF9udGtQMm1GMnJCMXZxMmtkZVB3RWpZSElqRmJJeXRrZTVfSnBSRXJqV2huWGc4RlhBQjRyNVpSLTFGcHdvazYzTkt5ZVlVS3VUQjIzR2RDOVlHUkE?oc=5
 - 노현정, 20년만 방송 복귀…"첫 예능 출연작은, 옥문아" (디스패치) https://news.google.com/rss/articles/CBMiSkFVX3lxTE9SOVdPLTkwWHF2SzE0RDBEUVlEYXRFWFJDYl8xUTBNNklDdVFvS0l5ME5XdHlyVVp0R2Y2LWdVTGpOajVvUDdzUG1R?oc=5
-- TV판 '해리포터' 엇갈린 평가...흑인 스네이프 교수 '갑론을박' (싱글리스트) https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHSjFUaEJaT0wwa0s5SXhObVdSR0ticlcwMUdXcUg2SjZ3VG5UNHM5ek5fVnhKMDkydHlPQjlkOEJZUHVfeVA0emZESF9sZFpUR0xnRk42ckY4SUw3TWhMd1V3cGNEdw?oc=5
-- 핑클 컴백-이효리 현실적 득실과 향후 프로젝트 (미디어파인) https://news.google.com/rss/articles/CBMibkFVX3lxTE00RXNXVjh4dUZZX0d2eXdzaFJMbG1GZUY3ZDRPWGNMb0JBODdNOVFmQV9fMTRydEQ4QXo2d1haa0Y2Z3cwSzdxRGxpakN2VkEzMHkzTGZ4Z015eXZPenFvR0FxTl84ejFWZ3lkcm5n?oc=5

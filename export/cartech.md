@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2027-01-02 10:55 (한국 시간)
+갱신: 2027-01-02 11:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **인상** (언론사 58곳)
    - 새해부터 이슈 몰고 다니는 테슬라…로봇 축구·차값 인상·FSD까지 https://www.sidae.com/article/2027010210142658416
@@ -9,18 +9,18 @@
    - 트럼프, 미국에 車공장 신·증설 기업 '10% 우대관세' http://www.yonhapnewstv.co.kr/news/MYH20270102095359909
    - [속보] 트럼프가 미국 위대하게 만드는 것은 전쟁…“2027년 가장 위대한... http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0400&key=20270102.99099000046
    - 트럼프 관세 35% 충격…미국 자동차 부품사, 공장 접고 방산·로봇으로... https://www.g-enews.com/view.php?ud=2027010208060156072bd56fbc3c_1
-3. **새해** (언론사 50곳)
+3. **새해** (언론사 49곳)
    - 새해부터 이슈 몰고 다니는 테슬라…로봇 축구·차값 인상·FSD까지 https://www.sidae.com/article/2027010210142658416
    - 테슬라, 새해 첫날 전기차 가격 인상…최대 170만 원 올라 https://news.bbsi.co.kr/news/articleView.html?idxno=4128213
    - “이럴 줄 알았으면 작년에 살걸”…새해부터 170만원 오른 테슬라에 예... https://www.sedaily.com/article/20133475?ref=naver
-4. **수출** (언론사 39곳)
+4. **수출** (언론사 38곳)
    - 中 저가 수출에...국내 기업 반덤핑 조사 신청 15건 '역대 최대' https://www.newspost.kr/news/articleView.html?idxno=229022
    - '효자' 반도체가 밀어올린 수출 1조2천억 달러…새해 전망은? https://www.jasm.co.kr/news/view/329723/?sc=Naver
    - [천지일보 이슈종합] 韓 수출 세계 4위 전망·李대통령 부정 평가 요인... https://www.newscj.com/news/articleView.html?idxno=3462973
 5. **전기차** (언론사 36곳)
+   - " 전기차 세액공제 혜택 규모는?"…중국산 테슬라 '10만대' 맞설 국산차 ... https://www.newsis.com/view/NISX20261208_0003900548
    - 中 전기차 시승하다 울어버린 獨 자동차 유튜버, 이유 들어보니 https://www.chosun.com/economy/auto/2027/01/02/BCWUI5UVKZH3NN3V3W4REH5VR4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
    - 3년 새 900만원 가까이 싸진 전기차···낮아진 구매 문턱 https://www.sisajournal-e.com/news/articleView.html?idxno=426118
-   - 배터리 구독… 전기차 3000만원에 탄다 http://www.smedaily.co.kr/news/articleView.html?idxno=368298
 6. **반도체** (언론사 32곳)
    - AI 투자에 반도체 ‘맑음’, 기계·철강 등은 ‘흐림’ https://kidd.co.kr/news/248664
    - ‘왕의 귀환’ 젠슨 황, CES 무대 오른다…AI 반도체 패권 경쟁 더 뜨거... https://biz.heraldcorp.com/article/10985808?ref=naver
@@ -41,7 +41,7 @@
 - GV80: out 2027-01-02 — [ 출시 그후] 제네시스 GV80 하이브리드, 695만원 더 낼 가치 있을까
 
 ## 지금 오토바이 이슈
-1. **오토바 사고** (언론사 8곳)
+1. **오토바 사고** (언론사 6곳)
    - 헬멧 안 쓰고 달리다 중앙 연석에 '쾅'… 오토바이 사고에 10대 2명 참변 https://news.tvchosun.com/site/data/html_dir/2026/12/31/2026123190258.html
    - 10대 잇단 오토바이 사고…2명 사망·2명 부상 https://news.kbs.co.kr/news/pc/view/view.do?ncd=8753333&ref=A
    - 부산 10대 몰던 오토바이 사고 잇따라 4명 사상 https://news.knn.co.kr/news/article/196547
@@ -68,11 +68,15 @@
    - AI 해킹에 美 5개 주 ‘사이버 비상사태’ 선포...주방위군 투입까지 https://www.kyeonggi.com/article/20270102580003
    - AI 해킹 에 뚫린 美…5개 주 '비상사태' 선포, 주방위군 투입 https://www.mt.co.kr/world/2027/01/02/2027010206581519352
 6. **보안** (언론사 22곳)
+   - 엔키화이트햇, 사이버방산·AI 보안 관제 전담 조직 신설…日 법인도 설... https://www.etnews.com/20270102000026
    - 엔키화이트햇, AI 보안 ·사이버 방산 사업 '총력' https://www.datanet.co.kr/news/articleView.html?idxno=301826
    - 주요 은행, 올해 보안 예산 1000억대…'실효성 있는 집행' 과제 https://www.jasm.co.kr/news/view/329730/?sc=Naver
-   - AI 해킹 사례 2027 AI 보안 위협… 딥페이크 보이스피싱·프롬프트 인젝... https://www.newsclaim.co.kr/news/articleView.html?idxno=3089706
 
 ## 최근 자동차·오토바이 소식
+- [기고] 석유를 줄이겠다는 약속, 우리 경제는 준비됐는가 (e2news.com) http://www.e2news.com/news/articleView.html?idxno=337079
+- 최현덕 남양주시장 “2027년, ‘AI 경제 대전환 원년’…시민이 주인인... (kyeonggi.com) https://www.kyeonggi.com/article/20270102580045
+- 카드·밴·PG 건너뛰는 디지털화폐…결제 지형 바뀌나[여의도 실험실] (economist.co.kr) https://economist.co.kr/article/view/ecn202612290029
+- " 전기차 세액공제 혜택 규모는?"…중국산 테슬라 '10만대' 맞설 국산차 ... (newsis.com) https://www.newsis.com/view/NISX20261208_0003900548
 - 새해부터 이슈 몰고 다니는 테슬라…로봇 축구·차값 인상·FSD까지 (sidae.com) https://www.sidae.com/article/2027010210142658416
 - 지난해 반덤핑 조사 신청 15건 ‘역대 최대’...중국산 저가 공세에 대... (m-economynews.com) https://www.m-economynews.com/news/article.html?no=75049
 - 中 저가 수출에...국내 기업 반덤핑 조사 신청 15건 '역대 최대' (newspost.kr) https://www.newspost.kr/news/articleView.html?idxno=229022
@@ -89,12 +93,11 @@
 - 트럼프, 미국에 車공장 신·증설 기업 '10% 우대관세' (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20270102095359909
 - 기지국 넘어 우주로…'6G 시대' 여는 스타링크 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000356276?division=NAVER
 - 샤오펑, 휴머노이드 로봇 양산…기업 고객부터 공략 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261231154546
-- [테크톡노트] 기지국 넘어 우주로…'6G 시대' 여는 스타링크의 부상 (yna.co.kr) https://www.yna.co.kr/view/AKR20261231147000017?input=1195m
-- [속보] 트럼프가 미국 위대하게 만드는 것은 전쟁…“2027년 가장 위대한... (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0400&key=20270102.99099000046
-- 광상테크 등 중국 피지컬AI 로봇, 고급차 공장 진입과 2027년 대규모 배... (g-enews.com) https://www.g-enews.com/view.php?ud=2027010209093084902bd56fbc3c_1
-- [VC's Pick]연말에도 계속된 투자 행렬…2026 마지막 주인공은 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01223446648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 
 ## 최근 IT 소식
+- [IT큐레이션] I로 시작하는 자들의 두 번째 구세주, 에이전트 이코노미... (econovill.com) https://www.econovill.com/news/articleView.html?idxno=763171
+- 엔키화이트햇, 사이버방산·AI 보안 관제 전담 조직 신설…日 법인도 설... (etnews.com) https://www.etnews.com/20270102000026
+- 대출 플랫폼, 해외 AI 에 안방 내줄라 (dealsitetv.com) https://news.dealsitetv.com/articles/180715
 - " 아이폰 20 프로, 베젤 없앤다"…화면 가장자리 빛 굴절 기술 주목 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20270102073955
 - AI 가 대신 건 전화, 어디까지 믿어야 할까…'디지털 위임장' 필요한 이유 (newsis.com) https://www.newsis.com/view/NISX20261230_0003929863
 - 카드·밴·PG 건너뛰는 디지털화폐…결제 지형 바뀌나[여의도 실험실] (economist.co.kr) https://economist.co.kr/article/view/ecn202612290029
@@ -112,6 +115,3 @@
 - 카카오 게임 즈 '오딘 Q' ... 이번엔 글로벌 시장이다 (tgdaily.co.kr) https://www.tgdaily.co.kr/news/articleView.html?idxno=408873
 - 갤럭시S26 최신 기능 , S25는 되는데 S24에서는 안되는 이유 (betanews.net) https://www.betanews.net/article/view/beta202701020015
 - 결제·계약 전 ‘사람 승인’…카카오 AI 에 멈춤선 (coinreaders.com) http://coinreaders.com/282589
-- 애플페이 3곳뿐·통화녹음은 수동… 갤럭시 S26 울트라에 밀린 아이폰 1... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089710
-- 아이폰 취약점 공격 코드 공개 14시간 만에 실제 웹사이트서 포착…로그... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210659
-- [신년사]곽노정 SK하이닉스 사장 "AI가 세상 바꾸는 속도보다 빠르게 변... (newsis.com) https://www.newsis.com/view/NISX20270102_0003932590

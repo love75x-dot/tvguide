@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02T10:55:37.209438+09:00",
+ "updated": "2027-01-02T11:08:34.466711+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 28,
+   "count": 27,
    "angles": [
     "부작용",
     "먹는 법",
@@ -46,7 +46,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 19,
+   "count": 18,
    "angles": [
     "효능",
     "부작용"
@@ -125,47 +125,6 @@
    ]
   },
   {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 13,
-   "angles": [
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "매일유업, 구내식당 '썬화이버 밥' 추적연구..LDL 콜레스테롤 23mg/dL 감소",
-     "link": "http://www.breaknews.com/1265726",
-     "t": "2026-12-30T22:54:00+09:00",
-     "by": "breaknews.com"
-    },
-    {
-     "title": "매일유업, 구내식당 식이섬유 연구 공개…혈당·콜레스테롤 변화 관찰",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=574291",
-     "t": "2026-12-30T18:00:00+09:00",
-     "by": "joongangenews.com"
-    },
-    {
-     "title": "식약처 인정 원료인데…콜레스테롤에 좋다는 ‘홍국’ 유럽서 29일부터...",
-     "link": "https://kormedi.com/?p=2933221",
-     "t": "2026-12-30T17:05:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "매일유업, ‘썬화이버 밥’ 섭취 임직원 LDL 콜레스테롤 평균 23㎎/㎗ 감...",
-     "link": "https://www.swtvnews.com/news/newsview.php?ncode=1065591269317204",
-     "t": "2026-12-30T15:30:00+09:00",
-     "by": "swtvnews.com"
-    },
-    {
-     "title": "매일유업, '셀렉스 썬화이버' 추적연구로 혈당 ·콜레스테롤 개선 확인",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029995",
-     "t": "2026-12-30T14:46:00+09:00",
-     "by": "nbntv.co.kr"
-    }
-   ]
-  },
-  {
    "name": "단백질",
    "kind": "영양제",
    "count": 12,
@@ -202,6 +161,47 @@
      "link": "https://www.yna.co.kr/view/AKR20261230128400009?input=1195m",
      "t": "2027-01-01T01:00:00+09:00",
      "by": "yna.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 12,
+   "angles": [
+    "먹는 법",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "매일유업, 구내식당 '썬화이버 밥' 추적연구..LDL 콜레스테롤 23mg/dL 감소",
+     "link": "http://www.breaknews.com/1265726",
+     "t": "2026-12-30T22:54:00+09:00",
+     "by": "breaknews.com"
+    },
+    {
+     "title": "매일유업, 구내식당 식이섬유 연구 공개…혈당·콜레스테롤 변화 관찰",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=574291",
+     "t": "2026-12-30T18:00:00+09:00",
+     "by": "joongangenews.com"
+    },
+    {
+     "title": "식약처 인정 원료인데…콜레스테롤에 좋다는 ‘홍국’ 유럽서 29일부터...",
+     "link": "https://kormedi.com/?p=2933221",
+     "t": "2026-12-30T17:05:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "매일유업, ‘썬화이버 밥’ 섭취 임직원 LDL 콜레스테롤 평균 23㎎/㎗ 감...",
+     "link": "https://www.swtvnews.com/news/newsview.php?ncode=1065591269317204",
+     "t": "2026-12-30T15:30:00+09:00",
+     "by": "swtvnews.com"
+    },
+    {
+     "title": "매일유업, '셀렉스 썬화이버' 추적연구로 혈당 ·콜레스테롤 개선 확인",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029995",
+     "t": "2026-12-30T14:46:00+09:00",
+     "by": "nbntv.co.kr"
     }
    ]
   },
@@ -446,6 +446,48 @@
    ]
   },
   {
+   "name": "치매",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "에 좋은",
+    "부작용",
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "뇌 노화 늦추려면 식단부터 바꿔라…치매 예방에 도움 되는 5가지 두뇌...",
+     "link": "https://kormedi.com/?p=2935119",
+     "t": "2027-01-02T11:06:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "비타민 부족하면 치매로 오해할 수 있다니⋯대체 무슨 일?",
+     "link": "https://kormedi.com/?p=2934988",
+     "t": "2027-01-01T18:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "새해 건강 목록에 ‘청력검사’를 넣어야 하는 이유… 난청과 치매의 연...",
+     "link": "https://www.kukinews.com/article/view/kuk202612310172?mtm_campaign=naver",
+     "t": "2027-01-01T06:02:00+09:00",
+     "by": "kukinews.com"
+    },
+    {
+     "title": "하루 3800보 걷는 사람…치매 위험 25% 낮았다",
+     "link": "https://kormedi.com/?p=2933805",
+     "t": "2026-12-31T16:01:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "\"'이곳'에선 스마트폰 보지 마라\"…뇌과학자가 꼽은 의외의 치매 예방법...",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916440&plink=ORI&cooper=NAVER",
+     "t": "2026-12-31T09:00:00+09:00",
+     "by": "sbs.co.kr"
+    }
+   ]
+  },
+  {
    "name": "유방암",
    "kind": "질환·증상",
    "count": 4,
@@ -480,38 +522,30 @@
    ]
   },
   {
-   "name": "치매",
+   "name": "우울증",
    "kind": "질환·증상",
-   "count": 4,
+   "count": 3,
    "angles": [
-    "부작용",
-    "먹는 법",
-    "에 좋은"
+    "효능"
    ],
    "items": [
     {
-     "title": "비타민 부족하면 치매로 오해할 수 있다니⋯대체 무슨 일?",
-     "link": "https://kormedi.com/?p=2934988",
-     "t": "2027-01-01T18:02:00+09:00",
-     "by": "kormedi.com"
+     "title": "\"마음 아플 땐 움직여라\"…우울증 완화 효과 본 '이 운동 '",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20261231165740LjM",
+     "t": "2027-01-02T11:01:00+09:00",
+     "by": "yonhapnewstv.co.kr"
     },
     {
-     "title": "새해 건강 목록에 ‘청력검사’를 넣어야 하는 이유… 난청과 치매의 연...",
-     "link": "https://www.kukinews.com/article/view/kuk202612310172?mtm_campaign=naver",
-     "t": "2027-01-01T06:02:00+09:00",
+     "title": "10시간 자도 여전히 피곤하다면?…수면무호흡증·우울증· 비타민 부족 의...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634398",
+     "t": "2026-12-31T08:28:00+09:00",
+     "by": "mdtoday.co.kr"
+    },
+    {
+     "title": "자꾸 깜빡하는 기억력 저하, 나이 탓일까…우울증·수면 부족·먹는 약도...",
+     "link": "https://www.kukinews.com/article/view/kuk202612300242?mtm_campaign=naver",
+     "t": "2026-12-30T23:40:00+09:00",
      "by": "kukinews.com"
-    },
-    {
-     "title": "하루 3800보 걷는 사람…치매 위험 25% 낮았다",
-     "link": "https://kormedi.com/?p=2933805",
-     "t": "2026-12-31T16:01:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "\"'이곳'에선 스마트폰 보지 마라\"…뇌과학자가 꼽은 의외의 치매 예방법...",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916440&plink=ORI&cooper=NAVER",
-     "t": "2026-12-31T09:00:00+09:00",
-     "by": "sbs.co.kr"
     }
    ]
   },
@@ -681,26 +715,6 @@
      "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030823",
      "t": "2026-12-30T14:22:00+09:00",
      "by": "cnbnews.com"
-    }
-   ]
-  },
-  {
-   "name": "우울증",
-   "kind": "질환·증상",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "10시간 자도 여전히 피곤하다면?…수면무호흡증·우울증· 비타민 부족 의...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634398",
-     "t": "2026-12-31T08:28:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "자꾸 깜빡하는 기억력 저하, 나이 탓일까…우울증·수면 부족·먹는 약도...",
-     "link": "https://www.kukinews.com/article/view/kuk202612300242?mtm_campaign=naver",
-     "t": "2026-12-30T23:40:00+09:00",
-     "by": "kukinews.com"
     }
    ]
   },

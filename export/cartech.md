@@ -1,30 +1,30 @@
 # 오늘의 글감 · 카테크
-갱신: 2027-01-02 09:08 (한국 시간)
+갱신: 2027-01-02 10:08 (한국 시간)
 ## 지금 자동차 이슈
-1. **인상** (언론사 59곳)
+1. **인상** (언론사 56곳)
    - 테슬라, 새해 첫날 전기차 가격 인상…최대 170만 원 올라 https://news.bbsi.co.kr/news/articleView.html?idxno=4128213
    - 테슬라 최대 170만원 기습 인상…4999만원짜리는 그대로 둔 이유 https://www.thescoop.co.kr/news/articleView.html?idxno=312846
    - 테슬라, 모델Y·모델3 4개 트림 가격 인상…최대 170만원 올라 https://www.gokorea.kr/news/articleView.html?idxno=891253
-2. **트럼프** (언론사 58곳)
+2. **트럼프** (언론사 53곳)
+   - 트럼프, 미국에 車공장 신·증설 기업 '10% 우대관세' http://www.yonhapnewstv.co.kr/news/MYH20270102095359909
+   - [속보] 트럼프가 미국 위대하게 만드는 것은 전쟁…“2027년 가장 위대한... http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0400&key=20270102.99099000046
    - 트럼프 관세 35% 충격…미국 자동차 부품사, 공장 접고 방산·로봇으로... https://www.g-enews.com/view.php?ud=2027010208060156072bd56fbc3c_1
-   - 트럼프, 미국 자동차 공장 신·증설 기업에 우대관세 10% https://www.gokorea.kr/news/articleView.html?idxno=891241
-   - 트럼프, 신년 메시지로 "미국 초강대국 지위 확고히"...AI 해킹 위협에 ... https://www.ytn.co.kr/_ln/0104_202701020702558371
-3. **새해** (언론사 50곳)
+3. **새해** (언론사 49곳)
    - 테슬라, 새해 첫날 전기차 가격 인상…최대 170만 원 올라 https://news.bbsi.co.kr/news/articleView.html?idxno=4128213
    - “이럴 줄 알았으면 작년에 살걸”…새해부터 170만원 오른 테슬라에 예... https://www.sedaily.com/article/20133475?ref=naver
    - '효자' 반도체가 밀어올린 수출 1조2천억 달러…새해 전망은? https://www.jasm.co.kr/news/view/329723/?sc=Naver
-4. **수출** (언론사 41곳)
+4. **수출** (언론사 39곳)
    - '효자' 반도체가 밀어올린 수출 1조2천억 달러…새해 전망은? https://www.jasm.co.kr/news/view/329723/?sc=Naver
    - [천지일보 이슈종합] 韓 수출 세계 4위 전망·李대통령 부정 평가 요인... https://www.newscj.com/news/articleView.html?idxno=3462973
    - [오늘의 신문] 수출 1조1931억달러 세계 4위 전망·'대학가 탄핵 반대' 선... http://kor.theasian.asia/archives/428642
-5. **전기차** (언론사 35곳)
-   - 테슬라, 새해 첫날 전기차 가격 인상…최대 170만 원 올라 https://news.bbsi.co.kr/news/articleView.html?idxno=4128213
-   - 전기차 충전, 집 멀티탭에 꽂았다간 불난다…30분 만에 연기 https://www.newsis.com/view/NISX20261230_0003930179
-   - “10년된 애마, 올해만 더 수고하자”… 전기차 세제혜택 193만원 축소 https://www.mk.co.kr/article/12247933
-6. **최대호 안양시장** (언론사 12곳)
-   - [신년사] 최대호 안양시장 “도시의 가능성을 현실로…더 큰 도약 이끌... https://www.nspna.com/news/?mode=view&newsid=842975
-   - [신년사] 최대호 안양시장 "시민의 행복·안양의 발전 위해 역량 집중" https://www.newspim.com/news/view/20270101000124
-   - [2027 신년사] 최대호 안양시장, 경부선 7.5㎞ 지하화·박달스마트시티... https://www.newscj.com/news/articleView.html?idxno=3462875
+5. **전기차** (언론사 36곳)
+   - 中 전기차 시승하다 울어버린 獨 자동차 유튜버, 이유 들어보니 https://www.chosun.com/economy/auto/2027/01/02/BCWUI5UVKZH3NN3V3W4REH5VR4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+   - 3년 새 900만원 가까이 싸진 전기차···낮아진 구매 문턱 https://www.sisajournal-e.com/news/articleView.html?idxno=426118
+   - 배터리 구독… 전기차 3000만원에 탄다 http://www.smedaily.co.kr/news/articleView.html?idxno=368298
+6. **반도체** (언론사 32곳)
+   - AI 투자에 반도체 ‘맑음’, 기계·철강 등은 ‘흐림’ https://kidd.co.kr/news/248664
+   - ‘왕의 귀환’ 젠슨 황, CES 무대 오른다…AI 반도체 패권 경쟁 더 뜨거... https://biz.heraldcorp.com/article/10985808?ref=naver
+   - [4만달러 시대②]반도체 다음 단계로…미래 먹거리 키워야 https://www.press9.kr/news/articleView.html?idxno=90075
 
 ## 지금 화제인 차
 - **모델 Y** 기사 29건 · 판매 1위
@@ -38,6 +38,7 @@
 
 ## 출시 달력
 - 싼타페: out 2026-12-29 — 현대 차 '일렉시티 수소전기 광역버스' 출시 ·'더 뉴 싼타페' 계약 시작
+- GV80: out 2027-01-02 — [ 출시 그후] 제네시스 GV80 하이브리드, 695만원 더 낼 가치 있을까
 
 ## 지금 오토바이 이슈
 1. **오토바 사고** (언론사 14곳)
@@ -46,18 +47,18 @@
    - 부산 10대 몰던 오토바이 사고 잇따라 4명 사상 https://news.knn.co.kr/news/article/196547
 
 ## 지금 IT 이슈
-1. **개인정보 유출** (언론사 46곳)
+1. **개인정보 유출** (언론사 43곳)
+   - 볼보차코리아 해킹 에 고객 개인정보 유출 가능성 "진심으로 사과" https://www.edaily.co.kr/News/Read?newsId=01226726648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
    - 볼보코리아 고객 개인정보 유출 가능성…딜러관리시스템 해킹 https://www.gokorea.kr/news/articleView.html?idxno=891240
    - 서울대서 또 개인정보 유출 … 중앙도서관 해킹 한 달 만 https://www.munhwa.com/article/11642725?ref=naver
-   - 볼보코리아, 딜러관리시스템 해킹 …고객 개인정보 유출 조사중 https://www.jasm.co.kr/news/view/329724/?sc=Naver
-2. **해킹** (언론사 55곳)
-   - AI 해킹 후폭풍…새해 금융권 보안조직·책임체계 대수술 https://www.peoplewatch.co.kr/article/view/ppw202612290015
-   - 中, AI 자율 해킹 통제 의무화 추진…위반 시 AI 폐기까지 https://www.etnews.com/20270102000009
-   - AI 해킹 공포 확산에 보안주 관심…파수·모니터랩 수혜 기대 https://www.pinpointnews.co.kr/news/articleView.html?idxno=519893
+2. **해킹** (언론사 59곳)
+   - 볼보코리아, 고객 개인정보 해킹 유출 가능성…“진심으로 사과” https://www.etnews.com/20270102000023
+   - AI 해킹 사례 2027 AI 보안 위협… 딥페이크 보이스피싱·프롬프트 인젝... https://www.newsclaim.co.kr/news/articleView.html?idxno=3089706
+   - 해킹 막으려 멈춘 공장…외부망 끊고도 생산할 수 있나 https://kidd.co.kr/news/248666
 3. **반도체** (언론사 27곳)
-   - [신년기획⑤]반도체 너머 새로운 기회…한국 산업의 성장지도가 바뀐다 https://www.mediapen.com/news/view/1148227
-   - AI 투자에 반도체 ‘맑음’, 기계·철강 등은 ‘흐림’ https://kidd.co.kr/news/248664
-   - ‘왕의 귀환’ 젠슨 황, CES 무대 오른다…AI 반도체 패권 경쟁 더 뜨거... https://biz.heraldcorp.com/article/10985808?ref=naver
+   - 반도체 수퍼사이클에도 ‘거안사위’ 꺼낸 곽노정 “AI보다 빠르게 변해... https://www.joongang.co.kr/article/25492807
+   - AI 반도체 특수 더 간다…첨단 공정 ‘풀가동’ 눈앞, 삼성·SK 증설 가속... https://biz.heraldcorp.com/article/10985811?ref=naver
+   - 2027 AI 전망… 글로벌 기업 승부는 수익화·전력·AI 반도체 https://www.newsclaim.co.kr/news/articleView.html?idxno=3089705
 4. **비상사태 선포** (언론사 13곳)
    - AI 해킹에 美 5개주 비상사태 선포…실업수당·퇴직연금 계좌 먹통 https://news.tvchosun.com/site/data/html_dir/2027/01/02/2027010290010.html
    - AI 해킹에 美 5개 주 ‘사이버 비상사태’ 선포...주방위군 투입까지 https://www.kyeonggi.com/article/20270102580003
@@ -66,51 +67,51 @@
    - 美 쿠바 공습 후 첫 메시지 낸 라울 카스트로 "모든 장애 물 극복할 것" https://www.nocutnews.co.kr/news/6630155?utm_source=naver&utm_medium=article&utm_campaign=20270101204355
    - 라울 카스트로 "모든 장애 극복"…미국 퇴진 압박에 쿠바 항전 선언, 주... https://www.topstarnews.net/news/articleView.html?idxno=16316140
    - 라울 카스트로 "모든 장애 물 극복할 것"…美 공습 후 국민 단결 촉구 https://news.tf.co.kr/read/world/2408008.htm
-6. **보안** (언론사 19곳)
-   - AI 해킹엔 AI 방패…정부 보안 AI 1월 조기 투입 http://coinreaders.com/282559
-   - “AI로 취약점 발견 쉬워져… 보안 시장 승부처는 '조치·복구'” https://www.etnews.com/20270102000010
-   - [기획] 녹십자 뚫리자 한미도 긴장?…신약 공동개발 '보안 딜레마' https://www.sentv.co.kr/article/view/sentv202612310001
+6. **보안** (언론사 21곳)
+   - 주요 은행, 올해 보안 예산 1000억대…'실효성 있는 집행' 과제 https://www.jasm.co.kr/news/view/329730/?sc=Naver
+   - AI 해킹 사례 2027 AI 보안 위협… 딥페이크 보이스피싱·프롬프트 인젝... https://www.newsclaim.co.kr/news/articleView.html?idxno=3089706
+   - 엔키화이트햇, AI 보안 ·사이버 방산·글로벌 시장 확대 본격화…전담 ... https://www.dailysecu.com/news/articleView.html?idxno=210656
 
 ## 최근 자동차·오토바이 소식
+- 中 전기차 시승하다 울어버린 獨 자동차 유튜버, 이유 들어보니 (chosun.com) https://www.chosun.com/economy/auto/2027/01/02/BCWUI5UVKZH3NN3V3W4REH5VR4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 3년 새 900만원 가까이 싸진 전기차···낮아진 구매 문턱 (sisajournal-e.com) https://www.sisajournal-e.com/news/articleView.html?idxno=426118
+- [신년사] 김성환 기후부 장관 "2040년 석탄발전 폐지 해법 마련" (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=900576
+- 배터리 구독… 전기차 3000만원에 탄다 (smedaily.co.kr) http://www.smedaily.co.kr/news/articleView.html?idxno=368298
+- 속도 내는 '메가프로젝트' 9조 투입 (smedaily.co.kr) http://www.smedaily.co.kr/news/articleView.html?idxno=368266
+- PER 4.3배까지 낮아진 금호타이어…바닥론 힘 받을까 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519921
+- 전직 승무원부터 휴머노이드 개발자까지…더 강한 도전자들이 온다 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12335925?influxDiv=NAVER
+- 트럼프, 미국에 車공장 신·증설 기업 '10% 우대관세' (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/MYH20270102095359909
+- 기지국 넘어 우주로…'6G 시대' 여는 스타링크 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000356276?division=NAVER
+- 샤오펑, 휴머노이드 로봇 양산…기업 고객부터 공략 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20261231154546
+- [테크톡노트] 기지국 넘어 우주로…'6G 시대' 여는 스타링크의 부상 (yna.co.kr) https://www.yna.co.kr/view/AKR20261231147000017?input=1195m
+- [속보] 트럼프가 미국 위대하게 만드는 것은 전쟁…“2027년 가장 위대한... (kookje.co.kr) http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0400&key=20270102.99099000046
+- 광상테크 등 중국 피지컬AI 로봇, 고급차 공장 진입과 2027년 대규모 배... (g-enews.com) https://www.g-enews.com/view.php?ud=2027010209093084902bd56fbc3c_1
+- [VC's Pick]연말에도 계속된 투자 행렬…2026 마지막 주인공은 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01223446648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [신년사] 홍지선 국토장관 "지방이 성장 이끄는 국토 대전환 속도" (imaeil.com) https://www.imaeil.com/page/view/2027010108460221690
+- [ 출시 그후] 제네시스 GV80 하이브리드, 695만원 더 낼 가치 있을까 (thepowernews.co.kr) https://www.thepowernews.co.kr/view.php?ud=202701011242538164de3f0aa1be_7
+- EU 관세 확정에 중국산 타이어 비상…한국타이어 경쟁력 높아지나 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519908
 - 테슬라, 새해 첫날 전기차 가격 인상…최대 170만 원 올라 (bbsi.co.kr) https://news.bbsi.co.kr/news/articleView.html?idxno=4128213
 - [위클리 PICK 3] 삼성SDI 美 배터리합작사 인수부터 2026년 코스피 '43%' ... (opinionnews.co.kr) http://www.opinionnews.co.kr/news/articleView.html?idxno=149153
 - AI 투자에 반도체 ‘맑음’, 기계·철강 등은 ‘흐림’ (kidd.co.kr) https://kidd.co.kr/news/248664
-- 금시세·금값 2일 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202701020006
-- [2027 정미년 전망] 시총 90조 증발한 현대차…정의선, CES서 반전 노린... (dealsite.co.kr) https://dealsite.co.kr/articles/175370
-- 탄생 18년 비트코인, 월가 안착…블록체인은 금융 인프라로[도예리의 디... (sedaily.com) https://www.sedaily.com/article/20133387?ref=naver
-- ‘왕의 귀환’ 젠슨 황, CES 무대 오른다…AI 반도체 패권 경쟁 더 뜨거... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10985808?ref=naver
-- 전기차 충전, 집 멀티탭에 꽂았다간 불난다…30분 만에 연기 (newsis.com) https://www.newsis.com/view/NISX20261230_0003930179
-- 의왕시, 지속가능 교통도시 평가 3년 연속 대상 (joongangenews.com) https://www.joongangenews.com/news/articleView.html?idxno=574651
-- [4만달러 시대②]반도체 다음 단계로…미래 먹거리 키워야 (press9.kr) https://www.press9.kr/news/articleView.html?idxno=90075
-- “이럴 줄 알았으면 작년에 살걸”…새해부터 170만원 오른 테슬라에 예... (sedaily.com) https://www.sedaily.com/article/20133475?ref=naver
-- “10년된 애마, 올해만 더 수고하자”… 전기차 세제혜택 193만원 축소 (mk.co.kr) https://www.mk.co.kr/article/12247933
-- 강남미래교육센터, '로봇 시스템 엔지니어·별자리와 천문정보·AI 자동... (lecturernews.com) https://www.lecturernews.com/news/articleView.html?idxno=216211
-- 모두의 창업 더 파이널, 피칭 대결 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202701020061
-- 테슬라 최대 170만원 기습 인상…4999만원짜리는 그대로 둔 이유 (thescoop.co.kr) https://www.thescoop.co.kr/news/articleView.html?idxno=312846
-- 르노코리아 , 그랑 콜레오스ㆍ필랑트 450대 한정 연 1.99% 특별 할부 (dnews.co.kr) https://www.dnews.co.kr/uhtml/view.jsp?idxno=202701020825113820593
-- 테슬라, 모델Y·모델3 4개 트림 가격 인상…최대 170만원 올라 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=891253
-- LG전자, CES서 자동차 AI '온스파이어' 공개...엔비디아·퀄컴·구글과 협... (aitimes.com) https://www.aitimes.com/news/articleView.html?idxno=219107
-- [동북아 정세 브리핑] 中 AI법에 대외 반격 조항·美 반도체 수출통제 강... (kor.theasian.asia) http://kor.theasian.asia/archives/428668
-- 현대 차 인도법인, 연간 판매 첫 80만대 돌파…사상 최대 실적 (kpinews.kr) https://www.kpinews.kr/newsView/1065569005720433
 
 ## 최근 IT 소식
-- [신년기획⑤]반도체 너머 새로운 기회…한국 산업의 성장지도가 바뀐다 (mediapen.com) https://www.mediapen.com/news/view/1148227
-- 300단 넘는 낸드 시대 열린다…엘티씨 소재 사업에 쏠린 시선 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519907
-- AI 투자에 반도체 ‘맑음’, 기계·철강 등은 ‘흐림’ (kidd.co.kr) https://kidd.co.kr/news/248664
-- [위클리 PICK 3] 삼성SDI 美 배터리합작사 인수부터 2026년 코스피 '43%' ... (opinionnews.co.kr) http://www.opinionnews.co.kr/news/articleView.html?idxno=149153
-- AI 해킹 후폭풍…새해 금융권 보안조직·책임체계 대수술 (peoplewatch.co.kr) https://www.peoplewatch.co.kr/article/view/ppw202612290015
-- [김대호 진단] 미국 5개주 비상사태 선언...주 방위군 촐동 대채 왜? (g-enews.com) https://www.g-enews.com/view.php?ud=202701020856511214906806b77b_1
-- AI 해킹엔 AI 방패…정부 보안 AI 1월 조기 투입 (coinreaders.com) http://coinreaders.com/282559
-- K-방산, 27조 파이프 라인 본계약 시험대…현지화·재무 체질 관건 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261229023408253
-- 곽노정 SK하이닉스 대표 "AI가 세상 바꾸는 속도보다 변화 빨라야" (mt.co.kr) https://www.mt.co.kr/industry/2027/01/02/2027010208511212412
-- ‘왕의 귀환’ 젠슨 황, CES 무대 오른다…AI 반도체 패권 경쟁 더 뜨거... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10985808?ref=naver
-- 폰값은 뛰고 신기능은 주춤…새해 스마트폰 경쟁 달라진다 (it.chosun.com) https://it.chosun.com/news/articleView.html?idxno=3000000004576
-- '한 주 만에 이용자 2.6배↑'네이버 버드 VS 사흘 만에 123만명 모은 카... (sisajournal-e.com) https://www.sisajournal-e.com/news/articleView.html?idxno=426137
-- 해외 이용자 10명 중 7명 "한국 게임 알고 즐긴다" (asiaa.co.kr) https://www.asiaa.co.kr/news/articleView.html?idxno=278502
-- [OTT 스포츠 전략] ③ESPN 품은 디즈니+, 스포츠·광고로 반등 노린다 (bloter.net) https://www.bloter.net/news/articleView.html?idxno=682774
-- 19명 살해하고 '씨익~' 웃었던 악마…10년 만에 사형 집행 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12335920?influxDiv=NAVER
-- 제주공항 면세점 운영 JDC… 정보보호 준비도 2년 연속 AA (fnnews.com) https://www.fnnews.com/news/202701020855292486
-- 개인정보 위탁 운영의 허점···하도급 탓 떠넘긴 유통가 '민낯' (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2510695
-- [2027 전망]금융지주·은행권, 새해 경영 화두는 '생산적금융·AI·지배구... (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1439779
-- "자국 우선주의 시대, '비슷한 지정학적 리스크' 속 스타트업·방위기술... (newsis.com) https://www.newsis.com/view/NISX20261222_0003919529
-- 가연, 반도체 성과급 관련 설문조사…미혼여성 41.6% "배우자 소득 기준... (sisunnews.co.kr) http://www.sisunnews.co.kr/news/articleView.html?idxno=252637
+- 볼보코리아, 고객 개인정보 해킹 유출 가능성…“진심으로 사과” (etnews.com) https://www.etnews.com/20270102000023
+- 2,832명 정보 유출 서울시 통합건강증진사업지원단, 회원제 폐지…미사... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210657
+- 반도체 수퍼사이클에도 ‘거안사위’ 꺼낸 곽노정 “AI보다 빠르게 변해... (joongang.co.kr) https://www.joongang.co.kr/article/25492807
+- HBM으로 큰 한미반도체…美 우주항공 시장 겨눈 'EMI 쉴드' (newsway.co.kr) https://www.newsway.co.kr/news/view?ud=2026123009555917148
+- AI 반도체 특수 더 간다…첨단 공정 ‘풀가동’ 눈앞, 삼성·SK 증설 가속... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10985811?ref=naver
+- 곽노정 SK하이닉스 사장 "성공 속에도 위기 생각, AI보다 변화 더 빨라야... (fnnews.com) https://www.fnnews.com/news/202701020950131336
+- “90분 걸리던 조색, AI 로 5분”…페인트 업계 ‘ AI 컬러’ 경쟁 [빛이 ... (sedaily.com) https://www.sedaily.com/article/20133353?ref=naver
+- 게임 흥행 넘어 장기 서비스로…넷마블, 글로벌 퍼블리셔 시험대 오른다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519922
+- [이호연의 D톡스] 신년사로 본 2027년 금융권…생산적 금융·AI 경쟁력 강... (ddaily.co.kr) https://www.ddaily.co.kr/page/view/2027010110032431170
+- 주요 은행, 올해 보안 예산 1000억대…'실효성 있는 집행' 과제 (jasm.co.kr) https://www.jasm.co.kr/news/view/329730/?sc=Naver
+- 1등마저 40% 빗나갔다…증권사 코스피 전망 '낙제점' (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=399136
+- 4대 금융지주, 새해 조직 재편…이자이익 의존 낮추고 성장동력 찾는다 (ntoday.co.kr) https://www.ntoday.co.kr/news/articleView.html?idxno=132100
+- 북한 해커가 한국을 타깃 삼는 ‘두 가지 목적’ (chosun.com) https://www.chosun.com/economy/tech_it/2027/01/02/7OSSG2WUIFA3NDRCOJMYIJWHGY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- AI 해킹 사례 2027 AI 보안 위협… 딥페이크 보이스피싱·프롬프트 인젝... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089706
+- 소셜카지노에 캐주얼 게임 까지…더블유 게임 즈 성장 전략 주목을 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519919
+- AI 위협에도 위조 어려운 돈…스위스 중앙은행 연구진, '양자화폐' 제안 (raonnews.com) https://www.raonnews.com/news/article.html?no=64080
+- 엔키화이트햇, AI 보안 ·사이버 방산·글로벌 시장 확대 본격화…전담 ... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210656
+- 프로야구 인기에 웃는 컴투스…RPG까지 터지면 실적 달라진다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519918
+- 해킹 막으려 멈춘 공장…외부망 끊고도 생산할 수 있나 (kidd.co.kr) https://kidd.co.kr/news/248666
+- 배틀그라운드 원툴은 옛말… 크래프톤, 게임 플랫폼 기업으로 변신 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519916

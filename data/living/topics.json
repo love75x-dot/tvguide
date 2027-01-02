@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02T09:08:35.305897+09:00",
+ "updated": "2027-01-02T10:08:54.905368+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 35,
+   "count": 33,
    "angles": [
     "주의",
     "방법",
@@ -40,47 +40,6 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798201",
      "t": "2026-12-31T20:14:00+09:00",
      "by": "gukjenews.com"
-    }
-   ]
-  },
-  {
-   "name": "전기요금",
-   "kind": "생활비·절약",
-   "count": 21,
-   "angles": [
-    "절약",
-    "주의"
-   ],
-   "items": [
-    {
-     "title": "[인터뷰] 송재도 에경연 원장 “지역별 전기요금 제 조속히 도입해야…전...",
-     "link": "https://www.ekn.kr/web/view.php?key=20261231026077851",
-     "t": "2027-01-01T15:00:00+09:00",
-     "by": "ekn.kr"
-    },
-    {
-     "title": "내 삶과 기업 현장 바꾸는 2027년…주거·세금 지원 늘고 전기요금 차등",
-     "link": "https://www.ekn.kr/web/view.php?key=20261231026387856",
-     "t": "2027-01-01T06:00:00+09:00",
-     "by": "ekn.kr"
-    },
-    {
-     "title": "AI로 ‘누전위험· 전기요금 등 전기안전 정보’ 한눈에…전기안전공사...",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026123120001180605",
-     "t": "2026-12-31T20:09:00+09:00",
-     "by": "busan.com"
-    },
-    {
-     "title": "\" 전기요금 아껴 건물 살 기세\"…소화전함 열었더니 '충전 100%'",
-     "link": "https://news.jtbc.co.kr/article/NB12335651?influxDiv=NAVER",
-     "t": "2026-12-31T10:28:00+09:00",
-     "by": "jtbc.co.kr"
-    },
-    {
-     "title": "전기요금 얼마나 아끼려고…아파트 소화전서 휴대전화 충전 [어떻게 생...",
-     "link": "https://www.fnnews.com/news/202612302144395079",
-     "t": "2026-12-31T05:30:00+09:00",
-     "by": "fnnews.com"
     }
    ]
   },
@@ -123,13 +82,72 @@
    ]
   },
   {
+   "name": "전기요금",
+   "kind": "생활비·절약",
+   "count": 18,
+   "angles": [
+    "절약",
+    "주의"
+   ],
+   "items": [
+    {
+     "title": "[인터뷰] 송재도 에경연 원장 “지역별 전기요금 제 조속히 도입해야…전...",
+     "link": "https://www.ekn.kr/web/view.php?key=20261231026077851",
+     "t": "2027-01-01T15:00:00+09:00",
+     "by": "ekn.kr"
+    },
+    {
+     "title": "내 삶과 기업 현장 바꾸는 2027년…주거·세금 지원 늘고 전기요금 차등",
+     "link": "https://www.ekn.kr/web/view.php?key=20261231026387856",
+     "t": "2027-01-01T06:00:00+09:00",
+     "by": "ekn.kr"
+    },
+    {
+     "title": "AI로 ‘누전위험· 전기요금 등 전기안전 정보’ 한눈에…전기안전공사...",
+     "link": "https://www.busan.com/view/busan/view.php?code=2026123120001180605",
+     "t": "2026-12-31T20:09:00+09:00",
+     "by": "busan.com"
+    },
+    {
+     "title": "\" 전기요금 아껴 건물 살 기세\"…소화전함 열었더니 '충전 100%'",
+     "link": "https://news.jtbc.co.kr/article/NB12335651?influxDiv=NAVER",
+     "t": "2026-12-31T10:28:00+09:00",
+     "by": "jtbc.co.kr"
+    },
+    {
+     "title": "전기요금 얼마나 아끼려고…아파트 소화전서 휴대전화 충전 [어떻게 생...",
+     "link": "https://www.fnnews.com/news/202612302144395079",
+     "t": "2026-12-31T05:30:00+09:00",
+     "by": "fnnews.com"
+    }
+   ]
+  },
+  {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 11,
+   "count": 14,
    "angles": [
     "방법"
    ],
    "items": [
+    {
+     "title": "관리비 미납 식당 수도 끊은 상가번영회장 벌금형",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20270102094516GeZ",
+     "t": "2027-01-02T09:46:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "관리비 안 낸다고 수도 공급 끊었다가..70대 벌금형",
+     "link": "https://www.ikbc.co.kr/article/view/kbc202701020010",
+     "t": "2027-01-02T09:33:00+09:00",
+     "by": "ikbc.co.kr"
+    },
+    {
+     "title": "새해 아파트 관리비 줄어들까…건설사들, '에너지 절감기술' 경쟁",
+     "link": "https://www.mediapen.com/news/view/1148339",
+     "t": "2027-01-02T09:18:00+09:00",
+     "by": "mediapen.com"
+    },
     {
      "title": "관리비 미납 식당 수도 끊은 상가번영회장 벌금 300만원",
      "link": "https://www.yna.co.kr/view/AKR20261231099100051?input=1195m",
@@ -141,62 +159,6 @@
      "link": "https://www.news1.kr/local/busan-gyeongnam/6404742",
      "t": "2027-01-02T09:00:00+09:00",
      "by": "news1.kr"
-    },
-    {
-     "title": "관리비 갈등에 식당 수도 끊은 상가회장, 벌금 300만원",
-     "link": "https://www.newsis.com/view/NISX20261231_0003931856",
-     "t": "2027-01-02T09:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "관리비 차감 회계처리방법의 문제점(1)",
-     "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113644",
-     "t": "2027-01-01T10:34:00+09:00",
-     "by": "aptn.co.kr"
-    },
-    {
-     "title": "경기도, 공동주택관리 감사 사례집 발간… 관리비 부당 집행·위법행위 ...",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=736604",
-     "t": "2026-12-31T15:14:00+09:00",
-     "by": "newstnt.com"
-    }
-   ]
-  },
-  {
-   "name": "페인트",
-   "kind": "인테리어·가구",
-   "count": 10,
-   "angles": [],
-   "items": [
-    {
-     "title": "KCC, 은평천사원 아동 생활공간 개선 지원…페인트·도구세트 제공",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6946136",
-     "t": "2026-12-30T15:50:00+09:00",
-     "by": "sports.hankooki.com"
-    },
-    {
-     "title": "KCC, 오늘의집과 손잡고 아동복지시설 새단장… 친환경 페인트 지원",
-     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46917",
-     "t": "2026-12-30T14:34:00+09:00",
-     "by": "s-journal.co.kr"
-    },
-    {
-     "title": "KCC, 친환경 페인트로 아이들에게 쾌적한 생활공간 선물",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309536",
-     "t": "2026-12-30T13:36:00+09:00",
-     "by": "financialpost.co.kr"
-    },
-    {
-     "title": "KCC, 은평천사원에 페인트 지원…아이들 생활공간 새 단장",
-     "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63940",
-     "t": "2026-12-30T11:32:00+09:00",
-     "by": "the-pr.co.kr"
-    },
-    {
-     "title": "KCC, 은평천사원 아동 생활공간 약 200평 개선에 페인트 지원",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143422",
-     "t": "2026-12-30T10:10:00+09:00",
-     "by": "e-science.co.kr"
     }
    ]
   },
@@ -278,6 +240,44 @@
      "link": "https://jhealthmedia.joins.com/news/articleView.html?idxno=34423",
      "t": "2027-01-01T06:22:00+09:00",
      "by": "jhealthmedia.joins.com"
+    }
+   ]
+  },
+  {
+   "name": "페인트",
+   "kind": "인테리어·가구",
+   "count": 5,
+   "angles": [],
+   "items": [
+    {
+     "title": "KCC, 은평천사원 아동 생활공간 개선 지원…페인트·도구세트 제공",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6946136",
+     "t": "2026-12-30T15:50:00+09:00",
+     "by": "sports.hankooki.com"
+    },
+    {
+     "title": "KCC, 오늘의집과 손잡고 아동복지시설 새단장… 친환경 페인트 지원",
+     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46917",
+     "t": "2026-12-30T14:34:00+09:00",
+     "by": "s-journal.co.kr"
+    },
+    {
+     "title": "KCC, 친환경 페인트로 아이들에게 쾌적한 생활공간 선물",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309536",
+     "t": "2026-12-30T13:36:00+09:00",
+     "by": "financialpost.co.kr"
+    },
+    {
+     "title": "KCC, 은평천사원에 페인트 지원…아이들 생활공간 새 단장",
+     "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63940",
+     "t": "2026-12-30T11:32:00+09:00",
+     "by": "the-pr.co.kr"
+    },
+    {
+     "title": "KCC, 은평천사원 아동 생활공간 약 200평 개선에 페인트 지원",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=143422",
+     "t": "2026-12-30T10:10:00+09:00",
+     "by": "e-science.co.kr"
     }
    ]
   },

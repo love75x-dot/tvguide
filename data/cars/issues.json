@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-02T09:08:35.305897+09:00",
+ "updated": "2027-01-02T10:08:54.905368+09:00",
  "car": [
   {
    "name": "인상",
-   "count": 59,
+   "count": 56,
    "items": [
     {
      "title": "테슬라, 새해 첫날 전기차 가격 인상…최대 170만 원 올라",
@@ -39,8 +39,20 @@
   },
   {
    "name": "트럼프",
-   "count": 58,
+   "count": 53,
    "items": [
+    {
+     "title": "트럼프, 미국에 車공장 신·증설 기업 '10% 우대관세'",
+     "link": "http://www.yonhapnewstv.co.kr/news/MYH20270102095359909",
+     "t": "2027-01-02T09:54:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "[속보] 트럼프가 미국 위대하게 만드는 것은 전쟁…“2027년 가장 위대한...",
+     "link": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0400&key=20270102.99099000046",
+     "t": "2027-01-02T09:29:00+09:00",
+     "by": "kookje.co.kr"
+    },
     {
      "title": "트럼프 관세 35% 충격…미국 자동차 부품사, 공장 접고 방산·로봇으로...",
      "link": "https://www.g-enews.com/view.php?ud=2027010208060156072bd56fbc3c_1",
@@ -58,24 +70,12 @@
      "link": "https://www.ytn.co.kr/_ln/0104_202701020702558371",
      "t": "2027-01-02T07:02:00+09:00",
      "by": "ytn.co.kr"
-    },
-    {
-     "title": "트럼프 대통령, 캐나다산 자동차 관세 35%로 인상 지시...무역 갈등 고조",
-     "link": "https://www.voakorea.com/a/8242817.html",
-     "t": "2027-01-02T06:09:00+09:00",
-     "by": "voakorea.com"
-    },
-    {
-     "title": "철강·車 이어 구리까지…트럼프가 휘두르는 65년 된 무기의 정체 [조미...",
-     "link": "https://www.hankyung.com/article/202701014832i",
-     "t": "2027-01-02T06:01:00+09:00",
-     "by": "hankyung.com"
     }
    ]
   },
   {
    "name": "새해",
-   "count": 50,
+   "count": 49,
    "items": [
     {
      "title": "테슬라, 새해 첫날 전기차 가격 인상…최대 170만 원 올라",
@@ -111,7 +111,7 @@
   },
   {
    "name": "수출",
-   "count": 41,
+   "count": 39,
    "items": [
     {
      "title": "'효자' 반도체가 밀어올린 수출 1조2천억 달러…새해 전망은?",
@@ -147,8 +147,26 @@
   },
   {
    "name": "전기차",
-   "count": 35,
+   "count": 36,
    "items": [
+    {
+     "title": "中 전기차 시승하다 울어버린 獨 자동차 유튜버, 이유 들어보니",
+     "link": "https://www.chosun.com/economy/auto/2027/01/02/BCWUI5UVKZH3NN3V3W4REH5VR4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "t": "2027-01-02T10:04:00+09:00",
+     "by": "chosun.com"
+    },
+    {
+     "title": "3년 새 900만원 가까이 싸진 전기차···낮아진 구매 문턱",
+     "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=426118",
+     "t": "2027-01-02T10:00:00+09:00",
+     "by": "sisajournal-e.com"
+    },
+    {
+     "title": "배터리 구독… 전기차 3000만원에 탄다",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=368298",
+     "t": "2027-01-02T10:00:00+09:00",
+     "by": "smedaily.co.kr"
+    },
     {
      "title": "테슬라, 새해 첫날 전기차 가격 인상…최대 170만 원 올라",
      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128213",
@@ -160,60 +178,42 @@
      "link": "https://www.newsis.com/view/NISX20261230_0003930179",
      "t": "2027-01-02T09:00:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "“10년된 애마, 올해만 더 수고하자”… 전기차 세제혜택 193만원 축소",
-     "link": "https://www.mk.co.kr/article/12247933",
-     "t": "2027-01-02T08:50:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "오하이오, 테슬라만 누린 전기차 직접 판매 개방…리비안·루시드 되고...",
-     "link": "https://www.wikitree.co.kr/articles/1188392",
-     "t": "2027-01-02T08:08:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "비야디, 중국 전기차 경쟁 격화에 해외 시장 공략 가속…연간 판매 성장...",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856843",
-     "t": "2027-01-02T08:06:00+09:00",
-     "by": "jemin.com"
     }
    ]
   },
   {
-   "name": "최대호 안양시장",
-   "count": 12,
+   "name": "반도체",
+   "count": 32,
    "items": [
     {
-     "title": "[신년사] 최대호 안양시장 “도시의 가능성을 현실로…더 큰 도약 이끌...",
-     "link": "https://www.nspna.com/news/?mode=view&newsid=842975",
-     "t": "2027-01-01T17:54:00+09:00",
-     "by": "nspna.com"
+     "title": "AI 투자에 반도체 ‘맑음’, 기계·철강 등은 ‘흐림’",
+     "link": "https://kidd.co.kr/news/248664",
+     "t": "2027-01-02T09:06:00+09:00",
+     "by": "kidd.co.kr"
     },
     {
-     "title": "[신년사] 최대호 안양시장 \"시민의 행복·안양의 발전 위해 역량 집중\"",
-     "link": "https://www.newspim.com/news/view/20270101000124",
-     "t": "2027-01-01T17:52:00+09:00",
-     "by": "newspim.com"
+     "title": "‘왕의 귀환’ 젠슨 황, CES 무대 오른다…AI 반도체 패권 경쟁 더 뜨거...",
+     "link": "https://biz.heraldcorp.com/article/10985808?ref=naver",
+     "t": "2027-01-02T09:01:00+09:00",
+     "by": "biz.heraldcorp.com"
     },
     {
-     "title": "[2027 신년사] 최대호 안양시장, 경부선 7.5㎞ 지하화·박달스마트시티...",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3462875",
-     "t": "2027-01-01T15:52:00+09:00",
-     "by": "newscj.com"
+     "title": "[4만달러 시대②]반도체 다음 단계로…미래 먹거리 키워야",
+     "link": "https://www.press9.kr/news/articleView.html?idxno=90075",
+     "t": "2027-01-02T09:00:00+09:00",
+     "by": "press9.kr"
     },
     {
-     "title": "[신년사] 최대호 안양시장 신년사 \"도시의 가능성을 현실로…안양의 더...",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892688",
-     "t": "2027-01-01T13:10:00+09:00",
-     "by": "getnews.co.kr"
+     "title": "[동북아 정세 브리핑] 中 AI법에 대외 반격 조항·美 반도체 수출통제 강...",
+     "link": "http://kor.theasian.asia/archives/428668",
+     "t": "2027-01-02T08:26:00+09:00",
+     "by": "kor.theasian.asia"
     },
     {
-     "title": "최대호 안양시장 신년사 “안양의 더 큰 도약 이끌 것”",
-     "link": "https://www.viva100.com/article/20270101500087",
-     "t": "2027-01-01T13:00:00+09:00",
-     "by": "viva100.com"
+     "title": "'효자' 반도체가 밀어올린 수출 1조2천억 달러…새해 전망은?",
+     "link": "https://www.jasm.co.kr/news/view/329723/?sc=Naver",
+     "t": "2027-01-02T07:38:00+09:00",
+     "by": "jasm.co.kr"
     }
    ]
   }

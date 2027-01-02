@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-02T09:08:35.305897+09:00",
+ "updated": "2027-01-02T10:08:54.905368+09:00",
  "hot": [
   {
    "name": "모델 Y",
    "count": 29,
    "prev": 0,
-   "rise": -33,
+   "rise": null,
    "moto": false,
    "why": [
     "판매 1위"
@@ -15,7 +15,7 @@
    "name": "모델 3",
    "count": 24,
    "prev": 0,
-   "rise": -38,
+   "rise": null,
    "moto": false,
    "why": []
   },
@@ -23,7 +23,7 @@
    "name": "필랑트",
    "count": 7,
    "prev": 8,
-   "rise": -28,
+   "rise": null,
    "moto": false,
    "why": []
   },
@@ -31,7 +31,7 @@
    "name": "그랜저",
    "count": 7,
    "prev": 0,
-   "rise": -32,
+   "rise": null,
    "moto": false,
    "why": [
     "중고차 시세",
@@ -42,7 +42,7 @@
    "name": "렉스턴",
    "count": 6,
    "prev": 7,
-   "rise": -55,
+   "rise": null,
    "moto": false,
    "why": []
   },
@@ -50,7 +50,7 @@
    "name": "그랑 콜레오스",
    "count": 4,
    "prev": 0,
-   "rise": -35,
+   "rise": null,
    "moto": false,
    "why": []
   },
@@ -58,7 +58,7 @@
    "name": "쏘렌토",
    "count": 3,
    "prev": 0,
-   "rise": -34,
+   "rise": null,
    "moto": false,
    "why": [
     "판매 1위"
@@ -68,7 +68,7 @@
    "name": "셀토스",
    "count": 2,
    "prev": 1,
-   "rise": -29,
+   "rise": null,
    "moto": false,
    "why": []
   },
@@ -76,7 +76,7 @@
    "name": "아반떼",
    "count": 2,
    "prev": 1,
-   "rise": -32,
+   "rise": null,
    "moto": false,
    "why": [
     "중고차 시세"
@@ -86,7 +86,7 @@
    "name": "PV5",
    "count": 2,
    "prev": 3,
-   "rise": -44,
+   "rise": null,
    "moto": false,
    "why": []
   }
@@ -98,6 +98,14 @@
    "date": "2026-12-29",
    "title": "현대 차 '일렉시티 수소전기 광역버스' 출시 ·'더 뉴 싼타페' 계약 시작",
    "link": "https://www.wsobi.com/news/articleView.html?idxno=400978",
+   "moto": false
+  },
+  {
+   "name": "GV80",
+   "status": "out",
+   "date": "2027-01-02",
+   "title": "[ 출시 그후] 제네시스 GV80 하이브리드, 695만원 더 낼 가치 있을까",
+   "link": "https://www.thepowernews.co.kr/view.php?ud=202701011242538164de3f0aa1be_7",
    "moto": false
   }
  ]

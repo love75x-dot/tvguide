@@ -1,13 +1,13 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2027-01-02 09:08 (한국 시간)
+갱신: 2027-01-02 10:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 35건) · 많이 다룬 방향: 주의, 방법, 절약
-- **전기요금** (생활비·절약, 기사 21건) · 많이 다룬 방향: 절약, 주의
+- **난방** (계절 살림, 기사 33건) · 많이 다룬 방향: 주의, 방법, 절약
 - **김장** (계절 살림, 기사 20건)
-- **관리비** (생활비·절약, 기사 11건) · 많이 다룬 방향: 방법
-- **페인트** (인테리어·가구, 기사 10건)
+- **전기요금** (생활비·절약, 기사 18건) · 많이 다룬 방향: 절약, 주의
+- **관리비** (생활비·절약, 기사 14건) · 많이 다룬 방향: 방법
 - **동파** (계절 살림, 기사 7건) · 많이 다룬 방향: 방법
 - **정리** (정리·수납, 기사 7건) · 많이 다룬 방향: 절약, 방법
+- **페인트** (인테리어·가구, 기사 5건)
 - **생활비** (생활비·절약, 기사 4건)
 - **절약** (생활비·절약, 기사 4건) · 많이 다룬 방향: 절약, 방법
 - **난방비** (생활비·절약, 기사 3건)
@@ -33,6 +33,11 @@
 - 할인행사: 십일절, 블프, 넾다세일
 
 ## 최근 리빙 소식
+- “부드러운 곡선, 빈티지 가구 다시 뜬다”…2027년 가구 트렌드 ‘편안... (khan.co.kr) https://www.khan.co.kr/article/202701021000001
+- 대구 경북 정전, 1900여 가구 피해…칠곡 완전 복구는 언제? (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16316341
+- 관리비 미납 식당 수도 끊은 상가번영회장 벌금형 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20270102094516GeZ
+- 관리비 안 낸다고 수도 공급 끊었다가..70대 벌금형 (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202701020010
+- 새해 아파트 관리비 줄어들까…건설사들, '에너지 절감기술' 경쟁 (mediapen.com) https://www.mediapen.com/news/view/1148339
 - 관리비 미납 식당 수도 끊은 상가번영회장 벌금 300만원 (yna.co.kr) https://www.yna.co.kr/view/AKR20261231099100051?input=1195m
 - 관리비 갈등 식당에 또 단수…시장 번영회장 벌금 300만원 (news1.kr) https://www.news1.kr/local/busan-gyeongnam/6404742
 - 서해종합건설, 인천 '검단 서해그랑블 라비에' 620가구 공급 (newspim.com) https://www.newspim.com/news/view/20261231000322
@@ -48,8 +53,3 @@
 - AI가 알아서 집안일 척척…삼성·LG전자가 그리는 AI홈은?[CES 프리뷰③] (newsis.com) https://www.newsis.com/view/NISX20261231_0003931405
 - 주방 가위 손잡이 안쪽에 난 '톱니'... 용도가 뭔지 아는 사람 많지 않습... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188078
 - 이마트·홈플러스·롯데마트·코스트코 휴무일, 1월 2일(토) 대형마트 영... (lecturernews.com) https://www.lecturernews.com/news/articleView.html?idxno=216205
-- 한파에 세탁 기 결빙 막으려면?..."호스 물 빼고 탈수 돌리고" (ytn.co.kr) https://www.ytn.co.kr/_ln/0102_202701020459057449
-- 세탁 뒤 유연제가 남았다면”…세제함 캡 막힘부터 확인 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=435380
-- 정부, 10년넘게 동결된 수도 요금 인상 검토 (donga.com) https://www.donga.com/news/Society/article/all/20270101/135304394/2
-- [위키 꿀팁 ] 버리려던 '페트병'을 잘라 보세요…칫솔·면도기 밑으로 물... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188355
-- 이엘, 인왕산 자락 고급 인테리어 집 공개... "고양이 밥그릇 매일 소독... (mhnse.com) https://mhnse.com/news/articleView.html?idxno=1762376

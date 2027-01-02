@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02T09:08:35.305897+09:00",
+ "updated": "2027-01-02T10:08:54.905368+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 31,
+   "count": 28,
    "angles": [
     "부작용",
     "먹는 법",
@@ -87,7 +87,7 @@
   {
    "name": "콜레스테롤",
    "kind": "질환·증상",
-   "count": 16,
+   "count": 14,
    "angles": [
     "먹는 법",
     "부작용"
@@ -202,47 +202,6 @@
      "link": "https://www.edaily.co.kr/News/Read?newsId=03119286645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "t": "2026-12-31T15:20:00+09:00",
      "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 8,
-   "angles": [
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "“왜 내가? 평생 술-담배 멀리했는데”…중년 여성의 고혈압, 남성보다...",
-     "link": "https://kormedi.com/?p=2934340",
-     "t": "2026-12-31T14:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "\"혈압 재려 팔 조일 필요 없다?\"... 스마트워치로 고혈압 환자 찾아낸다",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72183",
-     "t": "2026-12-31T13:02:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
-     "link": "https://www.wikitree.co.kr/articles/1187811",
-     "t": "2026-12-30T19:36:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-30T17:49:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "내년부터 동네의원도 ‘10분 진료’…고혈압·당뇨 환자 ‘건강생활실천...",
-     "link": "https://www.joongang.co.kr/article/25492134",
-     "t": "2026-12-30T17:09:00+09:00",
-     "by": "joongang.co.kr"
     }
    ]
   },
@@ -368,6 +327,47 @@
    ]
   },
   {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 7,
+   "angles": [
+    "먹는 법",
+    "부작용"
+   ],
+   "items": [
+    {
+     "title": "“왜 내가? 평생 술-담배 멀리했는데”…중년 여성의 고혈압, 남성보다...",
+     "link": "https://kormedi.com/?p=2934340",
+     "t": "2026-12-31T14:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "\"혈압 재려 팔 조일 필요 없다?\"... 스마트워치로 고혈압 환자 찾아낸다",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72183",
+     "t": "2026-12-31T13:02:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
+     "link": "https://www.wikitree.co.kr/articles/1187811",
+     "t": "2026-12-30T19:36:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-30T17:49:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "내년부터 동네의원도 ‘10분 진료’…고혈압·당뇨 환자 ‘건강생활실천...",
+     "link": "https://www.joongang.co.kr/article/25492134",
+     "t": "2026-12-30T17:09:00+09:00",
+     "by": "joongang.co.kr"
+    }
+   ]
+  },
+  {
    "name": "유산균",
    "kind": "영양제",
    "count": 6,
@@ -442,44 +442,6 @@
      "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1072146",
      "t": "2026-12-30T16:06:00+09:00",
      "by": "iusm.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "감기",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [],
-   "items": [
-    {
-     "title": "새해 기침 8주 넘었다면 이미 늦었다…감기 아닌 '3가지' 신호였다",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856449",
-     "t": "2026-12-31T07:14:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "[기고] 겨울철 반복되는 감기 증상, 초기부터 회복기까지 단계별 관리 ...",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890971",
-     "t": "2026-12-30T14:04:00+09:00",
-     "by": "gokorea.kr"
-    },
-    {
-     "title": "겨울철 반복되는 아이 감기, 원인 바이러스에 따른 증상 과 회복기 관리...",
-     "link": "https://dhnews.co.kr/news/view/1065597781655614",
-     "t": "2026-12-30T10:04:00+09:00",
-     "by": "dhnews.co.kr"
-    },
-    {
-     "title": "겨울철 유행성 감기, 일반 감기와 무엇이 다를까? 아이의 증상 별 대처와...",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=2026122915550535366cf2d78c68_30",
-     "t": "2026-12-30T10:02:00+09:00",
-     "by": "beyondpost.co.kr"
-    },
-    {
-     "title": "열 내린 뒤에도 기침하는 아이...겨울철 유행성 감기, 증상 구분부터 회...",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=2026122917084411456cf2d78c68_7",
-     "t": "2026-12-30T10:02:00+09:00",
-     "by": "thepowernews.co.kr"
     }
    ]
   },
@@ -608,6 +570,26 @@
      "link": "https://www.seoul.co.kr/news/publicnews/2026/12/30/20261230500223?wlog_tag3=naver",
      "t": "2026-12-30T16:50:00+09:00",
      "by": "seoul.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "감기",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "새해 기침 8주 넘었다면 이미 늦었다…감기 아닌 '3가지' 신호였다",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856449",
+     "t": "2026-12-31T07:14:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "[기고] 겨울철 반복되는 감기 증상, 초기부터 회복기까지 단계별 관리 ...",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890971",
+     "t": "2026-12-30T14:04:00+09:00",
+     "by": "gokorea.kr"
     }
    ]
   },

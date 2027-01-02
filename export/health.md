@@ -1,23 +1,31 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-02 09:08 (한국 시간)
+갱신: 2027-01-02 10:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 31건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **혈당** (질환·증상, 기사 28건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **독감** (질환·증상, 기사 19건) · 많이 다룬 방향: 효능, 부작용
-- **콜레스테롤** (질환·증상, 기사 16건) · 많이 다룬 방향: 먹는 법, 부작용
+- **콜레스테롤** (질환·증상, 기사 14건) · 많이 다룬 방향: 먹는 법, 부작용
 - **단백질** (영양제, 기사 13건) · 많이 다룬 방향: 먹는 법
 - **수면** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법
-- **고혈압** (질환·증상, 기사 8건) · 많이 다룬 방향: 먹는 법, 부작용
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능
 - **당뇨** (질환·증상, 기사 8건) · 많이 다룬 방향: 먹는 법, 부작용
 - **대장암** (질환·증상, 기사 8건) · 많이 다룬 방향: 부작용
+- **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 먹는 법, 부작용
 - **유산균** (영양제, 기사 6건)
 - **혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 먹는 법
-- **감기** (질환·증상, 기사 5건)
 - **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
 - **유방암** (질환·증상, 기사 4건) · 많이 다룬 방향: 효능
 - **칼슘** (영양제, 기사 3건)
+- **홍삼** (영양제, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 한파에 꽁꽁 언 몸…속부터 따뜻하게 해주는 음식 8가지 (kormedi.com) https://kormedi.com/?p=2935110
+- 이준석 "'조희대 탄핵 반대' 대학생 고작 10%, 레밍 효과 ?...괴물 꼰대 소... (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202701020012
+- “올해는 꼭 운동” 지키려면 목표부터 바꿔보세요 (segye.com) https://www.segye.com/newsView/20261231511616?OutUrl=naver
+- “그저 피곤한 줄 알았는데”…김인석, 29세에 발견한 암 [ 건강 팩트체크... (donga.com) https://www.donga.com/news/Health/article/all/20261231/135299804/2
+- 가공 식품 장보기 잦아졌다…고를 땐 ‘가격’부터[食세계] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01262806648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 중성지방 높다면 기름진 음식뿐 아니라 탄수화물·당류도 줄여야 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01203766648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- 혼자 사는 것보다 혼자 먹는 게 문제?…혼밥과 당뇨병의 뜻밖의 연관성 (kizmom.com) https://www.kizmom.com/news/articleView.html?idxno=115041
+- 근육 읽고 AI가 코칭…차세대 운동복 나온다 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20270101174241
 - “라면에 넣는다” 백진희, 혈관에 좋은 ‘알싸한 채소’ 먹던데? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801733.html
 - 공복 혈당 정상이라고 안심했다간…‘당뇨병 전단계’일 수도 [e건강~쏙... (etoday.co.kr) https://www.etoday.co.kr/news/view/2667395
 - "위암도 백신으로 예방 ?"… 헬리코박터균 부착 막는 항체 주목 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72066
@@ -40,11 +48,3 @@
 - "1형 당뇨병 관리 까지 해줘야 할 특급 에이스인가?"… 두산의 끝없는 침... (maniareport.com) https://www.maniareport.com/view.php?ud=20270102055459663391b55a0d56_19
 - 유산균은 입안서 톡톡, 홍삼은 짜 먹고…아이들 입맛 잡기 경쟁 (segye.com) https://www.segye.com/newsView/20270102500623?OutUrl=naver
 - [한동하의 본초여담] 약을 과량으로 잘못 사용했으나 오히려 효과가 좋... (fnnews.com) https://www.fnnews.com/news/202612311411290321
-- [AI와 휴먼 공존시대-물류] '휴머노이드·자율주행'…위험한 일은 로봇... (pointdaily.co.kr) https://www.pointdaily.co.kr/news/articleView.html?idxno=331976
-- 골다공증, 골밀도보다 골절 예방이 우선 (sports.khan.co.kr) https://sports.khan.co.kr/article/202701020526003?pt=nv
-- 겨울철 한파, 뇌졸중 위험↑…응급 대처와 예방 (sports.khan.co.kr) https://sports.khan.co.kr/article/202701020525003?pt=nv
-- 김밥 한 줄 먹고 혈당 180 찍었는데…췌장암 최대 위험 요인은 따로 있... (segye.com) https://www.segye.com/newsView/20270102500387?OutUrl=naver
-- 혈당 걱정 많았던 지난해, 애쓰셨어요… 새해엔 돈 안 드는 방법으로 낮... (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101616.html
-- "나도 축구 해봤어"... 여학생 운동 장 넓힌 여성 체육교사들의 5년 [젠더... (hankookilbo.com) https://www.hankookilbo.com/news/article/A2026122917030005291?did=NA
-- 런던 지하철 제빙 열차, 급전 레일 결빙 위험 낮춘다 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=435325
-- 나주시 지난해 전국 체육대회 29개 개최 74억 경제 효과 거둬 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000101675

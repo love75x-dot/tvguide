@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T17:08:37.970383+09:00",
+ "updated": "2027-01-02T17:59:52.272938+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -244,12 +244,18 @@
   {
    "name": "당뇨",
    "kind": "질환·증상",
-   "count": 8,
+   "count": 7,
    "angles": [
     "부작용",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "가족과 살아도 혼자 먹는 게 문제?…혼밥 잦으면 당뇨 위험 높다",
+     "link": "https://view.asiae.co.kr/article/2027010217164858125",
+     "t": "2027-01-02T17:28:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
     {
      "title": "당뇨 전 단계, 모두 당뇨병 되는 것 아니지만… '이런 경우'라면 주의",
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101629.html",
@@ -273,12 +279,6 @@
      "link": "https://www.newsis.com/view/NISX20261230_0003928907",
      "t": "2026-12-31T01:00:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "같은 지중해식 식단인데 당뇨 발병률 31% 차이…무엇이 달랐나",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61074",
-     "t": "2026-12-30T23:06:00+09:00",
-     "by": "weekly.chosun.com"
     }
    ]
   },
@@ -325,114 +325,6 @@
    ]
   },
   {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 5,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "“왜 내가? 평생 술-담배 멀리했는데”…중년 여성의 고혈압, 남성보다...",
-     "link": "https://kormedi.com/?p=2934340",
-     "t": "2026-12-31T14:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "\"혈압 재려 팔 조일 필요 없다?\"... 스마트워치로 고혈압 환자 찾아낸다",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72183",
-     "t": "2026-12-31T13:02:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
-     "link": "https://www.wikitree.co.kr/articles/1187811",
-     "t": "2026-12-30T19:36:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-30T17:49:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "내년부터 동네의원도 ‘10분 진료’…고혈압·당뇨 환자 ‘건강생활실천...",
-     "link": "https://www.joongang.co.kr/article/25492134",
-     "t": "2026-12-30T17:09:00+09:00",
-     "by": "joongang.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "유방암",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "가슴에 ‘작은 멍울’ 생긴 60대 여성… 유방암 아닌 ‘폐암 4기’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801140.html",
-     "t": "2027-01-01T23:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "HER2 넘어 TROP2로…유방암 ADC 치료 대상 넓어진다",
-     "link": "https://view.asiae.co.kr/article/2026123107460288582",
-     "t": "2026-12-31T09:59:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "일반 카메라로 유방암 생존자 재활 효과 확인…움직임의 질까지 평가한...",
-     "link": "https://www.ikunkang.com/news/articleView.html?idxno=52106",
-     "t": "2026-12-31T07:10:00+09:00",
-     "by": "ikunkang.com"
-    },
-    {
-     "title": "일반 카메라로 유방암 재활 효과 잡았다",
-     "link": "https://www.news1.kr/bio/welfare-medical/6403623",
-     "t": "2026-12-30T17:53:00+09:00",
-     "by": "news1.kr"
-    }
-   ]
-  },
-  {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "동네의원서 혈압·당뇨 관리 시 연 최대 8만 원…한의원도 어르신 건강관...",
-     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979312",
-     "t": "2027-01-01T09:10:00+09:00",
-     "by": "medicalworldnews.co.kr"
-    },
-    {
-     "title": "\"혈압 재려 팔 조일 필요 없다?\"... 스마트워치로 고혈압 환자 찾아낸다",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72183",
-     "t": "2026-12-31T13:02:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "혈압 약 복용 시 가바 섭취 전 상담 필요",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=334814",
-     "t": "2026-12-31T10:38:00+09:00",
-     "by": "yakup.com"
-    },
-    {
-     "title": "고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-30T17:49:00+09:00",
-     "by": "edaily.co.kr"
-    }
-   ]
-  },
-  {
    "name": "견과류",
    "kind": "식품·제철",
    "count": 3,
@@ -457,6 +349,34 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71994",
      "t": "2027-01-01T07:00:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "“왜 내가? 평생 술-담배 멀리했는데”…중년 여성의 고혈압, 남성보다...",
+     "link": "https://kormedi.com/?p=2934340",
+     "t": "2026-12-31T14:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "\"혈압 재려 팔 조일 필요 없다?\"... 스마트워치로 고혈압 환자 찾아낸다",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72183",
+     "t": "2026-12-31T13:02:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
+     "link": "https://www.wikitree.co.kr/articles/1187811",
+     "t": "2026-12-30T19:36:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },
@@ -489,6 +409,34 @@
    ]
   },
   {
+   "name": "유방암",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "효능"
+   ],
+   "items": [
+    {
+     "title": "가슴에 ‘작은 멍울’ 생긴 60대 여성… 유방암 아닌 ‘폐암 4기’",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801140.html",
+     "t": "2027-01-01T23:01:00+09:00",
+     "by": "health.chosun.com"
+    },
+    {
+     "title": "HER2 넘어 TROP2로…유방암 ADC 치료 대상 넓어진다",
+     "link": "https://view.asiae.co.kr/article/2026123107460288582",
+     "t": "2026-12-31T09:59:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "일반 카메라로 유방암 생존자 재활 효과 확인…움직임의 질까지 평가한...",
+     "link": "https://www.ikunkang.com/news/articleView.html?idxno=52106",
+     "t": "2026-12-31T07:10:00+09:00",
+     "by": "ikunkang.com"
+    }
+   ]
+  },
+  {
    "name": "콜레스테롤",
    "kind": "질환·증상",
    "count": 3,
@@ -511,6 +459,34 @@
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=574291",
      "t": "2026-12-30T18:00:00+09:00",
      "by": "joongangenews.com"
+    }
+   ]
+  },
+  {
+   "name": "혈압",
+   "kind": "질환·증상",
+   "count": 3,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "동네의원서 혈압·당뇨 관리 시 연 최대 8만 원…한의원도 어르신 건강관...",
+     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979312",
+     "t": "2027-01-01T09:10:00+09:00",
+     "by": "medicalworldnews.co.kr"
+    },
+    {
+     "title": "\"혈압 재려 팔 조일 필요 없다?\"... 스마트워치로 고혈압 환자 찾아낸다",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72183",
+     "t": "2026-12-31T13:02:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "혈압 약 복용 시 가바 섭취 전 상담 필요",
+     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=334814",
+     "t": "2026-12-31T10:38:00+09:00",
+     "by": "yakup.com"
     }
    ]
   },
@@ -553,6 +529,26 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72084",
      "t": "2026-12-31T15:00:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "면역력",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "\"기온 수직낙하\" 온몸이 덜덜…면역력 지키려면?",
+     "link": "https://www.newsis.com/view/NISX20261230_0003929674",
+     "t": "2027-01-02T18:01:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "새해에 집에서 허벅지-종아리 근육 키웠더니... 혈당, 면역력에 변화가...",
+     "link": "https://kormedi.com/?p=2934958",
+     "t": "2027-01-01T14:16:00+09:00",
+     "by": "kormedi.com"
     }
    ]
   },
@@ -774,20 +770,6 @@
      "link": "https://www.dongascience.com/news/view/81696",
      "t": "2027-01-02T08:00:00+09:00",
      "by": "dongascience.com"
-    }
-   ]
-  },
-  {
-   "name": "땅콩",
-   "kind": "식품·제철",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "단백질 높은 견과류 7가지... \"땅콩 대신 뭘 먹을까?\"",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71994",
-     "t": "2027-01-01T07:00:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   }

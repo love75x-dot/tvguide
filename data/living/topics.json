@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T17:08:37.970383+09:00",
+ "updated": "2027-01-02T17:59:52.272938+09:00",
  "topics": [
   {
    "name": "난방",
@@ -44,7 +44,7 @@
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 15,
+   "count": 14,
    "angles": [],
    "items": [
     {
@@ -80,9 +80,49 @@
    ]
   },
   {
+   "name": "관리비",
+   "kind": "생활비·절약",
+   "count": 13,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "' 관리비 미납' 식당 수도 끊은 상가번영회장 벌금형 선고",
+     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5239496",
+     "t": "2027-01-02T17:21:00+09:00",
+     "by": "mbn.mk.co.kr"
+    },
+    {
+     "title": "관리비 안낸 식당 수도 끊은 상가번영회장 벌금 300만원",
+     "link": "https://www.busan.com/view/busan/view.php?code=2027010216455419211",
+     "t": "2027-01-02T16:56:00+09:00",
+     "by": "busan.com"
+    },
+    {
+     "title": "관리비 미납한 식당 수도 끊은 상가번영회장 벌금형",
+     "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=293538",
+     "t": "2027-01-02T16:38:00+09:00",
+     "by": "busanmbc.co.kr"
+    },
+    {
+     "title": "관리비 미납 식당 수도 끊은 상가번영회장 벌금형",
+     "link": "http://www.yonhapnewstv.co.kr/news/AKR20270102094516GeZ",
+     "t": "2027-01-02T09:46:00+09:00",
+     "by": "yonhapnewstv.co.kr"
+    },
+    {
+     "title": "관리비 안 낸다고 수도 공급 끊었다가..70대 벌금형",
+     "link": "https://www.ikbc.co.kr/article/view/kbc202701020010",
+     "t": "2027-01-02T09:33:00+09:00",
+     "by": "ikbc.co.kr"
+    }
+   ]
+  },
+  {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 14,
+   "count": 11,
    "angles": [
     "절약",
     "주의"
@@ -117,46 +157,6 @@
      "link": "https://news.jtbc.co.kr/article/NB12335651?influxDiv=NAVER",
      "t": "2026-12-31T10:28:00+09:00",
      "by": "jtbc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "관리비",
-   "kind": "생활비·절약",
-   "count": 13,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "관리비 안낸 식당 수도 끊은 상가번영회장 벌금 300만원",
-     "link": "https://www.busan.com/view/busan/view.php?code=2027010216455419211",
-     "t": "2027-01-02T16:56:00+09:00",
-     "by": "busan.com"
-    },
-    {
-     "title": "관리비 미납한 식당 수도 끊은 상가번영회장 벌금형",
-     "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=293538",
-     "t": "2027-01-02T16:38:00+09:00",
-     "by": "busanmbc.co.kr"
-    },
-    {
-     "title": "관리비 미납 식당 수도 끊은 상가번영회장 벌금형",
-     "link": "http://www.yonhapnewstv.co.kr/news/AKR20270102094516GeZ",
-     "t": "2027-01-02T09:46:00+09:00",
-     "by": "yonhapnewstv.co.kr"
-    },
-    {
-     "title": "관리비 안 낸다고 수도 공급 끊었다가..70대 벌금형",
-     "link": "https://www.ikbc.co.kr/article/view/kbc202701020010",
-     "t": "2027-01-02T09:33:00+09:00",
-     "by": "ikbc.co.kr"
-    },
-    {
-     "title": "새해 아파트 관리비 줄어들까…건설사들, '에너지 절감기술' 경쟁",
-     "link": "https://www.mediapen.com/news/view/1148339",
-     "t": "2027-01-02T09:18:00+09:00",
-     "by": "mediapen.com"
     }
    ]
   },
@@ -294,28 +294,6 @@
    ]
   },
   {
-   "name": "곰팡이",
-   "kind": "청소·세탁",
-   "count": 2,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "[위키꿀팁] 신 김치는 '작은 통'에 덜어 쓰세요, 곰팡이는 긁어먹지 마...",
-     "link": "https://www.wikitree.co.kr/articles/1187855",
-     "t": "2026-12-31T00:40:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "서울시 '희망의 집수리'에 민관 협력 더해져… 곰팡이 가득했던 독거노인...",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=892481",
-     "t": "2026-12-30T17:18:00+09:00",
-     "by": "getnews.co.kr"
-    }
-   ]
-  },
-  {
    "name": "먼지",
    "kind": "청소·세탁",
    "count": 2,
@@ -368,6 +346,22 @@
      "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=206747",
      "t": "2026-12-31T13:34:00+09:00",
      "by": "energydaily.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "곰팡이",
+   "kind": "청소·세탁",
+   "count": 1,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "[위키꿀팁] 신 김치는 '작은 통'에 덜어 쓰세요, 곰팡이는 긁어먹지 마...",
+     "link": "https://www.wikitree.co.kr/articles/1187855",
+     "t": "2026-12-31T00:40:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },

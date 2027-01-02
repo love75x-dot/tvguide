@@ -1,42 +1,6 @@
 {
- "updated": "2027-01-02T17:08:37.970383+09:00",
+ "updated": "2027-01-02T17:59:52.272938+09:00",
  "all": [
-  {
-   "name": "개인정보 유출",
-   "count": 28,
-   "items": [
-    {
-     "title": "시흥산업진흥원, 직원 등 개인정보 유출 …그룹웨어 메일 해킹",
-     "link": "https://www.newsis.com/view/NISX20270102_0003932730",
-     "t": "2027-01-02T16:08:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "시흥산업진흥원 직원 개인정보 유출 가능성",
-     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5239483",
-     "t": "2027-01-02T16:04:00+09:00",
-     "by": "mbn.mk.co.kr"
-    },
-    {
-     "title": "시흥산업진흥원 개인정보 유출 …그룹웨어 이메일 계정 해킹",
-     "link": "https://biz.sbs.co.kr/article_hub/20000356329?division=NAVER",
-     "t": "2027-01-02T15:44:00+09:00",
-     "by": "biz.sbs.co.kr"
-    },
-    {
-     "title": "시흥산업진흥원 개인정보 유출 …그룹웨어 이메일 해킹",
-     "link": "https://www.yna.co.kr/view/AKR20270102053500061?input=1195m",
-     "t": "2027-01-02T15:34:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "개인정보 유출 해킹 경로… 웹 루트 백업 파일·SQL 인젝션·API 권한 누...",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089749",
-     "t": "2027-01-02T13:30:00+09:00",
-     "by": "newsclaim.co.kr"
-    }
-   ]
-  },
   {
    "name": "해킹",
    "count": 53,
@@ -70,6 +34,42 @@
      "link": "https://biz.sbs.co.kr/article_hub/20000356329?division=NAVER",
      "t": "2027-01-02T15:44:00+09:00",
      "by": "biz.sbs.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "개인정보 유출",
+   "count": 27,
+   "items": [
+    {
+     "title": "시흥산업진흥원, 직원 등 개인정보 유출 …그룹웨어 메일 해킹",
+     "link": "https://www.newsis.com/view/NISX20270102_0003932730",
+     "t": "2027-01-02T16:08:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "시흥산업진흥원 직원 개인정보 유출 가능성",
+     "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5239483",
+     "t": "2027-01-02T16:04:00+09:00",
+     "by": "mbn.mk.co.kr"
+    },
+    {
+     "title": "시흥산업진흥원 개인정보 유출 …그룹웨어 이메일 계정 해킹",
+     "link": "https://biz.sbs.co.kr/article_hub/20000356329?division=NAVER",
+     "t": "2027-01-02T15:44:00+09:00",
+     "by": "biz.sbs.co.kr"
+    },
+    {
+     "title": "시흥산업진흥원 개인정보 유출 …그룹웨어 이메일 해킹",
+     "link": "https://www.yna.co.kr/view/AKR20270102053500061?input=1195m",
+     "t": "2027-01-02T15:34:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "개인정보 유출 해킹 경로… 웹 루트 백업 파일·SQL 인젝션·API 권한 누...",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089749",
+     "t": "2027-01-02T13:30:00+09:00",
+     "by": "newsclaim.co.kr"
     }
    ]
   },

@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02T14:08:52.158145+09:00",
+ "updated": "2027-01-02T15:10:55.653808+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 21,
+   "count": 20,
    "angles": [
     "부작용"
    ],
@@ -283,46 +283,6 @@
    ]
   },
   {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 7,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "'좋은 콜레스테롤' HDL, 단백질 유연성이 콜레스테롤 제거 능력 좌우할...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634650",
-     "t": "2027-01-02T12:54:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "매일유업, 구내식당 '썬화이버 밥' 추적연구..LDL 콜레스테롤 23mg/dL 감소",
-     "link": "http://www.breaknews.com/1265726",
-     "t": "2026-12-30T22:54:00+09:00",
-     "by": "breaknews.com"
-    },
-    {
-     "title": "매일유업, 구내식당 식이섬유 연구 공개…혈당·콜레스테롤 변화 관찰",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=574291",
-     "t": "2026-12-30T18:00:00+09:00",
-     "by": "joongangenews.com"
-    },
-    {
-     "title": "식약처 인정 원료인데…콜레스테롤에 좋다는 ‘홍국’ 유럽서 29일부터...",
-     "link": "https://kormedi.com/?p=2933221",
-     "t": "2026-12-30T17:05:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "매일유업, ‘썬화이버 밥’ 섭취 임직원 LDL 콜레스테롤 평균 23㎎/㎗ 감...",
-     "link": "https://www.swtvnews.com/news/newsview.php?ncode=1065591269317204",
-     "t": "2026-12-30T15:30:00+09:00",
-     "by": "swtvnews.com"
-    }
-   ]
-  },
-  {
    "name": "고혈압",
    "kind": "질환·증상",
    "count": 6,
@@ -366,13 +326,19 @@
   {
    "name": "치매",
    "kind": "질환·증상",
-   "count": 5,
+   "count": 6,
    "angles": [
-    "에 좋은",
     "부작용",
+    "에 좋은",
     "먹는 법"
    ],
    "items": [
+    {
+     "title": "노인, 빈혈 놔두면 안 되겠네… 치매 위험 높았다",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901854.html",
+     "t": "2027-01-02T15:01:00+09:00",
+     "by": "health.chosun.com"
+    },
     {
      "title": "뇌 노화 늦추려면 식단부터 바꿔라…치매 예방에 도움 되는 5가지 두뇌...",
      "link": "https://kormedi.com/?p=2935119",
@@ -396,12 +362,46 @@
      "link": "https://kormedi.com/?p=2933805",
      "t": "2026-12-31T16:01:00+09:00",
      "by": "kormedi.com"
+    }
+   ]
+  },
+  {
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "'좋은 콜레스테롤' HDL, 단백질 유연성이 콜레스테롤 제거 능력 좌우할...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634650",
+     "t": "2027-01-02T12:54:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "\"'이곳'에선 스마트폰 보지 마라\"…뇌과학자가 꼽은 의외의 치매 예방법...",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916440&plink=ORI&cooper=NAVER",
-     "t": "2026-12-31T09:00:00+09:00",
-     "by": "sbs.co.kr"
+     "title": "매일유업, 구내식당 '썬화이버 밥' 추적연구..LDL 콜레스테롤 23mg/dL 감소",
+     "link": "http://www.breaknews.com/1265726",
+     "t": "2026-12-30T22:54:00+09:00",
+     "by": "breaknews.com"
+    },
+    {
+     "title": "매일유업, 구내식당 식이섬유 연구 공개…혈당·콜레스테롤 변화 관찰",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=574291",
+     "t": "2026-12-30T18:00:00+09:00",
+     "by": "joongangenews.com"
+    },
+    {
+     "title": "식약처 인정 원료인데…콜레스테롤에 좋다는 ‘홍국’ 유럽서 29일부터...",
+     "link": "https://kormedi.com/?p=2933221",
+     "t": "2026-12-30T17:05:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "매일유업, ‘썬화이버 밥’ 섭취 임직원 LDL 콜레스테롤 평균 23㎎/㎗ 감...",
+     "link": "https://www.swtvnews.com/news/newsview.php?ncode=1065591269317204",
+     "t": "2026-12-30T15:30:00+09:00",
+     "by": "swtvnews.com"
     }
    ]
   },
@@ -480,38 +480,6 @@
    ]
   },
   {
-   "name": "유산균",
-   "kind": "영양제",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "유산균은 입안서 톡톡, 홍삼은 짜 먹고…아이들 입맛 잡기 경쟁",
-     "link": "https://www.segye.com/newsView/20270102500623?OutUrl=naver",
-     "t": "2027-01-02T06:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "퍼플랩스헬스케어, 초록우산에 2200만원 상당 유산균 기부",
-     "link": "https://www.fnnews.com/news/202612310932109803",
-     "t": "2026-12-31T09:40:00+09:00",
-     "by": "fnnews.com"
-    },
-    {
-     "title": "hy, 특허 유산균 HY7714가 화장품 원료로…'아이오셀'에 피부 건강 의 비...",
-     "link": "https://www.hankyung.com/article/2026123003961",
-     "t": "2026-12-30T16:44:00+09:00",
-     "by": "hankyung.com"
-    },
-    {
-     "title": "퓨어바이탈랩, 초록우산에 1000만 원 상당 유산균 후원",
-     "link": "https://www.busan.com/view/busan/view.php?code=2026123014461278065",
-     "t": "2026-12-30T14:52:00+09:00",
-     "by": "busan.com"
-    }
-   ]
-  },
-  {
    "name": "견과류",
    "kind": "식품·제철",
    "count": 3,
@@ -564,6 +532,32 @@
      "link": "https://www.kukinews.com/article/view/kuk202612300242?mtm_campaign=naver",
      "t": "2026-12-30T23:40:00+09:00",
      "by": "kukinews.com"
+    }
+   ]
+  },
+  {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "유산균은 입안서 톡톡, 홍삼은 짜 먹고…아이들 입맛 잡기 경쟁",
+     "link": "https://www.segye.com/newsView/20270102500623?OutUrl=naver",
+     "t": "2027-01-02T06:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "퍼플랩스헬스케어, 초록우산에 2200만원 상당 유산균 기부",
+     "link": "https://www.fnnews.com/news/202612310932109803",
+     "t": "2026-12-31T09:40:00+09:00",
+     "by": "fnnews.com"
+    },
+    {
+     "title": "hy, 특허 유산균 HY7714가 화장품 원료로…'아이오셀'에 피부 건강 의 비...",
+     "link": "https://www.hankyung.com/article/2026123003961",
+     "t": "2026-12-30T16:44:00+09:00",
+     "by": "hankyung.com"
     }
    ]
   },
@@ -630,26 +624,6 @@
      "link": "https://www.k-health.com/news/articleView.html?idxno=103265",
      "t": "2026-12-31T15:34:00+09:00",
      "by": "k-health.com"
-    }
-   ]
-  },
-  {
-   "name": "요가",
-   "kind": "운동·생활",
-   "count": 2,
-   "angles": [],
-   "items": [
-    {
-     "title": "\"출근 전후 회사에서 요가를\"...포스코 포항제철소, 건강한 일터 조성",
-     "link": "https://www.mt.co.kr/policy/2026/12/31/2026123113371967088",
-     "t": "2026-12-31T14:00:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "포스코 포항제철소, 출퇴근 전후 '데일리 요가'로 직원 건강 챙긴다",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1030823",
-     "t": "2026-12-30T14:22:00+09:00",
-     "by": "cnbnews.com"
     }
    ]
   },
@@ -821,6 +795,20 @@
      "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71994",
      "t": "2027-01-01T07:00:00+09:00",
      "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "러닝",
+   "kind": "운동·생활",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "러닝 후 무릎 통증 지속된다면 원인 질환 찾아 치료해야",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=20261231143250175337600e7ec7_7",
+     "t": "2026-12-31T14:36:00+09:00",
+     "by": "thepowernews.co.kr"
     }
    ]
   }

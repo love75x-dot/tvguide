@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02T14:08:52.158145+09:00",
+ "updated": "2027-01-02T15:10:55.653808+09:00",
  "hot": [
   {
    "name": "모델 Y",
    "count": 29,
-   "prev": 0,
+   "prev": 1,
    "rise": 8,
    "moto": false,
    "why": [
@@ -13,7 +13,7 @@
   },
   {
    "name": "모델 3",
-   "count": 25,
+   "count": 26,
    "prev": 0,
    "rise": 5,
    "moto": false,
@@ -30,31 +30,23 @@
    ]
   },
   {
-   "name": "그랜저",
-   "count": 6,
-   "prev": 1,
-   "rise": 1,
-   "moto": false,
-   "why": [
-    "중고차 시세",
-    "판매 1위"
-   ]
-  },
-  {
-   "name": "렉스턴",
-   "count": 5,
-   "prev": 8,
-   "rise": -29,
-   "moto": false,
-   "why": []
-  },
-  {
    "name": "그랑 콜레오스",
    "count": 4,
    "prev": 0,
    "rise": 0,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "그랜저",
+   "count": 4,
+   "prev": 3,
+   "rise": 1,
+   "moto": false,
+   "why": [
+    "중고차 시세",
+    "판매 1위"
+   ]
   },
   {
    "name": "쏘렌토",
@@ -67,6 +59,14 @@
    ]
   },
   {
+   "name": "렉스턴",
+   "count": 3,
+   "prev": 10,
+   "rise": -29,
+   "moto": false,
+   "why": []
+  },
+  {
    "name": "셀토스",
    "count": 2,
    "prev": 1,
@@ -75,22 +75,22 @@
    "why": []
   },
   {
-   "name": "아반떼",
-   "count": 2,
-   "prev": 1,
-   "rise": 2,
-   "moto": false,
-   "why": [
-    "중고차 시세"
-   ]
-  },
-  {
    "name": "PV5",
    "count": 2,
    "prev": 3,
    "rise": -18,
    "moto": false,
    "why": []
+  },
+  {
+   "name": "GV80",
+   "count": 1,
+   "prev": 0,
+   "rise": -1,
+   "moto": false,
+   "why": [
+    "출시"
+   ]
   }
  ],
  "calendar": [

@@ -1,10 +1,16 @@
 {
- "updated": "2027-01-02T14:08:52.158145+09:00",
+ "updated": "2027-01-02T15:10:55.653808+09:00",
  "car": [
   {
    "name": "인상",
-   "count": 57,
+   "count": 56,
    "items": [
+    {
+     "title": "테슬라, 해바뀌자 모델Y· 모델3 최대 170만원 인상",
+     "link": "https://www.munhwa.com/article/11642776?ref=naver",
+     "t": "2027-01-02T14:32:00+09:00",
+     "by": "munhwa.com"
+    },
     {
      "title": "테슬라, 6개월 만에 또 가격 인상…모델3 롱레인지 반 년새 810만원 올랐...",
      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=92652",
@@ -28,19 +34,19 @@
      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4128213",
      "t": "2027-01-02T09:08:00+09:00",
      "by": "bbsi.co.kr"
-    },
-    {
-     "title": "테슬라 최대 170만원 기습 인상…4999만원짜리는 그대로 둔 이유",
-     "link": "https://www.thescoop.co.kr/news/articleView.html?idxno=312846",
-     "t": "2027-01-02T08:46:00+09:00",
-     "by": "thescoop.co.kr"
     }
    ]
   },
   {
    "name": "트럼프",
-   "count": 49,
+   "count": 47,
    "items": [
+    {
+     "title": "트럼프, 美 자동차 공장 투자 기업에 관세 10% 혜택…현대차·기아도 주...",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000102563",
+     "t": "2027-01-02T14:32:00+09:00",
+     "by": "jnilbo.com"
+    },
     {
      "title": "트럼프, 미국에 車공장 신·증설 기업 '10% 우대관세'",
      "link": "http://www.yonhapnewstv.co.kr/news/MYH20270102095359909",
@@ -64,12 +70,6 @@
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=891241",
      "t": "2027-01-02T07:46:00+09:00",
      "by": "gokorea.kr"
-    },
-    {
-     "title": "트럼프, 신년 메시지로 \"미국 초강대국 지위 확고히\"...AI 해킹 위협에 ...",
-     "link": "https://www.ytn.co.kr/_ln/0104_202701020702558371",
-     "t": "2027-01-02T07:02:00+09:00",
-     "by": "ytn.co.kr"
     }
    ]
   },
@@ -147,8 +147,14 @@
   },
   {
    "name": "전기차",
-   "count": 30,
+   "count": 31,
    "items": [
+    {
+     "title": "한국서 2만대, 중국서 3000대…엇갈린 韓·中 전기차 성적표",
+     "link": "https://www.metroseoul.co.kr/article/20270102500011",
+     "t": "2027-01-02T14:40:00+09:00",
+     "by": "metroseoul.co.kr"
+    },
     {
      "title": "올해 전기차 사면 최대 193만원 더 낸다…구매 부담 확대",
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900591",
@@ -172,19 +178,19 @@
      "link": "https://www.newsis.com/view/NISX20261208_0003900548",
      "t": "2027-01-02T11:00:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "中 전기차 시승하다 울어버린 獨 자동차 유튜버, 이유 들어보니",
-     "link": "https://www.chosun.com/economy/auto/2027/01/02/BCWUI5UVKZH3NN3V3W4REH5VR4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-     "t": "2027-01-02T10:04:00+09:00",
-     "by": "chosun.com"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 30,
+   "count": 31,
    "items": [
+    {
+     "title": "'반도체 착시' 갇힌 새, 韓 제조업 위기 골 더 깊어져 … '차이나 웨이브...",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150055.html",
+     "t": "2027-01-02T15:10:00+09:00",
+     "by": "biz.newdaily.co.kr"
+    },
     {
      "title": "올해 공적주택 21만8000가구 공급…호남 반도체 산단·공공기관 이전도...",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000102514",
@@ -208,12 +214,6 @@
      "link": "https://www.press9.kr/news/articleView.html?idxno=90075",
      "t": "2027-01-02T09:00:00+09:00",
      "by": "press9.kr"
-    },
-    {
-     "title": "[동북아 정세 브리핑] 中 AI법에 대외 반격 조항·美 반도체 수출통제 강...",
-     "link": "http://kor.theasian.asia/archives/428668",
-     "t": "2027-01-02T08:26:00+09:00",
-     "by": "kor.theasian.asia"
     }
    ]
   }
@@ -221,7 +221,7 @@
  "moto": [
   {
    "name": "오토바 사고",
-   "count": 4,
+   "count": 3,
    "items": [
     {
      "title": "헬멧 안 쓰고 달리다 중앙 연석에 '쾅'… 오토바이 사고에 10대 2명 참변",
@@ -240,12 +240,6 @@
      "link": "https://news.knn.co.kr/news/article/196547",
      "t": "2026-12-31T17:36:00+09:00",
      "by": "knn.co.kr"
-    },
-    {
-     "title": "10대 운전하던 오토바이 사고 잇따라..2명 사망, 2명 중경상",
-     "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=293481",
-     "t": "2026-12-31T14:32:00+09:00",
-     "by": "busanmbc.co.kr"
     }
    ]
   }

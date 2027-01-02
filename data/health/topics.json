@@ -1,16 +1,22 @@
 {
- "updated": "2027-01-02T08:10:47.860269+09:00",
+ "updated": "2027-01-02T09:08:35.305897+09:00",
  "topics": [
   {
    "name": "혈당",
    "kind": "질환·증상",
-   "count": 32,
+   "count": 31,
    "angles": [
     "부작용",
     "먹는 법",
     "에 좋은"
    ],
    "items": [
+    {
+     "title": "공복 혈당 정상이라고 안심했다간…‘당뇨병 전단계’일 수도 [e건강~쏙...",
+     "link": "https://www.etoday.co.kr/news/view/2667395",
+     "t": "2027-01-02T09:00:00+09:00",
+     "by": "etoday.co.kr"
+    },
     {
      "title": "“혈당 잡고 근육 지킨다”…아침에 ‘이 반찬’ 먹었더니 포만감까지...",
      "link": "https://kormedi.com/?p=2933926",
@@ -34,12 +40,6 @@
      "link": "https://kormedi.com/?p=2934958",
      "t": "2027-01-01T14:16:00+09:00",
      "by": "kormedi.com"
-    },
-    {
-     "title": "위기이자 기회인 '당뇨병 전단계'…떡국에 밥 말았다면 ' 혈당 폭탄'",
-     "link": "https://www.sportschosun.com/life/2027-01-01/202701010100003550000112",
-     "t": "2027-01-01T12:55:00+09:00",
-     "by": "sportschosun.com"
     }
    ]
   },
@@ -128,7 +128,7 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 15,
+   "count": 13,
    "angles": [
     "먹는 법"
    ],
@@ -695,6 +695,26 @@
    ]
   },
   {
+   "name": "관절염",
+   "kind": "질환·증상",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "무릎이 시큰…나이 탓 아닌 퇴행성 관절염 신호[톡톡 30초 건강학]",
+     "link": "https://www.khan.co.kr/article/202701020900005",
+     "t": "2027-01-02T09:00:00+09:00",
+     "by": "khan.co.kr"
+    },
+    {
+     "title": "\"퇴행성 관절염에도 운동 은 필수\"… 무릎 지키는 올바른 운동 법",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72084",
+     "t": "2026-12-31T15:00:00+09:00",
+     "by": "hidoc.co.kr"
+    }
+   ]
+  },
+  {
    "name": "요가",
    "kind": "운동·생활",
    "count": 2,
@@ -735,22 +755,24 @@
    ]
   },
   {
-   "name": "피로",
+   "name": "위암",
    "kind": "질환·증상",
    "count": 2,
-   "angles": [],
+   "angles": [
+    "에 좋은"
+   ],
    "items": [
     {
-     "title": "“기운 없을 땐 초콜릿?”⋯오히려 더 지친다, 피로 덜어주는 음식 4가...",
-     "link": "https://kormedi.com/?p=2933538",
-     "t": "2026-12-30T14:02:00+09:00",
-     "by": "kormedi.com"
+     "title": "\"위암도 백신으로 예방 ?\"… 헬리코박터균 부착 막는 항체 주목",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72066",
+     "t": "2027-01-02T09:00:00+09:00",
+     "by": "hidoc.co.kr"
     },
     {
-     "title": "피로와 빈혈 막는 필수 영양 소 ‘철분’…붉은 고기보다 더 많은 식품 ...",
-     "link": "https://kormedi.com/?p=2933652",
-     "t": "2026-12-30T09:06:00+09:00",
-     "by": "kormedi.com"
+     "title": "위암 신약 나와도 표적검사는 절반…정밀의료 사각지대",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=425545",
+     "t": "2026-12-31T09:10:00+09:00",
+     "by": "medipana.com"
     }
    ]
   },
@@ -796,20 +818,6 @@
      "link": "http://aftertherain.kr/sub/contents/view.php?seq=98710",
      "t": "2026-12-30T12:32:00+09:00",
      "by": "aftertherain.kr"
-    }
-   ]
-  },
-  {
-   "name": "관절염",
-   "kind": "질환·증상",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "\"퇴행성 관절염에도 운동 은 필수\"… 무릎 지키는 올바른 운동 법",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72084",
-     "t": "2026-12-31T15:00:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },

@@ -1,22 +1,34 @@
 {
- "updated": "2027-01-02T08:10:47.860269+09:00",
+ "updated": "2027-01-02T09:08:35.305897+09:00",
  "all": [
   {
    "name": "도로·교통·철도 호재",
-   "count": 11,
+   "count": 12,
    "pinned": true,
    "items": [
     {
-     "title": "[단독] 힘 빠진 공항 철도 용산 직결···제5차 국가 철도 망 반영 무산",
-     "link": "https://www.incheontoday.com/news/articleView.html?idxno=328612",
-     "t": "2027-01-02T08:00:00+09:00",
-     "by": "incheontoday.com"
+     "title": "제5차 국가 철도 망 구축계획 확정…‘덕소역 더블뷰 한강’ 광역 교통망...",
+     "link": "https://www.kbsm.net/news/view.php?idx=548245",
+     "t": "2027-01-02T09:02:00+09:00",
+     "by": "kbsm.net"
+    },
+    {
+     "title": "지하철 없는 울산, 20년 기다림 끝 '트램' 착수[신년기획]",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922366",
+     "t": "2027-01-02T09:00:00+09:00",
+     "by": "newsis.com"
     },
     {
      "title": "김포·봉담·의정부, 새 철도 뚫리면 집값 움직일까…따져야 할 조건은...",
      "link": "https://news.bizwatch.co.kr/article/real_estate/2026/12/30/0023",
      "t": "2027-01-02T08:00:00+09:00",
      "by": "bizwatch.co.kr"
+    },
+    {
+     "title": "[단독] 힘 빠진 공항 철도 용산 직결···제5차 국가 철도 망 반영 무산",
+     "link": "https://www.incheontoday.com/news/articleView.html?idxno=328612",
+     "t": "2027-01-02T08:00:00+09:00",
+     "by": "incheontoday.com"
     },
     {
      "title": "오세훈 서울시장, K-브랜드지수 광역자치단체장 1위 등극",
@@ -41,26 +53,26 @@
      "link": "https://www.ekn.kr/web/view.php?key=20270101025480012",
      "t": "2027-01-01T22:06:00+09:00",
      "by": "ekn.kr"
-    },
-    {
-     "title": "대구 평광동~백암삼거리 도로 개설 국비 확보",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754185&ref=A",
-     "t": "2027-01-01T22:02:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "구리도시공사, 대중교통 이용 장려·에너지 절약 ESG 캠페인 전개",
-     "link": "http://www.breaknews.com/1266356",
-     "t": "2027-01-01T19:54:00+09:00",
-     "by": "breaknews.com"
     }
    ]
   },
   {
    "name": "부동산 호재",
-   "count": 5,
+   "count": 7,
    "pinned": true,
    "items": [
+    {
+     "title": "제천 첫 재건축 청전·시영아파트 사업시행계획 조건부 인가...총투자 6...",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798904",
+     "t": "2027-01-02T08:58:00+09:00",
+     "by": "gukjenews.com"
+    },
+    {
+     "title": "시흥 배곧 신도시 59㎡ 단기임대…풀옵션·1주 29만원",
+     "link": "https://realty.chosun.com/site/data/html_dir/2027/01/02/2027010200487.html",
+     "t": "2027-01-02T08:14:00+09:00",
+     "by": "realty.chosun.com"
+    },
     {
      "title": "서류 한 장에 갈린 2천300가구 운명...광명3구역 재개발 동의율 산정 논...",
      "link": "https://www.kyeonggi.com/article/20261230580492",
@@ -108,9 +120,33 @@
   },
   {
    "name": "월급·생활 속 경제",
-   "count": 32,
+   "count": 28,
    "pinned": true,
    "items": [
+    {
+     "title": "19년 차 배우 이엘, 사원증은 소품이었는데…이젠 SBS DJ로 월급 까지",
+     "link": "https://www.mk.co.kr/article/12247931",
+     "t": "2027-01-02T08:48:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "프리랜서 육아수당 150만 원·자영업자 육아수당 6월 시행… 원천징수 ...",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089700",
+     "t": "2027-01-02T08:38:00+09:00",
+     "by": "newsclaim.co.kr"
+    },
+    {
+     "title": "[2027 달라지는 산업] 車세금부터 최저임금 까지…정미년에 새롭게 바뀌...",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=323086",
+     "t": "2027-01-02T08:16:00+09:00",
+     "by": "wolyo.co.kr"
+    },
+    {
+     "title": "2027 긴급복지 우선드림 30만원… 생계 급여 1인 87만6000원·4인 221만7000...",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089699",
+     "t": "2027-01-02T08:14:00+09:00",
+     "by": "newsclaim.co.kr"
+    },
     {
      "title": "의령군, 월 10만원 '튼튼 수당 ' 한 자녀 가정까지 확대",
      "link": "https://www.yna.co.kr/view/AKR20261231109600052?input=1195m",
@@ -134,73 +170,91 @@
      "link": "https://www.hankyung.com/article/202701015053i",
      "t": "2027-01-02T08:01:00+09:00",
      "by": "hankyung.com"
-    },
-    {
-     "title": "“노후 월 300만원이면 충분할 줄 알았는데”…은퇴 후 ‘진짜 생활비’...",
-     "link": "https://www.mk.co.kr/article/12247921",
-     "t": "2027-01-02T08:00:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "\"팀장 승진했다고 좋아했는데…야근수당 못 받는다고요?\"[직장인 완생]",
-     "link": "https://www.newsis.com/view/NISX20261231_0003931962",
-     "t": "2027-01-02T08:00:00+09:00",
-     "by": "newsis.com"
-    },
-    {
-     "title": "출산가정 최대 2000만원…4인 가구 생계 급여 221만원 [2027년 달라지는 ...",
-     "link": "https://www.dailian.co.kr/news/view/1734755/?sc=Naver",
-     "t": "2027-01-02T08:00:00+09:00",
-     "by": "dailian.co.kr"
-    },
-    {
-     "title": "2027 근로장려금 인상… 맞벌이 5200만원까지 최대 360만원",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089693",
-     "t": "2027-01-02T07:56:00+09:00",
-     "by": "newsclaim.co.kr"
     }
    ]
   },
   {
    "name": "새해",
-   "count": 39,
+   "count": 34,
    "items": [
     {
-     "title": "서울시장 5선, 여의도에선 초선…대권 길목에 선 오세훈의 새해 시험대",
-     "link": "https://www.hani.co.kr/arti/area/capital/1294711.html",
-     "t": "2027-01-02T08:02:00+09:00",
-     "by": "hani.co.kr"
+     "title": "[2027 전망]금융지주·은행권, 새해 경영 화두는 '생산적금융·AI·지배구...",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1439779",
+     "t": "2027-01-02T09:00:00+09:00",
+     "by": "daily.hankooki.com"
     },
     {
-     "title": "\"의지력만 믿다 사흘 만에 실패\"…새해 금연 결심 성공률 높이는 법",
-     "link": "https://www.newsis.com/view/NISX20261230_0003929771",
-     "t": "2027-01-02T08:00:00+09:00",
-     "by": "newsis.com"
+     "title": "새해 첫날부터 이란 때린 트럼프…\"최고지도자 표적, 생사 불확실\"",
+     "link": "https://www.mt.co.kr/world/2027/01/02/2027010208404129572",
+     "t": "2027-01-02T09:00:00+09:00",
+     "by": "mt.co.kr"
     },
     {
-     "title": "[ 이슈 체크] 한국 수출 1조2천억불·세계 4위 반열…새해는 TOP3 진입?",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=210270",
-     "t": "2027-01-02T08:00:00+09:00",
-     "by": "tfmedia.co.kr"
+     "title": "\"새해 제주교육, 학생 맞춤·교육 중심·지역 동행...미래교육 기반 넓힌...",
+     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604752",
+     "t": "2027-01-02T09:00:00+09:00",
+     "by": "headlinejeju.co.kr"
     },
     {
-     "title": "'효자' 반도체가 밀어올린 수출 1조2천억 달러…새해 전망은?",
-     "link": "https://www.jasm.co.kr/news/view/329723/?sc=Naver",
-     "t": "2027-01-02T07:38:00+09:00",
-     "by": "jasm.co.kr"
+     "title": "새해 첫날 전쟁 재개한 트럼프…세계 에너지 위기 심화 우려 고조",
+     "link": "https://www.donga.com/news/Inter/article/all/20270102/135304930/1",
+     "t": "2027-01-02T08:55:00+09:00",
+     "by": "donga.com"
     },
     {
-     "title": "미수(米壽)의 새해 소망…나누고 건강하게, 배움을 멈추지 않는 삶",
-     "link": "http://kor.theasian.asia/archives/428660",
-     "t": "2027-01-02T07:32:00+09:00",
-     "by": "kor.theasian.asia"
+     "title": "유재석, 새해 예능 브랜드평판 1위",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202701020064",
+     "t": "2027-01-02T08:52:00+09:00",
+     "by": "bntnews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "시대",
+   "count": 14,
+   "items": [
+    {
+     "title": "살 빼면 돈까지 주는 시대…그래도 공짜 점심은 없습니다 [박홍용의 바...",
+     "link": "https://www.sedaily.com/article/20133091?ref=naver",
+     "t": "2027-01-02T09:01:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "[응답하라 우리술 459] 취하는 시대의 종말, '이유 있는 한 잔'을 찾아서",
+     "link": "https://www.kbanker.co.kr/news/articleView.html?idxno=226819",
+     "t": "2027-01-02T09:00:00+09:00",
+     "by": "kbanker.co.kr"
+    },
+    {
+     "title": "온라인쇼핑 25조원 시대 눈앞…CJ대한통운·NHN KCP 주목을",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519890",
+     "t": "2027-01-02T08:08:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
+     "title": "[바이오2027] ②먹는 임신중지약 시대 곧 개막…관련 제도는 아직",
+     "link": "https://www.yna.co.kr/view/AKR20261223164200017?input=1195m",
+     "t": "2027-01-02T07:01:00+09:00",
+     "by": "yna.co.kr"
+    },
+    {
+     "title": "'500만 시대' 연 청주공항, 3200m 활주로로 비상한다",
+     "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2243129",
+     "t": "2027-01-02T07:00:00+09:00",
+     "by": "cctoday.co.kr"
     }
    ]
   },
   {
    "name": "반도체",
-   "count": 15,
+   "count": 13,
    "items": [
+    {
+     "title": "반도체 수출이 끌고 온라인 소비가 받친다…삼성전자· SK하이닉스 눈여...",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519898",
+     "t": "2027-01-02T08:30:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
     {
      "title": "'효자' 반도체가 밀어올린 수출 1조2천억 달러…새해 전망은?",
      "link": "https://www.jasm.co.kr/news/view/329723/?sc=Naver",
@@ -224,48 +278,42 @@
      "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089680",
      "t": "2027-01-02T06:48:00+09:00",
      "by": "newsclaim.co.kr"
-    },
-    {
-     "title": "\"올해도 결국 반도체?\"…투자자 10명 중 6명이 찍었다",
-     "link": "https://www.dailian.co.kr/news/view/1734537/?sc=Naver",
-     "t": "2027-01-02T06:45:00+09:00",
-     "by": "dailian.co.kr"
     }
    ]
   },
   {
-   "name": "시대",
-   "count": 14,
+   "name": "청년",
+   "count": 12,
    "items": [
     {
-     "title": "온라인쇼핑 25조원 시대 눈앞…CJ대한통운·NHN KCP 주목을",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519890",
-     "t": "2027-01-02T08:08:00+09:00",
-     "by": "pinpointnews.co.kr"
+     "title": "\"탈모 치료비 200만원 드립니다\"…청년도 지원하는 지자체들",
+     "link": "https://www.hankyung.com/article/2027010256497",
+     "t": "2027-01-02T08:59:00+09:00",
+     "by": "hankyung.com"
     },
     {
-     "title": "[바이오2027] ②먹는 임신중지약 시대 곧 개막…관련 제도는 아직",
-     "link": "https://www.yna.co.kr/view/AKR20261223164200017?input=1195m",
-     "t": "2027-01-02T07:01:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "'500만 시대' 연 청주공항, 3200m 활주로로 비상한다",
-     "link": "https://www.cctoday.co.kr/news/articleView.html?idxno=2243129",
-     "t": "2027-01-02T07:00:00+09:00",
-     "by": "cctoday.co.kr"
-    },
-    {
-     "title": "[새해 증시 대전망②] 삼전·하닉 영업익 1000조 시대 열리나…AI 수혜는...",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=104296",
-     "t": "2027-01-02T06:54:00+09:00",
-     "by": "newsian.co.kr"
-    },
-    {
-     "title": "HMM 채용·연봉·복지… 최원혁 대표와 부산 시대",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089681",
-     "t": "2027-01-02T06:48:00+09:00",
+     "title": "2027 청년 전세임대 2억4000만원·청년내일저축계좌 3.5만명… 신청 방법",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089702",
+     "t": "2027-01-02T08:38:00+09:00",
      "by": "newsclaim.co.kr"
+    },
+    {
+     "title": "[2027 달라지는 것들] 월소득 273만원 청년도 월세 받는다…저소득층 최...",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202701011441512598de3f0aa1be_7",
+     "t": "2027-01-02T08:32:00+09:00",
+     "by": "thepowernews.co.kr"
+    },
+    {
+     "title": "혼인신고만 해도 100만원…청년 월세 稅혜택 최대 88만원 늘어 [Pick코노...",
+     "link": "https://www.sedaily.com/article/20133462?ref=naver",
+     "t": "2027-01-02T08:01:00+09:00",
+     "by": "sedaily.com"
+    },
+    {
+     "title": "여주시, '고령자·청년 특화주택' 300호 공급…2030년 입주 목표",
+     "link": "https://www.etnews.com/20270101000114",
+     "t": "2027-01-01T23:28:00+09:00",
+     "by": "etnews.com"
     }
    ]
   },
@@ -306,74 +354,38 @@
    ]
   },
   {
-   "name": "금리",
+   "name": "해킹",
    "count": 11,
    "items": [
     {
-     "title": "1월 4일 증시 개장… 국제유가 80달러·트럼프 관세·AI 반도체· 금리 4대...",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089690",
-     "t": "2027-01-02T07:34:00+09:00",
-     "by": "newsclaim.co.kr"
+     "title": "AI 해킹 공포 확산에 보안주 관심…파수·모니터랩 수혜 기대",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519893",
+     "t": "2027-01-02T08:18:00+09:00",
+     "by": "pinpointnews.co.kr"
     },
     {
-     "title": "2027 금융시장 전망… 코스피 전망 4300~9200·환율 전망· 금리 전망",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089684",
-     "t": "2027-01-02T07:14:00+09:00",
-     "by": "newsclaim.co.kr"
+     "title": "AI 해킹에 미국 5개주 비상사태…버지니아 긴급예산 160억원",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=891243",
+     "t": "2027-01-02T07:56:00+09:00",
+     "by": "gokorea.kr"
     },
     {
-     "title": "새해에 다시 열린 대출 창구…고 금리 부담은 여전",
-     "link": "http://www.segyebiz.com/newsView/20270101508670?OutUrl=naver",
+     "title": "AI 해킹에 美 행정망 속수무책…복지· 급여 마비에 5개 주 비상사태 선...",
+     "link": "http://www.joseilbo.com/news/news_read.php?uid=582989&class=42&grp=",
+     "t": "2027-01-02T07:15:00+09:00",
+     "by": "joseilbo.com"
+    },
+    {
+     "title": "[인사이트 뉴스] AI 해킹 공포 확산…미국·유럽·일본 은행권 비상, 금...",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=10295",
+     "t": "2027-01-02T07:08:00+09:00",
+     "by": "moneystorm.kr"
+    },
+    {
+     "title": "AI 해킹에 美 5개 주 ‘사이버 비상사태’ 선포...주방위군 투입까지",
+     "link": "https://www.kyeonggi.com/article/20270102580003",
      "t": "2027-01-02T07:02:00+09:00",
-     "by": "segyebiz.com"
-    },
-    {
-     "title": "\"생활비 넣어두면 연 7%\"… 은행권 고 금리 상품 잇따라",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004560",
-     "t": "2027-01-02T06:30:00+09:00",
-     "by": "it.chosun.com"
-    },
-    {
-     "title": "[분석] 미국 금리 5.2%인데 내 대출은…3억원 새로 빌리면 1년 전보다 월...",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99601",
-     "t": "2027-01-02T06:24:00+09:00",
-     "by": "thefairnews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "청년",
-   "count": 10,
-   "items": [
-    {
-     "title": "혼인신고만 해도 100만원…청년 월세 稅혜택 최대 88만원 늘어 [Pick코노...",
-     "link": "https://www.sedaily.com/article/20133462?ref=naver",
-     "t": "2027-01-02T08:01:00+09:00",
-     "by": "sedaily.com"
-    },
-    {
-     "title": "여주시, '고령자·청년 특화주택' 300호 공급…2030년 입주 목표",
-     "link": "https://www.etnews.com/20270101000114",
-     "t": "2027-01-01T23:28:00+09:00",
-     "by": "etnews.com"
-    },
-    {
-     "title": "2027년 노동정책 확 바뀐다…청년 취업 지원 늘리고 산업안전 책임 강화",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70636",
-     "t": "2027-01-01T22:40:00+09:00",
-     "by": "newsroad.co.kr"
-    },
-    {
-     "title": "청년 지원 늘리고 교통비 부담 줄이고",
-     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754161&ref=A",
-     "t": "2027-01-01T21:49:00+09:00",
-     "by": "kbs.co.kr"
-    },
-    {
-     "title": "출생 지원 '두텁게' 청년 혜택 '폭넓게'",
-     "link": "https://jtv.co.kr/news/article.php?id=72982",
-     "t": "2027-01-01T21:30:00+09:00",
-     "by": "jtv.co.kr"
+     "by": "kyeonggi.com"
     }
    ]
   }

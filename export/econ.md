@@ -1,77 +1,77 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2027-01-02 08:10 (한국 시간)
+갱신: 2027-01-02 09:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 11곳)
-   - [단독] 힘 빠진 공항 철도 용산 직결···제5차 국가 철도 망 반영 무산 https://www.incheontoday.com/news/articleView.html?idxno=328612
+1. **도로·교통·철도 호재** (언론사 12곳)
+   - 제5차 국가 철도 망 구축계획 확정…‘덕소역 더블뷰 한강’ 광역 교통망... https://www.kbsm.net/news/view.php?idx=548245
+   - 지하철 없는 울산, 20년 기다림 끝 '트램' 착수[신년기획] https://www.newsis.com/view/NISX20261224_0003922366
    - 김포·봉담·의정부, 새 철도 뚫리면 집값 움직일까…따져야 할 조건은... https://news.bizwatch.co.kr/article/real_estate/2026/12/30/0023
-   - 오세훈 서울시장, K-브랜드지수 광역자치단체장 1위 등극 https://www.dongponews.net/news/articleView.html?idxno=62706
-2. **부동산 호재** (언론사 5곳)
+2. **부동산 호재** (언론사 7곳)
+   - 제천 첫 재건축 청전·시영아파트 사업시행계획 조건부 인가...총투자 6... https://www.gukjenews.com/news/articleView.html?idxno=3798904
+   - 시흥 배곧 신도시 59㎡ 단기임대…풀옵션·1주 29만원 https://realty.chosun.com/site/data/html_dir/2027/01/02/2027010200487.html
    - 서류 한 장에 갈린 2천300가구 운명...광명3구역 재개발 동의율 산정 논... https://www.kyeonggi.com/article/20261230580492
-   - 목동 재건축 시공사 선정 ‘2막’…7·9단지 5.7조 입찰 마감 [기승집땅... https://news.mtn.co.kr/article/2027010117440757514
-   - 트럼프 행정부 '민주당 의회' 출범 직전 골프장 재개발 승인 https://www.ytn.co.kr/_ln/0104_202701012222367771
 3. **정책브리핑** (언론사 1곳)
    - 이 대통령 "함께 도약하는 K-성장 시대로…이제 민생 역전의 시간" https://www.korea.kr/news/policyNewsView.do?newsId=148979163&call_from=naver_news
-4. **월급·생활 속 경제** (언론사 32곳)
-   - 의령군, 월 10만원 '튼튼 수당 ' 한 자녀 가정까지 확대 https://www.yna.co.kr/view/AKR20261231109600052?input=1195m
-   - 아이맞이지원금 아동기본 수당 신청방법… 2027 출산지원금 첫째 1000만 원... https://www.newsclaim.co.kr/news/articleView.html?idxno=3089694
-   - 여행비부터 생활비 까지…인뱅, 모임통장 공략 https://dealsite.co.kr/articles/175219
-5. **새해** (언론사 39곳)
-   - 서울시장 5선, 여의도에선 초선…대권 길목에 선 오세훈의 새해 시험대 https://www.hani.co.kr/arti/area/capital/1294711.html
-   - "의지력만 믿다 사흘 만에 실패"…새해 금연 결심 성공률 높이는 법 https://www.newsis.com/view/NISX20261230_0003929771
-   - [ 이슈 체크] 한국 수출 1조2천억불·세계 4위 반열…새해는 TOP3 진입? https://www.tfmedia.co.kr/news/article.html?no=210270
-6. **반도체** (언론사 15곳)
+4. **월급·생활 속 경제** (언론사 28곳)
+   - 19년 차 배우 이엘, 사원증은 소품이었는데…이젠 SBS DJ로 월급 까지 https://www.mk.co.kr/article/12247931
+   - 프리랜서 육아수당 150만 원·자영업자 육아수당 6월 시행… 원천징수 ... https://www.newsclaim.co.kr/news/articleView.html?idxno=3089700
+   - [2027 달라지는 산업] 車세금부터 최저임금 까지…정미년에 새롭게 바뀌... https://www.wolyo.co.kr/news/articleView.html?idxno=323086
+5. **새해** (언론사 34곳)
+   - [2027 전망]금융지주·은행권, 새해 경영 화두는 '생산적금융·AI·지배구... https://daily.hankooki.com/news/articleView.html?idxno=1439779
+   - 새해 첫날부터 이란 때린 트럼프…"최고지도자 표적, 생사 불확실" https://www.mt.co.kr/world/2027/01/02/2027010208404129572
+   - "새해 제주교육, 학생 맞춤·교육 중심·지역 동행...미래교육 기반 넓힌... https://www.headlinejeju.co.kr/news/articleView.html?idxno=604752
+6. **시대** (언론사 14곳)
+   - 살 빼면 돈까지 주는 시대…그래도 공짜 점심은 없습니다 [박홍용의 바... https://www.sedaily.com/article/20133091?ref=naver
+   - [응답하라 우리술 459] 취하는 시대의 종말, '이유 있는 한 잔'을 찾아서 https://www.kbanker.co.kr/news/articleView.html?idxno=226819
+   - 온라인쇼핑 25조원 시대 눈앞…CJ대한통운·NHN KCP 주목을 https://www.pinpointnews.co.kr/news/articleView.html?idxno=519890
+7. **반도체** (언론사 13곳)
+   - 반도체 수출이 끌고 온라인 소비가 받친다…삼성전자· SK하이닉스 눈여... https://www.pinpointnews.co.kr/news/articleView.html?idxno=519898
    - '효자' 반도체가 밀어올린 수출 1조2천억 달러…새해 전망은? https://www.jasm.co.kr/news/view/329723/?sc=Naver
    - 1월 4일 증시 개장… 국제유가 80달러·트럼프 관세·AI 반도체· 금리 4대... https://www.newsclaim.co.kr/news/articleView.html?idxno=3089690
-   - '산업 구조조정' 이끌었던 주형환 "반도체 호황 때 개혁해야…기회는 올... https://www.news1.kr/economy/trend/6404649
-7. **시대** (언론사 14곳)
-   - 온라인쇼핑 25조원 시대 눈앞…CJ대한통운·NHN KCP 주목을 https://www.pinpointnews.co.kr/news/articleView.html?idxno=519890
-   - [바이오2027] ②먹는 임신중지약 시대 곧 개막…관련 제도는 아직 https://www.yna.co.kr/view/AKR20261223164200017?input=1195m
-   - '500만 시대' 연 청주공항, 3200m 활주로로 비상한다 https://www.cctoday.co.kr/news/articleView.html?idxno=2243129
-8. **비상사태 선포** (언론사 6곳)
+8. **청년** (언론사 12곳)
+   - "탈모 치료비 200만원 드립니다"…청년도 지원하는 지자체들 https://www.hankyung.com/article/2027010256497
+   - 2027 청년 전세임대 2억4000만원·청년내일저축계좌 3.5만명… 신청 방법 https://www.newsclaim.co.kr/news/articleView.html?idxno=3089702
+   - [2027 달라지는 것들] 월소득 273만원 청년도 월세 받는다…저소득층 최... https://www.thepowernews.co.kr/view.php?ud=202701011441512598de3f0aa1be_7
+9. **비상사태 선포** (언론사 6곳)
    - AI 해킹에 美 5개 주 ‘사이버 비상사태’ 선포...주방위군 투입까지 https://www.kyeonggi.com/article/20270102580003
    - AI 해킹에 뚫린 美…5개 주 '비상사태' 선포, 주방위군 투입 https://www.mt.co.kr/world/2027/01/02/2027010206581519352
    - AI 활용 해킹 확산에 미국 5개 주 ‘사이버 비상사태’ 선포 https://www.mk.co.kr/article/12247908
-9. **금리** (언론사 11곳)
-   - 1월 4일 증시 개장… 국제유가 80달러·트럼프 관세·AI 반도체· 금리 4대... https://www.newsclaim.co.kr/news/articleView.html?idxno=3089690
-   - 2027 금융시장 전망… 코스피 전망 4300~9200·환율 전망· 금리 전망 https://www.newsclaim.co.kr/news/articleView.html?idxno=3089684
-   - 새해에 다시 열린 대출 창구…고 금리 부담은 여전 http://www.segyebiz.com/newsView/20270101508670?OutUrl=naver
-10. **청년** (언론사 10곳)
-   - 혼인신고만 해도 100만원…청년 월세 稅혜택 최대 88만원 늘어 [Pick코노... https://www.sedaily.com/article/20133462?ref=naver
-   - 여주시, '고령자·청년 특화주택' 300호 공급…2030년 입주 목표 https://www.etnews.com/20270101000114
-   - 2027년 노동정책 확 바뀐다…청년 취업 지원 늘리고 산업안전 책임 강화 http://www.newsroad.co.kr/news/articleView.html?idxno=70636
+10. **해킹** (언론사 11곳)
+   - AI 해킹 공포 확산에 보안주 관심…파수·모니터랩 수혜 기대 https://www.pinpointnews.co.kr/news/articleView.html?idxno=519893
+   - AI 해킹에 미국 5개주 비상사태…버지니아 긴급예산 160억원 https://www.gokorea.kr/news/articleView.html?idxno=891243
+   - AI 해킹에 美 행정망 속수무책…복지· 급여 마비에 5개 주 비상사태 선... http://www.joseilbo.com/news/news_read.php?uid=582989&class=42&grp=
 
 ## 신청 마감 임박
 - 영종구, 도시가스 미공급 지역 가구에 난방비 지원 (마감 2027-02-26) https://www.gukjenews.com/news/articleView.html?idxno=3798201
 - 충남대·공주대 통합 ‘물 건너 갔나’…요건 미비 통합 신청 서 제출 (마감 2027-02-28) https://www.seoul.co.kr/news/society/2026/12/31/20261231500225?wlog_tag3=naver
 
 ## 최근 24시간 소식
-- 2027 기초연금 38만원 4월 시행 목표… 기초연금 신청 방법·수급자격 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089696
-- 카카오뱅크 AI 이모지 퀴즈 정답 1월 2일, 금융 관련 이모지가 뜻하는 낱... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188391
-- 온라인쇼핑 25조원 시대 눈앞…CJ대한통운·NHN KCP 주목을 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519890
-- 아이씨티케이·케이씨에스 상승·우리넷 2%대 하락…양자컴퓨터주 혼조 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=640682
-- 머니마켓 ETF에 4조6000억원…개미들, 증시 대신 현금 쌓는다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519889
-- KB스타뱅킹 스타퀴즈 정답(1월 2일) (gametoc.co.kr) https://www.gametoc.co.kr/news/articleView.html?idxno=114446
-- 파로호에 태양광 띄워 수익 나눈다…김세훈의 '화천형 햇빛연금' (news1.kr) https://www.news1.kr/local/kangwon/6404648
-- 연준 독립성 흔들리고 국채시장까지 위기…월가가 경고한 금융충격 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519888
-- 가스공사, 물가안정 유공 국무총리 표창 수상 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=900565
-- 아이맞이 지원금 아동기본수당 신청 방법… 2027 출산 지원금 첫째 1000만 원... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089694
-- 서울시장 5선, 여의도에선 초선…대권 길목에 선 오세훈의 새해 시험대 (hani.co.kr) https://www.hani.co.kr/arti/area/capital/1294711.html
-- 비트코인(BTC) ETF 73억 달러 털렸다…막판 유입 (coinreaders.com) http://coinreaders.com/282548
-- [2027 패션 전망] K패션, 지갑 열기 망설이는 내국인보다 외국인에 기대 (peoplewatch.co.kr) https://www.peoplewatch.co.kr/article/view/ppw202612310008
-- [2027 정미년 전망] "미뤄진 방산 계약, 연초 몰릴 수 있다…종전해도 수... (dealsite.co.kr) https://dealsite.co.kr/articles/175672
-- [청년이 궁금한 공군] (44) 2027 공군의 시간표…전투기 세대교체·처우... (youthdaily.co.kr) https://www.youthdaily.co.kr/news/article.html?no=231468
-- 가습기살균제 사망 위자료 4억으로 올렸는데 피해자들 반발, 왜? (segye.com) https://www.segye.com/newsView/20270101508159?OutUrl=naver
-- 여행비부터 생활비까지…인뱅, 모임통장 공략 (dealsite.co.kr) https://dealsite.co.kr/articles/175219
-- 카카오뱅크 AI 이모지 퀴즈 정답(1월 2일) (gametoc.co.kr) https://www.gametoc.co.kr/news/articleView.html?idxno=114445
-- [다음주 한국은행 및 금융위·금감원 일정] (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4452194
-- 하늘길·산업길 열고 미래를 품는 무안…서남권 대도약 카운트다운[전남... (sedaily.com) https://www.sedaily.com/article/20133123?ref=naver
-- 혼인신고만 해도 100만원…청년 월세 稅혜택 최대 88만원 늘어 [Pick코노... (sedaily.com) https://www.sedaily.com/article/20133462?ref=naver
-- “한국은행” 직접 거론한 李대통령, 왜?…세종 이전 5대 쟁점은 [Deep S... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10985632?ref=naver
-- "알바보다 못해"…1인 자영업자 30% "최저임금도 못벌어"[사장님 고충백... (hankyung.com) https://www.hankyung.com/article/202701015053i
-- 2027년 달라지는 것들 (woman.chosun.com) http://woman.chosun.com/news/articleView.html?idxno=127071
-- [VS 기획] 지분투자형 R&D부터 규제실증까지…2027년 달라지는 스타트업... (venturesquare.net) https://www.venturesquare.net/1141402/
-- 쿠바 때린 트럼프, '베네수엘라 정권 붕괴' 시나리오 재현할까 [최준영... (sisajournal.com) https://www.sisajournal.com/news/articleView.html?idxno=399232
-- “노후 월 300만원이면 충분할 줄 알았는데”…은퇴 후 ‘진짜 생활비’... (mk.co.kr) https://www.mk.co.kr/article/12247921
-- 주식 계좌 녹으니 명품관도 식었다…반년만에 60% 폭락 [B급기자의 B급리... (wowtv.co.kr) http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612300151&t=NN
-- 새해엔 돈 좀 모으고 싶은데…어디서부터 아낄까 [세쓸통] (newsis.com) https://www.newsis.com/view/NISX20261231_0003931869
-- 1967년생 '양띠 금융 CEO' 신년 약진…환갑맞이 성장 엔진 가동 (financialpost.co.kr) https://www.financialpost.co.kr/news/articleView.html?idxno=309817
+- [위클리 PICK 3] 삼성SDI 美 배터리합작사 인수부터 2026년 코스피 '43%' ... (opinionnews.co.kr) http://www.opinionnews.co.kr/news/articleView.html?idxno=149153
+- 새학기 시작과 함께 시작될 새로운 교육의 방향 들여다본다 (mediajeju.com) https://www.mediajeju.com/news/articleView.html?idxno=368234
+- 금시세·금값 2일 (bntnews.co.kr) https://www.bntnews.co.kr/article/view/bnt202701020006
+- 55.8조원 서울시 예산 해부…'시민의 세금은 어디로 흐르나' (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=247786
+- [주간코인] 비트코인, 긴 겨울 끝에 봄은 올까 (dailian.co.kr) https://www.dailian.co.kr/news/view/1734432/?sc=Naver
+- 물가 통계서도 확인된 전월세 불안…월세 상승 률 13년만에 최고 (einfomax.co.kr) https://news.einfomax.co.kr/news/articleView.html?idxno=4452204
+- 제5차 국가 철도 망 구축계획 확정…‘덕소역 더블뷰 한강’ 광역 교통망... (kbsm.net) https://www.kbsm.net/news/view.php?idx=548245
+- [천영식의 독일기행④비텐베르크] 루터도 공산주의를 이기지 못했다...... (pennmike.com) https://www.pennmike.com/news/articleView.html?idxno=135803
+- 위기의 프로축구 시도민구단들…파주·김포·광주가 던진 경고 (segye.com) https://www.segye.com/newsView/20270101506125?OutUrl=naver
+- [대표님은 휴학 중] [커넥스페이스] 프리랜서의 설움을 창업으로…김진... (dealsite.co.kr) https://dealsite.co.kr/articles/175703
+- “성과급 1000만원 굴려볼까 했는데요”…예금보다 빚 갚는 게 두 배 이... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10985549?ref=naver
+- 살 빼면 돈까지 주는 시대…그래도 공짜 점심은 없습니다 [박홍용의 바... (sedaily.com) https://www.sedaily.com/article/20133091?ref=naver
+- ‘30분 주사가 1~2분으로’…피하주사 항암제가 건보 문턱 넘는다 (chosun.com) https://www.chosun.com/economy/science/2027/01/02/6VQLGH5HWNDK7FS7EA43OLJ7TI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+- 파산 대신 회생을 선택하는 이유는 [이석기의 도산제도 알아보기] (hankyung.com) https://www.hankyung.com/article/202612301713i
+- [2027 전망]금융지주·은행권, 새해 경영 화두는 '생산적금융·AI·지배구... (daily.hankooki.com) https://daily.hankooki.com/news/articleView.html?idxno=1439779
+- [신년기획] 강남은 세금, 비강남은 금리…2027년 부동산 ‘옥석 가리기... (ekn.kr) https://www.ekn.kr/web/view.php?key=20261231025387728
+- '영끌족' 10명 중 4명 연체 경험⋯20대 이하 연체율 6% (inews24.com) http://www.inews24.com/view/9994139
+- 은행권, 돌고 돌아 이자이익으로 곳간 채운다 [2027 전망] (sisaon.co.kr) https://www.sisaon.co.kr/news/articleView.html?idxno=207333
+- 새해 첫날부터 이란 때린 트럼프…"최고지도자 표적, 생사 불확실" (mt.co.kr) https://www.mt.co.kr/world/2027/01/02/2027010208404129572
+- [당신의 로(老)드맵] ➃ 그래서 당신의 노(老)돈 비용은 얼마입니까 (incheonilbo.com) https://www.incheonilbo.com/news/articleView.html?idxno=1340603
+- “공급 부족해도 집값 떨어진다” 2027년 부동산 전망 [경제한방] (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754407&ref=A
+- [ETF워치]86조 베팅한 개인 '최애'는 S&P500…레버리지는 엇박자 (bizwatch.co.kr) https://news.bizwatch.co.kr/article/market/2026/12/31/0010
+- 1월 청약 공모주 7곳, 5350억 모은다 … 2133억은 회사 아닌 '최대주주 측... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150038.html
+- ‘탄핵의 늪’ 李, 국힘 비주류·중도파 손잡는다면 (ekn.kr) https://www.ekn.kr/web/view.php?key=20261231029477955
+- '금융중심지' 부산에 달랑 서울보증 하나…'해양수도'라더니 수협도 호... (weekly.chosun.com) https://weekly.chosun.com/news/articleView.html?idxno=61267
+- 지하철 없는 울산, 20년 기다림 끝 '트램' 착수[신년기획] (newsis.com) https://www.newsis.com/view/NISX20261224_0003922366
+- IPARK현대산업 개발 , 작년 3분기 영업익 127% 증가…도시정비 수주 7조 육... (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000355695?division=NAVER
+- 월 80만원 이상이면 고용보험 가입…근로시간 제한 폐지 [2027 달라지는 ... (dailian.co.kr) https://www.dailian.co.kr/news/view/1734319/?sc=Naver
+- [2027 신년대담] 고의숙 "아이 한 명 한 명의 성장을 지원하겠다" (newsjeju.net) https://www.newsjeju.net/news/articleView.html?idxno=430605
+- "새해 제주교육, 학생 맞춤·교육 중심·지역 동행...미래교육 기반 넓힌... (headlinejeju.co.kr) https://www.headlinejeju.co.kr/news/articleView.html?idxno=604752

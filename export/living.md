@@ -1,9 +1,9 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2027-01-02 20:10 (한국 시간)
+갱신: 2027-01-02 21:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 18건) · 많이 다룬 방향: 주의
+- **난방** (계절 살림, 기사 19건) · 많이 다룬 방향: 주의
 - **관리비** (생활비·절약, 기사 13건) · 많이 다룬 방향: 방법
-- **김장** (계절 살림, 기사 12건)
+- **김장** (계절 살림, 기사 11건)
 - **전기요금** (생활비·절약, 기사 9건) · 많이 다룬 방향: 절약, 주의
 - **동파** (계절 살림, 기사 7건) · 많이 다룬 방향: 방법
 - **정리** (정리·수납, 기사 6건) · 많이 다룬 방향: 절약, 방법
@@ -33,6 +33,7 @@
 - 할인행사: 십일절, 블프
 
 ## 최근 리빙 소식
+- 안산소방 "한파 속 난방 기기 화재·한랭질환 예방 당부" (ajunews.com) https://www.ajunews.com/view/20270102205619684
 - 패딩 세탁 에 김장하고 남은 '이것'을 써봤더니… 5분 만에 구정물 나오... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187294
 - '동네 한 바퀴' 신년 해맞이 기획 양양 편 먹거리 총정리 (gukjenews.com) https://www.gukjenews.com/news/articleView.html?idxno=3799021
 - 새것처럼 하얘졌습니다… 누런 베갯잇, 대야 하나로 끝내는 세탁 법 [위... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188112
@@ -52,4 +53,3 @@
 - 휴대폰 구매 꿀팁… "공짜폰"엔 6개월 고가요금제와 연 5.9% 할부가 붙는... (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089718
 - 고흥군 태양광 등 재생에너지 설비 450개소 보급 완료 (jnilbo.com) https://www.jnilbo.com/news/articleView.html?idxno=90000100941
 - 트리 치울 때 '휴지심'을 이용해보세요…살림이 한결 편해지는 고수들의... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187753
-- 美 데이터센터 별도 전기요금 제 시행…전력망 비용 부담 강화 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20270102083608

@@ -1,14 +1,20 @@
 {
- "updated": "2027-01-02T20:10:47.607378+09:00",
+ "updated": "2027-01-02T21:08:38.483724+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 18,
+   "count": 19,
    "angles": [
     "주의"
    ],
    "items": [
+    {
+     "title": "안산소방 \"한파 속 난방 기기 화재·한랭질환 예방 당부\"",
+     "link": "https://www.ajunews.com/view/20270102205619684",
+     "t": "2027-01-02T21:02:00+09:00",
+     "by": "ajunews.com"
+    },
     {
      "title": "울란바토르 게르촌 난방 전환, 전력망 제약도 변수",
      "link": "https://www.vegannews.co.kr/news/article.html?no=435443",
@@ -32,12 +38,6 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=434783",
      "t": "2027-01-01T00:24:00+09:00",
      "by": "vegannews.co.kr"
-    },
-    {
-     "title": "영종구, 도시가스 미공급 지역 가구에 난방 비 지원",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798201",
-     "t": "2026-12-31T20:14:00+09:00",
-     "by": "gukjenews.com"
     }
    ]
   },
@@ -84,7 +84,7 @@
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 12,
+   "count": 11,
    "angles": [],
    "items": [
     {

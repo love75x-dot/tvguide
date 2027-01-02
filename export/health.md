@@ -1,12 +1,12 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-02 20:10 (한국 시간)
+갱신: 2027-01-02 21:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 19건) · 많이 다룬 방향: 부작용
-- **독감** (질환·증상, 기사 15건) · 많이 다룬 방향: 효능
+- **독감** (질환·증상, 기사 16건) · 많이 다룬 방향: 효능
 - **수면** (운동·생활, 기사 12건)
 - **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법
 - **대장암** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
-- **다이어트** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능
+- **다이어트** (운동·생활, 기사 6건) · 많이 다룬 방향: 효능
 - **당뇨** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **견과류** (식품·제철, 기사 3건) · 많이 다룬 방향: 에 좋은
@@ -18,6 +18,11 @@
 - **관절염** (질환·증상, 기사 2건)
 
 ## 최근 24시간 건강 소식
+- ‘48kg’ 김고은, 물구나무에 두 다리 엑스자로 척⋯‘이것’ 체중 관리... (kormedi.com) https://kormedi.com/?p=2935056
+- 안산소방 "한파 속 난방기기 화재·한랭 질환 예방 당부" (ajunews.com) https://www.ajunews.com/view/20270102205619684
+- 영양제·진통제 무분별 복용 요주의 [헬스] (mk.co.kr) https://www.mk.co.kr/article/12242494
+- AI 건강 조언에 ‘이런 반응’ 보이지 마세요… 정확도 떨어져 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/30/2026123002164.html
+- 충남 서산서 A형 독감 양성 판정 10세 남아 숨져 (news1.kr) https://www.news1.kr/local/daejeon-chungnam/6405760
 - 새해 첫날 강추위에 한랭 질환 자 53명… 산에서만 42명 발생 (newscj.com) https://www.newscj.com/news/articleView.html?idxno=3463103
 - 어제(1일) 하루에만 환자 53명 나왔다… 올겨울 최다 기록한 '이 질환 ' (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188464
 - "물 대신 가당음료?"… 신장결석 위험 높인다 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72137
@@ -43,8 +48,3 @@
 - “장 염증 줄여준다” 과일·채소를 더 먹어야 할 이유 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902803.html
 - FDA 혁신치료제 지정에도 매각 검토…마이크로바이옴 선도 기업의 속사... (g-enews.com) https://www.g-enews.com/view.php?ud=202701011626234757fda4f5ab74_1
 - [Med. report] 50세 이상 10명 중 6명 골감소·골다공증…새해 뼈 건강 점... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217796
-- 노인, 빈혈 놔두면 안 되겠네… 치매 위험 높았다 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122901854.html
-- 백남종 서울대병원장 "올해 부산 기장중입자치료센터 개원" (wikileaks-kr.org) https://www.wikileaks-kr.org/news/articleView.html?idxno=197332
-- 학습지 넘어 가족 건강 까지…교원 빨간펜의 변신 (newsis.com) https://www.newsis.com/view/NISX20261230_0003930169
-- 고개 30도 숙이면 목 부담 4배…‘거북목’ 예방 하려면 (segye.com) https://www.segye.com/newsView/20270102504540?OutUrl=naver
-- 구내식당 밥에 식이섬유 더했더니… 매일유업 직원들 ‘나쁜 콜레스테... (sportsworldi.com) https://www.sportsworldi.com/newsView/20270102504575

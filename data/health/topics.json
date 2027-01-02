@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T20:10:47.607378+09:00",
+ "updated": "2027-01-02T21:08:38.483724+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -44,11 +44,17 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 15,
+   "count": 16,
    "angles": [
     "효능"
    ],
    "items": [
+    {
+     "title": "충남 서산서 A형 독감 양성 판정 10세 남아 숨져",
+     "link": "https://www.news1.kr/local/daejeon-chungnam/6405760",
+     "t": "2027-01-02T20:13:00+09:00",
+     "by": "news1.kr"
+    },
     {
      "title": "전국 34개 주 독감 확산…사망자 9,700명 넘어",
      "link": "https://www.radiokorea.com/news/article.php?uid=514445",
@@ -72,12 +78,6 @@
      "link": "https://www.starnewskorea.com/music/2026/12/31/2026123117092817274",
      "t": "2026-12-31T17:26:00+09:00",
      "by": "starnewskorea.com"
-    },
-    {
-     "title": "투어스 지훈, A형 독감 여파로 결국 '2026 MBC 가요대제전' 불참",
-     "link": "https://www.news1.kr/entertain/celebrity-topic/6404830",
-     "t": "2026-12-31T16:48:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },
@@ -202,7 +202,7 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 7,
+   "count": 6,
    "angles": [
     "효능"
    ],

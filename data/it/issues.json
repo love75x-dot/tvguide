@@ -1,10 +1,28 @@
 {
- "updated": "2027-01-02T20:10:47.607378+09:00",
+ "updated": "2027-01-02T21:08:38.483724+09:00",
  "all": [
   {
    "name": "해킹",
-   "count": 54,
+   "count": 53,
    "items": [
+    {
+     "title": "연세대·경희대 이어 서울대까지…대학가 해킹 비상",
+     "link": "https://www.segye.com/newsView/20270101505696?OutUrl=naver",
+     "t": "2027-01-02T21:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "고려대 해킹 에 교직원 개인정보 유출 …주민번호·계좌번호도",
+     "link": "https://www.newsis.com/view/NISX20270102_0003932812",
+     "t": "2027-01-02T20:59:00+09:00",
+     "by": "newsis.com"
+    },
+    {
+     "title": "97년생 ‘서울대 1등 해커’의 승부수…“수천 번 모의 해킹 으로 취약점...",
+     "link": "https://www.mk.co.kr/article/12246874",
+     "t": "2027-01-02T20:16:00+09:00",
+     "by": "mk.co.kr"
+    },
     {
      "title": "[단독] 고려대 정보 시스템 해킹 …교수·강사·직원 주민등록번호·계좌...",
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210671",
@@ -16,31 +34,19 @@
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=891287",
      "t": "2027-01-02T20:00:00+09:00",
      "by": "gokorea.kr"
-    },
-    {
-     "title": "미국은 군사 대응, 프랑스는 차단…AI 해킹 대응, 우리 정부는",
-     "link": "https://news.jtbc.co.kr/article/NB12335973?influxDiv=NAVER",
-     "t": "2027-01-02T20:00:00+09:00",
-     "by": "jtbc.co.kr"
-    },
-    {
-     "title": "의료 플랫폼 모비닥 해킹 …의료진 면허번호·휴대전화번호 유출",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210670",
-     "t": "2027-01-02T18:22:00+09:00",
-     "by": "dailysecu.com"
-    },
-    {
-     "title": "의료기기 쇼핑몰 메디칼데포 해킹 …회원 근무처·생년월일·비밀번호 유...",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210668",
-     "t": "2027-01-02T17:08:00+09:00",
-     "by": "dailysecu.com"
     }
    ]
   },
   {
-   "name": "개인정보 유출",
-   "count": 27,
+   "name": "개인정보",
+   "count": 37,
    "items": [
+    {
+     "title": "고려대 해킹 에 교직원 개인정보 유출 …주민번호·계좌번호도",
+     "link": "https://www.newsis.com/view/NISX20270102_0003932812",
+     "t": "2027-01-02T20:59:00+09:00",
+     "by": "newsis.com"
+    },
     {
      "title": "시흥산업진흥원 이메일 해킹 …직원·업무 관계자 개인정보 유출",
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=891287",
@@ -64,12 +70,6 @@
      "link": "https://biz.sbs.co.kr/article_hub/20000356329?division=NAVER",
      "t": "2027-01-02T15:44:00+09:00",
      "by": "biz.sbs.co.kr"
-    },
-    {
-     "title": "시흥산업진흥원 개인정보 유출 …그룹웨어 이메일 해킹",
-     "link": "https://www.yna.co.kr/view/AKR20270102053500061?input=1195m",
-     "t": "2027-01-02T15:34:00+09:00",
-     "by": "yna.co.kr"
     }
    ]
   },
@@ -146,42 +146,6 @@
    ]
   },
   {
-   "name": "보안",
-   "count": 24,
-   "items": [
-    {
-     "title": "숭실대, 자동차 디지털키 보안 취약점 분석",
-     "link": "https://www.naeil.com/news/read/614341?ref=naver",
-     "t": "2027-01-02T19:48:00+09:00",
-     "by": "naeil.com"
-    },
-    {
-     "title": "사이버 공격 고도화에 보안 시장 확대…파이오링크 수혜 '모락모락'",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519978",
-     "t": "2027-01-02T16:44:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "현대오토에버, 그룹 보안 ·AI 데이터센터까지…2027년 기업가치 달라진...",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519962",
-     "t": "2027-01-02T16:00:00+09:00",
-     "by": "pinpointnews.co.kr"
-    },
-    {
-     "title": "스페이스X 스타링크 보안 허점 드러나…위성 인터넷 단말기 안전성 주목",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=856903",
-     "t": "2027-01-02T15:26:00+09:00",
-     "by": "jemin.com"
-    },
-    {
-     "title": "엔키화이트햇, 새해 'AI 보안 ·사이버 방산·글로벌 확장' 본격화",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=761510",
-     "t": "2027-01-02T15:04:00+09:00",
-     "by": "newsprime.co.kr"
-    }
-   ]
-  },
-  {
    "name": "비상사태 선포",
    "count": 12,
    "items": [
@@ -214,6 +178,42 @@
      "link": "https://www.mk.co.kr/article/12247908",
      "t": "2027-01-02T06:51:00+09:00",
      "by": "mk.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "보안",
+   "count": 23,
+   "items": [
+    {
+     "title": "숭실대, 자동차 디지털키 보안 취약점 분석",
+     "link": "https://www.naeil.com/news/read/614341?ref=naver",
+     "t": "2027-01-02T19:48:00+09:00",
+     "by": "naeil.com"
+    },
+    {
+     "title": "사이버 공격 고도화에 보안 시장 확대…파이오링크 수혜 '모락모락'",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519978",
+     "t": "2027-01-02T16:44:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
+     "title": "현대오토에버, 그룹 보안 ·AI 데이터센터까지…2027년 기업가치 달라진...",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519962",
+     "t": "2027-01-02T16:00:00+09:00",
+     "by": "pinpointnews.co.kr"
+    },
+    {
+     "title": "스페이스X 스타링크 보안 허점 드러나…위성 인터넷 단말기 안전성 주목",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=856903",
+     "t": "2027-01-02T15:26:00+09:00",
+     "by": "jemin.com"
+    },
+    {
+     "title": "엔키화이트햇, 새해 'AI 보안 ·사이버 방산·글로벌 확장' 본격화",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=761510",
+     "t": "2027-01-02T15:04:00+09:00",
+     "by": "newsprime.co.kr"
     }
    ]
   }

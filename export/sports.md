@@ -1,35 +1,35 @@
 # 오늘의 글감 · 스포츠
-갱신: 2027-01-02 20:10 (한국 시간)
+갱신: 2027-01-02 21:08 (한국 시간)
 ## 지금 화제인 선수·팀
-- **K리그** (축구, 기사 81건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과, 부상
+- **K리그** (축구, 기사 77건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과, 부상
 - **손흥민** (축구, 기사 30건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
-- **이강인** (축구, 기사 22건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약
+- **이강인** (축구, 기사 27건) · 많이 다룬 방향: 경기 결과, 대표팀, 이적·계약, 부상
 - **안세영** (기타 종목, 기사 21건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **김민재** (축구, 기사 14건) · 많이 다룬 방향: 이적·계약, 대표팀
-- **엄지성** (축구, 기사 14건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **김민재** (축구, 기사 13건) · 많이 다룬 방향: 이적·계약, 대표팀
+- **엄지성** (축구, 기사 13건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **이정후** (야구, 기사 13건) · 많이 다룬 방향: 이적·계약
 - **KBO** (야구, 기사 9건) · 많이 다룬 방향: 이적·계약, 대표팀, 경기 결과
+- **V리그** (배구, 기사 9건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **페이커** (기타 종목, 기사 9건)
-- **V리그** (배구, 기사 8건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **KBL** (농구, 기사 7건) · 많이 다룬 방향: 경기 결과, 대표팀
 - **정지윤** (배구, 기사 7건) · 많이 다룬 방향: 경기 결과
 - **강소휘** (배구, 기사 6건) · 많이 다룬 방향: 경기 결과
 - **구자욱** (야구, 기사 6건) · 많이 다룬 방향: 이적·계약, 경기 결과
-- **이현중** (농구, 기사 5건) · 많이 다룬 방향: 경기 결과, 대표팀
+- **김도영** (야구, 기사 4건) · 많이 다룬 방향: 이적·계약
 
 ## 지금 스포츠 이슈
 1. **영입** (언론사 32곳)
-   - [오피셜] 강원FC, 부산서 성장 가능성 입증한 '23세 미드필더' 손휘 영입 https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103219
-   - 강점은 왕성한 활동량… 전북, 왼쪽 풀백 박철우 영입 https://www.sportsworldi.com/newsView/20270102506117
-   - [오피셜] 이젠 강원의 쏘니! 강원FC, 손휘 영입…"공격적이고 화끈한 축... https://www.interfootball.co.kr/news/articleView.html?idxno=701986
+   - [오피셜] ‘세르지우호의 첫 영입’ 나왔다! 제주SK FC, 대표팀 출신 MF... https://sports.khan.co.kr/article/202701022058003?pt=nv
+   - [공식발표] 부산아이파크, '2003년생 레프트백' 조동재 완전 영입…퀸타... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103223
+   - [오피셜] 강원FC, '왼발 센터백' 김동욱 영입…"강원에서 불러주셔서 영... https://www.interfootball.co.kr/news/articleView.html?idxno=701989
 2. **SOOP** (언론사 25곳)
    - [현장 인터뷰] 승부처서 서브 에이스로 친정 울린 SOOP 유가람 "한 번은... https://www.newspim.com/news/view/20270102000053
    - [ 배구 ] 신생팀 SOOP, 창단 첫 연승… '꼴찌의 반란' https://www.newscj.com/news/articleView.html?idxno=3463022
    - [ 배구 ] SOOP 창단 첫 연승 이끈 유가람, 친정팀 GS 상대 첫 승… "기쁨이... https://www.newscj.com/news/articleView.html?idxno=3463018
-3. **새해** (언론사 25곳)
-   - "김수지·정호영 미들블로커 제 몫" 새해 첫 경기 역전승 흥국생명…요... https://www.mydaily.co.kr/page/view/2027010219490287324
-   - 엄지성, 새해 첫 경기서도 '원더골'…5경기 연속 공격포인트 https://news.tvchosun.com/site/data/html_dir/2027/01/02/2027010290127.html
-   - 미쳤다! 엄지성(24) 꿈의 EPL 입성 머지않았나…새해 첫 경기부터 골 폭... https://www.spotvnews.co.kr/news/articleView.html?idxno=1028211
+3. **새해** (언론사 24곳)
+   - [오피셜] 새해 첫 경기는 벤치에서 시작한다… 아틀레티코 선발 라인업... https://www.besteleven.com/news/articleView.html?idxno=315443
+   - [오피셜] 이강인 날벼락…새해 첫 경기부터 선발 제외, 시메오네는 라요... https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103225
+   - ' 이강인 새해 첫 골 미뤄질까?' 아틀레티코, 이강인 선발 제외...바예카... http://www.osen.co.kr/article/G1112931546
 4. **한국전력** (언론사 18곳)
    - '방강호 19점' 선두 한국전력, 5연승 질주 https://news.sbs.co.kr/news/endPage.do?news_id=N1008920467&plink=ORI&cooper=NAVER
    - 선두 굳히기 나선 한국전력, 시즌 두 번째 5연승…흥국생명은 4위 도약 https://www.dailian.co.kr/news/view/1734927/?sc=Naver
@@ -44,6 +44,24 @@
    - '벤투호' 새 시즌 전력 보강…전북 현대, 측면 멀티 자원 박철우 영입 https://www.nocutnews.co.kr/news/6630211?utm_source=naver&utm_medium=article&utm_campaign=20270102161405
 
 ## 최근 24시간 스포츠 소식
+- 교체로 나서 ‘12점’, 흥국생명 반격 이끈 ‘베테랑’의 힘…표승주 “... (sports.khan.co.kr) https://sports.khan.co.kr/article/202701022110003?pt=nv
+- 스페인 언론도 속았다! 선발 점쳤던 이강인 , 올해 첫 경기 '벤치 대기'.... (starnewskorea.com) https://www.starnewskorea.com/sports/2027/01/02/2027010219380547711
+- [오피셜] 새해 첫 경기는 벤치에서 시작한다… 아틀레티코 선발 라인업... (besteleven.com) https://www.besteleven.com/news/articleView.html?idxno=315443
+- [오피셜] "올해는 지난 시즌 같은 아쉬움 겪지 않도록"…부산아이파크,... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701995
+- [오피셜] 이강인 날벼락…새해 첫 경기부터 선발 제외, 시메오네는 라요... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103225
+- 승률 97.33%에 상금도 세계 1위… 안세영 , 그야말로 '역대급' (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12335959?influxDiv=NAVER
+- [오피셜] ‘세르지우호의 첫 영입’ 나왔다! 제주SK FC, 대표팀 출신 MF... (sports.khan.co.kr) https://sports.khan.co.kr/article/202701022058003?pt=nv
+- [ V리그 ] 표승주·김수지 '번쩍'…흥국생명, 기업은행에 역전승 '5위→4위... (swtvnews.com) https://swtvnews.com/news/newsview.php?ncode=1065612915534707
+- ' 이강인 새해 첫 골 미뤄질까?' 아틀레티코, 이강인 선발 제외...바예카... (osen.co.kr) http://www.osen.co.kr/article/G1112931546
+- '2027년엔 더 많은 골과 도움을!' 이강인 , 새해에는 우선 교체로, 아틀레... (footballist.co.kr) http://www.footballist.co.kr/news/articleView.html?idxno=218416
+- [오피셜] 새해부터 PL 초대형 소식...'기성용 전 스승' 명장 베니테스, ... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103224
+- [오피셜] '韓 에이스' 이강인 새해 첫 경기 선발 제외! 부상자 복귀→'주... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010220301685667
+- [공식발표] 부산아이파크, '2003년생 레프트백' 조동재 완전 영입…퀸타... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103223
+- [오피셜] 강원FC, '왼발 센터백' 김동욱 영입…"강원에서 불러주셔서 영... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701989
+- [AI상보] '5명 두 자릿수 득점' 흥국생명, IBK 상대 시즌 첫 승…4위 도약 (newspim.com) https://www.newspim.com/news/view/20270102000151
+- [오피셜] 강원FC, '희소성 높은 왼발 센터백' 김동욱 영입...수비진 경쟁... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103221
+- “람보르기니 한 대? 2만원이면 되지”…백화점으로 들어온 미니 슈퍼카 (mk.co.kr) https://www.mk.co.kr/article/12248055
+- '엄지성 대체 몸값이 얼마야?' 현지 취재진도 궁금하다! 스완지 감독은... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701993
 - ‘韓 축구 캡틴’ 손흥민의 7번→새 주인은 김민수 or 엄지성?···“두... (sports.khan.co.kr) https://sports.khan.co.kr/article/202701022008003?pt=nv
 - [오피셜] 강원FC, 부산서 성장 가능성 입증한 '23세 미드필더' 손휘 영입 (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103219
 - "외국인 선수에게 의지하는 부분 있었다" 5명이 70점 합작! 흥국생명 변... (starnewskorea.com) https://www.starnewskorea.com/sports/2027/01/02/2027010214501743240
@@ -56,21 +74,3 @@
 - 강점은 왕성한 활동량… 전북, 왼쪽 풀백 박철우 영입 (sportsworldi.com) https://www.sportsworldi.com/newsView/20270102506117
 - 연봉 39억인데 공격포인트 ‘0’… 산체스, 미국 떠나 칠레 복귀 임박 (sportsworldi.com) https://www.sportsworldi.com/newsView/20270102506105
 - 고려대 국제동계대학, 역대 최대 2500여명 참가 (naeil.com) https://www.naeil.com/news/read/614325?ref=naver
-- '아깝다' 꼴찌팀 대반란 실패, 삼각편대 51점 대폭발에도 지다니…"한국... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010216491763023
-- 정승원, 계약해지 합의 뒤에도 남은 K리그 1 전 경기 선발…서울과 결별... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188469
-- 엄지성, 새해 첫 경기서도 '원더골'…5경기 연속 공격포인트 (tvchosun.com) https://news.tvchosun.com/site/data/html_dir/2027/01/02/2027010290127.html
-- 이제 선수도 이적료 받는다... FIFA 개정 규정 발효→선수협 "국내 제도... (starnewskorea.com) https://www.starnewskorea.com/sports/2027/01/02/2027010219182067952
-- 손흥민이 부친 잃은 슬픔까지 함께 나눴는데…토트넘 '40년 헌신' 베테랑... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103217
-- '방강호 19점' 선두 한국전력, 5연승 질주 (sbs.co.kr) https://news.sbs.co.kr/news/endPage.do?news_id=N1008920467&plink=ORI&cooper=NAVER
-- [단독] 해외 이적 대신 차두리 감독 품으로...울산서 활약한 트로야크,... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701990
-- 선두 굳히기 나선 한국전력, 시즌 두 번째 5연승…흥국생명은 4위 도약 (dailian.co.kr) https://www.dailian.co.kr/news/view/1734927/?sc=Naver
-- 미쳤다! 엄지성(24) 꿈의 EPL 입성 머지않았나…새해 첫 경기부터 골 폭... (spotvnews.co.kr) https://www.spotvnews.co.kr/news/articleView.html?idxno=1028211
-- '사실상' 오피셜! 中 최고 유망주, 미트윌란 임대 이적 위해 덴마크행…... (interfootball.co.kr) https://www.interfootball.co.kr/news/articleView.html?idxno=701988
-- "오드리 박, 적응 시간 아직 더 필요하다" 역전패 IBK기업은행, 마나베 ... (mydaily.co.kr) https://www.mydaily.co.kr/page/view/2027010219085226658
-- ‘5명이 두 자릿수 득점’ 요시하라 흥국생명 감독 “분배가 잘 됐다” (sports.khan.co.kr) https://sports.khan.co.kr/article/202701021905003?pt=nv
-- 5명 두 자릿수 득점… 요시하라 흥국생명 감독 "득점 분배 잘돼" (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=900618
-- "시간이 오래 걸릴 수밖에 없다" 빅토리아 31점에도 역전패, 日 명장이 ... (starnewskorea.com) https://www.starnewskorea.com/sports/2027/01/02/2027010214501226425
-- ‘접전 끝 석패’ KT 문경은 감독 “제공권 열세가 패인” (basketkorea.com) https://basketkorea.com/news/newsview.php?ncode=1065606931741683
-- '이주영 종료 2.9초 전 결승 플로터' 한국가스공사, KT 84-82 제압…4연승... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856925
-- 한국 축구에 닥친 악재…'안면 가격' 백승호 "몇 주 결장한다" 감독도 '... (fourfourtwo.co.kr) https://www.fourfourtwo.co.kr/news/articleView.html?idxno=103216
-- '자스티스 21득점' 흥국생명, IBK 꺾고 4위 도약…뜨거워지는 중위권 경... (isplus.com) https://isplus.com/article/view/isp202701020040

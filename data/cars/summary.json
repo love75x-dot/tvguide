@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T20:10:47.607378+09:00",
+ "updated": "2027-01-02T21:08:38.483724+09:00",
  "hot": [
   {
    "name": "모델 Y",
@@ -51,7 +51,7 @@
    "name": "셀토스",
    "count": 2,
    "prev": 1,
-   "rise": 6,
+   "rise": null,
    "moto": false,
    "why": []
   },
@@ -59,7 +59,7 @@
    "name": "GV80",
    "count": 1,
    "prev": 0,
-   "rise": -1,
+   "rise": null,
    "moto": false,
    "why": [
     "출시"
@@ -69,7 +69,7 @@
    "name": "팰리세이드",
    "count": 1,
    "prev": 0,
-   "rise": 0,
+   "rise": null,
    "moto": false,
    "why": [
     "리콜"
@@ -79,7 +79,7 @@
    "name": "싼타페",
    "count": 1,
    "prev": 4,
-   "rise": -16,
+   "rise": null,
    "moto": false,
    "why": []
   },
@@ -87,7 +87,7 @@
    "name": "스타리아",
    "count": 1,
    "prev": 1,
-   "rise": 3,
+   "rise": null,
    "moto": false,
    "why": []
   }

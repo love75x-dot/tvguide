@@ -1,5 +1,5 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-02 21:08 (한국 시간)
+갱신: 2027-01-02 22:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 19건) · 많이 다룬 방향: 부작용
 - **독감** (질환·증상, 기사 16건) · 많이 다룬 방향: 효능
@@ -18,6 +18,8 @@
 - **관절염** (질환·증상, 기사 2건)
 
 ## 최근 24시간 건강 소식
+- 몸에 좋다고 매일 먹었는데… 약사가 “간 망가진다” 경고한 ‘이 영양... (kormedi.com) https://kormedi.com/?p=2935261
+- 버려지는 수산물로 건강기능식품 ·화장품 원료 개발 (kbs.co.kr) https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754568&ref=A
 - ‘48kg’ 김고은, 물구나무에 두 다리 엑스자로 척⋯‘이것’ 체중 관리... (kormedi.com) https://kormedi.com/?p=2935056
 - 안산소방 "한파 속 난방기기 화재·한랭 질환 예방 당부" (ajunews.com) https://www.ajunews.com/view/20270102205619684
 - 영양제·진통제 무분별 복용 요주의 [헬스] (mk.co.kr) https://www.mk.co.kr/article/12242494
@@ -46,5 +48,3 @@
 - 서아프리카 식물 유래 단백질은 어떻게 단맛 낼까…원리 밝혀져 (segye.com) https://www.segye.com/newsView/20270102505433?OutUrl=naver
 - 어르신 치아 건강, 동네 치과가 챙긴다 (bulkyo21.com) http://www.bulkyo21.com/news/articleView.html?idxno=66108
 - “장 염증 줄여준다” 과일·채소를 더 먹어야 할 이유 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/29/2026122902803.html
-- FDA 혁신치료제 지정에도 매각 검토…마이크로바이옴 선도 기업의 속사... (g-enews.com) https://www.g-enews.com/view.php?ud=202701011626234757fda4f5ab74_1
-- [Med. report] 50세 이상 10명 중 6명 골감소·골다공증…새해 뼈 건강 점... (thefirstmedia.net) http://www.thefirstmedia.net/news/articleView.html?idxno=217796

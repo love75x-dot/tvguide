@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T21:08:38.483724+09:00",
+ "updated": "2027-01-02T22:08:40.885567+09:00",
  "topics": [
   {
    "name": "난방",
@@ -120,9 +120,49 @@
    ]
   },
   {
+   "name": "동파",
+   "kind": "계절 살림",
+   "count": 8,
+   "angles": [
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "전주시, 수도계량기 동파 대비 24시간 비상 대응",
+     "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754571&ref=A",
+     "t": "2027-01-02T21:34:00+09:00",
+     "by": "kbs.co.kr"
+    },
+    {
+     "title": "전북 최대 19.4㎝ 폭설…계량기 동파 , 지붕 낙하·정전까지",
+     "link": "https://view.asiae.co.kr/article/2027010210524130297",
+     "t": "2027-01-02T10:52:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "33초간 종이컵 '졸졸'…한파에 수도 동파 막으려면",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918991&plink=ORI&cooper=NAVER",
+     "t": "2027-01-01T07:23:00+09:00",
+     "by": "sbs.co.kr"
+    },
+    {
+     "title": "33초 종이컵에 '졸졸'…한파에 수도 동파 막으려면",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918991&plink=ORI&cooper=NAVER",
+     "t": "2027-01-01T07:23:00+09:00",
+     "by": "sbs.co.kr"
+    },
+    {
+     "title": "부천시, 내년 2월까지 수도계량기 동파 대응체계 가동",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798211",
+     "t": "2026-12-31T20:38:00+09:00",
+     "by": "gukjenews.com"
+    }
+   ]
+  },
+  {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 9,
+   "count": 6,
    "angles": [
     "절약",
     "주의"
@@ -157,46 +197,6 @@
      "link": "https://news.jtbc.co.kr/article/NB12335651?influxDiv=NAVER",
      "t": "2026-12-31T10:28:00+09:00",
      "by": "jtbc.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "동파",
-   "kind": "계절 살림",
-   "count": 7,
-   "angles": [
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "전북 최대 19.4㎝ 폭설…계량기 동파 , 지붕 낙하·정전까지",
-     "link": "https://view.asiae.co.kr/article/2027010210524130297",
-     "t": "2027-01-02T10:52:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "33초간 종이컵 '졸졸'…한파에 수도 동파 막으려면",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918991&plink=ORI&cooper=NAVER",
-     "t": "2027-01-01T07:23:00+09:00",
-     "by": "sbs.co.kr"
-    },
-    {
-     "title": "33초 종이컵에 '졸졸'…한파에 수도 동파 막으려면",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918991&plink=ORI&cooper=NAVER",
-     "t": "2027-01-01T07:23:00+09:00",
-     "by": "sbs.co.kr"
-    },
-    {
-     "title": "부천시, 내년 2월까지 수도계량기 동파 대응체계 가동",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798211",
-     "t": "2026-12-31T20:38:00+09:00",
-     "by": "gukjenews.com"
-    },
-    {
-     "title": "밤새 수도꼭지 얼마나 틀어놔야 할까…우리집 동파 예 방법",
-     "link": "https://www.nongmin.com/article/20261231500323",
-     "t": "2026-12-31T19:00:00+09:00",
-     "by": "nongmin.com"
     }
    ]
   },
@@ -429,20 +429,6 @@
      "title": "낡은 수세미 버리지 말고 가운데를 잘라 보세요... 살림 고수들도 박수...",
      "link": "https://www.wikitree.co.kr/articles/1188077",
      "t": "2027-01-02T16:36:00+09:00",
-     "by": "wikitree.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "신발장",
-   "kind": "정리·수납",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "택배 상자를 '이렇게' 접어 신발장에 두면...살림 요령이 있었네요",
-     "link": "https://www.wikitree.co.kr/articles/1184465",
-     "t": "2026-12-30T21:10:00+09:00",
      "by": "wikitree.co.kr"
     }
    ]

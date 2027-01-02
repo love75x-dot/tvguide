@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2027-01-02 21:08 (한국 시간)
+갱신: 2027-01-02 22:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **인상** (언론사 55곳)
    - 테슬라, 해바뀌자 모델Y· 모델3 최대 170만원 인상 https://www.munhwa.com/article/11642776?ref=naver
@@ -41,14 +41,14 @@
 - GV80: out 2027-01-02 — [ 출시 그후] 제네시스 GV80 하이브리드, 695만원 더 낼 가치 있을까
 
 ## 지금 IT 이슈
-1. **해킹** (언론사 53곳)
+1. **개인정보 유출** (언론사 28곳)
+   - 고려대 교직원 개인정보 유출 ...주민번호에 연락처도 https://www.ytn.co.kr/_ln/0103_202701022154134533
+   - 고려대 해킹 에 교직원 개인정보 유출 …주민번호·계좌번호도 https://www.newsis.com/view/NISX20270102_0003932812
+   - 시흥산업진흥원 이메일 해킹 …직원·업무 관계자 개인정보 유출 https://www.gokorea.kr/news/articleView.html?idxno=891287
+2. **해킹** (언론사 52곳)
    - 연세대·경희대 이어 서울대까지…대학가 해킹 비상 https://www.segye.com/newsView/20270101505696?OutUrl=naver
    - 고려대 해킹 에 교직원 개인정보 유출 …주민번호·계좌번호도 https://www.newsis.com/view/NISX20270102_0003932812
    - 97년생 ‘서울대 1등 해커’의 승부수…“수천 번 모의 해킹 으로 취약점... https://www.mk.co.kr/article/12246874
-2. **개인정보** (언론사 37곳)
-   - 고려대 해킹 에 교직원 개인정보 유출 …주민번호·계좌번호도 https://www.newsis.com/view/NISX20270102_0003932812
-   - 시흥산업진흥원 이메일 해킹 …직원·업무 관계자 개인정보 유출 https://www.gokorea.kr/news/articleView.html?idxno=891287
-   - 시흥산업진흥원, 직원 등 개인정보 유출 …그룹웨어 메일 해킹 https://www.newsis.com/view/NISX20270102_0003932730
 3. **반도체** (언론사 28곳)
    - '대중국 반도체 수출통제법' 서명도 거부도 안 한 트럼프의 계산은 https://www.sisajournal.com/news/articleView.html?idxno=399243
    - [케이스스터디] “6,153시간 걸리던 반도체 설계, 398시간에 끝냈다”…... https://www.hellot.net/news/article.html?no=117516
@@ -67,6 +67,7 @@
    - 현대오토에버, 그룹 보안 ·AI 데이터센터까지…2027년 기업가치 달라진... https://www.pinpointnews.co.kr/news/articleView.html?idxno=519962
 
 ## 최근 자동차·오토바이 소식
+- 부산서 오토바이 연석 충돌…탑승한 10대 남녀 숨져 (munhwa.com) https://www.munhwa.com/article/11642803?ref=naver
 - 골드만삭스가 뽑은 2027년 유망 대형주 보니 (mk.co.kr) https://www.mk.co.kr/article/12246983
 - 새해도 갈 길 먼 정의선⋯ 판매·이익 회복도 미래사업도 '불투명' (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=603320
 - [패트롤] 고양시-김포시-남양주시-양주시-파주시 (ekn.kr) https://www.ekn.kr/web/view.php?key=20270102025340547
@@ -86,9 +87,12 @@
 - 작년 반덤핑 조사 신청 15건 사상 최다…13건이 중국 대상 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=247779
 - 30년 전 이미 한 번 충전으로 500㎞ 달리는 전기차 가 있었다?…GM은 왜 E... (weekly.khan.co.kr) https://weekly.khan.co.kr/article/202701021632001
 - 日 하코네 역전 마라톤 지원 차량 모두 전기차로⋯ 토요타, 렉서스 TZ 투... (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=603318
-- 현대오토에버, 그룹 보안·AI 데이터센터까지…2027년 기업가치 달라진... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519962
 
 ## 최근 IT 소식
+- Alby 클라우드 지갑 뚫려 약 2억 원 추적…자체 설치 허브도 “일단 꺼 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188488
+- 김학균 벤처캐피탈협회 회장 "코스닥 스케일업·역외펀드 활성화 필요"... (fntimes.com) https://www.fntimes.com/html/view.php?ud=2027010221570777288a55064dd1_18
+- 고려대 교직원 개인정보 유출 ...주민번호에 연락처도 (ytn.co.kr) https://www.ytn.co.kr/_ln/0103_202701022154134533
+- 골드만삭스, 메모리 가격 올해 10~15% 추가 상승 전망…2028년 공급 확대... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856946
 - 사토시, 엔비디아 GPU 5장으로 초기 채굴했다…암호학자가 시간 오류 4건... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188482
 - 앤트로픽, 클로드 채팅 제목을 2년 넘게 Sift에 보냈다…프롬프트 원문... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188481
 - [AI, 전남광주에 묻다] AI가 바꾸는 지방의회…의정활동도 디지털 대전... (kwangju.co.kr) http://www.kwangju.co.kr/article.php?aid=1798891200806827277
@@ -105,7 +109,3 @@
 - 시흥산업진흥원 이메일 해킹 …직원·업무 관계자 개인정보 유출 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=891287
 - 미국은 군사 대응, 프랑스는 차단…AI 해킹 대응, 우리 정부는 (jtbc.co.kr) https://news.jtbc.co.kr/article/NB12335973?influxDiv=NAVER
 - 숭실대, 자동차 디지털키 보안 취약점 분석 (naeil.com) https://www.naeil.com/news/read/614341?ref=naver
-- [2027 신년사] 김성수 SK브로드밴드 사장 "창립 30주년 저력 위에 새로운... (biztribune.co.kr) http://www.biztribune.co.kr/news/articleView.html?idxno=365457
-- 삼성전자, 부문간 성과급 갈등 폭발⋯DX노조, 연초부터 강경 투쟁 (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=603317
-- 1인 개발사 온웰드 '황금항로' 이용자 피드백 담은 1.1.0 대규모 업데이... (gamefocus.co.kr) https://gamefocus.co.kr/detail.php?number=181656
-- 귀여운 동물들과, 대전 카드 게임 '케모후다' 2월 출시 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver&gid=1786805

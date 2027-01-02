@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02T11:08:34.466711+09:00",
+ "updated": "2027-01-02T12:10:56.338185+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 32,
+   "count": 30,
    "angles": [
     "주의",
     "방법",
@@ -276,73 +276,6 @@
    ]
   },
   {
-   "name": "절약",
-   "kind": "생활비·절약",
-   "count": 4,
-   "angles": [
-    "절약",
-    "방법"
-   ],
-   "items": [
-    {
-     "title": "정읍사랑상품권, 70만원 구매 시 9만8000원 절약 혜택",
-     "link": "https://view.asiae.co.kr/article/2026123113124607049",
-     "t": "2026-12-31T13:20:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "겨울철 난방 비 절약 방법 총정리...보일러 적정온도부터 외출모드까지",
-     "link": "https://www.christiantoday.co.kr/news/379659",
-     "t": "2026-12-30T15:40:00+09:00",
-     "by": "christiantoday.co.kr"
-    },
-    {
-     "title": "한전, 전남지역 에너지 절약 우수학교 8곳 선정 총 650만 원 상금 수여",
-     "link": "https://www.pressian.com/pages/articles/2026123013031658391?utm_source=naver&utm_medium=search",
-     "t": "2026-12-30T13:49:00+09:00",
-     "by": "pressian.com"
-    },
-    {
-     "title": "한전, 미래세대 에너지 절약 습관 형성 지원",
-     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=670930",
-     "t": "2026-12-30T11:44:00+09:00",
-     "by": "kfenews.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "페인트",
-   "kind": "인테리어·가구",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "KCC, 은평천사원 아동 생활공간 개선 지원…페인트·도구세트 제공",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6946136",
-     "t": "2026-12-30T15:50:00+09:00",
-     "by": "sports.hankooki.com"
-    },
-    {
-     "title": "KCC, 오늘의집과 손잡고 아동복지시설 새단장… 친환경 페인트 지원",
-     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46917",
-     "t": "2026-12-30T14:34:00+09:00",
-     "by": "s-journal.co.kr"
-    },
-    {
-     "title": "KCC, 친환경 페인트로 아이들에게 쾌적한 생활공간 선물",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309536",
-     "t": "2026-12-30T13:36:00+09:00",
-     "by": "financialpost.co.kr"
-    },
-    {
-     "title": "KCC, 은평천사원에 페인트 지원…아이들 생활공간 새 단장",
-     "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63940",
-     "t": "2026-12-30T11:32:00+09:00",
-     "by": "the-pr.co.kr"
-    }
-   ]
-  },
-  {
    "name": "난방비",
    "kind": "생활비·절약",
    "count": 3,
@@ -365,6 +298,61 @@
      "link": "https://www.fntimes.com/html/view.php?ud=202612311023345961048b718333_18",
      "t": "2026-12-31T10:28:00+09:00",
      "by": "fntimes.com"
+    }
+   ]
+  },
+  {
+   "name": "절약",
+   "kind": "생활비·절약",
+   "count": 3,
+   "angles": [
+    "절약",
+    "방법"
+   ],
+   "items": [
+    {
+     "title": "정읍사랑상품권, 70만원 구매 시 9만8000원 절약 혜택",
+     "link": "https://view.asiae.co.kr/article/2026123113124607049",
+     "t": "2026-12-31T13:20:00+09:00",
+     "by": "view.asiae.co.kr"
+    },
+    {
+     "title": "겨울철 난방 비 절약 방법 총정리...보일러 적정온도부터 외출모드까지",
+     "link": "https://www.christiantoday.co.kr/news/379659",
+     "t": "2026-12-30T15:40:00+09:00",
+     "by": "christiantoday.co.kr"
+    },
+    {
+     "title": "한전, 전남지역 에너지 절약 우수학교 8곳 선정 총 650만 원 상금 수여",
+     "link": "https://www.pressian.com/pages/articles/2026123013031658391?utm_source=naver&utm_medium=search",
+     "t": "2026-12-30T13:49:00+09:00",
+     "by": "pressian.com"
+    }
+   ]
+  },
+  {
+   "name": "페인트",
+   "kind": "인테리어·가구",
+   "count": 3,
+   "angles": [],
+   "items": [
+    {
+     "title": "KCC, 은평천사원 아동 생활공간 개선 지원…페인트·도구세트 제공",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6946136",
+     "t": "2026-12-30T15:50:00+09:00",
+     "by": "sports.hankooki.com"
+    },
+    {
+     "title": "KCC, 오늘의집과 손잡고 아동복지시설 새단장… 친환경 페인트 지원",
+     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46917",
+     "t": "2026-12-30T14:34:00+09:00",
+     "by": "s-journal.co.kr"
+    },
+    {
+     "title": "KCC, 친환경 페인트로 아이들에게 쾌적한 생활공간 선물",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=309536",
+     "t": "2026-12-30T13:36:00+09:00",
+     "by": "financialpost.co.kr"
     }
    ]
   },
@@ -568,20 +556,6 @@
      "link": "http://www.engjournal.co.kr/news/articleView.html?idxno=4122",
      "t": "2026-12-31T09:30:00+09:00",
      "by": "engjournal.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "제습기",
-   "kind": "계절 살림",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "겨울만 되면 창문에 물이 줄줄… 제습기 사기 전에 바꿔야 할 건 따로 있...",
-     "link": "https://www.wikitree.co.kr/articles/1187546",
-     "t": "2026-12-30T11:10:00+09:00",
-     "by": "wikitree.co.kr"
     }
    ]
   },

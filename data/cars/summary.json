@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-02T11:08:34.466711+09:00",
+ "updated": "2027-01-02T12:10:56.338185+09:00",
  "hot": [
   {
    "name": "모델 Y",
    "count": 29,
    "prev": 0,
-   "rise": -33,
+   "rise": 8,
    "moto": false,
    "why": [
     "판매 1위"
@@ -13,25 +13,27 @@
   },
   {
    "name": "모델 3",
-   "count": 24,
+   "count": 25,
    "prev": 0,
-   "rise": -38,
+   "rise": 5,
    "moto": false,
    "why": []
   },
   {
    "name": "필랑트",
-   "count": 7,
+   "count": 8,
    "prev": 8,
-   "rise": -28,
+   "rise": 9,
    "moto": false,
-   "why": []
+   "why": [
+    "가격 인하"
+   ]
   },
   {
    "name": "그랜저",
    "count": 7,
    "prev": 0,
-   "rise": -32,
+   "rise": 1,
    "moto": false,
    "why": [
     "중고차 시세",

@@ -1,23 +1,33 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-02 11:08 (한국 시간)
+갱신: 2027-01-02 12:10 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
-- **혈당** (질환·증상, 기사 27건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
-- **독감** (질환·증상, 기사 18건) · 많이 다룬 방향: 효능, 부작용
+- **혈당** (질환·증상, 기사 25건) · 많이 다룬 방향: 부작용, 먹는 법, 에 좋은
+- **독감** (질환·증상, 기사 16건) · 많이 다룬 방향: 효능
 - **수면** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법
 - **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법
-- **콜레스테롤** (질환·증상, 기사 12건) · 많이 다룬 방향: 먹는 법, 부작용
+- **콜레스테롤** (질환·증상, 기사 11건) · 많이 다룬 방향: 먹는 법, 부작용
 - **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능
 - **당뇨** (질환·증상, 기사 8건) · 많이 다룬 방향: 먹는 법, 부작용
 - **고혈압** (질환·증상, 기사 7건) · 많이 다룬 방향: 먹는 법, 부작용
 - **대장암** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용
-- **혈압** (질환·증상, 기사 6건) · 많이 다룬 방향: 먹는 법
-- **유산균** (영양제, 기사 5건)
 - **치매** (질환·증상, 기사 5건) · 많이 다룬 방향: 에 좋은, 부작용, 먹는 법
+- **혈압** (질환·증상, 기사 5건) · 많이 다룬 방향: 먹는 법
 - **유방암** (질환·증상, 기사 4건) · 많이 다룬 방향: 효능
+- **유산균** (영양제, 기사 4건)
+- **견과류** (식품·제철, 기사 3건) · 많이 다룬 방향: 에 좋은
 - **우울증** (질환·증상, 기사 3건) · 많이 다룬 방향: 효능
-- **홍삼** (영양제, 기사 3건)
 
 ## 최근 24시간 건강 소식
+- 세븐일렉 '헬스앤유' 해킹…건강 측정 기록부터 AI 상담·탈퇴 회원 정보... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210665
+- 개그맨 유세윤 대장서 발견된 '암 씨앗', 놓쳤다면…[한 장으로 보는 건... (mt.co.kr) https://www.mt.co.kr/thebio/2027/01/02/2027010209594097267
+- “견과류, 종류에 따라 영양은 천차만별”…가장 몸에 좋은 견과류 1위... (kormedi.com) https://kormedi.com/?p=2934226
+- 미워할 수 없는 사람들, 인간관계가 노화에 미치는 영향 (bbc.com) https://www.bbc.com/korean/articles/cmkgg41ye469o?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D
+- 화장실 가기 힘들 때, 연구로 증명된 '변비 완화 식품' 3가지 먹어보자 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101567.html
+- 양치도 안 하고 물부터 마시면 큰일 난다?…밤새 쌓인 입속 세균, 정말... (sedaily.com) https://www.sedaily.com/article/20133494?ref=naver
+- [신년사]강청희 건보공단 이사장, 새 50년 '건강복지 5050' 제시 (getnews.co.kr) https://www.getnews.co.kr/news/articleView.html?idxno=892698
+- 1인 가구 여부보다 ‘혼밥’ 여부가 당뇨병과 더 밀접한 연관성 (segye.com) https://www.segye.com/newsView/20270102503549?OutUrl=naver
+- 건강보험 도입 50주년 맞은 건보공단, 재정 지속가능성·AI 기반 건강복... (lawissue.co.kr) https://www.lawissue.co.kr/view.php?ud=202701021110075608204ead0791_12
+- 생애 첫 1000일 설탕 제한…성인기 콩팥건강과도 연관 (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103286
 - “은행 달력은 재물운, 병원 달력은 건강운” (sportsworldi.com) https://www.sportsworldi.com/newsView/20270102503338
 - 뇌 노화 늦추려면 식단부터 바꿔라…치매 예방에 도움 되는 5가지 두뇌... (kormedi.com) https://kormedi.com/?p=2935119
 - 레미마졸람 활용 위루술 65명 모두 성공…양산부산대병원 연구 (medipana.com) https://www.medipana.com/news/articleView.html?idxno=425675
@@ -36,15 +46,5 @@
 - 중성지방 높다면 기름진 음식뿐 아니라 탄수화물·당류도 줄여야 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01203766648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - 혼자 사는 것보다 혼자 먹는 게 문제?…혼밥과 당뇨병의 뜻밖의 연관성 (kizmom.com) https://www.kizmom.com/news/articleView.html?idxno=115041
 - 근육 읽고 AI가 코칭…차세대 운동복 나온다 (zdnet.co.kr) https://zdnet.co.kr/view/?no=20270101174241
+- "빨간 홍합만 골라 먹었는데"…알고 보니 전부 암컷?[씨뷰어] (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01200486648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
 - “라면에 넣는다” 백진희, 혈관에 좋은 ‘알싸한 채소’ 먹던데? (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801733.html
-- 공복 혈당 정상이라고 안심했다간…‘당뇨병 전단계’일 수도 [e건강~쏙... (etoday.co.kr) https://www.etoday.co.kr/news/view/2667395
-- "위암도 백신으로 예방 ?"… 헬리코박터균 부착 막는 항체 주목 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72066
-- 무릎이 시큰…나이 탓 아닌 퇴행성 관절염 신호[톡톡 30초 건강학] (khan.co.kr) https://www.khan.co.kr/article/202701020900005
-- [최성원의 광동제약①] 이익 26%·연구비 28% 줄 때 회장 보수는 48% 늘었... (thetracker.co.kr) https://thetracker.co.kr/View.aspx?No=4382123
-- 오늘의뉴스 - 미국·이스라엘 이란 공격 재개 보도에서 농식품 바우처 ... (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16316316
-- 뇌경색·뇌출혈 치료 달라…뇌졸중은 증상 발생 시각 확인이 중요 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01180806648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- 비만치료제 시장 커진다…한미약품·삼성바이오로직스 매수 포인트는? (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519897
-- “혈당 잡고 근육 지킨다”…아침에 ‘이 반찬’ 먹었더니 포만감까지... (kormedi.com) https://kormedi.com/?p=2933926
-- “집밥 먹는데도 살찐다” 이선민이 저지른 ‘치명적인 실수’ (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801880.html
-- 몸에도 지구에도 좋은 최고 단백질은 '두부' (dongascience.com) https://www.dongascience.com/news/view/81696
-- 미수(米壽)의 새해 소망…나누고 건강하게, 배움을 멈추지 않는 삶 (kor.theasian.asia) http://kor.theasian.asia/archives/428660

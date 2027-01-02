@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T16:08:47.557274+09:00",
+ "updated": "2027-01-02T17:08:37.970383+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -44,7 +44,7 @@
   {
    "name": "독감",
    "kind": "질환·증상",
-   "count": 16,
+   "count": 15,
    "angles": [
     "효능"
    ],
@@ -130,6 +130,12 @@
    ],
    "items": [
     {
+     "title": "서아프리카 식물 유래 단백질은 어떻게 단맛 낼까…원리 밝혀져",
+     "link": "https://www.segye.com/newsView/20270102505433?OutUrl=naver",
+     "t": "2027-01-02T16:56:00+09:00",
+     "by": "segye.com"
+    },
+    {
      "title": "'좋은 콜레스테롤' HDL, 단백질 유연성이 콜레스테롤 제거 능력 좌우할...",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634650",
      "t": "2027-01-02T12:54:00+09:00",
@@ -152,53 +158,46 @@
      "link": "https://www.newsis.com/view/NISX20261231_0003930904",
      "t": "2027-01-01T18:00:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "단백질 높은 견과류 7가지... \"땅콩 대신 뭘 먹을까?\"",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71994",
-     "t": "2027-01-01T07:00:00+09:00",
-     "by": "hidoc.co.kr"
     }
    ]
   },
   {
-   "name": "당뇨",
+   "name": "대장암",
    "kind": "질환·증상",
    "count": 9,
    "angles": [
-    "부작용",
-    "먹는 법"
+    "부작용"
    ],
    "items": [
     {
-     "title": "당뇨 전 단계, 모두 당뇨병 되는 것 아니지만… '이런 경우'라면 주의",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101629.html",
-     "t": "2027-01-02T13:01:00+09:00",
+     "title": "젊은 대장암 환자에게 더 흔했다… 그냥 넘기면 안 될 3가지 증상",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101580.html",
+     "t": "2027-01-02T17:01:00+09:00",
      "by": "health.chosun.com"
     },
     {
-     "title": "동네의원서 혈압·당뇨 관리 시 연 최대 8만 원…한의원도 어르신 건강관...",
-     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979312",
-     "t": "2027-01-01T09:10:00+09:00",
-     "by": "medicalworldnews.co.kr"
+     "title": "유세윤도 제거한 대장암 '씨앗'…작아도 안심 못 하는 이유[한 장으로 ...",
+     "link": "https://www.mt.co.kr/thebio/2027/01/02/2027010209594097267",
+     "t": "2027-01-02T12:10:00+09:00",
+     "by": "mt.co.kr"
     },
     {
-     "title": "심뇌혈관·당뇨 사망 줄었는데 알츠하이머 사망은 증가··· 인지건강 관...",
-     "link": "https://www.khan.co.kr/article/202612312115001",
-     "t": "2026-12-31T21:15:00+09:00",
+     "title": "전이성 대장암 신약에 건보 적용…‘약값 걱정’ 2000명, 한시름 놨다",
+     "link": "https://www.khan.co.kr/article/202612312015015",
+     "t": "2026-12-31T20:15:00+09:00",
      "by": "khan.co.kr"
     },
     {
-     "title": "\"당뇨 없어도 혈당 관리해야\"…내분비내과 교수가 꼽은 3주 생활 습관",
-     "link": "https://www.newsis.com/view/NISX20261230_0003928907",
-     "t": "2026-12-31T01:00:00+09:00",
-     "by": "newsis.com"
+     "title": "“암 최악 조합 매일 먹었다”…그 한의사가 놓친 대장암 신호",
+     "link": "https://www.joongang.co.kr/article/25492479",
+     "t": "2026-12-31T16:06:00+09:00",
+     "by": "joongang.co.kr"
     },
     {
-     "title": "같은 지중해식 식단인데 당뇨 발병률 31% 차이…무엇이 달랐나",
-     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61074",
-     "t": "2026-12-30T23:06:00+09:00",
-     "by": "weekly.chosun.com"
+     "title": "새해부터 전이성 대장암 3차 치료제도 건보 적용···희귀질환 77개 본...",
+     "link": "https://www.khan.co.kr/article/202612311556001",
+     "t": "2026-12-31T15:56:00+09:00",
+     "by": "khan.co.kr"
     }
    ]
   },
@@ -243,83 +242,43 @@
    ]
   },
   {
-   "name": "대장암",
+   "name": "당뇨",
    "kind": "질환·증상",
    "count": 8,
    "angles": [
-    "부작용"
+    "부작용",
+    "먹는 법"
    ],
    "items": [
     {
-     "title": "유세윤도 제거한 대장암 '씨앗'…작아도 안심 못 하는 이유[한 장으로 ...",
-     "link": "https://www.mt.co.kr/thebio/2027/01/02/2027010209594097267",
-     "t": "2027-01-02T12:10:00+09:00",
-     "by": "mt.co.kr"
+     "title": "당뇨 전 단계, 모두 당뇨병 되는 것 아니지만… '이런 경우'라면 주의",
+     "link": "https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101629.html",
+     "t": "2027-01-02T13:01:00+09:00",
+     "by": "health.chosun.com"
     },
     {
-     "title": "전이성 대장암 신약에 건보 적용…‘약값 걱정’ 2000명, 한시름 놨다",
-     "link": "https://www.khan.co.kr/article/202612312015015",
-     "t": "2026-12-31T20:15:00+09:00",
+     "title": "동네의원서 혈압·당뇨 관리 시 연 최대 8만 원…한의원도 어르신 건강관...",
+     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979312",
+     "t": "2027-01-01T09:10:00+09:00",
+     "by": "medicalworldnews.co.kr"
+    },
+    {
+     "title": "심뇌혈관·당뇨 사망 줄었는데 알츠하이머 사망은 증가··· 인지건강 관...",
+     "link": "https://www.khan.co.kr/article/202612312115001",
+     "t": "2026-12-31T21:15:00+09:00",
      "by": "khan.co.kr"
     },
     {
-     "title": "“암 최악 조합 매일 먹었다”…그 한의사가 놓친 대장암 신호",
-     "link": "https://www.joongang.co.kr/article/25492479",
-     "t": "2026-12-31T16:06:00+09:00",
-     "by": "joongang.co.kr"
+     "title": "\"당뇨 없어도 혈당 관리해야\"…내분비내과 교수가 꼽은 3주 생활 습관",
+     "link": "https://www.newsis.com/view/NISX20261230_0003928907",
+     "t": "2026-12-31T01:00:00+09:00",
+     "by": "newsis.com"
     },
     {
-     "title": "새해부터 전이성 대장암 3차 치료제도 건보 적용···희귀질환 77개 본...",
-     "link": "https://www.khan.co.kr/article/202612311556001",
-     "t": "2026-12-31T15:56:00+09:00",
-     "by": "khan.co.kr"
-    },
-    {
-     "title": "“비싼 약값에 치료 포기했는데”···새해부터 전이성 대장암 3차 치료...",
-     "link": "https://www.khan.co.kr/article/202612311556001",
-     "t": "2026-12-31T15:56:00+09:00",
-     "by": "khan.co.kr"
-    }
-   ]
-  },
-  {
-   "name": "고혈압",
-   "kind": "질환·증상",
-   "count": 6,
-   "angles": [
-    "먹는 법",
-    "부작용"
-   ],
-   "items": [
-    {
-     "title": "“왜 내가? 평생 술-담배 멀리했는데”…중년 여성의 고혈압, 남성보다...",
-     "link": "https://kormedi.com/?p=2934340",
-     "t": "2026-12-31T14:02:00+09:00",
-     "by": "kormedi.com"
-    },
-    {
-     "title": "\"혈압 재려 팔 조일 필요 없다?\"... 스마트워치로 고혈압 환자 찾아낸다",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72183",
-     "t": "2026-12-31T13:02:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
-     "link": "https://www.wikitree.co.kr/articles/1187811",
-     "t": "2026-12-30T19:36:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립",
-     "link": "https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "t": "2026-12-30T17:49:00+09:00",
-     "by": "edaily.co.kr"
-    },
-    {
-     "title": "내년부터 동네의원도 ‘10분 진료’…고혈압·당뇨 환자 ‘건강생활실천...",
-     "link": "https://www.joongang.co.kr/article/25492134",
-     "t": "2026-12-30T17:09:00+09:00",
-     "by": "joongang.co.kr"
+     "title": "같은 지중해식 식단인데 당뇨 발병률 31% 차이…무엇이 달랐나",
+     "link": "https://weekly.chosun.com/news/articleView.html?idxno=61074",
+     "t": "2026-12-30T23:06:00+09:00",
+     "by": "weekly.chosun.com"
     }
    ]
   },
@@ -366,6 +325,46 @@
    ]
   },
   {
+   "name": "고혈압",
+   "kind": "질환·증상",
+   "count": 5,
+   "angles": [
+    "먹는 법"
+   ],
+   "items": [
+    {
+     "title": "“왜 내가? 평생 술-담배 멀리했는데”…중년 여성의 고혈압, 남성보다...",
+     "link": "https://kormedi.com/?p=2934340",
+     "t": "2026-12-31T14:02:00+09:00",
+     "by": "kormedi.com"
+    },
+    {
+     "title": "\"혈압 재려 팔 조일 필요 없다?\"... 스마트워치로 고혈압 환자 찾아낸다",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72183",
+     "t": "2026-12-31T13:02:00+09:00",
+     "by": "hidoc.co.kr"
+    },
+    {
+     "title": "고혈압·당뇨 없던 中 25세, 하루 5~6시간 자다 요독증…의사는 수면 부...",
+     "link": "https://www.wikitree.co.kr/articles/1187811",
+     "t": "2026-12-30T19:36:00+09:00",
+     "by": "wikitree.co.kr"
+    },
+    {
+     "title": "고혈압·당뇨 환자, 걷고 혈압 재면 연 최대 8만원 적립",
+     "link": "https://www.edaily.co.kr/News/Read?newsId=04929846645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "t": "2026-12-30T17:49:00+09:00",
+     "by": "edaily.co.kr"
+    },
+    {
+     "title": "내년부터 동네의원도 ‘10분 진료’…고혈압·당뇨 환자 ‘건강생활실천...",
+     "link": "https://www.joongang.co.kr/article/25492134",
+     "t": "2026-12-30T17:09:00+09:00",
+     "by": "joongang.co.kr"
+    }
+   ]
+  },
+  {
    "name": "유방암",
    "kind": "질환·증상",
    "count": 4,
@@ -396,38 +395,6 @@
      "link": "https://www.news1.kr/bio/welfare-medical/6403623",
      "t": "2026-12-30T17:53:00+09:00",
      "by": "news1.kr"
-    }
-   ]
-  },
-  {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 4,
-   "angles": [],
-   "items": [
-    {
-     "title": "'좋은 콜레스테롤' HDL, 단백질 유연성이 콜레스테롤 제거 능력 좌우할...",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634650",
-     "t": "2027-01-02T12:54:00+09:00",
-     "by": "mdtoday.co.kr"
-    },
-    {
-     "title": "매일유업, 구내식당 '썬화이버 밥' 추적연구..LDL 콜레스테롤 23mg/dL 감소",
-     "link": "http://www.breaknews.com/1265726",
-     "t": "2026-12-30T22:54:00+09:00",
-     "by": "breaknews.com"
-    },
-    {
-     "title": "매일유업, 구내식당 식이섬유 연구 공개…혈당·콜레스테롤 변화 관찰",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=574291",
-     "t": "2026-12-30T18:00:00+09:00",
-     "by": "joongangenews.com"
-    },
-    {
-     "title": "식약처 인정 원료인데…콜레스테롤에 좋다는 ‘홍국’ 유럽서 29일부터...",
-     "link": "https://kormedi.com/?p=2933221",
-     "t": "2026-12-30T17:05:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -522,54 +489,28 @@
    ]
   },
   {
-   "name": "유산균",
-   "kind": "영양제",
+   "name": "콜레스테롤",
+   "kind": "질환·증상",
    "count": 3,
    "angles": [],
    "items": [
     {
-     "title": "유산균은 입안서 톡톡, 홍삼은 짜 먹고…아이들 입맛 잡기 경쟁",
-     "link": "https://www.segye.com/newsView/20270102500623?OutUrl=naver",
-     "t": "2027-01-02T06:02:00+09:00",
-     "by": "segye.com"
+     "title": "'좋은 콜레스테롤' HDL, 단백질 유연성이 콜레스테롤 제거 능력 좌우할...",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=634650",
+     "t": "2027-01-02T12:54:00+09:00",
+     "by": "mdtoday.co.kr"
     },
     {
-     "title": "퍼플랩스헬스케어, 초록우산에 2200만원 상당 유산균 기부",
-     "link": "https://www.fnnews.com/news/202612310932109803",
-     "t": "2026-12-31T09:40:00+09:00",
-     "by": "fnnews.com"
+     "title": "매일유업, 구내식당 '썬화이버 밥' 추적연구..LDL 콜레스테롤 23mg/dL 감소",
+     "link": "http://www.breaknews.com/1265726",
+     "t": "2026-12-30T22:54:00+09:00",
+     "by": "breaknews.com"
     },
     {
-     "title": "hy, 특허 유산균 HY7714가 화장품 원료로…'아이오셀'에 피부 건강 의 비...",
-     "link": "https://www.hankyung.com/article/2026123003961",
-     "t": "2026-12-30T16:44:00+09:00",
-     "by": "hankyung.com"
-    }
-   ]
-  },
-  {
-   "name": "홍삼",
-   "kind": "영양제",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "유산균은 입안서 톡톡, 홍삼은 짜 먹고…아이들 입맛 잡기 경쟁",
-     "link": "https://www.segye.com/newsView/20270102500623?OutUrl=naver",
-     "t": "2027-01-02T06:02:00+09:00",
-     "by": "segye.com"
-    },
-    {
-     "title": "정관장, 소방공무원 2만명에 홍삼·비타민 등 건강 제품 기부",
-     "link": "https://www.wikitree.co.kr/articles/1187943",
-     "t": "2026-12-31T10:28:00+09:00",
-     "by": "wikitree.co.kr"
-    },
-    {
-     "title": "홍삼과 고들빼기가 합하면 …(재)남해안권발효식품산업지원센터, 순천 ...",
-     "link": "https://www.seoul.co.kr/news/publicnews/2026/12/30/20261230500223?wlog_tag3=naver",
-     "t": "2026-12-30T16:50:00+09:00",
-     "by": "seoul.co.kr"
+     "title": "매일유업, 구내식당 식이섬유 연구 공개…혈당·콜레스테롤 변화 관찰",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=574291",
+     "t": "2026-12-30T18:00:00+09:00",
+     "by": "joongangenews.com"
     }
    ]
   },
@@ -674,6 +615,46 @@
      "link": "https://www.medipana.com/news/articleView.html?idxno=425545",
      "t": "2026-12-31T09:10:00+09:00",
      "by": "medipana.com"
+    }
+   ]
+  },
+  {
+   "name": "유산균",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "유산균은 입안서 톡톡, 홍삼은 짜 먹고…아이들 입맛 잡기 경쟁",
+     "link": "https://www.segye.com/newsView/20270102500623?OutUrl=naver",
+     "t": "2027-01-02T06:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "퍼플랩스헬스케어, 초록우산에 2200만원 상당 유산균 기부",
+     "link": "https://www.fnnews.com/news/202612310932109803",
+     "t": "2026-12-31T09:40:00+09:00",
+     "by": "fnnews.com"
+    }
+   ]
+  },
+  {
+   "name": "홍삼",
+   "kind": "영양제",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "유산균은 입안서 톡톡, 홍삼은 짜 먹고…아이들 입맛 잡기 경쟁",
+     "link": "https://www.segye.com/newsView/20270102500623?OutUrl=naver",
+     "t": "2027-01-02T06:02:00+09:00",
+     "by": "segye.com"
+    },
+    {
+     "title": "정관장, 소방공무원 2만명에 홍삼·비타민 등 건강 제품 기부",
+     "link": "https://www.wikitree.co.kr/articles/1187943",
+     "t": "2026-12-31T10:28:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },

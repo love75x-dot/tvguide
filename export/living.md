@@ -1,10 +1,10 @@
 # 오늘의 글감 · 리빙·푸드
-갱신: 2027-01-02 16:08 (한국 시간)
+갱신: 2027-01-02 17:08 (한국 시간)
 ## 지금 뜨는 살림 소재
-- **난방** (계절 살림, 기사 23건) · 많이 다룬 방향: 주의
-- **김장** (계절 살림, 기사 17건)
-- **전기요금** (생활비·절약, 기사 17건) · 많이 다룬 방향: 절약, 주의
-- **관리비** (생활비·절약, 기사 12건) · 많이 다룬 방향: 방법
+- **난방** (계절 살림, 기사 22건) · 많이 다룬 방향: 주의
+- **김장** (계절 살림, 기사 15건)
+- **전기요금** (생활비·절약, 기사 14건) · 많이 다룬 방향: 절약, 주의
+- **관리비** (생활비·절약, 기사 13건) · 많이 다룬 방향: 방법
 - **동파** (계절 살림, 기사 7건) · 많이 다룬 방향: 방법
 - **정리** (정리·수납, 기사 7건) · 많이 다룬 방향: 절약, 방법
 - **난방비** (생활비·절약, 기사 3건)
@@ -34,6 +34,11 @@
 - 할인행사: 십일절, 블프, 넾다세일
 
 ## 최근 리빙 소식
+- 관리비 안낸 식당 수도 끊은 상가번영회장 벌금 300만원 (busan.com) https://www.busan.com/view/busan/view.php?code=2027010216455419211
+- 남은 콜라에 '이 액체' 넣어 보세요... 힘들었던 집 청소 가 한결 쉬워졌... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188026
+- 관리비 미납한 식당 수도 끊은 상가번영회장 벌금형 (busanmbc.co.kr) https://busanmbc.co.kr/01_new/new01_view.asp?idx=293538
+- 낡은 수세미 버리지 말고 가운데를 잘라 보세요... 살림 고수들도 박수... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1188077
+- 쇼핑백을 세로로 길게 접어 보세요... 살림 고수들도 어떻게 알았냐며 ... (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187042
 - “널브러진 빨래에 한숨”…집이 어수선하면 여성은 밤에도 긴장 상태? (kormedi.com) https://kormedi.com/?p=2933644
 - 이엘, '인왕산 3층집' 얼마나 넓으면.. 냉장고 만 6대 "너무 많아" 깜짝 (osen.co.kr) http://www.osen.co.kr/article/G1112931408
 - 이거 몰라서 강제로 집 앞 빨래방 다녀온 나.... [자막뉴스] (ytn.co.kr) https://www.ytn.co.kr/_ln/0134_202701021454118528
@@ -49,8 +54,3 @@
 - 대구 경북 정전, 1900여 가구 피해…칠곡 완전 복구는 언제? (topstarnews.net) https://www.topstarnews.net/news/articleView.html?idxno=16316341
 - 관리비 미납 식당 수도 끊은 상가번영회장 벌금형 (yonhapnewstv.co.kr) http://www.yonhapnewstv.co.kr/news/AKR20270102094516GeZ
 - 관리비 안 낸다고 수도 공급 끊었다가..70대 벌금형 (ikbc.co.kr) https://www.ikbc.co.kr/article/view/kbc202701020010
-- 새해 아파트 관리비 줄어들까…건설사들, '에너지 절감기술' 경쟁 (mediapen.com) https://www.mediapen.com/news/view/1148339
-- 관리비 미납 식당 수도 끊은 상가번영회장 벌금 300만원 (yna.co.kr) https://www.yna.co.kr/view/AKR20261231099100051?input=1195m
-- 관리비 갈등 식당에 또 단수…시장 번영회장 벌금 300만원 (news1.kr) https://www.news1.kr/local/busan-gyeongnam/6404742
-- 서해종합건설, 인천 '검단 서해그랑블 라비에' 620가구 공급 (newspim.com) https://www.newspim.com/news/view/20261231000322
-- 관리비 갈등에 식당 수도 끊은 상가회장, 벌금 300만원 (newsis.com) https://www.newsis.com/view/NISX20261231_0003931856

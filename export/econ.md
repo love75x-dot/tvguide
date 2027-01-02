@@ -1,28 +1,28 @@
 # 오늘의 글감 · 경제·비즈니스
-갱신: 2027-01-02 16:08 (한국 시간)
+갱신: 2027-01-02 17:08 (한국 시간)
 ## 지금 이슈
-1. **도로·교통·철도 호재** (언론사 14곳)
+1. **도로·교통·철도 호재** (언론사 15곳)
+   - [신년사]이상일 용인시장 "새해에도 새 역사"…반도체·교통망 확충에 ... https://www.newspim.com/news/view/20270101000209
+   - 강진~광주 고속도로 개통 기념 '러닝페스타'…강진만서 700여명 달렸다 https://www.news1.kr/local/gwangju-jeonnam/6405675
    - 보은군, 철도·고속도로 확충 으로 지역 발전 가속화 https://www.viva100.com/article/20270102500152
-   - [신년사] 이상일 용인특례시장, 반도체 가동· 철도 망 확충 앞세워 ‘150... https://www.nspna.com/news/?mode=view&newsid=842994
-   - 고속도로에 철도 , 하늘길까지…'사통팔달' 충북 http://www.yonhapnewstv.co.kr/news/MYH20270102132810cV8
 2. **부동산 호재** (언론사 6곳)
    - “새 아파트 들어갔더니 2억 청구서?”…서울 강남 재건축 에 무슨 일이... https://www.munhwa.com/article/11642786?ref=naver
    - 역대급 수주고 올린 건설사들…올해도 정비사업 ‘불장’ 열리나[집슐랭... https://www.sedaily.com/article/20133459?ref=naver
    - 삼성물산, 광주 신가동 재개발 수주…2조원대 '래미안 광주' 조성 https://www.thepublic.kr/news/articleView.html?idxno=333940
 3. **정책브리핑** (언론사 1곳)
    - 이 대통령 "함께 도약하는 K-성장 시대로…이제 민생 역전의 시간" https://www.korea.kr/news/policyNewsView.do?newsId=148979163&call_from=naver_news
-4. **월급·생활 속 경제** (언론사 26곳)
+4. **월급·생활 속 경제** (언론사 21곳)
+   - 이엘, SBS 출입증에 월급 까지 자랑…“소속감에 안정감 생겨” (나혼산... https://sports.khan.co.kr/article/202701021707003?pt=nv
+   - 매달 월급 에서 빠져나가는 '이 세금'...내년 11% 팍 오릅니다 https://www.wikitree.co.kr/articles/1187399
    - 월급 그대로인데 국민연금 연 9만5760원 더 뗀다…‘15개월 덤’ 받는 사... https://www.segye.com/newsView/20270102504997?OutUrl=naver
-   - 대구시, 아이맞이지원금 최대 2000만원…가정양육 땐 월 30만원 추가 https://www.news1.kr/local/daegu-gyeongbuk/6405640
-   - "노후는 69.8세부터"…최소 생활비 월 144만원인데 국민연금 평균은 70만... https://www.eroun.net/news/articleView.html?idxno=101384
 5. **새해** (언론사 47곳)
-   - 기름값이 가려온 인플레 … 새해 덮친 긴축 공포 [이란戰 재점화] https://biz.newdaily.co.kr/site/data/html/2027/01/02/2027010250042.html
-   - 꼬깔콘 1800원·마가렛트 7200원…새해 벽두 과자·음료·화장품 줄인상 https://www.gokorea.kr/news/articleView.html?idxno=891272
-   - 새해 벽두부터 한국 경제 흔드는 트럼프…기름값부터 자동차 수출까지... https://ilyo.co.kr/?ac=article_view&entry_id=514376
-6. **이란 공습** (언론사 21곳)
+   - [신년사]이상일 용인시장 "새해에도 새 역사"…반도체·교통망 확충에 ... https://www.newspim.com/news/view/20270101000209
+   - 돈은 더 벌었는데 주담대 한도가…연봉·성과금 1억에도 대출 깎는 새해... https://www.etnews.com/20270102000030
+   - 약속이라도 했나…대구시·경북도, 새해 첫 보도자료 나란히 2건씩 http://www.breaknews.com/1266425
+6. **이란 공습** (언론사 22곳)
+   - [아주사설│기본·원칙·상식] 이란 공습…경제정책 방향 재점검이 필요... https://www.ajunews.com/view/20270102155241577
    - [박준규의 이슈언박싱] 휘발유 가격 족쇄 풀자마자 이란 공습…새해 기... https://www.pennmike.com/news/articleView.html?idxno=135840
    - 이틀 새 18% 폭락 악몽 또 오나...이란 공습에 떨고 있는 개미들 https://www.jibs.co.kr/news/articles/articlesDetail/69414?feed=na
-   - 지난해 원유 수입에만 31조원 더 썼는데…美 이란 공습에 또 비상 https://www.newsis.com/view/NISX20270102_0003932600
 7. **박찬대 인천시장** (언론사 11곳)
    - [신년사]박찬대 인천시장 "'내 삶에서 만나는 인천시대' 열겠다" https://www.newsclaim.co.kr/news/articleView.html?idxno=3089757
    - 박찬대 인천시장 “‘내 삶에서 만나는 인천시대’ 열겠다” [2027 신년... https://www.kyeonggi.com/article/20270102580079
@@ -46,33 +46,33 @@
 - 충남대·공주대 통합 ‘물 건너 갔나’…요건 미비 통합 신청 서 제출 (마감 2027-02-28) https://www.seoul.co.kr/news/society/2026/12/31/20261231500225?wlog_tag3=naver
 
 ## 최근 24시간 소식
-- 국민 76.6%, 해수부 부산 이전으로 해운·물류기업 집적 기대 (klnews.co.kr) https://www.klnews.co.kr/news/articleView.html?idxno=324344
-- [신년사]박찬대 인천시장 "'내 삶에서 만나는 인천시대' 열겠다" (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089757
-- 비대면진료, 경증·만성질환 중심으로 안착…2026년 이용량 급증했다 (g-enews.com) https://www.g-enews.com/view.php?ud=202612311540015572638475ab2b_1
-- 제주도, 특별재난지역 선포 건의…행안부 “적극 검토” (segye.com) https://www.segye.com/newsView/20270102505207?OutUrl=naver
-- 레인보우로보틱스 2%대 상승·두산로보틱스 올라…로봇주 강세 (cbci.co.kr) https://www.cbci.co.kr/news/articleView.html?idxno=640692
-- 박찬대 인천시장 “‘내 삶에서 만나는 인천시대’ 열겠다” [2027 신년... (kyeonggi.com) https://www.kyeonggi.com/article/20270102580079
-- KBI국인산업 김선진 대표, 국민교육발전 유공 대통령 표창 수상 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519965
-- [2027 전망] 중국 임상시험 비중 22.5%로 북미 추월, 미국은 약가 협상 확... (medigatenews.com) https://www.medigatenews.com/news/2107924747
-- 5년 후에도 K 뷰티가 여전할까요? (marieclairekorea.com) https://www.marieclairekorea.com/beauty/2027/01/beyond-the-k-boom/?utm_source=naver&utm_medium=partnership
-- “수익률 20%” 2025년 국민연금 성적표, 2026년은 없었다 [시그널] (sedaily.com) https://www.sedaily.com/article/20133441?ref=naver
-- 실손보험료 평균 9.2% 오른다…보험료 아끼는 방법은 (nongmin.com) https://www.nongmin.com/article/20261224500213
-- “5년 살면 재산 30% 분할”…이혼으로 재테크하는 사람들이 있다? (nongmin.com) https://www.nongmin.com/article/20261229500321
-- 2027 무료급식소 예산 삭감·장소 이전… 단가 격차와 신청·찾는 법 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089756
-- 박정주 홍성군수, '한국발전 본사 충남 유치' 충남시장군수협의회 안건... (cctimes.kr) http://www.cctimes.kr/news/articleView.html?idxno=945013
-- 개혁신당 "건보공단 초과 집행 인건비 5192억원 전액 환수해야" (medigatenews.com) https://www.medigatenews.com/news/1254356165
-- [2027 이렇게 바뀐다] ③ 소상공인 대출 이자 최대 3%p 지원 (goodmorningcc.com) https://www.goodmorningcc.com/news/articleView.html?idxno=458761
-- AI 데이터센터가 키운 지엔씨에너지…2027년 영업이익 90% 성장 전망 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519961
-- 기름값이 가려온 인플레 … 새해 덮친 긴축 공포 [이란戰 재점화] (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2027/01/02/2027010250042.html
-- 매물 쌓이고 호가 급락...강남불패 신화 깨지나 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125374
-- 휘발유 최고가격제 해제되자마자 美, 이란 대공습…정부 '비상' (mediapen.com) https://www.mediapen.com/news/view/1148517
-- [재계핫이슈] 삼전닉스 새 리스크…美 AI 데이터센터 40GW 증설에 경고등 (pennmike.com) https://www.pennmike.com/news/articleView.html?idxno=135841
-- [2027년 신년사] 이상일 시장 "주요정책 중단없이 추진 '용인 대도약' 속... (onews.tv) https://www.onews.tv/news/articleView.html?idxno=295064
-- 꼬깔콘 1800원·마가렛트 7200원…새해 벽두 과자·음료·화장품 줄인상 (gokorea.kr) https://www.gokorea.kr/news/articleView.html?idxno=891272
-- 산재보험료율 4년 연속 1.47%…퀵서비스·설치기사 등 인상 (newswhoplus.com) https://www.newswhoplus.com/news/articleView.html?idxno=78657
-- 새해 벽두부터 한국 경제 흔드는 트럼프…기름값부터 자동차 수출까지... (ilyo.co.kr) https://ilyo.co.kr/?ac=article_view&entry_id=514376
-- 개혁신당 "건보공단 5200억원 인건비 과다 집행, 낱낱이 밝혀 전액 환수... (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01439926648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-- [기획]①2026 TK 상장사 증시성적표: TK 상장사 시총 4조 증발…대구·경... (kbmaeil.com) https://www.kbmaeil.com/article/20270102500124
-- 비트코인(BTC) 43% 털렸다…2022년 판박이일까 (coinreaders.com) http://coinreaders.com/282626
-- [시세] 도지코인(DOGE) 4.96% 하락…이란發 충격에 0.0437달러 (coinreaders.com) http://coinreaders.com/282623
-- [서학개미 레이더] 트럼프 '합의 안 원해'…10개월 넘은 이란전 재점화 (coinreaders.com) http://coinreaders.com/282625
+- 이엘, SBS 출입증에 월급 까지 자랑…“소속감에 안정감 생겨” (나혼산... (sports.khan.co.kr) https://sports.khan.co.kr/article/202701021707003?pt=nv
+- [신년사]이상일 용인시장 "새해에도 새 역사"…반도체·교통망 확충에 ... (newspim.com) https://www.newspim.com/news/view/20270101000209
+- 서민 세금 줄여주겠다는 李 정부…왜 고소득층 감세액 더 클까 [주말 Q&... (thescoop.co.kr) https://www.thescoop.co.kr/news/articleView.html?idxno=312844
+- 교수님께 메일 쓰고 선배랑 ‘밥약’ 잡고…수능 끝난 고 3의 ‘스무살... (hani.co.kr) https://www.hani.co.kr/arti/society/schooling/1294746.html
+- “실직한 아빠, 집에 못 들어가고 계단에…초4 딸도 울었다” [IMF 외환... (biz.heraldcorp.com) https://biz.heraldcorp.com/article/10983937?ref=naver
+- 매달 월급에서 빠져나가는 '이 세금'...내년 11% 팍 오릅니다 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187399
+- 이번주 국내 주요 금융일정(1.3~1.10) (newspim.com) https://www.newspim.com/news/view/20261231000847
+- [2027 의료제도] 방문진료·재택의료센터 하반기 건강보험 중심 통합…... (medigatenews.com) https://www.medigatenews.com/news/2766566084
+- 휘발유 최고가격제 해제 하루 만에 원점으로 … 정부 "재도입 검토" [이... (biz.newdaily.co.kr) https://biz.newdaily.co.kr/site/data/html/2027/01/02/2027010250046.html
+- [신년기획] 2027년 달라지는 생활경제 제도 10가지 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=435759
+- 대구시, 정미년 맞이 '제야의 타종' 개최… "다시, 대구가 울린다" (eroun.net) https://www.eroun.net/news/articleView.html?idxno=101396
+- 월요일부터 대혼란 예고...세계 경제 '이중고' 맞이하나 [자막뉴스] (ytn.co.kr) https://www.ytn.co.kr/_ln/0134_202701021654290323
+- 경북도, 2027년 'AI·민생·세계화' 기치… '희망찬 경북(HOPES)' 본격 시... (eroun.net) https://www.eroun.net/news/articleView.html?idxno=101400
+- 돈은 더 벌었는데 주담대 한도가…연봉·성과금 1억에도 대출 깎는 새해... (etnews.com) https://www.etnews.com/20270102000030
+- [위클리오늘] 대동 법정관리 후폭풍…협력업체 211곳 피해 호소, 공장 가... (weeklytoday.com) http://www.weeklytoday.com/news/articleView.html?idxno=807537
+- 지난해 전북 물가 2.9% 상승 …전년보다 오름폭 0.7%p 커져 (news1.kr) https://www.news1.kr/local/jeonbuk/6405688
+- [전규열의 경제포커스] 수출 1조 달러에도 팍팍한 살림‧‧‧2027년 고금... (polinews.co.kr) https://www.polinews.co.kr/news/articleView.html?idxno=752213
+- [집중분석] 국민 보험재정으로 메운 인건비 4292억 원…건보공단은 어떻... (sentv.co.kr) https://www.sentv.co.kr/article/view/sentv202701020026
+- 행정수도 세종과 민주주의 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299235&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- 유승민 "李정부, 경제 정책 원점서 재검토해야…돈만 더 퍼부어" (newsis.com) https://www.newsis.com/view/NISX20270102_0003932703
+- 호황에도 주춤, 불황에도 선전···희비 엇갈린 유통가 (enewstoday.co.kr) http://www.enewstoday.co.kr/news/articleView.html?idxno=2511022
+- [美이란재공습] 국제유가 재급등 우려...100달러 돌파하나 (edaily.co.kr) https://www.edaily.co.kr/News/Read?newsId=01466166648593784&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+- [아주사설│기본·원칙·상식] 이란 공습…경제정책 방향 재점검이 필요... (ajunews.com) https://www.ajunews.com/view/20270102155241577
+- 지능은 국경을 넘고 부는 소수 국가에 쌓인다…AI 시대 과세 주권 전쟁 (aitimes.kr) https://www.aitimes.kr/news/articleView.html?idxno=43529
+- 강진~광주 고속도로 개통 기념 '러닝페스타'…강진만서 700여명 달렸다 (news1.kr) https://www.news1.kr/local/gwangju-jeonnam/6405675
+- 약속이라도 했나…대구시·경북도, 새해 첫 보도자료 나란히 2건씩 (breaknews.com) http://www.breaknews.com/1266425
+- 이번주 로또 1등 당첨번호 조회… 1257회 최다 34번·1등 배출 판매지역 (newsclaim.co.kr) https://www.newsclaim.co.kr/news/articleView.html?idxno=3089760
+- 미군 초대형 폭탄 동원에 이란 보복 선언…세계 경제 초비상 (4th.kr) http://www.4th.kr/news/articleView.html?idxno=2125375
+- 백화점 매출 6% 감소에도 현대백화점 주목…면세점·지누스가 살렸다 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519973
+- [뉴욕증시 연간전망] 서학개미 미국 주식 223조원…2027년 S&P500 전망은 ... (thefairnews.co.kr) https://www.thefairnews.co.kr/news/articleView.html?idxno=99630

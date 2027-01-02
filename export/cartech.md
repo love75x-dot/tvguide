@@ -1,5 +1,5 @@
 # 오늘의 글감 · 카테크
-갱신: 2027-01-02 16:08 (한국 시간)
+갱신: 2027-01-02 17:08 (한국 시간)
 ## 지금 자동차 이슈
 1. **인상** (언론사 56곳)
    - 테슬라, 해바뀌자 모델Y· 모델3 최대 170만원 인상 https://www.munhwa.com/article/11642776?ref=naver
@@ -13,14 +13,14 @@
    - 한국 파고든 중국 전기차의 역습...관세 물고도 7배 더 팔았다. https://www.jibs.co.kr/news/articles/articlesDetail/69417?feed=na
    - 트럼프, 美 자동차 공장 투자 기업에 관세 10% 혜택…현대차·기아도 주... https://www.jnilbo.com/news/articleView.html?idxno=90000102563
    - 유럽연합과 인도네시아, 10년 협상 끝 관세 장벽 허물었다 https://www.g-enews.com/view.php?ud=2027010213213381228c1ed9d56c_1
-4. **수출** (언론사 35곳)
+4. **전기차** (언론사 35곳)
+   - 30년 전 이미 한 번 충전으로 500㎞ 달리는 전기차 가 있었다?…GM은 왜 E... https://weekly.khan.co.kr/article/202701021632001
+   - 日 하코네 역전 마라톤 지원 차량 모두 전기차로⋯ 토요타, 렉서스 TZ 투... https://www.autodaily.co.kr/news/articleView.html?idxno=603318
+   - 전기차 충전기에 멀티탭 연결했더니···30분 만에 연기 https://dgmbc.com/NewsArticle/881988
+5. **수출** (언론사 35곳)
    - 中 저가 수출에...국내 기업 반덤핑 조사 신청 15건 '역대 최대' https://www.newspost.kr/news/articleView.html?idxno=229022
    - '효자' 반도체가 밀어올린 수출 1조2천억 달러…새해 전망은? https://www.jasm.co.kr/news/view/329723/?sc=Naver
    - [천지일보 이슈종합] 韓 수출 세계 4위 전망·李대통령 부정 평가 요인... https://www.newscj.com/news/articleView.html?idxno=3462973
-5. **전기차** (언론사 34곳)
-   - 日 하코네 역전 마라톤 지원 차량 모두 전기차로⋯ 토요타, 렉서스 TZ 투... https://www.autodaily.co.kr/news/articleView.html?idxno=603318
-   - 전기차 충전기에 멀티탭 연결했더니···30분 만에 연기 https://dgmbc.com/NewsArticle/881988
-   - 한국 파고든 중국 전기차의 역습...관세 물고도 7배 더 팔았다. https://www.jibs.co.kr/news/articles/articlesDetail/69417?feed=na
 6. **반도체** (언론사 32곳)
    - [케이스스터디] “6,153시간 걸리던 반도체 설계, 398시간에 끝냈다”…... https://www.hellot.net/news/article.html?no=117516
    - '반도체 착시' 갇힌 새, 韓 제조업 위기 골 더 깊어져 … '차이나 웨이브... https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150055.html
@@ -29,11 +29,11 @@
 ## 지금 화제인 차
 - **모델 Y** 기사 29건 · 판매 1위
 - **모델 3** 기사 26건
-- **필랑트** 기사 8건 · 가격 인하
+- **필랑트** 기사 7건 · 가격 인하
 - **그랑 콜레오스** 기사 4건
 - **쏘렌토** 기사 3건 · 판매 1위
-- **그랜저** 기사 3건 · 판매 1위, 중고차 시세
 - **셀토스** 기사 2건
+- **그랜저** 기사 2건 · 판매 1위, 중고차 시세
 - **GV80** 기사 1건 · 출시
 
 ## 출시 달력
@@ -47,14 +47,14 @@
    - 부산 10대 몰던 오토바이 사고 잇따라 4명 사상 https://news.knn.co.kr/news/article/196547
 
 ## 지금 IT 이슈
-1. **개인정보 유출** (언론사 29곳)
+1. **개인정보 유출** (언론사 28곳)
    - 시흥산업진흥원, 직원 등 개인정보 유출 …그룹웨어 메일 해킹 https://www.newsis.com/view/NISX20270102_0003932730
    - 시흥산업진흥원 직원 개인정보 유출 가능성 http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5239483
    - 시흥산업진흥원 개인정보 유출 …그룹웨어 이메일 계정 해킹 https://biz.sbs.co.kr/article_hub/20000356329?division=NAVER
 2. **해킹** (언론사 53곳)
-   - 시흥산업진흥원, 직원 등 개인정보 유출 …그룹웨어 메일 해킹 https://www.newsis.com/view/NISX20270102_0003932730
-   - 시흥산업진흥원 개인정보 유출 …그룹웨어 이메일 계정 해킹 https://biz.sbs.co.kr/article_hub/20000356329?division=NAVER
-   - 시흥산업진흥원 개인정보 유출 …그룹웨어 이메일 해킹 https://www.yna.co.kr/view/AKR20270102053500061?input=1195m
+   - 의료기기 쇼핑몰 메디칼데포 해킹 …회원 근무처·생년월일·비밀번호 유... https://www.dailysecu.com/news/articleView.html?idxno=210668
+   - 파스토로보틱스 두 차례 해킹 피해…물류 배송 정보 ·고객 상담내역 유출 https://www.dailysecu.com/news/articleView.html?idxno=210667
+   - 리투아니아 전자정부 포털 해킹 ... 전체 인구 수준의 290만명·법인 정보 ... https://www.boannews.com/news/articleView.html?idxno=148392
 3. **반도체** (언론사 28곳)
    - '대중국 반도체 수출통제법' 서명도 거부도 안 한 트럼프의 계산은 https://www.sisajournal.com/news/articleView.html?idxno=399243
    - [케이스스터디] “6,153시간 걸리던 반도체 설계, 398시간에 끝냈다”…... https://www.hellot.net/news/article.html?no=117516
@@ -68,11 +68,13 @@
    - 라울 카스트로 "모든 장애 극복"…미국 퇴진 압박에 쿠바 항전 선언, 주... https://www.topstarnews.net/news/articleView.html?idxno=16316140
    - 라울 카스트로 "모든 장애 물 극복할 것"…美 공습 후 국민 단결 촉구 https://news.tf.co.kr/read/world/2408008.htm
 6. **보안** (언론사 24곳)
+   - 사이버 공격 고도화에 보안 시장 확대…파이오링크 수혜 '모락모락' https://www.pinpointnews.co.kr/news/articleView.html?idxno=519978
    - 현대오토에버, 그룹 보안 ·AI 데이터센터까지…2027년 기업가치 달라진... https://www.pinpointnews.co.kr/news/articleView.html?idxno=519962
    - 스페이스X 스타링크 보안 허점 드러나…위성 인터넷 단말기 안전성 주목 https://www.jemin.com/news/articleView.html?idxno=856903
-   - 엔키화이트햇, 새해 'AI 보안 ·사이버 방산·글로벌 확장' 본격화 http://www.newsprime.co.kr/news/article.html?no=761510
 
 ## 최근 자동차·오토바이 소식
+- 작년 반덤핑 조사 신청 15건 사상 최다…13건이 중국 대상 (ngonews.kr) https://www.ngonews.kr/news/articleView.html?idxno=247779
+- 30년 전 이미 한 번 충전으로 500㎞ 달리는 전기차 가 있었다?…GM은 왜 E... (weekly.khan.co.kr) https://weekly.khan.co.kr/article/202701021632001
 - 日 하코네 역전 마라톤 지원 차량 모두 전기차로⋯ 토요타, 렉서스 TZ 투... (autodaily.co.kr) https://www.autodaily.co.kr/news/articleView.html?idxno=603318
 - 현대오토에버, 그룹 보안·AI 데이터센터까지…2027년 기업가치 달라진... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519962
 - AMD, CES 2027서 AI 기술 경쟁력 과시…로봇·데이터센터로 사업 영역 확... (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856909
@@ -91,11 +93,20 @@
 - 다음주 韓·美·中 휴머노이드 격돌…정의선·젠슨황·리사수 총집결 [C... (sedaily.com) https://www.sedaily.com/article/20133324?ref=naver
 - 무사고라더니 곳곳에 수리 흔적…중고차 피해구제 신청 135% 급증 (sedaily.com) https://www.sedaily.com/article/20133495?ref=naver
 - 중국 BYD 해외판매 4년 새 3213% 폭증…미국, 중국차 금지법 시행 (hani.co.kr) https://www.hani.co.kr/arti/economy/car/1294735.html
-- 올해 전기차 사면 최대 193만원 더 낸다…구매 부담 확대 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=900591
-- [신년기획⑥]중국도 미국도 아닌 곳…한국 기업이 개척하는 제3의 시장 (mediapen.com) https://www.mediapen.com/news/view/1148231
 
 ## 최근 IT 소식
+- 의료기기 쇼핑몰 메디칼데포 해킹 …회원 근무처·생년월일·비밀번호 유... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210668
+- 파스토로보틱스 두 차례 해킹 피해…물류 배송 정보 ·고객 상담내역 유출 (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210667
+- [신년사] 한국동공업협동조합, 기술개발·사업화 성과 창출과 조합 운영... (snmnews.com) http://www.snmnews.com/news/articleView.html?idxno=579242
+- 사이버 공격 고도화에 보안 시장 확대…파이오링크 수혜 '모락모락' (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519978
+- 폐쇄된 지하철 출구 지도 오류, 어디에 요청할까 (vegannews.co.kr) https://www.vegannews.co.kr/news/article.html?no=435755
+- 리투아니아 전자정부 포털 해킹 ... 전체 인구 수준의 290만명·법인 정보 ... (boannews.com) https://www.boannews.com/news/articleView.html?idxno=148392
+- 다크웹 추적부터 AI 모의해킹까지…에스투더블유 사업 확장 속도 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519976
+- 4인 협동으로 위쳐 3 플레이 가능, 협동 모드 'W3MP' 출시 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver&gid=1786803
+- 다국어 지원, AI 내장 추리 게임 '바다거북스프 탐정' 출시 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver_s&gid=1786802
+- 붉은사막 2026년 스팀 매출 1위, 바하 레퀴엠·팬블제 제쳐 (gamemeca.com) https://www.gamemeca.com/mv.php?inflow=naver&gid=1786807
 - 카스트로, 미 공습 후 첫 메시지 "모든 장애 물 극복 확신" (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299362&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
+- "그런 곳엔 돈 안 쓸래요"...한국인 소비 형태, 이렇게 바뀌었다 [자막뉴... (ytn.co.kr) https://www.ytn.co.kr/_ln/0134_202701021609244563
 - 시흥산업진흥원, 직원 등 개인정보 유출 …그룹웨어 메일 해킹 (newsis.com) https://www.newsis.com/view/NISX20270102_0003932730
 - 시흥산업진흥원 직원 개인정보 유출 가능성 (mbn.mk.co.kr) http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5239483
 - 현대오토에버, 그룹 보안 ·AI 데이터센터까지…2027년 기업가치 달라진... (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519962
@@ -104,14 +115,3 @@
 - "카드 못쓰게 될 수도, 현금 챙겨두세요"...정부 권고에 현금 인출 급증... (view.asiae.co.kr) https://view.asiae.co.kr/article/2027010215432712117
 - 시흥산업진흥원 개인정보 유출 …그룹웨어 이메일 계정 해킹 (biz.sbs.co.kr) https://biz.sbs.co.kr/article_hub/20000356329?division=NAVER
 - [단독] 美 의원, 엔비디아 최대 467억 매도…24%하락 뒤 늑장 공시 (hansbiz.co.kr) http://www.hansbiz.co.kr/news/articleView.html?idxno=900601
-- 엔비디아 비중 줄이는 영국 블루웨일…AI 투자 무게중심 이동하나 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856906
-- [케이스스터디] “6,153시간 걸리던 반도체 설계, 398시간에 끝냈다”…... (hellot.net) https://www.hellot.net/news/article.html?no=117516
-- 시흥산업진흥원 개인정보 유출 …그룹웨어 이메일 해킹 (yna.co.kr) https://www.yna.co.kr/view/AKR20270102053500061?input=1195m
-- 태양광 발전소 짓던 회사가 현금흐름 기업으로…SK이터닉스의 승부수 (pinpointnews.co.kr) https://www.pinpointnews.co.kr/news/articleView.html?idxno=519958
-- 2027년부터 바뀝니다…새해에 '수도 서울'에서 달라지는 것들 총정리 (wikitree.co.kr) https://www.wikitree.co.kr/articles/1187285
-- 작년 집값·전셋값 상승률 전국 1위 '동탄'… 반도체 훈풍 올해도? (newsis.com) https://www.newsis.com/view/NISX20261215_0003910292
-- [2027 전망] 글로벌 제약·의료기기 경영진 75%가 낙관… AI 업무 전반 통... (medigatenews.com) https://www.medigatenews.com/news/2064428267
-- 美, 중국 겨냥 AI 칩 수출통제법 발효… 트럼프 거부권 기한 만료 (hankookilbo.com) https://www.hankookilbo.com/news/article/A2027010215160005044?did=NA
-- 스페이스X 스타링크 보안 허점 드러나…위성 인터넷 단말기 안전성 주목 (jemin.com) https://www.jemin.com/news/articleView.html?idxno=856903
-- "게임이 초지능 발전을 이끌 것"…마이크로소프트 Xbox 샤르마 CEO, AI로... (aitimes.kr) https://www.aitimes.kr/news/articleView.html?idxno=43527
-- [신년사] 곽노정 SK하이닉스 CEO "고객 맞춤형 통합 AI 메모리 역량 확보... (greened.kr) https://www.greened.kr/news/articleView.html?idxno=359285

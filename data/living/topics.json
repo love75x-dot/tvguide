@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02T16:08:47.557274+09:00",
+ "updated": "2027-01-02T17:08:37.970383+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 23,
+   "count": 22,
    "angles": [
     "주의"
    ],
@@ -44,7 +44,7 @@
   {
    "name": "김장",
    "kind": "계절 살림",
-   "count": 17,
+   "count": 15,
    "angles": [],
    "items": [
     {
@@ -82,7 +82,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 17,
+   "count": 14,
    "angles": [
     "절약",
     "주의"
@@ -123,11 +123,23 @@
   {
    "name": "관리비",
    "kind": "생활비·절약",
-   "count": 12,
+   "count": 13,
    "angles": [
     "방법"
    ],
    "items": [
+    {
+     "title": "관리비 안낸 식당 수도 끊은 상가번영회장 벌금 300만원",
+     "link": "https://www.busan.com/view/busan/view.php?code=2027010216455419211",
+     "t": "2027-01-02T16:56:00+09:00",
+     "by": "busan.com"
+    },
+    {
+     "title": "관리비 미납한 식당 수도 끊은 상가번영회장 벌금형",
+     "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=293538",
+     "t": "2027-01-02T16:38:00+09:00",
+     "by": "busanmbc.co.kr"
+    },
     {
      "title": "관리비 미납 식당 수도 끊은 상가번영회장 벌금형",
      "link": "http://www.yonhapnewstv.co.kr/news/AKR20270102094516GeZ",
@@ -145,18 +157,6 @@
      "link": "https://www.mediapen.com/news/view/1148339",
      "t": "2027-01-02T09:18:00+09:00",
      "by": "mediapen.com"
-    },
-    {
-     "title": "관리비 미납 식당 수도 끊은 상가번영회장 벌금 300만원",
-     "link": "https://www.yna.co.kr/view/AKR20261231099100051?input=1195m",
-     "t": "2027-01-02T09:00:00+09:00",
-     "by": "yna.co.kr"
-    },
-    {
-     "title": "관리비 갈등 식당에 또 단수…시장 번영회장 벌금 300만원",
-     "link": "https://www.news1.kr/local/busan-gyeongnam/6404742",
-     "t": "2027-01-02T09:00:00+09:00",
-     "by": "news1.kr"
     }
    ]
   },
@@ -428,6 +428,20 @@
      "link": "https://sports.donga.com/ent/article/all/20270101/135301337/1",
      "t": "2027-01-01T08:13:00+09:00",
      "by": "sports.donga.com"
+    }
+   ]
+  },
+  {
+   "name": "수세미",
+   "kind": "주방·생활용품",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "낡은 수세미 버리지 말고 가운데를 잘라 보세요... 살림 고수들도 박수...",
+     "link": "https://www.wikitree.co.kr/articles/1188077",
+     "t": "2027-01-02T16:36:00+09:00",
+     "by": "wikitree.co.kr"
     }
    ]
   },

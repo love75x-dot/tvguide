@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-02T17:59:52.272938+09:00",
+ "updated": "2027-01-02T19:08:45.620627+09:00",
  "topics": [
   {
    "name": "난방",
    "kind": "계절 살림",
-   "count": 21,
+   "count": 18,
    "angles": [
     "주의"
    ],
@@ -122,7 +122,7 @@
   {
    "name": "전기요금",
    "kind": "생활비·절약",
-   "count": 11,
+   "count": 9,
    "angles": [
     "절약",
     "주의"
@@ -268,32 +268,6 @@
    ]
   },
   {
-   "name": "생활비",
-   "kind": "생활비·절약",
-   "count": 3,
-   "angles": [],
-   "items": [
-    {
-     "title": "“노후 월 300만원이면 충분할 줄 알았는데”…은퇴 후 ‘진짜 생활비’...",
-     "link": "https://www.mk.co.kr/article/12247921",
-     "t": "2027-01-02T08:00:00+09:00",
-     "by": "mk.co.kr"
-    },
-    {
-     "title": "[당신의 로(老)드맵] ➂ 인천 어르신 한 달 생활비 137만4000원…어디에...",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1340602",
-     "t": "2027-01-01T15:00:00+09:00",
-     "by": "incheonilbo.com"
-    },
-    {
-     "title": "도민 소득 증대와 생활비 부담 완화 통해 ‘체감성장’ 실현",
-     "link": "https://sjbnews.com/news/news.php?number=896784",
-     "t": "2026-12-30T19:01:00+09:00",
-     "by": "sjbnews.com"
-    }
-   ]
-  },
-  {
    "name": "먼지",
    "kind": "청소·세탁",
    "count": 2,
@@ -312,6 +286,26 @@
      "link": "https://www.vegannews.co.kr/news/article.html?no=434045",
      "t": "2026-12-31T01:10:00+09:00",
      "by": "vegannews.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "생활비",
+   "kind": "생활비·절약",
+   "count": 2,
+   "angles": [],
+   "items": [
+    {
+     "title": "“노후 월 300만원이면 충분할 줄 알았는데”…은퇴 후 ‘진짜 생활비’...",
+     "link": "https://www.mk.co.kr/article/12247921",
+     "t": "2027-01-02T08:00:00+09:00",
+     "by": "mk.co.kr"
+    },
+    {
+     "title": "[당신의 로(老)드맵] ➂ 인천 어르신 한 달 생활비 137만4000원…어디에...",
+     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1340602",
+     "t": "2027-01-01T15:00:00+09:00",
+     "by": "incheonilbo.com"
     }
    ]
   },
@@ -535,6 +529,20 @@
      "title": "트리 치울 때 '휴지심'을 이용해보세요…살림이 한결 편해지는 고수들의...",
      "link": "https://www.wikitree.co.kr/articles/1187753",
      "t": "2027-01-02T10:12:00+09:00",
+     "by": "wikitree.co.kr"
+    }
+   ]
+  },
+  {
+   "name": "패딩 세탁",
+   "kind": "청소·세탁",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "패딩 세탁 에 김장하고 남은 '이것'을 써봤더니… 5분 만에 구정물 나오...",
+     "link": "https://www.wikitree.co.kr/articles/1187294",
+     "t": "2027-01-02T19:00:00+09:00",
      "by": "wikitree.co.kr"
     }
    ]

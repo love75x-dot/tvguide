@@ -1,10 +1,16 @@
 {
- "updated": "2027-01-02T17:59:52.272938+09:00",
+ "updated": "2027-01-02T19:08:45.620627+09:00",
  "all": [
   {
    "name": "해킹",
    "count": 53,
    "items": [
+    {
+     "title": "의료 플랫폼 모비닥 해킹 …의료진 면허번호·휴대전화번호 유출",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210670",
+     "t": "2027-01-02T18:22:00+09:00",
+     "by": "dailysecu.com"
+    },
     {
      "title": "의료기기 쇼핑몰 메디칼데포 해킹 …회원 근무처·생년월일·비밀번호 유...",
      "link": "https://www.dailysecu.com/news/articleView.html?idxno=210668",
@@ -28,12 +34,6 @@
      "link": "https://www.newsis.com/view/NISX20270102_0003932730",
      "t": "2027-01-02T16:08:00+09:00",
      "by": "newsis.com"
-    },
-    {
-     "title": "시흥산업진흥원 개인정보 유출 …그룹웨어 이메일 계정 해킹",
-     "link": "https://biz.sbs.co.kr/article_hub/20000356329?division=NAVER",
-     "t": "2027-01-02T15:44:00+09:00",
-     "by": "biz.sbs.co.kr"
     }
    ]
   },
@@ -110,42 +110,6 @@
    ]
   },
   {
-   "name": "비상사태 선포",
-   "count": 13,
-   "items": [
-    {
-     "title": "미국 버지니아주, 사이버 비상사태 선포…AI 활용 해킹에 공공기관 보안 ...",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=449651",
-     "t": "2027-01-02T11:16:00+09:00",
-     "by": "econonews.co.kr"
-    },
-    {
-     "title": "AI 해킹에 美 5개주 비상사태 선포…실업수당·퇴직연금 계좌 먹통",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2027/01/02/2027010290010.html",
-     "t": "2027-01-02T07:20:00+09:00",
-     "by": "tvchosun.com"
-    },
-    {
-     "title": "AI 해킹에 美 5개 주 ‘사이버 비상사태’ 선포...주방위군 투입까지",
-     "link": "https://www.kyeonggi.com/article/20270102580003",
-     "t": "2027-01-02T07:02:00+09:00",
-     "by": "kyeonggi.com"
-    },
-    {
-     "title": "AI 해킹 에 뚫린 美…5개 주 '비상사태' 선포, 주방위군 투입",
-     "link": "https://www.mt.co.kr/world/2027/01/02/2027010206581519352",
-     "t": "2027-01-02T07:02:00+09:00",
-     "by": "mt.co.kr"
-    },
-    {
-     "title": "AI 활용 해킹 확산에 미국 5개 주 ‘사이버 비상사태’ 선포",
-     "link": "https://www.mk.co.kr/article/12247908",
-     "t": "2027-01-02T06:51:00+09:00",
-     "by": "mk.co.kr"
-    }
-   ]
-  },
-  {
    "name": "라울 카스트",
    "count": 13,
    "items": [
@@ -214,6 +178,42 @@
      "link": "https://www.segye.com/newsView/20270101508299?OutUrl=naver",
      "t": "2027-01-02T13:14:00+09:00",
      "by": "segye.com"
+    }
+   ]
+  },
+  {
+   "name": "비상사태 선포",
+   "count": 12,
+   "items": [
+    {
+     "title": "미국 버지니아주, 사이버 비상사태 선포…AI 활용 해킹에 공공기관 보안 ...",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=449651",
+     "t": "2027-01-02T11:16:00+09:00",
+     "by": "econonews.co.kr"
+    },
+    {
+     "title": "AI 해킹에 美 5개주 비상사태 선포…실업수당·퇴직연금 계좌 먹통",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2027/01/02/2027010290010.html",
+     "t": "2027-01-02T07:20:00+09:00",
+     "by": "tvchosun.com"
+    },
+    {
+     "title": "AI 해킹에 美 5개 주 ‘사이버 비상사태’ 선포...주방위군 투입까지",
+     "link": "https://www.kyeonggi.com/article/20270102580003",
+     "t": "2027-01-02T07:02:00+09:00",
+     "by": "kyeonggi.com"
+    },
+    {
+     "title": "AI 해킹 에 뚫린 美…5개 주 '비상사태' 선포, 주방위군 투입",
+     "link": "https://www.mt.co.kr/world/2027/01/02/2027010206581519352",
+     "t": "2027-01-02T07:02:00+09:00",
+     "by": "mt.co.kr"
+    },
+    {
+     "title": "AI 활용 해킹 확산에 미국 5개 주 ‘사이버 비상사태’ 선포",
+     "link": "https://www.mk.co.kr/article/12247908",
+     "t": "2027-01-02T06:51:00+09:00",
+     "by": "mk.co.kr"
     }
    ]
   }

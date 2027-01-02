@@ -1,29 +1,33 @@
 # 오늘의 글감 · 건강
-갱신: 2027-01-02 17:59 (한국 시간)
+갱신: 2027-01-02 19:08 (한국 시간)
 ## 지금 뜨는 건강 소재 (○○의 효능·부작용·에 좋은)
 - **혈당** (질환·증상, 기사 19건) · 많이 다룬 방향: 부작용
 - **독감** (질환·증상, 기사 15건) · 많이 다룬 방향: 효능
 - **수면** (운동·생활, 기사 13건) · 많이 다룬 방향: 먹는 법
-- **단백질** (영양제, 기사 12건) · 많이 다룬 방향: 먹는 법
+- **단백질** (영양제, 기사 11건) · 많이 다룬 방향: 먹는 법
 - **대장암** (질환·증상, 기사 9건) · 많이 다룬 방향: 부작용
-- **다이어트** (운동·생활, 기사 8건) · 많이 다룬 방향: 효능
+- **다이어트** (운동·생활, 기사 7건) · 많이 다룬 방향: 효능
 - **당뇨** (질환·증상, 기사 7건) · 많이 다룬 방향: 부작용, 먹는 법
 - **치매** (질환·증상, 기사 6건) · 많이 다룬 방향: 부작용, 에 좋은, 먹는 법
 - **견과류** (식품·제철, 기사 3건) · 많이 다룬 방향: 에 좋은
 - **고혈압** (질환·증상, 기사 3건) · 많이 다룬 방향: 먹는 법
 - **우울증** (질환·증상, 기사 3건) · 많이 다룬 방향: 효능
 - **유방암** (질환·증상, 기사 3건) · 많이 다룬 방향: 효능
-- **콜레스테롤** (질환·증상, 기사 3건)
 - **혈압** (질환·증상, 기사 3건) · 많이 다룬 방향: 먹는 법
 - **골다공증** (질환·증상, 기사 2건) · 많이 다룬 방향: 에 좋은
 - **관절염** (질환·증상, 기사 2건)
 
 ## 최근 24시간 건강 소식
+- 아침에 감자, 고구마 번갈아 먹었더니... 혈당, 체중에 어떤 변화가? (kormedi.com) https://kormedi.com/?p=2935155
+- 인천시, 한파특보 속 비상 대응…한랭 질환 자 10명 발생 (newsis.com) https://www.newsis.com/view/NISX20270102_0003932776
+- 건강한 식단 정보 활용하세요 (ikoreanspirit.com) http://www.ikoreanspirit.com/news/articleView.html?idxno=89026
+- ‘27kg 감량’ 자이언트핑크 “배 터지게 먹었다”는 음식 뭐길래? (kormedi.com) https://kormedi.com/?p=2934971
 - “아픈 데도 없어서 건강한 줄 알았는데”…50세 이상 절반 가까이 앓는... (sedaily.com) https://www.sedaily.com/article/20133530?ref=naver
 - "기온 수직낙하" 온몸이 덜덜…면역력 지키려면? (newsis.com) https://www.newsis.com/view/NISX20261230_0003929674
 - 새해 첫날에만 한랭 질환 자 53명… 오전 6시~낮 12시 특히 조심 (segyebiz.com) http://www.segyebiz.com/newsView/20270102505590?OutUrl=naver
 - 가족과 살아도 혼자 먹는 게 문제?…혼밥 잦으면 당뇨 위험 높다 (view.asiae.co.kr) https://view.asiae.co.kr/article/2027010217164858125
 - [속보] ‘체감 -32도’ 한랭 질환 자 53명 ‘속출’…긴급 공지 띄운 설악... (kyeonggi.com) https://www.kyeonggi.com/article/20270102580098
+- ‘체감 -32도’ 한랭 질환 자 53명 ‘속출’…긴급 공지 띄운 설악산 (kyeonggi.com) https://www.kyeonggi.com/article/20270102580098
 - 새해 벽두 대설·한파 강타…첫날 한랭 질환 자 53명 '올겨울 최다' (ajunews.com) https://www.ajunews.com/view/20270102164202607
 - 새해 첫날 한랭 질환 자 53명 발생…강원 태백서만 10명 (view.asiae.co.kr) https://view.asiae.co.kr/article/2027010217090255159
 - 다이어트부터 저축까지…새해 결심을 오래 지키는 방법은? (bbc.com) https://www.bbc.com/korean/articles/cxzddyr2prrlo?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D
@@ -44,8 +48,3 @@
 - 건강 은 왜 개헌의 문제일까 (ohmynews.com) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299184&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news
 - 송혜교의 루틴에서 발견한 ‘화장 잘 먹는 피부’의 조건 (wkorea.com) https://www.wkorea.com/2027/01/02/%ec%86%a1%ed%98%9c%ea%b5%90%ec%9d%98-%ec%b4%ac%ec%98%81-%ec%a0%84-%eb%a3%a8%ed%8b%b4%ec%97%90%ec%84%9c-%eb%b0%9c%ea%b2%ac%ed%95%9c-%ed%99%94%ec%9e%a5-%ec%9e%98-%eb%a8%b9%eb%8a%94-%ed%94%bc/?utm_source=naver&utm_medium=partnership
 - 당뇨 전 단계, 모두 당뇨병 되는 것 아니지만… '이런 경우'라면 주의 (health.chosun.com) https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101629.html
-- 귤껍질 속 하얀 줄 다 떼고 먹었는데…정작 몸에 좋은 성분 은 다 버리고... (khan.co.kr) https://www.khan.co.kr/article/202701021300001
-- 스트레스 받으면 오히려 더 걷는다고?… 연구 결과 는 달랐다 (hidoc.co.kr) https://news.hidoc.co.kr/news/articleView.html?idxno=72189
-- '좋은 콜레스테롤' HDL, 단백질 유연성이 콜레스테롤 제거 능력 좌우할... (mdtoday.co.kr) https://www.mdtoday.co.kr/news/articleView.html?idxno=634650
-- 기온 급강하에 몸도 비상…주의해야 할 질환 '총정리' (k-health.com) https://www.k-health.com/news/articleView.html?idxno=103287
-- 세븐일렉 '헬스앤유' 해킹…건강 측정 기록부터 AI 상담·탈퇴 회원 정보... (dailysecu.com) https://www.dailysecu.com/news/articleView.html?idxno=210665

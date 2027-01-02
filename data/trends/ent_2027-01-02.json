@@ -102,7 +102,7 @@
     }
    ],
    "first": "00:08",
-   "last": "17:59",
+   "last": "19:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -125,15 +125,16 @@
     "15:10",
     "16:08",
     "17:08",
-    "17:59"
+    "17:59",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 11,
-    "nate_int": 18
+    "nate_pop": 25,
+    "nate_int": 25
    },
    "count": 13,
    "inrank": true
@@ -387,7 +388,7 @@
     }
    ],
    "first": "00:08",
-   "last": "17:59",
+   "last": "19:08",
    "best": 6,
    "hours": [
     "00:08",
@@ -408,14 +409,15 @@
     "13:10",
     "16:08",
     "17:08",
-    "17:59"
+    "17:59",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 43
+    "nate_int": 45
    },
    "count": 2,
    "inrank": true
@@ -856,30 +858,35 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 48
-   },
+   "now": {},
    "count": 3,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c17",
    "title": "'박성광♥' 이솔이, 새해부터 몸매 망언…비현실적 개미허리 과시하며 \"복...",
    "titles": [
-    "'박성광♥' 이솔이, 새해부터 몸매 망언…비현실적 개미허리 과시하며 \"복..."
+    "'박성광♥' 이솔이, 새해부터 몸매 망언…비현실적 개미허리 과시하며 \"복...",
+    "'박성광♥' 이솔이, 복근+골반 비현실적…'먹부림' 진짜야?"
    ],
    "links": [
-    "https://news.nate.com/view/20270101n10612"
+    "https://news.nate.com/view/20270101n10612",
+    "https://news.nate.com/view/20270102n08315"
    ],
    "articles": [
     {
      "title": "'박성광♥' 이솔이, 새해부터 몸매 망언…비현실적 개미허리 과시하며 \"복...",
      "link": "https://news.nate.com/view/20270101n10612",
      "media": "뉴스엔"
+    },
+    {
+     "title": "'박성광♥' 이솔이, 복근+골반 비현실적…'먹부림' 진짜야?",
+     "link": "https://news.nate.com/view/20270102n08315",
+     "media": "스포츠동아"
     }
    ],
    "first": "00:08",
-   "last": "12:10",
+   "last": "19:08",
    "best": 17,
    "hours": [
     "00:08",
@@ -895,15 +902,18 @@
     "09:08",
     "10:08",
     "11:08",
-    "12:10"
+    "12:10",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
-   "now": {},
-   "count": 1,
-   "inrank": false
+   "now": {
+    "nate_int": 48
+   },
+   "count": 2,
+   "inrank": true
   },
   {
    "id": "c18",
@@ -1020,7 +1030,7 @@
     }
    ],
    "first": "00:08",
-   "last": "17:59",
+   "last": "19:08",
    "best": 22,
    "hours": [
     "00:08",
@@ -1030,15 +1040,15 @@
     "05:10",
     "06:08",
     "17:08",
-    "17:59"
+    "17:59",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 29,
-    "nate_int": 40
+    "nate_int": 32
    },
    "count": 2,
    "inrank": true
@@ -1179,7 +1189,7 @@
     }
    ],
    "first": "00:08",
-   "last": "17:59",
+   "last": "19:08",
    "best": 2,
    "hours": [
     "00:08",
@@ -1202,15 +1212,16 @@
     "15:10",
     "16:08",
     "17:08",
-    "17:59"
+    "17:59",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 15,
-    "nate_int": 11
+    "nate_pop": 21,
+    "nate_int": 12
    },
    "count": 3,
    "inrank": true
@@ -1816,7 +1827,9 @@
     "박보영·공명, 스타 커플 탄생 \"호감 갖고 알아가는 단계\"",
     "공명, 이하늬 만나고 이상형 변했다더니…'4살 연상' ♥박보영과 열애 [엑...",
     "'뽀블리' 박보영과 연하男 공명, 즉각 시인한 '속사정' [이슈&톡]",
-    "이하늬가 이상형이라더니…'4살 연상' 박보영과 열애 인정한 공명, 과거 발..."
+    "이하늬가 이상형이라더니…'4살 연상' 박보영과 열애 인정한 공명, 과거 발...",
+    "박보영♥공명, 크리스마스 이브에 나란히 럽스타…하트에 선물까지 [...",
+    "공명 '박보영과 열애설 인정, 밝은 표정'[엑's HD포토]"
    ],
    "links": [
     "https://news.nate.com/view/20270101n15174",
@@ -1836,7 +1849,9 @@
     "https://news.nate.com/view/20270102n05572",
     "https://news.nate.com/view/20270102n05711",
     "https://news.nate.com/view/20270102n06486",
-    "https://news.nate.com/view/20270102n08345"
+    "https://news.nate.com/view/20270102n08345",
+    "https://news.nate.com/view/20270102n07957",
+    "https://news.nate.com/view/20270102n08714"
    ],
    "articles": [
     {
@@ -1928,10 +1943,20 @@
      "title": "이하늬가 이상형이라더니…'4살 연상' 박보영과 열애 인정한 공명, 과거 발...",
      "link": "https://news.nate.com/view/20270102n08345",
      "media": "헤럴드경제"
+    },
+    {
+     "title": "박보영♥공명, 크리스마스 이브에 나란히 럽스타…하트에 선물까지 [...",
+     "link": "https://news.nate.com/view/20270102n07957",
+     "media": "엑스포츠뉴스"
+    },
+    {
+     "title": "공명 '박보영과 열애설 인정, 밝은 표정'[엑's HD포토]",
+     "link": "https://news.nate.com/view/20270102n08714",
+     "media": "엑스포츠뉴스"
     }
    ],
    "first": "00:08",
-   "last": "17:59",
+   "last": "19:08",
    "best": 1,
    "hours": [
     "00:08",
@@ -1953,17 +1978,18 @@
     "14:08",
     "16:08",
     "17:08",
-    "17:59"
+    "17:59",
+    "19:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 2,
+    "nate_pop": 1,
     "nate_int": 1
    },
-   "count": 18,
+   "count": 20,
    "inrank": true
   },
   {
@@ -1990,7 +2016,7 @@
     }
    ],
    "first": "00:08",
-   "last": "17:59",
+   "last": "19:08",
    "best": 5,
    "hours": [
     "00:08",
@@ -2002,15 +2028,16 @@
     "09:08",
     "16:08",
     "17:08",
-    "17:59"
+    "17:59",
+    "19:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 5,
-    "nate_int": 6
+    "nate_pop": 8,
+    "nate_int": 10
    },
    "count": 2,
    "inrank": true
@@ -2347,7 +2374,7 @@
     }
    ],
    "first": "08:10",
-   "last": "17:59",
+   "last": "19:08",
    "best": 1,
    "hours": [
     "08:10",
@@ -2361,15 +2388,15 @@
     "15:10",
     "16:08",
     "17:08",
-    "17:59"
+    "17:59",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 28,
-    "nate_int": 35
+    "nate_int": 39
    },
    "count": 17,
    "inrank": true
@@ -2405,7 +2432,7 @@
     }
    ],
    "first": "08:10",
-   "last": "17:59",
+   "last": "19:08",
    "best": 3,
    "hours": [
     "08:10",
@@ -2419,14 +2446,15 @@
     "15:10",
     "16:08",
     "17:08",
-    "17:59"
+    "17:59",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 38
+    "nate_int": 40
    },
    "count": 3,
    "inrank": true
@@ -2468,9 +2496,7 @@
     "nate_pop",
     "nate_int"
    ],
-   "now": {
-    "nate_int": 49
-   },
+   "now": {},
    "count": 1,
    "inrank": false
   },
@@ -2491,7 +2517,7 @@
     }
    ],
    "first": "08:10",
-   "last": "17:59",
+   "last": "19:08",
    "best": 5,
    "hours": [
     "08:10",
@@ -2505,14 +2531,15 @@
     "15:10",
     "16:08",
     "17:08",
-    "17:59"
+    "17:59",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 26
+    "nate_int": 29
    },
    "count": 1,
    "inrank": true
@@ -2562,8 +2589,8 @@
     }
    ],
    "first": "08:10",
-   "last": "17:59",
-   "best": 3,
+   "last": "19:08",
+   "best": 2,
    "hours": [
     "08:10",
     "09:08",
@@ -2576,15 +2603,16 @@
     "15:10",
     "16:08",
     "17:08",
-    "17:59"
+    "17:59",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 1,
-    "nate_int": 6
+    "nate_pop": 2,
+    "nate_int": 3
    },
    "count": 5,
    "inrank": true
@@ -2613,7 +2641,7 @@
     }
    ],
    "first": "08:10",
-   "last": "17:59",
+   "last": "19:08",
    "best": 7,
    "hours": [
     "08:10",
@@ -2627,14 +2655,15 @@
     "15:10",
     "16:08",
     "17:08",
-    "17:59"
+    "17:59",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 29
+    "nate_int": 37
    },
    "count": 2,
    "inrank": true
@@ -2731,7 +2760,7 @@
     }
    ],
    "first": "09:08",
-   "last": "17:59",
+   "last": "19:08",
    "best": 1,
    "hours": [
     "09:08",
@@ -2744,15 +2773,16 @@
     "15:10",
     "16:08",
     "17:08",
-    "17:59"
+    "17:59",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 21,
-    "nate_int": 15
+    "nate_pop": 26,
+    "nate_int": 26
    },
    "count": 2,
    "inrank": true
@@ -2872,12 +2902,9 @@
     "nate_int",
     "nate_pop"
    ],
-   "now": {
-    "nate_pop": 30,
-    "nate_int": 31
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c61",
@@ -2933,7 +2960,7 @@
     }
    ],
    "first": "10:08",
-   "last": "17:59",
+   "last": "19:08",
    "best": 12,
    "hours": [
     "10:08",
@@ -2945,15 +2972,16 @@
     "15:10",
     "16:08",
     "17:08",
-    "17:59"
+    "17:59",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 17,
-    "nate_int": 20
+    "nate_pop": 27,
+    "nate_int": 21
    },
    "count": 1,
    "inrank": true
@@ -3023,11 +3051,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 41
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c65",
@@ -3159,7 +3185,7 @@
     }
    ],
    "first": "10:55",
-   "last": "17:59",
+   "last": "19:08",
    "best": 26,
    "hours": [
     "10:55",
@@ -3170,14 +3196,15 @@
     "15:10",
     "16:08",
     "17:08",
-    "17:59"
+    "17:59",
+    "19:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_int": 32
+    "nate_int": 35
    },
    "count": 1,
    "inrank": true
@@ -3199,7 +3226,7 @@
     }
    ],
    "first": "12:10",
-   "last": "17:59",
+   "last": "19:08",
    "best": 2,
    "hours": [
     "12:10",
@@ -3208,15 +3235,16 @@
     "15:10",
     "16:08",
     "17:08",
-    "17:59"
+    "17:59",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 7,
-    "nate_int": 7
+    "nate_pop": 6,
+    "nate_int": 5
    },
    "count": 1,
    "inrank": true
@@ -3278,7 +3306,7 @@
     }
    ],
    "first": "12:10",
-   "last": "17:59",
+   "last": "19:08",
    "best": 7,
    "hours": [
     "12:10",
@@ -3287,15 +3315,16 @@
     "15:10",
     "16:08",
     "17:08",
-    "17:59"
+    "17:59",
+    "19:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 14,
-    "nate_int": 14
+    "nate_pop": 15,
+    "nate_int": 18
    },
    "count": 2,
    "inrank": true
@@ -3317,7 +3346,7 @@
     }
    ],
    "first": "13:10",
-   "last": "17:59",
+   "last": "19:08",
    "best": 8,
    "hours": [
     "13:10",
@@ -3325,15 +3354,16 @@
     "15:10",
     "16:08",
     "17:08",
-    "17:59"
+    "17:59",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 23,
-    "nate_int": 17
+    "nate_pop": 24,
+    "nate_int": 20
    },
    "count": 1,
    "inrank": true
@@ -3355,7 +3385,7 @@
     }
    ],
    "first": "13:10",
-   "last": "17:59",
+   "last": "19:08",
    "best": 15,
    "hours": [
     "13:10",
@@ -3363,14 +3393,15 @@
     "15:10",
     "16:08",
     "17:08",
-    "17:59"
+    "17:59",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_int": 44
+    "nate_int": 50
    },
    "count": 1,
    "inrank": true
@@ -3454,21 +3485,22 @@
     }
    ],
    "first": "15:10",
-   "last": "17:59",
-   "best": 12,
+   "last": "19:08",
+   "best": 11,
    "hours": [
     "15:10",
     "16:08",
     "17:08",
-    "17:59"
+    "17:59",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 13,
-    "nate_int": 12
+    "nate_pop": 11,
+    "nate_int": 11
    },
    "count": 1,
    "inrank": true
@@ -3490,21 +3522,22 @@
     }
    ],
    "first": "15:10",
-   "last": "17:59",
+   "last": "19:08",
    "best": 10,
    "hours": [
     "15:10",
     "16:08",
     "17:08",
-    "17:59"
+    "17:59",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 10,
-    "nate_int": 13
+    "nate_pop": 19,
+    "nate_int": 23
    },
    "count": 1,
    "inrank": true
@@ -3537,11 +3570,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 37
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c78",
@@ -3560,21 +3591,21 @@
     }
    ],
    "first": "15:10",
-   "last": "17:59",
+   "last": "19:08",
    "best": 22,
    "hours": [
     "15:10",
     "16:08",
     "17:08",
-    "17:59"
+    "17:59",
+    "19:08"
    ],
    "srcs": [
     "nate_int",
     "nate_pop"
    ],
    "now": {
-    "nate_pop": 22,
-    "nate_int": 23
+    "nate_int": 38
    },
    "count": 1,
    "inrank": true
@@ -3606,11 +3637,9 @@
    "srcs": [
     "nate_int"
    ],
-   "now": {
-    "nate_int": 45
-   },
+   "now": {},
    "count": 1,
-   "inrank": true
+   "inrank": false
   },
   {
    "id": "c80",
@@ -3629,20 +3658,21 @@
     }
    ],
    "first": "16:08",
-   "last": "17:59",
+   "last": "19:08",
    "best": 20,
    "hours": [
     "16:08",
     "17:08",
-    "17:59"
+    "17:59",
+    "19:08"
    ],
    "srcs": [
     "nate_pop",
     "nate_int"
    ],
    "now": {
-    "nate_pop": 20,
-    "nate_int": 22
+    "nate_pop": 22,
+    "nate_int": 24
    },
    "count": 1,
    "inrank": true
@@ -3664,18 +3694,182 @@
     }
    ],
    "first": "16:08",
-   "last": "17:59",
+   "last": "19:08",
    "best": 33,
    "hours": [
     "16:08",
     "17:08",
-    "17:59"
+    "17:59",
+    "19:08"
    ],
    "srcs": [
     "nate_int"
    ],
    "now": {
-    "nate_int": 33
+    "nate_int": 43
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c82",
+   "title": "장원영, 이런 사진 공개해도 돼?…목욕 중인 사진 깜짝 공개 [MD★스...",
+   "titles": [
+    "장원영, 이런 사진 공개해도 돼?…목욕 중인 사진 깜짝 공개 [MD★스..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20270102n08338"
+   ],
+   "articles": [
+    {
+     "title": "장원영, 이런 사진 공개해도 돼?…목욕 중인 사진 깜짝 공개 [MD★스...",
+     "link": "https://news.nate.com/view/20270102n08338",
+     "media": "마이데일리"
+    }
+   ],
+   "first": "19:08",
+   "last": "19:08",
+   "best": 3,
+   "hours": [
+    "19:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 3,
+    "nate_int": 4
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c83",
+   "title": "70억짜리 톱스타 이혼, 한 회 쓰고 버려…'굿파트너2'의 무례한 사이다",
+   "titles": [
+    "70억짜리 톱스타 이혼, 한 회 쓰고 버려…'굿파트너2'의 무례한 사이다"
+   ],
+   "links": [
+    "https://news.nate.com/view/20270102n08271"
+   ],
+   "articles": [
+    {
+     "title": "70억짜리 톱스타 이혼, 한 회 쓰고 버려…'굿파트너2'의 무례한 사이다",
+     "link": "https://news.nate.com/view/20270102n08271",
+     "media": "헤럴드경제"
+    }
+   ],
+   "first": "19:08",
+   "last": "19:08",
+   "best": 9,
+   "hours": [
+    "19:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 9,
+    "nate_int": 13
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c84",
+   "title": "트와이스 쯔위도 JYP 떠나나…자필 편지 \"개인 활동 시작\" [종합]",
+   "titles": [
+    "트와이스 쯔위도 JYP 떠나나…자필 편지 \"개인 활동 시작\" [종합]"
+   ],
+   "links": [
+    "https://news.nate.com/view/20270102n08545"
+   ],
+   "articles": [
+    {
+     "title": "트와이스 쯔위도 JYP 떠나나…자필 편지 \"개인 활동 시작\" [종합]",
+     "link": "https://news.nate.com/view/20270102n08545",
+     "media": "스포츠동아"
+    }
+   ],
+   "first": "19:08",
+   "last": "19:08",
+   "best": 20,
+   "hours": [
+    "19:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 20,
+    "nate_int": 30
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c85",
+   "title": "46kg 손나은 맞아? 뼈만 남은 앙상한 몸…모친상 2개월만 건강 '걱정' [핫...",
+   "titles": [
+    "46kg 손나은 맞아? 뼈만 남은 앙상한 몸…모친상 2개월만 건강 '걱정' [핫..."
+   ],
+   "links": [
+    "https://news.nate.com/view/20270102n02057"
+   ],
+   "articles": [
+    {
+     "title": "46kg 손나은 맞아? 뼈만 남은 앙상한 몸…모친상 2개월만 건강 '걱정' [핫...",
+     "link": "https://news.nate.com/view/20270102n02057",
+     "media": "OSEN"
+    }
+   ],
+   "first": "19:08",
+   "last": "19:08",
+   "best": 30,
+   "hours": [
+    "19:08"
+   ],
+   "srcs": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "now": {
+    "nate_pop": 30,
+    "nate_int": 41
+   },
+   "count": 1,
+   "inrank": true
+  },
+  {
+   "id": "c86",
+   "title": "\"완전 럭키비키잖아\" 장원영의 2026년 추억…하늘에서 이룬 버킷리스트",
+   "titles": [
+    "\"완전 럭키비키잖아\" 장원영의 2026년 추억…하늘에서 이룬 버킷리스트"
+   ],
+   "links": [
+    "https://news.nate.com/view/20270102n08257"
+   ],
+   "articles": [
+    {
+     "title": "\"완전 럭키비키잖아\" 장원영의 2026년 추억…하늘에서 이룬 버킷리스트",
+     "link": "https://news.nate.com/view/20270102n08257",
+     "media": "스포츠서울"
+    }
+   ],
+   "first": "19:08",
+   "last": "19:08",
+   "best": 44,
+   "hours": [
+    "19:08"
+   ],
+   "srcs": [
+    "nate_int"
+   ],
+   "now": {
+    "nate_int": 44
    },
    "count": 1,
    "inrank": true
@@ -3849,9 +4043,17 @@
     "nate_int"
    ],
    "items": 80
+  },
+  {
+   "time": "19:08",
+   "sources": [
+    "nate_pop",
+    "nate_int"
+   ],
+   "items": 80
   }
  ],
- "updated": "2027-01-02T17:59:48.660972+09:00",
+ "updated": "2027-01-02T19:08:42.133084+09:00",
  "labels": {
   "nate_pop": "네이트 많이 본",
   "nate_int": "네이트 관심"

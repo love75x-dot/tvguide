@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T17:59:52.272938+09:00",
+ "updated": "2027-01-02T19:08:45.620627+09:00",
  "topics": [
   {
    "name": "혈당",
@@ -9,6 +9,12 @@
     "부작용"
    ],
    "items": [
+    {
+     "title": "아침에 감자, 고구마 번갈아 먹었더니... 혈당, 체중에 어떤 변화가?",
+     "link": "https://kormedi.com/?p=2935155",
+     "t": "2027-01-02T19:02:00+09:00",
+     "by": "kormedi.com"
+    },
     {
      "title": "공복 혈당 정상이라고 안심했다간…‘당뇨병 전단계’일 수도 [e건강~쏙...",
      "link": "https://www.etoday.co.kr/news/view/2667395",
@@ -32,12 +38,6 @@
      "link": "https://health.chosun.com/site/data/html_dir/2026/12/31/2026123101616.html",
      "t": "2027-01-02T05:01:00+09:00",
      "by": "health.chosun.com"
-    },
-    {
-     "title": "새해에 집에서 허벅지-종아리 근육 키웠더니... 혈당, 면역력에 변화가...",
-     "link": "https://kormedi.com/?p=2934958",
-     "t": "2027-01-01T14:16:00+09:00",
-     "by": "kormedi.com"
     }
    ]
   },
@@ -124,7 +124,7 @@
   {
    "name": "단백질",
    "kind": "영양제",
-   "count": 12,
+   "count": 11,
    "angles": [
     "먹는 법"
    ],
@@ -204,7 +204,7 @@
   {
    "name": "다이어트",
    "kind": "운동·생활",
-   "count": 8,
+   "count": 7,
    "angles": [
     "효능"
    ],
@@ -433,62 +433,6 @@
      "link": "https://www.ikunkang.com/news/articleView.html?idxno=52106",
      "t": "2026-12-31T07:10:00+09:00",
      "by": "ikunkang.com"
-    }
-   ]
-  },
-  {
-   "name": "콜레스테롤",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "효능"
-   ],
-   "items": [
-    {
-     "title": "가슴에 ‘작은 멍울’ 생긴 60대 여성… 유방암 아닌 ‘폐암 4기’",
-     "link": "https://health.chosun.com/site/data/html_dir/2026/12/28/2026122801140.html",
-     "t": "2027-01-01T23:01:00+09:00",
-     "by": "health.chosun.com"
-    },
-    {
-     "title": "HER2 넘어 TROP2로…유방암 ADC 치료 대상 넓어진다",
-     "link": "https://view.asiae.co.kr/article/2026123107460288582",
-     "t": "2026-12-31T09:59:00+09:00",
-     "by": "view.asiae.co.kr"
-    },
-    {
-     "title": "일반 카메라로 유방암 생존자 재활 효과 확인…움직임의 질까지 평가한...",
-     "link": "https://www.ikunkang.com/news/articleView.html?idxno=52106",
-     "t": "2026-12-31T07:10:00+09:00",
-     "by": "ikunkang.com"
-    }
-   ]
-  },
-  {
-   "name": "혈압",
-   "kind": "질환·증상",
-   "count": 3,
-   "angles": [
-    "먹는 법"
-   ],
-   "items": [
-    {
-     "title": "동네의원서 혈압·당뇨 관리 시 연 최대 8만 원…한의원도 어르신 건강관...",
-     "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510979312",
-     "t": "2027-01-01T09:10:00+09:00",
-     "by": "medicalworldnews.co.kr"
-    },
-    {
-     "title": "\"혈압 재려 팔 조일 필요 없다?\"... 스마트워치로 고혈압 환자 찾아낸다",
-     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=72183",
-     "t": "2026-12-31T13:02:00+09:00",
-     "by": "hidoc.co.kr"
-    },
-    {
-     "title": "혈압 약 복용 시 가바 섭취 전 상담 필요",
-     "link": "https://www.yakup.com/news/index.html?mode=view&cat=12&nid=334814",
-     "t": "2026-12-31T10:38:00+09:00",
-     "by": "yakup.com"
     }
    ]
   },
@@ -794,6 +738,20 @@
    ]
   },
   {
+   "name": "고구마",
+   "kind": "식품·제철",
+   "count": 1,
+   "angles": [],
+   "items": [
+    {
+     "title": "아침에 감자, 고구마 번갈아 먹었더니... 혈당, 체중에 어떤 변화가?",
+     "link": "https://kormedi.com/?p=2935155",
+     "t": "2027-01-02T19:02:00+09:00",
+     "by": "kormedi.com"
+    }
+   ]
+  },
+  {
    "name": "대상포진",
    "kind": "질환·증상",
    "count": 1,
@@ -806,20 +764,6 @@
      "link": "https://www.cnbizm.com/news/articleView.html?idxno=326560",
      "t": "2027-01-01T14:14:00+09:00",
      "by": "cnbizm.com"
-    }
-   ]
-  },
-  {
-   "name": "두부",
-   "kind": "식품·제철",
-   "count": 1,
-   "angles": [],
-   "items": [
-    {
-     "title": "몸에도 지구에도 좋은 최고 단백질은 '두부'",
-     "link": "https://www.dongascience.com/news/view/81696",
-     "t": "2027-01-02T08:00:00+09:00",
-     "by": "dongascience.com"
     }
    ]
   }
